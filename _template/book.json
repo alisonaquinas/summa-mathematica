@@ -1,0 +1,11 @@
+{
+  "slug": "TEMPLATE",
+  "title": "TEMPLATE TITLE",
+  "version": "0.1.0",
+  "scope_statement": "TEMPLATE — describe the book's scope in 2–3 sentences.",
+  "prerequisites": [],
+  "sources": [],
+  "chapters": [],
+  "originality": {"ngram_n": 8, "paraphrase_tier_c": []},
+  "exports": []
+}

@@ -1,0 +1,7 @@
+# bibliography.yaml — cite-keys mapping to entries in
+# sources/source-pdf-manifest.json or sources/web-source-manifest.json.
+#
+# Example:
+# strang-5e:
+#   manifest: source-pdf-manifest
+#   key: strang-linear-algebra-5e

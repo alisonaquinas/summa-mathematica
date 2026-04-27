@@ -10,4 +10,4 @@ _(populated as chapters are drafted)_
 
 | Chapter | Title | Status |
 |---|---|---|
-| _(populated by orchestrator)_ |
+| _(populated by orchestrator)_ | — | — |

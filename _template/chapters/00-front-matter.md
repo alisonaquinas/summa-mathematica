@@ -3,8 +3,6 @@ title: Front Matter
 status: planned
 ---
 
-# TEMPLATE TITLE
-
 ## Preface
 
 TEMPLATE — preface goes here.

@@ -3,8 +3,6 @@ title: Back Matter
 status: planned
 ---
 
-# Back Matter
-
 ## Notation index
 
 _(populated automatically from knowledge.json by `extract_knowledge_graph.py --index`)_

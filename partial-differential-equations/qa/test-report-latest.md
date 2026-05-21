@@ -1,6 +1,6 @@
 # Book test report — `partial-differential-equations`
 
-**Generated:** 2026-05-21T02:33:44+00:00
+**Generated:** 2026-05-21T02:40:55+00:00
 
 ## Gate A (build/render)
 

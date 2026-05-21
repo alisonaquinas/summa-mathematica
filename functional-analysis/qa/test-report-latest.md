@@ -1,6 +1,6 @@
 # Book test report — `functional-analysis`
 
-**Generated:** 2026-05-21T02:33:39+00:00
+**Generated:** 2026-05-21T02:40:50+00:00
 
 ## Gate A (build/render)
 

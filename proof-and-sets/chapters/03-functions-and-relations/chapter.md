@@ -12,8 +12,6 @@ exports:
   - def:relation
 ---
 
-# Functions And Relations
-
 ## Question
 
 When does a rule between two sets deserve to be called a function?
@@ -53,16 +51,12 @@ none.
 > [!example] Function check {#ex:function-check}
 > **Problem.** Let `A = {red, blue, green}` and `B = {1, 2, 3}`. The rule sends
 > red to 2, blue to 2, and green to 3. Is this a function from `A` to `B`?
->
 > **Setup.** Check whether every input in `A` has exactly one output in `B`.
->
 > **Steps.**
 > 1. Red has one output, 2.
 > 2. Blue has one output, 2.
 > 3. Green has one output, 3.
->
 > **Answer.** Yes, it is a function.
->
 > **Check.** Repeated outputs are allowed; repeated outputs for one input are
 > not.
 

@@ -12,8 +12,6 @@ exports:
   - thm:set-equality-test
 ---
 
-# Sets And Membership
-
 ## Question
 
 What does it mean to know a set?
@@ -44,7 +42,6 @@ though the elements continue without end.
 > [!thm] Set equality test {#thm:set-equality-test}
 > Sets `A` and `B` are equal exactly when `A` is a subset of `B` and `B` is a
 > subset of `A`.
->
 > [!proof]
 > If the sets are equal, then they have the same elements, so each one is a
 > subset of the other. Conversely, if every element of `A` lies in `B` and every
@@ -54,16 +51,12 @@ though the elements continue without end.
 > [!example] Membership test {#ex:set-membership-test}
 > **Problem.** Let `A` be the set of integers between 1 and 20 that leave
 > remainder 1 when divided by 4. Decide whether 9, 10, and 13 belong to `A`.
->
 > **Setup.** Check each number against the same membership rule.
->
 > **Steps.**
 > 1. `9 = 4 * 2 + 1`, so 9 belongs.
 > 2. `10 = 4 * 2 + 2`, so 10 does not belong.
 > 3. `13 = 4 * 3 + 1`, so 13 belongs.
->
 > **Answer.** 9 and 13 are in `A`; 10 is not.
->
 > **Check.** Each decision uses the declared remainder test.
 
 ## Replies

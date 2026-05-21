@@ -11,8 +11,6 @@ exports:
   - prop:implication-test
 ---
 
-# Mathematical Speech
-
 ## Question
 
 What must be clear before a sentence can function as mathematics?
@@ -50,7 +48,6 @@ may allow different students for different problems.
 > To read an implication, identify the hypothesis, identify the conclusion, and
 > then ask whether the conclusion must hold in every case where the hypothesis
 > holds.
->
 > [!proof]
 > The word "if" marks the condition under discussion. The word "then" marks the
 > claim being forced by that condition. Separating those roles gives the test:
@@ -58,20 +55,15 @@ may allow different students for different problems.
 
 > [!example] Classifying sentences {#ex:speech-classify}
 > **Problem.** Decide whether each sentence is a statement.
->
 > 1. "Every even integer is divisible by 2."
 > 2. "List three even integers."
 > 3. "Some triangle has two equal sides."
->
 > **Setup.** Check whether the sentence makes a truth-valued claim.
->
 > **Steps.**
 > 1. The first sentence makes a claim, so it is a statement.
 > 2. The second sentence is a command, so it is not a statement.
 > 3. The third sentence makes an existence claim, so it is a statement.
->
 > **Answer.** Statements: 1 and 3. Non-statement: 2.
->
 > **Check.** Each answer follows from whether the sentence can be true or false.
 
 ## Replies

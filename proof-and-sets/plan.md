@@ -1,45 +1,26 @@
-# Proof and Sets Plan
+# Proofs, Logic, and Sets Plan
 
 ## Scope
 
-This pilot teaches the first layer of mathematical communication: statements,
-quantifiers, sets, functions, and relations. It excludes induction, cardinality,
-number theory, and full proof-method taxonomy except where needed to support
-the three pilot chapters.
+This book covers proofs, logic, and sets at S1 level.
 
-## Audience And Prerequisites
+## Aquinas Article Policy
 
-The reader is a first-year undergraduate or advanced secondary student who can
-manipulate algebraic notation but has not yet learned how mathematical prose is
-structured.
+Teaching chapters use a question, objections, contrary principle, main answer, and replies. Notation tables and appendices may record accepted exceptions.
 
-## Source Roster
-
-- `proof-and-sets-repo-derived`: repo-derived conceptual spine.
-- `book-of-proof`: restricted boundary check for proof and set-topic coverage.
-
-The Aquinas article form is used at chapter scale: each chapter begins with a
-question, raises common objections, gives a compact contrary view, presents the
-main answer, and closes with replies that resolve the objections.
-
-## Chapter Dependency DAG
+## Chapter DAG
 
 ```mermaid
 flowchart LR
-    C1[01 Mathematical Speech] --> C2[02 Sets and Membership]
-    C2 --> C3[03 Functions and Relations]
+    C1[01-mathematical-speech] --> C2[02-sets-and-membership]
+    C2[02-sets-and-membership] --> C3[03-functions-and-relations]
+    C3[03-functions-and-relations] --> C4[04-direct-proof]
+    C4[04-direct-proof] --> C5[05-contrapositive-and-contradiction]
+    C5[05-contrapositive-and-contradiction] --> C6[06-induction]
+    C6[06-induction] --> C7[07-set-operations]
+    C7[07-set-operations] --> C8[08-relations-and-equivalence]
+    C8[08-relations-and-equivalence] --> C9[09-orders]
+    C9[09-orders] --> C10[10-counting-and-cardinality]
+    C10[10-counting-and-cardinality] --> C11[11-proof-strategy]
+    C11[11-proof-strategy] --> C12[12-proof-and-sets-synthesis]
 ```
-
-## Per-Chapter Intent
-
-`01-mathematical-speech` teaches statements, quantifiers, implications, and
-the difference between a claim and a reason. It uses the repo-derived source as
-the spine and checks its boundaries against `book-of-proof`.
-
-`02-sets-and-membership` treats sets as objects described by membership tests,
-then introduces subset, equality, union, intersection, and complement through
-the question "what must be checked?"
-
-`03-functions-and-relations` introduces functions as structured assignments and
-relations as sets of ordered pairs, making domain, codomain, image, inverse
-image, reflexivity, symmetry, and transitivity explicit.

@@ -1,0 +1,19 @@
+{
+  "chapter": "06-quadratic-structure",
+  "definitions": [
+    {
+      "id": "def:quadratic-structure",
+      "term": "Quadratic Structure"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:quadratic-structure-test",
+      "term": "Quadratic Structure Test"
+    }
+  ],
+  "exports": [
+    "def:quadratic-structure",
+    "thm:quadratic-structure-test"
+  ]
+}

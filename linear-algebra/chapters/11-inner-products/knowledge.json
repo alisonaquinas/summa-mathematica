@@ -1,0 +1,19 @@
+{
+  "chapter": "11-inner-products",
+  "definitions": [
+    {
+      "id": "def:inner-products",
+      "term": "Inner Products"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:inner-products-test",
+      "term": "Inner Products Test"
+    }
+  ],
+  "exports": [
+    "def:inner-products",
+    "thm:inner-products-test"
+  ]
+}

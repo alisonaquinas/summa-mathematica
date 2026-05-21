@@ -1,0 +1,19 @@
+{
+  "chapter": "03-matrix-algebra",
+  "definitions": [
+    {
+      "id": "def:matrix-algebra",
+      "term": "Matrix Algebra"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:matrix-algebra-test",
+      "term": "Matrix Algebra Test"
+    }
+  ],
+  "exports": [
+    "def:matrix-algebra",
+    "thm:matrix-algebra-test"
+  ]
+}

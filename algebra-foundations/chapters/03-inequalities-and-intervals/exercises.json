@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:inequalities-and-intervals-concept",
+      "difficulty": "routine",
+      "originality_signature": "inequalities-and-intervals-concept-original",
+      "solution_anchor": "sol:inequalities-and-intervals-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:inequalities-and-intervals-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "inequalities-and-intervals-synthesis-original",
+      "solution_anchor": "sol:inequalities-and-intervals-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:inequalities-and-intervals-concept",
+      "exercise_anchor": "exr:inequalities-and-intervals-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:inequalities-and-intervals-synthesis",
+      "exercise_anchor": "exr:inequalities-and-intervals-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

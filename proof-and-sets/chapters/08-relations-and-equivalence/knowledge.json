@@ -1,0 +1,19 @@
+{
+  "chapter": "08-relations-and-equivalence",
+  "definitions": [
+    {
+      "id": "def:relations-and-equivalence",
+      "term": "Relations And Equivalence"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:relations-and-equivalence-test",
+      "term": "Relations And Equivalence Test"
+    }
+  ],
+  "exports": [
+    "def:relations-and-equivalence",
+    "thm:relations-and-equivalence-test"
+  ]
+}

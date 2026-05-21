@@ -1,0 +1,19 @@
+{
+  "chapter": "09-orders",
+  "definitions": [
+    {
+      "id": "def:orders",
+      "term": "Orders"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:orders-test",
+      "term": "Orders Test"
+    }
+  ],
+  "exports": [
+    "def:orders",
+    "thm:orders-test"
+  ]
+}

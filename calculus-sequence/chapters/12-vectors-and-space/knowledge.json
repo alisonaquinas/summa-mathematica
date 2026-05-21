@@ -1,0 +1,19 @@
+{
+  "chapter": "12-vectors-and-space",
+  "definitions": [
+    {
+      "id": "def:vectors-and-space",
+      "term": "Vectors And Space"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:vectors-and-space-test",
+      "term": "Vectors And Space Test"
+    }
+  ],
+  "exports": [
+    "def:vectors-and-space",
+    "thm:vectors-and-space-test"
+  ]
+}

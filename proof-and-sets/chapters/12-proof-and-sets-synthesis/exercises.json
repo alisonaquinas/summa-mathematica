@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:proof-and-sets-synthesis-concept",
+      "difficulty": "routine",
+      "originality_signature": "proof-and-sets-synthesis-concept-original",
+      "solution_anchor": "sol:proof-and-sets-synthesis-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:proof-and-sets-synthesis-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "proof-and-sets-synthesis-synthesis-original",
+      "solution_anchor": "sol:proof-and-sets-synthesis-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:proof-and-sets-synthesis-concept",
+      "exercise_anchor": "exr:proof-and-sets-synthesis-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:proof-and-sets-synthesis-synthesis",
+      "exercise_anchor": "exr:proof-and-sets-synthesis-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

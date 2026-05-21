@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:logarithmic-models-concept",
+      "difficulty": "routine",
+      "originality_signature": "logarithmic-models-concept-original",
+      "solution_anchor": "sol:logarithmic-models-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:logarithmic-models-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "logarithmic-models-synthesis-original",
+      "solution_anchor": "sol:logarithmic-models-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:logarithmic-models-concept",
+      "exercise_anchor": "exr:logarithmic-models-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:logarithmic-models-synthesis",
+      "exercise_anchor": "exr:logarithmic-models-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

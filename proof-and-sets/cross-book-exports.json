@@ -1,12 +1,140 @@
 {
   "book": "proof-and-sets",
   "exports": [
-    {"anchor": "def:statement", "chapter": "01-mathematical-speech", "kind": "definition"},
-    {"anchor": "def:quantifier-scope", "chapter": "01-mathematical-speech", "kind": "definition"},
-    {"anchor": "prop:implication-test", "chapter": "01-mathematical-speech", "kind": "proposition"},
-    {"anchor": "def:set", "chapter": "02-sets-and-membership", "kind": "definition"},
-    {"anchor": "thm:set-equality-test", "chapter": "02-sets-and-membership", "kind": "theorem"},
-    {"anchor": "def:function", "chapter": "03-functions-and-relations", "kind": "definition"},
-    {"anchor": "def:relation", "chapter": "03-functions-and-relations", "kind": "definition"}
+    {
+      "anchor": "def:statement",
+      "chapter": "01-mathematical-speech",
+      "kind": "definition"
+    },
+    {
+      "anchor": "def:quantifier-scope",
+      "chapter": "01-mathematical-speech",
+      "kind": "definition"
+    },
+    {
+      "anchor": "prop:implication-test",
+      "chapter": "01-mathematical-speech",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:set",
+      "chapter": "02-sets-and-membership",
+      "kind": "definition"
+    },
+    {
+      "anchor": "def:subset",
+      "chapter": "02-sets-and-membership",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:set-equality-test",
+      "chapter": "02-sets-and-membership",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:function",
+      "chapter": "03-functions-and-relations",
+      "kind": "definition"
+    },
+    {
+      "anchor": "def:image",
+      "chapter": "03-functions-and-relations",
+      "kind": "definition"
+    },
+    {
+      "anchor": "def:relation",
+      "chapter": "03-functions-and-relations",
+      "kind": "definition"
+    },
+    {
+      "anchor": "def:direct-proof",
+      "chapter": "04-direct-proof",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:direct-proof-test",
+      "chapter": "04-direct-proof",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:contrapositive-and-contradiction",
+      "chapter": "05-contrapositive-and-contradiction",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:contrapositive-and-contradiction-test",
+      "chapter": "05-contrapositive-and-contradiction",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:induction",
+      "chapter": "06-induction",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:induction-test",
+      "chapter": "06-induction",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:set-operations",
+      "chapter": "07-set-operations",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:set-operations-test",
+      "chapter": "07-set-operations",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:relations-and-equivalence",
+      "chapter": "08-relations-and-equivalence",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:relations-and-equivalence-test",
+      "chapter": "08-relations-and-equivalence",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:orders",
+      "chapter": "09-orders",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:orders-test",
+      "chapter": "09-orders",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:counting-and-cardinality",
+      "chapter": "10-counting-and-cardinality",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:counting-and-cardinality-test",
+      "chapter": "10-counting-and-cardinality",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:proof-strategy",
+      "chapter": "11-proof-strategy",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:proof-strategy-test",
+      "chapter": "11-proof-strategy",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:proof-and-sets-synthesis",
+      "chapter": "12-proof-and-sets-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:proof-and-sets-synthesis-test",
+      "chapter": "12-proof-and-sets-synthesis",
+      "kind": "theorem"
+    }
   ]
 }

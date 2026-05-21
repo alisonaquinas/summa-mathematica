@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:change-and-limits-concept",
+      "difficulty": "routine",
+      "originality_signature": "change-and-limits-concept-original",
+      "solution_anchor": "sol:change-and-limits-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:change-and-limits-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "change-and-limits-synthesis-original",
+      "solution_anchor": "sol:change-and-limits-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:change-and-limits-concept",
+      "exercise_anchor": "exr:change-and-limits-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:change-and-limits-synthesis",
+      "exercise_anchor": "exr:change-and-limits-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

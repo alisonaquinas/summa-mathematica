@@ -1,0 +1,165 @@
+{
+  "book": "probability-statistics",
+  "exports": [
+    {
+      "anchor": "def:sample-spaces",
+      "chapter": "01-sample-spaces",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:sample-spaces-test",
+      "chapter": "01-sample-spaces",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:conditional-probability",
+      "chapter": "02-conditional-probability",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:conditional-probability-test",
+      "chapter": "02-conditional-probability",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:random-variables",
+      "chapter": "03-random-variables",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:random-variables-test",
+      "chapter": "03-random-variables",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:expectation-and-variance",
+      "chapter": "04-expectation-and-variance",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:expectation-and-variance-test",
+      "chapter": "04-expectation-and-variance",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:common-distributions",
+      "chapter": "05-common-distributions",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:common-distributions-test",
+      "chapter": "05-common-distributions",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:joint-distributions",
+      "chapter": "06-joint-distributions",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:joint-distributions-test",
+      "chapter": "06-joint-distributions",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:limit-theorems",
+      "chapter": "07-limit-theorems",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:limit-theorems-test",
+      "chapter": "07-limit-theorems",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:sampling",
+      "chapter": "08-sampling",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:sampling-test",
+      "chapter": "08-sampling",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:estimation",
+      "chapter": "09-estimation",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:estimation-test",
+      "chapter": "09-estimation",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:confidence-intervals",
+      "chapter": "10-confidence-intervals",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:confidence-intervals-test",
+      "chapter": "10-confidence-intervals",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:hypothesis-tests",
+      "chapter": "11-hypothesis-tests",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:hypothesis-tests-test",
+      "chapter": "11-hypothesis-tests",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:regression",
+      "chapter": "12-regression",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:regression-test",
+      "chapter": "12-regression",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:bayesian-updating",
+      "chapter": "13-bayesian-updating",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:bayesian-updating-test",
+      "chapter": "13-bayesian-updating",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:simulation",
+      "chapter": "14-simulation",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:simulation-test",
+      "chapter": "14-simulation",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:statistical-reporting",
+      "chapter": "15-statistical-reporting",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:statistical-reporting-test",
+      "chapter": "15-statistical-reporting",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:probability-statistics-synthesis",
+      "chapter": "16-probability-statistics-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:probability-statistics-synthesis-test",
+      "chapter": "16-probability-statistics-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

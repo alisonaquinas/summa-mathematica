@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:contrapositive-and-contradiction-concept",
+      "difficulty": "routine",
+      "originality_signature": "contrapositive-and-contradiction-concept-original",
+      "solution_anchor": "sol:contrapositive-and-contradiction-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:contrapositive-and-contradiction-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "contrapositive-and-contradiction-synthesis-original",
+      "solution_anchor": "sol:contrapositive-and-contradiction-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:contrapositive-and-contradiction-concept",
+      "exercise_anchor": "exr:contrapositive-and-contradiction-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:contrapositive-and-contradiction-synthesis",
+      "exercise_anchor": "exr:contrapositive-and-contradiction-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

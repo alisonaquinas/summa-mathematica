@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:bases-and-dimension-concept",
+      "difficulty": "routine",
+      "originality_signature": "bases-and-dimension-concept-original",
+      "solution_anchor": "sol:bases-and-dimension-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:bases-and-dimension-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "bases-and-dimension-synthesis-original",
+      "solution_anchor": "sol:bases-and-dimension-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:bases-and-dimension-concept",
+      "exercise_anchor": "exr:bases-and-dimension-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:bases-and-dimension-synthesis",
+      "exercise_anchor": "exr:bases-and-dimension-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

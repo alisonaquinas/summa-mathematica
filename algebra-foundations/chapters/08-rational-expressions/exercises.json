@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:rational-expressions-concept",
+      "difficulty": "routine",
+      "originality_signature": "rational-expressions-concept-original",
+      "solution_anchor": "sol:rational-expressions-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:rational-expressions-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "rational-expressions-synthesis-original",
+      "solution_anchor": "sol:rational-expressions-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:rational-expressions-concept",
+      "exercise_anchor": "exr:rational-expressions-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:rational-expressions-synthesis",
+      "exercise_anchor": "exr:rational-expressions-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

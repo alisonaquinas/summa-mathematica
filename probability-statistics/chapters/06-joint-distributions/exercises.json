@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:joint-distributions-concept",
+      "difficulty": "routine",
+      "originality_signature": "joint-distributions-concept-original",
+      "solution_anchor": "sol:joint-distributions-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:joint-distributions-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "joint-distributions-synthesis-original",
+      "solution_anchor": "sol:joint-distributions-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:joint-distributions-concept",
+      "exercise_anchor": "exr:joint-distributions-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:joint-distributions-synthesis",
+      "exercise_anchor": "exr:joint-distributions-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "chapter": "03-linear-first-order-equations",
+  "definitions": [
+    {
+      "id": "def:linear-first-order-equations",
+      "term": "Linear First Order Equations"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:linear-first-order-equations-test",
+      "term": "Linear First Order Equations Test"
+    }
+  ],
+  "exports": [
+    "def:linear-first-order-equations",
+    "thm:linear-first-order-equations-test"
+  ]
+}

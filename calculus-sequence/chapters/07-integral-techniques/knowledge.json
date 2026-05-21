@@ -1,0 +1,19 @@
+{
+  "chapter": "07-integral-techniques",
+  "definitions": [
+    {
+      "id": "def:integral-techniques",
+      "term": "Integral Techniques"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:integral-techniques-test",
+      "term": "Integral Techniques Test"
+    }
+  ],
+  "exports": [
+    "def:integral-techniques",
+    "thm:integral-techniques-test"
+  ]
+}

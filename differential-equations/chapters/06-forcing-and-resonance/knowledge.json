@@ -1,0 +1,19 @@
+{
+  "chapter": "06-forcing-and-resonance",
+  "definitions": [
+    {
+      "id": "def:forcing-and-resonance",
+      "term": "Forcing And Resonance"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:forcing-and-resonance-test",
+      "term": "Forcing And Resonance Test"
+    }
+  ],
+  "exports": [
+    "def:forcing-and-resonance",
+    "thm:forcing-and-resonance-test"
+  ]
+}

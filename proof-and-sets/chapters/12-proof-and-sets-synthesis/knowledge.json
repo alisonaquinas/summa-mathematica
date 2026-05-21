@@ -1,0 +1,19 @@
+{
+  "chapter": "12-proof-and-sets-synthesis",
+  "definitions": [
+    {
+      "id": "def:proof-and-sets-synthesis",
+      "term": "Proof And Sets Synthesis"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:proof-and-sets-synthesis-test",
+      "term": "Proof And Sets Synthesis Test"
+    }
+  ],
+  "exports": [
+    "def:proof-and-sets-synthesis",
+    "thm:proof-and-sets-synthesis-test"
+  ]
+}

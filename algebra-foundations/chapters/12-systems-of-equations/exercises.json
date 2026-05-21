@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:systems-of-equations-concept",
+      "difficulty": "routine",
+      "originality_signature": "systems-of-equations-concept-original",
+      "solution_anchor": "sol:systems-of-equations-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:systems-of-equations-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "systems-of-equations-synthesis-original",
+      "solution_anchor": "sol:systems-of-equations-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:systems-of-equations-concept",
+      "exercise_anchor": "exr:systems-of-equations-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:systems-of-equations-synthesis",
+      "exercise_anchor": "exr:systems-of-equations-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

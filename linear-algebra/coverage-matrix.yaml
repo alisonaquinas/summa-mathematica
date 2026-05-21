@@ -1,0 +1,133 @@
+sources:
+- key: linear-algebra-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-vectors-and-linear-combinations
+  source: linear-algebra-repo-derived
+  source_note: Repo-derived source records the teaching intent for Vectors And Linear
+    Combinations.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-vectors-and-linear-combinations#def:vectors-and-linear-combinations
+  - 01-vectors-and-linear-combinations#thm:vectors-and-linear-combinations-test
+- id: topic-systems-and-elimination
+  source: linear-algebra-repo-derived
+  source_note: Repo-derived source records the teaching intent for Systems And Elimination.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-systems-and-elimination#def:systems-and-elimination
+  - 02-systems-and-elimination#thm:systems-and-elimination-test
+- id: topic-matrix-algebra
+  source: linear-algebra-repo-derived
+  source_note: Repo-derived source records the teaching intent for Matrix Algebra.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-matrix-algebra#def:matrix-algebra
+  - 03-matrix-algebra#thm:matrix-algebra-test
+- id: topic-linear-transformations
+  source: linear-algebra-repo-derived
+  source_note: Repo-derived source records the teaching intent for Linear Transformations.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-linear-transformations#def:linear-transformations
+  - 04-linear-transformations#thm:linear-transformations-test
+- id: topic-subspaces
+  source: linear-algebra-repo-derived
+  source_note: Repo-derived source records the teaching intent for Subspaces.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-subspaces#def:subspaces
+  - 05-subspaces#thm:subspaces-test
+- id: topic-bases-and-dimension
+  source: linear-algebra-repo-derived
+  source_note: Repo-derived source records the teaching intent for Bases And Dimension.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-bases-and-dimension#def:bases-and-dimension
+  - 06-bases-and-dimension#thm:bases-and-dimension-test
+- id: topic-rank-nullity
+  source: linear-algebra-repo-derived
+  source_note: Repo-derived source records the teaching intent for Rank Nullity.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-rank-nullity#def:rank-nullity
+  - 07-rank-nullity#thm:rank-nullity-test
+- id: topic-determinants
+  source: linear-algebra-repo-derived
+  source_note: Repo-derived source records the teaching intent for Determinants.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-determinants#def:determinants
+  - 08-determinants#thm:determinants-test
+- id: topic-eigenvalues
+  source: linear-algebra-repo-derived
+  source_note: Repo-derived source records the teaching intent for Eigenvalues.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-eigenvalues#def:eigenvalues
+  - 09-eigenvalues#thm:eigenvalues-test
+- id: topic-diagonalization
+  source: linear-algebra-repo-derived
+  source_note: Repo-derived source records the teaching intent for Diagonalization.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 10-diagonalization#def:diagonalization
+  - 10-diagonalization#thm:diagonalization-test
+- id: topic-inner-products
+  source: linear-algebra-repo-derived
+  source_note: Repo-derived source records the teaching intent for Inner Products.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 11-inner-products#def:inner-products
+  - 11-inner-products#thm:inner-products-test
+- id: topic-orthogonality
+  source: linear-algebra-repo-derived
+  source_note: Repo-derived source records the teaching intent for Orthogonality.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 12-orthogonality#def:orthogonality
+  - 12-orthogonality#thm:orthogonality-test
+- id: topic-spectral-ideas
+  source: linear-algebra-repo-derived
+  source_note: Repo-derived source records the teaching intent for Spectral Ideas.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 13-spectral-ideas#def:spectral-ideas
+  - 13-spectral-ideas#thm:spectral-ideas-test
+- id: topic-linear-algebra-synthesis
+  source: linear-algebra-repo-derived
+  source_note: Repo-derived source records the teaching intent for Linear Algebra
+    Synthesis.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 14-linear-algebra-synthesis#def:linear-algebra-synthesis
+  - 14-linear-algebra-synthesis#thm:linear-algebra-synthesis-test

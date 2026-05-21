@@ -1,0 +1,19 @@
+{
+  "chapter": "09-estimation",
+  "definitions": [
+    {
+      "id": "def:estimation",
+      "term": "Estimation"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:estimation-test",
+      "term": "Estimation Test"
+    }
+  ],
+  "exports": [
+    "def:estimation",
+    "thm:estimation-test"
+  ]
+}

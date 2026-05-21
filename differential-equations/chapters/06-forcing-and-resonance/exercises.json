@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:forcing-and-resonance-concept",
+      "difficulty": "routine",
+      "originality_signature": "forcing-and-resonance-concept-original",
+      "solution_anchor": "sol:forcing-and-resonance-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:forcing-and-resonance-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "forcing-and-resonance-synthesis-original",
+      "solution_anchor": "sol:forcing-and-resonance-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:forcing-and-resonance-concept",
+      "exercise_anchor": "exr:forcing-and-resonance-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:forcing-and-resonance-synthesis",
+      "exercise_anchor": "exr:forcing-and-resonance-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

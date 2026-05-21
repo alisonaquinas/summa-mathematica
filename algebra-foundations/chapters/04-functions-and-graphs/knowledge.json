@@ -1,0 +1,19 @@
+{
+  "chapter": "04-functions-and-graphs",
+  "definitions": [
+    {
+      "id": "def:functions-and-graphs",
+      "term": "Functions And Graphs"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:functions-and-graphs-test",
+      "term": "Functions And Graphs Test"
+    }
+  ],
+  "exports": [
+    "def:functions-and-graphs",
+    "thm:functions-and-graphs-test"
+  ]
+}

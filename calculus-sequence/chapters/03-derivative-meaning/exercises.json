@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:derivative-meaning-concept",
+      "difficulty": "routine",
+      "originality_signature": "derivative-meaning-concept-original",
+      "solution_anchor": "sol:derivative-meaning-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:derivative-meaning-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "derivative-meaning-synthesis-original",
+      "solution_anchor": "sol:derivative-meaning-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:derivative-meaning-concept",
+      "exercise_anchor": "exr:derivative-meaning-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:derivative-meaning-synthesis",
+      "exercise_anchor": "exr:derivative-meaning-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

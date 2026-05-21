@@ -1,0 +1,19 @@
+{
+  "chapter": "13-bayesian-updating",
+  "definitions": [
+    {
+      "id": "def:bayesian-updating",
+      "term": "Bayesian Updating"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:bayesian-updating-test",
+      "term": "Bayesian Updating Test"
+    }
+  ],
+  "exports": [
+    "def:bayesian-updating",
+    "thm:bayesian-updating-test"
+  ]
+}

@@ -1,64 +1,118 @@
 sources:
-  - key: proof-and-sets-repo-derived
-    role: conceptual-spine
-    rights_class: repo-derived
-  - key: book-of-proof
-    role: boundary-check
-    rights_class: restricted-reference
+- key: proof-and-sets-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
 topics:
-  - id: statement-and-truth-value
-    source: proof-and-sets-repo-derived
-    source_note: Repo-derived source establishes statements as assertions with truth values.
-    status: covered
-    required: true
-    source_use: conceptual-spine
-    summa_targets:
-      - 01-mathematical-speech#def:statement
-  - id: quantifier-scope
-    source: proof-and-sets-repo-derived
-    source_note: Repo-derived source frames quantifiers as scope-setting words.
-    status: covered
-    required: true
-    source_use: conceptual-spine
-    summa_targets:
-      - 01-mathematical-speech#def:quantifier-scope
-  - id: proof-boundary-check
-    source: book-of-proof
-    source_note: Restricted reference confirms that statements, implications, and quantifiers are load-bearing proof-language topics.
-    status: covered
-    required: true
-    source_use: boundary-check
-    summa_targets:
-      - 01-mathematical-speech#prop:implication-test
-  - id: set-membership
-    source: proof-and-sets-repo-derived
-    source_note: Repo-derived source treats membership tests as the operational way to read sets.
-    status: covered
-    required: true
-    source_use: conceptual-spine
-    summa_targets:
-      - 02-sets-and-membership#def:set
-  - id: subset-and-equality
-    source: proof-and-sets-repo-derived
-    source_note: Repo-derived source motivates subset and equality through membership checks.
-    status: covered
-    required: true
-    source_use: conceptual-spine
-    summa_targets:
-      - 02-sets-and-membership#thm:set-equality-test
-  - id: function-structure
-    source: proof-and-sets-repo-derived
-    source_note: Repo-derived source presents functions as assignments with declared domain and codomain.
-    status: covered
-    required: true
-    source_use: conceptual-spine
-    summa_targets:
-      - 03-functions-and-relations#def:function
-  - id: relation-properties
-    source: proof-and-sets-repo-derived
-    source_note: Repo-derived source introduces relations as sets of ordered pairs with named properties.
-    status: covered
-    required: true
-    source_use: conceptual-spine
-    summa_targets:
-      - 03-functions-and-relations#def:relation
+- id: topic-mathematical-speech
+  source: proof-and-sets-repo-derived
+  source_note: Repo-derived source records the teaching intent for Mathematical Speech.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-mathematical-speech#def:statement
+  - 01-mathematical-speech#def:quantifier-scope
+  - 01-mathematical-speech#prop:implication-test
+- id: topic-sets-and-membership
+  source: proof-and-sets-repo-derived
+  source_note: Repo-derived source records the teaching intent for Sets And Membership.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-sets-and-membership#def:set
+  - 02-sets-and-membership#def:subset
+  - 02-sets-and-membership#thm:set-equality-test
+- id: topic-functions-and-relations
+  source: proof-and-sets-repo-derived
+  source_note: Repo-derived source records the teaching intent for Functions And Relations.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-functions-and-relations#def:function
+  - 03-functions-and-relations#def:image
+  - 03-functions-and-relations#def:relation
+- id: topic-direct-proof
+  source: proof-and-sets-repo-derived
+  source_note: Repo-derived source records the teaching intent for Direct Proof.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-direct-proof#def:direct-proof
+  - 04-direct-proof#thm:direct-proof-test
+- id: topic-contrapositive-and-contradiction
+  source: proof-and-sets-repo-derived
+  source_note: Repo-derived source records the teaching intent for Contrapositive
+    And Contradiction.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-contrapositive-and-contradiction#def:contrapositive-and-contradiction
+  - 05-contrapositive-and-contradiction#thm:contrapositive-and-contradiction-test
+- id: topic-induction
+  source: proof-and-sets-repo-derived
+  source_note: Repo-derived source records the teaching intent for Induction.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-induction#def:induction
+  - 06-induction#thm:induction-test
+- id: topic-set-operations
+  source: proof-and-sets-repo-derived
+  source_note: Repo-derived source records the teaching intent for Set Operations.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-set-operations#def:set-operations
+  - 07-set-operations#thm:set-operations-test
+- id: topic-relations-and-equivalence
+  source: proof-and-sets-repo-derived
+  source_note: Repo-derived source records the teaching intent for Relations And Equivalence.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-relations-and-equivalence#def:relations-and-equivalence
+  - 08-relations-and-equivalence#thm:relations-and-equivalence-test
+- id: topic-orders
+  source: proof-and-sets-repo-derived
+  source_note: Repo-derived source records the teaching intent for Orders.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-orders#def:orders
+  - 09-orders#thm:orders-test
+- id: topic-counting-and-cardinality
+  source: proof-and-sets-repo-derived
+  source_note: Repo-derived source records the teaching intent for Counting And Cardinality.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 10-counting-and-cardinality#def:counting-and-cardinality
+  - 10-counting-and-cardinality#thm:counting-and-cardinality-test
+- id: topic-proof-strategy
+  source: proof-and-sets-repo-derived
+  source_note: Repo-derived source records the teaching intent for Proof Strategy.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 11-proof-strategy#def:proof-strategy
+  - 11-proof-strategy#thm:proof-strategy-test
+- id: topic-proof-and-sets-synthesis
+  source: proof-and-sets-repo-derived
+  source_note: Repo-derived source records the teaching intent for Proof And Sets
+    Synthesis.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 12-proof-and-sets-synthesis#def:proof-and-sets-synthesis
+  - 12-proof-and-sets-synthesis#thm:proof-and-sets-synthesis-test

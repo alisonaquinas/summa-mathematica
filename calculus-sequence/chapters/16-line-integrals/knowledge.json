@@ -1,0 +1,19 @@
+{
+  "chapter": "16-line-integrals",
+  "definitions": [
+    {
+      "id": "def:line-integrals",
+      "term": "Line Integrals"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:line-integrals-test",
+      "term": "Line Integrals Test"
+    }
+  ],
+  "exports": [
+    "def:line-integrals",
+    "thm:line-integrals-test"
+  ]
+}

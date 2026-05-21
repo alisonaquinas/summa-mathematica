@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:separable-equations-concept",
+      "difficulty": "routine",
+      "originality_signature": "separable-equations-concept-original",
+      "solution_anchor": "sol:separable-equations-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:separable-equations-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "separable-equations-synthesis-original",
+      "solution_anchor": "sol:separable-equations-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:separable-equations-concept",
+      "exercise_anchor": "exr:separable-equations-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:separable-equations-synthesis",
+      "exercise_anchor": "exr:separable-equations-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:orthogonality-concept",
+      "difficulty": "routine",
+      "originality_signature": "orthogonality-concept-original",
+      "solution_anchor": "sol:orthogonality-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:orthogonality-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "orthogonality-synthesis-original",
+      "solution_anchor": "sol:orthogonality-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:orthogonality-concept",
+      "exercise_anchor": "exr:orthogonality-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:orthogonality-synthesis",
+      "exercise_anchor": "exr:orthogonality-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "chapter": "11-logarithmic-models",
+  "definitions": [
+    {
+      "id": "def:logarithmic-models",
+      "term": "Logarithmic Models"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:logarithmic-models-test",
+      "term": "Logarithmic Models Test"
+    }
+  ],
+  "exports": [
+    "def:logarithmic-models",
+    "thm:logarithmic-models-test"
+  ]
+}

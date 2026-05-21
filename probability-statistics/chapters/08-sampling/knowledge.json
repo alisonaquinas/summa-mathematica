@@ -1,0 +1,19 @@
+{
+  "chapter": "08-sampling",
+  "definitions": [
+    {
+      "id": "def:sampling",
+      "term": "Sampling"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:sampling-test",
+      "term": "Sampling Test"
+    }
+  ],
+  "exports": [
+    "def:sampling",
+    "thm:sampling-test"
+  ]
+}

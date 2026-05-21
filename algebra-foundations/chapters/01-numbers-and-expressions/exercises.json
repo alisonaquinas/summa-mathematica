@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:numbers-and-expressions-concept",
+      "difficulty": "routine",
+      "originality_signature": "numbers-and-expressions-concept-original",
+      "solution_anchor": "sol:numbers-and-expressions-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:numbers-and-expressions-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "numbers-and-expressions-synthesis-original",
+      "solution_anchor": "sol:numbers-and-expressions-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:numbers-and-expressions-concept",
+      "exercise_anchor": "exr:numbers-and-expressions-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:numbers-and-expressions-synthesis",
+      "exercise_anchor": "exr:numbers-and-expressions-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

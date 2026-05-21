@@ -1,0 +1,19 @@
+{
+  "chapter": "09-eigenvalues",
+  "definitions": [
+    {
+      "id": "def:eigenvalues",
+      "term": "Eigenvalues"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:eigenvalues-test",
+      "term": "Eigenvalues Test"
+    }
+  ],
+  "exports": [
+    "def:eigenvalues",
+    "thm:eigenvalues-test"
+  ]
+}

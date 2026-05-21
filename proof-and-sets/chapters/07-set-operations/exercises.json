@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:set-operations-concept",
+      "difficulty": "routine",
+      "originality_signature": "set-operations-concept-original",
+      "solution_anchor": "sol:set-operations-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:set-operations-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "set-operations-synthesis-original",
+      "solution_anchor": "sol:set-operations-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:set-operations-concept",
+      "exercise_anchor": "exr:set-operations-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:set-operations-synthesis",
+      "exercise_anchor": "exr:set-operations-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

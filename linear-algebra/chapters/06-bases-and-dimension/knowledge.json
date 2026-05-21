@@ -1,0 +1,19 @@
+{
+  "chapter": "06-bases-and-dimension",
+  "definitions": [
+    {
+      "id": "def:bases-and-dimension",
+      "term": "Bases And Dimension"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:bases-and-dimension-test",
+      "term": "Bases And Dimension Test"
+    }
+  ],
+  "exports": [
+    "def:bases-and-dimension",
+    "thm:bases-and-dimension-test"
+  ]
+}

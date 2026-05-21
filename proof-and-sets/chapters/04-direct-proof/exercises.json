@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:direct-proof-concept",
+      "difficulty": "routine",
+      "originality_signature": "direct-proof-concept-original",
+      "solution_anchor": "sol:direct-proof-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:direct-proof-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "direct-proof-synthesis-original",
+      "solution_anchor": "sol:direct-proof-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:direct-proof-concept",
+      "exercise_anchor": "exr:direct-proof-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:direct-proof-synthesis",
+      "exercise_anchor": "exr:direct-proof-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

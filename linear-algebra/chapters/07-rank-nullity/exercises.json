@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:rank-nullity-concept",
+      "difficulty": "routine",
+      "originality_signature": "rank-nullity-concept-original",
+      "solution_anchor": "sol:rank-nullity-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:rank-nullity-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "rank-nullity-synthesis-original",
+      "solution_anchor": "sol:rank-nullity-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:rank-nullity-concept",
+      "exercise_anchor": "exr:rank-nullity-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:rank-nullity-synthesis",
+      "exercise_anchor": "exr:rank-nullity-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

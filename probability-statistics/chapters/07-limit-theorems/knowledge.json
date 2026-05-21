@@ -1,0 +1,19 @@
+{
+  "chapter": "07-limit-theorems",
+  "definitions": [
+    {
+      "id": "def:limit-theorems",
+      "term": "Limit Theorems"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:limit-theorems-test",
+      "term": "Limit Theorems Test"
+    }
+  ],
+  "exports": [
+    "def:limit-theorems",
+    "thm:limit-theorems-test"
+  ]
+}

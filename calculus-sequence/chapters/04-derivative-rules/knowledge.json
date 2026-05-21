@@ -1,0 +1,19 @@
+{
+  "chapter": "04-derivative-rules",
+  "definitions": [
+    {
+      "id": "def:derivative-rules",
+      "term": "Derivative Rules"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:derivative-rules-test",
+      "term": "Derivative Rules Test"
+    }
+  ],
+  "exports": [
+    "def:derivative-rules",
+    "thm:derivative-rules-test"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "chapter": "10-counting-and-cardinality",
+  "definitions": [
+    {
+      "id": "def:counting-and-cardinality",
+      "term": "Counting And Cardinality"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:counting-and-cardinality-test",
+      "term": "Counting And Cardinality Test"
+    }
+  ],
+  "exports": [
+    "def:counting-and-cardinality",
+    "thm:counting-and-cardinality-test"
+  ]
+}

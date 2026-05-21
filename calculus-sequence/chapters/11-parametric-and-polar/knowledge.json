@@ -1,0 +1,19 @@
+{
+  "chapter": "11-parametric-and-polar",
+  "definitions": [
+    {
+      "id": "def:parametric-and-polar",
+      "term": "Parametric And Polar"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:parametric-and-polar-test",
+      "term": "Parametric And Polar Test"
+    }
+  ],
+  "exports": [
+    "def:parametric-and-polar",
+    "thm:parametric-and-polar-test"
+  ]
+}

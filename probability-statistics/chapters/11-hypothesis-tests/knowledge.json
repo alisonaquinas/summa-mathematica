@@ -1,0 +1,19 @@
+{
+  "chapter": "11-hypothesis-tests",
+  "definitions": [
+    {
+      "id": "def:hypothesis-tests",
+      "term": "Hypothesis Tests"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:hypothesis-tests-test",
+      "term": "Hypothesis Tests Test"
+    }
+  ],
+  "exports": [
+    "def:hypothesis-tests",
+    "thm:hypothesis-tests-test"
+  ]
+}

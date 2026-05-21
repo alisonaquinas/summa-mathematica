@@ -1,0 +1,185 @@
+{
+  "book": "calculus-sequence",
+  "exports": [
+    {
+      "anchor": "def:change-and-limits",
+      "chapter": "01-change-and-limits",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:change-and-limits-test",
+      "chapter": "01-change-and-limits",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:continuity",
+      "chapter": "02-continuity",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:continuity-test",
+      "chapter": "02-continuity",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:derivative-meaning",
+      "chapter": "03-derivative-meaning",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:derivative-meaning-test",
+      "chapter": "03-derivative-meaning",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:derivative-rules",
+      "chapter": "04-derivative-rules",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:derivative-rules-test",
+      "chapter": "04-derivative-rules",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:applications-of-derivatives",
+      "chapter": "05-applications-of-derivatives",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:applications-of-derivatives-test",
+      "chapter": "05-applications-of-derivatives",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:integral-meaning",
+      "chapter": "06-integral-meaning",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:integral-meaning-test",
+      "chapter": "06-integral-meaning",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:integral-techniques",
+      "chapter": "07-integral-techniques",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:integral-techniques-test",
+      "chapter": "07-integral-techniques",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:applications-of-integrals",
+      "chapter": "08-applications-of-integrals",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:applications-of-integrals-test",
+      "chapter": "08-applications-of-integrals",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:sequences-and-series",
+      "chapter": "09-sequences-and-series",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:sequences-and-series-test",
+      "chapter": "09-sequences-and-series",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:power-series",
+      "chapter": "10-power-series",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:power-series-test",
+      "chapter": "10-power-series",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:parametric-and-polar",
+      "chapter": "11-parametric-and-polar",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:parametric-and-polar-test",
+      "chapter": "11-parametric-and-polar",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:vectors-and-space",
+      "chapter": "12-vectors-and-space",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:vectors-and-space-test",
+      "chapter": "12-vectors-and-space",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:partial-derivatives",
+      "chapter": "13-partial-derivatives",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:partial-derivatives-test",
+      "chapter": "13-partial-derivatives",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:multiple-integrals",
+      "chapter": "14-multiple-integrals",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:multiple-integrals-test",
+      "chapter": "14-multiple-integrals",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:vector-fields",
+      "chapter": "15-vector-fields",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:vector-fields-test",
+      "chapter": "15-vector-fields",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:line-integrals",
+      "chapter": "16-line-integrals",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:line-integrals-test",
+      "chapter": "16-line-integrals",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:surface-integrals",
+      "chapter": "17-surface-integrals",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:surface-integrals-test",
+      "chapter": "17-surface-integrals",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:calculus-synthesis",
+      "chapter": "18-calculus-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:calculus-synthesis-test",
+      "chapter": "18-calculus-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

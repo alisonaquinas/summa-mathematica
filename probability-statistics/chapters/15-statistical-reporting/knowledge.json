@@ -1,0 +1,19 @@
+{
+  "chapter": "15-statistical-reporting",
+  "definitions": [
+    {
+      "id": "def:statistical-reporting",
+      "term": "Statistical Reporting"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:statistical-reporting-test",
+      "term": "Statistical Reporting Test"
+    }
+  ],
+  "exports": [
+    "def:statistical-reporting",
+    "thm:statistical-reporting-test"
+  ]
+}

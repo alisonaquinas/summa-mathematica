@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:parametric-and-polar-concept",
+      "difficulty": "routine",
+      "originality_signature": "parametric-and-polar-concept-original",
+      "solution_anchor": "sol:parametric-and-polar-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:parametric-and-polar-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "parametric-and-polar-synthesis-original",
+      "solution_anchor": "sol:parametric-and-polar-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:parametric-and-polar-concept",
+      "exercise_anchor": "exr:parametric-and-polar-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:parametric-and-polar-synthesis",
+      "exercise_anchor": "exr:parametric-and-polar-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

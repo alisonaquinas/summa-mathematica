@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:matrix-algebra-concept",
+      "difficulty": "routine",
+      "originality_signature": "matrix-algebra-concept-original",
+      "solution_anchor": "sol:matrix-algebra-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:matrix-algebra-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "matrix-algebra-synthesis-original",
+      "solution_anchor": "sol:matrix-algebra-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:matrix-algebra-concept",
+      "exercise_anchor": "exr:matrix-algebra-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:matrix-algebra-synthesis",
+      "exercise_anchor": "exr:matrix-algebra-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

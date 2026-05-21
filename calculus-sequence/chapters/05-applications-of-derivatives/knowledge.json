@@ -1,0 +1,19 @@
+{
+  "chapter": "05-applications-of-derivatives",
+  "definitions": [
+    {
+      "id": "def:applications-of-derivatives",
+      "term": "Applications Of Derivatives"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:applications-of-derivatives-test",
+      "term": "Applications Of Derivatives Test"
+    }
+  ],
+  "exports": [
+    "def:applications-of-derivatives",
+    "thm:applications-of-derivatives-test"
+  ]
+}

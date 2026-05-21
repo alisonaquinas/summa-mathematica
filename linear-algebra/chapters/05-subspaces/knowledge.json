@@ -1,0 +1,19 @@
+{
+  "chapter": "05-subspaces",
+  "definitions": [
+    {
+      "id": "def:subspaces",
+      "term": "Subspaces"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:subspaces-test",
+      "term": "Subspaces Test"
+    }
+  ],
+  "exports": [
+    "def:subspaces",
+    "thm:subspaces-test"
+  ]
+}

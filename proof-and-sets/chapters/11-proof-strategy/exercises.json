@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:proof-strategy-concept",
+      "difficulty": "routine",
+      "originality_signature": "proof-strategy-concept-original",
+      "solution_anchor": "sol:proof-strategy-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:proof-strategy-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "proof-strategy-synthesis-original",
+      "solution_anchor": "sol:proof-strategy-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:proof-strategy-concept",
+      "exercise_anchor": "exr:proof-strategy-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:proof-strategy-synthesis",
+      "exercise_anchor": "exr:proof-strategy-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

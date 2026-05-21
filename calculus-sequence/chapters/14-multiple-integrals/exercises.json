@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:multiple-integrals-concept",
+      "difficulty": "routine",
+      "originality_signature": "multiple-integrals-concept-original",
+      "solution_anchor": "sol:multiple-integrals-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:multiple-integrals-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "multiple-integrals-synthesis-original",
+      "solution_anchor": "sol:multiple-integrals-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:multiple-integrals-concept",
+      "exercise_anchor": "exr:multiple-integrals-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:multiple-integrals-synthesis",
+      "exercise_anchor": "exr:multiple-integrals-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

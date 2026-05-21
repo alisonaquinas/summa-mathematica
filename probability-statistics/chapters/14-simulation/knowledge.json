@@ -1,0 +1,19 @@
+{
+  "chapter": "14-simulation",
+  "definitions": [
+    {
+      "id": "def:simulation",
+      "term": "Simulation"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:simulation-test",
+      "term": "Simulation Test"
+    }
+  ],
+  "exports": [
+    "def:simulation",
+    "thm:simulation-test"
+  ]
+}

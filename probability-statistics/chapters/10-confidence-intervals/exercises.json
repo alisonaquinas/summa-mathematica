@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:confidence-intervals-concept",
+      "difficulty": "routine",
+      "originality_signature": "confidence-intervals-concept-original",
+      "solution_anchor": "sol:confidence-intervals-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:confidence-intervals-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "confidence-intervals-synthesis-original",
+      "solution_anchor": "sol:confidence-intervals-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:confidence-intervals-concept",
+      "exercise_anchor": "exr:confidence-intervals-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:confidence-intervals-synthesis",
+      "exercise_anchor": "exr:confidence-intervals-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

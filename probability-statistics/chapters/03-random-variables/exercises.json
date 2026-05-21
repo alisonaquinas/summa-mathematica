@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:random-variables-concept",
+      "difficulty": "routine",
+      "originality_signature": "random-variables-concept-original",
+      "solution_anchor": "sol:random-variables-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:random-variables-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "random-variables-synthesis-original",
+      "solution_anchor": "sol:random-variables-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:random-variables-concept",
+      "exercise_anchor": "exr:random-variables-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:random-variables-synthesis",
+      "exercise_anchor": "exr:random-variables-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

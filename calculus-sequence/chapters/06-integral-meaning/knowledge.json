@@ -1,0 +1,19 @@
+{
+  "chapter": "06-integral-meaning",
+  "definitions": [
+    {
+      "id": "def:integral-meaning",
+      "term": "Integral Meaning"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:integral-meaning-test",
+      "term": "Integral Meaning Test"
+    }
+  ],
+  "exports": [
+    "def:integral-meaning",
+    "thm:integral-meaning-test"
+  ]
+}

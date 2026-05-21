@@ -1,0 +1,19 @@
+{
+  "chapter": "12-differential-equations-synthesis",
+  "definitions": [
+    {
+      "id": "def:differential-equations-synthesis",
+      "term": "Differential Equations Synthesis"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:differential-equations-synthesis-test",
+      "term": "Differential Equations Synthesis Test"
+    }
+  ],
+  "exports": [
+    "def:differential-equations-synthesis",
+    "thm:differential-equations-synthesis-test"
+  ]
+}

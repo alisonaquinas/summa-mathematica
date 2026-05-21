@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:laplace-transform-concept",
+      "difficulty": "routine",
+      "originality_signature": "laplace-transform-concept-original",
+      "solution_anchor": "sol:laplace-transform-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:laplace-transform-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "laplace-transform-synthesis-original",
+      "solution_anchor": "sol:laplace-transform-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:laplace-transform-concept",
+      "exercise_anchor": "exr:laplace-transform-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:laplace-transform-synthesis",
+      "exercise_anchor": "exr:laplace-transform-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

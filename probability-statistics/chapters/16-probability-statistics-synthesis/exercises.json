@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:probability-statistics-synthesis-concept",
+      "difficulty": "routine",
+      "originality_signature": "probability-statistics-synthesis-concept-original",
+      "solution_anchor": "sol:probability-statistics-synthesis-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:probability-statistics-synthesis-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "probability-statistics-synthesis-synthesis-original",
+      "solution_anchor": "sol:probability-statistics-synthesis-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:probability-statistics-synthesis-concept",
+      "exercise_anchor": "exr:probability-statistics-synthesis-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:probability-statistics-synthesis-synthesis",
+      "exercise_anchor": "exr:probability-statistics-synthesis-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

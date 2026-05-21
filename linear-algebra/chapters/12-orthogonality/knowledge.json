@@ -1,0 +1,19 @@
+{
+  "chapter": "12-orthogonality",
+  "definitions": [
+    {
+      "id": "def:orthogonality",
+      "term": "Orthogonality"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:orthogonality-test",
+      "term": "Orthogonality Test"
+    }
+  ],
+  "exports": [
+    "def:orthogonality",
+    "thm:orthogonality-test"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:diagonalization-concept",
+      "difficulty": "routine",
+      "originality_signature": "diagonalization-concept-original",
+      "solution_anchor": "sol:diagonalization-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:diagonalization-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "diagonalization-synthesis-original",
+      "solution_anchor": "sol:diagonalization-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:diagonalization-concept",
+      "exercise_anchor": "exr:diagonalization-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:diagonalization-synthesis",
+      "exercise_anchor": "exr:diagonalization-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

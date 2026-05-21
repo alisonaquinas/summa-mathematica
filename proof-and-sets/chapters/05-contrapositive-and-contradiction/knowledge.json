@@ -1,0 +1,19 @@
+{
+  "chapter": "05-contrapositive-and-contradiction",
+  "definitions": [
+    {
+      "id": "def:contrapositive-and-contradiction",
+      "term": "Contrapositive And Contradiction"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:contrapositive-and-contradiction-test",
+      "term": "Contrapositive And Contradiction Test"
+    }
+  ],
+  "exports": [
+    "def:contrapositive-and-contradiction",
+    "thm:contrapositive-and-contradiction-test"
+  ]
+}

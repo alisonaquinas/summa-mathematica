@@ -1,0 +1,19 @@
+{
+  "chapter": "02-systems-and-elimination",
+  "definitions": [
+    {
+      "id": "def:systems-and-elimination",
+      "term": "Systems And Elimination"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:systems-and-elimination-test",
+      "term": "Systems And Elimination Test"
+    }
+  ],
+  "exports": [
+    "def:systems-and-elimination",
+    "thm:systems-and-elimination-test"
+  ]
+}

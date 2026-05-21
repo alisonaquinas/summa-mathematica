@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:functions-and-graphs-concept",
+      "difficulty": "routine",
+      "originality_signature": "functions-and-graphs-concept-original",
+      "solution_anchor": "sol:functions-and-graphs-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:functions-and-graphs-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "functions-and-graphs-synthesis-original",
+      "solution_anchor": "sol:functions-and-graphs-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:functions-and-graphs-concept",
+      "exercise_anchor": "exr:functions-and-graphs-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:functions-and-graphs-synthesis",
+      "exercise_anchor": "exr:functions-and-graphs-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

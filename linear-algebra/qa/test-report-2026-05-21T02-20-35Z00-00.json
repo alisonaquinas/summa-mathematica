@@ -1,0 +1,75 @@
+{
+  "book": "linear-algebra",
+  "timestamp": "2026-05-21T02:20:35+00:00",
+  "overall_pass": true,
+  "gates": {
+    "A": [
+      {
+        "gate": "A:markdownlint",
+        "status": "skip",
+        "note": "markdownlint-cli2 not available (npx probe failed); skipped",
+        "output": ""
+      },
+      {
+        "gate": "A:validate_manifest",
+        "status": "pass",
+        "note": "",
+        "output": "# Book manifest validation\n\n- book: C:\\Users\\aaqui\\math-student-skills\\summa-mathematica\\linear-algebra\n- issues: 0\n\nAll checks passed.\n"
+      },
+      {
+        "gate": "A:lint_cross_refs",
+        "status": "pass",
+        "note": "",
+        "output": "lint_cross_refs: all checks passed\n"
+      },
+      {
+        "gate": "A:build_figures",
+        "status": "pass",
+        "note": "",
+        "output": "# build_figures\n- book: C:\\Users\\aaqui\\math-student-skills\\summa-mathematica\\linear-algebra\n- mode: check\n\n\n## Summary: 0 ok, 0 xfail, 0 error(s)\n"
+      },
+      {
+        "gate": "A:latex",
+        "status": "pass",
+        "note": "",
+        "output": "LaTeX balance: OK\n"
+      },
+      {
+        "gate": "A:coverage_matrix",
+        "status": "pass",
+        "note": "",
+        "output": "# Coverage matrix validation\n\n- book: C:\\Users\\aaqui\\math-student-skills\\summa-mathematica\\linear-algebra\n- issues: 0\n\nAll checks passed.\n"
+      },
+      {
+        "gate": "A:exercises",
+        "status": "pass",
+        "note": "",
+        "output": "# Exercise validation\n\n- book: C:\\Users\\aaqui\\math-student-skills\\summa-mathematica\\linear-algebra\n- issues: 0\n\nAll checks passed.\n"
+      }
+    ],
+    "D": {
+      "gate": "D",
+      "status": "pass",
+      "note": "",
+      "output": "## Tier A n-gram\n# Originality report\n\n**Book:** `linear-algebra`\n\n**Result: PASS** — no n-gram matches found.\n\n## Tier B examples\n# Example originality report (Tier-B)\n\n**Book:** `linear-algebra`\n\n**Result: PASS** — no example signature overlaps found.\n"
+    },
+    "E": {
+      "gate": "E",
+      "status": "pass",
+      "note": "",
+      "output": "# Source coverage report\n\n- book: linear-algebra\n- issues: 0\n\n| source | listed in book? | referenced by chapters | load-bearing covered? |\n|--------|----------------|----------------------|----------------------|\n| linear-algebra-repo-derived | yes | yes | n/a |\n\n## Warnings\n- WARNING: no source-notes file found for family 'summa-linear-algebra' (expected summa-linear-algebra-source-notes.md); skipping load-bearing check\n\nAll checks passed.\n\nWARNING: no source-notes file found for family 'summa-linear-algebra' (expected summa-linear-algebra-source-notes.md); skipping load-bearing check\n"
+    },
+    "STYLE": {
+      "gate": "STYLE",
+      "status": "pass",
+      "note": "",
+      "output": "# Aquinas style validation\n\n- book: C:\\Users\\aaqui\\math-student-skills\\summa-mathematica\\linear-algebra\n- issues: 0\n\nAll checks passed.\n"
+    },
+    "REPLACEMENT": {
+      "gate": "REPLACEMENT",
+      "status": "pass",
+      "note": "",
+      "output": "# Replacement audit\n\n- book: linear-algebra\n- issues: 0\n\nAll replacement audit checks passed.\n"
+    }
+  }
+}

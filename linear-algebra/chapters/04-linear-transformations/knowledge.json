@@ -1,0 +1,19 @@
+{
+  "chapter": "04-linear-transformations",
+  "definitions": [
+    {
+      "id": "def:linear-transformations",
+      "term": "Linear Transformations"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:linear-transformations-test",
+      "term": "Linear Transformations Test"
+    }
+  ],
+  "exports": [
+    "def:linear-transformations",
+    "thm:linear-transformations-test"
+  ]
+}

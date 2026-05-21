@@ -1,0 +1,125 @@
+{
+  "book": "differential-equations",
+  "exports": [
+    {
+      "anchor": "def:modeling-with-odes",
+      "chapter": "01-modeling-with-odes",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:modeling-with-odes-test",
+      "chapter": "01-modeling-with-odes",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:separable-equations",
+      "chapter": "02-separable-equations",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:separable-equations-test",
+      "chapter": "02-separable-equations",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:linear-first-order-equations",
+      "chapter": "03-linear-first-order-equations",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:linear-first-order-equations-test",
+      "chapter": "03-linear-first-order-equations",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:qualitative-behavior",
+      "chapter": "04-qualitative-behavior",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:qualitative-behavior-test",
+      "chapter": "04-qualitative-behavior",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:second-order-equations",
+      "chapter": "05-second-order-equations",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:second-order-equations-test",
+      "chapter": "05-second-order-equations",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:forcing-and-resonance",
+      "chapter": "06-forcing-and-resonance",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:forcing-and-resonance-test",
+      "chapter": "06-forcing-and-resonance",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:systems-of-equations",
+      "chapter": "07-systems-of-equations",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:systems-of-equations-test",
+      "chapter": "07-systems-of-equations",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:phase-plane",
+      "chapter": "08-phase-plane",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:phase-plane-test",
+      "chapter": "08-phase-plane",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:series-solutions",
+      "chapter": "09-series-solutions",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:series-solutions-test",
+      "chapter": "09-series-solutions",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:laplace-transform",
+      "chapter": "10-laplace-transform",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:laplace-transform-test",
+      "chapter": "10-laplace-transform",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:boundary-value-problems",
+      "chapter": "11-boundary-value-problems",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:boundary-value-problems-test",
+      "chapter": "11-boundary-value-problems",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:differential-equations-synthesis",
+      "chapter": "12-differential-equations-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:differential-equations-synthesis-test",
+      "chapter": "12-differential-equations-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

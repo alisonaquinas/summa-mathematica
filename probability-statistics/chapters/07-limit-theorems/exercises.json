@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:limit-theorems-concept",
+      "difficulty": "routine",
+      "originality_signature": "limit-theorems-concept-original",
+      "solution_anchor": "sol:limit-theorems-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:limit-theorems-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "limit-theorems-synthesis-original",
+      "solution_anchor": "sol:limit-theorems-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:limit-theorems-concept",
+      "exercise_anchor": "exr:limit-theorems-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:limit-theorems-synthesis",
+      "exercise_anchor": "exr:limit-theorems-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

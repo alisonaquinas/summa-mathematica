@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:sequences-and-series-concept",
+      "difficulty": "routine",
+      "originality_signature": "sequences-and-series-concept-original",
+      "solution_anchor": "sol:sequences-and-series-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:sequences-and-series-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "sequences-and-series-synthesis-original",
+      "solution_anchor": "sol:sequences-and-series-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:sequences-and-series-concept",
+      "exercise_anchor": "exr:sequences-and-series-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:sequences-and-series-synthesis",
+      "exercise_anchor": "exr:sequences-and-series-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

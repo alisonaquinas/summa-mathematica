@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:linear-first-order-equations-concept",
+      "difficulty": "routine",
+      "originality_signature": "linear-first-order-equations-concept-original",
+      "solution_anchor": "sol:linear-first-order-equations-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:linear-first-order-equations-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "linear-first-order-equations-synthesis-original",
+      "solution_anchor": "sol:linear-first-order-equations-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:linear-first-order-equations-concept",
+      "exercise_anchor": "exr:linear-first-order-equations-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:linear-first-order-equations-synthesis",
+      "exercise_anchor": "exr:linear-first-order-equations-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

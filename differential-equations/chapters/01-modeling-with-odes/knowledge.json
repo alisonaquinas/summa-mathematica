@@ -1,0 +1,19 @@
+{
+  "chapter": "01-modeling-with-odes",
+  "definitions": [
+    {
+      "id": "def:modeling-with-odes",
+      "term": "Modeling With Odes"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:modeling-with-odes-test",
+      "term": "Modeling With Odes Test"
+    }
+  ],
+  "exports": [
+    "def:modeling-with-odes",
+    "thm:modeling-with-odes-test"
+  ]
+}

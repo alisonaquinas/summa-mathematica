@@ -1,0 +1,19 @@
+{
+  "chapter": "10-power-series",
+  "definitions": [
+    {
+      "id": "def:power-series",
+      "term": "Power Series"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:power-series-test",
+      "term": "Power Series Test"
+    }
+  ],
+  "exports": [
+    "def:power-series",
+    "thm:power-series-test"
+  ]
+}

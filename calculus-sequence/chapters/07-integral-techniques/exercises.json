@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:integral-techniques-concept",
+      "difficulty": "routine",
+      "originality_signature": "integral-techniques-concept-original",
+      "solution_anchor": "sol:integral-techniques-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:integral-techniques-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "integral-techniques-synthesis-original",
+      "solution_anchor": "sol:integral-techniques-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:integral-techniques-concept",
+      "exercise_anchor": "exr:integral-techniques-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:integral-techniques-synthesis",
+      "exercise_anchor": "exr:integral-techniques-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "chapter": "08-determinants",
+  "definitions": [
+    {
+      "id": "def:determinants",
+      "term": "Determinants"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:determinants-test",
+      "term": "Determinants Test"
+    }
+  ],
+  "exports": [
+    "def:determinants",
+    "thm:determinants-test"
+  ]
+}

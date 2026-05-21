@@ -1,0 +1,19 @@
+{
+  "chapter": "09-series-solutions",
+  "definitions": [
+    {
+      "id": "def:series-solutions",
+      "term": "Series Solutions"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:series-solutions-test",
+      "term": "Series Solutions Test"
+    }
+  ],
+  "exports": [
+    "def:series-solutions",
+    "thm:series-solutions-test"
+  ]
+}

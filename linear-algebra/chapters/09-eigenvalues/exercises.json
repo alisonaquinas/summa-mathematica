@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:eigenvalues-concept",
+      "difficulty": "routine",
+      "originality_signature": "eigenvalues-concept-original",
+      "solution_anchor": "sol:eigenvalues-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:eigenvalues-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "eigenvalues-synthesis-original",
+      "solution_anchor": "sol:eigenvalues-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:eigenvalues-concept",
+      "exercise_anchor": "exr:eigenvalues-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:eigenvalues-synthesis",
+      "exercise_anchor": "exr:eigenvalues-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

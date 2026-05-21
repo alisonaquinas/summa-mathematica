@@ -1,0 +1,145 @@
+{
+  "book": "algebra-foundations",
+  "exports": [
+    {
+      "anchor": "def:numbers-and-expressions",
+      "chapter": "01-numbers-and-expressions",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:numbers-and-expressions-test",
+      "chapter": "01-numbers-and-expressions",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:linear-equations",
+      "chapter": "02-linear-equations",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:linear-equations-test",
+      "chapter": "02-linear-equations",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:inequalities-and-intervals",
+      "chapter": "03-inequalities-and-intervals",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:inequalities-and-intervals-test",
+      "chapter": "03-inequalities-and-intervals",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:functions-and-graphs",
+      "chapter": "04-functions-and-graphs",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:functions-and-graphs-test",
+      "chapter": "04-functions-and-graphs",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:linear-models",
+      "chapter": "05-linear-models",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:linear-models-test",
+      "chapter": "05-linear-models",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:quadratic-structure",
+      "chapter": "06-quadratic-structure",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:quadratic-structure-test",
+      "chapter": "06-quadratic-structure",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:polynomials",
+      "chapter": "07-polynomials",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:polynomials-test",
+      "chapter": "07-polynomials",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:rational-expressions",
+      "chapter": "08-rational-expressions",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:rational-expressions-test",
+      "chapter": "08-rational-expressions",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:radicals-and-exponents",
+      "chapter": "09-radicals-and-exponents",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:radicals-and-exponents-test",
+      "chapter": "09-radicals-and-exponents",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:exponential-models",
+      "chapter": "10-exponential-models",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:exponential-models-test",
+      "chapter": "10-exponential-models",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:logarithmic-models",
+      "chapter": "11-logarithmic-models",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:logarithmic-models-test",
+      "chapter": "11-logarithmic-models",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:systems-of-equations",
+      "chapter": "12-systems-of-equations",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:systems-of-equations-test",
+      "chapter": "12-systems-of-equations",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:sequences-and-series",
+      "chapter": "13-sequences-and-series",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:sequences-and-series-test",
+      "chapter": "13-sequences-and-series",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:algebraic-synthesis",
+      "chapter": "14-algebraic-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:algebraic-synthesis-test",
+      "chapter": "14-algebraic-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:sampling-concept",
+      "difficulty": "routine",
+      "originality_signature": "sampling-concept-original",
+      "solution_anchor": "sol:sampling-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:sampling-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "sampling-synthesis-original",
+      "solution_anchor": "sol:sampling-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:sampling-concept",
+      "exercise_anchor": "exr:sampling-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:sampling-synthesis",
+      "exercise_anchor": "exr:sampling-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

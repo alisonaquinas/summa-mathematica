@@ -1,0 +1,19 @@
+{
+  "chapter": "10-exponential-models",
+  "definitions": [
+    {
+      "id": "def:exponential-models",
+      "term": "Exponential Models"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:exponential-models-test",
+      "term": "Exponential Models Test"
+    }
+  ],
+  "exports": [
+    "def:exponential-models",
+    "thm:exponential-models-test"
+  ]
+}

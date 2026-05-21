@@ -1,0 +1,19 @@
+{
+  "chapter": "02-continuity",
+  "definitions": [
+    {
+      "id": "def:continuity",
+      "term": "Continuity"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:continuity-test",
+      "term": "Continuity Test"
+    }
+  ],
+  "exports": [
+    "def:continuity",
+    "thm:continuity-test"
+  ]
+}

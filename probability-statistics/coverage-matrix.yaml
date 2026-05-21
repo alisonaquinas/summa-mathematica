@@ -1,0 +1,151 @@
+sources:
+- key: probability-statistics-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-sample-spaces
+  source: probability-statistics-repo-derived
+  source_note: Repo-derived source records the teaching intent for Sample Spaces.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-sample-spaces#def:sample-spaces
+  - 01-sample-spaces#thm:sample-spaces-test
+- id: topic-conditional-probability
+  source: probability-statistics-repo-derived
+  source_note: Repo-derived source records the teaching intent for Conditional Probability.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-conditional-probability#def:conditional-probability
+  - 02-conditional-probability#thm:conditional-probability-test
+- id: topic-random-variables
+  source: probability-statistics-repo-derived
+  source_note: Repo-derived source records the teaching intent for Random Variables.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-random-variables#def:random-variables
+  - 03-random-variables#thm:random-variables-test
+- id: topic-expectation-and-variance
+  source: probability-statistics-repo-derived
+  source_note: Repo-derived source records the teaching intent for Expectation And
+    Variance.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-expectation-and-variance#def:expectation-and-variance
+  - 04-expectation-and-variance#thm:expectation-and-variance-test
+- id: topic-common-distributions
+  source: probability-statistics-repo-derived
+  source_note: Repo-derived source records the teaching intent for Common Distributions.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-common-distributions#def:common-distributions
+  - 05-common-distributions#thm:common-distributions-test
+- id: topic-joint-distributions
+  source: probability-statistics-repo-derived
+  source_note: Repo-derived source records the teaching intent for Joint Distributions.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-joint-distributions#def:joint-distributions
+  - 06-joint-distributions#thm:joint-distributions-test
+- id: topic-limit-theorems
+  source: probability-statistics-repo-derived
+  source_note: Repo-derived source records the teaching intent for Limit Theorems.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-limit-theorems#def:limit-theorems
+  - 07-limit-theorems#thm:limit-theorems-test
+- id: topic-sampling
+  source: probability-statistics-repo-derived
+  source_note: Repo-derived source records the teaching intent for Sampling.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-sampling#def:sampling
+  - 08-sampling#thm:sampling-test
+- id: topic-estimation
+  source: probability-statistics-repo-derived
+  source_note: Repo-derived source records the teaching intent for Estimation.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-estimation#def:estimation
+  - 09-estimation#thm:estimation-test
+- id: topic-confidence-intervals
+  source: probability-statistics-repo-derived
+  source_note: Repo-derived source records the teaching intent for Confidence Intervals.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 10-confidence-intervals#def:confidence-intervals
+  - 10-confidence-intervals#thm:confidence-intervals-test
+- id: topic-hypothesis-tests
+  source: probability-statistics-repo-derived
+  source_note: Repo-derived source records the teaching intent for Hypothesis Tests.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 11-hypothesis-tests#def:hypothesis-tests
+  - 11-hypothesis-tests#thm:hypothesis-tests-test
+- id: topic-regression
+  source: probability-statistics-repo-derived
+  source_note: Repo-derived source records the teaching intent for Regression.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 12-regression#def:regression
+  - 12-regression#thm:regression-test
+- id: topic-bayesian-updating
+  source: probability-statistics-repo-derived
+  source_note: Repo-derived source records the teaching intent for Bayesian Updating.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 13-bayesian-updating#def:bayesian-updating
+  - 13-bayesian-updating#thm:bayesian-updating-test
+- id: topic-simulation
+  source: probability-statistics-repo-derived
+  source_note: Repo-derived source records the teaching intent for Simulation.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 14-simulation#def:simulation
+  - 14-simulation#thm:simulation-test
+- id: topic-statistical-reporting
+  source: probability-statistics-repo-derived
+  source_note: Repo-derived source records the teaching intent for Statistical Reporting.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 15-statistical-reporting#def:statistical-reporting
+  - 15-statistical-reporting#thm:statistical-reporting-test
+- id: topic-probability-statistics-synthesis
+  source: probability-statistics-repo-derived
+  source_note: Repo-derived source records the teaching intent for Probability Statistics
+    Synthesis.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 16-probability-statistics-synthesis#def:probability-statistics-synthesis
+  - 16-probability-statistics-synthesis#thm:probability-statistics-synthesis-test

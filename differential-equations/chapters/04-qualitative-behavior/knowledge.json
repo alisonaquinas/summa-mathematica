@@ -1,0 +1,19 @@
+{
+  "chapter": "04-qualitative-behavior",
+  "definitions": [
+    {
+      "id": "def:qualitative-behavior",
+      "term": "Qualitative Behavior"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:qualitative-behavior-test",
+      "term": "Qualitative Behavior Test"
+    }
+  ],
+  "exports": [
+    "def:qualitative-behavior",
+    "thm:qualitative-behavior-test"
+  ]
+}

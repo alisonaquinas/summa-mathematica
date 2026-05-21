@@ -1,0 +1,19 @@
+{
+  "chapter": "15-vector-fields",
+  "definitions": [
+    {
+      "id": "def:vector-fields",
+      "term": "Vector Fields"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:vector-fields-test",
+      "term": "Vector Fields Test"
+    }
+  ],
+  "exports": [
+    "def:vector-fields",
+    "thm:vector-fields-test"
+  ]
+}

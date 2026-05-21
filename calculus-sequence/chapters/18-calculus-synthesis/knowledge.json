@@ -1,0 +1,19 @@
+{
+  "chapter": "18-calculus-synthesis",
+  "definitions": [
+    {
+      "id": "def:calculus-synthesis",
+      "term": "Calculus Synthesis"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:calculus-synthesis-test",
+      "term": "Calculus Synthesis Test"
+    }
+  ],
+  "exports": [
+    "def:calculus-synthesis",
+    "thm:calculus-synthesis-test"
+  ]
+}

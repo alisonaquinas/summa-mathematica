@@ -1,0 +1,19 @@
+{
+  "chapter": "03-derivative-meaning",
+  "definitions": [
+    {
+      "id": "def:derivative-meaning",
+      "term": "Derivative Meaning"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:derivative-meaning-test",
+      "term": "Derivative Meaning Test"
+    }
+  ],
+  "exports": [
+    "def:derivative-meaning",
+    "thm:derivative-meaning-test"
+  ]
+}

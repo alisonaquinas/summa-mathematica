@@ -1,0 +1,170 @@
+sources:
+- key: calculus-sequence-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-change-and-limits
+  source: calculus-sequence-repo-derived
+  source_note: Repo-derived source records the teaching intent for Change And Limits.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-change-and-limits#def:change-and-limits
+  - 01-change-and-limits#thm:change-and-limits-test
+- id: topic-continuity
+  source: calculus-sequence-repo-derived
+  source_note: Repo-derived source records the teaching intent for Continuity.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-continuity#def:continuity
+  - 02-continuity#thm:continuity-test
+- id: topic-derivative-meaning
+  source: calculus-sequence-repo-derived
+  source_note: Repo-derived source records the teaching intent for Derivative Meaning.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-derivative-meaning#def:derivative-meaning
+  - 03-derivative-meaning#thm:derivative-meaning-test
+- id: topic-derivative-rules
+  source: calculus-sequence-repo-derived
+  source_note: Repo-derived source records the teaching intent for Derivative Rules.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-derivative-rules#def:derivative-rules
+  - 04-derivative-rules#thm:derivative-rules-test
+- id: topic-applications-of-derivatives
+  source: calculus-sequence-repo-derived
+  source_note: Repo-derived source records the teaching intent for Applications Of
+    Derivatives.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-applications-of-derivatives#def:applications-of-derivatives
+  - 05-applications-of-derivatives#thm:applications-of-derivatives-test
+- id: topic-integral-meaning
+  source: calculus-sequence-repo-derived
+  source_note: Repo-derived source records the teaching intent for Integral Meaning.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-integral-meaning#def:integral-meaning
+  - 06-integral-meaning#thm:integral-meaning-test
+- id: topic-integral-techniques
+  source: calculus-sequence-repo-derived
+  source_note: Repo-derived source records the teaching intent for Integral Techniques.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-integral-techniques#def:integral-techniques
+  - 07-integral-techniques#thm:integral-techniques-test
+- id: topic-applications-of-integrals
+  source: calculus-sequence-repo-derived
+  source_note: Repo-derived source records the teaching intent for Applications Of
+    Integrals.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-applications-of-integrals#def:applications-of-integrals
+  - 08-applications-of-integrals#thm:applications-of-integrals-test
+- id: topic-sequences-and-series
+  source: calculus-sequence-repo-derived
+  source_note: Repo-derived source records the teaching intent for Sequences And Series.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-sequences-and-series#def:sequences-and-series
+  - 09-sequences-and-series#thm:sequences-and-series-test
+- id: topic-power-series
+  source: calculus-sequence-repo-derived
+  source_note: Repo-derived source records the teaching intent for Power Series.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 10-power-series#def:power-series
+  - 10-power-series#thm:power-series-test
+- id: topic-parametric-and-polar
+  source: calculus-sequence-repo-derived
+  source_note: Repo-derived source records the teaching intent for Parametric And
+    Polar.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 11-parametric-and-polar#def:parametric-and-polar
+  - 11-parametric-and-polar#thm:parametric-and-polar-test
+- id: topic-vectors-and-space
+  source: calculus-sequence-repo-derived
+  source_note: Repo-derived source records the teaching intent for Vectors And Space.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 12-vectors-and-space#def:vectors-and-space
+  - 12-vectors-and-space#thm:vectors-and-space-test
+- id: topic-partial-derivatives
+  source: calculus-sequence-repo-derived
+  source_note: Repo-derived source records the teaching intent for Partial Derivatives.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 13-partial-derivatives#def:partial-derivatives
+  - 13-partial-derivatives#thm:partial-derivatives-test
+- id: topic-multiple-integrals
+  source: calculus-sequence-repo-derived
+  source_note: Repo-derived source records the teaching intent for Multiple Integrals.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 14-multiple-integrals#def:multiple-integrals
+  - 14-multiple-integrals#thm:multiple-integrals-test
+- id: topic-vector-fields
+  source: calculus-sequence-repo-derived
+  source_note: Repo-derived source records the teaching intent for Vector Fields.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 15-vector-fields#def:vector-fields
+  - 15-vector-fields#thm:vector-fields-test
+- id: topic-line-integrals
+  source: calculus-sequence-repo-derived
+  source_note: Repo-derived source records the teaching intent for Line Integrals.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 16-line-integrals#def:line-integrals
+  - 16-line-integrals#thm:line-integrals-test
+- id: topic-surface-integrals
+  source: calculus-sequence-repo-derived
+  source_note: Repo-derived source records the teaching intent for Surface Integrals.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 17-surface-integrals#def:surface-integrals
+  - 17-surface-integrals#thm:surface-integrals-test
+- id: topic-calculus-synthesis
+  source: calculus-sequence-repo-derived
+  source_note: Repo-derived source records the teaching intent for Calculus Synthesis.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 18-calculus-synthesis#def:calculus-synthesis
+  - 18-calculus-synthesis#thm:calculus-synthesis-test

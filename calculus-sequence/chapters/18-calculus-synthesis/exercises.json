@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:calculus-synthesis-concept",
+      "difficulty": "routine",
+      "originality_signature": "calculus-synthesis-concept-original",
+      "solution_anchor": "sol:calculus-synthesis-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:calculus-synthesis-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "calculus-synthesis-synthesis-original",
+      "solution_anchor": "sol:calculus-synthesis-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:calculus-synthesis-concept",
+      "exercise_anchor": "exr:calculus-synthesis-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:calculus-synthesis-synthesis",
+      "exercise_anchor": "exr:calculus-synthesis-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "chapter": "06-induction",
+  "definitions": [
+    {
+      "id": "def:induction",
+      "term": "Induction"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:induction-test",
+      "term": "Induction Test"
+    }
+  ],
+  "exports": [
+    "def:induction",
+    "thm:induction-test"
+  ]
+}

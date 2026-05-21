@@ -1,0 +1,19 @@
+{
+  "chapter": "11-boundary-value-problems",
+  "definitions": [
+    {
+      "id": "def:boundary-value-problems",
+      "term": "Boundary Value Problems"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:boundary-value-problems-test",
+      "term": "Boundary Value Problems Test"
+    }
+  ],
+  "exports": [
+    "def:boundary-value-problems",
+    "thm:boundary-value-problems-test"
+  ]
+}

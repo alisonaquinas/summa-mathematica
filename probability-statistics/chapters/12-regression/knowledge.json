@@ -1,0 +1,19 @@
+{
+  "chapter": "12-regression",
+  "definitions": [
+    {
+      "id": "def:regression",
+      "term": "Regression"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:regression-test",
+      "term": "Regression Test"
+    }
+  ],
+  "exports": [
+    "def:regression",
+    "thm:regression-test"
+  ]
+}

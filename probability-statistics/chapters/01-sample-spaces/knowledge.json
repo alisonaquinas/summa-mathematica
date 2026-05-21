@@ -1,0 +1,19 @@
+{
+  "chapter": "01-sample-spaces",
+  "definitions": [
+    {
+      "id": "def:sample-spaces",
+      "term": "Sample Spaces"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:sample-spaces-test",
+      "term": "Sample Spaces Test"
+    }
+  ],
+  "exports": [
+    "def:sample-spaces",
+    "thm:sample-spaces-test"
+  ]
+}

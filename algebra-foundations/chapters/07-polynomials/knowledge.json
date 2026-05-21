@@ -1,0 +1,19 @@
+{
+  "chapter": "07-polynomials",
+  "definitions": [
+    {
+      "id": "def:polynomials",
+      "term": "Polynomials"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:polynomials-test",
+      "term": "Polynomials Test"
+    }
+  ],
+  "exports": [
+    "def:polynomials",
+    "thm:polynomials-test"
+  ]
+}

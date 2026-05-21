@@ -1,0 +1,19 @@
+{
+  "chapter": "08-phase-plane",
+  "definitions": [
+    {
+      "id": "def:phase-plane",
+      "term": "Phase Plane"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:phase-plane-test",
+      "term": "Phase Plane Test"
+    }
+  ],
+  "exports": [
+    "def:phase-plane",
+    "thm:phase-plane-test"
+  ]
+}

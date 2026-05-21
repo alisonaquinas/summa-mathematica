@@ -1,0 +1,19 @@
+{
+  "chapter": "10-laplace-transform",
+  "definitions": [
+    {
+      "id": "def:laplace-transform",
+      "term": "Laplace Transform"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:laplace-transform-test",
+      "term": "Laplace Transform Test"
+    }
+  ],
+  "exports": [
+    "def:laplace-transform",
+    "thm:laplace-transform-test"
+  ]
+}

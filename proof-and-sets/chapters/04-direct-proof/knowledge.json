@@ -1,0 +1,19 @@
+{
+  "chapter": "04-direct-proof",
+  "definitions": [
+    {
+      "id": "def:direct-proof",
+      "term": "Direct Proof"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:direct-proof-test",
+      "term": "Direct Proof Test"
+    }
+  ],
+  "exports": [
+    "def:direct-proof",
+    "thm:direct-proof-test"
+  ]
+}

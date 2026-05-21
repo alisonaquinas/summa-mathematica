@@ -1,0 +1,19 @@
+{
+  "chapter": "09-information-geometry",
+  "definitions": [
+    {
+      "id": "def:information-theory-information-geometry",
+      "term": "Information Geometry"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:information-theory-information-geometry-test",
+      "term": "Information Geometry Test"
+    }
+  ],
+  "exports": [
+    "def:information-theory-information-geometry",
+    "thm:information-theory-information-geometry-test"
+  ]
+}

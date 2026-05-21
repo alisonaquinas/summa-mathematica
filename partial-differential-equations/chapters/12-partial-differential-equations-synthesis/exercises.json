@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:partial-differential-equations-synthesis-concept",
+      "difficulty": "routine",
+      "originality_signature": "partial-differential-equations-synthesis-concept-original",
+      "solution_anchor": "sol:partial-differential-equations-synthesis-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:partial-differential-equations-synthesis-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "partial-differential-equations-synthesis-synthesis-original",
+      "solution_anchor": "sol:partial-differential-equations-synthesis-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:partial-differential-equations-synthesis-concept",
+      "exercise_anchor": "exr:partial-differential-equations-synthesis-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:partial-differential-equations-synthesis-synthesis",
+      "exercise_anchor": "exr:partial-differential-equations-synthesis-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

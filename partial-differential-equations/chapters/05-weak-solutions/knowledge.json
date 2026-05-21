@@ -1,0 +1,19 @@
+{
+  "chapter": "05-weak-solutions",
+  "definitions": [
+    {
+      "id": "def:partial-differential-equations-weak-solutions",
+      "term": "Weak Solutions"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:partial-differential-equations-weak-solutions-test",
+      "term": "Weak Solutions Test"
+    }
+  ],
+  "exports": [
+    "def:partial-differential-equations-weak-solutions",
+    "thm:partial-differential-equations-weak-solutions-test"
+  ]
+}

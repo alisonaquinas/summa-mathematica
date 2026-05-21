@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:matching-concept",
+      "difficulty": "routine",
+      "originality_signature": "matching-concept-original",
+      "solution_anchor": "sol:matching-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:matching-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "matching-synthesis-original",
+      "solution_anchor": "sol:matching-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:matching-concept",
+      "exercise_anchor": "exr:matching-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:matching-synthesis",
+      "exercise_anchor": "exr:matching-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "chapter": "04-feature-descriptors",
+  "definitions": [
+    {
+      "id": "def:computer-vision-feature-descriptors",
+      "term": "Feature Descriptors"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:computer-vision-feature-descriptors-test",
+      "term": "Feature Descriptors Test"
+    }
+  ],
+  "exports": [
+    "def:computer-vision-feature-descriptors",
+    "thm:computer-vision-feature-descriptors-test"
+  ]
+}

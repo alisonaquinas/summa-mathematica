@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:recurrence-relations-concept",
+      "difficulty": "routine",
+      "originality_signature": "recurrence-relations-concept-original",
+      "solution_anchor": "sol:recurrence-relations-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:recurrence-relations-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "recurrence-relations-synthesis-original",
+      "solution_anchor": "sol:recurrence-relations-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:recurrence-relations-concept",
+      "exercise_anchor": "exr:recurrence-relations-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:recurrence-relations-synthesis",
+      "exercise_anchor": "exr:recurrence-relations-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

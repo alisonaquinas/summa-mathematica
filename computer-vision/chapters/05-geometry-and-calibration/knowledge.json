@@ -1,0 +1,19 @@
+{
+  "chapter": "05-geometry-and-calibration",
+  "definitions": [
+    {
+      "id": "def:computer-vision-geometry-and-calibration",
+      "term": "Geometry And Calibration"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:computer-vision-geometry-and-calibration-test",
+      "term": "Geometry And Calibration Test"
+    }
+  ],
+  "exports": [
+    "def:computer-vision-geometry-and-calibration",
+    "thm:computer-vision-geometry-and-calibration-test"
+  ]
+}

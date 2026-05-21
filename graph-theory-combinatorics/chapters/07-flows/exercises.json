@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:flows-concept",
+      "difficulty": "routine",
+      "originality_signature": "flows-concept-original",
+      "solution_anchor": "sol:flows-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:flows-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "flows-synthesis-original",
+      "solution_anchor": "sol:flows-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:flows-concept",
+      "exercise_anchor": "exr:flows-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:flows-synthesis",
+      "exercise_anchor": "exr:flows-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

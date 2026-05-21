@@ -1,0 +1,19 @@
+{
+  "chapter": "05-duality",
+  "definitions": [
+    {
+      "id": "def:functional-analysis-duality",
+      "term": "Duality"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:functional-analysis-duality-test",
+      "term": "Duality Test"
+    }
+  ],
+  "exports": [
+    "def:functional-analysis-duality",
+    "thm:functional-analysis-duality-test"
+  ]
+}

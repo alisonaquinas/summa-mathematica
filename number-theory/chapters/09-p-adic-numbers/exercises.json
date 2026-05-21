@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:p-adic-numbers-concept",
+      "difficulty": "routine",
+      "originality_signature": "p-adic-numbers-concept-original",
+      "solution_anchor": "sol:p-adic-numbers-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:p-adic-numbers-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "p-adic-numbers-synthesis-original",
+      "solution_anchor": "sol:p-adic-numbers-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:p-adic-numbers-concept",
+      "exercise_anchor": "exr:p-adic-numbers-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:p-adic-numbers-synthesis",
+      "exercise_anchor": "exr:p-adic-numbers-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

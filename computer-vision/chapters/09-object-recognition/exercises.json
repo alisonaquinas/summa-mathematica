@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:object-recognition-concept",
+      "difficulty": "routine",
+      "originality_signature": "object-recognition-concept-original",
+      "solution_anchor": "sol:object-recognition-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:object-recognition-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "object-recognition-synthesis-original",
+      "solution_anchor": "sol:object-recognition-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:object-recognition-concept",
+      "exercise_anchor": "exr:object-recognition-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:object-recognition-synthesis",
+      "exercise_anchor": "exr:object-recognition-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

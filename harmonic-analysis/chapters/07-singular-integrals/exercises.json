@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:singular-integrals-concept",
+      "difficulty": "routine",
+      "originality_signature": "singular-integrals-concept-original",
+      "solution_anchor": "sol:singular-integrals-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:singular-integrals-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "singular-integrals-synthesis-original",
+      "solution_anchor": "sol:singular-integrals-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:singular-integrals-concept",
+      "exercise_anchor": "exr:singular-integrals-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:singular-integrals-synthesis",
+      "exercise_anchor": "exr:singular-integrals-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

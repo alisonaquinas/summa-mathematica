@@ -1,0 +1,19 @@
+{
+  "chapter": "09-sobolev-spaces",
+  "definitions": [
+    {
+      "id": "def:harmonic-analysis-sobolev-spaces",
+      "term": "Sobolev Spaces"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:harmonic-analysis-sobolev-spaces-test",
+      "term": "Sobolev Spaces Test"
+    }
+  ],
+  "exports": [
+    "def:harmonic-analysis-sobolev-spaces",
+    "thm:harmonic-analysis-sobolev-spaces-test"
+  ]
+}

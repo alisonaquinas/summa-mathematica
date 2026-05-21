@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:regularization-concept",
+      "difficulty": "routine",
+      "originality_signature": "regularization-concept-original",
+      "solution_anchor": "sol:regularization-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:regularization-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "regularization-synthesis-original",
+      "solution_anchor": "sol:regularization-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:regularization-concept",
+      "exercise_anchor": "exr:regularization-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:regularization-synthesis",
+      "exercise_anchor": "exr:regularization-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

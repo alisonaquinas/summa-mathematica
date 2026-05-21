@@ -1,0 +1,19 @@
+{
+  "chapter": "03-primes",
+  "definitions": [
+    {
+      "id": "def:number-theory-primes",
+      "term": "Primes"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:number-theory-primes-test",
+      "term": "Primes Test"
+    }
+  ],
+  "exports": [
+    "def:number-theory-primes",
+    "thm:number-theory-primes-test"
+  ]
+}

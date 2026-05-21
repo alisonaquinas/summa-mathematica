@@ -1,0 +1,19 @@
+{
+  "chapter": "02-heat-equation",
+  "definitions": [
+    {
+      "id": "def:partial-differential-equations-heat-equation",
+      "term": "Heat Equation"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:partial-differential-equations-heat-equation-test",
+      "term": "Heat Equation Test"
+    }
+  ],
+  "exports": [
+    "def:partial-differential-equations-heat-equation",
+    "thm:partial-differential-equations-heat-equation-test"
+  ]
+}

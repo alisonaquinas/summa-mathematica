@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:neural-networks-concept",
+      "difficulty": "routine",
+      "originality_signature": "neural-networks-concept-original",
+      "solution_anchor": "sol:neural-networks-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:neural-networks-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "neural-networks-synthesis-original",
+      "solution_anchor": "sol:neural-networks-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:neural-networks-concept",
+      "exercise_anchor": "exr:neural-networks-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:neural-networks-synthesis",
+      "exercise_anchor": "exr:neural-networks-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

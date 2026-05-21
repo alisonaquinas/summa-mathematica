@@ -1,0 +1,19 @@
+{
+  "chapter": "04-channel-capacity",
+  "definitions": [
+    {
+      "id": "def:information-theory-channel-capacity",
+      "term": "Channel Capacity"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:information-theory-channel-capacity-test",
+      "term": "Channel Capacity Test"
+    }
+  ],
+  "exports": [
+    "def:information-theory-channel-capacity",
+    "thm:information-theory-channel-capacity-test"
+  ]
+}

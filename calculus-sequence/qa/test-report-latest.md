@@ -1,6 +1,6 @@
 # Book test report — `calculus-sequence`
 
-**Generated:** 2026-05-21T02:25:13+00:00
+**Generated:** 2026-05-21T02:39:59+00:00
 
 ## Gate A (build/render)
 

@@ -1,0 +1,19 @@
+{
+  "chapter": "06-stereo",
+  "definitions": [
+    {
+      "id": "def:computer-vision-stereo",
+      "term": "Stereo"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:computer-vision-stereo-test",
+      "term": "Stereo Test"
+    }
+  ],
+  "exports": [
+    "def:computer-vision-stereo",
+    "thm:computer-vision-stereo-test"
+  ]
+}

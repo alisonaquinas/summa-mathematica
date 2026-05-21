@@ -1,0 +1,19 @@
+{
+  "chapter": "07-error-correcting-codes",
+  "definitions": [
+    {
+      "id": "def:information-theory-error-correcting-codes",
+      "term": "Error Correcting Codes"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:information-theory-error-correcting-codes-test",
+      "term": "Error Correcting Codes Test"
+    }
+  ],
+  "exports": [
+    "def:information-theory-error-correcting-codes",
+    "thm:information-theory-error-correcting-codes-test"
+  ]
+}

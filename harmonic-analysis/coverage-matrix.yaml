@@ -1,0 +1,115 @@
+sources:
+- key: harmonic-analysis-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-fourier-series
+  source: harmonic-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Fourier Series.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-fourier-series#def:harmonic-analysis-fourier-series
+  - 01-fourier-series#thm:harmonic-analysis-fourier-series-test
+- id: topic-fourier-transform
+  source: harmonic-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Fourier Transform.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-fourier-transform#def:harmonic-analysis-fourier-transform
+  - 02-fourier-transform#thm:harmonic-analysis-fourier-transform-test
+- id: topic-distributions
+  source: harmonic-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Distributions.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-distributions#def:harmonic-analysis-distributions
+  - 03-distributions#thm:harmonic-analysis-distributions-test
+- id: topic-convolution
+  source: harmonic-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Convolution.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-convolution#def:harmonic-analysis-convolution
+  - 04-convolution#thm:harmonic-analysis-convolution-test
+- id: topic-l2-methods
+  source: harmonic-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for L2 Methods.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-l2-methods#def:harmonic-analysis-l2-methods
+  - 05-l2-methods#thm:harmonic-analysis-l2-methods-test
+- id: topic-maximal-functions
+  source: harmonic-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Maximal Functions.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-maximal-functions#def:harmonic-analysis-maximal-functions
+  - 06-maximal-functions#thm:harmonic-analysis-maximal-functions-test
+- id: topic-singular-integrals
+  source: harmonic-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Singular Integrals.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-singular-integrals#def:harmonic-analysis-singular-integrals
+  - 07-singular-integrals#thm:harmonic-analysis-singular-integrals-test
+- id: topic-hilbert-transform
+  source: harmonic-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Hilbert Transform.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-hilbert-transform#def:harmonic-analysis-hilbert-transform
+  - 08-hilbert-transform#thm:harmonic-analysis-hilbert-transform-test
+- id: topic-sobolev-spaces
+  source: harmonic-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Sobolev Spaces.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-sobolev-spaces#def:harmonic-analysis-sobolev-spaces
+  - 09-sobolev-spaces#thm:harmonic-analysis-sobolev-spaces-test
+- id: topic-pde-applications
+  source: harmonic-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Pde Applications.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 10-pde-applications#def:harmonic-analysis-pde-applications
+  - 10-pde-applications#thm:harmonic-analysis-pde-applications-test
+- id: topic-abstract-harmonic-analysis
+  source: harmonic-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Abstract Harmonic
+    Analysis.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 11-abstract-harmonic-analysis#def:harmonic-analysis-abstract-harmonic-analysis
+  - 11-abstract-harmonic-analysis#thm:harmonic-analysis-abstract-harmonic-analysis-test
+- id: topic-harmonic-analysis-synthesis
+  source: harmonic-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Harmonic Analysis
+    Synthesis.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 12-harmonic-analysis-synthesis#def:harmonic-analysis-harmonic-analysis-synthesis
+  - 12-harmonic-analysis-synthesis#thm:harmonic-analysis-harmonic-analysis-synthesis-test

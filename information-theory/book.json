@@ -1,0 +1,84 @@
+{
+  "slug": "information-theory",
+  "title": "Information Theory",
+  "version": "1.0.0",
+  "scope_statement": "Replacement-quality Information Theory book generated for S3.",
+  "prerequisites": [
+    "proof-and-sets"
+  ],
+  "sources": [
+    "information-theory-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-entropy",
+      "title": "Entropy",
+      "status": "tested"
+    },
+    {
+      "id": "02-source-coding",
+      "title": "Source Coding",
+      "status": "tested"
+    },
+    {
+      "id": "03-channel-models",
+      "title": "Channel Models",
+      "status": "tested"
+    },
+    {
+      "id": "04-channel-capacity",
+      "title": "Channel Capacity",
+      "status": "tested"
+    },
+    {
+      "id": "05-mutual-information",
+      "title": "Mutual Information",
+      "status": "tested"
+    },
+    {
+      "id": "06-typicality",
+      "title": "Typicality",
+      "status": "tested"
+    },
+    {
+      "id": "07-error-correcting-codes",
+      "title": "Error Correcting Codes",
+      "status": "tested"
+    },
+    {
+      "id": "08-rate-distortion",
+      "title": "Rate Distortion",
+      "status": "tested"
+    },
+    {
+      "id": "09-information-geometry",
+      "title": "Information Geometry",
+      "status": "tested"
+    },
+    {
+      "id": "10-network-information",
+      "title": "Network Information",
+      "status": "tested"
+    },
+    {
+      "id": "11-statistical-learning-links",
+      "title": "Statistical Learning Links",
+      "status": "tested"
+    },
+    {
+      "id": "12-information-theory-synthesis",
+      "title": "Information Theory Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "tier_b_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Information Theory stands alone for its declared syllabus with clean-room prose and exercises."
+}

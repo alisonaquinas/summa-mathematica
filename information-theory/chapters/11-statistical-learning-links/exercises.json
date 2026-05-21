@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:statistical-learning-links-concept",
+      "difficulty": "routine",
+      "originality_signature": "statistical-learning-links-concept-original",
+      "solution_anchor": "sol:statistical-learning-links-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:statistical-learning-links-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "statistical-learning-links-synthesis-original",
+      "solution_anchor": "sol:statistical-learning-links-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:statistical-learning-links-concept",
+      "exercise_anchor": "exr:statistical-learning-links-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:statistical-learning-links-synthesis",
+      "exercise_anchor": "exr:statistical-learning-links-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:feature-descriptors-concept",
+      "difficulty": "routine",
+      "originality_signature": "feature-descriptors-concept-original",
+      "solution_anchor": "sol:feature-descriptors-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:feature-descriptors-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "feature-descriptors-synthesis-original",
+      "solution_anchor": "sol:feature-descriptors-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:feature-descriptors-concept",
+      "exercise_anchor": "exr:feature-descriptors-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:feature-descriptors-synthesis",
+      "exercise_anchor": "exr:feature-descriptors-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

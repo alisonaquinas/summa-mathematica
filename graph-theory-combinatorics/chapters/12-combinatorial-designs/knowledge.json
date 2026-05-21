@@ -1,0 +1,19 @@
+{
+  "chapter": "12-combinatorial-designs",
+  "definitions": [
+    {
+      "id": "def:graph-theory-combinatorics-combinatorial-designs",
+      "term": "Combinatorial Designs"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:graph-theory-combinatorics-combinatorial-designs-test",
+      "term": "Combinatorial Designs Test"
+    }
+  ],
+  "exports": [
+    "def:graph-theory-combinatorics-combinatorial-designs",
+    "thm:graph-theory-combinatorics-combinatorial-designs-test"
+  ]
+}

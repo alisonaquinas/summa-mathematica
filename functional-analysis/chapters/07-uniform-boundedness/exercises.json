@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:uniform-boundedness-concept",
+      "difficulty": "routine",
+      "originality_signature": "uniform-boundedness-concept-original",
+      "solution_anchor": "sol:uniform-boundedness-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:uniform-boundedness-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "uniform-boundedness-synthesis-original",
+      "solution_anchor": "sol:uniform-boundedness-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:uniform-boundedness-concept",
+      "exercise_anchor": "exr:uniform-boundedness-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:uniform-boundedness-synthesis",
+      "exercise_anchor": "exr:uniform-boundedness-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

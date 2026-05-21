@@ -1,0 +1,19 @@
+{
+  "chapter": "03-recurrence-relations",
+  "definitions": [
+    {
+      "id": "def:graph-theory-combinatorics-recurrence-relations",
+      "term": "Recurrence Relations"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:graph-theory-combinatorics-recurrence-relations-test",
+      "term": "Recurrence Relations Test"
+    }
+  ],
+  "exports": [
+    "def:graph-theory-combinatorics-recurrence-relations",
+    "thm:graph-theory-combinatorics-recurrence-relations-test"
+  ]
+}

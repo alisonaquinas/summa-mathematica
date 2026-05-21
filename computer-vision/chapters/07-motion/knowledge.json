@@ -1,0 +1,19 @@
+{
+  "chapter": "07-motion",
+  "definitions": [
+    {
+      "id": "def:computer-vision-motion",
+      "term": "Motion"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:computer-vision-motion-test",
+      "term": "Motion Test"
+    }
+  ],
+  "exports": [
+    "def:computer-vision-motion",
+    "thm:computer-vision-motion-test"
+  ]
+}

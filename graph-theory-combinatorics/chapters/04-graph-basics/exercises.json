@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:graph-basics-concept",
+      "difficulty": "routine",
+      "originality_signature": "graph-basics-concept-original",
+      "solution_anchor": "sol:graph-basics-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:graph-basics-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "graph-basics-synthesis-original",
+      "solution_anchor": "sol:graph-basics-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:graph-basics-concept",
+      "exercise_anchor": "exr:graph-basics-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:graph-basics-synthesis",
+      "exercise_anchor": "exr:graph-basics-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

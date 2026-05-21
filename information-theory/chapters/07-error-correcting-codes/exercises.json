@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:error-correcting-codes-concept",
+      "difficulty": "routine",
+      "originality_signature": "error-correcting-codes-concept-original",
+      "solution_anchor": "sol:error-correcting-codes-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:error-correcting-codes-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "error-correcting-codes-synthesis-original",
+      "solution_anchor": "sol:error-correcting-codes-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:error-correcting-codes-concept",
+      "exercise_anchor": "exr:error-correcting-codes-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:error-correcting-codes-synthesis",
+      "exercise_anchor": "exr:error-correcting-codes-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

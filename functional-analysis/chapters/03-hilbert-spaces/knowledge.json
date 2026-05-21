@@ -1,0 +1,19 @@
+{
+  "chapter": "03-hilbert-spaces",
+  "definitions": [
+    {
+      "id": "def:functional-analysis-hilbert-spaces",
+      "term": "Hilbert Spaces"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:functional-analysis-hilbert-spaces-test",
+      "term": "Hilbert Spaces Test"
+    }
+  ],
+  "exports": [
+    "def:functional-analysis-hilbert-spaces",
+    "thm:functional-analysis-hilbert-spaces-test"
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "book": "graph-theory-combinatorics",
+  "exports": [
+    {
+      "anchor": "def:graph-theory-combinatorics-counting-principles",
+      "chapter": "01-counting-principles",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:graph-theory-combinatorics-counting-principles-test",
+      "chapter": "01-counting-principles",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:graph-theory-combinatorics-generating-functions",
+      "chapter": "02-generating-functions",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:graph-theory-combinatorics-generating-functions-test",
+      "chapter": "02-generating-functions",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:graph-theory-combinatorics-recurrence-relations",
+      "chapter": "03-recurrence-relations",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:graph-theory-combinatorics-recurrence-relations-test",
+      "chapter": "03-recurrence-relations",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:graph-theory-combinatorics-graph-basics",
+      "chapter": "04-graph-basics",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:graph-theory-combinatorics-graph-basics-test",
+      "chapter": "04-graph-basics",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:graph-theory-combinatorics-trees-and-connectivity",
+      "chapter": "05-trees-and-connectivity",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:graph-theory-combinatorics-trees-and-connectivity-test",
+      "chapter": "05-trees-and-connectivity",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:graph-theory-combinatorics-matching",
+      "chapter": "06-matching",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:graph-theory-combinatorics-matching-test",
+      "chapter": "06-matching",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:graph-theory-combinatorics-flows",
+      "chapter": "07-flows",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:graph-theory-combinatorics-flows-test",
+      "chapter": "07-flows",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:graph-theory-combinatorics-coloring",
+      "chapter": "08-coloring",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:graph-theory-combinatorics-coloring-test",
+      "chapter": "08-coloring",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:graph-theory-combinatorics-planarity",
+      "chapter": "09-planarity",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:graph-theory-combinatorics-planarity-test",
+      "chapter": "09-planarity",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:graph-theory-combinatorics-extremal-graphs",
+      "chapter": "10-extremal-graphs",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:graph-theory-combinatorics-extremal-graphs-test",
+      "chapter": "10-extremal-graphs",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:graph-theory-combinatorics-probabilistic-method",
+      "chapter": "11-probabilistic-method",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:graph-theory-combinatorics-probabilistic-method-test",
+      "chapter": "11-probabilistic-method",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:graph-theory-combinatorics-combinatorial-designs",
+      "chapter": "12-combinatorial-designs",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:graph-theory-combinatorics-combinatorial-designs-test",
+      "chapter": "12-combinatorial-designs",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:graph-theory-combinatorics-algebraic-combinatorics",
+      "chapter": "13-algebraic-combinatorics",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:graph-theory-combinatorics-algebraic-combinatorics-test",
+      "chapter": "13-algebraic-combinatorics",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:graph-theory-combinatorics-graph-theory-combinatorics-synthesis",
+      "chapter": "14-graph-theory-combinatorics-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:graph-theory-combinatorics-graph-theory-combinatorics-synthesis-test",
+      "chapter": "14-graph-theory-combinatorics-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

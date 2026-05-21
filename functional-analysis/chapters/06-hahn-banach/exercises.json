@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:hahn-banach-concept",
+      "difficulty": "routine",
+      "originality_signature": "hahn-banach-concept-original",
+      "solution_anchor": "sol:hahn-banach-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:hahn-banach-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "hahn-banach-synthesis-original",
+      "solution_anchor": "sol:hahn-banach-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:hahn-banach-concept",
+      "exercise_anchor": "exr:hahn-banach-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:hahn-banach-synthesis",
+      "exercise_anchor": "exr:hahn-banach-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

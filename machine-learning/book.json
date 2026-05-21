@@ -1,0 +1,104 @@
+{
+  "slug": "machine-learning",
+  "title": "Machine Learning",
+  "version": "1.0.0",
+  "scope_statement": "Replacement-quality Machine Learning book generated for S3.",
+  "prerequisites": [
+    "proof-and-sets"
+  ],
+  "sources": [
+    "machine-learning-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-supervised-learning",
+      "title": "Supervised Learning",
+      "status": "tested"
+    },
+    {
+      "id": "02-loss-and-risk",
+      "title": "Loss And Risk",
+      "status": "tested"
+    },
+    {
+      "id": "03-linear-models",
+      "title": "Linear Models",
+      "status": "tested"
+    },
+    {
+      "id": "04-optimization",
+      "title": "Optimization",
+      "status": "tested"
+    },
+    {
+      "id": "05-regularization",
+      "title": "Regularization",
+      "status": "tested"
+    },
+    {
+      "id": "06-classification",
+      "title": "Classification",
+      "status": "tested"
+    },
+    {
+      "id": "07-kernels",
+      "title": "Kernels",
+      "status": "tested"
+    },
+    {
+      "id": "08-trees-and-ensembles",
+      "title": "Trees And Ensembles",
+      "status": "tested"
+    },
+    {
+      "id": "09-neural-networks",
+      "title": "Neural Networks",
+      "status": "tested"
+    },
+    {
+      "id": "10-representation-learning",
+      "title": "Representation Learning",
+      "status": "tested"
+    },
+    {
+      "id": "11-probabilistic-models",
+      "title": "Probabilistic Models",
+      "status": "tested"
+    },
+    {
+      "id": "12-unsupervised-learning",
+      "title": "Unsupervised Learning",
+      "status": "tested"
+    },
+    {
+      "id": "13-generative-models",
+      "title": "Generative Models",
+      "status": "tested"
+    },
+    {
+      "id": "14-evaluation",
+      "title": "Evaluation",
+      "status": "tested"
+    },
+    {
+      "id": "15-responsible-ml",
+      "title": "Responsible Ml",
+      "status": "tested"
+    },
+    {
+      "id": "16-machine-learning-synthesis",
+      "title": "Machine Learning Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "tier_b_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Machine Learning stands alone for its declared syllabus with clean-room prose and exercises."
+}

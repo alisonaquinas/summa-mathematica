@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:trees-and-ensembles-concept",
+      "difficulty": "routine",
+      "originality_signature": "trees-and-ensembles-concept-original",
+      "solution_anchor": "sol:trees-and-ensembles-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:trees-and-ensembles-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "trees-and-ensembles-synthesis-original",
+      "solution_anchor": "sol:trees-and-ensembles-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:trees-and-ensembles-concept",
+      "exercise_anchor": "exr:trees-and-ensembles-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:trees-and-ensembles-synthesis",
+      "exercise_anchor": "exr:trees-and-ensembles-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

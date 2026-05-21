@@ -1,0 +1,125 @@
+{
+  "book": "harmonic-analysis",
+  "exports": [
+    {
+      "anchor": "def:harmonic-analysis-fourier-series",
+      "chapter": "01-fourier-series",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:harmonic-analysis-fourier-series-test",
+      "chapter": "01-fourier-series",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:harmonic-analysis-fourier-transform",
+      "chapter": "02-fourier-transform",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:harmonic-analysis-fourier-transform-test",
+      "chapter": "02-fourier-transform",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:harmonic-analysis-distributions",
+      "chapter": "03-distributions",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:harmonic-analysis-distributions-test",
+      "chapter": "03-distributions",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:harmonic-analysis-convolution",
+      "chapter": "04-convolution",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:harmonic-analysis-convolution-test",
+      "chapter": "04-convolution",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:harmonic-analysis-l2-methods",
+      "chapter": "05-l2-methods",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:harmonic-analysis-l2-methods-test",
+      "chapter": "05-l2-methods",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:harmonic-analysis-maximal-functions",
+      "chapter": "06-maximal-functions",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:harmonic-analysis-maximal-functions-test",
+      "chapter": "06-maximal-functions",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:harmonic-analysis-singular-integrals",
+      "chapter": "07-singular-integrals",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:harmonic-analysis-singular-integrals-test",
+      "chapter": "07-singular-integrals",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:harmonic-analysis-hilbert-transform",
+      "chapter": "08-hilbert-transform",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:harmonic-analysis-hilbert-transform-test",
+      "chapter": "08-hilbert-transform",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:harmonic-analysis-sobolev-spaces",
+      "chapter": "09-sobolev-spaces",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:harmonic-analysis-sobolev-spaces-test",
+      "chapter": "09-sobolev-spaces",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:harmonic-analysis-pde-applications",
+      "chapter": "10-pde-applications",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:harmonic-analysis-pde-applications-test",
+      "chapter": "10-pde-applications",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:harmonic-analysis-abstract-harmonic-analysis",
+      "chapter": "11-abstract-harmonic-analysis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:harmonic-analysis-abstract-harmonic-analysis-test",
+      "chapter": "11-abstract-harmonic-analysis",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:harmonic-analysis-harmonic-analysis-synthesis",
+      "chapter": "12-harmonic-analysis-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:harmonic-analysis-harmonic-analysis-synthesis-test",
+      "chapter": "12-harmonic-analysis-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

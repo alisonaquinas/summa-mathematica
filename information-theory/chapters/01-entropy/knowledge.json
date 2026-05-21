@@ -1,0 +1,19 @@
+{
+  "chapter": "01-entropy",
+  "definitions": [
+    {
+      "id": "def:information-theory-entropy",
+      "term": "Entropy"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:information-theory-entropy-test",
+      "term": "Entropy Test"
+    }
+  ],
+  "exports": [
+    "def:information-theory-entropy",
+    "thm:information-theory-entropy-test"
+  ]
+}

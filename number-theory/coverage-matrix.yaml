@@ -1,0 +1,136 @@
+sources:
+- key: number-theory-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-divisibility
+  source: number-theory-repo-derived
+  source_note: Repo-derived source records the teaching intent for Divisibility.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-divisibility#def:number-theory-divisibility
+  - 01-divisibility#thm:number-theory-divisibility-test
+- id: topic-congruences
+  source: number-theory-repo-derived
+  source_note: Repo-derived source records the teaching intent for Congruences.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-congruences#def:number-theory-congruences
+  - 02-congruences#thm:number-theory-congruences-test
+- id: topic-primes
+  source: number-theory-repo-derived
+  source_note: Repo-derived source records the teaching intent for Primes.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-primes#def:number-theory-primes
+  - 03-primes#thm:number-theory-primes-test
+- id: topic-multiplicative-functions
+  source: number-theory-repo-derived
+  source_note: Repo-derived source records the teaching intent for Multiplicative
+    Functions.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-multiplicative-functions#def:number-theory-multiplicative-functions
+  - 04-multiplicative-functions#thm:number-theory-multiplicative-functions-test
+- id: topic-quadratic-reciprocity
+  source: number-theory-repo-derived
+  source_note: Repo-derived source records the teaching intent for Quadratic Reciprocity.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-quadratic-reciprocity#def:number-theory-quadratic-reciprocity
+  - 05-quadratic-reciprocity#thm:number-theory-quadratic-reciprocity-test
+- id: topic-diophantine-equations
+  source: number-theory-repo-derived
+  source_note: Repo-derived source records the teaching intent for Diophantine Equations.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-diophantine-equations#def:number-theory-diophantine-equations
+  - 06-diophantine-equations#thm:number-theory-diophantine-equations-test
+- id: topic-continued-fractions
+  source: number-theory-repo-derived
+  source_note: Repo-derived source records the teaching intent for Continued Fractions.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-continued-fractions#def:number-theory-continued-fractions
+  - 07-continued-fractions#thm:number-theory-continued-fractions-test
+- id: topic-algebraic-number-theory
+  source: number-theory-repo-derived
+  source_note: Repo-derived source records the teaching intent for Algebraic Number
+    Theory.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-algebraic-number-theory#def:number-theory-algebraic-number-theory
+  - 08-algebraic-number-theory#thm:number-theory-algebraic-number-theory-test
+- id: topic-p-adic-numbers
+  source: number-theory-repo-derived
+  source_note: Repo-derived source records the teaching intent for P Adic Numbers.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-p-adic-numbers#def:number-theory-p-adic-numbers
+  - 09-p-adic-numbers#thm:number-theory-p-adic-numbers-test
+- id: topic-elliptic-curves
+  source: number-theory-repo-derived
+  source_note: Repo-derived source records the teaching intent for Elliptic Curves.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 10-elliptic-curves#def:number-theory-elliptic-curves
+  - 10-elliptic-curves#thm:number-theory-elliptic-curves-test
+- id: topic-modular-arithmetic-algorithms
+  source: number-theory-repo-derived
+  source_note: Repo-derived source records the teaching intent for Modular Arithmetic
+    Algorithms.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 11-modular-arithmetic-algorithms#def:number-theory-modular-arithmetic-algorithms
+  - 11-modular-arithmetic-algorithms#thm:number-theory-modular-arithmetic-algorithms-test
+- id: topic-cryptographic-number-theory
+  source: number-theory-repo-derived
+  source_note: Repo-derived source records the teaching intent for Cryptographic Number
+    Theory.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 12-cryptographic-number-theory#def:number-theory-cryptographic-number-theory
+  - 12-cryptographic-number-theory#thm:number-theory-cryptographic-number-theory-test
+- id: topic-analytic-number-theory
+  source: number-theory-repo-derived
+  source_note: Repo-derived source records the teaching intent for Analytic Number
+    Theory.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 13-analytic-number-theory#def:number-theory-analytic-number-theory
+  - 13-analytic-number-theory#thm:number-theory-analytic-number-theory-test
+- id: topic-number-theory-synthesis
+  source: number-theory-repo-derived
+  source_note: Repo-derived source records the teaching intent for Number Theory Synthesis.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 14-number-theory-synthesis#def:number-theory-number-theory-synthesis
+  - 14-number-theory-synthesis#thm:number-theory-number-theory-synthesis-test

@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:counting-principles-concept",
+      "difficulty": "routine",
+      "originality_signature": "counting-principles-concept-original",
+      "solution_anchor": "sol:counting-principles-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:counting-principles-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "counting-principles-synthesis-original",
+      "solution_anchor": "sol:counting-principles-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:counting-principles-concept",
+      "exercise_anchor": "exr:counting-principles-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:counting-principles-synthesis",
+      "exercise_anchor": "exr:counting-principles-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

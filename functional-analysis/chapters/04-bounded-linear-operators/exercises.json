@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:bounded-linear-operators-concept",
+      "difficulty": "routine",
+      "originality_signature": "bounded-linear-operators-concept-original",
+      "solution_anchor": "sol:bounded-linear-operators-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:bounded-linear-operators-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "bounded-linear-operators-synthesis-original",
+      "solution_anchor": "sol:bounded-linear-operators-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:bounded-linear-operators-concept",
+      "exercise_anchor": "exr:bounded-linear-operators-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:bounded-linear-operators-synthesis",
+      "exercise_anchor": "exr:bounded-linear-operators-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

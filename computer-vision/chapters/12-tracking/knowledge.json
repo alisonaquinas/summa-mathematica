@@ -1,0 +1,19 @@
+{
+  "chapter": "12-tracking",
+  "definitions": [
+    {
+      "id": "def:computer-vision-tracking",
+      "term": "Tracking"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:computer-vision-tracking-test",
+      "term": "Tracking Test"
+    }
+  ],
+  "exports": [
+    "def:computer-vision-tracking",
+    "thm:computer-vision-tracking-test"
+  ]
+}

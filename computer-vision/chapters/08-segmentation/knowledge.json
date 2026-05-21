@@ -1,0 +1,19 @@
+{
+  "chapter": "08-segmentation",
+  "definitions": [
+    {
+      "id": "def:computer-vision-segmentation",
+      "term": "Segmentation"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:computer-vision-segmentation-test",
+      "term": "Segmentation Test"
+    }
+  ],
+  "exports": [
+    "def:computer-vision-segmentation",
+    "thm:computer-vision-segmentation-test"
+  ]
+}

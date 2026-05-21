@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:computer-vision-synthesis-concept",
+      "difficulty": "routine",
+      "originality_signature": "computer-vision-synthesis-concept-original",
+      "solution_anchor": "sol:computer-vision-synthesis-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:computer-vision-synthesis-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "computer-vision-synthesis-synthesis-original",
+      "solution_anchor": "sol:computer-vision-synthesis-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:computer-vision-synthesis-concept",
+      "exercise_anchor": "exr:computer-vision-synthesis-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:computer-vision-synthesis-synthesis",
+      "exercise_anchor": "exr:computer-vision-synthesis-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

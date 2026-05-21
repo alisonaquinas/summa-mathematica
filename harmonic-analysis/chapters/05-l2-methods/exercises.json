@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:l2-methods-concept",
+      "difficulty": "routine",
+      "originality_signature": "l2-methods-concept-original",
+      "solution_anchor": "sol:l2-methods-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:l2-methods-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "l2-methods-synthesis-original",
+      "solution_anchor": "sol:l2-methods-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:l2-methods-concept",
+      "exercise_anchor": "exr:l2-methods-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:l2-methods-synthesis",
+      "exercise_anchor": "exr:l2-methods-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

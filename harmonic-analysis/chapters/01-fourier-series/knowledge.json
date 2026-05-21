@@ -1,0 +1,19 @@
+{
+  "chapter": "01-fourier-series",
+  "definitions": [
+    {
+      "id": "def:harmonic-analysis-fourier-series",
+      "term": "Fourier Series"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:harmonic-analysis-fourier-series-test",
+      "term": "Fourier Series Test"
+    }
+  ],
+  "exports": [
+    "def:harmonic-analysis-fourier-series",
+    "thm:harmonic-analysis-fourier-series-test"
+  ]
+}

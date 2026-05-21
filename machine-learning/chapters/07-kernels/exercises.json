@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:kernels-concept",
+      "difficulty": "routine",
+      "originality_signature": "kernels-concept-original",
+      "solution_anchor": "sol:kernels-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:kernels-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "kernels-synthesis-original",
+      "solution_anchor": "sol:kernels-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:kernels-concept",
+      "exercise_anchor": "exr:kernels-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:kernels-synthesis",
+      "exercise_anchor": "exr:kernels-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

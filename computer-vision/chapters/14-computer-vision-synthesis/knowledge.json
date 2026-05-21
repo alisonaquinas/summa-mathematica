@@ -1,0 +1,19 @@
+{
+  "chapter": "14-computer-vision-synthesis",
+  "definitions": [
+    {
+      "id": "def:computer-vision-computer-vision-synthesis",
+      "term": "Computer Vision Synthesis"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:computer-vision-computer-vision-synthesis-test",
+      "term": "Computer Vision Synthesis Test"
+    }
+  ],
+  "exports": [
+    "def:computer-vision-computer-vision-synthesis",
+    "thm:computer-vision-computer-vision-synthesis-test"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "chapter": "08-distributions",
+  "definitions": [
+    {
+      "id": "def:partial-differential-equations-distributions",
+      "term": "Distributions"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:partial-differential-equations-distributions-test",
+      "term": "Distributions Test"
+    }
+  ],
+  "exports": [
+    "def:partial-differential-equations-distributions",
+    "thm:partial-differential-equations-distributions-test"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "chapter": "12-information-theory-synthesis",
+  "definitions": [
+    {
+      "id": "def:information-theory-information-theory-synthesis",
+      "term": "Information Theory Synthesis"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:information-theory-information-theory-synthesis-test",
+      "term": "Information Theory Synthesis Test"
+    }
+  ],
+  "exports": [
+    "def:information-theory-information-theory-synthesis",
+    "thm:information-theory-information-theory-synthesis-test"
+  ]
+}

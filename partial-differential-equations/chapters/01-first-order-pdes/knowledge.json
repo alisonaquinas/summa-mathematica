@@ -1,0 +1,19 @@
+{
+  "chapter": "01-first-order-pdes",
+  "definitions": [
+    {
+      "id": "def:partial-differential-equations-first-order-pdes",
+      "term": "First Order Pdes"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:partial-differential-equations-first-order-pdes-test",
+      "term": "First Order Pdes Test"
+    }
+  ],
+  "exports": [
+    "def:partial-differential-equations-first-order-pdes",
+    "thm:partial-differential-equations-first-order-pdes-test"
+  ]
+}

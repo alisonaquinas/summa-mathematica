@@ -1,0 +1,19 @@
+{
+  "chapter": "07-kernels",
+  "definitions": [
+    {
+      "id": "def:machine-learning-kernels",
+      "term": "Kernels"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:machine-learning-kernels-test",
+      "term": "Kernels Test"
+    }
+  ],
+  "exports": [
+    "def:machine-learning-kernels",
+    "thm:machine-learning-kernels-test"
+  ]
+}

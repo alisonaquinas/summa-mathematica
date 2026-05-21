@@ -1,0 +1,19 @@
+{
+  "chapter": "08-trees-and-ensembles",
+  "definitions": [
+    {
+      "id": "def:machine-learning-trees-and-ensembles",
+      "term": "Trees And Ensembles"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:machine-learning-trees-and-ensembles-test",
+      "term": "Trees And Ensembles Test"
+    }
+  ],
+  "exports": [
+    "def:machine-learning-trees-and-ensembles",
+    "thm:machine-learning-trees-and-ensembles-test"
+  ]
+}

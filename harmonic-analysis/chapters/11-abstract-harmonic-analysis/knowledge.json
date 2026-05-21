@@ -1,0 +1,19 @@
+{
+  "chapter": "11-abstract-harmonic-analysis",
+  "definitions": [
+    {
+      "id": "def:harmonic-analysis-abstract-harmonic-analysis",
+      "term": "Abstract Harmonic Analysis"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:harmonic-analysis-abstract-harmonic-analysis-test",
+      "term": "Abstract Harmonic Analysis Test"
+    }
+  ],
+  "exports": [
+    "def:harmonic-analysis-abstract-harmonic-analysis",
+    "thm:harmonic-analysis-abstract-harmonic-analysis-test"
+  ]
+}

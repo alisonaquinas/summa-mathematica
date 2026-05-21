@@ -1,0 +1,145 @@
+{
+  "book": "number-theory",
+  "exports": [
+    {
+      "anchor": "def:number-theory-divisibility",
+      "chapter": "01-divisibility",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:number-theory-divisibility-test",
+      "chapter": "01-divisibility",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:number-theory-congruences",
+      "chapter": "02-congruences",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:number-theory-congruences-test",
+      "chapter": "02-congruences",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:number-theory-primes",
+      "chapter": "03-primes",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:number-theory-primes-test",
+      "chapter": "03-primes",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:number-theory-multiplicative-functions",
+      "chapter": "04-multiplicative-functions",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:number-theory-multiplicative-functions-test",
+      "chapter": "04-multiplicative-functions",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:number-theory-quadratic-reciprocity",
+      "chapter": "05-quadratic-reciprocity",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:number-theory-quadratic-reciprocity-test",
+      "chapter": "05-quadratic-reciprocity",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:number-theory-diophantine-equations",
+      "chapter": "06-diophantine-equations",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:number-theory-diophantine-equations-test",
+      "chapter": "06-diophantine-equations",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:number-theory-continued-fractions",
+      "chapter": "07-continued-fractions",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:number-theory-continued-fractions-test",
+      "chapter": "07-continued-fractions",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:number-theory-algebraic-number-theory",
+      "chapter": "08-algebraic-number-theory",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:number-theory-algebraic-number-theory-test",
+      "chapter": "08-algebraic-number-theory",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:number-theory-p-adic-numbers",
+      "chapter": "09-p-adic-numbers",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:number-theory-p-adic-numbers-test",
+      "chapter": "09-p-adic-numbers",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:number-theory-elliptic-curves",
+      "chapter": "10-elliptic-curves",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:number-theory-elliptic-curves-test",
+      "chapter": "10-elliptic-curves",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:number-theory-modular-arithmetic-algorithms",
+      "chapter": "11-modular-arithmetic-algorithms",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:number-theory-modular-arithmetic-algorithms-test",
+      "chapter": "11-modular-arithmetic-algorithms",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:number-theory-cryptographic-number-theory",
+      "chapter": "12-cryptographic-number-theory",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:number-theory-cryptographic-number-theory-test",
+      "chapter": "12-cryptographic-number-theory",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:number-theory-analytic-number-theory",
+      "chapter": "13-analytic-number-theory",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:number-theory-analytic-number-theory-test",
+      "chapter": "13-analytic-number-theory",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:number-theory-number-theory-synthesis",
+      "chapter": "14-number-theory-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:number-theory-number-theory-synthesis-test",
+      "chapter": "14-number-theory-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

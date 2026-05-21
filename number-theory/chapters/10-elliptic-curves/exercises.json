@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:elliptic-curves-concept",
+      "difficulty": "routine",
+      "originality_signature": "elliptic-curves-concept-original",
+      "solution_anchor": "sol:elliptic-curves-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:elliptic-curves-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "elliptic-curves-synthesis-original",
+      "solution_anchor": "sol:elliptic-curves-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:elliptic-curves-concept",
+      "exercise_anchor": "exr:elliptic-curves-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:elliptic-curves-synthesis",
+      "exercise_anchor": "exr:elliptic-curves-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

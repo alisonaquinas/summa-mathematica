@@ -1,0 +1,19 @@
+{
+  "chapter": "09-compact-operators",
+  "definitions": [
+    {
+      "id": "def:functional-analysis-compact-operators",
+      "term": "Compact Operators"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:functional-analysis-compact-operators-test",
+      "term": "Compact Operators Test"
+    }
+  ],
+  "exports": [
+    "def:functional-analysis-compact-operators",
+    "thm:functional-analysis-compact-operators-test"
+  ]
+}

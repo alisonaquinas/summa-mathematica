@@ -1,0 +1,19 @@
+{
+  "chapter": "01-supervised-learning",
+  "definitions": [
+    {
+      "id": "def:machine-learning-supervised-learning",
+      "term": "Supervised Learning"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:machine-learning-supervised-learning-test",
+      "term": "Supervised Learning Test"
+    }
+  ],
+  "exports": [
+    "def:machine-learning-supervised-learning",
+    "thm:machine-learning-supervised-learning-test"
+  ]
+}

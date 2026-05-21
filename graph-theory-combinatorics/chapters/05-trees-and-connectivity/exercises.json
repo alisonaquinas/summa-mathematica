@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:trees-and-connectivity-concept",
+      "difficulty": "routine",
+      "originality_signature": "trees-and-connectivity-concept-original",
+      "solution_anchor": "sol:trees-and-connectivity-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:trees-and-connectivity-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "trees-and-connectivity-synthesis-original",
+      "solution_anchor": "sol:trees-and-connectivity-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:trees-and-connectivity-concept",
+      "exercise_anchor": "exr:trees-and-connectivity-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:trees-and-connectivity-synthesis",
+      "exercise_anchor": "exr:trees-and-connectivity-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

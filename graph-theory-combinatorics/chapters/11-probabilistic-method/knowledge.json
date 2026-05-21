@@ -1,0 +1,19 @@
+{
+  "chapter": "11-probabilistic-method",
+  "definitions": [
+    {
+      "id": "def:graph-theory-combinatorics-probabilistic-method",
+      "term": "Probabilistic Method"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:graph-theory-combinatorics-probabilistic-method-test",
+      "term": "Probabilistic Method Test"
+    }
+  ],
+  "exports": [
+    "def:graph-theory-combinatorics-probabilistic-method",
+    "thm:graph-theory-combinatorics-probabilistic-method-test"
+  ]
+}

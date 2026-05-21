@@ -1,0 +1,19 @@
+{
+  "chapter": "10-network-information",
+  "definitions": [
+    {
+      "id": "def:information-theory-network-information",
+      "term": "Network Information"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:information-theory-network-information-test",
+      "term": "Network Information Test"
+    }
+  ],
+  "exports": [
+    "def:information-theory-network-information",
+    "thm:information-theory-network-information-test"
+  ]
+}

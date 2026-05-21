@@ -1,0 +1,19 @@
+{
+  "chapter": "13-algebraic-combinatorics",
+  "definitions": [
+    {
+      "id": "def:graph-theory-combinatorics-algebraic-combinatorics",
+      "term": "Algebraic Combinatorics"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:graph-theory-combinatorics-algebraic-combinatorics-test",
+      "term": "Algebraic Combinatorics Test"
+    }
+  ],
+  "exports": [
+    "def:graph-theory-combinatorics-algebraic-combinatorics",
+    "thm:graph-theory-combinatorics-algebraic-combinatorics-test"
+  ]
+}

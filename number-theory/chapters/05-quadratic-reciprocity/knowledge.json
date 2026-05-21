@@ -1,0 +1,19 @@
+{
+  "chapter": "05-quadratic-reciprocity",
+  "definitions": [
+    {
+      "id": "def:number-theory-quadratic-reciprocity",
+      "term": "Quadratic Reciprocity"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:number-theory-quadratic-reciprocity-test",
+      "term": "Quadratic Reciprocity Test"
+    }
+  ],
+  "exports": [
+    "def:number-theory-quadratic-reciprocity",
+    "thm:number-theory-quadratic-reciprocity-test"
+  ]
+}

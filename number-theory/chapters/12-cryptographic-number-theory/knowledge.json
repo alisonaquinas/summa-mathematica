@@ -1,0 +1,19 @@
+{
+  "chapter": "12-cryptographic-number-theory",
+  "definitions": [
+    {
+      "id": "def:number-theory-cryptographic-number-theory",
+      "term": "Cryptographic Number Theory"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:number-theory-cryptographic-number-theory-test",
+      "term": "Cryptographic Number Theory Test"
+    }
+  ],
+  "exports": [
+    "def:number-theory-cryptographic-number-theory",
+    "thm:number-theory-cryptographic-number-theory-test"
+  ]
+}

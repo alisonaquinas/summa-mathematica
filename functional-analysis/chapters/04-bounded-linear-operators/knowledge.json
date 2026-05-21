@@ -1,0 +1,19 @@
+{
+  "chapter": "04-bounded-linear-operators",
+  "definitions": [
+    {
+      "id": "def:functional-analysis-bounded-linear-operators",
+      "term": "Bounded Linear Operators"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:functional-analysis-bounded-linear-operators-test",
+      "term": "Bounded Linear Operators Test"
+    }
+  ],
+  "exports": [
+    "def:functional-analysis-bounded-linear-operators",
+    "thm:functional-analysis-bounded-linear-operators-test"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "chapter": "02-loss-and-risk",
+  "definitions": [
+    {
+      "id": "def:machine-learning-loss-and-risk",
+      "term": "Loss And Risk"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:machine-learning-loss-and-risk-test",
+      "term": "Loss And Risk Test"
+    }
+  ],
+  "exports": [
+    "def:machine-learning-loss-and-risk",
+    "thm:machine-learning-loss-and-risk-test"
+  ]
+}

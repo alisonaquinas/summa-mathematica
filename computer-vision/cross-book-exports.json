@@ -1,0 +1,145 @@
+{
+  "book": "computer-vision",
+  "exports": [
+    {
+      "anchor": "def:computer-vision-image-formation",
+      "chapter": "01-image-formation",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:computer-vision-image-formation-test",
+      "chapter": "01-image-formation",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:computer-vision-filtering",
+      "chapter": "02-filtering",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:computer-vision-filtering-test",
+      "chapter": "02-filtering",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:computer-vision-edges-and-corners",
+      "chapter": "03-edges-and-corners",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:computer-vision-edges-and-corners-test",
+      "chapter": "03-edges-and-corners",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:computer-vision-feature-descriptors",
+      "chapter": "04-feature-descriptors",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:computer-vision-feature-descriptors-test",
+      "chapter": "04-feature-descriptors",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:computer-vision-geometry-and-calibration",
+      "chapter": "05-geometry-and-calibration",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:computer-vision-geometry-and-calibration-test",
+      "chapter": "05-geometry-and-calibration",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:computer-vision-stereo",
+      "chapter": "06-stereo",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:computer-vision-stereo-test",
+      "chapter": "06-stereo",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:computer-vision-motion",
+      "chapter": "07-motion",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:computer-vision-motion-test",
+      "chapter": "07-motion",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:computer-vision-segmentation",
+      "chapter": "08-segmentation",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:computer-vision-segmentation-test",
+      "chapter": "08-segmentation",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:computer-vision-object-recognition",
+      "chapter": "09-object-recognition",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:computer-vision-object-recognition-test",
+      "chapter": "09-object-recognition",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:computer-vision-deep-vision",
+      "chapter": "10-deep-vision",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:computer-vision-deep-vision-test",
+      "chapter": "10-deep-vision",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:computer-vision-detection",
+      "chapter": "11-detection",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:computer-vision-detection-test",
+      "chapter": "11-detection",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:computer-vision-tracking",
+      "chapter": "12-tracking",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:computer-vision-tracking-test",
+      "chapter": "12-tracking",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:computer-vision-reconstruction",
+      "chapter": "13-reconstruction",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:computer-vision-reconstruction-test",
+      "chapter": "13-reconstruction",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:computer-vision-computer-vision-synthesis",
+      "chapter": "14-computer-vision-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:computer-vision-computer-vision-synthesis-test",
+      "chapter": "14-computer-vision-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

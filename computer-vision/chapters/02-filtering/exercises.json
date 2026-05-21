@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:filtering-concept",
+      "difficulty": "routine",
+      "originality_signature": "filtering-concept-original",
+      "solution_anchor": "sol:filtering-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:filtering-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "filtering-synthesis-original",
+      "solution_anchor": "sol:filtering-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:filtering-concept",
+      "exercise_anchor": "exr:filtering-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:filtering-synthesis",
+      "exercise_anchor": "exr:filtering-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

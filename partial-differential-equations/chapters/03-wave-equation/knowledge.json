@@ -1,0 +1,19 @@
+{
+  "chapter": "03-wave-equation",
+  "definitions": [
+    {
+      "id": "def:partial-differential-equations-wave-equation",
+      "term": "Wave Equation"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:partial-differential-equations-wave-equation-test",
+      "term": "Wave Equation Test"
+    }
+  ],
+  "exports": [
+    "def:partial-differential-equations-wave-equation",
+    "thm:partial-differential-equations-wave-equation-test"
+  ]
+}

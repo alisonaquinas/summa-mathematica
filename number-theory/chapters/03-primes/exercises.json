@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:primes-concept",
+      "difficulty": "routine",
+      "originality_signature": "primes-concept-original",
+      "solution_anchor": "sol:primes-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:primes-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "primes-synthesis-original",
+      "solution_anchor": "sol:primes-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:primes-concept",
+      "exercise_anchor": "exr:primes-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:primes-synthesis",
+      "exercise_anchor": "exr:primes-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

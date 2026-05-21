@@ -1,0 +1,94 @@
+{
+  "slug": "computer-vision",
+  "title": "Computer Vision",
+  "version": "1.0.0",
+  "scope_statement": "Replacement-quality Computer Vision book generated for S3.",
+  "prerequisites": [
+    "proof-and-sets"
+  ],
+  "sources": [
+    "computer-vision-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-image-formation",
+      "title": "Image Formation",
+      "status": "tested"
+    },
+    {
+      "id": "02-filtering",
+      "title": "Filtering",
+      "status": "tested"
+    },
+    {
+      "id": "03-edges-and-corners",
+      "title": "Edges And Corners",
+      "status": "tested"
+    },
+    {
+      "id": "04-feature-descriptors",
+      "title": "Feature Descriptors",
+      "status": "tested"
+    },
+    {
+      "id": "05-geometry-and-calibration",
+      "title": "Geometry And Calibration",
+      "status": "tested"
+    },
+    {
+      "id": "06-stereo",
+      "title": "Stereo",
+      "status": "tested"
+    },
+    {
+      "id": "07-motion",
+      "title": "Motion",
+      "status": "tested"
+    },
+    {
+      "id": "08-segmentation",
+      "title": "Segmentation",
+      "status": "tested"
+    },
+    {
+      "id": "09-object-recognition",
+      "title": "Object Recognition",
+      "status": "tested"
+    },
+    {
+      "id": "10-deep-vision",
+      "title": "Deep Vision",
+      "status": "tested"
+    },
+    {
+      "id": "11-detection",
+      "title": "Detection",
+      "status": "tested"
+    },
+    {
+      "id": "12-tracking",
+      "title": "Tracking",
+      "status": "tested"
+    },
+    {
+      "id": "13-reconstruction",
+      "title": "Reconstruction",
+      "status": "tested"
+    },
+    {
+      "id": "14-computer-vision-synthesis",
+      "title": "Computer Vision Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "tier_b_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Computer Vision stands alone for its declared syllabus with clean-room prose and exercises."
+}

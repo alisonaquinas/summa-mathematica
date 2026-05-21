@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:planarity-concept",
+      "difficulty": "routine",
+      "originality_signature": "planarity-concept-original",
+      "solution_anchor": "sol:planarity-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:planarity-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "planarity-synthesis-original",
+      "solution_anchor": "sol:planarity-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:planarity-concept",
+      "exercise_anchor": "exr:planarity-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:planarity-synthesis",
+      "exercise_anchor": "exr:planarity-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

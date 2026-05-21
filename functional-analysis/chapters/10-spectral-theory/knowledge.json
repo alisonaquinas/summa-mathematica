@@ -1,0 +1,19 @@
+{
+  "chapter": "10-spectral-theory",
+  "definitions": [
+    {
+      "id": "def:functional-analysis-spectral-theory",
+      "term": "Spectral Theory"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:functional-analysis-spectral-theory-test",
+      "term": "Spectral Theory Test"
+    }
+  ],
+  "exports": [
+    "def:functional-analysis-spectral-theory",
+    "thm:functional-analysis-spectral-theory-test"
+  ]
+}

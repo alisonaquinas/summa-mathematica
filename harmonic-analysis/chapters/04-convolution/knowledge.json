@@ -1,0 +1,19 @@
+{
+  "chapter": "04-convolution",
+  "definitions": [
+    {
+      "id": "def:harmonic-analysis-convolution",
+      "term": "Convolution"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:harmonic-analysis-convolution-test",
+      "term": "Convolution Test"
+    }
+  ],
+  "exports": [
+    "def:harmonic-analysis-convolution",
+    "thm:harmonic-analysis-convolution-test"
+  ]
+}

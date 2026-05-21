@@ -1,0 +1,19 @@
+{
+  "chapter": "01-counting-principles",
+  "definitions": [
+    {
+      "id": "def:graph-theory-combinatorics-counting-principles",
+      "term": "Counting Principles"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:graph-theory-combinatorics-counting-principles-test",
+      "term": "Counting Principles Test"
+    }
+  ],
+  "exports": [
+    "def:graph-theory-combinatorics-counting-principles",
+    "thm:graph-theory-combinatorics-counting-principles-test"
+  ]
+}

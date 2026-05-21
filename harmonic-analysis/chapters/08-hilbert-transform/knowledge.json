@@ -1,0 +1,19 @@
+{
+  "chapter": "08-hilbert-transform",
+  "definitions": [
+    {
+      "id": "def:harmonic-analysis-hilbert-transform",
+      "term": "Hilbert Transform"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:harmonic-analysis-hilbert-transform-test",
+      "term": "Hilbert Transform Test"
+    }
+  ],
+  "exports": [
+    "def:harmonic-analysis-hilbert-transform",
+    "thm:harmonic-analysis-hilbert-transform-test"
+  ]
+}

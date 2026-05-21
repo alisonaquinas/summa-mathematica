@@ -1,6 +1,6 @@
 # Book test report — `differential-equations`
 
-**Generated:** 2026-05-21T02:25:22+00:00
+**Generated:** 2026-05-21T02:40:11+00:00
 
 ## Gate A (build/render)
 

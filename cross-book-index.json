@@ -622,6 +622,151 @@
       ]
     },
     {
+      "slug": "computer-vision",
+      "exports": [
+        {
+          "anchor": "def:computer-vision-image-formation",
+          "chapter": "01-image-formation",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:computer-vision-image-formation-test",
+          "chapter": "01-image-formation",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:computer-vision-filtering",
+          "chapter": "02-filtering",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:computer-vision-filtering-test",
+          "chapter": "02-filtering",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:computer-vision-edges-and-corners",
+          "chapter": "03-edges-and-corners",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:computer-vision-edges-and-corners-test",
+          "chapter": "03-edges-and-corners",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:computer-vision-feature-descriptors",
+          "chapter": "04-feature-descriptors",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:computer-vision-feature-descriptors-test",
+          "chapter": "04-feature-descriptors",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:computer-vision-geometry-and-calibration",
+          "chapter": "05-geometry-and-calibration",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:computer-vision-geometry-and-calibration-test",
+          "chapter": "05-geometry-and-calibration",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:computer-vision-stereo",
+          "chapter": "06-stereo",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:computer-vision-stereo-test",
+          "chapter": "06-stereo",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:computer-vision-motion",
+          "chapter": "07-motion",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:computer-vision-motion-test",
+          "chapter": "07-motion",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:computer-vision-segmentation",
+          "chapter": "08-segmentation",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:computer-vision-segmentation-test",
+          "chapter": "08-segmentation",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:computer-vision-object-recognition",
+          "chapter": "09-object-recognition",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:computer-vision-object-recognition-test",
+          "chapter": "09-object-recognition",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:computer-vision-deep-vision",
+          "chapter": "10-deep-vision",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:computer-vision-deep-vision-test",
+          "chapter": "10-deep-vision",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:computer-vision-detection",
+          "chapter": "11-detection",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:computer-vision-detection-test",
+          "chapter": "11-detection",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:computer-vision-tracking",
+          "chapter": "12-tracking",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:computer-vision-tracking-test",
+          "chapter": "12-tracking",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:computer-vision-reconstruction",
+          "chapter": "13-reconstruction",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:computer-vision-reconstruction-test",
+          "chapter": "13-reconstruction",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:computer-vision-computer-vision-synthesis",
+          "chapter": "14-computer-vision-synthesis",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:computer-vision-computer-vision-synthesis-test",
+          "chapter": "14-computer-vision-synthesis",
+          "kind": "theorem"
+        }
+      ]
+    },
+    {
       "slug": "data-structures-algorithms",
       "exports": [
         {
@@ -932,6 +1077,526 @@
       ]
     },
     {
+      "slug": "functional-analysis",
+      "exports": [
+        {
+          "anchor": "def:functional-analysis-normed-spaces",
+          "chapter": "01-normed-spaces",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:functional-analysis-normed-spaces-test",
+          "chapter": "01-normed-spaces",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:functional-analysis-banach-spaces",
+          "chapter": "02-banach-spaces",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:functional-analysis-banach-spaces-test",
+          "chapter": "02-banach-spaces",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:functional-analysis-hilbert-spaces",
+          "chapter": "03-hilbert-spaces",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:functional-analysis-hilbert-spaces-test",
+          "chapter": "03-hilbert-spaces",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:functional-analysis-bounded-linear-operators",
+          "chapter": "04-bounded-linear-operators",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:functional-analysis-bounded-linear-operators-test",
+          "chapter": "04-bounded-linear-operators",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:functional-analysis-duality",
+          "chapter": "05-duality",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:functional-analysis-duality-test",
+          "chapter": "05-duality",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:functional-analysis-hahn-banach",
+          "chapter": "06-hahn-banach",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:functional-analysis-hahn-banach-test",
+          "chapter": "06-hahn-banach",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:functional-analysis-uniform-boundedness",
+          "chapter": "07-uniform-boundedness",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:functional-analysis-uniform-boundedness-test",
+          "chapter": "07-uniform-boundedness",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:functional-analysis-open-mapping",
+          "chapter": "08-open-mapping",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:functional-analysis-open-mapping-test",
+          "chapter": "08-open-mapping",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:functional-analysis-compact-operators",
+          "chapter": "09-compact-operators",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:functional-analysis-compact-operators-test",
+          "chapter": "09-compact-operators",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:functional-analysis-spectral-theory",
+          "chapter": "10-spectral-theory",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:functional-analysis-spectral-theory-test",
+          "chapter": "10-spectral-theory",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:functional-analysis-weak-topologies",
+          "chapter": "11-weak-topologies",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:functional-analysis-weak-topologies-test",
+          "chapter": "11-weak-topologies",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:functional-analysis-functional-analysis-synthesis",
+          "chapter": "12-functional-analysis-synthesis",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:functional-analysis-functional-analysis-synthesis-test",
+          "chapter": "12-functional-analysis-synthesis",
+          "kind": "theorem"
+        }
+      ]
+    },
+    {
+      "slug": "graph-theory-combinatorics",
+      "exports": [
+        {
+          "anchor": "def:graph-theory-combinatorics-counting-principles",
+          "chapter": "01-counting-principles",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:graph-theory-combinatorics-counting-principles-test",
+          "chapter": "01-counting-principles",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:graph-theory-combinatorics-generating-functions",
+          "chapter": "02-generating-functions",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:graph-theory-combinatorics-generating-functions-test",
+          "chapter": "02-generating-functions",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:graph-theory-combinatorics-recurrence-relations",
+          "chapter": "03-recurrence-relations",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:graph-theory-combinatorics-recurrence-relations-test",
+          "chapter": "03-recurrence-relations",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:graph-theory-combinatorics-graph-basics",
+          "chapter": "04-graph-basics",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:graph-theory-combinatorics-graph-basics-test",
+          "chapter": "04-graph-basics",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:graph-theory-combinatorics-trees-and-connectivity",
+          "chapter": "05-trees-and-connectivity",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:graph-theory-combinatorics-trees-and-connectivity-test",
+          "chapter": "05-trees-and-connectivity",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:graph-theory-combinatorics-matching",
+          "chapter": "06-matching",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:graph-theory-combinatorics-matching-test",
+          "chapter": "06-matching",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:graph-theory-combinatorics-flows",
+          "chapter": "07-flows",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:graph-theory-combinatorics-flows-test",
+          "chapter": "07-flows",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:graph-theory-combinatorics-coloring",
+          "chapter": "08-coloring",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:graph-theory-combinatorics-coloring-test",
+          "chapter": "08-coloring",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:graph-theory-combinatorics-planarity",
+          "chapter": "09-planarity",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:graph-theory-combinatorics-planarity-test",
+          "chapter": "09-planarity",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:graph-theory-combinatorics-extremal-graphs",
+          "chapter": "10-extremal-graphs",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:graph-theory-combinatorics-extremal-graphs-test",
+          "chapter": "10-extremal-graphs",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:graph-theory-combinatorics-probabilistic-method",
+          "chapter": "11-probabilistic-method",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:graph-theory-combinatorics-probabilistic-method-test",
+          "chapter": "11-probabilistic-method",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:graph-theory-combinatorics-combinatorial-designs",
+          "chapter": "12-combinatorial-designs",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:graph-theory-combinatorics-combinatorial-designs-test",
+          "chapter": "12-combinatorial-designs",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:graph-theory-combinatorics-algebraic-combinatorics",
+          "chapter": "13-algebraic-combinatorics",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:graph-theory-combinatorics-algebraic-combinatorics-test",
+          "chapter": "13-algebraic-combinatorics",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:graph-theory-combinatorics-graph-theory-combinatorics-synthesis",
+          "chapter": "14-graph-theory-combinatorics-synthesis",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:graph-theory-combinatorics-graph-theory-combinatorics-synthesis-test",
+          "chapter": "14-graph-theory-combinatorics-synthesis",
+          "kind": "theorem"
+        }
+      ]
+    },
+    {
+      "slug": "harmonic-analysis",
+      "exports": [
+        {
+          "anchor": "def:harmonic-analysis-fourier-series",
+          "chapter": "01-fourier-series",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:harmonic-analysis-fourier-series-test",
+          "chapter": "01-fourier-series",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:harmonic-analysis-fourier-transform",
+          "chapter": "02-fourier-transform",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:harmonic-analysis-fourier-transform-test",
+          "chapter": "02-fourier-transform",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:harmonic-analysis-distributions",
+          "chapter": "03-distributions",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:harmonic-analysis-distributions-test",
+          "chapter": "03-distributions",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:harmonic-analysis-convolution",
+          "chapter": "04-convolution",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:harmonic-analysis-convolution-test",
+          "chapter": "04-convolution",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:harmonic-analysis-l2-methods",
+          "chapter": "05-l2-methods",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:harmonic-analysis-l2-methods-test",
+          "chapter": "05-l2-methods",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:harmonic-analysis-maximal-functions",
+          "chapter": "06-maximal-functions",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:harmonic-analysis-maximal-functions-test",
+          "chapter": "06-maximal-functions",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:harmonic-analysis-singular-integrals",
+          "chapter": "07-singular-integrals",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:harmonic-analysis-singular-integrals-test",
+          "chapter": "07-singular-integrals",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:harmonic-analysis-hilbert-transform",
+          "chapter": "08-hilbert-transform",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:harmonic-analysis-hilbert-transform-test",
+          "chapter": "08-hilbert-transform",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:harmonic-analysis-sobolev-spaces",
+          "chapter": "09-sobolev-spaces",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:harmonic-analysis-sobolev-spaces-test",
+          "chapter": "09-sobolev-spaces",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:harmonic-analysis-pde-applications",
+          "chapter": "10-pde-applications",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:harmonic-analysis-pde-applications-test",
+          "chapter": "10-pde-applications",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:harmonic-analysis-abstract-harmonic-analysis",
+          "chapter": "11-abstract-harmonic-analysis",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:harmonic-analysis-abstract-harmonic-analysis-test",
+          "chapter": "11-abstract-harmonic-analysis",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:harmonic-analysis-harmonic-analysis-synthesis",
+          "chapter": "12-harmonic-analysis-synthesis",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:harmonic-analysis-harmonic-analysis-synthesis-test",
+          "chapter": "12-harmonic-analysis-synthesis",
+          "kind": "theorem"
+        }
+      ]
+    },
+    {
+      "slug": "information-theory",
+      "exports": [
+        {
+          "anchor": "def:information-theory-entropy",
+          "chapter": "01-entropy",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:information-theory-entropy-test",
+          "chapter": "01-entropy",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:information-theory-source-coding",
+          "chapter": "02-source-coding",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:information-theory-source-coding-test",
+          "chapter": "02-source-coding",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:information-theory-channel-models",
+          "chapter": "03-channel-models",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:information-theory-channel-models-test",
+          "chapter": "03-channel-models",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:information-theory-channel-capacity",
+          "chapter": "04-channel-capacity",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:information-theory-channel-capacity-test",
+          "chapter": "04-channel-capacity",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:information-theory-mutual-information",
+          "chapter": "05-mutual-information",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:information-theory-mutual-information-test",
+          "chapter": "05-mutual-information",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:information-theory-typicality",
+          "chapter": "06-typicality",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:information-theory-typicality-test",
+          "chapter": "06-typicality",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:information-theory-error-correcting-codes",
+          "chapter": "07-error-correcting-codes",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:information-theory-error-correcting-codes-test",
+          "chapter": "07-error-correcting-codes",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:information-theory-rate-distortion",
+          "chapter": "08-rate-distortion",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:information-theory-rate-distortion-test",
+          "chapter": "08-rate-distortion",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:information-theory-information-geometry",
+          "chapter": "09-information-geometry",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:information-theory-information-geometry-test",
+          "chapter": "09-information-geometry",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:information-theory-network-information",
+          "chapter": "10-network-information",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:information-theory-network-information-test",
+          "chapter": "10-network-information",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:information-theory-statistical-learning-links",
+          "chapter": "11-statistical-learning-links",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:information-theory-statistical-learning-links-test",
+          "chapter": "11-statistical-learning-links",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:information-theory-information-theory-synthesis",
+          "chapter": "12-information-theory-synthesis",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:information-theory-information-theory-synthesis-test",
+          "chapter": "12-information-theory-synthesis",
+          "kind": "theorem"
+        }
+      ]
+    },
+    {
       "slug": "linear-algebra",
       "exports": [
         {
@@ -1077,6 +1742,316 @@
       ]
     },
     {
+      "slug": "machine-learning",
+      "exports": [
+        {
+          "anchor": "def:machine-learning-supervised-learning",
+          "chapter": "01-supervised-learning",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:machine-learning-supervised-learning-test",
+          "chapter": "01-supervised-learning",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:machine-learning-loss-and-risk",
+          "chapter": "02-loss-and-risk",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:machine-learning-loss-and-risk-test",
+          "chapter": "02-loss-and-risk",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:machine-learning-linear-models",
+          "chapter": "03-linear-models",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:machine-learning-linear-models-test",
+          "chapter": "03-linear-models",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:machine-learning-optimization",
+          "chapter": "04-optimization",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:machine-learning-optimization-test",
+          "chapter": "04-optimization",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:machine-learning-regularization",
+          "chapter": "05-regularization",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:machine-learning-regularization-test",
+          "chapter": "05-regularization",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:machine-learning-classification",
+          "chapter": "06-classification",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:machine-learning-classification-test",
+          "chapter": "06-classification",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:machine-learning-kernels",
+          "chapter": "07-kernels",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:machine-learning-kernels-test",
+          "chapter": "07-kernels",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:machine-learning-trees-and-ensembles",
+          "chapter": "08-trees-and-ensembles",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:machine-learning-trees-and-ensembles-test",
+          "chapter": "08-trees-and-ensembles",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:machine-learning-neural-networks",
+          "chapter": "09-neural-networks",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:machine-learning-neural-networks-test",
+          "chapter": "09-neural-networks",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:machine-learning-representation-learning",
+          "chapter": "10-representation-learning",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:machine-learning-representation-learning-test",
+          "chapter": "10-representation-learning",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:machine-learning-probabilistic-models",
+          "chapter": "11-probabilistic-models",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:machine-learning-probabilistic-models-test",
+          "chapter": "11-probabilistic-models",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:machine-learning-unsupervised-learning",
+          "chapter": "12-unsupervised-learning",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:machine-learning-unsupervised-learning-test",
+          "chapter": "12-unsupervised-learning",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:machine-learning-generative-models",
+          "chapter": "13-generative-models",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:machine-learning-generative-models-test",
+          "chapter": "13-generative-models",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:machine-learning-evaluation",
+          "chapter": "14-evaluation",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:machine-learning-evaluation-test",
+          "chapter": "14-evaluation",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:machine-learning-responsible-ml",
+          "chapter": "15-responsible-ml",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:machine-learning-responsible-ml-test",
+          "chapter": "15-responsible-ml",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:machine-learning-machine-learning-synthesis",
+          "chapter": "16-machine-learning-synthesis",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:machine-learning-machine-learning-synthesis-test",
+          "chapter": "16-machine-learning-synthesis",
+          "kind": "theorem"
+        }
+      ]
+    },
+    {
+      "slug": "number-theory",
+      "exports": [
+        {
+          "anchor": "def:number-theory-divisibility",
+          "chapter": "01-divisibility",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:number-theory-divisibility-test",
+          "chapter": "01-divisibility",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:number-theory-congruences",
+          "chapter": "02-congruences",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:number-theory-congruences-test",
+          "chapter": "02-congruences",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:number-theory-primes",
+          "chapter": "03-primes",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:number-theory-primes-test",
+          "chapter": "03-primes",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:number-theory-multiplicative-functions",
+          "chapter": "04-multiplicative-functions",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:number-theory-multiplicative-functions-test",
+          "chapter": "04-multiplicative-functions",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:number-theory-quadratic-reciprocity",
+          "chapter": "05-quadratic-reciprocity",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:number-theory-quadratic-reciprocity-test",
+          "chapter": "05-quadratic-reciprocity",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:number-theory-diophantine-equations",
+          "chapter": "06-diophantine-equations",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:number-theory-diophantine-equations-test",
+          "chapter": "06-diophantine-equations",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:number-theory-continued-fractions",
+          "chapter": "07-continued-fractions",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:number-theory-continued-fractions-test",
+          "chapter": "07-continued-fractions",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:number-theory-algebraic-number-theory",
+          "chapter": "08-algebraic-number-theory",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:number-theory-algebraic-number-theory-test",
+          "chapter": "08-algebraic-number-theory",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:number-theory-p-adic-numbers",
+          "chapter": "09-p-adic-numbers",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:number-theory-p-adic-numbers-test",
+          "chapter": "09-p-adic-numbers",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:number-theory-elliptic-curves",
+          "chapter": "10-elliptic-curves",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:number-theory-elliptic-curves-test",
+          "chapter": "10-elliptic-curves",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:number-theory-modular-arithmetic-algorithms",
+          "chapter": "11-modular-arithmetic-algorithms",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:number-theory-modular-arithmetic-algorithms-test",
+          "chapter": "11-modular-arithmetic-algorithms",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:number-theory-cryptographic-number-theory",
+          "chapter": "12-cryptographic-number-theory",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:number-theory-cryptographic-number-theory-test",
+          "chapter": "12-cryptographic-number-theory",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:number-theory-analytic-number-theory",
+          "chapter": "13-analytic-number-theory",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:number-theory-analytic-number-theory-test",
+          "chapter": "13-analytic-number-theory",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:number-theory-number-theory-synthesis",
+          "chapter": "14-number-theory-synthesis",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:number-theory-number-theory-synthesis-test",
+          "chapter": "14-number-theory-synthesis",
+          "kind": "theorem"
+        }
+      ]
+    },
+    {
       "slug": "numerical-analysis",
       "exports": [
         {
@@ -1197,6 +2172,131 @@
         {
           "anchor": "thm:numerical-analysis-numerical-analysis-synthesis-test",
           "chapter": "12-numerical-analysis-synthesis",
+          "kind": "theorem"
+        }
+      ]
+    },
+    {
+      "slug": "partial-differential-equations",
+      "exports": [
+        {
+          "anchor": "def:partial-differential-equations-first-order-pdes",
+          "chapter": "01-first-order-pdes",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:partial-differential-equations-first-order-pdes-test",
+          "chapter": "01-first-order-pdes",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:partial-differential-equations-heat-equation",
+          "chapter": "02-heat-equation",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:partial-differential-equations-heat-equation-test",
+          "chapter": "02-heat-equation",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:partial-differential-equations-wave-equation",
+          "chapter": "03-wave-equation",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:partial-differential-equations-wave-equation-test",
+          "chapter": "03-wave-equation",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:partial-differential-equations-laplace-equation",
+          "chapter": "04-laplace-equation",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:partial-differential-equations-laplace-equation-test",
+          "chapter": "04-laplace-equation",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:partial-differential-equations-weak-solutions",
+          "chapter": "05-weak-solutions",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:partial-differential-equations-weak-solutions-test",
+          "chapter": "05-weak-solutions",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:partial-differential-equations-sobolev-methods",
+          "chapter": "06-sobolev-methods",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:partial-differential-equations-sobolev-methods-test",
+          "chapter": "06-sobolev-methods",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:partial-differential-equations-green-functions",
+          "chapter": "07-green-functions",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:partial-differential-equations-green-functions-test",
+          "chapter": "07-green-functions",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:partial-differential-equations-distributions",
+          "chapter": "08-distributions",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:partial-differential-equations-distributions-test",
+          "chapter": "08-distributions",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:partial-differential-equations-fourier-methods",
+          "chapter": "09-fourier-methods",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:partial-differential-equations-fourier-methods-test",
+          "chapter": "09-fourier-methods",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:partial-differential-equations-elliptic-equations",
+          "chapter": "10-elliptic-equations",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:partial-differential-equations-elliptic-equations-test",
+          "chapter": "10-elliptic-equations",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:partial-differential-equations-nonlinear-introduction",
+          "chapter": "11-nonlinear-introduction",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:partial-differential-equations-nonlinear-introduction-test",
+          "chapter": "11-nonlinear-introduction",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:partial-differential-equations-partial-differential-equations-synthesis",
+          "chapter": "12-partial-differential-equations-synthesis",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:partial-differential-equations-partial-differential-equations-synthesis-test",
+          "chapter": "12-partial-differential-equations-synthesis",
           "kind": "theorem"
         }
       ]
@@ -1515,6 +2615,10 @@
           "kind": "definition"
         }
       ]
+    },
+    {
+      "slug": "qa",
+      "exports": []
     },
     {
       "slug": "real-analysis",

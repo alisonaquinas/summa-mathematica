@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:green-functions-concept",
+      "difficulty": "routine",
+      "originality_signature": "green-functions-concept-original",
+      "solution_anchor": "sol:green-functions-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:green-functions-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "green-functions-synthesis-original",
+      "solution_anchor": "sol:green-functions-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:green-functions-concept",
+      "exercise_anchor": "exr:green-functions-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:green-functions-synthesis",
+      "exercise_anchor": "exr:green-functions-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

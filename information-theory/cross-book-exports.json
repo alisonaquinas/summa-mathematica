@@ -1,0 +1,125 @@
+{
+  "book": "information-theory",
+  "exports": [
+    {
+      "anchor": "def:information-theory-entropy",
+      "chapter": "01-entropy",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:information-theory-entropy-test",
+      "chapter": "01-entropy",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:information-theory-source-coding",
+      "chapter": "02-source-coding",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:information-theory-source-coding-test",
+      "chapter": "02-source-coding",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:information-theory-channel-models",
+      "chapter": "03-channel-models",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:information-theory-channel-models-test",
+      "chapter": "03-channel-models",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:information-theory-channel-capacity",
+      "chapter": "04-channel-capacity",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:information-theory-channel-capacity-test",
+      "chapter": "04-channel-capacity",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:information-theory-mutual-information",
+      "chapter": "05-mutual-information",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:information-theory-mutual-information-test",
+      "chapter": "05-mutual-information",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:information-theory-typicality",
+      "chapter": "06-typicality",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:information-theory-typicality-test",
+      "chapter": "06-typicality",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:information-theory-error-correcting-codes",
+      "chapter": "07-error-correcting-codes",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:information-theory-error-correcting-codes-test",
+      "chapter": "07-error-correcting-codes",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:information-theory-rate-distortion",
+      "chapter": "08-rate-distortion",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:information-theory-rate-distortion-test",
+      "chapter": "08-rate-distortion",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:information-theory-information-geometry",
+      "chapter": "09-information-geometry",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:information-theory-information-geometry-test",
+      "chapter": "09-information-geometry",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:information-theory-network-information",
+      "chapter": "10-network-information",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:information-theory-network-information-test",
+      "chapter": "10-network-information",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:information-theory-statistical-learning-links",
+      "chapter": "11-statistical-learning-links",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:information-theory-statistical-learning-links-test",
+      "chapter": "11-statistical-learning-links",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:information-theory-information-theory-synthesis",
+      "chapter": "12-information-theory-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:information-theory-information-theory-synthesis-test",
+      "chapter": "12-information-theory-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

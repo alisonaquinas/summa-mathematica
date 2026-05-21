@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:reconstruction-concept",
+      "difficulty": "routine",
+      "originality_signature": "reconstruction-concept-original",
+      "solution_anchor": "sol:reconstruction-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:reconstruction-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "reconstruction-synthesis-original",
+      "solution_anchor": "sol:reconstruction-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:reconstruction-concept",
+      "exercise_anchor": "exr:reconstruction-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:reconstruction-synthesis",
+      "exercise_anchor": "exr:reconstruction-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

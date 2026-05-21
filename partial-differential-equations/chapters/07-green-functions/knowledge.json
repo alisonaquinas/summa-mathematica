@@ -1,0 +1,19 @@
+{
+  "chapter": "07-green-functions",
+  "definitions": [
+    {
+      "id": "def:partial-differential-equations-green-functions",
+      "term": "Green Functions"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:partial-differential-equations-green-functions-test",
+      "term": "Green Functions Test"
+    }
+  ],
+  "exports": [
+    "def:partial-differential-equations-green-functions",
+    "thm:partial-differential-equations-green-functions-test"
+  ]
+}

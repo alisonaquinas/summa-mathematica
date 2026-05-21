@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:segmentation-concept",
+      "difficulty": "routine",
+      "originality_signature": "segmentation-concept-original",
+      "solution_anchor": "sol:segmentation-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:segmentation-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "segmentation-synthesis-original",
+      "solution_anchor": "sol:segmentation-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:segmentation-concept",
+      "exercise_anchor": "exr:segmentation-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:segmentation-synthesis",
+      "exercise_anchor": "exr:segmentation-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

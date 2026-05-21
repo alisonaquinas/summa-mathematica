@@ -1,0 +1,19 @@
+{
+  "chapter": "03-edges-and-corners",
+  "definitions": [
+    {
+      "id": "def:computer-vision-edges-and-corners",
+      "term": "Edges And Corners"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:computer-vision-edges-and-corners-test",
+      "term": "Edges And Corners Test"
+    }
+  ],
+  "exports": [
+    "def:computer-vision-edges-and-corners",
+    "thm:computer-vision-edges-and-corners-test"
+  ]
+}

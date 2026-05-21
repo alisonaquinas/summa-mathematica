@@ -1,0 +1,19 @@
+{
+  "chapter": "11-nonlinear-introduction",
+  "definitions": [
+    {
+      "id": "def:partial-differential-equations-nonlinear-introduction",
+      "term": "Nonlinear Introduction"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:partial-differential-equations-nonlinear-introduction-test",
+      "term": "Nonlinear Introduction Test"
+    }
+  ],
+  "exports": [
+    "def:partial-differential-equations-nonlinear-introduction",
+    "thm:partial-differential-equations-nonlinear-introduction-test"
+  ]
+}

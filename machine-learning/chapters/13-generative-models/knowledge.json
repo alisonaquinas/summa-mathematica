@@ -1,0 +1,19 @@
+{
+  "chapter": "13-generative-models",
+  "definitions": [
+    {
+      "id": "def:machine-learning-generative-models",
+      "term": "Generative Models"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:machine-learning-generative-models-test",
+      "term": "Generative Models Test"
+    }
+  ],
+  "exports": [
+    "def:machine-learning-generative-models",
+    "thm:machine-learning-generative-models-test"
+  ]
+}

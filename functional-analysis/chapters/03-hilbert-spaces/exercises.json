@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:hilbert-spaces-concept",
+      "difficulty": "routine",
+      "originality_signature": "hilbert-spaces-concept-original",
+      "solution_anchor": "sol:hilbert-spaces-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:hilbert-spaces-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "hilbert-spaces-synthesis-original",
+      "solution_anchor": "sol:hilbert-spaces-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:hilbert-spaces-concept",
+      "exercise_anchor": "exr:hilbert-spaces-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:hilbert-spaces-synthesis",
+      "exercise_anchor": "exr:hilbert-spaces-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:heat-equation-concept",
+      "difficulty": "routine",
+      "originality_signature": "heat-equation-concept-original",
+      "solution_anchor": "sol:heat-equation-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:heat-equation-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "heat-equation-synthesis-original",
+      "solution_anchor": "sol:heat-equation-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:heat-equation-concept",
+      "exercise_anchor": "exr:heat-equation-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:heat-equation-synthesis",
+      "exercise_anchor": "exr:heat-equation-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

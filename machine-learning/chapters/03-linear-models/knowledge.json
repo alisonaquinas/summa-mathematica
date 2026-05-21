@@ -1,0 +1,19 @@
+{
+  "chapter": "03-linear-models",
+  "definitions": [
+    {
+      "id": "def:machine-learning-linear-models",
+      "term": "Linear Models"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:machine-learning-linear-models-test",
+      "term": "Linear Models Test"
+    }
+  ],
+  "exports": [
+    "def:machine-learning-linear-models",
+    "thm:machine-learning-linear-models-test"
+  ]
+}

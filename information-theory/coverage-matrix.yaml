@@ -1,0 +1,116 @@
+sources:
+- key: information-theory-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-entropy
+  source: information-theory-repo-derived
+  source_note: Repo-derived source records the teaching intent for Entropy.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-entropy#def:information-theory-entropy
+  - 01-entropy#thm:information-theory-entropy-test
+- id: topic-source-coding
+  source: information-theory-repo-derived
+  source_note: Repo-derived source records the teaching intent for Source Coding.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-source-coding#def:information-theory-source-coding
+  - 02-source-coding#thm:information-theory-source-coding-test
+- id: topic-channel-models
+  source: information-theory-repo-derived
+  source_note: Repo-derived source records the teaching intent for Channel Models.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-channel-models#def:information-theory-channel-models
+  - 03-channel-models#thm:information-theory-channel-models-test
+- id: topic-channel-capacity
+  source: information-theory-repo-derived
+  source_note: Repo-derived source records the teaching intent for Channel Capacity.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-channel-capacity#def:information-theory-channel-capacity
+  - 04-channel-capacity#thm:information-theory-channel-capacity-test
+- id: topic-mutual-information
+  source: information-theory-repo-derived
+  source_note: Repo-derived source records the teaching intent for Mutual Information.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-mutual-information#def:information-theory-mutual-information
+  - 05-mutual-information#thm:information-theory-mutual-information-test
+- id: topic-typicality
+  source: information-theory-repo-derived
+  source_note: Repo-derived source records the teaching intent for Typicality.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-typicality#def:information-theory-typicality
+  - 06-typicality#thm:information-theory-typicality-test
+- id: topic-error-correcting-codes
+  source: information-theory-repo-derived
+  source_note: Repo-derived source records the teaching intent for Error Correcting
+    Codes.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-error-correcting-codes#def:information-theory-error-correcting-codes
+  - 07-error-correcting-codes#thm:information-theory-error-correcting-codes-test
+- id: topic-rate-distortion
+  source: information-theory-repo-derived
+  source_note: Repo-derived source records the teaching intent for Rate Distortion.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-rate-distortion#def:information-theory-rate-distortion
+  - 08-rate-distortion#thm:information-theory-rate-distortion-test
+- id: topic-information-geometry
+  source: information-theory-repo-derived
+  source_note: Repo-derived source records the teaching intent for Information Geometry.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-information-geometry#def:information-theory-information-geometry
+  - 09-information-geometry#thm:information-theory-information-geometry-test
+- id: topic-network-information
+  source: information-theory-repo-derived
+  source_note: Repo-derived source records the teaching intent for Network Information.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 10-network-information#def:information-theory-network-information
+  - 10-network-information#thm:information-theory-network-information-test
+- id: topic-statistical-learning-links
+  source: information-theory-repo-derived
+  source_note: Repo-derived source records the teaching intent for Statistical Learning
+    Links.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 11-statistical-learning-links#def:information-theory-statistical-learning-links
+  - 11-statistical-learning-links#thm:information-theory-statistical-learning-links-test
+- id: topic-information-theory-synthesis
+  source: information-theory-repo-derived
+  source_note: Repo-derived source records the teaching intent for Information Theory
+    Synthesis.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 12-information-theory-synthesis#def:information-theory-information-theory-synthesis
+  - 12-information-theory-synthesis#thm:information-theory-information-theory-synthesis-test

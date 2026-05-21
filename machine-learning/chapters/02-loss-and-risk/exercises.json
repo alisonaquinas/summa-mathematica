@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:loss-and-risk-concept",
+      "difficulty": "routine",
+      "originality_signature": "loss-and-risk-concept-original",
+      "solution_anchor": "sol:loss-and-risk-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:loss-and-risk-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "loss-and-risk-synthesis-original",
+      "solution_anchor": "sol:loss-and-risk-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:loss-and-risk-concept",
+      "exercise_anchor": "exr:loss-and-risk-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:loss-and-risk-synthesis",
+      "exercise_anchor": "exr:loss-and-risk-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

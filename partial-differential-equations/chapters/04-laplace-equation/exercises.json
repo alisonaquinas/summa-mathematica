@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:laplace-equation-concept",
+      "difficulty": "routine",
+      "originality_signature": "laplace-equation-concept-original",
+      "solution_anchor": "sol:laplace-equation-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:laplace-equation-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "laplace-equation-synthesis-original",
+      "solution_anchor": "sol:laplace-equation-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:laplace-equation-concept",
+      "exercise_anchor": "exr:laplace-equation-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:laplace-equation-synthesis",
+      "exercise_anchor": "exr:laplace-equation-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

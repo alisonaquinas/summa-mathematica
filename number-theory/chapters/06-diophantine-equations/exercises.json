@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:diophantine-equations-concept",
+      "difficulty": "routine",
+      "originality_signature": "diophantine-equations-concept-original",
+      "solution_anchor": "sol:diophantine-equations-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:diophantine-equations-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "diophantine-equations-synthesis-original",
+      "solution_anchor": "sol:diophantine-equations-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:diophantine-equations-concept",
+      "exercise_anchor": "exr:diophantine-equations-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:diophantine-equations-synthesis",
+      "exercise_anchor": "exr:diophantine-equations-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

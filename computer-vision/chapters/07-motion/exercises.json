@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:motion-concept",
+      "difficulty": "routine",
+      "originality_signature": "motion-concept-original",
+      "solution_anchor": "sol:motion-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:motion-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "motion-synthesis-original",
+      "solution_anchor": "sol:motion-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:motion-concept",
+      "exercise_anchor": "exr:motion-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:motion-synthesis",
+      "exercise_anchor": "exr:motion-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

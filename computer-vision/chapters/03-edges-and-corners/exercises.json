@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:edges-and-corners-concept",
+      "difficulty": "routine",
+      "originality_signature": "edges-and-corners-concept-original",
+      "solution_anchor": "sol:edges-and-corners-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:edges-and-corners-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "edges-and-corners-synthesis-original",
+      "solution_anchor": "sol:edges-and-corners-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:edges-and-corners-concept",
+      "exercise_anchor": "exr:edges-and-corners-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:edges-and-corners-synthesis",
+      "exercise_anchor": "exr:edges-and-corners-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

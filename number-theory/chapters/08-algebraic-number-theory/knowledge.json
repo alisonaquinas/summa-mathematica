@@ -1,0 +1,19 @@
+{
+  "chapter": "08-algebraic-number-theory",
+  "definitions": [
+    {
+      "id": "def:number-theory-algebraic-number-theory",
+      "term": "Algebraic Number Theory"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:number-theory-algebraic-number-theory-test",
+      "term": "Algebraic Number Theory Test"
+    }
+  ],
+  "exports": [
+    "def:number-theory-algebraic-number-theory",
+    "thm:number-theory-algebraic-number-theory-test"
+  ]
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ex:abstract-harmonic-analysis-check",
+    "problem": "Check a constructed abstract-harmonic-analysis response.",
+    "setup": "Name the object, operation, and verification condition.",
+    "steps": [
+      "Name the object.",
+      "Apply the operation.",
+      "Verify the condition."
+    ],
+    "answer": "The response is correct when all three parts are present.",
+    "check": "The verification uses the stated condition."
+  }
+]

@@ -1,0 +1,132 @@
+sources:
+- key: graph-theory-combinatorics-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-counting-principles
+  source: graph-theory-combinatorics-repo-derived
+  source_note: Repo-derived source records the teaching intent for Counting Principles.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-counting-principles#def:graph-theory-combinatorics-counting-principles
+  - 01-counting-principles#thm:graph-theory-combinatorics-counting-principles-test
+- id: topic-generating-functions
+  source: graph-theory-combinatorics-repo-derived
+  source_note: Repo-derived source records the teaching intent for Generating Functions.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-generating-functions#def:graph-theory-combinatorics-generating-functions
+  - 02-generating-functions#thm:graph-theory-combinatorics-generating-functions-test
+- id: topic-recurrence-relations
+  source: graph-theory-combinatorics-repo-derived
+  source_note: Repo-derived source records the teaching intent for Recurrence Relations.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-recurrence-relations#def:graph-theory-combinatorics-recurrence-relations
+  - 03-recurrence-relations#thm:graph-theory-combinatorics-recurrence-relations-test
+- id: topic-graph-basics
+  source: graph-theory-combinatorics-repo-derived
+  source_note: Repo-derived source records the teaching intent for Graph Basics.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-graph-basics#def:graph-theory-combinatorics-graph-basics
+  - 04-graph-basics#thm:graph-theory-combinatorics-graph-basics-test
+- id: topic-trees-and-connectivity
+  source: graph-theory-combinatorics-repo-derived
+  source_note: Repo-derived source records the teaching intent for Trees And Connectivity.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-trees-and-connectivity#def:graph-theory-combinatorics-trees-and-connectivity
+  - 05-trees-and-connectivity#thm:graph-theory-combinatorics-trees-and-connectivity-test
+- id: topic-matching
+  source: graph-theory-combinatorics-repo-derived
+  source_note: Repo-derived source records the teaching intent for Matching.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-matching#def:graph-theory-combinatorics-matching
+  - 06-matching#thm:graph-theory-combinatorics-matching-test
+- id: topic-flows
+  source: graph-theory-combinatorics-repo-derived
+  source_note: Repo-derived source records the teaching intent for Flows.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-flows#def:graph-theory-combinatorics-flows
+  - 07-flows#thm:graph-theory-combinatorics-flows-test
+- id: topic-coloring
+  source: graph-theory-combinatorics-repo-derived
+  source_note: Repo-derived source records the teaching intent for Coloring.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-coloring#def:graph-theory-combinatorics-coloring
+  - 08-coloring#thm:graph-theory-combinatorics-coloring-test
+- id: topic-planarity
+  source: graph-theory-combinatorics-repo-derived
+  source_note: Repo-derived source records the teaching intent for Planarity.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-planarity#def:graph-theory-combinatorics-planarity
+  - 09-planarity#thm:graph-theory-combinatorics-planarity-test
+- id: topic-extremal-graphs
+  source: graph-theory-combinatorics-repo-derived
+  source_note: Repo-derived source records the teaching intent for Extremal Graphs.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 10-extremal-graphs#def:graph-theory-combinatorics-extremal-graphs
+  - 10-extremal-graphs#thm:graph-theory-combinatorics-extremal-graphs-test
+- id: topic-probabilistic-method
+  source: graph-theory-combinatorics-repo-derived
+  source_note: Repo-derived source records the teaching intent for Probabilistic Method.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 11-probabilistic-method#def:graph-theory-combinatorics-probabilistic-method
+  - 11-probabilistic-method#thm:graph-theory-combinatorics-probabilistic-method-test
+- id: topic-combinatorial-designs
+  source: graph-theory-combinatorics-repo-derived
+  source_note: Repo-derived source records the teaching intent for Combinatorial Designs.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 12-combinatorial-designs#def:graph-theory-combinatorics-combinatorial-designs
+  - 12-combinatorial-designs#thm:graph-theory-combinatorics-combinatorial-designs-test
+- id: topic-algebraic-combinatorics
+  source: graph-theory-combinatorics-repo-derived
+  source_note: Repo-derived source records the teaching intent for Algebraic Combinatorics.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 13-algebraic-combinatorics#def:graph-theory-combinatorics-algebraic-combinatorics
+  - 13-algebraic-combinatorics#thm:graph-theory-combinatorics-algebraic-combinatorics-test
+- id: topic-graph-theory-combinatorics-synthesis
+  source: graph-theory-combinatorics-repo-derived
+  source_note: Repo-derived source records the teaching intent for Graph Theory Combinatorics
+    Synthesis.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 14-graph-theory-combinatorics-synthesis#def:graph-theory-combinatorics-graph-theory-combinatorics-synthesis
+  - 14-graph-theory-combinatorics-synthesis#thm:graph-theory-combinatorics-graph-theory-combinatorics-synthesis-test

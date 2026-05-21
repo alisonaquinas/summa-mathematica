@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:unsupervised-learning-concept",
+      "difficulty": "routine",
+      "originality_signature": "unsupervised-learning-concept-original",
+      "solution_anchor": "sol:unsupervised-learning-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:unsupervised-learning-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "unsupervised-learning-synthesis-original",
+      "solution_anchor": "sol:unsupervised-learning-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:unsupervised-learning-concept",
+      "exercise_anchor": "exr:unsupervised-learning-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:unsupervised-learning-synthesis",
+      "exercise_anchor": "exr:unsupervised-learning-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

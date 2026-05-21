@@ -1,0 +1,19 @@
+{
+  "chapter": "10-representation-learning",
+  "definitions": [
+    {
+      "id": "def:machine-learning-representation-learning",
+      "term": "Representation Learning"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:machine-learning-representation-learning-test",
+      "term": "Representation Learning Test"
+    }
+  ],
+  "exports": [
+    "def:machine-learning-representation-learning",
+    "thm:machine-learning-representation-learning-test"
+  ]
+}

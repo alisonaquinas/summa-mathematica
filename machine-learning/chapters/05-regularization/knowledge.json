@@ -1,0 +1,19 @@
+{
+  "chapter": "05-regularization",
+  "definitions": [
+    {
+      "id": "def:machine-learning-regularization",
+      "term": "Regularization"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:machine-learning-regularization-test",
+      "term": "Regularization Test"
+    }
+  ],
+  "exports": [
+    "def:machine-learning-regularization",
+    "thm:machine-learning-regularization-test"
+  ]
+}

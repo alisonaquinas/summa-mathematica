@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:first-order-pdes-concept",
+      "difficulty": "routine",
+      "originality_signature": "first-order-pdes-concept-original",
+      "solution_anchor": "sol:first-order-pdes-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:first-order-pdes-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "first-order-pdes-synthesis-original",
+      "solution_anchor": "sol:first-order-pdes-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:first-order-pdes-concept",
+      "exercise_anchor": "exr:first-order-pdes-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:first-order-pdes-synthesis",
+      "exercise_anchor": "exr:first-order-pdes-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

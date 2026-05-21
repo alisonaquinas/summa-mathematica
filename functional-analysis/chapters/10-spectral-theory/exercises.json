@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:spectral-theory-concept",
+      "difficulty": "routine",
+      "originality_signature": "spectral-theory-concept-original",
+      "solution_anchor": "sol:spectral-theory-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:spectral-theory-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "spectral-theory-synthesis-original",
+      "solution_anchor": "sol:spectral-theory-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:spectral-theory-concept",
+      "exercise_anchor": "exr:spectral-theory-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:spectral-theory-synthesis",
+      "exercise_anchor": "exr:spectral-theory-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

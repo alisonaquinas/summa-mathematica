@@ -1,0 +1,19 @@
+{
+  "chapter": "02-congruences",
+  "definitions": [
+    {
+      "id": "def:number-theory-congruences",
+      "term": "Congruences"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:number-theory-congruences-test",
+      "term": "Congruences Test"
+    }
+  ],
+  "exports": [
+    "def:number-theory-congruences",
+    "thm:number-theory-congruences-test"
+  ]
+}

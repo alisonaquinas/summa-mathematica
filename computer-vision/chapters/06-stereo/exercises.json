@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:stereo-concept",
+      "difficulty": "routine",
+      "originality_signature": "stereo-concept-original",
+      "solution_anchor": "sol:stereo-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:stereo-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "stereo-synthesis-original",
+      "solution_anchor": "sol:stereo-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:stereo-concept",
+      "exercise_anchor": "exr:stereo-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:stereo-synthesis",
+      "exercise_anchor": "exr:stereo-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "chapter": "06-matching",
+  "definitions": [
+    {
+      "id": "def:graph-theory-combinatorics-matching",
+      "term": "Matching"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:graph-theory-combinatorics-matching-test",
+      "term": "Matching Test"
+    }
+  ],
+  "exports": [
+    "def:graph-theory-combinatorics-matching",
+    "thm:graph-theory-combinatorics-matching-test"
+  ]
+}

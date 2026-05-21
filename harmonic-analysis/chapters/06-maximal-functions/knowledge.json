@@ -1,0 +1,19 @@
+{
+  "chapter": "06-maximal-functions",
+  "definitions": [
+    {
+      "id": "def:harmonic-analysis-maximal-functions",
+      "term": "Maximal Functions"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:harmonic-analysis-maximal-functions-test",
+      "term": "Maximal Functions Test"
+    }
+  ],
+  "exports": [
+    "def:harmonic-analysis-maximal-functions",
+    "thm:harmonic-analysis-maximal-functions-test"
+  ]
+}

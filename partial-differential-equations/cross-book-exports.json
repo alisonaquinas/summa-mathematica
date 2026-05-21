@@ -1,0 +1,125 @@
+{
+  "book": "partial-differential-equations",
+  "exports": [
+    {
+      "anchor": "def:partial-differential-equations-first-order-pdes",
+      "chapter": "01-first-order-pdes",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:partial-differential-equations-first-order-pdes-test",
+      "chapter": "01-first-order-pdes",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:partial-differential-equations-heat-equation",
+      "chapter": "02-heat-equation",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:partial-differential-equations-heat-equation-test",
+      "chapter": "02-heat-equation",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:partial-differential-equations-wave-equation",
+      "chapter": "03-wave-equation",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:partial-differential-equations-wave-equation-test",
+      "chapter": "03-wave-equation",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:partial-differential-equations-laplace-equation",
+      "chapter": "04-laplace-equation",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:partial-differential-equations-laplace-equation-test",
+      "chapter": "04-laplace-equation",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:partial-differential-equations-weak-solutions",
+      "chapter": "05-weak-solutions",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:partial-differential-equations-weak-solutions-test",
+      "chapter": "05-weak-solutions",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:partial-differential-equations-sobolev-methods",
+      "chapter": "06-sobolev-methods",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:partial-differential-equations-sobolev-methods-test",
+      "chapter": "06-sobolev-methods",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:partial-differential-equations-green-functions",
+      "chapter": "07-green-functions",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:partial-differential-equations-green-functions-test",
+      "chapter": "07-green-functions",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:partial-differential-equations-distributions",
+      "chapter": "08-distributions",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:partial-differential-equations-distributions-test",
+      "chapter": "08-distributions",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:partial-differential-equations-fourier-methods",
+      "chapter": "09-fourier-methods",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:partial-differential-equations-fourier-methods-test",
+      "chapter": "09-fourier-methods",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:partial-differential-equations-elliptic-equations",
+      "chapter": "10-elliptic-equations",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:partial-differential-equations-elliptic-equations-test",
+      "chapter": "10-elliptic-equations",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:partial-differential-equations-nonlinear-introduction",
+      "chapter": "11-nonlinear-introduction",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:partial-differential-equations-nonlinear-introduction-test",
+      "chapter": "11-nonlinear-introduction",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:partial-differential-equations-partial-differential-equations-synthesis",
+      "chapter": "12-partial-differential-equations-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:partial-differential-equations-partial-differential-equations-synthesis-test",
+      "chapter": "12-partial-differential-equations-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

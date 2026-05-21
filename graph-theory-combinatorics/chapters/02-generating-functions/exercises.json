@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:generating-functions-concept",
+      "difficulty": "routine",
+      "originality_signature": "generating-functions-concept-original",
+      "solution_anchor": "sol:generating-functions-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:generating-functions-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "generating-functions-synthesis-original",
+      "solution_anchor": "sol:generating-functions-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:generating-functions-concept",
+      "exercise_anchor": "exr:generating-functions-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:generating-functions-synthesis",
+      "exercise_anchor": "exr:generating-functions-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

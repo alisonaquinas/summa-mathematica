@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:image-formation-concept",
+      "difficulty": "routine",
+      "originality_signature": "image-formation-concept-original",
+      "solution_anchor": "sol:image-formation-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:image-formation-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "image-formation-synthesis-original",
+      "solution_anchor": "sol:image-formation-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:image-formation-concept",
+      "exercise_anchor": "exr:image-formation-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:image-formation-synthesis",
+      "exercise_anchor": "exr:image-formation-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

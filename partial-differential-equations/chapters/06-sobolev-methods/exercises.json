@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:sobolev-methods-concept",
+      "difficulty": "routine",
+      "originality_signature": "sobolev-methods-concept-original",
+      "solution_anchor": "sol:sobolev-methods-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:sobolev-methods-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "sobolev-methods-synthesis-original",
+      "solution_anchor": "sol:sobolev-methods-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:sobolev-methods-concept",
+      "exercise_anchor": "exr:sobolev-methods-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:sobolev-methods-synthesis",
+      "exercise_anchor": "exr:sobolev-methods-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

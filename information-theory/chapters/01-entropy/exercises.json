@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:entropy-concept",
+      "difficulty": "routine",
+      "originality_signature": "entropy-concept-original",
+      "solution_anchor": "sol:entropy-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:entropy-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "entropy-synthesis-original",
+      "solution_anchor": "sol:entropy-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:entropy-concept",
+      "exercise_anchor": "exr:entropy-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:entropy-synthesis",
+      "exercise_anchor": "exr:entropy-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

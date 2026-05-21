@@ -1,0 +1,19 @@
+{
+  "chapter": "06-hahn-banach",
+  "definitions": [
+    {
+      "id": "def:functional-analysis-hahn-banach",
+      "term": "Hahn Banach"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:functional-analysis-hahn-banach-test",
+      "term": "Hahn Banach Test"
+    }
+  ],
+  "exports": [
+    "def:functional-analysis-hahn-banach",
+    "thm:functional-analysis-hahn-banach-test"
+  ]
+}

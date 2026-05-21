@@ -1,0 +1,19 @@
+{
+  "chapter": "02-filtering",
+  "definitions": [
+    {
+      "id": "def:computer-vision-filtering",
+      "term": "Filtering"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:computer-vision-filtering-test",
+      "term": "Filtering Test"
+    }
+  ],
+  "exports": [
+    "def:computer-vision-filtering",
+    "thm:computer-vision-filtering-test"
+  ]
+}

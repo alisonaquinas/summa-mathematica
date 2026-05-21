@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:congruences-concept",
+      "difficulty": "routine",
+      "originality_signature": "congruences-concept-original",
+      "solution_anchor": "sol:congruences-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:congruences-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "congruences-synthesis-original",
+      "solution_anchor": "sol:congruences-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:congruences-concept",
+      "exercise_anchor": "exr:congruences-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:congruences-synthesis",
+      "exercise_anchor": "exr:congruences-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

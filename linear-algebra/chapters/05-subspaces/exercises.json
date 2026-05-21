@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:subspaces-concept",
+      "difficulty": "routine",
+      "originality_signature": "subspaces-concept-original",
+      "solution_anchor": "sol:subspaces-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:subspaces-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "subspaces-synthesis-original",
+      "solution_anchor": "sol:subspaces-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:subspaces-concept",
+      "exercise_anchor": "exr:subspaces-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:subspaces-synthesis",
+      "exercise_anchor": "exr:subspaces-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

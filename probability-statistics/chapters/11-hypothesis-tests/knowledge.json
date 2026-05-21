@@ -1,0 +1,19 @@
+{
+  "chapter": "11-hypothesis-tests",
+  "definitions": [
+    {
+      "id": "def:probability-statistics-hypothesis-tests",
+      "term": "Hypothesis Tests"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:probability-statistics-hypothesis-tests-test",
+      "term": "Hypothesis Tests Test"
+    }
+  ],
+  "exports": [
+    "def:probability-statistics-hypothesis-tests",
+    "thm:probability-statistics-hypothesis-tests-test"
+  ]
+}

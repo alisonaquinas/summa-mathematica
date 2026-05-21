@@ -1,0 +1,19 @@
+{
+  "chapter": "07-rank-nullity",
+  "definitions": [
+    {
+      "id": "def:linear-algebra-rank-nullity",
+      "term": "Rank Nullity"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:linear-algebra-rank-nullity-test",
+      "term": "Rank Nullity Test"
+    }
+  ],
+  "exports": [
+    "def:linear-algebra-rank-nullity",
+    "thm:linear-algebra-rank-nullity-test"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "chapter": "01-change-and-limits",
+  "definitions": [
+    {
+      "id": "def:calculus-sequence-change-and-limits",
+      "term": "Change And Limits"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:calculus-sequence-change-and-limits-test",
+      "term": "Change And Limits Test"
+    }
+  ],
+  "exports": [
+    "def:calculus-sequence-change-and-limits",
+    "thm:calculus-sequence-change-and-limits-test"
+  ]
+}

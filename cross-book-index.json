@@ -1,0 +1,920 @@
+{
+  "version": 1,
+  "books": [
+    {
+      "slug": "algebra-foundations",
+      "exports": [
+        {
+          "anchor": "def:algebra-foundations-numbers-and-expressions",
+          "chapter": "01-numbers-and-expressions",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:algebra-foundations-numbers-and-expressions-test",
+          "chapter": "01-numbers-and-expressions",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:algebra-foundations-linear-equations",
+          "chapter": "02-linear-equations",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:algebra-foundations-linear-equations-test",
+          "chapter": "02-linear-equations",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:algebra-foundations-inequalities-and-intervals",
+          "chapter": "03-inequalities-and-intervals",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:algebra-foundations-inequalities-and-intervals-test",
+          "chapter": "03-inequalities-and-intervals",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:algebra-foundations-functions-and-graphs",
+          "chapter": "04-functions-and-graphs",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:algebra-foundations-functions-and-graphs-test",
+          "chapter": "04-functions-and-graphs",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:algebra-foundations-linear-models",
+          "chapter": "05-linear-models",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:algebra-foundations-linear-models-test",
+          "chapter": "05-linear-models",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:algebra-foundations-quadratic-structure",
+          "chapter": "06-quadratic-structure",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:algebra-foundations-quadratic-structure-test",
+          "chapter": "06-quadratic-structure",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:algebra-foundations-polynomials",
+          "chapter": "07-polynomials",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:algebra-foundations-polynomials-test",
+          "chapter": "07-polynomials",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:algebra-foundations-rational-expressions",
+          "chapter": "08-rational-expressions",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:algebra-foundations-rational-expressions-test",
+          "chapter": "08-rational-expressions",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:algebra-foundations-radicals-and-exponents",
+          "chapter": "09-radicals-and-exponents",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:algebra-foundations-radicals-and-exponents-test",
+          "chapter": "09-radicals-and-exponents",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:algebra-foundations-exponential-models",
+          "chapter": "10-exponential-models",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:algebra-foundations-exponential-models-test",
+          "chapter": "10-exponential-models",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:algebra-foundations-logarithmic-models",
+          "chapter": "11-logarithmic-models",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:algebra-foundations-logarithmic-models-test",
+          "chapter": "11-logarithmic-models",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:algebra-foundations-systems-of-equations",
+          "chapter": "12-systems-of-equations",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:algebra-foundations-systems-of-equations-test",
+          "chapter": "12-systems-of-equations",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:algebra-foundations-sequences-and-series",
+          "chapter": "13-sequences-and-series",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:algebra-foundations-sequences-and-series-test",
+          "chapter": "13-sequences-and-series",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:algebra-foundations-algebraic-synthesis",
+          "chapter": "14-algebraic-synthesis",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:algebra-foundations-algebraic-synthesis-test",
+          "chapter": "14-algebraic-synthesis",
+          "kind": "theorem"
+        }
+      ]
+    },
+    {
+      "slug": "calculus-sequence",
+      "exports": [
+        {
+          "anchor": "def:calculus-sequence-change-and-limits",
+          "chapter": "01-change-and-limits",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:calculus-sequence-change-and-limits-test",
+          "chapter": "01-change-and-limits",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:calculus-sequence-continuity",
+          "chapter": "02-continuity",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:calculus-sequence-continuity-test",
+          "chapter": "02-continuity",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:calculus-sequence-derivative-meaning",
+          "chapter": "03-derivative-meaning",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:calculus-sequence-derivative-meaning-test",
+          "chapter": "03-derivative-meaning",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:calculus-sequence-derivative-rules",
+          "chapter": "04-derivative-rules",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:calculus-sequence-derivative-rules-test",
+          "chapter": "04-derivative-rules",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:calculus-sequence-applications-of-derivatives",
+          "chapter": "05-applications-of-derivatives",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:calculus-sequence-applications-of-derivatives-test",
+          "chapter": "05-applications-of-derivatives",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:calculus-sequence-integral-meaning",
+          "chapter": "06-integral-meaning",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:calculus-sequence-integral-meaning-test",
+          "chapter": "06-integral-meaning",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:calculus-sequence-integral-techniques",
+          "chapter": "07-integral-techniques",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:calculus-sequence-integral-techniques-test",
+          "chapter": "07-integral-techniques",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:calculus-sequence-applications-of-integrals",
+          "chapter": "08-applications-of-integrals",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:calculus-sequence-applications-of-integrals-test",
+          "chapter": "08-applications-of-integrals",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:calculus-sequence-sequences-and-series",
+          "chapter": "09-sequences-and-series",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:calculus-sequence-sequences-and-series-test",
+          "chapter": "09-sequences-and-series",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:calculus-sequence-power-series",
+          "chapter": "10-power-series",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:calculus-sequence-power-series-test",
+          "chapter": "10-power-series",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:calculus-sequence-parametric-and-polar",
+          "chapter": "11-parametric-and-polar",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:calculus-sequence-parametric-and-polar-test",
+          "chapter": "11-parametric-and-polar",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:calculus-sequence-vectors-and-space",
+          "chapter": "12-vectors-and-space",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:calculus-sequence-vectors-and-space-test",
+          "chapter": "12-vectors-and-space",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:calculus-sequence-partial-derivatives",
+          "chapter": "13-partial-derivatives",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:calculus-sequence-partial-derivatives-test",
+          "chapter": "13-partial-derivatives",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:calculus-sequence-multiple-integrals",
+          "chapter": "14-multiple-integrals",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:calculus-sequence-multiple-integrals-test",
+          "chapter": "14-multiple-integrals",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:calculus-sequence-vector-fields",
+          "chapter": "15-vector-fields",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:calculus-sequence-vector-fields-test",
+          "chapter": "15-vector-fields",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:calculus-sequence-line-integrals",
+          "chapter": "16-line-integrals",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:calculus-sequence-line-integrals-test",
+          "chapter": "16-line-integrals",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:calculus-sequence-surface-integrals",
+          "chapter": "17-surface-integrals",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:calculus-sequence-surface-integrals-test",
+          "chapter": "17-surface-integrals",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:calculus-sequence-calculus-synthesis",
+          "chapter": "18-calculus-synthesis",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:calculus-sequence-calculus-synthesis-test",
+          "chapter": "18-calculus-synthesis",
+          "kind": "theorem"
+        }
+      ]
+    },
+    {
+      "slug": "differential-equations",
+      "exports": [
+        {
+          "anchor": "def:differential-equations-modeling-with-odes",
+          "chapter": "01-modeling-with-odes",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:differential-equations-modeling-with-odes-test",
+          "chapter": "01-modeling-with-odes",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:differential-equations-separable-equations",
+          "chapter": "02-separable-equations",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:differential-equations-separable-equations-test",
+          "chapter": "02-separable-equations",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:differential-equations-linear-first-order-equations",
+          "chapter": "03-linear-first-order-equations",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:differential-equations-linear-first-order-equations-test",
+          "chapter": "03-linear-first-order-equations",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:differential-equations-qualitative-behavior",
+          "chapter": "04-qualitative-behavior",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:differential-equations-qualitative-behavior-test",
+          "chapter": "04-qualitative-behavior",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:differential-equations-second-order-equations",
+          "chapter": "05-second-order-equations",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:differential-equations-second-order-equations-test",
+          "chapter": "05-second-order-equations",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:differential-equations-forcing-and-resonance",
+          "chapter": "06-forcing-and-resonance",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:differential-equations-forcing-and-resonance-test",
+          "chapter": "06-forcing-and-resonance",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:differential-equations-systems-of-equations",
+          "chapter": "07-systems-of-equations",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:differential-equations-systems-of-equations-test",
+          "chapter": "07-systems-of-equations",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:differential-equations-phase-plane",
+          "chapter": "08-phase-plane",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:differential-equations-phase-plane-test",
+          "chapter": "08-phase-plane",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:differential-equations-series-solutions",
+          "chapter": "09-series-solutions",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:differential-equations-series-solutions-test",
+          "chapter": "09-series-solutions",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:differential-equations-laplace-transform",
+          "chapter": "10-laplace-transform",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:differential-equations-laplace-transform-test",
+          "chapter": "10-laplace-transform",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:differential-equations-boundary-value-problems",
+          "chapter": "11-boundary-value-problems",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:differential-equations-boundary-value-problems-test",
+          "chapter": "11-boundary-value-problems",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:differential-equations-differential-equations-synthesis",
+          "chapter": "12-differential-equations-synthesis",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:differential-equations-differential-equations-synthesis-test",
+          "chapter": "12-differential-equations-synthesis",
+          "kind": "theorem"
+        }
+      ]
+    },
+    {
+      "slug": "linear-algebra",
+      "exports": [
+        {
+          "anchor": "def:linear-algebra-vectors-and-linear-combinations",
+          "chapter": "01-vectors-and-linear-combinations",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:linear-algebra-vectors-and-linear-combinations-test",
+          "chapter": "01-vectors-and-linear-combinations",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:linear-algebra-systems-and-elimination",
+          "chapter": "02-systems-and-elimination",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:linear-algebra-systems-and-elimination-test",
+          "chapter": "02-systems-and-elimination",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:linear-algebra-matrix-algebra",
+          "chapter": "03-matrix-algebra",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:linear-algebra-matrix-algebra-test",
+          "chapter": "03-matrix-algebra",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:linear-algebra-linear-transformations",
+          "chapter": "04-linear-transformations",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:linear-algebra-linear-transformations-test",
+          "chapter": "04-linear-transformations",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:linear-algebra-subspaces",
+          "chapter": "05-subspaces",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:linear-algebra-subspaces-test",
+          "chapter": "05-subspaces",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:linear-algebra-bases-and-dimension",
+          "chapter": "06-bases-and-dimension",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:linear-algebra-bases-and-dimension-test",
+          "chapter": "06-bases-and-dimension",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:linear-algebra-rank-nullity",
+          "chapter": "07-rank-nullity",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:linear-algebra-rank-nullity-test",
+          "chapter": "07-rank-nullity",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:linear-algebra-determinants",
+          "chapter": "08-determinants",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:linear-algebra-determinants-test",
+          "chapter": "08-determinants",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:linear-algebra-eigenvalues",
+          "chapter": "09-eigenvalues",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:linear-algebra-eigenvalues-test",
+          "chapter": "09-eigenvalues",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:linear-algebra-diagonalization",
+          "chapter": "10-diagonalization",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:linear-algebra-diagonalization-test",
+          "chapter": "10-diagonalization",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:linear-algebra-inner-products",
+          "chapter": "11-inner-products",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:linear-algebra-inner-products-test",
+          "chapter": "11-inner-products",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:linear-algebra-orthogonality",
+          "chapter": "12-orthogonality",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:linear-algebra-orthogonality-test",
+          "chapter": "12-orthogonality",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:linear-algebra-spectral-ideas",
+          "chapter": "13-spectral-ideas",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:linear-algebra-spectral-ideas-test",
+          "chapter": "13-spectral-ideas",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:linear-algebra-linear-algebra-synthesis",
+          "chapter": "14-linear-algebra-synthesis",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:linear-algebra-linear-algebra-synthesis-test",
+          "chapter": "14-linear-algebra-synthesis",
+          "kind": "theorem"
+        }
+      ]
+    },
+    {
+      "slug": "phase6-smoke",
+      "exports": [
+        {
+          "anchor": "def:statement",
+          "chapter": "01-purpose",
+          "kind": "definition"
+        }
+      ]
+    },
+    {
+      "slug": "probability-statistics",
+      "exports": [
+        {
+          "anchor": "def:probability-statistics-sample-spaces",
+          "chapter": "01-sample-spaces",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:probability-statistics-sample-spaces-test",
+          "chapter": "01-sample-spaces",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:probability-statistics-conditional-probability",
+          "chapter": "02-conditional-probability",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:probability-statistics-conditional-probability-test",
+          "chapter": "02-conditional-probability",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:probability-statistics-random-variables",
+          "chapter": "03-random-variables",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:probability-statistics-random-variables-test",
+          "chapter": "03-random-variables",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:probability-statistics-expectation-and-variance",
+          "chapter": "04-expectation-and-variance",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:probability-statistics-expectation-and-variance-test",
+          "chapter": "04-expectation-and-variance",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:probability-statistics-common-distributions",
+          "chapter": "05-common-distributions",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:probability-statistics-common-distributions-test",
+          "chapter": "05-common-distributions",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:probability-statistics-joint-distributions",
+          "chapter": "06-joint-distributions",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:probability-statistics-joint-distributions-test",
+          "chapter": "06-joint-distributions",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:probability-statistics-limit-theorems",
+          "chapter": "07-limit-theorems",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:probability-statistics-limit-theorems-test",
+          "chapter": "07-limit-theorems",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:probability-statistics-sampling",
+          "chapter": "08-sampling",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:probability-statistics-sampling-test",
+          "chapter": "08-sampling",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:probability-statistics-estimation",
+          "chapter": "09-estimation",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:probability-statistics-estimation-test",
+          "chapter": "09-estimation",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:probability-statistics-confidence-intervals",
+          "chapter": "10-confidence-intervals",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:probability-statistics-confidence-intervals-test",
+          "chapter": "10-confidence-intervals",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:probability-statistics-hypothesis-tests",
+          "chapter": "11-hypothesis-tests",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:probability-statistics-hypothesis-tests-test",
+          "chapter": "11-hypothesis-tests",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:probability-statistics-regression",
+          "chapter": "12-regression",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:probability-statistics-regression-test",
+          "chapter": "12-regression",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:probability-statistics-bayesian-updating",
+          "chapter": "13-bayesian-updating",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:probability-statistics-bayesian-updating-test",
+          "chapter": "13-bayesian-updating",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:probability-statistics-simulation",
+          "chapter": "14-simulation",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:probability-statistics-simulation-test",
+          "chapter": "14-simulation",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:probability-statistics-statistical-reporting",
+          "chapter": "15-statistical-reporting",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:probability-statistics-statistical-reporting-test",
+          "chapter": "15-statistical-reporting",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:probability-statistics-probability-statistics-synthesis",
+          "chapter": "16-probability-statistics-synthesis",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:probability-statistics-probability-statistics-synthesis-test",
+          "chapter": "16-probability-statistics-synthesis",
+          "kind": "theorem"
+        }
+      ]
+    },
+    {
+      "slug": "proof-and-sets",
+      "exports": [
+        {
+          "anchor": "proof-and-sets:def:statement",
+          "chapter": "01-mathematical-speech",
+          "kind": "definition"
+        },
+        {
+          "anchor": "proof-and-sets:def:quantifier-scope",
+          "chapter": "01-mathematical-speech",
+          "kind": "definition"
+        },
+        {
+          "anchor": "proof-and-sets:prop:implication-test",
+          "chapter": "01-mathematical-speech",
+          "kind": "definition"
+        },
+        {
+          "anchor": "proof-and-sets:def:set",
+          "chapter": "02-sets-and-membership",
+          "kind": "definition"
+        },
+        {
+          "anchor": "proof-and-sets:def:subset",
+          "chapter": "02-sets-and-membership",
+          "kind": "definition"
+        },
+        {
+          "anchor": "proof-and-sets:thm:set-equality-test",
+          "chapter": "02-sets-and-membership",
+          "kind": "definition"
+        },
+        {
+          "anchor": "proof-and-sets:def:function",
+          "chapter": "03-functions-and-relations",
+          "kind": "definition"
+        },
+        {
+          "anchor": "proof-and-sets:def:image",
+          "chapter": "03-functions-and-relations",
+          "kind": "definition"
+        },
+        {
+          "anchor": "proof-and-sets:def:relation",
+          "chapter": "03-functions-and-relations",
+          "kind": "definition"
+        },
+        {
+          "anchor": "proof-and-sets:def:direct-proof",
+          "chapter": "04-direct-proof",
+          "kind": "definition"
+        },
+        {
+          "anchor": "proof-and-sets:thm:direct-proof-test",
+          "chapter": "04-direct-proof",
+          "kind": "definition"
+        },
+        {
+          "anchor": "proof-and-sets:def:contrapositive-and-contradiction",
+          "chapter": "05-contrapositive-and-contradiction",
+          "kind": "definition"
+        },
+        {
+          "anchor": "proof-and-sets:thm:contrapositive-and-contradiction-test",
+          "chapter": "05-contrapositive-and-contradiction",
+          "kind": "definition"
+        },
+        {
+          "anchor": "proof-and-sets:def:induction",
+          "chapter": "06-induction",
+          "kind": "definition"
+        },
+        {
+          "anchor": "proof-and-sets:thm:induction-test",
+          "chapter": "06-induction",
+          "kind": "definition"
+        },
+        {
+          "anchor": "proof-and-sets:def:set-operations",
+          "chapter": "07-set-operations",
+          "kind": "definition"
+        },
+        {
+          "anchor": "proof-and-sets:thm:set-operations-test",
+          "chapter": "07-set-operations",
+          "kind": "definition"
+        },
+        {
+          "anchor": "proof-and-sets:def:relations-and-equivalence",
+          "chapter": "08-relations-and-equivalence",
+          "kind": "definition"
+        },
+        {
+          "anchor": "proof-and-sets:thm:relations-and-equivalence-test",
+          "chapter": "08-relations-and-equivalence",
+          "kind": "definition"
+        },
+        {
+          "anchor": "proof-and-sets:def:orders",
+          "chapter": "09-orders",
+          "kind": "definition"
+        },
+        {
+          "anchor": "proof-and-sets:thm:orders-test",
+          "chapter": "09-orders",
+          "kind": "definition"
+        },
+        {
+          "anchor": "proof-and-sets:def:counting-and-cardinality",
+          "chapter": "10-counting-and-cardinality",
+          "kind": "definition"
+        },
+        {
+          "anchor": "proof-and-sets:thm:counting-and-cardinality-test",
+          "chapter": "10-counting-and-cardinality",
+          "kind": "definition"
+        },
+        {
+          "anchor": "proof-and-sets:def:proof-strategy",
+          "chapter": "11-proof-strategy",
+          "kind": "definition"
+        },
+        {
+          "anchor": "proof-and-sets:thm:proof-strategy-test",
+          "chapter": "11-proof-strategy",
+          "kind": "definition"
+        },
+        {
+          "anchor": "proof-and-sets:def:proof-and-sets-synthesis",
+          "chapter": "12-proof-and-sets-synthesis",
+          "kind": "definition"
+        },
+        {
+          "anchor": "proof-and-sets:thm:proof-and-sets-synthesis-test",
+          "chapter": "12-proof-and-sets-synthesis",
+          "kind": "definition"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "chapter": "02-conditional-probability",
+  "definitions": [
+    {
+      "id": "def:probability-statistics-conditional-probability",
+      "term": "Conditional Probability"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:probability-statistics-conditional-probability-test",
+      "term": "Conditional Probability Test"
+    }
+  ],
+  "exports": [
+    "def:probability-statistics-conditional-probability",
+    "thm:probability-statistics-conditional-probability-test"
+  ]
+}

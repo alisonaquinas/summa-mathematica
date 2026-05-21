@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:boundary-value-problems-concept",
+      "difficulty": "routine",
+      "originality_signature": "boundary-value-problems-concept-original",
+      "solution_anchor": "sol:boundary-value-problems-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:boundary-value-problems-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "boundary-value-problems-synthesis-original",
+      "solution_anchor": "sol:boundary-value-problems-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:boundary-value-problems-concept",
+      "exercise_anchor": "exr:boundary-value-problems-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:boundary-value-problems-synthesis",
+      "exercise_anchor": "exr:boundary-value-problems-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

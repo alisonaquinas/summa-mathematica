@@ -1,0 +1,19 @@
+{
+  "chapter": "03-inequalities-and-intervals",
+  "definitions": [
+    {
+      "id": "def:algebra-foundations-inequalities-and-intervals",
+      "term": "Inequalities And Intervals"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:algebra-foundations-inequalities-and-intervals-test",
+      "term": "Inequalities And Intervals Test"
+    }
+  ],
+  "exports": [
+    "def:algebra-foundations-inequalities-and-intervals",
+    "thm:algebra-foundations-inequalities-and-intervals-test"
+  ]
+}

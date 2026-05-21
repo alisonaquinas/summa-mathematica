@@ -1,0 +1,19 @@
+{
+  "chapter": "07-polynomials",
+  "definitions": [
+    {
+      "id": "def:algebra-foundations-polynomials",
+      "term": "Polynomials"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:algebra-foundations-polynomials-test",
+      "term": "Polynomials Test"
+    }
+  ],
+  "exports": [
+    "def:algebra-foundations-polynomials",
+    "thm:algebra-foundations-polynomials-test"
+  ]
+}

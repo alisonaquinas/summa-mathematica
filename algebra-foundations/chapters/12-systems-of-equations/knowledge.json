@@ -1,0 +1,19 @@
+{
+  "chapter": "12-systems-of-equations",
+  "definitions": [
+    {
+      "id": "def:algebra-foundations-systems-of-equations",
+      "term": "Systems Of Equations"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:algebra-foundations-systems-of-equations-test",
+      "term": "Systems Of Equations Test"
+    }
+  ],
+  "exports": [
+    "def:algebra-foundations-systems-of-equations",
+    "thm:algebra-foundations-systems-of-equations-test"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "chapter": "02-systems-and-elimination",
+  "definitions": [
+    {
+      "id": "def:linear-algebra-systems-and-elimination",
+      "term": "Systems And Elimination"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:linear-algebra-systems-and-elimination-test",
+      "term": "Systems And Elimination Test"
+    }
+  ],
+  "exports": [
+    "def:linear-algebra-systems-and-elimination",
+    "thm:linear-algebra-systems-and-elimination-test"
+  ]
+}

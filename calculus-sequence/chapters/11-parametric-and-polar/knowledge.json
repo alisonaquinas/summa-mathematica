@@ -1,0 +1,19 @@
+{
+  "chapter": "11-parametric-and-polar",
+  "definitions": [
+    {
+      "id": "def:calculus-sequence-parametric-and-polar",
+      "term": "Parametric And Polar"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:calculus-sequence-parametric-and-polar-test",
+      "term": "Parametric And Polar Test"
+    }
+  ],
+  "exports": [
+    "def:calculus-sequence-parametric-and-polar",
+    "thm:calculus-sequence-parametric-and-polar-test"
+  ]
+}

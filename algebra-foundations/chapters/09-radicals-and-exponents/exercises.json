@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:radicals-and-exponents-concept",
+      "difficulty": "routine",
+      "originality_signature": "radicals-and-exponents-concept-original",
+      "solution_anchor": "sol:radicals-and-exponents-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:radicals-and-exponents-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "radicals-and-exponents-synthesis-original",
+      "solution_anchor": "sol:radicals-and-exponents-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:radicals-and-exponents-concept",
+      "exercise_anchor": "exr:radicals-and-exponents-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:radicals-and-exponents-synthesis",
+      "exercise_anchor": "exr:radicals-and-exponents-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

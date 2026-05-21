@@ -1,0 +1,19 @@
+{
+  "chapter": "03-random-variables",
+  "definitions": [
+    {
+      "id": "def:probability-statistics-random-variables",
+      "term": "Random Variables"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:probability-statistics-random-variables-test",
+      "term": "Random Variables Test"
+    }
+  ],
+  "exports": [
+    "def:probability-statistics-random-variables",
+    "thm:probability-statistics-random-variables-test"
+  ]
+}

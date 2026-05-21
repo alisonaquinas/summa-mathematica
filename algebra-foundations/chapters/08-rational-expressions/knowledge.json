@@ -1,0 +1,19 @@
+{
+  "chapter": "08-rational-expressions",
+  "definitions": [
+    {
+      "id": "def:algebra-foundations-rational-expressions",
+      "term": "Rational Expressions"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:algebra-foundations-rational-expressions-test",
+      "term": "Rational Expressions Test"
+    }
+  ],
+  "exports": [
+    "def:algebra-foundations-rational-expressions",
+    "thm:algebra-foundations-rational-expressions-test"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "chapter": "14-linear-algebra-synthesis",
+  "definitions": [
+    {
+      "id": "def:linear-algebra-linear-algebra-synthesis",
+      "term": "Linear Algebra Synthesis"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:linear-algebra-linear-algebra-synthesis-test",
+      "term": "Linear Algebra Synthesis Test"
+    }
+  ],
+  "exports": [
+    "def:linear-algebra-linear-algebra-synthesis",
+    "thm:linear-algebra-linear-algebra-synthesis-test"
+  ]
+}

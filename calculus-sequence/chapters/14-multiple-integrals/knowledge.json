@@ -1,0 +1,19 @@
+{
+  "chapter": "14-multiple-integrals",
+  "definitions": [
+    {
+      "id": "def:calculus-sequence-multiple-integrals",
+      "term": "Multiple Integrals"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:calculus-sequence-multiple-integrals-test",
+      "term": "Multiple Integrals Test"
+    }
+  ],
+  "exports": [
+    "def:calculus-sequence-multiple-integrals",
+    "thm:calculus-sequence-multiple-integrals-test"
+  ]
+}

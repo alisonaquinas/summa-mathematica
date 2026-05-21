@@ -1,0 +1,19 @@
+{
+  "chapter": "11-proof-strategy",
+  "definitions": [
+    {
+      "id": "def:proof-strategy",
+      "term": "Proof Strategy"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:proof-strategy-test",
+      "term": "Proof Strategy Test"
+    }
+  ],
+  "exports": [
+    "def:proof-strategy",
+    "thm:proof-strategy-test"
+  ]
+}

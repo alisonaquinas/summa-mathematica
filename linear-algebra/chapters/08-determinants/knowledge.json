@@ -1,0 +1,19 @@
+{
+  "chapter": "08-determinants",
+  "definitions": [
+    {
+      "id": "def:linear-algebra-determinants",
+      "term": "Determinants"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:linear-algebra-determinants-test",
+      "term": "Determinants Test"
+    }
+  ],
+  "exports": [
+    "def:linear-algebra-determinants",
+    "thm:linear-algebra-determinants-test"
+  ]
+}

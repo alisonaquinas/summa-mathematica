@@ -1,0 +1,19 @@
+{
+  "chapter": "17-surface-integrals",
+  "definitions": [
+    {
+      "id": "def:calculus-sequence-surface-integrals",
+      "term": "Surface Integrals"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:calculus-sequence-surface-integrals-test",
+      "term": "Surface Integrals Test"
+    }
+  ],
+  "exports": [
+    "def:calculus-sequence-surface-integrals",
+    "thm:calculus-sequence-surface-integrals-test"
+  ]
+}

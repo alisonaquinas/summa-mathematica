@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:estimation-concept",
+      "difficulty": "routine",
+      "originality_signature": "estimation-concept-original",
+      "solution_anchor": "sol:estimation-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:estimation-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "estimation-synthesis-original",
+      "solution_anchor": "sol:estimation-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:estimation-concept",
+      "exercise_anchor": "exr:estimation-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:estimation-synthesis",
+      "exercise_anchor": "exr:estimation-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

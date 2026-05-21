@@ -1,0 +1,19 @@
+{
+  "chapter": "13-partial-derivatives",
+  "definitions": [
+    {
+      "id": "def:calculus-sequence-partial-derivatives",
+      "term": "Partial Derivatives"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:calculus-sequence-partial-derivatives-test",
+      "term": "Partial Derivatives Test"
+    }
+  ],
+  "exports": [
+    "def:calculus-sequence-partial-derivatives",
+    "thm:calculus-sequence-partial-derivatives-test"
+  ]
+}

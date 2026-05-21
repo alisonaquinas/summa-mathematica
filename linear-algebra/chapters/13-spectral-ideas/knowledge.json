@@ -1,0 +1,19 @@
+{
+  "chapter": "13-spectral-ideas",
+  "definitions": [
+    {
+      "id": "def:linear-algebra-spectral-ideas",
+      "term": "Spectral Ideas"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:linear-algebra-spectral-ideas-test",
+      "term": "Spectral Ideas Test"
+    }
+  ],
+  "exports": [
+    "def:linear-algebra-spectral-ideas",
+    "thm:linear-algebra-spectral-ideas-test"
+  ]
+}

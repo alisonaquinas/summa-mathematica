@@ -1,0 +1,19 @@
+{
+  "chapter": "12-orthogonality",
+  "definitions": [
+    {
+      "id": "def:linear-algebra-orthogonality",
+      "term": "Orthogonality"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:linear-algebra-orthogonality-test",
+      "term": "Orthogonality Test"
+    }
+  ],
+  "exports": [
+    "def:linear-algebra-orthogonality",
+    "thm:linear-algebra-orthogonality-test"
+  ]
+}

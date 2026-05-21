@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:vector-fields-concept",
+      "difficulty": "routine",
+      "originality_signature": "vector-fields-concept-original",
+      "solution_anchor": "sol:vector-fields-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:vector-fields-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "vector-fields-synthesis-original",
+      "solution_anchor": "sol:vector-fields-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:vector-fields-concept",
+      "exercise_anchor": "exr:vector-fields-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:vector-fields-synthesis",
+      "exercise_anchor": "exr:vector-fields-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

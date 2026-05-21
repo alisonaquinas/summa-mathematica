@@ -1,0 +1,19 @@
+{
+  "chapter": "04-derivative-rules",
+  "definitions": [
+    {
+      "id": "def:calculus-sequence-derivative-rules",
+      "term": "Derivative Rules"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:calculus-sequence-derivative-rules-test",
+      "term": "Derivative Rules Test"
+    }
+  ],
+  "exports": [
+    "def:calculus-sequence-derivative-rules",
+    "thm:calculus-sequence-derivative-rules-test"
+  ]
+}

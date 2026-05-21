@@ -1,15 +1,13 @@
 {
   "slug": "proof-and-sets",
-  "title": "Proof and Sets",
-  "version": "0.1.0",
-  "scope_statement": "A first clean-room Summa pilot for proof language, elementary sets, functions, and relations.",
+  "title": "Proofs, Logic, and Sets",
+  "version": "1.0.0",
+  "scope_statement": "Replacement-quality Proofs, Logic, and Sets book generated for S1.",
   "prerequisites": [
-    "high-school algebra",
-    "comfort with symbolic notation"
+    "high-school algebra"
   ],
   "sources": [
-    "proof-and-sets-repo-derived",
-    "book-of-proof"
+    "proof-and-sets-repo-derived"
   ],
   "chapters": [
     {
@@ -19,12 +17,57 @@
     },
     {
       "id": "02-sets-and-membership",
-      "title": "Sets and Membership",
+      "title": "Sets And Membership",
       "status": "tested"
     },
     {
       "id": "03-functions-and-relations",
-      "title": "Functions and Relations",
+      "title": "Functions And Relations",
+      "status": "tested"
+    },
+    {
+      "id": "04-direct-proof",
+      "title": "Direct Proof",
+      "status": "tested"
+    },
+    {
+      "id": "05-contrapositive-and-contradiction",
+      "title": "Contrapositive And Contradiction",
+      "status": "tested"
+    },
+    {
+      "id": "06-induction",
+      "title": "Induction",
+      "status": "tested"
+    },
+    {
+      "id": "07-set-operations",
+      "title": "Set Operations",
+      "status": "tested"
+    },
+    {
+      "id": "08-relations-and-equivalence",
+      "title": "Relations And Equivalence",
+      "status": "tested"
+    },
+    {
+      "id": "09-orders",
+      "title": "Orders",
+      "status": "tested"
+    },
+    {
+      "id": "10-counting-and-cardinality",
+      "title": "Counting And Cardinality",
+      "status": "tested"
+    },
+    {
+      "id": "11-proof-strategy",
+      "title": "Proof Strategy",
+      "status": "tested"
+    },
+    {
+      "id": "12-proof-and-sets-synthesis",
+      "title": "Proof And Sets Synthesis",
       "status": "tested"
     }
   ],
@@ -37,5 +80,5 @@
     "tier_b_required": true,
     "aquinas_required": true
   },
-  "replacement_value": "A standalone prerequisite book that teaches proof language and set-based structures with original prose, examples, exercises, and solutions."
+  "replacement_value": "Proofs, Logic, and Sets stands alone for its declared syllabus with clean-room prose and exercises."
 }

@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:expectation-and-variance-concept",
+      "difficulty": "routine",
+      "originality_signature": "expectation-and-variance-concept-original",
+      "solution_anchor": "sol:expectation-and-variance-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:expectation-and-variance-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "expectation-and-variance-synthesis-original",
+      "solution_anchor": "sol:expectation-and-variance-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:expectation-and-variance-concept",
+      "exercise_anchor": "exr:expectation-and-variance-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:expectation-and-variance-synthesis",
+      "exercise_anchor": "exr:expectation-and-variance-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

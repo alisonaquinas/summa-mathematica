@@ -1,0 +1,19 @@
+{
+  "chapter": "06-integral-meaning",
+  "definitions": [
+    {
+      "id": "def:calculus-sequence-integral-meaning",
+      "term": "Integral Meaning"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:calculus-sequence-integral-meaning-test",
+      "term": "Integral Meaning Test"
+    }
+  ],
+  "exports": [
+    "def:calculus-sequence-integral-meaning",
+    "thm:calculus-sequence-integral-meaning-test"
+  ]
+}

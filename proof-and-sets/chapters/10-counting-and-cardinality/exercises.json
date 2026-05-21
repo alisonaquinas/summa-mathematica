@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:counting-and-cardinality-concept",
+      "difficulty": "routine",
+      "originality_signature": "counting-and-cardinality-concept-original",
+      "solution_anchor": "sol:counting-and-cardinality-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:counting-and-cardinality-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "counting-and-cardinality-synthesis-original",
+      "solution_anchor": "sol:counting-and-cardinality-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:counting-and-cardinality-concept",
+      "exercise_anchor": "exr:counting-and-cardinality-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:counting-and-cardinality-synthesis",
+      "exercise_anchor": "exr:counting-and-cardinality-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

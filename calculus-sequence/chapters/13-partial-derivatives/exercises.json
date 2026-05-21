@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:partial-derivatives-concept",
+      "difficulty": "routine",
+      "originality_signature": "partial-derivatives-concept-original",
+      "solution_anchor": "sol:partial-derivatives-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:partial-derivatives-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "partial-derivatives-synthesis-original",
+      "solution_anchor": "sol:partial-derivatives-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:partial-derivatives-concept",
+      "exercise_anchor": "exr:partial-derivatives-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:partial-derivatives-synthesis",
+      "exercise_anchor": "exr:partial-derivatives-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

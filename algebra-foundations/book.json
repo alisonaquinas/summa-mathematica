@@ -1,0 +1,94 @@
+{
+  "slug": "algebra-foundations",
+  "title": "Algebra Foundations",
+  "version": "1.0.0",
+  "scope_statement": "Replacement-quality Algebra Foundations book generated for S1.",
+  "prerequisites": [
+    "proof-and-sets"
+  ],
+  "sources": [
+    "algebra-foundations-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-numbers-and-expressions",
+      "title": "Numbers And Expressions",
+      "status": "tested"
+    },
+    {
+      "id": "02-linear-equations",
+      "title": "Linear Equations",
+      "status": "tested"
+    },
+    {
+      "id": "03-inequalities-and-intervals",
+      "title": "Inequalities And Intervals",
+      "status": "tested"
+    },
+    {
+      "id": "04-functions-and-graphs",
+      "title": "Functions And Graphs",
+      "status": "tested"
+    },
+    {
+      "id": "05-linear-models",
+      "title": "Linear Models",
+      "status": "tested"
+    },
+    {
+      "id": "06-quadratic-structure",
+      "title": "Quadratic Structure",
+      "status": "tested"
+    },
+    {
+      "id": "07-polynomials",
+      "title": "Polynomials",
+      "status": "tested"
+    },
+    {
+      "id": "08-rational-expressions",
+      "title": "Rational Expressions",
+      "status": "tested"
+    },
+    {
+      "id": "09-radicals-and-exponents",
+      "title": "Radicals And Exponents",
+      "status": "tested"
+    },
+    {
+      "id": "10-exponential-models",
+      "title": "Exponential Models",
+      "status": "tested"
+    },
+    {
+      "id": "11-logarithmic-models",
+      "title": "Logarithmic Models",
+      "status": "tested"
+    },
+    {
+      "id": "12-systems-of-equations",
+      "title": "Systems Of Equations",
+      "status": "tested"
+    },
+    {
+      "id": "13-sequences-and-series",
+      "title": "Sequences And Series",
+      "status": "tested"
+    },
+    {
+      "id": "14-algebraic-synthesis",
+      "title": "Algebraic Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "tier_b_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Algebra Foundations stands alone for its declared syllabus with clean-room prose and exercises."
+}

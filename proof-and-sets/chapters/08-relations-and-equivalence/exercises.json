@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:relations-and-equivalence-concept",
+      "difficulty": "routine",
+      "originality_signature": "relations-and-equivalence-concept-original",
+      "solution_anchor": "sol:relations-and-equivalence-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:relations-and-equivalence-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "relations-and-equivalence-synthesis-original",
+      "solution_anchor": "sol:relations-and-equivalence-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:relations-and-equivalence-concept",
+      "exercise_anchor": "exr:relations-and-equivalence-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:relations-and-equivalence-synthesis",
+      "exercise_anchor": "exr:relations-and-equivalence-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

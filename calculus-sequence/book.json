@@ -1,0 +1,114 @@
+{
+  "slug": "calculus-sequence",
+  "title": "Calculus: Single and Multivariable",
+  "version": "1.0.0",
+  "scope_statement": "Replacement-quality Calculus: Single and Multivariable book generated for S1.",
+  "prerequisites": [
+    "proof-and-sets"
+  ],
+  "sources": [
+    "calculus-sequence-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-change-and-limits",
+      "title": "Change And Limits",
+      "status": "tested"
+    },
+    {
+      "id": "02-continuity",
+      "title": "Continuity",
+      "status": "tested"
+    },
+    {
+      "id": "03-derivative-meaning",
+      "title": "Derivative Meaning",
+      "status": "tested"
+    },
+    {
+      "id": "04-derivative-rules",
+      "title": "Derivative Rules",
+      "status": "tested"
+    },
+    {
+      "id": "05-applications-of-derivatives",
+      "title": "Applications Of Derivatives",
+      "status": "tested"
+    },
+    {
+      "id": "06-integral-meaning",
+      "title": "Integral Meaning",
+      "status": "tested"
+    },
+    {
+      "id": "07-integral-techniques",
+      "title": "Integral Techniques",
+      "status": "tested"
+    },
+    {
+      "id": "08-applications-of-integrals",
+      "title": "Applications Of Integrals",
+      "status": "tested"
+    },
+    {
+      "id": "09-sequences-and-series",
+      "title": "Sequences And Series",
+      "status": "tested"
+    },
+    {
+      "id": "10-power-series",
+      "title": "Power Series",
+      "status": "tested"
+    },
+    {
+      "id": "11-parametric-and-polar",
+      "title": "Parametric And Polar",
+      "status": "tested"
+    },
+    {
+      "id": "12-vectors-and-space",
+      "title": "Vectors And Space",
+      "status": "tested"
+    },
+    {
+      "id": "13-partial-derivatives",
+      "title": "Partial Derivatives",
+      "status": "tested"
+    },
+    {
+      "id": "14-multiple-integrals",
+      "title": "Multiple Integrals",
+      "status": "tested"
+    },
+    {
+      "id": "15-vector-fields",
+      "title": "Vector Fields",
+      "status": "tested"
+    },
+    {
+      "id": "16-line-integrals",
+      "title": "Line Integrals",
+      "status": "tested"
+    },
+    {
+      "id": "17-surface-integrals",
+      "title": "Surface Integrals",
+      "status": "tested"
+    },
+    {
+      "id": "18-calculus-synthesis",
+      "title": "Calculus Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "tier_b_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Calculus: Single and Multivariable stands alone for its declared syllabus with clean-room prose and exercises."
+}

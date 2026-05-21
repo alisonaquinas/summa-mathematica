@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:vectors-and-linear-combinations-concept",
+      "difficulty": "routine",
+      "originality_signature": "vectors-and-linear-combinations-concept-original",
+      "solution_anchor": "sol:vectors-and-linear-combinations-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:vectors-and-linear-combinations-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "vectors-and-linear-combinations-synthesis-original",
+      "solution_anchor": "sol:vectors-and-linear-combinations-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:vectors-and-linear-combinations-concept",
+      "exercise_anchor": "exr:vectors-and-linear-combinations-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:vectors-and-linear-combinations-synthesis",
+      "exercise_anchor": "exr:vectors-and-linear-combinations-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

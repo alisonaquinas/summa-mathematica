@@ -1,0 +1,132 @@
+sources:
+- key: algebra-foundations-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-numbers-and-expressions
+  source: algebra-foundations-repo-derived
+  source_note: Repo-derived source records the teaching intent for Numbers And Expressions.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-numbers-and-expressions#def:algebra-foundations-numbers-and-expressions
+  - 01-numbers-and-expressions#thm:algebra-foundations-numbers-and-expressions-test
+- id: topic-linear-equations
+  source: algebra-foundations-repo-derived
+  source_note: Repo-derived source records the teaching intent for Linear Equations.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-linear-equations#def:algebra-foundations-linear-equations
+  - 02-linear-equations#thm:algebra-foundations-linear-equations-test
+- id: topic-inequalities-and-intervals
+  source: algebra-foundations-repo-derived
+  source_note: Repo-derived source records the teaching intent for Inequalities And
+    Intervals.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-inequalities-and-intervals#def:algebra-foundations-inequalities-and-intervals
+  - 03-inequalities-and-intervals#thm:algebra-foundations-inequalities-and-intervals-test
+- id: topic-functions-and-graphs
+  source: algebra-foundations-repo-derived
+  source_note: Repo-derived source records the teaching intent for Functions And Graphs.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-functions-and-graphs#def:algebra-foundations-functions-and-graphs
+  - 04-functions-and-graphs#thm:algebra-foundations-functions-and-graphs-test
+- id: topic-linear-models
+  source: algebra-foundations-repo-derived
+  source_note: Repo-derived source records the teaching intent for Linear Models.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-linear-models#def:algebra-foundations-linear-models
+  - 05-linear-models#thm:algebra-foundations-linear-models-test
+- id: topic-quadratic-structure
+  source: algebra-foundations-repo-derived
+  source_note: Repo-derived source records the teaching intent for Quadratic Structure.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-quadratic-structure#def:algebra-foundations-quadratic-structure
+  - 06-quadratic-structure#thm:algebra-foundations-quadratic-structure-test
+- id: topic-polynomials
+  source: algebra-foundations-repo-derived
+  source_note: Repo-derived source records the teaching intent for Polynomials.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-polynomials#def:algebra-foundations-polynomials
+  - 07-polynomials#thm:algebra-foundations-polynomials-test
+- id: topic-rational-expressions
+  source: algebra-foundations-repo-derived
+  source_note: Repo-derived source records the teaching intent for Rational Expressions.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-rational-expressions#def:algebra-foundations-rational-expressions
+  - 08-rational-expressions#thm:algebra-foundations-rational-expressions-test
+- id: topic-radicals-and-exponents
+  source: algebra-foundations-repo-derived
+  source_note: Repo-derived source records the teaching intent for Radicals And Exponents.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-radicals-and-exponents#def:algebra-foundations-radicals-and-exponents
+  - 09-radicals-and-exponents#thm:algebra-foundations-radicals-and-exponents-test
+- id: topic-exponential-models
+  source: algebra-foundations-repo-derived
+  source_note: Repo-derived source records the teaching intent for Exponential Models.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 10-exponential-models#def:algebra-foundations-exponential-models
+  - 10-exponential-models#thm:algebra-foundations-exponential-models-test
+- id: topic-logarithmic-models
+  source: algebra-foundations-repo-derived
+  source_note: Repo-derived source records the teaching intent for Logarithmic Models.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 11-logarithmic-models#def:algebra-foundations-logarithmic-models
+  - 11-logarithmic-models#thm:algebra-foundations-logarithmic-models-test
+- id: topic-systems-of-equations
+  source: algebra-foundations-repo-derived
+  source_note: Repo-derived source records the teaching intent for Systems Of Equations.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 12-systems-of-equations#def:algebra-foundations-systems-of-equations
+  - 12-systems-of-equations#thm:algebra-foundations-systems-of-equations-test
+- id: topic-sequences-and-series
+  source: algebra-foundations-repo-derived
+  source_note: Repo-derived source records the teaching intent for Sequences And Series.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 13-sequences-and-series#def:algebra-foundations-sequences-and-series
+  - 13-sequences-and-series#thm:algebra-foundations-sequences-and-series-test
+- id: topic-algebraic-synthesis
+  source: algebra-foundations-repo-derived
+  source_note: Repo-derived source records the teaching intent for Algebraic Synthesis.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 14-algebraic-synthesis#def:algebra-foundations-algebraic-synthesis
+  - 14-algebraic-synthesis#thm:algebra-foundations-algebraic-synthesis-test

@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:determinants-concept",
+      "difficulty": "routine",
+      "originality_signature": "determinants-concept-original",
+      "solution_anchor": "sol:determinants-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:determinants-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "determinants-synthesis-original",
+      "solution_anchor": "sol:determinants-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:determinants-concept",
+      "exercise_anchor": "exr:determinants-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:determinants-synthesis",
+      "exercise_anchor": "exr:determinants-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

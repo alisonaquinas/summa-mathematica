@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:qualitative-behavior-concept",
+      "difficulty": "routine",
+      "originality_signature": "qualitative-behavior-concept-original",
+      "solution_anchor": "sol:qualitative-behavior-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:qualitative-behavior-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "qualitative-behavior-synthesis-original",
+      "solution_anchor": "sol:qualitative-behavior-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:qualitative-behavior-concept",
+      "exercise_anchor": "exr:qualitative-behavior-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:qualitative-behavior-synthesis",
+      "exercise_anchor": "exr:qualitative-behavior-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

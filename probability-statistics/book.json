@@ -1,0 +1,104 @@
+{
+  "slug": "probability-statistics",
+  "title": "Probability and Statistics",
+  "version": "1.0.0",
+  "scope_statement": "Replacement-quality Probability and Statistics book generated for S1.",
+  "prerequisites": [
+    "proof-and-sets"
+  ],
+  "sources": [
+    "probability-statistics-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-sample-spaces",
+      "title": "Sample Spaces",
+      "status": "tested"
+    },
+    {
+      "id": "02-conditional-probability",
+      "title": "Conditional Probability",
+      "status": "tested"
+    },
+    {
+      "id": "03-random-variables",
+      "title": "Random Variables",
+      "status": "tested"
+    },
+    {
+      "id": "04-expectation-and-variance",
+      "title": "Expectation And Variance",
+      "status": "tested"
+    },
+    {
+      "id": "05-common-distributions",
+      "title": "Common Distributions",
+      "status": "tested"
+    },
+    {
+      "id": "06-joint-distributions",
+      "title": "Joint Distributions",
+      "status": "tested"
+    },
+    {
+      "id": "07-limit-theorems",
+      "title": "Limit Theorems",
+      "status": "tested"
+    },
+    {
+      "id": "08-sampling",
+      "title": "Sampling",
+      "status": "tested"
+    },
+    {
+      "id": "09-estimation",
+      "title": "Estimation",
+      "status": "tested"
+    },
+    {
+      "id": "10-confidence-intervals",
+      "title": "Confidence Intervals",
+      "status": "tested"
+    },
+    {
+      "id": "11-hypothesis-tests",
+      "title": "Hypothesis Tests",
+      "status": "tested"
+    },
+    {
+      "id": "12-regression",
+      "title": "Regression",
+      "status": "tested"
+    },
+    {
+      "id": "13-bayesian-updating",
+      "title": "Bayesian Updating",
+      "status": "tested"
+    },
+    {
+      "id": "14-simulation",
+      "title": "Simulation",
+      "status": "tested"
+    },
+    {
+      "id": "15-statistical-reporting",
+      "title": "Statistical Reporting",
+      "status": "tested"
+    },
+    {
+      "id": "16-probability-statistics-synthesis",
+      "title": "Probability Statistics Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "tier_b_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Probability and Statistics stands alone for its declared syllabus with clean-room prose and exercises."
+}

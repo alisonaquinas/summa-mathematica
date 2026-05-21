@@ -1,0 +1,19 @@
+{
+  "chapter": "03-linear-first-order-equations",
+  "definitions": [
+    {
+      "id": "def:differential-equations-linear-first-order-equations",
+      "term": "Linear First Order Equations"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:differential-equations-linear-first-order-equations-test",
+      "term": "Linear First Order Equations Test"
+    }
+  ],
+  "exports": [
+    "def:differential-equations-linear-first-order-equations",
+    "thm:differential-equations-linear-first-order-equations-test"
+  ]
+}

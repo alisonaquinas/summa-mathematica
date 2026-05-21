@@ -1,0 +1,19 @@
+{
+  "chapter": "09-estimation",
+  "definitions": [
+    {
+      "id": "def:probability-statistics-estimation",
+      "term": "Estimation"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:probability-statistics-estimation-test",
+      "term": "Estimation Test"
+    }
+  ],
+  "exports": [
+    "def:probability-statistics-estimation",
+    "thm:probability-statistics-estimation-test"
+  ]
+}

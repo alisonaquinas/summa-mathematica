@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:vectors-and-space-concept",
+      "difficulty": "routine",
+      "originality_signature": "vectors-and-space-concept-original",
+      "solution_anchor": "sol:vectors-and-space-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:vectors-and-space-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "vectors-and-space-synthesis-original",
+      "solution_anchor": "sol:vectors-and-space-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:vectors-and-space-concept",
+      "exercise_anchor": "exr:vectors-and-space-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:vectors-and-space-synthesis",
+      "exercise_anchor": "exr:vectors-and-space-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

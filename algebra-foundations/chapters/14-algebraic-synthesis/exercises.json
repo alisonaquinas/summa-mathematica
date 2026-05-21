@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:algebraic-synthesis-concept",
+      "difficulty": "routine",
+      "originality_signature": "algebraic-synthesis-concept-original",
+      "solution_anchor": "sol:algebraic-synthesis-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:algebraic-synthesis-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "algebraic-synthesis-synthesis-original",
+      "solution_anchor": "sol:algebraic-synthesis-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:algebraic-synthesis-concept",
+      "exercise_anchor": "exr:algebraic-synthesis-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:algebraic-synthesis-synthesis",
+      "exercise_anchor": "exr:algebraic-synthesis-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

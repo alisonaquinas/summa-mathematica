@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:modeling-with-odes-concept",
+      "difficulty": "routine",
+      "originality_signature": "modeling-with-odes-concept-original",
+      "solution_anchor": "sol:modeling-with-odes-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:modeling-with-odes-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "modeling-with-odes-synthesis-original",
+      "solution_anchor": "sol:modeling-with-odes-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:modeling-with-odes-concept",
+      "exercise_anchor": "exr:modeling-with-odes-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:modeling-with-odes-synthesis",
+      "exercise_anchor": "exr:modeling-with-odes-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

@@ -1,12 +1,140 @@
 {
   "book": "proof-and-sets",
   "exports": [
-    {"anchor": "def:statement", "chapter": "01-mathematical-speech", "kind": "definition"},
-    {"anchor": "def:quantifier-scope", "chapter": "01-mathematical-speech", "kind": "definition"},
-    {"anchor": "prop:implication-test", "chapter": "01-mathematical-speech", "kind": "proposition"},
-    {"anchor": "def:set", "chapter": "02-sets-and-membership", "kind": "definition"},
-    {"anchor": "thm:set-equality-test", "chapter": "02-sets-and-membership", "kind": "theorem"},
-    {"anchor": "def:function", "chapter": "03-functions-and-relations", "kind": "definition"},
-    {"anchor": "def:relation", "chapter": "03-functions-and-relations", "kind": "definition"}
+    {
+      "anchor": "proof-and-sets:def:statement",
+      "chapter": "01-mathematical-speech",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:quantifier-scope",
+      "chapter": "01-mathematical-speech",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:prop:implication-test",
+      "chapter": "01-mathematical-speech",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:set",
+      "chapter": "02-sets-and-membership",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:subset",
+      "chapter": "02-sets-and-membership",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:thm:set-equality-test",
+      "chapter": "02-sets-and-membership",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:function",
+      "chapter": "03-functions-and-relations",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:image",
+      "chapter": "03-functions-and-relations",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:relation",
+      "chapter": "03-functions-and-relations",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:direct-proof",
+      "chapter": "04-direct-proof",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:thm:direct-proof-test",
+      "chapter": "04-direct-proof",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:contrapositive-and-contradiction",
+      "chapter": "05-contrapositive-and-contradiction",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:thm:contrapositive-and-contradiction-test",
+      "chapter": "05-contrapositive-and-contradiction",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:induction",
+      "chapter": "06-induction",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:thm:induction-test",
+      "chapter": "06-induction",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:set-operations",
+      "chapter": "07-set-operations",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:thm:set-operations-test",
+      "chapter": "07-set-operations",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:relations-and-equivalence",
+      "chapter": "08-relations-and-equivalence",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:thm:relations-and-equivalence-test",
+      "chapter": "08-relations-and-equivalence",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:orders",
+      "chapter": "09-orders",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:thm:orders-test",
+      "chapter": "09-orders",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:counting-and-cardinality",
+      "chapter": "10-counting-and-cardinality",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:thm:counting-and-cardinality-test",
+      "chapter": "10-counting-and-cardinality",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:proof-strategy",
+      "chapter": "11-proof-strategy",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:thm:proof-strategy-test",
+      "chapter": "11-proof-strategy",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:proof-and-sets-synthesis",
+      "chapter": "12-proof-and-sets-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:thm:proof-and-sets-synthesis-test",
+      "chapter": "12-proof-and-sets-synthesis",
+      "kind": "definition"
+    }
   ]
 }

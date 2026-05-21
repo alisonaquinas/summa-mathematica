@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:second-order-equations-concept",
+      "difficulty": "routine",
+      "originality_signature": "second-order-equations-concept-original",
+      "solution_anchor": "sol:second-order-equations-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:second-order-equations-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "second-order-equations-synthesis-original",
+      "solution_anchor": "sol:second-order-equations-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:second-order-equations-concept",
+      "exercise_anchor": "exr:second-order-equations-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:second-order-equations-synthesis",
+      "exercise_anchor": "exr:second-order-equations-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

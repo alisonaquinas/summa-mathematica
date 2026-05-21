@@ -1,0 +1,19 @@
+{
+  "chapter": "07-set-operations",
+  "definitions": [
+    {
+      "id": "def:set-operations",
+      "term": "Set Operations"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:set-operations-test",
+      "term": "Set Operations Test"
+    }
+  ],
+  "exports": [
+    "def:set-operations",
+    "thm:set-operations-test"
+  ]
+}

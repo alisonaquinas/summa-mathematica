@@ -1,0 +1,19 @@
+{
+  "chapter": "04-qualitative-behavior",
+  "definitions": [
+    {
+      "id": "def:differential-equations-qualitative-behavior",
+      "term": "Qualitative Behavior"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:differential-equations-qualitative-behavior-test",
+      "term": "Qualitative Behavior Test"
+    }
+  ],
+  "exports": [
+    "def:differential-equations-qualitative-behavior",
+    "thm:differential-equations-qualitative-behavior-test"
+  ]
+}

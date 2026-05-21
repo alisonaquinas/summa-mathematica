@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:systems-and-elimination-concept",
+      "difficulty": "routine",
+      "originality_signature": "systems-and-elimination-concept-original",
+      "solution_anchor": "sol:systems-and-elimination-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:systems-and-elimination-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "systems-and-elimination-synthesis-original",
+      "solution_anchor": "sol:systems-and-elimination-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:systems-and-elimination-concept",
+      "exercise_anchor": "exr:systems-and-elimination-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:systems-and-elimination-synthesis",
+      "exercise_anchor": "exr:systems-and-elimination-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

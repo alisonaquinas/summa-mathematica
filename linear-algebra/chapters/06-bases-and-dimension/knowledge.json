@@ -1,0 +1,19 @@
+{
+  "chapter": "06-bases-and-dimension",
+  "definitions": [
+    {
+      "id": "def:linear-algebra-bases-and-dimension",
+      "term": "Bases And Dimension"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:linear-algebra-bases-and-dimension-test",
+      "term": "Bases And Dimension Test"
+    }
+  ],
+  "exports": [
+    "def:linear-algebra-bases-and-dimension",
+    "thm:linear-algebra-bases-and-dimension-test"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "chapter": "01-sample-spaces",
+  "definitions": [
+    {
+      "id": "def:probability-statistics-sample-spaces",
+      "term": "Sample Spaces"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:probability-statistics-sample-spaces-test",
+      "term": "Sample Spaces Test"
+    }
+  ],
+  "exports": [
+    "def:probability-statistics-sample-spaces",
+    "thm:probability-statistics-sample-spaces-test"
+  ]
+}

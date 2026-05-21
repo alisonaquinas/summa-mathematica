@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:linear-equations-concept",
+      "difficulty": "routine",
+      "originality_signature": "linear-equations-concept-original",
+      "solution_anchor": "sol:linear-equations-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:linear-equations-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "linear-equations-synthesis-original",
+      "solution_anchor": "sol:linear-equations-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:linear-equations-concept",
+      "exercise_anchor": "exr:linear-equations-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:linear-equations-synthesis",
+      "exercise_anchor": "exr:linear-equations-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

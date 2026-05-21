@@ -1,0 +1,84 @@
+{
+  "slug": "differential-equations",
+  "title": "Differential Equations",
+  "version": "1.0.0",
+  "scope_statement": "Replacement-quality Differential Equations book generated for S1.",
+  "prerequisites": [
+    "proof-and-sets"
+  ],
+  "sources": [
+    "differential-equations-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-modeling-with-odes",
+      "title": "Modeling With Odes",
+      "status": "tested"
+    },
+    {
+      "id": "02-separable-equations",
+      "title": "Separable Equations",
+      "status": "tested"
+    },
+    {
+      "id": "03-linear-first-order-equations",
+      "title": "Linear First Order Equations",
+      "status": "tested"
+    },
+    {
+      "id": "04-qualitative-behavior",
+      "title": "Qualitative Behavior",
+      "status": "tested"
+    },
+    {
+      "id": "05-second-order-equations",
+      "title": "Second Order Equations",
+      "status": "tested"
+    },
+    {
+      "id": "06-forcing-and-resonance",
+      "title": "Forcing And Resonance",
+      "status": "tested"
+    },
+    {
+      "id": "07-systems-of-equations",
+      "title": "Systems Of Equations",
+      "status": "tested"
+    },
+    {
+      "id": "08-phase-plane",
+      "title": "Phase Plane",
+      "status": "tested"
+    },
+    {
+      "id": "09-series-solutions",
+      "title": "Series Solutions",
+      "status": "tested"
+    },
+    {
+      "id": "10-laplace-transform",
+      "title": "Laplace Transform",
+      "status": "tested"
+    },
+    {
+      "id": "11-boundary-value-problems",
+      "title": "Boundary Value Problems",
+      "status": "tested"
+    },
+    {
+      "id": "12-differential-equations-synthesis",
+      "title": "Differential Equations Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "tier_b_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Differential Equations stands alone for its declared syllabus with clean-room prose and exercises."
+}

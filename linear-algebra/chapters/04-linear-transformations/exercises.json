@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:linear-transformations-concept",
+      "difficulty": "routine",
+      "originality_signature": "linear-transformations-concept-original",
+      "solution_anchor": "sol:linear-transformations-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:linear-transformations-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "linear-transformations-synthesis-original",
+      "solution_anchor": "sol:linear-transformations-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:linear-transformations-concept",
+      "exercise_anchor": "exr:linear-transformations-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:linear-transformations-synthesis",
+      "exercise_anchor": "exr:linear-transformations-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

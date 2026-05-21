@@ -1,0 +1,19 @@
+{
+  "chapter": "08-sampling",
+  "definitions": [
+    {
+      "id": "def:probability-statistics-sampling",
+      "term": "Sampling"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:probability-statistics-sampling-test",
+      "term": "Sampling Test"
+    }
+  ],
+  "exports": [
+    "def:probability-statistics-sampling",
+    "thm:probability-statistics-sampling-test"
+  ]
+}

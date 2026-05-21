@@ -1,0 +1,19 @@
+{
+  "chapter": "02-separable-equations",
+  "definitions": [
+    {
+      "id": "def:differential-equations-separable-equations",
+      "term": "Separable Equations"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:differential-equations-separable-equations-test",
+      "term": "Separable Equations Test"
+    }
+  ],
+  "exports": [
+    "def:differential-equations-separable-equations",
+    "thm:differential-equations-separable-equations-test"
+  ]
+}

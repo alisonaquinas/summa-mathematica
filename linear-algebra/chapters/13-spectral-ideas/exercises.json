@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:spectral-ideas-concept",
+      "difficulty": "routine",
+      "originality_signature": "spectral-ideas-concept-original",
+      "solution_anchor": "sol:spectral-ideas-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:spectral-ideas-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "spectral-ideas-synthesis-original",
+      "solution_anchor": "sol:spectral-ideas-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:spectral-ideas-concept",
+      "exercise_anchor": "exr:spectral-ideas-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:spectral-ideas-synthesis",
+      "exercise_anchor": "exr:spectral-ideas-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

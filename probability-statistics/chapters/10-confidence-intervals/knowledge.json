@@ -1,0 +1,19 @@
+{
+  "chapter": "10-confidence-intervals",
+  "definitions": [
+    {
+      "id": "def:probability-statistics-confidence-intervals",
+      "term": "Confidence Intervals"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:probability-statistics-confidence-intervals-test",
+      "term": "Confidence Intervals Test"
+    }
+  ],
+  "exports": [
+    "def:probability-statistics-confidence-intervals",
+    "thm:probability-statistics-confidence-intervals-test"
+  ]
+}

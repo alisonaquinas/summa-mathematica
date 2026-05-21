@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:phase-plane-concept",
+      "difficulty": "routine",
+      "originality_signature": "phase-plane-concept-original",
+      "solution_anchor": "sol:phase-plane-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:phase-plane-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "phase-plane-synthesis-original",
+      "solution_anchor": "sol:phase-plane-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:phase-plane-concept",
+      "exercise_anchor": "exr:phase-plane-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:phase-plane-synthesis",
+      "exercise_anchor": "exr:phase-plane-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

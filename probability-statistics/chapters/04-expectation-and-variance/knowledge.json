@@ -1,0 +1,19 @@
+{
+  "chapter": "04-expectation-and-variance",
+  "definitions": [
+    {
+      "id": "def:probability-statistics-expectation-and-variance",
+      "term": "Expectation And Variance"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:probability-statistics-expectation-and-variance-test",
+      "term": "Expectation And Variance Test"
+    }
+  ],
+  "exports": [
+    "def:probability-statistics-expectation-and-variance",
+    "thm:probability-statistics-expectation-and-variance-test"
+  ]
+}

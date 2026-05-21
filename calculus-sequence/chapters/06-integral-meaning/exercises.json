@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:integral-meaning-concept",
+      "difficulty": "routine",
+      "originality_signature": "integral-meaning-concept-original",
+      "solution_anchor": "sol:integral-meaning-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:integral-meaning-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "integral-meaning-synthesis-original",
+      "solution_anchor": "sol:integral-meaning-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:integral-meaning-concept",
+      "exercise_anchor": "exr:integral-meaning-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:integral-meaning-synthesis",
+      "exercise_anchor": "exr:integral-meaning-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:bayesian-updating-concept",
+      "difficulty": "routine",
+      "originality_signature": "bayesian-updating-concept-original",
+      "solution_anchor": "sol:bayesian-updating-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:bayesian-updating-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "bayesian-updating-synthesis-original",
+      "solution_anchor": "sol:bayesian-updating-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:bayesian-updating-concept",
+      "exercise_anchor": "exr:bayesian-updating-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:bayesian-updating-synthesis",
+      "exercise_anchor": "exr:bayesian-updating-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

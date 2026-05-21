@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:line-integrals-concept",
+      "difficulty": "routine",
+      "originality_signature": "line-integrals-concept-original",
+      "solution_anchor": "sol:line-integrals-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:line-integrals-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "line-integrals-synthesis-original",
+      "solution_anchor": "sol:line-integrals-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:line-integrals-concept",
+      "exercise_anchor": "exr:line-integrals-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:line-integrals-synthesis",
+      "exercise_anchor": "exr:line-integrals-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

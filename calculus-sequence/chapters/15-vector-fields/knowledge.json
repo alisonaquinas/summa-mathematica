@@ -1,0 +1,19 @@
+{
+  "chapter": "15-vector-fields",
+  "definitions": [
+    {
+      "id": "def:calculus-sequence-vector-fields",
+      "term": "Vector Fields"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:calculus-sequence-vector-fields-test",
+      "term": "Vector Fields Test"
+    }
+  ],
+  "exports": [
+    "def:calculus-sequence-vector-fields",
+    "thm:calculus-sequence-vector-fields-test"
+  ]
+}

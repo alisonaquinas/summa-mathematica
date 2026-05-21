@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:continuity-concept",
+      "difficulty": "routine",
+      "originality_signature": "continuity-concept-original",
+      "solution_anchor": "sol:continuity-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:continuity-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "continuity-synthesis-original",
+      "solution_anchor": "sol:continuity-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:continuity-concept",
+      "exercise_anchor": "exr:continuity-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:continuity-synthesis",
+      "exercise_anchor": "exr:continuity-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

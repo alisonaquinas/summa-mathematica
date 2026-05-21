@@ -1,0 +1,19 @@
+{
+  "chapter": "15-statistical-reporting",
+  "definitions": [
+    {
+      "id": "def:probability-statistics-statistical-reporting",
+      "term": "Statistical Reporting"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:probability-statistics-statistical-reporting-test",
+      "term": "Statistical Reporting Test"
+    }
+  ],
+  "exports": [
+    "def:probability-statistics-statistical-reporting",
+    "thm:probability-statistics-statistical-reporting-test"
+  ]
+}

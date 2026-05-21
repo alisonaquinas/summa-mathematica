@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:polynomials-concept",
+      "difficulty": "routine",
+      "originality_signature": "polynomials-concept-original",
+      "solution_anchor": "sol:polynomials-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:polynomials-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "polynomials-synthesis-original",
+      "solution_anchor": "sol:polynomials-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:polynomials-concept",
+      "exercise_anchor": "exr:polynomials-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:polynomials-synthesis",
+      "exercise_anchor": "exr:polynomials-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

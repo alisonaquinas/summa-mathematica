@@ -1,0 +1,19 @@
+{
+  "chapter": "05-second-order-equations",
+  "definitions": [
+    {
+      "id": "def:differential-equations-second-order-equations",
+      "term": "Second Order Equations"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:differential-equations-second-order-equations-test",
+      "term": "Second Order Equations Test"
+    }
+  ],
+  "exports": [
+    "def:differential-equations-second-order-equations",
+    "thm:differential-equations-second-order-equations-test"
+  ]
+}

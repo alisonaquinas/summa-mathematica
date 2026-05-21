@@ -1,0 +1,94 @@
+{
+  "slug": "linear-algebra",
+  "title": "Linear Algebra",
+  "version": "1.0.0",
+  "scope_statement": "Replacement-quality Linear Algebra book generated for S1.",
+  "prerequisites": [
+    "proof-and-sets"
+  ],
+  "sources": [
+    "linear-algebra-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-vectors-and-linear-combinations",
+      "title": "Vectors And Linear Combinations",
+      "status": "tested"
+    },
+    {
+      "id": "02-systems-and-elimination",
+      "title": "Systems And Elimination",
+      "status": "tested"
+    },
+    {
+      "id": "03-matrix-algebra",
+      "title": "Matrix Algebra",
+      "status": "tested"
+    },
+    {
+      "id": "04-linear-transformations",
+      "title": "Linear Transformations",
+      "status": "tested"
+    },
+    {
+      "id": "05-subspaces",
+      "title": "Subspaces",
+      "status": "tested"
+    },
+    {
+      "id": "06-bases-and-dimension",
+      "title": "Bases And Dimension",
+      "status": "tested"
+    },
+    {
+      "id": "07-rank-nullity",
+      "title": "Rank Nullity",
+      "status": "tested"
+    },
+    {
+      "id": "08-determinants",
+      "title": "Determinants",
+      "status": "tested"
+    },
+    {
+      "id": "09-eigenvalues",
+      "title": "Eigenvalues",
+      "status": "tested"
+    },
+    {
+      "id": "10-diagonalization",
+      "title": "Diagonalization",
+      "status": "tested"
+    },
+    {
+      "id": "11-inner-products",
+      "title": "Inner Products",
+      "status": "tested"
+    },
+    {
+      "id": "12-orthogonality",
+      "title": "Orthogonality",
+      "status": "tested"
+    },
+    {
+      "id": "13-spectral-ideas",
+      "title": "Spectral Ideas",
+      "status": "tested"
+    },
+    {
+      "id": "14-linear-algebra-synthesis",
+      "title": "Linear Algebra Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "tier_b_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Linear Algebra stands alone for its declared syllabus with clean-room prose and exercises."
+}

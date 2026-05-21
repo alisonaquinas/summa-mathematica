@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:exponential-models-concept",
+      "difficulty": "routine",
+      "originality_signature": "exponential-models-concept-original",
+      "solution_anchor": "sol:exponential-models-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:exponential-models-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "exponential-models-synthesis-original",
+      "solution_anchor": "sol:exponential-models-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:exponential-models-concept",
+      "exercise_anchor": "exr:exponential-models-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:exponential-models-synthesis",
+      "exercise_anchor": "exr:exponential-models-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

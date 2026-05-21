@@ -1,0 +1,19 @@
+{
+  "chapter": "02-continuity",
+  "definitions": [
+    {
+      "id": "def:calculus-sequence-continuity",
+      "term": "Continuity"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:calculus-sequence-continuity-test",
+      "term": "Continuity Test"
+    }
+  ],
+  "exports": [
+    "def:calculus-sequence-continuity",
+    "thm:calculus-sequence-continuity-test"
+  ]
+}

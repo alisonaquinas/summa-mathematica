@@ -1,0 +1,19 @@
+{
+  "chapter": "01-modeling-with-odes",
+  "definitions": [
+    {
+      "id": "def:differential-equations-modeling-with-odes",
+      "term": "Modeling With Odes"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:differential-equations-modeling-with-odes-test",
+      "term": "Modeling With Odes Test"
+    }
+  ],
+  "exports": [
+    "def:differential-equations-modeling-with-odes",
+    "thm:differential-equations-modeling-with-odes-test"
+  ]
+}

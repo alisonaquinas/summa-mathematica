@@ -1,0 +1,19 @@
+{
+  "chapter": "07-integral-techniques",
+  "definitions": [
+    {
+      "id": "def:calculus-sequence-integral-techniques",
+      "term": "Integral Techniques"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:calculus-sequence-integral-techniques-test",
+      "term": "Integral Techniques Test"
+    }
+  ],
+  "exports": [
+    "def:calculus-sequence-integral-techniques",
+    "thm:calculus-sequence-integral-techniques-test"
+  ]
+}

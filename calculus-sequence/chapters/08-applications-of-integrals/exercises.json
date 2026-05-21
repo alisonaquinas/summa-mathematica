@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:applications-of-integrals-concept",
+      "difficulty": "routine",
+      "originality_signature": "applications-of-integrals-concept-original",
+      "solution_anchor": "sol:applications-of-integrals-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:applications-of-integrals-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "applications-of-integrals-synthesis-original",
+      "solution_anchor": "sol:applications-of-integrals-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:applications-of-integrals-concept",
+      "exercise_anchor": "exr:applications-of-integrals-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:applications-of-integrals-synthesis",
+      "exercise_anchor": "exr:applications-of-integrals-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "id": "ex:function-check",
+    "problem": "Check whether a color-to-number assignment is a function.",
+    "setup": "Each input color has one listed output.",
+    "steps": ["Red maps to 2.", "Blue maps to 2.", "Green maps to 3."],
+    "answer": "The rule is a function.",
+    "check": "Each input has exactly one output."
+  }
+]

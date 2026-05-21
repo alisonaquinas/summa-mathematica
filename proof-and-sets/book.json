@@ -1,0 +1,41 @@
+{
+  "slug": "proof-and-sets",
+  "title": "Proof and Sets",
+  "version": "0.1.0",
+  "scope_statement": "A first clean-room Summa pilot for proof language, elementary sets, functions, and relations.",
+  "prerequisites": [
+    "high-school algebra",
+    "comfort with symbolic notation"
+  ],
+  "sources": [
+    "proof-and-sets-repo-derived",
+    "book-of-proof"
+  ],
+  "chapters": [
+    {
+      "id": "01-mathematical-speech",
+      "title": "Mathematical Speech",
+      "status": "tested"
+    },
+    {
+      "id": "02-sets-and-membership",
+      "title": "Sets and Membership",
+      "status": "tested"
+    },
+    {
+      "id": "03-functions-and-relations",
+      "title": "Functions and Relations",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "tier_b_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "A standalone prerequisite book that teaches proof language and set-based structures with original prose, examples, exercises, and solutions."
+}

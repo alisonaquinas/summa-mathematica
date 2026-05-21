@@ -1,0 +1,15 @@
+{
+  "chapter": "01-mathematical-speech",
+  "definitions": [
+    {"id": "def:statement", "term": "statement"},
+    {"id": "def:quantifier-scope", "term": "quantifier scope"}
+  ],
+  "theorems": [
+    {"id": "prop:implication-test", "term": "implication test"}
+  ],
+  "exports": [
+    "def:statement",
+    "def:quantifier-scope",
+    "prop:implication-test"
+  ]
+}

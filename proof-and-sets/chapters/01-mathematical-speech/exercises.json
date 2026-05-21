@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "classification",
+      "anchor": "exr:speech-truth-value",
+      "difficulty": "routine",
+      "originality_signature": "phase7-speech-truth-value-original",
+      "solution_anchor": "sol:speech-truth-value"
+    },
+    {
+      "type": "rewrite",
+      "anchor": "exr:speech-scope",
+      "difficulty": "medium",
+      "originality_signature": "phase7-speech-scope-original",
+      "solution_anchor": "sol:speech-scope"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:speech-truth-value",
+      "exercise_anchor": "exr:speech-truth-value",
+      "solution": "A sentence is a statement exactly when it can be evaluated as true or false."
+    },
+    {
+      "anchor": "sol:speech-scope",
+      "exercise_anchor": "exr:speech-scope",
+      "solution": "Move the quantifier next to the collection it controls, then restate the claim."
+    }
+  ]
+}

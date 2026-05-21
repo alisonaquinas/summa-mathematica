@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "function-check",
+      "anchor": "exr:function-single-output",
+      "difficulty": "routine",
+      "originality_signature": "phase7-function-single-output-original",
+      "solution_anchor": "sol:function-single-output"
+    },
+    {
+      "type": "relation-property",
+      "anchor": "exr:relation-properties",
+      "difficulty": "medium",
+      "originality_signature": "phase7-relation-properties-original",
+      "solution_anchor": "sol:relation-properties"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:function-single-output",
+      "exercise_anchor": "exr:function-single-output",
+      "solution": "Check every input; the rule fails only if an input has no output or more than one output."
+    },
+    {
+      "anchor": "sol:relation-properties",
+      "exercise_anchor": "exr:relation-properties",
+      "solution": "Test reflexivity on each element, symmetry by reversing each listed pair, and transitivity by composing matching pairs."
+    }
+  ]
+}

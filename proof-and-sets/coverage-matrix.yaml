@@ -1,0 +1,64 @@
+sources:
+  - key: proof-and-sets-repo-derived
+    role: conceptual-spine
+    rights_class: repo-derived
+  - key: book-of-proof
+    role: boundary-check
+    rights_class: restricted-reference
+topics:
+  - id: statement-and-truth-value
+    source: proof-and-sets-repo-derived
+    source_note: Repo-derived source establishes statements as assertions with truth values.
+    status: covered
+    required: true
+    source_use: conceptual-spine
+    summa_targets:
+      - 01-mathematical-speech#def:statement
+  - id: quantifier-scope
+    source: proof-and-sets-repo-derived
+    source_note: Repo-derived source frames quantifiers as scope-setting words.
+    status: covered
+    required: true
+    source_use: conceptual-spine
+    summa_targets:
+      - 01-mathematical-speech#def:quantifier-scope
+  - id: proof-boundary-check
+    source: book-of-proof
+    source_note: Restricted reference confirms that statements, implications, and quantifiers are load-bearing proof-language topics.
+    status: covered
+    required: true
+    source_use: boundary-check
+    summa_targets:
+      - 01-mathematical-speech#prop:implication-test
+  - id: set-membership
+    source: proof-and-sets-repo-derived
+    source_note: Repo-derived source treats membership tests as the operational way to read sets.
+    status: covered
+    required: true
+    source_use: conceptual-spine
+    summa_targets:
+      - 02-sets-and-membership#def:set
+  - id: subset-and-equality
+    source: proof-and-sets-repo-derived
+    source_note: Repo-derived source motivates subset and equality through membership checks.
+    status: covered
+    required: true
+    source_use: conceptual-spine
+    summa_targets:
+      - 02-sets-and-membership#thm:set-equality-test
+  - id: function-structure
+    source: proof-and-sets-repo-derived
+    source_note: Repo-derived source presents functions as assignments with declared domain and codomain.
+    status: covered
+    required: true
+    source_use: conceptual-spine
+    summa_targets:
+      - 03-functions-and-relations#def:function
+  - id: relation-properties
+    source: proof-and-sets-repo-derived
+    source_note: Repo-derived source introduces relations as sets of ordered pairs with named properties.
+    status: covered
+    required: true
+    source_use: conceptual-spine
+    summa_targets:
+      - 03-functions-and-relations#def:relation

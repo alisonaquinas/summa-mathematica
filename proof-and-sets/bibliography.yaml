@@ -1,0 +1,24 @@
+proof-and-sets-repo-derived:
+  title: Proof and Sets Repo-Derived Source Notes
+  author: math-student-skills maintainers
+  year: 2026
+  url: https://example.test/math-student-skills/proof-and-sets-repo-derived
+  manifest: source-pdf-manifest
+  key: proof-and-sets-repo-derived
+  source_role: conceptual-spine
+  rights_class: repo-derived
+  license: repository-owned
+  access_date: 2026-05-21
+  note: Derived from local skills, source notes, cross-indexes, wiki pages, and test-drive records.
+book-of-proof:
+  title: Book of Proof
+  author: Richard Hammack
+  year: 2022
+  url: https://www.people.vcu.edu/~rhammack/BookOfProof/
+  manifest: source-pdf-manifest
+  key: book-of-proof
+  source_role: boundary-check
+  rights_class: restricted-reference
+  license: external reference, not copied
+  access_date: 2026-05-21
+  note: Used only to check topic boundaries and gap risk; no prose, examples, or exercises are drafted from it.

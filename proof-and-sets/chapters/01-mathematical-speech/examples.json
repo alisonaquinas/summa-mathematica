@@ -1,0 +1,10 @@
+[
+  {
+    "id": "ex:speech-classify",
+    "problem": "Classify three sentences as statements or non-statements.",
+    "setup": "Check whether each sentence can be true or false.",
+    "steps": ["Sentence 1 makes a universal claim.", "Sentence 2 gives a command.", "Sentence 3 makes an existence claim."],
+    "answer": "Sentences 1 and 3 are statements.",
+    "check": "Truth-value test."
+  }
+]

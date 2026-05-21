@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:common-distributions`
-- `thm:common-distributions-test`
+- `def:probability-statistics-common-distributions`
+- `thm:probability-statistics-common-distributions-test`
 
 ## Sections
 

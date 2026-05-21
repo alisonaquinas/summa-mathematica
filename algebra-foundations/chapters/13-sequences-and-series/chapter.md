@@ -5,8 +5,8 @@ sources:
   - algebra-foundations-repo-derived §13
 kg_deps: []
 exports:
-  - def:sequences-and-series
-  - thm:sequences-and-series-test
+  - def:algebra-foundations-sequences-and-series
+  - thm:algebra-foundations-sequences-and-series-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
@@ -26,7 +26,7 @@ A procedure is reliable only when the object it acts on has been named.
 
 ## Main Answer
 
-> [!def] Sequences And Series Anchor {#def:sequences-and-series}
+> [!def] Sequences And Series Anchor {#def:algebra-foundations-sequences-and-series}
 > The working idea of sequences and series is the stable object or operation
 > that this chapter teaches the learner to recognize and use.
 
@@ -34,7 +34,7 @@ The chapter develops the idea by separating the object, the allowed operation,
 and the test that confirms a correct use. This gives the student a reusable
 method rather than a memorized pattern.
 
-> [!thm] Sequences And Series Test {#thm:sequences-and-series-test}
+> [!thm] Sequences And Series Test {#thm:algebra-foundations-sequences-and-series-test}
 > A solution in this chapter is complete when it names the object, applies the
 > allowed operation, and checks the result against the stated condition.
 > [!proof]

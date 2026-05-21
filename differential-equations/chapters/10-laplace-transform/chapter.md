@@ -5,8 +5,8 @@ sources:
   - differential-equations-repo-derived §10
 kg_deps: []
 exports:
-  - def:laplace-transform
-  - thm:laplace-transform-test
+  - def:differential-equations-laplace-transform
+  - thm:differential-equations-laplace-transform-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
@@ -26,7 +26,7 @@ A procedure is reliable only when the object it acts on has been named.
 
 ## Main Answer
 
-> [!def] Laplace Transform Anchor {#def:laplace-transform}
+> [!def] Laplace Transform Anchor {#def:differential-equations-laplace-transform}
 > The working idea of laplace transform is the stable object or operation
 > that this chapter teaches the learner to recognize and use.
 
@@ -34,7 +34,7 @@ The chapter develops the idea by separating the object, the allowed operation,
 and the test that confirms a correct use. This gives the student a reusable
 method rather than a memorized pattern.
 
-> [!thm] Laplace Transform Test {#thm:laplace-transform-test}
+> [!thm] Laplace Transform Test {#thm:differential-equations-laplace-transform-test}
 > A solution in this chapter is complete when it names the object, applies the
 > allowed operation, and checks the result against the stated condition.
 > [!proof]

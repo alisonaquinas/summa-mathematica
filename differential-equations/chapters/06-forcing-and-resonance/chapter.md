@@ -5,8 +5,8 @@ sources:
   - differential-equations-repo-derived §6
 kg_deps: []
 exports:
-  - def:forcing-and-resonance
-  - thm:forcing-and-resonance-test
+  - def:differential-equations-forcing-and-resonance
+  - thm:differential-equations-forcing-and-resonance-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
@@ -26,7 +26,7 @@ A procedure is reliable only when the object it acts on has been named.
 
 ## Main Answer
 
-> [!def] Forcing And Resonance Anchor {#def:forcing-and-resonance}
+> [!def] Forcing And Resonance Anchor {#def:differential-equations-forcing-and-resonance}
 > The working idea of forcing and resonance is the stable object or operation
 > that this chapter teaches the learner to recognize and use.
 
@@ -34,7 +34,7 @@ The chapter develops the idea by separating the object, the allowed operation,
 and the test that confirms a correct use. This gives the student a reusable
 method rather than a memorized pattern.
 
-> [!thm] Forcing And Resonance Test {#thm:forcing-and-resonance-test}
+> [!thm] Forcing And Resonance Test {#thm:differential-equations-forcing-and-resonance-test}
 > A solution in this chapter is complete when it names the object, applies the
 > allowed operation, and checks the result against the stated condition.
 > [!proof]

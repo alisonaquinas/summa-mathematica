@@ -2,18 +2,18 @@
   "chapter": "13-bayesian-updating",
   "definitions": [
     {
-      "id": "def:bayesian-updating",
+      "id": "def:probability-statistics-bayesian-updating",
       "term": "Bayesian Updating"
     }
   ],
   "theorems": [
     {
-      "id": "thm:bayesian-updating-test",
+      "id": "thm:probability-statistics-bayesian-updating-test",
       "term": "Bayesian Updating Test"
     }
   ],
   "exports": [
-    "def:bayesian-updating",
-    "thm:bayesian-updating-test"
+    "def:probability-statistics-bayesian-updating",
+    "thm:probability-statistics-bayesian-updating-test"
   ]
 }

@@ -2,18 +2,18 @@
   "chapter": "08-phase-plane",
   "definitions": [
     {
-      "id": "def:phase-plane",
+      "id": "def:differential-equations-phase-plane",
       "term": "Phase Plane"
     }
   ],
   "theorems": [
     {
-      "id": "thm:phase-plane-test",
+      "id": "thm:differential-equations-phase-plane-test",
       "term": "Phase Plane Test"
     }
   ],
   "exports": [
-    "def:phase-plane",
-    "thm:phase-plane-test"
+    "def:differential-equations-phase-plane",
+    "thm:differential-equations-phase-plane-test"
   ]
 }

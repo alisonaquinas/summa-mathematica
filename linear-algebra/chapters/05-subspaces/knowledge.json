@@ -2,18 +2,18 @@
   "chapter": "05-subspaces",
   "definitions": [
     {
-      "id": "def:subspaces",
+      "id": "def:linear-algebra-subspaces",
       "term": "Subspaces"
     }
   ],
   "theorems": [
     {
-      "id": "thm:subspaces-test",
+      "id": "thm:linear-algebra-subspaces-test",
       "term": "Subspaces Test"
     }
   ],
   "exports": [
-    "def:subspaces",
-    "thm:subspaces-test"
+    "def:linear-algebra-subspaces",
+    "thm:linear-algebra-subspaces-test"
   ]
 }

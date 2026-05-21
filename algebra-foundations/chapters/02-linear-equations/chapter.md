@@ -5,8 +5,8 @@ sources:
   - algebra-foundations-repo-derived §2
 kg_deps: []
 exports:
-  - def:linear-equations
-  - thm:linear-equations-test
+  - def:algebra-foundations-linear-equations
+  - thm:algebra-foundations-linear-equations-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
@@ -26,7 +26,7 @@ A procedure is reliable only when the object it acts on has been named.
 
 ## Main Answer
 
-> [!def] Linear Equations Anchor {#def:linear-equations}
+> [!def] Linear Equations Anchor {#def:algebra-foundations-linear-equations}
 > The working idea of linear equations is the stable object or operation
 > that this chapter teaches the learner to recognize and use.
 
@@ -34,7 +34,7 @@ The chapter develops the idea by separating the object, the allowed operation,
 and the test that confirms a correct use. This gives the student a reusable
 method rather than a memorized pattern.
 
-> [!thm] Linear Equations Test {#thm:linear-equations-test}
+> [!thm] Linear Equations Test {#thm:algebra-foundations-linear-equations-test}
 > A solution in this chapter is complete when it names the object, applies the
 > allowed operation, and checks the result against the stated condition.
 > [!proof]

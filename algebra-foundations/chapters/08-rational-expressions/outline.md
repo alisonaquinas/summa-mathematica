@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:rational-expressions`
-- `thm:rational-expressions-test`
+- `def:algebra-foundations-rational-expressions`
+- `thm:algebra-foundations-rational-expressions-test`
 
 ## Sections
 

@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:vectors-and-linear-combinations`
-- `thm:vectors-and-linear-combinations-test`
+- `def:linear-algebra-vectors-and-linear-combinations`
+- `thm:linear-algebra-vectors-and-linear-combinations-test`
 
 ## Sections
 

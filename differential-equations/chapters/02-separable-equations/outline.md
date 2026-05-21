@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:separable-equations`
-- `thm:separable-equations-test`
+- `def:differential-equations-separable-equations`
+- `thm:differential-equations-separable-equations-test`
 
 ## Sections
 

@@ -2,18 +2,18 @@
   "chapter": "06-joint-distributions",
   "definitions": [
     {
-      "id": "def:joint-distributions",
+      "id": "def:probability-statistics-joint-distributions",
       "term": "Joint Distributions"
     }
   ],
   "theorems": [
     {
-      "id": "thm:joint-distributions-test",
+      "id": "thm:probability-statistics-joint-distributions-test",
       "term": "Joint Distributions Test"
     }
   ],
   "exports": [
-    "def:joint-distributions",
-    "thm:joint-distributions-test"
+    "def:probability-statistics-joint-distributions",
+    "thm:probability-statistics-joint-distributions-test"
   ]
 }

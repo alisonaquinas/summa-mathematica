@@ -2,18 +2,18 @@
   "chapter": "01-vectors-and-linear-combinations",
   "definitions": [
     {
-      "id": "def:vectors-and-linear-combinations",
+      "id": "def:linear-algebra-vectors-and-linear-combinations",
       "term": "Vectors And Linear Combinations"
     }
   ],
   "theorems": [
     {
-      "id": "thm:vectors-and-linear-combinations-test",
+      "id": "thm:linear-algebra-vectors-and-linear-combinations-test",
       "term": "Vectors And Linear Combinations Test"
     }
   ],
   "exports": [
-    "def:vectors-and-linear-combinations",
-    "thm:vectors-and-linear-combinations-test"
+    "def:linear-algebra-vectors-and-linear-combinations",
+    "thm:linear-algebra-vectors-and-linear-combinations-test"
   ]
 }

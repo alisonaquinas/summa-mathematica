@@ -2,18 +2,18 @@
   "chapter": "10-laplace-transform",
   "definitions": [
     {
-      "id": "def:laplace-transform",
+      "id": "def:differential-equations-laplace-transform",
       "term": "Laplace Transform"
     }
   ],
   "theorems": [
     {
-      "id": "thm:laplace-transform-test",
+      "id": "thm:differential-equations-laplace-transform-test",
       "term": "Laplace Transform Test"
     }
   ],
   "exports": [
-    "def:laplace-transform",
-    "thm:laplace-transform-test"
+    "def:differential-equations-laplace-transform",
+    "thm:differential-equations-laplace-transform-test"
   ]
 }

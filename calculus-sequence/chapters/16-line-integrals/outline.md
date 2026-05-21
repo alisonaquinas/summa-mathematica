@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:line-integrals`
-- `thm:line-integrals-test`
+- `def:calculus-sequence-line-integrals`
+- `thm:calculus-sequence-line-integrals-test`
 
 ## Sections
 

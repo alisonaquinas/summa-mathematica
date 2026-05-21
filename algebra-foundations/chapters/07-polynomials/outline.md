@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:polynomials`
-- `thm:polynomials-test`
+- `def:algebra-foundations-polynomials`
+- `thm:algebra-foundations-polynomials-test`
 
 ## Sections
 

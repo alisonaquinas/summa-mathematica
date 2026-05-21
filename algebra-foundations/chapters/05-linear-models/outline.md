@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:linear-models`
-- `thm:linear-models-test`
+- `def:algebra-foundations-linear-models`
+- `thm:algebra-foundations-linear-models-test`
 
 ## Sections
 

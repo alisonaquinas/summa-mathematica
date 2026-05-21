@@ -2,18 +2,18 @@
   "chapter": "05-linear-models",
   "definitions": [
     {
-      "id": "def:linear-models",
+      "id": "def:algebra-foundations-linear-models",
       "term": "Linear Models"
     }
   ],
   "theorems": [
     {
-      "id": "thm:linear-models-test",
+      "id": "thm:algebra-foundations-linear-models-test",
       "term": "Linear Models Test"
     }
   ],
   "exports": [
-    "def:linear-models",
-    "thm:linear-models-test"
+    "def:algebra-foundations-linear-models",
+    "thm:algebra-foundations-linear-models-test"
   ]
 }

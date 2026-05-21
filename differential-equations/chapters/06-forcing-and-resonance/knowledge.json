@@ -2,18 +2,18 @@
   "chapter": "06-forcing-and-resonance",
   "definitions": [
     {
-      "id": "def:forcing-and-resonance",
+      "id": "def:differential-equations-forcing-and-resonance",
       "term": "Forcing And Resonance"
     }
   ],
   "theorems": [
     {
-      "id": "thm:forcing-and-resonance-test",
+      "id": "thm:differential-equations-forcing-and-resonance-test",
       "term": "Forcing And Resonance Test"
     }
   ],
   "exports": [
-    "def:forcing-and-resonance",
-    "thm:forcing-and-resonance-test"
+    "def:differential-equations-forcing-and-resonance",
+    "thm:differential-equations-forcing-and-resonance-test"
   ]
 }

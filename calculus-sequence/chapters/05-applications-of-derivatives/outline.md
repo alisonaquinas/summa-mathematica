@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:applications-of-derivatives`
-- `thm:applications-of-derivatives-test`
+- `def:calculus-sequence-applications-of-derivatives`
+- `thm:calculus-sequence-applications-of-derivatives-test`
 
 ## Sections
 

@@ -2,18 +2,18 @@
   "chapter": "10-diagonalization",
   "definitions": [
     {
-      "id": "def:diagonalization",
+      "id": "def:linear-algebra-diagonalization",
       "term": "Diagonalization"
     }
   ],
   "theorems": [
     {
-      "id": "thm:diagonalization-test",
+      "id": "thm:linear-algebra-diagonalization-test",
       "term": "Diagonalization Test"
     }
   ],
   "exports": [
-    "def:diagonalization",
-    "thm:diagonalization-test"
+    "def:linear-algebra-diagonalization",
+    "thm:linear-algebra-diagonalization-test"
   ]
 }

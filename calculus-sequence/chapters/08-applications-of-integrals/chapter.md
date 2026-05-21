@@ -5,8 +5,8 @@ sources:
   - calculus-sequence-repo-derived §8
 kg_deps: []
 exports:
-  - def:applications-of-integrals
-  - thm:applications-of-integrals-test
+  - def:calculus-sequence-applications-of-integrals
+  - thm:calculus-sequence-applications-of-integrals-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
@@ -26,7 +26,7 @@ A procedure is reliable only when the object it acts on has been named.
 
 ## Main Answer
 
-> [!def] Applications Of Integrals Anchor {#def:applications-of-integrals}
+> [!def] Applications Of Integrals Anchor {#def:calculus-sequence-applications-of-integrals}
 > The working idea of applications of integrals is the stable object or operation
 > that this chapter teaches the learner to recognize and use.
 
@@ -34,7 +34,7 @@ The chapter develops the idea by separating the object, the allowed operation,
 and the test that confirms a correct use. This gives the student a reusable
 method rather than a memorized pattern.
 
-> [!thm] Applications Of Integrals Test {#thm:applications-of-integrals-test}
+> [!thm] Applications Of Integrals Test {#thm:calculus-sequence-applications-of-integrals-test}
 > A solution in this chapter is complete when it names the object, applies the
 > allowed operation, and checks the result against the stated condition.
 > [!proof]

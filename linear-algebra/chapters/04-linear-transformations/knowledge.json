@@ -2,18 +2,18 @@
   "chapter": "04-linear-transformations",
   "definitions": [
     {
-      "id": "def:linear-transformations",
+      "id": "def:linear-algebra-linear-transformations",
       "term": "Linear Transformations"
     }
   ],
   "theorems": [
     {
-      "id": "thm:linear-transformations-test",
+      "id": "thm:linear-algebra-linear-transformations-test",
       "term": "Linear Transformations Test"
     }
   ],
   "exports": [
-    "def:linear-transformations",
-    "thm:linear-transformations-test"
+    "def:linear-algebra-linear-transformations",
+    "thm:linear-algebra-linear-transformations-test"
   ]
 }

@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:sequences-and-series`
-- `thm:sequences-and-series-test`
+- `def:calculus-sequence-sequences-and-series`
+- `thm:calculus-sequence-sequences-and-series-test`
 
 ## Sections
 

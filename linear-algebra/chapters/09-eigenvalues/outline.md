@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:eigenvalues`
-- `thm:eigenvalues-test`
+- `def:linear-algebra-eigenvalues`
+- `thm:linear-algebra-eigenvalues-test`
 
 ## Sections
 

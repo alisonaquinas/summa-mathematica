@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:systems-of-equations`
-- `thm:systems-of-equations-test`
+- `def:algebra-foundations-systems-of-equations`
+- `thm:algebra-foundations-systems-of-equations-test`
 
 ## Sections
 

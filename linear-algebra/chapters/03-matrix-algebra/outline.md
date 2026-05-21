@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:matrix-algebra`
-- `thm:matrix-algebra-test`
+- `def:linear-algebra-matrix-algebra`
+- `thm:linear-algebra-matrix-algebra-test`
 
 ## Sections
 

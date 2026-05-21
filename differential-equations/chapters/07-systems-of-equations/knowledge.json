@@ -2,18 +2,18 @@
   "chapter": "07-systems-of-equations",
   "definitions": [
     {
-      "id": "def:systems-of-equations",
+      "id": "def:differential-equations-systems-of-equations",
       "term": "Systems Of Equations"
     }
   ],
   "theorems": [
     {
-      "id": "thm:systems-of-equations-test",
+      "id": "thm:differential-equations-systems-of-equations-test",
       "term": "Systems Of Equations Test"
     }
   ],
   "exports": [
-    "def:systems-of-equations",
-    "thm:systems-of-equations-test"
+    "def:differential-equations-systems-of-equations",
+    "thm:differential-equations-systems-of-equations-test"
   ]
 }

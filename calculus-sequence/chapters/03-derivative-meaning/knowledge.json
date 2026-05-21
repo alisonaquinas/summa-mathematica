@@ -2,18 +2,18 @@
   "chapter": "03-derivative-meaning",
   "definitions": [
     {
-      "id": "def:derivative-meaning",
+      "id": "def:calculus-sequence-derivative-meaning",
       "term": "Derivative Meaning"
     }
   ],
   "theorems": [
     {
-      "id": "thm:derivative-meaning-test",
+      "id": "thm:calculus-sequence-derivative-meaning-test",
       "term": "Derivative Meaning Test"
     }
   ],
   "exports": [
-    "def:derivative-meaning",
-    "thm:derivative-meaning-test"
+    "def:calculus-sequence-derivative-meaning",
+    "thm:calculus-sequence-derivative-meaning-test"
   ]
 }

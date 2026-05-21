@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:hypothesis-tests`
-- `thm:hypothesis-tests-test`
+- `def:probability-statistics-hypothesis-tests`
+- `thm:probability-statistics-hypothesis-tests-test`
 
 ## Sections
 

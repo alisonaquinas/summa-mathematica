@@ -5,8 +5,8 @@ sources:
   - calculus-sequence-repo-derived §5
 kg_deps: []
 exports:
-  - def:applications-of-derivatives
-  - thm:applications-of-derivatives-test
+  - def:calculus-sequence-applications-of-derivatives
+  - thm:calculus-sequence-applications-of-derivatives-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
@@ -26,7 +26,7 @@ A procedure is reliable only when the object it acts on has been named.
 
 ## Main Answer
 
-> [!def] Applications Of Derivatives Anchor {#def:applications-of-derivatives}
+> [!def] Applications Of Derivatives Anchor {#def:calculus-sequence-applications-of-derivatives}
 > The working idea of applications of derivatives is the stable object or operation
 > that this chapter teaches the learner to recognize and use.
 
@@ -34,7 +34,7 @@ The chapter develops the idea by separating the object, the allowed operation,
 and the test that confirms a correct use. This gives the student a reusable
 method rather than a memorized pattern.
 
-> [!thm] Applications Of Derivatives Test {#thm:applications-of-derivatives-test}
+> [!thm] Applications Of Derivatives Test {#thm:calculus-sequence-applications-of-derivatives-test}
 > A solution in this chapter is complete when it names the object, applies the
 > allowed operation, and checks the result against the stated condition.
 > [!proof]

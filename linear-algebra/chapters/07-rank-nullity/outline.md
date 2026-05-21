@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:rank-nullity`
-- `thm:rank-nullity-test`
+- `def:linear-algebra-rank-nullity`
+- `thm:linear-algebra-rank-nullity-test`
 
 ## Sections
 

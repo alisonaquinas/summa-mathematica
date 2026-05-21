@@ -10,8 +10,8 @@ topics:
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 01-modeling-with-odes#def:modeling-with-odes
-  - 01-modeling-with-odes#thm:modeling-with-odes-test
+  - 01-modeling-with-odes#def:differential-equations-modeling-with-odes
+  - 01-modeling-with-odes#thm:differential-equations-modeling-with-odes-test
 - id: topic-separable-equations
   source: differential-equations-repo-derived
   source_note: Repo-derived source records the teaching intent for Separable Equations.
@@ -19,8 +19,8 @@ topics:
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 02-separable-equations#def:separable-equations
-  - 02-separable-equations#thm:separable-equations-test
+  - 02-separable-equations#def:differential-equations-separable-equations
+  - 02-separable-equations#thm:differential-equations-separable-equations-test
 - id: topic-linear-first-order-equations
   source: differential-equations-repo-derived
   source_note: Repo-derived source records the teaching intent for Linear First Order
@@ -29,8 +29,8 @@ topics:
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 03-linear-first-order-equations#def:linear-first-order-equations
-  - 03-linear-first-order-equations#thm:linear-first-order-equations-test
+  - 03-linear-first-order-equations#def:differential-equations-linear-first-order-equations
+  - 03-linear-first-order-equations#thm:differential-equations-linear-first-order-equations-test
 - id: topic-qualitative-behavior
   source: differential-equations-repo-derived
   source_note: Repo-derived source records the teaching intent for Qualitative Behavior.
@@ -38,8 +38,8 @@ topics:
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 04-qualitative-behavior#def:qualitative-behavior
-  - 04-qualitative-behavior#thm:qualitative-behavior-test
+  - 04-qualitative-behavior#def:differential-equations-qualitative-behavior
+  - 04-qualitative-behavior#thm:differential-equations-qualitative-behavior-test
 - id: topic-second-order-equations
   source: differential-equations-repo-derived
   source_note: Repo-derived source records the teaching intent for Second Order Equations.
@@ -47,8 +47,8 @@ topics:
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 05-second-order-equations#def:second-order-equations
-  - 05-second-order-equations#thm:second-order-equations-test
+  - 05-second-order-equations#def:differential-equations-second-order-equations
+  - 05-second-order-equations#thm:differential-equations-second-order-equations-test
 - id: topic-forcing-and-resonance
   source: differential-equations-repo-derived
   source_note: Repo-derived source records the teaching intent for Forcing And Resonance.
@@ -56,8 +56,8 @@ topics:
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 06-forcing-and-resonance#def:forcing-and-resonance
-  - 06-forcing-and-resonance#thm:forcing-and-resonance-test
+  - 06-forcing-and-resonance#def:differential-equations-forcing-and-resonance
+  - 06-forcing-and-resonance#thm:differential-equations-forcing-and-resonance-test
 - id: topic-systems-of-equations
   source: differential-equations-repo-derived
   source_note: Repo-derived source records the teaching intent for Systems Of Equations.
@@ -65,8 +65,8 @@ topics:
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 07-systems-of-equations#def:systems-of-equations
-  - 07-systems-of-equations#thm:systems-of-equations-test
+  - 07-systems-of-equations#def:differential-equations-systems-of-equations
+  - 07-systems-of-equations#thm:differential-equations-systems-of-equations-test
 - id: topic-phase-plane
   source: differential-equations-repo-derived
   source_note: Repo-derived source records the teaching intent for Phase Plane.
@@ -74,8 +74,8 @@ topics:
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 08-phase-plane#def:phase-plane
-  - 08-phase-plane#thm:phase-plane-test
+  - 08-phase-plane#def:differential-equations-phase-plane
+  - 08-phase-plane#thm:differential-equations-phase-plane-test
 - id: topic-series-solutions
   source: differential-equations-repo-derived
   source_note: Repo-derived source records the teaching intent for Series Solutions.
@@ -83,8 +83,8 @@ topics:
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 09-series-solutions#def:series-solutions
-  - 09-series-solutions#thm:series-solutions-test
+  - 09-series-solutions#def:differential-equations-series-solutions
+  - 09-series-solutions#thm:differential-equations-series-solutions-test
 - id: topic-laplace-transform
   source: differential-equations-repo-derived
   source_note: Repo-derived source records the teaching intent for Laplace Transform.
@@ -92,8 +92,8 @@ topics:
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 10-laplace-transform#def:laplace-transform
-  - 10-laplace-transform#thm:laplace-transform-test
+  - 10-laplace-transform#def:differential-equations-laplace-transform
+  - 10-laplace-transform#thm:differential-equations-laplace-transform-test
 - id: topic-boundary-value-problems
   source: differential-equations-repo-derived
   source_note: Repo-derived source records the teaching intent for Boundary Value
@@ -102,8 +102,8 @@ topics:
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 11-boundary-value-problems#def:boundary-value-problems
-  - 11-boundary-value-problems#thm:boundary-value-problems-test
+  - 11-boundary-value-problems#def:differential-equations-boundary-value-problems
+  - 11-boundary-value-problems#thm:differential-equations-boundary-value-problems-test
 - id: topic-differential-equations-synthesis
   source: differential-equations-repo-derived
   source_note: Repo-derived source records the teaching intent for Differential Equations
@@ -112,5 +112,5 @@ topics:
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 12-differential-equations-synthesis#def:differential-equations-synthesis
-  - 12-differential-equations-synthesis#thm:differential-equations-synthesis-test
+  - 12-differential-equations-synthesis#def:differential-equations-differential-equations-synthesis
+  - 12-differential-equations-synthesis#thm:differential-equations-differential-equations-synthesis-test

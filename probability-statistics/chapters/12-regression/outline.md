@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:regression`
-- `thm:regression-test`
+- `def:probability-statistics-regression`
+- `thm:probability-statistics-regression-test`
 
 ## Sections
 

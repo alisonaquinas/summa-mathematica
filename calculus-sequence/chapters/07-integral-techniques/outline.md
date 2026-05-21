@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:integral-techniques`
-- `thm:integral-techniques-test`
+- `def:calculus-sequence-integral-techniques`
+- `thm:calculus-sequence-integral-techniques-test`
 
 ## Sections
 

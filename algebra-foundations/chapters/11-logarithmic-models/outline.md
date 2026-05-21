@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:logarithmic-models`
-- `thm:logarithmic-models-test`
+- `def:algebra-foundations-logarithmic-models`
+- `thm:algebra-foundations-logarithmic-models-test`
 
 ## Sections
 

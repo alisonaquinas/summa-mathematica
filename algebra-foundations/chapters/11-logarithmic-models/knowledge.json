@@ -2,18 +2,18 @@
   "chapter": "11-logarithmic-models",
   "definitions": [
     {
-      "id": "def:logarithmic-models",
+      "id": "def:algebra-foundations-logarithmic-models",
       "term": "Logarithmic Models"
     }
   ],
   "theorems": [
     {
-      "id": "thm:logarithmic-models-test",
+      "id": "thm:algebra-foundations-logarithmic-models-test",
       "term": "Logarithmic Models Test"
     }
   ],
   "exports": [
-    "def:logarithmic-models",
-    "thm:logarithmic-models-test"
+    "def:algebra-foundations-logarithmic-models",
+    "thm:algebra-foundations-logarithmic-models-test"
   ]
 }

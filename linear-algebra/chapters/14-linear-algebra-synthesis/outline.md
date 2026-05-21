@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:linear-algebra-synthesis`
-- `thm:linear-algebra-synthesis-test`
+- `def:linear-algebra-linear-algebra-synthesis`
+- `thm:linear-algebra-linear-algebra-synthesis-test`
 
 ## Sections
 

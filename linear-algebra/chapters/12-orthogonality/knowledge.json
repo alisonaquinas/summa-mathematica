@@ -2,18 +2,18 @@
   "chapter": "12-orthogonality",
   "definitions": [
     {
-      "id": "def:orthogonality",
+      "id": "def:linear-algebra-orthogonality",
       "term": "Orthogonality"
     }
   ],
   "theorems": [
     {
-      "id": "thm:orthogonality-test",
+      "id": "thm:linear-algebra-orthogonality-test",
       "term": "Orthogonality Test"
     }
   ],
   "exports": [
-    "def:orthogonality",
-    "thm:orthogonality-test"
+    "def:linear-algebra-orthogonality",
+    "thm:linear-algebra-orthogonality-test"
   ]
 }

@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:simulation`
-- `thm:simulation-test`
+- `def:probability-statistics-simulation`
+- `thm:probability-statistics-simulation-test`
 
 ## Sections
 

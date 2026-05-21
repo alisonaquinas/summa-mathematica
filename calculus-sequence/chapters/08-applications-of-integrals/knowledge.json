@@ -2,18 +2,18 @@
   "chapter": "08-applications-of-integrals",
   "definitions": [
     {
-      "id": "def:applications-of-integrals",
+      "id": "def:calculus-sequence-applications-of-integrals",
       "term": "Applications Of Integrals"
     }
   ],
   "theorems": [
     {
-      "id": "thm:applications-of-integrals-test",
+      "id": "thm:calculus-sequence-applications-of-integrals-test",
       "term": "Applications Of Integrals Test"
     }
   ],
   "exports": [
-    "def:applications-of-integrals",
-    "thm:applications-of-integrals-test"
+    "def:calculus-sequence-applications-of-integrals",
+    "thm:calculus-sequence-applications-of-integrals-test"
   ]
 }

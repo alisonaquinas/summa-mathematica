@@ -5,8 +5,8 @@ sources:
   - algebra-foundations-repo-derived §4
 kg_deps: []
 exports:
-  - def:functions-and-graphs
-  - thm:functions-and-graphs-test
+  - def:algebra-foundations-functions-and-graphs
+  - thm:algebra-foundations-functions-and-graphs-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
@@ -26,7 +26,7 @@ A procedure is reliable only when the object it acts on has been named.
 
 ## Main Answer
 
-> [!def] Functions And Graphs Anchor {#def:functions-and-graphs}
+> [!def] Functions And Graphs Anchor {#def:algebra-foundations-functions-and-graphs}
 > The working idea of functions and graphs is the stable object or operation
 > that this chapter teaches the learner to recognize and use.
 
@@ -34,7 +34,7 @@ The chapter develops the idea by separating the object, the allowed operation,
 and the test that confirms a correct use. This gives the student a reusable
 method rather than a memorized pattern.
 
-> [!thm] Functions And Graphs Test {#thm:functions-and-graphs-test}
+> [!thm] Functions And Graphs Test {#thm:algebra-foundations-functions-and-graphs-test}
 > A solution in this chapter is complete when it names the object, applies the
 > allowed operation, and checks the result against the stated condition.
 > [!proof]

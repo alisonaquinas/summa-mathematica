@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:derivative-meaning`
-- `thm:derivative-meaning-test`
+- `def:calculus-sequence-derivative-meaning`
+- `thm:calculus-sequence-derivative-meaning-test`
 
 ## Sections
 

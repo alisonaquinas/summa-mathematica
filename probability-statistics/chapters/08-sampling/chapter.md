@@ -5,8 +5,8 @@ sources:
   - probability-statistics-repo-derived §8
 kg_deps: []
 exports:
-  - def:sampling
-  - thm:sampling-test
+  - def:probability-statistics-sampling
+  - thm:probability-statistics-sampling-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
@@ -26,7 +26,7 @@ A procedure is reliable only when the object it acts on has been named.
 
 ## Main Answer
 
-> [!def] Sampling Anchor {#def:sampling}
+> [!def] Sampling Anchor {#def:probability-statistics-sampling}
 > The working idea of sampling is the stable object or operation
 > that this chapter teaches the learner to recognize and use.
 
@@ -34,7 +34,7 @@ The chapter develops the idea by separating the object, the allowed operation,
 and the test that confirms a correct use. This gives the student a reusable
 method rather than a memorized pattern.
 
-> [!thm] Sampling Test {#thm:sampling-test}
+> [!thm] Sampling Test {#thm:probability-statistics-sampling-test}
 > A solution in this chapter is complete when it names the object, applies the
 > allowed operation, and checks the result against the stated condition.
 > [!proof]

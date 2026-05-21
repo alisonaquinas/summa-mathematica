@@ -2,18 +2,18 @@
   "chapter": "16-line-integrals",
   "definitions": [
     {
-      "id": "def:line-integrals",
+      "id": "def:calculus-sequence-line-integrals",
       "term": "Line Integrals"
     }
   ],
   "theorems": [
     {
-      "id": "thm:line-integrals-test",
+      "id": "thm:calculus-sequence-line-integrals-test",
       "term": "Line Integrals Test"
     }
   ],
   "exports": [
-    "def:line-integrals",
-    "thm:line-integrals-test"
+    "def:calculus-sequence-line-integrals",
+    "thm:calculus-sequence-line-integrals-test"
   ]
 }

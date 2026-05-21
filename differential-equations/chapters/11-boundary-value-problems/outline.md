@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:boundary-value-problems`
-- `thm:boundary-value-problems-test`
+- `def:differential-equations-boundary-value-problems`
+- `thm:differential-equations-boundary-value-problems-test`
 
 ## Sections
 

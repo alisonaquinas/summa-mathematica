@@ -10,8 +10,8 @@ topics:
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 01-numbers-and-expressions#def:numbers-and-expressions
-  - 01-numbers-and-expressions#thm:numbers-and-expressions-test
+  - 01-numbers-and-expressions#def:algebra-foundations-numbers-and-expressions
+  - 01-numbers-and-expressions#thm:algebra-foundations-numbers-and-expressions-test
 - id: topic-linear-equations
   source: algebra-foundations-repo-derived
   source_note: Repo-derived source records the teaching intent for Linear Equations.
@@ -19,8 +19,8 @@ topics:
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 02-linear-equations#def:linear-equations
-  - 02-linear-equations#thm:linear-equations-test
+  - 02-linear-equations#def:algebra-foundations-linear-equations
+  - 02-linear-equations#thm:algebra-foundations-linear-equations-test
 - id: topic-inequalities-and-intervals
   source: algebra-foundations-repo-derived
   source_note: Repo-derived source records the teaching intent for Inequalities And
@@ -29,8 +29,8 @@ topics:
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 03-inequalities-and-intervals#def:inequalities-and-intervals
-  - 03-inequalities-and-intervals#thm:inequalities-and-intervals-test
+  - 03-inequalities-and-intervals#def:algebra-foundations-inequalities-and-intervals
+  - 03-inequalities-and-intervals#thm:algebra-foundations-inequalities-and-intervals-test
 - id: topic-functions-and-graphs
   source: algebra-foundations-repo-derived
   source_note: Repo-derived source records the teaching intent for Functions And Graphs.
@@ -38,8 +38,8 @@ topics:
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 04-functions-and-graphs#def:functions-and-graphs
-  - 04-functions-and-graphs#thm:functions-and-graphs-test
+  - 04-functions-and-graphs#def:algebra-foundations-functions-and-graphs
+  - 04-functions-and-graphs#thm:algebra-foundations-functions-and-graphs-test
 - id: topic-linear-models
   source: algebra-foundations-repo-derived
   source_note: Repo-derived source records the teaching intent for Linear Models.
@@ -47,8 +47,8 @@ topics:
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 05-linear-models#def:linear-models
-  - 05-linear-models#thm:linear-models-test
+  - 05-linear-models#def:algebra-foundations-linear-models
+  - 05-linear-models#thm:algebra-foundations-linear-models-test
 - id: topic-quadratic-structure
   source: algebra-foundations-repo-derived
   source_note: Repo-derived source records the teaching intent for Quadratic Structure.
@@ -56,8 +56,8 @@ topics:
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 06-quadratic-structure#def:quadratic-structure
-  - 06-quadratic-structure#thm:quadratic-structure-test
+  - 06-quadratic-structure#def:algebra-foundations-quadratic-structure
+  - 06-quadratic-structure#thm:algebra-foundations-quadratic-structure-test
 - id: topic-polynomials
   source: algebra-foundations-repo-derived
   source_note: Repo-derived source records the teaching intent for Polynomials.
@@ -65,8 +65,8 @@ topics:
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 07-polynomials#def:polynomials
-  - 07-polynomials#thm:polynomials-test
+  - 07-polynomials#def:algebra-foundations-polynomials
+  - 07-polynomials#thm:algebra-foundations-polynomials-test
 - id: topic-rational-expressions
   source: algebra-foundations-repo-derived
   source_note: Repo-derived source records the teaching intent for Rational Expressions.
@@ -74,8 +74,8 @@ topics:
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 08-rational-expressions#def:rational-expressions
-  - 08-rational-expressions#thm:rational-expressions-test
+  - 08-rational-expressions#def:algebra-foundations-rational-expressions
+  - 08-rational-expressions#thm:algebra-foundations-rational-expressions-test
 - id: topic-radicals-and-exponents
   source: algebra-foundations-repo-derived
   source_note: Repo-derived source records the teaching intent for Radicals And Exponents.
@@ -83,8 +83,8 @@ topics:
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 09-radicals-and-exponents#def:radicals-and-exponents
-  - 09-radicals-and-exponents#thm:radicals-and-exponents-test
+  - 09-radicals-and-exponents#def:algebra-foundations-radicals-and-exponents
+  - 09-radicals-and-exponents#thm:algebra-foundations-radicals-and-exponents-test
 - id: topic-exponential-models
   source: algebra-foundations-repo-derived
   source_note: Repo-derived source records the teaching intent for Exponential Models.
@@ -92,8 +92,8 @@ topics:
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 10-exponential-models#def:exponential-models
-  - 10-exponential-models#thm:exponential-models-test
+  - 10-exponential-models#def:algebra-foundations-exponential-models
+  - 10-exponential-models#thm:algebra-foundations-exponential-models-test
 - id: topic-logarithmic-models
   source: algebra-foundations-repo-derived
   source_note: Repo-derived source records the teaching intent for Logarithmic Models.
@@ -101,8 +101,8 @@ topics:
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 11-logarithmic-models#def:logarithmic-models
-  - 11-logarithmic-models#thm:logarithmic-models-test
+  - 11-logarithmic-models#def:algebra-foundations-logarithmic-models
+  - 11-logarithmic-models#thm:algebra-foundations-logarithmic-models-test
 - id: topic-systems-of-equations
   source: algebra-foundations-repo-derived
   source_note: Repo-derived source records the teaching intent for Systems Of Equations.
@@ -110,8 +110,8 @@ topics:
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 12-systems-of-equations#def:systems-of-equations
-  - 12-systems-of-equations#thm:systems-of-equations-test
+  - 12-systems-of-equations#def:algebra-foundations-systems-of-equations
+  - 12-systems-of-equations#thm:algebra-foundations-systems-of-equations-test
 - id: topic-sequences-and-series
   source: algebra-foundations-repo-derived
   source_note: Repo-derived source records the teaching intent for Sequences And Series.
@@ -119,8 +119,8 @@ topics:
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 13-sequences-and-series#def:sequences-and-series
-  - 13-sequences-and-series#thm:sequences-and-series-test
+  - 13-sequences-and-series#def:algebra-foundations-sequences-and-series
+  - 13-sequences-and-series#thm:algebra-foundations-sequences-and-series-test
 - id: topic-algebraic-synthesis
   source: algebra-foundations-repo-derived
   source_note: Repo-derived source records the teaching intent for Algebraic Synthesis.
@@ -128,5 +128,5 @@ topics:
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 14-algebraic-synthesis#def:algebraic-synthesis
-  - 14-algebraic-synthesis#thm:algebraic-synthesis-test
+  - 14-algebraic-synthesis#def:algebra-foundations-algebraic-synthesis
+  - 14-algebraic-synthesis#thm:algebra-foundations-algebraic-synthesis-test

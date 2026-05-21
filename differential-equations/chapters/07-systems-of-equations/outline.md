@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:systems-of-equations`
-- `thm:systems-of-equations-test`
+- `def:differential-equations-systems-of-equations`
+- `thm:differential-equations-systems-of-equations-test`
 
 ## Sections
 

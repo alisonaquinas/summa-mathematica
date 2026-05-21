@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:linear-equations`
-- `thm:linear-equations-test`
+- `def:algebra-foundations-linear-equations`
+- `thm:algebra-foundations-linear-equations-test`
 
 ## Sections
 

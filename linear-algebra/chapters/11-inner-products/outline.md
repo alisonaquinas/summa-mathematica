@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:inner-products`
-- `thm:inner-products-test`
+- `def:linear-algebra-inner-products`
+- `thm:linear-algebra-inner-products-test`
 
 ## Sections
 

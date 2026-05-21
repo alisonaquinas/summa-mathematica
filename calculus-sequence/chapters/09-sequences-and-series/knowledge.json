@@ -2,18 +2,18 @@
   "chapter": "09-sequences-and-series",
   "definitions": [
     {
-      "id": "def:sequences-and-series",
+      "id": "def:calculus-sequence-sequences-and-series",
       "term": "Sequences And Series"
     }
   ],
   "theorems": [
     {
-      "id": "thm:sequences-and-series-test",
+      "id": "thm:calculus-sequence-sequences-and-series-test",
       "term": "Sequences And Series Test"
     }
   ],
   "exports": [
-    "def:sequences-and-series",
-    "thm:sequences-and-series-test"
+    "def:calculus-sequence-sequences-and-series",
+    "thm:calculus-sequence-sequences-and-series-test"
   ]
 }

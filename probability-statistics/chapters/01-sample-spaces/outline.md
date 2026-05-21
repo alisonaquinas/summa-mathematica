@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:sample-spaces`
-- `thm:sample-spaces-test`
+- `def:probability-statistics-sample-spaces`
+- `thm:probability-statistics-sample-spaces-test`
 
 ## Sections
 

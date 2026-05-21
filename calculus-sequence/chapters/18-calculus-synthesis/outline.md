@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:calculus-synthesis`
-- `thm:calculus-synthesis-test`
+- `def:calculus-sequence-calculus-synthesis`
+- `thm:calculus-sequence-calculus-synthesis-test`
 
 ## Sections
 

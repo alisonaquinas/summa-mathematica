@@ -2,18 +2,18 @@
   "chapter": "05-applications-of-derivatives",
   "definitions": [
     {
-      "id": "def:applications-of-derivatives",
+      "id": "def:calculus-sequence-applications-of-derivatives",
       "term": "Applications Of Derivatives"
     }
   ],
   "theorems": [
     {
-      "id": "thm:applications-of-derivatives-test",
+      "id": "thm:calculus-sequence-applications-of-derivatives-test",
       "term": "Applications Of Derivatives Test"
     }
   ],
   "exports": [
-    "def:applications-of-derivatives",
-    "thm:applications-of-derivatives-test"
+    "def:calculus-sequence-applications-of-derivatives",
+    "thm:calculus-sequence-applications-of-derivatives-test"
   ]
 }

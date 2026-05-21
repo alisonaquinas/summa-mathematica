@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:applications-of-integrals`
-- `thm:applications-of-integrals-test`
+- `def:calculus-sequence-applications-of-integrals`
+- `thm:calculus-sequence-applications-of-integrals-test`
 
 ## Sections
 

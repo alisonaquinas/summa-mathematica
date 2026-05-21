@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:functions-and-graphs`
-- `thm:functions-and-graphs-test`
+- `def:algebra-foundations-functions-and-graphs`
+- `thm:algebra-foundations-functions-and-graphs-test`
 
 ## Sections
 

@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:subspaces`
-- `thm:subspaces-test`
+- `def:linear-algebra-subspaces`
+- `thm:linear-algebra-subspaces-test`
 
 ## Sections
 

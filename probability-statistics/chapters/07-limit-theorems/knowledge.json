@@ -2,18 +2,18 @@
   "chapter": "07-limit-theorems",
   "definitions": [
     {
-      "id": "def:limit-theorems",
+      "id": "def:probability-statistics-limit-theorems",
       "term": "Limit Theorems"
     }
   ],
   "theorems": [
     {
-      "id": "thm:limit-theorems-test",
+      "id": "thm:probability-statistics-limit-theorems-test",
       "term": "Limit Theorems Test"
     }
   ],
   "exports": [
-    "def:limit-theorems",
-    "thm:limit-theorems-test"
+    "def:probability-statistics-limit-theorems",
+    "thm:probability-statistics-limit-theorems-test"
   ]
 }

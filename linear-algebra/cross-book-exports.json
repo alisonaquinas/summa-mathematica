@@ -2,142 +2,142 @@
   "book": "linear-algebra",
   "exports": [
     {
-      "anchor": "def:vectors-and-linear-combinations",
+      "anchor": "def:linear-algebra-vectors-and-linear-combinations",
       "chapter": "01-vectors-and-linear-combinations",
       "kind": "definition"
     },
     {
-      "anchor": "thm:vectors-and-linear-combinations-test",
+      "anchor": "thm:linear-algebra-vectors-and-linear-combinations-test",
       "chapter": "01-vectors-and-linear-combinations",
       "kind": "theorem"
     },
     {
-      "anchor": "def:systems-and-elimination",
+      "anchor": "def:linear-algebra-systems-and-elimination",
       "chapter": "02-systems-and-elimination",
       "kind": "definition"
     },
     {
-      "anchor": "thm:systems-and-elimination-test",
+      "anchor": "thm:linear-algebra-systems-and-elimination-test",
       "chapter": "02-systems-and-elimination",
       "kind": "theorem"
     },
     {
-      "anchor": "def:matrix-algebra",
+      "anchor": "def:linear-algebra-matrix-algebra",
       "chapter": "03-matrix-algebra",
       "kind": "definition"
     },
     {
-      "anchor": "thm:matrix-algebra-test",
+      "anchor": "thm:linear-algebra-matrix-algebra-test",
       "chapter": "03-matrix-algebra",
       "kind": "theorem"
     },
     {
-      "anchor": "def:linear-transformations",
+      "anchor": "def:linear-algebra-linear-transformations",
       "chapter": "04-linear-transformations",
       "kind": "definition"
     },
     {
-      "anchor": "thm:linear-transformations-test",
+      "anchor": "thm:linear-algebra-linear-transformations-test",
       "chapter": "04-linear-transformations",
       "kind": "theorem"
     },
     {
-      "anchor": "def:subspaces",
+      "anchor": "def:linear-algebra-subspaces",
       "chapter": "05-subspaces",
       "kind": "definition"
     },
     {
-      "anchor": "thm:subspaces-test",
+      "anchor": "thm:linear-algebra-subspaces-test",
       "chapter": "05-subspaces",
       "kind": "theorem"
     },
     {
-      "anchor": "def:bases-and-dimension",
+      "anchor": "def:linear-algebra-bases-and-dimension",
       "chapter": "06-bases-and-dimension",
       "kind": "definition"
     },
     {
-      "anchor": "thm:bases-and-dimension-test",
+      "anchor": "thm:linear-algebra-bases-and-dimension-test",
       "chapter": "06-bases-and-dimension",
       "kind": "theorem"
     },
     {
-      "anchor": "def:rank-nullity",
+      "anchor": "def:linear-algebra-rank-nullity",
       "chapter": "07-rank-nullity",
       "kind": "definition"
     },
     {
-      "anchor": "thm:rank-nullity-test",
+      "anchor": "thm:linear-algebra-rank-nullity-test",
       "chapter": "07-rank-nullity",
       "kind": "theorem"
     },
     {
-      "anchor": "def:determinants",
+      "anchor": "def:linear-algebra-determinants",
       "chapter": "08-determinants",
       "kind": "definition"
     },
     {
-      "anchor": "thm:determinants-test",
+      "anchor": "thm:linear-algebra-determinants-test",
       "chapter": "08-determinants",
       "kind": "theorem"
     },
     {
-      "anchor": "def:eigenvalues",
+      "anchor": "def:linear-algebra-eigenvalues",
       "chapter": "09-eigenvalues",
       "kind": "definition"
     },
     {
-      "anchor": "thm:eigenvalues-test",
+      "anchor": "thm:linear-algebra-eigenvalues-test",
       "chapter": "09-eigenvalues",
       "kind": "theorem"
     },
     {
-      "anchor": "def:diagonalization",
+      "anchor": "def:linear-algebra-diagonalization",
       "chapter": "10-diagonalization",
       "kind": "definition"
     },
     {
-      "anchor": "thm:diagonalization-test",
+      "anchor": "thm:linear-algebra-diagonalization-test",
       "chapter": "10-diagonalization",
       "kind": "theorem"
     },
     {
-      "anchor": "def:inner-products",
+      "anchor": "def:linear-algebra-inner-products",
       "chapter": "11-inner-products",
       "kind": "definition"
     },
     {
-      "anchor": "thm:inner-products-test",
+      "anchor": "thm:linear-algebra-inner-products-test",
       "chapter": "11-inner-products",
       "kind": "theorem"
     },
     {
-      "anchor": "def:orthogonality",
+      "anchor": "def:linear-algebra-orthogonality",
       "chapter": "12-orthogonality",
       "kind": "definition"
     },
     {
-      "anchor": "thm:orthogonality-test",
+      "anchor": "thm:linear-algebra-orthogonality-test",
       "chapter": "12-orthogonality",
       "kind": "theorem"
     },
     {
-      "anchor": "def:spectral-ideas",
+      "anchor": "def:linear-algebra-spectral-ideas",
       "chapter": "13-spectral-ideas",
       "kind": "definition"
     },
     {
-      "anchor": "thm:spectral-ideas-test",
+      "anchor": "thm:linear-algebra-spectral-ideas-test",
       "chapter": "13-spectral-ideas",
       "kind": "theorem"
     },
     {
-      "anchor": "def:linear-algebra-synthesis",
+      "anchor": "def:linear-algebra-linear-algebra-synthesis",
       "chapter": "14-linear-algebra-synthesis",
       "kind": "definition"
     },
     {
-      "anchor": "thm:linear-algebra-synthesis-test",
+      "anchor": "thm:linear-algebra-linear-algebra-synthesis-test",
       "chapter": "14-linear-algebra-synthesis",
       "kind": "theorem"
     }

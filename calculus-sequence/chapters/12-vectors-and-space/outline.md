@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:vectors-and-space`
-- `thm:vectors-and-space-test`
+- `def:calculus-sequence-vectors-and-space`
+- `thm:calculus-sequence-vectors-and-space-test`
 
 ## Sections
 

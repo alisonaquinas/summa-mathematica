@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:bases-and-dimension`
-- `thm:bases-and-dimension-test`
+- `def:linear-algebra-bases-and-dimension`
+- `thm:linear-algebra-bases-and-dimension-test`
 
 ## Sections
 

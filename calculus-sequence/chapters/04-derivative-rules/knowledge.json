@@ -2,18 +2,18 @@
   "chapter": "04-derivative-rules",
   "definitions": [
     {
-      "id": "def:derivative-rules",
+      "id": "def:calculus-sequence-derivative-rules",
       "term": "Derivative Rules"
     }
   ],
   "theorems": [
     {
-      "id": "thm:derivative-rules-test",
+      "id": "thm:calculus-sequence-derivative-rules-test",
       "term": "Derivative Rules Test"
     }
   ],
   "exports": [
-    "def:derivative-rules",
-    "thm:derivative-rules-test"
+    "def:calculus-sequence-derivative-rules",
+    "thm:calculus-sequence-derivative-rules-test"
   ]
 }

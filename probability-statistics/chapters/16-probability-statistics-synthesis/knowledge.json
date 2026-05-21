@@ -2,18 +2,18 @@
   "chapter": "16-probability-statistics-synthesis",
   "definitions": [
     {
-      "id": "def:probability-statistics-synthesis",
+      "id": "def:probability-statistics-probability-statistics-synthesis",
       "term": "Probability Statistics Synthesis"
     }
   ],
   "theorems": [
     {
-      "id": "thm:probability-statistics-synthesis-test",
+      "id": "thm:probability-statistics-probability-statistics-synthesis-test",
       "term": "Probability Statistics Synthesis Test"
     }
   ],
   "exports": [
-    "def:probability-statistics-synthesis",
-    "thm:probability-statistics-synthesis-test"
+    "def:probability-statistics-probability-statistics-synthesis",
+    "thm:probability-statistics-probability-statistics-synthesis-test"
   ]
 }

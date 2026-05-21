@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:determinants`
-- `thm:determinants-test`
+- `def:linear-algebra-determinants`
+- `thm:linear-algebra-determinants-test`
 
 ## Sections
 

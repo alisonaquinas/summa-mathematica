@@ -2,18 +2,18 @@
   "chapter": "09-radicals-and-exponents",
   "definitions": [
     {
-      "id": "def:radicals-and-exponents",
+      "id": "def:algebra-foundations-radicals-and-exponents",
       "term": "Radicals And Exponents"
     }
   ],
   "theorems": [
     {
-      "id": "thm:radicals-and-exponents-test",
+      "id": "thm:algebra-foundations-radicals-and-exponents-test",
       "term": "Radicals And Exponents Test"
     }
   ],
   "exports": [
-    "def:radicals-and-exponents",
-    "thm:radicals-and-exponents-test"
+    "def:algebra-foundations-radicals-and-exponents",
+    "thm:algebra-foundations-radicals-and-exponents-test"
   ]
 }

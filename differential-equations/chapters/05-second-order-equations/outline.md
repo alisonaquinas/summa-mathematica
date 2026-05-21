@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:second-order-equations`
-- `thm:second-order-equations-test`
+- `def:differential-equations-second-order-equations`
+- `thm:differential-equations-second-order-equations-test`
 
 ## Sections
 

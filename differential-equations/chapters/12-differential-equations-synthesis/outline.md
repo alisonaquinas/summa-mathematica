@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:differential-equations-synthesis`
-- `thm:differential-equations-synthesis-test`
+- `def:differential-equations-differential-equations-synthesis`
+- `thm:differential-equations-differential-equations-synthesis-test`
 
 ## Sections
 

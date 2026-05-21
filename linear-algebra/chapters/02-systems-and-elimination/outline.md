@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:systems-and-elimination`
-- `thm:systems-and-elimination-test`
+- `def:linear-algebra-systems-and-elimination`
+- `thm:linear-algebra-systems-and-elimination-test`
 
 ## Sections
 

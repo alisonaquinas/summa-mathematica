@@ -2,18 +2,18 @@
   "chapter": "11-inner-products",
   "definitions": [
     {
-      "id": "def:inner-products",
+      "id": "def:linear-algebra-inner-products",
       "term": "Inner Products"
     }
   ],
   "theorems": [
     {
-      "id": "thm:inner-products-test",
+      "id": "thm:linear-algebra-inner-products-test",
       "term": "Inner Products Test"
     }
   ],
   "exports": [
-    "def:inner-products",
-    "thm:inner-products-test"
+    "def:linear-algebra-inner-products",
+    "thm:linear-algebra-inner-products-test"
   ]
 }

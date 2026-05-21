@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:diagonalization`
-- `thm:diagonalization-test`
+- `def:linear-algebra-diagonalization`
+- `thm:linear-algebra-diagonalization-test`
 
 ## Sections
 

@@ -2,18 +2,18 @@
   "chapter": "12-regression",
   "definitions": [
     {
-      "id": "def:regression",
+      "id": "def:probability-statistics-regression",
       "term": "Regression"
     }
   ],
   "theorems": [
     {
-      "id": "thm:regression-test",
+      "id": "thm:probability-statistics-regression-test",
       "term": "Regression Test"
     }
   ],
   "exports": [
-    "def:regression",
-    "thm:regression-test"
+    "def:probability-statistics-regression",
+    "thm:probability-statistics-regression-test"
   ]
 }

@@ -2,18 +2,18 @@
   "chapter": "06-quadratic-structure",
   "definitions": [
     {
-      "id": "def:quadratic-structure",
+      "id": "def:algebra-foundations-quadratic-structure",
       "term": "Quadratic Structure"
     }
   ],
   "theorems": [
     {
-      "id": "thm:quadratic-structure-test",
+      "id": "thm:algebra-foundations-quadratic-structure-test",
       "term": "Quadratic Structure Test"
     }
   ],
   "exports": [
-    "def:quadratic-structure",
-    "thm:quadratic-structure-test"
+    "def:algebra-foundations-quadratic-structure",
+    "thm:algebra-foundations-quadratic-structure-test"
   ]
 }

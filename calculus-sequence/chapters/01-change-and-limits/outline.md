@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:change-and-limits`
-- `thm:change-and-limits-test`
+- `def:calculus-sequence-change-and-limits`
+- `thm:calculus-sequence-change-and-limits-test`
 
 ## Sections
 

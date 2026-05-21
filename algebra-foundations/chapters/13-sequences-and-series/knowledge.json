@@ -2,18 +2,18 @@
   "chapter": "13-sequences-and-series",
   "definitions": [
     {
-      "id": "def:sequences-and-series",
+      "id": "def:algebra-foundations-sequences-and-series",
       "term": "Sequences And Series"
     }
   ],
   "theorems": [
     {
-      "id": "thm:sequences-and-series-test",
+      "id": "thm:algebra-foundations-sequences-and-series-test",
       "term": "Sequences And Series Test"
     }
   ],
   "exports": [
-    "def:sequences-and-series",
-    "thm:sequences-and-series-test"
+    "def:algebra-foundations-sequences-and-series",
+    "thm:algebra-foundations-sequences-and-series-test"
   ]
 }

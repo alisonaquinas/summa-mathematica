@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:multiple-integrals`
-- `thm:multiple-integrals-test`
+- `def:calculus-sequence-multiple-integrals`
+- `thm:calculus-sequence-multiple-integrals-test`
 
 ## Sections
 

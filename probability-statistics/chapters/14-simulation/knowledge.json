@@ -2,18 +2,18 @@
   "chapter": "14-simulation",
   "definitions": [
     {
-      "id": "def:simulation",
+      "id": "def:probability-statistics-simulation",
       "term": "Simulation"
     }
   ],
   "theorems": [
     {
-      "id": "thm:simulation-test",
+      "id": "thm:probability-statistics-simulation-test",
       "term": "Simulation Test"
     }
   ],
   "exports": [
-    "def:simulation",
-    "thm:simulation-test"
+    "def:probability-statistics-simulation",
+    "thm:probability-statistics-simulation-test"
   ]
 }

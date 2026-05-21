@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:spectral-ideas`
-- `thm:spectral-ideas-test`
+- `def:linear-algebra-spectral-ideas`
+- `thm:linear-algebra-spectral-ideas-test`
 
 ## Sections
 

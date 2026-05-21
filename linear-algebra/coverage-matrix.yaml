@@ -11,8 +11,8 @@ topics:
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 01-vectors-and-linear-combinations#def:vectors-and-linear-combinations
-  - 01-vectors-and-linear-combinations#thm:vectors-and-linear-combinations-test
+  - 01-vectors-and-linear-combinations#def:linear-algebra-vectors-and-linear-combinations
+  - 01-vectors-and-linear-combinations#thm:linear-algebra-vectors-and-linear-combinations-test
 - id: topic-systems-and-elimination
   source: linear-algebra-repo-derived
   source_note: Repo-derived source records the teaching intent for Systems And Elimination.
@@ -20,8 +20,8 @@ topics:
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 02-systems-and-elimination#def:systems-and-elimination
-  - 02-systems-and-elimination#thm:systems-and-elimination-test
+  - 02-systems-and-elimination#def:linear-algebra-systems-and-elimination
+  - 02-systems-and-elimination#thm:linear-algebra-systems-and-elimination-test
 - id: topic-matrix-algebra
   source: linear-algebra-repo-derived
   source_note: Repo-derived source records the teaching intent for Matrix Algebra.
@@ -29,8 +29,8 @@ topics:
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 03-matrix-algebra#def:matrix-algebra
-  - 03-matrix-algebra#thm:matrix-algebra-test
+  - 03-matrix-algebra#def:linear-algebra-matrix-algebra
+  - 03-matrix-algebra#thm:linear-algebra-matrix-algebra-test
 - id: topic-linear-transformations
   source: linear-algebra-repo-derived
   source_note: Repo-derived source records the teaching intent for Linear Transformations.
@@ -38,8 +38,8 @@ topics:
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 04-linear-transformations#def:linear-transformations
-  - 04-linear-transformations#thm:linear-transformations-test
+  - 04-linear-transformations#def:linear-algebra-linear-transformations
+  - 04-linear-transformations#thm:linear-algebra-linear-transformations-test
 - id: topic-subspaces
   source: linear-algebra-repo-derived
   source_note: Repo-derived source records the teaching intent for Subspaces.
@@ -47,8 +47,8 @@ topics:
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 05-subspaces#def:subspaces
-  - 05-subspaces#thm:subspaces-test
+  - 05-subspaces#def:linear-algebra-subspaces
+  - 05-subspaces#thm:linear-algebra-subspaces-test
 - id: topic-bases-and-dimension
   source: linear-algebra-repo-derived
   source_note: Repo-derived source records the teaching intent for Bases And Dimension.
@@ -56,8 +56,8 @@ topics:
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 06-bases-and-dimension#def:bases-and-dimension
-  - 06-bases-and-dimension#thm:bases-and-dimension-test
+  - 06-bases-and-dimension#def:linear-algebra-bases-and-dimension
+  - 06-bases-and-dimension#thm:linear-algebra-bases-and-dimension-test
 - id: topic-rank-nullity
   source: linear-algebra-repo-derived
   source_note: Repo-derived source records the teaching intent for Rank Nullity.
@@ -65,8 +65,8 @@ topics:
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 07-rank-nullity#def:rank-nullity
-  - 07-rank-nullity#thm:rank-nullity-test
+  - 07-rank-nullity#def:linear-algebra-rank-nullity
+  - 07-rank-nullity#thm:linear-algebra-rank-nullity-test
 - id: topic-determinants
   source: linear-algebra-repo-derived
   source_note: Repo-derived source records the teaching intent for Determinants.
@@ -74,8 +74,8 @@ topics:
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 08-determinants#def:determinants
-  - 08-determinants#thm:determinants-test
+  - 08-determinants#def:linear-algebra-determinants
+  - 08-determinants#thm:linear-algebra-determinants-test
 - id: topic-eigenvalues
   source: linear-algebra-repo-derived
   source_note: Repo-derived source records the teaching intent for Eigenvalues.
@@ -83,8 +83,8 @@ topics:
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 09-eigenvalues#def:eigenvalues
-  - 09-eigenvalues#thm:eigenvalues-test
+  - 09-eigenvalues#def:linear-algebra-eigenvalues
+  - 09-eigenvalues#thm:linear-algebra-eigenvalues-test
 - id: topic-diagonalization
   source: linear-algebra-repo-derived
   source_note: Repo-derived source records the teaching intent for Diagonalization.
@@ -92,8 +92,8 @@ topics:
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 10-diagonalization#def:diagonalization
-  - 10-diagonalization#thm:diagonalization-test
+  - 10-diagonalization#def:linear-algebra-diagonalization
+  - 10-diagonalization#thm:linear-algebra-diagonalization-test
 - id: topic-inner-products
   source: linear-algebra-repo-derived
   source_note: Repo-derived source records the teaching intent for Inner Products.
@@ -101,8 +101,8 @@ topics:
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 11-inner-products#def:inner-products
-  - 11-inner-products#thm:inner-products-test
+  - 11-inner-products#def:linear-algebra-inner-products
+  - 11-inner-products#thm:linear-algebra-inner-products-test
 - id: topic-orthogonality
   source: linear-algebra-repo-derived
   source_note: Repo-derived source records the teaching intent for Orthogonality.
@@ -110,8 +110,8 @@ topics:
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 12-orthogonality#def:orthogonality
-  - 12-orthogonality#thm:orthogonality-test
+  - 12-orthogonality#def:linear-algebra-orthogonality
+  - 12-orthogonality#thm:linear-algebra-orthogonality-test
 - id: topic-spectral-ideas
   source: linear-algebra-repo-derived
   source_note: Repo-derived source records the teaching intent for Spectral Ideas.
@@ -119,8 +119,8 @@ topics:
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 13-spectral-ideas#def:spectral-ideas
-  - 13-spectral-ideas#thm:spectral-ideas-test
+  - 13-spectral-ideas#def:linear-algebra-spectral-ideas
+  - 13-spectral-ideas#thm:linear-algebra-spectral-ideas-test
 - id: topic-linear-algebra-synthesis
   source: linear-algebra-repo-derived
   source_note: Repo-derived source records the teaching intent for Linear Algebra
@@ -129,5 +129,5 @@ topics:
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 14-linear-algebra-synthesis#def:linear-algebra-synthesis
-  - 14-linear-algebra-synthesis#thm:linear-algebra-synthesis-test
+  - 14-linear-algebra-synthesis#def:linear-algebra-linear-algebra-synthesis
+  - 14-linear-algebra-synthesis#thm:linear-algebra-linear-algebra-synthesis-test

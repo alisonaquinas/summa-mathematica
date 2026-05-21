@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:bayesian-updating`
-- `thm:bayesian-updating-test`
+- `def:probability-statistics-bayesian-updating`
+- `thm:probability-statistics-bayesian-updating-test`
 
 ## Sections
 

@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:limit-theorems`
-- `thm:limit-theorems-test`
+- `def:probability-statistics-limit-theorems`
+- `thm:probability-statistics-limit-theorems-test`
 
 ## Sections
 

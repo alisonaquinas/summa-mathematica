@@ -5,8 +5,8 @@ sources:
   - probability-statistics-repo-derived §13
 kg_deps: []
 exports:
-  - def:bayesian-updating
-  - thm:bayesian-updating-test
+  - def:probability-statistics-bayesian-updating
+  - thm:probability-statistics-bayesian-updating-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
@@ -26,7 +26,7 @@ A procedure is reliable only when the object it acts on has been named.
 
 ## Main Answer
 
-> [!def] Bayesian Updating Anchor {#def:bayesian-updating}
+> [!def] Bayesian Updating Anchor {#def:probability-statistics-bayesian-updating}
 > The working idea of bayesian updating is the stable object or operation
 > that this chapter teaches the learner to recognize and use.
 
@@ -34,7 +34,7 @@ The chapter develops the idea by separating the object, the allowed operation,
 and the test that confirms a correct use. This gives the student a reusable
 method rather than a memorized pattern.
 
-> [!thm] Bayesian Updating Test {#thm:bayesian-updating-test}
+> [!thm] Bayesian Updating Test {#thm:probability-statistics-bayesian-updating-test}
 > A solution in this chapter is complete when it names the object, applies the
 > allowed operation, and checks the result against the stated condition.
 > [!proof]

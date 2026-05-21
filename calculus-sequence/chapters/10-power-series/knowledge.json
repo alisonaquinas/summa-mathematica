@@ -2,18 +2,18 @@
   "chapter": "10-power-series",
   "definitions": [
     {
-      "id": "def:power-series",
+      "id": "def:calculus-sequence-power-series",
       "term": "Power Series"
     }
   ],
   "theorems": [
     {
-      "id": "thm:power-series-test",
+      "id": "thm:calculus-sequence-power-series-test",
       "term": "Power Series Test"
     }
   ],
   "exports": [
-    "def:power-series",
-    "thm:power-series-test"
+    "def:calculus-sequence-power-series",
+    "thm:calculus-sequence-power-series-test"
   ]
 }

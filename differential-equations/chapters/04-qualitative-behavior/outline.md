@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:qualitative-behavior`
-- `thm:qualitative-behavior-test`
+- `def:differential-equations-qualitative-behavior`
+- `thm:differential-equations-qualitative-behavior-test`
 
 ## Sections
 

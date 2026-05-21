@@ -2,18 +2,18 @@
   "chapter": "12-vectors-and-space",
   "definitions": [
     {
-      "id": "def:vectors-and-space",
+      "id": "def:calculus-sequence-vectors-and-space",
       "term": "Vectors And Space"
     }
   ],
   "theorems": [
     {
-      "id": "thm:vectors-and-space-test",
+      "id": "thm:calculus-sequence-vectors-and-space-test",
       "term": "Vectors And Space Test"
     }
   ],
   "exports": [
-    "def:vectors-and-space",
-    "thm:vectors-and-space-test"
+    "def:calculus-sequence-vectors-and-space",
+    "thm:calculus-sequence-vectors-and-space-test"
   ]
 }

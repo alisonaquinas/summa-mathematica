@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:continuity`
-- `thm:continuity-test`
+- `def:calculus-sequence-continuity`
+- `thm:calculus-sequence-continuity-test`
 
 ## Sections
 

@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:parametric-and-polar`
-- `thm:parametric-and-polar-test`
+- `def:calculus-sequence-parametric-and-polar`
+- `thm:calculus-sequence-parametric-and-polar-test`
 
 ## Sections
 

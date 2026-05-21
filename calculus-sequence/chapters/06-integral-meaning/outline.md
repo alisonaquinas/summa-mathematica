@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:integral-meaning`
-- `thm:integral-meaning-test`
+- `def:calculus-sequence-integral-meaning`
+- `thm:calculus-sequence-integral-meaning-test`
 
 ## Sections
 

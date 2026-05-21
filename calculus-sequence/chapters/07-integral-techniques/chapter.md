@@ -5,8 +5,8 @@ sources:
   - calculus-sequence-repo-derived §7
 kg_deps: []
 exports:
-  - def:integral-techniques
-  - thm:integral-techniques-test
+  - def:calculus-sequence-integral-techniques
+  - thm:calculus-sequence-integral-techniques-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
@@ -26,7 +26,7 @@ A procedure is reliable only when the object it acts on has been named.
 
 ## Main Answer
 
-> [!def] Integral Techniques Anchor {#def:integral-techniques}
+> [!def] Integral Techniques Anchor {#def:calculus-sequence-integral-techniques}
 > The working idea of integral techniques is the stable object or operation
 > that this chapter teaches the learner to recognize and use.
 
@@ -34,7 +34,7 @@ The chapter develops the idea by separating the object, the allowed operation,
 and the test that confirms a correct use. This gives the student a reusable
 method rather than a memorized pattern.
 
-> [!thm] Integral Techniques Test {#thm:integral-techniques-test}
+> [!thm] Integral Techniques Test {#thm:calculus-sequence-integral-techniques-test}
 > A solution in this chapter is complete when it names the object, applies the
 > allowed operation, and checks the result against the stated condition.
 > [!proof]

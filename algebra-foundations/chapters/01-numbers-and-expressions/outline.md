@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:numbers-and-expressions`
-- `thm:numbers-and-expressions-test`
+- `def:algebra-foundations-numbers-and-expressions`
+- `thm:algebra-foundations-numbers-and-expressions-test`
 
 ## Sections
 

@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:vector-fields`
-- `thm:vector-fields-test`
+- `def:calculus-sequence-vector-fields`
+- `thm:calculus-sequence-vector-fields-test`
 
 ## Sections
 

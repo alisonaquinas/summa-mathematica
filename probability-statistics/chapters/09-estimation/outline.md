@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:estimation`
-- `thm:estimation-test`
+- `def:probability-statistics-estimation`
+- `thm:probability-statistics-estimation-test`
 
 ## Sections
 

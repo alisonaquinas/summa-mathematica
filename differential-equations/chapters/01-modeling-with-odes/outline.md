@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:modeling-with-odes`
-- `thm:modeling-with-odes-test`
+- `def:differential-equations-modeling-with-odes`
+- `thm:differential-equations-modeling-with-odes-test`
 
 ## Sections
 

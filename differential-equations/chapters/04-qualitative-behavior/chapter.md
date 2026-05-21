@@ -5,8 +5,8 @@ sources:
   - differential-equations-repo-derived §4
 kg_deps: []
 exports:
-  - def:qualitative-behavior
-  - thm:qualitative-behavior-test
+  - def:differential-equations-qualitative-behavior
+  - thm:differential-equations-qualitative-behavior-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
@@ -26,7 +26,7 @@ A procedure is reliable only when the object it acts on has been named.
 
 ## Main Answer
 
-> [!def] Qualitative Behavior Anchor {#def:qualitative-behavior}
+> [!def] Qualitative Behavior Anchor {#def:differential-equations-qualitative-behavior}
 > The working idea of qualitative behavior is the stable object or operation
 > that this chapter teaches the learner to recognize and use.
 
@@ -34,7 +34,7 @@ The chapter develops the idea by separating the object, the allowed operation,
 and the test that confirms a correct use. This gives the student a reusable
 method rather than a memorized pattern.
 
-> [!thm] Qualitative Behavior Test {#thm:qualitative-behavior-test}
+> [!thm] Qualitative Behavior Test {#thm:differential-equations-qualitative-behavior-test}
 > A solution in this chapter is complete when it names the object, applies the
 > allowed operation, and checks the result against the stated condition.
 > [!proof]

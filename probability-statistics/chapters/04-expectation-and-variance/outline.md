@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:expectation-and-variance`
-- `thm:expectation-and-variance-test`
+- `def:probability-statistics-expectation-and-variance`
+- `thm:probability-statistics-expectation-and-variance-test`
 
 ## Sections
 

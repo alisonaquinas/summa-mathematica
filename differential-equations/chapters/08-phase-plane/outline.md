@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:phase-plane`
-- `thm:phase-plane-test`
+- `def:differential-equations-phase-plane`
+- `thm:differential-equations-phase-plane-test`
 
 ## Sections
 

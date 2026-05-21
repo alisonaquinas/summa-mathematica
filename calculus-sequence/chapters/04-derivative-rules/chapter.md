@@ -5,8 +5,8 @@ sources:
   - calculus-sequence-repo-derived §4
 kg_deps: []
 exports:
-  - def:derivative-rules
-  - thm:derivative-rules-test
+  - def:calculus-sequence-derivative-rules
+  - thm:calculus-sequence-derivative-rules-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
@@ -26,7 +26,7 @@ A procedure is reliable only when the object it acts on has been named.
 
 ## Main Answer
 
-> [!def] Derivative Rules Anchor {#def:derivative-rules}
+> [!def] Derivative Rules Anchor {#def:calculus-sequence-derivative-rules}
 > The working idea of derivative rules is the stable object or operation
 > that this chapter teaches the learner to recognize and use.
 
@@ -34,7 +34,7 @@ The chapter develops the idea by separating the object, the allowed operation,
 and the test that confirms a correct use. This gives the student a reusable
 method rather than a memorized pattern.
 
-> [!thm] Derivative Rules Test {#thm:derivative-rules-test}
+> [!thm] Derivative Rules Test {#thm:calculus-sequence-derivative-rules-test}
 > A solution in this chapter is complete when it names the object, applies the
 > allowed operation, and checks the result against the stated condition.
 > [!proof]

@@ -5,8 +5,8 @@ sources:
   - linear-algebra-repo-derived §14
 kg_deps: []
 exports:
-  - def:linear-algebra-synthesis
-  - thm:linear-algebra-synthesis-test
+  - def:linear-algebra-linear-algebra-synthesis
+  - thm:linear-algebra-linear-algebra-synthesis-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
@@ -26,7 +26,7 @@ A procedure is reliable only when the object it acts on has been named.
 
 ## Main Answer
 
-> [!def] Linear Algebra Synthesis Anchor {#def:linear-algebra-synthesis}
+> [!def] Linear Algebra Synthesis Anchor {#def:linear-algebra-linear-algebra-synthesis}
 > The working idea of linear algebra synthesis is the stable object or operation
 > that this chapter teaches the learner to recognize and use.
 
@@ -34,7 +34,7 @@ The chapter develops the idea by separating the object, the allowed operation,
 and the test that confirms a correct use. This gives the student a reusable
 method rather than a memorized pattern.
 
-> [!thm] Linear Algebra Synthesis Test {#thm:linear-algebra-synthesis-test}
+> [!thm] Linear Algebra Synthesis Test {#thm:linear-algebra-linear-algebra-synthesis-test}
 > A solution in this chapter is complete when it names the object, applies the
 > allowed operation, and checks the result against the stated condition.
 > [!proof]

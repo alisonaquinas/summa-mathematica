@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:orthogonality`
-- `thm:orthogonality-test`
+- `def:linear-algebra-orthogonality`
+- `thm:linear-algebra-orthogonality-test`
 
 ## Sections
 

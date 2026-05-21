@@ -5,8 +5,8 @@ sources:
   - differential-equations-repo-derived §2
 kg_deps: []
 exports:
-  - def:separable-equations
-  - thm:separable-equations-test
+  - def:differential-equations-separable-equations
+  - thm:differential-equations-separable-equations-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
@@ -26,7 +26,7 @@ A procedure is reliable only when the object it acts on has been named.
 
 ## Main Answer
 
-> [!def] Separable Equations Anchor {#def:separable-equations}
+> [!def] Separable Equations Anchor {#def:differential-equations-separable-equations}
 > The working idea of separable equations is the stable object or operation
 > that this chapter teaches the learner to recognize and use.
 
@@ -34,7 +34,7 @@ The chapter develops the idea by separating the object, the allowed operation,
 and the test that confirms a correct use. This gives the student a reusable
 method rather than a memorized pattern.
 
-> [!thm] Separable Equations Test {#thm:separable-equations-test}
+> [!thm] Separable Equations Test {#thm:differential-equations-separable-equations-test}
 > A solution in this chapter is complete when it names the object, applies the
 > allowed operation, and checks the result against the stated condition.
 > [!proof]

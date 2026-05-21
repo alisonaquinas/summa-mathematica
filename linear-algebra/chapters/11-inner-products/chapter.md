@@ -5,8 +5,8 @@ sources:
   - linear-algebra-repo-derived §11
 kg_deps: []
 exports:
-  - def:inner-products
-  - thm:inner-products-test
+  - def:linear-algebra-inner-products
+  - thm:linear-algebra-inner-products-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
@@ -26,7 +26,7 @@ A procedure is reliable only when the object it acts on has been named.
 
 ## Main Answer
 
-> [!def] Inner Products Anchor {#def:inner-products}
+> [!def] Inner Products Anchor {#def:linear-algebra-inner-products}
 > The working idea of inner products is the stable object or operation
 > that this chapter teaches the learner to recognize and use.
 
@@ -34,7 +34,7 @@ The chapter develops the idea by separating the object, the allowed operation,
 and the test that confirms a correct use. This gives the student a reusable
 method rather than a memorized pattern.
 
-> [!thm] Inner Products Test {#thm:inner-products-test}
+> [!thm] Inner Products Test {#thm:linear-algebra-inner-products-test}
 > A solution in this chapter is complete when it names the object, applies the
 > allowed operation, and checks the result against the stated condition.
 > [!proof]

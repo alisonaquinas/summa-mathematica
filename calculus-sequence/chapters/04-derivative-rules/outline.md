@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:derivative-rules`
-- `thm:derivative-rules-test`
+- `def:calculus-sequence-derivative-rules`
+- `thm:calculus-sequence-derivative-rules-test`
 
 ## Sections
 

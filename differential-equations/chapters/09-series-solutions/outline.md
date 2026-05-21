@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:series-solutions`
-- `thm:series-solutions-test`
+- `def:differential-equations-series-solutions`
+- `thm:differential-equations-series-solutions-test`
 
 ## Sections
 

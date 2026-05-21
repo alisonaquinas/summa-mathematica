@@ -2,18 +2,18 @@
   "chapter": "02-linear-equations",
   "definitions": [
     {
-      "id": "def:linear-equations",
+      "id": "def:algebra-foundations-linear-equations",
       "term": "Linear Equations"
     }
   ],
   "theorems": [
     {
-      "id": "thm:linear-equations-test",
+      "id": "thm:algebra-foundations-linear-equations-test",
       "term": "Linear Equations Test"
     }
   ],
   "exports": [
-    "def:linear-equations",
-    "thm:linear-equations-test"
+    "def:algebra-foundations-linear-equations",
+    "thm:algebra-foundations-linear-equations-test"
   ]
 }

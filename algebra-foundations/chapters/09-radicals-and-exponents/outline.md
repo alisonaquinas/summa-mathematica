@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:radicals-and-exponents`
-- `thm:radicals-and-exponents-test`
+- `def:algebra-foundations-radicals-and-exponents`
+- `thm:algebra-foundations-radicals-and-exponents-test`
 
 ## Sections
 

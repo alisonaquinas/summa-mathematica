@@ -2,18 +2,18 @@
   "chapter": "09-eigenvalues",
   "definitions": [
     {
-      "id": "def:eigenvalues",
+      "id": "def:linear-algebra-eigenvalues",
       "term": "Eigenvalues"
     }
   ],
   "theorems": [
     {
-      "id": "thm:eigenvalues-test",
+      "id": "thm:linear-algebra-eigenvalues-test",
       "term": "Eigenvalues Test"
     }
   ],
   "exports": [
-    "def:eigenvalues",
-    "thm:eigenvalues-test"
+    "def:linear-algebra-eigenvalues",
+    "thm:linear-algebra-eigenvalues-test"
   ]
 }

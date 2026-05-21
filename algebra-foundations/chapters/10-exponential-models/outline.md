@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:exponential-models`
-- `thm:exponential-models-test`
+- `def:algebra-foundations-exponential-models`
+- `thm:algebra-foundations-exponential-models-test`
 
 ## Sections
 

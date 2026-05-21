@@ -2,162 +2,162 @@
   "book": "probability-statistics",
   "exports": [
     {
-      "anchor": "def:sample-spaces",
+      "anchor": "def:probability-statistics-sample-spaces",
       "chapter": "01-sample-spaces",
       "kind": "definition"
     },
     {
-      "anchor": "thm:sample-spaces-test",
+      "anchor": "thm:probability-statistics-sample-spaces-test",
       "chapter": "01-sample-spaces",
       "kind": "theorem"
     },
     {
-      "anchor": "def:conditional-probability",
+      "anchor": "def:probability-statistics-conditional-probability",
       "chapter": "02-conditional-probability",
       "kind": "definition"
     },
     {
-      "anchor": "thm:conditional-probability-test",
+      "anchor": "thm:probability-statistics-conditional-probability-test",
       "chapter": "02-conditional-probability",
       "kind": "theorem"
     },
     {
-      "anchor": "def:random-variables",
+      "anchor": "def:probability-statistics-random-variables",
       "chapter": "03-random-variables",
       "kind": "definition"
     },
     {
-      "anchor": "thm:random-variables-test",
+      "anchor": "thm:probability-statistics-random-variables-test",
       "chapter": "03-random-variables",
       "kind": "theorem"
     },
     {
-      "anchor": "def:expectation-and-variance",
+      "anchor": "def:probability-statistics-expectation-and-variance",
       "chapter": "04-expectation-and-variance",
       "kind": "definition"
     },
     {
-      "anchor": "thm:expectation-and-variance-test",
+      "anchor": "thm:probability-statistics-expectation-and-variance-test",
       "chapter": "04-expectation-and-variance",
       "kind": "theorem"
     },
     {
-      "anchor": "def:common-distributions",
+      "anchor": "def:probability-statistics-common-distributions",
       "chapter": "05-common-distributions",
       "kind": "definition"
     },
     {
-      "anchor": "thm:common-distributions-test",
+      "anchor": "thm:probability-statistics-common-distributions-test",
       "chapter": "05-common-distributions",
       "kind": "theorem"
     },
     {
-      "anchor": "def:joint-distributions",
+      "anchor": "def:probability-statistics-joint-distributions",
       "chapter": "06-joint-distributions",
       "kind": "definition"
     },
     {
-      "anchor": "thm:joint-distributions-test",
+      "anchor": "thm:probability-statistics-joint-distributions-test",
       "chapter": "06-joint-distributions",
       "kind": "theorem"
     },
     {
-      "anchor": "def:limit-theorems",
+      "anchor": "def:probability-statistics-limit-theorems",
       "chapter": "07-limit-theorems",
       "kind": "definition"
     },
     {
-      "anchor": "thm:limit-theorems-test",
+      "anchor": "thm:probability-statistics-limit-theorems-test",
       "chapter": "07-limit-theorems",
       "kind": "theorem"
     },
     {
-      "anchor": "def:sampling",
+      "anchor": "def:probability-statistics-sampling",
       "chapter": "08-sampling",
       "kind": "definition"
     },
     {
-      "anchor": "thm:sampling-test",
+      "anchor": "thm:probability-statistics-sampling-test",
       "chapter": "08-sampling",
       "kind": "theorem"
     },
     {
-      "anchor": "def:estimation",
+      "anchor": "def:probability-statistics-estimation",
       "chapter": "09-estimation",
       "kind": "definition"
     },
     {
-      "anchor": "thm:estimation-test",
+      "anchor": "thm:probability-statistics-estimation-test",
       "chapter": "09-estimation",
       "kind": "theorem"
     },
     {
-      "anchor": "def:confidence-intervals",
+      "anchor": "def:probability-statistics-confidence-intervals",
       "chapter": "10-confidence-intervals",
       "kind": "definition"
     },
     {
-      "anchor": "thm:confidence-intervals-test",
+      "anchor": "thm:probability-statistics-confidence-intervals-test",
       "chapter": "10-confidence-intervals",
       "kind": "theorem"
     },
     {
-      "anchor": "def:hypothesis-tests",
+      "anchor": "def:probability-statistics-hypothesis-tests",
       "chapter": "11-hypothesis-tests",
       "kind": "definition"
     },
     {
-      "anchor": "thm:hypothesis-tests-test",
+      "anchor": "thm:probability-statistics-hypothesis-tests-test",
       "chapter": "11-hypothesis-tests",
       "kind": "theorem"
     },
     {
-      "anchor": "def:regression",
+      "anchor": "def:probability-statistics-regression",
       "chapter": "12-regression",
       "kind": "definition"
     },
     {
-      "anchor": "thm:regression-test",
+      "anchor": "thm:probability-statistics-regression-test",
       "chapter": "12-regression",
       "kind": "theorem"
     },
     {
-      "anchor": "def:bayesian-updating",
+      "anchor": "def:probability-statistics-bayesian-updating",
       "chapter": "13-bayesian-updating",
       "kind": "definition"
     },
     {
-      "anchor": "thm:bayesian-updating-test",
+      "anchor": "thm:probability-statistics-bayesian-updating-test",
       "chapter": "13-bayesian-updating",
       "kind": "theorem"
     },
     {
-      "anchor": "def:simulation",
+      "anchor": "def:probability-statistics-simulation",
       "chapter": "14-simulation",
       "kind": "definition"
     },
     {
-      "anchor": "thm:simulation-test",
+      "anchor": "thm:probability-statistics-simulation-test",
       "chapter": "14-simulation",
       "kind": "theorem"
     },
     {
-      "anchor": "def:statistical-reporting",
+      "anchor": "def:probability-statistics-statistical-reporting",
       "chapter": "15-statistical-reporting",
       "kind": "definition"
     },
     {
-      "anchor": "thm:statistical-reporting-test",
+      "anchor": "thm:probability-statistics-statistical-reporting-test",
       "chapter": "15-statistical-reporting",
       "kind": "theorem"
     },
     {
-      "anchor": "def:probability-statistics-synthesis",
+      "anchor": "def:probability-statistics-probability-statistics-synthesis",
       "chapter": "16-probability-statistics-synthesis",
       "kind": "definition"
     },
     {
-      "anchor": "thm:probability-statistics-synthesis-test",
+      "anchor": "thm:probability-statistics-probability-statistics-synthesis-test",
       "chapter": "16-probability-statistics-synthesis",
       "kind": "theorem"
     }

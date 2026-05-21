@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:joint-distributions`
-- `thm:joint-distributions-test`
+- `def:probability-statistics-joint-distributions`
+- `thm:probability-statistics-joint-distributions-test`
 
 ## Sections
 

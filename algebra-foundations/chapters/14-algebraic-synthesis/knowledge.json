@@ -2,18 +2,18 @@
   "chapter": "14-algebraic-synthesis",
   "definitions": [
     {
-      "id": "def:algebraic-synthesis",
+      "id": "def:algebra-foundations-algebraic-synthesis",
       "term": "Algebraic Synthesis"
     }
   ],
   "theorems": [
     {
-      "id": "thm:algebraic-synthesis-test",
+      "id": "thm:algebra-foundations-algebraic-synthesis-test",
       "term": "Algebraic Synthesis Test"
     }
   ],
   "exports": [
-    "def:algebraic-synthesis",
-    "thm:algebraic-synthesis-test"
+    "def:algebra-foundations-algebraic-synthesis",
+    "thm:algebra-foundations-algebraic-synthesis-test"
   ]
 }

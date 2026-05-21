@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:partial-derivatives`
-- `thm:partial-derivatives-test`
+- `def:calculus-sequence-partial-derivatives`
+- `thm:calculus-sequence-partial-derivatives-test`
 
 ## Sections
 

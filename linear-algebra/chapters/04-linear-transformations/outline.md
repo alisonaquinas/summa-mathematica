@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:linear-transformations`
-- `thm:linear-transformations-test`
+- `def:linear-algebra-linear-transformations`
+- `thm:linear-algebra-linear-transformations-test`
 
 ## Sections
 

@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:algebraic-synthesis`
-- `thm:algebraic-synthesis-test`
+- `def:algebra-foundations-algebraic-synthesis`
+- `thm:algebra-foundations-algebraic-synthesis-test`
 
 ## Sections
 

@@ -2,18 +2,18 @@
   "chapter": "05-common-distributions",
   "definitions": [
     {
-      "id": "def:common-distributions",
+      "id": "def:probability-statistics-common-distributions",
       "term": "Common Distributions"
     }
   ],
   "theorems": [
     {
-      "id": "thm:common-distributions-test",
+      "id": "thm:probability-statistics-common-distributions-test",
       "term": "Common Distributions Test"
     }
   ],
   "exports": [
-    "def:common-distributions",
-    "thm:common-distributions-test"
+    "def:probability-statistics-common-distributions",
+    "thm:probability-statistics-common-distributions-test"
   ]
 }

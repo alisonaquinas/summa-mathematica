@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:statistical-reporting`
-- `thm:statistical-reporting-test`
+- `def:probability-statistics-statistical-reporting`
+- `thm:probability-statistics-statistical-reporting-test`
 
 ## Sections
 

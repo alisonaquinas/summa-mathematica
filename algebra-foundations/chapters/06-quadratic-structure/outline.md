@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:quadratic-structure`
-- `thm:quadratic-structure-test`
+- `def:algebra-foundations-quadratic-structure`
+- `thm:algebra-foundations-quadratic-structure-test`
 
 ## Sections
 

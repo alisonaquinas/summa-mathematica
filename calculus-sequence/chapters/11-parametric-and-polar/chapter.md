@@ -5,8 +5,8 @@ sources:
   - calculus-sequence-repo-derived §11
 kg_deps: []
 exports:
-  - def:parametric-and-polar
-  - thm:parametric-and-polar-test
+  - def:calculus-sequence-parametric-and-polar
+  - thm:calculus-sequence-parametric-and-polar-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
@@ -26,7 +26,7 @@ A procedure is reliable only when the object it acts on has been named.
 
 ## Main Answer
 
-> [!def] Parametric And Polar Anchor {#def:parametric-and-polar}
+> [!def] Parametric And Polar Anchor {#def:calculus-sequence-parametric-and-polar}
 > The working idea of parametric and polar is the stable object or operation
 > that this chapter teaches the learner to recognize and use.
 
@@ -34,7 +34,7 @@ The chapter develops the idea by separating the object, the allowed operation,
 and the test that confirms a correct use. This gives the student a reusable
 method rather than a memorized pattern.
 
-> [!thm] Parametric And Polar Test {#thm:parametric-and-polar-test}
+> [!thm] Parametric And Polar Test {#thm:calculus-sequence-parametric-and-polar-test}
 > A solution in this chapter is complete when it names the object, applies the
 > allowed operation, and checks the result against the stated condition.
 > [!proof]

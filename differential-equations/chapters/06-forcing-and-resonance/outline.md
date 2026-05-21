@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:forcing-and-resonance`
-- `thm:forcing-and-resonance-test`
+- `def:differential-equations-forcing-and-resonance`
+- `thm:differential-equations-forcing-and-resonance-test`
 
 ## Sections
 

@@ -5,8 +5,8 @@ sources:
   - linear-algebra-repo-derived §7
 kg_deps: []
 exports:
-  - def:rank-nullity
-  - thm:rank-nullity-test
+  - def:linear-algebra-rank-nullity
+  - thm:linear-algebra-rank-nullity-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
@@ -26,7 +26,7 @@ A procedure is reliable only when the object it acts on has been named.
 
 ## Main Answer
 
-> [!def] Rank Nullity Anchor {#def:rank-nullity}
+> [!def] Rank Nullity Anchor {#def:linear-algebra-rank-nullity}
 > The working idea of rank nullity is the stable object or operation
 > that this chapter teaches the learner to recognize and use.
 
@@ -34,7 +34,7 @@ The chapter develops the idea by separating the object, the allowed operation,
 and the test that confirms a correct use. This gives the student a reusable
 method rather than a memorized pattern.
 
-> [!thm] Rank Nullity Test {#thm:rank-nullity-test}
+> [!thm] Rank Nullity Test {#thm:linear-algebra-rank-nullity-test}
 > A solution in this chapter is complete when it names the object, applies the
 > allowed operation, and checks the result against the stated condition.
 > [!proof]

@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:inequalities-and-intervals`
-- `thm:inequalities-and-intervals-test`
+- `def:algebra-foundations-inequalities-and-intervals`
+- `thm:algebra-foundations-inequalities-and-intervals-test`
 
 ## Sections
 

@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:sequences-and-series`
-- `thm:sequences-and-series-test`
+- `def:algebra-foundations-sequences-and-series`
+- `thm:algebra-foundations-sequences-and-series-test`
 
 ## Sections
 

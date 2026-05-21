@@ -5,8 +5,8 @@ sources:
   - differential-equations-repo-derived §3
 kg_deps: []
 exports:
-  - def:linear-first-order-equations
-  - thm:linear-first-order-equations-test
+  - def:differential-equations-linear-first-order-equations
+  - thm:differential-equations-linear-first-order-equations-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
@@ -26,7 +26,7 @@ A procedure is reliable only when the object it acts on has been named.
 
 ## Main Answer
 
-> [!def] Linear First Order Equations Anchor {#def:linear-first-order-equations}
+> [!def] Linear First Order Equations Anchor {#def:differential-equations-linear-first-order-equations}
 > The working idea of linear first order equations is the stable object or operation
 > that this chapter teaches the learner to recognize and use.
 
@@ -34,7 +34,7 @@ The chapter develops the idea by separating the object, the allowed operation,
 and the test that confirms a correct use. This gives the student a reusable
 method rather than a memorized pattern.
 
-> [!thm] Linear First Order Equations Test {#thm:linear-first-order-equations-test}
+> [!thm] Linear First Order Equations Test {#thm:differential-equations-linear-first-order-equations-test}
 > A solution in this chapter is complete when it names the object, applies the
 > allowed operation, and checks the result against the stated condition.
 > [!proof]

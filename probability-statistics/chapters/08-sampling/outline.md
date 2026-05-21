@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:sampling`
-- `thm:sampling-test`
+- `def:probability-statistics-sampling`
+- `thm:probability-statistics-sampling-test`
 
 ## Sections
 

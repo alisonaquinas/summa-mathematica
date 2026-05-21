@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:confidence-intervals`
-- `thm:confidence-intervals-test`
+- `def:probability-statistics-confidence-intervals`
+- `thm:probability-statistics-confidence-intervals-test`
 
 ## Sections
 

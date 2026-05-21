@@ -5,8 +5,8 @@ sources:
   - algebra-foundations-repo-derived §14
 kg_deps: []
 exports:
-  - def:algebraic-synthesis
-  - thm:algebraic-synthesis-test
+  - def:algebra-foundations-algebraic-synthesis
+  - thm:algebra-foundations-algebraic-synthesis-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
@@ -26,7 +26,7 @@ A procedure is reliable only when the object it acts on has been named.
 
 ## Main Answer
 
-> [!def] Algebraic Synthesis Anchor {#def:algebraic-synthesis}
+> [!def] Algebraic Synthesis Anchor {#def:algebra-foundations-algebraic-synthesis}
 > The working idea of algebraic synthesis is the stable object or operation
 > that this chapter teaches the learner to recognize and use.
 
@@ -34,7 +34,7 @@ The chapter develops the idea by separating the object, the allowed operation,
 and the test that confirms a correct use. This gives the student a reusable
 method rather than a memorized pattern.
 
-> [!thm] Algebraic Synthesis Test {#thm:algebraic-synthesis-test}
+> [!thm] Algebraic Synthesis Test {#thm:algebra-foundations-algebraic-synthesis-test}
 > A solution in this chapter is complete when it names the object, applies the
 > allowed operation, and checks the result against the stated condition.
 > [!proof]

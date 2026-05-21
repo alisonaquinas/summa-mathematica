@@ -5,8 +5,8 @@ sources:
   - algebra-foundations-repo-derived §7
 kg_deps: []
 exports:
-  - def:polynomials
-  - thm:polynomials-test
+  - def:algebra-foundations-polynomials
+  - thm:algebra-foundations-polynomials-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
@@ -26,7 +26,7 @@ A procedure is reliable only when the object it acts on has been named.
 
 ## Main Answer
 
-> [!def] Polynomials Anchor {#def:polynomials}
+> [!def] Polynomials Anchor {#def:algebra-foundations-polynomials}
 > The working idea of polynomials is the stable object or operation
 > that this chapter teaches the learner to recognize and use.
 
@@ -34,7 +34,7 @@ The chapter develops the idea by separating the object, the allowed operation,
 and the test that confirms a correct use. This gives the student a reusable
 method rather than a memorized pattern.
 
-> [!thm] Polynomials Test {#thm:polynomials-test}
+> [!thm] Polynomials Test {#thm:algebra-foundations-polynomials-test}
 > A solution in this chapter is complete when it names the object, applies the
 > allowed operation, and checks the result against the stated condition.
 > [!proof]

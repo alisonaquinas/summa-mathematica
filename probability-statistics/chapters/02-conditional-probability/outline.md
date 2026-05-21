@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:conditional-probability`
-- `thm:conditional-probability-test`
+- `def:probability-statistics-conditional-probability`
+- `thm:probability-statistics-conditional-probability-test`
 
 ## Sections
 

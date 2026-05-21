@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:surface-integrals`
-- `thm:surface-integrals-test`
+- `def:calculus-sequence-surface-integrals`
+- `thm:calculus-sequence-surface-integrals-test`
 
 ## Sections
 

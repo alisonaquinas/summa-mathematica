@@ -5,8 +5,8 @@ sources:
   - algebra-foundations-repo-derived §1
 kg_deps: []
 exports:
-  - def:numbers-and-expressions
-  - thm:numbers-and-expressions-test
+  - def:algebra-foundations-numbers-and-expressions
+  - thm:algebra-foundations-numbers-and-expressions-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
@@ -26,7 +26,7 @@ A procedure is reliable only when the object it acts on has been named.
 
 ## Main Answer
 
-> [!def] Numbers And Expressions Anchor {#def:numbers-and-expressions}
+> [!def] Numbers And Expressions Anchor {#def:algebra-foundations-numbers-and-expressions}
 > The working idea of numbers and expressions is the stable object or operation
 > that this chapter teaches the learner to recognize and use.
 
@@ -34,7 +34,7 @@ The chapter develops the idea by separating the object, the allowed operation,
 and the test that confirms a correct use. This gives the student a reusable
 method rather than a memorized pattern.
 
-> [!thm] Numbers And Expressions Test {#thm:numbers-and-expressions-test}
+> [!thm] Numbers And Expressions Test {#thm:algebra-foundations-numbers-and-expressions-test}
 > A solution in this chapter is complete when it names the object, applies the
 > allowed operation, and checks the result against the stated condition.
 > [!proof]

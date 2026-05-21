@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:linear-first-order-equations`
-- `thm:linear-first-order-equations-test`
+- `def:differential-equations-linear-first-order-equations`
+- `thm:differential-equations-linear-first-order-equations-test`
 
 ## Sections
 

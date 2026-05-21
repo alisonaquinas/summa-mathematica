@@ -2,18 +2,18 @@
   "chapter": "01-numbers-and-expressions",
   "definitions": [
     {
-      "id": "def:numbers-and-expressions",
+      "id": "def:algebra-foundations-numbers-and-expressions",
       "term": "Numbers And Expressions"
     }
   ],
   "theorems": [
     {
-      "id": "thm:numbers-and-expressions-test",
+      "id": "thm:algebra-foundations-numbers-and-expressions-test",
       "term": "Numbers And Expressions Test"
     }
   ],
   "exports": [
-    "def:numbers-and-expressions",
-    "thm:numbers-and-expressions-test"
+    "def:algebra-foundations-numbers-and-expressions",
+    "thm:algebra-foundations-numbers-and-expressions-test"
   ]
 }

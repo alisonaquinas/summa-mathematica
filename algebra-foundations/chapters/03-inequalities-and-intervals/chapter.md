@@ -5,8 +5,8 @@ sources:
   - algebra-foundations-repo-derived §3
 kg_deps: []
 exports:
-  - def:inequalities-and-intervals
-  - thm:inequalities-and-intervals-test
+  - def:algebra-foundations-inequalities-and-intervals
+  - thm:algebra-foundations-inequalities-and-intervals-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
@@ -26,7 +26,7 @@ A procedure is reliable only when the object it acts on has been named.
 
 ## Main Answer
 
-> [!def] Inequalities And Intervals Anchor {#def:inequalities-and-intervals}
+> [!def] Inequalities And Intervals Anchor {#def:algebra-foundations-inequalities-and-intervals}
 > The working idea of inequalities and intervals is the stable object or operation
 > that this chapter teaches the learner to recognize and use.
 
@@ -34,7 +34,7 @@ The chapter develops the idea by separating the object, the allowed operation,
 and the test that confirms a correct use. This gives the student a reusable
 method rather than a memorized pattern.
 
-> [!thm] Inequalities And Intervals Test {#thm:inequalities-and-intervals-test}
+> [!thm] Inequalities And Intervals Test {#thm:algebra-foundations-inequalities-and-intervals-test}
 > A solution in this chapter is complete when it names the object, applies the
 > allowed operation, and checks the result against the stated condition.
 > [!proof]

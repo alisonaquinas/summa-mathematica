@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:laplace-transform`
-- `thm:laplace-transform-test`
+- `def:differential-equations-laplace-transform`
+- `thm:differential-equations-laplace-transform-test`
 
 ## Sections
 

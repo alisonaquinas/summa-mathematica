@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:power-series`
-- `thm:power-series-test`
+- `def:calculus-sequence-power-series`
+- `thm:calculus-sequence-power-series-test`
 
 ## Sections
 

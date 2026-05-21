@@ -2,8 +2,8 @@
 
 ## Anchors
 
-- `def:random-variables`
-- `thm:random-variables-test`
+- `def:probability-statistics-random-variables`
+- `thm:probability-statistics-random-variables-test`
 
 ## Sections
 

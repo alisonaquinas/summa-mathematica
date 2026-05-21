@@ -5,8 +5,8 @@ sources:
   - calculus-sequence-repo-derived §1
 kg_deps: []
 exports:
-  - def:change-and-limits
-  - thm:change-and-limits-test
+  - def:calculus-sequence-change-and-limits
+  - thm:calculus-sequence-change-and-limits-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
@@ -26,7 +26,7 @@ A procedure is reliable only when the object it acts on has been named.
 
 ## Main Answer
 
-> [!def] Change And Limits Anchor {#def:change-and-limits}
+> [!def] Change And Limits Anchor {#def:calculus-sequence-change-and-limits}
 > The working idea of change and limits is the stable object or operation
 > that this chapter teaches the learner to recognize and use.
 
@@ -34,7 +34,7 @@ The chapter develops the idea by separating the object, the allowed operation,
 and the test that confirms a correct use. This gives the student a reusable
 method rather than a memorized pattern.
 
-> [!thm] Change And Limits Test {#thm:change-and-limits-test}
+> [!thm] Change And Limits Test {#thm:calculus-sequence-change-and-limits-test}
 > A solution in this chapter is complete when it names the object, applies the
 > allowed operation, and checks the result against the stated condition.
 > [!proof]

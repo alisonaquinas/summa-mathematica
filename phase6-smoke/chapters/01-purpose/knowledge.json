@@ -1,0 +1,13 @@
+{
+  "chapter": "01-purpose",
+  "definitions": [
+    {
+      "id": "def:statement",
+      "term": "statement"
+    }
+  ],
+  "theorems": [],
+  "exports": [
+    "def:statement"
+  ]
+}

@@ -1,0 +1,10 @@
+phase6-smoke-source:
+  title: Phase 6 Smoke Source
+  author: math-student-skills maintainers
+  year: 2026
+  url: https://example.test/math-student-skills/phase6-smoke-source
+  manifest: source-pdf-manifest
+  key: phase6-smoke-source
+  source_role: boundary-check
+  rights_class: repo-derived
+  note: Repository-owned text fixture used only for pipeline validation.

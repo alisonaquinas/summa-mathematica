@@ -1,0 +1,19 @@
+{
+  "chapter": "01-groups",
+  "definitions": [
+    {
+      "id": "def:abstract-algebra-groups",
+      "term": "Groups"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:abstract-algebra-groups-test",
+      "term": "Groups Test"
+    }
+  ],
+  "exports": [
+    "def:abstract-algebra-groups",
+    "thm:abstract-algebra-groups-test"
+  ]
+}

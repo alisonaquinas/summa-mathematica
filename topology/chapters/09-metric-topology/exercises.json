@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:metric-topology-concept",
+      "difficulty": "routine",
+      "originality_signature": "metric-topology-concept-original",
+      "solution_anchor": "sol:metric-topology-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:metric-topology-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "metric-topology-synthesis-original",
+      "solution_anchor": "sol:metric-topology-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:metric-topology-concept",
+      "exercise_anchor": "exr:metric-topology-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:metric-topology-synthesis",
+      "exercise_anchor": "exr:metric-topology-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

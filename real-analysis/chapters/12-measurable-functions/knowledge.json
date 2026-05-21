@@ -1,0 +1,19 @@
+{
+  "chapter": "12-measurable-functions",
+  "definitions": [
+    {
+      "id": "def:real-analysis-measurable-functions",
+      "term": "Measurable Functions"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:real-analysis-measurable-functions-test",
+      "term": "Measurable Functions Test"
+    }
+  ],
+  "exports": [
+    "def:real-analysis-measurable-functions",
+    "thm:real-analysis-measurable-functions-test"
+  ]
+}

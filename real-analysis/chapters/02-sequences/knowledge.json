@@ -1,0 +1,19 @@
+{
+  "chapter": "02-sequences",
+  "definitions": [
+    {
+      "id": "def:real-analysis-sequences",
+      "term": "Sequences"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:real-analysis-sequences-test",
+      "term": "Sequences Test"
+    }
+  ],
+  "exports": [
+    "def:real-analysis-sequences",
+    "thm:real-analysis-sequences-test"
+  ]
+}

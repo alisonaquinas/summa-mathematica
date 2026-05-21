@@ -1,0 +1,19 @@
+{
+  "chapter": "05-numerical-differentiation",
+  "definitions": [
+    {
+      "id": "def:numerical-analysis-numerical-differentiation",
+      "term": "Numerical Differentiation"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:numerical-analysis-numerical-differentiation-test",
+      "term": "Numerical Differentiation Test"
+    }
+  ],
+  "exports": [
+    "def:numerical-analysis-numerical-differentiation",
+    "thm:numerical-analysis-numerical-differentiation-test"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:riemann-integration-concept",
+      "difficulty": "routine",
+      "originality_signature": "riemann-integration-concept-original",
+      "solution_anchor": "sol:riemann-integration-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:riemann-integration-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "riemann-integration-synthesis-original",
+      "solution_anchor": "sol:riemann-integration-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:riemann-integration-concept",
+      "exercise_anchor": "exr:riemann-integration-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:riemann-integration-synthesis",
+      "exercise_anchor": "exr:riemann-integration-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

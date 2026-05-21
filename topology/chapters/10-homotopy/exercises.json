@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:homotopy-concept",
+      "difficulty": "routine",
+      "originality_signature": "homotopy-concept-original",
+      "solution_anchor": "sol:homotopy-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:homotopy-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "homotopy-synthesis-original",
+      "solution_anchor": "sol:homotopy-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:homotopy-concept",
+      "exercise_anchor": "exr:homotopy-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:homotopy-synthesis",
+      "exercise_anchor": "exr:homotopy-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

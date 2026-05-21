@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:harmonic-functions-concept",
+      "difficulty": "routine",
+      "originality_signature": "harmonic-functions-concept-original",
+      "solution_anchor": "sol:harmonic-functions-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:harmonic-functions-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "harmonic-functions-synthesis-original",
+      "solution_anchor": "sol:harmonic-functions-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:harmonic-functions-concept",
+      "exercise_anchor": "exr:harmonic-functions-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:harmonic-functions-synthesis",
+      "exercise_anchor": "exr:harmonic-functions-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

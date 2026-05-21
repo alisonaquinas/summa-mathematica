@@ -1,0 +1,19 @@
+{
+  "chapter": "01-complex-numbers",
+  "definitions": [
+    {
+      "id": "def:complex-analysis-complex-numbers",
+      "term": "Complex Numbers"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:complex-analysis-complex-numbers-test",
+      "term": "Complex Numbers Test"
+    }
+  ],
+  "exports": [
+    "def:complex-analysis-complex-numbers",
+    "thm:complex-analysis-complex-numbers-test"
+  ]
+}

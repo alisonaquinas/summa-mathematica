@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:bases-and-subbases-concept",
+      "difficulty": "routine",
+      "originality_signature": "bases-and-subbases-concept-original",
+      "solution_anchor": "sol:bases-and-subbases-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:bases-and-subbases-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "bases-and-subbases-synthesis-original",
+      "solution_anchor": "sol:bases-and-subbases-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:bases-and-subbases-concept",
+      "exercise_anchor": "exr:bases-and-subbases-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:bases-and-subbases-synthesis",
+      "exercise_anchor": "exr:bases-and-subbases-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

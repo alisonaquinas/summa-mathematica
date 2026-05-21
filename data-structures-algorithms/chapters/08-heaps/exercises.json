@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:heaps-concept",
+      "difficulty": "routine",
+      "originality_signature": "heaps-concept-original",
+      "solution_anchor": "sol:heaps-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:heaps-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "heaps-synthesis-original",
+      "solution_anchor": "sol:heaps-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:heaps-concept",
+      "exercise_anchor": "exr:heaps-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:heaps-synthesis",
+      "exercise_anchor": "exr:heaps-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

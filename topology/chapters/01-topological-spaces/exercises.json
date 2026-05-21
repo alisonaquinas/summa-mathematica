@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:topological-spaces-concept",
+      "difficulty": "routine",
+      "originality_signature": "topological-spaces-concept-original",
+      "solution_anchor": "sol:topological-spaces-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:topological-spaces-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "topological-spaces-synthesis-original",
+      "solution_anchor": "sol:topological-spaces-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:topological-spaces-concept",
+      "exercise_anchor": "exr:topological-spaces-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:topological-spaces-synthesis",
+      "exercise_anchor": "exr:topological-spaces-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

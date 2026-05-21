@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:lebesgue-integration-concept",
+      "difficulty": "routine",
+      "originality_signature": "lebesgue-integration-concept-original",
+      "solution_anchor": "sol:lebesgue-integration-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:lebesgue-integration-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "lebesgue-integration-synthesis-original",
+      "solution_anchor": "sol:lebesgue-integration-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:lebesgue-integration-concept",
+      "exercise_anchor": "exr:lebesgue-integration-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:lebesgue-integration-synthesis",
+      "exercise_anchor": "exr:lebesgue-integration-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

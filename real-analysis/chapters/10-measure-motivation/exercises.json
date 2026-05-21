@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:measure-motivation-concept",
+      "difficulty": "routine",
+      "originality_signature": "measure-motivation-concept-original",
+      "solution_anchor": "sol:measure-motivation-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:measure-motivation-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "measure-motivation-synthesis-original",
+      "solution_anchor": "sol:measure-motivation-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:measure-motivation-concept",
+      "exercise_anchor": "exr:measure-motivation-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:measure-motivation-synthesis",
+      "exercise_anchor": "exr:measure-motivation-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

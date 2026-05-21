@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:floating-point-arithmetic-concept",
+      "difficulty": "routine",
+      "originality_signature": "floating-point-arithmetic-concept-original",
+      "solution_anchor": "sol:floating-point-arithmetic-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:floating-point-arithmetic-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "floating-point-arithmetic-synthesis-original",
+      "solution_anchor": "sol:floating-point-arithmetic-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:floating-point-arithmetic-concept",
+      "exercise_anchor": "exr:floating-point-arithmetic-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:floating-point-arithmetic-synthesis",
+      "exercise_anchor": "exr:floating-point-arithmetic-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

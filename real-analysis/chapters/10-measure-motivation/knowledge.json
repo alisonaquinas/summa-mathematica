@@ -1,0 +1,19 @@
+{
+  "chapter": "10-measure-motivation",
+  "definitions": [
+    {
+      "id": "def:real-analysis-measure-motivation",
+      "term": "Measure Motivation"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:real-analysis-measure-motivation-test",
+      "term": "Measure Motivation Test"
+    }
+  ],
+  "exports": [
+    "def:real-analysis-measure-motivation",
+    "thm:real-analysis-measure-motivation-test"
+  ]
+}

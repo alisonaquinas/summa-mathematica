@@ -1,0 +1,19 @@
+{
+  "chapter": "10-analytic-continuation",
+  "definitions": [
+    {
+      "id": "def:complex-analysis-analytic-continuation",
+      "term": "Analytic Continuation"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:complex-analysis-analytic-continuation-test",
+      "term": "Analytic Continuation Test"
+    }
+  ],
+  "exports": [
+    "def:complex-analysis-analytic-continuation",
+    "thm:complex-analysis-analytic-continuation-test"
+  ]
+}

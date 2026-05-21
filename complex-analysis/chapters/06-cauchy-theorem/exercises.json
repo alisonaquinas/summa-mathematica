@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:cauchy-theorem-concept",
+      "difficulty": "routine",
+      "originality_signature": "cauchy-theorem-concept-original",
+      "solution_anchor": "sol:cauchy-theorem-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:cauchy-theorem-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "cauchy-theorem-synthesis-original",
+      "solution_anchor": "sol:cauchy-theorem-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:cauchy-theorem-concept",
+      "exercise_anchor": "exr:cauchy-theorem-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:cauchy-theorem-synthesis",
+      "exercise_anchor": "exr:cauchy-theorem-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

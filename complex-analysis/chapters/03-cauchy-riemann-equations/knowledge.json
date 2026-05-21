@@ -1,0 +1,19 @@
+{
+  "chapter": "03-cauchy-riemann-equations",
+  "definitions": [
+    {
+      "id": "def:complex-analysis-cauchy-riemann-equations",
+      "term": "Cauchy Riemann Equations"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:complex-analysis-cauchy-riemann-equations-test",
+      "term": "Cauchy Riemann Equations Test"
+    }
+  ],
+  "exports": [
+    "def:complex-analysis-cauchy-riemann-equations",
+    "thm:complex-analysis-cauchy-riemann-equations-test"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "chapter": "10-graph-search",
+  "definitions": [
+    {
+      "id": "def:data-structures-algorithms-graph-search",
+      "term": "Graph Search"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:data-structures-algorithms-graph-search-test",
+      "term": "Graph Search Test"
+    }
+  ],
+  "exports": [
+    "def:data-structures-algorithms-graph-search",
+    "thm:data-structures-algorithms-graph-search-test"
+  ]
+}

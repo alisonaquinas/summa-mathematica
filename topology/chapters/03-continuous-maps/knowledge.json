@@ -1,0 +1,19 @@
+{
+  "chapter": "03-continuous-maps",
+  "definitions": [
+    {
+      "id": "def:topology-continuous-maps",
+      "term": "Continuous Maps"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:topology-continuous-maps-test",
+      "term": "Continuous Maps Test"
+    }
+  ],
+  "exports": [
+    "def:topology-continuous-maps",
+    "thm:topology-continuous-maps-test"
+  ]
+}

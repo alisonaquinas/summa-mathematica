@@ -1,0 +1,125 @@
+{
+  "book": "topology",
+  "exports": [
+    {
+      "anchor": "def:topology-topological-spaces",
+      "chapter": "01-topological-spaces",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:topology-topological-spaces-test",
+      "chapter": "01-topological-spaces",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:topology-bases-and-subbases",
+      "chapter": "02-bases-and-subbases",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:topology-bases-and-subbases-test",
+      "chapter": "02-bases-and-subbases",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:topology-continuous-maps",
+      "chapter": "03-continuous-maps",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:topology-continuous-maps-test",
+      "chapter": "03-continuous-maps",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:topology-product-spaces",
+      "chapter": "04-product-spaces",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:topology-product-spaces-test",
+      "chapter": "04-product-spaces",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:topology-quotient-spaces",
+      "chapter": "05-quotient-spaces",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:topology-quotient-spaces-test",
+      "chapter": "05-quotient-spaces",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:topology-connectedness",
+      "chapter": "06-connectedness",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:topology-connectedness-test",
+      "chapter": "06-connectedness",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:topology-compactness",
+      "chapter": "07-compactness",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:topology-compactness-test",
+      "chapter": "07-compactness",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:topology-separation-axioms",
+      "chapter": "08-separation-axioms",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:topology-separation-axioms-test",
+      "chapter": "08-separation-axioms",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:topology-metric-topology",
+      "chapter": "09-metric-topology",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:topology-metric-topology-test",
+      "chapter": "09-metric-topology",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:topology-homotopy",
+      "chapter": "10-homotopy",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:topology-homotopy-test",
+      "chapter": "10-homotopy",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:topology-fundamental-group",
+      "chapter": "11-fundamental-group",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:topology-fundamental-group-test",
+      "chapter": "11-fundamental-group",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:topology-topology-synthesis",
+      "chapter": "12-topology-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:topology-topology-synthesis-test",
+      "chapter": "12-topology-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

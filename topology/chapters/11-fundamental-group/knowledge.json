@@ -1,0 +1,19 @@
+{
+  "chapter": "11-fundamental-group",
+  "definitions": [
+    {
+      "id": "def:topology-fundamental-group",
+      "term": "Fundamental Group"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:topology-fundamental-group-test",
+      "term": "Fundamental Group Test"
+    }
+  ],
+  "exports": [
+    "def:topology-fundamental-group",
+    "thm:topology-fundamental-group-test"
+  ]
+}

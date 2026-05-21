@@ -1,0 +1,19 @@
+{
+  "chapter": "13-selection",
+  "definitions": [
+    {
+      "id": "def:data-structures-algorithms-selection",
+      "term": "Selection"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:data-structures-algorithms-selection-test",
+      "term": "Selection Test"
+    }
+  ],
+  "exports": [
+    "def:data-structures-algorithms-selection",
+    "thm:data-structures-algorithms-selection-test"
+  ]
+}

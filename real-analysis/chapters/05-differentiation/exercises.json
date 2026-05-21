@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:differentiation-concept",
+      "difficulty": "routine",
+      "originality_signature": "differentiation-concept-original",
+      "solution_anchor": "sol:differentiation-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:differentiation-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "differentiation-synthesis-original",
+      "solution_anchor": "sol:differentiation-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:differentiation-concept",
+      "exercise_anchor": "exr:differentiation-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:differentiation-synthesis",
+      "exercise_anchor": "exr:differentiation-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

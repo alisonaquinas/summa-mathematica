@@ -1,0 +1,19 @@
+{
+  "chapter": "05-contour-integration",
+  "definitions": [
+    {
+      "id": "def:complex-analysis-contour-integration",
+      "term": "Contour Integration"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:complex-analysis-contour-integration-test",
+      "term": "Contour Integration Test"
+    }
+  ],
+  "exports": [
+    "def:complex-analysis-contour-integration",
+    "thm:complex-analysis-contour-integration-test"
+  ]
+}

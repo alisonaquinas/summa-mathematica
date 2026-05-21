@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:sorting-concept",
+      "difficulty": "routine",
+      "originality_signature": "sorting-concept-original",
+      "solution_anchor": "sol:sorting-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:sorting-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "sorting-synthesis-original",
+      "solution_anchor": "sol:sorting-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:sorting-concept",
+      "exercise_anchor": "exr:sorting-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:sorting-synthesis",
+      "exercise_anchor": "exr:sorting-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

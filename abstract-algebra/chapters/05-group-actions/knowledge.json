@@ -1,0 +1,19 @@
+{
+  "chapter": "05-group-actions",
+  "definitions": [
+    {
+      "id": "def:abstract-algebra-group-actions",
+      "term": "Group Actions"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:abstract-algebra-group-actions-test",
+      "term": "Group Actions Test"
+    }
+  ],
+  "exports": [
+    "def:abstract-algebra-group-actions",
+    "thm:abstract-algebra-group-actions-test"
+  ]
+}

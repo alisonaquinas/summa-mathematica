@@ -1,0 +1,19 @@
+{
+  "chapter": "03-arrays-and-lists",
+  "definitions": [
+    {
+      "id": "def:data-structures-algorithms-arrays-and-lists",
+      "term": "Arrays And Lists"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:data-structures-algorithms-arrays-and-lists-test",
+      "term": "Arrays And Lists Test"
+    }
+  ],
+  "exports": [
+    "def:data-structures-algorithms-arrays-and-lists",
+    "thm:data-structures-algorithms-arrays-and-lists-test"
+  ]
+}

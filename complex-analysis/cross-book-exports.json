@@ -1,0 +1,125 @@
+{
+  "book": "complex-analysis",
+  "exports": [
+    {
+      "anchor": "def:complex-analysis-complex-numbers",
+      "chapter": "01-complex-numbers",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:complex-analysis-complex-numbers-test",
+      "chapter": "01-complex-numbers",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:complex-analysis-holomorphic-functions",
+      "chapter": "02-holomorphic-functions",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:complex-analysis-holomorphic-functions-test",
+      "chapter": "02-holomorphic-functions",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:complex-analysis-cauchy-riemann-equations",
+      "chapter": "03-cauchy-riemann-equations",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:complex-analysis-cauchy-riemann-equations-test",
+      "chapter": "03-cauchy-riemann-equations",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:complex-analysis-power-series",
+      "chapter": "04-power-series",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:complex-analysis-power-series-test",
+      "chapter": "04-power-series",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:complex-analysis-contour-integration",
+      "chapter": "05-contour-integration",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:complex-analysis-contour-integration-test",
+      "chapter": "05-contour-integration",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:complex-analysis-cauchy-theorem",
+      "chapter": "06-cauchy-theorem",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:complex-analysis-cauchy-theorem-test",
+      "chapter": "06-cauchy-theorem",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:complex-analysis-residues",
+      "chapter": "07-residues",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:complex-analysis-residues-test",
+      "chapter": "07-residues",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:complex-analysis-conformal-maps",
+      "chapter": "08-conformal-maps",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:complex-analysis-conformal-maps-test",
+      "chapter": "08-conformal-maps",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:complex-analysis-harmonic-functions",
+      "chapter": "09-harmonic-functions",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:complex-analysis-harmonic-functions-test",
+      "chapter": "09-harmonic-functions",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:complex-analysis-analytic-continuation",
+      "chapter": "10-analytic-continuation",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:complex-analysis-analytic-continuation-test",
+      "chapter": "10-analytic-continuation",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:complex-analysis-meromorphic-functions",
+      "chapter": "11-meromorphic-functions",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:complex-analysis-meromorphic-functions-test",
+      "chapter": "11-meromorphic-functions",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:complex-analysis-complex-analysis-synthesis",
+      "chapter": "12-complex-analysis-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:complex-analysis-complex-analysis-synthesis-test",
+      "chapter": "12-complex-analysis-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

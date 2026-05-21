@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:polynomial-rings-concept",
+      "difficulty": "routine",
+      "originality_signature": "polynomial-rings-concept-original",
+      "solution_anchor": "sol:polynomial-rings-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:polynomial-rings-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "polynomial-rings-synthesis-original",
+      "solution_anchor": "sol:polynomial-rings-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:polynomial-rings-concept",
+      "exercise_anchor": "exr:polynomial-rings-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:polynomial-rings-synthesis",
+      "exercise_anchor": "exr:polynomial-rings-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

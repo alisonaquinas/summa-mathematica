@@ -1,0 +1,19 @@
+{
+  "chapter": "09-graphs",
+  "definitions": [
+    {
+      "id": "def:data-structures-algorithms-graphs",
+      "term": "Graphs"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:data-structures-algorithms-graphs-test",
+      "term": "Graphs Test"
+    }
+  ],
+  "exports": [
+    "def:data-structures-algorithms-graphs",
+    "thm:data-structures-algorithms-graphs-test"
+  ]
+}

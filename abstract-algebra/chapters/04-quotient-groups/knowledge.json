@@ -1,0 +1,19 @@
+{
+  "chapter": "04-quotient-groups",
+  "definitions": [
+    {
+      "id": "def:abstract-algebra-quotient-groups",
+      "term": "Quotient Groups"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:abstract-algebra-quotient-groups-test",
+      "term": "Quotient Groups Test"
+    }
+  ],
+  "exports": [
+    "def:abstract-algebra-quotient-groups",
+    "thm:abstract-algebra-quotient-groups-test"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "chapter": "16-real-analysis-synthesis",
+  "definitions": [
+    {
+      "id": "def:real-analysis-real-analysis-synthesis",
+      "term": "Real Analysis Synthesis"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:real-analysis-real-analysis-synthesis-test",
+      "term": "Real Analysis Synthesis Test"
+    }
+  ],
+  "exports": [
+    "def:real-analysis-real-analysis-synthesis",
+    "thm:real-analysis-real-analysis-synthesis-test"
+  ]
+}

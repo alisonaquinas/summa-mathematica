@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:least-squares-concept",
+      "difficulty": "routine",
+      "originality_signature": "least-squares-concept-original",
+      "solution_anchor": "sol:least-squares-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:least-squares-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "least-squares-synthesis-original",
+      "solution_anchor": "sol:least-squares-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:least-squares-concept",
+      "exercise_anchor": "exr:least-squares-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:least-squares-synthesis",
+      "exercise_anchor": "exr:least-squares-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

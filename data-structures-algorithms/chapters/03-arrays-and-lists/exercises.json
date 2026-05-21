@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:arrays-and-lists-concept",
+      "difficulty": "routine",
+      "originality_signature": "arrays-and-lists-concept-original",
+      "solution_anchor": "sol:arrays-and-lists-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:arrays-and-lists-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "arrays-and-lists-synthesis-original",
+      "solution_anchor": "sol:arrays-and-lists-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:arrays-and-lists-concept",
+      "exercise_anchor": "exr:arrays-and-lists-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:arrays-and-lists-synthesis",
+      "exercise_anchor": "exr:arrays-and-lists-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

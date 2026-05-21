@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:dynamic-programming-concept",
+      "difficulty": "routine",
+      "originality_signature": "dynamic-programming-concept-original",
+      "solution_anchor": "sol:dynamic-programming-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:dynamic-programming-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "dynamic-programming-synthesis-original",
+      "solution_anchor": "sol:dynamic-programming-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:dynamic-programming-concept",
+      "exercise_anchor": "exr:dynamic-programming-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:dynamic-programming-synthesis",
+      "exercise_anchor": "exr:dynamic-programming-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

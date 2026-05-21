@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:continuous-maps-concept",
+      "difficulty": "routine",
+      "originality_signature": "continuous-maps-concept-original",
+      "solution_anchor": "sol:continuous-maps-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:continuous-maps-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "continuous-maps-synthesis-original",
+      "solution_anchor": "sol:continuous-maps-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:continuous-maps-concept",
+      "exercise_anchor": "exr:continuous-maps-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:continuous-maps-synthesis",
+      "exercise_anchor": "exr:continuous-maps-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

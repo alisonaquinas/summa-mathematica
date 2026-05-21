@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:metric-spaces-concept",
+      "difficulty": "routine",
+      "originality_signature": "metric-spaces-concept-original",
+      "solution_anchor": "sol:metric-spaces-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:metric-spaces-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "metric-spaces-synthesis-original",
+      "solution_anchor": "sol:metric-spaces-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:metric-spaces-concept",
+      "exercise_anchor": "exr:metric-spaces-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:metric-spaces-synthesis",
+      "exercise_anchor": "exr:metric-spaces-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

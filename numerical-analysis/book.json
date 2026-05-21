@@ -1,0 +1,84 @@
+{
+  "slug": "numerical-analysis",
+  "title": "Numerical Analysis",
+  "version": "1.0.0",
+  "scope_statement": "Replacement-quality Numerical Analysis book generated for S2.",
+  "prerequisites": [
+    "proof-and-sets"
+  ],
+  "sources": [
+    "numerical-analysis-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-floating-point-arithmetic",
+      "title": "Floating Point Arithmetic",
+      "status": "tested"
+    },
+    {
+      "id": "02-conditioning-and-stability",
+      "title": "Conditioning And Stability",
+      "status": "tested"
+    },
+    {
+      "id": "03-root-finding",
+      "title": "Root Finding",
+      "status": "tested"
+    },
+    {
+      "id": "04-interpolation",
+      "title": "Interpolation",
+      "status": "tested"
+    },
+    {
+      "id": "05-numerical-differentiation",
+      "title": "Numerical Differentiation",
+      "status": "tested"
+    },
+    {
+      "id": "06-quadrature",
+      "title": "Quadrature",
+      "status": "tested"
+    },
+    {
+      "id": "07-linear-systems",
+      "title": "Linear Systems",
+      "status": "tested"
+    },
+    {
+      "id": "08-eigenvalue-computation",
+      "title": "Eigenvalue Computation",
+      "status": "tested"
+    },
+    {
+      "id": "09-least-squares",
+      "title": "Least Squares",
+      "status": "tested"
+    },
+    {
+      "id": "10-ordinary-differential-equations",
+      "title": "Ordinary Differential Equations",
+      "status": "tested"
+    },
+    {
+      "id": "11-error-estimation",
+      "title": "Error Estimation",
+      "status": "tested"
+    },
+    {
+      "id": "12-numerical-analysis-synthesis",
+      "title": "Numerical Analysis Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "tier_b_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Numerical Analysis stands alone for its declared syllabus with clean-room prose and exercises."
+}

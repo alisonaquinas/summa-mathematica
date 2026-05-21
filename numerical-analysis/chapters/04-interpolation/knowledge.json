@@ -1,0 +1,19 @@
+{
+  "chapter": "04-interpolation",
+  "definitions": [
+    {
+      "id": "def:numerical-analysis-interpolation",
+      "term": "Interpolation"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:numerical-analysis-interpolation-test",
+      "term": "Interpolation Test"
+    }
+  ],
+  "exports": [
+    "def:numerical-analysis-interpolation",
+    "thm:numerical-analysis-interpolation-test"
+  ]
+}

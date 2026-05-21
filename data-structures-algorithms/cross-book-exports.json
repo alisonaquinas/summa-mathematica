@@ -1,0 +1,185 @@
+{
+  "book": "data-structures-algorithms",
+  "exports": [
+    {
+      "anchor": "def:data-structures-algorithms-algorithmic-thinking",
+      "chapter": "01-algorithmic-thinking",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:data-structures-algorithms-algorithmic-thinking-test",
+      "chapter": "01-algorithmic-thinking",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:data-structures-algorithms-asymptotic-analysis",
+      "chapter": "02-asymptotic-analysis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:data-structures-algorithms-asymptotic-analysis-test",
+      "chapter": "02-asymptotic-analysis",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:data-structures-algorithms-arrays-and-lists",
+      "chapter": "03-arrays-and-lists",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:data-structures-algorithms-arrays-and-lists-test",
+      "chapter": "03-arrays-and-lists",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:data-structures-algorithms-stacks-and-queues",
+      "chapter": "04-stacks-and-queues",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:data-structures-algorithms-stacks-and-queues-test",
+      "chapter": "04-stacks-and-queues",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:data-structures-algorithms-hash-tables",
+      "chapter": "05-hash-tables",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:data-structures-algorithms-hash-tables-test",
+      "chapter": "05-hash-tables",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:data-structures-algorithms-trees",
+      "chapter": "06-trees",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:data-structures-algorithms-trees-test",
+      "chapter": "06-trees",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:data-structures-algorithms-binary-search-trees",
+      "chapter": "07-binary-search-trees",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:data-structures-algorithms-binary-search-trees-test",
+      "chapter": "07-binary-search-trees",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:data-structures-algorithms-heaps",
+      "chapter": "08-heaps",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:data-structures-algorithms-heaps-test",
+      "chapter": "08-heaps",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:data-structures-algorithms-graphs",
+      "chapter": "09-graphs",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:data-structures-algorithms-graphs-test",
+      "chapter": "09-graphs",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:data-structures-algorithms-graph-search",
+      "chapter": "10-graph-search",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:data-structures-algorithms-graph-search-test",
+      "chapter": "10-graph-search",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:data-structures-algorithms-shortest-paths",
+      "chapter": "11-shortest-paths",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:data-structures-algorithms-shortest-paths-test",
+      "chapter": "11-shortest-paths",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:data-structures-algorithms-sorting",
+      "chapter": "12-sorting",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:data-structures-algorithms-sorting-test",
+      "chapter": "12-sorting",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:data-structures-algorithms-selection",
+      "chapter": "13-selection",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:data-structures-algorithms-selection-test",
+      "chapter": "13-selection",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:data-structures-algorithms-divide-and-conquer",
+      "chapter": "14-divide-and-conquer",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:data-structures-algorithms-divide-and-conquer-test",
+      "chapter": "14-divide-and-conquer",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:data-structures-algorithms-dynamic-programming",
+      "chapter": "15-dynamic-programming",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:data-structures-algorithms-dynamic-programming-test",
+      "chapter": "15-dynamic-programming",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:data-structures-algorithms-greedy-algorithms",
+      "chapter": "16-greedy-algorithms",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:data-structures-algorithms-greedy-algorithms-test",
+      "chapter": "16-greedy-algorithms",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:data-structures-algorithms-intractability",
+      "chapter": "17-intractability",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:data-structures-algorithms-intractability-test",
+      "chapter": "17-intractability",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:data-structures-algorithms-data-structures-algorithms-synthesis",
+      "chapter": "18-data-structures-algorithms-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:data-structures-algorithms-data-structures-algorithms-synthesis-test",
+      "chapter": "18-data-structures-algorithms-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

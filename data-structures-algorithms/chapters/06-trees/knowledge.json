@@ -1,0 +1,19 @@
+{
+  "chapter": "06-trees",
+  "definitions": [
+    {
+      "id": "def:data-structures-algorithms-trees",
+      "term": "Trees"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:data-structures-algorithms-trees-test",
+      "term": "Trees Test"
+    }
+  ],
+  "exports": [
+    "def:data-structures-algorithms-trees",
+    "thm:data-structures-algorithms-trees-test"
+  ]
+}

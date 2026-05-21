@@ -1,0 +1,19 @@
+{
+  "chapter": "03-limits-and-continuity",
+  "definitions": [
+    {
+      "id": "def:real-analysis-limits-and-continuity",
+      "term": "Limits And Continuity"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:real-analysis-limits-and-continuity-test",
+      "term": "Limits And Continuity Test"
+    }
+  ],
+  "exports": [
+    "def:real-analysis-limits-and-continuity",
+    "thm:real-analysis-limits-and-continuity-test"
+  ]
+}

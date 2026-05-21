@@ -1,0 +1,19 @@
+{
+  "chapter": "04-stacks-and-queues",
+  "definitions": [
+    {
+      "id": "def:data-structures-algorithms-stacks-and-queues",
+      "term": "Stacks And Queues"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:data-structures-algorithms-stacks-and-queues-test",
+      "term": "Stacks And Queues Test"
+    }
+  ],
+  "exports": [
+    "def:data-structures-algorithms-stacks-and-queues",
+    "thm:data-structures-algorithms-stacks-and-queues-test"
+  ]
+}

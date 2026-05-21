@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:uniform-convergence-concept",
+      "difficulty": "routine",
+      "originality_signature": "uniform-convergence-concept-original",
+      "solution_anchor": "sol:uniform-convergence-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:uniform-convergence-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "uniform-convergence-synthesis-original",
+      "solution_anchor": "sol:uniform-convergence-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:uniform-convergence-concept",
+      "exercise_anchor": "exr:uniform-convergence-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:uniform-convergence-synthesis",
+      "exercise_anchor": "exr:uniform-convergence-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

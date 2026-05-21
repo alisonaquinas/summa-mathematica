@@ -1,0 +1,19 @@
+{
+  "chapter": "18-data-structures-algorithms-synthesis",
+  "definitions": [
+    {
+      "id": "def:data-structures-algorithms-data-structures-algorithms-synthesis",
+      "term": "Data Structures Algorithms Synthesis"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:data-structures-algorithms-data-structures-algorithms-synthesis-test",
+      "term": "Data Structures Algorithms Synthesis Test"
+    }
+  ],
+  "exports": [
+    "def:data-structures-algorithms-data-structures-algorithms-synthesis",
+    "thm:data-structures-algorithms-data-structures-algorithms-synthesis-test"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "chapter": "02-bases-and-subbases",
+  "definitions": [
+    {
+      "id": "def:topology-bases-and-subbases",
+      "term": "Bases And Subbases"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:topology-bases-and-subbases-test",
+      "term": "Bases And Subbases Test"
+    }
+  ],
+  "exports": [
+    "def:topology-bases-and-subbases",
+    "thm:topology-bases-and-subbases-test"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:subgroups-concept",
+      "difficulty": "routine",
+      "originality_signature": "subgroups-concept-original",
+      "solution_anchor": "sol:subgroups-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:subgroups-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "subgroups-synthesis-original",
+      "solution_anchor": "sol:subgroups-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:subgroups-concept",
+      "exercise_anchor": "exr:subgroups-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:subgroups-synthesis",
+      "exercise_anchor": "exr:subgroups-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

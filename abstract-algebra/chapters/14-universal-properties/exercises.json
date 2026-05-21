@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:universal-properties-concept",
+      "difficulty": "routine",
+      "originality_signature": "universal-properties-concept-original",
+      "solution_anchor": "sol:universal-properties-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:universal-properties-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "universal-properties-synthesis-original",
+      "solution_anchor": "sol:universal-properties-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:universal-properties-concept",
+      "exercise_anchor": "exr:universal-properties-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:universal-properties-synthesis",
+      "exercise_anchor": "exr:universal-properties-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

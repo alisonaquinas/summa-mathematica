@@ -1,0 +1,149 @@
+sources:
+- key: real-analysis-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-real-numbers
+  source: real-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Real Numbers.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-real-numbers#def:real-analysis-real-numbers
+  - 01-real-numbers#thm:real-analysis-real-numbers-test
+- id: topic-sequences
+  source: real-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Sequences.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-sequences#def:real-analysis-sequences
+  - 02-sequences#thm:real-analysis-sequences-test
+- id: topic-limits-and-continuity
+  source: real-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Limits And Continuity.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-limits-and-continuity#def:real-analysis-limits-and-continuity
+  - 03-limits-and-continuity#thm:real-analysis-limits-and-continuity-test
+- id: topic-metric-spaces
+  source: real-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Metric Spaces.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-metric-spaces#def:real-analysis-metric-spaces
+  - 04-metric-spaces#thm:real-analysis-metric-spaces-test
+- id: topic-differentiation
+  source: real-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Differentiation.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-differentiation#def:real-analysis-differentiation
+  - 05-differentiation#thm:real-analysis-differentiation-test
+- id: topic-riemann-integration
+  source: real-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Riemann Integration.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-riemann-integration#def:real-analysis-riemann-integration
+  - 06-riemann-integration#thm:real-analysis-riemann-integration-test
+- id: topic-sequences-of-functions
+  source: real-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Sequences Of Functions.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-sequences-of-functions#def:real-analysis-sequences-of-functions
+  - 07-sequences-of-functions#thm:real-analysis-sequences-of-functions-test
+- id: topic-uniform-convergence
+  source: real-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Uniform Convergence.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-uniform-convergence#def:real-analysis-uniform-convergence
+  - 08-uniform-convergence#thm:real-analysis-uniform-convergence-test
+- id: topic-power-series
+  source: real-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Power Series.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-power-series#def:real-analysis-power-series
+  - 09-power-series#thm:real-analysis-power-series-test
+- id: topic-measure-motivation
+  source: real-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Measure Motivation.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 10-measure-motivation#def:real-analysis-measure-motivation
+  - 10-measure-motivation#thm:real-analysis-measure-motivation-test
+- id: topic-lebesgue-measure
+  source: real-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Lebesgue Measure.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 11-lebesgue-measure#def:real-analysis-lebesgue-measure
+  - 11-lebesgue-measure#thm:real-analysis-lebesgue-measure-test
+- id: topic-measurable-functions
+  source: real-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Measurable Functions.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 12-measurable-functions#def:real-analysis-measurable-functions
+  - 12-measurable-functions#thm:real-analysis-measurable-functions-test
+- id: topic-lebesgue-integration
+  source: real-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Lebesgue Integration.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 13-lebesgue-integration#def:real-analysis-lebesgue-integration
+  - 13-lebesgue-integration#thm:real-analysis-lebesgue-integration-test
+- id: topic-lp-spaces
+  source: real-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Lp Spaces.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 14-lp-spaces#def:real-analysis-lp-spaces
+  - 14-lp-spaces#thm:real-analysis-lp-spaces-test
+- id: topic-convergence-theorems
+  source: real-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Convergence Theorems.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 15-convergence-theorems#def:real-analysis-convergence-theorems
+  - 15-convergence-theorems#thm:real-analysis-convergence-theorems-test
+- id: topic-real-analysis-synthesis
+  source: real-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Real Analysis Synthesis.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 16-real-analysis-synthesis#def:real-analysis-real-analysis-synthesis
+  - 16-real-analysis-synthesis#thm:real-analysis-real-analysis-synthesis-test

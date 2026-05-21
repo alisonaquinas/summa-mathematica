@@ -1,0 +1,19 @@
+{
+  "chapter": "08-polynomial-rings",
+  "definitions": [
+    {
+      "id": "def:abstract-algebra-polynomial-rings",
+      "term": "Polynomial Rings"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:abstract-algebra-polynomial-rings-test",
+      "term": "Polynomial Rings Test"
+    }
+  ],
+  "exports": [
+    "def:abstract-algebra-polynomial-rings",
+    "thm:abstract-algebra-polynomial-rings-test"
+  ]
+}

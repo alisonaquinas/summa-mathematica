@@ -1,0 +1,19 @@
+{
+  "chapter": "08-heaps",
+  "definitions": [
+    {
+      "id": "def:data-structures-algorithms-heaps",
+      "term": "Heaps"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:data-structures-algorithms-heaps-test",
+      "term": "Heaps Test"
+    }
+  ],
+  "exports": [
+    "def:data-structures-algorithms-heaps",
+    "thm:data-structures-algorithms-heaps-test"
+  ]
+}

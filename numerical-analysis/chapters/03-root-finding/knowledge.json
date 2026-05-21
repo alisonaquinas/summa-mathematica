@@ -1,0 +1,19 @@
+{
+  "chapter": "03-root-finding",
+  "definitions": [
+    {
+      "id": "def:numerical-analysis-root-finding",
+      "term": "Root Finding"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:numerical-analysis-root-finding-test",
+      "term": "Root Finding Test"
+    }
+  ],
+  "exports": [
+    "def:numerical-analysis-root-finding",
+    "thm:numerical-analysis-root-finding-test"
+  ]
+}

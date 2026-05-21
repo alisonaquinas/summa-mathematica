@@ -1,0 +1,19 @@
+{
+  "chapter": "07-sequences-of-functions",
+  "definitions": [
+    {
+      "id": "def:real-analysis-sequences-of-functions",
+      "term": "Sequences Of Functions"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:real-analysis-sequences-of-functions-test",
+      "term": "Sequences Of Functions Test"
+    }
+  ],
+  "exports": [
+    "def:real-analysis-sequences-of-functions",
+    "thm:real-analysis-sequences-of-functions-test"
+  ]
+}

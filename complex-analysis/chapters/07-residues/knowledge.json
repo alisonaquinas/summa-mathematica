@@ -1,0 +1,19 @@
+{
+  "chapter": "07-residues",
+  "definitions": [
+    {
+      "id": "def:complex-analysis-residues",
+      "term": "Residues"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:complex-analysis-residues-test",
+      "term": "Residues Test"
+    }
+  ],
+  "exports": [
+    "def:complex-analysis-residues",
+    "thm:complex-analysis-residues-test"
+  ]
+}

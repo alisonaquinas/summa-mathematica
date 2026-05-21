@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:computational-algebra-concept",
+      "difficulty": "routine",
+      "originality_signature": "computational-algebra-concept-original",
+      "solution_anchor": "sol:computational-algebra-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:computational-algebra-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "computational-algebra-synthesis-original",
+      "solution_anchor": "sol:computational-algebra-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:computational-algebra-concept",
+      "exercise_anchor": "exr:computational-algebra-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:computational-algebra-synthesis",
+      "exercise_anchor": "exr:computational-algebra-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

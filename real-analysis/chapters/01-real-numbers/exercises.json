@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:real-numbers-concept",
+      "difficulty": "routine",
+      "originality_signature": "real-numbers-concept-original",
+      "solution_anchor": "sol:real-numbers-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:real-numbers-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "real-numbers-synthesis-original",
+      "solution_anchor": "sol:real-numbers-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:real-numbers-concept",
+      "exercise_anchor": "exr:real-numbers-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:real-numbers-synthesis",
+      "exercise_anchor": "exr:real-numbers-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

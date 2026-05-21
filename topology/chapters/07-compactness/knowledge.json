@@ -1,0 +1,19 @@
+{
+  "chapter": "07-compactness",
+  "definitions": [
+    {
+      "id": "def:topology-compactness",
+      "term": "Compactness"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:topology-compactness-test",
+      "term": "Compactness Test"
+    }
+  ],
+  "exports": [
+    "def:topology-compactness",
+    "thm:topology-compactness-test"
+  ]
+}

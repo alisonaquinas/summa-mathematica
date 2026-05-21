@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:homomorphisms-concept",
+      "difficulty": "routine",
+      "originality_signature": "homomorphisms-concept-original",
+      "solution_anchor": "sol:homomorphisms-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:homomorphisms-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "homomorphisms-synthesis-original",
+      "solution_anchor": "sol:homomorphisms-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:homomorphisms-concept",
+      "exercise_anchor": "exr:homomorphisms-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:homomorphisms-synthesis",
+      "exercise_anchor": "exr:homomorphisms-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

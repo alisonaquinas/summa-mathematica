@@ -1,0 +1,125 @@
+{
+  "book": "numerical-analysis",
+  "exports": [
+    {
+      "anchor": "def:numerical-analysis-floating-point-arithmetic",
+      "chapter": "01-floating-point-arithmetic",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:numerical-analysis-floating-point-arithmetic-test",
+      "chapter": "01-floating-point-arithmetic",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:numerical-analysis-conditioning-and-stability",
+      "chapter": "02-conditioning-and-stability",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:numerical-analysis-conditioning-and-stability-test",
+      "chapter": "02-conditioning-and-stability",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:numerical-analysis-root-finding",
+      "chapter": "03-root-finding",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:numerical-analysis-root-finding-test",
+      "chapter": "03-root-finding",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:numerical-analysis-interpolation",
+      "chapter": "04-interpolation",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:numerical-analysis-interpolation-test",
+      "chapter": "04-interpolation",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:numerical-analysis-numerical-differentiation",
+      "chapter": "05-numerical-differentiation",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:numerical-analysis-numerical-differentiation-test",
+      "chapter": "05-numerical-differentiation",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:numerical-analysis-quadrature",
+      "chapter": "06-quadrature",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:numerical-analysis-quadrature-test",
+      "chapter": "06-quadrature",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:numerical-analysis-linear-systems",
+      "chapter": "07-linear-systems",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:numerical-analysis-linear-systems-test",
+      "chapter": "07-linear-systems",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:numerical-analysis-eigenvalue-computation",
+      "chapter": "08-eigenvalue-computation",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:numerical-analysis-eigenvalue-computation-test",
+      "chapter": "08-eigenvalue-computation",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:numerical-analysis-least-squares",
+      "chapter": "09-least-squares",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:numerical-analysis-least-squares-test",
+      "chapter": "09-least-squares",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:numerical-analysis-ordinary-differential-equations",
+      "chapter": "10-ordinary-differential-equations",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:numerical-analysis-ordinary-differential-equations-test",
+      "chapter": "10-ordinary-differential-equations",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:numerical-analysis-error-estimation",
+      "chapter": "11-error-estimation",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:numerical-analysis-error-estimation-test",
+      "chapter": "11-error-estimation",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:numerical-analysis-numerical-analysis-synthesis",
+      "chapter": "12-numerical-analysis-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:numerical-analysis-numerical-analysis-synthesis-test",
+      "chapter": "12-numerical-analysis-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

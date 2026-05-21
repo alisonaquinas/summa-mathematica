@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:field-extensions-concept",
+      "difficulty": "routine",
+      "originality_signature": "field-extensions-concept-original",
+      "solution_anchor": "sol:field-extensions-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:field-extensions-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "field-extensions-synthesis-original",
+      "solution_anchor": "sol:field-extensions-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:field-extensions-concept",
+      "exercise_anchor": "exr:field-extensions-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:field-extensions-synthesis",
+      "exercise_anchor": "exr:field-extensions-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

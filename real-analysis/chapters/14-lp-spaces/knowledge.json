@@ -1,0 +1,19 @@
+{
+  "chapter": "14-lp-spaces",
+  "definitions": [
+    {
+      "id": "def:real-analysis-lp-spaces",
+      "term": "Lp Spaces"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:real-analysis-lp-spaces-test",
+      "term": "Lp Spaces Test"
+    }
+  ],
+  "exports": [
+    "def:real-analysis-lp-spaces",
+    "thm:real-analysis-lp-spaces-test"
+  ]
+}

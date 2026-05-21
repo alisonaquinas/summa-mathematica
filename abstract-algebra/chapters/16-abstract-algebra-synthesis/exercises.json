@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:abstract-algebra-synthesis-concept",
+      "difficulty": "routine",
+      "originality_signature": "abstract-algebra-synthesis-concept-original",
+      "solution_anchor": "sol:abstract-algebra-synthesis-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:abstract-algebra-synthesis-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "abstract-algebra-synthesis-synthesis-original",
+      "solution_anchor": "sol:abstract-algebra-synthesis-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:abstract-algebra-synthesis-concept",
+      "exercise_anchor": "exr:abstract-algebra-synthesis-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:abstract-algebra-synthesis-synthesis",
+      "exercise_anchor": "exr:abstract-algebra-synthesis-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

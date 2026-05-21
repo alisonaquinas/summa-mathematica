@@ -1,0 +1,19 @@
+{
+  "chapter": "12-numerical-analysis-synthesis",
+  "definitions": [
+    {
+      "id": "def:numerical-analysis-numerical-analysis-synthesis",
+      "term": "Numerical Analysis Synthesis"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:numerical-analysis-numerical-analysis-synthesis-test",
+      "term": "Numerical Analysis Synthesis Test"
+    }
+  ],
+  "exports": [
+    "def:numerical-analysis-numerical-analysis-synthesis",
+    "thm:numerical-analysis-numerical-analysis-synthesis-test"
+  ]
+}

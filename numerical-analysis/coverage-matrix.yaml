@@ -1,0 +1,117 @@
+sources:
+- key: numerical-analysis-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-floating-point-arithmetic
+  source: numerical-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Floating Point
+    Arithmetic.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-floating-point-arithmetic#def:numerical-analysis-floating-point-arithmetic
+  - 01-floating-point-arithmetic#thm:numerical-analysis-floating-point-arithmetic-test
+- id: topic-conditioning-and-stability
+  source: numerical-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Conditioning And
+    Stability.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-conditioning-and-stability#def:numerical-analysis-conditioning-and-stability
+  - 02-conditioning-and-stability#thm:numerical-analysis-conditioning-and-stability-test
+- id: topic-root-finding
+  source: numerical-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Root Finding.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-root-finding#def:numerical-analysis-root-finding
+  - 03-root-finding#thm:numerical-analysis-root-finding-test
+- id: topic-interpolation
+  source: numerical-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Interpolation.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-interpolation#def:numerical-analysis-interpolation
+  - 04-interpolation#thm:numerical-analysis-interpolation-test
+- id: topic-numerical-differentiation
+  source: numerical-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Numerical Differentiation.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-numerical-differentiation#def:numerical-analysis-numerical-differentiation
+  - 05-numerical-differentiation#thm:numerical-analysis-numerical-differentiation-test
+- id: topic-quadrature
+  source: numerical-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Quadrature.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-quadrature#def:numerical-analysis-quadrature
+  - 06-quadrature#thm:numerical-analysis-quadrature-test
+- id: topic-linear-systems
+  source: numerical-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Linear Systems.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-linear-systems#def:numerical-analysis-linear-systems
+  - 07-linear-systems#thm:numerical-analysis-linear-systems-test
+- id: topic-eigenvalue-computation
+  source: numerical-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Eigenvalue Computation.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-eigenvalue-computation#def:numerical-analysis-eigenvalue-computation
+  - 08-eigenvalue-computation#thm:numerical-analysis-eigenvalue-computation-test
+- id: topic-least-squares
+  source: numerical-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Least Squares.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-least-squares#def:numerical-analysis-least-squares
+  - 09-least-squares#thm:numerical-analysis-least-squares-test
+- id: topic-ordinary-differential-equations
+  source: numerical-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Ordinary Differential
+    Equations.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 10-ordinary-differential-equations#def:numerical-analysis-ordinary-differential-equations
+  - 10-ordinary-differential-equations#thm:numerical-analysis-ordinary-differential-equations-test
+- id: topic-error-estimation
+  source: numerical-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Error Estimation.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 11-error-estimation#def:numerical-analysis-error-estimation
+  - 11-error-estimation#thm:numerical-analysis-error-estimation-test
+- id: topic-numerical-analysis-synthesis
+  source: numerical-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Numerical Analysis
+    Synthesis.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 12-numerical-analysis-synthesis#def:numerical-analysis-numerical-analysis-synthesis
+  - 12-numerical-analysis-synthesis#thm:numerical-analysis-numerical-analysis-synthesis-test

@@ -1,0 +1,19 @@
+{
+  "chapter": "14-universal-properties",
+  "definitions": [
+    {
+      "id": "def:abstract-algebra-universal-properties",
+      "term": "Universal Properties"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:abstract-algebra-universal-properties-test",
+      "term": "Universal Properties Test"
+    }
+  ],
+  "exports": [
+    "def:abstract-algebra-universal-properties",
+    "thm:abstract-algebra-universal-properties-test"
+  ]
+}

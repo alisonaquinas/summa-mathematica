@@ -1,0 +1,19 @@
+{
+  "chapter": "09-modules",
+  "definitions": [
+    {
+      "id": "def:abstract-algebra-modules",
+      "term": "Modules"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:abstract-algebra-modules-test",
+      "term": "Modules Test"
+    }
+  ],
+  "exports": [
+    "def:abstract-algebra-modules",
+    "thm:abstract-algebra-modules-test"
+  ]
+}

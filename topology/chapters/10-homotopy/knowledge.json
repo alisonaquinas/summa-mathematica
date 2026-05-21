@@ -1,0 +1,19 @@
+{
+  "chapter": "10-homotopy",
+  "definitions": [
+    {
+      "id": "def:topology-homotopy",
+      "term": "Homotopy"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:topology-homotopy-test",
+      "term": "Homotopy Test"
+    }
+  ],
+  "exports": [
+    "def:topology-homotopy",
+    "thm:topology-homotopy-test"
+  ]
+}

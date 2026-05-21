@@ -1,0 +1,19 @@
+{
+  "chapter": "16-abstract-algebra-synthesis",
+  "definitions": [
+    {
+      "id": "def:abstract-algebra-abstract-algebra-synthesis",
+      "term": "Abstract Algebra Synthesis"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:abstract-algebra-abstract-algebra-synthesis-test",
+      "term": "Abstract Algebra Synthesis Test"
+    }
+  ],
+  "exports": [
+    "def:abstract-algebra-abstract-algebra-synthesis",
+    "thm:abstract-algebra-abstract-algebra-synthesis-test"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:linear-systems-concept",
+      "difficulty": "routine",
+      "originality_signature": "linear-systems-concept-original",
+      "solution_anchor": "sol:linear-systems-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:linear-systems-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "linear-systems-synthesis-original",
+      "solution_anchor": "sol:linear-systems-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:linear-systems-concept",
+      "exercise_anchor": "exr:linear-systems-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:linear-systems-synthesis",
+      "exercise_anchor": "exr:linear-systems-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

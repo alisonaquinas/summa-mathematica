@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:ideals-and-quotients-concept",
+      "difficulty": "routine",
+      "originality_signature": "ideals-and-quotients-concept-original",
+      "solution_anchor": "sol:ideals-and-quotients-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:ideals-and-quotients-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "ideals-and-quotients-synthesis-original",
+      "solution_anchor": "sol:ideals-and-quotients-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:ideals-and-quotients-concept",
+      "exercise_anchor": "exr:ideals-and-quotients-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:ideals-and-quotients-synthesis",
+      "exercise_anchor": "exr:ideals-and-quotients-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

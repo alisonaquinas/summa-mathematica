@@ -1,0 +1,19 @@
+{
+  "chapter": "08-uniform-convergence",
+  "definitions": [
+    {
+      "id": "def:real-analysis-uniform-convergence",
+      "term": "Uniform Convergence"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:real-analysis-uniform-convergence-test",
+      "term": "Uniform Convergence Test"
+    }
+  ],
+  "exports": [
+    "def:real-analysis-uniform-convergence",
+    "thm:real-analysis-uniform-convergence-test"
+  ]
+}

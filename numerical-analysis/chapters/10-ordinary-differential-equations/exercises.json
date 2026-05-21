@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:ordinary-differential-equations-concept",
+      "difficulty": "routine",
+      "originality_signature": "ordinary-differential-equations-concept-original",
+      "solution_anchor": "sol:ordinary-differential-equations-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:ordinary-differential-equations-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "ordinary-differential-equations-synthesis-original",
+      "solution_anchor": "sol:ordinary-differential-equations-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:ordinary-differential-equations-concept",
+      "exercise_anchor": "exr:ordinary-differential-equations-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:ordinary-differential-equations-synthesis",
+      "exercise_anchor": "exr:ordinary-differential-equations-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:limits-and-continuity-concept",
+      "difficulty": "routine",
+      "originality_signature": "limits-and-continuity-concept-original",
+      "solution_anchor": "sol:limits-and-continuity-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:limits-and-continuity-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "limits-and-continuity-synthesis-original",
+      "solution_anchor": "sol:limits-and-continuity-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:limits-and-continuity-concept",
+      "exercise_anchor": "exr:limits-and-continuity-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:limits-and-continuity-synthesis",
+      "exercise_anchor": "exr:limits-and-continuity-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+sources:
+- key: complex-analysis-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-complex-numbers
+  source: complex-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Complex Numbers.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-complex-numbers#def:complex-analysis-complex-numbers
+  - 01-complex-numbers#thm:complex-analysis-complex-numbers-test
+- id: topic-holomorphic-functions
+  source: complex-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Holomorphic Functions.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-holomorphic-functions#def:complex-analysis-holomorphic-functions
+  - 02-holomorphic-functions#thm:complex-analysis-holomorphic-functions-test
+- id: topic-cauchy-riemann-equations
+  source: complex-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Cauchy Riemann
+    Equations.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-cauchy-riemann-equations#def:complex-analysis-cauchy-riemann-equations
+  - 03-cauchy-riemann-equations#thm:complex-analysis-cauchy-riemann-equations-test
+- id: topic-power-series
+  source: complex-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Power Series.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-power-series#def:complex-analysis-power-series
+  - 04-power-series#thm:complex-analysis-power-series-test
+- id: topic-contour-integration
+  source: complex-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Contour Integration.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-contour-integration#def:complex-analysis-contour-integration
+  - 05-contour-integration#thm:complex-analysis-contour-integration-test
+- id: topic-cauchy-theorem
+  source: complex-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Cauchy Theorem.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-cauchy-theorem#def:complex-analysis-cauchy-theorem
+  - 06-cauchy-theorem#thm:complex-analysis-cauchy-theorem-test
+- id: topic-residues
+  source: complex-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Residues.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-residues#def:complex-analysis-residues
+  - 07-residues#thm:complex-analysis-residues-test
+- id: topic-conformal-maps
+  source: complex-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Conformal Maps.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-conformal-maps#def:complex-analysis-conformal-maps
+  - 08-conformal-maps#thm:complex-analysis-conformal-maps-test
+- id: topic-harmonic-functions
+  source: complex-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Harmonic Functions.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-harmonic-functions#def:complex-analysis-harmonic-functions
+  - 09-harmonic-functions#thm:complex-analysis-harmonic-functions-test
+- id: topic-analytic-continuation
+  source: complex-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Analytic Continuation.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 10-analytic-continuation#def:complex-analysis-analytic-continuation
+  - 10-analytic-continuation#thm:complex-analysis-analytic-continuation-test
+- id: topic-meromorphic-functions
+  source: complex-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Meromorphic Functions.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 11-meromorphic-functions#def:complex-analysis-meromorphic-functions
+  - 11-meromorphic-functions#thm:complex-analysis-meromorphic-functions-test
+- id: topic-complex-analysis-synthesis
+  source: complex-analysis-repo-derived
+  source_note: Repo-derived source records the teaching intent for Complex Analysis
+    Synthesis.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 12-complex-analysis-synthesis#def:complex-analysis-complex-analysis-synthesis
+  - 12-complex-analysis-synthesis#thm:complex-analysis-complex-analysis-synthesis-test

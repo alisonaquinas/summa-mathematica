@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:quotient-spaces-concept",
+      "difficulty": "routine",
+      "originality_signature": "quotient-spaces-concept-original",
+      "solution_anchor": "sol:quotient-spaces-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:quotient-spaces-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "quotient-spaces-synthesis-original",
+      "solution_anchor": "sol:quotient-spaces-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:quotient-spaces-concept",
+      "exercise_anchor": "exr:quotient-spaces-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:quotient-spaces-synthesis",
+      "exercise_anchor": "exr:quotient-spaces-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

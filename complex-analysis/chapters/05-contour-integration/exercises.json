@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:contour-integration-concept",
+      "difficulty": "routine",
+      "originality_signature": "contour-integration-concept-original",
+      "solution_anchor": "sol:contour-integration-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:contour-integration-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "contour-integration-synthesis-original",
+      "solution_anchor": "sol:contour-integration-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:contour-integration-concept",
+      "exercise_anchor": "exr:contour-integration-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:contour-integration-synthesis",
+      "exercise_anchor": "exr:contour-integration-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

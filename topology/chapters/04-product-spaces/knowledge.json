@@ -1,0 +1,19 @@
+{
+  "chapter": "04-product-spaces",
+  "definitions": [
+    {
+      "id": "def:topology-product-spaces",
+      "term": "Product Spaces"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:topology-product-spaces-test",
+      "term": "Product Spaces Test"
+    }
+  ],
+  "exports": [
+    "def:topology-product-spaces",
+    "thm:topology-product-spaces-test"
+  ]
+}

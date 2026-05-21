@@ -1,0 +1,19 @@
+{
+  "chapter": "06-connectedness",
+  "definitions": [
+    {
+      "id": "def:topology-connectedness",
+      "term": "Connectedness"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:topology-connectedness-test",
+      "term": "Connectedness Test"
+    }
+  ],
+  "exports": [
+    "def:topology-connectedness",
+    "thm:topology-connectedness-test"
+  ]
+}

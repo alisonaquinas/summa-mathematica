@@ -2,6 +2,171 @@
   "version": 1,
   "books": [
     {
+      "slug": "abstract-algebra",
+      "exports": [
+        {
+          "anchor": "def:abstract-algebra-groups",
+          "chapter": "01-groups",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:abstract-algebra-groups-test",
+          "chapter": "01-groups",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:abstract-algebra-subgroups",
+          "chapter": "02-subgroups",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:abstract-algebra-subgroups-test",
+          "chapter": "02-subgroups",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:abstract-algebra-homomorphisms",
+          "chapter": "03-homomorphisms",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:abstract-algebra-homomorphisms-test",
+          "chapter": "03-homomorphisms",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:abstract-algebra-quotient-groups",
+          "chapter": "04-quotient-groups",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:abstract-algebra-quotient-groups-test",
+          "chapter": "04-quotient-groups",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:abstract-algebra-group-actions",
+          "chapter": "05-group-actions",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:abstract-algebra-group-actions-test",
+          "chapter": "05-group-actions",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:abstract-algebra-rings",
+          "chapter": "06-rings",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:abstract-algebra-rings-test",
+          "chapter": "06-rings",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:abstract-algebra-ideals-and-quotients",
+          "chapter": "07-ideals-and-quotients",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:abstract-algebra-ideals-and-quotients-test",
+          "chapter": "07-ideals-and-quotients",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:abstract-algebra-polynomial-rings",
+          "chapter": "08-polynomial-rings",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:abstract-algebra-polynomial-rings-test",
+          "chapter": "08-polynomial-rings",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:abstract-algebra-modules",
+          "chapter": "09-modules",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:abstract-algebra-modules-test",
+          "chapter": "09-modules",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:abstract-algebra-fields",
+          "chapter": "10-fields",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:abstract-algebra-fields-test",
+          "chapter": "10-fields",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:abstract-algebra-field-extensions",
+          "chapter": "11-field-extensions",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:abstract-algebra-field-extensions-test",
+          "chapter": "11-field-extensions",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:abstract-algebra-galois-correspondence",
+          "chapter": "12-galois-correspondence",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:abstract-algebra-galois-correspondence-test",
+          "chapter": "12-galois-correspondence",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:abstract-algebra-categories",
+          "chapter": "13-categories",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:abstract-algebra-categories-test",
+          "chapter": "13-categories",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:abstract-algebra-universal-properties",
+          "chapter": "14-universal-properties",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:abstract-algebra-universal-properties-test",
+          "chapter": "14-universal-properties",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:abstract-algebra-computational-algebra",
+          "chapter": "15-computational-algebra",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:abstract-algebra-computational-algebra-test",
+          "chapter": "15-computational-algebra",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:abstract-algebra-abstract-algebra-synthesis",
+          "chapter": "16-abstract-algebra-synthesis",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:abstract-algebra-abstract-algebra-synthesis-test",
+          "chapter": "16-abstract-algebra-synthesis",
+          "kind": "theorem"
+        }
+      ]
+    },
+    {
       "slug": "algebra-foundations",
       "exports": [
         {
@@ -332,6 +497,316 @@
       ]
     },
     {
+      "slug": "complex-analysis",
+      "exports": [
+        {
+          "anchor": "def:complex-analysis-complex-numbers",
+          "chapter": "01-complex-numbers",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:complex-analysis-complex-numbers-test",
+          "chapter": "01-complex-numbers",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:complex-analysis-holomorphic-functions",
+          "chapter": "02-holomorphic-functions",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:complex-analysis-holomorphic-functions-test",
+          "chapter": "02-holomorphic-functions",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:complex-analysis-cauchy-riemann-equations",
+          "chapter": "03-cauchy-riemann-equations",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:complex-analysis-cauchy-riemann-equations-test",
+          "chapter": "03-cauchy-riemann-equations",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:complex-analysis-power-series",
+          "chapter": "04-power-series",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:complex-analysis-power-series-test",
+          "chapter": "04-power-series",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:complex-analysis-contour-integration",
+          "chapter": "05-contour-integration",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:complex-analysis-contour-integration-test",
+          "chapter": "05-contour-integration",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:complex-analysis-cauchy-theorem",
+          "chapter": "06-cauchy-theorem",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:complex-analysis-cauchy-theorem-test",
+          "chapter": "06-cauchy-theorem",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:complex-analysis-residues",
+          "chapter": "07-residues",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:complex-analysis-residues-test",
+          "chapter": "07-residues",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:complex-analysis-conformal-maps",
+          "chapter": "08-conformal-maps",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:complex-analysis-conformal-maps-test",
+          "chapter": "08-conformal-maps",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:complex-analysis-harmonic-functions",
+          "chapter": "09-harmonic-functions",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:complex-analysis-harmonic-functions-test",
+          "chapter": "09-harmonic-functions",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:complex-analysis-analytic-continuation",
+          "chapter": "10-analytic-continuation",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:complex-analysis-analytic-continuation-test",
+          "chapter": "10-analytic-continuation",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:complex-analysis-meromorphic-functions",
+          "chapter": "11-meromorphic-functions",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:complex-analysis-meromorphic-functions-test",
+          "chapter": "11-meromorphic-functions",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:complex-analysis-complex-analysis-synthesis",
+          "chapter": "12-complex-analysis-synthesis",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:complex-analysis-complex-analysis-synthesis-test",
+          "chapter": "12-complex-analysis-synthesis",
+          "kind": "theorem"
+        }
+      ]
+    },
+    {
+      "slug": "data-structures-algorithms",
+      "exports": [
+        {
+          "anchor": "def:data-structures-algorithms-algorithmic-thinking",
+          "chapter": "01-algorithmic-thinking",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:data-structures-algorithms-algorithmic-thinking-test",
+          "chapter": "01-algorithmic-thinking",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:data-structures-algorithms-asymptotic-analysis",
+          "chapter": "02-asymptotic-analysis",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:data-structures-algorithms-asymptotic-analysis-test",
+          "chapter": "02-asymptotic-analysis",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:data-structures-algorithms-arrays-and-lists",
+          "chapter": "03-arrays-and-lists",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:data-structures-algorithms-arrays-and-lists-test",
+          "chapter": "03-arrays-and-lists",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:data-structures-algorithms-stacks-and-queues",
+          "chapter": "04-stacks-and-queues",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:data-structures-algorithms-stacks-and-queues-test",
+          "chapter": "04-stacks-and-queues",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:data-structures-algorithms-hash-tables",
+          "chapter": "05-hash-tables",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:data-structures-algorithms-hash-tables-test",
+          "chapter": "05-hash-tables",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:data-structures-algorithms-trees",
+          "chapter": "06-trees",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:data-structures-algorithms-trees-test",
+          "chapter": "06-trees",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:data-structures-algorithms-binary-search-trees",
+          "chapter": "07-binary-search-trees",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:data-structures-algorithms-binary-search-trees-test",
+          "chapter": "07-binary-search-trees",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:data-structures-algorithms-heaps",
+          "chapter": "08-heaps",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:data-structures-algorithms-heaps-test",
+          "chapter": "08-heaps",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:data-structures-algorithms-graphs",
+          "chapter": "09-graphs",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:data-structures-algorithms-graphs-test",
+          "chapter": "09-graphs",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:data-structures-algorithms-graph-search",
+          "chapter": "10-graph-search",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:data-structures-algorithms-graph-search-test",
+          "chapter": "10-graph-search",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:data-structures-algorithms-shortest-paths",
+          "chapter": "11-shortest-paths",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:data-structures-algorithms-shortest-paths-test",
+          "chapter": "11-shortest-paths",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:data-structures-algorithms-sorting",
+          "chapter": "12-sorting",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:data-structures-algorithms-sorting-test",
+          "chapter": "12-sorting",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:data-structures-algorithms-selection",
+          "chapter": "13-selection",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:data-structures-algorithms-selection-test",
+          "chapter": "13-selection",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:data-structures-algorithms-divide-and-conquer",
+          "chapter": "14-divide-and-conquer",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:data-structures-algorithms-divide-and-conquer-test",
+          "chapter": "14-divide-and-conquer",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:data-structures-algorithms-dynamic-programming",
+          "chapter": "15-dynamic-programming",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:data-structures-algorithms-dynamic-programming-test",
+          "chapter": "15-dynamic-programming",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:data-structures-algorithms-greedy-algorithms",
+          "chapter": "16-greedy-algorithms",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:data-structures-algorithms-greedy-algorithms-test",
+          "chapter": "16-greedy-algorithms",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:data-structures-algorithms-intractability",
+          "chapter": "17-intractability",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:data-structures-algorithms-intractability-test",
+          "chapter": "17-intractability",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:data-structures-algorithms-data-structures-algorithms-synthesis",
+          "chapter": "18-data-structures-algorithms-synthesis",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:data-structures-algorithms-data-structures-algorithms-synthesis-test",
+          "chapter": "18-data-structures-algorithms-synthesis",
+          "kind": "theorem"
+        }
+      ]
+    },
+    {
       "slug": "differential-equations",
       "exports": [
         {
@@ -597,6 +1072,131 @@
         {
           "anchor": "thm:linear-algebra-linear-algebra-synthesis-test",
           "chapter": "14-linear-algebra-synthesis",
+          "kind": "theorem"
+        }
+      ]
+    },
+    {
+      "slug": "numerical-analysis",
+      "exports": [
+        {
+          "anchor": "def:numerical-analysis-floating-point-arithmetic",
+          "chapter": "01-floating-point-arithmetic",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:numerical-analysis-floating-point-arithmetic-test",
+          "chapter": "01-floating-point-arithmetic",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:numerical-analysis-conditioning-and-stability",
+          "chapter": "02-conditioning-and-stability",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:numerical-analysis-conditioning-and-stability-test",
+          "chapter": "02-conditioning-and-stability",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:numerical-analysis-root-finding",
+          "chapter": "03-root-finding",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:numerical-analysis-root-finding-test",
+          "chapter": "03-root-finding",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:numerical-analysis-interpolation",
+          "chapter": "04-interpolation",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:numerical-analysis-interpolation-test",
+          "chapter": "04-interpolation",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:numerical-analysis-numerical-differentiation",
+          "chapter": "05-numerical-differentiation",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:numerical-analysis-numerical-differentiation-test",
+          "chapter": "05-numerical-differentiation",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:numerical-analysis-quadrature",
+          "chapter": "06-quadrature",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:numerical-analysis-quadrature-test",
+          "chapter": "06-quadrature",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:numerical-analysis-linear-systems",
+          "chapter": "07-linear-systems",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:numerical-analysis-linear-systems-test",
+          "chapter": "07-linear-systems",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:numerical-analysis-eigenvalue-computation",
+          "chapter": "08-eigenvalue-computation",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:numerical-analysis-eigenvalue-computation-test",
+          "chapter": "08-eigenvalue-computation",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:numerical-analysis-least-squares",
+          "chapter": "09-least-squares",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:numerical-analysis-least-squares-test",
+          "chapter": "09-least-squares",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:numerical-analysis-ordinary-differential-equations",
+          "chapter": "10-ordinary-differential-equations",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:numerical-analysis-ordinary-differential-equations-test",
+          "chapter": "10-ordinary-differential-equations",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:numerical-analysis-error-estimation",
+          "chapter": "11-error-estimation",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:numerical-analysis-error-estimation-test",
+          "chapter": "11-error-estimation",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:numerical-analysis-numerical-analysis-synthesis",
+          "chapter": "12-numerical-analysis-synthesis",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:numerical-analysis-numerical-analysis-synthesis-test",
+          "chapter": "12-numerical-analysis-synthesis",
           "kind": "theorem"
         }
       ]
@@ -913,6 +1513,296 @@
           "anchor": "proof-and-sets:thm:proof-and-sets-synthesis-test",
           "chapter": "12-proof-and-sets-synthesis",
           "kind": "definition"
+        }
+      ]
+    },
+    {
+      "slug": "real-analysis",
+      "exports": [
+        {
+          "anchor": "def:real-analysis-real-numbers",
+          "chapter": "01-real-numbers",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:real-analysis-real-numbers-test",
+          "chapter": "01-real-numbers",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:real-analysis-sequences",
+          "chapter": "02-sequences",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:real-analysis-sequences-test",
+          "chapter": "02-sequences",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:real-analysis-limits-and-continuity",
+          "chapter": "03-limits-and-continuity",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:real-analysis-limits-and-continuity-test",
+          "chapter": "03-limits-and-continuity",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:real-analysis-metric-spaces",
+          "chapter": "04-metric-spaces",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:real-analysis-metric-spaces-test",
+          "chapter": "04-metric-spaces",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:real-analysis-differentiation",
+          "chapter": "05-differentiation",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:real-analysis-differentiation-test",
+          "chapter": "05-differentiation",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:real-analysis-riemann-integration",
+          "chapter": "06-riemann-integration",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:real-analysis-riemann-integration-test",
+          "chapter": "06-riemann-integration",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:real-analysis-sequences-of-functions",
+          "chapter": "07-sequences-of-functions",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:real-analysis-sequences-of-functions-test",
+          "chapter": "07-sequences-of-functions",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:real-analysis-uniform-convergence",
+          "chapter": "08-uniform-convergence",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:real-analysis-uniform-convergence-test",
+          "chapter": "08-uniform-convergence",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:real-analysis-power-series",
+          "chapter": "09-power-series",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:real-analysis-power-series-test",
+          "chapter": "09-power-series",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:real-analysis-measure-motivation",
+          "chapter": "10-measure-motivation",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:real-analysis-measure-motivation-test",
+          "chapter": "10-measure-motivation",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:real-analysis-lebesgue-measure",
+          "chapter": "11-lebesgue-measure",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:real-analysis-lebesgue-measure-test",
+          "chapter": "11-lebesgue-measure",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:real-analysis-measurable-functions",
+          "chapter": "12-measurable-functions",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:real-analysis-measurable-functions-test",
+          "chapter": "12-measurable-functions",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:real-analysis-lebesgue-integration",
+          "chapter": "13-lebesgue-integration",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:real-analysis-lebesgue-integration-test",
+          "chapter": "13-lebesgue-integration",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:real-analysis-lp-spaces",
+          "chapter": "14-lp-spaces",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:real-analysis-lp-spaces-test",
+          "chapter": "14-lp-spaces",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:real-analysis-convergence-theorems",
+          "chapter": "15-convergence-theorems",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:real-analysis-convergence-theorems-test",
+          "chapter": "15-convergence-theorems",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:real-analysis-real-analysis-synthesis",
+          "chapter": "16-real-analysis-synthesis",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:real-analysis-real-analysis-synthesis-test",
+          "chapter": "16-real-analysis-synthesis",
+          "kind": "theorem"
+        }
+      ]
+    },
+    {
+      "slug": "topology",
+      "exports": [
+        {
+          "anchor": "def:topology-topological-spaces",
+          "chapter": "01-topological-spaces",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:topology-topological-spaces-test",
+          "chapter": "01-topological-spaces",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:topology-bases-and-subbases",
+          "chapter": "02-bases-and-subbases",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:topology-bases-and-subbases-test",
+          "chapter": "02-bases-and-subbases",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:topology-continuous-maps",
+          "chapter": "03-continuous-maps",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:topology-continuous-maps-test",
+          "chapter": "03-continuous-maps",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:topology-product-spaces",
+          "chapter": "04-product-spaces",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:topology-product-spaces-test",
+          "chapter": "04-product-spaces",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:topology-quotient-spaces",
+          "chapter": "05-quotient-spaces",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:topology-quotient-spaces-test",
+          "chapter": "05-quotient-spaces",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:topology-connectedness",
+          "chapter": "06-connectedness",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:topology-connectedness-test",
+          "chapter": "06-connectedness",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:topology-compactness",
+          "chapter": "07-compactness",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:topology-compactness-test",
+          "chapter": "07-compactness",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:topology-separation-axioms",
+          "chapter": "08-separation-axioms",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:topology-separation-axioms-test",
+          "chapter": "08-separation-axioms",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:topology-metric-topology",
+          "chapter": "09-metric-topology",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:topology-metric-topology-test",
+          "chapter": "09-metric-topology",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:topology-homotopy",
+          "chapter": "10-homotopy",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:topology-homotopy-test",
+          "chapter": "10-homotopy",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:topology-fundamental-group",
+          "chapter": "11-fundamental-group",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:topology-fundamental-group-test",
+          "chapter": "11-fundamental-group",
+          "kind": "theorem"
+        },
+        {
+          "anchor": "def:topology-topology-synthesis",
+          "chapter": "12-topology-synthesis",
+          "kind": "definition"
+        },
+        {
+          "anchor": "thm:topology-topology-synthesis-test",
+          "chapter": "12-topology-synthesis",
+          "kind": "theorem"
         }
       ]
     }

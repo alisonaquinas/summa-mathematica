@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:galois-correspondence-concept",
+      "difficulty": "routine",
+      "originality_signature": "galois-correspondence-concept-original",
+      "solution_anchor": "sol:galois-correspondence-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:galois-correspondence-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "galois-correspondence-synthesis-original",
+      "solution_anchor": "sol:galois-correspondence-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:galois-correspondence-concept",
+      "exercise_anchor": "exr:galois-correspondence-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:galois-correspondence-synthesis",
+      "exercise_anchor": "exr:galois-correspondence-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

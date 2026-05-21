@@ -1,0 +1,17 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:statement-check",
+      "difficulty": "routine",
+      "originality_signature": "phase6-smoke-statement-check",
+      "solution_anchor": "sol:statement-check"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:statement-check",
+      "exercise_anchor": "exr:statement-check"
+    }
+  ]
+}

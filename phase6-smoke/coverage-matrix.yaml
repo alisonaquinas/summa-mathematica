@@ -1,0 +1,9 @@
+topics:
+  - id: topic-statement-purpose
+    source: phase6-smoke-source
+    source_note: Repository-owned source confirms the statement concept for smoke validation.
+    status: covered
+    required: true
+    source_use: boundary-check
+    summa_targets:
+      - 01-purpose#def:statement

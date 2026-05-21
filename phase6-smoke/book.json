@@ -1,0 +1,26 @@
+{
+  "slug": "phase6-smoke",
+  "title": "Phase 6 Smoke",
+  "version": "0.1.0",
+  "scope_statement": "Minimal Summa book that exercises the Phase 6 fail-closed publishing gates.",
+  "sources": [
+    "phase6-smoke-source"
+  ],
+  "chapters": [
+    {
+      "id": "01-purpose",
+      "title": "Purpose",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "tier_b_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "A standalone smoke book with source rights, coverage, exercises, style evidence, and replacement audit evidence."
+}

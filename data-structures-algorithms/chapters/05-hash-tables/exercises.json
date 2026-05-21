@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:hash-tables-concept",
+      "difficulty": "routine",
+      "originality_signature": "hash-tables-concept-original",
+      "solution_anchor": "sol:hash-tables-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:hash-tables-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "hash-tables-synthesis-original",
+      "solution_anchor": "sol:hash-tables-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:hash-tables-concept",
+      "exercise_anchor": "exr:hash-tables-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:hash-tables-synthesis",
+      "exercise_anchor": "exr:hash-tables-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

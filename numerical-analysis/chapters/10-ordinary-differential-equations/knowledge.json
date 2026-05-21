@@ -1,0 +1,19 @@
+{
+  "chapter": "10-ordinary-differential-equations",
+  "definitions": [
+    {
+      "id": "def:numerical-analysis-ordinary-differential-equations",
+      "term": "Ordinary Differential Equations"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:numerical-analysis-ordinary-differential-equations-test",
+      "term": "Ordinary Differential Equations Test"
+    }
+  ],
+  "exports": [
+    "def:numerical-analysis-ordinary-differential-equations",
+    "thm:numerical-analysis-ordinary-differential-equations-test"
+  ]
+}

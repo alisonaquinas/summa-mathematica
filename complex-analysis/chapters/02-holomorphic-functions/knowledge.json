@@ -1,0 +1,19 @@
+{
+  "chapter": "02-holomorphic-functions",
+  "definitions": [
+    {
+      "id": "def:complex-analysis-holomorphic-functions",
+      "term": "Holomorphic Functions"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:complex-analysis-holomorphic-functions-test",
+      "term": "Holomorphic Functions Test"
+    }
+  ],
+  "exports": [
+    "def:complex-analysis-holomorphic-functions",
+    "thm:complex-analysis-holomorphic-functions-test"
+  ]
+}

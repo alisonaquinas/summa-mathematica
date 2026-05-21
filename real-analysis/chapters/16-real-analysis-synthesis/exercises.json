@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:real-analysis-synthesis-concept",
+      "difficulty": "routine",
+      "originality_signature": "real-analysis-synthesis-concept-original",
+      "solution_anchor": "sol:real-analysis-synthesis-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:real-analysis-synthesis-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "real-analysis-synthesis-synthesis-original",
+      "solution_anchor": "sol:real-analysis-synthesis-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:real-analysis-synthesis-concept",
+      "exercise_anchor": "exr:real-analysis-synthesis-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:real-analysis-synthesis-synthesis",
+      "exercise_anchor": "exr:real-analysis-synthesis-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

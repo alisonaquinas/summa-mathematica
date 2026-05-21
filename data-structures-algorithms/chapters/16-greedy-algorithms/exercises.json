@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:greedy-algorithms-concept",
+      "difficulty": "routine",
+      "originality_signature": "greedy-algorithms-concept-original",
+      "solution_anchor": "sol:greedy-algorithms-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:greedy-algorithms-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "greedy-algorithms-synthesis-original",
+      "solution_anchor": "sol:greedy-algorithms-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:greedy-algorithms-concept",
+      "exercise_anchor": "exr:greedy-algorithms-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:greedy-algorithms-synthesis",
+      "exercise_anchor": "exr:greedy-algorithms-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "chapter": "15-convergence-theorems",
+  "definitions": [
+    {
+      "id": "def:real-analysis-convergence-theorems",
+      "term": "Convergence Theorems"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:real-analysis-convergence-theorems-test",
+      "term": "Convergence Theorems Test"
+    }
+  ],
+  "exports": [
+    "def:real-analysis-convergence-theorems",
+    "thm:real-analysis-convergence-theorems-test"
+  ]
+}

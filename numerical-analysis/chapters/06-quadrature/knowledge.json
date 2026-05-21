@@ -1,0 +1,19 @@
+{
+  "chapter": "06-quadrature",
+  "definitions": [
+    {
+      "id": "def:numerical-analysis-quadrature",
+      "term": "Quadrature"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:numerical-analysis-quadrature-test",
+      "term": "Quadrature Test"
+    }
+  ],
+  "exports": [
+    "def:numerical-analysis-quadrature",
+    "thm:numerical-analysis-quadrature-test"
+  ]
+}

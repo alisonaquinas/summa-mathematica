@@ -1,0 +1,19 @@
+{
+  "chapter": "03-homomorphisms",
+  "definitions": [
+    {
+      "id": "def:abstract-algebra-homomorphisms",
+      "term": "Homomorphisms"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:abstract-algebra-homomorphisms-test",
+      "term": "Homomorphisms Test"
+    }
+  ],
+  "exports": [
+    "def:abstract-algebra-homomorphisms",
+    "thm:abstract-algebra-homomorphisms-test"
+  ]
+}

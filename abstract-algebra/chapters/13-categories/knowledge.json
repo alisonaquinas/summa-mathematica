@@ -1,0 +1,19 @@
+{
+  "chapter": "13-categories",
+  "definitions": [
+    {
+      "id": "def:abstract-algebra-categories",
+      "term": "Categories"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:abstract-algebra-categories-test",
+      "term": "Categories Test"
+    }
+  ],
+  "exports": [
+    "def:abstract-algebra-categories",
+    "thm:abstract-algebra-categories-test"
+  ]
+}

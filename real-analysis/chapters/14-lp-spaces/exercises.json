@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:lp-spaces-concept",
+      "difficulty": "routine",
+      "originality_signature": "lp-spaces-concept-original",
+      "solution_anchor": "sol:lp-spaces-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:lp-spaces-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "lp-spaces-synthesis-original",
+      "solution_anchor": "sol:lp-spaces-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:lp-spaces-concept",
+      "exercise_anchor": "exr:lp-spaces-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:lp-spaces-synthesis",
+      "exercise_anchor": "exr:lp-spaces-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "book": "real-analysis",
+  "exports": [
+    {
+      "anchor": "def:real-analysis-real-numbers",
+      "chapter": "01-real-numbers",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:real-analysis-real-numbers-test",
+      "chapter": "01-real-numbers",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:real-analysis-sequences",
+      "chapter": "02-sequences",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:real-analysis-sequences-test",
+      "chapter": "02-sequences",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:real-analysis-limits-and-continuity",
+      "chapter": "03-limits-and-continuity",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:real-analysis-limits-and-continuity-test",
+      "chapter": "03-limits-and-continuity",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:real-analysis-metric-spaces",
+      "chapter": "04-metric-spaces",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:real-analysis-metric-spaces-test",
+      "chapter": "04-metric-spaces",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:real-analysis-differentiation",
+      "chapter": "05-differentiation",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:real-analysis-differentiation-test",
+      "chapter": "05-differentiation",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:real-analysis-riemann-integration",
+      "chapter": "06-riemann-integration",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:real-analysis-riemann-integration-test",
+      "chapter": "06-riemann-integration",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:real-analysis-sequences-of-functions",
+      "chapter": "07-sequences-of-functions",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:real-analysis-sequences-of-functions-test",
+      "chapter": "07-sequences-of-functions",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:real-analysis-uniform-convergence",
+      "chapter": "08-uniform-convergence",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:real-analysis-uniform-convergence-test",
+      "chapter": "08-uniform-convergence",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:real-analysis-power-series",
+      "chapter": "09-power-series",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:real-analysis-power-series-test",
+      "chapter": "09-power-series",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:real-analysis-measure-motivation",
+      "chapter": "10-measure-motivation",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:real-analysis-measure-motivation-test",
+      "chapter": "10-measure-motivation",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:real-analysis-lebesgue-measure",
+      "chapter": "11-lebesgue-measure",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:real-analysis-lebesgue-measure-test",
+      "chapter": "11-lebesgue-measure",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:real-analysis-measurable-functions",
+      "chapter": "12-measurable-functions",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:real-analysis-measurable-functions-test",
+      "chapter": "12-measurable-functions",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:real-analysis-lebesgue-integration",
+      "chapter": "13-lebesgue-integration",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:real-analysis-lebesgue-integration-test",
+      "chapter": "13-lebesgue-integration",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:real-analysis-lp-spaces",
+      "chapter": "14-lp-spaces",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:real-analysis-lp-spaces-test",
+      "chapter": "14-lp-spaces",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:real-analysis-convergence-theorems",
+      "chapter": "15-convergence-theorems",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:real-analysis-convergence-theorems-test",
+      "chapter": "15-convergence-theorems",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:real-analysis-real-analysis-synthesis",
+      "chapter": "16-real-analysis-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:real-analysis-real-analysis-synthesis-test",
+      "chapter": "16-real-analysis-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

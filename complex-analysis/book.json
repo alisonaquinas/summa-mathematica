@@ -1,0 +1,84 @@
+{
+  "slug": "complex-analysis",
+  "title": "Complex Analysis",
+  "version": "1.0.0",
+  "scope_statement": "Replacement-quality Complex Analysis book generated for S2.",
+  "prerequisites": [
+    "proof-and-sets"
+  ],
+  "sources": [
+    "complex-analysis-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-complex-numbers",
+      "title": "Complex Numbers",
+      "status": "tested"
+    },
+    {
+      "id": "02-holomorphic-functions",
+      "title": "Holomorphic Functions",
+      "status": "tested"
+    },
+    {
+      "id": "03-cauchy-riemann-equations",
+      "title": "Cauchy Riemann Equations",
+      "status": "tested"
+    },
+    {
+      "id": "04-power-series",
+      "title": "Power Series",
+      "status": "tested"
+    },
+    {
+      "id": "05-contour-integration",
+      "title": "Contour Integration",
+      "status": "tested"
+    },
+    {
+      "id": "06-cauchy-theorem",
+      "title": "Cauchy Theorem",
+      "status": "tested"
+    },
+    {
+      "id": "07-residues",
+      "title": "Residues",
+      "status": "tested"
+    },
+    {
+      "id": "08-conformal-maps",
+      "title": "Conformal Maps",
+      "status": "tested"
+    },
+    {
+      "id": "09-harmonic-functions",
+      "title": "Harmonic Functions",
+      "status": "tested"
+    },
+    {
+      "id": "10-analytic-continuation",
+      "title": "Analytic Continuation",
+      "status": "tested"
+    },
+    {
+      "id": "11-meromorphic-functions",
+      "title": "Meromorphic Functions",
+      "status": "tested"
+    },
+    {
+      "id": "12-complex-analysis-synthesis",
+      "title": "Complex Analysis Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "tier_b_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Complex Analysis stands alone for its declared syllabus with clean-room prose and exercises."
+}

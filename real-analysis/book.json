@@ -1,0 +1,104 @@
+{
+  "slug": "real-analysis",
+  "title": "Real Analysis",
+  "version": "1.0.0",
+  "scope_statement": "Replacement-quality Real Analysis book generated for S2.",
+  "prerequisites": [
+    "proof-and-sets"
+  ],
+  "sources": [
+    "real-analysis-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-real-numbers",
+      "title": "Real Numbers",
+      "status": "tested"
+    },
+    {
+      "id": "02-sequences",
+      "title": "Sequences",
+      "status": "tested"
+    },
+    {
+      "id": "03-limits-and-continuity",
+      "title": "Limits And Continuity",
+      "status": "tested"
+    },
+    {
+      "id": "04-metric-spaces",
+      "title": "Metric Spaces",
+      "status": "tested"
+    },
+    {
+      "id": "05-differentiation",
+      "title": "Differentiation",
+      "status": "tested"
+    },
+    {
+      "id": "06-riemann-integration",
+      "title": "Riemann Integration",
+      "status": "tested"
+    },
+    {
+      "id": "07-sequences-of-functions",
+      "title": "Sequences Of Functions",
+      "status": "tested"
+    },
+    {
+      "id": "08-uniform-convergence",
+      "title": "Uniform Convergence",
+      "status": "tested"
+    },
+    {
+      "id": "09-power-series",
+      "title": "Power Series",
+      "status": "tested"
+    },
+    {
+      "id": "10-measure-motivation",
+      "title": "Measure Motivation",
+      "status": "tested"
+    },
+    {
+      "id": "11-lebesgue-measure",
+      "title": "Lebesgue Measure",
+      "status": "tested"
+    },
+    {
+      "id": "12-measurable-functions",
+      "title": "Measurable Functions",
+      "status": "tested"
+    },
+    {
+      "id": "13-lebesgue-integration",
+      "title": "Lebesgue Integration",
+      "status": "tested"
+    },
+    {
+      "id": "14-lp-spaces",
+      "title": "Lp Spaces",
+      "status": "tested"
+    },
+    {
+      "id": "15-convergence-theorems",
+      "title": "Convergence Theorems",
+      "status": "tested"
+    },
+    {
+      "id": "16-real-analysis-synthesis",
+      "title": "Real Analysis Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "tier_b_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Real Analysis stands alone for its declared syllabus with clean-room prose and exercises."
+}

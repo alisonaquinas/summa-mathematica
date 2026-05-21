@@ -1,0 +1,165 @@
+{
+  "book": "abstract-algebra",
+  "exports": [
+    {
+      "anchor": "def:abstract-algebra-groups",
+      "chapter": "01-groups",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:abstract-algebra-groups-test",
+      "chapter": "01-groups",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:abstract-algebra-subgroups",
+      "chapter": "02-subgroups",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:abstract-algebra-subgroups-test",
+      "chapter": "02-subgroups",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:abstract-algebra-homomorphisms",
+      "chapter": "03-homomorphisms",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:abstract-algebra-homomorphisms-test",
+      "chapter": "03-homomorphisms",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:abstract-algebra-quotient-groups",
+      "chapter": "04-quotient-groups",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:abstract-algebra-quotient-groups-test",
+      "chapter": "04-quotient-groups",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:abstract-algebra-group-actions",
+      "chapter": "05-group-actions",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:abstract-algebra-group-actions-test",
+      "chapter": "05-group-actions",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:abstract-algebra-rings",
+      "chapter": "06-rings",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:abstract-algebra-rings-test",
+      "chapter": "06-rings",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:abstract-algebra-ideals-and-quotients",
+      "chapter": "07-ideals-and-quotients",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:abstract-algebra-ideals-and-quotients-test",
+      "chapter": "07-ideals-and-quotients",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:abstract-algebra-polynomial-rings",
+      "chapter": "08-polynomial-rings",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:abstract-algebra-polynomial-rings-test",
+      "chapter": "08-polynomial-rings",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:abstract-algebra-modules",
+      "chapter": "09-modules",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:abstract-algebra-modules-test",
+      "chapter": "09-modules",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:abstract-algebra-fields",
+      "chapter": "10-fields",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:abstract-algebra-fields-test",
+      "chapter": "10-fields",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:abstract-algebra-field-extensions",
+      "chapter": "11-field-extensions",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:abstract-algebra-field-extensions-test",
+      "chapter": "11-field-extensions",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:abstract-algebra-galois-correspondence",
+      "chapter": "12-galois-correspondence",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:abstract-algebra-galois-correspondence-test",
+      "chapter": "12-galois-correspondence",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:abstract-algebra-categories",
+      "chapter": "13-categories",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:abstract-algebra-categories-test",
+      "chapter": "13-categories",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:abstract-algebra-universal-properties",
+      "chapter": "14-universal-properties",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:abstract-algebra-universal-properties-test",
+      "chapter": "14-universal-properties",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:abstract-algebra-computational-algebra",
+      "chapter": "15-computational-algebra",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:abstract-algebra-computational-algebra-test",
+      "chapter": "15-computational-algebra",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:abstract-algebra-abstract-algebra-synthesis",
+      "chapter": "16-abstract-algebra-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:abstract-algebra-abstract-algebra-synthesis-test",
+      "chapter": "16-abstract-algebra-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

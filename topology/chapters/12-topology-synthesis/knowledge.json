@@ -1,0 +1,19 @@
+{
+  "chapter": "12-topology-synthesis",
+  "definitions": [
+    {
+      "id": "def:topology-topology-synthesis",
+      "term": "Topology Synthesis"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:topology-topology-synthesis-test",
+      "term": "Topology Synthesis Test"
+    }
+  ],
+  "exports": [
+    "def:topology-topology-synthesis",
+    "thm:topology-topology-synthesis-test"
+  ]
+}

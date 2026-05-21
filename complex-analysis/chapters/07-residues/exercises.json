@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:residues-concept",
+      "difficulty": "routine",
+      "originality_signature": "residues-concept-original",
+      "solution_anchor": "sol:residues-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:residues-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "residues-synthesis-original",
+      "solution_anchor": "sol:residues-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:residues-concept",
+      "exercise_anchor": "exr:residues-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:residues-synthesis",
+      "exercise_anchor": "exr:residues-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

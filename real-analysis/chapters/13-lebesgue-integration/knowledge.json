@@ -1,0 +1,19 @@
+{
+  "chapter": "13-lebesgue-integration",
+  "definitions": [
+    {
+      "id": "def:real-analysis-lebesgue-integration",
+      "term": "Lebesgue Integration"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:real-analysis-lebesgue-integration-test",
+      "term": "Lebesgue Integration Test"
+    }
+  ],
+  "exports": [
+    "def:real-analysis-lebesgue-integration",
+    "thm:real-analysis-lebesgue-integration-test"
+  ]
+}

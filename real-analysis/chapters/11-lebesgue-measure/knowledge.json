@@ -1,0 +1,19 @@
+{
+  "chapter": "11-lebesgue-measure",
+  "definitions": [
+    {
+      "id": "def:real-analysis-lebesgue-measure",
+      "term": "Lebesgue Measure"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:real-analysis-lebesgue-measure-test",
+      "term": "Lebesgue Measure Test"
+    }
+  ],
+  "exports": [
+    "def:real-analysis-lebesgue-measure",
+    "thm:real-analysis-lebesgue-measure-test"
+  ]
+}

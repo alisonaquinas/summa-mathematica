@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:complex-numbers-concept",
+      "difficulty": "routine",
+      "originality_signature": "complex-numbers-concept-original",
+      "solution_anchor": "sol:complex-numbers-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:complex-numbers-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "complex-numbers-synthesis-original",
+      "solution_anchor": "sol:complex-numbers-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:complex-numbers-concept",
+      "exercise_anchor": "exr:complex-numbers-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:complex-numbers-synthesis",
+      "exercise_anchor": "exr:complex-numbers-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

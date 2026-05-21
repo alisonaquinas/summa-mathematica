@@ -1,0 +1,104 @@
+{
+  "slug": "abstract-algebra",
+  "title": "Abstract Algebra",
+  "version": "1.0.0",
+  "scope_statement": "Replacement-quality Abstract Algebra book generated for S2.",
+  "prerequisites": [
+    "proof-and-sets"
+  ],
+  "sources": [
+    "abstract-algebra-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-groups",
+      "title": "Groups",
+      "status": "tested"
+    },
+    {
+      "id": "02-subgroups",
+      "title": "Subgroups",
+      "status": "tested"
+    },
+    {
+      "id": "03-homomorphisms",
+      "title": "Homomorphisms",
+      "status": "tested"
+    },
+    {
+      "id": "04-quotient-groups",
+      "title": "Quotient Groups",
+      "status": "tested"
+    },
+    {
+      "id": "05-group-actions",
+      "title": "Group Actions",
+      "status": "tested"
+    },
+    {
+      "id": "06-rings",
+      "title": "Rings",
+      "status": "tested"
+    },
+    {
+      "id": "07-ideals-and-quotients",
+      "title": "Ideals And Quotients",
+      "status": "tested"
+    },
+    {
+      "id": "08-polynomial-rings",
+      "title": "Polynomial Rings",
+      "status": "tested"
+    },
+    {
+      "id": "09-modules",
+      "title": "Modules",
+      "status": "tested"
+    },
+    {
+      "id": "10-fields",
+      "title": "Fields",
+      "status": "tested"
+    },
+    {
+      "id": "11-field-extensions",
+      "title": "Field Extensions",
+      "status": "tested"
+    },
+    {
+      "id": "12-galois-correspondence",
+      "title": "Galois Correspondence",
+      "status": "tested"
+    },
+    {
+      "id": "13-categories",
+      "title": "Categories",
+      "status": "tested"
+    },
+    {
+      "id": "14-universal-properties",
+      "title": "Universal Properties",
+      "status": "tested"
+    },
+    {
+      "id": "15-computational-algebra",
+      "title": "Computational Algebra",
+      "status": "tested"
+    },
+    {
+      "id": "16-abstract-algebra-synthesis",
+      "title": "Abstract Algebra Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "tier_b_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Abstract Algebra stands alone for its declared syllabus with clean-room prose and exercises."
+}

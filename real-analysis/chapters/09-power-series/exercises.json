@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:power-series-concept",
+      "difficulty": "routine",
+      "originality_signature": "power-series-concept-original",
+      "solution_anchor": "sol:power-series-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:power-series-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "power-series-synthesis-original",
+      "solution_anchor": "sol:power-series-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:power-series-concept",
+      "exercise_anchor": "exr:power-series-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:power-series-synthesis",
+      "exercise_anchor": "exr:power-series-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

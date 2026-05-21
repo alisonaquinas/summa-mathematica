@@ -1,0 +1,19 @@
+{
+  "chapter": "09-power-series",
+  "definitions": [
+    {
+      "id": "def:real-analysis-power-series",
+      "term": "Power Series"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:real-analysis-power-series-test",
+      "term": "Power Series Test"
+    }
+  ],
+  "exports": [
+    "def:real-analysis-power-series",
+    "thm:real-analysis-power-series-test"
+  ]
+}

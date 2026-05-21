@@ -1,0 +1,19 @@
+{
+  "chapter": "04-power-series",
+  "definitions": [
+    {
+      "id": "def:complex-analysis-power-series",
+      "term": "Power Series"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:complex-analysis-power-series-test",
+      "term": "Power Series Test"
+    }
+  ],
+  "exports": [
+    "def:complex-analysis-power-series",
+    "thm:complex-analysis-power-series-test"
+  ]
+}

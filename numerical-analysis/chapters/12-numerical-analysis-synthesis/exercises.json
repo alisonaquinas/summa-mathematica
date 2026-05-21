@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:numerical-analysis-synthesis-concept",
+      "difficulty": "routine",
+      "originality_signature": "numerical-analysis-synthesis-concept-original",
+      "solution_anchor": "sol:numerical-analysis-synthesis-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:numerical-analysis-synthesis-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "numerical-analysis-synthesis-synthesis-original",
+      "solution_anchor": "sol:numerical-analysis-synthesis-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:numerical-analysis-synthesis-concept",
+      "exercise_anchor": "exr:numerical-analysis-synthesis-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:numerical-analysis-synthesis-synthesis",
+      "exercise_anchor": "exr:numerical-analysis-synthesis-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

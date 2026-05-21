@@ -1,0 +1,19 @@
+{
+  "chapter": "01-real-numbers",
+  "definitions": [
+    {
+      "id": "def:real-analysis-real-numbers",
+      "term": "Real Numbers"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:real-analysis-real-numbers-test",
+      "term": "Real Numbers Test"
+    }
+  ],
+  "exports": [
+    "def:real-analysis-real-numbers",
+    "thm:real-analysis-real-numbers-test"
+  ]
+}

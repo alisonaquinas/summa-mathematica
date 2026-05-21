@@ -1,0 +1,150 @@
+sources:
+- key: abstract-algebra-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-groups
+  source: abstract-algebra-repo-derived
+  source_note: Repo-derived source records the teaching intent for Groups.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-groups#def:abstract-algebra-groups
+  - 01-groups#thm:abstract-algebra-groups-test
+- id: topic-subgroups
+  source: abstract-algebra-repo-derived
+  source_note: Repo-derived source records the teaching intent for Subgroups.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-subgroups#def:abstract-algebra-subgroups
+  - 02-subgroups#thm:abstract-algebra-subgroups-test
+- id: topic-homomorphisms
+  source: abstract-algebra-repo-derived
+  source_note: Repo-derived source records the teaching intent for Homomorphisms.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-homomorphisms#def:abstract-algebra-homomorphisms
+  - 03-homomorphisms#thm:abstract-algebra-homomorphisms-test
+- id: topic-quotient-groups
+  source: abstract-algebra-repo-derived
+  source_note: Repo-derived source records the teaching intent for Quotient Groups.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-quotient-groups#def:abstract-algebra-quotient-groups
+  - 04-quotient-groups#thm:abstract-algebra-quotient-groups-test
+- id: topic-group-actions
+  source: abstract-algebra-repo-derived
+  source_note: Repo-derived source records the teaching intent for Group Actions.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-group-actions#def:abstract-algebra-group-actions
+  - 05-group-actions#thm:abstract-algebra-group-actions-test
+- id: topic-rings
+  source: abstract-algebra-repo-derived
+  source_note: Repo-derived source records the teaching intent for Rings.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-rings#def:abstract-algebra-rings
+  - 06-rings#thm:abstract-algebra-rings-test
+- id: topic-ideals-and-quotients
+  source: abstract-algebra-repo-derived
+  source_note: Repo-derived source records the teaching intent for Ideals And Quotients.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-ideals-and-quotients#def:abstract-algebra-ideals-and-quotients
+  - 07-ideals-and-quotients#thm:abstract-algebra-ideals-and-quotients-test
+- id: topic-polynomial-rings
+  source: abstract-algebra-repo-derived
+  source_note: Repo-derived source records the teaching intent for Polynomial Rings.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-polynomial-rings#def:abstract-algebra-polynomial-rings
+  - 08-polynomial-rings#thm:abstract-algebra-polynomial-rings-test
+- id: topic-modules
+  source: abstract-algebra-repo-derived
+  source_note: Repo-derived source records the teaching intent for Modules.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-modules#def:abstract-algebra-modules
+  - 09-modules#thm:abstract-algebra-modules-test
+- id: topic-fields
+  source: abstract-algebra-repo-derived
+  source_note: Repo-derived source records the teaching intent for Fields.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 10-fields#def:abstract-algebra-fields
+  - 10-fields#thm:abstract-algebra-fields-test
+- id: topic-field-extensions
+  source: abstract-algebra-repo-derived
+  source_note: Repo-derived source records the teaching intent for Field Extensions.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 11-field-extensions#def:abstract-algebra-field-extensions
+  - 11-field-extensions#thm:abstract-algebra-field-extensions-test
+- id: topic-galois-correspondence
+  source: abstract-algebra-repo-derived
+  source_note: Repo-derived source records the teaching intent for Galois Correspondence.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 12-galois-correspondence#def:abstract-algebra-galois-correspondence
+  - 12-galois-correspondence#thm:abstract-algebra-galois-correspondence-test
+- id: topic-categories
+  source: abstract-algebra-repo-derived
+  source_note: Repo-derived source records the teaching intent for Categories.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 13-categories#def:abstract-algebra-categories
+  - 13-categories#thm:abstract-algebra-categories-test
+- id: topic-universal-properties
+  source: abstract-algebra-repo-derived
+  source_note: Repo-derived source records the teaching intent for Universal Properties.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 14-universal-properties#def:abstract-algebra-universal-properties
+  - 14-universal-properties#thm:abstract-algebra-universal-properties-test
+- id: topic-computational-algebra
+  source: abstract-algebra-repo-derived
+  source_note: Repo-derived source records the teaching intent for Computational Algebra.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 15-computational-algebra#def:abstract-algebra-computational-algebra
+  - 15-computational-algebra#thm:abstract-algebra-computational-algebra-test
+- id: topic-abstract-algebra-synthesis
+  source: abstract-algebra-repo-derived
+  source_note: Repo-derived source records the teaching intent for Abstract Algebra
+    Synthesis.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 16-abstract-algebra-synthesis#def:abstract-algebra-abstract-algebra-synthesis
+  - 16-abstract-algebra-synthesis#thm:abstract-algebra-abstract-algebra-synthesis-test

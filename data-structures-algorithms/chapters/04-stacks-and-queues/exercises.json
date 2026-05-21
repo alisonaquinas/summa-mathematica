@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:stacks-and-queues-concept",
+      "difficulty": "routine",
+      "originality_signature": "stacks-and-queues-concept-original",
+      "solution_anchor": "sol:stacks-and-queues-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:stacks-and-queues-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "stacks-and-queues-synthesis-original",
+      "solution_anchor": "sol:stacks-and-queues-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:stacks-and-queues-concept",
+      "exercise_anchor": "exr:stacks-and-queues-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:stacks-and-queues-synthesis",
+      "exercise_anchor": "exr:stacks-and-queues-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

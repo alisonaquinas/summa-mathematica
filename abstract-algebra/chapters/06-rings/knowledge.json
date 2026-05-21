@@ -1,0 +1,19 @@
+{
+  "chapter": "06-rings",
+  "definitions": [
+    {
+      "id": "def:abstract-algebra-rings",
+      "term": "Rings"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:abstract-algebra-rings-test",
+      "term": "Rings Test"
+    }
+  ],
+  "exports": [
+    "def:abstract-algebra-rings",
+    "thm:abstract-algebra-rings-test"
+  ]
+}

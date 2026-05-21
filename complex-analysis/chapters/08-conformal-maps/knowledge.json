@@ -1,0 +1,19 @@
+{
+  "chapter": "08-conformal-maps",
+  "definitions": [
+    {
+      "id": "def:complex-analysis-conformal-maps",
+      "term": "Conformal Maps"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:complex-analysis-conformal-maps-test",
+      "term": "Conformal Maps Test"
+    }
+  ],
+  "exports": [
+    "def:complex-analysis-conformal-maps",
+    "thm:complex-analysis-conformal-maps-test"
+  ]
+}

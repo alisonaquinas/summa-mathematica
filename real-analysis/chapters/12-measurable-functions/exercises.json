@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:measurable-functions-concept",
+      "difficulty": "routine",
+      "originality_signature": "measurable-functions-concept-original",
+      "solution_anchor": "sol:measurable-functions-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:measurable-functions-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "measurable-functions-synthesis-original",
+      "solution_anchor": "sol:measurable-functions-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:measurable-functions-concept",
+      "exercise_anchor": "exr:measurable-functions-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:measurable-functions-synthesis",
+      "exercise_anchor": "exr:measurable-functions-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

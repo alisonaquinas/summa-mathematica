@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:quadrature-concept",
+      "difficulty": "routine",
+      "originality_signature": "quadrature-concept-original",
+      "solution_anchor": "sol:quadrature-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:quadrature-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "quadrature-synthesis-original",
+      "solution_anchor": "sol:quadrature-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:quadrature-concept",
+      "exercise_anchor": "exr:quadrature-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:quadrature-synthesis",
+      "exercise_anchor": "exr:quadrature-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

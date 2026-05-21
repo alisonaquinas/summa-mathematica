@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:meromorphic-functions-concept",
+      "difficulty": "routine",
+      "originality_signature": "meromorphic-functions-concept-original",
+      "solution_anchor": "sol:meromorphic-functions-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:meromorphic-functions-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "meromorphic-functions-synthesis-original",
+      "solution_anchor": "sol:meromorphic-functions-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:meromorphic-functions-concept",
+      "exercise_anchor": "exr:meromorphic-functions-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:meromorphic-functions-synthesis",
+      "exercise_anchor": "exr:meromorphic-functions-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

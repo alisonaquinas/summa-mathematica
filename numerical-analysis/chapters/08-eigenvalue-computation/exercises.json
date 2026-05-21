@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:eigenvalue-computation-concept",
+      "difficulty": "routine",
+      "originality_signature": "eigenvalue-computation-concept-original",
+      "solution_anchor": "sol:eigenvalue-computation-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:eigenvalue-computation-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "eigenvalue-computation-synthesis-original",
+      "solution_anchor": "sol:eigenvalue-computation-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:eigenvalue-computation-concept",
+      "exercise_anchor": "exr:eigenvalue-computation-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:eigenvalue-computation-synthesis",
+      "exercise_anchor": "exr:eigenvalue-computation-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

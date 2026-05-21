@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:algorithmic-thinking-concept",
+      "difficulty": "routine",
+      "originality_signature": "algorithmic-thinking-concept-original",
+      "solution_anchor": "sol:algorithmic-thinking-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:algorithmic-thinking-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "algorithmic-thinking-synthesis-original",
+      "solution_anchor": "sol:algorithmic-thinking-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:algorithmic-thinking-concept",
+      "exercise_anchor": "exr:algorithmic-thinking-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:algorithmic-thinking-synthesis",
+      "exercise_anchor": "exr:algorithmic-thinking-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

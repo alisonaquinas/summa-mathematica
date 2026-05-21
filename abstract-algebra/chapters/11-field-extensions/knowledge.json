@@ -1,0 +1,19 @@
+{
+  "chapter": "11-field-extensions",
+  "definitions": [
+    {
+      "id": "def:abstract-algebra-field-extensions",
+      "term": "Field Extensions"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:abstract-algebra-field-extensions-test",
+      "term": "Field Extensions Test"
+    }
+  ],
+  "exports": [
+    "def:abstract-algebra-field-extensions",
+    "thm:abstract-algebra-field-extensions-test"
+  ]
+}

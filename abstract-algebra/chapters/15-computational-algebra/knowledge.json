@@ -1,0 +1,19 @@
+{
+  "chapter": "15-computational-algebra",
+  "definitions": [
+    {
+      "id": "def:abstract-algebra-computational-algebra",
+      "term": "Computational Algebra"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:abstract-algebra-computational-algebra-test",
+      "term": "Computational Algebra Test"
+    }
+  ],
+  "exports": [
+    "def:abstract-algebra-computational-algebra",
+    "thm:abstract-algebra-computational-algebra-test"
+  ]
+}

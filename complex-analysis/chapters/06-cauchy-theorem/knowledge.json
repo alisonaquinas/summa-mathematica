@@ -1,0 +1,19 @@
+{
+  "chapter": "06-cauchy-theorem",
+  "definitions": [
+    {
+      "id": "def:complex-analysis-cauchy-theorem",
+      "term": "Cauchy Theorem"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:complex-analysis-cauchy-theorem-test",
+      "term": "Cauchy Theorem Test"
+    }
+  ],
+  "exports": [
+    "def:complex-analysis-cauchy-theorem",
+    "thm:complex-analysis-cauchy-theorem-test"
+  ]
+}

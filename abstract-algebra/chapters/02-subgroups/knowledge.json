@@ -1,0 +1,19 @@
+{
+  "chapter": "02-subgroups",
+  "definitions": [
+    {
+      "id": "def:abstract-algebra-subgroups",
+      "term": "Subgroups"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:abstract-algebra-subgroups-test",
+      "term": "Subgroups Test"
+    }
+  ],
+  "exports": [
+    "def:abstract-algebra-subgroups",
+    "thm:abstract-algebra-subgroups-test"
+  ]
+}

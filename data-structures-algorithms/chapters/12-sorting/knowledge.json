@@ -1,0 +1,19 @@
+{
+  "chapter": "12-sorting",
+  "definitions": [
+    {
+      "id": "def:data-structures-algorithms-sorting",
+      "term": "Sorting"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:data-structures-algorithms-sorting-test",
+      "term": "Sorting Test"
+    }
+  ],
+  "exports": [
+    "def:data-structures-algorithms-sorting",
+    "thm:data-structures-algorithms-sorting-test"
+  ]
+}

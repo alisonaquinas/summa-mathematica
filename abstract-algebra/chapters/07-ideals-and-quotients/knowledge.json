@@ -1,0 +1,19 @@
+{
+  "chapter": "07-ideals-and-quotients",
+  "definitions": [
+    {
+      "id": "def:abstract-algebra-ideals-and-quotients",
+      "term": "Ideals And Quotients"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:abstract-algebra-ideals-and-quotients-test",
+      "term": "Ideals And Quotients Test"
+    }
+  ],
+  "exports": [
+    "def:abstract-algebra-ideals-and-quotients",
+    "thm:abstract-algebra-ideals-and-quotients-test"
+  ]
+}

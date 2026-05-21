@@ -1,0 +1,19 @@
+{
+  "chapter": "01-algorithmic-thinking",
+  "definitions": [
+    {
+      "id": "def:data-structures-algorithms-algorithmic-thinking",
+      "term": "Algorithmic Thinking"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:data-structures-algorithms-algorithmic-thinking-test",
+      "term": "Algorithmic Thinking Test"
+    }
+  ],
+  "exports": [
+    "def:data-structures-algorithms-algorithmic-thinking",
+    "thm:data-structures-algorithms-algorithmic-thinking-test"
+  ]
+}

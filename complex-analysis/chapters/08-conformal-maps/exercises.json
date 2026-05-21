@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:conformal-maps-concept",
+      "difficulty": "routine",
+      "originality_signature": "conformal-maps-concept-original",
+      "solution_anchor": "sol:conformal-maps-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:conformal-maps-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "conformal-maps-synthesis-original",
+      "solution_anchor": "sol:conformal-maps-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:conformal-maps-concept",
+      "exercise_anchor": "exr:conformal-maps-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:conformal-maps-synthesis",
+      "exercise_anchor": "exr:conformal-maps-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

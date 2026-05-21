@@ -1,0 +1,19 @@
+{
+  "chapter": "07-binary-search-trees",
+  "definitions": [
+    {
+      "id": "def:data-structures-algorithms-binary-search-trees",
+      "term": "Binary Search Trees"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:data-structures-algorithms-binary-search-trees-test",
+      "term": "Binary Search Trees Test"
+    }
+  ],
+  "exports": [
+    "def:data-structures-algorithms-binary-search-trees",
+    "thm:data-structures-algorithms-binary-search-trees-test"
+  ]
+}

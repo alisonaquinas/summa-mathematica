@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:binary-search-trees-concept",
+      "difficulty": "routine",
+      "originality_signature": "binary-search-trees-concept-original",
+      "solution_anchor": "sol:binary-search-trees-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:binary-search-trees-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "binary-search-trees-synthesis-original",
+      "solution_anchor": "sol:binary-search-trees-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:binary-search-trees-concept",
+      "exercise_anchor": "exr:binary-search-trees-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:binary-search-trees-synthesis",
+      "exercise_anchor": "exr:binary-search-trees-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

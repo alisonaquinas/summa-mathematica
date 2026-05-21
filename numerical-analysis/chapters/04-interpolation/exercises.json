@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:interpolation-concept",
+      "difficulty": "routine",
+      "originality_signature": "interpolation-concept-original",
+      "solution_anchor": "sol:interpolation-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:interpolation-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "interpolation-synthesis-original",
+      "solution_anchor": "sol:interpolation-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:interpolation-concept",
+      "exercise_anchor": "exr:interpolation-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:interpolation-synthesis",
+      "exercise_anchor": "exr:interpolation-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

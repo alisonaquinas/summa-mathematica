@@ -1,0 +1,19 @@
+{
+  "chapter": "10-fields",
+  "definitions": [
+    {
+      "id": "def:abstract-algebra-fields",
+      "term": "Fields"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:abstract-algebra-fields-test",
+      "term": "Fields Test"
+    }
+  ],
+  "exports": [
+    "def:abstract-algebra-fields",
+    "thm:abstract-algebra-fields-test"
+  ]
+}

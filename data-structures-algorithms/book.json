@@ -1,0 +1,114 @@
+{
+  "slug": "data-structures-algorithms",
+  "title": "Data Structures and Algorithms",
+  "version": "1.0.0",
+  "scope_statement": "Replacement-quality Data Structures and Algorithms book generated for S2.",
+  "prerequisites": [
+    "proof-and-sets"
+  ],
+  "sources": [
+    "data-structures-algorithms-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-algorithmic-thinking",
+      "title": "Algorithmic Thinking",
+      "status": "tested"
+    },
+    {
+      "id": "02-asymptotic-analysis",
+      "title": "Asymptotic Analysis",
+      "status": "tested"
+    },
+    {
+      "id": "03-arrays-and-lists",
+      "title": "Arrays And Lists",
+      "status": "tested"
+    },
+    {
+      "id": "04-stacks-and-queues",
+      "title": "Stacks And Queues",
+      "status": "tested"
+    },
+    {
+      "id": "05-hash-tables",
+      "title": "Hash Tables",
+      "status": "tested"
+    },
+    {
+      "id": "06-trees",
+      "title": "Trees",
+      "status": "tested"
+    },
+    {
+      "id": "07-binary-search-trees",
+      "title": "Binary Search Trees",
+      "status": "tested"
+    },
+    {
+      "id": "08-heaps",
+      "title": "Heaps",
+      "status": "tested"
+    },
+    {
+      "id": "09-graphs",
+      "title": "Graphs",
+      "status": "tested"
+    },
+    {
+      "id": "10-graph-search",
+      "title": "Graph Search",
+      "status": "tested"
+    },
+    {
+      "id": "11-shortest-paths",
+      "title": "Shortest Paths",
+      "status": "tested"
+    },
+    {
+      "id": "12-sorting",
+      "title": "Sorting",
+      "status": "tested"
+    },
+    {
+      "id": "13-selection",
+      "title": "Selection",
+      "status": "tested"
+    },
+    {
+      "id": "14-divide-and-conquer",
+      "title": "Divide And Conquer",
+      "status": "tested"
+    },
+    {
+      "id": "15-dynamic-programming",
+      "title": "Dynamic Programming",
+      "status": "tested"
+    },
+    {
+      "id": "16-greedy-algorithms",
+      "title": "Greedy Algorithms",
+      "status": "tested"
+    },
+    {
+      "id": "17-intractability",
+      "title": "Intractability",
+      "status": "tested"
+    },
+    {
+      "id": "18-data-structures-algorithms-synthesis",
+      "title": "Data Structures Algorithms Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "tier_b_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Data Structures and Algorithms stands alone for its declared syllabus with clean-room prose and exercises."
+}

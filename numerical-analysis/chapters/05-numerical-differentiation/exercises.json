@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:numerical-differentiation-concept",
+      "difficulty": "routine",
+      "originality_signature": "numerical-differentiation-concept-original",
+      "solution_anchor": "sol:numerical-differentiation-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:numerical-differentiation-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "numerical-differentiation-synthesis-original",
+      "solution_anchor": "sol:numerical-differentiation-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:numerical-differentiation-concept",
+      "exercise_anchor": "exr:numerical-differentiation-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:numerical-differentiation-synthesis",
+      "exercise_anchor": "exr:numerical-differentiation-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

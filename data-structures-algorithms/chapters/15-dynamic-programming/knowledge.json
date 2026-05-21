@@ -1,0 +1,19 @@
+{
+  "chapter": "15-dynamic-programming",
+  "definitions": [
+    {
+      "id": "def:data-structures-algorithms-dynamic-programming",
+      "term": "Dynamic Programming"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:data-structures-algorithms-dynamic-programming-test",
+      "term": "Dynamic Programming Test"
+    }
+  ],
+  "exports": [
+    "def:data-structures-algorithms-dynamic-programming",
+    "thm:data-structures-algorithms-dynamic-programming-test"
+  ]
+}

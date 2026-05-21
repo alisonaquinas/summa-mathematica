@@ -1,0 +1,19 @@
+{
+  "chapter": "01-floating-point-arithmetic",
+  "definitions": [
+    {
+      "id": "def:numerical-analysis-floating-point-arithmetic",
+      "term": "Floating Point Arithmetic"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:numerical-analysis-floating-point-arithmetic-test",
+      "term": "Floating Point Arithmetic Test"
+    }
+  ],
+  "exports": [
+    "def:numerical-analysis-floating-point-arithmetic",
+    "thm:numerical-analysis-floating-point-arithmetic-test"
+  ]
+}

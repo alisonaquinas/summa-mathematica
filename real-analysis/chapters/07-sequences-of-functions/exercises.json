@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:sequences-of-functions-concept",
+      "difficulty": "routine",
+      "originality_signature": "sequences-of-functions-concept-original",
+      "solution_anchor": "sol:sequences-of-functions-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:sequences-of-functions-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "sequences-of-functions-synthesis-original",
+      "solution_anchor": "sol:sequences-of-functions-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:sequences-of-functions-concept",
+      "exercise_anchor": "exr:sequences-of-functions-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:sequences-of-functions-synthesis",
+      "exercise_anchor": "exr:sequences-of-functions-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "chapter": "17-intractability",
+  "definitions": [
+    {
+      "id": "def:data-structures-algorithms-intractability",
+      "term": "Intractability"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:data-structures-algorithms-intractability-test",
+      "term": "Intractability Test"
+    }
+  ],
+  "exports": [
+    "def:data-structures-algorithms-intractability",
+    "thm:data-structures-algorithms-intractability-test"
+  ]
+}

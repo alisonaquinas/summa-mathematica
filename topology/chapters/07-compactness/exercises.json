@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:compactness-concept",
+      "difficulty": "routine",
+      "originality_signature": "compactness-concept-original",
+      "solution_anchor": "sol:compactness-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:compactness-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "compactness-synthesis-original",
+      "solution_anchor": "sol:compactness-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:compactness-concept",
+      "exercise_anchor": "exr:compactness-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:compactness-synthesis",
+      "exercise_anchor": "exr:compactness-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

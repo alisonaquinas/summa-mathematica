@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:conditioning-and-stability-concept",
+      "difficulty": "routine",
+      "originality_signature": "conditioning-and-stability-concept-original",
+      "solution_anchor": "sol:conditioning-and-stability-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:conditioning-and-stability-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "conditioning-and-stability-synthesis-original",
+      "solution_anchor": "sol:conditioning-and-stability-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:conditioning-and-stability-concept",
+      "exercise_anchor": "exr:conditioning-and-stability-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:conditioning-and-stability-synthesis",
+      "exercise_anchor": "exr:conditioning-and-stability-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

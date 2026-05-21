@@ -1,0 +1,19 @@
+{
+  "chapter": "12-galois-correspondence",
+  "definitions": [
+    {
+      "id": "def:abstract-algebra-galois-correspondence",
+      "term": "Galois Correspondence"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:abstract-algebra-galois-correspondence-test",
+      "term": "Galois Correspondence Test"
+    }
+  ],
+  "exports": [
+    "def:abstract-algebra-galois-correspondence",
+    "thm:abstract-algebra-galois-correspondence-test"
+  ]
+}

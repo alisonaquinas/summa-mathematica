@@ -1,0 +1,19 @@
+{
+  "chapter": "02-conditioning-and-stability",
+  "definitions": [
+    {
+      "id": "def:numerical-analysis-conditioning-and-stability",
+      "term": "Conditioning And Stability"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:numerical-analysis-conditioning-and-stability-test",
+      "term": "Conditioning And Stability Test"
+    }
+  ],
+  "exports": [
+    "def:numerical-analysis-conditioning-and-stability",
+    "thm:numerical-analysis-conditioning-and-stability-test"
+  ]
+}

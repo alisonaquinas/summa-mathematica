@@ -1,0 +1,19 @@
+{
+  "chapter": "11-meromorphic-functions",
+  "definitions": [
+    {
+      "id": "def:complex-analysis-meromorphic-functions",
+      "term": "Meromorphic Functions"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:complex-analysis-meromorphic-functions-test",
+      "term": "Meromorphic Functions Test"
+    }
+  ],
+  "exports": [
+    "def:complex-analysis-meromorphic-functions",
+    "thm:complex-analysis-meromorphic-functions-test"
+  ]
+}

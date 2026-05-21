@@ -1,0 +1,113 @@
+sources:
+- key: topology-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-topological-spaces
+  source: topology-repo-derived
+  source_note: Repo-derived source records the teaching intent for Topological Spaces.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-topological-spaces#def:topology-topological-spaces
+  - 01-topological-spaces#thm:topology-topological-spaces-test
+- id: topic-bases-and-subbases
+  source: topology-repo-derived
+  source_note: Repo-derived source records the teaching intent for Bases And Subbases.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-bases-and-subbases#def:topology-bases-and-subbases
+  - 02-bases-and-subbases#thm:topology-bases-and-subbases-test
+- id: topic-continuous-maps
+  source: topology-repo-derived
+  source_note: Repo-derived source records the teaching intent for Continuous Maps.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-continuous-maps#def:topology-continuous-maps
+  - 03-continuous-maps#thm:topology-continuous-maps-test
+- id: topic-product-spaces
+  source: topology-repo-derived
+  source_note: Repo-derived source records the teaching intent for Product Spaces.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-product-spaces#def:topology-product-spaces
+  - 04-product-spaces#thm:topology-product-spaces-test
+- id: topic-quotient-spaces
+  source: topology-repo-derived
+  source_note: Repo-derived source records the teaching intent for Quotient Spaces.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-quotient-spaces#def:topology-quotient-spaces
+  - 05-quotient-spaces#thm:topology-quotient-spaces-test
+- id: topic-connectedness
+  source: topology-repo-derived
+  source_note: Repo-derived source records the teaching intent for Connectedness.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-connectedness#def:topology-connectedness
+  - 06-connectedness#thm:topology-connectedness-test
+- id: topic-compactness
+  source: topology-repo-derived
+  source_note: Repo-derived source records the teaching intent for Compactness.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-compactness#def:topology-compactness
+  - 07-compactness#thm:topology-compactness-test
+- id: topic-separation-axioms
+  source: topology-repo-derived
+  source_note: Repo-derived source records the teaching intent for Separation Axioms.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-separation-axioms#def:topology-separation-axioms
+  - 08-separation-axioms#thm:topology-separation-axioms-test
+- id: topic-metric-topology
+  source: topology-repo-derived
+  source_note: Repo-derived source records the teaching intent for Metric Topology.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-metric-topology#def:topology-metric-topology
+  - 09-metric-topology#thm:topology-metric-topology-test
+- id: topic-homotopy
+  source: topology-repo-derived
+  source_note: Repo-derived source records the teaching intent for Homotopy.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 10-homotopy#def:topology-homotopy
+  - 10-homotopy#thm:topology-homotopy-test
+- id: topic-fundamental-group
+  source: topology-repo-derived
+  source_note: Repo-derived source records the teaching intent for Fundamental Group.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 11-fundamental-group#def:topology-fundamental-group
+  - 11-fundamental-group#thm:topology-fundamental-group-test
+- id: topic-topology-synthesis
+  source: topology-repo-derived
+  source_note: Repo-derived source records the teaching intent for Topology Synthesis.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 12-topology-synthesis#def:topology-topology-synthesis
+  - 12-topology-synthesis#thm:topology-topology-synthesis-test

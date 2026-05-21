@@ -1,0 +1,19 @@
+{
+  "chapter": "04-metric-spaces",
+  "definitions": [
+    {
+      "id": "def:real-analysis-metric-spaces",
+      "term": "Metric Spaces"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:real-analysis-metric-spaces-test",
+      "term": "Metric Spaces Test"
+    }
+  ],
+  "exports": [
+    "def:real-analysis-metric-spaces",
+    "thm:real-analysis-metric-spaces-test"
+  ]
+}

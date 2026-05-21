@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:topology-synthesis-concept",
+      "difficulty": "routine",
+      "originality_signature": "topology-synthesis-concept-original",
+      "solution_anchor": "sol:topology-synthesis-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:topology-synthesis-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "topology-synthesis-synthesis-original",
+      "solution_anchor": "sol:topology-synthesis-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:topology-synthesis-concept",
+      "exercise_anchor": "exr:topology-synthesis-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:topology-synthesis-synthesis",
+      "exercise_anchor": "exr:topology-synthesis-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "chapter": "05-hash-tables",
+  "definitions": [
+    {
+      "id": "def:data-structures-algorithms-hash-tables",
+      "term": "Hash Tables"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:data-structures-algorithms-hash-tables-test",
+      "term": "Hash Tables Test"
+    }
+  ],
+  "exports": [
+    "def:data-structures-algorithms-hash-tables",
+    "thm:data-structures-algorithms-hash-tables-test"
+  ]
+}

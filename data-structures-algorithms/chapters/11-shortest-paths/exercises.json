@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:shortest-paths-concept",
+      "difficulty": "routine",
+      "originality_signature": "shortest-paths-concept-original",
+      "solution_anchor": "sol:shortest-paths-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:shortest-paths-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "shortest-paths-synthesis-original",
+      "solution_anchor": "sol:shortest-paths-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:shortest-paths-concept",
+      "exercise_anchor": "exr:shortest-paths-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:shortest-paths-synthesis",
+      "exercise_anchor": "exr:shortest-paths-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

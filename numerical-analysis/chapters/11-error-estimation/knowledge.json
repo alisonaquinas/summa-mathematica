@@ -1,0 +1,19 @@
+{
+  "chapter": "11-error-estimation",
+  "definitions": [
+    {
+      "id": "def:numerical-analysis-error-estimation",
+      "term": "Error Estimation"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:numerical-analysis-error-estimation-test",
+      "term": "Error Estimation Test"
+    }
+  ],
+  "exports": [
+    "def:numerical-analysis-error-estimation",
+    "thm:numerical-analysis-error-estimation-test"
+  ]
+}

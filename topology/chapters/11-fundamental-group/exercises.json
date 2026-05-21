@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:fundamental-group-concept",
+      "difficulty": "routine",
+      "originality_signature": "fundamental-group-concept-original",
+      "solution_anchor": "sol:fundamental-group-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:fundamental-group-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "fundamental-group-synthesis-original",
+      "solution_anchor": "sol:fundamental-group-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:fundamental-group-concept",
+      "exercise_anchor": "exr:fundamental-group-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:fundamental-group-synthesis",
+      "exercise_anchor": "exr:fundamental-group-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

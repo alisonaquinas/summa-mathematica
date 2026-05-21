@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:separation-axioms-concept",
+      "difficulty": "routine",
+      "originality_signature": "separation-axioms-concept-original",
+      "solution_anchor": "sol:separation-axioms-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:separation-axioms-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "separation-axioms-synthesis-original",
+      "solution_anchor": "sol:separation-axioms-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:separation-axioms-concept",
+      "exercise_anchor": "exr:separation-axioms-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:separation-axioms-synthesis",
+      "exercise_anchor": "exr:separation-axioms-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

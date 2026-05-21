@@ -1,0 +1,19 @@
+{
+  "chapter": "05-differentiation",
+  "definitions": [
+    {
+      "id": "def:real-analysis-differentiation",
+      "term": "Differentiation"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:real-analysis-differentiation-test",
+      "term": "Differentiation Test"
+    }
+  ],
+  "exports": [
+    "def:real-analysis-differentiation",
+    "thm:real-analysis-differentiation-test"
+  ]
+}

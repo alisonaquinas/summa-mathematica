@@ -1,0 +1,19 @@
+{
+  "chapter": "14-divide-and-conquer",
+  "definitions": [
+    {
+      "id": "def:data-structures-algorithms-divide-and-conquer",
+      "term": "Divide And Conquer"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:data-structures-algorithms-divide-and-conquer-test",
+      "term": "Divide And Conquer Test"
+    }
+  ],
+  "exports": [
+    "def:data-structures-algorithms-divide-and-conquer",
+    "thm:data-structures-algorithms-divide-and-conquer-test"
+  ]
+}

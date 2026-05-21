@@ -1,0 +1,19 @@
+{
+  "chapter": "08-separation-axioms",
+  "definitions": [
+    {
+      "id": "def:topology-separation-axioms",
+      "term": "Separation Axioms"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:topology-separation-axioms-test",
+      "term": "Separation Axioms Test"
+    }
+  ],
+  "exports": [
+    "def:topology-separation-axioms",
+    "thm:topology-separation-axioms-test"
+  ]
+}

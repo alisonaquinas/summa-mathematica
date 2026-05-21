@@ -1,0 +1,19 @@
+{
+  "chapter": "09-metric-topology",
+  "definitions": [
+    {
+      "id": "def:topology-metric-topology",
+      "term": "Metric Topology"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:topology-metric-topology-test",
+      "term": "Metric Topology Test"
+    }
+  ],
+  "exports": [
+    "def:topology-metric-topology",
+    "thm:topology-metric-topology-test"
+  ]
+}

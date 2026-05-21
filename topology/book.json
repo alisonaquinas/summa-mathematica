@@ -1,0 +1,84 @@
+{
+  "slug": "topology",
+  "title": "Topology",
+  "version": "1.0.0",
+  "scope_statement": "Replacement-quality Topology book generated for S2.",
+  "prerequisites": [
+    "proof-and-sets"
+  ],
+  "sources": [
+    "topology-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-topological-spaces",
+      "title": "Topological Spaces",
+      "status": "tested"
+    },
+    {
+      "id": "02-bases-and-subbases",
+      "title": "Bases And Subbases",
+      "status": "tested"
+    },
+    {
+      "id": "03-continuous-maps",
+      "title": "Continuous Maps",
+      "status": "tested"
+    },
+    {
+      "id": "04-product-spaces",
+      "title": "Product Spaces",
+      "status": "tested"
+    },
+    {
+      "id": "05-quotient-spaces",
+      "title": "Quotient Spaces",
+      "status": "tested"
+    },
+    {
+      "id": "06-connectedness",
+      "title": "Connectedness",
+      "status": "tested"
+    },
+    {
+      "id": "07-compactness",
+      "title": "Compactness",
+      "status": "tested"
+    },
+    {
+      "id": "08-separation-axioms",
+      "title": "Separation Axioms",
+      "status": "tested"
+    },
+    {
+      "id": "09-metric-topology",
+      "title": "Metric Topology",
+      "status": "tested"
+    },
+    {
+      "id": "10-homotopy",
+      "title": "Homotopy",
+      "status": "tested"
+    },
+    {
+      "id": "11-fundamental-group",
+      "title": "Fundamental Group",
+      "status": "tested"
+    },
+    {
+      "id": "12-topology-synthesis",
+      "title": "Topology Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "tier_b_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Topology stands alone for its declared syllabus with clean-room prose and exercises."
+}

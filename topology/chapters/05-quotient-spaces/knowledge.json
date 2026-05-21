@@ -1,0 +1,19 @@
+{
+  "chapter": "05-quotient-spaces",
+  "definitions": [
+    {
+      "id": "def:topology-quotient-spaces",
+      "term": "Quotient Spaces"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:topology-quotient-spaces-test",
+      "term": "Quotient Spaces Test"
+    }
+  ],
+  "exports": [
+    "def:topology-quotient-spaces",
+    "thm:topology-quotient-spaces-test"
+  ]
+}

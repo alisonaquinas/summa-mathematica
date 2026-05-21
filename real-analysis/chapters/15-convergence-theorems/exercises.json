@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:convergence-theorems-concept",
+      "difficulty": "routine",
+      "originality_signature": "convergence-theorems-concept-original",
+      "solution_anchor": "sol:convergence-theorems-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:convergence-theorems-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "convergence-theorems-synthesis-original",
+      "solution_anchor": "sol:convergence-theorems-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:convergence-theorems-concept",
+      "exercise_anchor": "exr:convergence-theorems-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:convergence-theorems-synthesis",
+      "exercise_anchor": "exr:convergence-theorems-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

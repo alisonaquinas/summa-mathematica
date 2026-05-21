@@ -1,0 +1,19 @@
+{
+  "chapter": "11-shortest-paths",
+  "definitions": [
+    {
+      "id": "def:data-structures-algorithms-shortest-paths",
+      "term": "Shortest Paths"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:data-structures-algorithms-shortest-paths-test",
+      "term": "Shortest Paths Test"
+    }
+  ],
+  "exports": [
+    "def:data-structures-algorithms-shortest-paths",
+    "thm:data-structures-algorithms-shortest-paths-test"
+  ]
+}

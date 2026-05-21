@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:asymptotic-analysis-concept",
+      "difficulty": "routine",
+      "originality_signature": "asymptotic-analysis-concept-original",
+      "solution_anchor": "sol:asymptotic-analysis-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:asymptotic-analysis-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "asymptotic-analysis-synthesis-original",
+      "solution_anchor": "sol:asymptotic-analysis-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:asymptotic-analysis-concept",
+      "exercise_anchor": "exr:asymptotic-analysis-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:asymptotic-analysis-synthesis",
+      "exercise_anchor": "exr:asymptotic-analysis-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

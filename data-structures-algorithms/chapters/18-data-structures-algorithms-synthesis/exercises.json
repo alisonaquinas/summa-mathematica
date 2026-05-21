@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:data-structures-algorithms-synthesis-concept",
+      "difficulty": "routine",
+      "originality_signature": "data-structures-algorithms-synthesis-concept-original",
+      "solution_anchor": "sol:data-structures-algorithms-synthesis-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:data-structures-algorithms-synthesis-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "data-structures-algorithms-synthesis-synthesis-original",
+      "solution_anchor": "sol:data-structures-algorithms-synthesis-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:data-structures-algorithms-synthesis-concept",
+      "exercise_anchor": "exr:data-structures-algorithms-synthesis-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:data-structures-algorithms-synthesis-synthesis",
+      "exercise_anchor": "exr:data-structures-algorithms-synthesis-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

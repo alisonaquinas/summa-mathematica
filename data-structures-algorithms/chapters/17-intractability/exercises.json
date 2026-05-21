@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:intractability-concept",
+      "difficulty": "routine",
+      "originality_signature": "intractability-concept-original",
+      "solution_anchor": "sol:intractability-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:intractability-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "intractability-synthesis-original",
+      "solution_anchor": "sol:intractability-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:intractability-concept",
+      "exercise_anchor": "exr:intractability-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:intractability-synthesis",
+      "exercise_anchor": "exr:intractability-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

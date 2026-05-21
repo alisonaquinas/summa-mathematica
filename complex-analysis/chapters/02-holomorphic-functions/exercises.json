@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:holomorphic-functions-concept",
+      "difficulty": "routine",
+      "originality_signature": "holomorphic-functions-concept-original",
+      "solution_anchor": "sol:holomorphic-functions-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:holomorphic-functions-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "holomorphic-functions-synthesis-original",
+      "solution_anchor": "sol:holomorphic-functions-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:holomorphic-functions-concept",
+      "exercise_anchor": "exr:holomorphic-functions-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:holomorphic-functions-synthesis",
+      "exercise_anchor": "exr:holomorphic-functions-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

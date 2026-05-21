@@ -11,6 +11,8 @@ exports:
   - prop:implication-test
 ---
 
+<!-- markdownlint-disable MD028 MD029 -->
+
 ## Question
 
 What must be clear before a sentence can function as mathematics?

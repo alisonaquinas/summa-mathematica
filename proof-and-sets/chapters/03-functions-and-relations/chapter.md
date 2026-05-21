@@ -12,6 +12,8 @@ exports:
   - def:relation
 ---
 
+<!-- markdownlint-disable MD028 -->
+
 ## Question
 
 When does a rule between two sets deserve to be called a function?

@@ -12,6 +12,8 @@ exports:
   - thm:set-equality-test
 ---
 
+<!-- markdownlint-disable MD028 -->
+
 ## Question
 
 What does it mean to know a set?

@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:pde-applications-concept",
+      "difficulty": "routine",
+      "originality_signature": "pde-applications-concept-original",
+      "solution_anchor": "sol:pde-applications-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:pde-applications-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "pde-applications-synthesis-original",
+      "solution_anchor": "sol:pde-applications-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:pde-applications-concept",
+      "exercise_anchor": "exr:pde-applications-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:pde-applications-synthesis",
+      "exercise_anchor": "exr:pde-applications-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

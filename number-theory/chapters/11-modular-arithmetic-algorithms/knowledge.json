@@ -1,0 +1,19 @@
+{
+  "chapter": "11-modular-arithmetic-algorithms",
+  "definitions": [
+    {
+      "id": "def:number-theory-modular-arithmetic-algorithms",
+      "term": "Modular Arithmetic Algorithms"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:number-theory-modular-arithmetic-algorithms-test",
+      "term": "Modular Arithmetic Algorithms Test"
+    }
+  ],
+  "exports": [
+    "def:number-theory-modular-arithmetic-algorithms",
+    "thm:number-theory-modular-arithmetic-algorithms-test"
+  ]
+}

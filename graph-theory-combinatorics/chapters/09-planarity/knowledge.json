@@ -1,0 +1,19 @@
+{
+  "chapter": "09-planarity",
+  "definitions": [
+    {
+      "id": "def:graph-theory-combinatorics-planarity",
+      "term": "Planarity"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:graph-theory-combinatorics-planarity-test",
+      "term": "Planarity Test"
+    }
+  ],
+  "exports": [
+    "def:graph-theory-combinatorics-planarity",
+    "thm:graph-theory-combinatorics-planarity-test"
+  ]
+}

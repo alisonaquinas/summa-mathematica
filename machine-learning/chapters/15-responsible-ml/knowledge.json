@@ -1,0 +1,19 @@
+{
+  "chapter": "15-responsible-ml",
+  "definitions": [
+    {
+      "id": "def:machine-learning-responsible-ml",
+      "term": "Responsible Ml"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:machine-learning-responsible-ml-test",
+      "term": "Responsible Ml Test"
+    }
+  ],
+  "exports": [
+    "def:machine-learning-responsible-ml",
+    "thm:machine-learning-responsible-ml-test"
+  ]
+}

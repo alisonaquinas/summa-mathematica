@@ -1,0 +1,19 @@
+{
+  "chapter": "02-source-coding",
+  "definitions": [
+    {
+      "id": "def:information-theory-source-coding",
+      "term": "Source Coding"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:information-theory-source-coding-test",
+      "term": "Source Coding Test"
+    }
+  ],
+  "exports": [
+    "def:information-theory-source-coding",
+    "thm:information-theory-source-coding-test"
+  ]
+}

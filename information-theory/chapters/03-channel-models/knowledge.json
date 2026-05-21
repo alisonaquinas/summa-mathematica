@@ -1,0 +1,19 @@
+{
+  "chapter": "03-channel-models",
+  "definitions": [
+    {
+      "id": "def:information-theory-channel-models",
+      "term": "Channel Models"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:information-theory-channel-models-test",
+      "term": "Channel Models Test"
+    }
+  ],
+  "exports": [
+    "def:information-theory-channel-models",
+    "thm:information-theory-channel-models-test"
+  ]
+}

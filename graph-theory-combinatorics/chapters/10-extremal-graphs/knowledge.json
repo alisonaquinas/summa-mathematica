@@ -1,0 +1,19 @@
+{
+  "chapter": "10-extremal-graphs",
+  "definitions": [
+    {
+      "id": "def:graph-theory-combinatorics-extremal-graphs",
+      "term": "Extremal Graphs"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:graph-theory-combinatorics-extremal-graphs-test",
+      "term": "Extremal Graphs Test"
+    }
+  ],
+  "exports": [
+    "def:graph-theory-combinatorics-extremal-graphs",
+    "thm:graph-theory-combinatorics-extremal-graphs-test"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "chapter": "01-divisibility",
+  "definitions": [
+    {
+      "id": "def:number-theory-divisibility",
+      "term": "Divisibility"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:number-theory-divisibility-test",
+      "term": "Divisibility Test"
+    }
+  ],
+  "exports": [
+    "def:number-theory-divisibility",
+    "thm:number-theory-divisibility-test"
+  ]
+}

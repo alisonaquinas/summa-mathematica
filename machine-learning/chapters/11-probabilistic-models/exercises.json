@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:probabilistic-models-concept",
+      "difficulty": "routine",
+      "originality_signature": "probabilistic-models-concept-original",
+      "solution_anchor": "sol:probabilistic-models-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:probabilistic-models-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "probabilistic-models-synthesis-original",
+      "solution_anchor": "sol:probabilistic-models-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:probabilistic-models-concept",
+      "exercise_anchor": "exr:probabilistic-models-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:probabilistic-models-synthesis",
+      "exercise_anchor": "exr:probabilistic-models-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

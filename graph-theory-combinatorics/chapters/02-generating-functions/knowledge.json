@@ -1,0 +1,19 @@
+{
+  "chapter": "02-generating-functions",
+  "definitions": [
+    {
+      "id": "def:graph-theory-combinatorics-generating-functions",
+      "term": "Generating Functions"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:graph-theory-combinatorics-generating-functions-test",
+      "term": "Generating Functions Test"
+    }
+  ],
+  "exports": [
+    "def:graph-theory-combinatorics-generating-functions",
+    "thm:graph-theory-combinatorics-generating-functions-test"
+  ]
+}

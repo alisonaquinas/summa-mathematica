@@ -1,0 +1,19 @@
+{
+  "chapter": "08-rate-distortion",
+  "definitions": [
+    {
+      "id": "def:information-theory-rate-distortion",
+      "term": "Rate Distortion"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:information-theory-rate-distortion-test",
+      "term": "Rate Distortion Test"
+    }
+  ],
+  "exports": [
+    "def:information-theory-rate-distortion",
+    "thm:information-theory-rate-distortion-test"
+  ]
+}

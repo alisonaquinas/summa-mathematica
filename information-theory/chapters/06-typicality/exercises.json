@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:typicality-concept",
+      "difficulty": "routine",
+      "originality_signature": "typicality-concept-original",
+      "solution_anchor": "sol:typicality-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:typicality-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "typicality-synthesis-original",
+      "solution_anchor": "sol:typicality-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:typicality-concept",
+      "exercise_anchor": "exr:typicality-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:typicality-synthesis",
+      "exercise_anchor": "exr:typicality-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

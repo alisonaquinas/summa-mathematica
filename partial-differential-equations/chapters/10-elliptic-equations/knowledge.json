@@ -1,0 +1,19 @@
+{
+  "chapter": "10-elliptic-equations",
+  "definitions": [
+    {
+      "id": "def:partial-differential-equations-elliptic-equations",
+      "term": "Elliptic Equations"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:partial-differential-equations-elliptic-equations-test",
+      "term": "Elliptic Equations Test"
+    }
+  ],
+  "exports": [
+    "def:partial-differential-equations-elliptic-equations",
+    "thm:partial-differential-equations-elliptic-equations-test"
+  ]
+}

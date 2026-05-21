@@ -1,0 +1,19 @@
+{
+  "chapter": "05-trees-and-connectivity",
+  "definitions": [
+    {
+      "id": "def:graph-theory-combinatorics-trees-and-connectivity",
+      "term": "Trees And Connectivity"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:graph-theory-combinatorics-trees-and-connectivity-test",
+      "term": "Trees And Connectivity Test"
+    }
+  ],
+  "exports": [
+    "def:graph-theory-combinatorics-trees-and-connectivity",
+    "thm:graph-theory-combinatorics-trees-and-connectivity-test"
+  ]
+}

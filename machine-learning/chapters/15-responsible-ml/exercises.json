@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:responsible-ml-concept",
+      "difficulty": "routine",
+      "originality_signature": "responsible-ml-concept-original",
+      "solution_anchor": "sol:responsible-ml-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:responsible-ml-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "responsible-ml-synthesis-original",
+      "solution_anchor": "sol:responsible-ml-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:responsible-ml-concept",
+      "exercise_anchor": "exr:responsible-ml-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:responsible-ml-synthesis",
+      "exercise_anchor": "exr:responsible-ml-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

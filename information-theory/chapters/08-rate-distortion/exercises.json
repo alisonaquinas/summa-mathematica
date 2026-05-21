@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:rate-distortion-concept",
+      "difficulty": "routine",
+      "originality_signature": "rate-distortion-concept-original",
+      "solution_anchor": "sol:rate-distortion-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:rate-distortion-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "rate-distortion-synthesis-original",
+      "solution_anchor": "sol:rate-distortion-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:rate-distortion-concept",
+      "exercise_anchor": "exr:rate-distortion-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:rate-distortion-synthesis",
+      "exercise_anchor": "exr:rate-distortion-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

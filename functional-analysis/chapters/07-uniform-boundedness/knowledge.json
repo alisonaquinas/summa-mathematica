@@ -1,0 +1,19 @@
+{
+  "chapter": "07-uniform-boundedness",
+  "definitions": [
+    {
+      "id": "def:functional-analysis-uniform-boundedness",
+      "term": "Uniform Boundedness"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:functional-analysis-uniform-boundedness-test",
+      "term": "Uniform Boundedness Test"
+    }
+  ],
+  "exports": [
+    "def:functional-analysis-uniform-boundedness",
+    "thm:functional-analysis-uniform-boundedness-test"
+  ]
+}

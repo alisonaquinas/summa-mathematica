@@ -1,0 +1,19 @@
+{
+  "chapter": "04-optimization",
+  "definitions": [
+    {
+      "id": "def:machine-learning-optimization",
+      "term": "Optimization"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:machine-learning-optimization-test",
+      "term": "Optimization Test"
+    }
+  ],
+  "exports": [
+    "def:machine-learning-optimization",
+    "thm:machine-learning-optimization-test"
+  ]
+}

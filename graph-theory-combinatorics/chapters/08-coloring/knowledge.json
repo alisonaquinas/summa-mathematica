@@ -1,0 +1,19 @@
+{
+  "chapter": "08-coloring",
+  "definitions": [
+    {
+      "id": "def:graph-theory-combinatorics-coloring",
+      "term": "Coloring"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:graph-theory-combinatorics-coloring-test",
+      "term": "Coloring Test"
+    }
+  ],
+  "exports": [
+    "def:graph-theory-combinatorics-coloring",
+    "thm:graph-theory-combinatorics-coloring-test"
+  ]
+}

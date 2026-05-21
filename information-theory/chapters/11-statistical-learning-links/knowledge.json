@@ -1,0 +1,19 @@
+{
+  "chapter": "11-statistical-learning-links",
+  "definitions": [
+    {
+      "id": "def:information-theory-statistical-learning-links",
+      "term": "Statistical Learning Links"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:information-theory-statistical-learning-links-test",
+      "term": "Statistical Learning Links Test"
+    }
+  ],
+  "exports": [
+    "def:information-theory-statistical-learning-links",
+    "thm:information-theory-statistical-learning-links-test"
+  ]
+}

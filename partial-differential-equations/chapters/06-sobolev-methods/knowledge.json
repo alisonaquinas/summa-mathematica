@@ -1,0 +1,19 @@
+{
+  "chapter": "06-sobolev-methods",
+  "definitions": [
+    {
+      "id": "def:partial-differential-equations-sobolev-methods",
+      "term": "Sobolev Methods"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:partial-differential-equations-sobolev-methods-test",
+      "term": "Sobolev Methods Test"
+    }
+  ],
+  "exports": [
+    "def:partial-differential-equations-sobolev-methods",
+    "thm:partial-differential-equations-sobolev-methods-test"
+  ]
+}

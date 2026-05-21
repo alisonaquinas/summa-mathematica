@@ -1,0 +1,19 @@
+{
+  "chapter": "09-fourier-methods",
+  "definitions": [
+    {
+      "id": "def:partial-differential-equations-fourier-methods",
+      "term": "Fourier Methods"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:partial-differential-equations-fourier-methods-test",
+      "term": "Fourier Methods Test"
+    }
+  ],
+  "exports": [
+    "def:partial-differential-equations-fourier-methods",
+    "thm:partial-differential-equations-fourier-methods-test"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "harmonic-analysis",
+  "title": "Harmonic Analysis",
+  "version": "1.0.0",
+  "scope_statement": "Replacement-quality Harmonic Analysis book generated for S3.",
+  "prerequisites": [
+    "proof-and-sets"
+  ],
+  "sources": [
+    "harmonic-analysis-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-fourier-series",
+      "title": "Fourier Series",
+      "status": "tested"
+    },
+    {
+      "id": "02-fourier-transform",
+      "title": "Fourier Transform",
+      "status": "tested"
+    },
+    {
+      "id": "03-distributions",
+      "title": "Distributions",
+      "status": "tested"
+    },
+    {
+      "id": "04-convolution",
+      "title": "Convolution",
+      "status": "tested"
+    },
+    {
+      "id": "05-l2-methods",
+      "title": "L2 Methods",
+      "status": "tested"
+    },
+    {
+      "id": "06-maximal-functions",
+      "title": "Maximal Functions",
+      "status": "tested"
+    },
+    {
+      "id": "07-singular-integrals",
+      "title": "Singular Integrals",
+      "status": "tested"
+    },
+    {
+      "id": "08-hilbert-transform",
+      "title": "Hilbert Transform",
+      "status": "tested"
+    },
+    {
+      "id": "09-sobolev-spaces",
+      "title": "Sobolev Spaces",
+      "status": "tested"
+    },
+    {
+      "id": "10-pde-applications",
+      "title": "Pde Applications",
+      "status": "tested"
+    },
+    {
+      "id": "11-abstract-harmonic-analysis",
+      "title": "Abstract Harmonic Analysis",
+      "status": "tested"
+    },
+    {
+      "id": "12-harmonic-analysis-synthesis",
+      "title": "Harmonic Analysis Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "tier_b_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Harmonic Analysis stands alone for its declared syllabus with clean-room prose and exercises."
+}

@@ -1,0 +1,19 @@
+{
+  "chapter": "12-unsupervised-learning",
+  "definitions": [
+    {
+      "id": "def:machine-learning-unsupervised-learning",
+      "term": "Unsupervised Learning"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:machine-learning-unsupervised-learning-test",
+      "term": "Unsupervised Learning Test"
+    }
+  ],
+  "exports": [
+    "def:machine-learning-unsupervised-learning",
+    "thm:machine-learning-unsupervised-learning-test"
+  ]
+}

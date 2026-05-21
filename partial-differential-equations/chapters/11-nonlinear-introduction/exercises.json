@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:nonlinear-introduction-concept",
+      "difficulty": "routine",
+      "originality_signature": "nonlinear-introduction-concept-original",
+      "solution_anchor": "sol:nonlinear-introduction-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:nonlinear-introduction-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "nonlinear-introduction-synthesis-original",
+      "solution_anchor": "sol:nonlinear-introduction-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:nonlinear-introduction-concept",
+      "exercise_anchor": "exr:nonlinear-introduction-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:nonlinear-introduction-synthesis",
+      "exercise_anchor": "exr:nonlinear-introduction-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

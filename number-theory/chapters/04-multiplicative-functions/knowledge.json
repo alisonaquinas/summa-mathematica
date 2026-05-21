@@ -1,0 +1,19 @@
+{
+  "chapter": "04-multiplicative-functions",
+  "definitions": [
+    {
+      "id": "def:number-theory-multiplicative-functions",
+      "term": "Multiplicative Functions"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:number-theory-multiplicative-functions-test",
+      "term": "Multiplicative Functions Test"
+    }
+  ],
+  "exports": [
+    "def:number-theory-multiplicative-functions",
+    "thm:number-theory-multiplicative-functions-test"
+  ]
+}

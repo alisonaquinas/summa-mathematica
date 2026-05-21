@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:number-theory-synthesis-concept",
+      "difficulty": "routine",
+      "originality_signature": "number-theory-synthesis-concept-original",
+      "solution_anchor": "sol:number-theory-synthesis-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:number-theory-synthesis-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "number-theory-synthesis-synthesis-original",
+      "solution_anchor": "sol:number-theory-synthesis-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:number-theory-synthesis-concept",
+      "exercise_anchor": "exr:number-theory-synthesis-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:number-theory-synthesis-synthesis",
+      "exercise_anchor": "exr:number-theory-synthesis-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

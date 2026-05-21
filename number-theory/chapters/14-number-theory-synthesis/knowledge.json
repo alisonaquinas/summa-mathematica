@@ -1,0 +1,19 @@
+{
+  "chapter": "14-number-theory-synthesis",
+  "definitions": [
+    {
+      "id": "def:number-theory-number-theory-synthesis",
+      "term": "Number Theory Synthesis"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:number-theory-number-theory-synthesis-test",
+      "term": "Number Theory Synthesis Test"
+    }
+  ],
+  "exports": [
+    "def:number-theory-number-theory-synthesis",
+    "thm:number-theory-number-theory-synthesis-test"
+  ]
+}

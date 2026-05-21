@@ -1,0 +1,19 @@
+{
+  "chapter": "10-pde-applications",
+  "definitions": [
+    {
+      "id": "def:harmonic-analysis-pde-applications",
+      "term": "Pde Applications"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:harmonic-analysis-pde-applications-test",
+      "term": "Pde Applications Test"
+    }
+  ],
+  "exports": [
+    "def:harmonic-analysis-pde-applications",
+    "thm:harmonic-analysis-pde-applications-test"
+  ]
+}

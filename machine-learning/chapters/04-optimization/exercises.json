@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:optimization-concept",
+      "difficulty": "routine",
+      "originality_signature": "optimization-concept-original",
+      "solution_anchor": "sol:optimization-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:optimization-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "optimization-synthesis-original",
+      "solution_anchor": "sol:optimization-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:optimization-concept",
+      "exercise_anchor": "exr:optimization-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:optimization-synthesis",
+      "exercise_anchor": "exr:optimization-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

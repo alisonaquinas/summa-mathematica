@@ -1,0 +1,19 @@
+{
+  "chapter": "10-elliptic-curves",
+  "definitions": [
+    {
+      "id": "def:number-theory-elliptic-curves",
+      "term": "Elliptic Curves"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:number-theory-elliptic-curves-test",
+      "term": "Elliptic Curves Test"
+    }
+  ],
+  "exports": [
+    "def:number-theory-elliptic-curves",
+    "thm:number-theory-elliptic-curves-test"
+  ]
+}

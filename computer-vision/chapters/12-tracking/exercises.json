@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:tracking-concept",
+      "difficulty": "routine",
+      "originality_signature": "tracking-concept-original",
+      "solution_anchor": "sol:tracking-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:tracking-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "tracking-synthesis-original",
+      "solution_anchor": "sol:tracking-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:tracking-concept",
+      "exercise_anchor": "exr:tracking-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:tracking-synthesis",
+      "exercise_anchor": "exr:tracking-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

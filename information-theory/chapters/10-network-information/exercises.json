@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:network-information-concept",
+      "difficulty": "routine",
+      "originality_signature": "network-information-concept-original",
+      "solution_anchor": "sol:network-information-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:network-information-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "network-information-synthesis-original",
+      "solution_anchor": "sol:network-information-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:network-information-concept",
+      "exercise_anchor": "exr:network-information-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:network-information-synthesis",
+      "exercise_anchor": "exr:network-information-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

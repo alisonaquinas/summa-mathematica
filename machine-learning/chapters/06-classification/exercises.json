@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:classification-concept",
+      "difficulty": "routine",
+      "originality_signature": "classification-concept-original",
+      "solution_anchor": "sol:classification-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:classification-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "classification-synthesis-original",
+      "solution_anchor": "sol:classification-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:classification-concept",
+      "exercise_anchor": "exr:classification-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:classification-synthesis",
+      "exercise_anchor": "exr:classification-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

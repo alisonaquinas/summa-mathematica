@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:fourier-series-concept",
+      "difficulty": "routine",
+      "originality_signature": "fourier-series-concept-original",
+      "solution_anchor": "sol:fourier-series-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:fourier-series-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "fourier-series-synthesis-original",
+      "solution_anchor": "sol:fourier-series-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:fourier-series-concept",
+      "exercise_anchor": "exr:fourier-series-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:fourier-series-synthesis",
+      "exercise_anchor": "exr:fourier-series-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

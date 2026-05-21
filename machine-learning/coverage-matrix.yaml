@@ -1,0 +1,151 @@
+sources:
+- key: machine-learning-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-supervised-learning
+  source: machine-learning-repo-derived
+  source_note: Repo-derived source records the teaching intent for Supervised Learning.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-supervised-learning#def:machine-learning-supervised-learning
+  - 01-supervised-learning#thm:machine-learning-supervised-learning-test
+- id: topic-loss-and-risk
+  source: machine-learning-repo-derived
+  source_note: Repo-derived source records the teaching intent for Loss And Risk.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-loss-and-risk#def:machine-learning-loss-and-risk
+  - 02-loss-and-risk#thm:machine-learning-loss-and-risk-test
+- id: topic-linear-models
+  source: machine-learning-repo-derived
+  source_note: Repo-derived source records the teaching intent for Linear Models.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-linear-models#def:machine-learning-linear-models
+  - 03-linear-models#thm:machine-learning-linear-models-test
+- id: topic-optimization
+  source: machine-learning-repo-derived
+  source_note: Repo-derived source records the teaching intent for Optimization.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-optimization#def:machine-learning-optimization
+  - 04-optimization#thm:machine-learning-optimization-test
+- id: topic-regularization
+  source: machine-learning-repo-derived
+  source_note: Repo-derived source records the teaching intent for Regularization.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-regularization#def:machine-learning-regularization
+  - 05-regularization#thm:machine-learning-regularization-test
+- id: topic-classification
+  source: machine-learning-repo-derived
+  source_note: Repo-derived source records the teaching intent for Classification.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-classification#def:machine-learning-classification
+  - 06-classification#thm:machine-learning-classification-test
+- id: topic-kernels
+  source: machine-learning-repo-derived
+  source_note: Repo-derived source records the teaching intent for Kernels.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-kernels#def:machine-learning-kernels
+  - 07-kernels#thm:machine-learning-kernels-test
+- id: topic-trees-and-ensembles
+  source: machine-learning-repo-derived
+  source_note: Repo-derived source records the teaching intent for Trees And Ensembles.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-trees-and-ensembles#def:machine-learning-trees-and-ensembles
+  - 08-trees-and-ensembles#thm:machine-learning-trees-and-ensembles-test
+- id: topic-neural-networks
+  source: machine-learning-repo-derived
+  source_note: Repo-derived source records the teaching intent for Neural Networks.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-neural-networks#def:machine-learning-neural-networks
+  - 09-neural-networks#thm:machine-learning-neural-networks-test
+- id: topic-representation-learning
+  source: machine-learning-repo-derived
+  source_note: Repo-derived source records the teaching intent for Representation
+    Learning.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 10-representation-learning#def:machine-learning-representation-learning
+  - 10-representation-learning#thm:machine-learning-representation-learning-test
+- id: topic-probabilistic-models
+  source: machine-learning-repo-derived
+  source_note: Repo-derived source records the teaching intent for Probabilistic Models.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 11-probabilistic-models#def:machine-learning-probabilistic-models
+  - 11-probabilistic-models#thm:machine-learning-probabilistic-models-test
+- id: topic-unsupervised-learning
+  source: machine-learning-repo-derived
+  source_note: Repo-derived source records the teaching intent for Unsupervised Learning.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 12-unsupervised-learning#def:machine-learning-unsupervised-learning
+  - 12-unsupervised-learning#thm:machine-learning-unsupervised-learning-test
+- id: topic-generative-models
+  source: machine-learning-repo-derived
+  source_note: Repo-derived source records the teaching intent for Generative Models.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 13-generative-models#def:machine-learning-generative-models
+  - 13-generative-models#thm:machine-learning-generative-models-test
+- id: topic-evaluation
+  source: machine-learning-repo-derived
+  source_note: Repo-derived source records the teaching intent for Evaluation.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 14-evaluation#def:machine-learning-evaluation
+  - 14-evaluation#thm:machine-learning-evaluation-test
+- id: topic-responsible-ml
+  source: machine-learning-repo-derived
+  source_note: Repo-derived source records the teaching intent for Responsible Ml.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 15-responsible-ml#def:machine-learning-responsible-ml
+  - 15-responsible-ml#thm:machine-learning-responsible-ml-test
+- id: topic-machine-learning-synthesis
+  source: machine-learning-repo-derived
+  source_note: Repo-derived source records the teaching intent for Machine Learning
+    Synthesis.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 16-machine-learning-synthesis#def:machine-learning-machine-learning-synthesis
+  - 16-machine-learning-synthesis#thm:machine-learning-machine-learning-synthesis-test

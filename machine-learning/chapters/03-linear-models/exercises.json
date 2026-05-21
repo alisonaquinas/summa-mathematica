@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:linear-models-concept",
+      "difficulty": "routine",
+      "originality_signature": "linear-models-concept-original",
+      "solution_anchor": "sol:linear-models-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:linear-models-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "linear-models-synthesis-original",
+      "solution_anchor": "sol:linear-models-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:linear-models-concept",
+      "exercise_anchor": "exr:linear-models-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:linear-models-synthesis",
+      "exercise_anchor": "exr:linear-models-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

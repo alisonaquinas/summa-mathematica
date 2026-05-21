@@ -1,0 +1,19 @@
+{
+  "chapter": "10-deep-vision",
+  "definitions": [
+    {
+      "id": "def:computer-vision-deep-vision",
+      "term": "Deep Vision"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:computer-vision-deep-vision-test",
+      "term": "Deep Vision Test"
+    }
+  ],
+  "exports": [
+    "def:computer-vision-deep-vision",
+    "thm:computer-vision-deep-vision-test"
+  ]
+}

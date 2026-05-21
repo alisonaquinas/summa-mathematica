@@ -1,0 +1,84 @@
+{
+  "slug": "functional-analysis",
+  "title": "Functional Analysis",
+  "version": "1.0.0",
+  "scope_statement": "Replacement-quality Functional Analysis book generated for S3.",
+  "prerequisites": [
+    "proof-and-sets"
+  ],
+  "sources": [
+    "functional-analysis-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-normed-spaces",
+      "title": "Normed Spaces",
+      "status": "tested"
+    },
+    {
+      "id": "02-banach-spaces",
+      "title": "Banach Spaces",
+      "status": "tested"
+    },
+    {
+      "id": "03-hilbert-spaces",
+      "title": "Hilbert Spaces",
+      "status": "tested"
+    },
+    {
+      "id": "04-bounded-linear-operators",
+      "title": "Bounded Linear Operators",
+      "status": "tested"
+    },
+    {
+      "id": "05-duality",
+      "title": "Duality",
+      "status": "tested"
+    },
+    {
+      "id": "06-hahn-banach",
+      "title": "Hahn Banach",
+      "status": "tested"
+    },
+    {
+      "id": "07-uniform-boundedness",
+      "title": "Uniform Boundedness",
+      "status": "tested"
+    },
+    {
+      "id": "08-open-mapping",
+      "title": "Open Mapping",
+      "status": "tested"
+    },
+    {
+      "id": "09-compact-operators",
+      "title": "Compact Operators",
+      "status": "tested"
+    },
+    {
+      "id": "10-spectral-theory",
+      "title": "Spectral Theory",
+      "status": "tested"
+    },
+    {
+      "id": "11-weak-topologies",
+      "title": "Weak Topologies",
+      "status": "tested"
+    },
+    {
+      "id": "12-functional-analysis-synthesis",
+      "title": "Functional Analysis Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "tier_b_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Functional Analysis stands alone for its declared syllabus with clean-room prose and exercises."
+}

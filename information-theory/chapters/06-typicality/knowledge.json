@@ -1,0 +1,19 @@
+{
+  "chapter": "06-typicality",
+  "definitions": [
+    {
+      "id": "def:information-theory-typicality",
+      "term": "Typicality"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:information-theory-typicality-test",
+      "term": "Typicality Test"
+    }
+  ],
+  "exports": [
+    "def:information-theory-typicality",
+    "thm:information-theory-typicality-test"
+  ]
+}

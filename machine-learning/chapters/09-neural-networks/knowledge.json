@@ -1,0 +1,19 @@
+{
+  "chapter": "09-neural-networks",
+  "definitions": [
+    {
+      "id": "def:machine-learning-neural-networks",
+      "term": "Neural Networks"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:machine-learning-neural-networks-test",
+      "term": "Neural Networks Test"
+    }
+  ],
+  "exports": [
+    "def:machine-learning-neural-networks",
+    "thm:machine-learning-neural-networks-test"
+  ]
+}

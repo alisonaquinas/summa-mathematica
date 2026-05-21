@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:compact-operators-concept",
+      "difficulty": "routine",
+      "originality_signature": "compact-operators-concept-original",
+      "solution_anchor": "sol:compact-operators-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:compact-operators-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "compact-operators-synthesis-original",
+      "solution_anchor": "sol:compact-operators-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:compact-operators-concept",
+      "exercise_anchor": "exr:compact-operators-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:compact-operators-synthesis",
+      "exercise_anchor": "exr:compact-operators-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

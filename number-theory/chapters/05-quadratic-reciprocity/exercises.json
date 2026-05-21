@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:quadratic-reciprocity-concept",
+      "difficulty": "routine",
+      "originality_signature": "quadratic-reciprocity-concept-original",
+      "solution_anchor": "sol:quadratic-reciprocity-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:quadratic-reciprocity-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "quadratic-reciprocity-synthesis-original",
+      "solution_anchor": "sol:quadratic-reciprocity-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:quadratic-reciprocity-concept",
+      "exercise_anchor": "exr:quadratic-reciprocity-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:quadratic-reciprocity-synthesis",
+      "exercise_anchor": "exr:quadratic-reciprocity-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

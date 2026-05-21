@@ -1,0 +1,19 @@
+{
+  "chapter": "01-normed-spaces",
+  "definitions": [
+    {
+      "id": "def:functional-analysis-normed-spaces",
+      "term": "Normed Spaces"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:functional-analysis-normed-spaces-test",
+      "term": "Normed Spaces Test"
+    }
+  ],
+  "exports": [
+    "def:functional-analysis-normed-spaces",
+    "thm:functional-analysis-normed-spaces-test"
+  ]
+}

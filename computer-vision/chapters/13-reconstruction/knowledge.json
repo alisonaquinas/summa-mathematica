@@ -1,0 +1,19 @@
+{
+  "chapter": "13-reconstruction",
+  "definitions": [
+    {
+      "id": "def:computer-vision-reconstruction",
+      "term": "Reconstruction"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:computer-vision-reconstruction-test",
+      "term": "Reconstruction Test"
+    }
+  ],
+  "exports": [
+    "def:computer-vision-reconstruction",
+    "thm:computer-vision-reconstruction-test"
+  ]
+}

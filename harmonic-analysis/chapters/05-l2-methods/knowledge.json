@@ -1,0 +1,19 @@
+{
+  "chapter": "05-l2-methods",
+  "definitions": [
+    {
+      "id": "def:harmonic-analysis-l2-methods",
+      "term": "L2 Methods"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:harmonic-analysis-l2-methods-test",
+      "term": "L2 Methods Test"
+    }
+  ],
+  "exports": [
+    "def:harmonic-analysis-l2-methods",
+    "thm:harmonic-analysis-l2-methods-test"
+  ]
+}

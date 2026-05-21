@@ -1,0 +1,19 @@
+{
+  "chapter": "12-partial-differential-equations-synthesis",
+  "definitions": [
+    {
+      "id": "def:partial-differential-equations-partial-differential-equations-synthesis",
+      "term": "Partial Differential Equations Synthesis"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:partial-differential-equations-partial-differential-equations-synthesis-test",
+      "term": "Partial Differential Equations Synthesis Test"
+    }
+  ],
+  "exports": [
+    "def:partial-differential-equations-partial-differential-equations-synthesis",
+    "thm:partial-differential-equations-partial-differential-equations-synthesis-test"
+  ]
+}

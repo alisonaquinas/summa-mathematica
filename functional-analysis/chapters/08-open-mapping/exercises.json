@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:open-mapping-concept",
+      "difficulty": "routine",
+      "originality_signature": "open-mapping-concept-original",
+      "solution_anchor": "sol:open-mapping-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:open-mapping-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "open-mapping-synthesis-original",
+      "solution_anchor": "sol:open-mapping-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:open-mapping-concept",
+      "exercise_anchor": "exr:open-mapping-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:open-mapping-synthesis",
+      "exercise_anchor": "exr:open-mapping-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

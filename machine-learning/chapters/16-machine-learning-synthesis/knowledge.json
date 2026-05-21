@@ -1,0 +1,19 @@
+{
+  "chapter": "16-machine-learning-synthesis",
+  "definitions": [
+    {
+      "id": "def:machine-learning-machine-learning-synthesis",
+      "term": "Machine Learning Synthesis"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:machine-learning-machine-learning-synthesis-test",
+      "term": "Machine Learning Synthesis Test"
+    }
+  ],
+  "exports": [
+    "def:machine-learning-machine-learning-synthesis",
+    "thm:machine-learning-machine-learning-synthesis-test"
+  ]
+}

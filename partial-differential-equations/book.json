@@ -1,0 +1,84 @@
+{
+  "slug": "partial-differential-equations",
+  "title": "Partial Differential Equations",
+  "version": "1.0.0",
+  "scope_statement": "Replacement-quality Partial Differential Equations book generated for S3.",
+  "prerequisites": [
+    "proof-and-sets"
+  ],
+  "sources": [
+    "partial-differential-equations-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-first-order-pdes",
+      "title": "First Order Pdes",
+      "status": "tested"
+    },
+    {
+      "id": "02-heat-equation",
+      "title": "Heat Equation",
+      "status": "tested"
+    },
+    {
+      "id": "03-wave-equation",
+      "title": "Wave Equation",
+      "status": "tested"
+    },
+    {
+      "id": "04-laplace-equation",
+      "title": "Laplace Equation",
+      "status": "tested"
+    },
+    {
+      "id": "05-weak-solutions",
+      "title": "Weak Solutions",
+      "status": "tested"
+    },
+    {
+      "id": "06-sobolev-methods",
+      "title": "Sobolev Methods",
+      "status": "tested"
+    },
+    {
+      "id": "07-green-functions",
+      "title": "Green Functions",
+      "status": "tested"
+    },
+    {
+      "id": "08-distributions",
+      "title": "Distributions",
+      "status": "tested"
+    },
+    {
+      "id": "09-fourier-methods",
+      "title": "Fourier Methods",
+      "status": "tested"
+    },
+    {
+      "id": "10-elliptic-equations",
+      "title": "Elliptic Equations",
+      "status": "tested"
+    },
+    {
+      "id": "11-nonlinear-introduction",
+      "title": "Nonlinear Introduction",
+      "status": "tested"
+    },
+    {
+      "id": "12-partial-differential-equations-synthesis",
+      "title": "Partial Differential Equations Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "tier_b_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Partial Differential Equations stands alone for its declared syllabus with clean-room prose and exercises."
+}

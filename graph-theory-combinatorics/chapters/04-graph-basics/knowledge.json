@@ -1,0 +1,19 @@
+{
+  "chapter": "04-graph-basics",
+  "definitions": [
+    {
+      "id": "def:graph-theory-combinatorics-graph-basics",
+      "term": "Graph Basics"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:graph-theory-combinatorics-graph-basics-test",
+      "term": "Graph Basics Test"
+    }
+  ],
+  "exports": [
+    "def:graph-theory-combinatorics-graph-basics",
+    "thm:graph-theory-combinatorics-graph-basics-test"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:duality-concept",
+      "difficulty": "routine",
+      "originality_signature": "duality-concept-original",
+      "solution_anchor": "sol:duality-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:duality-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "duality-synthesis-original",
+      "solution_anchor": "sol:duality-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:duality-concept",
+      "exercise_anchor": "exr:duality-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:duality-synthesis",
+      "exercise_anchor": "exr:duality-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

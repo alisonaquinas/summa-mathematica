@@ -1,0 +1,19 @@
+{
+  "chapter": "08-open-mapping",
+  "definitions": [
+    {
+      "id": "def:functional-analysis-open-mapping",
+      "term": "Open Mapping"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:functional-analysis-open-mapping-test",
+      "term": "Open Mapping Test"
+    }
+  ],
+  "exports": [
+    "def:functional-analysis-open-mapping",
+    "thm:functional-analysis-open-mapping-test"
+  ]
+}

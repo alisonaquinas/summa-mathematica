@@ -1,0 +1,19 @@
+{
+  "chapter": "11-weak-topologies",
+  "definitions": [
+    {
+      "id": "def:functional-analysis-weak-topologies",
+      "term": "Weak Topologies"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:functional-analysis-weak-topologies-test",
+      "term": "Weak Topologies Test"
+    }
+  ],
+  "exports": [
+    "def:functional-analysis-weak-topologies",
+    "thm:functional-analysis-weak-topologies-test"
+  ]
+}

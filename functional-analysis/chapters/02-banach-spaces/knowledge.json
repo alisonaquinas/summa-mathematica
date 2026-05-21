@@ -1,0 +1,19 @@
+{
+  "chapter": "02-banach-spaces",
+  "definitions": [
+    {
+      "id": "def:functional-analysis-banach-spaces",
+      "term": "Banach Spaces"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:functional-analysis-banach-spaces-test",
+      "term": "Banach Spaces Test"
+    }
+  ],
+  "exports": [
+    "def:functional-analysis-banach-spaces",
+    "thm:functional-analysis-banach-spaces-test"
+  ]
+}

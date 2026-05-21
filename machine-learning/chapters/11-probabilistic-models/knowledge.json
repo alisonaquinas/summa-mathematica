@@ -1,0 +1,19 @@
+{
+  "chapter": "11-probabilistic-models",
+  "definitions": [
+    {
+      "id": "def:machine-learning-probabilistic-models",
+      "term": "Probabilistic Models"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:machine-learning-probabilistic-models-test",
+      "term": "Probabilistic Models Test"
+    }
+  ],
+  "exports": [
+    "def:machine-learning-probabilistic-models",
+    "thm:machine-learning-probabilistic-models-test"
+  ]
+}

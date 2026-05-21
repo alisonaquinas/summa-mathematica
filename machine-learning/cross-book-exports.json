@@ -1,0 +1,165 @@
+{
+  "book": "machine-learning",
+  "exports": [
+    {
+      "anchor": "def:machine-learning-supervised-learning",
+      "chapter": "01-supervised-learning",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:machine-learning-supervised-learning-test",
+      "chapter": "01-supervised-learning",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:machine-learning-loss-and-risk",
+      "chapter": "02-loss-and-risk",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:machine-learning-loss-and-risk-test",
+      "chapter": "02-loss-and-risk",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:machine-learning-linear-models",
+      "chapter": "03-linear-models",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:machine-learning-linear-models-test",
+      "chapter": "03-linear-models",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:machine-learning-optimization",
+      "chapter": "04-optimization",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:machine-learning-optimization-test",
+      "chapter": "04-optimization",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:machine-learning-regularization",
+      "chapter": "05-regularization",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:machine-learning-regularization-test",
+      "chapter": "05-regularization",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:machine-learning-classification",
+      "chapter": "06-classification",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:machine-learning-classification-test",
+      "chapter": "06-classification",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:machine-learning-kernels",
+      "chapter": "07-kernels",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:machine-learning-kernels-test",
+      "chapter": "07-kernels",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:machine-learning-trees-and-ensembles",
+      "chapter": "08-trees-and-ensembles",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:machine-learning-trees-and-ensembles-test",
+      "chapter": "08-trees-and-ensembles",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:machine-learning-neural-networks",
+      "chapter": "09-neural-networks",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:machine-learning-neural-networks-test",
+      "chapter": "09-neural-networks",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:machine-learning-representation-learning",
+      "chapter": "10-representation-learning",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:machine-learning-representation-learning-test",
+      "chapter": "10-representation-learning",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:machine-learning-probabilistic-models",
+      "chapter": "11-probabilistic-models",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:machine-learning-probabilistic-models-test",
+      "chapter": "11-probabilistic-models",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:machine-learning-unsupervised-learning",
+      "chapter": "12-unsupervised-learning",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:machine-learning-unsupervised-learning-test",
+      "chapter": "12-unsupervised-learning",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:machine-learning-generative-models",
+      "chapter": "13-generative-models",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:machine-learning-generative-models-test",
+      "chapter": "13-generative-models",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:machine-learning-evaluation",
+      "chapter": "14-evaluation",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:machine-learning-evaluation-test",
+      "chapter": "14-evaluation",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:machine-learning-responsible-ml",
+      "chapter": "15-responsible-ml",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:machine-learning-responsible-ml-test",
+      "chapter": "15-responsible-ml",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:machine-learning-machine-learning-synthesis",
+      "chapter": "16-machine-learning-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:machine-learning-machine-learning-synthesis-test",
+      "chapter": "16-machine-learning-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

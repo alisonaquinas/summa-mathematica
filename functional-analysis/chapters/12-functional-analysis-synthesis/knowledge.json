@@ -1,0 +1,19 @@
+{
+  "chapter": "12-functional-analysis-synthesis",
+  "definitions": [
+    {
+      "id": "def:functional-analysis-functional-analysis-synthesis",
+      "term": "Functional Analysis Synthesis"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:functional-analysis-functional-analysis-synthesis-test",
+      "term": "Functional Analysis Synthesis Test"
+    }
+  ],
+  "exports": [
+    "def:functional-analysis-functional-analysis-synthesis",
+    "thm:functional-analysis-functional-analysis-synthesis-test"
+  ]
+}

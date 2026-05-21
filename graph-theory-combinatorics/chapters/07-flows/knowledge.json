@@ -1,0 +1,19 @@
+{
+  "chapter": "07-flows",
+  "definitions": [
+    {
+      "id": "def:graph-theory-combinatorics-flows",
+      "term": "Flows"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:graph-theory-combinatorics-flows-test",
+      "term": "Flows Test"
+    }
+  ],
+  "exports": [
+    "def:graph-theory-combinatorics-flows",
+    "thm:graph-theory-combinatorics-flows-test"
+  ]
+}

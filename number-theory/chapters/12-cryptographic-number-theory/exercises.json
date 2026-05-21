@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:cryptographic-number-theory-concept",
+      "difficulty": "routine",
+      "originality_signature": "cryptographic-number-theory-concept-original",
+      "solution_anchor": "sol:cryptographic-number-theory-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:cryptographic-number-theory-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "cryptographic-number-theory-synthesis-original",
+      "solution_anchor": "sol:cryptographic-number-theory-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:cryptographic-number-theory-concept",
+      "exercise_anchor": "exr:cryptographic-number-theory-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:cryptographic-number-theory-synthesis",
+      "exercise_anchor": "exr:cryptographic-number-theory-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

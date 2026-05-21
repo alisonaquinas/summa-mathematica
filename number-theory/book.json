@@ -1,0 +1,94 @@
+{
+  "slug": "number-theory",
+  "title": "Number Theory",
+  "version": "1.0.0",
+  "scope_statement": "Replacement-quality Number Theory book generated for S3.",
+  "prerequisites": [
+    "proof-and-sets"
+  ],
+  "sources": [
+    "number-theory-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-divisibility",
+      "title": "Divisibility",
+      "status": "tested"
+    },
+    {
+      "id": "02-congruences",
+      "title": "Congruences",
+      "status": "tested"
+    },
+    {
+      "id": "03-primes",
+      "title": "Primes",
+      "status": "tested"
+    },
+    {
+      "id": "04-multiplicative-functions",
+      "title": "Multiplicative Functions",
+      "status": "tested"
+    },
+    {
+      "id": "05-quadratic-reciprocity",
+      "title": "Quadratic Reciprocity",
+      "status": "tested"
+    },
+    {
+      "id": "06-diophantine-equations",
+      "title": "Diophantine Equations",
+      "status": "tested"
+    },
+    {
+      "id": "07-continued-fractions",
+      "title": "Continued Fractions",
+      "status": "tested"
+    },
+    {
+      "id": "08-algebraic-number-theory",
+      "title": "Algebraic Number Theory",
+      "status": "tested"
+    },
+    {
+      "id": "09-p-adic-numbers",
+      "title": "P Adic Numbers",
+      "status": "tested"
+    },
+    {
+      "id": "10-elliptic-curves",
+      "title": "Elliptic Curves",
+      "status": "tested"
+    },
+    {
+      "id": "11-modular-arithmetic-algorithms",
+      "title": "Modular Arithmetic Algorithms",
+      "status": "tested"
+    },
+    {
+      "id": "12-cryptographic-number-theory",
+      "title": "Cryptographic Number Theory",
+      "status": "tested"
+    },
+    {
+      "id": "13-analytic-number-theory",
+      "title": "Analytic Number Theory",
+      "status": "tested"
+    },
+    {
+      "id": "14-number-theory-synthesis",
+      "title": "Number Theory Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "tier_b_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Number Theory stands alone for its declared syllabus with clean-room prose and exercises."
+}

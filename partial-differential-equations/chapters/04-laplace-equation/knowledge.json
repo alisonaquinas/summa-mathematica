@@ -1,0 +1,19 @@
+{
+  "chapter": "04-laplace-equation",
+  "definitions": [
+    {
+      "id": "def:partial-differential-equations-laplace-equation",
+      "term": "Laplace Equation"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:partial-differential-equations-laplace-equation-test",
+      "term": "Laplace Equation Test"
+    }
+  ],
+  "exports": [
+    "def:partial-differential-equations-laplace-equation",
+    "thm:partial-differential-equations-laplace-equation-test"
+  ]
+}

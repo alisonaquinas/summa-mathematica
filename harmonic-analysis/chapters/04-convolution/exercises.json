@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:convolution-concept",
+      "difficulty": "routine",
+      "originality_signature": "convolution-concept-original",
+      "solution_anchor": "sol:convolution-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:convolution-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "convolution-synthesis-original",
+      "solution_anchor": "sol:convolution-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:convolution-concept",
+      "exercise_anchor": "exr:convolution-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:convolution-synthesis",
+      "exercise_anchor": "exr:convolution-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

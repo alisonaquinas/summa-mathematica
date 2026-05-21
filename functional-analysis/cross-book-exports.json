@@ -1,0 +1,125 @@
+{
+  "book": "functional-analysis",
+  "exports": [
+    {
+      "anchor": "def:functional-analysis-normed-spaces",
+      "chapter": "01-normed-spaces",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:functional-analysis-normed-spaces-test",
+      "chapter": "01-normed-spaces",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:functional-analysis-banach-spaces",
+      "chapter": "02-banach-spaces",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:functional-analysis-banach-spaces-test",
+      "chapter": "02-banach-spaces",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:functional-analysis-hilbert-spaces",
+      "chapter": "03-hilbert-spaces",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:functional-analysis-hilbert-spaces-test",
+      "chapter": "03-hilbert-spaces",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:functional-analysis-bounded-linear-operators",
+      "chapter": "04-bounded-linear-operators",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:functional-analysis-bounded-linear-operators-test",
+      "chapter": "04-bounded-linear-operators",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:functional-analysis-duality",
+      "chapter": "05-duality",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:functional-analysis-duality-test",
+      "chapter": "05-duality",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:functional-analysis-hahn-banach",
+      "chapter": "06-hahn-banach",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:functional-analysis-hahn-banach-test",
+      "chapter": "06-hahn-banach",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:functional-analysis-uniform-boundedness",
+      "chapter": "07-uniform-boundedness",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:functional-analysis-uniform-boundedness-test",
+      "chapter": "07-uniform-boundedness",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:functional-analysis-open-mapping",
+      "chapter": "08-open-mapping",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:functional-analysis-open-mapping-test",
+      "chapter": "08-open-mapping",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:functional-analysis-compact-operators",
+      "chapter": "09-compact-operators",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:functional-analysis-compact-operators-test",
+      "chapter": "09-compact-operators",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:functional-analysis-spectral-theory",
+      "chapter": "10-spectral-theory",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:functional-analysis-spectral-theory-test",
+      "chapter": "10-spectral-theory",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:functional-analysis-weak-topologies",
+      "chapter": "11-weak-topologies",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:functional-analysis-weak-topologies-test",
+      "chapter": "11-weak-topologies",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:functional-analysis-functional-analysis-synthesis",
+      "chapter": "12-functional-analysis-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:functional-analysis-functional-analysis-synthesis-test",
+      "chapter": "12-functional-analysis-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

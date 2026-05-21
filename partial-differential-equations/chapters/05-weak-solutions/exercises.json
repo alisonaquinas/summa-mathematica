@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:weak-solutions-concept",
+      "difficulty": "routine",
+      "originality_signature": "weak-solutions-concept-original",
+      "solution_anchor": "sol:weak-solutions-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:weak-solutions-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "weak-solutions-synthesis-original",
+      "solution_anchor": "sol:weak-solutions-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:weak-solutions-concept",
+      "exercise_anchor": "exr:weak-solutions-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:weak-solutions-synthesis",
+      "exercise_anchor": "exr:weak-solutions-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

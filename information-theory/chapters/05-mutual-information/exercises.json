@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:mutual-information-concept",
+      "difficulty": "routine",
+      "originality_signature": "mutual-information-concept-original",
+      "solution_anchor": "sol:mutual-information-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:mutual-information-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "mutual-information-synthesis-original",
+      "solution_anchor": "sol:mutual-information-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:mutual-information-concept",
+      "exercise_anchor": "exr:mutual-information-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:mutual-information-synthesis",
+      "exercise_anchor": "exr:mutual-information-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

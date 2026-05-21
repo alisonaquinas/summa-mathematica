@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:machine-learning-synthesis-concept",
+      "difficulty": "routine",
+      "originality_signature": "machine-learning-synthesis-concept-original",
+      "solution_anchor": "sol:machine-learning-synthesis-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:machine-learning-synthesis-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "machine-learning-synthesis-synthesis-original",
+      "solution_anchor": "sol:machine-learning-synthesis-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:machine-learning-synthesis-concept",
+      "exercise_anchor": "exr:machine-learning-synthesis-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:machine-learning-synthesis-synthesis",
+      "exercise_anchor": "exr:machine-learning-synthesis-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "chapter": "06-diophantine-equations",
+  "definitions": [
+    {
+      "id": "def:number-theory-diophantine-equations",
+      "term": "Diophantine Equations"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:number-theory-diophantine-equations-test",
+      "term": "Diophantine Equations Test"
+    }
+  ],
+  "exports": [
+    "def:number-theory-diophantine-equations",
+    "thm:number-theory-diophantine-equations-test"
+  ]
+}

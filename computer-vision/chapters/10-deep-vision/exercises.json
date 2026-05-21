@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:deep-vision-concept",
+      "difficulty": "routine",
+      "originality_signature": "deep-vision-concept-original",
+      "solution_anchor": "sol:deep-vision-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:deep-vision-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "deep-vision-synthesis-original",
+      "solution_anchor": "sol:deep-vision-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:deep-vision-concept",
+      "exercise_anchor": "exr:deep-vision-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:deep-vision-synthesis",
+      "exercise_anchor": "exr:deep-vision-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

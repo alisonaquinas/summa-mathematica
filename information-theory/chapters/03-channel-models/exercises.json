@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:channel-models-concept",
+      "difficulty": "routine",
+      "originality_signature": "channel-models-concept-original",
+      "solution_anchor": "sol:channel-models-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:channel-models-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "channel-models-synthesis-original",
+      "solution_anchor": "sol:channel-models-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:channel-models-concept",
+      "exercise_anchor": "exr:channel-models-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:channel-models-synthesis",
+      "exercise_anchor": "exr:channel-models-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

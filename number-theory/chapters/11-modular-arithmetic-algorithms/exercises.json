@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:modular-arithmetic-algorithms-concept",
+      "difficulty": "routine",
+      "originality_signature": "modular-arithmetic-algorithms-concept-original",
+      "solution_anchor": "sol:modular-arithmetic-algorithms-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:modular-arithmetic-algorithms-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "modular-arithmetic-algorithms-synthesis-original",
+      "solution_anchor": "sol:modular-arithmetic-algorithms-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:modular-arithmetic-algorithms-concept",
+      "exercise_anchor": "exr:modular-arithmetic-algorithms-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:modular-arithmetic-algorithms-synthesis",
+      "exercise_anchor": "exr:modular-arithmetic-algorithms-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:coloring-concept",
+      "difficulty": "routine",
+      "originality_signature": "coloring-concept-original",
+      "solution_anchor": "sol:coloring-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:coloring-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "coloring-synthesis-original",
+      "solution_anchor": "sol:coloring-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:coloring-concept",
+      "exercise_anchor": "exr:coloring-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:coloring-synthesis",
+      "exercise_anchor": "exr:coloring-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:weak-topologies-concept",
+      "difficulty": "routine",
+      "originality_signature": "weak-topologies-concept-original",
+      "solution_anchor": "sol:weak-topologies-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:weak-topologies-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "weak-topologies-synthesis-original",
+      "solution_anchor": "sol:weak-topologies-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:weak-topologies-concept",
+      "exercise_anchor": "exr:weak-topologies-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:weak-topologies-synthesis",
+      "exercise_anchor": "exr:weak-topologies-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

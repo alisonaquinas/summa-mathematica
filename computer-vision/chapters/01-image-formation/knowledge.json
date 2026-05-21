@@ -1,0 +1,19 @@
+{
+  "chapter": "01-image-formation",
+  "definitions": [
+    {
+      "id": "def:computer-vision-image-formation",
+      "term": "Image Formation"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:computer-vision-image-formation-test",
+      "term": "Image Formation Test"
+    }
+  ],
+  "exports": [
+    "def:computer-vision-image-formation",
+    "thm:computer-vision-image-formation-test"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:channel-capacity-concept",
+      "difficulty": "routine",
+      "originality_signature": "channel-capacity-concept-original",
+      "solution_anchor": "sol:channel-capacity-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:channel-capacity-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "channel-capacity-synthesis-original",
+      "solution_anchor": "sol:channel-capacity-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:channel-capacity-concept",
+      "exercise_anchor": "exr:channel-capacity-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:channel-capacity-synthesis",
+      "exercise_anchor": "exr:channel-capacity-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

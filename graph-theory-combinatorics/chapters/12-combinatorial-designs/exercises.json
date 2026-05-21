@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:combinatorial-designs-concept",
+      "difficulty": "routine",
+      "originality_signature": "combinatorial-designs-concept-original",
+      "solution_anchor": "sol:combinatorial-designs-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:combinatorial-designs-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "combinatorial-designs-synthesis-original",
+      "solution_anchor": "sol:combinatorial-designs-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:combinatorial-designs-concept",
+      "exercise_anchor": "exr:combinatorial-designs-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:combinatorial-designs-synthesis",
+      "exercise_anchor": "exr:combinatorial-designs-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

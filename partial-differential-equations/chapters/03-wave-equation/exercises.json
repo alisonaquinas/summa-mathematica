@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:wave-equation-concept",
+      "difficulty": "routine",
+      "originality_signature": "wave-equation-concept-original",
+      "solution_anchor": "sol:wave-equation-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:wave-equation-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "wave-equation-synthesis-original",
+      "solution_anchor": "sol:wave-equation-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:wave-equation-concept",
+      "exercise_anchor": "exr:wave-equation-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:wave-equation-synthesis",
+      "exercise_anchor": "exr:wave-equation-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

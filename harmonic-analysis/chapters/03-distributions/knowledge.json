@@ -1,0 +1,19 @@
+{
+  "chapter": "03-distributions",
+  "definitions": [
+    {
+      "id": "def:harmonic-analysis-distributions",
+      "term": "Distributions"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:harmonic-analysis-distributions-test",
+      "term": "Distributions Test"
+    }
+  ],
+  "exports": [
+    "def:harmonic-analysis-distributions",
+    "thm:harmonic-analysis-distributions-test"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "chapter": "14-evaluation",
+  "definitions": [
+    {
+      "id": "def:machine-learning-evaluation",
+      "term": "Evaluation"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:machine-learning-evaluation-test",
+      "term": "Evaluation Test"
+    }
+  ],
+  "exports": [
+    "def:machine-learning-evaluation",
+    "thm:machine-learning-evaluation-test"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "chapter": "14-graph-theory-combinatorics-synthesis",
+  "definitions": [
+    {
+      "id": "def:graph-theory-combinatorics-graph-theory-combinatorics-synthesis",
+      "term": "Graph Theory Combinatorics Synthesis"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:graph-theory-combinatorics-graph-theory-combinatorics-synthesis-test",
+      "term": "Graph Theory Combinatorics Synthesis Test"
+    }
+  ],
+  "exports": [
+    "def:graph-theory-combinatorics-graph-theory-combinatorics-synthesis",
+    "thm:graph-theory-combinatorics-graph-theory-combinatorics-synthesis-test"
+  ]
+}

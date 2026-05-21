@@ -1,0 +1,94 @@
+{
+  "slug": "graph-theory-combinatorics",
+  "title": "Graph Theory and Combinatorics",
+  "version": "1.0.0",
+  "scope_statement": "Replacement-quality Graph Theory and Combinatorics book generated for S3.",
+  "prerequisites": [
+    "proof-and-sets"
+  ],
+  "sources": [
+    "graph-theory-combinatorics-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-counting-principles",
+      "title": "Counting Principles",
+      "status": "tested"
+    },
+    {
+      "id": "02-generating-functions",
+      "title": "Generating Functions",
+      "status": "tested"
+    },
+    {
+      "id": "03-recurrence-relations",
+      "title": "Recurrence Relations",
+      "status": "tested"
+    },
+    {
+      "id": "04-graph-basics",
+      "title": "Graph Basics",
+      "status": "tested"
+    },
+    {
+      "id": "05-trees-and-connectivity",
+      "title": "Trees And Connectivity",
+      "status": "tested"
+    },
+    {
+      "id": "06-matching",
+      "title": "Matching",
+      "status": "tested"
+    },
+    {
+      "id": "07-flows",
+      "title": "Flows",
+      "status": "tested"
+    },
+    {
+      "id": "08-coloring",
+      "title": "Coloring",
+      "status": "tested"
+    },
+    {
+      "id": "09-planarity",
+      "title": "Planarity",
+      "status": "tested"
+    },
+    {
+      "id": "10-extremal-graphs",
+      "title": "Extremal Graphs",
+      "status": "tested"
+    },
+    {
+      "id": "11-probabilistic-method",
+      "title": "Probabilistic Method",
+      "status": "tested"
+    },
+    {
+      "id": "12-combinatorial-designs",
+      "title": "Combinatorial Designs",
+      "status": "tested"
+    },
+    {
+      "id": "13-algebraic-combinatorics",
+      "title": "Algebraic Combinatorics",
+      "status": "tested"
+    },
+    {
+      "id": "14-graph-theory-combinatorics-synthesis",
+      "title": "Graph Theory Combinatorics Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "tier_b_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Graph Theory and Combinatorics stands alone for its declared syllabus with clean-room prose and exercises."
+}

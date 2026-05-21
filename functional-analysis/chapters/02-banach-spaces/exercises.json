@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:banach-spaces-concept",
+      "difficulty": "routine",
+      "originality_signature": "banach-spaces-concept-original",
+      "solution_anchor": "sol:banach-spaces-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:banach-spaces-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "banach-spaces-synthesis-original",
+      "solution_anchor": "sol:banach-spaces-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:banach-spaces-concept",
+      "exercise_anchor": "exr:banach-spaces-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:banach-spaces-synthesis",
+      "exercise_anchor": "exr:banach-spaces-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

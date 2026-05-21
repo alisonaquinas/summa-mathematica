@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:extremal-graphs-concept",
+      "difficulty": "routine",
+      "originality_signature": "extremal-graphs-concept-original",
+      "solution_anchor": "sol:extremal-graphs-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:extremal-graphs-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "extremal-graphs-synthesis-original",
+      "solution_anchor": "sol:extremal-graphs-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:extremal-graphs-concept",
+      "exercise_anchor": "exr:extremal-graphs-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:extremal-graphs-synthesis",
+      "exercise_anchor": "exr:extremal-graphs-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

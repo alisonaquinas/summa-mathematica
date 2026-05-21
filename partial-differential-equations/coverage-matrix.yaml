@@ -1,0 +1,114 @@
+sources:
+- key: partial-differential-equations-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-first-order-pdes
+  source: partial-differential-equations-repo-derived
+  source_note: Repo-derived source records the teaching intent for First Order Pdes.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-first-order-pdes#def:partial-differential-equations-first-order-pdes
+  - 01-first-order-pdes#thm:partial-differential-equations-first-order-pdes-test
+- id: topic-heat-equation
+  source: partial-differential-equations-repo-derived
+  source_note: Repo-derived source records the teaching intent for Heat Equation.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-heat-equation#def:partial-differential-equations-heat-equation
+  - 02-heat-equation#thm:partial-differential-equations-heat-equation-test
+- id: topic-wave-equation
+  source: partial-differential-equations-repo-derived
+  source_note: Repo-derived source records the teaching intent for Wave Equation.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-wave-equation#def:partial-differential-equations-wave-equation
+  - 03-wave-equation#thm:partial-differential-equations-wave-equation-test
+- id: topic-laplace-equation
+  source: partial-differential-equations-repo-derived
+  source_note: Repo-derived source records the teaching intent for Laplace Equation.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-laplace-equation#def:partial-differential-equations-laplace-equation
+  - 04-laplace-equation#thm:partial-differential-equations-laplace-equation-test
+- id: topic-weak-solutions
+  source: partial-differential-equations-repo-derived
+  source_note: Repo-derived source records the teaching intent for Weak Solutions.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-weak-solutions#def:partial-differential-equations-weak-solutions
+  - 05-weak-solutions#thm:partial-differential-equations-weak-solutions-test
+- id: topic-sobolev-methods
+  source: partial-differential-equations-repo-derived
+  source_note: Repo-derived source records the teaching intent for Sobolev Methods.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-sobolev-methods#def:partial-differential-equations-sobolev-methods
+  - 06-sobolev-methods#thm:partial-differential-equations-sobolev-methods-test
+- id: topic-green-functions
+  source: partial-differential-equations-repo-derived
+  source_note: Repo-derived source records the teaching intent for Green Functions.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-green-functions#def:partial-differential-equations-green-functions
+  - 07-green-functions#thm:partial-differential-equations-green-functions-test
+- id: topic-distributions
+  source: partial-differential-equations-repo-derived
+  source_note: Repo-derived source records the teaching intent for Distributions.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-distributions#def:partial-differential-equations-distributions
+  - 08-distributions#thm:partial-differential-equations-distributions-test
+- id: topic-fourier-methods
+  source: partial-differential-equations-repo-derived
+  source_note: Repo-derived source records the teaching intent for Fourier Methods.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-fourier-methods#def:partial-differential-equations-fourier-methods
+  - 09-fourier-methods#thm:partial-differential-equations-fourier-methods-test
+- id: topic-elliptic-equations
+  source: partial-differential-equations-repo-derived
+  source_note: Repo-derived source records the teaching intent for Elliptic Equations.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 10-elliptic-equations#def:partial-differential-equations-elliptic-equations
+  - 10-elliptic-equations#thm:partial-differential-equations-elliptic-equations-test
+- id: topic-nonlinear-introduction
+  source: partial-differential-equations-repo-derived
+  source_note: Repo-derived source records the teaching intent for Nonlinear Introduction.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 11-nonlinear-introduction#def:partial-differential-equations-nonlinear-introduction
+  - 11-nonlinear-introduction#thm:partial-differential-equations-nonlinear-introduction-test
+- id: topic-partial-differential-equations-synthesis
+  source: partial-differential-equations-repo-derived
+  source_note: Repo-derived source records the teaching intent for Partial Differential
+    Equations Synthesis.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 12-partial-differential-equations-synthesis#def:partial-differential-equations-partial-differential-equations-synthesis
+  - 12-partial-differential-equations-synthesis#thm:partial-differential-equations-partial-differential-equations-synthesis-test

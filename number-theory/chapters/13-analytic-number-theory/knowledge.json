@@ -1,0 +1,19 @@
+{
+  "chapter": "13-analytic-number-theory",
+  "definitions": [
+    {
+      "id": "def:number-theory-analytic-number-theory",
+      "term": "Analytic Number Theory"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:number-theory-analytic-number-theory-test",
+      "term": "Analytic Number Theory Test"
+    }
+  ],
+  "exports": [
+    "def:number-theory-analytic-number-theory",
+    "thm:number-theory-analytic-number-theory-test"
+  ]
+}

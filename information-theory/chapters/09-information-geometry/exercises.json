@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:information-geometry-concept",
+      "difficulty": "routine",
+      "originality_signature": "information-geometry-concept-original",
+      "solution_anchor": "sol:information-geometry-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:information-geometry-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "information-geometry-synthesis-original",
+      "solution_anchor": "sol:information-geometry-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:information-geometry-concept",
+      "exercise_anchor": "exr:information-geometry-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:information-geometry-synthesis",
+      "exercise_anchor": "exr:information-geometry-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

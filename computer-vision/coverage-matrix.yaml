@@ -1,0 +1,132 @@
+sources:
+- key: computer-vision-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-image-formation
+  source: computer-vision-repo-derived
+  source_note: Repo-derived source records the teaching intent for Image Formation.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-image-formation#def:computer-vision-image-formation
+  - 01-image-formation#thm:computer-vision-image-formation-test
+- id: topic-filtering
+  source: computer-vision-repo-derived
+  source_note: Repo-derived source records the teaching intent for Filtering.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-filtering#def:computer-vision-filtering
+  - 02-filtering#thm:computer-vision-filtering-test
+- id: topic-edges-and-corners
+  source: computer-vision-repo-derived
+  source_note: Repo-derived source records the teaching intent for Edges And Corners.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-edges-and-corners#def:computer-vision-edges-and-corners
+  - 03-edges-and-corners#thm:computer-vision-edges-and-corners-test
+- id: topic-feature-descriptors
+  source: computer-vision-repo-derived
+  source_note: Repo-derived source records the teaching intent for Feature Descriptors.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-feature-descriptors#def:computer-vision-feature-descriptors
+  - 04-feature-descriptors#thm:computer-vision-feature-descriptors-test
+- id: topic-geometry-and-calibration
+  source: computer-vision-repo-derived
+  source_note: Repo-derived source records the teaching intent for Geometry And Calibration.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-geometry-and-calibration#def:computer-vision-geometry-and-calibration
+  - 05-geometry-and-calibration#thm:computer-vision-geometry-and-calibration-test
+- id: topic-stereo
+  source: computer-vision-repo-derived
+  source_note: Repo-derived source records the teaching intent for Stereo.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-stereo#def:computer-vision-stereo
+  - 06-stereo#thm:computer-vision-stereo-test
+- id: topic-motion
+  source: computer-vision-repo-derived
+  source_note: Repo-derived source records the teaching intent for Motion.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-motion#def:computer-vision-motion
+  - 07-motion#thm:computer-vision-motion-test
+- id: topic-segmentation
+  source: computer-vision-repo-derived
+  source_note: Repo-derived source records the teaching intent for Segmentation.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-segmentation#def:computer-vision-segmentation
+  - 08-segmentation#thm:computer-vision-segmentation-test
+- id: topic-object-recognition
+  source: computer-vision-repo-derived
+  source_note: Repo-derived source records the teaching intent for Object Recognition.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-object-recognition#def:computer-vision-object-recognition
+  - 09-object-recognition#thm:computer-vision-object-recognition-test
+- id: topic-deep-vision
+  source: computer-vision-repo-derived
+  source_note: Repo-derived source records the teaching intent for Deep Vision.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 10-deep-vision#def:computer-vision-deep-vision
+  - 10-deep-vision#thm:computer-vision-deep-vision-test
+- id: topic-detection
+  source: computer-vision-repo-derived
+  source_note: Repo-derived source records the teaching intent for Detection.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 11-detection#def:computer-vision-detection
+  - 11-detection#thm:computer-vision-detection-test
+- id: topic-tracking
+  source: computer-vision-repo-derived
+  source_note: Repo-derived source records the teaching intent for Tracking.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 12-tracking#def:computer-vision-tracking
+  - 12-tracking#thm:computer-vision-tracking-test
+- id: topic-reconstruction
+  source: computer-vision-repo-derived
+  source_note: Repo-derived source records the teaching intent for Reconstruction.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 13-reconstruction#def:computer-vision-reconstruction
+  - 13-reconstruction#thm:computer-vision-reconstruction-test
+- id: topic-computer-vision-synthesis
+  source: computer-vision-repo-derived
+  source_note: Repo-derived source records the teaching intent for Computer Vision
+    Synthesis.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 14-computer-vision-synthesis#def:computer-vision-computer-vision-synthesis
+  - 14-computer-vision-synthesis#thm:computer-vision-computer-vision-synthesis-test

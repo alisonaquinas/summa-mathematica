@@ -1,0 +1,19 @@
+{
+  "chapter": "09-p-adic-numbers",
+  "definitions": [
+    {
+      "id": "def:number-theory-p-adic-numbers",
+      "term": "P Adic Numbers"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:number-theory-p-adic-numbers-test",
+      "term": "P Adic Numbers Test"
+    }
+  ],
+  "exports": [
+    "def:number-theory-p-adic-numbers",
+    "thm:number-theory-p-adic-numbers-test"
+  ]
+}

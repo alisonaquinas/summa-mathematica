@@ -1,0 +1,19 @@
+{
+  "chapter": "09-object-recognition",
+  "definitions": [
+    {
+      "id": "def:computer-vision-object-recognition",
+      "term": "Object Recognition"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:computer-vision-object-recognition-test",
+      "term": "Object Recognition Test"
+    }
+  ],
+  "exports": [
+    "def:computer-vision-object-recognition",
+    "thm:computer-vision-object-recognition-test"
+  ]
+}

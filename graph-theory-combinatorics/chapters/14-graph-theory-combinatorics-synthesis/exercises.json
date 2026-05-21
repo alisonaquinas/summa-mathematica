@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:graph-theory-combinatorics-synthesis-concept",
+      "difficulty": "routine",
+      "originality_signature": "graph-theory-combinatorics-synthesis-concept-original",
+      "solution_anchor": "sol:graph-theory-combinatorics-synthesis-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:graph-theory-combinatorics-synthesis-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "graph-theory-combinatorics-synthesis-synthesis-original",
+      "solution_anchor": "sol:graph-theory-combinatorics-synthesis-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:graph-theory-combinatorics-synthesis-concept",
+      "exercise_anchor": "exr:graph-theory-combinatorics-synthesis-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:graph-theory-combinatorics-synthesis-synthesis",
+      "exercise_anchor": "exr:graph-theory-combinatorics-synthesis-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

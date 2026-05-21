@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:continued-fractions-concept",
+      "difficulty": "routine",
+      "originality_signature": "continued-fractions-concept-original",
+      "solution_anchor": "sol:continued-fractions-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:continued-fractions-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "continued-fractions-synthesis-original",
+      "solution_anchor": "sol:continued-fractions-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:continued-fractions-concept",
+      "exercise_anchor": "exr:continued-fractions-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:continued-fractions-synthesis",
+      "exercise_anchor": "exr:continued-fractions-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

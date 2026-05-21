@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:detection-concept",
+      "difficulty": "routine",
+      "originality_signature": "detection-concept-original",
+      "solution_anchor": "sol:detection-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:detection-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "detection-synthesis-original",
+      "solution_anchor": "sol:detection-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:detection-concept",
+      "exercise_anchor": "exr:detection-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:detection-synthesis",
+      "exercise_anchor": "exr:detection-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

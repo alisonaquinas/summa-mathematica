@@ -1,0 +1,12 @@
+partial-differential-equations-repo-derived:
+  title: Partial Differential Equations Repo-Derived Source Notes
+  author: math-student-skills maintainers
+  year: 2026
+  url: https://example.test/math-student-skills/partial-differential-equations-repo-derived
+  manifest: source-pdf-manifest
+  key: partial-differential-equations-repo-derived
+  source_role: conceptual-spine
+  rights_class: repo-derived
+  license: repository-owned
+  access_date: '2026-05-21'
+  note: Repository-owned clean-room source notes.

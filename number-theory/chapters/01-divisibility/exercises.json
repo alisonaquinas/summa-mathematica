@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:divisibility-concept",
+      "difficulty": "routine",
+      "originality_signature": "divisibility-concept-original",
+      "solution_anchor": "sol:divisibility-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:divisibility-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "divisibility-synthesis-original",
+      "solution_anchor": "sol:divisibility-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:divisibility-concept",
+      "exercise_anchor": "exr:divisibility-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:divisibility-synthesis",
+      "exercise_anchor": "exr:divisibility-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

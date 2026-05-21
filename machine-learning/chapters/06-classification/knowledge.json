@@ -1,0 +1,19 @@
+{
+  "chapter": "06-classification",
+  "definitions": [
+    {
+      "id": "def:machine-learning-classification",
+      "term": "Classification"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:machine-learning-classification-test",
+      "term": "Classification Test"
+    }
+  ],
+  "exports": [
+    "def:machine-learning-classification",
+    "thm:machine-learning-classification-test"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:hilbert-transform-concept",
+      "difficulty": "routine",
+      "originality_signature": "hilbert-transform-concept-original",
+      "solution_anchor": "sol:hilbert-transform-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:hilbert-transform-synthesis",
+      "difficulty": "medium",
+      "originality_signature": "hilbert-transform-synthesis-original",
+      "solution_anchor": "sol:hilbert-transform-synthesis"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:hilbert-transform-concept",
+      "exercise_anchor": "exr:hilbert-transform-concept",
+      "solution": "Name the central object and state the condition it must satisfy."
+    },
+    {
+      "anchor": "sol:hilbert-transform-synthesis",
+      "exercise_anchor": "exr:hilbert-transform-synthesis",
+      "solution": "Combine the definition with the chapter test, then verify the result."
+    }
+  ]
+}

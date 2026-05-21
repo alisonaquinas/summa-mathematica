@@ -1,0 +1,19 @@
+{
+  "chapter": "02-fourier-transform",
+  "definitions": [
+    {
+      "id": "def:harmonic-analysis-fourier-transform",
+      "term": "Fourier Transform"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:harmonic-analysis-fourier-transform-test",
+      "term": "Fourier Transform Test"
+    }
+  ],
+  "exports": [
+    "def:harmonic-analysis-fourier-transform",
+    "thm:harmonic-analysis-fourier-transform-test"
+  ]
+}

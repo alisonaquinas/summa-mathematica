@@ -1,0 +1,14 @@
+{
+  "chapter": "03-functions-and-relations",
+  "definitions": [
+    {"id": "def:function", "term": "function"},
+    {"id": "def:image", "term": "image"},
+    {"id": "def:relation", "term": "relation"}
+  ],
+  "theorems": [],
+  "exports": [
+    "def:function",
+    "def:image",
+    "def:relation"
+  ]
+}

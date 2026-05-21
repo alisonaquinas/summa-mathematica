@@ -1,0 +1,12 @@
+{
+  "book": "proof-and-sets",
+  "exports": [
+    {"anchor": "def:statement", "chapter": "01-mathematical-speech", "kind": "definition"},
+    {"anchor": "def:quantifier-scope", "chapter": "01-mathematical-speech", "kind": "definition"},
+    {"anchor": "prop:implication-test", "chapter": "01-mathematical-speech", "kind": "proposition"},
+    {"anchor": "def:set", "chapter": "02-sets-and-membership", "kind": "definition"},
+    {"anchor": "thm:set-equality-test", "chapter": "02-sets-and-membership", "kind": "theorem"},
+    {"anchor": "def:function", "chapter": "03-functions-and-relations", "kind": "definition"},
+    {"anchor": "def:relation", "chapter": "03-functions-and-relations", "kind": "definition"}
+  ]
+}

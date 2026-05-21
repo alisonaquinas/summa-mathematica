@@ -1,0 +1,3 @@
+reviewed: true
+reviewer: phase-7-pilot
+note: Tier-B warnings from missing restricted-source cache are accepted because restricted sources are boundary-check only; chapter examples are repo-authored.

@@ -1,0 +1,30 @@
+{
+  "exercises": [
+    {
+      "type": "membership-test",
+      "anchor": "exr:set-multiples",
+      "difficulty": "routine",
+      "originality_signature": "phase7-set-multiples-original",
+      "solution_anchor": "sol:set-multiples"
+    },
+    {
+      "type": "proof",
+      "anchor": "exr:set-equality-two-inclusions",
+      "difficulty": "medium",
+      "originality_signature": "phase7-set-equality-original",
+      "solution_anchor": "sol:set-equality-two-inclusions"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:set-multiples",
+      "exercise_anchor": "exr:set-multiples",
+      "solution": "Apply the membership rule separately to each candidate element."
+    },
+    {
+      "anchor": "sol:set-equality-two-inclusions",
+      "exercise_anchor": "exr:set-equality-two-inclusions",
+      "solution": "Prove the first set is contained in the second, then reverse the containment."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "chapter": "02-sets-and-membership",
+  "definitions": [
+    {"id": "def:set", "term": "set"},
+    {"id": "def:subset", "term": "subset"}
+  ],
+  "theorems": [
+    {"id": "thm:set-equality-test", "term": "set equality test"}
+  ],
+  "exports": [
+    "def:set",
+    "def:subset",
+    "thm:set-equality-test"
+  ]
+}

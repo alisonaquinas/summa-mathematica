@@ -19,6 +19,6 @@ This directory hosts standalone, LLM-consumable mathematics textbooks. Each book
 
 ## See also
 
-- [Spec](../docs/superpowers/specs/2026-04-26-summa-mathematica-textbook-authoring-design.md)
+- [Spec](../obsidian-llm-wiki/superpowers/specs/2026-04-26-summa-mathematica-textbook-authoring-design.md)
 - [Authoring guide](../docs/summa-textbook-authoring-guide.md)
 - [Root AGENTS.md](../AGENTS.md)

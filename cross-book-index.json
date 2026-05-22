@@ -2302,16 +2302,6 @@
       ]
     },
     {
-      "slug": "phase6-smoke",
-      "exports": [
-        {
-          "anchor": "def:statement",
-          "chapter": "01-purpose",
-          "kind": "definition"
-        }
-      ]
-    },
-    {
       "slug": "probability-statistics",
       "exports": [
         {

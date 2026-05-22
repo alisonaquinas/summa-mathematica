@@ -1,8 +1,8 @@
 computer-vision-repo-derived:
   title: Computer Vision Repo-Derived Source Notes
-  author: math-student-skills maintainers
+  author: Summa Mathematica maintainers
   year: 2026
-  url: https://example.test/math-student-skills/computer-vision-repo-derived
+  url: https://example.test/summa-mathematica/computer-vision-repo-derived
   manifest: source-pdf-manifest
   key: computer-vision-repo-derived
   source_role: conceptual-spine

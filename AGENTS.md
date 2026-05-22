@@ -17,8 +17,7 @@ This directory hosts standalone, LLM-consumable mathematics textbooks. Each book
 - every chapter advances through the status pipeline (`planned → outlined → drafting → drafted → originality-checked → proofread → tested → published`); no skipping
 - `cross-book-index.json` is generated, never hand-edited
 
-## See also
+## Boundary
 
-- [Spec](../obsidian-llm-wiki/superpowers/specs/2026-04-26-summa-mathematica-textbook-authoring-design.md)
-- [Authoring guide](../docs/summa-textbook-authoring-guide.md)
-- [Root AGENTS.md](../AGENTS.md)
+This nested repository must remain standalone. Do not add references to parent
+repository paths, including parent documentation, planning files, or wiki pages.

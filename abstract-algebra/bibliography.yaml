@@ -1,8 +1,8 @@
 abstract-algebra-repo-derived:
   title: Abstract Algebra Repo-Derived Source Notes
-  author: math-student-skills maintainers
+  author: Summa Mathematica maintainers
   year: 2026
-  url: https://example.test/math-student-skills/abstract-algebra-repo-derived
+  url: https://example.test/summa-mathematica/abstract-algebra-repo-derived
   manifest: source-pdf-manifest
   key: abstract-algebra-repo-derived
   source_role: conceptual-spine

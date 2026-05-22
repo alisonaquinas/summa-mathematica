@@ -1,8 +1,8 @@
 graph-theory-combinatorics-repo-derived:
   title: Graph Theory and Combinatorics Repo-Derived Source Notes
-  author: math-student-skills maintainers
+  author: Summa Mathematica maintainers
   year: 2026
-  url: https://example.test/math-student-skills/graph-theory-combinatorics-repo-derived
+  url: https://example.test/summa-mathematica/graph-theory-combinatorics-repo-derived
   manifest: source-pdf-manifest
   key: graph-theory-combinatorics-repo-derived
   source_role: conceptual-spine

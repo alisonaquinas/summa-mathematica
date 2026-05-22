@@ -1,8 +1,8 @@
 functional-analysis-repo-derived:
   title: Functional Analysis Repo-Derived Source Notes
-  author: math-student-skills maintainers
+  author: Summa Mathematica maintainers
   year: 2026
-  url: https://example.test/math-student-skills/functional-analysis-repo-derived
+  url: https://example.test/summa-mathematica/functional-analysis-repo-derived
   manifest: source-pdf-manifest
   key: functional-analysis-repo-derived
   source_role: conceptual-spine

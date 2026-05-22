@@ -1,8 +1,8 @@
 differential-equations-repo-derived:
   title: Differential Equations Repo-Derived Source Notes
-  author: math-student-skills maintainers
+  author: Summa Mathematica maintainers
   year: 2026
-  url: https://example.test/math-student-skills/differential-equations-repo-derived
+  url: https://example.test/summa-mathematica/differential-equations-repo-derived
   manifest: source-pdf-manifest
   key: differential-equations-repo-derived
   source_role: conceptual-spine

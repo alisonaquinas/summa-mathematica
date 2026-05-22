@@ -1,8 +1,8 @@
 complex-analysis-repo-derived:
   title: Complex Analysis Repo-Derived Source Notes
-  author: math-student-skills maintainers
+  author: Summa Mathematica maintainers
   year: 2026
-  url: https://example.test/math-student-skills/complex-analysis-repo-derived
+  url: https://example.test/summa-mathematica/complex-analysis-repo-derived
   manifest: source-pdf-manifest
   key: complex-analysis-repo-derived
   source_role: conceptual-spine

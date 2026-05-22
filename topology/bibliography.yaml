@@ -1,8 +1,8 @@
 topology-repo-derived:
   title: Topology Repo-Derived Source Notes
-  author: math-student-skills maintainers
+  author: Summa Mathematica maintainers
   year: 2026
-  url: https://example.test/math-student-skills/topology-repo-derived
+  url: https://example.test/summa-mathematica/topology-repo-derived
   manifest: source-pdf-manifest
   key: topology-repo-derived
   source_role: conceptual-spine

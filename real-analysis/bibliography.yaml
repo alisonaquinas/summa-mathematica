@@ -1,8 +1,8 @@
 real-analysis-repo-derived:
   title: Real Analysis Repo-Derived Source Notes
-  author: math-student-skills maintainers
+  author: Summa Mathematica maintainers
   year: 2026
-  url: https://example.test/math-student-skills/real-analysis-repo-derived
+  url: https://example.test/summa-mathematica/real-analysis-repo-derived
   manifest: source-pdf-manifest
   key: real-analysis-repo-derived
   source_role: conceptual-spine

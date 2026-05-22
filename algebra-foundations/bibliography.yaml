@@ -1,8 +1,8 @@
 algebra-foundations-repo-derived:
   title: Algebra Foundations Repo-Derived Source Notes
-  author: math-student-skills maintainers
+  author: Summa Mathematica maintainers
   year: 2026
-  url: https://example.test/math-student-skills/algebra-foundations-repo-derived
+  url: https://example.test/summa-mathematica/algebra-foundations-repo-derived
   manifest: source-pdf-manifest
   key: algebra-foundations-repo-derived
   source_role: conceptual-spine

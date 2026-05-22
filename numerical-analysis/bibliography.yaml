@@ -1,8 +1,8 @@
 numerical-analysis-repo-derived:
   title: Numerical Analysis Repo-Derived Source Notes
-  author: math-student-skills maintainers
+  author: Summa Mathematica maintainers
   year: 2026
-  url: https://example.test/math-student-skills/numerical-analysis-repo-derived
+  url: https://example.test/summa-mathematica/numerical-analysis-repo-derived
   manifest: source-pdf-manifest
   key: numerical-analysis-repo-derived
   source_role: conceptual-spine

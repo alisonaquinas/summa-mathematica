@@ -12,7 +12,7 @@
 ```
 # Book manifest validation
 
-- book: C:\Users\aaqui\math-student-skills\summa-mathematica\topology
+- book: topology
 - issues: 0
 
 All checks passed.
@@ -28,7 +28,7 @@ lint_cross_refs: all checks passed
 
 ```
 # build_figures
-- book: C:\Users\aaqui\math-student-skills\summa-mathematica\topology
+- book: topology
 - mode: check
 
 
@@ -46,7 +46,7 @@ LaTeX balance: OK
 ```
 # Coverage matrix validation
 
-- book: C:\Users\aaqui\math-student-skills\summa-mathematica\topology
+- book: topology
 - issues: 0
 
 All checks passed.
@@ -57,7 +57,7 @@ All checks passed.
 ```
 # Exercise validation
 
-- book: C:\Users\aaqui\math-student-skills\summa-mathematica\topology
+- book: topology
 - issues: 0
 
 All checks passed.
@@ -114,7 +114,7 @@ WARNING: no source-notes file found for family 'summa-topology' (expected summa-
 ```
 # Aquinas style validation
 
-- book: C:\Users\aaqui\math-student-skills\summa-mathematica\topology
+- book: topology
 - issues: 0
 
 All checks passed.

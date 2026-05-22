@@ -1,8 +1,8 @@
 calculus-sequence-repo-derived:
   title: 'Calculus: Single and Multivariable Repo-Derived Source Notes'
-  author: math-student-skills maintainers
+  author: Summa Mathematica maintainers
   year: 2026
-  url: https://example.test/math-student-skills/calculus-sequence-repo-derived
+  url: https://example.test/summa-mathematica/calculus-sequence-repo-derived
   manifest: source-pdf-manifest
   key: calculus-sequence-repo-derived
   source_role: conceptual-spine

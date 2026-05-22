@@ -1,8 +1,8 @@
 machine-learning-repo-derived:
   title: Machine Learning Repo-Derived Source Notes
-  author: math-student-skills maintainers
+  author: Summa Mathematica maintainers
   year: 2026
-  url: https://example.test/math-student-skills/machine-learning-repo-derived
+  url: https://example.test/summa-mathematica/machine-learning-repo-derived
   manifest: source-pdf-manifest
   key: machine-learning-repo-derived
   source_role: conceptual-spine

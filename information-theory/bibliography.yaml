@@ -1,8 +1,8 @@
 information-theory-repo-derived:
   title: Information Theory Repo-Derived Source Notes
-  author: math-student-skills maintainers
+  author: Summa Mathematica maintainers
   year: 2026
-  url: https://example.test/math-student-skills/information-theory-repo-derived
+  url: https://example.test/summa-mathematica/information-theory-repo-derived
   manifest: source-pdf-manifest
   key: information-theory-repo-derived
   source_role: conceptual-spine

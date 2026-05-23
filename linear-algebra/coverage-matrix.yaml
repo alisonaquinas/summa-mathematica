@@ -24,13 +24,16 @@ topics:
   - 02-systems-and-elimination#thm:linear-algebra-systems-and-elimination-test
 - id: topic-matrix-algebra
   source: linear-algebra-repo-derived
-  source_note: Repo-derived source records the teaching intent for Matrix Algebra.
+  source_note: Repo-derived source records matrix sizes, conformable operations,
+    matrix-vector products, matrix multiplication as composition, identity and
+    zero matrices, inverses, algebraic laws, and noncommutativity for Matrix
+    Algebra.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
   - 03-matrix-algebra#def:linear-algebra-matrix-algebra
-  - 03-matrix-algebra#thm:linear-algebra-matrix-algebra-test
+  - 03-matrix-algebra#thm:matrix-algebra-laws
 - id: topic-linear-transformations
   source: linear-algebra-repo-derived
   source_note: Repo-derived source records the teaching intent for Linear Transformations.

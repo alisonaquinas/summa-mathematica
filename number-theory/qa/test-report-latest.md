@@ -1,6 +1,6 @@
 # Book test report — `number-theory`
 
-**Generated:** 2026-05-21T02:41:04+00:00
+**Generated:** 2026-05-23T23:15:09+00:00
 
 ## Gate A (build/render)
 
@@ -12,7 +12,7 @@
 ```
 # Book manifest validation
 
-- book: number-theory
+- book: C:\Users\aaqui\math-student-skills\summa-mathematica\number-theory
 - issues: 0
 
 All checks passed.
@@ -28,7 +28,7 @@ lint_cross_refs: all checks passed
 
 ```
 # build_figures
-- book: number-theory
+- book: C:\Users\aaqui\math-student-skills\summa-mathematica\number-theory
 - mode: check
 
 
@@ -46,7 +46,7 @@ LaTeX balance: OK
 ```
 # Coverage matrix validation
 
-- book: number-theory
+- book: C:\Users\aaqui\math-student-skills\summa-mathematica\number-theory
 - issues: 0
 
 All checks passed.
@@ -57,7 +57,7 @@ All checks passed.
 ```
 # Exercise validation
 
-- book: number-theory
+- book: C:\Users\aaqui\math-student-skills\summa-mathematica\number-theory
 - issues: 0
 
 All checks passed.
@@ -114,7 +114,7 @@ WARNING: no source-notes file found for family 'summa-number-theory' (expected s
 ```
 # Aquinas style validation
 
-- book: number-theory
+- book: C:\Users\aaqui\math-student-skills\summa-mathematica\number-theory
 - issues: 0
 
 All checks passed.

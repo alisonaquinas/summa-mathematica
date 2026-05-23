@@ -4,16 +4,87 @@
     {
       "id": "def:number-theory-divisibility",
       "term": "Divisibility"
+    },
+    {
+      "id": "def:number-theory-divides",
+      "term": "Divides relation",
+      "deps": [
+        "def:number-theory-divisibility"
+      ]
+    },
+    {
+      "id": "def:number-theory-gcd",
+      "term": "Greatest common divisor",
+      "deps": [
+        "def:number-theory-divisibility"
+      ]
+    },
+    {
+      "id": "def:number-theory-coprime",
+      "term": "Coprime integers",
+      "deps": [
+        "def:number-theory-gcd"
+      ]
+    },
+    {
+      "id": "def:number-theory-prime",
+      "term": "Prime integer",
+      "deps": [
+        "def:number-theory-divisibility"
+      ]
+    },
+    {
+      "id": "def:number-theory-lcm",
+      "term": "Least common multiple",
+      "deps": [
+        "def:number-theory-divisibility",
+        "def:number-theory-gcd"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:number-theory-divisibility-test",
-      "term": "Divisibility Test"
+      "term": "Divisibility certificate test",
+      "deps": [
+        "def:number-theory-divisibility",
+        "def:number-theory-gcd",
+        "def:number-theory-lcm"
+      ]
+    },
+    {
+      "id": "thm:number-theory-euclidean-algorithm",
+      "term": "Euclidean algorithm",
+      "deps": [
+        "def:number-theory-gcd"
+      ]
+    },
+    {
+      "id": "thm:number-theory-bezout",
+      "term": "Bezout identity",
+      "deps": [
+        "thm:number-theory-euclidean-algorithm"
+      ]
+    },
+    {
+      "id": "thm:number-theory-euclid-lemma",
+      "term": "Euclid's lemma",
+      "deps": [
+        "def:number-theory-prime",
+        "thm:number-theory-bezout"
+      ]
     }
   ],
   "exports": [
     "def:number-theory-divisibility",
-    "thm:number-theory-divisibility-test"
+    "def:number-theory-divides",
+    "def:number-theory-gcd",
+    "def:number-theory-coprime",
+    "def:number-theory-prime",
+    "def:number-theory-lcm",
+    "thm:number-theory-divisibility-test",
+    "thm:number-theory-euclidean-algorithm",
+    "thm:number-theory-bezout",
+    "thm:number-theory-euclid-lemma"
   ]
 }

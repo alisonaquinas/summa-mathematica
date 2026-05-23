@@ -5,13 +5,18 @@ sources:
 topics:
 - id: topic-divisibility
   source: number-theory-repo-derived
-  source_note: Repo-derived source records the teaching intent for Divisibility.
+  source_note: Repo-derived source records the teaching intent for divisibility as the first Number Theory topic; chapter remediation expands it into definitions, sign conventions, gcd/lcm, Euclid, Bezout, prime divisibility, coprimality, worked examples, and proof exercises.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
   - 01-divisibility#def:number-theory-divisibility
+  - 01-divisibility#def:number-theory-gcd
+  - 01-divisibility#def:number-theory-lcm
   - 01-divisibility#thm:number-theory-divisibility-test
+  - 01-divisibility#thm:number-theory-euclidean-algorithm
+  - 01-divisibility#thm:number-theory-bezout
+  - 01-divisibility#thm:number-theory-euclid-lemma
 - id: topic-congruences
   source: number-theory-repo-derived
   source_note: Repo-derived source records the teaching intent for Congruences.

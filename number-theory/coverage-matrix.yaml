@@ -28,12 +28,19 @@ topics:
   - 02-congruences#thm:number-theory-congruences-test
 - id: topic-primes
   source: number-theory-repo-derived
-  source_note: Repo-derived source records the teaching intent for Primes.
+  source_note: Repo-derived source records the teaching intent for Primes; chapter remediation expands it into prime/composite definitions, prime divisor existence, Euclid infinitude, prime factorization, the fundamental theorem of arithmetic, gcd/lcm by prime exponents, basic prime-distribution orientation, factoring examples, and proof exercises.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 03-primes#def:number-theory-primes
+  - 03-primes#def:number-theory-prime
+  - 03-primes#def:number-theory-composite
+  - 03-primes#def:number-theory-prime-factorization
+  - 03-primes#def:number-theory-prime-counting-function
+  - 03-primes#thm:number-theory-prime-divisor-exists
+  - 03-primes#thm:number-theory-infinitely-many-primes
+  - 03-primes#thm:number-theory-fundamental-theorem-arithmetic
+  - 03-primes#thm:number-theory-gcd-lcm-prime-exponents
   - 03-primes#thm:number-theory-primes-test
 - id: topic-multiplicative-functions
   source: number-theory-repo-derived

@@ -2,18 +2,78 @@
   "chapter": "03-primes",
   "definitions": [
     {
-      "id": "def:number-theory-primes",
-      "term": "Primes"
+      "id": "def:number-theory-prime",
+      "deps": [
+        "def:number-theory-divisibility"
+      ]
+    },
+    {
+      "id": "def:number-theory-composite",
+      "deps": [
+        "def:number-theory-prime"
+      ]
+    },
+    {
+      "id": "def:number-theory-prime-factorization",
+      "deps": [
+        "def:number-theory-prime"
+      ]
+    },
+    {
+      "id": "def:number-theory-prime-counting-function",
+      "deps": [
+        "def:number-theory-prime"
+      ]
     }
   ],
   "theorems": [
     {
+      "id": "thm:number-theory-prime-divisor-exists",
+      "deps": [
+        "def:number-theory-prime",
+        "def:number-theory-composite"
+      ]
+    },
+    {
+      "id": "thm:number-theory-infinitely-many-primes",
+      "deps": [
+        "thm:number-theory-prime-divisor-exists",
+        "def:number-theory-divisibility"
+      ]
+    },
+    {
+      "id": "thm:number-theory-fundamental-theorem-arithmetic",
+      "deps": [
+        "thm:number-theory-prime-divisor-exists",
+        "thm:number-theory-euclid-lemma"
+      ]
+    },
+    {
+      "id": "thm:number-theory-gcd-lcm-prime-exponents",
+      "deps": [
+        "thm:number-theory-fundamental-theorem-arithmetic",
+        "def:number-theory-gcd",
+        "def:number-theory-lcm"
+      ]
+    },
+    {
       "id": "thm:number-theory-primes-test",
-      "term": "Primes Test"
+      "deps": [
+        "def:number-theory-prime",
+        "thm:number-theory-infinitely-many-primes",
+        "thm:number-theory-fundamental-theorem-arithmetic"
+      ]
     }
   ],
   "exports": [
-    "def:number-theory-primes",
+    "def:number-theory-prime",
+    "def:number-theory-composite",
+    "def:number-theory-prime-factorization",
+    "def:number-theory-prime-counting-function",
+    "thm:number-theory-prime-divisor-exists",
+    "thm:number-theory-infinitely-many-primes",
+    "thm:number-theory-fundamental-theorem-arithmetic",
+    "thm:number-theory-gcd-lcm-prime-exponents",
     "thm:number-theory-primes-test"
   ]
 }

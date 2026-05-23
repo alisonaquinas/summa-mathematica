@@ -1,14 +1,26 @@
 [
   {
-    "id": "ex:change-and-limits-check",
-    "problem": "Check a constructed change-and-limits response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:limit-hole-three-views",
+    "problem": "Evaluate `lim_{x -> 2} (x^2-4)/(x-2)`.",
+    "setup": "Use the expression only for `x != 2`; the target input is excluded\nfrom the limit test.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Numerical evidence: at `x=1.9,1.99,2.01,2.1`, the outputs are",
+      "Graphical evidence: the graph follows the line `y=x+2` except for a hole",
+      "Algebraic evidence: for `x != 2`,"
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The limit is `4`. The original function may still be undefined\nat `x=2`; the limit records nearby behavior.",
+    "check": "The answer reports nearby behavior and does not assign a value to\nthe original expression at `x=2`."
+  },
+  {
+    "id": "ex:one-sided-jump-failure",
+    "problem": "Let `p(x)=x+1` for `x<1`, and `p(x)=4-x` for `x>=1`. Decide\nwhether `lim_{x -> 1} p(x)` exists.",
+    "setup": "The left side and right side use different formulas near `x=1`.",
+    "steps": [
+      "Compute the left-hand limit from `p(x)=x+1`.",
+      "Compute the right-hand limit from `p(x)=4-x`.",
+      "Compare the one-sided limits."
+    ],
+    "answer": "The left-hand limit is `2`; the right-hand limit is `3`. Since\nthe one-sided limits disagree, the two-sided limit does not exist.",
+    "check": "A two-sided finite limit requires both one-sided limits to exist\nand equal the same number."
   }
 ]

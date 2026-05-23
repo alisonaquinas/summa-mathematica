@@ -2,18 +2,58 @@
   "chapter": "01-change-and-limits",
   "definitions": [
     {
-      "id": "def:calculus-sequence-change-and-limits",
-      "term": "Change And Limits"
+      "id": "def:calculus-sequence-average-rate-of-change",
+      "deps": []
+    },
+    {
+      "id": "def:calculus-sequence-limit",
+      "deps": [
+        "def:calculus-sequence-average-rate-of-change"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-removable-hole",
+      "deps": [
+        "def:calculus-sequence-limit"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-one-sided-limit",
+      "deps": [
+        "def:calculus-sequence-limit"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-infinite-limit",
+      "deps": [
+        "def:calculus-sequence-limit"
+      ]
     }
   ],
   "theorems": [
     {
+      "id": "thm:calculus-sequence-one-sided-test",
+      "deps": [
+        "def:calculus-sequence-one-sided-limit",
+        "def:calculus-sequence-limit"
+      ]
+    },
+    {
       "id": "thm:calculus-sequence-change-and-limits-test",
-      "term": "Change And Limits Test"
+      "deps": [
+        "def:calculus-sequence-average-rate-of-change",
+        "def:calculus-sequence-limit",
+        "thm:calculus-sequence-one-sided-test"
+      ]
     }
   ],
   "exports": [
-    "def:calculus-sequence-change-and-limits",
+    "def:calculus-sequence-average-rate-of-change",
+    "def:calculus-sequence-limit",
+    "def:calculus-sequence-one-sided-limit",
+    "def:calculus-sequence-infinite-limit",
+    "def:calculus-sequence-removable-hole",
+    "thm:calculus-sequence-one-sided-test",
     "thm:calculus-sequence-change-and-limits-test"
   ]
 }

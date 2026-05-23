@@ -1,30 +1,84 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:change-and-limits-concept",
+      "type": "routine",
+      "anchor": "exr:average-rate-quadratic",
       "difficulty": "routine",
-      "originality_signature": "change-and-limits-concept-original",
-      "solution_anchor": "sol:change-and-limits-concept"
+      "originality_signature": "average-rate-change-quadratic-1-4-original",
+      "solution_anchor": "sol:average-rate-quadratic",
+      "prompt": "For f(x)=x^2-3x, compute the average rate of change on [1,4]."
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:limit-factor-hole",
+      "difficulty": "routine",
+      "originality_signature": "factor-hole-limit-x2-minus-9-original",
+      "solution_anchor": "sol:limit-factor-hole",
+      "prompt": "Evaluate lim_{x -> 3} (x^2-9)/(x-3), and state why substitution is not the first step."
+    },
+    {
+      "type": "concept-check",
+      "anchor": "exr:function-value-vs-limit",
+      "difficulty": "medium",
+      "originality_signature": "function-value-vs-limit-piecewise-at-two-original",
+      "solution_anchor": "sol:function-value-vs-limit",
+      "prompt": "Construct a function for which f(2)=10 but lim_{x -> 2} f(x)=5."
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:one-sided-test-explain",
+      "difficulty": "medium",
+      "originality_signature": "one-sided-limit-test-explanation-original",
+      "solution_anchor": "sol:one-sided-test-explain",
+      "prompt": "Explain why equal one-sided limits force the two-sided limit to exist."
     },
     {
       "type": "synthesis",
-      "anchor": "exr:change-and-limits-synthesis",
+      "anchor": "exr:classify-limit-failures",
+      "difficulty": "challenge",
+      "originality_signature": "classify-five-limit-failure-modes-original",
+      "solution_anchor": "sol:classify-limit-failures",
+      "prompt": "Classify the behavior at the target point for (x^2-1)/(x-1) at 1, 1/(x-2)^2 at 2, 1/(x-2) at 2, a jump from -3 to 4 at 0, and sin(1/x) at 0."
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:cancel-at-hole-error",
       "difficulty": "medium",
-      "originality_signature": "change-and-limits-synthesis-original",
-      "solution_anchor": "sol:change-and-limits-synthesis"
+      "originality_signature": "diagnose-cancellation-hole-error-original",
+      "solution_anchor": "sol:cancel-at-hole-error",
+      "prompt": "A student says (x^2-4)/(x-2)=x+2, so the original function has value 4 at x=2. Identify the error and repair the statement."
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:change-and-limits-concept",
-      "exercise_anchor": "exr:change-and-limits-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:average-rate-quadratic",
+      "exercise_anchor": "exr:average-rate-quadratic",
+      "solution": "f(4)=16-12=4 and f(1)=1-3=-2, so the average rate is (4-(-2))/(4-1)=6/3=2."
     },
     {
-      "anchor": "sol:change-and-limits-synthesis",
-      "exercise_anchor": "exr:change-and-limits-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:limit-factor-hole",
+      "exercise_anchor": "exr:limit-factor-hole",
+      "solution": "Substitution gives 0/0, which does not define the function value. For x != 3, (x^2-9)/(x-3)=((x-3)(x+3))/(x-3)=x+3, so the limit is 6."
+    },
+    {
+      "anchor": "sol:function-value-vs-limit",
+      "exercise_anchor": "exr:function-value-vs-limit",
+      "solution": "One example is f(x)=5 for x != 2 and f(2)=10. Nearby values are always 5, so the limit is 5, while the assigned value at 2 is 10."
+    },
+    {
+      "anchor": "sol:one-sided-test-explain",
+      "exercise_anchor": "exr:one-sided-test-explain",
+      "solution": "Inputs sufficiently close to the target are either left of the target or right of it. If both sides force outputs near the same L, then every nearby input in the punctured neighborhood also forces outputs near L."
+    },
+    {
+      "anchor": "sol:classify-limit-failures",
+      "exercise_anchor": "exr:classify-limit-failures",
+      "solution": "(x^2-1)/(x-1) has a removable hole at 1 with finite limit 2. 1/(x-2)^2 has positive infinite behavior at 2. 1/(x-2) has signed blow-up at 2. The jump has one-sided limits that disagree. sin(1/x) oscillates and has no limiting value at 0."
+    },
+    {
+      "anchor": "sol:cancel-at-hole-error",
+      "exercise_anchor": "exr:cancel-at-hole-error",
+      "solution": "The cancellation is valid only for x != 2. It proves that the nearby values approach 4, so lim_{x -> 2} (x^2-4)/(x-2)=4, but the original function is undefined at x=2."
     }
   ]
 }

@@ -5,12 +5,15 @@ sources:
 topics:
 - id: topic-change-and-limits
   source: calculus-sequence-repo-derived
-  source_note: Repo-derived source records the teaching intent for Change And Limits.
+  source_note: Repo-derived source records the teaching intent for change, limits, one-sided behavior, infinite limits, and removable holes; OpenStax Calculus Volume 1 Chapter 2 was checked as a boundary source in the chapter source map.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 01-change-and-limits#def:calculus-sequence-change-and-limits
+  - 01-change-and-limits#def:calculus-sequence-limit
+  - 01-change-and-limits#def:calculus-sequence-average-rate-of-change
+  - 01-change-and-limits#def:calculus-sequence-one-sided-limit
+  - 01-change-and-limits#def:calculus-sequence-infinite-limit
   - 01-change-and-limits#thm:calculus-sequence-change-and-limits-test
 - id: topic-continuity
   source: calculus-sequence-repo-derived

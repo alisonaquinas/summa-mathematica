@@ -1,30 +1,71 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:numbers-and-expressions-concept",
+      "type": "routine-evaluation",
+      "anchor": "exr:numbers-expressions-evaluate",
       "difficulty": "routine",
-      "originality_signature": "numbers-and-expressions-concept-original",
-      "solution_anchor": "sol:numbers-and-expressions-concept"
+      "prompt": "Evaluate 6 + 2(5^2 - 13) and name the operation level used at each step.",
+      "originality_signature": "numbers-expressions-evaluate-6-2-5sq-13-original",
+      "solution_anchor": "sol:numbers-expressions-evaluate"
+    },
+    {
+      "type": "conceptual-classification",
+      "anchor": "exr:numbers-expressions-classify",
+      "difficulty": "routine",
+      "prompt": "Classify 0, -18, 7/9, and sqrt(11) by the sharpest real-number class available in the chapter.",
+      "originality_signature": "numbers-expressions-classify-zero-minus18-seven9-sqrt11-original",
+      "solution_anchor": "sol:numbers-expressions-classify"
+    },
+    {
+      "type": "rewrite-justification",
+      "anchor": "exr:numbers-expressions-justify",
+      "difficulty": "medium",
+      "prompt": "Simplify a^4/a^-2 for a != 0, then justify why the nonzero restriction remains part of the answer.",
+      "originality_signature": "numbers-expressions-justify-a4-over-a-neg2-original",
+      "solution_anchor": "sol:numbers-expressions-justify"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:numbers-and-expressions-synthesis",
+      "anchor": "exr:numbers-expressions-synthesis",
       "difficulty": "medium",
-      "originality_signature": "numbers-and-expressions-synthesis-original",
-      "solution_anchor": "sol:numbers-and-expressions-synthesis"
+      "prompt": "A learner is asked to simplify (x+4)/(x^2+4x) and cancels the 4's. Diagnose the error, give the correct prerequisite route, and state the domain restriction.",
+      "originality_signature": "numbers-expressions-synthesis-rational-expression-cancel-error-original",
+      "solution_anchor": "sol:numbers-expressions-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:numbers-expressions-error",
+      "difficulty": "challenge",
+      "prompt": "Explain why sqrt(49)=+-7 is not the correct reading of the radical symbol, then write a related equation whose solutions are -7 and 7.",
+      "originality_signature": "numbers-expressions-error-principal-root-vs-equation-original",
+      "solution_anchor": "sol:numbers-expressions-error"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:numbers-and-expressions-concept",
-      "exercise_anchor": "exr:numbers-and-expressions-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:numbers-expressions-evaluate",
+      "exercise_anchor": "exr:numbers-expressions-evaluate",
+      "solution": "First evaluate the exponent: 5^2=25. Then evaluate the grouping: 25-13=12. Then multiply: 2(12)=24. Then add: 6+24=30. The value is 30."
     },
     {
-      "anchor": "sol:numbers-and-expressions-synthesis",
-      "exercise_anchor": "exr:numbers-and-expressions-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:numbers-expressions-classify",
+      "exercise_anchor": "exr:numbers-expressions-classify",
+      "solution": "0 is whole; -18 is integer; 7/9 is rational; sqrt(11) is irrational. Each also belongs to every larger containing class in the real-number ladder."
+    },
+    {
+      "anchor": "sol:numbers-expressions-justify",
+      "exercise_anchor": "exr:numbers-expressions-justify",
+      "solution": "Using the quotient rule for matching bases, a^4/a^-2 = a^(4-(-2)) = a^6. The condition a != 0 remains because the original expression has a denominator and a negative exponent."
+    },
+    {
+      "anchor": "sol:numbers-expressions-synthesis",
+      "exercise_anchor": "exr:numbers-expressions-synthesis",
+      "solution": "The learner cancelled terms rather than factors. Route first to factoring: x^2+4x=x(x+4), so (x+4)/(x^2+4x)=(x+4)/(x(x+4))=1/x when x != 0 and x != -4. The restrictions come from the original denominator."
+    },
+    {
+      "anchor": "sol:numbers-expressions-error",
+      "exercise_anchor": "exr:numbers-expressions-error",
+      "solution": "The radical symbol asks for the principal square root, so sqrt(49)=7. The equation x^2=49 has two solutions, x=-7 and x=7. The difference is between evaluating an expression and solving an equation."
     }
   ]
 }

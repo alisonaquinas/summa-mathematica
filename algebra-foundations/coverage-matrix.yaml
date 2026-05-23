@@ -5,12 +5,18 @@ sources:
 topics:
 - id: topic-numbers-and-expressions
   source: algebra-foundations-repo-derived
-  source_note: Repo-derived source records the teaching intent for Numbers And Expressions.
+  source_note: Repo-derived source plus documented OpenStax College Algebra Chapter
+    1 notes cover real-number classes, order of operations, expression evaluation,
+    exponent notation, radicals, and prerequisite routing for polynomial and
+    rational-expression work.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
   - 01-numbers-and-expressions#def:algebra-foundations-numbers-and-expressions
+  - 01-numbers-and-expressions#def:real-number-class-ladder
+  - 01-numbers-and-expressions#def:algebraic-expression-foundation
+  - 01-numbers-and-expressions#def:legal-expression-rewrite
   - 01-numbers-and-expressions#thm:algebra-foundations-numbers-and-expressions-test
 - id: topic-linear-equations
   source: algebra-foundations-repo-derived

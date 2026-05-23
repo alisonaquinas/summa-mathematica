@@ -3,17 +3,32 @@
   "definitions": [
     {
       "id": "def:algebra-foundations-numbers-and-expressions",
-      "term": "Numbers And Expressions"
+      "deps": []
+    },
+    {
+      "id": "def:real-number-class-ladder",
+      "deps": []
+    },
+    {
+      "id": "def:algebraic-expression-foundation",
+      "deps": []
+    },
+    {
+      "id": "def:legal-expression-rewrite",
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:algebra-foundations-numbers-and-expressions-test",
-      "term": "Numbers And Expressions Test"
+      "deps": []
     }
   ],
   "exports": [
     "def:algebra-foundations-numbers-and-expressions",
+    "def:real-number-class-ladder",
+    "def:algebraic-expression-foundation",
+    "def:legal-expression-rewrite",
     "thm:algebra-foundations-numbers-and-expressions-test"
   ]
 }

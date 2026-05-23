@@ -1,14 +1,27 @@
 [
   {
     "id": "ex:numbers-and-expressions-check",
-    "problem": "Check a constructed numbers-and-expressions response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "problem": "Classify \\(-\\sqrt{5}\\), then evaluate \\(4+3(2^3-5)\\).",
+    "setup": "The first task is a real-number classification; the second is an\norder-of-operations evaluation.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Since \\(5\\) is not a perfect square, \\(\\sqrt{5}\\) is irrational, and so \\(-\\sqrt{5}\\) is irrational and real.",
+      "Evaluate the exponent first: \\(2^3=8\\).",
+      "Evaluate inside parentheses: \\(8-5=3\\).",
+      "Multiply before adding: \\(3(3)=9\\), then \\(4+9=13\\)."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "\\(-\\sqrt{5}\\) is irrational; the expression has value \\(13\\).",
+    "check": "The classification uses the rational/irrational split inside the\nreal numbers, and the computation follows grouping, exponents,\nmultiplication, then addition."
+  },
+  {
+    "id": "ex:exponent-radical-rewrite",
+    "problem": "Simplify \\(x^{-3}x^5\\) for \\(x\\neq0\\), and rewrite \\(y^{3/2}\\)\nin radical form for \\(y\\ge0\\).",
+    "setup": "The first expression uses matching-base exponent rules; the second\nuses the rational-exponent bridge to radicals.",
+    "steps": [
+      "Combine matching bases: \\(x^{-3}x^5=x^{2}\\).",
+      "Keep the original nonzero restriction because negative exponents occurred.",
+      "Read \\(y^{3/2}\\) as \\((\\sqrt{y})^3\\), equivalently \\(\\sqrt{y^3}\\) for \\(y\\ge0\\)."
+    ],
+    "answer": "The simplified exponential expression is \\(x^2\\) with \\(x\\neq0\\);\nthe radical form is \\((\\sqrt{y})^3\\).",
+    "check": "The exponent rule uses a common base, and the radical rewrite\nkeeps the even-root domain visible."
   }
 ]

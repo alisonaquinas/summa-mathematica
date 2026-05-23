@@ -1,30 +1,71 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:groups-concept",
+      "type": "routine",
+      "anchor": "exr:groups-even-integers",
       "difficulty": "routine",
-      "originality_signature": "groups-concept-original",
-      "solution_anchor": "sol:groups-concept"
+      "originality_signature": "groups-even-integers-additive-order-original",
+      "solution_anchor": "sol:groups-even-integers",
+      "problem": "Decide whether 2Z is a group under addition. Compute the order of 6 if the order exists."
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:groups-rational-integer-contrast",
+      "difficulty": "routine",
+      "originality_signature": "groups-rational-integer-multiplication-contrast-original",
+      "solution_anchor": "sol:groups-rational-integer-contrast",
+      "problem": "Explain why nonzero rational numbers form a group under multiplication, but nonzero integers do not."
+    },
+    {
+      "type": "proof",
+      "anchor": "exr:groups-linear-equation",
+      "difficulty": "medium",
+      "originality_signature": "groups-left-equation-unique-solution-original",
+      "solution_anchor": "sol:groups-linear-equation",
+      "problem": "In a group G, prove that a*x=b has exactly one solution for each fixed a,b in G."
     },
     {
       "type": "synthesis",
-      "anchor": "exr:groups-synthesis",
+      "anchor": "exr:groups-compare-three",
       "difficulty": "medium",
-      "originality_signature": "groups-synthesis-original",
-      "solution_anchor": "sol:groups-synthesis"
+      "originality_signature": "groups-u12-s3-d4-comparison-original",
+      "solution_anchor": "sol:groups-compare-three",
+      "problem": "Compare U(12), S3, and D4 by order, commutativity, and cyclicity."
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:groups-positive-integers-error",
+      "difficulty": "medium",
+      "originality_signature": "groups-positive-integers-addition-error-diagnosis-original",
+      "solution_anchor": "sol:groups-positive-integers-error",
+      "problem": "Diagnose the claim that positive integers form a group under addition because addition is associative and subtraction undoes addition."
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:groups-concept",
-      "exercise_anchor": "exr:groups-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:groups-even-integers",
+      "exercise_anchor": "exr:groups-even-integers",
+      "solution": "2Z is closed under addition, has identity 0, and the inverse of 2k is -2k. Thus it is a group. The element 6 has infinite order because m6=0 in Z only when m=0."
     },
     {
-      "anchor": "sol:groups-synthesis",
-      "exercise_anchor": "exr:groups-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:groups-rational-integer-contrast",
+      "exercise_anchor": "exr:groups-rational-integer-contrast",
+      "solution": "Nonzero rationals are closed under multiplication, have identity 1, and each a has inverse 1/a in the same set. Nonzero integers fail because 2 has inverse 1/2, not an integer."
+    },
+    {
+      "anchor": "sol:groups-linear-equation",
+      "exercise_anchor": "exr:groups-linear-equation",
+      "solution": "The element x=a^{-1}*b solves a*x=b. If y also solves it, then a*y=a*x, so cancellation gives y=x."
+    },
+    {
+      "anchor": "sol:groups-compare-three",
+      "exercise_anchor": "exr:groups-compare-three",
+      "solution": "U(12) has order 4, is abelian, and is not cyclic because every nonidentity element has order 2. S3 has order 6, is nonabelian, and is not cyclic. D4 has order 8, is nonabelian, and is not cyclic."
+    },
+    {
+      "anchor": "sol:groups-positive-integers-error",
+      "exercise_anchor": "exr:groups-positive-integers-error",
+      "solution": "The first failed axiom is identity: 0 is not positive. Inverses also fail because -a is not positive. Repairs include all integers under addition or positive rationals under multiplication."
     }
   ]
 }

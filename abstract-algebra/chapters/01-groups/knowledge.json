@@ -3,17 +3,68 @@
   "definitions": [
     {
       "id": "def:abstract-algebra-groups",
-      "term": "Groups"
+      "term": "Group"
+    },
+    {
+      "id": "def:group-order",
+      "term": "Order of a group"
+    },
+    {
+      "id": "def:element-order",
+      "term": "Order of an element"
+    },
+    {
+      "id": "def:cyclic-group",
+      "term": "Cyclic group"
     }
   ],
   "theorems": [
     {
       "id": "thm:abstract-algebra-groups-test",
-      "term": "Groups Test"
+      "term": "Group verification test"
+    },
+    {
+      "id": "thm:identity-inverse-uniqueness",
+      "term": "Identity and inverse uniqueness"
+    },
+    {
+      "id": "thm:cancellation-laws",
+      "term": "Cancellation laws"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex:additive-residue-groups",
+      "term": "Additive integers and residues"
+    },
+    {
+      "id": "ex:unit-group-u12",
+      "term": "Unit group modulo 12"
+    },
+    {
+      "id": "ex:permutation-s3",
+      "term": "Permutation group S3"
+    },
+    {
+      "id": "ex:dihedral-square",
+      "term": "Dihedral group of the square"
+    },
+    {
+      "id": "ex:matrix-group",
+      "term": "General linear group GL2(R)"
+    },
+    {
+      "id": "ex:group-nonexamples",
+      "term": "Group nonexamples"
     }
   ],
   "exports": [
     "def:abstract-algebra-groups",
-    "thm:abstract-algebra-groups-test"
+    "thm:abstract-algebra-groups-test",
+    "def:group-order",
+    "def:element-order",
+    "def:cyclic-group",
+    "thm:identity-inverse-uniqueness",
+    "thm:cancellation-laws"
   ]
 }

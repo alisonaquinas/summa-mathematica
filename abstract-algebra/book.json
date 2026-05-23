@@ -7,6 +7,9 @@
     "proof-and-sets"
   ],
   "sources": [
+    "judson-aata",
+    "dummit-foote-abstract-algebra",
+    "pinter-book-of-abstract-algebra",
     "abstract-algebra-repo-derived"
   ],
   "chapters": [

@@ -1,6 +1,6 @@
 # Book test report — `abstract-algebra`
 
-**Generated:** 2026-05-21T02:40:29+00:00
+**Generated:** 2026-05-23T23:02:13+00:00
 
 ## Gate A (build/render)
 
@@ -12,7 +12,7 @@
 ```
 # Book manifest validation
 
-- book: abstract-algebra
+- book: C:\Users\aaqui\math-student-skills\summa-mathematica\abstract-algebra
 - issues: 0
 
 All checks passed.
@@ -28,7 +28,7 @@ lint_cross_refs: all checks passed
 
 ```
 # build_figures
-- book: abstract-algebra
+- book: C:\Users\aaqui\math-student-skills\summa-mathematica\abstract-algebra
 - mode: check
 
 
@@ -46,7 +46,7 @@ LaTeX balance: OK
 ```
 # Coverage matrix validation
 
-- book: abstract-algebra
+- book: C:\Users\aaqui\math-student-skills\summa-mathematica\abstract-algebra
 - issues: 0
 
 All checks passed.
@@ -57,7 +57,7 @@ All checks passed.
 ```
 # Exercise validation
 
-- book: abstract-algebra
+- book: C:\Users\aaqui\math-student-skills\summa-mathematica\abstract-algebra
 - issues: 0
 
 All checks passed.
@@ -75,14 +75,34 @@ All checks passed.
 
 **Book:** `abstract-algebra`
 
+## Warnings
+
+- WARNING: source-judson-aata has no normalized text companion at C:\Users\aaqui\math-student-skills\sources\abstract-algebra\text\judson-aata.txt, skipping
+- WARNING: source-dummit-foote-abstract-algebra has no normalized text companion at C:\Users\aaqui\math-student-skills\sources\abstract-algebra\text\dummit-foote-abstract-algebra.txt, skipping
+- WARNING: source-pinter-book-of-abstract-algebra has no normalized text companion at C:\Users\aaqui\math-student-skills\sources\abstract-algebra\text\pinter-book-of-abstract-algebra.txt, skipping
+
 **Result: PASS** — no n-gram matches found.
+
+WARNING: source-judson-aata has no normalized text companion at C:\Users\aaqui\math-student-skills\sources\abstract-algebra\text\judson-aata.txt, skipping
+WARNING: source-dummit-foote-abstract-algebra has no normalized text companion at C:\Users\aaqui\math-student-skills\sources\abstract-algebra\text\dummit-foote-abstract-algebra.txt, skipping
+WARNING: source-pinter-book-of-abstract-algebra has no normalized text companion at C:\Users\aaqui\math-student-skills\sources\abstract-algebra\text\pinter-book-of-abstract-algebra.txt, skipping
 
 ## Tier B examples
 # Example originality report (Tier-B)
 
 **Book:** `abstract-algebra`
 
-**Result: PASS** — no example signature overlaps found.
+## Cache warnings
+
+- WARNING: no example cache for judson-aata
+- WARNING: no example cache for dummit-foote-abstract-algebra
+- WARNING: no example cache for pinter-book-of-abstract-algebra
+
+**Result: WARN** — 0 overlap(s), 3 missing cache(s).  Tier-B requires review when enabled.
+
+WARNING: no example cache for judson-aata
+WARNING: no example cache for dummit-foote-abstract-algebra
+WARNING: no example cache for pinter-book-of-abstract-algebra
 ```
 
 ## Gate E (coverage)
@@ -97,6 +117,9 @@ All checks passed.
 
 | source | listed in book? | referenced by chapters | load-bearing covered? |
 |--------|----------------|----------------------|----------------------|
+| judson-aata | yes | yes | n/a |
+| dummit-foote-abstract-algebra | yes | yes | n/a |
+| pinter-book-of-abstract-algebra | yes | yes | n/a |
 | abstract-algebra-repo-derived | yes | yes | n/a |
 
 ## Warnings
@@ -114,7 +137,7 @@ WARNING: no source-notes file found for family 'summa-abstract-algebra' (expecte
 ```
 # Aquinas style validation
 
-- book: abstract-algebra
+- book: C:\Users\aaqui\math-student-skills\summa-mathematica\abstract-algebra
 - issues: 0
 
 All checks passed.

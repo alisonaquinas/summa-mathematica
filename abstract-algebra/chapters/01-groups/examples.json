@@ -1,14 +1,74 @@
 [
   {
-    "id": "ex:groups-check",
-    "problem": "Check a constructed groups response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:additive-residue-groups",
+    "problem": "Verify the standard additive group examples.",
+    "setup": "Use integers and residue classes with addition.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Check closure under addition.",
+      "Identify 0 as the identity.",
+      "Use -a as the inverse of a.",
+      "For residues modulo n, count n classes."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "Z and Z/nZ are groups under addition; Z/nZ has order n.",
+    "check": "Associativity comes from integer addition."
+  },
+  {
+    "id": "ex:unit-group-u12",
+    "problem": "Verify U(12) under multiplication modulo 12.",
+    "setup": "Use U(12) = {1,5,7,11}.",
+    "steps": [
+      "Products of units remain units modulo 12.",
+      "1 is the identity.",
+      "5, 7, and 11 square to 1 modulo 12."
+    ],
+    "answer": "U(12) is a group of order 4.",
+    "check": "Every listed element has a two-sided inverse."
+  },
+  {
+    "id": "ex:permutation-s3",
+    "problem": "Compute basic orders in S3.",
+    "setup": "Use composition of bijections on {1,2,3}.",
+    "steps": [
+      "Count all bijections to get 3! elements.",
+      "Square a transposition.",
+      "Cube a 3-cycle."
+    ],
+    "answer": "|S3| = 6, order((12)) = 2, and order((123)) = 3.",
+    "check": "The identity permutation appears after the stated number of repeats."
+  },
+  {
+    "id": "ex:dihedral-square",
+    "problem": "Describe the symmetry group of a square.",
+    "setup": "Use quarter-turn r and reflection s.",
+    "steps": [
+      "List four rotations and four reflections.",
+      "Record r^4 = e and s^2 = e.",
+      "Use srs = r^{-1} for the reflection-rotation relation."
+    ],
+    "answer": "The square has dihedral group D4 of order 8.",
+    "check": "The relations encode all rigid symmetries of the square."
+  },
+  {
+    "id": "ex:matrix-group",
+    "problem": "Verify GL2(R) under matrix multiplication.",
+    "setup": "Use real 2 by 2 matrices with nonzero determinant.",
+    "steps": [
+      "Associativity is inherited from matrix multiplication.",
+      "The identity matrix has determinant 1.",
+      "A nonzero determinant is equivalent to having an inverse matrix."
+    ],
+    "answer": "GL2(R) is a group under multiplication.",
+    "check": "The determinant condition excludes noninvertible matrices."
+  },
+  {
+    "id": "ex:group-nonexamples",
+    "problem": "Find the failed axiom in two near misses.",
+    "setup": "Use all 2 by 2 matrices and nonzero integers under multiplication.",
+    "steps": [
+      "Check whether every matrix has an inverse.",
+      "Check whether the inverse of 2 is a nonzero integer."
+    ],
+    "answer": "Both fail the inverse axiom.",
+    "check": "The zero matrix and the integer 2 witness the failures."
   }
 ]

@@ -1,17 +1,31 @@
 sources:
+- key: judson-aata
+  role: boundary-check
+  rights_class: restricted-reference
+- key: dummit-foote-abstract-algebra
+  role: boundary-check
+  rights_class: restricted-reference
+- key: pinter-book-of-abstract-algebra
+  role: pedagogy-check
+  rights_class: restricted-reference
 - key: abstract-algebra-repo-derived
   role: conceptual-spine
   rights_class: repo-derived
 topics:
 - id: topic-groups
   source: abstract-algebra-repo-derived
-  source_note: Repo-derived source records the teaching intent for Groups.
+  source_note: Repo-derived source remains the clean-room drafting spine. Real-source verification maps group axioms, cyclic groups, permutations, matrix/symmetry examples, and elementary consequences to Judson Ch. 3-5 and Ch. 11, Dummit-Foote Ch. 1, and Pinter Ch. 3-11 as boundary/pedagogy checks.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
   - 01-groups#def:abstract-algebra-groups
   - 01-groups#thm:abstract-algebra-groups-test
+  - 01-groups#def:group-order
+  - 01-groups#def:element-order
+  - 01-groups#def:cyclic-group
+  - 01-groups#thm:identity-inverse-uniqueness
+  - 01-groups#thm:cancellation-laws
 - id: topic-subgroups
   source: abstract-algebra-repo-derived
   source_note: Repo-derived source records the teaching intent for Subgroups.

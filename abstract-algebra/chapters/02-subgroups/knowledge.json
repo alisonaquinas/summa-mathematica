@@ -3,17 +3,64 @@
   "definitions": [
     {
       "id": "def:abstract-algebra-subgroups",
-      "term": "Subgroups"
+      "term": "Subgroup"
+    },
+    {
+      "id": "def:generated-subgroup",
+      "term": "Generated subgroup"
+    },
+    {
+      "id": "def:cyclic-subgroup",
+      "term": "Cyclic subgroup"
+    },
+    {
+      "id": "def:coset-and-index",
+      "term": "Cosets and index"
     }
   ],
   "theorems": [
     {
       "id": "thm:abstract-algebra-subgroups-test",
-      "term": "Subgroups Test"
+      "term": "One-step subgroup criterion"
+    },
+    {
+      "id": "thm:generated-subgroup-minimality",
+      "term": "Minimality of generated subgroups"
+    },
+    {
+      "id": "thm:lagrange-theorem",
+      "term": "Lagrange theorem"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex:z12-generated-subgroups",
+      "term": "Generated subgroups in Z/12Z"
+    },
+    {
+      "id": "ex:s3-subgroup-lattice",
+      "term": "Subgroup lattice of S3"
+    },
+    {
+      "id": "ex:z12-cosets",
+      "term": "Cosets in Z/12Z"
+    },
+    {
+      "id": "ex:s3-cosets",
+      "term": "Cosets of the order-three subgroup of S3"
     }
   ],
   "exports": [
     "def:abstract-algebra-subgroups",
-    "thm:abstract-algebra-subgroups-test"
+    "def:generated-subgroup",
+    "def:cyclic-subgroup",
+    "def:coset-and-index",
+    "thm:abstract-algebra-subgroups-test",
+    "thm:generated-subgroup-minimality",
+    "thm:lagrange-theorem",
+    "ex:z12-generated-subgroups",
+    "ex:s3-subgroup-lattice",
+    "ex:z12-cosets",
+    "ex:s3-cosets"
   ]
 }

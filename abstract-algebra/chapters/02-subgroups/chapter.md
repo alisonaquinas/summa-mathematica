@@ -2,112 +2,301 @@
 title: Subgroups
 status: tested
 sources:
-  - abstract-algebra-repo-derived §2
-kg_deps: []
+  - judson-aata ch.4
+  - judson-aata ch.6
+  - dummit-foote-abstract-algebra ch.1
+  - pinter-book-of-abstract-algebra ch.5
+  - pinter-book-of-abstract-algebra ch.7-11
+  - abstract-algebra-repo-derived ch.2
+kg_deps:
+  - 01-groups#def:abstract-algebra-groups
+  - 01-groups#def:cyclic-group
 exports:
   - def:abstract-algebra-subgroups
+  - def:generated-subgroup
+  - def:cyclic-subgroup
+  - def:coset-and-index
   - thm:abstract-algebra-subgroups-test
+  - thm:generated-subgroup-minimality
+  - thm:lagrange-theorem
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How should a learner use subgroups in Abstract Algebra without relying on
-memorized patterns?
+Whether subgroups should be treated as smaller copies of a group, or as the
+devices that make counting, generation, and quotient constructions possible.
 
 ## Learning Targets
 
-- Identify the mathematical object controlled by subgroups.
-- State the operation or method that is allowed in this chapter.
-- Check a proposed answer against the original condition, not against memory.
-- Explain one common failure mode and how to avoid it.
+- Decide whether a subset of a group is a subgroup.
+- Use the one-step subgroup criterion without forgetting nonemptiness.
+- Compute generated and cyclic subgroups in finite examples.
+- Compute left cosets, right cosets, and index.
+- Prove Lagrange theorem and use it as a necessary divisibility test.
+- Avoid treating divisibility of orders as a substitute for closure.
 
 ## Prerequisites
 
-This chapter assumes the earlier book prerequisites and the preceding chapters
-in this volume. The immediate dependency is conceptual: the learner must know
-what counts as a valid object before applying a method to it.
+The chapter uses the group definition, identity and inverse uniqueness, element
+order, and cyclic groups from [[01-groups#def:abstract-algebra-groups|Groups]].
+All products are written multiplicatively unless an example is explicitly
+additive.
 
 ## Objections
 
-One objection says that subgroups is mainly a list of techniques, so a
-definition-first treatment slows the learner down. Another objection says that
-worked examples are enough because the student can imitate the visible steps.
+One objection says that a subgroup is just a subset that happens to be a group,
+so there is little to teach after the group axioms. Another says that Lagrange
+theorem is only a counting fact and should wait until quotient groups.
 
 ## On The Contrary
 
-A procedure is reliable only when the object, allowed move, and verification
-test are all visible.
+A subgroup is the first place where algebra joins structure with size: closure
+keeps the operation internal, generated subgroups record the consequences of
+chosen elements, and cosets partition the whole group.
 
-## Main Answer
+## I Answer That
 
-> [!def] Subgroups Anchor {#def:abstract-algebra-subgroups}
-> Abstract Algebra studies sets equipped with operations, maps, quotients, and universal properties. This chapter places subgroups
-> inside that setting and identifies what can be changed, compared, estimated,
-> or proved without changing the claim being made.
+> [!def] Subgroup {#def:abstract-algebra-subgroups}
+> Let $G$ be a group. A **subgroup** of $G$ is a nonempty subset $H\subseteq G$
+> that is itself a group under the operation inherited from $G$. We write
+> $H\leq G$.
 
-The useful habit is to separate four pieces.
+This definition and the tests below are standard first-course material in the
+abstract-algebra sources for this book [cite: judson-aata ch.6]
+[cite: dummit-foote-abstract-algebra ch.1]
+[cite: pinter-book-of-abstract-algebra ch.5]. The wording and examples here
+are original; the cited sources are used as fact and pacing checks.
 
-| Piece | What to ask in this chapter |
-|-------|-----------------------------|
-| Object | Which object in the chapter is actually under discussion? |
-| Allowed move | How may we identify the structure preserved by a map or created by a quotient? |
-| Invariant | What stays true while the representation changes? |
-| Test | How do we check closure, identities, inverses, operation compatibility, and defining relations? |
+The inherited operation is important. A subset cannot choose a new operation
+and still be a subgroup of $G$. For instance, $\{0,3,6,9\}$ is a subgroup of
+$\mathbb{Z}/12\mathbb{Z}$ under addition modulo $12$, but only because sums of
+listed residues remain listed and additive inverses remain listed.
 
-For subgroups, the learner should first name the object and then choose the
-method. This order matters because the same visible symbol can have different
-roles in different contexts: it may be data, a variable, a function, a map, a
-space, a graph, an operator, or a statement. The method is justified only after
-that role is fixed.
-
-### Working Method
-
-1. Restate the task in the vocabulary of Abstract Algebra.
-2. Identify the object and the condition it must satisfy.
-3. Apply the chapter method: identify the structure preserved by a map or created by a quotient.
-4. Record the invariant or hypothesis that makes the move legitimate.
-5. Check the result: check closure, identities, inverses, operation compatibility, and defining relations.
-
-> [!example] Original worked check {#ex:subgroups-check}
-> **Problem.** Use subgroups in a small constructed case.
-> **Setup.** Integers modulo 5 form a group under addition because every class has an additive inverse.
-> **Steps.**
-> 1. Name the object.
-> 2. State the allowed move.
-> 3. Carry out the move without dropping hypotheses.
-> 4. Check the result against the original condition.
-> **Answer.** The response is acceptable only when the object, move, invariant,
-> and check are all explicit.
-> **Check.** The verification uses the chapter condition rather than copied
-> wording from a source.
-
-> [!thm] Subgroups Test {#thm:abstract-algebra-subgroups-test}
-> A solution using subgroups is complete when it states the object, names
-> the allowed move, preserves the relevant invariant, and verifies the result
-> by the chapter test.
+> [!thm] One-step subgroup criterion {#thm:abstract-algebra-subgroups-test}
+> Let $G$ be a group and let $H$ be a nonempty subset of $G$. Then $H\leq G$
+> if and only if $xy^{-1}\in H$ for every $x,y\in H$.
+>
 > [!proof]
-> Naming the object fixes the type of claim. Naming the move gives the rule
-> being used. Preserving the invariant prevents a disguised change of problem.
-> The final check shows that the proposed answer satisfies the original
-> condition and not merely a similar-looking exercise.
+> First suppose $H\leq G$. If $x,y\in H$, then $y^{-1}\in H$ because $H$ is a
+> group, and then $xy^{-1}\in H$ by closure in $H$.
+>
+> Conversely, suppose $H$ is nonempty and closed under $xy^{-1}$. Choose
+> $h\in H$. Taking $x=h$ and $y=h$ gives $hh^{-1}=e\in H$. If $y\in H$, then
+> taking $x=e$ gives $ey^{-1}=y^{-1}\in H$. If $x,z\in H$, then $z^{-1}\in H$,
+> so applying the hypothesis to $x$ and $z^{-1}$ gives
+> $x(z^{-1})^{-1}=xz\in H$. Thus $H$ contains the identity, contains inverses,
+> and is closed under products. Associativity is inherited from $G$, so $H$ is
+> a subgroup.
 
-## Common Failure Mode
+A common finite variant is also useful: if $H$ is a nonempty finite subset of
+$G$ and $H$ is closed under products, then $H$ is a subgroup. Multiplying by a
+fixed $h\in H$ permutes the finite set $H$, so some positive power of $h$ is
+$e$, and then an inverse of $h$ is another power of $h$. The one-step criterion
+is safer in infinite settings because product closure alone does not force
+inverses.
 
-The most common failure here is proving a property of elements while forgetting compatibility with the operation. The repair is to write the
-object and the test before doing any calculation, proof step, or algorithmic
-transformation.
+## Generated And Cyclic Subgroups
 
-## Practice Directions
+> [!def] Generated subgroup {#def:generated-subgroup}
+> If $S\subseteq G$, the **subgroup generated by** $S$, written
+> $\langle S\rangle$, is the smallest subgroup of $G$ that contains every
+> element of $S$. Equivalently, it is the set of all finite products made from
+> elements of $S$ and their inverses.
 
-- Give one routine example where the chapter method applies directly.
-- Give one near-miss where a hypothesis fails.
-- Explain why the verification test detects the failure.
-- Create a new exercise by changing the object while keeping the same method.
+> [!def] Cyclic subgroup {#def:cyclic-subgroup}
+> For one element $g\in G$, the subgroup $\langle g\rangle$ is the **cyclic
+> subgroup generated by** $g$:
+> $$
+> \langle g\rangle=\{g^k:k\in\mathbb{Z}\}.
+> $$
+> In additive notation this is $\langle g\rangle=\{kg:k\in\mathbb{Z}\}$.
+
+> [!thm] Minimality of generated subgroups {#thm:generated-subgroup-minimality}
+> If $S\subseteq G$, then $\langle S\rangle$ is a subgroup of $G$, contains
+> $S$, and is contained in every subgroup of $G$ that contains $S$.
+>
+> [!proof]
+> The set of finite words in elements of $S$ and their inverses is nonempty
+> because the empty word gives $e$. Multiplying two such words gives another
+> such word, and reversing a word while inverting each factor gives an inverse
+> word. Hence it is a subgroup. It contains $S$ because each $s\in S$ is a
+> one-letter word. Any subgroup containing $S$ must contain inverses of elements
+> of $S$ and all finite products of them, so it contains $\langle S\rangle$.
+
+> [!example] Generated subgroups in $\mathbb{Z}/12\mathbb{Z}$ {#ex:z12-generated-subgroups}
+> Work additively. The cyclic subgroup generated by $a$ is the list of repeated
+> sums of $a$ modulo $12$:
+>
+> | generator | generated subgroup | order |
+> |-----------|--------------------|-------|
+> | $0$ | $\{0\}$ | $1$ |
+> | $6$ | $\{0,6\}$ | $2$ |
+> | $4$ or $8$ | $\{0,4,8\}$ | $3$ |
+> | $3$ or $9$ | $\{0,3,6,9\}$ | $4$ |
+> | $2$ or $10$ | $\{0,2,4,6,8,10\}$ | $6$ |
+> | $1,5,7,$ or $11$ | all of $\mathbb{Z}/12\mathbb{Z}$ | $12$ |
+>
+> These six subgroups form the subgroup lattice of the cyclic group of order
+> $12$: inclusion corresponds to divisibility of the listed subgroup orders.
+> The subgroup of order $3$ is inside the subgroup of order $6$ and inside the
+> whole group, but it is not inside the subgroup of order $4$.
+
+> [!example] Subgroup lattice of $S_3$ {#ex:s3-subgroup-lattice}
+> The group $S_3$ has six elements: $e$, three transpositions
+> $(12),(13),(23)$, and two $3$-cycles $(123),(132)$. Its subgroups are:
+>
+> - $\{e\}$.
+> - $\langle(12)\rangle$, $\langle(13)\rangle$, and $\langle(23)\rangle$,
+>   each of order $2$.
+> - $\langle(123)\rangle=\{e,(123),(132)\}$, of order $3$.
+> - $S_3$ itself.
+>
+> The lattice has $\{e\}$ at the bottom, four incomparable proper nontrivial
+> subgroups in the middle, and $S_3$ at the top. The order-$3$ subgroup is not
+> inside any transposition subgroup because its nonidentity elements have order
+> $3$, not order $2$.
+
+The contrast between these two examples matters. A cyclic group of order $12$
+has exactly one subgroup of each divisor order. The noncyclic group $S_3$ still
+obeys Lagrange theorem, but it has three different subgroups of order $2$.
+Divisibility predicts possible sizes; it does not identify a subgroup or prove
+that a chosen subset is closed.
+
+## Cosets, Index, And Lagrange
+
+> [!def] Cosets and index {#def:coset-and-index}
+> Let $H\leq G$ and $g\in G$. The **left coset** of $H$ by $g$ is
+> $gH=\{gh:h\in H\}$. The **right coset** is $Hg=\{hg:h\in H\}$. The
+> **index** $[G:H]$ is the number of distinct left cosets of $H$ in $G$, when
+> that number is finite.
+
+Cosets are not usually subgroups. They are translates of a subgroup. A coset
+contains the identity exactly when it is the subgroup itself.
+
+> [!example] Cosets in an additive cyclic group {#ex:z12-cosets}
+> In $\mathbb{Z}/12\mathbb{Z}$ let $H=\langle4\rangle=\{0,4,8\}$. The left
+> cosets are additive translates:
+> $$
+> H=\{0,4,8\},\quad
+> 1+H=\{1,5,9\},\quad
+> 2+H=\{2,6,10\},\quad
+> 3+H=\{3,7,11\}.
+> $$
+> These four cosets are disjoint and cover all twelve residues, so
+> $[\mathbb{Z}/12\mathbb{Z}:H]=4$.
+
+> [!example] Cosets of the order-three subgroup of $S_3$ {#ex:s3-cosets}
+> Let $A=\langle(123)\rangle=\{e,(123),(132)\}$. Its left cosets in $S_3$ are
+> $A$ and $(12)A=\{(12),(23),(13)\}$. Thus $[S_3:A]=2$. The two cosets have the
+> same size even though only $A$ is a subgroup.
+
+> [!thm] Lagrange theorem {#thm:lagrange-theorem}
+> If $G$ is a finite group and $H\leq G$, then
+> $$
+> |G|=[G:H]\,|H|.
+> $$
+> In particular, $|H|$ divides $|G|$.
+>
+> [!proof]
+> Define a relation on $G$ by $a\sim b$ when $a^{-1}b\in H$. This is an
+> equivalence relation: reflexivity uses $a^{-1}a=e\in H$; symmetry uses
+> inverses in $H$; transitivity uses closure in $H$. The equivalence class of
+> $a$ is exactly $aH$, so the left cosets partition $G$.
+>
+> Each coset $aH$ has the same number of elements as $H$ because the map
+> $H\to aH$ given by $h\mapsto ah$ is bijective, with inverse
+> $ah\mapsto h$. If there are $[G:H]$ cosets, the partition counts $G$ as
+> $[G:H]$ blocks, each of size $|H|$. Hence $|G|=[G:H]|H|$.
+
+Lagrange theorem gives a necessary condition: a subgroup order must divide the
+group order. It is not a closure test. In $\mathbb{Z}/6\mathbb{Z}$, the subset
+$\{0,1,2\}$ has size $3$, and $3$ divides $6$, but it is not a subgroup because
+$2+2\equiv4\pmod 6$ is not in the subset. In cyclic groups the converse order
+statement is true for a different reason: a generator supplies subgroups of
+every divisor order. For arbitrary groups, divisibility alone is not enough.
+
+## Common Failure Modes
+
+- Skipping nonemptiness in the subgroup criterion. The empty set satisfies many
+  universal-looking statements vacuously but is not a subgroup.
+- Checking $xy$ but not $y^{-1}$. Product closure alone is insufficient in
+  infinite subsets.
+- Treating a coset as a subgroup because it has the same size as one.
+- Reversing Lagrange theorem: $d\mid |G|$ does not by itself produce a
+  subgroup of order $d$, and it does not prove that a selected subset is closed.
+
+## Exercises
+
+1. Routine. In $\mathbb{Z}/18\mathbb{Z}$ under addition, compute
+   $\langle6\rangle$, $\langle4\rangle$, and their orders.
+   {#exr:subgroups-z18-generators}
+
+2. Conceptual. Let $H$ be the set of even powers of a fixed element $g$ in a
+   group $G$: $H=\{g^{2k}:k\in\mathbb{Z}\}$. Prove that $H\leq G$.
+   {#exr:subgroups-even-powers}
+
+3. Proof. Prove the one-step subgroup criterion from the assumptions
+   "$H$ is nonempty" and "$xy^{-1}\in H$ for all $x,y\in H$."
+   {#exr:subgroups-one-step-proof}
+
+4. Synthesis. In $S_3$, list the left cosets of
+   $A=\langle(123)\rangle$, compute $[S_3:A]$, and explain why the other coset
+   is not a subgroup.
+   {#exr:subgroups-s3-cosets}
+
+5. Error diagnosis. A student writes: "Since $3$ divides $6$, every three
+   element subset of $\mathbb{Z}/6\mathbb{Z}$ is a subgroup." Diagnose the
+   error using the subset $\{0,1,2\}$.
+   {#exr:subgroups-divisibility-error}
+
+## Complete Solutions
+
+1. Repeated addition of $6$ modulo $18$ gives
+   $\langle6\rangle=\{0,6,12\}$, so its order is $3$. Repeated addition of
+   $4$ gives
+   $$
+   0,4,8,12,16,2,6,10,14,0,
+   $$
+   so $\langle4\rangle=\{0,2,4,6,8,10,12,14,16\}$ and has order $9$.
+   {#sol:subgroups-z18-generators}
+
+2. The set is nonempty because $e=g^0\in H$. If $x=g^{2m}$ and $y=g^{2n}$,
+   then
+   $$
+   xy^{-1}=g^{2m}(g^{2n})^{-1}=g^{2m-2n}=g^{2(m-n)}\in H.
+   $$
+   By the one-step subgroup criterion, $H\leq G$.
+   {#sol:subgroups-even-powers}
+
+3. Choose $h\in H$. Then $hh^{-1}=e\in H$. If $y\in H$, then
+   $ey^{-1}=y^{-1}\in H$. If $x,z\in H$, then $z^{-1}\in H$, so
+   $x(z^{-1})^{-1}=xz\in H$. Thus $H$ has identity, inverses, and closure under
+   the inherited operation. Associativity is inherited from $G$, so $H$ is a
+   subgroup.
+   {#sol:subgroups-one-step-proof}
+
+4. The subgroup is $A=\{e,(123),(132)\}$. The other left coset is
+   $(12)A=\{(12),(23),(13)\}$, so there are two left cosets and
+   $[S_3:A]=2$. The coset $(12)A$ is not a subgroup because it does not contain
+   the identity. It also fails closure: for example $(12)(12)=e$, which is not
+   in $(12)A$.
+   {#sol:subgroups-s3-cosets}
+
+5. Lagrange theorem says that if $H$ is already known to be a subgroup of a
+   finite group $G$, then $|H|$ divides $|G|$. It does not say that every subset
+   whose size divides $|G|$ is a subgroup. In $\mathbb{Z}/6\mathbb{Z}$,
+   $\{0,1,2\}$ has three elements, but $2+2\equiv4\pmod 6$, and $4$ is not in
+   the subset. Closure fails.
+   {#sol:subgroups-divisibility-error}
 
 ## Replies
 
-To the first objection: procedures are included, but they are organized by the
-object and invariant they act on. To the second: examples help after the
-definition is stable; without the definition, imitation has no reliable target.
+To the first objection: a subgroup is a smaller group, but the tests are not
+redundant. They let one verify a candidate subset using the ambient operation
+without reproving every group axiom from scratch.
+
+To the second objection: Lagrange theorem belongs here because it is proved by
+cosets of a subgroup. Quotient groups later ask when cosets inherit a group
+operation; this chapter only needs the partition and counting facts.

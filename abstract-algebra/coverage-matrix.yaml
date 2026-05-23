@@ -28,13 +28,22 @@ topics:
   - 01-groups#thm:cancellation-laws
 - id: topic-subgroups
   source: abstract-algebra-repo-derived
-  source_note: Repo-derived source records the teaching intent for Subgroups.
+  source_note: Repo-derived source remains the clean-room drafting spine. Real-source verification maps subgroup definitions and criteria to Judson Ch. 6, Dummit-Foote Ch. 1, and Pinter Ch. 5; generated and cyclic subgroup pacing to Judson Ch. 4 and Pinter Ch. 7-11; and cosets, index, and Lagrange theorem to Judson Ch. 6-9 and Pinter Ch. 10-11. The chapter now includes original subgroup lattice computations and exercises.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
   - 02-subgroups#def:abstract-algebra-subgroups
+  - 02-subgroups#def:generated-subgroup
+  - 02-subgroups#def:cyclic-subgroup
+  - 02-subgroups#def:coset-and-index
   - 02-subgroups#thm:abstract-algebra-subgroups-test
+  - 02-subgroups#thm:generated-subgroup-minimality
+  - 02-subgroups#thm:lagrange-theorem
+  - 02-subgroups#ex:z12-generated-subgroups
+  - 02-subgroups#ex:s3-subgroup-lattice
+  - 02-subgroups#ex:z12-cosets
+  - 02-subgroups#ex:s3-cosets
 - id: topic-homomorphisms
   source: abstract-algebra-repo-derived
   source_note: Repo-derived source records the teaching intent for Homomorphisms.

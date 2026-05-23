@@ -1,14 +1,54 @@
 [
   {
-    "id": "ex:subgroups-check",
-    "problem": "Check a constructed subgroups response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:z12-generated-subgroups",
+    "problem": "Compute all generated subgroups of the additive group Z/12Z.",
+    "setup": "Repeatedly add each residue modulo 12 and group generators with the same orbit.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Start each generator at 0.",
+      "Add the generator repeatedly modulo 12.",
+      "Stop at the first return to 0.",
+      "Record equal generated sets once."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The subgroups are {0}, {0,6}, {0,4,8}, {0,3,6,9}, {0,2,4,6,8,10}, and all of Z/12Z.",
+    "check": "The listed subgroup orders 1, 2, 3, 4, 6, and 12 divide 12 and match closure under addition."
+  },
+  {
+    "id": "ex:s3-subgroup-lattice",
+    "problem": "List the subgroup lattice of S3.",
+    "setup": "Use element orders: transpositions have order 2 and 3-cycles have order 3.",
+    "steps": [
+      "Put {e} at the bottom.",
+      "Generate one order-two subgroup from each transposition.",
+      "Generate one order-three subgroup from a 3-cycle.",
+      "Put S3 at the top."
+    ],
+    "answer": "The subgroups are {e}, three transposition subgroups, the subgroup {e,(123),(132)}, and S3.",
+    "check": "Lagrange allows only orders 1, 2, 3, and 6; the listed generated subgroups exhaust these possibilities in S3."
+  },
+  {
+    "id": "ex:z12-cosets",
+    "problem": "Find the cosets of <4> in Z/12Z.",
+    "setup": "Use H={0,4,8} and add representatives until all residues appear.",
+    "steps": [
+      "List H.",
+      "Compute 1+H, 2+H, and 3+H.",
+      "Check that the four cosets are disjoint.",
+      "Count index as the number of cosets."
+    ],
+    "answer": "The cosets are H, {1,5,9}, {2,6,10}, and {3,7,11}; the index is 4.",
+    "check": "Four cosets of size 3 partition the 12-element group."
+  },
+  {
+    "id": "ex:s3-cosets",
+    "problem": "Find the cosets of A=<(123)> in S3.",
+    "setup": "Let A={e,(123),(132)}.",
+    "steps": [
+      "List A.",
+      "Multiply A on the left by a transposition.",
+      "Observe that all transpositions occur in the second coset.",
+      "Count the two cosets."
+    ],
+    "answer": "The left cosets are A and (12)A={(12),(23),(13)}; the index is 2.",
+    "check": "Each coset has three elements, and the two cosets partition S3."
   }
 ]

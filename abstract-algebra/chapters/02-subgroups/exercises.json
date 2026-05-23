@@ -1,30 +1,71 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:subgroups-concept",
+      "type": "routine",
+      "anchor": "exr:subgroups-z18-generators",
       "difficulty": "routine",
-      "originality_signature": "subgroups-concept-original",
-      "solution_anchor": "sol:subgroups-concept"
+      "originality_signature": "subgroups-z18-generator-computation-original",
+      "solution_anchor": "sol:subgroups-z18-generators",
+      "problem": "In Z/18Z under addition, compute <6>, <4>, and their orders."
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:subgroups-even-powers",
+      "difficulty": "routine",
+      "originality_signature": "subgroups-even-powers-one-step-test-original",
+      "solution_anchor": "sol:subgroups-even-powers",
+      "problem": "Let H={g^(2k): k in Z} for a fixed g in a group G. Prove H is a subgroup."
+    },
+    {
+      "type": "proof",
+      "anchor": "exr:subgroups-one-step-proof",
+      "difficulty": "medium",
+      "originality_signature": "subgroups-one-step-criterion-proof-original",
+      "solution_anchor": "sol:subgroups-one-step-proof",
+      "problem": "Prove the one-step subgroup criterion from nonemptiness and closure under xy^{-1}."
     },
     {
       "type": "synthesis",
-      "anchor": "exr:subgroups-synthesis",
+      "anchor": "exr:subgroups-s3-cosets",
       "difficulty": "medium",
-      "originality_signature": "subgroups-synthesis-original",
-      "solution_anchor": "sol:subgroups-synthesis"
+      "originality_signature": "subgroups-s3-coset-index-synthesis-original",
+      "solution_anchor": "sol:subgroups-s3-cosets",
+      "problem": "In S3, list the left cosets of <(123)>, compute the index, and explain why the nonidentity coset is not a subgroup."
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:subgroups-divisibility-error",
+      "difficulty": "medium",
+      "originality_signature": "subgroups-divisibility-not-closure-error-original",
+      "solution_anchor": "sol:subgroups-divisibility-error",
+      "problem": "Diagnose the claim that every three-element subset of Z/6Z is a subgroup because 3 divides 6, using {0,1,2}."
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:subgroups-concept",
-      "exercise_anchor": "exr:subgroups-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:subgroups-z18-generators",
+      "exercise_anchor": "exr:subgroups-z18-generators",
+      "solution": "<6>={0,6,12}, so its order is 3. Repeated addition of 4 gives 0,4,8,12,16,2,6,10,14,0, so <4>={0,2,4,6,8,10,12,14,16} and has order 9."
     },
     {
-      "anchor": "sol:subgroups-synthesis",
-      "exercise_anchor": "exr:subgroups-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:subgroups-even-powers",
+      "exercise_anchor": "exr:subgroups-even-powers",
+      "solution": "The set contains e=g^0. If x=g^(2m) and y=g^(2n), then xy^{-1}=g^(2m-2n)=g^(2(m-n)), which is again in H. The one-step subgroup criterion applies."
+    },
+    {
+      "anchor": "sol:subgroups-one-step-proof",
+      "exercise_anchor": "exr:subgroups-one-step-proof",
+      "solution": "Choose h in H. Then hh^{-1}=e is in H. With e and y in H, ey^{-1}=y^{-1} is in H. With x and z^{-1} in H, x(z^{-1})^{-1}=xz is in H. Thus H has identity, inverses, and closure, while associativity is inherited from G."
+    },
+    {
+      "anchor": "sol:subgroups-s3-cosets",
+      "exercise_anchor": "exr:subgroups-s3-cosets",
+      "solution": "A=<(123)>={e,(123),(132)}. The other left coset is (12)A={(12),(23),(13)}. Hence [S3:A]=2. The other coset is not a subgroup because it lacks e and is not closed, since (12)(12)=e."
+    },
+    {
+      "anchor": "sol:subgroups-divisibility-error",
+      "exercise_anchor": "exr:subgroups-divisibility-error",
+      "solution": "Lagrange gives a necessary condition after H is known to be a subgroup; it is not a closure test. The subset {0,1,2} has size 3, but 2+2=4 mod 6, and 4 is outside the subset."
     }
   ]
 }

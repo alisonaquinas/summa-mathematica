@@ -1,30 +1,84 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:first-order-pdes-concept",
+      "type": "routine-characteristics",
+      "anchor": "exr:pde-characteristics-routine",
       "difficulty": "routine",
-      "originality_signature": "first-order-pdes-concept-original",
-      "solution_anchor": "sol:first-order-pdes-concept"
+      "originality_signature": "pde-characteristics-routine-cleanroom-20260523",
+      "solution_anchor": "sol:pde-characteristics-routine",
+      "problem": "Solve z_x+2z_y=0 with z(x,0)=x^2 by characteristics."
+    },
+    {
+      "type": "concept-check",
+      "anchor": "exr:pde-classification-method-choice",
+      "difficulty": "routine",
+      "originality_signature": "pde-classification-method-choice-cleanroom-20260523",
+      "solution_anchor": "sol:pde-classification-method-choice",
+      "problem": "Classify each equation as linear, quasilinear Lagrange form, or nonlinear: (a) y z_x+x z_y=z; (b) z_x^2+z_y=1; (c) z_x+z_y+z=x."
+    },
+    {
+      "type": "derivation-proof",
+      "anchor": "exr:pde-lagrange-proof-step",
+      "difficulty": "medium",
+      "originality_signature": "pde-lagrange-proof-step-cleanroom-20260523",
+      "solution_anchor": "sol:pde-lagrange-proof-step",
+      "problem": "Let u and v be first integrals for dx/P=dy/Q=dz/R. Prove that phi(u,v)=0 satisfies Pp+Qq=R on a patch where the relation defines z=z(x,y)."
+    },
+    {
+      "type": "nonlinear-computation",
+      "anchor": "exr:pde-nonlinear-clairaut",
+      "difficulty": "medium",
+      "originality_signature": "pde-nonlinear-clairaut-cleanroom-20260523",
+      "solution_anchor": "sol:pde-nonlinear-clairaut",
+      "problem": "Find a complete integral and singular integral for z=xp+yq+p^2+4q^2, and verify both."
     },
     {
       "type": "synthesis",
-      "anchor": "exr:first-order-pdes-synthesis",
+      "anchor": "exr:pde-cauchy-lagrange-synthesis",
+      "difficulty": "challenge",
+      "originality_signature": "pde-cauchy-lagrange-synthesis-cleanroom-20260523",
+      "solution_anchor": "sol:pde-cauchy-lagrange-synthesis",
+      "problem": "Solve x p+y q=2z with Cauchy data z(x,1)=x^2 for x>0. Include the characteristic invariants and the data substitution."
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:pde-one-integral-error",
       "difficulty": "medium",
-      "originality_signature": "first-order-pdes-synthesis-original",
-      "solution_anchor": "sol:first-order-pdes-synthesis"
+      "originality_signature": "pde-one-integral-error-cleanroom-20260523",
+      "solution_anchor": "sol:pde-one-integral-error",
+      "problem": "A student solves x p+y q=z by finding y/x=C and concludes y/x=0 is the general solution. Identify the error and repair the solution."
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:first-order-pdes-concept",
-      "exercise_anchor": "exr:first-order-pdes-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:pde-characteristics-routine",
+      "exercise_anchor": "exr:pde-characteristics-routine",
+      "solution": "The characteristic equations are dx/ds=1, dy/ds=2, dz/ds=0. Thus x-y/2 is constant and z is constant on each characteristic. The point (x,y) traces back to y=0 at x0=x-y/2. Therefore z(x,y)=x0^2=(x-y/2)^2. Check: z_x=2(x-y/2), z_y=-(x-y/2), so z_x+2z_y=0, and z(x,0)=x^2."
     },
     {
-      "anchor": "sol:first-order-pdes-synthesis",
-      "exercise_anchor": "exr:first-order-pdes-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:pde-classification-method-choice",
+      "exercise_anchor": "exr:pde-classification-method-choice",
+      "solution": "(a) y z_x+x z_y=z is quasilinear Lagrange form with P=y, Q=x, R=z. (b) z_x^2+z_y=1 is nonlinear because p appears squared. (c) z_x+z_y+z=x is linear in the unknown z and its first derivatives, with coefficients depending only on x and y."
+    },
+    {
+      "anchor": "sol:pde-lagrange-proof-step",
+      "exercise_anchor": "exr:pde-lagrange-proof-step",
+      "solution": "Let w=phi(u,v). Since u and v are first integrals, P u_x+Q u_y+R u_z=0 and P v_x+Q v_y+R v_z=0. By the chain rule, P w_x+Q w_y+R w_z=0. On a patch where w(x,y,z)=0 defines z=z(x,y) and w_z is nonzero, implicit differentiation gives p=z_x=-w_x/w_z and q=z_y=-w_y/w_z. Substitution into the vector-field identity gives P(-p w_z)+Q(-q w_z)+R w_z=0, hence Pp+Qq=R."
+    },
+    {
+      "anchor": "sol:pde-nonlinear-clairaut",
+      "exercise_anchor": "exr:pde-nonlinear-clairaut",
+      "solution": "This has Clairaut form z=xp+yq+f(p,q), f=p^2+4q^2. Set p=a and q=b. Then z=ax+by+a^2+4b^2 is a complete integral. For the singular integral, solve x+2a=0 and y+8b=0, so a=-x/2 and b=-y/8. Substitution gives z=-x^2/4-y^2/16. Verification: for the complete integral, p=a and q=b, so the PDE returns z. For the singular integral, p=-x/2 and q=-y/8; then xp+yq+p^2+4q^2=-x^2/2-y^2/8+x^2/4+y^2/16=-x^2/4-y^2/16=z."
+    },
+    {
+      "anchor": "sol:pde-cauchy-lagrange-synthesis",
+      "exercise_anchor": "exr:pde-cauchy-lagrange-synthesis",
+      "solution": "The auxiliary equations are dx/x=dy/y=dz/(2z). From dx/x=dy/y, get u=y/x. From dx/x=dz/(2z), get v=z/x^2. The general solution is phi(u,v)=0, equivalently z=x^2 f(y/x). The data z(x,1)=x^2 gives x^2 f(1/x)=x^2, so f(1/x)=1 for all x>0. Since 1/x ranges over positive values, f(r)=1 on r>0. Therefore the solution on the reached region y/x>0 is z=x^2. Check: p=2x, q=0, so xp+yq=2x^2=2z."
+    },
+    {
+      "anchor": "sol:pde-one-integral-error",
+      "exercise_anchor": "exr:pde-one-integral-error",
+      "solution": "The error is that one first integral is not enough for the general integral. Lagrange's method requires two independent first integrals of dx/x=dy/y=dz/z. Besides y/x, use z/x. The repaired general solution is phi(y/x,z/x)=0, or equivalently z=x f(y/x). The special relation y/x=0 is one surface condition, not the arbitrary relation between the two invariants."
     }
   ]
 }

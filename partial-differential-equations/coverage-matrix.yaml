@@ -5,13 +5,19 @@ sources:
 topics:
 - id: topic-first-order-pdes
   source: partial-differential-equations-repo-derived
-  source_note: Repo-derived source records the teaching intent for First Order Pdes.
+  source_note: Repo-derived source records the teaching intent for first-order PDE classification, characteristics, Lagrange auxiliary equations, nonlinear first-order integrals, Charpit, and verified examples.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 01-first-order-pdes#def:partial-differential-equations-first-order-pdes
-  - 01-first-order-pdes#thm:partial-differential-equations-first-order-pdes-test
+  - 01-first-order-pdes#def:first-order-pde
+  - 01-first-order-pdes#def:characteristic-curve
+  - 01-first-order-pdes#def:lagrange-auxiliary-equations
+  - 01-first-order-pdes#thm:lagrange-characteristic-solution-test
+  - 01-first-order-pdes#def:nonlinear-integrals
+  - 01-first-order-pdes#thm:charpit-equations
+  - 01-first-order-pdes#ex:lagrange-two-integrals
+  - 01-first-order-pdes#ex:clairaut-nonlinear-integral
 - id: topic-heat-equation
   source: partial-differential-equations-repo-derived
   source_note: Repo-derived source records the teaching intent for Heat Equation.

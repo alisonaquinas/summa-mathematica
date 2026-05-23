@@ -1,14 +1,42 @@
 [
   {
-    "id": "ex:first-order-pdes-check",
-    "problem": "Check a constructed first-order-pdes response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:transport-characteristics",
+    "problem": "Solve \\(z_x+z_y=0\\) with initial data \\(z(x,0)=\\sin x\\).",
+    "setup": "Here \\(P=1\\), \\(Q=1\\), and \\(R=0\\). The characteristic equations are\n\\(dx/ds=1\\), \\(dy/ds=1\\), \\(dz/ds=0\\).",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "From \\(dx/ds=dy/ds\\), get \\(x-y=C\\).",
+      "From \\(dz/ds=0\\), \\(z\\) is constant along each characteristic.",
+      "The characteristic through \\((x,y)\\) meets the initial line \\(y=0\\) at \\((x-y,0)\\).",
+      "Use the initial data there: \\(z(x,y)=\\sin(x-y)\\)."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The solution is \\(z(x,y)=\\sin(x-y)\\).",
+    "check": "\\(z_x=\\cos(x-y)\\) and \\(z_y=-\\cos(x-y)\\), so\n\\(z_x+z_y=0\\). Also \\(z(x,0)=\\sin x\\)."
+  },
+  {
+    "id": "ex:lagrange-two-integrals",
+    "problem": "Solve \\(x p+y q=z\\) by Lagrange's method.",
+    "setup": "This is \\(Pp+Qq=R\\) with \\(P=x\\), \\(Q=y\\), and \\(R=z\\), so the\nauxiliary equations are \\(dx/x=dy/y=dz/z\\).",
+    "steps": [
+      "From \\(dx/x=dy/y\\), integrate \\(d(\\log x)=d(\\log y)\\) to get \\(y/x=a\\). Let \\(u=y/x\\).",
+      "From \\(dx/x=dz/z\\), integrate \\(d(\\log x)=d(\\log z)\\) to get \\(z/x=b\\). Let \\(v=z/x\\).",
+      "The two first integrals \\(u=y/x\\) and \\(v=z/x\\) are independent where \\(x\\ne0\\), since they vary separately with \\(y\\) and \\(z\\).",
+      "Write the general solution as \\(\\phi(u,v)=0\\), equivalently \\(z=x f(y/x)\\) for an arbitrary differentiable \\(f\\)."
+    ],
+    "answer": "On \\(x\\ne0\\), the general integral is\n\\[\n  \\phi\\!\\left(\\frac{y}{x},\\frac{z}{x}\\right)=0,\n\\]\nor \\(z=x f(y/x)\\).",
+    "check": "If \\(r=y/x\\) and \\(z=x f(r)\\), then\n\\(p=f(r)-r f'(r)\\) and \\(q=f'(r)\\). Hence\n\\(xp+yq=x(f-rf')+xr f'=x f=z\\), as required."
+  },
+  {
+    "id": "ex:clairaut-nonlinear-integral",
+    "problem": "Find and verify a complete integral, and then find the singular\nintegral, for \\(z=xp+yq+p^2+q^2\\).",
+    "setup": "This is nonlinear because \\(p^2\\) and \\(q^2\\) appear. It has\nClairaut form \\(z=px+qy+f(p,q)\\) with \\(f(p,q)=p^2+q^2\\), so the standard\nClairaut method is more direct than Charpit.",
+    "steps": [
+      "Set \\(p=a\\) and \\(q=b\\), where \\(a,b\\) are constants.",
+      "Integrate \\(z_x=a\\), \\(z_y=b\\) to get \\(z=ax+by+C(a,b)\\).",
+      "Match the PDE's remaining term by taking \\(C(a,b)=a^2+b^2\\).",
+      "The complete integral is \\(z=ax+by+a^2+b^2\\).",
+      "For the singular integral, solve \\(\\partial z/\\partial a=x+2a=0\\) and \\(\\partial z/\\partial b=y+2b=0\\), so \\(a=-x/2\\), \\(b=-y/2\\)."
+    ],
+    "answer": "A complete integral is\n\\[\n  z=ax+by+a^2+b^2.\n\\]\nIts singular integral is\n\\[\n  z=-\\frac{x^2+y^2}{4}.\n\\]",
+    "check": "For the complete integral, \\(p=a\\) and \\(q=b\\), so the right side\nis \\(xa+yb+a^2+b^2=z\\). For the singular integral,\n\\(p=-x/2\\) and \\(q=-y/2\\), and\n\\(xp+yq+p^2+q^2=-(x^2+y^2)/4=z\\)."
   }
 ]

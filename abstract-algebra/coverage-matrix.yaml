@@ -46,12 +46,22 @@ topics:
   - 02-subgroups#ex:s3-cosets
 - id: topic-homomorphisms
   source: abstract-algebra-repo-derived
-  source_note: Repo-derived source records the teaching intent for Homomorphisms.
+  source_note: Repo-derived clean-room source remains the drafting spine. Real-source verification maps group homomorphisms, kernels, images, injectivity criteria, isomorphisms, automorphisms, and the First Isomorphism Theorem preview to Judson Ch. 9, Ch. 11, and Ch. 12; Pinter Ch. 9, Ch. 14, and Ch. 16; and Dummit-Foote sections 1.4, 1.6, and 3.3 as boundary and pedagogy checks. The chapter now includes original cyclic, symmetric, matrix-group, proof, synthesis, and error-diagnosis exercises.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
   - 03-homomorphisms#def:abstract-algebra-homomorphisms
+  - 03-homomorphisms#def:homomorphism-kernel
+  - 03-homomorphisms#def:homomorphism-image
+  - 03-homomorphisms#def:isomorphism-automorphism
+  - 03-homomorphisms#thm:homomorphism-identities
+  - 03-homomorphisms#thm:image-subgroup
+  - 03-homomorphisms#thm:kernel-normal
+  - 03-homomorphisms#thm:trivial-kernel-injective
+  - 03-homomorphisms#thm:isomorphism-transports-structure
+  - 03-homomorphisms#lemma:fibers-are-kernel-cosets
+  - 03-homomorphisms#thm:first-isomorphism-preview
   - 03-homomorphisms#thm:abstract-algebra-homomorphisms-test
 - id: topic-quotient-groups
   source: abstract-algebra-repo-derived

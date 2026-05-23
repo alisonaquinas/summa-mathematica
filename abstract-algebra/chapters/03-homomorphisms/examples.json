@@ -1,14 +1,50 @@
 [
   {
-    "id": "ex:homomorphisms-check",
-    "problem": "Check a constructed homomorphisms response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:cyclic-z18-to-z6",
+    "problem": "Compute the kernel and image of\n$\\varphi:\\mathbb{Z}_{18}\\to\\mathbb{Z}_6$ given by\n$\\varphi([x]_{18})=[2x]_6$.",
+    "setup": "The groups are additive. The formula is well-defined because\nreplacing $x$ by $x+18t$ changes $2x$ by $36t$, which is $0$ modulo $6$.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Check the operation law $\\varphi([x]+[y])=[2x+2y]=\\varphi([x])+\\varphi([y])$.",
+      "Solve $[2x]_6=[0]_6$, so $6\\mid 2x$, hence $3\\mid x$.",
+      "List the image values $[2x]_6$."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The kernel is\n$\\{[0],[3],[6],[9],[12],[15]\\}$ in $\\mathbb{Z}_{18}$. The image is\n$\\{[0],[2],[4]\\}$ in $\\mathbb{Z}_6$.",
+    "check": "The image has three elements and the kernel has six; this matches\nthe later First Isomorphism Theorem preview because $18/6=3$."
+  },
+  {
+    "id": "ex:s3-sign-kernel",
+    "problem": "For $\\operatorname{sgn}:S_3\\to\\{1,-1\\}$, compute kernel and\nimage.",
+    "setup": "The codomain is a multiplicative group. Even permutations map to\n$1$, odd permutations map to $-1$.",
+    "steps": [
+      "Use $\\operatorname{sgn}(\\sigma\\tau)=\\operatorname{sgn}(\\sigma)\\operatorname{sgn}(\\tau)$.",
+      "The kernel consists of permutations with sign $1$.",
+      "Since transpositions have sign $-1$, both codomain values occur."
+    ],
+    "answer": "The kernel is $A_3=\\{(),(123),(132)\\}$, and the image is\n$\\{1,-1\\}$.",
+    "check": "The kernel is normal by the kernel normality theorem; here it is\nalso the familiar index-two subgroup of $S_3$."
+  },
+  {
+    "id": "ex:determinant-gl2",
+    "problem": "Compute kernel and image for\n$\\det:GL_2(\\mathbb{R})\\to\\mathbb{R}^{\\times}$.",
+    "setup": "Both groups are multiplicative: matrix multiplication in the\ndomain and nonzero real multiplication in the codomain.",
+    "steps": [
+      "Use $\\det(AB)=\\det(A)\\det(B)$.",
+      "The kernel is the set of invertible matrices with determinant $1$.",
+      "For any $r\\in\\mathbb{R}^{\\times}$, the matrix $\\begin{pmatrix}r&0\\\\0&1\\end{pmatrix}$ has determinant $r$."
+    ],
+    "answer": "The kernel is $SL_2(\\mathbb{R})$, and the image is all of\n$\\mathbb{R}^{\\times}$.",
+    "check": "The determinant map is surjective but not injective, since many\ndifferent matrices have determinant $1$ [cite: judson-aata Example 11.6 and\nCh. 12.1]."
+  },
+  {
+    "id": "ex:inner-automorphism",
+    "problem": "Let $P\\in GL_2(\\mathbb{R})$. Show that\n$c_P(A)=PAP^{-1}$ defines an automorphism of $GL_2(\\mathbb{R})$.",
+    "setup": "The domain and codomain are the same group, so an automorphism must\nbe a bijective homomorphism.",
+    "steps": [
+      "Compute $c_P(AB)=PABP^{-1}=(PAP^{-1})(PBP^{-1})$.",
+      "The inverse map is $c_{P^{-1}}$.",
+      "Therefore $c_P$ is bijective and operation-preserving."
+    ],
+    "answer": "The map $A\\mapsto PAP^{-1}$ is an automorphism of\n$GL_2(\\mathbb{R})$.",
+    "check": "Conjugation changes coordinates inside the same group and\npreserves multiplication."
   }
 ]

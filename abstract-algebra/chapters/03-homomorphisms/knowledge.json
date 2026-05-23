@@ -3,17 +3,94 @@
   "definitions": [
     {
       "id": "def:abstract-algebra-homomorphisms",
-      "term": "Homomorphisms"
+      "deps": [
+        "def:abstract-algebra-groups"
+      ]
+    },
+    {
+      "id": "def:homomorphism-kernel",
+      "deps": [
+        "def:abstract-algebra-homomorphisms"
+      ]
+    },
+    {
+      "id": "def:homomorphism-image",
+      "deps": [
+        "def:abstract-algebra-homomorphisms"
+      ]
+    },
+    {
+      "id": "def:isomorphism-automorphism",
+      "deps": [
+        "def:abstract-algebra-homomorphisms"
+      ]
     }
   ],
   "theorems": [
     {
+      "id": "thm:homomorphism-identities",
+      "deps": [
+        "def:abstract-algebra-homomorphisms"
+      ]
+    },
+    {
+      "id": "thm:image-subgroup",
+      "deps": [
+        "def:homomorphism-image"
+      ]
+    },
+    {
+      "id": "thm:kernel-normal",
+      "deps": [
+        "def:homomorphism-kernel"
+      ]
+    },
+    {
+      "id": "thm:trivial-kernel-injective",
+      "deps": [
+        "def:homomorphism-kernel"
+      ]
+    },
+    {
+      "id": "thm:isomorphism-transports-structure",
+      "deps": [
+        "def:isomorphism-automorphism"
+      ]
+    },
+    {
+      "id": "lemma:fibers-are-kernel-cosets",
+      "deps": [
+        "def:homomorphism-kernel"
+      ]
+    },
+    {
+      "id": "thm:first-isomorphism-preview",
+      "deps": [
+        "lemma:fibers-are-kernel-cosets",
+        "thm:kernel-normal"
+      ]
+    },
+    {
       "id": "thm:abstract-algebra-homomorphisms-test",
-      "term": "Homomorphisms Test"
+      "deps": [
+        "thm:image-subgroup",
+        "thm:kernel-normal",
+        "thm:trivial-kernel-injective"
+      ]
     }
   ],
   "exports": [
     "def:abstract-algebra-homomorphisms",
+    "def:homomorphism-kernel",
+    "def:homomorphism-image",
+    "def:isomorphism-automorphism",
+    "thm:homomorphism-identities",
+    "thm:image-subgroup",
+    "thm:kernel-normal",
+    "thm:trivial-kernel-injective",
+    "thm:isomorphism-transports-structure",
+    "lemma:fibers-are-kernel-cosets",
+    "thm:first-isomorphism-preview",
     "thm:abstract-algebra-homomorphisms-test"
   ]
 }

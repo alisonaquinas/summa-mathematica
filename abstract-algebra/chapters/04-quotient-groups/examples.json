@@ -1,14 +1,50 @@
 [
   {
-    "id": "ex:quotient-groups-check",
-    "problem": "Check a constructed quotient-groups response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:z-mod-n-quotient",
+    "problem": "Realize $\\mathbb{Z}/n\\mathbb{Z}$ as a quotient group.",
+    "setup": "Work in the additive group $\\mathbb{Z}$. The subgroup\n$n\\mathbb{Z}$ is normal because $\\mathbb{Z}$ is abelian.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "The coset of $a$ is $a+n\\mathbb{Z}$, usually written $[a]_n$.",
+      "Coset addition is $[a]_n+[b]_n=[a+b]_n$.",
+      "The identity is $[0]_n$ and the inverse of $[a]_n$ is $[-a]_n$."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The familiar residue-class group $\\mathbb{Z}/n\\mathbb{Z}$ is\nthe quotient of $\\mathbb{Z}$ by the normal subgroup $n\\mathbb{Z}$.",
+    "check": "Changing $a$ by a multiple of $n$ and $b$ by a multiple of $n$\nchanges $a+b$ by a multiple of $n$, so the operation is well-defined."
+  },
+  {
+    "id": "ex:s3-mod-a3",
+    "problem": "Form the quotient of $S_3$ by\n$A_3=\\{e,(123),(132)\\}$.",
+    "setup": "The sign map\n$\\operatorname{sgn}:S_3\\to\\{1,-1\\}$ has kernel $A_3$, so $A_3$ is normal by\nthe kernel normality theorem.",
+    "steps": [
+      "The cosets are $A_3$ and $(12)A_3$.",
+      "The nonidentity coset squared is $A_3$, because $(12)^2=e$.",
+      "Thus the quotient has two elements."
+    ],
+    "answer": "$S_3/A_3$ is isomorphic to the cyclic group of order $2$.",
+    "check": "The quotient has order $[S_3:A_3]=2$, and the First Isomorphism\nTheorem later identifies it with the image of the sign map\n[cite: judson-aata Ch. 10 and Theorem 11.10]."
+  },
+  {
+    "id": "ex:nonnormal-coset-failure",
+    "problem": "Explain why $S_3/\\langle(12)\\rangle$ is not a quotient group.",
+    "setup": "Let $H=\\langle(12)\\rangle=\\{e,(12)\\}$.",
+    "steps": [
+      "Conjugating $(12)$ by $(123)$ gives $(23)$, which is not in $H$.",
+      "Thus $H$ is not normal.",
+      "The proposed product of cosets depends on representative choice: since $eH=(12)H$, multiplying by $(123)H$ gives either $(123)H$ or $(23)H$, which are different cosets."
+    ],
+    "answer": "The notation $S_3/H$ is only a set of cosets, not a quotient\ngroup.",
+    "check": "The failure is not size. The cosets still partition $S_3$; the\ngroup operation is what fails."
+  },
+  {
+    "id": "ex:commutator-quotient-s3",
+    "problem": "Identify $S_3/[S_3,S_3]$.",
+    "setup": "Every commutator has sign $1$, so $[S_3,S_3]\\leq A_3$.",
+    "steps": [
+      "Compute $[(12),(23)]=(132)$.",
+      "The element $(132)$ generates $A_3$.",
+      "Hence $A_3\\leq [S_3,S_3]$."
+    ],
+    "answer": "$[S_3,S_3]=A_3$, so\n$S_3/[S_3,S_3]\\cong S_3/A_3\\cong C_2$.",
+    "check": "The quotient is abelian, as the commutator-quotient theorem\npredicts."
   }
 ]

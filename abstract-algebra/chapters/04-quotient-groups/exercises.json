@@ -1,30 +1,110 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:quotient-groups-concept",
+      "type": "routine-quotient-computation",
+      "anchor": "exr:zn-quotient",
       "difficulty": "routine",
-      "originality_signature": "quotient-groups-concept-original",
-      "solution_anchor": "sol:quotient-groups-concept"
+      "originality_signature": "z-mod-8-coset-addition-inverse",
+      "solution_anchor": "sol:zn-quotient",
+      "problem": "In the additive group Z, verify 8Z normal, form Z/8Z, compute [3]+[7], and find the inverse of [5]."
+    },
+    {
+      "type": "conceptual-normality",
+      "anchor": "exr:abelian-normal-concept",
+      "difficulty": "routine",
+      "originality_signature": "abelian-normal-vs-s3-transposition-subgroup",
+      "solution_anchor": "sol:abelian-normal-concept",
+      "problem": "Explain why every subgroup of an abelian group is normal, and why this does not prove <(12)> normal in S_3."
+    },
+    {
+      "type": "proof",
+      "anchor": "exr:quotient-well-defined-proof",
+      "difficulty": "medium",
+      "originality_signature": "normal-subgroup-coset-product-representatives",
+      "solution_anchor": "sol:quotient-well-defined-proof",
+      "problem": "Prove directly that if N is normal in G, then (aN)(bN)=abN is independent of representatives."
+    },
+    {
+      "type": "symmetric-group-quotient",
+      "anchor": "exr:s3-a3-quotient",
+      "difficulty": "routine",
+      "originality_signature": "s3-mod-a3-sign-kernel-c2",
+      "solution_anchor": "sol:s3-a3-quotient",
+      "problem": "Verify A_3 normal in S_3 and identify S_3/A_3 up to isomorphism."
     },
     {
       "type": "synthesis",
-      "anchor": "exr:quotient-groups-synthesis",
+      "anchor": "exr:second-iso-integers",
       "difficulty": "medium",
-      "originality_signature": "quotient-groups-synthesis-original",
-      "solution_anchor": "sol:quotient-groups-synthesis"
+      "originality_signature": "second-isomorphism-z-4z-6z",
+      "solution_anchor": "sol:second-iso-integers",
+      "problem": "In Z, let A=4Z and N=6Z. Use the Second Isomorphism Theorem to identify A/(A cap N) with (A+N)/N."
+    },
+    {
+      "type": "commutator-quotient",
+      "anchor": "exr:s3-commutator-quotient",
+      "difficulty": "medium",
+      "originality_signature": "s3-derived-subgroup-a3-quotient-c2",
+      "solution_anchor": "sol:s3-commutator-quotient",
+      "problem": "Prove [S_3,S_3]=A_3 and identify S_3/[S_3,S_3]."
+    },
+    {
+      "type": "third-isomorphism",
+      "anchor": "exr:third-iso-integers",
+      "difficulty": "medium",
+      "originality_signature": "third-isomorphism-z-12z-4z",
+      "solution_anchor": "sol:third-iso-integers",
+      "problem": "Let K=12Z and N=4Z inside Z. Use the Third Isomorphism Theorem to identify (Z/K)/(N/K)."
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:nonnormal-error",
+      "difficulty": "medium",
+      "originality_signature": "s3-transposition-subgroup-nonnormal-quotient-error",
+      "solution_anchor": "sol:nonnormal-error",
+      "problem": "A student says S_3/<(12)> has three elements because <(12)> has order 2. Diagnose the error."
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:quotient-groups-concept",
-      "exercise_anchor": "exr:quotient-groups-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:zn-quotient",
+      "exercise_anchor": "exr:zn-quotient",
+      "solution": "Z is abelian, so 8Z is normal. In Z/8Z, [3]+[7]=[10]=[2], and the inverse of [5] is [-5]=[3]."
     },
     {
-      "anchor": "sol:quotient-groups-synthesis",
-      "exercise_anchor": "exr:quotient-groups-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:abelian-normal-concept",
+      "exercise_anchor": "exr:abelian-normal-concept",
+      "solution": "If G is abelian, ghg^-1=h for every h in H, so gHg^-1=H. This uses commutativity, which S_3 lacks; conjugating (12) by (123) gives (23), not in <(12)>."
+    },
+    {
+      "anchor": "sol:quotient-well-defined-proof",
+      "exercise_anchor": "exr:quotient-well-defined-proof",
+      "solution": "If aN=a'N and bN=b'N, write a'=an and b'=bm with n,m in N. Then a'b'=anbm=ab(b^-1 n b)m. Normality gives b^-1 n b in N, so a'b' lies in abN and a'b'N=abN."
+    },
+    {
+      "anchor": "sol:s3-a3-quotient",
+      "exercise_anchor": "exr:s3-a3-quotient",
+      "solution": "A_3 is the kernel of the sign map, hence normal. The quotient has cosets A_3 and (12)A_3; the nonidentity coset squares to A_3, so S_3/A_3 is cyclic of order 2."
+    },
+    {
+      "anchor": "sol:second-iso-integers",
+      "exercise_anchor": "exr:second-iso-integers",
+      "solution": "A+N=4Z+6Z=2Z and A cap N=12Z. The Second Isomorphism Theorem gives 4Z/12Z isomorphic to 2Z/6Z, both cyclic of order 3."
+    },
+    {
+      "anchor": "sol:s3-commutator-quotient",
+      "exercise_anchor": "exr:s3-commutator-quotient",
+      "solution": "Every commutator has sign 1, so [S_3,S_3] is contained in A_3. Also [(12),(23)]=(132), which generates A_3, so [S_3,S_3]=A_3. The quotient is S_3/A_3, hence C_2."
+    },
+    {
+      "anchor": "sol:third-iso-integers",
+      "exercise_anchor": "exr:third-iso-integers",
+      "solution": "Since 12Z is contained in 4Z and all subgroups of Z are normal, the Third Isomorphism Theorem gives (Z/12Z)/(4Z/12Z) isomorphic to Z/4Z."
+    },
+    {
+      "anchor": "sol:nonnormal-error",
+      "exercise_anchor": "exr:nonnormal-error",
+      "solution": "The subgroup <(12)> is not normal in S_3, since (123)(12)(123)^-1=(23). Its cosets exist as a partition, but coset multiplication is not well-defined, so S_3/<(12)> is not a quotient group."
     }
   ]
 }

@@ -2,18 +2,95 @@
   "chapter": "04-quotient-groups",
   "definitions": [
     {
+      "id": "def:normal-subgroup",
+      "deps": [
+        "02-subgroups#def:abstract-algebra-subgroups",
+        "02-subgroups#def:coset-and-index"
+      ]
+    },
+    {
+      "id": "def:quotient-group",
+      "deps": [
+        "def:normal-subgroup"
+      ]
+    },
+    {
       "id": "def:abstract-algebra-quotient-groups",
-      "term": "Quotient Groups"
+      "deps": [
+        "def:quotient-group"
+      ]
+    },
+    {
+      "id": "def:commutator-subgroup",
+      "deps": [
+        "def:normal-subgroup"
+      ]
     }
   ],
   "theorems": [
     {
+      "id": "thm:normality-tests",
+      "deps": [
+        "def:normal-subgroup"
+      ]
+    },
+    {
+      "id": "thm:quotient-group-construction",
+      "deps": [
+        "def:normal-subgroup",
+        "def:quotient-group"
+      ]
+    },
+    {
+      "id": "thm:first-isomorphism-theorem",
+      "deps": [
+        "def:quotient-group",
+        "03-homomorphisms#def:homomorphism-kernel",
+        "03-homomorphisms#def:homomorphism-image"
+      ]
+    },
+    {
+      "id": "thm:second-isomorphism-theorem",
+      "deps": [
+        "thm:first-isomorphism-theorem"
+      ]
+    },
+    {
+      "id": "thm:third-isomorphism-theorem",
+      "deps": [
+        "thm:first-isomorphism-theorem"
+      ]
+    },
+    {
+      "id": "thm:commutator-quotient-abelian",
+      "deps": [
+        "def:commutator-subgroup",
+        "thm:quotient-group-construction"
+      ]
+    },
+    {
       "id": "thm:abstract-algebra-quotient-groups-test",
-      "term": "Quotient Groups Test"
+      "deps": [
+        "thm:quotient-group-construction",
+        "thm:first-isomorphism-theorem"
+      ]
     }
   ],
   "exports": [
+    "def:normal-subgroup",
+    "def:quotient-group",
     "def:abstract-algebra-quotient-groups",
-    "thm:abstract-algebra-quotient-groups-test"
+    "def:commutator-subgroup",
+    "thm:normality-tests",
+    "thm:quotient-group-construction",
+    "thm:first-isomorphism-theorem",
+    "thm:second-isomorphism-theorem",
+    "thm:third-isomorphism-theorem",
+    "thm:commutator-quotient-abelian",
+    "thm:abstract-algebra-quotient-groups-test",
+    "ex:z-mod-n-quotient",
+    "ex:s3-mod-a3",
+    "ex:nonnormal-coset-failure",
+    "ex:commutator-quotient-s3"
   ]
 }

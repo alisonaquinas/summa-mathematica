@@ -65,12 +65,21 @@ topics:
   - 03-homomorphisms#thm:abstract-algebra-homomorphisms-test
 - id: topic-quotient-groups
   source: abstract-algebra-repo-derived
-  source_note: Repo-derived source records the teaching intent for Quotient Groups.
+  source_note: Repo-derived clean-room source remains the drafting spine. Real-source verification maps normal subgroups, quotient/factor group construction, well-defined coset multiplication, Z/nZ, S3/A3, commutator-subgroup quotients, and the First/Second/Third Isomorphism Theorems to Judson Ch. 10 and Theorems 11.10/11.12, Pinter Ch. 15-16, and Dummit-Foote sections 3.1/3.3 as boundary and pedagogy checks. The chapter now includes original quotient examples, proofs, synthesis work, and error diagnosis.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
+  - 04-quotient-groups#def:normal-subgroup
+  - 04-quotient-groups#def:quotient-group
   - 04-quotient-groups#def:abstract-algebra-quotient-groups
+  - 04-quotient-groups#def:commutator-subgroup
+  - 04-quotient-groups#thm:normality-tests
+  - 04-quotient-groups#thm:quotient-group-construction
+  - 04-quotient-groups#thm:first-isomorphism-theorem
+  - 04-quotient-groups#thm:second-isomorphism-theorem
+  - 04-quotient-groups#thm:third-isomorphism-theorem
+  - 04-quotient-groups#thm:commutator-quotient-abelian
   - 04-quotient-groups#thm:abstract-algebra-quotient-groups-test
 - id: topic-group-actions
   source: abstract-algebra-repo-derived

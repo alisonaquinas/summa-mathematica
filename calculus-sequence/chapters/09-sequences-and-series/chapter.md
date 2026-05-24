@@ -78,7 +78,7 @@ or powers depending on `n` suggest ratio or root tests.
 | Visible structure | First test to try | What it can prove |
 |---|---|---|
 | `a_n` does not approach `0` | nth-term divergence test | divergence only |
-| `ar^n` or a constant ratio | geometric series | exact sum when `|r|<1` |
+| `ar^n` or a constant ratio | geometric series | exact sum when `\|r\|<1` |
 | `1/n^p` behavior | p-series or comparison | convergence for `p>1`, divergence for `p<=1` |
 | positive decreasing term like `f(n)` | integral test | convergence or divergence with an improper integral |
 | bounded above/below by a model series | direct or limit comparison | transfer behavior from a known positive series |

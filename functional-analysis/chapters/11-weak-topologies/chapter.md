@@ -34,12 +34,12 @@ The core theorems of functional analysis work only when the norm, topology, line
 ## Main Answer
 
 > [!def] Functional Analysis Weak Topologies {#def:functional-analysis-weak-topologies}
-> The weak topology on X is the coarsest making every f in X* continuous. Weak-star topology on X* is pointwise convergence on X.
+> The weak topology on X is the coarsest making every f in $X^*$ continuous. Weak-star topology on $X^*$ is pointwise convergence on X.
 
 > [!thm] Functional Analysis Weak Topologies Test {#thm:functional-analysis-weak-topologies-test}
-> Banach-Alaoglu: the closed unit ball of X* is compact in weak-star topology. In reflexive spaces, closed bounded sets are weakly relatively compact.
+> Banach-Alaoglu: the closed unit ball of $X^*$ is compact in weak-star topology. In reflexive spaces, closed bounded sets are weakly relatively compact.
 > [!proof]
-> Embed the dual ball into a product of compact scalar disks indexed by X and use Tychonoff. Reflexivity identifies X with X**. Norm convergence implies weak convergence; e_n -> 0 weakly in l^2 but not in norm.
+> Embed the dual ball into a product of compact scalar disks indexed by X and use Tychonoff. Reflexivity identifies X with $X^{**}$. Norm convergence implies weak convergence; e_n -> 0 weakly in l^2 but not in norm.
 
 ## Source-Aligned Teaching Core
 

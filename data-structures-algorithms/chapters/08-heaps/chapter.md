@@ -16,9 +16,9 @@ exports:
 
 <!-- markdownlint-disable MD028 MD029 -->
 
-# Heaps
+## Heaps
 
-## Teaching Target
+### Teaching Target
 
 This remediated chapter teaches from the DSA source spine: [cite: ods-python-pdf], [cite: open-guide-dsa-pdf], [cite: opendsa-everything-web].
 
@@ -31,14 +31,14 @@ Load-bearing ideas:
 - trickle down
 - build heap
 
-## Definitions And Contracts
+### Definitions And Contracts
 
 > [!def] Heaps Core Idea {#def:data-structures-algorithms-heaps}
 > A binary min-heap is a complete binary tree whose parent key is no larger than either child key, commonly stored in an array.
 
 A heap is not sorted. It promises only that the minimum is at the root. In zero-based indexing, parent of `i` is `(i-1)//2`, left child is `2i+1`, and right child is `2i+2`. Completeness keeps height logarithmic.
 
-## Pseudocode
+### Pseudocode
 
 ```text
 insert(x):
@@ -55,11 +55,11 @@ extract_min():
     return min
 ```
 
-## Worked Trace
+### Worked Trace
 
 Insert 4 into `[2,5,3,9,7]`: append at index 5; parent index 2 has value 3, so stop. Extract min from `[2,5,3,9,7,4]`: move 4 to root, swap with child 3, producing `[3,5,4,9,7]`.
 
-## Correctness And Cost
+### Correctness And Cost
 
 > [!thm] Heaps Use Test {#thm:data-structures-algorithms-heaps-test}
 > A solution is complete only when it states the contract, traces the construction, gives a correctness reason, and derives the relevant cost.
@@ -68,19 +68,19 @@ Insert 4 into `[2,5,3,9,7]`: append at index 5; parent index 2 has value 3, so s
 
 Insert and extract cost `O(log n)` because an item moves along one path. `find_min` is `O(1)`. Bottom-up build-heap is `O(n)` because most nodes are near leaves and move little.
 
-## Failure Diagnostics
+### Failure Diagnostics
 
 Do not binary-search a heap array; heap order is vertical. A heap is good for repeated priority removal, not for arbitrary membership or sorted iteration.
 
-## Worked Examples
+### Worked Examples
 
-### Worked Example 1: Index formulas
+#### Worked Example 1: Index formulas
 
 **Problem.** For zero-based index 6, find parent and children.
 
 **Solution.** Parent 2; children 13 and 14 if within size.
 
-### Worked Example 2: Extract trace
+#### Worked Example 2: Extract trace
 
 **Problem.** Extract min from `[1,4,2,8,5]`.
 

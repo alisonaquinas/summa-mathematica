@@ -17,9 +17,9 @@ exports:
 
 <!-- markdownlint-disable MD028 MD029 -->
 
-# Algorithmic Thinking
+## Algorithmic Thinking
 
-## Teaching Target
+### Teaching Target
 
 This remediated chapter teaches from the DSA source spine rather than the former scaffold: [cite: open-guide-dsa-pdf], [cite: ods-python-pdf], [cite: opendsa-everything-web].
 
@@ -31,14 +31,14 @@ Load-bearing ideas:
 - cost models
 - edge-case tests
 
-## Definitions And Contracts
+### Definitions And Contracts
 
 > [!def] Algorithmic Thinking Core Idea {#def:data-structures-algorithms-algorithmic-thinking}
 > An algorithm is a finite, unambiguous procedure that maps every input satisfying its precondition to an output satisfying its postcondition.
 
 For `max_index(A)`, require `len(A) > 0`; return an index `best` whose value is at least every `A[j]`. Correctness is about this postcondition. Complexity is about the primitive operations used. Representation asks what operations the data layout makes cheap.
 
-## Pseudocode
+### Pseudocode
 
 ```text
 max_index(A):
@@ -50,11 +50,11 @@ max_index(A):
     return best
 ```
 
-## Worked Trace
+### Worked Trace
 
 On `[4,9,2,9,7]`, start `best=0`. At index 1 update to 1. At index 2 keep 1. At index 3 the value ties, so strict comparison keeps the first maximum. At index 4 keep 1. Output index 1.
 
-## Correctness And Cost
+### Correctness And Cost
 
 > [!thm] Algorithmic Thinking Use Test {#thm:data-structures-algorithms-algorithmic-thinking-test}
 > A solution is complete only when it states the contract, traces the construction, gives a correctness reason, and derives the relevant cost.
@@ -63,19 +63,19 @@ On `[4,9,2,9,7]`, start `best=0`. At index 1 update to 1. At index 2 keep 1. At 
 
 Invariant: after scanning positions `0..i`, `best` indexes a maximum in that prefix. Initialization holds for the first item. Each comparison either installs a larger value or preserves the old maximum. The loop scans once, so time is `O(n)` and extra space is `O(1)`.
 
-## Failure Diagnostics
+### Failure Diagnostics
 
 Returning the maximum value instead of its index violates the contract. Ignoring empty input hides an invalid array access. Good tests include empty input, one item, duplicate maxima, negative values, and maximum at the end.
 
-## Worked Examples
+### Worked Examples
 
-### Worked Example 1: Invariant trace
+#### Worked Example 1: Invariant trace
 
 **Problem.** Trace `max_index` on `[3,1,6,6,2]`.
 
 **Solution.** The `best` values are 0,0,2,2,2; output is index 2.
 
-### Worked Example 2: Counterexample
+#### Worked Example 2: Counterexample
 
 **Problem.** Test the claim that `best` is always the final index scanned on `[8,5,4]`.
 

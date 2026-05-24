@@ -16,9 +16,9 @@ exports:
 
 <!-- markdownlint-disable MD028 MD029 -->
 
-# Shortest Paths
+## Shortest Paths
 
-## Teaching Target
+### Teaching Target
 
 This remediated chapter teaches from the DSA source spine: [cite: open-guide-dsa-pdf], [cite: opendsa-everything-web], [cite: ods-python-pdf].
 
@@ -31,14 +31,14 @@ Load-bearing ideas:
 - negative edges
 - predecessor reconstruction
 
-## Definitions And Contracts
+### Definitions And Contracts
 
 > [!def] Shortest Paths Core Idea {#def:data-structures-algorithms-shortest-paths}
 > A shortest-path algorithm computes minimum total edge-weight paths from a source, storing distance estimates and predecessors.
 
 Relaxation is the core step: improve `dist[v]` if `dist[u]+w(u,v)` is smaller. BFS handles unweighted graphs. Dijkstra finalizes the smallest tentative distance and requires nonnegative edges. Bellman-Ford relaxes all edges repeatedly and handles negative edges unless a reachable negative cycle exists.
 
-## Pseudocode
+### Pseudocode
 
 ```text
 relax(u, v, w):
@@ -55,11 +55,11 @@ Dijkstra(s):
         for edge u->v with weight w: relax(u,v,w)
 ```
 
-## Worked Trace
+### Worked Trace
 
 Edges `A->B:4`, `A->C:1`, `C->B:2`. From `A`, first set `B=4`, `C=1`. Settle `C`; relaxing `C->B` improves `B` to 3 with parent `C`. Reconstruct `A,C,B`.
 
-## Correctness And Cost
+### Correctness And Cost
 
 > [!thm] Shortest Paths Use Test {#thm:data-structures-algorithms-shortest-paths-test}
 > A solution is complete only when it states the contract, traces the construction, gives a correctness reason, and derives the relevant cost.
@@ -68,19 +68,19 @@ Edges `A->B:4`, `A->C:1`, `C->B:2`. From `A`, first set `B=4`, `C=1`. Settle `C`
 
 Dijkstra is correct with nonnegative weights because no later unsettled path can reduce the smallest tentative distance without adding nonnegative length. Bellman-Ford uses `V-1` passes because simple shortest paths use at most `V-1` edges. Costs: Dijkstra with heap `O((V+E) log V)`, Bellman-Ford `O(VE)`.
 
-## Failure Diagnostics
+### Failure Diagnostics
 
 Dijkstra can fail with negative edges. Negative cycles make finite shortest paths undefined. A predecessor table must be updated only when a distance improves.
 
-## Worked Examples
+### Worked Examples
 
-### Worked Example 1: Relaxation
+#### Worked Example 1: Relaxation
 
 **Problem.** Relax `S->A:6`, `S->B:2`, `B->A:1`.
 
 **Solution.** After `S`, `A=6`, `B=2`; relaxing `B->A` improves `A` to 3.
 
-### Worked Example 2: Path reconstruction
+#### Worked Example 2: Path reconstruction
 
 **Problem.** Parents are `D<-B`, `B<-A`, `A<-S`; reconstruct path to `D`.
 

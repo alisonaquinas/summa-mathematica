@@ -16,9 +16,9 @@ exports:
 
 <!-- markdownlint-disable MD028 MD029 -->
 
-# Arrays And Lists
+## Arrays And Lists
 
-## Teaching Target
+### Teaching Target
 
 This remediated chapter teaches from the DSA source spine rather than the former scaffold: [cite: ods-python-pdf], [cite: open-guide-dsa-pdf], [cite: opendsa-everything-web].
 
@@ -31,14 +31,14 @@ Load-bearing ideas:
 - shifts
 - circular buffers
 
-## Definitions And Contracts
+### Definitions And Contracts
 
 > [!def] Arrays And Lists Core Idea {#def:data-structures-algorithms-arrays-and-lists}
 > An array-backed list stores logical item `i` at a computable position in a contiguous block; a dynamic array separates size `n` from capacity `c`.
 
 Indexing is cheap because address calculation is direct. Ordered middle insertion and deletion are costly because a suffix shifts. A dynamic array grows by allocating a larger block and copying live items. Doubling capacity makes the spikes rare enough for amortized constant append.
 
-## Pseudocode
+### Pseudocode
 
 ```text
 append(x):
@@ -56,11 +56,11 @@ remove(i):
     return x
 ```
 
-## Worked Trace
+### Worked Trace
 
 With capacity 2 and values `[a,b]`, appending `c` resizes to 4, copies `a,b`, writes `c`, and leaves one spare slot. Appending `d` uses the spare slot. Appending `e` resizes to 8.
 
-## Correctness And Cost
+### Correctness And Cost
 
 > [!thm] Arrays And Lists Use Test {#thm:data-structures-algorithms-arrays-and-lists-test}
 > A solution is complete only when it states the contract, traces the construction, gives a correctness reason, and derives the relevant cost.
@@ -69,19 +69,19 @@ With capacity 2 and values `[a,b]`, appending `c` resizes to 4, copies `a,b`, wr
 
 `get` and `set` are `O(1)`. `add(i,x)` and `remove(i)` shift `Theta(n-i)` items. Across `m` doubling appends, total copied items are less than `2m`, so append is `O(1)` amortized. A circular buffer maps logical `i` to `(head+i) mod capacity`.
 
-## Failure Diagnostics
+### Failure Diagnostics
 
 Confusing capacity with size reads unused slots. Growing by one cell makes `m` appends cost `Theta(m^2)` copies. Forgetting modulo in a circular buffer eventually runs past the array.
 
-## Worked Examples
+### Worked Examples
 
-### Worked Example 1: Resize trace
+#### Worked Example 1: Resize trace
 
 **Problem.** Start capacity 1. Append `A,B,C,D,E`; record capacities.
 
 **Solution.** Capacities after appends: 1,2,4,4,8.
 
-### Worked Example 2: Shift trace
+#### Worked Example 2: Shift trace
 
 **Problem.** Remove index 1 from `[10,20,30,40]`.
 

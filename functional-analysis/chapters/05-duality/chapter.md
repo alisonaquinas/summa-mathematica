@@ -34,10 +34,10 @@ The core theorems of functional analysis work only when the norm, topology, line
 ## Main Answer
 
 > [!def] Functional Analysis Duality {#def:functional-analysis-duality}
-> The continuous dual X* is the Banach space of bounded linear functionals with ||f||=sup_{||x||<=1}|f(x)|. The canonical embedding is Jx(f)=f(x).
+> The continuous dual $X^*$ is the Banach space of bounded linear functionals with ||f||=sup_{||x||<=1}|f(x)|. The canonical embedding is Jx(f)=f(x).
 
 > [!thm] Functional Analysis Duality Test {#thm:functional-analysis-duality-test}
-> Hilbert Riesz represents H* by inner products; (l^p)*=l^q for 1<p<infinity; reflexivity means J maps X onto X**.
+> Hilbert Riesz represents $H^*$ by inner products; $(l^p)^*=l^q$ for 1<p<infinity; reflexivity means J maps X onto $X^{**}$.
 > [!proof]
 > Holder gives l^q functionals on l^p. Hahn-Banach gives J is isometric. Evaluation on C[0,1] has norm 1. Hilbert spaces and l^p for 1<p<infinity are reflexive; l^1 and c_0 are not.
 

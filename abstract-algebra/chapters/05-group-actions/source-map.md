@@ -35,7 +35,7 @@ Relevant local source-note and manifest evidence:
 | Class equation context | `thm:class-equation`; Exercise 5 | Dummit-Foote section 4.1; Judson Ch. 14 |
 | Fixed point sets and Burnside lemma | `def:fixed-point-set`, `thm:burnside-lemma`, `ex:burnside-square-colorings`; Exercise 6 | Dummit-Foote section 4.3; Judson Ch. 14.4; glossary locator for Burnside/Cauchy-Frobenius |
 | Sylow subgroups, proof route, and constraints | `def:sylow-subgroup`, `thm:sylow-theorems`, `ex:sylow-order-twenty-one`, `ex:sylow-proof-route-order-forty-five`; Exercises 7-9 | Dummit-Foote section 4.5; Judson Ch. 15; glossary locator for Sylow existence, conjugacy, count divisibility, and `n_p = 1 mod p` |
-| Simple-group endpoint | Simple groups and Jordan-Holder endpoint section; Exercise 9 | Dummit-Foote section 4.5 and Jordan-Holder source notes | Uses Sylow normality tests as a first-course bridge toward composition factors. |
+| Simple-group endpoint | Simple groups and Jordan-Holder endpoint section; Exercise 9 | Dummit-Foote section 4.5 and Jordan-Holder source notes; uses Sylow normality tests as a first-course bridge toward composition factors. |
 | Exercise set and complete solutions | `exercises.json`; chapter Exercises and Complete Solutions sections | Original exercises derived from the chapter theorem inventory and examples |
 
 ## Integrity Notes

@@ -17,9 +17,9 @@ exports:
 
 <!-- markdownlint-disable MD028 MD029 -->
 
-# Sorting
+## Sorting
 
-## Teaching Target
+### Teaching Target
 
 This remediated chapter teaches from the DSA source spine: [cite: ods-python-pdf], [cite: open-guide-dsa-pdf], [cite: opendsa-everything-web], [cite: knuth-taocp-vol3-sorting-and-searching].
 
@@ -34,14 +34,14 @@ Load-bearing ideas:
 - counting and radix sort
 - lower bound
 
-## Definitions And Contracts
+### Definitions And Contracts
 
 > [!def] Sorting Core Idea {#def:data-structures-algorithms-sorting}
 > Sorting rearranges records into nondecreasing key order; a stable sort preserves relative order of records with equal keys.
 
 Insertion sort is simple and good on small nearly sorted arrays. Mergesort guarantees `O(n log n)` and can be stable with extra memory. Quicksort is often fast but needs pivot care. Heapsort is in-place with worst-case `O(n log n)` but not stable. Counting and radix sort need structured bounded keys.
 
-## Pseudocode
+### Pseudocode
 
 ```text
 merge_sort(A):
@@ -59,11 +59,11 @@ partition(A, lo, hi):
     return i
 ```
 
-## Worked Trace
+### Worked Trace
 
 Insertion sort `[4,1,3]`: shift 4 to insert 1, giving `[1,4,3]`; shift 4 to insert 3, giving `[1,3,4]`. Stability: sorting `(A,2),(B,1),(C,2)` by key should keep `A` before `C`.
 
-## Correctness And Cost
+### Correctness And Cost
 
 > [!thm] Sorting Use Test {#thm:data-structures-algorithms-sorting-test}
 > A solution is complete only when it states the contract, traces the construction, gives a correctness reason, and derives the relevant cost.
@@ -72,19 +72,19 @@ Insertion sort `[4,1,3]`: shift 4 to insert 1, giving `[1,4,3]`; shift 4 to inse
 
 Comparison sorting has a decision-tree lower bound: `n!` input orders require height at least `log2(n!) = Omega(n log n)`. Non-comparison sorts beat this only by using key assumptions. Selection depends on stability, memory, key type, worst-case guarantee, and presortedness.
 
-## Failure Diagnostics
+### Failure Diagnostics
 
 Counting sort is not general-purpose if key range is huge. Quicksort is not normally stable. Bubble sort is quadratic and usually only pedagogical.
 
-## Worked Examples
+### Worked Examples
 
-### Worked Example 1: Stable output
+#### Worked Example 1: Stable output
 
 **Problem.** Sort `(a,3),(b,2),(c,3)` by key stably.
 
 **Solution.** `(b,2),(a,3),(c,3)`.
 
-### Worked Example 2: Counting fit
+#### Worked Example 2: Counting fit
 
 **Problem.** Can counting sort handle arbitrary 64-bit IDs by allocating max-key slots?
 

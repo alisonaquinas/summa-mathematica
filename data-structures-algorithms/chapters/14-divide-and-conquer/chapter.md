@@ -17,9 +17,9 @@ exports:
 
 <!-- markdownlint-disable MD028 MD029 -->
 
-# Divide And Conquer
+## Divide And Conquer
 
-## Teaching Target
+### Teaching Target
 
 This remediated chapter teaches from the DSA source spine: [cite: open-guide-dsa-pdf], [cite: open-guide-dsa-pdf], [cite: ods-python-pdf], [cite: opendsa-everything-web].
 
@@ -32,14 +32,14 @@ Load-bearing ideas:
 - recurrences
 - induction proof
 
-## Definitions And Contracts
+### Definitions And Contracts
 
 > [!def] Divide And Conquer Core Idea {#def:data-structures-algorithms-divide-and-conquer}
 > Divide and conquer solves a problem by splitting it into smaller independent subproblems, solving them recursively, and combining their answers.
 
 The design must name what shrinks. Binary search shrinks an interval. Mergesort shrinks array length. The base case stops recursion before the problem becomes invalid. The combine step may be trivial or central.
 
-## Pseudocode
+### Pseudocode
 
 ```text
 binary_search(A, x, lo, hi):
@@ -50,11 +50,11 @@ binary_search(A, x, lo, hi):
     return binary_search(A,x,mid+1,hi)
 ```
 
-## Worked Trace
+### Worked Trace
 
 Search for 14 in `[2,5,8,11,14,17,20]`. Middle 11 sends search right to indices 4..6. Middle 17 sends search left to 4..4. Index 4 stores 14.
 
-## Correctness And Cost
+### Correctness And Cost
 
 > [!thm] Divide And Conquer Use Test {#thm:data-structures-algorithms-divide-and-conquer-test}
 > A solution is complete only when it states the contract, traces the construction, gives a correctness reason, and derives the relevant cost.
@@ -63,19 +63,19 @@ Search for 14 in `[2,5,8,11,14,17,20]`. Middle 11 sends search right to indices 
 
 Binary search satisfies `T(n)=T(n/2)+O(1)=O(log n)`. Mergesort satisfies `T(n)=2T(n/2)+O(n)=O(n log n)`. Correctness is usually induction on input size plus a combine-step argument.
 
-## Failure Diagnostics
+### Failure Diagnostics
 
 If subproblems overlap heavily, dynamic programming may fit better. If recursive calls do not shrink, termination fails. In fixed-width languages, compute midpoint as `lo+(hi-lo)//2`.
 
-## Worked Examples
+### Worked Examples
 
-### Worked Example 1: Recurrence setup
+#### Worked Example 1: Recurrence setup
 
 **Problem.** Mergesort splits into halves and merges linearly. Write recurrence.
 
 **Solution.** `T(n)=2T(n/2)+cn`, with base `T(1)=d`.
 
-### Worked Example 2: Base case
+#### Worked Example 2: Base case
 
 **Problem.** Base case for recursive maximum of an array slice?
 

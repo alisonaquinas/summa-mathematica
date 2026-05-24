@@ -16,9 +16,9 @@ exports:
 
 <!-- markdownlint-disable MD028 MD029 -->
 
-# Graphs
+## Graphs
 
-## Teaching Target
+### Teaching Target
 
 This remediated chapter teaches from the DSA source spine: [cite: ods-python-pdf], [cite: open-guide-dsa-pdf], [cite: opendsa-everything-web].
 
@@ -31,14 +31,14 @@ Load-bearing ideas:
 - adjacency list
 - adjacency matrix
 
-## Definitions And Contracts
+### Definitions And Contracts
 
 > [!def] Graphs Core Idea {#def:data-structures-algorithms-graphs}
 > A graph is a set of vertices plus edges connecting pairs of vertices; edges may be directed, undirected, weighted, or unweighted.
 
 Modeling chooses what vertices and edges mean. Courses with prerequisites form a directed graph. Friendships form an undirected graph. Representation controls storage and query costs: matrices answer edge existence quickly but store `V^2`; lists store neighbor entries and fit sparse graphs.
 
-## Pseudocode
+### Pseudocode
 
 ```text
 add_edge(u, v):
@@ -47,11 +47,11 @@ add_edge(u, v):
         Adj[v].append(u)
 ```
 
-## Worked Trace
+### Worked Trace
 
 For directed edges `A->B`, `A->C`, `B->D`, adjacency lists are `A:[B,C]`, `B:[D]`, `C:[]`, `D:[]`. The matrix has true entries at `(A,B)`, `(A,C)`, and `(B,D)`.
 
-## Correctness And Cost
+### Correctness And Cost
 
 > [!thm] Graphs Use Test {#thm:data-structures-algorithms-graphs-test}
 > A solution is complete only when it states the contract, traces the construction, gives a correctness reason, and derives the relevant cost.
@@ -60,19 +60,19 @@ For directed edges `A->B`, `A->C`, `B->D`, adjacency lists are `A:[B,C]`, `B:[D]
 
 Adjacency-list storage is `Theta(V+E)` for directed graphs and `Theta(V+2E)` for undirected graphs. Matrix storage is `Theta(V^2)` regardless of edge count. Dense graphs may justify matrices; sparse graphs usually favor lists.
 
-## Failure Diagnostics
+### Failure Diagnostics
 
 Do not use a huge matrix for a sparse graph. Do not forget both directions for undirected edges. Do not model irreversible transitions as undirected edges.
 
-## Worked Examples
+### Worked Examples
 
-### Worked Example 1: List representation
+#### Worked Example 1: List representation
 
 **Problem.** Represent triangle `A-B`, `B-C`, `C-A` by adjacency lists.
 
 **Solution.** `A:[B,C]`, `B:[A,C]`, `C:[B,A]`; six total neighbor entries.
 
-### Worked Example 2: Modeling
+#### Worked Example 2: Modeling
 
 **Problem.** Model subway stations and direct tracks.
 

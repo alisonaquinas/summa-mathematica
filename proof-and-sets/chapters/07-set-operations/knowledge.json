@@ -3,17 +3,53 @@
   "definitions": [
     {
       "id": "def:set-operations",
-      "term": "Set Operations"
+      "deps": [
+        "def:set",
+        "def:element"
+      ]
+    },
+    {
+      "id": "def:union",
+      "deps": [
+        "def:set-operations"
+      ]
+    },
+    {
+      "id": "def:intersection",
+      "deps": [
+        "def:set-operations"
+      ]
+    },
+    {
+      "id": "def:set-difference",
+      "deps": [
+        "def:set-operations"
+      ]
+    },
+    {
+      "id": "def:complement",
+      "deps": [
+        "def:set-operations"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:set-operations-test",
-      "term": "Set Operations Test"
+      "deps": [
+        "def:union",
+        "def:intersection",
+        "def:set-difference",
+        "def:complement"
+      ]
     }
   ],
   "exports": [
     "def:set-operations",
+    "def:union",
+    "def:intersection",
+    "def:set-difference",
+    "def:complement",
     "thm:set-operations-test"
   ]
 }

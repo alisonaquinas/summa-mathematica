@@ -1,4 +1,6 @@
 # Source Map
 
-- Clean-room source: `proof-and-sets-repo-derived`.
-- Raw external prose was not used for drafting.
+- Clean-room source: `proof-and-sets-repo-derived` ch.6.
+- Load-bearing topics: induction statements, base cases, induction hypotheses,
+  induction steps, strong induction, and common failure modes.
+- Rights status: repository-owned synthesis; no restricted prose copied.

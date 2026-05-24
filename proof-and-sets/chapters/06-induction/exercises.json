@@ -1,30 +1,54 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:induction-concept",
+      "type": "setup",
+      "anchor": "exr:identify-induction-statement",
       "difficulty": "routine",
-      "originality_signature": "induction-concept-original",
-      "solution_anchor": "sol:induction-concept"
+      "originality_signature": "proof-sets-ch06-identify-induction-statement",
+      "solution_anchor": "sol:identify-induction-statement"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:induction-synthesis",
+      "type": "proof",
+      "anchor": "exr:ordinary-induction-sum",
       "difficulty": "medium",
-      "originality_signature": "induction-synthesis-original",
-      "solution_anchor": "sol:induction-synthesis"
+      "originality_signature": "proof-sets-ch06-ordinary-induction-sum",
+      "solution_anchor": "sol:ordinary-induction-sum"
+    },
+    {
+      "type": "method-selection",
+      "anchor": "exr:strong-vs-ordinary-induction",
+      "difficulty": "medium",
+      "originality_signature": "proof-sets-ch06-strong-vs-ordinary",
+      "solution_anchor": "sol:strong-vs-ordinary-induction"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:induction-missing-base",
+      "difficulty": "medium",
+      "originality_signature": "proof-sets-ch06-induction-missing-base",
+      "solution_anchor": "sol:induction-missing-base"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:induction-concept",
-      "exercise_anchor": "exr:induction-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:identify-induction-statement",
+      "exercise_anchor": "exr:identify-induction-statement",
+      "solution": "Name the induction variable, starting index, and exact statement P(n) before writing the base case or step."
     },
     {
-      "anchor": "sol:induction-synthesis",
-      "exercise_anchor": "exr:induction-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:ordinary-induction-sum",
+      "exercise_anchor": "exr:ordinary-induction-sum",
+      "solution": "Verify the base case, assume P(k), add the next term, algebraically simplify to the P(k+1) target, and close the induction."
+    },
+    {
+      "anchor": "sol:strong-vs-ordinary-induction",
+      "exercise_anchor": "exr:strong-vs-ordinary-induction",
+      "solution": "Use ordinary induction when P(k) directly gives P(k+1); use strong induction when P(k+1) may depend on several earlier cases."
+    },
+    {
+      "anchor": "sol:induction-missing-base",
+      "exercise_anchor": "exr:induction-missing-base",
+      "solution": "Without the base case, the successor step never starts the chain; add the correct first case matching the theorem's domain."
     }
   ]
 }

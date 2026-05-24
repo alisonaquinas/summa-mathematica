@@ -1,13 +1,8 @@
 # Outline
 
-## Anchors
-
-- `def:induction`
-- `thm:induction-test`
-
-## Sections
-
-1. Question and objections.
-2. Definition.
-3. Test theorem.
-4. Replies and exercises.
+- Question: how does proving one step prove infinitely many cases?
+- Definitions: induction, induction statement, strong induction.
+- Theorem: induction test.
+- Examples: sum formula by ordinary induction; prime factorization setup by
+  strong induction.
+- Practice: setup, ordinary induction, method selection, and error diagnosis.

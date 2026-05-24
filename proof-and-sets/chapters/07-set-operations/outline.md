@@ -1,13 +1,8 @@
 # Outline
 
-## Anchors
-
-- `def:set-operations`
-- `thm:set-operations-test`
-
-## Sections
-
-1. Question and objections.
-2. Definition.
-3. Test theorem.
-4. Replies and exercises.
+- Question: how do set operations become proof rules?
+- Definitions: set operations, union, intersection, set difference, complement.
+- Theorem: set operations test.
+- Examples: distributive law by membership; De Morgan complement proof.
+- Practice: operation translation, difference containment, De Morgan proof, and
+  diagram-only diagnosis.

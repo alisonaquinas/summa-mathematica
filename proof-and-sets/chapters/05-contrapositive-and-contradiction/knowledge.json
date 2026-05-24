@@ -3,17 +3,36 @@
   "definitions": [
     {
       "id": "def:contrapositive-and-contradiction",
-      "term": "Contrapositive And Contradiction"
+      "deps": [
+        "def:direct-proof"
+      ]
+    },
+    {
+      "id": "def:contrapositive",
+      "deps": [
+        "def:contrapositive-and-contradiction"
+      ]
+    },
+    {
+      "id": "def:contradiction-proof",
+      "deps": [
+        "def:contrapositive-and-contradiction"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:contrapositive-and-contradiction-test",
-      "term": "Contrapositive And Contradiction Test"
+      "deps": [
+        "def:contrapositive",
+        "def:contradiction-proof"
+      ]
     }
   ],
   "exports": [
     "def:contrapositive-and-contradiction",
+    "def:contrapositive",
+    "def:contradiction-proof",
     "thm:contrapositive-and-contradiction-test"
   ]
 }

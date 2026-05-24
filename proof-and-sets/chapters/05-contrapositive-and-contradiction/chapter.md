@@ -3,9 +3,20 @@ title: Contrapositive And Contradiction
 status: tested
 sources:
   - proof-and-sets-repo-derived ch.5
-kg_deps: []
+kg_deps:
+  def:contrapositive-and-contradiction:
+    - def:direct-proof
+  def:contrapositive:
+    - def:contrapositive-and-contradiction
+  def:contradiction-proof:
+    - def:contrapositive-and-contradiction
+  thm:contrapositive-and-contradiction-test:
+    - def:contrapositive
+    - def:contradiction-proof
 exports:
   - def:contrapositive-and-contradiction
+  - def:contrapositive
+  - def:contradiction-proof
   - thm:contrapositive-and-contradiction-test
 ---
 
@@ -13,49 +24,93 @@ exports:
 
 ## Question
 
-How should a learner recognize the central idea of contrapositive and contradiction?
+When should a proof change direction instead of proving the statement directly?
 
 ## Objections
 
-One objection says that the topic is only a collection of procedures. Another
-objection says that examples are enough and that definitions can wait.
+One objection says that contraposition, contradiction, converse, and inverse
+are basically the same trick. Another says that contradiction is always the
+strongest proof method. A third says that it is enough to say "impossible"
+without naming the incompatible statements.
 
 ## On The Contrary
 
-A procedure is reliable only when the object it acts on has been named.
+Changing direction is legitimate only when the transformed statement has the
+right logical relation to the original claim.
 
 ## Main Answer
 
-> [!def] Contrapositive And Contradiction Anchor {#def:contrapositive-and-contradiction}
-> The working idea of contrapositive and contradiction is the stable object or operation
-> that this chapter teaches the learner to recognize and use.
+> [!def] Indirect proof forms {#def:contrapositive-and-contradiction}
+> Contrapositive and contradiction proofs are indirect proof forms: they prove
+> a target statement by working with a logically controlled negation or
+> equivalent conditional form.
 
-The chapter develops the idea by separating the object, the allowed operation,
-and the test that confirms a correct use. This gives the student a reusable
-method rather than a memorized pattern.
+Indirect does not mean vague. It means the proof has a different starting
+point from a direct proof, and that starting point must be justified by logic.
 
-> [!thm] Contrapositive And Contradiction Test {#thm:contrapositive-and-contradiction-test}
-> A solution in this chapter is complete when it names the object, applies the
-> allowed operation, and checks the result against the stated condition.
+> [!def] Contrapositive {#def:contrapositive}
+> The contrapositive of `if P, then Q` is `if not Q, then not P`.
+
+An implication and its contrapositive are logically equivalent. The converse
+`if Q, then P` and the inverse `if not P, then not Q` are not equivalent to the
+original implication in general. This distinction is the main safety rail for
+contrapositive proofs.
+
+> [!def] Contradiction proof {#def:contradiction-proof}
+> A contradiction proof proves a statement by assuming its negation and deriving
+> an explicit impossible pair, such as both `R` and `not R`.
+
+The contradiction must be named. It may be a parity clash, membership and
+nonmembership in the same set, an integer forced between two consecutive
+integers, or direct conflict with a theorem already proved.
+
+> [!thm] Indirect proof test {#thm:contrapositive-and-contradiction-test}
+> A contrapositive proof is valid when it proves `not Q -> not P` for the
+> original implication `P -> Q`. A contradiction proof is valid when it assumes
+> the actual negation of the target and derives an explicit contradiction.
 > [!proof]
-> Naming fixes the object under discussion. Applying the operation produces the
-> proposed result. Checking the result shows that the proposal satisfies the
-> condition instead of merely resembling a familiar example.
+> The implication `P -> Q` and `not Q -> not P` have the same truth value, so
+> proving the contrapositive proves the original implication. For
+> contradiction, if assuming `not S` forces both a statement and its negation,
+> then `not S` cannot hold. Therefore `S` must hold.
 
-> [!example] Original check {#ex:contrapositive-and-contradiction-check}
-> **Problem.** Decide whether a proposed response correctly uses the chapter
-> idea in a small constructed case.
-> **Setup.** Identify the object, operation, and check.
+> [!example] Contrapositive parity proof {#ex:contrapositive-parity}
+> **Problem.** Prove: if `n^2` is even, then `n` is even.
+> **Setup.** The direct route is awkward. Prove the contrapositive: if `n` is
+> not even, then `n^2` is not even.
 > **Steps.**
-> 1. Name the object.
-> 2. Apply the operation.
-> 3. Verify the condition.
-> **Answer.** The response is correct exactly when all three parts are present.
-> **Check.** The verification refers to the stated condition, not to source
-> example wording.
+> 1. Let `n` be an odd integer, so `n = 2k + 1` for some integer `k`.
+> 2. Then `n^2 = (2k+1)^2 = 4k^2 + 4k + 1`.
+> 3. Since `4k^2 + 4k + 1 = 2(2k^2+2k) + 1`, the square is odd.
+> **Answer.** The contrapositive is true, so if `n^2` is even, then `n` is
+> even.
+> **Check.** The proof reaches `not P`, not the converse.
+
+> [!example] Contradiction by incompatible membership {#ex:contradiction-membership}
+> **Problem.** Prove that no set `A` has an element `x` with both `x in A` and
+> `x notin A`.
+> **Setup.** Assume the negation: some set and element have both properties.
+> **Steps.**
+> 1. Suppose there are `A` and `x` such that `x in A` and `x notin A`.
+> 2. The statement `x notin A` is the negation of `x in A`.
+> 3. Thus the assumption gives both a statement and its negation.
+> **Answer.** The assumed situation is impossible, so no such `A` and `x`
+> exist.
+> **Check.** The contradiction is explicit: `x in A` and `x notin A`.
+
+## Practice
+
+1. Write the contrapositive of a conditional statement and identify the
+   converse and inverse as different statements.
+2. Prove a parity implication by contrapositive.
+3. Set up a contradiction proof by writing the exact negation of the target.
+4. Diagnose a proof that claims contradiction without naming the incompatible
+   pair.
 
 ## Replies
 
-To the first objection: procedures are included, but they are organized by the
-object they act on. To the second: examples help after the definition is stable;
-without the definition, the example has no reusable target.
+To the first objection: contrapositive is equivalent to the original
+conditional, while converse and inverse are different claims. To the second:
+contradiction is useful, but a direct proof is clearer when the hypothesis
+already points to the conclusion. To the third: "impossible" is not enough; a
+contradiction proof must display the incompatible statements.

@@ -1,30 +1,54 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:contrapositive-and-contradiction-concept",
+      "type": "logic-transform",
+      "anchor": "exr:contrapositive-transform",
       "difficulty": "routine",
-      "originality_signature": "contrapositive-and-contradiction-concept-original",
-      "solution_anchor": "sol:contrapositive-and-contradiction-concept"
+      "originality_signature": "proof-sets-ch05-contrapositive-transform",
+      "solution_anchor": "sol:contrapositive-transform"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:contrapositive-and-contradiction-synthesis",
+      "type": "proof",
+      "anchor": "exr:contrapositive-parity-proof",
       "difficulty": "medium",
-      "originality_signature": "contrapositive-and-contradiction-synthesis-original",
-      "solution_anchor": "sol:contrapositive-and-contradiction-synthesis"
+      "originality_signature": "proof-sets-ch05-contrapositive-parity-proof",
+      "solution_anchor": "sol:contrapositive-parity-proof"
+    },
+    {
+      "type": "proof-setup",
+      "anchor": "exr:contradiction-negation-setup",
+      "difficulty": "medium",
+      "originality_signature": "proof-sets-ch05-contradiction-negation-setup",
+      "solution_anchor": "sol:contradiction-negation-setup"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:unnamed-contradiction-error",
+      "difficulty": "medium",
+      "originality_signature": "proof-sets-ch05-unnamed-contradiction-error",
+      "solution_anchor": "sol:unnamed-contradiction-error"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:contrapositive-and-contradiction-concept",
-      "exercise_anchor": "exr:contrapositive-and-contradiction-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:contrapositive-transform",
+      "exercise_anchor": "exr:contrapositive-transform",
+      "solution": "For a claim P -> Q, the contrapositive is not Q -> not P; do not replace it with the converse Q -> P."
     },
     {
-      "anchor": "sol:contrapositive-and-contradiction-synthesis",
-      "exercise_anchor": "exr:contrapositive-and-contradiction-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:contrapositive-parity-proof",
+      "exercise_anchor": "exr:contrapositive-parity-proof",
+      "solution": "Assume the conclusion is false, translate that negation in the given domain, and derive the negation of the original hypothesis."
+    },
+    {
+      "anchor": "sol:contradiction-negation-setup",
+      "exercise_anchor": "exr:contradiction-negation-setup",
+      "solution": "Write the full negation of the target statement, assume it, and identify the specific incompatible pair the proof is trying to derive."
+    },
+    {
+      "anchor": "sol:unnamed-contradiction-error",
+      "exercise_anchor": "exr:unnamed-contradiction-error",
+      "solution": "The proof is incomplete unless it names the contradiction, such as R and not R, membership and nonmembership, or an explicit numerical impossibility."
     }
   ]
 }

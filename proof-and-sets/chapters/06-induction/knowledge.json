@@ -3,17 +3,36 @@
   "definitions": [
     {
       "id": "def:induction",
-      "term": "Induction"
+      "deps": [
+        "def:direct-proof"
+      ]
+    },
+    {
+      "id": "def:induction-statement",
+      "deps": [
+        "def:induction"
+      ]
+    },
+    {
+      "id": "def:strong-induction",
+      "deps": [
+        "def:induction"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:induction-test",
-      "term": "Induction Test"
+      "deps": [
+        "def:induction-statement",
+        "def:strong-induction"
+      ]
     }
   ],
   "exports": [
     "def:induction",
+    "def:induction-statement",
+    "def:strong-induction",
     "thm:induction-test"
   ]
 }

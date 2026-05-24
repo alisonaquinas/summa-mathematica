@@ -1,14 +1,27 @@
 [
   {
-    "id": "ex:induction-check",
-    "problem": "Check a constructed induction response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:induction-sum",
+    "problem": "Prove that `1 + 2 + ... + n = n(n+1)/2` for every integer\n`n >= 1`.",
+    "setup": "Let `P(n)` be the displayed sum formula.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Base case: for `n=1`, the left side is `1` and the right side is `1(2)/2 = 1`.",
+      "Induction hypothesis: assume `1 + ... + k = k(k+1)/2`.",
+      "Add `k+1` to both sides to get `1 + ... + k + (k+1) = k(k+1)/2 + (k+1)`.",
+      "Factor the right side as `(k+1)(k+2)/2`."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "This is exactly `P(k+1)`, so the formula holds for all `n >= 1`.",
+    "check": "The step uses `P(k)` to prove `P(k+1)`, not to restate `P(k)`."
+  },
+  {
+    "id": "ex:strong-induction-setup",
+    "problem": "Explain the setup for proving that every integer `n >= 2` can\nbe factored into primes.",
+    "setup": "The next case may need a factor smaller than `k+1`, not just `k`.",
+    "steps": [
+      "Base case: `2` is prime.",
+      "Strong hypothesis: assume every integer from `2` through `k` has a prime factorization.",
+      "For `k+1`, either it is prime or it is `ab` with `2 <= a,b <= k`."
+    ],
+    "answer": "The strong hypothesis can be applied to both `a` and `b`.",
+    "check": "This is why strong induction is the natural organization."
   }
 ]

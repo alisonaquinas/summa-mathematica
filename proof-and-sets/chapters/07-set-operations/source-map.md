@@ -1,4 +1,6 @@
 # Source Map
 
-- Clean-room source: `proof-and-sets-repo-derived`.
-- Raw external prose was not used for drafting.
+- Clean-room source: `proof-and-sets-repo-derived` ch.7.
+- Load-bearing topics: union, intersection, set difference, complement,
+  universal set, double containment, distributive law, and De Morgan laws.
+- Rights status: repository-owned synthesis; no restricted prose copied.

@@ -1,14 +1,26 @@
 [
   {
-    "id": "ex:contrapositive-and-contradiction-check",
-    "problem": "Check a constructed contrapositive-and-contradiction response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:contrapositive-parity",
+    "problem": "Prove: if `n^2` is even, then `n` is even.",
+    "setup": "The direct route is awkward. Prove the contrapositive: if `n` is\nnot even, then `n^2` is not even.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Let `n` be an odd integer, so `n = 2k + 1` for some integer `k`.",
+      "Then `n^2 = (2k+1)^2 = 4k^2 + 4k + 1`.",
+      "Since `4k^2 + 4k + 1 = 2(2k^2+2k) + 1`, the square is odd."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The contrapositive is true, so if `n^2` is even, then `n` is\neven.",
+    "check": "The proof reaches `not P`, not the converse."
+  },
+  {
+    "id": "ex:contradiction-membership",
+    "problem": "Prove that no set `A` has an element `x` with both `x in A` and\n`x notin A`.",
+    "setup": "Assume the negation: some set and element have both properties.",
+    "steps": [
+      "Suppose there are `A` and `x` such that `x in A` and `x notin A`.",
+      "The statement `x notin A` is the negation of `x in A`.",
+      "Thus the assumption gives both a statement and its negation."
+    ],
+    "answer": "The assumed situation is impossible, so no such `A` and `x`\nexist.",
+    "check": "The contradiction is explicit: `x in A` and `x notin A`."
   }
 ]

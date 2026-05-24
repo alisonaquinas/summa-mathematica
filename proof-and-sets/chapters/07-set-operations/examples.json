@@ -1,14 +1,27 @@
 [
   {
-    "id": "ex:set-operations-check",
-    "problem": "Check a constructed set-operations response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:set-distributive-law",
+    "problem": "Prove `A intersect (B union C) = (A intersect B) union (A intersect C)`.",
+    "setup": "Prove both containments by translating membership.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "If `x in A intersect (B union C)`, then `x in A` and `x in B union C`.",
+      "Thus `x in A` and either `x in B` or `x in C`.",
+      "Hence either `x in A intersect B` or `x in A intersect C`.",
+      "The reverse direction follows by reading the same implications backward."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The two sides have exactly the same elements.",
+    "check": "The proof uses membership logic, not a diagram alone."
+  },
+  {
+    "id": "ex:de-morgan-complement",
+    "problem": "Relative to `U`, prove `(A union B)^c = A^c intersect B^c`.",
+    "setup": "Translate complement and union.",
+    "steps": [
+      "`x in (A union B)^c` means `x in U` and `x notin A union B`.",
+      "That means `x in U`, `x notin A`, and `x notin B`.",
+      "Therefore `x in A^c` and `x in B^c`."
+    ],
+    "answer": "This proves one containment; the reverse uses the same\ntranslations in reverse order.",
+    "check": "The universal set is kept visible in the complement statement."
   }
 ]

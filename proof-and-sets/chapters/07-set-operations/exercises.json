@@ -1,30 +1,54 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:set-operations-concept",
+      "type": "translation",
+      "anchor": "exr:set-operation-membership-translation",
       "difficulty": "routine",
-      "originality_signature": "set-operations-concept-original",
-      "solution_anchor": "sol:set-operations-concept"
+      "originality_signature": "proof-sets-ch07-operation-translation",
+      "solution_anchor": "sol:set-operation-membership-translation"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:set-operations-synthesis",
+      "type": "proof",
+      "anchor": "exr:set-difference-containment",
       "difficulty": "medium",
-      "originality_signature": "set-operations-synthesis-original",
-      "solution_anchor": "sol:set-operations-synthesis"
+      "originality_signature": "proof-sets-ch07-difference-containment",
+      "solution_anchor": "sol:set-difference-containment"
+    },
+    {
+      "type": "proof",
+      "anchor": "exr:de-morgan-double-containment",
+      "difficulty": "medium",
+      "originality_signature": "proof-sets-ch07-de-morgan-double-containment",
+      "solution_anchor": "sol:de-morgan-double-containment"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:venn-only-proof-error",
+      "difficulty": "medium",
+      "originality_signature": "proof-sets-ch07-venn-only-proof-error",
+      "solution_anchor": "sol:venn-only-proof-error"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:set-operations-concept",
-      "exercise_anchor": "exr:set-operations-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:set-operation-membership-translation",
+      "exercise_anchor": "exr:set-operation-membership-translation",
+      "solution": "Replace membership in each operated set by its defining and, or, and not condition."
     },
     {
-      "anchor": "sol:set-operations-synthesis",
-      "exercise_anchor": "exr:set-operations-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:set-difference-containment",
+      "exercise_anchor": "exr:set-difference-containment",
+      "solution": "Let x be arbitrary in the left side, translate the difference condition, and show the translated facts imply membership in the right side."
+    },
+    {
+      "anchor": "sol:de-morgan-double-containment",
+      "exercise_anchor": "exr:de-morgan-double-containment",
+      "solution": "Prove both containments by translating complement, then negating union or intersection with the corresponding logical law."
+    },
+    {
+      "anchor": "sol:venn-only-proof-error",
+      "exercise_anchor": "exr:venn-only-proof-error",
+      "solution": "A diagram can motivate the claim, but a proof must argue for an arbitrary element using the membership definitions."
     }
   ]
 }

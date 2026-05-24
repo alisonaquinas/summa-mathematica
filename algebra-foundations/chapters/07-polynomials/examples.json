@@ -1,14 +1,64 @@
 [
   {
-    "id": "ex:polynomials-check",
-    "problem": "Check a constructed polynomials response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:polynomial-operations",
+    "problem": "Simplify\n`((2x^3-5x+4)-(x^3+6x^2-7)+(3x)(x^2-2x+1))`.",
+    "setup": "Treat subtraction and multiplication as operations on polynomial\nexpressions.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Distribute the subtraction:",
+      "Multiply: `(3x)(x^2-2x+1)=3x^3-6x^2+3x`.",
+      "Combine like powers:"
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The simplified polynomial is `4x^3-6x^2-2x+11`.",
+    "check": "Only like powers were combined, and expansion of the final\nexpression matches the original distributed expression."
+  },
+  {
+    "id": "ex:polynomial-long-division",
+    "problem": "Divide `2x^4-3x^2+5x-6` by `x^2-2`.",
+    "setup": "Write the dividend as `2x^4+0x^3-3x^2+5x-6`.",
+    "steps": [
+      "`2x^4/x^2=2x^2`. Subtract `2x^2(x^2-2)=2x^4-4x^2`,",
+      "`x^2/x^2=1`. Subtract `x^2-2`, leaving `5x-4`.",
+      "Since `5x-4` has degree `1`, smaller than the divisor degree `2`, stop."
+    ],
+    "answer": "The quotient is `2x^2+1` and the remainder is `5x-4`.",
+    "check": "`(x^2-2)(2x^2+1)+(5x-4)=2x^4-3x^2+5x-6`."
+  },
+  {
+    "id": "ex:polynomial-factor-test",
+    "problem": "Decide whether `x-2` is a factor of\n`p(x)=x^3-4x^2+x+6`.",
+    "setup": "For divisor `x-c`, use `c=2`.",
+    "steps": [
+      "Evaluate `p(2)`.",
+      "`p(2)=2^3-4(2^2)+2+6=8-16+2+6=0`.",
+      "Since the remainder on division by `x-2` is `p(2)`, the remainder is `0`."
+    ],
+    "answer": "`x-2` is a factor of `p(x)`.",
+    "check": "Dividing gives `p(x)=(x-2)(x^2-2x-3)`, and expansion returns\n`x^3-4x^2+x+6`."
+  },
+  {
+    "id": "ex:polynomial-graph-behavior",
+    "problem": "For `f(x)=-(x+3)^2(x-1)(x-4)`, state the degree, leading\ncoefficient sign, zeros with multiplicities, end behavior, vertical\nintercept, and a turning-point bound.",
+    "setup": "Use factored form for zeros and leading factors for end behavior.",
+    "steps": [
+      "The degree is `2+1+1=4`.",
+      "The leading coefficient is negative because the leading term is `-x^4`.",
+      "The zeros are `-3` with multiplicity `2`, `1` with multiplicity `1`, and",
+      "Even degree and negative leading coefficient mean both ends go downward.",
+      "`f(0)=-(3)^2(-1)(-4)=-36`."
+    ],
+    "answer": "Degree `4`, negative leading coefficient, zeros `-3,1,4` with\nmultiplicities `2,1,1`, both ends down, vertical intercept `(0,-36)`, and at\nmost `3` turning points.",
+    "check": "The graph should touch at `x=-3`, cross at `x=1` and `x=4`, and\ncannot show four turning points."
+  },
+  {
+    "id": "ex:polynomial-error-diagnosis",
+    "problem": "A student says `x+2` is a factor of\n`h(x)=x^3+5x^2+3x-10` because `2` looks like a useful test value. Diagnose\nthe error.",
+    "setup": "For factor `x+2`, the test value is `-2`, not `2`.",
+    "steps": [
+      "Compute `h(-2)=(-8)+5(4)+3(-2)-10`.",
+      "Simplify: `-8+20-6-10=-4`.",
+      "Since `h(-2) != 0`, the remainder on division by `x+2` is `-4`."
+    ],
+    "answer": "`x+2` is not a factor. The student used the wrong sign and did\nnot check the remainder.",
+    "check": "The factor theorem requires `h(-2)=0`, but the computed remainder\nis `-4`."
   }
 ]

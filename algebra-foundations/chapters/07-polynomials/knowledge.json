@@ -3,17 +3,70 @@
   "definitions": [
     {
       "id": "def:algebra-foundations-polynomials",
-      "term": "Polynomials"
+      "deps": []
+    },
+    {
+      "id": "def:polynomial-standard-form",
+      "deps": [
+        "def:algebra-foundations-polynomials"
+      ]
+    },
+    {
+      "id": "def:degree-leading-term-and-coefficient",
+      "deps": [
+        "def:polynomial-standard-form"
+      ]
+    },
+    {
+      "id": "def:polynomial-zeros-and-multiplicity",
+      "deps": [
+        "def:polynomial-standard-form"
+      ]
+    },
+    {
+      "id": "def:polynomial-division",
+      "deps": [
+        "def:polynomial-standard-form"
+      ]
     }
   ],
   "theorems": [
     {
-      "id": "thm:algebra-foundations-polynomials-test",
-      "term": "Polynomials Test"
+      "id": "thm:polynomial-operation-closure",
+      "deps": [
+        "def:polynomial-standard-form"
+      ]
+    },
+    {
+      "id": "thm:polynomial-division-identity",
+      "deps": [
+        "def:polynomial-division"
+      ]
+    },
+    {
+      "id": "thm:remainder-and-factor-theorems",
+      "deps": [
+        "def:polynomial-division",
+        "def:polynomial-zeros-and-multiplicity"
+      ]
+    },
+    {
+      "id": "thm:polynomial-graph-behavior-test",
+      "deps": [
+        "def:degree-leading-term-and-coefficient",
+        "def:polynomial-zeros-and-multiplicity"
+      ]
     }
   ],
   "exports": [
     "def:algebra-foundations-polynomials",
-    "thm:algebra-foundations-polynomials-test"
+    "def:polynomial-standard-form",
+    "def:degree-leading-term-and-coefficient",
+    "def:polynomial-zeros-and-multiplicity",
+    "def:polynomial-division",
+    "thm:polynomial-operation-closure",
+    "thm:polynomial-division-identity",
+    "thm:remainder-and-factor-theorems",
+    "thm:polynomial-graph-behavior-test"
   ]
 }

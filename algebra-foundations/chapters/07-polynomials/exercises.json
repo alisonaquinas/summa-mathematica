@@ -1,30 +1,110 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:polynomials-concept",
+      "type": "operations",
+      "anchor": "exr:polynomial-operations-combine",
       "difficulty": "routine",
-      "originality_signature": "polynomials-concept-original",
-      "solution_anchor": "sol:polynomials-concept"
+      "prompt": "Simplify (4x^3-2x^2+7)-(x^3+5x-1)+2x(x^2-3x+4). State the degree and leading coefficient of the result.",
+      "originality_signature": "polynomial-operations-four-minus-subtract-plus-two-x-product",
+      "solution_anchor": "sol:polynomial-operations-combine"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:polynomials-synthesis",
+      "type": "degree-and-standard-form",
+      "anchor": "exr:polynomial-degree-leading",
+      "difficulty": "routine",
+      "prompt": "Write 9-6x^4+x+3x^2 in standard form. Identify degree, leading term, leading coefficient, and constant term.",
+      "originality_signature": "polynomial-degree-standard-form-nine-minus-six-x-four",
+      "solution_anchor": "sol:polynomial-degree-leading"
+    },
+    {
+      "type": "division",
+      "anchor": "exr:polynomial-division-placeholder",
       "difficulty": "medium",
-      "originality_signature": "polynomials-synthesis-original",
-      "solution_anchor": "sol:polynomials-synthesis"
+      "prompt": "Divide x^4-2x^2+3x-5 by x^2+1. Use missing-term placeholders and verify dividend = divisor * quotient + remainder.",
+      "originality_signature": "polynomial-division-x-four-missing-cubic-by-x-square-plus-one",
+      "solution_anchor": "sol:polynomial-division-placeholder"
+    },
+    {
+      "type": "remainder-theorem",
+      "anchor": "exr:polynomial-remainder-factor-test",
+      "difficulty": "medium",
+      "prompt": "For p(x)=2x^3-7x^2-4x+12, use the remainder theorem to decide whether x-2 and x+1 are factors.",
+      "originality_signature": "polynomial-remainder-factor-test-two-cubic-minus-seven-square",
+      "solution_anchor": "sol:polynomial-remainder-factor-test"
+    },
+    {
+      "type": "zeros-and-graph-behavior",
+      "anchor": "exr:polynomial-graph-behavior",
+      "difficulty": "medium",
+      "prompt": "For g(x)=3(x-2)^2(x+1)(x+4), state degree, leading coefficient sign, zeros with multiplicities, end behavior, vertical intercept, and maximum possible number of turning points.",
+      "originality_signature": "polynomial-graph-behavior-three-x-minus-two-squared-x-plus-one-x-plus-four",
+      "solution_anchor": "sol:polynomial-graph-behavior"
+    },
+    {
+      "type": "factorization-synthesis",
+      "anchor": "exr:polynomial-factor-synthesis",
+      "difficulty": "medium",
+      "prompt": "Given q(x)=x^3-6x^2+11x-6 and q(1)=0, factor q(x) completely over the integers and list its zeros.",
+      "originality_signature": "polynomial-factor-synthesis-cubic-six-eleven-six-given-one-zero",
+      "solution_anchor": "sol:polynomial-factor-synthesis"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:polynomial-remainder-theorem-derive",
+      "difficulty": "challenge",
+      "prompt": "Starting from p(x)=(x-c)q(x)+r, explain why the remainder after division by x-c must be p(c), and why x-c is a factor exactly when p(c)=0.",
+      "originality_signature": "polynomial-remainder-theorem-derivation-from-division-identity",
+      "solution_anchor": "sol:polynomial-remainder-theorem-derive"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:polynomial-error-diagnosis",
+      "difficulty": "challenge",
+      "prompt": "A student divides 3x^4+x-8 by x^2-1 and writes quotient 3x^2 with remainder x-8. Identify the missing step and give the correct quotient and remainder.",
+      "originality_signature": "polynomial-error-diagnosis-three-x-four-plus-x-minus-eight-by-x-square-minus-one",
+      "solution_anchor": "sol:polynomial-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:polynomials-concept",
-      "exercise_anchor": "exr:polynomials-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:polynomial-operations-combine",
+      "exercise_anchor": "exr:polynomial-operations-combine",
+      "solution": "Distribute first: 4x^3-2x^2+7-x^3-5x+1+2x^3-6x^2+8x. Combine like powers to get 5x^3-8x^2+3x+8. The degree is 3 and the leading coefficient is 5."
     },
     {
-      "anchor": "sol:polynomials-synthesis",
-      "exercise_anchor": "exr:polynomials-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:polynomial-degree-leading",
+      "exercise_anchor": "exr:polynomial-degree-leading",
+      "solution": "Standard form is -6x^4+3x^2+x+9. The degree is 4, the leading term is -6x^4, the leading coefficient is -6, and the constant term is 9."
+    },
+    {
+      "anchor": "sol:polynomial-division-placeholder",
+      "exercise_anchor": "exr:polynomial-division-placeholder",
+      "solution": "Write the dividend as x^4+0x^3-2x^2+3x-5. First quotient term x^2 gives subtraction of x^4+x^2, leaving -3x^2+3x-5. Next quotient term -3 gives subtraction of -3x^2-3, leaving 3x-2. Thus the quotient is x^2-3 and the remainder is 3x-2. Check: (x^2+1)(x^2-3)+(3x-2)=x^4-2x^2+3x-5."
+    },
+    {
+      "anchor": "sol:polynomial-remainder-factor-test",
+      "exercise_anchor": "exr:polynomial-remainder-factor-test",
+      "solution": "For x-2, compute p(2)=16-28-8+12=-8, so x-2 is not a factor. For x+1, test x=-1: p(-1)=-2-7+4+12=7, so x+1 is not a factor either. The remainders are -8 and 7."
+    },
+    {
+      "anchor": "sol:polynomial-graph-behavior",
+      "exercise_anchor": "exr:polynomial-graph-behavior",
+      "solution": "The degree is 2+1+1=4. The leading coefficient is positive because the leading term is 3x^4. Zeros are x=2 with multiplicity 2, x=-1 with multiplicity 1, and x=-4 with multiplicity 1. Even degree with positive leading coefficient means both ends rise. The vertical intercept is g(0)=3(4)(1)(4)=48, so (0,48). A degree 4 polynomial has at most 3 turning points."
+    },
+    {
+      "anchor": "sol:polynomial-factor-synthesis",
+      "exercise_anchor": "exr:polynomial-factor-synthesis",
+      "solution": "Since q(1)=0, x-1 is a factor. Dividing x^3-6x^2+11x-6 by x-1 gives x^2-5x+6. Factor the quotient as (x-2)(x-3). Thus q(x)=(x-1)(x-2)(x-3), and the zeros are 1, 2, and 3."
+    },
+    {
+      "anchor": "sol:polynomial-remainder-theorem-derive",
+      "exercise_anchor": "exr:polynomial-remainder-theorem-derive",
+      "solution": "Substitute x=c into p(x)=(x-c)q(x)+r. Then p(c)=(c-c)q(c)+r=0+r=r. Therefore the remainder is p(c). The divisor x-c is a factor exactly when the remainder is 0, so this happens exactly when p(c)=0."
+    },
+    {
+      "anchor": "sol:polynomial-error-diagnosis",
+      "exercise_anchor": "exr:polynomial-error-diagnosis",
+      "solution": "The student omitted the zero x^3 and x^2 placeholders and stopped too early. Write 3x^4+0x^3+0x^2+x-8. After subtracting 3x^2(x^2-1)=3x^4-3x^2, the remainder line is 3x^2+x-8, so another quotient term +3 is needed. Subtract 3(x^2-1)=3x^2-3, leaving x-5. The correct quotient is 3x^2+3 and the remainder is x-5."
     }
   ]
 }

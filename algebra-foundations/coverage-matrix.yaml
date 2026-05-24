@@ -106,13 +106,25 @@ topics:
   - 06-quadratic-structure#thm:quadratic-graph-test
 - id: topic-polynomials
   source: algebra-foundations-repo-derived
-  source_note: Repo-derived source records the teaching intent for Polynomials.
+  source_note: Repo-derived source records the teaching intent for polynomial
+    expressions and functions, standard form, degree and leading coefficient,
+    arithmetic operations, factoring, zeros and multiplicity, long and
+    synthetic-style division behavior, missing-term placeholders, division
+    identity checks, remainder and factor theorem behavior, end behavior,
+    turning-point bounds, and graph interpretation from factored form.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
   - 07-polynomials#def:algebra-foundations-polynomials
-  - 07-polynomials#thm:algebra-foundations-polynomials-test
+  - 07-polynomials#def:polynomial-standard-form
+  - 07-polynomials#def:degree-leading-term-and-coefficient
+  - 07-polynomials#def:polynomial-zeros-and-multiplicity
+  - 07-polynomials#def:polynomial-division
+  - 07-polynomials#thm:polynomial-operation-closure
+  - 07-polynomials#thm:polynomial-division-identity
+  - 07-polynomials#thm:remainder-and-factor-theorems
+  - 07-polynomials#thm:polynomial-graph-behavior-test
 - id: topic-rational-expressions
   source: algebra-foundations-repo-derived
   source_note: Repo-derived source records the teaching intent for Rational Expressions.

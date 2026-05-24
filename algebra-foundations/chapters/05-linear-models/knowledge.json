@@ -3,17 +3,40 @@
   "definitions": [
     {
       "id": "def:algebra-foundations-linear-models",
-      "term": "Linear Models"
+      "deps": [
+        "def:algebra-foundations-function",
+        "def:slope-rate-of-change",
+        "def:linear-model-forms"
+      ]
+    },
+    {
+      "id": "def:slope-rate-of-change",
+      "deps": []
+    },
+    {
+      "id": "def:linear-model-forms",
+      "deps": []
+    },
+    {
+      "id": "def:interpolation-and-extrapolation",
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:algebra-foundations-linear-models-test",
-      "term": "Linear Models Test"
+      "deps": [
+        "def:algebra-foundations-linear-models",
+        "def:slope-rate-of-change",
+        "def:interpolation-and-extrapolation"
+      ]
     }
   ],
   "exports": [
     "def:algebra-foundations-linear-models",
+    "def:slope-rate-of-change",
+    "def:linear-model-forms",
+    "def:interpolation-and-extrapolation",
     "thm:algebra-foundations-linear-models-test"
   ]
 }

@@ -1,30 +1,84 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:linear-models-concept",
+      "type": "routine-model",
+      "anchor": "exr:linear-model-two-points",
       "difficulty": "routine",
-      "originality_signature": "linear-models-concept-original",
-      "solution_anchor": "sol:linear-models-concept"
+      "prompt": "A line passes through (3,11) and (9,29). Find its slope and write the line in slope-intercept form.",
+      "originality_signature": "linear-model-two-points-slope-intercept-through-three-eleven-nine-twentynine",
+      "solution_anchor": "sol:linear-model-two-points"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:linear-models-synthesis",
+      "type": "context-interpretation",
+      "anchor": "exr:linear-model-units",
+      "difficulty": "routine",
+      "prompt": "A rental plan is modeled by C(d)=18d+42, where d is rental days and C(d) is cost in dollars. Interpret the slope and intercept with units.",
+      "originality_signature": "linear-model-units-rental-days-cost-slope-intercept",
+      "solution_anchor": "sol:linear-model-units"
+    },
+    {
+      "type": "form-conversion",
+      "anchor": "exr:linear-model-point-slope",
       "difficulty": "medium",
-      "originality_signature": "linear-models-synthesis-original",
-      "solution_anchor": "sol:linear-models-synthesis"
+      "prompt": "A line has slope -3/2 and passes through (4,7). Write it in point-slope form, then convert to standard form with integer coefficients.",
+      "originality_signature": "linear-model-point-slope-to-standard-negative-three-halves-through-four-seven",
+      "solution_anchor": "sol:linear-model-point-slope"
+    },
+    {
+      "type": "prediction-domain",
+      "anchor": "exr:linear-model-interpolation-extrapolation",
+      "difficulty": "medium",
+      "prompt": "A plant is 14 cm tall on day 5 and 26 cm tall on day 17. Assume a linear model is reasonable from day 5 through day 17. Predict the height on day 11 and classify the prediction. Then predict day 30 and state the warning.",
+      "originality_signature": "linear-model-interpolation-extrapolation-plant-height-day-five-seventeen",
+      "solution_anchor": "sol:linear-model-interpolation-extrapolation"
+    },
+    {
+      "type": "slope-relationship",
+      "anchor": "exr:linear-model-parallel-perpendicular",
+      "difficulty": "medium",
+      "prompt": "Find the slope of a line parallel to 6x-2y=9 and the slope of a nonvertical line perpendicular to it.",
+      "originality_signature": "linear-model-parallel-perpendicular-standard-form-six-x-minus-two-y",
+      "solution_anchor": "sol:linear-model-parallel-perpendicular"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:linear-model-error-units",
+      "difficulty": "challenge",
+      "prompt": "A student models the cost of x concert tickets by C(x)=12.5x+8 and says the slope is 8 dollars per ticket and the intercept is 12.5 tickets. Identify and correct the error.",
+      "originality_signature": "linear-model-error-diagnosis-swapped-slope-intercept-units-ticket-cost",
+      "solution_anchor": "sol:linear-model-error-units"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:linear-models-concept",
-      "exercise_anchor": "exr:linear-models-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:linear-model-two-points",
+      "exercise_anchor": "exr:linear-model-two-points",
+      "solution": "The slope is (29-11)/(9-3)=18/6=3. Write y=3x+b. Using (3,11), 11=9+b, so b=2. The line is y=3x+2."
     },
     {
-      "anchor": "sol:linear-models-synthesis",
-      "exercise_anchor": "exr:linear-models-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:linear-model-units",
+      "exercise_anchor": "exr:linear-model-units",
+      "solution": "The slope 18 means the cost increases by 18 dollars for each rental day. The intercept 42 means the model includes a fixed 42-dollar cost when d=0, if a zero-day baseline is meaningful for the rental plan."
+    },
+    {
+      "anchor": "sol:linear-model-point-slope",
+      "exercise_anchor": "exr:linear-model-point-slope",
+      "solution": "Point-slope form is y-7=(-3/2)(x-4). Multiply by 2: 2y-14=-3x+12. Move terms to one side: 3x+2y=26."
+    },
+    {
+      "anchor": "sol:linear-model-interpolation-extrapolation",
+      "exercise_anchor": "exr:linear-model-interpolation-extrapolation",
+      "solution": "The slope is (26-14)/(17-5)=12/12=1 cm per day. Using day 5, H(d)=d+9. Day 11 gives H(11)=20 cm, an interpolation because 11 lies between 5 and 17. Day 30 gives H(30)=39 cm, but this is extrapolation outside the stated reasonable interval, so the constant-growth assumption needs new evidence."
+    },
+    {
+      "anchor": "sol:linear-model-parallel-perpendicular",
+      "exercise_anchor": "exr:linear-model-parallel-perpendicular",
+      "solution": "Solve 6x-2y=9 for y: -2y=-6x+9, so y=3x-9/2. A parallel line has slope 3. A nonvertical perpendicular line has slope -1/3."
+    },
+    {
+      "anchor": "sol:linear-model-error-units",
+      "exercise_anchor": "exr:linear-model-error-units",
+      "solution": "In C(x)=12.5x+8, the coefficient 12.5 is the slope, so each additional ticket adds 12.50 dollars. The intercept 8 has dollars units and represents a fixed cost, if the context includes one. The student swapped the slope and intercept and gave the intercept the wrong units."
     }
   ]
 }

@@ -2,10 +2,21 @@
 title: Linear Models
 status: tested
 sources:
-  - algebra-foundations-repo-derived §5
-kg_deps: []
+  - algebra-foundations-repo-derived section 5
+kg_deps:
+  def:algebra-foundations-linear-models:
+    - def:algebra-foundations-function
+    - def:slope-rate-of-change
+    - def:linear-model-forms
+  thm:algebra-foundations-linear-models-test:
+    - def:algebra-foundations-linear-models
+    - def:slope-rate-of-change
+    - def:interpolation-and-extrapolation
 exports:
   - def:algebra-foundations-linear-models
+  - def:slope-rate-of-change
+  - def:linear-model-forms
+  - def:interpolation-and-extrapolation
   - thm:algebra-foundations-linear-models-test
 ---
 
@@ -13,101 +24,231 @@ exports:
 
 ## Question
 
-How should a learner use linear models in Algebra Foundations without relying on
-memorized patterns?
+How should a learner build, interpret, and check a linear model rather than
+merely fit numbers into a line formula?
 
 ## Learning Targets
 
-- Identify the mathematical object controlled by linear models.
-- State the operation or method that is allowed in this chapter.
-- Check a proposed answer against the original condition, not against memory.
-- Explain one common failure mode and how to avoid it.
+- Interpret slope as a constant rate of change with units.
+- Interpret an intercept as an initial value, baseline, or coordinate crossing
+  only when the context permits it.
+- Move among slope-intercept, point-slope, and standard forms of a line.
+- Build an exact linear model from two points or a nearly linear model from
+  summarized data.
+- Use parallel and perpendicular slope conditions.
+- Distinguish interpolation from extrapolation and state prediction limits.
+- Check a proposed model against known points and contextual units.
 
 ## Prerequisites
 
-This chapter assumes the earlier book prerequisites and the preceding chapters
-in this volume. The immediate dependency is conceptual: the learner must know
-what counts as a valid object before applying a method to it.
+This chapter uses functions, tables, graph reading, domain language, and
+function notation from the previous chapter. It also uses one-variable equation
+solving, signed arithmetic, and interval notation from earlier chapters.
 
 ## Objections
 
-One objection says that linear models is mainly a list of techniques, so a
-definition-first treatment slows the learner down. Another objection says that
-worked examples are enough because the student can imitate the visible steps.
+One objection says that all lines are governed by \(y=mx+b\), so there is
+little to learn beyond finding \(m\) and \(b\). Another objection says that a
+linear model is just an equation; the surrounding units and context are extra
+words rather than mathematics.
 
 ## On The Contrary
 
-A procedure is reliable only when the object, allowed move, and verification
-test are all visible.
+The same equation can make different claims when its variables and units
+change. A line is a model only after its inputs, outputs, rate, intercept, and
+domain of reasonable use have been named.
 
 ## Main Answer
 
 > [!def] Linear Models Anchor {#def:algebra-foundations-linear-models}
-> Algebra Foundations studies expressions, equations, and functions built from numbers and symbols. This chapter places linear models
-> inside that setting and identifies what can be changed, compared, estimated,
-> or proved without changing the claim being made.
+> In Algebra Foundations, a linear model is a function whose output changes by
+> a constant amount for each one-unit change in the input. A model statement
+> must name the input variable, output variable, units, equation, and intended
+> range of use.
 
-The useful habit is to separate four pieces.
+The useful habit is to separate six questions before using a formula.
 
-| Piece | What to ask in this chapter |
-|-------|-----------------------------|
-| Object | Which object in the chapter is actually under discussion? |
-| Allowed move | How may we rewrite while preserving value, solution set, or stated relation? |
-| Invariant | What stays true while the representation changes? |
-| Test | How do we substitute or compare both sides against the original condition? |
+| Piece | What to ask |
+|-------|-------------|
+| Input | What does \(x\) measure, and in what units? |
+| Output | What does \(y\) or \(f(x)\) measure, and in what units? |
+| Rate | What output change occurs for one input unit? |
+| Intercept | What value is predicted when the input is \(0\), and is that meaningful? |
+| Form | Which equation form best matches the information given? |
+| Check | Does the equation reproduce known data and respect the context? |
 
-For linear models, the learner should first name the object and then choose the
-method. This order matters because the same visible symbol can have different
-roles in different contexts: it may be data, a variable, a function, a map, a
-space, a graph, an operator, or a statement. The method is justified only after
-that role is fixed.
+> [!def] Slope As Rate Of Change {#def:slope-rate-of-change}
+> The slope of a nonvertical line through two points
+> \((x_1,y_1)\) and \((x_2,y_2)\), with \(x_1\ne x_2\), is
+> \[
+> m=\frac{y_2-y_1}{x_2-x_1}.
+> \]
+> In a model, the units of \(m\) are output units per input unit.
+
+Slope is not merely "rise over run." In a context, it is a rate. If \(x\) is
+time in hours and \(y\) is distance in miles, then a slope of \(48\) means
+\(48\) miles per hour. If \(x\) is time in weeks and \(y\) is account balance
+in dollars, then a slope of \(-35\) means the balance decreases by \(35\)
+dollars per week.
+
+The \(y\)-intercept is the output predicted at input \(0\). This may represent
+an initial amount, as when \(t=0\) is the start of an experiment. It may also be
+only a graph crossing outside the reasonable context, as when \(x=0\) pounds of
+material is not part of a pricing agreement that begins at \(10\) pounds.
+
+> [!def] Forms Of A Linear Model {#def:linear-model-forms}
+> A nonvertical linear model may be written in several equivalent forms:
+> slope-intercept form \(y=mx+b\), point-slope form
+> \(y-y_1=m(x-x_1)\), and standard form \(Ax+By=C\), where \(A\),
+> \(B\), and \(C\) are constants and \(A\) and \(B\) are not both zero.
+
+Each form emphasizes different information.
+
+| Form | Best use |
+|------|----------|
+| \(y=mx+b\) | slope and intercept are visible |
+| \(y-y_1=m(x-x_1)\) | slope and one data point are known |
+| \(Ax+By=C\) | intercepts, comparisons, or integer coefficients are useful |
+
+For a vertical line, the equation has the form \(x=c\). It is not a function of
+\(x\), so it is not a linear function model \(y=f(x)\), though it is still a
+line in the coordinate plane.
+
+Parallel nonvertical lines have equal slopes. Perpendicular nonvertical lines
+have slopes whose product is \(-1\). Thus a line perpendicular to slope
+\(3/4\) has slope \(-4/3\). Horizontal and vertical lines are perpendicular to
+each other, but the vertical line has no slope.
+
+> [!def] Interpolation And Extrapolation {#def:interpolation-and-extrapolation}
+> Interpolation uses a model to predict within the input interval where the
+> data or stated assumptions were observed. Extrapolation predicts outside that
+> interval. Extrapolation requires a warning because the constant-rate
+> assumption may stop being reasonable.
+
+Exact two-point modeling is different from fitting a trend to imperfect data.
+When two points are declared exact and have different \(x\)-values, one line
+passes through both. When a data set is only approximately linear, an Algebra
+Foundations model may use a stated representative rate, but the answer should
+say that the line summarizes a trend rather than proves every data point.
 
 ### Working Method
 
-1. Restate the task in the vocabulary of Algebra Foundations.
-2. Identify the object and the condition it must satisfy.
-3. Apply the chapter method: rewrite while preserving value, solution set, or stated relation.
-4. Record the invariant or hypothesis that makes the move legitimate.
-5. Check the result: substitute or compare both sides against the original condition.
+1. Define the input and output variables with units.
+2. Decide whether the line is exact, contextual, or a trend summary.
+3. Compute slope from two points or use the given rate.
+4. Choose point-slope form when a known point is available; convert forms only
+   after the meaning is clear.
+5. Interpret slope and intercept in words.
+6. Check the model against known points and state the reasonable prediction
+   domain.
 
-> [!example] Original worked check {#ex:linear-models-check}
-> **Problem.** Use linear models in a small constructed case.
-> **Setup.** For 2x + 5 = 17, subtract 5, divide by 2, and check x = 6 in the original equation.
+> [!example] Building a line from two exact points {#ex:linear-model-two-points}
+> **Problem.** A water tank contains \(18\) gallons after \(2\) minutes and
+> \(42\) gallons after \(8\) minutes. Assume the amount changes linearly. Let
+> \(t\) be minutes after measuring begins and let \(W(t)\) be gallons of water.
+> Find the model and interpret its slope.
+> **Setup.** The two points are \((2,18)\) and \((8,42)\).
 > **Steps.**
-> 1. Name the object.
-> 2. State the allowed move.
-> 3. Carry out the move without dropping hypotheses.
-> 4. Check the result against the original condition.
-> **Answer.** The response is acceptable only when the object, move, invariant,
-> and check are all explicit.
-> **Check.** The verification uses the chapter condition rather than copied
-> wording from a source.
+> 1. Compute the slope:
+>    \[
+>    m=\frac{42-18}{8-2}=\frac{24}{6}=4.
+>    \]
+> 2. Use point-slope form with \((2,18)\):
+>    \[
+>    W-18=4(t-2).
+>    \]
+> 3. Convert to slope-intercept form:
+>    \[
+>    W(t)=4t+10.
+>    \]
+> 4. Check \(t=8\): \(4(8)+10=42\).
+> **Answer.** \(W(t)=4t+10\). The tank gains \(4\) gallons per minute, and
+> the model predicts \(10\) gallons at \(t=0\).
+> **Check.** Both given points satisfy the equation, and the slope units are
+> gallons per minute.
+
+> [!example] Interpreting slope, intercept, and prediction domain {#ex:linear-model-context-units}
+> **Problem.** A repair service charges a fixed visit fee plus an hourly labor
+> charge. A \(2\)-hour job costs \(155\) dollars, and a \(5\)-hour job costs
+> \(290\) dollars. Let \(h\) be labor hours and let \(C(h)\) be cost in
+> dollars. Build a linear model and say what predictions are reasonable.
+> **Setup.** The points are \((2,155)\) and \((5,290)\).
+> **Steps.**
+> 1. Compute the slope:
+>    \[
+>    m=\frac{290-155}{5-2}=45.
+>    \]
+> 2. Write \(C=45h+b\). Use \((2,155)\):
+>    \[
+>    155=45(2)+b,\quad b=65.
+>    \]
+> 3. The model is \(C(h)=45h+65\).
+> 4. Interpolate at \(h=4\): \(C(4)=245\).
+> **Answer.** The hourly labor charge is \(45\) dollars per hour, and the
+> fixed visit fee is \(65\) dollars. A \(4\)-hour job is predicted to cost
+> \(245\) dollars. Predictions for small positive job lengths near the observed
+> values are more justified than predictions for, say, \(80\) hours.
+> **Check.** The slope has dollars-per-hour units, the intercept has dollars
+> units, and both original costs are reproduced.
+
+> [!example] Choosing a representative line for nearly linear data {#ex:linear-model-trend-summary}
+> **Problem.** A student records the following table for a cooling drink.
+>
+> | minutes | 0 | 5 | 10 | 15 |
+> |--------:|--:|--:|---:|---:|
+> | degrees Celsius | 82 | 70 | 59 | 49 |
+>
+> Use the first and last readings to make a simple linear trend model. Then
+> predict the temperature at \(12\) minutes and describe one limitation.
+> **Setup.** Let \(t\) be minutes and \(T(t)\) be degrees Celsius.
+> **Steps.**
+> 1. Use \((0,82)\) and \((15,49)\):
+>    \[
+>    m=\frac{49-82}{15-0}=-\frac{33}{15}=-2.2.
+>    \]
+> 2. Since \(T(0)=82\), use \(T(t)=82-2.2t\).
+> 3. Predict \(T(12)=82-2.2(12)=55.6\).
+> **Answer.** The trend model is \(T(t)=82-2.2t\), and it predicts about
+> \(55.6^\circ\)C at \(12\) minutes.
+> **Check.** This is a trend through the endpoint readings, not proof that the
+> drink cools by exactly \(2.2^\circ\)C every minute.
 
 > [!thm] Linear Models Test {#thm:algebra-foundations-linear-models-test}
-> A solution using linear models is complete when it states the object, names
-> the allowed move, preserves the relevant invariant, and verifies the result
-> by the chapter test.
+> A solution about a linear model is complete when it defines the variables and
+> units, computes or states the constant rate, chooses an equation form suited
+> to the data, interprets slope and intercept, checks known points, and states
+> whether the prediction is interpolation, extrapolation, or outside the model's
+> reasonable use.
 > [!proof]
-> Naming the object fixes the type of claim. Naming the move gives the rule
-> being used. Preserving the invariant prevents a disguised change of problem.
-> The final check shows that the proposed answer satisfies the original
-> condition and not merely a similar-looking exercise.
+> The variables and units determine what the equation claims. The constant rate
+> is the property that makes the model linear. The equation form is only a
+> representation, so converting forms must preserve the same line and the same
+> context. Checking known points verifies the algebra. Interpolation and
+> extrapolation identify whether the final prediction remains within the
+> evidence used to justify the model.
 
-## Common Failure Mode
+## Common Failure Modes
 
-The most common failure here is changing the solution set while simplifying notation. The repair is to write the
-object and the test before doing any calculation, proof step, or algorithmic
-transformation.
+- Reporting a slope without units.
+- Treating every \(y\)-intercept as physically meaningful.
+- Using \(y=mx+b\) before defining what \(x\) and \(y\) measure.
+- Calling a prediction exact when the data are only approximately linear.
+- Extrapolating far outside the observed domain without a warning.
+- Confusing parallel slopes with perpendicular slopes.
+- Treating a vertical line as a function of \(x\).
 
 ## Practice Directions
 
-- Give one routine example where the chapter method applies directly.
-- Give one near-miss where a hypothesis fails.
-- Explain why the verification test detects the failure.
-- Create a new exercise by changing the object while keeping the same method.
+- Build a linear model from two exact points and check both points.
+- Interpret slope and intercept in complete contextual sentences.
+- Convert between slope-intercept, point-slope, and standard forms.
+- Decide whether a prediction is interpolation or extrapolation.
+- Compare parallel and perpendicular slopes.
+- Diagnose a model whose units or domain do not match its context.
 
 ## Replies
 
-To the first objection: procedures are included, but they are organized by the
-object and invariant they act on. To the second: examples help after the
-definition is stable; without the definition, imitation has no reliable target.
+To the first objection: \(y=mx+b\) is useful, but it is not the whole subject.
+The model also requires variables, units, a domain of use, and a check against
+the data. To the second: context is mathematical because it fixes the meaning
+of the variables and decides which predictions the equation is allowed to make.

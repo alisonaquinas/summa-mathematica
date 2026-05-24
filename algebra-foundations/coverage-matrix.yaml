@@ -72,12 +72,18 @@ topics:
   - 04-functions-and-graphs#thm:algebra-foundations-functions-and-graphs-test
 - id: topic-linear-models
   source: algebra-foundations-repo-derived
-  source_note: Repo-derived source records the teaching intent for Linear Models.
+  source_note: Repo-derived source records the teaching intent for slope as a
+    constant rate of change, intercept interpretation, line forms, parallel and
+    perpendicular slope relationships, exact two-point modeling, trend summaries,
+    units, interpolation, extrapolation, and contextual prediction checks.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
   - 05-linear-models#def:algebra-foundations-linear-models
+  - 05-linear-models#def:slope-rate-of-change
+  - 05-linear-models#def:linear-model-forms
+  - 05-linear-models#def:interpolation-and-extrapolation
   - 05-linear-models#thm:algebra-foundations-linear-models-test
 - id: topic-quadratic-structure
   source: algebra-foundations-repo-derived

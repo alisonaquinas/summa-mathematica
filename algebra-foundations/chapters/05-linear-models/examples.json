@@ -1,14 +1,40 @@
 [
   {
-    "id": "ex:linear-models-check",
-    "problem": "Check a constructed linear-models response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:linear-model-two-points",
+    "problem": "A water tank contains \\(18\\) gallons after \\(2\\) minutes and\n\\(42\\) gallons after \\(8\\) minutes. Assume the amount changes linearly. Let\n\\(t\\) be minutes after measuring begins and let \\(W(t)\\) be gallons of water.\nFind the model and interpret its slope.",
+    "setup": "The two points are \\((2,18)\\) and \\((8,42)\\).",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Compute the slope:",
+      "Use point-slope form with \\((2,18)\\):",
+      "Convert to slope-intercept form:",
+      "Check \\(t=8\\): \\(4(8)+10=42\\)."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "\\(W(t)=4t+10\\). The tank gains \\(4\\) gallons per minute, and\nthe model predicts \\(10\\) gallons at \\(t=0\\).",
+    "check": "Both given points satisfy the equation, and the slope units are\ngallons per minute."
+  },
+  {
+    "id": "ex:linear-model-context-units",
+    "problem": "A repair service charges a fixed visit fee plus an hourly labor\ncharge. A \\(2\\)-hour job costs \\(155\\) dollars, and a \\(5\\)-hour job costs\n\\(290\\) dollars. Let \\(h\\) be labor hours and let \\(C(h)\\) be cost in\ndollars. Build a linear model and say what predictions are reasonable.",
+    "setup": "The points are \\((2,155)\\) and \\((5,290)\\).",
+    "steps": [
+      "Compute the slope:",
+      "Write \\(C=45h+b\\). Use \\((2,155)\\):",
+      "The model is \\(C(h)=45h+65\\).",
+      "Interpolate at \\(h=4\\): \\(C(4)=245\\)."
+    ],
+    "answer": "The hourly labor charge is \\(45\\) dollars per hour, and the\nfixed visit fee is \\(65\\) dollars. A \\(4\\)-hour job is predicted to cost\n\\(245\\) dollars. Predictions for small positive job lengths near the observed\nvalues are more justified than predictions for, say, \\(80\\) hours.",
+    "check": "The slope has dollars-per-hour units, the intercept has dollars\nunits, and both original costs are reproduced."
+  },
+  {
+    "id": "ex:linear-model-trend-summary",
+    "problem": "A student records the following table for a cooling drink.\n\n| minutes | 0 | 5 | 10 | 15 |\n|--------:|--:|--:|---:|---:|\n| degrees Celsius | 82 | 70 | 59 | 49 |\n\nUse the first and last readings to make a simple linear trend model. Then\npredict the temperature at \\(12\\) minutes and describe one limitation.",
+    "setup": "Let \\(t\\) be minutes and \\(T(t)\\) be degrees Celsius.",
+    "steps": [
+      "Use \\((0,82)\\) and \\((15,49)\\):",
+      "Since \\(T(0)=82\\), use \\(T(t)=82-2.2t\\).",
+      "Predict \\(T(12)=82-2.2(12)=55.6\\)."
+    ],
+    "answer": "The trend model is \\(T(t)=82-2.2t\\), and it predicts about\n\\(55.6^\\circ\\)C at \\(12\\) minutes.",
+    "check": "This is a trend through the endpoint readings, not proof that the\ndrink cools by exactly \\(2.2^\\circ\\)C every minute."
   }
 ]

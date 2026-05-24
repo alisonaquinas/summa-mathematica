@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:08-algebraic-number-theory-routine",
-    "problem": "Build a small example involving Algebraic numbers.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Compute `N(3+2sqrt(-5))`.",
+    "setup": "Multiply by the conjugate.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "`(3+2sqrt(-5))(3-2sqrt(-5))`.",
+      "Cross terms cancel.",
+      "The result is `9+20=29`."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "The norm is `29`.",
+    "check": "Norm is multiplicative."
   },
   {
     "id": "ex:08-algebraic-number-theory-diagnostic",
-    "problem": "Explain how a solution can fail when handling number fields.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Explain the factorization failure of `6` in `Z[sqrt(-5)]`.",
+    "setup": "Compare `6=2*3` and `6=(1+sqrt(-5))(1-sqrt(-5))`.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "The factors have norms `4`, `9`, `6`, and `6`.",
+      "These decompositions cannot be matched by units.",
+      "Element factorization is not unique."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "`Z[sqrt(-5)]` is not a UFD.",
+    "check": "Ideal factorization is the replacement."
   }
 ]

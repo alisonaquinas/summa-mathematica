@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:01-divisibility-routine",
       "difficulty": "routine",
-      "originality_signature": "01-divisibility-routine-signature",
+      "prompt": "Compute `gcd(714,221)` and Bezout coefficients.",
+      "originality_signature": "01-divisibility-routine-number-theory-teaching-remediation",
       "solution_anchor": "sol:01-divisibility-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:01-divisibility-conceptual",
       "difficulty": "medium",
-      "originality_signature": "01-divisibility-conceptual-signature",
+      "prompt": "Prove that if `a | b` and `b | c`, then `a | c`.",
+      "originality_signature": "01-divisibility-conceptual-number-theory-teaching-remediation",
       "solution_anchor": "sol:01-divisibility-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:01-divisibility-derivation",
       "difficulty": "medium",
-      "originality_signature": "01-divisibility-derivation-signature",
+      "prompt": "Derive `gcd(a,b) lcm(a,b)=|ab|` from prime exponents.",
+      "originality_signature": "01-divisibility-derivation-number-theory-teaching-remediation",
       "solution_anchor": "sol:01-divisibility-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:01-divisibility-synthesis",
       "difficulty": "medium",
-      "originality_signature": "01-divisibility-synthesis-signature",
+      "prompt": "Find all `n` with `12 | n`, `18 | n`, but `72` does not divide `n`.",
+      "originality_signature": "01-divisibility-synthesis-number-theory-teaching-remediation",
       "solution_anchor": "sol:01-divisibility-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:01-divisibility-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "01-divisibility-error-diagnosis-signature",
+      "prompt": "A proof says `p | ab`, so `p | a` or `p | b` by definition of prime. What is missing?",
+      "originality_signature": "01-divisibility-error-diagnosis-number-theory-teaching-remediation",
       "solution_anchor": "sol:01-divisibility-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:01-divisibility-routine",
       "exercise_anchor": "exr:01-divisibility-routine",
-      "solution": "For divisibility, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`714=3*221+51`, `221=4*51+17`, `51=3*17`. Hence `gcd=17` and `17=13*221-4*714`."
     },
     {
       "anchor": "sol:01-divisibility-conceptual",
       "exercise_anchor": "exr:01-divisibility-conceptual",
-      "solution": "For divisibility, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Write `b=ak` and `c=bl`; then `c=a(kl)`, with `kl` an integer."
     },
     {
       "anchor": "sol:01-divisibility-derivation",
       "exercise_anchor": "exr:01-divisibility-derivation",
-      "solution": "For divisibility, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Gcd uses minimum prime exponents and lcm uses maximum exponents. For each prime, min plus max equals the sum of the original exponents."
     },
     {
       "anchor": "sol:01-divisibility-synthesis",
       "exercise_anchor": "exr:01-divisibility-synthesis",
-      "solution": "For divisibility, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`lcm(12,18)=36`, so `n=36k`. The condition `72` does not divide `n` means `k` is odd."
     },
     {
       "anchor": "sol:01-divisibility-error-diagnosis",
       "exercise_anchor": "exr:01-divisibility-error-diagnosis",
-      "solution": "For divisibility, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "That is Euclid's lemma, not the definition. Prove it using `gcd(p,a)=1`, Bezout, and multiplication by `b`."
     }
   ]
 }

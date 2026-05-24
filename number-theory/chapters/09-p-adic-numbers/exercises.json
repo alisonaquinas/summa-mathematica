@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:09-p-adic-numbers-routine",
       "difficulty": "routine",
-      "originality_signature": "09-p-adic-numbers-routine-signature",
+      "prompt": "Compute `v_5(250/9)` and `|250/9|_5`.",
+      "originality_signature": "09-p-adic-numbers-routine-number-theory-teaching-remediation",
       "solution_anchor": "sol:09-p-adic-numbers-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:09-p-adic-numbers-conceptual",
       "difficulty": "medium",
-      "originality_signature": "09-p-adic-numbers-conceptual-signature",
+      "prompt": "Why are `1` and `1+3^8` close in `Q_3`?",
+      "originality_signature": "09-p-adic-numbers-conceptual-number-theory-teaching-remediation",
       "solution_anchor": "sol:09-p-adic-numbers-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:09-p-adic-numbers-derivation",
       "difficulty": "medium",
-      "originality_signature": "09-p-adic-numbers-derivation-signature",
+      "prompt": "Check ultrametric behavior for `9+18` in `Q_3`.",
+      "originality_signature": "09-p-adic-numbers-derivation-number-theory-teaching-remediation",
       "solution_anchor": "sol:09-p-adic-numbers-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:09-p-adic-numbers-synthesis",
       "difficulty": "medium",
-      "originality_signature": "09-p-adic-numbers-synthesis-signature",
+      "prompt": "Use Hensel to decide whether `x^2+1=0` has a root in `Z_5`.",
+      "originality_signature": "09-p-adic-numbers-synthesis-number-theory-teaching-remediation",
       "solution_anchor": "sol:09-p-adic-numbers-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:09-p-adic-numbers-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "09-p-adic-numbers-error-diagnosis-signature",
+      "prompt": "Why can p-adic series converge with high powers of `p`?",
+      "originality_signature": "09-p-adic-numbers-error-diagnosis-number-theory-teaching-remediation",
       "solution_anchor": "sol:09-p-adic-numbers-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:09-p-adic-numbers-routine",
       "exercise_anchor": "exr:09-p-adic-numbers-routine",
-      "solution": "For p adic numbers, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`250=5^3*2`; hence `v_5=3` and absolute value `1/125`."
     },
     {
       "anchor": "sol:09-p-adic-numbers-conceptual",
       "exercise_anchor": "exr:09-p-adic-numbers-conceptual",
-      "solution": "For p adic numbers, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Their difference has `3`-adic absolute value `3^(-8)`."
     },
     {
       "anchor": "sol:09-p-adic-numbers-derivation",
       "exercise_anchor": "exr:09-p-adic-numbers-derivation",
-      "solution": "For p adic numbers, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`|9|_3=|18|_3=1/9`, while `|27|_3=1/27`, no larger than the max."
     },
     {
       "anchor": "sol:09-p-adic-numbers-synthesis",
       "exercise_anchor": "exr:09-p-adic-numbers-synthesis",
-      "solution": "For p adic numbers, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Modulo `5`, `2^2+1==0`, and derivative `2x` is `4`, a unit. Hensel gives a root in `Z_5`."
     },
     {
       "anchor": "sol:09-p-adic-numbers-error-diagnosis",
       "exercise_anchor": "exr:09-p-adic-numbers-error-diagnosis",
-      "solution": "For p adic numbers, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`|p^n|_p=p^(-n)`, which tends to `0`."
     }
   ]
 }

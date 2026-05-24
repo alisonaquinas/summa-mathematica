@@ -1,26 +1,27 @@
 [
   {
     "id": "ex:02-congruences-routine",
-    "problem": "Build a small example involving Congruence modulo `n`.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Solve `35x == 10 (mod 50)`.",
+    "setup": "Check the gcd before cancelling.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "`gcd(35,50)=5`, and `5 | 10`.",
+      "Reduce to `7x == 2 (mod 10)`.",
+      "`7^{-1} == 3 (mod 10)`, so `x == 6 (mod 10)`.",
+      "Modulo `50`, the classes are `6,16,26,36,46`."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "The five solutions modulo `50` are `6,16,26,36,46`.",
+    "check": "Substitution verifies each class."
   },
   {
     "id": "ex:02-congruences-diagnostic",
-    "problem": "Explain how a solution can fail when handling residue classes.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Solve `x == 2 (mod 5)`, `x == 3 (mod 7)`.",
+    "setup": "Use CRT because the moduli are coprime.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Numbers `2 mod 5` are `2,7,12,17,...`.",
+      "`17 == 3 (mod 7)`.",
+      "The solution is unique modulo `35`."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "`x == 17 (mod 35)`.",
+    "check": "Both congruences check directly."
   }
 ]

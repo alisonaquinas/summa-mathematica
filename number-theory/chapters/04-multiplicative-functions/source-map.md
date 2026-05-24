@@ -1,7 +1,7 @@
 # Source Map
 
-- Clean-room source: `number-theory-repo-derived` §4.
-- Boundary source: standard syllabus scope for multiplicative functions was checked for
-  topic coverage only.
-- Load-bearing topics: Arithmetic functions, multiplicativity versus complete multiplicativity, Dirichlet convolution, identity, inverse, `phi`, `mu`, `tau`.
+- Clean-room source: `number-theory-repo-derived` §1 for repository-owned scope and assessment policy.
+- Source-aligned topic layer: Crisman NTIC (S5), Gordon web companion (S7), and elementary arithmetic-function scope.
+- Local documentation used: `docs/number-theory-source-notes.md`, `docs/number-theory-glossary.md`, and `docs/number-theory-cross-index.md`.
+- Chapter remediation: replaced scaffold prose with definitions, theorem/proof content, worked computations, algorithms or examples, and exercise prompts with solutions.
 - Rights status: repository-owned synthesis; no restricted prose copied.

@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:03-primes-routine",
-    "problem": "Build a small example involving Euclid infinitude proof.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Factor `1260` and compute gcd/lcm with `882`.",
+    "setup": "Use prime exponents.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "`1260=2^2*3^2*5*7`.",
+      "`882=2*3^2*7^2`.",
+      "Gcd uses minima: `2*3^2*7=126`.",
+      "Lcm uses maxima: `2^2*3^2*5*7^2=8820`."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "`gcd=126`, `lcm=8820`.",
+    "check": "The product matches `1260*882`."
   },
   {
     "id": "ex:03-primes-diagnostic",
-    "problem": "Explain how a solution can fail when handling fundamental theorem of arithmetic.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Compute `pi(30)`.",
+    "setup": "List primes up to `30`; do not count `1`.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "The primes are `2,3,5,7,11,13,17,19,23,29`.",
+      "There are ten."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "`pi(30)=10`.",
+    "check": "`1` is not prime."
   }
 ]

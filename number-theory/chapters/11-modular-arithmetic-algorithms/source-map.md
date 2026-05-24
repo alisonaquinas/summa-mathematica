@@ -1,7 +1,7 @@
 # Source Map
 
-- Clean-room source: `number-theory-repo-derived` §11.
-- Boundary source: standard syllabus scope for modular arithmetic algorithms was checked for
-  topic coverage only.
-- Load-bearing topics: Euclidean, extended Euclidean algorithms, modular inverse, fast modular exponentiation, CRT algorithms, primality testing posture, factoring/discrete-log overview.
+- Clean-room source: `number-theory-repo-derived` §1 for repository-owned scope and assessment policy.
+- Source-aligned topic layer: Crisman/Gordon elementary lane plus Washington/Silverman algorithmic EC appendices.
+- Local documentation used: `docs/number-theory-source-notes.md`, `docs/number-theory-glossary.md`, and `docs/number-theory-cross-index.md`.
+- Chapter remediation: replaced scaffold prose with definitions, theorem/proof content, worked computations, algorithms or examples, and exercise prompts with solutions.
 - Rights status: repository-owned synthesis; no restricted prose copied.

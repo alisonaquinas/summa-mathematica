@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:13-analytic-number-theory-routine",
       "difficulty": "routine",
-      "originality_signature": "13-analytic-number-theory-routine-signature",
+      "prompt": "Compute `sum_{n<=5} tau(n)`.",
+      "originality_signature": "13-analytic-number-theory-routine-number-theory-teaching-remediation",
       "solution_anchor": "sol:13-analytic-number-theory-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:13-analytic-number-theory-conceptual",
       "difficulty": "medium",
-      "originality_signature": "13-analytic-number-theory-conceptual-signature",
+      "prompt": "Why specify `Re(s)>1` for the Euler product?",
+      "originality_signature": "13-analytic-number-theory-conceptual-number-theory-teaching-remediation",
       "solution_anchor": "sol:13-analytic-number-theory-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:13-analytic-number-theory-derivation",
       "difficulty": "medium",
-      "originality_signature": "13-analytic-number-theory-derivation-signature",
+      "prompt": "How does unique factorization appear in the Euler product?",
+      "originality_signature": "13-analytic-number-theory-derivation-number-theory-teaching-remediation",
       "solution_anchor": "sol:13-analytic-number-theory-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:13-analytic-number-theory-synthesis",
       "difficulty": "medium",
-      "originality_signature": "13-analytic-number-theory-synthesis-signature",
+      "prompt": "Is `pi(x) ~ x/log x` theorem, conjecture, or heuristic?",
+      "originality_signature": "13-analytic-number-theory-synthesis-number-theory-teaching-remediation",
       "solution_anchor": "sol:13-analytic-number-theory-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:13-analytic-number-theory-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "13-analytic-number-theory-error-diagnosis-signature",
+      "prompt": "Why not substitute `s=1` into the Euler product as finite?",
+      "originality_signature": "13-analytic-number-theory-error-diagnosis-number-theory-teaching-remediation",
       "solution_anchor": "sol:13-analytic-number-theory-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:13-analytic-number-theory-routine",
       "exercise_anchor": "exr:13-analytic-number-theory-routine",
-      "solution": "For analytic number theory, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`1+2+2+3+2=10`."
     },
     {
       "anchor": "sol:13-analytic-number-theory-conceptual",
       "exercise_anchor": "exr:13-analytic-number-theory-conceptual",
-      "solution": "For analytic number theory, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "That region gives absolute convergence and legal rearrangement."
     },
     {
       "anchor": "sol:13-analytic-number-theory-derivation",
       "exercise_anchor": "exr:13-analytic-number-theory-derivation",
-      "solution": "For analytic number theory, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Choosing prime-power terms from each factor gives each `n^{-s}` once."
     },
     {
       "anchor": "sol:13-analytic-number-theory-synthesis",
       "exercise_anchor": "exr:13-analytic-number-theory-synthesis",
-      "solution": "For analytic number theory, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "It is the prime number theorem."
     },
     {
       "anchor": "sol:13-analytic-number-theory-error-diagnosis",
       "exercise_anchor": "exr:13-analytic-number-theory-error-diagnosis",
-      "solution": "For analytic number theory, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The harmonic series and Euler product diverge at `s=1`."
     }
   ]
 }

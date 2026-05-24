@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:03-primes-routine",
       "difficulty": "routine",
-      "originality_signature": "03-primes-routine-signature",
+      "prompt": "Decide whether `437` is prime.",
+      "originality_signature": "03-primes-routine-number-theory-teaching-remediation",
       "solution_anchor": "sol:03-primes-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:03-primes-conceptual",
       "difficulty": "medium",
-      "originality_signature": "03-primes-conceptual-signature",
+      "prompt": "Why does Euclid's proof not require `p_1...p_k+1` itself to be prime?",
+      "originality_signature": "03-primes-conceptual-number-theory-teaching-remediation",
       "solution_anchor": "sol:03-primes-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:03-primes-derivation",
       "difficulty": "medium",
-      "originality_signature": "03-primes-derivation-signature",
+      "prompt": "Find the gcd of `2^3 3^1 5^2` and `2^1 3^4 7`.",
+      "originality_signature": "03-primes-derivation-number-theory-teaching-remediation",
       "solution_anchor": "sol:03-primes-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:03-primes-synthesis",
       "difficulty": "medium",
-      "originality_signature": "03-primes-synthesis-signature",
+      "prompt": "Find the smallest positive integer divisible by `18`, `28`, and `45`.",
+      "originality_signature": "03-primes-synthesis-number-theory-teaching-remediation",
       "solution_anchor": "sol:03-primes-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:03-primes-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "03-primes-error-diagnosis-signature",
+      "prompt": "What breaks if `1` is counted as prime?",
+      "originality_signature": "03-primes-error-diagnosis-number-theory-teaching-remediation",
       "solution_anchor": "sol:03-primes-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:03-primes-routine",
       "exercise_anchor": "exr:03-primes-routine",
-      "solution": "For primes, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`437=19*23`, so it is composite."
     },
     {
       "anchor": "sol:03-primes-conceptual",
       "exercise_anchor": "exr:03-primes-conceptual",
-      "solution": "For primes, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "It only needs a prime divisor of that number, and that divisor is not on the original list."
     },
     {
       "anchor": "sol:03-primes-derivation",
       "exercise_anchor": "exr:03-primes-derivation",
-      "solution": "For primes, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use minimum exponents: `2^1 3^1 = 6`."
     },
     {
       "anchor": "sol:03-primes-synthesis",
       "exercise_anchor": "exr:03-primes-synthesis",
-      "solution": "For primes, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The lcm of `2*3^2`, `2^2*7`, and `3^2*5` is `2^2*3^2*5*7=1260`."
     },
     {
       "anchor": "sol:03-primes-error-diagnosis",
       "exercise_anchor": "exr:03-primes-error-diagnosis",
-      "solution": "For primes, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Unique factorization fails because arbitrary powers of `1` can be inserted."
     }
   ]
 }

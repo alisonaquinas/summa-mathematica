@@ -1,26 +1,27 @@
 [
   {
     "id": "ex:01-divisibility-routine",
-    "problem": "Build a small example involving Divisibility relation.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Compute `gcd(391,299)` and Bezout coefficients.",
+    "setup": "Run Euclid and substitute backward.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "`391=1*299+92`.",
+      "`299=3*92+23`.",
+      "`92=4*23`, so the gcd is `23`.",
+      "`23=299-3*(391-299)=4*299-3*391`."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "`gcd(391,299)=23`, with `23=-3*391+4*299`.",
+    "check": "The linear combination equals the last nonzero remainder."
   },
   {
     "id": "ex:01-divisibility-diagnostic",
-    "problem": "Explain how a solution can fail when handling units/sign conventions.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Why is `gcd(-18,30)=-6` wrong?",
+    "setup": "Separate common divisor from positive gcd convention.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "`-6` divides both numbers.",
+      "The gcd is defined as positive.",
+      "The positive associate is `6`."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "The gcd is `6`.",
+    "check": "The sign convention removes unit ambiguity."
   }
 ]

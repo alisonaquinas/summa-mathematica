@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:10-elliptic-curves-routine",
-    "problem": "Build a small example involving Weierstrass equations.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "On `y^2=x^3+2x+2` over `F_17`, add `P=(5,1)`, `Q=(6,3)`.",
+    "setup": "Use finite-field slope arithmetic.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "`m=(3-1)/(6-5)=2`.",
+      "`x_3=2^2-5-6 == 10`.",
+      "`y_3=2*(5-10)-1 == 6`."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "`P+Q=(10,6)`.",
+    "check": "The point satisfies the curve equation."
   },
   {
     "id": "ex:10-elliptic-curves-diagnostic",
-    "problem": "Explain how a solution can fail when handling nonsingularity/discriminant.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Count points on `y^2=x^3+x+1` over `F_5`.",
+    "setup": "Squares are `0,1,4`.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "For `x=0,2,3,4`, the right side is a nonzero square: two points each.",
+      "For `x=1`, there are no points.",
+      "Add `O`."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "`#E(F_5)=9`.",
+    "check": "Hasse gives `|9-6| <= 2sqrt(5)`."
   }
 ]

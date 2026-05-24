@@ -2,7 +2,7 @@
 title: Analytic Number Theory
 status: tested
 sources:
-  - number-theory-repo-derived §13
+  - number-theory-repo-derived §1
 kg_deps:
   def:number-theory-analytic-number-theory: []
   thm:number-theory-analytic-number-theory-test:
@@ -16,102 +16,67 @@ exports:
 
 ## Question
 
-How should a learner use analytic number theory without treating it as a memorized
-formula list?
+How do infinite sums and products reveal prime distribution?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says computation is enough and definitions can wait. Another says examples can replace theorem statements. A third says edge cases belong outside the first pass.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Analytic number theory must state convergence domains and distinguish theorems from heuristics.
 
 ## Main Answer
 
 > [!def] Number Theory Analytic Number Theory {#def:number-theory-analytic-number-theory}
-> In this chapter, number theory analytic number theory means the structured object or method used to handle Arithmetic summatory functions, asymptotic notation, zeta function, Euler product.
+> Analytic number theory studies arithmetic functions using asymptotics, summatory functions, Dirichlet series, zeta functions, Euler products, and L-functions. `A(x) ~ B(x)` means `A(x)/B(x) -> 1`.
 
 > [!thm] Number Theory Analytic Number Theory Test {#thm:number-theory-analytic-number-theory-test}
-> A solution for analytic number theory is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> For `Re(s)>1`, `zeta(s)=sum_{n>=1} n^{-s}=product_p (1-p^{-s})^{-1}`. The prime number theorem states `pi(x) ~ x/log x`.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Absolute convergence permits expansion and rearrangement of the Euler product; unique factorization matches one term to each integer. The prime number theorem requires deeper zero-free information for zeta near `Re(s)=1`.
 
-The load-bearing ideas are:
+For a summatory function `S_f(x)=sum_{n<=x} f(n)`, record main term, error term, and proof status.
 
-- Arithmetic summatory functions
-- asymptotic notation
-- zeta function
-- Euler product
-- prime-counting function
-- Dirichlet characters/L-functions at survey level
-- links to modular/L-series lane
-
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
-
-The recommended specification for this chapter is: Arithmetic summatory functions, asymptotic notation, zeta function, Euler product, prime-counting function, Dirichlet characters/L-functions at survey level, and links to modular/L-series lane..
-The material standard is: Introduces analytic tools, not just congruences; derives Euler product formally for `Re(s) > 1` or states domain honestly; includes estimates/asymptotic examples; distinguishes proved theorems from heuristic prime-distribution intuition..
-
-> [!example] Routine construction {#ex:13-analytic-number-theory-routine}
-> **Problem.** Build a small example involving Arithmetic summatory functions.
+> [!example] Routine computation {ex:13-analytic-number-theory-routine}
+> **Problem.** Compare `pi(100)` with `100/log 100`.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Use the prime-counting function and a rough estimate.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. `pi(100)=25`.
+> 2. `100/log 100` is about `21.7`.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** The estimate has the right scale but is rough at `100`.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** PNT is asymptotic.
 
-> [!example] Diagnostic check {#ex:13-analytic-number-theory-diagnostic}
-> **Problem.** Explain how a solution can fail when handling asymptotic notation.
+> [!example] Diagnostic check {ex:13-analytic-number-theory-diagnostic}
+> **Problem.** Approximate `zeta(2)` with Euler factors for `2,3,5`.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Use first prime factors.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. Factors are `4/3`, `9/8`, `25/24`.
+> 2. Product is `1.5625`.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** Partial product is below `zeta(2)`, about `1.645`.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Omitted factors are greater than `1`.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Name the object: integer, residue class, arithmetic function, field, curve, algorithm, protocol, or asymptotic function.
+2. State the invariant: divisibility, gcd, prime exponent, valuation, norm, group law, runtime, hardness assumption, or convergence domain.
+3. Apply the theorem or algorithm with its hypotheses visible.
+4. Verify by substitution, congruence check, norm or valuation check, point membership, runtime bound, or domain check.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is moving a tool to a setting where its hypotheses are false. The repair is to write the object and invariant before computing.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: computation without definitions hides the legal moves. To the second: examples teach only when tied to a theorem or algorithm. To the third: edge cases are often exactly where the number-theory condition lives.

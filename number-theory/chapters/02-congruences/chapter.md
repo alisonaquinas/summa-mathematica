@@ -2,7 +2,7 @@
 title: Congruences
 status: tested
 sources:
-  - number-theory-repo-derived §2
+  - number-theory-repo-derived §1
 kg_deps:
   def:number-theory-congruences: []
   thm:number-theory-congruences-test:
@@ -16,101 +16,70 @@ exports:
 
 ## Question
 
-How should a learner use congruences without treating it as a memorized
-formula list?
+How do congruences turn divisibility into arithmetic modulo `n`?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says computation is enough and definitions can wait. Another says examples can replace theorem statements. A third says edge cases belong outside the first pass.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+`a == b (mod n)` means `n | (a-b)`. Every modular operation must preserve that divisibility statement.
 
 ## Main Answer
 
 > [!def] Number Theory Congruences {#def:number-theory-congruences}
-> In this chapter, number theory congruences means the structured object or method used to handle Congruence modulo `n`, residue classes, modular arithmetic operations, linear congruences.
+> For `n>0`, `a == b (mod n)` means `n | (a-b)`. The residue class of `a` modulo `n` is the set of all integers congruent to `a`.
 
 > [!thm] Number Theory Congruences Test {#thm:number-theory-congruences-test}
-> A solution for congruences is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> Congruence respects addition and multiplication. The congruence `ax == b (mod n)` is solvable exactly when `gcd(a,n) | b`; if `d=gcd(a,n)`, it has `d` solutions modulo `n`.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Differences add and multiply as `ac-bd=a(c-d)+d(a-b)`. The linear congruence is the Diophantine equation `ax-ny=b`, so Bezout's solvability criterion gives `gcd(a,n) | b`.
 
-The load-bearing ideas are:
+For coprime `m,n`, CRT gives a unique class modulo `mn` satisfying `x == a (mod m)` and `x == b (mod n)`. Compute it with modular inverses.
 
-- Congruence modulo `n`
-- residue classes
-- modular arithmetic operations
-- linear congruences
-- inverses modulo `n`
-- CRT
-
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
-
-The recommended specification for this chapter is: Congruence modulo `n`, residue classes, modular arithmetic operations, linear congruences, inverses modulo `n`, and CRT..
-The material standard is: States compatibility of addition, subtraction, and multiplication; solves `ax = b mod n` with gcd condition; proves CRT in usable form; includes examples with non-coprime and coprime moduli..
-
-> [!example] Routine construction {#ex:02-congruences-routine}
-> **Problem.** Build a small example involving Congruence modulo `n`.
+> [!example] Routine computation {ex:02-congruences-routine}
+> **Problem.** Solve `35x == 10 (mod 50)`.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Check the gcd before cancelling.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. `gcd(35,50)=5`, and `5 | 10`.
+> 2. Reduce to `7x == 2 (mod 10)`.
+> 3. `7^{-1} == 3 (mod 10)`, so `x == 6 (mod 10)`.
+> 4. Modulo `50`, the classes are `6,16,26,36,46`.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** The five solutions modulo `50` are `6,16,26,36,46`.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** Substitution verifies each class.
 
-> [!example] Diagnostic check {#ex:02-congruences-diagnostic}
-> **Problem.** Explain how a solution can fail when handling residue classes.
+> [!example] Diagnostic check {ex:02-congruences-diagnostic}
+> **Problem.** Solve `x == 2 (mod 5)`, `x == 3 (mod 7)`.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Use CRT because the moduli are coprime.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. Numbers `2 mod 5` are `2,7,12,17,...`.
+> 2. `17 == 3 (mod 7)`.
+> 3. The solution is unique modulo `35`.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** `x == 17 (mod 35)`.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Both congruences check directly.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Name the object: integer, residue class, arithmetic function, field, curve, algorithm, protocol, or asymptotic function.
+2. State the invariant: divisibility, gcd, prime exponent, valuation, norm, group law, runtime, hardness assumption, or convergence domain.
+3. Apply the theorem or algorithm with its hypotheses visible.
+4. Verify by substitution, congruence check, norm or valuation check, point membership, runtime bound, or domain check.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is moving a tool to a setting where its hypotheses are false. The repair is to write the object and invariant before computing.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: computation without definitions hides the legal moves. To the second: examples teach only when tied to a theorem or algorithm. To the third: edge cases are often exactly where the number-theory condition lives.

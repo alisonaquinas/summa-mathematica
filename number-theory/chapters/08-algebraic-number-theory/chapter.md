@@ -2,7 +2,7 @@
 title: Algebraic Number Theory
 status: tested
 sources:
-  - number-theory-repo-derived §8
+  - number-theory-repo-derived §1
 kg_deps:
   def:number-theory-algebraic-number-theory: []
   thm:number-theory-algebraic-number-theory-test:
@@ -16,103 +16,69 @@ exports:
 
 ## Question
 
-How should a learner use algebraic number theory without treating it as a memorized
-formula list?
+How do ideals repair factorization when elements stop factoring uniquely?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says computation is enough and definitions can wait. Another says examples can replace theorem statements. A third says edge cases belong outside the first pass.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Algebraic number theory studies algebraic integers in number fields; ideals are the stable factorization objects.
 
 ## Main Answer
 
 > [!def] Number Theory Algebraic Number Theory {#def:number-theory-algebraic-number-theory}
-> In this chapter, number theory algebraic number theory means the structured object or method used to handle Algebraic numbers, number fields, rings of integers, norms/traces.
+> A number field is a finite extension of `Q`. An algebraic integer is a root of a monic polynomial in `Z[x]`. The ring of integers `O_K` collects all algebraic integers in `K`. Norm and trace come from multiplication as a `Q`-linear map.
 
 > [!thm] Number Theory Algebraic Number Theory Test {#thm:number-theory-algebraic-number-theory-test}
-> A solution for algebraic number theory is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> In quadratic fields, norms give concrete divisibility tests; in rings of integers, nonzero ideals factor uniquely into prime ideals even when elements do not.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Quadratic conjugation gives a multiplicative norm. Dedekind-domain localization gives valuations at prime ideals; these valuations determine ideal factorization uniquely.
 
-The load-bearing ideas are:
+For squarefree `d`, the ring of integers of `Q(sqrt(d))` is `Z[sqrt(d)]` when `d == 2 or 3 (mod 4)`, and `Z[(1+sqrt(d))/2]` when `d == 1 (mod 4)`.
 
-- Algebraic numbers
-- number fields
-- rings of integers
-- norms/traces
-- ideals
-- unique factorization failure
-- ideal factorization
-- class group motivation
-
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
-
-The recommended specification for this chapter is: Algebraic numbers, number fields, rings of integers, norms/traces, ideals, unique factorization failure, ideal factorization, and class group motivation..
-The material standard is: Gives real examples such as quadratic fields; computes norms and units in simple cases; explains why ideals repair factorization; includes at least one ordinary unique-factorization failure..
-
-> [!example] Routine construction {#ex:08-algebraic-number-theory-routine}
-> **Problem.** Build a small example involving Algebraic numbers.
+> [!example] Routine computation {ex:08-algebraic-number-theory-routine}
+> **Problem.** Compute `N(3+2sqrt(-5))`.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Multiply by the conjugate.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. `(3+2sqrt(-5))(3-2sqrt(-5))`.
+> 2. Cross terms cancel.
+> 3. The result is `9+20=29`.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** The norm is `29`.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** Norm is multiplicative.
 
-> [!example] Diagnostic check {#ex:08-algebraic-number-theory-diagnostic}
-> **Problem.** Explain how a solution can fail when handling number fields.
+> [!example] Diagnostic check {ex:08-algebraic-number-theory-diagnostic}
+> **Problem.** Explain the factorization failure of `6` in `Z[sqrt(-5)]`.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Compare `6=2*3` and `6=(1+sqrt(-5))(1-sqrt(-5))`.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. The factors have norms `4`, `9`, `6`, and `6`.
+> 2. These decompositions cannot be matched by units.
+> 3. Element factorization is not unique.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** `Z[sqrt(-5)]` is not a UFD.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Ideal factorization is the replacement.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Name the object: integer, residue class, arithmetic function, field, curve, algorithm, protocol, or asymptotic function.
+2. State the invariant: divisibility, gcd, prime exponent, valuation, norm, group law, runtime, hardness assumption, or convergence domain.
+3. Apply the theorem or algorithm with its hypotheses visible.
+4. Verify by substitution, congruence check, norm or valuation check, point membership, runtime bound, or domain check.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is moving a tool to a setting where its hypotheses are false. The repair is to write the object and invariant before computing.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: computation without definitions hides the legal moves. To the second: examples teach only when tied to a theorem or algorithm. To the third: edge cases are often exactly where the number-theory condition lives.

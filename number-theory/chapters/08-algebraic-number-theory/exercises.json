@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:08-algebraic-number-theory-routine",
       "difficulty": "routine",
-      "originality_signature": "08-algebraic-number-theory-routine-signature",
+      "prompt": "Find the ring of integers of `Q(sqrt(5))`.",
+      "originality_signature": "08-algebraic-number-theory-routine-number-theory-teaching-remediation",
       "solution_anchor": "sol:08-algebraic-number-theory-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:08-algebraic-number-theory-conceptual",
       "difficulty": "medium",
-      "originality_signature": "08-algebraic-number-theory-conceptual-signature",
+      "prompt": "Why does norm help detect units?",
+      "originality_signature": "08-algebraic-number-theory-conceptual-number-theory-teaching-remediation",
       "solution_anchor": "sol:08-algebraic-number-theory-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:08-algebraic-number-theory-derivation",
       "difficulty": "medium",
-      "originality_signature": "08-algebraic-number-theory-derivation-signature",
+      "prompt": "Compute `N(4+sqrt(2))`.",
+      "originality_signature": "08-algebraic-number-theory-derivation-number-theory-teaching-remediation",
       "solution_anchor": "sol:08-algebraic-number-theory-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:08-algebraic-number-theory-synthesis",
       "difficulty": "medium",
-      "originality_signature": "08-algebraic-number-theory-synthesis-signature",
+      "prompt": "Factor `5` in `Z[i]`.",
+      "originality_signature": "08-algebraic-number-theory-synthesis-number-theory-teaching-remediation",
       "solution_anchor": "sol:08-algebraic-number-theory-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:08-algebraic-number-theory-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "08-algebraic-number-theory-error-diagnosis-signature",
+      "prompt": "Why is irreducible not always prime in rings of integers?",
+      "originality_signature": "08-algebraic-number-theory-error-diagnosis-number-theory-teaching-remediation",
       "solution_anchor": "sol:08-algebraic-number-theory-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:08-algebraic-number-theory-routine",
       "exercise_anchor": "exr:08-algebraic-number-theory-routine",
-      "solution": "For algebraic number theory, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Since `5 == 1 (mod 4)`, it is `Z[(1+sqrt(5))/2]`."
     },
     {
       "anchor": "sol:08-algebraic-number-theory-conceptual",
       "exercise_anchor": "exr:08-algebraic-number-theory-conceptual",
-      "solution": "For algebraic number theory, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "An algebraic-integer unit has norm `+1` or `-1`; in quadratic examples the converse is visible by conjugation."
     },
     {
       "anchor": "sol:08-algebraic-number-theory-derivation",
       "exercise_anchor": "exr:08-algebraic-number-theory-derivation",
-      "solution": "For algebraic number theory, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`(4+sqrt(2))(4-sqrt(2))=14`."
     },
     {
       "anchor": "sol:08-algebraic-number-theory-synthesis",
       "exercise_anchor": "exr:08-algebraic-number-theory-synthesis",
-      "solution": "For algebraic number theory, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`5=(2+i)(2-i)`, and each factor has norm `5`."
     },
     {
       "anchor": "sol:08-algebraic-number-theory-error-diagnosis",
       "exercise_anchor": "exr:08-algebraic-number-theory-error-diagnosis",
-      "solution": "For algebraic number theory, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`Z[sqrt(-5)]` gives nonunique element factorization, so irreducibles can fail to be prime."
     }
   ]
 }

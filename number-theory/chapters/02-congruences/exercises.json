@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:02-congruences-routine",
       "difficulty": "routine",
-      "originality_signature": "02-congruences-routine-signature",
+      "prompt": "Solve `14x == 21 (mod 35)`.",
+      "originality_signature": "02-congruences-routine-number-theory-teaching-remediation",
       "solution_anchor": "sol:02-congruences-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:02-congruences-conceptual",
       "difficulty": "medium",
-      "originality_signature": "02-congruences-conceptual-signature",
+      "prompt": "Prove transitivity of congruence modulo `n`.",
+      "originality_signature": "02-congruences-conceptual-number-theory-teaching-remediation",
       "solution_anchor": "sol:02-congruences-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:02-congruences-derivation",
       "difficulty": "medium",
-      "originality_signature": "02-congruences-derivation-signature",
+      "prompt": "Construct the CRT solution for `x == 1 (mod 8)`, `x == 3 (mod 13)`.",
+      "originality_signature": "02-congruences-derivation-number-theory-teaching-remediation",
       "solution_anchor": "sol:02-congruences-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:02-congruences-synthesis",
       "difficulty": "medium",
-      "originality_signature": "02-congruences-synthesis-signature",
+      "prompt": "For which `b` is `6x == b (mod 15)` solvable?",
+      "originality_signature": "02-congruences-synthesis-number-theory-teaching-remediation",
       "solution_anchor": "sol:02-congruences-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:02-congruences-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "02-congruences-error-diagnosis-signature",
+      "prompt": "Why is cancelling `5` in `10x == 15 (mod 25)` to get `2x == 3 (mod 25)` invalid?",
+      "originality_signature": "02-congruences-error-diagnosis-number-theory-teaching-remediation",
       "solution_anchor": "sol:02-congruences-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:02-congruences-routine",
       "exercise_anchor": "exr:02-congruences-routine",
-      "solution": "For congruences, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`gcd(14,35)=7`; reduce to `2x == 3 (mod 5)`. Thus `x == 4 (mod 5)`, giving `4,9,14,19,24,29,34` modulo `35`."
     },
     {
       "anchor": "sol:02-congruences-conceptual",
       "exercise_anchor": "exr:02-congruences-conceptual",
-      "solution": "For congruences, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "If `n | (a-b)` and `n | (b-c)`, then `n | (a-c)` by adding differences."
     },
     {
       "anchor": "sol:02-congruences-derivation",
       "exercise_anchor": "exr:02-congruences-derivation",
-      "solution": "For congruences, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`13^{-1} == 5 (mod 8)` and `8^{-1} == 5 (mod 13)`. Thus `x=1*13*5+3*8*5=185 == 81 (mod 104)`."
     },
     {
       "anchor": "sol:02-congruences-synthesis",
       "exercise_anchor": "exr:02-congruences-synthesis",
-      "solution": "For congruences, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Exactly when `gcd(6,15)=3` divides `b`."
     },
     {
       "anchor": "sol:02-congruences-error-diagnosis",
       "exercise_anchor": "exr:02-congruences-error-diagnosis",
-      "solution": "For congruences, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "A nonunit cannot be cancelled while keeping the same modulus. Correct reduction gives `2x == 3 (mod 5)`."
     }
   ]
 }

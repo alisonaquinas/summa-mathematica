@@ -2,7 +2,7 @@
 title: Elliptic Curves
 status: tested
 sources:
-  - number-theory-repo-derived §10
+  - number-theory-repo-derived §1
 kg_deps:
   def:number-theory-elliptic-curves: []
   thm:number-theory-elliptic-curves-test:
@@ -16,102 +16,69 @@ exports:
 
 ## Question
 
-How should a learner use elliptic curves without treating it as a memorized
-formula list?
+How does a nonsingular cubic become an arithmetic group?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says computation is enough and definitions can wait. Another says examples can replace theorem statements. A third says edge cases belong outside the first pass.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+An elliptic curve is a nonsingular cubic with a chosen point at infinity and a group law.
 
 ## Main Answer
 
 > [!def] Number Theory Elliptic Curves {#def:number-theory-elliptic-curves}
-> In this chapter, number theory elliptic curves means the structured object or method used to handle Weierstrass equations, nonsingularity/discriminant, point at infinity, chord-tangent group law.
+> Over characteristic not `2` or `3`, a short Weierstrass curve is `E: y^2=x^3+ax+b` with `Delta=-16(4a^3+27b^2)` nonzero. Its field-valued points plus `O` form an abelian group.
 
 > [!thm] Number Theory Elliptic Curves Test {#thm:number-theory-elliptic-curves-test}
-> A solution for elliptic curves is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> For `P=(x_1,y_1)`, `Q=(x_2,y_2)`, slope `m=(y_2-y_1)/(x_2-x_1)` gives `x_3=m^2-x_1-x_2`, `y_3=m(x_1-x_3)-y_1`, and `P+Q=(x_3,y_3)`. For doubling, use `m=(3x_1^2+a)/(2y_1)`.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> The line through the points meets the cubic in a third point; Vieta's relation gives the `x` formula, and reflection gives the group sum.
 
-The load-bearing ideas are:
+Over finite fields, division means multiplying by inverses. Over `Q`, rank and torsion are central; over finite fields, group order and discrete logarithms are central.
 
-- Weierstrass equations
-- nonsingularity/discriminant
-- point at infinity
-- chord-tangent group law
-- finite-field curves
-- point counting
-- torsion/rank orientation
-
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
-
-The recommended specification for this chapter is: Weierstrass equations, nonsingularity/discriminant, point at infinity, chord-tangent group law, finite-field curves, point counting, and torsion/rank orientation..
-The material standard is: Contains actual curve equations and group-law formulas or diagrams; checks nonsingularity; computes additions/doublings; includes finite-field point count example; distinguishes rational-point arithmetic from finite-field ECC..
-
-> [!example] Routine construction {#ex:10-elliptic-curves-routine}
-> **Problem.** Build a small example involving Weierstrass equations.
+> [!example] Routine computation {ex:10-elliptic-curves-routine}
+> **Problem.** On `y^2=x^3+2x+2` over `F_17`, add `P=(5,1)`, `Q=(6,3)`.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Use finite-field slope arithmetic.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. `m=(3-1)/(6-5)=2`.
+> 2. `x_3=2^2-5-6 == 10`.
+> 3. `y_3=2*(5-10)-1 == 6`.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** `P+Q=(10,6)`.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** The point satisfies the curve equation.
 
-> [!example] Diagnostic check {#ex:10-elliptic-curves-diagnostic}
-> **Problem.** Explain how a solution can fail when handling nonsingularity/discriminant.
+> [!example] Diagnostic check {ex:10-elliptic-curves-diagnostic}
+> **Problem.** Count points on `y^2=x^3+x+1` over `F_5`.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Squares are `0,1,4`.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. For `x=0,2,3,4`, the right side is a nonzero square: two points each.
+> 2. For `x=1`, there are no points.
+> 3. Add `O`.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** `#E(F_5)=9`.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Hasse gives `|9-6| <= 2sqrt(5)`.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Name the object: integer, residue class, arithmetic function, field, curve, algorithm, protocol, or asymptotic function.
+2. State the invariant: divisibility, gcd, prime exponent, valuation, norm, group law, runtime, hardness assumption, or convergence domain.
+3. Apply the theorem or algorithm with its hypotheses visible.
+4. Verify by substitution, congruence check, norm or valuation check, point membership, runtime bound, or domain check.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is moving a tool to a setting where its hypotheses are false. The repair is to write the object and invariant before computing.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: computation without definitions hides the legal moves. To the second: examples teach only when tied to a theorem or algorithm. To the third: edge cases are often exactly where the number-theory condition lives.

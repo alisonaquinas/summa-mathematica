@@ -2,23 +2,28 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on analytic number theory.
+Teach this number-theory topic with definitions, theorem statements, proof sketches, computations, examples, and exercises.
 
 ## Sequence
 
-- Arithmetic summatory functions
-- asymptotic notation
-- zeta function
-- Euler product
-- prime-counting function
-- Dirichlet characters/L-functions at survey level
-- links to modular/L-series lane
-- worked routine example
-- diagnostic example
-- practice with verification
+- Precise definitions and notation
+- Theorem statement and proof mechanism
+- Worked computation
+- Diagnostic example
+- Exercises with solutions
+
+## Concrete Work
+
+- Worked example: Compare `pi(100)` with `100/log 100`.
+- Worked example: Approximate `zeta(2)` with Euler factors for `2,3,5`.
+- Exercise (routine): Compute `sum_{n<=5} tau(n)`.
+- Exercise (conceptual): Why specify `Re(s)>1` for the Euler product?
+- Exercise (derivation): How does unique factorization appear in the Euler product?
+- Exercise (synthesis): Is `pi(x) ~ x/log x` theorem, conjecture, or heuristic?
+- Exercise (error-diagnosis): Why not substitute `s=1` into the Euler product as finite?
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can state the relevant definition.
+- The learner can perform the worked computation without pattern matching.
+- The learner can explain why a near-miss violates a hypothesis.

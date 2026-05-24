@@ -2,7 +2,7 @@
 title: Continued Fractions
 status: tested
 sources:
-  - number-theory-repo-derived §7
+  - number-theory-repo-derived §1
 kg_deps:
   def:number-theory-continued-fractions: []
   thm:number-theory-continued-fractions-test:
@@ -16,102 +16,69 @@ exports:
 
 ## Question
 
-How should a learner use continued fractions without treating it as a memorized
-formula list?
+How do continued fractions encode Euclid's algorithm and best rational approximations?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says computation is enough and definitions can wait. Another says examples can replace theorem statements. A third says edge cases belong outside the first pass.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Continued fractions are algorithms: quotients come from Euclid, and convergents come from recurrences.
 
 ## Main Answer
 
 > [!def] Number Theory Continued Fractions {#def:number-theory-continued-fractions}
-> In this chapter, number theory continued fractions means the structured object or method used to handle Finite, infinite continued fractions, convergents, Euclidean algorithm connection.
+> `[a_0; a_1,...,a_r]` means `a_0 + 1/(a_1 + 1/(...+1/a_r))`, with positive `a_i` for `i>=1`.
 
 > [!thm] Number Theory Continued Fractions Test {#thm:number-theory-continued-fractions-test}
-> A solution for continued fractions is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> Convergents `p_k/q_k` satisfy `p_k=a_kp_{k-1}+p_{k-2}` and `q_k=a_kq_{k-1}+q_{k-2}`. They obey `p_kq_{k-1}-p_{k-1}q_k=(-1)^(k-1)`.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Expanding the last partial quotient gives the recurrence; the determinant identity follows by induction.
 
-The load-bearing ideas are:
+Rationals have finite continued fractions because Euclid stops. Quadratic irrationals have eventually periodic continued fractions; for `sqrt(D)`, this controls Pell equations.
 
-- Finite
-- infinite continued fractions
-- convergents
-- Euclidean algorithm connection
-- best approximations
-- periodic continued fractions
-- Pell equation applications
-
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
-
-The recommended specification for this chapter is: Finite and infinite continued fractions, convergents, Euclidean algorithm connection, best approximations, periodic continued fractions, and Pell equation applications..
-The material standard is: Defines convergents and recurrence formulas; proves approximation property at appropriate level; computes continued fractions by hand; uses periodicity of `sqrt(d)` to solve Pell-type examples..
-
-> [!example] Routine construction {#ex:07-continued-fractions-routine}
-> **Problem.** Build a small example involving Finite.
+> [!example] Routine computation {ex:07-continued-fractions-routine}
+> **Problem.** Expand `415/93`.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Run Euclid.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. `415=4*93+43`.
+> 2. `93=2*43+7`.
+> 3. `43=6*7+1`.
+> 4. `7=7*1`.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** `415/93=[4;2,6,7]`.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** Re-expansion gives `415/93`.
 
-> [!example] Diagnostic check {#ex:07-continued-fractions-diagnostic}
-> **Problem.** Explain how a solution can fail when handling infinite continued fractions.
+> [!example] Diagnostic check {ex:07-continued-fractions-diagnostic}
+> **Problem.** Use `sqrt(2)=[1; overline 2]` for Pell.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Check early convergents.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. The convergents include `1/1`, `3/2`, `7/5`.
+> 2. `3^2-2*2^2=1`.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** `(3,2)` solves `x^2-2y^2=1`.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** This is the first nontrivial positive solution.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Name the object: integer, residue class, arithmetic function, field, curve, algorithm, protocol, or asymptotic function.
+2. State the invariant: divisibility, gcd, prime exponent, valuation, norm, group law, runtime, hardness assumption, or convergence domain.
+3. Apply the theorem or algorithm with its hypotheses visible.
+4. Verify by substitution, congruence check, norm or valuation check, point membership, runtime bound, or domain check.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is moving a tool to a setting where its hypotheses are false. The repair is to write the object and invariant before computing.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: computation without definitions hides the legal moves. To the second: examples teach only when tied to a theorem or algorithm. To the third: edge cases are often exactly where the number-theory condition lives.

@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:14-number-theory-synthesis-routine",
       "difficulty": "routine",
-      "originality_signature": "14-number-theory-synthesis-routine-signature",
+      "prompt": "Choose a route for `84x+30y=18`.",
+      "originality_signature": "14-number-theory-synthesis-routine-number-theory-teaching-remediation",
       "solution_anchor": "sol:14-number-theory-synthesis-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:14-number-theory-synthesis-conceptual",
       "difficulty": "medium",
-      "originality_signature": "14-number-theory-synthesis-conceptual-signature",
+      "prompt": "Why is `Q_p` not the first tool for `pi(10^6)`?",
+      "originality_signature": "14-number-theory-synthesis-conceptual-number-theory-teaching-remediation",
       "solution_anchor": "sol:14-number-theory-synthesis-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:14-number-theory-synthesis-derivation",
       "difficulty": "medium",
-      "originality_signature": "14-number-theory-synthesis-derivation-signature",
+      "prompt": "Route `37^{-1} mod 101`.",
+      "originality_signature": "14-number-theory-synthesis-derivation-number-theory-teaching-remediation",
       "solution_anchor": "sol:14-number-theory-synthesis-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:14-number-theory-synthesis-synthesis",
       "difficulty": "medium",
-      "originality_signature": "14-number-theory-synthesis-synthesis-signature",
+      "prompt": "What changes between rational points on a curve and ECDH over `F_17`?",
+      "originality_signature": "14-number-theory-synthesis-synthesis-number-theory-teaching-remediation",
       "solution_anchor": "sol:14-number-theory-synthesis-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:14-number-theory-synthesis-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "14-number-theory-synthesis-error-diagnosis-signature",
+      "prompt": "Why does a modulo `4` obstruction for integers not automatically rule out rational solutions?",
+      "originality_signature": "14-number-theory-synthesis-error-diagnosis-number-theory-teaching-remediation",
       "solution_anchor": "sol:14-number-theory-synthesis-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:14-number-theory-synthesis-routine",
       "exercise_anchor": "exr:14-number-theory-synthesis-routine",
-      "solution": "For number theory synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Integer linear equation; use gcd, Bezout, then parametrization."
     },
     {
       "anchor": "sol:14-number-theory-synthesis-conceptual",
       "exercise_anchor": "exr:14-number-theory-synthesis-conceptual",
-      "solution": "For number theory synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Prime distribution by size is analytic; p-adics measure divisibility by one fixed prime."
     },
     {
       "anchor": "sol:14-number-theory-synthesis-derivation",
       "exercise_anchor": "exr:14-number-theory-synthesis-derivation",
-      "solution": "For number theory synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Residue class, gcd `1`, extended Euclid, verify by multiplication."
     },
     {
       "anchor": "sol:14-number-theory-synthesis-synthesis",
       "exercise_anchor": "exr:14-number-theory-synthesis-synthesis",
-      "solution": "For number theory synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The base field and goal change: rank/torsion over `Q` versus finite group order and subgroup security."
     },
     {
       "anchor": "sol:14-number-theory-synthesis-error-diagnosis",
       "exercise_anchor": "exr:14-number-theory-synthesis-error-diagnosis",
-      "solution": "For number theory synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "One must clear denominators and reduce to a primitive integer solution first."
     }
   ]
 }

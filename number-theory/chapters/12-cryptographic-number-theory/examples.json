@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:12-cryptographic-number-theory-routine",
-    "problem": "Build a small example involving RSA.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Run toy RSA with `p=11`, `q=17`, `e=7`, `m=42`.",
+    "setup": "Compute `n`, `phi`, `d`, and ciphertext.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "`n=187`, `phi=160`.",
+      "`d=23` because `7*23 == 1 (mod 160)`.",
+      "`42^7 == 15 (mod 187)`."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "Ciphertext is `15`; decryption with exponent `23` returns `42`.",
+    "check": "Toy RSA is not secure RSA."
   },
   {
     "id": "ex:12-cryptographic-number-theory-diagnostic",
-    "problem": "Explain how a solution can fail when handling Diffie-Hellman.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Run DH modulo `23` with `g=5`, `a=6`, `b=15`.",
+    "setup": "Exchange powers.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "`A=5^6 == 8`.",
+      "`B=5^15 == 19`.",
+      "`B^6 == A^15 == 2`."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "Shared value is `2`.",
+    "check": "Authentication is still missing."
   }
 ]

@@ -2,23 +2,28 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on continued fractions.
+Teach this number-theory topic with definitions, theorem statements, proof sketches, computations, examples, and exercises.
 
 ## Sequence
 
-- Finite
-- infinite continued fractions
-- convergents
-- Euclidean algorithm connection
-- best approximations
-- periodic continued fractions
-- Pell equation applications
-- worked routine example
-- diagnostic example
-- practice with verification
+- Precise definitions and notation
+- Theorem statement and proof mechanism
+- Worked computation
+- Diagnostic example
+- Exercises with solutions
+
+## Concrete Work
+
+- Worked example: Expand `415/93`.
+- Worked example: Use `sqrt(2)=[1; overline 2]` for Pell.
+- Exercise (routine): Find the continued fraction of `99/70`.
+- Exercise (conceptual): Why are continued fractions tied to Euclid?
+- Exercise (derivation): Compute the first four convergents of `[1;2,2,2,...]`.
+- Exercise (synthesis): Approximate `sqrt(2)` within `0.01` using a convergent.
+- Exercise (error-diagnosis): Why is `[4;2,6,7]` not `4+1/2+1/6+1/7`?
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can state the relevant definition.
+- The learner can perform the worked computation without pattern matching.
+- The learner can explain why a near-miss violates a hypothesis.

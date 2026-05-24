@@ -2,24 +2,28 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on number theory synthesis.
+Teach this number-theory topic with definitions, theorem statements, proof sketches, computations, examples, and exercises.
 
 ## Sequence
 
-- Integration of elementary
-- algebraic
-- p-adic
-- elliptic-curve
-- algorithmic
-- cryptographic
-- analytic lanes
-- problem-routing heuristics
-- worked routine example
-- diagnostic example
-- practice with verification
+- Precise definitions and notation
+- Theorem statement and proof mechanism
+- Worked computation
+- Diagnostic example
+- Exercises with solutions
+
+## Concrete Work
+
+- Worked example: Route `x^2 == 14 (mod 29)`.
+- Worked example: Route ECC public-key validation.
+- Exercise (routine): Choose a route for `84x+30y=18`.
+- Exercise (conceptual): Why is `Q_p` not the first tool for `pi(10^6)`?
+- Exercise (derivation): Route `37^{-1} mod 101`.
+- Exercise (synthesis): What changes between rational points on a curve and ECDH over `F_17`?
+- Exercise (error-diagnosis): Why does a modulo `4` obstruction for integers not automatically rule out rational solutions?
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can state the relevant definition.
+- The learner can perform the worked computation without pattern matching.
+- The learner can explain why a near-miss violates a hypothesis.

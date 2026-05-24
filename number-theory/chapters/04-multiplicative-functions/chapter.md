@@ -2,7 +2,7 @@
 title: Multiplicative Functions
 status: tested
 sources:
-  - number-theory-repo-derived §4
+  - number-theory-repo-derived §1
 kg_deps:
   def:number-theory-multiplicative-functions: []
   thm:number-theory-multiplicative-functions-test:
@@ -16,103 +16,70 @@ exports:
 
 ## Question
 
-How should a learner use multiplicative functions without treating it as a memorized
-formula list?
+How do arithmetic functions reduce divisor sums to prime-power data?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says computation is enough and definitions can wait. Another says examples can replace theorem statements. A third says edge cases belong outside the first pass.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Multiplicativity applies to coprime inputs; it is not the same as complete multiplicativity.
 
 ## Main Answer
 
 > [!def] Number Theory Multiplicative Functions {#def:number-theory-multiplicative-functions}
-> In this chapter, number theory multiplicative functions means the structured object or method used to handle Arithmetic functions, multiplicativity versus complete multiplicativity, Dirichlet convolution, identity.
+> An arithmetic function is a function on positive integers. It is multiplicative if `f(1)=1` and `f(mn)=f(m)f(n)` whenever `gcd(m,n)=1`. Dirichlet convolution is `(f*g)(n)=sum_{d|n} f(d)g(n/d)`.
 
 > [!thm] Number Theory Multiplicative Functions Test {#thm:number-theory-multiplicative-functions-test}
-> A solution for multiplicative functions is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> Convolution preserves multiplicativity. If `F(n)=sum_{d|n} f(d)`, then `f(n)=sum_{d|n} mu(d)F(n/d)`.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> For coprime `m,n`, every divisor of `mn` splits uniquely as a divisor of `m` times a divisor of `n`, so the convolution sum factors. Mobius inversion follows from `mu*1=epsilon`.
 
-The load-bearing ideas are:
+Core examples: `phi(n)` counts units modulo `n`; `mu(n)` is zero when a square prime divides `n`, otherwise `(-1)^r`; `tau(n)` counts divisors; `sigma(n)` sums divisors. For `n=product p^a`, use `tau(n)=product(a+1)`, `sigma(n)=product(1+p+...+p^a)`, and `phi(n)=n product_{p|n}(1-1/p)`.
 
-- Arithmetic functions
-- multiplicativity versus complete multiplicativity
-- Dirichlet convolution
-- identity
-- inverse
-- `phi`
-- `mu`
-- `tau`
-
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
-
-The recommended specification for this chapter is: Arithmetic functions, multiplicativity versus complete multiplicativity, Dirichlet convolution, identity and inverse, `phi`, `mu`, `tau`, `sigma`, and Mobius inversion..
-The material standard is: Defines convolution and multiplicative functions; computes examples from prime powers; proves multiplicativity of core functions; includes Mobius inversion with at least one concrete application..
-
-> [!example] Routine construction {#ex:04-multiplicative-functions-routine}
-> **Problem.** Build a small example involving Arithmetic functions.
+> [!example] Routine computation {ex:04-multiplicative-functions-routine}
+> **Problem.** Compute `phi`, `mu`, `tau`, and `sigma` for `72`.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Factor first: `72=2^3*3^2`.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. `phi(72)=72*(1/2)*(2/3)=24`.
+> 2. `mu(72)=0` because `2^2 | 72`.
+> 3. `tau(72)=(3+1)(2+1)=12`.
+> 4. `sigma(72)=(1+2+4+8)(1+3+9)=195`.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** `phi=24`, `mu=0`, `tau=12`, `sigma=195`.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** All formulas use prime powers.
 
-> [!example] Diagnostic check {#ex:04-multiplicative-functions-diagnostic}
-> **Problem.** Explain how a solution can fail when handling multiplicativity versus complete multiplicativity.
+> [!example] Diagnostic check {ex:04-multiplicative-functions-diagnostic}
+> **Problem.** Recover `phi(12)` from `sum_{d|n} phi(d)=n`.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Use Mobius inversion.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. `phi(12)=sum_{d|12} mu(d)*(12/d)`.
+> 2. Squarefree `d` are `1,2,3,6`.
+> 3. `12-6-4+2=4`.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** `phi(12)=4`.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** The units mod `12` are `1,5,7,11`.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Name the object: integer, residue class, arithmetic function, field, curve, algorithm, protocol, or asymptotic function.
+2. State the invariant: divisibility, gcd, prime exponent, valuation, norm, group law, runtime, hardness assumption, or convergence domain.
+3. Apply the theorem or algorithm with its hypotheses visible.
+4. Verify by substitution, congruence check, norm or valuation check, point membership, runtime bound, or domain check.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is moving a tool to a setting where its hypotheses are false. The repair is to write the object and invariant before computing.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: computation without definitions hides the legal moves. To the second: examples teach only when tied to a theorem or algorithm. To the third: edge cases are often exactly where the number-theory condition lives.

@@ -2,7 +2,7 @@
 title: Cryptographic Number Theory
 status: tested
 sources:
-  - number-theory-repo-derived §12
+  - number-theory-repo-derived §1
 kg_deps:
   def:number-theory-cryptographic-number-theory: []
   thm:number-theory-cryptographic-number-theory-test:
@@ -16,103 +16,69 @@ exports:
 
 ## Question
 
-How should a learner use cryptographic number theory without treating it as a memorized
-formula list?
+How do number-theoretic hard problems become cryptographic building blocks without hiding limits?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says computation is enough and definitions can wait. Another says examples can replace theorem statements. A third says edge cases belong outside the first pass.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Toy examples teach arithmetic only; real cryptography also requires padding, authentication, randomness, and side-channel discipline.
 
 ## Main Answer
 
 > [!def] Number Theory Cryptographic Number Theory {#def:number-theory-cryptographic-number-theory}
-> In this chapter, number theory cryptographic number theory means the structured object or method used to handle RSA, Diffie-Hellman, discrete logarithm, finite fields.
+> Cryptographic number theory studies modular exponentiation, factoring, discrete logarithms, elliptic-curve groups, and protocol checks as mathematical foundations for public-key systems.
 
 > [!thm] Number Theory Cryptographic Number Theory Test {#thm:number-theory-cryptographic-number-theory-test}
-> A solution for cryptographic number theory is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> RSA correctness follows from exponent arithmetic modulo `p` and `q`; Diffie-Hellman correctness follows from `(g^a)^b=(g^b)^a`; ECDH correctness follows from `[a]([b]P)=[ab]P`.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> RSA is checked modulo each prime and recombined by CRT. DH and ECDH use associativity and commutativity of scalar multiplication/exponent multiplication.
 
-The load-bearing ideas are:
+Security warning: unauthenticated Diffie-Hellman is vulnerable to active substitution. ECC inputs require curve-membership and subgroup or cofactor checks.
 
-- RSA
-- Diffie-Hellman
-- discrete logarithm
-- finite fields
-- ECC arithmetic
-- ECDH/ECDSA posture
-- hardness assumptions
-- subgroup/cofactor checks
-
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
-
-The recommended specification for this chapter is: RSA, Diffie-Hellman, discrete logarithm, finite fields, ECC arithmetic, ECDH/ECDSA posture, hardness assumptions, subgroup/cofactor checks, and authentication boundary..
-The material standard is: Separates mathematical hardness from protocol security; states RSA/DLP/ECDLP assumptions; includes toy examples only with warnings; names trust/authentication boundary; for ECC, specifies field, group order/subgroup, and scalar multiplication..
-
-> [!example] Routine construction {#ex:12-cryptographic-number-theory-routine}
-> **Problem.** Build a small example involving RSA.
+> [!example] Routine computation {ex:12-cryptographic-number-theory-routine}
+> **Problem.** Run toy RSA with `p=11`, `q=17`, `e=7`, `m=42`.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Compute `n`, `phi`, `d`, and ciphertext.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. `n=187`, `phi=160`.
+> 2. `d=23` because `7*23 == 1 (mod 160)`.
+> 3. `42^7 == 15 (mod 187)`.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** Ciphertext is `15`; decryption with exponent `23` returns `42`.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** Toy RSA is not secure RSA.
 
-> [!example] Diagnostic check {#ex:12-cryptographic-number-theory-diagnostic}
-> **Problem.** Explain how a solution can fail when handling Diffie-Hellman.
+> [!example] Diagnostic check {ex:12-cryptographic-number-theory-diagnostic}
+> **Problem.** Run DH modulo `23` with `g=5`, `a=6`, `b=15`.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Exchange powers.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. `A=5^6 == 8`.
+> 2. `B=5^15 == 19`.
+> 3. `B^6 == A^15 == 2`.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** Shared value is `2`.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Authentication is still missing.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Name the object: integer, residue class, arithmetic function, field, curve, algorithm, protocol, or asymptotic function.
+2. State the invariant: divisibility, gcd, prime exponent, valuation, norm, group law, runtime, hardness assumption, or convergence domain.
+3. Apply the theorem or algorithm with its hypotheses visible.
+4. Verify by substitution, congruence check, norm or valuation check, point membership, runtime bound, or domain check.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is moving a tool to a setting where its hypotheses are false. The repair is to write the object and invariant before computing.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: computation without definitions hides the legal moves. To the second: examples teach only when tied to a theorem or algorithm. To the third: edge cases are often exactly where the number-theory condition lives.

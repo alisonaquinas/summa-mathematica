@@ -1,26 +1,27 @@
 [
   {
     "id": "ex:09-p-adic-numbers-routine",
-    "problem": "Build a small example involving Fail.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Compute `v_3(45/14)` and `|45/14|_3`.",
+    "setup": "Extract powers of `3`.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "`45=3^2*5`.",
+      "`14` is not divisible by `3`.",
+      "So `v_3=2`."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "`|45/14|_3=1/9`.",
+    "check": "More factors of `3` mean smaller p-adic size."
   },
   {
     "id": "ex:09-p-adic-numbers-diagnostic",
-    "problem": "Explain how a solution can fail when handling Fail.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Lift a square root of `2` from mod `7` to mod `49`.",
+    "setup": "Use `f(x)=x^2-2`, root `3` modulo `7`.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Write `x=3+7t`.",
+      "`(3+7t)^2-2 == 7+42t (mod 49)`.",
+      "Need `1+6t == 0 (mod 7)`.",
+      "Thus `t == 1`."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "`x == 10 (mod 49)`.",
+    "check": "`10^2 == 2 (mod 49)`."
   }
 ]

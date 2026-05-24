@@ -1,7 +1,7 @@
 # Source Map
 
-- Clean-room source: `number-theory-repo-derived` §13.
-- Boundary source: standard syllabus scope for analytic number theory was checked for
-  topic coverage only.
-- Load-bearing topics: Arithmetic summatory functions, asymptotic notation, zeta function, Euler product, prime-counting function, Dirichlet characters/L-functions at survey level, links to modular/L-series lane.
+- Clean-room source: `number-theory-repo-derived` §1 for repository-owned scope and assessment policy.
+- Source-aligned topic layer: Milne/Washington/Husemoller modular and L-function lanes plus elementary prime-counting content.
+- Local documentation used: `docs/number-theory-source-notes.md`, `docs/number-theory-glossary.md`, and `docs/number-theory-cross-index.md`.
+- Chapter remediation: replaced scaffold prose with definitions, theorem/proof content, worked computations, algorithms or examples, and exercise prompts with solutions.
 - Rights status: repository-owned synthesis; no restricted prose copied.

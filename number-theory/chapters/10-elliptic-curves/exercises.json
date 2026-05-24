@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:10-elliptic-curves-routine",
       "difficulty": "routine",
-      "originality_signature": "10-elliptic-curves-routine-signature",
+      "prompt": "Double `P=(5,1)` on `y^2=x^3+2x+2` over `F_17`.",
+      "originality_signature": "10-elliptic-curves-routine-number-theory-teaching-remediation",
       "solution_anchor": "sol:10-elliptic-curves-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:10-elliptic-curves-conceptual",
       "difficulty": "medium",
-      "originality_signature": "10-elliptic-curves-conceptual-signature",
+      "prompt": "Why require nonzero discriminant?",
+      "originality_signature": "10-elliptic-curves-conceptual-number-theory-teaching-remediation",
       "solution_anchor": "sol:10-elliptic-curves-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:10-elliptic-curves-derivation",
       "difficulty": "medium",
-      "originality_signature": "10-elliptic-curves-derivation-signature",
+      "prompt": "Verify `P=(5,1)` lies on the curve over `F_17`.",
+      "originality_signature": "10-elliptic-curves-derivation-number-theory-teaching-remediation",
       "solution_anchor": "sol:10-elliptic-curves-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:10-elliptic-curves-synthesis",
       "difficulty": "medium",
-      "originality_signature": "10-elliptic-curves-synthesis-signature",
+      "prompt": "Why do finite-field curves need point counts in ECC?",
+      "originality_signature": "10-elliptic-curves-synthesis-number-theory-teaching-remediation",
       "solution_anchor": "sol:10-elliptic-curves-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:10-elliptic-curves-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "10-elliptic-curves-error-diagnosis-signature",
+      "prompt": "Why is rational division wrong over `F_17`?",
+      "originality_signature": "10-elliptic-curves-error-diagnosis-number-theory-teaching-remediation",
       "solution_anchor": "sol:10-elliptic-curves-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:10-elliptic-curves-routine",
       "exercise_anchor": "exr:10-elliptic-curves-routine",
-      "solution": "For elliptic curves, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The slope is `(3*5^2+2)/2 == 13`; then `2P=(6,3)`."
     },
     {
       "anchor": "sol:10-elliptic-curves-conceptual",
       "exercise_anchor": "exr:10-elliptic-curves-conceptual",
-      "solution": "For elliptic curves, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Zero discriminant means singularity, so the elliptic-curve group law is not available."
     },
     {
       "anchor": "sol:10-elliptic-curves-derivation",
       "exercise_anchor": "exr:10-elliptic-curves-derivation",
-      "solution": "For elliptic curves, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`1^2=1`; `5^3+2*5+2=137 == 1 (mod 17)`."
     },
     {
       "anchor": "sol:10-elliptic-curves-synthesis",
       "exercise_anchor": "exr:10-elliptic-curves-synthesis",
-      "solution": "For elliptic curves, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The group order controls subgroup size and discrete-log security."
     },
     {
       "anchor": "sol:10-elliptic-curves-error-diagnosis",
       "exercise_anchor": "exr:10-elliptic-curves-error-diagnosis",
-      "solution": "For elliptic curves, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Division means multiplication by a modular inverse in `F_17`."
     }
   ]
 }

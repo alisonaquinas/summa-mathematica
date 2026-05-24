@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:06-diophantine-equations-routine",
       "difficulty": "routine",
-      "originality_signature": "06-diophantine-equations-routine-signature",
+      "prompt": "Solve `45x+18y=9`.",
+      "originality_signature": "06-diophantine-equations-routine-number-theory-teaching-remediation",
       "solution_anchor": "sol:06-diophantine-equations-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:06-diophantine-equations-conceptual",
       "difficulty": "medium",
-      "originality_signature": "06-diophantine-equations-conceptual-signature",
+      "prompt": "Why does `6x+10y=15` have no solution?",
+      "originality_signature": "06-diophantine-equations-conceptual-number-theory-teaching-remediation",
       "solution_anchor": "sol:06-diophantine-equations-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:06-diophantine-equations-derivation",
       "difficulty": "medium",
-      "originality_signature": "06-diophantine-equations-derivation-signature",
+      "prompt": "Build a primitive triple from `m=4`, `n=1`.",
+      "originality_signature": "06-diophantine-equations-derivation-number-theory-teaching-remediation",
       "solution_anchor": "sol:06-diophantine-equations-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:06-diophantine-equations-synthesis",
       "difficulty": "medium",
-      "originality_signature": "06-diophantine-equations-synthesis-signature",
+      "prompt": "Use continued fractions to find a nontrivial solution of `x^2-2y^2=1`.",
+      "originality_signature": "06-diophantine-equations-synthesis-number-theory-teaching-remediation",
       "solution_anchor": "sol:06-diophantine-equations-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:06-diophantine-equations-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "06-diophantine-equations-error-diagnosis-signature",
+      "prompt": "Why is one solution of `ax+by=c` not enough?",
+      "originality_signature": "06-diophantine-equations-error-diagnosis-number-theory-teaching-remediation",
       "solution_anchor": "sol:06-diophantine-equations-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:06-diophantine-equations-routine",
       "exercise_anchor": "exr:06-diophantine-equations-routine",
-      "solution": "For diophantine equations, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`9=45-2*18`; all solutions are `x=1+2t`, `y=-2-5t`."
     },
     {
       "anchor": "sol:06-diophantine-equations-conceptual",
       "exercise_anchor": "exr:06-diophantine-equations-conceptual",
-      "solution": "For diophantine equations, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The left side is even, but `15` is not; equivalently `gcd(6,10)=2` does not divide `15`."
     },
     {
       "anchor": "sol:06-diophantine-equations-derivation",
       "exercise_anchor": "exr:06-diophantine-equations-derivation",
-      "solution": "For diophantine equations, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`15,8,17`, and `15^2+8^2=17^2`."
     },
     {
       "anchor": "sol:06-diophantine-equations-synthesis",
       "exercise_anchor": "exr:06-diophantine-equations-synthesis",
-      "solution": "For diophantine equations, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`sqrt(2)=[1; overline 2]`; the convergent `3/2` gives `(3,2)`."
     },
     {
       "anchor": "sol:06-diophantine-equations-error-diagnosis",
       "exercise_anchor": "exr:06-diophantine-equations-error-diagnosis",
-      "solution": "For diophantine equations, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "A Diophantine answer must parametrize all integer solutions."
     }
   ]
 }

@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:05-quadratic-reciprocity-routine",
       "difficulty": "routine",
-      "originality_signature": "05-quadratic-reciprocity-routine-signature",
+      "prompt": "Compute `(5|11)`.",
+      "originality_signature": "05-quadratic-reciprocity-routine-number-theory-teaching-remediation",
       "solution_anchor": "sol:05-quadratic-reciprocity-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:05-quadratic-reciprocity-conceptual",
       "difficulty": "medium",
-      "originality_signature": "05-quadratic-reciprocity-conceptual-signature",
+      "prompt": "Why does `(2|15)=1` not prove `x^2 == 2 (mod 15)` is solvable?",
+      "originality_signature": "05-quadratic-reciprocity-conceptual-number-theory-teaching-remediation",
       "solution_anchor": "sol:05-quadratic-reciprocity-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:05-quadratic-reciprocity-derivation",
       "difficulty": "medium",
-      "originality_signature": "05-quadratic-reciprocity-derivation-signature",
+      "prompt": "Use reciprocity to compute `(11|19)`.",
+      "originality_signature": "05-quadratic-reciprocity-derivation-number-theory-teaching-remediation",
       "solution_anchor": "sol:05-quadratic-reciprocity-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:05-quadratic-reciprocity-synthesis",
       "difficulty": "medium",
-      "originality_signature": "05-quadratic-reciprocity-synthesis-signature",
+      "prompt": "For which odd primes is `-1` a square modulo `p`?",
+      "originality_signature": "05-quadratic-reciprocity-synthesis-number-theory-teaching-remediation",
       "solution_anchor": "sol:05-quadratic-reciprocity-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:05-quadratic-reciprocity-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "05-quadratic-reciprocity-error-diagnosis-signature",
+      "prompt": "What is wrong with applying Legendre reciprocity directly to `(21|31)`?",
+      "originality_signature": "05-quadratic-reciprocity-error-diagnosis-number-theory-teaching-remediation",
       "solution_anchor": "sol:05-quadratic-reciprocity-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:05-quadratic-reciprocity-routine",
       "exercise_anchor": "exr:05-quadratic-reciprocity-routine",
-      "solution": "For quadratic reciprocity, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Squares modulo `11` are `1,3,4,5,9`, so `(5|11)=1`."
     },
     {
       "anchor": "sol:05-quadratic-reciprocity-conceptual",
       "exercise_anchor": "exr:05-quadratic-reciprocity-conceptual",
-      "solution": "For quadratic reciprocity, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`(2|3)(2|5)=(-1)(-1)=1`, but `2` is not a square modulo `3`."
     },
     {
       "anchor": "sol:05-quadratic-reciprocity-derivation",
       "exercise_anchor": "exr:05-quadratic-reciprocity-derivation",
-      "solution": "For quadratic reciprocity, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Both primes are `3 mod 4`, so `(11|19)=-(19|11)=-(8|11)`. Since `(2|11)=-1`, `(8|11)=-1`; hence `(11|19)=1`."
     },
     {
       "anchor": "sol:05-quadratic-reciprocity-synthesis",
       "exercise_anchor": "exr:05-quadratic-reciprocity-synthesis",
-      "solution": "For quadratic reciprocity, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The supplement law gives exactly `p == 1 (mod 4)`."
     },
     {
       "anchor": "sol:05-quadratic-reciprocity-error-diagnosis",
       "exercise_anchor": "exr:05-quadratic-reciprocity-error-diagnosis",
-      "solution": "For quadratic reciprocity, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`21` is not prime. Factor first: `(21|31)=(3|31)(7|31)`."
     }
   ]
 }

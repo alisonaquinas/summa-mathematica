@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:04-multiplicative-functions-routine",
       "difficulty": "routine",
-      "originality_signature": "04-multiplicative-functions-routine-signature",
+      "prompt": "Compute `tau(360)` and `sigma(360)`.",
+      "originality_signature": "04-multiplicative-functions-routine-number-theory-teaching-remediation",
       "solution_anchor": "sol:04-multiplicative-functions-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:04-multiplicative-functions-conceptual",
       "difficulty": "medium",
-      "originality_signature": "04-multiplicative-functions-conceptual-signature",
+      "prompt": "Show multiplicative need not mean completely multiplicative.",
+      "originality_signature": "04-multiplicative-functions-conceptual-number-theory-teaching-remediation",
       "solution_anchor": "sol:04-multiplicative-functions-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:04-multiplicative-functions-derivation",
       "difficulty": "medium",
-      "originality_signature": "04-multiplicative-functions-derivation-signature",
+      "prompt": "Prove `sum_{d|p^a} phi(d)=p^a`.",
+      "originality_signature": "04-multiplicative-functions-derivation-number-theory-teaching-remediation",
       "solution_anchor": "sol:04-multiplicative-functions-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:04-multiplicative-functions-synthesis",
       "difficulty": "medium",
-      "originality_signature": "04-multiplicative-functions-synthesis-signature",
+      "prompt": "If `F(n)=sum_{d|n} f(d)=n^2`, find `f(p^2)`.",
+      "originality_signature": "04-multiplicative-functions-synthesis-number-theory-teaching-remediation",
       "solution_anchor": "sol:04-multiplicative-functions-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:04-multiplicative-functions-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "04-multiplicative-functions-error-diagnosis-signature",
+      "prompt": "Why is summing over all `d <= n` wrong in Dirichlet convolution?",
+      "originality_signature": "04-multiplicative-functions-error-diagnosis-number-theory-teaching-remediation",
       "solution_anchor": "sol:04-multiplicative-functions-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:04-multiplicative-functions-routine",
       "exercise_anchor": "exr:04-multiplicative-functions-routine",
-      "solution": "For multiplicative functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`360=2^3*3^2*5`, so `tau=4*3*2=24` and `sigma=15*13*6=1170`."
     },
     {
       "anchor": "sol:04-multiplicative-functions-conceptual",
       "exercise_anchor": "exr:04-multiplicative-functions-conceptual",
-      "solution": "For multiplicative functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`phi(4)=2`, but `phi(2)phi(2)=1`; the inputs are not coprime."
     },
     {
       "anchor": "sol:04-multiplicative-functions-derivation",
       "exercise_anchor": "exr:04-multiplicative-functions-derivation",
-      "solution": "For multiplicative functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The sum `1+(p-1)+(p^2-p)+...+(p^a-p^{a-1})` telescopes to `p^a`."
     },
     {
       "anchor": "sol:04-multiplicative-functions-synthesis",
       "exercise_anchor": "exr:04-multiplicative-functions-synthesis",
-      "solution": "For multiplicative functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Mobius inversion on prime powers gives `f(p^2)=F(p^2)-F(p)=p^4-p^2`."
     },
     {
       "anchor": "sol:04-multiplicative-functions-error-diagnosis",
       "exercise_anchor": "exr:04-multiplicative-functions-error-diagnosis",
-      "solution": "For multiplicative functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Only divisors `d | n` have an integer complementary factor `n/d`."
     }
   ]
 }

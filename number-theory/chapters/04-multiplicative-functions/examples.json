@@ -1,26 +1,27 @@
 [
   {
     "id": "ex:04-multiplicative-functions-routine",
-    "problem": "Build a small example involving Arithmetic functions.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Compute `phi`, `mu`, `tau`, and `sigma` for `72`.",
+    "setup": "Factor first: `72=2^3*3^2`.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "`phi(72)=72*(1/2)*(2/3)=24`.",
+      "`mu(72)=0` because `2^2 | 72`.",
+      "`tau(72)=(3+1)(2+1)=12`.",
+      "`sigma(72)=(1+2+4+8)(1+3+9)=195`."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "`phi=24`, `mu=0`, `tau=12`, `sigma=195`.",
+    "check": "All formulas use prime powers."
   },
   {
     "id": "ex:04-multiplicative-functions-diagnostic",
-    "problem": "Explain how a solution can fail when handling multiplicativity versus complete multiplicativity.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Recover `phi(12)` from `sum_{d|n} phi(d)=n`.",
+    "setup": "Use Mobius inversion.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "`phi(12)=sum_{d|12} mu(d)*(12/d)`.",
+      "Squarefree `d` are `1,2,3,6`.",
+      "`12-6-4+2=4`."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "`phi(12)=4`.",
+    "check": "The units mod `12` are `1,5,7,11`."
   }
 ]

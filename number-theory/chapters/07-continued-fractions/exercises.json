@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:07-continued-fractions-routine",
       "difficulty": "routine",
-      "originality_signature": "07-continued-fractions-routine-signature",
+      "prompt": "Find the continued fraction of `99/70`.",
+      "originality_signature": "07-continued-fractions-routine-number-theory-teaching-remediation",
       "solution_anchor": "sol:07-continued-fractions-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:07-continued-fractions-conceptual",
       "difficulty": "medium",
-      "originality_signature": "07-continued-fractions-conceptual-signature",
+      "prompt": "Why are continued fractions tied to Euclid?",
+      "originality_signature": "07-continued-fractions-conceptual-number-theory-teaching-remediation",
       "solution_anchor": "sol:07-continued-fractions-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:07-continued-fractions-derivation",
       "difficulty": "medium",
-      "originality_signature": "07-continued-fractions-derivation-signature",
+      "prompt": "Compute the first four convergents of `[1;2,2,2,...]`.",
+      "originality_signature": "07-continued-fractions-derivation-number-theory-teaching-remediation",
       "solution_anchor": "sol:07-continued-fractions-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:07-continued-fractions-synthesis",
       "difficulty": "medium",
-      "originality_signature": "07-continued-fractions-synthesis-signature",
+      "prompt": "Approximate `sqrt(2)` within `0.01` using a convergent.",
+      "originality_signature": "07-continued-fractions-synthesis-number-theory-teaching-remediation",
       "solution_anchor": "sol:07-continued-fractions-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:07-continued-fractions-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "07-continued-fractions-error-diagnosis-signature",
+      "prompt": "Why is `[4;2,6,7]` not `4+1/2+1/6+1/7`?",
+      "originality_signature": "07-continued-fractions-error-diagnosis-number-theory-teaching-remediation",
       "solution_anchor": "sol:07-continued-fractions-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:07-continued-fractions-routine",
       "exercise_anchor": "exr:07-continued-fractions-routine",
-      "solution": "For continued fractions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Euclid gives quotients `1,2,2,2,2,2`, so `99/70=[1;2,2,2,2,2]`."
     },
     {
       "anchor": "sol:07-continued-fractions-conceptual",
       "exercise_anchor": "exr:07-continued-fractions-conceptual",
-      "solution": "For continued fractions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Each partial quotient is a quotient in repeated division with remainder."
     },
     {
       "anchor": "sol:07-continued-fractions-derivation",
       "exercise_anchor": "exr:07-continued-fractions-derivation",
-      "solution": "For continued fractions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`1/1`, `3/2`, `7/5`, `17/12`."
     },
     {
       "anchor": "sol:07-continued-fractions-synthesis",
       "exercise_anchor": "exr:07-continued-fractions-synthesis",
-      "solution": "For continued fractions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`17/12` is about `1.4167`, within `0.01` of `sqrt(2)`."
     },
     {
       "anchor": "sol:07-continued-fractions-error-diagnosis",
       "exercise_anchor": "exr:07-continued-fractions-error-diagnosis",
-      "solution": "For continued fractions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Continued fractions are nested reciprocals, not sums of reciprocals."
     }
   ]
 }

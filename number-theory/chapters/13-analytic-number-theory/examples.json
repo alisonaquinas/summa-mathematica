@@ -1,26 +1,24 @@
 [
   {
     "id": "ex:13-analytic-number-theory-routine",
-    "problem": "Build a small example involving Arithmetic summatory functions.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Compare `pi(100)` with `100/log 100`.",
+    "setup": "Use the prime-counting function and a rough estimate.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "`pi(100)=25`.",
+      "`100/log 100` is about `21.7`."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "The estimate has the right scale but is rough at `100`.",
+    "check": "PNT is asymptotic."
   },
   {
     "id": "ex:13-analytic-number-theory-diagnostic",
-    "problem": "Explain how a solution can fail when handling asymptotic notation.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Approximate `zeta(2)` with Euler factors for `2,3,5`.",
+    "setup": "Use first prime factors.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Factors are `4/3`, `9/8`, `25/24`.",
+      "Product is `1.5625`."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "Partial product is below `zeta(2)`, about `1.645`.",
+    "check": "Omitted factors are greater than `1`."
   }
 ]

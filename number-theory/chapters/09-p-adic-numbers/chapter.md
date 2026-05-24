@@ -2,7 +2,7 @@
 title: P Adic Numbers
 status: tested
 sources:
-  - number-theory-repo-derived §9
+  - number-theory-repo-derived §1
 kg_deps:
   def:number-theory-p-adic-numbers: []
   thm:number-theory-p-adic-numbers-test:
@@ -16,96 +16,70 @@ exports:
 
 ## Question
 
-How should a learner use p adic numbers without treating it as a memorized
-formula list?
+How does measuring divisibility by one prime create a new number system?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says computation is enough and definitions can wait. Another says examples can replace theorem statements. A third says edge cases belong outside the first pass.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+In p-adics, numbers are close when their difference is divisible by a high power of `p`.
 
 ## Main Answer
 
 > [!def] Number Theory P Adic Numbers {#def:number-theory-p-adic-numbers}
-> In this chapter, number theory p adic numbers means the structured object or method used to handle Fail.
+> For fixed prime `p`, write nonzero `x in Q` as `x=p^k a/b` with `p` dividing neither `a` nor `b`; set `v_p(x)=k` and `|x|_p=p^(-k)`. `Q_p` is the completion of `Q`; `Z_p={x: |x|_p <= 1}`.
 
 > [!thm] Number Theory P Adic Numbers Test {#thm:number-theory-p-adic-numbers-test}
-> A solution for p adic numbers is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> The p-adic absolute value is ultrametric: `|x+y|_p <= max(|x|_p,|y|_p)`. Hensel's lemma lifts a simple root modulo `p` to a unique root in `Z_p`.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> The valuation satisfies `v_p(x+y) >= min(v_p(x),v_p(y))`. For Hensel, solve the linearized correction modulo each higher power of `p`; the derivative unit makes each correction unique.
 
-The load-bearing ideas are:
+Elements of `Z_p` have digit expansions `a_0+a_1p+a_2p^2+...`. High powers of `p` are small, so in `Z_7`, `-1=6+6*7+6*7^2+...`.
 
-- Fail
-
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
-
-The recommended specification for this chapter is: Fail.
-The material standard is: Needs p-adic valuation, completion, topology, examples; not evidenced..
-
-> [!example] Routine construction {#ex:09-p-adic-numbers-routine}
-> **Problem.** Build a small example involving Fail.
+> [!example] Routine computation {ex:09-p-adic-numbers-routine}
+> **Problem.** Compute `v_3(45/14)` and `|45/14|_3`.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Extract powers of `3`.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. `45=3^2*5`.
+> 2. `14` is not divisible by `3`.
+> 3. So `v_3=2`.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** `|45/14|_3=1/9`.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** More factors of `3` mean smaller p-adic size.
 
-> [!example] Diagnostic check {#ex:09-p-adic-numbers-diagnostic}
-> **Problem.** Explain how a solution can fail when handling Fail.
+> [!example] Diagnostic check {ex:09-p-adic-numbers-diagnostic}
+> **Problem.** Lift a square root of `2` from mod `7` to mod `49`.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Use `f(x)=x^2-2`, root `3` modulo `7`.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. Write `x=3+7t`.
+> 2. `(3+7t)^2-2 == 7+42t (mod 49)`.
+> 3. Need `1+6t == 0 (mod 7)`.
+> 4. Thus `t == 1`.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** `x == 10 (mod 49)`.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** `10^2 == 2 (mod 49)`.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Name the object: integer, residue class, arithmetic function, field, curve, algorithm, protocol, or asymptotic function.
+2. State the invariant: divisibility, gcd, prime exponent, valuation, norm, group law, runtime, hardness assumption, or convergence domain.
+3. Apply the theorem or algorithm with its hypotheses visible.
+4. Verify by substitution, congruence check, norm or valuation check, point membership, runtime bound, or domain check.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is moving a tool to a setting where its hypotheses are false. The repair is to write the object and invariant before computing.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: computation without definitions hides the legal moves. To the second: examples teach only when tied to a theorem or algorithm. To the third: edge cases are often exactly where the number-theory condition lives.

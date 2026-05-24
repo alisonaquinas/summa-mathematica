@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:11-modular-arithmetic-algorithms-routine",
       "difficulty": "routine",
-      "originality_signature": "11-modular-arithmetic-algorithms-routine-signature",
+      "prompt": "Solve `x == 1 (mod 8)`, `x == 3 (mod 13)` by CRT.",
+      "originality_signature": "11-modular-arithmetic-algorithms-routine-number-theory-teaching-remediation",
       "solution_anchor": "sol:11-modular-arithmetic-algorithms-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:11-modular-arithmetic-algorithms-conceptual",
       "difficulty": "medium",
-      "originality_signature": "11-modular-arithmetic-algorithms-conceptual-signature",
+      "prompt": "When does `a mod n` have an inverse?",
+      "originality_signature": "11-modular-arithmetic-algorithms-conceptual-number-theory-teaching-remediation",
       "solution_anchor": "sol:11-modular-arithmetic-algorithms-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:11-modular-arithmetic-algorithms-derivation",
       "difficulty": "medium",
-      "originality_signature": "11-modular-arithmetic-algorithms-derivation-signature",
+      "prompt": "State the binary exponentiation invariant.",
+      "originality_signature": "11-modular-arithmetic-algorithms-derivation-number-theory-teaching-remediation",
       "solution_anchor": "sol:11-modular-arithmetic-algorithms-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:11-modular-arithmetic-algorithms-synthesis",
       "difficulty": "medium",
-      "originality_signature": "11-modular-arithmetic-algorithms-synthesis-signature",
+      "prompt": "Where does Miller-Rabin improve on trial division?",
+      "originality_signature": "11-modular-arithmetic-algorithms-synthesis-number-theory-teaching-remediation",
       "solution_anchor": "sol:11-modular-arithmetic-algorithms-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:11-modular-arithmetic-algorithms-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "11-modular-arithmetic-algorithms-error-diagnosis-signature",
+      "prompt": "Why can Fermat tests misclassify `561`?",
+      "originality_signature": "11-modular-arithmetic-algorithms-error-diagnosis-number-theory-teaching-remediation",
       "solution_anchor": "sol:11-modular-arithmetic-algorithms-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:11-modular-arithmetic-algorithms-routine",
       "exercise_anchor": "exr:11-modular-arithmetic-algorithms-routine",
-      "solution": "For modular arithmetic algorithms, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`x=1*13*5+3*8*5=185 == 81 (mod 104)`."
     },
     {
       "anchor": "sol:11-modular-arithmetic-algorithms-conceptual",
       "exercise_anchor": "exr:11-modular-arithmetic-algorithms-conceptual",
-      "solution": "For modular arithmetic algorithms, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Exactly when `gcd(a,n)=1`, by Bezout."
     },
     {
       "anchor": "sol:11-modular-arithmetic-algorithms-derivation",
       "exercise_anchor": "exr:11-modular-arithmetic-algorithms-derivation",
-      "solution": "For modular arithmetic algorithms, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`result * base^e` is congruent to the original power modulo `n`."
     },
     {
       "anchor": "sol:11-modular-arithmetic-algorithms-synthesis",
       "exercise_anchor": "exr:11-modular-arithmetic-algorithms-synthesis",
-      "solution": "For modular arithmetic algorithms, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "It tests modular-exponentiation witnesses quickly; trial division grows to `sqrt(n)`."
     },
     {
       "anchor": "sol:11-modular-arithmetic-algorithms-error-diagnosis",
       "exercise_anchor": "exr:11-modular-arithmetic-algorithms-error-diagnosis",
-      "solution": "For modular arithmetic algorithms, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`561` is Carmichael; stronger witness tests are needed."
     }
   ]
 }

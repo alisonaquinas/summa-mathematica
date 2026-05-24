@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:06-diophantine-equations-routine",
-    "problem": "Build a small example involving Linear Diophantine equations.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Solve `84x+30y=18`.",
+    "setup": "Use gcd and Bezout.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "`gcd(84,30)=6`, and `6 | 18`.",
+      "`6=-84+3*30`.",
+      "Multiply by `3`: `18=-3*84+9*30`.",
+      "All solutions: `x=-3+5t`, `y=9-14t`."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "`(x,y)=(-3+5t,9-14t)`.",
+    "check": "Substitution gives `18`."
   },
   {
     "id": "ex:06-diophantine-equations-diagnostic",
-    "problem": "Explain how a solution can fail when handling Pythagorean triples.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Show `x^2+y^2=3` has no integer solution.",
+    "setup": "Use squares modulo `4`.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Squares are `0` or `1` modulo `4`.",
+      "A sum of two squares is never `3` modulo `4`."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "No integer solution exists.",
+    "check": "The obstruction covers all integers."
   }
 ]

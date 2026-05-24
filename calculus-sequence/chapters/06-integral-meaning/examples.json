@@ -1,14 +1,77 @@
 [
   {
-    "id": "ex:integral-meaning-check",
-    "problem": "Check a constructed integral-meaning response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:integral-riemann-table",
+    "problem": "Estimate the accumulated output from a machine whose rate\n`q(t)` is sampled every two minutes.",
+    "setup": "On `[0,6]`, use the left-endpoint values\n`q(0)=5`, `q(2)=9`, and `q(4)=8`, measured in parts per minute.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Divide `[0,6]` into `[0,2]`, `[2,4]`, and `[4,6]`.",
+      "Use width `Delta t=2` minutes on each subinterval.",
+      "Add `5*2 + 9*2 + 8*2`."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The left Riemann sum is `44` parts.",
+    "check": "The unit is `(parts/minute)(minutes)=parts`, so the answer is an\naccumulated amount, not a rate."
+  },
+  {
+    "id": "ex:integral-linear-rate",
+    "problem": "Evaluate `int_1^4 (2x+1) dx` by interpreting it as signed area.",
+    "setup": "The graph is positive on `[1,4]`, so the integral is the area of a\ntrapezoid with heights `3` and `9` and base `3`.",
+    "steps": [
+      "Compute the endpoint heights: `2(1)+1=3` and `2(4)+1=9`.",
+      "Use trapezoid area `(1/2)(3+9)(3)`.",
+      "Keep the sign positive because the graph lies above the axis."
+    ],
+    "answer": "`int_1^4 (2x+1) dx = 18`.",
+    "check": "A midpoint rectangle gives height `6` and width `3`, also `18`;\nthis agrees because a linear function's average height is its midpoint height."
+  },
+  {
+    "id": "ex:integral-signed-total-area",
+    "problem": "A velocity graph forms a triangle above the time axis from\n`t=0` to `t=2`, with height `6`, and a triangle below the time axis from\n`t=2` to `t=5`, with depth `4`. Find displacement and distance.",
+    "setup": "Above-axis area contributes positively. Below-axis area contributes\nnegatively to displacement but positively to distance.",
+    "steps": [
+      "Compute positive area `(1/2)(2)(6)=6`.",
+      "Compute below-axis geometric area `(1/2)(3)(4)=6`.",
+      "Subtract for displacement: `6-6`.",
+      "Add absolute areas for distance: `6+6`."
+    ],
+    "answer": "The displacement is `0` units. The total distance is `12` units.",
+    "check": "A zero integral does not mean nothing happened; it means positive\nand negative signed contributions canceled."
+  },
+  {
+    "id": "ex:integral-properties",
+    "problem": "Suppose `int_0^3 f(x) dx=7` and `int_3^8 f(x) dx=-2`. Find\n`int_8^0 f(x) dx` and `int_0^8 (4f(x)-1) dx`.",
+    "setup": "Use interval addition, orientation reversal, and linearity.",
+    "steps": [
+      "Add intervals: `int_0^8 f(x) dx = 7 + (-2) = 5`.",
+      "Reverse orientation: `int_8^0 f(x) dx = -5`.",
+      "Use linearity:",
+      "Compute the constant integral: `int_0^8 1 dx = 8`."
+    ],
+    "answer": "`int_8^0 f(x) dx=-5` and\n`int_0^8 (4f(x)-1) dx=12`.",
+    "check": "The constant `-1` accumulates over width `8`, so it contributes\n`-8`, not `-1`."
+  },
+  {
+    "id": "ex:integral-accumulation-function",
+    "problem": "Let `A(x)=int_0^x r(t) dt`, where\n`r(t)=3` on `[0,2]`, `r(t)=-1` on `[2,5]`, and `r(t)=4` on `[5,6]`.\nFind `A(6)` and describe where `A` increases or decreases.",
+    "setup": "The function `A` accumulates signed rectangular areas from `0` to\nthe stopping point.",
+    "steps": [
+      "Accumulate on `[0,2]`: `3*2=6`.",
+      "Accumulate on `[2,5]`: `(-1)*3=-3`.",
+      "Accumulate on `[5,6]`: `4*1=4`.",
+      "Add signed contributions: `6-3+4`."
+    ],
+    "answer": "`A(6)=7`. The function `A` increases on `[0,2]`, decreases on\n`[2,5]`, and increases on `[5,6]`.",
+    "check": "The description follows the sign of the integrand, not the sign of\nthe accumulated value."
+  },
+  {
+    "id": "ex:integral-average-value",
+    "problem": "A pump rate is `p(t)=10+2t` liters per minute on `[0,5]`.\nFind its average rate.",
+    "setup": "Average value is total accumulation divided by interval length.",
+    "steps": [
+      "Interpret `int_0^5 (10+2t) dt` as a trapezoid with heights `10` and `20`.",
+      "Compute total volume `(1/2)(10+20)(5)=75` liters.",
+      "Divide by the interval length `5` minutes."
+    ],
+    "answer": "The average rate is `15` liters per minute.",
+    "check": "Because the rate is linear, the average equals the midpoint value\n`p(2.5)=15`."
   }
 ]

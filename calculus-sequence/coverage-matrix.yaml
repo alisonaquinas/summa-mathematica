@@ -78,12 +78,21 @@ topics:
   - 05-applications-of-derivatives#thm:calculus-sequence-applications-of-derivatives-test
 - id: topic-integral-meaning
   source: calculus-sequence-repo-derived
-  source_note: Repo-derived source records the teaching intent for Integral Meaning.
+  source_note: Repo-derived source records the teaching intent for Riemann sums,
+    definite integrals, signed area, accumulation functions, net change,
+    integral properties, average value, and the Fundamental Theorem setup.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
   - 06-integral-meaning#def:calculus-sequence-integral-meaning
+  - 06-integral-meaning#def:calculus-sequence-riemann-sum
+  - 06-integral-meaning#def:calculus-sequence-definite-integral
+  - 06-integral-meaning#def:calculus-sequence-signed-area
+  - 06-integral-meaning#def:calculus-sequence-accumulation-function
+  - 06-integral-meaning#thm:calculus-sequence-integral-properties
+  - 06-integral-meaning#def:calculus-sequence-average-value
+  - 06-integral-meaning#thm:calculus-sequence-ftc-setup
   - 06-integral-meaning#thm:calculus-sequence-integral-meaning-test
 - id: topic-integral-techniques
   source: calculus-sequence-repo-derived

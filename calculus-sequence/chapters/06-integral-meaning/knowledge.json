@@ -3,17 +3,74 @@
   "definitions": [
     {
       "id": "def:calculus-sequence-integral-meaning",
-      "term": "Integral Meaning"
+      "deps": []
+    },
+    {
+      "id": "def:calculus-sequence-riemann-sum",
+      "deps": [
+        "def:calculus-sequence-continuity-on-interval"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-definite-integral",
+      "deps": [
+        "def:calculus-sequence-riemann-sum"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-signed-area",
+      "deps": [
+        "def:calculus-sequence-definite-integral"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-accumulation-function",
+      "deps": [
+        "def:calculus-sequence-definite-integral"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-average-value",
+      "deps": [
+        "def:calculus-sequence-definite-integral"
+      ]
     }
   ],
   "theorems": [
     {
+      "id": "thm:calculus-sequence-integral-properties",
+      "deps": [
+        "def:calculus-sequence-definite-integral"
+      ]
+    },
+    {
+      "id": "thm:calculus-sequence-ftc-setup",
+      "deps": [
+        "def:calculus-sequence-accumulation-function",
+        "def:calculus-sequence-derivative-at-a-point"
+      ]
+    },
+    {
       "id": "thm:calculus-sequence-integral-meaning-test",
-      "term": "Integral Meaning Test"
+      "deps": [
+        "def:calculus-sequence-riemann-sum",
+        "def:calculus-sequence-definite-integral",
+        "def:calculus-sequence-signed-area",
+        "def:calculus-sequence-accumulation-function",
+        "def:calculus-sequence-average-value",
+        "thm:calculus-sequence-ftc-setup"
+      ]
     }
   ],
   "exports": [
     "def:calculus-sequence-integral-meaning",
+    "def:calculus-sequence-riemann-sum",
+    "def:calculus-sequence-definite-integral",
+    "def:calculus-sequence-signed-area",
+    "def:calculus-sequence-accumulation-function",
+    "thm:calculus-sequence-integral-properties",
+    "def:calculus-sequence-average-value",
+    "thm:calculus-sequence-ftc-setup",
     "thm:calculus-sequence-integral-meaning-test"
   ]
 }

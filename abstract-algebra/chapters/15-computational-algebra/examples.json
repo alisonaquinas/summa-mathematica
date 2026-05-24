@@ -1,14 +1,40 @@
 [
   {
-    "id": "ex:computational-algebra-check",
-    "problem": "Check a constructed computational-algebra response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:inverse-mod-seventy-nine",
+    "problem": "Solve $31x\\equiv 7\\pmod {79}$.",
+    "setup": "Work in the exact ring $\\mathbb Z/79\\mathbb Z$. Since $79$ is prime and $31$ is not divisible by $79$, an inverse exists.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Run Euclid: $79=2\\cdot31+17$, $31=17+14$, $17=14+3$, $14=4\\cdot3+2$, $3=2+1$.",
+      "Back-substitute: $1=11\\cdot79-28\\cdot31$.",
+      "Thus $31^{-1}\\equiv -28\\equiv 51\\pmod {79}$.",
+      "Multiply the equation by $51$: $x\\equiv 51\\cdot7\\equiv 41\\pmod {79}$."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "$x\\equiv 41\\pmod {79}$.",
+    "check": "$31\\cdot41=1271=16\\cdot79+7$, so the original congruence holds."
+  },
+  {
+    "id": "ex:factor-screen-f3",
+    "problem": "Test $x^2+1$ over $\\mathbb F_3$ and infer a rational irreducibility statement for the same primitive integer polynomial.",
+    "setup": "In $\\mathbb F_3$, the possible roots are $0,1,2$.",
+    "steps": [
+      "Evaluate: $0^2+1=1$.",
+      "Evaluate: $1^2+1=2$.",
+      "Evaluate: $2^2+1=5\\equiv2$.",
+      "No value is $0$, so the quadratic has no root in $\\mathbb F_3$."
+    ],
+    "answer": "$x^2+1$ is irreducible over $\\mathbb F_3$. Since the integer polynomial is primitive and degree is unchanged modulo $3$, the mod-p screen proves irreducibility over $\\mathbb Q$.",
+    "check": "The conclusion uses exact finite-field arithmetic, not real-number plotting."
+  },
+  {
+    "id": "ex:groebner-normal-form",
+    "problem": "Decide whether $f=x^2-y^2$ lies in $I=(x-y,y^2-1)\\subset\\mathbb F_5[x,y]$ using the Groebner basis above.",
+    "setup": "Use lex order $x>y$ and $G=\\{x-y,\\ y^2-1\\}$.",
+    "steps": [
+      "Reduce $x^2-y^2$ by $x-y$: since $x\\equiv y$, the term $x^2$ reduces to $y^2$.",
+      "The expression becomes $y^2-y^2=0$.",
+      "Remainder $0$ is the membership certificate."
+    ],
+    "answer": "$x^2-y^2\\in I$.",
+    "check": "Directly, $x^2-y^2=(x-y)(x+y)$, so the ideal membership conclusion agrees with ordinary factorization."
   }
 ]

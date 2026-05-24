@@ -47,3 +47,14 @@ abstract-algebra-repo-derived:
   license: repository-owned
   access_date: '2026-05-21'
   note: Repository-owned clean-room source notes.
+sagemath-docs:
+  title: SageMath Documentation
+  author: The Sage Developers
+  year: 2026
+  url: https://doc.sagemath.org/
+  manifest: web-source-manifest
+  key: sagemath-docs
+  source_role: boundary-check
+  rights_class: restricted-reference
+  access_date: '2026-05-24'
+  note: Official SageMath documentation used only to verify current CAS syntax for polynomial rings, exact coefficient fields, multivariate ideals, Groebner basis computation, Groebner-basis predicates, and exact ideal reduction. Classified as restricted-reference here because no normalized source text companion is present for originality checking.

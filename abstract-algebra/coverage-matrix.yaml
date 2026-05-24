@@ -11,6 +11,9 @@ sources:
 - key: abstract-algebra-repo-derived
   role: conceptual-spine
   rights_class: repo-derived
+- key: sagemath-docs
+  role: boundary-check
+  rights_class: restricted-reference
 topics:
 - id: topic-groups
   source: abstract-algebra-repo-derived
@@ -297,13 +300,28 @@ topics:
   - 14-universal-properties#ex:tensor-factor-map
 - id: topic-computational-algebra
   source: abstract-algebra-repo-derived
-  source_note: Repo-derived source records the teaching intent for Computational Algebra.
+  source_note: Repo-derived source sets the clean-room chapter intent; theorem boundaries are checked against Judson Ch. 2 and Ch. 16-18, Dummit-Foote Part II Ch. 7-9, and Pinter Ch. 23-27 for Euclidean algorithms, modular arithmetic, polynomial division, irreducibility, and factorization pacing.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
+  - 15-computational-algebra#def:computational-algebra-workflow
+  - 15-computational-algebra#def:exact-symbolic-computation
+  - 15-computational-algebra#thm:extended-euclidean-certificate
+  - 15-computational-algebra#thm:modular-inverse-criterion
+  - 15-computational-algebra#thm:mod-p-factor-screen
   - 15-computational-algebra#def:abstract-algebra-computational-algebra
+  - 15-computational-algebra#thm:computational-algebra-verification-test
   - 15-computational-algebra#thm:abstract-algebra-computational-algebra-test
+- id: topic-computational-algebra-cas-groebner
+  source: sagemath-docs
+  source_note: Official SageMath documentation is used as a boundary check for current CAS syntax around exact polynomial rings, finite fields, multivariate ideals, Groebner basis computation, Groebner-basis predicates, and exact ideal reduction used in Chapter 15.
+  status: covered
+  required: true
+  source_use: boundary-check
+  summa_targets:
+  - 15-computational-algebra#def:groebner-basis-overview
+  - 15-computational-algebra#thm:buchberger-criterion-overview
 - id: topic-abstract-algebra-synthesis
   source: abstract-algebra-repo-derived
   source_note: Repo-derived source records the teaching intent for Abstract Algebra

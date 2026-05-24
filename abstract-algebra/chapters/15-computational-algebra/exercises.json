@@ -1,30 +1,90 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:computational-algebra-concept",
+      "type": "routine",
+      "anchor": "exr:euclid-inverse",
       "difficulty": "routine",
-      "originality_signature": "computational-algebra-concept-original",
-      "solution_anchor": "sol:computational-algebra-concept"
+      "originality_signature": "inverse-of-23-mod-67-with-congruence-check",
+      "solution_anchor": "sol:euclid-inverse"
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:finite-field-factor-test",
+      "difficulty": "routine",
+      "originality_signature": "quadratic-root-test-over-f3-for-t2-plus-t-plus-2",
+      "solution_anchor": "sol:finite-field-factor-test"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:cyclic-homomorphism-check",
+      "difficulty": "medium",
+      "originality_signature": "cyclic-source-relation-check-z9-to-z12-image-five",
+      "solution_anchor": "sol:cyclic-homomorphism-check"
+    },
+    {
+      "type": "proof",
+      "anchor": "exr:euclidean-certificate-proof",
+      "difficulty": "medium",
+      "originality_signature": "bezout-certificate-proves-unit-mod-b",
+      "solution_anchor": "sol:euclidean-certificate-proof"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:computational-algebra-synthesis",
+      "anchor": "exr:groebner-membership",
       "difficulty": "medium",
-      "originality_signature": "computational-algebra-synthesis-original",
-      "solution_anchor": "sol:computational-algebra-synthesis"
+      "originality_signature": "normal-form-membership-for-x3-minus-y-in-small-groebner-basis",
+      "solution_anchor": "sol:groebner-membership"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:cas-verification-plan",
+      "difficulty": "medium",
+      "originality_signature": "two-parent-ring-cas-verification-plan-qq-and-f3",
+      "solution_anchor": "sol:cas-verification-plan"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:numeric-check-error",
+      "difficulty": "routine",
+      "originality_signature": "three-sample-zero-polynomial-fallacy-diagnosis",
+      "solution_anchor": "sol:numeric-check-error"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:computational-algebra-concept",
-      "exercise_anchor": "exr:computational-algebra-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:euclid-inverse",
+      "exercise_anchor": "exr:euclid-inverse",
+      "solution": "Euclid gives 67=2*23+21, 23=21+2, and 21=10*2+1. Back-substitution gives 1=11*67-32*23, so 23^{-1}=35 modulo 67 and x=35*5=41 modulo 67."
     },
     {
-      "anchor": "sol:computational-algebra-synthesis",
-      "exercise_anchor": "exr:computational-algebra-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:finite-field-factor-test",
+      "exercise_anchor": "exr:finite-field-factor-test",
+      "solution": "Evaluate t^2+t+2 at 0,1,2 in F_3 to get 2,1,2. No root exists, so the quadratic is irreducible over F_3."
+    },
+    {
+      "anchor": "sol:cyclic-homomorphism-check",
+      "exercise_anchor": "exr:cyclic-homomorphism-check",
+      "solution": "The source relation is 9*1=0. The proposed image gives 9*5=45=9 modulo 12, not 0, so the rule is not well defined."
+    },
+    {
+      "anchor": "sol:euclidean-certificate-proof",
+      "exercise_anchor": "exr:euclidean-certificate-proof",
+      "solution": "Reducing ua+vb=1 modulo b gives ua=1 modulo b, so u is the inverse of a in Z/bZ. The equality is an exact certificate."
+    },
+    {
+      "anchor": "sol:groebner-membership",
+      "exercise_anchor": "exr:groebner-membership",
+      "solution": "With x reducing to y, x^3-y reduces to y^3-y=y(y^2-1), which then reduces to 0. Zero normal form certifies membership."
+    },
+    {
+      "anchor": "sol:cas-verification-plan",
+      "exercise_anchor": "exr:cas-verification-plan",
+      "solution": "Verify the square equality in Q[x] by expansion. Then verify irreducibility in F_3[x] by the finite-field root test. The two parent rings and certificates are distinct."
+    },
+    {
+      "anchor": "sol:numeric-check-error",
+      "exercise_anchor": "exr:numeric-check-error",
+      "solution": "Three zero samples do not prove a polynomial is identically zero without a degree bound. x(x-1)(x-2) is a counterexample."
     }
   ]
 }

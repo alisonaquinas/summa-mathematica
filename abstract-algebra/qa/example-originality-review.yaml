@@ -18,4 +18,8 @@ note: Source example cache is empty and all examples are repo-authored. Rechecke
   remediation; new universal-property examples use fresh product, coproduct,
   quotient group, quotient ring, free-module, free-group, tensor-factor, and
   presentation-synthesis choices and are recorded as original chapter
-  examples/exercises.
+  examples/exercises. Rechecked again after Ch. 15 remediation; new
+  computational-algebra examples use fresh modular inverse, finite-field
+  factor-screen, Groebner normal-form, cyclic-homomorphism, CAS-verification,
+  and numeric-check error-diagnosis choices and are recorded as original
+  chapter examples/exercises.

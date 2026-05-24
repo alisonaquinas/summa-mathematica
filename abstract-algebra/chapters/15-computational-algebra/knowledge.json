@@ -2,18 +2,86 @@
   "chapter": "15-computational-algebra",
   "definitions": [
     {
+      "id": "def:computational-algebra-workflow",
+      "deps": [
+        "03-homomorphisms#def:abstract-algebra-homomorphisms",
+        "06-rings#def:ring",
+        "08-polynomial-rings#def:polynomial-over-ring",
+        "10-fields#def:field"
+      ]
+    },
+    {
+      "id": "def:exact-symbolic-computation",
+      "deps": [
+        "def:computational-algebra-workflow"
+      ]
+    },
+    {
+      "id": "def:groebner-basis-overview",
+      "deps": [
+        "07-ideals-and-quotients#def:ideal",
+        "08-polynomial-rings#def:polynomial-over-ring"
+      ]
+    },
+    {
       "id": "def:abstract-algebra-computational-algebra",
-      "term": "Computational Algebra"
+      "deps": []
     }
   ],
   "theorems": [
     {
+      "id": "thm:extended-euclidean-certificate",
+      "deps": [
+        "def:exact-symbolic-computation"
+      ]
+    },
+    {
+      "id": "thm:modular-inverse-criterion",
+      "deps": [
+        "thm:extended-euclidean-certificate"
+      ]
+    },
+    {
+      "id": "thm:mod-p-factor-screen",
+      "deps": [
+        "08-polynomial-rings#thm:mod-p-reduction-criterion",
+        "08-polynomial-rings#def:irreducible-polynomial"
+      ]
+    },
+    {
+      "id": "thm:buchberger-criterion-overview",
+      "deps": [
+        "def:groebner-basis-overview"
+      ]
+    },
+    {
+      "id": "thm:computational-algebra-verification-test",
+      "deps": [
+        "def:computational-algebra-workflow",
+        "def:exact-symbolic-computation",
+        "thm:extended-euclidean-certificate",
+        "thm:mod-p-factor-screen",
+        "thm:buchberger-criterion-overview"
+      ]
+    },
+    {
       "id": "thm:abstract-algebra-computational-algebra-test",
-      "term": "Computational Algebra Test"
+      "deps": []
     }
   ],
   "exports": [
+    "def:computational-algebra-workflow",
+    "def:exact-symbolic-computation",
+    "thm:extended-euclidean-certificate",
+    "thm:modular-inverse-criterion",
+    "thm:mod-p-factor-screen",
+    "def:groebner-basis-overview",
+    "thm:buchberger-criterion-overview",
+    "thm:computational-algebra-verification-test",
     "def:abstract-algebra-computational-algebra",
-    "thm:abstract-algebra-computational-algebra-test"
+    "thm:abstract-algebra-computational-algebra-test",
+    "ex:inverse-mod-seventy-nine",
+    "ex:factor-screen-f3",
+    "ex:groebner-normal-form"
   ]
 }

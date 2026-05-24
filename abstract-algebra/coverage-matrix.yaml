@@ -216,11 +216,23 @@ topics:
   - 10-fields#ex:reducible-quotient-failure
 - id: topic-field-extensions
   source: abstract-algebra-repo-derived
-  source_note: Repo-derived source records the teaching intent for Field Extensions.
+  source_note: Repo-derived source remains the repository-owned source role. Real-source verification maps field extensions, vector-space degree, algebraic and transcendental elements, minimal polynomials, the simple algebraic degree theorem, tower law, splitting fields, algebraic closures, separability, characteristic-p inseparability, and normal extensions to Judson Ch. 21-22, Dummit-Foote Part IV Ch. 13, and Pinter Ch. 28-33 as boundary and pedagogy checks. The chapter now includes original degree, splitting-field, tower-law, separability, normality, proof, synthesis, and error-diagnosis exercises with complete solutions.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
+  - 11-field-extensions#def:field-extension
+  - 11-field-extensions#def:degree-of-extension
+  - 11-field-extensions#def:algebraic-transcendental
+  - 11-field-extensions#def:minimal-polynomial
+  - 11-field-extensions#thm:simple-algebraic-degree
+  - 11-field-extensions#thm:tower-law-field-extensions
+  - 11-field-extensions#def:splitting-field
+  - 11-field-extensions#def:algebraic-closure
+  - 11-field-extensions#def:separable-extension
+  - 11-field-extensions#lemma:separability-derivative-test
+  - 11-field-extensions#def:normal-extension
+  - 11-field-extensions#prop:splitting-fields-normal
   - 11-field-extensions#def:abstract-algebra-field-extensions
   - 11-field-extensions#thm:abstract-algebra-field-extensions-test
 - id: topic-galois-correspondence

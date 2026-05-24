@@ -1,30 +1,110 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:field-extensions-concept",
+      "type": "routine-minimal-polynomial-degree",
+      "anchor": "exr:q-sqrt-seven-degree",
       "difficulty": "routine",
-      "originality_signature": "field-extensions-concept-original",
-      "solution_anchor": "sol:field-extensions-concept"
+      "originality_signature": "sqrt-seven-minimal-polynomial-degree-two",
+      "solution_anchor": "sol:q-sqrt-seven-degree",
+      "problem": "Find the minimal polynomial of sqrt(7) over Q and compute [Q(sqrt(7)):Q]."
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:field-extensions-synthesis",
+      "type": "conceptual-algebraic-transcendental",
+      "anchor": "exr:algebraic-transcendental-classify",
       "difficulty": "medium",
-      "originality_signature": "field-extensions-synthesis-original",
-      "solution_anchor": "sol:field-extensions-synthesis"
+      "originality_signature": "t-transcendental-plus-sqrt-five-classification",
+      "solution_anchor": "sol:algebraic-transcendental-classify",
+      "problem": "Let t be transcendental over Q. Classify sqrt(5), t+sqrt(5), and sqrt(5) over Q(t) as algebraic or transcendental."
+    },
+    {
+      "type": "routine-splitting-field",
+      "anchor": "exr:f3-splitting-quadratic",
+      "difficulty": "routine",
+      "originality_signature": "f3-x2-plus-one-splitting-field-degree-two",
+      "solution_anchor": "sol:f3-splitting-quadratic",
+      "problem": "Construct the splitting field of x^2+1 over F_3 and compute its degree."
+    },
+    {
+      "type": "proof-simple-degree",
+      "anchor": "exr:simple-degree-proof",
+      "difficulty": "medium",
+      "originality_signature": "basis-powers-alpha-minimal-polynomial-degree-proof",
+      "solution_anchor": "sol:simple-degree-proof",
+      "problem": "Prove that if alpha is algebraic over K with minimal polynomial of degree n, then 1, alpha, ..., alpha^(n-1) is a K-basis of K(alpha)."
+    },
+    {
+      "type": "tower-law-computation",
+      "anchor": "exr:tower-law-sqrt-two-three",
+      "difficulty": "medium",
+      "originality_signature": "q-sqrt2-sqrt3-tower-law-degree-four",
+      "solution_anchor": "sol:tower-law-sqrt-two-three",
+      "problem": "Use the tower law to compute [Q(sqrt(2),sqrt(3)):Q], and state where irreducibility is used."
+    },
+    {
+      "type": "characteristic-p-separability",
+      "anchor": "exr:char-two-separability",
+      "difficulty": "medium",
+      "originality_signature": "f2-s-rational-function-inseparable-vs-derivative-one",
+      "solution_anchor": "sol:char-two-separability",
+      "problem": "Let K=F_2(s) and alpha^2=s. Check whether K(alpha)/K is separable, then compare with irreducible x^2+x+s."
+    },
+    {
+      "type": "synthesis-splitting-normality",
+      "anchor": "exr:cubic-splitting-normal",
+      "difficulty": "medium",
+      "originality_signature": "x3-minus-two-splitting-field-degree-six-normality-check",
+      "solution_anchor": "sol:cubic-splitting-normal",
+      "problem": "For x^3-2 over Q, identify the splitting field, compute its degree, and decide whether Q(cuberoot(2))/Q is normal."
+    },
+    {
+      "type": "error-diagnosis-minimal-polynomial",
+      "anchor": "exr:minimal-polynomial-error",
+      "difficulty": "medium",
+      "originality_signature": "sqrt2-plus-sqrt3-wrong-quadratic-minimal-polynomial",
+      "solution_anchor": "sol:minimal-polynomial-error",
+      "problem": "Diagnose the claim that the minimal polynomial of sqrt(2)+sqrt(3) over Q is x^2-5, and find the correct polynomial."
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:field-extensions-concept",
-      "exercise_anchor": "exr:field-extensions-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:q-sqrt-seven-degree",
+      "exercise_anchor": "exr:q-sqrt-seven-degree",
+      "solution": "x^2-7 has sqrt(7) as a root and has no rational root, so it is irreducible over Q. The minimal polynomial is x^2-7 and the degree is 2."
     },
     {
-      "anchor": "sol:field-extensions-synthesis",
-      "exercise_anchor": "exr:field-extensions-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:algebraic-transcendental-classify",
+      "exercise_anchor": "exr:algebraic-transcendental-classify",
+      "solution": "sqrt(5) is algebraic over Q. t+sqrt(5) is transcendental over Q, since otherwise t would be algebraic after subtracting algebraic sqrt(5). Over Q(t), sqrt(5) is algebraic because it satisfies x^2-5."
+    },
+    {
+      "anchor": "sol:f3-splitting-quadratic",
+      "exercise_anchor": "exr:f3-splitting-quadratic",
+      "solution": "x^2+1 has no root in F_3, so it is irreducible. In F_3(theta) with theta^2=-1=2, x^2+1=(x-theta)(x+theta). The splitting field is F_3(theta), degree 2 over F_3."
+    },
+    {
+      "anchor": "sol:simple-degree-proof",
+      "exercise_anchor": "exr:simple-degree-proof",
+      "solution": "Division by the minimal polynomial reduces every polynomial in alpha to degree < n. Irreducibility makes K[alpha] a field, hence K[alpha]=K(alpha). A shorter linear relation would contradict minimality. Thus the n powers form a basis."
+    },
+    {
+      "anchor": "sol:tower-law-sqrt-two-three",
+      "exercise_anchor": "exr:tower-law-sqrt-two-three",
+      "solution": "Q(sqrt(2))/Q has degree 2. Over Q(sqrt(2)), x^2-3 remains irreducible because sqrt(3) is not a+b sqrt(2) with rational a,b. The second degree is 2, so the tower law gives total degree 4."
+    },
+    {
+      "anchor": "sol:char-two-separability",
+      "exercise_anchor": "exr:char-two-separability",
+      "solution": "For x^2-s over F_2(s), the derivative is 0 and x^2-s=(x-alpha)^2 in an algebraic closure, so the extension is not separable. If x^2+x+s is irreducible, its derivative is 1, so gcd(f,f')=1 and the extension is separable."
+    },
+    {
+      "anchor": "sol:cubic-splitting-normal",
+      "exercise_anchor": "exr:cubic-splitting-normal",
+      "solution": "With alpha=cuberoot(2) and primitive cube root omega, the splitting field is Q(alpha,omega). The degrees are 3 then 2, so total degree 6. Q(alpha)/Q is not normal because x^3-2 has one root in Q(alpha) but not the two nonreal roots."
+    },
+    {
+      "anchor": "sol:minimal-polynomial-error",
+      "exercise_anchor": "exr:minimal-polynomial-error",
+      "solution": "The square relation gives x^2-5=2sqrt(6), not zero. Squaring gives (x^2-5)^2=24, so x^4-10x^2+1=0. The four conjugates show this quartic is the minimal polynomial."
     }
   ]
 }

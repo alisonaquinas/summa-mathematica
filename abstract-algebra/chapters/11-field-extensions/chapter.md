@@ -2,112 +2,436 @@
 title: Field Extensions
 status: tested
 sources:
-  - abstract-algebra-repo-derived §11
-kg_deps: []
+  - abstract-algebra-repo-derived
+  - judson-aata
+  - dummit-foote-abstract-algebra
+  - pinter-book-of-abstract-algebra
+kg_deps:
+  def:field-extension:
+    - 10-fields#def:field
+  def:degree-of-extension:
+    - def:field-extension
+  def:algebraic-transcendental:
+    - def:field-extension
+    - 08-polynomial-rings#def:polynomial-over-ring
+  def:minimal-polynomial:
+    - def:algebraic-transcendental
+    - 08-polynomial-rings#def:irreducible-polynomial
+  thm:simple-algebraic-degree:
+    - def:minimal-polynomial
+    - def:degree-of-extension
+  thm:tower-law-field-extensions:
+    - def:degree-of-extension
+  def:splitting-field:
+    - def:field-extension
+    - 08-polynomial-rings#def:irreducible-polynomial
+  def:algebraic-closure:
+    - def:algebraic-transcendental
+  def:separable-extension:
+    - def:minimal-polynomial
+  lemma:separability-derivative-test:
+    - def:separable-extension
+    - 08-polynomial-rings#thm:polynomial-degree-laws
+  def:normal-extension:
+    - def:splitting-field
+  prop:splitting-fields-normal:
+    - def:splitting-field
+    - def:normal-extension
+  def:abstract-algebra-field-extensions:
+    - def:field-extension
+    - def:degree-of-extension
+    - def:minimal-polynomial
+    - def:splitting-field
+    - def:separable-extension
+    - def:normal-extension
+  thm:abstract-algebra-field-extensions-test:
+    - thm:simple-algebraic-degree
+    - thm:tower-law-field-extensions
+    - lemma:separability-derivative-test
+    - prop:splitting-fields-normal
 exports:
+  - def:field-extension
+  - def:degree-of-extension
+  - def:algebraic-transcendental
+  - def:minimal-polynomial
+  - thm:simple-algebraic-degree
+  - thm:tower-law-field-extensions
+  - def:splitting-field
+  - def:algebraic-closure
+  - def:separable-extension
+  - lemma:separability-derivative-test
+  - def:normal-extension
+  - prop:splitting-fields-normal
   - def:abstract-algebra-field-extensions
   - thm:abstract-algebra-field-extensions-test
+  - ex:q-sqrt-two-degree
+  - ex:tower-degree
+  - ex:splitting-field-cubic
+  - ex:characteristic-p-separability
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How should a learner use field extensions in Abstract Algebra without relying on
-memorized patterns?
+Whether field extensions are only a language for adding roots, or whether they
+give a measurable algebraic structure?
 
 ## Learning Targets
 
-- Identify the mathematical object controlled by field extensions.
-- State the operation or method that is allowed in this chapter.
-- Check a proposed answer against the original condition, not against memory.
-- Explain one common failure mode and how to avoid it.
+- Define an extension $L/K$ and compute its degree when it is finite.
+- Distinguish algebraic elements from transcendental elements.
+- Use a minimal polynomial to identify $K(\alpha)$ and prove
+  $[K(\alpha):K]=\deg m_\alpha$.
+- Use the tower law without confusing unrelated fields for nested fields.
+- Construct splitting fields for concrete polynomials.
+- Check separability in characteristic $p$ and identify normal extensions.
 
 ## Prerequisites
 
-This chapter assumes the earlier book prerequisites and the preceding chapters
-in this volume. The immediate dependency is conceptual: the learner must know
-what counts as a valid object before applying a method to it.
+This chapter uses polynomial irreducibility from
+[[08-polynomial-rings#def:irreducible-polynomial|Polynomial Rings]] and fields,
+prime fields, and polynomial quotient fields from
+[[10-fields#thm:irreducible-quotient-field|Fields]]. All extensions are
+commutative fields with identity.
 
 ## Objections
 
-One objection says that field extensions is mainly a list of techniques, so a
-definition-first treatment slows the learner down. Another objection says that
-worked examples are enough because the student can imitate the visible steps.
+One objection says that adjoining a root is merely notation: write
+$K(\alpha)$, impose the relation, and compute. Another says that if two fields
+have known degrees over $K$, their relative degree should follow by division.
 
 ## On The Contrary
 
-A procedure is reliable only when the object, allowed move, and verification
-test are all visible.
+An extension is a vector space over its base field. Its degree is therefore a
+dimension, and dimensions obey basis laws only along an actual tower.
 
 ## Main Answer
 
-> [!def] Field Extensions Anchor {#def:abstract-algebra-field-extensions}
-> Abstract Algebra studies sets equipped with operations, maps, quotients, and universal properties. This chapter places field extensions
-> inside that setting and identifies what can be changed, compared, estimated,
-> or proved without changing the claim being made.
+> [!def] Field extension {#def:field-extension}
+> A **field extension** $L/K$ is an inclusion of fields $K\subseteq L$ whose
+> operations agree on $K$ [cite: judson-aata Ch. 21]
+> [cite: dummit-foote-abstract-algebra Part IV Ch. 13].
+> Elements of $K$ are the scalars, and elements of $L$ are vectors over $K$.
 
-The useful habit is to separate four pieces.
+The notation $L/K$ does not mean a quotient. It records that $L$ is being
+viewed as a field containing $K$. For example, $\mathbb{Q}(\sqrt{2})/\mathbb{Q}$
+is the field generated by $\mathbb{Q}$ and one element whose square is $2$.
 
-| Piece | What to ask in this chapter |
-|-------|-----------------------------|
-| Object | Which object in the chapter is actually under discussion? |
-| Allowed move | How may we identify the structure preserved by a map or created by a quotient? |
-| Invariant | What stays true while the representation changes? |
-| Test | How do we check closure, identities, inverses, operation compatibility, and defining relations? |
+> [!def] Degree of an extension {#def:degree-of-extension}
+> The **degree** of $L/K$ is the vector-space dimension
+> $[L:K]=\dim_K L$ when this dimension is finite. If no finite basis exists,
+> the extension has infinite degree [cite: pinter-book-of-abstract-algebra Ch. 28-30].
 
-For field extensions, the learner should first name the object and then choose the
-method. This order matters because the same visible symbol can have different
-roles in different contexts: it may be data, a variable, a function, a map, a
-space, a graph, an operator, or a statement. The method is justified only after
-that role is fixed.
+Degree measures basis size, not number of symbols. If
+$L=\mathbb{Q}(\sqrt{2})$, every element has the form $a+b\sqrt{2}$ with
+$a,b\in\mathbb{Q}$, so $\{1,\sqrt{2}\}$ is a candidate basis. The field
+structure matters because multiplication is reduced by $\sqrt{2}^2=2$.
 
-### Working Method
+> [!def] Algebraic and transcendental elements {#def:algebraic-transcendental}
+> Let $L/K$ be a field extension and let $\alpha\in L$. The element $\alpha$
+> is **algebraic over $K$** if some nonzero polynomial $f(x)\in K[x]$
+> satisfies $f(\alpha)=0$. If no such polynomial exists, $\alpha$ is
+> **transcendental over $K$** [cite: judson-aata Ch. 21]
+> [cite: dummit-foote-abstract-algebra Part IV Ch. 13].
 
-1. Restate the task in the vocabulary of Abstract Algebra.
-2. Identify the object and the condition it must satisfy.
-3. Apply the chapter method: identify the structure preserved by a map or created by a quotient.
-4. Record the invariant or hypothesis that makes the move legitimate.
-5. Check the result: check closure, identities, inverses, operation compatibility, and defining relations.
+An algebraic element carries a polynomial relation over the base field. A
+transcendental element behaves like an indeterminate over the base field: its
+powers satisfy no nontrivial $K$-linear relation of polynomial type.
 
-> [!example] Original worked check {#ex:field-extensions-check}
-> **Problem.** Use field extensions in a small constructed case.
-> **Setup.** Integers modulo 5 form a group under addition because every class has an additive inverse.
-> **Steps.**
-> 1. Name the object.
-> 2. State the allowed move.
-> 3. Carry out the move without dropping hypotheses.
-> 4. Check the result against the original condition.
-> **Answer.** The response is acceptable only when the object, move, invariant,
-> and check are all explicit.
-> **Check.** The verification uses the chapter condition rather than copied
-> wording from a source.
+> [!def] Minimal polynomial {#def:minimal-polynomial}
+> If $\alpha$ is algebraic over $K$, its **minimal polynomial** $m_\alpha(x)$
+> is the unique monic polynomial of least positive degree in $K[x]$ with
+> $m_\alpha(\alpha)=0$. It is irreducible in $K[x]$.
 
-> [!thm] Field Extensions Test {#thm:abstract-algebra-field-extensions-test}
-> A solution using field extensions is complete when it states the object, names
-> the allowed move, preserves the relevant invariant, and verifies the result
-> by the chapter test.
+Existence follows from choosing a nonzero annihilating polynomial of least
+degree and scaling it to monic. If $m_\alpha=gh$ with nonconstant factors in
+$K[x]$, then $0=m_\alpha(\alpha)=g(\alpha)h(\alpha)$. Since $L$ is a field,
+one factor vanishes at $\alpha$, contradicting the minimal degree. Uniqueness
+comes from monicity and the division algorithm in $K[x]$.
+
+> [!thm] Simple algebraic degree theorem {#thm:simple-algebraic-degree}
+> Let $L/K$ be a field extension and let $\alpha\in L$ be algebraic over $K$.
+> If $m_\alpha$ is the minimal polynomial of $\alpha$ over $K$, then
+> $[K(\alpha):K]=\deg m_\alpha$ [cite: judson-aata Ch. 21]
+> [cite: dummit-foote-abstract-algebra Part IV Ch. 13].
 > [!proof]
-> Naming the object fixes the type of claim. Naming the move gives the rule
-> being used. Preserving the invariant prevents a disguised change of problem.
-> The final check shows that the proposed answer satisfies the original
-> condition and not merely a similar-looking exercise.
+> Let $n=\deg m_\alpha$. Every polynomial in $\alpha$ can be divided by
+> $m_\alpha$, leaving a remainder of degree less than $n$. Thus every element
+> of $K[\alpha]$ is a $K$-linear combination of
+> $1,\alpha,\ldots,\alpha^{n-1}$. Since $m_\alpha$ is irreducible,
+> $K[x]/(m_\alpha)$ is a field. Evaluation $K[x]\to K(\alpha)$ has kernel
+> $(m_\alpha)$ and image $K[\alpha]$, so $K[\alpha]\cong K[x]/(m_\alpha)$ is
+> already a field. Hence $K[\alpha]=K(\alpha)$ and the displayed $n$ elements
+> span $K(\alpha)$ over $K$. They are independent: a nontrivial relation of
+> degree less than $n$ would be a lower-degree polynomial killing $\alpha$.
+> Therefore they form a basis, and the degree is $n$.
 
-## Common Failure Mode
+> [!example] Degree of a simple extension {#ex:q-sqrt-two-degree}
+> **Problem.** Compute $[\mathbb{Q}(\sqrt{2}):\mathbb{Q}]$.
+> **Setup.** The element $\sqrt{2}$ is a root of $x^2-2\in\mathbb{Q}[x]$.
+> This polynomial is irreducible over $\mathbb{Q}$ by the rational-root test.
+> **Steps.**
+> 1. Identify the minimal polynomial as $m_{\sqrt{2}}(x)=x^2-2$.
+> 2. Use the simple algebraic degree theorem.
+> 3. Write the resulting basis.
+> **Answer.** $[\mathbb{Q}(\sqrt{2}):\mathbb{Q}]=2$, with basis
+> $\{1,\sqrt{2}\}$.
+> **Check.** Every element has the form $a+b\sqrt{2}$, and no rational
+> multiple relation $a+b\sqrt{2}=0$ with $b\neq0$ is possible because it would
+> force $\sqrt{2}\in\mathbb{Q}$.
 
-The most common failure here is proving a property of elements while forgetting compatibility with the operation. The repair is to write the
-object and the test before doing any calculation, proof step, or algorithmic
-transformation.
+> [!thm] Tower law {#thm:tower-law-field-extensions}
+> If $K\subseteq M\subseteq L$ are fields and both $M/K$ and $L/M$ are finite,
+> then $L/K$ is finite and
+> $[L:K]=[L:M][M:K]$ [cite: pinter-book-of-abstract-algebra Ch. 28-30]
+> [cite: dummit-foote-abstract-algebra Part IV Ch. 13].
+> [!proof]
+> Let $u_1,\ldots,u_r$ be a $K$-basis of $M$ and let
+> $v_1,\ldots,v_s$ be an $M$-basis of $L$. We claim that the products
+> $v_i u_j$ form a $K$-basis of $L$. To span, write any $\ell\in L$ as
+> $\ell=\sum_i a_i v_i$ with $a_i\in M$, then write each
+> $a_i=\sum_j c_{ij}u_j$ with $c_{ij}\in K$. This gives
+> $\ell=\sum_{i,j}c_{ij}v_i u_j$. For independence, suppose
+> $\sum_{i,j}c_{ij}v_i u_j=0$. Regroup as
+> $\sum_i(\sum_j c_{ij}u_j)v_i=0$. Since the $v_i$ are independent over $M$,
+> each $\sum_j c_{ij}u_j=0$. Since the $u_j$ are independent over $K$, all
+> $c_{ij}=0$. Thus there are $rs$ basis elements.
 
-## Practice Directions
+> [!example] A degree computation through a tower {#ex:tower-degree}
+> **Problem.** Compute $[\mathbb{Q}(\sqrt{2},\sqrt{3}):\mathbb{Q}]$.
+> **Setup.** Use the tower
+> $\mathbb{Q}\subseteq\mathbb{Q}(\sqrt{2})\subseteq
+> \mathbb{Q}(\sqrt{2},\sqrt{3})$.
+> **Steps.**
+> 1. The first degree is $2$ because $x^2-2$ is irreducible over $\mathbb{Q}$.
+> 2. Over $\mathbb{Q}(\sqrt{2})$, the element $\sqrt{3}$ is still not in the field: if $\sqrt{3}=a+b\sqrt{2}$, squaring gives $3=a^2+2b^2+2ab\sqrt{2}$, forcing $ab=0$ and then an impossible rational square equation.
+> 3. Thus $x^2-3$ is irreducible over $\mathbb{Q}(\sqrt{2})$.
+> **Answer.** The degree is $2\cdot2=4$.
+> **Check.** A basis is
+> $\{1,\sqrt{2},\sqrt{3},\sqrt{6}\}$ over $\mathbb{Q}$.
 
-- Give one routine example where the chapter method applies directly.
-- Give one near-miss where a hypothesis fails.
-- Explain why the verification test detects the failure.
-- Create a new exercise by changing the object while keeping the same method.
+> [!def] Splitting field {#def:splitting-field}
+> Let $f(x)\in K[x]$ be nonconstant. A **splitting field** for $f$ over $K$ is
+> a field extension $E/K$ such that $f$ factors into linear factors over $E$,
+> and $E$ is generated over $K$ by all roots of $f$ [cite: judson-aata Ch. 21]
+> [cite: pinter-book-of-abstract-algebra Ch. 29-31].
+
+To construct a splitting field, factor as much as possible over $K$, adjoin a
+missing root, refactor over the new field, and continue until all factors are
+linear. The minimality condition prevents extra unrelated elements from being
+counted as part of the construction.
+
+> [!example] Splitting field of a cubic {#ex:splitting-field-cubic}
+> **Problem.** Construct the splitting field of $x^3-2$ over $\mathbb{Q}$.
+> **Setup.** Let $\alpha=\sqrt[3]{2}$ and let $\omega$ be a primitive cube
+> root of unity satisfying $\omega^2+\omega+1=0$.
+> **Steps.**
+> 1. Eisenstein's criterion at $2$ shows $x^3-2$ is irreducible over $\mathbb{Q}$, so $[\mathbb{Q}(\alpha):\mathbb{Q}]=3$.
+> 2. The three roots are $\alpha$, $\omega\alpha$, and $\omega^2\alpha$.
+> 3. The real field $\mathbb{Q}(\alpha)$ contains only real elements, so it does not contain nonreal $\omega$.
+> 4. Adjoin $\omega$ to get $E=\mathbb{Q}(\alpha,\omega)$.
+> **Answer.** The splitting field is $\mathbb{Q}(\sqrt[3]{2},\omega)$.
+> Its degree over $\mathbb{Q}$ is $6$ because
+> $[\mathbb{Q}(\alpha):\mathbb{Q}]=3$ and
+> $[\mathbb{Q}(\alpha,\omega):\mathbb{Q}(\alpha)]=2$.
+> **Check.** In $E$ the polynomial is
+> $(x-\alpha)(x-\omega\alpha)(x-\omega^2\alpha)$, and no smaller field over
+> $\mathbb{Q}$ containing all three roots can omit either $\alpha$ or
+> $\omega$.
+
+> [!def] Algebraic closure {#def:algebraic-closure}
+> An **algebraic closure** of $K$ is an algebraic extension $\overline K/K$
+> such that every nonconstant polynomial in $\overline K[x]$ splits into linear
+> factors. Equivalently, $\overline K$ is algebraically closed and algebraic over $K$
+> [cite: dummit-foote-abstract-algebra Part IV Ch. 13].
+
+For this chapter, algebraic closures serve as ambient fields in which all
+roots under discussion can be compared. The construction and uniqueness up to
+$K$-isomorphism are standard field-theory results; the chapter uses only the
+working fact that roots can be placed in a common algebraic field.
+
+> [!def] Separable extension {#def:separable-extension}
+> An algebraic element $\alpha$ over $K$ is **separable over $K$** if its
+> minimal polynomial over $K$ has no repeated root in an algebraic closure.
+> An algebraic extension is **separable** if every element in it is separable
+> over the base field [cite: dummit-foote-abstract-algebra Part IV Ch. 13]
+> [cite: judson-aata Ch. 21-22].
+
+> [!lemma] Derivative test for separability {#lemma:separability-derivative-test}
+> Let $f(x)\in K[x]$ be irreducible. Then $f$ is separable over $K$ exactly
+> when $\gcd(f,f')=1$. In characteristic $0$, every irreducible polynomial is
+> separable. In characteristic $p>0$, inseparability can occur only when
+> $f'(x)=0$, so $f(x)$ is a polynomial in $x^p$.
+> [!proof]
+> A repeated root of $f$ is exactly a common root of $f$ and its formal
+> derivative $f'$. Since $f$ is irreducible, any common divisor of $f$ and
+> $f'$ is either $1$ or a scalar multiple of $f$. If $f'=0$, this test fails:
+> in characteristic $p$, every exponent appearing in $f$ is a multiple of
+> $p$. If $f'\neq0$, then $\deg f'<\deg f$, so irreducibility prevents $f$
+> from dividing $f'$, and the gcd is $1$.
+
+> [!example] Separability in characteristic p {#ex:characteristic-p-separability}
+> **Problem.** Let $K=\mathbb{F}_p(t)$, where $t$ is transcendental over
+> $\mathbb{F}_p$. Check separability of $f(x)=x^p-t$ over $K$.
+> **Setup.** The derivative is $f'(x)=p x^{p-1}=0$ in characteristic $p$.
+> **Steps.**
+> 1. In an algebraic closure, if $\alpha^p=t$, then $x^p-t=x^p-\alpha^p=(x-\alpha)^p$.
+> 2. The element $t$ is not a $p$th power in $\mathbb{F}_p(t)$: a rational function $p$th power has all zero and pole orders divisible by $p$.
+> 3. Thus $x^p-t$ is irreducible, and its only root is $\alpha$, with multiplicity $p$.
+> 4. The polynomial is not separable.
+> **Answer.** The extension $K(\alpha)/K$ with $\alpha^p=t$ is purely
+> inseparable, so it is algebraic of degree $p$ but not separable.
+> **Check.** This failure uses characteristic $p$. The analogous derivative
+> obstruction cannot happen in characteristic $0$.
+
+> [!def] Normal extension {#def:normal-extension}
+> A finite algebraic extension $L/K$ is **normal** if every irreducible
+> polynomial in $K[x]$ that has one root in $L$ splits completely over $L$.
+> [cite: dummit-foote-abstract-algebra Part IV Ch. 13]
+> [cite: pinter-book-of-abstract-algebra Ch. 31-33]
+
+> [!prop] Splitting fields are normal {#prop:splitting-fields-normal}
+> If $L$ is the splitting field over $K$ of a polynomial $f(x)\in K[x]$, then
+> $L/K$ is normal. Conversely, every finite normal extension is the splitting
+> field of a polynomial over $K$.
+> [!proof]
+> For a splitting field, the extension is generated by a full root set. Any
+> $K$-embedding of $L$ into an algebraic closure sends roots of $f$ to roots
+> of $f$, so it sends the generating root set back into $L$. This is the
+> stability condition behind normality. Conversely, if $L/K$ is finite and
+> normal, choose finitely many generators of $L$ over $K$ and multiply their
+> minimal polynomials over $K$. Each chosen polynomial has a root in $L$, so
+> normality makes it split in $L$; the product has splitting field $L$.
+
+> [!def] Field extensions chapter object {#def:abstract-algebra-field-extensions}
+> In this chapter, **field extensions** means the study of inclusions
+> $K\subseteq L$ through vector-space degree, algebraic elements, minimal
+> polynomials, splitting fields, separability, and normality.
+
+> [!thm] Field extensions work test {#thm:abstract-algebra-field-extensions-test}
+> A field-extension solution is complete when it names the base field and
+> larger field, proves algebraicity or transcendence for the relevant element,
+> identifies minimal polynomials before using degrees, applies the tower law
+> only to nested fields, and checks separability and normality when roots are
+> being compared.
+> [!proof]
+> The base field determines the coefficient field for minimal polynomials.
+> Minimal polynomials determine simple algebraic degrees by
+> $[K(\alpha):K]=\deg m_\alpha$. Nested finite extensions determine composite
+> degrees by the tower law. Splitting-field questions require all roots, not
+> only one root. Separability checks whether those roots are distinct, and
+> normality checks whether the field contains all conjugate roots forced by
+> irreducible polynomials over the base.
+
+## Common Failure Modes
+
+The first common error is to compute degree before finding the base field. The
+same element can have different minimal polynomials over different bases. The
+second is to use the tower law without a tower. The formula
+$[L:K]=[L:M][M:K]$ requires $K\subseteq M\subseteq L$. The third is to adjoin
+one root and call the result a splitting field; this is false unless every
+other root already lies in the field.
+
+## Practice
+
+**Exercise 1 {#exr:q-sqrt-seven-degree}.** Find the minimal polynomial of
+$\sqrt{7}$ over $\mathbb{Q}$ and compute
+$[\mathbb{Q}(\sqrt{7}):\mathbb{Q}]$.
+
+**Exercise 2 {#exr:algebraic-transcendental-classify}.** Let $t$ be
+transcendental over $\mathbb{Q}$. Classify $\sqrt{5}$ and $t+\sqrt{5}$ as
+algebraic or transcendental over $\mathbb{Q}$, and classify $\sqrt{5}$ over
+$\mathbb{Q}(t)$.
+
+**Exercise 3 {#exr:f3-splitting-quadratic}.** Construct the splitting field of
+$x^2+1$ over $\mathbb{F}_3$ and compute its degree.
+
+**Exercise 4 {#exr:simple-degree-proof}.** Prove that if $\alpha$ is algebraic
+over $K$ with minimal polynomial of degree $n$, then
+$1,\alpha,\ldots,\alpha^{n-1}$ is a $K$-basis of $K(\alpha)$.
+
+**Exercise 5 {#exr:tower-law-sqrt-two-three}.** Use the tower law to compute
+$[\mathbb{Q}(\sqrt{2},\sqrt{3}):\mathbb{Q}]$, and state where irreducibility is
+used.
+
+**Exercise 6 {#exr:char-two-separability}.** Let $K=\mathbb{F}_2(s)$ and
+let $\alpha^2=s$. Check whether $K(\alpha)/K$ is separable. Then compare with
+an irreducible polynomial $x^2+x+s$ over the same field.
+
+**Exercise 7 {#exr:cubic-splitting-normal}.** For $x^3-2$ over $\mathbb{Q}$,
+identify the splitting field, compute its degree, and decide whether
+$\mathbb{Q}(\sqrt[3]{2})/\mathbb{Q}$ is normal.
+
+**Exercise 8 {#exr:minimal-polynomial-error}.** A student says:
+"Since $(\sqrt{2}+\sqrt{3})^2=5+2\sqrt{6}$, the minimal polynomial of
+$\sqrt{2}+\sqrt{3}$ over $\mathbb{Q}$ is $x^2-5$." Diagnose the error and find
+the correct minimal polynomial.
+
+## Solutions
+
+**Solution 1 {#sol:q-sqrt-seven-degree}.** The polynomial $x^2-7$ has
+$\sqrt{7}$ as a root. It has no rational root, so it is irreducible over
+$\mathbb{Q}$. Hence it is the minimal polynomial and the degree is $2$.
+
+**Solution 2 {#sol:algebraic-transcendental-classify}.** The element
+$\sqrt{5}$ is algebraic over $\mathbb{Q}$, with minimal polynomial $x^2-5$.
+The element $t+\sqrt{5}$ is transcendental over $\mathbb{Q}$: if it were
+algebraic, then $t=(t+\sqrt{5})-\sqrt{5}$ would be algebraic over
+$\mathbb{Q}$, contradicting the choice of $t$. Over $\mathbb{Q}(t)$, the
+element $\sqrt{5}$ remains algebraic because it still satisfies $x^2-5=0$.
+
+**Solution 3 {#sol:f3-splitting-quadratic}.** In $\mathbb{F}_3$, the values of
+$x^2+1$ at $0,1,2$ are $1,2,2$, so the polynomial has no root and is
+irreducible. Let $\theta$ be the class of $x$ in
+$\mathbb{F}_3[x]/(x^2+1)$. Then $\theta^2=-1=2$, and
+$x^2+1=(x-\theta)(x+\theta)$ in $\mathbb{F}_3(\theta)[x]$. The splitting field
+is $\mathbb{F}_3(\theta)$, and its degree is $2$.
+
+**Solution 4 {#sol:simple-degree-proof}.** Divide any polynomial in $K[x]$ by
+$m_\alpha$ to express its value at $\alpha$ as a $K$-linear combination of
+$1,\alpha,\ldots,\alpha^{n-1}$. Since $m_\alpha$ is irreducible,
+$K[x]/(m_\alpha)$ is a field, so $K[\alpha]=K(\alpha)$. If a shorter linear
+relation among these powers existed, it would give a nonzero polynomial of
+degree less than $n$ killing $\alpha$, contradicting minimality. Thus these
+powers form a basis.
+
+**Solution 5 {#sol:tower-law-sqrt-two-three}.** The extension
+$\mathbb{Q}(\sqrt{2})/\mathbb{Q}$ has degree $2$. The polynomial $x^2-3$ is
+irreducible over $\mathbb{Q}(\sqrt{2})$ because $\sqrt{3}$ is not of the form
+$a+b\sqrt{2}$ with $a,b\in\mathbb{Q}$. Therefore
+$[\mathbb{Q}(\sqrt{2},\sqrt{3}):\mathbb{Q}(\sqrt{2})]=2$, and the tower law
+gives total degree $4$. Irreducibility is used in both degree-$2$ steps.
+
+**Solution 6 {#sol:char-two-separability}.** For $x^2-s$ over
+$K=\mathbb{F}_2(s)$, the derivative is $2x=0$. In an algebraic closure,
+$x^2-s=(x-\alpha)^2$, so the root is repeated and $K(\alpha)/K$ is not
+separable. By contrast, $(x^2+x+s)'=2x+1=1$, so if $x^2+x+s$ is irreducible,
+its gcd with its derivative is $1$ and its roots are distinct; the resulting
+degree-$2$ extension is separable.
+
+**Solution 7 {#sol:cubic-splitting-normal}.** Let
+$\alpha=\sqrt[3]{2}$ and let $\omega$ be a primitive cube root of unity.
+Eisenstein's criterion at $2$ gives
+$[\mathbb{Q}(\alpha):\mathbb{Q}]=3$. The roots are
+$\alpha,\omega\alpha,\omega^2\alpha$, so the splitting field is
+$\mathbb{Q}(\alpha,\omega)$. Since $\omega$ satisfies $x^2+x+1$ and is not
+real, adjoining it over the real field $\mathbb{Q}(\alpha)$ has degree $2$.
+The splitting-field degree is $6$. The subextension
+$\mathbb{Q}(\alpha)/\mathbb{Q}$ is not normal because it contains one root of
+$x^3-2$ but not the nonreal roots.
+
+**Solution 8 {#sol:minimal-polynomial-error}.** The equation
+$(\sqrt{2}+\sqrt{3})^2=5+2\sqrt{6}$ does not give $x^2-5=0$; it gives
+$x^2-5=2\sqrt{6}$. Squaring again,
+$(x^2-5)^2=24$, so $x^4-10x^2+1=0$. This polynomial is the minimal polynomial:
+$\sqrt{2}+\sqrt{3}$ has four conjugates
+$\pm\sqrt{2}\pm\sqrt{3}$, and the product
+$\prod(x-(\pm\sqrt{2}\pm\sqrt{3}))$ is $x^4-10x^2+1$.
 
 ## Replies
 
-To the first objection: procedures are included, but they are organized by the
-object and invariant they act on. To the second: examples help after the
-definition is stable; without the definition, imitation has no reliable target.
+To the first objection: adjoining a root is not only notation. The minimal
+polynomial determines a quotient field, a basis, and a degree. To the second:
+degree division is valid only in a nested tower. Without an inclusion
+$K\subseteq M\subseteq L$, the expression $[L:M]$ is not even defined.

@@ -2,18 +2,124 @@
   "chapter": "11-field-extensions",
   "definitions": [
     {
+      "id": "def:field-extension",
+      "deps": [
+        "10-fields#def:field"
+      ]
+    },
+    {
+      "id": "def:degree-of-extension",
+      "deps": [
+        "def:field-extension"
+      ]
+    },
+    {
+      "id": "def:algebraic-transcendental",
+      "deps": [
+        "def:field-extension",
+        "08-polynomial-rings#def:polynomial-over-ring"
+      ]
+    },
+    {
+      "id": "def:minimal-polynomial",
+      "deps": [
+        "def:algebraic-transcendental",
+        "08-polynomial-rings#def:irreducible-polynomial"
+      ]
+    },
+    {
+      "id": "def:splitting-field",
+      "deps": [
+        "def:field-extension",
+        "08-polynomial-rings#def:irreducible-polynomial"
+      ]
+    },
+    {
+      "id": "def:algebraic-closure",
+      "deps": [
+        "def:algebraic-transcendental"
+      ]
+    },
+    {
+      "id": "def:separable-extension",
+      "deps": [
+        "def:minimal-polynomial"
+      ]
+    },
+    {
+      "id": "def:normal-extension",
+      "deps": [
+        "def:splitting-field"
+      ]
+    },
+    {
       "id": "def:abstract-algebra-field-extensions",
-      "term": "Field Extensions"
+      "deps": [
+        "def:field-extension",
+        "def:degree-of-extension",
+        "def:minimal-polynomial",
+        "def:splitting-field",
+        "def:separable-extension",
+        "def:normal-extension"
+      ]
     }
   ],
   "theorems": [
     {
+      "id": "thm:simple-algebraic-degree",
+      "deps": [
+        "def:minimal-polynomial",
+        "def:degree-of-extension"
+      ]
+    },
+    {
+      "id": "thm:tower-law-field-extensions",
+      "deps": [
+        "def:degree-of-extension"
+      ]
+    },
+    {
+      "id": "lemma:separability-derivative-test",
+      "deps": [
+        "def:separable-extension",
+        "08-polynomial-rings#thm:polynomial-degree-laws"
+      ]
+    },
+    {
+      "id": "prop:splitting-fields-normal",
+      "deps": [
+        "def:splitting-field",
+        "def:normal-extension"
+      ]
+    },
+    {
       "id": "thm:abstract-algebra-field-extensions-test",
-      "term": "Field Extensions Test"
+      "deps": [
+        "thm:simple-algebraic-degree",
+        "thm:tower-law-field-extensions",
+        "lemma:separability-derivative-test",
+        "prop:splitting-fields-normal"
+      ]
     }
   ],
   "exports": [
+    "def:field-extension",
+    "def:degree-of-extension",
+    "def:algebraic-transcendental",
+    "def:minimal-polynomial",
+    "thm:simple-algebraic-degree",
+    "thm:tower-law-field-extensions",
+    "def:splitting-field",
+    "def:algebraic-closure",
+    "def:separable-extension",
+    "lemma:separability-derivative-test",
+    "def:normal-extension",
+    "prop:splitting-fields-normal",
     "def:abstract-algebra-field-extensions",
-    "thm:abstract-algebra-field-extensions-test"
+    "thm:abstract-algebra-field-extensions-test",
+    "ex:q-sqrt-two-degree",
+    "ex:tower-degree",
+    "ex:splitting-field-cubic",
+    "ex:characteristic-p-separability"
   ]
 }

@@ -2,119 +2,162 @@
 title: Homotopy
 status: tested
 sources:
-  - topology-repo-derived §10
+  - topology-repo-derived section 1
 kg_deps:
   def:topology-homotopy: []
-  def:topology-homotopy:
+  def:topology-homotopy-relative:
     - def:topology-homotopy
   def:topology-path-homotopy:
     - def:topology-homotopy
-  def:topology-homotopy-equivalence:
+  def:topology-retraction:
     - def:topology-homotopy
   def:topology-deformation-retract:
     - def:topology-homotopy
-  thm:topology-homotopy-test:
+  def:topology-homotopy-equivalence:
     - def:topology-homotopy
+  thm:topology-homotopy-equivalence-relation:
     - def:topology-homotopy
+    - def:topology-homotopy-relative
     - def:topology-path-homotopy
-    - def:topology-homotopy-equivalence
+    - def:topology-retraction
     - def:topology-deformation-retract
+    - def:topology-homotopy-equivalence
+  thm:topology-deformation-retract-homotopy-equivalence:
+    - def:topology-homotopy
+    - def:topology-homotopy-relative
+    - def:topology-path-homotopy
+    - def:topology-retraction
+    - def:topology-deformation-retract
+    - def:topology-homotopy-equivalence
+  thm:topology-homotopy-invariance:
+    - def:topology-homotopy
+    - def:topology-homotopy-relative
+    - def:topology-path-homotopy
+    - def:topology-retraction
+    - def:topology-deformation-retract
+    - def:topology-homotopy-equivalence
 exports:
   - def:topology-homotopy
-  - def:topology-homotopy
+  - def:topology-homotopy-relative
   - def:topology-path-homotopy
-  - def:topology-homotopy-equivalence
+  - def:topology-retraction
   - def:topology-deformation-retract
+  - def:topology-homotopy-equivalence
+  - thm:topology-homotopy-equivalence-relation
+  - thm:topology-deformation-retract-homotopy-equivalence
+  - thm:topology-homotopy-invariance
   - thm:topology-homotopy-test
----
 
+---
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How does homotopy record continuous deformation while preserving endpoints or maps as required?
+When should two maps count as the same for deformation-based topology?
 
 ## Objections
 
-One objection says homotopy is only a picture of bending.
+One objection says a homotopy is only a pointwise formula.
 
-Another objection says any two paths with the same endpoints should be homotopic.
+Another objection says straight-line homotopy works in every target.
 
 ## On The Contrary
 
-A homotopy is a continuous map on a product with parameters; endpoint and subspace restrictions are part of the data.
+A homotopy is a continuous map on `X x I`; straight-line formulas require convex target structure.
 
 ## Main Answer
 
 > [!def] Homotopy {#def:topology-homotopy}
-> Homotopy are treated here through explicit data, allowed tests, and verification obligations.
+> A continuous `H:X x I->Y` with `H(x,0)=f(x)` and `H(x,1)=g(x)`.
 
-> [!def] Homotopy {#def:topology-homotopy}
-> A homotopy from `f:X->Y` to `g:X->Y` is a continuous map `H:X x [0,1]->Y` with `H(x,0)=f(x)` and `H(x,1)=g(x)`.
+> [!def] Homotopy Relative A {#def:topology-homotopy-relative}
+> `H(a,t)` is constant in `t` for all `a in A`.
 
 > [!def] Path Homotopy {#def:topology-path-homotopy}
-> A path homotopy keeps endpoints fixed throughout the deformation.
+> Homotopy of paths relative endpoints.
 
-> [!def] Homotopy Equivalence {#def:topology-homotopy-equivalence}
-> Spaces are homotopy equivalent when maps between them compose to maps homotopic to the respective identities.
+> [!def] Retraction {#def:topology-retraction}
+> `r:X->A` with `r(a)=a` for `a in A`.
 
 > [!def] Deformation Retract {#def:topology-deformation-retract}
-> A deformation retract contracts a space onto a subspace while fixing that subspace pointwise.
+> A homotopy from `id_X` to a retraction, usually fixed on `A`.
 
-The working discipline in this chapter is to state the topology before applying a theorem.
+> [!def] Homotopy Equivalence {#def:topology-homotopy-equivalence}
+> Maps `X<->Y` whose composites are homotopic to identities.
 
-The combined map in both variables must be continuous.
+Homotopy turns maps into deformation classes. Continuity on the product is the key condition. A straight-line formula works into convex subsets of vector spaces, but usually leaves `S^1`.
 
-Path homotopy is stricter than ordinary homotopy because endpoints are fixed.
+Relative homotopy keeps chosen subspaces fixed. Path homotopy fixes endpoints, which is required before loops can form a fundamental group.
 
-Homotopy equivalence is weaker than homeomorphism.
+Retractions and deformation retracts compute. `R^2-{0}` deformation retracts to `S^1`; an annulus retracts to its core circle; a disk retracts to a point. Homotopy equivalence is weaker than homeomorphism but preserves algebraic-topology invariants.
 
-### Working Method
+### Theorem Tools
 
-1. Name the maps, domain, codomain, and restrictions.
-2. Write or justify `H(x,t)`.
-3. Check start and end equations.
-4. Check endpoint or subspace-fixing conditions.
-5. Use holes or invariants when proving no homotopy exists.
-
-> [!thm] Homotopy Test {#thm:topology-homotopy-test}
-> A solution about homotopy is complete when it identifies the space and topology, states the relevant definition or construction, checks all hypotheses, performs the required open-set, cover, path, or invariant test, and explains why the conclusion is preserved.
+> [!thm] Path Homotopy Equivalence {#thm:topology-homotopy-equivalence-relation}
+> Path homotopy rel endpoints is an equivalence relation.
 > [!proof]
-> The space and topology fix the object. The definition or construction supplies the legal test. Hypothesis checks prevent importing stronger metric, Hausdorff, compactness, or path assumptions. The final verification shows that the conclusion follows from the topology actually present.
+> Use constant homotopy, reverse time, and paste two homotopies in the time parameter.
 
-> [!example] Straight Line Homotopy {#ex:straight-line-homotopy}
-> **Problem.** Show two maps `f,g:X->R^n` are homotopic when both are continuous.
-> **Setup.** Use convexity of `R^n`.
+> [!thm] Deformation Retract Gives Equivalence {#thm:topology-deformation-retract-homotopy-equivalence}
+> A deformation retract gives a homotopy equivalence.
+> [!proof]
+> Use inclusion and retraction; their composites are identity and homotopic to identity.
+
+> [!thm] Homotopy Invariance {#thm:topology-homotopy-invariance}
+> Homotopy equivalent spaces have isomorphic homotopy invariants such as `pi_1` under basepoint hypotheses.
+> [!proof]
+> Functorial invariants send homotopy inverse maps to inverse algebraic maps.
+
+> [!thm] Chapter Verification Test {#thm:topology-homotopy-test}
+> A solution in this chapter is complete only after it names the topology or construction, states the governing definition, checks all hypotheses, performs the relevant open-set, cover, path, quotient, product, metric, or invariant test, and explains why the conclusion follows in this setting.
+> [!proof]
+> The named topology fixes the legal open sets. The definition supplies the test. Hypothesis checks prevent importing stronger metric, Hausdorff, compactness, or path assumptions. The final verification connects the computed test to the claimed conclusion.
+
+### Worked Examples
+
+> [!example] Straight Line Convex {#ex:straight-line-convex}
+> **Problem.** Show maps into convex `C subset R^n` are homotopic by straight lines.
+> **Setup.** Use interpolation.
 > **Steps.**
-> 1. Define `H(x,t)=(1-t)f(x)+t g(x)`.
-> 2. The formula is continuous.
-> 3. At `t=0` it is `f`, and at `t=1` it is `g`.
+> 1. Define `H=(1-t)f+tg`.
+> 2. Convexity keeps values in `C`.
+> 3. Continuity follows from operations in `R^n`.
 > **Answer.** The maps are homotopic.
-> **Check.** Convex codomain is the key hypothesis.
+> **Check.** Convexity is essential.
 
-> [!example] Circle Hole Warning {#ex:circle-hole-warning}
-> **Problem.** Explain why a loop around the missing origin in `R^2 minus {0}` is not obviously null-homotopic.
-> **Setup.** Use the target-space restriction.
+> [!example] Punctured Plane Retract {#ex:punctured-plane-retract}
+> **Problem.** Deformation retract `R^2-{0}` onto `S^1`.
+> **Setup.** Use radial normalization.
 > **Steps.**
-> 1. A filling disk would cross the missing origin.
-> 2. A legal homotopy must stay in `R^2 minus {0}`.
-> 3. The fundamental group later detects this obstruction.
-> **Answer.** The visual filling is not a valid proof.
-> **Check.** The codomain restriction is active for every `t`.
+> 1. Let `r(x)=x/||x||`.
+> 2. Let `H(x,t)=((1-t)+t/||x||)x`.
+> 3. The scalar remains positive and fixes `S^1`.
+> **Answer.** It deformation retracts to `S^1`.
+> **Check.** This feeds `pi_1` computation.
+
+> [!example] Path Homotopy Transitive {#ex:path-homotopy-transitive}
+> **Problem.** Sketch transitivity of path homotopy.
+> **Setup.** Paste homotopies.
+> **Steps.**
+> 1. Run the first homotopy for `t<=1/2`.
+> 2. Run the second for `t>=1/2`.
+> 3. They agree at the middle.
+> **Answer.** Transitivity holds.
+> **Check.** Pasting lemma supplies continuity.
 
 ## Common Failure Mode
 
-The common failure is drawing a deformation that leaves the target space or moves fixed endpoints. Repair it by returning to the exact definition.
+The common failure is using a familiar theorem before its hypotheses have been checked. Repair it by naming the topology or construction, stating the exact theorem, and verifying each hypothesis before drawing the conclusion.
 
 ## Practice Directions
 
-- Verify a routine example directly from the definition.
-- Diagnose a near-miss where one hypothesis fails.
-- Build an example in a finite space or a familiar metric space.
-- Explain which theorem is legal and which stronger theorem would need more hypotheses.
+- Do the routine definition check first.
+- Then prove one theorem using only the chapter hypotheses.
+- Then build or diagnose a counterexample.
+- Finish with the synthesis exercise, where at least two chapters interact.
 
 ## Replies
 
-To the first objection: Pictures help only after the continuous parameter map and restrictions are clear.
+To the first objection: the familiar shortcut is valid only under its stated hypotheses.
 
-To the second objection: Same endpoints do not guarantee path homotopy in spaces with holes.
+To the second objection: the stronger conclusion needs extra structure; topology keeps those requirements explicit.

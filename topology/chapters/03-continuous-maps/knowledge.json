@@ -6,7 +6,7 @@
       "deps": []
     },
     {
-      "id": "def:topology-continuous-map",
+      "id": "def:topology-continuous-function",
       "deps": [
         "def:topology-continuous-maps"
       ]
@@ -18,7 +18,13 @@
       ]
     },
     {
-      "id": "def:topology-topological-invariant",
+      "id": "def:topology-embedding",
+      "deps": [
+        "def:topology-continuous-maps"
+      ]
+    },
+    {
+      "id": "def:topology-quotient-factor",
       "deps": [
         "def:topology-continuous-maps"
       ]
@@ -26,20 +32,49 @@
   ],
   "theorems": [
     {
-      "id": "thm:topology-continuous-maps-test",
+      "id": "thm:topology-continuity-equivalences",
       "deps": [
         "def:topology-continuous-maps",
-        "def:topology-continuous-map",
+        "def:topology-continuous-function",
         "def:topology-homeomorphism",
-        "def:topology-topological-invariant"
+        "def:topology-embedding",
+        "def:topology-quotient-factor"
       ]
+    },
+    {
+      "id": "thm:topology-composition-continuity",
+      "deps": [
+        "def:topology-continuous-maps",
+        "def:topology-continuous-function",
+        "def:topology-homeomorphism",
+        "def:topology-embedding",
+        "def:topology-quotient-factor"
+      ]
+    },
+    {
+      "id": "thm:topology-homeomorphism-invariant-test",
+      "deps": [
+        "def:topology-continuous-maps",
+        "def:topology-continuous-function",
+        "def:topology-homeomorphism",
+        "def:topology-embedding",
+        "def:topology-quotient-factor"
+      ]
+    },
+    {
+      "id": "thm:topology-continuous-maps-test",
+      "deps": []
     }
   ],
   "exports": [
     "def:topology-continuous-maps",
-    "def:topology-continuous-map",
+    "def:topology-continuous-function",
     "def:topology-homeomorphism",
-    "def:topology-topological-invariant",
+    "def:topology-embedding",
+    "def:topology-quotient-factor",
+    "thm:topology-continuity-equivalences",
+    "thm:topology-composition-continuity",
+    "thm:topology-homeomorphism-invariant-test",
     "thm:topology-continuous-maps-test"
   ]
 }

@@ -2,65 +2,70 @@
   "exercises": [
     {
       "type": "definition-check",
-      "anchor": "exr:topology-topological-spaces-routine",
+      "anchor": "exr:topology-topological-spaces-1",
       "difficulty": "routine",
-      "originality_signature": "topology-01-topological-spaces-routine-clean-room",
-      "solution_anchor": "sol:topology-topological-spaces-routine"
+      "prompt": "On `X={p,q,r}`, decide whether `{emptyset,{p},{q,r},X}` is a topology and list closed sets.",
+      "originality_signature": "topology-01-topological-spaces-1-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-topological-spaces-1"
     },
     {
       "type": "conceptual-explanation",
-      "anchor": "exr:topology-topological-spaces-concept",
+      "anchor": "exr:topology-topological-spaces-2",
       "difficulty": "medium",
-      "originality_signature": "topology-01-topological-spaces-concept-clean-room",
-      "solution_anchor": "sol:topology-topological-spaces-concept"
+      "prompt": "Explain why `{0}` is closed but not open in the Sierpinski topology on `{0,1}`.",
+      "originality_signature": "topology-01-topological-spaces-2-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-topological-spaces-2"
     },
     {
       "type": "proof",
-      "anchor": "exr:topology-topological-spaces-proof",
+      "anchor": "exr:topology-topological-spaces-3",
       "difficulty": "medium",
-      "originality_signature": "topology-01-topological-spaces-proof-clean-room",
-      "solution_anchor": "sol:topology-topological-spaces-proof"
+      "prompt": "Prove `cl(A)` is closed and contains `A`.",
+      "originality_signature": "topology-01-topological-spaces-3-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-topological-spaces-3"
+    },
+    {
+      "type": "counterexample",
+      "anchor": "exr:topology-topological-spaces-4",
+      "difficulty": "medium",
+      "prompt": "Give infinitely many open sets in usual `R` whose intersection is not open.",
+      "originality_signature": "topology-01-topological-spaces-4-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-topological-spaces-4"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:topology-topological-spaces-synthesis",
+      "anchor": "exr:topology-topological-spaces-5",
       "difficulty": "challenge",
-      "originality_signature": "topology-01-topological-spaces-synthesis-clean-room",
-      "solution_anchor": "sol:topology-topological-spaces-synthesis"
-    },
-    {
-      "type": "error-diagnosis",
-      "anchor": "exr:topology-topological-spaces-diagnosis",
-      "difficulty": "medium",
-      "originality_signature": "topology-01-topological-spaces-diagnosis-clean-room",
-      "solution_anchor": "sol:topology-topological-spaces-diagnosis"
+      "prompt": "In the cofinite topology on infinite `X`, prove every nonempty open set is dense.",
+      "originality_signature": "topology-01-topological-spaces-5-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-topological-spaces-5"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:topology-topological-spaces-routine",
-      "exercise_anchor": "exr:topology-topological-spaces-routine",
-      "solution": "Use `def:topology-topological-spaces` and `thm:topology-topological-spaces-test`: identify the topology and hypotheses, perform the definition-check task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-topological-spaces-1",
+      "exercise_anchor": "exr:topology-topological-spaces-1",
+      "solution": "It is a topology. Complements give closed sets `X`, `{q,r}`, `{p}`, and `emptyset`."
     },
     {
-      "anchor": "sol:topology-topological-spaces-concept",
-      "exercise_anchor": "exr:topology-topological-spaces-concept",
-      "solution": "Use `def:topology-topological-spaces` and `thm:topology-topological-spaces-test`: identify the topology and hypotheses, perform the conceptual-explanation task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-topological-spaces-2",
+      "exercise_anchor": "exr:topology-topological-spaces-2",
+      "solution": "Its complement `{1}` is open, so `{0}` is closed. It is not itself listed as open."
     },
     {
-      "anchor": "sol:topology-topological-spaces-proof",
-      "exercise_anchor": "exr:topology-topological-spaces-proof",
-      "solution": "Use `def:topology-topological-spaces` and `thm:topology-topological-spaces-test`: identify the topology and hypotheses, perform the proof task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-topological-spaces-3",
+      "exercise_anchor": "exr:topology-topological-spaces-3",
+      "solution": "`cl(A)` is the intersection of all closed sets containing `A`. Arbitrary intersections of closed sets are closed, and every set in the intersection family contains `A`."
     },
     {
-      "anchor": "sol:topology-topological-spaces-synthesis",
-      "exercise_anchor": "exr:topology-topological-spaces-synthesis",
-      "solution": "Use `def:topology-topological-spaces` and `thm:topology-topological-spaces-test`: identify the topology and hypotheses, perform the synthesis task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-topological-spaces-4",
+      "exercise_anchor": "exr:topology-topological-spaces-4",
+      "solution": "Use `U_n=(-1/n,1/n)`. Their intersection is `{0}`, not open."
     },
     {
-      "anchor": "sol:topology-topological-spaces-diagnosis",
-      "exercise_anchor": "exr:topology-topological-spaces-diagnosis",
-      "solution": "Use `def:topology-topological-spaces` and `thm:topology-topological-spaces-test`: identify the topology and hypotheses, perform the error-diagnosis task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-topological-spaces-5",
+      "exercise_anchor": "exr:topology-topological-spaces-5",
+      "solution": "Every nonempty open set meets every other nonempty open set because two finite complements cannot cover infinite `X`. Hence every neighborhood of every point meets the set, so its closure is `X`."
     }
   ]
 }

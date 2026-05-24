@@ -1,15 +1,22 @@
 # Fundamental Group Outline
 
-- Question: How do loops based at one point become a group that detects holes?
+- Question: How do based loops form a computable algebraic invariant of a space?
 - Primary anchor: `def:topology-fundamental-group`
 - Definitions:
-  - `def:topology-based-loop`
   - `def:topology-fundamental-group`
-  - `def:topology-simply-connected`
+  - `def:topology-based-loop`
+  - `def:topology-loop-concatenation`
   - `def:topology-covering-map`
-- Theorem/test anchor: `thm:topology-fundamental-group-test`
+  - `def:topology-van-kampen`
+- Theorem/proof anchors:
+  - `thm:topology-fundamental-group-laws`
+  - `thm:topology-circle-fundamental-group`
+  - `thm:topology-basepoint-change`
+  - `thm:topology-van-kampen-wedge`
+  - `thm:topology-fundamental-group-test`
 - Worked examples:
-  - `ex:constant-loop-identity`
-  - `ex:circle-generator`
-- Exercises: routine, conceptual, proof, synthesis, and error diagnosis.
+  - `ex:circle-pi-one`
+  - `ex:punctured-plane-pi-one`
+  - `ex:wedge-two-circles`
+- Exercises: concrete routine, conceptual, proof, counterexample/error-diagnosis, and synthesis tasks with solutions.
 - Source stance: clean-room prose with named boundary-source scope checks.

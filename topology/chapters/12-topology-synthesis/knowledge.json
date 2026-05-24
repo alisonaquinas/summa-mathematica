@@ -3,24 +3,22 @@
   "definitions": [
     {
       "id": "def:topology-topology-synthesis",
+      "deps": []
+    },
+    {
+      "id": "def:topology-construction-first",
       "deps": [
         "def:topology-topology-synthesis"
       ]
     },
     {
-      "id": "def:topology-topology-synthesis",
+      "id": "def:topology-invariant",
       "deps": [
         "def:topology-topology-synthesis"
       ]
     },
     {
-      "id": "def:topology-construction-check",
-      "deps": [
-        "def:topology-topology-synthesis"
-      ]
-    },
-    {
-      "id": "def:topology-invariant-check",
+      "id": "def:topology-capstone-proof",
       "deps": [
         "def:topology-topology-synthesis"
       ]
@@ -28,20 +26,45 @@
   ],
   "theorems": [
     {
-      "id": "thm:topology-topology-synthesis-test",
+      "id": "thm:topology-synthesis-decision",
       "deps": [
         "def:topology-topology-synthesis",
-        "def:topology-topology-synthesis",
-        "def:topology-construction-check",
-        "def:topology-invariant-check"
+        "def:topology-construction-first",
+        "def:topology-invariant",
+        "def:topology-capstone-proof"
       ]
+    },
+    {
+      "id": "thm:topology-compact-hausdorff-closed-map",
+      "deps": [
+        "def:topology-topology-synthesis",
+        "def:topology-construction-first",
+        "def:topology-invariant",
+        "def:topology-capstone-proof"
+      ]
+    },
+    {
+      "id": "thm:topology-fundamental-group-obstruction",
+      "deps": [
+        "def:topology-topology-synthesis",
+        "def:topology-construction-first",
+        "def:topology-invariant",
+        "def:topology-capstone-proof"
+      ]
+    },
+    {
+      "id": "thm:topology-topology-synthesis-test",
+      "deps": []
     }
   ],
   "exports": [
     "def:topology-topology-synthesis",
-    "def:topology-topology-synthesis",
-    "def:topology-construction-check",
-    "def:topology-invariant-check",
+    "def:topology-construction-first",
+    "def:topology-invariant",
+    "def:topology-capstone-proof",
+    "thm:topology-synthesis-decision",
+    "thm:topology-compact-hausdorff-closed-map",
+    "thm:topology-fundamental-group-obstruction",
     "thm:topology-topology-synthesis-test"
   ]
 }

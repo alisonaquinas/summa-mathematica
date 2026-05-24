@@ -1,26 +1,38 @@
 [
   {
-    "id": "ex:finite-space-compact",
-    "problem": "Prove every finite topological space is compact.",
-    "setup": "Use any open cover.",
+    "id": "ex:closed-subset-compact",
+    "problem": "Prove closed subsets of compact spaces are compact.",
+    "setup": "Use an arbitrary subspace-open cover.",
     "steps": [
-      "List the finitely many points.",
-      "Choose one cover set containing each point.",
-      "The chosen finite subcollection covers the space."
+      "Lift cover members to opens in `X`.",
+      "Add `X-A`.",
+      "Extract a finite cover of `X` and restrict back."
     ],
-    "answer": "Every finite topological space is compact.",
-    "check": "No metric language was used."
+    "answer": "`A` is compact.",
+    "check": "This is open-cover proof craft."
   },
   {
-    "id": "ex:continuous-image-compact",
-    "problem": "Prove the continuous image of a compact space is compact.",
-    "setup": "Pull back an open cover of the image.",
+    "id": "ex:compact-hausdorff-homeomorphism",
+    "problem": "Prove continuous bijection compact-to-Hausdorff is a homeomorphism.",
+    "setup": "Show it is closed.",
     "steps": [
-      "Let `{V_a}` cover `f(X)`.",
-      "Then `{f^{-1}(V_a)}` covers `X`.",
-      "Compactness gives finitely many inverse images and hence finitely many `V_a`."
+      "Closed subsets of compact domain are compact.",
+      "Their images are compact.",
+      "Compact subsets of Hausdorff codomain are closed."
     ],
-    "answer": "The image is compact.",
-    "check": "The finite subcover downstairs comes from compactness upstairs."
+    "answer": "The inverse is continuous.",
+    "check": "This powers quotient recognition."
+  },
+  {
+    "id": "ex:noncompact-open-cover",
+    "problem": "Show `(0,1)` is not compact.",
+    "setup": "Use `U_n=(1/n,1)`.",
+    "steps": [
+      "The sets cover `(0,1)`.",
+      "A finite subfamily has largest `n`.",
+      "It misses points near `0`."
+    ],
+    "answer": "No finite subcover exists.",
+    "check": "This is a real open-cover counterexample."
   }
 ]

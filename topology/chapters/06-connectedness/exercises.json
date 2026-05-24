@@ -2,65 +2,70 @@
   "exercises": [
     {
       "type": "definition-check",
-      "anchor": "exr:topology-connectedness-routine",
+      "anchor": "exr:topology-connectedness-1",
       "difficulty": "routine",
-      "originality_signature": "topology-06-connectedness-routine-clean-room",
-      "solution_anchor": "sol:topology-connectedness-routine"
-    },
-    {
-      "type": "conceptual-explanation",
-      "anchor": "exr:topology-connectedness-concept",
-      "difficulty": "medium",
-      "originality_signature": "topology-06-connectedness-concept-clean-room",
-      "solution_anchor": "sol:topology-connectedness-concept"
+      "prompt": "Separate `{0} union [1,2]` as a subspace of `R`.",
+      "originality_signature": "topology-06-connectedness-1-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-connectedness-1"
     },
     {
       "type": "proof",
-      "anchor": "exr:topology-connectedness-proof",
+      "anchor": "exr:topology-connectedness-2",
       "difficulty": "medium",
-      "originality_signature": "topology-06-connectedness-proof-clean-room",
-      "solution_anchor": "sol:topology-connectedness-proof"
+      "prompt": "Prove path-connected implies connected.",
+      "originality_signature": "topology-06-connectedness-2-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-connectedness-2"
+    },
+    {
+      "type": "interval",
+      "anchor": "exr:topology-connectedness-3",
+      "difficulty": "medium",
+      "prompt": "Prove a connected subset of `R` contains every point between any two of its points.",
+      "originality_signature": "topology-06-connectedness-3-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-connectedness-3"
+    },
+    {
+      "type": "counterexample",
+      "anchor": "exr:topology-connectedness-4",
+      "difficulty": "medium",
+      "prompt": "Name a connected space that is not path-connected.",
+      "originality_signature": "topology-06-connectedness-4-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-connectedness-4"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:topology-connectedness-synthesis",
+      "anchor": "exr:topology-connectedness-5",
       "difficulty": "challenge",
-      "originality_signature": "topology-06-connectedness-synthesis-clean-room",
-      "solution_anchor": "sol:topology-connectedness-synthesis"
-    },
-    {
-      "type": "error-diagnosis",
-      "anchor": "exr:topology-connectedness-diagnosis",
-      "difficulty": "medium",
-      "originality_signature": "topology-06-connectedness-diagnosis-clean-room",
-      "solution_anchor": "sol:topology-connectedness-diagnosis"
+      "prompt": "Show `S^1` is connected using endpoint quotient.",
+      "originality_signature": "topology-06-connectedness-5-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-connectedness-5"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:topology-connectedness-routine",
-      "exercise_anchor": "exr:topology-connectedness-routine",
-      "solution": "Use `def:topology-connectedness` and `thm:topology-connectedness-test`: identify the topology and hypotheses, perform the definition-check task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-connectedness-1",
+      "exercise_anchor": "exr:topology-connectedness-1",
+      "solution": "Use `{0}` and `[1,2]`; both are subspace-open and cover."
     },
     {
-      "anchor": "sol:topology-connectedness-concept",
-      "exercise_anchor": "exr:topology-connectedness-concept",
-      "solution": "Use `def:topology-connectedness` and `thm:topology-connectedness-test`: identify the topology and hypotheses, perform the conceptual-explanation task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-connectedness-2",
+      "exercise_anchor": "exr:topology-connectedness-2",
+      "solution": "A separation would split the connected image of a path joining points in different sides."
     },
     {
-      "anchor": "sol:topology-connectedness-proof",
-      "exercise_anchor": "exr:topology-connectedness-proof",
-      "solution": "Use `def:topology-connectedness` and `thm:topology-connectedness-test`: identify the topology and hypotheses, perform the proof task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-connectedness-3",
+      "exercise_anchor": "exr:topology-connectedness-3",
+      "solution": "A missing between-point gives a left and right separation."
     },
     {
-      "anchor": "sol:topology-connectedness-synthesis",
-      "exercise_anchor": "exr:topology-connectedness-synthesis",
-      "solution": "Use `def:topology-connectedness` and `thm:topology-connectedness-test`: identify the topology and hypotheses, perform the synthesis task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-connectedness-4",
+      "exercise_anchor": "exr:topology-connectedness-4",
+      "solution": "The closure of the topologist's sine curve is connected but not path-connected."
     },
     {
-      "anchor": "sol:topology-connectedness-diagnosis",
-      "exercise_anchor": "exr:topology-connectedness-diagnosis",
-      "solution": "Use `def:topology-connectedness` and `thm:topology-connectedness-test`: identify the topology and hypotheses, perform the error-diagnosis task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-connectedness-5",
+      "exercise_anchor": "exr:topology-connectedness-5",
+      "solution": "`[0,1]` is connected, quotients are continuous images, and endpoint gluing is `S^1`."
     }
   ]
 }

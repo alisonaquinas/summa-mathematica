@@ -1,14 +1,21 @@
 # Quotient Spaces Outline
 
-- Question: How does a quotient topology record the result of identifying points without guessing which sets are open?
+- Question: How does topology change when points are identified?
 - Primary anchor: `def:topology-quotient-spaces`
 - Definitions:
+  - `def:topology-quotient-spaces`
   - `def:topology-quotient-map`
-  - `def:topology-quotient-topology`
   - `def:topology-saturated-set`
-- Theorem/test anchor: `thm:topology-quotient-spaces-test`
+  - `def:topology-identification-space`
+  - `def:topology-orbit-space`
+- Theorem/proof anchors:
+  - `thm:topology-quotient-universal-property`
+  - `thm:topology-compact-hausdorff-quotient`
+  - `thm:topology-quotient-map-caveat`
+  - `thm:topology-quotient-spaces-test`
 - Worked examples:
-  - `ex:interval-circle-quotient`
-  - `ex:quotient-map-test`
-- Exercises: routine, conceptual, proof, synthesis, and error diagnosis.
+  - `ex:quotient-circle`
+  - `ex:saturated-interval`
+  - `ex:projective-line`
+- Exercises: concrete routine, conceptual, proof, counterexample/error-diagnosis, and synthesis tasks with solutions.
 - Source stance: clean-room prose with named boundary-source scope checks.

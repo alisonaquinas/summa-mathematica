@@ -2,119 +2,165 @@
 title: Separation Axioms
 status: tested
 sources:
-  - topology-repo-derived §8
+  - topology-repo-derived section 1
 kg_deps:
   def:topology-separation-axioms: []
-  def:topology-t0-space:
+  def:topology-tzero-tone:
     - def:topology-separation-axioms
-  def:topology-t1-space:
+  def:topology-hausdorff:
     - def:topology-separation-axioms
-  def:topology-hausdorff-space:
+  def:topology-regular-normal:
     - def:topology-separation-axioms
-  def:topology-normal-space:
+  def:topology-countability:
     - def:topology-separation-axioms
-  thm:topology-separation-axioms-test:
+  thm:topology-separation-hierarchy:
     - def:topology-separation-axioms
-    - def:topology-t0-space
-    - def:topology-t1-space
-    - def:topology-hausdorff-space
-    - def:topology-normal-space
+    - def:topology-tzero-tone
+    - def:topology-hausdorff
+    - def:topology-regular-normal
+    - def:topology-countability
+  thm:topology-compact-hausdorff-normal:
+    - def:topology-separation-axioms
+    - def:topology-tzero-tone
+    - def:topology-hausdorff
+    - def:topology-regular-normal
+    - def:topology-countability
+  thm:topology-second-countable-lindelof:
+    - def:topology-separation-axioms
+    - def:topology-tzero-tone
+    - def:topology-hausdorff
+    - def:topology-regular-normal
+    - def:topology-countability
+  thm:topology-urysohn-tietze-placement:
+    - def:topology-separation-axioms
+    - def:topology-tzero-tone
+    - def:topology-hausdorff
+    - def:topology-regular-normal
+    - def:topology-countability
 exports:
   - def:topology-separation-axioms
-  - def:topology-t0-space
-  - def:topology-t1-space
-  - def:topology-hausdorff-space
-  - def:topology-normal-space
+  - def:topology-tzero-tone
+  - def:topology-hausdorff
+  - def:topology-regular-normal
+  - def:topology-countability
+  - thm:topology-separation-hierarchy
+  - thm:topology-compact-hausdorff-normal
+  - thm:topology-second-countable-lindelof
+  - thm:topology-urysohn-tietze-placement
   - thm:topology-separation-axioms-test
----
 
+---
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How do separation axioms measure how well open sets distinguish points and closed sets?
+Which hypotheses let topology separate points, closed sets, and neighborhoods?
 
 ## Objections
 
-One objection says Hausdorff is automatic because familiar spaces have it.
+One objection says Hausdorff is the only separation axiom worth naming.
 
-Another objection says `T0`, `T1`, and `T2` are only labels.
+Another objection says normality and countability are decorative.
 
 ## On The Contrary
 
-Separation axioms are hypotheses that decide whether points are closed, limits are unique, and compact subsets behave like closed sets.
+Separation and countability axioms are theorem hypotheses; removing them changes limits, compactness, metrization, and extension theorems.
 
 ## Main Answer
 
 > [!def] Separation Axioms {#def:topology-separation-axioms}
-> Separation axioms are treated here through explicit data, allowed tests, and verification obligations.
+> Axioms measuring how well open sets distinguish points and closed sets.
 
-> [!def] T0 Space {#def:topology-t0-space}
-> A space is `T0` when any two distinct points can be distinguished by some open set containing one and not the other.
+> [!def] T0 And T1 {#def:topology-tzero-tone}
+> `T0` distinguishes points one way; `T1` makes singletons closed.
 
-> [!def] T1 Space {#def:topology-t1-space}
-> A space is `T1` when every singleton is closed.
+> [!def] Hausdorff {#def:topology-hausdorff}
+> Distinct points have disjoint open neighborhoods.
 
-> [!def] Hausdorff Space {#def:topology-hausdorff-space}
-> A space is Hausdorff when any two distinct points have disjoint open neighborhoods.
+> [!def] Regular And Normal {#def:topology-regular-normal}
+> Regular separates points from closed sets; normal separates disjoint closed sets, with `T1` convention varying by text.
 
-> [!def] Normal Space {#def:topology-normal-space}
-> A normal space separates disjoint closed sets by disjoint open neighborhoods, with `T1` often included by convention.
+> [!def] Countability Axioms {#def:topology-countability}
+> First countable has countable local bases; second countable has a countable basis; Lindelof has countable subcovers.
 
-The working discipline in this chapter is to state the topology before applying a theorem.
+Separation axioms decide uniqueness of limits, closedness of compact subsets, and whether real-valued functions can separate closed sets. Sierpinski is `T0` but not `T1`. Infinite cofinite spaces are `T1` but not Hausdorff.
 
-Hausdorff implies `T1`, and `T1` implies `T0`; converses fail.
+Regular and normal require convention control. Some texts include `T1` in the word; others write `T3` and `T4` for the `T1` versions. Urysohn's lemma and Tietze extension theorem use normality.
 
-The Sierpinski space is `T0` but not `T1`.
+Countability controls how much topology is captured by countable data. Metric spaces are first countable. Second countability implies Lindelof and supports many metrization theorems when paired with separation hypotheses.
 
-Hausdorff hypotheses support unique limits and the theorem that compact subsets are closed.
+### Theorem Tools
 
-### Working Method
-
-1. Choose two distinct points or two closed sets.
-2. Write the exact neighborhoods required.
-3. For failure, find a pair that cannot be separated.
-4. Use singleton closedness for `T1`.
-5. Do not invoke Hausdorff consequences before proving Hausdorff.
-
-> [!thm] Separation Axioms Test {#thm:topology-separation-axioms-test}
-> A solution about separation axioms is complete when it identifies the space and topology, states the relevant definition or construction, checks all hypotheses, performs the required open-set, cover, path, or invariant test, and explains why the conclusion is preserved.
+> [!thm] Separation Hierarchy {#thm:topology-separation-hierarchy}
+> With common `T1` conventions, normal implies regular, regular implies Hausdorff, Hausdorff implies `T1`, and `T1` implies `T0`.
 > [!proof]
-> The space and topology fix the object. The definition or construction supplies the legal test. Hypothesis checks prevent importing stronger metric, Hausdorff, compactness, or path assumptions. The final verification shows that the conclusion follows from the topology actually present.
+> Each stronger axiom separates more complicated objects; singleton closedness supplies point cases.
 
-> [!example] Sierpinski Separation {#ex:sierpinski-separation}
-> **Problem.** Classify `{0,1}` with opens `{emptyset,{1},X}` as `T0` or `T1`.
-> **Setup.** Check the pair `0,1`.
-> **Steps.**
-> 1. The open set `{1}` contains `1` and not `0`.
-> 2. No open set contains `0` while missing `1`.
-> 3. So `T0` holds and `T1` fails.
-> **Answer.** The space is `T0` but not `T1`.
-> **Check.** Direction matters.
+> [!thm] Compact Hausdorff Normal {#thm:topology-compact-hausdorff-normal}
+> Every compact Hausdorff space is normal.
+> [!proof]
+> Separate points from compact closed sets, then separate two compact closed sets finitely.
 
-> [!example] Cofinite T1 {#ex:cofinite-t1}
-> **Problem.** Show the cofinite topology on an infinite set is `T1`.
-> **Setup.** Use singleton complements.
+> [!thm] Second Countable Lindelof {#thm:topology-second-countable-lindelof}
+> Every second-countable space is Lindelof.
+> [!proof]
+> Choose cover members indexed by countably many basis elements.
+
+> [!thm] Urysohn And Tietze Placement {#thm:topology-urysohn-tietze-placement}
+> Urysohn and Tietze require normality-type hypotheses.
+> [!proof]
+> They construct continuous functions from closed-set separation data.
+
+> [!thm] Chapter Verification Test {#thm:topology-separation-axioms-test}
+> A solution in this chapter is complete only after it names the topology or construction, states the governing definition, checks all hypotheses, performs the relevant open-set, cover, path, quotient, product, metric, or invariant test, and explains why the conclusion follows in this setting.
+> [!proof]
+> The named topology fixes the legal open sets. The definition supplies the test. Hypothesis checks prevent importing stronger metric, Hausdorff, compactness, or path assumptions. The final verification connects the computed test to the claimed conclusion.
+
+### Worked Examples
+
+> [!example] Sierpinski Tzero {#ex:sierpinski-tzero}
+> **Problem.** Show Sierpinski is `T0` but not `T1`.
+> **Setup.** Check open distinguishability and singleton closedness.
 > **Steps.**
-> 1. For any `x`, `X minus {x}` is cofinite and open.
-> 2. Therefore `{x}` is closed.
-> 3. All singletons are closed.
-> **Answer.** The cofinite topology is `T1`.
-> **Check.** It is not usually Hausdorff because two nonempty cofinite opens intersect.
+> 1. `{1}` distinguishes `1` from `0`.
+> 2. `{1}` is not closed because `{0}` is not open.
+> 3. So `T1` fails.
+> **Answer.** It is `T0` not `T1`.
+> **Check.** Minimal separation example.
+
+> [!example] Cofinite T One Not Hausdorff {#ex:cofinite-t-one-not-hausdorff}
+> **Problem.** Show infinite cofinite space is `T1` but not Hausdorff.
+> **Setup.** Use finite complements.
+> **Steps.**
+> 1. Singletons are closed.
+> 2. Any two nonempty opens have finite complements.
+> 3. They must intersect.
+> **Answer.** `T1` does not imply Hausdorff.
+> **Check.** This blocks a common false implication.
+
+> [!example] Second Countable Lindelof {#ex:second-countable-lindelof}
+> **Problem.** Sketch second countable implies Lindelof.
+> **Setup.** Use a countable basis.
+> **Steps.**
+> 1. For each basis element inside some cover member, choose one such member.
+> 2. Only countably many choices occur.
+> 3. Every point is covered by one chosen member.
+> **Answer.** The space is Lindelof.
+> **Check.** Basis data reduces the cover.
 
 ## Common Failure Mode
 
-The common failure is assuming familiar metric separation properties without proof. Repair it by returning to the exact definition.
+The common failure is using a familiar theorem before its hypotheses have been checked. Repair it by naming the topology or construction, stating the exact theorem, and verifying each hypothesis before drawing the conclusion.
 
 ## Practice Directions
 
-- Verify a routine example directly from the definition.
-- Diagnose a near-miss where one hypothesis fails.
-- Build an example in a finite space or a familiar metric space.
-- Explain which theorem is legal and which stronger theorem would need more hypotheses.
+- Do the routine definition check first.
+- Then prove one theorem using only the chapter hypotheses.
+- Then build or diagnose a counterexample.
+- Finish with the synthesis exercise, where at least two chapters interact.
 
 ## Replies
 
-To the first objection: Hausdorff is automatic for metric spaces, not arbitrary topological spaces.
+To the first objection: the familiar shortcut is valid only under its stated hypotheses.
 
-To the second objection: The labels control real consequences such as singleton closedness and uniqueness of limits.
+To the second objection: the stronger conclusion needs extra structure; topology keeps those requirements explicit.

@@ -2,119 +2,165 @@
 title: Compactness
 status: tested
 sources:
-  - topology-repo-derived §7
+  - topology-repo-derived section 1
 kg_deps:
   def:topology-compactness: []
   def:topology-open-cover:
     - def:topology-compactness
-  def:topology-compact-space:
+  def:topology-limit-point-compact:
     - def:topology-compactness
-  def:topology-finite-subcover:
+  def:topology-locally-compact:
     - def:topology-compactness
-  def:topology-sequential-compactness:
+  def:topology-tychonoff:
     - def:topology-compactness
-  thm:topology-compactness-test:
+  thm:topology-closed-subset-compact:
     - def:topology-compactness
     - def:topology-open-cover
-    - def:topology-compact-space
-    - def:topology-finite-subcover
-    - def:topology-sequential-compactness
+    - def:topology-limit-point-compact
+    - def:topology-locally-compact
+    - def:topology-tychonoff
+  thm:topology-compact-image:
+    - def:topology-compactness
+    - def:topology-open-cover
+    - def:topology-limit-point-compact
+    - def:topology-locally-compact
+    - def:topology-tychonoff
+  thm:topology-compact-hausdorff-closed:
+    - def:topology-compactness
+    - def:topology-open-cover
+    - def:topology-limit-point-compact
+    - def:topology-locally-compact
+    - def:topology-tychonoff
+  thm:topology-finite-product-compact:
+    - def:topology-compactness
+    - def:topology-open-cover
+    - def:topology-limit-point-compact
+    - def:topology-locally-compact
+    - def:topology-tychonoff
 exports:
   - def:topology-compactness
   - def:topology-open-cover
-  - def:topology-compact-space
-  - def:topology-finite-subcover
-  - def:topology-sequential-compactness
+  - def:topology-limit-point-compact
+  - def:topology-locally-compact
+  - def:topology-tychonoff
+  - thm:topology-closed-subset-compact
+  - thm:topology-compact-image
+  - thm:topology-compact-hausdorff-closed
+  - thm:topology-finite-product-compact
   - thm:topology-compactness-test
----
 
+---
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How does compactness turn arbitrary open covers into finite information?
+How does topology express finite control over arbitrary open covers?
 
 ## Objections
 
 One objection says compact means closed and bounded.
 
-Another objection says it is enough to check a few familiar covers.
+Another objection says sequential compactness is always the definition.
 
 ## On The Contrary
 
-Compactness means every open cover has a finite subcover.
+General compactness is the open-cover property. Metric shortcuts require hypotheses.
 
 ## Main Answer
 
 > [!def] Compactness {#def:topology-compactness}
-> Compactness are treated here through explicit data, allowed tests, and verification obligations.
+> Every open cover has a finite subcover.
 
 > [!def] Open Cover {#def:topology-open-cover}
-> An open cover of `X` is a collection of open sets whose union contains `X`.
+> An open cover is a family of open sets whose union contains the space.
 
-> [!def] Compact Space {#def:topology-compact-space}
-> A space is compact when every open cover has a finite subcover.
+> [!def] Limit Point Compact {#def:topology-limit-point-compact}
+> Every infinite subset has a limit point.
 
-> [!def] Finite Subcover {#def:topology-finite-subcover}
-> A finite subcover is a finite subcollection that still covers the whole space.
+> [!def] Locally Compact {#def:topology-locally-compact}
+> Each point has a neighborhood contained in a compact subspace, subject to convention details.
 
-> [!def] Sequential Compactness {#def:topology-sequential-compactness}
-> Sequential compactness means every sequence has a convergent subsequence; it is not the general definition of compactness.
+> [!def] Tychonoff Context {#def:topology-tychonoff}
+> Any product of compact spaces is compact in the product topology.
 
-The working discipline in this chapter is to state the topology before applying a theorem.
+Compactness means finite extraction from arbitrary open covers. Heine-Borel says closed and bounded works in Euclidean spaces, not in arbitrary topological spaces.
 
-The quantifier is the point: every open cover.
+Core theorems make compactness powerful: closed subsets of compact spaces are compact, continuous images of compact spaces are compact, and compact subsets of Hausdorff spaces are closed. Together they imply the compact-Hausdorff homeomorphism theorem.
 
-Compactness is preserved by continuous images; in Hausdorff spaces, compact subsets are closed.
+Sequential compactness and limit-point compactness agree with compactness in many metric settings but are not definitions in general topology. Finite product compactness is elementary; arbitrary product compactness is Tychonoff and belongs to product topology.
 
-Heine-Borel is a Euclidean theorem, not the general definition. Tychonoff uses product topology, not box topology.
+### Theorem Tools
 
-### Working Method
-
-1. Start with an arbitrary open cover.
-2. Extract finitely many cover elements.
-3. For images, pull back the cover.
-4. Use Heine-Borel only in Euclidean settings.
-5. For products, verify product topology.
-
-> [!thm] Compactness Test {#thm:topology-compactness-test}
-> A solution about compactness is complete when it identifies the space and topology, states the relevant definition or construction, checks all hypotheses, performs the required open-set, cover, path, or invariant test, and explains why the conclusion is preserved.
+> [!thm] Closed Subset Compact {#thm:topology-closed-subset-compact}
+> A closed subset of a compact space is compact.
 > [!proof]
-> The space and topology fix the object. The definition or construction supplies the legal test. Hypothesis checks prevent importing stronger metric, Hausdorff, compactness, or path assumptions. The final verification shows that the conclusion follows from the topology actually present.
+> Add the open complement to a cover of the closed subset and use compactness of the whole space.
 
-> [!example] Finite Space Compact {#ex:finite-space-compact}
-> **Problem.** Prove every finite topological space is compact.
-> **Setup.** Use any open cover.
-> **Steps.**
-> 1. List the finitely many points.
-> 2. Choose one cover set containing each point.
-> 3. The chosen finite subcollection covers the space.
-> **Answer.** Every finite topological space is compact.
-> **Check.** No metric language was used.
+> [!thm] Compact Image {#thm:topology-compact-image}
+> Continuous images of compact spaces are compact.
+> [!proof]
+> Pull the cover back, choose finitely many upstairs, then push the selected cover members down.
 
-> [!example] Continuous Image Compact {#ex:continuous-image-compact}
-> **Problem.** Prove the continuous image of a compact space is compact.
-> **Setup.** Pull back an open cover of the image.
+> [!thm] Compact Subset Hausdorff Closed {#thm:topology-compact-hausdorff-closed}
+> Compact subsets of Hausdorff spaces are closed.
+> [!proof]
+> Separate an outside point from each compact-set point and use finite extraction.
+
+> [!thm] Finite Product Compact {#thm:topology-finite-product-compact}
+> Finite products of compact spaces are compact.
+> [!proof]
+> Use the tube lemma for two factors and induction.
+
+> [!thm] Chapter Verification Test {#thm:topology-compactness-test}
+> A solution in this chapter is complete only after it names the topology or construction, states the governing definition, checks all hypotheses, performs the relevant open-set, cover, path, quotient, product, metric, or invariant test, and explains why the conclusion follows in this setting.
+> [!proof]
+> The named topology fixes the legal open sets. The definition supplies the test. Hypothesis checks prevent importing stronger metric, Hausdorff, compactness, or path assumptions. The final verification connects the computed test to the claimed conclusion.
+
+### Worked Examples
+
+> [!example] Closed Subset Compact {#ex:closed-subset-compact}
+> **Problem.** Prove closed subsets of compact spaces are compact.
+> **Setup.** Use an arbitrary subspace-open cover.
 > **Steps.**
-> 1. Let `{V_a}` cover `f(X)`.
-> 2. Then `{f^{-1}(V_a)}` covers `X`.
-> 3. Compactness gives finitely many inverse images and hence finitely many `V_a`.
-> **Answer.** The image is compact.
-> **Check.** The finite subcover downstairs comes from compactness upstairs.
+> 1. Lift cover members to opens in `X`.
+> 2. Add `X-A`.
+> 3. Extract a finite cover of `X` and restrict back.
+> **Answer.** `A` is compact.
+> **Check.** This is open-cover proof craft.
+
+> [!example] Compact Hausdorff Homeomorphism {#ex:compact-hausdorff-homeomorphism}
+> **Problem.** Prove continuous bijection compact-to-Hausdorff is a homeomorphism.
+> **Setup.** Show it is closed.
+> **Steps.**
+> 1. Closed subsets of compact domain are compact.
+> 2. Their images are compact.
+> 3. Compact subsets of Hausdorff codomain are closed.
+> **Answer.** The inverse is continuous.
+> **Check.** This powers quotient recognition.
+
+> [!example] Noncompact Open Cover {#ex:noncompact-open-cover}
+> **Problem.** Show `(0,1)` is not compact.
+> **Setup.** Use `U_n=(1/n,1)`.
+> **Steps.**
+> 1. The sets cover `(0,1)`.
+> 2. A finite subfamily has largest `n`.
+> 3. It misses points near `0`.
+> **Answer.** No finite subcover exists.
+> **Check.** This is a real open-cover counterexample.
 
 ## Common Failure Mode
 
-The common failure is using closed-and-bounded outside Euclidean or metric contexts. Repair it by returning to the exact definition.
+The common failure is using a familiar theorem before its hypotheses have been checked. Repair it by naming the topology or construction, stating the exact theorem, and verifying each hypothesis before drawing the conclusion.
 
 ## Practice Directions
 
-- Verify a routine example directly from the definition.
-- Diagnose a near-miss where one hypothesis fails.
-- Build an example in a finite space or a familiar metric space.
-- Explain which theorem is legal and which stronger theorem would need more hypotheses.
+- Do the routine definition check first.
+- Then prove one theorem using only the chapter hypotheses.
+- Then build or diagnose a counterexample.
+- Finish with the synthesis exercise, where at least two chapters interact.
 
 ## Replies
 
-To the first objection: Closed and bounded is a theorem in `R^n`, not the definition.
+To the first objection: the familiar shortcut is valid only under its stated hypotheses.
 
-To the second objection: Selected covers cannot prove a statement quantified over all open covers.
+To the second objection: the stronger conclusion needs extra structure; topology keeps those requirements explicit.

@@ -1,7 +1,7 @@
 # Source Map
 
-- Clean-room source: `topology-repo-derived` §12.
-- Boundary source check: Hatcher Algebraic Topology, Munkres Part II, and Armstrong Basic Topology were checked for algebraic-topology scope.
-- Load-bearing topics: Remediated with integrated construction checks, point-set properties, compact/Hausdorff reasoning, homotopy and fundamental-group synthesis, and theorem-hypothesis auditing.
-- Use policy: boundary sources informed topic coverage and theorem scope only; chapter prose, examples, and exercises are repository-owned clean-room synthesis.
+- Clean-room source: `topology-repo-derived` section 1.
+- Boundary source check: Cross-chapter synthesis from Munkres, Hatcher, Armstrong, Morris, and Renzo topology lanes.
+- Load-bearing topics: definitions, theorem statements, proof sketches, worked examples, counterexamples, and exercise solutions for `12-topology-synthesis`.
+- Use policy: boundary sources informed topic coverage, sequencing, and theorem scope only; prose, examples, and exercises are repository-owned clean-room synthesis.
 - Rights status: repository-owned synthesis; no restricted prose copied.

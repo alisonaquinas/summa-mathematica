@@ -1,26 +1,38 @@
 [
   {
-    "id": "ex:two-intervals-separated",
-    "problem": "Show `[0,1] union [2,3]` is disconnected as a subspace of `R`.",
-    "setup": "Use relatively open pieces.",
+    "id": "ex:connected-image",
+    "problem": "Prove continuous images preserve connectedness.",
+    "setup": "Assume a separation of the image.",
     "steps": [
-      "Let `X=[0,1] union [2,3]`.",
-      "`[0,1]=(-1,1.5) cap X` and `[2,3]=(1.5,4) cap X`.",
-      "They are disjoint, nonempty, open in `X`, and cover `X`."
+      "Pull the separated pieces back.",
+      "The preimages are nonempty disjoint open sets.",
+      "They cover the domain."
     ],
-    "answer": "`X` is disconnected.",
-    "check": "The opens are subspace opens."
+    "answer": "This contradicts connectedness.",
+    "check": "This is an invariant proof."
   },
   {
-    "id": "ex:path-implies-connected",
-    "problem": "Prove a path-connected space is connected.",
-    "setup": "Use images of paths from a fixed basepoint.",
+    "id": "ex:interval-connected-test",
+    "problem": "Show `(0,1) union (1,2)` is disconnected.",
+    "setup": "Use subspace opens.",
     "steps": [
-      "Pick `x0`.",
-      "For any `x`, a path from `x0` to `x` has connected image.",
-      "These connected images share `x0` and their union is the whole space."
+      "The two intervals are open in the subspace.",
+      "They are disjoint and nonempty.",
+      "They cover the subspace."
     ],
-    "answer": "The space is connected.",
-    "check": "The proof does not claim every connected space has paths."
+    "answer": "The space is disconnected.",
+    "check": "The missing point creates the split."
+  },
+  {
+    "id": "ex:union-with-common-point",
+    "problem": "Show a union of connected subspaces sharing one point is connected.",
+    "setup": "Use contradiction.",
+    "steps": [
+      "Put the common point in one side of a supposed separation.",
+      "Each connected subspace must lie wholly on that side.",
+      "The other side is empty."
+    ],
+    "answer": "The union is connected.",
+    "check": "This proves many glued examples."
   }
 ]

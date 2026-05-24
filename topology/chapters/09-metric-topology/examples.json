@@ -1,26 +1,38 @@
 [
   {
-    "id": "ex:discrete-metric",
-    "problem": "Show the discrete metric generates the discrete topology.",
-    "setup": "Use `d(x,y)=0` if `x=y` and `1` otherwise.",
+    "id": "ex:balls-basis",
+    "problem": "Prove metric balls form a basis.",
+    "setup": "Use triangle inequality.",
     "steps": [
-      "For each `x`, `B(x,1/2)={x}`.",
-      "Every subset is a union of singleton balls.",
-      "Therefore every subset is open."
+      "Balls cover.",
+      "At a point in an overlap, measure remaining room to both boundaries.",
+      "Choose a smaller radius."
     ],
-    "answer": "The metric topology is discrete.",
-    "check": "Singleton balls form a basis."
+    "answer": "Balls form a basis.",
+    "check": "Metric data becomes topology."
   },
   {
-    "id": "ex:usual-ball-open",
-    "problem": "Prove `(a,b)` is open in the usual metric on `R`.",
-    "setup": "Find a ball around each point.",
+    "id": "ex:bounded-equivalent-metric",
+    "problem": "Show `min(d,1)` is topologically equivalent to `d`.",
+    "setup": "Compare small balls.",
     "steps": [
-      "Let `x in (a,b)`.",
-      "Choose `r=min(x-a,b-x)/2`.",
-      "Then `B(x,r) subset (a,b)`."
+      "For radii below `1`, balls agree.",
+      "Every open set is locally small-ball open.",
+      "Both topologies contain the other."
     ],
-    "answer": "The interval is open.",
-    "check": "The radius depends on distance to the boundary."
+    "answer": "The metrics are equivalent.",
+    "check": "Boundedness is not topological."
+  },
+  {
+    "id": "ex:product-max-metric",
+    "problem": "Show max metric on `X x Y` gives product topology.",
+    "setup": "Compare balls and rectangles.",
+    "steps": [
+      "A max ball is a product of coordinate balls.",
+      "Every product-basic neighborhood contains a smaller max ball.",
+      "The local bases agree."
+    ],
+    "answer": "The max metric generates product topology.",
+    "check": "This links metric and product chapters."
   }
 ]

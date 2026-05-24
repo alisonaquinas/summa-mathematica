@@ -2,119 +2,165 @@
 title: Fundamental Group
 status: tested
 sources:
-  - topology-repo-derived §11
+  - topology-repo-derived section 1
 kg_deps:
   def:topology-fundamental-group: []
   def:topology-based-loop:
     - def:topology-fundamental-group
-  def:topology-fundamental-group:
-    - def:topology-fundamental-group
-  def:topology-simply-connected:
+  def:topology-loop-concatenation:
     - def:topology-fundamental-group
   def:topology-covering-map:
     - def:topology-fundamental-group
-  thm:topology-fundamental-group-test:
+  def:topology-van-kampen:
+    - def:topology-fundamental-group
+  thm:topology-fundamental-group-laws:
     - def:topology-fundamental-group
     - def:topology-based-loop
-    - def:topology-fundamental-group
-    - def:topology-simply-connected
+    - def:topology-loop-concatenation
     - def:topology-covering-map
+    - def:topology-van-kampen
+  thm:topology-circle-fundamental-group:
+    - def:topology-fundamental-group
+    - def:topology-based-loop
+    - def:topology-loop-concatenation
+    - def:topology-covering-map
+    - def:topology-van-kampen
+  thm:topology-basepoint-change:
+    - def:topology-fundamental-group
+    - def:topology-based-loop
+    - def:topology-loop-concatenation
+    - def:topology-covering-map
+    - def:topology-van-kampen
+  thm:topology-van-kampen-wedge:
+    - def:topology-fundamental-group
+    - def:topology-based-loop
+    - def:topology-loop-concatenation
+    - def:topology-covering-map
+    - def:topology-van-kampen
 exports:
   - def:topology-fundamental-group
   - def:topology-based-loop
-  - def:topology-fundamental-group
-  - def:topology-simply-connected
+  - def:topology-loop-concatenation
   - def:topology-covering-map
+  - def:topology-van-kampen
+  - thm:topology-fundamental-group-laws
+  - thm:topology-circle-fundamental-group
+  - thm:topology-basepoint-change
+  - thm:topology-van-kampen-wedge
   - thm:topology-fundamental-group-test
----
 
+---
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How do loops based at one point become a group that detects holes?
+How do based loops form a computable algebraic invariant of a space?
 
 ## Objections
 
-One objection says the fundamental group is just the set of loops.
+One objection says loop concatenation is strictly associative as written.
 
-Another objection says the basepoint is cosmetic.
+Another objection says naming `pi_1(S^1)=Z` is enough computation.
 
 ## On The Contrary
 
-The fundamental group uses path-homotopy classes of based loops.
+The fundamental group uses path-homotopy classes. Computations need covering, retract, or van Kampen arguments.
 
 ## Main Answer
 
 > [!def] Fundamental Group {#def:topology-fundamental-group}
-> Fundamental group are treated here through explicit data, allowed tests, and verification obligations.
+> `pi_1(X,x0)` is the group of path-homotopy classes of loops based at `x0`.
 
 > [!def] Based Loop {#def:topology-based-loop}
-> A based loop in `X` at `x0` is a continuous path `alpha:[0,1]->X` with `alpha(0)=alpha(1)=x0`.
+> A path `alpha:I->X` with `alpha(0)=alpha(1)=x0`.
 
-> [!def] Fundamental Group {#def:topology-fundamental-group}
-> `pi_1(X,x0)` is the set of path-homotopy classes of based loops at `x0`, with multiplication by concatenation.
-
-> [!def] Simply Connected {#def:topology-simply-connected}
-> A space is simply connected when it is path-connected and has trivial fundamental group.
+> [!def] Loop Concatenation {#def:topology-loop-concatenation}
+> `alpha*beta` runs `alpha` first and `beta` second.
 
 > [!def] Covering Map {#def:topology-covering-map}
-> A covering map `p:E->B` evenly covers neighborhoods in `B` by disjoint open slices in `E`.
+> A map locally looking like disjoint sheets over evenly covered neighborhoods.
 
-The working discipline in this chapter is to state the topology before applying a theorem.
+> [!def] Van Kampen Context {#def:topology-van-kampen}
+> A theorem computing `pi_1` from suitable open pieces and their intersection.
 
-The group operation is concatenation of loop classes.
+The basepoint matters because loops concatenate at a point. In path-connected spaces different basepoints give isomorphic groups, but the isomorphism depends on a chosen path and changes by conjugation.
 
-The basepoint matters; path-connectedness lets basepoints be compared after choosing a path.
+The group law lives on homotopy classes. Raw concatenation is associative only up to reparametrization homotopy. The constant loop is identity; the reversed loop is inverse.
 
-Landmark computations include `pi_1(R^n)=0`, `pi_1(S^1)=Z`, and free groups for wedges of circles.
+For `S^1`, lift loops through `p:R->S^1`, `p(t)=exp(2 pi i t)`. A based loop lifts from `0` to an integer endpoint. That integer is winding number, invariant under based homotopy, and every integer occurs. Thus `pi_1(S^1)=Z`. Deformation retracts then give `pi_1(R^2-{0})=Z`; van Kampen gives the wedge of `n` circles free group `F_n`.
 
-### Working Method
+### Theorem Tools
 
-1. Choose the basepoint.
-2. Describe based loops and path homotopies.
-3. Use concatenation on classes.
-4. Check path-connectedness before suppressing basepoint choices.
-5. Compute by deformation retracts, covering spaces, or van Kampen when legal.
-
-> [!thm] Fundamental Group Test {#thm:topology-fundamental-group-test}
-> A solution about fundamental group is complete when it identifies the space and topology, states the relevant definition or construction, checks all hypotheses, performs the required open-set, cover, path, or invariant test, and explains why the conclusion is preserved.
+> [!thm] Fundamental Group Laws {#thm:topology-fundamental-group-laws}
+> Loop concatenation gives a group on path-homotopy classes.
 > [!proof]
-> The space and topology fix the object. The definition or construction supplies the legal test. Hypothesis checks prevent importing stronger metric, Hausdorff, compactness, or path assumptions. The final verification shows that the conclusion follows from the topology actually present.
+> Associativity, identity, and inverse laws hold by endpoint-fixed reparametrization homotopies.
 
-> [!example] Constant Loop Identity {#ex:constant-loop-identity}
-> **Problem.** Explain why the constant loop is the identity in `pi_1(X,x0)`.
-> **Setup.** Use concatenation and path homotopy classes.
-> **Steps.**
-> 1. Concatenating with the constant loop changes only speed.
-> 2. A reparameterization homotopy fixes endpoints.
-> 3. The class is unchanged.
-> **Answer.** The constant-loop class is the identity.
-> **Check.** This is about classes, not literal parametrized equality.
+> [!thm] Circle Fundamental Group {#thm:topology-circle-fundamental-group}
+> `pi_1(S^1,1)` is isomorphic to `Z` by winding number.
+> [!proof]
+> Lift loops to `R`; endpoint integer classifies based homotopy classes.
 
-> [!example] Circle Generator {#ex:circle-generator}
-> **Problem.** State what the generator of `pi_1(S^1,1)` represents.
-> **Setup.** Use winding once around the circle.
+> [!thm] Basepoint Change {#thm:topology-basepoint-change}
+> A path between basepoints in a path-connected space gives an isomorphism of fundamental groups.
+> [!proof]
+> Conjugate loops by the path and its reverse.
+
+> [!thm] Wedge Of Circles {#thm:topology-van-kampen-wedge}
+> The wedge of `n` circles has fundamental group the free group on `n` generators.
+> [!proof]
+> Apply van Kampen inductively to circle neighborhoods with contractible overlap.
+
+> [!thm] Chapter Verification Test {#thm:topology-fundamental-group-test}
+> A solution in this chapter is complete only after it names the topology or construction, states the governing definition, checks all hypotheses, performs the relevant open-set, cover, path, quotient, product, metric, or invariant test, and explains why the conclusion follows in this setting.
+> [!proof]
+> The named topology fixes the legal open sets. The definition supplies the test. Hypothesis checks prevent importing stronger metric, Hausdorff, compactness, or path assumptions. The final verification connects the computed test to the claimed conclusion.
+
+### Worked Examples
+
+> [!example] Circle Pi One {#ex:circle-pi-one}
+> **Problem.** Compute `pi_1(S^1,1)`.
+> **Setup.** Use the exponential covering.
 > **Steps.**
-> 1. A counterclockwise loop represents `1 in Z`.
-> 2. A clockwise loop represents `-1`.
-> 3. Concatenation adds winding numbers.
-> **Answer.** `pi_1(S^1,1)` is recorded by winding number.
-> **Check.** The computation uses based loop classes.
+> 1. Lift based loops to paths starting at `0`.
+> 2. The endpoint is an integer.
+> 3. Endpoint gives winding number and every integer occurs.
+> **Answer.** `pi_1(S^1,1) cong Z`.
+> **Check.** This is the standard first computation.
+
+> [!example] Punctured Plane Pi One {#ex:punctured-plane-pi-one}
+> **Problem.** Compute `pi_1(R^2-{0})`.
+> **Setup.** Use radial deformation retract.
+> **Steps.**
+> 1. Retract to `S^1`.
+> 2. Deformation retracts preserve `pi_1`.
+> 3. `pi_1(S^1)=Z`.
+> **Answer.** `pi_1(R^2-{0}) cong Z`.
+> **Check.** The generator winds once around the hole.
+
+> [!example] Wedge Two Circles {#ex:wedge-two-circles}
+> **Problem.** Compute `pi_1(S^1 vee S^1)`.
+> **Setup.** Use van Kampen.
+> **Steps.**
+> 1. Each circle contributes one generator.
+> 2. The overlap is contractible.
+> 3. The result is the free product of two copies of `Z`.
+> **Answer.** The group is `F_2`.
+> **Check.** It is nonabelian.
 
 ## Common Failure Mode
 
-The common failure is ignoring basepoints or treating raw loops as group elements. Repair it by returning to the exact definition.
+The common failure is using a familiar theorem before its hypotheses have been checked. Repair it by naming the topology or construction, stating the exact theorem, and verifying each hypothesis before drawing the conclusion.
 
 ## Practice Directions
 
-- Verify a routine example directly from the definition.
-- Diagnose a near-miss where one hypothesis fails.
-- Build an example in a finite space or a familiar metric space.
-- Explain which theorem is legal and which stronger theorem would need more hypotheses.
+- Do the routine definition check first.
+- Then prove one theorem using only the chapter hypotheses.
+- Then build or diagnose a counterexample.
+- Finish with the synthesis exercise, where at least two chapters interact.
 
 ## Replies
 
-To the first objection: Loops must be identified by path homotopy to make the group law robust.
+To the first objection: the familiar shortcut is valid only under its stated hypotheses.
 
-To the second objection: Basepoints can be moved in path-connected spaces, but only through a chosen path.
+To the second objection: the stronger conclusion needs extra structure; topology keeps those requirements explicit.

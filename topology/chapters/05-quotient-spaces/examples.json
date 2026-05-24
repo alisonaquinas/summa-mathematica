@@ -1,26 +1,38 @@
 [
   {
-    "id": "ex:interval-circle-quotient",
-    "problem": "Explain why identifying `0` and `1` in `[0,1]` gives circle-like neighborhoods at the glued point.",
-    "setup": "Use the quotient map from the interval.",
+    "id": "ex:quotient-circle",
+    "problem": "Prove `[0,1]/{0~1}` is homeomorphic to `S^1`.",
+    "setup": "Use `h(t)=exp(2 pi i t)`.",
     "steps": [
-      "The glued point has inverse image `{0,1}`.",
-      "A neighborhood pulls back to a set containing neighborhoods of both endpoints.",
-      "Thus the two interval ends become adjacent."
+      "`h` is continuous and constant on the endpoint class.",
+      "It induces continuous `g([t])=h(t)`.",
+      "`g` is bijective from compact to Hausdorff."
     ],
-    "answer": "The quotient topology forces neighborhoods to wrap across the identified endpoints.",
-    "check": "The full inverse image is used."
+    "answer": "The quotient is a circle.",
+    "check": "Representative independence and compact-Hausdorff are both used."
   },
   {
-    "id": "ex:quotient-map-test",
-    "problem": "Let `q:X->Y` be quotient and `h:Y->Z`. Give the continuity test for `h`.",
-    "setup": "Use the quotient universal property.",
+    "id": "ex:saturated-interval",
+    "problem": "For endpoint gluing, decide whether `(0,1/2)` is saturated.",
+    "setup": "Only the endpoint fiber has two points.",
     "steps": [
-      "Assume `h o q` is continuous.",
-      "Then `q^{-1}(h^{-1}(W))` is open for each open `W` in `Z`.",
-      "By quotientness, `h^{-1}(W)` is open in `Y`."
+      "No endpoint is included.",
+      "Every included point has singleton fiber.",
+      "Thus every included class is whole."
     ],
-    "answer": "`h` is continuous exactly when `h o q` is continuous.",
-    "check": "Surjectivity and quotient topology are essential."
+    "answer": "It is saturated.",
+    "check": "A set containing `0` but not `1` would fail."
+  },
+  {
+    "id": "ex:projective-line",
+    "problem": "Identify `RP^1`.",
+    "setup": "Use `z |-> z^2` on `S^1`.",
+    "steps": [
+      "Antipodal points have the same square.",
+      "The map factors through `RP^1`.",
+      "The induced compact-to-Hausdorff bijection is a homeomorphism."
+    ],
+    "answer": "`RP^1` is homeomorphic to `S^1`.",
+    "check": "A quotient can be familiar."
   }
 ]

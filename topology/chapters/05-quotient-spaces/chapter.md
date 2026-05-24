@@ -2,112 +2,153 @@
 title: Quotient Spaces
 status: tested
 sources:
-  - topology-repo-derived §5
+  - topology-repo-derived section 1
 kg_deps:
   def:topology-quotient-spaces: []
   def:topology-quotient-map:
     - def:topology-quotient-spaces
-  def:topology-quotient-topology:
-    - def:topology-quotient-spaces
   def:topology-saturated-set:
     - def:topology-quotient-spaces
-  thm:topology-quotient-spaces-test:
+  def:topology-identification-space:
+    - def:topology-quotient-spaces
+  def:topology-orbit-space:
+    - def:topology-quotient-spaces
+  thm:topology-quotient-universal-property:
     - def:topology-quotient-spaces
     - def:topology-quotient-map
-    - def:topology-quotient-topology
     - def:topology-saturated-set
+    - def:topology-identification-space
+    - def:topology-orbit-space
+  thm:topology-compact-hausdorff-quotient:
+    - def:topology-quotient-spaces
+    - def:topology-quotient-map
+    - def:topology-saturated-set
+    - def:topology-identification-space
+    - def:topology-orbit-space
+  thm:topology-quotient-map-caveat:
+    - def:topology-quotient-spaces
+    - def:topology-quotient-map
+    - def:topology-saturated-set
+    - def:topology-identification-space
+    - def:topology-orbit-space
 exports:
   - def:topology-quotient-spaces
   - def:topology-quotient-map
-  - def:topology-quotient-topology
   - def:topology-saturated-set
+  - def:topology-identification-space
+  - def:topology-orbit-space
+  - thm:topology-quotient-universal-property
+  - thm:topology-compact-hausdorff-quotient
+  - thm:topology-quotient-map-caveat
   - thm:topology-quotient-spaces-test
----
 
+---
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How does a quotient topology record the result of identifying points without guessing which sets are open?
+How does topology change when points are identified?
 
 ## Objections
 
-One objection says a quotient space is just a set of equivalence classes.
+One objection says a quotient is only a set of equivalence classes.
 
-Another objection says a subset of the quotient should be open whenever its pieces looked open before identification.
+Another objection says quotient maps should always be open or closed.
 
 ## On The Contrary
 
-A set downstairs is open exactly when its full inverse image upstairs is open.
+The quotient topology is the final topology for the projection: downstairs opens are exactly those with open saturated preimage upstairs.
 
 ## Main Answer
 
 > [!def] Quotient Spaces {#def:topology-quotient-spaces}
-> Quotient spaces are treated here through explicit data, allowed tests, and verification obligations.
+> Quotient spaces identify points and topologize equivalence classes through the projection map.
 
 > [!def] Quotient Map {#def:topology-quotient-map}
-> A surjective map `q:X->Y` is a quotient map when `U` is open in `Y` exactly when `q^{-1}(U)` is open in `X`.
-
-> [!def] Quotient Topology {#def:topology-quotient-topology}
-> Given an equivalence relation on `X`, the quotient topology on `X/~` is induced by the projection `q:X->X/~`.
+> A surjection `q:X->Q` is quotient when `V subset Q` is open iff `q^{-1}(V)` is open in `X`.
 
 > [!def] Saturated Set {#def:topology-saturated-set}
-> A saturated subset is a union of whole equivalence classes, equivalently `A=q^{-1}(q(A))`.
+> A saturated subset is a union of whole equivalence classes.
 
-The working discipline in this chapter is to state the topology before applying a theorem.
+> [!def] Identification Space {#def:topology-identification-space}
+> An identification space is a quotient formed by gluing specified points or subsets.
 
-A quotient topology is not checked one representative at a time.
+> [!def] Orbit Space {#def:topology-orbit-space}
+> `X/G` is the quotient whose classes are group orbits.
 
-The universal property says `h:X/~->Z` is continuous exactly when `h o q:X->Z` is continuous.
+A quotient has set data and topology data. The set `X/~` alone does not determine the open sets until the quotient rule is imposed. Only saturated subsets upstairs correspond directly to subsets downstairs.
 
-Examples include gluing interval endpoints, identifying square edges, and collapsing a subspace to a point.
+Endpoint gluing is the template. The map `h(t)=exp(2 pi i t)` on `[0,1]` is continuous and has `h(0)=h(1)`, so it factors through `[0,1]/{0~1}`. The induced map to `S^1` is bijective; compact-Hausdorff then makes it a homeomorphism.
 
-### Working Method
+Surface examples use the same checks: square edge identifications give a torus, a reversed pair gives a Mobius strip, and antipodal points on `S^n` give projective space. Always check representative independence before applying the universal property.
 
-1. State the equivalence relation or surjection.
-2. Identify saturated subsets.
-3. Pull proposed opens back along `q`.
-4. Use the universal property for maps out.
-5. Check representative independence.
+### Theorem Tools
 
-> [!thm] Quotient Spaces Test {#thm:topology-quotient-spaces-test}
-> A solution about quotient spaces is complete when it identifies the space and topology, states the relevant definition or construction, checks all hypotheses, performs the required open-set, cover, path, or invariant test, and explains why the conclusion is preserved.
+> [!thm] Quotient Universal Property {#thm:topology-quotient-universal-property}
+> If `q:X->Q` is quotient and `h:X->Y` is continuous and constant on fibers, then a unique continuous `g:Q->Y` satisfies `g o q=h`.
 > [!proof]
-> The space and topology fix the object. The definition or construction supplies the legal test. Hypothesis checks prevent importing stronger metric, Hausdorff, compactness, or path assumptions. The final verification shows that the conclusion follows from the topology actually present.
+> Define `g(q(x))=h(x)`. Fiber-constancy gives well-definedness; quotient topology gives continuity.
 
-> [!example] Interval Circle Quotient {#ex:interval-circle-quotient}
-> **Problem.** Explain why identifying `0` and `1` in `[0,1]` gives circle-like neighborhoods at the glued point.
-> **Setup.** Use the quotient map from the interval.
-> **Steps.**
-> 1. The glued point has inverse image `{0,1}`.
-> 2. A neighborhood pulls back to a set containing neighborhoods of both endpoints.
-> 3. Thus the two interval ends become adjacent.
-> **Answer.** The quotient topology forces neighborhoods to wrap across the identified endpoints.
-> **Check.** The full inverse image is used.
+> [!thm] Compact Hausdorff Recognition {#thm:topology-compact-hausdorff-quotient}
+> A continuous bijection from compact to Hausdorff is a homeomorphism.
+> [!proof]
+> Closed subsets of compact spaces are compact; compact subsets of Hausdorff spaces are closed.
 
-> [!example] Quotient Map Test {#ex:quotient-map-test}
-> **Problem.** Let `q:X->Y` be quotient and `h:Y->Z`. Give the continuity test for `h`.
-> **Setup.** Use the quotient universal property.
+> [!thm] Quotient Map Caveat {#thm:topology-quotient-map-caveat}
+> Quotient maps need not be open or closed without extra hypotheses.
+> [!proof]
+> The quotient definition tests full preimages of downstairs sets, not images of arbitrary upstairs sets.
+
+> [!thm] Chapter Verification Test {#thm:topology-quotient-spaces-test}
+> A solution in this chapter is complete only after it names the topology or construction, states the governing definition, checks all hypotheses, performs the relevant open-set, cover, path, quotient, product, metric, or invariant test, and explains why the conclusion follows in this setting.
+> [!proof]
+> The named topology fixes the legal open sets. The definition supplies the test. Hypothesis checks prevent importing stronger metric, Hausdorff, compactness, or path assumptions. The final verification connects the computed test to the claimed conclusion.
+
+### Worked Examples
+
+> [!example] Quotient Circle {#ex:quotient-circle}
+> **Problem.** Prove `[0,1]/{0~1}` is homeomorphic to `S^1`.
+> **Setup.** Use `h(t)=exp(2 pi i t)`.
 > **Steps.**
-> 1. Assume `h o q` is continuous.
-> 2. Then `q^{-1}(h^{-1}(W))` is open for each open `W` in `Z`.
-> 3. By quotientness, `h^{-1}(W)` is open in `Y`.
-> **Answer.** `h` is continuous exactly when `h o q` is continuous.
-> **Check.** Surjectivity and quotient topology are essential.
+> 1. `h` is continuous and constant on the endpoint class.
+> 2. It induces continuous `g([t])=h(t)`.
+> 3. `g` is bijective from compact to Hausdorff.
+> **Answer.** The quotient is a circle.
+> **Check.** Representative independence and compact-Hausdorff are both used.
+
+> [!example] Saturated Interval {#ex:saturated-interval}
+> **Problem.** For endpoint gluing, decide whether `(0,1/2)` is saturated.
+> **Setup.** Only the endpoint fiber has two points.
+> **Steps.**
+> 1. No endpoint is included.
+> 2. Every included point has singleton fiber.
+> 3. Thus every included class is whole.
+> **Answer.** It is saturated.
+> **Check.** A set containing `0` but not `1` would fail.
+
+> [!example] Projective Line {#ex:projective-line}
+> **Problem.** Identify `RP^1`.
+> **Setup.** Use `z |-> z^2` on `S^1`.
+> **Steps.**
+> 1. Antipodal points have the same square.
+> 2. The map factors through `RP^1`.
+> 3. The induced compact-to-Hausdorff bijection is a homeomorphism.
+> **Answer.** `RP^1` is homeomorphic to `S^1`.
+> **Check.** A quotient can be familiar.
 
 ## Common Failure Mode
 
-The common failure is checking only representatives instead of whole saturated sets. Repair it by returning to the exact definition.
+The common failure is using a familiar theorem before its hypotheses have been checked. Repair it by naming the topology or construction, stating the exact theorem, and verifying each hypothesis before drawing the conclusion.
 
 ## Practice Directions
 
-- Verify a routine example directly from the definition.
-- Diagnose a near-miss where one hypothesis fails.
-- Build an example in a finite space or a familiar metric space.
-- Explain which theorem is legal and which stronger theorem would need more hypotheses.
+- Do the routine definition check first.
+- Then prove one theorem using only the chapter hypotheses.
+- Then build or diagnose a counterexample.
+- Finish with the synthesis exercise, where at least two chapters interact.
 
 ## Replies
 
-To the first objection: Equivalence classes give the set, but quotient topology gives the open sets.
+To the first objection: the familiar shortcut is valid only under its stated hypotheses.
 
-To the second objection: Local pieces must be saturated and must pass the inverse-image test.
+To the second objection: the stronger conclusion needs extra structure; topology keeps those requirements explicit.

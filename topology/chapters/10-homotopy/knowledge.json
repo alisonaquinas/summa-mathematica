@@ -3,12 +3,10 @@
   "definitions": [
     {
       "id": "def:topology-homotopy",
-      "deps": [
-        "def:topology-homotopy"
-      ]
+      "deps": []
     },
     {
-      "id": "def:topology-homotopy",
+      "id": "def:topology-homotopy-relative",
       "deps": [
         "def:topology-homotopy"
       ]
@@ -20,7 +18,7 @@
       ]
     },
     {
-      "id": "def:topology-homotopy-equivalence",
+      "id": "def:topology-retraction",
       "deps": [
         "def:topology-homotopy"
       ]
@@ -30,26 +28,63 @@
       "deps": [
         "def:topology-homotopy"
       ]
+    },
+    {
+      "id": "def:topology-homotopy-equivalence",
+      "deps": [
+        "def:topology-homotopy"
+      ]
     }
   ],
   "theorems": [
     {
-      "id": "thm:topology-homotopy-test",
+      "id": "thm:topology-homotopy-equivalence-relation",
       "deps": [
         "def:topology-homotopy",
-        "def:topology-homotopy",
+        "def:topology-homotopy-relative",
         "def:topology-path-homotopy",
-        "def:topology-homotopy-equivalence",
-        "def:topology-deformation-retract"
+        "def:topology-retraction",
+        "def:topology-deformation-retract",
+        "def:topology-homotopy-equivalence"
       ]
+    },
+    {
+      "id": "thm:topology-deformation-retract-homotopy-equivalence",
+      "deps": [
+        "def:topology-homotopy",
+        "def:topology-homotopy-relative",
+        "def:topology-path-homotopy",
+        "def:topology-retraction",
+        "def:topology-deformation-retract",
+        "def:topology-homotopy-equivalence"
+      ]
+    },
+    {
+      "id": "thm:topology-homotopy-invariance",
+      "deps": [
+        "def:topology-homotopy",
+        "def:topology-homotopy-relative",
+        "def:topology-path-homotopy",
+        "def:topology-retraction",
+        "def:topology-deformation-retract",
+        "def:topology-homotopy-equivalence"
+      ]
+    },
+    {
+      "id": "thm:topology-homotopy-test",
+      "deps": []
     }
   ],
   "exports": [
     "def:topology-homotopy",
-    "def:topology-homotopy",
+    "def:topology-homotopy-relative",
     "def:topology-path-homotopy",
-    "def:topology-homotopy-equivalence",
+    "def:topology-retraction",
     "def:topology-deformation-retract",
+    "def:topology-homotopy-equivalence",
+    "thm:topology-homotopy-equivalence-relation",
+    "thm:topology-deformation-retract-homotopy-equivalence",
+    "thm:topology-homotopy-invariance",
     "thm:topology-homotopy-test"
   ]
 }

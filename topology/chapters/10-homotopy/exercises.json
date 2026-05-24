@@ -2,65 +2,70 @@
   "exercises": [
     {
       "type": "definition-check",
-      "anchor": "exr:topology-homotopy-routine",
+      "anchor": "exr:topology-homotopy-1",
       "difficulty": "routine",
-      "originality_signature": "topology-10-homotopy-routine-clean-room",
-      "solution_anchor": "sol:topology-homotopy-routine"
+      "prompt": "State checks for a homotopy `H:X x I->Y` from `f` to `g`.",
+      "originality_signature": "topology-10-homotopy-1-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-homotopy-1"
     },
     {
-      "type": "conceptual-explanation",
-      "anchor": "exr:topology-homotopy-concept",
+      "type": "relative",
+      "anchor": "exr:topology-homotopy-2",
       "difficulty": "medium",
-      "originality_signature": "topology-10-homotopy-concept-clean-room",
-      "solution_anchor": "sol:topology-homotopy-concept"
+      "prompt": "Why must path homotopy fix endpoints for `pi_1`?",
+      "originality_signature": "topology-10-homotopy-2-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-homotopy-2"
     },
     {
-      "type": "proof",
-      "anchor": "exr:topology-homotopy-proof",
+      "type": "deformation",
+      "anchor": "exr:topology-homotopy-3",
       "difficulty": "medium",
-      "originality_signature": "topology-10-homotopy-proof-clean-room",
-      "solution_anchor": "sol:topology-homotopy-proof"
+      "prompt": "Deformation retract an annulus onto its core circle.",
+      "originality_signature": "topology-10-homotopy-3-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-homotopy-3"
+    },
+    {
+      "type": "counterexample",
+      "anchor": "exr:topology-homotopy-4",
+      "difficulty": "medium",
+      "prompt": "Why can straight-line homotopy fail in `S^1`?",
+      "originality_signature": "topology-10-homotopy-4-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-homotopy-4"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:topology-homotopy-synthesis",
+      "anchor": "exr:topology-homotopy-5",
       "difficulty": "challenge",
-      "originality_signature": "topology-10-homotopy-synthesis-clean-room",
-      "solution_anchor": "sol:topology-homotopy-synthesis"
-    },
-    {
-      "type": "error-diagnosis",
-      "anchor": "exr:topology-homotopy-diagnosis",
-      "difficulty": "medium",
-      "originality_signature": "topology-10-homotopy-diagnosis-clean-room",
-      "solution_anchor": "sol:topology-homotopy-diagnosis"
+      "prompt": "Find the homotopy type of `R^3` minus the `z`-axis.",
+      "originality_signature": "topology-10-homotopy-5-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-homotopy-5"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:topology-homotopy-routine",
-      "exercise_anchor": "exr:topology-homotopy-routine",
-      "solution": "Use `def:topology-homotopy` and `thm:topology-homotopy-test`: identify the topology and hypotheses, perform the definition-check task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-homotopy-1",
+      "exercise_anchor": "exr:topology-homotopy-1",
+      "solution": "Check product continuity and endpoint values; for relative homotopy also check fixed points stay fixed."
     },
     {
-      "anchor": "sol:topology-homotopy-concept",
-      "exercise_anchor": "exr:topology-homotopy-concept",
-      "solution": "Use `def:topology-homotopy` and `thm:topology-homotopy-test`: identify the topology and hypotheses, perform the conceptual-explanation task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-homotopy-2",
+      "exercise_anchor": "exr:topology-homotopy-2",
+      "solution": "Loops must remain based at the same point for concatenation to be well-defined."
     },
     {
-      "anchor": "sol:topology-homotopy-proof",
-      "exercise_anchor": "exr:topology-homotopy-proof",
-      "solution": "Use `def:topology-homotopy` and `thm:topology-homotopy-test`: identify the topology and hypotheses, perform the proof task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-homotopy-3",
+      "exercise_anchor": "exr:topology-homotopy-3",
+      "solution": "Use radial normalization while keeping radius within the annulus."
     },
     {
-      "anchor": "sol:topology-homotopy-synthesis",
-      "exercise_anchor": "exr:topology-homotopy-synthesis",
-      "solution": "Use `def:topology-homotopy` and `thm:topology-homotopy-test`: identify the topology and hypotheses, perform the synthesis task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-homotopy-4",
+      "exercise_anchor": "exr:topology-homotopy-4",
+      "solution": "Interpolating antipodal points leaves the circle and may pass through `0`."
     },
     {
-      "anchor": "sol:topology-homotopy-diagnosis",
-      "exercise_anchor": "exr:topology-homotopy-diagnosis",
-      "solution": "Use `def:topology-homotopy` and `thm:topology-homotopy-test`: identify the topology and hypotheses, perform the error-diagnosis task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-homotopy-5",
+      "exercise_anchor": "exr:topology-homotopy-5",
+      "solution": "It deformation retracts onto a circle around the axis, so it has homotopy type `S^1`."
     }
   ]
 }

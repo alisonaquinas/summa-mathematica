@@ -1,15 +1,22 @@
 # Metric Topology Outline
 
-- Question: How does a metric generate a topology, and which facts still depend on metric structure?
+- Question: What topological information comes from a metric, and what metric information is extra?
 - Primary anchor: `def:topology-metric-topology`
 - Definitions:
-  - `def:topology-metric`
-  - `def:topology-open-ball`
   - `def:topology-metric-topology`
-  - `def:topology-complete-metric-space`
-- Theorem/test anchor: `thm:topology-metric-topology-test`
+  - `def:topology-open-ball`
+  - `def:topology-metrizable`
+  - `def:topology-equivalent-metrics`
+  - `def:topology-product-metric`
+- Theorem/proof anchors:
+  - `thm:topology-balls-basis`
+  - `thm:topology-metric-first-countable`
+  - `thm:topology-equivalent-bounded-metric`
+  - `thm:topology-completeness-not-topological`
+  - `thm:topology-metric-topology-test`
 - Worked examples:
-  - `ex:discrete-metric`
-  - `ex:usual-ball-open`
-- Exercises: routine, conceptual, proof, synthesis, and error diagnosis.
+  - `ex:balls-basis`
+  - `ex:bounded-equivalent-metric`
+  - `ex:product-max-metric`
+- Exercises: concrete routine, conceptual, proof, counterexample/error-diagnosis, and synthesis tasks with solutions.
 - Source stance: clean-room prose with named boundary-source scope checks.

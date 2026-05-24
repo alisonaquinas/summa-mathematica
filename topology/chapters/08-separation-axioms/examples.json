@@ -1,26 +1,38 @@
 [
   {
-    "id": "ex:sierpinski-separation",
-    "problem": "Classify `{0,1}` with opens `{emptyset,{1},X}` as `T0` or `T1`.",
-    "setup": "Check the pair `0,1`.",
+    "id": "ex:sierpinski-tzero",
+    "problem": "Show Sierpinski is `T0` but not `T1`.",
+    "setup": "Check open distinguishability and singleton closedness.",
     "steps": [
-      "The open set `{1}` contains `1` and not `0`.",
-      "No open set contains `0` while missing `1`.",
-      "So `T0` holds and `T1` fails."
+      "`{1}` distinguishes `1` from `0`.",
+      "`{1}` is not closed because `{0}` is not open.",
+      "So `T1` fails."
     ],
-    "answer": "The space is `T0` but not `T1`.",
-    "check": "Direction matters."
+    "answer": "It is `T0` not `T1`.",
+    "check": "Minimal separation example."
   },
   {
-    "id": "ex:cofinite-t1",
-    "problem": "Show the cofinite topology on an infinite set is `T1`.",
-    "setup": "Use singleton complements.",
+    "id": "ex:cofinite-t-one-not-hausdorff",
+    "problem": "Show infinite cofinite space is `T1` but not Hausdorff.",
+    "setup": "Use finite complements.",
     "steps": [
-      "For any `x`, `X minus {x}` is cofinite and open.",
-      "Therefore `{x}` is closed.",
-      "All singletons are closed."
+      "Singletons are closed.",
+      "Any two nonempty opens have finite complements.",
+      "They must intersect."
     ],
-    "answer": "The cofinite topology is `T1`.",
-    "check": "It is not usually Hausdorff because two nonempty cofinite opens intersect."
+    "answer": "`T1` does not imply Hausdorff.",
+    "check": "This blocks a common false implication."
+  },
+  {
+    "id": "ex:second-countable-lindelof",
+    "problem": "Sketch second countable implies Lindelof.",
+    "setup": "Use a countable basis.",
+    "steps": [
+      "For each basis element inside some cover member, choose one such member.",
+      "Only countably many choices occur.",
+      "Every point is covered by one chosen member."
+    ],
+    "answer": "The space is Lindelof.",
+    "check": "Basis data reduces the cover."
   }
 ]

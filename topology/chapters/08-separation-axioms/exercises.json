@@ -2,65 +2,70 @@
   "exercises": [
     {
       "type": "definition-check",
-      "anchor": "exr:topology-separation-axioms-routine",
+      "anchor": "exr:topology-separation-axioms-1",
       "difficulty": "routine",
-      "originality_signature": "topology-08-separation-axioms-routine-clean-room",
-      "solution_anchor": "sol:topology-separation-axioms-routine"
+      "prompt": "Prove Hausdorff implies `T1`.",
+      "originality_signature": "topology-08-separation-axioms-1-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-separation-axioms-1"
     },
     {
-      "type": "conceptual-explanation",
-      "anchor": "exr:topology-separation-axioms-concept",
+      "type": "counterexample",
+      "anchor": "exr:topology-separation-axioms-2",
       "difficulty": "medium",
-      "originality_signature": "topology-08-separation-axioms-concept-clean-room",
-      "solution_anchor": "sol:topology-separation-axioms-concept"
+      "prompt": "Give a `T1` non-Hausdorff space.",
+      "originality_signature": "topology-08-separation-axioms-2-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-separation-axioms-2"
     },
     {
-      "type": "proof",
-      "anchor": "exr:topology-separation-axioms-proof",
+      "type": "countability",
+      "anchor": "exr:topology-separation-axioms-3",
       "difficulty": "medium",
-      "originality_signature": "topology-08-separation-axioms-proof-clean-room",
-      "solution_anchor": "sol:topology-separation-axioms-proof"
+      "prompt": "Prove second countable implies first countable.",
+      "originality_signature": "topology-08-separation-axioms-3-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-separation-axioms-3"
+    },
+    {
+      "type": "normality",
+      "anchor": "exr:topology-separation-axioms-4",
+      "difficulty": "medium",
+      "prompt": "State the normality hypothesis for Urysohn's lemma.",
+      "originality_signature": "topology-08-separation-axioms-4-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-separation-axioms-4"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:topology-separation-axioms-synthesis",
+      "anchor": "exr:topology-separation-axioms-5",
       "difficulty": "challenge",
-      "originality_signature": "topology-08-separation-axioms-synthesis-clean-room",
-      "solution_anchor": "sol:topology-separation-axioms-synthesis"
-    },
-    {
-      "type": "error-diagnosis",
-      "anchor": "exr:topology-separation-axioms-diagnosis",
-      "difficulty": "medium",
-      "originality_signature": "topology-08-separation-axioms-diagnosis-clean-room",
-      "solution_anchor": "sol:topology-separation-axioms-diagnosis"
+      "prompt": "Explain the separation role in compact-Hausdorff homeomorphism.",
+      "originality_signature": "topology-08-separation-axioms-5-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-separation-axioms-5"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:topology-separation-axioms-routine",
-      "exercise_anchor": "exr:topology-separation-axioms-routine",
-      "solution": "Use `def:topology-separation-axioms` and `thm:topology-separation-axioms-test`: identify the topology and hypotheses, perform the definition-check task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-separation-axioms-1",
+      "exercise_anchor": "exr:topology-separation-axioms-1",
+      "solution": "Separate `x` from each `y`; the union of neighborhoods of all `y != x` is the complement of `{x}`."
     },
     {
-      "anchor": "sol:topology-separation-axioms-concept",
-      "exercise_anchor": "exr:topology-separation-axioms-concept",
-      "solution": "Use `def:topology-separation-axioms` and `thm:topology-separation-axioms-test`: identify the topology and hypotheses, perform the conceptual-explanation task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-separation-axioms-2",
+      "exercise_anchor": "exr:topology-separation-axioms-2",
+      "solution": "Use any infinite set with the cofinite topology."
     },
     {
-      "anchor": "sol:topology-separation-axioms-proof",
-      "exercise_anchor": "exr:topology-separation-axioms-proof",
-      "solution": "Use `def:topology-separation-axioms` and `thm:topology-separation-axioms-test`: identify the topology and hypotheses, perform the proof task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-separation-axioms-3",
+      "exercise_anchor": "exr:topology-separation-axioms-3",
+      "solution": "Basis elements containing a point form a countable local basis."
     },
     {
-      "anchor": "sol:topology-separation-axioms-synthesis",
-      "exercise_anchor": "exr:topology-separation-axioms-synthesis",
-      "solution": "Use `def:topology-separation-axioms` and `thm:topology-separation-axioms-test`: identify the topology and hypotheses, perform the synthesis task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-separation-axioms-4",
+      "exercise_anchor": "exr:topology-separation-axioms-4",
+      "solution": "Disjoint closed sets in a normal `T1` space can be assigned values `0` and `1` by a continuous `[0,1]`-valued function."
     },
     {
-      "anchor": "sol:topology-separation-axioms-diagnosis",
-      "exercise_anchor": "exr:topology-separation-axioms-diagnosis",
-      "solution": "Use `def:topology-separation-axioms` and `thm:topology-separation-axioms-test`: identify the topology and hypotheses, perform the error-diagnosis task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-separation-axioms-5",
+      "exercise_anchor": "exr:topology-separation-axioms-5",
+      "solution": "Hausdorff makes compact image sets closed; compactness supplies compact images of closed sets."
     }
   ]
 }

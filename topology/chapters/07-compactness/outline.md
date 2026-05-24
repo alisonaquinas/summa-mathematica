@@ -1,15 +1,22 @@
 # Compactness Outline
 
-- Question: How does compactness turn arbitrary open covers into finite information?
+- Question: How does topology express finite control over arbitrary open covers?
 - Primary anchor: `def:topology-compactness`
 - Definitions:
+  - `def:topology-compactness`
   - `def:topology-open-cover`
-  - `def:topology-compact-space`
-  - `def:topology-finite-subcover`
-  - `def:topology-sequential-compactness`
-- Theorem/test anchor: `thm:topology-compactness-test`
+  - `def:topology-limit-point-compact`
+  - `def:topology-locally-compact`
+  - `def:topology-tychonoff`
+- Theorem/proof anchors:
+  - `thm:topology-closed-subset-compact`
+  - `thm:topology-compact-image`
+  - `thm:topology-compact-hausdorff-closed`
+  - `thm:topology-finite-product-compact`
+  - `thm:topology-compactness-test`
 - Worked examples:
-  - `ex:finite-space-compact`
-  - `ex:continuous-image-compact`
-- Exercises: routine, conceptual, proof, synthesis, and error diagnosis.
+  - `ex:closed-subset-compact`
+  - `ex:compact-hausdorff-homeomorphism`
+  - `ex:noncompact-open-cover`
+- Exercises: concrete routine, conceptual, proof, counterexample/error-diagnosis, and synthesis tasks with solutions.
 - Source stance: clean-room prose with named boundary-source scope checks.

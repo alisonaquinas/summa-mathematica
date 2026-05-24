@@ -1,26 +1,38 @@
 [
   {
-    "id": "ex:quotient-circle-synthesis",
-    "problem": "Show how to analyze `[0,1]/{0~1}` as a circle-like space.",
-    "setup": "Combine quotient construction with an invariant plan.",
+    "id": "ex:synthesis-circle-quotient",
+    "problem": "Give the full endpoint-quotient proof for `S^1`.",
+    "setup": "Use quotient and compact-Hausdorff.",
     "steps": [
-      "The topology is quotient.",
-      "The quotient compares to `S^1` by `t |-> (cos 2*pi*t, sin 2*pi*t)`.",
-      "Then connectedness, compactness, and `pi_1=Z` become available."
+      "Build `h(t)=exp(2 pi i t)`.",
+      "Factor through `[0,1]/{0~1}`.",
+      "Use bijective compact-to-Hausdorff map."
     ],
-    "answer": "Construction check comes before invariant claims.",
-    "check": "Endpoint identification cannot be replaced by arbitrary representatives."
+    "answer": "The quotient is `S^1`.",
+    "check": "Three chapters interact."
   },
   {
-    "id": "ex:compact-hausdorff-synthesis",
-    "problem": "Use compactness and Hausdorff hypotheses to prove a compact subset is closed.",
-    "setup": "This is theorem-selection synthesis.",
+    "id": "ex:synthesis-torus",
+    "problem": "Show square edge quotient is `S^1 x S^1`.",
+    "setup": "Use exponentials in both coordinates.",
     "steps": [
-      "Take `x` outside compact `K`.",
-      "Separate `x` from each `k in K` by Hausdorff neighborhoods.",
-      "Compactness extracts finitely many neighborhoods covering `K`; intersect the corresponding neighborhoods of `x`."
+      "Map `(x,y)` to `(exp(2 pi i x), exp(2 pi i y))`.",
+      "Check edge identifications.",
+      "Use compact-Hausdorff."
     ],
-    "answer": "The complement of `K` is open, so `K` is closed.",
-    "check": "Both compactness and Hausdorff separation are used."
+    "answer": "The quotient is the torus.",
+    "check": "Product and quotient work together."
+  },
+  {
+    "id": "ex:synthesis-punctured-plane",
+    "problem": "Prove `R^2` is not homeomorphic to `R^2-{0}`.",
+    "setup": "Use `pi_1`.",
+    "steps": [
+      "`R^2` is contractible.",
+      "`R^2-{0}` retracts to `S^1`.",
+      "Their fundamental groups differ."
+    ],
+    "answer": "They are not homeomorphic.",
+    "check": "Invariant obstruction wins."
   }
 ]

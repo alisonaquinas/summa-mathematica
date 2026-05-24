@@ -22,17 +22,46 @@
       "deps": [
         "def:topology-topological-spaces"
       ]
+    },
+    {
+      "id": "def:topology-closure-interior-boundary",
+      "deps": [
+        "def:topology-topological-spaces"
+      ]
+    },
+    {
+      "id": "def:topology-limit-point",
+      "deps": [
+        "def:topology-topological-spaces"
+      ]
     }
   ],
   "theorems": [
     {
-      "id": "thm:topology-topological-spaces-test",
+      "id": "thm:topology-closure-test",
       "deps": [
         "def:topology-topological-spaces",
         "def:topology-topological-space",
         "def:topology-open-set",
-        "def:topology-neighborhood"
+        "def:topology-neighborhood",
+        "def:topology-closure-interior-boundary",
+        "def:topology-limit-point"
       ]
+    },
+    {
+      "id": "thm:topology-subspace-preview",
+      "deps": [
+        "def:topology-topological-spaces",
+        "def:topology-topological-space",
+        "def:topology-open-set",
+        "def:topology-neighborhood",
+        "def:topology-closure-interior-boundary",
+        "def:topology-limit-point"
+      ]
+    },
+    {
+      "id": "thm:topology-topological-spaces-test",
+      "deps": []
     }
   ],
   "exports": [
@@ -40,6 +69,10 @@
     "def:topology-topological-space",
     "def:topology-open-set",
     "def:topology-neighborhood",
+    "def:topology-closure-interior-boundary",
+    "def:topology-limit-point",
+    "thm:topology-closure-test",
+    "thm:topology-subspace-preview",
     "thm:topology-topological-spaces-test"
   ]
 }

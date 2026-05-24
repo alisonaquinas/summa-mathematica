@@ -1,15 +1,22 @@
 # Separation Axioms Outline
 
-- Question: How do separation axioms measure how well open sets distinguish points and closed sets?
+- Question: Which hypotheses let topology separate points, closed sets, and neighborhoods?
 - Primary anchor: `def:topology-separation-axioms`
 - Definitions:
-  - `def:topology-t0-space`
-  - `def:topology-t1-space`
-  - `def:topology-hausdorff-space`
-  - `def:topology-normal-space`
-- Theorem/test anchor: `thm:topology-separation-axioms-test`
+  - `def:topology-separation-axioms`
+  - `def:topology-tzero-tone`
+  - `def:topology-hausdorff`
+  - `def:topology-regular-normal`
+  - `def:topology-countability`
+- Theorem/proof anchors:
+  - `thm:topology-separation-hierarchy`
+  - `thm:topology-compact-hausdorff-normal`
+  - `thm:topology-second-countable-lindelof`
+  - `thm:topology-urysohn-tietze-placement`
+  - `thm:topology-separation-axioms-test`
 - Worked examples:
-  - `ex:sierpinski-separation`
-  - `ex:cofinite-t1`
-- Exercises: routine, conceptual, proof, synthesis, and error diagnosis.
+  - `ex:sierpinski-tzero`
+  - `ex:cofinite-t-one-not-hausdorff`
+  - `ex:second-countable-lindelof`
+- Exercises: concrete routine, conceptual, proof, counterexample/error-diagnosis, and synthesis tasks with solutions.
 - Source stance: clean-room prose with named boundary-source scope checks.

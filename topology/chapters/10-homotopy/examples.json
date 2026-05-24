@@ -1,26 +1,38 @@
 [
   {
-    "id": "ex:straight-line-homotopy",
-    "problem": "Show two maps `f,g:X->R^n` are homotopic when both are continuous.",
-    "setup": "Use convexity of `R^n`.",
+    "id": "ex:straight-line-convex",
+    "problem": "Show maps into convex `C subset R^n` are homotopic by straight lines.",
+    "setup": "Use interpolation.",
     "steps": [
-      "Define `H(x,t)=(1-t)f(x)+t g(x)`.",
-      "The formula is continuous.",
-      "At `t=0` it is `f`, and at `t=1` it is `g`."
+      "Define `H=(1-t)f+tg`.",
+      "Convexity keeps values in `C`.",
+      "Continuity follows from operations in `R^n`."
     ],
     "answer": "The maps are homotopic.",
-    "check": "Convex codomain is the key hypothesis."
+    "check": "Convexity is essential."
   },
   {
-    "id": "ex:circle-hole-warning",
-    "problem": "Explain why a loop around the missing origin in `R^2 minus {0}` is not obviously null-homotopic.",
-    "setup": "Use the target-space restriction.",
+    "id": "ex:punctured-plane-retract",
+    "problem": "Deformation retract `R^2-{0}` onto `S^1`.",
+    "setup": "Use radial normalization.",
     "steps": [
-      "A filling disk would cross the missing origin.",
-      "A legal homotopy must stay in `R^2 minus {0}`.",
-      "The fundamental group later detects this obstruction."
+      "Let `r(x)=x/||x||`.",
+      "Let `H(x,t)=((1-t)+t/||x||)x`.",
+      "The scalar remains positive and fixes `S^1`."
     ],
-    "answer": "The visual filling is not a valid proof.",
-    "check": "The codomain restriction is active for every `t`."
+    "answer": "It deformation retracts to `S^1`.",
+    "check": "This feeds `pi_1` computation."
+  },
+  {
+    "id": "ex:path-homotopy-transitive",
+    "problem": "Sketch transitivity of path homotopy.",
+    "setup": "Paste homotopies.",
+    "steps": [
+      "Run the first homotopy for `t<=1/2`.",
+      "Run the second for `t>=1/2`.",
+      "They agree at the middle."
+    ],
+    "answer": "Transitivity holds.",
+    "check": "Pasting lemma supplies continuity."
   }
 ]

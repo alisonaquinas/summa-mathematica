@@ -1,26 +1,38 @@
 [
   {
-    "id": "ex:constant-loop-identity",
-    "problem": "Explain why the constant loop is the identity in `pi_1(X,x0)`.",
-    "setup": "Use concatenation and path homotopy classes.",
+    "id": "ex:circle-pi-one",
+    "problem": "Compute `pi_1(S^1,1)`.",
+    "setup": "Use the exponential covering.",
     "steps": [
-      "Concatenating with the constant loop changes only speed.",
-      "A reparameterization homotopy fixes endpoints.",
-      "The class is unchanged."
+      "Lift based loops to paths starting at `0`.",
+      "The endpoint is an integer.",
+      "Endpoint gives winding number and every integer occurs."
     ],
-    "answer": "The constant-loop class is the identity.",
-    "check": "This is about classes, not literal parametrized equality."
+    "answer": "`pi_1(S^1,1) cong Z`.",
+    "check": "This is the standard first computation."
   },
   {
-    "id": "ex:circle-generator",
-    "problem": "State what the generator of `pi_1(S^1,1)` represents.",
-    "setup": "Use winding once around the circle.",
+    "id": "ex:punctured-plane-pi-one",
+    "problem": "Compute `pi_1(R^2-{0})`.",
+    "setup": "Use radial deformation retract.",
     "steps": [
-      "A counterclockwise loop represents `1 in Z`.",
-      "A clockwise loop represents `-1`.",
-      "Concatenation adds winding numbers."
+      "Retract to `S^1`.",
+      "Deformation retracts preserve `pi_1`.",
+      "`pi_1(S^1)=Z`."
     ],
-    "answer": "`pi_1(S^1,1)` is recorded by winding number.",
-    "check": "The computation uses based loop classes."
+    "answer": "`pi_1(R^2-{0}) cong Z`.",
+    "check": "The generator winds once around the hole."
+  },
+  {
+    "id": "ex:wedge-two-circles",
+    "problem": "Compute `pi_1(S^1 vee S^1)`.",
+    "setup": "Use van Kampen.",
+    "steps": [
+      "Each circle contributes one generator.",
+      "The overlap is contractible.",
+      "The result is the free product of two copies of `Z`."
+    ],
+    "answer": "The group is `F_2`.",
+    "check": "It is nonabelian."
   }
 ]

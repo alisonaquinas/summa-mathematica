@@ -2,112 +2,153 @@
 title: Continuous Maps
 status: tested
 sources:
-  - topology-repo-derived §3
+  - topology-repo-derived section 1
 kg_deps:
   def:topology-continuous-maps: []
-  def:topology-continuous-map:
+  def:topology-continuous-function:
     - def:topology-continuous-maps
   def:topology-homeomorphism:
     - def:topology-continuous-maps
-  def:topology-topological-invariant:
+  def:topology-embedding:
     - def:topology-continuous-maps
-  thm:topology-continuous-maps-test:
+  def:topology-quotient-factor:
     - def:topology-continuous-maps
-    - def:topology-continuous-map
+  thm:topology-continuity-equivalences:
+    - def:topology-continuous-maps
+    - def:topology-continuous-function
     - def:topology-homeomorphism
-    - def:topology-topological-invariant
+    - def:topology-embedding
+    - def:topology-quotient-factor
+  thm:topology-composition-continuity:
+    - def:topology-continuous-maps
+    - def:topology-continuous-function
+    - def:topology-homeomorphism
+    - def:topology-embedding
+    - def:topology-quotient-factor
+  thm:topology-homeomorphism-invariant-test:
+    - def:topology-continuous-maps
+    - def:topology-continuous-function
+    - def:topology-homeomorphism
+    - def:topology-embedding
+    - def:topology-quotient-factor
 exports:
   - def:topology-continuous-maps
-  - def:topology-continuous-map
+  - def:topology-continuous-function
   - def:topology-homeomorphism
-  - def:topology-topological-invariant
+  - def:topology-embedding
+  - def:topology-quotient-factor
+  - thm:topology-continuity-equivalences
+  - thm:topology-composition-continuity
+  - thm:topology-homeomorphism-invariant-test
   - thm:topology-continuous-maps-test
----
 
+---
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How does continuity become an inverse-image condition between topological spaces?
+What does continuity mean when no distance or epsilon has been chosen?
 
 ## Objections
 
-One objection says continuity should mean no jumps, so formulas or graphs should be required.
+One objection says continuity should send open sets to open sets.
 
-Another objection says it is enough to check images of open sets.
+Another objection says a continuous bijection must automatically be a homeomorphism.
 
 ## On The Contrary
 
-Topological continuity is defined by inverse images of open sets.
+Continuity is an inverse-image condition. Homeomorphism needs continuity in both directions.
 
 ## Main Answer
 
 > [!def] Continuous Maps {#def:topology-continuous-maps}
-> Continuous maps are treated here through explicit data, allowed tests, and verification obligations.
+> Continuous maps pull open sets back to open sets.
 
-> [!def] Continuous Map {#def:topology-continuous-map}
-> A function `f:X->Y` between topological spaces is continuous when `f^{-1}(V)` is open in `X` for every open set `V` in `Y`.
+> [!def] Continuous Function {#def:topology-continuous-function}
+> `f:X->Y` is continuous when `f^{-1}(V)` is open in `X` for every open `V subset Y`.
 
 > [!def] Homeomorphism {#def:topology-homeomorphism}
-> A homeomorphism is a bijection whose forward map and inverse map are continuous.
+> A homeomorphism is a bijection whose forward and inverse maps are continuous.
 
-> [!def] Topological Invariant {#def:topology-topological-invariant}
-> A topological invariant is a property preserved by homeomorphisms.
+> [!def] Embedding {#def:topology-embedding}
+> An embedding is a homeomorphism from a space onto its image with the subspace topology.
 
-The working discipline in this chapter is to state the topology before applying a theorem.
+> [!def] Quotient Factor {#def:topology-quotient-factor}
+> A map out of a quotient must be representative-independent and is continuous when its composite with the quotient map is continuous.
 
-The inverse-image direction is forced by logic: inverse images preserve arbitrary unions and finite intersections.
+Continuity asks what the domain sees when the codomain declares something open. Images of open sets need not be open. Constant maps are continuous, but they can send large open sets to non-open singletons.
 
-If the codomain has a basis, it is enough to check inverse images of basis elements.
+Closed-set, basis, and subbasis criteria are working tools. Inverse images commute with complements, unions, and finite intersections, so generated topology checks reduce the workload. Composition is controlled by `(g o f)^{-1}(W)=f^{-1}(g^{-1}(W))`.
 
-A continuous bijection need not be a homeomorphism unless the inverse is also continuous.
+Continuity connects constructions. Maps into products are continuous exactly when coordinates are continuous. Maps out of quotients are continuous exactly when the upstairs map is continuous and constant on equivalence classes. A continuous bijection can still fail to be a homeomorphism; compact-to-Hausdorff is the standard extra hypothesis that repairs it.
 
-### Working Method
+### Theorem Tools
 
-1. State domain and codomain topologies.
-2. Choose a codomain basis if available.
-3. Compute inverse images.
-4. Check openness in the domain.
-5. For homeomorphism claims, check the inverse map too.
-
-> [!thm] Continuous Maps Test {#thm:topology-continuous-maps-test}
-> A solution about continuous maps is complete when it identifies the space and topology, states the relevant definition or construction, checks all hypotheses, performs the required open-set, cover, path, or invariant test, and explains why the conclusion is preserved.
+> [!thm] Continuity Equivalences {#thm:topology-continuity-equivalences}
+> Continuity is equivalent to inverse images of closed sets being closed; target bases or subbases are enough to test.
 > [!proof]
-> The space and topology fix the object. The definition or construction supplies the legal test. Hypothesis checks prevent importing stronger metric, Hausdorff, compactness, or path assumptions. The final verification shows that the conclusion follows from the topology actually present.
+> Use complements for closed sets and inverse-image laws for generated opens.
 
-> [!example] Sierpinski Continuity {#ex:sierpinski-continuity}
-> **Problem.** Let `X={0,1}` be discrete and `Y={0,1}` have topology `{emptyset,{1},Y}`. Show every function `X->Y` is continuous.
-> **Setup.** A discrete domain makes every subset open.
-> **Steps.**
-> 1. The only codomain opens are `emptyset`, `{1}`, and `Y`.
-> 2. Their inverse images are subsets of `X`.
-> 3. Every subset of a discrete space is open.
-> **Answer.** Every function from this `X` to `Y` is continuous.
-> **Check.** The proof used inverse images and the domain topology.
+> [!thm] Composition And Restriction {#thm:topology-composition-continuity}
+> Composites and restrictions of continuous maps are continuous.
+> [!proof]
+> Composition follows from inverse images; restriction preimages are subspace intersections.
 
-> [!example] Identity Not Homeomorphism {#ex:identity-not-homeomorphism}
-> **Problem.** Compare the identity map from discrete `X={0,1}` to indiscrete `X`.
-> **Setup.** The underlying function is bijective, but topologies differ.
+> [!thm] Invariant Test {#thm:topology-homeomorphism-invariant-test}
+> Homeomorphisms preserve topological properties such as compactness, connectedness, and Hausdorffness.
+> [!proof]
+> A homeomorphism transfers open-set tests in both directions.
+
+> [!thm] Chapter Verification Test {#thm:topology-continuous-maps-test}
+> A solution in this chapter is complete only after it names the topology or construction, states the governing definition, checks all hypotheses, performs the relevant open-set, cover, path, quotient, product, metric, or invariant test, and explains why the conclusion follows in this setting.
+> [!proof]
+> The named topology fixes the legal open sets. The definition supplies the test. Hypothesis checks prevent importing stronger metric, Hausdorff, compactness, or path assumptions. The final verification connects the computed test to the claimed conclusion.
+
+### Worked Examples
+
+> [!example] Continuity Sierpinski {#ex:continuity-sierpinski}
+> **Problem.** Classify continuous maps `f:X->S` where `S` is Sierpinski.
+> **Setup.** Only `{1}` is nontrivial open.
 > **Steps.**
-> 1. The map from discrete to indiscrete is continuous.
-> 2. The inverse would need `{0}` open in the indiscrete topology.
-> 3. That fails.
-> **Answer.** It is a continuous bijection in one direction, not a homeomorphism.
-> **Check.** Checking the inverse detects the lost open set.
+> 1. Continuity requires `f^{-1}({1})` open.
+> 2. Other inverse images are automatic.
+> 3. Thus maps correspond to open subsets of `X`.
+> **Answer.** `f` is continuous iff the set where `f=1` is open.
+> **Check.** This is inverse-image continuity in finite form.
+
+> [!example] Continuous Bijection Not Homeomorphism {#ex:continuous-bijection-not-homeomorphism}
+> **Problem.** Show the identity from discrete infinite `X` to cofinite `X` is continuous but not a homeomorphism.
+> **Setup.** Every cofinite-open set is discrete-open.
+> **Steps.**
+> 1. The identity is bijective.
+> 2. Preimages of cofinite opens are open in the discrete domain.
+> 3. The inverse would require singletons to be cofinite-open, false for infinite `X`.
+> **Answer.** Continuous bijection does not imply homeomorphism.
+> **Check.** The inverse continuity fails.
+
+> [!example] Product Continuity Test {#ex:product-continuity-test}
+> **Problem.** Show `F:R->R^2`, `F(t)=(t,t^2)`, is continuous.
+> **Setup.** Use coordinate continuity.
+> **Steps.**
+> 1. The first coordinate is continuous.
+> 2. The second coordinate is continuous.
+> 3. The product mapping theorem applies.
+> **Answer.** `F` is continuous.
+> **Check.** No arbitrary open subset of `R^2` needed direct checking.
 
 ## Common Failure Mode
 
-The common failure is checking images of open sets instead of inverse images. Repair it by returning to the exact definition.
+The common failure is using a familiar theorem before its hypotheses have been checked. Repair it by naming the topology or construction, stating the exact theorem, and verifying each hypothesis before drawing the conclusion.
 
 ## Practice Directions
 
-- Verify a routine example directly from the definition.
-- Diagnose a near-miss where one hypothesis fails.
-- Build an example in a finite space or a familiar metric space.
-- Explain which theorem is legal and which stronger theorem would need more hypotheses.
+- Do the routine definition check first.
+- Then prove one theorem using only the chapter hypotheses.
+- Then build or diagnose a counterexample.
+- Finish with the synthesis exercise, where at least two chapters interact.
 
 ## Replies
 
-To the first objection: No-jump intuition is metric intuition; the topological definition is inverse-image openness.
+To the first objection: the familiar shortcut is valid only under its stated hypotheses.
 
-To the second objection: Open maps are a separate concept; continuity does not generally preserve open sets by direct image.
+To the second objection: the stronger conclusion needs extra structure; topology keeps those requirements explicit.

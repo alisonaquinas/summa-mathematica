@@ -12,13 +12,19 @@
       ]
     },
     {
-      "id": "def:topology-basis-generated-topology",
+      "id": "def:topology-subbasis",
       "deps": [
         "def:topology-bases-and-subbases"
       ]
     },
     {
-      "id": "def:topology-subbasis",
+      "id": "def:topology-finer-coarser",
+      "deps": [
+        "def:topology-bases-and-subbases"
+      ]
+    },
+    {
+      "id": "def:topology-order-basis",
       "deps": [
         "def:topology-bases-and-subbases"
       ]
@@ -26,20 +32,38 @@
   ],
   "theorems": [
     {
-      "id": "thm:topology-bases-and-subbases-test",
+      "id": "thm:topology-basis-recognition",
       "deps": [
         "def:topology-bases-and-subbases",
         "def:topology-basis",
-        "def:topology-basis-generated-topology",
-        "def:topology-subbasis"
+        "def:topology-subbasis",
+        "def:topology-finer-coarser",
+        "def:topology-order-basis"
       ]
+    },
+    {
+      "id": "thm:topology-basis-comparison",
+      "deps": [
+        "def:topology-bases-and-subbases",
+        "def:topology-basis",
+        "def:topology-subbasis",
+        "def:topology-finer-coarser",
+        "def:topology-order-basis"
+      ]
+    },
+    {
+      "id": "thm:topology-bases-and-subbases-test",
+      "deps": []
     }
   ],
   "exports": [
     "def:topology-bases-and-subbases",
     "def:topology-basis",
-    "def:topology-basis-generated-topology",
     "def:topology-subbasis",
+    "def:topology-finer-coarser",
+    "def:topology-order-basis",
+    "thm:topology-basis-recognition",
+    "thm:topology-basis-comparison",
     "thm:topology-bases-and-subbases-test"
   ]
 }

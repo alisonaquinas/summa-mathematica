@@ -1,14 +1,21 @@
 # Product Spaces Outline
 
-- Question: How is the product topology built so projections and coordinatewise maps behave correctly?
+- Question: Which topology on a Cartesian product makes coordinate projections the controlling maps?
 - Primary anchor: `def:topology-product-spaces`
 - Definitions:
+  - `def:topology-product-spaces`
   - `def:topology-product-topology`
-  - `def:topology-basic-product-open`
-  - `def:topology-projection-map`
-- Theorem/test anchor: `thm:topology-product-spaces-test`
+  - `def:topology-cylinder-set`
+  - `def:topology-box-topology`
+  - `def:topology-coordinate-map`
+- Theorem/proof anchors:
+  - `thm:topology-product-mapping`
+  - `thm:topology-product-preservation`
+  - `thm:topology-product-subspace`
+  - `thm:topology-product-spaces-test`
 - Worked examples:
-  - `ex:finite-product-basic`
-  - `ex:coordinate-continuity`
-- Exercises: routine, conceptual, proof, synthesis, and error diagnosis.
+  - `ex:product-basic-cylinder`
+  - `ex:box-not-product-open`
+  - `ex:diagonal-continuity`
+- Exercises: concrete routine, conceptual, proof, counterexample/error-diagnosis, and synthesis tasks with solutions.
 - Source stance: clean-room prose with named boundary-source scope checks.

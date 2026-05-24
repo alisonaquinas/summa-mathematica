@@ -1,7 +1,7 @@
 # Source Map
 
-- Clean-room source: `topology-repo-derived` §9.
-- Boundary source check: Munkres Topology, Armstrong Basic Topology, Morris Topology Without Tears, and Renzo Math 490 notes were checked for point-set topology scope.
-- Load-bearing topics: Remediated with metric balls, induced topology, basis proof, convergence, completeness caveats, and discrete/usual metric examples.
-- Use policy: boundary sources informed topic coverage and theorem scope only; chapter prose, examples, and exercises are repository-owned clean-room synthesis.
+- Clean-room source: `topology-repo-derived` section 1.
+- Boundary source check: Munkres metric topology and metrization boundary; real-analysis boundary notes; Renzo metric transition.
+- Load-bearing topics: definitions, theorem statements, proof sketches, worked examples, counterexamples, and exercise solutions for `09-metric-topology`.
+- Use policy: boundary sources informed topic coverage, sequencing, and theorem scope only; prose, examples, and exercises are repository-owned clean-room synthesis.
 - Rights status: repository-owned synthesis; no restricted prose copied.

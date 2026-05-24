@@ -1,26 +1,38 @@
 [
   {
-    "id": "ex:interval-basis",
-    "problem": "Verify that open intervals form a basis for the usual topology on `R`.",
-    "setup": "Use the two basis conditions.",
+    "id": "ex:basis-rational-intervals",
+    "problem": "Show rational open intervals form a basis for usual `R`.",
+    "setup": "Use density of rational numbers.",
     "steps": [
-      "Every real number lies in some interval.",
-      "If `x` lies in `(a,b) cap (c,d)`, then it lies in `(max(a,c),min(b,d))`.",
-      "That smaller interval is contained in the intersection."
+      "Rational intervals cover `R`.",
+      "Inside an overlap around `x`, choose rational endpoints still inside the overlap.",
+      "That rational interval refines the overlap."
     ],
-    "answer": "Open intervals form a basis.",
-    "check": "The proof uses local refinement."
+    "answer": "They form a basis for usual `R`.",
+    "check": "The same topology can have a countable basis."
   },
   {
-    "id": "ex:sierpinski-basis",
-    "problem": "Let `X={0,1}` and `B={{1},X}`. Find the generated topology.",
-    "setup": "Take arbitrary unions of basis elements.",
+    "id": "ex:subbasis-sierpinski",
+    "problem": "Let `S={{1}}` on `{0,1}`. Compute the subbasis-generated topology.",
+    "setup": "Finite intersections include `X` and `{1}`.",
     "steps": [
-      "The empty union gives `emptyset`.",
-      "The union using `{1}` gives `{1}`.",
-      "The union using `X` gives `X`."
+      "The generated basis is `{X,{1}}`.",
+      "Arbitrary unions give `emptyset`, `{1}`, and `X`.",
+      "No other subset appears."
     ],
-    "answer": "The generated topology is `{emptyset,{1},X}`.",
-    "check": "`{0}` is not open because no basis element around `0` sits inside `{0}`."
+    "answer": "The topology is `{emptyset,{1},X}`.",
+    "check": "The empty union and empty finite intersection both matter."
+  },
+  {
+    "id": "ex:basis-comparison-lower-limit",
+    "problem": "Show the lower-limit topology is finer than usual `R`.",
+    "setup": "Compare usual intervals with `[a,b)` intervals.",
+    "steps": [
+      "Take `x in (c,d)`.",
+      "Choose `e` with `x<e<d`.",
+      "`[x,e)` is lower-limit basic and lies in `(c,d)`."
+    ],
+    "answer": "The lower-limit topology is finer.",
+    "check": "Strictness follows since `[0,1)` is not usual-open."
   }
 ]

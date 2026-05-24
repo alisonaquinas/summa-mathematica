@@ -12,19 +12,19 @@
       ]
     },
     {
-      "id": "def:topology-compact-space",
+      "id": "def:topology-limit-point-compact",
       "deps": [
         "def:topology-compactness"
       ]
     },
     {
-      "id": "def:topology-finite-subcover",
+      "id": "def:topology-locally-compact",
       "deps": [
         "def:topology-compactness"
       ]
     },
     {
-      "id": "def:topology-sequential-compactness",
+      "id": "def:topology-tychonoff",
       "deps": [
         "def:topology-compactness"
       ]
@@ -32,22 +32,60 @@
   ],
   "theorems": [
     {
-      "id": "thm:topology-compactness-test",
+      "id": "thm:topology-closed-subset-compact",
       "deps": [
         "def:topology-compactness",
         "def:topology-open-cover",
-        "def:topology-compact-space",
-        "def:topology-finite-subcover",
-        "def:topology-sequential-compactness"
+        "def:topology-limit-point-compact",
+        "def:topology-locally-compact",
+        "def:topology-tychonoff"
       ]
+    },
+    {
+      "id": "thm:topology-compact-image",
+      "deps": [
+        "def:topology-compactness",
+        "def:topology-open-cover",
+        "def:topology-limit-point-compact",
+        "def:topology-locally-compact",
+        "def:topology-tychonoff"
+      ]
+    },
+    {
+      "id": "thm:topology-compact-hausdorff-closed",
+      "deps": [
+        "def:topology-compactness",
+        "def:topology-open-cover",
+        "def:topology-limit-point-compact",
+        "def:topology-locally-compact",
+        "def:topology-tychonoff"
+      ]
+    },
+    {
+      "id": "thm:topology-finite-product-compact",
+      "deps": [
+        "def:topology-compactness",
+        "def:topology-open-cover",
+        "def:topology-limit-point-compact",
+        "def:topology-locally-compact",
+        "def:topology-tychonoff"
+      ]
+    },
+    {
+      "id": "thm:topology-compactness-test",
+      "deps": []
     }
   ],
   "exports": [
     "def:topology-compactness",
     "def:topology-open-cover",
-    "def:topology-compact-space",
-    "def:topology-finite-subcover",
-    "def:topology-sequential-compactness",
+    "def:topology-limit-point-compact",
+    "def:topology-locally-compact",
+    "def:topology-tychonoff",
+    "thm:topology-closed-subset-compact",
+    "thm:topology-compact-image",
+    "thm:topology-compact-hausdorff-closed",
+    "thm:topology-finite-product-compact",
     "thm:topology-compactness-test"
   ]
 }

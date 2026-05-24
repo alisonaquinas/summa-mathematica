@@ -2,65 +2,70 @@
   "exercises": [
     {
       "type": "definition-check",
-      "anchor": "exr:topology-continuous-maps-routine",
+      "anchor": "exr:topology-continuous-maps-1",
       "difficulty": "routine",
-      "originality_signature": "topology-03-continuous-maps-routine-clean-room",
-      "solution_anchor": "sol:topology-continuous-maps-routine"
+      "prompt": "Prove every map from any space to an indiscrete space is continuous.",
+      "originality_signature": "topology-03-continuous-maps-1-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-continuous-maps-1"
     },
     {
-      "type": "conceptual-explanation",
-      "anchor": "exr:topology-continuous-maps-concept",
+      "type": "closed-set",
+      "anchor": "exr:topology-continuous-maps-2",
       "difficulty": "medium",
-      "originality_signature": "topology-03-continuous-maps-concept-clean-room",
-      "solution_anchor": "sol:topology-continuous-maps-concept"
+      "prompt": "Prove the closed-set criterion for continuity.",
+      "originality_signature": "topology-03-continuous-maps-2-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-continuous-maps-2"
     },
     {
-      "type": "proof",
-      "anchor": "exr:topology-continuous-maps-proof",
+      "type": "basis-test",
+      "anchor": "exr:topology-continuous-maps-3",
       "difficulty": "medium",
-      "originality_signature": "topology-03-continuous-maps-proof-clean-room",
-      "solution_anchor": "sol:topology-continuous-maps-proof"
+      "prompt": "Prove the basis continuity test.",
+      "originality_signature": "topology-03-continuous-maps-3-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-continuous-maps-3"
+    },
+    {
+      "type": "counterexample",
+      "anchor": "exr:topology-continuous-maps-4",
+      "difficulty": "medium",
+      "prompt": "Give a continuous map whose image of an open set is not open.",
+      "originality_signature": "topology-03-continuous-maps-4-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-continuous-maps-4"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:topology-continuous-maps-synthesis",
+      "anchor": "exr:topology-continuous-maps-5",
       "difficulty": "challenge",
-      "originality_signature": "topology-03-continuous-maps-synthesis-clean-room",
-      "solution_anchor": "sol:topology-continuous-maps-synthesis"
-    },
-    {
-      "type": "error-diagnosis",
-      "anchor": "exr:topology-continuous-maps-diagnosis",
-      "difficulty": "medium",
-      "originality_signature": "topology-03-continuous-maps-diagnosis-clean-room",
-      "solution_anchor": "sol:topology-continuous-maps-diagnosis"
+      "prompt": "Construct the induced map from a quotient when `h:X->Y` is continuous and constant on quotient fibers.",
+      "originality_signature": "topology-03-continuous-maps-5-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-continuous-maps-5"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:topology-continuous-maps-routine",
-      "exercise_anchor": "exr:topology-continuous-maps-routine",
-      "solution": "Use `def:topology-continuous-maps` and `thm:topology-continuous-maps-test`: identify the topology and hypotheses, perform the definition-check task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-continuous-maps-1",
+      "exercise_anchor": "exr:topology-continuous-maps-1",
+      "solution": "The only target opens are `emptyset` and the whole space; their preimages are always open."
     },
     {
-      "anchor": "sol:topology-continuous-maps-concept",
-      "exercise_anchor": "exr:topology-continuous-maps-concept",
-      "solution": "Use `def:topology-continuous-maps` and `thm:topology-continuous-maps-test`: identify the topology and hypotheses, perform the conceptual-explanation task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-continuous-maps-2",
+      "exercise_anchor": "exr:topology-continuous-maps-2",
+      "solution": "Use complements and `f^{-1}(Y-C)=X-f^{-1}(C)`."
     },
     {
-      "anchor": "sol:topology-continuous-maps-proof",
-      "exercise_anchor": "exr:topology-continuous-maps-proof",
-      "solution": "Use `def:topology-continuous-maps` and `thm:topology-continuous-maps-test`: identify the topology and hypotheses, perform the proof task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-continuous-maps-3",
+      "exercise_anchor": "exr:topology-continuous-maps-3",
+      "solution": "Every target open is a union of basis elements; inverse images turn that into a union of open preimages."
     },
     {
-      "anchor": "sol:topology-continuous-maps-synthesis",
-      "exercise_anchor": "exr:topology-continuous-maps-synthesis",
-      "solution": "Use `def:topology-continuous-maps` and `thm:topology-continuous-maps-test`: identify the topology and hypotheses, perform the synthesis task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-continuous-maps-4",
+      "exercise_anchor": "exr:topology-continuous-maps-4",
+      "solution": "The constant map `R->R` sends `(0,1)` to `{0}`, not open."
     },
     {
-      "anchor": "sol:topology-continuous-maps-diagnosis",
-      "exercise_anchor": "exr:topology-continuous-maps-diagnosis",
-      "solution": "Use `def:topology-continuous-maps` and `thm:topology-continuous-maps-test`: identify the topology and hypotheses, perform the error-diagnosis task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-continuous-maps-5",
+      "exercise_anchor": "exr:topology-continuous-maps-5",
+      "solution": "Define `g(q(x))=h(x)`. Fiber-constancy gives well-definedness; quotient property gives continuity."
     }
   ]
 }

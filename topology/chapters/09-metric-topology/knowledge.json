@@ -3,15 +3,7 @@
   "definitions": [
     {
       "id": "def:topology-metric-topology",
-      "deps": [
-        "def:topology-metric-topology"
-      ]
-    },
-    {
-      "id": "def:topology-metric",
-      "deps": [
-        "def:topology-metric-topology"
-      ]
+      "deps": []
     },
     {
       "id": "def:topology-open-ball",
@@ -20,13 +12,19 @@
       ]
     },
     {
-      "id": "def:topology-metric-topology",
+      "id": "def:topology-metrizable",
       "deps": [
         "def:topology-metric-topology"
       ]
     },
     {
-      "id": "def:topology-complete-metric-space",
+      "id": "def:topology-equivalent-metrics",
+      "deps": [
+        "def:topology-metric-topology"
+      ]
+    },
+    {
+      "id": "def:topology-product-metric",
       "deps": [
         "def:topology-metric-topology"
       ]
@@ -34,22 +32,60 @@
   ],
   "theorems": [
     {
-      "id": "thm:topology-metric-topology-test",
+      "id": "thm:topology-balls-basis",
       "deps": [
         "def:topology-metric-topology",
-        "def:topology-metric",
         "def:topology-open-ball",
-        "def:topology-metric-topology",
-        "def:topology-complete-metric-space"
+        "def:topology-metrizable",
+        "def:topology-equivalent-metrics",
+        "def:topology-product-metric"
       ]
+    },
+    {
+      "id": "thm:topology-metric-first-countable",
+      "deps": [
+        "def:topology-metric-topology",
+        "def:topology-open-ball",
+        "def:topology-metrizable",
+        "def:topology-equivalent-metrics",
+        "def:topology-product-metric"
+      ]
+    },
+    {
+      "id": "thm:topology-equivalent-bounded-metric",
+      "deps": [
+        "def:topology-metric-topology",
+        "def:topology-open-ball",
+        "def:topology-metrizable",
+        "def:topology-equivalent-metrics",
+        "def:topology-product-metric"
+      ]
+    },
+    {
+      "id": "thm:topology-completeness-not-topological",
+      "deps": [
+        "def:topology-metric-topology",
+        "def:topology-open-ball",
+        "def:topology-metrizable",
+        "def:topology-equivalent-metrics",
+        "def:topology-product-metric"
+      ]
+    },
+    {
+      "id": "thm:topology-metric-topology-test",
+      "deps": []
     }
   ],
   "exports": [
     "def:topology-metric-topology",
-    "def:topology-metric",
     "def:topology-open-ball",
-    "def:topology-metric-topology",
-    "def:topology-complete-metric-space",
+    "def:topology-metrizable",
+    "def:topology-equivalent-metrics",
+    "def:topology-product-metric",
+    "thm:topology-balls-basis",
+    "thm:topology-metric-first-countable",
+    "thm:topology-equivalent-bounded-metric",
+    "thm:topology-completeness-not-topological",
     "thm:topology-metric-topology-test"
   ]
 }

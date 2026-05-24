@@ -2,65 +2,70 @@
   "exercises": [
     {
       "type": "definition-check",
-      "anchor": "exr:topology-quotient-spaces-routine",
+      "anchor": "exr:topology-quotient-spaces-1",
       "difficulty": "routine",
-      "originality_signature": "topology-05-quotient-spaces-routine-clean-room",
-      "solution_anchor": "sol:topology-quotient-spaces-routine"
+      "prompt": "Prove the closed-set version of the quotient test.",
+      "originality_signature": "topology-05-quotient-spaces-1-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-quotient-spaces-1"
     },
     {
-      "type": "conceptual-explanation",
-      "anchor": "exr:topology-quotient-spaces-concept",
+      "type": "saturated",
+      "anchor": "exr:topology-quotient-spaces-2",
       "difficulty": "medium",
-      "originality_signature": "topology-05-quotient-spaces-concept-clean-room",
-      "solution_anchor": "sol:topology-quotient-spaces-concept"
+      "prompt": "For endpoint gluing, decide which of `[0,1/2)`, `{0,1}`, `{0}` are saturated.",
+      "originality_signature": "topology-05-quotient-spaces-2-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-quotient-spaces-2"
     },
     {
-      "type": "proof",
-      "anchor": "exr:topology-quotient-spaces-proof",
+      "type": "universal-property",
+      "anchor": "exr:topology-quotient-spaces-3",
       "difficulty": "medium",
-      "originality_signature": "topology-05-quotient-spaces-proof-clean-room",
-      "solution_anchor": "sol:topology-quotient-spaces-proof"
+      "prompt": "Does `h(t)=t(1-t)` factor through endpoint gluing?",
+      "originality_signature": "topology-05-quotient-spaces-3-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-quotient-spaces-3"
+    },
+    {
+      "type": "counterexample",
+      "anchor": "exr:topology-quotient-spaces-4",
+      "difficulty": "medium",
+      "prompt": "Why is `g([t])=t` not well-defined on endpoint gluing?",
+      "originality_signature": "topology-05-quotient-spaces-4-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-quotient-spaces-4"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:topology-quotient-spaces-synthesis",
+      "anchor": "exr:topology-quotient-spaces-5",
       "difficulty": "challenge",
-      "originality_signature": "topology-05-quotient-spaces-synthesis-clean-room",
-      "solution_anchor": "sol:topology-quotient-spaces-synthesis"
-    },
-    {
-      "type": "error-diagnosis",
-      "anchor": "exr:topology-quotient-spaces-diagnosis",
-      "difficulty": "medium",
-      "originality_signature": "topology-05-quotient-spaces-diagnosis-clean-room",
-      "solution_anchor": "sol:topology-quotient-spaces-diagnosis"
+      "prompt": "Describe the torus as a quotient of `[0,1]^2` and map it to `S^1 x S^1`.",
+      "originality_signature": "topology-05-quotient-spaces-5-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-quotient-spaces-5"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:topology-quotient-spaces-routine",
-      "exercise_anchor": "exr:topology-quotient-spaces-routine",
-      "solution": "Use `def:topology-quotient-spaces` and `thm:topology-quotient-spaces-test`: identify the topology and hypotheses, perform the definition-check task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-quotient-spaces-1",
+      "exercise_anchor": "exr:topology-quotient-spaces-1",
+      "solution": "Use complements: `q^{-1}(Q-V)=X-q^{-1}(V)`."
     },
     {
-      "anchor": "sol:topology-quotient-spaces-concept",
-      "exercise_anchor": "exr:topology-quotient-spaces-concept",
-      "solution": "Use `def:topology-quotient-spaces` and `thm:topology-quotient-spaces-test`: identify the topology and hypotheses, perform the conceptual-explanation task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-quotient-spaces-2",
+      "exercise_anchor": "exr:topology-quotient-spaces-2",
+      "solution": "`{0,1}` is saturated. The other two contain only part of the endpoint class."
     },
     {
-      "anchor": "sol:topology-quotient-spaces-proof",
-      "exercise_anchor": "exr:topology-quotient-spaces-proof",
-      "solution": "Use `def:topology-quotient-spaces` and `thm:topology-quotient-spaces-test`: identify the topology and hypotheses, perform the proof task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-quotient-spaces-3",
+      "exercise_anchor": "exr:topology-quotient-spaces-3",
+      "solution": "Yes, because `h(0)=h(1)=0`."
     },
     {
-      "anchor": "sol:topology-quotient-spaces-synthesis",
-      "exercise_anchor": "exr:topology-quotient-spaces-synthesis",
-      "solution": "Use `def:topology-quotient-spaces` and `thm:topology-quotient-spaces-test`: identify the topology and hypotheses, perform the synthesis task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-quotient-spaces-4",
+      "exercise_anchor": "exr:topology-quotient-spaces-4",
+      "solution": "`[0]=[1]`, but the formula gives different values."
     },
     {
-      "anchor": "sol:topology-quotient-spaces-diagnosis",
-      "exercise_anchor": "exr:topology-quotient-spaces-diagnosis",
-      "solution": "Use `def:topology-quotient-spaces` and `thm:topology-quotient-spaces-test`: identify the topology and hypotheses, perform the error-diagnosis task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-quotient-spaces-5",
+      "exercise_anchor": "exr:topology-quotient-spaces-5",
+      "solution": "Identify opposite edges and use `(x,y) |-> (exp(2 pi i x), exp(2 pi i y))`; compact-Hausdorff gives a homeomorphism after bijectivity."
     }
   ]
 }

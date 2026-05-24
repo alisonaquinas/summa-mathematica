@@ -2,65 +2,70 @@
   "exercises": [
     {
       "type": "definition-check",
-      "anchor": "exr:topology-compactness-routine",
+      "anchor": "exr:topology-compactness-1",
       "difficulty": "routine",
-      "originality_signature": "topology-07-compactness-routine-clean-room",
-      "solution_anchor": "sol:topology-compactness-routine"
-    },
-    {
-      "type": "conceptual-explanation",
-      "anchor": "exr:topology-compactness-concept",
-      "difficulty": "medium",
-      "originality_signature": "topology-07-compactness-concept-clean-room",
-      "solution_anchor": "sol:topology-compactness-concept"
+      "prompt": "State compactness and explain why countable-cover checking is weaker.",
+      "originality_signature": "topology-07-compactness-1-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-compactness-1"
     },
     {
       "type": "proof",
-      "anchor": "exr:topology-compactness-proof",
+      "anchor": "exr:topology-compactness-2",
       "difficulty": "medium",
-      "originality_signature": "topology-07-compactness-proof-clean-room",
-      "solution_anchor": "sol:topology-compactness-proof"
+      "prompt": "Prove continuous images of compact spaces are compact.",
+      "originality_signature": "topology-07-compactness-2-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-compactness-2"
+    },
+    {
+      "type": "hausdorff",
+      "anchor": "exr:topology-compactness-3",
+      "difficulty": "medium",
+      "prompt": "Prove compact subsets of Hausdorff spaces are closed.",
+      "originality_signature": "topology-07-compactness-3-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-compactness-3"
+    },
+    {
+      "type": "counterexample",
+      "anchor": "exr:topology-compactness-4",
+      "difficulty": "medium",
+      "prompt": "Give an open cover of `(0,1)` with no finite subcover.",
+      "originality_signature": "topology-07-compactness-4-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-compactness-4"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:topology-compactness-synthesis",
+      "anchor": "exr:topology-compactness-5",
       "difficulty": "challenge",
-      "originality_signature": "topology-07-compactness-synthesis-clean-room",
-      "solution_anchor": "sol:topology-compactness-synthesis"
-    },
-    {
-      "type": "error-diagnosis",
-      "anchor": "exr:topology-compactness-diagnosis",
-      "difficulty": "medium",
-      "originality_signature": "topology-07-compactness-diagnosis-clean-room",
-      "solution_anchor": "sol:topology-compactness-diagnosis"
+      "prompt": "Explain why quotients of compact spaces are compact.",
+      "originality_signature": "topology-07-compactness-5-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-compactness-5"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:topology-compactness-routine",
-      "exercise_anchor": "exr:topology-compactness-routine",
-      "solution": "Use `def:topology-compactness` and `thm:topology-compactness-test`: identify the topology and hypotheses, perform the definition-check task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-compactness-1",
+      "exercise_anchor": "exr:topology-compactness-1",
+      "solution": "Compactness uses every open cover, not only countable covers."
     },
     {
-      "anchor": "sol:topology-compactness-concept",
-      "exercise_anchor": "exr:topology-compactness-concept",
-      "solution": "Use `def:topology-compactness` and `thm:topology-compactness-test`: identify the topology and hypotheses, perform the conceptual-explanation task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-compactness-2",
+      "exercise_anchor": "exr:topology-compactness-2",
+      "solution": "Pull back an arbitrary cover and select finitely many preimages."
     },
     {
-      "anchor": "sol:topology-compactness-proof",
-      "exercise_anchor": "exr:topology-compactness-proof",
-      "solution": "Use `def:topology-compactness` and `thm:topology-compactness-test`: identify the topology and hypotheses, perform the proof task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-compactness-3",
+      "exercise_anchor": "exr:topology-compactness-3",
+      "solution": "Separate each compact-set point from an outside point, then use compactness to get one outside neighborhood missing all of the compact set."
     },
     {
-      "anchor": "sol:topology-compactness-synthesis",
-      "exercise_anchor": "exr:topology-compactness-synthesis",
-      "solution": "Use `def:topology-compactness` and `thm:topology-compactness-test`: identify the topology and hypotheses, perform the synthesis task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-compactness-4",
+      "exercise_anchor": "exr:topology-compactness-4",
+      "solution": "Use `{(1/n,1): n>=2}`."
     },
     {
-      "anchor": "sol:topology-compactness-diagnosis",
-      "exercise_anchor": "exr:topology-compactness-diagnosis",
-      "solution": "Use `def:topology-compactness` and `thm:topology-compactness-test`: identify the topology and hypotheses, perform the error-diagnosis task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-compactness-5",
+      "exercise_anchor": "exr:topology-compactness-5",
+      "solution": "A quotient map is continuous and onto; continuous images of compact spaces are compact."
     }
   ]
 }

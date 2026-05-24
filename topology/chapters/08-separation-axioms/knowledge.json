@@ -6,25 +6,25 @@
       "deps": []
     },
     {
-      "id": "def:topology-t0-space",
+      "id": "def:topology-tzero-tone",
       "deps": [
         "def:topology-separation-axioms"
       ]
     },
     {
-      "id": "def:topology-t1-space",
+      "id": "def:topology-hausdorff",
       "deps": [
         "def:topology-separation-axioms"
       ]
     },
     {
-      "id": "def:topology-hausdorff-space",
+      "id": "def:topology-regular-normal",
       "deps": [
         "def:topology-separation-axioms"
       ]
     },
     {
-      "id": "def:topology-normal-space",
+      "id": "def:topology-countability",
       "deps": [
         "def:topology-separation-axioms"
       ]
@@ -32,22 +32,60 @@
   ],
   "theorems": [
     {
-      "id": "thm:topology-separation-axioms-test",
+      "id": "thm:topology-separation-hierarchy",
       "deps": [
         "def:topology-separation-axioms",
-        "def:topology-t0-space",
-        "def:topology-t1-space",
-        "def:topology-hausdorff-space",
-        "def:topology-normal-space"
+        "def:topology-tzero-tone",
+        "def:topology-hausdorff",
+        "def:topology-regular-normal",
+        "def:topology-countability"
       ]
+    },
+    {
+      "id": "thm:topology-compact-hausdorff-normal",
+      "deps": [
+        "def:topology-separation-axioms",
+        "def:topology-tzero-tone",
+        "def:topology-hausdorff",
+        "def:topology-regular-normal",
+        "def:topology-countability"
+      ]
+    },
+    {
+      "id": "thm:topology-second-countable-lindelof",
+      "deps": [
+        "def:topology-separation-axioms",
+        "def:topology-tzero-tone",
+        "def:topology-hausdorff",
+        "def:topology-regular-normal",
+        "def:topology-countability"
+      ]
+    },
+    {
+      "id": "thm:topology-urysohn-tietze-placement",
+      "deps": [
+        "def:topology-separation-axioms",
+        "def:topology-tzero-tone",
+        "def:topology-hausdorff",
+        "def:topology-regular-normal",
+        "def:topology-countability"
+      ]
+    },
+    {
+      "id": "thm:topology-separation-axioms-test",
+      "deps": []
     }
   ],
   "exports": [
     "def:topology-separation-axioms",
-    "def:topology-t0-space",
-    "def:topology-t1-space",
-    "def:topology-hausdorff-space",
-    "def:topology-normal-space",
+    "def:topology-tzero-tone",
+    "def:topology-hausdorff",
+    "def:topology-regular-normal",
+    "def:topology-countability",
+    "thm:topology-separation-hierarchy",
+    "thm:topology-compact-hausdorff-normal",
+    "thm:topology-second-countable-lindelof",
+    "thm:topology-urysohn-tietze-placement",
     "thm:topology-separation-axioms-test"
   ]
 }

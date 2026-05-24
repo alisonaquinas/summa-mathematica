@@ -1,26 +1,38 @@
 [
   {
-    "id": "ex:topology-check",
-    "problem": "Decide whether `{emptyset,{a},X}` is a topology on `X={a,b}`.",
-    "setup": "Use the topology axioms directly.",
+    "id": "ex:topology-finite-check",
+    "problem": "Decide whether `{emptyset,{a},{a,b},X}` is a topology on `X={a,b,c}`.",
+    "setup": "Check the topology axioms.",
     "steps": [
       "It contains `emptyset` and `X`.",
-      "The only nontrivial union is `{a} union X=X`.",
-      "The only nontrivial finite intersection is `{a} cap X={a}`."
+      "All unions of listed sets are listed.",
+      "All finite intersections of listed sets are listed."
     ],
     "answer": "It is a topology.",
-    "check": "The verification used union and intersection closure, not a picture of intervals."
+    "check": "No metric was used."
   },
   {
-    "id": "ex:not-topology-check",
-    "problem": "Show that `{emptyset,{a},{b},X}` on `X={a,b,c}` is not a topology.",
-    "setup": "Find one required union or intersection that is missing.",
+    "id": "ex:topology-closure-sierpinski",
+    "problem": "In the Sierpinski space `{emptyset,{1},X}`, compute `cl({1})`, `int({1})`, and `bd({1})`.",
+    "setup": "Closed sets are `X`, `{0}`, and `emptyset`.",
     "steps": [
-      "The union `{a} union {b}` equals `{a,b}`.",
-      "The set `{a,b}` is not in the listed collection.",
-      "Closure under arbitrary unions fails."
+      "Only `X` is closed and contains `{1}`.",
+      "`{1}` is open, so its interior is itself.",
+      "`cl(X-{1})=cl({0})={0}`."
     ],
-    "answer": "The collection is not a topology.",
-    "check": "One failed axiom is enough."
+    "answer": "`cl({1})=X`, `int({1})={1}`, and `bd({1})={0}`.",
+    "check": "The result separates open, closed, and boundary behavior."
+  },
+  {
+    "id": "ex:topology-limit-point-cofinite",
+    "problem": "Let `X` be infinite with the cofinite topology. Show every point is a limit point of every infinite subset `A`.",
+    "setup": "Every nonempty open set has finite complement.",
+    "steps": [
+      "Take any point `x` and neighborhood `N`.",
+      "Choose nonempty open `U` with `x in U subset N`.",
+      "Since `A` is infinite and `X-U` is finite, `U` meets `A-{x}`."
+    ],
+    "answer": "Every point lies in the derived set of `A`.",
+    "check": "The proof uses neighborhoods, not sequences."
   }
 ]

@@ -1,26 +1,38 @@
 [
   {
-    "id": "ex:finite-product-basic",
-    "problem": "Describe a basic neighborhood of `(0,1)` in `R x R`.",
-    "setup": "Use usual topology in each factor.",
+    "id": "ex:product-basic-cylinder",
+    "problem": "Describe a basic neighborhood of zero in `R^N` restricting coordinates `1` and `3`.",
+    "setup": "Use finite cylinders.",
     "steps": [
-      "Choose open intervals `U` around `0` and `V` around `1`.",
-      "`U x V` is basic open.",
-      "Every product-open neighborhood contains such a rectangle."
+      "Take `p_1^{-1}((-1,1))`.",
+      "Take `p_3^{-1}((-0.1,0.1))`.",
+      "Intersect them."
     ],
-    "answer": "A typical neighborhood is `(-0.1,0.1) x (0.9,1.1)`.",
-    "check": "Both coordinate conditions are open."
+    "answer": "The result restricts only coordinates `1` and `3`.",
+    "check": "Other coordinates remain free."
   },
   {
-    "id": "ex:coordinate-continuity",
-    "problem": "Show `g(t)=(t,t^2)` from `R` to `R x R` is continuous.",
-    "setup": "Use the universal product property.",
+    "id": "ex:box-not-product-open",
+    "problem": "Show `prod_n (-1/n,1/n)` is not product-open in `R^N`.",
+    "setup": "Test at zero.",
     "steps": [
-      "The first coordinate map is continuous.",
-      "The second coordinate map is continuous.",
-      "Therefore `g` is continuous into the product."
+      "Any product-basic zero neighborhood restricts finitely many coordinates.",
+      "Choose an unrestricted coordinate `m`.",
+      "Put value `1` in coordinate `m`; this stays in the basic neighborhood but leaves the box."
     ],
-    "answer": "`g` is continuous.",
-    "check": "The argument avoids checking arbitrary unions of rectangles."
+    "answer": "The box is not product-open.",
+    "check": "This is the infinite-product warning."
+  },
+  {
+    "id": "ex:diagonal-continuity",
+    "problem": "Show `d:X->X x X`, `d(x)=(x,x)`, is continuous.",
+    "setup": "Use coordinate maps.",
+    "steps": [
+      "Both coordinates are the identity.",
+      "Identity maps are continuous.",
+      "Apply the product mapping theorem."
+    ],
+    "answer": "The diagonal is continuous.",
+    "check": "Closedness of the diagonal needs Hausdorffness; continuity does not."
   }
 ]

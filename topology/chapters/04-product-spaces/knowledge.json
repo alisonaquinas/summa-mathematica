@@ -12,13 +12,19 @@
       ]
     },
     {
-      "id": "def:topology-basic-product-open",
+      "id": "def:topology-cylinder-set",
       "deps": [
         "def:topology-product-spaces"
       ]
     },
     {
-      "id": "def:topology-projection-map",
+      "id": "def:topology-box-topology",
+      "deps": [
+        "def:topology-product-spaces"
+      ]
+    },
+    {
+      "id": "def:topology-coordinate-map",
       "deps": [
         "def:topology-product-spaces"
       ]
@@ -26,20 +32,49 @@
   ],
   "theorems": [
     {
-      "id": "thm:topology-product-spaces-test",
+      "id": "thm:topology-product-mapping",
       "deps": [
         "def:topology-product-spaces",
         "def:topology-product-topology",
-        "def:topology-basic-product-open",
-        "def:topology-projection-map"
+        "def:topology-cylinder-set",
+        "def:topology-box-topology",
+        "def:topology-coordinate-map"
       ]
+    },
+    {
+      "id": "thm:topology-product-preservation",
+      "deps": [
+        "def:topology-product-spaces",
+        "def:topology-product-topology",
+        "def:topology-cylinder-set",
+        "def:topology-box-topology",
+        "def:topology-coordinate-map"
+      ]
+    },
+    {
+      "id": "thm:topology-product-subspace",
+      "deps": [
+        "def:topology-product-spaces",
+        "def:topology-product-topology",
+        "def:topology-cylinder-set",
+        "def:topology-box-topology",
+        "def:topology-coordinate-map"
+      ]
+    },
+    {
+      "id": "thm:topology-product-spaces-test",
+      "deps": []
     }
   ],
   "exports": [
     "def:topology-product-spaces",
     "def:topology-product-topology",
-    "def:topology-basic-product-open",
-    "def:topology-projection-map",
+    "def:topology-cylinder-set",
+    "def:topology-box-topology",
+    "def:topology-coordinate-map",
+    "thm:topology-product-mapping",
+    "thm:topology-product-preservation",
+    "thm:topology-product-subspace",
     "thm:topology-product-spaces-test"
   ]
 }

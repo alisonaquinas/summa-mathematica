@@ -1,66 +1,71 @@
 {
   "exercises": [
     {
-      "type": "definition-check",
-      "anchor": "exr:topology-topology-synthesis-routine",
+      "type": "decision",
+      "anchor": "exr:topology-topology-synthesis-1",
       "difficulty": "routine",
-      "originality_signature": "topology-12-topology-synthesis-routine-clean-room",
-      "solution_anchor": "sol:topology-topology-synthesis-routine"
+      "prompt": "Name the construction: `(0,1] subset R`, `R^N`, endpoint-glued interval, annulus retracting to a circle.",
+      "originality_signature": "topology-12-topology-synthesis-1-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-topology-synthesis-1"
     },
     {
-      "type": "conceptual-explanation",
-      "anchor": "exr:topology-topology-synthesis-concept",
+      "type": "compact-hausdorff",
+      "anchor": "exr:topology-topology-synthesis-2",
       "difficulty": "medium",
-      "originality_signature": "topology-12-topology-synthesis-concept-clean-room",
-      "solution_anchor": "sol:topology-topology-synthesis-concept"
+      "prompt": "Why does compact-Hausdorff prove the torus quotient map is a homeomorphism after bijectivity?",
+      "originality_signature": "topology-12-topology-synthesis-2-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-topology-synthesis-2"
     },
     {
-      "type": "proof",
-      "anchor": "exr:topology-topology-synthesis-proof",
+      "type": "invariant",
+      "anchor": "exr:topology-topology-synthesis-3",
       "difficulty": "medium",
-      "originality_signature": "topology-12-topology-synthesis-proof-clean-room",
-      "solution_anchor": "sol:topology-topology-synthesis-proof"
+      "prompt": "Use connectedness to show `[0,1]` is not homeomorphic to `[0,1] union [2,3]`.",
+      "originality_signature": "topology-12-topology-synthesis-3-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-topology-synthesis-3"
+    },
+    {
+      "type": "counterexample",
+      "anchor": "exr:topology-topology-synthesis-4",
+      "difficulty": "medium",
+      "prompt": "Diagnose: `prod_n (-1/n,1/n)` is product-open because each factor is open.",
+      "originality_signature": "topology-12-topology-synthesis-4-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-topology-synthesis-4"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:topology-topology-synthesis-synthesis",
+      "anchor": "exr:topology-topology-synthesis-5",
       "difficulty": "challenge",
-      "originality_signature": "topology-12-topology-synthesis-synthesis-clean-room",
-      "solution_anchor": "sol:topology-topology-synthesis-synthesis"
-    },
-    {
-      "type": "error-diagnosis",
-      "anchor": "exr:topology-topology-synthesis-diagnosis",
-      "difficulty": "medium",
-      "originality_signature": "topology-12-topology-synthesis-diagnosis-clean-room",
-      "solution_anchor": "sol:topology-topology-synthesis-diagnosis"
+      "prompt": "Compute `pi_1` of the torus from the quotient/product model.",
+      "originality_signature": "topology-12-topology-synthesis-5-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-topology-synthesis-5"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:topology-topology-synthesis-routine",
-      "exercise_anchor": "exr:topology-topology-synthesis-routine",
-      "solution": "Use `def:topology-topology-synthesis` and `thm:topology-topology-synthesis-test`: identify the topology and hypotheses, perform the definition-check task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-topology-synthesis-1",
+      "exercise_anchor": "exr:topology-topology-synthesis-1",
+      "solution": "They are subspace, product, quotient, and deformation-retract/homotopy constructions."
     },
     {
-      "anchor": "sol:topology-topology-synthesis-concept",
-      "exercise_anchor": "exr:topology-topology-synthesis-concept",
-      "solution": "Use `def:topology-topology-synthesis` and `thm:topology-topology-synthesis-test`: identify the topology and hypotheses, perform the conceptual-explanation task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-topology-synthesis-2",
+      "exercise_anchor": "exr:topology-topology-synthesis-2",
+      "solution": "The quotient of compact square is compact; `S^1 x S^1` is Hausdorff."
     },
     {
-      "anchor": "sol:topology-topology-synthesis-proof",
-      "exercise_anchor": "exr:topology-topology-synthesis-proof",
-      "solution": "Use `def:topology-topology-synthesis` and `thm:topology-topology-synthesis-test`: identify the topology and hypotheses, perform the proof task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-topology-synthesis-3",
+      "exercise_anchor": "exr:topology-topology-synthesis-3",
+      "solution": "Connectedness is preserved; the second space is disconnected."
     },
     {
-      "anchor": "sol:topology-topology-synthesis-synthesis",
-      "exercise_anchor": "exr:topology-topology-synthesis-synthesis",
-      "solution": "Use `def:topology-topology-synthesis` and `thm:topology-topology-synthesis-test`: identify the topology and hypotheses, perform the synthesis task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-topology-synthesis-4",
+      "exercise_anchor": "exr:topology-topology-synthesis-4",
+      "solution": "That proves box-open; product basics restrict only finitely many coordinates."
     },
     {
-      "anchor": "sol:topology-topology-synthesis-diagnosis",
-      "exercise_anchor": "exr:topology-topology-synthesis-diagnosis",
-      "solution": "Use `def:topology-topology-synthesis` and `thm:topology-topology-synthesis-test`: identify the topology and hypotheses, perform the error-diagnosis task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-topology-synthesis-5",
+      "exercise_anchor": "exr:topology-topology-synthesis-5",
+      "solution": "Identify the torus with `S^1 x S^1`; then `pi_1` is `Z x Z`."
     }
   ]
 }

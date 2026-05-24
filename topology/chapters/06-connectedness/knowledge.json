@@ -12,13 +12,7 @@
       ]
     },
     {
-      "id": "def:topology-connected-space",
-      "deps": [
-        "def:topology-connectedness"
-      ]
-    },
-    {
-      "id": "def:topology-path-connected-space",
+      "id": "def:topology-path-connected",
       "deps": [
         "def:topology-connectedness"
       ]
@@ -28,26 +22,59 @@
       "deps": [
         "def:topology-connectedness"
       ]
+    },
+    {
+      "id": "def:topology-locally-connected",
+      "deps": [
+        "def:topology-connectedness"
+      ]
     }
   ],
   "theorems": [
     {
-      "id": "thm:topology-connectedness-test",
+      "id": "thm:topology-continuous-image-connected",
       "deps": [
         "def:topology-connectedness",
         "def:topology-separation",
-        "def:topology-connected-space",
-        "def:topology-path-connected-space",
-        "def:topology-component"
+        "def:topology-path-connected",
+        "def:topology-component",
+        "def:topology-locally-connected"
       ]
+    },
+    {
+      "id": "thm:topology-interval-connected",
+      "deps": [
+        "def:topology-connectedness",
+        "def:topology-separation",
+        "def:topology-path-connected",
+        "def:topology-component",
+        "def:topology-locally-connected"
+      ]
+    },
+    {
+      "id": "thm:topology-path-connected-implies-connected",
+      "deps": [
+        "def:topology-connectedness",
+        "def:topology-separation",
+        "def:topology-path-connected",
+        "def:topology-component",
+        "def:topology-locally-connected"
+      ]
+    },
+    {
+      "id": "thm:topology-connectedness-test",
+      "deps": []
     }
   ],
   "exports": [
     "def:topology-connectedness",
     "def:topology-separation",
-    "def:topology-connected-space",
-    "def:topology-path-connected-space",
+    "def:topology-path-connected",
     "def:topology-component",
+    "def:topology-locally-connected",
+    "thm:topology-continuous-image-connected",
+    "thm:topology-interval-connected",
+    "thm:topology-path-connected-implies-connected",
     "thm:topology-connectedness-test"
   ]
 }

@@ -12,13 +12,19 @@
       ]
     },
     {
-      "id": "def:topology-quotient-topology",
+      "id": "def:topology-saturated-set",
       "deps": [
         "def:topology-quotient-spaces"
       ]
     },
     {
-      "id": "def:topology-saturated-set",
+      "id": "def:topology-identification-space",
+      "deps": [
+        "def:topology-quotient-spaces"
+      ]
+    },
+    {
+      "id": "def:topology-orbit-space",
       "deps": [
         "def:topology-quotient-spaces"
       ]
@@ -26,20 +32,49 @@
   ],
   "theorems": [
     {
-      "id": "thm:topology-quotient-spaces-test",
+      "id": "thm:topology-quotient-universal-property",
       "deps": [
         "def:topology-quotient-spaces",
         "def:topology-quotient-map",
-        "def:topology-quotient-topology",
-        "def:topology-saturated-set"
+        "def:topology-saturated-set",
+        "def:topology-identification-space",
+        "def:topology-orbit-space"
       ]
+    },
+    {
+      "id": "thm:topology-compact-hausdorff-quotient",
+      "deps": [
+        "def:topology-quotient-spaces",
+        "def:topology-quotient-map",
+        "def:topology-saturated-set",
+        "def:topology-identification-space",
+        "def:topology-orbit-space"
+      ]
+    },
+    {
+      "id": "thm:topology-quotient-map-caveat",
+      "deps": [
+        "def:topology-quotient-spaces",
+        "def:topology-quotient-map",
+        "def:topology-saturated-set",
+        "def:topology-identification-space",
+        "def:topology-orbit-space"
+      ]
+    },
+    {
+      "id": "thm:topology-quotient-spaces-test",
+      "deps": []
     }
   ],
   "exports": [
     "def:topology-quotient-spaces",
     "def:topology-quotient-map",
-    "def:topology-quotient-topology",
     "def:topology-saturated-set",
+    "def:topology-identification-space",
+    "def:topology-orbit-space",
+    "thm:topology-quotient-universal-property",
+    "thm:topology-compact-hausdorff-quotient",
+    "thm:topology-quotient-map-caveat",
     "thm:topology-quotient-spaces-test"
   ]
 }

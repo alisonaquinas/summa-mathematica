@@ -2,65 +2,70 @@
   "exercises": [
     {
       "type": "definition-check",
-      "anchor": "exr:topology-fundamental-group-routine",
+      "anchor": "exr:topology-fundamental-group-1",
       "difficulty": "routine",
-      "originality_signature": "topology-11-fundamental-group-routine-clean-room",
-      "solution_anchor": "sol:topology-fundamental-group-routine"
-    },
-    {
-      "type": "conceptual-explanation",
-      "anchor": "exr:topology-fundamental-group-concept",
-      "difficulty": "medium",
-      "originality_signature": "topology-11-fundamental-group-concept-clean-room",
-      "solution_anchor": "sol:topology-fundamental-group-concept"
+      "prompt": "Define multiplication, identity, and inverse in `pi_1(X,x0)`.",
+      "originality_signature": "topology-11-fundamental-group-1-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-fundamental-group-1"
     },
     {
       "type": "proof",
-      "anchor": "exr:topology-fundamental-group-proof",
+      "anchor": "exr:topology-fundamental-group-2",
       "difficulty": "medium",
-      "originality_signature": "topology-11-fundamental-group-proof-clean-room",
-      "solution_anchor": "sol:topology-fundamental-group-proof"
+      "prompt": "Why is concatenation well-defined on homotopy classes?",
+      "originality_signature": "topology-11-fundamental-group-2-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-fundamental-group-2"
+    },
+    {
+      "type": "covering",
+      "anchor": "exr:topology-fundamental-group-3",
+      "difficulty": "medium",
+      "prompt": "Lift `alpha_n(t)=exp(2 pi i n t)` starting at `0`.",
+      "originality_signature": "topology-11-fundamental-group-3-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-fundamental-group-3"
+    },
+    {
+      "type": "van-kampen",
+      "anchor": "exr:topology-fundamental-group-4",
+      "difficulty": "medium",
+      "prompt": "State elementary van Kampen hypotheses.",
+      "originality_signature": "topology-11-fundamental-group-4-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-fundamental-group-4"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:topology-fundamental-group-synthesis",
+      "anchor": "exr:topology-fundamental-group-5",
       "difficulty": "challenge",
-      "originality_signature": "topology-11-fundamental-group-synthesis-clean-room",
-      "solution_anchor": "sol:topology-fundamental-group-synthesis"
-    },
-    {
-      "type": "error-diagnosis",
-      "anchor": "exr:topology-fundamental-group-diagnosis",
-      "difficulty": "medium",
-      "originality_signature": "topology-11-fundamental-group-diagnosis-clean-room",
-      "solution_anchor": "sol:topology-fundamental-group-diagnosis"
+      "prompt": "Compute `pi_1` of an annulus.",
+      "originality_signature": "topology-11-fundamental-group-5-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-fundamental-group-5"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:topology-fundamental-group-routine",
-      "exercise_anchor": "exr:topology-fundamental-group-routine",
-      "solution": "Use `def:topology-fundamental-group` and `thm:topology-fundamental-group-test`: identify the topology and hypotheses, perform the definition-check task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-fundamental-group-1",
+      "exercise_anchor": "exr:topology-fundamental-group-1",
+      "solution": "Use concatenation classes; identity is constant loop; inverse is loop reversal."
     },
     {
-      "anchor": "sol:topology-fundamental-group-concept",
-      "exercise_anchor": "exr:topology-fundamental-group-concept",
-      "solution": "Use `def:topology-fundamental-group` and `thm:topology-fundamental-group-test`: identify the topology and hypotheses, perform the conceptual-explanation task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-fundamental-group-2",
+      "exercise_anchor": "exr:topology-fundamental-group-2",
+      "solution": "Paste homotopies of representatives to homotope concatenations rel endpoints."
     },
     {
-      "anchor": "sol:topology-fundamental-group-proof",
-      "exercise_anchor": "exr:topology-fundamental-group-proof",
-      "solution": "Use `def:topology-fundamental-group` and `thm:topology-fundamental-group-test`: identify the topology and hypotheses, perform the proof task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-fundamental-group-3",
+      "exercise_anchor": "exr:topology-fundamental-group-3",
+      "solution": "The lift is `t |-> nt`, ending at `n`."
     },
     {
-      "anchor": "sol:topology-fundamental-group-synthesis",
-      "exercise_anchor": "exr:topology-fundamental-group-synthesis",
-      "solution": "Use `def:topology-fundamental-group` and `thm:topology-fundamental-group-test`: identify the topology and hypotheses, perform the synthesis task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-fundamental-group-4",
+      "exercise_anchor": "exr:topology-fundamental-group-4",
+      "solution": "Use open path-connected cover with path-connected intersection containing the basepoint."
     },
     {
-      "anchor": "sol:topology-fundamental-group-diagnosis",
-      "exercise_anchor": "exr:topology-fundamental-group-diagnosis",
-      "solution": "Use `def:topology-fundamental-group` and `thm:topology-fundamental-group-test`: identify the topology and hypotheses, perform the error-diagnosis task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-fundamental-group-5",
+      "exercise_anchor": "exr:topology-fundamental-group-5",
+      "solution": "It deformation retracts to its core circle, so the group is `Z`."
     }
   ]
 }

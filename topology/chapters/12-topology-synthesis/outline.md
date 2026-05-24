@@ -1,14 +1,20 @@
 # Topology Synthesis Outline
 
-- Question: How do point-set constructions and algebraic invariants work together in a topology problem?
+- Question: How does a learner choose the right topology tool in a mixed construction problem?
 - Primary anchor: `def:topology-topology-synthesis`
 - Definitions:
   - `def:topology-topology-synthesis`
-  - `def:topology-construction-check`
-  - `def:topology-invariant-check`
-- Theorem/test anchor: `thm:topology-topology-synthesis-test`
+  - `def:topology-construction-first`
+  - `def:topology-invariant`
+  - `def:topology-capstone-proof`
+- Theorem/proof anchors:
+  - `thm:topology-synthesis-decision`
+  - `thm:topology-compact-hausdorff-closed-map`
+  - `thm:topology-fundamental-group-obstruction`
+  - `thm:topology-topology-synthesis-test`
 - Worked examples:
-  - `ex:quotient-circle-synthesis`
-  - `ex:compact-hausdorff-synthesis`
-- Exercises: routine, conceptual, proof, synthesis, and error diagnosis.
+  - `ex:synthesis-circle-quotient`
+  - `ex:synthesis-torus`
+  - `ex:synthesis-punctured-plane`
+- Exercises: concrete routine, conceptual, proof, counterexample/error-diagnosis, and synthesis tasks with solutions.
 - Source stance: clean-room prose with named boundary-source scope checks.

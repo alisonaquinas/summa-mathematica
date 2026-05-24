@@ -1,15 +1,22 @@
 # Homotopy Outline
 
-- Question: How does homotopy record continuous deformation while preserving endpoints or maps as required?
+- Question: When should two maps count as the same for deformation-based topology?
 - Primary anchor: `def:topology-homotopy`
 - Definitions:
   - `def:topology-homotopy`
+  - `def:topology-homotopy-relative`
   - `def:topology-path-homotopy`
-  - `def:topology-homotopy-equivalence`
+  - `def:topology-retraction`
   - `def:topology-deformation-retract`
-- Theorem/test anchor: `thm:topology-homotopy-test`
+  - `def:topology-homotopy-equivalence`
+- Theorem/proof anchors:
+  - `thm:topology-homotopy-equivalence-relation`
+  - `thm:topology-deformation-retract-homotopy-equivalence`
+  - `thm:topology-homotopy-invariance`
+  - `thm:topology-homotopy-test`
 - Worked examples:
-  - `ex:straight-line-homotopy`
-  - `ex:circle-hole-warning`
-- Exercises: routine, conceptual, proof, synthesis, and error diagnosis.
+  - `ex:straight-line-convex`
+  - `ex:punctured-plane-retract`
+  - `ex:path-homotopy-transitive`
+- Exercises: concrete routine, conceptual, proof, counterexample/error-diagnosis, and synthesis tasks with solutions.
 - Source stance: clean-room prose with named boundary-source scope checks.

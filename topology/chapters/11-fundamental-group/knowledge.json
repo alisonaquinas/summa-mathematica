@@ -3,9 +3,7 @@
   "definitions": [
     {
       "id": "def:topology-fundamental-group",
-      "deps": [
-        "def:topology-fundamental-group"
-      ]
+      "deps": []
     },
     {
       "id": "def:topology-based-loop",
@@ -14,13 +12,7 @@
       ]
     },
     {
-      "id": "def:topology-fundamental-group",
-      "deps": [
-        "def:topology-fundamental-group"
-      ]
-    },
-    {
-      "id": "def:topology-simply-connected",
+      "id": "def:topology-loop-concatenation",
       "deps": [
         "def:topology-fundamental-group"
       ]
@@ -30,26 +22,70 @@
       "deps": [
         "def:topology-fundamental-group"
       ]
+    },
+    {
+      "id": "def:topology-van-kampen",
+      "deps": [
+        "def:topology-fundamental-group"
+      ]
     }
   ],
   "theorems": [
     {
-      "id": "thm:topology-fundamental-group-test",
+      "id": "thm:topology-fundamental-group-laws",
       "deps": [
         "def:topology-fundamental-group",
         "def:topology-based-loop",
-        "def:topology-fundamental-group",
-        "def:topology-simply-connected",
-        "def:topology-covering-map"
+        "def:topology-loop-concatenation",
+        "def:topology-covering-map",
+        "def:topology-van-kampen"
       ]
+    },
+    {
+      "id": "thm:topology-circle-fundamental-group",
+      "deps": [
+        "def:topology-fundamental-group",
+        "def:topology-based-loop",
+        "def:topology-loop-concatenation",
+        "def:topology-covering-map",
+        "def:topology-van-kampen"
+      ]
+    },
+    {
+      "id": "thm:topology-basepoint-change",
+      "deps": [
+        "def:topology-fundamental-group",
+        "def:topology-based-loop",
+        "def:topology-loop-concatenation",
+        "def:topology-covering-map",
+        "def:topology-van-kampen"
+      ]
+    },
+    {
+      "id": "thm:topology-van-kampen-wedge",
+      "deps": [
+        "def:topology-fundamental-group",
+        "def:topology-based-loop",
+        "def:topology-loop-concatenation",
+        "def:topology-covering-map",
+        "def:topology-van-kampen"
+      ]
+    },
+    {
+      "id": "thm:topology-fundamental-group-test",
+      "deps": []
     }
   ],
   "exports": [
     "def:topology-fundamental-group",
     "def:topology-based-loop",
-    "def:topology-fundamental-group",
-    "def:topology-simply-connected",
+    "def:topology-loop-concatenation",
     "def:topology-covering-map",
+    "def:topology-van-kampen",
+    "thm:topology-fundamental-group-laws",
+    "thm:topology-circle-fundamental-group",
+    "thm:topology-basepoint-change",
+    "thm:topology-van-kampen-wedge",
     "thm:topology-fundamental-group-test"
   ]
 }

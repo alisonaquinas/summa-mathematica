@@ -1,14 +1,21 @@
 # Continuous Maps Outline
 
-- Question: How does continuity become an inverse-image condition between topological spaces?
+- Question: What does continuity mean when no distance or epsilon has been chosen?
 - Primary anchor: `def:topology-continuous-maps`
 - Definitions:
-  - `def:topology-continuous-map`
+  - `def:topology-continuous-maps`
+  - `def:topology-continuous-function`
   - `def:topology-homeomorphism`
-  - `def:topology-topological-invariant`
-- Theorem/test anchor: `thm:topology-continuous-maps-test`
+  - `def:topology-embedding`
+  - `def:topology-quotient-factor`
+- Theorem/proof anchors:
+  - `thm:topology-continuity-equivalences`
+  - `thm:topology-composition-continuity`
+  - `thm:topology-homeomorphism-invariant-test`
+  - `thm:topology-continuous-maps-test`
 - Worked examples:
-  - `ex:sierpinski-continuity`
-  - `ex:identity-not-homeomorphism`
-- Exercises: routine, conceptual, proof, synthesis, and error diagnosis.
+  - `ex:continuity-sierpinski`
+  - `ex:continuous-bijection-not-homeomorphism`
+  - `ex:product-continuity-test`
+- Exercises: concrete routine, conceptual, proof, counterexample/error-diagnosis, and synthesis tasks with solutions.
 - Source stance: clean-room prose with named boundary-source scope checks.

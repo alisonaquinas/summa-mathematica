@@ -2,119 +2,153 @@
 title: Connectedness
 status: tested
 sources:
-  - topology-repo-derived §6
+  - topology-repo-derived section 1
 kg_deps:
   def:topology-connectedness: []
   def:topology-separation:
     - def:topology-connectedness
-  def:topology-connected-space:
-    - def:topology-connectedness
-  def:topology-path-connected-space:
+  def:topology-path-connected:
     - def:topology-connectedness
   def:topology-component:
     - def:topology-connectedness
-  thm:topology-connectedness-test:
+  def:topology-locally-connected:
+    - def:topology-connectedness
+  thm:topology-continuous-image-connected:
     - def:topology-connectedness
     - def:topology-separation
-    - def:topology-connected-space
-    - def:topology-path-connected-space
+    - def:topology-path-connected
     - def:topology-component
+    - def:topology-locally-connected
+  thm:topology-interval-connected:
+    - def:topology-connectedness
+    - def:topology-separation
+    - def:topology-path-connected
+    - def:topology-component
+    - def:topology-locally-connected
+  thm:topology-path-connected-implies-connected:
+    - def:topology-connectedness
+    - def:topology-separation
+    - def:topology-path-connected
+    - def:topology-component
+    - def:topology-locally-connected
 exports:
   - def:topology-connectedness
   - def:topology-separation
-  - def:topology-connected-space
-  - def:topology-path-connected-space
+  - def:topology-path-connected
   - def:topology-component
+  - def:topology-locally-connected
+  - thm:topology-continuous-image-connected
+  - thm:topology-interval-connected
+  - thm:topology-path-connected-implies-connected
   - thm:topology-connectedness-test
----
 
+---
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How does connectedness rule out a space being separated into two open pieces?
+How does topology express that a space cannot be split into two separated open pieces?
 
 ## Objections
 
 One objection says connected means path-connected.
 
-Another objection says a connected subset of `R` is obvious from its picture.
+Another objection says pictures are enough to prove connectedness.
 
 ## On The Contrary
 
-Connectedness is the absence of a separation; path-connectedness implies connectedness, but not conversely.
+Connectedness is a separation condition; path-connectedness is stronger and uses maps from intervals.
 
 ## Main Answer
 
 > [!def] Connectedness {#def:topology-connectedness}
-> Connectedness are treated here through explicit data, allowed tests, and verification obligations.
+> A space is connected when it has no separation into two nonempty disjoint open sets covering it.
 
 > [!def] Separation {#def:topology-separation}
-> A separation of `X` is a pair of disjoint nonempty open subsets whose union is `X`.
+> A separation is `X=U union V` with `U,V` nonempty, disjoint, and open in `X`.
 
-> [!def] Connected Space {#def:topology-connected-space}
-> A space is connected when it has no separation.
-
-> [!def] Path Connected Space {#def:topology-path-connected-space}
-> A space is path-connected when every two points can be joined by a continuous path from `[0,1]`.
+> [!def] Path Connected {#def:topology-path-connected}
+> Any two points can be joined by a continuous path from `[0,1]`.
 
 > [!def] Component {#def:topology-component}
-> A connected component is a maximal connected subspace.
+> A component is a maximal connected subspace; a path component is maximal path-connected.
 
-The working discipline in this chapter is to state the topology before applying a theorem.
+> [!def] Locally Connected {#def:topology-locally-connected}
+> Each point has a neighborhood basis of connected open sets.
 
-To prove disconnectedness, exhibit a separation.
+Connectedness forbids a global open split. All open sets are relative to the space: `(0,1) union (2,3)` is disconnected because the two pieces are open in the subspace.
 
-To prove connectedness, rule out all possible separations or use continuous-image preservation.
+Path-connectedness implies connectedness, but not conversely. The closure of the topologist's sine curve is connected but not path-connected, so curves cannot replace separation arguments.
 
-In `R`, connected subsets are intervals; that theorem explains intermediate-value behavior.
+Components and path components organize spaces. Components are always closed, but need not be open. In locally connected spaces, components of open sets are open. Proof strategies include continuous images, interval characterizations, unions of connected subspaces with a common point, and contradiction from a supposed separation.
 
-### Working Method
+### Theorem Tools
 
-1. Search for two disjoint nonempty open sets covering the space.
-2. Assume a separation and derive contradiction when proving connectedness.
-3. Use continuous-image preservation.
-4. Distinguish path-connected from connected.
-5. Use components to organize maximal connected pieces.
-
-> [!thm] Connectedness Test {#thm:topology-connectedness-test}
-> A solution about connectedness is complete when it identifies the space and topology, states the relevant definition or construction, checks all hypotheses, performs the required open-set, cover, path, or invariant test, and explains why the conclusion is preserved.
+> [!thm] Continuous Image Connected {#thm:topology-continuous-image-connected}
+> A continuous image of a connected space is connected.
 > [!proof]
-> The space and topology fix the object. The definition or construction supplies the legal test. Hypothesis checks prevent importing stronger metric, Hausdorff, compactness, or path assumptions. The final verification shows that the conclusion follows from the topology actually present.
+> A separation downstairs pulls back to a separation upstairs.
 
-> [!example] Two Intervals Separated {#ex:two-intervals-separated}
-> **Problem.** Show `[0,1] union [2,3]` is disconnected as a subspace of `R`.
-> **Setup.** Use relatively open pieces.
-> **Steps.**
-> 1. Let `X=[0,1] union [2,3]`.
-> 2. `[0,1]=(-1,1.5) cap X` and `[2,3]=(1.5,4) cap X`.
-> 3. They are disjoint, nonempty, open in `X`, and cover `X`.
-> **Answer.** `X` is disconnected.
-> **Check.** The opens are subspace opens.
+> [!thm] Connected Subsets Of R {#thm:topology-interval-connected}
+> Connected subsets of usual `R` are exactly intervals.
+> [!proof]
+> A missing between-point creates a left-right separation; a separation of an interval contradicts the least-upper-bound cut argument.
 
-> [!example] Path Implies Connected {#ex:path-implies-connected}
-> **Problem.** Prove a path-connected space is connected.
-> **Setup.** Use images of paths from a fixed basepoint.
+> [!thm] Path Connected Implies Connected {#thm:topology-path-connected-implies-connected}
+> Every path-connected space is connected.
+> [!proof]
+> A path image of `[0,1]` cannot cross a separation.
+
+> [!thm] Chapter Verification Test {#thm:topology-connectedness-test}
+> A solution in this chapter is complete only after it names the topology or construction, states the governing definition, checks all hypotheses, performs the relevant open-set, cover, path, quotient, product, metric, or invariant test, and explains why the conclusion follows in this setting.
+> [!proof]
+> The named topology fixes the legal open sets. The definition supplies the test. Hypothesis checks prevent importing stronger metric, Hausdorff, compactness, or path assumptions. The final verification connects the computed test to the claimed conclusion.
+
+### Worked Examples
+
+> [!example] Connected Image {#ex:connected-image}
+> **Problem.** Prove continuous images preserve connectedness.
+> **Setup.** Assume a separation of the image.
 > **Steps.**
-> 1. Pick `x0`.
-> 2. For any `x`, a path from `x0` to `x` has connected image.
-> 3. These connected images share `x0` and their union is the whole space.
-> **Answer.** The space is connected.
-> **Check.** The proof does not claim every connected space has paths.
+> 1. Pull the separated pieces back.
+> 2. The preimages are nonempty disjoint open sets.
+> 3. They cover the domain.
+> **Answer.** This contradicts connectedness.
+> **Check.** This is an invariant proof.
+
+> [!example] Interval Connected Test {#ex:interval-connected-test}
+> **Problem.** Show `(0,1) union (1,2)` is disconnected.
+> **Setup.** Use subspace opens.
+> **Steps.**
+> 1. The two intervals are open in the subspace.
+> 2. They are disjoint and nonempty.
+> 3. They cover the subspace.
+> **Answer.** The space is disconnected.
+> **Check.** The missing point creates the split.
+
+> [!example] Union With Common Point {#ex:union-with-common-point}
+> **Problem.** Show a union of connected subspaces sharing one point is connected.
+> **Setup.** Use contradiction.
+> **Steps.**
+> 1. Put the common point in one side of a supposed separation.
+> 2. Each connected subspace must lie wholly on that side.
+> 3. The other side is empty.
+> **Answer.** The union is connected.
+> **Check.** This proves many glued examples.
 
 ## Common Failure Mode
 
-The common failure is proving path-connectedness when only connectedness is required, or assuming the converse. Repair it by returning to the exact definition.
+The common failure is using a familiar theorem before its hypotheses have been checked. Repair it by naming the topology or construction, stating the exact theorem, and verifying each hypothesis before drawing the conclusion.
 
 ## Practice Directions
 
-- Verify a routine example directly from the definition.
-- Diagnose a near-miss where one hypothesis fails.
-- Build an example in a finite space or a familiar metric space.
-- Explain which theorem is legal and which stronger theorem would need more hypotheses.
+- Do the routine definition check first.
+- Then prove one theorem using only the chapter hypotheses.
+- Then build or diagnose a counterexample.
+- Finish with the synthesis exercise, where at least two chapters interact.
 
 ## Replies
 
-To the first objection: Paths are sufficient for connectedness, not necessary in every topological space.
+To the first objection: the familiar shortcut is valid only under its stated hypotheses.
 
-To the second objection: Pictures must still be translated into separations or interval theorems.
+To the second objection: the stronger conclusion needs extra structure; topology keeps those requirements explicit.

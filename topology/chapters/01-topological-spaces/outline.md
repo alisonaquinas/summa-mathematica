@@ -1,14 +1,21 @@
 # Topological Spaces Outline
 
-- Question: How does a learner decide what is open, closed, and topological before using any metric intuition?
+- Question: How does a learner decide what is open, closed, and topological before using metric intuition?
 - Primary anchor: `def:topology-topological-spaces`
 - Definitions:
+  - `def:topology-topological-spaces`
   - `def:topology-topological-space`
   - `def:topology-open-set`
   - `def:topology-neighborhood`
-- Theorem/test anchor: `thm:topology-topological-spaces-test`
+  - `def:topology-closure-interior-boundary`
+  - `def:topology-limit-point`
+- Theorem/proof anchors:
+  - `thm:topology-closure-test`
+  - `thm:topology-subspace-preview`
+  - `thm:topology-topological-spaces-test`
 - Worked examples:
-  - `ex:topology-check`
-  - `ex:not-topology-check`
-- Exercises: routine, conceptual, proof, synthesis, and error diagnosis.
+  - `ex:topology-finite-check`
+  - `ex:topology-closure-sierpinski`
+  - `ex:topology-limit-point-cofinite`
+- Exercises: concrete routine, conceptual, proof, counterexample/error-diagnosis, and synthesis tasks with solutions.
 - Source stance: clean-room prose with named boundary-source scope checks.

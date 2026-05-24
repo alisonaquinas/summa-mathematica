@@ -2,65 +2,70 @@
   "exercises": [
     {
       "type": "definition-check",
-      "anchor": "exr:topology-bases-and-subbases-routine",
+      "anchor": "exr:topology-bases-and-subbases-1",
       "difficulty": "routine",
-      "originality_signature": "topology-02-bases-and-subbases-routine-clean-room",
-      "solution_anchor": "sol:topology-bases-and-subbases-routine"
+      "prompt": "Test whether `{{a},{b,c},X}` is a basis on `X={a,b,c}`.",
+      "originality_signature": "topology-02-bases-and-subbases-1-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-bases-and-subbases-1"
     },
     {
-      "type": "conceptual-explanation",
-      "anchor": "exr:topology-bases-and-subbases-concept",
+      "type": "subbasis",
+      "anchor": "exr:topology-bases-and-subbases-2",
       "difficulty": "medium",
-      "originality_signature": "topology-02-bases-and-subbases-concept-clean-room",
-      "solution_anchor": "sol:topology-bases-and-subbases-concept"
+      "prompt": "For `S={{a,b},{b,c}}` on `X={a,b,c}`, compute the generated topology.",
+      "originality_signature": "topology-02-bases-and-subbases-2-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-bases-and-subbases-2"
     },
     {
       "type": "proof",
-      "anchor": "exr:topology-bases-and-subbases-proof",
+      "anchor": "exr:topology-bases-and-subbases-3",
       "difficulty": "medium",
-      "originality_signature": "topology-02-bases-and-subbases-proof-clean-room",
-      "solution_anchor": "sol:topology-bases-and-subbases-proof"
+      "prompt": "Prove the basis recognition theorem.",
+      "originality_signature": "topology-02-bases-and-subbases-3-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-bases-and-subbases-3"
+    },
+    {
+      "type": "comparison",
+      "anchor": "exr:topology-bases-and-subbases-4",
+      "difficulty": "medium",
+      "prompt": "Decide whether the discrete topology is finer than every topology on the same set.",
+      "originality_signature": "topology-02-bases-and-subbases-4-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-bases-and-subbases-4"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:topology-bases-and-subbases-synthesis",
+      "anchor": "exr:topology-bases-and-subbases-5",
       "difficulty": "challenge",
-      "originality_signature": "topology-02-bases-and-subbases-synthesis-clean-room",
-      "solution_anchor": "sol:topology-bases-and-subbases-synthesis"
-    },
-    {
-      "type": "error-diagnosis",
-      "anchor": "exr:topology-bases-and-subbases-diagnosis",
-      "difficulty": "medium",
-      "originality_signature": "topology-02-bases-and-subbases-diagnosis-clean-room",
-      "solution_anchor": "sol:topology-bases-and-subbases-diagnosis"
+      "prompt": "Show open rectangles form a basis for the product topology on `R x R`.",
+      "originality_signature": "topology-02-bases-and-subbases-5-clean-room-teaching-audit-remediation",
+      "solution_anchor": "sol:topology-bases-and-subbases-5"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:topology-bases-and-subbases-routine",
-      "exercise_anchor": "exr:topology-bases-and-subbases-routine",
-      "solution": "Use `def:topology-bases-and-subbases` and `thm:topology-bases-and-subbases-test`: identify the topology and hypotheses, perform the definition-check task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-bases-and-subbases-1",
+      "exercise_anchor": "exr:topology-bases-and-subbases-1",
+      "solution": "It covers `X`; all nonempty overlaps are one of the listed sets, so it is a basis."
     },
     {
-      "anchor": "sol:topology-bases-and-subbases-concept",
-      "exercise_anchor": "exr:topology-bases-and-subbases-concept",
-      "solution": "Use `def:topology-bases-and-subbases` and `thm:topology-bases-and-subbases-test`: identify the topology and hypotheses, perform the conceptual-explanation task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-bases-and-subbases-2",
+      "exercise_anchor": "exr:topology-bases-and-subbases-2",
+      "solution": "Finite intersections give `X`, `{a,b}`, `{b,c}`, `{b}`. Arbitrary unions give `emptyset`, `{b}`, `{a,b}`, `{b,c}`, and `X`."
     },
     {
-      "anchor": "sol:topology-bases-and-subbases-proof",
-      "exercise_anchor": "exr:topology-bases-and-subbases-proof",
-      "solution": "Use `def:topology-bases-and-subbases` and `thm:topology-bases-and-subbases-test`: identify the topology and hypotheses, perform the proof task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-bases-and-subbases-3",
+      "exercise_anchor": "exr:topology-bases-and-subbases-3",
+      "solution": "Use the fact that generated opens are unions of basis elements; the pointwise refinement condition reconstructs `U` as such a union."
     },
     {
-      "anchor": "sol:topology-bases-and-subbases-synthesis",
-      "exercise_anchor": "exr:topology-bases-and-subbases-synthesis",
-      "solution": "Use `def:topology-bases-and-subbases` and `thm:topology-bases-and-subbases-test`: identify the topology and hypotheses, perform the synthesis task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-bases-and-subbases-4",
+      "exercise_anchor": "exr:topology-bases-and-subbases-4",
+      "solution": "Yes. Every topology is contained in the power set, which is the discrete topology."
     },
     {
-      "anchor": "sol:topology-bases-and-subbases-diagnosis",
-      "exercise_anchor": "exr:topology-bases-and-subbases-diagnosis",
-      "solution": "Use `def:topology-bases-and-subbases` and `thm:topology-bases-and-subbases-test`: identify the topology and hypotheses, perform the error-diagnosis task, and verify the conclusion against the original definition."
+      "anchor": "sol:topology-bases-and-subbases-5",
+      "exercise_anchor": "exr:topology-bases-and-subbases-5",
+      "solution": "Rectangles cover and their overlaps are rectangles. They equal finite intersections of projection preimages, so they generate the product topology."
     }
   ]
 }

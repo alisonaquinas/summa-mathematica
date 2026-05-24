@@ -1,14 +1,79 @@
 [
   {
-    "id": "ex:applications-of-derivatives-check",
-    "problem": "Check a constructed applications-of-derivatives response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:applications-curve-sketch",
+    "problem": "Describe the increasing, decreasing, and concavity behavior of\n`g(x)=x^4-4x^2`.",
+    "setup": "Use `g'` for monotonicity and `g''` for concavity.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Compute `g'(x)=4x(x^2-2)`.",
+      "Make a sign chart on intervals cut by `-sqrt(2)`, `0`, and `sqrt(2)`.",
+      "Compute `g''(x)=12x^2-8`.",
+      "Make a second sign chart on intervals cut by `+-sqrt(2/3)`."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The function decreases on `(-infty,-sqrt(2))`, increases on\n`(-sqrt(2),0)`, decreases on `(0,sqrt(2))`, and increases on\n`(sqrt(2),infty)`. It is concave up outside `+-sqrt(2/3)` and concave down\nbetween those points.",
+    "check": "The conclusion uses signs on intervals, not isolated derivative\nvalues."
+  },
+  {
+    "id": "ex:applications-closed-interval",
+    "problem": "Find the absolute extrema of `f(x)=x^3-3x^2+1` on `[-1,4]`.",
+    "setup": "Since `f` is continuous on a closed interval, endpoints and\ninterior critical numbers are enough.",
+    "steps": [
+      "Compute `f'(x)=3x(x-2)`.",
+      "List candidates: `-1`, `0`, `2`, `4`.",
+      "Evaluate: `f(-1)=-3`, `f(0)=1`, `f(2)=-3`, `f(4)=17`."
+    ],
+    "answer": "Absolute minimum value `-3` occurs at `x=-1` and `x=2`.\nAbsolute maximum value `17` occurs at `x=4`.",
+    "check": "The endpoint maximum would be missed by solving only `f'=0`."
+  },
+  {
+    "id": "ex:applications-fence-optimization",
+    "problem": "With `120` meters of fence and one side along a river, maximize\nrectangular area.",
+    "setup": "If `x` is each perpendicular side and `y` is the side parallel to\nthe river, then `2x+y=120`.",
+    "steps": [
+      "Write `A=xy`.",
+      "Substitute `y=120-2x` to get `A(x)=120x-2x^2`.",
+      "Use `0 <= x <= 60`.",
+      "Solve `A'(x)=120-4x=0`, so `x=30`.",
+      "Compare with endpoints."
+    ],
+    "answer": "Use `x=30` meters and `y=60` meters, giving maximum area\n`1800` square meters.",
+    "check": "The feasible interval and units match the original fence problem."
+  },
+  {
+    "id": "ex:applications-linearization",
+    "problem": "Estimate `sqrt(25.6)` using a nearby exact square.",
+    "setup": "Use `f(x)=sqrt(x)` at `a=25`.",
+    "steps": [
+      "Compute `f(25)=5`.",
+      "Compute `f'(25)=1/10`.",
+      "Use `L(x)=5+(1/10)(x-25)`."
+    ],
+    "answer": "`sqrt(25.6) approx 5.06`.",
+    "check": "The input change is `0.6`, small compared with `25`, so a local\nline is reasonable."
+  },
+  {
+    "id": "ex:applications-related-rates",
+    "problem": "A `13` meter ladder slides with its foot moving away from the\nwall at `0.8` meters per second. How fast is the top moving when the foot is\n`5` meters from the wall?",
+    "setup": "Let `x` be foot distance and `y` be wall height.",
+    "steps": [
+      "Write `x^2+y^2=169`.",
+      "Differentiate: `2x dx/dt + 2y dy/dt=0`.",
+      "At `x=5`, compute `y=12`.",
+      "Substitute `dx/dt=0.8`."
+    ],
+    "answer": "`dy/dt=-1/3` meter per second. The top moves downward at\n`1/3` meter per second.",
+    "check": "Values were substituted after differentiating, and the sign\nmatches the direction of motion."
+  },
+  {
+    "id": "ex:applications-newton-lhopital",
+    "problem": "Take one Newton step for `x^2-10=0` from `x_0=3`, and state why\nL'Hopital's rule applies to `lim_(x -> 0) sin x / x`.",
+    "setup": "Newton's method uses tangent lines. L'Hopital's rule requires an\nindeterminate quotient form and differentiability.",
+    "steps": [
+      "For `f(x)=x^2-10`, compute `f(3)=-1` and `f'(3)=6`.",
+      "Use `x_1=x_0-f(x_0)/f'(x_0)`.",
+      "For the limit, check the form: numerator and denominator both approach",
+      "Differentiate numerator and denominator."
+    ],
+    "answer": "`x_1=19/6`. The limit is `1` because the differentiated quotient\ntends to `cos 0 / 1 = 1`.",
+    "check": "Both derivative uses state their hypotheses before calculating."
   }
 ]

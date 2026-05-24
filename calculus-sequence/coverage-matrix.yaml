@@ -63,13 +63,18 @@ topics:
   - 04-derivative-rules#thm:calculus-sequence-derivative-rules-test
 - id: topic-applications-of-derivatives
   source: calculus-sequence-repo-derived
-  source_note: Repo-derived source records the teaching intent for Applications Of
-    Derivatives.
+  source_note: Repo-derived source records the teaching intent for derivative applications, including closed-interval extrema, critical numbers, MVT-based monotonicity, concavity, optimization models, linearization and differentials, related rates, Newton's method, L'Hopital's rule where hypotheses hold, and domain/unit checks.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
   - 05-applications-of-derivatives#def:calculus-sequence-applications-of-derivatives
+  - 05-applications-of-derivatives#def:calculus-sequence-critical-number
+  - 05-applications-of-derivatives#thm:calculus-sequence-extreme-value-method
+  - 05-applications-of-derivatives#thm:calculus-sequence-monotonicity-concavity-test
+  - 05-applications-of-derivatives#def:calculus-sequence-optimization-model
+  - 05-applications-of-derivatives#def:calculus-sequence-linearization
+  - 05-applications-of-derivatives#def:calculus-sequence-related-rates-model
   - 05-applications-of-derivatives#thm:calculus-sequence-applications-of-derivatives-test
 - id: topic-integral-meaning
   source: calculus-sequence-repo-derived

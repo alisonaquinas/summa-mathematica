@@ -3,17 +3,66 @@
   "definitions": [
     {
       "id": "def:calculus-sequence-applications-of-derivatives",
-      "term": "Applications Of Derivatives"
+      "deps": []
+    },
+    {
+      "id": "def:calculus-sequence-critical-number",
+      "deps": [
+        "def:calculus-sequence-derivative-function"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-optimization-model",
+      "deps": [
+        "thm:calculus-sequence-extreme-value-method"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-linearization",
+      "deps": [
+        "def:calculus-sequence-derivative-at-a-point"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-related-rates-model",
+      "deps": [
+        "def:calculus-sequence-implicit-differentiation"
+      ]
     }
   ],
   "theorems": [
     {
+      "id": "thm:calculus-sequence-extreme-value-method",
+      "deps": [
+        "def:calculus-sequence-critical-number",
+        "thm:calculus-sequence-continuity-test"
+      ]
+    },
+    {
+      "id": "thm:calculus-sequence-monotonicity-concavity-test",
+      "deps": [
+        "def:calculus-sequence-derivative-function"
+      ]
+    },
+    {
       "id": "thm:calculus-sequence-applications-of-derivatives-test",
-      "term": "Applications Of Derivatives Test"
+      "deps": [
+        "thm:calculus-sequence-extreme-value-method",
+        "thm:calculus-sequence-monotonicity-concavity-test",
+        "def:calculus-sequence-optimization-model",
+        "def:calculus-sequence-linearization",
+        "def:calculus-sequence-related-rates-model"
+      ]
     }
   ],
   "exports": [
     "def:calculus-sequence-applications-of-derivatives",
+    "def:calculus-sequence-critical-number",
+    "thm:calculus-sequence-extreme-value-method",
+    "thm:calculus-sequence-monotonicity-concavity-test",
+    "def:calculus-sequence-optimization-model",
+    "def:calculus-sequence-linearization",
+    "def:calculus-sequence-related-rates-model",
     "thm:calculus-sequence-applications-of-derivatives-test"
   ]
 }

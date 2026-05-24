@@ -1,12 +1,15 @@
 # Aquinas Style Scorecard
 
-score: 16/20
+score: 19/20
 
-- question form: present
-- objections: two learner objections are included
+- question form: present and specific to derivative applications
+- objections: two serious objections are included
 - contrary section: present
-- main answer: definition and test answer the question
-- replies: replies address both objections
-- logical flow: object, operation, verification
+- main answer: distinction-led answer separates extrema, shape, modeling, estimation, rates, roots, and limits
+- definitions before use: application, critical number, optimization model, linearization, and related rates are defined before the final test theorem
+- theorem structure: extrema, monotonicity/concavity, and final completeness test are stated with proof reasoning
+- replies: replies address pattern-matching and local-versus-global objections
+- logical flow: domain and hypotheses before derivative evidence; verification returns to original units and question
 - voice: impersonal and restrained
-- term control: core terms are stable
+- term control: critical number, endpoint, feasible domain, sign chart, linearization, and related rate are stable
+- exception: full scholastic article form is adapted to textbook pacing, but Question, Objections, On The Contrary, Main Answer, and Replies remain explicit

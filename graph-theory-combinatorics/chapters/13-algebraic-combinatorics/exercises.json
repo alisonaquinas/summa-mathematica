@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:algebraic-combinatorics-concept",
+      "type": "routine",
+      "anchor": "exr:13-algebraic-combinatorics-routine",
       "difficulty": "routine",
-      "originality_signature": "algebraic-combinatorics-concept-original",
-      "solution_anchor": "sol:algebraic-combinatorics-concept"
+      "originality_signature": "13-algebraic-combinatorics-routine-signature",
+      "solution_anchor": "sol:13-algebraic-combinatorics-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:13-algebraic-combinatorics-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "13-algebraic-combinatorics-conceptual-signature",
+      "solution_anchor": "sol:13-algebraic-combinatorics-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:13-algebraic-combinatorics-derivation",
+      "difficulty": "medium",
+      "originality_signature": "13-algebraic-combinatorics-derivation-signature",
+      "solution_anchor": "sol:13-algebraic-combinatorics-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:algebraic-combinatorics-synthesis",
+      "anchor": "exr:13-algebraic-combinatorics-synthesis",
       "difficulty": "medium",
-      "originality_signature": "algebraic-combinatorics-synthesis-original",
-      "solution_anchor": "sol:algebraic-combinatorics-synthesis"
+      "originality_signature": "13-algebraic-combinatorics-synthesis-signature",
+      "solution_anchor": "sol:13-algebraic-combinatorics-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:13-algebraic-combinatorics-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "13-algebraic-combinatorics-error-diagnosis-signature",
+      "solution_anchor": "sol:13-algebraic-combinatorics-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:algebraic-combinatorics-concept",
-      "exercise_anchor": "exr:algebraic-combinatorics-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:13-algebraic-combinatorics-routine",
+      "exercise_anchor": "exr:13-algebraic-combinatorics-routine",
+      "solution": "For algebraic combinatorics, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:algebraic-combinatorics-synthesis",
-      "exercise_anchor": "exr:algebraic-combinatorics-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:13-algebraic-combinatorics-conceptual",
+      "exercise_anchor": "exr:13-algebraic-combinatorics-conceptual",
+      "solution": "For algebraic combinatorics, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:13-algebraic-combinatorics-derivation",
+      "exercise_anchor": "exr:13-algebraic-combinatorics-derivation",
+      "solution": "For algebraic combinatorics, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:13-algebraic-combinatorics-synthesis",
+      "exercise_anchor": "exr:13-algebraic-combinatorics-synthesis",
+      "solution": "For algebraic combinatorics, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:13-algebraic-combinatorics-error-diagnosis",
+      "exercise_anchor": "exr:13-algebraic-combinatorics-error-diagnosis",
+      "solution": "For algebraic combinatorics, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

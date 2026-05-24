@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:divide-and-conquer-concept",
+      "type": "routine",
+      "anchor": "exr:14-divide-and-conquer-routine",
       "difficulty": "routine",
-      "originality_signature": "divide-and-conquer-concept-original",
-      "solution_anchor": "sol:divide-and-conquer-concept"
+      "originality_signature": "14-divide-and-conquer-routine-signature",
+      "solution_anchor": "sol:14-divide-and-conquer-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:14-divide-and-conquer-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "14-divide-and-conquer-conceptual-signature",
+      "solution_anchor": "sol:14-divide-and-conquer-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:14-divide-and-conquer-derivation",
+      "difficulty": "medium",
+      "originality_signature": "14-divide-and-conquer-derivation-signature",
+      "solution_anchor": "sol:14-divide-and-conquer-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:divide-and-conquer-synthesis",
+      "anchor": "exr:14-divide-and-conquer-synthesis",
       "difficulty": "medium",
-      "originality_signature": "divide-and-conquer-synthesis-original",
-      "solution_anchor": "sol:divide-and-conquer-synthesis"
+      "originality_signature": "14-divide-and-conquer-synthesis-signature",
+      "solution_anchor": "sol:14-divide-and-conquer-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:14-divide-and-conquer-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "14-divide-and-conquer-error-diagnosis-signature",
+      "solution_anchor": "sol:14-divide-and-conquer-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:divide-and-conquer-concept",
-      "exercise_anchor": "exr:divide-and-conquer-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:14-divide-and-conquer-routine",
+      "exercise_anchor": "exr:14-divide-and-conquer-routine",
+      "solution": "For divide and conquer, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:divide-and-conquer-synthesis",
-      "exercise_anchor": "exr:divide-and-conquer-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:14-divide-and-conquer-conceptual",
+      "exercise_anchor": "exr:14-divide-and-conquer-conceptual",
+      "solution": "For divide and conquer, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:14-divide-and-conquer-derivation",
+      "exercise_anchor": "exr:14-divide-and-conquer-derivation",
+      "solution": "For divide and conquer, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:14-divide-and-conquer-synthesis",
+      "exercise_anchor": "exr:14-divide-and-conquer-synthesis",
+      "solution": "For divide and conquer, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:14-divide-and-conquer-error-diagnosis",
+      "exercise_anchor": "exr:14-divide-and-conquer-error-diagnosis",
+      "solution": "For divide and conquer, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

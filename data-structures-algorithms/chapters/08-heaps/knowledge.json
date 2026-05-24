@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:data-structures-algorithms-heaps",
-      "term": "Heaps"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:data-structures-algorithms-heaps-test",
-      "term": "Heaps Test"
+      "deps": [
+        "def:data-structures-algorithms-heaps"
+      ]
     }
   ],
   "exports": [

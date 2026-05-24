@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:statistical-learning-links-concept",
+      "type": "routine",
+      "anchor": "exr:11-statistical-learning-links-routine",
       "difficulty": "routine",
-      "originality_signature": "statistical-learning-links-concept-original",
-      "solution_anchor": "sol:statistical-learning-links-concept"
+      "originality_signature": "11-statistical-learning-links-routine-signature",
+      "solution_anchor": "sol:11-statistical-learning-links-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:11-statistical-learning-links-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "11-statistical-learning-links-conceptual-signature",
+      "solution_anchor": "sol:11-statistical-learning-links-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:11-statistical-learning-links-derivation",
+      "difficulty": "medium",
+      "originality_signature": "11-statistical-learning-links-derivation-signature",
+      "solution_anchor": "sol:11-statistical-learning-links-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:statistical-learning-links-synthesis",
+      "anchor": "exr:11-statistical-learning-links-synthesis",
       "difficulty": "medium",
-      "originality_signature": "statistical-learning-links-synthesis-original",
-      "solution_anchor": "sol:statistical-learning-links-synthesis"
+      "originality_signature": "11-statistical-learning-links-synthesis-signature",
+      "solution_anchor": "sol:11-statistical-learning-links-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:11-statistical-learning-links-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "11-statistical-learning-links-error-diagnosis-signature",
+      "solution_anchor": "sol:11-statistical-learning-links-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:statistical-learning-links-concept",
-      "exercise_anchor": "exr:statistical-learning-links-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:11-statistical-learning-links-routine",
+      "exercise_anchor": "exr:11-statistical-learning-links-routine",
+      "solution": "For statistical learning links, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:statistical-learning-links-synthesis",
-      "exercise_anchor": "exr:statistical-learning-links-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:11-statistical-learning-links-conceptual",
+      "exercise_anchor": "exr:11-statistical-learning-links-conceptual",
+      "solution": "For statistical learning links, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:11-statistical-learning-links-derivation",
+      "exercise_anchor": "exr:11-statistical-learning-links-derivation",
+      "solution": "For statistical learning links, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:11-statistical-learning-links-synthesis",
+      "exercise_anchor": "exr:11-statistical-learning-links-synthesis",
+      "solution": "For statistical learning links, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:11-statistical-learning-links-error-diagnosis",
+      "exercise_anchor": "exr:11-statistical-learning-links-error-diagnosis",
+      "solution": "For statistical learning links, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

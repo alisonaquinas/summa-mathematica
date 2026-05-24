@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:information-theory-information-theory-synthesis",
-      "term": "Information Theory Synthesis"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:information-theory-information-theory-synthesis-test",
-      "term": "Information Theory Synthesis Test"
+      "deps": [
+        "def:information-theory-information-theory-synthesis"
+      ]
     }
   ],
   "exports": [

@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:graph-theory-combinatorics-extremal-graphs",
-      "term": "Extremal Graphs"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:graph-theory-combinatorics-extremal-graphs-test",
-      "term": "Extremal Graphs Test"
+      "deps": [
+        "def:graph-theory-combinatorics-extremal-graphs"
+      ]
     }
   ],
   "exports": [

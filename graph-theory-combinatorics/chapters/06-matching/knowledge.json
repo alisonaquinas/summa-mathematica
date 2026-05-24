@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:graph-theory-combinatorics-matching",
-      "term": "Matching"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:graph-theory-combinatorics-matching-test",
-      "term": "Matching Test"
+      "deps": [
+        "def:graph-theory-combinatorics-matching"
+      ]
     }
   ],
   "exports": [

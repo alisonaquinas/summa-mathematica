@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:information-theory-statistical-learning-links",
-      "term": "Statistical Learning Links"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:information-theory-statistical-learning-links-test",
-      "term": "Statistical Learning Links Test"
+      "deps": [
+        "def:information-theory-statistical-learning-links"
+      ]
     }
   ],
   "exports": [

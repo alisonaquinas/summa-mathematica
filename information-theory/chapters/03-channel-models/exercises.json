@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:channel-models-concept",
+      "type": "routine",
+      "anchor": "exr:03-channel-models-routine",
       "difficulty": "routine",
-      "originality_signature": "channel-models-concept-original",
-      "solution_anchor": "sol:channel-models-concept"
+      "originality_signature": "03-channel-models-routine-signature",
+      "solution_anchor": "sol:03-channel-models-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:03-channel-models-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "03-channel-models-conceptual-signature",
+      "solution_anchor": "sol:03-channel-models-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:03-channel-models-derivation",
+      "difficulty": "medium",
+      "originality_signature": "03-channel-models-derivation-signature",
+      "solution_anchor": "sol:03-channel-models-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:channel-models-synthesis",
+      "anchor": "exr:03-channel-models-synthesis",
       "difficulty": "medium",
-      "originality_signature": "channel-models-synthesis-original",
-      "solution_anchor": "sol:channel-models-synthesis"
+      "originality_signature": "03-channel-models-synthesis-signature",
+      "solution_anchor": "sol:03-channel-models-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:03-channel-models-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "03-channel-models-error-diagnosis-signature",
+      "solution_anchor": "sol:03-channel-models-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:channel-models-concept",
-      "exercise_anchor": "exr:channel-models-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:03-channel-models-routine",
+      "exercise_anchor": "exr:03-channel-models-routine",
+      "solution": "For channel models, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:channel-models-synthesis",
-      "exercise_anchor": "exr:channel-models-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:03-channel-models-conceptual",
+      "exercise_anchor": "exr:03-channel-models-conceptual",
+      "solution": "For channel models, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:03-channel-models-derivation",
+      "exercise_anchor": "exr:03-channel-models-derivation",
+      "solution": "For channel models, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:03-channel-models-synthesis",
+      "exercise_anchor": "exr:03-channel-models-synthesis",
+      "solution": "For channel models, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:03-channel-models-error-diagnosis",
+      "exercise_anchor": "exr:03-channel-models-error-diagnosis",
+      "solution": "For channel models, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:information-theory-information-geometry",
-      "term": "Information Geometry"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:information-theory-information-geometry-test",
-      "term": "Information Geometry Test"
+      "deps": [
+        "def:information-theory-information-geometry"
+      ]
     }
   ],
   "exports": [

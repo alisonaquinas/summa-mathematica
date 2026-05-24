@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:data-structures-algorithms-divide-and-conquer",
-      "term": "Divide And Conquer"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:data-structures-algorithms-divide-and-conquer-test",
-      "term": "Divide And Conquer Test"
+      "deps": [
+        "def:data-structures-algorithms-divide-and-conquer"
+      ]
     }
   ],
   "exports": [

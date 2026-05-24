@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:typicality-concept",
+      "type": "routine",
+      "anchor": "exr:06-typicality-routine",
       "difficulty": "routine",
-      "originality_signature": "typicality-concept-original",
-      "solution_anchor": "sol:typicality-concept"
+      "originality_signature": "06-typicality-routine-signature",
+      "solution_anchor": "sol:06-typicality-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:06-typicality-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "06-typicality-conceptual-signature",
+      "solution_anchor": "sol:06-typicality-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:06-typicality-derivation",
+      "difficulty": "medium",
+      "originality_signature": "06-typicality-derivation-signature",
+      "solution_anchor": "sol:06-typicality-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:typicality-synthesis",
+      "anchor": "exr:06-typicality-synthesis",
       "difficulty": "medium",
-      "originality_signature": "typicality-synthesis-original",
-      "solution_anchor": "sol:typicality-synthesis"
+      "originality_signature": "06-typicality-synthesis-signature",
+      "solution_anchor": "sol:06-typicality-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:06-typicality-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "06-typicality-error-diagnosis-signature",
+      "solution_anchor": "sol:06-typicality-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:typicality-concept",
-      "exercise_anchor": "exr:typicality-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:06-typicality-routine",
+      "exercise_anchor": "exr:06-typicality-routine",
+      "solution": "For typicality, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:typicality-synthesis",
-      "exercise_anchor": "exr:typicality-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:06-typicality-conceptual",
+      "exercise_anchor": "exr:06-typicality-conceptual",
+      "solution": "For typicality, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:06-typicality-derivation",
+      "exercise_anchor": "exr:06-typicality-derivation",
+      "solution": "For typicality, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:06-typicality-synthesis",
+      "exercise_anchor": "exr:06-typicality-synthesis",
+      "solution": "For typicality, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:06-typicality-error-diagnosis",
+      "exercise_anchor": "exr:06-typicality-error-diagnosis",
+      "solution": "For typicality, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

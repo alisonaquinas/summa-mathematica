@@ -1,13 +1,25 @@
-# Outline
+# Data Structures Algorithms Synthesis
 
-## Anchors
+## Aim
 
-- `def:data-structures-algorithms-data-structures-algorithms-synthesis`
-- `thm:data-structures-algorithms-data-structures-algorithms-synthesis-test`
+Replace the generic scaffold with a topic-specific chapter on data structures algorithms synthesis.
 
-## Sections
+## Sequence
 
-1. Question and objections.
-2. Definition.
-3. Test theorem.
-4. Replies and exercises.
+- Algorithm/structure selection
+- workload modeling
+- representation tradeoffs
+- complexity-driven design
+- end-to-end problem solving across arrays
+- hashes
+- trees
+- heaps
+- worked routine example
+- diagnostic example
+- practice with verification
+
+## Transfer Checks
+
+- The learner can name the object and hypotheses.
+- The learner can perform a representative construction.
+- The learner can reject a near-miss by citing the failed condition.

@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:data-structures-algorithms-graph-search",
-      "term": "Graph Search"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:data-structures-algorithms-graph-search-test",
-      "term": "Graph Search Test"
+      "deps": [
+        "def:data-structures-algorithms-graph-search"
+      ]
     }
   ],
   "exports": [

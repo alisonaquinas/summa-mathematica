@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:stacks-and-queues-concept",
+      "type": "routine",
+      "anchor": "exr:04-stacks-and-queues-routine",
       "difficulty": "routine",
-      "originality_signature": "stacks-and-queues-concept-original",
-      "solution_anchor": "sol:stacks-and-queues-concept"
+      "originality_signature": "04-stacks-and-queues-routine-signature",
+      "solution_anchor": "sol:04-stacks-and-queues-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:04-stacks-and-queues-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "04-stacks-and-queues-conceptual-signature",
+      "solution_anchor": "sol:04-stacks-and-queues-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:04-stacks-and-queues-derivation",
+      "difficulty": "medium",
+      "originality_signature": "04-stacks-and-queues-derivation-signature",
+      "solution_anchor": "sol:04-stacks-and-queues-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:stacks-and-queues-synthesis",
+      "anchor": "exr:04-stacks-and-queues-synthesis",
       "difficulty": "medium",
-      "originality_signature": "stacks-and-queues-synthesis-original",
-      "solution_anchor": "sol:stacks-and-queues-synthesis"
+      "originality_signature": "04-stacks-and-queues-synthesis-signature",
+      "solution_anchor": "sol:04-stacks-and-queues-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:04-stacks-and-queues-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "04-stacks-and-queues-error-diagnosis-signature",
+      "solution_anchor": "sol:04-stacks-and-queues-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:stacks-and-queues-concept",
-      "exercise_anchor": "exr:stacks-and-queues-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:04-stacks-and-queues-routine",
+      "exercise_anchor": "exr:04-stacks-and-queues-routine",
+      "solution": "For stacks and queues, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:stacks-and-queues-synthesis",
-      "exercise_anchor": "exr:stacks-and-queues-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:04-stacks-and-queues-conceptual",
+      "exercise_anchor": "exr:04-stacks-and-queues-conceptual",
+      "solution": "For stacks and queues, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:04-stacks-and-queues-derivation",
+      "exercise_anchor": "exr:04-stacks-and-queues-derivation",
+      "solution": "For stacks and queues, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:04-stacks-and-queues-synthesis",
+      "exercise_anchor": "exr:04-stacks-and-queues-synthesis",
+      "solution": "For stacks and queues, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:04-stacks-and-queues-error-diagnosis",
+      "exercise_anchor": "exr:04-stacks-and-queues-error-diagnosis",
+      "solution": "For stacks and queues, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

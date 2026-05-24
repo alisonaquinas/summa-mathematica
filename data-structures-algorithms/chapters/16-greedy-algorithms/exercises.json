@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:greedy-algorithms-concept",
+      "type": "routine",
+      "anchor": "exr:16-greedy-algorithms-routine",
       "difficulty": "routine",
-      "originality_signature": "greedy-algorithms-concept-original",
-      "solution_anchor": "sol:greedy-algorithms-concept"
+      "originality_signature": "16-greedy-algorithms-routine-signature",
+      "solution_anchor": "sol:16-greedy-algorithms-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:16-greedy-algorithms-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "16-greedy-algorithms-conceptual-signature",
+      "solution_anchor": "sol:16-greedy-algorithms-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:16-greedy-algorithms-derivation",
+      "difficulty": "medium",
+      "originality_signature": "16-greedy-algorithms-derivation-signature",
+      "solution_anchor": "sol:16-greedy-algorithms-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:greedy-algorithms-synthesis",
+      "anchor": "exr:16-greedy-algorithms-synthesis",
       "difficulty": "medium",
-      "originality_signature": "greedy-algorithms-synthesis-original",
-      "solution_anchor": "sol:greedy-algorithms-synthesis"
+      "originality_signature": "16-greedy-algorithms-synthesis-signature",
+      "solution_anchor": "sol:16-greedy-algorithms-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:16-greedy-algorithms-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "16-greedy-algorithms-error-diagnosis-signature",
+      "solution_anchor": "sol:16-greedy-algorithms-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:greedy-algorithms-concept",
-      "exercise_anchor": "exr:greedy-algorithms-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:16-greedy-algorithms-routine",
+      "exercise_anchor": "exr:16-greedy-algorithms-routine",
+      "solution": "For greedy algorithms, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:greedy-algorithms-synthesis",
-      "exercise_anchor": "exr:greedy-algorithms-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:16-greedy-algorithms-conceptual",
+      "exercise_anchor": "exr:16-greedy-algorithms-conceptual",
+      "solution": "For greedy algorithms, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:16-greedy-algorithms-derivation",
+      "exercise_anchor": "exr:16-greedy-algorithms-derivation",
+      "solution": "For greedy algorithms, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:16-greedy-algorithms-synthesis",
+      "exercise_anchor": "exr:16-greedy-algorithms-synthesis",
+      "solution": "For greedy algorithms, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:16-greedy-algorithms-error-diagnosis",
+      "exercise_anchor": "exr:16-greedy-algorithms-error-diagnosis",
+      "solution": "For greedy algorithms, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

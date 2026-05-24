@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:selection-concept",
+      "type": "routine",
+      "anchor": "exr:13-selection-routine",
       "difficulty": "routine",
-      "originality_signature": "selection-concept-original",
-      "solution_anchor": "sol:selection-concept"
+      "originality_signature": "13-selection-routine-signature",
+      "solution_anchor": "sol:13-selection-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:13-selection-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "13-selection-conceptual-signature",
+      "solution_anchor": "sol:13-selection-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:13-selection-derivation",
+      "difficulty": "medium",
+      "originality_signature": "13-selection-derivation-signature",
+      "solution_anchor": "sol:13-selection-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:selection-synthesis",
+      "anchor": "exr:13-selection-synthesis",
       "difficulty": "medium",
-      "originality_signature": "selection-synthesis-original",
-      "solution_anchor": "sol:selection-synthesis"
+      "originality_signature": "13-selection-synthesis-signature",
+      "solution_anchor": "sol:13-selection-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:13-selection-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "13-selection-error-diagnosis-signature",
+      "solution_anchor": "sol:13-selection-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:selection-concept",
-      "exercise_anchor": "exr:selection-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:13-selection-routine",
+      "exercise_anchor": "exr:13-selection-routine",
+      "solution": "For selection, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:selection-synthesis",
-      "exercise_anchor": "exr:selection-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:13-selection-conceptual",
+      "exercise_anchor": "exr:13-selection-conceptual",
+      "solution": "For selection, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:13-selection-derivation",
+      "exercise_anchor": "exr:13-selection-derivation",
+      "solution": "For selection, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:13-selection-synthesis",
+      "exercise_anchor": "exr:13-selection-synthesis",
+      "solution": "For selection, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:13-selection-error-diagnosis",
+      "exercise_anchor": "exr:13-selection-error-diagnosis",
+      "solution": "For selection, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

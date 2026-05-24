@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:data-structures-algorithms-arrays-and-lists",
-      "term": "Arrays And Lists"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:data-structures-algorithms-arrays-and-lists-test",
-      "term": "Arrays And Lists Test"
+      "deps": [
+        "def:data-structures-algorithms-arrays-and-lists"
+      ]
     }
   ],
   "exports": [

@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:dynamic-programming-concept",
+      "type": "routine",
+      "anchor": "exr:15-dynamic-programming-routine",
       "difficulty": "routine",
-      "originality_signature": "dynamic-programming-concept-original",
-      "solution_anchor": "sol:dynamic-programming-concept"
+      "originality_signature": "15-dynamic-programming-routine-signature",
+      "solution_anchor": "sol:15-dynamic-programming-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:15-dynamic-programming-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "15-dynamic-programming-conceptual-signature",
+      "solution_anchor": "sol:15-dynamic-programming-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:15-dynamic-programming-derivation",
+      "difficulty": "medium",
+      "originality_signature": "15-dynamic-programming-derivation-signature",
+      "solution_anchor": "sol:15-dynamic-programming-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:dynamic-programming-synthesis",
+      "anchor": "exr:15-dynamic-programming-synthesis",
       "difficulty": "medium",
-      "originality_signature": "dynamic-programming-synthesis-original",
-      "solution_anchor": "sol:dynamic-programming-synthesis"
+      "originality_signature": "15-dynamic-programming-synthesis-signature",
+      "solution_anchor": "sol:15-dynamic-programming-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:15-dynamic-programming-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "15-dynamic-programming-error-diagnosis-signature",
+      "solution_anchor": "sol:15-dynamic-programming-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:dynamic-programming-concept",
-      "exercise_anchor": "exr:dynamic-programming-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:15-dynamic-programming-routine",
+      "exercise_anchor": "exr:15-dynamic-programming-routine",
+      "solution": "For dynamic programming, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:dynamic-programming-synthesis",
-      "exercise_anchor": "exr:dynamic-programming-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:15-dynamic-programming-conceptual",
+      "exercise_anchor": "exr:15-dynamic-programming-conceptual",
+      "solution": "For dynamic programming, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:15-dynamic-programming-derivation",
+      "exercise_anchor": "exr:15-dynamic-programming-derivation",
+      "solution": "For dynamic programming, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:15-dynamic-programming-synthesis",
+      "exercise_anchor": "exr:15-dynamic-programming-synthesis",
+      "solution": "For dynamic programming, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:15-dynamic-programming-error-diagnosis",
+      "exercise_anchor": "exr:15-dynamic-programming-error-diagnosis",
+      "solution": "For dynamic programming, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

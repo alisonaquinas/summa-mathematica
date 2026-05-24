@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:data-structures-algorithms-trees",
-      "term": "Trees"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:data-structures-algorithms-trees-test",
-      "term": "Trees Test"
+      "deps": [
+        "def:data-structures-algorithms-trees"
+      ]
     }
   ],
   "exports": [

@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:data-structures-algorithms-dynamic-programming",
-      "term": "Dynamic Programming"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:data-structures-algorithms-dynamic-programming-test",
-      "term": "Dynamic Programming Test"
+      "deps": [
+        "def:data-structures-algorithms-dynamic-programming"
+      ]
     }
   ],
   "exports": [

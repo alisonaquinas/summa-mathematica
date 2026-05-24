@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:coloring-concept",
+      "type": "routine",
+      "anchor": "exr:08-coloring-routine",
       "difficulty": "routine",
-      "originality_signature": "coloring-concept-original",
-      "solution_anchor": "sol:coloring-concept"
+      "originality_signature": "08-coloring-routine-signature",
+      "solution_anchor": "sol:08-coloring-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:08-coloring-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "08-coloring-conceptual-signature",
+      "solution_anchor": "sol:08-coloring-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:08-coloring-derivation",
+      "difficulty": "medium",
+      "originality_signature": "08-coloring-derivation-signature",
+      "solution_anchor": "sol:08-coloring-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:coloring-synthesis",
+      "anchor": "exr:08-coloring-synthesis",
       "difficulty": "medium",
-      "originality_signature": "coloring-synthesis-original",
-      "solution_anchor": "sol:coloring-synthesis"
+      "originality_signature": "08-coloring-synthesis-signature",
+      "solution_anchor": "sol:08-coloring-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:08-coloring-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "08-coloring-error-diagnosis-signature",
+      "solution_anchor": "sol:08-coloring-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:coloring-concept",
-      "exercise_anchor": "exr:coloring-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:08-coloring-routine",
+      "exercise_anchor": "exr:08-coloring-routine",
+      "solution": "For coloring, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:coloring-synthesis",
-      "exercise_anchor": "exr:coloring-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:08-coloring-conceptual",
+      "exercise_anchor": "exr:08-coloring-conceptual",
+      "solution": "For coloring, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:08-coloring-derivation",
+      "exercise_anchor": "exr:08-coloring-derivation",
+      "solution": "For coloring, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:08-coloring-synthesis",
+      "exercise_anchor": "exr:08-coloring-synthesis",
+      "solution": "For coloring, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:08-coloring-error-diagnosis",
+      "exercise_anchor": "exr:08-coloring-error-diagnosis",
+      "solution": "For coloring, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

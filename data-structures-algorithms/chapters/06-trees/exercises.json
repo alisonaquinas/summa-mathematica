@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:trees-concept",
+      "type": "routine",
+      "anchor": "exr:06-trees-routine",
       "difficulty": "routine",
-      "originality_signature": "trees-concept-original",
-      "solution_anchor": "sol:trees-concept"
+      "originality_signature": "06-trees-routine-signature",
+      "solution_anchor": "sol:06-trees-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:06-trees-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "06-trees-conceptual-signature",
+      "solution_anchor": "sol:06-trees-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:06-trees-derivation",
+      "difficulty": "medium",
+      "originality_signature": "06-trees-derivation-signature",
+      "solution_anchor": "sol:06-trees-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:trees-synthesis",
+      "anchor": "exr:06-trees-synthesis",
       "difficulty": "medium",
-      "originality_signature": "trees-synthesis-original",
-      "solution_anchor": "sol:trees-synthesis"
+      "originality_signature": "06-trees-synthesis-signature",
+      "solution_anchor": "sol:06-trees-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:06-trees-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "06-trees-error-diagnosis-signature",
+      "solution_anchor": "sol:06-trees-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:trees-concept",
-      "exercise_anchor": "exr:trees-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:06-trees-routine",
+      "exercise_anchor": "exr:06-trees-routine",
+      "solution": "For trees, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:trees-synthesis",
-      "exercise_anchor": "exr:trees-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:06-trees-conceptual",
+      "exercise_anchor": "exr:06-trees-conceptual",
+      "solution": "For trees, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:06-trees-derivation",
+      "exercise_anchor": "exr:06-trees-derivation",
+      "solution": "For trees, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:06-trees-synthesis",
+      "exercise_anchor": "exr:06-trees-synthesis",
+      "solution": "For trees, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:06-trees-error-diagnosis",
+      "exercise_anchor": "exr:06-trees-error-diagnosis",
+      "solution": "For trees, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

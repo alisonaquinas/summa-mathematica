@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:data-structures-algorithms-sorting",
-      "term": "Sorting"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:data-structures-algorithms-sorting-test",
-      "term": "Sorting Test"
+      "deps": [
+        "def:data-structures-algorithms-sorting"
+      ]
     }
   ],
   "exports": [

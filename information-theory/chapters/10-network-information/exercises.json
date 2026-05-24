@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:network-information-concept",
+      "type": "routine",
+      "anchor": "exr:10-network-information-routine",
       "difficulty": "routine",
-      "originality_signature": "network-information-concept-original",
-      "solution_anchor": "sol:network-information-concept"
+      "originality_signature": "10-network-information-routine-signature",
+      "solution_anchor": "sol:10-network-information-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:10-network-information-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "10-network-information-conceptual-signature",
+      "solution_anchor": "sol:10-network-information-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:10-network-information-derivation",
+      "difficulty": "medium",
+      "originality_signature": "10-network-information-derivation-signature",
+      "solution_anchor": "sol:10-network-information-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:network-information-synthesis",
+      "anchor": "exr:10-network-information-synthesis",
       "difficulty": "medium",
-      "originality_signature": "network-information-synthesis-original",
-      "solution_anchor": "sol:network-information-synthesis"
+      "originality_signature": "10-network-information-synthesis-signature",
+      "solution_anchor": "sol:10-network-information-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:10-network-information-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "10-network-information-error-diagnosis-signature",
+      "solution_anchor": "sol:10-network-information-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:network-information-concept",
-      "exercise_anchor": "exr:network-information-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:10-network-information-routine",
+      "exercise_anchor": "exr:10-network-information-routine",
+      "solution": "For network information, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:network-information-synthesis",
-      "exercise_anchor": "exr:network-information-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:10-network-information-conceptual",
+      "exercise_anchor": "exr:10-network-information-conceptual",
+      "solution": "For network information, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:10-network-information-derivation",
+      "exercise_anchor": "exr:10-network-information-derivation",
+      "solution": "For network information, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:10-network-information-synthesis",
+      "exercise_anchor": "exr:10-network-information-synthesis",
+      "solution": "For network information, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:10-network-information-error-diagnosis",
+      "exercise_anchor": "exr:10-network-information-error-diagnosis",
+      "solution": "For network information, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

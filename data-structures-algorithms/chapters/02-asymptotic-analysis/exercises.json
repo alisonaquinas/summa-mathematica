@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:asymptotic-analysis-concept",
+      "type": "routine",
+      "anchor": "exr:02-asymptotic-analysis-routine",
       "difficulty": "routine",
-      "originality_signature": "asymptotic-analysis-concept-original",
-      "solution_anchor": "sol:asymptotic-analysis-concept"
+      "originality_signature": "02-asymptotic-analysis-routine-signature",
+      "solution_anchor": "sol:02-asymptotic-analysis-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:02-asymptotic-analysis-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "02-asymptotic-analysis-conceptual-signature",
+      "solution_anchor": "sol:02-asymptotic-analysis-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:02-asymptotic-analysis-derivation",
+      "difficulty": "medium",
+      "originality_signature": "02-asymptotic-analysis-derivation-signature",
+      "solution_anchor": "sol:02-asymptotic-analysis-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:asymptotic-analysis-synthesis",
+      "anchor": "exr:02-asymptotic-analysis-synthesis",
       "difficulty": "medium",
-      "originality_signature": "asymptotic-analysis-synthesis-original",
-      "solution_anchor": "sol:asymptotic-analysis-synthesis"
+      "originality_signature": "02-asymptotic-analysis-synthesis-signature",
+      "solution_anchor": "sol:02-asymptotic-analysis-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:02-asymptotic-analysis-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "02-asymptotic-analysis-error-diagnosis-signature",
+      "solution_anchor": "sol:02-asymptotic-analysis-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:asymptotic-analysis-concept",
-      "exercise_anchor": "exr:asymptotic-analysis-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:02-asymptotic-analysis-routine",
+      "exercise_anchor": "exr:02-asymptotic-analysis-routine",
+      "solution": "For asymptotic analysis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:asymptotic-analysis-synthesis",
-      "exercise_anchor": "exr:asymptotic-analysis-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:02-asymptotic-analysis-conceptual",
+      "exercise_anchor": "exr:02-asymptotic-analysis-conceptual",
+      "solution": "For asymptotic analysis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:02-asymptotic-analysis-derivation",
+      "exercise_anchor": "exr:02-asymptotic-analysis-derivation",
+      "solution": "For asymptotic analysis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:02-asymptotic-analysis-synthesis",
+      "exercise_anchor": "exr:02-asymptotic-analysis-synthesis",
+      "solution": "For asymptotic analysis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:02-asymptotic-analysis-error-diagnosis",
+      "exercise_anchor": "exr:02-asymptotic-analysis-error-diagnosis",
+      "solution": "For asymptotic analysis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

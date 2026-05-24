@@ -1,13 +1,25 @@
-# Outline
+# Extremal Graphs
 
-## Anchors
+## Aim
 
-- `def:graph-theory-combinatorics-extremal-graphs`
-- `thm:graph-theory-combinatorics-extremal-graphs-test`
+Replace the generic scaffold with a topic-specific chapter on extremal graphs.
 
-## Sections
+## Sequence
 
-1. Question and objections.
-2. Definition.
-3. Test theorem.
-4. Replies and exercises.
+- Mantel theorem
+- Turan graphs `T(n
+- r)`
+- Turan theorem
+- extremal number `ex(n
+- F)`
+- forbidden subgraphs
+- bipartite Zarankiewicz/Kovari-Sos-Turan statement-level contrast
+- worked routine example
+- diagnostic example
+- practice with verification
+
+## Transfer Checks
+
+- The learner can name the object and hypotheses.
+- The learner can perform a representative construction.
+- The learner can reject a near-miss by citing the failed condition.

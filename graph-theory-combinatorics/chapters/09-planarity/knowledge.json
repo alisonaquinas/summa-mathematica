@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:graph-theory-combinatorics-planarity",
-      "term": "Planarity"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:graph-theory-combinatorics-planarity-test",
-      "term": "Planarity Test"
+      "deps": [
+        "def:graph-theory-combinatorics-planarity"
+      ]
     }
   ],
   "exports": [

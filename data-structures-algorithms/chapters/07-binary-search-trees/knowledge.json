@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:data-structures-algorithms-binary-search-trees",
-      "term": "Binary Search Trees"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:data-structures-algorithms-binary-search-trees-test",
-      "term": "Binary Search Trees Test"
+      "deps": [
+        "def:data-structures-algorithms-binary-search-trees"
+      ]
     }
   ],
   "exports": [

@@ -1,13 +1,25 @@
-# Outline
+# Typicality
 
-## Anchors
+## Aim
 
-- `def:information-theory-typicality`
-- `thm:information-theory-typicality-test`
+Replace the generic scaffold with a topic-specific chapter on typicality.
 
-## Sections
+## Sequence
 
-1. Question and objections.
-2. Definition.
-3. Test theorem.
-4. Replies and exercises.
+- AEP
+- weak/entropy typicality
+- strong/letter typicality
+- typical sets
+- size/probability behavior
+- joint
+- conditional typicality
+- source-coding proof intuition
+- worked routine example
+- diagnostic example
+- practice with verification
+
+## Transfer Checks
+
+- The learner can name the object and hypotheses.
+- The learner can perform a representative construction.
+- The learner can reject a near-miss by citing the failed condition.

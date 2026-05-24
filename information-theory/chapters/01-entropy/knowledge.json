@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:information-theory-entropy",
-      "term": "Entropy"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:information-theory-entropy-test",
-      "term": "Entropy Test"
+      "deps": [
+        "def:information-theory-entropy"
+      ]
     }
   ],
   "exports": [

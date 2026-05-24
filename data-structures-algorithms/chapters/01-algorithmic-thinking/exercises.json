@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:algorithmic-thinking-concept",
+      "type": "routine",
+      "anchor": "exr:01-algorithmic-thinking-routine",
       "difficulty": "routine",
-      "originality_signature": "algorithmic-thinking-concept-original",
-      "solution_anchor": "sol:algorithmic-thinking-concept"
+      "originality_signature": "01-algorithmic-thinking-routine-signature",
+      "solution_anchor": "sol:01-algorithmic-thinking-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:01-algorithmic-thinking-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "01-algorithmic-thinking-conceptual-signature",
+      "solution_anchor": "sol:01-algorithmic-thinking-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:01-algorithmic-thinking-derivation",
+      "difficulty": "medium",
+      "originality_signature": "01-algorithmic-thinking-derivation-signature",
+      "solution_anchor": "sol:01-algorithmic-thinking-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:algorithmic-thinking-synthesis",
+      "anchor": "exr:01-algorithmic-thinking-synthesis",
       "difficulty": "medium",
-      "originality_signature": "algorithmic-thinking-synthesis-original",
-      "solution_anchor": "sol:algorithmic-thinking-synthesis"
+      "originality_signature": "01-algorithmic-thinking-synthesis-signature",
+      "solution_anchor": "sol:01-algorithmic-thinking-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:01-algorithmic-thinking-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "01-algorithmic-thinking-error-diagnosis-signature",
+      "solution_anchor": "sol:01-algorithmic-thinking-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:algorithmic-thinking-concept",
-      "exercise_anchor": "exr:algorithmic-thinking-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:01-algorithmic-thinking-routine",
+      "exercise_anchor": "exr:01-algorithmic-thinking-routine",
+      "solution": "For algorithmic thinking, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:algorithmic-thinking-synthesis",
-      "exercise_anchor": "exr:algorithmic-thinking-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:01-algorithmic-thinking-conceptual",
+      "exercise_anchor": "exr:01-algorithmic-thinking-conceptual",
+      "solution": "For algorithmic thinking, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:01-algorithmic-thinking-derivation",
+      "exercise_anchor": "exr:01-algorithmic-thinking-derivation",
+      "solution": "For algorithmic thinking, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:01-algorithmic-thinking-synthesis",
+      "exercise_anchor": "exr:01-algorithmic-thinking-synthesis",
+      "solution": "For algorithmic thinking, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:01-algorithmic-thinking-error-diagnosis",
+      "exercise_anchor": "exr:01-algorithmic-thinking-error-diagnosis",
+      "solution": "For algorithmic thinking, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

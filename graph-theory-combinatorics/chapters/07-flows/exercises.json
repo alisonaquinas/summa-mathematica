@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:flows-concept",
+      "type": "routine",
+      "anchor": "exr:07-flows-routine",
       "difficulty": "routine",
-      "originality_signature": "flows-concept-original",
-      "solution_anchor": "sol:flows-concept"
+      "originality_signature": "07-flows-routine-signature",
+      "solution_anchor": "sol:07-flows-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:07-flows-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "07-flows-conceptual-signature",
+      "solution_anchor": "sol:07-flows-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:07-flows-derivation",
+      "difficulty": "medium",
+      "originality_signature": "07-flows-derivation-signature",
+      "solution_anchor": "sol:07-flows-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:flows-synthesis",
+      "anchor": "exr:07-flows-synthesis",
       "difficulty": "medium",
-      "originality_signature": "flows-synthesis-original",
-      "solution_anchor": "sol:flows-synthesis"
+      "originality_signature": "07-flows-synthesis-signature",
+      "solution_anchor": "sol:07-flows-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:07-flows-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "07-flows-error-diagnosis-signature",
+      "solution_anchor": "sol:07-flows-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:flows-concept",
-      "exercise_anchor": "exr:flows-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:07-flows-routine",
+      "exercise_anchor": "exr:07-flows-routine",
+      "solution": "For flows, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:flows-synthesis",
-      "exercise_anchor": "exr:flows-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:07-flows-conceptual",
+      "exercise_anchor": "exr:07-flows-conceptual",
+      "solution": "For flows, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:07-flows-derivation",
+      "exercise_anchor": "exr:07-flows-derivation",
+      "solution": "For flows, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:07-flows-synthesis",
+      "exercise_anchor": "exr:07-flows-synthesis",
+      "solution": "For flows, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:07-flows-error-diagnosis",
+      "exercise_anchor": "exr:07-flows-error-diagnosis",
+      "solution": "For flows, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

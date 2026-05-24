@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:data-structures-algorithms-graphs",
-      "term": "Graphs"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:data-structures-algorithms-graphs-test",
-      "term": "Graphs Test"
+      "deps": [
+        "def:data-structures-algorithms-graphs"
+      ]
     }
   ],
   "exports": [

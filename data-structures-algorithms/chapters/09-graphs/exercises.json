@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:graphs-concept",
+      "type": "routine",
+      "anchor": "exr:09-graphs-routine",
       "difficulty": "routine",
-      "originality_signature": "graphs-concept-original",
-      "solution_anchor": "sol:graphs-concept"
+      "originality_signature": "09-graphs-routine-signature",
+      "solution_anchor": "sol:09-graphs-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:09-graphs-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "09-graphs-conceptual-signature",
+      "solution_anchor": "sol:09-graphs-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:09-graphs-derivation",
+      "difficulty": "medium",
+      "originality_signature": "09-graphs-derivation-signature",
+      "solution_anchor": "sol:09-graphs-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:graphs-synthesis",
+      "anchor": "exr:09-graphs-synthesis",
       "difficulty": "medium",
-      "originality_signature": "graphs-synthesis-original",
-      "solution_anchor": "sol:graphs-synthesis"
+      "originality_signature": "09-graphs-synthesis-signature",
+      "solution_anchor": "sol:09-graphs-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:09-graphs-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "09-graphs-error-diagnosis-signature",
+      "solution_anchor": "sol:09-graphs-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:graphs-concept",
-      "exercise_anchor": "exr:graphs-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:09-graphs-routine",
+      "exercise_anchor": "exr:09-graphs-routine",
+      "solution": "For graphs, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:graphs-synthesis",
-      "exercise_anchor": "exr:graphs-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:09-graphs-conceptual",
+      "exercise_anchor": "exr:09-graphs-conceptual",
+      "solution": "For graphs, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:09-graphs-derivation",
+      "exercise_anchor": "exr:09-graphs-derivation",
+      "solution": "For graphs, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:09-graphs-synthesis",
+      "exercise_anchor": "exr:09-graphs-synthesis",
+      "solution": "For graphs, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:09-graphs-error-diagnosis",
+      "exercise_anchor": "exr:09-graphs-error-diagnosis",
+      "solution": "For graphs, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

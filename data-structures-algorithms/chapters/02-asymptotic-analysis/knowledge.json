@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:data-structures-algorithms-asymptotic-analysis",
-      "term": "Asymptotic Analysis"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:data-structures-algorithms-asymptotic-analysis-test",
-      "term": "Asymptotic Analysis Test"
+      "deps": [
+        "def:data-structures-algorithms-asymptotic-analysis"
+      ]
     }
   ],
   "exports": [

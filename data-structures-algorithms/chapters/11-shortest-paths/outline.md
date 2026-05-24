@@ -1,13 +1,24 @@
-# Outline
+# Shortest Paths
 
-## Anchors
+## Aim
 
-- `def:data-structures-algorithms-shortest-paths`
-- `thm:data-structures-algorithms-shortest-paths-test`
+Replace the generic scaffold with a topic-specific chapter on shortest paths.
 
-## Sections
+## Sequence
 
-1. Question and objections.
-2. Definition.
-3. Test theorem.
-4. Replies and exercises.
+- Weighted shortest paths
+- relaxation
+- Dijkstra assumptions
+- priority queues
+- Bellman-Ford with negative edges
+- unweighted BFS relation
+- path reconstruction
+- worked routine example
+- diagnostic example
+- practice with verification
+
+## Transfer Checks
+
+- The learner can name the object and hypotheses.
+- The learner can perform a representative construction.
+- The learner can reject a near-miss by citing the failed condition.

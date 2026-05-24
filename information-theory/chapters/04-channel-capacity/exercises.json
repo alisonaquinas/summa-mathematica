@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:channel-capacity-concept",
+      "type": "routine",
+      "anchor": "exr:04-channel-capacity-routine",
       "difficulty": "routine",
-      "originality_signature": "channel-capacity-concept-original",
-      "solution_anchor": "sol:channel-capacity-concept"
+      "originality_signature": "04-channel-capacity-routine-signature",
+      "solution_anchor": "sol:04-channel-capacity-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:04-channel-capacity-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "04-channel-capacity-conceptual-signature",
+      "solution_anchor": "sol:04-channel-capacity-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:04-channel-capacity-derivation",
+      "difficulty": "medium",
+      "originality_signature": "04-channel-capacity-derivation-signature",
+      "solution_anchor": "sol:04-channel-capacity-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:channel-capacity-synthesis",
+      "anchor": "exr:04-channel-capacity-synthesis",
       "difficulty": "medium",
-      "originality_signature": "channel-capacity-synthesis-original",
-      "solution_anchor": "sol:channel-capacity-synthesis"
+      "originality_signature": "04-channel-capacity-synthesis-signature",
+      "solution_anchor": "sol:04-channel-capacity-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:04-channel-capacity-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "04-channel-capacity-error-diagnosis-signature",
+      "solution_anchor": "sol:04-channel-capacity-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:channel-capacity-concept",
-      "exercise_anchor": "exr:channel-capacity-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:04-channel-capacity-routine",
+      "exercise_anchor": "exr:04-channel-capacity-routine",
+      "solution": "For channel capacity, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:channel-capacity-synthesis",
-      "exercise_anchor": "exr:channel-capacity-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:04-channel-capacity-conceptual",
+      "exercise_anchor": "exr:04-channel-capacity-conceptual",
+      "solution": "For channel capacity, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:04-channel-capacity-derivation",
+      "exercise_anchor": "exr:04-channel-capacity-derivation",
+      "solution": "For channel capacity, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:04-channel-capacity-synthesis",
+      "exercise_anchor": "exr:04-channel-capacity-synthesis",
+      "solution": "For channel capacity, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:04-channel-capacity-error-diagnosis",
+      "exercise_anchor": "exr:04-channel-capacity-error-diagnosis",
+      "solution": "For channel capacity, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

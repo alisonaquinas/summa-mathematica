@@ -1,13 +1,25 @@
-# Outline
+# Error Correcting Codes
 
-## Anchors
+## Aim
 
-- `def:information-theory-error-correcting-codes`
-- `thm:information-theory-error-correcting-codes-test`
+Replace the generic scaffold with a topic-specific chapter on error correcting codes.
 
-## Sections
+## Sequence
 
-1. Question and objections.
-2. Definition.
-3. Test theorem.
-4. Replies and exercises.
+- Channel coding
+- block codes
+- code rate
+- Hamming distance
+- minimum distance
+- decoding rules
+- repetition/parity/Hamming-style examples
+- random coding intuition
+- worked routine example
+- diagnostic example
+- practice with verification
+
+## Transfer Checks
+
+- The learner can name the object and hypotheses.
+- The learner can perform a representative construction.
+- The learner can reject a near-miss by citing the failed condition.

@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:trees-and-connectivity-concept",
+      "type": "routine",
+      "anchor": "exr:05-trees-and-connectivity-routine",
       "difficulty": "routine",
-      "originality_signature": "trees-and-connectivity-concept-original",
-      "solution_anchor": "sol:trees-and-connectivity-concept"
+      "originality_signature": "05-trees-and-connectivity-routine-signature",
+      "solution_anchor": "sol:05-trees-and-connectivity-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:05-trees-and-connectivity-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "05-trees-and-connectivity-conceptual-signature",
+      "solution_anchor": "sol:05-trees-and-connectivity-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:05-trees-and-connectivity-derivation",
+      "difficulty": "medium",
+      "originality_signature": "05-trees-and-connectivity-derivation-signature",
+      "solution_anchor": "sol:05-trees-and-connectivity-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:trees-and-connectivity-synthesis",
+      "anchor": "exr:05-trees-and-connectivity-synthesis",
       "difficulty": "medium",
-      "originality_signature": "trees-and-connectivity-synthesis-original",
-      "solution_anchor": "sol:trees-and-connectivity-synthesis"
+      "originality_signature": "05-trees-and-connectivity-synthesis-signature",
+      "solution_anchor": "sol:05-trees-and-connectivity-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:05-trees-and-connectivity-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "05-trees-and-connectivity-error-diagnosis-signature",
+      "solution_anchor": "sol:05-trees-and-connectivity-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:trees-and-connectivity-concept",
-      "exercise_anchor": "exr:trees-and-connectivity-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:05-trees-and-connectivity-routine",
+      "exercise_anchor": "exr:05-trees-and-connectivity-routine",
+      "solution": "For trees and connectivity, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:trees-and-connectivity-synthesis",
-      "exercise_anchor": "exr:trees-and-connectivity-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:05-trees-and-connectivity-conceptual",
+      "exercise_anchor": "exr:05-trees-and-connectivity-conceptual",
+      "solution": "For trees and connectivity, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:05-trees-and-connectivity-derivation",
+      "exercise_anchor": "exr:05-trees-and-connectivity-derivation",
+      "solution": "For trees and connectivity, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:05-trees-and-connectivity-synthesis",
+      "exercise_anchor": "exr:05-trees-and-connectivity-synthesis",
+      "solution": "For trees and connectivity, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:05-trees-and-connectivity-error-diagnosis",
+      "exercise_anchor": "exr:05-trees-and-connectivity-error-diagnosis",
+      "solution": "For trees and connectivity, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

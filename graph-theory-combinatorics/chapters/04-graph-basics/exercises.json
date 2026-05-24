@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:graph-basics-concept",
+      "type": "routine",
+      "anchor": "exr:04-graph-basics-routine",
       "difficulty": "routine",
-      "originality_signature": "graph-basics-concept-original",
-      "solution_anchor": "sol:graph-basics-concept"
+      "originality_signature": "04-graph-basics-routine-signature",
+      "solution_anchor": "sol:04-graph-basics-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:04-graph-basics-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "04-graph-basics-conceptual-signature",
+      "solution_anchor": "sol:04-graph-basics-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:04-graph-basics-derivation",
+      "difficulty": "medium",
+      "originality_signature": "04-graph-basics-derivation-signature",
+      "solution_anchor": "sol:04-graph-basics-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:graph-basics-synthesis",
+      "anchor": "exr:04-graph-basics-synthesis",
       "difficulty": "medium",
-      "originality_signature": "graph-basics-synthesis-original",
-      "solution_anchor": "sol:graph-basics-synthesis"
+      "originality_signature": "04-graph-basics-synthesis-signature",
+      "solution_anchor": "sol:04-graph-basics-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:04-graph-basics-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "04-graph-basics-error-diagnosis-signature",
+      "solution_anchor": "sol:04-graph-basics-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:graph-basics-concept",
-      "exercise_anchor": "exr:graph-basics-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:04-graph-basics-routine",
+      "exercise_anchor": "exr:04-graph-basics-routine",
+      "solution": "For graph basics, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:graph-basics-synthesis",
-      "exercise_anchor": "exr:graph-basics-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:04-graph-basics-conceptual",
+      "exercise_anchor": "exr:04-graph-basics-conceptual",
+      "solution": "For graph basics, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:04-graph-basics-derivation",
+      "exercise_anchor": "exr:04-graph-basics-derivation",
+      "solution": "For graph basics, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:04-graph-basics-synthesis",
+      "exercise_anchor": "exr:04-graph-basics-synthesis",
+      "solution": "For graph basics, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:04-graph-basics-error-diagnosis",
+      "exercise_anchor": "exr:04-graph-basics-error-diagnosis",
+      "solution": "For graph basics, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

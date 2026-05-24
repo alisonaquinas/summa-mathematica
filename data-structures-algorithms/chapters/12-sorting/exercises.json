@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:sorting-concept",
+      "type": "routine",
+      "anchor": "exr:12-sorting-routine",
       "difficulty": "routine",
-      "originality_signature": "sorting-concept-original",
-      "solution_anchor": "sol:sorting-concept"
+      "originality_signature": "12-sorting-routine-signature",
+      "solution_anchor": "sol:12-sorting-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:12-sorting-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "12-sorting-conceptual-signature",
+      "solution_anchor": "sol:12-sorting-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:12-sorting-derivation",
+      "difficulty": "medium",
+      "originality_signature": "12-sorting-derivation-signature",
+      "solution_anchor": "sol:12-sorting-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:sorting-synthesis",
+      "anchor": "exr:12-sorting-synthesis",
       "difficulty": "medium",
-      "originality_signature": "sorting-synthesis-original",
-      "solution_anchor": "sol:sorting-synthesis"
+      "originality_signature": "12-sorting-synthesis-signature",
+      "solution_anchor": "sol:12-sorting-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:12-sorting-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "12-sorting-error-diagnosis-signature",
+      "solution_anchor": "sol:12-sorting-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:sorting-concept",
-      "exercise_anchor": "exr:sorting-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:12-sorting-routine",
+      "exercise_anchor": "exr:12-sorting-routine",
+      "solution": "For sorting, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:sorting-synthesis",
-      "exercise_anchor": "exr:sorting-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:12-sorting-conceptual",
+      "exercise_anchor": "exr:12-sorting-conceptual",
+      "solution": "For sorting, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:12-sorting-derivation",
+      "exercise_anchor": "exr:12-sorting-derivation",
+      "solution": "For sorting, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:12-sorting-synthesis",
+      "exercise_anchor": "exr:12-sorting-synthesis",
+      "solution": "For sorting, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:12-sorting-error-diagnosis",
+      "exercise_anchor": "exr:12-sorting-error-diagnosis",
+      "solution": "For sorting, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

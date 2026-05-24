@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:graph-search-concept",
+      "type": "routine",
+      "anchor": "exr:10-graph-search-routine",
       "difficulty": "routine",
-      "originality_signature": "graph-search-concept-original",
-      "solution_anchor": "sol:graph-search-concept"
+      "originality_signature": "10-graph-search-routine-signature",
+      "solution_anchor": "sol:10-graph-search-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:10-graph-search-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "10-graph-search-conceptual-signature",
+      "solution_anchor": "sol:10-graph-search-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:10-graph-search-derivation",
+      "difficulty": "medium",
+      "originality_signature": "10-graph-search-derivation-signature",
+      "solution_anchor": "sol:10-graph-search-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:graph-search-synthesis",
+      "anchor": "exr:10-graph-search-synthesis",
       "difficulty": "medium",
-      "originality_signature": "graph-search-synthesis-original",
-      "solution_anchor": "sol:graph-search-synthesis"
+      "originality_signature": "10-graph-search-synthesis-signature",
+      "solution_anchor": "sol:10-graph-search-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:10-graph-search-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "10-graph-search-error-diagnosis-signature",
+      "solution_anchor": "sol:10-graph-search-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:graph-search-concept",
-      "exercise_anchor": "exr:graph-search-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:10-graph-search-routine",
+      "exercise_anchor": "exr:10-graph-search-routine",
+      "solution": "For graph search, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:graph-search-synthesis",
-      "exercise_anchor": "exr:graph-search-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:10-graph-search-conceptual",
+      "exercise_anchor": "exr:10-graph-search-conceptual",
+      "solution": "For graph search, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:10-graph-search-derivation",
+      "exercise_anchor": "exr:10-graph-search-derivation",
+      "solution": "For graph search, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:10-graph-search-synthesis",
+      "exercise_anchor": "exr:10-graph-search-synthesis",
+      "solution": "For graph search, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:10-graph-search-error-diagnosis",
+      "exercise_anchor": "exr:10-graph-search-error-diagnosis",
+      "solution": "For graph search, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

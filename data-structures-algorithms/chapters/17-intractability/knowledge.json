@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:data-structures-algorithms-intractability",
-      "term": "Intractability"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:data-structures-algorithms-intractability-test",
-      "term": "Intractability Test"
+      "deps": [
+        "def:data-structures-algorithms-intractability"
+      ]
     }
   ],
   "exports": [

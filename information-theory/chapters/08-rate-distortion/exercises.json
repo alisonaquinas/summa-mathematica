@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:rate-distortion-concept",
+      "type": "routine",
+      "anchor": "exr:08-rate-distortion-routine",
       "difficulty": "routine",
-      "originality_signature": "rate-distortion-concept-original",
-      "solution_anchor": "sol:rate-distortion-concept"
+      "originality_signature": "08-rate-distortion-routine-signature",
+      "solution_anchor": "sol:08-rate-distortion-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:08-rate-distortion-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "08-rate-distortion-conceptual-signature",
+      "solution_anchor": "sol:08-rate-distortion-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:08-rate-distortion-derivation",
+      "difficulty": "medium",
+      "originality_signature": "08-rate-distortion-derivation-signature",
+      "solution_anchor": "sol:08-rate-distortion-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:rate-distortion-synthesis",
+      "anchor": "exr:08-rate-distortion-synthesis",
       "difficulty": "medium",
-      "originality_signature": "rate-distortion-synthesis-original",
-      "solution_anchor": "sol:rate-distortion-synthesis"
+      "originality_signature": "08-rate-distortion-synthesis-signature",
+      "solution_anchor": "sol:08-rate-distortion-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:08-rate-distortion-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "08-rate-distortion-error-diagnosis-signature",
+      "solution_anchor": "sol:08-rate-distortion-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:rate-distortion-concept",
-      "exercise_anchor": "exr:rate-distortion-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:08-rate-distortion-routine",
+      "exercise_anchor": "exr:08-rate-distortion-routine",
+      "solution": "For rate distortion, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:rate-distortion-synthesis",
-      "exercise_anchor": "exr:rate-distortion-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:08-rate-distortion-conceptual",
+      "exercise_anchor": "exr:08-rate-distortion-conceptual",
+      "solution": "For rate distortion, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:08-rate-distortion-derivation",
+      "exercise_anchor": "exr:08-rate-distortion-derivation",
+      "solution": "For rate distortion, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:08-rate-distortion-synthesis",
+      "exercise_anchor": "exr:08-rate-distortion-synthesis",
+      "solution": "For rate distortion, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:08-rate-distortion-error-diagnosis",
+      "exercise_anchor": "exr:08-rate-distortion-error-diagnosis",
+      "solution": "For rate distortion, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

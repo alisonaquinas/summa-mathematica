@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:matching-concept",
+      "type": "routine",
+      "anchor": "exr:06-matching-routine",
       "difficulty": "routine",
-      "originality_signature": "matching-concept-original",
-      "solution_anchor": "sol:matching-concept"
+      "originality_signature": "06-matching-routine-signature",
+      "solution_anchor": "sol:06-matching-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:06-matching-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "06-matching-conceptual-signature",
+      "solution_anchor": "sol:06-matching-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:06-matching-derivation",
+      "difficulty": "medium",
+      "originality_signature": "06-matching-derivation-signature",
+      "solution_anchor": "sol:06-matching-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:matching-synthesis",
+      "anchor": "exr:06-matching-synthesis",
       "difficulty": "medium",
-      "originality_signature": "matching-synthesis-original",
-      "solution_anchor": "sol:matching-synthesis"
+      "originality_signature": "06-matching-synthesis-signature",
+      "solution_anchor": "sol:06-matching-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:06-matching-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "06-matching-error-diagnosis-signature",
+      "solution_anchor": "sol:06-matching-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:matching-concept",
-      "exercise_anchor": "exr:matching-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:06-matching-routine",
+      "exercise_anchor": "exr:06-matching-routine",
+      "solution": "For matching, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:matching-synthesis",
-      "exercise_anchor": "exr:matching-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:06-matching-conceptual",
+      "exercise_anchor": "exr:06-matching-conceptual",
+      "solution": "For matching, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:06-matching-derivation",
+      "exercise_anchor": "exr:06-matching-derivation",
+      "solution": "For matching, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:06-matching-synthesis",
+      "exercise_anchor": "exr:06-matching-synthesis",
+      "solution": "For matching, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:06-matching-error-diagnosis",
+      "exercise_anchor": "exr:06-matching-error-diagnosis",
+      "solution": "For matching, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

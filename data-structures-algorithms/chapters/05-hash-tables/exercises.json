@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:hash-tables-concept",
+      "type": "routine",
+      "anchor": "exr:05-hash-tables-routine",
       "difficulty": "routine",
-      "originality_signature": "hash-tables-concept-original",
-      "solution_anchor": "sol:hash-tables-concept"
+      "originality_signature": "05-hash-tables-routine-signature",
+      "solution_anchor": "sol:05-hash-tables-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:05-hash-tables-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "05-hash-tables-conceptual-signature",
+      "solution_anchor": "sol:05-hash-tables-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:05-hash-tables-derivation",
+      "difficulty": "medium",
+      "originality_signature": "05-hash-tables-derivation-signature",
+      "solution_anchor": "sol:05-hash-tables-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:hash-tables-synthesis",
+      "anchor": "exr:05-hash-tables-synthesis",
       "difficulty": "medium",
-      "originality_signature": "hash-tables-synthesis-original",
-      "solution_anchor": "sol:hash-tables-synthesis"
+      "originality_signature": "05-hash-tables-synthesis-signature",
+      "solution_anchor": "sol:05-hash-tables-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:05-hash-tables-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "05-hash-tables-error-diagnosis-signature",
+      "solution_anchor": "sol:05-hash-tables-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:hash-tables-concept",
-      "exercise_anchor": "exr:hash-tables-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:05-hash-tables-routine",
+      "exercise_anchor": "exr:05-hash-tables-routine",
+      "solution": "For hash tables, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:hash-tables-synthesis",
-      "exercise_anchor": "exr:hash-tables-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:05-hash-tables-conceptual",
+      "exercise_anchor": "exr:05-hash-tables-conceptual",
+      "solution": "For hash tables, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:05-hash-tables-derivation",
+      "exercise_anchor": "exr:05-hash-tables-derivation",
+      "solution": "For hash tables, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:05-hash-tables-synthesis",
+      "exercise_anchor": "exr:05-hash-tables-synthesis",
+      "solution": "For hash tables, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:05-hash-tables-error-diagnosis",
+      "exercise_anchor": "exr:05-hash-tables-error-diagnosis",
+      "solution": "For hash tables, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

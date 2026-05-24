@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:data-structures-algorithms-stacks-and-queues",
-      "term": "Stacks And Queues"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:data-structures-algorithms-stacks-and-queues-test",
-      "term": "Stacks And Queues Test"
+      "deps": [
+        "def:data-structures-algorithms-stacks-and-queues"
+      ]
     }
   ],
   "exports": [

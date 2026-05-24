@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:information-theory-channel-models",
-      "term": "Channel Models"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:information-theory-channel-models-test",
-      "term": "Channel Models Test"
+      "deps": [
+        "def:information-theory-channel-models"
+      ]
     }
   ],
   "exports": [

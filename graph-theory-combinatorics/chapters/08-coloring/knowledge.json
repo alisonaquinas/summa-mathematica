@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:graph-theory-combinatorics-coloring",
-      "term": "Coloring"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:graph-theory-combinatorics-coloring-test",
-      "term": "Coloring Test"
+      "deps": [
+        "def:graph-theory-combinatorics-coloring"
+      ]
     }
   ],
   "exports": [

@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:information-theory-network-information",
-      "term": "Network Information"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:information-theory-network-information-test",
-      "term": "Network Information Test"
+      "deps": [
+        "def:information-theory-network-information"
+      ]
     }
   ],
   "exports": [

@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:information-theory-channel-capacity",
-      "term": "Channel Capacity"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:information-theory-channel-capacity-test",
-      "term": "Channel Capacity Test"
+      "deps": [
+        "def:information-theory-channel-capacity"
+      ]
     }
   ],
   "exports": [

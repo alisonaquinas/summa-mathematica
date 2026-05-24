@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:graph-theory-combinatorics-algebraic-combinatorics",
-      "term": "Algebraic Combinatorics"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:graph-theory-combinatorics-algebraic-combinatorics-test",
-      "term": "Algebraic Combinatorics Test"
+      "deps": [
+        "def:graph-theory-combinatorics-algebraic-combinatorics"
+      ]
     }
   ],
   "exports": [

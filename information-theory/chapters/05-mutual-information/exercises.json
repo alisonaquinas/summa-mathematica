@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:mutual-information-concept",
+      "type": "routine",
+      "anchor": "exr:05-mutual-information-routine",
       "difficulty": "routine",
-      "originality_signature": "mutual-information-concept-original",
-      "solution_anchor": "sol:mutual-information-concept"
+      "originality_signature": "05-mutual-information-routine-signature",
+      "solution_anchor": "sol:05-mutual-information-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:05-mutual-information-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "05-mutual-information-conceptual-signature",
+      "solution_anchor": "sol:05-mutual-information-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:05-mutual-information-derivation",
+      "difficulty": "medium",
+      "originality_signature": "05-mutual-information-derivation-signature",
+      "solution_anchor": "sol:05-mutual-information-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:mutual-information-synthesis",
+      "anchor": "exr:05-mutual-information-synthesis",
       "difficulty": "medium",
-      "originality_signature": "mutual-information-synthesis-original",
-      "solution_anchor": "sol:mutual-information-synthesis"
+      "originality_signature": "05-mutual-information-synthesis-signature",
+      "solution_anchor": "sol:05-mutual-information-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:05-mutual-information-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "05-mutual-information-error-diagnosis-signature",
+      "solution_anchor": "sol:05-mutual-information-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:mutual-information-concept",
-      "exercise_anchor": "exr:mutual-information-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:05-mutual-information-routine",
+      "exercise_anchor": "exr:05-mutual-information-routine",
+      "solution": "For mutual information, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:mutual-information-synthesis",
-      "exercise_anchor": "exr:mutual-information-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:05-mutual-information-conceptual",
+      "exercise_anchor": "exr:05-mutual-information-conceptual",
+      "solution": "For mutual information, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:05-mutual-information-derivation",
+      "exercise_anchor": "exr:05-mutual-information-derivation",
+      "solution": "For mutual information, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:05-mutual-information-synthesis",
+      "exercise_anchor": "exr:05-mutual-information-synthesis",
+      "solution": "For mutual information, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:05-mutual-information-error-diagnosis",
+      "exercise_anchor": "exr:05-mutual-information-error-diagnosis",
+      "solution": "For mutual information, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

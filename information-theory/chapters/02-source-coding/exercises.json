@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:source-coding-concept",
+      "type": "routine",
+      "anchor": "exr:02-source-coding-routine",
       "difficulty": "routine",
-      "originality_signature": "source-coding-concept-original",
-      "solution_anchor": "sol:source-coding-concept"
+      "originality_signature": "02-source-coding-routine-signature",
+      "solution_anchor": "sol:02-source-coding-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:02-source-coding-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "02-source-coding-conceptual-signature",
+      "solution_anchor": "sol:02-source-coding-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:02-source-coding-derivation",
+      "difficulty": "medium",
+      "originality_signature": "02-source-coding-derivation-signature",
+      "solution_anchor": "sol:02-source-coding-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:source-coding-synthesis",
+      "anchor": "exr:02-source-coding-synthesis",
       "difficulty": "medium",
-      "originality_signature": "source-coding-synthesis-original",
-      "solution_anchor": "sol:source-coding-synthesis"
+      "originality_signature": "02-source-coding-synthesis-signature",
+      "solution_anchor": "sol:02-source-coding-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:02-source-coding-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "02-source-coding-error-diagnosis-signature",
+      "solution_anchor": "sol:02-source-coding-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:source-coding-concept",
-      "exercise_anchor": "exr:source-coding-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:02-source-coding-routine",
+      "exercise_anchor": "exr:02-source-coding-routine",
+      "solution": "For source coding, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:source-coding-synthesis",
-      "exercise_anchor": "exr:source-coding-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:02-source-coding-conceptual",
+      "exercise_anchor": "exr:02-source-coding-conceptual",
+      "solution": "For source coding, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:02-source-coding-derivation",
+      "exercise_anchor": "exr:02-source-coding-derivation",
+      "solution": "For source coding, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:02-source-coding-synthesis",
+      "exercise_anchor": "exr:02-source-coding-synthesis",
+      "solution": "For source coding, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:02-source-coding-error-diagnosis",
+      "exercise_anchor": "exr:02-source-coding-error-diagnosis",
+      "solution": "For source coding, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

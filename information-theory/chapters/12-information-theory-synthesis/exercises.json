@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:information-theory-synthesis-concept",
+      "type": "routine",
+      "anchor": "exr:12-information-theory-synthesis-routine",
       "difficulty": "routine",
-      "originality_signature": "information-theory-synthesis-concept-original",
-      "solution_anchor": "sol:information-theory-synthesis-concept"
+      "originality_signature": "12-information-theory-synthesis-routine-signature",
+      "solution_anchor": "sol:12-information-theory-synthesis-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:12-information-theory-synthesis-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "12-information-theory-synthesis-conceptual-signature",
+      "solution_anchor": "sol:12-information-theory-synthesis-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:12-information-theory-synthesis-derivation",
+      "difficulty": "medium",
+      "originality_signature": "12-information-theory-synthesis-derivation-signature",
+      "solution_anchor": "sol:12-information-theory-synthesis-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:information-theory-synthesis-synthesis",
+      "anchor": "exr:12-information-theory-synthesis-synthesis",
       "difficulty": "medium",
-      "originality_signature": "information-theory-synthesis-synthesis-original",
-      "solution_anchor": "sol:information-theory-synthesis-synthesis"
+      "originality_signature": "12-information-theory-synthesis-synthesis-signature",
+      "solution_anchor": "sol:12-information-theory-synthesis-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:12-information-theory-synthesis-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "12-information-theory-synthesis-error-diagnosis-signature",
+      "solution_anchor": "sol:12-information-theory-synthesis-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:information-theory-synthesis-concept",
-      "exercise_anchor": "exr:information-theory-synthesis-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:12-information-theory-synthesis-routine",
+      "exercise_anchor": "exr:12-information-theory-synthesis-routine",
+      "solution": "For information theory synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:information-theory-synthesis-synthesis",
-      "exercise_anchor": "exr:information-theory-synthesis-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:12-information-theory-synthesis-conceptual",
+      "exercise_anchor": "exr:12-information-theory-synthesis-conceptual",
+      "solution": "For information theory synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:12-information-theory-synthesis-derivation",
+      "exercise_anchor": "exr:12-information-theory-synthesis-derivation",
+      "solution": "For information theory synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:12-information-theory-synthesis-synthesis",
+      "exercise_anchor": "exr:12-information-theory-synthesis-synthesis",
+      "solution": "For information theory synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:12-information-theory-synthesis-error-diagnosis",
+      "exercise_anchor": "exr:12-information-theory-synthesis-error-diagnosis",
+      "solution": "For information theory synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:information-geometry-concept",
+      "type": "routine",
+      "anchor": "exr:09-information-geometry-routine",
       "difficulty": "routine",
-      "originality_signature": "information-geometry-concept-original",
-      "solution_anchor": "sol:information-geometry-concept"
+      "originality_signature": "09-information-geometry-routine-signature",
+      "solution_anchor": "sol:09-information-geometry-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:09-information-geometry-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "09-information-geometry-conceptual-signature",
+      "solution_anchor": "sol:09-information-geometry-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:09-information-geometry-derivation",
+      "difficulty": "medium",
+      "originality_signature": "09-information-geometry-derivation-signature",
+      "solution_anchor": "sol:09-information-geometry-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:information-geometry-synthesis",
+      "anchor": "exr:09-information-geometry-synthesis",
       "difficulty": "medium",
-      "originality_signature": "information-geometry-synthesis-original",
-      "solution_anchor": "sol:information-geometry-synthesis"
+      "originality_signature": "09-information-geometry-synthesis-signature",
+      "solution_anchor": "sol:09-information-geometry-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:09-information-geometry-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "09-information-geometry-error-diagnosis-signature",
+      "solution_anchor": "sol:09-information-geometry-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:information-geometry-concept",
-      "exercise_anchor": "exr:information-geometry-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:09-information-geometry-routine",
+      "exercise_anchor": "exr:09-information-geometry-routine",
+      "solution": "For information geometry, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:information-geometry-synthesis",
-      "exercise_anchor": "exr:information-geometry-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:09-information-geometry-conceptual",
+      "exercise_anchor": "exr:09-information-geometry-conceptual",
+      "solution": "For information geometry, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:09-information-geometry-derivation",
+      "exercise_anchor": "exr:09-information-geometry-derivation",
+      "solution": "For information geometry, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:09-information-geometry-synthesis",
+      "exercise_anchor": "exr:09-information-geometry-synthesis",
+      "solution": "For information geometry, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:09-information-geometry-error-diagnosis",
+      "exercise_anchor": "exr:09-information-geometry-error-diagnosis",
+      "solution": "For information geometry, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

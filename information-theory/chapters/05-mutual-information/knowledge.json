@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:information-theory-mutual-information",
-      "term": "Mutual Information"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:information-theory-mutual-information-test",
-      "term": "Mutual Information Test"
+      "deps": [
+        "def:information-theory-mutual-information"
+      ]
     }
   ],
   "exports": [

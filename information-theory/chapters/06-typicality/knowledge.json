@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:information-theory-typicality",
-      "term": "Typicality"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:information-theory-typicality-test",
-      "term": "Typicality Test"
+      "deps": [
+        "def:information-theory-typicality"
+      ]
     }
   ],
   "exports": [

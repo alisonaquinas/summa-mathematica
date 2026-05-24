@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:data-structures-algorithms-greedy-algorithms",
-      "term": "Greedy Algorithms"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:data-structures-algorithms-greedy-algorithms-test",
-      "term": "Greedy Algorithms Test"
+      "deps": [
+        "def:data-structures-algorithms-greedy-algorithms"
+      ]
     }
   ],
   "exports": [

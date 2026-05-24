@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:data-structures-algorithms-algorithmic-thinking",
-      "term": "Algorithmic Thinking"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:data-structures-algorithms-algorithmic-thinking-test",
-      "term": "Algorithmic Thinking Test"
+      "deps": [
+        "def:data-structures-algorithms-algorithmic-thinking"
+      ]
     }
   ],
   "exports": [

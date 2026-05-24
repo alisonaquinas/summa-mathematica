@@ -1,13 +1,25 @@
-# Outline
+# Entropy
 
-## Anchors
+## Aim
 
-- `def:information-theory-entropy`
-- `thm:information-theory-entropy-test`
+Replace the generic scaffold with a topic-specific chapter on entropy.
 
-## Sections
+## Sequence
 
-1. Question and objections.
-2. Definition.
-3. Test theorem.
-4. Replies and exercises.
+- Self-information
+- Shannon entropy \(H(X)\)
+- binary entropy \(H_2(p)\)
+- joint
+- conditional entropy
+- entropy rate for simple sources
+- KL divergence as a later dependency
+- units
+- worked routine example
+- diagnostic example
+- practice with verification
+
+## Transfer Checks
+
+- The learner can name the object and hypotheses.
+- The learner can perform a representative construction.
+- The learner can reject a near-miss by citing the failed condition.

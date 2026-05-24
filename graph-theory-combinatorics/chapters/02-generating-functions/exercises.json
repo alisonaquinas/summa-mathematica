@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:generating-functions-concept",
+      "type": "routine",
+      "anchor": "exr:02-generating-functions-routine",
       "difficulty": "routine",
-      "originality_signature": "generating-functions-concept-original",
-      "solution_anchor": "sol:generating-functions-concept"
+      "originality_signature": "02-generating-functions-routine-signature",
+      "solution_anchor": "sol:02-generating-functions-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:02-generating-functions-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "02-generating-functions-conceptual-signature",
+      "solution_anchor": "sol:02-generating-functions-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:02-generating-functions-derivation",
+      "difficulty": "medium",
+      "originality_signature": "02-generating-functions-derivation-signature",
+      "solution_anchor": "sol:02-generating-functions-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:generating-functions-synthesis",
+      "anchor": "exr:02-generating-functions-synthesis",
       "difficulty": "medium",
-      "originality_signature": "generating-functions-synthesis-original",
-      "solution_anchor": "sol:generating-functions-synthesis"
+      "originality_signature": "02-generating-functions-synthesis-signature",
+      "solution_anchor": "sol:02-generating-functions-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:02-generating-functions-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "02-generating-functions-error-diagnosis-signature",
+      "solution_anchor": "sol:02-generating-functions-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:generating-functions-concept",
-      "exercise_anchor": "exr:generating-functions-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:02-generating-functions-routine",
+      "exercise_anchor": "exr:02-generating-functions-routine",
+      "solution": "For generating functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:generating-functions-synthesis",
-      "exercise_anchor": "exr:generating-functions-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:02-generating-functions-conceptual",
+      "exercise_anchor": "exr:02-generating-functions-conceptual",
+      "solution": "For generating functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:02-generating-functions-derivation",
+      "exercise_anchor": "exr:02-generating-functions-derivation",
+      "solution": "For generating functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:02-generating-functions-synthesis",
+      "exercise_anchor": "exr:02-generating-functions-synthesis",
+      "solution": "For generating functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:02-generating-functions-error-diagnosis",
+      "exercise_anchor": "exr:02-generating-functions-error-diagnosis",
+      "solution": "For generating functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

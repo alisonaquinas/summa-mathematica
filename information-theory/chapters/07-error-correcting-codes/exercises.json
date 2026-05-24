@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:error-correcting-codes-concept",
+      "type": "routine",
+      "anchor": "exr:07-error-correcting-codes-routine",
       "difficulty": "routine",
-      "originality_signature": "error-correcting-codes-concept-original",
-      "solution_anchor": "sol:error-correcting-codes-concept"
+      "originality_signature": "07-error-correcting-codes-routine-signature",
+      "solution_anchor": "sol:07-error-correcting-codes-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:07-error-correcting-codes-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "07-error-correcting-codes-conceptual-signature",
+      "solution_anchor": "sol:07-error-correcting-codes-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:07-error-correcting-codes-derivation",
+      "difficulty": "medium",
+      "originality_signature": "07-error-correcting-codes-derivation-signature",
+      "solution_anchor": "sol:07-error-correcting-codes-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:error-correcting-codes-synthesis",
+      "anchor": "exr:07-error-correcting-codes-synthesis",
       "difficulty": "medium",
-      "originality_signature": "error-correcting-codes-synthesis-original",
-      "solution_anchor": "sol:error-correcting-codes-synthesis"
+      "originality_signature": "07-error-correcting-codes-synthesis-signature",
+      "solution_anchor": "sol:07-error-correcting-codes-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:07-error-correcting-codes-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "07-error-correcting-codes-error-diagnosis-signature",
+      "solution_anchor": "sol:07-error-correcting-codes-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:error-correcting-codes-concept",
-      "exercise_anchor": "exr:error-correcting-codes-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:07-error-correcting-codes-routine",
+      "exercise_anchor": "exr:07-error-correcting-codes-routine",
+      "solution": "For error correcting codes, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:error-correcting-codes-synthesis",
-      "exercise_anchor": "exr:error-correcting-codes-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:07-error-correcting-codes-conceptual",
+      "exercise_anchor": "exr:07-error-correcting-codes-conceptual",
+      "solution": "For error correcting codes, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:07-error-correcting-codes-derivation",
+      "exercise_anchor": "exr:07-error-correcting-codes-derivation",
+      "solution": "For error correcting codes, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:07-error-correcting-codes-synthesis",
+      "exercise_anchor": "exr:07-error-correcting-codes-synthesis",
+      "solution": "For error correcting codes, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:07-error-correcting-codes-error-diagnosis",
+      "exercise_anchor": "exr:07-error-correcting-codes-error-diagnosis",
+      "solution": "For error correcting codes, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

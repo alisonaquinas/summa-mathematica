@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:data-structures-algorithms-hash-tables",
-      "term": "Hash Tables"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:data-structures-algorithms-hash-tables-test",
-      "term": "Hash Tables Test"
+      "deps": [
+        "def:data-structures-algorithms-hash-tables"
+      ]
     }
   ],
   "exports": [

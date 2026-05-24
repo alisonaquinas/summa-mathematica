@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:data-structures-algorithms-selection",
-      "term": "Selection"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:data-structures-algorithms-selection-test",
-      "term": "Selection Test"
+      "deps": [
+        "def:data-structures-algorithms-selection"
+      ]
     }
   ],
   "exports": [

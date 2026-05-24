@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:intractability-concept",
+      "type": "routine",
+      "anchor": "exr:17-intractability-routine",
       "difficulty": "routine",
-      "originality_signature": "intractability-concept-original",
-      "solution_anchor": "sol:intractability-concept"
+      "originality_signature": "17-intractability-routine-signature",
+      "solution_anchor": "sol:17-intractability-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:17-intractability-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "17-intractability-conceptual-signature",
+      "solution_anchor": "sol:17-intractability-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:17-intractability-derivation",
+      "difficulty": "medium",
+      "originality_signature": "17-intractability-derivation-signature",
+      "solution_anchor": "sol:17-intractability-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:intractability-synthesis",
+      "anchor": "exr:17-intractability-synthesis",
       "difficulty": "medium",
-      "originality_signature": "intractability-synthesis-original",
-      "solution_anchor": "sol:intractability-synthesis"
+      "originality_signature": "17-intractability-synthesis-signature",
+      "solution_anchor": "sol:17-intractability-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:17-intractability-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "17-intractability-error-diagnosis-signature",
+      "solution_anchor": "sol:17-intractability-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:intractability-concept",
-      "exercise_anchor": "exr:intractability-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:17-intractability-routine",
+      "exercise_anchor": "exr:17-intractability-routine",
+      "solution": "For intractability, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:intractability-synthesis",
-      "exercise_anchor": "exr:intractability-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:17-intractability-conceptual",
+      "exercise_anchor": "exr:17-intractability-conceptual",
+      "solution": "For intractability, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:17-intractability-derivation",
+      "exercise_anchor": "exr:17-intractability-derivation",
+      "solution": "For intractability, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:17-intractability-synthesis",
+      "exercise_anchor": "exr:17-intractability-synthesis",
+      "solution": "For intractability, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:17-intractability-error-diagnosis",
+      "exercise_anchor": "exr:17-intractability-error-diagnosis",
+      "solution": "For intractability, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:graph-theory-combinatorics-combinatorial-designs",
-      "term": "Combinatorial Designs"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:graph-theory-combinatorics-combinatorial-designs-test",
-      "term": "Combinatorial Designs Test"
+      "deps": [
+        "def:graph-theory-combinatorics-combinatorial-designs"
+      ]
     }
   ],
   "exports": [

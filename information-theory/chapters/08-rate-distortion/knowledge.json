@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:information-theory-rate-distortion",
-      "term": "Rate Distortion"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:information-theory-rate-distortion-test",
-      "term": "Rate Distortion Test"
+      "deps": [
+        "def:information-theory-rate-distortion"
+      ]
     }
   ],
   "exports": [

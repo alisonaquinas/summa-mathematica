@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:graph-theory-combinatorics-probabilistic-method",
-      "term": "Probabilistic Method"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:graph-theory-combinatorics-probabilistic-method-test",
-      "term": "Probabilistic Method Test"
+      "deps": [
+        "def:graph-theory-combinatorics-probabilistic-method"
+      ]
     }
   ],
   "exports": [

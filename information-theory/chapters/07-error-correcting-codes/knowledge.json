@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:information-theory-error-correcting-codes",
-      "term": "Error Correcting Codes"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:information-theory-error-correcting-codes-test",
-      "term": "Error Correcting Codes Test"
+      "deps": [
+        "def:information-theory-error-correcting-codes"
+      ]
     }
   ],
   "exports": [

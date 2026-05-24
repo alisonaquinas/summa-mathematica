@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:counting-principles-concept",
+      "type": "routine",
+      "anchor": "exr:01-counting-principles-routine",
       "difficulty": "routine",
-      "originality_signature": "counting-principles-concept-original",
-      "solution_anchor": "sol:counting-principles-concept"
+      "originality_signature": "01-counting-principles-routine-signature",
+      "solution_anchor": "sol:01-counting-principles-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:01-counting-principles-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "01-counting-principles-conceptual-signature",
+      "solution_anchor": "sol:01-counting-principles-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:01-counting-principles-derivation",
+      "difficulty": "medium",
+      "originality_signature": "01-counting-principles-derivation-signature",
+      "solution_anchor": "sol:01-counting-principles-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:counting-principles-synthesis",
+      "anchor": "exr:01-counting-principles-synthesis",
       "difficulty": "medium",
-      "originality_signature": "counting-principles-synthesis-original",
-      "solution_anchor": "sol:counting-principles-synthesis"
+      "originality_signature": "01-counting-principles-synthesis-signature",
+      "solution_anchor": "sol:01-counting-principles-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:01-counting-principles-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "01-counting-principles-error-diagnosis-signature",
+      "solution_anchor": "sol:01-counting-principles-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:counting-principles-concept",
-      "exercise_anchor": "exr:counting-principles-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:01-counting-principles-routine",
+      "exercise_anchor": "exr:01-counting-principles-routine",
+      "solution": "For counting principles, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:counting-principles-synthesis",
-      "exercise_anchor": "exr:counting-principles-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:01-counting-principles-conceptual",
+      "exercise_anchor": "exr:01-counting-principles-conceptual",
+      "solution": "For counting principles, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:01-counting-principles-derivation",
+      "exercise_anchor": "exr:01-counting-principles-derivation",
+      "solution": "For counting principles, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:01-counting-principles-synthesis",
+      "exercise_anchor": "exr:01-counting-principles-synthesis",
+      "solution": "For counting principles, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:01-counting-principles-error-diagnosis",
+      "exercise_anchor": "exr:01-counting-principles-error-diagnosis",
+      "solution": "For counting principles, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

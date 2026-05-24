@@ -1,13 +1,25 @@
-# Outline
+# Sorting
 
-## Anchors
+## Aim
 
-- `def:data-structures-algorithms-sorting`
-- `thm:data-structures-algorithms-sorting-test`
+Replace the generic scaffold with a topic-specific chapter on sorting.
 
-## Sections
+## Sequence
 
-1. Question and objections.
-2. Definition.
-3. Test theorem.
-4. Replies and exercises.
+- Simple sorts
+- mergesort
+- quicksort
+- heapsort
+- counting/radix sort
+- stability
+- in-place memory
+- comparison lower bound
+- worked routine example
+- diagnostic example
+- practice with verification
+
+## Transfer Checks
+
+- The learner can name the object and hypotheses.
+- The learner can perform a representative construction.
+- The learner can reject a near-miss by citing the failed condition.

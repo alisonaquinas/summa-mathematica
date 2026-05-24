@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:data-structures-algorithms-shortest-paths",
-      "term": "Shortest Paths"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:data-structures-algorithms-shortest-paths-test",
-      "term": "Shortest Paths Test"
+      "deps": [
+        "def:data-structures-algorithms-shortest-paths"
+      ]
     }
   ],
   "exports": [

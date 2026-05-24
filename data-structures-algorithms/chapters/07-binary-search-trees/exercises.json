@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:binary-search-trees-concept",
+      "type": "routine",
+      "anchor": "exr:07-binary-search-trees-routine",
       "difficulty": "routine",
-      "originality_signature": "binary-search-trees-concept-original",
-      "solution_anchor": "sol:binary-search-trees-concept"
+      "originality_signature": "07-binary-search-trees-routine-signature",
+      "solution_anchor": "sol:07-binary-search-trees-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:07-binary-search-trees-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "07-binary-search-trees-conceptual-signature",
+      "solution_anchor": "sol:07-binary-search-trees-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:07-binary-search-trees-derivation",
+      "difficulty": "medium",
+      "originality_signature": "07-binary-search-trees-derivation-signature",
+      "solution_anchor": "sol:07-binary-search-trees-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:binary-search-trees-synthesis",
+      "anchor": "exr:07-binary-search-trees-synthesis",
       "difficulty": "medium",
-      "originality_signature": "binary-search-trees-synthesis-original",
-      "solution_anchor": "sol:binary-search-trees-synthesis"
+      "originality_signature": "07-binary-search-trees-synthesis-signature",
+      "solution_anchor": "sol:07-binary-search-trees-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:07-binary-search-trees-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "07-binary-search-trees-error-diagnosis-signature",
+      "solution_anchor": "sol:07-binary-search-trees-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:binary-search-trees-concept",
-      "exercise_anchor": "exr:binary-search-trees-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:07-binary-search-trees-routine",
+      "exercise_anchor": "exr:07-binary-search-trees-routine",
+      "solution": "For binary search trees, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:binary-search-trees-synthesis",
-      "exercise_anchor": "exr:binary-search-trees-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:07-binary-search-trees-conceptual",
+      "exercise_anchor": "exr:07-binary-search-trees-conceptual",
+      "solution": "For binary search trees, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:07-binary-search-trees-derivation",
+      "exercise_anchor": "exr:07-binary-search-trees-derivation",
+      "solution": "For binary search trees, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:07-binary-search-trees-synthesis",
+      "exercise_anchor": "exr:07-binary-search-trees-synthesis",
+      "solution": "For binary search trees, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:07-binary-search-trees-error-diagnosis",
+      "exercise_anchor": "exr:07-binary-search-trees-error-diagnosis",
+      "solution": "For binary search trees, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

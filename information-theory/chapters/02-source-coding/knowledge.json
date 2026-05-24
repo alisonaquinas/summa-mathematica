@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:information-theory-source-coding",
-      "term": "Source Coding"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:information-theory-source-coding-test",
-      "term": "Source Coding Test"
+      "deps": [
+        "def:information-theory-source-coding"
+      ]
     }
   ],
   "exports": [

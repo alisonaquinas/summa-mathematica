@@ -16,6 +16,8 @@
   ],
   "exports": [
     "def:partial-differential-equations-weak-solutions",
-    "thm:partial-differential-equations-weak-solutions-test"
+    "thm:partial-differential-equations-weak-solutions-test",
+    "ex:weak-poisson",
+    "ex:weak-transport-jump"
   ]
 }

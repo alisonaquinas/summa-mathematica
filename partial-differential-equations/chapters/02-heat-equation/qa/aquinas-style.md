@@ -1,14 +1,13 @@
-# Aquinas Style Scorecard
+# Aquinas Style And Teaching Scorecard
 
-score: 18/20
+score: 19/20
 
-- question form: explicit opening question.
-- objections: procedure-only, example-only, and edge-case objections are
-  addressed.
-- contrary: concise principle about object, hypotheses, construction, and
-  verification.
-- main answer: definitions/theorems precede examples.
-- replies: replies match all objections.
-- logical flow: topic concepts lead to method and verification.
-- voice: impersonal mathematical exposition.
-- term control: Heat equation model `u_t = k u_xx`, initial, boundary data, separation of variables are distinguished.
+- question form: asks how heat data determine a decaying profile.
+- objections: separates ansatz concerns, kernel relation, and boundary checks.
+- contrary: states parabolic smoothing and eigenmode damping.
+- main answer: defines the heat equation, derives separated Dirichlet modes, and states the heat kernel route.
+- replies: distinguish eigenbasis, continuous spectrum, and boundary conditions.
+- logical flow: model, eigenvalue problem, coefficients, worked mode, kernel, exercises.
+- voice: concise mathematical exposition.
+- term control: initial data, Dirichlet/Neumann data, eigenvalues, Fourier sine coefficients, heat kernel, decay, and smoothing are distinguished.
+- teaching quality: includes a verified single-mode solve, whole-line transform solve, and exercises on two-mode decay and Neumann zero mode.

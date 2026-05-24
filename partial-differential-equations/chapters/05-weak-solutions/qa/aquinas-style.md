@@ -1,14 +1,13 @@
-# Aquinas Style Scorecard
+# Aquinas Style And Teaching Scorecard
 
-score: 18/20
+score: 19/20
 
-- question form: explicit opening question.
-- objections: procedure-only, example-only, and edge-case objections are
-  addressed.
-- contrary: concise principle about object, hypotheses, construction, and
-  verification.
-- main answer: definitions/theorems precede examples.
-- replies: replies match all objections.
-- logical flow: topic concepts lead to method and verification.
-- voice: impersonal mathematical exposition.
-- term control: Test functions, integration by parts, weak formulation, distributional equality are distinguished.
+- question form: asks what solution means without classical derivatives.
+- objections: addresses approximate-solution confusion, boundary terms, and discontinuities.
+- contrary: states exact tested identity as the controlling idea.
+- main answer: defines weak Poisson form, classical-to-weak implication, and transport jump.
+- replies: clarify exactness, integration by parts, and tested residuals.
+- logical flow: test space, integration by parts, boundary handling, distributional jump, exercises.
+- voice: concise mathematical exposition.
+- term control: weak solution, test function, $H_0^1$, boundary term, classical solution, and distributional solution are distinguished.
+- teaching quality: includes explicit weak-form derivation and an example where delta terms cancel.

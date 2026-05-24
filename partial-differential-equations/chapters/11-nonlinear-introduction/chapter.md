@@ -7,110 +7,90 @@ kg_deps:
   def:partial-differential-equations-nonlinear-introduction: []
   thm:partial-differential-equations-nonlinear-introduction-test:
     - def:partial-differential-equations-nonlinear-introduction
+  ex:burgers-characteristics:
+    - thm:partial-differential-equations-nonlinear-introduction-test
+  ex:rankine-hugoniot:
+    - def:partial-differential-equations-nonlinear-introduction
 exports:
   - def:partial-differential-equations-nonlinear-introduction
   - thm:partial-differential-equations-nonlinear-introduction-test
+  - ex:burgers-characteristics
+  - ex:rankine-hugoniot
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How should a learner use nonlinear introduction without treating it as a memorized
-formula list?
+What changes when a PDE is nonlinear and characteristics can cross?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says nonlinear PDEs can be treated by the same superposition used for linear equations. Another says shocks are numerical artifacts. A third says Navier-Stokes should be introduced only as a formula list.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Nonlinear equations can create new behavior: characteristics depend on the solution, smooth solutions may break, and weak solutions require admissibility conditions.
 
 ## Main Answer
 
-> [!def] Partial Differential Equations Nonlinear Introduction {#def:partial-differential-equations-nonlinear-introduction}
-> In this chapter, partial differential equations nonlinear introduction means the structured object or method used to handle Nonlinear first-order PDEs, Charpit/characteristics, Burgers equation, shocks.
+> [!def] Nonlinear introduction {#def:partial-differential-equations-nonlinear-introduction}
+> A nonlinear PDE contains nonlinear dependence on the unknown or its derivatives. The model scalar conservation law is
+> $$
+> u_t+f(u)_x=0.
+> $$
+> For inviscid Burgers, $f(u)=u^2/2$, so $u_t+u u_x=0$.
 
-> [!thm] Partial Differential Equations Nonlinear Introduction Test {#thm:partial-differential-equations-nonlinear-introduction-test}
-> A solution for nonlinear introduction is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Nonlinear introduction test {#thm:partial-differential-equations-nonlinear-introduction-test}
+> For smooth inviscid Burgers solutions, $u$ is constant along curves satisfying $x'(t)=u$. If characteristics carrying larger left values catch slower right values, a shock forms and a weak entropy solution is needed.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Along a curve $x(t)$, $d(u(x(t),t))/dt=u_t+x'(t)u_x$. Choosing $x'=u$ makes this derivative $u_t+uu_x=0$. Since the speed equals the carried value, different initial heights move at different speeds and can intersect.
 
-The load-bearing ideas are:
-
-- Nonlinear first-order PDEs
-- Charpit/characteristics
-- Burgers equation
-- shocks
-- weak-solution warning
-- Navier-Stokes as survey-only context
-
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
-
-The recommended specification for this chapter is: Nonlinear first-order PDEs, Charpit/characteristics, Burgers equation, shocks and weak-solution warning, and Navier-Stokes as survey-only context..
-The material standard is: Includes one solvable nonlinear first-order example and one qualitative nonlinear evolution example; identifies where classical solutions fail; avoids unsupported existence claims; gives method limitations clearly..
-
-> [!example] Routine construction {#ex:11-nonlinear-introduction-routine}
-> **Problem.** Build a small example involving Nonlinear first-order PDEs.
+> [!example] Burgers characteristics {#ex:burgers-characteristics}
+> **Problem.** Solve $u_t+u u_x=0$ before breaking for initial data $u(x,0)=1-x$.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** A particle starting at $\xi$ carries value $u=1-\xi$ and moves with speed $1-\xi$.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. Characteristic: $x=\xi+(1-\xi)t=t+\xi(1-t)$.
+> 2. Solve for $\xi=(x-t)/(1-t)$ while $t<1$.
+> 3. Substitute into $u=1-\xi$.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** $u(x,t)=(1-x)/(1-t)$ for $t<1$.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** The denominator shows characteristic crossing at $t=1$.
 
-> [!example] Diagnostic check {#ex:11-nonlinear-introduction-diagnostic}
-> **Problem.** Explain how a solution can fail when handling Charpit/characteristics.
+> [!example] Rankine-Hugoniot speed {#ex:rankine-hugoniot}
+> **Problem.** Find the shock speed for Burgers data $u_L=2$, $u_R=0$.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** For $u_t+f(u)_x=0$, the jump speed is
+> $$
+> s=\frac{f(u_R)-f(u_L)}{u_R-u_L}.
+> $$
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. Use $f(u)=u^2/2$.
+> 2. Compute $f(2)=2$ and $f(0)=0$.
+> 3. $s=(0-2)/(0-2)=1$.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** The shock moves with speed $1$.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** The entropy condition for convex flux requires $u_L>u_R$, which holds.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Identify whether the equation is a nonlinear first-order equation, conservation law, viscous regularization, or system.
+2. Use characteristics while the solution is smooth.
+3. Detect crossing by differentiating the characteristic map.
+4. After crossing, use weak conservation form and Rankine-Hugoniot.
+5. Add entropy or viscosity criteria to select the physical weak solution.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is applying linear superposition. If $u$ and $v$ solve Burgers, $u+v$ usually does not solve it because the transport speed depends on the solution.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: nonlinear equations do not preserve sums in general. To the second: shocks are weak solutions forced by characteristic crossing. To the third: Navier-Stokes is best introduced as a coupled nonlinear conservation and diffusion system, with existence theory clearly beyond this introductory chapter.

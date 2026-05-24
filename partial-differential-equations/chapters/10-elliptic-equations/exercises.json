@@ -2,65 +2,31 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:10-elliptic-equations-routine",
-      "difficulty": "routine",
-      "originality_signature": "10-elliptic-equations-routine-signature",
-      "solution_anchor": "sol:10-elliptic-equations-routine"
+      "anchor": "exr:10-elliptic-equations-coercivity",
+      "difficulty": "medium",
+      "prompt": "Let A(x) be symmetric with eigenvalues between 2 and 5. Show that a(u,u)=integral A grad u dot grad u is coercive on H_0^1.",
+      "originality_signature": "elliptic-matrix-coercivity-eigenvalue-bound",
+      "solution_anchor": "sol:10-elliptic-equations-coercivity"
     },
     {
       "type": "conceptual",
-      "anchor": "exr:10-elliptic-equations-conceptual",
-      "difficulty": "medium",
-      "originality_signature": "10-elliptic-equations-conceptual-signature",
-      "solution_anchor": "sol:10-elliptic-equations-conceptual"
-    },
-    {
-      "type": "derivation",
-      "anchor": "exr:10-elliptic-equations-derivation",
-      "difficulty": "medium",
-      "originality_signature": "10-elliptic-equations-derivation-signature",
-      "solution_anchor": "sol:10-elliptic-equations-derivation"
-    },
-    {
-      "type": "synthesis",
-      "anchor": "exr:10-elliptic-equations-synthesis",
-      "difficulty": "medium",
-      "originality_signature": "10-elliptic-equations-synthesis-signature",
-      "solution_anchor": "sol:10-elliptic-equations-synthesis"
-    },
-    {
-      "type": "error-diagnosis",
-      "anchor": "exr:10-elliptic-equations-error-diagnosis",
-      "difficulty": "challenge",
-      "originality_signature": "10-elliptic-equations-error-diagnosis-signature",
-      "solution_anchor": "sol:10-elliptic-equations-error-diagnosis"
+      "anchor": "exr:10-elliptic-equations-energy-uniqueness",
+      "difficulty": "routine",
+      "prompt": "Use an energy argument to prove uniqueness for -Delta u=f with zero Dirichlet data.",
+      "originality_signature": "elliptic-energy-uniqueness-dirichlet",
+      "solution_anchor": "sol:10-elliptic-equations-energy-uniqueness"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:10-elliptic-equations-routine",
-      "exercise_anchor": "exr:10-elliptic-equations-routine",
-      "solution": "For elliptic equations, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:10-elliptic-equations-coercivity",
+      "exercise_anchor": "exr:10-elliptic-equations-coercivity",
+      "solution": "The eigenvalue lower bound gives A grad u dot grad u >= 2|grad u|^2. Hence a(u,u)>=2||grad u||_2^2, and Poincare turns this into coercivity in the H^1 norm on H_0^1."
     },
     {
-      "anchor": "sol:10-elliptic-equations-conceptual",
-      "exercise_anchor": "exr:10-elliptic-equations-conceptual",
-      "solution": "For elliptic equations, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
-    },
-    {
-      "anchor": "sol:10-elliptic-equations-derivation",
-      "exercise_anchor": "exr:10-elliptic-equations-derivation",
-      "solution": "For elliptic equations, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
-    },
-    {
-      "anchor": "sol:10-elliptic-equations-synthesis",
-      "exercise_anchor": "exr:10-elliptic-equations-synthesis",
-      "solution": "For elliptic equations, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
-    },
-    {
-      "anchor": "sol:10-elliptic-equations-error-diagnosis",
-      "exercise_anchor": "exr:10-elliptic-equations-error-diagnosis",
-      "solution": "For elliptic equations, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:10-elliptic-equations-energy-uniqueness",
+      "exercise_anchor": "exr:10-elliptic-equations-energy-uniqueness",
+      "solution": "Subtract two solutions to get -Delta w=0 with w=0 on the boundary. Test with w: integral |grad w|^2=0, so grad w=0. Since w has zero trace, w=0."
     }
   ]
 }

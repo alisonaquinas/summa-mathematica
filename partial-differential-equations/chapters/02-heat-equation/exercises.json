@@ -2,65 +2,31 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:02-heat-equation-routine",
+      "anchor": "exr:02-heat-equation-two-modes",
       "difficulty": "routine",
-      "originality_signature": "02-heat-equation-routine-signature",
-      "solution_anchor": "sol:02-heat-equation-routine"
+      "prompt": "Solve u_t=u_xx on 0<x<pi with zero endpoint temperature and u(x,0)=sin x+2 sin 3x.",
+      "originality_signature": "heat-dirichlet-two-mode-decay",
+      "solution_anchor": "sol:02-heat-equation-two-modes"
     },
     {
       "type": "conceptual",
-      "anchor": "exr:02-heat-equation-conceptual",
+      "anchor": "exr:02-heat-equation-neumann-mode",
       "difficulty": "medium",
-      "originality_signature": "02-heat-equation-conceptual-signature",
-      "solution_anchor": "sol:02-heat-equation-conceptual"
-    },
-    {
-      "type": "derivation",
-      "anchor": "exr:02-heat-equation-derivation",
-      "difficulty": "medium",
-      "originality_signature": "02-heat-equation-derivation-signature",
-      "solution_anchor": "sol:02-heat-equation-derivation"
-    },
-    {
-      "type": "synthesis",
-      "anchor": "exr:02-heat-equation-synthesis",
-      "difficulty": "medium",
-      "originality_signature": "02-heat-equation-synthesis-signature",
-      "solution_anchor": "sol:02-heat-equation-synthesis"
-    },
-    {
-      "type": "error-diagnosis",
-      "anchor": "exr:02-heat-equation-error-diagnosis",
-      "difficulty": "challenge",
-      "originality_signature": "02-heat-equation-error-diagnosis-signature",
-      "solution_anchor": "sol:02-heat-equation-error-diagnosis"
+      "prompt": "For insulated endpoints u_x(0,t)=u_x(pi,t)=0, explain why a nonzero constant part of the initial data does not decay.",
+      "originality_signature": "heat-neumann-zero-eigenvalue",
+      "solution_anchor": "sol:02-heat-equation-neumann-mode"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:02-heat-equation-routine",
-      "exercise_anchor": "exr:02-heat-equation-routine",
-      "solution": "For heat equation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:02-heat-equation-two-modes",
+      "exercise_anchor": "exr:02-heat-equation-two-modes",
+      "solution": "The sine eigenvalues on (0,pi) are n^2. Therefore u(x,t)=e^{-t} sin x + 2 e^{-9t} sin 3x."
     },
     {
-      "anchor": "sol:02-heat-equation-conceptual",
-      "exercise_anchor": "exr:02-heat-equation-conceptual",
-      "solution": "For heat equation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
-    },
-    {
-      "anchor": "sol:02-heat-equation-derivation",
-      "exercise_anchor": "exr:02-heat-equation-derivation",
-      "solution": "For heat equation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
-    },
-    {
-      "anchor": "sol:02-heat-equation-synthesis",
-      "exercise_anchor": "exr:02-heat-equation-synthesis",
-      "solution": "For heat equation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
-    },
-    {
-      "anchor": "sol:02-heat-equation-error-diagnosis",
-      "exercise_anchor": "exr:02-heat-equation-error-diagnosis",
-      "solution": "For heat equation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:02-heat-equation-neumann-mode",
+      "exercise_anchor": "exr:02-heat-equation-neumann-mode",
+      "solution": "Neumann eigenfunctions include cos(0x)=1 with eigenvalue 0. Its time factor is e^{-k*0*t}=1, so the average temperature is conserved while higher cosine modes decay."
     }
   ]
 }

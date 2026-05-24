@@ -1,14 +1,13 @@
-# Aquinas Style Scorecard
+# Aquinas Style And Teaching Scorecard
 
-score: 18/20
+score: 19/20
 
-- question form: explicit opening question.
-- objections: procedure-only, example-only, and edge-case objections are
-  addressed.
-- contrary: concise principle about object, hypotheses, construction, and
-  verification.
-- main answer: definitions/theorems precede examples.
-- replies: replies match all objections.
-- logical flow: topic concepts lead to method and verification.
-- voice: impersonal mathematical exposition.
-- term control: Nonlinear first-order PDEs, Charpit/characteristics, Burgers equation, shocks are distinguished.
+- question form: asks what changes when characteristics depend on the solution.
+- objections: addresses superposition, shocks, and formula-only Navier-Stokes survey.
+- contrary: identifies crossing, weak solutions, and admissibility.
+- main answer: defines conservation law, Burgers equation, characteristic solution, shock speed, and entropy.
+- replies: distinguish nonlinear failure of sums, physical shocks, and bounded survey scope.
+- logical flow: smooth characteristics, crossing, Rankine-Hugoniot, entropy, viscous note, exercises.
+- voice: concise mathematical exposition.
+- term control: nonlinear PDE, conservation law, Burgers equation, characteristic crossing, shock, Rankine-Hugoniot, entropy, Cole-Hopf, and Navier-Stokes survey are distinguished.
+- teaching quality: includes worked Burgers characteristics and shock-speed computation.

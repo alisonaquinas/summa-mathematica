@@ -2,65 +2,31 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:07-green-functions-routine",
+      "anchor": "exr:07-green-functions-point-source",
       "difficulty": "routine",
-      "originality_signature": "07-green-functions-routine-signature",
-      "solution_anchor": "sol:07-green-functions-routine"
+      "prompt": "For -u''=delta_{1/2} on (0,1), u(0)=u(1)=0, write u(x).",
+      "originality_signature": "green-interval-midpoint-delta",
+      "solution_anchor": "sol:07-green-functions-point-source"
     },
     {
       "type": "conceptual",
-      "anchor": "exr:07-green-functions-conceptual",
+      "anchor": "exr:07-green-functions-boundary-correction",
       "difficulty": "medium",
-      "originality_signature": "07-green-functions-conceptual-signature",
-      "solution_anchor": "sol:07-green-functions-conceptual"
-    },
-    {
-      "type": "derivation",
-      "anchor": "exr:07-green-functions-derivation",
-      "difficulty": "medium",
-      "originality_signature": "07-green-functions-derivation-signature",
-      "solution_anchor": "sol:07-green-functions-derivation"
-    },
-    {
-      "type": "synthesis",
-      "anchor": "exr:07-green-functions-synthesis",
-      "difficulty": "medium",
-      "originality_signature": "07-green-functions-synthesis-signature",
-      "solution_anchor": "sol:07-green-functions-synthesis"
-    },
-    {
-      "type": "error-diagnosis",
-      "anchor": "exr:07-green-functions-error-diagnosis",
-      "difficulty": "challenge",
-      "originality_signature": "07-green-functions-error-diagnosis-signature",
-      "solution_anchor": "sol:07-green-functions-error-diagnosis"
+      "prompt": "Why does Gamma(x-y)=1/(4pi|x-y|) not by itself solve a Dirichlet problem on a ball?",
+      "originality_signature": "green-free-space-versus-bounded-boundary",
+      "solution_anchor": "sol:07-green-functions-boundary-correction"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:07-green-functions-routine",
-      "exercise_anchor": "exr:07-green-functions-routine",
-      "solution": "For green functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:07-green-functions-point-source",
+      "exercise_anchor": "exr:07-green-functions-point-source",
+      "solution": "u(x)=G(x,1/2). Thus u=x/2 for 0<=x<=1/2 and u=(1-x)/2 for 1/2<=x<=1."
     },
     {
-      "anchor": "sol:07-green-functions-conceptual",
-      "exercise_anchor": "exr:07-green-functions-conceptual",
-      "solution": "For green functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
-    },
-    {
-      "anchor": "sol:07-green-functions-derivation",
-      "exercise_anchor": "exr:07-green-functions-derivation",
-      "solution": "For green functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
-    },
-    {
-      "anchor": "sol:07-green-functions-synthesis",
-      "exercise_anchor": "exr:07-green-functions-synthesis",
-      "solution": "For green functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
-    },
-    {
-      "anchor": "sol:07-green-functions-error-diagnosis",
-      "exercise_anchor": "exr:07-green-functions-error-diagnosis",
-      "solution": "For green functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:07-green-functions-boundary-correction",
+      "exercise_anchor": "exr:07-green-functions-boundary-correction",
+      "solution": "The free-space kernel has the right delta singularity but generally has nonzero boundary values on the ball. A Dirichlet Green function subtracts a harmonic correction so the boundary value becomes zero."
     }
   ]
 }

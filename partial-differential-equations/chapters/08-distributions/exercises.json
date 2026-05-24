@@ -2,65 +2,31 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:08-distributions-routine",
+      "anchor": "exr:08-distributions-shifted-delta",
       "difficulty": "routine",
-      "originality_signature": "08-distributions-routine-signature",
-      "solution_anchor": "sol:08-distributions-routine"
+      "prompt": "Compute the distributional derivative of H(x-2).",
+      "originality_signature": "distribution-shifted-heaviside",
+      "solution_anchor": "sol:08-distributions-shifted-delta"
     },
     {
       "type": "conceptual",
-      "anchor": "exr:08-distributions-conceptual",
+      "anchor": "exr:08-distributions-piecewise-slope",
       "difficulty": "medium",
-      "originality_signature": "08-distributions-conceptual-signature",
-      "solution_anchor": "sol:08-distributions-conceptual"
-    },
-    {
-      "type": "derivation",
-      "anchor": "exr:08-distributions-derivation",
-      "difficulty": "medium",
-      "originality_signature": "08-distributions-derivation-signature",
-      "solution_anchor": "sol:08-distributions-derivation"
-    },
-    {
-      "type": "synthesis",
-      "anchor": "exr:08-distributions-synthesis",
-      "difficulty": "medium",
-      "originality_signature": "08-distributions-synthesis-signature",
-      "solution_anchor": "sol:08-distributions-synthesis"
-    },
-    {
-      "type": "error-diagnosis",
-      "anchor": "exr:08-distributions-error-diagnosis",
-      "difficulty": "challenge",
-      "originality_signature": "08-distributions-error-diagnosis-signature",
-      "solution_anchor": "sol:08-distributions-error-diagnosis"
+      "prompt": "For u(x)=|x|, compute u'' as a distribution.",
+      "originality_signature": "distribution-second-derivative-absolute-value",
+      "solution_anchor": "sol:08-distributions-piecewise-slope"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:08-distributions-routine",
-      "exercise_anchor": "exr:08-distributions-routine",
-      "solution": "For distributions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:08-distributions-shifted-delta",
+      "exercise_anchor": "exr:08-distributions-shifted-delta",
+      "solution": "The derivative is delta_2 because <(H(x-2))',phi>=-int_2^infty phi'=phi(2)."
     },
     {
-      "anchor": "sol:08-distributions-conceptual",
-      "exercise_anchor": "exr:08-distributions-conceptual",
-      "solution": "For distributions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
-    },
-    {
-      "anchor": "sol:08-distributions-derivation",
-      "exercise_anchor": "exr:08-distributions-derivation",
-      "solution": "For distributions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
-    },
-    {
-      "anchor": "sol:08-distributions-synthesis",
-      "exercise_anchor": "exr:08-distributions-synthesis",
-      "solution": "For distributions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
-    },
-    {
-      "anchor": "sol:08-distributions-error-diagnosis",
-      "exercise_anchor": "exr:08-distributions-error-diagnosis",
-      "solution": "For distributions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:08-distributions-piecewise-slope",
+      "exercise_anchor": "exr:08-distributions-piecewise-slope",
+      "solution": "The first derivative is sgn(x). Since sgn jumps from -1 to 1 at 0, its distributional derivative is 2 delta_0. Thus (|x|)''=2 delta_0."
     }
   ]
 }

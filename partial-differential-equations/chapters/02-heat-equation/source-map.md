@@ -1,7 +1,6 @@
 # Source Map
 
 - Clean-room source: `partial-differential-equations-repo-derived` §2.
-- Boundary source: standard syllabus scope for heat equation was checked for
-  topic coverage only.
-- Load-bearing topics: Heat equation model `u_t = k u_xx`, initial, boundary data, separation of variables, eigenvalues/eigenfunctions, heat kernel or transform viewpoint, decay/smoothing intuition.
+- Source alignment: follows Raisinghania Part III heat-equation separation and Ivrii's heat-equation/Fourier-kernel viewpoint.
+- Load-bearing topics: $u_t=k u_{xx}$, initial data, Dirichlet and Neumann boundary behavior, eigenvalues, Fourier coefficients, heat kernel, decay and smoothing.
 - Rights status: repository-owned synthesis; no restricted prose copied.

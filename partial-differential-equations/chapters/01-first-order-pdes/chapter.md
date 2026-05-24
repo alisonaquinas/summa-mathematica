@@ -5,17 +5,20 @@ sources:
   - partial-differential-equations-repo-derived §1
 kg_deps:
   def:first-order-pde: []
-  def:characteristic-curve: []
-  def:lagrange-auxiliary-equations: []
-  def:nonlinear-integrals: []
+  def:characteristic-curve:
+    - def:first-order-pde
+  def:lagrange-auxiliary-equations:
+    - def:first-order-pde
+  def:nonlinear-integrals:
+    - def:first-order-pde
   thm:lagrange-characteristic-solution-test:
-    - def:first-order-pde
+    - def:lagrange-auxiliary-equations
   thm:charpit-equations:
-    - def:first-order-pde
+    - def:nonlinear-integrals
   ex:lagrange-two-integrals:
-    - def:first-order-pde
+    - thm:lagrange-characteristic-solution-test
   ex:clairaut-nonlinear-integral:
-    - def:first-order-pde
+    - thm:charpit-equations
 exports:
   - def:first-order-pde
   - def:characteristic-curve
@@ -31,126 +34,104 @@ exports:
 
 ## Question
 
-How should a learner use first order pdes without treating it as a memorized
-formula list?
+How do first-order PDE methods turn an equation with partial derivatives into curves that can actually be integrated?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says that a first-order PDE is just an ODE with more letters. Another says that Lagrange's auxiliary equations are a formula to memorize. A third says that nonlinear first-order equations can be handled by guessing a separated form.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+For a surface $z=u(x,y)$, first derivatives $p=u_x$ and $q=u_y$ describe tangent-plane data. First-order methods work only when the PDE tells us how that tangent data propagates along characteristic curves.
 
 ## Main Answer
 
 > [!def] First Order Pde {#def:first-order-pde}
-> In this chapter, first order pde means the structured object or method used to handle PDE definition/classification, first-order linear PDEs `Pp + Qq = R`, Lagrange auxiliary equations, nonlinear first-order PDEs.
+> A first-order PDE for $u(x,y)$ is an equation involving $x,y,u,u_x,u_y$ and no higher partial derivatives. In the classical notation $z=u(x,y)$, write $p=z_x$ and $q=z_y$. A linear first-order equation has the Lagrange form
+> $$
+> P(x,y,z)p+Q(x,y,z)q=R(x,y,z).
+> $$
 
 > [!def] Characteristic Curve {#def:characteristic-curve}
-> In this chapter, characteristic curve means the structured object or method used to handle PDE definition/classification, first-order linear PDEs `Pp + Qq = R`, Lagrange auxiliary equations, nonlinear first-order PDEs.
+> A characteristic curve is a curve $(x(s),y(s),z(s))$ on the integral surface whose tangent vector is forced by the PDE. For $Pp+Qq=R$, the characteristic system is
+> $$
+> \frac{dx}{ds}=P,\qquad \frac{dy}{ds}=Q,\qquad \frac{dz}{ds}=R.
+> $$
 
 > [!def] Lagrange Auxiliary Equations {#def:lagrange-auxiliary-equations}
-> In this chapter, lagrange auxiliary equations means the structured object or method used to handle PDE definition/classification, first-order linear PDEs `Pp + Qq = R`, Lagrange auxiliary equations, nonlinear first-order PDEs.
+> The Lagrange auxiliary equations are the equivalent ratio form
+> $$
+> \frac{dx}{P}=\frac{dy}{Q}=\frac{dz}{R}.
+> $$
+> Two independent first integrals $U(x,y,z)=c_1$ and $V(x,y,z)=c_2$ give the complete implicit solution
+> $$
+> \Phi(U,V)=0.
+> $$
 
 > [!def] Nonlinear Integrals {#def:nonlinear-integrals}
-> In this chapter, nonlinear integrals means the structured object or method used to handle PDE definition/classification, first-order linear PDEs `Pp + Qq = R`, Lagrange auxiliary equations, nonlinear first-order PDEs.
+> For a nonlinear equation $F(x,y,z,p,q)=0$, a complete integral is a two-parameter family $z=\phi(x,y,a,b)$. A general integral relates the parameters, a particular integral fixes them, and a singular integral is an envelope obtained by eliminating the parameters with derivative conditions.
 
 > [!thm] Lagrange Characteristic Solution Test {#thm:lagrange-characteristic-solution-test}
-> A solution for first order pdes is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> If $U$ and $V$ are independent first integrals of $dx/P=dy/Q=dz/R$, then every differentiable relation $\Phi(U,V)=0$ solves $Pz_x+Qz_y=R$ where the implicit surface is regular.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Along a characteristic, $dU/ds=U_xP+U_yQ+U_zR=0$ and similarly $dV/ds=0$. Thus $\Phi(U,V)$ is constant on every characteristic. A regular integral surface built from those curves has tangent data satisfying $dz=p\,dx+q\,dy$ and the characteristic tangent condition gives $Pp+Qq=R$.
 
 > [!thm] Charpit Equations {#thm:charpit-equations}
-> A solution for first order pdes is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> For $F(x,y,z,p,q)=0$, Charpit's characteristic equations are
+> $$
+> \frac{dx}{F_p}=\frac{dy}{F_q}=\frac{dz}{pF_p+qF_q}
+> =\frac{-dp}{F_x+pF_z}=\frac{-dq}{F_y+qF_z}.
+> $$
+> They extend the characteristic idea from linear equations to nonlinear tangent-plane constraints.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Differentiate $F=0$ along a curve on the solution surface and use $dz=p\,dx+q\,dy$. The displayed system is the compatibility condition that keeps the moving tangent plane on the hypersurface $F=0$ in $(x,y,z,p,q)$-space.
 
-> [!thm] Lagrange Two Integrals {#ex:lagrange-two-integrals}
-> This anchor records the chapter-level criterion for first order pdes.
-> [!proof]
-> It follows by applying the definitions and checking the stated hypotheses.
-
-> [!thm] Clairaut Nonlinear Integral {#ex:clairaut-nonlinear-integral}
-> This anchor records the chapter-level criterion for first order pdes.
-> [!proof]
-> It follows by applying the definitions and checking the stated hypotheses.
-
-The load-bearing ideas are:
-
-- PDE definition/classification
-- first-order linear PDEs `Pp + Qq = R`
-- Lagrange auxiliary equations
-- nonlinear first-order PDEs
-- complete/general/singular/particular integrals
-- Charpit
-- characteristics
-
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
-
-The recommended specification for this chapter is: PDE definition/classification, first-order linear PDEs `Pp + Qq = R`, Lagrange auxiliary equations, nonlinear first-order PDEs, complete/general/singular/particular integrals, Charpit, and characteristics..
-The material standard is: Includes at least one linear Lagrange worked problem with `dx/P = dy/Q = dz/R`, two independent first integrals, and solution `phi(u,v)=0`; includes at least one nonlinear example with method choice and verification..
-
-> [!example] Routine construction {#ex:01-first-order-pdes-routine}
-> **Problem.** Build a small example involving PDE definition/classification.
+> [!example] Lagrange two integrals {#ex:lagrange-two-integrals}
+> **Problem.** Solve $yz_x+xz_y=0$.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Here $P=y$, $Q=x$, and $R=0$, so
+> $$
+> \frac{dx}{y}=\frac{dy}{x}=\frac{dz}{0}.
+> $$
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. From $dz/0$, obtain $z=c_1$.
+> 2. From $dx/y=dy/x$, get $x\,dx=y\,dy$, hence $x^2-y^2=c_2$.
+> 3. The solution is $\Phi(z,x^2-y^2)=0$, equivalently $z=f(x^2-y^2)$.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** $z=f(x^2-y^2)$ for an arbitrary differentiable function $f$.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** $z_x=2xf'(x^2-y^2)$ and $z_y=-2yf'(x^2-y^2)$, so $yz_x+xz_y=2xyf'-2xyf'=0$.
 
-> [!example] Diagnostic check {#ex:01-first-order-pdes-diagnostic}
-> **Problem.** Explain how a solution can fail when handling first-order linear PDEs `Pp + Qq = R`.
+> [!example] Clairaut nonlinear integral {#ex:clairaut-nonlinear-integral}
+> **Problem.** Solve the Clairaut-type equation $z=px+qy+p^2+q^2$.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** In the standard form $z=px+qy+f(p,q)$, take $p=a$ and $q=b$ constants.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. Substitute $p=a$, $q=b$ to get $z=ax+by+a^2+b^2$.
+> 2. Differentiate: $z_x=a$ and $z_y=b$, so the assumed $p,q$ match.
+> 3. For the singular envelope, set $\partial z/\partial a=x+2a=0$ and $\partial z/\partial b=y+2b=0$.
+> 4. Thus $a=-x/2$, $b=-y/2$, giving $z=-(x^2+y^2)/4$.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** Complete integral: $z=ax+by+a^2+b^2$. Singular integral: $z=-(x^2+y^2)/4$.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** For the complete integral, $p=a$, $q=b$, so the equation is an identity. For the envelope, $p=-x/2$, $q=-y/2$, and $px+qy+p^2+q^2=-(x^2+y^2)/4=z$.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Classify the equation: linear Lagrange form, standard nonlinear form, or a general $F(x,y,z,p,q)=0$.
+2. For $Pp+Qq=R$, write $dx/P=dy/Q=dz/R$ before integrating anything.
+3. Find two independent first integrals and verify independence.
+4. Build $\Phi(U,V)=0$ or an explicit $z=f(\cdot)$ form.
+5. Differentiate the answer and substitute into the original PDE.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is finding only one first integral and calling it a solution. A first-order equation for a surface needs a one-parameter family of characteristic curves, so the implicit solution requires two independent invariants.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: the characteristic ODE system is derived from a surface condition, so the PDE data still matters. To the second: the auxiliary equations are not decoration; they encode the tangent direction. To the third: guessing may work for special examples, but Charpit or a standard nonlinear form is the reliable method.

@@ -1,26 +1,26 @@
 [
   {
-    "id": "ex:10-elliptic-equations-routine",
-    "problem": "Build a small example involving Elliptic operators.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:elliptic-weak-poisson",
+    "problem": "Set up Lax-Milgram for -Delta u=f with zero Dirichlet data.",
+    "setup": "Use V=H_0^1 and a(u,v)=integral grad u dot grad v.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Write the weak form.",
+      "Check boundedness and coercivity.",
+      "Check the right-hand side is bounded."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "A unique weak solution exists in H_0^1.",
+    "check": "Poincare is needed for coercivity."
   },
   {
-    "id": "ex:10-elliptic-equations-diagnostic",
-    "problem": "Explain how a solution can fail when handling Poisson/Dirichlet problems.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:elliptic-maximum-uniqueness",
+    "problem": "Use the maximum principle to prove Dirichlet uniqueness.",
+    "setup": "Subtract two solutions.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Let w=u-v.",
+      "Apply the maximum principle to w.",
+      "Apply it to -w."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "w=0, so the solution is unique.",
+    "check": "The boundary values must agree."
   }
 ]

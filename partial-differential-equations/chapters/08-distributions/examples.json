@@ -1,26 +1,26 @@
 [
   {
-    "id": "ex:08-distributions-routine",
-    "problem": "Build a small example involving Test functions.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:distribution-heaviside",
+    "problem": "Show H'=delta_0 distributionally.",
+    "setup": "Use <H',phi>=-<H,phi'>.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Compute -int_0^infty phi'(x) dx.",
+      "Use compact support at infinity.",
+      "Identify the result as phi(0)."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "H'=delta_0.",
+    "check": "The equality holds by testing against every phi."
   },
   {
-    "id": "ex:08-distributions-diagnostic",
-    "problem": "Explain how a solution can fail when handling distributions.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:distribution-delta-source",
+    "problem": "Interpret -Delta(1/(4pi|x|))=delta_0 in R^3.",
+    "setup": "Test against compactly supported smooth functions.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Remove a small ball around 0.",
+      "Use harmonicity away from 0.",
+      "Let the boundary flux limit tend to phi(0)."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "The distributional Laplacian is a point source.",
+    "check": "The singularity produces the delta action."
   }
 ]

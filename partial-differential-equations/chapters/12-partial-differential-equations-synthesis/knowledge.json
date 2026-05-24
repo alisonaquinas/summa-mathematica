@@ -16,6 +16,8 @@
   ],
   "exports": [
     "def:partial-differential-equations-partial-differential-equations-synthesis",
-    "thm:partial-differential-equations-partial-differential-equations-synthesis-test"
+    "thm:partial-differential-equations-partial-differential-equations-synthesis-test",
+    "ex:synthesis-method-table",
+    "ex:synthesis-integrated-cases"
   ]
 }

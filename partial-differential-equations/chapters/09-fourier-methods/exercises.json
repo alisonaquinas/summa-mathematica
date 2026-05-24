@@ -2,65 +2,31 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:09-fourier-methods-routine",
+      "anchor": "exr:09-fourier-methods-cosine-heat",
       "difficulty": "routine",
-      "originality_signature": "09-fourier-methods-routine-signature",
-      "solution_anchor": "sol:09-fourier-methods-routine"
+      "prompt": "For insulated endpoints on 0<x<pi, solve u_t=u_xx with u(x,0)=2+cos(3x).",
+      "originality_signature": "fourier-cosine-neumann-heat-mode",
+      "solution_anchor": "sol:09-fourier-methods-cosine-heat"
     },
     {
       "type": "conceptual",
-      "anchor": "exr:09-fourier-methods-conceptual",
+      "anchor": "exr:09-fourier-methods-parseval",
       "difficulty": "medium",
-      "originality_signature": "09-fourier-methods-conceptual-signature",
-      "solution_anchor": "sol:09-fourier-methods-conceptual"
-    },
-    {
-      "type": "derivation",
-      "anchor": "exr:09-fourier-methods-derivation",
-      "difficulty": "medium",
-      "originality_signature": "09-fourier-methods-derivation-signature",
-      "solution_anchor": "sol:09-fourier-methods-derivation"
-    },
-    {
-      "type": "synthesis",
-      "anchor": "exr:09-fourier-methods-synthesis",
-      "difficulty": "medium",
-      "originality_signature": "09-fourier-methods-synthesis-signature",
-      "solution_anchor": "sol:09-fourier-methods-synthesis"
-    },
-    {
-      "type": "error-diagnosis",
-      "anchor": "exr:09-fourier-methods-error-diagnosis",
-      "difficulty": "challenge",
-      "originality_signature": "09-fourier-methods-error-diagnosis-signature",
-      "solution_anchor": "sol:09-fourier-methods-error-diagnosis"
+      "prompt": "State what Parseval's identity says for Fourier coefficients and why it is useful for heat decay.",
+      "originality_signature": "fourier-parseval-energy-decay",
+      "solution_anchor": "sol:09-fourier-methods-parseval"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:09-fourier-methods-routine",
-      "exercise_anchor": "exr:09-fourier-methods-routine",
-      "solution": "For fourier methods, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:09-fourier-methods-cosine-heat",
+      "exercise_anchor": "exr:09-fourier-methods-cosine-heat",
+      "solution": "Neumann modes are cos(nx). The constant mode has eigenvalue 0 and cos(3x) has eigenvalue 9, so u(x,t)=2+e^{-9t} cos(3x)."
     },
     {
-      "anchor": "sol:09-fourier-methods-conceptual",
-      "exercise_anchor": "exr:09-fourier-methods-conceptual",
-      "solution": "For fourier methods, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
-    },
-    {
-      "anchor": "sol:09-fourier-methods-derivation",
-      "exercise_anchor": "exr:09-fourier-methods-derivation",
-      "solution": "For fourier methods, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
-    },
-    {
-      "anchor": "sol:09-fourier-methods-synthesis",
-      "exercise_anchor": "exr:09-fourier-methods-synthesis",
-      "solution": "For fourier methods, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
-    },
-    {
-      "anchor": "sol:09-fourier-methods-error-diagnosis",
-      "exercise_anchor": "exr:09-fourier-methods-error-diagnosis",
-      "solution": "For fourier methods, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:09-fourier-methods-parseval",
+      "exercise_anchor": "exr:09-fourier-methods-parseval",
+      "solution": "Parseval identifies the L^2 norm of a function with the squared norm of its Fourier coefficients, up to the convention's constants. For heat flow, each nonzero coefficient is multiplied by a decaying exponential, so Parseval turns mode decay into L^2 decay."
     }
   ]
 }

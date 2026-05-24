@@ -7,110 +7,90 @@ kg_deps:
   def:partial-differential-equations-fourier-methods: []
   thm:partial-differential-equations-fourier-methods-test:
     - def:partial-differential-equations-fourier-methods
+  ex:fourier-sine-coefficients:
+    - thm:partial-differential-equations-fourier-methods-test
+  ex:fourier-transform-heat:
+    - def:partial-differential-equations-fourier-methods
 exports:
   - def:partial-differential-equations-fourier-methods
   - thm:partial-differential-equations-fourier-methods-test
+  - ex:fourier-sine-coefficients
+  - ex:fourier-transform-heat
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How should a learner use fourier methods without treating it as a memorized
-formula list?
+How do Fourier series and transforms convert PDEs into algebraic or ordinary differential equations?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says Fourier methods are just coefficient recipes. Another says sine, cosine, and complex transforms are interchangeable. A third says convergence can be ignored once the formal answer is found.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Fourier methods work because the relevant differential operators are diagonal on the chosen Fourier basis. The boundary condition and domain determine which basis is legal.
 
 ## Main Answer
 
-> [!def] Partial Differential Equations Fourier Methods {#def:partial-differential-equations-fourier-methods}
-> In this chapter, partial differential equations fourier methods means the structured object or method used to handle Fourier series for bounded domains, convergence mode, Fourier/sine/cosine transforms for infinite or half-line domains, inversion.
+> [!def] Fourier methods {#def:partial-differential-equations-fourier-methods}
+> Fourier methods expand a function in eigenfunctions or transform it into frequency space. On $(0,L)$ with zero Dirichlet data, use sine series. On the whole line, use a Fourier transform such as
+> $$
+> \widehat f(\xi)=\int_{\mathbb R}e^{-ix\xi}f(x)\,dx,\qquad
+> f(x)=\frac{1}{2\pi}\int_{\mathbb R}e^{ix\xi}\widehat f(\xi)\,d\xi.
+> $$
 
-> [!thm] Partial Differential Equations Fourier Methods Test {#thm:partial-differential-equations-fourier-methods-test}
-> A solution for fourier methods is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Fourier methods test {#thm:partial-differential-equations-fourier-methods-test}
+> If the spatial operator maps each Fourier mode to a scalar multiple of the same mode, then the PDE decouples into scalar equations for the Fourier coefficients or transformed amplitudes.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> For sine modes, $\partial_{xx}\sin(n\pi x/L)=-(n\pi/L)^2\sin(n\pi x/L)$. For the whole-line transform, $\widehat{\partial_{xx}u}=-\xi^2\widehat u$. In both cases the PDE becomes an ODE in time for each frequency.
 
-The load-bearing ideas are:
-
-- Fourier series for bounded domains
-- convergence mode
-- Fourier/sine/cosine transforms for infinite or half-line domains
-- inversion
-- convolution
-- Parseval where useful
-
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
-
-The recommended specification for this chapter is: Fourier series for bounded domains, convergence mode, Fourier/sine/cosine transforms for infinite or half-line domains, inversion, convolution, and Parseval where useful..
-The material standard is: Chooses series versus transform based on domain; states coefficient or transform convention; solves heat/wave/Laplace example in transform or series form; includes inversion and one convergence/verification note..
-
-> [!example] Routine construction {#ex:09-fourier-methods-routine}
-> **Problem.** Build a small example involving Fourier series for bounded domains.
+> [!example] Sine coefficients {#ex:fourier-sine-coefficients}
+> **Problem.** Expand $f(x)=x$ in a sine series on $(0,\pi)$.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Write $x=\sum_{n=1}^\infty b_n\sin(nx)$ with $b_n=\frac{2}{\pi}\int_0^\pi x\sin(nx)\,dx$.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. Integrate by parts: $\int_0^\pi x\sin(nx)\,dx=-\pi(-1)^n/n$.
+> 2. Multiply by $2/\pi$.
+> 3. Simplify the sign.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** $b_n=2(-1)^{n+1}/n$, so
+> $$
+> x\sim\sum_{n=1}^\infty \frac{2(-1)^{n+1}}{n}\sin(nx).
+> $$
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** This is the sine expansion for the odd extension of $x$.
 
-> [!example] Diagnostic check {#ex:09-fourier-methods-diagnostic}
-> **Problem.** Explain how a solution can fail when handling convergence mode.
+> [!example] Transform solve for heat {#ex:fourier-transform-heat}
+> **Problem.** Solve $u_t=k u_{xx}$ on $\mathbb R$ with $u(x,0)=f(x)$ using the Fourier transform.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Transform in $x$.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. $\partial_t\widehat u=-k\xi^2\widehat u$.
+> 2. $\widehat u(\xi,t)=e^{-k\xi^2t}\widehat f(\xi)$.
+> 3. Invert to get convolution with the Gaussian heat kernel.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** $u(x,t)=\frac{1}{2\pi}\int e^{ix\xi}e^{-k\xi^2t}\widehat f(\xi)\,d\xi$.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Differentiating under the integral gives the PDE, and the factor tends to $1$ as $t\downarrow0$.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Determine the domain: interval, half-line, or whole line.
+2. Match boundary data to sine, cosine, mixed eigenfunctions, or transforms.
+3. State the transform convention or coefficient formula.
+4. Convert derivatives into frequency multipliers.
+5. Solve the decoupled equations and invert.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is using a whole-line transform on a bounded problem without encoding boundary conditions. Boundary conditions select the spectral representation.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: coefficients matter because they are coordinates in an eigenbasis. To the second: sine, cosine, and complex transforms encode different symmetry or boundary assumptions. To the third: convergence tells where the reconstructed solution equals the intended data.

@@ -7,112 +7,83 @@ kg_deps:
   def:partial-differential-equations-sobolev-methods: []
   thm:partial-differential-equations-sobolev-methods-test:
     - def:partial-differential-equations-sobolev-methods
+  ex:sobolev-weak-derivative:
+    - def:partial-differential-equations-sobolev-methods
+  ex:lax-milgram-poisson:
+    - thm:partial-differential-equations-sobolev-methods-test
 exports:
   - def:partial-differential-equations-sobolev-methods
   - thm:partial-differential-equations-sobolev-methods-test
+  - ex:sobolev-weak-derivative
+  - ex:lax-milgram-poisson
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How should a learner use sobolev methods without treating it as a memorized
-formula list?
+Why do Sobolev spaces provide the right setting for weak PDE methods?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says Sobolev spaces are just notation for differentiability. Another says traces and embeddings are technical extras. A third says Lax-Milgram can be invoked without checking estimates.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Weak formulations require spaces where derivatives, boundary values, and energy estimates all have precise meanings. Sobolev spaces provide those meanings.
 
 ## Main Answer
 
-> [!def] Partial Differential Equations Sobolev Methods {#def:partial-differential-equations-sobolev-methods}
-> In this chapter, partial differential equations sobolev methods means the structured object or method used to handle Weak derivatives, `W^{k, p}`, `H^k`.
+> [!def] Sobolev methods {#def:partial-differential-equations-sobolev-methods}
+> The Sobolev space $W^{k,p}(\Omega)$ consists of functions whose weak derivatives up to order $k$ lie in $L^p(\Omega)$. The Hilbert case $H^k=W^{k,2}$ is central for energy methods, and $H_0^1(\Omega)$ is the closure of compactly supported smooth functions in the $H^1$ norm.
 
-> [!thm] Partial Differential Equations Sobolev Methods Test {#thm:partial-differential-equations-sobolev-methods-test}
-> A solution for sobolev methods is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Sobolev methods test {#thm:partial-differential-equations-sobolev-methods-test}
+> For the bilinear form $a(u,v)=\int_\Omega \nabla u\cdot\nabla v\,dx$ on $H_0^1(\Omega)$, the Poincare inequality makes $a$ coercive. Thus Lax-Milgram gives a unique weak solution of $-\Delta u=f$ for every bounded linear functional $f$ on $H_0^1(\Omega)$.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Boundedness follows from Cauchy-Schwarz: $|a(u,v)|\le \|u\|_{H^1}\|v\|_{H^1}$. Poincare gives $\|u\|_{H^1}\le C\|\nabla u\|_{L^2}$ on $H_0^1$, so $a(u,u)=\|\nabla u\|_2^2\ge c\|u\|_{H^1}^2$. Lax-Milgram applies.
 
-The load-bearing ideas are:
-
-- Weak derivatives
-- `W^{k
-- p}`
-- `H^k`
-- trace idea
-- energy norms
-- Lax-Milgram for elliptic problems
-- Sobolev embedding at statement level
-
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
-
-The recommended specification for this chapter is: Weak derivatives, `W^{k,p}` and `H^k`, trace idea, energy norms, Lax-Milgram for elliptic problems, and Sobolev embedding at statement level..
-The material standard is: Names `Omega`, dimension, space, norm, and boundary assumptions; gives one weak elliptic problem; checks boundedness/coercivity before invoking Lax-Milgram; states one relevant trace or embedding criterion..
-
-> [!example] Routine construction {#ex:06-sobolev-methods-routine}
-> **Problem.** Build a small example involving Weak derivatives.
+> [!example] Weak derivative {#ex:sobolev-weak-derivative}
+> **Problem.** Show that $u(x)=|x|$ on $(-1,1)$ has weak derivative $\operatorname{sgn}(x)$.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Test against $\varphi\in C_c^\infty(-1,1)$.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. Split the integral at $0$: $\int |x|\varphi'(x)\,dx=\int_{-1}^0(-x)\varphi' dx+\int_0^1x\varphi' dx$.
+> 2. Integrate each piece by parts.
+> 3. Compact support removes endpoint terms, and the two terms at $0$ cancel.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** $-\int |x|\varphi' dx=\int \operatorname{sgn}(x)\varphi(x)\,dx$.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** The derivative belongs to $L^2(-1,1)$, so $|x|\in H^1(-1,1)$ though it is not classically $C^1$.
 
-> [!example] Diagnostic check {#ex:06-sobolev-methods-diagnostic}
-> **Problem.** Explain how a solution can fail when handling `W^{k.
+> [!example] Lax-Milgram Poisson setup {#ex:lax-milgram-poisson}
+> **Problem.** Set up existence for $-u''=f$ on $(0,1)$ with $u(0)=u(1)=0$ and $f\in L^2(0,1)$.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Work in $V=H_0^1(0,1)$ with $a(u,v)=\int_0^1u'v'\,dx$ and $F(v)=\int_0^1fv\,dx$.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. $a$ is bounded by Cauchy-Schwarz.
+> 2. Poincare gives coercivity on $H_0^1$.
+> 3. $F$ is bounded because $|F(v)|\le\|f\|_2\|v\|_2\le C\|f\|_2\|v\|_{H^1}$.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** Lax-Milgram gives a unique $u\in H_0^1(0,1)$ satisfying $\int u'v'=\int fv$ for all $v$.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** The proof does not assume a classical second derivative.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Identify the energy norm forced by the PDE.
+2. Choose the boundary space, usually $H_0^1$ for zero Dirichlet data.
+3. Check boundedness of the bilinear form.
+4. Check coercivity, often by Poincare or ellipticity.
+5. Check that the right-hand side is a bounded functional.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is writing $W^{k,p}$ as a label without proving that the needed trace, embedding, or coercivity estimate applies. The space is useful only with the estimate attached.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: weak derivatives are defined by testing, not by pointwise differentiability. To the second: traces carry boundary data into the weak setting. To the third: Lax-Milgram is an estimate checklist, not an incantation.

@@ -1,26 +1,26 @@
 [
   {
-    "id": "ex:05-weak-solutions-routine",
-    "problem": "Build a small example involving Test functions.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:weak-poisson",
+    "problem": "Derive the weak form of -u''=f on (0,1) with zero endpoint values.",
+    "setup": "Use test functions v in H_0^1(0,1).",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Multiply by v and integrate.",
+      "Integrate -u''v by parts.",
+      "Use v(0)=v(1)=0."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "Find u in H_0^1 with integral u'v' = integral fv for all v.",
+    "check": "Only first weak derivatives are required."
   },
   {
-    "id": "ex:05-weak-solutions-diagnostic",
-    "problem": "Explain how a solution can fail when handling integration by parts.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:weak-transport-jump",
+    "problem": "Check that H(x-at) solves u_t+a u_x=0 distributionally.",
+    "setup": "Use H'=delta.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Compute u_x=delta(x-at).",
+      "Compute u_t=-a delta(x-at).",
+      "Add u_t+a u_x."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "The distributional residual is zero.",
+    "check": "The jump speed must equal a."
   }
 ]

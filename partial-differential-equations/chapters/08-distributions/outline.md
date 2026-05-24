@@ -2,22 +2,18 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on distributions.
+Teach distributions as test-function actions used for weak derivatives and PDE sources.
 
 ## Sequence
 
-- Test functions
-- distributions
-- delta distribution
-- distributional derivatives
-- fundamental solutions
-- jump/discontinuity examples
-- worked routine example
-- diagnostic example
-- practice with verification
+- Define distributions and pairing notation.
+- Define distributional derivatives.
+- Compute $H'=\delta_0$.
+- Interpret delta sources in Poisson equations.
+- Connect distributions back to weak forms.
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can compute a distributional derivative by testing.
+- The learner can identify a shifted delta.
+- The learner can explain why a fundamental solution has a point source.

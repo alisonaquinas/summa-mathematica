@@ -16,6 +16,8 @@
   ],
   "exports": [
     "def:partial-differential-equations-elliptic-equations",
-    "thm:partial-differential-equations-elliptic-equations-test"
+    "thm:partial-differential-equations-elliptic-equations-test",
+    "ex:elliptic-weak-poisson",
+    "ex:elliptic-maximum-uniqueness"
   ]
 }

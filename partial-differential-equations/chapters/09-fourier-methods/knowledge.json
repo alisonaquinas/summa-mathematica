@@ -16,6 +16,8 @@
   ],
   "exports": [
     "def:partial-differential-equations-fourier-methods",
-    "thm:partial-differential-equations-fourier-methods-test"
+    "thm:partial-differential-equations-fourier-methods-test",
+    "ex:fourier-sine-coefficients",
+    "ex:fourier-transform-heat"
   ]
 }

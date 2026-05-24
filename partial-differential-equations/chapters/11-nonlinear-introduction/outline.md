@@ -2,22 +2,20 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on nonlinear introduction.
+Teach nonlinear PDE behavior through characteristics, Burgers equation, shocks, entropy, and a bounded Navier-Stokes survey.
 
 ## Sequence
 
-- Nonlinear first-order PDEs
-- Charpit/characteristics
-- Burgers equation
-- shocks
-- weak-solution warning
-- Navier-Stokes as survey-only context
-- worked routine example
-- diagnostic example
-- practice with verification
+- Define nonlinear PDE and scalar conservation laws.
+- Solve smooth Burgers by characteristics.
+- Detect characteristic crossing.
+- State Rankine-Hugoniot jump speed.
+- Distinguish shocks from rarefactions by entropy.
+- Mention viscous Burgers and Cole-Hopf.
+- Survey Navier-Stokes without overstating solvability.
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can compute a Burgers characteristic solution before breaking.
+- The learner can compute a shock speed.
+- The learner can explain why entropy admissibility is needed.

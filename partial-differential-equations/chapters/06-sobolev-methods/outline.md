@@ -2,24 +2,19 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on sobolev methods.
+Teach Sobolev spaces as the estimate framework behind weak PDE existence.
 
 ## Sequence
 
-- Weak derivatives
-- `W^{k
-- p}`
-- `H^k`
-- trace idea
-- energy norms
-- Lax-Milgram for elliptic problems
-- Sobolev embedding at statement level
-- worked routine example
-- diagnostic example
-- practice with verification
+- Define weak derivatives and $W^{k,p}$.
+- Specialize to $H^k$ and $H_0^1$.
+- Work a weak-derivative example.
+- State traces and boundary encoding.
+- Check boundedness and coercivity.
+- Apply Lax-Milgram to Poisson.
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can compute a simple weak derivative.
+- The learner can explain why $H_0^1$ differs from $H^1$.
+- The learner can verify Lax-Milgram hypotheses.

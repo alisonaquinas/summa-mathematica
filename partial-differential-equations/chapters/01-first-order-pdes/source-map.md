@@ -1,7 +1,6 @@
 # Source Map
 
 - Clean-room source: `partial-differential-equations-repo-derived` §1.
-- Boundary source: standard syllabus scope for first order pdes was checked for
-  topic coverage only.
-- Load-bearing topics: PDE definition/classification, first-order linear PDEs `Pp + Qq = R`, Lagrange auxiliary equations, nonlinear first-order PDEs, complete/general/singular/particular integrals, Charpit, characteristics.
+- Source alignment: follows the repository source notes for Raisinghania Part II chapters 1-3 and Ivrii's introductory characteristic viewpoint.
+- Load-bearing topics: first-order classification, $Pp+Qq=R$, Lagrange auxiliary equations, characteristic curves, complete/general/singular integrals, Charpit equations, direct verification.
 - Rights status: repository-owned synthesis; no restricted prose copied.

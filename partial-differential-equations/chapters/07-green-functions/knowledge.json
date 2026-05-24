@@ -16,6 +16,8 @@
   ],
   "exports": [
     "def:partial-differential-equations-green-functions",
-    "thm:partial-differential-equations-green-functions-test"
+    "thm:partial-differential-equations-green-functions-test",
+    "ex:green-interval-dirichlet",
+    "ex:green-free-space-poisson"
   ]
 }

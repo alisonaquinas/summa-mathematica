@@ -16,6 +16,8 @@
   ],
   "exports": [
     "def:partial-differential-equations-laplace-equation",
-    "thm:partial-differential-equations-laplace-equation-test"
+    "thm:partial-differential-equations-laplace-equation-test",
+    "ex:laplace-rectangle",
+    "ex:laplace-maximum-principle"
   ]
 }

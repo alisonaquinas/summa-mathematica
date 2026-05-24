@@ -1,26 +1,26 @@
 [
   {
-    "id": "ex:07-green-functions-routine",
-    "problem": "Build a small example involving Green's functions as operator inverses.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:green-interval-dirichlet",
+    "problem": "Use the Dirichlet Green function on (0,1) to solve -u''=1.",
+    "setup": "Integrate G(x,y) against f(y)=1.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Split the integral at y=x.",
+      "Compute the two polynomial pieces.",
+      "Simplify."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "u(x)=x(1-x)/2.",
+    "check": "-u''=1 and the endpoint values are zero."
   },
   {
-    "id": "ex:07-green-functions-diagnostic",
-    "problem": "Explain how a solution can fail when handling fundamental solution.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:green-free-space-poisson",
+    "problem": "State the free-space fundamental solution for -Delta in R^3.",
+    "setup": "Use the radial kernel Gamma(x)=1/(4 pi |x|).",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Check harmonicity away from 0.",
+      "Use the distributional identity -Delta Gamma=delta_0.",
+      "Convolve with f when allowed."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "Gamma(x)=1/(4 pi |x|).",
+    "check": "A bounded-domain problem still needs boundary correction."
   }
 ]

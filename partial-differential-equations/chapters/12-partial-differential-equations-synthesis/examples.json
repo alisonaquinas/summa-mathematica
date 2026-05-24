@@ -1,26 +1,26 @@
 [
   {
-    "id": "ex:12-partial-differential-equations-synthesis-routine",
-    "problem": "Build a small example involving Method selection across first-order.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:synthesis-method-table",
+    "problem": "Select a method from problem features rather than chapter title.",
+    "setup": "Use equation type, domain, boundary data, regularity, and linearity.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Identify the problem signal.",
+      "Choose the method whose hypotheses match.",
+      "Name the verification principle."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "Characteristics, separation/Fourier, Green/weak, variational, or nonlinear entropy methods are chosen by data and hypotheses.",
+    "check": "Every method choice includes a verification test."
   },
   {
-    "id": "ex:12-partial-differential-equations-synthesis-diagnostic",
-    "problem": "Explain how a solution can fail when handling heat.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:synthesis-integrated-cases",
+    "problem": "Route heat, elliptic, and Burgers problems to appropriate methods.",
+    "setup": "Compare interval heat data, domain-free elliptic data, and nonlinear conservation data.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Use sine series for interval heat with zero endpoints.",
+      "Use H_0^1 weak form and Lax-Milgram for abstract elliptic existence.",
+      "Use characteristics then Rankine-Hugoniot/entropy for Burgers after crossing."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "The method changes with domain, regularity, and linearity.",
+    "check": "Each case states how the candidate answer is verified."
   }
 ]

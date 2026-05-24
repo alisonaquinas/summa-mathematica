@@ -2,22 +2,18 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on fourier methods.
+Teach Fourier methods as diagonalization of spatial PDE operators.
 
 ## Sequence
 
-- Fourier series for bounded domains
-- convergence mode
-- Fourier/sine/cosine transforms for infinite or half-line domains
-- inversion
-- convolution
-- Parseval where useful
-- worked routine example
-- diagnostic example
-- practice with verification
+- State Fourier series and transform conventions.
+- Match sine/cosine bases to boundary data.
+- Compute a sine coefficient example.
+- Transform the heat equation on the line.
+- Mention inversion, convolution, Parseval, and convergence checks.
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can choose a Fourier representation from the domain and boundary data.
+- The learner can compute coefficients or transformed ODEs.
+- The learner can interpret convergence and energy identities.

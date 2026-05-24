@@ -1,14 +1,13 @@
-# Aquinas Style Scorecard
+# Aquinas Style And Teaching Scorecard
 
-score: 18/20
+score: 19/20
 
-- question form: explicit opening question.
-- objections: procedure-only, example-only, and edge-case objections are
-  addressed.
-- contrary: concise principle about object, hypotheses, construction, and
-  verification.
-- main answer: definitions/theorems precede examples.
-- replies: replies match all objections.
-- logical flow: topic concepts lead to method and verification.
-- voice: impersonal mathematical exposition.
-- term control: PDE definition/classification, first-order linear PDEs `Pp + Qq = R`, Lagrange auxiliary equations, nonlinear first-order PDEs are distinguished.
+- question form: asks how first-order PDEs become characteristic ODEs.
+- objections: addresses ODE analogy, formula memorization, and guessing.
+- contrary: identifies tangent-plane propagation as the controlling idea.
+- main answer: defines $p,q$, Lagrange equations, nonlinear integrals, and Charpit before examples.
+- replies: each reply corrects a specific method-choice mistake.
+- logical flow: definitions lead to characteristic system, two first integrals, nonlinear envelope, and verification.
+- voice: concise mathematical exposition.
+- term control: first-order PDE, characteristic curve, Lagrange auxiliary equations, complete integral, singular integral, and Charpit equations are distinguished.
+- teaching quality: includes solved Lagrange and Clairaut examples with direct substitution checks and nonempty exercises.

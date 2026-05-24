@@ -16,6 +16,8 @@
   ],
   "exports": [
     "def:partial-differential-equations-wave-equation",
-    "thm:partial-differential-equations-wave-equation-test"
+    "thm:partial-differential-equations-wave-equation-test",
+    "ex:wave-dalembert",
+    "ex:wave-energy"
   ]
 }

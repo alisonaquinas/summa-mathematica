@@ -2,22 +2,18 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on laplace equation.
+Teach harmonic functions through boundary-value problems, separation, and the maximum principle.
 
 ## Sequence
 
-- Laplace equation `Delta u = 0`
-- harmonic functions
-- Dirichlet/Neumann problems
-- maximum principle
-- separation in rectangle/disk
-- mean-value or potential-theory context
-- worked routine example
-- diagnostic example
-- practice with verification
+- Define $\Delta u=0$ and Dirichlet/Neumann data.
+- Separate variables on a rectangle.
+- Compute the rectangle representation with sine coefficients.
+- State and apply the maximum principle.
+- Note Neumann compatibility and uniqueness up to constants.
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can match boundary conditions to separated factors.
+- The learner can verify harmonicity term by term.
+- The learner can use the maximum principle for uniqueness.

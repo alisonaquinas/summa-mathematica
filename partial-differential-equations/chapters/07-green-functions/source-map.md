@@ -1,7 +1,6 @@
 # Source Map
 
 - Clean-room source: `partial-differential-equations-repo-derived` §7.
-- Boundary source: standard syllabus scope for green functions was checked for
-  topic coverage only.
-- Load-bearing topics: Green's functions as operator inverses, fundamental solution, delta-source identity, representation formula, boundary-adjusted Green functions.
+- Source alignment: follows Ivrii's Green-function and potential-theory lane.
+- Load-bearing topics: operator inverse, $L_xG=\delta_y$, interval Dirichlet Green function, jump condition, representation formula, free-space fundamental solution, boundary correction.
 - Rights status: repository-owned synthesis; no restricted prose copied.

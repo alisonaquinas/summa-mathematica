@@ -1,66 +1,32 @@
 {
   "exercises": [
     {
-      "type": "routine",
-      "anchor": "exr:12-partial-differential-equations-synthesis-routine",
-      "difficulty": "routine",
-      "originality_signature": "12-partial-differential-equations-synthesis-routine-signature",
-      "solution_anchor": "sol:12-partial-differential-equations-synthesis-routine"
-    },
-    {
-      "type": "conceptual",
-      "anchor": "exr:12-partial-differential-equations-synthesis-conceptual",
-      "difficulty": "medium",
-      "originality_signature": "12-partial-differential-equations-synthesis-conceptual-signature",
-      "solution_anchor": "sol:12-partial-differential-equations-synthesis-conceptual"
-    },
-    {
-      "type": "derivation",
-      "anchor": "exr:12-partial-differential-equations-synthesis-derivation",
-      "difficulty": "medium",
-      "originality_signature": "12-partial-differential-equations-synthesis-derivation-signature",
-      "solution_anchor": "sol:12-partial-differential-equations-synthesis-derivation"
-    },
-    {
       "type": "synthesis",
-      "anchor": "exr:12-partial-differential-equations-synthesis-synthesis",
+      "anchor": "exr:12-partial-differential-equations-synthesis-route-four",
       "difficulty": "medium",
-      "originality_signature": "12-partial-differential-equations-synthesis-synthesis-signature",
-      "solution_anchor": "sol:12-partial-differential-equations-synthesis-synthesis"
+      "prompt": "For each problem, name the first method and one verification: (a) y z_x+x z_y=0, (b) heat on R with integrable data, (c) Laplace on a rectangle with three zero sides, (d) -Delta u=f on an irregular bounded domain.",
+      "originality_signature": "pde-synthesis-four-route-method-choice",
+      "solution_anchor": "sol:12-partial-differential-equations-synthesis-route-four"
     },
     {
       "type": "error-diagnosis",
-      "anchor": "exr:12-partial-differential-equations-synthesis-error-diagnosis",
+      "anchor": "exr:12-partial-differential-equations-synthesis-wrong-tool",
       "difficulty": "challenge",
-      "originality_signature": "12-partial-differential-equations-synthesis-error-diagnosis-signature",
-      "solution_anchor": "sol:12-partial-differential-equations-synthesis-error-diagnosis"
+      "prompt": "A learner uses a whole-line Fourier transform for a heat equation on (0,L) with zero endpoint data. Diagnose the method mismatch and repair it.",
+      "originality_signature": "pde-synthesis-wrong-fourier-domain",
+      "solution_anchor": "sol:12-partial-differential-equations-synthesis-wrong-tool"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:12-partial-differential-equations-synthesis-routine",
-      "exercise_anchor": "exr:12-partial-differential-equations-synthesis-routine",
-      "solution": "For partial differential equations synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:12-partial-differential-equations-synthesis-route-four",
+      "exercise_anchor": "exr:12-partial-differential-equations-synthesis-route-four",
+      "solution": "(a) Lagrange characteristics; verify by substitution. (b) Fourier transform/heat kernel; verify transform ODE and initial limit. (c) Separation with sine and sinh factors; verify boundary values and maximum-principle uniqueness. (d) Weak form/Lax-Milgram; verify boundedness and coercivity."
     },
     {
-      "anchor": "sol:12-partial-differential-equations-synthesis-conceptual",
-      "exercise_anchor": "exr:12-partial-differential-equations-synthesis-conceptual",
-      "solution": "For partial differential equations synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
-    },
-    {
-      "anchor": "sol:12-partial-differential-equations-synthesis-derivation",
-      "exercise_anchor": "exr:12-partial-differential-equations-synthesis-derivation",
-      "solution": "For partial differential equations synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
-    },
-    {
-      "anchor": "sol:12-partial-differential-equations-synthesis-synthesis",
-      "exercise_anchor": "exr:12-partial-differential-equations-synthesis-synthesis",
-      "solution": "For partial differential equations synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
-    },
-    {
-      "anchor": "sol:12-partial-differential-equations-synthesis-error-diagnosis",
-      "exercise_anchor": "exr:12-partial-differential-equations-synthesis-error-diagnosis",
-      "solution": "For partial differential equations synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:12-partial-differential-equations-synthesis-wrong-tool",
+      "exercise_anchor": "exr:12-partial-differential-equations-synthesis-wrong-tool",
+      "solution": "The whole-line transform ignores endpoints. For zero endpoint data on (0,L), use a Fourier sine series with eigenvalues (n pi/L)^2 and coefficients from the initial data; then check both endpoint values are zero."
     }
   ]
 }

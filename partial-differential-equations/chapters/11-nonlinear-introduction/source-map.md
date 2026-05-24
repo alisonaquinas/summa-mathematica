@@ -1,7 +1,6 @@
 # Source Map
 
 - Clean-room source: `partial-differential-equations-repo-derived` §11.
-- Boundary source: standard syllabus scope for nonlinear introduction was checked for
-  topic coverage only.
-- Load-bearing topics: Nonlinear first-order PDEs, Charpit/characteristics, Burgers equation, shocks, weak-solution warning, Navier-Stokes as survey-only context.
+- Source alignment: follows Ivrii's nonlinear-equations chapter and the first-order characteristic lanes in the repository source notes.
+- Load-bearing topics: nonlinear first-order PDEs, Burgers equation, characteristic crossing, weak conservation law, Rankine-Hugoniot, entropy, viscous Burgers/Cole-Hopf, Navier-Stokes survey boundary.
 - Rights status: repository-owned synthesis; no restricted prose copied.

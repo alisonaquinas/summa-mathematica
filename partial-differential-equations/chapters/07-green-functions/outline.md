@@ -2,21 +2,19 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on green functions.
+Teach Green functions as operator-, domain-, and boundary-specific inverse kernels.
 
 ## Sequence
 
-- Green's functions as operator inverses
-- fundamental solution
-- delta-source identity
-- representation formula
-- boundary-adjusted Green functions
-- worked routine example
-- diagnostic example
-- practice with verification
+- Define $L_xG(x,y)=\delta_y$.
+- Distinguish free-space fundamental solutions from bounded-domain Green functions.
+- Construct the interval Dirichlet Green function.
+- Use the representation integral on a source.
+- State the three-dimensional Poisson fundamental solution.
+- Emphasize boundary correction and jump conditions.
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can name the operator, domain, and boundary condition.
+- The learner can verify the jump condition.
+- The learner can reject a kernel with the wrong boundary behavior.

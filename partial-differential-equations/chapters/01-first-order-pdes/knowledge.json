@@ -7,28 +7,34 @@
     },
     {
       "id": "def:characteristic-curve",
-      "deps": []
+      "deps": [
+        "def:first-order-pde"
+      ]
     },
     {
       "id": "def:lagrange-auxiliary-equations",
-      "deps": []
+      "deps": [
+        "def:first-order-pde"
+      ]
     },
     {
       "id": "def:nonlinear-integrals",
-      "deps": []
+      "deps": [
+        "def:first-order-pde"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:lagrange-characteristic-solution-test",
       "deps": [
-        "def:first-order-pde"
+        "def:lagrange-auxiliary-equations"
       ]
     },
     {
       "id": "thm:charpit-equations",
       "deps": [
-        "def:first-order-pde"
+        "def:nonlinear-integrals"
       ]
     }
   ],
@@ -36,8 +42,8 @@
     "def:first-order-pde",
     "def:characteristic-curve",
     "def:lagrange-auxiliary-equations",
-    "thm:lagrange-characteristic-solution-test",
     "def:nonlinear-integrals",
+    "thm:lagrange-characteristic-solution-test",
     "thm:charpit-equations",
     "ex:lagrange-two-integrals",
     "ex:clairaut-nonlinear-integral"

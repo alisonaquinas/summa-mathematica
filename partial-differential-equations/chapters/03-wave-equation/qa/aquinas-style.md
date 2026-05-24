@@ -1,14 +1,13 @@
-# Aquinas Style Scorecard
+# Aquinas Style And Teaching Scorecard
 
-score: 18/20
+score: 19/20
 
-- question form: explicit opening question.
-- objections: procedure-only, example-only, and edge-case objections are
-  addressed.
-- contrary: concise principle about object, hypotheses, construction, and
-  verification.
-- main answer: definitions/theorems precede examples.
-- replies: replies match all objections.
-- logical flow: topic concepts lead to method and verification.
-- voice: impersonal mathematical exposition.
-- term control: Wave equation `u_tt = c^2 u_xx`, fixed/free boundary conditions, d'Alembert or separation solution, energy conservation are distinguished.
+- question form: asks how the wave equation encodes propagation and energy.
+- objections: distinguishes wave from heat, d'Alembert from separation, and energy from formula use.
+- contrary: identifies hyperbolic finite-speed propagation.
+- main answer: states d'Alembert's formula, fixed-string separation, and energy conservation.
+- replies: connect type, basis choice, and uniqueness checks.
+- logical flow: definition, characteristic coordinates, whole-line example, energy identity, exercises.
+- voice: concise mathematical exposition.
+- term control: displacement, velocity data, wave speed, fixed endpoints, d'Alembert formula, string modes, and energy are distinguished.
+- teaching quality: includes a worked whole-line solve and an energy proof with boundary-term handling.

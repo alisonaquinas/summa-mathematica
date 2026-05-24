@@ -2,65 +2,31 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:04-laplace-equation-routine",
+      "anchor": "exr:04-laplace-equation-single-top-mode",
       "difficulty": "routine",
-      "originality_signature": "04-laplace-equation-routine-signature",
-      "solution_anchor": "sol:04-laplace-equation-routine"
+      "prompt": "Solve Delta u=0 on 0<x<pi, 0<y<1 with u=0 on x=0, x=pi, y=0 and u(x,1)=5 sin(2x).",
+      "originality_signature": "laplace-rectangle-single-sinh-mode",
+      "solution_anchor": "sol:04-laplace-equation-single-top-mode"
     },
     {
       "type": "conceptual",
-      "anchor": "exr:04-laplace-equation-conceptual",
+      "anchor": "exr:04-laplace-equation-neumann-compatibility",
       "difficulty": "medium",
-      "originality_signature": "04-laplace-equation-conceptual-signature",
-      "solution_anchor": "sol:04-laplace-equation-conceptual"
-    },
-    {
-      "type": "derivation",
-      "anchor": "exr:04-laplace-equation-derivation",
-      "difficulty": "medium",
-      "originality_signature": "04-laplace-equation-derivation-signature",
-      "solution_anchor": "sol:04-laplace-equation-derivation"
-    },
-    {
-      "type": "synthesis",
-      "anchor": "exr:04-laplace-equation-synthesis",
-      "difficulty": "medium",
-      "originality_signature": "04-laplace-equation-synthesis-signature",
-      "solution_anchor": "sol:04-laplace-equation-synthesis"
-    },
-    {
-      "type": "error-diagnosis",
-      "anchor": "exr:04-laplace-equation-error-diagnosis",
-      "difficulty": "challenge",
-      "originality_signature": "04-laplace-equation-error-diagnosis-signature",
-      "solution_anchor": "sol:04-laplace-equation-error-diagnosis"
+      "prompt": "State the compatibility condition for a Neumann problem Delta u=0 with prescribed normal derivative h on the boundary.",
+      "originality_signature": "laplace-neumann-flux-compatibility",
+      "solution_anchor": "sol:04-laplace-equation-neumann-compatibility"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:04-laplace-equation-routine",
-      "exercise_anchor": "exr:04-laplace-equation-routine",
-      "solution": "For laplace equation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:04-laplace-equation-single-top-mode",
+      "exercise_anchor": "exr:04-laplace-equation-single-top-mode",
+      "solution": "The answer is u(x,y)=5 sinh(2y)/sinh(2) sin(2x). It is harmonic because u_xx=-4u and u_yy=4u."
     },
     {
-      "anchor": "sol:04-laplace-equation-conceptual",
-      "exercise_anchor": "exr:04-laplace-equation-conceptual",
-      "solution": "For laplace equation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
-    },
-    {
-      "anchor": "sol:04-laplace-equation-derivation",
-      "exercise_anchor": "exr:04-laplace-equation-derivation",
-      "solution": "For laplace equation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
-    },
-    {
-      "anchor": "sol:04-laplace-equation-synthesis",
-      "exercise_anchor": "exr:04-laplace-equation-synthesis",
-      "solution": "For laplace equation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
-    },
-    {
-      "anchor": "sol:04-laplace-equation-error-diagnosis",
-      "exercise_anchor": "exr:04-laplace-equation-error-diagnosis",
-      "solution": "For laplace equation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:04-laplace-equation-neumann-compatibility",
+      "exercise_anchor": "exr:04-laplace-equation-neumann-compatibility",
+      "solution": "Integrating Delta u=0 over the domain and using the divergence theorem gives integral_boundary h dS=0. Solutions are determined only up to an additive constant."
     }
   ]
 }

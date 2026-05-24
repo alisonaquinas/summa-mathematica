@@ -16,6 +16,8 @@
   ],
   "exports": [
     "def:partial-differential-equations-heat-equation",
-    "thm:partial-differential-equations-heat-equation-test"
+    "thm:partial-differential-equations-heat-equation-test",
+    "ex:heat-separated-bar",
+    "ex:heat-kernel-line"
   ]
 }

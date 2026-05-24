@@ -7,110 +7,87 @@ kg_deps:
   def:partial-differential-equations-distributions: []
   thm:partial-differential-equations-distributions-test:
     - def:partial-differential-equations-distributions
+  ex:distribution-heaviside:
+    - thm:partial-differential-equations-distributions-test
+  ex:distribution-delta-source:
+    - def:partial-differential-equations-distributions
 exports:
   - def:partial-differential-equations-distributions
   - thm:partial-differential-equations-distributions-test
+  - ex:distribution-heaviside
+  - ex:distribution-delta-source
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How should a learner use distributions without treating it as a memorized
-formula list?
+How do distributions make point sources, jumps, and weak derivatives mathematically precise?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says the delta function is an ordinary function with an infinite spike. Another says distributional derivatives are formal symbols. A third says distributions remove the need to verify PDE identities.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Distributions are linear functionals on test functions. Their derivative rule is exact and is defined by integration by parts.
 
 ## Main Answer
 
-> [!def] Partial Differential Equations Distributions {#def:partial-differential-equations-distributions}
-> In this chapter, partial differential equations distributions means the structured object or method used to handle Test functions, distributions, delta distribution, distributional derivatives.
+> [!def] Distribution {#def:partial-differential-equations-distributions}
+> A distribution $T$ on an open set $\Omega$ is a continuous linear functional on $C_c^\infty(\Omega)$. Its action on a test function is written $\langle T,\varphi\rangle$. A locally integrable function $f$ defines the distribution $\langle f,\varphi\rangle=\int_\Omega f\varphi$.
 
-> [!thm] Partial Differential Equations Distributions Test {#thm:partial-differential-equations-distributions-test}
-> A solution for distributions is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Distribution derivative test {#thm:partial-differential-equations-distributions-test}
+> The derivative of a distribution is defined by
+> $$
+> \langle \partial_iT,\varphi\rangle=-\langle T,\partial_i\varphi\rangle.
+> $$
+> This agrees with classical derivatives when the function is smooth and also defines derivatives of nonsmooth objects.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> If $T=f$ and $f$ is smooth, integration by parts gives $\int(\partial_if)\varphi=-\int f\partial_i\varphi$ because $\varphi$ has compact support. The right side still makes sense for every distribution, so it becomes the definition.
 
-The load-bearing ideas are:
-
-- Test functions
-- distributions
-- delta distribution
-- distributional derivatives
-- fundamental solutions
-- jump/discontinuity examples
-
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
-
-The recommended specification for this chapter is: Test functions, distributions, delta distribution, distributional derivatives, fundamental solutions, and jump/discontinuity examples..
-The material standard is: Includes pairings against test functions; computes at least one distributional derivative; explains delta sources in a PDE context; distinguishes classical, weak, and distributional solution claims..
-
-> [!example] Routine construction {#ex:08-distributions-routine}
-> **Problem.** Build a small example involving Test functions.
+> [!example] Heaviside derivative {#ex:distribution-heaviside}
+> **Problem.** Show that $H'=\delta_0$ in distributions on $\mathbb R$.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Let $H(x)=0$ for $x<0$ and $H(x)=1$ for $x>0$.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. For a test function $\varphi$, $\langle H',\varphi\rangle=-\langle H,\varphi'\rangle$.
+> 2. Compute $-\int_0^\infty \varphi'(x)\,dx$.
+> 3. Compact support gives $\varphi(\infty)=0$.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** $\langle H',\varphi\rangle=\varphi(0)=\langle\delta_0,\varphi\rangle$.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** The equality is an equality of actions on all test functions.
 
-> [!example] Diagnostic check {#ex:08-distributions-diagnostic}
-> **Problem.** Explain how a solution can fail when handling distributions.
+> [!example] Delta source for Poisson {#ex:distribution-delta-source}
+> **Problem.** Interpret $-\Delta \Gamma=\delta_0$ for $\Gamma(x)=1/(4\pi|x|)$ in $\mathbb R^3$.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** $\Gamma$ is harmonic away from $0$, so the source is concentrated at the origin.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. Test against $\varphi\in C_c^\infty(\mathbb R^3)$.
+> 2. Integrate over $\mathbb R^3\setminus B_\epsilon(0)$.
+> 3. The bulk term vanishes away from $0$ and the small-sphere flux tends to $\varphi(0)$.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** $-\Delta\Gamma$ acts as $\varphi\mapsto\varphi(0)$, hence is $\delta_0$.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** The singularity is not ignored; it is exactly the source.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Replace pointwise claims by actions on test functions.
+2. Use the derivative rule to move derivatives onto tests.
+3. Track compact support and boundary terms.
+4. Identify deltas by evaluation of test functions.
+5. Convert the distributional identity back to a weak PDE statement when needed.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is treating $\delta$ like an ordinary function. It is not evaluated pointwise; it acts by $\langle\delta_a,\varphi\rangle=\varphi(a)$.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: the delta is a distribution, not a function. To the second: the derivative rule is integration by parts made into a definition. To the third: every distributional PDE still has to hold against all test functions.

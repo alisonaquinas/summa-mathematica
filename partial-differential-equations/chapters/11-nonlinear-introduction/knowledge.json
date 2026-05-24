@@ -16,6 +16,8 @@
   ],
   "exports": [
     "def:partial-differential-equations-nonlinear-introduction",
-    "thm:partial-differential-equations-nonlinear-introduction-test"
+    "thm:partial-differential-equations-nonlinear-introduction-test",
+    "ex:burgers-characteristics",
+    "ex:rankine-hugoniot"
   ]
 }

@@ -7,109 +7,97 @@ kg_deps:
   def:partial-differential-equations-green-functions: []
   thm:partial-differential-equations-green-functions-test:
     - def:partial-differential-equations-green-functions
+  ex:green-interval-dirichlet:
+    - thm:partial-differential-equations-green-functions-test
+  ex:green-free-space-poisson:
+    - def:partial-differential-equations-green-functions
 exports:
   - def:partial-differential-equations-green-functions
   - thm:partial-differential-equations-green-functions-test
+  - ex:green-interval-dirichlet
+  - ex:green-free-space-poisson
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How should a learner use green functions without treating it as a memorized
-formula list?
+How does a Green function turn a source term into a solution while respecting the operator and boundary conditions?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says a Green function is just any fundamental solution. Another says the delta identity is enough, regardless of boundary data. A third says symmetry can be assumed without checking the operator.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+A Green function belongs to a specific operator, domain, and boundary condition. Changing any one of those changes the function.
 
 ## Main Answer
 
-> [!def] Partial Differential Equations Green Functions {#def:partial-differential-equations-green-functions}
-> In this chapter, partial differential equations green functions means the structured object or method used to handle Green's functions as operator inverses, fundamental solution, delta-source identity, representation formula.
+> [!def] Green function {#def:partial-differential-equations-green-functions}
+> For a linear boundary-value problem $L u=f$ on $\Omega$, a Green function $G(x,y)$ satisfies
+> $$
+> L_xG(x,y)=\delta_y
+> $$
+> in the distributional sense and satisfies the boundary condition in the $x$ variable. Then the solution is often represented by
+> $$
+> u(x)=\int_\Omega G(x,y)f(y)\,dy.
+> $$
 
-> [!thm] Partial Differential Equations Green Functions Test {#thm:partial-differential-equations-green-functions-test}
-> A solution for green functions is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Green function test {#thm:partial-differential-equations-green-functions-test}
+> For $-u''=f$ on $(0,1)$ with $u(0)=u(1)=0$, the Green function is
+> $$
+> G(x,y)=
+> \begin{cases}
+> x(1-y),&0\le x\le y\le1,\\
+> y(1-x),&0\le y\le x\le1.
+> \end{cases}
+> $$
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> For $x\ne y$, $G''=0$, so $G$ is linear on each side of $y$. The boundary values give $G(0,y)=G(1,y)=0$. Continuity holds at $x=y$. The jump condition for $-G''=\delta_y$ is $G_x(y^+,y)-G_x(y^-,y)=-1$, which the displayed formula satisfies.
 
-The load-bearing ideas are:
-
-- Green's functions as operator inverses
-- fundamental solution
-- delta-source identity
-- representation formula
-- boundary-adjusted Green functions
-
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
-
-The recommended specification for this chapter is: Green's functions as operator inverses, fundamental solution, delta-source identity, representation formula, and boundary-adjusted Green functions..
-The material standard is: Defines `L`, domain, boundary condition, and `G(x,xi)`; states `L G = delta` plus boundary behavior; derives or uses a representation formula; verifies normalization or boundary compatibility..
-
-> [!example] Routine construction {#ex:07-green-functions-routine}
-> **Problem.** Build a small example involving Green's functions as operator inverses.
+> [!example] Interval Dirichlet solution {#ex:green-interval-dirichlet}
+> **Problem.** Solve $-u''=1$ on $(0,1)$ with $u(0)=u(1)=0$ using the Green function.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Use $u(x)=\int_0^1G(x,y)\,dy$.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. Split at $y=x$: $u(x)=\int_0^x y(1-x)\,dy+\int_x^1 x(1-y)\,dy$.
+> 2. Compute: $(1-x)x^2/2+x(1-x)^2/2$.
+> 3. Simplify.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** $u(x)=x(1-x)/2$.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** $-u''=1$ and $u(0)=u(1)=0$.
 
-> [!example] Diagnostic check {#ex:07-green-functions-diagnostic}
-> **Problem.** Explain how a solution can fail when handling fundamental solution.
+> [!example] Free-space fundamental solution {#ex:green-free-space-poisson}
+> **Problem.** State the free-space Poisson fundamental solution in $\mathbb R^3$.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** For $-\Delta u=f$, the free-space kernel is not a bounded-domain Green function.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. Away from $0$, $\Gamma(x)=1/(4\pi |x|)$ is harmonic.
+> 2. Distributionally, $-\Delta\Gamma=\delta_0$.
+> 3. Thus $u(x)=\int_{\mathbb R^3}\Gamma(x-y)f(y)\,dy$ solves $-\Delta u=f$ when the integral is meaningful.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** $\Gamma(x)=1/(4\pi |x|)$.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** There is no boundary condition; bounded domains require a boundary correction.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. State $L$, the domain, and the boundary condition.
+2. Solve the homogeneous equation away from the source point.
+3. Impose continuity and the jump or singularity condition at $x=y$.
+4. Impose boundary conditions in the $x$ variable.
+5. Verify $L_xG=\delta_y$ and then integrate against $f$.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is using a free-space fundamental solution as if it already satisfied bounded-domain boundary data. The missing boundary correction changes the answer.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: a fundamental solution is a Green function only for the whole-space problem. To the second: boundary conditions are part of the definition. To the third: symmetry usually comes from self-adjointness and matching boundary conditions.

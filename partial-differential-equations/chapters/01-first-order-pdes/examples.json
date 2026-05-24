@@ -1,42 +1,26 @@
 [
   {
     "id": "ex:lagrange-two-integrals",
-    "problem": "",
-    "setup": "",
-    "steps": [],
-    "answer": "",
-    "check": ""
+    "problem": "Solve yz_x + xz_y = 0 by Lagrange's auxiliary equations.",
+    "setup": "Use P=y, Q=x, R=0, so dx/y = dy/x = dz/0.",
+    "steps": [
+      "From dz/0 obtain z=c1.",
+      "From dx/y = dy/x obtain x dx = y dy, hence x^2-y^2=c2.",
+      "Combine the two first integrals as Phi(z,x^2-y^2)=0."
+    ],
+    "answer": "z=f(x^2-y^2).",
+    "check": "z_x=2xf' and z_y=-2yf', so yz_x+xz_y=0."
   },
   {
     "id": "ex:clairaut-nonlinear-integral",
-    "problem": "",
-    "setup": "",
-    "steps": [],
-    "answer": "",
-    "check": ""
-  },
-  {
-    "id": "ex:01-first-order-pdes-routine",
-    "problem": "Build a small example involving PDE definition/classification.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Find a complete integral and singular envelope for z=px+qy+p^2+q^2.",
+    "setup": "This is Clairaut form z=px+qy+f(p,q). Set p=a and q=b.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Write z=ax+by+a^2+b^2.",
+      "Verify z_x=a and z_y=b.",
+      "For the envelope solve x+2a=0 and y+2b=0."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
-  },
-  {
-    "id": "ex:01-first-order-pdes-diagnostic",
-    "problem": "Explain how a solution can fail when handling first-order linear PDEs `Pp + Qq = R`.",
-    "setup": "Track the hypothesis or invariant before computing.",
-    "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
-    ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "Complete integral z=ax+by+a^2+b^2; singular integral z=-(x^2+y^2)/4.",
+    "check": "Substitution gives an identity for the complete integral and for the envelope."
   }
 ]

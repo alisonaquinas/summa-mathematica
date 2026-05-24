@@ -16,6 +16,8 @@
   ],
   "exports": [
     "def:partial-differential-equations-sobolev-methods",
-    "thm:partial-differential-equations-sobolev-methods-test"
+    "thm:partial-differential-equations-sobolev-methods-test",
+    "ex:sobolev-weak-derivative",
+    "ex:lax-milgram-poisson"
   ]
 }

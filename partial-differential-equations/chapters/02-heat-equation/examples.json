@@ -1,26 +1,26 @@
 [
   {
-    "id": "ex:02-heat-equation-routine",
-    "problem": "Build a small example involving Heat equation model `u_t = k u_xx`.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:heat-separated-bar",
+    "problem": "Solve u_t=4u_xx on 0<x<pi, u(0,t)=u(pi,t)=0, u(x,0)=3 sin(2x).",
+    "setup": "Use the Dirichlet sine eigenfunction sin(2x), whose eigenvalue is 4.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "The time factor is exp(-4*4*t)=exp(-16t).",
+      "Multiply by the initial coefficient 3.",
+      "Check the PDE and boundary data."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "u(x,t)=3 exp(-16t) sin(2x).",
+    "check": "u_t and 4u_xx both equal -48 exp(-16t) sin(2x)."
   },
   {
-    "id": "ex:02-heat-equation-diagnostic",
-    "problem": "Explain how a solution can fail when handling initial.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:heat-kernel-line",
+    "problem": "Write the whole-line solution of u_t=k u_xx, u(x,0)=f(x).",
+    "setup": "Transform in x, solve the resulting time ODE, then invert.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Fourier transform gives d_t uhat = -k xi^2 uhat.",
+      "Solve uhat(xi,t)=exp(-k xi^2 t) fhat(xi).",
+      "Invert to get convolution with G_t(x)=(4 pi k t)^(-1/2) exp(-x^2/(4kt))."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "u(x,t)=(G_t*f)(x).",
+    "check": "G_t solves the heat equation for t>0 and tends to delta as t decreases to 0."
   }
 ]

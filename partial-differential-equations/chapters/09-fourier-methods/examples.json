@@ -1,26 +1,26 @@
 [
   {
-    "id": "ex:09-fourier-methods-routine",
-    "problem": "Build a small example involving Fourier series for bounded domains.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:fourier-sine-coefficients",
+    "problem": "Find the sine coefficients of f(x)=x on (0,pi).",
+    "setup": "Use b_n=(2/pi) integral_0^pi x sin(nx) dx.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Integrate by parts.",
+      "Evaluate the endpoint term.",
+      "Multiply by 2/pi."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "b_n=2(-1)^{n+1}/n.",
+    "check": "This is the odd-extension sine series."
   },
   {
-    "id": "ex:09-fourier-methods-diagnostic",
-    "problem": "Explain how a solution can fail when handling convergence mode.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:fourier-transform-heat",
+    "problem": "Solve the whole-line heat equation by Fourier transform.",
+    "setup": "Use fhat(xi)=integral exp(-ix xi) f(x) dx.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Transform u_xx to -xi^2 uhat.",
+      "Solve the time ODE for uhat.",
+      "Invert the transform."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "u(x,t)=(2pi)^-1 integral exp(ix xi) exp(-k xi^2 t) fhat(xi) dxi.",
+    "check": "The multiplier tends to 1 as t tends to 0."
   }
 ]

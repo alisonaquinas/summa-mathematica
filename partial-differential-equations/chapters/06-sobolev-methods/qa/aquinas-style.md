@@ -1,14 +1,13 @@
-# Aquinas Style Scorecard
+# Aquinas Style And Teaching Scorecard
 
-score: 18/20
+score: 19/20
 
-- question form: explicit opening question.
-- objections: procedure-only, example-only, and edge-case objections are
-  addressed.
-- contrary: concise principle about object, hypotheses, construction, and
-  verification.
-- main answer: definitions/theorems precede examples.
-- replies: replies match all objections.
-- logical flow: topic concepts lead to method and verification.
-- voice: impersonal mathematical exposition.
-- term control: Weak derivatives, `W^{k, p}`, `H^k` are distinguished.
+- question form: asks why Sobolev spaces are the setting for weak PDEs.
+- objections: addresses notation-only, trace, and Lax-Milgram misuse.
+- contrary: identifies derivatives, boundary values, and energy estimates.
+- main answer: defines $W^{k,p}$, $H^k$, $H_0^1$, weak derivatives, and coercivity.
+- replies: distinguish weak derivative, trace, and estimate checklist.
+- logical flow: spaces, weak derivative example, Poincare, Lax-Milgram setup, exercises.
+- voice: concise mathematical exposition.
+- term control: weak derivative, $W^{k,p}$, $H^k$, $H_0^1$, trace, Poincare, boundedness, coercivity, and Lax-Milgram are distinguished.
+- teaching quality: fixes the malformed Sobolev notation and includes actual weak-derivative and existence checks.

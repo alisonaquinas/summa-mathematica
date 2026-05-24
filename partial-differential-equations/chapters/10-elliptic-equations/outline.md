@@ -2,22 +2,19 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on elliptic equations.
+Teach elliptic equations through uniform ellipticity, weak forms, Lax-Milgram, and maximum/energy uniqueness.
 
 ## Sequence
 
-- Elliptic operators
-- Poisson/Dirichlet problems
-- weak formulation
-- energy method
-- maximum principle
-- existence/uniqueness via variational setup
-- worked routine example
-- diagnostic example
-- practice with verification
+- Define a divergence-form elliptic operator.
+- State uniform ellipticity.
+- Build the weak bilinear form.
+- Check boundedness and coercivity.
+- Apply Lax-Milgram to Poisson.
+- Use maximum and energy principles for uniqueness.
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can identify ellipticity hypotheses.
+- The learner can prove coercivity with Poincare.
+- The learner can choose maximum-principle or energy uniqueness.

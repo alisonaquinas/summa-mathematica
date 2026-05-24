@@ -2,65 +2,31 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:01-first-order-pdes-routine",
+      "anchor": "exr:01-first-order-pdes-lagrange",
       "difficulty": "routine",
-      "originality_signature": "01-first-order-pdes-routine-signature",
-      "solution_anchor": "sol:01-first-order-pdes-routine"
-    },
-    {
-      "type": "conceptual",
-      "anchor": "exr:01-first-order-pdes-conceptual",
-      "difficulty": "medium",
-      "originality_signature": "01-first-order-pdes-conceptual-signature",
-      "solution_anchor": "sol:01-first-order-pdes-conceptual"
-    },
-    {
-      "type": "derivation",
-      "anchor": "exr:01-first-order-pdes-derivation",
-      "difficulty": "medium",
-      "originality_signature": "01-first-order-pdes-derivation-signature",
-      "solution_anchor": "sol:01-first-order-pdes-derivation"
-    },
-    {
-      "type": "synthesis",
-      "anchor": "exr:01-first-order-pdes-synthesis",
-      "difficulty": "medium",
-      "originality_signature": "01-first-order-pdes-synthesis-signature",
-      "solution_anchor": "sol:01-first-order-pdes-synthesis"
+      "prompt": "Solve x z_x + y z_y = z by finding two first integrals of dx/x = dy/y = dz/z.",
+      "originality_signature": "first-order-lagrange-radial-growth",
+      "solution_anchor": "sol:01-first-order-pdes-lagrange"
     },
     {
       "type": "error-diagnosis",
-      "anchor": "exr:01-first-order-pdes-error-diagnosis",
-      "difficulty": "challenge",
-      "originality_signature": "01-first-order-pdes-error-diagnosis-signature",
-      "solution_anchor": "sol:01-first-order-pdes-error-diagnosis"
+      "anchor": "exr:01-first-order-pdes-charpit",
+      "difficulty": "medium",
+      "prompt": "A learner claims that z=ax+by+ab solves z=px+qy-pq for all a,b. Diagnose the sign error and give a correct complete integral.",
+      "originality_signature": "first-order-clairaut-sign-check",
+      "solution_anchor": "sol:01-first-order-pdes-charpit"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:01-first-order-pdes-routine",
-      "exercise_anchor": "exr:01-first-order-pdes-routine",
-      "solution": "For first order pdes, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:01-first-order-pdes-lagrange",
+      "exercise_anchor": "exr:01-first-order-pdes-lagrange",
+      "solution": "From dx/x=dy/y get y/x=c1. From dx/x=dz/z get z/x=c2. Hence Phi(y/x,z/x)=0, or z=x f(y/x). Direct substitution gives x(z_x)+y(z_y)=z."
     },
     {
-      "anchor": "sol:01-first-order-pdes-conceptual",
-      "exercise_anchor": "exr:01-first-order-pdes-conceptual",
-      "solution": "For first order pdes, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
-    },
-    {
-      "anchor": "sol:01-first-order-pdes-derivation",
-      "exercise_anchor": "exr:01-first-order-pdes-derivation",
-      "solution": "For first order pdes, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
-    },
-    {
-      "anchor": "sol:01-first-order-pdes-synthesis",
-      "exercise_anchor": "exr:01-first-order-pdes-synthesis",
-      "solution": "For first order pdes, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
-    },
-    {
-      "anchor": "sol:01-first-order-pdes-error-diagnosis",
-      "exercise_anchor": "exr:01-first-order-pdes-error-diagnosis",
-      "solution": "For first order pdes, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:01-first-order-pdes-charpit",
+      "exercise_anchor": "exr:01-first-order-pdes-charpit",
+      "solution": "For z=px+qy-pq, Clairaut form uses p=a, q=b and gives z=ax+by-ab. Then z_x=a, z_y=b, and px+qy-pq=ax+by-ab. The proposed +ab has the wrong sign."
     }
   ]
 }

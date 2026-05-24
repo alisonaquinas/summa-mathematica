@@ -2,65 +2,31 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:06-sobolev-methods-routine",
-      "difficulty": "routine",
-      "originality_signature": "06-sobolev-methods-routine-signature",
-      "solution_anchor": "sol:06-sobolev-methods-routine"
+      "anchor": "exr:06-sobolev-methods-poincare",
+      "difficulty": "medium",
+      "prompt": "Explain why the form a(u,v)=integral_0^1 u'v' is coercive on H_0^1(0,1) but not on H^1(0,1).",
+      "originality_signature": "sobolev-coercivity-boundary-space",
+      "solution_anchor": "sol:06-sobolev-methods-poincare"
     },
     {
       "type": "conceptual",
-      "anchor": "exr:06-sobolev-methods-conceptual",
+      "anchor": "exr:06-sobolev-methods-trace",
       "difficulty": "medium",
-      "originality_signature": "06-sobolev-methods-conceptual-signature",
-      "solution_anchor": "sol:06-sobolev-methods-conceptual"
-    },
-    {
-      "type": "derivation",
-      "anchor": "exr:06-sobolev-methods-derivation",
-      "difficulty": "medium",
-      "originality_signature": "06-sobolev-methods-derivation-signature",
-      "solution_anchor": "sol:06-sobolev-methods-derivation"
-    },
-    {
-      "type": "synthesis",
-      "anchor": "exr:06-sobolev-methods-synthesis",
-      "difficulty": "medium",
-      "originality_signature": "06-sobolev-methods-synthesis-signature",
-      "solution_anchor": "sol:06-sobolev-methods-synthesis"
-    },
-    {
-      "type": "error-diagnosis",
-      "anchor": "exr:06-sobolev-methods-error-diagnosis",
-      "difficulty": "challenge",
-      "originality_signature": "06-sobolev-methods-error-diagnosis-signature",
-      "solution_anchor": "sol:06-sobolev-methods-error-diagnosis"
+      "prompt": "Why is H_0^1 the right space for zero Dirichlet data in the weak Poisson problem?",
+      "originality_signature": "sobolev-trace-zero-dirichlet",
+      "solution_anchor": "sol:06-sobolev-methods-trace"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:06-sobolev-methods-routine",
-      "exercise_anchor": "exr:06-sobolev-methods-routine",
-      "solution": "For sobolev methods, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:06-sobolev-methods-poincare",
+      "exercise_anchor": "exr:06-sobolev-methods-poincare",
+      "solution": "On H_0^1, Poincare controls the L^2 norm by the derivative norm, so a(u,u)=||u'||_2^2 controls ||u||_{H^1}. On H^1, constants have u'=0 but nonzero H^1 norm, so coercivity fails."
     },
     {
-      "anchor": "sol:06-sobolev-methods-conceptual",
-      "exercise_anchor": "exr:06-sobolev-methods-conceptual",
-      "solution": "For sobolev methods, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
-    },
-    {
-      "anchor": "sol:06-sobolev-methods-derivation",
-      "exercise_anchor": "exr:06-sobolev-methods-derivation",
-      "solution": "For sobolev methods, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
-    },
-    {
-      "anchor": "sol:06-sobolev-methods-synthesis",
-      "exercise_anchor": "exr:06-sobolev-methods-synthesis",
-      "solution": "For sobolev methods, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
-    },
-    {
-      "anchor": "sol:06-sobolev-methods-error-diagnosis",
-      "exercise_anchor": "exr:06-sobolev-methods-error-diagnosis",
-      "solution": "For sobolev methods, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:06-sobolev-methods-trace",
+      "exercise_anchor": "exr:06-sobolev-methods-trace",
+      "solution": "H_0^1 is the closure of compactly supported smooth functions and has zero trace on the boundary. It encodes the boundary condition while still allowing weak first derivatives."
     }
   ]
 }

@@ -1,26 +1,26 @@
 [
   {
-    "id": "ex:06-sobolev-methods-routine",
-    "problem": "Build a small example involving Weak derivatives.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:sobolev-weak-derivative",
+    "problem": "Show that |x| has weak derivative sgn(x) on (-1,1).",
+    "setup": "Test against a compactly supported smooth function.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Split the integral at 0.",
+      "Integrate by parts on each side.",
+      "Use compact support and cancellation at 0."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "The weak derivative is sgn(x).",
+    "check": "sgn(x) is in L^2, so |x| lies in H^1."
   },
   {
-    "id": "ex:06-sobolev-methods-diagnostic",
-    "problem": "Explain how a solution can fail when handling `W^{k.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:lax-milgram-poisson",
+    "problem": "Use Lax-Milgram for -u''=f with zero endpoints.",
+    "setup": "Use V=H_0^1, a(u,v)=integral u'v', F(v)=integral fv.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Check boundedness of a.",
+      "Use Poincare for coercivity.",
+      "Check F is bounded."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "There is a unique weak solution in H_0^1.",
+    "check": "No classical second derivative is assumed."
   }
 ]

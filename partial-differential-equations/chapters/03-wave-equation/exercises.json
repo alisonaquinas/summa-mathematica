@@ -2,65 +2,31 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:03-wave-equation-routine",
+      "anchor": "exr:03-wave-equation-dalembert",
       "difficulty": "routine",
-      "originality_signature": "03-wave-equation-routine-signature",
-      "solution_anchor": "sol:03-wave-equation-routine"
-    },
-    {
-      "type": "conceptual",
-      "anchor": "exr:03-wave-equation-conceptual",
-      "difficulty": "medium",
-      "originality_signature": "03-wave-equation-conceptual-signature",
-      "solution_anchor": "sol:03-wave-equation-conceptual"
+      "prompt": "Use d'Alembert's formula to solve u_tt=4u_xx with u(x,0)=0 and u_t(x,0)=e^{-x^2}.",
+      "originality_signature": "wave-gaussian-velocity-integral",
+      "solution_anchor": "sol:03-wave-equation-dalembert"
     },
     {
       "type": "derivation",
-      "anchor": "exr:03-wave-equation-derivation",
+      "anchor": "exr:03-wave-equation-fixed-string",
       "difficulty": "medium",
-      "originality_signature": "03-wave-equation-derivation-signature",
-      "solution_anchor": "sol:03-wave-equation-derivation"
-    },
-    {
-      "type": "synthesis",
-      "anchor": "exr:03-wave-equation-synthesis",
-      "difficulty": "medium",
-      "originality_signature": "03-wave-equation-synthesis-signature",
-      "solution_anchor": "sol:03-wave-equation-synthesis"
-    },
-    {
-      "type": "error-diagnosis",
-      "anchor": "exr:03-wave-equation-error-diagnosis",
-      "difficulty": "challenge",
-      "originality_signature": "03-wave-equation-error-diagnosis-signature",
-      "solution_anchor": "sol:03-wave-equation-error-diagnosis"
+      "prompt": "On 0<x<pi with fixed endpoints, solve u_tt=u_xx, u(x,0)=sin(2x), u_t(x,0)=3 sin(2x).",
+      "originality_signature": "wave-single-string-mode-with-velocity",
+      "solution_anchor": "sol:03-wave-equation-fixed-string"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:03-wave-equation-routine",
-      "exercise_anchor": "exr:03-wave-equation-routine",
-      "solution": "For wave equation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:03-wave-equation-dalembert",
+      "exercise_anchor": "exr:03-wave-equation-dalembert",
+      "solution": "Here c=2 and f=0. Thus u(x,t)=1/4 integral_{x-2t}^{x+2t} e^{-s^2} ds."
     },
     {
-      "anchor": "sol:03-wave-equation-conceptual",
-      "exercise_anchor": "exr:03-wave-equation-conceptual",
-      "solution": "For wave equation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
-    },
-    {
-      "anchor": "sol:03-wave-equation-derivation",
-      "exercise_anchor": "exr:03-wave-equation-derivation",
-      "solution": "For wave equation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
-    },
-    {
-      "anchor": "sol:03-wave-equation-synthesis",
-      "exercise_anchor": "exr:03-wave-equation-synthesis",
-      "solution": "For wave equation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
-    },
-    {
-      "anchor": "sol:03-wave-equation-error-diagnosis",
-      "exercise_anchor": "exr:03-wave-equation-error-diagnosis",
-      "solution": "For wave equation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:03-wave-equation-fixed-string",
+      "exercise_anchor": "exr:03-wave-equation-fixed-string",
+      "solution": "The mode sin(2x) has frequency 2. Write u=(A cos 2t+B sin 2t) sin 2x. From u(x,0)=sin 2x, A=1. From u_t(x,0)=2B sin 2x=3 sin 2x, B=3/2."
     }
   ]
 }

@@ -2,23 +2,19 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on heat equation.
+Teach the heat equation as a parabolic evolution problem controlled by spatial eigenmodes or the heat kernel.
 
 ## Sequence
 
-- Heat equation model `u_t = k u_xx`
-- initial
-- boundary data
-- separation of variables
-- eigenvalues/eigenfunctions
-- heat kernel or transform viewpoint
-- decay/smoothing intuition
-- worked routine example
-- diagnostic example
-- practice with verification
+- Model $u_t=k u_{xx}$ with initial and boundary data.
+- Separate variables and derive the Dirichlet eigenvalue problem.
+- Compute Fourier sine coefficients.
+- Verify a single-mode heat solution.
+- Introduce the whole-line Gaussian heat kernel.
+- Explain decay, smoothing, and boundary-condition selection.
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can choose sine, cosine, or kernel methods from the domain and boundary data.
+- The learner can compute mode decay factors.
+- The learner checks PDE, initial data, and boundary data.

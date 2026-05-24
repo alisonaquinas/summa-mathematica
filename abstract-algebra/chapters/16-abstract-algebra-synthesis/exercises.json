@@ -1,30 +1,78 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:abstract-algebra-synthesis-concept",
+      "type": "routine",
+      "anchor": "exr:f3-quadratic-quotient-synthesis",
       "difficulty": "routine",
-      "originality_signature": "abstract-algebra-synthesis-concept-original",
-      "solution_anchor": "sol:abstract-algebra-synthesis-concept"
+      "originality_signature": "f3-quotient-field-module-computation-original",
+      "solution_anchor": "sol:f3-quadratic-quotient-synthesis"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:construction-table-concept",
+      "difficulty": "medium",
+      "originality_signature": "construction-table-groups-rings-modules-fields-original",
+      "solution_anchor": "sol:construction-table-concept"
+    },
+    {
+      "type": "proof",
+      "anchor": "exr:minimal-polynomial-factor-proof",
+      "difficulty": "medium",
+      "originality_signature": "minimal-polynomial-first-isomorphism-proof-original",
+      "solution_anchor": "sol:minimal-polynomial-factor-proof"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:abstract-algebra-synthesis-synthesis",
+      "anchor": "exr:cubic-galois-action-capstone",
+      "difficulty": "challenge",
+      "originality_signature": "cubic-five-galois-action-fixed-field-original",
+      "solution_anchor": "sol:cubic-galois-action-capstone"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:pid-module-smith-capstone",
+      "difficulty": "challenge",
+      "originality_signature": "pid-module-smith-four-eighteen-original",
+      "solution_anchor": "sol:pid-module-smith-capstone"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:synthesis-error-diagnosis",
       "difficulty": "medium",
-      "originality_signature": "abstract-algebra-synthesis-synthesis-original",
-      "solution_anchor": "sol:abstract-algebra-synthesis-synthesis"
+      "originality_signature": "quotient-field-faithful-action-error-original",
+      "solution_anchor": "sol:synthesis-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:abstract-algebra-synthesis-concept",
-      "exercise_anchor": "exr:abstract-algebra-synthesis-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:f3-quadratic-quotient-synthesis",
+      "exercise_anchor": "exr:f3-quadratic-quotient-synthesis",
+      "solution": "Check that x^2+1 has no root in F3, conclude irreducibility, write every class as a+b alpha, use alpha^2=2, and compute (1+alpha)^2=2 alpha."
     },
     {
-      "anchor": "sol:abstract-algebra-synthesis-synthesis",
-      "exercise_anchor": "exr:abstract-algebra-synthesis-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:construction-table-concept",
+      "exercise_anchor": "exr:construction-table-concept",
+      "solution": "Use normal subgroup, ideal, submodule, and irreducible polynomial tests respectively; each quotient is checked by well-defined operations or a factorization property."
+    },
+    {
+      "anchor": "sol:minimal-polynomial-factor-proof",
+      "exercise_anchor": "exr:minimal-polynomial-factor-proof",
+      "solution": "Evaluation has kernel (m_alpha) and image K(alpha), so the First Isomorphism Theorem gives K[x]/(m_alpha) isomorphic to K(alpha)."
+    },
+    {
+      "anchor": "sol:cubic-galois-action-capstone",
+      "exercise_anchor": "exr:cubic-galois-action-capstone",
+      "solution": "Automorphisms permute the three roots of x^3-5, giving a faithful map to S3; the alternating subgroup fixes Q(omega)=Q(sqrt(-3))."
+    },
+    {
+      "anchor": "sol:pid-module-smith-capstone",
+      "exercise_anchor": "exr:pid-module-smith-capstone",
+      "solution": "Smith invariants for diag(4,18) are 2 and 36, so the module is Z/2Z direct sum Z/36Z; maps killing the relations factor uniquely through the quotient."
+    },
+    {
+      "anchor": "sol:synthesis-error-diagnosis",
+      "exercise_anchor": "exr:synthesis-error-diagnosis",
+      "solution": "A quotient ring is a field only under stronger hypotheses such as maximal ideal; an action is faithful only when its kernel is trivial."
     }
   ]
 }

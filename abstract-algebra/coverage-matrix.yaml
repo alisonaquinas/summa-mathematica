@@ -324,11 +324,17 @@ topics:
   - 15-computational-algebra#thm:buchberger-criterion-overview
 - id: topic-abstract-algebra-synthesis
   source: abstract-algebra-repo-derived
-  source_note: Repo-derived source records the teaching intent for Abstract Algebra
-    Synthesis.
+  source_note: Repo-derived source remains the clean-room drafting spine. Real-source verification maps the integrated synthesis from groups to rings to modules to fields/Galois theory to categories, plus kernels, quotients, actions, representations, and universal properties, to Judson Ch. 3-23, Dummit-Foote Parts I-IV and Appendix II, and Pinter Ch. 3-33. The chapter now includes original capstone examples for `Q[x]/(x^2-3)`, Galois action on roots of `x^3-2`, and a module over the PID `Z`, plus complete routine, conceptual, proof, synthesis, and error-diagnosis exercises.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
+  - 16-abstract-algebra-synthesis#def:integrated-algebra-map
+  - 16-abstract-algebra-synthesis#def:recurring-algebraic-construction
+  - 16-abstract-algebra-synthesis#def:representation-as-action
+  - 16-abstract-algebra-synthesis#thm:synthesis-verification-test
   - 16-abstract-algebra-synthesis#def:abstract-algebra-abstract-algebra-synthesis
   - 16-abstract-algebra-synthesis#thm:abstract-algebra-abstract-algebra-synthesis-test
+  - 16-abstract-algebra-synthesis#ex:quotient-field-module-universal
+  - 16-abstract-algebra-synthesis#ex:galois-root-action-synthesis
+  - 16-abstract-algebra-synthesis#ex:pid-module-presentation-synthesis

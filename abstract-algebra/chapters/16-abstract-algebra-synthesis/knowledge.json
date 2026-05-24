@@ -2,18 +2,68 @@
   "chapter": "16-abstract-algebra-synthesis",
   "definitions": [
     {
+      "id": "def:integrated-algebra-map",
+      "deps": [
+        "01-groups#def:abstract-algebra-groups",
+        "03-homomorphisms#def:abstract-algebra-homomorphisms",
+        "06-rings#def:ring",
+        "09-modules#def:left-module",
+        "10-fields#def:field",
+        "12-galois-correspondence#def:abstract-algebra-galois-correspondence",
+        "13-categories#def:category"
+      ]
+    },
+    {
+      "id": "def:recurring-algebraic-construction",
+      "deps": [
+        "def:integrated-algebra-map",
+        "03-homomorphisms#def:homomorphism-kernel",
+        "07-ideals-and-quotients#def:ring-kernel-image",
+        "05-group-actions#def:group-action",
+        "14-universal-properties#def:universal-property"
+      ]
+    },
+    {
+      "id": "def:representation-as-action",
+      "deps": [
+        "05-group-actions#def:group-action",
+        "03-homomorphisms#def:abstract-algebra-homomorphisms",
+        "09-modules#def:left-module"
+      ]
+    },
+    {
       "id": "def:abstract-algebra-abstract-algebra-synthesis",
-      "term": "Abstract Algebra Synthesis"
+      "deps": [
+        "def:integrated-algebra-map",
+        "def:recurring-algebraic-construction",
+        "def:representation-as-action"
+      ]
     }
   ],
   "theorems": [
     {
+      "id": "thm:synthesis-verification-test",
+      "deps": [
+        "def:recurring-algebraic-construction",
+        "14-universal-properties#def:universal-property"
+      ]
+    },
+    {
       "id": "thm:abstract-algebra-abstract-algebra-synthesis-test",
-      "term": "Abstract Algebra Synthesis Test"
+      "deps": [
+        "thm:synthesis-verification-test"
+      ]
     }
   ],
   "exports": [
+    "def:integrated-algebra-map",
+    "def:recurring-algebraic-construction",
+    "def:representation-as-action",
+    "thm:synthesis-verification-test",
     "def:abstract-algebra-abstract-algebra-synthesis",
-    "thm:abstract-algebra-abstract-algebra-synthesis-test"
+    "thm:abstract-algebra-abstract-algebra-synthesis-test",
+    "ex:quotient-field-module-universal",
+    "ex:galois-root-action-synthesis",
+    "ex:pid-module-presentation-synthesis"
   ]
 }

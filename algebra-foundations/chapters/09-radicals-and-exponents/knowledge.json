@@ -3,17 +3,62 @@
   "definitions": [
     {
       "id": "def:algebra-foundations-radicals-and-exponents",
-      "term": "Radicals And Exponents"
+      "deps": []
+    },
+    {
+      "id": "def:exponent-law-domain",
+      "deps": [
+        "def:algebra-foundations-radicals-and-exponents"
+      ]
+    },
+    {
+      "id": "def:principal-root",
+      "deps": [
+        "def:algebra-foundations-radicals-and-exponents"
+      ]
+    },
+    {
+      "id": "def:rational-exponent",
+      "deps": [
+        "def:principal-root"
+      ]
+    },
+    {
+      "id": "def:like-radicals",
+      "deps": [
+        "def:principal-root"
+      ]
     }
   ],
   "theorems": [
     {
+      "id": "thm:exponent-law-completeness-test",
+      "deps": [
+        "def:exponent-law-domain"
+      ]
+    },
+    {
+      "id": "thm:radical-equation-check",
+      "deps": [
+        "def:principal-root"
+      ]
+    },
+    {
       "id": "thm:algebra-foundations-radicals-and-exponents-test",
-      "term": "Radicals And Exponents Test"
+      "deps": [
+        "thm:exponent-law-completeness-test",
+        "thm:radical-equation-check"
+      ]
     }
   ],
   "exports": [
     "def:algebra-foundations-radicals-and-exponents",
+    "def:exponent-law-domain",
+    "def:principal-root",
+    "def:rational-exponent",
+    "def:like-radicals",
+    "thm:exponent-law-completeness-test",
+    "thm:radical-equation-check",
     "thm:algebra-foundations-radicals-and-exponents-test"
   ]
 }

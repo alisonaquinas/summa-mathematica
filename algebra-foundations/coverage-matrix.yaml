@@ -146,12 +146,21 @@ topics:
   - 08-rational-expressions#thm:rational-equation-check
 - id: topic-radicals-and-exponents
   source: algebra-foundations-repo-derived
-  source_note: Repo-derived source records the teaching intent for Radicals And Exponents.
+  source_note: Repo-derived source records the teaching intent for exponent
+    laws with nonzero-base restrictions, rational exponent notation,
+    principal-root conventions, radical simplification, like radicals,
+    rationalized denominators, radical equations, and extraneous-root checks.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
   - 09-radicals-and-exponents#def:algebra-foundations-radicals-and-exponents
+  - 09-radicals-and-exponents#def:exponent-law-domain
+  - 09-radicals-and-exponents#def:principal-root
+  - 09-radicals-and-exponents#def:rational-exponent
+  - 09-radicals-and-exponents#def:like-radicals
+  - 09-radicals-and-exponents#thm:exponent-law-completeness-test
+  - 09-radicals-and-exponents#thm:radical-equation-check
   - 09-radicals-and-exponents#thm:algebra-foundations-radicals-and-exponents-test
 - id: topic-exponential-models
   source: algebra-foundations-repo-derived

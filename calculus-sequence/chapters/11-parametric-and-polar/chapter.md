@@ -3,9 +3,30 @@ title: Parametric And Polar
 status: tested
 sources:
   - calculus-sequence-repo-derived §11
-kg_deps: []
+kg_deps:
+  def:calculus-sequence-parametric-curve:
+    - def:calculus-sequence-parametric-and-polar
+  def:calculus-sequence-parametric-speed:
+    - def:calculus-sequence-parametric-curve
+  def:calculus-sequence-polar-coordinate-model:
+    - def:calculus-sequence-parametric-and-polar
+  def:calculus-sequence-polar-area-model:
+    - def:calculus-sequence-polar-coordinate-model
+  def:calculus-sequence-polar-conic-model:
+    - def:calculus-sequence-polar-coordinate-model
+  thm:calculus-sequence-parametric-and-polar-test:
+    - def:calculus-sequence-parametric-curve
+    - def:calculus-sequence-parametric-speed
+    - def:calculus-sequence-polar-coordinate-model
+    - def:calculus-sequence-polar-area-model
+    - def:calculus-sequence-polar-conic-model
 exports:
   - def:calculus-sequence-parametric-and-polar
+  - def:calculus-sequence-parametric-curve
+  - def:calculus-sequence-parametric-speed
+  - def:calculus-sequence-polar-coordinate-model
+  - def:calculus-sequence-polar-area-model
+  - def:calculus-sequence-polar-conic-model
   - thm:calculus-sequence-parametric-and-polar-test
 ---
 
@@ -13,101 +34,266 @@ exports:
 
 ## Question
 
-How should a learner use parametric and polar in Calculus: Single and Multivariable without relying on
-memorized patterns?
+How should a learner do calculus with parametric and polar curves without
+erasing the representation that makes the curve understandable?
 
 ## Learning Targets
 
-- Identify the mathematical object controlled by parametric and polar.
-- State the operation or method that is allowed in this chapter.
-- Check a proposed answer against the original condition, not against memory.
-- Explain one common failure mode and how to avoid it.
+- Interpret a parametric curve as motion or tracing, including direction,
+  repeated points, and the role of the parameter interval.
+- Compute parametric slope, second derivative behavior, speed, and arc length
+  while tracking where $dx/dt$ or $dy/dt$ vanishes.
+- Interpret polar coordinates, polar graph tracing, symmetry tests, polar
+  slope, tangent behavior, and polar area bounds.
+- Recognize common polar conic forms and avoid sign, interval, and
+  double-tracing mistakes.
 
 ## Prerequisites
 
-This chapter assumes the earlier book prerequisites and the preceding chapters
-in this volume. The immediate dependency is conceptual: the learner must know
-what counts as a valid object before applying a method to it.
+This chapter assumes derivative rules, definite integrals, inverse
+trigonometric and trigonometric identities, curve sketching, and basic conic
+vocabulary. The new habit is representational: a point may be described by
+$(x(t),y(t))$ or by $(r,\theta)$, and calculus must respect that description
+before converting to Cartesian form.
 
 ## Objections
 
-One objection says that parametric and polar is mainly a list of techniques, so a
-definition-first treatment slows the learner down. Another objection says that
-worked examples are enough because the student can imitate the visible steps.
+One objection says that every parametric or polar curve can be converted to an
+$x$-$y$ equation, so the chapter should be ordinary Cartesian calculus with an
+extra algebra step. A second objection says that polar formulas are mostly
+mnemonics, so tracing direction, angle intervals, and repeated points are
+secondary details.
 
 ## On The Contrary
 
-A procedure is reliable only when the object, allowed move, and verification
-test are all visible.
+Parametric and polar representations carry information that a Cartesian
+equation may hide: order of tracing, speed, orientation, radial sign, and the
+amount of curve swept out.
 
 ## Main Answer
 
-> [!def] Parametric And Polar Anchor {#def:calculus-sequence-parametric-and-polar}
-> Calculus: Single and Multivariable studies functions whose local change, accumulated change, or spatial variation is being measured. This chapter places parametric and polar
-> inside that setting and identifies what can be changed, compared, estimated,
-> or proved without changing the claim being made.
+> [!def] Parametric And Polar {#def:calculus-sequence-parametric-and-polar}
+> Parametric and polar calculus studies curves given by a non-Cartesian
+> representation. The calculation must preserve the representation's data:
+> parameter or angle interval, tracing direction, velocity or radial change,
+> and the possibility that the same point is reached more than once.
 
-The useful habit is to separate four pieces.
+The central rule is simple: do not simplify away the variable that describes
+the curve unless the question only asks for the set of points. A Cartesian
+equation such as $x^2+y^2=1$ gives a circle. The parametric curve
+$(x(t),y(t))=(\cos t,\sin t)$ on $0\le t\le 2\pi$ gives a once-around
+counterclockwise tracing of that circle at constant speed. The set is the same;
+the calculus data are not.
 
-| Piece | What to ask in this chapter |
-|-------|-----------------------------|
-| Object | Which object in the chapter is actually under discussion? |
-| Allowed move | How may we pass between limits, derivatives, integrals, series, and geometric interpretations? |
-| Invariant | What stays true while the representation changes? |
-| Test | How do we check units, hypotheses, endpoint behavior, and agreement with a simple model? |
+| Representation | Local data to preserve | Typical calculus question |
+|----------------|------------------------|---------------------------|
+| $x=x(t), y=y(t)$ | interval for $t$, velocity, speed, direction | slope, tangent, arc length, motion |
+| $r=f(\theta)$ | angle interval, radial sign, symmetry, repeats | area, tangent, curve interpretation |
+| polar conic | focus, eccentricity, directrix orientation | classify shape and locate vertices |
 
-For parametric and polar, the learner should first name the object and then choose the
-method. This order matters because the same visible symbol can have different
-roles in different contexts: it may be data, a variable, a function, a map, a
-space, a graph, an operator, or a statement. The method is justified only after
-that role is fixed.
+## Parametric Curves
 
-### Working Method
+> [!def] Parametric Curve {#def:calculus-sequence-parametric-curve}
+> A parametric curve is a map $t\mapsto (x(t),y(t))$ on a stated interval.
+> The parameter $t$ orders the tracing. Its derivative data are
+> $\frac{dx}{dt}$ and $\frac{dy}{dt}$, not a single derivative with respect to
+> $x$ until division by $\frac{dx}{dt}$ is justified.
 
-1. Restate the task in the vocabulary of Calculus: Single and Multivariable.
-2. Identify the object and the condition it must satisfy.
-3. Apply the chapter method: pass between limits, derivatives, integrals, series, and geometric interpretations.
-4. Record the invariant or hypothesis that makes the move legitimate.
-5. Check the result: check units, hypotheses, endpoint behavior, and agreement with a simple model.
+When $dx/dt\ne0$, the slope of the tangent is
 
-> [!example] Original worked check {#ex:parametric-and-polar-check}
-> **Problem.** Use parametric and polar in a small constructed case.
-> **Setup.** For f(t) = t^2 + 3t, the derivative 2t + 3 predicts the instantaneous rate at time t.
+$$
+\frac{dy}{dx}=\frac{dy/dt}{dx/dt}.
+$$
+
+This formula is not a cancellation trick. It is the chain rule:
+$dy/dt=(dy/dx)(dx/dt)$. If $dx/dt=0$ and $dy/dt\ne0$, the tangent is vertical.
+If both derivatives vanish, the usual slope formula is silent; the point may be
+a cusp, a pause, or a place where higher-order terms decide the tangent.
+
+For concavity, differentiate the slope with respect to $x$, not directly with
+respect to $t$:
+
+$$
+\frac{d^2y}{dx^2}=
+\frac{\frac{d}{dt}\left(\frac{dy}{dx}\right)}{dx/dt},
+\qquad dx/dt\ne0.
+$$
+
+> [!example] Parametric Slope And Speed {#ex:parametric-polar-parametric-slope-speed}
+> **Problem.** For $x=t^2-1$ and $y=t^3-3t$ at $t=1$, find the tangent slope
+> and speed.
+> **Setup.** The derivatives are $dx/dt=2t$ and $dy/dt=3t^2-3$.
 > **Steps.**
-> 1. Name the object.
-> 2. State the allowed move.
-> 3. Carry out the move without dropping hypotheses.
-> 4. Check the result against the original condition.
-> **Answer.** The response is acceptable only when the object, move, invariant,
-> and check are all explicit.
-> **Check.** The verification uses the chapter condition rather than copied
-> wording from a source.
+> 1. At $t=1$, $dx/dt=2$ and $dy/dt=0$.
+> 2. Since $dx/dt\ne0$, the slope is $(dy/dt)/(dx/dt)=0$.
+> 3. The speed is $\sqrt{(dx/dt)^2+(dy/dt)^2}=2$.
+> **Answer.** The tangent is horizontal at the point $(0,-2)$, and the point is
+> moving with speed $2$.
+> **Check.** The slope calculation uses the parameter derivative only after
+> checking $dx/dt\ne0$.
+
+> [!def] Parametric Speed And Arc Length {#def:calculus-sequence-parametric-speed}
+> The speed of a differentiable parametric curve is
+> $\sqrt{(dx/dt)^2+(dy/dt)^2}$. Its arc length on $a\le t\le b$ is
+> $L=\int_a^b\sqrt{(dx/dt)^2+(dy/dt)^2}\,dt$, provided the integral is finite.
+
+The square root comes from the small displacement
+$(dx,dy)\approx (x'(t),y'(t))\,dt$. Arc length adds lengths of small motion
+steps, not signed horizontal or vertical changes. A curve that stops briefly
+can still have a well-defined length, but a curve traced twice counts the
+length twice unless the question asks for geometric length of the image.
+
+## Polar Coordinates
+
+> [!def] Polar Coordinate Model {#def:calculus-sequence-polar-coordinate-model}
+> A polar description gives points by $x=r\cos\theta$ and $y=r\sin\theta$.
+> The angle $\theta$ gives direction from the pole, while $r$ gives signed
+> radial distance. A negative $r$ places the point in the opposite direction
+> from the displayed angle.
+
+Polar graphing begins with an angle interval. Symmetry tests help sketching,
+but they are not substitutes for interval control:
+
+- If replacing $\theta$ by $-\theta$ leaves the equation unchanged, expect
+  symmetry about the polar axis.
+- If replacing $\theta$ by $\pi-\theta$ leaves it unchanged, expect symmetry
+  about the vertical line through the pole.
+- If replacing $r$ by $-r$ or $\theta$ by $\theta+\pi$ leaves it unchanged,
+  expect symmetry about the pole.
+
+These tests can fail to detect symmetry, and they can also suggest symmetry
+that still needs interval verification. The safer graphing routine is to make a
+small table of angles, mark zeros of $r$, note where $r$ is negative, and track
+the direction of tracing.
+
+For a polar curve $r=f(\theta)$, the Cartesian parameterization is
+
+$$
+x(\theta)=r(\theta)\cos\theta,\qquad
+y(\theta)=r(\theta)\sin\theta.
+$$
+
+Thus polar slope is another parametric slope:
+
+$$
+\frac{dy}{dx}
+=
+\frac{r'(\theta)\sin\theta+r(\theta)\cos\theta}
+{r'(\theta)\cos\theta-r(\theta)\sin\theta},
+$$
+
+when the denominator is not zero. A horizontal tangent occurs when the numerator
+is zero and the denominator is nonzero. A vertical tangent occurs when the
+denominator is zero and the numerator is nonzero. If both vanish, inspect the
+local tracing; many polar curves pass through the pole with a tangent direction
+set by the angle of approach.
+
+> [!example] Polar Slope And Tangent Behavior {#ex:parametric-polar-slope-tangent}
+> **Problem.** For $r=2\cos\theta$, find the slope at $\theta=\pi/4$ and
+> identify the curve.
+> **Setup.** Here $r'= -2\sin\theta$. The equation is also
+> $r^2=2r\cos\theta$, so $x^2+y^2=2x$, a circle centered at $(1,0)$.
+> **Steps.**
+> 1. At $\theta=\pi/4$, $r=\sqrt2$ and $r'=-\sqrt2$.
+> 2. The numerator is $r'\sin\theta+r\cos\theta=-1+1=0$.
+> 3. The denominator is $r'\cos\theta-r\sin\theta=-1-1=-2$.
+> **Answer.** The tangent slope is $0$, so the tangent is horizontal.
+> **Check.** The Cartesian circle confirms the point is the top of the circle,
+> but the slope was obtained from the polar representation.
+
+## Polar Area
+
+> [!def] Polar Area Model {#def:calculus-sequence-polar-area-model}
+> The area swept by $r=f(\theta)$ from $\alpha$ to $\beta$ is
+> $A=\frac12\int_\alpha^\beta r(\theta)^2\,d\theta$, provided the interval
+> traces the intended region once.
+
+The factor $\frac12r^2$ is the area of a thin sector of angle $d\theta$. Because
+$r^2$ is nonnegative, the integral can add area even while $r$ is negative.
+That is useful only when the angle interval matches the intended sweep. The
+main polar-area errors are using too long an interval, failing to find
+intersection angles, and forgetting that two different angles may name the same
+point.
+
+> [!example] One Loop Area {#ex:parametric-polar-one-loop-area}
+> **Problem.** Find the area of one loop of $r=2\sin(2\theta)$.
+> **Setup.** One loop is traced while $r\ge0$ between consecutive zeros:
+> $0\le\theta\le\pi/2$.
+> **Steps.**
+> 1. Use the polar area formula on one loop only.
+> 2. Write $A=\frac12\int_0^{\pi/2}4\sin^2(2\theta)\,d\theta$.
+> 3. Since $\sin^2(2\theta)=\frac12(1-\cos4\theta)$, the area is $2\int_0^{\pi/2}\sin^2(2\theta)\,d\theta=\pi/2$.
+> **Answer.** One loop has area $\pi/2$.
+> **Check.** Integrating over $0\le\theta\le2\pi$ would count all four loops,
+> not one loop.
+
+## Polar Conics
+
+> [!def] Polar Conic Model {#def:calculus-sequence-polar-conic-model}
+> A polar conic with focus at the pole has a form such as
+> $r=\frac{ed}{1\pm e\cos\theta}$ or
+> $r=\frac{ed}{1\pm e\sin\theta}$, where $e$ is eccentricity and $d$ is the
+> distance from the focus to the directrix. The cosine or sine term indicates
+> the directrix orientation.
+
+The classification is set by eccentricity: $0<e<1$ gives an ellipse, $e=1$ a
+parabola, and $e>1$ a hyperbola. The denominator controls which direction the
+nearest vertex faces. Before classifying, put the equation in standard form
+without accidentally changing signs; for instance,
+$r=\frac{6}{2+\cos\theta}=\frac{3}{1+\frac12\cos\theta}$ has
+$e=\frac12$, so it is an ellipse.
+
+Conic work in polar form has two common pitfalls. First, a learner may treat
+$r$ as always positive and lose points reached with negative radius. Second,
+the learner may multiply by $r$ and convert to Cartesian form, then forget the
+original angle interval or focus-directrix meaning. Conversion is allowed, but
+it is not allowed to discard the information the problem asked about.
+
+## Representation Test
 
 > [!thm] Parametric And Polar Test {#thm:calculus-sequence-parametric-and-polar-test}
-> A solution using parametric and polar is complete when it states the object, names
-> the allowed move, preserves the relevant invariant, and verifies the result
-> by the chapter test.
+> A solution involving a parametric or polar curve is complete when it states
+> the representation and interval, computes derivatives or integrals in the
+> representation's own variable, handles zero denominators and repeated
+> tracing, and checks the result against the intended geometric question.
 > [!proof]
-> Naming the object fixes the type of claim. Naming the move gives the rule
-> being used. Preserving the invariant prevents a disguised change of problem.
-> The final check shows that the proposed answer satisfies the original
-> condition and not merely a similar-looking exercise.
+> The representation and interval determine which part of the curve is being
+> traced and how often. Derivatives in the representation's variable preserve
+> the curve's local motion before slope is interpreted. Integral bounds decide
+> what area or length is counted. Zero denominators, negative radii, and
+> repeated points are exactly the cases where blind Cartesian conversion changes
+> the problem. Therefore the stated checks are necessary for a complete answer.
 
-## Common Failure Mode
+Use this checklist before accepting a final result.
 
-The most common failure here is using a rule before verifying that the required continuity or differentiability condition holds. The repair is to write the
-object and the test before doing any calculation, proof step, or algorithmic
-transformation.
+1. **Interval check.** Is the stated $t$ or $\theta$ interval exactly the part
+   of the curve requested?
+2. **Tracing check.** Is the curve traced once, multiple times, or with a
+   reversal caused by negative radius or repeated parameter values?
+3. **Derivative check.** Were $dx/dt$, $dy/dt$, or the polar numerator and
+   denominator examined before declaring a tangent?
+4. **Integral check.** Do arc length and area bounds match the intended curve
+   segment or polar region?
+5. **Interpretation check.** Does the answer describe motion, slope, area, or
+   conic geometry rather than only an algebraic equation?
 
 ## Practice Directions
 
-- Give one routine example where the chapter method applies directly.
-- Give one near-miss where a hypothesis fails.
-- Explain why the verification test detects the failure.
-- Create a new exercise by changing the object while keeping the same method.
+- For parametric problems, write $dx/dt$, $dy/dt$, speed, and the parameter
+  interval before eliminating the parameter.
+- For polar graphing, make a short angle table and mark zeros of $r$ before
+  applying a formula.
+- For polar area, identify the first interval that traces the requested region
+  once.
+- For polar conics, classify by eccentricity and record the directrix
+  orientation before converting to Cartesian form.
 
 ## Replies
 
-To the first objection: procedures are included, but they are organized by the
-object and invariant they act on. To the second: examples help after the
-definition is stable; without the definition, imitation has no reliable target.
+To the first objection: conversion can be useful, but it preserves only the set
+of points unless the parameter or angle data are also carried along. Slope,
+speed, length, and swept area depend on that data.
+
+To the second objection: polar formulas are compressed geometric statements.
+They become reliable only when the learner controls the angle interval,
+negative radius convention, and possible double tracing.

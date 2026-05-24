@@ -1,30 +1,78 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:parametric-and-polar-concept",
+      "type": "routine-parametric-slope",
+      "anchor": "exr:parametric-polar-parametric-slope",
       "difficulty": "routine",
-      "originality_signature": "parametric-and-polar-concept-original",
-      "solution_anchor": "sol:parametric-and-polar-concept"
+      "originality_signature": "parametric-slope-dxdt-zero-check",
+      "solution_anchor": "sol:parametric-polar-parametric-slope"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:parametric-and-polar-synthesis",
+      "type": "arc-length",
+      "anchor": "exr:parametric-polar-arc-length",
+      "difficulty": "routine",
+      "originality_signature": "parametric-speed-arc-length-interval",
+      "solution_anchor": "sol:parametric-polar-arc-length"
+    },
+    {
+      "type": "polar-graphing",
+      "anchor": "exr:parametric-polar-graphing",
       "difficulty": "medium",
-      "originality_signature": "parametric-and-polar-synthesis-original",
-      "solution_anchor": "sol:parametric-and-polar-synthesis"
+      "originality_signature": "polar-signed-radius-angle-table",
+      "solution_anchor": "sol:parametric-polar-graphing"
+    },
+    {
+      "type": "polar-area",
+      "anchor": "exr:parametric-polar-area",
+      "difficulty": "medium",
+      "originality_signature": "polar-area-one-tracing-interval",
+      "solution_anchor": "sol:parametric-polar-area"
+    },
+    {
+      "type": "polar-tangent",
+      "anchor": "exr:parametric-polar-tangent",
+      "difficulty": "challenge",
+      "originality_signature": "polar-slope-numerator-denominator-test",
+      "solution_anchor": "sol:parametric-polar-tangent"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:parametric-polar-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "double-tracing-negative-radius-conic-diagnosis",
+      "solution_anchor": "sol:parametric-polar-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:parametric-and-polar-concept",
-      "exercise_anchor": "exr:parametric-and-polar-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:parametric-polar-parametric-slope",
+      "exercise_anchor": "exr:parametric-polar-parametric-slope",
+      "solution": "Compute dx/dt and dy/dt first. If dx/dt is nonzero, slope is (dy/dt)/(dx/dt); if dx/dt is zero and dy/dt is nonzero, the tangent is vertical."
     },
     {
-      "anchor": "sol:parametric-and-polar-synthesis",
-      "exercise_anchor": "exr:parametric-and-polar-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:parametric-polar-arc-length",
+      "exercise_anchor": "exr:parametric-polar-arc-length",
+      "solution": "Use L = integral from a to b of sqrt((dx/dt)^2 + (dy/dt)^2) dt. The bounds are parameter values, and repeated tracing counts repeated length unless the prompt says otherwise."
+    },
+    {
+      "anchor": "sol:parametric-polar-graphing",
+      "exercise_anchor": "exr:parametric-polar-graphing",
+      "solution": "Choose the angle interval, list zeros and signs of r, mark any negative-radius points in the opposite direction, then use symmetry only as a check."
+    },
+    {
+      "anchor": "sol:parametric-polar-area",
+      "exercise_anchor": "exr:parametric-polar-area",
+      "solution": "Use A = one half integral r(theta)^2 dtheta on the first interval that traces the requested region exactly once; split at intersections or zeros when needed."
+    },
+    {
+      "anchor": "sol:parametric-polar-tangent",
+      "exercise_anchor": "exr:parametric-polar-tangent",
+      "solution": "Compute dy/dx = (r' sin theta + r cos theta)/(r' cos theta - r sin theta). Numerator zero with denominator nonzero gives a horizontal tangent; denominator zero with numerator nonzero gives a vertical tangent."
+    },
+    {
+      "anchor": "sol:parametric-polar-diagnosis",
+      "exercise_anchor": "exr:parametric-polar-diagnosis",
+      "solution": "Check whether the work discarded the parameter interval, used too long a polar area interval, ignored negative r, divided by zero in a slope formula, or classified a conic before putting it in standard eccentricity form."
     }
   ]
 }

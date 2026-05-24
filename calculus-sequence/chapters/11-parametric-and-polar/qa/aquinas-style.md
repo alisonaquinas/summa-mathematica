@@ -1,12 +1,12 @@
 # Aquinas Style Scorecard
 
-score: 16/20
+score: 18/20
 
 - question form: present
-- objections: two learner objections are included
+- objections: two representation-specific learner objections are included
 - contrary section: present
-- main answer: definition and test answer the question
+- main answer: definitions and test answer the parametric/polar question
 - replies: replies address both objections
-- logical flow: object, operation, verification
+- logical flow: representation, derivative or integral operation, interval and tracing verification
 - voice: impersonal and restrained
-- term control: core terms are stable
+- term control: core terms are stable, including parameter interval, polar radius, tangent, area, and conic

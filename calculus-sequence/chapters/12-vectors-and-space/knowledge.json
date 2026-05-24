@@ -3,13 +3,29 @@
   "definitions": [
     {
       "id": "def:calculus-sequence-vectors-and-space",
-      "term": "Vectors And Space"
+      "deps": []
+    },
+    {
+      "id": "def:dot-product-projection",
+      "deps": []
+    },
+    {
+      "id": "def:cross-product",
+      "deps": []
+    },
+    {
+      "id": "def:line-in-space",
+      "deps": []
+    },
+    {
+      "id": "def:plane-in-space",
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:calculus-sequence-vectors-and-space-test",
-      "term": "Vectors And Space Test"
+      "deps": []
     }
   ],
   "exports": [

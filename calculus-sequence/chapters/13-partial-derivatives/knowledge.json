@@ -3,17 +3,52 @@
   "definitions": [
     {
       "id": "def:calculus-sequence-partial-derivatives",
-      "term": "Partial Derivatives"
+      "deps": [
+        "def:calculus-sequence-derivative-at-a-point"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-gradient",
+      "deps": [
+        "def:calculus-sequence-partial-derivatives"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-directional-derivative",
+      "deps": [
+        "def:calculus-sequence-gradient"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-tangent-plane",
+      "deps": [
+        "def:calculus-sequence-partial-derivatives"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-lagrange-multiplier",
+      "deps": [
+        "def:calculus-sequence-gradient"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:calculus-sequence-partial-derivatives-test",
-      "term": "Partial Derivatives Test"
+      "deps": [
+        "def:calculus-sequence-gradient",
+        "def:calculus-sequence-directional-derivative",
+        "def:calculus-sequence-tangent-plane",
+        "def:calculus-sequence-lagrange-multiplier"
+      ]
     }
   ],
   "exports": [
     "def:calculus-sequence-partial-derivatives",
+    "def:calculus-sequence-gradient",
+    "def:calculus-sequence-directional-derivative",
+    "def:calculus-sequence-tangent-plane",
+    "def:calculus-sequence-lagrange-multiplier",
     "thm:calculus-sequence-partial-derivatives-test"
   ]
 }

@@ -1,13 +1,9 @@
 # Outline
 
-## Anchors
-
-- `def:calculus-sequence-partial-derivatives`
-- `thm:calculus-sequence-partial-derivatives-test`
-
-## Sections
-
-1. Question and objections.
-2. Definition.
-3. Test theorem.
-4. Replies and exercises.
+- Question: how does one measure change with several input directions?
+- Definitions: partial derivatives, gradient, directional derivative, tangent
+  plane, Lagrange multiplier.
+- Theorem: partial derivatives test.
+- Examples: gradient and directional derivative; tangent plane setup.
+- Practice: partials, directional derivatives, tangent planes, chain rule,
+  Lagrange setup, and normalization/evaluation error diagnosis.

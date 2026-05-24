@@ -1,4 +1,11 @@
 # Source Map
 
-- Clean-room source: `calculus-sequence-repo-derived`.
-- Raw external prose was not used for drafting.
+- Clean-room source: `calculus-sequence-repo-derived` §13.
+- Boundary source: OpenStax Calculus Volume 3 sections on functions of several
+  variables, partial derivatives, tangent planes, chain rule, directional
+  derivatives, gradients, extrema, and Lagrange multipliers were checked for
+  coverage scope only.
+- Load-bearing topics: partial derivatives, differentiability, gradient,
+  directional derivative, tangent plane, chain rule, extrema, Lagrange
+  multipliers, normalized directions, and evaluation points.
+- Rights status: repository-owned synthesis; no restricted prose copied.

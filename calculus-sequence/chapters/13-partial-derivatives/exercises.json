@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:partial-derivatives-concept",
+      "type": "calculation",
+      "anchor": "exr:partial-derivatives-compute",
       "difficulty": "routine",
-      "originality_signature": "partial-derivatives-concept-original",
-      "solution_anchor": "sol:partial-derivatives-concept"
+      "originality_signature": "calculus-ch13-partial-compute",
+      "solution_anchor": "sol:partial-derivatives-compute"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:partial-derivatives-synthesis",
+      "type": "directional-derivative",
+      "anchor": "exr:directional-derivative-normalize",
       "difficulty": "medium",
-      "originality_signature": "partial-derivatives-synthesis-original",
-      "solution_anchor": "sol:partial-derivatives-synthesis"
+      "originality_signature": "calculus-ch13-directional-normalize",
+      "solution_anchor": "sol:directional-derivative-normalize"
+    },
+    {
+      "type": "linearization",
+      "anchor": "exr:tangent-plane-linearization",
+      "difficulty": "medium",
+      "originality_signature": "calculus-ch13-tangent-plane",
+      "solution_anchor": "sol:tangent-plane-linearization"
+    },
+    {
+      "type": "optimization",
+      "anchor": "exr:lagrange-system-setup",
+      "difficulty": "challenge",
+      "originality_signature": "calculus-ch13-lagrange-setup",
+      "solution_anchor": "sol:lagrange-system-setup"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:direction-vector-error",
+      "difficulty": "medium",
+      "originality_signature": "calculus-ch13-direction-vector-error",
+      "solution_anchor": "sol:direction-vector-error"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:partial-derivatives-concept",
-      "exercise_anchor": "exr:partial-derivatives-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:partial-derivatives-compute",
+      "exercise_anchor": "exr:partial-derivatives-compute",
+      "solution": "Differentiate with respect to one variable while holding the other variables constant, then evaluate at the stated point if one is given."
     },
     {
-      "anchor": "sol:partial-derivatives-synthesis",
-      "exercise_anchor": "exr:partial-derivatives-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:directional-derivative-normalize",
+      "exercise_anchor": "exr:directional-derivative-normalize",
+      "solution": "Compute the gradient at the point, normalize the direction vector, then take the dot product."
+    },
+    {
+      "anchor": "sol:tangent-plane-linearization",
+      "exercise_anchor": "exr:tangent-plane-linearization",
+      "solution": "Use f(a,b), f_x(a,b), and f_y(a,b) in z=f(a,b)+f_x(a,b)(x-a)+f_y(a,b)(y-b)."
+    },
+    {
+      "anchor": "sol:lagrange-system-setup",
+      "exercise_anchor": "exr:lagrange-system-setup",
+      "solution": "Write grad f=lambda grad g together with the constraint g=c, then solve candidates and compare objective values when needed."
+    },
+    {
+      "anchor": "sol:direction-vector-error",
+      "exercise_anchor": "exr:direction-vector-error",
+      "solution": "The gradient dot product formula assumes a unit direction; divide the direction vector by its magnitude first."
     }
   ]
 }

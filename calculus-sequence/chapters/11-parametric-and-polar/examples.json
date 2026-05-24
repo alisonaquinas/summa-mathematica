@@ -1,14 +1,38 @@
 [
   {
-    "id": "ex:parametric-and-polar-check",
-    "problem": "Check a constructed parametric-and-polar response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:parametric-polar-parametric-slope-speed",
+    "problem": "For $x=t^2-1$ and $y=t^3-3t$ at $t=1$, find the tangent slope\nand speed.",
+    "setup": "The derivatives are $dx/dt=2t$ and $dy/dt=3t^2-3$.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "At $t=1$, $dx/dt=2$ and $dy/dt=0$.",
+      "Since $dx/dt\\ne0$, the slope is $(dy/dt)/(dx/dt)=0$.",
+      "The speed is $\\sqrt{(dx/dt)^2+(dy/dt)^2}=2$."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The tangent is horizontal at the point $(0,-2)$, and the point is\nmoving with speed $2$.",
+    "check": "The slope calculation uses the parameter derivative only after\nchecking $dx/dt\\ne0$."
+  },
+  {
+    "id": "ex:parametric-polar-slope-tangent",
+    "problem": "For $r=2\\cos\\theta$, find the slope at $\\theta=\\pi/4$ and\nidentify the curve.",
+    "setup": "Here $r'= -2\\sin\\theta$. The equation is also\n$r^2=2r\\cos\\theta$, so $x^2+y^2=2x$, a circle centered at $(1,0)$.",
+    "steps": [
+      "At $\\theta=\\pi/4$, $r=\\sqrt2$ and $r'=-\\sqrt2$.",
+      "The numerator is $r'\\sin\\theta+r\\cos\\theta=-1+1=0$.",
+      "The denominator is $r'\\cos\\theta-r\\sin\\theta=-1-1=-2$."
+    ],
+    "answer": "The tangent slope is $0$, so the tangent is horizontal.",
+    "check": "The Cartesian circle confirms the point is the top of the circle,\nbut the slope was obtained from the polar representation."
+  },
+  {
+    "id": "ex:parametric-polar-one-loop-area",
+    "problem": "Find the area of one loop of $r=2\\sin(2\\theta)$.",
+    "setup": "One loop is traced while $r\\ge0$ between consecutive zeros:\n$0\\le\\theta\\le\\pi/2$.",
+    "steps": [
+      "Use the polar area formula on one loop only.",
+      "Write $A=\\frac12\\int_0^{\\pi/2}4\\sin^2(2\\theta)\\,d\\theta$.",
+      "Since $\\sin^2(2\\theta)=\\frac12(1-\\cos4\\theta)$, the area is $2\\int_0^{\\pi/2}\\sin^2(2\\theta)\\,d\\theta=\\pi/2$."
+    ],
+    "answer": "One loop has area $\\pi/2$.",
+    "check": "Integrating over $0\\le\\theta\\le2\\pi$ would count all four loops,\nnot one loop."
   }
 ]

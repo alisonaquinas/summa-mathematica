@@ -3,17 +3,58 @@
   "definitions": [
     {
       "id": "def:calculus-sequence-parametric-and-polar",
-      "term": "Parametric And Polar"
+      "deps": []
+    },
+    {
+      "id": "def:calculus-sequence-parametric-curve",
+      "deps": [
+        "def:calculus-sequence-parametric-and-polar"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-parametric-speed",
+      "deps": [
+        "def:calculus-sequence-parametric-curve"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-polar-coordinate-model",
+      "deps": [
+        "def:calculus-sequence-parametric-and-polar"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-polar-area-model",
+      "deps": [
+        "def:calculus-sequence-polar-coordinate-model"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-polar-conic-model",
+      "deps": [
+        "def:calculus-sequence-polar-coordinate-model"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:calculus-sequence-parametric-and-polar-test",
-      "term": "Parametric And Polar Test"
+      "deps": [
+        "def:calculus-sequence-parametric-curve",
+        "def:calculus-sequence-parametric-speed",
+        "def:calculus-sequence-polar-coordinate-model",
+        "def:calculus-sequence-polar-area-model",
+        "def:calculus-sequence-polar-conic-model"
+      ]
     }
   ],
   "exports": [
     "def:calculus-sequence-parametric-and-polar",
+    "def:calculus-sequence-parametric-curve",
+    "def:calculus-sequence-parametric-speed",
+    "def:calculus-sequence-polar-coordinate-model",
+    "def:calculus-sequence-polar-area-model",
+    "def:calculus-sequence-polar-conic-model",
     "thm:calculus-sequence-parametric-and-polar-test"
   ]
 }

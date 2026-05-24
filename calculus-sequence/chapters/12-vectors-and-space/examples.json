@@ -1,14 +1,39 @@
 [
   {
-    "id": "ex:vectors-and-space-check",
-    "problem": "Check a constructed vectors-and-space response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:projection-check",
+    "problem": "Decompose $\\mathbf v=\\langle 5,1\\rangle$ into a part parallel to\n$\\mathbf u=\\langle 2,1\\rangle$ and a part perpendicular to $\\mathbf u$.",
+    "setup": "Compute $\\operatorname{proj}_{\\mathbf u}\\mathbf v$, then subtract\nit from $\\mathbf v$.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Compute $\\mathbf v\\cdot\\mathbf u=11$ and $\\mathbf u\\cdot\\mathbf u=5$.",
+      "The parallel part is $(11/5)\\langle 2,1\\rangle=\\langle 22/5,11/5\\rangle$.",
+      "The perpendicular part is $\\langle 5,1\\rangle-\\langle 22/5,11/5\\rangle=\\langle 3/5,-6/5\\rangle$."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "$\\mathbf v=\\langle 22/5,11/5\\rangle+\\langle 3/5,-6/5\\rangle$.",
+    "check": "The second vector is perpendicular to $\\mathbf u$ because\n$\\langle 3/5,-6/5\\rangle\\cdot\\langle 2,1\\rangle=0$."
+  },
+  {
+    "id": "ex:cross-product-area",
+    "problem": "Find a normal vector to the plane through\n$P=(1,0,2)$, $Q=(3,1,2)$, and $R=(2,2,5)$, and find the triangle's area.",
+    "setup": "Use two displacement vectors from the same base point:\n$\\overrightarrow{PQ}=\\langle2,1,0\\rangle$ and\n$\\overrightarrow{PR}=\\langle1,2,3\\rangle$.",
+    "steps": [
+      "Compute $\\overrightarrow{PQ}\\times\\overrightarrow{PR}=\\langle3,-6,3\\rangle$.",
+      "A normal vector is therefore $\\mathbf n=\\langle3,-6,3\\rangle$.",
+      "The parallelogram area is $\\|\\mathbf n\\|=3\\sqrt6$.",
+      "The triangle area is half of that, so it is $3\\sqrt6/2$."
+    ],
+    "answer": "A normal is $\\langle3,-6,3\\rangle$, and the triangle area is\n$3\\sqrt6/2$.",
+    "check": "The dot products with $\\langle2,1,0\\rangle$ and\n$\\langle1,2,3\\rangle$ are both zero, so the proposed normal is perpendicular\nto both edge directions."
+  },
+  {
+    "id": "ex:plane-from-points",
+    "problem": "Find the plane through\n$P=(1,0,2)$, $Q=(3,1,2)$, and $R=(2,2,5)$.",
+    "setup": "Reuse the normal\n$\\mathbf n=\\overrightarrow{PQ}\\times\\overrightarrow{PR}=\\langle3,-6,3\\rangle$.",
+    "steps": [
+      "Start with $\\mathbf n\\cdot\\langle x-1,y-0,z-2\\rangle=0$.",
+      "Expand to $3(x-1)-6y+3(z-2)=0$.",
+      "Divide by $3$ to get $x-2y+z-3=0$."
+    ],
+    "answer": "The plane is $x-2y+z=3$.",
+    "check": "Substituting $P$, $Q$, and $R$ gives $3$ each time."
   }
 ]

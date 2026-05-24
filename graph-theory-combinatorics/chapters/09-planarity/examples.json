@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:09-planarity-routine",
-    "problem": "Build a small example involving Plane versus planar graphs.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Use Euler bounds to prove K3,3 is nonplanar.",
+    "setup": "K3,3 is bipartite with n=6 and m=9.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Identify the object and hypotheses.",
+      "Apply the chapter theorem, formula, or construction.",
+      "Verify the certificate against the original question."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "Bipartite planar graphs have m<=2n-4=8, contradiction.",
+    "check": "The bipartite bound is the right one."
   },
   {
     "id": "ex:09-planarity-diagnostic",
-    "problem": "Explain how a solution can fail when handling embeddings.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Does a drawing with crossings prove nonplanarity?",
+    "setup": "No. Planarity asks whether some crossing-free drawing exists.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Identify the object and hypotheses.",
+      "Apply the chapter theorem, formula, or construction.",
+      "Verify the certificate against the original question."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "Need an invariant obstruction or a proof no embedding exists.",
+    "check": "A messy drawing is not a theorem."
   }
 ]

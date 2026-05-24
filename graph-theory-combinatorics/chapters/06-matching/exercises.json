@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:06-matching-routine",
       "difficulty": "routine",
-      "originality_signature": "06-matching-routine-signature",
+      "problem": "For path 1-2-3-4, give a maximal matching that is not maximum.",
+      "originality_signature": "06-matching-routine-teaching-remediation",
       "solution_anchor": "sol:06-matching-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:06-matching-conceptual",
       "difficulty": "medium",
-      "originality_signature": "06-matching-conceptual-signature",
+      "problem": "Why is checking only singleton neighborhoods insufficient for Hall?",
+      "originality_signature": "06-matching-conceptual-teaching-remediation",
       "solution_anchor": "sol:06-matching-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:06-matching-derivation",
       "difficulty": "medium",
-      "originality_signature": "06-matching-derivation-signature",
+      "problem": "Prove the necessary direction of Hall theorem.",
+      "originality_signature": "06-matching-derivation-teaching-remediation",
       "solution_anchor": "sol:06-matching-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:06-matching-synthesis",
       "difficulty": "medium",
-      "originality_signature": "06-matching-synthesis-signature",
+      "problem": "For N(a)={1,2}, N(b)={1,2}, N(c)={2,3}, find a saturating matching.",
+      "originality_signature": "06-matching-synthesis-teaching-remediation",
       "solution_anchor": "sol:06-matching-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:06-matching-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "06-matching-error-diagnosis-signature",
+      "problem": "A student says a maximal matching is always maximum. Refute it.",
+      "originality_signature": "06-matching-error-diagnosis-teaching-remediation",
       "solution_anchor": "sol:06-matching-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:06-matching-routine",
       "exercise_anchor": "exr:06-matching-routine",
-      "solution": "For matching, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "{2-3} is maximal but maximum size is 2, achieved by {1-2,3-4}."
     },
     {
       "anchor": "sol:06-matching-conceptual",
       "exercise_anchor": "exr:06-matching-conceptual",
-      "solution": "For matching, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Two vertices can each have a neighbor but share the same only neighbor, so a larger subset violates Hall."
     },
     {
       "anchor": "sol:06-matching-derivation",
       "exercise_anchor": "exr:06-matching-derivation",
-      "solution": "For matching, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "A matching saturating S assigns distinct partners in N(S), so |N(S)|>=|S|."
     },
     {
       "anchor": "sol:06-matching-synthesis",
       "exercise_anchor": "exr:06-matching-synthesis",
-      "solution": "For matching, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "One matching is a1,b2,c3."
     },
     {
       "anchor": "sol:06-matching-error-diagnosis",
       "exercise_anchor": "exr:06-matching-error-diagnosis",
-      "solution": "For matching, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "In P4, {2-3} is maximal but has size 1, while {1-2,3-4} has size 2."
     }
   ]
 }

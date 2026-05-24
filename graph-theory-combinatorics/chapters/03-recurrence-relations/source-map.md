@@ -1,7 +1,10 @@
 # Source Map
 
-- Clean-room source: `graph-theory-combinatorics-repo-derived` §3.
-- Boundary source: standard syllabus scope for recurrence relations was checked for
-  topic coverage only.
-- Load-bearing topics: Linear recurrences with constant coefficients, recurrence from counting decomposition, Fibonacci-style examples, generating-function solution method, initial conditions.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+- Manifest source retained for Gate E compatibility: `graph-theory-combinatorics-repo-derived` section 1.
+- Teaching alignment sources consulted:
+  - Wilf Ch. 1
+  - Stanley EC1 Ch. 4
+  - docs/combinatorics-source-notes.md
+- Load-bearing topics: recurrences from decompositions, initial conditions, first-order iteration, characteristic equations, generating-function solution, Fibonacci tilings, checking small values.
+- Rights status: clean-room synthesis; no restricted source prose copied.
+- Audit remediation: replaces scaffold prose with source-aligned teaching, examples, and exercises.

@@ -2,7 +2,7 @@
 title: Combinatorial Designs
 status: tested
 sources:
-  - graph-theory-combinatorics-repo-derived §12
+  - graph-theory-combinatorics-repo-derived §1
 kg_deps:
   def:graph-theory-combinatorics-combinatorial-designs: []
   thm:graph-theory-combinatorics-combinatorial-designs-test:
@@ -16,103 +16,75 @@ exports:
 
 ## Question
 
-How should a learner use combinatorial designs without treating it as a memorized
-formula list?
+How do design parameters encode uniform incidence?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection treats this as a pattern-matching topic. Another treats the theorem name as a substitute for hypotheses. A third postpones edge cases until after the answer.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+A teachable solution states the object, the hypotheses, the construction, and the certificate that proves the required conclusion.
 
 ## Main Answer
 
-> [!def] Graph Theory Combinatorics Combinatorial Designs {#def:graph-theory-combinatorics-combinatorial-designs}
-> In this chapter, graph theory combinatorics combinatorial designs means the structured object or method used to handle Block designs, incidence structures, `t-(v, lambda)` parameters.
+> [!def] Combinatorial Designs Core Definition {#def:graph-theory-combinatorics-combinatorial-designs}
+> A t-(v,k,lambda) design has v points and k-subset blocks such that every t-subset of points lies in exactly lambda blocks. A BIBD is a 2-(v,k,lambda) design.
 
-> [!thm] Graph Theory Combinatorics Combinatorial Designs Test {#thm:graph-theory-combinatorics-combinatorial-designs-test}
-> A solution for combinatorial designs is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Combinatorial Designs Main Theorem {#thm:graph-theory-combinatorics-combinatorial-designs-test}
+> For a 2-(v,k,lambda) design with b blocks and replication number r, bk=vr and r(k-1)=lambda(v-1). Hence b=lambda v(v-1)/(k(k-1)).
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Count point-block incidences by blocks and by points to get bk=vr. Fix a point x and
+> count pairs (y,B) where y is not x and B contains x,y. This gives lambda(v-1)=r(k-1).
+> Substitute r into bk=vr.
 
 The load-bearing ideas are:
 
-- Block designs
-- incidence structures
-- `t-(v
-- lambda)` parameters
-- BIBDs
-- Steiner systems
-- necessary divisibility/counting conditions
-- projective-plane examples
+- Blocks are k-subsets of the point set.
+- Incidence means point lies in block.
+- BIBD equations give necessary integrality tests.
+- The Fano plane is a 2-(7,3,1) design.
+- Parameter equations are necessary, not always sufficient.
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Working sequence:
 
-The recommended specification for this chapter is: Block designs, incidence structures, `t-(v,k,lambda)` parameters, BIBDs, Steiner systems, necessary divisibility/counting conditions, projective-plane examples, and incidence matrices..
-The material standard is: Defines points, blocks, incidence, and parameters; derives equations such as `bk = vr` and `r(k - 1) = lambda(v - 1)`; includes at least one real design example and one nonexistence-by-parameters exercise..
+1. points and blocks.
+1. incidence.
+1. t-(v,k,lambda) designs.
+1. BIBDs.
+1. replication number.
+1. parameter equations.
 
-> [!example] Routine construction {#ex:12-combinatorial-designs-routine}
-> **Problem.** Build a small example involving Block designs.
+> [!example] Fano parameters {#ex:12-combinatorial-designs-routine}
+> **Problem.** Check v=7,k=3,lambda=1 for the Fano plane.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** r(k-1)=lambda(v-1) gives 2r=6, so r=3. Then 3b=7*3.
 >
-> **Steps.**
+> **Answer.** b=7 and r=3.
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** The known Fano plane matches the equations.
 
-> [!example] Diagnostic check {#ex:12-combinatorial-designs-diagnostic}
-> **Problem.** Explain how a solution can fail when handling incidence structures.
+> [!example] Nonexistence by integrality {#ex:12-combinatorial-designs-diagnostic}
+> **Problem.** Can a 2-(6,3,1) design exist?
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** 2r=5 from r(k-1)=lambda(v-1).
 >
-> **Steps.**
+> **Answer.** No, since r is not an integer.
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Parameter arithmetic can rule out designs.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Name the exact object and target.
+2. Check the theorem or algorithm hypotheses.
+3. Carry out the count, construction, proof, or obstruction.
+4. Verify that the final certificate proves the requested direction.
+5. Test a small boundary case.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is using a topic label where a certificate is needed. The repair is to state whether the last line proves an equality, construction, upper bound, lower bound, existence statement, or impossibility statement.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+Procedures are useful only after definitions fix the object. Theorem names matter only with their hypotheses. Edge cases are not cosmetic; they often reveal the wrong model.

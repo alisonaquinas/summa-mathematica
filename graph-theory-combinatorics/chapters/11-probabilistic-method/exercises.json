@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:11-probabilistic-method-routine",
       "difficulty": "routine",
-      "originality_signature": "11-probabilistic-method-routine-signature",
+      "problem": "Let X count fixed points of a random permutation of n elements. Compute E[X].",
+      "originality_signature": "11-probabilistic-method-routine-teaching-remediation",
       "solution_anchor": "sol:11-probabilistic-method-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:11-probabilistic-method-conceptual",
       "difficulty": "medium",
-      "originality_signature": "11-probabilistic-method-conceptual-signature",
+      "problem": "Why is independence unnecessary for linearity of expectation?",
+      "originality_signature": "11-probabilistic-method-conceptual-teaching-remediation",
       "solution_anchor": "sol:11-probabilistic-method-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:11-probabilistic-method-derivation",
       "difficulty": "medium",
-      "originality_signature": "11-probabilistic-method-derivation-signature",
+      "problem": "Prove that expected bad events below 1 imply an outcome with no bad events.",
+      "originality_signature": "11-probabilistic-method-derivation-teaching-remediation",
       "solution_anchor": "sol:11-probabilistic-method-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:11-probabilistic-method-synthesis",
       "difficulty": "medium",
-      "originality_signature": "11-probabilistic-method-synthesis-signature",
+      "problem": "Use alteration language for triangle-free subgraphs in a random graph.",
+      "originality_signature": "11-probabilistic-method-synthesis-teaching-remediation",
       "solution_anchor": "sol:11-probabilistic-method-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:11-probabilistic-method-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "11-probabilistic-method-error-diagnosis-signature",
+      "problem": "A student multiplies dependent bad-event probabilities in a first-moment proof. Repair it.",
+      "originality_signature": "11-probabilistic-method-error-diagnosis-teaching-remediation",
       "solution_anchor": "sol:11-probabilistic-method-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:11-probabilistic-method-routine",
       "exercise_anchor": "exr:11-probabilistic-method-routine",
-      "solution": "For probabilistic method, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Let I_i indicate that i is fixed. P(I_i=1)=1/n, so E[X]=sum_i 1/n=1."
     },
     {
       "anchor": "sol:11-probabilistic-method-conceptual",
       "exercise_anchor": "exr:11-probabilistic-method-conceptual",
-      "solution": "For probabilistic method, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Expectation of a sum is the sum of expectations by definition; independence is needed for products, not sums."
     },
     {
       "anchor": "sol:11-probabilistic-method-derivation",
       "exercise_anchor": "exr:11-probabilistic-method-derivation",
-      "solution": "For probabilistic method, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Let X be the integer number of bad events. If every outcome had a bad event, X>=1 always, so E[X]>=1."
     },
     {
       "anchor": "sol:11-probabilistic-method-synthesis",
       "exercise_anchor": "exr:11-probabilistic-method-synthesis",
-      "solution": "For probabilistic method, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Choose a random graph, count expected edges and expected triangles, then delete one edge from each triangle. Some outcome keeps at least E[edges]-E[triangles] edges."
     },
     {
       "anchor": "sol:11-probabilistic-method-error-diagnosis",
       "exercise_anchor": "exr:11-probabilistic-method-error-diagnosis",
-      "solution": "For probabilistic method, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Compute each bad-event probability separately with indicators and sum them. Do not multiply without independence."
     }
   ]
 }

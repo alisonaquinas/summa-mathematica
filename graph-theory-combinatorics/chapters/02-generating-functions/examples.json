@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:02-generating-functions-routine",
-    "problem": "Build a small example involving Ordinary.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Find the OGF for triples of nonnegative integers with total n.",
+    "setup": "Each coordinate contributes 1+x+x^2+...=1/(1-x).",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Identify the object and hypotheses.",
+      "Apply the chapter theorem, formula, or construction.",
+      "Verify the certificate against the original question."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "The OGF is (1-x)^(-3), and [x^n] is binomial(n+2,2).",
+    "check": "This agrees with stars-and-bars."
   },
   {
     "id": "ex:02-generating-functions-diagnostic",
-    "problem": "Explain how a solution can fail when handling exponential generating functions.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Why is an EGF inappropriate for ordinary coin-change combinations?",
+    "setup": "Coin types are unlabelled and repeated denominations are allowed.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Identify the object and hypotheses.",
+      "Apply the chapter theorem, formula, or construction.",
+      "Verify the certificate against the original question."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "Use an OGF such as 1/((1-x)(1-x^5)(1-x^10)).",
+    "check": "An EGF would introduce label factors with no coin meaning."
   }
 ]

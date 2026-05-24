@@ -11,4 +11,4 @@ score: 18/20
 - replies: replies match all objections.
 - logical flow: topic concepts lead to method and verification.
 - voice: impersonal mathematical exposition.
-- term control: Block designs, incidence structures, `t-(v, lambda)` parameters are distinguished.
+- term control: Block designs, incidence structures, and `t-(v,k,lambda)` parameters are distinguished.

@@ -2,7 +2,7 @@
 title: Generating Functions
 status: tested
 sources:
-  - graph-theory-combinatorics-repo-derived §2
+  - graph-theory-combinatorics-repo-derived §1
 kg_deps:
   def:graph-theory-combinatorics-generating-functions: []
   thm:graph-theory-combinatorics-generating-functions-test:
@@ -16,101 +16,74 @@ exports:
 
 ## Question
 
-How should a learner use generating functions without treating it as a memorized
-formula list?
+When does a sequence become easier to study as a power series?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection treats this as a pattern-matching topic. Another treats the theorem name as a substitute for hypotheses. A third postpones edge cases until after the answer.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+A teachable solution states the object, the hypotheses, the construction, and the certificate that proves the required conclusion.
 
 ## Main Answer
 
-> [!def] Graph Theory Combinatorics Generating Functions {#def:graph-theory-combinatorics-generating-functions}
-> In this chapter, graph theory combinatorics generating functions means the structured object or method used to handle Ordinary, exponential generating functions, coefficient extraction, algebra of formal power series.
+> [!def] Generating Functions Core Definition {#def:graph-theory-combinatorics-generating-functions}
+> The OGF of a sequence a_n is A(x)=sum a_n x^n. The EGF is E(x)=sum a_n x^n/n!. OGFs fit unlabelled additive size; EGFs fit labelled structures.
 
-> [!thm] Graph Theory Combinatorics Generating Functions Test {#thm:graph-theory-combinatorics-generating-functions-test}
-> A solution for generating functions is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Generating Functions Main Theorem {#thm:graph-theory-combinatorics-generating-functions-test}
+> If A(x)=sum a_n x^n and B(x)=sum b_n x^n, then [x^n]A(x)B(x)=sum_{i=0}^n a_i b_{n-i}.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> A term contributing x^n chooses x^i from A and x^(n-i) from B. Summing over all i
+> gives the coefficient. This is formal-series algebra, so convergence is irrelevant.
 
 The load-bearing ideas are:
 
-- Ordinary
-- exponential generating functions
-- coefficient extraction
-- algebra of formal power series
-- rational generating functions
-- exponential formula at intro level
+- Coefficient extraction writes a_n=[x^n]A(x).
+- Products encode splitting total size among independent components.
+- 1/(1-x)^r counts weak compositions into r parts.
+- EGFs divide by n! to handle labelled objects.
+- Rational OGFs often encode constant-coefficient recurrences.
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Working sequence:
 
-The recommended specification for this chapter is: Ordinary and exponential generating functions, coefficient extraction, algebra of formal power series, rational generating functions, and exponential formula at intro level..
-The material standard is: Distinguishes OGF versus EGF use cases; derives counts by coefficient extraction; includes examples for sequences, labelled structures, and constrained selections; exercises require setup and extraction..
+1. formal power series.
+1. ordinary generating functions.
+1. exponential generating functions.
+1. coefficient extraction.
+1. rational OGFs.
+1. products as choices.
 
-> [!example] Routine construction {#ex:02-generating-functions-routine}
-> **Problem.** Build a small example involving Ordinary.
+> [!example] Weak compositions by OGF {#ex:02-generating-functions-routine}
+> **Problem.** Find the OGF for triples of nonnegative integers with total n.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Each coordinate contributes 1+x+x^2+...=1/(1-x).
 >
-> **Steps.**
+> **Answer.** The OGF is (1-x)^(-3), and [x^n] is binomial(n+2,2).
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** This agrees with stars-and-bars.
 
-> [!example] Diagnostic check {#ex:02-generating-functions-diagnostic}
-> **Problem.** Explain how a solution can fail when handling exponential generating functions.
+> [!example] Wrong generating function type {#ex:02-generating-functions-diagnostic}
+> **Problem.** Why is an EGF inappropriate for ordinary coin-change combinations?
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Coin types are unlabelled and repeated denominations are allowed.
 >
-> **Steps.**
+> **Answer.** Use an OGF such as 1/((1-x)(1-x^5)(1-x^10)).
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** An EGF would introduce label factors with no coin meaning.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Name the exact object and target.
+2. Check the theorem or algorithm hypotheses.
+3. Carry out the count, construction, proof, or obstruction.
+4. Verify that the final certificate proves the requested direction.
+5. Test a small boundary case.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is using a topic label where a certificate is needed. The repair is to state whether the last line proves an equality, construction, upper bound, lower bound, existence statement, or impossibility statement.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+Procedures are useful only after definitions fix the object. Theorem names matter only with their hypotheses. Edge cases are not cosmetic; they often reveal the wrong model.

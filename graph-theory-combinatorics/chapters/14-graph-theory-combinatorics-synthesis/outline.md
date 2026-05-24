@@ -2,24 +2,21 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on graph theory combinatorics synthesis.
+Teach graph theory combinatorics synthesis with definitions, theorem statements, proofs, worked examples, and real exercises.
 
 ## Sequence
 
-- Method selection across counting
-- generating functions
-- recurrence
-- graph structure
-- matching/flow
-- coloring/planarity
-- extremal
-- probabilistic
-- worked routine example
-- diagnostic example
-- practice with verification
+- method selection
+- counting versus structure
+- generating functions versus recurrences
+- matching versus flow
+- coloring versus planarity
+- extremal versus probabilistic method
+- design and algebraic certificates
+- multi-method examples
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can state definitions and hypotheses.
+- The learner can complete a representative computation or proof.
+- The learner can diagnose a near-miss by naming the failed condition.

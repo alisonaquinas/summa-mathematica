@@ -2,7 +2,7 @@
 title: Probabilistic Method
 status: tested
 sources:
-  - graph-theory-combinatorics-repo-derived §11
+  - graph-theory-combinatorics-repo-derived §1
 kg_deps:
   def:graph-theory-combinatorics-probabilistic-method: []
   thm:graph-theory-combinatorics-probabilistic-method-test:
@@ -16,102 +16,75 @@ exports:
 
 ## Question
 
-How should a learner use probabilistic method without treating it as a memorized
-formula list?
+How can randomness prove that a deterministic object exists?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection treats this as a pattern-matching topic. Another treats the theorem name as a substitute for hypotheses. A third postpones edge cases until after the answer.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+A teachable solution states the object, the hypotheses, the construction, and the certificate that proves the required conclusion.
 
 ## Main Answer
 
-> [!def] Graph Theory Combinatorics Probabilistic Method {#def:graph-theory-combinatorics-probabilistic-method}
-> In this chapter, graph theory combinatorics probabilistic method means the structured object or method used to handle Random constructions, first moment method, expectation, alteration/deletion method.
+> [!def] Probabilistic Method Core Definition {#def:graph-theory-combinatorics-probabilistic-method}
+> The probabilistic method chooses a random object from a specified probability space and proves the desired property has positive probability. The conclusion is deterministic existence.
 
-> [!thm] Graph Theory Combinatorics Probabilistic Method Test {#thm:graph-theory-combinatorics-probabilistic-method-test}
-> A solution for probabilistic method is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Probabilistic Method Main Theorem {#thm:graph-theory-combinatorics-probabilistic-method-test}
+> If X is a nonnegative integer random variable and E[X]<1, then some outcome has X=0. In alteration, if expected kept objects minus expected bad objects is positive, some repaired object exists.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> If every outcome had X>=1, then E[X]>=1. Thus E[X]<1 forces an outcome with X=0. For
+> alteration, define kept minus deletions. Some outcome is at least its expectation, and
+> deleting one witness for each bad event leaves a valid object.
 
 The load-bearing ideas are:
 
-- Random constructions
-- first moment method
-- expectation
-- alteration/deletion method
-- second moment introduction
-- Lovasz local lemma statement-level
-- random graphs as examples
+- Indicator variables turn counts into sums.
+- Linearity of expectation does not require independence.
+- First moment proves existence of a zero-bad-event outcome when expectation is below 1.
+- Alteration deletes or repairs bad structures.
+- The Lovasz local lemma handles rare, limited-dependence bad events.
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Working sequence:
 
-The recommended specification for this chapter is: Random constructions, first moment method, expectation, alteration/deletion method, second moment introduction, Lovasz local lemma statement-level, and random graphs as examples..
-The material standard is: Shows existence proofs where no explicit construction is given; includes at least one first-moment and one alteration argument; states random model clearly; exercises require choosing random object and bounding bad events..
+1. random model.
+1. indicator variables.
+1. linearity of expectation.
+1. first moment existence.
+1. alteration.
+1. second moment preview.
 
-> [!example] Routine construction {#ex:11-probabilistic-method-routine}
-> **Problem.** Build a small example involving Random constructions.
+> [!example] Expected triangles {#ex:11-probabilistic-method-routine}
+> **Problem.** In G(n,p), compute the expected number of triangles.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Each 3-set forms a triangle with probability p^3.
 >
-> **Steps.**
+> **Answer.** E[triangles]=binomial(n,3)p^3.
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** Indicators make the count linear.
 
-> [!example] Diagnostic check {#ex:11-probabilistic-method-diagnostic}
-> **Problem.** Explain how a solution can fail when handling first moment method.
+> [!example] Existential not universal {#ex:11-probabilistic-method-diagnostic}
+> **Problem.** A proof says E[X]=0.7, so every outcome has X=0. What is wrong?
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Expectation below 1 gives at least one zero outcome for integer X.
 >
-> **Steps.**
+> **Answer.** Other outcomes may still have X>0.
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** The first moment conclusion is existential.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Name the exact object and target.
+2. Check the theorem or algorithm hypotheses.
+3. Carry out the count, construction, proof, or obstruction.
+4. Verify that the final certificate proves the requested direction.
+5. Test a small boundary case.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is using a topic label where a certificate is needed. The repair is to state whether the last line proves an equality, construction, upper bound, lower bound, existence statement, or impossibility statement.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+Procedures are useful only after definitions fix the object. Theorem names matter only with their hypotheses. Edge cases are not cosmetic; they often reveal the wrong model.

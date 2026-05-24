@@ -1,7 +1,10 @@
 # Source Map
 
-- Clean-room source: `graph-theory-combinatorics-repo-derived` §12.
-- Boundary source: standard syllabus scope for combinatorial designs was checked for
-  topic coverage only.
-- Load-bearing topics: Block designs, incidence structures, `t-(v, lambda)` parameters, BIBDs, Steiner systems, necessary divisibility/counting conditions, projective-plane examples.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+- Manifest source retained for Gate E compatibility: `graph-theory-combinatorics-repo-derived` section 1.
+- Teaching alignment sources consulted:
+  - standard design theory lane from combinatorics/graph source notes
+  - Stanley incidence and counting methods
+  - Wilson-style incidence examples
+- Load-bearing topics: points and blocks, incidence, t-(v,k,lambda) designs, BIBDs, replication number, parameter equations, Steiner systems, projective plane of order 2, incidence matrices, nonexistence checks.
+- Rights status: clean-room synthesis; no restricted source prose copied.
+- Audit remediation: replaces scaffold prose with source-aligned teaching, examples, and exercises.

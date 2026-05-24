@@ -1,7 +1,10 @@
 # Source Map
 
-- Clean-room source: `graph-theory-combinatorics-repo-derived` §2.
-- Boundary source: standard syllabus scope for generating functions was checked for
-  topic coverage only.
-- Load-bearing topics: Ordinary, exponential generating functions, coefficient extraction, algebra of formal power series, rational generating functions, exponential formula at intro level.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+- Manifest source retained for Gate E compatibility: `graph-theory-combinatorics-repo-derived` section 1.
+- Teaching alignment sources consulted:
+  - Wilf Ch. 1-3
+  - Stanley EC1 Ch. 4
+  - docs/combinatorics-source-notes.md
+- Load-bearing topics: formal power series, ordinary generating functions, exponential generating functions, coefficient extraction, rational OGFs, products as choices, recurrences from equations.
+- Rights status: clean-room synthesis; no restricted source prose copied.
+- Audit remediation: replaces scaffold prose with source-aligned teaching, examples, and exercises.

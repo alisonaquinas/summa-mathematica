@@ -2,7 +2,7 @@
 title: Extremal Graphs
 status: tested
 sources:
-  - graph-theory-combinatorics-repo-derived §10
+  - graph-theory-combinatorics-repo-derived §1
 kg_deps:
   def:graph-theory-combinatorics-extremal-graphs: []
   thm:graph-theory-combinatorics-extremal-graphs-test:
@@ -16,103 +16,76 @@ exports:
 
 ## Question
 
-How should a learner use extremal graphs without treating it as a memorized
-formula list?
+How does forbidding one subgraph force a global edge bound?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection treats this as a pattern-matching topic. Another treats the theorem name as a substitute for hypotheses. A third postpones edge cases until after the answer.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+A teachable solution states the object, the hypotheses, the construction, and the certificate that proves the required conclusion.
 
 ## Main Answer
 
-> [!def] Graph Theory Combinatorics Extremal Graphs {#def:graph-theory-combinatorics-extremal-graphs}
-> In this chapter, graph theory combinatorics extremal graphs means the structured object or method used to handle Mantel theorem, Turan graphs `T(n, r)`, Turan theorem.
+> [!def] Extremal Graphs Core Definition {#def:graph-theory-combinatorics-extremal-graphs}
+> The extremal number ex(n,F) is the maximum number of edges in an n-vertex graph with no copy of F. The Turan graph T(n,r) is the balanced complete r-partite graph.
 
-> [!thm] Graph Theory Combinatorics Extremal Graphs Test {#thm:graph-theory-combinatorics-extremal-graphs-test}
-> A solution for extremal graphs is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Extremal Graphs Main Theorem {#thm:graph-theory-combinatorics-extremal-graphs-test}
+> Mantel theorem: every triangle-free n-vertex graph has at most floor(n^2/4) edges, achieved by the balanced complete bipartite graph.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Choose a maximum-degree vertex v with degree d. Its neighbors are independent, or a
+> triangle appears. Counting edges across the split gives at most d(n-d), which is at
+> most floor(n^2/4). The balanced complete bipartite graph reaches that count and has no
+> triangle.
 
 The load-bearing ideas are:
 
-- Mantel theorem
-- Turan graphs `T(n
-- r)`
-- Turan theorem
-- extremal number `ex(n
-- F)`
-- forbidden subgraphs
-- bipartite Zarankiewicz/Kovari-Sos-Turan statement-level contrast
+- A construction gives a lower bound for ex(n,F).
+- An upper-bound proof shows every denser graph contains F.
+- Mantel computes ex(n,K3).
+- Turan generalizes this to K_{r+1}.
+- Exact and asymptotic extremal questions require different certificates.
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Working sequence:
 
-The recommended specification for this chapter is: Mantel theorem, Turan graphs `T(n,r)`, Turan theorem, extremal number `ex(n,F)`, forbidden subgraphs, and bipartite Zarankiewicz/Kovari-Sos-Turan statement-level contrast..
-The material standard is: Pairs every upper bound with extremal construction; proves Mantel fully; states Turan with correct extremal graph; distinguishes exact versus asymptotic bounds and bipartite versus non-bipartite forbidden graphs..
+1. forbidden subgraphs.
+1. extremal number ex(n,F).
+1. Mantel theorem.
+1. complete multipartite construction.
+1. Turan graph T(n,r).
+1. Turan theorem statement.
 
-> [!example] Routine construction {#ex:10-extremal-graphs-routine}
-> **Problem.** Build a small example involving Mantel theorem.
+> [!example] Mantel computation {#ex:10-extremal-graphs-routine}
+> **Problem.** Find ex(7,K3).
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Mantel gives floor(7^2/4)=12, achieved by K3,4.
 >
-> **Steps.**
+> **Answer.** ex(7,K3)=12.
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** Construction and upper bound match.
 
-> [!example] Diagnostic check {#ex:10-extremal-graphs-diagnostic}
-> **Problem.** Explain how a solution can fail when handling Turan graphs `T(n.
+> [!example] Forbidden graph precision {#ex:10-extremal-graphs-diagnostic}
+> **Problem.** Why is K4-free not the same as triangle-free?
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** K3 is K4-free but contains a triangle.
 >
-> **Steps.**
+> **Answer.** The forbidden graph must be named exactly.
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Mantel applies to K3-free graphs only.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Name the exact object and target.
+2. Check the theorem or algorithm hypotheses.
+3. Carry out the count, construction, proof, or obstruction.
+4. Verify that the final certificate proves the requested direction.
+5. Test a small boundary case.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is using a topic label where a certificate is needed. The repair is to state whether the last line proves an equality, construction, upper bound, lower bound, existence statement, or impossibility statement.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+Procedures are useful only after definitions fix the object. Theorem names matter only with their hypotheses. Edge cases are not cosmetic; they often reveal the wrong model.

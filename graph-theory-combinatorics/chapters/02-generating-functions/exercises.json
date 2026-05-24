@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:02-generating-functions-routine",
       "difficulty": "routine",
-      "originality_signature": "02-generating-functions-routine-signature",
+      "problem": "Compute [x^7]1/(1-x)^4.",
+      "originality_signature": "02-generating-functions-routine-teaching-remediation",
       "solution_anchor": "sol:02-generating-functions-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:02-generating-functions-conceptual",
       "difficulty": "medium",
-      "originality_signature": "02-generating-functions-conceptual-signature",
+      "problem": "Give one test for choosing OGF rather than EGF.",
+      "originality_signature": "02-generating-functions-conceptual-teaching-remediation",
       "solution_anchor": "sol:02-generating-functions-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:02-generating-functions-derivation",
       "difficulty": "medium",
-      "originality_signature": "02-generating-functions-derivation-signature",
+      "problem": "Use generating functions to prove sum_{i=0}^n binomial(i,2)=binomial(n+1,3).",
+      "originality_signature": "02-generating-functions-derivation-teaching-remediation",
       "solution_anchor": "sol:02-generating-functions-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:02-generating-functions-synthesis",
       "difficulty": "medium",
-      "originality_signature": "02-generating-functions-synthesis-signature",
+      "problem": "Find the OGF for partitions using parts 1,3,4 and compute [x^6].",
+      "originality_signature": "02-generating-functions-synthesis-teaching-remediation",
       "solution_anchor": "sol:02-generating-functions-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:02-generating-functions-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "02-generating-functions-error-diagnosis-signature",
+      "problem": "A student says [x^n](A+B)=sum a_i b_{n-i}. Fix it.",
+      "originality_signature": "02-generating-functions-error-diagnosis-teaching-remediation",
       "solution_anchor": "sol:02-generating-functions-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:02-generating-functions-routine",
       "exercise_anchor": "exr:02-generating-functions-routine",
-      "solution": "For generating functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The coefficient is binomial(10,3)=120."
     },
     {
       "anchor": "sol:02-generating-functions-conceptual",
       "exercise_anchor": "exr:02-generating-functions-conceptual",
-      "solution": "For generating functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use an OGF when objects are unlabelled and size adds across components."
     },
     {
       "anchor": "sol:02-generating-functions-derivation",
       "exercise_anchor": "exr:02-generating-functions-derivation",
-      "solution": "For generating functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The OGF for binomial(n,2) is x^2/(1-x)^3. Partial sums multiply by 1/(1-x), giving x^2/(1-x)^4, whose x^n coefficient is binomial(n+1,3)."
     },
     {
       "anchor": "sol:02-generating-functions-synthesis",
       "exercise_anchor": "exr:02-generating-functions-synthesis",
-      "solution": "For generating functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The OGF is 1/((1-x)(1-x^3)(1-x^4)). Solutions to a+3b+4c=6 are four, so coefficient is 4."
     },
     {
       "anchor": "sol:02-generating-functions-error-diagnosis",
       "exercise_anchor": "exr:02-generating-functions-error-diagnosis",
-      "solution": "For generating functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "That is the product rule. [x^n](A+B)=a_n+b_n; [x^n]AB=sum a_i b_{n-i}."
     }
   ]
 }

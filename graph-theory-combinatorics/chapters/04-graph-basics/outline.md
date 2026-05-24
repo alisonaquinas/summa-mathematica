@@ -2,24 +2,22 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on graph basics.
+Teach graph basics with definitions, theorem statements, proofs, worked examples, and real exercises.
 
 ## Sequence
 
-- Simple graphs
-- multigraphs
-- digraphs
-- vertices/edges
+- simple graphs and multigraph boundary
+- vertices and edges
 - degree
-- handshaking lemma
+- walks trails paths cycles
 - subgraphs
-- walks/trails/paths/cycles
-- worked routine example
-- diagnostic example
-- practice with verification
+- connected components
+- standard families
+- isomorphism invariants
+- handshaking lemma
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can state definitions and hypotheses.
+- The learner can complete a representative computation or proof.
+- The learner can diagnose a near-miss by naming the failed condition.

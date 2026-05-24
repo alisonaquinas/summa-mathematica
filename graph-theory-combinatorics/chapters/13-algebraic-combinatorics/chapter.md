@@ -2,7 +2,7 @@
 title: Algebraic Combinatorics
 status: tested
 sources:
-  - graph-theory-combinatorics-repo-derived §13
+  - graph-theory-combinatorics-repo-derived §1
 kg_deps:
   def:graph-theory-combinatorics-algebraic-combinatorics: []
   thm:graph-theory-combinatorics-algebraic-combinatorics-test:
@@ -16,101 +16,74 @@ exports:
 
 ## Question
 
-How should a learner use algebraic combinatorics without treating it as a memorized
-formula list?
+What changes when combinatorial structure is encoded by algebra?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection treats this as a pattern-matching topic. Another treats the theorem name as a substitute for hypotheses. A third postpones edge cases until after the answer.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+A teachable solution states the object, the hypotheses, the construction, and the certificate that proves the required conclusion.
 
 ## Main Answer
 
-> [!def] Graph Theory Combinatorics Algebraic Combinatorics {#def:graph-theory-combinatorics-algebraic-combinatorics}
-> In this chapter, graph theory combinatorics algebraic combinatorics means the structured object or method used to handle Incidence, adjacency matrices, eigenvalue methods at intro level, association-scheme or strongly regular graph context.
+> [!def] Algebraic Combinatorics Core Definition {#def:graph-theory-combinatorics-algebraic-combinatorics}
+> Algebraic combinatorics studies combinatorial objects through matrices, posets, Mobius functions, symmetric functions, and related algebraic encodings.
 
-> [!thm] Graph Theory Combinatorics Algebraic Combinatorics Test {#thm:graph-theory-combinatorics-algebraic-combinatorics-test}
-> A solution for algebraic combinatorics is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Algebraic Combinatorics Main Theorem {#thm:graph-theory-combinatorics-algebraic-combinatorics-test}
+> If G is d-regular with adjacency matrix A and all-ones vector 1, then A1=d1, so d is an eigenvalue.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> The ith entry of A1 is the sum of row i of A, which counts neighbors of vertex i. In a
+> d-regular graph each row sum is d, so A1=d1.
 
 The load-bearing ideas are:
 
-- Incidence
-- adjacency matrices
-- eigenvalue methods at intro level
-- association-scheme or strongly regular graph context
-- symmetric functions/RSK only if source-backed
-- Mobius inversion/posets as safer bridge
+- Adjacency matrices encode graph edges.
+- A1 is the degree vector for any graph.
+- Regular graphs make the all-ones vector an eigenvector.
+- Incidence matrices record point-block membership.
+- Mobius inversion reverses cumulative sums over posets.
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Working sequence:
 
-The recommended specification for this chapter is: Incidence and adjacency matrices, eigenvalue methods at intro level, association-scheme or strongly regular graph context, symmetric functions/RSK only if source-backed, and Mobius inversion/posets as safer bridge..
-The material standard is: Uses algebra to prove combinatorial facts, not just name topics; includes matrix/incidence examples tied to graphs or designs; distinguishes source-backed material from survey-only topics; exercises translate combinatorial structure into algebraic data..
+1. adjacency matrices.
+1. incidence matrices.
+1. degree matrices.
+1. eigenvalue certificates.
+1. regular graphs.
+1. strongly regular graph context.
 
-> [!example] Routine construction {#ex:13-algebraic-combinatorics-routine}
-> **Problem.** Build a small example involving Incidence.
+> [!example] Adjacency matrix degree vector {#ex:13-algebraic-combinatorics-routine}
+> **Problem.** Write A1 for path P3.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** With vertices 1-2-3, row sums are 1,2,1.
 >
-> **Steps.**
+> **Answer.** A1=(1,2,1), the degree vector.
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** P3 is not regular, so this is not a scalar multiple of 1.
 
-> [!example] Diagnostic check {#ex:13-algebraic-combinatorics-diagnostic}
-> **Problem.** Explain how a solution can fail when handling adjacency matrices.
+> [!example] Regularity hypothesis {#ex:13-algebraic-combinatorics-diagnostic}
+> **Problem.** A student says every graph has its degree as an eigenvalue. What failed?
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Nonregular graphs have no single degree.
 >
-> **Steps.**
+> **Answer.** The theorem requires regularity.
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** A1 must be a scalar multiple of 1.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Name the exact object and target.
+2. Check the theorem or algorithm hypotheses.
+3. Carry out the count, construction, proof, or obstruction.
+4. Verify that the final certificate proves the requested direction.
+5. Test a small boundary case.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is using a topic label where a certificate is needed. The repair is to state whether the last line proves an equality, construction, upper bound, lower bound, existence statement, or impossibility statement.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+Procedures are useful only after definitions fix the object. Theorem names matter only with their hypotheses. Edge cases are not cosmetic; they often reveal the wrong model.

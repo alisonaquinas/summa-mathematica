@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:07-flows-routine",
-    "problem": "Build a small example involving Flow networks.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Edges are s->a cap 3, s->b cap 2, a->t cap 2, b->t cap 3, a->b cap 1. Find a max flow.",
+    "setup": "Send 2 on s-a-t, 2 on s-b-t, and 1 on s-a-b-t.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Identify the object and hypotheses.",
+      "Apply the chapter theorem, formula, or construction.",
+      "Verify the certificate against the original question."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "Flow value is 5; cut {s} has capacity 5.",
+    "check": "Flow equals cut capacity, so it is maximum."
   },
   {
     "id": "ex:07-flows-diagnostic",
-    "problem": "Explain how a solution can fail when handling capacity.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Why does one saturated path not prove a flow maximum?",
+    "setup": "Other residual paths, possibly using backward edges, may remain.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Identify the object and hypotheses.",
+      "Apply the chapter theorem, formula, or construction.",
+      "Verify the certificate against the original question."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "Optimality requires no residual s-t path or a matching cut.",
+    "check": "Local saturation is not a global certificate."
   }
 ]

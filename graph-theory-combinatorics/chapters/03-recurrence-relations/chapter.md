@@ -2,7 +2,7 @@
 title: Recurrence Relations
 status: tested
 sources:
-  - graph-theory-combinatorics-repo-derived §3
+  - graph-theory-combinatorics-repo-derived §1
 kg_deps:
   def:graph-theory-combinatorics-recurrence-relations: []
   thm:graph-theory-combinatorics-recurrence-relations-test:
@@ -16,100 +16,75 @@ exports:
 
 ## Question
 
-How should a learner use recurrence relations without treating it as a memorized
-formula list?
+How does a recurrence become a complete counting solution?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection treats this as a pattern-matching topic. Another treats the theorem name as a substitute for hypotheses. A third postpones edge cases until after the answer.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+A teachable solution states the object, the hypotheses, the construction, and the certificate that proves the required conclusion.
 
 ## Main Answer
 
-> [!def] Graph Theory Combinatorics Recurrence Relations {#def:graph-theory-combinatorics-recurrence-relations}
-> In this chapter, graph theory combinatorics recurrence relations means the structured object or method used to handle Linear recurrences with constant coefficients, recurrence from counting decomposition, Fibonacci-style examples, generating-function solution method.
+> [!def] Recurrence Relations Core Definition {#def:graph-theory-combinatorics-recurrence-relations}
+> A recurrence defines later sequence terms from earlier terms. It is complete only with a domain and enough initial values to start every backward reference.
 
-> [!thm] Graph Theory Combinatorics Recurrence Relations Test {#thm:graph-theory-combinatorics-recurrence-relations-test}
-> A solution for recurrence relations is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Recurrence Relations Main Theorem {#thm:graph-theory-combinatorics-recurrence-relations-test}
+> If a_n=p a_{n-1}+q a_{n-2} and r^2-pr-q has distinct roots r1,r2, then a_n=alpha r1^n+beta r2^n for constants set by a_0,a_1.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Substitute r^n into the recurrence to get r^2-pr-q=0. Each root sequence satisfies the
+> recurrence, and linearity preserves solutions. Distinct roots make the two initial
+> equations determine alpha and beta.
 
 The load-bearing ideas are:
 
-- Linear recurrences with constant coefficients
-- recurrence from counting decomposition
-- Fibonacci-style examples
-- generating-function solution method
-- initial conditions
+- A recurrence needs initial conditions.
+- Combinatorial recurrences come from disjoint last-step cases.
+- Characteristic roots solve homogeneous linear recurrences.
+- Generating functions turn shifts into algebra.
+- Small n checks catch bad indexing.
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Working sequence:
 
-The recommended specification for this chapter is: Linear recurrences with constant coefficients, recurrence from counting decomposition, Fibonacci-style examples, generating-function solution method, and initial conditions..
-The material standard is: Builds recurrences from combinatorial objects; solves at least one recurrence by characteristic roots and one by generating functions; checks small values; exercises include modeling and solving..
+1. recurrences from decompositions.
+1. initial conditions.
+1. first-order iteration.
+1. characteristic equations.
+1. generating-function solution.
+1. Fibonacci tilings.
 
-> [!example] Routine construction {#ex:03-recurrence-relations-routine}
-> **Problem.** Build a small example involving Linear recurrences with constant coefficients.
+> [!example] Domino-square tilings {#ex:03-recurrence-relations-routine}
+> **Problem.** Count tilings of a 2 by n board by vertical dominoes and 2 by 2 squares.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** The last piece is a domino after size n-1 or a square after size n-2.
 >
-> **Steps.**
+> **Answer.** a_n=a_{n-1}+a_{n-2}, a_0=1, a_1=1, so a_5=8.
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** The last-piece cases are disjoint and exhaustive.
 
-> [!example] Diagnostic check {#ex:03-recurrence-relations-diagnostic}
-> **Problem.** Explain how a solution can fail when handling recurrence from counting decomposition.
+> [!example] Nonhomogeneous trap {#ex:03-recurrence-relations-diagnostic}
+> **Problem.** A recurrence a_n=2a_{n-1}+1, a_0=0, is solved as a_n=2^n. What failed?
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Substitution gives 2^n=2*2^(n-1), missing the +1.
 >
-> **Steps.**
+> **Answer.** The correct solution is a_n=2^n-1.
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Always substitute the closed form back.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Name the exact object and target.
+2. Check the theorem or algorithm hypotheses.
+3. Carry out the count, construction, proof, or obstruction.
+4. Verify that the final certificate proves the requested direction.
+5. Test a small boundary case.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is using a topic label where a certificate is needed. The repair is to state whether the last line proves an equality, construction, upper bound, lower bound, existence statement, or impossibility statement.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+Procedures are useful only after definitions fix the object. Theorem names matter only with their hypotheses. Edge cases are not cosmetic; they often reveal the wrong model.

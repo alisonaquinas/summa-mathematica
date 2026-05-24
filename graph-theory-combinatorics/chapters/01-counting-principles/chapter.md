@@ -16,103 +16,76 @@ exports:
 
 ## Question
 
-How should a learner use counting principles without treating it as a memorized
-formula list?
+How does a learner count without guessing which formula fits?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection treats this as a pattern-matching topic. Another treats the theorem name as a substitute for hypotheses. A third postpones edge cases until after the answer.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+A teachable solution states the object, the hypotheses, the construction, and the certificate that proves the required conclusion.
 
 ## Main Answer
 
-> [!def] Graph Theory Combinatorics Counting Principles {#def:graph-theory-combinatorics-counting-principles}
-> In this chapter, graph theory combinatorics counting principles means the structured object or method used to handle Sum/product rules, permutations, combinations, order versus repetition.
+> [!def] Counting Principles Core Definition {#def:graph-theory-combinatorics-counting-principles}
+> A counting model describes the objects being counted, including order, repetition, labels, and exclusions. Two counts solve the same problem only when a bijection connects their objects.
 
-> [!thm] Graph Theory Combinatorics Counting Principles Test {#thm:graph-theory-combinatorics-counting-principles-test}
-> A solution for counting principles is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Counting Principles Main Theorem {#thm:graph-theory-combinatorics-counting-principles-test}
+> Sum/product rules and inclusion-exclusion are valid when their disjointness, independence, or overlap hypotheses are explicit.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Product rule histories are ordered pairs, so a bijection counts them. For inclusion-
+> exclusion, an object lying in exactly t sets is counted
+> binomial(t,1)-binomial(t,2)+...+(-1)^(t+1)binomial(t,t)=1 time, while an object in no
+> set is counted zero times.
 
 The load-bearing ideas are:
 
-- Sum/product rules
-- permutations
-- combinations
-- order versus repetition
-- stars-
-- -bars
-- complementary counting
-- inclusion-exclusion
+- Sum rule counts disjoint cases: |A union B|=|A|+|B| when A and B are disjoint.
+- Product rule counts independent sequential choices.
+- Combinations ignore order; permutations remember order.
+- Stars-and-bars counts nonnegative solutions to x1+...+xr=n by binomial(n+r-1,r-1).
+- Inclusion-exclusion subtracts overlaps instead of pretending cases are disjoint.
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Working sequence:
 
-The recommended specification for this chapter is: Sum/product rules, permutations, combinations, order versus repetition, stars-and-bars, complementary counting, inclusion-exclusion, and bijective/double-counting proof setup..
-The material standard is: Defines counted objects before formulas; includes order/repetition diagnostics; proves at least one identity by bijection or double counting; exercises include overcount/undercount traps..
+1. counted objects before formulas.
+1. sum and product rules.
+1. permutations and combinations.
+1. order/repetition diagnostics.
+1. stars-and-bars.
+1. complementary counting.
 
-> [!example] Routine construction {#ex:01-counting-principles-routine}
-> **Problem.** Build a small example involving Sum/product rules.
+> [!example] No repeated code {#ex:01-counting-principles-routine}
+> **Problem.** Count length-5 codes over {A,B,C,D} with no repeated letter and first letter not A.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** First letter has 3 choices; the next positions use the remaining 3, then 2, then 1 letters.
 >
-> **Steps.**
+> **Answer.** 3*3*2*1=18 codes.
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** Order matters and repetition is forbidden.
 
-> [!example] Diagnostic check {#ex:01-counting-principles-diagnostic}
-> **Problem.** Explain how a solution can fail when handling permutations.
+> [!example] Lower bound before stars-and-bars {#ex:01-counting-principles-diagnostic}
+> **Problem.** How many nonnegative triples satisfy a+b+c=8 with a at least 2?
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Set a=a_prime+2, so a_prime+b+c=6.
 >
-> **Steps.**
+> **Answer.** binomial(8,2)=28.
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** The lower bound is handled before applying stars-and-bars.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Name the exact object and target.
+2. Check the theorem or algorithm hypotheses.
+3. Carry out the count, construction, proof, or obstruction.
+4. Verify that the final certificate proves the requested direction.
+5. Test a small boundary case.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is using a topic label where a certificate is needed. The repair is to state whether the last line proves an equality, construction, upper bound, lower bound, existence statement, or impossibility statement.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+Procedures are useful only after definitions fix the object. Theorem names matter only with their hypotheses. Edge cases are not cosmetic; they often reveal the wrong model.

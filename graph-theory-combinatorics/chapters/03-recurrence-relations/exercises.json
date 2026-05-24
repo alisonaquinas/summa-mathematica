@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:03-recurrence-relations-routine",
       "difficulty": "routine",
-      "originality_signature": "03-recurrence-relations-routine-signature",
+      "problem": "Solve a_n=3a_{n-1}, a_0=2.",
+      "originality_signature": "03-recurrence-relations-routine-teaching-remediation",
       "solution_anchor": "sol:03-recurrence-relations-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:03-recurrence-relations-conceptual",
       "difficulty": "medium",
-      "originality_signature": "03-recurrence-relations-conceptual-signature",
+      "problem": "Why do Fibonacci-style recurrences need two initial conditions?",
+      "originality_signature": "03-recurrence-relations-conceptual-teaching-remediation",
       "solution_anchor": "sol:03-recurrence-relations-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:03-recurrence-relations-derivation",
       "difficulty": "medium",
-      "originality_signature": "03-recurrence-relations-derivation-signature",
+      "problem": "Solve a_n=5a_{n-1}-6a_{n-2}, a_0=1, a_1=5.",
+      "originality_signature": "03-recurrence-relations-derivation-teaching-remediation",
       "solution_anchor": "sol:03-recurrence-relations-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:03-recurrence-relations-synthesis",
       "difficulty": "medium",
-      "originality_signature": "03-recurrence-relations-synthesis-signature",
+      "problem": "Derive the OGF for a_n=a_{n-1}+a_{n-2}, a_0=a_1=1.",
+      "originality_signature": "03-recurrence-relations-synthesis-teaching-remediation",
       "solution_anchor": "sol:03-recurrence-relations-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:03-recurrence-relations-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "03-recurrence-relations-error-diagnosis-signature",
+      "problem": "A student computes a_2 before specifying a_0. Explain the issue.",
+      "originality_signature": "03-recurrence-relations-error-diagnosis-teaching-remediation",
       "solution_anchor": "sol:03-recurrence-relations-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:03-recurrence-relations-routine",
       "exercise_anchor": "exr:03-recurrence-relations-routine",
-      "solution": "For recurrence relations, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "a_n=2*3^n."
     },
     {
       "anchor": "sol:03-recurrence-relations-conceptual",
       "exercise_anchor": "exr:03-recurrence-relations-conceptual",
-      "solution": "For recurrence relations, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The rule refers to n-1 and n-2, so two starting values are required."
     },
     {
       "anchor": "sol:03-recurrence-relations-derivation",
       "exercise_anchor": "exr:03-recurrence-relations-derivation",
-      "solution": "For recurrence relations, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Roots are 2 and 3. a_n=alpha 2^n+beta 3^n. Solving alpha+beta=1 and 2alpha+3beta=5 gives alpha=-2, beta=3."
     },
     {
       "anchor": "sol:03-recurrence-relations-synthesis",
       "exercise_anchor": "exr:03-recurrence-relations-synthesis",
-      "solution": "For recurrence relations, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Let A=sum a_n x^n. Then A-1-x=x(A-1)+x^2A, so A=1/(1-x-x^2)."
     },
     {
       "anchor": "sol:03-recurrence-relations-error-diagnosis",
       "exercise_anchor": "exr:03-recurrence-relations-error-diagnosis",
-      "solution": "For recurrence relations, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The recurrence is underdetermined without all initial values it refers to. Different a_0 values give different sequences."
     }
   ]
 }

@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:04-graph-basics-routine",
       "difficulty": "routine",
-      "originality_signature": "04-graph-basics-routine-signature",
+      "problem": "How many edges does K_7 have?",
+      "originality_signature": "04-graph-basics-routine-teaching-remediation",
       "solution_anchor": "sol:04-graph-basics-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:04-graph-basics-conceptual",
       "difficulty": "medium",
-      "originality_signature": "04-graph-basics-conceptual-signature",
+      "problem": "Explain the difference between a walk and a path.",
+      "originality_signature": "04-graph-basics-conceptual-teaching-remediation",
       "solution_anchor": "sol:04-graph-basics-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:04-graph-basics-derivation",
       "difficulty": "medium",
-      "originality_signature": "04-graph-basics-derivation-signature",
+      "problem": "Prove the number of odd-degree vertices is even.",
+      "originality_signature": "04-graph-basics-derivation-teaching-remediation",
       "solution_anchor": "sol:04-graph-basics-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:04-graph-basics-synthesis",
       "difficulty": "medium",
-      "originality_signature": "04-graph-basics-synthesis-signature",
+      "problem": "Show C4 and K1,3 are not isomorphic.",
+      "originality_signature": "04-graph-basics-synthesis-teaching-remediation",
       "solution_anchor": "sol:04-graph-basics-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:04-graph-basics-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "04-graph-basics-error-diagnosis-signature",
+      "problem": "A proof counts each edge once in the degree sum. Find the error.",
+      "originality_signature": "04-graph-basics-error-diagnosis-teaching-remediation",
       "solution_anchor": "sol:04-graph-basics-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:04-graph-basics-routine",
       "exercise_anchor": "exr:04-graph-basics-routine",
-      "solution": "For graph basics, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "binomial(7,2)=21."
     },
     {
       "anchor": "sol:04-graph-basics-conceptual",
       "exercise_anchor": "exr:04-graph-basics-conceptual",
-      "solution": "For graph basics, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "A walk may repeat vertices and edges. A path has no repeated vertices."
     },
     {
       "anchor": "sol:04-graph-basics-derivation",
       "exercise_anchor": "exr:04-graph-basics-derivation",
-      "solution": "For graph basics, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use handshaking: the degree sum is even, so the count of odd summands is even."
     },
     {
       "anchor": "sol:04-graph-basics-synthesis",
       "exercise_anchor": "exr:04-graph-basics-synthesis",
-      "solution": "For graph basics, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "C4 has degree sequence 2,2,2,2. K1,3 has 3,1,1,1. Isomorphism preserves degrees."
     },
     {
       "anchor": "sol:04-graph-basics-error-diagnosis",
       "exercise_anchor": "exr:04-graph-basics-error-diagnosis",
-      "solution": "For graph basics, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Each edge contributes to the degrees of both endpoints, so it is counted twice."
     }
   ]
 }

@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:09-planarity-routine",
       "difficulty": "routine",
-      "originality_signature": "09-planarity-routine-signature",
+      "problem": "A connected plane graph has n=8 and m=10. Find f.",
+      "originality_signature": "09-planarity-routine-teaching-remediation",
       "solution_anchor": "sol:09-planarity-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:09-planarity-conceptual",
       "difficulty": "medium",
-      "originality_signature": "09-planarity-conceptual-signature",
+      "problem": "Distinguish planar from plane.",
+      "originality_signature": "09-planarity-conceptual-teaching-remediation",
       "solution_anchor": "sol:09-planarity-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:09-planarity-derivation",
       "difficulty": "medium",
-      "originality_signature": "09-planarity-derivation-signature",
+      "problem": "Derive m<=3n-6 for simple planar graphs.",
+      "originality_signature": "09-planarity-derivation-teaching-remediation",
       "solution_anchor": "sol:09-planarity-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:09-planarity-synthesis",
       "difficulty": "medium",
-      "originality_signature": "09-planarity-synthesis-signature",
+      "problem": "Can a simple planar graph with 6 vertices and 13 edges exist?",
+      "originality_signature": "09-planarity-synthesis-teaching-remediation",
       "solution_anchor": "sol:09-planarity-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:09-planarity-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "09-planarity-error-diagnosis-signature",
+      "problem": "A student applies the bipartite planar bound to K5. Explain the error.",
+      "originality_signature": "09-planarity-error-diagnosis-teaching-remediation",
       "solution_anchor": "sol:09-planarity-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:09-planarity-routine",
       "exercise_anchor": "exr:09-planarity-routine",
-      "solution": "For planarity, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Euler gives f=2-n+m=4."
     },
     {
       "anchor": "sol:09-planarity-conceptual",
       "exercise_anchor": "exr:09-planarity-conceptual",
-      "solution": "For planarity, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Planar means an embedding exists. Plane means a particular embedding is fixed."
     },
     {
       "anchor": "sol:09-planarity-derivation",
       "exercise_anchor": "exr:09-planarity-derivation",
-      "solution": "For planarity, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Each face has length at least 3, so 2m>=3f. Combine with f=2-n+m to get m<=3n-6."
     },
     {
       "anchor": "sol:09-planarity-synthesis",
       "exercise_anchor": "exr:09-planarity-synthesis",
-      "solution": "For planarity, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "No. The bound gives m<=12."
     },
     {
       "anchor": "sol:09-planarity-error-diagnosis",
       "exercise_anchor": "exr:09-planarity-error-diagnosis",
-      "solution": "For planarity, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "K5 is not bipartite, so m<=2n-4 does not apply."
     }
   ]
 }

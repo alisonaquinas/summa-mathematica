@@ -2,7 +2,7 @@
 title: Matching
 status: tested
 sources:
-  - graph-theory-combinatorics-repo-derived §6
+  - graph-theory-combinatorics-repo-derived §1
 kg_deps:
   def:graph-theory-combinatorics-matching: []
   thm:graph-theory-combinatorics-matching-test:
@@ -16,103 +16,77 @@ exports:
 
 ## Question
 
-How should a learner use matching without treating it as a memorized
-formula list?
+How can a matching problem be proved possible or impossible?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection treats this as a pattern-matching topic. Another treats the theorem name as a substitute for hypotheses. A third postpones edge cases until after the answer.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+A teachable solution states the object, the hypotheses, the construction, and the certificate that proves the required conclusion.
 
 ## Main Answer
 
-> [!def] Graph Theory Combinatorics Matching {#def:graph-theory-combinatorics-matching}
-> In this chapter, graph theory combinatorics matching means the structured object or method used to handle Matchings, maximal versus maximum, perfect matching, bipartite matching.
+> [!def] Matching Core Definition {#def:graph-theory-combinatorics-matching}
+> A matching is a set of pairwise disjoint edges. In a bipartite graph with left part X and right part Y, a matching saturates X when every vertex of X is matched.
 
-> [!thm] Graph Theory Combinatorics Matching Test {#thm:graph-theory-combinatorics-matching-test}
-> A solution for matching is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Matching Main Theorem {#thm:graph-theory-combinatorics-matching-test}
+> Hall theorem: a finite bipartite graph has a matching saturating X if and only if |N(S)|>=|S| for every S subset X.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> If S is saturated, its matched partners are distinct vertices in N(S), so Hall is
+> necessary. For sufficiency, induct on |X|. Either all proper nonempty subsets have
+> strict inequality, so one matched pair can be deleted safely, or some subset is tight
+> and the problem splits into that subset and its complement. Induction combines the
+> matchings.
 
 The load-bearing ideas are:
 
-- Matchings
-- maximal versus maximum
-- perfect matching
-- bipartite matching
-- alternating
-- augmenting paths
-- Hall's theorem
-- Konig-style matching-cover duality context
+- Maximal means no edge can be added; maximum means largest size.
+- Augmenting paths increase matching size by flipping edge status.
+- Hall obstruction is a set S with |N(S)|<|S|.
+- Hall must be checked for all subsets, not only vertices.
+- Konig duality compares maximum matching with minimum vertex cover in bipartite graphs.
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Working sequence:
 
-The recommended specification for this chapter is: Matchings, maximal versus maximum, perfect matching, bipartite matching, alternating and augmenting paths, Hall's theorem, and Konig-style matching-cover duality context..
-The material standard is: States hypotheses exactly, especially bipartite assumptions; proves or sketches Hall via obstruction sets or augmenting paths; includes examples with and without perfect matchings; exercises ask for certificates and counterexamples..
+1. matchings.
+1. maximal versus maximum.
+1. perfect matching.
+1. bipartite graphs.
+1. alternating paths.
+1. augmenting paths.
 
-> [!example] Routine construction {#ex:06-matching-routine}
-> **Problem.** Build a small example involving Matchings.
+> [!example] Hall construction {#ex:06-matching-routine}
+> **Problem.** Left vertices a,b,c have N(a)={1,2}, N(b)={2,3}, N(c)={2}. Find a saturating matching.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Vertex c must use 2; then a can use 1 and b can use 3.
 >
-> **Steps.**
+> **Answer.** {a1,b3,c2} saturates the left side.
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** The tight singleton guides the construction.
 
-> [!example] Diagnostic check {#ex:06-matching-diagnostic}
-> **Problem.** Explain how a solution can fail when handling maximal versus maximum.
+> [!example] Hall obstruction {#ex:06-matching-diagnostic}
+> **Problem.** Left vertices a,b,c have N(a)=N(b)={1}, N(c)={2,3}. Why no saturating matching?
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** For S={a,b}, N(S)={1}.
 >
-> **Steps.**
+> **Answer.** |N(S)|=1<2, so Hall fails.
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** The obstruction is a subset, not a bad greedy choice.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Name the exact object and target.
+2. Check the theorem or algorithm hypotheses.
+3. Carry out the count, construction, proof, or obstruction.
+4. Verify that the final certificate proves the requested direction.
+5. Test a small boundary case.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is using a topic label where a certificate is needed. The repair is to state whether the last line proves an equality, construction, upper bound, lower bound, existence statement, or impossibility statement.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+Procedures are useful only after definitions fix the object. Theorem names matter only with their hypotheses. Edge cases are not cosmetic; they often reveal the wrong model.

@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:01-counting-principles-routine",
-    "problem": "Build a small example involving Sum/product rules.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Count length-5 codes over {A,B,C,D} with no repeated letter and first letter not A.",
+    "setup": "First letter has 3 choices; the next positions use the remaining 3, then 2, then 1 letters.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Identify the object and hypotheses.",
+      "Apply the chapter theorem, formula, or construction.",
+      "Verify the certificate against the original question."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "3*3*2*1=18 codes.",
+    "check": "Order matters and repetition is forbidden."
   },
   {
     "id": "ex:01-counting-principles-diagnostic",
-    "problem": "Explain how a solution can fail when handling permutations.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "How many nonnegative triples satisfy a+b+c=8 with a at least 2?",
+    "setup": "Set a=a_prime+2, so a_prime+b+c=6.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Identify the object and hypotheses.",
+      "Apply the chapter theorem, formula, or construction.",
+      "Verify the certificate against the original question."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "binomial(8,2)=28.",
+    "check": "The lower bound is handled before applying stars-and-bars."
   }
 ]

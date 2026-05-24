@@ -2,24 +2,21 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on extremal graphs.
+Teach extremal graphs with definitions, theorem statements, proofs, worked examples, and real exercises.
 
 ## Sequence
 
-- Mantel theorem
-- Turan graphs `T(n
-- r)`
-- Turan theorem
-- extremal number `ex(n
-- F)`
 - forbidden subgraphs
-- bipartite Zarankiewicz/Kovari-Sos-Turan statement-level contrast
-- worked routine example
-- diagnostic example
-- practice with verification
+- extremal number ex(n,F)
+- Mantel theorem
+- complete multipartite construction
+- Turan graph T(n,r)
+- Turan theorem statement
+- exact versus asymptotic bounds
+- Kovari-Sos-Turan context
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can state definitions and hypotheses.
+- The learner can complete a representative computation or proof.
+- The learner can diagnose a near-miss by naming the failed condition.

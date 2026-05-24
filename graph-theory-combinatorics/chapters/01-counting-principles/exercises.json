@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:01-counting-principles-routine",
       "difficulty": "routine",
-      "originality_signature": "01-counting-principles-routine-signature",
+      "problem": "Count 4-letter strings over {a,b,c,d,e} with exactly one repeated letter and three distinct letters total.",
+      "originality_signature": "01-counting-principles-routine-teaching-remediation",
       "solution_anchor": "sol:01-counting-principles-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:01-counting-principles-conceptual",
       "difficulty": "medium",
-      "originality_signature": "01-counting-principles-conceptual-signature",
+      "problem": "Why is binomial(n,k) wrong for passwords using k distinct symbols in sequence?",
+      "originality_signature": "01-counting-principles-conceptual-teaching-remediation",
       "solution_anchor": "sol:01-counting-principles-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:01-counting-principles-derivation",
       "difficulty": "medium",
-      "originality_signature": "01-counting-principles-derivation-signature",
+      "problem": "Prove k*binomial(n,k)=n*binomial(n-1,k-1).",
+      "originality_signature": "01-counting-principles-derivation-teaching-remediation",
       "solution_anchor": "sol:01-counting-principles-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:01-counting-principles-synthesis",
       "difficulty": "medium",
-      "originality_signature": "01-counting-principles-synthesis-signature",
+      "problem": "Count subsets of {1,...,10} that contain 1 or 2 but not both 9 and 10.",
+      "originality_signature": "01-counting-principles-synthesis-teaching-remediation",
       "solution_anchor": "sol:01-counting-principles-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:01-counting-principles-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "01-counting-principles-error-diagnosis-signature",
+      "problem": "A solution counts positive solutions to x+y+z=12 as binomial(14,2). Correct it.",
+      "originality_signature": "01-counting-principles-error-diagnosis-teaching-remediation",
       "solution_anchor": "sol:01-counting-principles-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:01-counting-principles-routine",
       "exercise_anchor": "exr:01-counting-principles-routine",
-      "solution": "For counting principles, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Choose the repeated letter in 5 ways, the other two letters in binomial(4,2) ways, the repeated positions in binomial(4,2) ways, and order the remaining two letters in 2 ways. Total 360."
     },
     {
       "anchor": "sol:01-counting-principles-conceptual",
       "exercise_anchor": "exr:01-counting-principles-conceptual",
-      "solution": "For counting principles, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "binomial(n,k) forgets order. The password count is n(n-1)...(n-k+1)."
     },
     {
       "anchor": "sol:01-counting-principles-derivation",
       "exercise_anchor": "exr:01-counting-principles-derivation",
-      "solution": "For counting principles, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Count pairs (S,s), where S is a k-subset of an n-set and s is in S, in two ways."
     },
     {
       "anchor": "sol:01-counting-principles-synthesis",
       "exercise_anchor": "exr:01-counting-principles-synthesis",
-      "solution": "For counting principles, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Subsets containing 1 or 2: 2^10-2^8=768. Those also containing 9 and 10: 2^8-2^6=192. Answer 576."
     },
     {
       "anchor": "sol:01-counting-principles-error-diagnosis",
       "exercise_anchor": "exr:01-counting-principles-error-diagnosis",
-      "solution": "For counting principles, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "That counts nonnegative solutions. Set x=x_prime+1, y=y_prime+1, z=z_prime+1. Then x_prime+y_prime+z_prime=9, so answer binomial(11,2)=55."
     }
   ]
 }

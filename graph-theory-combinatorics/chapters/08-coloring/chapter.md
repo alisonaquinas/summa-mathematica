@@ -2,7 +2,7 @@
 title: Coloring
 status: tested
 sources:
-  - graph-theory-combinatorics-repo-derived §8
+  - graph-theory-combinatorics-repo-derived §1
 kg_deps:
   def:graph-theory-combinatorics-coloring: []
   thm:graph-theory-combinatorics-coloring-test:
@@ -16,103 +16,76 @@ exports:
 
 ## Question
 
-How should a learner use coloring without treating it as a memorized
-formula list?
+How can colorability be proved instead of guessed?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection treats this as a pattern-matching topic. Another treats the theorem name as a substitute for hypotheses. A third postpones edge cases until after the answer.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+A teachable solution states the object, the hypotheses, the construction, and the certificate that proves the required conclusion.
 
 ## Main Answer
 
-> [!def] Graph Theory Combinatorics Coloring {#def:graph-theory-combinatorics-coloring}
-> In this chapter, graph theory combinatorics coloring means the structured object or method used to handle Vertex coloring, chromatic number, greedy coloring, degree bounds.
+> [!def] Coloring Core Definition {#def:graph-theory-combinatorics-coloring}
+> A proper vertex coloring assigns colors so adjacent vertices receive different colors. The chromatic number chi(G) is the minimum number of colors in a proper coloring.
 
-> [!thm] Graph Theory Combinatorics Coloring Test {#thm:graph-theory-combinatorics-coloring-test}
-> A solution for coloring is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Coloring Main Theorem {#thm:graph-theory-combinatorics-coloring-test}
+> A graph is bipartite if and only if it has no odd cycle.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> In a bipartite graph every cycle alternates between parts, so cycles are even.
+> Conversely, if no odd cycle exists, color each component by parity of distance from a
+> root. An edge within one parity class would form an odd cycle, so the coloring is
+> bipartite.
 
 The load-bearing ideas are:
 
-- Vertex coloring
-- chromatic number
-- greedy coloring
-- degree bounds
-- bipartite 2-coloring
-- chromatic polynomial introduction
-- Brooks/Vizing statement-level context
-- edge-coloring distinction
+- A k-coloring proves chi(G)<=k.
+- A k-clique proves chi(G)>=k.
+- Greedy coloring gives at most Delta+1 colors.
+- Odd cycles are exactly the obstruction to bipartiteness.
+- For a tree on n vertices, P_T(k)=k(k-1)^(n-1).
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Working sequence:
 
-The recommended specification for this chapter is: Vertex coloring, chromatic number, greedy coloring and degree bounds, bipartite 2-coloring, chromatic polynomial introduction, Brooks/Vizing statement-level context, and edge-coloring distinction..
-The material standard is: Computes chromatic numbers for standard families; proves greedy upper bound and bipartite iff no odd cycle; includes examples where greedy is nonoptimal; separates vertex and edge coloring..
+1. proper vertex coloring.
+1. chromatic number.
+1. greedy coloring.
+1. bipartite coloring.
+1. odd cycles.
+1. chromatic polynomial examples.
 
-> [!example] Routine construction {#ex:08-coloring-routine}
-> **Problem.** Build a small example involving Vertex coloring.
+> [!example] Odd cycle color count {#ex:08-coloring-routine}
+> **Problem.** Compute chi(C5).
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** C5 is odd, so it is not bipartite and needs at least 3 colors. A coloring 1,2,1,2,3 works.
 >
-> **Steps.**
+> **Answer.** chi(C5)=3.
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** Upper and lower certificates match.
 
-> [!example] Diagnostic check {#ex:08-coloring-diagnostic}
-> **Problem.** Explain how a solution can fail when handling chromatic number.
+> [!example] Greedy direction {#ex:08-coloring-diagnostic}
+> **Problem.** A greedy order uses 4 colors on a graph with maximum degree 3. Does that prove chi=4?
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** No. It proves only that this greedy run used 4 colors.
 >
-> **Steps.**
+> **Answer.** A lower-bound certificate is still needed.
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Algorithm output has a logical direction.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Name the exact object and target.
+2. Check the theorem or algorithm hypotheses.
+3. Carry out the count, construction, proof, or obstruction.
+4. Verify that the final certificate proves the requested direction.
+5. Test a small boundary case.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is using a topic label where a certificate is needed. The repair is to state whether the last line proves an equality, construction, upper bound, lower bound, existence statement, or impossibility statement.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+Procedures are useful only after definitions fix the object. Theorem names matter only with their hypotheses. Edge cases are not cosmetic; they often reveal the wrong model.

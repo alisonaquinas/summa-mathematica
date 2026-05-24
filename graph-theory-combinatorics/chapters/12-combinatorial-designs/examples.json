@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:12-combinatorial-designs-routine",
-    "problem": "Build a small example involving Block designs.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Check v=7,k=3,lambda=1 for the Fano plane.",
+    "setup": "r(k-1)=lambda(v-1) gives 2r=6, so r=3. Then 3b=7*3.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Identify the object and hypotheses.",
+      "Apply the chapter theorem, formula, or construction.",
+      "Verify the certificate against the original question."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "b=7 and r=3.",
+    "check": "The known Fano plane matches the equations."
   },
   {
     "id": "ex:12-combinatorial-designs-diagnostic",
-    "problem": "Explain how a solution can fail when handling incidence structures.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Can a 2-(6,3,1) design exist?",
+    "setup": "2r=5 from r(k-1)=lambda(v-1).",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Identify the object and hypotheses.",
+      "Apply the chapter theorem, formula, or construction.",
+      "Verify the certificate against the original question."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "No, since r is not an integer.",
+    "check": "Parameter arithmetic can rule out designs."
   }
 ]

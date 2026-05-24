@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:13-algebraic-combinatorics-routine",
-    "problem": "Build a small example involving Incidence.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Write A1 for path P3.",
+    "setup": "With vertices 1-2-3, row sums are 1,2,1.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Identify the object and hypotheses.",
+      "Apply the chapter theorem, formula, or construction.",
+      "Verify the certificate against the original question."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "A1=(1,2,1), the degree vector.",
+    "check": "P3 is not regular, so this is not a scalar multiple of 1."
   },
   {
     "id": "ex:13-algebraic-combinatorics-diagnostic",
-    "problem": "Explain how a solution can fail when handling adjacency matrices.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "A student says every graph has its degree as an eigenvalue. What failed?",
+    "setup": "Nonregular graphs have no single degree.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Identify the object and hypotheses.",
+      "Apply the chapter theorem, formula, or construction.",
+      "Verify the certificate against the original question."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "The theorem requires regularity.",
+    "check": "A1 must be a scalar multiple of 1."
   }
 ]

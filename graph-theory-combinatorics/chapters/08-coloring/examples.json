@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:08-coloring-routine",
-    "problem": "Build a small example involving Vertex coloring.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Compute chi(C5).",
+    "setup": "C5 is odd, so it is not bipartite and needs at least 3 colors. A coloring 1,2,1,2,3 works.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Identify the object and hypotheses.",
+      "Apply the chapter theorem, formula, or construction.",
+      "Verify the certificate against the original question."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "chi(C5)=3.",
+    "check": "Upper and lower certificates match."
   },
   {
     "id": "ex:08-coloring-diagnostic",
-    "problem": "Explain how a solution can fail when handling chromatic number.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "A greedy order uses 4 colors on a graph with maximum degree 3. Does that prove chi=4?",
+    "setup": "No. It proves only that this greedy run used 4 colors.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Identify the object and hypotheses.",
+      "Apply the chapter theorem, formula, or construction.",
+      "Verify the certificate against the original question."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "A lower-bound certificate is still needed.",
+    "check": "Algorithm output has a logical direction."
   }
 ]

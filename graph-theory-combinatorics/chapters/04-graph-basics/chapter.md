@@ -2,7 +2,7 @@
 title: Graph Basics
 status: tested
 sources:
-  - graph-theory-combinatorics-repo-derived §4
+  - graph-theory-combinatorics-repo-derived §1
 kg_deps:
   def:graph-theory-combinatorics-graph-basics: []
   thm:graph-theory-combinatorics-graph-basics-test:
@@ -16,103 +16,75 @@ exports:
 
 ## Question
 
-How should a learner use graph basics without treating it as a memorized
-formula list?
+What data must be fixed before graph statements become meaningful?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection treats this as a pattern-matching topic. Another treats the theorem name as a substitute for hypotheses. A third postpones edge cases until after the answer.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+A teachable solution states the object, the hypotheses, the construction, and the certificate that proves the required conclusion.
 
 ## Main Answer
 
-> [!def] Graph Theory Combinatorics Graph Basics {#def:graph-theory-combinatorics-graph-basics}
-> In this chapter, graph theory combinatorics graph basics means the structured object or method used to handle Simple graphs, multigraphs, digraphs, vertices/edges.
+> [!def] Graph Basics Core Definition {#def:graph-theory-combinatorics-graph-basics}
+> A simple graph G=(V,E) has vertices V and edges E, where each edge is a two-element subset of V. Degree counts incident edges. Walks may repeat; paths do not repeat vertices.
 
-> [!thm] Graph Theory Combinatorics Graph Basics Test {#thm:graph-theory-combinatorics-graph-basics-test}
-> A solution for graph basics is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Graph Basics Main Theorem {#thm:graph-theory-combinatorics-graph-basics-test}
+> Handshaking lemma: sum_v deg(v)=2|E|. Therefore every finite graph has an even number of odd-degree vertices.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Count incidences (v,e). By vertices this is sum_v deg(v). By edges it is 2|E|, since
+> each edge has two endpoints. An even total degree sum forces an even number of odd
+> summands.
 
 The load-bearing ideas are:
 
-- Simple graphs
-- multigraphs
-- digraphs
-- vertices/edges
-- degree
-- handshaking lemma
-- subgraphs
-- walks/trails/paths/cycles
+- K_n has binomial(n,2) edges.
+- C_n has all degrees 2; P_n has two endpoints of degree 1.
+- Components are maximal connected subgraphs.
+- Isomorphism preserves adjacency, degrees, components, and cycle structure.
+- Bipartite graphs split vertices so every edge crosses the split.
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Working sequence:
 
-The recommended specification for this chapter is: Simple graphs, multigraphs, digraphs, vertices/edges, degree, handshaking lemma, subgraphs, walks/trails/paths/cycles, connected components, graph isomorphism, and standard graph families..
-The material standard is: Gives precise definitions and notation; proves handshaking lemma; uses canonical examples such as complete, bipartite, cycle, path, and wheel graphs; includes invariant-based isomorphism checks..
+1. simple graphs and multigraph boundary.
+1. vertices and edges.
+1. degree.
+1. walks trails paths cycles.
+1. subgraphs.
+1. connected components.
 
-> [!example] Routine construction {#ex:04-graph-basics-routine}
-> **Problem.** Build a small example involving Simple graphs.
+> [!example] Degree sequence {#ex:04-graph-basics-routine}
+> **Problem.** A graph has degree sequence 3,3,2,2,2,0. How many edges does it have?
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** The degree sum is 12.
 >
-> **Steps.**
+> **Answer.** The graph has 6 edges, and the degree-0 vertex is an isolated component.
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** Handshaking gives edges but not full structure.
 
-> [!example] Diagnostic check {#ex:04-graph-basics-diagnostic}
-> **Problem.** Explain how a solution can fail when handling multigraphs.
+> [!example] Invariant not complete {#ex:04-graph-basics-diagnostic}
+> **Problem.** Two graphs have degree sequence 2,2,2,2,2,2. Must they be isomorphic?
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** No: C6 and two disjoint triangles have that sequence.
 >
-> **Steps.**
+> **Answer.** They differ by number of connected components.
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Degree sequence is useful but incomplete.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Name the exact object and target.
+2. Check the theorem or algorithm hypotheses.
+3. Carry out the count, construction, proof, or obstruction.
+4. Verify that the final certificate proves the requested direction.
+5. Test a small boundary case.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is using a topic label where a certificate is needed. The repair is to state whether the last line proves an equality, construction, upper bound, lower bound, existence statement, or impossibility statement.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+Procedures are useful only after definitions fix the object. Theorem names matter only with their hypotheses. Edge cases are not cosmetic; they often reveal the wrong model.

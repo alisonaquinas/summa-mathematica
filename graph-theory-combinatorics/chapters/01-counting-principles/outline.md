@@ -2,24 +2,21 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on counting principles.
+Teach counting principles with definitions, theorem statements, proofs, worked examples, and real exercises.
 
 ## Sequence
 
-- Sum/product rules
-- permutations
-- combinations
-- order versus repetition
-- stars-
-- -bars
+- counted objects before formulas
+- sum and product rules
+- permutations and combinations
+- order/repetition diagnostics
+- stars-and-bars
 - complementary counting
 - inclusion-exclusion
-- worked routine example
-- diagnostic example
-- practice with verification
+- bijection and double counting
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can state definitions and hypotheses.
+- The learner can complete a representative computation or proof.
+- The learner can diagnose a near-miss by naming the failed condition.

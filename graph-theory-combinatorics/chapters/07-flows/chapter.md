@@ -2,7 +2,7 @@
 title: Flows
 status: tested
 sources:
-  - graph-theory-combinatorics-repo-derived §7
+  - graph-theory-combinatorics-repo-derived §1
 kg_deps:
   def:graph-theory-combinatorics-flows: []
   thm:graph-theory-combinatorics-flows-test:
@@ -16,103 +16,76 @@ exports:
 
 ## Question
 
-How should a learner use flows without treating it as a memorized
-formula list?
+How does a flow computation certify optimality?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection treats this as a pattern-matching topic. Another treats the theorem name as a substitute for hypotheses. A third postpones edge cases until after the answer.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+A teachable solution states the object, the hypotheses, the construction, and the certificate that proves the required conclusion.
 
 ## Main Answer
 
-> [!def] Graph Theory Combinatorics Flows {#def:graph-theory-combinatorics-flows}
-> In this chapter, graph theory combinatorics flows means the structured object or method used to handle Flow networks, capacity, feasible flow, value.
+> [!def] Flows Core Definition {#def:graph-theory-combinatorics-flows}
+> A flow network has source s, sink t, directed capacities, feasible flows satisfying capacity and conservation, and a residual graph showing unused or cancelable capacity.
 
-> [!thm] Graph Theory Combinatorics Flows Test {#thm:graph-theory-combinatorics-flows-test}
-> A solution for flows is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Flows Main Theorem {#thm:graph-theory-combinatorics-flows-test}
+> Max-flow min-cut theorem: the maximum s-t flow value equals the minimum s-t cut capacity.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Weak duality says every flow value is at most every cut capacity. After augmenting
+> until no residual s-t path exists, let S be residually reachable from s. Edges from S
+> to T are saturated and edges from T to S carry zero flow, so the flow value equals
+> c(S,T). Equality with a cut proves optimality.
 
 The load-bearing ideas are:
 
-- Flow networks
-- capacity
-- feasible flow
-- value
-- residual graph
-- augmenting paths
-- cuts
-- max-flow min-cut theorem
+- Capacity constraints are 0<=f(e)<=c(e).
+- Conservation holds at every internal vertex.
+- Residual backward edges represent canceling existing flow.
+- Augmenting paths increase flow by the bottleneck residual capacity.
+- Bipartite matching reduces to unit-capacity flow.
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Working sequence:
 
-The recommended specification for this chapter is: Flow networks, capacity, feasible flow, value, residual graph, augmenting paths, cuts, max-flow min-cut theorem, and matching as a flow application..
-The material standard is: Defines flows and cuts formally; proves weak duality and states/proves max-flow min-cut at appropriate depth; includes one worked augmenting-path computation; connects bipartite matching to flow without making algorithms primary..
+1. flow networks.
+1. capacity constraints.
+1. conservation.
+1. flow value.
+1. cuts.
+1. residual graph.
 
-> [!example] Routine construction {#ex:07-flows-routine}
-> **Problem.** Build a small example involving Flow networks.
+> [!example] Cut certificate {#ex:07-flows-routine}
+> **Problem.** Edges are s->a cap 3, s->b cap 2, a->t cap 2, b->t cap 3, a->b cap 1. Find a max flow.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Send 2 on s-a-t, 2 on s-b-t, and 1 on s-a-b-t.
 >
-> **Steps.**
+> **Answer.** Flow value is 5; cut {s} has capacity 5.
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** Flow equals cut capacity, so it is maximum.
 
-> [!example] Diagnostic check {#ex:07-flows-diagnostic}
-> **Problem.** Explain how a solution can fail when handling capacity.
+> [!example] Saturated path trap {#ex:07-flows-diagnostic}
+> **Problem.** Why does one saturated path not prove a flow maximum?
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Other residual paths, possibly using backward edges, may remain.
 >
-> **Steps.**
+> **Answer.** Optimality requires no residual s-t path or a matching cut.
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Local saturation is not a global certificate.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Name the exact object and target.
+2. Check the theorem or algorithm hypotheses.
+3. Carry out the count, construction, proof, or obstruction.
+4. Verify that the final certificate proves the requested direction.
+5. Test a small boundary case.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is using a topic label where a certificate is needed. The repair is to state whether the last line proves an equality, construction, upper bound, lower bound, existence statement, or impossibility statement.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+Procedures are useful only after definitions fix the object. Theorem names matter only with their hypotheses. Edge cases are not cosmetic; they often reveal the wrong model.

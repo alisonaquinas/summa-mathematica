@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:06-matching-routine",
-    "problem": "Build a small example involving Matchings.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Left vertices a,b,c have N(a)={1,2}, N(b)={2,3}, N(c)={2}. Find a saturating matching.",
+    "setup": "Vertex c must use 2; then a can use 1 and b can use 3.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Identify the object and hypotheses.",
+      "Apply the chapter theorem, formula, or construction.",
+      "Verify the certificate against the original question."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "{a1,b3,c2} saturates the left side.",
+    "check": "The tight singleton guides the construction."
   },
   {
     "id": "ex:06-matching-diagnostic",
-    "problem": "Explain how a solution can fail when handling maximal versus maximum.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Left vertices a,b,c have N(a)=N(b)={1}, N(c)={2,3}. Why no saturating matching?",
+    "setup": "For S={a,b}, N(S)={1}.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Identify the object and hypotheses.",
+      "Apply the chapter theorem, formula, or construction.",
+      "Verify the certificate against the original question."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "|N(S)|=1<2, so Hall fails.",
+    "check": "The obstruction is a subset, not a bad greedy choice."
   }
 ]

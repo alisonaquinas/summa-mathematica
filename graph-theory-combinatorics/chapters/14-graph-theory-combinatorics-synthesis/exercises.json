@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:14-graph-theory-combinatorics-synthesis-routine",
       "difficulty": "routine",
-      "originality_signature": "14-graph-theory-combinatorics-synthesis-routine-signature",
+      "problem": "Pick a method to count nonnegative solutions to x1+x2+x3+x4=20.",
+      "originality_signature": "14-graph-theory-combinatorics-synthesis-routine-teaching-remediation",
       "solution_anchor": "sol:14-graph-theory-combinatorics-synthesis-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:14-graph-theory-combinatorics-synthesis-conceptual",
       "difficulty": "medium",
-      "originality_signature": "14-graph-theory-combinatorics-synthesis-conceptual-signature",
+      "problem": "Which certificate proves a bipartite matching is maximum?",
+      "originality_signature": "14-graph-theory-combinatorics-synthesis-conceptual-teaching-remediation",
       "solution_anchor": "sol:14-graph-theory-combinatorics-synthesis-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:14-graph-theory-combinatorics-synthesis-derivation",
       "difficulty": "medium",
-      "originality_signature": "14-graph-theory-combinatorics-synthesis-derivation-signature",
+      "problem": "Explain how a recurrence and generating function solve the same tiling count.",
+      "originality_signature": "14-graph-theory-combinatorics-synthesis-derivation-teaching-remediation",
       "solution_anchor": "sol:14-graph-theory-combinatorics-synthesis-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:14-graph-theory-combinatorics-synthesis-synthesis",
       "difficulty": "medium",
-      "originality_signature": "14-graph-theory-combinatorics-synthesis-synthesis-signature",
+      "problem": "For a 2-(7,3,1) design, a coloring problem, and a triangle-free edge maximum, name the methods.",
+      "originality_signature": "14-graph-theory-combinatorics-synthesis-synthesis-teaching-remediation",
       "solution_anchor": "sol:14-graph-theory-combinatorics-synthesis-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:14-graph-theory-combinatorics-synthesis-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "14-graph-theory-combinatorics-synthesis-error-diagnosis-signature",
+      "problem": "A probabilistic proof gives positive expected size after alteration. Does it give an efficient algorithm?",
+      "originality_signature": "14-graph-theory-combinatorics-synthesis-error-diagnosis-teaching-remediation",
       "solution_anchor": "sol:14-graph-theory-combinatorics-synthesis-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:14-graph-theory-combinatorics-synthesis-routine",
       "exercise_anchor": "exr:14-graph-theory-combinatorics-synthesis-routine",
-      "solution": "For graph theory combinatorics synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use stars-and-bars or OGF (1-x)^(-4). The answer is binomial(23,3)."
     },
     {
       "anchor": "sol:14-graph-theory-combinatorics-synthesis-conceptual",
       "exercise_anchor": "exr:14-graph-theory-combinatorics-synthesis-conceptual",
-      "solution": "For graph theory combinatorics synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "A matching and a vertex cover of the same size, or a flow and cut of the same value."
     },
     {
       "anchor": "sol:14-graph-theory-combinatorics-synthesis-derivation",
       "exercise_anchor": "exr:14-graph-theory-combinatorics-synthesis-derivation",
-      "solution": "For graph theory combinatorics synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "A last-piece decomposition gives the recurrence. Summing after multiplying by x^n gives an algebraic equation for the generating function."
     },
     {
       "anchor": "sol:14-graph-theory-combinatorics-synthesis-synthesis",
       "exercise_anchor": "exr:14-graph-theory-combinatorics-synthesis-synthesis",
-      "solution": "For graph theory combinatorics synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use design parameter/incidence checks; coloring upper/lower certificates; and Mantel/Turan extremal reasoning."
     },
     {
       "anchor": "sol:14-graph-theory-combinatorics-synthesis-error-diagnosis",
       "exercise_anchor": "exr:14-graph-theory-combinatorics-synthesis-error-diagnosis",
-      "solution": "For graph theory combinatorics synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "No. It proves existence unless extra derandomization or constructive search is supplied."
     }
   ]
 }

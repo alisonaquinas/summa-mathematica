@@ -2,7 +2,7 @@
 title: Planarity
 status: tested
 sources:
-  - graph-theory-combinatorics-repo-derived §9
+  - graph-theory-combinatorics-repo-derived §1
 kg_deps:
   def:graph-theory-combinatorics-planarity: []
   thm:graph-theory-combinatorics-planarity-test:
@@ -16,103 +16,75 @@ exports:
 
 ## Question
 
-How should a learner use planarity without treating it as a memorized
-formula list?
+How can a drawing be turned into a proof of planarity or nonplanarity?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection treats this as a pattern-matching topic. Another treats the theorem name as a substitute for hypotheses. A third postpones edge cases until after the answer.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+A teachable solution states the object, the hypotheses, the construction, and the certificate that proves the required conclusion.
 
 ## Main Answer
 
-> [!def] Graph Theory Combinatorics Planarity {#def:graph-theory-combinatorics-planarity}
-> In this chapter, graph theory combinatorics planarity means the structured object or method used to handle Plane versus planar graphs, embeddings, faces, Euler formula.
+> [!def] Planarity Core Definition {#def:graph-theory-combinatorics-planarity}
+> A graph is planar if it has a crossing-free drawing. A plane graph is a fixed embedding, whose complementary regions are faces.
 
-> [!thm] Graph Theory Combinatorics Planarity Test {#thm:graph-theory-combinatorics-planarity-test}
-> A solution for planarity is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Planarity Main Theorem {#thm:graph-theory-combinatorics-planarity-test}
+> Euler formula: every connected plane graph has n-m+f=2. Consequently simple planar graphs satisfy m<=3n-6, and simple bipartite planar graphs satisfy m<=2n-4.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> If the graph is a tree, m=n-1 and f=1. If there is a cycle, delete one cycle edge;
+> connectedness remains while m and f both decrease by 1. Repeating reaches a tree, so
+> n-m+f stays 2. Face-length bounds give the edge inequalities.
 
 The load-bearing ideas are:
 
-- Plane versus planar graphs
-- embeddings
-- faces
-- Euler formula
-- planar graph edge bounds
-- nonplanarity of `K5`
-- `K3
-- Kuratowski statement-level context
+- Planar means some embedding exists; plane means one is fixed.
+- Every connected plane graph satisfies n-m+f=2.
+- Simple planar graphs have m<=3n-6 for n>=3.
+- Simple bipartite planar graphs have m<=2n-4.
+- K5 and K3,3 are standard nonplanar obstructions.
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Working sequence:
 
-The recommended specification for this chapter is: Plane versus planar graphs, embeddings, faces, Euler formula, planar graph edge bounds, nonplanarity of `K5` and `K3,3`, Kuratowski statement-level context, and dual graphs optional..
-The material standard is: Proves Euler formula for connected planar graphs; derives `m <= 3n - 6` and bipartite planar bound; uses `K5`/`K3,3` as obstruction examples; exercises require both embeddings and nonplanarity proofs..
+1. planar versus plane graph.
+1. embeddings.
+1. faces.
+1. Euler formula.
+1. edge bound m<=3n-6.
+1. bipartite planar bound.
 
-> [!example] Routine construction {#ex:09-planarity-routine}
-> **Problem.** Build a small example involving Plane versus planar graphs.
+> [!example] K3,3 obstruction {#ex:09-planarity-routine}
+> **Problem.** Use Euler bounds to prove K3,3 is nonplanar.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** K3,3 is bipartite with n=6 and m=9.
 >
-> **Steps.**
+> **Answer.** Bipartite planar graphs have m<=2n-4=8, contradiction.
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** The bipartite bound is the right one.
 
-> [!example] Diagnostic check {#ex:09-planarity-diagnostic}
-> **Problem.** Explain how a solution can fail when handling embeddings.
+> [!example] Bad drawing trap {#ex:09-planarity-diagnostic}
+> **Problem.** Does a drawing with crossings prove nonplanarity?
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** No. Planarity asks whether some crossing-free drawing exists.
 >
-> **Steps.**
+> **Answer.** Need an invariant obstruction or a proof no embedding exists.
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** A messy drawing is not a theorem.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Name the exact object and target.
+2. Check the theorem or algorithm hypotheses.
+3. Carry out the count, construction, proof, or obstruction.
+4. Verify that the final certificate proves the requested direction.
+5. Test a small boundary case.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is using a topic label where a certificate is needed. The repair is to state whether the last line proves an equality, construction, upper bound, lower bound, existence statement, or impossibility statement.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+Procedures are useful only after definitions fix the object. Theorem names matter only with their hypotheses. Edge cases are not cosmetic; they often reveal the wrong model.

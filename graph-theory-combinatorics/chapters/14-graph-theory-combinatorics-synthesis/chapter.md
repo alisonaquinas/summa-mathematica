@@ -2,7 +2,7 @@
 title: Graph Theory Combinatorics Synthesis
 status: tested
 sources:
-  - graph-theory-combinatorics-repo-derived §14
+  - graph-theory-combinatorics-repo-derived §1
 kg_deps:
   def:graph-theory-combinatorics-graph-theory-combinatorics-synthesis: []
   thm:graph-theory-combinatorics-graph-theory-combinatorics-synthesis-test:
@@ -16,103 +16,76 @@ exports:
 
 ## Question
 
-How should a learner use graph theory combinatorics synthesis without treating it as a memorized
-formula list?
+How should a student choose among counting, graph, extremal, probabilistic, and algebraic methods?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection treats this as a pattern-matching topic. Another treats the theorem name as a substitute for hypotheses. A third postpones edge cases until after the answer.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+A teachable solution states the object, the hypotheses, the construction, and the certificate that proves the required conclusion.
 
 ## Main Answer
 
-> [!def] Graph Theory Combinatorics Graph Theory Combinatorics Synthesis {#def:graph-theory-combinatorics-graph-theory-combinatorics-synthesis}
-> In this chapter, graph theory combinatorics graph theory combinatorics synthesis means the structured object or method used to handle Method selection across counting, generating functions, recurrence, graph structure.
+> [!def] Graph Theory Combinatorics Synthesis Core Definition {#def:graph-theory-combinatorics-graph-theory-combinatorics-synthesis}
+> A method-selection certificate states the object, target, obstruction or invariant, and answer type: exact count, construction, upper bound, lower bound, algorithm, existence, or nonexistence.
 
-> [!thm] Graph Theory Combinatorics Graph Theory Combinatorics Synthesis Test {#thm:graph-theory-combinatorics-graph-theory-combinatorics-synthesis-test}
-> A solution for graph theory combinatorics synthesis is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Graph Theory Combinatorics Synthesis Main Theorem {#thm:graph-theory-combinatorics-graph-theory-combinatorics-synthesis-test}
+> A solution is reliable when its final certificate has the same logical direction as the question. Exact optimality needs matching lower and upper certificates.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> A construction proves existence or a lower bound, not optimality. An obstruction
+> proves impossibility or an upper bound, not existence. Exact answers need both
+> directions or a bijective equality. Matching the certificate direction prevents false
+> conclusions.
 
 The load-bearing ideas are:
 
-- Method selection across counting
-- generating functions
-- recurrence
-- graph structure
-- matching/flow
-- coloring/planarity
-- extremal
-- probabilistic
+- Exact enumeration suggests direct counts, bijections, recurrences, or generating functions.
+- Feasibility suggests matching, flow, coloring, planarity, or design certificates.
+- Optimal graph thresholds suggest extremal constructions plus upper bounds.
+- Existence without construction suggests probabilistic method.
+- Algebraic encodings help when matrices, spectra, or poset sums expose invariants.
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Working sequence:
 
-The recommended specification for this chapter is: Method selection across counting, generating functions, recurrence, graph structure, matching/flow, coloring/planarity, extremal, probabilistic, design, and algebraic methods..
-The material standard is: Provides an integrated decision table or route map; includes multi-method problems with crosslinks; requires proof/construction/counterexample deliverables; final exercises force students to justify method choice, not merely compute..
+1. method selection.
+1. counting versus structure.
+1. generating functions versus recurrences.
+1. matching versus flow.
+1. coloring versus planarity.
+1. extremal versus probabilistic method.
 
-> [!example] Routine construction {#ex:14-graph-theory-combinatorics-synthesis-routine}
-> **Problem.** Build a small example involving Method selection across counting.
+> [!example] Method choice {#ex:14-graph-theory-combinatorics-synthesis-routine}
+> **Problem.** Choose a method to prove every 10-vertex graph with 26 edges has a triangle.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** This is a forbidden-subgraph threshold question.
 >
-> **Steps.**
+> **Answer.** Use Mantel: triangle-free graphs have at most 25 edges.
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** Extremal upper bound is the right certificate.
 
-> [!example] Diagnostic check {#ex:14-graph-theory-combinatorics-synthesis-diagnostic}
-> **Problem.** Explain how a solution can fail when handling generating functions.
+> [!example] Certificate direction {#ex:14-graph-theory-combinatorics-synthesis-diagnostic}
+> **Problem.** A student finds a 3-coloring and concludes chi(G)=3. What is missing?
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** The coloring proves chi(G)<=3.
 >
-> **Steps.**
+> **Answer.** Need a lower bound such as a triangle or odd cycle.
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Upper and lower certificates must match.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Name the exact object and target.
+2. Check the theorem or algorithm hypotheses.
+3. Carry out the count, construction, proof, or obstruction.
+4. Verify that the final certificate proves the requested direction.
+5. Test a small boundary case.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is using a topic label where a certificate is needed. The repair is to state whether the last line proves an equality, construction, upper bound, lower bound, existence statement, or impossibility statement.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+Procedures are useful only after definitions fix the object. Theorem names matter only with their hypotheses. Edge cases are not cosmetic; they often reveal the wrong model.

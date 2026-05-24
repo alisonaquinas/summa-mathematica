@@ -2,22 +2,20 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on generating functions.
+Teach generating functions with definitions, theorem statements, proofs, worked examples, and real exercises.
 
 ## Sequence
 
-- Ordinary
+- formal power series
+- ordinary generating functions
 - exponential generating functions
 - coefficient extraction
-- algebra of formal power series
-- rational generating functions
-- exponential formula at intro level
-- worked routine example
-- diagnostic example
-- practice with verification
+- rational OGFs
+- products as choices
+- recurrences from equations
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can state definitions and hypotheses.
+- The learner can complete a representative computation or proof.
+- The learner can diagnose a near-miss by naming the failed condition.

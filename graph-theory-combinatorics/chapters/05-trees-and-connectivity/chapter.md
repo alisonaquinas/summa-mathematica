@@ -2,7 +2,7 @@
 title: Trees And Connectivity
 status: tested
 sources:
-  - graph-theory-combinatorics-repo-derived §5
+  - graph-theory-combinatorics-repo-derived §1
 kg_deps:
   def:graph-theory-combinatorics-trees-and-connectivity: []
   thm:graph-theory-combinatorics-trees-and-connectivity-test:
@@ -16,103 +16,76 @@ exports:
 
 ## Question
 
-How should a learner use trees and connectivity without treating it as a memorized
-formula list?
+Why do trees serve as the basic certificate for connectedness without cycles?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection treats this as a pattern-matching topic. Another treats the theorem name as a substitute for hypotheses. A third postpones edge cases until after the answer.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+A teachable solution states the object, the hypotheses, the construction, and the certificate that proves the required conclusion.
 
 ## Main Answer
 
-> [!def] Graph Theory Combinatorics Trees And Connectivity {#def:graph-theory-combinatorics-trees-and-connectivity}
-> In this chapter, graph theory combinatorics trees and connectivity means the structured object or method used to handle Trees, forests, equivalent tree characterizations, leaves.
+> [!def] Trees And Connectivity Core Definition {#def:graph-theory-combinatorics-trees-and-connectivity}
+> A tree is a connected acyclic graph. A forest is acyclic. A bridge is an edge whose deletion increases the number of components; a cut vertex does the same for vertices.
 
-> [!thm] Graph Theory Combinatorics Trees And Connectivity Test {#thm:graph-theory-combinatorics-trees-and-connectivity-test}
-> A solution for trees and connectivity is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Trees And Connectivity Main Theorem {#thm:graph-theory-combinatorics-trees-and-connectivity-test}
+> For a finite graph T with n vertices, these are equivalent: T is a tree; T is connected with n-1 edges; T is acyclic with n-1 edges; every two vertices have a unique path.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> A nontrivial tree has a leaf. Removing a leaf and inducting gives n-1 edges.
+> Connectedness plus n-1 edges leaves no cycle, since deleting a cycle edge would
+> preserve connectedness with too few edges. Unique paths are exactly connectedness
+> without cycles.
 
 The load-bearing ideas are:
 
-- Trees
-- forests
-- equivalent tree characterizations
-- leaves
-- spanning trees
-- bridges
-- cut vertices
-- connectivity
+- Every nontrivial tree has at least two leaves.
+- Every connected graph contains a spanning tree.
+- In a tree, every edge is a bridge.
+- Cycle edges are not bridges.
+- Connectivity certificates must specify vertex or edge deletion.
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Working sequence:
 
-The recommended specification for this chapter is: Trees, forests, equivalent tree characterizations, leaves, spanning trees, bridges, cut vertices, connectivity, Eulerian/Hamiltonian posture, and traversal only as support..
-The material standard is: Proves core tree equivalences; connects bridges/cuts to connectivity; includes spanning-tree construction or proof; distinguishes theorem reasoning from BFS/DFS implementation; exercises require structural certificates..
+1. forests and trees.
+1. leaves.
+1. unique paths.
+1. n-1 edge theorem.
+1. spanning trees.
+1. bridges.
 
-> [!example] Routine construction {#ex:05-trees-and-connectivity-routine}
-> **Problem.** Build a small example involving Trees.
+> [!example] Edge count certificate {#ex:05-trees-and-connectivity-routine}
+> **Problem.** A connected graph has 9 vertices and 8 edges. What is it?
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** A connected n-vertex graph with n-1 edges is a tree.
 >
-> **Steps.**
+> **Answer.** It is acyclic and every edge is a bridge.
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** Connectedness is essential.
 
-> [!example] Diagnostic check {#ex:05-trees-and-connectivity-diagnostic}
-> **Problem.** Explain how a solution can fail when handling forests.
+> [!example] Bridge trap {#ex:05-trees-and-connectivity-diagnostic}
+> **Problem.** In a square with one diagonal, is every edge a bridge?
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** No edge is a bridge; each lies on a cycle or has an alternate route.
 >
-> **Steps.**
+> **Answer.** Deleting any one edge does not disconnect the graph.
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Bridge status depends on alternate paths.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Name the exact object and target.
+2. Check the theorem or algorithm hypotheses.
+3. Carry out the count, construction, proof, or obstruction.
+4. Verify that the final certificate proves the requested direction.
+5. Test a small boundary case.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is using a topic label where a certificate is needed. The repair is to state whether the last line proves an equality, construction, upper bound, lower bound, existence statement, or impossibility statement.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+Procedures are useful only after definitions fix the object. Theorem names matter only with their hypotheses. Edge cases are not cosmetic; they often reveal the wrong model.

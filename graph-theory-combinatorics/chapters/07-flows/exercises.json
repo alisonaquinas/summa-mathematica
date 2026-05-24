@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:07-flows-routine",
       "difficulty": "routine",
-      "originality_signature": "07-flows-routine-signature",
+      "problem": "State capacity and conservation constraints.",
+      "originality_signature": "07-flows-routine-teaching-remediation",
       "solution_anchor": "sol:07-flows-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:07-flows-conceptual",
       "difficulty": "medium",
-      "originality_signature": "07-flows-conceptual-signature",
+      "problem": "What does a backward residual edge mean?",
+      "originality_signature": "07-flows-conceptual-teaching-remediation",
       "solution_anchor": "sol:07-flows-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:07-flows-derivation",
       "difficulty": "medium",
-      "originality_signature": "07-flows-derivation-signature",
+      "problem": "Prove weak duality for flows and cuts.",
+      "originality_signature": "07-flows-derivation-teaching-remediation",
       "solution_anchor": "sol:07-flows-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:07-flows-synthesis",
       "difficulty": "medium",
-      "originality_signature": "07-flows-synthesis-signature",
+      "problem": "Describe the flow network for bipartite matching.",
+      "originality_signature": "07-flows-synthesis-teaching-remediation",
       "solution_anchor": "sol:07-flows-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:07-flows-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "07-flows-error-diagnosis-signature",
+      "problem": "A student sums capacities both directions across a cut. Fix it.",
+      "originality_signature": "07-flows-error-diagnosis-teaching-remediation",
       "solution_anchor": "sol:07-flows-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:07-flows-routine",
       "exercise_anchor": "exr:07-flows-routine",
-      "solution": "For flows, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "For each edge, 0<=f(e)<=c(e). At each internal vertex, inflow equals outflow."
     },
     {
       "anchor": "sol:07-flows-conceptual",
       "exercise_anchor": "exr:07-flows-conceptual",
-      "solution": "For flows, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "It allows canceling some existing flow to reroute globally."
     },
     {
       "anchor": "sol:07-flows-derivation",
       "exercise_anchor": "exr:07-flows-derivation",
-      "solution": "For flows, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Net flow across any s-t cut equals flow value and is at most the sum of capacities from S to T."
     },
     {
       "anchor": "sol:07-flows-synthesis",
       "exercise_anchor": "exr:07-flows-synthesis",
-      "solution": "For flows, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Add s to each left vertex, directed unit edges for graph edges left to right, and unit edges from right vertices to t."
     },
     {
       "anchor": "sol:07-flows-error-diagnosis",
       "exercise_anchor": "exr:07-flows-error-diagnosis",
-      "solution": "For flows, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Cut capacity uses only directed edges from the source side S to sink side T."
     }
   ]
 }

@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:13-algebraic-combinatorics-routine",
       "difficulty": "routine",
-      "originality_signature": "13-algebraic-combinatorics-routine-signature",
+      "problem": "Find the all-ones eigenvalue for C6.",
+      "originality_signature": "13-algebraic-combinatorics-routine-teaching-remediation",
       "solution_anchor": "sol:13-algebraic-combinatorics-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:13-algebraic-combinatorics-conceptual",
       "difficulty": "medium",
-      "originality_signature": "13-algebraic-combinatorics-conceptual-signature",
+      "problem": "What does incidence matrix entry M_{pB}=1 mean?",
+      "originality_signature": "13-algebraic-combinatorics-conceptual-teaching-remediation",
       "solution_anchor": "sol:13-algebraic-combinatorics-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:13-algebraic-combinatorics-derivation",
       "difficulty": "medium",
-      "originality_signature": "13-algebraic-combinatorics-derivation-signature",
+      "problem": "Prove A1 is the degree vector for any simple graph.",
+      "originality_signature": "13-algebraic-combinatorics-derivation-teaching-remediation",
       "solution_anchor": "sol:13-algebraic-combinatorics-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:13-algebraic-combinatorics-synthesis",
       "difficulty": "medium",
-      "originality_signature": "13-algebraic-combinatorics-synthesis-signature",
+      "problem": "If g(n)=sum_{d|n}f(d), f(1)=1, f(2)=2, f(3)=3, and g(6)=12, find f(6).",
+      "originality_signature": "13-algebraic-combinatorics-synthesis-teaching-remediation",
       "solution_anchor": "sol:13-algebraic-combinatorics-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:13-algebraic-combinatorics-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "13-algebraic-combinatorics-error-diagnosis-signature",
+      "problem": "A student assumes an incidence matrix is square. Fix it.",
+      "originality_signature": "13-algebraic-combinatorics-error-diagnosis-teaching-remediation",
       "solution_anchor": "sol:13-algebraic-combinatorics-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:13-algebraic-combinatorics-routine",
       "exercise_anchor": "exr:13-algebraic-combinatorics-routine",
-      "solution": "For algebraic combinatorics, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "C6 is 2-regular, so the eigenvalue is 2."
     },
     {
       "anchor": "sol:13-algebraic-combinatorics-conceptual",
       "exercise_anchor": "exr:13-algebraic-combinatorics-conceptual",
-      "solution": "For algebraic combinatorics, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Point p lies in block B."
     },
     {
       "anchor": "sol:13-algebraic-combinatorics-derivation",
       "exercise_anchor": "exr:13-algebraic-combinatorics-derivation",
-      "solution": "For algebraic combinatorics, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The ith row sum counts neighbors of vertex i, which is deg(i)."
     },
     {
       "anchor": "sol:13-algebraic-combinatorics-synthesis",
       "exercise_anchor": "exr:13-algebraic-combinatorics-synthesis",
-      "solution": "For algebraic combinatorics, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "12=1+2+3+f(6), so f(6)=6."
     },
     {
       "anchor": "sol:13-algebraic-combinatorics-error-diagnosis",
       "exercise_anchor": "exr:13-algebraic-combinatorics-error-diagnosis",
-      "solution": "For algebraic combinatorics, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "It is point-by-block, so it is square only when numbers of points and blocks match."
     }
   ]
 }

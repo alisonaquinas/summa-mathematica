@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:05-trees-and-connectivity-routine",
-    "problem": "Build a small example involving Trees.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "A connected graph has 9 vertices and 8 edges. What is it?",
+    "setup": "A connected n-vertex graph with n-1 edges is a tree.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Identify the object and hypotheses.",
+      "Apply the chapter theorem, formula, or construction.",
+      "Verify the certificate against the original question."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "It is acyclic and every edge is a bridge.",
+    "check": "Connectedness is essential."
   },
   {
     "id": "ex:05-trees-and-connectivity-diagnostic",
-    "problem": "Explain how a solution can fail when handling forests.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "In a square with one diagonal, is every edge a bridge?",
+    "setup": "No edge is a bridge; each lies on a cycle or has an alternate route.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Identify the object and hypotheses.",
+      "Apply the chapter theorem, formula, or construction.",
+      "Verify the certificate against the original question."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "Deleting any one edge does not disconnect the graph.",
+    "check": "Bridge status depends on alternate paths."
   }
 ]

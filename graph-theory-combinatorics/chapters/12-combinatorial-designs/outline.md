@@ -2,24 +2,23 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on combinatorial designs.
+Teach combinatorial designs with definitions, theorem statements, proofs, worked examples, and real exercises.
 
 ## Sequence
 
-- Block designs
-- incidence structures
-- `t-(v
-- lambda)` parameters
+- points and blocks
+- incidence
+- t-(v,k,lambda) designs
 - BIBDs
+- replication number
+- parameter equations
 - Steiner systems
-- necessary divisibility/counting conditions
-- projective-plane examples
-- worked routine example
-- diagnostic example
-- practice with verification
+- projective plane of order 2
+- incidence matrices
+- nonexistence checks
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can state definitions and hypotheses.
+- The learner can complete a representative computation or proof.
+- The learner can diagnose a near-miss by naming the failed condition.

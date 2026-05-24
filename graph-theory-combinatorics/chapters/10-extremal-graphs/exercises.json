@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:10-extremal-graphs-routine",
       "difficulty": "routine",
-      "originality_signature": "10-extremal-graphs-routine-signature",
+      "problem": "How many edges are in T(8,2)?",
+      "originality_signature": "10-extremal-graphs-routine-teaching-remediation",
       "solution_anchor": "sol:10-extremal-graphs-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:10-extremal-graphs-conceptual",
       "difficulty": "medium",
-      "originality_signature": "10-extremal-graphs-conceptual-signature",
+      "problem": "What does a lower-bound construction for ex(n,F) prove?",
+      "originality_signature": "10-extremal-graphs-conceptual-teaching-remediation",
       "solution_anchor": "sol:10-extremal-graphs-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:10-extremal-graphs-derivation",
       "difficulty": "medium",
-      "originality_signature": "10-extremal-graphs-derivation-signature",
+      "problem": "Use Mantel to show every 10-vertex graph with 26 edges contains a triangle.",
+      "originality_signature": "10-extremal-graphs-derivation-teaching-remediation",
       "solution_anchor": "sol:10-extremal-graphs-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:10-extremal-graphs-synthesis",
       "difficulty": "medium",
-      "originality_signature": "10-extremal-graphs-synthesis-signature",
+      "problem": "State Turan theorem in words for K4-free graphs.",
+      "originality_signature": "10-extremal-graphs-synthesis-teaching-remediation",
       "solution_anchor": "sol:10-extremal-graphs-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:10-extremal-graphs-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "10-extremal-graphs-error-diagnosis-signature",
+      "problem": "A student gives K3,4 as extremal triangle-free on 8 vertices. Fix it.",
+      "originality_signature": "10-extremal-graphs-error-diagnosis-teaching-remediation",
       "solution_anchor": "sol:10-extremal-graphs-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:10-extremal-graphs-routine",
       "exercise_anchor": "exr:10-extremal-graphs-routine",
-      "solution": "For extremal graphs, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "T(8,2)=K4,4, so it has 16 edges."
     },
     {
       "anchor": "sol:10-extremal-graphs-conceptual",
       "exercise_anchor": "exr:10-extremal-graphs-conceptual",
-      "solution": "For extremal graphs, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "It proves ex(n,F) is at least that many edges."
     },
     {
       "anchor": "sol:10-extremal-graphs-derivation",
       "exercise_anchor": "exr:10-extremal-graphs-derivation",
-      "solution": "For extremal graphs, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Triangle-free graphs have at most 25 edges, so 26 edges force a triangle."
     },
     {
       "anchor": "sol:10-extremal-graphs-synthesis",
       "exercise_anchor": "exr:10-extremal-graphs-synthesis",
-      "solution": "For extremal graphs, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The maximum K4-free graph is the balanced complete 3-partite graph T(n,3)."
     },
     {
       "anchor": "sol:10-extremal-graphs-error-diagnosis",
       "exercise_anchor": "exr:10-extremal-graphs-error-diagnosis",
-      "solution": "For extremal graphs, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "K3,4 has 7 vertices. For 8 vertices use K4,4 with 16 edges."
     }
   ]
 }

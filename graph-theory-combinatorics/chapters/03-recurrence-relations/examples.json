@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:03-recurrence-relations-routine",
-    "problem": "Build a small example involving Linear recurrences with constant coefficients.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Count tilings of a 2 by n board by vertical dominoes and 2 by 2 squares.",
+    "setup": "The last piece is a domino after size n-1 or a square after size n-2.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Identify the object and hypotheses.",
+      "Apply the chapter theorem, formula, or construction.",
+      "Verify the certificate against the original question."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "a_n=a_{n-1}+a_{n-2}, a_0=1, a_1=1, so a_5=8.",
+    "check": "The last-piece cases are disjoint and exhaustive."
   },
   {
     "id": "ex:03-recurrence-relations-diagnostic",
-    "problem": "Explain how a solution can fail when handling recurrence from counting decomposition.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "A recurrence a_n=2a_{n-1}+1, a_0=0, is solved as a_n=2^n. What failed?",
+    "setup": "Substitution gives 2^n=2*2^(n-1), missing the +1.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Identify the object and hypotheses.",
+      "Apply the chapter theorem, formula, or construction.",
+      "Verify the certificate against the original question."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "The correct solution is a_n=2^n-1.",
+    "check": "Always substitute the closed form back."
   }
 ]

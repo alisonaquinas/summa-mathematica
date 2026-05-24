@@ -2,18 +2,62 @@
   "chapter": "03-derivative-meaning",
   "definitions": [
     {
-      "id": "def:calculus-sequence-derivative-meaning",
-      "term": "Derivative Meaning"
+      "id": "def:calculus-sequence-secant-slope",
+      "deps": [
+        "def:calculus-sequence-average-rate-of-change"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-derivative-at-a-point",
+      "deps": [
+        "def:calculus-sequence-limit",
+        "def:calculus-sequence-secant-slope"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-derivative-function",
+      "deps": [
+        "def:calculus-sequence-derivative-at-a-point"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-derivative-notation",
+      "deps": [
+        "def:calculus-sequence-derivative-function"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-differentiability",
+      "deps": [
+        "def:calculus-sequence-derivative-at-a-point"
+      ]
     }
   ],
   "theorems": [
     {
+      "id": "thm:calculus-sequence-differentiability-implies-continuity",
+      "deps": [
+        "def:calculus-sequence-differentiability",
+        "def:calculus-sequence-continuity"
+      ]
+    },
+    {
       "id": "thm:calculus-sequence-derivative-meaning-test",
-      "term": "Derivative Meaning Test"
+      "deps": [
+        "def:calculus-sequence-derivative-at-a-point",
+        "def:calculus-sequence-derivative-function",
+        "def:calculus-sequence-derivative-notation",
+        "thm:calculus-sequence-differentiability-implies-continuity"
+      ]
     }
   ],
   "exports": [
-    "def:calculus-sequence-derivative-meaning",
+    "def:calculus-sequence-secant-slope",
+    "def:calculus-sequence-derivative-at-a-point",
+    "def:calculus-sequence-derivative-function",
+    "def:calculus-sequence-derivative-notation",
+    "def:calculus-sequence-differentiability",
+    "thm:calculus-sequence-differentiability-implies-continuity",
     "thm:calculus-sequence-derivative-meaning-test"
   ]
 }

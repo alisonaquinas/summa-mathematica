@@ -33,12 +33,17 @@ topics:
   - 02-continuity#thm:calculus-sequence-intermediate-value-theorem
 - id: topic-derivative-meaning
   source: calculus-sequence-repo-derived
-  source_note: Repo-derived source records the teaching intent for Derivative Meaning.
+  source_note: Repo-derived source records the teaching intent for derivative meaning as secant/tangent limiting behavior, derivative at a point, derivative function, notation and units, local linear change, and differentiability versus continuity; OpenStax Calculus Volume 1 sections 3.1 and 3.2 were checked only as boundary sources in the chapter source map.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 03-derivative-meaning#def:calculus-sequence-derivative-meaning
+  - 03-derivative-meaning#def:calculus-sequence-secant-slope
+  - 03-derivative-meaning#def:calculus-sequence-derivative-at-a-point
+  - 03-derivative-meaning#def:calculus-sequence-derivative-function
+  - 03-derivative-meaning#def:calculus-sequence-derivative-notation
+  - 03-derivative-meaning#def:calculus-sequence-differentiability
+  - 03-derivative-meaning#thm:calculus-sequence-differentiability-implies-continuity
   - 03-derivative-meaning#thm:calculus-sequence-derivative-meaning-test
 - id: topic-derivative-rules
   source: calculus-sequence-repo-derived

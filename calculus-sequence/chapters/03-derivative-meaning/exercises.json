@@ -1,30 +1,71 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:derivative-meaning-concept",
+      "type": "routine-point-limit",
+      "anchor": "exr:derivative-point-limit",
       "difficulty": "routine",
-      "originality_signature": "derivative-meaning-concept-original",
-      "solution_anchor": "sol:derivative-meaning-concept"
+      "prompt": "Use the limit definition to find f'(2) for f(x)=x^2+5x. Do not use derivative rules.",
+      "originality_signature": "derivative-point-limit-quadratic-original",
+      "solution_anchor": "sol:derivative-point-limit"
+    },
+    {
+      "type": "concept-check",
+      "anchor": "exr:derivative-objects-units",
+      "difficulty": "routine",
+      "prompt": "A tank contains V(t) gallons of water t minutes after filling begins. Explain the difference between V'(4) and V'(t), and give the units of each output.",
+      "originality_signature": "derivative-object-units-tank-original",
+      "solution_anchor": "sol:derivative-objects-units"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:derivative-function-before-rules",
+      "difficulty": "medium",
+      "prompt": "Use the limit definition to find the derivative function of g(x)=7-3x^2.",
+      "originality_signature": "derivative-function-limit-derivation-original",
+      "solution_anchor": "sol:derivative-function-before-rules"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:derivative-meaning-synthesis",
+      "anchor": "exr:derivative-local-linear",
       "difficulty": "medium",
-      "originality_signature": "derivative-meaning-synthesis-original",
-      "solution_anchor": "sol:derivative-meaning-synthesis"
+      "prompt": "Let f(5)=12 and f'(5)=-0.8, where f(x) is measured in centimeters and x in seconds. Build the local linear model at x=5 and estimate f(5.3). Interpret the sign and units of the derivative.",
+      "originality_signature": "derivative-local-linear-units-original",
+      "solution_anchor": "sol:derivative-local-linear"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:derivative-continuity-error",
+      "difficulty": "challenge",
+      "prompt": "A student says: k(x)=|x+1| is continuous at -1, so k'(-1) exists. Find the error and decide whether the derivative exists.",
+      "originality_signature": "derivative-continuity-not-sufficient-original",
+      "solution_anchor": "sol:derivative-continuity-error"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:derivative-meaning-concept",
-      "exercise_anchor": "exr:derivative-meaning-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:derivative-point-limit",
+      "exercise_anchor": "exr:derivative-point-limit",
+      "solution": "Compute f(2)=14 and f(2+h)=(2+h)^2+5(2+h)=14+9h+h^2. The difference quotient is (9h+h^2)/h=9+h for h != 0. Taking h -> 0 gives f'(2)=9."
     },
     {
-      "anchor": "sol:derivative-meaning-synthesis",
-      "exercise_anchor": "exr:derivative-meaning-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:derivative-objects-units",
+      "exercise_anchor": "exr:derivative-objects-units",
+      "solution": "V'(4) is one number: the instantaneous filling rate at minute 4. V'(t) is the derivative function: it gives the instantaneous filling rate at any time where the derivative exists. Since V is gallons and t is minutes, derivative outputs have units gallons per minute."
+    },
+    {
+      "anchor": "sol:derivative-function-before-rules",
+      "exercise_anchor": "exr:derivative-function-before-rules",
+      "solution": "g(x+h)=7-3(x+h)^2=7-3x^2-6xh-3h^2. Thus g(x+h)-g(x)=-6xh-3h^2. Dividing by h gives -6x-3h for h != 0. Taking h -> 0 gives g'(x)=-6x."
+    },
+    {
+      "anchor": "sol:derivative-local-linear",
+      "exercise_anchor": "exr:derivative-local-linear",
+      "solution": "The local linear model is L(x)=12-0.8(x-5). Then L(5.3)=12-0.8(0.3)=11.76. The derivative is negative, so f is decreasing near x=5 at about 0.8 centimeters per second."
+    },
+    {
+      "anchor": "sol:derivative-continuity-error",
+      "exercise_anchor": "exr:derivative-continuity-error",
+      "solution": "The error is assuming continuity implies differentiability. For h>0, (k(-1+h)-k(-1))/h=|h|/h=1. For h<0, |h|/h=-1. The one-sided slope limits disagree, so k'(-1) does not exist even though k is continuous there."
     }
   ]
 }

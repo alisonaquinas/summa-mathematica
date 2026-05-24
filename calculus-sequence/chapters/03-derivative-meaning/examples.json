@@ -1,14 +1,56 @@
 [
   {
-    "id": "ex:derivative-meaning-check",
-    "problem": "Check a constructed derivative-meaning response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:derivative-secant-tangent",
+    "problem": "For `f(x)=x^2-x`, find the tangent slope at `x=3` by secant\nslopes.",
+    "setup": "Use the fixed point `x=3` and a moving point `3+h`.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Compute `f(3)=6`.",
+      "Compute `f(3+h)=(3+h)^2-(3+h)=6+5h+h^2`.",
+      "Form the secant slope `(f(3+h)-f(3))/h=(5h+h^2)/h`.",
+      "For `h != 0`, simplify to `5+h`.",
+      "Take `lim_{h -> 0}(5+h)=5`."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The tangent slope at `x=3` is `5`.",
+    "check": "The computation starts with average rates and only then takes the\nlimiting value. It does not use a derivative rule from the next chapter."
+  },
+  {
+    "id": "ex:derivative-point-units",
+    "problem": "A package moves along a line with position\n`s(t)=2t^2+4t+1` meters after `t` seconds. Find and interpret `s'(2)`.",
+    "setup": "The derivative is instantaneous velocity, so the units must be\nmeters per second.",
+    "steps": [
+      "Compute `s(2)=17`.",
+      "Compute `s(2+h)=2(2+h)^2+4(2+h)+1=17+12h+2h^2`.",
+      "Form `(s(2+h)-s(2))/h=(12h+2h^2)/h`.",
+      "Simplify to `12+2h` for `h != 0`.",
+      "Take the limit as `h -> 0`."
+    ],
+    "answer": "`s'(2)=12` meters per second.",
+    "check": "The answer is not `12` meters and not an average over a visible\ninterval. It is the limiting velocity at the instant `t=2`."
+  },
+  {
+    "id": "ex:derivative-function-limit",
+    "problem": "Find the derivative function of `p(x)=4-x^2` from the limit\ndefinition.",
+    "setup": "Keep `x` variable until the end.",
+    "steps": [
+      "Compute `p(x+h)=4-(x+h)^2=4-x^2-2xh-h^2`.",
+      "Subtract: `p(x+h)-p(x)=-2xh-h^2`.",
+      "Divide by `h`: `(p(x+h)-p(x))/h=-2x-h` for `h != 0`.",
+      "Take `h -> 0`."
+    ],
+    "answer": "`p'(x)=-2x`.",
+    "check": "Substituting `x=3` gives `p'(3)=-6`, which matches the tangent\nslope found by applying the point definition at `3`."
+  },
+  {
+    "id": "ex:derivative-continuity-not-enough",
+    "problem": "Explain why `r(x)=|x-2|+1` is continuous at `2` but not\ndifferentiable there.",
+    "setup": "Continuity concerns values approaching `r(2)`. Differentiability\nconcerns slopes approaching one limiting slope.",
+    "steps": [
+      "Since `|x-2| -> 0`, `r(x) -> 1 = r(2)`, so `r` is continuous at `2`.",
+      "For `h>0`, `(r(2+h)-r(2))/h=(h+1-1)/h=1`.",
+      "For `h<0`, `(r(2+h)-r(2))/h=(-h+1-1)/h=-1`.",
+      "The one-sided slope limits disagree."
+    ],
+    "answer": "`r` is continuous at `2`, but `r'(2)` does not exist.",
+    "check": "The failure is not a break in the graph. It is a corner: values\nmeet, but slopes do not."
   }
 ]

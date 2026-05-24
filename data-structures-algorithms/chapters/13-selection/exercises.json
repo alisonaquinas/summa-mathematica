@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:13-selection-routine",
       "difficulty": "routine",
-      "originality_signature": "13-selection-routine-signature",
+      "prompt": "Find zero-based rank 1 of `[4,9,1,7]`.",
+      "originality_signature": "13-selection-routine-remediated",
       "solution_anchor": "sol:13-selection-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:13-selection-conceptual",
       "difficulty": "medium",
-      "originality_signature": "13-selection-conceptual-signature",
+      "prompt": "Why can selection be faster than sorting?",
+      "originality_signature": "13-selection-conceptual-remediated",
       "solution_anchor": "sol:13-selection-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:13-selection-derivation",
       "difficulty": "medium",
-      "originality_signature": "13-selection-derivation-signature",
+      "prompt": "Balanced quickselect recurrence?",
+      "originality_signature": "13-selection-derivation-remediated",
       "solution_anchor": "sol:13-selection-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:13-selection-synthesis",
       "difficulty": "medium",
-      "originality_signature": "13-selection-synthesis-signature",
+      "prompt": "Sort or heap for top 100 stream scores?",
+      "originality_signature": "13-selection-synthesis-remediated",
       "solution_anchor": "sol:13-selection-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:13-selection-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "13-selection-error-diagnosis-signature",
+      "prompt": "Asked for third smallest but code uses zero-based `k=3`.",
+      "originality_signature": "13-selection-error-diagnosis-remediated",
       "solution_anchor": "sol:13-selection-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:13-selection-routine",
       "exercise_anchor": "exr:13-selection-routine",
-      "solution": "For selection, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Sorted `[1,4,7,9]`, so rank 1 is 4."
     },
     {
       "anchor": "sol:13-selection-conceptual",
       "exercise_anchor": "exr:13-selection-conceptual",
-      "solution": "For selection, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "It discards partitions and only finds one rank."
     },
     {
       "anchor": "sol:13-selection-derivation",
       "exercise_anchor": "exr:13-selection-derivation",
-      "solution": "For selection, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`T(n)=T(n/2)+Theta(n)=Theta(n)`."
     },
     {
       "anchor": "sol:13-selection-synthesis",
       "exercise_anchor": "exr:13-selection-synthesis",
-      "solution": "For selection, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use a size-100 min-heap if only top scores are needed."
     },
     {
       "anchor": "sol:13-selection-error-diagnosis",
       "exercise_anchor": "exr:13-selection-error-diagnosis",
-      "solution": "For selection, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "It returns fourth smallest; third smallest is `k=2`."
     }
   ]
 }

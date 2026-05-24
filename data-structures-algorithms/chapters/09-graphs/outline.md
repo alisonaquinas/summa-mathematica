@@ -2,21 +2,25 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on graphs.
+Teach with definitions, pseudocode, traces, correctness reasoning, complexity analysis, examples, and solved exercises.
 
 ## Sequence
 
-- Graph terminology
-- directed/undirected/weighted/unweighted graphs
-- vertices/edges/degrees/paths/components
-- adjacency matrix versus list
-- sparse versus dense tradeoffs
-- worked routine example
-- diagnostic example
-- practice with verification
+- vertices and edges
+- directed graphs
+- degree
+- paths and components
+- adjacency list
+- adjacency matrix
+- pseudocode
+- worked trace
+- correctness and cost
+- diagnostics
+- five solved exercise types
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- State the invariant or model.
+- Trace a small instance.
+- Derive operation costs.
+- Diagnose a near miss.

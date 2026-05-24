@@ -1,7 +1,13 @@
 # Source Map
 
-- Clean-room source: `data-structures-algorithms-repo-derived` §12.
-- Boundary source: standard syllabus scope for sorting was checked for
-  topic coverage only.
-- Load-bearing topics: Simple sorts, mergesort, quicksort, heapsort, counting/radix sort, stability, in-place memory, comparison lower bound.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+Load-bearing sources used for teaching alignment:
+
+- `ods-python-pdf ch.11`: Open Data Structures implementation backbone
+- `open-guide-dsa-pdf ch.3`: Open Guide concept-first sequence
+- `opendsa-everything-web sorting`: OpenDSA module boundary map
+- `knuth-taocp-vol3-sorting-and-searching ch.5`: Knuth Vol. 3 boundary check
+
+Chapter remediation:
+- Replaced generic scaffold prose with source-aligned DSA teaching.
+- Added pseudocode, traces, correctness and complexity reasoning, examples, and solved exercises.
+- Rights posture: clean-room synthesis; no restricted prose copied.

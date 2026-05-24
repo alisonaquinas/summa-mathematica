@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:12-sorting-routine",
       "difficulty": "routine",
-      "originality_signature": "12-sorting-routine-signature",
+      "prompt": "Insertion-sort trace `[5,2,4]`.",
+      "originality_signature": "12-sorting-routine-remediated",
       "solution_anchor": "sol:12-sorting-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:12-sorting-conceptual",
       "difficulty": "medium",
-      "originality_signature": "12-sorting-conceptual-signature",
+      "prompt": "Why is stability useful?",
+      "originality_signature": "12-sorting-conceptual-remediated",
       "solution_anchor": "sol:12-sorting-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:12-sorting-derivation",
       "difficulty": "medium",
-      "originality_signature": "12-sorting-derivation-signature",
+      "prompt": "State the comparison lower-bound idea.",
+      "originality_signature": "12-sorting-derivation-remediated",
       "solution_anchor": "sol:12-sorting-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:12-sorting-synthesis",
       "difficulty": "medium",
-      "originality_signature": "12-sorting-synthesis-signature",
+      "prompt": "Choose a stable sort for huge records on disk.",
+      "originality_signature": "12-sorting-synthesis-remediated",
       "solution_anchor": "sol:12-sorting-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:12-sorting-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "12-sorting-error-diagnosis-signature",
+      "prompt": "Counting sort on sparse 64-bit IDs fails why?",
+      "originality_signature": "12-sorting-error-diagnosis-remediated",
       "solution_anchor": "sol:12-sorting-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:12-sorting-routine",
       "exercise_anchor": "exr:12-sorting-routine",
-      "solution": "For sorting, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "After 2: `[2,5,4]`; after 4: `[2,4,5]`."
     },
     {
       "anchor": "sol:12-sorting-conceptual",
       "exercise_anchor": "exr:12-sorting-conceptual",
-      "solution": "For sorting, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "It preserves previous ordering among equal-key records, enabling multi-key sorts."
     },
     {
       "anchor": "sol:12-sorting-derivation",
       "exercise_anchor": "exr:12-sorting-derivation",
-      "solution": "For sorting, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "A binary decision tree must distinguish `n!` permutations, so some path has length `Omega(n log n)`."
     },
     {
       "anchor": "sol:12-sorting-synthesis",
       "exercise_anchor": "exr:12-sorting-synthesis",
-      "solution": "For sorting, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "External merge sort."
     },
     {
       "anchor": "sol:12-sorting-error-diagnosis",
       "exercise_anchor": "exr:12-sorting-error-diagnosis",
-      "solution": "For sorting, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The count array is too large even for few inputs."
     }
   ]
 }

@@ -2,7 +2,10 @@
 title: Asymptotic Analysis
 status: tested
 sources:
-  - data-structures-algorithms-repo-derived §2
+  - open-guide-dsa-pdf ch.1
+  - ods-python-pdf ch.1
+  - opendsa-everything-web algorithm-analysis
+  - knuth-taocp-vol1-fundamental-algorithms ch.1
 kg_deps:
   def:data-structures-algorithms-asymptotic-analysis: []
   thm:data-structures-algorithms-asymptotic-analysis-test:
@@ -14,105 +17,66 @@ exports:
 
 <!-- markdownlint-disable MD028 MD029 -->
 
-## Question
+# Asymptotic Analysis
 
-How should a learner use asymptotic analysis without treating it as a memorized
-formula list?
+## Teaching Target
 
-## Objections
+This remediated chapter teaches from the DSA source spine rather than the former scaffold: [cite: open-guide-dsa-pdf], [cite: ods-python-pdf], [cite: opendsa-everything-web], [cite: knuth-taocp-vol1-fundamental-algorithms].
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
-
-## On The Contrary
-
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
-
-## Main Answer
-
-> [!def] Data Structures Algorithms Asymptotic Analysis {#def:data-structures-algorithms-asymptotic-analysis}
-> In this chapter, data structures algorithms asymptotic analysis means the structured object or method used to handle Big-O, Big-Omega, Big-Theta, worst/average/expected/amortized cost.
-
-> [!thm] Data Structures Algorithms Asymptotic Analysis Test {#thm:data-structures-algorithms-asymptotic-analysis-test}
-> A solution for asymptotic analysis is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
-> [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
-
-The load-bearing ideas are:
+Load-bearing ideas:
 
 - Big-O
 - Big-Omega
 - Big-Theta
-- worst/average/expected/amortized cost
-- space cost
-- summations
+- loop counting
 - recurrences
-- growth comparisons
+- amortized cost
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+## Definitions And Contracts
 
-The recommended specification for this chapter is: Big-O, Big-Omega, Big-Theta, worst/average/expected/amortized cost, space cost, summations, recurrences, and growth comparisons..
-The material standard is: Defines input-size parameters; proves or sketches bounds from operation counts; includes recurrence examples; labels bound type correctly; includes a common-growth comparison table and justification exercises..
+> [!def] Asymptotic Analysis Core Idea {#def:data-structures-algorithms-asymptotic-analysis}
+> For nonnegative functions, `f(n)=O(g(n))` means constants `c,n0` exist with `f(n) <= c g(n)` for all `n >= n0`; `Theta` means matching upper and lower bounds.
 
-> [!example] Routine construction {#ex:02-asymptotic-analysis-routine}
-> **Problem.** Build a small example involving Big-O.
->
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
->
-> **Steps.**
->
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+Asymptotic notation compares growth after constants and small inputs stop mattering. Worst case bounds every input of size `n`; average case needs a distribution; expected cost often uses randomness; amortized cost spreads bursty work over a sequence.
 
-> [!example] Diagnostic check {#ex:02-asymptotic-analysis-diagnostic}
-> **Problem.** Explain how a solution can fail when handling Big-Omega.
->
-> **Setup.** Track the hypothesis or invariant before computing.
->
-> **Steps.**
->
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+## Pseudocode
 
-## Working Method
+```text
+count_pairs(A):
+    count = 0
+    for i = 0 to n-1:
+        for j = i+1 to n-1:
+            count = count + 1
+    return count
+```
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+## Worked Trace
 
-## Common Failure Mode
+For `n=5`, inner counts are 4,3,2,1,0. Total work is `10 = n(n-1)/2`, hence `Theta(n^2)`. Binary search on 16 items uses at most 5 probes, matching logarithmic growth.
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+## Correctness And Cost
 
-## Replies
+> [!thm] Asymptotic Analysis Use Test {#thm:data-structures-algorithms-asymptotic-analysis-test}
+> A solution is complete only when it states the contract, traces the construction, gives a correctness reason, and derives the relevant cost.
+> [!proof]
+> The contract fixes the required output. The invariant, recurrence, exchange step, or representation rule explains why the construction returns that output. The cost follows from the operations actually performed.
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+`3n^2+7n+2 <= 12n^2` for `n>=1`, so it is `O(n^2)`; it is also at least `3n^2`, so `Theta(n^2)`. The recurrence `T(n)=2T(n/2)+n` has cost `n` per level and `log n` levels, so `Theta(n log n)`.
+
+## Failure Diagnostics
+
+Do not use `O` when proving only a lower bound. Do not call one resize `O(1)` worst case; dynamic-array append is `O(1)` amortized over many appends.
+
+## Worked Examples
+
+### Worked Example 1: Loop count
+
+**Problem.** Count assignments where `j` runs from `0` to `i-1` for each `i`.
+
+**Solution.** Total `0+1+...+(n-1)=n(n-1)/2`, so `Theta(n^2)`.
+
+### Worked Example 2: Recurrence
+
+**Problem.** Solve `T(n)=T(n/2)+1`.
+
+**Solution.** The input halves each level, giving `Theta(log n)` levels.

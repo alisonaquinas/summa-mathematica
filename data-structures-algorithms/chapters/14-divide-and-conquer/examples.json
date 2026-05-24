@@ -1,26 +1,26 @@
 [
   {
-    "id": "ex:14-divide-and-conquer-routine",
-    "problem": "Build a small example involving Recursive decomposition.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:14-divide-and-conquer-worked-1",
+    "problem": "Mergesort splits into halves and merges linearly. Write recurrence.",
+    "setup": "Topic: Divide And Conquer; focus: Recurrence setup.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "State the contract or representation.",
+      "Trace the concrete state changes.",
+      "Check the result against the rule."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "`T(n)=2T(n/2)+cn`, with base `T(1)=d`.",
+    "check": "The answer must satisfy the chapter invariant or operation contract."
   },
   {
-    "id": "ex:14-divide-and-conquer-diagnostic",
-    "problem": "Explain how a solution can fail when handling base cases.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:14-divide-and-conquer-worked-2",
+    "problem": "Base case for recursive maximum of an array slice?",
+    "setup": "Topic: Divide And Conquer; focus: Base case.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "State the contract or representation.",
+      "Trace the concrete state changes.",
+      "Check the result against the rule."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "A one-element slice returns that element; empty slice requires a stated policy.",
+    "check": "The answer must satisfy the chapter invariant or operation contract."
   }
 ]

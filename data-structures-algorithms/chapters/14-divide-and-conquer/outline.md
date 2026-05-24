@@ -2,24 +2,25 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on divide and conquer.
+Teach with definitions, pseudocode, traces, correctness reasoning, complexity analysis, examples, and solved exercises.
 
 ## Sequence
 
-- Recursive decomposition
-- base cases
+- recursive decomposition
+- base case
 - combine step
+- shrinking measure
 - recurrences
-- recursion trees/Master-style reasoning
-- mergesort
-- quicksort
-- binary search examples
-- worked routine example
-- diagnostic example
-- practice with verification
+- induction proof
+- pseudocode
+- worked trace
+- correctness and cost
+- diagnostics
+- five solved exercise types
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- State the invariant or recurrence.
+- Trace a small instance.
+- Derive operation costs.
+- Diagnose a near miss.

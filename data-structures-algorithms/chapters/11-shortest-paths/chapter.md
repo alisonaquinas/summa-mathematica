@@ -2,7 +2,9 @@
 title: Shortest Paths
 status: tested
 sources:
-  - data-structures-algorithms-repo-derived §11
+  - open-guide-dsa-pdf ch.11
+  - opendsa-everything-web shortest-paths
+  - ods-python-pdf ch.12
 kg_deps:
   def:data-structures-algorithms-shortest-paths: []
   thm:data-structures-algorithms-shortest-paths-test:
@@ -14,104 +16,72 @@ exports:
 
 <!-- markdownlint-disable MD028 MD029 -->
 
-## Question
+# Shortest Paths
 
-How should a learner use shortest paths without treating it as a memorized
-formula list?
+## Teaching Target
 
-## Objections
+This remediated chapter teaches from the DSA source spine: [cite: open-guide-dsa-pdf], [cite: opendsa-everything-web], [cite: ods-python-pdf].
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+Load-bearing ideas:
 
-## On The Contrary
-
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
-
-## Main Answer
-
-> [!def] Data Structures Algorithms Shortest Paths {#def:data-structures-algorithms-shortest-paths}
-> In this chapter, data structures algorithms shortest paths means the structured object or method used to handle Weighted shortest paths, relaxation, Dijkstra assumptions, priority queues.
-
-> [!thm] Data Structures Algorithms Shortest Paths Test {#thm:data-structures-algorithms-shortest-paths-test}
-> A solution for shortest paths is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
-> [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
-
-The load-bearing ideas are:
-
-- Weighted shortest paths
+- weighted paths
 - relaxation
-- Dijkstra assumptions
-- priority queues
-- Bellman-Ford with negative edges
-- unweighted BFS relation
-- path reconstruction
+- Dijkstra
+- Bellman-Ford
+- negative edges
+- predecessor reconstruction
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+## Definitions And Contracts
 
-The recommended specification for this chapter is: Weighted shortest paths, relaxation, Dijkstra assumptions, priority queues, Bellman-Ford with negative edges, unweighted BFS relation, and path reconstruction..
-The material standard is: States edge-weight assumptions; includes relaxation pseudocode; compares BFS, Dijkstra, and Bellman-Ford by preconditions and cost; includes predecessor reconstruction; exercises include choosing algorithms and detecting invalid Dijkstra use with negative edges..
+> [!def] Shortest Paths Core Idea {#def:data-structures-algorithms-shortest-paths}
+> A shortest-path algorithm computes minimum total edge-weight paths from a source, storing distance estimates and predecessors.
 
-> [!example] Routine construction {#ex:11-shortest-paths-routine}
-> **Problem.** Build a small example involving Weighted shortest paths.
->
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
->
-> **Steps.**
->
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+Relaxation is the core step: improve `dist[v]` if `dist[u]+w(u,v)` is smaller. BFS handles unweighted graphs. Dijkstra finalizes the smallest tentative distance and requires nonnegative edges. Bellman-Ford relaxes all edges repeatedly and handles negative edges unless a reachable negative cycle exists.
 
-> [!example] Diagnostic check {#ex:11-shortest-paths-diagnostic}
-> **Problem.** Explain how a solution can fail when handling relaxation.
->
-> **Setup.** Track the hypothesis or invariant before computing.
->
-> **Steps.**
->
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+## Pseudocode
 
-## Working Method
+```text
+relax(u, v, w):
+    if dist[u] + w < dist[v]:
+        dist[v] = dist[u] + w
+        parent[v] = u
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+Dijkstra(s):
+    dist[s] = 0; others = infinity
+    push (0,s) into a min-priority queue
+    while queue not empty:
+        d,u = extract_min()
+        if d is stale: continue
+        for edge u->v with weight w: relax(u,v,w)
+```
 
-## Common Failure Mode
+## Worked Trace
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+Edges `A->B:4`, `A->C:1`, `C->B:2`. From `A`, first set `B=4`, `C=1`. Settle `C`; relaxing `C->B` improves `B` to 3 with parent `C`. Reconstruct `A,C,B`.
 
-## Replies
+## Correctness And Cost
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+> [!thm] Shortest Paths Use Test {#thm:data-structures-algorithms-shortest-paths-test}
+> A solution is complete only when it states the contract, traces the construction, gives a correctness reason, and derives the relevant cost.
+> [!proof]
+> The contract fixes the required output. The invariant, recurrence, exchange step, or representation rule explains why the construction returns that output. The cost follows from the operations actually performed.
+
+Dijkstra is correct with nonnegative weights because no later unsettled path can reduce the smallest tentative distance without adding nonnegative length. Bellman-Ford uses `V-1` passes because simple shortest paths use at most `V-1` edges. Costs: Dijkstra with heap `O((V+E) log V)`, Bellman-Ford `O(VE)`.
+
+## Failure Diagnostics
+
+Dijkstra can fail with negative edges. Negative cycles make finite shortest paths undefined. A predecessor table must be updated only when a distance improves.
+
+## Worked Examples
+
+### Worked Example 1: Relaxation
+
+**Problem.** Relax `S->A:6`, `S->B:2`, `B->A:1`.
+
+**Solution.** After `S`, `A=6`, `B=2`; relaxing `B->A` improves `A` to 3.
+
+### Worked Example 2: Path reconstruction
+
+**Problem.** Parents are `D<-B`, `B<-A`, `A<-S`; reconstruct path to `D`.
+
+**Solution.** Reverse the chain: `S,A,B,D`.

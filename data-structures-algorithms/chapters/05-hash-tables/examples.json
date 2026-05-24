@@ -1,26 +1,26 @@
 [
   {
-    "id": "ex:05-hash-tables-routine",
-    "problem": "Build a small example involving Dictionary ADT.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:05-hash-tables-worked-1",
+    "problem": "Use `m=4`, `h(k)=k`; insert 5,9,2.",
+    "setup": "Topic: Hash Tables; focus: Chaining trace.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "State the contract or representation.",
+      "Trace the concrete state changes.",
+      "Check the result against the rule."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "5 and 9 map to bucket 1; 2 maps to bucket 2.",
+    "check": "The answer must satisfy the chapter invariant or operation contract."
   },
   {
-    "id": "ex:05-hash-tables-diagnostic",
-    "problem": "Explain how a solution can fail when handling hash functions.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:05-hash-tables-worked-2",
+    "problem": "Linear-probe keys 6,10,14 into table size 4.",
+    "setup": "Topic: Hash Tables; focus: Probe trace.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "State the contract or representation.",
+      "Trace the concrete state changes.",
+      "Check the result against the rule."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "All hash to 2; they occupy 2,3,0 in wraparound order.",
+    "check": "The answer must satisfy the chapter invariant or operation contract."
   }
 ]

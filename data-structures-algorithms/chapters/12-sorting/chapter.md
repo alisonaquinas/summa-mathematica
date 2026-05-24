@@ -2,7 +2,10 @@
 title: Sorting
 status: tested
 sources:
-  - data-structures-algorithms-repo-derived §12
+  - ods-python-pdf ch.11
+  - open-guide-dsa-pdf ch.3
+  - opendsa-everything-web sorting
+  - knuth-taocp-vol3-sorting-and-searching ch.5
 kg_deps:
   def:data-structures-algorithms-sorting: []
   thm:data-structures-algorithms-sorting-test:
@@ -14,105 +17,75 @@ exports:
 
 <!-- markdownlint-disable MD028 MD029 -->
 
-## Question
+# Sorting
 
-How should a learner use sorting without treating it as a memorized
-formula list?
+## Teaching Target
 
-## Objections
+This remediated chapter teaches from the DSA source spine: [cite: ods-python-pdf], [cite: open-guide-dsa-pdf], [cite: opendsa-everything-web], [cite: knuth-taocp-vol3-sorting-and-searching].
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+Load-bearing ideas:
 
-## On The Contrary
-
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
-
-## Main Answer
-
-> [!def] Data Structures Algorithms Sorting {#def:data-structures-algorithms-sorting}
-> In this chapter, data structures algorithms sorting means the structured object or method used to handle Simple sorts, mergesort, quicksort, heapsort.
-
-> [!thm] Data Structures Algorithms Sorting Test {#thm:data-structures-algorithms-sorting-test}
-> A solution for sorting is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
-> [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
-
-The load-bearing ideas are:
-
-- Simple sorts
-- mergesort
-- quicksort
-- heapsort
-- counting/radix sort
+- comparison sorts
 - stability
 - in-place memory
-- comparison lower bound
+- merge sort
+- quick sort
+- heap sort
+- counting and radix sort
+- lower bound
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+## Definitions And Contracts
 
-The recommended specification for this chapter is: Simple sorts, mergesort, quicksort, heapsort, counting/radix sort, stability, in-place memory, comparison lower bound, and workload-sensitive selection..
-The material standard is: Includes pseudocode/traces for representative sorts; compares time, space, stability, and worst-case behavior; states key-domain assumptions for non-comparison sorts; includes lower-bound explanation and selection-under-constraints exercises..
+> [!def] Sorting Core Idea {#def:data-structures-algorithms-sorting}
+> Sorting rearranges records into nondecreasing key order; a stable sort preserves relative order of records with equal keys.
 
-> [!example] Routine construction {#ex:12-sorting-routine}
-> **Problem.** Build a small example involving Simple sorts.
->
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
->
-> **Steps.**
->
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+Insertion sort is simple and good on small nearly sorted arrays. Mergesort guarantees `O(n log n)` and can be stable with extra memory. Quicksort is often fast but needs pivot care. Heapsort is in-place with worst-case `O(n log n)` but not stable. Counting and radix sort need structured bounded keys.
 
-> [!example] Diagnostic check {#ex:12-sorting-diagnostic}
-> **Problem.** Explain how a solution can fail when handling mergesort.
->
-> **Setup.** Track the hypothesis or invariant before computing.
->
-> **Steps.**
->
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+## Pseudocode
 
-## Working Method
+```text
+merge_sort(A):
+    if len(A) <= 1: return A
+    split A into L and R
+    return merge(merge_sort(L), merge_sort(R))
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+partition(A, lo, hi):
+    pivot = A[hi]
+    i = lo
+    for j = lo to hi-1:
+        if A[j] <= pivot:
+            swap A[i], A[j]; i = i + 1
+    swap A[i], A[hi]
+    return i
+```
 
-## Common Failure Mode
+## Worked Trace
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+Insertion sort `[4,1,3]`: shift 4 to insert 1, giving `[1,4,3]`; shift 4 to insert 3, giving `[1,3,4]`. Stability: sorting `(A,2),(B,1),(C,2)` by key should keep `A` before `C`.
 
-## Replies
+## Correctness And Cost
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+> [!thm] Sorting Use Test {#thm:data-structures-algorithms-sorting-test}
+> A solution is complete only when it states the contract, traces the construction, gives a correctness reason, and derives the relevant cost.
+> [!proof]
+> The contract fixes the required output. The invariant, recurrence, exchange step, or representation rule explains why the construction returns that output. The cost follows from the operations actually performed.
+
+Comparison sorting has a decision-tree lower bound: `n!` input orders require height at least `log2(n!) = Omega(n log n)`. Non-comparison sorts beat this only by using key assumptions. Selection depends on stability, memory, key type, worst-case guarantee, and presortedness.
+
+## Failure Diagnostics
+
+Counting sort is not general-purpose if key range is huge. Quicksort is not normally stable. Bubble sort is quadratic and usually only pedagogical.
+
+## Worked Examples
+
+### Worked Example 1: Stable output
+
+**Problem.** Sort `(a,3),(b,2),(c,3)` by key stably.
+
+**Solution.** `(b,2),(a,3),(c,3)`.
+
+### Worked Example 2: Counting fit
+
+**Problem.** Can counting sort handle arbitrary 64-bit IDs by allocating max-key slots?
+
+**Solution.** No. The key universe is too large for practical memory.

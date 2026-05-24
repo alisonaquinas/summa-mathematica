@@ -2,24 +2,25 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on asymptotic analysis.
+Teach the topic with concrete definitions, pseudocode, traces, correctness reasoning, complexity analysis, examples, and solved exercises.
 
 ## Sequence
 
 - Big-O
 - Big-Omega
 - Big-Theta
-- worst/average/expected/amortized cost
-- space cost
-- summations
+- loop counting
 - recurrences
-- growth comparisons
-- worked routine example
-- diagnostic example
-- practice with verification
+- amortized cost
+- pseudocode
+- worked trace
+- correctness and cost
+- diagnostics
+- routine, conceptual, derivation, synthesis, and error-diagnosis practice
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- State the contract or invariant.
+- Trace a small instance.
+- Justify the cost.
+- Diagnose a near miss.

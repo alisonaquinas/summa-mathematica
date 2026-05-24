@@ -2,24 +2,25 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on arrays and lists.
+Teach the topic with concrete definitions, pseudocode, traces, correctness reasoning, complexity analysis, examples, and solved exercises.
 
 ## Sequence
 
-- Static arrays
-- dynamic arrays
-- logical size versus capacity
-- indexing
-- insertion/deletion shifts
+- array indexing
+- logical size
+- capacity
 - resizing
-- amortized append
+- shifts
 - circular buffers
-- worked routine example
-- diagnostic example
-- practice with verification
+- pseudocode
+- worked trace
+- correctness and cost
+- diagnostics
+- routine, conceptual, derivation, synthesis, and error-diagnosis practice
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- State the contract or invariant.
+- Trace a small instance.
+- Justify the cost.
+- Diagnose a near miss.

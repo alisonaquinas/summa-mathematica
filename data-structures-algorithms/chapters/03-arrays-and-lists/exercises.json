@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:03-arrays-and-lists-routine",
       "difficulty": "routine",
-      "originality_signature": "03-arrays-and-lists-routine-signature",
+      "prompt": "Circular buffer capacity 8, head 6: where is logical index 3?",
+      "originality_signature": "03-arrays-and-lists-routine-remediated",
       "solution_anchor": "sol:03-arrays-and-lists-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:03-arrays-and-lists-conceptual",
       "difficulty": "medium",
-      "originality_signature": "03-arrays-and-lists-conceptual-signature",
+      "prompt": "Why is middle insertion not `O(1)`?",
+      "originality_signature": "03-arrays-and-lists-conceptual-remediated",
       "solution_anchor": "sol:03-arrays-and-lists-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:03-arrays-and-lists-derivation",
       "difficulty": "medium",
-      "originality_signature": "03-arrays-and-lists-derivation-signature",
+      "prompt": "Prove doubling append is amortized `O(1)`.",
+      "originality_signature": "03-arrays-and-lists-derivation-remediated",
       "solution_anchor": "sol:03-arrays-and-lists-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:03-arrays-and-lists-synthesis",
       "difficulty": "medium",
-      "originality_signature": "03-arrays-and-lists-synthesis-signature",
+      "prompt": "Pick array list or linked list for random access plus rare deletion.",
+      "originality_signature": "03-arrays-and-lists-synthesis-remediated",
       "solution_anchor": "sol:03-arrays-and-lists-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:03-arrays-and-lists-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "03-arrays-and-lists-error-diagnosis-signature",
+      "prompt": "Queue increments `head` without modulo. What fails?",
+      "originality_signature": "03-arrays-and-lists-error-diagnosis-remediated",
       "solution_anchor": "sol:03-arrays-and-lists-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:03-arrays-and-lists-routine",
       "exercise_anchor": "exr:03-arrays-and-lists-routine",
-      "solution": "For arrays and lists, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`(6+3) mod 8 = 1`."
     },
     {
       "anchor": "sol:03-arrays-and-lists-conceptual",
       "exercise_anchor": "exr:03-arrays-and-lists-conceptual",
-      "solution": "For arrays and lists, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Preserving order requires shifting later items."
     },
     {
       "anchor": "sol:03-arrays-and-lists-derivation",
       "exercise_anchor": "exr:03-arrays-and-lists-derivation",
-      "solution": "For arrays and lists, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Resize copies form a geometric sum below `2m` over `m` appends."
     },
     {
       "anchor": "sol:03-arrays-and-lists-synthesis",
       "exercise_anchor": "exr:03-arrays-and-lists-synthesis",
-      "solution": "For arrays and lists, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Array list, because `O(1)` access dominates rare shifting."
     },
     {
       "anchor": "sol:03-arrays-and-lists-error-diagnosis",
       "exercise_anchor": "exr:03-arrays-and-lists-error-diagnosis",
-      "solution": "For arrays and lists, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "It leaves the allocated range even when earlier slots are free."
     }
   ]
 }

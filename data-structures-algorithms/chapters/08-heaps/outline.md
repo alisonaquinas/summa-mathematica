@@ -2,24 +2,25 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on heaps.
+Teach with definitions, pseudocode, traces, correctness reasoning, complexity analysis, examples, and solved exercises.
 
 ## Sequence
 
-- Priority queue ADT
-- heap order versus sorted order
-- implicit array representation
-- parent/child indexing
-- heapify
-- insert
-- extract-min/max
-- build-heap
-- worked routine example
-- diagnostic example
-- practice with verification
+- priority queue ADT
+- heap order
+- implicit array
+- bubble up
+- trickle down
+- build heap
+- pseudocode
+- worked trace
+- correctness and cost
+- diagnostics
+- five solved exercise types
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- State the invariant or model.
+- Trace a small instance.
+- Derive operation costs.
+- Diagnose a near miss.

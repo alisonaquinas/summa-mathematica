@@ -2,7 +2,9 @@
 title: Graphs
 status: tested
 sources:
-  - data-structures-algorithms-repo-derived §9
+  - ods-python-pdf ch.12
+  - open-guide-dsa-pdf ch.11
+  - opendsa-everything-web graphs
 kg_deps:
   def:data-structures-algorithms-graphs: []
   thm:data-structures-algorithms-graphs-test:
@@ -14,102 +16,64 @@ exports:
 
 <!-- markdownlint-disable MD028 MD029 -->
 
-## Question
+# Graphs
 
-How should a learner use graphs without treating it as a memorized
-formula list?
+## Teaching Target
 
-## Objections
+This remediated chapter teaches from the DSA source spine: [cite: ods-python-pdf], [cite: open-guide-dsa-pdf], [cite: opendsa-everything-web].
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+Load-bearing ideas:
 
-## On The Contrary
+- vertices and edges
+- directed graphs
+- degree
+- paths and components
+- adjacency list
+- adjacency matrix
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+## Definitions And Contracts
 
-## Main Answer
+> [!def] Graphs Core Idea {#def:data-structures-algorithms-graphs}
+> A graph is a set of vertices plus edges connecting pairs of vertices; edges may be directed, undirected, weighted, or unweighted.
 
-> [!def] Data Structures Algorithms Graphs {#def:data-structures-algorithms-graphs}
-> In this chapter, data structures algorithms graphs means the structured object or method used to handle Graph terminology, directed/undirected/weighted/unweighted graphs, vertices/edges/degrees/paths/components, adjacency matrix versus list.
+Modeling chooses what vertices and edges mean. Courses with prerequisites form a directed graph. Friendships form an undirected graph. Representation controls storage and query costs: matrices answer edge existence quickly but store `V^2`; lists store neighbor entries and fit sparse graphs.
 
-> [!thm] Data Structures Algorithms Graphs Test {#thm:data-structures-algorithms-graphs-test}
-> A solution for graphs is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+## Pseudocode
+
+```text
+add_edge(u, v):
+    Adj[u].append(v)
+    if graph is undirected:
+        Adj[v].append(u)
+```
+
+## Worked Trace
+
+For directed edges `A->B`, `A->C`, `B->D`, adjacency lists are `A:[B,C]`, `B:[D]`, `C:[]`, `D:[]`. The matrix has true entries at `(A,B)`, `(A,C)`, and `(B,D)`.
+
+## Correctness And Cost
+
+> [!thm] Graphs Use Test {#thm:data-structures-algorithms-graphs-test}
+> A solution is complete only when it states the contract, traces the construction, gives a correctness reason, and derives the relevant cost.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> The contract fixes the required output. The invariant, recurrence, exchange step, or representation rule explains why the construction returns that output. The cost follows from the operations actually performed.
 
-The load-bearing ideas are:
+Adjacency-list storage is `Theta(V+E)` for directed graphs and `Theta(V+2E)` for undirected graphs. Matrix storage is `Theta(V^2)` regardless of edge count. Dense graphs may justify matrices; sparse graphs usually favor lists.
 
-- Graph terminology
-- directed/undirected/weighted/unweighted graphs
-- vertices/edges/degrees/paths/components
-- adjacency matrix versus list
-- sparse versus dense tradeoffs
+## Failure Diagnostics
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Do not use a huge matrix for a sparse graph. Do not forget both directions for undirected edges. Do not model irreversible transitions as undirected edges.
 
-The recommended specification for this chapter is: Graph terminology, directed/undirected/weighted/unweighted graphs, vertices/edges/degrees/paths/components, adjacency matrix versus list, and sparse versus dense tradeoffs..
-The material standard is: Defines graph type before algorithms; compares adjacency matrix/list by memory and operation costs; includes representation examples; exercises model real problems as graphs and choose representation from density/update/query needs..
+## Worked Examples
 
-> [!example] Routine construction {#ex:09-graphs-routine}
-> **Problem.** Build a small example involving Graph terminology.
->
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
->
-> **Steps.**
->
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+### Worked Example 1: List representation
 
-> [!example] Diagnostic check {#ex:09-graphs-diagnostic}
-> **Problem.** Explain how a solution can fail when handling directed/undirected/weighted/unweighted graphs.
->
-> **Setup.** Track the hypothesis or invariant before computing.
->
-> **Steps.**
->
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+**Problem.** Represent triangle `A-B`, `B-C`, `C-A` by adjacency lists.
 
-## Working Method
+**Solution.** `A:[B,C]`, `B:[A,C]`, `C:[B,A]`; six total neighbor entries.
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+### Worked Example 2: Modeling
 
-## Common Failure Mode
+**Problem.** Model subway stations and direct tracks.
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
-
-## Replies
-
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+**Solution.** Stations are vertices; track segments are edges; weights can be travel times.

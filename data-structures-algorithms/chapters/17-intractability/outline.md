@@ -2,21 +2,26 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on intractability.
+Teach with definitions, pseudocode, traces, correctness reasoning, complexity analysis, examples, and solved exercises.
 
 ## Sequence
 
-- Decision versus optimization
-- P/NP/NP-hard/NP-complete
-- reductions
+- decision problems
+- P and NP
 - certificates
-- exact versus approximate/heuristic/parameterized coping strategies
-- worked routine example
-- diagnostic example
-- practice with verification
+- NP-hard
+- NP-complete
+- reductions
+- coping strategies
+- pseudocode
+- worked trace
+- correctness and cost
+- diagnostics
+- five solved exercise types
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- State the proof obligation or workload.
+- Trace a small instance.
+- Derive operation costs.
+- Diagnose a near miss.

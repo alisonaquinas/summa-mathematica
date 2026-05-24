@@ -2,24 +2,25 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on data structures algorithms synthesis.
+Teach with definitions, pseudocode, traces, correctness reasoning, complexity analysis, examples, and solved exercises.
 
 ## Sequence
 
-- Algorithm/structure selection
 - workload modeling
-- representation tradeoffs
-- complexity-driven design
-- end-to-end problem solving across arrays
-- hashes
-- trees
-- heaps
-- worked routine example
-- diagnostic example
-- practice with verification
+- operation mix
+- representation tradeoff
+- algorithm selection
+- correctness evidence
+- complexity budget
+- pseudocode
+- worked trace
+- correctness and cost
+- diagnostics
+- five solved exercise types
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- State the proof obligation or workload.
+- Trace a small instance.
+- Derive operation costs.
+- Diagnose a near miss.

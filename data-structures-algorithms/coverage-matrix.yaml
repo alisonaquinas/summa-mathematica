@@ -1,168 +1,182 @@
 sources:
 - key: data-structures-algorithms-repo-derived
-  role: conceptual-spine
+  role: qa-roster-scope-note
   rights_class: repo-derived
+- key: ods-python-pdf
+  role: implementation-spine
+  rights_class: open-license
+- key: open-guide-dsa-pdf
+  role: learner-facing-companion
+  rights_class: open-license
+- key: opendsa-everything-web
+  role: module-boundary-check
+  rights_class: official-web-reference
+- key: knuth-taocp-vol1-fundamental-algorithms
+  role: boundary-check
+  rights_class: restricted-reference
+- key: knuth-taocp-vol3-sorting-and-searching
+  role: boundary-check
+  rights_class: restricted-reference
 topics:
 - id: topic-algorithmic-thinking
-  source: data-structures-algorithms-repo-derived
-  source_note: Repo-derived source records the teaching intent for Algorithmic Thinking.
+  source: open-guide-dsa-pdf
+  source_note: Remediated chapter teaches from the DSA source spine with definitions, pseudocode, worked traces, correctness reasoning, complexity analysis, examples, and solved exercises.
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: teaching-spine
   summa_targets:
   - 01-algorithmic-thinking#def:data-structures-algorithms-algorithmic-thinking
   - 01-algorithmic-thinking#thm:data-structures-algorithms-algorithmic-thinking-test
 - id: topic-asymptotic-analysis
-  source: data-structures-algorithms-repo-derived
-  source_note: Repo-derived source records the teaching intent for Asymptotic Analysis.
+  source: open-guide-dsa-pdf
+  source_note: Remediated chapter teaches from the DSA source spine with definitions, pseudocode, worked traces, correctness reasoning, complexity analysis, examples, and solved exercises.
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: teaching-spine
   summa_targets:
   - 02-asymptotic-analysis#def:data-structures-algorithms-asymptotic-analysis
   - 02-asymptotic-analysis#thm:data-structures-algorithms-asymptotic-analysis-test
 - id: topic-arrays-and-lists
-  source: data-structures-algorithms-repo-derived
-  source_note: Repo-derived source records the teaching intent for Arrays And Lists.
+  source: ods-python-pdf
+  source_note: Remediated chapter teaches from the DSA source spine with definitions, pseudocode, worked traces, correctness reasoning, complexity analysis, examples, and solved exercises.
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: teaching-spine
   summa_targets:
   - 03-arrays-and-lists#def:data-structures-algorithms-arrays-and-lists
   - 03-arrays-and-lists#thm:data-structures-algorithms-arrays-and-lists-test
 - id: topic-stacks-and-queues
-  source: data-structures-algorithms-repo-derived
-  source_note: Repo-derived source records the teaching intent for Stacks And Queues.
+  source: ods-python-pdf
+  source_note: Remediated chapter teaches from the DSA source spine with definitions, pseudocode, worked traces, correctness reasoning, complexity analysis, examples, and solved exercises.
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: teaching-spine
   summa_targets:
   - 04-stacks-and-queues#def:data-structures-algorithms-stacks-and-queues
   - 04-stacks-and-queues#thm:data-structures-algorithms-stacks-and-queues-test
 - id: topic-hash-tables
-  source: data-structures-algorithms-repo-derived
-  source_note: Repo-derived source records the teaching intent for Hash Tables.
+  source: ods-python-pdf
+  source_note: Remediated chapter teaches from the DSA source spine with definitions, pseudocode, worked traces, correctness reasoning, complexity analysis, examples, and solved exercises.
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: teaching-spine
   summa_targets:
   - 05-hash-tables#def:data-structures-algorithms-hash-tables
   - 05-hash-tables#thm:data-structures-algorithms-hash-tables-test
 - id: topic-trees
-  source: data-structures-algorithms-repo-derived
-  source_note: Repo-derived source records the teaching intent for Trees.
+  source: ods-python-pdf
+  source_note: Remediated chapter teaches from the DSA source spine with definitions, pseudocode, worked traces, correctness reasoning, complexity analysis, examples, and solved exercises.
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: teaching-spine
   summa_targets:
   - 06-trees#def:data-structures-algorithms-trees
   - 06-trees#thm:data-structures-algorithms-trees-test
 - id: topic-binary-search-trees
-  source: data-structures-algorithms-repo-derived
-  source_note: Repo-derived source records the teaching intent for Binary Search Trees.
+  source: ods-python-pdf
+  source_note: Remediated chapter teaches from the DSA source spine with definitions, pseudocode, worked traces, correctness reasoning, complexity analysis, examples, and solved exercises.
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: teaching-spine
   summa_targets:
   - 07-binary-search-trees#def:data-structures-algorithms-binary-search-trees
   - 07-binary-search-trees#thm:data-structures-algorithms-binary-search-trees-test
 - id: topic-heaps
-  source: data-structures-algorithms-repo-derived
-  source_note: Repo-derived source records the teaching intent for Heaps.
+  source: ods-python-pdf
+  source_note: Remediated chapter teaches from the DSA source spine with definitions, pseudocode, worked traces, correctness reasoning, complexity analysis, examples, and solved exercises.
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: teaching-spine
   summa_targets:
   - 08-heaps#def:data-structures-algorithms-heaps
   - 08-heaps#thm:data-structures-algorithms-heaps-test
 - id: topic-graphs
-  source: data-structures-algorithms-repo-derived
-  source_note: Repo-derived source records the teaching intent for Graphs.
+  source: ods-python-pdf
+  source_note: Remediated chapter teaches from the DSA source spine with definitions, pseudocode, worked traces, correctness reasoning, complexity analysis, examples, and solved exercises.
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: teaching-spine
   summa_targets:
   - 09-graphs#def:data-structures-algorithms-graphs
   - 09-graphs#thm:data-structures-algorithms-graphs-test
 - id: topic-graph-search
-  source: data-structures-algorithms-repo-derived
-  source_note: Repo-derived source records the teaching intent for Graph Search.
+  source: ods-python-pdf
+  source_note: Remediated chapter teaches from the DSA source spine with definitions, pseudocode, worked traces, correctness reasoning, complexity analysis, examples, and solved exercises.
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: teaching-spine
   summa_targets:
   - 10-graph-search#def:data-structures-algorithms-graph-search
   - 10-graph-search#thm:data-structures-algorithms-graph-search-test
 - id: topic-shortest-paths
-  source: data-structures-algorithms-repo-derived
-  source_note: Repo-derived source records the teaching intent for Shortest Paths.
+  source: open-guide-dsa-pdf
+  source_note: Remediated chapter teaches from the DSA source spine with definitions, pseudocode, worked traces, correctness reasoning, complexity analysis, examples, and solved exercises.
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: teaching-spine
   summa_targets:
   - 11-shortest-paths#def:data-structures-algorithms-shortest-paths
   - 11-shortest-paths#thm:data-structures-algorithms-shortest-paths-test
 - id: topic-sorting
-  source: data-structures-algorithms-repo-derived
-  source_note: Repo-derived source records the teaching intent for Sorting.
+  source: ods-python-pdf
+  source_note: Remediated chapter teaches from the DSA source spine with definitions, pseudocode, worked traces, correctness reasoning, complexity analysis, examples, and solved exercises.
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: teaching-spine
   summa_targets:
   - 12-sorting#def:data-structures-algorithms-sorting
   - 12-sorting#thm:data-structures-algorithms-sorting-test
 - id: topic-selection
-  source: data-structures-algorithms-repo-derived
-  source_note: Repo-derived source records the teaching intent for Selection.
+  source: open-guide-dsa-pdf
+  source_note: Remediated chapter teaches from the DSA source spine with definitions, pseudocode, worked traces, correctness reasoning, complexity analysis, examples, and solved exercises.
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: teaching-spine
   summa_targets:
   - 13-selection#def:data-structures-algorithms-selection
   - 13-selection#thm:data-structures-algorithms-selection-test
 - id: topic-divide-and-conquer
-  source: data-structures-algorithms-repo-derived
-  source_note: Repo-derived source records the teaching intent for Divide And Conquer.
+  source: open-guide-dsa-pdf
+  source_note: Remediated chapter teaches from the DSA source spine with definitions, pseudocode, worked traces, correctness reasoning, complexity analysis, examples, and solved exercises.
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: teaching-spine
   summa_targets:
   - 14-divide-and-conquer#def:data-structures-algorithms-divide-and-conquer
   - 14-divide-and-conquer#thm:data-structures-algorithms-divide-and-conquer-test
 - id: topic-dynamic-programming
-  source: data-structures-algorithms-repo-derived
-  source_note: Repo-derived source records the teaching intent for Dynamic Programming.
+  source: open-guide-dsa-pdf
+  source_note: Remediated chapter teaches from the DSA source spine with definitions, pseudocode, worked traces, correctness reasoning, complexity analysis, examples, and solved exercises.
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: teaching-spine
   summa_targets:
   - 15-dynamic-programming#def:data-structures-algorithms-dynamic-programming
   - 15-dynamic-programming#thm:data-structures-algorithms-dynamic-programming-test
 - id: topic-greedy-algorithms
-  source: data-structures-algorithms-repo-derived
-  source_note: Repo-derived source records the teaching intent for Greedy Algorithms.
+  source: open-guide-dsa-pdf
+  source_note: Remediated chapter teaches from the DSA source spine with definitions, pseudocode, worked traces, correctness reasoning, complexity analysis, examples, and solved exercises.
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: teaching-spine
   summa_targets:
   - 16-greedy-algorithms#def:data-structures-algorithms-greedy-algorithms
   - 16-greedy-algorithms#thm:data-structures-algorithms-greedy-algorithms-test
 - id: topic-intractability
-  source: data-structures-algorithms-repo-derived
-  source_note: Repo-derived source records the teaching intent for Intractability.
+  source: open-guide-dsa-pdf
+  source_note: Remediated chapter teaches from the DSA source spine with definitions, pseudocode, worked traces, correctness reasoning, complexity analysis, examples, and solved exercises.
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: teaching-spine
   summa_targets:
   - 17-intractability#def:data-structures-algorithms-intractability
   - 17-intractability#thm:data-structures-algorithms-intractability-test
 - id: topic-data-structures-algorithms-synthesis
-  source: data-structures-algorithms-repo-derived
-  source_note: Repo-derived source records the teaching intent for Data Structures
-    Algorithms Synthesis.
+  source: open-guide-dsa-pdf
+  source_note: Remediated chapter teaches from the DSA source spine with definitions, pseudocode, worked traces, correctness reasoning, complexity analysis, examples, and solved exercises.
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: teaching-spine
   summa_targets:
   - 18-data-structures-algorithms-synthesis#def:data-structures-algorithms-data-structures-algorithms-synthesis
   - 18-data-structures-algorithms-synthesis#thm:data-structures-algorithms-data-structures-algorithms-synthesis-test

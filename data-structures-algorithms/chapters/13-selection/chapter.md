@@ -2,7 +2,10 @@
 title: Selection
 status: tested
 sources:
-  - data-structures-algorithms-repo-derived §13
+  - open-guide-dsa-pdf ch.4
+  - ods-python-pdf ch.11
+  - opendsa-everything-web searching
+  - knuth-taocp-vol3-sorting-and-searching ch.5
 kg_deps:
   def:data-structures-algorithms-selection: []
   thm:data-structures-algorithms-selection-test:
@@ -14,105 +17,66 @@ exports:
 
 <!-- markdownlint-disable MD028 MD029 -->
 
-## Question
+# Selection
 
-How should a learner use selection without treating it as a memorized
-formula list?
+## Teaching Target
 
-## Objections
+This remediated chapter teaches from the DSA source spine: [cite: open-guide-dsa-pdf], [cite: ods-python-pdf], [cite: opendsa-everything-web], [cite: knuth-taocp-vol3-sorting-and-searching].
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+Load-bearing ideas:
 
-## On The Contrary
-
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
-
-## Main Answer
-
-> [!def] Data Structures Algorithms Selection {#def:data-structures-algorithms-selection}
-> In this chapter, data structures algorithms selection means the structured object or method used to handle Order statistics, min/max, quickselect, partitioning.
-
-> [!thm] Data Structures Algorithms Selection Test {#thm:data-structures-algorithms-selection-test}
-> A solution for selection is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
-> [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
-
-The load-bearing ideas are:
-
-- Order statistics
-- min/max
+- order statistic
+- minimum and maximum
+- partition
 - quickselect
-- partitioning
-- median
-- expected versus worst-case behavior
-- relation to sorting
-- heaps/top-k
+- expected cost
+- top-k
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+## Definitions And Contracts
 
-The recommended specification for this chapter is: Order statistics, min/max, quickselect, partitioning, median, expected versus worst-case behavior, and relation to sorting and heaps/top-k..
-The material standard is: Defines kth/order-statistic problem; gives partition and quickselect pseudocode; analyzes expected and worst-case costs; compares full sort, heap, and selection approaches; exercises include partition traces and top-k/median algorithm choice..
+> [!def] Selection Core Idea {#def:data-structures-algorithms-selection}
+> The kth order statistic is the item that would appear at rank `k` in sorted order under a stated zero-based or one-based convention.
 
-> [!example] Routine construction {#ex:13-selection-routine}
-> **Problem.** Build a small example involving Order statistics.
->
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
->
-> **Steps.**
->
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+Selection asks for part of the order, not the whole sorted list. Quickselect partitions around a pivot and recurses only into the side containing the target rank. A heap can maintain top-k items without sorting all data.
 
-> [!example] Diagnostic check {#ex:13-selection-diagnostic}
-> **Problem.** Explain how a solution can fail when handling min/max.
->
-> **Setup.** Track the hypothesis or invariant before computing.
->
-> **Steps.**
->
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+## Pseudocode
 
-## Working Method
+```text
+select(A, k):
+    choose pivot p
+    partition A into L (<p), E (=p), G (>p)
+    if k < len(L): return select(L,k)
+    if k < len(L)+len(E): return p
+    return select(G, k-len(L)-len(E))
+```
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+## Worked Trace
 
-## Common Failure Mode
+Find zero-based `k=2` in `[7,2,9,4,5]` with pivot 5. Partition gives `L=[2,4]`, `E=[5]`, `G=[7,9]`. Rank 2 lies in `E`, so answer is 5.
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+## Correctness And Cost
 
-## Replies
+> [!thm] Selection Use Test {#thm:data-structures-algorithms-selection-test}
+> A solution is complete only when it states the contract, traces the construction, gives a correctness reason, and derives the relevant cost.
+> [!proof]
+> The contract fixes the required output. The invariant, recurrence, exchange step, or representation rule explains why the construction returns that output. The cost follows from the operations actually performed.
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+Randomized quickselect has expected `O(n)` time because enough pivots discard a constant fraction. Worst-case pivots give `O(n^2)`. Sorting costs `O(n log n)` but gives all ranks. A size-k heap costs `O(n log k)` for top-k streams.
+
+## Failure Diagnostics
+
+Always state whether k is zero-based. Do not return kth distinct value unless requested; duplicates occupy multiple ranks.
+
+## Worked Examples
+
+### Worked Example 1: Partition rank
+
+**Problem.** For `[8,1,6,3,6]` pivot 6, which ranks does the equal group cover?
+
+**Solution.** Smaller group length 2; two equal 6s cover zero-based ranks 2 and 3.
+
+### Worked Example 2: Top-k choice
+
+**Problem.** Stream one million numbers and keep 10 largest.
+
+**Solution.** Maintain a size-10 min-heap and discard values not larger than the heap minimum.

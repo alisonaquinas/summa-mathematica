@@ -1,26 +1,26 @@
 [
   {
-    "id": "ex:01-algorithmic-thinking-routine",
-    "problem": "Build a small example involving Algorithm definition.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:01-algorithmic-thinking-worked-1",
+    "problem": "Trace `max_index` on `[3,1,6,6,2]`.",
+    "setup": "Topic: Algorithmic Thinking; focus: Invariant trace.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "State the contract or representation.",
+      "Trace the concrete state changes.",
+      "Check the result against the rule."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "The `best` values are 0,0,2,2,2; output is index 2.",
+    "check": "The answer must satisfy the chapter invariant or operation contract."
   },
   {
-    "id": "ex:01-algorithmic-thinking-diagnostic",
-    "problem": "Explain how a solution can fail when handling input/output contracts.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:01-algorithmic-thinking-worked-2",
+    "problem": "Test the claim that `best` is always the final index scanned on `[8,5,4]`.",
+    "setup": "Topic: Algorithmic Thinking; focus: Counterexample.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "State the contract or representation.",
+      "Trace the concrete state changes.",
+      "Check the result against the rule."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "The final scanned index is 2, but the correct maximum index is 0, so the claim is false.",
+    "check": "The answer must satisfy the chapter invariant or operation contract."
   }
 ]

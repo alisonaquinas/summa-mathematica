@@ -2,7 +2,8 @@
 title: Greedy Algorithms
 status: tested
 sources:
-  - data-structures-algorithms-repo-derived §16
+  - open-guide-dsa-pdf ch.10
+  - opendsa-everything-web greedy-algorithms
 kg_deps:
   def:data-structures-algorithms-greedy-algorithms: []
   thm:data-structures-algorithms-greedy-algorithms-test:
@@ -14,103 +15,69 @@ exports:
 
 <!-- markdownlint-disable MD028 MD029 -->
 
-## Question
+# Greedy Algorithms
 
-How should a learner use greedy algorithms without treating it as a memorized
-formula list?
+## Teaching Target
 
-## Objections
+This remediated chapter teaches from the DSA source spine: [cite: open-guide-dsa-pdf], [cite: opendsa-everything-web].
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+Load-bearing ideas:
 
-## On The Contrary
+- local choice
+- exchange proof
+- staying ahead
+- counterexample
+- interval scheduling
+- Huffman-style merging
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+## Definitions And Contracts
 
-## Main Answer
+> [!def] Greedy Algorithms Core Idea {#def:data-structures-algorithms-greedy-algorithms}
+> A greedy algorithm commits to a locally best-looking choice and never revises it; it is correct only when a proof shows that such choices can be part of an optimum.
 
-> [!def] Data Structures Algorithms Greedy Algorithms {#def:data-structures-algorithms-greedy-algorithms}
-> In this chapter, data structures algorithms greedy algorithms means the structured object or method used to handle Greedy choice, exchange arguments, staying-ahead proofs, matroid-like intuition where appropriate.
+Greedy design is proof-sensitive. For interval scheduling, choose the compatible interval with earliest finish time. The proof exchanges the first interval of an optimum for the greedy one because it finishes no later and leaves later intervals feasible.
 
-> [!thm] Data Structures Algorithms Greedy Algorithms Test {#thm:data-structures-algorithms-greedy-algorithms-test}
-> A solution for greedy algorithms is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+## Pseudocode
+
+```text
+activity_selection(intervals):
+    sort intervals by finish time
+    chosen = []
+    current_finish = -infinity
+    for interval in intervals:
+        if interval.start >= current_finish:
+            chosen.append(interval)
+            current_finish = interval.finish
+    return chosen
+```
+
+## Worked Trace
+
+Intervals `A(0,6)`, `B(1,2)`, `C(2,4)`, `D(4,7)`. Earliest finish picks `B`, then `C`, then `D`, giving 3 intervals. Earliest start picks `A` and gets only 1.
+
+## Correctness And Cost
+
+> [!thm] Greedy Algorithms Use Test {#thm:data-structures-algorithms-greedy-algorithms-test}
+> A solution is complete only when it states the contract, traces the construction, gives a correctness reason, and derives the relevant cost.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> The contract fixes the required output. The invariant, recurrence, exchange step, or representation rule explains why the construction returns that output. The cost follows from the operations actually performed.
 
-The load-bearing ideas are:
+Exchange proof: compare greedy first interval `G` with the first interval `O` in an optimal schedule. Since `G` finishes no later than `O`, replacing `O` by `G` preserves all later compatibility. Repeat inductively.
 
-- Greedy choice
-- exchange arguments
-- staying-ahead proofs
-- matroid-like intuition where appropriate
-- counterexamples
-- interval/activity/Huffman-style cases
+## Failure Diagnostics
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+A greedy algorithm without proof is a heuristic. Coin change shows the risk: denominations 1,3,4 and amount 6 make largest-first choose 4+1+1, while optimum is 3+3.
 
-The recommended specification for this chapter is: Greedy choice, exchange arguments, staying-ahead proofs, matroid-like intuition where appropriate, counterexamples, and interval/activity/Huffman-style cases..
-The material standard is: States local choice rule; proves correctness with exchange or staying-ahead argument; includes counterexample where greedy fails; compares with DP when greedy preconditions fail; exercises require proving or refuting greedy strategies..
+## Worked Examples
 
-> [!example] Routine construction {#ex:16-greedy-algorithms-routine}
-> **Problem.** Build a small example involving Greedy choice.
->
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
->
-> **Steps.**
->
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+### Worked Example 1: Interval trace
 
-> [!example] Diagnostic check {#ex:16-greedy-algorithms-diagnostic}
-> **Problem.** Explain how a solution can fail when handling exchange arguments.
->
-> **Setup.** Track the hypothesis or invariant before computing.
->
-> **Steps.**
->
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+**Problem.** Choose from `(0,3),(1,2),(2,4),(3,5)` by earliest finish.
 
-## Working Method
+**Solution.** Pick `(1,2)`, then `(2,4)`; skip intervals incompatible with current finish.
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+### Worked Example 2: Coin counterexample
 
-## Common Failure Mode
+**Problem.** Use greedy coins 1,3,4 for amount 6.
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
-
-## Replies
-
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+**Solution.** Greedy gives 4+1+1; optimum is 3+3.

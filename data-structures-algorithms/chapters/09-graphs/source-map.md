@@ -1,7 +1,12 @@
 # Source Map
 
-- Clean-room source: `data-structures-algorithms-repo-derived` §9.
-- Boundary source: standard syllabus scope for graphs was checked for
-  topic coverage only.
-- Load-bearing topics: Graph terminology, directed/undirected/weighted/unweighted graphs, vertices/edges/degrees/paths/components, adjacency matrix versus list, sparse versus dense tradeoffs.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+Load-bearing sources used for teaching alignment:
+
+- `ods-python-pdf ch.12`: Open Data Structures implementation backbone
+- `open-guide-dsa-pdf ch.11`: Open Guide concept-first sequence
+- `opendsa-everything-web graphs`: OpenDSA module boundary map
+
+Chapter remediation:
+- Replaced generic scaffold prose with source-aligned DSA teaching.
+- Added pseudocode, traces, correctness and complexity reasoning, examples, and solved exercises.
+- Rights posture: clean-room synthesis; no restricted prose copied.

@@ -17,5 +17,13 @@
   "exports": [
     "def:data-structures-algorithms-arrays-and-lists",
     "thm:data-structures-algorithms-arrays-and-lists-test"
-  ]
+  ],
+  "teaching_evidence": {
+    "has_pseudocode": true,
+    "has_worked_trace": true,
+    "has_correctness_or_proof_reasoning": true,
+    "has_complexity_reasoning": true,
+    "has_diagnostic_exercises": true,
+    "source_aligned": true
+  }
 }

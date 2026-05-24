@@ -1,7 +1,12 @@
 # Source Map
 
-- Clean-room source: `data-structures-algorithms-repo-derived` §11.
-- Boundary source: standard syllabus scope for shortest paths was checked for
-  topic coverage only.
-- Load-bearing topics: Weighted shortest paths, relaxation, Dijkstra assumptions, priority queues, Bellman-Ford with negative edges, unweighted BFS relation, path reconstruction.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+Load-bearing sources used for teaching alignment:
+
+- `open-guide-dsa-pdf ch.11`: Open Guide concept-first sequence
+- `opendsa-everything-web shortest-paths`: OpenDSA module boundary map
+- `ods-python-pdf ch.12`: Open Data Structures implementation backbone
+
+Chapter remediation:
+- Replaced generic scaffold prose with source-aligned DSA teaching.
+- Added pseudocode, traces, correctness and complexity reasoning, examples, and solved exercises.
+- Rights posture: clean-room synthesis; no restricted prose copied.

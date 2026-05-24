@@ -17,5 +17,13 @@
   "exports": [
     "def:data-structures-algorithms-shortest-paths",
     "thm:data-structures-algorithms-shortest-paths-test"
-  ]
+  ],
+  "teaching_evidence": {
+    "has_pseudocode": true,
+    "has_worked_trace": true,
+    "has_correctness_or_proof_reasoning": true,
+    "has_complexity_reasoning": true,
+    "has_diagnostic_exercises": true,
+    "source_aligned": true
+  }
 }

@@ -1,26 +1,26 @@
 [
   {
-    "id": "ex:06-trees-routine",
-    "problem": "Build a small example involving Tree terminology.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:06-trees-worked-1",
+    "problem": "Find preorder and postorder for root `r` with children `a,b`, where `a` has child `c`.",
+    "setup": "Topic: Trees; focus: Traversal orders.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "State the contract or representation.",
+      "Trace the concrete state changes.",
+      "Check the result against the rule."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "Preorder `r,a,c,b`; postorder `c,a,b,r`.",
+    "check": "The answer must satisfy the chapter invariant or operation contract."
   },
   {
-    "id": "ex:06-trees-diagnostic",
-    "problem": "Explain how a solution can fail when handling rooted/binary trees.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:06-trees-worked-2",
+    "problem": "A chain of 6 nodes has what edge-height?",
+    "setup": "Topic: Trees; focus: Height count.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "State the contract or representation.",
+      "Trace the concrete state changes.",
+      "Check the result against the rule."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "Height 5, because the longest root-leaf path has 5 edges.",
+    "check": "The answer must satisfy the chapter invariant or operation contract."
   }
 ]

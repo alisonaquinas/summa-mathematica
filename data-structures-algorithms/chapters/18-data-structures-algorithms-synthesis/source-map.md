@@ -1,7 +1,12 @@
 # Source Map
 
-- Clean-room source: `data-structures-algorithms-repo-derived` §18.
-- Boundary source: standard syllabus scope for data structures algorithms synthesis was checked for
-  topic coverage only.
-- Load-bearing topics: Algorithm/structure selection, workload modeling, representation tradeoffs, complexity-driven design, end-to-end problem solving across arrays, hashes, trees, heaps.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+Load-bearing sources used for teaching alignment:
+
+- `open-guide-dsa-pdf ch.1`: Open Guide concept-first sequence
+- `ods-python-pdf ch.1`: Open Data Structures implementation backbone
+- `opendsa-everything-web index`: OpenDSA module boundary map
+
+Chapter remediation:
+- Replaced generic scaffold prose with source-aligned DSA teaching.
+- Added pseudocode, traces, correctness and complexity reasoning, examples, and solved exercises.
+- Rights posture: clean-room synthesis; no restricted prose copied.

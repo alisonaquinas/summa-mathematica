@@ -2,23 +2,25 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on shortest paths.
+Teach with definitions, pseudocode, traces, correctness reasoning, complexity analysis, examples, and solved exercises.
 
 ## Sequence
 
-- Weighted shortest paths
+- weighted paths
 - relaxation
-- Dijkstra assumptions
-- priority queues
-- Bellman-Ford with negative edges
-- unweighted BFS relation
-- path reconstruction
-- worked routine example
-- diagnostic example
-- practice with verification
+- Dijkstra
+- Bellman-Ford
+- negative edges
+- predecessor reconstruction
+- pseudocode
+- worked trace
+- correctness and cost
+- diagnostics
+- five solved exercise types
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- State the invariant or model.
+- Trace a small instance.
+- Derive operation costs.
+- Diagnose a near miss.

@@ -2,24 +2,25 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on selection.
+Teach with definitions, pseudocode, traces, correctness reasoning, complexity analysis, examples, and solved exercises.
 
 ## Sequence
 
-- Order statistics
-- min/max
+- order statistic
+- minimum and maximum
+- partition
 - quickselect
-- partitioning
-- median
-- expected versus worst-case behavior
-- relation to sorting
-- heaps/top-k
-- worked routine example
-- diagnostic example
-- practice with verification
+- expected cost
+- top-k
+- pseudocode
+- worked trace
+- correctness and cost
+- diagnostics
+- five solved exercise types
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- State the invariant or recurrence.
+- Trace a small instance.
+- Derive operation costs.
+- Diagnose a near miss.

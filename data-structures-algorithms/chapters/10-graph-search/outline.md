@@ -2,24 +2,26 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on graph search.
+Teach with definitions, pseudocode, traces, correctness reasoning, complexity analysis, examples, and solved exercises.
 
 ## Sequence
 
 - BFS
 - DFS
-- visited state
-- queues/stacks/recursion
-- reachability
-- connected components
-- unweighted shortest paths
-- topological order for DAGs
-- worked routine example
-- diagnostic example
-- practice with verification
+- visited set
+- frontier
+- components
+- topological order
+- O(V+E)
+- pseudocode
+- worked trace
+- correctness and cost
+- diagnostics
+- five solved exercise types
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- State the invariant or model.
+- Trace a small instance.
+- Derive operation costs.
+- Diagnose a near miss.

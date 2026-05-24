@@ -1,7 +1,12 @@
 # Source Map
 
-- Clean-room source: `data-structures-algorithms-repo-derived` §3.
-- Boundary source: standard syllabus scope for arrays and lists was checked for
-  topic coverage only.
-- Load-bearing topics: Static arrays, dynamic arrays, logical size versus capacity, indexing, insertion/deletion shifts, resizing, amortized append, circular buffers.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+Load-bearing sources used for teaching alignment:
+
+- `ods-python-pdf ch.2`: Open Data Structures implementation backbone
+- `open-guide-dsa-pdf ch.5`: Open Guide concept-first sequence
+- `opendsa-everything-web linear-structures`: OpenDSA module boundary map
+
+Chapter remediation:
+- Replaced generic scaffold prose with source-aligned DSA teaching.
+- Added pseudocode, worked traces, correctness and complexity reasoning, examples, and solved exercises.
+- Rights posture: clean-room synthesis; no restricted prose copied.

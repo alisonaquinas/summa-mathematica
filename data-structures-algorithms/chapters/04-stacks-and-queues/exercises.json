@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:04-stacks-and-queues-routine",
       "difficulty": "routine",
-      "originality_signature": "04-stacks-and-queues-routine-signature",
+      "prompt": "Trace queue operations `enqueue 4, enqueue 5, dequeue, enqueue 6, dequeue, dequeue`.",
+      "originality_signature": "04-stacks-and-queues-routine-remediated",
       "solution_anchor": "sol:04-stacks-and-queues-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:04-stacks-and-queues-conceptual",
       "difficulty": "medium",
-      "originality_signature": "04-stacks-and-queues-conceptual-signature",
+      "prompt": "Why does BFS use a queue, not a stack?",
+      "originality_signature": "04-stacks-and-queues-conceptual-remediated",
       "solution_anchor": "sol:04-stacks-and-queues-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:04-stacks-and-queues-derivation",
       "difficulty": "medium",
-      "originality_signature": "04-stacks-and-queues-derivation-signature",
+      "prompt": "Give array formulas for circular enqueue/dequeue.",
+      "originality_signature": "04-stacks-and-queues-derivation-remediated",
       "solution_anchor": "sol:04-stacks-and-queues-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:04-stacks-and-queues-synthesis",
       "difficulty": "medium",
-      "originality_signature": "04-stacks-and-queues-synthesis-signature",
+      "prompt": "Give a deque use case.",
+      "originality_signature": "04-stacks-and-queues-synthesis-remediated",
       "solution_anchor": "sol:04-stacks-and-queues-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:04-stacks-and-queues-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "04-stacks-and-queues-error-diagnosis-signature",
+      "prompt": "Why is `head == tail` ambiguous?",
+      "originality_signature": "04-stacks-and-queues-error-diagnosis-remediated",
       "solution_anchor": "sol:04-stacks-and-queues-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:04-stacks-and-queues-routine",
       "exercise_anchor": "exr:04-stacks-and-queues-routine",
-      "solution": "For stacks and queues, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Outputs are 4,5,6."
     },
     {
       "anchor": "sol:04-stacks-and-queues-conceptual",
       "exercise_anchor": "exr:04-stacks-and-queues-conceptual",
-      "solution": "For stacks and queues, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The queue preserves layer order; stack behavior dives down one branch."
     },
     {
       "anchor": "sol:04-stacks-and-queues-derivation",
       "exercise_anchor": "exr:04-stacks-and-queues-derivation",
-      "solution": "For stacks and queues, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Enqueue at `(head+n) mod capacity`; dequeue at `head` then set `head=(head+1) mod capacity`."
     },
     {
       "anchor": "sol:04-stacks-and-queues-synthesis",
       "exercise_anchor": "exr:04-stacks-and-queues-synthesis",
-      "solution": "For stacks and queues, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Sliding-window maximum removes expired items at front and inserts candidates at back."
     },
     {
       "anchor": "sol:04-stacks-and-queues-error-diagnosis",
       "exercise_anchor": "exr:04-stacks-and-queues-error-diagnosis",
-      "solution": "For stacks and queues, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "It can mean empty or full unless size is stored or one slot is reserved."
     }
   ]
 }

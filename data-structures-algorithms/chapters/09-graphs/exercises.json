@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:09-graphs-routine",
       "difficulty": "routine",
-      "originality_signature": "09-graphs-routine-signature",
+      "prompt": "For directed edges `1->2`, `1->3`, `3->2`, give outdegrees.",
+      "originality_signature": "09-graphs-routine-remediated",
       "solution_anchor": "sol:09-graphs-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:09-graphs-conceptual",
       "difficulty": "medium",
-      "originality_signature": "09-graphs-conceptual-signature",
+      "prompt": "When is a matrix preferable?",
+      "originality_signature": "09-graphs-conceptual-remediated",
       "solution_anchor": "sol:09-graphs-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:09-graphs-derivation",
       "difficulty": "medium",
-      "originality_signature": "09-graphs-derivation-signature",
+      "prompt": "Why is undirected list storage `Theta(V+E)`?",
+      "originality_signature": "09-graphs-derivation-remediated",
       "solution_anchor": "sol:09-graphs-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:09-graphs-synthesis",
       "difficulty": "medium",
-      "originality_signature": "09-graphs-synthesis-signature",
+      "prompt": "Model package dependencies.",
+      "originality_signature": "09-graphs-synthesis-remediated",
       "solution_anchor": "sol:09-graphs-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:09-graphs-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "09-graphs-error-diagnosis-signature",
+      "prompt": "One-way roads modeled as undirected. What fails?",
+      "originality_signature": "09-graphs-error-diagnosis-remediated",
       "solution_anchor": "sol:09-graphs-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:09-graphs-routine",
       "exercise_anchor": "exr:09-graphs-routine",
-      "solution": "For graphs, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`out(1)=2`, `out(2)=0`, `out(3)=1`."
     },
     {
       "anchor": "sol:09-graphs-conceptual",
       "exercise_anchor": "exr:09-graphs-conceptual",
-      "solution": "For graphs, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Dense graph or frequent edge-existence queries with acceptable `V^2` storage."
     },
     {
       "anchor": "sol:09-graphs-derivation",
       "exercise_anchor": "exr:09-graphs-derivation",
-      "solution": "For graphs, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "One header per vertex and two neighbor entries per edge."
     },
     {
       "anchor": "sol:09-graphs-synthesis",
       "exercise_anchor": "exr:09-graphs-synthesis",
-      "solution": "For graphs, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use a directed graph and document edge direction, such as dependency -> package."
     },
     {
       "anchor": "sol:09-graphs-error-diagnosis",
       "exercise_anchor": "exr:09-graphs-error-diagnosis",
-      "solution": "For graphs, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Routes may include illegal reverse travel."
     }
   ]
 }

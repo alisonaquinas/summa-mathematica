@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:10-graph-search-routine",
       "difficulty": "routine",
-      "originality_signature": "10-graph-search-routine-signature",
+      "prompt": "Run BFS from `S` on edges `S-A`, `S-B`, `A-C`, `B-C`.",
+      "originality_signature": "10-graph-search-routine-remediated",
       "solution_anchor": "sol:10-graph-search-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:10-graph-search-conceptual",
       "difficulty": "medium",
-      "originality_signature": "10-graph-search-conceptual-signature",
+      "prompt": "Why queue for BFS?",
+      "originality_signature": "10-graph-search-conceptual-remediated",
       "solution_anchor": "sol:10-graph-search-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:10-graph-search-derivation",
       "difficulty": "medium",
-      "originality_signature": "10-graph-search-derivation-signature",
+      "prompt": "Derive adjacency-list BFS cost.",
+      "originality_signature": "10-graph-search-derivation-remediated",
       "solution_anchor": "sol:10-graph-search-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:10-graph-search-synthesis",
       "difficulty": "medium",
-      "originality_signature": "10-graph-search-synthesis-signature",
+      "prompt": "Choose BFS or DFS to test connectedness.",
+      "originality_signature": "10-graph-search-synthesis-remediated",
       "solution_anchor": "sol:10-graph-search-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:10-graph-search-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "10-graph-search-error-diagnosis-signature",
+      "prompt": "Topological sort returns order on a directed cycle. What is wrong?",
+      "originality_signature": "10-graph-search-error-diagnosis-remediated",
       "solution_anchor": "sol:10-graph-search-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:10-graph-search-routine",
       "exercise_anchor": "exr:10-graph-search-routine",
-      "solution": "For graph search, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Distances: `S=0`, `A=B=1`, `C=2`."
     },
     {
       "anchor": "sol:10-graph-search-conceptual",
       "exercise_anchor": "exr:10-graph-search-conceptual",
-      "solution": "For graph search, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Queue order processes all distance-k vertices before distance-k+1 vertices."
     },
     {
       "anchor": "sol:10-graph-search-derivation",
       "exercise_anchor": "exr:10-graph-search-derivation",
-      "solution": "For graph search, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Each vertex enters the queue once and each adjacency entry is scanned once: `O(V+E)`."
     },
     {
       "anchor": "sol:10-graph-search-synthesis",
       "exercise_anchor": "exr:10-graph-search-synthesis",
-      "solution": "For graph search, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Either works; start from one vertex and check whether all vertices were visited."
     },
     {
       "anchor": "sol:10-graph-search-error-diagnosis",
       "exercise_anchor": "exr:10-graph-search-error-diagnosis",
-      "solution": "For graph search, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "A directed cycle has no topological order; cycle detection failed."
     }
   ]
 }

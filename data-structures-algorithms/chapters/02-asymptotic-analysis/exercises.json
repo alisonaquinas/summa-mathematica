@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:02-asymptotic-analysis-routine",
       "difficulty": "routine",
-      "originality_signature": "02-asymptotic-analysis-routine-signature",
+      "prompt": "Classify `5n log n + 20n + 3`.",
+      "originality_signature": "02-asymptotic-analysis-routine-remediated",
       "solution_anchor": "sol:02-asymptotic-analysis-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:02-asymptotic-analysis-conceptual",
       "difficulty": "medium",
-      "originality_signature": "02-asymptotic-analysis-conceptual-signature",
+      "prompt": "Why is `O(n^2)` not the same as `Theta(n^2)`?",
+      "originality_signature": "02-asymptotic-analysis-conceptual-remediated",
       "solution_anchor": "sol:02-asymptotic-analysis-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:02-asymptotic-analysis-derivation",
       "difficulty": "medium",
-      "originality_signature": "02-asymptotic-analysis-derivation-signature",
+      "prompt": "Solve `T(n)=2T(n/2)+1`.",
+      "originality_signature": "02-asymptotic-analysis-derivation-remediated",
       "solution_anchor": "sol:02-asymptotic-analysis-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:02-asymptotic-analysis-synthesis",
       "difficulty": "medium",
-      "originality_signature": "02-asymptotic-analysis-synthesis-signature",
+      "prompt": "Choose a method for `q` membership tests in a fixed list.",
+      "originality_signature": "02-asymptotic-analysis-synthesis-remediated",
       "solution_anchor": "sol:02-asymptotic-analysis-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:02-asymptotic-analysis-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "02-asymptotic-analysis-error-diagnosis-signature",
+      "prompt": "Fix: binary search is `O(1)` because it checks one middle item.",
+      "originality_signature": "02-asymptotic-analysis-error-diagnosis-remediated",
       "solution_anchor": "sol:02-asymptotic-analysis-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:02-asymptotic-analysis-routine",
       "exercise_anchor": "exr:02-asymptotic-analysis-routine",
-      "solution": "For asymptotic analysis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`Theta(n log n)`."
     },
     {
       "anchor": "sol:02-asymptotic-analysis-conceptual",
       "exercise_anchor": "exr:02-asymptotic-analysis-conceptual",
-      "solution": "For asymptotic analysis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`O(n^2)` is only an upper bound; a linear algorithm is also `O(n^2)`."
     },
     {
       "anchor": "sol:02-asymptotic-analysis-derivation",
       "exercise_anchor": "exr:02-asymptotic-analysis-derivation",
-      "solution": "For asymptotic analysis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Level `k` has `2^k` nodes; summing to the leaves gives `Theta(n)`."
     },
     {
       "anchor": "sol:02-asymptotic-analysis-synthesis",
       "exercise_anchor": "exr:02-asymptotic-analysis-synthesis",
-      "solution": "For asymptotic analysis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Linear scan costs `O(nq)`, sorting then binary search costs `O(n log n+q log n)`, hashing costs expected `O(n+q)`."
     },
     {
       "anchor": "sol:02-asymptotic-analysis-error-diagnosis",
       "exercise_anchor": "exr:02-asymptotic-analysis-error-diagnosis",
-      "solution": "For asymptotic analysis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "It checks one middle item per level and has `O(log n)` levels."
     }
   ]
 }

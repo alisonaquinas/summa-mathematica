@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:05-hash-tables-routine",
       "difficulty": "routine",
-      "originality_signature": "05-hash-tables-routine-signature",
+      "prompt": "Compute buckets for 21,22,28 with `m=7`.",
+      "originality_signature": "05-hash-tables-routine-remediated",
       "solution_anchor": "sol:05-hash-tables-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:05-hash-tables-conceptual",
       "difficulty": "medium",
-      "originality_signature": "05-hash-tables-conceptual-signature",
+      "prompt": "Why are hash tables poor for range queries?",
+      "originality_signature": "05-hash-tables-conceptual-remediated",
       "solution_anchor": "sol:05-hash-tables-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:05-hash-tables-derivation",
       "difficulty": "medium",
-      "originality_signature": "05-hash-tables-derivation-signature",
+      "prompt": "What happens when load factor 0.8 exceeds threshold 0.75?",
+      "originality_signature": "05-hash-tables-derivation-remediated",
       "solution_anchor": "sol:05-hash-tables-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:05-hash-tables-synthesis",
       "difficulty": "medium",
-      "originality_signature": "05-hash-tables-synthesis-signature",
+      "prompt": "Choose chaining or open addressing for many deletes.",
+      "originality_signature": "05-hash-tables-synthesis-remediated",
       "solution_anchor": "sol:05-hash-tables-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:05-hash-tables-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "05-hash-tables-error-diagnosis-signature",
+      "prompt": "Why can clearing a deleted slot break linear probing?",
+      "originality_signature": "05-hash-tables-error-diagnosis-remediated",
       "solution_anchor": "sol:05-hash-tables-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:05-hash-tables-routine",
       "exercise_anchor": "exr:05-hash-tables-routine",
-      "solution": "For hash tables, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "21 and 28 map to 0; 22 maps to 1."
     },
     {
       "anchor": "sol:05-hash-tables-conceptual",
       "exercise_anchor": "exr:05-hash-tables-conceptual",
-      "solution": "For hash tables, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Hashing destroys sorted order, so range queries may scan all entries."
     },
     {
       "anchor": "sol:05-hash-tables-derivation",
       "exercise_anchor": "exr:05-hash-tables-derivation",
-      "solution": "For hash tables, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Resize and rehash live keys into a larger table."
     },
     {
       "anchor": "sol:05-hash-tables-synthesis",
       "exercise_anchor": "exr:05-hash-tables-synthesis",
-      "solution": "For hash tables, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Chaining is simpler; open addressing needs tombstones or cluster repair."
     },
     {
       "anchor": "sol:05-hash-tables-error-diagnosis",
       "exercise_anchor": "exr:05-hash-tables-error-diagnosis",
-      "solution": "For hash tables, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Search may stop early at the empty slot and miss keys placed later in the probe chain."
     }
   ]
 }

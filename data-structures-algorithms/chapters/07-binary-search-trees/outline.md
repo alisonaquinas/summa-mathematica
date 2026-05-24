@@ -2,7 +2,7 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on binary search trees.
+Teach with definitions, pseudocode, traces, correctness reasoning, complexity analysis, examples, and solved exercises.
 
 ## Sequence
 
@@ -10,16 +10,17 @@ Replace the generic scaffold with a topic-specific chapter on binary search tree
 - search
 - insert
 - delete cases
-- predecessor/successor
+- predecessor and successor
 - height dependence
-- imbalance
-- relation to balanced trees
-- worked routine example
-- diagnostic example
-- practice with verification
+- pseudocode
+- worked trace
+- correctness and cost
+- diagnostics
+- five solved exercise types
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- State the invariant or model.
+- Trace a small instance.
+- Derive operation costs.
+- Diagnose a near miss.

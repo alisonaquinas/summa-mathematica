@@ -1,26 +1,26 @@
 [
   {
-    "id": "ex:13-selection-routine",
-    "problem": "Build a small example involving Order statistics.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:13-selection-worked-1",
+    "problem": "For `[8,1,6,3,6]` pivot 6, which ranks does the equal group cover?",
+    "setup": "Topic: Selection; focus: Partition rank.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "State the contract or representation.",
+      "Trace the concrete state changes.",
+      "Check the result against the rule."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "Smaller group length 2; two equal 6s cover zero-based ranks 2 and 3.",
+    "check": "The answer must satisfy the chapter invariant or operation contract."
   },
   {
-    "id": "ex:13-selection-diagnostic",
-    "problem": "Explain how a solution can fail when handling min/max.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:13-selection-worked-2",
+    "problem": "Stream one million numbers and keep 10 largest.",
+    "setup": "Topic: Selection; focus: Top-k choice.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "State the contract or representation.",
+      "Trace the concrete state changes.",
+      "Check the result against the rule."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "Maintain a size-10 min-heap and discard values not larger than the heap minimum.",
+    "check": "The answer must satisfy the chapter invariant or operation contract."
   }
 ]

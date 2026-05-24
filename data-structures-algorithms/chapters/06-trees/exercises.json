@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:06-trees-routine",
       "difficulty": "routine",
-      "originality_signature": "06-trees-routine-signature",
+      "prompt": "Give level order for root `A`, children `B,C`, and `C` children `D,E`.",
+      "originality_signature": "06-trees-routine-remediated",
       "solution_anchor": "sol:06-trees-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:06-trees-conceptual",
       "difficulty": "medium",
-      "originality_signature": "06-trees-conceptual-signature",
+      "prompt": "Why does traversal cost depend on size, not height alone?",
+      "originality_signature": "06-trees-conceptual-remediated",
       "solution_anchor": "sol:06-trees-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:06-trees-derivation",
       "difficulty": "medium",
-      "originality_signature": "06-trees-derivation-signature",
+      "prompt": "Prove preorder visits each node once.",
+      "originality_signature": "06-trees-derivation-remediated",
       "solution_anchor": "sol:06-trees-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:06-trees-synthesis",
       "difficulty": "medium",
-      "originality_signature": "06-trees-synthesis-signature",
+      "prompt": "Choose parent pointers or child lists for frequent upward navigation.",
+      "originality_signature": "06-trees-synthesis-remediated",
       "solution_anchor": "sol:06-trees-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:06-trees-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "06-trees-error-diagnosis-signature",
+      "prompt": "Why is a root-child-back-to-root link not a tree?",
+      "originality_signature": "06-trees-error-diagnosis-remediated",
       "solution_anchor": "sol:06-trees-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:06-trees-routine",
       "exercise_anchor": "exr:06-trees-routine",
-      "solution": "For trees, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`A,B,C,D,E`."
     },
     {
       "anchor": "sol:06-trees-conceptual",
       "exercise_anchor": "exr:06-trees-conceptual",
-      "solution": "For trees, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Traversal visits every node; height only bounds recursion depth."
     },
     {
       "anchor": "sol:06-trees-derivation",
       "exercise_anchor": "exr:06-trees-derivation",
-      "solution": "For trees, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Induct on tree size: visit root once, then disjoint subtrees once by induction."
     },
     {
       "anchor": "sol:06-trees-synthesis",
       "exercise_anchor": "exr:06-trees-synthesis",
-      "solution": "For trees, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use parent pointers if moving from child to parent is common."
     },
     {
       "anchor": "sol:06-trees-error-diagnosis",
       "exercise_anchor": "exr:06-trees-error-diagnosis",
-      "solution": "For trees, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "It creates a cycle, so traversal may not terminate and the tree definition fails."
     }
   ]
 }

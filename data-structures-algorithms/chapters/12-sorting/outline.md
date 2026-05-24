@@ -2,24 +2,27 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on sorting.
+Teach with definitions, pseudocode, traces, correctness reasoning, complexity analysis, examples, and solved exercises.
 
 ## Sequence
 
-- Simple sorts
-- mergesort
-- quicksort
-- heapsort
-- counting/radix sort
+- comparison sorts
 - stability
 - in-place memory
-- comparison lower bound
-- worked routine example
-- diagnostic example
-- practice with verification
+- merge sort
+- quick sort
+- heap sort
+- counting and radix sort
+- lower bound
+- pseudocode
+- worked trace
+- correctness and cost
+- diagnostics
+- five solved exercise types
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- State the invariant or model.
+- Trace a small instance.
+- Derive operation costs.
+- Diagnose a near miss.

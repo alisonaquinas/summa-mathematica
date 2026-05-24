@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:07-binary-search-trees-routine",
       "difficulty": "routine",
-      "originality_signature": "07-binary-search-trees-routine-signature",
+      "prompt": "Insert 5,2,8,1,3 and give the path for 3.",
+      "originality_signature": "07-binary-search-trees-routine-remediated",
       "solution_anchor": "sol:07-binary-search-trees-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:07-binary-search-trees-conceptual",
       "difficulty": "medium",
-      "originality_signature": "07-binary-search-trees-conceptual-signature",
+      "prompt": "Why is sorted insertion bad?",
+      "originality_signature": "07-binary-search-trees-conceptual-remediated",
       "solution_anchor": "sol:07-binary-search-trees-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:07-binary-search-trees-derivation",
       "difficulty": "medium",
-      "originality_signature": "07-binary-search-trees-derivation-signature",
+      "prompt": "State the bounds validation rule.",
+      "originality_signature": "07-binary-search-trees-derivation-remediated",
       "solution_anchor": "sol:07-binary-search-trees-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:07-binary-search-trees-synthesis",
       "difficulty": "medium",
-      "originality_signature": "07-binary-search-trees-synthesis-signature",
+      "prompt": "Hash table or BST for sorted iteration?",
+      "originality_signature": "07-binary-search-trees-synthesis-remediated",
       "solution_anchor": "sol:07-binary-search-trees-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:07-binary-search-trees-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "07-binary-search-trees-error-diagnosis-signature",
+      "prompt": "Deletion copies successor but leaves old successor. What fails?",
+      "originality_signature": "07-binary-search-trees-error-diagnosis-remediated",
       "solution_anchor": "sol:07-binary-search-trees-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:07-binary-search-trees-routine",
       "exercise_anchor": "exr:07-binary-search-trees-routine",
-      "solution": "For binary search trees, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Path is 5 -> 2 -> 3."
     },
     {
       "anchor": "sol:07-binary-search-trees-conceptual",
       "exercise_anchor": "exr:07-binary-search-trees-conceptual",
-      "solution": "For binary search trees, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "It creates a chain with height `n-1`."
     },
     {
       "anchor": "sol:07-binary-search-trees-derivation",
       "exercise_anchor": "exr:07-binary-search-trees-derivation",
-      "solution": "For binary search trees, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Require `low < key < high`, recurse left with high=`key`, right with low=`key`."
     },
     {
       "anchor": "sol:07-binary-search-trees-synthesis",
       "exercise_anchor": "exr:07-binary-search-trees-synthesis",
-      "solution": "For binary search trees, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use a BST or balanced BST; hash tables do not maintain order."
     },
     {
       "anchor": "sol:07-binary-search-trees-error-diagnosis",
       "exercise_anchor": "exr:07-binary-search-trees-error-diagnosis",
-      "solution": "For binary search trees, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The key appears twice and set semantics or duplicate policy breaks."
     }
   ]
 }

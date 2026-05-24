@@ -2,7 +2,8 @@
 title: Intractability
 status: tested
 sources:
-  - data-structures-algorithms-repo-derived §17
+  - open-guide-dsa-pdf ch.12
+  - opendsa-everything-web limits-of-computing
 kg_deps:
   def:data-structures-algorithms-intractability: []
   thm:data-structures-algorithms-intractability-test:
@@ -14,102 +15,66 @@ exports:
 
 <!-- markdownlint-disable MD028 MD029 -->
 
-## Question
+# Intractability
 
-How should a learner use intractability without treating it as a memorized
-formula list?
+## Teaching Target
 
-## Objections
+This remediated chapter teaches from the DSA source spine: [cite: open-guide-dsa-pdf], [cite: opendsa-everything-web].
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+Load-bearing ideas:
 
-## On The Contrary
-
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
-
-## Main Answer
-
-> [!def] Data Structures Algorithms Intractability {#def:data-structures-algorithms-intractability}
-> In this chapter, data structures algorithms intractability means the structured object or method used to handle Decision versus optimization, P/NP/NP-hard/NP-complete, reductions, certificates.
-
-> [!thm] Data Structures Algorithms Intractability Test {#thm:data-structures-algorithms-intractability-test}
-> A solution for intractability is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
-> [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
-
-The load-bearing ideas are:
-
-- Decision versus optimization
-- P/NP/NP-hard/NP-complete
-- reductions
+- decision problems
+- P and NP
 - certificates
-- exact versus approximate/heuristic/parameterized coping strategies
+- NP-hard
+- NP-complete
+- reductions
+- coping strategies
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+## Definitions And Contracts
 
-The recommended specification for this chapter is: Decision versus optimization, P/NP/NP-hard/NP-complete, reductions, certificates, and exact versus approximate/heuristic/parameterized coping strategies..
-The material standard is: Defines decision version before hardness claims; includes at least one reduction walkthrough; distinguishes NP-hard from NP-complete; lists coping strategies with tradeoffs; exercises formulate decision problems and choose practical responses..
+> [!def] Intractability Core Idea {#def:data-structures-algorithms-intractability}
+> A decision problem is in NP if every yes instance has a polynomial-size certificate verifiable in polynomial time; it is NP-complete if it is in NP and every NP problem reduces to it.
 
-> [!example] Routine construction {#ex:17-intractability-routine}
-> **Problem.** Build a small example involving Decision versus optimization.
->
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
->
-> **Steps.**
->
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+Convert optimization to decision form before discussing NP-completeness: ask whether a tour of length at most `K` exists, not merely for the shortest tour. A verifier checks a proposed tour quickly. Hardness comes from reductions between problems, not from failing to find a fast algorithm.
 
-> [!example] Diagnostic check {#ex:17-intractability-diagnostic}
-> **Problem.** Explain how a solution can fail when handling P/NP/NP-hard/NP-complete.
->
-> **Setup.** Track the hypothesis or invariant before computing.
->
-> **Steps.**
->
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+## Pseudocode
 
-## Working Method
+```text
+verify_hamiltonian_cycle(G, certificate):
+    check certificate lists every vertex once
+    for each consecutive pair, including last to first:
+        check the edge exists
+    return true if all checks pass
+```
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+## Worked Trace
 
-## Common Failure Mode
+For certificate `[A,B,C,D]`, verify uniqueness and edges `A-B`, `B-C`, `C-D`, `D-A`. If one edge is absent, that certificate fails; another certificate might still work.
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+## Correctness And Cost
 
-## Replies
+> [!thm] Intractability Use Test {#thm:data-structures-algorithms-intractability-test}
+> A solution is complete only when it states the contract, traces the construction, gives a correctness reason, and derives the relevant cost.
+> [!proof]
+> The contract fixes the required output. The invariant, recurrence, exchange step, or representation rule explains why the construction returns that output. The cost follows from the operations actually performed.
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+`NP-hard` does not imply membership in NP. `NP-complete` means both hard and in NP. Practical responses include exact exponential search for small instances, approximation, parameterized methods, heuristics, randomized search, and exploiting special input structure.
+
+## Failure Diagnostics
+
+Do not prove NP-completeness by showing one algorithm is slow. Do not confuse checking a certificate with finding it. Do not call optimization TSP NP-complete without naming the decision version.
+
+## Worked Examples
+
+### Worked Example 1: Decision conversion
+
+**Problem.** Convert minimum vertex cover to decision form.
+
+**Solution.** Ask whether graph `G` has a vertex cover of size at most `K`.
+
+### Worked Example 2: Certificate check
+
+**Problem.** Subset-sum target 10 with certificate `{3,7}`.
+
+**Solution.** Check both numbers occur in the instance and sum to 10.

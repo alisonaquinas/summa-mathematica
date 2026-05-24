@@ -2,22 +2,25 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on greedy algorithms.
+Teach with definitions, pseudocode, traces, correctness reasoning, complexity analysis, examples, and solved exercises.
 
 ## Sequence
 
-- Greedy choice
-- exchange arguments
-- staying-ahead proofs
-- matroid-like intuition where appropriate
-- counterexamples
-- interval/activity/Huffman-style cases
-- worked routine example
-- diagnostic example
-- practice with verification
+- local choice
+- exchange proof
+- staying ahead
+- counterexample
+- interval scheduling
+- Huffman-style merging
+- pseudocode
+- worked trace
+- correctness and cost
+- diagnostics
+- five solved exercise types
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- State the proof obligation or workload.
+- Trace a small instance.
+- Derive operation costs.
+- Diagnose a near miss.

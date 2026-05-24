@@ -2,7 +2,9 @@
 title: Binary Search Trees
 status: tested
 sources:
-  - data-structures-algorithms-repo-derived §7
+  - ods-python-pdf ch.6
+  - open-guide-dsa-pdf ch.8
+  - opendsa-everything-web binary-search-trees
 kg_deps:
   def:data-structures-algorithms-binary-search-trees: []
   thm:data-structures-algorithms-binary-search-trees-test:
@@ -14,105 +16,66 @@ exports:
 
 <!-- markdownlint-disable MD028 MD029 -->
 
-## Question
+# Binary Search Trees
 
-How should a learner use binary search trees without treating it as a memorized
-formula list?
+## Teaching Target
 
-## Objections
+This remediated chapter teaches from the DSA source spine: [cite: ods-python-pdf], [cite: open-guide-dsa-pdf], [cite: opendsa-everything-web].
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
-
-## On The Contrary
-
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
-
-## Main Answer
-
-> [!def] Data Structures Algorithms Binary Search Trees {#def:data-structures-algorithms-binary-search-trees}
-> In this chapter, data structures algorithms binary search trees means the structured object or method used to handle BST invariant, search, insert, delete cases.
-
-> [!thm] Data Structures Algorithms Binary Search Trees Test {#thm:data-structures-algorithms-binary-search-trees-test}
-> A solution for binary search trees is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
-> [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
-
-The load-bearing ideas are:
+Load-bearing ideas:
 
 - BST invariant
 - search
 - insert
 - delete cases
-- predecessor/successor
+- predecessor and successor
 - height dependence
-- imbalance
-- relation to balanced trees
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+## Definitions And Contracts
 
-The recommended specification for this chapter is: BST invariant, search, insert, delete cases, predecessor/successor, height dependence, imbalance, and relation to balanced trees..
-The material standard is: States BST invariant before operations; includes search/insert/delete pseudocode with all deletion cases; analyzes `O(h)` and explains worst-case `h = n`; includes operation traces and invalid-BST detection..
+> [!def] Binary Search Trees Core Idea {#def:data-structures-algorithms-binary-search-trees}
+> A binary search tree stores keys so every key in a node left subtree is smaller and every key in the right subtree is larger, subject to a fixed duplicate policy.
 
-> [!example] Routine construction {#ex:07-binary-search-trees-routine}
-> **Problem.** Build a small example involving BST invariant.
->
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
->
-> **Steps.**
->
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+The invariant must hold at every node, not only between parents and children. Search compares with the current key and discards one subtree. Insert follows the failed search path. Delete handles leaf, one-child, and two-child cases; the two-child case moves a predecessor or successor then removes the moved node.
 
-> [!example] Diagnostic check {#ex:07-binary-search-trees-diagnostic}
-> **Problem.** Explain how a solution can fail when handling search.
->
-> **Setup.** Track the hypothesis or invariant before computing.
->
-> **Steps.**
->
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+## Pseudocode
 
-## Working Method
+```text
+search(u, k):
+    while u is not null:
+        if k == u.key: return u
+        if k < u.key: u = u.left
+        else: u = u.right
+    return null
+```
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+## Worked Trace
 
-## Common Failure Mode
+Insert 8,3,10,1,6,14,4. Search for 4: compare with 8, go left to 3, go right to 6, go left to 4. Deleting key 3 with successor replacement copies 4 into that node and removes the old leaf 4 under 6.
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+## Correctness And Cost
 
-## Replies
+> [!thm] Binary Search Trees Use Test {#thm:data-structures-algorithms-binary-search-trees-test}
+> A solution is complete only when it states the contract, traces the construction, gives a correctness reason, and derives the relevant cost.
+> [!proof]
+> The contract fixes the required output. The invariant, recurrence, exchange step, or representation rule explains why the construction returns that output. The cost follows from the operations actually performed.
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+Search, insert, and delete follow one root-to-leaf path and cost `O(h)`. Balanced height gives `O(log n)`; sorted insertion into a plain BST gives height `n-1`. The comparison step is correct because the invariant excludes the discarded subtree.
+
+## Failure Diagnostics
+
+Checking only parent-child order misses violations such as root 10, right child 15, and 15 left child 8. Validation needs inherited lower and upper bounds.
+
+## Worked Examples
+
+### Worked Example 1: Search path
+
+**Problem.** Root 20, left 10, right 30, and 10 right child 15: search for 15.
+
+**Solution.** Compare 15<20, go left; 15>10, go right; find 15.
+
+### Worked Example 2: Invariant violation
+
+**Problem.** Root 10 has right child 15, and 15 left child 8. Is this a BST?
+
+**Solution.** No. The 8 lies in the right subtree of 10 but is less than 10.

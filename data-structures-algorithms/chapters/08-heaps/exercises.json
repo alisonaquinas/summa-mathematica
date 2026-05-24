@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:08-heaps-routine",
       "difficulty": "routine",
-      "originality_signature": "08-heaps-routine-signature",
+      "prompt": "Insert 1 into min-heap `[3,6,4,9]`.",
+      "originality_signature": "08-heaps-routine-remediated",
       "solution_anchor": "sol:08-heaps-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:08-heaps-conceptual",
       "difficulty": "medium",
-      "originality_signature": "08-heaps-conceptual-signature",
+      "prompt": "Why is a heap good for scheduling?",
+      "originality_signature": "08-heaps-conceptual-remediated",
       "solution_anchor": "sol:08-heaps-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:08-heaps-derivation",
       "difficulty": "medium",
-      "originality_signature": "08-heaps-derivation-signature",
+      "prompt": "Why is heap height logarithmic?",
+      "originality_signature": "08-heaps-derivation-remediated",
       "solution_anchor": "sol:08-heaps-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:08-heaps-synthesis",
       "difficulty": "medium",
-      "originality_signature": "08-heaps-synthesis-signature",
+      "prompt": "Heap or balanced BST for extract-min plus membership?",
+      "originality_signature": "08-heaps-synthesis-remediated",
       "solution_anchor": "sol:08-heaps-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:08-heaps-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "08-heaps-error-diagnosis-signature",
+      "prompt": "Max-heap uses min-heap comparison. What happens?",
+      "originality_signature": "08-heaps-error-diagnosis-remediated",
       "solution_anchor": "sol:08-heaps-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:08-heaps-routine",
       "exercise_anchor": "exr:08-heaps-routine",
-      "solution": "For heaps, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Append then swap with 6 and 3, yielding `[1,3,4,9,6]`."
     },
     {
       "anchor": "sol:08-heaps-conceptual",
       "exercise_anchor": "exr:08-heaps-conceptual",
-      "solution": "For heaps, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The next priority item is at the root and updates are logarithmic."
     },
     {
       "anchor": "sol:08-heaps-derivation",
       "exercise_anchor": "exr:08-heaps-derivation",
-      "solution": "For heaps, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "A complete binary tree of height `h` has `Theta(2^h)` nodes, so `h=Theta(log n)`."
     },
     {
       "anchor": "sol:08-heaps-synthesis",
       "exercise_anchor": "exr:08-heaps-synthesis",
-      "solution": "For heaps, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "BST if membership matters; heap if priority removal dominates."
     },
     {
       "anchor": "sol:08-heaps-error-diagnosis",
       "exercise_anchor": "exr:08-heaps-error-diagnosis",
-      "solution": "For heaps, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Large priorities can sink, so the root may not be maximum."
     }
   ]
 }

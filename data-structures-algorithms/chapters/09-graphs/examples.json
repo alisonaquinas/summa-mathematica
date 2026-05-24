@@ -1,26 +1,26 @@
 [
   {
-    "id": "ex:09-graphs-routine",
-    "problem": "Build a small example involving Graph terminology.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:09-graphs-worked-1",
+    "problem": "Represent triangle `A-B`, `B-C`, `C-A` by adjacency lists.",
+    "setup": "Topic: Graphs; focus: List representation.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "State the invariant or representation.",
+      "Trace state changes.",
+      "Check result and cost."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "`A:[B,C]`, `B:[A,C]`, `C:[B,A]`; six total neighbor entries.",
+    "check": "The answer must satisfy the chapter invariant or operation contract."
   },
   {
-    "id": "ex:09-graphs-diagnostic",
-    "problem": "Explain how a solution can fail when handling directed/undirected/weighted/unweighted graphs.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:09-graphs-worked-2",
+    "problem": "Model subway stations and direct tracks.",
+    "setup": "Topic: Graphs; focus: Modeling.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "State the invariant or representation.",
+      "Trace state changes.",
+      "Check result and cost."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "Stations are vertices; track segments are edges; weights can be travel times.",
+    "check": "The answer must satisfy the chapter invariant or operation contract."
   }
 ]

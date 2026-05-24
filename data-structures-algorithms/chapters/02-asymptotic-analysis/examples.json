@@ -1,26 +1,26 @@
 [
   {
-    "id": "ex:02-asymptotic-analysis-routine",
-    "problem": "Build a small example involving Big-O.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:02-asymptotic-analysis-worked-1",
+    "problem": "Count assignments where `j` runs from `0` to `i-1` for each `i`.",
+    "setup": "Topic: Asymptotic Analysis; focus: Loop count.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "State the contract or representation.",
+      "Trace the concrete state changes.",
+      "Check the result against the rule."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "Total `0+1+...+(n-1)=n(n-1)/2`, so `Theta(n^2)`.",
+    "check": "The answer must satisfy the chapter invariant or operation contract."
   },
   {
-    "id": "ex:02-asymptotic-analysis-diagnostic",
-    "problem": "Explain how a solution can fail when handling Big-Omega.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:02-asymptotic-analysis-worked-2",
+    "problem": "Solve `T(n)=T(n/2)+1`.",
+    "setup": "Topic: Asymptotic Analysis; focus: Recurrence.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "State the contract or representation.",
+      "Trace the concrete state changes.",
+      "Check the result against the rule."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "The input halves each level, giving `Theta(log n)` levels.",
+    "check": "The answer must satisfy the chapter invariant or operation contract."
   }
 ]

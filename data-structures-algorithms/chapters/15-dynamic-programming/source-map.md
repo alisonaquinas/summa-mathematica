@@ -1,7 +1,11 @@
 # Source Map
 
-- Clean-room source: `data-structures-algorithms-repo-derived` §15.
-- Boundary source: standard syllabus scope for dynamic programming was checked for
-  topic coverage only.
-- Load-bearing topics: Optimal substructure, overlapping subproblems, state, recurrence, base cases, memoization versus tabulation, reconstruction, time-memory tradeoffs.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+Load-bearing sources used for teaching alignment:
+
+- `open-guide-dsa-pdf ch.10`: Open Guide concept-first sequence
+- `opendsa-everything-web dynamic-programming`: OpenDSA module boundary map
+
+Chapter remediation:
+- Replaced generic scaffold prose with source-aligned DSA teaching.
+- Added pseudocode, traces, correctness and complexity reasoning, examples, and solved exercises.
+- Rights posture: clean-room synthesis; no restricted prose copied.

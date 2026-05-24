@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:16-greedy-algorithms-routine",
       "difficulty": "routine",
-      "originality_signature": "16-greedy-algorithms-routine-signature",
+      "prompt": "Run earliest-finish on `(0,2),(1,3),(2,5),(3,4)`.",
+      "originality_signature": "16-greedy-algorithms-routine-remediated",
       "solution_anchor": "sol:16-greedy-algorithms-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:16-greedy-algorithms-conceptual",
       "difficulty": "medium",
-      "originality_signature": "16-greedy-algorithms-conceptual-signature",
+      "prompt": "What must be proved for greedy correctness?",
+      "originality_signature": "16-greedy-algorithms-conceptual-remediated",
       "solution_anchor": "sol:16-greedy-algorithms-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:16-greedy-algorithms-derivation",
       "difficulty": "medium",
-      "originality_signature": "16-greedy-algorithms-derivation-signature",
+      "prompt": "State the interval exchange step.",
+      "originality_signature": "16-greedy-algorithms-derivation-remediated",
       "solution_anchor": "sol:16-greedy-algorithms-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:16-greedy-algorithms-synthesis",
       "difficulty": "medium",
-      "originality_signature": "16-greedy-algorithms-synthesis-signature",
+      "prompt": "Greedy or DP for arbitrary coin systems?",
+      "originality_signature": "16-greedy-algorithms-synthesis-remediated",
       "solution_anchor": "sol:16-greedy-algorithms-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:16-greedy-algorithms-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "16-greedy-algorithms-error-diagnosis-signature",
+      "prompt": "Refute earliest-start interval scheduling.",
+      "originality_signature": "16-greedy-algorithms-error-diagnosis-remediated",
       "solution_anchor": "sol:16-greedy-algorithms-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:16-greedy-algorithms-routine",
       "exercise_anchor": "exr:16-greedy-algorithms-routine",
-      "solution": "For greedy algorithms, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Pick `(0,2)`, then `(3,4)`."
     },
     {
       "anchor": "sol:16-greedy-algorithms-conceptual",
       "exercise_anchor": "exr:16-greedy-algorithms-conceptual",
-      "solution": "For greedy algorithms, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Some optimum contains the greedy choice and the remaining subproblem has the same structure."
     },
     {
       "anchor": "sol:16-greedy-algorithms-derivation",
       "exercise_anchor": "exr:16-greedy-algorithms-derivation",
-      "solution": "For greedy algorithms, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Replace the first optimum interval by the earliest-finishing compatible interval; later intervals remain feasible."
     },
     {
       "anchor": "sol:16-greedy-algorithms-synthesis",
       "exercise_anchor": "exr:16-greedy-algorithms-synthesis",
-      "solution": "For greedy algorithms, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use DP unless the coin system has a proof that greedy is safe."
     },
     {
       "anchor": "sol:16-greedy-algorithms-error-diagnosis",
       "exercise_anchor": "exr:16-greedy-algorithms-error-diagnosis",
-      "solution": "For greedy algorithms, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "A long early interval can block many short compatible intervals."
     }
   ]
 }

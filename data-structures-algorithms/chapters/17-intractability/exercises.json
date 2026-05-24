@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:17-intractability-routine",
       "difficulty": "routine",
-      "originality_signature": "17-intractability-routine-signature",
+      "prompt": "Give a certificate for graph 3-colorability.",
+      "originality_signature": "17-intractability-routine-remediated",
       "solution_anchor": "sol:17-intractability-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:17-intractability-conceptual",
       "difficulty": "medium",
-      "originality_signature": "17-intractability-conceptual-signature",
+      "prompt": "Distinguish NP-hard from NP-complete.",
+      "originality_signature": "17-intractability-conceptual-remediated",
       "solution_anchor": "sol:17-intractability-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:17-intractability-derivation",
       "difficulty": "medium",
-      "originality_signature": "17-intractability-derivation-signature",
+      "prompt": "Why is Hamiltonian Cycle in NP?",
+      "originality_signature": "17-intractability-derivation-remediated",
       "solution_anchor": "sol:17-intractability-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:17-intractability-synthesis",
       "difficulty": "medium",
-      "originality_signature": "17-intractability-synthesis-signature",
+      "prompt": "Need exact route optimum for 30 stops. Strategy?",
+      "originality_signature": "17-intractability-synthesis-remediated",
       "solution_anchor": "sol:17-intractability-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:17-intractability-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "17-intractability-error-diagnosis-signature",
+      "prompt": "Fix: TSP is NP-complete.",
+      "originality_signature": "17-intractability-error-diagnosis-remediated",
       "solution_anchor": "sol:17-intractability-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:17-intractability-routine",
       "exercise_anchor": "exr:17-intractability-routine",
-      "solution": "For intractability, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "A color assignment for every vertex using at most three colors."
     },
     {
       "anchor": "sol:17-intractability-conceptual",
       "exercise_anchor": "exr:17-intractability-conceptual",
-      "solution": "For intractability, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "NP-complete is NP-hard plus membership in NP."
     },
     {
       "anchor": "sol:17-intractability-derivation",
       "exercise_anchor": "exr:17-intractability-derivation",
-      "solution": "For intractability, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "A proposed cycle can be checked for uniqueness and edge existence in polynomial time."
     },
     {
       "anchor": "sol:17-intractability-synthesis",
       "exercise_anchor": "exr:17-intractability-synthesis",
-      "solution": "For intractability, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use exact branch-and-bound or integer programming with pruning."
     },
     {
       "anchor": "sol:17-intractability-error-diagnosis",
       "exercise_anchor": "exr:17-intractability-error-diagnosis",
-      "solution": "For intractability, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The decision version `tour length <= K` is NP-complete; optimization TSP is NP-hard."
     }
   ]
 }

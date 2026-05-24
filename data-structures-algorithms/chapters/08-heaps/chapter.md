@@ -2,7 +2,9 @@
 title: Heaps
 status: tested
 sources:
-  - data-structures-algorithms-repo-derived §8
+  - ods-python-pdf ch.10
+  - open-guide-dsa-pdf ch.9
+  - opendsa-everything-web heaps
 kg_deps:
   def:data-structures-algorithms-heaps: []
   thm:data-structures-algorithms-heaps-test:
@@ -14,105 +16,72 @@ exports:
 
 <!-- markdownlint-disable MD028 MD029 -->
 
-## Question
+# Heaps
 
-How should a learner use heaps without treating it as a memorized
-formula list?
+## Teaching Target
 
-## Objections
+This remediated chapter teaches from the DSA source spine: [cite: ods-python-pdf], [cite: open-guide-dsa-pdf], [cite: opendsa-everything-web].
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+Load-bearing ideas:
 
-## On The Contrary
+- priority queue ADT
+- heap order
+- implicit array
+- bubble up
+- trickle down
+- build heap
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+## Definitions And Contracts
 
-## Main Answer
+> [!def] Heaps Core Idea {#def:data-structures-algorithms-heaps}
+> A binary min-heap is a complete binary tree whose parent key is no larger than either child key, commonly stored in an array.
 
-> [!def] Data Structures Algorithms Heaps {#def:data-structures-algorithms-heaps}
-> In this chapter, data structures algorithms heaps means the structured object or method used to handle Priority queue ADT, heap order versus sorted order, implicit array representation, parent/child indexing.
+A heap is not sorted. It promises only that the minimum is at the root. In zero-based indexing, parent of `i` is `(i-1)//2`, left child is `2i+1`, and right child is `2i+2`. Completeness keeps height logarithmic.
 
-> [!thm] Data Structures Algorithms Heaps Test {#thm:data-structures-algorithms-heaps-test}
-> A solution for heaps is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+## Pseudocode
+
+```text
+insert(x):
+    A[n] = x; n = n + 1
+    i = n-1
+    while i > 0 and A[i] < A[parent(i)]:
+        swap A[i], A[parent(i)]
+        i = parent(i)
+
+extract_min():
+    min = A[0]
+    A[0] = A[n-1]; n = n - 1
+    trickle_down(0)
+    return min
+```
+
+## Worked Trace
+
+Insert 4 into `[2,5,3,9,7]`: append at index 5; parent index 2 has value 3, so stop. Extract min from `[2,5,3,9,7,4]`: move 4 to root, swap with child 3, producing `[3,5,4,9,7]`.
+
+## Correctness And Cost
+
+> [!thm] Heaps Use Test {#thm:data-structures-algorithms-heaps-test}
+> A solution is complete only when it states the contract, traces the construction, gives a correctness reason, and derives the relevant cost.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> The contract fixes the required output. The invariant, recurrence, exchange step, or representation rule explains why the construction returns that output. The cost follows from the operations actually performed.
 
-The load-bearing ideas are:
+Insert and extract cost `O(log n)` because an item moves along one path. `find_min` is `O(1)`. Bottom-up build-heap is `O(n)` because most nodes are near leaves and move little.
 
-- Priority queue ADT
-- heap order versus sorted order
-- implicit array representation
-- parent/child indexing
-- heapify
-- insert
-- extract-min/max
-- build-heap
+## Failure Diagnostics
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Do not binary-search a heap array; heap order is vertical. A heap is good for repeated priority removal, not for arbitrary membership or sorted iteration.
 
-The recommended specification for this chapter is: Priority queue ADT, heap order versus sorted order, implicit array representation, parent/child indexing, heapify, insert, extract-min/max, build-heap, and heapsort link..
-The material standard is: Gives array index formulas; includes bubble-up/down pseudocode; sketches operation costs; distinguishes heap from BST; covers build-heap and priority-queue workloads; exercises include top-k/scheduling choices and heap trace repairs..
+## Worked Examples
 
-> [!example] Routine construction {#ex:08-heaps-routine}
-> **Problem.** Build a small example involving Priority queue ADT.
->
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
->
-> **Steps.**
->
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+### Worked Example 1: Index formulas
 
-> [!example] Diagnostic check {#ex:08-heaps-diagnostic}
-> **Problem.** Explain how a solution can fail when handling heap order versus sorted order.
->
-> **Setup.** Track the hypothesis or invariant before computing.
->
-> **Steps.**
->
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+**Problem.** For zero-based index 6, find parent and children.
 
-## Working Method
+**Solution.** Parent 2; children 13 and 14 if within size.
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+### Worked Example 2: Extract trace
 
-## Common Failure Mode
+**Problem.** Extract min from `[1,4,2,8,5]`.
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
-
-## Replies
-
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+**Solution.** Move 5 to root, swap with 2; output 1 and heap `[2,4,5,8]`.

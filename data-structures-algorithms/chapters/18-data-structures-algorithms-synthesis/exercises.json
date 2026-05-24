@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:18-data-structures-algorithms-synthesis-routine",
       "difficulty": "routine",
-      "originality_signature": "18-data-structures-algorithms-synthesis-routine-signature",
+      "prompt": "Pick a structure for duplicate detection in an unordered stream.",
+      "originality_signature": "18-data-structures-algorithms-synthesis-routine-remediated",
       "solution_anchor": "sol:18-data-structures-algorithms-synthesis-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:18-data-structures-algorithms-synthesis-conceptual",
       "difficulty": "medium",
-      "originality_signature": "18-data-structures-algorithms-synthesis-conceptual-signature",
+      "prompt": "Why count preprocessing?",
+      "originality_signature": "18-data-structures-algorithms-synthesis-conceptual-remediated",
       "solution_anchor": "sol:18-data-structures-algorithms-synthesis-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:18-data-structures-algorithms-synthesis-derivation",
       "difficulty": "medium",
-      "originality_signature": "18-data-structures-algorithms-synthesis-derivation-signature",
+      "prompt": "Total cost for sorting once then binary-searching `q` queries?",
+      "originality_signature": "18-data-structures-algorithms-synthesis-derivation-remediated",
       "solution_anchor": "sol:18-data-structures-algorithms-synthesis-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:18-data-structures-algorithms-synthesis-synthesis",
       "difficulty": "medium",
-      "originality_signature": "18-data-structures-algorithms-synthesis-synthesis-signature",
+      "prompt": "Task manager: add, finish highest-priority, lookup by id.",
+      "originality_signature": "18-data-structures-algorithms-synthesis-synthesis-remediated",
       "solution_anchor": "sol:18-data-structures-algorithms-synthesis-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:18-data-structures-algorithms-synthesis-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "18-data-structures-algorithms-synthesis-error-diagnosis-signature",
+      "prompt": "Dijkstra used with negative discounts. Fix?",
+      "originality_signature": "18-data-structures-algorithms-synthesis-error-diagnosis-remediated",
       "solution_anchor": "sol:18-data-structures-algorithms-synthesis-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:18-data-structures-algorithms-synthesis-routine",
       "exercise_anchor": "exr:18-data-structures-algorithms-synthesis-routine",
-      "solution": "For data structures algorithms synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use a hash set for expected constant-time membership and insertion."
     },
     {
       "anchor": "sol:18-data-structures-algorithms-synthesis-conceptual",
       "exercise_anchor": "exr:18-data-structures-algorithms-synthesis-conceptual",
-      "solution": "For data structures algorithms synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Sorting once may make queries fast, but `O(n log n)` preprocessing dominates if queries are few."
     },
     {
       "anchor": "sol:18-data-structures-algorithms-synthesis-derivation",
       "exercise_anchor": "exr:18-data-structures-algorithms-synthesis-derivation",
-      "solution": "For data structures algorithms synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`O(n log n + q log n)`."
     },
     {
       "anchor": "sol:18-data-structures-algorithms-synthesis-synthesis",
       "exercise_anchor": "exr:18-data-structures-algorithms-synthesis-synthesis",
-      "solution": "For data structures algorithms synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use a heap plus hash map from id to heap position or record."
     },
     {
       "anchor": "sol:18-data-structures-algorithms-synthesis-error-diagnosis",
       "exercise_anchor": "exr:18-data-structures-algorithms-synthesis-error-diagnosis",
-      "solution": "For data structures algorithms synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use Bellman-Ford or a valid reweighting method; Dijkstra precondition fails."
     }
   ]
 }

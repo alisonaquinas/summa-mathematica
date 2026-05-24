@@ -1,26 +1,26 @@
 [
   {
-    "id": "ex:04-stacks-and-queues-routine",
-    "problem": "Build a small example involving ADTs.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:04-stacks-and-queues-worked-1",
+    "problem": "Trace stack and queue outputs for `add 1, add 2, remove, add 3, remove`.",
+    "setup": "Topic: Stacks And Queues; focus: ADT trace.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "State the contract or representation.",
+      "Trace the concrete state changes.",
+      "Check the result against the rule."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "Stack outputs 2 then 3. Queue outputs 1 then 2.",
+    "check": "The answer must satisfy the chapter invariant or operation contract."
   },
   {
-    "id": "ex:04-stacks-and-queues-diagnostic",
-    "problem": "Explain how a solution can fail when handling LIFO/FIFO/deque semantics.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:04-stacks-and-queues-worked-2",
+    "problem": "Choose ADTs for browser back, printer jobs, and BFS frontier.",
+    "setup": "Topic: Stacks And Queues; focus: Application choice.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "State the contract or representation.",
+      "Trace the concrete state changes.",
+      "Check the result against the rule."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "Browser back uses a stack. Printer jobs and BFS frontier use queues.",
+    "check": "The answer must satisfy the chapter invariant or operation contract."
   }
 ]

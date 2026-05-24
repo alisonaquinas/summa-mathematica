@@ -1,26 +1,26 @@
 [
   {
-    "id": "ex:12-sorting-routine",
-    "problem": "Build a small example involving Simple sorts.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:12-sorting-worked-1",
+    "problem": "Sort `(a,3),(b,2),(c,3)` by key stably.",
+    "setup": "Topic: Sorting; focus: Stable output.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "State the contract or representation.",
+      "Trace the concrete state changes.",
+      "Check the result against the rule."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "`(b,2),(a,3),(c,3)`.",
+    "check": "The answer must satisfy the chapter invariant or operation contract."
   },
   {
-    "id": "ex:12-sorting-diagnostic",
-    "problem": "Explain how a solution can fail when handling mergesort.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:12-sorting-worked-2",
+    "problem": "Can counting sort handle arbitrary 64-bit IDs by allocating max-key slots?",
+    "setup": "Topic: Sorting; focus: Counting fit.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "State the contract or representation.",
+      "Trace the concrete state changes.",
+      "Check the result against the rule."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "No. The key universe is too large for practical memory.",
+    "check": "The answer must satisfy the chapter invariant or operation contract."
   }
 ]

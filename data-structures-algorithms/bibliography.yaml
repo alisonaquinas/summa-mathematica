@@ -1,12 +1,72 @@
 data-structures-algorithms-repo-derived:
-  title: Data Structures and Algorithms Repo-Derived Source Notes
-  author: Summa Mathematica maintainers
-  year: 2026
-  url: https://example.test/summa-mathematica/data-structures-algorithms-repo-derived
-  manifest: source-pdf-manifest
-  key: data-structures-algorithms-repo-derived
-  source_role: conceptual-spine
-  rights_class: repo-derived
-  license: repository-owned
-  access_date: '2026-05-21'
-  note: Repository-owned clean-room source notes.
+  title: 'Data Structures and Algorithms Repo-Derived Source Notes'
+  author: 'Summa Mathematica maintainers'
+  year: '2026'
+  url: 'https://example.test/summa-mathematica/data-structures-algorithms-repo-derived'
+  manifest: 'source-pdf-manifest'
+  key: 'data-structures-algorithms-repo-derived'
+  source_role: 'qa-roster-scope-note'
+  rights_class: 'repo-derived'
+  license: 'repository-owned'
+  access_date: '2026-05-24'
+  note: 'Retained for the existing QA roster; no longer load-bearing teaching evidence.'
+ods-python-pdf:
+  title: 'Open Data Structures (in Python)'
+  author: 'Pat Morin'
+  year: '2013'
+  url: 'https://opendatastructures.org/ods-python.pdf'
+  manifest: 'source-pdf-manifest'
+  key: 'ods-python-pdf'
+  source_role: 'implementation-spine'
+  rights_class: 'open-license'
+  license: 'CC BY'
+  access_date: '2026-05-24'
+  note: 'Implementation-aligned backbone for arrays, hashing, trees, heaps, graphs, sorting, and searching.'
+open-guide-dsa-pdf:
+  title: 'An Open Guide to Data Structures and Algorithms'
+  author: 'Paul W. Bible and Lucas Moser'
+  year: '2025'
+  url: 'https://pressbooks.pub/opendsa/'
+  manifest: 'source-pdf-manifest'
+  key: 'open-guide-dsa-pdf'
+  source_role: 'learner-facing-companion'
+  rights_class: 'open-license'
+  license: 'open textbook'
+  access_date: '2026-05-24'
+  note: 'Concept-first course sequence for analysis, sorting, searching, stacks, queues, hashing, trees, DP, graphs, and hard problems.'
+opendsa-everything-web:
+  title: 'OpenDSA Data Structures and Algorithms Modules Collection'
+  author: 'OpenDSA Project'
+  year: '2026'
+  url: 'https://opendsa-server.cs.vt.edu/OpenDSA/Books/Everything/html/index.html'
+  manifest: 'web-source-manifest'
+  key: 'opendsa-everything-web'
+  source_role: 'module-boundary-check'
+  rights_class: 'official-web-reference'
+  license: 'project courseware'
+  access_date: '2026-05-24'
+  note: 'Broad module map for analysis, recursion, structures, graphs, dynamic programming, and limits.'
+knuth-taocp-vol1-fundamental-algorithms:
+  title: 'The Art of Computer Programming, Volume 1: Fundamental Algorithms'
+  author: 'Donald E. Knuth'
+  year: '1997'
+  isbn: '9780201896831'
+  manifest: 'source-pdf-manifest'
+  key: 'knuth-taocp-vol1-fundamental-algorithms'
+  source_role: 'boundary-check'
+  rights_class: 'restricted-reference'
+  license: 'restricted reference'
+  access_date: '2026-05-24'
+  note: 'Boundary check for fundamental algorithms and information structures.'
+knuth-taocp-vol3-sorting-and-searching:
+  title: 'The Art of Computer Programming, Volume 3: Sorting and Searching'
+  author: 'Donald E. Knuth'
+  year: '1998'
+  isbn: '9780201896855'
+  manifest: 'source-pdf-manifest'
+  key: 'knuth-taocp-vol3-sorting-and-searching'
+  source_role: 'boundary-check'
+  rights_class: 'restricted-reference'
+  license: 'restricted reference'
+  access_date: '2026-05-24'
+  note: 'Boundary check for classical sorting and searching.'

@@ -1,7 +1,11 @@
 # Source Map
 
-- Clean-room source: `data-structures-algorithms-repo-derived` §16.
-- Boundary source: standard syllabus scope for greedy algorithms was checked for
-  topic coverage only.
-- Load-bearing topics: Greedy choice, exchange arguments, staying-ahead proofs, matroid-like intuition where appropriate, counterexamples, interval/activity/Huffman-style cases.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+Load-bearing sources used for teaching alignment:
+
+- `open-guide-dsa-pdf ch.10`: Open Guide concept-first sequence
+- `opendsa-everything-web greedy-algorithms`: OpenDSA module boundary map
+
+Chapter remediation:
+- Replaced generic scaffold prose with source-aligned DSA teaching.
+- Added pseudocode, traces, correctness and complexity reasoning, examples, and solved exercises.
+- Rights posture: clean-room synthesis; no restricted prose copied.

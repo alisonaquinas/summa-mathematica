@@ -1,7 +1,13 @@
 # Source Map
 
-- Clean-room source: `data-structures-algorithms-repo-derived` §2.
-- Boundary source: standard syllabus scope for asymptotic analysis was checked for
-  topic coverage only.
-- Load-bearing topics: Big-O, Big-Omega, Big-Theta, worst/average/expected/amortized cost, space cost, summations, recurrences, growth comparisons.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+Load-bearing sources used for teaching alignment:
+
+- `open-guide-dsa-pdf ch.1`: Open Guide concept-first sequence
+- `ods-python-pdf ch.1`: Open Data Structures implementation backbone
+- `opendsa-everything-web algorithm-analysis`: OpenDSA module boundary map
+- `knuth-taocp-vol1-fundamental-algorithms ch.1`: Knuth Vol. 1 boundary check
+
+Chapter remediation:
+- Replaced generic scaffold prose with source-aligned DSA teaching.
+- Added pseudocode, worked traces, correctness and complexity reasoning, examples, and solved exercises.
+- Rights posture: clean-room synthesis; no restricted prose copied.

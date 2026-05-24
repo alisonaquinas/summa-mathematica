@@ -2,7 +2,9 @@
 title: Arrays And Lists
 status: tested
 sources:
-  - data-structures-algorithms-repo-derived §3
+  - ods-python-pdf ch.2
+  - open-guide-dsa-pdf ch.5
+  - opendsa-everything-web linear-structures
 kg_deps:
   def:data-structures-algorithms-arrays-and-lists: []
   thm:data-structures-algorithms-arrays-and-lists-test:
@@ -14,105 +16,73 @@ exports:
 
 <!-- markdownlint-disable MD028 MD029 -->
 
-## Question
+# Arrays And Lists
 
-How should a learner use arrays and lists without treating it as a memorized
-formula list?
+## Teaching Target
 
-## Objections
+This remediated chapter teaches from the DSA source spine rather than the former scaffold: [cite: ods-python-pdf], [cite: open-guide-dsa-pdf], [cite: opendsa-everything-web].
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+Load-bearing ideas:
 
-## On The Contrary
-
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
-
-## Main Answer
-
-> [!def] Data Structures Algorithms Arrays And Lists {#def:data-structures-algorithms-arrays-and-lists}
-> In this chapter, data structures algorithms arrays and lists means the structured object or method used to handle Static arrays, dynamic arrays, logical size versus capacity, indexing.
-
-> [!thm] Data Structures Algorithms Arrays And Lists Test {#thm:data-structures-algorithms-arrays-and-lists-test}
-> A solution for arrays and lists is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
-> [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
-
-The load-bearing ideas are:
-
-- Static arrays
-- dynamic arrays
-- logical size versus capacity
-- indexing
-- insertion/deletion shifts
+- array indexing
+- logical size
+- capacity
 - resizing
-- amortized append
+- shifts
 - circular buffers
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+## Definitions And Contracts
 
-The recommended specification for this chapter is: Static arrays, dynamic arrays, logical size versus capacity, indexing, insertion/deletion shifts, resizing, amortized append, circular buffers, array lists, and deques..
-The material standard is: Gives resize policy and amortized argument; shows physical-index mapping for queues/deques; includes pseudocode for get/set/add/remove; compares random access, append, front/middle operations; includes empty/full/capacity edge cases..
+> [!def] Arrays And Lists Core Idea {#def:data-structures-algorithms-arrays-and-lists}
+> An array-backed list stores logical item `i` at a computable position in a contiguous block; a dynamic array separates size `n` from capacity `c`.
 
-> [!example] Routine construction {#ex:03-arrays-and-lists-routine}
-> **Problem.** Build a small example involving Static arrays.
->
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
->
-> **Steps.**
->
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+Indexing is cheap because address calculation is direct. Ordered middle insertion and deletion are costly because a suffix shifts. A dynamic array grows by allocating a larger block and copying live items. Doubling capacity makes the spikes rare enough for amortized constant append.
 
-> [!example] Diagnostic check {#ex:03-arrays-and-lists-diagnostic}
-> **Problem.** Explain how a solution can fail when handling dynamic arrays.
->
-> **Setup.** Track the hypothesis or invariant before computing.
->
-> **Steps.**
->
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+## Pseudocode
 
-## Working Method
+```text
+append(x):
+    if n == capacity:
+        resize(max(1, 2*capacity))
+    A[n] = x
+    n = n + 1
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+remove(i):
+    require 0 <= i < n
+    x = A[i]
+    for k = i to n-2:
+        A[k] = A[k+1]
+    n = n - 1
+    return x
+```
 
-## Common Failure Mode
+## Worked Trace
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+With capacity 2 and values `[a,b]`, appending `c` resizes to 4, copies `a,b`, writes `c`, and leaves one spare slot. Appending `d` uses the spare slot. Appending `e` resizes to 8.
 
-## Replies
+## Correctness And Cost
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+> [!thm] Arrays And Lists Use Test {#thm:data-structures-algorithms-arrays-and-lists-test}
+> A solution is complete only when it states the contract, traces the construction, gives a correctness reason, and derives the relevant cost.
+> [!proof]
+> The contract fixes the required output. The invariant, recurrence, exchange step, or representation rule explains why the construction returns that output. The cost follows from the operations actually performed.
+
+`get` and `set` are `O(1)`. `add(i,x)` and `remove(i)` shift `Theta(n-i)` items. Across `m` doubling appends, total copied items are less than `2m`, so append is `O(1)` amortized. A circular buffer maps logical `i` to `(head+i) mod capacity`.
+
+## Failure Diagnostics
+
+Confusing capacity with size reads unused slots. Growing by one cell makes `m` appends cost `Theta(m^2)` copies. Forgetting modulo in a circular buffer eventually runs past the array.
+
+## Worked Examples
+
+### Worked Example 1: Resize trace
+
+**Problem.** Start capacity 1. Append `A,B,C,D,E`; record capacities.
+
+**Solution.** Capacities after appends: 1,2,4,4,8.
+
+### Worked Example 2: Shift trace
+
+**Problem.** Remove index 1 from `[10,20,30,40]`.
+
+**Solution.** Return 20, shift 30 and 40 left, and set size to 3.

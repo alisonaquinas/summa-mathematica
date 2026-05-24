@@ -2,23 +2,25 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on stacks and queues.
+Teach the topic with concrete definitions, pseudocode, traces, correctness reasoning, complexity analysis, examples, and solved exercises.
 
 ## Sequence
 
-- ADTs
-- LIFO/FIFO/deque semantics
-- bounded versus dynamic buffers
-- array-backed
-- linked implementations
-- DFS/BFS support
-- undo/buffering use cases
-- worked routine example
-- diagnostic example
-- practice with verification
+- stack ADT
+- queue ADT
+- deque ADT
+- underflow
+- backing storage
+- DFS and BFS support
+- pseudocode
+- worked trace
+- correctness and cost
+- diagnostics
+- routine, conceptual, derivation, synthesis, and error-diagnosis practice
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- State the contract or invariant.
+- Trace a small instance.
+- Justify the cost.
+- Diagnose a near miss.

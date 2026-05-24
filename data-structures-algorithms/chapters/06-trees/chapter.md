@@ -2,7 +2,10 @@
 title: Trees
 status: tested
 sources:
-  - data-structures-algorithms-repo-derived §6
+  - ods-python-pdf ch.6
+  - open-guide-dsa-pdf ch.8
+  - opendsa-everything-web trees
+  - knuth-taocp-vol1-fundamental-algorithms ch.2
 kg_deps:
   def:data-structures-algorithms-trees: []
   thm:data-structures-algorithms-trees-test:
@@ -14,105 +17,71 @@ exports:
 
 <!-- markdownlint-disable MD028 MD029 -->
 
-## Question
+# Trees
 
-How should a learner use trees without treating it as a memorized
-formula list?
+## Teaching Target
 
-## Objections
+This remediated chapter teaches from the DSA source spine: [cite: ods-python-pdf], [cite: open-guide-dsa-pdf], [cite: opendsa-everything-web], [cite: knuth-taocp-vol1-fundamental-algorithms].
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+Load-bearing ideas:
 
-## On The Contrary
+- rooted trees
+- depth
+- height
+- recursive traversal
+- node representation
+- level order
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+## Definitions And Contracts
 
-## Main Answer
+> [!def] Trees Core Idea {#def:data-structures-algorithms-trees}
+> A rooted tree is a node set with one root and parent-child links such that every nonroot node has exactly one parent and there are no cycles.
 
-> [!def] Data Structures Algorithms Trees {#def:data-structures-algorithms-trees}
-> In this chapter, data structures algorithms trees means the structured object or method used to handle Tree terminology, rooted/binary trees, depth/height/size, recursive structure.
+Depth counts edges from the root to a node. Height counts the longest downward path to a leaf. Size is the number of nodes. A binary tree limits each node to left and right children; a general tree may have any number of children.
 
-> [!thm] Data Structures Algorithms Trees Test {#thm:data-structures-algorithms-trees-test}
-> A solution for trees is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+## Pseudocode
+
+```text
+preorder(u):
+    if u is null: return
+    visit(u)
+    preorder(u.left)
+    preorder(u.right)
+
+inorder(u):
+    if u is null: return
+    inorder(u.left)
+    visit(u)
+    inorder(u.right)
+```
+
+## Worked Trace
+
+For root `A` with children `B,C`, and `B` with children `D,E`, preorder is `A,B,D,E,C`; postorder is `D,E,B,C,A`; level order is `A,B,C,D,E`. For the binary shape, inorder is `D,B,E,A,C`.
+
+## Correctness And Cost
+
+> [!thm] Trees Use Test {#thm:data-structures-algorithms-trees-test}
+> A solution is complete only when it states the contract, traces the construction, gives a correctness reason, and derives the relevant cost.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> The contract fixes the required output. The invariant, recurrence, exchange step, or representation rule explains why the construction returns that output. The cost follows from the operations actually performed.
 
-The load-bearing ideas are:
+Recursive traversal is correct because a tree is root plus disjoint subtrees. Visiting every node once costs `Theta(n)`. Recursive stack space is `O(h)`, where `h` is height; a chain has height `n-1`, while balanced binary trees have logarithmic height.
 
-- Tree terminology
-- rooted/binary trees
-- depth/height/size
-- recursive structure
-- traversals
-- recursion on nodes
-- tree representation
-- traversal applications
+## Failure Diagnostics
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Do not confuse root depth 0 with root height. Do not assume inorder is meaningful for arbitrary general trees. A node with two parents violates rooted-tree structure.
 
-The recommended specification for this chapter is: Tree terminology, rooted/binary trees, depth/height/size, recursive structure, traversals, recursion on nodes, tree representation, and traversal applications..
-The material standard is: Defines terms precisely; includes preorder/inorder/postorder/level-order traces; gives recursive traversal pseudocode; analyzes cost in nodes and height; exercises require drawing trees from traversal/order facts and identifying invariant violations..
+## Worked Examples
 
-> [!example] Routine construction {#ex:06-trees-routine}
-> **Problem.** Build a small example involving Tree terminology.
->
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
->
-> **Steps.**
->
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+### Worked Example 1: Traversal orders
 
-> [!example] Diagnostic check {#ex:06-trees-diagnostic}
-> **Problem.** Explain how a solution can fail when handling rooted/binary trees.
->
-> **Setup.** Track the hypothesis or invariant before computing.
->
-> **Steps.**
->
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+**Problem.** Find preorder and postorder for root `r` with children `a,b`, where `a` has child `c`.
 
-## Working Method
+**Solution.** Preorder `r,a,c,b`; postorder `c,a,b,r`.
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+### Worked Example 2: Height count
 
-## Common Failure Mode
+**Problem.** A chain of 6 nodes has what edge-height?
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
-
-## Replies
-
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+**Solution.** Height 5, because the longest root-leaf path has 5 edges.

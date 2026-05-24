@@ -1,26 +1,26 @@
 [
   {
-    "id": "ex:08-heaps-routine",
-    "problem": "Build a small example involving Priority queue ADT.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:08-heaps-worked-1",
+    "problem": "For zero-based index 6, find parent and children.",
+    "setup": "Topic: Heaps; focus: Index formulas.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "State the invariant or representation.",
+      "Trace state changes.",
+      "Check result and cost."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "Parent 2; children 13 and 14 if within size.",
+    "check": "The answer must satisfy the chapter invariant or operation contract."
   },
   {
-    "id": "ex:08-heaps-diagnostic",
-    "problem": "Explain how a solution can fail when handling heap order versus sorted order.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:08-heaps-worked-2",
+    "problem": "Extract min from `[1,4,2,8,5]`.",
+    "setup": "Topic: Heaps; focus: Extract trace.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "State the invariant or representation.",
+      "Trace state changes.",
+      "Check result and cost."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "Move 5 to root, swap with 2; output 1 and heap `[2,4,5,8]`.",
+    "check": "The answer must satisfy the chapter invariant or operation contract."
   }
 ]

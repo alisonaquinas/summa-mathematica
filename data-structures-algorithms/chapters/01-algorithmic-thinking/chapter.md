@@ -2,7 +2,10 @@
 title: Algorithmic Thinking
 status: tested
 sources:
-  - data-structures-algorithms-repo-derived §1
+  - data-structures-algorithms-repo-derived scope
+  - open-guide-dsa-pdf ch.1
+  - ods-python-pdf ch.1
+  - opendsa-everything-web algorithm-analysis
 kg_deps:
   def:data-structures-algorithms-algorithmic-thinking: []
   thm:data-structures-algorithms-algorithmic-thinking-test:
@@ -14,105 +17,66 @@ exports:
 
 <!-- markdownlint-disable MD028 MD029 -->
 
-## Question
+# Algorithmic Thinking
 
-How should a learner use algorithmic thinking without treating it as a memorized
-formula list?
+## Teaching Target
 
-## Objections
+This remediated chapter teaches from the DSA source spine rather than the former scaffold: [cite: open-guide-dsa-pdf], [cite: ods-python-pdf], [cite: opendsa-everything-web].
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+Load-bearing ideas:
 
-## On The Contrary
+- algorithm contracts
+- loop invariants
+- pseudocode traces
+- cost models
+- edge-case tests
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+## Definitions And Contracts
 
-## Main Answer
+> [!def] Algorithmic Thinking Core Idea {#def:data-structures-algorithms-algorithmic-thinking}
+> An algorithm is a finite, unambiguous procedure that maps every input satisfying its precondition to an output satisfying its postcondition.
 
-> [!def] Data Structures Algorithms Algorithmic Thinking {#def:data-structures-algorithms-algorithmic-thinking}
-> In this chapter, data structures algorithms algorithmic thinking means the structured object or method used to handle Algorithm definition, input/output contracts, correctness, invariants.
+For `max_index(A)`, require `len(A) > 0`; return an index `best` whose value is at least every `A[j]`. Correctness is about this postcondition. Complexity is about the primitive operations used. Representation asks what operations the data layout makes cheap.
 
-> [!thm] Data Structures Algorithms Algorithmic Thinking Test {#thm:data-structures-algorithms-algorithmic-thinking-test}
-> A solution for algorithmic thinking is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+## Pseudocode
+
+```text
+max_index(A):
+    require len(A) > 0
+    best = 0
+    for i = 1 to len(A)-1:
+        if A[i] > A[best]:
+            best = i
+    return best
+```
+
+## Worked Trace
+
+On `[4,9,2,9,7]`, start `best=0`. At index 1 update to 1. At index 2 keep 1. At index 3 the value ties, so strict comparison keeps the first maximum. At index 4 keep 1. Output index 1.
+
+## Correctness And Cost
+
+> [!thm] Algorithmic Thinking Use Test {#thm:data-structures-algorithms-algorithmic-thinking-test}
+> A solution is complete only when it states the contract, traces the construction, gives a correctness reason, and derives the relevant cost.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> The contract fixes the required output. The invariant, recurrence, exchange step, or representation rule explains why the construction returns that output. The cost follows from the operations actually performed.
 
-The load-bearing ideas are:
+Invariant: after scanning positions `0..i`, `best` indexes a maximum in that prefix. Initialization holds for the first item. Each comparison either installs a larger value or preserves the old maximum. The loop scans once, so time is `O(n)` and extra space is `O(1)`.
 
-- Algorithm definition
-- input/output contracts
-- correctness
-- invariants
-- pseudocode
-- cost model
-- representation choice
-- testing mindset
+## Failure Diagnostics
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Returning the maximum value instead of its index violates the contract. Ignoring empty input hides an invalid array access. Good tests include empty input, one item, duplicate maxima, negative values, and maximum at the end.
 
-The recommended specification for this chapter is: Algorithm definition, input/output contracts, correctness, invariants, pseudocode, cost model, representation choice, and testing mindset..
-The material standard is: Includes 3 or more worked algorithm traces; states preconditions/postconditions and loop or structural invariants; includes pseudocode; separates correctness from complexity; exercises require tracing, invariant finding, and counterexample testing..
+## Worked Examples
 
-> [!example] Routine construction {#ex:01-algorithmic-thinking-routine}
-> **Problem.** Build a small example involving Algorithm definition.
->
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
->
-> **Steps.**
->
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+### Worked Example 1: Invariant trace
 
-> [!example] Diagnostic check {#ex:01-algorithmic-thinking-diagnostic}
-> **Problem.** Explain how a solution can fail when handling input/output contracts.
->
-> **Setup.** Track the hypothesis or invariant before computing.
->
-> **Steps.**
->
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+**Problem.** Trace `max_index` on `[3,1,6,6,2]`.
 
-## Working Method
+**Solution.** The `best` values are 0,0,2,2,2; output is index 2.
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+### Worked Example 2: Counterexample
 
-## Common Failure Mode
+**Problem.** Test the claim that `best` is always the final index scanned on `[8,5,4]`.
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
-
-## Replies
-
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+**Solution.** The final scanned index is 2, but the correct maximum index is 0, so the claim is false.

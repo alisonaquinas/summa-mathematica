@@ -1,7 +1,12 @@
 # Source Map
 
-- Clean-room source: `data-structures-algorithms-repo-derived` §8.
-- Boundary source: standard syllabus scope for heaps was checked for
-  topic coverage only.
-- Load-bearing topics: Priority queue ADT, heap order versus sorted order, implicit array representation, parent/child indexing, heapify, insert, extract-min/max, build-heap.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+Load-bearing sources used for teaching alignment:
+
+- `ods-python-pdf ch.10`: Open Data Structures implementation backbone
+- `open-guide-dsa-pdf ch.9`: Open Guide concept-first sequence
+- `opendsa-everything-web heaps`: OpenDSA module boundary map
+
+Chapter remediation:
+- Replaced generic scaffold prose with source-aligned DSA teaching.
+- Added pseudocode, traces, correctness and complexity reasoning, examples, and solved exercises.
+- Rights posture: clean-room synthesis; no restricted prose copied.

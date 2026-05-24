@@ -2,7 +2,10 @@
 title: Divide And Conquer
 status: tested
 sources:
-  - data-structures-algorithms-repo-derived §14
+  - open-guide-dsa-pdf ch.2
+  - open-guide-dsa-pdf ch.3
+  - ods-python-pdf ch.11
+  - opendsa-everything-web recursion
 kg_deps:
   def:data-structures-algorithms-divide-and-conquer: []
   thm:data-structures-algorithms-divide-and-conquer-test:
@@ -14,105 +17,66 @@ exports:
 
 <!-- markdownlint-disable MD028 MD029 -->
 
-## Question
+# Divide And Conquer
 
-How should a learner use divide and conquer without treating it as a memorized
-formula list?
+## Teaching Target
 
-## Objections
+This remediated chapter teaches from the DSA source spine: [cite: open-guide-dsa-pdf], [cite: open-guide-dsa-pdf], [cite: ods-python-pdf], [cite: opendsa-everything-web].
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+Load-bearing ideas:
 
-## On The Contrary
-
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
-
-## Main Answer
-
-> [!def] Data Structures Algorithms Divide And Conquer {#def:data-structures-algorithms-divide-and-conquer}
-> In this chapter, data structures algorithms divide and conquer means the structured object or method used to handle Recursive decomposition, base cases, combine step, recurrences.
-
-> [!thm] Data Structures Algorithms Divide And Conquer Test {#thm:data-structures-algorithms-divide-and-conquer-test}
-> A solution for divide and conquer is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
-> [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
-
-The load-bearing ideas are:
-
-- Recursive decomposition
-- base cases
+- recursive decomposition
+- base case
 - combine step
+- shrinking measure
 - recurrences
-- recursion trees/Master-style reasoning
-- mergesort
-- quicksort
-- binary search examples
+- induction proof
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+## Definitions And Contracts
 
-The recommended specification for this chapter is: Recursive decomposition, base cases, combine step, recurrences, recursion trees/Master-style reasoning, mergesort, quicksort, and binary search examples..
-The material standard is: States shrinking measure and base case for each example; includes recurrence derivations; distinguishes independent subproblems from overlapping ones; includes correctness sketch by induction; exercises write and solve/estimate recurrences..
+> [!def] Divide And Conquer Core Idea {#def:data-structures-algorithms-divide-and-conquer}
+> Divide and conquer solves a problem by splitting it into smaller independent subproblems, solving them recursively, and combining their answers.
 
-> [!example] Routine construction {#ex:14-divide-and-conquer-routine}
-> **Problem.** Build a small example involving Recursive decomposition.
->
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
->
-> **Steps.**
->
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+The design must name what shrinks. Binary search shrinks an interval. Mergesort shrinks array length. The base case stops recursion before the problem becomes invalid. The combine step may be trivial or central.
 
-> [!example] Diagnostic check {#ex:14-divide-and-conquer-diagnostic}
-> **Problem.** Explain how a solution can fail when handling base cases.
->
-> **Setup.** Track the hypothesis or invariant before computing.
->
-> **Steps.**
->
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+## Pseudocode
 
-## Working Method
+```text
+binary_search(A, x, lo, hi):
+    if lo > hi: return not_found
+    mid = (lo + hi) // 2
+    if A[mid] == x: return mid
+    if x < A[mid]: return binary_search(A,x,lo,mid-1)
+    return binary_search(A,x,mid+1,hi)
+```
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+## Worked Trace
 
-## Common Failure Mode
+Search for 14 in `[2,5,8,11,14,17,20]`. Middle 11 sends search right to indices 4..6. Middle 17 sends search left to 4..4. Index 4 stores 14.
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+## Correctness And Cost
 
-## Replies
+> [!thm] Divide And Conquer Use Test {#thm:data-structures-algorithms-divide-and-conquer-test}
+> A solution is complete only when it states the contract, traces the construction, gives a correctness reason, and derives the relevant cost.
+> [!proof]
+> The contract fixes the required output. The invariant, recurrence, exchange step, or representation rule explains why the construction returns that output. The cost follows from the operations actually performed.
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+Binary search satisfies `T(n)=T(n/2)+O(1)=O(log n)`. Mergesort satisfies `T(n)=2T(n/2)+O(n)=O(n log n)`. Correctness is usually induction on input size plus a combine-step argument.
+
+## Failure Diagnostics
+
+If subproblems overlap heavily, dynamic programming may fit better. If recursive calls do not shrink, termination fails. In fixed-width languages, compute midpoint as `lo+(hi-lo)//2`.
+
+## Worked Examples
+
+### Worked Example 1: Recurrence setup
+
+**Problem.** Mergesort splits into halves and merges linearly. Write recurrence.
+
+**Solution.** `T(n)=2T(n/2)+cn`, with base `T(1)=d`.
+
+### Worked Example 2: Base case
+
+**Problem.** Base case for recursive maximum of an array slice?
+
+**Solution.** A one-element slice returns that element; empty slice requires a stated policy.

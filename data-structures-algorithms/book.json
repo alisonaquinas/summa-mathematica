@@ -2,7 +2,7 @@
   "slug": "data-structures-algorithms",
   "title": "Data Structures and Algorithms",
   "version": "1.0.0",
-  "scope_statement": "Replacement-quality Data Structures and Algorithms book generated for S2.",
+  "scope_statement": "Replacement-quality Data Structures and Algorithms book with source-aligned teaching chapters, concrete traces, pseudocode, correctness reasoning, and exercises.",
   "prerequisites": [
     "proof-and-sets"
   ],
@@ -110,5 +110,5 @@
     "tier_b_required": true,
     "aquinas_required": true
   },
-  "replacement_value": "Data Structures and Algorithms stands alone for its declared syllabus with clean-room prose and exercises."
+  "replacement_value": "Data Structures and Algorithms stands alone for its declared syllabus with clean-room prose, worked traces, correctness reasoning, and exercise solutions aligned to the DSA source spine."
 }

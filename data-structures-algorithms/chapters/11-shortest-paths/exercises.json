@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:11-shortest-paths-routine",
       "difficulty": "routine",
-      "originality_signature": "11-shortest-paths-routine-signature",
+      "prompt": "Given `dist[u]=7`, edge weight 3, and `dist[v]=12`, relax.",
+      "originality_signature": "11-shortest-paths-routine-remediated",
       "solution_anchor": "sol:11-shortest-paths-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:11-shortest-paths-conceptual",
       "difficulty": "medium",
-      "originality_signature": "11-shortest-paths-conceptual-signature",
+      "prompt": "Why no negative edges for Dijkstra?",
+      "originality_signature": "11-shortest-paths-conceptual-remediated",
       "solution_anchor": "sol:11-shortest-paths-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:11-shortest-paths-derivation",
       "difficulty": "medium",
-      "originality_signature": "11-shortest-paths-derivation-signature",
+      "prompt": "How many Bellman-Ford passes before cycle check?",
+      "originality_signature": "11-shortest-paths-derivation-remediated",
       "solution_anchor": "sol:11-shortest-paths-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:11-shortest-paths-synthesis",
       "difficulty": "medium",
-      "originality_signature": "11-shortest-paths-synthesis-signature",
+      "prompt": "Pick algorithm for unweighted social distance.",
+      "originality_signature": "11-shortest-paths-synthesis-remediated",
       "solution_anchor": "sol:11-shortest-paths-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:11-shortest-paths-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "11-shortest-paths-error-diagnosis-signature",
+      "prompt": "Distances decrease after `V-1` Bellman-Ford passes. Meaning?",
+      "originality_signature": "11-shortest-paths-error-diagnosis-remediated",
       "solution_anchor": "sol:11-shortest-paths-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:11-shortest-paths-routine",
       "exercise_anchor": "exr:11-shortest-paths-routine",
-      "solution": "For shortest paths, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Candidate 10 improves 12; set `dist[v]=10`, parent `u`."
     },
     {
       "anchor": "sol:11-shortest-paths-conceptual",
       "exercise_anchor": "exr:11-shortest-paths-conceptual",
-      "solution": "For shortest paths, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "A finalized vertex could later be improved through a negative edge."
     },
     {
       "anchor": "sol:11-shortest-paths-derivation",
       "exercise_anchor": "exr:11-shortest-paths-derivation",
-      "solution": "For shortest paths, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`V-1` full passes."
     },
     {
       "anchor": "sol:11-shortest-paths-synthesis",
       "exercise_anchor": "exr:11-shortest-paths-synthesis",
-      "solution": "For shortest paths, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use BFS."
     },
     {
       "anchor": "sol:11-shortest-paths-error-diagnosis",
       "exercise_anchor": "exr:11-shortest-paths-error-diagnosis",
-      "solution": "For shortest paths, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "A reachable negative-weight cycle exists."
     }
   ]
 }

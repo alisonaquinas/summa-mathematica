@@ -2,24 +2,26 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on dynamic programming.
+Teach with definitions, pseudocode, traces, correctness reasoning, complexity analysis, examples, and solved exercises.
 
 ## Sequence
 
-- Optimal substructure
-- overlapping subproblems
 - state
 - recurrence
-- base cases
-- memoization versus tabulation
+- base case
+- memoization
+- tabulation
 - reconstruction
-- time-memory tradeoffs
-- worked routine example
-- diagnostic example
-- practice with verification
+- overlap
+- pseudocode
+- worked trace
+- correctness and cost
+- diagnostics
+- five solved exercise types
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- State the invariant or recurrence.
+- Trace a small instance.
+- Derive operation costs.
+- Diagnose a near miss.

@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:01-algorithmic-thinking-routine",
       "difficulty": "routine",
-      "originality_signature": "01-algorithmic-thinking-routine-signature",
+      "prompt": "Trace `max_index` on `[1,7,7,3]`.",
+      "originality_signature": "01-algorithmic-thinking-routine-remediated",
       "solution_anchor": "sol:01-algorithmic-thinking-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:01-algorithmic-thinking-conceptual",
       "difficulty": "medium",
-      "originality_signature": "01-algorithmic-thinking-conceptual-signature",
+      "prompt": "Separate correctness from complexity for `max_index`.",
+      "originality_signature": "01-algorithmic-thinking-conceptual-remediated",
       "solution_anchor": "sol:01-algorithmic-thinking-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:01-algorithmic-thinking-derivation",
       "difficulty": "medium",
-      "originality_signature": "01-algorithmic-thinking-derivation-signature",
+      "prompt": "State and prove the loop invariant.",
+      "originality_signature": "01-algorithmic-thinking-derivation-remediated",
       "solution_anchor": "sol:01-algorithmic-thinking-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:01-algorithmic-thinking-synthesis",
       "difficulty": "medium",
-      "originality_signature": "01-algorithmic-thinking-synthesis-signature",
+      "prompt": "Give five tests for first-maximum behavior.",
+      "originality_signature": "01-algorithmic-thinking-synthesis-remediated",
       "solution_anchor": "sol:01-algorithmic-thinking-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:01-algorithmic-thinking-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "01-algorithmic-thinking-error-diagnosis-signature",
+      "prompt": "Bug: initialize `best=-1` and compare against `A[best]`.",
+      "originality_signature": "01-algorithmic-thinking-error-diagnosis-remediated",
       "solution_anchor": "sol:01-algorithmic-thinking-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:01-algorithmic-thinking-routine",
       "exercise_anchor": "exr:01-algorithmic-thinking-routine",
-      "solution": "For algorithmic thinking, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`best` becomes 1 at the first 7 and remains 1; output 1."
     },
     {
       "anchor": "sol:01-algorithmic-thinking-conceptual",
       "exercise_anchor": "exr:01-algorithmic-thinking-conceptual",
-      "solution": "For algorithmic thinking, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Correctness: returned index stores a maximum. Complexity: `n-1` comparisons, `O(n)` time, `O(1)` space."
     },
     {
       "anchor": "sol:01-algorithmic-thinking-derivation",
       "exercise_anchor": "exr:01-algorithmic-thinking-derivation",
-      "solution": "For algorithmic thinking, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "After each iteration, `best` indexes a maximum in the scanned prefix; the next comparison either replaces it with a larger value or preserves it."
     },
     {
       "anchor": "sol:01-algorithmic-thinking-synthesis",
       "exercise_anchor": "exr:01-algorithmic-thinking-synthesis",
-      "solution": "For algorithmic thinking, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use empty input rejection, one item, duplicate maximum, all negative values, and maximum at the last index."
     },
     {
       "anchor": "sol:01-algorithmic-thinking-error-diagnosis",
       "exercise_anchor": "exr:01-algorithmic-thinking-error-diagnosis",
-      "solution": "For algorithmic thinking, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "In Python-like indexing `A[-1]` reads the last item. Initialize `best=0` after checking nonempty input."
     }
   ]
 }

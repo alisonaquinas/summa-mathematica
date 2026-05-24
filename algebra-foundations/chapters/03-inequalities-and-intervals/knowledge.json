@@ -3,17 +3,96 @@
   "definitions": [
     {
       "id": "def:algebra-foundations-inequalities-and-intervals",
-      "term": "Inequalities And Intervals"
+      "deps": []
+    },
+    {
+      "id": "def:linear-inequality-one-variable",
+      "deps": [
+        "def:linear-equation-one-variable"
+      ]
+    },
+    {
+      "id": "def:inequality-solution-set",
+      "deps": [
+        "def:linear-inequality-one-variable"
+      ]
+    },
+    {
+      "id": "def:interval-notation",
+      "deps": [
+        "def:inequality-solution-set"
+      ]
+    },
+    {
+      "id": "def:endpoint-and-number-line-convention",
+      "deps": [
+        "def:interval-notation"
+      ]
+    },
+    {
+      "id": "def:equivalent-inequality-move",
+      "deps": [
+        "def:linear-inequality-one-variable"
+      ]
+    },
+    {
+      "id": "def:compound-inequality",
+      "deps": [
+        "def:interval-notation"
+      ]
+    },
+    {
+      "id": "def:absolute-value-inequality",
+      "deps": [
+        "def:interval-notation"
+      ]
     }
   ],
   "theorems": [
     {
+      "id": "thm:sign-reversal-rule",
+      "deps": [
+        "def:equivalent-inequality-move"
+      ]
+    },
+    {
+      "id": "thm:linear-inequality-completeness-test",
+      "deps": [
+        "def:linear-inequality-one-variable",
+        "def:equivalent-inequality-move",
+        "def:interval-notation",
+        "thm:sign-reversal-rule"
+      ]
+    },
+    {
+      "id": "thm:absolute-value-distance-test",
+      "deps": [
+        "def:absolute-value-inequality",
+        "def:compound-inequality"
+      ]
+    },
+    {
       "id": "thm:algebra-foundations-inequalities-and-intervals-test",
-      "term": "Inequalities And Intervals Test"
+      "deps": [
+        "def:inequality-solution-set",
+        "def:endpoint-and-number-line-convention",
+        "thm:linear-inequality-completeness-test",
+        "thm:absolute-value-distance-test"
+      ]
     }
   ],
   "exports": [
     "def:algebra-foundations-inequalities-and-intervals",
+    "def:linear-inequality-one-variable",
+    "def:inequality-solution-set",
+    "def:interval-notation",
+    "def:endpoint-and-number-line-convention",
+    "def:equivalent-inequality-move",
+    "def:compound-inequality",
+    "def:absolute-value-inequality",
+    "thm:sign-reversal-rule",
+    "thm:linear-inequality-completeness-test",
+    "thm:absolute-value-distance-test",
     "thm:algebra-foundations-inequalities-and-intervals-test"
   ]
 }

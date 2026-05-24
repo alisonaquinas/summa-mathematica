@@ -1,30 +1,110 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:inequalities-and-intervals-concept",
+      "type": "routine-solving",
+      "anchor": "exr:inequalities-linear-sign-reversal",
       "difficulty": "routine",
-      "originality_signature": "inequalities-and-intervals-concept-original",
-      "solution_anchor": "sol:inequalities-and-intervals-concept"
+      "prompt": "Solve 11 - 4x > 27. Give inequality notation, interval notation, and a number-line description.",
+      "originality_signature": "inequalities-linear-sign-reversal-11-minus-4x-gt-27-original",
+      "solution_anchor": "sol:inequalities-linear-sign-reversal"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:inequalities-and-intervals-synthesis",
+      "type": "translation",
+      "anchor": "exr:inequalities-translate-forms",
+      "difficulty": "routine",
+      "prompt": "Translate {x in R : -6 < x <= 1} into interval notation and a number-line description. State which endpoints are included.",
+      "originality_signature": "inequalities-translate-set-builder-minus6-one-original",
+      "solution_anchor": "sol:inequalities-translate-forms"
+    },
+    {
+      "type": "compound-and",
+      "anchor": "exr:inequalities-compound-and",
       "difficulty": "medium",
-      "originality_signature": "inequalities-and-intervals-synthesis-original",
-      "solution_anchor": "sol:inequalities-and-intervals-synthesis"
+      "prompt": "Solve -4 <= 3y + 2 < 14 and write the answer in interval notation.",
+      "originality_signature": "inequalities-compound-and-minus4-le-3yplus2-lt14-original",
+      "solution_anchor": "sol:inequalities-compound-and"
+    },
+    {
+      "type": "compound-or",
+      "anchor": "exr:inequalities-compound-or",
+      "difficulty": "medium",
+      "prompt": "Solve 2m + 5 <= -7 or m - 3 > 4. Give interval notation and one test value from each shaded region.",
+      "originality_signature": "inequalities-compound-or-2mplus5-le-minus7-mminus3-gt4-original",
+      "solution_anchor": "sol:inequalities-compound-or"
+    },
+    {
+      "type": "absolute-value-less",
+      "anchor": "exr:inequalities-absolute-less",
+      "difficulty": "medium",
+      "prompt": "Solve |3p - 2| <= 10. Explain why the answer is one bounded interval.",
+      "originality_signature": "inequalities-absolute-less-3pminus2-le10-original",
+      "solution_anchor": "sol:inequalities-absolute-less"
+    },
+    {
+      "type": "absolute-value-greater",
+      "anchor": "exr:inequalities-absolute-greater",
+      "difficulty": "medium",
+      "prompt": "Solve |q - 4| > 6. Explain why the answer is a union of two rays.",
+      "originality_signature": "inequalities-absolute-greater-qminus4-gt6-original",
+      "solution_anchor": "sol:inequalities-absolute-greater"
+    },
+    {
+      "type": "conceptual-derivation",
+      "anchor": "exr:inequalities-sign-reversal-why",
+      "difficulty": "challenge",
+      "prompt": "Starting from a < b and c < 0, explain why multiplying both sides by c reverses the inequality.",
+      "originality_signature": "inequalities-sign-reversal-why-a-b-c-negative-original",
+      "solution_anchor": "sol:inequalities-sign-reversal-why"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:inequalities-error-diagnosis",
+      "difficulty": "challenge",
+      "prompt": "A learner solves |x + 1| >= 3 and writes -3 <= x + 1 <= 3, so -4 <= x <= 2. Diagnose the error and give the correct solution set.",
+      "originality_signature": "inequalities-error-diagnosis-abs-xplus1-ge3-original",
+      "solution_anchor": "sol:inequalities-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:inequalities-and-intervals-concept",
-      "exercise_anchor": "exr:inequalities-and-intervals-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:inequalities-linear-sign-reversal",
+      "exercise_anchor": "exr:inequalities-linear-sign-reversal",
+      "solution": "Subtract 11 to get -4x > 16. Divide by -4 and reverse the sign: x < -4. Interval notation is (-infinity, -4). Number-line description: open circle at -4, shaded left. Boundary check: x = -4 gives 27 > 27, false. Test x = -5 gives 31 > 27, true."
     },
     {
-      "anchor": "sol:inequalities-and-intervals-synthesis",
-      "exercise_anchor": "exr:inequalities-and-intervals-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:inequalities-translate-forms",
+      "exercise_anchor": "exr:inequalities-translate-forms",
+      "solution": "The interval is (-6, 1]. The endpoint -6 is excluded because the inequality is strict; the endpoint 1 is included because the inequality uses <=. Number-line description: open circle at -6, closed circle at 1, shaded between."
+    },
+    {
+      "anchor": "sol:inequalities-compound-and",
+      "exercise_anchor": "exr:inequalities-compound-and",
+      "solution": "Subtract 2 from all three parts: -6 <= 3y < 12. Divide by 3: -2 <= y < 4. The solution set is [-2, 4). Check endpoints: y = -2 gives -4 <= -4, included; y = 4 gives 14 < 14, false, excluded."
+    },
+    {
+      "anchor": "sol:inequalities-compound-or",
+      "exercise_anchor": "exr:inequalities-compound-or",
+      "solution": "Solve each part separately. From 2m + 5 <= -7, get 2m <= -12, so m <= -6. From m - 3 > 4, get m > 7. Because the connector is or, take the union: (-infinity, -6] union (7, infinity). Test values: m = -6 satisfies the left part; m = 8 satisfies the right part; m = 0 satisfies neither."
+    },
+    {
+      "anchor": "sol:inequalities-absolute-less",
+      "exercise_anchor": "exr:inequalities-absolute-less",
+      "solution": "The inequality |3p - 2| <= 10 means -10 <= 3p - 2 <= 10. Add 2: -8 <= 3p <= 12. Divide by 3: -8/3 <= p <= 4. The answer is [-8/3, 4]. It is one bounded interval because a less-than-or-equal distance condition keeps 3p - 2 within 10 units of 0."
+    },
+    {
+      "anchor": "sol:inequalities-absolute-greater",
+      "exercise_anchor": "exr:inequalities-absolute-greater",
+      "solution": "The inequality |q - 4| > 6 means q - 4 < -6 or q - 4 > 6. Add 4 in both parts: q < -2 or q > 10. Interval notation is (-infinity, -2) union (10, infinity). It is a union of two rays because a greater-than distance condition lies outside the two boundary points."
+    },
+    {
+      "anchor": "sol:inequalities-sign-reversal-why",
+      "exercise_anchor": "exr:inequalities-sign-reversal-why",
+      "solution": "If a < b, then b - a is positive. If c < 0, then c(b - a) is negative, so cb - ca < 0. Adding ca gives cb < ca, which is the same as ca > cb. Thus multiplying by a negative reverses the order."
+    },
+    {
+      "anchor": "sol:inequalities-error-diagnosis",
+      "exercise_anchor": "exr:inequalities-error-diagnosis",
+      "solution": "The learner used the less-than pattern for a greater-than absolute-value inequality. Since |x + 1| >= 3 means distance at least 3, split outward: x + 1 <= -3 or x + 1 >= 3. Therefore x <= -4 or x >= 2, so the solution set is (-infinity, -4] union [2, infinity)."
     }
   ]
 }

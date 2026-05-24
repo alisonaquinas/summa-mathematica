@@ -1,14 +1,80 @@
 [
   {
-    "id": "ex:inequalities-and-intervals-check",
-    "problem": "Check a constructed inequalities-and-intervals response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:linear-inequality-sign-reversal",
+    "problem": "Solve \\(7-3x\\ge 19\\). Give the answer in inequality,\ninterval, and number-line form.",
+    "setup": "The variable coefficient is negative after constants are moved,\nso the last division will reverse the sign.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Subtract \\(7\\) from both sides: \\(-3x\\ge 12\\).",
+      "Divide by \\(-3\\) and reverse the sign: \\(x\\le -4\\).",
+      "Write interval notation: \\((-\\infty,-4]\\).",
+      "Describe the graph: closed circle at \\(-4\\), shaded left.",
+      "Test the boundary and one value on each side in the original inequality."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The solution set is \\(\\{x\\in\\mathbb R:x\\le -4\\}\\), or\n\\((-\\infty,-4]\\).",
+    "check": "At \\(x=-4\\), \\(7-3(-4)=19\\), so the endpoint is included.\nAt \\(x=-5\\), \\(7-3(-5)=22\\ge19\\), true. At \\(x=0\\), \\(7\\ge19\\), false."
+  },
+  {
+    "id": "ex:interval-translation",
+    "problem": "Translate \\([-3,2)\\) into inequalities, set-builder notation,\nand a number-line description.",
+    "setup": "The left bracket includes \\(-3\\); the right parenthesis excludes\n\\(2\\).",
+    "steps": [
+      "Write the inequality form: \\(-3\\le x<2\\).",
+      "Write set-builder notation: \\(\\{x\\in\\mathbb R:-3\\le x<2\\}\\).",
+      "Describe the graph: closed circle at \\(-3\\), open circle at \\(2\\), shaded between."
+    ],
+    "answer": "\\([-3,2)=\\{x\\in\\mathbb R:-3\\le x<2\\}\\).",
+    "check": "The endpoint \\(-3\\) is included because of the bracket. The\nendpoint \\(2\\) is excluded because of the parenthesis."
+  },
+  {
+    "id": "ex:compound-inequality-and",
+    "problem": "Solve \\(-5<2x+1\\le 9\\), then write the result in interval form.",
+    "setup": "Both comparisons must hold, so every move is applied to all three\nparts.",
+    "steps": [
+      "Subtract \\(1\\) from all three parts: \\(-6<2x\\le 8\\).",
+      "Divide all three parts by \\(2\\): \\(-3<x\\le 4\\).",
+      "Translate to interval notation: \\((-3,4]\\).",
+      "Describe the graph: open at \\(-3\\), closed at \\(4\\), shaded between."
+    ],
+    "answer": "The solution set is \\((-3,4]\\).",
+    "check": "At \\(x=-3\\), \\(2x+1=-5\\), so the strict left endpoint is\nexcluded. At \\(x=4\\), \\(2x+1=9\\), so the right endpoint is included. At\n\\(x=0\\), \\(-5<1\\le9\\), true."
+  },
+  {
+    "id": "ex:compound-inequality-or",
+    "problem": "Solve \\(3x-2< -8\\) or \\(x+5\\ge 9\\).",
+    "setup": "Solve the two inequalities separately, then take the union.",
+    "steps": [
+      "From \\(3x-2<-8\\), add \\(2\\): \\(3x<-6\\), so \\(x<-2\\).",
+      "From \\(x+5\\ge9\\), subtract \\(5\\): \\(x\\ge4\\).",
+      "Use the union because the connector is `or`.",
+      "Write interval notation: \\((-\\infty,-2)\\cup[4,\\infty)\\)."
+    ],
+    "answer": "The solution set is \\(x<-2\\) or \\(x\\ge4\\), namely\n\\((-\\infty,-2)\\cup[4,\\infty)\\).",
+    "check": "\\(x=-3\\) satisfies the left part. \\(x=4\\) satisfies the right\npart. \\(x=0\\) satisfies neither part, so it is outside the union."
+  },
+  {
+    "id": "ex:absolute-value-less",
+    "problem": "Solve \\(|2x-1|<7\\).",
+    "setup": "A less-than absolute-value inequality becomes an `and`\ninequality.",
+    "steps": [
+      "Convert the distance condition: \\(-7<2x-1<7\\).",
+      "Add \\(1\\) to all three parts: \\(-6<2x<8\\).",
+      "Divide by \\(2\\): \\(-3<x<4\\).",
+      "Write interval notation: \\((-3,4)\\)."
+    ],
+    "answer": "The solution set is \\((-3,4)\\).",
+    "check": "At \\(x=-3\\), \\(|2(-3)-1|=7\\), not less than \\(7\\), so the left\nendpoint is excluded. At \\(x=0\\), \\(|-1|=1<7\\), true. At \\(x=5\\),\n\\(|9|=9\\), false."
+  },
+  {
+    "id": "ex:absolute-value-greater",
+    "problem": "Solve \\(|x+2|\\ge5\\).",
+    "setup": "A greater-than absolute-value inequality becomes an `or`\ninequality.",
+    "steps": [
+      "Split into \\(x+2\\le -5\\) or \\(x+2\\ge5\\).",
+      "Subtract \\(2\\) in each inequality: \\(x\\le -7\\) or \\(x\\ge3\\).",
+      "Write interval notation: \\((-\\infty,-7]\\cup[3,\\infty)\\).",
+      "Describe the graph: closed at \\(-7\\) and \\(3\\), shaded outward."
+    ],
+    "answer": "The solution set is \\((-\\infty,-7]\\cup[3,\\infty)\\).",
+    "check": "At \\(x=-7\\), \\(|-5|=5\\); at \\(x=3\\), \\(|5|=5\\). Both endpoints\nare included. At \\(x=0\\), \\(|2|<5\\), so the middle interval is excluded."
   }
 ]

@@ -37,13 +37,26 @@ topics:
   - 02-linear-equations#thm:linear-equation-completeness-test
 - id: topic-inequalities-and-intervals
   source: algebra-foundations-repo-derived
-  source_note: Repo-derived source records the teaching intent for Inequalities And
-    Intervals.
+  source_note: Repo-derived source plus documented OpenStax College Algebra Chapter
+    2.7 notes cover one-variable linear inequalities, sign reversal under negative
+    scaling, strict and non-strict endpoints, interval notation, number-line
+    descriptions, compound inequalities with intersection/union logic, absolute-value
+    inequalities as distance conditions, and boundary/test-value verification.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
   - 03-inequalities-and-intervals#def:algebra-foundations-inequalities-and-intervals
+  - 03-inequalities-and-intervals#def:linear-inequality-one-variable
+  - 03-inequalities-and-intervals#def:inequality-solution-set
+  - 03-inequalities-and-intervals#def:interval-notation
+  - 03-inequalities-and-intervals#def:endpoint-and-number-line-convention
+  - 03-inequalities-and-intervals#def:equivalent-inequality-move
+  - 03-inequalities-and-intervals#def:compound-inequality
+  - 03-inequalities-and-intervals#def:absolute-value-inequality
+  - 03-inequalities-and-intervals#thm:sign-reversal-rule
+  - 03-inequalities-and-intervals#thm:linear-inequality-completeness-test
+  - 03-inequalities-and-intervals#thm:absolute-value-distance-test
   - 03-inequalities-and-intervals#thm:algebra-foundations-inequalities-and-intervals-test
 - id: topic-functions-and-graphs
   source: algebra-foundations-repo-derived

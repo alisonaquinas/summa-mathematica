@@ -16,96 +16,122 @@ exports:
 
 ## Question
 
-When does a list of vectors give unique coordinates?
+How does a basis turn vectors into coordinates?
 
 ## Objections
 
-One objection says that this topic is only a calculation procedure. Another
-says that examples are enough because the notation announces the method. A
-third says that geometric interpretation is optional once row or matrix
-calculation works.
+One objection says that any spanning list should be called a basis. Another
+says that independence is only a technical condition. A third says that
+dimension is just a count of entries in a coordinate vector.
 
 ## On The Contrary
 
-Linear algebra calculations are reliable only when the object, representation,
-invariant, and verification test are all explicit.
+A basis is both spanning and nonredundant, so each vector has exactly one
+coordinate description in that basis.
 
 ## Main Answer
 
 > [!def] Bases And Dimension {#def:linear-algebra-bases-and-dimension}
-> A basis is a linearly independent spanning list, and dimension is the number of vectors in any basis of the space.
+> A basis for a vector space `V` is a list of vectors that spans `V` and is
+> linearly independent. The dimension of a finite-dimensional vector space is
+> the number of vectors in any basis.
 
-Spanning guarantees existence of a representation. Linear independence guarantees uniqueness. A basis supplies both.
+Spanning means every vector in the space can be built from the list.
+Independence means no vector has two different coefficient recipes. Together
+they make coordinates meaningful. If `B=(b_1,...,b_n)` is a basis and
+`v=c_1b_1+...+c_nb_n`, then the coordinate vector of `v` relative to `B` is
+`[v]_B=(c_1,...,c_n)`.
 
-A dependence relation is a nontrivial linear combination equal to zero. If one vector can be built from the others, the list has redundant information.
+Row reduction tests both conditions. Put candidate basis vectors as columns.
+Pivot in every row means the columns span the ambient space. Pivot in every
+column means the columns are independent. For a subspace, the pivot columns of
+the original generating matrix form a basis for the column space.
 
-Dimension counts degrees of freedom, not the number of coordinates written in a particular ambient space. A plane through the origin in `R^3` has dimension two.
+All bases of a finite-dimensional vector space have the same size. This is why
+dimension is a property of the space, not of a chosen basis. Dimension counts
+degrees of freedom: a line has dimension `1`, a plane through the origin has
+dimension `2`, and `R^n` has dimension `n`.
+
+Changing basis changes coordinates but not the vector. If `P_B` has basis
+vectors as columns in standard coordinates, then `v=P_B[v]_B`. Solving this
+equation converts standard coordinates into `B`-coordinates.
 
 ### Load-Bearing Concepts
 
-- linear independence
 - spanning
+- linear independence
 - basis
-- coordinates
-- dimension
+- dimension as basis size
+- coordinates relative to a basis
+- pivot tests for span and independence
+- change-of-basis matrix
 
 > [!thm] Bases And Dimension Test {#thm:linear-algebra-bases-and-dimension-test}
-> In a finite-dimensional vector space, every basis has the same number of vectors.
+> A list `B=(b_1,...,b_n)` is a basis for `V` if and only if every vector in
+> `V` has a unique expression as a linear combination of the vectors in `B`.
+>
 > [!proof]
-> The exchange idea says an independent list cannot be longer than a spanning list. Applying this in both directions to two bases forces their lengths to be equal.
+> If `B` is a basis, spanning gives existence. If a vector had two expressions,
+> subtracting them would give a nontrivial linear relation among the `b_i`,
+> contradicting independence. Conversely, unique expression implies spanning
+> by existence and independence because the zero vector has only the all-zero
+> expression.
 
-> [!example] Basis R2 {#ex:bases-and-dimension-basis-r2}
-> **Problem.** Check whether `(1,1)` and `(1,-1)` form a basis of `R^2`.
+> [!example] Basis Test In R3 {#ex:bases-and-dimension-basis-test-r3}
+> **Problem.** Decide whether `(1,0,1)`, `(0,1,1)`, and `(1,1,0)` form a basis
+> of `R^3`.
 >
-> **Setup.** Use the chapter definitions before computing.
->
-> **Steps.**
->
-> 1. Identify the relevant object and representation.
-> 2. Carry out the computation while preserving the stated invariant.
-> 3. Interpret the result in the original problem.
->
-> **Answer.** They are not scalar multiples, so they are independent in `R^2`; two independent vectors in `R^2` form a basis.
->
-> **Check.** The verification uses the defining equation or subspace condition.
-> [!example] Coordinate Vector {#ex:bases-and-dimension-coordinate-vector}
-> **Problem.** Write `(5,1)` in the basis `b_1=(1,1)`, `b_2=(1,-1)`.
->
-> **Setup.** Use the chapter definitions before computing.
+> **Setup.** Put the vectors as columns and row-reduce.
 >
 > **Steps.**
 >
-> 1. Identify the relevant object and representation.
-> 2. Carry out the computation while preserving the stated invariant.
-> 3. Interpret the result in the original problem.
+> 1. Form `A=[1 0 1; 0 1 1; 1 1 0]`.
+> 2. Compute whether every column is a pivot column.
+> 3. Conclude basis or nonbasis.
 >
-> **Answer.** Solve `c_1+c_2=5`, `c_1-c_2=1`; get `c_1=3`, `c_2=2`.
+> **Answer.** The determinant is `-2`, so the matrix has three pivots.
+> Therefore the columns are independent and span `R^3`.
 >
-> **Check.** The verification uses the defining equation or subspace condition.
+> **Check.** Three pivots in `R^3` give both independence and spanning.
+
+> [!example] Coordinates In A Nonstandard Basis {#ex:bases-and-dimension-coordinates}
+> **Problem.** Let `B=((1,1),(1,-1))`. Find `[ (5,1) ]_B`.
+>
+> **Setup.** Solve `c_1(1,1)+c_2(1,-1)=(5,1)`.
+>
+> **Steps.**
+>
+> 1. Write equations `c_1+c_2=5` and `c_1-c_2=1`.
+> 2. Solve for `c_1,c_2`.
+> 3. Report the coordinate vector.
+>
+> **Answer.** Adding equations gives `2c_1=6`, so `c_1=3`; then `c_2=2`.
+> Thus `[ (5,1) ]_B=(3,2)`.
+>
+> **Check.** `3(1,1)+2(1,-1)=(5,1)`.
 
 ## Working Method
 
-1. Name the object: vector, system, matrix, subspace, or linear map.
-2. Choose the representation: coordinates, augmented matrix, basis, or operator equation.
-3. Apply only operations that preserve the object or its solution set.
-4. Record the invariant: span, kernel, image, dimension, determinant, eigenvalue, or inner product.
-5. Verify the answer in the original notation.
+1. To test a candidate basis, put vectors as columns.
+2. Use pivots to test independence and spanning.
+3. To find coordinates, solve the basis-vector equation.
+4. To find a basis for a span, keep pivot columns from the original list.
+5. Interpret dimension as the number of independent parameters.
 
 ## Common Failure Mode
 
-The common mistake is proving only spanning or only independence. The repair is to name which half of the basis condition has been established.
+The common mistake is confusing a vector with its coordinate vector. The same
+geometric vector can have many coordinate descriptions, one for each basis.
+The repair is to write the basis in the subscript, such as `[v]_B`.
 
 ## Practice Directions
 
-- Compute one routine example using the chapter method.
-- Explain the invariant that the computation preserves.
-- Give one near-miss where a hypothesis or dimension check fails.
-- Verify the final answer by substitution, closure, dimension count, or the
-  defining equation.
+Practice should include basis tests, extracting a basis from a dependent list,
+coordinate conversion, dimension of solution spaces, and a change-of-basis
+warning.
 
 ## Replies
 
-To the first objection: procedures are present, but they are organized by the
-object they preserve. To the second: notation suggests a method only after the
-object is known. To the third: geometric and structural interpretation are the
-tests that keep the calculation attached to the original problem.
+To the first objection: spanning alone permits redundancy. To the second:
+independence is what makes coordinates unique. To the third: dimension counts
+degrees of freedom in the space, not the formatting of one representation.

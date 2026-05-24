@@ -1,14 +1,26 @@
 [
   {
-    "id": "ex:eigenvalues-diagonal-eigenvalues",
-    "problem": "Find the eigenvalues of `diag(2,5)`.",
-    "setup": "Use the chapter definitions before computing.",
+    "id": "ex:eigenvalues-characteristic-polynomial",
+    "problem": "Find eigenvalues of `A=[4 1; 2 3]`.",
+    "setup": "Compute `det(A-lambda I)`.",
     "steps": [
-      "Identify the relevant object and representation.",
-      "Carry out the computation while preserving the stated invariant.",
-      "Interpret the result in the original problem."
+      "Form the characteristic determinant.",
+      "Factor the polynomial.",
+      "Read roots."
     ],
-    "answer": "The coordinate axes are preserved and scaled by `2` and `5`; the eigenvalues are `2` and `5`.",
-    "check": "The verification uses the defining equation or subspace condition.\n[!example] Eigenspace {#ex:eigenvalues-eigenspace}\n**Problem.** For `A=[[2,0],[0,3]]`, find the eigenspace for `2`.\n\n**Setup.** Use the chapter definitions before computing.\n\n**Steps.**\n\n1. Identify the relevant object and representation.\n2. Carry out the computation while preserving the stated invariant.\n3. Interpret the result in the original problem.\n\n**Answer.** Solve `(A-2I)v=0`, giving vectors `(t,0)` with `t != 0` for eigenvectors and the whole x-axis as eigenspace.\n\n**Check.** The verification uses the defining equation or subspace condition."
+    "answer": "The characteristic polynomial is `(lambda-5)(lambda-2)`, so eigenvalues are `5` and `2`.",
+    "check": "Trace and determinant match sum `7` and product `10`."
+  },
+  {
+    "id": "ex:eigenvalues-eigenspace-computation",
+    "problem": "Find an eigenvector for eigenvalue `5` of `A=[4 1; 2 3]`.",
+    "setup": "Solve `(A-5I)x=0`.",
+    "steps": [
+      "Compute `A-5I`.",
+      "Solve the homogeneous system.",
+      "Choose a nonzero vector."
+    ],
+    "answer": "The eigenspace is `span((1,1))`.",
+    "check": "`A(1,1)=5(1,1)`."
   }
 ]

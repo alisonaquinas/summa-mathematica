@@ -4,6 +4,7 @@
       "type": "calculation",
       "anchor": "exr:eigenvalues-calculation",
       "difficulty": "routine",
+      "problem": "Find the eigenvalues of `[1 2; 0 3]`.",
       "originality_signature": "linear-algebra-eigenvalues-calculation",
       "solution_anchor": "sol:eigenvalues-calculation"
     },
@@ -11,6 +12,7 @@
       "type": "conceptual",
       "anchor": "exr:eigenvalues-conceptual",
       "difficulty": "medium",
+      "problem": "Why is the zero vector excluded from eigenvector status?",
       "originality_signature": "linear-algebra-eigenvalues-conceptual",
       "solution_anchor": "sol:eigenvalues-conceptual"
     },
@@ -18,6 +20,7 @@
       "type": "verification",
       "anchor": "exr:eigenvalues-verification",
       "difficulty": "medium",
+      "problem": "Verify that `(1,-1)` is an eigenvector of `[2 0; 0 5]` or explain failure.",
       "originality_signature": "linear-algebra-eigenvalues-verification",
       "solution_anchor": "sol:eigenvalues-verification"
     },
@@ -25,6 +28,7 @@
       "type": "synthesis",
       "anchor": "exr:eigenvalues-synthesis",
       "difficulty": "medium",
+      "problem": "If `Av=3v`, what is `A^4v`?",
       "originality_signature": "linear-algebra-eigenvalues-synthesis",
       "solution_anchor": "sol:eigenvalues-synthesis"
     },
@@ -32,6 +36,7 @@
       "type": "error-diagnosis",
       "anchor": "exr:eigenvalues-error-diagnosis",
       "difficulty": "challenge",
+      "problem": "A student solves `det(A)=0` to find eigenvalues. What is missing?",
       "originality_signature": "linear-algebra-eigenvalues-error-diagnosis",
       "solution_anchor": "sol:eigenvalues-error-diagnosis"
     }
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:eigenvalues-calculation",
       "exercise_anchor": "exr:eigenvalues-calculation",
-      "solution": "Use the eigenvalues definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "The matrix is triangular, so its eigenvalues are diagonal entries `1` and `3`."
     },
     {
       "anchor": "sol:eigenvalues-conceptual",
       "exercise_anchor": "exr:eigenvalues-conceptual",
-      "solution": "Use the eigenvalues definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "It satisfies `A0=lambda 0` for every `lambda`, so it gives no invariant direction."
     },
     {
       "anchor": "sol:eigenvalues-verification",
       "exercise_anchor": "exr:eigenvalues-verification",
-      "solution": "Use the eigenvalues definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "The image is `(2,-5)`, which is not a scalar multiple of `(1,-1)` because the required scalars would be `2` and `5`. It is not an eigenvector."
     },
     {
       "anchor": "sol:eigenvalues-synthesis",
       "exercise_anchor": "exr:eigenvalues-synthesis",
-      "solution": "Use the eigenvalues definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "Repeated application gives `A^4v=3^4v=81v`."
     },
     {
       "anchor": "sol:eigenvalues-error-diagnosis",
       "exercise_anchor": "exr:eigenvalues-error-diagnosis",
-      "solution": "Use the eigenvalues definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "Eigenvalues require `det(A-lambda I)=0`. Solving `det(A)=0` only tests whether `0` is an eigenvalue."
     }
   ]
 }

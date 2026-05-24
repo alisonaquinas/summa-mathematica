@@ -4,6 +4,7 @@
       "type": "calculation",
       "anchor": "exr:vectors-and-linear-combinations-calculation",
       "difficulty": "routine",
+      "problem": "Decide whether `(4,1,7)` is in the span of `(1,0,2)` and `(2,1,3)`.",
       "originality_signature": "linear-algebra-vectors-and-linear-combinations-calculation",
       "solution_anchor": "sol:vectors-and-linear-combinations-calculation"
     },
@@ -11,6 +12,7 @@
       "type": "conceptual",
       "anchor": "exr:vectors-and-linear-combinations-conceptual",
       "difficulty": "medium",
+      "problem": "Explain why the span of one nonzero vector in `R^3` is a line through the origin, not a plane.",
       "originality_signature": "linear-algebra-vectors-and-linear-combinations-conceptual",
       "solution_anchor": "sol:vectors-and-linear-combinations-conceptual"
     },
@@ -18,6 +20,7 @@
       "type": "verification",
       "anchor": "exr:vectors-and-linear-combinations-verification",
       "difficulty": "medium",
+      "problem": "A student claims `(2,4)` is in `span((1,1),(1,3))` because `2(1,1)=(2,2)` is close. Diagnose and repair.",
       "originality_signature": "linear-algebra-vectors-and-linear-combinations-verification",
       "solution_anchor": "sol:vectors-and-linear-combinations-verification"
     },
@@ -25,6 +28,7 @@
       "type": "synthesis",
       "anchor": "exr:vectors-and-linear-combinations-synthesis",
       "difficulty": "medium",
+      "problem": "Find a condition on `c` so that `(1,c)` lies in `span((2,6))`.",
       "originality_signature": "linear-algebra-vectors-and-linear-combinations-synthesis",
       "solution_anchor": "sol:vectors-and-linear-combinations-synthesis"
     },
@@ -32,6 +36,7 @@
       "type": "error-diagnosis",
       "anchor": "exr:vectors-and-linear-combinations-error-diagnosis",
       "difficulty": "challenge",
+      "problem": "A student says three vectors in `R^3` always span `R^3`. Give a counterexample.",
       "originality_signature": "linear-algebra-vectors-and-linear-combinations-error-diagnosis",
       "solution_anchor": "sol:vectors-and-linear-combinations-error-diagnosis"
     }
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:vectors-and-linear-combinations-calculation",
       "exercise_anchor": "exr:vectors-and-linear-combinations-calculation",
-      "solution": "Use the vectors and linear combinations definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "Solve `a(1,0,2)+b(2,1,3)=(4,1,7)`. From the second coordinate `b=1`; from the first `a=2`; the third gives `2(2)+3(1)=7`. The vector is in the span."
     },
     {
       "anchor": "sol:vectors-and-linear-combinations-conceptual",
       "exercise_anchor": "exr:vectors-and-linear-combinations-conceptual",
-      "solution": "Use the vectors and linear combinations definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "All combinations have the form `tv`. Only one scalar parameter is free, so the outputs move along one direction and always include the origin. A plane would require two independent directions."
     },
     {
       "anchor": "sol:vectors-and-linear-combinations-verification",
       "exercise_anchor": "exr:vectors-and-linear-combinations-verification",
-      "solution": "Use the vectors and linear combinations definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "Closeness is irrelevant. Solve `a+b=2`, `a+3b=4`; subtract to get `2b=2`, so `b=1` and `a=1`. The correct verification is `(1,1)+(1,3)=(2,4)`."
     },
     {
       "anchor": "sol:vectors-and-linear-combinations-synthesis",
       "exercise_anchor": "exr:vectors-and-linear-combinations-synthesis",
-      "solution": "Use the vectors and linear combinations definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "Vectors in the span of `(2,6)` have form `(2t,6t)`. The first coordinate forces `t=1/2`, so the second coordinate is `3`. Thus `c=3`."
     },
     {
       "anchor": "sol:vectors-and-linear-combinations-error-diagnosis",
       "exercise_anchor": "exr:vectors-and-linear-combinations-error-diagnosis",
-      "solution": "Use the vectors and linear combinations definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "The vectors `(1,0,0)`, `(2,0,0)`, and `(3,0,0)` are all on the same line. Their span is `span((1,0,0))`, not `R^3`."
     }
   ]
 }

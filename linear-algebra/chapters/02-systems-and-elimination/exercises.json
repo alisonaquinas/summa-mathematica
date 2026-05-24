@@ -4,6 +4,7 @@
       "type": "calculation",
       "anchor": "exr:systems-and-elimination-calculation",
       "difficulty": "routine",
+      "problem": "Solve the system `x+y+z=2`, `2x+y-z=1`.",
       "originality_signature": "linear-algebra-systems-and-elimination-calculation",
       "solution_anchor": "sol:systems-and-elimination-calculation"
     },
@@ -11,6 +12,7 @@
       "type": "conceptual",
       "anchor": "exr:systems-and-elimination-conceptual",
       "difficulty": "medium",
+      "problem": "Why does a row `[0 0 0 | 4]` prove inconsistency?",
       "originality_signature": "linear-algebra-systems-and-elimination-conceptual",
       "solution_anchor": "sol:systems-and-elimination-conceptual"
     },
@@ -18,6 +20,7 @@
       "type": "verification",
       "anchor": "exr:systems-and-elimination-verification",
       "difficulty": "medium",
+      "problem": "Check whether `(1,0,1)` solves `x+2y-z=0`, `3x-y+z=4`.",
       "originality_signature": "linear-algebra-systems-and-elimination-verification",
       "solution_anchor": "sol:systems-and-elimination-verification"
     },
@@ -25,6 +28,7 @@
       "type": "synthesis",
       "anchor": "exr:systems-and-elimination-synthesis",
       "difficulty": "medium",
+      "problem": "For a `3 x 5` coefficient matrix with pivots in columns 1, 3, and 4, how many free variables are there?",
       "originality_signature": "linear-algebra-systems-and-elimination-synthesis",
       "solution_anchor": "sol:systems-and-elimination-synthesis"
     },
@@ -32,6 +36,7 @@
       "type": "error-diagnosis",
       "anchor": "exr:systems-and-elimination-error-diagnosis",
       "difficulty": "challenge",
+      "problem": "A student multiplies one row by zero during elimination. Why is this illegal?",
       "originality_signature": "linear-algebra-systems-and-elimination-error-diagnosis",
       "solution_anchor": "sol:systems-and-elimination-error-diagnosis"
     }
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:systems-and-elimination-calculation",
       "exercise_anchor": "exr:systems-and-elimination-calculation",
-      "solution": "Use the systems and elimination definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "Use `z=t`. Subtracting the first equation from the second gives `x-2z=-1`, so `x=-1+2t`. Then `y=2-z-x=3-3t`. Solutions are `(-1,3,0)+t(2,-3,1)`."
     },
     {
       "anchor": "sol:systems-and-elimination-conceptual",
       "exercise_anchor": "exr:systems-and-elimination-conceptual",
-      "solution": "Use the systems and elimination definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "It represents the equation `0x+0y+0z=4`, or `0=4`. No values of the variables can make that true."
     },
     {
       "anchor": "sol:systems-and-elimination-verification",
       "exercise_anchor": "exr:systems-and-elimination-verification",
-      "solution": "Use the systems and elimination definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "Substitute: `1+0-1=0` and `3-0+1=4`. Both equations hold, so it is a solution."
     },
     {
       "anchor": "sol:systems-and-elimination-synthesis",
       "exercise_anchor": "exr:systems-and-elimination-synthesis",
-      "solution": "Use the systems and elimination definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "There are five variables and three pivot variables, so there are two free variables."
     },
     {
       "anchor": "sol:systems-and-elimination-error-diagnosis",
       "exercise_anchor": "exr:systems-and-elimination-error-diagnosis",
-      "solution": "Use the systems and elimination definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "Multiplying by zero is not reversible and can erase an equation, changing the solution set. Legal row scaling requires a nonzero scalar."
     }
   ]
 }

@@ -4,6 +4,7 @@
       "type": "calculation",
       "anchor": "exr:linear-algebra-synthesis-calculation",
       "difficulty": "routine",
+      "problem": "For `A=[1 2; 2 4]`, choose a tool to decide invertibility and compute the result.",
       "originality_signature": "linear-algebra-linear-algebra-synthesis-calculation",
       "solution_anchor": "sol:linear-algebra-synthesis-calculation"
     },
@@ -11,6 +12,7 @@
       "type": "conceptual",
       "anchor": "exr:linear-algebra-synthesis-conceptual",
       "difficulty": "medium",
+      "problem": "When should a problem be routed to least squares instead of exact solving?",
       "originality_signature": "linear-algebra-linear-algebra-synthesis-conceptual",
       "solution_anchor": "sol:linear-algebra-synthesis-conceptual"
     },
@@ -18,6 +20,7 @@
       "type": "verification",
       "anchor": "exr:linear-algebra-synthesis-verification",
       "difficulty": "medium",
+      "problem": "A solution claims diagonalization with `P,D`. What quick equation checks alignment?",
       "originality_signature": "linear-algebra-linear-algebra-synthesis-verification",
       "solution_anchor": "sol:linear-algebra-synthesis-verification"
     },
@@ -25,6 +28,7 @@
       "type": "synthesis",
       "anchor": "exr:linear-algebra-synthesis-synthesis",
       "difficulty": "medium",
+      "problem": "A rectangular data matrix needs dominant directions of variation. Which tool is appropriate and why?",
       "originality_signature": "linear-algebra-linear-algebra-synthesis-synthesis",
       "solution_anchor": "sol:linear-algebra-synthesis-synthesis"
     },
@@ -32,6 +36,7 @@
       "type": "error-diagnosis",
       "anchor": "exr:linear-algebra-synthesis-error-diagnosis",
       "difficulty": "challenge",
+      "problem": "A student uses determinant to test whether a `3 x 2` matrix has independent columns. Diagnose and reroute.",
       "originality_signature": "linear-algebra-linear-algebra-synthesis-error-diagnosis",
       "solution_anchor": "sol:linear-algebra-synthesis-error-diagnosis"
     }
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:linear-algebra-synthesis-calculation",
       "exercise_anchor": "exr:linear-algebra-synthesis-calculation",
-      "solution": "Use the linear algebra synthesis definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "Use determinant: `1*4-2*2=0`, so the matrix is not invertible."
     },
     {
       "anchor": "sol:linear-algebra-synthesis-conceptual",
       "exercise_anchor": "exr:linear-algebra-synthesis-conceptual",
-      "solution": "Use the linear algebra synthesis definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "When `Ax=b` is inconsistent and the task asks for the closest possible fit or best approximation in the column space."
     },
     {
       "anchor": "sol:linear-algebra-synthesis-verification",
       "exercise_anchor": "exr:linear-algebra-synthesis-verification",
-      "solution": "Use the linear algebra synthesis definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "Check `AP=PD`; it verifies every column of `P` is paired with the correct eigenvalue in `D`."
     },
     {
       "anchor": "sol:linear-algebra-synthesis-synthesis",
       "exercise_anchor": "exr:linear-algebra-synthesis-synthesis",
-      "solution": "Use the linear algebra synthesis definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "Use SVD/PCA routing, because rectangular matrices need singular vectors and singular values rather than ordinary eigenvalue diagonalization."
     },
     {
       "anchor": "sol:linear-algebra-synthesis-error-diagnosis",
       "exercise_anchor": "exr:linear-algebra-synthesis-error-diagnosis",
-      "solution": "Use the linear algebra synthesis definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "Determinants apply only to square matrices. Row-reduce the `3 x 2` matrix and check whether both columns are pivot columns."
     }
   ]
 }

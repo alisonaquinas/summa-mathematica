@@ -20,92 +20,116 @@ Why are symmetric matrices especially well behaved?
 
 ## Objections
 
-One objection says that this topic is only a calculation procedure. Another
-says that examples are enough because the notation announces the method. A
-third says that geometric interpretation is optional once row or matrix
-calculation works.
+One objection says that spectral ideas are only diagonalization again. Another
+says that orthogonal diagonalization is a technical refinement. A third says
+that SVD and PCA belong outside a first linear-algebra synthesis.
 
 ## On The Contrary
 
-Linear algebra calculations are reliable only when the object, representation,
-invariant, and verification test are all explicit.
+Real symmetric matrices have orthonormal eigenvector bases, and SVD extends
+the same orthogonal-coordinate idea to rectangular matrices.
 
 ## Main Answer
 
 > [!def] Spectral Ideas {#def:linear-algebra-spectral-ideas}
-> Spectral ideas study how operators decompose into eigenvalue directions, especially for symmetric matrices and orthogonal eigenbases.
+> Spectral analysis studies a linear map through its eigenvalues, eigenspaces,
+> and orthogonal decompositions. For a real symmetric matrix `A=A^T`, the
+> spectral theorem gives an orthonormal eigenbasis and a factorization
+> `A=QDQ^T`.
 
-A symmetric real matrix satisfies `A^T=A`. Such matrices have real eigenvalues and eigenspaces for distinct eigenvalues are orthogonal.
+The hypotheses matter. A general square matrix may fail to diagonalize, and a
+diagonalizable matrix may require a nonorthogonal basis. Real symmetric
+matrices are different: their eigenvalues are real, eigenvectors for distinct
+eigenvalues are orthogonal, and the whole space has an orthonormal eigenbasis.
 
-The spectral theorem says a real symmetric matrix has an orthonormal eigenbasis. In matrix form, `A=QDQ^T` with `Q` orthogonal and `D` diagonal.
+Orthogonal diagonalization is stronger than ordinary diagonalization because
+`Q^{-1}=Q^T`. This makes computations stable and geometric. Quadratic forms
+become transparent: if `A=QDQ^T` and `y=Q^T x`, then `x^T A x=y^T D y`, so the
+signs of eigenvalues classify the form as positive definite, negative
+definite, indefinite, or semidefinite.
 
-This decomposition explains quadratic forms: after rotating to eigenvector coordinates, the form is a weighted sum of squares.
+Singular value decomposition is the rectangular analogue. Every `m x n`
+matrix has a factorization `A=U Sigma V^T` with orthonormal columns in `U` and
+`V` and nonnegative singular values on `Sigma`. SVD describes domain
+directions, output directions, and stretch factors. PCA uses eigenvectors of a
+covariance matrix, or equivalently singular vectors of centered data, to find
+orthogonal directions of greatest variance.
 
 ### Load-Bearing Concepts
 
-- symmetric matrix
+- real symmetric hypotheses
 - orthogonal eigenvectors
-- spectral theorem
-- quadratic form
-- operator viewpoint
+- orthogonal diagonalization `A=QDQ^T`
+- quadratic forms and signs of eigenvalues
+- SVD as orthogonal stretch decomposition
+- PCA and compression bridge
 
 > [!thm] Spectral Ideas Test {#thm:linear-algebra-spectral-ideas-test}
-> A real symmetric matrix has orthogonal eigenvectors for distinct eigenvalues.
+> If `A` is real symmetric and `u,v` are eigenvectors for distinct eigenvalues
+> `lambda` and `mu`, then `u` and `v` are orthogonal.
+>
 > [!proof]
-> If `Av=lambda v` and `Aw=mu w`, symmetry gives `<Av,w>=<v,Aw>`. Thus `lambda <v,w> = mu <v,w>`. Since `lambda != mu`, the inner product must be zero.
+> Since `A` is symmetric, `(Au) dot v = u dot (Av)`. The left side is
+> `lambda(u dot v)` and the right side is `mu(u dot v)`. Thus
+> `(lambda-mu)(u dot v)=0`. Because `lambda != mu`, we get `u dot v=0`.
 
-> [!example] Symmetric Eigenvectors {#ex:spectral-ideas-symmetric-eigenvectors}
-> **Problem.** For a symmetric matrix with eigenvalues `1` and `4`, what can be said about eigenvectors from the two eigenspaces?
+> [!example] Orthogonal Diagonalization {#ex:spectral-ideas-orthogonal-diagonalization}
+> **Problem.** Orthogonally diagonalize `A=[2 1; 1 2]`.
 >
-> **Setup.** Use the chapter definitions before computing.
->
-> **Steps.**
->
-> 1. Identify the relevant object and representation.
-> 2. Carry out the computation while preserving the stated invariant.
-> 3. Interpret the result in the original problem.
->
-> **Answer.** They are orthogonal when chosen from distinct eigenspaces.
->
-> **Check.** The verification uses the defining equation or subspace condition.
-> [!example] Quadratic Form {#ex:spectral-ideas-quadratic-form}
-> **Problem.** Interpret diagonal form `3u^2+5v^2`.
->
-> **Setup.** Use the chapter definitions before computing.
+> **Setup.** Find eigenvalues and choose unit eigenvectors.
 >
 > **Steps.**
 >
-> 1. Identify the relevant object and representation.
-> 2. Carry out the computation while preserving the stated invariant.
-> 3. Interpret the result in the original problem.
+> 1. The eigenvalues are `3` and `1`.
+> 2. Unit eigenvectors are `(1/sqrt(2))(1,1)` and `(1/sqrt(2))(1,-1)`.
+> 3. Put them into `Q` and the eigenvalues into `D`.
 >
-> **Answer.** In eigenvector coordinates, the quadratic form stretches squared coordinates by weights `3` and `5`.
+> **Answer.** `Q=(1/sqrt(2))[1 1; 1 -1]` and `D=[3 0; 0 1]`, so
+> `A=QDQ^T`.
 >
-> **Check.** The verification uses the defining equation or subspace condition.
+> **Check.** The columns of `Q` are orthonormal, so `Q^TQ=I`.
+
+> [!example] Quadratic Form Classification {#ex:spectral-ideas-quadratic-form}
+> **Problem.** Classify `q(x,y)=2x^2+2xy+2y^2`.
+>
+> **Setup.** Use the symmetric matrix `A=[2 1; 1 2]`.
+>
+> **Steps.**
+>
+> 1. Use eigenvalues from the previous example.
+> 2. Check their signs.
+> 3. Translate to the quadratic form.
+>
+> **Answer.** The eigenvalues are `3` and `1`, both positive. Therefore the
+> quadratic form is positive definite.
+>
+> **Check.** The form is positive for every nonzero vector.
 
 ## Working Method
 
-1. Name the object: vector, system, matrix, subspace, or linear map.
-2. Choose the representation: coordinates, augmented matrix, basis, or operator equation.
-3. Apply only operations that preserve the object or its solution set.
-4. Record the invariant: span, kernel, image, dimension, determinant, eigenvalue, or inner product.
-5. Verify the answer in the original notation.
+1. Check symmetry before using the real spectral theorem.
+2. Find eigenvalues and eigenspaces.
+3. Choose orthonormal eigenvectors, using Gram-Schmidt inside repeated
+   eigenspaces if needed.
+4. Assemble `Q` and `D`, then verify `Q^TQ=I` and `AQ=QD`.
+5. For rectangular matrices or data problems, switch to SVD language rather
+   than forcing ordinary eigenvalue diagonalization.
 
 ## Common Failure Mode
 
-The common mistake is applying symmetric-matrix conclusions to arbitrary matrices. The repair is to check `A^T=A` before invoking spectral structure.
+The common mistake is applying symmetric-matrix conclusions to a nonsymmetric
+matrix. The repair is to check `A=A^T` before claiming real eigenvalues,
+orthogonal eigenspaces, or `QDQ^T`.
 
 ## Practice Directions
 
-- Compute one routine example using the chapter method.
-- Explain the invariant that the computation preserves.
-- Give one near-miss where a hypothesis or dimension check fails.
-- Verify the final answer by substitution, closure, dimension count, or the
-  defining equation.
+Practice should include orthogonal diagonalization, hypothesis checking,
+quadratic-form classification, contrast with nonsymmetric diagonalization, and
+a short SVD/PCA interpretation.
 
 ## Replies
 
-To the first objection: procedures are present, but they are organized by the
-object they preserve. To the second: notation suggests a method only after the
-object is known. To the third: geometric and structural interpretation are the
-tests that keep the calculation attached to the original problem.
+To the first objection: spectral ideas add orthogonality and geometry to
+diagonalization. To the second: orthogonality makes the change of coordinates
+length-preserving. To the third: SVD and PCA are the natural first bridge from
+spectral structure to data and rectangular matrices.

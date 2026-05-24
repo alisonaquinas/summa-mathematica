@@ -2,23 +2,21 @@
 
 ## Aim
 
-Teach bases and dimension as part of a replacement-ready linear algebra
-sequence, with definitions, examples, theorem-level reasoning, exercises, and
-verification checks.
+Teach bases and dimension as a replacement-ready linear algebra chapter with geometric interpretation, computation, theorem/proof support, worked examples, and real exercises.
 
 ## Sequence
 
-- linear independence
 - spanning
+- independence
 - basis
-- coordinates
 - dimension
-- worked examples
-- common failure mode
-- practice and verification directions
+- coordinates
+- pivot tests
+- change of basis
 
 ## Transfer Checks
 
-- The learner can name the object and representation.
-- The learner can perform a routine computation.
-- The learner can explain the invariant and verify the answer.
+- The learner can choose the correct representation for the object.
+- The learner can carry out the core computation and state the preserved invariant.
+- The learner can verify the result in the original notation.
+- The learner can diagnose a nearby misuse of the chapter method.

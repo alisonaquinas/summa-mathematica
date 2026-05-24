@@ -2,13 +2,25 @@
   {
     "id": "ex:vectors-and-linear-combinations-span-membership",
     "problem": "Decide whether `(5,7)` lies in the span of `(1,1)` and `(2,3)`.",
-    "setup": "Use the chapter definitions before computing.",
+    "setup": "Solve `a(1,1)+b(2,3)=(5,7)`.",
     "steps": [
-      "Identify the relevant object and representation.",
-      "Carry out the computation while preserving the stated invariant.",
-      "Interpret the result in the original problem."
+      "Translate to scalar equations.",
+      "Solve for the coefficients.",
+      "Substitute back."
     ],
-    "answer": "Solve `a(1,1)+b(2,3)=(5,7)`. The equations are `a+2b=5` and `a+3b=7`; subtracting gives `b=2`, then `a=1`. The vector is in the span.",
-    "check": "The verification uses the defining equation or subspace condition.\n[!example] Line Span {#ex:vectors-and-linear-combinations-line-span}\n**Problem.** Describe the span of `(2,-1)` in `R^2`.\n\n**Setup.** Use the chapter definitions before computing.\n\n**Steps.**\n\n1. Identify the relevant object and representation.\n2. Carry out the computation while preserving the stated invariant.\n3. Interpret the result in the original problem.\n\n**Answer.** All combinations have form `t(2,-1)=(2t,-t)`, so the span is the line through the origin in that direction.\n\n**Check.** The verification uses the defining equation or subspace condition."
+    "answer": "The equations give `b=2` and `a=1`, so `(5,7)=1(1,1)+2(2,3)`.",
+    "check": "Direct substitution gives `(5,7)`, so the vector is in the span."
+  },
+  {
+    "id": "ex:vectors-and-linear-combinations-redundant-generator",
+    "problem": "Does `(3,5)` add a new direction to the span of `(1,2)` and `(2,3)`?",
+    "setup": "Test whether `(3,5)` is already a combination of the first two vectors.",
+    "steps": [
+      "Solve `a(1,2)+b(2,3)=(3,5)`.",
+      "Interpret consistency as redundancy.",
+      "Check the combination."
+    ],
+    "answer": "The system gives `a=1` and `b=1`, so `(3,5)` is already in the span.",
+    "check": "Since `(3,5)=(1,2)+(2,3)`, it adds no new direction."
   }
 ]

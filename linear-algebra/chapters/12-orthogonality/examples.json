@@ -1,14 +1,26 @@
 [
   {
-    "id": "ex:orthogonality-line-projection",
-    "problem": "Project `(3,1)` onto the line spanned by `(1,1)`.",
-    "setup": "Use the chapter definitions before computing.",
+    "id": "ex:orthogonality-gram-schmidt",
+    "problem": "Orthogonalize `(1,1,0)` and `(1,0,1)`.",
+    "setup": "Subtract the projection of the second vector onto the first.",
     "steps": [
-      "Identify the relevant object and representation.",
-      "Carry out the computation while preserving the stated invariant.",
-      "Interpret the result in the original problem."
+      "Keep `u_1=(1,1,0)`.",
+      "Compute projection coefficient `1/2`.",
+      "Form `u_2`."
     ],
-    "answer": "The coefficient is `(4)/(2)=2`, so the projection is `(2,2)`.",
-    "check": "The verification uses the defining equation or subspace condition.\n[!example] Orthogonal Error {#ex:orthogonality-orthogonal-error}\n**Problem.** Check the error from the previous projection.\n\n**Setup.** Use the chapter definitions before computing.\n\n**Steps.**\n\n1. Identify the relevant object and representation.\n2. Carry out the computation while preserving the stated invariant.\n3. Interpret the result in the original problem.\n\n**Answer.** `(3,1)-(2,2)=(1,-1)`, and `(1,-1) dot (1,1)=0`.\n\n**Check.** The verification uses the defining equation or subspace condition."
+    "answer": "`u_2=(1/2,-1/2,1)`.",
+    "check": "`u_1 dot u_2=0`."
+  },
+  {
+    "id": "ex:orthogonality-least-squares-line",
+    "problem": "Fit `y=c+dx` to `(0,1)`, `(1,2)`, `(2,2)` by least squares.",
+    "setup": "Use normal equations.",
+    "steps": [
+      "Build `A` and `b`.",
+      "Compute `A^T A` and `A^T b`.",
+      "Solve."
+    ],
+    "answer": "The best-fit line is `y=7/6+(1/2)x`.",
+    "check": "The residual is orthogonal to both columns of `A`."
   }
 ]

@@ -1,14 +1,26 @@
 [
   {
-    "id": "ex:matrix-algebra-product-columns",
-    "problem": "Let `A=[[1,2],[0,1]]` and `b=(3,4)`. Compute `Ab`.",
-    "setup": "Use the chapter definitions before computing.",
+    "id": "ex:matrix-algebra-column-action",
+    "problem": "Compute `AB` for `A=[1 2; 0 3]` and `B=[2 -1; 4 5]`.",
+    "setup": "Multiply `A` by each column of `B`.",
     "steps": [
-      "Identify the relevant object and representation.",
-      "Carry out the computation while preserving the stated invariant.",
-      "Interpret the result in the original problem."
+      "Compute `A(2,4)`.",
+      "Compute `A(-1,5)`.",
+      "Use the results as columns."
     ],
-    "answer": "`Ab=(11,4)`, because the first row gives `1*3+2*4=11` and the second gives `4`.",
-    "check": "The verification uses the defining equation or subspace condition.\n[!example] Noncommuting {#ex:matrix-algebra-noncommuting}\n**Problem.** Use `A=[[1,1],[0,1]]`, `B=[[1,0],[1,1]]`.\n\n**Setup.** Use the chapter definitions before computing.\n\n**Steps.**\n\n1. Identify the relevant object and representation.\n2. Carry out the computation while preserving the stated invariant.\n3. Interpret the result in the original problem.\n\n**Answer.** `AB=[[2,1],[1,1]]` while `BA=[[1,1],[1,2]]`, so the order matters.\n\n**Check.** The verification uses the defining equation or subspace condition."
+    "answer": "`A(2,4)=(10,12)` and `A(-1,5)=(9,15)`, so `AB=[10 9; 12 15]`.",
+    "check": "Entrywise row-column multiplication agrees."
+  },
+  {
+    "id": "ex:matrix-algebra-inverse-row-reduction",
+    "problem": "Find the inverse of `A=[1 2; 3 7]`.",
+    "setup": "Row-reduce `[A | I]`.",
+    "steps": [
+      "Eliminate below the first pivot.",
+      "Scale and clear the second pivot.",
+      "Read the right block."
+    ],
+    "answer": "`A^{-1}=[7 -2; -3 1]`.",
+    "check": "Multiplying gives `AA^{-1}=I`."
   }
 ]

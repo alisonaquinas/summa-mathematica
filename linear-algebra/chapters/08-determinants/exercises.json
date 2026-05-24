@@ -4,6 +4,7 @@
       "type": "calculation",
       "anchor": "exr:determinants-calculation",
       "difficulty": "routine",
+      "problem": "Compute `det([3 4; 2 5])`.",
       "originality_signature": "linear-algebra-determinants-calculation",
       "solution_anchor": "sol:determinants-calculation"
     },
@@ -11,6 +12,7 @@
       "type": "conceptual",
       "anchor": "exr:determinants-conceptual",
       "difficulty": "medium",
+      "problem": "What does determinant zero mean geometrically?",
       "originality_signature": "linear-algebra-determinants-conceptual",
       "solution_anchor": "sol:determinants-conceptual"
     },
@@ -18,6 +20,7 @@
       "type": "verification",
       "anchor": "exr:determinants-verification",
       "difficulty": "medium",
+      "problem": "A row swap changes a determinant from `6` to what?",
       "originality_signature": "linear-algebra-determinants-verification",
       "solution_anchor": "sol:determinants-verification"
     },
@@ -25,6 +28,7 @@
       "type": "synthesis",
       "anchor": "exr:determinants-synthesis",
       "difficulty": "medium",
+      "problem": "If `det(A)=4` and `det(B)=-2`, find `det(AB)` and decide invertibility.",
       "originality_signature": "linear-algebra-determinants-synthesis",
       "solution_anchor": "sol:determinants-synthesis"
     },
@@ -32,6 +36,7 @@
       "type": "error-diagnosis",
       "anchor": "exr:determinants-error-diagnosis",
       "difficulty": "challenge",
+      "problem": "A student scales a row by `3` during reduction but does not adjust the determinant. Diagnose.",
       "originality_signature": "linear-algebra-determinants-error-diagnosis",
       "solution_anchor": "sol:determinants-error-diagnosis"
     }
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:determinants-calculation",
       "exercise_anchor": "exr:determinants-calculation",
-      "solution": "Use the determinants definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "Use `ad-bc`: `3*5-4*2=15-8=7`."
     },
     {
       "anchor": "sol:determinants-conceptual",
       "exercise_anchor": "exr:determinants-conceptual",
-      "solution": "Use the determinants definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "The linear map flattens volume to zero, so some nonzero direction is lost and the matrix is not invertible."
     },
     {
       "anchor": "sol:determinants-verification",
       "exercise_anchor": "exr:determinants-verification",
-      "solution": "Use the determinants definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "A single row swap changes the sign, so the determinant becomes `-6`."
     },
     {
       "anchor": "sol:determinants-synthesis",
       "exercise_anchor": "exr:determinants-synthesis",
-      "solution": "Use the determinants definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "`det(AB)=det(A)det(B)=-8`. Since it is nonzero, `AB` is invertible."
     },
     {
       "anchor": "sol:determinants-error-diagnosis",
       "exercise_anchor": "exr:determinants-error-diagnosis",
-      "solution": "Use the determinants definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "Scaling one row by `3` scales the determinant by `3`. To recover the original determinant, divide the final determinant by `3` for that operation."
     }
   ]
 }

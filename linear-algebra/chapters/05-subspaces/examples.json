@@ -1,14 +1,26 @@
 [
   {
-    "id": "ex:subspaces-homogeneous-subspace",
-    "problem": "Show that `{(x,y,z): x+y-z=0}` is a subspace.",
-    "setup": "Use the chapter definitions before computing.",
+    "id": "ex:subspaces-homogeneous-plane",
+    "problem": "Show that `W={(x,y,z):x-2y+z=0}` is a subspace.",
+    "setup": "Use the linear-combination test.",
     "steps": [
-      "Identify the relevant object and representation.",
-      "Carry out the computation while preserving the stated invariant.",
-      "Interpret the result in the original problem."
+      "Take arbitrary vectors in `W`.",
+      "Apply the defining equation to `au+bv`.",
+      "Conclude closure."
     ],
-    "answer": "The equation is homogeneous, so zero satisfies it, and linear combinations of solutions still satisfy it.",
-    "check": "The verification uses the defining equation or subspace condition.\n[!example] Shifted Not Subspace {#ex:subspaces-shifted-not-subspace}\n**Problem.** Is `{(x,y): x+y=1}` a subspace?\n\n**Setup.** Use the chapter definitions before computing.\n\n**Steps.**\n\n1. Identify the relevant object and representation.\n2. Carry out the computation while preserving the stated invariant.\n3. Interpret the result in the original problem.\n\n**Answer.** No. It does not contain `(0,0)`, and closure under addition fails.\n\n**Check.** The verification uses the defining equation or subspace condition."
+    "answer": "The defining expression on `au+bv` is `a0+b0=0`, so `W` is closed.",
+    "check": "`W` is the null space of `[1 -2 1]`."
+  },
+  {
+    "id": "ex:subspaces-shifted-line-failure",
+    "problem": "Decide whether `L={(x,y):y=2x+1}` is a subspace.",
+    "setup": "Check the zero vector.",
+    "steps": [
+      "Evaluate the defining equation at `(0,0)`.",
+      "Use the zero-vector requirement.",
+      "Interpret geometrically."
+    ],
+    "answer": "`(0,0)` is not in `L`, so `L` is not a subspace.",
+    "check": "Every subspace contains zero."
   }
 ]

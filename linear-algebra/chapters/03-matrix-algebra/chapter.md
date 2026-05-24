@@ -5,13 +5,10 @@ sources:
   - linear-algebra-repo-derived §3
 kg_deps:
   def:linear-algebra-matrix-algebra: []
-  thm:matrix-algebra-laws:
-    - def:linear-algebra-matrix-algebra
   thm:linear-algebra-matrix-algebra-test:
     - def:linear-algebra-matrix-algebra
 exports:
   - def:linear-algebra-matrix-algebra
-  - thm:matrix-algebra-laws
   - thm:linear-algebra-matrix-algebra-test
 ---
 
@@ -19,105 +16,119 @@ exports:
 
 ## Question
 
-Which matrix operations are legal, and what do they mean?
+How do matrix operations encode linear computation?
 
 ## Objections
 
-One objection says that this topic is only a calculation procedure. Another
-says that examples are enough because the notation announces the method. A
-third says that geometric interpretation is optional once row or matrix
-calculation works.
+One objection says that matrices are just tables of numbers. Another says that
+matrix multiplication is an arbitrary rule. A third says that inverses should
+be treated like ordinary reciprocals.
 
 ## On The Contrary
 
-Linear algebra calculations are reliable only when the object, representation,
-invariant, and verification test are all explicit.
+Matrix multiplication is designed so that the columns of `AB` are the images
+of the columns of `B` under the transformation represented by `A`.
 
 ## Main Answer
 
 > [!def] Matrix Algebra {#def:linear-algebra-matrix-algebra}
-> Matrix algebra studies arrays of scalars with size-dependent addition, scalar multiplication, multiplication, identity matrices, zero matrices, and inverses.
+> A matrix is a rectangular array of scalars. Matrices of the same size add
+> entrywise, scalar multiples scale every entry, and the product `AB` is
+> defined when the number of columns of `A` equals the number of rows of `B`.
 
-Matrix addition requires the same size and is componentwise. Matrix multiplication requires matching inner dimensions: an `m x n` matrix can multiply an `n x p` matrix.
+Matrix algebra is controlled by shape. An `m x n` matrix sends vectors in
+`R^n` to vectors in `R^m` by `x |-> Ax`. Addition requires equal shapes because
+the two matrices must act on the same input space and land in the same output
+space. Multiplication requires compatible inner dimensions because `B` first
+produces an intermediate vector that `A` can accept.
 
-The product `AB` is best read column by column: each column of `AB` is `A` applied to the corresponding column of `B`. This explains why matrix multiplication represents composition.
+The entry formula is useful: `(AB)_{ij}` is row `i` of `A` dotted with column
+`j` of `B`. The column formula is often more conceptual: column `j` of `AB`
+is `A` times column `j` of `B`. Thus products should be read as composition:
+`ABx=A(Bx)`.
 
-Matrix multiplication is associative and distributes over addition, but it is not commutative. Usually `AB` and `BA` have different meanings, different sizes, or different values.
+The identity matrix `I_n` leaves every vector of `R^n` unchanged. A square
+matrix `A` is invertible when there is a matrix `A^{-1}` with
+`A^{-1}A=I` and `AA^{-1}=I`. Inverses are special: most matrices do not have
+them, nonsquare matrices cannot have two-sided inverses, and order matters.
+
+The transpose `A^T` switches rows and columns. It is not an inverse. It becomes
+central later because dot products satisfy `(Ax) dot y = x dot (A^T y)`.
 
 ### Load-Bearing Concepts
 
-- matrix size
-- conformable product
-- identity
-- inverse
-- noncommutativity
+- shape and conformability
+- matrix addition and scalar multiplication
+- row-column and column-action product readings
+- identity and inverse matrices
+- transpose
+- noncommutativity and composition order
 
 > [!thm] Matrix Algebra Test {#thm:linear-algebra-matrix-algebra-test}
-> When the products are defined, matrix multiplication is associative and distributive, but not generally commutative.
-> [!proof]
-> Associativity and distributivity follow by comparing entries as finite sums. Noncommutativity is shown by any example where `AB` and `BA` are both defined but unequal.
-
-> [!thm] Matrix algebra laws {#thm:matrix-algebra-laws}
-> Matrix addition and multiplication obey the conformable-size laws: addition
-> is commutative and associative, multiplication is associative and
-> distributive over addition, and multiplication is not generally commutative.
-> [!proof]
-> Addition laws follow componentwise. Multiplication laws follow from finite
-> sums over matching inner dimensions. Noncommutativity is witnessed by any
-> pair of square matrices with `AB != BA`.
-
-> [!example] Product Columns {#ex:matrix-algebra-product-columns}
-> **Problem.** Let `A=[[1,2],[0,1]]` and `b=(3,4)`. Compute `Ab`.
+> When products are defined, matrix multiplication represents composition:
+> `(AB)x=A(Bx)`.
 >
-> **Setup.** Use the chapter definitions before computing.
+> [!proof]
+> Write `B=[b_1 ... b_k]` by columns. The vector `Bx` is
+> `x_1 b_1 + ... + x_k b_k`. Applying `A` gives
+> `x_1 A b_1 + ... + x_k A b_k`. The matrix with columns `A b_1,...,A b_k`
+> is `AB`, so this vector is exactly `(AB)x`.
+
+> [!example] Product As Column Action {#ex:matrix-algebra-column-action}
+> **Problem.** Compute `AB` for `A=[1 2; 0 3]` and `B=[2 -1; 4 5]`.
+>
+> **Setup.** Multiply `A` by each column of `B`.
 >
 > **Steps.**
 >
-> 1. Identify the relevant object and representation.
-> 2. Carry out the computation while preserving the stated invariant.
-> 3. Interpret the result in the original problem.
+> 1. Compute `A(2,4)`.
+> 2. Compute `A(-1,5)`.
+> 3. Use those two outputs as the columns of `AB`.
 >
-> **Answer.** `Ab=(11,4)`, because the first row gives `1*3+2*4=11` and the second gives `4`.
+> **Answer.** `A(2,4)=(10,12)` and `A(-1,5)=(9,15)`, so
+> `AB=[10 9; 12 15]`.
 >
-> **Check.** The verification uses the defining equation or subspace condition.
-> [!example] Noncommuting {#ex:matrix-algebra-noncommuting}
-> **Problem.** Use `A=[[1,1],[0,1]]`, `B=[[1,0],[1,1]]`.
+> **Check.** Row-column products give the same four entries.
+
+> [!example] Inverse By Row Reduction {#ex:matrix-algebra-inverse-row-reduction}
+> **Problem.** Find the inverse of `A=[1 2; 3 7]`.
 >
-> **Setup.** Use the chapter definitions before computing.
+> **Setup.** Row-reduce `[A | I]`.
 >
 > **Steps.**
 >
-> 1. Identify the relevant object and representation.
-> 2. Carry out the computation while preserving the stated invariant.
-> 3. Interpret the result in the original problem.
+> 1. Start with `[1 2 | 1 0; 3 7 | 0 1]`.
+> 2. Replace row 2 by `row 2 - 3 row 1`.
+> 3. Clear above the second pivot.
 >
-> **Answer.** `AB=[[2,1],[1,1]]` while `BA=[[1,1],[1,2]]`, so the order matters.
+> **Answer.** Row 2 becomes `[0 1 | -3 1]`. Row 1 minus `2 row 2` becomes
+> `[1 0 | 7 -2]`. Thus `A^{-1}=[7 -2; -3 1]`.
 >
-> **Check.** The verification uses the defining equation or subspace condition.
+> **Check.** `AA^{-1}=[1 0; 0 1]`.
 
 ## Working Method
 
-1. Name the object: vector, system, matrix, subspace, or linear map.
-2. Choose the representation: coordinates, augmented matrix, basis, or operator equation.
-3. Apply only operations that preserve the object or its solution set.
-4. Record the invariant: span, kernel, image, dimension, determinant, eigenvalue, or inner product.
-5. Verify the answer in the original notation.
+1. Check shapes before computing.
+2. Decide whether entry, row, column, or transformation reading is fastest.
+3. Preserve order in products; generally `AB` and `BA` are different.
+4. For inverses, row-reduce `[A | I]` and require pivots in every column of
+   `A`.
+5. Verify matrix identities by multiplication or by applying both sides to an
+   arbitrary vector.
 
 ## Common Failure Mode
 
-The common mistake is multiplying matrices whose sizes do not conform. The repair is to write the dimensions before writing the product.
+The common mistake is treating matrix algebra as scalar algebra. The repair is
+to check shape and order first. There is no general cancellation law unless the
+matrix being canceled is known to be invertible on the correct side.
 
 ## Practice Directions
 
-- Compute one routine example using the chapter method.
-- Explain the invariant that the computation preserves.
-- Give one near-miss where a hypothesis or dimension check fails.
-- Verify the final answer by substitution, closure, dimension count, or the
-  defining equation.
+Practice addition, scalar multiplication, multiplication, transposes, inverse
+tests, and map composition. Every answer should include a shape check.
 
 ## Replies
 
-To the first objection: procedures are present, but they are organized by the
-object they preserve. To the second: notation suggests a method only after the
-object is known. To the third: geometric and structural interpretation are the
-tests that keep the calculation attached to the original problem.
+To the first objection: a matrix is a table, but its table shape records input
+and output dimensions. To the second: multiplication is forced by composition.
+To the third: inverses exist only under strong square-matrix conditions.

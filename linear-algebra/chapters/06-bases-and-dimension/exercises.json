@@ -4,6 +4,7 @@
       "type": "calculation",
       "anchor": "exr:bases-and-dimension-calculation",
       "difficulty": "routine",
+      "problem": "Find a basis for `span((1,2,0),(2,4,0),(0,1,1))`.",
       "originality_signature": "linear-algebra-bases-and-dimension-calculation",
       "solution_anchor": "sol:bases-and-dimension-calculation"
     },
@@ -11,6 +12,7 @@
       "type": "conceptual",
       "anchor": "exr:bases-and-dimension-conceptual",
       "difficulty": "medium",
+      "problem": "Why does a basis give unique coordinates?",
       "originality_signature": "linear-algebra-bases-and-dimension-conceptual",
       "solution_anchor": "sol:bases-and-dimension-conceptual"
     },
@@ -18,6 +20,7 @@
       "type": "verification",
       "anchor": "exr:bases-and-dimension-verification",
       "difficulty": "medium",
+      "problem": "Check whether `(2,1)` and `(4,2)` form a basis of `R^2`.",
       "originality_signature": "linear-algebra-bases-and-dimension-verification",
       "solution_anchor": "sol:bases-and-dimension-verification"
     },
@@ -25,6 +28,7 @@
       "type": "synthesis",
       "anchor": "exr:bases-and-dimension-synthesis",
       "difficulty": "medium",
+      "problem": "If a subspace has basis `((1,0,1),(0,1,1))`, what is its dimension and why?",
       "originality_signature": "linear-algebra-bases-and-dimension-synthesis",
       "solution_anchor": "sol:bases-and-dimension-synthesis"
     },
@@ -32,6 +36,7 @@
       "type": "error-diagnosis",
       "anchor": "exr:bases-and-dimension-error-diagnosis",
       "difficulty": "challenge",
+      "problem": "A student says `(3,2)` is the vector, not coordinates relative to `B`. What is missing?",
       "originality_signature": "linear-algebra-bases-and-dimension-error-diagnosis",
       "solution_anchor": "sol:bases-and-dimension-error-diagnosis"
     }
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:bases-and-dimension-calculation",
       "exercise_anchor": "exr:bases-and-dimension-calculation",
-      "solution": "Use the bases and dimension definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "The second vector is twice the first. The first and third are independent, so a basis is `((1,2,0),(0,1,1))`."
     },
     {
       "anchor": "sol:bases-and-dimension-conceptual",
       "exercise_anchor": "exr:bases-and-dimension-conceptual",
-      "solution": "Use the bases and dimension definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "Spanning gives at least one coordinate expression. Independence prevents two different expressions, since subtracting them would give a nontrivial relation."
     },
     {
       "anchor": "sol:bases-and-dimension-verification",
       "exercise_anchor": "exr:bases-and-dimension-verification",
-      "solution": "Use the bases and dimension definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "They are dependent because `(4,2)=2(2,1)`. They span only a line, so they are not a basis."
     },
     {
       "anchor": "sol:bases-and-dimension-synthesis",
       "exercise_anchor": "exr:bases-and-dimension-synthesis",
-      "solution": "Use the bases and dimension definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "The basis has two vectors, so the dimension is `2`. Basis size defines dimension."
     },
     {
       "anchor": "sol:bases-and-dimension-error-diagnosis",
       "exercise_anchor": "exr:bases-and-dimension-error-diagnosis",
-      "solution": "Use the bases and dimension definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "The basis label is missing. `(3,2)` may be standard coordinates or `B`-coordinates; write `[v]_B` to identify the coordinate system."
     }
   ]
 }

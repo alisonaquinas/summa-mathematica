@@ -4,6 +4,7 @@
       "type": "calculation",
       "anchor": "exr:diagonalization-calculation",
       "difficulty": "routine",
+      "problem": "Diagonalize `[3 0; 0 -1]`.",
       "originality_signature": "linear-algebra-diagonalization-calculation",
       "solution_anchor": "sol:diagonalization-calculation"
     },
@@ -11,6 +12,7 @@
       "type": "conceptual",
       "anchor": "exr:diagonalization-conceptual",
       "difficulty": "medium",
+      "problem": "Why do `n` distinct eigenvalues guarantee diagonalizability for an `n x n` matrix?",
       "originality_signature": "linear-algebra-diagonalization-conceptual",
       "solution_anchor": "sol:diagonalization-conceptual"
     },
@@ -18,6 +20,7 @@
       "type": "verification",
       "anchor": "exr:diagonalization-verification",
       "difficulty": "medium",
+      "problem": "Given `P=[1 1; 1 -1]`, `D=[4 0; 0 2]`, how do you check the claimed diagonalization of `A` without computing `P^{-1}`?",
       "originality_signature": "linear-algebra-diagonalization-verification",
       "solution_anchor": "sol:diagonalization-verification"
     },
@@ -25,6 +28,7 @@
       "type": "synthesis",
       "anchor": "exr:diagonalization-synthesis",
       "difficulty": "medium",
+      "problem": "If `A=PDP^{-1}` with `D=[2 0; 0 5]`, express `A^3`.",
       "originality_signature": "linear-algebra-diagonalization-synthesis",
       "solution_anchor": "sol:diagonalization-synthesis"
     },
@@ -32,6 +36,7 @@
       "type": "error-diagnosis",
       "anchor": "exr:diagonalization-error-diagnosis",
       "difficulty": "challenge",
+      "problem": "A student puts eigenvalues in `D` in a different order than eigenvectors in `P`. What fails?",
       "originality_signature": "linear-algebra-diagonalization-error-diagnosis",
       "solution_anchor": "sol:diagonalization-error-diagnosis"
     }
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:diagonalization-calculation",
       "exercise_anchor": "exr:diagonalization-calculation",
-      "solution": "Use the diagonalization definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "It is already diagonal. Take `P=I` and `D=[3 0; 0 -1]`."
     },
     {
       "anchor": "sol:diagonalization-conceptual",
       "exercise_anchor": "exr:diagonalization-conceptual",
-      "solution": "Use the diagonalization definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "Eigenvectors for distinct eigenvalues are independent, so `n` of them form an eigenbasis."
     },
     {
       "anchor": "sol:diagonalization-verification",
       "exercise_anchor": "exr:diagonalization-verification",
-      "solution": "Use the diagonalization definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "Check `AP=PD`. Column by column, this verifies each column of `P` is an eigenvector with the matching diagonal entry."
     },
     {
       "anchor": "sol:diagonalization-synthesis",
       "exercise_anchor": "exr:diagonalization-synthesis",
-      "solution": "Use the diagonalization definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "`A^3=PD^3P^{-1}=P[8 0; 0 125]P^{-1}`."
     },
     {
       "anchor": "sol:diagonalization-error-diagnosis",
       "exercise_anchor": "exr:diagonalization-error-diagnosis",
-      "solution": "Use the diagonalization definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "The equation `AP=PD` fails because each column of `P` is paired with the wrong scaling factor."
     }
   ]
 }

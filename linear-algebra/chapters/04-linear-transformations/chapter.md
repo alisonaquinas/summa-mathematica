@@ -20,92 +20,113 @@ What makes a function between vector spaces linear?
 
 ## Objections
 
-One objection says that this topic is only a calculation procedure. Another
-says that examples are enough because the notation announces the method. A
-third says that geometric interpretation is optional once row or matrix
-calculation works.
+One objection says that a linear transformation is just a matrix. Another says
+that checking a few sample vectors is enough. A third says that kernel and
+image are bookkeeping rather than core information.
 
 ## On The Contrary
 
-Linear algebra calculations are reliable only when the object, representation,
-invariant, and verification test are all explicit.
+A linear map is determined by what it does to a basis, and its kernel and image
+measure exactly what information is lost and what outputs are reachable.
 
 ## Main Answer
 
 > [!def] Linear Transformations {#def:linear-algebra-linear-transformations}
-> A linear transformation is a function `T` between vector spaces satisfying `T(u+v)=T(u)+T(v)` and `T(cv)=cT(v)`.
+> A function `T:V -> W` is linear when
+> `T(u+v)=T(u)+T(v)` and `T(cv)=cT(v)` for all vectors `u,v` in `V` and all
+> scalars `c`.
 
-Linearity means that the transformation respects linear combinations. Once the images of basis vectors are known, the transformation is known on every vector.
+Linearity means that `T` preserves linear combinations:
+`T(c_1 v_1 + ... + c_k v_k)=c_1T(v_1)+...+c_kT(v_k)`. This is the reason a
+linear map is determined by basis vectors. Once `T(e_1),...,T(e_n)` are known
+in standard coordinates, the standard matrix of `T:R^n -> R^m` has those
+images as columns.
 
-For a map `T:R^n -> R^m`, the standard matrix has columns `T(e_1),...,T(e_n)`. Then `T(x)=Ax`.
+The kernel is `ker(T)={v:T(v)=0}`. It records inputs lost by the map. The
+image or range is `im(T)={T(v):v in V}`. It records reachable outputs. A map is
+injective exactly when its kernel is only `{0}`. For finite-dimensional maps,
+surjectivity means the image has the whole codomain dimension.
 
-The kernel is the set of vectors sent to zero. The image is the set of outputs actually reached. These two subspaces measure collapse and reach.
+Matrices represent maps only after bases are chosen. The same abstract map can
+have different coordinate matrices in different bases. Composition of maps
+corresponds to multiplication of their matrices in the same order as
+application: if `S` follows `T`, then the matrix is `[S][T]`.
 
 ### Load-Bearing Concepts
 
-- linearity
-- standard matrix
-- kernel
-- image
-- composition
+- additivity and homogeneity
+- preservation of all linear combinations
+- standard matrix from images of basis vectors
+- kernel, image, injectivity, and surjectivity
+- composition and basis dependence
 
 > [!thm] Linear Transformations Test {#thm:linear-algebra-linear-transformations-test}
-> A map `T:R^n -> R^m` is linear exactly when there is an `m x n` matrix `A` such that `T(x)=Ax` for every `x`.
+> A linear map `T:R^n -> R^m` has standard matrix
+> `A=[T(e_1) ... T(e_n)]`, and `T(x)=Ax` for every `x`.
+>
 > [!proof]
-> If `T` is linear, write `x=x_1e_1+...+x_ne_n`; then `T(x)=x_1T(e_1)+...+x_nT(e_n)`, which is multiplication by the matrix with those image columns. Matrix multiplication is linear in the input.
+> Every `x=(x_1,...,x_n)` equals `x_1e_1+...+x_ne_n`. By linearity,
+> `T(x)=x_1T(e_1)+...+x_nT(e_n)`. Matrix multiplication by the matrix whose
+> columns are `T(e_i)` produces exactly that column combination.
 
 > [!example] Standard Matrix {#ex:linear-transformations-standard-matrix}
-> **Problem.** Find the matrix for `T(x,y)=(x+2y,3y)`.
+> **Problem.** A map `T:R^2 -> R^3` satisfies
+> `T(e_1)=(1,0,2)` and `T(e_2)=(-1,3,4)`. Find `T(5,-2)`.
 >
-> **Setup.** Use the chapter definitions before computing.
->
-> **Steps.**
->
-> 1. Identify the relevant object and representation.
-> 2. Carry out the computation while preserving the stated invariant.
-> 3. Interpret the result in the original problem.
->
-> **Answer.** `T(e_1)=(1,0)` and `T(e_2)=(2,3)`, so `A=[[1,2],[0,3]]`.
->
-> **Check.** The verification uses the defining equation or subspace condition.
-> [!example] Kernel Check {#ex:linear-transformations-kernel-check}
-> **Problem.** Find the kernel of `T(x,y)=(x+y,0)`.
->
-> **Setup.** Use the chapter definitions before computing.
+> **Setup.** Put the images of basis vectors in the columns of the matrix.
 >
 > **Steps.**
 >
-> 1. Identify the relevant object and representation.
-> 2. Carry out the computation while preserving the stated invariant.
-> 3. Interpret the result in the original problem.
+> 1. Form `A=[1 -1; 0 3; 2 4]`.
+> 2. Compute `A(5,-2)`.
+> 3. Interpret the result as the output vector.
 >
-> **Answer.** Solve `x+y=0`; the kernel is `{(t,-t): t in R}`.
+> **Answer.** `T(5,-2)=5T(e_1)-2T(e_2)=(7,-6,2)`.
 >
-> **Check.** The verification uses the defining equation or subspace condition.
+> **Check.** Direct column multiplication gives the same vector.
+
+> [!example] Kernel And Image {#ex:linear-transformations-kernel-image}
+> **Problem.** For `A=[1 2 0; 0 1 3]`, describe the kernel and image of
+> `T(x)=Ax`.
+>
+> **Setup.** Solve `Ax=0` and read pivot columns.
+>
+> **Steps.**
+>
+> 1. Use equations `x+2y=0` and `y+3z=0`.
+> 2. Let `z=t` and solve for `x,y`.
+> 3. Use pivot columns of `A` for the image.
+>
+> **Answer.** `y=-3t` and `x=6t`, so
+> `ker(T)=span((6,-3,1))`. The pivot columns are `(1,0)` and `(2,1)`, so
+> `im(T)=R^2`.
+>
+> **Check.** The kernel vector maps to zero, and the two pivot columns are not
+> parallel in `R^2`.
 
 ## Working Method
 
-1. Name the object: vector, system, matrix, subspace, or linear map.
-2. Choose the representation: coordinates, augmented matrix, basis, or operator equation.
-3. Apply only operations that preserve the object or its solution set.
-4. Record the invariant: span, kernel, image, dimension, determinant, eigenvalue, or inner product.
-5. Verify the answer in the original notation.
+1. Test linearity using both addition and scalar multiplication, or use known
+   linear constructions.
+2. Build a matrix from basis-vector images when bases are fixed.
+3. Compute the kernel by solving `Ax=0`.
+4. Compute the image from the span of columns, preferably pivot columns.
+5. Test injectivity by kernel and surjectivity by image dimension.
 
 ## Common Failure Mode
 
-The common mistake is checking only one example of additivity. The repair is to verify both linearity laws symbolically or produce a counterexample.
+The common mistake is calling a formula linear because it contains variables
+to the first power. A function such as `T(x,y)=(x+1,y)` is not linear because
+`T(0,0)` is not zero. The repair is to test the defining identities.
 
 ## Practice Directions
 
-- Compute one routine example using the chapter method.
-- Explain the invariant that the computation preserves.
-- Give one near-miss where a hypothesis or dimension check fails.
-- Verify the final answer by substitution, closure, dimension count, or the
-  defining equation.
+Include formula tests, standard-matrix construction, kernel/image computation,
+composition, and one nonstandard-basis coordinate warning.
 
 ## Replies
 
-To the first objection: procedures are present, but they are organized by the
-object they preserve. To the second: notation suggests a method only after the
-object is known. To the third: geometric and structural interpretation are the
-tests that keep the calculation attached to the original problem.
+To the first objection: matrices are coordinate representations of maps, not
+the maps themselves. To the second: sample vectors cannot prove a universal
+identity unless they form a basis and linearity is already known. To the third:
+kernel and image are the main structural summary of a linear map.

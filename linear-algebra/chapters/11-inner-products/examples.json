@@ -1,14 +1,26 @@
 [
   {
-    "id": "ex:inner-products-dot-angle",
-    "problem": "Compute the dot product of `(1,2)` and `(3,-1)`.",
-    "setup": "Use the chapter definitions before computing.",
+    "id": "ex:inner-products-dot-product-angle",
+    "problem": "Find the angle between `u=(1,2,2)` and `v=(2,0,1)`.",
+    "setup": "Use the dot-product angle formula.",
     "steps": [
-      "Identify the relevant object and representation.",
-      "Carry out the computation while preserving the stated invariant.",
-      "Interpret the result in the original problem."
+      "Compute dot product.",
+      "Compute norms.",
+      "Solve for cosine."
     ],
-    "answer": "The dot product is `3-2=1`, so the vectors are not orthogonal.",
-    "check": "The verification uses the defining equation or subspace condition.\n[!example] Norm {#ex:inner-products-norm}\n**Problem.** Find the norm of `(2,-1,2)`.\n\n**Setup.** Use the chapter definitions before computing.\n\n**Steps.**\n\n1. Identify the relevant object and representation.\n2. Carry out the computation while preserving the stated invariant.\n3. Interpret the result in the original problem.\n\n**Answer.** The norm is `sqrt(4+1+4)=3`.\n\n**Check.** The verification uses the defining equation or subspace condition."
+    "answer": "`cos(theta)=4/(3sqrt(5))`.",
+    "check": "The value satisfies the Cauchy-Schwarz bound."
+  },
+  {
+    "id": "ex:inner-products-weighted",
+    "problem": "With `<u,v>=u^T[2 0; 0 5]v`, compute the norm of `(3,-1)`.",
+    "setup": "Compute `<u,u>` first.",
+    "steps": [
+      "Apply the weight matrix.",
+      "Compute the product.",
+      "Take square root."
+    ],
+    "answer": "`<u,u>=23`, so the norm is `sqrt(23)`.",
+    "check": "Positive definiteness gives a positive norm for nonzero `u`."
   }
 ]

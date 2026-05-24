@@ -1,14 +1,26 @@
 [
   {
-    "id": "ex:linear-algebra-synthesis-route-problem",
-    "problem": "A prompt asks whether `b` can be built from columns of `A`. What is the route?",
-    "setup": "Use the chapter definitions before computing.",
+    "id": "ex:linear-algebra-synthesis-mixed-least-squares",
+    "problem": "For `A=[1 0; 1 1; 1 2]` and `b=(1,2,2)`, decide consistency and find least squares if needed.",
+    "setup": "Test column-space membership, then project if inconsistent.",
     "steps": [
-      "Identify the relevant object and representation.",
-      "Carry out the computation while preserving the stated invariant.",
-      "Interpret the result in the original problem."
+      "Check consistency.",
+      "Solve normal equations.",
+      "Verify residual orthogonality."
     ],
-    "answer": "Treat it as span membership and solve `Ax=b`.",
-    "check": "The verification uses the defining equation or subspace condition.\n[!example] Operator Route {#ex:linear-algebra-synthesis-operator-route}\n**Problem.** A prompt asks for long-term powers of a matrix. What is the route?\n\n**Setup.** Use the chapter definitions before computing.\n\n**Steps.**\n\n1. Identify the relevant object and representation.\n2. Carry out the computation while preserving the stated invariant.\n3. Interpret the result in the original problem.\n\n**Answer.** Look for eigenvalues and diagonalization, then use `A^k=PD^kP^{-1}` when valid.\n\n**Check.** The verification uses the defining equation or subspace condition."
+    "answer": "The exact system is inconsistent; the least-squares solution is `(7/6,1/2)`.",
+    "check": "`A^T(b-Ax)=0`."
+  },
+  {
+    "id": "ex:linear-algebra-synthesis-square-routing",
+    "problem": "For `A=[4 1; 2 3]`, choose tools for invertibility, invariant directions, and powers.",
+    "setup": "Use determinant, eigenvalues, and diagonalization.",
+    "steps": [
+      "Compute determinant.",
+      "Find eigendirections.",
+      "Use diagonalization for powers."
+    ],
+    "answer": "`det(A)=10`, eigenvectors are `(1,1)` and `(1,-2)`, and `A^k=PD^kP^{-1}` with matching `P,D`.",
+    "check": "`AP=PD` verifies the routing."
   }
 ]

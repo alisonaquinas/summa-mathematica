@@ -1,14 +1,26 @@
 [
   {
-    "id": "ex:rank-nullity-rank-nullity-count",
-    "problem": "A `4`-column matrix has two pivots. What are rank and nullity?",
-    "setup": "Use the chapter definitions before computing.",
+    "id": "ex:rank-nullity-pivot-count",
+    "problem": "For `A=[1 2 0 1; 0 1 3 -2; 0 0 0 0]`, find rank and nullity.",
+    "setup": "Count pivots and free variables.",
     "steps": [
-      "Identify the relevant object and representation.",
-      "Carry out the computation while preserving the stated invariant.",
-      "Interpret the result in the original problem."
+      "Count pivot columns.",
+      "Subtract from total columns.",
+      "Check rank-nullity."
     ],
-    "answer": "Rank is `2`, and nullity is `4-2=2`.",
-    "check": "The verification uses the defining equation or subspace condition.\n[!example] Injective Test {#ex:rank-nullity-injective-test}\n**Problem.** If `T:R^3 -> R^5` has rank `3`, what is its nullity?\n\n**Setup.** Use the chapter definitions before computing.\n\n**Steps.**\n\n1. Identify the relevant object and representation.\n2. Carry out the computation while preserving the stated invariant.\n3. Interpret the result in the original problem.\n\n**Answer.** Nullity is `0`, so the map is injective.\n\n**Check.** The verification uses the defining equation or subspace condition."
+    "answer": "`rank(A)=2` and `nullity(A)=2`.",
+    "check": "`2+2=4`, the number of columns."
+  },
+  {
+    "id": "ex:rank-nullity-kernel-basis",
+    "problem": "Find a basis for the null space of `A=[1 2 0 1; 0 1 3 -2]`.",
+    "setup": "Solve `Ax=0`.",
+    "steps": [
+      "Let `x_3=s`, `x_4=t`.",
+      "Solve for pivot variables.",
+      "Separate parameter directions."
+    ],
+    "answer": "A basis is `((6,-3,1,0),(-5,2,0,1))`.",
+    "check": "Multiplying each vector by `A` gives zero."
   }
 ]

@@ -4,6 +4,7 @@
       "type": "calculation",
       "anchor": "exr:orthogonality-calculation",
       "difficulty": "routine",
+      "problem": "Project `b=(3,4)` onto the line spanned by `u=(1,0)`.",
       "originality_signature": "linear-algebra-orthogonality-calculation",
       "solution_anchor": "sol:orthogonality-calculation"
     },
@@ -11,6 +12,7 @@
       "type": "conceptual",
       "anchor": "exr:orthogonality-conceptual",
       "difficulty": "medium",
+      "problem": "Why is the least-squares residual orthogonal to the column space?",
       "originality_signature": "linear-algebra-orthogonality-conceptual",
       "solution_anchor": "sol:orthogonality-conceptual"
     },
@@ -18,6 +20,7 @@
       "type": "verification",
       "anchor": "exr:orthogonality-verification",
       "difficulty": "medium",
+      "problem": "Check whether `q_1=(1/sqrt(2),1/sqrt(2))` and `q_2=(1/sqrt(2),-1/sqrt(2))` are orthonormal.",
       "originality_signature": "linear-algebra-orthogonality-verification",
       "solution_anchor": "sol:orthogonality-verification"
     },
@@ -25,6 +28,7 @@
       "type": "synthesis",
       "anchor": "exr:orthogonality-synthesis",
       "difficulty": "medium",
+      "problem": "Use normal equations for `A=[1;1]` and `b=(2,4)` to find the best constant fit.",
       "originality_signature": "linear-algebra-orthogonality-synthesis",
       "solution_anchor": "sol:orthogonality-synthesis"
     },
@@ -32,6 +36,7 @@
       "type": "error-diagnosis",
       "anchor": "exr:orthogonality-error-diagnosis",
       "difficulty": "challenge",
+      "problem": "A student projects using coefficients from a nonorthogonal basis as if it were orthonormal. Diagnose.",
       "originality_signature": "linear-algebra-orthogonality-error-diagnosis",
       "solution_anchor": "sol:orthogonality-error-diagnosis"
     }
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:orthogonality-calculation",
       "exercise_anchor": "exr:orthogonality-calculation",
-      "solution": "Use the orthogonality definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "The projection is `(b dot u)/(u dot u) u = 3(1,0)=(3,0)`."
     },
     {
       "anchor": "sol:orthogonality-conceptual",
       "exercise_anchor": "exr:orthogonality-conceptual",
-      "solution": "Use the orthogonality definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "The best approximation is the projection of `b` onto the column space, so the error from `b` to that projection lies in the orthogonal complement."
     },
     {
       "anchor": "sol:orthogonality-verification",
       "exercise_anchor": "exr:orthogonality-verification",
-      "solution": "Use the orthogonality definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "Each has norm `1`, and their dot product is `1/2-1/2=0`. They are orthonormal."
     },
     {
       "anchor": "sol:orthogonality-synthesis",
       "exercise_anchor": "exr:orthogonality-synthesis",
-      "solution": "Use the orthogonality definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "`A^T A=[2]` and `A^T b=[6]`, so `x=3`. The best constant approximation is `(3,3)`."
     },
     {
       "anchor": "sol:orthogonality-error-diagnosis",
       "exercise_anchor": "exr:orthogonality-error-diagnosis",
-      "solution": "Use the orthogonality definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "The formula `sum (b dot q_i)q_i` requires orthonormal `q_i`. For a nonorthogonal basis, use Gram-Schmidt or normal equations."
     }
   ]
 }

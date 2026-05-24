@@ -1,14 +1,26 @@
 [
   {
-    "id": "ex:bases-and-dimension-basis-r2",
-    "problem": "Check whether `(1,1)` and `(1,-1)` form a basis of `R^2`.",
-    "setup": "Use the chapter definitions before computing.",
+    "id": "ex:bases-and-dimension-basis-test-r3",
+    "problem": "Decide whether `(1,0,1)`, `(0,1,1)`, `(1,1,0)` form a basis of `R^3`.",
+    "setup": "Put vectors as columns and test pivots.",
     "steps": [
-      "Identify the relevant object and representation.",
-      "Carry out the computation while preserving the stated invariant.",
-      "Interpret the result in the original problem."
+      "Form the matrix.",
+      "Compute determinant or pivots.",
+      "Conclude basis status."
     ],
-    "answer": "They are not scalar multiples, so they are independent in `R^2`; two independent vectors in `R^2` form a basis.",
-    "check": "The verification uses the defining equation or subspace condition.\n[!example] Coordinate Vector {#ex:bases-and-dimension-coordinate-vector}\n**Problem.** Write `(5,1)` in the basis `b_1=(1,1)`, `b_2=(1,-1)`.\n\n**Setup.** Use the chapter definitions before computing.\n\n**Steps.**\n\n1. Identify the relevant object and representation.\n2. Carry out the computation while preserving the stated invariant.\n3. Interpret the result in the original problem.\n\n**Answer.** Solve `c_1+c_2=5`, `c_1-c_2=1`; get `c_1=3`, `c_2=2`.\n\n**Check.** The verification uses the defining equation or subspace condition."
+    "answer": "The determinant is `-2`, so there are three pivots and the vectors form a basis.",
+    "check": "Three pivots in `R^3` give independence and spanning."
+  },
+  {
+    "id": "ex:bases-and-dimension-coordinates",
+    "problem": "For `B=((1,1),(1,-1))`, find `[(5,1)]_B`.",
+    "setup": "Solve `c_1(1,1)+c_2(1,-1)=(5,1)`.",
+    "steps": [
+      "Write two equations.",
+      "Solve for coefficients.",
+      "Report coordinates."
+    ],
+    "answer": "The solution is `c_1=3`, `c_2=2`, so `[(5,1)]_B=(3,2)`.",
+    "check": "`3(1,1)+2(1,-1)=(5,1)`."
   }
 ]

@@ -1,14 +1,26 @@
 [
   {
-    "id": "ex:determinants-det-2x2",
-    "problem": "Compute the determinant of `[[3,2],[5,4]]`.",
-    "setup": "Use the chapter definitions before computing.",
+    "id": "ex:determinants-row-operation",
+    "problem": "Compute `det([1 2 0; 3 8 1; 0 4 2])`.",
+    "setup": "Use row replacement to reveal a zero row.",
     "steps": [
-      "Identify the relevant object and representation.",
-      "Carry out the computation while preserving the stated invariant.",
-      "Interpret the result in the original problem."
+      "Eliminate below the first pivot.",
+      "Eliminate below the second pivot.",
+      "Read the triangular determinant."
     ],
-    "answer": "`3*4-2*5=12-10=2`, so the matrix is invertible.",
-    "check": "The verification uses the defining equation or subspace condition.\n[!example] Area Scale {#ex:determinants-area-scale}\n**Problem.** A linear map has determinant `-6`. What does this say geometrically?\n\n**Setup.** Use the chapter definitions before computing.\n\n**Steps.**\n\n1. Identify the relevant object and representation.\n2. Carry out the computation while preserving the stated invariant.\n3. Interpret the result in the original problem.\n\n**Answer.** It scales area by `6` and reverses orientation.\n\n**Check.** The verification uses the defining equation or subspace condition."
+    "answer": "A zero row appears, so the determinant is `0`.",
+    "check": "Zero determinant matches column dependence."
+  },
+  {
+    "id": "ex:determinants-cofactor-expansion",
+    "problem": "Compute `det([2 0 1; 3 0 -1; 4 5 2])`.",
+    "setup": "Expand along the sparse second column.",
+    "steps": [
+      "Use the `(3,2)` cofactor sign.",
+      "Compute the `2 x 2` minor.",
+      "Multiply by the entry."
+    ],
+    "answer": "`det(A)=-5 det([2 1; 3 -1])=25`.",
+    "check": "Nonzero determinant means invertibility."
   }
 ]

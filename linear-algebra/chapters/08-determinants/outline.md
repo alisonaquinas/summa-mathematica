@@ -2,23 +2,21 @@
 
 ## Aim
 
-Teach determinants as part of a replacement-ready linear algebra
-sequence, with definitions, examples, theorem-level reasoning, exercises, and
-verification checks.
+Teach determinants as a replacement-ready linear algebra chapter with geometric interpretation, computation, theorem/proof support, worked examples, and real exercises.
 
 ## Sequence
 
-- square matrix
-- signed area
-- volume scaling
-- row operations
-- invertibility
-- worked examples
-- common failure mode
-- practice and verification directions
+- signed area and volume
+- 2 x 2 formula
+- cofactor expansion
+- row-operation effects
+- triangular determinant
+- multiplicativity
+- invertible matrix theorem links
 
 ## Transfer Checks
 
-- The learner can name the object and representation.
-- The learner can perform a routine computation.
-- The learner can explain the invariant and verify the answer.
+- The learner can choose the correct representation for the object.
+- The learner can carry out the core computation and state the preserved invariant.
+- The learner can verify the result in the original notation.
+- The learner can diagnose a nearby misuse of the chapter method.

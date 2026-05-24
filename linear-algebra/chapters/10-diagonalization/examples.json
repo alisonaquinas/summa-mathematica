@@ -1,14 +1,26 @@
 [
   {
-    "id": "ex:diagonalization-diagonalize-diagonal",
-    "problem": "Diagonalize `A=diag(4,-1)`.",
-    "setup": "Use the chapter definitions before computing.",
+    "id": "ex:diagonalization-full-workflow",
+    "problem": "Diagonalize `A=[4 1; 2 3]`.",
+    "setup": "Use eigenvalues `5,2` and matching eigenvectors.",
     "steps": [
-      "Identify the relevant object and representation.",
-      "Carry out the computation while preserving the stated invariant.",
-      "Interpret the result in the original problem."
+      "Choose eigenvectors.",
+      "Assemble `P` and `D`.",
+      "Verify `AP=PD`."
     ],
-    "answer": "Use `P=I` and `D=A`; the standard basis is already an eigenbasis.",
-    "check": "The verification uses the defining equation or subspace condition.\n[!example] Not Enough Eigenvectors {#ex:diagonalization-not-enough-eigenvectors}\n**Problem.** Why can a repeated eigenvalue fail to diagonalize?\n\n**Setup.** Use the chapter definitions before computing.\n\n**Steps.**\n\n1. Identify the relevant object and representation.\n2. Carry out the computation while preserving the stated invariant.\n3. Interpret the result in the original problem.\n\n**Answer.** The algebraic count may be two while the eigenspace has dimension one, so no eigenbasis exists.\n\n**Check.** The verification uses the defining equation or subspace condition."
+    "answer": "`P=[1 1; 1 -2]` and `D=[5 0; 0 2]`.",
+    "check": "`AP=PD`, so `A=PDP^{-1}`."
+  },
+  {
+    "id": "ex:diagonalization-repeated-failure",
+    "problem": "Decide whether `A=[2 1; 0 2]` is diagonalizable.",
+    "setup": "Check the eigenspace for repeated eigenvalue `2`.",
+    "steps": [
+      "Compute `A-2I`.",
+      "Find eigenspace dimension.",
+      "Compare with matrix size."
+    ],
+    "answer": "The eigenspace is `span((1,0))`, so there is only one independent eigenvector. The matrix is not diagonalizable.",
+    "check": "No eigenvector basis exists."
   }
 ]

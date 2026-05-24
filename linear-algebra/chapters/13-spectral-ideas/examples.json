@@ -1,14 +1,26 @@
 [
   {
-    "id": "ex:spectral-ideas-symmetric-eigenvectors",
-    "problem": "For a symmetric matrix with eigenvalues `1` and `4`, what can be said about eigenvectors from the two eigenspaces?",
-    "setup": "Use the chapter definitions before computing.",
+    "id": "ex:spectral-ideas-orthogonal-diagonalization",
+    "problem": "Orthogonally diagonalize `A=[2 1; 1 2]`.",
+    "setup": "Find unit eigenvectors.",
     "steps": [
-      "Identify the relevant object and representation.",
-      "Carry out the computation while preserving the stated invariant.",
-      "Interpret the result in the original problem."
+      "Find eigenvalues `3` and `1`.",
+      "Choose orthonormal eigenvectors.",
+      "Assemble `Q` and `D`."
     ],
-    "answer": "They are orthogonal when chosen from distinct eigenspaces.",
-    "check": "The verification uses the defining equation or subspace condition.\n[!example] Quadratic Form {#ex:spectral-ideas-quadratic-form}\n**Problem.** Interpret diagonal form `3u^2+5v^2`.\n\n**Setup.** Use the chapter definitions before computing.\n\n**Steps.**\n\n1. Identify the relevant object and representation.\n2. Carry out the computation while preserving the stated invariant.\n3. Interpret the result in the original problem.\n\n**Answer.** In eigenvector coordinates, the quadratic form stretches squared coordinates by weights `3` and `5`.\n\n**Check.** The verification uses the defining equation or subspace condition."
+    "answer": "`Q=(1/sqrt(2))[1 1; 1 -1]` and `D=[3 0; 0 1]`.",
+    "check": "`Q^TQ=I` and `AQ=QD`."
+  },
+  {
+    "id": "ex:spectral-ideas-quadratic-form",
+    "problem": "Classify `q(x,y)=2x^2+2xy+2y^2`.",
+    "setup": "Use matrix `A=[2 1; 1 2]`.",
+    "steps": [
+      "Use eigenvalues.",
+      "Check signs.",
+      "Classify the form."
+    ],
+    "answer": "Both eigenvalues are positive, so the form is positive definite.",
+    "check": "The form is positive on every nonzero vector."
   }
 ]

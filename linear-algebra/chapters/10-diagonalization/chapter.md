@@ -16,96 +16,118 @@ exports:
 
 ## Question
 
-When can a matrix be rewritten as independent scaling directions?
+When can a matrix be replaced by a diagonal matrix in a better basis?
 
 ## Objections
 
-One objection says that this topic is only a calculation procedure. Another
-says that examples are enough because the notation announces the method. A
-third says that geometric interpretation is optional once row or matrix
-calculation works.
+One objection says that having eigenvalues is enough for diagonalization.
+Another says that `A=PDP^{-1}` is only a computational trick. A third says
+that repeated eigenvalues always cause failure.
 
 ## On The Contrary
 
-Linear algebra calculations are reliable only when the object, representation,
-invariant, and verification test are all explicit.
+Diagonalization is possible exactly when there is a basis of eigenvectors.
 
 ## Main Answer
 
 > [!def] Diagonalization {#def:linear-algebra-diagonalization}
-> A square matrix is diagonalizable when it has a basis of eigenvectors, equivalently when `A=PDP^{-1}` with `D` diagonal.
+> A square matrix `A` is diagonalizable when there is an invertible matrix `P`
+> and a diagonal matrix `D` such that `A=PDP^{-1}`. The columns of `P` are a
+> basis of eigenvectors, and the corresponding diagonal entries of `D` are
+> their eigenvalues.
 
-Diagonalization changes coordinates to an eigenvector basis. In that basis, the transformation acts by scaling each coordinate separately.
+The equation `A=PDP^{-1}` says: convert a vector into eigenvector coordinates,
+scale each coordinate by its eigenvalue, then convert back. This makes powers
+easy: `A^k=PD^kP^{-1}`.
 
-The columns of `P` are eigenvectors, and the diagonal entries of `D` are the matching eigenvalues. The order must agree.
+Distinct eigenvalues always produce independent eigenvectors. Therefore an
+`n x n` matrix with `n` distinct eigenvalues is diagonalizable. Repeated
+eigenvalues require more care. For each eigenvalue, compare algebraic
+multiplicity with geometric multiplicity. Diagonalization succeeds exactly
+when the total number of independent eigenvectors is `n`, equivalently when
+each eigenspace supplies enough dimensions to match its algebraic multiplicity.
 
-Diagonalization is useful because powers become simple: `A^k=PD^kP^{-1}`. The hard part is having enough independent eigenvectors.
+Failure is structural, not cosmetic. A matrix can have the right eigenvalue
+count as roots but too few eigenvectors. Then no change of basis can make the
+map act by independent coordinate scalings.
 
 ### Load-Bearing Concepts
 
 - eigenbasis
-- similarity
-- diagonal matrix
-- powers
-- geometric multiplicity
+- similarity `A=PDP^{-1}`
+- assembling `P` and `D`
+- checking `AP=PD`
+- algebraic versus geometric multiplicity
+- powers and dynamics
 
 > [!thm] Diagonalization Test {#thm:linear-algebra-diagonalization-test}
-> An `n x n` matrix is diagonalizable exactly when it has `n` linearly independent eigenvectors.
+> An `n x n` matrix `A` is diagonalizable if and only if `R^n` or `C^n` has a
+> basis of eigenvectors of `A`.
+>
 > [!proof]
-> If `A=PDP^{-1}`, the columns of `P` are independent and satisfy `AP=PD`, so they are eigenvectors. Conversely, an eigenbasis placed into `P` gives `AP=PD`, hence `A=PDP^{-1}`.
+> If `A=PDP^{-1}`, then `AP=PD`. Column `i` of this equation says
+> `A p_i=d_i p_i`, so the columns of the invertible matrix `P` are a basis of
+> eigenvectors. Conversely, if `p_1,...,p_n` is an eigenvector basis with
+> eigenvalues `d_1,...,d_n`, put those vectors into `P` and those eigenvalues
+> on the diagonal of `D`. Then `AP=PD`, and multiplying by `P^{-1}` gives
+> `A=PDP^{-1}`.
 
-> [!example] Diagonalize Diagonal {#ex:diagonalization-diagonalize-diagonal}
-> **Problem.** Diagonalize `A=diag(4,-1)`.
+> [!example] Full Diagonalization {#ex:diagonalization-full-workflow}
+> **Problem.** Diagonalize `A=[4 1; 2 3]`.
 >
-> **Setup.** Use the chapter definitions before computing.
->
-> **Steps.**
->
-> 1. Identify the relevant object and representation.
-> 2. Carry out the computation while preserving the stated invariant.
-> 3. Interpret the result in the original problem.
->
-> **Answer.** Use `P=I` and `D=A`; the standard basis is already an eigenbasis.
->
-> **Check.** The verification uses the defining equation or subspace condition.
-> [!example] Not Enough Eigenvectors {#ex:diagonalization-not-enough-eigenvectors}
-> **Problem.** Why can a repeated eigenvalue fail to diagonalize?
->
-> **Setup.** Use the chapter definitions before computing.
+> **Setup.** Use the eigenvalues and eigenspaces from the previous chapter.
 >
 > **Steps.**
 >
-> 1. Identify the relevant object and representation.
-> 2. Carry out the computation while preserving the stated invariant.
-> 3. Interpret the result in the original problem.
+> 1. Eigenvalues are `5` and `2`.
+> 2. Choose eigenvectors `(1,1)` for `5` and `(1,-2)` for `2`.
+> 3. Put eigenvectors into `P` in the same order as eigenvalues in `D`.
 >
-> **Answer.** The algebraic count may be two while the eigenspace has dimension one, so no eigenbasis exists.
+> **Answer.** `P=[1 1; 1 -2]` and `D=[5 0; 0 2]`. Then `A=PDP^{-1}`.
 >
-> **Check.** The verification uses the defining equation or subspace condition.
+> **Check.** `AP=[5 2; 5 -4]` and `PD=[5 2; 5 -4]`, so `AP=PD`.
+
+> [!example] Repeated Eigenvalue Failure {#ex:diagonalization-repeated-failure}
+> **Problem.** Decide whether `A=[2 1; 0 2]` is diagonalizable.
+>
+> **Setup.** Compute the eigenspace for the repeated eigenvalue.
+>
+> **Steps.**
+>
+> 1. The only eigenvalue is `2`, with algebraic multiplicity `2`.
+> 2. Solve `(A-2I)x=0`.
+> 3. Count independent eigenvectors.
+>
+> **Answer.** `A-2I=[0 1; 0 0]`, so `y=0` and the eigenspace is
+> `span((1,0))`. Its dimension is `1`, not `2`.
+>
+> **Check.** There is no eigenvector basis, so `A` is not diagonalizable.
 
 ## Working Method
 
-1. Name the object: vector, system, matrix, subspace, or linear map.
-2. Choose the representation: coordinates, augmented matrix, basis, or operator equation.
-3. Apply only operations that preserve the object or its solution set.
-4. Record the invariant: span, kernel, image, dimension, determinant, eigenvalue, or inner product.
-5. Verify the answer in the original notation.
+1. Find all eigenvalues and algebraic multiplicities.
+2. Find a basis for each eigenspace.
+3. Count the total number of independent eigenvectors.
+4. If the count is `n`, assemble `P` from eigenvectors and `D` from matching
+   eigenvalues.
+5. Verify with `AP=PD`.
+6. Use `A^k=PD^kP^{-1}` only after diagonalization has been verified.
 
 ## Common Failure Mode
 
-The common mistake is listing eigenvalues but not checking eigenvector independence. The repair is to count the dimension of eigenspaces.
+The common mistake is putting eigenvalues in `D` in an order that does not
+match the columns of `P`. The repair is to label each eigenvector with its
+eigenvalue and check `AP=PD`.
 
 ## Practice Directions
 
-- Compute one routine example using the chapter method.
-- Explain the invariant that the computation preserves.
-- Give one near-miss where a hypothesis or dimension check fails.
-- Verify the final answer by substitution, closure, dimension count, or the
-  defining equation.
+Practice should include a matrix with distinct eigenvalues, a repeated
+eigenvalue that succeeds, a repeated eigenvalue that fails, and a power
+computation using `PD^kP^{-1}`.
 
 ## Replies
 
-To the first objection: procedures are present, but they are organized by the
-object they preserve. To the second: notation suggests a method only after the
-object is known. To the third: geometric and structural interpretation are the
-tests that keep the calculation attached to the original problem.
+To the first objection: eigenvalues alone do not guarantee enough
+eigenvectors. To the second: `A=PDP^{-1}` is a basis-change statement. To the
+third: repeated eigenvalues require checking eigenspace dimension; they do not
+automatically fail.

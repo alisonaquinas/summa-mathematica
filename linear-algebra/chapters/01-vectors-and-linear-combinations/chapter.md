@@ -20,92 +20,124 @@ What does it mean to build one vector from other vectors?
 
 ## Objections
 
-One objection says that this topic is only a calculation procedure. Another
-says that examples are enough because the notation announces the method. A
-third says that geometric interpretation is optional once row or matrix
-calculation works.
+One objection says that vectors are only arrows, so linear combinations are
+only geometric drawings. Another says that vectors are only coordinate lists,
+so the geometry is decoration. A third says that span can be learned later,
+after systems are already mastered.
 
 ## On The Contrary
 
-Linear algebra calculations are reliable only when the object, representation,
-invariant, and verification test are all explicit.
+The same expression `c_1 v_1 + ... + c_k v_k` is a geometric recipe, a
+coordinate calculation, and the column form of a linear system.
 
 ## Main Answer
 
 > [!def] Vectors And Linear Combinations {#def:linear-algebra-vectors-and-linear-combinations}
-> Vectors in linear algebra are objects that can be added and scaled, and a linear combination is an expression `c_1 v_1 + ... + c_k v_k` formed from scalars and vectors.
+> A vector is an object that can be added to other vectors of the same kind and
+> scaled by numbers. A linear combination of `v_1,...,v_k` is a vector of the
+> form `c_1 v_1 + ... + c_k v_k`.
 
-A vector may be drawn as an arrow, stored as a column of coordinates, or treated abstractly as an element of a vector space. The operations are the stable part: vectors of the same size add componentwise, and scalar multiplication stretches or reverses direction.
+A vector in this chapter can be pictured as a displacement arrow, stored as a
+column such as `(3,-1,4)`, or treated abstractly as an element of a vector
+space. The representation changes, but the two operations do not: vectors add
+component by component, and scalar multiplication stretches, shrinks, or
+reverses direction.
 
-The span of a list of vectors is the set of all linear combinations of that list. To test whether `b` lies in the span of columns `v_1,...,v_k`, solve the matrix equation `[v_1 ... v_k]x=b`.
+The span of `v_1,...,v_k` is the set of every vector that can be built from
+them by a linear combination. Span is the first place where geometry and
+systems meet. If `v_1,...,v_k` are columns of a matrix `A`, then asking whether
+`b` is in their span is exactly asking whether `Ax=b` is consistent. The
+coefficients in the linear combination are the entries of `x`.
 
-In `R^2`, two non-parallel vectors span the plane; one nonzero vector spans a line. In `R^3`, three vectors span space only when none of the third-direction information is redundant.
+Geometry gives quick intuition. A nonzero vector in `R^2` spans a line through
+the origin. Two nonparallel vectors in `R^2` span the whole plane. In `R^3`,
+two nonparallel vectors span a plane through the origin, not all of space. A
+third vector expands the span only if it has a direction not already available
+from the first two.
+
+Redundancy is already visible here. If `v_3 = 2v_1 - v_2`, then adding `v_3`
+to the list does not enlarge the span. Later, linear independence formalizes
+this idea: a list is independent when no vector in the list is redundant.
 
 ### Load-Bearing Concepts
 
-- vector addition
-- scalar multiplication
+- vector addition and scalar multiplication
 - linear combination
-- span
-- column viewpoint
+- span as all possible outputs of a coefficient recipe
+- column viewpoint for `Ax=b`
+- geometric reading of line, plane, and whole-space spans
+- redundancy as the bridge to independence
 
 > [!thm] Vectors And Linear Combinations Test {#thm:linear-algebra-vectors-and-linear-combinations-test}
-> A vector `b` is in the span of `v_1,...,v_k` exactly when the linear system `[v_1 ... v_k]x=b` is consistent.
+> A vector `b` is in `span(v_1,...,v_k)` if and only if the linear system
+> `[v_1 ... v_k]x=b` is consistent.
+>
 > [!proof]
-> The equation `[v_1 ... v_k]x=b` expands to `x_1 v_1 + ... + x_k v_k=b`. Thus a solution gives the required linear combination, and a linear combination gives a solution vector.
+> Multiplying `[v_1 ... v_k]` by `x=(x_1,...,x_k)` produces
+> `x_1 v_1 + ... + x_k v_k`. Thus a solution of `[v_1 ... v_k]x=b` supplies
+> coefficients that build `b`. Conversely, any coefficients that build `b`
+> form a solution vector for the system.
 
 > [!example] Span Membership {#ex:vectors-and-linear-combinations-span-membership}
 > **Problem.** Decide whether `(5,7)` lies in the span of `(1,1)` and `(2,3)`.
 >
-> **Setup.** Use the chapter definitions before computing.
+> **Setup.** Solve `a(1,1)+b(2,3)=(5,7)`.
 >
 > **Steps.**
 >
-> 1. Identify the relevant object and representation.
-> 2. Carry out the computation while preserving the stated invariant.
-> 3. Interpret the result in the original problem.
+> 1. Convert the vector equation to scalar equations.
+> 2. Solve for the coefficients.
+> 3. Substitute the coefficients back into the combination.
 >
-> **Answer.** Solve `a(1,1)+b(2,3)=(5,7)`. The equations are `a+2b=5` and `a+3b=7`; subtracting gives `b=2`, then `a=1`. The vector is in the span.
+> **Answer.** The equations are `a+2b=5` and `a+3b=7`. Subtracting gives
+> `b=2`, and then `a=1`. So `(5,7)=1(1,1)+2(2,3)`.
 >
-> **Check.** The verification uses the defining equation or subspace condition.
-> [!example] Line Span {#ex:vectors-and-linear-combinations-line-span}
-> **Problem.** Describe the span of `(2,-1)` in `R^2`.
+> **Check.** `(1,1)+2(2,3)=(5,7)`, so the vector is in the span.
+
+> [!example] Redundant Generator {#ex:vectors-and-linear-combinations-redundant-generator}
+> **Problem.** Does `(3,5)` add a new direction to the span of `(1,2)` and
+> `(2,3)`?
 >
-> **Setup.** Use the chapter definitions before computing.
+> **Setup.** Test whether `(3,5)` is already a combination of the first two
+> vectors.
 >
 > **Steps.**
 >
-> 1. Identify the relevant object and representation.
-> 2. Carry out the computation while preserving the stated invariant.
-> 3. Interpret the result in the original problem.
+> 1. Solve `a(1,2)+b(2,3)=(3,5)`.
+> 2. Interpret a solution as redundancy.
+> 3. Interpret inconsistency as a new direction.
 >
-> **Answer.** All combinations have form `t(2,-1)=(2t,-t)`, so the span is the line through the origin in that direction.
+> **Answer.** The equations are `a+2b=3` and `2a+3b=5`. From the first,
+> `a=3-2b`; substituting gives `6-4b+3b=5`, so `b=1` and `a=1`.
 >
-> **Check.** The verification uses the defining equation or subspace condition.
+> **Check.** `(3,5)=(1,2)+(2,3)`, so it adds no new span.
 
 ## Working Method
 
-1. Name the object: vector, system, matrix, subspace, or linear map.
-2. Choose the representation: coordinates, augmented matrix, basis, or operator equation.
-3. Apply only operations that preserve the object or its solution set.
-4. Record the invariant: span, kernel, image, dimension, determinant, eigenvalue, or inner product.
-5. Verify the answer in the original notation.
+1. Put the vectors you are allowed to use as columns of a matrix.
+2. Put the target vector on the right side.
+3. Solve the resulting system for the unknown coefficients.
+4. Translate the result back: a solution gives membership in the span; no
+   solution means the target is outside the span.
+5. Check by substituting the coefficients into the original vector equation.
 
 ## Common Failure Mode
 
-The common mistake is treating span as a geometric picture only. The repair is to translate the picture into a matrix equation and check consistency.
+The common mistake is to confuse a picture with a proof. A sketch may suggest
+that two vectors span a plane or that a vector is outside a line, but the
+coordinate test is the equation `[v_1 ... v_k]x=b`. The repair is to compute
+the coefficients and then read the geometry from the result.
 
 ## Practice Directions
 
-- Compute one routine example using the chapter method.
-- Explain the invariant that the computation preserves.
-- Give one near-miss where a hypothesis or dimension check fails.
-- Verify the final answer by substitution, closure, dimension count, or the
-  defining equation.
+Use both representations. For each problem, write the vector equation, solve
+the coefficient system, and describe the line, plane, or whole-space geometry.
+Then identify whether any listed vector is redundant.
 
 ## Replies
 
-To the first objection: procedures are present, but they are organized by the
-object they preserve. To the second: notation suggests a method only after the
-object is known. To the third: geometric and structural interpretation are the
-tests that keep the calculation attached to the original problem.
+To the first objection: arrows are useful because they show direction, but the
+coefficient equation is the reliable test. To the second: coordinates are not
+just bookkeeping; they record the same additions and scalings seen in the
+picture. To the third: span is not later material; it is the column-language
+version of solving systems.

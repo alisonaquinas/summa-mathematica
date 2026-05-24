@@ -4,6 +4,7 @@
       "type": "calculation",
       "anchor": "exr:spectral-ideas-calculation",
       "difficulty": "routine",
+      "problem": "Find an orthonormal eigenbasis for `[1 0; 0 4]`.",
       "originality_signature": "linear-algebra-spectral-ideas-calculation",
       "solution_anchor": "sol:spectral-ideas-calculation"
     },
@@ -11,6 +12,7 @@
       "type": "conceptual",
       "anchor": "exr:spectral-ideas-conceptual",
       "difficulty": "medium",
+      "problem": "Why does symmetry matter in the real spectral theorem?",
       "originality_signature": "linear-algebra-spectral-ideas-conceptual",
       "solution_anchor": "sol:spectral-ideas-conceptual"
     },
@@ -18,6 +20,7 @@
       "type": "verification",
       "anchor": "exr:spectral-ideas-verification",
       "difficulty": "medium",
+      "problem": "Check whether `[0 1; -1 0]` qualifies for real symmetric spectral conclusions.",
       "originality_signature": "linear-algebra-spectral-ideas-verification",
       "solution_anchor": "sol:spectral-ideas-verification"
     },
@@ -25,6 +28,7 @@
       "type": "synthesis",
       "anchor": "exr:spectral-ideas-synthesis",
       "difficulty": "medium",
+      "problem": "Classify a quadratic form whose symmetric matrix has eigenvalues `2` and `-3`.",
       "originality_signature": "linear-algebra-spectral-ideas-synthesis",
       "solution_anchor": "sol:spectral-ideas-synthesis"
     },
@@ -32,6 +36,7 @@
       "type": "error-diagnosis",
       "anchor": "exr:spectral-ideas-error-diagnosis",
       "difficulty": "challenge",
+      "problem": "A student uses `Q^T` as an inverse for a nonorthogonal eigenvector matrix. Diagnose.",
       "originality_signature": "linear-algebra-spectral-ideas-error-diagnosis",
       "solution_anchor": "sol:spectral-ideas-error-diagnosis"
     }
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:spectral-ideas-calculation",
       "exercise_anchor": "exr:spectral-ideas-calculation",
-      "solution": "Use the spectral ideas definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "The standard basis vectors are already orthonormal eigenvectors, with eigenvalues `1` and `4`."
     },
     {
       "anchor": "sol:spectral-ideas-conceptual",
       "exercise_anchor": "exr:spectral-ideas-conceptual",
-      "solution": "Use the spectral ideas definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "Symmetry guarantees real eigenvalues and orthogonal eigenspaces; a general matrix need not have either property."
     },
     {
       "anchor": "sol:spectral-ideas-verification",
       "exercise_anchor": "exr:spectral-ideas-verification",
-      "solution": "Use the spectral ideas definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "Its transpose is `[0 -1; 1 0]`, not itself. It is not symmetric, so the real symmetric theorem does not apply."
     },
     {
       "anchor": "sol:spectral-ideas-synthesis",
       "exercise_anchor": "exr:spectral-ideas-synthesis",
-      "solution": "Use the spectral ideas definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "It is indefinite because one eigenvalue is positive and one is negative."
     },
     {
       "anchor": "sol:spectral-ideas-error-diagnosis",
       "exercise_anchor": "exr:spectral-ideas-error-diagnosis",
-      "solution": "Use the spectral ideas definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+      "solution": "Only orthogonal matrices satisfy `Q^{-1}=Q^T`. A general diagonalization uses `P^{-1}`, not `P^T`."
     }
   ]
 }

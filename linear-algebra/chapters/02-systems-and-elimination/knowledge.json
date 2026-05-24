@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:linear-algebra-systems-and-elimination",
-      "term": "Systems And Elimination"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:linear-algebra-systems-and-elimination-test",
-      "term": "Systems And Elimination Test"
+      "deps": [
+        "def:linear-algebra-systems-and-elimination"
+      ]
     }
   ],
   "exports": [

@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:linear-algebra-eigenvalues",
-      "term": "Eigenvalues"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:linear-algebra-eigenvalues-test",
-      "term": "Eigenvalues Test"
+      "deps": [
+        "def:linear-algebra-eigenvalues"
+      ]
     }
   ],
   "exports": [

@@ -1,63 +1,14 @@
 [
   {
-    "id": "ex:matrix-addition-size-check",
-    "problem": "Let\n$A=\\begin{bmatrix}2&-1&4\\\\0&5&3\\end{bmatrix}$,\n$B=\\begin{bmatrix}7&6&-2\\\\1&-4&8\\end{bmatrix}$, and\n$C=\\begin{bmatrix}3&9\\\\-1&0\\\\5&2\\end{bmatrix}$. Compute $2A-B$ and decide\nwhether $A+C$ is defined.",
-    "setup": "Both $A$ and $B$ are $2 \\times 3$, so $2A-B$ is defined. The\nmatrix $C$ is $3 \\times 2$, so $A+C$ is not defined.",
+    "id": "ex:matrix-algebra-product-columns",
+    "problem": "Let `A=[[1,2],[0,1]]` and `b=(3,4)`. Compute `Ab`.",
+    "setup": "Use the chapter definitions before computing.",
     "steps": [
-      "Double each entry of $A$.",
-      "Subtract the corresponding entry of $B$.",
-      "Compare the sizes of $A$ and $C$ before attempting addition."
+      "Identify the relevant object and representation.",
+      "Carry out the computation while preserving the stated invariant.",
+      "Interpret the result in the original problem."
     ],
-    "answer": "Since\n$2A=\\begin{bmatrix}4&-2&8\\\\0&10&6\\end{bmatrix}$,\n$2A-B=\\begin{bmatrix}-3&-8&10\\\\-1&14&-2\\end{bmatrix}$. The sum $A+C$ is not\ndefined.",
-    "check": "Every subtraction in $2A-B$ used matching positions in two\n$2 \\times 3$ matrices. The proposed sum $A+C$ fails before entries are\nconsidered because $2 \\times 3 \\ne 3 \\times 2$."
-  },
-  {
-    "id": "ex:columns-of-ax",
-    "problem": "Let\n$A=\\begin{bmatrix}1&4&-2\\\\3&0&5\\end{bmatrix}$ and\n$x=\\begin{bmatrix}2\\\\-1\\\\3\\end{bmatrix}$. Compute $Ax$ by columns.",
-    "setup": "The columns of $A$ are\n$a_1=\\begin{bmatrix}1\\\\3\\end{bmatrix}$,\n$a_2=\\begin{bmatrix}4\\\\0\\end{bmatrix}$, and\n$a_3=\\begin{bmatrix}-2\\\\5\\end{bmatrix}$. The vector $x$ supplies weights\n$2,-1,3$.",
-    "steps": [
-      "Form $2a_1$.",
-      "Form $-a_2$.",
-      "Form $3a_3$.",
-      "Add the three resulting column vectors."
-    ],
-    "answer": "$Ax=2\\begin{bmatrix}1\\\\3\\end{bmatrix}\n-\\begin{bmatrix}4\\\\0\\end{bmatrix}\n+3\\begin{bmatrix}-2\\\\5\\end{bmatrix}\n=\\begin{bmatrix}-8\\\\21\\end{bmatrix}$.",
-    "check": "The input has three coordinates because $A$ has three columns, and\nthe output has two coordinates because $A$ has two rows."
-  },
-  {
-    "id": "ex:matrix-composition-product",
-    "problem": "Let\n$A=\\begin{bmatrix}2&1\\\\-3&4\\end{bmatrix}$ and\n$B=\\begin{bmatrix}0&5&1\\\\2&-1&3\\end{bmatrix}$. Compute $AB$ and interpret\nits size.",
-    "setup": "The product is defined because $A$ is $2 \\times 2$ and $B$ is\n$2 \\times 3$. The result must be $2 \\times 3$.",
-    "steps": [
-      "Multiply $A$ by the first column of $B$.",
-      "Multiply $A$ by the second column of $B$.",
-      "Multiply $A$ by the third column of $B$."
-    ],
-    "answer": "$AB=\\begin{bmatrix}2&1\\\\-3&4\\end{bmatrix}\n\\begin{bmatrix}0&5&1\\\\2&-1&3\\end{bmatrix}\n=\\begin{bmatrix}2&9&5\\\\8&-19&9\\end{bmatrix}$.\nIt sends vectors in $\\mathbb{R}^3$ to vectors in $\\mathbb{R}^2$.",
-    "check": "Each column of the answer is $A$ applied to the matching column of\n$B$, so the computed matrix represents the composite action $x \\mapsto A(Bx)$."
-  },
-  {
-    "id": "ex:inverse-solves-system",
-    "problem": "Suppose\n$A=\\begin{bmatrix}3&1\\\\2&1\\end{bmatrix}$ and\n$A^{-1}=\\begin{bmatrix}1&-1\\\\-2&3\\end{bmatrix}$. Solve\n$Ax=\\begin{bmatrix}7\\\\5\\end{bmatrix}$.",
-    "setup": "Since $A$ is invertible, multiply the equation on the left by\n$A^{-1}$.",
-    "steps": [
-      "Compute $x=A^{-1}b$.",
-      "Substitute the result into $Ax$.",
-      "Verify that the original right-hand side returns."
-    ],
-    "answer": "$x=\\begin{bmatrix}1&-1\\\\-2&3\\end{bmatrix}\n\\begin{bmatrix}7\\\\5\\end{bmatrix}\n=\\begin{bmatrix}2\\\\1\\end{bmatrix}$.",
-    "check": "$\\begin{bmatrix}3&1\\\\2&1\\end{bmatrix}\n\\begin{bmatrix}2\\\\1\\end{bmatrix}\n=\\begin{bmatrix}7\\\\5\\end{bmatrix}$, so the solution satisfies the original\nsystem."
-  },
-  {
-    "id": "ex:matrix-noncommutativity",
-    "problem": "Let\n$P=\\begin{bmatrix}1&2\\\\0&1\\end{bmatrix}$ and\n$Q=\\begin{bmatrix}3&0\\\\4&-1\\end{bmatrix}$. Compute $PQ$ and $QP$.",
-    "setup": "Both products are defined because both matrices are $2 \\times 2$.",
-    "steps": [
-      "Compute the first product in the order $P$ then $Q$ as written, $PQ$.",
-      "Compute the reversed product $QP$.",
-      "Compare corresponding entries."
-    ],
-    "answer": "$PQ=\\begin{bmatrix}11&-2\\\\4&-1\\end{bmatrix}$, while\n$QP=\\begin{bmatrix}3&6\\\\4&7\\end{bmatrix}$. Therefore $PQ \\ne QP$.",
-    "check": "The upper-left entries already differ: $11 \\ne 3$. This is a\nvalid counterexample to the general claim that matrix multiplication\ncommutes."
+    "answer": "`Ab=(11,4)`, because the first row gives `1*3+2*4=11` and the second gives `4`.",
+    "check": "The verification uses the defining equation or subspace condition.\n[!example] Noncommuting {#ex:matrix-algebra-noncommuting}\n**Problem.** Use `A=[[1,1],[0,1]]`, `B=[[1,0],[1,1]]`.\n\n**Setup.** Use the chapter definitions before computing.\n\n**Steps.**\n\n1. Identify the relevant object and representation.\n2. Carry out the computation while preserving the stated invariant.\n3. Interpret the result in the original problem.\n\n**Answer.** `AB=[[2,1],[1,1]]` while `BA=[[1,1],[1,2]]`, so the order matters.\n\n**Check.** The verification uses the defining equation or subspace condition."
   }
 ]

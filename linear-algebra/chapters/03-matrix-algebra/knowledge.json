@@ -4,49 +4,25 @@
     {
       "id": "def:linear-algebra-matrix-algebra",
       "deps": []
-    },
-    {
-      "id": "def:matrix-sum",
-      "deps": [
-        "def:linear-algebra-matrix-algebra"
-      ]
-    },
-    {
-      "id": "def:matrix-product",
-      "deps": [
-        "def:linear-algebra-matrix-algebra"
-      ]
-    },
-    {
-      "id": "def:identity-and-zero-matrices",
-      "deps": []
-    },
-    {
-      "id": "def:matrix-inverse",
-      "deps": [
-        "def:identity-and-zero-matrices",
-        "def:matrix-product"
-      ]
     }
   ],
   "theorems": [
     {
-      "id": "thm:matrix-algebra-laws",
+      "id": "thm:linear-algebra-matrix-algebra-test",
       "deps": [
-        "def:matrix-sum",
-        "def:matrix-product",
-        "def:identity-and-zero-matrices"
+        "def:linear-algebra-matrix-algebra"
       ]
     },
     {
-      "id": "thm:inverse-equation-test",
+      "id": "thm:matrix-algebra-laws",
       "deps": [
-        "def:matrix-inverse"
+        "def:linear-algebra-matrix-algebra"
       ]
     }
   ],
   "exports": [
     "def:linear-algebra-matrix-algebra",
-    "thm:matrix-algebra-laws"
+    "thm:matrix-algebra-laws",
+    "thm:linear-algebra-matrix-algebra-test"
   ]
 }

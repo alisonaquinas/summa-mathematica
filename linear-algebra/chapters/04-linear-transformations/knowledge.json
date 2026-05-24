@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:linear-algebra-linear-transformations",
-      "term": "Linear Transformations"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:linear-algebra-linear-transformations-test",
-      "term": "Linear Transformations Test"
+      "deps": [
+        "def:linear-algebra-linear-transformations"
+      ]
     }
   ],
   "exports": [

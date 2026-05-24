@@ -1,14 +1,14 @@
 [
   {
-    "id": "ex:rank-nullity-check",
-    "problem": "Check a constructed rank-nullity response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:rank-nullity-rank-nullity-count",
+    "problem": "A `4`-column matrix has two pivots. What are rank and nullity?",
+    "setup": "Use the chapter definitions before computing.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Identify the relevant object and representation.",
+      "Carry out the computation while preserving the stated invariant.",
+      "Interpret the result in the original problem."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "Rank is `2`, and nullity is `4-2=2`.",
+    "check": "The verification uses the defining equation or subspace condition.\n[!example] Injective Test {#ex:rank-nullity-injective-test}\n**Problem.** If `T:R^3 -> R^5` has rank `3`, what is its nullity?\n\n**Setup.** Use the chapter definitions before computing.\n\n**Steps.**\n\n1. Identify the relevant object and representation.\n2. Carry out the computation while preserving the stated invariant.\n3. Interpret the result in the original problem.\n\n**Answer.** Nullity is `0`, so the map is injective.\n\n**Check.** The verification uses the defining equation or subspace condition."
   }
 ]

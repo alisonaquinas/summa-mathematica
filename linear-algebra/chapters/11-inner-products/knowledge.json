@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:linear-algebra-inner-products",
-      "term": "Inner Products"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:linear-algebra-inner-products-test",
-      "term": "Inner Products Test"
+      "deps": [
+        "def:linear-algebra-inner-products"
+      ]
     }
   ],
   "exports": [

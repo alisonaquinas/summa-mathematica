@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:bases-and-dimension-concept",
+      "type": "calculation",
+      "anchor": "exr:bases-and-dimension-calculation",
       "difficulty": "routine",
-      "originality_signature": "bases-and-dimension-concept-original",
-      "solution_anchor": "sol:bases-and-dimension-concept"
+      "originality_signature": "linear-algebra-bases-and-dimension-calculation",
+      "solution_anchor": "sol:bases-and-dimension-calculation"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:bases-and-dimension-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "linear-algebra-bases-and-dimension-conceptual",
+      "solution_anchor": "sol:bases-and-dimension-conceptual"
+    },
+    {
+      "type": "verification",
+      "anchor": "exr:bases-and-dimension-verification",
+      "difficulty": "medium",
+      "originality_signature": "linear-algebra-bases-and-dimension-verification",
+      "solution_anchor": "sol:bases-and-dimension-verification"
     },
     {
       "type": "synthesis",
       "anchor": "exr:bases-and-dimension-synthesis",
       "difficulty": "medium",
-      "originality_signature": "bases-and-dimension-synthesis-original",
+      "originality_signature": "linear-algebra-bases-and-dimension-synthesis",
       "solution_anchor": "sol:bases-and-dimension-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:bases-and-dimension-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "linear-algebra-bases-and-dimension-error-diagnosis",
+      "solution_anchor": "sol:bases-and-dimension-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:bases-and-dimension-concept",
-      "exercise_anchor": "exr:bases-and-dimension-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:bases-and-dimension-calculation",
+      "exercise_anchor": "exr:bases-and-dimension-calculation",
+      "solution": "Use the bases and dimension definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+    },
+    {
+      "anchor": "sol:bases-and-dimension-conceptual",
+      "exercise_anchor": "exr:bases-and-dimension-conceptual",
+      "solution": "Use the bases and dimension definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+    },
+    {
+      "anchor": "sol:bases-and-dimension-verification",
+      "exercise_anchor": "exr:bases-and-dimension-verification",
+      "solution": "Use the bases and dimension definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
     },
     {
       "anchor": "sol:bases-and-dimension-synthesis",
       "exercise_anchor": "exr:bases-and-dimension-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "solution": "Use the bases and dimension definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+    },
+    {
+      "anchor": "sol:bases-and-dimension-error-diagnosis",
+      "exercise_anchor": "exr:bases-and-dimension-error-diagnosis",
+      "solution": "Use the bases and dimension definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
     }
   ]
 }

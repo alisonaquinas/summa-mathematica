@@ -1,14 +1,14 @@
 [
   {
-    "id": "ex:linear-algebra-synthesis-check",
-    "problem": "Check a constructed linear-algebra-synthesis response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:linear-algebra-synthesis-route-problem",
+    "problem": "A prompt asks whether `b` can be built from columns of `A`. What is the route?",
+    "setup": "Use the chapter definitions before computing.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Identify the relevant object and representation.",
+      "Carry out the computation while preserving the stated invariant.",
+      "Interpret the result in the original problem."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "Treat it as span membership and solve `Ax=b`.",
+    "check": "The verification uses the defining equation or subspace condition.\n[!example] Operator Route {#ex:linear-algebra-synthesis-operator-route}\n**Problem.** A prompt asks for long-term powers of a matrix. What is the route?\n\n**Setup.** Use the chapter definitions before computing.\n\n**Steps.**\n\n1. Identify the relevant object and representation.\n2. Carry out the computation while preserving the stated invariant.\n3. Interpret the result in the original problem.\n\n**Answer.** Look for eigenvalues and diagonalization, then use `A^k=PD^kP^{-1}` when valid.\n\n**Check.** The verification uses the defining equation or subspace condition."
   }
 ]

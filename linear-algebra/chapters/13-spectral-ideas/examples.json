@@ -1,14 +1,14 @@
 [
   {
-    "id": "ex:spectral-ideas-check",
-    "problem": "Check a constructed spectral-ideas response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:spectral-ideas-symmetric-eigenvectors",
+    "problem": "For a symmetric matrix with eigenvalues `1` and `4`, what can be said about eigenvectors from the two eigenspaces?",
+    "setup": "Use the chapter definitions before computing.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Identify the relevant object and representation.",
+      "Carry out the computation while preserving the stated invariant.",
+      "Interpret the result in the original problem."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "They are orthogonal when chosen from distinct eigenspaces.",
+    "check": "The verification uses the defining equation or subspace condition.\n[!example] Quadratic Form {#ex:spectral-ideas-quadratic-form}\n**Problem.** Interpret diagonal form `3u^2+5v^2`.\n\n**Setup.** Use the chapter definitions before computing.\n\n**Steps.**\n\n1. Identify the relevant object and representation.\n2. Carry out the computation while preserving the stated invariant.\n3. Interpret the result in the original problem.\n\n**Answer.** In eigenvector coordinates, the quadratic form stretches squared coordinates by weights `3` and `5`.\n\n**Check.** The verification uses the defining equation or subspace condition."
   }
 ]

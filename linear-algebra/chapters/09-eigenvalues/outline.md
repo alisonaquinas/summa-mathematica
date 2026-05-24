@@ -1,13 +1,24 @@
-# Outline
+# Eigenvalues
 
-## Anchors
+## Aim
 
-- `def:linear-algebra-eigenvalues`
-- `thm:linear-algebra-eigenvalues-test`
+Teach eigenvalues as part of a replacement-ready linear algebra
+sequence, with definitions, examples, theorem-level reasoning, exercises, and
+verification checks.
 
-## Sections
+## Sequence
 
-1. Question and objections.
-2. Definition.
-3. Test theorem.
-4. Replies and exercises.
+- eigenvalue equation
+- eigenvector
+- eigenspace
+- characteristic polynomial
+- nonzero condition
+- worked examples
+- common failure mode
+- practice and verification directions
+
+## Transfer Checks
+
+- The learner can name the object and representation.
+- The learner can perform a routine computation.
+- The learner can explain the invariant and verify the answer.

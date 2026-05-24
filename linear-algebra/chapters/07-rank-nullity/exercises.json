@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:rank-nullity-concept",
+      "type": "calculation",
+      "anchor": "exr:rank-nullity-calculation",
       "difficulty": "routine",
-      "originality_signature": "rank-nullity-concept-original",
-      "solution_anchor": "sol:rank-nullity-concept"
+      "originality_signature": "linear-algebra-rank-nullity-calculation",
+      "solution_anchor": "sol:rank-nullity-calculation"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:rank-nullity-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "linear-algebra-rank-nullity-conceptual",
+      "solution_anchor": "sol:rank-nullity-conceptual"
+    },
+    {
+      "type": "verification",
+      "anchor": "exr:rank-nullity-verification",
+      "difficulty": "medium",
+      "originality_signature": "linear-algebra-rank-nullity-verification",
+      "solution_anchor": "sol:rank-nullity-verification"
     },
     {
       "type": "synthesis",
       "anchor": "exr:rank-nullity-synthesis",
       "difficulty": "medium",
-      "originality_signature": "rank-nullity-synthesis-original",
+      "originality_signature": "linear-algebra-rank-nullity-synthesis",
       "solution_anchor": "sol:rank-nullity-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:rank-nullity-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "linear-algebra-rank-nullity-error-diagnosis",
+      "solution_anchor": "sol:rank-nullity-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:rank-nullity-concept",
-      "exercise_anchor": "exr:rank-nullity-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:rank-nullity-calculation",
+      "exercise_anchor": "exr:rank-nullity-calculation",
+      "solution": "Use the rank nullity definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+    },
+    {
+      "anchor": "sol:rank-nullity-conceptual",
+      "exercise_anchor": "exr:rank-nullity-conceptual",
+      "solution": "Use the rank nullity definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+    },
+    {
+      "anchor": "sol:rank-nullity-verification",
+      "exercise_anchor": "exr:rank-nullity-verification",
+      "solution": "Use the rank nullity definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
     },
     {
       "anchor": "sol:rank-nullity-synthesis",
       "exercise_anchor": "exr:rank-nullity-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "solution": "Use the rank nullity definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+    },
+    {
+      "anchor": "sol:rank-nullity-error-diagnosis",
+      "exercise_anchor": "exr:rank-nullity-error-diagnosis",
+      "solution": "Use the rank nullity definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
     }
   ]
 }

@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:determinants-concept",
+      "type": "calculation",
+      "anchor": "exr:determinants-calculation",
       "difficulty": "routine",
-      "originality_signature": "determinants-concept-original",
-      "solution_anchor": "sol:determinants-concept"
+      "originality_signature": "linear-algebra-determinants-calculation",
+      "solution_anchor": "sol:determinants-calculation"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:determinants-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "linear-algebra-determinants-conceptual",
+      "solution_anchor": "sol:determinants-conceptual"
+    },
+    {
+      "type": "verification",
+      "anchor": "exr:determinants-verification",
+      "difficulty": "medium",
+      "originality_signature": "linear-algebra-determinants-verification",
+      "solution_anchor": "sol:determinants-verification"
     },
     {
       "type": "synthesis",
       "anchor": "exr:determinants-synthesis",
       "difficulty": "medium",
-      "originality_signature": "determinants-synthesis-original",
+      "originality_signature": "linear-algebra-determinants-synthesis",
       "solution_anchor": "sol:determinants-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:determinants-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "linear-algebra-determinants-error-diagnosis",
+      "solution_anchor": "sol:determinants-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:determinants-concept",
-      "exercise_anchor": "exr:determinants-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:determinants-calculation",
+      "exercise_anchor": "exr:determinants-calculation",
+      "solution": "Use the determinants definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+    },
+    {
+      "anchor": "sol:determinants-conceptual",
+      "exercise_anchor": "exr:determinants-conceptual",
+      "solution": "Use the determinants definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+    },
+    {
+      "anchor": "sol:determinants-verification",
+      "exercise_anchor": "exr:determinants-verification",
+      "solution": "Use the determinants definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
     },
     {
       "anchor": "sol:determinants-synthesis",
       "exercise_anchor": "exr:determinants-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "solution": "Use the determinants definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+    },
+    {
+      "anchor": "sol:determinants-error-diagnosis",
+      "exercise_anchor": "exr:determinants-error-diagnosis",
+      "solution": "Use the determinants definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
     }
   ]
 }

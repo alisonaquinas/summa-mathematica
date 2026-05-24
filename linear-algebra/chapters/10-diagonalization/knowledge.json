@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:linear-algebra-diagonalization",
-      "term": "Diagonalization"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:linear-algebra-diagonalization-test",
-      "term": "Diagonalization Test"
+      "deps": [
+        "def:linear-algebra-diagonalization"
+      ]
     }
   ],
   "exports": [

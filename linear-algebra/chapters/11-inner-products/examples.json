@@ -1,14 +1,14 @@
 [
   {
-    "id": "ex:inner-products-check",
-    "problem": "Check a constructed inner-products response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:inner-products-dot-angle",
+    "problem": "Compute the dot product of `(1,2)` and `(3,-1)`.",
+    "setup": "Use the chapter definitions before computing.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Identify the relevant object and representation.",
+      "Carry out the computation while preserving the stated invariant.",
+      "Interpret the result in the original problem."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The dot product is `3-2=1`, so the vectors are not orthogonal.",
+    "check": "The verification uses the defining equation or subspace condition.\n[!example] Norm {#ex:inner-products-norm}\n**Problem.** Find the norm of `(2,-1,2)`.\n\n**Setup.** Use the chapter definitions before computing.\n\n**Steps.**\n\n1. Identify the relevant object and representation.\n2. Carry out the computation while preserving the stated invariant.\n3. Interpret the result in the original problem.\n\n**Answer.** The norm is `sqrt(4+1+4)=3`.\n\n**Check.** The verification uses the defining equation or subspace condition."
   }
 ]

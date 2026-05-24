@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:linear-algebra-subspaces",
-      "term": "Subspaces"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:linear-algebra-subspaces-test",
-      "term": "Subspaces Test"
+      "deps": [
+        "def:linear-algebra-subspaces"
+      ]
     }
   ],
   "exports": [

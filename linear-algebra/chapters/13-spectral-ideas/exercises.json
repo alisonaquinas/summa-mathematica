@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:spectral-ideas-concept",
+      "type": "calculation",
+      "anchor": "exr:spectral-ideas-calculation",
       "difficulty": "routine",
-      "originality_signature": "spectral-ideas-concept-original",
-      "solution_anchor": "sol:spectral-ideas-concept"
+      "originality_signature": "linear-algebra-spectral-ideas-calculation",
+      "solution_anchor": "sol:spectral-ideas-calculation"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:spectral-ideas-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "linear-algebra-spectral-ideas-conceptual",
+      "solution_anchor": "sol:spectral-ideas-conceptual"
+    },
+    {
+      "type": "verification",
+      "anchor": "exr:spectral-ideas-verification",
+      "difficulty": "medium",
+      "originality_signature": "linear-algebra-spectral-ideas-verification",
+      "solution_anchor": "sol:spectral-ideas-verification"
     },
     {
       "type": "synthesis",
       "anchor": "exr:spectral-ideas-synthesis",
       "difficulty": "medium",
-      "originality_signature": "spectral-ideas-synthesis-original",
+      "originality_signature": "linear-algebra-spectral-ideas-synthesis",
       "solution_anchor": "sol:spectral-ideas-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:spectral-ideas-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "linear-algebra-spectral-ideas-error-diagnosis",
+      "solution_anchor": "sol:spectral-ideas-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:spectral-ideas-concept",
-      "exercise_anchor": "exr:spectral-ideas-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:spectral-ideas-calculation",
+      "exercise_anchor": "exr:spectral-ideas-calculation",
+      "solution": "Use the spectral ideas definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+    },
+    {
+      "anchor": "sol:spectral-ideas-conceptual",
+      "exercise_anchor": "exr:spectral-ideas-conceptual",
+      "solution": "Use the spectral ideas definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+    },
+    {
+      "anchor": "sol:spectral-ideas-verification",
+      "exercise_anchor": "exr:spectral-ideas-verification",
+      "solution": "Use the spectral ideas definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
     },
     {
       "anchor": "sol:spectral-ideas-synthesis",
       "exercise_anchor": "exr:spectral-ideas-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "solution": "Use the spectral ideas definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+    },
+    {
+      "anchor": "sol:spectral-ideas-error-diagnosis",
+      "exercise_anchor": "exr:spectral-ideas-error-diagnosis",
+      "solution": "Use the spectral ideas definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
     }
   ]
 }

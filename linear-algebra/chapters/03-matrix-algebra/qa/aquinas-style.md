@@ -2,13 +2,13 @@
 
 score: 18/20
 
-- question form: present; chapter opens with a focused "How should..." question.
-- objections: two serious objections are included, one about scalar-law transfer and one about rote multiplication.
-- contrary section: present; establishes size control and noncommutativity before the main answer.
-- main answer: definitions, examples, and tests answer the question through matrix size, operations, composition, identities, inverses, and laws.
-- replies: replies directly address scalar-law overreach and row-by-column memorization.
-- logical flow: size conditions precede operations; operations precede laws; inverse use follows product and identity definitions.
-- voice: impersonal and restrained.
-- term control: size, column, product, identity, inverse, composition, and commutativity are used consistently.
-
-Revision note: Replaced generic scaffold with topic-specific matrix algebra content, examples, exercises, source-map evidence, and generated sidecars.
+- question form: explicit opening question.
+- objections: calculation-only, notation-only, and interpretation-optional
+  objections are addressed.
+- contrary: concise principle about object, representation, invariant, and
+  verification.
+- main answer: definition precedes theorem and examples.
+- replies: replies match all objections.
+- logical flow: concepts build toward computation and verification.
+- voice: impersonal mathematical exposition.
+- term control: matrix size, conformable product, identity, inverse are distinguished.

@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:linear-algebra-rank-nullity",
-      "term": "Rank Nullity"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:linear-algebra-rank-nullity-test",
-      "term": "Rank Nullity Test"
+      "deps": [
+        "def:linear-algebra-rank-nullity"
+      ]
     }
   ],
   "exports": [

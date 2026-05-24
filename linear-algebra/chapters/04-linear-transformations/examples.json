@@ -1,14 +1,14 @@
 [
   {
-    "id": "ex:linear-transformations-check",
-    "problem": "Check a constructed linear-transformations response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:linear-transformations-standard-matrix",
+    "problem": "Find the matrix for `T(x,y)=(x+2y,3y)`.",
+    "setup": "Use the chapter definitions before computing.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Identify the relevant object and representation.",
+      "Carry out the computation while preserving the stated invariant.",
+      "Interpret the result in the original problem."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "`T(e_1)=(1,0)` and `T(e_2)=(2,3)`, so `A=[[1,2],[0,3]]`.",
+    "check": "The verification uses the defining equation or subspace condition.\n[!example] Kernel Check {#ex:linear-transformations-kernel-check}\n**Problem.** Find the kernel of `T(x,y)=(x+y,0)`.\n\n**Setup.** Use the chapter definitions before computing.\n\n**Steps.**\n\n1. Identify the relevant object and representation.\n2. Carry out the computation while preserving the stated invariant.\n3. Interpret the result in the original problem.\n\n**Answer.** Solve `x+y=0`; the kernel is `{(t,-t): t in R}`.\n\n**Check.** The verification uses the defining equation or subspace condition."
   }
 ]

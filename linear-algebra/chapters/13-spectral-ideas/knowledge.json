@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:linear-algebra-spectral-ideas",
-      "term": "Spectral Ideas"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:linear-algebra-spectral-ideas-test",
-      "term": "Spectral Ideas Test"
+      "deps": [
+        "def:linear-algebra-spectral-ideas"
+      ]
     }
   ],
   "exports": [

@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:linear-algebra-bases-and-dimension",
-      "term": "Bases And Dimension"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:linear-algebra-bases-and-dimension-test",
-      "term": "Bases And Dimension Test"
+      "deps": [
+        "def:linear-algebra-bases-and-dimension"
+      ]
     }
   ],
   "exports": [

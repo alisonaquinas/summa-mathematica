@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:linear-algebra-vectors-and-linear-combinations",
-      "term": "Vectors And Linear Combinations"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:linear-algebra-vectors-and-linear-combinations-test",
-      "term": "Vectors And Linear Combinations Test"
+      "deps": [
+        "def:linear-algebra-vectors-and-linear-combinations"
+      ]
     }
   ],
   "exports": [

@@ -1,14 +1,14 @@
 [
   {
-    "id": "ex:vectors-and-linear-combinations-check",
-    "problem": "Check a constructed vectors-and-linear-combinations response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:vectors-and-linear-combinations-span-membership",
+    "problem": "Decide whether `(5,7)` lies in the span of `(1,1)` and `(2,3)`.",
+    "setup": "Use the chapter definitions before computing.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Identify the relevant object and representation.",
+      "Carry out the computation while preserving the stated invariant.",
+      "Interpret the result in the original problem."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "Solve `a(1,1)+b(2,3)=(5,7)`. The equations are `a+2b=5` and `a+3b=7`; subtracting gives `b=2`, then `a=1`. The vector is in the span.",
+    "check": "The verification uses the defining equation or subspace condition.\n[!example] Line Span {#ex:vectors-and-linear-combinations-line-span}\n**Problem.** Describe the span of `(2,-1)` in `R^2`.\n\n**Setup.** Use the chapter definitions before computing.\n\n**Steps.**\n\n1. Identify the relevant object and representation.\n2. Carry out the computation while preserving the stated invariant.\n3. Interpret the result in the original problem.\n\n**Answer.** All combinations have form `t(2,-1)=(2t,-t)`, so the span is the line through the origin in that direction.\n\n**Check.** The verification uses the defining equation or subspace condition."
   }
 ]

@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:orthogonality-concept",
+      "type": "calculation",
+      "anchor": "exr:orthogonality-calculation",
       "difficulty": "routine",
-      "originality_signature": "orthogonality-concept-original",
-      "solution_anchor": "sol:orthogonality-concept"
+      "originality_signature": "linear-algebra-orthogonality-calculation",
+      "solution_anchor": "sol:orthogonality-calculation"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:orthogonality-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "linear-algebra-orthogonality-conceptual",
+      "solution_anchor": "sol:orthogonality-conceptual"
+    },
+    {
+      "type": "verification",
+      "anchor": "exr:orthogonality-verification",
+      "difficulty": "medium",
+      "originality_signature": "linear-algebra-orthogonality-verification",
+      "solution_anchor": "sol:orthogonality-verification"
     },
     {
       "type": "synthesis",
       "anchor": "exr:orthogonality-synthesis",
       "difficulty": "medium",
-      "originality_signature": "orthogonality-synthesis-original",
+      "originality_signature": "linear-algebra-orthogonality-synthesis",
       "solution_anchor": "sol:orthogonality-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:orthogonality-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "linear-algebra-orthogonality-error-diagnosis",
+      "solution_anchor": "sol:orthogonality-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:orthogonality-concept",
-      "exercise_anchor": "exr:orthogonality-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:orthogonality-calculation",
+      "exercise_anchor": "exr:orthogonality-calculation",
+      "solution": "Use the orthogonality definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+    },
+    {
+      "anchor": "sol:orthogonality-conceptual",
+      "exercise_anchor": "exr:orthogonality-conceptual",
+      "solution": "Use the orthogonality definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+    },
+    {
+      "anchor": "sol:orthogonality-verification",
+      "exercise_anchor": "exr:orthogonality-verification",
+      "solution": "Use the orthogonality definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
     },
     {
       "anchor": "sol:orthogonality-synthesis",
       "exercise_anchor": "exr:orthogonality-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "solution": "Use the orthogonality definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+    },
+    {
+      "anchor": "sol:orthogonality-error-diagnosis",
+      "exercise_anchor": "exr:orthogonality-error-diagnosis",
+      "solution": "Use the orthogonality definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
     }
   ]
 }

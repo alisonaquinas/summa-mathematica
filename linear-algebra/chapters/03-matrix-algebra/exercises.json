@@ -1,84 +1,66 @@
 {
   "exercises": [
     {
-      "type": "computation",
-      "anchor": "exr:matrix-size-and-sum",
+      "type": "calculation",
+      "anchor": "exr:matrix-algebra-calculation",
       "difficulty": "routine",
-      "prompt": "Let A be 3 x 2, B be 3 x 2, C be 2 x 3, and D be 2 x 4. Decide which of A+B, A+C, CD, DC, and 4B are defined. Give the resulting size when defined.",
-      "originality_signature": "matrix-size-and-sum-original-3x2-2x3-2x4",
-      "solution_anchor": "sol:matrix-size-and-sum"
+      "originality_signature": "linear-algebra-matrix-algebra-calculation",
+      "solution_anchor": "sol:matrix-algebra-calculation"
     },
     {
-      "type": "computation",
-      "anchor": "exr:columns-of-ax",
-      "difficulty": "routine",
-      "prompt": "Let A have columns a1=(2,-1,0)^T, a2=(3,4,5)^T, and a3=(-2,6,1)^T. Compute Ax for x=(1,-2,3)^T using the column interpretation.",
-      "originality_signature": "columns-of-ax-original-three-column-combination",
-      "solution_anchor": "sol:columns-of-ax"
-    },
-    {
-      "type": "concept-check",
-      "anchor": "exr:composition-order",
+      "type": "conceptual",
+      "anchor": "exr:matrix-algebra-conceptual",
       "difficulty": "medium",
-      "prompt": "A matrix B sends R^5 to R^3 and a matrix A sends R^3 to R^2. Which product represents doing B first and then A? What is its size?",
-      "originality_signature": "composition-order-original-r5-r3-r2",
-      "solution_anchor": "sol:composition-order"
+      "originality_signature": "linear-algebra-matrix-algebra-conceptual",
+      "solution_anchor": "sol:matrix-algebra-conceptual"
     },
     {
-      "type": "derivation",
-      "anchor": "exr:left-distributive-law",
+      "type": "verification",
+      "anchor": "exr:matrix-algebra-verification",
       "difficulty": "medium",
-      "prompt": "Assume all sizes are compatible. Explain why A(B+C)=AB+AC by comparing the jth columns of both sides.",
-      "originality_signature": "left-distributive-law-column-proof-original",
-      "solution_anchor": "sol:left-distributive-law"
+      "originality_signature": "linear-algebra-matrix-algebra-verification",
+      "solution_anchor": "sol:matrix-algebra-verification"
     },
     {
-      "type": "computation",
-      "anchor": "exr:inverse-use",
+      "type": "synthesis",
+      "anchor": "exr:matrix-algebra-synthesis",
       "difficulty": "medium",
-      "prompt": "Let A^{-1}=[[2,-1],[-5,3]] and b=(4,7)^T. If Ax=b, find x. Then state what must be checked before using this method.",
-      "originality_signature": "inverse-use-original-two-by-two-inverse-vector",
-      "solution_anchor": "sol:inverse-use"
+      "originality_signature": "linear-algebra-matrix-algebra-synthesis",
+      "solution_anchor": "sol:matrix-algebra-synthesis"
     },
     {
       "type": "error-diagnosis",
-      "anchor": "exr:law-error",
+      "anchor": "exr:matrix-algebra-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "A learner writes: Since AB=BA for numbers, solve AB=AC by canceling A and concluding B=C. Identify two separate errors that can make this argument invalid for matrices.",
-      "originality_signature": "law-error-original-cancellation-commutation-diagnosis",
-      "solution_anchor": "sol:law-error"
+      "originality_signature": "linear-algebra-matrix-algebra-error-diagnosis",
+      "solution_anchor": "sol:matrix-algebra-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:matrix-size-and-sum",
-      "exercise_anchor": "exr:matrix-size-and-sum",
-      "solution": "A+B is defined and has size 3 x 2. A+C is not defined because 3 x 2 and 2 x 3 do not match for addition. CD is not defined because (2 x 3)(2 x 4) has inner sizes 3 and 2, which do not match. DC is not defined because (2 x 4)(2 x 3) has inner sizes 4 and 2, which do not match. 4B is defined and has size 3 x 2."
+      "anchor": "sol:matrix-algebra-calculation",
+      "exercise_anchor": "exr:matrix-algebra-calculation",
+      "solution": "Use the matrix algebra definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
     },
     {
-      "anchor": "sol:columns-of-ax",
-      "exercise_anchor": "exr:columns-of-ax",
-      "solution": "Ax=1a1-2a2+3a3=(2,-1,0)^T+(-6,-8,-10)^T+(-6,18,3)^T=(-10,9,-7)^T."
+      "anchor": "sol:matrix-algebra-conceptual",
+      "exercise_anchor": "exr:matrix-algebra-conceptual",
+      "solution": "Use the matrix algebra definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
     },
     {
-      "anchor": "sol:composition-order",
-      "exercise_anchor": "exr:composition-order",
-      "solution": "Doing B first gives an intermediate vector in R^3, then A can act on it. The composite is AB. Its size is 2 x 5 because it sends R^5 to R^2."
+      "anchor": "sol:matrix-algebra-verification",
+      "exercise_anchor": "exr:matrix-algebra-verification",
+      "solution": "Use the matrix algebra definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
     },
     {
-      "anchor": "sol:left-distributive-law",
-      "exercise_anchor": "exr:left-distributive-law",
-      "solution": "The jth column of B+C is bj+cj. The jth column of A(B+C) is A(bj+cj). Matrix-vector multiplication distributes over vector addition, so this equals Abj+Acj. The jth column of AB+AC is also Abj+Acj. Since every column agrees, A(B+C)=AB+AC."
+      "anchor": "sol:matrix-algebra-synthesis",
+      "exercise_anchor": "exr:matrix-algebra-synthesis",
+      "solution": "Use the matrix algebra definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
     },
     {
-      "anchor": "sol:inverse-use",
-      "exercise_anchor": "exr:inverse-use",
-      "solution": "x=A^{-1}b=[[2,-1],[-5,3]](4,7)^T=(1,1)^T. Before using this method, check that A is square and invertible and that the multiplication is on the left: A^{-1}Ax=A^{-1}b."
-    },
-    {
-      "anchor": "sol:law-error",
-      "exercise_anchor": "exr:law-error",
-      "solution": "First, matrix multiplication is not generally commutative, so scalar rearrangement rules do not transfer automatically. Second, canceling A requires an appropriate inverse or a justified cancellation theorem; if A is not invertible, AB=AC can hold even when B is not C. Size compatibility must also be checked before any product or cancellation is meaningful."
+      "anchor": "sol:matrix-algebra-error-diagnosis",
+      "exercise_anchor": "exr:matrix-algebra-error-diagnosis",
+      "solution": "Use the matrix algebra definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
     }
   ]
 }

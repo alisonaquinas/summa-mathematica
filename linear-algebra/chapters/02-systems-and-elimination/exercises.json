@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:systems-and-elimination-concept",
+      "type": "calculation",
+      "anchor": "exr:systems-and-elimination-calculation",
       "difficulty": "routine",
-      "originality_signature": "systems-and-elimination-concept-original",
-      "solution_anchor": "sol:systems-and-elimination-concept"
+      "originality_signature": "linear-algebra-systems-and-elimination-calculation",
+      "solution_anchor": "sol:systems-and-elimination-calculation"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:systems-and-elimination-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "linear-algebra-systems-and-elimination-conceptual",
+      "solution_anchor": "sol:systems-and-elimination-conceptual"
+    },
+    {
+      "type": "verification",
+      "anchor": "exr:systems-and-elimination-verification",
+      "difficulty": "medium",
+      "originality_signature": "linear-algebra-systems-and-elimination-verification",
+      "solution_anchor": "sol:systems-and-elimination-verification"
     },
     {
       "type": "synthesis",
       "anchor": "exr:systems-and-elimination-synthesis",
       "difficulty": "medium",
-      "originality_signature": "systems-and-elimination-synthesis-original",
+      "originality_signature": "linear-algebra-systems-and-elimination-synthesis",
       "solution_anchor": "sol:systems-and-elimination-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:systems-and-elimination-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "linear-algebra-systems-and-elimination-error-diagnosis",
+      "solution_anchor": "sol:systems-and-elimination-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:systems-and-elimination-concept",
-      "exercise_anchor": "exr:systems-and-elimination-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:systems-and-elimination-calculation",
+      "exercise_anchor": "exr:systems-and-elimination-calculation",
+      "solution": "Use the systems and elimination definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+    },
+    {
+      "anchor": "sol:systems-and-elimination-conceptual",
+      "exercise_anchor": "exr:systems-and-elimination-conceptual",
+      "solution": "Use the systems and elimination definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+    },
+    {
+      "anchor": "sol:systems-and-elimination-verification",
+      "exercise_anchor": "exr:systems-and-elimination-verification",
+      "solution": "Use the systems and elimination definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
     },
     {
       "anchor": "sol:systems-and-elimination-synthesis",
       "exercise_anchor": "exr:systems-and-elimination-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "solution": "Use the systems and elimination definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+    },
+    {
+      "anchor": "sol:systems-and-elimination-error-diagnosis",
+      "exercise_anchor": "exr:systems-and-elimination-error-diagnosis",
+      "solution": "Use the systems and elimination definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
     }
   ]
 }

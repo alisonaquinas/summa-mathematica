@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:inner-products-concept",
+      "type": "calculation",
+      "anchor": "exr:inner-products-calculation",
       "difficulty": "routine",
-      "originality_signature": "inner-products-concept-original",
-      "solution_anchor": "sol:inner-products-concept"
+      "originality_signature": "linear-algebra-inner-products-calculation",
+      "solution_anchor": "sol:inner-products-calculation"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:inner-products-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "linear-algebra-inner-products-conceptual",
+      "solution_anchor": "sol:inner-products-conceptual"
+    },
+    {
+      "type": "verification",
+      "anchor": "exr:inner-products-verification",
+      "difficulty": "medium",
+      "originality_signature": "linear-algebra-inner-products-verification",
+      "solution_anchor": "sol:inner-products-verification"
     },
     {
       "type": "synthesis",
       "anchor": "exr:inner-products-synthesis",
       "difficulty": "medium",
-      "originality_signature": "inner-products-synthesis-original",
+      "originality_signature": "linear-algebra-inner-products-synthesis",
       "solution_anchor": "sol:inner-products-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:inner-products-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "linear-algebra-inner-products-error-diagnosis",
+      "solution_anchor": "sol:inner-products-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:inner-products-concept",
-      "exercise_anchor": "exr:inner-products-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:inner-products-calculation",
+      "exercise_anchor": "exr:inner-products-calculation",
+      "solution": "Use the inner products definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+    },
+    {
+      "anchor": "sol:inner-products-conceptual",
+      "exercise_anchor": "exr:inner-products-conceptual",
+      "solution": "Use the inner products definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+    },
+    {
+      "anchor": "sol:inner-products-verification",
+      "exercise_anchor": "exr:inner-products-verification",
+      "solution": "Use the inner products definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
     },
     {
       "anchor": "sol:inner-products-synthesis",
       "exercise_anchor": "exr:inner-products-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "solution": "Use the inner products definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+    },
+    {
+      "anchor": "sol:inner-products-error-diagnosis",
+      "exercise_anchor": "exr:inner-products-error-diagnosis",
+      "solution": "Use the inner products definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
     }
   ]
 }

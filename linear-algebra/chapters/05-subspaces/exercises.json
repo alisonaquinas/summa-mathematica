@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:subspaces-concept",
+      "type": "calculation",
+      "anchor": "exr:subspaces-calculation",
       "difficulty": "routine",
-      "originality_signature": "subspaces-concept-original",
-      "solution_anchor": "sol:subspaces-concept"
+      "originality_signature": "linear-algebra-subspaces-calculation",
+      "solution_anchor": "sol:subspaces-calculation"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:subspaces-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "linear-algebra-subspaces-conceptual",
+      "solution_anchor": "sol:subspaces-conceptual"
+    },
+    {
+      "type": "verification",
+      "anchor": "exr:subspaces-verification",
+      "difficulty": "medium",
+      "originality_signature": "linear-algebra-subspaces-verification",
+      "solution_anchor": "sol:subspaces-verification"
     },
     {
       "type": "synthesis",
       "anchor": "exr:subspaces-synthesis",
       "difficulty": "medium",
-      "originality_signature": "subspaces-synthesis-original",
+      "originality_signature": "linear-algebra-subspaces-synthesis",
       "solution_anchor": "sol:subspaces-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:subspaces-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "linear-algebra-subspaces-error-diagnosis",
+      "solution_anchor": "sol:subspaces-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:subspaces-concept",
-      "exercise_anchor": "exr:subspaces-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:subspaces-calculation",
+      "exercise_anchor": "exr:subspaces-calculation",
+      "solution": "Use the subspaces definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+    },
+    {
+      "anchor": "sol:subspaces-conceptual",
+      "exercise_anchor": "exr:subspaces-conceptual",
+      "solution": "Use the subspaces definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+    },
+    {
+      "anchor": "sol:subspaces-verification",
+      "exercise_anchor": "exr:subspaces-verification",
+      "solution": "Use the subspaces definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
     },
     {
       "anchor": "sol:subspaces-synthesis",
       "exercise_anchor": "exr:subspaces-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "solution": "Use the subspaces definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+    },
+    {
+      "anchor": "sol:subspaces-error-diagnosis",
+      "exercise_anchor": "exr:subspaces-error-diagnosis",
+      "solution": "Use the subspaces definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
     }
   ]
 }

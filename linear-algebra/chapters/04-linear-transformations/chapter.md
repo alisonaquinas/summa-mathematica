@@ -3,7 +3,10 @@ title: Linear Transformations
 status: tested
 sources:
   - linear-algebra-repo-derived §4
-kg_deps: []
+kg_deps:
+  def:linear-algebra-linear-transformations: []
+  thm:linear-algebra-linear-transformations-test:
+    - def:linear-algebra-linear-transformations
 exports:
   - def:linear-algebra-linear-transformations
   - thm:linear-algebra-linear-transformations-test
@@ -13,101 +16,96 @@ exports:
 
 ## Question
 
-How should a learner use linear transformations in Linear Algebra without relying on
-memorized patterns?
-
-## Learning Targets
-
-- Identify the mathematical object controlled by linear transformations.
-- State the operation or method that is allowed in this chapter.
-- Check a proposed answer against the original condition, not against memory.
-- Explain one common failure mode and how to avoid it.
-
-## Prerequisites
-
-This chapter assumes the earlier book prerequisites and the preceding chapters
-in this volume. The immediate dependency is conceptual: the learner must know
-what counts as a valid object before applying a method to it.
+What makes a function between vector spaces linear?
 
 ## Objections
 
-One objection says that linear transformations is mainly a list of techniques, so a
-definition-first treatment slows the learner down. Another objection says that
-worked examples are enough because the student can imitate the visible steps.
+One objection says that this topic is only a calculation procedure. Another
+says that examples are enough because the notation announces the method. A
+third says that geometric interpretation is optional once row or matrix
+calculation works.
 
 ## On The Contrary
 
-A procedure is reliable only when the object, allowed move, and verification
-test are all visible.
+Linear algebra calculations are reliable only when the object, representation,
+invariant, and verification test are all explicit.
 
 ## Main Answer
 
-> [!def] Linear Transformations Anchor {#def:linear-algebra-linear-transformations}
-> Linear Algebra studies vectors, subspaces, matrices, and linear maps. This chapter places linear transformations
-> inside that setting and identifies what can be changed, compared, estimated,
-> or proved without changing the claim being made.
+> [!def] Linear Transformations {#def:linear-algebra-linear-transformations}
+> A linear transformation is a function `T` between vector spaces satisfying `T(u+v)=T(u)+T(v)` and `T(cv)=cT(v)`.
 
-The useful habit is to separate four pieces.
+Linearity means that the transformation respects linear combinations. Once the images of basis vectors are known, the transformation is known on every vector.
 
-| Piece | What to ask in this chapter |
-|-------|-----------------------------|
-| Object | Which object in the chapter is actually under discussion? |
-| Allowed move | How may we translate between coordinates, equations, transformations, and invariant subspaces? |
-| Invariant | What stays true while the representation changes? |
-| Test | How do we check linearity, dimensions, rank-nullity, or direct substitution into the matrix equation? |
+For a map `T:R^n -> R^m`, the standard matrix has columns `T(e_1),...,T(e_n)`. Then `T(x)=Ax`.
 
-For linear transformations, the learner should first name the object and then choose the
-method. This order matters because the same visible symbol can have different
-roles in different contexts: it may be data, a variable, a function, a map, a
-space, a graph, an operator, or a statement. The method is justified only after
-that role is fixed.
+The kernel is the set of vectors sent to zero. The image is the set of outputs actually reached. These two subspaces measure collapse and reach.
 
-### Working Method
+### Load-Bearing Concepts
 
-1. Restate the task in the vocabulary of Linear Algebra.
-2. Identify the object and the condition it must satisfy.
-3. Apply the chapter method: translate between coordinates, equations, transformations, and invariant subspaces.
-4. Record the invariant or hypothesis that makes the move legitimate.
-5. Check the result: check linearity, dimensions, rank-nullity, or direct substitution into the matrix equation.
-
-> [!example] Original worked check {#ex:linear-transformations-check}
-> **Problem.** Use linear transformations in a small constructed case.
-> **Setup.** A matrix with columns v1 and v2 sends coordinate vector (a,b) to av1 + bv2.
-> **Steps.**
-> 1. Name the object.
-> 2. State the allowed move.
-> 3. Carry out the move without dropping hypotheses.
-> 4. Check the result against the original condition.
-> **Answer.** The response is acceptable only when the object, move, invariant,
-> and check are all explicit.
-> **Check.** The verification uses the chapter condition rather than copied
-> wording from a source.
+- linearity
+- standard matrix
+- kernel
+- image
+- composition
 
 > [!thm] Linear Transformations Test {#thm:linear-algebra-linear-transformations-test}
-> A solution using linear transformations is complete when it states the object, names
-> the allowed move, preserves the relevant invariant, and verifies the result
-> by the chapter test.
+> A map `T:R^n -> R^m` is linear exactly when there is an `m x n` matrix `A` such that `T(x)=Ax` for every `x`.
 > [!proof]
-> Naming the object fixes the type of claim. Naming the move gives the rule
-> being used. Preserving the invariant prevents a disguised change of problem.
-> The final check shows that the proposed answer satisfies the original
-> condition and not merely a similar-looking exercise.
+> If `T` is linear, write `x=x_1e_1+...+x_ne_n`; then `T(x)=x_1T(e_1)+...+x_nT(e_n)`, which is multiplication by the matrix with those image columns. Matrix multiplication is linear in the input.
+
+> [!example] Standard Matrix {#ex:linear-transformations-standard-matrix}
+> **Problem.** Find the matrix for `T(x,y)=(x+2y,3y)`.
+>
+> **Setup.** Use the chapter definitions before computing.
+>
+> **Steps.**
+>
+> 1. Identify the relevant object and representation.
+> 2. Carry out the computation while preserving the stated invariant.
+> 3. Interpret the result in the original problem.
+>
+> **Answer.** `T(e_1)=(1,0)` and `T(e_2)=(2,3)`, so `A=[[1,2],[0,3]]`.
+>
+> **Check.** The verification uses the defining equation or subspace condition.
+> [!example] Kernel Check {#ex:linear-transformations-kernel-check}
+> **Problem.** Find the kernel of `T(x,y)=(x+y,0)`.
+>
+> **Setup.** Use the chapter definitions before computing.
+>
+> **Steps.**
+>
+> 1. Identify the relevant object and representation.
+> 2. Carry out the computation while preserving the stated invariant.
+> 3. Interpret the result in the original problem.
+>
+> **Answer.** Solve `x+y=0`; the kernel is `{(t,-t): t in R}`.
+>
+> **Check.** The verification uses the defining equation or subspace condition.
+
+## Working Method
+
+1. Name the object: vector, system, matrix, subspace, or linear map.
+2. Choose the representation: coordinates, augmented matrix, basis, or operator equation.
+3. Apply only operations that preserve the object or its solution set.
+4. Record the invariant: span, kernel, image, dimension, determinant, eigenvalue, or inner product.
+5. Verify the answer in the original notation.
 
 ## Common Failure Mode
 
-The most common failure here is confusing a vector with its coordinates in a chosen basis. The repair is to write the
-object and the test before doing any calculation, proof step, or algorithmic
-transformation.
+The common mistake is checking only one example of additivity. The repair is to verify both linearity laws symbolically or produce a counterexample.
 
 ## Practice Directions
 
-- Give one routine example where the chapter method applies directly.
-- Give one near-miss where a hypothesis fails.
-- Explain why the verification test detects the failure.
-- Create a new exercise by changing the object while keeping the same method.
+- Compute one routine example using the chapter method.
+- Explain the invariant that the computation preserves.
+- Give one near-miss where a hypothesis or dimension check fails.
+- Verify the final answer by substitution, closure, dimension count, or the
+  defining equation.
 
 ## Replies
 
-To the first objection: procedures are included, but they are organized by the
-object and invariant they act on. To the second: examples help after the
-definition is stable; without the definition, imitation has no reliable target.
+To the first objection: procedures are present, but they are organized by the
+object they preserve. To the second: notation suggests a method only after the
+object is known. To the third: geometric and structural interpretation are the
+tests that keep the calculation attached to the original problem.

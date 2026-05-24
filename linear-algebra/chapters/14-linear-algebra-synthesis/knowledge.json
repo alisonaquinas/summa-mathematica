@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:linear-algebra-linear-algebra-synthesis",
-      "term": "Linear Algebra Synthesis"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:linear-algebra-linear-algebra-synthesis-test",
-      "term": "Linear Algebra Synthesis Test"
+      "deps": [
+        "def:linear-algebra-linear-algebra-synthesis"
+      ]
     }
   ],
   "exports": [

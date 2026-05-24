@@ -1,14 +1,14 @@
 [
   {
-    "id": "ex:determinants-check",
-    "problem": "Check a constructed determinants response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:determinants-det-2x2",
+    "problem": "Compute the determinant of `[[3,2],[5,4]]`.",
+    "setup": "Use the chapter definitions before computing.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Identify the relevant object and representation.",
+      "Carry out the computation while preserving the stated invariant.",
+      "Interpret the result in the original problem."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "`3*4-2*5=12-10=2`, so the matrix is invertible.",
+    "check": "The verification uses the defining equation or subspace condition.\n[!example] Area Scale {#ex:determinants-area-scale}\n**Problem.** A linear map has determinant `-6`. What does this say geometrically?\n\n**Setup.** Use the chapter definitions before computing.\n\n**Steps.**\n\n1. Identify the relevant object and representation.\n2. Carry out the computation while preserving the stated invariant.\n3. Interpret the result in the original problem.\n\n**Answer.** It scales area by `6` and reverses orientation.\n\n**Check.** The verification uses the defining equation or subspace condition."
   }
 ]

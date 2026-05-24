@@ -3,7 +3,10 @@ title: Bases And Dimension
 status: tested
 sources:
   - linear-algebra-repo-derived §6
-kg_deps: []
+kg_deps:
+  def:linear-algebra-bases-and-dimension: []
+  thm:linear-algebra-bases-and-dimension-test:
+    - def:linear-algebra-bases-and-dimension
 exports:
   - def:linear-algebra-bases-and-dimension
   - thm:linear-algebra-bases-and-dimension-test
@@ -13,101 +16,96 @@ exports:
 
 ## Question
 
-How should a learner use bases and dimension in Linear Algebra without relying on
-memorized patterns?
-
-## Learning Targets
-
-- Identify the mathematical object controlled by bases and dimension.
-- State the operation or method that is allowed in this chapter.
-- Check a proposed answer against the original condition, not against memory.
-- Explain one common failure mode and how to avoid it.
-
-## Prerequisites
-
-This chapter assumes the earlier book prerequisites and the preceding chapters
-in this volume. The immediate dependency is conceptual: the learner must know
-what counts as a valid object before applying a method to it.
+When does a list of vectors give unique coordinates?
 
 ## Objections
 
-One objection says that bases and dimension is mainly a list of techniques, so a
-definition-first treatment slows the learner down. Another objection says that
-worked examples are enough because the student can imitate the visible steps.
+One objection says that this topic is only a calculation procedure. Another
+says that examples are enough because the notation announces the method. A
+third says that geometric interpretation is optional once row or matrix
+calculation works.
 
 ## On The Contrary
 
-A procedure is reliable only when the object, allowed move, and verification
-test are all visible.
+Linear algebra calculations are reliable only when the object, representation,
+invariant, and verification test are all explicit.
 
 ## Main Answer
 
-> [!def] Bases And Dimension Anchor {#def:linear-algebra-bases-and-dimension}
-> Linear Algebra studies vectors, subspaces, matrices, and linear maps. This chapter places bases and dimension
-> inside that setting and identifies what can be changed, compared, estimated,
-> or proved without changing the claim being made.
+> [!def] Bases And Dimension {#def:linear-algebra-bases-and-dimension}
+> A basis is a linearly independent spanning list, and dimension is the number of vectors in any basis of the space.
 
-The useful habit is to separate four pieces.
+Spanning guarantees existence of a representation. Linear independence guarantees uniqueness. A basis supplies both.
 
-| Piece | What to ask in this chapter |
-|-------|-----------------------------|
-| Object | Which object in the chapter is actually under discussion? |
-| Allowed move | How may we translate between coordinates, equations, transformations, and invariant subspaces? |
-| Invariant | What stays true while the representation changes? |
-| Test | How do we check linearity, dimensions, rank-nullity, or direct substitution into the matrix equation? |
+A dependence relation is a nontrivial linear combination equal to zero. If one vector can be built from the others, the list has redundant information.
 
-For bases and dimension, the learner should first name the object and then choose the
-method. This order matters because the same visible symbol can have different
-roles in different contexts: it may be data, a variable, a function, a map, a
-space, a graph, an operator, or a statement. The method is justified only after
-that role is fixed.
+Dimension counts degrees of freedom, not the number of coordinates written in a particular ambient space. A plane through the origin in `R^3` has dimension two.
 
-### Working Method
+### Load-Bearing Concepts
 
-1. Restate the task in the vocabulary of Linear Algebra.
-2. Identify the object and the condition it must satisfy.
-3. Apply the chapter method: translate between coordinates, equations, transformations, and invariant subspaces.
-4. Record the invariant or hypothesis that makes the move legitimate.
-5. Check the result: check linearity, dimensions, rank-nullity, or direct substitution into the matrix equation.
-
-> [!example] Original worked check {#ex:bases-and-dimension-check}
-> **Problem.** Use bases and dimension in a small constructed case.
-> **Setup.** A matrix with columns v1 and v2 sends coordinate vector (a,b) to av1 + bv2.
-> **Steps.**
-> 1. Name the object.
-> 2. State the allowed move.
-> 3. Carry out the move without dropping hypotheses.
-> 4. Check the result against the original condition.
-> **Answer.** The response is acceptable only when the object, move, invariant,
-> and check are all explicit.
-> **Check.** The verification uses the chapter condition rather than copied
-> wording from a source.
+- linear independence
+- spanning
+- basis
+- coordinates
+- dimension
 
 > [!thm] Bases And Dimension Test {#thm:linear-algebra-bases-and-dimension-test}
-> A solution using bases and dimension is complete when it states the object, names
-> the allowed move, preserves the relevant invariant, and verifies the result
-> by the chapter test.
+> In a finite-dimensional vector space, every basis has the same number of vectors.
 > [!proof]
-> Naming the object fixes the type of claim. Naming the move gives the rule
-> being used. Preserving the invariant prevents a disguised change of problem.
-> The final check shows that the proposed answer satisfies the original
-> condition and not merely a similar-looking exercise.
+> The exchange idea says an independent list cannot be longer than a spanning list. Applying this in both directions to two bases forces their lengths to be equal.
+
+> [!example] Basis R2 {#ex:bases-and-dimension-basis-r2}
+> **Problem.** Check whether `(1,1)` and `(1,-1)` form a basis of `R^2`.
+>
+> **Setup.** Use the chapter definitions before computing.
+>
+> **Steps.**
+>
+> 1. Identify the relevant object and representation.
+> 2. Carry out the computation while preserving the stated invariant.
+> 3. Interpret the result in the original problem.
+>
+> **Answer.** They are not scalar multiples, so they are independent in `R^2`; two independent vectors in `R^2` form a basis.
+>
+> **Check.** The verification uses the defining equation or subspace condition.
+> [!example] Coordinate Vector {#ex:bases-and-dimension-coordinate-vector}
+> **Problem.** Write `(5,1)` in the basis `b_1=(1,1)`, `b_2=(1,-1)`.
+>
+> **Setup.** Use the chapter definitions before computing.
+>
+> **Steps.**
+>
+> 1. Identify the relevant object and representation.
+> 2. Carry out the computation while preserving the stated invariant.
+> 3. Interpret the result in the original problem.
+>
+> **Answer.** Solve `c_1+c_2=5`, `c_1-c_2=1`; get `c_1=3`, `c_2=2`.
+>
+> **Check.** The verification uses the defining equation or subspace condition.
+
+## Working Method
+
+1. Name the object: vector, system, matrix, subspace, or linear map.
+2. Choose the representation: coordinates, augmented matrix, basis, or operator equation.
+3. Apply only operations that preserve the object or its solution set.
+4. Record the invariant: span, kernel, image, dimension, determinant, eigenvalue, or inner product.
+5. Verify the answer in the original notation.
 
 ## Common Failure Mode
 
-The most common failure here is confusing a vector with its coordinates in a chosen basis. The repair is to write the
-object and the test before doing any calculation, proof step, or algorithmic
-transformation.
+The common mistake is proving only spanning or only independence. The repair is to name which half of the basis condition has been established.
 
 ## Practice Directions
 
-- Give one routine example where the chapter method applies directly.
-- Give one near-miss where a hypothesis fails.
-- Explain why the verification test detects the failure.
-- Create a new exercise by changing the object while keeping the same method.
+- Compute one routine example using the chapter method.
+- Explain the invariant that the computation preserves.
+- Give one near-miss where a hypothesis or dimension check fails.
+- Verify the final answer by substitution, closure, dimension count, or the
+  defining equation.
 
 ## Replies
 
-To the first objection: procedures are included, but they are organized by the
-object and invariant they act on. To the second: examples help after the
-definition is stable; without the definition, imitation has no reliable target.
+To the first objection: procedures are present, but they are organized by the
+object they preserve. To the second: notation suggests a method only after the
+object is known. To the third: geometric and structural interpretation are the
+tests that keep the calculation attached to the original problem.

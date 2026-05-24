@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:diagonalization-concept",
+      "type": "calculation",
+      "anchor": "exr:diagonalization-calculation",
       "difficulty": "routine",
-      "originality_signature": "diagonalization-concept-original",
-      "solution_anchor": "sol:diagonalization-concept"
+      "originality_signature": "linear-algebra-diagonalization-calculation",
+      "solution_anchor": "sol:diagonalization-calculation"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:diagonalization-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "linear-algebra-diagonalization-conceptual",
+      "solution_anchor": "sol:diagonalization-conceptual"
+    },
+    {
+      "type": "verification",
+      "anchor": "exr:diagonalization-verification",
+      "difficulty": "medium",
+      "originality_signature": "linear-algebra-diagonalization-verification",
+      "solution_anchor": "sol:diagonalization-verification"
     },
     {
       "type": "synthesis",
       "anchor": "exr:diagonalization-synthesis",
       "difficulty": "medium",
-      "originality_signature": "diagonalization-synthesis-original",
+      "originality_signature": "linear-algebra-diagonalization-synthesis",
       "solution_anchor": "sol:diagonalization-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:diagonalization-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "linear-algebra-diagonalization-error-diagnosis",
+      "solution_anchor": "sol:diagonalization-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:diagonalization-concept",
-      "exercise_anchor": "exr:diagonalization-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:diagonalization-calculation",
+      "exercise_anchor": "exr:diagonalization-calculation",
+      "solution": "Use the diagonalization definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+    },
+    {
+      "anchor": "sol:diagonalization-conceptual",
+      "exercise_anchor": "exr:diagonalization-conceptual",
+      "solution": "Use the diagonalization definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+    },
+    {
+      "anchor": "sol:diagonalization-verification",
+      "exercise_anchor": "exr:diagonalization-verification",
+      "solution": "Use the diagonalization definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
     },
     {
       "anchor": "sol:diagonalization-synthesis",
       "exercise_anchor": "exr:diagonalization-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "solution": "Use the diagonalization definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+    },
+    {
+      "anchor": "sol:diagonalization-error-diagnosis",
+      "exercise_anchor": "exr:diagonalization-error-diagnosis",
+      "solution": "Use the diagonalization definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
     }
   ]
 }

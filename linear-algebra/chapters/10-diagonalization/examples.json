@@ -1,14 +1,14 @@
 [
   {
-    "id": "ex:diagonalization-check",
-    "problem": "Check a constructed diagonalization response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:diagonalization-diagonalize-diagonal",
+    "problem": "Diagonalize `A=diag(4,-1)`.",
+    "setup": "Use the chapter definitions before computing.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Identify the relevant object and representation.",
+      "Carry out the computation while preserving the stated invariant.",
+      "Interpret the result in the original problem."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "Use `P=I` and `D=A`; the standard basis is already an eigenbasis.",
+    "check": "The verification uses the defining equation or subspace condition.\n[!example] Not Enough Eigenvectors {#ex:diagonalization-not-enough-eigenvectors}\n**Problem.** Why can a repeated eigenvalue fail to diagonalize?\n\n**Setup.** Use the chapter definitions before computing.\n\n**Steps.**\n\n1. Identify the relevant object and representation.\n2. Carry out the computation while preserving the stated invariant.\n3. Interpret the result in the original problem.\n\n**Answer.** The algebraic count may be two while the eigenspace has dimension one, so no eigenbasis exists.\n\n**Check.** The verification uses the defining equation or subspace condition."
   }
 ]

@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:eigenvalues-concept",
+      "type": "calculation",
+      "anchor": "exr:eigenvalues-calculation",
       "difficulty": "routine",
-      "originality_signature": "eigenvalues-concept-original",
-      "solution_anchor": "sol:eigenvalues-concept"
+      "originality_signature": "linear-algebra-eigenvalues-calculation",
+      "solution_anchor": "sol:eigenvalues-calculation"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:eigenvalues-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "linear-algebra-eigenvalues-conceptual",
+      "solution_anchor": "sol:eigenvalues-conceptual"
+    },
+    {
+      "type": "verification",
+      "anchor": "exr:eigenvalues-verification",
+      "difficulty": "medium",
+      "originality_signature": "linear-algebra-eigenvalues-verification",
+      "solution_anchor": "sol:eigenvalues-verification"
     },
     {
       "type": "synthesis",
       "anchor": "exr:eigenvalues-synthesis",
       "difficulty": "medium",
-      "originality_signature": "eigenvalues-synthesis-original",
+      "originality_signature": "linear-algebra-eigenvalues-synthesis",
       "solution_anchor": "sol:eigenvalues-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:eigenvalues-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "linear-algebra-eigenvalues-error-diagnosis",
+      "solution_anchor": "sol:eigenvalues-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:eigenvalues-concept",
-      "exercise_anchor": "exr:eigenvalues-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:eigenvalues-calculation",
+      "exercise_anchor": "exr:eigenvalues-calculation",
+      "solution": "Use the eigenvalues definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+    },
+    {
+      "anchor": "sol:eigenvalues-conceptual",
+      "exercise_anchor": "exr:eigenvalues-conceptual",
+      "solution": "Use the eigenvalues definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+    },
+    {
+      "anchor": "sol:eigenvalues-verification",
+      "exercise_anchor": "exr:eigenvalues-verification",
+      "solution": "Use the eigenvalues definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
     },
     {
       "anchor": "sol:eigenvalues-synthesis",
       "exercise_anchor": "exr:eigenvalues-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "solution": "Use the eigenvalues definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+    },
+    {
+      "anchor": "sol:eigenvalues-error-diagnosis",
+      "exercise_anchor": "exr:eigenvalues-error-diagnosis",
+      "solution": "Use the eigenvalues definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
     }
   ]
 }

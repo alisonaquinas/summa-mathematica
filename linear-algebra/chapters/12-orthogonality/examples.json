@@ -1,14 +1,14 @@
 [
   {
-    "id": "ex:orthogonality-check",
-    "problem": "Check a constructed orthogonality response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:orthogonality-line-projection",
+    "problem": "Project `(3,1)` onto the line spanned by `(1,1)`.",
+    "setup": "Use the chapter definitions before computing.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Identify the relevant object and representation.",
+      "Carry out the computation while preserving the stated invariant.",
+      "Interpret the result in the original problem."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The coefficient is `(4)/(2)=2`, so the projection is `(2,2)`.",
+    "check": "The verification uses the defining equation or subspace condition.\n[!example] Orthogonal Error {#ex:orthogonality-orthogonal-error}\n**Problem.** Check the error from the previous projection.\n\n**Setup.** Use the chapter definitions before computing.\n\n**Steps.**\n\n1. Identify the relevant object and representation.\n2. Carry out the computation while preserving the stated invariant.\n3. Interpret the result in the original problem.\n\n**Answer.** `(3,1)-(2,2)=(1,-1)`, and `(1,-1) dot (1,1)=0`.\n\n**Check.** The verification uses the defining equation or subspace condition."
   }
 ]

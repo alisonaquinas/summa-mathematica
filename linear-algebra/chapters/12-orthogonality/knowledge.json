@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:linear-algebra-orthogonality",
-      "term": "Orthogonality"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:linear-algebra-orthogonality-test",
-      "term": "Orthogonality Test"
+      "deps": [
+        "def:linear-algebra-orthogonality"
+      ]
     }
   ],
   "exports": [

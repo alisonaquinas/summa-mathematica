@@ -1,14 +1,14 @@
 [
   {
-    "id": "ex:eigenvalues-check",
-    "problem": "Check a constructed eigenvalues response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:eigenvalues-diagonal-eigenvalues",
+    "problem": "Find the eigenvalues of `diag(2,5)`.",
+    "setup": "Use the chapter definitions before computing.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Identify the relevant object and representation.",
+      "Carry out the computation while preserving the stated invariant.",
+      "Interpret the result in the original problem."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The coordinate axes are preserved and scaled by `2` and `5`; the eigenvalues are `2` and `5`.",
+    "check": "The verification uses the defining equation or subspace condition.\n[!example] Eigenspace {#ex:eigenvalues-eigenspace}\n**Problem.** For `A=[[2,0],[0,3]]`, find the eigenspace for `2`.\n\n**Setup.** Use the chapter definitions before computing.\n\n**Steps.**\n\n1. Identify the relevant object and representation.\n2. Carry out the computation while preserving the stated invariant.\n3. Interpret the result in the original problem.\n\n**Answer.** Solve `(A-2I)v=0`, giving vectors `(t,0)` with `t != 0` for eigenvectors and the whole x-axis as eigenspace.\n\n**Check.** The verification uses the defining equation or subspace condition."
   }
 ]

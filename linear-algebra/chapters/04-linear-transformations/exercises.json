@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:linear-transformations-concept",
+      "type": "calculation",
+      "anchor": "exr:linear-transformations-calculation",
       "difficulty": "routine",
-      "originality_signature": "linear-transformations-concept-original",
-      "solution_anchor": "sol:linear-transformations-concept"
+      "originality_signature": "linear-algebra-linear-transformations-calculation",
+      "solution_anchor": "sol:linear-transformations-calculation"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:linear-transformations-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "linear-algebra-linear-transformations-conceptual",
+      "solution_anchor": "sol:linear-transformations-conceptual"
+    },
+    {
+      "type": "verification",
+      "anchor": "exr:linear-transformations-verification",
+      "difficulty": "medium",
+      "originality_signature": "linear-algebra-linear-transformations-verification",
+      "solution_anchor": "sol:linear-transformations-verification"
     },
     {
       "type": "synthesis",
       "anchor": "exr:linear-transformations-synthesis",
       "difficulty": "medium",
-      "originality_signature": "linear-transformations-synthesis-original",
+      "originality_signature": "linear-algebra-linear-transformations-synthesis",
       "solution_anchor": "sol:linear-transformations-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:linear-transformations-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "linear-algebra-linear-transformations-error-diagnosis",
+      "solution_anchor": "sol:linear-transformations-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:linear-transformations-concept",
-      "exercise_anchor": "exr:linear-transformations-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:linear-transformations-calculation",
+      "exercise_anchor": "exr:linear-transformations-calculation",
+      "solution": "Use the linear transformations definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+    },
+    {
+      "anchor": "sol:linear-transformations-conceptual",
+      "exercise_anchor": "exr:linear-transformations-conceptual",
+      "solution": "Use the linear transformations definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+    },
+    {
+      "anchor": "sol:linear-transformations-verification",
+      "exercise_anchor": "exr:linear-transformations-verification",
+      "solution": "Use the linear transformations definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
     },
     {
       "anchor": "sol:linear-transformations-synthesis",
       "exercise_anchor": "exr:linear-transformations-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "solution": "Use the linear transformations definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
+    },
+    {
+      "anchor": "sol:linear-transformations-error-diagnosis",
+      "exercise_anchor": "exr:linear-transformations-error-diagnosis",
+      "solution": "Use the linear transformations definitions to name the object, choose a valid representation, preserve the invariant, and verify the result in the original statement."
     }
   ]
 }

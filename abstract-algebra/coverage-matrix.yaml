@@ -237,13 +237,22 @@ topics:
   - 11-field-extensions#thm:abstract-algebra-field-extensions-test
 - id: topic-galois-correspondence
   source: abstract-algebra-repo-derived
-  source_note: Repo-derived source records the teaching intent for Galois Correspondence.
+  source_note: Repo-derived source remains the repository-owned source role. Real-source verification maps base-fixing automorphism groups, fixed fields, finite Galois extensions as separable plus normal, the finite-Galois automorphism count, the Fundamental Theorem of Galois Theory, subgroup/intermediate-field inclusion reversal, normal-subgroup quotients, quadratic and biquadratic correspondences, cyclotomic practice, and non-Galois misuse warnings to Judson Ch. 23.1-23.3, Dummit-Foote Part IV Ch. 14.1-14.5, and Pinter Ch. 31-33.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
+  - 12-galois-correspondence#def:galois-automorphism-group
+  - 12-galois-correspondence#def:fixed-field
+  - 12-galois-correspondence#def:galois-extension
+  - 12-galois-correspondence#thm:galois-order-degree
+  - 12-galois-correspondence#thm:fundamental-theorem-galois-theory
+  - 12-galois-correspondence#prop:normal-subgroups-intermediate-galois
   - 12-galois-correspondence#def:abstract-algebra-galois-correspondence
   - 12-galois-correspondence#thm:abstract-algebra-galois-correspondence-test
+  - 12-galois-correspondence#ex:quadratic-correspondence
+  - 12-galois-correspondence#ex:biquadratic-correspondence
+  - 12-galois-correspondence#ex:non-galois-cubic-warning
 - id: topic-categories
   source: abstract-algebra-repo-derived
   source_note: Repo-derived source records the teaching intent for Categories.

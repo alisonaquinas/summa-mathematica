@@ -1,12 +1,12 @@
 # Aquinas Style Scorecard
 
-score: 16/20
+score: 18/20
 
-- question form: present
-- objections: two learner objections are included
-- contrary section: present
-- main answer: definition and test answer the question
-- replies: replies address both objections
-- logical flow: object, operation, verification
-- voice: impersonal and restrained
-- term control: core terms are stable
+- question form: present; asks whether correspondence is a table trick or a theorem about fixed fields.
+- objections: two substantive learner objections are included.
+- contrary section: finite Galois hypotheses and automorphism count are stated before use.
+- main answer: distinction-led answer covers automorphism groups, fixed fields, Galois extensions, FTGT, inclusion reversal, and normal subgroups.
+- replies: replies address subgroup-lattice reduction and degree-count misuse.
+- logical flow: base field, automorphism group, fixed field, hypotheses, theorem, examples, exercises.
+- voice: impersonal and restrained.
+- term control: finite Galois, fixed field, subgroup, intermediate field, normal subgroup, and quotient group are used consistently.

@@ -2,18 +2,76 @@
   "chapter": "12-galois-correspondence",
   "definitions": [
     {
+      "id": "def:galois-automorphism-group",
+      "deps": [
+        "11-field-extensions#def:field-extension",
+        "03-homomorphisms#def:isomorphism-automorphism"
+      ]
+    },
+    {
+      "id": "def:fixed-field",
+      "deps": [
+        "def:galois-automorphism-group"
+      ]
+    },
+    {
+      "id": "def:galois-extension",
+      "deps": [
+        "11-field-extensions#def:separable-extension",
+        "11-field-extensions#def:normal-extension"
+      ]
+    },
+    {
       "id": "def:abstract-algebra-galois-correspondence",
-      "term": "Galois Correspondence"
+      "deps": [
+        "def:galois-automorphism-group",
+        "def:fixed-field",
+        "thm:fundamental-theorem-galois-theory"
+      ]
     }
   ],
   "theorems": [
     {
+      "id": "thm:galois-order-degree",
+      "deps": [
+        "def:galois-extension",
+        "def:galois-automorphism-group"
+      ]
+    },
+    {
+      "id": "thm:fundamental-theorem-galois-theory",
+      "deps": [
+        "def:galois-extension",
+        "def:fixed-field",
+        "thm:galois-order-degree"
+      ]
+    },
+    {
+      "id": "prop:normal-subgroups-intermediate-galois",
+      "deps": [
+        "thm:fundamental-theorem-galois-theory"
+      ]
+    },
+    {
       "id": "thm:abstract-algebra-galois-correspondence-test",
-      "term": "Galois Correspondence Test"
+      "deps": [
+        "def:galois-extension",
+        "thm:fundamental-theorem-galois-theory",
+        "prop:normal-subgroups-intermediate-galois"
+      ]
     }
   ],
   "exports": [
+    "def:galois-automorphism-group",
+    "def:fixed-field",
+    "def:galois-extension",
+    "thm:galois-order-degree",
+    "thm:fundamental-theorem-galois-theory",
+    "prop:normal-subgroups-intermediate-galois",
     "def:abstract-algebra-galois-correspondence",
-    "thm:abstract-algebra-galois-correspondence-test"
+    "thm:abstract-algebra-galois-correspondence-test",
+    "ex:quadratic-correspondence",
+    "ex:biquadratic-correspondence",
+    "ex:non-galois-cubic-warning"
   ]
 }

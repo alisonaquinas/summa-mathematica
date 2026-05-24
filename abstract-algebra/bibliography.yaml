@@ -9,7 +9,7 @@ judson-aata:
   source_role: boundary-check
   rights_class: restricted-reference
   access_date: '2026-05-22'
-  note: Open-access undergraduate abstract algebra source; source notes map Ch. 3-5 and Ch. 11 to groups, cyclic groups, permutation groups, and matrix/symmetry examples, Ch. 16-18 to rings, ideals, polynomials, integral domains, characteristic, and fields of fractions, Ch. 21-22 to field extensions and finite fields, and Ch. 20 to vector-space pacing used as a module-specialization boundary check. Classified as restricted-reference here because no normalized source text companion is present for originality checking.
+  note: Open-access undergraduate abstract algebra source; source notes map Ch. 3-5 and Ch. 11 to groups, cyclic groups, permutation groups, and matrix/symmetry examples, Ch. 16-18 to rings, ideals, polynomials, integral domains, characteristic, and fields of fractions, Ch. 21-22 to field extensions and finite fields, Ch. 23 to field automorphisms, Galois groups, the Fundamental Theorem, and first applications, and Ch. 20 to vector-space pacing used as a module-specialization boundary check. Classified as restricted-reference here because no normalized source text companion is present for originality checking.
 dummit-foote-abstract-algebra:
   title: Abstract Algebra
   author: David S. Dummit and Richard M. Foote
@@ -21,7 +21,7 @@ dummit-foote-abstract-algebra:
   source_role: boundary-check
   rights_class: restricted-reference
   access_date: '2026-05-22'
-  note: Used only to verify standard group definitions, Part II ring definitions, ideals, fields, quotient rings, polynomial rings, Euclidean domains, irreducibility criteria, Part III module definitions, submodules, quotients, homomorphisms, exact sequences, tensor products, PID-structure-theorem hypotheses, and Part IV first field-extension constructions.
+  note: Used only to verify standard group definitions, Part II ring definitions, ideals, fields, quotient rings, polynomial rings, Euclidean domains, irreducibility criteria, Part III module definitions, submodules, quotients, homomorphisms, exact sequences, tensor products, PID-structure-theorem hypotheses, Part IV first field-extension constructions, and Part IV Ch. 14 Galois extensions, automorphism groups, the Fundamental Theorem, and normal-subgroup correspondence.
 pinter-book-of-abstract-algebra:
   title: A Book of Abstract Algebra
   author: Charles C. Pinter
@@ -34,7 +34,7 @@ pinter-book-of-abstract-algebra:
   source_role: pedagogy-check
   rights_class: restricted-reference
   access_date: '2026-05-22'
-  note: Used only to verify first-course pacing for Ch. 3-11 group, cyclic, and permutation topics, Ch. 17-27 ring, integral-domain, field, factoring, and polynomial-ring topics, and Ch. 28 vector-space specialization relevant to modules.
+  note: Used only to verify first-course pacing for Ch. 3-11 group, cyclic, and permutation topics, Ch. 17-27 ring, integral-domain, field, factoring, and polynomial-ring topics, Ch. 28 vector-space specialization relevant to modules, and Ch. 31-33 Galois-theory entry pacing, automorphism groups, correspondence, and radical-solvability context.
 abstract-algebra-repo-derived:
   title: Abstract Algebra Repo-Derived Source Notes
   author: Summa Mathematica maintainers

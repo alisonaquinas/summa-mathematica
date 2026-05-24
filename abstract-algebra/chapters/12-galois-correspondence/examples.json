@@ -1,14 +1,41 @@
 [
   {
-    "id": "ex:galois-correspondence-check",
-    "problem": "Check a constructed galois-correspondence response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:quadratic-correspondence",
+    "problem": "Find the Galois correspondence for\n$L=\\mathbb{Q}(\\sqrt{5})$ over $K=\\mathbb{Q}$.",
+    "setup": "The polynomial $x^2-5$ is irreducible over $\\mathbb{Q}$ and\nsplits in $L$. Characteristic $0$ gives separability, so $L/K$ is finite\nGalois [cite: judson-aata Ch. 23.1].",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "The nonidentity automorphism is $\\tau(\\sqrt{5})=-\\sqrt{5}$.",
+      "Hence $G=\\{1,\\tau\\}$ and $|G|=2=[L:K]$ because $L/K$ is finite Galois.",
+      "The subgroup $\\{1\\}$ fixes all of $L$.",
+      "The subgroup $G$ fixes exactly $\\mathbb{Q}$."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The correspondence is\n$$\n\\{1\\}\\longleftrightarrow L,\\qquad\nG\\longleftrightarrow \\mathbb{Q}.\n$$",
+    "check": "The larger subgroup $G$ gives the smaller field $\\mathbb{Q}$,\nso the inclusion direction is reversed."
+  },
+  {
+    "id": "ex:biquadratic-correspondence",
+    "problem": "Find all intermediate fields of\n$L=\\mathbb{Q}(\\sqrt{2},\\sqrt{3})$ over $\\mathbb{Q}$ by subgroup fixed\nfields.",
+    "setup": "The field $L$ is the splitting field of\n$(x^2-2)(x^2-3)$ over $\\mathbb{Q}$. It is finite, normal, and separable, so\nthe Fundamental Theorem applies [cite: dummit-foote-abstract-algebra Part IV Ch. 14.2].",
+    "steps": [
+      "Let $\\sigma_2$ flip $\\sqrt{2}$ and fix $\\sqrt{3}$; let $\\sigma_3$ fix $\\sqrt{2}$ and flip $\\sqrt{3}$.",
+      "Then $G=\\{1,\\sigma_2,\\sigma_3,\\sigma_2\\sigma_3\\}\\cong C_2\\times C_2$.",
+      "The subgroup $\\langle\\sigma_2\\rangle$ fixes $\\mathbb{Q}(\\sqrt{3})$.",
+      "The subgroup $\\langle\\sigma_3\\rangle$ fixes $\\mathbb{Q}(\\sqrt{2})$.",
+      "The subgroup $\\langle\\sigma_2\\sigma_3\\rangle$ fixes $\\mathbb{Q}(\\sqrt{6})$."
+    ],
+    "answer": "$$\n\\begin{array}{c|c}\nH & L^H\\\\ \\hline\n\\{1\\} & \\mathbb{Q}(\\sqrt{2},\\sqrt{3})\\\\\n\\langle\\sigma_2\\rangle & \\mathbb{Q}(\\sqrt{3})\\\\\n\\langle\\sigma_3\\rangle & \\mathbb{Q}(\\sqrt{2})\\\\\n\\langle\\sigma_2\\sigma_3\\rangle & \\mathbb{Q}(\\sqrt{6})\\\\\nG & \\mathbb{Q}\n\\end{array}\n$$",
+    "check": "Each order-$2$ subgroup gives a degree-$2$ fixed field because\n$[L:L^H]=|H|=2$. Since $G$ is abelian, every subgroup is normal, so each\nintermediate field is Galois over $\\mathbb{Q}$."
+  },
+  {
+    "id": "ex:non-galois-cubic-warning",
+    "problem": "Explain why the Fundamental Theorem cannot be applied directly\nto $M=\\mathbb{Q}(\\sqrt[3]{2})$ over $\\mathbb{Q}$.",
+    "setup": "The polynomial $x^3-2$ is irreducible over $\\mathbb{Q}$, so\n$[M:\\mathbb{Q}]=3$. It has two nonreal roots\n$\\omega\\sqrt[3]{2}$ and $\\omega^2\\sqrt[3]{2}$ that do not lie in the real\nfield $M$.",
+    "steps": [
+      "Characteristic $0$ gives separability.",
+      "The extension is not normal because $x^3-2$ has one root in $M$ but does not split in $M$.",
+      "A $\\mathbb{Q}$-automorphism of $M$ must send $\\sqrt[3]{2}$ to a root of $x^3-2$ lying in $M$, so it must fix $\\sqrt[3]{2}$."
+    ],
+    "answer": "$\\operatorname{Aut}_{\\mathbb{Q}}(M)$ is trivial, so its order is\n$1$, not $[M:\\mathbb{Q}]=3$. The finite Galois hypothesis fails.",
+    "check": "The theorem applies instead to the splitting field\n$\\mathbb{Q}(\\sqrt[3]{2},\\omega)$ over $\\mathbb{Q}$, not to the single-root\nfield $M$."
   }
 ]

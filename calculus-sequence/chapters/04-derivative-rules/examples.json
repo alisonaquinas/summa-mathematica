@@ -1,14 +1,54 @@
 [
   {
-    "id": "ex:derivative-rules-check",
-    "problem": "Check a constructed derivative-rules response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:derivative-product-versus-chain",
+    "problem": "Differentiate `A(x)=(x^2+1)sin x` and\n`B(x)=sin(x^2+1)`.",
+    "setup": "The two expressions contain the same pieces, but their top-level\nstructures differ.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "For `A`, identify a product: `f=x^2+1`, `g=sin x`.",
+      "Apply the product rule: `A'=f'g+fg'`.",
+      "For `B`, identify a composition: outer `sin u`, inner `u=x^2+1`.",
+      "Apply the chain rule: `B'=cos(u)u'`."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "`A'(x)=2x sin x+(x^2+1)cos x`, while\n`B'(x)=2x cos(x^2+1)`.",
+    "check": "The answers have different forms because multiplication outside\na sine and addition inside a sine are different structures."
+  },
+  {
+    "id": "ex:derivative-quotient-domain",
+    "problem": "Differentiate `R(x)=(x^2+3)/(x-4)`.",
+    "setup": "The original function is undefined at `x=4`, so the derivative\ncan only be discussed for `x != 4`.",
+    "steps": [
+      "Set `f=x^2+3` and `g=x-4`.",
+      "Compute `f'=2x` and `g'=1`.",
+      "Use `(f/g)'=(f'g-fg')/g^2`.",
+      "Simplify the numerator."
+    ],
+    "answer": "`R'(x)=(x^2-8x-3)/(x-4)^2`, for `x != 4`.",
+    "check": "The denominator restriction remains visible; differentiating did\nnot repair the hole in the original quotient."
+  },
+  {
+    "id": "ex:derivative-chain-stack",
+    "problem": "Differentiate `P(x)=sqrt(1+tan x)`.",
+    "setup": "Rewrite the square root as a power:\n`P(x)=(1+tan x)^(1/2)`.",
+    "steps": [
+      "Outer function: `u^(1/2)`.",
+      "Inner function: `u=1+tan x`.",
+      "Differentiate the outer function: `(1/2)u^(-1/2)`.",
+      "Differentiate the inner function: `sec^2 x`.",
+      "Multiply by the chain rule."
+    ],
+    "answer": "`P'(x)=sec^2 x/(2sqrt(1+tan x))`, at points where the original\nsquare root is defined and the tangent is defined.",
+    "check": "The derivative has a domain condition inherited from both `tan x`\nand `sqrt(1+tan x)`."
+  },
+  {
+    "id": "ex:derivative-implicit-circle",
+    "problem": "For `x^2+y^2=25`, find `dy/dx` at the point `(3,4)`.",
+    "setup": "Treat `y` as a differentiable function of `x` near the point.",
+    "steps": [
+      "Differentiate both sides: `2x+2y dy/dx=0`.",
+      "Solve for `dy/dx`: `dy/dx=-x/y`.",
+      "Substitute `(x,y)=(3,4)`."
+    ],
+    "answer": "The slope is `-3/4`.",
+    "check": "The point satisfies the original equation, and `y=4` is nonzero,\nso solving for `dy/dx` at that point is legitimate."
   }
 ]

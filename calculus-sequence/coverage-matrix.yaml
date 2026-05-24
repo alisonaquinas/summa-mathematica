@@ -47,12 +47,19 @@ topics:
   - 03-derivative-meaning#thm:calculus-sequence-derivative-meaning-test
 - id: topic-derivative-rules
   source: calculus-sequence-repo-derived
-  source_note: Repo-derived source records the teaching intent for Derivative Rules.
+  source_note: Repo-derived source records the teaching intent for derivative rules, including linearity, power, product, quotient, chain, standard function rules, and implicit differentiation.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
-  - 04-derivative-rules#def:calculus-sequence-derivative-rules
+  - 04-derivative-rules#def:calculus-sequence-derivative-rule
+  - 04-derivative-rules#def:calculus-sequence-linearity-rules
+  - 04-derivative-rules#def:calculus-sequence-power-rule
+  - 04-derivative-rules#def:calculus-sequence-product-rule
+  - 04-derivative-rules#def:calculus-sequence-quotient-rule
+  - 04-derivative-rules#def:calculus-sequence-chain-rule
+  - 04-derivative-rules#def:calculus-sequence-standard-function-rules
+  - 04-derivative-rules#def:calculus-sequence-implicit-differentiation
   - 04-derivative-rules#thm:calculus-sequence-derivative-rules-test
 - id: topic-applications-of-derivatives
   source: calculus-sequence-repo-derived

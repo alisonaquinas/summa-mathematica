@@ -1,30 +1,78 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:derivative-rules-concept",
+      "type": "routine",
+      "anchor": "exr:derivative-rules-polynomial",
       "difficulty": "routine",
-      "originality_signature": "derivative-rules-concept-original",
-      "solution_anchor": "sol:derivative-rules-concept"
+      "originality_signature": "derivative-rules-polynomial-7x4-minus-3sqrtx",
+      "solution_anchor": "sol:derivative-rules-polynomial"
+    },
+    {
+      "type": "concept-check",
+      "anchor": "exr:derivative-rules-product-chain-choice",
+      "difficulty": "routine",
+      "originality_signature": "derivative-rules-product-versus-chain-same-pieces",
+      "solution_anchor": "sol:derivative-rules-product-chain-choice"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:derivative-rules-product-proof",
+      "difficulty": "medium",
+      "originality_signature": "derivative-rules-product-proof-added-term",
+      "solution_anchor": "sol:derivative-rules-product-proof"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:derivative-rules-synthesis",
+      "anchor": "exr:derivative-rules-rule-stack",
       "difficulty": "medium",
-      "originality_signature": "derivative-rules-synthesis-original",
-      "solution_anchor": "sol:derivative-rules-synthesis"
+      "originality_signature": "derivative-rules-exp-log-tangent-stack",
+      "solution_anchor": "sol:derivative-rules-rule-stack"
+    },
+    {
+      "type": "implicit",
+      "anchor": "exr:derivative-rules-implicit",
+      "difficulty": "medium",
+      "originality_signature": "derivative-rules-implicit-ellipse-line-slope",
+      "solution_anchor": "sol:derivative-rules-implicit"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:derivative-rules-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "derivative-rules-error-dropped-inner-denominator",
+      "solution_anchor": "sol:derivative-rules-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:derivative-rules-concept",
-      "exercise_anchor": "exr:derivative-rules-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:derivative-rules-polynomial",
+      "exercise_anchor": "exr:derivative-rules-polynomial",
+      "solution": "For f(x)=7x^4-3sqrt(x)+9 on x>0, rewrite sqrt(x)=x^(1/2). Then f'(x)=28x^3-(3/2)x^(-1/2). The constant term contributes 0, and the domain x>0 is retained for the square-root derivative."
     },
     {
-      "anchor": "sol:derivative-rules-synthesis",
-      "exercise_anchor": "exr:derivative-rules-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:derivative-rules-product-chain-choice",
+      "exercise_anchor": "exr:derivative-rules-product-chain-choice",
+      "solution": "For A(x)=(x^3-2)cos x, the top-level operation is product, so A'=3x^2 cos x-(x^3-2)sin x. For B(x)=cos(x^3-2), the top-level operation is composition, so B'=-sin(x^3-2)(3x^2)."
+    },
+    {
+      "anchor": "sol:derivative-rules-product-proof",
+      "exercise_anchor": "exr:derivative-rules-product-proof",
+      "solution": "Start with f(x+h)g(x+h)-f(x)g(x). Add and subtract f(x+h)g(x), then divide by h. The two terms are f(x+h)(g(x+h)-g(x))/h and g(x)(f(x+h)-f(x))/h. Taking h -> 0 gives f(x)g'(x)+g(x)f'(x), using differentiability to get continuity of f."
+    },
+    {
+      "anchor": "sol:derivative-rules-rule-stack",
+      "exercise_anchor": "exr:derivative-rules-rule-stack",
+      "solution": "For Q(x)=e^(3x)ln(2+tan x), use product first. The first factor gives 3e^(3x). The second gives sec^2 x/(2+tan x). Hence Q'=3e^(3x)ln(2+tan x)+e^(3x)sec^2 x/(2+tan x), where tan x is defined and 2+tan x>0."
+    },
+    {
+      "anchor": "sol:derivative-rules-implicit",
+      "exercise_anchor": "exr:derivative-rules-implicit",
+      "solution": "For 4x^2+y^2=20, differentiating gives 8x+2y dy/dx=0, so dy/dx=-4x/y where y != 0. At (2,2), the slope is -4. The point satisfies the equation, and y is nonzero, so solving for dy/dx is legitimate."
+    },
+    {
+      "anchor": "sol:derivative-rules-error-diagnosis",
+      "exercise_anchor": "exr:derivative-rules-error-diagnosis",
+      "solution": "The answer d/dx ln(1+x^2)=1/(1+x^2) is missing the inner derivative. The outer rule gives 1/u and the inner function u=1+x^2 gives u'=2x, so the correct derivative is 2x/(1+x^2). If this term appears inside a product or quotient, the surrounding rule must still be applied to the original top-level structure."
     }
   ]
 }

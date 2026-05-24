@@ -1,30 +1,110 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:proof-and-sets-synthesis-concept",
+      "type": "dependency-map",
+      "anchor": "exr:synthesis-dependency-map",
       "difficulty": "routine",
-      "originality_signature": "proof-and-sets-synthesis-concept-original",
-      "solution_anchor": "sol:proof-and-sets-synthesis-concept"
+      "prompt": "List the prerequisite concepts needed to prove that subset is a partial order on P(S).",
+      "originality_signature": "proof-sets-synthesis-dependency-map-original",
+      "solution_anchor": "sol:synthesis-dependency-map"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:proof-and-sets-synthesis-synthesis",
+      "type": "mixed-proof",
+      "anchor": "exr:synthesis-function-relation",
       "difficulty": "medium",
-      "originality_signature": "proof-and-sets-synthesis-synthesis-original",
-      "solution_anchor": "sol:proof-and-sets-synthesis-synthesis"
+      "prompt": "Let f:X -> Y and define a ~ b when f(a)=f(b). Prove that ~ is an equivalence relation.",
+      "originality_signature": "proof-sets-synthesis-function-relation-original",
+      "solution_anchor": "sol:synthesis-function-relation"
+    },
+    {
+      "type": "counting-cardinality",
+      "anchor": "exr:synthesis-count-classes",
+      "difficulty": "medium",
+      "prompt": "On {1,2,3,4,5,6,7,8}, count the equivalence classes of congruence mod 4.",
+      "originality_signature": "proof-sets-synthesis-count-classes-original",
+      "solution_anchor": "sol:synthesis-count-classes"
+    },
+    {
+      "type": "counterexample",
+      "anchor": "exr:synthesis-counterexample",
+      "difficulty": "medium",
+      "prompt": "Disprove: every symmetric relation on a nonempty set is transitive.",
+      "originality_signature": "proof-sets-synthesis-counterexample-original",
+      "solution_anchor": "sol:synthesis-counterexample"
+    },
+    {
+      "type": "proof-repair",
+      "anchor": "exr:synthesis-repair-surjective",
+      "difficulty": "medium",
+      "prompt": "A proof says f:X -> Y is surjective because f(x) is in Y for every x in X. Identify the error and write the correct first move.",
+      "originality_signature": "proof-sets-synthesis-repair-surjective-original",
+      "solution_anchor": "sol:synthesis-repair-surjective"
+    },
+    {
+      "type": "cardinality-proof",
+      "anchor": "exr:synthesis-cardinality-bijection",
+      "difficulty": "challenge",
+      "prompt": "Prove that {0,1} x N has the same cardinality as N by giving a bijection.",
+      "originality_signature": "proof-sets-synthesis-cardinality-bijection-original",
+      "solution_anchor": "sol:synthesis-cardinality-bijection"
+    },
+    {
+      "type": "multi-step-proof",
+      "anchor": "exr:synthesis-image-union",
+      "difficulty": "challenge",
+      "prompt": "For f:X -> Y and A,B subsets of X, prove f[A union B] = f[A] union f[B].",
+      "originality_signature": "proof-sets-synthesis-image-union-original",
+      "solution_anchor": "sol:synthesis-image-union"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:synthesis-bad-counterexample",
+      "difficulty": "medium",
+      "prompt": "A student disproves 'if P then Q' by giving an example where P is false and Q is false. Explain why this does not disprove the implication.",
+      "originality_signature": "proof-sets-synthesis-bad-counterexample-original",
+      "solution_anchor": "sol:synthesis-bad-counterexample"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:proof-and-sets-synthesis-concept",
-      "exercise_anchor": "exr:proof-and-sets-synthesis-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:synthesis-dependency-map",
+      "exercise_anchor": "exr:synthesis-dependency-map",
+      "solution": "Needed concepts: power set, subset, relation, partial order, reflexive, antisymmetric, and transitive. The proof then checks A subset A, double containment implies equality, and transitivity of subset."
     },
     {
-      "anchor": "sol:proof-and-sets-synthesis-synthesis",
-      "exercise_anchor": "exr:proof-and-sets-synthesis-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:synthesis-function-relation",
+      "exercise_anchor": "exr:synthesis-function-relation",
+      "solution": "Reflexive: f(a)=f(a), so a~a. Symmetric: if a~b, then f(a)=f(b), so f(b)=f(a), hence b~a. Transitive: if a~b and b~c, then f(a)=f(b)=f(c), hence a~c."
+    },
+    {
+      "anchor": "sol:synthesis-count-classes",
+      "exercise_anchor": "exr:synthesis-count-classes",
+      "solution": "The mod 4 classes are {1,5}, {2,6}, {3,7}, and {4,8}. They are disjoint and cover the set, so there are 4 equivalence classes."
+    },
+    {
+      "anchor": "sol:synthesis-counterexample",
+      "exercise_anchor": "exr:synthesis-counterexample",
+      "solution": "Let S={1,2,3} and R={(1,2),(2,1),(2,3),(3,2)}. The relation is symmetric. It is not transitive because 1R2 and 2R3 but not 1R3."
+    },
+    {
+      "anchor": "sol:synthesis-repair-surjective",
+      "exercise_anchor": "exr:synthesis-repair-surjective",
+      "solution": "The statement only says outputs land in the codomain, which is part of being a function. Surjectivity must start: let y be an arbitrary element of Y; we must find x in X such that f(x)=y."
+    },
+    {
+      "anchor": "sol:synthesis-cardinality-bijection",
+      "exercise_anchor": "exr:synthesis-cardinality-bijection",
+      "solution": "Define F(0,n)=2n and F(1,n)=2n+1. Every natural number is either even or odd, so F is surjective. If F(a,n)=F(b,m), parity gives a=b, then n=m, so F is injective."
+    },
+    {
+      "anchor": "sol:synthesis-image-union",
+      "exercise_anchor": "exr:synthesis-image-union",
+      "solution": "Use double containment. If y in f[A union B], then y=f(x) for some x in A union B, so x in A or x in B; hence y in f[A] or f[B]. Conversely, if y in f[A] union f[B], then y=f(x) for some x in A or in B, so x in A union B and y in f[A union B]."
+    },
+    {
+      "anchor": "sol:synthesis-bad-counterexample",
+      "exercise_anchor": "exr:synthesis-bad-counterexample",
+      "solution": "An implication P -> Q is false only when P is true and Q is false. If P is false, the implication is not falsified, so the example does not disprove the statement."
     }
   ]
 }

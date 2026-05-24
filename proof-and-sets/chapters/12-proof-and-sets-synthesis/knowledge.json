@@ -3,17 +3,54 @@
   "definitions": [
     {
       "id": "def:proof-and-sets-synthesis",
-      "term": "Proof And Sets Synthesis"
+      "deps": [
+        "def:proof-strategy",
+        "def:set",
+        "def:function",
+        "def:relation",
+        "def:counting-and-cardinality"
+      ]
+    },
+    {
+      "id": "def:cumulative-proof-thread",
+      "deps": [
+        "def:proof-and-sets-synthesis"
+      ]
+    },
+    {
+      "id": "def:dependency-map",
+      "deps": [
+        "def:cumulative-proof-thread"
+      ]
+    },
+    {
+      "id": "def:proof-repair",
+      "deps": [
+        "def:proof-strategy"
+      ]
     }
   ],
   "theorems": [
     {
+      "id": "thm:mixed-proof-verification-test",
+      "deps": [
+        "def:cumulative-proof-thread",
+        "def:proof-repair"
+      ]
+    },
+    {
       "id": "thm:proof-and-sets-synthesis-test",
-      "term": "Proof And Sets Synthesis Test"
+      "deps": [
+        "thm:mixed-proof-verification-test"
+      ]
     }
   ],
   "exports": [
     "def:proof-and-sets-synthesis",
+    "def:cumulative-proof-thread",
+    "def:proof-repair",
+    "def:dependency-map",
+    "thm:mixed-proof-verification-test",
     "thm:proof-and-sets-synthesis-test"
   ]
 }

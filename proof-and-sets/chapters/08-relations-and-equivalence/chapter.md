@@ -2,7 +2,7 @@
 title: Relations And Equivalence
 status: tested
 sources:
-  - proof-and-sets-repo-derived §8
+  - proof-and-sets-repo-derived ch.8
 kg_deps: []
 exports:
   - def:relations-and-equivalence

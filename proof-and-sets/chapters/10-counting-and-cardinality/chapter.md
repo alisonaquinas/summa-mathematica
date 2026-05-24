@@ -2,7 +2,7 @@
 title: Counting And Cardinality
 status: tested
 sources:
-  - proof-and-sets-repo-derived §10
+  - proof-and-sets-repo-derived ch.10
 kg_deps: []
 exports:
   - def:counting-and-cardinality

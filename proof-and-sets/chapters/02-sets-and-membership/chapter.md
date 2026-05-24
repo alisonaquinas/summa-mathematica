@@ -2,7 +2,7 @@
 title: Sets and Membership
 status: tested
 sources:
-  - proof-and-sets-repo-derived §sets
+  - proof-and-sets-repo-derived ch.2
   - book-of-proof §boundary
 kg_deps:
   - 01-mathematical-speech#def:statement

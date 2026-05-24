@@ -2,7 +2,7 @@
 title: Direct Proof
 status: tested
 sources:
-  - proof-and-sets-repo-derived §4
+  - proof-and-sets-repo-derived ch.4
 kg_deps: []
 exports:
   - def:direct-proof

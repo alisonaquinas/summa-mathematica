@@ -2,7 +2,7 @@
 title: Induction
 status: tested
 sources:
-  - proof-and-sets-repo-derived §6
+  - proof-and-sets-repo-derived ch.6
 kg_deps: []
 exports:
   - def:induction

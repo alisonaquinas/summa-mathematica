@@ -1,14 +1,65 @@
 [
   {
-    "id": "ex:proof-and-sets-synthesis-check",
-    "problem": "Check a constructed proof-and-sets-synthesis response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:sets-functions-relations-cardinality-thread",
+    "problem": "Let \\(f:X\\to Y\\). Define a relation on \\(X\\) by \\(a\\sim b\\) when \\(f(a)=f(b)\\). Prove this is an equivalence relation and explain why the equivalence classes correspond to fibers of \\(f\\).",
+    "setup": "Prerequisites: function value, relation, equivalence relation, fiber, set equality.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Reflexive: for any \\(a\\in X\\), \\(f(a)=f(a)\\), so \\(a\\sim a\\).",
+      "Symmetric: if \\(a\\sim b\\), then \\(f(a)=f(b)\\), so \\(f(b)=f(a)\\), hence \\(b\\sim a\\).",
+      "Transitive: if \\(a\\sim b\\) and \\(b\\sim c\\), then \\(f(a)=f(b)=f(c)\\), so \\(a\\sim c\\).",
+      "The class of \\(a\\) is \\(\\{x\\in X:f(x)=f(a)\\}\\), which is the fiber over \\(f(a)\\)."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The relation is an equivalence relation, and its classes are the nonempty fibers of \\(f\\).",
+    "check": "The proof uses all three equivalence clauses and identifies classes by a set-builder equality."
+  },
+  {
+    "id": "ex:order-set-proof-thread",
+    "problem": "Prove that \\((\\mathcal P(S),\\subseteq)\\) is a partial order.",
+    "setup": "Prerequisites: power set, subset, relation, partial order.",
+    "steps": [
+      "Reflexive: every \\(A\\subseteq S\\) satisfies \\(A\\subseteq A\\).",
+      "Antisymmetric: if \\(A\\subseteq B\\) and \\(B\\subseteq A\\), then \\(A=B\\) by set equality.",
+      "Transitive: if \\(A\\subseteq B\\) and \\(B\\subseteq C\\), then every element of \\(A\\) is in \\(C\\), so \\(A\\subseteq C\\)."
+    ],
+    "answer": "Subset is a partial order on \\(\\mathcal P(S)\\).",
+    "check": "Each partial-order clause is proved for arbitrary subsets of \\(S\\)."
+  },
+  {
+    "id": "ex:counting-cardinality-thread",
+    "problem": "Let \\(A=\\{1,2,3,4,5,6\\}\\). Count the equivalence classes of congruence mod \\(3\\) on \\(A\\).",
+    "setup": "Prerequisites: equivalence relation, equivalence class, finite counting.",
+    "steps": [
+      "The elements congruent to \\(1\\) mod \\(3\\) are \\(\\{1,4\\}\\).",
+      "The elements congruent to \\(2\\) mod \\(3\\) are \\(\\{2,5\\}\\).",
+      "The elements congruent to \\(0\\) mod \\(3\\) are \\(\\{3,6\\}\\).",
+      "These classes are disjoint and cover \\(A\\)."
+    ],
+    "answer": "There are \\(3\\) equivalence classes.",
+    "check": "The classes form a partition, so no element is counted twice or omitted."
+  },
+  {
+    "id": "ex:repair-function-proof",
+    "problem": "A student claims \\(f:A\\to B\\) is surjective because \\(f(a)\\in B\\) for every \\(a\\in A\\). Repair the proof.",
+    "setup": "Surjectivity is about every target element, not every input element.",
+    "steps": [
+      "The student's sentence proves only that \\(f\\) is a function with outputs in \\(B\\).",
+      "The missing obligation is: for every \\(b\\in B\\), find \\(a\\in A\\) such that \\(f(a)=b\\).",
+      "A repaired proof must start with an arbitrary \\(b\\in B\\), not an arbitrary \\(a\\in A\\)."
+    ],
+    "answer": "The proof is incomplete; repair it by proving the target-to-input existence statement.",
+    "check": "The repaired first move matches the definition of surjective."
+  },
+  {
+    "id": "ex:counterexample-hypothesis-check",
+    "problem": "Disprove: if \\(R\\) is symmetric and transitive on a set \\(S\\), then \\(R\\) is reflexive.",
+    "setup": "A counterexample must satisfy symmetric and transitive but fail reflexive.",
+    "steps": [
+      "Let \\(S=\\{1\\}\\) and let \\(R=\\varnothing\\).",
+      "Symmetric holds vacuously because there is no pair \\((a,b)\\in R\\).",
+      "Transitive holds vacuously for the same reason.",
+      "Reflexive fails because \\((1,1)\\notin R\\)."
+    ],
+    "answer": "\\(S=\\{1\\}\\), \\(R=\\varnothing\\) is a counterexample.",
+    "check": "The hypothesis is true and the conclusion is false."
   }
 ]

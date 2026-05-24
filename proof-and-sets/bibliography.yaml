@@ -2,11 +2,11 @@ proof-and-sets-repo-derived:
   title: Proofs, Logic, and Sets Repo-Derived Source Notes
   author: Summa Mathematica maintainers
   year: 2026
-  url: https://example.test/summa-mathematica/proof-and-sets-repo-derived
+  url: https://github.com/alisonaquinas/math-student-skills
   manifest: source-pdf-manifest
   key: proof-and-sets-repo-derived
   source_role: conceptual-spine
   rights_class: repo-derived
   license: repository-owned
   access_date: '2026-05-21'
-  note: Repository-owned clean-room source notes.
+  note: Repository-owned clean-room source notes; source-note locator summa-proof-and-sets/text/proof-and-sets-repo-derived.txt.

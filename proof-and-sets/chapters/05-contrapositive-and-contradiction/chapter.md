@@ -2,7 +2,7 @@
 title: Contrapositive And Contradiction
 status: tested
 sources:
-  - proof-and-sets-repo-derived §5
+  - proof-and-sets-repo-derived ch.5
 kg_deps: []
 exports:
   - def:contrapositive-and-contradiction

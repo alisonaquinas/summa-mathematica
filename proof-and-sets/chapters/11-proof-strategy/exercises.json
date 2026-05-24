@@ -1,30 +1,110 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:proof-strategy-concept",
+      "type": "method-classification",
+      "anchor": "exr:proof-strategy-classify",
       "difficulty": "routine",
-      "originality_signature": "proof-strategy-concept-original",
-      "solution_anchor": "sol:proof-strategy-concept"
+      "prompt": "For each claim, name the proof obligation and first legal move: prove A subset B; prove P iff Q; disprove a universal claim.",
+      "originality_signature": "proof-strategy-classify-original",
+      "solution_anchor": "sol:proof-strategy-classify"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:proof-strategy-synthesis",
+      "type": "contrapositive-choice",
+      "anchor": "exr:proof-strategy-contrapositive",
       "difficulty": "medium",
-      "originality_signature": "proof-strategy-synthesis-original",
-      "solution_anchor": "sol:proof-strategy-synthesis"
+      "prompt": "Choose and justify a strategy for proving: if n^2 is divisible by 3, then n is divisible by 3.",
+      "originality_signature": "proof-strategy-contrapositive-original",
+      "solution_anchor": "sol:proof-strategy-contrapositive"
+    },
+    {
+      "type": "set-proof-choice",
+      "anchor": "exr:proof-strategy-set-equality",
+      "difficulty": "medium",
+      "prompt": "Choose the first legal move for proving A union (B intersect C) = (A union B) intersect (A union C).",
+      "originality_signature": "proof-strategy-set-equality-original",
+      "solution_anchor": "sol:proof-strategy-set-equality"
+    },
+    {
+      "type": "existence-uniqueness",
+      "anchor": "exr:proof-strategy-existence-uniqueness",
+      "difficulty": "medium",
+      "prompt": "Explain the two proof obligations in a claim that there exists exactly one identity element for an operation.",
+      "originality_signature": "proof-strategy-existence-uniqueness-original",
+      "solution_anchor": "sol:proof-strategy-existence-uniqueness"
+    },
+    {
+      "type": "function-proof",
+      "anchor": "exr:proof-strategy-function",
+      "difficulty": "medium",
+      "prompt": "State the opening sentence for proving a function f:X -> Y is surjective.",
+      "originality_signature": "proof-strategy-function-original",
+      "solution_anchor": "sol:proof-strategy-function"
+    },
+    {
+      "type": "relation-proof",
+      "anchor": "exr:proof-strategy-relation",
+      "difficulty": "medium",
+      "prompt": "A relation is claimed to be an equivalence relation. Name the three obligations and the first move for each.",
+      "originality_signature": "proof-strategy-relation-original",
+      "solution_anchor": "sol:proof-strategy-relation"
+    },
+    {
+      "type": "cardinality-proof",
+      "anchor": "exr:proof-strategy-cardinality",
+      "difficulty": "challenge",
+      "prompt": "Choose a strategy to prove that the even integers and the integers have the same cardinality.",
+      "originality_signature": "proof-strategy-cardinality-original",
+      "solution_anchor": "sol:proof-strategy-cardinality"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:proof-strategy-error-repair",
+      "difficulty": "challenge",
+      "prompt": "A student begins a proof of 'if P then Q' by assuming Q and trying to prove P. Diagnose the strategy error and repair the first move.",
+      "originality_signature": "proof-strategy-error-repair-original",
+      "solution_anchor": "sol:proof-strategy-error-repair"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:proof-strategy-concept",
-      "exercise_anchor": "exr:proof-strategy-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:proof-strategy-classify",
+      "exercise_anchor": "exr:proof-strategy-classify",
+      "solution": "For A subset B, the obligation is containment: let x be arbitrary with x in A and prove x in B. For P iff Q, the obligation is two implications: prove P implies Q and Q implies P. To disprove a universal claim, give one allowed counterexample where the hypothesis is true and the conclusion fails."
     },
     {
-      "anchor": "sol:proof-strategy-synthesis",
-      "exercise_anchor": "exr:proof-strategy-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:proof-strategy-contrapositive",
+      "exercise_anchor": "exr:proof-strategy-contrapositive",
+      "solution": "Use contrapositive: if n is not divisible by 3, then n^2 is not divisible by 3. The first legal move is to write n = 3k + 1 or n = 3k + 2, then square in each case and check the remainder mod 3."
+    },
+    {
+      "anchor": "sol:proof-strategy-set-equality",
+      "exercise_anchor": "exr:proof-strategy-set-equality",
+      "solution": "Use double containment. First let x be in A union (B intersect C) and prove x is in (A union B) intersect (A union C). Then reverse the containment. Cases are needed because membership in a union branches."
+    },
+    {
+      "anchor": "sol:proof-strategy-existence-uniqueness",
+      "exercise_anchor": "exr:proof-strategy-existence-uniqueness",
+      "solution": "Existence requires constructing or identifying an identity element and checking the identity law. Uniqueness requires assuming e and e' are both identity elements and proving e = e'."
+    },
+    {
+      "anchor": "sol:proof-strategy-function",
+      "exercise_anchor": "exr:proof-strategy-function",
+      "solution": "The opening sentence is: Let y be an arbitrary element of Y. The proof must construct x in X such that f(x) = y."
+    },
+    {
+      "anchor": "sol:proof-strategy-relation",
+      "exercise_anchor": "exr:proof-strategy-relation",
+      "solution": "Reflexive: let x be arbitrary and prove x R x. Symmetric: assume x R y and prove y R x. Transitive: assume x R y and y R z and prove x R z."
+    },
+    {
+      "anchor": "sol:proof-strategy-cardinality",
+      "exercise_anchor": "exr:proof-strategy-cardinality",
+      "solution": "Build a bijection f:Z -> 2Z by f(n)=2n. It is injective because 2a=2b implies a=b, and surjective because every even integer has form 2k for some k in Z."
+    },
+    {
+      "anchor": "sol:proof-strategy-error-repair",
+      "exercise_anchor": "exr:proof-strategy-error-repair",
+      "solution": "Assuming Q and proving P proves the converse, not the original implication. A direct proof should begin by assuming P and proving Q. A contrapositive proof should assume not Q and prove not P."
     }
   ]
 }

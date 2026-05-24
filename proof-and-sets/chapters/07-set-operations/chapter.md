@@ -2,7 +2,7 @@
 title: Set Operations
 status: tested
 sources:
-  - proof-and-sets-repo-derived §7
+  - proof-and-sets-repo-derived ch.7
 kg_deps: []
 exports:
   - def:set-operations

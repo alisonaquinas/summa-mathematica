@@ -2,7 +2,7 @@
 title: Orders
 status: tested
 sources:
-  - proof-and-sets-repo-derived §9
+  - proof-and-sets-repo-derived ch.9
 kg_deps: []
 exports:
   - def:orders

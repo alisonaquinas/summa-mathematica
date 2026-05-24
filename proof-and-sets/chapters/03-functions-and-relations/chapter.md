@@ -2,7 +2,7 @@
 title: Functions and Relations
 status: tested
 sources:
-  - proof-and-sets-repo-derived §functions
+  - proof-and-sets-repo-derived ch.3
   - book-of-proof §boundary
 kg_deps:
   - 02-sets-and-membership#def:set

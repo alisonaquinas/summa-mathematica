@@ -3,17 +3,61 @@
   "definitions": [
     {
       "id": "def:proof-strategy",
-      "term": "Proof Strategy"
+      "deps": [
+        "def:statement",
+        "def:set",
+        "def:function",
+        "def:relation",
+        "def:counting-and-cardinality"
+      ]
+    },
+    {
+      "id": "def:proof-obligation",
+      "deps": [
+        "def:proof-strategy"
+      ]
+    },
+    {
+      "id": "def:strategy-decision-tree",
+      "deps": [
+        "def:proof-obligation"
+      ]
+    },
+    {
+      "id": "def:fallback-proof-strategy",
+      "deps": [
+        "def:strategy-decision-tree"
+      ]
     }
   ],
   "theorems": [
     {
+      "id": "thm:statement-form-strategy-principle",
+      "deps": [
+        "def:strategy-decision-tree"
+      ]
+    },
+    {
+      "id": "thm:first-legal-move-test",
+      "deps": [
+        "def:proof-obligation"
+      ]
+    },
+    {
       "id": "thm:proof-strategy-test",
-      "term": "Proof Strategy Test"
+      "deps": [
+        "thm:statement-form-strategy-principle",
+        "thm:first-legal-move-test"
+      ]
     }
   ],
   "exports": [
     "def:proof-strategy",
+    "def:proof-obligation",
+    "def:strategy-decision-tree",
+    "def:fallback-proof-strategy",
+    "thm:statement-form-strategy-principle",
+    "thm:first-legal-move-test",
     "thm:proof-strategy-test"
   ]
 }

@@ -99,20 +99,35 @@ topics:
   - 10-counting-and-cardinality#thm:counting-and-cardinality-test
 - id: topic-proof-strategy
   source: proof-and-sets-repo-derived
-  source_note: Repo-derived source records the teaching intent for Proof Strategy.
+  source_note: Repo-derived source records the teaching intent for proof
+    strategy selection across direct, contrapositive, contradiction, cases,
+    induction, counterexample, equivalence, existence/uniqueness, set,
+    function, relation, order, and cardinality proofs, including fallback
+    strategies and first legal moves.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
   - 11-proof-strategy#def:proof-strategy
+  - 11-proof-strategy#def:proof-obligation
+  - 11-proof-strategy#def:strategy-decision-tree
+  - 11-proof-strategy#def:fallback-proof-strategy
+  - 11-proof-strategy#thm:statement-form-strategy-principle
+  - 11-proof-strategy#thm:first-legal-move-test
   - 11-proof-strategy#thm:proof-strategy-test
 - id: topic-proof-and-sets-synthesis
   source: proof-and-sets-repo-derived
-  source_note: Repo-derived source records the teaching intent for Proof And Sets
-    Synthesis.
+  source_note: Repo-derived source records the teaching intent for integrated
+    proof practice across sets, functions, relations, orders, counting,
+    cardinality, proof repair, counterexample/disproof, and cumulative
+    dependency maps.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
   - 12-proof-and-sets-synthesis#def:proof-and-sets-synthesis
+  - 12-proof-and-sets-synthesis#def:cumulative-proof-thread
+  - 12-proof-and-sets-synthesis#def:proof-repair
+  - 12-proof-and-sets-synthesis#def:dependency-map
+  - 12-proof-and-sets-synthesis#thm:mixed-proof-verification-test
   - 12-proof-and-sets-synthesis#thm:proof-and-sets-synthesis-test

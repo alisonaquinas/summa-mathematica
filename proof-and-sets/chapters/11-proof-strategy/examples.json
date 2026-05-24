@@ -1,14 +1,65 @@
 [
   {
-    "id": "ex:proof-strategy-check",
-    "problem": "Check a constructed proof-strategy response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:direct-or-contrapositive",
+    "problem": "Choose a strategy for proving: if \\(n^2\\) is even, then \\(n\\) is even.",
+    "setup": "The statement is conditional, but the conclusion \\(n\\) is even is hard to get directly from \\(n^2\\) even.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Identify the statement form: if \\(P\\) then \\(Q\\).",
+      "Try the contrapositive because not \\(Q\\) has usable algebraic form: assume \\(n\\) is odd.",
+      "Write \\(n=2k+1\\).",
+      "Then \\(n^2=4k^2+4k+1=2(2k^2+2k)+1\\), so \\(n^2\\) is odd."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "Use contrapositive: if \\(n\\) is odd, then \\(n^2\\) is odd.",
+    "check": "The contrapositive is logically equivalent to the original implication."
+  },
+  {
+    "id": "ex:set-equality-routing",
+    "problem": "Choose a strategy to prove \\(A\\cap(B\\cup C)=(A\\cap B)\\cup(A\\cap C)\\).",
+    "setup": "The statement is set equality.",
+    "steps": [
+      "Use two containments.",
+      "For the forward containment, let \\(x\\in A\\cap(B\\cup C)\\).",
+      "Then \\(x\\in A\\) and \\(x\\in B\\cup C\\), so \\(x\\in B\\) or \\(x\\in C\\).",
+      "Split cases and conclude \\(x\\in(A\\cap B)\\cup(A\\cap C)\\).",
+      "Repeat the membership reasoning in reverse for the other containment."
+    ],
+    "answer": "Use set equality by double containment, with cases inside the forward containment.",
+    "check": "The first legal move names an arbitrary element of one side, not a random element of the universe."
+  },
+  {
+    "id": "ex:existence-uniqueness-routing",
+    "problem": "Choose a strategy to prove that the equation \\(x+3=7\\) has exactly one real solution.",
+    "setup": "The phrase exactly one asks for existence and uniqueness.",
+    "steps": [
+      "Existence: exhibit \\(x=4\\) and check \\(4+3=7\\).",
+      "Uniqueness: suppose \\(a+3=7\\) and \\(b+3=7\\).",
+      "Then \\(a=4\\) and \\(b=4\\), so \\(a=b\\)."
+    ],
+    "answer": "Use existence plus uniqueness, not only equation solving.",
+    "check": "The proof supplies both a witness and an argument that no other witness differs from it."
+  },
+  {
+    "id": "ex:counterexample-routing",
+    "problem": "Disprove: for all sets \\(A,B,C\\), if \\(A\\subseteq B\\cup C\\), then \\(A\\subseteq B\\) or \\(A\\subseteq C\\).",
+    "setup": "The universal claim is false if one allowed triple of sets makes the hypothesis true and conclusion false.",
+    "steps": [
+      "Choose \\(A=\\{1,2\\}\\), \\(B=\\{1\\}\\), and \\(C=\\{2\\}\\).",
+      "Then \\(A\\subseteq B\\cup C\\) because \\(B\\cup C=\\{1,2\\}\\).",
+      "But \\(A\\not\\subseteq B\\) and \\(A\\not\\subseteq C\\)."
+    ],
+    "answer": "This triple is a counterexample.",
+    "check": "The example satisfies the hypothesis and fails the conclusion, so it disproves the universal implication."
+  },
+  {
+    "id": "ex:function-proof-routing",
+    "problem": "Choose a strategy to prove that \\(f:\\mathbb Z\\to\\mathbb Z\\) given by \\(f(n)=2n+1\\) is injective.",
+    "setup": "Injective means equal outputs force equal inputs.",
+    "steps": [
+      "Assume \\(f(a)=f(b)\\) for arbitrary integers \\(a,b\\).",
+      "Then \\(2a+1=2b+1\\).",
+      "Subtract \\(1\\) and divide by \\(2\\) to get \\(a=b\\)."
+    ],
+    "answer": "Use the injectivity template: equal outputs imply equal inputs.",
+    "check": "The proof starts from the definition of injective, not from sample values."
   }
 ]

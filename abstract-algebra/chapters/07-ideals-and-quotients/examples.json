@@ -1,14 +1,62 @@
 [
   {
-    "id": "ex:ideals-and-quotients-check",
-    "problem": "Check a constructed ideals-and-quotients response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:ideal-vs-subring",
+    "problem": "Compare 2Z as a subset of Z with Z as a subset of Q.",
+    "setup": "Ideals are tested inside their ambient rings.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "2Z is closed under subtraction.",
+      "If m is in Z and 2k is in 2Z, then m(2k)=2(mk), so 2Z absorbs multiplication from Z.",
+      "Z is a subring of Q, but (1/2)*1 is not in Z."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "2Z is an ideal of Z, while Z is not an ideal of Q.",
+    "check": "The failed condition is absorption by every element of the ambient ring Q."
+  },
+  {
+    "id": "ex:integer-principal-quotient",
+    "problem": "Interpret Z/(6) as a quotient ring.",
+    "setup": "The principal ideal (6)=6Z is an ideal of Z.",
+    "steps": [
+      "The cosets are a+(6), usually written a-bar modulo 6.",
+      "Addition is a-bar + b-bar = (a+b)-bar.",
+      "Multiplication is a-bar b-bar = (ab)-bar."
+    ],
+    "answer": "Z/(6) is the familiar ring Z/6Z.",
+    "check": "Changing representatives changes the product by a multiple of 6."
+  },
+  {
+    "id": "ex:polynomial-x-quotient",
+    "problem": "Identify F[x]/(x).",
+    "setup": "Evaluation at 0 gives a ring homomorphism epsilon:F[x]->F.",
+    "steps": [
+      "The kernel consists of polynomials with zero constant term.",
+      "Those polynomials are exactly the multiples of x, so the kernel is (x).",
+      "The image is all of F because constants occur."
+    ],
+    "answer": "F[x]/(x) is isomorphic to F.",
+    "check": "In the quotient, x=0, so each polynomial has the same class as its constant term."
+  },
+  {
+    "id": "ex:zx-two-x-quotient",
+    "problem": "Identify Z[x]/(2,x).",
+    "setup": "Use pi:Z[x]->F_2 defined by pi(f)=f(0) mod 2.",
+    "steps": [
+      "pi is a ring homomorphism.",
+      "Its kernel is the set of polynomials with even constant term.",
+      "This kernel is (2,x)."
+    ],
+    "answer": "Z[x]/(2,x) is isomorphic to F_2.",
+    "check": "Both generators vanish in the quotient: 2=0 and x=0."
+  },
+  {
+    "id": "ex:crt-mod-fifteen",
+    "problem": "Solve a == 2 mod 3 and a == 4 mod 5.",
+    "setup": "The ideals (3) and (5) in Z are comaximal.",
+    "steps": [
+      "Check candidates congruent to 4 modulo 5.",
+      "14 is congruent to 2 modulo 3.",
+      "CRT gives uniqueness modulo 15."
+    ],
+    "answer": "a is congruent to 14 modulo 15.",
+    "check": "14 maps to (2 mod 3, 4 mod 5) under Z/(15) ~= Z/(3) x Z/(5)."
   }
 ]

@@ -2,18 +2,98 @@
   "chapter": "07-ideals-and-quotients",
   "definitions": [
     {
+      "id": "def:ideal",
+      "deps": [
+        "06-rings#def:ring"
+      ]
+    },
+    {
+      "id": "def:principal-ideal",
+      "deps": [
+        "def:ideal"
+      ]
+    },
+    {
+      "id": "def:ring-homomorphism",
+      "deps": [
+        "06-rings#def:ring"
+      ]
+    },
+    {
+      "id": "def:ring-kernel-image",
+      "deps": [
+        "def:ring-homomorphism",
+        "def:ideal"
+      ]
+    },
+    {
+      "id": "def:quotient-ring",
+      "deps": [
+        "def:ideal"
+      ]
+    },
+    {
       "id": "def:abstract-algebra-ideals-and-quotients",
-      "term": "Ideals And Quotients"
+      "deps": [
+        "def:ideal",
+        "def:quotient-ring"
+      ]
     }
   ],
   "theorems": [
     {
+      "id": "thm:ideal-test",
+      "deps": [
+        "def:ideal"
+      ]
+    },
+    {
+      "id": "thm:quotient-ring-construction",
+      "deps": [
+        "def:quotient-ring"
+      ]
+    },
+    {
+      "id": "thm:ring-first-isomorphism-theorem",
+      "deps": [
+        "def:ring-homomorphism",
+        "def:ring-kernel-image",
+        "thm:quotient-ring-construction"
+      ]
+    },
+    {
+      "id": "thm:chinese-remainder-theorem-basic",
+      "deps": [
+        "def:ideal",
+        "def:quotient-ring",
+        "thm:ring-first-isomorphism-theorem"
+      ]
+    },
+    {
       "id": "thm:abstract-algebra-ideals-and-quotients-test",
-      "term": "Ideals And Quotients Test"
+      "deps": [
+        "thm:ideal-test",
+        "thm:quotient-ring-construction",
+        "thm:ring-first-isomorphism-theorem"
+      ]
     }
   ],
   "exports": [
+    "def:ideal",
+    "thm:ideal-test",
+    "def:principal-ideal",
+    "def:ring-homomorphism",
+    "def:ring-kernel-image",
+    "def:quotient-ring",
+    "thm:quotient-ring-construction",
+    "thm:ring-first-isomorphism-theorem",
+    "thm:chinese-remainder-theorem-basic",
     "def:abstract-algebra-ideals-and-quotients",
-    "thm:abstract-algebra-ideals-and-quotients-test"
+    "thm:abstract-algebra-ideals-and-quotients-test",
+    "ex:ideal-vs-subring",
+    "ex:integer-principal-quotient",
+    "ex:polynomial-x-quotient",
+    "ex:zx-two-x-quotient",
+    "ex:crt-mod-fifteen"
   ]
 }

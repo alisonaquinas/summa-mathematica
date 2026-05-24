@@ -3,111 +3,508 @@ title: Ideals And Quotients
 status: tested
 sources:
   - abstract-algebra-repo-derived §7
-kg_deps: []
+  - dummit-foote-abstract-algebra section 7.3
+  - dummit-foote-abstract-algebra section 7.6
+  - judson-aata Ch. 16.3
+  - judson-aata Ch. 16.4
+  - judson-aata Theorem 16.43
+  - pinter-book-of-abstract-algebra Ch. 18
+  - pinter-book-of-abstract-algebra Ch. 19
+kg_deps:
+  def:ideal:
+    - 06-rings#def:ring
+  thm:ideal-test:
+    - def:ideal
+  def:principal-ideal:
+    - def:ideal
+  def:ring-homomorphism:
+    - 06-rings#def:ring
+  def:ring-kernel-image:
+    - def:ring-homomorphism
+    - def:ideal
+  def:quotient-ring:
+    - def:ideal
+  thm:quotient-ring-construction:
+    - def:quotient-ring
+  thm:ring-first-isomorphism-theorem:
+    - def:ring-homomorphism
+    - def:ring-kernel-image
+    - thm:quotient-ring-construction
+  thm:chinese-remainder-theorem-basic:
+    - def:ideal
+    - def:quotient-ring
+    - thm:ring-first-isomorphism-theorem
+  def:abstract-algebra-ideals-and-quotients:
+    - def:ideal
+    - def:quotient-ring
+  thm:abstract-algebra-ideals-and-quotients-test:
+    - thm:ideal-test
+    - thm:quotient-ring-construction
+    - thm:ring-first-isomorphism-theorem
 exports:
+  - def:ideal
+  - thm:ideal-test
+  - def:principal-ideal
+  - def:ring-homomorphism
+  - def:ring-kernel-image
+  - def:quotient-ring
+  - thm:quotient-ring-construction
+  - thm:ring-first-isomorphism-theorem
+  - thm:chinese-remainder-theorem-basic
   - def:abstract-algebra-ideals-and-quotients
   - thm:abstract-algebra-ideals-and-quotients-test
+  - ex:ideal-vs-subring
+  - ex:integer-principal-quotient
+  - ex:polynomial-x-quotient
+  - ex:zx-two-x-quotient
+  - ex:crt-mod-fifteen
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How should a learner use ideals and quotients in Abstract Algebra without relying on
-memorized patterns?
+Whether quotient rings can be formed from any subring, or only from ideals.
 
 ## Learning Targets
 
-- Identify the mathematical object controlled by ideals and quotients.
-- State the operation or method that is allowed in this chapter.
-- Check a proposed answer against the original condition, not against memory.
-- Explain one common failure mode and how to avoid it.
+- Distinguish subrings from ideals by the absorption test.
+- Use the ideal test for two-sided ideals and the simpler form for
+  commutative rings.
+- Recognize principal ideals such as $(n)\subseteq\mathbb{Z}$ and
+  $(x)\subseteq F[x]$.
+- Build quotient rings and prove that quotient multiplication is
+  well-defined.
+- Compute with ring homomorphisms, kernels, images, and the ring First
+  Isomorphism Theorem.
+- Use the Chinese Remainder Theorem in its basic ideal form.
 
 ## Prerequisites
 
-This chapter assumes the earlier book prerequisites and the preceding chapters
-in this volume. The immediate dependency is conceptual: the learner must know
-what counts as a valid object before applying a method to it.
+This chapter uses the ring vocabulary from
+[[06-rings#def:ring|Rings]]. The additive group of a ring supplies cosets, but
+multiplication is what makes ideals different from ordinary subrings.
 
 ## Objections
 
-One objection says that ideals and quotients is mainly a list of techniques, so a
-definition-first treatment slows the learner down. Another objection says that
-worked examples are enough because the student can imitate the visible steps.
+One objection says that a subring should be enough for quotienting, because it
+already has addition and multiplication. Another objection says that quotient
+multiplication should be automatic: if $(r+I)(s+I)=rs+I$ is the intended rule,
+there seems to be nothing left to prove.
 
 ## On The Contrary
 
-A procedure is reliable only when the object, allowed move, and verification
-test are all visible.
+Quotient multiplication uses representatives. It is legal only when changing a
+representative changes the product by an element of the same subset. That is
+exactly the ideal absorption condition [cite: dummit-foote-abstract-algebra
+section 7.3] [cite: judson-aata Ch. 16.3].
 
-## Main Answer
+## I Answer That
 
-> [!def] Ideals And Quotients Anchor {#def:abstract-algebra-ideals-and-quotients}
-> Abstract Algebra studies sets equipped with operations, maps, quotients, and universal properties. This chapter places ideals and quotients
-> inside that setting and identifies what can be changed, compared, estimated,
-> or proved without changing the claim being made.
+An ideal is the kind of substructure by which a ring can be quotiented. A
+subring is closed under its own operations. An ideal must also absorb
+multiplication by arbitrary elements of the ambient ring. This extra condition
+is not decorative: it is the reason coset multiplication is independent of the
+chosen representatives.
 
-The useful habit is to separate four pieces.
+> [!def] Ideal {#def:ideal}
+> Let $R$ be a ring. A **two-sided ideal** of $R$ is a nonempty subset
+> $I\subseteq R$ such that:
+>
+> 1. $I$ is an additive subgroup of $(R,+)$;
+> 2. $r i\in I$ and $i r\in I$ for every $r\in R$ and $i\in I$.
+>
+> In a commutative ring the left and right absorption conditions coincide, so
+> one checks $ri\in I$ for all $r\in R$ and $i\in I$
+> [cite: dummit-foote-abstract-algebra section 7.3]
+> [cite: pinter-book-of-abstract-algebra Ch. 18].
 
-| Piece | What to ask in this chapter |
-|-------|-----------------------------|
-| Object | Which object in the chapter is actually under discussion? |
-| Allowed move | How may we identify the structure preserved by a map or created by a quotient? |
-| Invariant | What stays true while the representation changes? |
-| Test | How do we check closure, identities, inverses, operation compatibility, and defining relations? |
+Every ideal is an additive subgroup. It need not be a subring with the same
+identity as the ambient ring: $2\mathbb{Z}$ is an ideal of $\mathbb{Z}$, but
+it does not contain $1$. Conversely, a subring need not be an ideal:
+$\mathbb{Z}$ is a subring of $\mathbb{Q}$, but it is not an ideal of
+$\mathbb{Q}$ because $(1/2)\cdot 1\notin\mathbb{Z}$.
 
-For ideals and quotients, the learner should first name the object and then choose the
-method. This order matters because the same visible symbol can have different
-roles in different contexts: it may be data, a variable, a function, a map, a
-space, a graph, an operator, or a statement. The method is justified only after
-that role is fixed.
+> [!thm] Ideal test {#thm:ideal-test}
+> Let $I$ be a nonempty subset of a ring $R$. Then $I$ is a two-sided ideal
+> if and only if:
+>
+> 1. $a-b\in I$ for all $a,b\in I$;
+> 2. $ri\in I$ and $ir\in I$ for all $r\in R$ and $i\in I$.
+>
+> [!proof]
+> If $I$ is an ideal, then it is an additive subgroup, so it is closed under
+> subtraction, and absorption is part of the definition.
+>
+> Conversely, if $I$ is nonempty and closed under subtraction, the subgroup
+> test makes $I$ an additive subgroup of $(R,+)$. The second condition gives
+> left and right absorption by all elements of $R$. Hence $I$ is a two-sided
+> ideal.
+
+> [!def] Principal ideal {#def:principal-ideal}
+> In a commutative ring $R$ with identity, the **principal ideal generated by
+> $a$** is
+> $$
+> (a)=Ra=\{ra:r\in R\}.
+> $$
+> It is the smallest ideal of $R$ that contains $a$.
+
+In $\mathbb{Z}$, $(n)=n\mathbb{Z}$ is the set of all multiples of $n$. In
+$F[x]$, $(x)$ is the set of polynomials with zero constant term. Ideals with
+more than one generator also occur. In $\mathbb{Z}[x]$,
+$$
+(2,x)=\{2a(x)+xb(x):a(x),b(x)\in\mathbb{Z}[x]\}
+$$
+is the set of all integer polynomials whose constant term is even.
+
+> [!example] Subring versus ideal {#ex:ideal-vs-subring}
+> **Problem.** Compare $2\mathbb{Z}\subseteq\mathbb{Z}$ with
+> $\mathbb{Z}\subseteq\mathbb{Q}$.
+> **Setup.** Ideals are tested inside their ambient rings.
+> **Steps.**
+> 1. $2\mathbb{Z}$ is closed under subtraction.
+> 2. If $m\in\mathbb{Z}$ and $2k\in2\mathbb{Z}$, then
+>    $m(2k)=2(mk)\in2\mathbb{Z}$.
+> 3. $\mathbb{Z}$ is a subring of $\mathbb{Q}$, but
+>    $(1/2)\cdot 1=1/2\notin\mathbb{Z}$.
+> **Answer.** $2\mathbb{Z}$ is an ideal of $\mathbb{Z}$, while
+> $\mathbb{Z}$ is not an ideal of $\mathbb{Q}$.
+> **Check.** The failed condition is not closure under integer
+> multiplication; it is absorption by every element of the ambient ring
+> $\mathbb{Q}$.
+
+## Ring Homomorphisms And Kernels
+
+Ideals arise naturally as kernels. This is the ring version of the quotient
+pattern already seen for groups, but multiplication forces a stronger kernel
+condition.
+
+> [!def] Ring homomorphism {#def:ring-homomorphism}
+> A **ring homomorphism** $\varphi:R\to S$ is a function satisfying
+> $$
+> \varphi(a+b)=\varphi(a)+\varphi(b),\qquad
+> \varphi(ab)=\varphi(a)\varphi(b)
+> $$
+> for all $a,b\in R$. If the rings have identity and one wants identity to be
+> preserved, that extra condition is written $\varphi(1_R)=1_S$ and the map is
+> called unital.
+
+> [!def] Kernel and image of a ring homomorphism {#def:ring-kernel-image}
+> For a ring homomorphism $\varphi:R\to S$,
+> $$
+> \ker\varphi=\{r\in R:\varphi(r)=0\},
+> \qquad
+> \operatorname{im}\varphi=\{\varphi(r):r\in R\}.
+> $$
+> The kernel is an ideal of $R$, and the image is a subring of $S$
+> [cite: judson-aata Ch. 16.3]
+> [cite: dummit-foote-abstract-algebra section 7.3].
+>
+> [!proof]
+> If $a,b\in\ker\varphi$, then
+> $\varphi(a-b)=\varphi(a)-\varphi(b)=0$, so the kernel is an additive
+> subgroup. If $r\in R$ and $a\in\ker\varphi$, then
+> $\varphi(ra)=\varphi(r)\varphi(a)=\varphi(r)0=0$ and
+> $\varphi(ar)=0\varphi(r)=0$. Hence $ra,ar\in\ker\varphi$, so the kernel is
+> an ideal.
+>
+> The image is closed under subtraction and multiplication because
+> $\varphi(a)-\varphi(b)=\varphi(a-b)$ and
+> $\varphi(a)\varphi(b)=\varphi(ab)$.
+
+## Quotient Rings
+
+> [!def] Quotient ring {#def:quotient-ring}
+> Let $I$ be a two-sided ideal of a ring $R$. The **quotient ring** $R/I$ is
+> the set of additive cosets $r+I$, with operations
+> $$
+> (r+I)+(s+I)=(r+s)+I,\qquad
+> (r+I)(s+I)=rs+I.
+> $$
+
+The quotient collapses all elements of $I$ to $0+I$. It also imposes every
+relation represented by elements of $I$. For example, in $F[x]/(x)$ the class
+of $x$ is $0$, so each polynomial behaves like its constant term. In
+$\mathbb{Z}[x]/(2,x)$, both $2$ and $x$ become $0$, so coefficients are read
+modulo $2$ and the variable disappears.
+
+> [!thm] Quotient ring construction {#thm:quotient-ring-construction}
+> If $I$ is a two-sided ideal of $R$, then the operations above are
+> well-defined and make $R/I$ a ring.
+>
+> [!proof]
+> Additive well-definedness follows from the quotient group of the additive
+> group: if $r'=r+i$ and $s'=s+j$ with $i,j\in I$, then
+> $r'+s'=(r+s)+(i+j)$, and $i+j\in I$.
+>
+> For multiplication, suppose again that $r'=r+i$ and $s'=s+j$. Then
+> $$
+> r's'-rs=(r+i)(s+j)-rs=rj+is+ij.
+> $$
+> Since $I$ is a two-sided ideal, $rj\in I$, $is\in I$, and $ij\in I$.
+> Therefore $r's'-rs\in I$, so $r's'+I=rs+I$. The product coset is
+> independent of representatives.
+>
+> Associativity, distributivity, and the additive identity and inverses are
+> inherited from $R$ by applying the definitions to representatives.
+
+> [!example] The quotient by $(n)$ in $\mathbb{Z}$ {#ex:integer-principal-quotient}
+> **Problem.** Interpret $\mathbb{Z}/(6)$ as a quotient ring.
+> **Setup.** The principal ideal $(6)=6\mathbb{Z}$ is an ideal of
+> $\mathbb{Z}$.
+> **Steps.**
+> 1. The cosets are $a+(6)$, usually written $\overline{a}$ modulo $6$.
+> 2. Addition is $\overline{a}+\overline{b}=\overline{a+b}$.
+> 3. Multiplication is $\overline{a}\,\overline{b}=\overline{ab}$.
+> **Answer.** $\mathbb{Z}/(6)$ is the familiar ring
+> $\mathbb{Z}/6\mathbb{Z}$.
+> **Check.** Replacing $a$ by $a+6u$ and $b$ by $b+6v$ changes the product by
+> a multiple of $6$.
+
+> [!example] The quotient by $(x)$ in $F[x]$ {#ex:polynomial-x-quotient}
+> **Problem.** Identify $F[x]/(x)$.
+> **Setup.** Evaluation at $0$ gives a ring homomorphism
+> $\varepsilon:F[x]\to F$ by $\varepsilon(f)=f(0)$.
+> **Steps.**
+> 1. The kernel consists of polynomials with zero constant term.
+> 2. Those are exactly the multiples of $x$, so $\ker\varepsilon=(x)$.
+> 3. The image is all of $F$, because constants occur.
+> **Answer.** By the ring First Isomorphism Theorem,
+> $F[x]/(x)\cong F$.
+> **Check.** In the quotient, $x=0$, so
+> $a_0+a_1x+\cdots+a_nx^n$ has the same class as $a_0$.
+
+> [!example] The quotient by $(2,x)$ in $\mathbb{Z}[x]$ {#ex:zx-two-x-quotient}
+> **Problem.** Identify $\mathbb{Z}[x]/(2,x)$.
+> **Setup.** Define $\pi:\mathbb{Z}[x]\to\mathbb{F}_2$ by
+> $\pi(f)=f(0)\bmod 2$.
+> **Steps.**
+> 1. $\pi$ is a ring homomorphism: constant terms add and multiply as the
+>    polynomials do.
+> 2. Its kernel is the set of polynomials with even constant term.
+> 3. This kernel is $(2,x)$, since
+>    $2a(x)+xb(x)$ has even constant term, and any polynomial with even
+>    constant term can be written in that form.
+> **Answer.** $\mathbb{Z}[x]/(2,x)\cong\mathbb{F}_2$.
+> **Check.** Both generators vanish in the quotient: $2=0$ and $x=0$.
+
+## The Ring First Isomorphism Theorem
+
+> [!thm] First Isomorphism Theorem for rings {#thm:ring-first-isomorphism-theorem}
+> Let $\varphi:R\to S$ be a ring homomorphism. Then $\ker\varphi$ is an ideal
+> of $R$, and
+> $$
+> R/\ker\varphi\cong \operatorname{im}\varphi
+> $$
+> as rings. The isomorphism sends $r+\ker\varphi$ to $\varphi(r)$
+> [cite: dummit-foote-abstract-algebra section 7.3]
+> [cite: judson-aata Ch. 16.3]
+> [cite: pinter-book-of-abstract-algebra Ch. 19].
+>
+> [!proof]
+> The kernel is an ideal by the kernel theorem. Define
+> $\overline{\varphi}:R/\ker\varphi\to\operatorname{im}\varphi$ by
+> $\overline{\varphi}(r+\ker\varphi)=\varphi(r)$.
+>
+> If $r+\ker\varphi=s+\ker\varphi$, then $r-s\in\ker\varphi$, so
+> $\varphi(r)-\varphi(s)=\varphi(r-s)=0$. Hence $\varphi(r)=\varphi(s)$, and
+> the map is well-defined.
+>
+> It respects addition and multiplication:
+> $$
+> \overline{\varphi}((r+\ker\varphi)+(s+\ker\varphi))
+> =\varphi(r+s)=\varphi(r)+\varphi(s),
+> $$
+> and
+> $$
+> \overline{\varphi}((r+\ker\varphi)(s+\ker\varphi))
+> =\varphi(rs)=\varphi(r)\varphi(s).
+> $$
+> The map is onto the image by definition. Its kernel contains only
+> $\ker\varphi$ as a coset, because $\varphi(r)=0$ means
+> $r\in\ker\varphi$. Therefore it is injective and hence an isomorphism.
+
+## Chinese Remainder Basics
+
+The Chinese Remainder Theorem is a quotient-ring theorem about compatible
+reductions. In first use, it says that reducing modulo two comaximal ideals
+captures the same information as reducing modulo their product.
+
+> [!thm] Chinese Remainder Theorem, two-ideal form {#thm:chinese-remainder-theorem-basic}
+> Let $R$ be a commutative ring with identity, and let $I,J$ be ideals with
+> $I+J=R$. Then the map
+> $$
+> \Phi:R\to R/I\times R/J,\qquad
+> \Phi(r)=(r+I,r+J)
+> $$
+> is a surjective ring homomorphism with kernel $I\cap J$. Also
+> $I\cap J=IJ$, so
+> $$
+> R/IJ\cong R/I\times R/J.
+> $$
+> For integers, if $\gcd(m,n)=1$, this gives
+> $\mathbb{Z}/(mn)\cong \mathbb{Z}/(m)\times\mathbb{Z}/(n)$
+> [cite: dummit-foote-abstract-algebra section 7.6]
+> [cite: judson-aata Theorem 16.43].
+>
+> [!proof]
+> The map $\Phi$ respects addition and multiplication componentwise. Its
+> kernel is the set of $r$ lying in both $I$ and $J$, namely $I\cap J$.
+>
+> Since $I+J=R$, choose $u\in I$ and $v\in J$ with $u+v=1$. Given
+> $(a+I,b+J)$, set $r=b u+a v$. Then modulo $I$, the term $bu$ vanishes and
+> $v=1-u$ is congruent to $1$, so $r+I=a+I$. Modulo $J$, the term $av$
+> vanishes and $u=1-v$ is congruent to $1$, so $r+J=b+J$. Thus $\Phi$ is
+> surjective.
+>
+> Always $IJ\subseteq I\cap J$. If $c\in I\cap J$, then
+> $c=c(u+v)=cu+cv$. Here $cu\in JI=IJ$ because $c\in J$ and $u\in I$, and
+> $cv\in IJ$ because $c\in I$ and $v\in J$. Hence $c\in IJ$. Therefore
+> $I\cap J=IJ$. The isomorphism follows from the First Isomorphism Theorem.
+
+> [!example] CRT modulo fifteen {#ex:crt-mod-fifteen}
+> **Problem.** Solve
+> $a\equiv 2\pmod 3$ and $a\equiv 4\pmod 5$.
+> **Setup.** The ideals $(3)$ and $(5)$ in $\mathbb{Z}$ are comaximal because
+> $2\cdot 3+(-1)\cdot 5=1$.
+> **Steps.**
+> 1. Check candidates congruent to $4$ modulo $5$: $4,9,14,\ldots$.
+> 2. Among these, $14\equiv 2\pmod 3$.
+> 3. CRT gives uniqueness modulo $15$.
+> **Answer.** $a\equiv 14\pmod {15}$.
+> **Check.** $14$ maps to $(2\bmod 3,4\bmod 5)$ under
+> $\mathbb{Z}/(15)\cong\mathbb{Z}/(3)\times\mathbb{Z}/(5)$.
+
+> [!def] Ideals and quotients chapter anchor {#def:abstract-algebra-ideals-and-quotients}
+> In this chapter, **ideals and quotients** means the ring-theoretic passage
+> from absorption-stable subsets to quotient rings, controlled by ideal tests,
+> homomorphism kernels, quotient multiplication, the First Isomorphism
+> Theorem, and the basic Chinese Remainder Theorem.
+
+> [!thm] Ideals and quotients work test {#thm:abstract-algebra-ideals-and-quotients-test}
+> A quotient-ring solution is complete when it names the ambient ring, proves
+> the subset is an ideal rather than only a subring, defines the coset
+> operations, verifies well-defined multiplication or cites the quotient-ring
+> construction, and uses homomorphism or CRT theorems only after their
+> hypotheses are checked.
 
 ### Working Method
 
-1. Restate the task in the vocabulary of Abstract Algebra.
-2. Identify the object and the condition it must satisfy.
-3. Apply the chapter method: identify the structure preserved by a map or created by a quotient.
-4. Record the invariant or hypothesis that makes the move legitimate.
-5. Check the result: check closure, identities, inverses, operation compatibility, and defining relations.
-
-> [!example] Original worked check {#ex:ideals-and-quotients-check}
-> **Problem.** Use ideals and quotients in a small constructed case.
-> **Setup.** Integers modulo 5 form a group under addition because every class has an additive inverse.
-> **Steps.**
-> 1. Name the object.
-> 2. State the allowed move.
-> 3. Carry out the move without dropping hypotheses.
-> 4. Check the result against the original condition.
-> **Answer.** The response is acceptable only when the object, move, invariant,
-> and check are all explicit.
-> **Check.** The verification uses the chapter condition rather than copied
-> wording from a source.
-
-> [!thm] Ideals And Quotients Test {#thm:abstract-algebra-ideals-and-quotients-test}
-> A solution using ideals and quotients is complete when it states the object, names
-> the allowed move, preserves the relevant invariant, and verifies the result
-> by the chapter test.
-> [!proof]
-> Naming the object fixes the type of claim. Naming the move gives the rule
-> being used. Preserving the invariant prevents a disguised change of problem.
-> The final check shows that the proposed answer satisfies the original
-> condition and not merely a similar-looking exercise.
+1. Name the ambient ring $R$ and the subset $I$.
+2. Use the ideal test: additive subgroup plus left and right absorption.
+3. If $I=(a)$ or $I=(a_1,\ldots,a_k)$, translate generators into relations in
+   the quotient.
+4. Define $R/I$ using cosets and representative operations.
+5. Prove multiplication is well-defined when constructing a new quotient.
+6. For a homomorphism, compute kernel and image, then apply the First
+   Isomorphism Theorem.
+7. For CRT, prove comaximality by finding $u\in I$ and $v\in J$ with
+   $u+v=1$.
 
 ## Common Failure Mode
 
-The most common failure here is proving a property of elements while forgetting compatibility with the operation. The repair is to write the
-object and the test before doing any calculation, proof step, or algorithmic
-transformation.
+The most common failure is replacing "ideal" by "subring." A subring is closed
+under its own multiplication, but a quotient ring needs absorption by the
+whole ambient ring. The repair is to test $ri$ and $ir$ before writing $R/I$.
 
-## Practice Directions
+## Exercises
 
-- Give one routine example where the chapter method applies directly.
-- Give one near-miss where a hypothesis fails.
-- Explain why the verification test detects the failure.
-- Create a new exercise by changing the object while keeping the same method.
+**Exercise 1 {#exr:integer-ideal-quotient}.** Show that $(10)$ is an ideal of
+$\mathbb{Z}$ and compute $\mathbb{Z}/(10)$ as a quotient ring.
+
+**Exercise 2 {#exr:fx-x-quotient}.** Let $F$ be a field. Prove that $(x)$ is
+an ideal of $F[x]$ and identify $F[x]/(x)$.
+
+**Exercise 3 {#exr:zx-two-x-kernel}.** Prove that $(2,x)\subseteq
+\mathbb{Z}[x]$ is exactly the set of integer polynomials with even constant
+term.
+
+**Exercise 4 {#exr:quotient-multiplication-proof}.** Prove directly that
+multiplication in $R/I$ is well-defined when $I$ is a two-sided ideal.
+
+**Exercise 5 {#exr:ring-first-iso-zx}.** Let
+$\pi:\mathbb{Z}[x]\to\mathbb{F}_2$ be $\pi(f)=f(0)\bmod 2$. Find
+$\ker\pi$ and apply the ring First Isomorphism Theorem.
+
+**Exercise 6 {#exr:crt-fifteen}.** Use the Chinese Remainder Theorem to solve
+$a\equiv 1\pmod 3$ and $a\equiv 2\pmod 5$.
+
+**Exercise 7 {#exr:subring-not-ideal}.** Give a subring that is not an ideal,
+and explain exactly which ideal condition fails.
+
+**Exercise 8 {#exr:two-x-error-diagnosis}.** A student says:
+"In $\mathbb{Z}[x]$, the ideal $(2,x)$ is just $(2)$, since both make
+coefficients even." Diagnose the error.
+
+## Complete Solutions
+
+**Solution 1 {#sol:integer-ideal-quotient}.** The set $(10)=10\mathbb{Z}$ is
+nonempty and closed under subtraction:
+$10a-10b=10(a-b)$. If $m\in\mathbb{Z}$ and $10a\in(10)$, then
+$m(10a)=10(ma)\in(10)$. Thus $(10)$ is an ideal. The quotient
+$\mathbb{Z}/(10)$ has classes $\overline{0},\ldots,\overline{9}$ with
+addition and multiplication modulo $10$.
+
+**Solution 2 {#sol:fx-x-quotient}.** The set $(x)$ consists of all multiples
+of $x$. It is an ideal because sums, differences, and products by arbitrary
+polynomials remain multiples of $x$. Evaluation at $0$ is a surjective ring
+homomorphism $\varepsilon:F[x]\to F$, and its kernel is exactly $(x)$. Hence
+$F[x]/(x)\cong F$ by the First Isomorphism Theorem.
+
+**Solution 3 {#sol:zx-two-x-kernel}.** Every element of $(2,x)$ has the form
+$2a(x)+xb(x)$. Its constant term is twice the constant term of $a(x)$, hence
+even. Conversely, if
+$f(x)=c_0+c_1x+\cdots+c_nx^n$ has even constant term $c_0=2k$, then
+$$
+f(x)=2k+x(c_1+c_2x+\cdots+c_nx^{n-1}),
+$$
+so $f(x)\in(2,x)$. Therefore $(2,x)$ is exactly the set of integer
+polynomials with even constant term.
+
+**Solution 4 {#sol:quotient-multiplication-proof}.** Suppose
+$r+I=r'+I$ and $s+I=s'+I$. Then $r'=r+i$ and $s'=s+j$ for some $i,j\in I$.
+Now
+$$
+r's'-rs=(r+i)(s+j)-rs=rj+is+ij.
+$$
+Because $I$ is a two-sided ideal, each term on the right lies in $I$.
+Therefore $r's'+I=rs+I$, so the product does not depend on representatives.
+
+**Solution 5 {#sol:ring-first-iso-zx}.** The map $\pi$ is a ring homomorphism
+because constant terms add and multiply, and reduction modulo $2$ is a ring
+homomorphism. Its kernel is the set of polynomials whose constant term is
+even, which is $(2,x)$ by Solution 3. The image is all of $\mathbb{F}_2$,
+because constants $0$ and $1$ occur. Thus
+$$
+\mathbb{Z}[x]/(2,x)\cong\mathbb{F}_2.
+$$
+
+**Solution 6 {#sol:crt-fifteen}.** Since $(3)+(5)=\mathbb{Z}$, CRT applies.
+Numbers congruent to $2$ modulo $5$ are $2,7,12,\ldots$. Among these,
+$7\equiv1\pmod 3$. Therefore
+$a\equiv7\pmod{15}$. The solution class is unique modulo $15$.
+
+**Solution 7 {#sol:subring-not-ideal}.** The inclusion
+$\mathbb{Z}\subseteq\mathbb{Q}$ gives a subring that is not an ideal. It is
+closed under integer addition and multiplication, but it does not absorb
+multiplication by all rational numbers: $(1/2)\cdot1=1/2$ is not in
+$\mathbb{Z}$.
+
+**Solution 8 {#sol:two-x-error-diagnosis}.** The ideal $(2)$ consists of
+polynomials all of whose coefficients are even. The polynomial $x$ is not in
+$(2)$, because its $x$-coefficient is $1$. But $x$ is a generator of
+$(2,x)$, so $x\in(2,x)$. The two ideals are different. The quotient by
+$(2)$ is $\mathbb{F}_2[x]$, where $x$ remains visible; the quotient by
+$(2,x)$ is $\mathbb{F}_2$, where $x$ is also set equal to $0$.
 
 ## Replies
 
-To the first objection: procedures are included, but they are organized by the
-object and invariant they act on. To the second: examples help after the
-definition is stable; without the definition, imitation has no reliable target.
+To the first objection: a subring has enough closure to be a ring in its own
+right, but quotienting needs compatibility with multiplication by the whole
+ambient ring. That compatibility is exactly ideal absorption.
+
+To the second objection: the product rule for cosets mentions representatives,
+so it is not automatic. The proof that
+$(r+I)(s+I)=rs+I$ is independent of representatives is the central reason
+ideals, rather than arbitrary additive subgroups or subrings, control quotient
+rings.

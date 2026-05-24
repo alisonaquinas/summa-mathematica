@@ -121,13 +121,27 @@ topics:
   - 06-rings#thm:abstract-algebra-rings-test
 - id: topic-ideals-and-quotients
   source: abstract-algebra-repo-derived
-  source_note: Repo-derived source records the teaching intent for Ideals And Quotients.
+  source_note: Repo-derived clean-room source remains the drafting spine. Real-source verification maps ideals, ideal tests, principal ideals, quotient rings, ring homomorphisms, the First Isomorphism Theorem for rings, and Chinese Remainder Theorem basics to Dummit-Foote sections 7.3 and 7.6, Judson Ch. 16.3-16.4 and Theorem 16.43, and Pinter Ch. 18-19 as boundary and pedagogy checks. The chapter now includes original examples for (n) in Z, (x) in F[x], and (2,x) in Z[x], plus complete routine, conceptual, proof, synthesis, and error-diagnosis exercises.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
+  - 07-ideals-and-quotients#def:ideal
+  - 07-ideals-and-quotients#thm:ideal-test
+  - 07-ideals-and-quotients#def:principal-ideal
+  - 07-ideals-and-quotients#def:ring-homomorphism
+  - 07-ideals-and-quotients#def:ring-kernel-image
+  - 07-ideals-and-quotients#def:quotient-ring
+  - 07-ideals-and-quotients#thm:quotient-ring-construction
+  - 07-ideals-and-quotients#thm:ring-first-isomorphism-theorem
+  - 07-ideals-and-quotients#thm:chinese-remainder-theorem-basic
   - 07-ideals-and-quotients#def:abstract-algebra-ideals-and-quotients
   - 07-ideals-and-quotients#thm:abstract-algebra-ideals-and-quotients-test
+  - 07-ideals-and-quotients#ex:ideal-vs-subring
+  - 07-ideals-and-quotients#ex:integer-principal-quotient
+  - 07-ideals-and-quotients#ex:polynomial-x-quotient
+  - 07-ideals-and-quotients#ex:zx-two-x-quotient
+  - 07-ideals-and-quotients#ex:crt-mod-fifteen
 - id: topic-polynomial-rings
   source: abstract-algebra-repo-derived
   source_note: Repo-derived source records the teaching intent for Polynomial Rings.

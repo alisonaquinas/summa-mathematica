@@ -1,30 +1,110 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:ideals-and-quotients-concept",
+      "type": "routine-ideal-check",
+      "anchor": "exr:integer-ideal-quotient",
       "difficulty": "routine",
-      "originality_signature": "ideals-and-quotients-concept-original",
-      "solution_anchor": "sol:ideals-and-quotients-concept"
+      "originality_signature": "show-10z-ideal-and-compute-z-mod-10",
+      "solution_anchor": "sol:integer-ideal-quotient",
+      "problem": "Show that (10) is an ideal of Z and compute Z/(10) as a quotient ring."
+    },
+    {
+      "type": "conceptual-quotient",
+      "anchor": "exr:fx-x-quotient",
+      "difficulty": "routine",
+      "originality_signature": "fx-mod-x-via-evaluation-at-zero",
+      "solution_anchor": "sol:fx-x-quotient",
+      "problem": "Let F be a field. Prove that (x) is an ideal of F[x] and identify F[x]/(x)."
+    },
+    {
+      "type": "ideal-description",
+      "anchor": "exr:zx-two-x-kernel",
+      "difficulty": "medium",
+      "originality_signature": "two-x-ideal-even-constant-term",
+      "solution_anchor": "sol:zx-two-x-kernel",
+      "problem": "Prove that (2,x) in Z[x] is exactly the set of integer polynomials with even constant term."
+    },
+    {
+      "type": "proof",
+      "anchor": "exr:quotient-multiplication-proof",
+      "difficulty": "medium",
+      "originality_signature": "direct-proof-quotient-ring-multiplication-well-defined",
+      "solution_anchor": "sol:quotient-multiplication-proof",
+      "problem": "Prove directly that multiplication in R/I is well-defined when I is a two-sided ideal."
+    },
+    {
+      "type": "homomorphism-application",
+      "anchor": "exr:ring-first-iso-zx",
+      "difficulty": "medium",
+      "originality_signature": "zx-to-f2-evaluation-mod-two-first-iso",
+      "solution_anchor": "sol:ring-first-iso-zx",
+      "problem": "Let pi:Z[x]->F_2 be pi(f)=f(0) mod 2. Find ker pi and apply the ring First Isomorphism Theorem."
     },
     {
       "type": "synthesis",
-      "anchor": "exr:ideals-and-quotients-synthesis",
+      "anchor": "exr:crt-fifteen",
       "difficulty": "medium",
-      "originality_signature": "ideals-and-quotients-synthesis-original",
-      "solution_anchor": "sol:ideals-and-quotients-synthesis"
+      "originality_signature": "crt-system-mod-three-five-answer-seven",
+      "solution_anchor": "sol:crt-fifteen",
+      "problem": "Use the Chinese Remainder Theorem to solve a == 1 mod 3 and a == 2 mod 5."
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:subring-not-ideal",
+      "difficulty": "routine",
+      "originality_signature": "z-subring-q-not-ideal-absorption-failure",
+      "solution_anchor": "sol:subring-not-ideal",
+      "problem": "Give a subring that is not an ideal, and explain exactly which ideal condition fails."
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:two-x-error-diagnosis",
+      "difficulty": "medium",
+      "originality_signature": "diagnose-confusing-two-x-with-two-in-zx",
+      "solution_anchor": "sol:two-x-error-diagnosis",
+      "problem": "Diagnose the claim that in Z[x], the ideal (2,x) is just (2), since both make coefficients even."
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:ideals-and-quotients-concept",
-      "exercise_anchor": "exr:ideals-and-quotients-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:integer-ideal-quotient",
+      "exercise_anchor": "exr:integer-ideal-quotient",
+      "solution": "(10)=10Z is nonempty, closed under subtraction, and absorbs multiplication by every integer. The quotient Z/(10) has classes 0-bar through 9-bar with addition and multiplication modulo 10."
     },
     {
-      "anchor": "sol:ideals-and-quotients-synthesis",
-      "exercise_anchor": "exr:ideals-and-quotients-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:fx-x-quotient",
+      "exercise_anchor": "exr:fx-x-quotient",
+      "solution": "(x) is closed under sums, differences, and multiplication by arbitrary polynomials because multiples of x remain multiples of x. Evaluation at 0 maps F[x] onto F with kernel (x), so F[x]/(x) is isomorphic to F."
+    },
+    {
+      "anchor": "sol:zx-two-x-kernel",
+      "exercise_anchor": "exr:zx-two-x-kernel",
+      "solution": "Any element 2a(x)+xb(x) has even constant term. Conversely, if f(x)=c0+c1x+...+cnx^n has c0=2k, then f(x)=2k+x(c1+c2x+...+cnx^(n-1)), so f(x) is in (2,x)."
+    },
+    {
+      "anchor": "sol:quotient-multiplication-proof",
+      "exercise_anchor": "exr:quotient-multiplication-proof",
+      "solution": "If r'=r+i and s'=s+j with i,j in I, then r's'-rs=rj+is+ij. Since I is two-sided, all three terms lie in I, so r's'+I=rs+I."
+    },
+    {
+      "anchor": "sol:ring-first-iso-zx",
+      "exercise_anchor": "exr:ring-first-iso-zx",
+      "solution": "The kernel is the polynomials with even constant term, namely (2,x). The image is F_2, so the First Isomorphism Theorem gives Z[x]/(2,x) is isomorphic to F_2."
+    },
+    {
+      "anchor": "sol:crt-fifteen",
+      "exercise_anchor": "exr:crt-fifteen",
+      "solution": "(3)+(5)=Z, so CRT applies. Numbers congruent to 2 modulo 5 are 2, 7, 12, ...; 7 is congruent to 1 modulo 3. Thus a is congruent to 7 modulo 15."
+    },
+    {
+      "anchor": "sol:subring-not-ideal",
+      "exercise_anchor": "exr:subring-not-ideal",
+      "solution": "Z is a subring of Q but not an ideal of Q because (1/2)*1=1/2 is not in Z. Absorption by all ambient-ring elements fails."
+    },
+    {
+      "anchor": "sol:two-x-error-diagnosis",
+      "exercise_anchor": "exr:two-x-error-diagnosis",
+      "solution": "(2) consists of polynomials all of whose coefficients are even. The polynomial x is not in (2), but x is in (2,x). Thus (2,x) is larger; Z[x]/(2) keeps x, while Z[x]/(2,x) sets x to 0."
     }
   ]
 }

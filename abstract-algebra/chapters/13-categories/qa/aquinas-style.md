@@ -1,12 +1,13 @@
 # Aquinas Style Scorecard
 
-score: 16/20
+score: 18/20
 
-- question form: present
-- objections: two learner objections are included
-- contrary section: present
-- main answer: definition and test answer the question
-- replies: replies address both objections
-- logical flow: object, operation, verification
+- question form: asks whether category language is vocabulary or precise algebraic tracking
+- objections: two serious objections are included, one about abstraction and one about diagrams
+- contrary section: present and tied to objects, morphisms, and compatibility
+- main answer: formal definitions of category, functor, and natural transformation with algebraic examples
+- replies: replies address both objections without overclaiming
+- logical flow: category axioms -> algebraic examples -> functors -> naturality -> verification test
 - voice: impersonal and restrained
-- term control: core terms are stable
+- term control: `Grp`, `Ring`, `R-Mod`, `Field`, functor, and naturality are defined before use
+- remaining style note: chapter is denser than a first-contact appendix, but density is justified by the audit scope

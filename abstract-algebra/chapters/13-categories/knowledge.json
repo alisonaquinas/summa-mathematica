@@ -2,18 +2,74 @@
   "chapter": "13-categories",
   "definitions": [
     {
+      "id": "def:category",
+      "deps": [
+        "03-homomorphisms#def:abstract-algebra-homomorphisms"
+      ]
+    },
+    {
+      "id": "def:algebraic-categories",
+      "deps": [
+        "def:category",
+        "01-groups#def:abstract-algebra-groups",
+        "06-rings#def:ring-with-identity",
+        "09-modules#def:left-module",
+        "10-fields#def:field"
+      ]
+    },
+    {
+      "id": "def:functor",
+      "deps": [
+        "def:category"
+      ]
+    },
+    {
+      "id": "def:natural-transformation",
+      "deps": [
+        "def:functor"
+      ]
+    },
+    {
       "id": "def:abstract-algebra-categories",
-      "term": "Categories"
+      "deps": []
     }
   ],
   "theorems": [
     {
+      "id": "prop:algebraic-examples-are-categories",
+      "deps": [
+        "def:category",
+        "def:algebraic-categories"
+      ]
+    },
+    {
+      "id": "prop:forgetful-and-unit-functors",
+      "deps": [
+        "def:functor",
+        "def:algebraic-categories"
+      ]
+    },
+    {
       "id": "thm:abstract-algebra-categories-test",
-      "term": "Categories Test"
+      "deps": [
+        "def:category",
+        "def:functor",
+        "def:natural-transformation"
+      ]
     }
   ],
   "exports": [
+    "def:category",
+    "def:algebraic-categories",
+    "prop:algebraic-examples-are-categories",
+    "def:functor",
+    "prop:forgetful-and-unit-functors",
+    "def:natural-transformation",
     "def:abstract-algebra-categories",
-    "thm:abstract-algebra-categories-test"
+    "thm:abstract-algebra-categories-test",
+    "ex:grp-category-check",
+    "ex:unit-group-functor",
+    "ex:double-dual-naturality",
+    "ex:abelianization-naturality"
   ]
 }

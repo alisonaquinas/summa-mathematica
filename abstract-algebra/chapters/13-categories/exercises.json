@@ -1,30 +1,84 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:categories-concept",
+      "type": "routine-category-axioms-grp",
+      "anchor": "exr:grp-category-axioms",
       "difficulty": "routine",
-      "originality_signature": "categories-concept-original",
-      "solution_anchor": "sol:categories-concept"
+      "originality_signature": "grp-identity-composition-category-axioms-original",
+      "solution_anchor": "sol:grp-category-axioms",
+      "problem": "In Grp, prove directly that identity maps are morphisms and composites of group homomorphisms are group homomorphisms."
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:categories-synthesis",
+      "type": "routine-category-axioms-rmod",
+      "anchor": "exr:rmod-category-axioms",
+      "difficulty": "routine",
+      "originality_signature": "rmod-fixed-ring-category-check-original",
+      "solution_anchor": "sol:rmod-category-axioms",
+      "problem": "For a unital ring R, prove that R-Mod is a category."
+    },
+    {
+      "type": "proof-functoriality-unit-group",
+      "anchor": "exr:unit-functor-proof",
       "difficulty": "medium",
-      "originality_signature": "categories-synthesis-original",
-      "solution_anchor": "sol:categories-synthesis"
+      "originality_signature": "unit-group-functor-ring-to-grp-proof-original",
+      "solution_anchor": "sol:unit-functor-proof",
+      "problem": "Prove functoriality of the unit-group construction from unital rings to groups."
+    },
+    {
+      "type": "naturality-square-double-dual",
+      "anchor": "exr:double-dual-square",
+      "difficulty": "medium",
+      "originality_signature": "module-double-dual-evaluation-naturality-original",
+      "solution_anchor": "sol:double-dual-square",
+      "problem": "For a commutative ring R and an R-linear map f:M->N, write and prove the naturality square for the evaluation maps M->M**."
+    },
+    {
+      "type": "error-diagnosis-field-category",
+      "anchor": "exr:field-category-caveat",
+      "difficulty": "medium",
+      "originality_signature": "field-category-quotient-caveat-error-diagnosis-original",
+      "solution_anchor": "sol:field-category-caveat",
+      "problem": "Diagnose the claim that Field has the same quotient behavior as Ring because fields are rings."
+    },
+    {
+      "type": "synthesis-abelianization-naturality",
+      "anchor": "exr:abelianization-square",
+      "difficulty": "medium",
+      "originality_signature": "abelianization-natural-quotient-square-original",
+      "solution_anchor": "sol:abelianization-square",
+      "problem": "For a group homomorphism f:G->H, prove that f induces a homomorphism G/[G,G]->H/[H,H] and that the abelianization square commutes."
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:categories-concept",
-      "exercise_anchor": "exr:categories-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:grp-category-axioms",
+      "exercise_anchor": "exr:grp-category-axioms",
+      "solution": "The identity map on a group preserves multiplication. If phi:G->H and psi:H->K are homomorphisms, then (psi after phi)(xy)=psi(phi(xy))=psi(phi(x)phi(y))=psi(phi(x))psi(phi(y)), so the composite is a homomorphism. Function composition supplies associativity and identity laws."
     },
     {
-      "anchor": "sol:categories-synthesis",
-      "exercise_anchor": "exr:categories-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:rmod-category-axioms",
+      "exercise_anchor": "exr:rmod-category-axioms",
+      "solution": "The identity map on an R-module is additive and R-linear. A composite of R-linear maps is additive and satisfies (g after f)(rm)=g(rf(m))=r g(f(m)). Associativity and identity laws are inherited from ordinary functions, so R-Mod is a category."
+    },
+    {
+      "anchor": "sol:unit-functor-proof",
+      "exercise_anchor": "exr:unit-functor-proof",
+      "solution": "A unital ring homomorphism alpha:A->B sends a unit u with inverse v to alpha(u), whose inverse is alpha(v). Thus alpha restricts to a group homomorphism A^times->B^times. The identity ring map restricts to the identity on units, and (beta after alpha)^times(u)=beta(alpha(u))=(beta^times after alpha^times)(u), so composition is preserved."
+    },
+    {
+      "anchor": "sol:double-dual-square",
+      "exercise_anchor": "exr:double-dual-square",
+      "solution": "The square is M -> M** over N -> N**, with vertical maps f and f** and horizontal maps eta_M and eta_N. For m in M and mu in N*, (f** after eta_M(m))(mu)=eta_M(m)(mu after f)=mu(f(m)), while (eta_N after f(m))(mu)=mu(f(m)). The two paths agree, so the square commutes."
+    },
+    {
+      "anchor": "sol:field-category-caveat",
+      "exercise_anchor": "exr:field-category-caveat",
+      "solution": "Fields with unital field homomorphisms do form a category. The false part is the quotient claim. A field has only the ideals 0 and the whole field, and unital homomorphisms between fields are injective, so kernels and quotients do not supply field examples the way they supply ring examples."
+    },
+    {
+      "anchor": "sol:abelianization-square",
+      "exercise_anchor": "exr:abelianization-square",
+      "solution": "A homomorphism sends commutators to commutators, so f([G,G]) is contained in [H,H]. Therefore f_ab(g[G,G])=f(g)[H,H] is well-defined. Then (f_ab q_G)(g)=f(g)[H,H]=(q_H f)(g), so the naturality square commutes."
     }
   ]
 }

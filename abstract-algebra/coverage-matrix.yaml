@@ -255,11 +255,17 @@ topics:
   - 12-galois-correspondence#ex:non-galois-cubic-warning
 - id: topic-categories
   source: abstract-algebra-repo-derived
-  source_note: Repo-derived source records the teaching intent for Categories.
+  source_note: Repo-derived source remains the repository-owned drafting spine. Real-source verification maps category axioms, functors, natural transformations, algebraic categories, and universal-property motivation to Dummit-Foote Appendix II, with concrete group/ring/module/field checks cross-checked against Dummit-Foote Ch. 5, Ch. 7, and Ch. 10, Judson Ch. 3-20, and Pinter Ch. 12-28. The chapter now includes original category-axiom checks, two functoriality proofs, naturality-square examples, field caveats, and complete exercises.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
+  - 13-categories#def:category
+  - 13-categories#def:algebraic-categories
+  - 13-categories#prop:algebraic-examples-are-categories
+  - 13-categories#def:functor
+  - 13-categories#prop:forgetful-and-unit-functors
+  - 13-categories#def:natural-transformation
   - 13-categories#def:abstract-algebra-categories
   - 13-categories#thm:abstract-algebra-categories-test
 - id: topic-universal-properties

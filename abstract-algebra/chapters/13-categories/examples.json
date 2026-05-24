@@ -1,14 +1,52 @@
 [
   {
-    "id": "ex:categories-check",
-    "problem": "Check a constructed categories response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:grp-category-check",
+    "problem": "Verify that the two maps\n$\\varphi:\\mathbb Z\\to\\mathbb Z/6\\mathbb Z$, $\\varphi(n)=\\overline n$, and\n$\\psi:\\mathbb Z/6\\mathbb Z\\to\\mathbb Z/3\\mathbb Z$,\n$\\psi(\\overline n)=\\overline n$, compose as morphisms in `Grp`.",
+    "setup": "All groups are written additively. The target of $\\varphi$ is the\nsource of $\\psi$, so composition is type-correct.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Check that $\\varphi(m+n)=\\varphi(m)+\\varphi(n)$.",
+      "Check that $\\psi$ is well-defined and additive.",
+      "Compute $(\\psi\\circ\\varphi)(n)$.",
+      "Check that the composite is still a group homomorphism."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The composite sends $n$ to its residue class modulo $3$:\n$$\n(\\psi\\circ\\varphi)(n)=\\overline n\\in\\mathbb Z/3\\mathbb Z.\n$$\nIt is additive, so it is a morphism in `Grp`.",
+    "check": "The example checks both the algebraic condition on morphisms and\nthe categorical condition that composable morphisms have a legal composite."
+  },
+  {
+    "id": "ex:unit-group-functor",
+    "problem": "Let $\\rho:\\mathbb Z\\to\\mathbb Z/5\\mathbb Z$ be the quotient\nring homomorphism. Compute the induced group homomorphism\n$\\rho^\\times:\\mathbb Z^\\times\\to(\\mathbb Z/5\\mathbb Z)^\\times$.",
+    "setup": "The units of $\\mathbb Z$ are $\\{1,-1\\}$. The units modulo $5$ are\n$\\{\\overline1,\\overline2,\\overline3,\\overline4\\}$.",
+    "steps": [
+      "Restrict $\\rho$ to the units of $\\mathbb Z$.",
+      "Check that the images are units modulo $5$.",
+      "Verify preservation of multiplication on the two-element group."
+    ],
+    "answer": "The induced map is\n$$\n\\rho^\\times(1)=\\overline1,\\qquad\n\\rho^\\times(-1)=\\overline4.\n$$",
+    "check": "Since $(-1)^2=1$ and $\\overline4^2=\\overline1$ modulo $5$, the\nrestricted map is a group homomorphism."
+  },
+  {
+    "id": "ex:double-dual-naturality",
+    "problem": "Let $R$ be a commutative ring and let $M^*=\\operatorname{Hom}_R(M,R)$.\nShow that the maps $\\eta_M:M\\to M^{**}$ defined by\n$\\eta_M(m)(\\lambda)=\\lambda(m)$ form a natural transformation from the\nidentity functor on `R-Mod` to the double-dual functor.",
+    "setup": "For an $R$-linear map $f:M\\to N$, the double-dual map\n$f^{**}:M^{**}\\to N^{**}$ is defined by\n$f^{**}(\\Phi)(\\mu)=\\Phi(\\mu\\circ f)$ for $\\mu\\in N^*$.",
+    "steps": [
+      "Start with $m\\in M$ and $\\mu\\in N^*$.",
+      "Compute $(f^{**}\\circ\\eta_M)(m)(\\mu)$.",
+      "Compute $(\\eta_N\\circ f)(m)(\\mu)$.",
+      "Compare the two expressions."
+    ],
+    "answer": "Both sides equal $\\mu(f(m))$:\n$$\n(f^{**}\\eta_M(m))(\\mu)=\\eta_M(m)(\\mu\\circ f)\n=(\\mu\\circ f)(m)=\\mu(f(m))=\\eta_N(f(m))(\\mu).\n$$\nTherefore $f^{**}\\circ\\eta_M=\\eta_N\\circ f$.",
+    "check": "The square commutes for an arbitrary $R$-linear map $f$, so the\ncomponents $\\eta_M$ are natural, not merely object-by-object maps."
+  },
+  {
+    "id": "ex:abelianization-naturality",
+    "problem": "For each group $G$, let $q_G:G\\to G/[G,G]$ be the quotient by\nthe commutator subgroup. Show that the maps $q_G$ form a natural\ntransformation from the identity functor on `Grp` to the abelianization\nfunctor followed by the inclusion of abelian groups into groups.",
+    "setup": "A group homomorphism $f:G\\to H$ sends commutators in $G$ to\ncommutators in $H$, so it induces\n$f_{\\operatorname{ab}}:G/[G,G]\\to H/[H,H]$ by\n$f_{\\operatorname{ab}}(g[G,G])=f(g)[H,H]$.",
+    "steps": [
+      "Apply $q_G$ to $g\\in G$, then apply $f_{\\operatorname{ab}}$.",
+      "Apply $f$ to $g$, then apply $q_H$.",
+      "Compare the two cosets in $H/[H,H]$."
+    ],
+    "answer": "Both paths send $g$ to $f(g)[H,H]$:\n$$\n(f_{\\operatorname{ab}}\\circ q_G)(g)=f(g)[H,H]\n=(q_H\\circ f)(g).\n$$\nHence the naturality square commutes.",
+    "check": "The square is not a slogan about quotients. It uses the concrete\nfact that homomorphisms carry commutators to commutators, so the induced map\non quotient groups is well-defined [cite: dummit-foote-abstract-algebra Ch. 5]."
   }
 ]

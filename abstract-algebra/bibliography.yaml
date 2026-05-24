@@ -21,7 +21,7 @@ dummit-foote-abstract-algebra:
   source_role: boundary-check
   rights_class: restricted-reference
   access_date: '2026-05-22'
-  note: Used only to verify standard group definitions, Part II ring definitions, ideals, fields, quotient rings, polynomial rings, Euclidean domains, irreducibility criteria, Part III module definitions, submodules, quotients, homomorphisms, exact sequences, tensor products, PID-structure-theorem hypotheses, Part IV first field-extension constructions, and Part IV Ch. 14 Galois extensions, automorphism groups, the Fundamental Theorem, and normal-subgroup correspondence.
+  note: Used only to verify standard group definitions, Part II ring definitions, ideals, fields, quotient rings, polynomial rings, Euclidean domains, irreducibility criteria, Part III module definitions, submodules, quotients, homomorphisms, exact sequences, tensor products, PID-structure-theorem hypotheses, Part IV first field-extension constructions, Part IV Ch. 14 Galois extensions, automorphism groups, the Fundamental Theorem, and normal-subgroup correspondence, and Appendix II category, functor, and natural-transformation definitions.
 pinter-book-of-abstract-algebra:
   title: A Book of Abstract Algebra
   author: Charles C. Pinter

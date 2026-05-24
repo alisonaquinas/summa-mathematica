@@ -8,7 +8,11 @@ kg_deps: []
 exports:
   - def:statement
   - def:quantifier-scope
+  - def:logical-negation
+  - def:biconditional
+  - def:vacuous-truth
   - prop:implication-test
+  - prop:quantifier-negation-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
@@ -67,6 +71,89 @@ may allow different students for different problems.
 > 3. The third sentence makes an existence claim, so it is a statement.
 > **Answer.** Statements: 1 and 3. Non-statement: 2.
 > **Check.** Each answer follows from whether the sentence can be true or false.
+
+> [!def] Logical negation {#def:logical-negation}
+> The negation of a statement is the statement that is true exactly when the
+> original statement is false.
+
+Negation must be attached to the whole claim. The negation of "every submitted
+solution is correct" is not "every submitted solution is incorrect." It is
+"some submitted solution is not correct." One counterexample defeats a
+universal claim.
+
+> [!def] Biconditional {#def:biconditional}
+> A biconditional `P if and only if Q` means both implications: `P -> Q` and
+> `Q -> P`.
+
+The phrase "if and only if" creates two proof obligations. To prove `n` is even
+if and only if `n^2` is even, one direction starts with `n` even, and the other
+direction starts with `n^2` even. A proof of only one direction is incomplete.
+
+> [!def] Vacuous truth {#def:vacuous-truth}
+> A universal conditional is vacuously true when there are no objects satisfying
+> its hypothesis.
+
+"Every integer in the empty set is odd" is true in the proof sense: there is no
+integer in the empty set that could violate the conclusion. Vacuous truth is
+not a claim that oddness was inspected; it is a claim that no counterexample
+exists inside the stated domain.
+
+> [!prop] Quantifier negation test {#prop:quantifier-negation-test}
+> To negate a quantified statement, change universal quantifiers to existential
+> quantifiers, change existential quantifiers to universal quantifiers, and
+> negate the final predicate.
+> [!proof]
+> A universal statement fails exactly when at least one counterexample exists.
+> An existential statement fails exactly when every candidate fails the
+> predicate. Applying this rule inside each quantifier scope gives the test.
+
+### Truth Tables And Connectives
+
+For beginning proof work, the useful truth-table facts are these:
+
+| Form | True when | False when |
+|---|---|---|
+| `P and Q` | both `P` and `Q` are true | at least one is false |
+| `P or Q` | at least one of `P`, `Q` is true | both are false |
+| `P -> Q` | `P` is false or `Q` is true | `P` true and `Q` false |
+| `P <-> Q` | `P` and `Q` have the same truth value | their truth values differ |
+
+The only false row of an implication is the row with true hypothesis and false
+conclusion. That row explains both counterexamples and vacuous truth.
+
+> [!example] Truth-table check {#ex:truth-table-implication}
+> **Problem.** Decide when the implication "if a card is marked `A`, then it is
+> blue" is false.
+> **Setup.** Use the false row of `P -> Q`: hypothesis true and conclusion
+> false.
+> **Steps.**
+> 1. Let `P` be "the card is marked `A`."
+> 2. Let `Q` be "the card is blue."
+> 3. The implication is false exactly when the card is marked `A` and is not
+> blue.
+> **Answer.** A nonblue card marked `A` is the counterexample.
+> **Check.** Cards not marked `A` do not test the promise.
+
+> [!example] Negating nested quantifiers {#ex:nested-quantifier-negation}
+> **Problem.** Negate: "For every problem `p`, there exists a student `s` who
+> solved `p`."
+> **Setup.** Change `for every` to `there exists`, change `there exists` to
+> `for every`, then negate the predicate.
+> **Steps.**
+> 1. The original form is `forall p exists s solved(s,p)`.
+> 2. Its negation begins `exists p forall s`.
+> 3. The final predicate becomes `not solved(s,p)`.
+> **Answer.** "There is a problem `p` such that no student solved `p`."
+> **Check.** This says one problem was missed by all students, not that every
+> problem was missed.
+
+## Practice
+
+1. Make a truth table for `P -> Q` and identify the single false row.
+2. Negate one universal statement, one existential statement, and one nested
+   quantified statement.
+3. Rewrite a biconditional as two implications.
+4. Explain why a universal claim over the empty set has no counterexample.
 
 ## Replies
 

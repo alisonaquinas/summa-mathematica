@@ -7,7 +7,9 @@
       "If `x in A intersect (B union C)`, then `x in A` and `x in B union C`.",
       "Thus `x in A` and either `x in B` or `x in C`.",
       "Hence either `x in A intersect B` or `x in A intersect C`.",
-      "The reverse direction follows by reading the same implications backward."
+      "Conversely, if `x in (A intersect B) union (A intersect C)`, then either",
+      "In the first case, `x in A` and `x in B`; in the second, `x in A` and",
+      "Therefore `x in A` and `x in B union C`, so `x in A intersect (B union C)`."
     ],
     "answer": "The two sides have exactly the same elements.",
     "check": "The proof uses membership logic, not a diagram alone."
@@ -19,9 +21,35 @@
     "steps": [
       "`x in (A union B)^c` means `x in U` and `x notin A union B`.",
       "That means `x in U`, `x notin A`, and `x notin B`.",
-      "Therefore `x in A^c` and `x in B^c`."
+      "Therefore `x in A^c` and `x in B^c`.",
+      "Conversely, if `x in A^c intersect B^c`, then `x in U`, `x notin A`, and",
+      "Hence `x notin A union B`, so `x in (A union B)^c`."
     ],
-    "answer": "This proves one containment; the reverse uses the same\ntranslations in reverse order.",
+    "answer": "The two sets have the same elements.",
     "check": "The universal set is kept visible in the complement statement."
+  },
+  {
+    "id": "ex:difference-containment",
+    "problem": "Prove `A \\ (B union C) subseteq A \\ B`.",
+    "setup": "Start with an arbitrary element of the left side.",
+    "steps": [
+      "Let `x in A \\ (B union C)`.",
+      "Then `x in A` and `x notin B union C`.",
+      "Since `x notin B union C`, in particular `x notin B`."
+    ],
+    "answer": "`x in A \\ B`, so `A \\ (B union C) subseteq A \\ B`.",
+    "check": "The proof uses the difference membership rule directly."
+  },
+  {
+    "id": "ex:indexed-family-membership",
+    "problem": "Let `A_n={n,n+1}` for positive integers `n`. Decide whether `3`\nlies in `union_n A_n` and in `intersect_n A_n`.",
+    "setup": "Union asks for some index. Intersection asks for every index.",
+    "steps": [
+      "Since `3 in A_2={2,3}`, `3 in union_n A_n`.",
+      "But `3 notin A_4={4,5}`.",
+      "Therefore `3 notin intersect_n A_n`."
+    ],
+    "answer": "`3` is in the indexed union but not in the indexed intersection.",
+    "check": "The union witness is one index; the intersection failure is one\ncounterindex."
   }
 ]

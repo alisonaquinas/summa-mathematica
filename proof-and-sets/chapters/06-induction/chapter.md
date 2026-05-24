@@ -10,6 +10,10 @@ kg_deps:
     - def:induction
   def:strong-induction:
     - def:induction
+  def:recursive-definition:
+    - def:induction
+  def:induction-invariant:
+    - def:induction
   thm:induction-test:
     - def:induction-statement
     - def:strong-induction
@@ -17,6 +21,8 @@ exports:
   - def:induction
   - def:induction-statement
   - def:strong-induction
+  - def:recursive-definition
+  - def:induction-invariant
   - thm:induction-test
 ---
 
@@ -65,6 +71,20 @@ Strong induction is useful when the next case depends on more than the
 immediately previous case. The conclusion is the same: every case from the
 starting index onward holds.
 
+> [!def] Recursive definition {#def:recursive-definition}
+> A recursive definition gives starting values and a rule for constructing later
+> values from earlier values.
+
+Induction proves facts about recursively defined objects because both have the
+same chain shape: base information first, then a rule for moving forward.
+
+> [!def] Induction invariant {#def:induction-invariant}
+> An induction invariant is a property that remains true at every stage of a
+> recursive or step-by-step construction.
+
+Invariant proofs must state the property before the step begins. The step then
+shows that one legal move preserves the property.
+
 > [!thm] Induction test {#thm:induction-test}
 > An induction proof is complete when it states `P(n)`, proves the correct base
 > case, states the induction hypothesis with the correct scope, proves the
@@ -88,16 +108,54 @@ starting index onward holds.
 > **Answer.** This is exactly `P(k+1)`, so the formula holds for all `n >= 1`.
 > **Check.** The step uses `P(k)` to prove `P(k+1)`, not to restate `P(k)`.
 
-> [!example] Strong induction setup {#ex:strong-induction-setup}
-> **Problem.** Explain the setup for proving that every integer `n >= 2` can
-> be factored into primes.
+> [!example] Strong induction prime factorization {#ex:strong-induction-setup}
+> **Problem.** Prove that every integer `n >= 2` can be factored into primes.
 > **Setup.** The next case may need a factor smaller than `k+1`, not just `k`.
 > **Steps.**
 > 1. Base case: `2` is prime.
 > 2. Strong hypothesis: assume every integer from `2` through `k` has a prime factorization.
 > 3. For `k+1`, either it is prime or it is `ab` with `2 <= a,b <= k`.
-> **Answer.** The strong hypothesis can be applied to both `a` and `b`.
-> **Check.** This is why strong induction is the natural organization.
+> 4. If `k+1` is prime, it already has a prime factorization.
+> 5. If `k+1=ab`, apply the strong hypothesis to `a` and `b`, then multiply
+> their prime factorizations.
+> **Answer.** Every integer `n >= 2` has a prime factorization.
+> **Check.** Strong induction is needed because the factors may be much smaller
+> than `k`.
+
+> [!example] Recursive sequence by induction {#ex:recursive-sequence-induction}
+> **Problem.** Define `a_1=3` and `a_{n+1}=a_n+2`. Prove that `a_n` is odd for
+> every `n >= 1`.
+> **Setup.** Use the recursive rule as the induction step.
+> **Steps.**
+> 1. Base case: `a_1=3`, which is odd.
+> 2. Induction hypothesis: assume `a_k` is odd, so `a_k=2m+1`.
+> 3. Then `a_{k+1}=a_k+2=2m+3=2(m+1)+1`, which is odd.
+> **Answer.** Every term of the recursive sequence is odd.
+> **Check.** The proof uses the recurrence to move from term `k` to term
+> `k+1`.
+
+> [!example] Invariant tracking {#ex:induction-invariant-parity}
+> **Problem.** A counter starts at `0`. Each move adds `2` or subtracts `2`.
+> Prove that after any number of moves, the counter is even.
+> **Setup.** The invariant is "the counter value is even."
+> **Steps.**
+> 1. Base case: before any move, the counter is `0`, which is even.
+> 2. Induction hypothesis: after `k` moves, the counter is even.
+> 3. The next move adds or subtracts `2`, and an even number plus or minus `2`
+> is even.
+> **Answer.** The counter is even after every number of moves.
+> **Check.** The proof tracks a property preserved by every legal move.
+
+> [!example] Broken induction diagnosis {#ex:broken-induction-diagnosis}
+> **Problem.** A proof claims: "Assume `P(k+1)`. Therefore `P(k+1)` holds."
+> What is wrong?
+> **Setup.** Compare the claim with the legal induction hypothesis.
+> **Steps.**
+> 1. Ordinary induction may assume `P(k)` in order to prove `P(k+1)`.
+> 2. It may not assume the target case `P(k+1)`.
+> 3. The proof has assumed exactly what it needed to prove.
+> **Answer.** The induction step is circular.
+> **Check.** A valid step must move from earlier case to next case.
 
 ## Practice
 
@@ -107,6 +165,9 @@ starting index onward holds.
    claim.
 4. Diagnose an induction proof with a missing base case or an overstrong
    induction hypothesis.
+5. Prove a property of a recursively defined sequence.
+6. State and prove an invariant for a simple step-by-step process.
+7. Repair a broken induction step that assumes the target case.
 
 ## Replies
 

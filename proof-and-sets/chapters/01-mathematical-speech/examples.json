@@ -1,10 +1,38 @@
 [
   {
     "id": "ex:speech-classify",
-    "problem": "Classify three sentences as statements or non-statements.",
-    "setup": "Check whether each sentence can be true or false.",
-    "steps": ["Sentence 1 makes a universal claim.", "Sentence 2 gives a command.", "Sentence 3 makes an existence claim."],
-    "answer": "Sentences 1 and 3 are statements.",
-    "check": "Truth-value test."
+    "problem": "Decide whether each sentence is a statement.\n1. \"Every even integer is divisible by 2.\"\n2. \"List three even integers.\"\n3. \"Some triangle has two equal sides.\"",
+    "setup": "Check whether the sentence makes a truth-valued claim.",
+    "steps": [
+      "The first sentence makes a claim, so it is a statement.",
+      "The second sentence is a command, so it is not a statement.",
+      "The third sentence makes an existence claim, so it is a statement."
+    ],
+    "answer": "Statements: 1 and 3. Non-statement: 2.",
+    "check": "Each answer follows from whether the sentence can be true or false."
+  },
+  {
+    "id": "ex:truth-table-implication",
+    "problem": "Decide when the implication \"if a card is marked `A`, then it is\nblue\" is false.",
+    "setup": "Use the false row of `P -> Q`: hypothesis true and conclusion\nfalse.",
+    "steps": [
+      "Let `P` be \"the card is marked `A`.\"",
+      "Let `Q` be \"the card is blue.\"",
+      "The implication is false exactly when the card is marked `A` and is not"
+    ],
+    "answer": "A nonblue card marked `A` is the counterexample.",
+    "check": "Cards not marked `A` do not test the promise."
+  },
+  {
+    "id": "ex:nested-quantifier-negation",
+    "problem": "Negate: \"For every problem `p`, there exists a student `s` who\nsolved `p`.\"",
+    "setup": "Change `for every` to `there exists`, change `there exists` to\n`for every`, then negate the predicate.",
+    "steps": [
+      "The original form is `forall p exists s solved(s,p)`.",
+      "Its negation begins `exists p forall s`.",
+      "The final predicate becomes `not solved(s,p)`."
+    ],
+    "answer": "\"There is a problem `p` such that no student solved `p`.\"",
+    "check": "This says one problem was missed by all students, not that every\nproblem was missed."
   }
 ]

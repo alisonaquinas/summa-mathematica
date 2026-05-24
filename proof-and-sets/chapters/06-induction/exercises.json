@@ -5,50 +5,93 @@
       "anchor": "exr:identify-induction-statement",
       "difficulty": "routine",
       "originality_signature": "proof-sets-ch06-identify-induction-statement",
-      "solution_anchor": "sol:identify-induction-statement"
+      "solution_anchor": "sol:identify-induction-statement",
+      "prompt": "For the claim 3+6+...+3n=3n(n+1)/2 for n>=1, state P(n) and the base case."
     },
     {
       "type": "proof",
       "anchor": "exr:ordinary-induction-sum",
       "difficulty": "medium",
       "originality_signature": "proof-sets-ch06-ordinary-induction-sum",
-      "solution_anchor": "sol:ordinary-induction-sum"
+      "solution_anchor": "sol:ordinary-induction-sum",
+      "prompt": "Prove by induction that 2+4+...+2n=n(n+1) for every n>=1."
     },
     {
       "type": "method-selection",
       "anchor": "exr:strong-vs-ordinary-induction",
       "difficulty": "medium",
       "originality_signature": "proof-sets-ch06-strong-vs-ordinary",
-      "solution_anchor": "sol:strong-vs-ordinary-induction"
+      "solution_anchor": "sol:strong-vs-ordinary-induction",
+      "prompt": "A sequence is defined by a_n=a_{n-1}+a_{n-2}. Explain why strong induction is the natural proof form for many properties of this sequence."
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:induction-missing-base",
       "difficulty": "medium",
       "originality_signature": "proof-sets-ch06-induction-missing-base",
-      "solution_anchor": "sol:induction-missing-base"
+      "solution_anchor": "sol:induction-missing-base",
+      "prompt": "Diagnose a proof that proves P(k)->P(k+1) but never proves P(1)."
+    },
+    {
+      "type": "proof",
+      "anchor": "exr:recursive-sequence-proof",
+      "difficulty": "medium",
+      "originality_signature": "proof-sets-ch06-recursive-sequence-proof",
+      "solution_anchor": "sol:recursive-sequence-proof",
+      "prompt": "Let a_1=2 and a_{n+1}=3a_n. Prove every a_n is even."
+    },
+    {
+      "type": "proof",
+      "anchor": "exr:invariant-proof",
+      "difficulty": "medium",
+      "originality_signature": "proof-sets-ch06-invariant-proof",
+      "solution_anchor": "sol:invariant-proof",
+      "prompt": "A marker starts on an even integer and each move changes it by 4. Prove it always remains even."
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:circular-induction-step",
+      "difficulty": "challenge",
+      "originality_signature": "proof-sets-ch06-circular-induction-step",
+      "solution_anchor": "sol:circular-induction-step",
+      "prompt": "A proof of P(k+1) begins 'Assume P(k+1).' Identify the illegal assumption and repair the step shape."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:identify-induction-statement",
       "exercise_anchor": "exr:identify-induction-statement",
-      "solution": "Name the induction variable, starting index, and exact statement P(n) before writing the base case or step."
+      "solution": "P(n) is the statement 3+6+...+3n=3n(n+1)/2. The base case is n=1: 3=3*1*2/2."
     },
     {
       "anchor": "sol:ordinary-induction-sum",
       "exercise_anchor": "exr:ordinary-induction-sum",
-      "solution": "Verify the base case, assume P(k), add the next term, algebraically simplify to the P(k+1) target, and close the induction."
+      "solution": "Base n=1 gives 2=1*2. Assume 2+...+2k=k(k+1). Add 2(k+1) to get k(k+1)+2(k+1)=(k+1)(k+2), which is P(k+1)."
     },
     {
       "anchor": "sol:strong-vs-ordinary-induction",
       "exercise_anchor": "exr:strong-vs-ordinary-induction",
-      "solution": "Use ordinary induction when P(k) directly gives P(k+1); use strong induction when P(k+1) may depend on several earlier cases."
+      "solution": "The next term depends on two earlier terms, so a proof of P(n) often needs both P(k) and P(k-1). Strong induction permits all earlier cases in the step."
     },
     {
       "anchor": "sol:induction-missing-base",
       "exercise_anchor": "exr:induction-missing-base",
-      "solution": "Without the base case, the successor step never starts the chain; add the correct first case matching the theorem's domain."
+      "solution": "The step proves only that truth would pass from one case to the next. Without P(1), there is no first true case from which the chain starts."
+    },
+    {
+      "anchor": "sol:recursive-sequence-proof",
+      "exercise_anchor": "exr:recursive-sequence-proof",
+      "solution": "Base: a_1=2 is even. If a_k is even, then a_k=2m, so a_{k+1}=3a_k=6m=2(3m), even."
+    },
+    {
+      "anchor": "sol:invariant-proof",
+      "exercise_anchor": "exr:invariant-proof",
+      "solution": "Invariant: marker position is even. Base: starting position is even. Step: an even integer plus or minus 4 remains even."
+    },
+    {
+      "anchor": "sol:circular-induction-step",
+      "exercise_anchor": "exr:circular-induction-step",
+      "solution": "The proof assumes the target case. Repair: assume P(k) in ordinary induction, or P(n0),...,P(k) in strong induction, then derive P(k+1)."
     }
   ]
 }

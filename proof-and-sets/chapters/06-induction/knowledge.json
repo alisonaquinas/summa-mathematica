@@ -18,6 +18,18 @@
       "deps": [
         "def:induction"
       ]
+    },
+    {
+      "id": "def:recursive-definition",
+      "deps": [
+        "def:induction"
+      ]
+    },
+    {
+      "id": "def:induction-invariant",
+      "deps": [
+        "def:induction"
+      ]
     }
   ],
   "theorems": [
@@ -33,6 +45,8 @@
     "def:induction",
     "def:induction-statement",
     "def:strong-induction",
+    "def:recursive-definition",
+    "def:induction-invariant",
     "thm:induction-test"
   ]
 }

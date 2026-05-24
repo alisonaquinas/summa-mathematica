@@ -9,4 +9,4 @@ proof-and-sets-repo-derived:
   rights_class: repo-derived
   license: repository-owned
   access_date: '2026-05-21'
-  note: Repository-owned clean-room source notes; source-note locator summa-proof-and-sets/text/proof-and-sets-repo-derived.txt.
+  note: Repository-owned clean-room source notes; teaching coverage is grounded in docs/summa-proof-and-sets-source-notes.md and docs/proof-source-notes.md, with source-note locator sources/summa-proof-and-sets/text/proof-and-sets-repo-derived.txt retained as the local repo-derived source artifact.

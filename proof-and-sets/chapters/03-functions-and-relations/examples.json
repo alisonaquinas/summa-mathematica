@@ -22,5 +22,29 @@
     ],
     "answer": "The image is `{2,4}` and the preimage is `{2,4}`.",
     "check": "The two sets happen to match here, but they answer different\nquestions."
+  },
+  {
+    "id": "ex:not-function-repeated-input",
+    "problem": "Let `A={1,2}` and `B={a,b}`. Is\n`R={(1,a),(1,b),(2,b)}` a function from `A` to `B`?",
+    "setup": "Check whether every input has exactly one output.",
+    "steps": [
+      "Input `1` appears in two pairs: `(1,a)` and `(1,b)`.",
+      "A function may repeat an output, but it may not give one input two",
+      "Input `2` is fine, but one failed input is enough."
+    ],
+    "answer": "`R` is not a function from `A` to `B`.",
+    "check": "The failure is repeated input with two outputs, not repeated\noutput."
+  },
+  {
+    "id": "ex:composition-inverse-check",
+    "problem": "Let `f : {1,2,3} -> {2,4,6}` be `f(n)=2n`, and let\n`g : {2,4,6} -> {0,1}` send `2` to `0`, `4` to `1`, and `6` to `1`. Find\n`g o f`, and decide whether `f` has an inverse function.",
+    "setup": "Compose by applying `f` first. Check inverse behavior by injective\nand surjective tests.",
+    "steps": [
+      "`(g o f)(1)=g(2)=0`.",
+      "`(g o f)(2)=g(4)=1` and `(g o f)(3)=g(6)=1`.",
+      "The function `f` hits every element of `{2,4,6}` and has no repeated"
+    ],
+    "answer": "`g o f` sends `1` to `0`, `2` to `1`, and `3` to `1`; `f` has an\ninverse from `{2,4,6}` to `{1,2,3}`.",
+    "check": "The codomain of `f` matches the domain of `g`, and `f` is both\ninjective and surjective."
   }
 ]

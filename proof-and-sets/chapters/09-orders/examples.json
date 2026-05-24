@@ -22,5 +22,41 @@
     ],
     "answer": "There are two minimal elements and no least element.",
     "check": "Minimal means no smaller neighbor; least means below all elements."
+  },
+  {
+    "id": "ex:bounds-subset-order",
+    "problem": "In `P({1,2,3})` ordered by subset, find upper bounds and the\nleast upper bound of `S={{1},{2}}`.",
+    "setup": "An upper bound must contain every set in `S`.",
+    "steps": [
+      "Any upper bound must contain `1` and `2`.",
+      "`{1,2}` and `{1,2,3}` are upper bounds.",
+      "`{1,2}` is contained in every upper bound of `S`."
+    ],
+    "answer": "The least upper bound is `{1,2}`.",
+    "check": "It is an upper bound, and it is below the other upper bounds."
+  },
+  {
+    "id": "ex:hasse-diagram-covers",
+    "problem": "For divisibility on `{1,2,3,6}`, list the cover relations and\nidentify least and greatest elements.",
+    "setup": "A cover has no listed element strictly between the two endpoints.",
+    "steps": [
+      "`1` is covered by `2` and by `3`.",
+      "`2` and `3` are each covered by `6`.",
+      "`1` divides every listed element, and every listed element divides `6`."
+    ],
+    "answer": "Covers are `1<2`, `1<3`, `2<6`, `3<6`; least element is `1` and\ngreatest element is `6`.",
+    "check": "The transitive comparisons `1<6` are omitted from the Hasse\ndiagram."
+  },
+  {
+    "id": "ex:failing-antisymmetry",
+    "problem": "On people, define `a <= b` to mean \"`a` and `b` have the same\nbirthday.\" Is this a partial order?",
+    "setup": "Test antisymmetry.",
+    "steps": [
+      "Two different people can have the same birthday.",
+      "Then `a <= b` and `b <= a` both hold.",
+      "But `a != b`."
+    ],
+    "answer": "This relation is not a partial order.",
+    "check": "The failed property is antisymmetry."
   }
 ]

@@ -22,5 +22,41 @@
     ],
     "answer": "The two classes are equal.",
     "check": "The proof uses class membership plus transitivity."
+  },
+  {
+    "id": "ex:failed-equivalence-relation",
+    "problem": "On `{1,2,3}`, define `a ~ b` when `a < b`. Is this an\nequivalence relation?",
+    "setup": "Check reflexive, symmetric, and transitive.",
+    "steps": [
+      "Reflexive fails because `1 < 1` is false.",
+      "Symmetric fails because `1 < 2` but not `2 < 1`.",
+      "Transitivity happens to hold for `<`, but all three properties are needed."
+    ],
+    "answer": "The relation is not an equivalence relation.",
+    "check": "One missing required property is enough to fail equivalence."
+  },
+  {
+    "id": "ex:partition-from-equivalence",
+    "problem": "On `{1,2,3,4,5}`, let `a ~ b` mean `a` and `b` have the same\nparity. Build the partition.",
+    "setup": "Collect elements into equivalence classes.",
+    "steps": [
+      "`[1]={1,3,5}` because these elements are odd.",
+      "`[2]={2,4}` because these elements are even.",
+      "These two classes are nonempty, disjoint, and cover the set."
+    ],
+    "answer": "The partition is `{{1,3,5},{2,4}}`.",
+    "check": "Every element appears in exactly one block."
+  },
+  {
+    "id": "ex:representative-independence",
+    "problem": "On integers modulo `3`, define `F([a])` to be the remainder of\n`a` after division by `3`. Explain why this is well-defined.",
+    "setup": "Show related representatives give the same output.",
+    "steps": [
+      "If `[a]=[b]`, then `a ~ b`, so `a-b` is divisible by `3`.",
+      "Divisibility of `a-b` by `3` means `a` and `b` have the same remainder",
+      "Therefore choosing `a` or `b` gives the same value of `F`."
+    ],
+    "answer": "`F` is well-defined on congruence classes modulo `3`.",
+    "check": "The proof checks independence from the representative."
   }
 ]

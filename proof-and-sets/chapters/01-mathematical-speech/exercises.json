@@ -5,26 +5,67 @@
       "anchor": "exr:speech-truth-value",
       "difficulty": "routine",
       "originality_signature": "phase7-speech-truth-value-original",
-      "solution_anchor": "sol:speech-truth-value"
+      "solution_anchor": "sol:speech-truth-value",
+      "prompt": "Classify each as statement or non-statement: 'Every prime greater than 2 is odd'; 'Choose a prime'; 'Some square number is even'."
     },
     {
       "type": "rewrite",
       "anchor": "exr:speech-scope",
       "difficulty": "medium",
       "originality_signature": "phase7-speech-scope-original",
-      "solution_anchor": "sol:speech-scope"
+      "solution_anchor": "sol:speech-scope",
+      "prompt": "Rewrite 'Every assignment was checked by a grader' in a form that makes clear whether the grader may depend on the assignment."
+    },
+    {
+      "type": "truth-table",
+      "anchor": "exr:implication-truth-table",
+      "difficulty": "routine",
+      "originality_signature": "proof-sets-ch01-implication-truth-table",
+      "solution_anchor": "sol:implication-truth-table",
+      "prompt": "Make the truth table for `P -> Q` and identify the only row that makes the implication false."
+    },
+    {
+      "type": "negation",
+      "anchor": "exr:quantifier-negation",
+      "difficulty": "medium",
+      "originality_signature": "proof-sets-ch01-quantifier-negation",
+      "solution_anchor": "sol:quantifier-negation",
+      "prompt": "Negate: 'For every integer n, there exists an integer m such that m > n'."
+    },
+    {
+      "type": "biconditional",
+      "anchor": "exr:biconditional-two-directions",
+      "difficulty": "medium",
+      "originality_signature": "proof-sets-ch01-biconditional-two-directions",
+      "solution_anchor": "sol:biconditional-two-directions",
+      "prompt": "Rewrite 'A finite set S has one element if and only if P(S) has two elements' as two implications."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:speech-truth-value",
       "exercise_anchor": "exr:speech-truth-value",
-      "solution": "A sentence is a statement exactly when it can be evaluated as true or false."
+      "solution": "The first and third sentences are statements because each can be true or false. The second is a command, so it is not a statement."
     },
     {
       "anchor": "sol:speech-scope",
       "exercise_anchor": "exr:speech-scope",
-      "solution": "Move the quantifier next to the collection it controls, then restate the claim."
+      "solution": "A clear version is: 'For every assignment A, there exists a grader g such that g checked A.' This permits different graders for different assignments. A stronger single-grader version would begin 'There exists a grader g such that for every assignment A...'."
+    },
+    {
+      "anchor": "sol:implication-truth-table",
+      "exercise_anchor": "exr:implication-truth-table",
+      "solution": "`P -> Q` is false only when `P` is true and `Q` is false. In all other rows it is true, including rows where `P` is false."
+    },
+    {
+      "anchor": "sol:quantifier-negation",
+      "exercise_anchor": "exr:quantifier-negation",
+      "solution": "There exists an integer n such that for every integer m, m <= n. Switch both quantifiers and negate `m > n`."
+    },
+    {
+      "anchor": "sol:biconditional-two-directions",
+      "exercise_anchor": "exr:biconditional-two-directions",
+      "solution": "Direction 1: if S has one element, then P(S) has two elements. Direction 2: if P(S) has two elements, then S has one element."
     }
   ]
 }

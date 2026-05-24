@@ -16,6 +16,14 @@ kg_deps:
     - def:function
   def:relation:
     - def:set
+  def:composition:
+    - def:function
+  def:inverse-function:
+    - def:function
+  def:injective:
+    - def:function
+  def:surjective:
+    - def:function
   thm:function-relation-test:
     - def:function
     - def:relation
@@ -26,6 +34,10 @@ exports:
   - def:image
   - def:preimage
   - def:relation
+  - def:composition
+  - def:inverse-function
+  - def:injective
+  - def:surjective
   - thm:function-relation-test
 ---
 
@@ -87,6 +99,36 @@ to input conditions. Both are sets and should be proved with membership tests.
 Every function is a relation, but not every relation is a function. A relation
 may connect one input to several outputs, or to no output at all.
 
+Because a relation from `A` to `B` is a subset of `A x B`, the Cartesian product
+sets the allowed type of each ordered pair. A pair with first coordinate outside
+`A` or second coordinate outside `B` is not part of a relation from `A` to `B`.
+
+> [!def] Composition {#def:composition}
+> If `f : A -> B` and `g : B -> C`, the composite `g o f : A -> C` sends
+> `a` to `g(f(a))`.
+
+Composition is typed. The output of `f` must be a legal input for `g`. The order
+`g o f` means "do `f` first, then `g`."
+
+> [!def] Inverse function {#def:inverse-function}
+> An inverse function to `f : A -> B` is a function `f^{-1} : B -> A` that
+> sends each output back to the unique input that produced it.
+
+An inverse function exists only when every target element is hit and no target
+element is hit twice. Those two checks are surjectivity and injectivity.
+
+> [!def] Injective {#def:injective}
+> A function is injective when different inputs always have different outputs.
+
+Equivalently, to prove injective, assume `f(a)=f(b)` and prove `a=b`.
+
+> [!def] Surjective {#def:surjective}
+> A function `f : A -> B` is surjective when every element of the codomain `B`
+> is actually an output of `f`.
+
+To prove surjective, start with an arbitrary `b in B` and find an `a in A` with
+`f(a)=b`.
+
 > [!thm] Function relation test {#thm:function-relation-test}
 > A relation `R` from `A` to `B` is a function from `A` to `B` exactly when
 > each `a in A` appears as the first coordinate of one and only one ordered
@@ -124,6 +166,35 @@ may connect one input to several outputs, or to no output at all.
 > **Check.** The two sets happen to match here, but they answer different
 > questions.
 
+> [!example] A relation that is not a function {#ex:not-function-repeated-input}
+> **Problem.** Let `A={1,2}` and `B={a,b}`. Is
+> `R={(1,a),(1,b),(2,b)}` a function from `A` to `B`?
+> **Setup.** Check whether every input has exactly one output.
+> **Steps.**
+> 1. Input `1` appears in two pairs: `(1,a)` and `(1,b)`.
+> 2. A function may repeat an output, but it may not give one input two
+> outputs.
+> 3. Input `2` is fine, but one failed input is enough.
+> **Answer.** `R` is not a function from `A` to `B`.
+> **Check.** The failure is repeated input with two outputs, not repeated
+> output.
+
+> [!example] Composition and inverse check {#ex:composition-inverse-check}
+> **Problem.** Let `f : {1,2,3} -> {2,4,6}` be `f(n)=2n`, and let
+> `g : {2,4,6} -> {0,1}` send `2` to `0`, `4` to `1`, and `6` to `1`. Find
+> `g o f`, and decide whether `f` has an inverse function.
+> **Setup.** Compose by applying `f` first. Check inverse behavior by injective
+> and surjective tests.
+> **Steps.**
+> 1. `(g o f)(1)=g(2)=0`.
+> 2. `(g o f)(2)=g(4)=1` and `(g o f)(3)=g(6)=1`.
+> 3. The function `f` hits every element of `{2,4,6}` and has no repeated
+> outputs.
+> **Answer.** `g o f` sends `1` to `0`, `2` to `1`, and `3` to `1`; `f` has an
+> inverse from `{2,4,6}` to `{1,2,3}`.
+> **Check.** The codomain of `f` matches the domain of `g`, and `f` is both
+> injective and surjective.
+
 ## Practice
 
 1. Decide whether a listed relation is a function.
@@ -131,6 +202,9 @@ may connect one input to several outputs, or to no output at all.
 3. Prove that a relation is not a function by identifying either a missing
    input or an input with two outputs.
 4. Explain why changing the codomain can change the function statement.
+5. Compute a composite function and state why the types match.
+6. Prove a small finite function is injective, surjective, both, or neither.
+7. Decide whether a candidate inverse is well-defined.
 
 ## Replies
 

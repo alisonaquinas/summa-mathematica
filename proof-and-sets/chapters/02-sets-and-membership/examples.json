@@ -22,5 +22,17 @@
     ],
     "answer": "Every element of the first set belongs to the second, so the\nfirst set is a subset of the second.",
     "check": "The proof did not choose a special multiple of `6`; it used an\narbitrary element."
+  },
+  {
+    "id": "ex:power-set-cartesian-product",
+    "problem": "Let `A={0,1}` and `B={x,y}`. List `P(A)` and `A x B`.",
+    "setup": "For `P(A)`, list subsets of `A`. For `A x B`, pair each element of\n`A` with each element of `B`.",
+    "steps": [
+      "The subsets of `A` are `emptyset`, `{0}`, `{1}`, and `{0,1}`.",
+      "The ordered pairs in `A x B` are `(0,x)`, `(0,y)`, `(1,x)`, and `(1,y)`.",
+      "`{0} in P(A)`, but `{0}` is not an ordered pair in `A x B`."
+    ],
+    "answer": "`P(A)={emptyset,{0},{1},{0,1}}` and `A x B={(0,x),(0,y),(1,x),(1,y)}`.",
+    "check": "The two constructions have four elements here, but their elements\nare different kinds of objects."
   }
 ]

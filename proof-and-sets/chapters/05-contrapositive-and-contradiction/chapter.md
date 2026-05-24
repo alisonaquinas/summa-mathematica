@@ -10,6 +10,8 @@ kg_deps:
     - def:contrapositive-and-contradiction
   def:contradiction-proof:
     - def:contrapositive-and-contradiction
+  def:quantified-negation:
+    - def:contradiction-proof
   thm:contrapositive-and-contradiction-test:
     - def:contrapositive
     - def:contradiction-proof
@@ -17,6 +19,7 @@ exports:
   - def:contrapositive-and-contradiction
   - def:contrapositive
   - def:contradiction-proof
+  - def:quantified-negation
   - thm:contrapositive-and-contradiction-test
 ---
 
@@ -64,6 +67,16 @@ The contradiction must be named. It may be a parity clash, membership and
 nonmembership in the same set, an integer forced between two consecutive
 integers, or direct conflict with a theorem already proved.
 
+> [!def] Quantified negation {#def:quantified-negation}
+> A quantified negation is the exact negation of a quantified target, with
+> quantifiers switched and the final predicate negated.
+
+For contradiction, the first line must assume the true negation of the target.
+The negation of "for every `x in A`, `P(x)`" is "there exists `x in A` such
+that not `P(x)`." The negation of "there exists `x in A` such that `P(x)`" is
+"for every `x in A`, not `P(x)`." Nested statements are negated one quantifier
+at a time.
+
 > [!thm] Indirect proof test {#thm:contrapositive-and-contradiction-test}
 > A contrapositive proof is valid when it proves `not Q -> not P` for the
 > original implication `P -> Q`. A contradiction proof is valid when it assumes
@@ -98,6 +111,44 @@ integers, or direct conflict with a theorem already proved.
 > exist.
 > **Check.** The contradiction is explicit: `x in A` and `x notin A`.
 
+> [!example] Quantified negation for a contradiction proof {#ex:quantified-negation-setup}
+> **Problem.** Write the negation of "for every integer `n`, if `n` is even,
+> then `n^2` is even."
+> **Setup.** A universal implication fails when one object satisfies the
+> hypothesis and fails the conclusion.
+> **Steps.**
+> 1. Change "for every integer `n`" to "there exists an integer `n`."
+> 2. Negate the implication by keeping the hypothesis true and making the
+> conclusion false.
+> 3. The negation is: there exists an integer `n` such that `n` is even and
+> `n^2` is not even.
+> **Answer.** The contradiction proof would assume one even integer whose
+> square is not even.
+> **Check.** The negation is not "every odd integer has odd square."
+
+> [!example] Contradiction from parity {#ex:contradiction-parity-square}
+> **Problem.** Prove by contradiction that no integer is both even and odd.
+> **Setup.** Assume one integer has both forms and force an impossible equation.
+> **Steps.**
+> 1. Suppose `n=2a` and `n=2b+1` for integers `a` and `b`.
+> 2. Then `2a=2b+1`, so `2(a-b)=1`.
+> 3. The left side is even, but `1` is odd.
+> **Answer.** No integer is both even and odd.
+> **Check.** The contradiction is a parity clash in the same integer equation.
+
+> [!example] Choosing direct, contrapositive, or contradiction {#ex:indirect-method-choice}
+> **Problem.** For "if `n^2` is even, then `n` is even," choose a proof method.
+> **Setup.** Compare the first legal move for each method.
+> **Steps.**
+> 1. Direct proof starts with `n^2=2k`, which does not immediately reveal the
+> parity of `n`.
+> 2. Contrapositive starts with `n` odd, which expands cleanly as `n=2k+1`.
+> 3. Contradiction would assume `n^2` even and `n` odd, then use the odd-square
+> computation to clash with evenness.
+> **Answer.** Contrapositive is the cleanest route; contradiction also works if
+> the incompatible pair is named.
+> **Check.** The method choice is based on what the hypothesis expands into.
+
 ## Practice
 
 1. Write the contrapositive of a conditional statement and identify the
@@ -106,6 +157,9 @@ integers, or direct conflict with a theorem already proved.
 3. Set up a contradiction proof by writing the exact negation of the target.
 4. Diagnose a proof that claims contradiction without naming the incompatible
    pair.
+5. Negate a nested quantified statement before starting an indirect proof.
+6. Choose among direct, contrapositive, and contradiction for a parity claim,
+   and justify the first legal move.
 
 ## Replies
 

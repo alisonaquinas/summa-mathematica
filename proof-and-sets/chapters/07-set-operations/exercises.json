@@ -5,50 +5,80 @@
       "anchor": "exr:set-operation-membership-translation",
       "difficulty": "routine",
       "originality_signature": "proof-sets-ch07-operation-translation",
-      "solution_anchor": "sol:set-operation-membership-translation"
+      "solution_anchor": "sol:set-operation-membership-translation",
+      "prompt": "Translate x in (A\\B) union C into and/or/not statements."
     },
     {
       "type": "proof",
       "anchor": "exr:set-difference-containment",
       "difficulty": "medium",
       "originality_signature": "proof-sets-ch07-difference-containment",
-      "solution_anchor": "sol:set-difference-containment"
+      "solution_anchor": "sol:set-difference-containment",
+      "prompt": "Prove A\\(B union C) subseteq A\\B."
     },
     {
       "type": "proof",
       "anchor": "exr:de-morgan-double-containment",
       "difficulty": "medium",
       "originality_signature": "proof-sets-ch07-de-morgan-double-containment",
-      "solution_anchor": "sol:de-morgan-double-containment"
+      "solution_anchor": "sol:de-morgan-double-containment",
+      "prompt": "Prove (A intersect B)^c = A^c union B^c relative to a universal set U."
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:venn-only-proof-error",
       "difficulty": "medium",
       "originality_signature": "proof-sets-ch07-venn-only-proof-error",
-      "solution_anchor": "sol:venn-only-proof-error"
+      "solution_anchor": "sol:venn-only-proof-error",
+      "prompt": "Explain why a shaded Venn diagram is not a complete proof of a set identity."
+    },
+    {
+      "type": "translation",
+      "anchor": "exr:indexed-union-intersection",
+      "difficulty": "medium",
+      "originality_signature": "proof-sets-ch07-indexed-union-intersection",
+      "solution_anchor": "sol:indexed-union-intersection",
+      "prompt": "Let A_n={n,n+1}. Decide whether 5 is in union_n A_n and whether 5 is in intersection_n A_n."
+    },
+    {
+      "type": "proof",
+      "anchor": "exr:full-double-containment",
+      "difficulty": "challenge",
+      "originality_signature": "proof-sets-ch07-full-double-containment",
+      "solution_anchor": "sol:full-double-containment",
+      "prompt": "Prove A intersect (B union C) = (A intersect B) union (A intersect C), writing both containments explicitly."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:set-operation-membership-translation",
       "exercise_anchor": "exr:set-operation-membership-translation",
-      "solution": "Replace membership in each operated set by its defining and, or, and not condition."
+      "solution": "x in (A\\B) union C means either (x in A and x notin B) or x in C."
     },
     {
       "anchor": "sol:set-difference-containment",
       "exercise_anchor": "exr:set-difference-containment",
-      "solution": "Let x be arbitrary in the left side, translate the difference condition, and show the translated facts imply membership in the right side."
+      "solution": "Let x in A\\(B union C). Then x in A and x notin B union C. Hence x notin B, so x in A\\B."
     },
     {
       "anchor": "sol:de-morgan-double-containment",
       "exercise_anchor": "exr:de-morgan-double-containment",
-      "solution": "Prove both containments by translating complement, then negating union or intersection with the corresponding logical law."
+      "solution": "x in (A intersect B)^c iff x in U and not (x in A and x in B), iff x in U and (x notin A or x notin B), iff x in A^c union B^c. Read as two containments if required."
     },
     {
       "anchor": "sol:venn-only-proof-error",
       "exercise_anchor": "exr:venn-only-proof-error",
-      "solution": "A diagram can motivate the claim, but a proof must argue for an arbitrary element using the membership definitions."
+      "solution": "A diagram can motivate the claim, but a proof must argue for an arbitrary element using the membership definitions and both containment directions."
+    },
+    {
+      "anchor": "sol:indexed-union-intersection",
+      "exercise_anchor": "exr:indexed-union-intersection",
+      "solution": "5 is in the union because 5 in A_4={4,5}. It is not in the intersection because 5 notin A_1={1,2}."
+    },
+    {
+      "anchor": "sol:full-double-containment",
+      "exercise_anchor": "exr:full-double-containment",
+      "solution": "Left to right: x in A and x in B union C, so x in A and (x in B or x in C), hence x in one of A intersect B or A intersect C. Right to left: membership in either intersection gives x in A and x in B or C, so x in A intersect (B union C)."
     }
   ]
 }

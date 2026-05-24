@@ -14,6 +14,14 @@ kg_deps:
     - def:function
   def:countable-set:
     - def:bijection
+  def:addition-principle:
+    - def:counting-and-cardinality
+  def:multiplication-principle:
+    - def:counting-and-cardinality
+  def:pigeonhole-principle:
+    - def:counting-and-cardinality
+  def:cantor-theorem:
+    - def:counting-and-cardinality
   thm:counting-and-cardinality-test:
     - def:bijection
     - def:injection
@@ -25,6 +33,10 @@ exports:
   - def:injection
   - def:surjection
   - def:countable-set
+  - def:addition-principle
+  - def:multiplication-principle
+  - def:pigeonhole-principle
+  - def:cantor-theorem
   - thm:counting-and-cardinality-test
 ---
 
@@ -56,6 +68,31 @@ capture a set.
 Finite counting often assigns one number to a set. Cardinality keeps the same
 idea but makes the comparison method explicit enough to handle infinite sets.
 
+> [!def] Addition principle {#def:addition-principle}
+> If a finite choice is split into disjoint cases, the total number of choices
+> is the sum of the numbers of choices in the cases.
+
+Use addition when the task says "one of these cases." The disjointness check
+prevents double-counting.
+
+> [!def] Multiplication principle {#def:multiplication-principle}
+> If a finite task is performed in stages, and each first-stage choice leaves
+> the same number of second-stage choices, the total number is the product.
+
+Use multiplication when the task says "choose this and then choose that." If
+the number of later choices depends on earlier choices, count by cases.
+
+Permutations count ordered selections without repetition. Combinations count
+unordered selections without repetition. Before using either formula, decide
+whether order matters and whether repetition is allowed.
+
+> [!def] Pigeonhole principle {#def:pigeonhole-principle}
+> If more than `n` objects are placed into `n` boxes, at least one box contains
+> two or more objects.
+
+The proof is by contradiction: if every box had at most one object, then there
+would be at most `n` objects total.
+
 > [!def] Bijection {#def:bijection}
 > A bijection from `A` to `B` is a function that pairs every element of `A`
 > with exactly one element of `B` and every element of `B` with exactly one
@@ -83,6 +120,19 @@ input object.
 The positive even integers are countable because `n -> 2n` is a bijection from
 positive integers to positive even integers. An infinite set can therefore have
 the same cardinality as a proper subset.
+
+> [!def] Cantor theorem {#def:cantor-theorem}
+> Cantor's theorem says that no set has the same cardinality as its power set:
+> for every set `A`, there is no surjection from `A` onto `P(A)`.
+
+The key idea is diagonal. Given any function `f : A -> P(A)`, form
+`D={a in A : a notin f(a)}`. If `D=f(d)` for some `d`, then asking whether
+`d in D` gives a contradiction. Thus `D` is missed by `f`.
+
+Schroeder-Bernstein is a theorem boundary: injections both ways are enough to
+prove equal cardinality only after that theorem is available. Choice-sensitive
+cardinality comparisons need extra care in advanced set theory; this chapter
+uses explicit maps, listings, and diagonal arguments.
 
 > [!thm] Cardinality proof test {#thm:counting-and-cardinality-test}
 > A cardinality proof is complete when it states the comparison goal, chooses
@@ -119,6 +169,51 @@ the same cardinality as a proper subset.
 > the list was complete.
 > **Check.** The construction defeats every row, not just the first few rows.
 
+> [!example] Finite counting by cases and stages {#ex:finite-counting-principles}
+> **Problem.** A code has one letter from `{A,B}` followed by two digits from
+> `{0,1,2}`, with repetition allowed. How many codes are there?
+> **Setup.** This is a staged choice: letter, first digit, second digit.
+> **Steps.**
+> 1. There are `2` choices for the letter.
+> 2. There are `3` choices for the first digit.
+> 3. There are `3` choices for the second digit.
+> **Answer.** There are `2*3*3=18` codes.
+> **Check.** Order matters because `A01` and `A10` are different codes.
+
+> [!example] Pigeonhole proof {#ex:pigeonhole-residue}
+> **Problem.** Prove that among five integers, two have the same remainder
+> after division by `4`.
+> **Setup.** The boxes are the four possible remainders.
+> **Steps.**
+> 1. Every integer has remainder `0`, `1`, `2`, or `3` modulo `4`.
+> 2. Five integers are placed into four remainder boxes.
+> 3. By the pigeonhole principle, one box contains at least two integers.
+> **Answer.** Two of the integers have the same remainder modulo `4`.
+> **Check.** The argument counts boxes, not the actual integer sizes.
+
+> [!example] Listing integer pairs {#ex:countable-pairs-listing}
+> **Problem.** Explain why positive integer pairs `(a,b)` are countable.
+> **Setup.** List pairs by increasing sum `a+b`.
+> **Steps.**
+> 1. First list `(1,1)`.
+> 2. Then list pairs with sum `3`: `(1,2),(2,1)`.
+> 3. Then list pairs with sum `4`: `(1,3),(2,2),(3,1)`, and continue.
+> **Answer.** Every positive pair appears when its sum is reached, so the pairs
+> are countable.
+> **Check.** The listing has a finite block for each sum and no pair is skipped.
+
+> [!example] Cantor power-set diagonal {#ex:cantor-power-set}
+> **Problem.** Show that no function `f : A -> P(A)` can hit every subset of
+> `A`.
+> **Setup.** Build the diagonal subset `D={a in A : a notin f(a)}`.
+> **Steps.**
+> 1. Suppose `f` were surjective.
+> 2. Then `D=f(d)` for some `d in A`.
+> 3. If `d in D`, then by definition of `D`, `d notin f(d)=D`.
+> 4. If `d notin D`, then by definition of `D`, `d in f(d)=D`.
+> **Answer.** Both cases contradict themselves, so `f` is not surjective.
+> **Check.** The missed subset depends on the whole attempted function.
+
 ## Practice
 
 1. Classify a counting problem by whether order matters and whether repetition
@@ -128,6 +223,10 @@ the same cardinality as a proper subset.
    bijection.
 4. Outline a diagonal argument and identify why the constructed object escapes
    every listed entry.
+5. Use addition and multiplication principles in finite counting.
+6. Apply the pigeonhole principle with explicitly named boxes.
+7. Prove a set is countable by giving a listing.
+8. Prove a power set is larger by Cantor's diagonal subset.
 
 ## Replies
 

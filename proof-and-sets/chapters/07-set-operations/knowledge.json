@@ -31,6 +31,12 @@
       "deps": [
         "def:set-operations"
       ]
+    },
+    {
+      "id": "def:indexed-family",
+      "deps": [
+        "def:set-operations"
+      ]
     }
   ],
   "theorems": [
@@ -50,6 +56,7 @@
     "def:intersection",
     "def:set-difference",
     "def:complement",
+    "def:indexed-family",
     "thm:set-operations-test"
   ]
 }

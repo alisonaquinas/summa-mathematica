@@ -5,50 +5,80 @@
       "anchor": "exr:contrapositive-transform",
       "difficulty": "routine",
       "originality_signature": "proof-sets-ch05-contrapositive-transform",
-      "solution_anchor": "sol:contrapositive-transform"
+      "solution_anchor": "sol:contrapositive-transform",
+      "prompt": "Write the contrapositive, converse, and inverse of: if n is divisible by 6, then n is divisible by 3."
     },
     {
       "type": "proof",
       "anchor": "exr:contrapositive-parity-proof",
       "difficulty": "medium",
       "originality_signature": "proof-sets-ch05-contrapositive-parity-proof",
-      "solution_anchor": "sol:contrapositive-parity-proof"
+      "solution_anchor": "sol:contrapositive-parity-proof",
+      "prompt": "Prove by contrapositive: if n^2 is divisible by 3, then n is divisible by 3."
     },
     {
       "type": "proof-setup",
       "anchor": "exr:contradiction-negation-setup",
       "difficulty": "medium",
       "originality_signature": "proof-sets-ch05-contradiction-negation-setup",
-      "solution_anchor": "sol:contradiction-negation-setup"
+      "solution_anchor": "sol:contradiction-negation-setup",
+      "prompt": "Write the exact negation needed to prove by contradiction: for every x in A, x in B."
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:unnamed-contradiction-error",
       "difficulty": "medium",
       "originality_signature": "proof-sets-ch05-unnamed-contradiction-error",
-      "solution_anchor": "sol:unnamed-contradiction-error"
+      "solution_anchor": "sol:unnamed-contradiction-error",
+      "prompt": "A proof says 'this is impossible' after several lines but does not identify conflicting statements. Explain the missing step."
+    },
+    {
+      "type": "negation",
+      "anchor": "exr:nested-quantifier-negation",
+      "difficulty": "medium",
+      "originality_signature": "proof-sets-ch05-nested-quantifier-negation",
+      "solution_anchor": "sol:nested-quantifier-negation",
+      "prompt": "Negate: for every problem p, there exists a hint h such that h solves p."
+    },
+    {
+      "type": "method-choice",
+      "anchor": "exr:indirect-method-choice",
+      "difficulty": "challenge",
+      "originality_signature": "proof-sets-ch05-indirect-method-choice",
+      "solution_anchor": "sol:indirect-method-choice",
+      "prompt": "For the claim 'if n is not divisible by 2, then n^2 is not divisible by 4,' choose direct, contrapositive, or contradiction and justify the first line."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:contrapositive-transform",
       "exercise_anchor": "exr:contrapositive-transform",
-      "solution": "For a claim P -> Q, the contrapositive is not Q -> not P; do not replace it with the converse Q -> P."
+      "solution": "Contrapositive: if n is not divisible by 3, then n is not divisible by 6. Converse: if n is divisible by 3, then n is divisible by 6. Inverse: if n is not divisible by 6, then n is not divisible by 3."
     },
     {
       "anchor": "sol:contrapositive-parity-proof",
       "exercise_anchor": "exr:contrapositive-parity-proof",
-      "solution": "Assume the conclusion is false, translate that negation in the given domain, and derive the negation of the original hypothesis."
+      "solution": "Use the contrapositive: if n is not divisible by 3, then n=3k+1 or n=3k+2. Squaring gives remainder 1 modulo 3 in either case, so n^2 is not divisible by 3."
     },
     {
       "anchor": "sol:contradiction-negation-setup",
       "exercise_anchor": "exr:contradiction-negation-setup",
-      "solution": "Write the full negation of the target statement, assume it, and identify the specific incompatible pair the proof is trying to derive."
+      "solution": "The negation is: there exists x in A such that x notin B. A contradiction proof should assume that exact witness."
     },
     {
       "anchor": "sol:unnamed-contradiction-error",
       "exercise_anchor": "exr:unnamed-contradiction-error",
-      "solution": "The proof is incomplete unless it names the contradiction, such as R and not R, membership and nonmembership, or an explicit numerical impossibility."
+      "solution": "The missing step is the explicit contradiction: name the two statements that cannot both hold, such as R and not R, even and odd, or x in A and x notin A."
+    },
+    {
+      "anchor": "sol:nested-quantifier-negation",
+      "exercise_anchor": "exr:nested-quantifier-negation",
+      "solution": "There exists a problem p such that for every hint h, h does not solve p."
+    },
+    {
+      "anchor": "sol:indirect-method-choice",
+      "exercise_anchor": "exr:indirect-method-choice",
+      "solution": "Direct proof is clean: start with n odd, write n=2k+1, then n^2=4k^2+4k+1, which is not divisible by 4. Contrapositive is less direct here because it starts from divisibility of n^2 by 4."
     }
   ]
 }

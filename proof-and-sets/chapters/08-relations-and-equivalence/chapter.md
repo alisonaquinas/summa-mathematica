@@ -12,6 +12,8 @@ kg_deps:
     - def:equivalence-relation
   def:partition:
     - def:equivalence-class
+  def:well-defined-on-classes:
+    - def:equivalence-class
   thm:relations-and-equivalence-test:
     - def:equivalence-relation
     - def:equivalence-class
@@ -20,6 +22,7 @@ exports:
   - def:equivalence-relation
   - def:equivalence-class
   - def:partition
+  - def:well-defined-on-classes
   - thm:relations-and-equivalence-test
 ---
 
@@ -74,6 +77,13 @@ Equivalence relations and partitions carry the same information: a relation
 tells which elements belong together, and the partition records the resulting
 blocks.
 
+> [!def] Well-defined on classes {#def:well-defined-on-classes}
+> A rule on equivalence classes is well-defined when its output does not depend
+> on which representative of a class is chosen.
+
+This is the main bookkeeping issue in quotient-style arguments. If `[a]=[a']`,
+then any class-level rule must give the same result from `a` as from `a'`.
+
 > [!thm] Equivalence relation test {#thm:relations-and-equivalence-test}
 > To prove that `~` is an equivalence relation, prove reflexivity, symmetry,
 > and transitivity separately. To use equivalence classes, show that class
@@ -107,12 +117,48 @@ blocks.
 > **Answer.** The two classes are equal.
 > **Check.** The proof uses class membership plus transitivity.
 
+> [!example] A relation that fails equivalence {#ex:failed-equivalence-relation}
+> **Problem.** On `{1,2,3}`, define `a ~ b` when `a < b`. Is this an
+> equivalence relation?
+> **Setup.** Check reflexive, symmetric, and transitive.
+> **Steps.**
+> 1. Reflexive fails because `1 < 1` is false.
+> 2. Symmetric fails because `1 < 2` but not `2 < 1`.
+> 3. Transitivity happens to hold for `<`, but all three properties are needed.
+> **Answer.** The relation is not an equivalence relation.
+> **Check.** One missing required property is enough to fail equivalence.
+
+> [!example] Partition from an equivalence relation {#ex:partition-from-equivalence}
+> **Problem.** On `{1,2,3,4,5}`, let `a ~ b` mean `a` and `b` have the same
+> parity. Build the partition.
+> **Setup.** Collect elements into equivalence classes.
+> **Steps.**
+> 1. `[1]={1,3,5}` because these elements are odd.
+> 2. `[2]={2,4}` because these elements are even.
+> 3. These two classes are nonempty, disjoint, and cover the set.
+> **Answer.** The partition is `{{1,3,5},{2,4}}`.
+> **Check.** Every element appears in exactly one block.
+
+> [!example] Representative independence {#ex:representative-independence}
+> **Problem.** On integers modulo `3`, define `F([a])` to be the remainder of
+> `a` after division by `3`. Explain why this is well-defined.
+> **Setup.** Show related representatives give the same output.
+> **Steps.**
+> 1. If `[a]=[b]`, then `a ~ b`, so `a-b` is divisible by `3`.
+> 2. Divisibility of `a-b` by `3` means `a` and `b` have the same remainder
+> modulo `3`.
+> 3. Therefore choosing `a` or `b` gives the same value of `F`.
+> **Answer.** `F` is well-defined on congruence classes modulo `3`.
+> **Check.** The proof checks independence from the representative.
+
 ## Practice
 
 1. Check whether a relation is reflexive, symmetric, and transitive.
 2. Give a counterexample showing that one missing property breaks equivalence.
 3. Prove that related representatives have equal equivalence classes.
 4. Build the partition associated to a small equivalence relation.
+5. Prove a simple rule on equivalence classes is well-defined.
+6. Give a non-equivalence relation and name exactly which property fails.
 
 ## Replies
 

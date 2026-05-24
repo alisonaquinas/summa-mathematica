@@ -15,6 +15,8 @@ kg_deps:
     - def:set-operations
   def:complement:
     - def:set-operations
+  def:indexed-family:
+    - def:set-operations
   thm:set-operations-test:
     - def:union
     - def:intersection
@@ -26,6 +28,7 @@ exports:
   - def:intersection
   - def:set-difference
   - def:complement
+  - def:indexed-family
   - thm:set-operations-test
 ---
 
@@ -76,6 +79,15 @@ other side is reached.
 The universal set matters. Without it, the phrase "not in `A`" has no declared
 range of possible objects.
 
+> [!def] Indexed family {#def:indexed-family}
+> An indexed family of sets is a collection `{A_i : i in I}` whose sets are
+> named by indices from an index set `I`.
+
+The indexed union `union_{i in I} A_i` contains `x` when `x in A_i` for at least
+one index `i`. The indexed intersection `intersect_{i in I} A_i` contains `x`
+when `x in A_i` for every index `i`. These are quantifier statements about
+membership.
+
 > [!thm] Set operations test {#thm:set-operations-test}
 > A proof involving set operations is complete when it translates membership in
 > each operation into and, or, and not statements, then proves the required
@@ -94,7 +106,11 @@ range of possible objects.
 > 1. If `x in A intersect (B union C)`, then `x in A` and `x in B union C`.
 > 2. Thus `x in A` and either `x in B` or `x in C`.
 > 3. Hence either `x in A intersect B` or `x in A intersect C`.
-> 4. The reverse direction follows by reading the same implications backward.
+> 4. Conversely, if `x in (A intersect B) union (A intersect C)`, then either
+> `x in A intersect B` or `x in A intersect C`.
+> 5. In the first case, `x in A` and `x in B`; in the second, `x in A` and
+> `x in C`.
+> 6. Therefore `x in A` and `x in B union C`, so `x in A intersect (B union C)`.
 > **Answer.** The two sides have exactly the same elements.
 > **Check.** The proof uses membership logic, not a diagram alone.
 
@@ -105,9 +121,33 @@ range of possible objects.
 > 1. `x in (A union B)^c` means `x in U` and `x notin A union B`.
 > 2. That means `x in U`, `x notin A`, and `x notin B`.
 > 3. Therefore `x in A^c` and `x in B^c`.
-> **Answer.** This proves one containment; the reverse uses the same
-> translations in reverse order.
+> 4. Conversely, if `x in A^c intersect B^c`, then `x in U`, `x notin A`, and
+> `x notin B`.
+> 5. Hence `x notin A union B`, so `x in (A union B)^c`.
+> **Answer.** The two sets have the same elements.
 > **Check.** The universal set is kept visible in the complement statement.
+
+> [!example] Difference containment {#ex:difference-containment}
+> **Problem.** Prove `A \ (B union C) subseteq A \ B`.
+> **Setup.** Start with an arbitrary element of the left side.
+> **Steps.**
+> 1. Let `x in A \ (B union C)`.
+> 2. Then `x in A` and `x notin B union C`.
+> 3. Since `x notin B union C`, in particular `x notin B`.
+> **Answer.** `x in A \ B`, so `A \ (B union C) subseteq A \ B`.
+> **Check.** The proof uses the difference membership rule directly.
+
+> [!example] Indexed union and intersection {#ex:indexed-family-membership}
+> **Problem.** Let `A_n={n,n+1}` for positive integers `n`. Decide whether `3`
+> lies in `union_n A_n` and in `intersect_n A_n`.
+> **Setup.** Union asks for some index. Intersection asks for every index.
+> **Steps.**
+> 1. Since `3 in A_2={2,3}`, `3 in union_n A_n`.
+> 2. But `3 notin A_4={4,5}`.
+> 3. Therefore `3 notin intersect_n A_n`.
+> **Answer.** `3` is in the indexed union but not in the indexed intersection.
+> **Check.** The union witness is one index; the intersection failure is one
+> counterindex.
 
 ## Practice
 
@@ -115,6 +155,8 @@ range of possible objects.
 2. Prove a set containment involving difference.
 3. Prove one De Morgan law by double containment.
 4. Diagnose a proposed proof that relies only on a Venn diagram.
+5. Translate membership in an indexed union and indexed intersection.
+6. Prove a containment involving set difference.
 
 ## Replies
 

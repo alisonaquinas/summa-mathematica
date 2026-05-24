@@ -22,5 +22,54 @@
     ],
     "answer": "The new sequence is not anywhere on the list, contradicting that\nthe list was complete.",
     "check": "The construction defeats every row, not just the first few rows."
+  },
+  {
+    "id": "ex:finite-counting-principles",
+    "problem": "A code has one letter from `{A,B}` followed by two digits from\n`{0,1,2}`, with repetition allowed. How many codes are there?",
+    "setup": "This is a staged choice: letter, first digit, second digit.",
+    "steps": [
+      "There are `2` choices for the letter.",
+      "There are `3` choices for the first digit.",
+      "There are `3` choices for the second digit."
+    ],
+    "answer": "There are `2*3*3=18` codes.",
+    "check": "Order matters because `A01` and `A10` are different codes."
+  },
+  {
+    "id": "ex:pigeonhole-residue",
+    "problem": "Prove that among five integers, two have the same remainder\nafter division by `4`.",
+    "setup": "The boxes are the four possible remainders.",
+    "steps": [
+      "Every integer has remainder `0`, `1`, `2`, or `3` modulo `4`.",
+      "Five integers are placed into four remainder boxes.",
+      "By the pigeonhole principle, one box contains at least two integers."
+    ],
+    "answer": "Two of the integers have the same remainder modulo `4`.",
+    "check": "The argument counts boxes, not the actual integer sizes."
+  },
+  {
+    "id": "ex:countable-pairs-listing",
+    "problem": "Explain why positive integer pairs `(a,b)` are countable.",
+    "setup": "List pairs by increasing sum `a+b`.",
+    "steps": [
+      "First list `(1,1)`.",
+      "Then list pairs with sum `3`: `(1,2),(2,1)`.",
+      "Then list pairs with sum `4`: `(1,3),(2,2),(3,1)`, and continue."
+    ],
+    "answer": "Every positive pair appears when its sum is reached, so the pairs\nare countable.",
+    "check": "The listing has a finite block for each sum and no pair is skipped."
+  },
+  {
+    "id": "ex:cantor-power-set",
+    "problem": "Show that no function `f : A -> P(A)` can hit every subset of\n`A`.",
+    "setup": "Build the diagonal subset `D={a in A : a notin f(a)}`.",
+    "steps": [
+      "Suppose `f` were surjective.",
+      "Then `D=f(d)` for some `d in A`.",
+      "If `d in D`, then by definition of `D`, `d notin f(d)=D`.",
+      "If `d notin D`, then by definition of `D`, `d in f(d)=D`."
+    ],
+    "answer": "Both cases contradict themselves, so `f` is not surjective.",
+    "check": "The missed subset depends on the whole attempted function."
   }
 ]

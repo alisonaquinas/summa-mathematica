@@ -14,14 +14,52 @@
   },
   {
     "id": "ex:strong-induction-setup",
-    "problem": "Explain the setup for proving that every integer `n >= 2` can\nbe factored into primes.",
+    "problem": "Prove that every integer `n >= 2` can be factored into primes.",
     "setup": "The next case may need a factor smaller than `k+1`, not just `k`.",
     "steps": [
       "Base case: `2` is prime.",
       "Strong hypothesis: assume every integer from `2` through `k` has a prime factorization.",
-      "For `k+1`, either it is prime or it is `ab` with `2 <= a,b <= k`."
+      "For `k+1`, either it is prime or it is `ab` with `2 <= a,b <= k`.",
+      "If `k+1` is prime, it already has a prime factorization.",
+      "If `k+1=ab`, apply the strong hypothesis to `a` and `b`, then multiply"
     ],
-    "answer": "The strong hypothesis can be applied to both `a` and `b`.",
-    "check": "This is why strong induction is the natural organization."
+    "answer": "Every integer `n >= 2` has a prime factorization.",
+    "check": "Strong induction is needed because the factors may be much smaller\nthan `k`."
+  },
+  {
+    "id": "ex:recursive-sequence-induction",
+    "problem": "Define `a_1=3` and `a_{n+1}=a_n+2`. Prove that `a_n` is odd for\nevery `n >= 1`.",
+    "setup": "Use the recursive rule as the induction step.",
+    "steps": [
+      "Base case: `a_1=3`, which is odd.",
+      "Induction hypothesis: assume `a_k` is odd, so `a_k=2m+1`.",
+      "Then `a_{k+1}=a_k+2=2m+3=2(m+1)+1`, which is odd."
+    ],
+    "answer": "Every term of the recursive sequence is odd.",
+    "check": "The proof uses the recurrence to move from term `k` to term\n`k+1`."
+  },
+  {
+    "id": "ex:induction-invariant-parity",
+    "problem": "A counter starts at `0`. Each move adds `2` or subtracts `2`.\nProve that after any number of moves, the counter is even.",
+    "setup": "The invariant is \"the counter value is even.\"",
+    "steps": [
+      "Base case: before any move, the counter is `0`, which is even.",
+      "Induction hypothesis: after `k` moves, the counter is even.",
+      "The next move adds or subtracts `2`, and an even number plus or minus `2`"
+    ],
+    "answer": "The counter is even after every number of moves.",
+    "check": "The proof tracks a property preserved by every legal move."
+  },
+  {
+    "id": "ex:broken-induction-diagnosis",
+    "problem": "A proof claims: \"Assume `P(k+1)`. Therefore `P(k+1)` holds.\"\nWhat is wrong?",
+    "setup": "Compare the claim with the legal induction hypothesis.",
+    "steps": [
+      "Ordinary induction may assume `P(k)` in order to prove `P(k+1)`.",
+      "It may not assume the target case `P(k+1)`.",
+      "The proof has assumed exactly what it needed to prove."
+    ],
+    "answer": "The induction step is circular.",
+    "check": "A valid step must move from earlier case to next case."
   }
 ]

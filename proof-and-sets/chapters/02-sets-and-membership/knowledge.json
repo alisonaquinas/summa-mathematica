@@ -32,6 +32,18 @@
       "deps": [
         "def:set"
       ]
+    },
+    {
+      "id": "def:power-set",
+      "deps": [
+        "def:set"
+      ]
+    },
+    {
+      "id": "def:cartesian-product",
+      "deps": [
+        "def:set"
+      ]
     }
   ],
   "theorems": [
@@ -48,6 +60,8 @@
     "def:set-builder-notation",
     "def:subset",
     "def:empty-set",
+    "def:power-set",
+    "def:cartesian-product",
     "thm:set-equality-test"
   ]
 }

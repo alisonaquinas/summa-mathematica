@@ -5,50 +5,93 @@
       "anchor": "exr:partial-order-check",
       "difficulty": "routine",
       "originality_signature": "proof-sets-ch09-partial-order-check",
-      "solution_anchor": "sol:partial-order-check"
+      "solution_anchor": "sol:partial-order-check",
+      "prompt": "Prove divisibility is a partial order on {1,2,3,6}."
     },
     {
       "type": "counterexample",
       "anchor": "exr:not-total-order",
       "difficulty": "medium",
       "originality_signature": "proof-sets-ch09-not-total-order",
-      "solution_anchor": "sol:not-total-order"
+      "solution_anchor": "sol:not-total-order",
+      "prompt": "In P({1,2}) ordered by subset, find two incomparable elements."
     },
     {
       "type": "diagram-reading",
       "anchor": "exr:hasse-diagram-reading",
       "difficulty": "medium",
       "originality_signature": "proof-sets-ch09-hasse-reading",
-      "solution_anchor": "sol:hasse-diagram-reading"
+      "solution_anchor": "sol:hasse-diagram-reading",
+      "prompt": "For divisibility on {1,2,3,6}, list cover relations and identify minimal and maximal elements."
     },
     {
       "type": "concept-check",
       "anchor": "exr:minimal-versus-least",
       "difficulty": "medium",
       "originality_signature": "proof-sets-ch09-minimal-versus-least",
-      "solution_anchor": "sol:minimal-versus-least"
+      "solution_anchor": "sol:minimal-versus-least",
+      "prompt": "Give a finite poset with two minimal elements and no least element."
+    },
+    {
+      "type": "bounds",
+      "anchor": "exr:bounds-in-poset",
+      "difficulty": "medium",
+      "originality_signature": "proof-sets-ch09-bounds-in-poset",
+      "solution_anchor": "sol:bounds-in-poset",
+      "prompt": "In P({1,2,3}) ordered by subset, find the least upper bound and greatest lower bound of {{1,2},{2,3}}."
+    },
+    {
+      "type": "concept-check",
+      "anchor": "exr:well-order-boundary",
+      "difficulty": "challenge",
+      "originality_signature": "proof-sets-ch09-well-order-boundary",
+      "solution_anchor": "sol:well-order-boundary",
+      "prompt": "Explain why the usual order on Z is total but not a well order."
+    },
+    {
+      "type": "counterexample",
+      "anchor": "exr:antisymmetry-failure",
+      "difficulty": "medium",
+      "originality_signature": "proof-sets-ch09-antisymmetry-failure",
+      "solution_anchor": "sol:antisymmetry-failure",
+      "prompt": "Give a relation that is reflexive and transitive but fails antisymmetry."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:partial-order-check",
       "exercise_anchor": "exr:partial-order-check",
-      "solution": "Prove reflexivity, antisymmetry, and transitivity as three separate universal claims."
+      "solution": "Each listed number divides itself. If a divides b and b divides a among positive integers, then a=b. If a divides b and b divides c, then a divides c."
     },
     {
       "anchor": "sol:not-total-order",
       "exercise_anchor": "exr:not-total-order",
-      "solution": "Find two elements a and b for which neither a <= b nor b <= a holds."
+      "solution": "{1} and {2} are incomparable because neither is a subset of the other."
     },
     {
       "anchor": "sol:hasse-diagram-reading",
       "exercise_anchor": "exr:hasse-diagram-reading",
-      "solution": "Read upward cover relations from the diagram, then identify elements with no lower covers or no upper covers."
+      "solution": "Covers are 1<2, 1<3, 2<6, and 3<6. The minimal and least element is 1; the maximal and greatest element is 6."
     },
     {
       "anchor": "sol:minimal-versus-least",
       "exercise_anchor": "exr:minimal-versus-least",
-      "solution": "A least element is below every element; a minimal element merely has no strictly smaller element below it."
+      "solution": "Use {{1},{2},{1,2}} under subset. {1} and {2} are minimal, and neither is below the other, so no least element exists."
+    },
+    {
+      "anchor": "sol:bounds-in-poset",
+      "exercise_anchor": "exr:bounds-in-poset",
+      "solution": "Upper bounds must contain {1,2,3}, so the least upper bound is {1,2,3}. Lower bounds must be subsets of both, so the greatest lower bound is {2}."
+    },
+    {
+      "anchor": "sol:well-order-boundary",
+      "exercise_anchor": "exr:well-order-boundary",
+      "solution": "The usual order on Z compares every pair, so it is total. It is not a well order because the nonempty subset {...,-3,-2,-1} has no least element."
+    },
+    {
+      "anchor": "sol:antisymmetry-failure",
+      "exercise_anchor": "exr:antisymmetry-failure",
+      "solution": "On any set, define aRb for all a,b. It is reflexive and transitive. If the set has distinct a and b, then aRb and bRa but a != b, so antisymmetry fails."
     }
   ]
 }

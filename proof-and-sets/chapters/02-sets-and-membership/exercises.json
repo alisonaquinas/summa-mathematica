@@ -5,50 +5,93 @@
       "anchor": "exr:set-builder-membership",
       "difficulty": "routine",
       "originality_signature": "proof-sets-ch02-set-builder-membership",
-      "solution_anchor": "sol:set-builder-membership"
+      "solution_anchor": "sol:set-builder-membership",
+      "prompt": "Let A={n in Z : n=5k+2 for some k in Z}. Decide whether 7, 11, and 17 belong to A."
     },
     {
       "type": "proof",
       "anchor": "exr:subset-arbitrary-element",
       "difficulty": "medium",
       "originality_signature": "proof-sets-ch02-subset-arbitrary-element",
-      "solution_anchor": "sol:subset-arbitrary-element"
+      "solution_anchor": "sol:subset-arbitrary-element",
+      "prompt": "Prove {n in Z : n=10k for some k in Z} subseteq {n in Z : n=5j for some j in Z}."
     },
     {
       "type": "proof",
       "anchor": "exr:set-equality-two-containments",
       "difficulty": "medium",
       "originality_signature": "proof-sets-ch02-set-equality-two-containments",
-      "solution_anchor": "sol:set-equality-two-containments"
+      "solution_anchor": "sol:set-equality-two-containments",
+      "prompt": "Prove {n in Z : n=2a and a is even} = {n in Z : n=4b for some b in Z} by two containments."
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:subset-example-error",
       "difficulty": "medium",
       "originality_signature": "proof-sets-ch02-subset-example-error",
-      "solution_anchor": "sol:subset-example-error"
+      "solution_anchor": "sol:subset-example-error",
+      "prompt": "A student checks 12 and 18 and concludes every multiple of 6 is a multiple of 3. Explain why this is not yet a proof."
+    },
+    {
+      "type": "construction",
+      "anchor": "exr:power-set-listing",
+      "difficulty": "routine",
+      "originality_signature": "proof-sets-ch02-power-set-listing",
+      "solution_anchor": "sol:power-set-listing",
+      "prompt": "List P({a,b,c}) and state whether a, {a}, and emptyset are elements of that power set."
+    },
+    {
+      "type": "construction",
+      "anchor": "exr:cartesian-product-listing",
+      "difficulty": "routine",
+      "originality_signature": "proof-sets-ch02-cartesian-product-listing",
+      "solution_anchor": "sol:cartesian-product-listing",
+      "prompt": "List {0,1} x {u,v} and explain why (0,u) and (u,0) are different kinds of objects here."
+    },
+    {
+      "type": "concept-check",
+      "anchor": "exr:russell-boundary",
+      "difficulty": "challenge",
+      "originality_signature": "proof-sets-ch02-russell-boundary",
+      "solution_anchor": "sol:russell-boundary",
+      "prompt": "Explain why 'the set of all sets that do not contain themselves' is not accepted as an unrestricted set-builder definition in this book."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:set-builder-membership",
       "exercise_anchor": "exr:set-builder-membership",
-      "solution": "Apply the stated set-builder condition to each candidate; do not infer membership from nearby examples."
+      "solution": "7=5*1+2 and 17=5*3+2, so 7 and 17 are in A. 11 is not congruent to 2 modulo 5, so 11 is not in A."
     },
     {
       "anchor": "sol:subset-arbitrary-element",
       "exercise_anchor": "exr:subset-arbitrary-element",
-      "solution": "Let x be an arbitrary element of the first set, translate its membership condition, and algebraically rewrite that condition into the membership condition for the second set."
+      "solution": "Let x=10k for some integer k. Then x=5(2k), and 2k is an integer, so x belongs to the second set."
     },
     {
       "anchor": "sol:set-equality-two-containments",
       "exercise_anchor": "exr:set-equality-two-containments",
-      "solution": "Prove A subseteq B and B subseteq A separately; together these prove that the two membership tests accept exactly the same objects."
+      "solution": "If n=2a with a even, write a=2b, so n=4b. Conversely, if n=4b, then n=2(2b) and 2b is even."
     },
     {
       "anchor": "sol:subset-example-error",
       "exercise_anchor": "exr:subset-example-error",
-      "solution": "The proposed proof checks examples but never introduces an arbitrary element, so it does not rule out a later counterexample."
+      "solution": "The claim is true, but the proposed proof is incomplete. It checks examples instead of starting with an arbitrary multiple 6k and rewriting it as 3(2k)."
+    },
+    {
+      "anchor": "sol:power-set-listing",
+      "exercise_anchor": "exr:power-set-listing",
+      "solution": "P({a,b,c})={emptyset,{a},{b},{c},{a,b},{a,c},{b,c},{a,b,c}}. The element a is not in the power set, but {a} and emptyset are."
+    },
+    {
+      "anchor": "sol:cartesian-product-listing",
+      "exercise_anchor": "exr:cartesian-product-listing",
+      "solution": "{0,1} x {u,v}={(0,u),(0,v),(1,u),(1,v)}. The pair (u,0) is not in this product because u is not in the first factor and 0 is not in the second factor."
+    },
+    {
+      "anchor": "sol:russell-boundary",
+      "exercise_anchor": "exr:russell-boundary",
+      "solution": "If that collection contained itself, its defining condition says it should not contain itself; if it did not contain itself, the condition says it should. The book therefore requires declared universes and accepted set-building operations."
     }
   ]
 }

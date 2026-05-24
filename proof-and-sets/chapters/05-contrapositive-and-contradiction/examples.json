@@ -22,5 +22,41 @@
     ],
     "answer": "The assumed situation is impossible, so no such `A` and `x`\nexist.",
     "check": "The contradiction is explicit: `x in A` and `x notin A`."
+  },
+  {
+    "id": "ex:quantified-negation-setup",
+    "problem": "Write the negation of \"for every integer `n`, if `n` is even,\nthen `n^2` is even.\"",
+    "setup": "A universal implication fails when one object satisfies the\nhypothesis and fails the conclusion.",
+    "steps": [
+      "Change \"for every integer `n`\" to \"there exists an integer `n`.\"",
+      "Negate the implication by keeping the hypothesis true and making the",
+      "The negation is: there exists an integer `n` such that `n` is even and"
+    ],
+    "answer": "The contradiction proof would assume one even integer whose\nsquare is not even.",
+    "check": "The negation is not \"every odd integer has odd square.\""
+  },
+  {
+    "id": "ex:contradiction-parity-square",
+    "problem": "Prove by contradiction that no integer is both even and odd.",
+    "setup": "Assume one integer has both forms and force an impossible equation.",
+    "steps": [
+      "Suppose `n=2a` and `n=2b+1` for integers `a` and `b`.",
+      "Then `2a=2b+1`, so `2(a-b)=1`.",
+      "The left side is even, but `1` is odd."
+    ],
+    "answer": "No integer is both even and odd.",
+    "check": "The contradiction is a parity clash in the same integer equation."
+  },
+  {
+    "id": "ex:indirect-method-choice",
+    "problem": "For \"if `n^2` is even, then `n` is even,\" choose a proof method.",
+    "setup": "Compare the first legal move for each method.",
+    "steps": [
+      "Direct proof starts with `n^2=2k`, which does not immediately reveal the",
+      "Contrapositive starts with `n` odd, which expands cleanly as `n=2k+1`.",
+      "Contradiction would assume `n^2` even and `n` odd, then use the odd-square"
+    ],
+    "answer": "Contrapositive is the cleanest route; contradiction also works if\nthe incompatible pair is named.",
+    "check": "The method choice is based on what the hypothesis expands into."
   }
 ]

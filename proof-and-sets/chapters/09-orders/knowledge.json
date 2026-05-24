@@ -24,6 +24,30 @@
       "deps": [
         "def:partial-order"
       ]
+    },
+    {
+      "id": "def:bounds",
+      "deps": [
+        "def:partial-order"
+      ]
+    },
+    {
+      "id": "def:chain",
+      "deps": [
+        "def:partial-order"
+      ]
+    },
+    {
+      "id": "def:hasse-diagram",
+      "deps": [
+        "def:partial-order"
+      ]
+    },
+    {
+      "id": "def:well-order",
+      "deps": [
+        "def:total-order"
+      ]
     }
   ],
   "theorems": [
@@ -41,6 +65,10 @@
     "def:partial-order",
     "def:total-order",
     "def:extremal-elements",
+    "def:bounds",
+    "def:chain",
+    "def:hasse-diagram",
+    "def:well-order",
     "thm:orders-test"
   ]
 }

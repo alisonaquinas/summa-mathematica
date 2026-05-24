@@ -1,8 +1,11 @@
 # Outline
 
 - Question: how does proving one step prove infinitely many cases?
-- Definitions: induction, induction statement, strong induction.
+- Definitions: induction, induction statement, strong induction, recursive
+  definition, and induction invariant.
 - Theorem: induction test.
-- Examples: sum formula by ordinary induction; prime factorization setup by
-  strong induction.
-- Practice: setup, ordinary induction, method selection, and error diagnosis.
+- Examples: sum formula by ordinary induction; completed prime factorization
+  by strong induction; recursive sequence; invariant tracking; broken
+  induction diagnosis.
+- Practice: setup, ordinary induction, strong induction, recursive definitions,
+  invariant proofs, method selection, and error diagnosis.

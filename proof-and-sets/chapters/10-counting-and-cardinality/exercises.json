@@ -5,50 +5,93 @@
       "anchor": "exr:counting-strategy-classification",
       "difficulty": "routine",
       "originality_signature": "proof-sets-ch10-counting-classification",
-      "solution_anchor": "sol:counting-strategy-classification"
+      "solution_anchor": "sol:counting-strategy-classification",
+      "prompt": "For a three-character code using letters A,B,C with repetition allowed, decide whether order matters and count the codes."
     },
     {
       "type": "proof",
       "anchor": "exr:bijection-cardinality-proof",
       "difficulty": "medium",
       "originality_signature": "proof-sets-ch10-bijection-proof",
-      "solution_anchor": "sol:bijection-cardinality-proof"
+      "solution_anchor": "sol:bijection-cardinality-proof",
+      "prompt": "Prove the positive odd integers are countable by giving a bijection from positive integers."
     },
     {
       "type": "proof",
       "anchor": "exr:countable-listing-proof",
       "difficulty": "medium",
       "originality_signature": "proof-sets-ch10-countable-listing",
-      "solution_anchor": "sol:countable-listing-proof"
+      "solution_anchor": "sol:countable-listing-proof",
+      "prompt": "Explain why the set of positive integer pairs is countable by listing pairs by increasing sum."
     },
     {
       "type": "proof-outline",
       "anchor": "exr:diagonal-proof-outline",
       "difficulty": "challenge",
       "originality_signature": "proof-sets-ch10-diagonal-outline",
-      "solution_anchor": "sol:diagonal-proof-outline"
+      "solution_anchor": "sol:diagonal-proof-outline",
+      "prompt": "Outline Cantor's proof that no function f:A->P(A) is surjective."
+    },
+    {
+      "type": "proof",
+      "anchor": "exr:pigeonhole-remainders",
+      "difficulty": "medium",
+      "originality_signature": "proof-sets-ch10-pigeonhole-remainders",
+      "solution_anchor": "sol:pigeonhole-remainders",
+      "prompt": "Prove that among seven integers, two have the same remainder modulo 6."
+    },
+    {
+      "type": "counting",
+      "anchor": "exr:permutation-combination-choice",
+      "difficulty": "medium",
+      "originality_signature": "proof-sets-ch10-permutation-combination-choice",
+      "solution_anchor": "sol:permutation-combination-choice",
+      "prompt": "From five students, count ordered president/treasurer choices and unordered two-person committees."
+    },
+    {
+      "type": "concept-check",
+      "anchor": "exr:schroeder-bernstein-boundary",
+      "difficulty": "challenge",
+      "originality_signature": "proof-sets-ch10-schroeder-bernstein-boundary",
+      "solution_anchor": "sol:schroeder-bernstein-boundary",
+      "prompt": "Explain why injections A->B and B->A suggest equal cardinality but require Schroeder-Bernstein to conclude equality."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:counting-strategy-classification",
       "exercise_anchor": "exr:counting-strategy-classification",
-      "solution": "Identify the sample space, then decide whether order matters, repetition is allowed, and constraints are better handled directly or by complement."
+      "solution": "Order matters because ABC and BAC are different codes. Repetition is allowed. There are 3*3*3=27 codes."
     },
     {
       "anchor": "sol:bijection-cardinality-proof",
       "exercise_anchor": "exr:bijection-cardinality-proof",
-      "solution": "Define a candidate function between the two sets and prove it is both injective and surjective."
+      "solution": "Define f(n)=2n-1. If f(a)=f(b), then a=b, so f is injective. Every positive odd integer has form 2n-1, so f is surjective."
     },
     {
       "anchor": "sol:countable-listing-proof",
       "exercise_anchor": "exr:countable-listing-proof",
-      "solution": "Give an explicit sequence that eventually lists every element, or give a bijection with a known countable set."
+      "solution": "List pairs with sum 2, then sum 3, then sum 4, and so on. Each block is finite, and pair (a,b) appears in the block with sum a+b."
     },
     {
       "anchor": "sol:diagonal-proof-outline",
       "exercise_anchor": "exr:diagonal-proof-outline",
-      "solution": "Assume a complete list, build a new object by changing the nth feature of the nth listed object, and explain why the new object differs from every list entry."
+      "solution": "Given f:A->P(A), form D={a in A : a notin f(a)}. If D=f(d), then d in D iff d notin f(d)=D, contradiction. Thus f misses D."
+    },
+    {
+      "anchor": "sol:pigeonhole-remainders",
+      "exercise_anchor": "exr:pigeonhole-remainders",
+      "solution": "There are six remainder boxes modulo 6. Seven integers placed in six boxes force one box to contain at least two integers."
+    },
+    {
+      "anchor": "sol:permutation-combination-choice",
+      "exercise_anchor": "exr:permutation-combination-choice",
+      "solution": "Ordered president/treasurer choices: 5 choices for president and 4 for treasurer, total 20. Unordered two-person committees: 5*4/2=10."
+    },
+    {
+      "anchor": "sol:schroeder-bernstein-boundary",
+      "exercise_anchor": "exr:schroeder-bernstein-boundary",
+      "solution": "The two injections prove each set is no larger than the other. Turning that into a bijection is exactly the Schroeder-Bernstein theorem, so the equality conclusion depends on that theorem."
     }
   ]
 }

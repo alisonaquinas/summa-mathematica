@@ -1,15 +1,44 @@
 {
   "chapter": "01-mathematical-speech",
   "definitions": [
-    {"id": "def:statement", "term": "statement"},
-    {"id": "def:quantifier-scope", "term": "quantifier scope"}
+    {
+      "id": "def:statement",
+      "deps": []
+    },
+    {
+      "id": "def:quantifier-scope",
+      "deps": []
+    },
+    {
+      "id": "def:logical-negation",
+      "deps": []
+    },
+    {
+      "id": "def:biconditional",
+      "deps": []
+    },
+    {
+      "id": "def:vacuous-truth",
+      "deps": []
+    }
   ],
   "theorems": [
-    {"id": "prop:implication-test", "term": "implication test"}
+    {
+      "id": "prop:implication-test",
+      "deps": []
+    },
+    {
+      "id": "prop:quantifier-negation-test",
+      "deps": []
+    }
   ],
   "exports": [
     "def:statement",
     "def:quantifier-scope",
-    "prop:implication-test"
+    "def:logical-negation",
+    "def:biconditional",
+    "def:vacuous-truth",
+    "prop:implication-test",
+    "prop:quantifier-negation-test"
   ]
 }

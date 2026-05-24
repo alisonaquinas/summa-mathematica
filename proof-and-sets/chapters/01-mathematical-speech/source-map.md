@@ -5,6 +5,8 @@
 - Repo-derived source note: proof-language intent and topic boundaries.
 - Wiki and skill context: proof-router, direct-proof, contradiction, and
   argument-spotter workflows.
+- Additional aligned proof-language topics from local proof docs: truth tables,
+  negation, biconditionals, vacuous truth, and quantified negation.
 
 ## Restricted Boundary Check
 

@@ -5,50 +5,80 @@
       "anchor": "exr:relation-property-check",
       "difficulty": "routine",
       "originality_signature": "proof-sets-ch08-relation-property-check",
-      "solution_anchor": "sol:relation-property-check"
+      "solution_anchor": "sol:relation-property-check",
+      "prompt": "On {1,2,3}, let a~b mean a and b have the same parity. Check reflexive, symmetric, and transitive."
     },
     {
       "type": "counterexample",
       "anchor": "exr:missing-equivalence-property",
       "difficulty": "medium",
       "originality_signature": "proof-sets-ch08-missing-equivalence-property",
-      "solution_anchor": "sol:missing-equivalence-property"
+      "solution_anchor": "sol:missing-equivalence-property",
+      "prompt": "Show that < on {1,2,3} is not an equivalence relation by naming a failed property."
     },
     {
       "type": "proof",
       "anchor": "exr:equivalence-class-equality",
       "difficulty": "medium",
       "originality_signature": "proof-sets-ch08-class-equality",
-      "solution_anchor": "sol:equivalence-class-equality"
+      "solution_anchor": "sol:equivalence-class-equality",
+      "prompt": "For an equivalence relation, prove that if a~b then [a]=[b]."
     },
     {
       "type": "construction",
       "anchor": "exr:partition-from-relation",
       "difficulty": "medium",
       "originality_signature": "proof-sets-ch08-partition-from-relation",
-      "solution_anchor": "sol:partition-from-relation"
+      "solution_anchor": "sol:partition-from-relation",
+      "prompt": "Build the partition of {1,2,3,4,5,6} given by congruence modulo 3."
+    },
+    {
+      "type": "well-definedness",
+      "anchor": "exr:well-defined-class-rule",
+      "difficulty": "challenge",
+      "originality_signature": "proof-sets-ch08-well-defined-class-rule",
+      "solution_anchor": "sol:well-defined-class-rule",
+      "prompt": "Modulo 4, define F([a]) to be the parity of a. Prove F is well-defined."
+    },
+    {
+      "type": "construction",
+      "anchor": "exr:equivalence-from-partition",
+      "difficulty": "medium",
+      "originality_signature": "proof-sets-ch08-equivalence-from-partition",
+      "solution_anchor": "sol:equivalence-from-partition",
+      "prompt": "Given partition {{a,b},{c}}, define the associated equivalence relation as ordered pairs."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:relation-property-check",
       "exercise_anchor": "exr:relation-property-check",
-      "solution": "Test reflexivity, symmetry, and transitivity as separate universal claims."
+      "solution": "Each number has the same parity as itself; same parity is symmetric; and if a has same parity as b and b as c, then a has same parity as c. Thus it is an equivalence relation."
     },
     {
       "anchor": "sol:missing-equivalence-property",
       "exercise_anchor": "exr:missing-equivalence-property",
-      "solution": "To disprove equivalence, exhibit one property that fails with explicit elements."
+      "solution": "Reflexivity fails because 1<1 is false. Symmetry also fails because 1<2 but not 2<1. One failed property is enough."
     },
     {
       "anchor": "sol:equivalence-class-equality",
       "exercise_anchor": "exr:equivalence-class-equality",
-      "solution": "Use double containment: an element related to one representative is related to the other by symmetry and transitivity."
+      "solution": "If x in [a], then x~a. Since a~b, transitivity gives x~b, so x in [b]. Conversely, if x in [b], use b~a by symmetry and transitivity to get x in [a]."
     },
     {
       "anchor": "sol:partition-from-relation",
       "exercise_anchor": "exr:partition-from-relation",
-      "solution": "List each equivalence class once; the classes are nonempty, cover the set, and any overlap forces equality."
+      "solution": "The classes are {1,4}, {2,5}, and {3,6}. They are nonempty, disjoint, and cover the set."
+    },
+    {
+      "anchor": "sol:well-defined-class-rule",
+      "exercise_anchor": "exr:well-defined-class-rule",
+      "solution": "If [a]=[b] modulo 4, then a-b is divisible by 4, hence even. Therefore a and b have the same parity, so F([a]) does not depend on the representative."
+    },
+    {
+      "anchor": "sol:equivalence-from-partition",
+      "exercise_anchor": "exr:equivalence-from-partition",
+      "solution": "The relation is {(a,a),(a,b),(b,a),(b,b),(c,c)}: elements are related exactly when they lie in the same block."
     }
   ]
 }

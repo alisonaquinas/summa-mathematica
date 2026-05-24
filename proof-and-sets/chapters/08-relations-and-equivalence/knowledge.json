@@ -24,6 +24,12 @@
       "deps": [
         "def:equivalence-class"
       ]
+    },
+    {
+      "id": "def:well-defined-on-classes",
+      "deps": [
+        "def:equivalence-class"
+      ]
     }
   ],
   "theorems": [
@@ -40,6 +46,7 @@
     "def:equivalence-relation",
     "def:equivalence-class",
     "def:partition",
+    "def:well-defined-on-classes",
     "thm:relations-and-equivalence-test"
   ]
 }

@@ -18,6 +18,12 @@
       "deps": [
         "def:contrapositive-and-contradiction"
       ]
+    },
+    {
+      "id": "def:quantified-negation",
+      "deps": [
+        "def:contradiction-proof"
+      ]
     }
   ],
   "theorems": [
@@ -33,6 +39,7 @@
     "def:contrapositive-and-contradiction",
     "def:contrapositive",
     "def:contradiction-proof",
+    "def:quantified-negation",
     "thm:contrapositive-and-contradiction-test"
   ]
 }

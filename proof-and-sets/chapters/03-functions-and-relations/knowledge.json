@@ -36,6 +36,30 @@
       "deps": [
         "def:set"
       ]
+    },
+    {
+      "id": "def:composition",
+      "deps": [
+        "def:function"
+      ]
+    },
+    {
+      "id": "def:inverse-function",
+      "deps": [
+        "def:function"
+      ]
+    },
+    {
+      "id": "def:injective",
+      "deps": [
+        "def:function"
+      ]
+    },
+    {
+      "id": "def:surjective",
+      "deps": [
+        "def:function"
+      ]
     }
   ],
   "theorems": [
@@ -54,6 +78,10 @@
     "def:image",
     "def:preimage",
     "def:relation",
+    "def:composition",
+    "def:inverse-function",
+    "def:injective",
+    "def:surjective",
     "thm:function-relation-test"
   ]
 }

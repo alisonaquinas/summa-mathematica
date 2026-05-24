@@ -12,7 +12,11 @@ topics:
   summa_targets:
   - 01-mathematical-speech#def:statement
   - 01-mathematical-speech#def:quantifier-scope
+  - 01-mathematical-speech#def:logical-negation
+  - 01-mathematical-speech#def:biconditional
+  - 01-mathematical-speech#def:vacuous-truth
   - 01-mathematical-speech#prop:implication-test
+  - 01-mathematical-speech#prop:quantifier-negation-test
 - id: topic-sets-and-membership
   source: proof-and-sets-repo-derived
   source_note: Repo-derived source records the teaching intent for Sets And Membership.
@@ -22,6 +26,8 @@ topics:
   summa_targets:
   - 02-sets-and-membership#def:set
   - 02-sets-and-membership#def:subset
+  - 02-sets-and-membership#def:power-set
+  - 02-sets-and-membership#def:cartesian-product
   - 02-sets-and-membership#thm:set-equality-test
 - id: topic-functions-and-relations
   source: proof-and-sets-repo-derived
@@ -33,6 +39,10 @@ topics:
   - 03-functions-and-relations#def:function
   - 03-functions-and-relations#def:image
   - 03-functions-and-relations#def:relation
+  - 03-functions-and-relations#def:composition
+  - 03-functions-and-relations#def:inverse-function
+  - 03-functions-and-relations#def:injective
+  - 03-functions-and-relations#def:surjective
 - id: topic-direct-proof
   source: proof-and-sets-repo-derived
   source_note: Repo-derived source records the teaching intent for Direct Proof.
@@ -51,6 +61,7 @@ topics:
   source_use: conceptual-spine
   summa_targets:
   - 05-contrapositive-and-contradiction#def:contrapositive-and-contradiction
+  - 05-contrapositive-and-contradiction#def:quantified-negation
   - 05-contrapositive-and-contradiction#thm:contrapositive-and-contradiction-test
 - id: topic-induction
   source: proof-and-sets-repo-derived
@@ -60,6 +71,8 @@ topics:
   source_use: conceptual-spine
   summa_targets:
   - 06-induction#def:induction
+  - 06-induction#def:recursive-definition
+  - 06-induction#def:induction-invariant
   - 06-induction#thm:induction-test
 - id: topic-set-operations
   source: proof-and-sets-repo-derived
@@ -69,6 +82,7 @@ topics:
   source_use: conceptual-spine
   summa_targets:
   - 07-set-operations#def:set-operations
+  - 07-set-operations#def:indexed-family
   - 07-set-operations#thm:set-operations-test
 - id: topic-relations-and-equivalence
   source: proof-and-sets-repo-derived
@@ -78,6 +92,7 @@ topics:
   source_use: conceptual-spine
   summa_targets:
   - 08-relations-and-equivalence#def:relations-and-equivalence
+  - 08-relations-and-equivalence#def:well-defined-on-classes
   - 08-relations-and-equivalence#thm:relations-and-equivalence-test
 - id: topic-orders
   source: proof-and-sets-repo-derived
@@ -87,6 +102,10 @@ topics:
   source_use: conceptual-spine
   summa_targets:
   - 09-orders#def:orders
+  - 09-orders#def:bounds
+  - 09-orders#def:chain
+  - 09-orders#def:hasse-diagram
+  - 09-orders#def:well-order
   - 09-orders#thm:orders-test
 - id: topic-counting-and-cardinality
   source: proof-and-sets-repo-derived
@@ -96,6 +115,10 @@ topics:
   source_use: conceptual-spine
   summa_targets:
   - 10-counting-and-cardinality#def:counting-and-cardinality
+  - 10-counting-and-cardinality#def:addition-principle
+  - 10-counting-and-cardinality#def:multiplication-principle
+  - 10-counting-and-cardinality#def:pigeonhole-principle
+  - 10-counting-and-cardinality#def:cantor-theorem
   - 10-counting-and-cardinality#thm:counting-and-cardinality-test
 - id: topic-proof-strategy
   source: proof-and-sets-repo-derived

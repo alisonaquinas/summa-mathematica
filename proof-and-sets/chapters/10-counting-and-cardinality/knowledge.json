@@ -8,6 +8,24 @@
       ]
     },
     {
+      "id": "def:addition-principle",
+      "deps": [
+        "def:counting-and-cardinality"
+      ]
+    },
+    {
+      "id": "def:multiplication-principle",
+      "deps": [
+        "def:counting-and-cardinality"
+      ]
+    },
+    {
+      "id": "def:pigeonhole-principle",
+      "deps": [
+        "def:counting-and-cardinality"
+      ]
+    },
+    {
       "id": "def:bijection",
       "deps": [
         "def:counting-and-cardinality"
@@ -30,6 +48,12 @@
       "deps": [
         "def:bijection"
       ]
+    },
+    {
+      "id": "def:cantor-theorem",
+      "deps": [
+        "def:counting-and-cardinality"
+      ]
     }
   ],
   "theorems": [
@@ -49,6 +73,10 @@
     "def:injection",
     "def:surjection",
     "def:countable-set",
+    "def:addition-principle",
+    "def:multiplication-principle",
+    "def:pigeonhole-principle",
+    "def:cantor-theorem",
     "thm:counting-and-cardinality-test"
   ]
 }

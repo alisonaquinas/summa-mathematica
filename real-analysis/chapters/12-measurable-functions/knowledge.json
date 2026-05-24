@@ -4,6 +4,12 @@
     {
       "id": "def:real-analysis-measurable-functions",
       "deps": []
+    },
+    {
+      "id": "def:real-analysis-measurable-functions-working-vocabulary",
+      "deps": [
+        "def:real-analysis-measurable-functions"
+      ]
     }
   ],
   "theorems": [
@@ -12,10 +18,18 @@
       "deps": [
         "def:real-analysis-measurable-functions"
       ]
+    },
+    {
+      "id": "lemma:real-analysis-measurable-functions-boundary-example",
+      "deps": [
+        "def:real-analysis-measurable-functions"
+      ]
     }
   ],
   "exports": [
     "def:real-analysis-measurable-functions",
-    "thm:real-analysis-measurable-functions-test"
+    "thm:real-analysis-measurable-functions-test",
+    "def:real-analysis-measurable-functions-working-vocabulary",
+    "lemma:real-analysis-measurable-functions-boundary-example"
   ]
 }

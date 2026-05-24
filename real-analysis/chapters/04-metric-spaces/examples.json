@@ -1,26 +1,22 @@
 [
   {
     "id": "ex:04-metric-spaces-routine",
-    "problem": "Build a small example involving Metrics.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Show (0,1) is not complete.",
+    "setup": "Use Metric, open ball, completeness.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "The sequence x_n=1/n is Cauchy in the usual metric, but its real limit is 0, which is not in (0,1)."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "The sequence x_n=1/n is Cauchy in the usual metric, but its real limit is 0, which is not in (0,1).",
+    "check": "Definition and hypotheses verified."
   },
   {
     "id": "ex:04-metric-spaces-diagnostic",
-    "problem": "Explain how a solution can fail when handling open/closed sets.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Diagnose a common failure mode.",
+    "setup": "Remove or misuse one hypothesis.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Banach contraction on R for T(x)=(x+2)/3: R is complete, |T(x)-T(y)|=|x-y|/3, and the unique fixed point solves x=1."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "Banach contraction on R for T(x)=(x+2)/3: R is complete, |T(x)-T(y)|=|x-y|/3, and the unique fixed point solves x=1.",
+    "check": "The failed hypothesis is identified."
   }
 ]

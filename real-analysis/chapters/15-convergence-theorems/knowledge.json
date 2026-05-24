@@ -4,6 +4,12 @@
     {
       "id": "def:real-analysis-convergence-theorems",
       "deps": []
+    },
+    {
+      "id": "def:real-analysis-convergence-theorems-working-vocabulary",
+      "deps": [
+        "def:real-analysis-convergence-theorems"
+      ]
     }
   ],
   "theorems": [
@@ -12,10 +18,18 @@
       "deps": [
         "def:real-analysis-convergence-theorems"
       ]
+    },
+    {
+      "id": "lemma:real-analysis-convergence-theorems-boundary-example",
+      "deps": [
+        "def:real-analysis-convergence-theorems"
+      ]
     }
   ],
   "exports": [
     "def:real-analysis-convergence-theorems",
-    "thm:real-analysis-convergence-theorems-test"
+    "thm:real-analysis-convergence-theorems-test",
+    "def:real-analysis-convergence-theorems-working-vocabulary",
+    "lemma:real-analysis-convergence-theorems-boundary-example"
   ]
 }

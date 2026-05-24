@@ -2,117 +2,104 @@
 title: Metric Spaces
 status: tested
 sources:
-  - real-analysis-repo-derived §4
+  - real-analysis-repo-derived section 4
+  - Lebl I 7; Trench 8; Knapp II.
 kg_deps:
   def:real-analysis-metric-spaces: []
+  def:real-analysis-metric-spaces-working-vocabulary:
+    - def:real-analysis-metric-spaces
   thm:real-analysis-metric-spaces-test:
+    - def:real-analysis-metric-spaces
+  lemma:real-analysis-metric-spaces-boundary-example:
     - def:real-analysis-metric-spaces
 exports:
   - def:real-analysis-metric-spaces
   - thm:real-analysis-metric-spaces-test
+  - def:real-analysis-metric-spaces-working-vocabulary
+  - lemma:real-analysis-metric-spaces-boundary-example
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How should a learner use metric spaces without treating it as a memorized
-formula list?
+How should a learner use metric spaces as real-analysis machinery rather than as a list of topic names?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says examples can carry the subject without exact hypotheses. A second says theorem names are enough. A third says edge cases can wait until after the main computation.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Real analysis is controlled by definitions, hypotheses, proof mechanisms, and counterexamples. The method is not reliable until those parts are explicit.
 
 ## Main Answer
 
-> [!def] Real Analysis Metric Spaces {#def:real-analysis-metric-spaces}
-> In this chapter, real analysis metric spaces means the structured object or method used to handle Metrics, open/closed sets, balls, convergence.
+> [!def] Metric, open ball, completeness {#def:real-analysis-metric-spaces}
+> A metric d on X satisfies positivity, symmetry, and the triangle inequality. Balls B(x,r) define open sets. A sequence converges to x when d(x_n,x)->0. The space is complete if every Cauchy sequence converges inside X.
 
-> [!thm] Real Analysis Metric Spaces Test {#thm:real-analysis-metric-spaces-test}
-> A solution for metric spaces is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!def] Working Vocabulary {#def:real-analysis-metric-spaces-working-vocabulary}
+> The chapter uses these terms as operational tests:
+> - metric axioms
+> - open and closed sets
+> - metric convergence
+> - completeness
+
+> [!thm] Metric compactness test {#thm:real-analysis-metric-spaces-test}
+> In metric spaces, compactness is equivalent to sequential compactness. A compact metric space is complete and totally bounded; complete plus totally bounded implies compact.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Compactness gives finite epsilon-nets and convergent subsequences. Completeness keeps Cauchy limits in the space. Total boundedness supplies the finite choices needed to construct Cauchy subsequences.
 
 The load-bearing ideas are:
 
-- Metrics
-- open/closed sets
-- balls
-- convergence
+- metric axioms
+- open and closed sets
+- metric convergence
 - completeness
 - compactness
 - total boundedness
-- connectedness
+- contractions
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Source alignment: Lebl I 7; Trench 8; Knapp II. The first-wave chapters follow the undergraduate real-analysis spine; measure, Lebesgue integration, convergence theorems, and L^p spaces use the Knapp-indexed advanced roadmap recorded in the repository source notes.
 
-The recommended specification for this chapter is: Metrics, open/closed sets, balls, convergence, completeness, compactness, total boundedness, connectedness, and continuous maps..
-The material standard is: Uses metric-space definitions directly; separates Euclidean-only facts from metric facts; proves compactness/completeness criteria with examples..
+> [!example] Worked Example {#ex:04-metric-spaces-routine}
+> **Problem.** Show (0,1) is not complete.
+>
+> **Solution.** The sequence x_n=1/n is Cauchy in the usual metric, but its real limit is 0, which is not in (0,1).
+>
+> **Check.** The answer verifies the definition or theorem hypotheses directly.
 
-> [!example] Routine construction {#ex:04-metric-spaces-routine}
-> **Problem.** Build a small example involving Metrics.
+> [!example] Diagnostic Example {#ex:04-metric-spaces-diagnostic}
+> **Problem.** Diagnose a tempting failure mode for this topic.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Solution.** Banach contraction on R for T(x)=(x+2)/3: R is complete, |T(x)-T(y)|=|x-y|/3, and the unique fixed point solves x=1.
 >
-> **Steps.**
->
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** The diagnosis names the missing definition, hypothesis, or convergence mode.
 
-> [!example] Diagnostic check {#ex:04-metric-spaces-diagnostic}
-> **Problem.** Explain how a solution can fail when handling open/closed sets.
->
-> **Setup.** Track the hypothesis or invariant before computing.
->
-> **Steps.**
->
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> [!lemma] Boundary Example {#lemma:real-analysis-metric-spaces-boundary-example}
+> T(x)=x/2 is a contraction on (0,1), but its fixed point 0 is outside the space; completeness matters.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. State the object and the exact definition being used.
+2. List the hypotheses before invoking a theorem.
+3. Convert the goal into estimates, set containments, or measurable preimages.
+4. Use a worked example only after checking the same hypotheses.
+5. Test the result against a counterexample where one hypothesis fails.
 
-## Common Failure Mode
+## Exercise Set
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+1. **routine.** Verify the discrete metric is a metric.
+   **Solution.** If x!=z, at least one of x!=y or y!=z holds, so the triangle inequality gives 1<=1+0 or 1<=0+1 or 1<=1+1.
+2. **conceptual.** Why is every subset open in a discrete metric?
+   **Solution.** B(x,1/2)={x}, so every point of every subset is interior.
+3. **derivation.** Prove convergent metric sequences are Cauchy.
+   **Solution.** Use d(x_m,x_n)<=d(x_m,x)+d(x,x_n) and make both terms <epsilon/2.
+4. **synthesis.** Why is [0,1] compact as a metric space?
+   **Solution.** It is complete as a closed subset of R and totally bounded by finite epsilon-interval covers.
+5. **error-diagnosis.** Why does bounded not imply compact?
+   **Solution.** An infinite discrete metric space is bounded by 1 but not totally bounded and not compact.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: examples teach only when definitions explain why the steps are legal. To the second: theorem names without hypotheses are ambiguous. To the third: edge cases are part of the method because they identify when a theorem is unavailable.

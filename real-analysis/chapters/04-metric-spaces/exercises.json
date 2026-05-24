@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:04-metric-spaces-routine",
       "difficulty": "routine",
-      "originality_signature": "04-metric-spaces-routine-signature",
+      "prompt": "Verify the discrete metric is a metric.",
+      "originality_signature": "04-metric-spaces-routine-teaching-rewrite",
       "solution_anchor": "sol:04-metric-spaces-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:04-metric-spaces-conceptual",
       "difficulty": "medium",
-      "originality_signature": "04-metric-spaces-conceptual-signature",
+      "prompt": "Why is every subset open in a discrete metric?",
+      "originality_signature": "04-metric-spaces-conceptual-teaching-rewrite",
       "solution_anchor": "sol:04-metric-spaces-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:04-metric-spaces-derivation",
       "difficulty": "medium",
-      "originality_signature": "04-metric-spaces-derivation-signature",
+      "prompt": "Prove convergent metric sequences are Cauchy.",
+      "originality_signature": "04-metric-spaces-derivation-teaching-rewrite",
       "solution_anchor": "sol:04-metric-spaces-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:04-metric-spaces-synthesis",
       "difficulty": "medium",
-      "originality_signature": "04-metric-spaces-synthesis-signature",
+      "prompt": "Why is [0,1] compact as a metric space?",
+      "originality_signature": "04-metric-spaces-synthesis-teaching-rewrite",
       "solution_anchor": "sol:04-metric-spaces-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:04-metric-spaces-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "04-metric-spaces-error-diagnosis-signature",
+      "prompt": "Why does bounded not imply compact?",
+      "originality_signature": "04-metric-spaces-error-diagnosis-teaching-rewrite",
       "solution_anchor": "sol:04-metric-spaces-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:04-metric-spaces-routine",
       "exercise_anchor": "exr:04-metric-spaces-routine",
-      "solution": "For metric spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "If x!=z, at least one of x!=y or y!=z holds, so the triangle inequality gives 1<=1+0 or 1<=0+1 or 1<=1+1."
     },
     {
       "anchor": "sol:04-metric-spaces-conceptual",
       "exercise_anchor": "exr:04-metric-spaces-conceptual",
-      "solution": "For metric spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "B(x,1/2)={x}, so every point of every subset is interior."
     },
     {
       "anchor": "sol:04-metric-spaces-derivation",
       "exercise_anchor": "exr:04-metric-spaces-derivation",
-      "solution": "For metric spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use d(x_m,x_n)<=d(x_m,x)+d(x,x_n) and make both terms <epsilon/2."
     },
     {
       "anchor": "sol:04-metric-spaces-synthesis",
       "exercise_anchor": "exr:04-metric-spaces-synthesis",
-      "solution": "For metric spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "It is complete as a closed subset of R and totally bounded by finite epsilon-interval covers."
     },
     {
       "anchor": "sol:04-metric-spaces-error-diagnosis",
       "exercise_anchor": "exr:04-metric-spaces-error-diagnosis",
-      "solution": "For metric spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "An infinite discrete metric space is bounded by 1 but not totally bounded and not compact."
     }
   ]
 }

@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:10-measure-motivation-routine",
       "difficulty": "routine",
-      "originality_signature": "10-measure-motivation-routine-signature",
+      "prompt": "Define a null set.",
+      "originality_signature": "10-measure-motivation-routine-teaching-rewrite",
       "solution_anchor": "sol:10-measure-motivation-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:10-measure-motivation-conceptual",
       "difficulty": "medium",
-      "originality_signature": "10-measure-motivation-conceptual-signature",
+      "prompt": "Why is Q cap [0,1] null?",
+      "originality_signature": "10-measure-motivation-conceptual-teaching-rewrite",
       "solution_anchor": "sol:10-measure-motivation-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:10-measure-motivation-derivation",
       "difficulty": "medium",
-      "originality_signature": "10-measure-motivation-derivation-signature",
+      "prompt": "Show countable union of null sets is null.",
+      "originality_signature": "10-measure-motivation-derivation-teaching-rewrite",
       "solution_anchor": "sol:10-measure-motivation-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:10-measure-motivation-synthesis",
       "difficulty": "medium",
-      "originality_signature": "10-measure-motivation-synthesis-signature",
+      "prompt": "Explain why 1_Q motivates Lebesgue integration.",
+      "originality_signature": "10-measure-motivation-synthesis-teaching-rewrite",
       "solution_anchor": "sol:10-measure-motivation-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:10-measure-motivation-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "10-measure-motivation-error-diagnosis-signature",
+      "prompt": "Why does 'points have length zero, so intervals have length zero' fail?",
+      "originality_signature": "10-measure-motivation-error-diagnosis-teaching-rewrite",
       "solution_anchor": "sol:10-measure-motivation-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:10-measure-motivation-routine",
       "exercise_anchor": "exr:10-measure-motivation-routine",
-      "solution": "For measure motivation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "For every epsilon>0 it has a countable interval cover with total length less than epsilon."
     },
     {
       "anchor": "sol:10-measure-motivation-conceptual",
       "exercise_anchor": "exr:10-measure-motivation-conceptual",
-      "solution": "For measure motivation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "List rationals q_k and cover q_k by intervals with lengths summing below epsilon."
     },
     {
       "anchor": "sol:10-measure-motivation-derivation",
       "exercise_anchor": "exr:10-measure-motivation-derivation",
-      "solution": "For measure motivation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Cover N_j with total length below epsilon/2^j and combine the covers."
     },
     {
       "anchor": "sol:10-measure-motivation-synthesis",
       "exercise_anchor": "exr:10-measure-motivation-synthesis",
-      "solution": "For measure motivation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "It is Riemann-nonintegrable but is nonzero only on a null set."
     },
     {
       "anchor": "sol:10-measure-motivation-error-diagnosis",
       "exercise_anchor": "exr:10-measure-motivation-error-diagnosis",
-      "solution": "For measure motivation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Countable additivity does not apply to uncountable unions of points."
     }
   ]
 }

@@ -4,6 +4,12 @@
     {
       "id": "def:real-analysis-lebesgue-measure",
       "deps": []
+    },
+    {
+      "id": "def:real-analysis-lebesgue-measure-working-vocabulary",
+      "deps": [
+        "def:real-analysis-lebesgue-measure"
+      ]
     }
   ],
   "theorems": [
@@ -12,10 +18,18 @@
       "deps": [
         "def:real-analysis-lebesgue-measure"
       ]
+    },
+    {
+      "id": "lemma:real-analysis-lebesgue-measure-boundary-example",
+      "deps": [
+        "def:real-analysis-lebesgue-measure"
+      ]
     }
   ],
   "exports": [
     "def:real-analysis-lebesgue-measure",
-    "thm:real-analysis-lebesgue-measure-test"
+    "thm:real-analysis-lebesgue-measure-test",
+    "def:real-analysis-lebesgue-measure-working-vocabulary",
+    "lemma:real-analysis-lebesgue-measure-boundary-example"
   ]
 }

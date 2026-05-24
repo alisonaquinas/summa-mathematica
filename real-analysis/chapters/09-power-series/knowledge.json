@@ -4,6 +4,12 @@
     {
       "id": "def:real-analysis-power-series",
       "deps": []
+    },
+    {
+      "id": "def:real-analysis-power-series-working-vocabulary",
+      "deps": [
+        "def:real-analysis-power-series"
+      ]
     }
   ],
   "theorems": [
@@ -12,10 +18,18 @@
       "deps": [
         "def:real-analysis-power-series"
       ]
+    },
+    {
+      "id": "lemma:real-analysis-power-series-boundary-example",
+      "deps": [
+        "def:real-analysis-power-series"
+      ]
     }
   ],
   "exports": [
     "def:real-analysis-power-series",
-    "thm:real-analysis-power-series-test"
+    "thm:real-analysis-power-series-test",
+    "def:real-analysis-power-series-working-vocabulary",
+    "lemma:real-analysis-power-series-boundary-example"
   ]
 }

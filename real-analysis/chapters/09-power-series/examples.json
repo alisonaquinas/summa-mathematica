@@ -1,26 +1,22 @@
 [
   {
     "id": "ex:09-power-series-routine",
-    "problem": "Build a small example involving Radius/interval of convergence.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Find the interval of convergence of sum x^n/n.",
+    "setup": "Use Power series and radius of convergence.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Root test gives radius 1. At x=1 the harmonic series diverges. At x=-1 the alternating harmonic series converges. Interval: [-1,1)."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "Root test gives radius 1. At x=1 the harmonic series diverges. At x=-1 the alternating harmonic series converges. Interval: [-1,1).",
+    "check": "Definition and hypotheses verified."
   },
   {
     "id": "ex:09-power-series-diagnostic",
-    "problem": "Explain how a solution can fail when handling endpoint tests.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Diagnose a common failure mode.",
+    "setup": "Remove or misuse one hypothesis.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Differentiating sum x^n/n is justified only for |x|<1 and gives sum x^(n-1)=1/(1-x)."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "Differentiating sum x^n/n is justified only for |x|<1 and gives sum x^(n-1)=1/(1-x).",
+    "check": "The failed hypothesis is identified."
   }
 ]

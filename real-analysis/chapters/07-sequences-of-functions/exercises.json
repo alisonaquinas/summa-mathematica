@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:07-sequences-of-functions-routine",
       "difficulty": "routine",
-      "originality_signature": "07-sequences-of-functions-routine-signature",
+      "prompt": "State the quantifier difference between pointwise and uniform convergence.",
+      "originality_signature": "07-sequences-of-functions-routine-teaching-rewrite",
       "solution_anchor": "sol:07-sequences-of-functions-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:07-sequences-of-functions-conceptual",
       "difficulty": "medium",
-      "originality_signature": "07-sequences-of-functions-conceptual-signature",
+      "prompt": "Why does discontinuous limit prove non-uniform convergence here?",
+      "originality_signature": "07-sequences-of-functions-conceptual-teaching-rewrite",
       "solution_anchor": "sol:07-sequences-of-functions-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:07-sequences-of-functions-derivation",
       "difficulty": "medium",
-      "originality_signature": "07-sequences-of-functions-derivation-signature",
+      "prompt": "Prove x/n ->0 uniformly on [0,10].",
+      "originality_signature": "07-sequences-of-functions-derivation-teaching-rewrite",
       "solution_anchor": "sol:07-sequences-of-functions-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:07-sequences-of-functions-synthesis",
       "difficulty": "medium",
-      "originality_signature": "07-sequences-of-functions-synthesis-signature",
+      "prompt": "Use uniform Cauchy for sum x^n/n^2 on [0,1].",
+      "originality_signature": "07-sequences-of-functions-synthesis-teaching-rewrite",
       "solution_anchor": "sol:07-sequences-of-functions-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:07-sequences-of-functions-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "07-sequences-of-functions-error-diagnosis-signature",
+      "prompt": "Why is 'x^n->0 for x<1' not uniform on [0,1]?",
+      "originality_signature": "07-sequences-of-functions-error-diagnosis-teaching-rewrite",
       "solution_anchor": "sol:07-sequences-of-functions-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:07-sequences-of-functions-routine",
       "exercise_anchor": "exr:07-sequences-of-functions-routine",
-      "solution": "For sequences of functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Pointwise allows N to depend on x; uniform chooses N before x."
     },
     {
       "anchor": "sol:07-sequences-of-functions-conceptual",
       "exercise_anchor": "exr:07-sequences-of-functions-conceptual",
-      "solution": "For sequences of functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Uniform limits of continuous functions are continuous."
     },
     {
       "anchor": "sol:07-sequences-of-functions-derivation",
       "exercise_anchor": "exr:07-sequences-of-functions-derivation",
-      "solution": "For sequences of functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "sup |x/n|=10/n, so choose N>10/epsilon."
     },
     {
       "anchor": "sol:07-sequences-of-functions-synthesis",
       "exercise_anchor": "exr:07-sequences-of-functions-synthesis",
-      "solution": "For sequences of functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Tails are bounded by tails of sum 1/n^2, which go to 0."
     },
     {
       "anchor": "sol:07-sequences-of-functions-error-diagnosis",
       "exercise_anchor": "exr:07-sequences-of-functions-error-diagnosis",
-      "solution": "For sequences of functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Points near 1 move with n and keep x^n away from 0."
     }
   ]
 }

@@ -1,25 +1,18 @@
-# Metric Spaces
+# Metric Spaces Outline
 
-## Aim
+## Teaching Goal
 
-Replace the generic scaffold with a topic-specific chapter on metric spaces.
+Teach metric spaces with exact definitions, theorem hypotheses, proof sketches, counterexamples, worked examples, and solved exercises.
 
 ## Sequence
 
-- Metrics
-- open/closed sets
-- balls
-- convergence
-- completeness
-- compactness
-- total boundedness
-- connectedness
-- worked routine example
-- diagnostic example
-- practice with verification
+1. Definition: Metric, open ball, completeness.
+2. Main theorem: Metric compactness test.
+3. Worked example: Show (0,1) is not complete.
+4. Diagnostic example: Banach contraction on R for T(x)=(x+2)/3: R is complete, |T(x)-T(y)|=|x-y|/3, and the unique fixed point solves x=1.
+5. Boundary example: T(x)=x/2 is a contraction on (0,1), but its fixed point 0 is outside the space; completeness matters.
+6. Exercises: routine, conceptual, derivation, synthesis, and error diagnosis.
 
-## Transfer Checks
+## Source Alignment
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+Lebl I 7; Trench 8; Knapp II.

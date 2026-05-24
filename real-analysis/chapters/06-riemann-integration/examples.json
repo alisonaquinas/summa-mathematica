@@ -1,26 +1,22 @@
 [
   {
     "id": "ex:06-riemann-integration-routine",
-    "problem": "Build a small example involving Partitions.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Show f(x)=x is integrable on [0,1].",
+    "setup": "Use Darboux sums and Riemann integrability.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Using n equal subintervals, upper sum=(n+1)/(2n), lower sum=(n-1)/(2n), and the gap is 1/n. Hence the integral exists and equals 1/2."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "Using n equal subintervals, upper sum=(n+1)/(2n), lower sum=(n-1)/(2n), and the gap is 1/n. Hence the integral exists and equals 1/2.",
+    "check": "Definition and hypotheses verified."
   },
   {
     "id": "ex:06-riemann-integration-diagnostic",
-    "problem": "Explain how a solution can fail when handling upper/lower sums.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Diagnose a common failure mode.",
+    "setup": "Remove or misuse one hypothesis.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "The Dirichlet function 1_Q is not Riemann integrable because every interval has infimum 0 and supremum 1."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "The Dirichlet function 1_Q is not Riemann integrable because every interval has infimum 0 and supremum 1.",
+    "check": "The failed hypothesis is identified."
   }
 ]

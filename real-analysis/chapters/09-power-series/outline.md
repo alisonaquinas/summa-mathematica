@@ -1,22 +1,18 @@
-# Power Series
+# Power Series Outline
 
-## Aim
+## Teaching Goal
 
-Replace the generic scaffold with a topic-specific chapter on power series.
+Teach power series with exact definitions, theorem hypotheses, proof sketches, counterexamples, worked examples, and solved exercises.
 
 ## Sequence
 
-- Radius/interval of convergence
-- endpoint tests
-- uniform convergence on compact subintervals
-- termwise differentiation/integration
-- analytic functions
-- worked routine example
-- diagnostic example
-- practice with verification
+1. Definition: Power series and radius of convergence.
+2. Main theorem: Power series operation test.
+3. Worked example: Find the interval of convergence of sum x^n/n.
+4. Diagnostic example: Differentiating sum x^n/n is justified only for |x|<1 and gives sum x^(n-1)=1/(1-x).
+5. Boundary example: Endpoint convergence need not survive differentiation.
+6. Exercises: routine, conceptual, derivation, synthesis, and error diagnosis.
 
-## Transfer Checks
+## Source Alignment
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+Trench 4.5; Knapp I.7; Lebl II 11.3.

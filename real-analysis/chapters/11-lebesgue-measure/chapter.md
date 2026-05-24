@@ -2,116 +2,103 @@
 title: Lebesgue Measure
 status: tested
 sources:
-  - real-analysis-repo-derived §11
+  - real-analysis-repo-derived section 11
+  - Knapp V-VI indexed measure roadmap.
 kg_deps:
   def:real-analysis-lebesgue-measure: []
+  def:real-analysis-lebesgue-measure-working-vocabulary:
+    - def:real-analysis-lebesgue-measure
   thm:real-analysis-lebesgue-measure-test:
+    - def:real-analysis-lebesgue-measure
+  lemma:real-analysis-lebesgue-measure-boundary-example:
     - def:real-analysis-lebesgue-measure
 exports:
   - def:real-analysis-lebesgue-measure
   - thm:real-analysis-lebesgue-measure-test
+  - def:real-analysis-lebesgue-measure-working-vocabulary
+  - lemma:real-analysis-lebesgue-measure-boundary-example
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How should a learner use lebesgue measure without treating it as a memorized
-formula list?
+How should a learner use lebesgue measure as real-analysis machinery rather than as a list of topic names?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says examples can carry the subject without exact hypotheses. A second says theorem names are enough. A third says edge cases can wait until after the main computation.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Real analysis is controlled by definitions, hypotheses, proof mechanisms, and counterexamples. The method is not reliable until those parts are explicit.
 
 ## Main Answer
 
-> [!def] Real Analysis Lebesgue Measure {#def:real-analysis-lebesgue-measure}
-> In this chapter, real analysis lebesgue measure means the structured object or method used to handle Outer measure, measurable sets, Caratheodory criterion, Borel versus Lebesgue sets.
+> [!def] Outer measure and measurability {#def:real-analysis-lebesgue-measure}
+> Lebesgue outer measure m*(E) is the infimum of total lengths of countable interval covers of E. A set E is measurable when m*(A)=m*(A cap E)+m*(A minus E) for every A. Lebesgue measure is outer measure restricted to measurable sets.
 
-> [!thm] Real Analysis Lebesgue Measure Test {#thm:real-analysis-lebesgue-measure-test}
-> A solution for lebesgue measure is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!def] Working Vocabulary {#def:real-analysis-lebesgue-measure-working-vocabulary}
+> The chapter uses these terms as operational tests:
+> - outer measure
+> - Caratheodory criterion
+> - Borel sets
+> - Lebesgue measurable sets
+
+> [!thm] Lebesgue measure test {#thm:real-analysis-lebesgue-measure-test}
+> Lebesgue measurable sets form a complete sigma-algebra containing Borel sets, and measure is countably additive on disjoint measurable sets. Every subset of a null set is measurable with measure zero.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Outer measure is monotone and countably subadditive from covers. The Caratheodory criterion identifies sets that split all outer measures exactly; this class is closed under complements and countable unions.
 
 The load-bearing ideas are:
 
-- Outer measure
-- measurable sets
+- outer measure
 - Caratheodory criterion
-- Borel versus Lebesgue sets
+- Borel sets
+- Lebesgue measurable sets
 - null sets
-- countable additivity
 - completeness
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Source alignment: Knapp V-VI indexed measure roadmap. The first-wave chapters follow the undergraduate real-analysis spine; measure, Lebesgue integration, convergence theorems, and L^p spaces use the Knapp-indexed advanced roadmap recorded in the repository source notes.
 
-The recommended specification for this chapter is: Outer measure, measurable sets, Caratheodory criterion, Borel versus Lebesgue sets, null sets, countable additivity, and completeness..
-The material standard is: Constructs measure in stages; proves countable sets have measure zero; distinguishes Borel and Lebesgue measurable; states additivity hypotheses..
+> [!example] Worked Example {#ex:11-lebesgue-measure-routine}
+> **Problem.** Prove countable sets have measure zero.
+>
+> **Solution.** List E={x_1,x_2,...}. Cover x_k by an interval of length epsilon/2^(k+1). The total cover length is below epsilon, so m*(E)=0.
+>
+> **Check.** The answer verifies the definition or theorem hypotheses directly.
 
-> [!example] Routine construction {#ex:11-lebesgue-measure-routine}
-> **Problem.** Build a small example involving Outer measure.
+> [!example] Diagnostic Example {#ex:11-lebesgue-measure-diagnostic}
+> **Problem.** Diagnose a tempting failure mode for this topic.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Solution.** Borel measurable means generated by open sets; Lebesgue measurable also includes subsets of null sets through completion.
 >
-> **Steps.**
->
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** The diagnosis names the missing definition, hypothesis, or convergence mode.
 
-> [!example] Diagnostic check {#ex:11-lebesgue-measure-diagnostic}
-> **Problem.** Explain how a solution can fail when handling measurable sets.
->
-> **Setup.** Track the hypothesis or invariant before computing.
->
-> **Steps.**
->
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> [!lemma] Boundary Example {#lemma:real-analysis-lebesgue-measure-boundary-example}
+> Outer measure is subadditive for all sets, but countable additivity is guaranteed only on measurable sets.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. State the object and the exact definition being used.
+2. List the hypotheses before invoking a theorem.
+3. Convert the goal into estimates, set containments, or measurable preimages.
+4. Use a worked example only after checking the same hypotheses.
+5. Test the result against a counterexample where one hypothesis fails.
 
-## Common Failure Mode
+## Exercise Set
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+1. **routine.** Define Lebesgue outer measure.
+   **Solution.** It is the infimum of sums of lengths over countable interval covers.
+2. **conceptual.** Why is a point null?
+   **Solution.** Cover it by an interval of arbitrary positive length epsilon.
+3. **derivation.** Prove monotonicity of outer measure.
+   **Solution.** Every cover of B also covers A when A subset B; take infima.
+4. **synthesis.** Why is completion useful?
+   **Solution.** It makes every subset of a null exceptional set measurable.
+5. **error-diagnosis.** Why is outer measure not automatically additive on all sets?
+   **Solution.** Caratheodory measurability is the extra condition that recovers exact splitting.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: examples teach only when definitions explain why the steps are legal. To the second: theorem names without hypotheses are ambiguous. To the third: edge cases are part of the method because they identify when a theorem is unavailable.

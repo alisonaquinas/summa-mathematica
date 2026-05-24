@@ -4,6 +4,12 @@
     {
       "id": "def:real-analysis-measure-motivation",
       "deps": []
+    },
+    {
+      "id": "def:real-analysis-measure-motivation-working-vocabulary",
+      "deps": [
+        "def:real-analysis-measure-motivation"
+      ]
     }
   ],
   "theorems": [
@@ -12,10 +18,18 @@
       "deps": [
         "def:real-analysis-measure-motivation"
       ]
+    },
+    {
+      "id": "lemma:real-analysis-measure-motivation-boundary-example",
+      "deps": [
+        "def:real-analysis-measure-motivation"
+      ]
     }
   ],
   "exports": [
     "def:real-analysis-measure-motivation",
-    "thm:real-analysis-measure-motivation-test"
+    "thm:real-analysis-measure-motivation-test",
+    "def:real-analysis-measure-motivation-working-vocabulary",
+    "lemma:real-analysis-measure-motivation-boundary-example"
   ]
 }

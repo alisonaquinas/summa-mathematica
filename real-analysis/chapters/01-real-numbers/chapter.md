@@ -2,116 +2,103 @@
 title: Real Numbers
 status: tested
 sources:
-  - real-analysis-repo-derived §1
+  - real-analysis-repo-derived section 1
+  - Lebl I 1.1-1.4; Trench 1.1; Knapp I review.
 kg_deps:
   def:real-analysis-real-numbers: []
+  def:real-analysis-real-numbers-working-vocabulary:
+    - def:real-analysis-real-numbers
   thm:real-analysis-real-numbers-test:
+    - def:real-analysis-real-numbers
+  lemma:real-analysis-real-numbers-boundary-example:
     - def:real-analysis-real-numbers
 exports:
   - def:real-analysis-real-numbers
   - thm:real-analysis-real-numbers-test
+  - def:real-analysis-real-numbers-working-vocabulary
+  - lemma:real-analysis-real-numbers-boundary-example
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How should a learner use real numbers without treating it as a memorized
-formula list?
+How should a learner use real numbers as real-analysis machinery rather than as a list of topic names?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says examples can carry the subject without exact hypotheses. A second says theorem names are enough. A third says edge cases can wait until after the main computation.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Real analysis is controlled by definitions, hypotheses, proof mechanisms, and counterexamples. The method is not reliable until those parts are explicit.
 
 ## Main Answer
 
-> [!def] Real Analysis Real Numbers {#def:real-analysis-real-numbers}
-> In this chapter, real analysis real numbers means the structured object or method used to handle Ordered field axioms, completeness, supremum/infimum, Archimedean property.
+> [!def] Complete ordered field and least upper bound {#def:real-analysis-real-numbers}
+> The real numbers form a complete ordered field. The field and order laws govern algebra and inequalities, and completeness says that every nonempty subset of R that is bounded above has a least upper bound. A number s is sup A when it is an upper bound for A and no smaller number is an upper bound.
 
-> [!thm] Real Analysis Real Numbers Test {#thm:real-analysis-real-numbers-test}
-> A solution for real numbers is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!def] Working Vocabulary {#def:real-analysis-real-numbers-working-vocabulary}
+> The chapter uses these terms as operational tests:
+> - ordered field operations
+> - least upper bound
+> - infimum
+> - Archimedean property
+
+> [!thm] Supremum completeness test {#thm:real-analysis-real-numbers-test}
+> For a nonempty bounded-above set A, s=sup A iff s is an upper bound and for every epsilon>0 there is a in A with s-epsilon<a<=s.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Leastness gives the epsilon condition because otherwise s-epsilon would still be an upper bound. Conversely, the epsilon condition prevents any t<s from being an upper bound.
 
 The load-bearing ideas are:
 
-- Ordered field axioms
-- completeness
-- supremum/infimum
+- ordered field operations
+- least upper bound
+- infimum
 - Archimedean property
-- density
-- intervals
-- absolute value
+- density of Q
+- absolute value intervals
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Source alignment: Lebl I 1.1-1.4; Trench 1.1; Knapp I review. The first-wave chapters follow the undergraduate real-analysis spine; measure, Lebesgue integration, convergence theorems, and L^p spaces use the Knapp-indexed advanced roadmap recorded in the repository source notes.
 
-The recommended specification for this chapter is: Ordered field axioms, completeness, supremum/infimum, Archimedean property, density, intervals, and absolute value..
-The material standard is: Defines each core term; proves at least one supremum-based theorem; includes nontrivial examples and exercises using completeness, not intuition..
+> [!example] Worked Example {#ex:01-real-numbers-routine}
+> **Problem.** Find sup and inf of A={x in R: x^2<2 and x>0}.
+>
+> **Solution.** A is nonempty and bounded. Completeness gives s=sup A. If s^2<2, a small increase keeps the square below 2; if s^2>2, a small decrease is still an upper bound. Hence s^2=2 and s>0, so sup A=sqrt(2). Since positive elements approach 0, inf A=0.
+>
+> **Check.** The answer verifies the definition or theorem hypotheses directly.
 
-> [!example] Routine construction {#ex:01-real-numbers-routine}
-> **Problem.** Build a small example involving Ordered field axioms.
+> [!example] Diagnostic Example {#ex:01-real-numbers-diagnostic}
+> **Problem.** Diagnose a tempting failure mode for this topic.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Solution.** The false proof '1.414 is the largest element' fails because decimal evidence is not an upper-bound proof and A has no largest element.
 >
-> **Steps.**
->
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** The diagnosis names the missing definition, hypothesis, or convergence mode.
 
-> [!example] Diagnostic check {#ex:01-real-numbers-diagnostic}
-> **Problem.** Explain how a solution can fail when handling completeness.
->
-> **Setup.** Track the hypothesis or invariant before computing.
->
-> **Steps.**
->
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> [!lemma] Boundary Example {#lemma:real-analysis-real-numbers-boundary-example}
+> Q is an ordered field but not complete: {q in Q: q^2<2, q>0} has no rational supremum.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. State the object and the exact definition being used.
+2. List the hypotheses before invoking a theorem.
+3. Convert the goal into estimates, set containments, or measurable preimages.
+4. Use a worked example only after checking the same hypotheses.
+5. Test the result against a counterexample where one hypothesis fails.
 
-## Common Failure Mode
+## Exercise Set
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+1. **routine.** Prove sup(0,1)=1 and inf(0,1)=0.
+   **Solution.** 1 bounds (0,1) above, and any u<1 is beaten by a point of (0,1), for instance (u+1)/2 when u>0. Similarly 0 bounds below and any l>0 is beaten below by l/2.
+2. **conceptual.** Explain why no positive real is smaller than every 1/n.
+   **Solution.** If x>0 and x<1/n for all n, then n<1/x for all n, contradicting the Archimedean property.
+3. **derivation.** Prove density of rationals between a<b.
+   **Solution.** Choose n with n(b-a)>1. Pick an integer m with na<m<nb. Then a<m/n<b.
+4. **synthesis.** Convert |x-c|<r into an interval statement.
+   **Solution.** It is equivalent to -r<x-c<r, hence c-r<x<c+r.
+5. **error-diagnosis.** Why does a bounded set need not have a maximum?
+   **Solution.** Completeness gives a supremum, not membership. (0,1) has supremum 1 but no maximum.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: examples teach only when definitions explain why the steps are legal. To the second: theorem names without hypotheses are ambiguous. To the third: edge cases are part of the method because they identify when a theorem is unavailable.

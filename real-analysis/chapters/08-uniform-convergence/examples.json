@@ -1,26 +1,22 @@
 [
   {
     "id": "ex:08-uniform-convergence-routine",
-    "problem": "Build a small example involving Weierstrass M-test.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Apply the M-test to sum x^n/n^2 on [0,1].",
+    "setup": "Use Uniform limit interchange.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Since |x^n/n^2|<=1/n^2 and sum 1/n^2 converges, the series converges uniformly by the Weierstrass M-test."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "Since |x^n/n^2|<=1/n^2 and sum 1/n^2 converges, the series converges uniformly by the Weierstrass M-test.",
+    "check": "Definition and hypotheses verified."
   },
   {
     "id": "ex:08-uniform-convergence-diagnostic",
-    "problem": "Explain how a solution can fail when handling uniform limits of continuous functions.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Diagnose a common failure mode.",
+    "setup": "Remove or misuse one hypothesis.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "x^n on [0,1] does not permit continuity interchange because the pointwise limit is discontinuous."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "x^n on [0,1] does not permit continuity interchange because the pointwise limit is discontinuous.",
+    "check": "The failed hypothesis is identified."
   }
 ]

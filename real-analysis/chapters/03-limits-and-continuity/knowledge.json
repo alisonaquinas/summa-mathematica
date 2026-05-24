@@ -4,6 +4,12 @@
     {
       "id": "def:real-analysis-limits-and-continuity",
       "deps": []
+    },
+    {
+      "id": "def:real-analysis-limits-and-continuity-working-vocabulary",
+      "deps": [
+        "def:real-analysis-limits-and-continuity"
+      ]
     }
   ],
   "theorems": [
@@ -12,10 +18,18 @@
       "deps": [
         "def:real-analysis-limits-and-continuity"
       ]
+    },
+    {
+      "id": "lemma:real-analysis-limits-and-continuity-boundary-example",
+      "deps": [
+        "def:real-analysis-limits-and-continuity"
+      ]
     }
   ],
   "exports": [
     "def:real-analysis-limits-and-continuity",
-    "thm:real-analysis-limits-and-continuity-test"
+    "thm:real-analysis-limits-and-continuity-test",
+    "def:real-analysis-limits-and-continuity-working-vocabulary",
+    "lemma:real-analysis-limits-and-continuity-boundary-example"
   ]
 }

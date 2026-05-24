@@ -1,23 +1,18 @@
-# Riemann Integration
+# Riemann Integration Outline
 
-## Aim
+## Teaching Goal
 
-Replace the generic scaffold with a topic-specific chapter on riemann integration.
+Teach riemann integration with exact definitions, theorem hypotheses, proof sketches, counterexamples, worked examples, and solved exercises.
 
 ## Sequence
 
-- Partitions
-- upper/lower sums
-- Darboux/Riemann integrability
-- integrability criteria
-- FTC
-- improper-integral boundary
-- worked routine example
-- diagnostic example
-- practice with verification
+1. Definition: Darboux sums and Riemann integrability.
+2. Main theorem: Darboux integrability test.
+3. Worked example: Show f(x)=x is integrable on [0,1].
+4. Diagnostic example: The Dirichlet function 1_Q is not Riemann integrable because every interval has infimum 0 and supremum 1.
+5. Boundary example: A step function with one jump is Riemann integrable; discontinuity alone is not the issue.
+6. Exercises: routine, conceptual, derivation, synthesis, and error diagnosis.
 
-## Transfer Checks
+## Source Alignment
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+Lebl I 5; Trench 3; Knapp I.4.

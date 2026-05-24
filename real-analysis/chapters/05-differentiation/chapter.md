@@ -2,115 +2,104 @@
 title: Differentiation
 status: tested
 sources:
-  - real-analysis-repo-derived §5
+  - real-analysis-repo-derived section 5
+  - Lebl I 4; Trench 2.3 and 2.5; Knapp I Taylor review.
 kg_deps:
   def:real-analysis-differentiation: []
+  def:real-analysis-differentiation-working-vocabulary:
+    - def:real-analysis-differentiation
   thm:real-analysis-differentiation-test:
+    - def:real-analysis-differentiation
+  lemma:real-analysis-differentiation-boundary-example:
     - def:real-analysis-differentiation
 exports:
   - def:real-analysis-differentiation
   - thm:real-analysis-differentiation-test
+  - def:real-analysis-differentiation-working-vocabulary
+  - lemma:real-analysis-differentiation-boundary-example
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How should a learner use differentiation without treating it as a memorized
-formula list?
+How should a learner use differentiation as real-analysis machinery rather than as a list of topic names?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says examples can carry the subject without exact hypotheses. A second says theorem names are enough. A third says edge cases can wait until after the main computation.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Real analysis is controlled by definitions, hypotheses, proof mechanisms, and counterexamples. The method is not reliable until those parts are explicit.
 
 ## Main Answer
 
-> [!def] Real Analysis Differentiation {#def:real-analysis-differentiation}
-> In this chapter, real analysis differentiation means the structured object or method used to handle Derivative definition, differentiability versus continuity, MVT/Rolle, monotonicity.
+> [!def] Derivative as first-order approximation {#def:real-analysis-differentiation}
+> f is differentiable at a when (f(a+h)-f(a))/h has a finite limit as h->0. Equivalently, f(a+h)=f(a)+f'(a)h+o(h), so the function has a linear first-order approximation.
 
-> [!thm] Real Analysis Differentiation Test {#thm:real-analysis-differentiation-test}
-> A solution for differentiation is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!def] Working Vocabulary {#def:real-analysis-differentiation-working-vocabulary}
+> The chapter uses these terms as operational tests:
+> - derivative definition
+> - differentiability implies continuity
+> - Rolle theorem
+> - MVT
+
+> [!thm] Mean value test {#thm:real-analysis-differentiation-test}
+> If f is continuous on [a,b] and differentiable on (a,b), then some c in (a,b) satisfies f(b)-f(a)=f'(c)(b-a).
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Rolle's theorem follows from EVT. Subtracting the secant line reduces MVT to Rolle. Consequences include monotonicity, constant-function criteria, and derivative-bound estimates.
 
 The load-bearing ideas are:
 
-- Derivative definition
-- differentiability versus continuity
-- MVT/Rolle
+- derivative definition
+- differentiability implies continuity
+- Rolle theorem
+- MVT
 - monotonicity
 - Taylor theorem
-- inverse-function basics
+- inverse function basics
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Source alignment: Lebl I 4; Trench 2.3 and 2.5; Knapp I Taylor review. The first-wave chapters follow the undergraduate real-analysis spine; measure, Lebesgue integration, convergence theorems, and L^p spaces use the Knapp-indexed advanced roadmap recorded in the repository source notes.
 
-The recommended specification for this chapter is: Derivative definition, differentiability versus continuity, MVT/Rolle, monotonicity, Taylor theorem, and inverse-function basics..
-The material standard is: Builds results from limit definition; states theorem hypotheses; includes examples, counterexamples, and proof exercises around MVT/Taylor..
+> [!example] Worked Example {#ex:05-differentiation-routine}
+> **Problem.** Use MVT to prove |sin b - sin a|<=|b-a|.
+>
+> **Solution.** MVT gives sin b - sin a = cos(c)(b-a) for c between a and b. Since |cos c|<=1, the estimate follows.
+>
+> **Check.** The answer verifies the definition or theorem hypotheses directly.
 
-> [!example] Routine construction {#ex:05-differentiation-routine}
-> **Problem.** Build a small example involving Derivative definition.
+> [!example] Diagnostic Example {#ex:05-differentiation-diagnostic}
+> **Problem.** Diagnose a tempting failure mode for this topic.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Solution.** |x| is continuous at 0 but not differentiable there: right quotient is 1 and left quotient is -1.
 >
-> **Steps.**
->
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** The diagnosis names the missing definition, hypothesis, or convergence mode.
 
-> [!example] Diagnostic check {#ex:05-differentiation-diagnostic}
-> **Problem.** Explain how a solution can fail when handling differentiability versus continuity.
->
-> **Setup.** Track the hypothesis or invariant before computing.
->
-> **Steps.**
->
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> [!lemma] Boundary Example {#lemma:real-analysis-differentiation-boundary-example}
+> Continuity does not imply differentiability; corners are the basic counterexample.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. State the object and the exact definition being used.
+2. List the hypotheses before invoking a theorem.
+3. Convert the goal into estimates, set containments, or measurable preimages.
+4. Use a worked example only after checking the same hypotheses.
+5. Test the result against a counterexample where one hypothesis fails.
 
-## Common Failure Mode
+## Exercise Set
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+1. **routine.** Prove differentiability implies continuity.
+   **Solution.** f(a+h)-f(a)=h times the difference quotient; the quotient tends to a finite limit and h->0.
+2. **conceptual.** State MVT hypotheses.
+   **Solution.** Continuity on [a,b] and differentiability on (a,b).
+3. **derivation.** If f'>=0 on an interval, prove f is increasing.
+   **Solution.** For x<y, MVT gives f(y)-f(x)=f'(c)(y-x)>=0.
+4. **synthesis.** State Taylor's first-order error form.
+   **Solution.** f(a+h)=f(a)+f'(a)h+remainder, with remainder small compared with h; stronger hypotheses give higher-order remainders.
+5. **error-diagnosis.** Why cannot the derivative of |x| at 0 be the average of side slopes?
+   **Solution.** The derivative is a limit of quotients; the one-sided limits disagree.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: examples teach only when definitions explain why the steps are legal. To the second: theorem names without hypotheses are ambiguous. To the third: edge cases are part of the method because they identify when a theorem is unavailable.

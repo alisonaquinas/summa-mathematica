@@ -1,26 +1,22 @@
 [
   {
     "id": "ex:07-sequences-of-functions-routine",
-    "problem": "Build a small example involving Pointwise convergence.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Analyze f_n(x)=x^n on [0,1].",
+    "setup": "Use Pointwise and uniform convergence.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "The pointwise limit is 0 for x<1 and 1 at x=1. The limit is discontinuous while every f_n is continuous, so convergence is not uniform."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "The pointwise limit is 0 for x<1 and 1 at x=1. The limit is discontinuous while every f_n is continuous, so convergence is not uniform.",
+    "check": "Definition and hypotheses verified."
   },
   {
     "id": "ex:07-sequences-of-functions-diagnostic",
-    "problem": "Explain how a solution can fail when handling uniform convergence.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Diagnose a common failure mode.",
+    "setup": "Remove or misuse one hypothesis.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "On [0,a] with a<1, x^n converges uniformly to 0 because 0<=x^n<=a^n and a^n->0."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "On [0,a] with a<1, x^n converges uniformly to 0 because 0<=x^n<=a^n and a^n->0.",
+    "check": "The failed hypothesis is identified."
   }
 ]

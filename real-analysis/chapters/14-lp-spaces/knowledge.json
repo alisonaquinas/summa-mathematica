@@ -4,6 +4,12 @@
     {
       "id": "def:real-analysis-lp-spaces",
       "deps": []
+    },
+    {
+      "id": "def:real-analysis-lp-spaces-working-vocabulary",
+      "deps": [
+        "def:real-analysis-lp-spaces"
+      ]
     }
   ],
   "theorems": [
@@ -12,10 +18,18 @@
       "deps": [
         "def:real-analysis-lp-spaces"
       ]
+    },
+    {
+      "id": "lemma:real-analysis-lp-spaces-boundary-example",
+      "deps": [
+        "def:real-analysis-lp-spaces"
+      ]
     }
   ],
   "exports": [
     "def:real-analysis-lp-spaces",
-    "thm:real-analysis-lp-spaces-test"
+    "thm:real-analysis-lp-spaces-test",
+    "def:real-analysis-lp-spaces-working-vocabulary",
+    "lemma:real-analysis-lp-spaces-boundary-example"
   ]
 }

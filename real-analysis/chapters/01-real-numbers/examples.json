@@ -1,26 +1,22 @@
 [
   {
     "id": "ex:01-real-numbers-routine",
-    "problem": "Build a small example involving Ordered field axioms.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Find sup and inf of A={x in R: x^2<2 and x>0}.",
+    "setup": "Use Complete ordered field and least upper bound.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "A is nonempty and bounded. Completeness gives s=sup A. If s^2<2, a small increase keeps the square below 2; if s^2>2, a small decrease is still an upper bound. Hence s^2=2 and s>0, so sup A=sqrt(2). Since positive elements approach 0, inf A=0."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "A is nonempty and bounded. Completeness gives s=sup A. If s^2<2, a small increase keeps the square below 2; if s^2>2, a small decrease is still an upper bound. Hence s^2=2 and s>0, so sup A=sqrt(2). Since positive elements approach 0, inf A=0.",
+    "check": "Definition and hypotheses verified."
   },
   {
     "id": "ex:01-real-numbers-diagnostic",
-    "problem": "Explain how a solution can fail when handling completeness.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Diagnose a common failure mode.",
+    "setup": "Remove or misuse one hypothesis.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "The false proof '1.414 is the largest element' fails because decimal evidence is not an upper-bound proof and A has no largest element."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "The false proof '1.414 is the largest element' fails because decimal evidence is not an upper-bound proof and A has no largest element.",
+    "check": "The failed hypothesis is identified."
   }
 ]

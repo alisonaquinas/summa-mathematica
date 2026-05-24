@@ -1,25 +1,18 @@
-# Sequences
+# Sequences Outline
 
-## Aim
+## Teaching Goal
 
-Replace the generic scaffold with a topic-specific chapter on sequences.
+Teach sequences with exact definitions, theorem hypotheses, proof sketches, counterexamples, worked examples, and solved exercises.
 
 ## Sequence
 
-- Sequence convergence
-- epsilon proofs
-- limit laws
-- monotone convergence
-- subsequences
-- Bolzano-Weierstrass
-- Cauchy criterion
-- limsup/liminf
-- worked routine example
-- diagnostic example
-- practice with verification
+1. Definition: Convergence and Cauchy sequence.
+2. Main theorem: Real sequence completeness test.
+3. Worked example: Prove 1/n converges to 0.
+4. Diagnostic example: For a_n=(-1)^n+1/n, even terms tend to 1 and odd terms tend to -1, so limsup=1, liminf=-1, and the sequence diverges.
+5. Boundary example: The bounded sequence (-1)^n does not converge, so boundedness alone is not convergence.
+6. Exercises: routine, conceptual, derivation, synthesis, and error diagnosis.
 
-## Transfer Checks
+## Source Alignment
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+Lebl I 2.1-2.4; Trench 4; Knapp I-II.

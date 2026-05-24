@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:16-real-analysis-synthesis-routine",
       "difficulty": "routine",
-      "originality_signature": "16-real-analysis-synthesis-routine-signature",
+      "prompt": "Which theorem handles bounded monotone sequences?",
+      "originality_signature": "16-real-analysis-synthesis-routine-teaching-rewrite",
       "solution_anchor": "sol:16-real-analysis-synthesis-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:16-real-analysis-synthesis-conceptual",
       "difficulty": "medium",
-      "originality_signature": "16-real-analysis-synthesis-conceptual-signature",
+      "prompt": "When should compactness be tried?",
+      "originality_signature": "16-real-analysis-synthesis-conceptual-teaching-rewrite",
       "solution_anchor": "sol:16-real-analysis-synthesis-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:16-real-analysis-synthesis-derivation",
       "difficulty": "medium",
-      "originality_signature": "16-real-analysis-synthesis-derivation-signature",
+      "prompt": "Route proof that continuous functions on [0,1] are Riemann integrable.",
+      "originality_signature": "16-real-analysis-synthesis-derivation-teaching-rewrite",
       "solution_anchor": "sol:16-real-analysis-synthesis-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:16-real-analysis-synthesis-synthesis",
       "difficulty": "medium",
-      "originality_signature": "16-real-analysis-synthesis-synthesis-signature",
+      "prompt": "Compare 1_Q in Riemann and Lebesgue frameworks.",
+      "originality_signature": "16-real-analysis-synthesis-synthesis-teaching-rewrite",
       "solution_anchor": "sol:16-real-analysis-synthesis-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:16-real-analysis-synthesis-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "16-real-analysis-synthesis-error-diagnosis-signature",
+      "prompt": "Why does DCT not follow from a.e. convergence alone?",
+      "originality_signature": "16-real-analysis-synthesis-error-diagnosis-teaching-rewrite",
       "solution_anchor": "sol:16-real-analysis-synthesis-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:16-real-analysis-synthesis-routine",
       "exercise_anchor": "exr:16-real-analysis-synthesis-routine",
-      "solution": "For real analysis synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The monotone convergence theorem for sequences, using supremum or infimum of the range."
     },
     {
       "anchor": "sol:16-real-analysis-synthesis-conceptual",
       "exercise_anchor": "exr:16-real-analysis-synthesis-conceptual",
-      "solution": "For real analysis synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "For extrema, finite subcovers, uniform continuity, and convergent subsequences."
     },
     {
       "anchor": "sol:16-real-analysis-synthesis-derivation",
       "exercise_anchor": "exr:16-real-analysis-synthesis-derivation",
-      "solution": "For real analysis synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Continuity plus compactness gives uniform continuity, which controls Darboux oscillation."
     },
     {
       "anchor": "sol:16-real-analysis-synthesis-synthesis",
       "exercise_anchor": "exr:16-real-analysis-synthesis-synthesis",
-      "solution": "For real analysis synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Riemann rejects it because every interval oscillates; Lebesgue integrates it to 0 because Q is null."
     },
     {
       "anchor": "sol:16-real-analysis-synthesis-error-diagnosis",
       "exercise_anchor": "exr:16-real-analysis-synthesis-error-diagnosis",
-      "solution": "For real analysis synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "It also requires an integrable dominator, as the spike example shows."
     }
   ]
 }

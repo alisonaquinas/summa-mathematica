@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:14-lp-spaces-routine",
       "difficulty": "routine",
-      "originality_signature": "14-lp-spaces-routine-signature",
+      "prompt": "State Holder inequality.",
+      "originality_signature": "14-lp-spaces-routine-teaching-rewrite",
       "solution_anchor": "sol:14-lp-spaces-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:14-lp-spaces-conceptual",
       "difficulty": "medium",
-      "originality_signature": "14-lp-spaces-conceptual-signature",
+      "prompt": "Why use equivalence classes?",
+      "originality_signature": "14-lp-spaces-conceptual-teaching-rewrite",
       "solution_anchor": "sol:14-lp-spaces-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:14-lp-spaces-derivation",
       "difficulty": "medium",
-      "originality_signature": "14-lp-spaces-derivation-signature",
+      "prompt": "Compute ||c 1_E||_p.",
+      "originality_signature": "14-lp-spaces-derivation-teaching-rewrite",
       "solution_anchor": "sol:14-lp-spaces-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:14-lp-spaces-synthesis",
       "difficulty": "medium",
-      "originality_signature": "14-lp-spaces-synthesis-signature",
+      "prompt": "Use Holder for f,g in L^2.",
+      "originality_signature": "14-lp-spaces-synthesis-teaching-rewrite",
       "solution_anchor": "sol:14-lp-spaces-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:14-lp-spaces-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "14-lp-spaces-error-diagnosis-signature",
+      "prompt": "Why does f=0 a.e. not mean f is pointwise zero?",
+      "originality_signature": "14-lp-spaces-error-diagnosis-teaching-rewrite",
       "solution_anchor": "sol:14-lp-spaces-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:14-lp-spaces-routine",
       "exercise_anchor": "exr:14-lp-spaces-routine",
-      "solution": "For lp spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "If 1/p+1/q=1, then ||fg||_1<=||f||_p||g||_q."
     },
     {
       "anchor": "sol:14-lp-spaces-conceptual",
       "exercise_anchor": "exr:14-lp-spaces-conceptual",
-      "solution": "For lp spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The norm cannot detect changes on null sets; otherwise norm zero would not mean zero element."
     },
     {
       "anchor": "sol:14-lp-spaces-derivation",
       "exercise_anchor": "exr:14-lp-spaces-derivation",
-      "solution": "For lp spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The norm is |c| mu(E)^(1/p) for finite-measure E."
     },
     {
       "anchor": "sol:14-lp-spaces-synthesis",
       "exercise_anchor": "exr:14-lp-spaces-synthesis",
-      "solution": "For lp spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "With p=q=2, ||fg||_1<=||f||_2||g||_2."
     },
     {
       "anchor": "sol:14-lp-spaces-error-diagnosis",
       "exercise_anchor": "exr:14-lp-spaces-error-diagnosis",
-      "solution": "For lp spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "It may be nonzero on a null set, but that is the zero L^p element."
     }
   ]
 }

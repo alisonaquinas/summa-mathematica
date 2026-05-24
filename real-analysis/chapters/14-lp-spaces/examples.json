@@ -1,26 +1,22 @@
 [
   {
     "id": "ex:14-lp-spaces-routine",
-    "problem": "Build a small example involving `L^p` equivalence classes.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Compute ||1_[0,2]||_p.",
+    "setup": "Use Lp norm and a.e. equivalence.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Since |1_[0,2]|^p=1_[0,2], the integral is 2, so the norm is 2^(1/p)."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "Since |1_[0,2]|^p=1_[0,2], the integral is 2, so the norm is 2^(1/p).",
+    "check": "Definition and hypotheses verified."
   },
   {
     "id": "ex:14-lp-spaces-diagnostic",
-    "problem": "Explain how a solution can fail when handling norms.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Diagnose a common failure mode.",
+    "setup": "Remove or misuse one hypothesis.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Changing a function at one point does not change its L^p class because a point has measure zero."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "Changing a function at one point does not change its L^p class because a point has measure zero.",
+    "check": "The failed hypothesis is identified."
   }
 ]

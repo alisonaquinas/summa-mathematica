@@ -1,26 +1,22 @@
 [
   {
     "id": "ex:12-measurable-functions-routine",
-    "problem": "Build a small example involving Measurable maps.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Show 1_E is measurable iff E is measurable.",
+    "setup": "Use Measurable and simple functions.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "{x:1_E(x)>1/2}=E, so measurability of the indicator implies measurability of E. Conversely, if E is measurable then every Borel preimage is one of empty, X, E, or X\\E."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "{x:1_E(x)>1/2}=E, so measurability of the indicator implies measurability of E. Conversely, if E is measurable then every Borel preimage is one of empty, X, E, or X\\E.",
+    "check": "Definition and hypotheses verified."
   },
   {
     "id": "ex:12-measurable-functions-diagnostic",
-    "problem": "Explain how a solution can fail when handling inverse-image criteria.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Diagnose a common failure mode.",
+    "setup": "Remove or misuse one hypothesis.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "A simple function such as 2*1_A+5*1_B is measurable when A and B are measurable."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "A simple function such as 2*1_A+5*1_B is measurable when A and B are measurable.",
+    "check": "The failed hypothesis is identified."
   }
 ]

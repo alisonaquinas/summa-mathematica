@@ -1,26 +1,22 @@
 [
   {
     "id": "ex:05-differentiation-routine",
-    "problem": "Build a small example involving Derivative definition.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Use MVT to prove |sin b - sin a|<=|b-a|.",
+    "setup": "Use Derivative as first-order approximation.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "MVT gives sin b - sin a = cos(c)(b-a) for c between a and b. Since |cos c|<=1, the estimate follows."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "MVT gives sin b - sin a = cos(c)(b-a) for c between a and b. Since |cos c|<=1, the estimate follows.",
+    "check": "Definition and hypotheses verified."
   },
   {
     "id": "ex:05-differentiation-diagnostic",
-    "problem": "Explain how a solution can fail when handling differentiability versus continuity.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Diagnose a common failure mode.",
+    "setup": "Remove or misuse one hypothesis.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "|x| is continuous at 0 but not differentiable there: right quotient is 1 and left quotient is -1."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "|x| is continuous at 0 but not differentiable there: right quotient is 1 and left quotient is -1.",
+    "check": "The failed hypothesis is identified."
   }
 ]

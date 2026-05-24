@@ -1,22 +1,18 @@
-# Measurable Functions
+# Measurable Functions Outline
 
-## Aim
+## Teaching Goal
 
-Replace the generic scaffold with a topic-specific chapter on measurable functions.
+Teach measurable functions with exact definitions, theorem hypotheses, proof sketches, counterexamples, worked examples, and solved exercises.
 
 ## Sequence
 
-- Measurable maps
-- inverse-image criteria
-- closure under algebra/limits
-- simple functions
-- a.e. equality
-- worked routine example
-- diagnostic example
-- practice with verification
+1. Definition: Measurable and simple functions.
+2. Main theorem: Measurable closure test.
+3. Worked example: Show 1_E is measurable iff E is measurable.
+4. Diagnostic example: A simple function such as 2*1_A+5*1_B is measurable when A and B are measurable.
+5. Boundary example: Changing a function on a nonmeasurable set can destroy measurability; changing on a null set preserves Lebesgue measurability.
+6. Exercises: routine, conceptual, derivation, synthesis, and error diagnosis.
 
-## Transfer Checks
+## Source Alignment
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+Knapp V.2 indexed measure roadmap.

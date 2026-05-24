@@ -2,115 +2,103 @@
 title: Convergence Theorems
 status: tested
 sources:
-  - real-analysis-repo-derived §15
+  - real-analysis-repo-derived section 15
+  - Knapp V convergence theorem roadmap.
 kg_deps:
   def:real-analysis-convergence-theorems: []
+  def:real-analysis-convergence-theorems-working-vocabulary:
+    - def:real-analysis-convergence-theorems
   thm:real-analysis-convergence-theorems-test:
+    - def:real-analysis-convergence-theorems
+  lemma:real-analysis-convergence-theorems-boundary-example:
     - def:real-analysis-convergence-theorems
 exports:
   - def:real-analysis-convergence-theorems
   - thm:real-analysis-convergence-theorems-test
+  - def:real-analysis-convergence-theorems-working-vocabulary
+  - lemma:real-analysis-convergence-theorems-boundary-example
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How should a learner use convergence theorems without treating it as a memorized
-formula list?
+How should a learner use convergence theorems as real-analysis machinery rather than as a list of topic names?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says examples can carry the subject without exact hypotheses. A second says theorem names are enough. A third says edge cases can wait until after the main computation.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Real analysis is controlled by definitions, hypotheses, proof mechanisms, and counterexamples. The method is not reliable until those parts are explicit.
 
 ## Main Answer
 
-> [!def] Real Analysis Convergence Theorems {#def:real-analysis-convergence-theorems}
-> In this chapter, real analysis convergence theorems means the structured object or method used to handle MCT, Fatou, DCT, convergence in measure/a.e. basics.
+> [!def] A.e. convergence and convergence in measure {#def:real-analysis-convergence-theorems}
+> f_n converges almost everywhere to f if pointwise convergence fails only on a null set. It converges in measure if for every epsilon>0, mu({|f_n-f|>=epsilon}) tends to 0.
 
-> [!thm] Real Analysis Convergence Theorems Test {#thm:real-analysis-convergence-theorems-test}
-> A solution for convergence theorems is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!def] Working Vocabulary {#def:real-analysis-convergence-theorems-working-vocabulary}
+> The chapter uses these terms as operational tests:
+> - MCT
+> - Fatou lemma
+> - DCT
+> - a.e. convergence
+
+> [!thm] Lebesgue convergence test {#thm:real-analysis-convergence-theorems-test}
+> MCT: if 0<=f_n increases to f, then int f_n -> int f. Fatou: int liminf f_n <= liminf int f_n for nonnegative f_n. DCT: if f_n->f a.e. and |f_n|<=g with g integrable, then int f_n->int f.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> MCT follows by simple approximation from below. Fatou applies MCT to inf_{n>=k} f_n. DCT uses the integrable bound to control all tails and upgrades a.e. convergence to L^1 convergence.
 
 The load-bearing ideas are:
 
 - MCT
-- Fatou
+- Fatou lemma
 - DCT
-- convergence in measure/a.e. basics
-- hypothesis comparison
+- a.e. convergence
+- convergence in measure
 - counterexamples
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Source alignment: Knapp V convergence theorem roadmap. The first-wave chapters follow the undergraduate real-analysis spine; measure, Lebesgue integration, convergence theorems, and L^p spaces use the Knapp-indexed advanced roadmap recorded in the repository source notes.
 
-The recommended specification for this chapter is: MCT, Fatou, DCT, convergence in measure/a.e. basics, hypothesis comparison, and counterexamples..
-The material standard is: States theorem hypotheses explicitly; gives proof skeletons and applications; includes examples where domination or monotonicity fails..
+> [!example] Worked Example {#ex:15-convergence-theorems-routine}
+> **Problem.** Apply DCT to x^n on [0,1].
+>
+> **Solution.** x^n->0 a.e.; the exceptional point 1 is null. Also |x^n|<=1 and 1 is integrable, so int_0^1 x^n dx ->0.
+>
+> **Check.** The answer verifies the definition or theorem hypotheses directly.
 
-> [!example] Routine construction {#ex:15-convergence-theorems-routine}
-> **Problem.** Build a small example involving MCT.
+> [!example] Diagnostic Example {#ex:15-convergence-theorems-diagnostic}
+> **Problem.** Diagnose a tempting failure mode for this topic.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Solution.** The spikes f_n=n 1_(0,1/n) converge a.e. and in measure to 0, but their integrals equal 1.
 >
-> **Steps.**
->
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** The diagnosis names the missing definition, hypothesis, or convergence mode.
 
-> [!example] Diagnostic check {#ex:15-convergence-theorems-diagnostic}
-> **Problem.** Explain how a solution can fail when handling Fatou.
->
-> **Setup.** Track the hypothesis or invariant before computing.
->
-> **Steps.**
->
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> [!lemma] Boundary Example {#lemma:real-analysis-convergence-theorems-boundary-example}
+> A.e. convergence alone does not justify passing limits through integrals.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. State the object and the exact definition being used.
+2. List the hypotheses before invoking a theorem.
+3. Convert the goal into estimates, set containments, or measurable preimages.
+4. Use a worked example only after checking the same hypotheses.
+5. Test the result against a counterexample where one hypothesis fails.
 
-## Common Failure Mode
+## Exercise Set
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+1. **routine.** State MCT.
+   **Solution.** If 0<=f_1<=f_2<=... and f_n->f pointwise, then int f_n increases to int f.
+2. **conceptual.** How does Fatou differ from DCT?
+   **Solution.** Fatou needs only nonnegativity and gives an inequality; DCT needs domination and gives convergence.
+3. **derivation.** Use DCT for sin(nx)/n on [0,1].
+   **Solution.** It converges pointwise to 0 and is dominated by 1, so integrals tend to 0.
+4. **synthesis.** Show n 1_(0,1/n) converges in measure to 0.
+   **Solution.** For n>epsilon, the bad set is (0,1/n), whose measure tends to 0.
+5. **error-diagnosis.** Why is 'Fatou gives equality' wrong?
+   **Solution.** Fatou gives int liminf <= liminf int; equality needs extra hypotheses.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: examples teach only when definitions explain why the steps are legal. To the second: theorem names without hypotheses are ambiguous. To the third: edge cases are part of the method because they identify when a theorem is unavailable.

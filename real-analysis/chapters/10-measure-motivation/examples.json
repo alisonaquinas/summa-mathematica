@@ -1,26 +1,22 @@
 [
   {
     "id": "ex:10-measure-motivation-routine",
-    "problem": "Build a small example involving Why Riemann theory fails.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Contrast Riemann and measure views of 1_Q on [0,1].",
+    "setup": "Use Null sets, sigma-algebras, countable additivity.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Riemann: every interval contains rationals and irrationals, so lower sums are 0 and upper sums are 1. Measure: rationals are countable and null, so the expected Lebesgue integral is 0."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "Riemann: every interval contains rationals and irrationals, so lower sums are 0 and upper sums are 1. Measure: rationals are countable and null, so the expected Lebesgue integral is 0.",
+    "check": "Definition and hypotheses verified."
   },
   {
     "id": "ex:10-measure-motivation-diagnostic",
-    "problem": "Explain how a solution can fail when handling null sets.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Diagnose a common failure mode.",
+    "setup": "Remove or misuse one hypothesis.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Finite additivity is too weak for limits because analysis repeatedly forms countable unions and intersections."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "Finite additivity is too weak for limits because analysis repeatedly forms countable unions and intersections.",
+    "check": "The failed hypothesis is identified."
   }
 ]

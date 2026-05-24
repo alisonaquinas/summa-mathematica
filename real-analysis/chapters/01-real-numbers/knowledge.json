@@ -4,6 +4,12 @@
     {
       "id": "def:real-analysis-real-numbers",
       "deps": []
+    },
+    {
+      "id": "def:real-analysis-real-numbers-working-vocabulary",
+      "deps": [
+        "def:real-analysis-real-numbers"
+      ]
     }
   ],
   "theorems": [
@@ -12,10 +18,18 @@
       "deps": [
         "def:real-analysis-real-numbers"
       ]
+    },
+    {
+      "id": "lemma:real-analysis-real-numbers-boundary-example",
+      "deps": [
+        "def:real-analysis-real-numbers"
+      ]
     }
   ],
   "exports": [
     "def:real-analysis-real-numbers",
-    "thm:real-analysis-real-numbers-test"
+    "thm:real-analysis-real-numbers-test",
+    "def:real-analysis-real-numbers-working-vocabulary",
+    "lemma:real-analysis-real-numbers-boundary-example"
   ]
 }

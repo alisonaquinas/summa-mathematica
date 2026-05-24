@@ -1,7 +1,13 @@
-# Source Map
+# Source Map: Riemann Integration
 
-- Clean-room source: `real-analysis-repo-derived` §6.
-- Boundary source: standard syllabus scope for riemann integration was checked for
-  topic coverage only.
-- Load-bearing topics: Partitions, upper/lower sums, Darboux/Riemann integrability, integrability criteria, FTC, improper-integral boundary.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+- Primary repo source: `sources/summa-real-analysis/text/real-analysis-repo-derived.txt`, section 6.
+- Supporting docs: `docs/real-analysis-source-notes.md`, `docs/real-analysis-skills.md`, `docs/real-analysis-cross-index.md`, and `docs/real-analysis-glossary.md`.
+- Textbook alignment: Lebl I 5; Trench 3; Knapp I.4.
+- Definition anchor: `def:real-analysis-riemann-integration`.
+- Theorem anchor: `thm:real-analysis-riemann-integration-test`.
+- Example anchors: `ex:06-riemann-integration-routine` and `ex:06-riemann-integration-diagnostic`.
+- Exercise anchors: `exr:06-riemann-integration-routine`, `exr:06-riemann-integration-conceptual`, `exr:06-riemann-integration-derivation`, `exr:06-riemann-integration-synthesis`, and `exr:06-riemann-integration-error-diagnosis`.
+
+## Rights And Use
+
+The prose is clean-room synthesis. Source texts are used for scope, sequencing, theorem selection, and boundary checks, not copied exposition.

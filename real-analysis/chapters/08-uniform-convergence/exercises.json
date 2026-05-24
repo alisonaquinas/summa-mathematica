@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:08-uniform-convergence-routine",
       "difficulty": "routine",
-      "originality_signature": "08-uniform-convergence-routine-signature",
+      "prompt": "State the M-test.",
+      "originality_signature": "08-uniform-convergence-routine-teaching-rewrite",
       "solution_anchor": "sol:08-uniform-convergence-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:08-uniform-convergence-conceptual",
       "difficulty": "medium",
-      "originality_signature": "08-uniform-convergence-conceptual-signature",
+      "prompt": "Why can integrals be interchanged under uniform convergence?",
+      "originality_signature": "08-uniform-convergence-conceptual-teaching-rewrite",
       "solution_anchor": "sol:08-uniform-convergence-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:08-uniform-convergence-derivation",
       "difficulty": "medium",
-      "originality_signature": "08-uniform-convergence-derivation-signature",
+      "prompt": "Prove continuity of a uniform limit.",
+      "originality_signature": "08-uniform-convergence-derivation-teaching-rewrite",
       "solution_anchor": "sol:08-uniform-convergence-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:08-uniform-convergence-synthesis",
       "difficulty": "medium",
-      "originality_signature": "08-uniform-convergence-synthesis-signature",
+      "prompt": "State derivative-interchange hypotheses.",
+      "originality_signature": "08-uniform-convergence-synthesis-teaching-rewrite",
       "solution_anchor": "sol:08-uniform-convergence-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:08-uniform-convergence-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "08-uniform-convergence-error-diagnosis-signature",
+      "prompt": "Why is pointwise convergence not enough for integral interchange?",
+      "originality_signature": "08-uniform-convergence-error-diagnosis-teaching-rewrite",
       "solution_anchor": "sol:08-uniform-convergence-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:08-uniform-convergence-routine",
       "exercise_anchor": "exr:08-uniform-convergence-routine",
-      "solution": "For uniform convergence, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "If |f_n(x)|<=M_n for all x and sum M_n converges, then sum f_n converges uniformly."
     },
     {
       "anchor": "sol:08-uniform-convergence-conceptual",
       "exercise_anchor": "exr:08-uniform-convergence-conceptual",
-      "solution": "For uniform convergence, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The integral error is bounded by interval length times the sup norm error."
     },
     {
       "anchor": "sol:08-uniform-convergence-derivation",
       "exercise_anchor": "exr:08-uniform-convergence-derivation",
-      "solution": "For uniform convergence, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Pick N with |f_N-f|<epsilon/3 everywhere and use continuity of f_N for the middle term."
     },
     {
       "anchor": "sol:08-uniform-convergence-synthesis",
       "exercise_anchor": "exr:08-uniform-convergence-synthesis",
-      "solution": "For uniform convergence, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Require differentiable f_n, convergence at one point, and uniform convergence of f_n' on the interval."
     },
     {
       "anchor": "sol:08-uniform-convergence-error-diagnosis",
       "exercise_anchor": "exr:08-uniform-convergence-error-diagnosis",
-      "solution": "For uniform convergence, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Mass can concentrate on shrinking sets, as in spike examples."
     }
   ]
 }

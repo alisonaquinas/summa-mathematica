@@ -4,6 +4,12 @@
     {
       "id": "def:real-analysis-sequences",
       "deps": []
+    },
+    {
+      "id": "def:real-analysis-sequences-working-vocabulary",
+      "deps": [
+        "def:real-analysis-sequences"
+      ]
     }
   ],
   "theorems": [
@@ -12,10 +18,18 @@
       "deps": [
         "def:real-analysis-sequences"
       ]
+    },
+    {
+      "id": "lemma:real-analysis-sequences-boundary-example",
+      "deps": [
+        "def:real-analysis-sequences"
+      ]
     }
   ],
   "exports": [
     "def:real-analysis-sequences",
-    "thm:real-analysis-sequences-test"
+    "thm:real-analysis-sequences-test",
+    "def:real-analysis-sequences-working-vocabulary",
+    "lemma:real-analysis-sequences-boundary-example"
   ]
 }

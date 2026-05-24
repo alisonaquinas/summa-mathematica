@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:12-measurable-functions-routine",
       "difficulty": "routine",
-      "originality_signature": "12-measurable-functions-routine-signature",
+      "prompt": "State a half-line measurability criterion.",
+      "originality_signature": "12-measurable-functions-routine-teaching-rewrite",
       "solution_anchor": "sol:12-measurable-functions-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:12-measurable-functions-conceptual",
       "difficulty": "medium",
-      "originality_signature": "12-measurable-functions-conceptual-signature",
+      "prompt": "Why are simple functions central?",
+      "originality_signature": "12-measurable-functions-conceptual-teaching-rewrite",
       "solution_anchor": "sol:12-measurable-functions-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:12-measurable-functions-derivation",
       "difficulty": "medium",
-      "originality_signature": "12-measurable-functions-derivation-signature",
+      "prompt": "Prove max(f,g) is measurable.",
+      "originality_signature": "12-measurable-functions-derivation-teaching-rewrite",
       "solution_anchor": "sol:12-measurable-functions-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:12-measurable-functions-synthesis",
       "difficulty": "medium",
-      "originality_signature": "12-measurable-functions-synthesis-signature",
+      "prompt": "Why are pointwise limits measurable?",
+      "originality_signature": "12-measurable-functions-synthesis-teaching-rewrite",
       "solution_anchor": "sol:12-measurable-functions-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:12-measurable-functions-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "12-measurable-functions-error-diagnosis-signature",
+      "prompt": "Why is not every function measurable?",
+      "originality_signature": "12-measurable-functions-error-diagnosis-teaching-rewrite",
       "solution_anchor": "sol:12-measurable-functions-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:12-measurable-functions-routine",
       "exercise_anchor": "exr:12-measurable-functions-routine",
-      "solution": "For measurable functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "f is measurable iff {x:f(x)>a} is measurable for every real a."
     },
     {
       "anchor": "sol:12-measurable-functions-conceptual",
       "exercise_anchor": "exr:12-measurable-functions-conceptual",
-      "solution": "For measurable functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Their integrals reduce to finite sums of value times measure."
     },
     {
       "anchor": "sol:12-measurable-functions-derivation",
       "exercise_anchor": "exr:12-measurable-functions-derivation",
-      "solution": "For measurable functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "max(f,g)=(f+g+|f-g|)/2, and measurable functions are closed under these operations."
     },
     {
       "anchor": "sol:12-measurable-functions-synthesis",
       "exercise_anchor": "exr:12-measurable-functions-synthesis",
-      "solution": "For measurable functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "lim f_n can be written using countable suprema and infima of measurable functions."
     },
     {
       "anchor": "sol:12-measurable-functions-error-diagnosis",
       "exercise_anchor": "exr:12-measurable-functions-error-diagnosis",
-      "solution": "For measurable functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Arbitrary functions can have nonmeasurable preimages of Borel sets."
     }
   ]
 }

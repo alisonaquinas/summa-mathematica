@@ -4,6 +4,12 @@
     {
       "id": "def:real-analysis-riemann-integration",
       "deps": []
+    },
+    {
+      "id": "def:real-analysis-riemann-integration-working-vocabulary",
+      "deps": [
+        "def:real-analysis-riemann-integration"
+      ]
     }
   ],
   "theorems": [
@@ -12,10 +18,18 @@
       "deps": [
         "def:real-analysis-riemann-integration"
       ]
+    },
+    {
+      "id": "lemma:real-analysis-riemann-integration-boundary-example",
+      "deps": [
+        "def:real-analysis-riemann-integration"
+      ]
     }
   ],
   "exports": [
     "def:real-analysis-riemann-integration",
-    "thm:real-analysis-riemann-integration-test"
+    "thm:real-analysis-riemann-integration-test",
+    "def:real-analysis-riemann-integration-working-vocabulary",
+    "lemma:real-analysis-riemann-integration-boundary-example"
   ]
 }

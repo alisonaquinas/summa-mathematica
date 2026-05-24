@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:02-sequences-routine",
       "difficulty": "routine",
-      "originality_signature": "02-sequences-routine-signature",
+      "prompt": "Prove (3n+1)/n -> 3.",
+      "originality_signature": "02-sequences-routine-teaching-rewrite",
       "solution_anchor": "sol:02-sequences-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:02-sequences-conceptual",
       "difficulty": "medium",
-      "originality_signature": "02-sequences-conceptual-signature",
+      "prompt": "Why is a limit unique?",
+      "originality_signature": "02-sequences-conceptual-teaching-rewrite",
       "solution_anchor": "sol:02-sequences-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:02-sequences-derivation",
       "difficulty": "medium",
-      "originality_signature": "02-sequences-derivation-signature",
+      "prompt": "Prove bounded increasing sequences converge.",
+      "originality_signature": "02-sequences-derivation-teaching-rewrite",
       "solution_anchor": "sol:02-sequences-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:02-sequences-synthesis",
       "difficulty": "medium",
-      "originality_signature": "02-sequences-synthesis-signature",
+      "prompt": "Show 1/n is Cauchy directly.",
+      "originality_signature": "02-sequences-synthesis-teaching-rewrite",
       "solution_anchor": "sol:02-sequences-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:02-sequences-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "02-sequences-error-diagnosis-signature",
+      "prompt": "A divergent sequence can have a convergent subsequence. Give one.",
+      "originality_signature": "02-sequences-error-diagnosis-teaching-rewrite",
       "solution_anchor": "sol:02-sequences-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:02-sequences-routine",
       "exercise_anchor": "exr:02-sequences-routine",
-      "solution": "For sequences, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The difference from 3 is 1/n. Choose N>1/epsilon."
     },
     {
       "anchor": "sol:02-sequences-conceptual",
       "exercise_anchor": "exr:02-sequences-conceptual",
-      "solution": "For sequences, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "If L and M are two limits, use epsilon=|L-M|/3 and the triangle inequality to force |L-M|<2epsilon, impossible."
     },
     {
       "anchor": "sol:02-sequences-derivation",
       "exercise_anchor": "exr:02-sequences-derivation",
-      "solution": "For sequences, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Let s be the supremum of the range. For epsilon>0 some a_N>s-epsilon, and monotonicity keeps all later terms between s-epsilon and s."
     },
     {
       "anchor": "sol:02-sequences-synthesis",
       "exercise_anchor": "exr:02-sequences-synthesis",
-      "solution": "For sequences, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Choose N>2/epsilon. Then |1/m-1/n|<=1/m+1/n<epsilon for m,n>=N."
     },
     {
       "anchor": "sol:02-sequences-error-diagnosis",
       "exercise_anchor": "exr:02-sequences-error-diagnosis",
-      "solution": "For sequences, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "(-1)^n diverges, but its even subsequence is constantly 1."
     }
   ]
 }

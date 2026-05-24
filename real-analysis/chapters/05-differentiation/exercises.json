@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:05-differentiation-routine",
       "difficulty": "routine",
-      "originality_signature": "05-differentiation-routine-signature",
+      "prompt": "Prove differentiability implies continuity.",
+      "originality_signature": "05-differentiation-routine-teaching-rewrite",
       "solution_anchor": "sol:05-differentiation-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:05-differentiation-conceptual",
       "difficulty": "medium",
-      "originality_signature": "05-differentiation-conceptual-signature",
+      "prompt": "State MVT hypotheses.",
+      "originality_signature": "05-differentiation-conceptual-teaching-rewrite",
       "solution_anchor": "sol:05-differentiation-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:05-differentiation-derivation",
       "difficulty": "medium",
-      "originality_signature": "05-differentiation-derivation-signature",
+      "prompt": "If f'>=0 on an interval, prove f is increasing.",
+      "originality_signature": "05-differentiation-derivation-teaching-rewrite",
       "solution_anchor": "sol:05-differentiation-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:05-differentiation-synthesis",
       "difficulty": "medium",
-      "originality_signature": "05-differentiation-synthesis-signature",
+      "prompt": "State Taylor's first-order error form.",
+      "originality_signature": "05-differentiation-synthesis-teaching-rewrite",
       "solution_anchor": "sol:05-differentiation-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:05-differentiation-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "05-differentiation-error-diagnosis-signature",
+      "prompt": "Why cannot the derivative of |x| at 0 be the average of side slopes?",
+      "originality_signature": "05-differentiation-error-diagnosis-teaching-rewrite",
       "solution_anchor": "sol:05-differentiation-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:05-differentiation-routine",
       "exercise_anchor": "exr:05-differentiation-routine",
-      "solution": "For differentiation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "f(a+h)-f(a)=h times the difference quotient; the quotient tends to a finite limit and h->0."
     },
     {
       "anchor": "sol:05-differentiation-conceptual",
       "exercise_anchor": "exr:05-differentiation-conceptual",
-      "solution": "For differentiation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Continuity on [a,b] and differentiability on (a,b)."
     },
     {
       "anchor": "sol:05-differentiation-derivation",
       "exercise_anchor": "exr:05-differentiation-derivation",
-      "solution": "For differentiation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "For x<y, MVT gives f(y)-f(x)=f'(c)(y-x)>=0."
     },
     {
       "anchor": "sol:05-differentiation-synthesis",
       "exercise_anchor": "exr:05-differentiation-synthesis",
-      "solution": "For differentiation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "f(a+h)=f(a)+f'(a)h+remainder, with remainder small compared with h; stronger hypotheses give higher-order remainders."
     },
     {
       "anchor": "sol:05-differentiation-error-diagnosis",
       "exercise_anchor": "exr:05-differentiation-error-diagnosis",
-      "solution": "For differentiation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The derivative is a limit of quotients; the one-sided limits disagree."
     }
   ]
 }

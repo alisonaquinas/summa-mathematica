@@ -4,6 +4,12 @@
     {
       "id": "def:real-analysis-metric-spaces",
       "deps": []
+    },
+    {
+      "id": "def:real-analysis-metric-spaces-working-vocabulary",
+      "deps": [
+        "def:real-analysis-metric-spaces"
+      ]
     }
   ],
   "theorems": [
@@ -12,10 +18,18 @@
       "deps": [
         "def:real-analysis-metric-spaces"
       ]
+    },
+    {
+      "id": "lemma:real-analysis-metric-spaces-boundary-example",
+      "deps": [
+        "def:real-analysis-metric-spaces"
+      ]
     }
   ],
   "exports": [
     "def:real-analysis-metric-spaces",
-    "thm:real-analysis-metric-spaces-test"
+    "thm:real-analysis-metric-spaces-test",
+    "def:real-analysis-metric-spaces-working-vocabulary",
+    "lemma:real-analysis-metric-spaces-boundary-example"
   ]
 }

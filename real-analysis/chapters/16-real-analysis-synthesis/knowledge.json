@@ -4,6 +4,12 @@
     {
       "id": "def:real-analysis-real-analysis-synthesis",
       "deps": []
+    },
+    {
+      "id": "def:real-analysis-real-analysis-synthesis-working-vocabulary",
+      "deps": [
+        "def:real-analysis-real-analysis-synthesis"
+      ]
     }
   ],
   "theorems": [
@@ -12,10 +18,18 @@
       "deps": [
         "def:real-analysis-real-analysis-synthesis"
       ]
+    },
+    {
+      "id": "lemma:real-analysis-real-analysis-synthesis-boundary-example",
+      "deps": [
+        "def:real-analysis-real-analysis-synthesis"
+      ]
     }
   ],
   "exports": [
     "def:real-analysis-real-analysis-synthesis",
-    "thm:real-analysis-real-analysis-synthesis-test"
+    "thm:real-analysis-real-analysis-synthesis-test",
+    "def:real-analysis-real-analysis-synthesis-working-vocabulary",
+    "lemma:real-analysis-real-analysis-synthesis-boundary-example"
   ]
 }

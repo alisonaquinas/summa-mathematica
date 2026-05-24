@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:09-power-series-routine",
       "difficulty": "routine",
-      "originality_signature": "09-power-series-routine-signature",
+      "prompt": "Find the radius of sum n x^n.",
+      "originality_signature": "09-power-series-routine-teaching-rewrite",
       "solution_anchor": "sol:09-power-series-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:09-power-series-conceptual",
       "difficulty": "medium",
-      "originality_signature": "09-power-series-conceptual-signature",
+      "prompt": "Why must endpoints be checked separately?",
+      "originality_signature": "09-power-series-conceptual-teaching-rewrite",
       "solution_anchor": "sol:09-power-series-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:09-power-series-derivation",
       "difficulty": "medium",
-      "originality_signature": "09-power-series-derivation-signature",
+      "prompt": "Find convergence interval of sum (x-2)^n/n^2.",
+      "originality_signature": "09-power-series-derivation-teaching-rewrite",
       "solution_anchor": "sol:09-power-series-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:09-power-series-synthesis",
       "difficulty": "medium",
-      "originality_signature": "09-power-series-synthesis-signature",
+      "prompt": "Differentiate the geometric series.",
+      "originality_signature": "09-power-series-synthesis-teaching-rewrite",
       "solution_anchor": "sol:09-power-series-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:09-power-series-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "09-power-series-error-diagnosis-signature",
+      "prompt": "Why does endpoint convergence not imply uniform convergence on the full closed interval?",
+      "originality_signature": "09-power-series-error-diagnosis-teaching-rewrite",
       "solution_anchor": "sol:09-power-series-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:09-power-series-routine",
       "exercise_anchor": "exr:09-power-series-routine",
-      "solution": "For power series, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Root test gives lim n^(1/n)=1, so R=1."
     },
     {
       "anchor": "sol:09-power-series-conceptual",
       "exercise_anchor": "exr:09-power-series-conceptual",
-      "solution": "For power series, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The radius test is inconclusive at |x-c|=R; coefficient details decide."
     },
     {
       "anchor": "sol:09-power-series-derivation",
       "exercise_anchor": "exr:09-power-series-derivation",
-      "solution": "For power series, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "R=1; both endpoints converge absolutely, so [1,3]."
     },
     {
       "anchor": "sol:09-power-series-synthesis",
       "exercise_anchor": "exr:09-power-series-synthesis",
-      "solution": "For power series, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "For |x|<1, sum x^n=1/(1-x), so sum_{n>=1} n x^(n-1)=1/(1-x)^2."
     },
     {
       "anchor": "sol:09-power-series-error-diagnosis",
       "exercise_anchor": "exr:09-power-series-error-diagnosis",
-      "solution": "For power series, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Compact-subinterval uniform convergence is automatic only strictly inside the radius; endpoints require extra tests."
     }
   ]
 }

@@ -1,24 +1,18 @@
-# Limits And Continuity
+# Limits And Continuity Outline
 
-## Aim
+## Teaching Goal
 
-Replace the generic scaffold with a topic-specific chapter on limits and continuity.
+Teach limits and continuity with exact definitions, theorem hypotheses, proof sketches, counterexamples, worked examples, and solved exercises.
 
 ## Sequence
 
-- Function limits
-- epsilon-delta continuity
-- sequential continuity
-- IVT
-- EVT
-- uniform continuity
-- continuity on compact sets
-- worked routine example
-- diagnostic example
-- practice with verification
+1. Definition: Function limit and continuity.
+2. Main theorem: Compact continuity test.
+3. Worked example: Prove x^2 is continuous at a.
+4. Diagnostic example: 1/x is continuous on (0,1) but not uniformly continuous: x_n=1/n and y_n=1/(n+1) satisfy |x_n-y_n|->0 while |1/x_n-1/y_n|=1.
+5. Boundary example: f(x)=x on (0,1) is continuous and bounded but has no maximum, so EVT needs compactness.
+6. Exercises: routine, conceptual, derivation, synthesis, and error diagnosis.
 
-## Transfer Checks
+## Source Alignment
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+Lebl I 3.1-3.4; Trench 2.1-2.2; Knapp II compactness routing.

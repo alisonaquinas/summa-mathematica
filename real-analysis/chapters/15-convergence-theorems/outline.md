@@ -1,23 +1,18 @@
-# Convergence Theorems
+# Convergence Theorems Outline
 
-## Aim
+## Teaching Goal
 
-Replace the generic scaffold with a topic-specific chapter on convergence theorems.
+Teach convergence theorems with exact definitions, theorem hypotheses, proof sketches, counterexamples, worked examples, and solved exercises.
 
 ## Sequence
 
-- MCT
-- Fatou
-- DCT
-- convergence in measure/a.e. basics
-- hypothesis comparison
-- counterexamples
-- worked routine example
-- diagnostic example
-- practice with verification
+1. Definition: A.e. convergence and convergence in measure.
+2. Main theorem: Lebesgue convergence test.
+3. Worked example: Apply DCT to x^n on [0,1].
+4. Diagnostic example: The spikes f_n=n 1_(0,1/n) converge a.e. and in measure to 0, but their integrals equal 1.
+5. Boundary example: A.e. convergence alone does not justify passing limits through integrals.
+6. Exercises: routine, conceptual, derivation, synthesis, and error diagnosis.
 
-## Transfer Checks
+## Source Alignment
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+Knapp V convergence theorem roadmap.

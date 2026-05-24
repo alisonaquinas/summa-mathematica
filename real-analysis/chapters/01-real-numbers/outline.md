@@ -1,24 +1,18 @@
-# Real Numbers
+# Real Numbers Outline
 
-## Aim
+## Teaching Goal
 
-Replace the generic scaffold with a topic-specific chapter on real numbers.
+Teach real numbers with exact definitions, theorem hypotheses, proof sketches, counterexamples, worked examples, and solved exercises.
 
 ## Sequence
 
-- Ordered field axioms
-- completeness
-- supremum/infimum
-- Archimedean property
-- density
-- intervals
-- absolute value
-- worked routine example
-- diagnostic example
-- practice with verification
+1. Definition: Complete ordered field and least upper bound.
+2. Main theorem: Supremum completeness test.
+3. Worked example: Find sup and inf of A={x in R: x^2<2 and x>0}.
+4. Diagnostic example: The false proof '1.414 is the largest element' fails because decimal evidence is not an upper-bound proof and A has no largest element.
+5. Boundary example: Q is an ordered field but not complete: {q in Q: q^2<2, q>0} has no rational supremum.
+6. Exercises: routine, conceptual, derivation, synthesis, and error diagnosis.
 
-## Transfer Checks
+## Source Alignment
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+Lebl I 1.1-1.4; Trench 1.1; Knapp I review.

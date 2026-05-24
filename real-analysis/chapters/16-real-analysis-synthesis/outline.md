@@ -1,21 +1,18 @@
-# Real Analysis Synthesis
+# Real Analysis Synthesis Outline
 
-## Aim
+## Teaching Goal
 
-Replace the generic scaffold with a topic-specific chapter on real analysis synthesis.
+Teach real analysis synthesis with exact definitions, theorem hypotheses, proof sketches, counterexamples, worked examples, and solved exercises.
 
 ## Sequence
 
-- Dependency map from real numbers to measure theory
-- theorem-selection guide
-- common proof patterns
-- comparison of Riemann/Lebesgue/`L^p` frameworks
-- worked routine example
-- diagnostic example
-- practice with verification
+1. Definition: Theorem selection in real analysis.
+2. Main theorem: Synthesis selection test.
+3. Worked example: Choose a theorem for lim int_0^1 x^n dx=0.
+4. Diagnostic example: Using EVT to prove every Cauchy sequence converges is a theorem-selection error; completeness is the relevant property.
+5. Boundary example: No single convergence mode solves everything: pointwise is weak, uniform is strong but unavailable often, and a.e. needs domination or monotonicity for integrals.
+6. Exercises: routine, conceptual, derivation, synthesis, and error diagnosis.
 
-## Transfer Checks
+## Source Alignment
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+docs/real-analysis-source-notes.md, cross-index, and glossary.

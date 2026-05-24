@@ -1,26 +1,22 @@
 [
   {
     "id": "ex:16-real-analysis-synthesis-routine",
-    "problem": "Build a small example involving Dependency map from real numbers to measure theory.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Choose a theorem for lim int_0^1 x^n dx=0.",
+    "setup": "Use Theorem selection in real analysis.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Uniform convergence fails on [0,1], but DCT works because x^n->0 a.e. and |x^n|<=1. Direct Riemann computation also gives 1/(n+1)->0."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "Uniform convergence fails on [0,1], but DCT works because x^n->0 a.e. and |x^n|<=1. Direct Riemann computation also gives 1/(n+1)->0.",
+    "check": "Definition and hypotheses verified."
   },
   {
     "id": "ex:16-real-analysis-synthesis-diagnostic",
-    "problem": "Explain how a solution can fail when handling theorem-selection guide.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Diagnose a common failure mode.",
+    "setup": "Remove or misuse one hypothesis.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Using EVT to prove every Cauchy sequence converges is a theorem-selection error; completeness is the relevant property."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "Using EVT to prove every Cauchy sequence converges is a theorem-selection error; completeness is the relevant property.",
+    "check": "The failed hypothesis is identified."
   }
 ]

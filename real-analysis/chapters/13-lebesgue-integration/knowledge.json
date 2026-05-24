@@ -4,6 +4,12 @@
     {
       "id": "def:real-analysis-lebesgue-integration",
       "deps": []
+    },
+    {
+      "id": "def:real-analysis-lebesgue-integration-working-vocabulary",
+      "deps": [
+        "def:real-analysis-lebesgue-integration"
+      ]
     }
   ],
   "theorems": [
@@ -12,10 +18,18 @@
       "deps": [
         "def:real-analysis-lebesgue-integration"
       ]
+    },
+    {
+      "id": "lemma:real-analysis-lebesgue-integration-boundary-example",
+      "deps": [
+        "def:real-analysis-lebesgue-integration"
+      ]
     }
   ],
   "exports": [
     "def:real-analysis-lebesgue-integration",
-    "thm:real-analysis-lebesgue-integration-test"
+    "thm:real-analysis-lebesgue-integration-test",
+    "def:real-analysis-lebesgue-integration-working-vocabulary",
+    "lemma:real-analysis-lebesgue-integration-boundary-example"
   ]
 }

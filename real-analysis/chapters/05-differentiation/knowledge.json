@@ -4,6 +4,12 @@
     {
       "id": "def:real-analysis-differentiation",
       "deps": []
+    },
+    {
+      "id": "def:real-analysis-differentiation-working-vocabulary",
+      "deps": [
+        "def:real-analysis-differentiation"
+      ]
     }
   ],
   "theorems": [
@@ -12,10 +18,18 @@
       "deps": [
         "def:real-analysis-differentiation"
       ]
+    },
+    {
+      "id": "lemma:real-analysis-differentiation-boundary-example",
+      "deps": [
+        "def:real-analysis-differentiation"
+      ]
     }
   ],
   "exports": [
     "def:real-analysis-differentiation",
-    "thm:real-analysis-differentiation-test"
+    "thm:real-analysis-differentiation-test",
+    "def:real-analysis-differentiation-working-vocabulary",
+    "lemma:real-analysis-differentiation-boundary-example"
   ]
 }

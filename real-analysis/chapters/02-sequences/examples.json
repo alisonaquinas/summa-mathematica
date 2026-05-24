@@ -1,26 +1,22 @@
 [
   {
     "id": "ex:02-sequences-routine",
-    "problem": "Build a small example involving Sequence convergence.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Prove 1/n converges to 0.",
+    "setup": "Use Convergence and Cauchy sequence.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Given epsilon>0, choose N>1/epsilon. If n>=N then |1/n-0|<=1/N<epsilon."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "Given epsilon>0, choose N>1/epsilon. If n>=N then |1/n-0|<=1/N<epsilon.",
+    "check": "Definition and hypotheses verified."
   },
   {
     "id": "ex:02-sequences-diagnostic",
-    "problem": "Explain how a solution can fail when handling epsilon proofs.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Diagnose a common failure mode.",
+    "setup": "Remove or misuse one hypothesis.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "For a_n=(-1)^n+1/n, even terms tend to 1 and odd terms tend to -1, so limsup=1, liminf=-1, and the sequence diverges."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "For a_n=(-1)^n+1/n, even terms tend to 1 and odd terms tend to -1, so limsup=1, liminf=-1, and the sequence diverges.",
+    "check": "The failed hypothesis is identified."
   }
 ]

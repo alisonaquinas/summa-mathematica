@@ -2,114 +2,103 @@
 title: Power Series
 status: tested
 sources:
-  - real-analysis-repo-derived §9
+  - real-analysis-repo-derived section 9
+  - Trench 4.5; Knapp I.7; Lebl II 11.3.
 kg_deps:
   def:real-analysis-power-series: []
+  def:real-analysis-power-series-working-vocabulary:
+    - def:real-analysis-power-series
   thm:real-analysis-power-series-test:
+    - def:real-analysis-power-series
+  lemma:real-analysis-power-series-boundary-example:
     - def:real-analysis-power-series
 exports:
   - def:real-analysis-power-series
   - thm:real-analysis-power-series-test
+  - def:real-analysis-power-series-working-vocabulary
+  - lemma:real-analysis-power-series-boundary-example
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How should a learner use power series without treating it as a memorized
-formula list?
+How should a learner use power series as real-analysis machinery rather than as a list of topic names?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says examples can carry the subject without exact hypotheses. A second says theorem names are enough. A third says edge cases can wait until after the main computation.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Real analysis is controlled by definitions, hypotheses, proof mechanisms, and counterexamples. The method is not reliable until those parts are explicit.
 
 ## Main Answer
 
-> [!def] Real Analysis Power Series {#def:real-analysis-power-series}
-> In this chapter, real analysis power series means the structured object or method used to handle Radius/interval of convergence, endpoint tests, uniform convergence on compact subintervals, termwise differentiation/integration.
+> [!def] Power series and radius of convergence {#def:real-analysis-power-series}
+> A power series centered at c has form sum a_n(x-c)^n. Its radius R separates absolute convergence for |x-c|<R from divergence for |x-c|>R; endpoints require separate tests.
 
-> [!thm] Real Analysis Power Series Test {#thm:real-analysis-power-series-test}
-> A solution for power series is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!def] Working Vocabulary {#def:real-analysis-power-series-working-vocabulary}
+> The chapter uses these terms as operational tests:
+> - power series form
+> - radius of convergence
+> - ratio/root tests
+> - endpoint tests
+
+> [!thm] Power series operation test {#thm:real-analysis-power-series-test}
+> Inside the radius of convergence, a power series converges absolutely and uniformly on compact subintervals. It can be integrated and differentiated term by term inside the radius, and the derived series has the same radius.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Root or ratio tests give R. On |x-c|<=r<R, terms are dominated by a convergent geometric-type majorant, so the M-test gives uniform convergence. Termwise operations follow from uniform convergence theorems.
 
 The load-bearing ideas are:
 
-- Radius/interval of convergence
+- power series form
+- radius of convergence
+- ratio/root tests
 - endpoint tests
 - uniform convergence on compact subintervals
-- termwise differentiation/integration
-- analytic functions
+- termwise operations
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Source alignment: Trench 4.5; Knapp I.7; Lebl II 11.3. The first-wave chapters follow the undergraduate real-analysis spine; measure, Lebesgue integration, convergence theorems, and L^p spaces use the Knapp-indexed advanced roadmap recorded in the repository source notes.
 
-The recommended specification for this chapter is: Radius/interval of convergence, endpoint tests, uniform convergence on compact subintervals, termwise differentiation/integration, and analytic functions..
-The material standard is: Derives radius behavior; treats endpoints separately; proves termwise operation rules with convergence conditions..
+> [!example] Worked Example {#ex:09-power-series-routine}
+> **Problem.** Find the interval of convergence of sum x^n/n.
+>
+> **Solution.** Root test gives radius 1. At x=1 the harmonic series diverges. At x=-1 the alternating harmonic series converges. Interval: [-1,1).
+>
+> **Check.** The answer verifies the definition or theorem hypotheses directly.
 
-> [!example] Routine construction {#ex:09-power-series-routine}
-> **Problem.** Build a small example involving Radius/interval of convergence.
+> [!example] Diagnostic Example {#ex:09-power-series-diagnostic}
+> **Problem.** Diagnose a tempting failure mode for this topic.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Solution.** Differentiating sum x^n/n is justified only for |x|<1 and gives sum x^(n-1)=1/(1-x).
 >
-> **Steps.**
->
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** The diagnosis names the missing definition, hypothesis, or convergence mode.
 
-> [!example] Diagnostic check {#ex:09-power-series-diagnostic}
-> **Problem.** Explain how a solution can fail when handling endpoint tests.
->
-> **Setup.** Track the hypothesis or invariant before computing.
->
-> **Steps.**
->
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> [!lemma] Boundary Example {#lemma:real-analysis-power-series-boundary-example}
+> Endpoint convergence need not survive differentiation.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. State the object and the exact definition being used.
+2. List the hypotheses before invoking a theorem.
+3. Convert the goal into estimates, set containments, or measurable preimages.
+4. Use a worked example only after checking the same hypotheses.
+5. Test the result against a counterexample where one hypothesis fails.
 
-## Common Failure Mode
+## Exercise Set
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+1. **routine.** Find the radius of sum n x^n.
+   **Solution.** Root test gives lim n^(1/n)=1, so R=1.
+2. **conceptual.** Why must endpoints be checked separately?
+   **Solution.** The radius test is inconclusive at |x-c|=R; coefficient details decide.
+3. **derivation.** Find convergence interval of sum (x-2)^n/n^2.
+   **Solution.** R=1; both endpoints converge absolutely, so [1,3].
+4. **synthesis.** Differentiate the geometric series.
+   **Solution.** For |x|<1, sum x^n=1/(1-x), so sum_{n>=1} n x^(n-1)=1/(1-x)^2.
+5. **error-diagnosis.** Why does endpoint convergence not imply uniform convergence on the full closed interval?
+   **Solution.** Compact-subinterval uniform convergence is automatic only strictly inside the radius; endpoints require extra tests.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: examples teach only when definitions explain why the steps are legal. To the second: theorem names without hypotheses are ambiguous. To the third: edge cases are part of the method because they identify when a theorem is unavailable.

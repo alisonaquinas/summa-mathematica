@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:15-convergence-theorems-routine",
       "difficulty": "routine",
-      "originality_signature": "15-convergence-theorems-routine-signature",
+      "prompt": "State MCT.",
+      "originality_signature": "15-convergence-theorems-routine-teaching-rewrite",
       "solution_anchor": "sol:15-convergence-theorems-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:15-convergence-theorems-conceptual",
       "difficulty": "medium",
-      "originality_signature": "15-convergence-theorems-conceptual-signature",
+      "prompt": "How does Fatou differ from DCT?",
+      "originality_signature": "15-convergence-theorems-conceptual-teaching-rewrite",
       "solution_anchor": "sol:15-convergence-theorems-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:15-convergence-theorems-derivation",
       "difficulty": "medium",
-      "originality_signature": "15-convergence-theorems-derivation-signature",
+      "prompt": "Use DCT for sin(nx)/n on [0,1].",
+      "originality_signature": "15-convergence-theorems-derivation-teaching-rewrite",
       "solution_anchor": "sol:15-convergence-theorems-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:15-convergence-theorems-synthesis",
       "difficulty": "medium",
-      "originality_signature": "15-convergence-theorems-synthesis-signature",
+      "prompt": "Show n 1_(0,1/n) converges in measure to 0.",
+      "originality_signature": "15-convergence-theorems-synthesis-teaching-rewrite",
       "solution_anchor": "sol:15-convergence-theorems-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:15-convergence-theorems-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "15-convergence-theorems-error-diagnosis-signature",
+      "prompt": "Why is 'Fatou gives equality' wrong?",
+      "originality_signature": "15-convergence-theorems-error-diagnosis-teaching-rewrite",
       "solution_anchor": "sol:15-convergence-theorems-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:15-convergence-theorems-routine",
       "exercise_anchor": "exr:15-convergence-theorems-routine",
-      "solution": "For convergence theorems, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "If 0<=f_1<=f_2<=... and f_n->f pointwise, then int f_n increases to int f."
     },
     {
       "anchor": "sol:15-convergence-theorems-conceptual",
       "exercise_anchor": "exr:15-convergence-theorems-conceptual",
-      "solution": "For convergence theorems, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Fatou needs only nonnegativity and gives an inequality; DCT needs domination and gives convergence."
     },
     {
       "anchor": "sol:15-convergence-theorems-derivation",
       "exercise_anchor": "exr:15-convergence-theorems-derivation",
-      "solution": "For convergence theorems, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "It converges pointwise to 0 and is dominated by 1, so integrals tend to 0."
     },
     {
       "anchor": "sol:15-convergence-theorems-synthesis",
       "exercise_anchor": "exr:15-convergence-theorems-synthesis",
-      "solution": "For convergence theorems, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "For n>epsilon, the bad set is (0,1/n), whose measure tends to 0."
     },
     {
       "anchor": "sol:15-convergence-theorems-error-diagnosis",
       "exercise_anchor": "exr:15-convergence-theorems-error-diagnosis",
-      "solution": "For convergence theorems, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Fatou gives int liminf <= liminf int; equality needs extra hypotheses."
     }
   ]
 }

@@ -1,24 +1,18 @@
-# Lp Spaces
+# Lp Spaces Outline
 
-## Aim
+## Teaching Goal
 
-Replace the generic scaffold with a topic-specific chapter on lp spaces.
+Teach lp spaces with exact definitions, theorem hypotheses, proof sketches, counterexamples, worked examples, and solved exercises.
 
 ## Sequence
 
-- `L^p` equivalence classes
-- norms
-- Holder
-- Minkowski
-- completeness
-- `L^2` inner product
-- convergence in norm versus a.e
-- worked routine example
-- diagnostic example
-- practice with verification
+1. Definition: Lp norm and a.e. equivalence.
+2. Main theorem: Lp inequality test.
+3. Worked example: Compute ||1_[0,2]||_p.
+4. Diagnostic example: Changing a function at one point does not change its L^p class because a point has measure zero.
+5. Boundary example: On infinite measure spaces, L^q is not automatically contained in L^p; inclusions depend on measure size.
+6. Exercises: routine, conceptual, derivation, synthesis, and error diagnosis.
 
-## Transfer Checks
+## Source Alignment
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+Knapp V.9 and IX indexed L^p roadmap.

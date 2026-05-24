@@ -4,6 +4,12 @@
     {
       "id": "def:real-analysis-uniform-convergence",
       "deps": []
+    },
+    {
+      "id": "def:real-analysis-uniform-convergence-working-vocabulary",
+      "deps": [
+        "def:real-analysis-uniform-convergence"
+      ]
     }
   ],
   "theorems": [
@@ -12,10 +18,18 @@
       "deps": [
         "def:real-analysis-uniform-convergence"
       ]
+    },
+    {
+      "id": "lemma:real-analysis-uniform-convergence-boundary-example",
+      "deps": [
+        "def:real-analysis-uniform-convergence"
+      ]
     }
   ],
   "exports": [
     "def:real-analysis-uniform-convergence",
-    "thm:real-analysis-uniform-convergence-test"
+    "thm:real-analysis-uniform-convergence-test",
+    "def:real-analysis-uniform-convergence-working-vocabulary",
+    "lemma:real-analysis-uniform-convergence-boundary-example"
   ]
 }

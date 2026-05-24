@@ -1,22 +1,18 @@
-# Measure Motivation
+# Measure Motivation Outline
 
-## Aim
+## Teaching Goal
 
-Replace the generic scaffold with a topic-specific chapter on measure motivation.
+Teach measure motivation with exact definitions, theorem hypotheses, proof sketches, counterexamples, worked examples, and solved exercises.
 
 ## Sequence
 
-- Why Riemann theory fails
-- null sets
-- non-Riemann examples
-- need for countable additivity
-- sigma-algebras as closure devices
-- worked routine example
-- diagnostic example
-- practice with verification
+1. Definition: Null sets, sigma-algebras, countable additivity.
+2. Main theorem: Riemann limitation test.
+3. Worked example: Contrast Riemann and measure views of 1_Q on [0,1].
+4. Diagnostic example: Finite additivity is too weak for limits because analysis repeatedly forms countable unions and intersections.
+5. Boundary example: The finite unions of intervals are not a sigma-algebra; countable unions of points already produce more sets.
+6. Exercises: routine, conceptual, derivation, synthesis, and error diagnosis.
 
-## Transfer Checks
+## Source Alignment
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+Lebl II 10.3-10.5; Knapp V-VI indexed measure roadmap.

@@ -4,6 +4,12 @@
     {
       "id": "def:real-analysis-sequences-of-functions",
       "deps": []
+    },
+    {
+      "id": "def:real-analysis-sequences-of-functions-working-vocabulary",
+      "deps": [
+        "def:real-analysis-sequences-of-functions"
+      ]
     }
   ],
   "theorems": [
@@ -12,10 +18,18 @@
       "deps": [
         "def:real-analysis-sequences-of-functions"
       ]
+    },
+    {
+      "id": "lemma:real-analysis-sequences-of-functions-boundary-example",
+      "deps": [
+        "def:real-analysis-sequences-of-functions"
+      ]
     }
   ],
   "exports": [
     "def:real-analysis-sequences-of-functions",
-    "thm:real-analysis-sequences-of-functions-test"
+    "thm:real-analysis-sequences-of-functions-test",
+    "def:real-analysis-sequences-of-functions-working-vocabulary",
+    "lemma:real-analysis-sequences-of-functions-boundary-example"
   ]
 }

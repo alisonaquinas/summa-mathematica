@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:13-lebesgue-integration-routine",
       "difficulty": "routine",
-      "originality_signature": "13-lebesgue-integration-routine-signature",
+      "prompt": "Compute int 1_E dmu.",
+      "originality_signature": "13-lebesgue-integration-routine-teaching-rewrite",
       "solution_anchor": "sol:13-lebesgue-integration-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:13-lebesgue-integration-conceptual",
       "difficulty": "medium",
-      "originality_signature": "13-lebesgue-integration-conceptual-signature",
+      "prompt": "When is a signed function integrable?",
+      "originality_signature": "13-lebesgue-integration-conceptual-teaching-rewrite",
       "solution_anchor": "sol:13-lebesgue-integration-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:13-lebesgue-integration-derivation",
       "difficulty": "medium",
-      "originality_signature": "13-lebesgue-integration-derivation-signature",
+      "prompt": "Prove monotonicity of nonnegative integrals.",
+      "originality_signature": "13-lebesgue-integration-derivation-teaching-rewrite",
       "solution_anchor": "sol:13-lebesgue-integration-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:13-lebesgue-integration-synthesis",
       "difficulty": "medium",
-      "originality_signature": "13-lebesgue-integration-synthesis-signature",
+      "prompt": "Why do Lebesgue and Riemann integrals agree for continuous functions on [a,b]?",
+      "originality_signature": "13-lebesgue-integration-synthesis-teaching-rewrite",
       "solution_anchor": "sol:13-lebesgue-integration-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:13-lebesgue-integration-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "13-lebesgue-integration-error-diagnosis-signature",
+      "prompt": "Why is infinity minus infinity invalid for signed integrals?",
+      "originality_signature": "13-lebesgue-integration-error-diagnosis-teaching-rewrite",
       "solution_anchor": "sol:13-lebesgue-integration-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:13-lebesgue-integration-routine",
       "exercise_anchor": "exr:13-lebesgue-integration-routine",
-      "solution": "For lebesgue integration, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "It equals mu(E)."
     },
     {
       "anchor": "sol:13-lebesgue-integration-conceptual",
       "exercise_anchor": "exr:13-lebesgue-integration-conceptual",
-      "solution": "For lebesgue integration, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Both int f+ and int f- are finite."
     },
     {
       "anchor": "sol:13-lebesgue-integration-derivation",
       "exercise_anchor": "exr:13-lebesgue-integration-derivation",
-      "solution": "For lebesgue integration, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Every simple minorant of f is also a simple minorant of g when f<=g."
     },
     {
       "anchor": "sol:13-lebesgue-integration-synthesis",
       "exercise_anchor": "exr:13-lebesgue-integration-synthesis",
-      "solution": "For lebesgue integration, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Step/simple approximations from partitions converge to the same area."
     },
     {
       "anchor": "sol:13-lebesgue-integration-error-diagnosis",
       "exercise_anchor": "exr:13-lebesgue-integration-error-diagnosis",
-      "solution": "For lebesgue integration, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The signed integral is undefined unless the positive and negative parts avoid that ambiguity."
     }
   ]
 }

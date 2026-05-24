@@ -2,116 +2,104 @@
 title: Lp Spaces
 status: tested
 sources:
-  - real-analysis-repo-derived §14
+  - real-analysis-repo-derived section 14
+  - Knapp V.9 and IX indexed L^p roadmap.
 kg_deps:
   def:real-analysis-lp-spaces: []
+  def:real-analysis-lp-spaces-working-vocabulary:
+    - def:real-analysis-lp-spaces
   thm:real-analysis-lp-spaces-test:
+    - def:real-analysis-lp-spaces
+  lemma:real-analysis-lp-spaces-boundary-example:
     - def:real-analysis-lp-spaces
 exports:
   - def:real-analysis-lp-spaces
   - thm:real-analysis-lp-spaces-test
+  - def:real-analysis-lp-spaces-working-vocabulary
+  - lemma:real-analysis-lp-spaces-boundary-example
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How should a learner use lp spaces without treating it as a memorized
-formula list?
+How should a learner use lp spaces as real-analysis machinery rather than as a list of topic names?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says examples can carry the subject without exact hypotheses. A second says theorem names are enough. A third says edge cases can wait until after the main computation.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Real analysis is controlled by definitions, hypotheses, proof mechanisms, and counterexamples. The method is not reliable until those parts are explicit.
 
 ## Main Answer
 
-> [!def] Real Analysis Lp Spaces {#def:real-analysis-lp-spaces}
-> In this chapter, real analysis lp spaces means the structured object or method used to handle `L^p` equivalence classes, norms, Holder, Minkowski.
+> [!def] Lp norm and a.e. equivalence {#def:real-analysis-lp-spaces}
+> For 1<=p<infinity, L^p consists of measurable functions with finite norm ||f||_p=(int |f|^p)^(1/p), identified when equal almost everywhere. L^infinity uses essential supremum.
 
-> [!thm] Real Analysis Lp Spaces Test {#thm:real-analysis-lp-spaces-test}
-> A solution for lp spaces is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!def] Working Vocabulary {#def:real-analysis-lp-spaces-working-vocabulary}
+> The chapter uses these terms as operational tests:
+> - equivalence classes
+> - Lp norm
+> - essential supremum
+> - Holder inequality
+
+> [!thm] Lp inequality test {#thm:real-analysis-lp-spaces-test}
+> Holder: ||fg||_1<=||f||_p||g||_q when 1/p+1/q=1. Minkowski: ||f+g||_p<=||f||_p+||g||_p. L^p is complete for 1<=p<=infinity.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Holder follows from Young's inequality after normalization. Minkowski follows by applying Holder to |f+g|^(p-1). Completeness uses Cauchy subsequences and a.e. limits controlled in norm.
 
 The load-bearing ideas are:
 
-- `L^p` equivalence classes
-- norms
-- Holder
-- Minkowski
+- equivalence classes
+- Lp norm
+- essential supremum
+- Holder inequality
+- Minkowski inequality
 - completeness
-- `L^2` inner product
-- convergence in norm versus a.e
+- finite-measure inclusions
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Source alignment: Knapp V.9 and IX indexed L^p roadmap. The first-wave chapters follow the undergraduate real-analysis spine; measure, Lebesgue integration, convergence theorems, and L^p spaces use the Knapp-indexed advanced roadmap recorded in the repository source notes.
 
-The recommended specification for this chapter is: `L^p` equivalence classes, norms, Holder, Minkowski, completeness, `L^2` inner product, and convergence in norm versus a.e..
-The material standard is: Treats functions modulo a.e. equality; verifies exponent constraints; proves norm inequalities and gives convergence-mode counterexamples..
+> [!example] Worked Example {#ex:14-lp-spaces-routine}
+> **Problem.** Compute ||1_[0,2]||_p.
+>
+> **Solution.** Since |1_[0,2]|^p=1_[0,2], the integral is 2, so the norm is 2^(1/p).
+>
+> **Check.** The answer verifies the definition or theorem hypotheses directly.
 
-> [!example] Routine construction {#ex:14-lp-spaces-routine}
-> **Problem.** Build a small example involving `L^p` equivalence classes.
+> [!example] Diagnostic Example {#ex:14-lp-spaces-diagnostic}
+> **Problem.** Diagnose a tempting failure mode for this topic.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Solution.** Changing a function at one point does not change its L^p class because a point has measure zero.
 >
-> **Steps.**
->
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** The diagnosis names the missing definition, hypothesis, or convergence mode.
 
-> [!example] Diagnostic check {#ex:14-lp-spaces-diagnostic}
-> **Problem.** Explain how a solution can fail when handling norms.
->
-> **Setup.** Track the hypothesis or invariant before computing.
->
-> **Steps.**
->
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> [!lemma] Boundary Example {#lemma:real-analysis-lp-spaces-boundary-example}
+> On infinite measure spaces, L^q is not automatically contained in L^p; inclusions depend on measure size.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. State the object and the exact definition being used.
+2. List the hypotheses before invoking a theorem.
+3. Convert the goal into estimates, set containments, or measurable preimages.
+4. Use a worked example only after checking the same hypotheses.
+5. Test the result against a counterexample where one hypothesis fails.
 
-## Common Failure Mode
+## Exercise Set
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+1. **routine.** State Holder inequality.
+   **Solution.** If 1/p+1/q=1, then ||fg||_1<=||f||_p||g||_q.
+2. **conceptual.** Why use equivalence classes?
+   **Solution.** The norm cannot detect changes on null sets; otherwise norm zero would not mean zero element.
+3. **derivation.** Compute ||c 1_E||_p.
+   **Solution.** The norm is |c| mu(E)^(1/p) for finite-measure E.
+4. **synthesis.** Use Holder for f,g in L^2.
+   **Solution.** With p=q=2, ||fg||_1<=||f||_2||g||_2.
+5. **error-diagnosis.** Why does f=0 a.e. not mean f is pointwise zero?
+   **Solution.** It may be nonzero on a null set, but that is the zero L^p element.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: examples teach only when definitions explain why the steps are legal. To the second: theorem names without hypotheses are ambiguous. To the third: edge cases are part of the method because they identify when a theorem is unavailable.

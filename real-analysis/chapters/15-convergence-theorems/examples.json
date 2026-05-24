@@ -1,26 +1,22 @@
 [
   {
     "id": "ex:15-convergence-theorems-routine",
-    "problem": "Build a small example involving MCT.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Apply DCT to x^n on [0,1].",
+    "setup": "Use A.e. convergence and convergence in measure.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "x^n->0 a.e.; the exceptional point 1 is null. Also |x^n|<=1 and 1 is integrable, so int_0^1 x^n dx ->0."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "x^n->0 a.e.; the exceptional point 1 is null. Also |x^n|<=1 and 1 is integrable, so int_0^1 x^n dx ->0.",
+    "check": "Definition and hypotheses verified."
   },
   {
     "id": "ex:15-convergence-theorems-diagnostic",
-    "problem": "Explain how a solution can fail when handling Fatou.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Diagnose a common failure mode.",
+    "setup": "Remove or misuse one hypothesis.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "The spikes f_n=n 1_(0,1/n) converge a.e. and in measure to 0, but their integrals equal 1."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "The spikes f_n=n 1_(0,1/n) converge a.e. and in measure to 0, but their integrals equal 1.",
+    "check": "The failed hypothesis is identified."
   }
 ]

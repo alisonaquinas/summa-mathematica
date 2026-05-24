@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:01-real-numbers-routine",
       "difficulty": "routine",
-      "originality_signature": "01-real-numbers-routine-signature",
+      "prompt": "Prove sup(0,1)=1 and inf(0,1)=0.",
+      "originality_signature": "01-real-numbers-routine-teaching-rewrite",
       "solution_anchor": "sol:01-real-numbers-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:01-real-numbers-conceptual",
       "difficulty": "medium",
-      "originality_signature": "01-real-numbers-conceptual-signature",
+      "prompt": "Explain why no positive real is smaller than every 1/n.",
+      "originality_signature": "01-real-numbers-conceptual-teaching-rewrite",
       "solution_anchor": "sol:01-real-numbers-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:01-real-numbers-derivation",
       "difficulty": "medium",
-      "originality_signature": "01-real-numbers-derivation-signature",
+      "prompt": "Prove density of rationals between a<b.",
+      "originality_signature": "01-real-numbers-derivation-teaching-rewrite",
       "solution_anchor": "sol:01-real-numbers-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:01-real-numbers-synthesis",
       "difficulty": "medium",
-      "originality_signature": "01-real-numbers-synthesis-signature",
+      "prompt": "Convert |x-c|<r into an interval statement.",
+      "originality_signature": "01-real-numbers-synthesis-teaching-rewrite",
       "solution_anchor": "sol:01-real-numbers-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:01-real-numbers-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "01-real-numbers-error-diagnosis-signature",
+      "prompt": "Why does a bounded set need not have a maximum?",
+      "originality_signature": "01-real-numbers-error-diagnosis-teaching-rewrite",
       "solution_anchor": "sol:01-real-numbers-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:01-real-numbers-routine",
       "exercise_anchor": "exr:01-real-numbers-routine",
-      "solution": "For real numbers, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "1 bounds (0,1) above, and any u<1 is beaten by a point of (0,1), for instance (u+1)/2 when u>0. Similarly 0 bounds below and any l>0 is beaten below by l/2."
     },
     {
       "anchor": "sol:01-real-numbers-conceptual",
       "exercise_anchor": "exr:01-real-numbers-conceptual",
-      "solution": "For real numbers, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "If x>0 and x<1/n for all n, then n<1/x for all n, contradicting the Archimedean property."
     },
     {
       "anchor": "sol:01-real-numbers-derivation",
       "exercise_anchor": "exr:01-real-numbers-derivation",
-      "solution": "For real numbers, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Choose n with n(b-a)>1. Pick an integer m with na<m<nb. Then a<m/n<b."
     },
     {
       "anchor": "sol:01-real-numbers-synthesis",
       "exercise_anchor": "exr:01-real-numbers-synthesis",
-      "solution": "For real numbers, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "It is equivalent to -r<x-c<r, hence c-r<x<c+r."
     },
     {
       "anchor": "sol:01-real-numbers-error-diagnosis",
       "exercise_anchor": "exr:01-real-numbers-error-diagnosis",
-      "solution": "For real numbers, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Completeness gives a supremum, not membership. (0,1) has supremum 1 but no maximum."
     }
   ]
 }

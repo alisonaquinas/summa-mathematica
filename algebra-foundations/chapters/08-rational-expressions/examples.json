@@ -1,14 +1,63 @@
 [
   {
-    "id": "ex:rational-expressions-check",
-    "problem": "Check a constructed rational-expressions response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:factor-cancel-domain",
+    "problem": "Simplify \\((x^2-9)/(x^2-3x)\\) and state the restrictions.",
+    "setup": "The original denominator is \\(x^2-3x=x(x-3)\\), so \\(x \\ne 0\\) and \\(x \\ne 3\\).",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Factor the numerator and denominator: \\((x^2-9)/(x^2-3x)=((x-3)(x+3))/(x(x-3))\\).",
+      "Cancel the common factor \\(x-3\\) only after recording \\(x \\ne 3\\).",
+      "The simplified expression is \\((x+3)/x\\)."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "\\((x+3)/x\\), with \\(x \\ne 0\\) and \\(x \\ne 3\\).",
+    "check": "The simplified formula alone would allow \\(x=3\\), but the original expression does not, so the restriction remains."
+  },
+  {
+    "id": "ex:illegal-term-cancellation",
+    "problem": "Explain why \\((x+5)/(x+2)\\) cannot simplify to \\(5/2\\).",
+    "setup": "The numerator and denominator are sums, not products with a shared factor.",
+    "steps": [
+      "A legal cancellation must divide every term in the numerator and denominator by a common factor.",
+      "The visible \\(x\\) symbols are terms inside sums, not a common factor of the whole numerator and denominator.",
+      "Testing \\(x=1\\) gives \\(6/3=2\\), while \\(5/2\\) is \\(2.5\\)."
+    ],
+    "answer": "The cancellation is illegal; no simplification to \\(5/2\\) is valid.",
+    "check": "A single allowed value such as \\(x=1\\) disproves the proposed identity."
+  },
+  {
+    "id": "ex:lcd-addition",
+    "problem": "Add \\(2/(x-1)+3/(x+1)\\).",
+    "setup": "The restrictions are \\(x \\ne 1\\) and \\(x \\ne -1\\). The LCD is \\((x-1)(x+1)\\).",
+    "steps": [
+      "Rewrite \\(2/(x-1)\\) as \\(2(x+1)/((x-1)(x+1))\\).",
+      "Rewrite \\(3/(x+1)\\) as \\(3(x-1)/((x-1)(x+1))\\).",
+      "Combine numerators: \\(2(x+1)+3(x-1)=5x-1\\)."
+    ],
+    "answer": "\\((5x-1)/((x-1)(x+1))\\), with \\(x \\ne 1\\) and \\(x \\ne -1\\).",
+    "check": "The denominators match before the numerators are added."
+  },
+  {
+    "id": "ex:complex-rational-expression",
+    "problem": "Simplify \\((1+1/x)/(1-1/x)\\).",
+    "setup": "The small denominator is \\(x\\), so \\(x \\ne 0\\). The large denominator \\(1-1/x\\) must also be nonzero, so \\(x \\ne 1\\).",
+    "steps": [
+      "Multiply the large numerator and large denominator by \\(x\\).",
+      "The numerator becomes \\(x+1\\).",
+      "The denominator becomes \\(x-1\\)."
+    ],
+    "answer": "\\((x+1)/(x-1)\\), with \\(x \\ne 0\\) and \\(x \\ne 1\\).",
+    "check": "The final expression still records \\(x \\ne 0\\), even though \\(x\\) no longer appears as a denominator."
+  },
+  {
+    "id": "ex:rational-equation-check",
+    "problem": "Solve \\(1/(x-2)+3/x=5/(x(x-2))\\).",
+    "setup": "The restrictions are \\(x \\ne 0\\) and \\(x \\ne 2\\). The LCD is \\(x(x-2)\\).",
+    "steps": [
+      "Multiply both sides by \\(x(x-2)\\) on the restricted domain.",
+      "The equation becomes \\(x+3(x-2)=5\\).",
+      "Solve \\(4x-6=5\\), so \\(x=11/4\\).",
+      "Check \\(11/4\\) against the original restrictions and original equation."
+    ],
+    "answer": "\\(x=11/4\\).",
+    "check": "The candidate is not \\(0\\) or \\(2\\), and substitution in the original equation confirms it."
   }
 ]

@@ -127,13 +127,23 @@ topics:
   - 07-polynomials#thm:polynomial-graph-behavior-test
 - id: topic-rational-expressions
   source: algebra-foundations-repo-derived
-  source_note: Repo-derived source records the teaching intent for Rational Expressions.
+  source_note: Repo-derived source records the teaching intent for rational
+    expressions as polynomial quotients with denominator restrictions,
+    factor-before-cancel simplification, multiplication and division,
+    factored-LCD addition and subtraction, complex rational expressions,
+    rational equations, original-equation checks, and illegal-cancellation
+    diagnosis.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
   - 08-rational-expressions#def:algebra-foundations-rational-expressions
+  - 08-rational-expressions#def:rational-expression-domain
+  - 08-rational-expressions#def:least-common-denominator
+  - 08-rational-expressions#def:complex-rational-expression
+  - 08-rational-expressions#thm:rational-expression-equivalence-test
   - 08-rational-expressions#thm:algebra-foundations-rational-expressions-test
+  - 08-rational-expressions#thm:rational-equation-check
 - id: topic-radicals-and-exponents
   source: algebra-foundations-repo-derived
   source_note: Repo-derived source records the teaching intent for Radicals And Exponents.

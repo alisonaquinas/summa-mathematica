@@ -3,17 +3,54 @@
   "definitions": [
     {
       "id": "def:algebra-foundations-rational-expressions",
-      "term": "Rational Expressions"
+      "deps": []
+    },
+    {
+      "id": "def:rational-expression-domain",
+      "deps": [
+        "def:algebra-foundations-rational-expressions"
+      ]
+    },
+    {
+      "id": "def:least-common-denominator",
+      "deps": [
+        "def:rational-expression-domain"
+      ]
+    },
+    {
+      "id": "def:complex-rational-expression",
+      "deps": [
+        "def:algebra-foundations-rational-expressions"
+      ]
     }
   ],
   "theorems": [
     {
+      "id": "thm:rational-expression-equivalence-test",
+      "deps": [
+        "def:rational-expression-domain"
+      ]
+    },
+    {
+      "id": "thm:rational-equation-check",
+      "deps": [
+        "def:rational-expression-domain"
+      ]
+    },
+    {
       "id": "thm:algebra-foundations-rational-expressions-test",
-      "term": "Rational Expressions Test"
+      "deps": [
+        "thm:rational-expression-equivalence-test"
+      ]
     }
   ],
   "exports": [
     "def:algebra-foundations-rational-expressions",
-    "thm:algebra-foundations-rational-expressions-test"
+    "def:rational-expression-domain",
+    "def:least-common-denominator",
+    "def:complex-rational-expression",
+    "thm:rational-expression-equivalence-test",
+    "thm:algebra-foundations-rational-expressions-test",
+    "thm:rational-equation-check"
   ]
 }

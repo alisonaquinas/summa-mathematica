@@ -1,30 +1,110 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:rational-expressions-concept",
+      "type": "routine-simplification",
+      "anchor": "exr:rational-expressions-factor-cancel",
       "difficulty": "routine",
-      "originality_signature": "rational-expressions-concept-original",
-      "solution_anchor": "sol:rational-expressions-concept"
+      "prompt": "Simplify (x^2 - 16)/(x^2 - 4x) and state all original restrictions.",
+      "originality_signature": "rational-expressions-factor-cancel-original",
+      "solution_anchor": "sol:rational-expressions-factor-cancel"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:rational-expressions-synthesis",
+      "type": "conceptual-domain",
+      "anchor": "exr:rational-expressions-domain-survives",
+      "difficulty": "routine",
+      "prompt": "Explain why (x^2 - 1)/(x - 1) and x + 1 do not have the same domain.",
+      "originality_signature": "rational-expressions-domain-survives-original",
+      "solution_anchor": "sol:rational-expressions-domain-survives"
+    },
+    {
+      "type": "operations-lcd",
+      "anchor": "exr:rational-expressions-lcd-subtract",
       "difficulty": "medium",
-      "originality_signature": "rational-expressions-synthesis-original",
-      "solution_anchor": "sol:rational-expressions-synthesis"
+      "prompt": "Subtract 5/(x + 2) - 1/(x - 2), simplify the numerator, and state restrictions.",
+      "originality_signature": "rational-expressions-lcd-subtract-original",
+      "solution_anchor": "sol:rational-expressions-lcd-subtract"
+    },
+    {
+      "type": "division",
+      "anchor": "exr:rational-expressions-divisor-restrictions",
+      "difficulty": "medium",
+      "prompt": "Simplify (x/(x - 3)) divided by ((x + 1)/(x - 3)) and state every restriction, including divisor restrictions.",
+      "originality_signature": "rational-expressions-divisor-restrictions-original",
+      "solution_anchor": "sol:rational-expressions-divisor-restrictions"
+    },
+    {
+      "type": "complex-rational-expression",
+      "anchor": "exr:rational-expressions-complex-clear",
+      "difficulty": "medium",
+      "prompt": "Simplify (2/x + 1)/(1/x - 3) and state restrictions from the small denominators and large denominator.",
+      "originality_signature": "rational-expressions-complex-clear-original",
+      "solution_anchor": "sol:rational-expressions-complex-clear"
+    },
+    {
+      "type": "rational-equation",
+      "anchor": "exr:rational-expressions-equation-check",
+      "difficulty": "medium",
+      "prompt": "Solve 2/(x - 1) + 1 = 3/(x - 1), then check the original equation.",
+      "originality_signature": "rational-expressions-equation-check-original",
+      "solution_anchor": "sol:rational-expressions-equation-check"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:rational-expressions-lcd-justify",
+      "difficulty": "challenge",
+      "prompt": "Justify why denominators x(x - 2)^2 and x^2(x - 2) have LCD x^2(x - 2)^2.",
+      "originality_signature": "rational-expressions-lcd-justify-original",
+      "solution_anchor": "sol:rational-expressions-lcd-justify"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:rational-expressions-illegal-cancel",
+      "difficulty": "medium",
+      "prompt": "A student writes (x + 4)/(x + 7) = 4/7 by canceling x. Identify the error and give one allowed-value test that disproves the equality.",
+      "originality_signature": "rational-expressions-illegal-cancel-original",
+      "solution_anchor": "sol:rational-expressions-illegal-cancel"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:rational-expressions-concept",
-      "exercise_anchor": "exr:rational-expressions-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:rational-expressions-factor-cancel",
+      "exercise_anchor": "exr:rational-expressions-factor-cancel",
+      "solution": "Factor to ((x - 4)(x + 4))/(x(x - 4)). The original restrictions are x != 0 and x != 4. Cancel x - 4 on that domain to get (x + 4)/x, with both restrictions retained."
     },
     {
-      "anchor": "sol:rational-expressions-synthesis",
-      "exercise_anchor": "exr:rational-expressions-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:rational-expressions-domain-survives",
+      "exercise_anchor": "exr:rational-expressions-domain-survives",
+      "solution": "(x^2 - 1)/(x - 1) factors to ((x - 1)(x + 1))/(x - 1), so it simplifies to x + 1 only for x != 1. The expression x + 1 is defined at x = 1, but the original rational expression is not."
+    },
+    {
+      "anchor": "sol:rational-expressions-lcd-subtract",
+      "exercise_anchor": "exr:rational-expressions-lcd-subtract",
+      "solution": "Restrictions are x != -2 and x != 2. The LCD is (x + 2)(x - 2). The numerator is 5(x - 2) - (x + 2) = 4x - 12, so the result is (4x - 12)/((x + 2)(x - 2))."
+    },
+    {
+      "anchor": "sol:rational-expressions-divisor-restrictions",
+      "exercise_anchor": "exr:rational-expressions-divisor-restrictions",
+      "solution": "Original denominators require x != 3. The divisor (x + 1)/(x - 3) must not equal zero, so x != -1. Multiplying by the reciprocal gives x/(x - 3) * (x - 3)/(x + 1) = x/(x + 1), with x != 3 and x != -1."
+    },
+    {
+      "anchor": "sol:rational-expressions-complex-clear",
+      "exercise_anchor": "exr:rational-expressions-complex-clear",
+      "solution": "The small denominator gives x != 0. The large denominator 1/x - 3 is zero when x = 1/3, so x != 1/3. Multiply the large numerator and denominator by x to get (2 + x)/(1 - 3x), with both restrictions."
+    },
+    {
+      "anchor": "sol:rational-expressions-equation-check",
+      "exercise_anchor": "exr:rational-expressions-equation-check",
+      "solution": "Restriction: x != 1. Multiply by x - 1 to get 2 + x - 1 = 3, so x = 2. Since 2 != 1 and substitution gives 2/(1) + 1 = 3/(1), the solution is x = 2."
+    },
+    {
+      "anchor": "sol:rational-expressions-lcd-justify",
+      "exercise_anchor": "exr:rational-expressions-lcd-justify",
+      "solution": "The factor x appears to powers 1 and 2, so the LCD needs x^2. The factor x - 2 appears to powers 2 and 1, so the LCD needs (x - 2)^2. Multiplying the greatest needed powers gives x^2(x - 2)^2."
+    },
+    {
+      "anchor": "sol:rational-expressions-illegal-cancel",
+      "exercise_anchor": "exr:rational-expressions-illegal-cancel",
+      "solution": "The x terms are inside sums, not common factors. At x = 0, the original expression is 4/7, but at x = 1 it is 5/8 while 4/7 is unchanged, so the proposed identity fails."
     }
   ]
 }

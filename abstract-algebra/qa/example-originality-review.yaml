@@ -3,4 +3,6 @@ reviewer: generated-wave
 note: Source example cache is empty and all examples are repo-authored. Rechecked
   2026-05-24 after Ch. 07 remediation; new ideals-and-quotients examples use
   fresh choices ((6), (x), (2,x), CRT modulo 15) and are recorded as original
-  chapter examples.
+  chapter examples. Rechecked again after Ch. 08 remediation; new
+  polynomial-rings examples use fresh polynomial choices for division, ideals,
+  Eisenstein, mod-2 reduction, finite-field factorization, and error diagnosis.

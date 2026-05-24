@@ -144,13 +144,27 @@ topics:
   - 07-ideals-and-quotients#ex:crt-mod-fifteen
 - id: topic-polynomial-rings
   source: abstract-algebra-repo-derived
-  source_note: Repo-derived source records the teaching intent for Polynomial Rings.
+  source_note: Repo-derived clean-room source remains the drafting spine. Real-source verification maps polynomial arithmetic, degree, division in F[x], Euclidean/PID behavior, Gauss lemma, Eisenstein, mod-p reduction, and factorization over Q/R/C/finite fields to Dummit-Foote Part II Ch. 7-9, Judson Ch. 17 and Ch. 21, and Pinter Ch. 23-27 as boundary and pedagogy checks. The chapter now includes original division, ideal, irreducibility, finite-field, synthesis, proof, and error-diagnosis exercises with complete solutions.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
+  - 08-polynomial-rings#def:polynomial-over-ring
+  - 08-polynomial-rings#def:degree-leading-monic
+  - 08-polynomial-rings#thm:polynomial-degree-laws
+  - 08-polynomial-rings#thm:division-algorithm-fx
+  - 08-polynomial-rings#thm:fx-euclidean-pid
+  - 08-polynomial-rings#def:irreducible-polynomial
+  - 08-polynomial-rings#thm:low-degree-root-test
+  - 08-polynomial-rings#thm:gauss-lemma-polynomials
+  - 08-polynomial-rings#thm:eisenstein-criterion
+  - 08-polynomial-rings#thm:mod-p-reduction-criterion
   - 08-polynomial-rings#def:abstract-algebra-polynomial-rings
   - 08-polynomial-rings#thm:abstract-algebra-polynomial-rings-test
+  - 08-polynomial-rings#ex:polynomial-division-q
+  - 08-polynomial-rings#ex:principal-ideal-fx
+  - 08-polynomial-rings#ex:factor-q-r-c
+  - 08-polynomial-rings#ex:finite-field-factorization
 - id: topic-modules
   source: abstract-algebra-repo-derived
   source_note: Repo-derived source records the teaching intent for Modules.

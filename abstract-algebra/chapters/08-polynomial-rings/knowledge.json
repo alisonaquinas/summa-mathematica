@@ -2,18 +2,101 @@
   "chapter": "08-polynomial-rings",
   "definitions": [
     {
+      "id": "def:polynomial-over-ring",
+      "deps": [
+        "06-rings#def:polynomial-ring"
+      ]
+    },
+    {
+      "id": "def:degree-leading-monic",
+      "deps": [
+        "def:polynomial-over-ring"
+      ]
+    },
+    {
+      "id": "def:irreducible-polynomial",
+      "deps": [
+        "def:polynomial-over-ring"
+      ]
+    },
+    {
       "id": "def:abstract-algebra-polynomial-rings",
-      "term": "Polynomial Rings"
+      "deps": [
+        "def:polynomial-over-ring",
+        "def:irreducible-polynomial"
+      ]
     }
   ],
   "theorems": [
     {
+      "id": "thm:polynomial-degree-laws",
+      "deps": [
+        "def:degree-leading-monic"
+      ]
+    },
+    {
+      "id": "thm:division-algorithm-fx",
+      "deps": [
+        "def:degree-leading-monic"
+      ]
+    },
+    {
+      "id": "thm:fx-euclidean-pid",
+      "deps": [
+        "thm:division-algorithm-fx",
+        "07-ideals-and-quotients#def:ideal"
+      ]
+    },
+    {
+      "id": "thm:low-degree-root-test",
+      "deps": [
+        "def:irreducible-polynomial"
+      ]
+    },
+    {
+      "id": "thm:gauss-lemma-polynomials",
+      "deps": [
+        "def:irreducible-polynomial"
+      ]
+    },
+    {
+      "id": "thm:eisenstein-criterion",
+      "deps": [
+        "thm:gauss-lemma-polynomials"
+      ]
+    },
+    {
+      "id": "thm:mod-p-reduction-criterion",
+      "deps": [
+        "thm:gauss-lemma-polynomials"
+      ]
+    },
+    {
       "id": "thm:abstract-algebra-polynomial-rings-test",
-      "term": "Polynomial Rings Test"
+      "deps": [
+        "thm:division-algorithm-fx",
+        "thm:fx-euclidean-pid",
+        "thm:eisenstein-criterion",
+        "thm:mod-p-reduction-criterion"
+      ]
     }
   ],
   "exports": [
+    "def:polynomial-over-ring",
+    "def:degree-leading-monic",
+    "thm:polynomial-degree-laws",
+    "thm:division-algorithm-fx",
+    "thm:fx-euclidean-pid",
+    "def:irreducible-polynomial",
+    "thm:low-degree-root-test",
+    "thm:gauss-lemma-polynomials",
+    "thm:eisenstein-criterion",
+    "thm:mod-p-reduction-criterion",
     "def:abstract-algebra-polynomial-rings",
-    "thm:abstract-algebra-polynomial-rings-test"
+    "thm:abstract-algebra-polynomial-rings-test",
+    "ex:polynomial-division-q",
+    "ex:principal-ideal-fx",
+    "ex:factor-q-r-c",
+    "ex:finite-field-factorization"
   ]
 }

@@ -1,30 +1,123 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:polynomial-rings-concept",
+      "type": "routine-arithmetic",
+      "anchor": "exr:polynomial-arithmetic-degree",
       "difficulty": "routine",
-      "originality_signature": "polynomial-rings-concept-original",
-      "solution_anchor": "sol:polynomial-rings-concept"
+      "originality_signature": "q-polynomial-add-multiply-degree-2x3-minus-x-plus-4",
+      "solution_anchor": "sol:polynomial-arithmetic-degree",
+      "problem": "In Q[x], let f=2x^3-x+4 and g=x^2+3. Compute f+g and fg, and state the degree of each nonzero result."
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:polynomial-rings-synthesis",
+      "type": "division-algorithm",
+      "anchor": "exr:division-algorithm-q",
+      "difficulty": "routine",
+      "originality_signature": "divide-3x4-plus-x2-minus-2x-plus-7-by-x2-minus-x-plus-2",
+      "solution_anchor": "sol:division-algorithm-q",
+      "problem": "Divide 3x^4+x^2-2x+7 by x^2-x+2 in Q[x]."
+    },
+    {
+      "type": "conceptual-hypothesis-check",
+      "anchor": "exr:nonfield-division-failure",
+      "difficulty": "routine",
+      "originality_signature": "zx-division-failure-x-by-2x-plus-1",
+      "solution_anchor": "sol:nonfield-division-failure",
+      "problem": "Explain why x cannot be divided by 2x+1 in Z[x] with a constant remainder."
+    },
+    {
+      "type": "proof",
+      "anchor": "exr:fx-ideal-principal-proof",
       "difficulty": "medium",
-      "originality_signature": "polynomial-rings-synthesis-original",
-      "solution_anchor": "sol:polynomial-rings-synthesis"
+      "originality_signature": "minimal-degree-proof-monic-generator-for-ideal-in-fx",
+      "solution_anchor": "sol:fx-ideal-principal-proof",
+      "problem": "Prove that every nonzero ideal of F[x] has a monic generator."
+    },
+    {
+      "type": "irreducibility-root-test",
+      "anchor": "exr:cubic-rational-root",
+      "difficulty": "routine",
+      "originality_signature": "cubic-x3-minus-3x-plus-1-no-rational-root",
+      "solution_anchor": "sol:cubic-rational-root",
+      "problem": "Prove that x^3-3x+1 is irreducible over Q."
+    },
+    {
+      "type": "irreducibility-eisenstein",
+      "anchor": "exr:eisenstein-quintic",
+      "difficulty": "routine",
+      "originality_signature": "eisenstein-p3-quintic-x5-plus-6x3-plus-9x-plus-3",
+      "solution_anchor": "sol:eisenstein-quintic",
+      "problem": "Use Eisenstein's criterion to prove that x^5+6x^3+9x+3 is irreducible over Q."
+    },
+    {
+      "type": "irreducibility-mod-p",
+      "anchor": "exr:mod-two-quartic",
+      "difficulty": "medium",
+      "originality_signature": "mod-two-reduction-quartic-x4-plus-x-plus-1",
+      "solution_anchor": "sol:mod-two-quartic",
+      "problem": "Prove that x^4+x+1 is irreducible over Q by reducing modulo 2."
+    },
+    {
+      "type": "synthesis-factorization",
+      "anchor": "exr:factor-four-fields",
+      "difficulty": "medium",
+      "originality_signature": "factor-x4-plus-1-over-q-r-c-f2",
+      "solution_anchor": "sol:factor-four-fields",
+      "problem": "Factor x^4+1 as far as possible over Q, R, C, and F_2."
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:reduction-error-diagnosis",
+      "difficulty": "medium",
+      "originality_signature": "diagnose-false-converse-of-mod-p-reduction-using-x4-plus-1",
+      "solution_anchor": "sol:reduction-error-diagnosis",
+      "problem": "Diagnose the claim that since x^4+1 becomes (x+1)^4 modulo 2, x^4+1 must be reducible over Q."
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:polynomial-rings-concept",
-      "exercise_anchor": "exr:polynomial-rings-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:polynomial-arithmetic-degree",
+      "exercise_anchor": "exr:polynomial-arithmetic-degree",
+      "solution": "f+g=2x^3+x^2-x+7, degree 3. fg=2x^5+5x^3+4x^2-3x+12, degree 5. The product degree is 3+2 because Q is an integral domain."
     },
     {
-      "anchor": "sol:polynomial-rings-synthesis",
-      "exercise_anchor": "exr:polynomial-rings-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:division-algorithm-q",
+      "exercise_anchor": "exr:division-algorithm-q",
+      "solution": "The quotient is 3x^2+3x-2 and the remainder is 11-10x. Multiplying back gives (3x^2+3x-2)(x^2-x+2)+(11-10x)=3x^4+x^2-2x+7."
+    },
+    {
+      "anchor": "sol:nonfield-division-failure",
+      "exercise_anchor": "exr:nonfield-division-failure",
+      "solution": "A constant remainder would give x=(2x+1)q+c with c in Z. Degree forces q to be a constant integer n or zero, so the coefficient of x on the right is 2n, never 1. The leading coefficient 2 is not invertible in Z."
+    },
+    {
+      "anchor": "sol:fx-ideal-principal-proof",
+      "exercise_anchor": "exr:fx-ideal-principal-proof",
+      "solution": "Choose nonzero d in I of least degree. For f in I, divide f=qd+r with r=0 or deg r<deg d. Since r=f-qd lies in I, minimality gives r=0. Hence I=(d). Scaling d by the inverse of its leading coefficient gives a monic generator."
+    },
+    {
+      "anchor": "sol:cubic-rational-root",
+      "exercise_anchor": "exr:cubic-rational-root",
+      "solution": "The polynomial is primitive. A rational root must be +/-1. At 1 the value is -1; at -1 the value is 3. A reducible cubic over a field has a linear factor and hence a root, so x^3-3x+1 is irreducible over Q."
+    },
+    {
+      "anchor": "sol:eisenstein-quintic",
+      "exercise_anchor": "exr:eisenstein-quintic",
+      "solution": "Use p=3. The prime 3 divides all nonleading coefficients 0, 6, 0, 9, 3; 3 does not divide the leading coefficient 1; and 9 does not divide the constant term 3. Eisenstein gives irreducibility over Q."
+    },
+    {
+      "anchor": "sol:mod-two-quartic",
+      "exercise_anchor": "exr:mod-two-quartic",
+      "solution": "Modulo 2, x^4+x+1 has no root in F_2. The only monic irreducible quadratic over F_2 is x^2+x+1, whose square is x^4+x^2+1, not x^4+x+1. Thus the reduction is irreducible in F_2[x]. Since the original polynomial is primitive and has odd leading coefficient, it is irreducible over Q."
+    },
+    {
+      "anchor": "sol:factor-four-fields",
+      "exercise_anchor": "exr:factor-four-fields",
+      "solution": "Over Q, x^4+1 is irreducible because (y+1)^4+1=y^4+4y^3+6y^2+4y+2 is Eisenstein at 2. Over R it factors as (x^2+sqrt(2)x+1)(x^2-sqrt(2)x+1), with both quadratics irreducible over R. Over C it is product_{k=0}^3 (x-exp(i(pi/4+k*pi/2))). Over F_2 it is (x+1)^4."
+    },
+    {
+      "anchor": "sol:reduction-error-diagnosis",
+      "exercise_anchor": "exr:reduction-error-diagnosis",
+      "solution": "The mod-p test has only one direction: irreducible reduction implies irreducibility over Q under the primitive and leading-coefficient hypotheses. A reducible reduction gives no conclusion. Here x^4+1 is irreducible over Q by shifted Eisenstein."
     }
   ]
 }

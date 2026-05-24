@@ -3,6 +3,7 @@ judson-aata:
   author: Thomas W. Judson
   year: 2020
   url: https://aata.abstractalgebra.org/
+  license: GNU Free Documentation License 1.2 or later
   manifest: source-pdf-manifest
   key: judson-aata
   source_role: boundary-check
@@ -13,22 +14,27 @@ dummit-foote-abstract-algebra:
   title: Abstract Algebra
   author: David S. Dummit and Richard M. Foote
   year: 2004
+  edition: 3rd edition, John Wiley and Sons
+  isbn: 0-471-43334-9
   manifest: source-pdf-manifest
   key: dummit-foote-abstract-algebra
   source_role: boundary-check
   rights_class: restricted-reference
   access_date: '2026-05-22'
-  note: Third edition, John Wiley and Sons; used only to verify standard group definitions and Part II ring definitions, ideals, examples, and elementary consequences. Local manifest has no URL/ISBN field.
+  note: Used only to verify standard group definitions and Part II ring definitions, ideals, polynomial rings, Euclidean domains, and irreducibility criteria.
 pinter-book-of-abstract-algebra:
   title: A Book of Abstract Algebra
   author: Charles C. Pinter
   year: 2010
+  edition: 2nd edition, Dover reissue
+  isbn13: 978-0-486-47417-5
+  isbn10: 0-486-47417-8
   manifest: source-pdf-manifest
   key: pinter-book-of-abstract-algebra
   source_role: pedagogy-check
   rights_class: restricted-reference
   access_date: '2026-05-22'
-  note: Second edition, Dover reissue; used only to verify first-course pacing for Ch. 3-11 group, cyclic, and permutation topics and Ch. 17-23 ring, integral-domain, field, and polynomial-ring topics. Local manifest has no URL/ISBN field.
+  note: Used only to verify first-course pacing for Ch. 3-11 group, cyclic, and permutation topics and Ch. 17-27 ring, integral-domain, field, factoring, and polynomial-ring topics.
 abstract-algebra-repo-derived:
   title: Abstract Algebra Repo-Derived Source Notes
   author: Summa Mathematica maintainers

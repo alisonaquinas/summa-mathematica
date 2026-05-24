@@ -270,13 +270,31 @@ topics:
   - 13-categories#thm:abstract-algebra-categories-test
 - id: topic-universal-properties
   source: abstract-algebra-repo-derived
-  source_note: Repo-derived source records the teaching intent for Universal Properties.
+  source_note: Repo-derived source remains the repository-owned drafting spine. Real-source verification maps category-level universal-property language, products, coproducts, free objects, quotients, tensor products, and adjunctions to Dummit-Foote Appendix II, Part I Ch. 6, Part II Ch. 7, and Part III Ch. 10; quotient-group pacing to Judson Ch. 10-11 and Pinter Ch. 15-16; quotient-ring pacing to Pinter Ch. 18-20; and vector-space/free-module pacing to Judson Ch. 20 and Pinter Ch. 28. The chapter now includes original factor-map examples and complete routine, conceptual, proof, synthesis, and error-diagnosis exercises.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
+  - 14-universal-properties#def:universal-property
+  - 14-universal-properties#thm:unique-isomorphism-principle
+  - 14-universal-properties#def:product
+  - 14-universal-properties#def:coproduct
+  - 14-universal-properties#thm:quotient-group-universal-property
+  - 14-universal-properties#thm:quotient-ring-universal-property
+  - 14-universal-properties#def:free-object
+  - 14-universal-properties#thm:free-module-universal-property
+  - 14-universal-properties#thm:free-group-universal-property
+  - 14-universal-properties#thm:tensor-product-universal-property
+  - 14-universal-properties#def:adjunction
   - 14-universal-properties#def:abstract-algebra-universal-properties
   - 14-universal-properties#thm:abstract-algebra-universal-properties-test
+  - 14-universal-properties#ex:product-zmod-projections
+  - 14-universal-properties#ex:module-coproduct-direct-sum
+  - 14-universal-properties#ex:quotient-group-factor-map
+  - 14-universal-properties#ex:quotient-ring-factor-map
+  - 14-universal-properties#ex:free-module-extension
+  - 14-universal-properties#ex:free-group-extension
+  - 14-universal-properties#ex:tensor-factor-map
 - id: topic-computational-algebra
   source: abstract-algebra-repo-derived
   source_note: Repo-derived source records the teaching intent for Computational Algebra.

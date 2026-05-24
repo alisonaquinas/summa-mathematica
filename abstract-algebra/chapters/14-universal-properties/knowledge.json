@@ -2,18 +2,121 @@
   "chapter": "14-universal-properties",
   "definitions": [
     {
+      "id": "def:universal-property",
+      "deps": [
+        "13-categories#def:category"
+      ]
+    },
+    {
+      "id": "def:product",
+      "deps": [
+        "def:universal-property",
+        "13-categories#def:category"
+      ]
+    },
+    {
+      "id": "def:coproduct",
+      "deps": [
+        "def:universal-property",
+        "13-categories#def:category"
+      ]
+    },
+    {
+      "id": "def:free-object",
+      "deps": [
+        "def:universal-property",
+        "13-categories#def:functor"
+      ]
+    },
+    {
+      "id": "def:adjunction",
+      "deps": [
+        "def:free-object",
+        "thm:tensor-product-universal-property"
+      ]
+    },
+    {
       "id": "def:abstract-algebra-universal-properties",
-      "term": "Universal Properties"
+      "deps": [
+        "def:universal-property",
+        "def:product",
+        "def:coproduct",
+        "def:free-object"
+      ]
     }
   ],
   "theorems": [
     {
+      "id": "thm:unique-isomorphism-principle",
+      "deps": [
+        "def:universal-property"
+      ]
+    },
+    {
+      "id": "thm:quotient-group-universal-property",
+      "deps": [
+        "def:universal-property",
+        "04-quotient-groups#def:quotient-group"
+      ]
+    },
+    {
+      "id": "thm:quotient-ring-universal-property",
+      "deps": [
+        "def:universal-property",
+        "07-ideals-and-quotients#def:quotient-ring"
+      ]
+    },
+    {
+      "id": "thm:free-module-universal-property",
+      "deps": [
+        "def:free-object",
+        "09-modules#def:free-module-basis"
+      ]
+    },
+    {
+      "id": "thm:free-group-universal-property",
+      "deps": [
+        "def:free-object",
+        "01-groups#def:abstract-algebra-groups"
+      ]
+    },
+    {
+      "id": "thm:tensor-product-universal-property",
+      "deps": [
+        "def:universal-property",
+        "09-modules#def:tensor-product-intro"
+      ]
+    },
+    {
       "id": "thm:abstract-algebra-universal-properties-test",
-      "term": "Universal Properties Test"
+      "deps": [
+        "thm:unique-isomorphism-principle",
+        "thm:quotient-group-universal-property",
+        "thm:quotient-ring-universal-property",
+        "thm:tensor-product-universal-property"
+      ]
     }
   ],
   "exports": [
+    "def:universal-property",
+    "thm:unique-isomorphism-principle",
+    "def:product",
+    "def:coproduct",
+    "thm:quotient-group-universal-property",
+    "thm:quotient-ring-universal-property",
+    "def:free-object",
+    "thm:free-module-universal-property",
+    "thm:free-group-universal-property",
+    "thm:tensor-product-universal-property",
+    "def:adjunction",
     "def:abstract-algebra-universal-properties",
-    "thm:abstract-algebra-universal-properties-test"
+    "thm:abstract-algebra-universal-properties-test",
+    "ex:product-zmod-projections",
+    "ex:module-coproduct-direct-sum",
+    "ex:quotient-group-factor-map",
+    "ex:quotient-ring-factor-map",
+    "ex:free-module-extension",
+    "ex:free-group-extension",
+    "ex:tensor-factor-map"
   ]
 }

@@ -1,14 +1,93 @@
 [
   {
-    "id": "ex:universal-properties-check",
-    "problem": "Check a constructed universal-properties response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:product-zmod-projections",
+    "problem": "In `Grp`, factor maps from $\\mathbb Z$ to $\\mathbb Z/4\\mathbb Z$ and $\\mathbb Z/6\\mathbb Z$ through their product.",
+    "setup": "Let $f(n)=\\overline n\\pmod 4$ and $g(n)=\\overline{2n}\\pmod 6$.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Define $u:\\mathbb Z\\to \\mathbb Z/4\\mathbb Z\\times\\mathbb Z/6\\mathbb Z$ by $u(n)=(\\overline n,\\overline{2n})$.",
+      "Check that $u$ is a group homomorphism because both coordinates are.",
+      "Check that $\\pi_1u=f$ and $\\pi_2u=g$.",
+      "If $v$ has the same two projection equations, then $v(n)=(f(n),g(n))=u(n)$ for every $n$."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The unique factor map is $u(n)=(\\overline n,\\overline{2n})$.",
+    "check": "Projection equations give existence, and coordinate equality gives uniqueness."
+  },
+  {
+    "id": "ex:module-coproduct-direct-sum",
+    "problem": "Use the coproduct property of $\\mathbb Z/2\\mathbb Z\\oplus\\mathbb Z/3\\mathbb Z$ in `Z-Mod`.",
+    "setup": "Let $X=\\mathbb Z/6\\mathbb Z$. Define $f(\\overline1\\pmod2)=\\overline3$ and $g(\\overline1\\pmod3)=\\overline2$.",
+    "steps": [
+      "Both maps are $\\mathbb Z$-linear because the proposed images have orders dividing $2$ and $3$, respectively.",
+      "Define $h(a,b)=f(a)+g(b)$.",
+      "Check $h\\iota_1=f$ and $h\\iota_2=g$.",
+      "Any $\\mathbb Z$-linear map from the direct sum with those restrictions must send $(a,b)$ to $f(a)+g(b)$."
+    ],
+    "answer": "The unique coproduct factor is $h(a,b)=f(a)+g(b)$.",
+    "check": "The injections determine the map out of the direct sum."
+  },
+  {
+    "id": "ex:quotient-group-factor-map",
+    "problem": "Factor $\\varphi:\\mathbb Z\\to\\mathbb Z/15\\mathbb Z$, $\\varphi(n)=\\overline{5n}$, through $\\mathbb Z/6\\mathbb Z$.",
+    "setup": "The kernel contains $6\\mathbb Z$, since $\\varphi(6k)=\\overline{30k}=\\overline0$ modulo $15$.",
+    "steps": [
+      "Let $q:\\mathbb Z\\to\\mathbb Z/6\\mathbb Z$ be the quotient map.",
+      "Define $\\overline\\varphi(\\overline n\\pmod6)=\\overline{5n}\\pmod{15}$.",
+      "If $n-m$ is divisible by $6$, then $5(n-m)$ is divisible by $30$, hence by $15$; so the formula is well defined.",
+      "Check $\\overline\\varphi q=\\varphi$."
+    ],
+    "answer": "The unique factor map is $\\overline\\varphi(\\overline n)=\\overline{5n}$.",
+    "check": "Uniqueness follows because every class in $\\mathbb Z/6\\mathbb Z$ is $q(n)$ for some $n$."
+  },
+  {
+    "id": "ex:quotient-ring-factor-map",
+    "problem": "Factor evaluation through a quotient of $\\mathbb Z[x]$.",
+    "setup": "Let $\\varphi:\\mathbb Z[x]\\to\\mathbb F_3$ send a polynomial to its value at $1$ modulo $3$. Let $I=(3,x-1)$.",
+    "steps": [
+      "The generators $3$ and $x-1$ both map to $0$, so $I\\subseteq\\ker\\varphi$.",
+      "Let $q:\\mathbb Z[x]\\to\\mathbb Z[x]/I$ be the quotient map.",
+      "Define $\\overline\\varphi(f(x)+I)=f(1)\\pmod3$.",
+      "The quotient universal property gives the unique ring map with $\\overline\\varphi q=\\varphi$."
+    ],
+    "answer": "The factor map sends the coset of $f(x)$ to $f(1)$ in $\\mathbb F_3$.",
+    "check": "Changing $f$ by an element of $(3,x-1)$ changes $f(1)$ by a multiple of $3$, so the formula is well defined."
+  },
+  {
+    "id": "ex:free-module-extension",
+    "problem": "Extend a function from three symbols to a $\\mathbb Z$-linear map.",
+    "setup": "Let $S=\\{a,b,c\\}$ and let $f:S\\to\\mathbb Z/10\\mathbb Z$ be given by $f(a)=\\overline2$, $f(b)=\\overline3$, and $f(c)=\\overline5$.",
+    "steps": [
+      "Identify the free module on $S$ with $\\mathbb Z^3$ using basis $e_a,e_b,e_c$.",
+      "Define $\\widetilde f(x,y,z)=\\overline{2x+3y+5z}$.",
+      "Check that this map sends $e_a,e_b,e_c$ to the required values.",
+      "Any $\\mathbb Z$-linear map with those basis values must use the same formula on every $(x,y,z)$."
+    ],
+    "answer": "The unique extension is $\\widetilde f(x,y,z)=\\overline{2x+3y+5z}$.",
+    "check": "The uniqueness clause uses the basis representation in the free module, not a calculation special to $\\mathbb Z/10\\mathbb Z$."
+  },
+  {
+    "id": "ex:free-group-extension",
+    "problem": "Evaluate a word using the universal property of a free group.",
+    "setup": "Let $F(a,b)$ be the free group on $\\{a,b\\}$. Let $H=\\mathbb Z/7\\mathbb Z$ under addition, and choose the function $a\\mapsto\\overline2$, $b\\mapsto\\overline5$.",
+    "steps": [
+      "The free group property gives a unique homomorphism $\\widetilde f:F(a,b)\\to H$ extending those two choices.",
+      "Since $H$ is written additively, inverses become negatives.",
+      "Compute $\\widetilde f(ab^{-1}a^3)=\\overline2-\\overline5+3\\overline2$.",
+      "Reduce modulo $7$."
+    ],
+    "answer": "$\\widetilde f(ab^{-1}a^3)=\\overline3$.",
+    "check": "No relation such as $ab=ba$ was assumed in $F(a,b)$. The calculation occurs only after the word is mapped into the abelian target."
+  },
+  {
+    "id": "ex:tensor-factor-map",
+    "problem": "Factor a bilinear map through $(\\mathbb Z/2\\mathbb Z)\\otimes_{\\mathbb Z}(\\mathbb Z/4\\mathbb Z)$.",
+    "setup": "Define $b(\\overline a,\\overline c)=\\overline{ac}\\in\\mathbb Z/2\\mathbb Z$, where $\\overline a$ is modulo $2$ and $\\overline c$ is modulo $4$.",
+    "steps": [
+      "The formula is biadditive and is compatible with integer scalars.",
+      "The tensor universal property gives a unique homomorphism $\\widetilde b$ to $\\mathbb Z/2\\mathbb Z$.",
+      "It is determined by $\\widetilde b(\\overline1\\otimes\\overline1)=\\overline1$.",
+      "Every simple tensor is handled by linearity from this value."
+    ],
+    "answer": "The factor map sends $\\overline1\\otimes\\overline1$ to $\\overline1$.",
+    "check": "The original map is bilinear on a product of modules; the factor map is linear on the tensor product."
   }
 ]

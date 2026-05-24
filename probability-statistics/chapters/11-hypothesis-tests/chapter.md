@@ -2,7 +2,7 @@
 title: Hypothesis Tests
 status: tested
 sources:
-  - probability-statistics-repo-derived §11
+  - probability-statistics-repo-derived section 11
 kg_deps:
   def:probability-statistics-hypothesis-tests: []
   thm:probability-statistics-hypothesis-tests-test:
@@ -16,103 +16,108 @@ exports:
 
 ## Question
 
-How should a learner use hypothesis tests without treating it as a memorized
-formula list?
+How should a learner use hypothesis tests to solve probability and
+statistics problems without reducing the topic to a formula label?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says that the chapter title already identifies the method.
+Another says that numerical examples are secondary to the rule. A third says
+that assumptions can be checked after the calculation.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Probability and statistics are model-dependent. A calculation teaches only when
+the random mechanism, assumptions, computation, and interpretation are visible.
 
 ## Main Answer
 
 > [!def] Probability Statistics Hypothesis Tests {#def:probability-statistics-hypothesis-tests}
-> In this chapter, probability statistics hypothesis tests means the structured object or method used to handle Null/alternative hypotheses, test statistic, reference distribution, p-value.
+> A hypothesis test compares observed data with a null model by using a test statistic and reference distribution to compute a p-value or rejection rule.
 
 > [!thm] Probability Statistics Hypothesis Tests Test {#thm:probability-statistics-hypothesis-tests-test}
-> A solution for hypothesis tests is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> A hypothesis-test solution is complete when it states H0 and Ha, chooses the statistic and reference distribution, computes p-value or rejection decision, and interprets the result with error limits.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> The target fixes the object. The object fixes the legal formulas. The
+> computation gives a candidate answer, and the interpretation checks that the
+> answer still refers to the original random experiment, data design, or
+> parameter.
 
 The load-bearing ideas are:
 
-- Null/alternative hypotheses
+- null hypothesis
+- alternative hypothesis
 - test statistic
 - reference distribution
 - p-value
-- rejection region
-- Type I/II errors
+- Type I error
+- Type II error
 - power
-- one/two-sided tests
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+The null hypothesis is the model tested against. The alternative determines tail direction. A p-value is P(data at least as extreme as observed | H0), not P(H0 | data).
 
-The recommended specification for this chapter is: Null/alternative hypotheses, test statistic, reference distribution, p-value, rejection region, Type I/II errors, power, and one/two-sided tests..
-The material standard is: Classifies test setting before formula choice; computes and interprets p-values without "probability null is true" errors; includes mean/proportion/categorical examples and error/power discussion..
+The significance level alpha controls long-run Type I error: rejecting a true null. Type II error is failing to reject a false null; power is 1 minus Type II error.
 
-> [!example] Routine construction {#ex:11-hypothesis-tests-routine}
-> **Problem.** Build a small example involving Null/alternative hypotheses.
+A test conclusion is conditional on design and model assumptions. Statistical significance is not the same as practical importance.
+
+Useful formulas and checks:
+
+- $z=(xbar-mu_0)/(sigma/sqrt(n))$
+- $p-value=P(T at least as extreme as observed under H0)$
+- $power(theta)=P_theta(reject H0)$
+
+A compact teaching table:
+
+| Error | Meaning | Controlled by |
+| --- | --- | --- |
+| Type I | reject true H0 | alpha |
+| Type II | fail to reject false H0 | sample size, effect size, alpha, variability |
+
+> [!example] Routine computation {#ex:11-hypothesis-tests-routine}
+> **Problem.** Test H0: mu=100 versus Ha: mu>100. A sample has n=64, xbar=103, and known sigma=12. Use alpha=0.05.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Use z=(xbar-mu0)/(sigma/sqrt(n)).
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. SE=12/sqrt(64)=1.5.
+> 2. z=(103-100)/1.5=2.
+> 3. One-sided p-value=P(Z>=2) approx 0.0228.
+> 4. Compare p with alpha=0.05.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** Reject H0 at 0.05; the data give statistically significant evidence for an increase.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
-
+> **Check.** The conclusion is about evidence against mu=100, not proof that assumptions are true.
 > [!example] Diagnostic check {#ex:11-hypothesis-tests-diagnostic}
-> **Problem.** Explain how a solution can fail when handling test statistic.
+> **Problem.** A test gives p=0.18 at alpha=0.05. What can and cannot be concluded?
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Compare p with alpha and avoid probability-of-null language.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. Since 0.18>0.05, do not reject H0.
+> 2. Do not say H0 is proven true.
+> 3. Mention that the study may lack power for small effects.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** The data do not provide statistically significant evidence against H0 at alpha=0.05.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Failing to reject is not accepting the null as fact.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. State H0 and Ha with parameters.
+2. Choose one-sided or two-sided direction from the question.
+3. Compute statistic and reference distribution.
+4. Compute p-value or rejection region.
+5. Report conclusion, effect size context, and error risks.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common error is interpreting the p-value as P(H0 | data). It is computed under H0, not as a posterior probability.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: the topic label narrows the search, but the model and
+assumptions choose the method. To the second: examples make the notation
+operational. To the third: assumptions decide whether the answer is about the
+stated problem at all.

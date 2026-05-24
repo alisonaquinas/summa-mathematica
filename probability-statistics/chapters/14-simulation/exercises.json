@@ -4,63 +4,68 @@
       "type": "routine",
       "anchor": "exr:14-simulation-routine",
       "difficulty": "routine",
-      "originality_signature": "14-simulation-routine-signature",
-      "solution_anchor": "sol:14-simulation-routine"
+      "originality_signature": "14-simulation-routine-clean-room",
+      "solution_anchor": "sol:14-simulation-routine",
+      "problem": "If 430 of 1000 simulated trials satisfy an event, estimate probability and MCSE."
     },
     {
       "type": "conceptual",
       "anchor": "exr:14-simulation-conceptual",
       "difficulty": "medium",
-      "originality_signature": "14-simulation-conceptual-signature",
-      "solution_anchor": "sol:14-simulation-conceptual"
+      "originality_signature": "14-simulation-conceptual-clean-room",
+      "solution_anchor": "sol:14-simulation-conceptual",
+      "problem": "Why set a random seed?"
     },
     {
       "type": "derivation",
       "anchor": "exr:14-simulation-derivation",
       "difficulty": "medium",
-      "originality_signature": "14-simulation-derivation-signature",
-      "solution_anchor": "sol:14-simulation-derivation"
+      "originality_signature": "14-simulation-derivation-clean-room",
+      "solution_anchor": "sol:14-simulation-derivation",
+      "problem": "Explain why MCSE decreases like 1/sqrt(m)."
     },
     {
       "type": "synthesis",
       "anchor": "exr:14-simulation-synthesis",
       "difficulty": "medium",
-      "originality_signature": "14-simulation-synthesis-signature",
-      "solution_anchor": "sol:14-simulation-synthesis"
+      "originality_signature": "14-simulation-synthesis-clean-room",
+      "solution_anchor": "sol:14-simulation-synthesis",
+      "problem": "Plan a simulation to approximate P(max of 5 uniform(0,1) variables >0.9)."
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:14-simulation-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "14-simulation-error-diagnosis-signature",
-      "solution_anchor": "sol:14-simulation-error-diagnosis"
+      "originality_signature": "14-simulation-error-diagnosis-clean-room",
+      "solution_anchor": "sol:14-simulation-error-diagnosis",
+      "problem": "A student bootstraps a convenience sample and claims population representativeness. Correct it."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:14-simulation-routine",
       "exercise_anchor": "exr:14-simulation-routine",
-      "solution": "For simulation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "phat=0.43. MCSE=sqrt(0.43*0.57/1000) approx 0.0157."
     },
     {
       "anchor": "sol:14-simulation-conceptual",
       "exercise_anchor": "exr:14-simulation-conceptual",
-      "solution": "For simulation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "A seed makes simulation reproducible for debugging and review. It does not remove Monte Carlo uncertainty."
     },
     {
       "anchor": "sol:14-simulation-derivation",
       "exercise_anchor": "exr:14-simulation-derivation",
-      "solution": "For simulation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The simulation average has variance Var(Y)/m, so its standard deviation is sigma_Y/sqrt(m)."
     },
     {
       "anchor": "sol:14-simulation-synthesis",
       "exercise_anchor": "exr:14-simulation-synthesis",
-      "solution": "For simulation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Draw five independent uniforms per replication, record whether the maximum exceeds 0.9, average indicators, and report MCSE."
     },
     {
       "anchor": "sol:14-simulation-error-diagnosis",
       "exercise_anchor": "exr:14-simulation-error-diagnosis",
-      "solution": "For simulation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Bootstrap resamples observed data; it does not repair nonrandom sampling or coverage bias."
     }
   ]
 }

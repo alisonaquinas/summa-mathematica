@@ -2,23 +2,22 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on random variables.
+Teach random variables with definitions, formulas, computations, interpretation, and error diagnosis.
 
 ## Sequence
 
-- Random variables as functions on outcomes
-- discrete versus continuous variables
+- random variables
 - support
 - pmf
 - pdf
 - cdf
-- probability from distribution functions
-- worked routine example
-- diagnostic example
-- practice with verification
+- discrete and continuous probability
+- worked routine computation
+- diagnostic misconception check
+- routine, conceptual, derivation, synthesis, and error-diagnosis practice
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can state the model and assumptions before computing.
+- The learner can carry out a representative calculation.
+- The learner can interpret the result and reject a near-miss for a stated reason.

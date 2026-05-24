@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:06-joint-distributions-routine",
-    "problem": "Build a small example involving Joint.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Using the joint table, find P(Y=1 | X=0) and test independence.",
+    "setup": "Compute marginals from row and column sums.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "P(X=0)=0.20+0.30=0.50.",
+      "P(Y=1 | X=0)=0.30/0.50=0.60.",
+      "P(Y=1)=0.30+0.40=0.70."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "P(Y=1 | X=0)=0.60; the variables are dependent.",
+    "check": "The joint entry 0.30 is not P(X=0)P(Y=1)=0.35."
   },
   {
     "id": "ex:06-joint-distributions-diagnostic",
-    "problem": "Explain how a solution can fail when handling marginal.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Let X and Y be independent fair dice. Find P(X+Y=5) by convolution.",
+    "setup": "Sum over x with y=5-x also in 1,...,6.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Valid pairs are (1,4),(2,3),(3,2),(4,1).",
+      "Each pair has probability 1/36.",
+      "Add the four probabilities."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "P(X+Y=5)=4/36=1/9.",
+    "check": "Convolution counts ordered pairs because X and Y are separate dice."
   }
 ]

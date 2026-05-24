@@ -1,26 +1,27 @@
 [
   {
     "id": "ex:16-probability-statistics-synthesis-routine",
-    "problem": "Build a small example involving End-to-end workflow: model setup.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "A random sample of 600 voters has 342 supporting a bond. Build a frequentist estimate, 95% CI, and one-sentence report.",
+    "setup": "Use a Bernoulli model for support with phat=342/600=0.57 and z*=1.96.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "SE=sqrt(0.57*0.43/600)=0.0202.",
+      "Margin=1.96*0.0202=0.0396.",
+      "CI=(0.530,0.610).",
+      "Report design, estimate, and uncertainty."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "Estimated support is 57.0%, with approximate 95% CI 53.0% to 61.0%. If the sample was random, support appears above 50%.",
+    "check": "The conclusion depends on sampling design, not only on n=600."
   },
   {
     "id": "ex:16-probability-statistics-synthesis-diagnostic",
-    "problem": "Explain how a solution can fail when handling distribution choice.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Analyze the same data with a Beta(2,2) prior and compute posterior mean.",
+    "setup": "For x=342 and n=600, posterior is Beta(344,260).",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Update alpha: 2+342=344.",
+      "Update beta: 2+258=260.",
+      "Posterior mean=344/(344+260)."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "The posterior mean is 344/604 approx 0.570, nearly the same as phat.",
+    "check": "Bayesian and frequentist summaries agree because the prior is weak and data are abundant."
   }
 ]

@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:04-expectation-and-variance-routine",
-    "problem": "Build a small example involving Expected value.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "For P(X=0)=0.2, P(X=1)=0.5, P(X=2)=0.3, compute E[X] and Var(X).",
+    "setup": "Use E[X]=sum x p(x) and Var(X)=E[X^2]-E[X]^2.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "E[X]=0*0.2+1*0.5+2*0.3=1.1.",
+      "E[X^2]=0+1*0.5+4*0.3=1.7.",
+      "Var(X)=1.7-1.1^2."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "E[X]=1.1 and Var(X)=0.49.",
+    "check": "Variance is nonnegative and in squared units."
   },
   {
     "id": "ex:04-expectation-and-variance-diagnostic",
-    "problem": "Explain how a solution can fail when handling variance.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "In 20 trials with success probability 0.3, let N be the number of successes. Compute E[N] using indicators.",
+    "setup": "Write N=I_1+...+I_20 where E[I_i]=0.3.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Apply linearity of expectation.",
+      "E[N]=sum_i E[I_i]=20*0.3.",
+      "Independence is not needed for this expectation."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "E[N]=6.",
+    "check": "This agrees with the binomial mean np."
   }
 ]

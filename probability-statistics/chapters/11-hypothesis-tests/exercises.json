@@ -4,63 +4,68 @@
       "type": "routine",
       "anchor": "exr:11-hypothesis-tests-routine",
       "difficulty": "routine",
-      "originality_signature": "11-hypothesis-tests-routine-signature",
-      "solution_anchor": "sol:11-hypothesis-tests-routine"
+      "originality_signature": "11-hypothesis-tests-routine-clean-room",
+      "solution_anchor": "sol:11-hypothesis-tests-routine",
+      "problem": "For z=1.5 in a right-tailed z test, approximate the p-value."
     },
     {
       "type": "conceptual",
       "anchor": "exr:11-hypothesis-tests-conceptual",
       "difficulty": "medium",
-      "originality_signature": "11-hypothesis-tests-conceptual-signature",
-      "solution_anchor": "sol:11-hypothesis-tests-conceptual"
+      "originality_signature": "11-hypothesis-tests-conceptual-clean-room",
+      "solution_anchor": "sol:11-hypothesis-tests-conceptual",
+      "problem": "What is a Type I error in a trial for a new treatment effect?"
     },
     {
       "type": "derivation",
       "anchor": "exr:11-hypothesis-tests-derivation",
       "difficulty": "medium",
-      "originality_signature": "11-hypothesis-tests-derivation-signature",
-      "solution_anchor": "sol:11-hypothesis-tests-derivation"
+      "originality_signature": "11-hypothesis-tests-derivation-clean-room",
+      "solution_anchor": "sol:11-hypothesis-tests-derivation",
+      "problem": "Explain why t replaces z when sigma is unknown in a one-mean test."
     },
     {
       "type": "synthesis",
       "anchor": "exr:11-hypothesis-tests-synthesis",
       "difficulty": "medium",
-      "originality_signature": "11-hypothesis-tests-synthesis-signature",
-      "solution_anchor": "sol:11-hypothesis-tests-synthesis"
+      "originality_signature": "11-hypothesis-tests-synthesis-clean-room",
+      "solution_anchor": "sol:11-hypothesis-tests-synthesis",
+      "problem": "With n=25, xbar=14, s=5, test H0: mu=12 vs Ha: mu!=12. Compute t."
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:11-hypothesis-tests-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "11-hypothesis-tests-error-diagnosis-signature",
-      "solution_anchor": "sol:11-hypothesis-tests-error-diagnosis"
+      "originality_signature": "11-hypothesis-tests-error-diagnosis-clean-room",
+      "solution_anchor": "sol:11-hypothesis-tests-error-diagnosis",
+      "problem": "A report says p=0.03 means the null has a 3% chance of being true. Correct it."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:11-hypothesis-tests-routine",
       "exercise_anchor": "exr:11-hypothesis-tests-routine",
-      "solution": "For hypothesis tests, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "P(Z>=1.5) approx 0.067."
     },
     {
       "anchor": "sol:11-hypothesis-tests-conceptual",
       "exercise_anchor": "exr:11-hypothesis-tests-conceptual",
-      "solution": "For hypothesis tests, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Concluding the treatment has an effect when the null no-effect model is true."
     },
     {
       "anchor": "sol:11-hypothesis-tests-derivation",
       "exercise_anchor": "exr:11-hypothesis-tests-derivation",
-      "solution": "For hypothesis tests, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Replacing sigma by s adds sampling uncertainty; under normal assumptions the statistic follows t with n-1 degrees of freedom."
     },
     {
       "anchor": "sol:11-hypothesis-tests-synthesis",
       "exercise_anchor": "exr:11-hypothesis-tests-synthesis",
-      "solution": "For hypothesis tests, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "t=(14-12)/(5/sqrt(25))=2. Use df=24 and a two-sided p-value to decide."
     },
     {
       "anchor": "sol:11-hypothesis-tests-error-diagnosis",
       "exercise_anchor": "exr:11-hypothesis-tests-error-diagnosis",
-      "solution": "For hypothesis tests, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "It means that if the null model were true, results at least this extreme would occur with probability 0.03."
     }
   ]
 }

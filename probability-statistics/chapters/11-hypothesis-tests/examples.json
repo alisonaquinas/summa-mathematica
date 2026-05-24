@@ -1,26 +1,27 @@
 [
   {
     "id": "ex:11-hypothesis-tests-routine",
-    "problem": "Build a small example involving Null/alternative hypotheses.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Test H0: mu=100 versus Ha: mu>100. A sample has n=64, xbar=103, and known sigma=12. Use alpha=0.05.",
+    "setup": "Use z=(xbar-mu0)/(sigma/sqrt(n)).",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "SE=12/sqrt(64)=1.5.",
+      "z=(103-100)/1.5=2.",
+      "One-sided p-value=P(Z>=2) approx 0.0228.",
+      "Compare p with alpha=0.05."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "Reject H0 at 0.05; the data give statistically significant evidence for an increase.",
+    "check": "The conclusion is about evidence against mu=100, not proof that assumptions are true."
   },
   {
     "id": "ex:11-hypothesis-tests-diagnostic",
-    "problem": "Explain how a solution can fail when handling test statistic.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "A test gives p=0.18 at alpha=0.05. What can and cannot be concluded?",
+    "setup": "Compare p with alpha and avoid probability-of-null language.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Since 0.18>0.05, do not reject H0.",
+      "Do not say H0 is proven true.",
+      "Mention that the study may lack power for small effects."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "The data do not provide statistically significant evidence against H0 at alpha=0.05.",
+    "check": "Failing to reject is not accepting the null as fact."
   }
 ]

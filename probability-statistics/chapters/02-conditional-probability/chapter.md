@@ -2,7 +2,7 @@
 title: Conditional Probability
 status: tested
 sources:
-  - probability-statistics-repo-derived §2
+  - probability-statistics-repo-derived section 2
 kg_deps:
   def:probability-statistics-conditional-probability: []
   thm:probability-statistics-conditional-probability-test:
@@ -16,100 +16,105 @@ exports:
 
 ## Question
 
-How should a learner use conditional probability without treating it as a memorized
-formula list?
+How should a learner use conditional probability to solve probability and
+statistics problems without reducing the topic to a formula label?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says that the chapter title already identifies the method.
+Another says that numerical examples are secondary to the rule. A third says
+that assumptions can be checked after the calculation.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Probability and statistics are model-dependent. A calculation teaches only when
+the random mechanism, assumptions, computation, and interpretation are visible.
 
 ## Main Answer
 
 > [!def] Probability Statistics Conditional Probability {#def:probability-statistics-conditional-probability}
-> In this chapter, probability statistics conditional probability means the structured object or method used to handle Conditional probability, independence versus disjointness, law of total probability, Bayes' rule.
+> Conditional probability restricts the model to cases where B occurred: for P(B)>0, P(A | B)=P(A intersect B)/P(B). Independence means P(A | B)=P(A), equivalently P(A intersect B)=P(A)P(B).
 
 > [!thm] Probability Statistics Conditional Probability Test {#thm:probability-statistics-conditional-probability-test}
-> A solution for conditional probability is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> A conditional-probability solution is complete when it names the conditioning event, computes inside that restricted denominator, and distinguishes P(A | B) from P(B | A).
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> The target fixes the object. The object fixes the legal formulas. The
+> computation gives a candidate answer, and the interpretation checks that the
+> answer still refers to the original random experiment, data design, or
+> parameter.
 
 The load-bearing ideas are:
 
-- Conditional probability
-- independence versus disjointness
+- conditioning
+- independence
 - law of total probability
-- Bayes' rule
-- base-rate effects
+- Bayes rule
+- base rates
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Conditioning changes the denominator. If 40 of 200 students study statistics and 25 of those 40 pass, P(pass | statistics)=25/40, not 25/200.
 
-The recommended specification for this chapter is: Conditional probability, independence versus disjointness, law of total probability, Bayes' rule, and base-rate effects..
-The material standard is: Sets target and conditioning events explicitly; uses partitions correctly; tests independence with formulas; includes Bayes examples with interpretation, not just symbolic manipulation..
+The law of total probability combines a partition: P(A)=sum_i P(A | B_i)P(B_i). Bayes rule reverses a conditional by dividing one branch by the total probability of the evidence.
 
-> [!example] Routine construction {#ex:02-conditional-probability-routine}
-> **Problem.** Build a small example involving Conditional probability.
+Independence is not disjointness. Nonempty disjoint events cannot be independent because observing one makes the other impossible.
+
+Useful formulas and checks:
+
+- $P(A | B)=P(A intersect B)/P(B)$
+- $P(A)=sum_i P(A | B_i)P(B_i)$
+- $P(B_j | A)=P(A | B_j)P(B_j)/sum_i P(A | B_i)P(B_i)$
+
+A compact teaching table:
+
+| Group | Prior | P(positive | group) | Joint positive |
+| --- | --- | --- | --- |
+| disease | 0.01 | 0.95 | 0.0095 |
+| no disease | 0.99 | 0.05 | 0.0495 |
+
+> [!example] Routine computation {#ex:02-conditional-probability-routine}
+> **Problem.** A disease affects 1% of a population. A test has sensitivity 95% and false-positive rate 5%. Find P(disease | positive).
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Let D be disease and + be positive. Use the partition D and not D.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. P(+ and D)=0.95*0.01=0.0095.
+> 2. P(+ and not D)=0.05*0.99=0.0495.
+> 3. P(+)=0.0095+0.0495=0.059.
+> 4. Divide the disease-positive branch by all positives.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** P(D | +)=0.0095/0.059 approx 0.161.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
-
+> **Check.** The posterior is far below 95% because false positives are applied to a much larger group.
 > [!example] Diagnostic check {#ex:02-conditional-probability-diagnostic}
-> **Problem.** Explain how a solution can fail when handling independence versus disjointness.
+> **Problem.** A and B satisfy P(A)=0.4, P(B)=0.5, and P(A intersect B)=0.2. Test independence.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Compare P(A intersect B) with P(A)P(B), or compare P(A | B) with P(A).
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. P(A)P(B)=0.4*0.5=0.2.
+> 2. P(A | B)=0.2/0.5=0.4.
+> 3. Both checks agree with independence.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** A and B are independent.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** They are not disjoint because P(A intersect B)=0.2.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Identify the event after the vertical bar.
+2. Build a two-way table or probability tree when base rates appear.
+3. Use total probability for the evidence denominator.
+4. Test independence with products, not intuition.
+5. Interpret the result as a conditional statement.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common error is reversing conditionals: high P(positive | disease) does not imply high P(disease | positive).
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: the topic label narrows the search, but the model and
+assumptions choose the method. To the second: examples make the notation
+operational. To the third: assumptions decide whether the answer is about the
+stated problem at all.

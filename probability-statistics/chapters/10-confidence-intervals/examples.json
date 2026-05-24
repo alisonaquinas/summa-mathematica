@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:10-confidence-intervals-routine",
-    "problem": "Build a small example involving Confidence level.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "A sample of n=36 has mean 72 and sample standard deviation 12. Build an approximate 95% t interval using t*=2.03.",
+    "setup": "Use xbar +/- t* s/sqrt(n).",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "SE=12/sqrt(36)=2.",
+      "Margin=2.03*2=4.06.",
+      "Add and subtract from 72."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "The interval is (67.94, 76.06).",
+    "check": "Because sigma is unknown, the t reference is appropriate."
   },
   {
     "id": "ex:10-confidence-intervals-diagnostic",
-    "problem": "Explain how a solution can fail when handling margin of error.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "In a survey of 500 adults, 280 support a proposal. Find an approximate 95% CI using z*=1.96.",
+    "setup": "phat=280/500=0.56 and SE=sqrt(0.56*0.44/500).",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Compute SE approx 0.0222.",
+      "Margin=1.96*0.0222 approx 0.0435.",
+      "Add and subtract from 0.56."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "The interval is approximately (0.516, 0.604).",
+    "check": "Expected successes and failures are both large."
   }
 ]

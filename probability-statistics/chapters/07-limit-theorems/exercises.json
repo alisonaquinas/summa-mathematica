@@ -4,63 +4,68 @@
       "type": "routine",
       "anchor": "exr:07-limit-theorems-routine",
       "difficulty": "routine",
-      "originality_signature": "07-limit-theorems-routine-signature",
-      "solution_anchor": "sol:07-limit-theorems-routine"
+      "originality_signature": "07-limit-theorems-routine-clean-room",
+      "solution_anchor": "sol:07-limit-theorems-routine",
+      "problem": "For iid observations with sigma=20 and n=100, find SE(Xbar)."
     },
     {
       "type": "conceptual",
       "anchor": "exr:07-limit-theorems-conceptual",
       "difficulty": "medium",
-      "originality_signature": "07-limit-theorems-conceptual-signature",
-      "solution_anchor": "sol:07-limit-theorems-conceptual"
+      "originality_signature": "07-limit-theorems-conceptual-clean-room",
+      "solution_anchor": "sol:07-limit-theorems-conceptual",
+      "problem": "What does the law of large numbers not guarantee?"
     },
     {
       "type": "derivation",
       "anchor": "exr:07-limit-theorems-derivation",
       "difficulty": "medium",
-      "originality_signature": "07-limit-theorems-derivation-signature",
-      "solution_anchor": "sol:07-limit-theorems-derivation"
+      "originality_signature": "07-limit-theorems-derivation-clean-room",
+      "solution_anchor": "sol:07-limit-theorems-derivation",
+      "problem": "Standardize Xbar when E[X]=mu and Var(X)=sigma^2."
     },
     {
       "type": "synthesis",
       "anchor": "exr:07-limit-theorems-synthesis",
       "difficulty": "medium",
-      "originality_signature": "07-limit-theorems-synthesis-signature",
-      "solution_anchor": "sol:07-limit-theorems-synthesis"
+      "originality_signature": "07-limit-theorems-synthesis-clean-room",
+      "solution_anchor": "sol:07-limit-theorems-synthesis",
+      "problem": "Approximate P(Xbar<98) for n=36, mu=100, sigma=12."
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:07-limit-theorems-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "07-limit-theorems-error-diagnosis-signature",
-      "solution_anchor": "sol:07-limit-theorems-error-diagnosis"
+      "originality_signature": "07-limit-theorems-error-diagnosis-clean-room",
+      "solution_anchor": "sol:07-limit-theorems-error-diagnosis",
+      "problem": "A student applies the CLT to n=8 highly skewed heavy-tailed observations. What should be checked?"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:07-limit-theorems-routine",
       "exercise_anchor": "exr:07-limit-theorems-routine",
-      "solution": "For limit theorems, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "SE=20/sqrt(100)=2."
     },
     {
       "anchor": "sol:07-limit-theorems-conceptual",
       "exercise_anchor": "exr:07-limit-theorems-conceptual",
-      "solution": "For limit theorems, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "It does not guarantee that a small sample is close to the mean or that every sequence converges monotonically."
     },
     {
       "anchor": "sol:07-limit-theorems-derivation",
       "exercise_anchor": "exr:07-limit-theorems-derivation",
-      "solution": "For limit theorems, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "E[Xbar]=mu and Var(Xbar)=sigma^2/n, so use (Xbar-mu)/(sigma/sqrt(n))."
     },
     {
       "anchor": "sol:07-limit-theorems-synthesis",
       "exercise_anchor": "exr:07-limit-theorems-synthesis",
-      "solution": "For limit theorems, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "SE=12/6=2. z=(98-100)/2=-1. P(Z<-1) approx 0.159."
     },
     {
       "anchor": "sol:07-limit-theorems-error-diagnosis",
       "exercise_anchor": "exr:07-limit-theorems-error-diagnosis",
-      "solution": "For limit theorems, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The sample may be too small and finite variance may be doubtful. Use diagnostics, exact methods, transformations, or simulation."
     }
   ]
 }

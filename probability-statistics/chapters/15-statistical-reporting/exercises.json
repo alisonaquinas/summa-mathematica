@@ -4,63 +4,68 @@
       "type": "routine",
       "anchor": "exr:15-statistical-reporting-routine",
       "difficulty": "routine",
-      "originality_signature": "15-statistical-reporting-routine-signature",
-      "solution_anchor": "sol:15-statistical-reporting-routine"
+      "originality_signature": "15-statistical-reporting-routine-clean-room",
+      "solution_anchor": "sol:15-statistical-reporting-routine",
+      "problem": "Turn phat=0.62, n=400, 95% CI (0.57,0.67) into one reporting sentence."
     },
     {
       "type": "conceptual",
       "anchor": "exr:15-statistical-reporting-conceptual",
       "difficulty": "medium",
-      "originality_signature": "15-statistical-reporting-conceptual-signature",
-      "solution_anchor": "sol:15-statistical-reporting-conceptual"
+      "originality_signature": "15-statistical-reporting-conceptual-clean-room",
+      "solution_anchor": "sol:15-statistical-reporting-conceptual",
+      "problem": "Why include sample size with an interval?"
     },
     {
       "type": "derivation",
       "anchor": "exr:15-statistical-reporting-derivation",
       "difficulty": "medium",
-      "originality_signature": "15-statistical-reporting-derivation-signature",
-      "solution_anchor": "sol:15-statistical-reporting-derivation"
+      "originality_signature": "15-statistical-reporting-derivation-clean-room",
+      "solution_anchor": "sol:15-statistical-reporting-derivation",
+      "problem": "Identify the effect size in a two-mean report with means 18 and 15."
     },
     {
       "type": "synthesis",
       "anchor": "exr:15-statistical-reporting-synthesis",
       "difficulty": "medium",
-      "originality_signature": "15-statistical-reporting-synthesis-signature",
-      "solution_anchor": "sol:15-statistical-reporting-synthesis"
+      "originality_signature": "15-statistical-reporting-synthesis-clean-room",
+      "solution_anchor": "sol:15-statistical-reporting-synthesis",
+      "problem": "List four items needed in a regression report."
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:15-statistical-reporting-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "15-statistical-reporting-error-diagnosis-signature",
-      "solution_anchor": "sol:15-statistical-reporting-error-diagnosis"
+      "originality_signature": "15-statistical-reporting-error-diagnosis-clean-room",
+      "solution_anchor": "sol:15-statistical-reporting-error-diagnosis",
+      "problem": "A report says not significant, therefore no effect. Fix it."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:15-statistical-reporting-routine",
       "exercise_anchor": "exr:15-statistical-reporting-routine",
-      "solution": "For statistical reporting, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "In a sample of 400, the estimated proportion was 0.62, with a 95% confidence interval from 0.57 to 0.67, subject to the study design."
     },
     {
       "anchor": "sol:15-statistical-reporting-conceptual",
       "exercise_anchor": "exr:15-statistical-reporting-conceptual",
-      "solution": "For statistical reporting, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Sample size helps readers judge precision and design scale."
     },
     {
       "anchor": "sol:15-statistical-reporting-derivation",
       "exercise_anchor": "exr:15-statistical-reporting-derivation",
-      "solution": "For statistical reporting, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The raw effect size is the difference 3 units, interpreted in response-scale units."
     },
     {
       "anchor": "sol:15-statistical-reporting-synthesis",
       "exercise_anchor": "exr:15-statistical-reporting-synthesis",
-      "solution": "For statistical reporting, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Data source/design, fitted coefficients with SE or intervals, residual/model checks, and limitations including causal/extrapolation cautions."
     },
     {
       "anchor": "sol:15-statistical-reporting-error-diagnosis",
       "exercise_anchor": "exr:15-statistical-reporting-error-diagnosis",
-      "solution": "For statistical reporting, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "A nonsignificant result means insufficient evidence against the null at the chosen alpha; report the interval and plausible effect sizes."
     }
   ]
 }

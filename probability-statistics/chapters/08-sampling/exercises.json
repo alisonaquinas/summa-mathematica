@@ -4,63 +4,68 @@
       "type": "routine",
       "anchor": "exr:08-sampling-routine",
       "difficulty": "routine",
-      "originality_signature": "08-sampling-routine-signature",
-      "solution_anchor": "sol:08-sampling-routine"
+      "originality_signature": "08-sampling-routine-clean-room",
+      "solution_anchor": "sol:08-sampling-routine",
+      "problem": "A website poll receives 10,000 voluntary responses. Name two bias risks."
     },
     {
       "type": "conceptual",
       "anchor": "exr:08-sampling-conceptual",
       "difficulty": "medium",
-      "originality_signature": "08-sampling-conceptual-signature",
-      "solution_anchor": "sol:08-sampling-conceptual"
+      "originality_signature": "08-sampling-conceptual-clean-room",
+      "solution_anchor": "sol:08-sampling-conceptual",
+      "problem": "Which design feature is needed for causal claims: random sampling or random assignment?"
     },
     {
       "type": "derivation",
       "anchor": "exr:08-sampling-derivation",
       "difficulty": "medium",
-      "originality_signature": "08-sampling-derivation-signature",
-      "solution_anchor": "sol:08-sampling-derivation"
+      "originality_signature": "08-sampling-derivation-clean-room",
+      "solution_anchor": "sol:08-sampling-derivation",
+      "problem": "For x=84 successes in n=200, compute phat and its estimated SE."
     },
     {
       "type": "synthesis",
       "anchor": "exr:08-sampling-synthesis",
       "difficulty": "medium",
-      "originality_signature": "08-sampling-synthesis-signature",
-      "solution_anchor": "sol:08-sampling-synthesis"
+      "originality_signature": "08-sampling-synthesis-clean-room",
+      "solution_anchor": "sol:08-sampling-synthesis",
+      "problem": "Design a blocked experiment comparing two study apps at three schools."
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:08-sampling-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "08-sampling-error-diagnosis-signature",
-      "solution_anchor": "sol:08-sampling-error-diagnosis"
+      "originality_signature": "08-sampling-error-diagnosis-clean-room",
+      "solution_anchor": "sol:08-sampling-error-diagnosis",
+      "problem": "A report says random assignment makes the sample representative of all adults. Correct it."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:08-sampling-routine",
       "exercise_anchor": "exr:08-sampling-routine",
-      "solution": "For sampling, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Voluntary response bias and coverage bias. Respondents are self-selected site visitors."
     },
     {
       "anchor": "sol:08-sampling-conceptual",
       "exercise_anchor": "exr:08-sampling-conceptual",
-      "solution": "For sampling, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Random assignment is the key feature for causal treatment comparisons. Random sampling supports population generalization."
     },
     {
       "anchor": "sol:08-sampling-derivation",
       "exercise_anchor": "exr:08-sampling-derivation",
-      "solution": "For sampling, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "phat=0.42. SE=sqrt(0.42*0.58/200) approx 0.0349."
     },
     {
       "anchor": "sol:08-sampling-synthesis",
       "exercise_anchor": "exr:08-sampling-synthesis",
-      "solution": "For sampling, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Within each school, randomly assign consenting students to app A or B, measure the same outcome window, and combine within-school comparisons."
     },
     {
       "anchor": "sol:08-sampling-error-diagnosis",
       "exercise_anchor": "exr:08-sampling-error-diagnosis",
-      "solution": "For sampling, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Random assignment balances treatment groups inside the study. It does not make the enrolled sample representative of all adults."
     }
   ]
 }

@@ -1,26 +1,27 @@
 [
   {
     "id": "ex:12-regression-routine",
-    "problem": "Build a small example involving Scatterplots.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "For data (1,55),(2,60),(3,65),(4,75), fit the least-squares line.",
+    "setup": "xbar=2.5 and ybar=63.75.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "S_xx=5.",
+      "S_xy=32.5.",
+      "b1=32.5/5=6.5.",
+      "b0=63.75-6.5*2.5=47.5."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "The fitted line is yhat=47.5+6.5x.",
+    "check": "The slope means about 6.5 more quiz points per additional study hour in this dataset."
   },
   {
     "id": "ex:12-regression-diagnostic",
-    "problem": "Explain how a solution can fail when handling correlation.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Using the fitted line, predict at x=10 and explain the risk.",
+    "setup": "Observed x values range only from 1 to 4.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "The arithmetic prediction is 47.5+6.5*10=112.5.",
+      "This is outside the data range and beyond the quiz-score scale.",
+      "Label it extrapolation."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "The numerical extrapolation is 112.5, but it is not credible for a bounded quiz score.",
+    "check": "Least-squares arithmetic can be correct while the model use is wrong."
   }
 ]

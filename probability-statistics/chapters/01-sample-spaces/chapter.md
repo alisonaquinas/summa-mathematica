@@ -2,7 +2,7 @@
 title: Sample Spaces
 status: tested
 sources:
-  - probability-statistics-repo-derived §1
+  - probability-statistics-repo-derived section 1
 kg_deps:
   def:probability-statistics-sample-spaces: []
   thm:probability-statistics-sample-spaces-test:
@@ -16,103 +16,109 @@ exports:
 
 ## Question
 
-How should a learner use sample spaces without treating it as a memorized
-formula list?
+How should a learner use sample spaces to solve probability and
+statistics problems without reducing the topic to a formula label?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says that the chapter title already identifies the method.
+Another says that numerical examples are secondary to the rule. A third says
+that assumptions can be checked after the calculation.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Probability and statistics are model-dependent. A calculation teaches only when
+the random mechanism, assumptions, computation, and interpretation are visible.
 
 ## Main Answer
 
 > [!def] Probability Statistics Sample Spaces {#def:probability-statistics-sample-spaces}
-> In this chapter, probability statistics sample spaces means the structured object or method used to handle Experiments, outcome granularity, sample spaces, events.
+> A sample space is a set Omega of mutually exclusive outcomes detailed enough to answer the question. An event is a subset of Omega. A probability model assigns P(A) to events with P(Omega)=1, P(A)>=0, and additivity for disjoint events.
 
 > [!thm] Probability Statistics Sample Spaces Test {#thm:probability-statistics-sample-spaces-test}
-> A solution for sample spaces is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> A sample-space solution is complete when the outcome granularity is explicit, events are written as sets, the probability rule is justified, and the final probability still refers to the original experiment.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> The target fixes the object. The object fixes the legal formulas. The
+> computation gives a candidate answer, and the interpretation checks that the
+> answer still refers to the original random experiment, data design, or
+> parameter.
 
 The load-bearing ideas are:
 
-- Experiments
-- outcome granularity
+- experiments
+- outcomes
 - sample spaces
 - events
 - complements
-- unions/intersections
+- unions and intersections
 - probability axioms
 - equally likely versus modeled probabilities
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Probability starts before arithmetic. Rolling two dice can use ordered pairs (i,j), giving 36 equally likely outcomes. Using only the total gives 11 outcomes, but those totals are not equally likely.
 
-The recommended specification for this chapter is: Experiments, outcome granularity, sample spaces, events, complements, unions/intersections, probability axioms, and equally likely versus modeled probabilities..
-The material standard is: Defines a real sample space and named events; uses set notation correctly; states assumptions such as symmetry or replacement; includes at least one probability tree/table or event diagram exercise..
+Event algebra keeps language exact: A complement means not A, A union B means at least one occurs, and A intersect B means both occur.
 
-> [!example] Routine construction {#ex:01-sample-spaces-routine}
-> **Problem.** Build a small example involving Experiments.
+The addition rule subtracts the overlap that was counted twice. In a nonuniform model, add assigned probabilities rather than counting labels.
+
+Useful formulas and checks:
+
+- $P(A)=|A|/|Omega| for equally likely finite outcomes$
+- $P(A union B)=P(A)+P(B)-P(A intersect B)$
+- $P(A complement)=1-P(A)$
+
+A compact teaching table:
+
+| Event | Outcomes for two fair dice | Probability |
+| --- | --- | --- |
+| A: sum is 7 | (1,6),(2,5),(3,4),(4,3),(5,2),(6,1) | 6/36=1/6 |
+| B: first die is 4 | (4,1),...,(4,6) | 6/36=1/6 |
+| A intersect B | (4,3) | 1/36 |
+
+> [!example] Routine computation {#ex:01-sample-spaces-routine}
+> **Problem.** Two fair dice are rolled. Find the probability that the sum is 7 or the first die is 4.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Use Omega={(i,j): 1<=i<=6, 1<=j<=6}. Let A be sum 7 and B be first die 4.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. There are 36 ordered outcomes.
+> 2. |A|=6 and |B|=6.
+> 3. A intersect B={(4,3)}, so |A intersect B|=1.
+> 4. P(A union B)=(6+6-1)/36.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** P(A union B)=11/36.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
-
+> **Check.** The ordered-pair model avoids treating dice sums as equally likely.
 > [!example] Diagnostic check {#ex:01-sample-spaces-diagnostic}
-> **Problem.** Explain how a solution can fail when handling outcome granularity.
+> **Problem.** A box has 3 red, 2 blue, and 1 green ticket. Explain why the color sample space is valid but not equally likely.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** The color outcomes are {red, blue, green}, but the physical tickets induce probabilities 3/6, 2/6, and 1/6.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. Use color outcomes because the question asks about color.
+> 2. Assign probabilities by counting tickets mapped to each color.
+> 3. Compute P(not red)=P(blue)+P(green).
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** P(not red)=2/6+1/6=1/2.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Using 1/3 for each color silently changes the model.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Name the experiment and stop when one outcome is complete.
+2. Check whether outcomes are equally likely or merely listed.
+3. Translate words into event sets before computing.
+4. Use complement or addition rules only after events are defined.
+5. Report the answer in the language of the original event.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common error is choosing a coarse sample space and assigning equal probabilities. Repair it by returning to the physical randomizer or data-generating story.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: the topic label narrows the search, but the model and
+assumptions choose the method. To the second: examples make the notation
+operational. To the third: assumptions decide whether the answer is about the
+stated problem at all.

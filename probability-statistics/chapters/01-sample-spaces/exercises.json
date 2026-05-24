@@ -4,63 +4,68 @@
       "type": "routine",
       "anchor": "exr:01-sample-spaces-routine",
       "difficulty": "routine",
-      "originality_signature": "01-sample-spaces-routine-signature",
-      "solution_anchor": "sol:01-sample-spaces-routine"
+      "originality_signature": "01-sample-spaces-routine-clean-room",
+      "solution_anchor": "sol:01-sample-spaces-routine",
+      "problem": "A fair coin is tossed three times. Let A be exactly two heads and B be first toss heads. Find P(A), P(B), and P(A intersect B)."
     },
     {
       "type": "conceptual",
       "anchor": "exr:01-sample-spaces-conceptual",
       "difficulty": "medium",
-      "originality_signature": "01-sample-spaces-conceptual-signature",
-      "solution_anchor": "sol:01-sample-spaces-conceptual"
+      "originality_signature": "01-sample-spaces-conceptual-clean-room",
+      "solution_anchor": "sol:01-sample-spaces-conceptual",
+      "problem": "A spinner has sectors with angles 180, 90, 60, and 30 degrees. Why is the four-label sample space not equally likely?"
     },
     {
       "type": "derivation",
       "anchor": "exr:01-sample-spaces-derivation",
       "difficulty": "medium",
-      "originality_signature": "01-sample-spaces-derivation-signature",
-      "solution_anchor": "sol:01-sample-spaces-derivation"
+      "originality_signature": "01-sample-spaces-derivation-clean-room",
+      "solution_anchor": "sol:01-sample-spaces-derivation",
+      "problem": "Prove P(A complement)=1-P(A) from the axioms."
     },
     {
       "type": "synthesis",
       "anchor": "exr:01-sample-spaces-synthesis",
       "difficulty": "medium",
-      "originality_signature": "01-sample-spaces-synthesis-signature",
-      "solution_anchor": "sol:01-sample-spaces-synthesis"
+      "originality_signature": "01-sample-spaces-synthesis-clean-room",
+      "solution_anchor": "sol:01-sample-spaces-synthesis",
+      "problem": "A card is drawn from a standard deck. Find the probability it is a heart or a face card."
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:01-sample-spaces-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "01-sample-spaces-error-diagnosis-signature",
-      "solution_anchor": "sol:01-sample-spaces-error-diagnosis"
+      "originality_signature": "01-sample-spaces-error-diagnosis-clean-room",
+      "solution_anchor": "sol:01-sample-spaces-error-diagnosis",
+      "problem": "A student says two dice have 11 possible sums, so P(sum 7)=1/11. Identify and fix the error."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:01-sample-spaces-routine",
       "exercise_anchor": "exr:01-sample-spaces-routine",
-      "solution": "For sample spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Omega has 8 strings. A={HHT,HTH,THH}, B={HHH,HHT,HTH,HTT}, and A intersect B={HHT,HTH}. The probabilities are 3/8, 4/8, and 2/8."
     },
     {
       "anchor": "sol:01-sample-spaces-conceptual",
       "exercise_anchor": "exr:01-sample-spaces-conceptual",
-      "solution": "For sample spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The sectors have different angles. The probabilities are proportional to angle: 1/2, 1/4, 1/6, and 1/12."
     },
     {
       "anchor": "sol:01-sample-spaces-derivation",
       "exercise_anchor": "exr:01-sample-spaces-derivation",
-      "solution": "For sample spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "A and its complement are disjoint and their union is Omega. Additivity gives P(A)+P(A complement)=1."
     },
     {
       "anchor": "sol:01-sample-spaces-synthesis",
       "exercise_anchor": "exr:01-sample-spaces-synthesis",
-      "solution": "For sample spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "There are 13 hearts, 12 face cards, and 3 heart face cards. The probability is (13+12-3)/52=11/26."
     },
     {
       "anchor": "sol:01-sample-spaces-error-diagnosis",
       "exercise_anchor": "exr:01-sample-spaces-error-diagnosis",
-      "solution": "For sample spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The sums are not equally likely. In the ordered-pair sample space, six of 36 outcomes have sum 7, so the probability is 1/6."
     }
   ]
 }

@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:05-common-distributions-routine",
-    "problem": "Build a small example involving Bernoulli.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "A machine has independent defect probability 0.02 per item. In 50 items, find the probability of exactly 3 defects.",
+    "setup": "The count is binomial with n=50 and p=0.02.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Use P(X=3)=C(50,3)(0.02)^3(0.98)^47.",
+      "C(50,3)=19600.",
+      "Compute approximately 19600*0.000008*0.387."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "P(X=3) approx 0.0607.",
+    "check": "The model needs fixed n, independent trials, and constant p."
   },
   {
     "id": "ex:05-common-distributions-diagnostic",
-    "problem": "Explain how a solution can fail when handling binomial.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Calls arrive at rate 4 per hour. Under a Poisson model, find P(no calls in 30 minutes).",
+    "setup": "For half an hour, lambda=4*0.5=2.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Let X be the number of calls.",
+      "Use P(X=0)=e^(-2)2^0/0!.",
+      "Evaluate e^(-2)."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "P(X=0)=e^(-2) approx 0.135.",
+    "check": "Using lambda=4 would answer a one-hour question."
   }
 ]

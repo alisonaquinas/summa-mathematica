@@ -4,63 +4,68 @@
       "type": "routine",
       "anchor": "exr:04-expectation-and-variance-routine",
       "difficulty": "routine",
-      "originality_signature": "04-expectation-and-variance-routine-signature",
-      "solution_anchor": "sol:04-expectation-and-variance-routine"
+      "originality_signature": "04-expectation-and-variance-routine-clean-room",
+      "solution_anchor": "sol:04-expectation-and-variance-routine",
+      "problem": "For P(X=-1)=0.25, P(X=0)=0.50, P(X=3)=0.25, compute E[X]."
     },
     {
       "type": "conceptual",
       "anchor": "exr:04-expectation-and-variance-conceptual",
       "difficulty": "medium",
-      "originality_signature": "04-expectation-and-variance-conceptual-signature",
-      "solution_anchor": "sol:04-expectation-and-variance-conceptual"
+      "originality_signature": "04-expectation-and-variance-conceptual-clean-room",
+      "solution_anchor": "sol:04-expectation-and-variance-conceptual",
+      "problem": "Why can E[X] be a value X never takes?"
     },
     {
       "type": "derivation",
       "anchor": "exr:04-expectation-and-variance-derivation",
       "difficulty": "medium",
-      "originality_signature": "04-expectation-and-variance-derivation-signature",
-      "solution_anchor": "sol:04-expectation-and-variance-derivation"
+      "originality_signature": "04-expectation-and-variance-derivation-clean-room",
+      "solution_anchor": "sol:04-expectation-and-variance-derivation",
+      "problem": "Show Var(aX+b)=a^2 Var(X)."
     },
     {
       "type": "synthesis",
       "anchor": "exr:04-expectation-and-variance-synthesis",
       "difficulty": "medium",
-      "originality_signature": "04-expectation-and-variance-synthesis-signature",
-      "solution_anchor": "sol:04-expectation-and-variance-synthesis"
+      "originality_signature": "04-expectation-and-variance-synthesis-clean-room",
+      "solution_anchor": "sol:04-expectation-and-variance-synthesis",
+      "problem": "If X and Y have variances 4 and 9 and covariance -2, find Var(X+Y)."
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:04-expectation-and-variance-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "04-expectation-and-variance-error-diagnosis-signature",
-      "solution_anchor": "sol:04-expectation-and-variance-error-diagnosis"
+      "originality_signature": "04-expectation-and-variance-error-diagnosis-clean-room",
+      "solution_anchor": "sol:04-expectation-and-variance-error-diagnosis",
+      "problem": "A student computes E[X^2]-E[X] and calls it variance. Fix the formula."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:04-expectation-and-variance-routine",
       "exercise_anchor": "exr:04-expectation-and-variance-routine",
-      "solution": "For expectation and variance, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "E[X]=(-1)(0.25)+0+3(0.25)=0.5."
     },
     {
       "anchor": "sol:04-expectation-and-variance-conceptual",
       "exercise_anchor": "exr:04-expectation-and-variance-conceptual",
-      "solution": "For expectation and variance, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Expectation is a weighted average, not necessarily a possible outcome. A fair die has E[X]=3.5."
     },
     {
       "anchor": "sol:04-expectation-and-variance-derivation",
       "exercise_anchor": "exr:04-expectation-and-variance-derivation",
-      "solution": "For expectation and variance, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Var(aX+b)=E[(aX+b-aE[X]-b)^2]=a^2 E[(X-E[X])^2]."
     },
     {
       "anchor": "sol:04-expectation-and-variance-synthesis",
       "exercise_anchor": "exr:04-expectation-and-variance-synthesis",
-      "solution": "For expectation and variance, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Var(X+Y)=4+9+2(-2)=9."
     },
     {
       "anchor": "sol:04-expectation-and-variance-error-diagnosis",
       "exercise_anchor": "exr:04-expectation-and-variance-error-diagnosis",
-      "solution": "For expectation and variance, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Variance is E[X^2]-(E[X])^2. The mean must be squared."
     }
   ]
 }

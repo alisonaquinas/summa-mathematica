@@ -2,7 +2,7 @@
 title: Estimation
 status: tested
 sources:
-  - probability-statistics-repo-derived §9
+  - probability-statistics-repo-derived section 9
 kg_deps:
   def:probability-statistics-estimation: []
   thm:probability-statistics-estimation-test:
@@ -16,103 +16,110 @@ exports:
 
 ## Question
 
-How should a learner use estimation without treating it as a memorized
-formula list?
+How should a learner use estimation to solve probability and
+statistics problems without reducing the topic to a formula label?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says that the chapter title already identifies the method.
+Another says that numerical examples are secondary to the rule. A third says
+that assumptions can be checked after the calculation.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Probability and statistics are model-dependent. A calculation teaches only when
+the random mechanism, assumptions, computation, and interpretation are visible.
 
 ## Main Answer
 
 > [!def] Probability Statistics Estimation {#def:probability-statistics-estimation}
-> In this chapter, probability statistics estimation means the structured object or method used to handle Parameters versus statistics, point estimators, bias, variance.
+> Estimation uses a statistic computed from data to learn an unknown parameter. Quality is judged by bias, variance, mean squared error, likelihood behavior, and standard error.
 
 > [!thm] Probability Statistics Estimation Test {#thm:probability-statistics-estimation-test}
-> A solution for estimation is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> An estimation solution is complete when it states the parameter, defines the estimator, computes or approximates sampling behavior, and interprets uncertainty rather than only reporting a point estimate.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> The target fixes the object. The object fixes the legal formulas. The
+> computation gives a candidate answer, and the interpretation checks that the
+> answer still refers to the original random experiment, data design, or
+> parameter.
 
 The load-bearing ideas are:
 
-- Parameters versus statistics
-- point estimators
+- parameters
+- statistics
 - bias
 - variance
 - MSE
 - likelihood
-- MLE basics
+- MLE
 - standard error
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+A parameter is fixed inside the model; a statistic varies from sample to sample. For Bernoulli data, p is unknown while phat=X/n is the observed sample proportion.
 
-The recommended specification for this chapter is: Parameters versus statistics, point estimators, bias, variance, MSE, likelihood and MLE basics, and standard error..
-The material standard is: Names parameter and estimator; computes simple estimators for Bernoulli/binomial/Poisson/normal cases; writes likelihoods with parameter constraints; interprets bias and standard error..
+Bias is E[thetahat]-theta. Mean squared error is Var(thetahat)+Bias(thetahat)^2, so an unbiased estimator can still be noisy.
 
-> [!example] Routine construction {#ex:09-estimation-routine}
-> **Problem.** Build a small example involving Parameters versus statistics.
+Likelihood treats observed data as fixed and the parameter as variable. Maximum likelihood chooses the value that makes the observed data most probable.
+
+Useful formulas and checks:
+
+- $Bias(thetahat)=E[thetahat]-theta$
+- $MSE(thetahat)=Var(thetahat)+Bias(thetahat)^2$
+- $Bernoulli likelihood L(p)=p^x(1-p)^(n-x)$
+
+A compact teaching table:
+
+| Object | Bernoulli sample meaning |
+| --- | --- |
+| p | unknown parameter |
+| X | number of successes |
+| phat=X/n | estimator and observed estimate |
+| sqrt(phat(1-phat)/n) | estimated standard error |
+
+> [!example] Routine computation {#ex:09-estimation-routine}
+> **Problem.** In 40 Bernoulli trials, 14 successes are observed. Find the MLE of p and estimate its standard error.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** The likelihood is L(p)=p^14(1-p)^26.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. Maximize log L=14 log p+26 log(1-p).
+> 2. Set derivative 14/p-26/(1-p)=0.
+> 3. Solve p=14/40.
+> 4. Estimate SE with sqrt(phat(1-phat)/n).
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** phat=0.35 and SE approx sqrt(0.35*0.65/40)=0.075.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
-
+> **Check.** The estimate is the sample proportion; the SE describes sampling variation.
 > [!example] Diagnostic check {#ex:09-estimation-diagnostic}
-> **Problem.** Explain how a solution can fail when handling point estimators.
+> **Problem.** For iid data with variance sigma^2, compare Var(Xbar) with Var(X_1) as estimators of mu.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Both estimators are unbiased for mu, but their variances differ.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. E[Xbar]=mu and E[X_1]=mu.
+> 2. Var(Xbar)=sigma^2/n.
+> 3. Var(X_1)=sigma^2.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** The sample mean has lower variance by a factor of n.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Unbiasedness alone does not identify the better estimator.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Name the parameter and estimator.
+2. Separate estimator as random variable from observed estimate as number.
+3. Compute bias, variance, or MSE when possible.
+4. Set up likelihood from the sampling model.
+5. Attach a standard error or uncertainty measure.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common error is reporting a point estimate without saying what parameter it estimates or how variable the estimator is.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: the topic label narrows the search, but the model and
+assumptions choose the method. To the second: examples make the notation
+operational. To the third: assumptions decide whether the answer is about the
+stated problem at all.

@@ -2,7 +2,7 @@
 title: Expectation And Variance
 status: tested
 sources:
-  - probability-statistics-repo-derived §4
+  - probability-statistics-repo-derived section 4
 kg_deps:
   def:probability-statistics-expectation-and-variance: []
   thm:probability-statistics-expectation-and-variance-test:
@@ -16,103 +16,103 @@ exports:
 
 ## Question
 
-How should a learner use expectation and variance without treating it as a memorized
-formula list?
+How should a learner use expectation and variance to solve probability and
+statistics problems without reducing the topic to a formula label?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says that the chapter title already identifies the method.
+Another says that numerical examples are secondary to the rule. A third says
+that assumptions can be checked after the calculation.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Probability and statistics are model-dependent. A calculation teaches only when
+the random mechanism, assumptions, computation, and interpretation are visible.
 
 ## Main Answer
 
 > [!def] Probability Statistics Expectation And Variance {#def:probability-statistics-expectation-and-variance}
-> In this chapter, probability statistics expectation and variance means the structured object or method used to handle Expected value, variance, standard deviation, linearity.
+> Expectation is the probability-weighted long-run average. In the discrete case E[X]=sum_x x p(x). Variance is Var(X)=E[(X-mu)^2]=E[X^2]-mu^2.
 
 > [!thm] Probability Statistics Expectation And Variance Test {#thm:probability-statistics-expectation-and-variance-test}
-> A solution for expectation and variance is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> A moment calculation is complete when it states the distribution, computes E[X] and E[X^2] or a transformation expectation, and interprets units and spread.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> The target fixes the object. The object fixes the legal formulas. The
+> computation gives a candidate answer, and the interpretation checks that the
+> answer still refers to the original random experiment, data design, or
+> parameter.
 
 The load-bearing ideas are:
 
-- Expected value
+- expectation
 - variance
-- standard deviation
-- linearity
-- transformations
-- indicators
-- covariance/correlation
+- covariance
+- indicator variables
 - conditioning identities
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Linearity is the workhorse: E[aX+bY+c]=aE[X]+bE[Y]+c, without requiring independence.
 
-The recommended specification for this chapter is: Expected value, variance, standard deviation, linearity, transformations, indicators, covariance/correlation, and conditioning identities..
-The material standard is: Computes moments from distributions and joint distributions; distinguishes variance from expectation linearity; interprets units and scale; includes covariance/correlation examples and at least one indicator-variable use..
+Variance is different: Var(aX+b)=a^2 Var(X), and Var(X+Y)=Var(X)+Var(Y)+2 Cov(X,Y). Independence removes the covariance term.
 
-> [!example] Routine construction {#ex:04-expectation-and-variance-routine}
-> **Problem.** Build a small example involving Expected value.
+Indicators turn counting into expectation. If I_i marks whether event A_i occurs, then E[sum I_i]=sum P(A_i).
+
+Useful formulas and checks:
+
+- $E[X]=sum_x x p(x)$
+- $Var(X)=E[X^2]-E[X]^2$
+- $Cov(X,Y)=E[XY]-E[X]E[Y]$
+
+A compact teaching table:
+
+| x | 0 | 1 | 2 |
+| --- | --- | --- | --- |
+| P(X=x) | 0.2 | 0.5 | 0.3 |
+
+> [!example] Routine computation {#ex:04-expectation-and-variance-routine}
+> **Problem.** For P(X=0)=0.2, P(X=1)=0.5, P(X=2)=0.3, compute E[X] and Var(X).
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Use E[X]=sum x p(x) and Var(X)=E[X^2]-E[X]^2.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. E[X]=0*0.2+1*0.5+2*0.3=1.1.
+> 2. E[X^2]=0+1*0.5+4*0.3=1.7.
+> 3. Var(X)=1.7-1.1^2.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** E[X]=1.1 and Var(X)=0.49.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
-
+> **Check.** Variance is nonnegative and in squared units.
 > [!example] Diagnostic check {#ex:04-expectation-and-variance-diagnostic}
-> **Problem.** Explain how a solution can fail when handling variance.
+> **Problem.** In 20 trials with success probability 0.3, let N be the number of successes. Compute E[N] using indicators.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Write N=I_1+...+I_20 where E[I_i]=0.3.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. Apply linearity of expectation.
+> 2. E[N]=sum_i E[I_i]=20*0.3.
+> 3. Independence is not needed for this expectation.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** E[N]=6.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** This agrees with the binomial mean np.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Write the distribution or density first.
+2. Compute E[X] from the definition before using shortcuts.
+3. Use E[X^2]-E[X]^2 for variance when convenient.
+4. Use covariance for sums of dependent variables.
+5. Interpret mean as center and variance as spread, not as guaranteed values.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common error is assuming Var(X+Y)=Var(X)+Var(Y) without checking covariance or independence.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: the topic label narrows the search, but the model and
+assumptions choose the method. To the second: examples make the notation
+operational. To the third: assumptions decide whether the answer is about the
+stated problem at all.

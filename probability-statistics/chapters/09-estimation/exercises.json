@@ -4,63 +4,68 @@
       "type": "routine",
       "anchor": "exr:09-estimation-routine",
       "difficulty": "routine",
-      "originality_signature": "09-estimation-routine-signature",
-      "solution_anchor": "sol:09-estimation-routine"
+      "originality_signature": "09-estimation-routine-clean-room",
+      "solution_anchor": "sol:09-estimation-routine",
+      "problem": "In n=25 Bernoulli trials with x=9 successes, find phat."
     },
     {
       "type": "conceptual",
       "anchor": "exr:09-estimation-conceptual",
       "difficulty": "medium",
-      "originality_signature": "09-estimation-conceptual-signature",
-      "solution_anchor": "sol:09-estimation-conceptual"
+      "originality_signature": "09-estimation-conceptual-clean-room",
+      "solution_anchor": "sol:09-estimation-conceptual",
+      "problem": "Can a biased estimator ever be preferable?"
     },
     {
       "type": "derivation",
       "anchor": "exr:09-estimation-derivation",
       "difficulty": "medium",
-      "originality_signature": "09-estimation-derivation-signature",
-      "solution_anchor": "sol:09-estimation-derivation"
+      "originality_signature": "09-estimation-derivation-clean-room",
+      "solution_anchor": "sol:09-estimation-derivation",
+      "problem": "Differentiate x log p+(n-x)log(1-p) to get the Bernoulli MLE."
     },
     {
       "type": "synthesis",
       "anchor": "exr:09-estimation-synthesis",
       "difficulty": "medium",
-      "originality_signature": "09-estimation-synthesis-signature",
-      "solution_anchor": "sol:09-estimation-synthesis"
+      "originality_signature": "09-estimation-synthesis-clean-room",
+      "solution_anchor": "sol:09-estimation-synthesis",
+      "problem": "Estimators A and B have biases 0 and 1 and variances 9 and 3. Compare MSE."
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:09-estimation-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "09-estimation-error-diagnosis-signature",
-      "solution_anchor": "sol:09-estimation-error-diagnosis"
+      "originality_signature": "09-estimation-error-diagnosis-clean-room",
+      "solution_anchor": "sol:09-estimation-error-diagnosis",
+      "problem": "A student says the MLE is random after data are observed. Clarify."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:09-estimation-routine",
       "exercise_anchor": "exr:09-estimation-routine",
-      "solution": "For estimation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "phat=9/25=0.36."
     },
     {
       "anchor": "sol:09-estimation-conceptual",
       "exercise_anchor": "exr:09-estimation-conceptual",
-      "solution": "For estimation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Yes. If variance reduction is large enough, the biased estimator can have lower MSE."
     },
     {
       "anchor": "sol:09-estimation-derivation",
       "exercise_anchor": "exr:09-estimation-derivation",
-      "solution": "For estimation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The derivative is x/p-(n-x)/(1-p). Setting it to zero gives phat=x/n."
     },
     {
       "anchor": "sol:09-estimation-synthesis",
       "exercise_anchor": "exr:09-estimation-synthesis",
-      "solution": "For estimation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "MSE(A)=9. MSE(B)=3+1^2=4, so B has lower MSE."
     },
     {
       "anchor": "sol:09-estimation-error-diagnosis",
       "exercise_anchor": "exr:09-estimation-error-diagnosis",
-      "solution": "For estimation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The estimator is random before sampling. After observing data, the estimate is a fixed number."
     }
   ]
 }

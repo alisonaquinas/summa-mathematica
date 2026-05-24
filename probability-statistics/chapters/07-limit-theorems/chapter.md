@@ -2,7 +2,7 @@
 title: Limit Theorems
 status: tested
 sources:
-  - probability-statistics-repo-derived §7
+  - probability-statistics-repo-derived section 7
 kg_deps:
   def:probability-statistics-limit-theorems: []
   thm:probability-statistics-limit-theorems-test:
@@ -16,101 +16,105 @@ exports:
 
 ## Question
 
-How should a learner use limit theorems without treating it as a memorized
-formula list?
+How should a learner use limit theorems to solve probability and
+statistics problems without reducing the topic to a formula label?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says that the chapter title already identifies the method.
+Another says that numerical examples are secondary to the rule. A third says
+that assumptions can be checked after the calculation.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Probability and statistics are model-dependent. A calculation teaches only when
+the random mechanism, assumptions, computation, and interpretation are visible.
 
 ## Main Answer
 
 > [!def] Probability Statistics Limit Theorems {#def:probability-statistics-limit-theorems}
-> In this chapter, probability statistics limit theorems means the structured object or method used to handle LLN, CLT, sampling distributions, standard error.
+> Limit theorems describe statistics as sample size grows. The law of large numbers says averages stabilize near the mean; the central limit theorem says standardized sums or means are often approximately normal.
 
 > [!thm] Probability Statistics Limit Theorems Test {#thm:probability-statistics-limit-theorems-test}
-> A solution for limit theorems is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> A limit-theorem argument is complete when it states independence and moment hypotheses, identifies the statistic, computes center and standard error, and checks whether the approximation is responsible.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> The target fixes the object. The object fixes the legal formulas. The
+> computation gives a candidate answer, and the interpretation checks that the
+> answer still refers to the original random experiment, data design, or
+> parameter.
 
 The load-bearing ideas are:
 
-- LLN
-- CLT
+- law of large numbers
+- central limit theorem
 - sampling distributions
 - standard error
 - normal approximation
-- approximation limits
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+For iid observations with mean mu, the sample mean stabilizes near mu under law-of-large-numbers conditions. This justifies long-run stability, not exact equality in a small sample.
 
-The recommended specification for this chapter is: LLN, CLT, sampling distributions, standard error, normal approximation, and approximation limits..
-The material standard is: States what converges and in what sense at introductory level; connects LLN to long-run averages and Monte Carlo; connects CLT to sample means/proportions; includes assumptions and sample-size cautions..
+With finite variance sigma^2, (Xbar-mu)/(sigma/sqrt(n)) is approximately standard normal for large n. The denominator is the standard error of Xbar.
 
-> [!example] Routine construction {#ex:07-limit-theorems-routine}
-> **Problem.** Build a small example involving LLN.
+For binomial counts, mean np and variance np(1-p) support normal approximation when expected successes and failures are not tiny.
+
+Useful formulas and checks:
+
+- $SE(Xbar)=sigma/sqrt(n)$
+- $(Xbar-mu)/(sigma/sqrt(n)) approx N(0,1)$
+- $For X~Binomial(n,p), mean np and sd sqrt(np(1-p))$
+
+A compact teaching table:
+
+| Quantity | Binomial normal approximation |
+| --- | --- |
+| center | np |
+| standard deviation | sqrt(np(1-p)) |
+| continuity correction | use c+0.5 or c-0.5 at a count boundary |
+
+> [!example] Routine computation {#ex:07-limit-theorems-routine}
+> **Problem.** A population has mean 50 and standard deviation 12. For n=64 iid observations, approximate P(Xbar>53).
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Use the CLT for the sample mean. The standard error is 12/sqrt(64)=1.5.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. Standardize: z=(53-50)/1.5=2.
+> 2. P(Xbar>53) approx P(Z>2).
+> 3. Use P(Z>2) approx 0.0228.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** The approximate probability is 0.023.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
-
+> **Check.** This concerns the sampling distribution of the mean, not one observation.
 > [!example] Diagnostic check {#ex:07-limit-theorems-diagnostic}
-> **Problem.** Explain how a solution can fail when handling CLT.
+> **Problem.** Approximate P(X>=60) for X~Binomial(100,0.5).
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Use normal approximation with continuity correction: mean 50 and sd 5.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. Convert X>=60 to X>59.5.
+> 2. z=(59.5-50)/5=1.9.
+> 3. P(X>=60) approx P(Z>1.9).
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** The approximation is about 0.029.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Both np and n(1-p) equal 50, so the approximation is plausible.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. State iid or dependence assumptions.
+2. Identify whether the statistic is a sum, mean, or count.
+3. Compute mean and standard error.
+4. Standardize to a z-score when using CLT.
+5. Check finite-sample skew and boundary limitations.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common error is saying the raw data become normal. The CLT concerns sums or averages, not the population distribution itself.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: the topic label narrows the search, but the model and
+assumptions choose the method. To the second: examples make the notation
+operational. To the third: assumptions decide whether the answer is about the
+stated problem at all.

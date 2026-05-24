@@ -2,7 +2,7 @@
 title: Statistical Reporting
 status: tested
 sources:
-  - probability-statistics-repo-derived §15
+  - probability-statistics-repo-derived section 15
 kg_deps:
   def:probability-statistics-statistical-reporting: []
   thm:probability-statistics-statistical-reporting-test:
@@ -16,103 +16,111 @@ exports:
 
 ## Question
 
-How should a learner use statistical reporting without treating it as a memorized
-formula list?
+How should a learner use statistical reporting to solve probability and
+statistics problems without reducing the topic to a formula label?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says that the chapter title already identifies the method.
+Another says that numerical examples are secondary to the rule. A third says
+that assumptions can be checked after the calculation.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Probability and statistics are model-dependent. A calculation teaches only when
+the random mechanism, assumptions, computation, and interpretation are visible.
 
 ## Main Answer
 
 > [!def] Probability Statistics Statistical Reporting {#def:probability-statistics-statistical-reporting}
-> In this chapter, probability statistics statistical reporting means the structured object or method used to handle Reporting data source, design, assumptions, uncertainty.
+> Statistical reporting translates an analysis into claims that preserve design, model, uncertainty, effect size, assumptions, and limitations.
 
 > [!thm] Probability Statistics Statistical Reporting Test {#thm:probability-statistics-statistical-reporting-test}
-> A solution for statistical reporting is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> A statistical report is complete when it says where data came from, what was estimated or tested, how uncertainty was quantified, what assumptions were checked, and what claims are not justified.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> The target fixes the object. The object fixes the legal formulas. The
+> computation gives a candidate answer, and the interpretation checks that the
+> answer still refers to the original random experiment, data design, or
+> parameter.
 
 The load-bearing ideas are:
 
-- Reporting data source
+- data source
 - design
 - assumptions
 - uncertainty
-- effect sizes
+- effect size
 - intervals
 - p-values
 - plots
+- limitations
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+A report should start with data generation, not the p-value. Sampling, assignment, missingness, and measurement define what the analysis can mean.
 
-The recommended specification for this chapter is: Reporting data source, design, assumptions, uncertainty, effect sizes, intervals, p-values, plots, model limitations, and ethical/causal cautions..
-The material standard is: Produces a statistical report template; requires methods, assumptions, uncertainty, limitations, and visual evidence; rejects unsupported causal claims and overinterpretation of p-values..
+Numerical results need scale. Report estimates with units, intervals, and sample sizes. A tiny p-value for a trivial effect can be practically unimportant.
 
-> [!example] Routine construction {#ex:15-statistical-reporting-routine}
-> **Problem.** Build a small example involving Reporting data source.
+Plots are evidence, not decoration. Histograms, scatterplots, residual plots, and interval plots show shape, outliers, model fit, and uncertainty that a single summary hides.
+
+Useful formulas and checks:
+
+- $estimate +/- uncertainty statement$
+- $effect size = estimate in context-relevant units$
+- $p-value interpreted under H0 and model assumptions$
+
+A compact teaching table:
+
+| Report element | Example sentence |
+| --- | --- |
+| design | The 240 patients were randomly assigned within clinic. |
+| estimate | The treatment group mean was 4.2 points lower. |
+| uncertainty | 95% CI: 1.1 to 7.3 points lower. |
+| limitation | Follow-up lasted only eight weeks. |
+
+> [!example] Routine computation {#ex:15-statistical-reporting-routine}
+> **Problem.** Rewrite: p=0.01, so the program works. The randomized study of 120 students found a mean gain difference of 3.4 points with 95% CI (0.8,6.0).
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Include design, effect size, interval, and causal scope.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. Name the randomized comparison.
+> 2. Report the estimated effect in points.
+> 3. Report the confidence interval.
+> 4. State scope rather than proof.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** In this randomized study of 120 students, the program increased mean score by an estimated 3.4 points versus control (95% CI 0.8 to 6.0; p=0.01), within the study setting.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
-
+> **Check.** The rewrite reports magnitude and uncertainty, not only significance.
 > [!example] Diagnostic check {#ex:15-statistical-reporting-diagnostic}
-> **Problem.** Explain how a solution can fail when handling design.
+> **Problem.** A survey report omits response rate and sampling frame. Why does that matter?
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Generalization depends on who could be sampled and who responded.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. Missing frame prevents checking coverage.
+> 2. Missing response rate prevents judging nonresponse bias.
+> 3. Sample size alone cannot repair these omissions.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** The report should disclose frame, recruitment, response rate, weighting, and likely nonresponse direction before population claims.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** This is a reporting failure even if computations are correct.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. State question, data source, and design.
+2. Summarize variables and missingness.
+3. Report estimates with units and uncertainty.
+4. Include model checks or visual evidence.
+5. Separate statistical, practical, and causal claims.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common error is presenting p-values as final answers. Reports need effect sizes, intervals, assumptions, and limitations.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: the topic label narrows the search, but the model and
+assumptions choose the method. To the second: examples make the notation
+operational. To the third: assumptions decide whether the answer is about the
+stated problem at all.

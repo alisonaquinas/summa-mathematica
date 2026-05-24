@@ -2,7 +2,7 @@
 title: Probability Statistics Synthesis
 status: tested
 sources:
-  - probability-statistics-repo-derived §16
+  - probability-statistics-repo-derived section 16
 kg_deps:
   def:probability-statistics-probability-statistics-synthesis: []
   thm:probability-statistics-probability-statistics-synthesis-test:
@@ -16,103 +16,112 @@ exports:
 
 ## Question
 
-How should a learner use probability statistics synthesis without treating it as a memorized
-formula list?
+How should a learner use probability statistics synthesis to solve probability and
+statistics problems without reducing the topic to a formula label?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says that the chapter title already identifies the method.
+Another says that numerical examples are secondary to the rule. A third says
+that assumptions can be checked after the calculation.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Probability and statistics are model-dependent. A calculation teaches only when
+the random mechanism, assumptions, computation, and interpretation are visible.
 
 ## Main Answer
 
 > [!def] Probability Statistics Probability Statistics Synthesis {#def:probability-statistics-probability-statistics-synthesis}
-> In this chapter, probability statistics probability statistics synthesis means the structured object or method used to handle End-to-end workflow: model setup, distribution choice, data description, estimation.
+> A probability-statistics workflow connects a probability model, data design, estimator, uncertainty calculation, model check, and report into one coherent analysis.
 
 > [!thm] Probability Statistics Probability Statistics Synthesis Test {#thm:probability-statistics-probability-statistics-synthesis-test}
-> A solution for probability statistics synthesis is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> A synthesis solution is complete when each probability or statistical tool is justified by the previous modeling decision and the final claim includes assumptions, uncertainty, and limits.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> The target fixes the object. The object fixes the legal formulas. The
+> computation gives a candidate answer, and the interpretation checks that the
+> answer still refers to the original random experiment, data design, or
+> parameter.
 
 The load-bearing ideas are:
 
-- End-to-end workflow: model setup
+- model setup
 - distribution choice
-- data description
 - estimation
 - uncertainty
-- testing/model checking
-- reporting
+- testing
+- model checking
 - simulation
+- Bayesian alternative
+- reporting
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+An integrated analysis starts with the question. If the target is a population proportion, the model might be Bernoulli/binomial, the estimator is phat, and uncertainty uses SE, interval, test, simulation, or posterior.
 
-The recommended specification for this chapter is: End-to-end workflow: model setup, distribution choice, data description, estimation, uncertainty, testing/model checking, reporting, simulation, and Bayesian alternatives..
-The material standard is: Uses an integrated case study; traces assumptions from sample space through inference; includes model checking and reporting; requires exercises combining probability, estimation, intervals/tests, regression, or simulation..
+The workflow must keep design and model linked. A binomial formula assumes independent identical trials; clustering, nonresponse, or weights may require a different SE and a more cautious report.
 
-> [!example] Routine construction {#ex:16-probability-statistics-synthesis-routine}
-> **Problem.** Build a small example involving End-to-end workflow: model setup.
+Simulation and Bayesian updating are alternative ways to check or express uncertainty once the probability model is explicit.
+
+Useful formulas and checks:
+
+- $phat=x/n$
+- $SE(phat)=sqrt(phat(1-phat)/n)$
+- $Beta posterior after x successes in n trials: Beta(alpha+x,beta+n-x)$
+
+A compact teaching table:
+
+| Stage | Case-study choice |
+| --- | --- |
+| design | simple random sample of eligible voters |
+| model | Bernoulli support/opposition |
+| estimate | sample proportion |
+| uncertainty | confidence interval plus Bayesian sensitivity |
+| report | estimate, interval, design limits |
+
+> [!example] Routine computation {#ex:16-probability-statistics-synthesis-routine}
+> **Problem.** A random sample of 600 voters has 342 supporting a bond. Build a frequentist estimate, 95% CI, and one-sentence report.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Use a Bernoulli model for support with phat=342/600=0.57 and z*=1.96.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. SE=sqrt(0.57*0.43/600)=0.0202.
+> 2. Margin=1.96*0.0202=0.0396.
+> 3. CI=(0.530,0.610).
+> 4. Report design, estimate, and uncertainty.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** Estimated support is 57.0%, with approximate 95% CI 53.0% to 61.0%. If the sample was random, support appears above 50%.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
-
+> **Check.** The conclusion depends on sampling design, not only on n=600.
 > [!example] Diagnostic check {#ex:16-probability-statistics-synthesis-diagnostic}
-> **Problem.** Explain how a solution can fail when handling distribution choice.
+> **Problem.** Analyze the same data with a Beta(2,2) prior and compute posterior mean.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** For x=342 and n=600, posterior is Beta(344,260).
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. Update alpha: 2+342=344.
+> 2. Update beta: 2+258=260.
+> 3. Posterior mean=344/(344+260).
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** The posterior mean is 344/604 approx 0.570, nearly the same as phat.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Bayesian and frequentist summaries agree because the prior is weak and data are abundant.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Translate the question into a parameter or prediction target.
+2. Audit design before choosing formulas.
+3. Choose distribution and estimator.
+4. Compute uncertainty with analytic, simulation, or Bayesian tools.
+5. Check assumptions and write a limited, interpretable claim.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common error is chaining formulas without preserving assumptions. Each later step inherits design and model choices made earlier.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: the topic label narrows the search, but the model and
+assumptions choose the method. To the second: examples make the notation
+operational. To the third: assumptions decide whether the answer is about the
+stated problem at all.

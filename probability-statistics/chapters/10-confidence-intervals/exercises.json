@@ -4,63 +4,68 @@
       "type": "routine",
       "anchor": "exr:10-confidence-intervals-routine",
       "difficulty": "routine",
-      "originality_signature": "10-confidence-intervals-routine-signature",
-      "solution_anchor": "sol:10-confidence-intervals-routine"
+      "originality_signature": "10-confidence-intervals-routine-clean-room",
+      "solution_anchor": "sol:10-confidence-intervals-routine",
+      "problem": "For xbar=10, s=4, n=16, and t*=2.13, compute the interval."
     },
     {
       "type": "conceptual",
       "anchor": "exr:10-confidence-intervals-conceptual",
       "difficulty": "medium",
-      "originality_signature": "10-confidence-intervals-conceptual-signature",
-      "solution_anchor": "sol:10-confidence-intervals-conceptual"
+      "originality_signature": "10-confidence-intervals-conceptual-clean-room",
+      "solution_anchor": "sol:10-confidence-intervals-conceptual",
+      "problem": "What happens to margin of error when n quadruples, all else equal?"
     },
     {
       "type": "derivation",
       "anchor": "exr:10-confidence-intervals-derivation",
       "difficulty": "medium",
-      "originality_signature": "10-confidence-intervals-derivation-signature",
-      "solution_anchor": "sol:10-confidence-intervals-derivation"
+      "originality_signature": "10-confidence-intervals-derivation-clean-room",
+      "solution_anchor": "sol:10-confidence-intervals-derivation",
+      "problem": "Explain why the one-mean t interval uses s/sqrt(n)."
     },
     {
       "type": "synthesis",
       "anchor": "exr:10-confidence-intervals-synthesis",
       "difficulty": "medium",
-      "originality_signature": "10-confidence-intervals-synthesis-signature",
-      "solution_anchor": "sol:10-confidence-intervals-synthesis"
+      "originality_signature": "10-confidence-intervals-synthesis-clean-room",
+      "solution_anchor": "sol:10-confidence-intervals-synthesis",
+      "problem": "For x=45 successes in n=100, build an approximate 90% CI using z*=1.645."
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:10-confidence-intervals-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "10-confidence-intervals-error-diagnosis-signature",
-      "solution_anchor": "sol:10-confidence-intervals-error-diagnosis"
+      "originality_signature": "10-confidence-intervals-error-diagnosis-clean-room",
+      "solution_anchor": "sol:10-confidence-intervals-error-diagnosis",
+      "problem": "A student interprets a 95% CI as containing 95% of individual observations. Correct it."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:10-confidence-intervals-routine",
       "exercise_anchor": "exr:10-confidence-intervals-routine",
-      "solution": "For confidence intervals, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "SE=1. Margin=2.13. The interval is (7.87,12.13)."
     },
     {
       "anchor": "sol:10-confidence-intervals-conceptual",
       "exercise_anchor": "exr:10-confidence-intervals-conceptual",
-      "solution": "For confidence intervals, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "SE scales as 1/sqrt(n), so the margin of error is cut in half."
     },
     {
       "anchor": "sol:10-confidence-intervals-derivation",
       "exercise_anchor": "exr:10-confidence-intervals-derivation",
-      "solution": "For confidence intervals, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The sampling spread of Xbar is sigma/sqrt(n); s estimates unknown sigma."
     },
     {
       "anchor": "sol:10-confidence-intervals-synthesis",
       "exercise_anchor": "exr:10-confidence-intervals-synthesis",
-      "solution": "For confidence intervals, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "phat=0.45. SE=sqrt(0.45*0.55/100)=0.0497. Margin=0.0818. CI=(0.368,0.532)."
     },
     {
       "anchor": "sol:10-confidence-intervals-error-diagnosis",
       "exercise_anchor": "exr:10-confidence-intervals-error-diagnosis",
-      "solution": "For confidence intervals, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "A confidence interval estimates a parameter, not the range containing individual observations."
     }
   ]
 }

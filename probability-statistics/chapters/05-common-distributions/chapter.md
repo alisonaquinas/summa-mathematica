@@ -2,7 +2,7 @@
 title: Common Distributions
 status: tested
 sources:
-  - probability-statistics-repo-derived §5
+  - probability-statistics-repo-derived section 5
 kg_deps:
   def:probability-statistics-common-distributions: []
   thm:probability-statistics-common-distributions-test:
@@ -16,30 +16,32 @@ exports:
 
 ## Question
 
-How should a learner use common distributions without treating it as a memorized
-formula list?
+How should a learner use common distributions to solve probability and
+statistics problems without reducing the topic to a formula label?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says that the chapter title already identifies the method.
+Another says that numerical examples are secondary to the rule. A third says
+that assumptions can be checked after the calculation.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Probability and statistics are model-dependent. A calculation teaches only when
+the random mechanism, assumptions, computation, and interpretation are visible.
 
 ## Main Answer
 
 > [!def] Probability Statistics Common Distributions {#def:probability-statistics-common-distributions}
-> In this chapter, probability statistics common distributions means the structured object or method used to handle Bernoulli, binomial, geometric, Poisson.
+> A named distribution is a probability model with specified support, parameters, mass or density formula, and assumptions about the data-generating process.
 
 > [!thm] Probability Statistics Common Distributions Test {#thm:probability-statistics-common-distributions-test}
-> A solution for common distributions is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> A distribution choice is complete when it states support, parameters, formula, mean/variance when useful, and the modeling reason the family applies.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> The target fixes the object. The object fixes the legal formulas. The
+> computation gives a candidate answer, and the interpretation checks that the
+> answer still refers to the original random experiment, data design, or
+> parameter.
 
 The load-bearing ideas are:
 
@@ -50,69 +52,73 @@ The load-bearing ideas are:
 - uniform
 - exponential
 - normal
-- t/chi-square/F families as needed for inference
+- t chi-square and F
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Bernoulli(p) is one success/failure trial. Binomial(n,p) counts successes in n independent identical Bernoulli trials. Geometric(p) waits for the first success.
 
-The recommended specification for this chapter is: Bernoulli, binomial, geometric, Poisson, uniform, exponential, normal, and t/chi-square/F families as needed for inference; parameters and modeling assumptions..
-The material standard is: For each core family gives support, parameters, mean/variance, use case, and assumption check; includes distribution-selection exercises and plots or shape descriptions..
+Poisson(lambda) counts rare events in fixed exposure under a constant-rate model. Uniform, exponential, and normal distributions describe common continuous models.
 
-> [!example] Routine construction {#ex:05-common-distributions-routine}
-> **Problem.** Build a small example involving Bernoulli.
+The t, chi-square, and F families are sampling distributions used when estimating variance, testing means, or comparing regression and ANOVA variation.
+
+Useful formulas and checks:
+
+- $Binomial: P(X=k)=C(n,k)p^k(1-p)^(n-k)$
+- $Poisson: P(X=k)=e^(-lambda)lambda^k/k!$
+- $Exponential survival: P(X>t)=e^(-lambda t)$
+
+A compact teaching table:
+
+| Family | Support | Mean | Variance |
+| --- | --- | --- | --- |
+| Bernoulli(p) | 0,1 | p | p(1-p) |
+| Binomial(n,p) | 0,...,n | np | np(1-p) |
+| Poisson(lambda) | 0,1,... | lambda | lambda |
+| Exponential(lambda) | x>=0 | 1/lambda | 1/lambda^2 |
+
+> [!example] Routine computation {#ex:05-common-distributions-routine}
+> **Problem.** A machine has independent defect probability 0.02 per item. In 50 items, find the probability of exactly 3 defects.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** The count is binomial with n=50 and p=0.02.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. Use P(X=3)=C(50,3)(0.02)^3(0.98)^47.
+> 2. C(50,3)=19600.
+> 3. Compute approximately 19600*0.000008*0.387.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** P(X=3) approx 0.0607.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
-
+> **Check.** The model needs fixed n, independent trials, and constant p.
 > [!example] Diagnostic check {#ex:05-common-distributions-diagnostic}
-> **Problem.** Explain how a solution can fail when handling binomial.
+> **Problem.** Calls arrive at rate 4 per hour. Under a Poisson model, find P(no calls in 30 minutes).
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** For half an hour, lambda=4*0.5=2.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. Let X be the number of calls.
+> 2. Use P(X=0)=e^(-2)2^0/0!.
+> 3. Evaluate e^(-2).
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** P(X=0)=e^(-2) approx 0.135.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Using lambda=4 would answer a one-hour question.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Identify whether the variable counts, waits, measures, or standardizes.
+2. State the support and parameters.
+3. Check independence, fixed-trial, constant-rate, or normality assumptions.
+4. Apply the pmf/pdf/cdf formula.
+5. Connect mean and variance to the context.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common error is matching by vocabulary alone. A count is not binomial unless fixed n, independent trials, and constant p are plausible.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: the topic label narrows the search, but the model and
+assumptions choose the method. To the second: examples make the notation
+operational. To the third: assumptions decide whether the answer is about the
+stated problem at all.

@@ -4,63 +4,68 @@
       "type": "routine",
       "anchor": "exr:02-conditional-probability-routine",
       "difficulty": "routine",
-      "originality_signature": "02-conditional-probability-routine-signature",
-      "solution_anchor": "sol:02-conditional-probability-routine"
+      "originality_signature": "02-conditional-probability-routine-clean-room",
+      "solution_anchor": "sol:02-conditional-probability-routine",
+      "problem": "In a class, 18 students take chemistry, 12 take physics, and 7 take both. If a physics student is selected, what is P(chemistry | physics)?"
     },
     {
       "type": "conceptual",
       "anchor": "exr:02-conditional-probability-conceptual",
       "difficulty": "medium",
-      "originality_signature": "02-conditional-probability-conceptual-signature",
-      "solution_anchor": "sol:02-conditional-probability-conceptual"
+      "originality_signature": "02-conditional-probability-conceptual-clean-room",
+      "solution_anchor": "sol:02-conditional-probability-conceptual",
+      "problem": "Why does P(A | B)=P(B | A) usually fail?"
     },
     {
       "type": "derivation",
       "anchor": "exr:02-conditional-probability-derivation",
       "difficulty": "medium",
-      "originality_signature": "02-conditional-probability-derivation-signature",
-      "solution_anchor": "sol:02-conditional-probability-derivation"
+      "originality_signature": "02-conditional-probability-derivation-clean-room",
+      "solution_anchor": "sol:02-conditional-probability-derivation",
+      "problem": "Derive Bayes rule from conditional probability."
     },
     {
       "type": "synthesis",
       "anchor": "exr:02-conditional-probability-synthesis",
       "difficulty": "medium",
-      "originality_signature": "02-conditional-probability-synthesis-signature",
-      "solution_anchor": "sol:02-conditional-probability-synthesis"
+      "originality_signature": "02-conditional-probability-synthesis-clean-room",
+      "solution_anchor": "sol:02-conditional-probability-synthesis",
+      "problem": "Machines M1 and M2 make 70% and 30% of output. Defect rates are 2% and 6%. Given a defective item, find P(M2 | defective)."
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:02-conditional-probability-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "02-conditional-probability-error-diagnosis-signature",
-      "solution_anchor": "sol:02-conditional-probability-error-diagnosis"
+      "originality_signature": "02-conditional-probability-error-diagnosis-clean-room",
+      "solution_anchor": "sol:02-conditional-probability-error-diagnosis",
+      "problem": "A student says mutually exclusive events are independent because they do not overlap. Correct this."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:02-conditional-probability-routine",
       "exercise_anchor": "exr:02-conditional-probability-routine",
-      "solution": "For conditional probability, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The conditioning group is physics, size 12. Favorable is both, size 7. The probability is 7/12."
     },
     {
       "anchor": "sol:02-conditional-probability-conceptual",
       "exercise_anchor": "exr:02-conditional-probability-conceptual",
-      "solution": "For conditional probability, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The denominators differ: one divides by P(B), the other by P(A)."
     },
     {
       "anchor": "sol:02-conditional-probability-derivation",
       "exercise_anchor": "exr:02-conditional-probability-derivation",
-      "solution": "For conditional probability, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "P(A | B)=P(A intersect B)/P(B), and P(A intersect B)=P(B | A)P(A). Substitute to get P(A | B)=P(B | A)P(A)/P(B)."
     },
     {
       "anchor": "sol:02-conditional-probability-synthesis",
       "exercise_anchor": "exr:02-conditional-probability-synthesis",
-      "solution": "For conditional probability, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "P(defective)=0.02*0.70+0.06*0.30=0.032. The M2 defective branch is 0.018. Posterior is 0.018/0.032=0.5625."
     },
     {
       "anchor": "sol:02-conditional-probability-error-diagnosis",
       "exercise_anchor": "exr:02-conditional-probability-error-diagnosis",
-      "solution": "For conditional probability, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "If nonempty events are mutually exclusive, P(A intersect B)=0 but P(A)P(B)>0, so they are not independent."
     }
   ]
 }

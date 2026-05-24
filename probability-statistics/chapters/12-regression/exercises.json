@@ -4,63 +4,68 @@
       "type": "routine",
       "anchor": "exr:12-regression-routine",
       "difficulty": "routine",
-      "originality_signature": "12-regression-routine-signature",
-      "solution_anchor": "sol:12-regression-routine"
+      "originality_signature": "12-regression-routine-clean-room",
+      "solution_anchor": "sol:12-regression-routine",
+      "problem": "For yhat=3+2x, find predicted y at x=5 and residual if observed y=15."
     },
     {
       "type": "conceptual",
       "anchor": "exr:12-regression-conceptual",
       "difficulty": "medium",
-      "originality_signature": "12-regression-conceptual-signature",
-      "solution_anchor": "sol:12-regression-conceptual"
+      "originality_signature": "12-regression-conceptual-clean-room",
+      "solution_anchor": "sol:12-regression-conceptual",
+      "problem": "What does a positive slope mean?"
     },
     {
       "type": "derivation",
       "anchor": "exr:12-regression-derivation",
       "difficulty": "medium",
-      "originality_signature": "12-regression-derivation-signature",
-      "solution_anchor": "sol:12-regression-derivation"
+      "originality_signature": "12-regression-derivation-clean-room",
+      "solution_anchor": "sol:12-regression-derivation",
+      "problem": "Given S_xy=24 and S_xx=6, compute b1."
     },
     {
       "type": "synthesis",
       "anchor": "exr:12-regression-synthesis",
       "difficulty": "medium",
-      "originality_signature": "12-regression-synthesis-signature",
-      "solution_anchor": "sol:12-regression-synthesis"
+      "originality_signature": "12-regression-synthesis-clean-room",
+      "solution_anchor": "sol:12-regression-synthesis",
+      "problem": "Name two residual-plot patterns that challenge a linear model."
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:12-regression-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "12-regression-error-diagnosis-signature",
-      "solution_anchor": "sol:12-regression-error-diagnosis"
+      "originality_signature": "12-regression-error-diagnosis-clean-room",
+      "solution_anchor": "sol:12-regression-error-diagnosis",
+      "problem": "A study finds correlation between ice cream sales and drowning. Why is causal interpretation suspect?"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:12-regression-routine",
       "exercise_anchor": "exr:12-regression-routine",
-      "solution": "For regression, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Prediction is 13. Residual is 15-13=2."
     },
     {
       "anchor": "sol:12-regression-conceptual",
       "exercise_anchor": "exr:12-regression-conceptual",
-      "solution": "For regression, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The fitted mean response increases as x increases; units are response units per x unit."
     },
     {
       "anchor": "sol:12-regression-derivation",
       "exercise_anchor": "exr:12-regression-derivation",
-      "solution": "For regression, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "b1=24/6=4."
     },
     {
       "anchor": "sol:12-regression-synthesis",
       "exercise_anchor": "exr:12-regression-synthesis",
-      "solution": "For regression, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Curvature and fan-shaped spread; outliers or clusters can also challenge the model."
     },
     {
       "anchor": "sol:12-regression-error-diagnosis",
       "exercise_anchor": "exr:12-regression-error-diagnosis",
-      "solution": "For regression, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "A lurking variable such as temperature or season can affect both. Correlation alone does not establish causation."
     }
   ]
 }

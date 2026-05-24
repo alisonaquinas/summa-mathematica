@@ -2,22 +2,21 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on limit theorems.
+Teach limit theorems with definitions, formulas, computations, interpretation, and error diagnosis.
 
 ## Sequence
 
-- LLN
-- CLT
+- law of large numbers
+- central limit theorem
 - sampling distributions
 - standard error
 - normal approximation
-- approximation limits
-- worked routine example
-- diagnostic example
-- practice with verification
+- worked routine computation
+- diagnostic misconception check
+- routine, conceptual, derivation, synthesis, and error-diagnosis practice
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can state the model and assumptions before computing.
+- The learner can carry out a representative calculation.
+- The learner can interpret the result and reject a near-miss for a stated reason.

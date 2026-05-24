@@ -1,26 +1,28 @@
 [
   {
     "id": "ex:13-bayesian-updating-routine",
-    "problem": "Build a small example involving Prior.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Start with prior p~Beta(2,2). Observe 8 successes in 10 Bernoulli trials. Find the posterior and posterior mean.",
+    "setup": "Use beta-binomial conjugacy with alpha=2, beta=2, x=8, n=10.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "alpha_post=2+8=10.",
+      "beta_post=2+(10-8)=4.",
+      "The posterior is Beta(10,4).",
+      "Posterior mean=10/(10+4)."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "p | data ~ Beta(10,4), with posterior mean 0.714.",
+    "check": "The posterior mean is pulled below sample proportion 0.8 by the prior."
   },
   {
     "id": "ex:13-bayesian-updating-diagnostic",
-    "problem": "Explain how a solution can fail when handling likelihood.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "A medical prior has P(D)=0.01 and likelihoods P(+|D)=0.95, P(+|not D)=0.05. Compute posterior odds.",
+    "setup": "Posterior odds equal prior odds times likelihood ratio.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Prior odds are 0.01/0.99.",
+      "Likelihood ratio is 0.95/0.05=19.",
+      "Posterior odds are 19/99.",
+      "Convert to probability: (19/99)/(1+19/99)."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "P(D | +)=19/118 approx 0.161.",
+    "check": "Base rates enter through the prior odds."
   }
 ]

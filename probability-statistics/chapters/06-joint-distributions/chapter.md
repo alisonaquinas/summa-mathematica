@@ -2,7 +2,7 @@
 title: Joint Distributions
 status: tested
 sources:
-  - probability-statistics-repo-derived §6
+  - probability-statistics-repo-derived section 6
 kg_deps:
   def:probability-statistics-joint-distributions: []
   thm:probability-statistics-joint-distributions-test:
@@ -16,102 +16,106 @@ exports:
 
 ## Question
 
-How should a learner use joint distributions without treating it as a memorized
-formula list?
+How should a learner use joint distributions to solve probability and
+statistics problems without reducing the topic to a formula label?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says that the chapter title already identifies the method.
+Another says that numerical examples are secondary to the rule. A third says
+that assumptions can be checked after the calculation.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Probability and statistics are model-dependent. A calculation teaches only when
+the random mechanism, assumptions, computation, and interpretation are visible.
 
 ## Main Answer
 
 > [!def] Probability Statistics Joint Distributions {#def:probability-statistics-joint-distributions}
-> In this chapter, probability statistics joint distributions means the structured object or method used to handle Joint, marginal, conditional distributions, independence of random variables.
+> A joint distribution assigns probability to pairs or vectors of random variables. Marginals sum or integrate out other variables; conditionals divide the joint law by the relevant marginal.
 
 > [!thm] Probability Statistics Joint Distributions Test {#thm:probability-statistics-joint-distributions-test}
-> A solution for joint distributions is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> A joint-distribution solution is complete when it starts from the joint law, derives marginals or conditionals from it, and tests independence by factorization.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> The target fixes the object. The object fixes the legal formulas. The
+> computation gives a candidate answer, and the interpretation checks that the
+> answer still refers to the original random experiment, data design, or
+> parameter.
 
 The load-bearing ideas are:
 
-- Joint
-- marginal
-- conditional distributions
-- independence of random variables
+- joint distribution
+- marginal distribution
+- conditional distribution
+- independence
 - covariance
 - transformations
-- sums/convolutions at intro level
+- convolution
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Joint laws preserve dependence information that marginals lose. Two variables can have the same marginal distributions but be equal, opposite, or independent.
 
-The recommended specification for this chapter is: Joint, marginal, and conditional distributions; independence of random variables; covariance; transformations; sums/convolutions at intro level..
-The material standard is: Derives marginals/conditionals from a joint table or density; checks independence; computes covariance; includes at least one transformation or sum example with support handled correctly..
+For discrete variables, p_X(x)=sum_y p(x,y) and p_{Y|X}(y|x)=p(x,y)/p_X(x). Continuous versions replace sums with integrals.
 
-> [!example] Routine construction {#ex:06-joint-distributions-routine}
-> **Problem.** Build a small example involving Joint.
+For independent discrete X and Y, convolution gives P(X+Y=s)=sum_x P(X=x)P(Y=s-x).
+
+Useful formulas and checks:
+
+- $p_X(x)=sum_y p_{X,Y}(x,y)$
+- $p_{Y|X}(y|x)=p_{X,Y}(x,y)/p_X(x)$
+- $Cov(X,Y)=E[XY]-E[X]E[Y]$
+
+A compact teaching table:
+
+| p(x,y) | y=0 | y=1 |
+| --- | --- | --- |
+| x=0 | 0.20 | 0.30 |
+| x=1 | 0.10 | 0.40 |
+
+> [!example] Routine computation {#ex:06-joint-distributions-routine}
+> **Problem.** Using the joint table, find P(Y=1 | X=0) and test independence.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Compute marginals from row and column sums.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. P(X=0)=0.20+0.30=0.50.
+> 2. P(Y=1 | X=0)=0.30/0.50=0.60.
+> 3. P(Y=1)=0.30+0.40=0.70.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** P(Y=1 | X=0)=0.60; the variables are dependent.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
-
+> **Check.** The joint entry 0.30 is not P(X=0)P(Y=1)=0.35.
 > [!example] Diagnostic check {#ex:06-joint-distributions-diagnostic}
-> **Problem.** Explain how a solution can fail when handling marginal.
+> **Problem.** Let X and Y be independent fair dice. Find P(X+Y=5) by convolution.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Sum over x with y=5-x also in 1,...,6.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. Valid pairs are (1,4),(2,3),(3,2),(4,1).
+> 2. Each pair has probability 1/36.
+> 3. Add the four probabilities.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** P(X+Y=5)=4/36=1/9.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Convolution counts ordered pairs because X and Y are separate dice.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Write the joint table, density, or support region.
+2. Find marginals by summing or integrating.
+3. Find conditionals by dividing by the marginal.
+4. Test independence by factorization.
+5. Use the joint law for covariance and transformations.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common error is using marginals as if they determine dependence. They do not.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: the topic label narrows the search, but the model and
+assumptions choose the method. To the second: examples make the notation
+operational. To the third: assumptions decide whether the answer is about the
+stated problem at all.

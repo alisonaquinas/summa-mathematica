@@ -4,63 +4,68 @@
       "type": "routine",
       "anchor": "exr:13-bayesian-updating-routine",
       "difficulty": "routine",
-      "originality_signature": "13-bayesian-updating-routine-signature",
-      "solution_anchor": "sol:13-bayesian-updating-routine"
+      "originality_signature": "13-bayesian-updating-routine-clean-room",
+      "solution_anchor": "sol:13-bayesian-updating-routine",
+      "problem": "With prior Beta(1,1) and data x=6 successes in n=8, find the posterior."
     },
     {
       "type": "conceptual",
       "anchor": "exr:13-bayesian-updating-conceptual",
       "difficulty": "medium",
-      "originality_signature": "13-bayesian-updating-conceptual-signature",
-      "solution_anchor": "sol:13-bayesian-updating-conceptual"
+      "originality_signature": "13-bayesian-updating-conceptual-clean-room",
+      "solution_anchor": "sol:13-bayesian-updating-conceptual",
+      "problem": "How does a credible interval differ from a confidence interval?"
     },
     {
       "type": "derivation",
       "anchor": "exr:13-bayesian-updating-derivation",
       "difficulty": "medium",
-      "originality_signature": "13-bayesian-updating-derivation-signature",
-      "solution_anchor": "sol:13-bayesian-updating-derivation"
+      "originality_signature": "13-bayesian-updating-derivation-clean-room",
+      "solution_anchor": "sol:13-bayesian-updating-derivation",
+      "problem": "Show the beta-binomial update exponents."
     },
     {
       "type": "synthesis",
       "anchor": "exr:13-bayesian-updating-synthesis",
       "difficulty": "medium",
-      "originality_signature": "13-bayesian-updating-synthesis-signature",
-      "solution_anchor": "sol:13-bayesian-updating-synthesis"
+      "originality_signature": "13-bayesian-updating-synthesis-clean-room",
+      "solution_anchor": "sol:13-bayesian-updating-synthesis",
+      "problem": "For posterior Beta(7,3), find the posterior predictive probability of success."
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:13-bayesian-updating-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "13-bayesian-updating-error-diagnosis-signature",
-      "solution_anchor": "sol:13-bayesian-updating-error-diagnosis"
+      "originality_signature": "13-bayesian-updating-error-diagnosis-clean-room",
+      "solution_anchor": "sol:13-bayesian-updating-error-diagnosis",
+      "problem": "A student says Bayesian updating ignores data because it uses a prior. Correct this."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:13-bayesian-updating-routine",
       "exercise_anchor": "exr:13-bayesian-updating-routine",
-      "solution": "For bayesian updating, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Posterior is Beta(7,3)."
     },
     {
       "anchor": "sol:13-bayesian-updating-conceptual",
       "exercise_anchor": "exr:13-bayesian-updating-conceptual",
-      "solution": "For bayesian updating, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "A credible interval gives posterior probability for the parameter under the Bayesian model; a confidence interval has long-run coverage."
     },
     {
       "anchor": "sol:13-bayesian-updating-derivation",
       "exercise_anchor": "exr:13-bayesian-updating-derivation",
-      "solution": "For bayesian updating, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Likelihood contributes p^x(1-p)^(n-x). The Beta prior contributes p^(alpha-1)(1-p)^(beta-1), so the posterior is Beta(alpha+x,beta+n-x)."
     },
     {
       "anchor": "sol:13-bayesian-updating-synthesis",
       "exercise_anchor": "exr:13-bayesian-updating-synthesis",
-      "solution": "For bayesian updating, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The predictive success probability is 7/(7+3)=0.7."
     },
     {
       "anchor": "sol:13-bayesian-updating-error-diagnosis",
       "exercise_anchor": "exr:13-bayesian-updating-error-diagnosis",
-      "solution": "For bayesian updating, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The posterior uses both prior and data. With abundant informative data, a weak prior is often dominated by the likelihood."
     }
   ]
 }

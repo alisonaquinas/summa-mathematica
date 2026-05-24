@@ -1,26 +1,27 @@
 [
   {
     "id": "ex:02-conditional-probability-routine",
-    "problem": "Build a small example involving Conditional probability.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "A disease affects 1% of a population. A test has sensitivity 95% and false-positive rate 5%. Find P(disease | positive).",
+    "setup": "Let D be disease and + be positive. Use the partition D and not D.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "P(+ and D)=0.95*0.01=0.0095.",
+      "P(+ and not D)=0.05*0.99=0.0495.",
+      "P(+)=0.0095+0.0495=0.059.",
+      "Divide the disease-positive branch by all positives."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "P(D | +)=0.0095/0.059 approx 0.161.",
+    "check": "The posterior is far below 95% because false positives are applied to a much larger group."
   },
   {
     "id": "ex:02-conditional-probability-diagnostic",
-    "problem": "Explain how a solution can fail when handling independence versus disjointness.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "A and B satisfy P(A)=0.4, P(B)=0.5, and P(A intersect B)=0.2. Test independence.",
+    "setup": "Compare P(A intersect B) with P(A)P(B), or compare P(A | B) with P(A).",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "P(A)P(B)=0.4*0.5=0.2.",
+      "P(A | B)=0.2/0.5=0.4.",
+      "Both checks agree with independence."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "A and B are independent.",
+    "check": "They are not disjoint because P(A intersect B)=0.2."
   }
 ]

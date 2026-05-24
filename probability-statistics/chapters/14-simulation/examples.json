@@ -1,26 +1,27 @@
 [
   {
     "id": "ex:14-simulation-routine",
-    "problem": "Build a small example involving Random simulation.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Estimate P(sum of two fair dice is 7) by simulation. If m=10000 gives phat=0.168, estimate MCSE.",
+    "setup": "Generate two independent integers 1 to 6 and record Y=1 if the sum is 7.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "The estimate is the average of 0/1 indicators.",
+      "For indicators, estimate variance by phat(1-phat).",
+      "MCSE=sqrt(0.168*0.832/10000)."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "MCSE approx 0.0037.",
+    "check": "The exact value 1/6 is inside ordinary Monte Carlo variation."
   },
   {
     "id": "ex:14-simulation-diagnostic",
-    "problem": "Explain how a solution can fail when handling Monte Carlo estimation.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Describe a bootstrap SE for the median of data 4, 5, 8, 10, 20.",
+    "setup": "Resample five values with replacement, compute each median, and repeat many times.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Set a seed for reproducibility.",
+      "Generate B bootstrap samples of size 5.",
+      "Compute the median for each sample.",
+      "Use the standard deviation of bootstrap medians as the SE."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "The result is a bootstrap-estimated SE for the sample median.",
+    "check": "Bootstrap addresses sampling variability, not bad sampling design."
   }
 ]

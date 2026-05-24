@@ -2,7 +2,7 @@
 title: Regression
 status: tested
 sources:
-  - probability-statistics-repo-derived §12
+  - probability-statistics-repo-derived section 12
 kg_deps:
   def:probability-statistics-regression: []
   thm:probability-statistics-regression-test:
@@ -16,103 +16,107 @@ exports:
 
 ## Question
 
-How should a learner use regression without treating it as a memorized
-formula list?
+How should a learner use regression to solve probability and
+statistics problems without reducing the topic to a formula label?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says that the chapter title already identifies the method.
+Another says that numerical examples are secondary to the rule. A third says
+that assumptions can be checked after the calculation.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Probability and statistics are model-dependent. A calculation teaches only when
+the random mechanism, assumptions, computation, and interpretation are visible.
 
 ## Main Answer
 
 > [!def] Probability Statistics Regression {#def:probability-statistics-regression}
-> In this chapter, probability statistics regression means the structured object or method used to handle Scatterplots, correlation, simple linear regression, least squares.
+> Simple linear regression models a response Y as beta_0+beta_1 x plus random error. Least squares chooses the line that minimizes squared residuals.
 
 > [!thm] Probability Statistics Regression Test {#thm:probability-statistics-regression-test}
-> A solution for regression is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> A regression solution is complete when it inspects the data, fits the line, interprets slope and intercept, examines residuals, and limits prediction to a defensible range.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> The target fixes the object. The object fixes the legal formulas. The
+> computation gives a candidate answer, and the interpretation checks that the
+> answer still refers to the original random experiment, data design, or
+> parameter.
 
 The load-bearing ideas are:
 
-- Scatterplots
+- scatterplots
 - correlation
-- simple linear regression
 - least squares
-- slope/intercept
+- slope
+- intercept
 - residuals
 - prediction
-- interpolation/extrapolation
+- assumptions
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Correlation r measures linear association on a unitless scale. Regression estimates a conditional mean relationship and keeps units: slope is predicted change in Y per unit X.
 
-The recommended specification for this chapter is: Scatterplots, correlation, simple linear regression, least squares, slope/intercept, residuals, prediction, interpolation/extrapolation, and assumptions..
-The material standard is: Fits and interprets a regression line; explains correlation versus causation; checks residual patterns; distinguishes prediction from explanation; includes scatterplot/residual-plot evidence..
+For simple regression, b_1=S_xy/S_xx and b_0=ybar-b_1 xbar. The residual is e_i=y_i-yhat_i.
 
-> [!example] Routine construction {#ex:12-regression-routine}
-> **Problem.** Build a small example involving Scatterplots.
+Residuals reveal curvature, outliers, changing spread, and model failures. Regression is not causation without design or strong assumptions.
+
+Useful formulas and checks:
+
+- $b_1=sum (x_i-xbar)(y_i-ybar) / sum (x_i-xbar)^2$
+- $b_0=ybar-b_1 xbar$
+- $residual e_i=y_i-yhat_i$
+
+A compact teaching table:
+
+| x hours studied | 1 | 2 | 3 | 4 |
+| --- | --- | --- | --- | --- |
+| y quiz score | 55 | 60 | 65 | 75 |
+
+> [!example] Routine computation {#ex:12-regression-routine}
+> **Problem.** For data (1,55),(2,60),(3,65),(4,75), fit the least-squares line.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** xbar=2.5 and ybar=63.75.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. S_xx=5.
+> 2. S_xy=32.5.
+> 3. b1=32.5/5=6.5.
+> 4. b0=63.75-6.5*2.5=47.5.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** The fitted line is yhat=47.5+6.5x.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
-
+> **Check.** The slope means about 6.5 more quiz points per additional study hour in this dataset.
 > [!example] Diagnostic check {#ex:12-regression-diagnostic}
-> **Problem.** Explain how a solution can fail when handling correlation.
+> **Problem.** Using the fitted line, predict at x=10 and explain the risk.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Observed x values range only from 1 to 4.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. The arithmetic prediction is 47.5+6.5*10=112.5.
+> 2. This is outside the data range and beyond the quiz-score scale.
+> 3. Label it extrapolation.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** The numerical extrapolation is 112.5, but it is not credible for a bounded quiz score.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Least-squares arithmetic can be correct while the model use is wrong.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Plot or inspect paired data.
+2. Compute or read slope and intercept.
+3. Interpret coefficients with units.
+4. Examine residuals for pattern, spread, and outliers.
+5. Avoid causal or extrapolated claims unless design supports them.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common error is treating a fitted line as causal proof. Association needs design and confounding checks before causal language.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: the topic label narrows the search, but the model and
+assumptions choose the method. To the second: examples make the notation
+operational. To the third: assumptions decide whether the answer is about the
+stated problem at all.

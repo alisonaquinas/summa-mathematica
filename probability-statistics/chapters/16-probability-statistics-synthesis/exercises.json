@@ -4,63 +4,68 @@
       "type": "routine",
       "anchor": "exr:16-probability-statistics-synthesis-routine",
       "difficulty": "routine",
-      "originality_signature": "16-probability-statistics-synthesis-routine-signature",
-      "solution_anchor": "sol:16-probability-statistics-synthesis-routine"
+      "originality_signature": "16-probability-statistics-synthesis-routine-clean-room",
+      "solution_anchor": "sol:16-probability-statistics-synthesis-routine",
+      "problem": "For x=88 successes in n=160, compute phat and SE."
     },
     {
       "type": "conceptual",
       "anchor": "exr:16-probability-statistics-synthesis-conceptual",
       "difficulty": "medium",
-      "originality_signature": "16-probability-statistics-synthesis-conceptual-signature",
-      "solution_anchor": "sol:16-probability-statistics-synthesis-conceptual"
+      "originality_signature": "16-probability-statistics-synthesis-conceptual-clean-room",
+      "solution_anchor": "sol:16-probability-statistics-synthesis-conceptual",
+      "problem": "Why should sampling design be checked before a confidence interval?"
     },
     {
       "type": "derivation",
       "anchor": "exr:16-probability-statistics-synthesis-derivation",
       "difficulty": "medium",
-      "originality_signature": "16-probability-statistics-synthesis-derivation-signature",
-      "solution_anchor": "sol:16-probability-statistics-synthesis-derivation"
+      "originality_signature": "16-probability-statistics-synthesis-derivation-clean-room",
+      "solution_anchor": "sol:16-probability-statistics-synthesis-derivation",
+      "problem": "With prior Beta(1,1), derive posterior after x successes in n Bernoulli trials."
     },
     {
       "type": "synthesis",
       "anchor": "exr:16-probability-statistics-synthesis-synthesis",
       "difficulty": "medium",
-      "originality_signature": "16-probability-statistics-synthesis-synthesis-signature",
-      "solution_anchor": "sol:16-probability-statistics-synthesis-synthesis"
+      "originality_signature": "16-probability-statistics-synthesis-synthesis-clean-room",
+      "solution_anchor": "sol:16-probability-statistics-synthesis-synthesis",
+      "problem": "Plan a full analysis for comparing two app conversion rates."
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:16-probability-statistics-synthesis-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "16-probability-statistics-synthesis-error-diagnosis-signature",
-      "solution_anchor": "sol:16-probability-statistics-synthesis-error-diagnosis"
+      "originality_signature": "16-probability-statistics-synthesis-error-diagnosis-clean-room",
+      "solution_anchor": "sol:16-probability-statistics-synthesis-error-diagnosis",
+      "problem": "A report combines a convenience sample, binomial CI, and causal language. Identify three problems."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:16-probability-statistics-synthesis-routine",
       "exercise_anchor": "exr:16-probability-statistics-synthesis-routine",
-      "solution": "For probability statistics synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "phat=0.55. SE=sqrt(0.55*0.45/160) approx 0.0393."
     },
     {
       "anchor": "sol:16-probability-statistics-synthesis-conceptual",
       "exercise_anchor": "exr:16-probability-statistics-synthesis-conceptual",
-      "solution": "For probability statistics synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The interval formula describes random sampling variability under a design/model; bias from bad design is not captured by usual SE."
     },
     {
       "anchor": "sol:16-probability-statistics-synthesis-derivation",
       "exercise_anchor": "exr:16-probability-statistics-synthesis-derivation",
-      "solution": "For probability statistics synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Posterior is Beta(1+x,1+n-x)."
     },
     {
       "anchor": "sol:16-probability-statistics-synthesis-synthesis",
       "exercise_anchor": "exr:16-probability-statistics-synthesis-synthesis",
-      "solution": "For probability statistics synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Define conversion parameters, audit assignment/sampling, estimate two proportions and their difference, compute interval/test or Bayesian posterior, check practical size, and report limitations."
     },
     {
       "anchor": "sol:16-probability-statistics-synthesis-error-diagnosis",
       "exercise_anchor": "exr:16-probability-statistics-synthesis-error-diagnosis",
-      "solution": "For probability statistics synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Convenience sampling threatens generalization, ordinary binomial SE misses design bias, and causal language requires assignment/design support."
     }
   ]
 }

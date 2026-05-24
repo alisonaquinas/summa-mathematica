@@ -1,26 +1,27 @@
 [
   {
     "id": "ex:09-estimation-routine",
-    "problem": "Build a small example involving Parameters versus statistics.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "In 40 Bernoulli trials, 14 successes are observed. Find the MLE of p and estimate its standard error.",
+    "setup": "The likelihood is L(p)=p^14(1-p)^26.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Maximize log L=14 log p+26 log(1-p).",
+      "Set derivative 14/p-26/(1-p)=0.",
+      "Solve p=14/40.",
+      "Estimate SE with sqrt(phat(1-phat)/n)."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "phat=0.35 and SE approx sqrt(0.35*0.65/40)=0.075.",
+    "check": "The estimate is the sample proportion; the SE describes sampling variation."
   },
   {
     "id": "ex:09-estimation-diagnostic",
-    "problem": "Explain how a solution can fail when handling point estimators.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "For iid data with variance sigma^2, compare Var(Xbar) with Var(X_1) as estimators of mu.",
+    "setup": "Both estimators are unbiased for mu, but their variances differ.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "E[Xbar]=mu and E[X_1]=mu.",
+      "Var(Xbar)=sigma^2/n.",
+      "Var(X_1)=sigma^2."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "The sample mean has lower variance by a factor of n.",
+    "check": "Unbiasedness alone does not identify the better estimator."
   }
 ]

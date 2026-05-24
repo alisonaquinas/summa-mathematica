@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:08-sampling-routine",
-    "problem": "Build a small example involving Populations.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "A city wants voter opinions but samples only people at a downtown train station from 8 to 10 a.m. Identify the target, frame, and main bias.",
+    "setup": "The target is all eligible city voters. The frame is morning train-station commuters at one location.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Compare target and frame.",
+      "List excluded groups such as drivers, night workers, and noncommuters.",
+      "Ask whether exclusions relate to voter opinion."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "The design has coverage and time-of-day bias; it cannot support a clean citywide estimate without redesign or justified weighting.",
+    "check": "A larger station sample reduces random error but not coverage bias."
   },
   {
     "id": "ex:08-sampling-diagnostic",
-    "problem": "Explain how a solution can fail when handling samples.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "A clinic compares patients who chose a new therapy with those who declined it. Can it claim the therapy caused faster recovery?",
+    "setup": "Treatment was self-selected, not randomly assigned.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Identify confounders such as severity, income, motivation, and access.",
+      "Separate association from causation.",
+      "Suggest random assignment or careful adjustment."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "The study may show association, but a causal claim is not warranted from self-selection alone.",
+    "check": "The flaw is design-based, not a missing p-value."
   }
 ]

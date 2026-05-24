@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:07-limit-theorems-routine",
-    "problem": "Build a small example involving LLN.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "A population has mean 50 and standard deviation 12. For n=64 iid observations, approximate P(Xbar>53).",
+    "setup": "Use the CLT for the sample mean. The standard error is 12/sqrt(64)=1.5.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Standardize: z=(53-50)/1.5=2.",
+      "P(Xbar>53) approx P(Z>2).",
+      "Use P(Z>2) approx 0.0228."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "The approximate probability is 0.023.",
+    "check": "This concerns the sampling distribution of the mean, not one observation."
   },
   {
     "id": "ex:07-limit-theorems-diagnostic",
-    "problem": "Explain how a solution can fail when handling CLT.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Approximate P(X>=60) for X~Binomial(100,0.5).",
+    "setup": "Use normal approximation with continuity correction: mean 50 and sd 5.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Convert X>=60 to X>59.5.",
+      "z=(59.5-50)/5=1.9.",
+      "P(X>=60) approx P(Z>1.9)."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "The approximation is about 0.029.",
+    "check": "Both np and n(1-p) equal 50, so the approximation is plausible."
   }
 ]

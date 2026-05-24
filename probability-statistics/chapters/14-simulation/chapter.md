@@ -2,7 +2,7 @@
 title: Simulation
 status: tested
 sources:
-  - probability-statistics-repo-derived §14
+  - probability-statistics-repo-derived section 14
 kg_deps:
   def:probability-statistics-simulation: []
   thm:probability-statistics-simulation-test:
@@ -16,101 +16,109 @@ exports:
 
 ## Question
 
-How should a learner use simulation without treating it as a memorized
-formula list?
+How should a learner use simulation to solve probability and
+statistics problems without reducing the topic to a formula label?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says that the chapter title already identifies the method.
+Another says that numerical examples are secondary to the rule. A third says
+that assumptions can be checked after the calculation.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Probability and statistics are model-dependent. A calculation teaches only when
+the random mechanism, assumptions, computation, and interpretation are visible.
 
 ## Main Answer
 
 > [!def] Probability Statistics Simulation {#def:probability-statistics-simulation}
-> In this chapter, probability statistics simulation means the structured object or method used to handle Random simulation, Monte Carlo estimation, simulation error, reproducibility.
+> Simulation approximates probabilities, expectations, sampling distributions, or posterior summaries by repeated random generation from a specified model or resampling scheme.
 
 > [!thm] Probability Statistics Simulation Test {#thm:probability-statistics-simulation-test}
-> A solution for simulation is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> A simulation solution is complete when it states the generator, seed policy, statistic, number of replications, uncertainty estimate, and a check against theory or diagnostics when available.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> The target fixes the object. The object fixes the legal formulas. The
+> computation gives a candidate answer, and the interpretation checks that the
+> answer still refers to the original random experiment, data design, or
+> parameter.
 
 The load-bearing ideas are:
 
-- Random simulation
-- Monte Carlo estimation
-- simulation error
-- reproducibility
-- bootstrap/resampling basics
-- computational checks of probabilities or estimators
+- random generation
+- Monte Carlo
+- seed
+- replications
+- Monte Carlo standard error
+- bootstrap
+- computational checks
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Monte Carlo estimates an expectation by an average of simulated values. If Y_1,...,Y_m are outputs, the estimate is Ybar and its Monte Carlo standard error is s_Y/sqrt(m).
 
-The recommended specification for this chapter is: Random simulation, Monte Carlo estimation, simulation error, reproducibility, bootstrap/resampling basics, and computational checks of probabilities or estimators..
-The material standard is: Specifies random generator, repetitions, statistic tracked, seed/reproducibility, and error estimate; connects accuracy to LLN/CLT; includes one probability simulation and one estimator/bootstrap workflow..
+Simulation randomness is not a substitute for model specification. Say what is generated: Bernoulli trials, normal errors, bootstrap samples, posterior draws, or stochastic-process paths.
 
-> [!example] Routine construction {#ex:14-simulation-routine}
-> **Problem.** Build a small example involving Random simulation.
+The bootstrap approximates a sampling distribution by resampling with replacement from observed data and recomputing the statistic. It inherits design defects of the original sample.
+
+Useful formulas and checks:
+
+- $Monte Carlo estimate = (1/m) sum_j Y_j$
+- $MCSE = s_Y/sqrt(m)$
+- $bootstrap sample: draw n observations with replacement from observed data$
+
+A compact teaching table:
+
+| Step | Monte Carlo probability estimate |
+| --- | --- |
+| 1 | choose model and seed |
+| 2 | simulate m independent trials |
+| 3 | record event indicator |
+| 4 | report mean indicator and MCSE |
+
+> [!example] Routine computation {#ex:14-simulation-routine}
+> **Problem.** Estimate P(sum of two fair dice is 7) by simulation. If m=10000 gives phat=0.168, estimate MCSE.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Generate two independent integers 1 to 6 and record Y=1 if the sum is 7.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. The estimate is the average of 0/1 indicators.
+> 2. For indicators, estimate variance by phat(1-phat).
+> 3. MCSE=sqrt(0.168*0.832/10000).
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** MCSE approx 0.0037.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
-
+> **Check.** The exact value 1/6 is inside ordinary Monte Carlo variation.
 > [!example] Diagnostic check {#ex:14-simulation-diagnostic}
-> **Problem.** Explain how a solution can fail when handling Monte Carlo estimation.
+> **Problem.** Describe a bootstrap SE for the median of data 4, 5, 8, 10, 20.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Resample five values with replacement, compute each median, and repeat many times.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. Set a seed for reproducibility.
+> 2. Generate B bootstrap samples of size 5.
+> 3. Compute the median for each sample.
+> 4. Use the standard deviation of bootstrap medians as the SE.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** The result is a bootstrap-estimated SE for the sample median.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Bootstrap addresses sampling variability, not bad sampling design.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Define target probability, expectation, or statistic.
+2. Specify random generator or resampling rule.
+3. Choose replications and seed policy.
+4. Compute estimate and MCSE or bootstrap spread.
+5. Compare with analytic checks or sensitivity runs.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common error is reporting a simulated number without Monte Carlo error. More digits do not mean more accuracy.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: the topic label narrows the search, but the model and
+assumptions choose the method. To the second: examples make the notation
+operational. To the third: assumptions decide whether the answer is about the
+stated problem at all.

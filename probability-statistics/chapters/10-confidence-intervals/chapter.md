@@ -2,7 +2,7 @@
 title: Confidence Intervals
 status: tested
 sources:
-  - probability-statistics-repo-derived §10
+  - probability-statistics-repo-derived section 10
 kg_deps:
   def:probability-statistics-confidence-intervals: []
   thm:probability-statistics-confidence-intervals-test:
@@ -16,102 +16,106 @@ exports:
 
 ## Question
 
-How should a learner use confidence intervals without treating it as a memorized
-formula list?
+How should a learner use confidence intervals to solve probability and
+statistics problems without reducing the topic to a formula label?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says that the chapter title already identifies the method.
+Another says that numerical examples are secondary to the rule. A third says
+that assumptions can be checked after the calculation.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Probability and statistics are model-dependent. A calculation teaches only when
+the random mechanism, assumptions, computation, and interpretation are visible.
 
 ## Main Answer
 
 > [!def] Probability Statistics Confidence Intervals {#def:probability-statistics-confidence-intervals}
-> In this chapter, probability statistics confidence intervals means the structured object or method used to handle Confidence level, margin of error, standard error, intervals for means/proportions.
+> A confidence interval is produced by a repeated-sampling procedure designed to cover a fixed parameter at a stated long-run rate.
 
 > [!thm] Probability Statistics Confidence Intervals Test {#thm:probability-statistics-confidence-intervals-test}
-> A solution for confidence intervals is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> A confidence-interval solution is complete when it selects the procedure from design and model, computes estimate plus/minus critical value times standard error, checks assumptions, and interprets confidence as procedure reliability.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> The target fixes the object. The object fixes the legal formulas. The
+> computation gives a candidate answer, and the interpretation checks that the
+> answer still refers to the original random experiment, data design, or
+> parameter.
 
 The load-bearing ideas are:
 
-- Confidence level
+- confidence level
 - margin of error
 - standard error
-- intervals for means/proportions
-- t versus normal cases
+- mean intervals
+- proportion intervals
+- t versus normal
 - assumptions
-- interpretation
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+The common pattern is estimate plus/minus critical value times SE. The critical value comes from a reference distribution; the SE comes from the estimator sampling distribution.
 
-The recommended specification for this chapter is: Confidence level, margin of error, standard error, intervals for means/proportions, t versus normal cases, assumptions, and interpretation..
-The material standard is: Provides formulas with conditions; chooses interval by data structure; interprets confidence correctly; includes one-sample and two-sample/proportion examples with assumption checks..
+Use z procedures for proportions and known-sigma mean models when conditions justify them. Use t procedures for means when sigma is unknown and the sample is reasonably normal or large.
 
-> [!example] Routine construction {#ex:10-confidence-intervals-routine}
-> **Problem.** Build a small example involving Confidence level.
+After data are observed, the parameter is not random in frequentist inference. A 95% confidence statement describes long-run coverage of the method.
+
+Useful formulas and checks:
+
+- $mean CI with unknown sigma: xbar +/- t* s/sqrt(n)$
+- $proportion CI: phat +/- z* sqrt(phat(1-phat)/n)$
+- $margin of error = critical value * SE$
+
+A compact teaching table:
+
+| Situation | Estimate | Standard error | Reference |
+| --- | --- | --- | --- |
+| one mean, sigma unknown | xbar | s/sqrt(n) | t(df=n-1) |
+| one proportion | phat | sqrt(phat(1-phat)/n) | normal approx |
+
+> [!example] Routine computation {#ex:10-confidence-intervals-routine}
+> **Problem.** A sample of n=36 has mean 72 and sample standard deviation 12. Build an approximate 95% t interval using t*=2.03.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Use xbar +/- t* s/sqrt(n).
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. SE=12/sqrt(36)=2.
+> 2. Margin=2.03*2=4.06.
+> 3. Add and subtract from 72.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** The interval is (67.94, 76.06).
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
-
+> **Check.** Because sigma is unknown, the t reference is appropriate.
 > [!example] Diagnostic check {#ex:10-confidence-intervals-diagnostic}
-> **Problem.** Explain how a solution can fail when handling margin of error.
+> **Problem.** In a survey of 500 adults, 280 support a proposal. Find an approximate 95% CI using z*=1.96.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** phat=280/500=0.56 and SE=sqrt(0.56*0.44/500).
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. Compute SE approx 0.0222.
+> 2. Margin=1.96*0.0222 approx 0.0435.
+> 3. Add and subtract from 0.56.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** The interval is approximately (0.516, 0.604).
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Expected successes and failures are both large.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Identify the parameter.
+2. Choose z, t, or another interval from model and design.
+3. Compute estimate, SE, and critical value.
+4. Check independence, sample size, normality, and design assumptions.
+5. Interpret as a property of the procedure.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common error is saying there is a 95% probability the fixed parameter lies in this particular interval. That is credible-interval language, not confidence-interval language.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: the topic label narrows the search, but the model and
+assumptions choose the method. To the second: examples make the notation
+operational. To the third: assumptions decide whether the answer is about the
+stated problem at all.

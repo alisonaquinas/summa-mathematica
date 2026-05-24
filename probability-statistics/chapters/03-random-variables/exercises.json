@@ -4,63 +4,68 @@
       "type": "routine",
       "anchor": "exr:03-random-variables-routine",
       "difficulty": "routine",
-      "originality_signature": "03-random-variables-routine-signature",
-      "solution_anchor": "sol:03-random-variables-routine"
+      "originality_signature": "03-random-variables-routine-clean-room",
+      "solution_anchor": "sol:03-random-variables-routine",
+      "problem": "Roll one fair die and set X=1 if the roll is even and X=0 otherwise. Give the pmf."
     },
     {
       "type": "conceptual",
       "anchor": "exr:03-random-variables-conceptual",
       "difficulty": "medium",
-      "originality_signature": "03-random-variables-conceptual-signature",
-      "solution_anchor": "sol:03-random-variables-conceptual"
+      "originality_signature": "03-random-variables-conceptual-clean-room",
+      "solution_anchor": "sol:03-random-variables-conceptual",
+      "problem": "Why can a continuous random variable have f(2)>1 without violating probability rules?"
     },
     {
       "type": "derivation",
       "anchor": "exr:03-random-variables-derivation",
       "difficulty": "medium",
-      "originality_signature": "03-random-variables-derivation-signature",
-      "solution_anchor": "sol:03-random-variables-derivation"
+      "originality_signature": "03-random-variables-derivation-clean-room",
+      "solution_anchor": "sol:03-random-variables-derivation",
+      "problem": "If F(x)=x^2 on 0<=x<=1, find the density."
     },
     {
       "type": "synthesis",
       "anchor": "exr:03-random-variables-synthesis",
       "difficulty": "medium",
-      "originality_signature": "03-random-variables-synthesis-signature",
-      "solution_anchor": "sol:03-random-variables-synthesis"
+      "originality_signature": "03-random-variables-synthesis-clean-room",
+      "solution_anchor": "sol:03-random-variables-synthesis",
+      "problem": "For density f(x)=1/4 on 0<=x<=4, find P(1<=X<=3) and F(2)."
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:03-random-variables-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "03-random-variables-error-diagnosis-signature",
-      "solution_anchor": "sol:03-random-variables-error-diagnosis"
+      "originality_signature": "03-random-variables-error-diagnosis-clean-room",
+      "solution_anchor": "sol:03-random-variables-error-diagnosis",
+      "problem": "A student integrates a pmf table. What should they do instead?"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:03-random-variables-routine",
       "exercise_anchor": "exr:03-random-variables-routine",
-      "solution": "For random variables, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "P(X=1)=3/6=1/2 and P(X=0)=3/6=1/2."
     },
     {
       "anchor": "sol:03-random-variables-conceptual",
       "exercise_anchor": "exr:03-random-variables-conceptual",
-      "solution": "For random variables, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "A density is not a probability. Only areas under the density over intervals must be between 0 and 1."
     },
     {
       "anchor": "sol:03-random-variables-derivation",
       "exercise_anchor": "exr:03-random-variables-derivation",
-      "solution": "For random variables, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Differentiate the cdf: f(x)=2x on [0,1], and 0 outside."
     },
     {
       "anchor": "sol:03-random-variables-synthesis",
       "exercise_anchor": "exr:03-random-variables-synthesis",
-      "solution": "For random variables, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The interval probability is 2*(1/4)=1/2. Also F(2)=2/4=1/2."
     },
     {
       "anchor": "sol:03-random-variables-error-diagnosis",
       "exercise_anchor": "exr:03-random-variables-error-diagnosis",
-      "solution": "For random variables, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "For a discrete pmf, add the probabilities at listed support values."
     }
   ]
 }

@@ -55,15 +55,13 @@ because the operations are different, but the verification pattern is the same.
 > A **group** is a pair $(G,\ast)$ consisting of a set $G$ and a binary
 > operation $\ast:G\times G\to G$ such that:
 >
-> 1. **Associativity:** $(a\ast b)\ast c=a\ast(b\ast c)$ for all
+> 1. **Closure:** $a\ast b\in G$ for all $a,b\in G$.
+> 2. **Associativity:** $(a\ast b)\ast c=a\ast(b\ast c)$ for all
 >    $a,b,c\in G$.
-> 2. **Identity:** there is an element $e\in G$ with
+> 3. **Identity:** there is an element $e\in G$ with
 >    $e\ast a=a=a\ast e$ for every $a\in G$.
-> 3. **Inverses:** for every $a\in G$ there is an element $a^{-1}\in G$
+> 4. **Inverses:** for every $a\in G$ there is an element $a^{-1}\in G$
 >    with $a\ast a^{-1}=e=a^{-1}\ast a$.
->
-> Closure is included in the phrase "binary operation on $G$": the product of
-> two elements of $G$ must again lie in $G$.
 
 This definition is standard in the undergraduate and graduate abstract-algebra
 sources mapped for this book [cite: judson-aata ch.3]

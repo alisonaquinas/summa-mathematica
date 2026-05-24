@@ -167,13 +167,32 @@ topics:
   - 08-polynomial-rings#ex:finite-field-factorization
 - id: topic-modules
   source: abstract-algebra-repo-derived
-  source_note: Repo-derived source records the teaching intent for Modules.
+  source_note: Repo-derived clean-room source remains the drafting spine. Real-source verification maps module axioms, modules versus vector spaces, submodules, quotient modules, homomorphisms, free modules, exact sequences, tensor products, and the PID structure theorem hypothesis to Dummit-Foote Part III Ch. 10-12, with vector-space pacing cross-checked against Judson Ch. 20 and Pinter Ch. 28. The chapter now includes original examples over Z, Q, Q[x], and Z[x], exactness checks, tensor-product computations, and PID-hypothesis error diagnosis.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
+  - 09-modules#def:left-module
+  - 09-modules#def:module-examples
+  - 09-modules#def:submodule
+  - 09-modules#thm:submodule-criterion
+  - 09-modules#def:quotient-module
+  - 09-modules#def:module-homomorphism
+  - 09-modules#thm:kernel-image-submodules
+  - 09-modules#thm:first-isomorphism-theorem-modules
+  - 09-modules#def:free-module-basis
+  - 09-modules#def:exact-sequence
+  - 09-modules#def:tensor-product-intro
+  - 09-modules#thm:pid-structure-theorem-hypothesis
   - 09-modules#def:abstract-algebra-modules
   - 09-modules#thm:abstract-algebra-modules-test
+  - 09-modules#ex:z-module-abelian-group
+  - 09-modules#ex:vector-space-as-module
+  - 09-modules#ex:ideal-as-module
+  - 09-modules#ex:quotient-z-module
+  - 09-modules#ex:module-hom-z-to-z6
+  - 09-modules#ex:short-exact-z-four
+  - 09-modules#ex:tensor-z-two-z-three
 - id: topic-fields
   source: abstract-algebra-repo-derived
   source_note: Repo-derived source records the teaching intent for Fields.

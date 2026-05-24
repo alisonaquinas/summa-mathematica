@@ -2,18 +2,120 @@
   "chapter": "09-modules",
   "definitions": [
     {
+      "id": "def:left-module",
+      "deps": [
+        "06-rings#def:ring-with-identity"
+      ]
+    },
+    {
+      "id": "def:module-examples",
+      "deps": [
+        "def:left-module"
+      ]
+    },
+    {
+      "id": "def:submodule",
+      "deps": [
+        "def:left-module"
+      ]
+    },
+    {
+      "id": "def:quotient-module",
+      "deps": [
+        "thm:submodule-criterion"
+      ]
+    },
+    {
+      "id": "def:module-homomorphism",
+      "deps": [
+        "def:left-module"
+      ]
+    },
+    {
+      "id": "def:free-module-basis",
+      "deps": [
+        "def:left-module"
+      ]
+    },
+    {
+      "id": "def:exact-sequence",
+      "deps": [
+        "def:module-homomorphism"
+      ]
+    },
+    {
+      "id": "def:tensor-product-intro",
+      "deps": [
+        "def:left-module"
+      ]
+    },
+    {
       "id": "def:abstract-algebra-modules",
-      "term": "Modules"
+      "deps": [
+        "def:left-module",
+        "def:submodule",
+        "def:module-homomorphism"
+      ]
     }
   ],
   "theorems": [
     {
+      "id": "thm:submodule-criterion",
+      "deps": [
+        "def:submodule"
+      ]
+    },
+    {
+      "id": "thm:kernel-image-submodules",
+      "deps": [
+        "def:module-homomorphism",
+        "thm:submodule-criterion"
+      ]
+    },
+    {
+      "id": "thm:first-isomorphism-theorem-modules",
+      "deps": [
+        "def:quotient-module",
+        "thm:kernel-image-submodules"
+      ]
+    },
+    {
+      "id": "thm:pid-structure-theorem-hypothesis",
+      "deps": [
+        "def:free-module-basis"
+      ]
+    },
+    {
       "id": "thm:abstract-algebra-modules-test",
-      "term": "Modules Test"
+      "deps": [
+        "thm:submodule-criterion",
+        "thm:first-isomorphism-theorem-modules",
+        "def:exact-sequence",
+        "def:tensor-product-intro"
+      ]
     }
   ],
   "exports": [
+    "def:left-module",
+    "def:module-examples",
+    "def:submodule",
+    "thm:submodule-criterion",
+    "def:quotient-module",
+    "def:module-homomorphism",
+    "thm:kernel-image-submodules",
+    "thm:first-isomorphism-theorem-modules",
+    "def:free-module-basis",
+    "def:exact-sequence",
+    "def:tensor-product-intro",
+    "thm:pid-structure-theorem-hypothesis",
     "def:abstract-algebra-modules",
-    "thm:abstract-algebra-modules-test"
+    "thm:abstract-algebra-modules-test",
+    "ex:z-module-abelian-group",
+    "ex:vector-space-as-module",
+    "ex:ideal-as-module",
+    "ex:quotient-z-module",
+    "ex:module-hom-z-to-z6",
+    "ex:short-exact-z-four",
+    "ex:tensor-z-two-z-three"
   ]
 }

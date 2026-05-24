@@ -6,3 +6,6 @@ note: Source example cache is empty and all examples are repo-authored. Rechecke
   chapter examples. Rechecked again after Ch. 08 remediation; new
   polynomial-rings examples use fresh polynomial choices for division, ideals,
   Eisenstein, mod-2 reduction, finite-field factorization, and error diagnosis.
+  Rechecked again after Ch. 09 remediation; new module examples use fresh
+  Z-module, vector-space, ideal, quotient, homomorphism, exactness, tensor,
+  and PID-hypothesis error-diagnosis choices.

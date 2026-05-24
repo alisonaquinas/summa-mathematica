@@ -3,17 +3,35 @@
   "definitions": [
     {
       "id": "def:numerical-analysis-numerical-analysis-synthesis",
-      "term": "Numerical Analysis Synthesis"
+      "deps": []
+    },
+    {
+      "id": "def:numerical-analysis-verification-first-practice",
+      "deps": [
+        "def:numerical-analysis-numerical-analysis-synthesis"
+      ]
+    },
+    {
+      "id": "def:numerical-analysis-implementation-boundary",
+      "deps": [
+        "def:numerical-analysis-numerical-analysis-synthesis"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:numerical-analysis-numerical-analysis-synthesis-test",
-      "term": "Numerical Analysis Synthesis Test"
+      "deps": [
+        "def:numerical-analysis-numerical-analysis-synthesis",
+        "def:numerical-analysis-verification-first-practice",
+        "def:numerical-analysis-implementation-boundary"
+      ]
     }
   ],
   "exports": [
     "def:numerical-analysis-numerical-analysis-synthesis",
+    "def:numerical-analysis-verification-first-practice",
+    "def:numerical-analysis-implementation-boundary",
     "thm:numerical-analysis-numerical-analysis-synthesis-test"
   ]
 }

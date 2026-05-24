@@ -1,14 +1,27 @@
 [
   {
-    "id": "ex:floating-point-arithmetic-check",
-    "problem": "Check a constructed floating-point-arithmetic response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:numerical-analysis-cancellation-subtraction",
+    "problem": "Cancellation in subtraction.",
+    "setup": "Let `x=1.234567` and `y=1.234556` be seven-digit stored decimals.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "The stored difference is `0.000011`.",
+      "Only two nonzero significant digits remain.",
+      "A one-unit uncertainty in the last stored input digit is no longer small relative to the difference.",
+      "The safer habit is to rewrite formulas that subtract nearly equal numbers when an equivalent form exists."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The subtraction is algebraically correct but numerically fragile.",
+    "check": "The warning comes from the size of the result compared with the operands."
+  },
+  {
+    "id": "ex:numerical-analysis-rounded-pi",
+    "problem": "Absolute and relative error.",
+    "setup": "Round `3.141592` to four significant decimal digits.",
+    "steps": [
+      "The stored value is `3.142`.",
+      "The absolute error is `0.000408`.",
+      "The relative error is about `1.30e-4`."
+    ],
+    "answer": "The rounded value must be interpreted on the stated precision scale.",
+    "check": "Both absolute and relative error have been reported."
   }
 ]

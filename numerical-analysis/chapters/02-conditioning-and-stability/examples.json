@@ -1,14 +1,26 @@
 [
   {
-    "id": "ex:conditioning-and-stability-check",
-    "problem": "Check a constructed conditioning-and-stability response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:numerical-analysis-ill-conditioned-difference",
+    "problem": "An ill-conditioned difference.",
+    "setup": "Compute `x-y` when `x=1.000001` and `y=1.000000`.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "The exact output is `1e-6`.",
+      "A perturbation of `1e-9` in either input changes the result by about `0.1%`.",
+      "The formula is exact, but the problem is sensitive near `x=y`."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The problem is ill-conditioned near cancellation.",
+    "check": "This is data sensitivity, not an algorithmic instability claim."
+  },
+  {
+    "id": "ex:numerical-analysis-residual-condition",
+    "problem": "Residual and condition number.",
+    "setup": "A linear solve has relative residual `1e-12` and estimated condition number `1e8`.",
+    "steps": [
+      "Multiply scales to estimate possible forward-error amplification.",
+      "The rough scale is `1e-4`.",
+      "The residual is reassuring but does not prove all digits of the solution."
+    ],
+    "answer": "Residual and conditioning must be read together.",
+    "check": "The norm and amplification scale are explicit."
   }
 ]

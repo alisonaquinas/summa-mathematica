@@ -1,14 +1,26 @@
 [
   {
-    "id": "ex:numerical-analysis-synthesis-check",
-    "problem": "Check a constructed numerical-analysis-synthesis response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:numerical-analysis-root-selection",
+    "problem": "Choosing a root method.",
+    "setup": "A continuous expensive function has a known sign-changing bracket and no derivative access.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Use bisection or a safeguarded secant method.",
+      "Track interval width and residual.",
+      "Stop only when both match the tolerance."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "A safeguarded bracketing method fits the available information.",
+    "check": "The verification follows from the sign-change structure."
+  },
+  {
+    "id": "ex:numerical-analysis-least-squares-selection",
+    "problem": "Choosing a fit method.",
+    "setup": "A tall matrix has badly scaled, nearly dependent columns.",
+    "steps": [
+      "Avoid normal equations as the default.",
+      "Use QR for routine stability or SVD for rank diagnostics.",
+      "Inspect residual norm, residual orthogonality, singular values, and coefficient sensitivity."
+    ],
+    "answer": "QR or SVD fits the risk better than normal equations.",
+    "check": "Residual alone would miss coefficient instability."
   }
 ]

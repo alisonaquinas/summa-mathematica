@@ -1,14 +1,26 @@
 [
   {
-    "id": "ex:quadrature-check",
-    "problem": "Check a constructed quadrature response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:numerical-analysis-simpson-quadratic",
+    "problem": "Simpson on a quadratic.",
+    "setup": "Approximate `int_0^2 x^2 dx` with one Simpson panel.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Use nodes `0`, `1`, and `2`.",
+      "Compute `(2/6)(0+4*1+4)`.",
+      "The value is `8/3`."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "Simpson is exact on this quadratic.",
+    "check": "The example demonstrates degree of exactness, not universal exactness."
+  },
+  {
+    "id": "ex:numerical-analysis-trapezoid-refinement",
+    "problem": "Composite trapezoid refinement.",
+    "setup": "Compare trapezoid results at `h` and `h/2`.",
+    "steps": [
+      "Compute both sums.",
+      "Compare `|T_{h/2}-T_h|`.",
+      "For a smooth second-order range, another halving should reduce the difference by about four."
+    ],
+    "answer": "Refinement gives evidence of convergence.",
+    "check": "One mesh alone is not enough."
   }
 ]

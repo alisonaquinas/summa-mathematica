@@ -2,29 +2,41 @@
   "exercises": [
     {
       "type": "concept-check",
-      "anchor": "exr:quadrature-concept",
+      "anchor": "exr:numerical-analysis-trapezoid-formula",
       "difficulty": "routine",
-      "originality_signature": "quadrature-concept-original",
-      "solution_anchor": "sol:quadrature-concept"
+      "originality_signature": "numerical-analysis-trapezoid-formula-original",
+      "solution_anchor": "sol:numerical-analysis-trapezoid-formula"
+    },
+    {
+      "type": "calculation",
+      "anchor": "exr:numerical-analysis-simpson-condition",
+      "difficulty": "medium",
+      "originality_signature": "numerical-analysis-simpson-condition-original",
+      "solution_anchor": "sol:numerical-analysis-simpson-condition"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:quadrature-synthesis",
-      "difficulty": "medium",
-      "originality_signature": "quadrature-synthesis-original",
-      "solution_anchor": "sol:quadrature-synthesis"
+      "anchor": "exr:numerical-analysis-gaussian-idea",
+      "difficulty": "challenge",
+      "originality_signature": "numerical-analysis-gaussian-idea-original",
+      "solution_anchor": "sol:numerical-analysis-gaussian-idea"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:quadrature-concept",
-      "exercise_anchor": "exr:quadrature-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:numerical-analysis-trapezoid-formula",
+      "exercise_anchor": "exr:numerical-analysis-trapezoid-formula",
+      "solution": "Use `h[(f_0+f_n)/2 + sum_{j=1}^{n-1} f_j]`."
     },
     {
-      "anchor": "sol:quadrature-synthesis",
-      "exercise_anchor": "exr:quadrature-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:numerical-analysis-simpson-condition",
+      "exercise_anchor": "exr:numerical-analysis-simpson-condition",
+      "solution": "The number of subintervals must be even."
+    },
+    {
+      "anchor": "sol:numerical-analysis-gaussian-idea",
+      "exercise_anchor": "exr:numerical-analysis-gaussian-idea",
+      "solution": "The nodes and weights are chosen to integrate a high-degree polynomial space exactly."
     }
   ]
 }

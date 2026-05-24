@@ -2,29 +2,41 @@
   "exercises": [
     {
       "type": "concept-check",
-      "anchor": "exr:ordinary-differential-equations-concept",
+      "anchor": "exr:numerical-analysis-midpoint",
       "difficulty": "routine",
-      "originality_signature": "ordinary-differential-equations-concept-original",
-      "solution_anchor": "sol:ordinary-differential-equations-concept"
+      "originality_signature": "numerical-analysis-midpoint-original",
+      "solution_anchor": "sol:numerical-analysis-midpoint"
+    },
+    {
+      "type": "calculation",
+      "anchor": "exr:numerical-analysis-local-global",
+      "difficulty": "medium",
+      "originality_signature": "numerical-analysis-local-global-original",
+      "solution_anchor": "sol:numerical-analysis-local-global"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:ordinary-differential-equations-synthesis",
-      "difficulty": "medium",
-      "originality_signature": "ordinary-differential-equations-synthesis-original",
-      "solution_anchor": "sol:ordinary-differential-equations-synthesis"
+      "anchor": "exr:numerical-analysis-stability-factor",
+      "difficulty": "challenge",
+      "originality_signature": "numerical-analysis-stability-factor-original",
+      "solution_anchor": "sol:numerical-analysis-stability-factor"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:ordinary-differential-equations-concept",
-      "exercise_anchor": "exr:ordinary-differential-equations-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:numerical-analysis-midpoint",
+      "exercise_anchor": "exr:numerical-analysis-midpoint",
+      "solution": "Use `k1=f(t_n,y_n)`, then `y_{n+1}=y_n+h f(t_n+h/2,y_n+h k1/2)`."
     },
     {
-      "anchor": "sol:ordinary-differential-equations-synthesis",
-      "exercise_anchor": "exr:ordinary-differential-equations-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:numerical-analysis-local-global",
+      "exercise_anchor": "exr:numerical-analysis-local-global",
+      "solution": "Local error is one-step error from exact data; global error is accumulated over many steps."
+    },
+    {
+      "anchor": "sol:numerical-analysis-stability-factor",
+      "exercise_anchor": "exr:numerical-analysis-stability-factor",
+      "solution": "The factor is `1+h lambda`."
     }
   ]
 }

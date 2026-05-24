@@ -3,17 +3,35 @@
   "definitions": [
     {
       "id": "def:numerical-analysis-interpolation",
-      "term": "Interpolation"
+      "deps": []
+    },
+    {
+      "id": "def:numerical-analysis-divided-differences",
+      "deps": [
+        "def:numerical-analysis-interpolation"
+      ]
+    },
+    {
+      "id": "def:numerical-analysis-interpolation-error",
+      "deps": [
+        "def:numerical-analysis-interpolation"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:numerical-analysis-interpolation-test",
-      "term": "Interpolation Test"
+      "deps": [
+        "def:numerical-analysis-interpolation",
+        "def:numerical-analysis-divided-differences",
+        "def:numerical-analysis-interpolation-error"
+      ]
     }
   ],
   "exports": [
     "def:numerical-analysis-interpolation",
+    "def:numerical-analysis-divided-differences",
+    "def:numerical-analysis-interpolation-error",
     "thm:numerical-analysis-interpolation-test"
   ]
 }

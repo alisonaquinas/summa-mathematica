@@ -1,14 +1,27 @@
 [
   {
-    "id": "ex:least-squares-check",
-    "problem": "Check a constructed least-squares response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:numerical-analysis-line-fit",
+    "problem": "Fit a line to three points.",
+    "setup": "Fit `y=a+bt` to `(0,1)`, `(1,2)`, `(2,2)`.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Use `A=[[1,0],[1,1],[1,2]]` and `b=(1,2,2)`.",
+      "Normal equations are `[[3,3],[3,5]](a,b)=(5,6)`.",
+      "Solving gives `a=7/6`, `b=1/2`.",
+      "The residual is orthogonal to both columns."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The fitted line is `y=7/6+(1/2)t`.",
+    "check": "Residual orthogonality verifies optimality."
+  },
+  {
+    "id": "ex:numerical-analysis-normal-warning",
+    "problem": "Normal equations warning.",
+    "setup": "Consider nearly dependent columns.",
+    "steps": [
+      "Many coefficient vectors may predict similar data.",
+      "`A^T A` magnifies conditioning.",
+      "QR or SVD gives safer diagnostics."
+    ],
+    "answer": "The method choice affects coefficient reliability.",
+    "check": "Residual size and coefficient sensitivity are separated."
   }
 ]

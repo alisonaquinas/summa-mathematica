@@ -1,14 +1,26 @@
 [
   {
-    "id": "ex:ordinary-differential-equations-check",
-    "problem": "Check a constructed ordinary-differential-equations response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:numerical-analysis-euler-step",
+    "problem": "One Euler step.",
+    "setup": "Solve `y'=y`, `y(0)=1`, with `h=0.1` for one step.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Compute `y_1=1+0.1*1`.",
+      "The result is `1.1`.",
+      "The exact value is about `1.10517`."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The one-step error is about `0.00517`.",
+    "check": "The method and step are explicit."
+  },
+  {
+    "id": "ex:numerical-analysis-stability-decay",
+    "problem": "Euler stability.",
+    "setup": "Apply Euler to `y'=-50y` with `h=0.1`.",
+    "steps": [
+      "The amplification factor is `1-5=-4`.",
+      "Its magnitude is greater than one.",
+      "The numerical solution grows while the exact solution decays."
+    ],
+    "answer": "The step is unstable.",
+    "check": "The failure is numerical, not an ODE existence failure."
   }
 ]

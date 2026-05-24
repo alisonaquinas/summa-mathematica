@@ -1,14 +1,26 @@
 [
   {
-    "id": "ex:root-finding-check",
-    "problem": "Check a constructed root-finding response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:numerical-analysis-bisection-newton",
+    "problem": "Bisection and Newton on `x^2-2`.",
+    "setup": "Use the bracket `[1,2]` and Newton seed `1.5`.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Bisection midpoint `1.5` gives positive residual, so the new bracket is `[1,1.5]`.",
+      "Newton gives `1.5-0.25/3=1.4166667`.",
+      "A second Newton step gives about `1.4142157`."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "Bisection certifies containment; Newton gives rapid local improvement.",
+    "check": "The two methods have different verification evidence."
+  },
+  {
+    "id": "ex:numerical-analysis-secant-update",
+    "problem": "A secant step.",
+    "setup": "Use two approximations without evaluating a derivative.",
+    "steps": [
+      "Form the slope through the two recent points.",
+      "Use `x_{n+1}=x_n-f(x_n)(x_n-x_{n-1})/(f(x_n)-f(x_{n-1}))`.",
+      "Reject or safeguard the step if the denominator is too small."
+    ],
+    "answer": "The secant method is an open method and must be monitored.",
+    "check": "Failure conditions are named."
   }
 ]

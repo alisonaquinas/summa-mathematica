@@ -2,10 +2,20 @@
 title: Numerical Analysis Synthesis
 status: tested
 sources:
-  - numerical-analysis-repo-derived §12
-kg_deps: []
+  - numerical-analysis-repo-derived section 12
+kg_deps:
+  def:numerical-analysis-verification-first-practice:
+    - def:numerical-analysis-numerical-analysis-synthesis
+  def:numerical-analysis-implementation-boundary:
+    - def:numerical-analysis-numerical-analysis-synthesis
+  thm:numerical-analysis-numerical-analysis-synthesis-test:
+    - def:numerical-analysis-numerical-analysis-synthesis
+    - def:numerical-analysis-verification-first-practice
+    - def:numerical-analysis-implementation-boundary
 exports:
   - def:numerical-analysis-numerical-analysis-synthesis
+  - def:numerical-analysis-verification-first-practice
+  - def:numerical-analysis-implementation-boundary
   - thm:numerical-analysis-numerical-analysis-synthesis-test
 ---
 
@@ -13,101 +23,84 @@ exports:
 
 ## Question
 
-How should a learner use numerical analysis synthesis in Numerical Analysis without relying on
-memorized patterns?
-
-## Learning Targets
-
-- Identify the mathematical object controlled by numerical analysis synthesis.
-- State the operation or method that is allowed in this chapter.
-- Check a proposed answer against the original condition, not against memory.
-- Explain one common failure mode and how to avoid it.
-
-## Prerequisites
-
-This chapter assumes the earlier book prerequisites and the preceding chapters
-in this volume. The immediate dependency is conceptual: the learner must know
-what counts as a valid object before applying a method to it.
+How should one select a numerical algorithm and verification plan for a new problem?
 
 ## Objections
 
-One objection says that numerical analysis synthesis is mainly a list of techniques, so a
-definition-first treatment slows the learner down. Another objection says that
-worked examples are enough because the student can imitate the visible steps.
+One objection says that the method is only a computational recipe, so definitions and hypotheses can wait until after the answer is computed.
+
+Another objection says that a small printed residual or a plausible graph is enough evidence of correctness.
+
+A third objection says that error analysis is optional once a standard algorithm has been selected.
 
 ## On The Contrary
 
-A procedure is reliable only when the object, allowed move, and verification
-test are all visible.
+Good numerical practice chooses methods by problem structure, data quality, cost, error tolerance, and verifiable failure modes.
 
 ## Main Answer
 
-> [!def] Numerical Analysis Synthesis Anchor {#def:numerical-analysis-numerical-analysis-synthesis}
-> Numerical Analysis studies approximations to mathematical problems together with their error and stability behavior. This chapter places numerical analysis synthesis
-> inside that setting and identifies what can be changed, compared, estimated,
-> or proved without changing the claim being made.
+> [!def] Algorithm-selection workflow {#def:numerical-analysis-numerical-analysis-synthesis}
+> An algorithm-selection workflow maps a mathematical target to candidate methods, assumptions, cost, diagnostics, and fallback responses.
 
-The useful habit is to separate four pieces.
+> [!def] Verification-first practice {#def:numerical-analysis-verification-first-practice}
+> Verification-first practice designs residual, refinement, conditioning, and sanity checks before treating computed output as evidence.
 
-| Piece | What to ask in this chapter |
-|-------|-----------------------------|
-| Object | Which object in the chapter is actually under discussion? |
-| Allowed move | How may we replace an exact object by an algorithm whose error can be bounded or monitored? |
-| Invariant | What stays true while the representation changes? |
-| Test | How do we track residuals, conditioning, convergence rate, and floating-point sensitivity? |
+> [!def] Implementation boundary {#def:numerical-analysis-implementation-boundary}
+> The implementation boundary separates mathematical method choice from library calls, data types, tolerances, and reproducibility settings.
 
-For numerical analysis synthesis, the learner should first name the object and then choose the
-method. This order matters because the same visible symbol can have different
-roles in different contexts: it may be data, a variable, a function, a map, a
-space, a graph, an operator, or a statement. The method is justified only after
-that role is fixed.
+Classify the target first: root, interpolant, derivative, integral, linear solve, eigenpair, least-squares fit, or time evolution.
+Choose candidates by assumptions: brackets, derivatives, smoothness, matrix structure, spectral gap, rank, stiffness, and data quality.
+Plan diagnostics before computation: intervals, residuals, backward error, refinement ratios, eigen-residuals, residual orthogonality, and sensitivity tests.
+A SciPy-style workflow can implement the method, but it cannot decide whether the mathematical assumptions or interpretation are correct.
 
 ### Working Method
 
-1. Restate the task in the vocabulary of Numerical Analysis.
-2. Identify the object and the condition it must satisfy.
-3. Apply the chapter method: replace an exact object by an algorithm whose error can be bounded or monitored.
-4. Record the invariant or hypothesis that makes the move legitimate.
-5. Check the result: track residuals, conditioning, convergence rate, and floating-point sensitivity.
+1. State the exact mathematical target and the available numerical data.
+2. Choose a method whose hypotheses match the target.
+3. State the relevant scale: norm, tolerance, step size, mesh, or residual.
+4. Carry out the computation while tracking conditioning and stability limits.
+5. Verify the result with a residual, perturbation, refinement, or invariant check.
 
-> [!example] Original worked check {#ex:numerical-analysis-synthesis-check}
-> **Problem.** Use numerical analysis synthesis in a small constructed case.
-> **Setup.** Bisection halves an interval containing a sign change, so the interval length gives an error bound.
+> [!example] Choosing a root method {#ex:numerical-analysis-root-selection}
+> **Problem.** Choosing a root method.
+> **Setup.** A continuous expensive function has a known sign-changing bracket and no derivative access.
 > **Steps.**
-> 1. Name the object.
-> 2. State the allowed move.
-> 3. Carry out the move without dropping hypotheses.
-> 4. Check the result against the original condition.
-> **Answer.** The response is acceptable only when the object, move, invariant,
-> and check are all explicit.
-> **Check.** The verification uses the chapter condition rather than copied
-> wording from a source.
+> 1. Use bisection or a safeguarded secant method.
+> 2. Track interval width and residual.
+> 3. Stop only when both match the tolerance.
+> **Answer.** A safeguarded bracketing method fits the available information.
+> **Check.** The verification follows from the sign-change structure.
+
+> [!example] Choosing a fit method {#ex:numerical-analysis-least-squares-selection}
+> **Problem.** Choosing a fit method.
+> **Setup.** A tall matrix has badly scaled, nearly dependent columns.
+> **Steps.**
+> 1. Avoid normal equations as the default.
+> 2. Use QR for routine stability or SVD for rank diagnostics.
+> 3. Inspect residual norm, residual orthogonality, singular values, and coefficient sensitivity.
+> **Answer.** QR or SVD fits the risk better than normal equations.
+> **Check.** Residual alone would miss coefficient instability.
 
 > [!thm] Numerical Analysis Synthesis Test {#thm:numerical-analysis-numerical-analysis-synthesis-test}
-> A solution using numerical analysis synthesis is complete when it states the object, names
-> the allowed move, preserves the relevant invariant, and verifies the result
-> by the chapter test.
+> A solution using numerical analysis synthesis is complete when it states the target, names the method, checks the hypotheses, reports the error scale, and verifies the computed result against the original numerical question.
 > [!proof]
-> Naming the object fixes the type of claim. Naming the move gives the rule
-> being used. Preserving the invariant prevents a disguised change of problem.
-> The final check shows that the proposed answer satisfies the original
-> condition and not merely a similar-looking exercise.
+> The target fixes what the computation is supposed to approximate. The method and hypotheses say when the approximation is legitimate. The error scale prevents unqualified digit claims. The final check connects the computed object back to the original problem rather than to a copied pattern.
 
 ## Common Failure Mode
 
-The most common failure here is reporting a computed number without a residual, tolerance, or stability check. The repair is to write the
-object and the test before doing any calculation, proof step, or algorithmic
-transformation.
+The common failure is to report a number or formula without the assumptions and verification evidence that make it numerically meaningful. The repair is to write the target, method, error scale, and check before interpreting the result.
 
 ## Practice Directions
 
-- Give one routine example where the chapter method applies directly.
-- Give one near-miss where a hypothesis fails.
-- Explain why the verification test detects the failure.
-- Create a new exercise by changing the object while keeping the same method.
+- Work one routine computation with all hypotheses named.
+- Work one near-miss where a method assumption fails.
+- Include one residual, refinement, perturbation, conditioning, or stability check.
+- Explain what the computed answer does and does not prove.
 
 ## Replies
 
-To the first objection: procedures are included, but they are organized by the
-object and invariant they act on. To the second: examples help after the
-definition is stable; without the definition, imitation has no reliable target.
+To the first objection: a recipe becomes numerical analysis only when the object and hypotheses are visible.
+
+To the second objection: residuals and plots are useful evidence only after scale and conditioning have been stated.
+
+To the third objection: standard algorithms still require an error model and a verification check for the problem at hand.

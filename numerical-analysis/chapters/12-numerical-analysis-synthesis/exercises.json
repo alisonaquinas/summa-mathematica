@@ -2,29 +2,41 @@
   "exercises": [
     {
       "type": "concept-check",
-      "anchor": "exr:numerical-analysis-synthesis-concept",
+      "anchor": "exr:numerical-analysis-route-quadrature",
       "difficulty": "routine",
-      "originality_signature": "numerical-analysis-synthesis-concept-original",
-      "solution_anchor": "sol:numerical-analysis-synthesis-concept"
+      "originality_signature": "numerical-analysis-route-quadrature-original",
+      "solution_anchor": "sol:numerical-analysis-route-quadrature"
+    },
+    {
+      "type": "calculation",
+      "anchor": "exr:numerical-analysis-ode-plan",
+      "difficulty": "medium",
+      "originality_signature": "numerical-analysis-ode-plan-original",
+      "solution_anchor": "sol:numerical-analysis-ode-plan"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:numerical-analysis-synthesis-synthesis",
-      "difficulty": "medium",
-      "originality_signature": "numerical-analysis-synthesis-synthesis-original",
-      "solution_anchor": "sol:numerical-analysis-synthesis-synthesis"
+      "anchor": "exr:numerical-analysis-library-boundary",
+      "difficulty": "challenge",
+      "originality_signature": "numerical-analysis-library-boundary-original",
+      "solution_anchor": "sol:numerical-analysis-library-boundary"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:numerical-analysis-synthesis-concept",
-      "exercise_anchor": "exr:numerical-analysis-synthesis-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:numerical-analysis-route-quadrature",
+      "exercise_anchor": "exr:numerical-analysis-route-quadrature",
+      "solution": "Use data-aware quadrature or fit-then-integrate; avoid smooth exact-function assumptions unless justified."
     },
     {
-      "anchor": "sol:numerical-analysis-synthesis-synthesis",
-      "exercise_anchor": "exr:numerical-analysis-synthesis-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:numerical-analysis-ode-plan",
+      "exercise_anchor": "exr:numerical-analysis-ode-plan",
+      "solution": "Use step refinement, local error estimates, stability checks, invariants, and reference comparisons when available."
+    },
+    {
+      "anchor": "sol:numerical-analysis-library-boundary",
+      "exercise_anchor": "exr:numerical-analysis-library-boundary",
+      "solution": "It cannot decide whether assumptions, scaling, tolerances, or interpretation match the mathematical target."
     }
   ]
 }

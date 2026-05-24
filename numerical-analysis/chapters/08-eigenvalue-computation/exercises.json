@@ -2,29 +2,41 @@
   "exercises": [
     {
       "type": "concept-check",
-      "anchor": "exr:eigenvalue-computation-concept",
+      "anchor": "exr:numerical-analysis-power-rate",
       "difficulty": "routine",
-      "originality_signature": "eigenvalue-computation-concept-original",
-      "solution_anchor": "sol:eigenvalue-computation-concept"
+      "originality_signature": "numerical-analysis-power-rate-original",
+      "solution_anchor": "sol:numerical-analysis-power-rate"
+    },
+    {
+      "type": "calculation",
+      "anchor": "exr:numerical-analysis-inverse-target",
+      "difficulty": "medium",
+      "originality_signature": "numerical-analysis-inverse-target-original",
+      "solution_anchor": "sol:numerical-analysis-inverse-target"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:eigenvalue-computation-synthesis",
-      "difficulty": "medium",
-      "originality_signature": "eigenvalue-computation-synthesis-original",
-      "solution_anchor": "sol:eigenvalue-computation-synthesis"
+      "anchor": "exr:numerical-analysis-residual-meaning",
+      "difficulty": "challenge",
+      "originality_signature": "numerical-analysis-residual-meaning-original",
+      "solution_anchor": "sol:numerical-analysis-residual-meaning"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:eigenvalue-computation-concept",
-      "exercise_anchor": "exr:eigenvalue-computation-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:numerical-analysis-power-rate",
+      "exercise_anchor": "exr:numerical-analysis-power-rate",
+      "solution": "The direction error tends to shrink like `2/5` per step."
     },
     {
-      "anchor": "sol:eigenvalue-computation-synthesis",
-      "exercise_anchor": "exr:eigenvalue-computation-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:numerical-analysis-inverse-target",
+      "exercise_anchor": "exr:numerical-analysis-inverse-target",
+      "solution": "The inverse transform makes eigenvalues near the shift correspond to large transformed eigenvalues."
+    },
+    {
+      "anchor": "sol:numerical-analysis-residual-meaning",
+      "exercise_anchor": "exr:numerical-analysis-residual-meaning",
+      "solution": "It is `Av_hat-lambda_hat v_hat`, the defect in the eigen-equation."
     }
   ]
 }

@@ -2,10 +2,20 @@
 title: Ordinary Differential Equations
 status: tested
 sources:
-  - numerical-analysis-repo-derived §10
-kg_deps: []
+  - numerical-analysis-repo-derived section 10
+kg_deps:
+  def:numerical-analysis-runge-kutta-method:
+    - def:numerical-analysis-ordinary-differential-equations
+  def:numerical-analysis-stiffness:
+    - def:numerical-analysis-ordinary-differential-equations
+  thm:numerical-analysis-ordinary-differential-equations-test:
+    - def:numerical-analysis-ordinary-differential-equations
+    - def:numerical-analysis-runge-kutta-method
+    - def:numerical-analysis-stiffness
 exports:
   - def:numerical-analysis-ordinary-differential-equations
+  - def:numerical-analysis-runge-kutta-method
+  - def:numerical-analysis-stiffness
   - thm:numerical-analysis-ordinary-differential-equations-test
 ---
 
@@ -13,101 +23,84 @@ exports:
 
 ## Question
 
-How should a learner use ordinary differential equations in Numerical Analysis without relying on
-memorized patterns?
-
-## Learning Targets
-
-- Identify the mathematical object controlled by ordinary differential equations.
-- State the operation or method that is allowed in this chapter.
-- Check a proposed answer against the original condition, not against memory.
-- Explain one common failure mode and how to avoid it.
-
-## Prerequisites
-
-This chapter assumes the earlier book prerequisites and the preceding chapters
-in this volume. The immediate dependency is conceptual: the learner must know
-what counts as a valid object before applying a method to it.
+How should an initial value problem be advanced in time while tracking accuracy and stability?
 
 ## Objections
 
-One objection says that ordinary differential equations is mainly a list of techniques, so a
-definition-first treatment slows the learner down. Another objection says that
-worked examples are enough because the student can imitate the visible steps.
+One objection says that the method is only a computational recipe, so definitions and hypotheses can wait until after the answer is computed.
+
+Another objection says that a small printed residual or a plausible graph is enough evidence of correctness.
+
+A third objection says that error analysis is optional once a standard algorithm has been selected.
 
 ## On The Contrary
 
-A procedure is reliable only when the object, allowed move, and verification
-test are all visible.
+Time stepping combines a model, a local update rule, accumulated global error, and a stability restriction.
 
 ## Main Answer
 
-> [!def] Ordinary Differential Equations Anchor {#def:numerical-analysis-ordinary-differential-equations}
-> Numerical Analysis studies approximations to mathematical problems together with their error and stability behavior. This chapter places ordinary differential equations
-> inside that setting and identifies what can be changed, compared, estimated,
-> or proved without changing the claim being made.
+> [!def] Explicit Euler method {#def:numerical-analysis-ordinary-differential-equations}
+> Explicit Euler advances `y_{n+1}=y_n+h f(t_n,y_n)` for `y'=f(t,y)`.
 
-The useful habit is to separate four pieces.
+> [!def] Runge-Kutta method {#def:numerical-analysis-runge-kutta-method}
+> A Runge-Kutta method combines several slope evaluations within a step to produce a higher-order update.
 
-| Piece | What to ask in this chapter |
-|-------|-----------------------------|
-| Object | Which object in the chapter is actually under discussion? |
-| Allowed move | How may we replace an exact object by an algorithm whose error can be bounded or monitored? |
-| Invariant | What stays true while the representation changes? |
-| Test | How do we track residuals, conditioning, convergence rate, and floating-point sensitivity? |
+> [!def] Stiffness {#def:numerical-analysis-stiffness}
+> Stiffness occurs when stability forces steps much smaller than accuracy alone would suggest.
 
-For ordinary differential equations, the learner should first name the object and then choose the
-method. This order matters because the same visible symbol can have different
-roles in different contexts: it may be data, a variable, a function, a map, a
-space, a graph, an operator, or a statement. The method is justified only after
-that role is fixed.
+Local truncation error is one-step error from exact starting data. Global error is accumulated error over the interval.
+Improved Euler and midpoint methods use additional slope information; classical RK4 uses four stages for fourth-order behavior on smooth nonstiff problems.
+On `y'=lambda y`, explicit Euler has amplification factor `1+h lambda`; stability requires this factor to stay in the method's stability region.
+Adaptive methods compare embedded estimates or refinements to accept, reject, and resize steps.
 
 ### Working Method
 
-1. Restate the task in the vocabulary of Numerical Analysis.
-2. Identify the object and the condition it must satisfy.
-3. Apply the chapter method: replace an exact object by an algorithm whose error can be bounded or monitored.
-4. Record the invariant or hypothesis that makes the move legitimate.
-5. Check the result: track residuals, conditioning, convergence rate, and floating-point sensitivity.
+1. State the exact mathematical target and the available numerical data.
+2. Choose a method whose hypotheses match the target.
+3. State the relevant scale: norm, tolerance, step size, mesh, or residual.
+4. Carry out the computation while tracking conditioning and stability limits.
+5. Verify the result with a residual, perturbation, refinement, or invariant check.
 
-> [!example] Original worked check {#ex:ordinary-differential-equations-check}
-> **Problem.** Use ordinary differential equations in a small constructed case.
-> **Setup.** Bisection halves an interval containing a sign change, so the interval length gives an error bound.
+> [!example] One Euler step {#ex:numerical-analysis-euler-step}
+> **Problem.** One Euler step.
+> **Setup.** Solve `y'=y`, `y(0)=1`, with `h=0.1` for one step.
 > **Steps.**
-> 1. Name the object.
-> 2. State the allowed move.
-> 3. Carry out the move without dropping hypotheses.
-> 4. Check the result against the original condition.
-> **Answer.** The response is acceptable only when the object, move, invariant,
-> and check are all explicit.
-> **Check.** The verification uses the chapter condition rather than copied
-> wording from a source.
+> 1. Compute `y_1=1+0.1*1`.
+> 2. The result is `1.1`.
+> 3. The exact value is about `1.10517`.
+> **Answer.** The one-step error is about `0.00517`.
+> **Check.** The method and step are explicit.
+
+> [!example] Euler stability {#ex:numerical-analysis-stability-decay}
+> **Problem.** Euler stability.
+> **Setup.** Apply Euler to `y'=-50y` with `h=0.1`.
+> **Steps.**
+> 1. The amplification factor is `1-5=-4`.
+> 2. Its magnitude is greater than one.
+> 3. The numerical solution grows while the exact solution decays.
+> **Answer.** The step is unstable.
+> **Check.** The failure is numerical, not an ODE existence failure.
 
 > [!thm] Ordinary Differential Equations Test {#thm:numerical-analysis-ordinary-differential-equations-test}
-> A solution using ordinary differential equations is complete when it states the object, names
-> the allowed move, preserves the relevant invariant, and verifies the result
-> by the chapter test.
+> A solution using ordinary differential equations is complete when it states the target, names the method, checks the hypotheses, reports the error scale, and verifies the computed result against the original numerical question.
 > [!proof]
-> Naming the object fixes the type of claim. Naming the move gives the rule
-> being used. Preserving the invariant prevents a disguised change of problem.
-> The final check shows that the proposed answer satisfies the original
-> condition and not merely a similar-looking exercise.
+> The target fixes what the computation is supposed to approximate. The method and hypotheses say when the approximation is legitimate. The error scale prevents unqualified digit claims. The final check connects the computed object back to the original problem rather than to a copied pattern.
 
 ## Common Failure Mode
 
-The most common failure here is reporting a computed number without a residual, tolerance, or stability check. The repair is to write the
-object and the test before doing any calculation, proof step, or algorithmic
-transformation.
+The common failure is to report a number or formula without the assumptions and verification evidence that make it numerically meaningful. The repair is to write the target, method, error scale, and check before interpreting the result.
 
 ## Practice Directions
 
-- Give one routine example where the chapter method applies directly.
-- Give one near-miss where a hypothesis fails.
-- Explain why the verification test detects the failure.
-- Create a new exercise by changing the object while keeping the same method.
+- Work one routine computation with all hypotheses named.
+- Work one near-miss where a method assumption fails.
+- Include one residual, refinement, perturbation, conditioning, or stability check.
+- Explain what the computed answer does and does not prove.
 
 ## Replies
 
-To the first objection: procedures are included, but they are organized by the
-object and invariant they act on. To the second: examples help after the
-definition is stable; without the definition, imitation has no reliable target.
+To the first objection: a recipe becomes numerical analysis only when the object and hypotheses are visible.
+
+To the second objection: residuals and plots are useful evidence only after scale and conditioning have been stated.
+
+To the third objection: standard algorithms still require an error model and a verification check for the problem at hand.

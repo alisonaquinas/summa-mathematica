@@ -3,17 +3,35 @@
   "definitions": [
     {
       "id": "def:numerical-analysis-least-squares",
-      "term": "Least Squares"
+      "deps": []
+    },
+    {
+      "id": "def:numerical-analysis-normal-equations",
+      "deps": [
+        "def:numerical-analysis-least-squares"
+      ]
+    },
+    {
+      "id": "def:numerical-analysis-qr-least-squares",
+      "deps": [
+        "def:numerical-analysis-least-squares"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:numerical-analysis-least-squares-test",
-      "term": "Least Squares Test"
+      "deps": [
+        "def:numerical-analysis-least-squares",
+        "def:numerical-analysis-normal-equations",
+        "def:numerical-analysis-qr-least-squares"
+      ]
     }
   ],
   "exports": [
     "def:numerical-analysis-least-squares",
+    "def:numerical-analysis-normal-equations",
+    "def:numerical-analysis-qr-least-squares",
     "thm:numerical-analysis-least-squares-test"
   ]
 }

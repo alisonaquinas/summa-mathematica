@@ -1,13 +1,15 @@
-# Outline
+# Linear Systems Outline
 
-## Anchors
+## Anchor Plan
+- `def:numerical-analysis-linear-systems` - Gaussian elimination.
+- `def:numerical-analysis-pivoting` - Pivoting.
+- `def:numerical-analysis-lu-factorization` - LU factorization.
+- `thm:numerical-analysis-linear-systems-test` - chapter-level verification test.
 
-- `def:numerical-analysis-linear-systems`
-- `thm:numerical-analysis-linear-systems-test`
+## Section Plan
 
-## Sections
-
-1. Question and objections.
-2. Definition.
-3. Test theorem.
-4. Replies and exercises.
+1. Aquinas-style question, objections, and contrary.
+2. Definitions and method-specific formulas.
+3. Worked examples with numerical checks.
+4. Common failure mode and practice directions.
+5. Replies tied to verification discipline.

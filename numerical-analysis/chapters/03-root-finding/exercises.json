@@ -2,29 +2,41 @@
   "exercises": [
     {
       "type": "concept-check",
-      "anchor": "exr:root-finding-concept",
+      "anchor": "exr:numerical-analysis-bisection-count",
       "difficulty": "routine",
-      "originality_signature": "root-finding-concept-original",
-      "solution_anchor": "sol:root-finding-concept"
+      "originality_signature": "numerical-analysis-bisection-count-original",
+      "solution_anchor": "sol:numerical-analysis-bisection-count"
+    },
+    {
+      "type": "calculation",
+      "anchor": "exr:numerical-analysis-newton-two-steps",
+      "difficulty": "medium",
+      "originality_signature": "numerical-analysis-newton-two-steps-original",
+      "solution_anchor": "sol:numerical-analysis-newton-two-steps"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:root-finding-synthesis",
-      "difficulty": "medium",
-      "originality_signature": "root-finding-synthesis-original",
-      "solution_anchor": "sol:root-finding-synthesis"
+      "anchor": "exr:numerical-analysis-residual-warning",
+      "difficulty": "challenge",
+      "originality_signature": "numerical-analysis-residual-warning-original",
+      "solution_anchor": "sol:numerical-analysis-residual-warning"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:root-finding-concept",
-      "exercise_anchor": "exr:root-finding-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:numerical-analysis-bisection-count",
+      "exercise_anchor": "exr:numerical-analysis-bisection-count",
+      "solution": "Solve `3/2^n <= 1e-4`; `15` steps suffice."
     },
     {
-      "anchor": "sol:root-finding-synthesis",
-      "exercise_anchor": "exr:root-finding-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:numerical-analysis-newton-two-steps",
+      "exercise_anchor": "exr:numerical-analysis-newton-two-steps",
+      "solution": "`x_1=1.75`; `x_2=1.732142857`."
+    },
+    {
+      "anchor": "sol:numerical-analysis-residual-warning",
+      "exercise_anchor": "exr:numerical-analysis-residual-warning",
+      "solution": "Flat functions or clustered roots can make residual small over a wide region; bracketing or conditioning evidence is needed."
     }
   ]
 }

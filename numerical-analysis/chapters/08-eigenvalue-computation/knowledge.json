@@ -3,17 +3,35 @@
   "definitions": [
     {
       "id": "def:numerical-analysis-eigenvalue-computation",
-      "term": "Eigenvalue Computation"
+      "deps": []
+    },
+    {
+      "id": "def:numerical-analysis-shifted-inverse-iteration",
+      "deps": [
+        "def:numerical-analysis-eigenvalue-computation"
+      ]
+    },
+    {
+      "id": "def:numerical-analysis-eigen-residual",
+      "deps": [
+        "def:numerical-analysis-eigenvalue-computation"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:numerical-analysis-eigenvalue-computation-test",
-      "term": "Eigenvalue Computation Test"
+      "deps": [
+        "def:numerical-analysis-eigenvalue-computation",
+        "def:numerical-analysis-shifted-inverse-iteration",
+        "def:numerical-analysis-eigen-residual"
+      ]
     }
   ],
   "exports": [
     "def:numerical-analysis-eigenvalue-computation",
+    "def:numerical-analysis-shifted-inverse-iteration",
+    "def:numerical-analysis-eigen-residual",
     "thm:numerical-analysis-eigenvalue-computation-test"
   ]
 }

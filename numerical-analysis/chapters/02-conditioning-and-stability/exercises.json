@@ -2,29 +2,41 @@
   "exercises": [
     {
       "type": "concept-check",
-      "anchor": "exr:conditioning-and-stability-concept",
+      "anchor": "exr:numerical-analysis-forward-backward",
       "difficulty": "routine",
-      "originality_signature": "conditioning-and-stability-concept-original",
-      "solution_anchor": "sol:conditioning-and-stability-concept"
+      "originality_signature": "numerical-analysis-forward-backward-original",
+      "solution_anchor": "sol:numerical-analysis-forward-backward"
+    },
+    {
+      "type": "calculation",
+      "anchor": "exr:numerical-analysis-conditioning-role",
+      "difficulty": "medium",
+      "originality_signature": "numerical-analysis-conditioning-role-original",
+      "solution_anchor": "sol:numerical-analysis-conditioning-role"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:conditioning-and-stability-synthesis",
-      "difficulty": "medium",
-      "originality_signature": "conditioning-and-stability-synthesis-original",
-      "solution_anchor": "sol:conditioning-and-stability-synthesis"
+      "anchor": "exr:numerical-analysis-stable-not-well-conditioned",
+      "difficulty": "challenge",
+      "originality_signature": "numerical-analysis-stable-not-well-conditioned-original",
+      "solution_anchor": "sol:numerical-analysis-stable-not-well-conditioned"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:conditioning-and-stability-concept",
-      "exercise_anchor": "exr:conditioning-and-stability-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:numerical-analysis-forward-backward",
+      "exercise_anchor": "exr:numerical-analysis-forward-backward",
+      "solution": "Forward error measures answer error; backward error measures the input perturbation that would make the computed answer exact."
     },
     {
-      "anchor": "sol:conditioning-and-stability-synthesis",
-      "exercise_anchor": "exr:conditioning-and-stability-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:numerical-analysis-conditioning-role",
+      "exercise_anchor": "exr:numerical-analysis-conditioning-role",
+      "solution": "The residual measures equation mismatch; the condition number estimates how mismatch can be amplified into solution error."
+    },
+    {
+      "anchor": "sol:numerical-analysis-stable-not-well-conditioned",
+      "exercise_anchor": "exr:numerical-analysis-stable-not-well-conditioned",
+      "solution": "A backward stable solve for an ill-conditioned matrix can solve a nearby system accurately while the exact solution remains sensitive."
     }
   ]
 }

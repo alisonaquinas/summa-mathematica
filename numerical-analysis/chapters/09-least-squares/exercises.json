@@ -2,29 +2,41 @@
   "exercises": [
     {
       "type": "concept-check",
-      "anchor": "exr:least-squares-concept",
+      "anchor": "exr:numerical-analysis-orthogonality",
       "difficulty": "routine",
-      "originality_signature": "least-squares-concept-original",
-      "solution_anchor": "sol:least-squares-concept"
+      "originality_signature": "numerical-analysis-orthogonality-original",
+      "solution_anchor": "sol:numerical-analysis-orthogonality"
+    },
+    {
+      "type": "calculation",
+      "anchor": "exr:numerical-analysis-condition-square",
+      "difficulty": "medium",
+      "originality_signature": "numerical-analysis-condition-square-original",
+      "solution_anchor": "sol:numerical-analysis-condition-square"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:least-squares-synthesis",
-      "difficulty": "medium",
-      "originality_signature": "least-squares-synthesis-original",
-      "solution_anchor": "sol:least-squares-synthesis"
+      "anchor": "exr:numerical-analysis-fit-meaning",
+      "difficulty": "challenge",
+      "originality_signature": "numerical-analysis-fit-meaning-original",
+      "solution_anchor": "sol:numerical-analysis-fit-meaning"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:least-squares-concept",
-      "exercise_anchor": "exr:least-squares-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:numerical-analysis-orthogonality",
+      "exercise_anchor": "exr:numerical-analysis-orthogonality",
+      "solution": "At the minimizer, `A^T(b-Axhat)=0`."
     },
     {
-      "anchor": "sol:least-squares-synthesis",
-      "exercise_anchor": "exr:least-squares-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:numerical-analysis-condition-square",
+      "exercise_anchor": "exr:numerical-analysis-condition-square",
+      "solution": "`kappa(A^T A)=kappa(A)^2` for full-rank `A` in the two-norm."
+    },
+    {
+      "anchor": "sol:numerical-analysis-fit-meaning",
+      "exercise_anchor": "exr:numerical-analysis-fit-meaning",
+      "solution": "Near-dependent columns can leave coefficients sensitive despite good predictions."
     }
   ]
 }

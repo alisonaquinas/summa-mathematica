@@ -3,17 +3,35 @@
   "definitions": [
     {
       "id": "def:numerical-analysis-conditioning-and-stability",
-      "term": "Conditioning And Stability"
+      "deps": []
+    },
+    {
+      "id": "def:numerical-analysis-algorithmic-stability",
+      "deps": [
+        "def:numerical-analysis-conditioning-and-stability"
+      ]
+    },
+    {
+      "id": "def:numerical-analysis-forward-backward-error",
+      "deps": [
+        "def:numerical-analysis-conditioning-and-stability"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:numerical-analysis-conditioning-and-stability-test",
-      "term": "Conditioning And Stability Test"
+      "deps": [
+        "def:numerical-analysis-conditioning-and-stability",
+        "def:numerical-analysis-algorithmic-stability",
+        "def:numerical-analysis-forward-backward-error"
+      ]
     }
   ],
   "exports": [
     "def:numerical-analysis-conditioning-and-stability",
+    "def:numerical-analysis-algorithmic-stability",
+    "def:numerical-analysis-forward-backward-error",
     "thm:numerical-analysis-conditioning-and-stability-test"
   ]
 }

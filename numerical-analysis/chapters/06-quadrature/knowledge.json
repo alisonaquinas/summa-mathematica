@@ -3,17 +3,35 @@
   "definitions": [
     {
       "id": "def:numerical-analysis-quadrature",
-      "term": "Quadrature"
+      "deps": []
+    },
+    {
+      "id": "def:numerical-analysis-composite-rule",
+      "deps": [
+        "def:numerical-analysis-quadrature"
+      ]
+    },
+    {
+      "id": "def:numerical-analysis-degree-of-exactness",
+      "deps": [
+        "def:numerical-analysis-quadrature"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:numerical-analysis-quadrature-test",
-      "term": "Quadrature Test"
+      "deps": [
+        "def:numerical-analysis-quadrature",
+        "def:numerical-analysis-composite-rule",
+        "def:numerical-analysis-degree-of-exactness"
+      ]
     }
   ],
   "exports": [
     "def:numerical-analysis-quadrature",
+    "def:numerical-analysis-composite-rule",
+    "def:numerical-analysis-degree-of-exactness",
     "thm:numerical-analysis-quadrature-test"
   ]
 }

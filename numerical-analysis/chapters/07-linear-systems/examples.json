@@ -1,14 +1,27 @@
 [
   {
-    "id": "ex:linear-systems-check",
-    "problem": "Check a constructed linear-systems response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:numerical-analysis-pivoting-warning",
+    "problem": "Why pivoting matters.",
+    "setup": "Suppose the first pivot is tiny compared with a lower entry in the same column.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Elimination without row exchange creates large multipliers.",
+      "Swap rows so the larger entry is used as pivot.",
+      "Record the permutation in `PA=LU`.",
+      "Check the residual after back substitution."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "Pivoting improves finite-precision behavior without changing the solution set.",
+    "check": "The permutation is part of the method."
+  },
+  {
+    "id": "ex:numerical-analysis-residual-conditioning",
+    "problem": "Residual scale.",
+    "setup": "A solve has relative residual `1e-12` and condition estimate `1e10`.",
+    "steps": [
+      "Multiply scales to estimate possible forward-error amplification.",
+      "The crude warning scale is `1e-2`.",
+      "The residual is excellent but not a full accuracy certificate."
+    ],
+    "answer": "Conditioning limits the interpretation of the residual.",
+    "check": "The forward-error warning is explicit."
   }
 ]

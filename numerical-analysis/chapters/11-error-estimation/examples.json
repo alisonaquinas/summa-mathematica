@@ -1,14 +1,27 @@
 [
   {
-    "id": "ex:error-estimation-check",
-    "problem": "Check a constructed error-estimation response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:numerical-analysis-observed-rate",
+    "problem": "Observed order.",
+    "setup": "Errors at `h`, `h/2`, and `h/4` are `0.04`, `0.010`, and `0.0025`.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Each halving reduces error by a factor of four.",
+      "Solve `2^p=4`.",
+      "The observed order is `p=2`."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The data support second-order behavior in this range.",
+    "check": "Two refinement ratios are better evidence than one point."
+  },
+  {
+    "id": "ex:numerical-analysis-error-budget",
+    "problem": "Build an error budget.",
+    "setup": "A quadrature computation uses smooth function evaluations in double precision.",
+    "steps": [
+      "List truncation from the rule.",
+      "List roundoff from summing many values.",
+      "List data error if values are measured.",
+      "Add a refinement comparison."
+    ],
+    "answer": "The final error statement has named components.",
+    "check": "Each component has its own scale."
   }
 ]

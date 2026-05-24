@@ -2,10 +2,20 @@
 title: Floating Point Arithmetic
 status: tested
 sources:
-  - numerical-analysis-repo-derived §1
-kg_deps: []
+  - numerical-analysis-repo-derived section 1
+kg_deps:
+  def:numerical-analysis-unit-roundoff:
+    - def:numerical-analysis-floating-point-arithmetic
+  def:numerical-analysis-cancellation:
+    - def:numerical-analysis-floating-point-arithmetic
+  thm:numerical-analysis-floating-point-arithmetic-test:
+    - def:numerical-analysis-floating-point-arithmetic
+    - def:numerical-analysis-unit-roundoff
+    - def:numerical-analysis-cancellation
 exports:
   - def:numerical-analysis-floating-point-arithmetic
+  - def:numerical-analysis-unit-roundoff
+  - def:numerical-analysis-cancellation
   - thm:numerical-analysis-floating-point-arithmetic-test
 ---
 
@@ -13,101 +23,85 @@ exports:
 
 ## Question
 
-How should a learner use floating point arithmetic in Numerical Analysis without relying on
-memorized patterns?
-
-## Learning Targets
-
-- Identify the mathematical object controlled by floating point arithmetic.
-- State the operation or method that is allowed in this chapter.
-- Check a proposed answer against the original condition, not against memory.
-- Explain one common failure mode and how to avoid it.
-
-## Prerequisites
-
-This chapter assumes the earlier book prerequisites and the preceding chapters
-in this volume. The immediate dependency is conceptual: the learner must know
-what counts as a valid object before applying a method to it.
+How should finite-precision arithmetic be used without pretending that computed numbers are exact real numbers?
 
 ## Objections
 
-One objection says that floating point arithmetic is mainly a list of techniques, so a
-definition-first treatment slows the learner down. Another objection says that
-worked examples are enough because the student can imitate the visible steps.
+One objection says that the method is only a computational recipe, so definitions and hypotheses can wait until after the answer is computed.
+
+Another objection says that a small printed residual or a plausible graph is enough evidence of correctness.
+
+A third objection says that error analysis is optional once a standard algorithm has been selected.
 
 ## On The Contrary
 
-A procedure is reliable only when the object, allowed move, and verification
-test are all visible.
+A computed number is a claim about an exact target made through a finite representation, so representation error must be named and checked.
 
 ## Main Answer
 
-> [!def] Floating Point Arithmetic Anchor {#def:numerical-analysis-floating-point-arithmetic}
-> Numerical Analysis studies approximations to mathematical problems together with their error and stability behavior. This chapter places floating point arithmetic
-> inside that setting and identifies what can be changed, compared, estimated,
-> or proved without changing the claim being made.
+> [!def] Floating-point model {#def:numerical-analysis-floating-point-arithmetic}
+> A floating-point number has a sign, significand, base, exponent, precision, exponent range, and rounding rule; only numbers fitting that format are represented exactly.
 
-The useful habit is to separate four pieces.
+> [!def] Unit roundoff {#def:numerical-analysis-unit-roundoff}
+> Unit roundoff `u` bounds the relative error in one correctly rounded operation, away from overflow and underflow: `fl(a op b)=(a op b)(1+delta)` with `|delta| <= u`.
 
-| Piece | What to ask in this chapter |
-|-------|-----------------------------|
-| Object | Which object in the chapter is actually under discussion? |
-| Allowed move | How may we replace an exact object by an algorithm whose error can be bounded or monitored? |
-| Invariant | What stays true while the representation changes? |
-| Test | How do we track residuals, conditioning, convergence rate, and floating-point sensitivity? |
+> [!def] Cancellation {#def:numerical-analysis-cancellation}
+> Cancellation occurs when nearly equal quantities are subtracted and leading significant digits disappear, making prior errors large relative to the small result.
 
-For floating point arithmetic, the learner should first name the object and then choose the
-method. This order matters because the same visible symbol can have different
-roles in different contexts: it may be data, a variable, a function, a map, a
-space, a graph, an operator, or a statement. The method is justified only after
-that role is fixed.
+Machine epsilon is the spacing from `1` to the next larger floating-point number in a given format; unit roundoff is the maximum relative error for rounding to nearest, usually half that spacing.
+Absolute error `|x-xhat|` is measured in the original units. Relative error `|x-xhat|/|x|` compares the error with the size of the exact value and becomes dangerous when the exact value is near zero.
+Overflow and underflow are representation failures. They are not algebraic facts about the original problem.
+Truncation error comes from replacing an infinite or exact mathematical process by a finite approximation. Roundoff error comes from storing and operating on finite representations.
 
 ### Working Method
 
-1. Restate the task in the vocabulary of Numerical Analysis.
-2. Identify the object and the condition it must satisfy.
-3. Apply the chapter method: replace an exact object by an algorithm whose error can be bounded or monitored.
-4. Record the invariant or hypothesis that makes the move legitimate.
-5. Check the result: track residuals, conditioning, convergence rate, and floating-point sensitivity.
+1. State the exact mathematical target and the available numerical data.
+2. Choose a method whose hypotheses match the target.
+3. State the relevant scale: norm, tolerance, step size, mesh, or residual.
+4. Carry out the computation while tracking conditioning and stability limits.
+5. Verify the result with a residual, perturbation, refinement, or invariant check.
 
-> [!example] Original worked check {#ex:floating-point-arithmetic-check}
-> **Problem.** Use floating point arithmetic in a small constructed case.
-> **Setup.** Bisection halves an interval containing a sign change, so the interval length gives an error bound.
+> [!example] Cancellation in subtraction {#ex:numerical-analysis-cancellation-subtraction}
+> **Problem.** Cancellation in subtraction.
+> **Setup.** Let `x=1.234567` and `y=1.234556` be seven-digit stored decimals.
 > **Steps.**
-> 1. Name the object.
-> 2. State the allowed move.
-> 3. Carry out the move without dropping hypotheses.
-> 4. Check the result against the original condition.
-> **Answer.** The response is acceptable only when the object, move, invariant,
-> and check are all explicit.
-> **Check.** The verification uses the chapter condition rather than copied
-> wording from a source.
+> 1. The stored difference is `0.000011`.
+> 2. Only two nonzero significant digits remain.
+> 3. A one-unit uncertainty in the last stored input digit is no longer small relative to the difference.
+> 4. The safer habit is to rewrite formulas that subtract nearly equal numbers when an equivalent form exists.
+> **Answer.** The subtraction is algebraically correct but numerically fragile.
+> **Check.** The warning comes from the size of the result compared with the operands.
+
+> [!example] Absolute and relative error {#ex:numerical-analysis-rounded-pi}
+> **Problem.** Absolute and relative error.
+> **Setup.** Round `3.141592` to four significant decimal digits.
+> **Steps.**
+> 1. The stored value is `3.142`.
+> 2. The absolute error is `0.000408`.
+> 3. The relative error is about `1.30e-4`.
+> **Answer.** The rounded value must be interpreted on the stated precision scale.
+> **Check.** Both absolute and relative error have been reported.
 
 > [!thm] Floating Point Arithmetic Test {#thm:numerical-analysis-floating-point-arithmetic-test}
-> A solution using floating point arithmetic is complete when it states the object, names
-> the allowed move, preserves the relevant invariant, and verifies the result
-> by the chapter test.
+> A solution using floating point arithmetic is complete when it states the target, names the method, checks the hypotheses, reports the error scale, and verifies the computed result against the original numerical question.
 > [!proof]
-> Naming the object fixes the type of claim. Naming the move gives the rule
-> being used. Preserving the invariant prevents a disguised change of problem.
-> The final check shows that the proposed answer satisfies the original
-> condition and not merely a similar-looking exercise.
+> The target fixes what the computation is supposed to approximate. The method and hypotheses say when the approximation is legitimate. The error scale prevents unqualified digit claims. The final check connects the computed object back to the original problem rather than to a copied pattern.
 
 ## Common Failure Mode
 
-The most common failure here is reporting a computed number without a residual, tolerance, or stability check. The repair is to write the
-object and the test before doing any calculation, proof step, or algorithmic
-transformation.
+The common failure is to report a number or formula without the assumptions and verification evidence that make it numerically meaningful. The repair is to write the target, method, error scale, and check before interpreting the result.
 
 ## Practice Directions
 
-- Give one routine example where the chapter method applies directly.
-- Give one near-miss where a hypothesis fails.
-- Explain why the verification test detects the failure.
-- Create a new exercise by changing the object while keeping the same method.
+- Work one routine computation with all hypotheses named.
+- Work one near-miss where a method assumption fails.
+- Include one residual, refinement, perturbation, conditioning, or stability check.
+- Explain what the computed answer does and does not prove.
 
 ## Replies
 
-To the first objection: procedures are included, but they are organized by the
-object and invariant they act on. To the second: examples help after the
-definition is stable; without the definition, imitation has no reliable target.
+To the first objection: a recipe becomes numerical analysis only when the object and hypotheses are visible.
+
+To the second objection: residuals and plots are useful evidence only after scale and conditioning have been stated.
+
+To the third objection: standard algorithms still require an error model and a verification check for the problem at hand.

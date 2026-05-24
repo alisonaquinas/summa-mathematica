@@ -3,17 +3,35 @@
   "definitions": [
     {
       "id": "def:numerical-analysis-floating-point-arithmetic",
-      "term": "Floating Point Arithmetic"
+      "deps": []
+    },
+    {
+      "id": "def:numerical-analysis-unit-roundoff",
+      "deps": [
+        "def:numerical-analysis-floating-point-arithmetic"
+      ]
+    },
+    {
+      "id": "def:numerical-analysis-cancellation",
+      "deps": [
+        "def:numerical-analysis-floating-point-arithmetic"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:numerical-analysis-floating-point-arithmetic-test",
-      "term": "Floating Point Arithmetic Test"
+      "deps": [
+        "def:numerical-analysis-floating-point-arithmetic",
+        "def:numerical-analysis-unit-roundoff",
+        "def:numerical-analysis-cancellation"
+      ]
     }
   ],
   "exports": [
     "def:numerical-analysis-floating-point-arithmetic",
+    "def:numerical-analysis-unit-roundoff",
+    "def:numerical-analysis-cancellation",
     "thm:numerical-analysis-floating-point-arithmetic-test"
   ]
 }

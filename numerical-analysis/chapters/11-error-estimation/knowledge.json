@@ -3,17 +3,35 @@
   "definitions": [
     {
       "id": "def:numerical-analysis-error-estimation",
-      "term": "Error Estimation"
+      "deps": []
+    },
+    {
+      "id": "def:numerical-analysis-a-posteriori-check",
+      "deps": [
+        "def:numerical-analysis-error-estimation"
+      ]
+    },
+    {
+      "id": "def:numerical-analysis-observed-order",
+      "deps": [
+        "def:numerical-analysis-error-estimation"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:numerical-analysis-error-estimation-test",
-      "term": "Error Estimation Test"
+      "deps": [
+        "def:numerical-analysis-error-estimation",
+        "def:numerical-analysis-a-posteriori-check",
+        "def:numerical-analysis-observed-order"
+      ]
     }
   ],
   "exports": [
     "def:numerical-analysis-error-estimation",
+    "def:numerical-analysis-a-posteriori-check",
+    "def:numerical-analysis-observed-order",
     "thm:numerical-analysis-error-estimation-test"
   ]
 }

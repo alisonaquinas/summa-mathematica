@@ -2,10 +2,20 @@
 title: Error Estimation
 status: tested
 sources:
-  - numerical-analysis-repo-derived §11
-kg_deps: []
+  - numerical-analysis-repo-derived section 11
+kg_deps:
+  def:numerical-analysis-a-posteriori-check:
+    - def:numerical-analysis-error-estimation
+  def:numerical-analysis-observed-order:
+    - def:numerical-analysis-error-estimation
+  thm:numerical-analysis-error-estimation-test:
+    - def:numerical-analysis-error-estimation
+    - def:numerical-analysis-a-posteriori-check
+    - def:numerical-analysis-observed-order
 exports:
   - def:numerical-analysis-error-estimation
+  - def:numerical-analysis-a-posteriori-check
+  - def:numerical-analysis-observed-order
   - thm:numerical-analysis-error-estimation-test
 ---
 
@@ -13,101 +23,85 @@ exports:
 
 ## Question
 
-How should a learner use error estimation in Numerical Analysis without relying on
-memorized patterns?
-
-## Learning Targets
-
-- Identify the mathematical object controlled by error estimation.
-- State the operation or method that is allowed in this chapter.
-- Check a proposed answer against the original condition, not against memory.
-- Explain one common failure mode and how to avoid it.
-
-## Prerequisites
-
-This chapter assumes the earlier book prerequisites and the preceding chapters
-in this volume. The immediate dependency is conceptual: the learner must know
-what counts as a valid object before applying a method to it.
+How can error be estimated across numerical methods without confusing unrelated mechanisms?
 
 ## Objections
 
-One objection says that error estimation is mainly a list of techniques, so a
-definition-first treatment slows the learner down. Another objection says that
-worked examples are enough because the student can imitate the visible steps.
+One objection says that the method is only a computational recipe, so definitions and hypotheses can wait until after the answer is computed.
+
+Another objection says that a small printed residual or a plausible graph is enough evidence of correctness.
+
+A third objection says that error analysis is optional once a standard algorithm has been selected.
 
 ## On The Contrary
 
-A procedure is reliable only when the object, allowed move, and verification
-test are all visible.
+Reliable numerical verification separates truncation, roundoff, conditioning, stability, residuals, and refinement evidence before recombining them.
 
 ## Main Answer
 
-> [!def] Error Estimation Anchor {#def:numerical-analysis-error-estimation}
-> Numerical Analysis studies approximations to mathematical problems together with their error and stability behavior. This chapter places error estimation
-> inside that setting and identifies what can be changed, compared, estimated,
-> or proved without changing the claim being made.
+> [!def] Error budget {#def:numerical-analysis-error-estimation}
+> An error budget lists the main error sources, their scales, and how each source is estimated or bounded.
 
-The useful habit is to separate four pieces.
+> [!def] A posteriori check {#def:numerical-analysis-a-posteriori-check}
+> An a posteriori check uses computed quantities such as residuals or refinement differences to assess an approximation after it has been produced.
 
-| Piece | What to ask in this chapter |
-|-------|-----------------------------|
-| Object | Which object in the chapter is actually under discussion? |
-| Allowed move | How may we replace an exact object by an algorithm whose error can be bounded or monitored? |
-| Invariant | What stays true while the representation changes? |
-| Test | How do we track residuals, conditioning, convergence rate, and floating-point sensitivity? |
+> [!def] Observed order {#def:numerical-analysis-observed-order}
+> Observed order estimates convergence rate from multiple refinements by comparing error or difference ratios.
 
-For error estimation, the learner should first name the object and then choose the
-method. This order matters because the same visible symbol can have different
-roles in different contexts: it may be data, a variable, a function, a map, a
-space, a graph, an operator, or a statement. The method is justified only after
-that role is fixed.
+Start by naming the exact target and the computed quantity.
+Separate truncation, roundoff, data error, conditioning amplification, and algorithmic stability.
+Residuals test equation mismatch; they become error estimates only through conditioning or problem-specific theory.
+Observed convergence requires related refinements, not one lucky computation.
 
 ### Working Method
 
-1. Restate the task in the vocabulary of Numerical Analysis.
-2. Identify the object and the condition it must satisfy.
-3. Apply the chapter method: replace an exact object by an algorithm whose error can be bounded or monitored.
-4. Record the invariant or hypothesis that makes the move legitimate.
-5. Check the result: track residuals, conditioning, convergence rate, and floating-point sensitivity.
+1. State the exact mathematical target and the available numerical data.
+2. Choose a method whose hypotheses match the target.
+3. State the relevant scale: norm, tolerance, step size, mesh, or residual.
+4. Carry out the computation while tracking conditioning and stability limits.
+5. Verify the result with a residual, perturbation, refinement, or invariant check.
 
-> [!example] Original worked check {#ex:error-estimation-check}
-> **Problem.** Use error estimation in a small constructed case.
-> **Setup.** Bisection halves an interval containing a sign change, so the interval length gives an error bound.
+> [!example] Observed order {#ex:numerical-analysis-observed-rate}
+> **Problem.** Observed order.
+> **Setup.** Errors at `h`, `h/2`, and `h/4` are `0.04`, `0.010`, and `0.0025`.
 > **Steps.**
-> 1. Name the object.
-> 2. State the allowed move.
-> 3. Carry out the move without dropping hypotheses.
-> 4. Check the result against the original condition.
-> **Answer.** The response is acceptable only when the object, move, invariant,
-> and check are all explicit.
-> **Check.** The verification uses the chapter condition rather than copied
-> wording from a source.
+> 1. Each halving reduces error by a factor of four.
+> 2. Solve `2^p=4`.
+> 3. The observed order is `p=2`.
+> **Answer.** The data support second-order behavior in this range.
+> **Check.** Two refinement ratios are better evidence than one point.
+
+> [!example] Build an error budget {#ex:numerical-analysis-error-budget}
+> **Problem.** Build an error budget.
+> **Setup.** A quadrature computation uses smooth function evaluations in double precision.
+> **Steps.**
+> 1. List truncation from the rule.
+> 2. List roundoff from summing many values.
+> 3. List data error if values are measured.
+> 4. Add a refinement comparison.
+> **Answer.** The final error statement has named components.
+> **Check.** Each component has its own scale.
 
 > [!thm] Error Estimation Test {#thm:numerical-analysis-error-estimation-test}
-> A solution using error estimation is complete when it states the object, names
-> the allowed move, preserves the relevant invariant, and verifies the result
-> by the chapter test.
+> A solution using error estimation is complete when it states the target, names the method, checks the hypotheses, reports the error scale, and verifies the computed result against the original numerical question.
 > [!proof]
-> Naming the object fixes the type of claim. Naming the move gives the rule
-> being used. Preserving the invariant prevents a disguised change of problem.
-> The final check shows that the proposed answer satisfies the original
-> condition and not merely a similar-looking exercise.
+> The target fixes what the computation is supposed to approximate. The method and hypotheses say when the approximation is legitimate. The error scale prevents unqualified digit claims. The final check connects the computed object back to the original problem rather than to a copied pattern.
 
 ## Common Failure Mode
 
-The most common failure here is reporting a computed number without a residual, tolerance, or stability check. The repair is to write the
-object and the test before doing any calculation, proof step, or algorithmic
-transformation.
+The common failure is to report a number or formula without the assumptions and verification evidence that make it numerically meaningful. The repair is to write the target, method, error scale, and check before interpreting the result.
 
 ## Practice Directions
 
-- Give one routine example where the chapter method applies directly.
-- Give one near-miss where a hypothesis fails.
-- Explain why the verification test detects the failure.
-- Create a new exercise by changing the object while keeping the same method.
+- Work one routine computation with all hypotheses named.
+- Work one near-miss where a method assumption fails.
+- Include one residual, refinement, perturbation, conditioning, or stability check.
+- Explain what the computed answer does and does not prove.
 
 ## Replies
 
-To the first objection: procedures are included, but they are organized by the
-object and invariant they act on. To the second: examples help after the
-definition is stable; without the definition, imitation has no reliable target.
+To the first objection: a recipe becomes numerical analysis only when the object and hypotheses are visible.
+
+To the second objection: residuals and plots are useful evidence only after scale and conditioning have been stated.
+
+To the third objection: standard algorithms still require an error model and a verification check for the problem at hand.

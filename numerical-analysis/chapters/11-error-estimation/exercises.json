@@ -2,29 +2,41 @@
   "exercises": [
     {
       "type": "concept-check",
-      "anchor": "exr:error-estimation-concept",
+      "anchor": "exr:numerical-analysis-dominant-source",
       "difficulty": "routine",
-      "originality_signature": "error-estimation-concept-original",
-      "solution_anchor": "sol:error-estimation-concept"
+      "originality_signature": "numerical-analysis-dominant-source-original",
+      "solution_anchor": "sol:numerical-analysis-dominant-source"
+    },
+    {
+      "type": "calculation",
+      "anchor": "exr:numerical-analysis-order-eight",
+      "difficulty": "medium",
+      "originality_signature": "numerical-analysis-order-eight-original",
+      "solution_anchor": "sol:numerical-analysis-order-eight"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:error-estimation-synthesis",
-      "difficulty": "medium",
-      "originality_signature": "error-estimation-synthesis-original",
-      "solution_anchor": "sol:error-estimation-synthesis"
+      "anchor": "exr:numerical-analysis-residual-limit",
+      "difficulty": "challenge",
+      "originality_signature": "numerical-analysis-residual-limit-original",
+      "solution_anchor": "sol:numerical-analysis-residual-limit"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:error-estimation-concept",
-      "exercise_anchor": "exr:error-estimation-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:numerical-analysis-dominant-source",
+      "exercise_anchor": "exr:numerical-analysis-dominant-source",
+      "solution": "Discretization choices suggest truncation; tiny subtractive steps suggest roundoff; sensitive maps suggest conditioning."
     },
     {
-      "anchor": "sol:error-estimation-synthesis",
-      "exercise_anchor": "exr:error-estimation-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:numerical-analysis-order-eight",
+      "exercise_anchor": "exr:numerical-analysis-order-eight",
+      "solution": "`2^p=8`, so `p=3`."
+    },
+    {
+      "anchor": "sol:numerical-analysis-residual-limit",
+      "exercise_anchor": "exr:numerical-analysis-residual-limit",
+      "solution": "Residual needs conditioning or stability information before it becomes an error bound."
     }
   ]
 }

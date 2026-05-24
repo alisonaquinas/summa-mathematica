@@ -3,17 +3,35 @@
   "definitions": [
     {
       "id": "def:numerical-analysis-root-finding",
-      "term": "Root Finding"
+      "deps": []
+    },
+    {
+      "id": "def:numerical-analysis-newton-method",
+      "deps": [
+        "def:numerical-analysis-root-finding"
+      ]
+    },
+    {
+      "id": "def:numerical-analysis-convergence-order",
+      "deps": [
+        "def:numerical-analysis-root-finding"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:numerical-analysis-root-finding-test",
-      "term": "Root Finding Test"
+      "deps": [
+        "def:numerical-analysis-root-finding",
+        "def:numerical-analysis-newton-method",
+        "def:numerical-analysis-convergence-order"
+      ]
     }
   ],
   "exports": [
     "def:numerical-analysis-root-finding",
+    "def:numerical-analysis-newton-method",
+    "def:numerical-analysis-convergence-order",
     "thm:numerical-analysis-root-finding-test"
   ]
 }

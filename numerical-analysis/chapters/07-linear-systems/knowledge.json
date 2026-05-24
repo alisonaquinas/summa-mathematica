@@ -3,17 +3,35 @@
   "definitions": [
     {
       "id": "def:numerical-analysis-linear-systems",
-      "term": "Linear Systems"
+      "deps": []
+    },
+    {
+      "id": "def:numerical-analysis-pivoting",
+      "deps": [
+        "def:numerical-analysis-linear-systems"
+      ]
+    },
+    {
+      "id": "def:numerical-analysis-lu-factorization",
+      "deps": [
+        "def:numerical-analysis-linear-systems"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:numerical-analysis-linear-systems-test",
-      "term": "Linear Systems Test"
+      "deps": [
+        "def:numerical-analysis-linear-systems",
+        "def:numerical-analysis-pivoting",
+        "def:numerical-analysis-lu-factorization"
+      ]
     }
   ],
   "exports": [
     "def:numerical-analysis-linear-systems",
+    "def:numerical-analysis-pivoting",
+    "def:numerical-analysis-lu-factorization",
     "thm:numerical-analysis-linear-systems-test"
   ]
 }

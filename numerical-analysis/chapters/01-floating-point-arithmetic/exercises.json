@@ -2,29 +2,41 @@
   "exercises": [
     {
       "type": "concept-check",
-      "anchor": "exr:floating-point-arithmetic-concept",
+      "anchor": "exr:numerical-analysis-error-measures",
       "difficulty": "routine",
-      "originality_signature": "floating-point-arithmetic-concept-original",
-      "solution_anchor": "sol:floating-point-arithmetic-concept"
+      "originality_signature": "numerical-analysis-error-measures-original",
+      "solution_anchor": "sol:numerical-analysis-error-measures"
+    },
+    {
+      "type": "calculation",
+      "anchor": "exr:numerical-analysis-cancellation-repair",
+      "difficulty": "medium",
+      "originality_signature": "numerical-analysis-cancellation-repair-original",
+      "solution_anchor": "sol:numerical-analysis-cancellation-repair"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:floating-point-arithmetic-synthesis",
-      "difficulty": "medium",
-      "originality_signature": "floating-point-arithmetic-synthesis-original",
-      "solution_anchor": "sol:floating-point-arithmetic-synthesis"
+      "anchor": "exr:numerical-analysis-roundoff-truncation",
+      "difficulty": "challenge",
+      "originality_signature": "numerical-analysis-roundoff-truncation-original",
+      "solution_anchor": "sol:numerical-analysis-roundoff-truncation"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:floating-point-arithmetic-concept",
-      "exercise_anchor": "exr:floating-point-arithmetic-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:numerical-analysis-error-measures",
+      "exercise_anchor": "exr:numerical-analysis-error-measures",
+      "solution": "Use `|x-xhat|` and `|x-xhat|/|x|`, then interpret the relative value only when the exact value is safely away from zero."
     },
     {
-      "anchor": "sol:floating-point-arithmetic-synthesis",
-      "exercise_anchor": "exr:floating-point-arithmetic-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:numerical-analysis-cancellation-repair",
+      "exercise_anchor": "exr:numerical-analysis-cancellation-repair",
+      "solution": "The numerator subtracts nearly equal values; use `1-cos h=2 sin^2(h/2)` to avoid the direct cancellation."
+    },
+    {
+      "anchor": "sol:numerical-analysis-roundoff-truncation",
+      "exercise_anchor": "exr:numerical-analysis-roundoff-truncation",
+      "solution": "Subtractive formulas divide small representation errors by the step size, so roundoff amplification can grow as the step shrinks."
     }
   ]
 }

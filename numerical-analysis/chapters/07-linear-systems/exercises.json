@@ -2,29 +2,41 @@
   "exercises": [
     {
       "type": "concept-check",
-      "anchor": "exr:linear-systems-concept",
+      "anchor": "exr:numerical-analysis-pa-lu",
       "difficulty": "routine",
-      "originality_signature": "linear-systems-concept-original",
-      "solution_anchor": "sol:linear-systems-concept"
+      "originality_signature": "numerical-analysis-pa-lu-original",
+      "solution_anchor": "sol:numerical-analysis-pa-lu"
+    },
+    {
+      "type": "calculation",
+      "anchor": "exr:numerical-analysis-cholesky",
+      "difficulty": "medium",
+      "originality_signature": "numerical-analysis-cholesky-original",
+      "solution_anchor": "sol:numerical-analysis-cholesky"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:linear-systems-synthesis",
-      "difficulty": "medium",
-      "originality_signature": "linear-systems-synthesis-original",
-      "solution_anchor": "sol:linear-systems-synthesis"
+      "anchor": "exr:numerical-analysis-residual-bound",
+      "difficulty": "challenge",
+      "originality_signature": "numerical-analysis-residual-bound-original",
+      "solution_anchor": "sol:numerical-analysis-residual-bound"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:linear-systems-concept",
-      "exercise_anchor": "exr:linear-systems-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:numerical-analysis-pa-lu",
+      "exercise_anchor": "exr:numerical-analysis-pa-lu",
+      "solution": "`P` records row swaps used for pivoting."
     },
     {
-      "anchor": "sol:linear-systems-synthesis",
-      "exercise_anchor": "exr:linear-systems-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:numerical-analysis-cholesky",
+      "exercise_anchor": "exr:numerical-analysis-cholesky",
+      "solution": "Use it for symmetric positive definite matrices."
+    },
+    {
+      "anchor": "sol:numerical-analysis-residual-bound",
+      "exercise_anchor": "exr:numerical-analysis-residual-bound",
+      "solution": "Residual measures equation mismatch; conditioning controls how that mismatch affects the solution."
     }
   ]
 }

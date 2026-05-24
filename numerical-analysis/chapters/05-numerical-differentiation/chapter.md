@@ -2,10 +2,20 @@
 title: Numerical Differentiation
 status: tested
 sources:
-  - numerical-analysis-repo-derived §5
-kg_deps: []
+  - numerical-analysis-repo-derived section 5
+kg_deps:
+  def:numerical-analysis-central-difference:
+    - def:numerical-analysis-numerical-differentiation
+  def:numerical-analysis-richardson-extrapolation:
+    - def:numerical-analysis-numerical-differentiation
+  thm:numerical-analysis-numerical-differentiation-test:
+    - def:numerical-analysis-numerical-differentiation
+    - def:numerical-analysis-central-difference
+    - def:numerical-analysis-richardson-extrapolation
 exports:
   - def:numerical-analysis-numerical-differentiation
+  - def:numerical-analysis-central-difference
+  - def:numerical-analysis-richardson-extrapolation
   - thm:numerical-analysis-numerical-differentiation-test
 ---
 
@@ -13,101 +23,84 @@ exports:
 
 ## Question
 
-How should a learner use numerical differentiation in Numerical Analysis without relying on
-memorized patterns?
-
-## Learning Targets
-
-- Identify the mathematical object controlled by numerical differentiation.
-- State the operation or method that is allowed in this chapter.
-- Check a proposed answer against the original condition, not against memory.
-- Explain one common failure mode and how to avoid it.
-
-## Prerequisites
-
-This chapter assumes the earlier book prerequisites and the preceding chapters
-in this volume. The immediate dependency is conceptual: the learner must know
-what counts as a valid object before applying a method to it.
+How should derivatives be approximated from nearby values while balancing truncation and roundoff error?
 
 ## Objections
 
-One objection says that numerical differentiation is mainly a list of techniques, so a
-definition-first treatment slows the learner down. Another objection says that
-worked examples are enough because the student can imitate the visible steps.
+One objection says that the method is only a computational recipe, so definitions and hypotheses can wait until after the answer is computed.
+
+Another objection says that a small printed residual or a plausible graph is enough evidence of correctness.
+
+A third objection says that error analysis is optional once a standard algorithm has been selected.
 
 ## On The Contrary
 
-A procedure is reliable only when the object, allowed move, and verification
-test are all visible.
+Difference quotients improve as Taylor truncation decreases, but finite-precision subtraction and division by small steps amplify roundoff.
 
 ## Main Answer
 
-> [!def] Numerical Differentiation Anchor {#def:numerical-analysis-numerical-differentiation}
-> Numerical Analysis studies approximations to mathematical problems together with their error and stability behavior. This chapter places numerical differentiation
-> inside that setting and identifies what can be changed, compared, estimated,
-> or proved without changing the claim being made.
+> [!def] Forward difference {#def:numerical-analysis-numerical-differentiation}
+> The forward difference `(f(x+h)-f(x))/h` has first-order truncation error for smooth functions.
 
-The useful habit is to separate four pieces.
+> [!def] Central difference {#def:numerical-analysis-central-difference}
+> The central difference `(f(x+h)-f(x-h))/(2h)` has second-order truncation error for smooth functions.
 
-| Piece | What to ask in this chapter |
-|-------|-----------------------------|
-| Object | Which object in the chapter is actually under discussion? |
-| Allowed move | How may we replace an exact object by an algorithm whose error can be bounded or monitored? |
-| Invariant | What stays true while the representation changes? |
-| Test | How do we track residuals, conditioning, convergence rate, and floating-point sensitivity? |
+> [!def] Richardson extrapolation {#def:numerical-analysis-richardson-extrapolation}
+> Richardson extrapolation combines approximations at related step sizes to cancel a known leading error term.
 
-For numerical differentiation, the learner should first name the object and then choose the
-method. This order matters because the same visible symbol can have different
-roles in different contexts: it may be data, a variable, a function, a map, a
-space, a graph, an operator, or a statement. The method is justified only after
-that role is fixed.
+Taylor expansion gives the forward and backward formulas and shows their first-order truncation error.
+Symmetric subtraction cancels the first-order term and gives the central difference its second-order behavior.
+A simple total-error model is `C_1 h^p + C_2 u/h`, where the first term is truncation and the second is roundoff amplification.
+Richardson extrapolation uses `D(h)=D+c h^p+...` to remove the leading term when the asymptotic model is valid.
 
 ### Working Method
 
-1. Restate the task in the vocabulary of Numerical Analysis.
-2. Identify the object and the condition it must satisfy.
-3. Apply the chapter method: replace an exact object by an algorithm whose error can be bounded or monitored.
-4. Record the invariant or hypothesis that makes the move legitimate.
-5. Check the result: track residuals, conditioning, convergence rate, and floating-point sensitivity.
+1. State the exact mathematical target and the available numerical data.
+2. Choose a method whose hypotheses match the target.
+3. State the relevant scale: norm, tolerance, step size, mesh, or residual.
+4. Carry out the computation while tracking conditioning and stability limits.
+5. Verify the result with a residual, perturbation, refinement, or invariant check.
 
-> [!example] Original worked check {#ex:numerical-differentiation-check}
-> **Problem.** Use numerical differentiation in a small constructed case.
-> **Setup.** Bisection halves an interval containing a sign change, so the interval length gives an error bound.
+> [!example] Central difference for sine {#ex:numerical-analysis-central-sine}
+> **Problem.** Central difference for sine.
+> **Setup.** Approximate `d/dx sin x` at zero with `h=0.1`.
 > **Steps.**
-> 1. Name the object.
-> 2. State the allowed move.
-> 3. Carry out the move without dropping hypotheses.
-> 4. Check the result against the original condition.
-> **Answer.** The response is acceptable only when the object, move, invariant,
-> and check are all explicit.
-> **Check.** The verification uses the chapter condition rather than copied
-> wording from a source.
+> 1. Compute `(sin(0.1)-sin(-0.1))/0.2`.
+> 2. This equals `sin(0.1)/0.1`.
+> 3. The value is about `0.998334`.
+> **Answer.** The estimate is close to the exact derivative `1`.
+> **Check.** Halving `h` should reduce truncation by about four until roundoff dominates.
+
+> [!example] Richardson correction {#ex:numerical-analysis-richardson}
+> **Problem.** Richardson correction.
+> **Setup.** Suppose central estimates are `D(h)=1.0100` and `D(h/2)=1.0025`.
+> **Steps.**
+> 1. Use order `p=2`.
+> 2. Compute `(4D(h/2)-D(h))/3`.
+> 3. The result is `1.0000`.
+> **Answer.** The leading second-order error cancels.
+> **Check.** The check depends on the assumed expansion.
 
 > [!thm] Numerical Differentiation Test {#thm:numerical-analysis-numerical-differentiation-test}
-> A solution using numerical differentiation is complete when it states the object, names
-> the allowed move, preserves the relevant invariant, and verifies the result
-> by the chapter test.
+> A solution using numerical differentiation is complete when it states the target, names the method, checks the hypotheses, reports the error scale, and verifies the computed result against the original numerical question.
 > [!proof]
-> Naming the object fixes the type of claim. Naming the move gives the rule
-> being used. Preserving the invariant prevents a disguised change of problem.
-> The final check shows that the proposed answer satisfies the original
-> condition and not merely a similar-looking exercise.
+> The target fixes what the computation is supposed to approximate. The method and hypotheses say when the approximation is legitimate. The error scale prevents unqualified digit claims. The final check connects the computed object back to the original problem rather than to a copied pattern.
 
 ## Common Failure Mode
 
-The most common failure here is reporting a computed number without a residual, tolerance, or stability check. The repair is to write the
-object and the test before doing any calculation, proof step, or algorithmic
-transformation.
+The common failure is to report a number or formula without the assumptions and verification evidence that make it numerically meaningful. The repair is to write the target, method, error scale, and check before interpreting the result.
 
 ## Practice Directions
 
-- Give one routine example where the chapter method applies directly.
-- Give one near-miss where a hypothesis fails.
-- Explain why the verification test detects the failure.
-- Create a new exercise by changing the object while keeping the same method.
+- Work one routine computation with all hypotheses named.
+- Work one near-miss where a method assumption fails.
+- Include one residual, refinement, perturbation, conditioning, or stability check.
+- Explain what the computed answer does and does not prove.
 
 ## Replies
 
-To the first objection: procedures are included, but they are organized by the
-object and invariant they act on. To the second: examples help after the
-definition is stable; without the definition, imitation has no reliable target.
+To the first objection: a recipe becomes numerical analysis only when the object and hypotheses are visible.
+
+To the second objection: residuals and plots are useful evidence only after scale and conditioning have been stated.
+
+To the third objection: standard algorithms still require an error model and a verification check for the problem at hand.

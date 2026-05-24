@@ -1,13 +1,15 @@
-# Outline
+# Numerical Differentiation Outline
 
-## Anchors
+## Anchor Plan
+- `def:numerical-analysis-numerical-differentiation` - Forward difference.
+- `def:numerical-analysis-central-difference` - Central difference.
+- `def:numerical-analysis-richardson-extrapolation` - Richardson extrapolation.
+- `thm:numerical-analysis-numerical-differentiation-test` - chapter-level verification test.
 
-- `def:numerical-analysis-numerical-differentiation`
-- `thm:numerical-analysis-numerical-differentiation-test`
+## Section Plan
 
-## Sections
-
-1. Question and objections.
-2. Definition.
-3. Test theorem.
-4. Replies and exercises.
+1. Aquinas-style question, objections, and contrary.
+2. Definitions and method-specific formulas.
+3. Worked examples with numerical checks.
+4. Common failure mode and practice directions.
+5. Replies tied to verification discipline.

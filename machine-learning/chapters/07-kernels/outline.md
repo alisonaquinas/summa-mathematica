@@ -2,24 +2,20 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on kernels.
+Teach kernels as inner products in implicit feature spaces and as Gram-matrix machinery for margin methods.
 
 ## Sequence
 
-- Feature maps
-- kernels as inner products
-- Gram matrices
-- positive semidefinite intuition
-- kernel trick
-- polynomial
-- Gaussian/RBF kernels
-- margins
-- worked routine example
-- diagnostic example
-- practice with verification
+- Kernel formula $k(x,z)$
+- Gram matrix $K_{ij}$
+- PSD requirement
+- Polynomial and RBF kernels
+- SVM/margin context
+- Worked Gram matrix
+- Feature-space diagnostic
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- Compute a small Gram matrix.
+- Explain why PSD matters.
+- Distinguish linear in feature space from linear in input space.

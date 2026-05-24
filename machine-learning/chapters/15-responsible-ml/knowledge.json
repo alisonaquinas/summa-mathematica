@@ -9,13 +9,8 @@
   "theorems": [
     {
       "id": "thm:machine-learning-responsible-ml-test",
-      "deps": [
-        "def:machine-learning-responsible-ml"
-      ]
+      "deps": []
     }
   ],
-  "exports": [
-    "def:machine-learning-responsible-ml",
-    "thm:machine-learning-responsible-ml-test"
-  ]
+  "exports": []
 }

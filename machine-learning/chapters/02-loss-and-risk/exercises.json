@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:02-loss-and-risk-routine",
       "difficulty": "routine",
-      "originality_signature": "02-loss-and-risk-routine-signature",
+      "prompt": "For y=(1,4) and predictions (3,3), compute MSE and MAE.",
+      "originality_signature": "02-loss-risk-routine-mse-mae",
       "solution_anchor": "sol:02-loss-and-risk-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:02-loss-and-risk-conceptual",
       "difficulty": "medium",
-      "originality_signature": "02-loss-and-risk-conceptual-signature",
+      "prompt": "Why can the model with lower training empirical risk have higher test risk?",
+      "originality_signature": "02-loss-risk-conceptual-generalization",
       "solution_anchor": "sol:02-loss-and-risk-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:02-loss-and-risk-derivation",
       "difficulty": "medium",
-      "originality_signature": "02-loss-and-risk-derivation-signature",
+      "prompt": "For true binary label y=1 and predicted probability p=0.25, compute cross-entropy loss.",
+      "originality_signature": "02-loss-risk-derivation-cross-entropy",
       "solution_anchor": "sol:02-loss-and-risk-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:02-loss-and-risk-synthesis",
       "difficulty": "medium",
-      "originality_signature": "02-loss-and-risk-synthesis-signature",
+      "prompt": "Choose a loss for predicting house prices with severe outliers and justify it.",
+      "originality_signature": "02-loss-risk-synthesis-outliers",
       "solution_anchor": "sol:02-loss-and-risk-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:02-loss-and-risk-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "02-loss-and-risk-error-diagnosis-signature",
+      "prompt": "A team optimizes log loss but reports only accuracy. What is missing?",
+      "originality_signature": "02-loss-risk-error-metric-mismatch",
       "solution_anchor": "sol:02-loss-and-risk-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:02-loss-and-risk-routine",
       "exercise_anchor": "exr:02-loss-and-risk-routine",
-      "solution": "For loss and risk, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Errors are 2 and -1; squared errors 4 and 1 give MSE 2.5; absolute errors 2 and 1 give MAE 1.5."
     },
     {
       "anchor": "sol:02-loss-and-risk-conceptual",
       "exercise_anchor": "exr:02-loss-and-risk-conceptual",
-      "solution": "For loss and risk, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "It may overfit training idiosyncrasies; empirical risk is measured on observed training data, while test risk estimates future data behavior."
     },
     {
       "anchor": "sol:02-loss-and-risk-derivation",
       "exercise_anchor": "exr:02-loss-and-risk-derivation",
-      "solution": "For loss and risk, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Loss is -log(0.25), about 1.386 with natural log."
     },
     {
       "anchor": "sol:02-loss-and-risk-synthesis",
       "exercise_anchor": "exr:02-loss-and-risk-synthesis",
-      "solution": "For loss and risk, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "MAE or Huber loss is often preferable because squared loss gives very large leverage to outliers; validation should confirm the choice."
     },
     {
       "anchor": "sol:02-loss-and-risk-error-diagnosis",
       "exercise_anchor": "exr:02-loss-and-risk-error-diagnosis",
-      "solution": "For loss and risk, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The report misses probability quality and calibration; include log loss, calibration, and explain why accuracy is also relevant."
     }
   ]
 }

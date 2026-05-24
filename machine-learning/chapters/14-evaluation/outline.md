@@ -2,24 +2,21 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on evaluation.
+Teach split protocols, metrics, leakage checks, uncertainty, calibration, and model selection.
 
 ## Sequence
 
-- Train/validation/test splits
-- cross-validation
-- leakage
-- metrics by task
-- calibration
-- uncertainty
-- learning curves
-- model selection
-- worked routine example
-- diagnostic example
-- practice with verification
+- Train/validation/test roles
+- Cross-validation
+- Leakage audit
+- Regression and classification metrics
+- Calibration
+- Standard-error estimate
+- Accuracy uncertainty example
+- Future-feature leakage diagnostic
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- Compute a metric and uncertainty estimate.
+- Identify leakage from prediction-time mismatch.
+- Explain why test-set selection contaminates evidence.

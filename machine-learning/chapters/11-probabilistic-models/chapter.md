@@ -2,9 +2,15 @@
 title: Probabilistic Models
 status: tested
 sources:
-  - machine-learning-repo-derived §11
+  - machine-learning-repo-derived ch.teaching-synthesis
+  - docs/machine-learning-source-notes.md
+  - docs/machine-learning-cross-index.md
+  - Barber Ch 1
+  - Barber Ch 3
+  - Barber Ch 11
 kg_deps:
-  def:machine-learning-probabilistic-models: []
+  def:machine-learning-probabilistic-models:
+    - def:machine-learning-loss-and-risk
   thm:machine-learning-probabilistic-models-test:
     - def:machine-learning-probabilistic-models
 exports:
@@ -16,103 +22,70 @@ exports:
 
 ## Question
 
-How should a learner use probabilistic models without treating it as a memorized
-formula list?
+How do probabilistic models turn assumptions into likelihoods, posteriors, and latent-variable learning?
 
-## Objections
-
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
-
-## On The Contrary
-
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
-
-## Main Answer
+## Answer
 
 > [!def] Machine Learning Probabilistic Models {#def:machine-learning-probabilistic-models}
-> In this chapter, machine learning probabilistic models means the structured object or method used to handle Probability models for learning, likelihood, posterior, Bayes rule.
+> A probabilistic model specifies random variables and a joint distribution. Learning fits parameters by likelihood, posterior inference, or latent-variable procedures. Bayes' rule gives $p(\theta\mid D)\propto p(D\mid\theta)p(\theta)$.
+
+A directed graphical model factorizes according to parents:
+
+$$
+p(x_1,\ldots,x_m)=\prod_{j=1}^m p(x_j\mid \mathrm{pa}(x_j)).
+$$
+
+For iid data, likelihood is:
+
+$$
+L(\theta)=p(D\mid\theta)=\prod_{i=1}^n p(x_i\mid\theta),
+\qquad
+\log L(\theta)=\sum_i\log p(x_i\mid\theta).
+$$
+
+With latent variables $z_i$, EM alternates expected latent assignments and parameter refits: E-step compute responsibilities under current parameters; M-step maximize expected complete-data log likelihood.
 
 > [!thm] Machine Learning Probabilistic Models Test {#thm:machine-learning-probabilistic-models-test}
-> A solution for probabilistic models is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> A probabilistic-model answer is complete when it states variables, factorization, observed versus latent quantities, likelihood or posterior, and inference or learning algorithm.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Probability calculations depend on the factorization and on what is observed. Hidden variables require inference before parameter updates can be interpreted.
 
-The load-bearing ideas are:
-
-- Probability models for learning
-- likelihood
-- posterior
-- Bayes rule
-- naive Bayes
-- graphical models
-- conditional independence
-- latent variables
-
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
-
-The recommended specification for this chapter is: Probability models for learning, likelihood, posterior, Bayes rule, naive Bayes, graphical models, conditional independence, latent variables, EM, Bayesian model selection..
-The material standard is: Gives likelihood and posterior formulas and one latent-variable setup; aligns with Barber Ch 1 to 4, 9 to 12, 20 to 22, MML Ch 6 and 11, and probabilistic cross-index entries; includes a worked Bayes or EM step; exercises must require factorization, posterior update, or model-selection reasoning; handles probability prerequisites explicitly..
-
-> [!example] Routine construction {#ex:11-probabilistic-models-routine}
-> **Problem.** Build a small example involving Probability models for learning.
+> [!example] Bayes update {#ex:11-probabilistic-models-routine}
+> **Problem.** A disease has prior $P(D)=0.01$. A test has sensitivity $0.9$ and false-positive rate $0.05$. Compute $P(D\mid +)$.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Use Bayes' rule.
 >
 > **Steps.**
+> 1. Numerator is $0.9(0.01)=0.009$.
+> 2. Evidence is $0.009+0.05(0.99)=0.0585$.
+> 3. Posterior is $0.009/0.0585\approx0.154$.
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> **Answer.** Positive test probability of disease is about $15.4\%$.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** High sensitivity does not overcome a low base rate by itself.
 
-> [!example] Diagnostic check {#ex:11-probabilistic-models-diagnostic}
-> **Problem.** Explain how a solution can fail when handling likelihood.
+> [!example] EM diagnostic {#ex:11-probabilistic-models-diagnostic}
+> **Problem.** In a two-component mixture, a point has responsibilities $(0.8,0.2)$, but a student assigns it fully to component 1 during the E-step.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Soft EM uses expected assignments.
 >
 > **Steps.**
+> 1. Keep fractional weights in sufficient statistics.
+> 2. Use $0.8$ of the point for component 1 and $0.2$ for component 2.
+> 3. Hard assignment is a different algorithm.
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> **Answer.** The student's update is not standard soft EM.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Latent uncertainty should be carried into the M-step.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. List variables and observed data.
+2. Draw or write factorization.
+3. Write likelihood, posterior, or predictive distribution.
+4. Choose exact inference, EM, variational inference, or sampling.
+5. Check normalization and conditioning.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
-
-## Replies
-
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+The common failure is conditioning on the wrong event. Repair by writing numerator and evidence explicitly before simplifying.

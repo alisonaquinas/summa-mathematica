@@ -2,9 +2,16 @@
 title: Evaluation
 status: tested
 sources:
-  - machine-learning-repo-derived §14
+  - machine-learning-repo-derived ch.teaching-synthesis
+  - docs/machine-learning-source-notes.md
+  - docs/machine-learning-cross-index.md
+  - MML Ch 8
+  - Barber Ch 13
+  - Goodfellow Deep Learning practical methodology
 kg_deps:
-  def:machine-learning-evaluation: []
+  def:machine-learning-evaluation:
+    - def:machine-learning-loss-and-risk
+    - def:machine-learning-classification
   thm:machine-learning-evaluation-test:
     - def:machine-learning-evaluation
 exports:
@@ -16,103 +23,68 @@ exports:
 
 ## Question
 
-How should a learner use evaluation without treating it as a memorized
-formula list?
+How should model performance be measured without leaking information or overstating certainty?
 
-## Objections
-
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
-
-## On The Contrary
-
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
-
-## Main Answer
+## Answer
 
 > [!def] Machine Learning Evaluation {#def:machine-learning-evaluation}
-> In this chapter, machine learning evaluation means the structured object or method used to handle Train/validation/test splits, cross-validation, leakage, metrics by task.
+> Evaluation estimates how a trained model will perform on future data. It requires a split protocol, task metric, baseline, leakage check, uncertainty estimate, and model-selection rule.
+
+Use training data to fit parameters, validation data to tune choices, and test data once for final reporting. Cross-validation repeats this when data are limited. Leakage occurs when training uses information unavailable at prediction time or information from validation/test examples.
+
+For regression:
+
+$$
+\mathrm{RMSE}=\sqrt{{1\over n}\sum_i(\hat y_i-y_i)^2}.
+$$
+
+For probabilistic classification, calibration asks whether events predicted with probability $0.8$ happen about $80\%$ of the time. For a test accuracy $\hat p$ on $n$ iid cases, a rough standard error is:
+
+$$
+\mathrm{SE}\approx \sqrt{\hat p(1-\hat p)/n}.
+$$
 
 > [!thm] Machine Learning Evaluation Test {#thm:machine-learning-evaluation-test}
-> A solution for evaluation is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> An evaluation report is complete only when it states split construction, metric formulas, baseline comparison, leakage audit, uncertainty, and selection path.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Metrics without split context can be contaminated. Point estimates without uncertainty can overstate small differences. Baselines and selection path make the reported number interpretable.
 
-The load-bearing ideas are:
-
-- Train/validation/test splits
-- cross-validation
-- leakage
-- metrics by task
-- calibration
-- uncertainty
-- learning curves
-- model selection
-
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
-
-The recommended specification for this chapter is: Train/validation/test splits, cross-validation, leakage, metrics by task, calibration, uncertainty, learning curves, model selection, statistical uncertainty in evaluation, error analysis..
-The material standard is: Includes formulas or procedures for at least classification, regression, and probabilistic evaluation; aligns with MML Ch 8.6, Barber model selection, optimization/generalization notes, and glossary terms; includes one leakage scenario and one metric-computation exercise; requires evaluation before responsible-ML claims..
-
-> [!example] Routine construction {#ex:14-evaluation-routine}
-> **Problem.** Build a small example involving Train/validation/test splits.
+> [!example] Accuracy uncertainty {#ex:14-evaluation-routine}
+> **Problem.** A classifier gets 84 correct on 100 test examples. Estimate accuracy and a rough two-standard-error interval.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** $\hat p=0.84$, $n=100$.
 >
 > **Steps.**
+> 1. Accuracy is $0.84$.
+> 2. SE is $\sqrt{0.84(0.16)/100}\approx0.0367$.
+> 3. Two-SE interval is about $0.84\pm0.073$.
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> **Answer.** Report about $84\%$ accuracy, with rough interval $76.7\%$ to $91.3\%$.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** A competing model at $86\%$ is not clearly better from this test alone.
 
-> [!example] Diagnostic check {#ex:14-evaluation-diagnostic}
-> **Problem.** Explain how a solution can fail when handling cross-validation.
+> [!example] Leakage diagnostic {#ex:14-evaluation-diagnostic}
+> **Problem.** A hospital readmission model uses "billing code assigned after readmission" as a feature.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** The feature is unavailable at prediction time.
 >
 > **Steps.**
+> 1. Identify prediction time.
+> 2. Remove future-derived columns.
+> 3. Rebuild splits by patient or time if records repeat.
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> **Answer.** The original evaluation is leaked and too optimistic.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** A valid feature must be available when the decision is made.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Freeze data split before tuning.
+2. Choose metric tied to task cost.
+3. Compare to simple and previous baselines.
+4. Audit leakage and distribution mismatch.
+5. Report uncertainty and selection process.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
-
-## Replies
-
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+The common failure is selecting many models on the test set. Repair by moving selection to validation and using test once.

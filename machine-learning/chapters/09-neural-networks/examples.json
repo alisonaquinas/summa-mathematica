@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:09-neural-networks-routine",
-    "problem": "Build a small example involving Neurons as affine maps plus nonlinearities.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Let $x=2$, $w=3$, $b=-1$, activation ReLU, target $y=4$, and output $\\hat y=\\max(0,wx+b)$. Compute prediction and squared-loss gradient with respect to $w$.",
+    "setup": "Pre-activation is $z=3(2)-1=5$, so ReLU derivative is $1$.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Prediction is $\\hat y=5$.",
+      "Loss is ${1\\over2}(5-4)^2=0.5$.",
+      "Gradient is $(\\hat y-y)\\cdot 1\\cdot x=(1)(2)=2$."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "A gradient step updates $w\\leftarrow w-\\eta 2$.",
+    "check": "If $z<0$, the ReLU derivative would be $0$ and this gradient path would shut off."
   },
   {
     "id": "ex:09-neural-networks-diagnostic",
-    "problem": "Explain how a solution can fail when handling MLPs.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Training loss is constant and all ReLU activations in a layer are zero.",
+    "setup": "Dead ReLUs block gradients.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Inspect activation histograms.",
+      "Reduce learning rate or change initialization.",
+      "Consider leaky ReLU or normalization."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "The problem is not lack of epochs; it is broken gradient flow.",
+    "check": "More training repeats the same zero-gradient update."
   }
 ]

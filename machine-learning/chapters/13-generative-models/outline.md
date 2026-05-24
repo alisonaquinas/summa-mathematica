@@ -2,24 +2,21 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on generative models.
+Compare density models, VAEs, GANs, flows, and diffusion by objective, likelihood, and sample behavior.
 
 ## Sequence
 
-- Density estimation
-- sampling
-- latent-variable generative models
-- GMMs
-- VAEs
-- GANs
-- normalizing flows
-- diffusion models at conceptual level
-- worked routine example
-- diagnostic example
-- practice with verification
+- Explicit and implicit generative models
+- Likelihood and sampling rules
+- VAE ELBO
+- GAN adversarial objective
+- Flow change-of-variables likelihood
+- Diffusion/score objective boundary
+- ELBO calculation
+- Mode-collapse diagnostic
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- Compute a simple ELBO.
+- State likelihood tractability for model families.
+- Diagnose fidelity/diversity failures.

@@ -1,7 +1,6 @@
 # Source Map
 
-- Clean-room source: `machine-learning-repo-derived` §5.
-- Boundary source: standard syllabus scope for regularization was checked for
-  topic coverage only.
-- Load-bearing topics: Overfitting, underfitting, capacity, L2/ridge, L1/lasso intuition, weight decay, early stopping, dropout as neural regularization preview.
+- Core docs: `docs/machine-learning-source-notes.md`, `docs/machine-learning-cross-index.md`.
+- Source anchors: MML Ch 8; d2l.ai MLP chapters; Goodfellow Deep Learning Part II.
+- Load-bearing topics: L1/L2 penalties, weight decay, dropout, early stopping, validation curves.
 - Rights status: repository-owned synthesis; no restricted prose copied.

@@ -9,13 +9,8 @@
   "theorems": [
     {
       "id": "thm:machine-learning-optimization-test",
-      "deps": [
-        "def:machine-learning-optimization"
-      ]
+      "deps": []
     }
   ],
-  "exports": [
-    "def:machine-learning-optimization",
-    "thm:machine-learning-optimization-test"
-  ]
+  "exports": []
 }

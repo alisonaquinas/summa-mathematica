@@ -1,7 +1,6 @@
 # Source Map
 
-- Clean-room source: `machine-learning-repo-derived` §7.
-- Boundary source: standard syllabus scope for kernels was checked for
-  topic coverage only.
-- Load-bearing topics: Feature maps, kernels as inner products, Gram matrices, positive semidefinite intuition, kernel trick, polynomial, Gaussian/RBF kernels, margins.
+- Core docs: `docs/machine-learning-source-notes.md`, `docs/machine-learning-cross-index.md`.
+- Source anchors: MML Ch 12; Smola Ch 6; Barber Ch 19.
+- Load-bearing topics: feature maps, Gram matrices, positive semidefiniteness, RBF kernels, margins, support vectors.
 - Rights status: repository-owned synthesis; no restricted prose copied.

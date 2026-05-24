@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:04-optimization-routine",
-    "problem": "Build a small example involving Objective functions.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Minimize $J(w)=(w-3)^2$ from $w_0=1$ with learning rate $\\eta=0.25$.",
+    "setup": "Gradient is $J'(w)=2(w-3)$.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "At $w_0=1$, $J'(1)=-4$.",
+      "Update $w_1=1-0.25(-4)=2$.",
+      "New objective is $J(2)=1$, down from $J(1)=4$."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "One step moves $w$ from $1$ to $2$ and reduces loss.",
+    "check": "A step size of $1$ would give $w_1=5$ and the same loss as the start, showing why step size matters."
   },
   {
     "id": "ex:04-optimization-diagnostic",
-    "problem": "Explain how a solution can fail when handling gradients.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "A validation loss rises while training loss falls for ten epochs.",
+    "setup": "The optimizer is still reducing empirical risk on the training split.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Keep the update rule fixed.",
+      "Compare train and validation curves.",
+      "Stop at the epoch with lowest validation loss or add regularization."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "This is overfitting, not necessarily an optimizer bug.",
+    "check": "Optimization success on training data can harm generalization after the validation minimum."
   }
 ]

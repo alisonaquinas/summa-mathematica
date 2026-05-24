@@ -2,24 +2,19 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on regularization.
+Teach regularization as capacity control measured by validation behavior.
 
 ## Sequence
 
-- Overfitting
-- underfitting
-- capacity
-- L2/ridge
-- L1/lasso intuition
-- weight decay
-- early stopping
-- dropout as neural regularization preview
-- worked routine example
-- diagnostic example
-- practice with verification
+- Penalized objectives
+- Ridge, lasso, and weight decay
+- Dropout and early stopping
+- Bias-variance interpretation
+- Ridge numerical comparison
+- Validation-curve model selection
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- Compute a penalized objective.
+- Select model complexity by validation error.
+- Explain why training loss may rise while generalization improves.

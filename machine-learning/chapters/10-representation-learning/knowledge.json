@@ -9,13 +9,8 @@
   "theorems": [
     {
       "id": "thm:machine-learning-representation-learning-test",
-      "deps": [
-        "def:machine-learning-representation-learning"
-      ]
+      "deps": []
     }
   ],
-  "exports": [
-    "def:machine-learning-representation-learning",
-    "thm:machine-learning-representation-learning-test"
-  ]
+  "exports": []
 }

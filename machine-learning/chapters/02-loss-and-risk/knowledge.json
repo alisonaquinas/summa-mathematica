@@ -9,13 +9,8 @@
   "theorems": [
     {
       "id": "thm:machine-learning-loss-and-risk-test",
-      "deps": [
-        "def:machine-learning-loss-and-risk"
-      ]
+      "deps": []
     }
   ],
-  "exports": [
-    "def:machine-learning-loss-and-risk",
-    "thm:machine-learning-loss-and-risk-test"
-  ]
+  "exports": []
 }

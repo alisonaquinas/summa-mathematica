@@ -2,24 +2,20 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on probabilistic models.
+Teach likelihoods, posteriors, graphical factorizations, latent variables, and EM.
 
 ## Sequence
 
-- Probability models for learning
-- likelihood
-- posterior
-- Bayes rule
-- naive Bayes
-- graphical models
-- conditional independence
-- latent variables
-- worked routine example
-- diagnostic example
-- practice with verification
+- Random variables and joint distributions
+- Bayes' rule
+- Iid likelihoods and log likelihoods
+- Graphical-model factorization
+- Latent variables and EM
+- Bayes numerical update
+- Soft-assignment diagnostic
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- Compute a posterior probability.
+- Write a model factorization.
+- Distinguish hard assignments from EM responsibilities.

@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:13-generative-models-routine",
       "difficulty": "routine",
-      "originality_signature": "13-generative-models-routine-signature",
+      "prompt": "A VAE has reconstruction term -20 and KL term 4. Compute the ELBO.",
+      "originality_signature": "13-generative-routine-elbo",
       "solution_anchor": "sol:13-generative-models-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:13-generative-models-conceptual",
       "difficulty": "medium",
-      "originality_signature": "13-generative-models-conceptual-signature",
+      "prompt": "Contrast exact likelihood in flows with implicit sampling in GANs.",
+      "originality_signature": "13-generative-conceptual-likelihood",
       "solution_anchor": "sol:13-generative-models-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:13-generative-models-derivation",
       "difficulty": "medium",
-      "originality_signature": "13-generative-models-derivation-signature",
+      "prompt": "For one-dimensional flow x=2z and base density p_Z(z), write log p_X(x).",
+      "originality_signature": "13-generative-derivation-flow",
       "solution_anchor": "sol:13-generative-models-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:13-generative-models-synthesis",
       "difficulty": "medium",
-      "originality_signature": "13-generative-models-synthesis-signature",
+      "prompt": "Choose a model family when exact likelihood is required for anomaly detection.",
+      "originality_signature": "13-generative-synthesis-anomaly",
       "solution_anchor": "sol:13-generative-models-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:13-generative-models-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "13-generative-models-error-diagnosis-signature",
+      "prompt": "Generated images are sharp but repeat the same few templates. Diagnose.",
+      "originality_signature": "13-generative-error-mode-collapse",
       "solution_anchor": "sol:13-generative-models-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:13-generative-models-routine",
       "exercise_anchor": "exr:13-generative-models-routine",
-      "solution": "For generative models, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "ELBO=-20-4=-24; higher is better."
     },
     {
       "anchor": "sol:13-generative-models-conceptual",
       "exercise_anchor": "exr:13-generative-models-conceptual",
-      "solution": "For generative models, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Flows use invertible maps and change-of-variables for exact likelihood; GANs define a sampler through a generator and usually lack tractable likelihood."
     },
     {
       "anchor": "sol:13-generative-models-derivation",
       "exercise_anchor": "exr:13-generative-models-derivation",
-      "solution": "For generative models, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "z=x/2 and |dz/dx|=1/2, so log p_X(x)=log p_Z(x/2)+log(1/2)."
     },
     {
       "anchor": "sol:13-generative-models-synthesis",
       "exercise_anchor": "exr:13-generative-models-synthesis",
-      "solution": "For generative models, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use a tractable density model such as a normalizing flow or mixture model; GANs are poor if exact likelihood is required."
     },
     {
       "anchor": "sol:13-generative-models-error-diagnosis",
       "exercise_anchor": "exr:13-generative-models-error-diagnosis",
-      "solution": "For generative models, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "This is mode collapse: high local fidelity with poor diversity; evaluate coverage and adjust objective/training."
     }
   ]
 }

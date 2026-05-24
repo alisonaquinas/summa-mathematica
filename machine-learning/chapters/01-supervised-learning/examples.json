@@ -1,26 +1,27 @@
 [
   {
     "id": "ex:01-supervised-learning-routine",
-    "problem": "Build a small example involving Learning setup with examples.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Four apartments have feature $x=(\\text{size in 1000 sq ft},\\text{bedrooms})$ and target $y=\\text{rent in dollars}$: $((0.7,1),1400)$, $((1.0,2),1900)$, $((1.2,2),2100)$, $((1.5,3),2700)$. Specify the supervised task and a baseline.",
+    "setup": "Inputs are two-dimensional real vectors. Targets are real numbers, so the task is regression.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Write $D=\\{(x_i,y_i)\\}_{i=1}^4$ with $x_i\\in\\mathbb R^2$ and $y_i\\in\\mathbb R$.",
+      "Choose a simple class, for example $f_w(x)=w_0+w_1x_1+w_2x_2$.",
+      "Use squared loss $\\ell(\\hat y,y)=(\\hat y-y)^2$.",
+      "Baseline: predict the training mean $(1400+1900+2100+2700)/4=2025$."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "This is supervised regression with linear hypotheses and mean baseline $\\hat y=2025$.",
+    "check": "The target is not an input feature; bedrooms and size may be used to predict rent, but rent cannot be leaked into $x$."
   },
   {
     "id": "ex:01-supervised-learning-diagnostic",
-    "problem": "Explain how a solution can fail when handling features.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "A student has customer records with no churn labels and proposes \"supervised classification.\"",
+    "setup": "Classification requires pairs $(x_i,y_i)$ where $y_i$ is a class label.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Inspect the table: it has demographics and usage features but no churn column.",
+      "Note that $D=\\{x_i\\}$, not $\\{(x_i,y_i)\\}$.",
+      "Reclassify the immediate task as unsupervised segmentation, or collect labels before training a classifier."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "The proposed supervised task is invalid until labels exist.",
+    "check": "A model cannot learn a mapping to a target that is absent from the training data."
   }
 ]

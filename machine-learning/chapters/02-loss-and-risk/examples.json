@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:02-loss-and-risk-routine",
-    "problem": "Build a small example involving Loss functions.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "True values are $y=(3,5,10)$ and predictions are $\\hat y=(2,7,6)$. Compute mean squared error and mean absolute error.",
+    "setup": "Errors are $e=\\hat y-y=(-1,2,-4)$.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Squared errors are $(1,4,16)$.",
+      "Absolute errors are $(1,2,4)$.",
+      "Average each list."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "$\\mathrm{MSE}=(1+4+16)/3=7$. $\\mathrm{MAE}=(1+2+4)/3=7/3$.",
+    "check": "The large error $-4$ dominates MSE more than MAE, so MSE favors models that avoid large misses."
   },
   {
     "id": "ex:02-loss-and-risk-diagnostic",
-    "problem": "Explain how a solution can fail when handling empirical risk.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "For the true class, model A assigns probability $0.8$ and model B assigns $0.4$. Compare cross-entropy loss.",
+    "setup": "Use $\\ell=-\\log p_y$.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Model A loss is $-\\log(0.8)\\approx 0.223$.",
+      "Model B loss is $-\\log(0.4)\\approx 0.916$.",
+      "Lower loss means better calibrated confidence on this case."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "Model A has smaller loss.",
+    "check": "Accuracy alone would miss this distinction if both models predicted the same class."
   }
 ]

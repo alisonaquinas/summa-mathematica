@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:16-machine-learning-synthesis-routine",
-    "problem": "Build a small example involving End-to-end ML workflow: problem framing.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "A tabular credit-risk task has 20 interpretable features, 50,000 labeled examples, class imbalance, and a requirement to explain adverse decisions.",
+    "setup": "The task is supervised binary classification with high governance demand.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Use majority and logistic-regression baselines.",
+      "Compare regularized linear model, tree ensemble, and calibrated probabilities.",
+      "Evaluate precision/recall, subgroup metrics, calibration, and explanation quality."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "Start with regularized logistic regression; test tree ensemble only if it improves validation metrics without breaking explanation and fairness constraints.",
+    "check": "A deep model is not automatically justified by dataset size when governance and tabular structure dominate."
   },
   {
     "id": "ex:16-machine-learning-synthesis-diagnostic",
-    "problem": "Explain how a solution can fail when handling data.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "A team reports 99 percent test accuracy after trying 80 feature sets and selecting the best test result.",
+    "setup": "Test data was used for model selection.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Mark the reported test score as contaminated.",
+      "Create a validation protocol for feature/model selection.",
+      "Evaluate once on a new untouched test set if possible."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "The result is not credible as final generalization evidence.",
+    "check": "The issue is workflow leakage, not the accuracy formula."
   }
 ]

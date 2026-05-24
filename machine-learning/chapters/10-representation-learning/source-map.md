@@ -1,7 +1,6 @@
 # Source Map
 
-- Clean-room source: `machine-learning-repo-derived` §10.
-- Boundary source: standard syllabus scope for representation learning was checked for
-  topic coverage only.
-- Load-bearing topics: Learned features, embeddings, hidden layers as representations, PCA as linear representation, autoencoder preview, transfer learning, representation quality, invariance.
+- Core docs: `docs/machine-learning-source-notes.md`, `docs/machine-learning-cross-index.md`.
+- Source anchors: MML Ch 10; Barber Ch 15; Goodfellow Deep Learning Part III.
+- Load-bearing topics: PCA, embeddings, autoencoders, transfer learning, invariance, representation evaluation.
 - Rights status: repository-owned synthesis; no restricted prose copied.

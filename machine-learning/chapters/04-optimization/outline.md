@@ -2,24 +2,20 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on optimization.
+Show how objectives become gradient-based training loops.
 
 ## Sequence
 
-- Objective functions
-- gradients
-- gradient descent
-- SGD
-- minibatches
-- step size
-- convex vs nonconvex objectives
-- momentum or adaptive optimizer overview
-- worked routine example
-- diagnostic example
-- practice with verification
+- Objective $J(\theta)$ from empirical risk
+- Full-batch gradient descent
+- SGD and minibatch estimates
+- Step size and stopping rule
+- Convex vs nonconvex behavior
+- One-step numerical example
+- Validation-curve diagnostic
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- Compute a gradient update.
+- Write a minibatch training loop.
+- Distinguish optimization failure from overfitting.

@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:11-probabilistic-models-routine",
       "difficulty": "routine",
-      "originality_signature": "11-probabilistic-models-routine-signature",
+      "prompt": "Given prior P(A)=0.2, likelihood P(+|A)=0.9, and P(+|not A)=0.1, compute P(A|+).",
+      "originality_signature": "11-prob-routine-bayes",
       "solution_anchor": "sol:11-probabilistic-models-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:11-probabilistic-models-conceptual",
       "difficulty": "medium",
-      "originality_signature": "11-probabilistic-models-conceptual-signature",
+      "prompt": "Why should a graphical-model answer state conditional independence assumptions?",
+      "originality_signature": "11-prob-conceptual-factorization",
       "solution_anchor": "sol:11-probabilistic-models-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:11-probabilistic-models-derivation",
       "difficulty": "medium",
-      "originality_signature": "11-probabilistic-models-derivation-signature",
+      "prompt": "Write the iid log likelihood for observations x1,...,xn under density p(x|theta).",
+      "originality_signature": "11-prob-derivation-loglik",
       "solution_anchor": "sol:11-probabilistic-models-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:11-probabilistic-models-synthesis",
       "difficulty": "medium",
-      "originality_signature": "11-probabilistic-models-synthesis-signature",
+      "prompt": "Choose a probabilistic model for unlabeled customer spend data with several latent customer types.",
+      "originality_signature": "11-prob-synthesis-mixture",
       "solution_anchor": "sol:11-probabilistic-models-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:11-probabilistic-models-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "11-probabilistic-models-error-diagnosis-signature",
+      "prompt": "An EM implementation replaces responsibilities by 0/1 assignments without saying so. Diagnose.",
+      "originality_signature": "11-prob-error-hard-em",
       "solution_anchor": "sol:11-probabilistic-models-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:11-probabilistic-models-routine",
       "exercise_anchor": "exr:11-probabilistic-models-routine",
-      "solution": "For probabilistic models, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Posterior=(0.9*0.2)/(0.9*0.2+0.1*0.8)=0.18/0.26 about 0.692."
     },
     {
       "anchor": "sol:11-probabilistic-models-conceptual",
       "exercise_anchor": "exr:11-probabilistic-models-conceptual",
-      "solution": "For probabilistic models, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The factorization and legal simplifications depend on those assumptions; without them the probability calculation is ambiguous."
     },
     {
       "anchor": "sol:11-probabilistic-models-derivation",
       "exercise_anchor": "exr:11-probabilistic-models-derivation",
-      "solution": "For probabilistic models, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "log L(theta)=sum_i log p(x_i|theta)."
     },
     {
       "anchor": "sol:11-probabilistic-models-synthesis",
       "exercise_anchor": "exr:11-probabilistic-models-synthesis",
-      "solution": "For probabilistic models, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "A Gaussian mixture or other finite mixture model fits latent types; choose K with validation likelihood, BIC, stability, and interpretability."
     },
     {
       "anchor": "sol:11-probabilistic-models-error-diagnosis",
       "exercise_anchor": "exr:11-probabilistic-models-error-diagnosis",
-      "solution": "For probabilistic models, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "That is hard EM or K-means-like behavior, not soft EM; responsibilities should remain fractional in the M-step."
     }
   ]
 }

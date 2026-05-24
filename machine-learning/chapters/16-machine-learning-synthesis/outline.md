@@ -2,24 +2,21 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on machine learning synthesis.
+Integrate prior chapters into a capstone workflow and model-family decision map.
 
 ## Sequence
 
-- End-to-end ML workflow: problem framing
-- data
-- feature pipeline
-- model-family selection
-- training
-- regularization
-- evaluation
-- responsible deployment
-- worked routine example
-- diagnostic example
-- practice with verification
+- Data/loss/evaluation contract
+- Five source lanes and model-family handoffs
+- Baseline-first workflow
+- Training, tuning, and final testing
+- Responsible-review gate
+- Monitoring and handoffs
+- Credit-risk capstone example
+- Test-selection diagnostic
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- Choose a model family from task constraints.
+- Trace each decision to data, loss, validation, and deployment constraints.
+- Detect workflow leakage.

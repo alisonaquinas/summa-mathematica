@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:07-kernels-routine",
-    "problem": "Build a small example involving Feature maps.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "For points $x=(0,1,2)$ and kernel $k(x,z)=(1+xz)^2$, compute $K$.",
+    "setup": "Fill $K_{ij}=k(x_i,x_j)$.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "With $x=0$, entries are $(1,1,1)$.",
+      "With $x=1$, entries are $(1,4,9)$.",
+      "With $x=2$, entries are $(1,9,25)$."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "$K=\\begin{bmatrix}1&1&1\\\\1&4&9\\\\1&9&25\\end{bmatrix}$.",
+    "check": "The matrix is symmetric, as any valid kernel Gram matrix must be."
   },
   {
     "id": "ex:07-kernels-diagnostic",
-    "problem": "Explain how a solution can fail when handling kernels as inner products.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "A student says an RBF SVM is \"just linear in the original input.\"",
+    "setup": "The separating hyperplane is linear in feature space, not usually in input space.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Identify the kernel as an implicit feature inner product.",
+      "Note that prediction depends on $k(x_i,x)$ to support vectors.",
+      "Explain that level sets can be nonlinear in original coordinates."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "The model is linear in $\\phi(x)$ but can be nonlinear in $x$.",
+    "check": "This distinction is the point of kernel methods."
   }
 ]

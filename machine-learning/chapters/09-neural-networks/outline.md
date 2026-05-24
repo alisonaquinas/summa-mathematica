@@ -2,24 +2,20 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on neural networks.
+Define feedforward layer equations, backpropagation targets, and training-loop diagnostics.
 
 ## Sequence
 
-- Neurons as affine maps plus nonlinearities
-- MLPs
-- activations
-- forward pass
-- backpropagation
-- chain rule
-- initialization
-- minibatch training
-- worked routine example
-- diagnostic example
-- practice with verification
+- Affine layer plus activation
+- Tensor/parameter shapes
+- Forward pass
+- Chain-rule gradient
+- Minibatch optimizer loop
+- One-neuron worked gradient
+- Dead-ReLU diagnostic
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- Compute a small forward pass and gradient.
+- Write a training loop.
+- Diagnose failed gradient flow.

@@ -1,7 +1,6 @@
 # Source Map
 
-- Clean-room source: `machine-learning-repo-derived` §1.
-- Boundary source: standard syllabus scope for supervised learning was checked for
-  topic coverage only.
-- Load-bearing topics: Learning setup with examples, features, labels, targets, hypothesis class, train/test goal, regression vs classification, supervised vs unsupervised boundaries.
+- Core docs: `docs/machine-learning-source-notes.md`, `docs/machine-learning-cross-index.md`.
+- Source anchors: MML Ch 8; Barber Ch 13.
+- Load-bearing topics: supervised data objects, hypothesis classes, loss interface, baselines, train/test generalization.
 - Rights status: repository-owned synthesis; no restricted prose copied.

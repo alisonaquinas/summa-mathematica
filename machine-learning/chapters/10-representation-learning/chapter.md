@@ -2,9 +2,16 @@
 title: Representation Learning
 status: tested
 sources:
-  - machine-learning-repo-derived §10
+  - machine-learning-repo-derived ch.teaching-synthesis
+  - docs/machine-learning-source-notes.md
+  - docs/machine-learning-cross-index.md
+  - MML Ch 10
+  - Barber Ch 15
+  - Goodfellow Deep Learning Part III
 kg_deps:
-  def:machine-learning-representation-learning: []
+  def:machine-learning-representation-learning:
+    - def:machine-learning-linear-models
+    - def:machine-learning-neural-networks
   thm:machine-learning-representation-learning-test:
     - def:machine-learning-representation-learning
 exports:
@@ -16,103 +23,64 @@ exports:
 
 ## Question
 
-How should a learner use representation learning without treating it as a memorized
-formula list?
+When is a learned representation better than the original features?
 
-## Objections
-
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
-
-## On The Contrary
-
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
-
-## Main Answer
+## Answer
 
 > [!def] Machine Learning Representation Learning {#def:machine-learning-representation-learning}
-> In this chapter, machine learning representation learning means the structured object or method used to handle Learned features, embeddings, hidden layers as representations, PCA as linear representation.
+> A representation is a map $r=g_\phi(x)$ used in place of raw input. Representation learning chooses $g_\phi$ so that distances, linear separation, reconstruction, invariances, or downstream task performance improve.
+
+PCA learns a linear representation. With centered data and unit vector $u$, the one-dimensional projection is $z_i=u^\top x_i$, chosen to maximize variance:
+
+$$
+\max_{\|u\|=1}\sum_i (u^\top x_i)^2.
+$$
+
+An autoencoder learns an encoder $z=g_\phi(x)$ and decoder $\hat x=h_\psi(z)$ by minimizing reconstruction loss $\sum_i\|x_i-h_\psi(g_\phi(x_i))\|^2$. Deep hidden layers learn task-directed representations through supervised loss. Transfer learning reuses a representation trained on one source task, then adapts a head or later layers to a target task.
+
+Representation quality depends on use. Good reconstruction may preserve irrelevant details. Good classification may discard information.
 
 > [!thm] Machine Learning Representation Learning Test {#thm:machine-learning-representation-learning-test}
-> A solution for representation learning is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> A representation claim is complete only when it states the map $g_\phi$, the criterion used to learn it, the invariances or information kept, and the downstream evaluation.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> A representation is not good in isolation. It is good relative to a criterion and a task. The same map can help one task and harm another.
 
-The load-bearing ideas are:
-
-- Learned features
-- embeddings
-- hidden layers as representations
-- PCA as linear representation
-- autoencoder preview
-- transfer learning
-- representation quality
-- invariance
-
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
-
-The recommended specification for this chapter is: Learned features, embeddings, hidden layers as representations, PCA as linear representation, autoencoder preview, transfer learning, representation quality, invariance, dimensionality reduction..
-The material standard is: Contrasts hand-built features, PCA projections, and learned neural embeddings; aligns with MML Ch 10, Barber Ch 15 to 16 and 21, deep-learning representation notes, and linear/deep skills; includes one visualization or projection example and an exercise evaluating whether a representation preserves task-relevant structure; states boundary with kernels and generative models..
-
-> [!example] Routine construction {#ex:10-representation-learning-routine}
-> **Problem.** Build a small example involving Learned features.
+> [!example] PCA projection {#ex:10-representation-learning-routine}
+> **Problem.** Points $(2,0)$ and $(-2,0)$ are centered. Project onto $u=(1,0)$ and $v=(0,1)$. Which one-dimensional representation has higher variance?
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Projection scores are dot products.
 >
 > **Steps.**
+> 1. Onto $u$, scores are $2$ and $-2$, variance average is $(4+4)/2=4$.
+> 2. Onto $v$, scores are $0$ and $0$, variance is $0$.
+> 3. PCA chooses $u$.
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> **Answer.** The first coordinate is the useful one-dimensional representation.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** PCA used variance, not labels; a supervised criterion could choose differently.
 
-> [!example] Diagnostic check {#ex:10-representation-learning-diagnostic}
-> **Problem.** Explain how a solution can fail when handling embeddings.
+> [!example] Representation diagnostic {#ex:10-representation-learning-diagnostic}
+> **Problem.** An autoencoder reconstructs background pixels perfectly but classifier accuracy is poor.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Reconstruction is not the same as task relevance.
 >
 > **Steps.**
+> 1. Compare reconstruction loss with downstream validation accuracy.
+> 2. Inspect whether the latent code separates labels.
+> 3. Add supervised fine-tuning or contrastive/task loss if labels matter.
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> **Answer.** The learned representation preserves information, but not necessarily discriminative information.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Representation quality must be measured by the declared goal.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Define raw input and candidate representation.
+2. State criterion: variance, reconstruction, contrastive, or supervised loss.
+3. Name invariances expected.
+4. Evaluate with a downstream model or reconstruction metric.
+5. Compare to raw features and simple baselines.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
-
-## Replies
-
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+The common failure is using embedding plots as proof. Repair by measuring performance, neighborhood purity, reconstruction, or retrieval quality on held-out data.

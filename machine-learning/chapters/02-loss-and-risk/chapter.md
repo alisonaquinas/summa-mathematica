@@ -2,9 +2,14 @@
 title: Loss And Risk
 status: tested
 sources:
-  - machine-learning-repo-derived §2
+  - machine-learning-repo-derived ch.teaching-synthesis
+  - docs/machine-learning-source-notes.md
+  - docs/machine-learning-cross-index.md
+  - MML Ch 8
+  - Smola App 3
 kg_deps:
-  def:machine-learning-loss-and-risk: []
+  def:machine-learning-loss-and-risk:
+    - def:machine-learning-supervised-learning
   thm:machine-learning-loss-and-risk-test:
     - def:machine-learning-loss-and-risk
 exports:
@@ -16,103 +21,68 @@ exports:
 
 ## Question
 
-How should a learner use loss and risk without treating it as a memorized
-formula list?
+What does a loss measure, and why is empirical risk not the same as generalization?
 
-## Objections
-
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
-
-## On The Contrary
-
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
-
-## Main Answer
+## Answer
 
 > [!def] Machine Learning Loss And Risk {#def:machine-learning-loss-and-risk}
-> In this chapter, machine learning loss and risk means the structured object or method used to handle Loss functions, empirical risk, expected risk, risk minimization.
+> A loss $\ell(\hat y,y)$ assigns a cost to one prediction. Empirical risk averages that cost on observed data, $\hat R_n(f)={1\over n}\sum_{i=1}^n\ell(f(x_i),y_i)$. Expected risk averages over the data-generating distribution, $R(f)=\mathbb E_{(X,Y)}[\ell(f(X),Y)]$.
+
+Training usually minimizes empirical risk because $R(f)$ is unknown. Evaluation estimates expected risk with held-out data. Different losses encode different mistakes. Squared loss punishes large regression errors heavily. Absolute loss is less sensitive to outliers. Cross-entropy trains probabilistic classifiers. Hinge loss trains margin classifiers.
+
+For binary labels $y\in\{-1,1\}$ and score $s=f(x)$:
+
+$$
+\ell_{\text{hinge}}(s,y)=\max(0,1-ys).
+$$
+
+For class probability $p_y$ assigned to the true class:
+
+$$
+\ell_{\text{ce}}(p,y)=-\log p_y.
+$$
 
 > [!thm] Machine Learning Loss And Risk Test {#thm:machine-learning-loss-and-risk-test}
-> A solution for loss and risk is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> A risk calculation is interpretable only when it names the prediction scale, target scale, loss formula, averaging set, and comparison baseline.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Loss formulas are not interchangeable across scales. Averaging over training data answers a fitting question; averaging over validation or test data answers a generalization question. The baseline fixes the practical meaning of the number.
 
-The load-bearing ideas are:
-
-- Loss functions
-- empirical risk
-- expected risk
-- risk minimization
-- squared loss
-- absolute loss
-- logistic/cross-entropy loss
-- hinge loss
-
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
-
-The recommended specification for this chapter is: Loss functions, empirical risk, expected risk, risk minimization, squared loss, absolute loss, logistic/cross-entropy loss, hinge loss, bias from loss choice..
-The material standard is: Gives formulas for empirical and expected risk and at least three losses with appropriate task domains; connects to Smola App 3, MML Ch 8, and optimization/generalization notes; includes a numerical risk calculation and an exercise comparing losses on the same predictions; explains dependence on supervised-learning notation..
-
-> [!example] Routine construction {#ex:02-loss-and-risk-routine}
-> **Problem.** Build a small example involving Loss functions.
+> [!example] Compare regression losses {#ex:02-loss-and-risk-routine}
+> **Problem.** True values are $y=(3,5,10)$ and predictions are $\hat y=(2,7,6)$. Compute mean squared error and mean absolute error.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Errors are $e=\hat y-y=(-1,2,-4)$.
 >
 > **Steps.**
+> 1. Squared errors are $(1,4,16)$.
+> 2. Absolute errors are $(1,2,4)$.
+> 3. Average each list.
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> **Answer.** $\mathrm{MSE}=(1+4+16)/3=7$. $\mathrm{MAE}=(1+2+4)/3=7/3$.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** The large error $-4$ dominates MSE more than MAE, so MSE favors models that avoid large misses.
 
-> [!example] Diagnostic check {#ex:02-loss-and-risk-diagnostic}
-> **Problem.** Explain how a solution can fail when handling empirical risk.
+> [!example] Classification-loss diagnostic {#ex:02-loss-and-risk-diagnostic}
+> **Problem.** For the true class, model A assigns probability $0.8$ and model B assigns $0.4$. Compare cross-entropy loss.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Use $\ell=-\log p_y$.
 >
 > **Steps.**
+> 1. Model A loss is $-\log(0.8)\approx 0.223$.
+> 2. Model B loss is $-\log(0.4)\approx 0.916$.
+> 3. Lower loss means better calibrated confidence on this case.
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> **Answer.** Model A has smaller loss.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Accuracy alone would miss this distinction if both models predicted the same class.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. State the target and prediction scale.
+2. Choose a loss compatible with the task.
+3. Compute per-example losses.
+4. Average on the declared split.
+5. Compare with baseline and explain what the loss rewards.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
-
-## Replies
-
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+The common failure is optimizing one loss and reporting another metric as if they meant the same thing. Repair it by explaining the training loss, the evaluation metric, and why the mismatch is acceptable.

@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:06-classification-routine",
-    "problem": "Build a small example involving Binary.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "On 20 cases, a model has TP=8, FP=2, TN=7, FN=3. Compute accuracy, precision, and recall.",
+    "setup": "Use the positive class as the event of interest.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Accuracy is $(8+7)/20=0.75$.",
+      "Precision is $8/(8+2)=0.80$.",
+      "Recall is $8/(8+3)\\approx 0.727$."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "Accuracy $0.75$, precision $0.80$, recall about $0.73$.",
+    "check": "High precision does not imply high recall; three positives were missed."
   },
   {
     "id": "ex:06-classification-diagnostic",
-    "problem": "Explain how a solution can fail when handling multiclass classification.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "A cancer-screening model uses threshold $0.9$ and misses many true cases.",
+    "setup": "Missing a positive is a false negative.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Lowering the threshold predicts positive more often.",
+      "Recall tends to increase.",
+      "False positives also tend to increase, so precision may fall."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "The threshold is a policy choice tied to error costs, not just model accuracy.",
+    "check": "A single default threshold can be irresponsible when FN and FP costs differ."
   }
 ]

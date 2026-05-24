@@ -2,9 +2,16 @@
 title: Generative Models
 status: tested
 sources:
-  - machine-learning-repo-derived §13
+  - machine-learning-repo-derived ch.teaching-synthesis
+  - docs/machine-learning-source-notes.md
+  - docs/machine-learning-cross-index.md
+  - d2l.ai generative models
+  - Goodfellow Deep Learning Part III
+  - Barber Ch 20
 kg_deps:
-  def:machine-learning-generative-models: []
+  def:machine-learning-generative-models:
+    - def:machine-learning-probabilistic-models
+    - def:machine-learning-neural-networks
   thm:machine-learning-generative-models-test:
     - def:machine-learning-generative-models
 exports:
@@ -16,103 +23,77 @@ exports:
 
 ## Question
 
-How should a learner use generative models without treating it as a memorized
-formula list?
+How do generative models differ by likelihood tractability, latent variables, and sample quality?
 
-## Objections
-
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
-
-## On The Contrary
-
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
-
-## Main Answer
+## Answer
 
 > [!def] Machine Learning Generative Models {#def:machine-learning-generative-models}
-> In this chapter, machine learning generative models means the structured object or method used to handle Density estimation, sampling, latent-variable generative models, GMMs.
+> A generative model learns a distribution over data, either explicitly as $p_\theta(x)$ or implicitly through a sampling procedure $x=g_\theta(z)$ with latent noise $z$.
+
+Density models optimize likelihood. VAEs use latent variables and maximize an evidence lower bound:
+
+$$
+\log p_\theta(x)\ge
+\mathbb E_{q_\phi(z\mid x)}[\log p_\theta(x\mid z)]-
+\mathrm{KL}(q_\phi(z\mid x)\|p(z)).
+$$
+
+GANs train a generator and discriminator with an adversarial objective:
+
+$$
+\min_G\max_D \mathbb E_{x\sim p_{\text{data}}}\log D(x)+
+\mathbb E_z\log(1-D(G(z))).
+$$
+
+Normalizing flows use invertible maps and exact likelihood:
+
+$$
+\log p_X(x)=\log p_Z(f^{-1}(x))+\log\left|\det {d f^{-1}\over dx}\right|.
+$$
+
+Diffusion/score models learn denoising or score fields across noise levels. They often sample well but may be computationally expensive.
 
 > [!thm] Machine Learning Generative Models Test {#thm:machine-learning-generative-models-test}
-> A solution for generative models is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> A generative-model comparison is complete when it states sampling rule, training objective, likelihood tractability, latent variables, evaluation metric, and failure modes such as mode collapse or blurry samples.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Generative families trade likelihood, sample fidelity, diversity, and training stability. Comparing only pictures or only likelihood hides these trade-offs.
 
-The load-bearing ideas are:
-
-- Density estimation
-- sampling
-- latent-variable generative models
-- GMMs
-- VAEs
-- GANs
-- normalizing flows
-- diffusion models at conceptual level
-
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
-
-The recommended specification for this chapter is: Density estimation, sampling, latent-variable generative models, GMMs, VAEs, GANs, normalizing flows, diffusion models at conceptual level, likelihood vs sample quality, conditional generation..
-The material standard is: Identifies the generative task and model mechanism for each family; includes at least one mathematical objective such as likelihood, ELBO, adversarial loss, flow likelihood, or score objective; aligns with Barber density/latent-variable chapters, d2l.ai generative material, deeplearningbook.org Part III, and `generative-modeling-guide`; exercises compare tractability, stability, and sample diversity..
-
-> [!example] Routine construction {#ex:13-generative-models-routine}
-> **Problem.** Build a small example involving Density estimation.
+> [!example] VAE ELBO terms {#ex:13-generative-models-routine}
+> **Problem.** A VAE example has reconstruction term $-12$ and KL term $3$. Compute the ELBO.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** ELBO is reconstruction expectation minus KL.
 >
 > **Steps.**
+> 1. Substitute: $\mathrm{ELBO}=-12-3$.
+> 2. The result is $-15$.
+> 3. A larger ELBO is better.
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> **Answer.** The ELBO is $-15$.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** Reducing KL can help only if reconstruction does not degrade too much.
 
-> [!example] Diagnostic check {#ex:13-generative-models-diagnostic}
-> **Problem.** Explain how a solution can fail when handling sampling.
+> [!example] GAN diagnostic {#ex:13-generative-models-diagnostic}
+> **Problem.** A GAN produces sharp images but only three kinds of samples.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Sharpness and diversity are different.
 >
 > **Steps.**
+> 1. Diagnose mode collapse.
+> 2. Compare sample diversity to data diversity.
+> 3. Try objective, architecture, regularization, or minibatch diversity fixes.
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> **Answer.** The model has good local fidelity but poor coverage.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** A likelihood or diversity metric is needed in addition to visual inspection.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. State explicit density, latent-variable model, flow, GAN, or diffusion.
+2. Write objective.
+3. State whether likelihood is exact, bounded, estimated, or unavailable.
+4. Evaluate fidelity, diversity, and downstream risk.
+5. Report known failure modes.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
-
-## Replies
-
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+The common failure is treating sample quality as proof of distribution learning. Repair by measuring diversity, likelihood or proxy metrics, and held-out behavior.

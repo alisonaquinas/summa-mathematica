@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:10-representation-learning-routine",
-    "problem": "Build a small example involving Learned features.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Points $(2,0)$ and $(-2,0)$ are centered. Project onto $u=(1,0)$ and $v=(0,1)$. Which one-dimensional representation has higher variance?",
+    "setup": "Projection scores are dot products.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Onto $u$, scores are $2$ and $-2$, variance average is $(4+4)/2=4$.",
+      "Onto $v$, scores are $0$ and $0$, variance is $0$.",
+      "PCA chooses $u$."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "The first coordinate is the useful one-dimensional representation.",
+    "check": "PCA used variance, not labels; a supervised criterion could choose differently."
   },
   {
     "id": "ex:10-representation-learning-diagnostic",
-    "problem": "Explain how a solution can fail when handling embeddings.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "An autoencoder reconstructs background pixels perfectly but classifier accuracy is poor.",
+    "setup": "Reconstruction is not the same as task relevance.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Compare reconstruction loss with downstream validation accuracy.",
+      "Inspect whether the latent code separates labels.",
+      "Add supervised fine-tuning or contrastive/task loss if labels matter."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "The learned representation preserves information, but not necessarily discriminative information.",
+    "check": "Representation quality must be measured by the declared goal."
   }
 ]

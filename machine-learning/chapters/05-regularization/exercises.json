@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:05-regularization-routine",
       "difficulty": "routine",
-      "originality_signature": "05-regularization-routine-signature",
+      "prompt": "Model A has loss 4 and ||w||^2=1. Model B has loss 3 and ||w||^2=10. With lambda=0.2, compare ridge objectives.",
+      "originality_signature": "05-regularization-routine-ridge-objective",
       "solution_anchor": "sol:05-regularization-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:05-regularization-conceptual",
       "difficulty": "medium",
-      "originality_signature": "05-regularization-conceptual-signature",
+      "prompt": "Why can regularization intentionally increase training loss?",
+      "originality_signature": "05-regularization-conceptual-train-loss",
       "solution_anchor": "sol:05-regularization-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:05-regularization-derivation",
       "difficulty": "medium",
-      "originality_signature": "05-regularization-derivation-signature",
+      "prompt": "Differentiate J(w)=(w-2)^2+0.5w^2.",
+      "originality_signature": "05-regularization-derivation-gradient",
       "solution_anchor": "sol:05-regularization-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:05-regularization-synthesis",
       "difficulty": "medium",
-      "originality_signature": "05-regularization-synthesis-signature",
+      "prompt": "Given validation losses for lambda 0, 0.1, 1 as 5.0, 3.2, 4.7, choose lambda and explain.",
+      "originality_signature": "05-regularization-synthesis-validation",
       "solution_anchor": "sol:05-regularization-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:05-regularization-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "05-regularization-error-diagnosis-signature",
+      "prompt": "A team picks lambda by lowest test error after trying 30 values. Diagnose.",
+      "originality_signature": "05-regularization-error-test-tuning",
       "solution_anchor": "sol:05-regularization-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:05-regularization-routine",
       "exercise_anchor": "exr:05-regularization-routine",
-      "solution": "For regularization, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "A objective is 4+0.2*1=4.2; B objective is 3+0.2*10=5.0; choose A under ridge objective."
     },
     {
       "anchor": "sol:05-regularization-conceptual",
       "exercise_anchor": "exr:05-regularization-conceptual",
-      "solution": "For regularization, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "It trades fitting for lower complexity; the goal is lower validation/test risk, not always lowest training risk."
     },
     {
       "anchor": "sol:05-regularization-derivation",
       "exercise_anchor": "exr:05-regularization-derivation",
-      "solution": "For regularization, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "J'(w)=2(w-2)+w=3w-4."
     },
     {
       "anchor": "sol:05-regularization-synthesis",
       "exercise_anchor": "exr:05-regularization-synthesis",
-      "solution": "For regularization, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Choose lambda=0.1 because it has lowest validation loss; then evaluate final model on test once."
     },
     {
       "anchor": "sol:05-regularization-error-diagnosis",
       "exercise_anchor": "exr:05-regularization-error-diagnosis",
-      "solution": "For regularization, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The test set was used for model selection; move lambda tuning to validation and reserve test for final reporting."
     }
   ]
 }

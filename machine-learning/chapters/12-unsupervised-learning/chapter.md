@@ -2,9 +2,16 @@
 title: Unsupervised Learning
 status: tested
 sources:
-  - machine-learning-repo-derived §12
+  - machine-learning-repo-derived ch.teaching-synthesis
+  - docs/machine-learning-source-notes.md
+  - docs/machine-learning-cross-index.md
+  - MML Ch 10
+  - MML Ch 11
+  - Barber Ch 20
 kg_deps:
-  def:machine-learning-unsupervised-learning: []
+  def:machine-learning-unsupervised-learning:
+    - def:machine-learning-representation-learning
+    - def:machine-learning-probabilistic-models
   thm:machine-learning-unsupervised-learning-test:
     - def:machine-learning-unsupervised-learning
 exports:
@@ -16,103 +23,68 @@ exports:
 
 ## Question
 
-How should a learner use unsupervised learning without treating it as a memorized
-formula list?
+What can be learned when there are inputs but no labels?
 
-## Objections
-
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
-
-## On The Contrary
-
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
-
-## Main Answer
+## Answer
 
 > [!def] Machine Learning Unsupervised Learning {#def:machine-learning-unsupervised-learning}
-> In this chapter, machine learning unsupervised learning means the structured object or method used to handle Unlabeled data, clustering, K-means, distance metrics.
+> Unsupervised learning uses data $\{x_i\}_{i=1}^n$ without target labels to discover clusters, lower-dimensional structure, density estimates, anomalies, or representations.
+
+K-means chooses assignments $c_i\in\{1,\ldots,K\}$ and centers $\mu_k$ to minimize:
+
+$$
+\sum_{i=1}^n\|x_i-\mu_{c_i}\|^2.
+$$
+
+It alternates assignment to nearest center and center recomputation. Gaussian mixture models replace hard clusters by probabilities:
+
+$$
+p(x)=\sum_{k=1}^K \pi_k \mathcal N(x\mid \mu_k,\Sigma_k),
+$$
+
+usually fit by EM. PCA seeks low-dimensional projections with maximal variance or minimal reconstruction error. Choosing $K$ can use validation likelihood, AIC/BIC, silhouette, stability, or domain usefulness.
 
 > [!thm] Machine Learning Unsupervised Learning Test {#thm:machine-learning-unsupervised-learning-test}
-> A solution for unsupervised learning is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> An unsupervised-learning result is complete only when it states the discovered object, objective, algorithm, choice of dimension or $K$, and interpretation limits.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Without labels, "correctness" must come from an objective and an external use case. Different unsupervised objectives can find different structures in the same data.
 
-The load-bearing ideas are:
-
-- Unlabeled data
-- clustering
-- K-means
-- distance metrics
-- initialization
-- Gaussian mixtures
-- EM connection
-- PCA
-
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
-
-The recommended specification for this chapter is: Unlabeled data, clustering, K-means, distance metrics, initialization, Gaussian mixtures, EM connection, PCA and dimensionality reduction, silhouette, AIC/BIC or reconstruction error..
-The material standard is: Defines objective functions for K-means and PCA or GMM likelihood; aligns with MML Ch 10 to 11, Barber mixture and latent-linear chapters, and `clustering-and-mixture-models-guide`; includes a small clustering or projection calculation and one exercise choosing `K` with a criterion; separates fit quality from interpretability..
-
-> [!example] Routine construction {#ex:12-unsupervised-learning-routine}
-> **Problem.** Build a small example involving Unlabeled data.
+> [!example] K-means update {#ex:12-unsupervised-learning-routine}
+> **Problem.** Points $0,2,10,12$ start with centers $\mu_1=0$ and $\mu_2=10$. Run one K-means iteration.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Use squared Euclidean distance on the line.
 >
 > **Steps.**
+> 1. Assign $0,2$ to center $0$ and $10,12$ to center $10$.
+> 2. Recompute centers: $\mu_1=(0+2)/2=1$, $\mu_2=(10+12)/2=11$.
+> 3. Objective after update is $(0-1)^2+(2-1)^2+(10-11)^2+(12-11)^2=4$.
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> **Answer.** New centers are $1$ and $11$.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** Labels such as "low" and "high" are interpretations, not learned targets.
 
-> [!example] Diagnostic check {#ex:12-unsupervised-learning-diagnostic}
-> **Problem.** Explain how a solution can fail when handling clustering.
+> [!example] Choosing K diagnostic {#ex:12-unsupervised-learning-diagnostic}
+> **Problem.** Increasing $K$ from 3 to 20 lowers K-means objective.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** The objective always weakly decreases as $K$ grows.
 >
 > **Steps.**
+> 1. Do not pick $K$ only by training objective.
+> 2. Check silhouette, stability, interpretability, or downstream use.
+> 3. Penalize complexity with AIC/BIC for likelihood models when appropriate.
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> **Answer.** Lower within-cluster error alone does not justify $K=20$.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** With $K=n$, training objective can be zero but gives no useful grouping.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. State no labels are used.
+2. Choose clustering, density, projection, anomaly, or representation goal.
+3. Write objective.
+4. Run algorithm with initialization recorded.
+5. Validate with stability, held-out likelihood, reconstruction, or downstream task.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
-
-## Replies
-
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+The common failure is treating clusters as ground-truth classes. Repair by calling them model-derived groups and validating against external evidence before acting on them.

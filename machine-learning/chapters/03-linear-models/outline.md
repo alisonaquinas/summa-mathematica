@@ -2,24 +2,19 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on linear models.
+Connect design matrices, affine predictions, least squares, residual geometry, and coefficient interpretation.
 
 ## Sequence
 
-- Design matrices
-- linear regression
-- normal equations or gradient fitting
-- logistic-style linear decision rules
-- perceptron intuition
-- feature maps
-- basis expansion
-- residual interpretation
-- worked routine example
-- diagnostic example
-- practice with verification
+- Design matrix $X$, targets $y$, parameters $w$
+- Prediction $\hat y=Xw$
+- Squared-loss objective
+- Normal equations and projection view
+- One-feature worked fit
+- Intercept/residual diagnostic
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- Build $X$ with correct shapes.
+- Fit or verify a simple linear model.
+- Detect when a hypothesis class was changed accidentally.

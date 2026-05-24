@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:14-evaluation-routine",
-    "problem": "Build a small example involving Train/validation/test splits.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "A classifier gets 84 correct on 100 test examples. Estimate accuracy and a rough two-standard-error interval.",
+    "setup": "$\\hat p=0.84$, $n=100$.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Accuracy is $0.84$.",
+      "SE is $\\sqrt{0.84(0.16)/100}\\approx0.0367$.",
+      "Two-SE interval is about $0.84\\pm0.073$."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "Report about $84\\%$ accuracy, with rough interval $76.7\\%$ to $91.3\\%$.",
+    "check": "A competing model at $86\\%$ is not clearly better from this test alone."
   },
   {
     "id": "ex:14-evaluation-diagnostic",
-    "problem": "Explain how a solution can fail when handling cross-validation.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "A hospital readmission model uses \"billing code assigned after readmission\" as a feature.",
+    "setup": "The feature is unavailable at prediction time.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Identify prediction time.",
+      "Remove future-derived columns.",
+      "Rebuild splits by patient or time if records repeat."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "The original evaluation is leaked and too optimistic.",
+    "check": "A valid feature must be available when the decision is made."
   }
 ]

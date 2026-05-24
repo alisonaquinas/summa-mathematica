@@ -2,24 +2,20 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on representation learning.
+Compare hand-built features, PCA, autoencoders, learned hidden states, transfer, and task-driven representation quality.
 
 ## Sequence
 
-- Learned features
-- embeddings
-- hidden layers as representations
-- PCA as linear representation
-- autoencoder preview
-- transfer learning
-- representation quality
-- invariance
-- worked routine example
-- diagnostic example
-- practice with verification
+- Representation map $g_\phi(x)$
+- PCA variance criterion
+- Autoencoder reconstruction objective
+- Supervised hidden representations
+- Transfer learning
+- PCA projection example
+- Reconstruction-vs-task diagnostic
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- Compute a simple projection.
+- State the criterion used to learn a representation.
+- Evaluate representation quality against a declared goal.

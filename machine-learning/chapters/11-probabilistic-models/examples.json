@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:11-probabilistic-models-routine",
-    "problem": "Build a small example involving Probability models for learning.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "A disease has prior $P(D)=0.01$. A test has sensitivity $0.9$ and false-positive rate $0.05$. Compute $P(D\\mid +)$.",
+    "setup": "Use Bayes' rule.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Numerator is $0.9(0.01)=0.009$.",
+      "Evidence is $0.009+0.05(0.99)=0.0585$.",
+      "Posterior is $0.009/0.0585\\approx0.154$."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "Positive test probability of disease is about $15.4\\%$.",
+    "check": "High sensitivity does not overcome a low base rate by itself."
   },
   {
     "id": "ex:11-probabilistic-models-diagnostic",
-    "problem": "Explain how a solution can fail when handling likelihood.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "In a two-component mixture, a point has responsibilities $(0.8,0.2)$, but a student assigns it fully to component 1 during the E-step.",
+    "setup": "Soft EM uses expected assignments.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Keep fractional weights in sufficient statistics.",
+      "Use $0.8$ of the point for component 1 and $0.2$ for component 2.",
+      "Hard assignment is a different algorithm."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "The student's update is not standard soft EM.",
+    "check": "Latent uncertainty should be carried into the M-step."
   }
 ]

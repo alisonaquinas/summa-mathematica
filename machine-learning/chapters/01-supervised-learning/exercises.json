@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:01-supervised-learning-routine",
       "difficulty": "routine",
-      "originality_signature": "01-supervised-learning-routine-signature",
+      "prompt": "A table has columns age, income, prior purchases, and annual spending. Identify x, y, and task type for predicting annual spending.",
+      "originality_signature": "01-supervised-learning-routine-typed-table",
       "solution_anchor": "sol:01-supervised-learning-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:01-supervised-learning-conceptual",
       "difficulty": "medium",
-      "originality_signature": "01-supervised-learning-conceptual-signature",
+      "prompt": "Explain why a majority-class predictor is a valid baseline for classification but not a useful model-family description.",
+      "originality_signature": "01-supervised-learning-conceptual-baseline",
       "solution_anchor": "sol:01-supervised-learning-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:01-supervised-learning-derivation",
       "difficulty": "medium",
-      "originality_signature": "01-supervised-learning-derivation-signature",
+      "prompt": "Write the empirical objective for data D={(x_i,y_i)} using model f_theta and squared loss.",
+      "originality_signature": "01-supervised-learning-derivation-objective",
       "solution_anchor": "sol:01-supervised-learning-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:01-supervised-learning-synthesis",
       "difficulty": "medium",
-      "originality_signature": "01-supervised-learning-synthesis-signature",
+      "prompt": "Design a supervised setup for predicting whether a support ticket will violate SLA; include features, label, split, baseline, and metric.",
+      "originality_signature": "01-supervised-learning-synthesis-sla",
       "solution_anchor": "sol:01-supervised-learning-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:01-supervised-learning-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "01-supervised-learning-error-diagnosis-signature",
+      "prompt": "A churn model includes a feature named cancellation_date. Diagnose the problem.",
+      "originality_signature": "01-supervised-learning-error-leakage",
       "solution_anchor": "sol:01-supervised-learning-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:01-supervised-learning-routine",
       "exercise_anchor": "exr:01-supervised-learning-routine",
-      "solution": "For supervised learning, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "x=(age,income,prior purchases), y=annual spending, task type=regression because y is numeric."
     },
     {
       "anchor": "sol:01-supervised-learning-conceptual",
       "exercise_anchor": "exr:01-supervised-learning-conceptual",
-      "solution": "For supervised learning, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "It is valid because it maps every input to the most common label and gives a comparison point; it is not a model-family description because it ignores features and has no learned decision boundary."
     },
     {
       "anchor": "sol:01-supervised-learning-derivation",
       "exercise_anchor": "exr:01-supervised-learning-derivation",
-      "solution": "For supervised learning, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Minimize (1/n) sum_i (f_theta(x_i)-y_i)^2 over theta; report final performance on held-out data."
     },
     {
       "anchor": "sol:01-supervised-learning-synthesis",
       "exercise_anchor": "exr:01-supervised-learning-synthesis",
-      "solution": "For supervised learning, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Features can include priority, queue, customer tier, age of ticket, and first-response time available before breach; label is breach/no breach; split by time; baseline is majority class; metric should include recall for breaches and precision."
     },
     {
       "anchor": "sol:01-supervised-learning-error-diagnosis",
       "exercise_anchor": "exr:01-supervised-learning-error-diagnosis",
-      "solution": "For supervised learning, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "cancellation_date is target leakage if it is known only after churn; remove it and rebuild evaluation with prediction-time features only."
     }
   ]
 }

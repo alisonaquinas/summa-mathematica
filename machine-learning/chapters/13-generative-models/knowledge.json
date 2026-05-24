@@ -9,13 +9,8 @@
   "theorems": [
     {
       "id": "thm:machine-learning-generative-models-test",
-      "deps": [
-        "def:machine-learning-generative-models"
-      ]
+      "deps": []
     }
   ],
-  "exports": [
-    "def:machine-learning-generative-models",
-    "thm:machine-learning-generative-models-test"
-  ]
+  "exports": []
 }

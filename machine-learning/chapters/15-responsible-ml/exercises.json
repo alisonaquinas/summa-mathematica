@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:15-responsible-ml-routine",
       "difficulty": "routine",
-      "originality_signature": "15-responsible-ml-routine-signature",
+      "prompt": "Group A has TP=30,FN=10. Group B has TP=20,FN=20. Compute recall gap A-B.",
+      "originality_signature": "15-responsible-routine-recall-gap",
       "solution_anchor": "sol:15-responsible-ml-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:15-responsible-ml-conceptual",
       "difficulty": "medium",
-      "originality_signature": "15-responsible-ml-conceptual-signature",
+      "prompt": "Why can demographic parity and calibration conflict?",
+      "originality_signature": "15-responsible-conceptual-fairness-conflict",
       "solution_anchor": "sol:15-responsible-ml-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:15-responsible-ml-derivation",
       "difficulty": "medium",
-      "originality_signature": "15-responsible-ml-derivation-signature",
+      "prompt": "Write the false-negative rate formula for subgroup g.",
+      "originality_signature": "15-responsible-derivation-fnr",
       "solution_anchor": "sol:15-responsible-ml-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:15-responsible-ml-synthesis",
       "difficulty": "medium",
-      "originality_signature": "15-responsible-ml-synthesis-signature",
+      "prompt": "Draft a responsible-ML gate for deploying a hiring classifier.",
+      "originality_signature": "15-responsible-synthesis-hiring-gate",
       "solution_anchor": "sol:15-responsible-ml-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:15-responsible-ml-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "15-responsible-ml-error-diagnosis-signature",
+      "prompt": "A model card reports only aggregate accuracy. Diagnose what is missing.",
+      "originality_signature": "15-responsible-error-aggregate-only",
       "solution_anchor": "sol:15-responsible-ml-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:15-responsible-ml-routine",
       "exercise_anchor": "exr:15-responsible-ml-routine",
-      "solution": "For responsible ml, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Recall A=30/(30+10)=0.75; recall B=20/(20+20)=0.50; gap A-B=0.25."
     },
     {
       "anchor": "sol:15-responsible-ml-conceptual",
       "exercise_anchor": "exr:15-responsible-ml-conceptual",
-      "solution": "For responsible ml, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "If base rates differ, forcing equal positive rates can change score meaning across groups, while calibration asks probabilities to mean the same thing."
     },
     {
       "anchor": "sol:15-responsible-ml-derivation",
       "exercise_anchor": "exr:15-responsible-ml-derivation",
-      "solution": "For responsible ml, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "FNR_g = FN_g/(FN_g+TP_g)."
     },
     {
       "anchor": "sol:15-responsible-ml-synthesis",
       "exercise_anchor": "exr:15-responsible-ml-synthesis",
-      "solution": "For responsible ml, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Gate should require role definition, consent/provenance review, subgroup metrics with uncertainty, chosen fairness criterion, human appeal path, privacy/security review, monitoring, and rollback owner."
     },
     {
       "anchor": "sol:15-responsible-ml-error-diagnosis",
       "exercise_anchor": "exr:15-responsible-ml-error-diagnosis",
-      "solution": "For responsible ml, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Missing subgroup metrics, affected-party analysis, data limits, fairness criteria, privacy/robustness checks, monitoring, and escalation plan."
     }
   ]
 }

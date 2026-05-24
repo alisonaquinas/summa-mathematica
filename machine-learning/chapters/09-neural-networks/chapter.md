@@ -2,9 +2,15 @@
 title: Neural Networks
 status: tested
 sources:
-  - machine-learning-repo-derived §9
+  - machine-learning-repo-derived ch.teaching-synthesis
+  - docs/machine-learning-source-notes.md
+  - docs/machine-learning-cross-index.md
+  - d2l.ai MLP chapters
+  - Goodfellow Deep Learning Ch 6
 kg_deps:
-  def:machine-learning-neural-networks: []
+  def:machine-learning-neural-networks:
+    - def:machine-learning-optimization
+    - def:machine-learning-regularization
   thm:machine-learning-neural-networks-test:
     - def:machine-learning-neural-networks
 exports:
@@ -16,103 +22,63 @@ exports:
 
 ## Question
 
-How should a learner use neural networks without treating it as a memorized
-formula list?
+What does a neural network compute, and what does backpropagation update?
 
-## Objections
-
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
-
-## On The Contrary
-
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
-
-## Main Answer
+## Answer
 
 > [!def] Machine Learning Neural Networks {#def:machine-learning-neural-networks}
-> In this chapter, machine learning neural networks means the structured object or method used to handle Neurons as affine maps plus nonlinearities, MLPs, activations, forward pass.
+> A feedforward neural network composes affine maps and nonlinear activations. For layer $l$, $z^{(l)}=W^{(l)}h^{(l-1)}+b^{(l)}$ and $h^{(l)}=\sigma(z^{(l)})$, with $h^{(0)}=x$. Training adjusts all weights and biases to reduce a loss.
+
+Nonlinearity is essential. Without activations, stacked affine maps collapse to one affine map. Backpropagation applies the chain rule from loss to output layer and then backward through each layer. For squared loss $L={1\over2}(\hat y-y)^2$, a scalar network $\hat y=w_2\sigma(w_1x+b_1)+b_2$ has:
+
+$$
+{\partial L\over \partial w_2}=(\hat y-y)\sigma(w_1x+b_1).
+$$
+
+Initialization, normalization, learning rate, regularization, and minibatch size affect gradient scale and generalization.
 
 > [!thm] Machine Learning Neural Networks Test {#thm:machine-learning-neural-networks-test}
-> A solution for neural networks is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> A neural-network training description is complete when it states layer shapes, activation functions, loss, forward pass, backward gradients or autodiff target, optimizer loop, and validation diagnostics.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Shapes determine legal matrix products. Forward equations define predictions. Backward equations define parameter updates. Validation diagnostics separate optimization from generalization.
 
-The load-bearing ideas are:
-
-- Neurons as affine maps plus nonlinearities
-- MLPs
-- activations
-- forward pass
-- backpropagation
-- chain rule
-- initialization
-- minibatch training
-
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
-
-The recommended specification for this chapter is: Neurons as affine maps plus nonlinearities, MLPs, activations, forward pass, backpropagation, chain rule, initialization, minibatch training, softmax output, capacity and overfitting..
-The material standard is: Contains network diagrams or layer equations with tensor shapes; derives or traces one backprop update; aligns with d2l.ai MLP chapters, deeplearningbook.org Ch 6, and `deep-learning-architectures-and-training-guide`; includes implementation-style training loop and exercise on activation or gradient behavior; depends on optimization and regularization..
-
-> [!example] Routine construction {#ex:09-neural-networks-routine}
-> **Problem.** Build a small example involving Neurons as affine maps plus nonlinearities.
+> [!example] One-neuron forward and gradient {#ex:09-neural-networks-routine}
+> **Problem.** Let $x=2$, $w=3$, $b=-1$, activation ReLU, target $y=4$, and output $\hat y=\max(0,wx+b)$. Compute prediction and squared-loss gradient with respect to $w$.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Pre-activation is $z=3(2)-1=5$, so ReLU derivative is $1$.
 >
 > **Steps.**
+> 1. Prediction is $\hat y=5$.
+> 2. Loss is ${1\over2}(5-4)^2=0.5$.
+> 3. Gradient is $(\hat y-y)\cdot 1\cdot x=(1)(2)=2$.
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> **Answer.** A gradient step updates $w\leftarrow w-\eta 2$.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** If $z<0$, the ReLU derivative would be $0$ and this gradient path would shut off.
 
-> [!example] Diagnostic check {#ex:09-neural-networks-diagnostic}
-> **Problem.** Explain how a solution can fail when handling MLPs.
+> [!example] Training-loop diagnostic {#ex:09-neural-networks-diagnostic}
+> **Problem.** Training loss is constant and all ReLU activations in a layer are zero.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Dead ReLUs block gradients.
 >
 > **Steps.**
+> 1. Inspect activation histograms.
+> 2. Reduce learning rate or change initialization.
+> 3. Consider leaky ReLU or normalization.
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> **Answer.** The problem is not lack of epochs; it is broken gradient flow.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** More training repeats the same zero-gradient update.
 
-## Working Method
+## Training Loop
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Sample minibatch.
+2. Run forward pass.
+3. Compute loss.
+4. Backpropagate gradients.
+5. Apply optimizer update.
+6. Log train loss, validation metric, and gradient/activation statistics.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
-
-## Replies
-
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+The common failure is debugging only final accuracy. Repair by checking shapes, loss scale, gradient norms, activation distributions, and validation curves.

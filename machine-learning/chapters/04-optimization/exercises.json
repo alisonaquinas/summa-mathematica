@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:04-optimization-routine",
       "difficulty": "routine",
-      "originality_signature": "04-optimization-routine-signature",
+      "prompt": "For J(w)=w^2, w0=3, and eta=0.1, compute one gradient-descent step.",
+      "originality_signature": "04-optimization-routine-step",
       "solution_anchor": "sol:04-optimization-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:04-optimization-conceptual",
       "difficulty": "medium",
-      "originality_signature": "04-optimization-conceptual-signature",
+      "prompt": "Why is a minibatch gradient noisy but useful?",
+      "originality_signature": "04-optimization-conceptual-minibatch",
       "solution_anchor": "sol:04-optimization-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:04-optimization-derivation",
       "difficulty": "medium",
-      "originality_signature": "04-optimization-derivation-signature",
+      "prompt": "Derive d/dw of (wx-y)^2 for one scalar example.",
+      "originality_signature": "04-optimization-derivation-squared-gradient",
       "solution_anchor": "sol:04-optimization-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:04-optimization-synthesis",
       "difficulty": "medium",
-      "originality_signature": "04-optimization-synthesis-signature",
+      "prompt": "Write a five-line SGD loop for empirical risk minimization.",
+      "originality_signature": "04-optimization-synthesis-loop",
       "solution_anchor": "sol:04-optimization-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:04-optimization-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "04-optimization-error-diagnosis-signature",
+      "prompt": "Training loss alternates between huge and small values each step. Diagnose likely cause.",
+      "originality_signature": "04-optimization-error-learning-rate",
       "solution_anchor": "sol:04-optimization-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:04-optimization-routine",
       "exercise_anchor": "exr:04-optimization-routine",
-      "solution": "For optimization, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Gradient is 2w=6, so w1=3-0.1*6=2.4."
     },
     {
       "anchor": "sol:04-optimization-conceptual",
       "exercise_anchor": "exr:04-optimization-conceptual",
-      "solution": "For optimization, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "It estimates the full gradient with fewer examples, reducing computation and adding noise that can help escape flat or sharp regions."
     },
     {
       "anchor": "sol:04-optimization-derivation",
       "exercise_anchor": "exr:04-optimization-derivation",
-      "solution": "For optimization, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "By chain rule, d/dw (wx-y)^2 = 2(wx-y)*x."
     },
     {
       "anchor": "sol:04-optimization-synthesis",
       "exercise_anchor": "exr:04-optimization-synthesis",
-      "solution": "For optimization, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Initialize theta; sample minibatch; compute average gradient of loss; update theta=theta-eta*g; repeat while logging train and validation metrics."
     },
     {
       "anchor": "sol:04-optimization-error-diagnosis",
       "exercise_anchor": "exr:04-optimization-error-diagnosis",
-      "solution": "For optimization, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Likely learning rate is too large, causing overshooting; reduce eta and inspect gradient norms."
     }
   ]
 }

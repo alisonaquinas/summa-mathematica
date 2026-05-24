@@ -2,9 +2,15 @@
 title: Machine Learning Synthesis
 status: tested
 sources:
-  - machine-learning-repo-derived §16
+  - machine-learning-repo-derived ch.teaching-synthesis
+  - docs/machine-learning-source-notes.md
+  - docs/machine-learning-cross-index.md
+  - docs/machine-learning-skills.md
 kg_deps:
-  def:machine-learning-machine-learning-synthesis: []
+  def:machine-learning-machine-learning-synthesis:
+    - def:machine-learning-supervised-learning
+    - def:machine-learning-loss-and-risk
+    - def:machine-learning-evaluation
   thm:machine-learning-machine-learning-synthesis-test:
     - def:machine-learning-machine-learning-synthesis
 exports:
@@ -16,103 +22,65 @@ exports:
 
 ## Question
 
-How should a learner use machine learning synthesis without treating it as a memorized
-formula list?
+How do the chapters combine into an end-to-end ML workflow?
 
-## Objections
+## Answer
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+> [!def] Machine Learning Synthesis {#def:machine-learning-machine-learning-synthesis}
+> Machine-learning synthesis is the disciplined workflow that turns a prediction or discovery goal into data specification, baseline, model-family choice, training objective, optimization, regularization, evaluation, risk review, and monitoring.
 
-## On The Contrary
+The five source lanes give the decision map. Use linear models when explicit features and interpretability are central. Use kernels when similarity and margins matter but explicit nonlinear features are inconvenient. Use probabilistic models when uncertainty, latent variables, or posterior reasoning are load-bearing. Use optimization/generalization tools when model family is fixed but fitting, regularization, or validation is failing. Use deep learning when learned representations and scalable differentiable models are justified by data and task structure.
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Capstone protocol:
 
-## Main Answer
+1. Define prediction time, $x$, $y$, and forbidden leakage.
+2. Choose baseline and metric.
+3. Start with the simplest model that can expose failure.
+4. Train with documented objective and optimizer.
+5. Tune with validation only.
+6. Evaluate once on test with uncertainty.
+7. Review subgroup, privacy, robustness, and deployment risks.
+8. Monitor data shift and performance after release.
 
-> [!def] Machine Learning Machine Learning Synthesis {#def:machine-learning-machine-learning-synthesis}
-> In this chapter, machine learning machine learning synthesis means the structured object or method used to handle End-to-end ML workflow: problem framing, data, feature pipeline, model-family selection.
-
-> [!thm] Machine Learning Machine Learning Synthesis Test {#thm:machine-learning-machine-learning-synthesis-test}
-> A solution for machine learning synthesis is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Machine Learning Synthesis Test {#thm:machine-learning-machine-learning-synthesis-test}
+> An end-to-end ML solution is complete only when every modeling choice can be traced to the data object, loss, validation evidence, source lane, and deployment constraint.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> ML failures usually come from mismatched assumptions across stages: wrong target, wrong metric, leaked evaluation, overfit selection, or unreviewed deployment harm. Traceability catches those mismatches.
 
-The load-bearing ideas are:
-
-- End-to-end ML workflow: problem framing
-- data
-- feature pipeline
-- model-family selection
-- training
-- regularization
-- evaluation
-- responsible deployment
-
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
-
-The recommended specification for this chapter is: End-to-end ML workflow: problem framing, data and feature pipeline, model-family selection, training, regularization, evaluation, responsible deployment, monitoring, when to hand off to adjacent skills..
-The material standard is: Integrates all prior chapters in one capstone workflow with explicit decision points; includes a source-aligned map back to the five durable ML lanes plus continuation lanes; exercises must require selecting among linear, kernel, tree, neural, probabilistic, clustering, and generative approaches for different tasks; includes implementation/evaluation checks, dependency review, and failure-mode triage..
-
-> [!example] Routine construction {#ex:16-machine-learning-synthesis-routine}
-> **Problem.** Build a small example involving End-to-end ML workflow: problem framing.
+> [!example] Model-family decision {#ex:16-machine-learning-synthesis-routine}
+> **Problem.** A tabular credit-risk task has 20 interpretable features, 50,000 labeled examples, class imbalance, and a requirement to explain adverse decisions.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** The task is supervised binary classification with high governance demand.
 >
 > **Steps.**
+> 1. Use majority and logistic-regression baselines.
+> 2. Compare regularized linear model, tree ensemble, and calibrated probabilities.
+> 3. Evaluate precision/recall, subgroup metrics, calibration, and explanation quality.
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> **Answer.** Start with regularized logistic regression; test tree ensemble only if it improves validation metrics without breaking explanation and fairness constraints.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** A deep model is not automatically justified by dataset size when governance and tabular structure dominate.
 
-> [!example] Diagnostic check {#ex:16-machine-learning-synthesis-diagnostic}
-> **Problem.** Explain how a solution can fail when handling data.
+> [!example] Workflow diagnostic {#ex:16-machine-learning-synthesis-diagnostic}
+> **Problem.** A team reports 99 percent test accuracy after trying 80 feature sets and selecting the best test result.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Test data was used for model selection.
 >
 > **Steps.**
+> 1. Mark the reported test score as contaminated.
+> 2. Create a validation protocol for feature/model selection.
+> 3. Evaluate once on a new untouched test set if possible.
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> **Answer.** The result is not credible as final generalization evidence.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** The issue is workflow leakage, not the accuracy formula.
 
-## Working Method
+## Handoffs
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+- Linear, kernel, probabilistic, optimization, and deep-learning lanes answer different bottlenecks.
+- Evaluation must precede responsible-ML claims.
+- Monitoring belongs to deployment, but ML mathematics still defines what must be monitored.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
-
-## Replies
-
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+The common failure is jumping to a fashionable model before writing the data/loss/evaluation contract. Repair by completing the capstone protocol before training.

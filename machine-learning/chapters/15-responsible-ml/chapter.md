@@ -2,9 +2,14 @@
 title: Responsible Ml
 status: tested
 sources:
-  - machine-learning-repo-derived §15
+  - machine-learning-repo-derived ch.teaching-synthesis
+  - docs/machine-learning-source-notes.md
+  - docs/machine-learning-cross-index.md
+  - MML Ch 8
+  - Goodfellow Deep Learning practical methodology
 kg_deps:
-  def:machine-learning-responsible-ml: []
+  def:machine-learning-responsible-ml:
+    - def:machine-learning-evaluation
   thm:machine-learning-responsible-ml-test:
     - def:machine-learning-responsible-ml
 exports:
@@ -16,103 +21,65 @@ exports:
 
 ## Question
 
-How should a learner use responsible ml without treating it as a memorized
-formula list?
+How can responsibility be made measurable in an ML workflow?
 
-## Objections
-
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
-
-## On The Contrary
-
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
-
-## Main Answer
+## Answer
 
 > [!def] Machine Learning Responsible Ml {#def:machine-learning-responsible-ml}
-> In this chapter, machine learning responsible ml means the structured object or method used to handle Bias, fairness metrics, subgroup evaluation, privacy.
+> Responsible ML treats model behavior as a set of measurable constraints and review duties: subgroup performance, fairness criteria, privacy, robustness, security, shift monitoring, documentation, and human impact.
+
+Evaluation must be sliced by relevant groups. For a loan model, false-negative rate by group is:
+
+$$
+\mathrm{FNR}_g={FN_g\over FN_g+TP_g}.
+$$
+
+Equal opportunity asks recall or true-positive rate to be similar across groups. Demographic parity asks positive prediction rates to be similar. These criteria can conflict with calibration and business constraints; the report must name the chosen criterion and why it fits the use case.
+
+Responsibility also includes data consent, minimization, robustness to perturbations, privacy risk, monitoring for distribution shift, and documentation through model cards or datasheets.
 
 > [!thm] Machine Learning Responsible Ml Test {#thm:machine-learning-responsible-ml-test}
-> A solution for responsible ml is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> A responsible-ML review is complete only when it states affected parties, deployment decision, subgroup metrics, fairness criterion, privacy/robustness risks, monitoring plan, and escalation rule.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Harm happens in deployment, not in an aggregate metric alone. Subgroup and operational checks connect model behavior to the people and decisions affected.
 
-The load-bearing ideas are:
-
-- Bias
-- fairness metrics
-- subgroup evaluation
-- privacy
-- robustness
-- security
-- distribution shift
-- documentation
-
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
-
-The recommended specification for this chapter is: Bias, fairness metrics, subgroup evaluation, privacy, robustness, security, distribution shift, documentation, model cards or reporting, deployment risk, monitoring, human impact..
-The material standard is: Treats responsibility as measurable system constraints, not a paragraph of ethics; includes subgroup metric calculation or audit checklist; aligns with `efficient-reliable-and-responsible-ml-systems-guide` and ML-systems boundary notes; includes a realistic scenario requiring trade-off analysis across accuracy, fairness, privacy, and robustness; depends on evaluation and data-pipeline concepts..
-
-> [!example] Routine construction {#ex:15-responsible-ml-routine}
-> **Problem.** Build a small example involving Bias.
+> [!example] Subgroup recall audit {#ex:15-responsible-ml-routine}
+> **Problem.** Group A has TP=80, FN=20. Group B has TP=45, FN=45. Compare recall.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Recall is $TP/(TP+FN)$.
 >
 > **Steps.**
+> 1. Group A recall is $80/(80+20)=0.80$.
+> 2. Group B recall is $45/(45+45)=0.50$.
+> 3. Gap is $0.30$.
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> **Answer.** The model finds positives much less often in Group B.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** Aggregate recall could hide this gap if Group A is larger.
 
-> [!example] Diagnostic check {#ex:15-responsible-ml-diagnostic}
-> **Problem.** Explain how a solution can fail when handling fairness metrics.
+> [!example] Deployment diagnostic {#ex:15-responsible-ml-diagnostic}
+> **Problem.** A resume-screening model performs well overall but uses ZIP code and has low recall for one protected subgroup.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** ZIP code may proxy socioeconomic or demographic variables.
 >
 > **Steps.**
+> 1. Run subgroup metrics and feature review.
+> 2. Test alternatives without proxy features.
+> 3. Add human review, documentation, monitoring, or stop deployment if harm remains.
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> **Answer.** The model needs mitigation before use.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** High average accuracy is not a defense against measurable subgroup harm.
 
-## Working Method
+## Review Checklist
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Define deployment decision and affected parties.
+2. Audit data provenance and consent.
+3. Compute subgroup metrics and uncertainty.
+4. State fairness criterion and trade-offs.
+5. Test robustness, privacy, and shift.
+6. Document limits, owner, and rollback path.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
-
-## Replies
-
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+The common failure is treating ethics as prose after model selection. Repair by adding measurable constraints before training and blocking deployment when constraints fail.

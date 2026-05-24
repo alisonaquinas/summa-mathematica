@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:06-classification-routine",
       "difficulty": "routine",
-      "originality_signature": "06-classification-routine-signature",
+      "prompt": "With TP=12, FP=3, TN=20, FN=5, compute accuracy, precision, and recall.",
+      "originality_signature": "06-classification-routine-metrics",
       "solution_anchor": "sol:06-classification-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:06-classification-conceptual",
       "difficulty": "medium",
-      "originality_signature": "06-classification-conceptual-signature",
+      "prompt": "Why does changing a probability threshold change precision and recall?",
+      "originality_signature": "06-classification-conceptual-threshold",
       "solution_anchor": "sol:06-classification-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:06-classification-derivation",
       "difficulty": "medium",
-      "originality_signature": "06-classification-derivation-signature",
+      "prompt": "For naive Bayes with two binary features, write the proportional posterior score for class k.",
+      "originality_signature": "06-classification-derivation-naive-bayes",
       "solution_anchor": "sol:06-classification-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:06-classification-synthesis",
       "difficulty": "medium",
-      "originality_signature": "06-classification-synthesis-signature",
+      "prompt": "Pick metrics for a fraud detector where missed fraud is costly but investigations are limited.",
+      "originality_signature": "06-classification-synthesis-fraud",
       "solution_anchor": "sol:06-classification-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:06-classification-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "06-classification-error-diagnosis-signature",
+      "prompt": "A classifier gets 98 percent accuracy when positives are 1 percent of data. Diagnose.",
+      "originality_signature": "06-classification-error-imbalance",
       "solution_anchor": "sol:06-classification-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:06-classification-routine",
       "exercise_anchor": "exr:06-classification-routine",
-      "solution": "For classification, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Accuracy=(12+20)/40=0.80; precision=12/(12+3)=0.80; recall=12/(12+5)=12/17 about 0.706."
     },
     {
       "anchor": "sol:06-classification-conceptual",
       "exercise_anchor": "exr:06-classification-conceptual",
-      "solution": "For classification, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Lower thresholds predict positive more often, often raising recall and lowering precision; higher thresholds do the reverse."
     },
     {
       "anchor": "sol:06-classification-derivation",
       "exercise_anchor": "exr:06-classification-derivation",
-      "solution": "For classification, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "score_k = p(y=k) p(x1|y=k) p(x2|y=k); normalize scores across classes if probabilities are needed."
     },
     {
       "anchor": "sol:06-classification-synthesis",
       "exercise_anchor": "exr:06-classification-synthesis",
-      "solution": "For classification, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use recall to limit missed fraud, precision or precision@K to respect investigation capacity, plus cost-weighted evaluation."
     },
     {
       "anchor": "sol:06-classification-error-diagnosis",
       "exercise_anchor": "exr:06-classification-error-diagnosis",
-      "solution": "For classification, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Accuracy may be dominated by negatives; report confusion matrix, recall, precision, PR curve, and compare to all-negative baseline."
     }
   ]
 }

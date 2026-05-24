@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:16-machine-learning-synthesis-routine",
       "difficulty": "routine",
-      "originality_signature": "16-machine-learning-synthesis-routine-signature",
+      "prompt": "For a labeled tabular regression task, list the minimum workflow from baseline to final test.",
+      "originality_signature": "16-synthesis-routine-workflow",
       "solution_anchor": "sol:16-machine-learning-synthesis-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:16-machine-learning-synthesis-conceptual",
       "difficulty": "medium",
-      "originality_signature": "16-machine-learning-synthesis-conceptual-signature",
+      "prompt": "When should a probabilistic-modeling lane be preferred over a pure optimization/generalization lane?",
+      "originality_signature": "16-synthesis-conceptual-lane",
       "solution_anchor": "sol:16-machine-learning-synthesis-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:16-machine-learning-synthesis-derivation",
       "difficulty": "medium",
-      "originality_signature": "16-machine-learning-synthesis-derivation-signature",
+      "prompt": "Write a traceability sentence linking x, y, loss, model family, validation metric, and deployment constraint for spam detection.",
+      "originality_signature": "16-synthesis-derivation-traceability",
       "solution_anchor": "sol:16-machine-learning-synthesis-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:16-machine-learning-synthesis-synthesis",
       "difficulty": "medium",
-      "originality_signature": "16-machine-learning-synthesis-synthesis-signature",
+      "prompt": "Choose a model-family path for 10 million labeled images with accuracy priority and compute budget for GPUs.",
+      "originality_signature": "16-synthesis-synthesis-images",
       "solution_anchor": "sol:16-machine-learning-synthesis-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:16-machine-learning-synthesis-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "16-machine-learning-synthesis-error-diagnosis-signature",
+      "prompt": "A project skips baselines and goes directly to a transformer. Diagnose the process risk.",
+      "originality_signature": "16-synthesis-error-fashion",
       "solution_anchor": "sol:16-machine-learning-synthesis-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:16-machine-learning-synthesis-routine",
       "exercise_anchor": "exr:16-machine-learning-synthesis-routine",
-      "solution": "For machine learning synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Define x/y and split; compute mean baseline; train simple linear model; tune by validation; compare metrics; run final test once; document risks."
     },
     {
       "anchor": "sol:16-machine-learning-synthesis-conceptual",
       "exercise_anchor": "exr:16-machine-learning-synthesis-conceptual",
-      "solution": "For machine learning synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use probabilistic modeling when uncertainty, latent variables, posterior updates, density, or missing data structure is load-bearing; use optimization/generalization when fitting and validation are the bottleneck."
     },
     {
       "anchor": "sol:16-machine-learning-synthesis-derivation",
       "exercise_anchor": "exr:16-machine-learning-synthesis-derivation",
-      "solution": "For machine learning synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Example: x is message content available at receipt, y is spam/ham, cross-entropy trains a calibrated classifier, validation uses precision/recall, and deployment constrains false positives to protect legitimate mail."
     },
     {
       "anchor": "sol:16-machine-learning-synthesis-synthesis",
       "exercise_anchor": "exr:16-machine-learning-synthesis-synthesis",
-      "solution": "For machine learning synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Deep-learning lane is justified; start with pretrained or standard CNN/vision transformer baselines, tune augmentation and regularization, and evaluate held-out accuracy plus subgroup/robustness checks."
     },
     {
       "anchor": "sol:16-machine-learning-synthesis-error-diagnosis",
       "exercise_anchor": "exr:16-machine-learning-synthesis-error-diagnosis",
-      "solution": "For machine learning synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Without baselines, the team cannot know whether complexity is needed or whether failures come from data, loss, evaluation, or model family; add baseline-first protocol."
     }
   ]
 }

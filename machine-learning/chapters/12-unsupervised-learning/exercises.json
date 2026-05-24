@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:12-unsupervised-learning-routine",
       "difficulty": "routine",
-      "originality_signature": "12-unsupervised-learning-routine-signature",
+      "prompt": "Assign points 1, 3, 9 to centers 0 and 10 in one-dimensional K-means.",
+      "originality_signature": "12-unsupervised-routine-assign",
       "solution_anchor": "sol:12-unsupervised-learning-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:12-unsupervised-learning-conceptual",
       "difficulty": "medium",
-      "originality_signature": "12-unsupervised-learning-conceptual-signature",
+      "prompt": "Why are clusters not automatically classes?",
+      "originality_signature": "12-unsupervised-conceptual-clusters",
       "solution_anchor": "sol:12-unsupervised-learning-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:12-unsupervised-learning-derivation",
       "difficulty": "medium",
-      "originality_signature": "12-unsupervised-learning-derivation-signature",
+      "prompt": "For cluster points 2, 4, 8, compute the K-means center and within-cluster squared error.",
+      "originality_signature": "12-unsupervised-derivation-center",
       "solution_anchor": "sol:12-unsupervised-learning-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:12-unsupervised-learning-synthesis",
       "difficulty": "medium",
-      "originality_signature": "12-unsupervised-learning-synthesis-signature",
+      "prompt": "Propose criteria for choosing K in customer segmentation.",
+      "originality_signature": "12-unsupervised-synthesis-choose-k",
       "solution_anchor": "sol:12-unsupervised-learning-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:12-unsupervised-learning-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "12-unsupervised-learning-error-diagnosis-signature",
+      "prompt": "A report says K=50 is best because K-means objective is lowest. Diagnose.",
+      "originality_signature": "12-unsupervised-error-k",
       "solution_anchor": "sol:12-unsupervised-learning-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:12-unsupervised-learning-routine",
       "exercise_anchor": "exr:12-unsupervised-learning-routine",
-      "solution": "For unsupervised learning, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "1 and 3 are closer to 0; 9 is closer to 10."
     },
     {
       "anchor": "sol:12-unsupervised-learning-conceptual",
       "exercise_anchor": "exr:12-unsupervised-learning-conceptual",
-      "solution": "For unsupervised learning, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Clusters come from an objective on unlabeled data; classes require semantic or labeled ground truth."
     },
     {
       "anchor": "sol:12-unsupervised-learning-derivation",
       "exercise_anchor": "exr:12-unsupervised-learning-derivation",
-      "solution": "For unsupervised learning, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Center is (2+4+8)/3=14/3; SSE=(2-14/3)^2+(4-14/3)^2+(8-14/3)^2=56/3."
     },
     {
       "anchor": "sol:12-unsupervised-learning-synthesis",
       "exercise_anchor": "exr:12-unsupervised-learning-synthesis",
-      "solution": "For unsupervised learning, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use stability across resamples, silhouette or held-out likelihood, segment actionability, minimum segment size, and domain interpretability."
     },
     {
       "anchor": "sol:12-unsupervised-learning-error-diagnosis",
       "exercise_anchor": "exr:12-unsupervised-learning-error-diagnosis",
-      "solution": "For unsupervised learning, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Training objective decreases as K increases; need penalization, validation, stability, or usefulness criteria."
     }
   ]
 }

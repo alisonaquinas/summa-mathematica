@@ -2,24 +2,19 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on classification.
+Define classifier outputs, decision rules, thresholds, and task metrics.
 
 ## Sequence
 
-- Binary
-- multiclass classification
-- decision boundaries
-- scores vs probabilities
-- logistic regression
-- naive Bayes
-- nearest neighbor
-- confusion matrix
-- worked routine example
-- diagnostic example
-- practice with verification
+- Label sets and positive class
+- Scores, probabilities, and predicted labels
+- Argmax and threshold rules
+- Naive Bayes and nearest-neighbor contrasts
+- Confusion matrix metrics
+- Threshold-cost diagnostic
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- Compute accuracy, precision, and recall.
+- Explain threshold trade-offs.
+- Reject accuracy-only reporting on imbalanced data.

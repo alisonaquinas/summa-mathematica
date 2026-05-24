@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:03-linear-models-routine",
       "difficulty": "routine",
-      "originality_signature": "03-linear-models-routine-signature",
+      "prompt": "For x=(1,2) and model yhat=3+4x1-2x2, compute yhat.",
+      "originality_signature": "03-linear-models-routine-prediction",
       "solution_anchor": "sol:03-linear-models-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:03-linear-models-conceptual",
       "difficulty": "medium",
-      "originality_signature": "03-linear-models-conceptual-signature",
+      "prompt": "Explain why adding x^2 as a feature can still produce a model linear in parameters.",
+      "originality_signature": "03-linear-models-conceptual-basis",
       "solution_anchor": "sol:03-linear-models-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:03-linear-models-derivation",
       "difficulty": "medium",
-      "originality_signature": "03-linear-models-derivation-signature",
+      "prompt": "For X=[[1],[2]] and y=[2,4], find least-squares w in yhat=Xw.",
+      "originality_signature": "03-linear-models-derivation-normal-equation",
       "solution_anchor": "sol:03-linear-models-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:03-linear-models-synthesis",
       "difficulty": "medium",
-      "originality_signature": "03-linear-models-synthesis-signature",
+      "prompt": "Design a linear baseline for predicting delivery time from distance and package weight; include features and loss.",
+      "originality_signature": "03-linear-models-synthesis-delivery",
       "solution_anchor": "sol:03-linear-models-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:03-linear-models-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "03-linear-models-error-diagnosis-signature",
+      "prompt": "A coefficient for dollars is much smaller than a coefficient for cents. Can you conclude cents are more important?",
+      "originality_signature": "03-linear-models-error-scale",
       "solution_anchor": "sol:03-linear-models-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:03-linear-models-routine",
       "exercise_anchor": "exr:03-linear-models-routine",
-      "solution": "For linear models, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "yhat=3+4(1)-2(2)=3."
     },
     {
       "anchor": "sol:03-linear-models-conceptual",
       "exercise_anchor": "exr:03-linear-models-conceptual",
-      "solution": "For linear models, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The prediction can be w0+w1*x+w2*x^2; it is nonlinear in raw x but linear in the parameters w."
     },
     {
       "anchor": "sol:03-linear-models-derivation",
       "exercise_anchor": "exr:03-linear-models-derivation",
-      "solution": "For linear models, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The data exactly satisfy y=2x, so w=2; normal equation gives w=(X^T y)/(X^T X)=10/5=2."
     },
     {
       "anchor": "sol:03-linear-models-synthesis",
       "exercise_anchor": "exr:03-linear-models-synthesis",
-      "solution": "For linear models, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use x=(distance,weight), model yhat=w0+w1*distance+w2*weight, squared or absolute loss, and compare to mean delivery-time baseline."
     },
     {
       "anchor": "sol:03-linear-models-error-diagnosis",
       "exercise_anchor": "exr:03-linear-models-error-diagnosis",
-      "solution": "For linear models, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "No. Coefficients depend on units; compare standardized features or convert units before interpreting importance."
     }
   ]
 }

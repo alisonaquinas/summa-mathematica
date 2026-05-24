@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:13-generative-models-routine",
-    "problem": "Build a small example involving Density estimation.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "A VAE example has reconstruction term $-12$ and KL term $3$. Compute the ELBO.",
+    "setup": "ELBO is reconstruction expectation minus KL.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Substitute: $\\mathrm{ELBO}=-12-3$.",
+      "The result is $-15$.",
+      "A larger ELBO is better."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "The ELBO is $-15$.",
+    "check": "Reducing KL can help only if reconstruction does not degrade too much."
   },
   {
     "id": "ex:13-generative-models-diagnostic",
-    "problem": "Explain how a solution can fail when handling sampling.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "A GAN produces sharp images but only three kinds of samples.",
+    "setup": "Sharpness and diversity are different.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Diagnose mode collapse.",
+      "Compare sample diversity to data diversity.",
+      "Try objective, architecture, regularization, or minibatch diversity fixes."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "The model has good local fidelity but poor coverage.",
+    "check": "A likelihood or diversity metric is needed in addition to visual inspection."
   }
 ]

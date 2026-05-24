@@ -2,9 +2,15 @@
 title: Trees And Ensembles
 status: tested
 sources:
-  - machine-learning-repo-derived §8
+  - machine-learning-repo-derived ch.teaching-synthesis
+  - docs/machine-learning-source-notes.md
+  - docs/machine-learning-cross-index.md
+  - Smola Ch 4
+  - continuation-derived standard ML syllabus
 kg_deps:
-  def:machine-learning-trees-and-ensembles: []
+  def:machine-learning-trees-and-ensembles:
+    - def:machine-learning-classification
+    - def:machine-learning-loss-and-risk
   thm:machine-learning-trees-and-ensembles-test:
     - def:machine-learning-trees-and-ensembles
 exports:
@@ -16,103 +22,64 @@ exports:
 
 ## Question
 
-How should a learner use trees and ensembles without treating it as a memorized
-formula list?
+How do trees and ensembles make decisions from splits?
 
-## Objections
-
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
-
-## On The Contrary
-
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
-
-## Main Answer
+## Answer
 
 > [!def] Machine Learning Trees And Ensembles {#def:machine-learning-trees-and-ensembles}
-> In this chapter, machine learning trees and ensembles means the structured object or method used to handle Decision trees, recursive splitting, impurity or information gain, pruning.
+> A decision tree recursively partitions feature space with rules such as $x_j\le c$ and predicts a leaf value. Ensembles combine many weak or unstable predictors through averaging, voting, bagging, random feature selection, or boosting.
+
+This chapter is continuation-derived: the first-wave sources support online learning and boosting in Smola Ch 4, while the broader tree vocabulary is standard ML syllabus material. Source alignment therefore treats trees as a practical model-family extension, not as one of the five core source lanes.
+
+For classification, Gini impurity is:
+
+$$
+G(S)=1-\sum_k p_k^2.
+$$
+
+A split is useful when weighted child impurity is lower than parent impurity. Bagging trains trees on bootstrap samples and votes. Random forests add feature randomness. Boosting fits new weak learners to correct previous errors or gradients.
 
 > [!thm] Machine Learning Trees And Ensembles Test {#thm:machine-learning-trees-and-ensembles-test}
-> A solution for trees and ensembles is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> A tree or ensemble explanation is complete when it states split candidates, impurity or loss reduction, stopping/pruning rule, aggregation rule, and validation metric.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Split quality explains the local tree. Stopping controls overfit. Aggregation explains why an ensemble is not one tree. Validation checks whether variance or bias improved.
 
-The load-bearing ideas are:
-
-- Decision trees
-- recursive splitting
-- impurity or information gain
-- pruning
-- bagging
-- random forests
-- boosting
-- weak learners
-
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
-
-The recommended specification for this chapter is: Decision trees, recursive splitting, impurity or information gain, pruning, bagging, random forests, boosting, weak learners, variance reduction vs bias reduction, feature importance caveats..
-The material standard is: Provides split criteria formulas or concrete calculations; includes at least one tree-building worked example and one ensemble comparison; source map must document support for trees/ensembles or explicitly mark this as a continuation-derived chapter; exercises must compare single tree, bagging, and boosting behavior; includes validation and overfitting controls..
-
-> [!example] Routine construction {#ex:08-trees-and-ensembles-routine}
-> **Problem.** Build a small example involving Decision trees.
+> [!example] Gini split calculation {#ex:08-trees-and-ensembles-routine}
+> **Problem.** A node has 6 positives and 4 negatives. Split A gives left $(5+,1-)$ and right $(1+,3-)$. Compute weighted Gini.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Parent Gini is $1-(0.6^2+0.4^2)=0.48$.
 >
 > **Steps.**
+> 1. Left Gini is $1-((5/6)^2+(1/6)^2)=10/36$.
+> 2. Right Gini is $1-((1/4)^2+(3/4)^2)=6/16$.
+> 3. Weighted child Gini is $(6/10)(10/36)+(4/10)(6/16)\approx0.317$.
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> **Answer.** The split reduces impurity from $0.48$ to about $0.317$.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** The calculation uses class proportions in each child, not raw counts alone.
 
-> [!example] Diagnostic check {#ex:08-trees-and-ensembles-diagnostic}
-> **Problem.** Explain how a solution can fail when handling recursive splitting.
+> [!example] Ensemble diagnostic {#ex:08-trees-and-ensembles-diagnostic}
+> **Problem.** One deep tree has training accuracy $1.00$ and validation accuracy $0.70$; a random forest has training $0.96$ and validation $0.82$.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** The single tree likely has high variance.
 >
 > **Steps.**
+> 1. Compare validation, not training.
+> 2. Bagging reduces variance by averaging unstable trees.
+> 3. Choose the forest unless another constraint dominates.
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> **Answer.** The forest generalizes better.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Lower training accuracy can be a feature when it buys lower variance.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. List candidate splits.
+2. Compute impurity or loss reduction.
+3. Grow recursively with stopping constraints.
+4. Prune or tune depth/min-leaf size by validation.
+5. For ensembles, state vote/average/boosting rule.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
-
-## Replies
-
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+The common failure is reading feature importance causally. Repair by calling it predictive split utility unless a causal design supports stronger claims.

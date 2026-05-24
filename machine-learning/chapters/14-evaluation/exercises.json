@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:14-evaluation-routine",
       "difficulty": "routine",
-      "originality_signature": "14-evaluation-routine-signature",
+      "prompt": "A regressor has squared errors 1, 4, 9, 16. Compute RMSE.",
+      "originality_signature": "14-evaluation-routine-rmse",
       "solution_anchor": "sol:14-evaluation-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:14-evaluation-conceptual",
       "difficulty": "medium",
-      "originality_signature": "14-evaluation-conceptual-signature",
+      "prompt": "Why should the test set be used once after model selection?",
+      "originality_signature": "14-evaluation-conceptual-test-once",
       "solution_anchor": "sol:14-evaluation-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:14-evaluation-derivation",
       "difficulty": "medium",
-      "originality_signature": "14-evaluation-derivation-signature",
+      "prompt": "For accuracy 0.75 on n=400, compute rough standard error sqrt(p(1-p)/n).",
+      "originality_signature": "14-evaluation-derivation-se",
       "solution_anchor": "sol:14-evaluation-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:14-evaluation-synthesis",
       "difficulty": "medium",
-      "originality_signature": "14-evaluation-synthesis-signature",
+      "prompt": "Design an evaluation protocol for a time-series demand forecast.",
+      "originality_signature": "14-evaluation-synthesis-timeseries",
       "solution_anchor": "sol:14-evaluation-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:14-evaluation-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "14-evaluation-error-diagnosis-signature",
+      "prompt": "A fraud model randomly splits transactions from the same card into train and test. Diagnose a possible issue.",
+      "originality_signature": "14-evaluation-error-group-leakage",
       "solution_anchor": "sol:14-evaluation-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:14-evaluation-routine",
       "exercise_anchor": "exr:14-evaluation-routine",
-      "solution": "For evaluation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "MSE=(1+4+9+16)/4=7.5, so RMSE=sqrt(7.5) about 2.74."
     },
     {
       "anchor": "sol:14-evaluation-conceptual",
       "exercise_anchor": "exr:14-evaluation-conceptual",
-      "solution": "For evaluation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Repeated use lets choices overfit the test set, making it no longer an unbiased final estimate."
     },
     {
       "anchor": "sol:14-evaluation-derivation",
       "exercise_anchor": "exr:14-evaluation-derivation",
-      "solution": "For evaluation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "SE=sqrt(0.75*0.25/400)=sqrt(0.00046875) about 0.0217."
     },
     {
       "anchor": "sol:14-evaluation-synthesis",
       "exercise_anchor": "exr:14-evaluation-synthesis",
-      "solution": "For evaluation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use chronological splits, train on past, validate on later windows, test on final future window, compare seasonal baseline, and report MAE/RMSE plus uncertainty."
     },
     {
       "anchor": "sol:14-evaluation-error-diagnosis",
       "exercise_anchor": "exr:14-evaluation-error-diagnosis",
-      "solution": "For evaluation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Transactions from the same card may leak card-specific behavior; split by card or time depending on deployment."
     }
   ]
 }

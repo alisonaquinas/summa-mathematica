@@ -9,13 +9,8 @@
   "theorems": [
     {
       "id": "thm:machine-learning-probabilistic-models-test",
-      "deps": [
-        "def:machine-learning-probabilistic-models"
-      ]
+      "deps": []
     }
   ],
-  "exports": [
-    "def:machine-learning-probabilistic-models",
-    "thm:machine-learning-probabilistic-models-test"
-  ]
+  "exports": []
 }

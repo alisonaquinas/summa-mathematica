@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:12-unsupervised-learning-routine",
-    "problem": "Build a small example involving Unlabeled data.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Points $0,2,10,12$ start with centers $\\mu_1=0$ and $\\mu_2=10$. Run one K-means iteration.",
+    "setup": "Use squared Euclidean distance on the line.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Assign $0,2$ to center $0$ and $10,12$ to center $10$.",
+      "Recompute centers: $\\mu_1=(0+2)/2=1$, $\\mu_2=(10+12)/2=11$.",
+      "Objective after update is $(0-1)^2+(2-1)^2+(10-11)^2+(12-11)^2=4$."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "New centers are $1$ and $11$.",
+    "check": "Labels such as \"low\" and \"high\" are interpretations, not learned targets."
   },
   {
     "id": "ex:12-unsupervised-learning-diagnostic",
-    "problem": "Explain how a solution can fail when handling clustering.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Increasing $K$ from 3 to 20 lowers K-means objective.",
+    "setup": "The objective always weakly decreases as $K$ grows.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Do not pick $K$ only by training objective.",
+      "Check silhouette, stability, interpretability, or downstream use.",
+      "Penalize complexity with AIC/BIC for likelihood models when appropriate."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "Lower within-cluster error alone does not justify $K=20$.",
+    "check": "With $K=n$, training objective can be zero but gives no useful grouping."
   }
 ]

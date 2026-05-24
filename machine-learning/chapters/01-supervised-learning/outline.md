@@ -2,24 +2,20 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on supervised learning.
+Specify supervised learning as typed data, model class, loss interface, baseline, and held-out goal.
 
 ## Sequence
 
-- Learning setup with examples
-- features
-- labels
-- targets
-- hypothesis class
-- train/test goal
-- regression vs classification
-- supervised vs unsupervised boundaries
-- worked routine example
-- diagnostic example
-- practice with verification
+- Data pairs $(x_i,y_i)$ and prediction-time features
+- Regression vs classification targets
+- Hypothesis class $f_\theta$
+- Empirical objective and test goal
+- Baselines and leakage boundaries
+- Worked labeled-apartment example
+- Diagnostic unlabeled-data example
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- Identify features, labels, task type, and baseline from a table.
+- Reject a proposed supervised task when labels are absent.
+- State train/test logic before fitting.

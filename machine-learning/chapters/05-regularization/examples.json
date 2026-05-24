@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:05-regularization-routine",
-    "problem": "Build a small example involving Overfitting.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Two one-parameter models have squared-error averages $0.20$ and $0.18$ with weights $w=1$ and $w=3$. With $\\lambda=0.05$, compare ridge objectives.",
+    "setup": "Objective is training loss plus $\\lambda w^2$.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Model A: $0.20+0.05(1)^2=0.25$.",
+      "Model B: $0.18+0.05(3)^2=0.63$.",
+      "Lower penalized objective selects A."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "Ridge chooses the smaller-weight model even though its raw training loss is higher.",
+    "check": "This is intentional capacity control, not a fitting mistake."
   },
   {
     "id": "ex:05-regularization-diagnostic",
-    "problem": "Explain how a solution can fail when handling underfitting.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Polynomial degrees $1,3,9$ have train MSE $8,2,0.1$ and validation MSE $9,3,12$.",
+    "setup": "Select by validation, not training.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Degree $1$ underfits: both errors high.",
+      "Degree $9$ overfits: train low, validation high.",
+      "Degree $3$ has lowest validation MSE."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "Choose degree $3$.",
+    "check": "More complex is not better once validation error rises."
   }
 ]

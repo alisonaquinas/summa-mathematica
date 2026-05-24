@@ -9,13 +9,8 @@
   "theorems": [
     {
       "id": "thm:machine-learning-trees-and-ensembles-test",
-      "deps": [
-        "def:machine-learning-trees-and-ensembles"
-      ]
+      "deps": []
     }
   ],
-  "exports": [
-    "def:machine-learning-trees-and-ensembles",
-    "thm:machine-learning-trees-and-ensembles-test"
-  ]
+  "exports": []
 }

@@ -3,7 +3,11 @@
   "definitions": [
     {
       "id": "def:machine-learning-machine-learning-synthesis",
-      "deps": []
+      "deps": [
+        "def:machine-learning-supervised-learning",
+        "def:machine-learning-loss-and-risk",
+        "def:machine-learning-evaluation"
+      ]
     }
   ],
   "theorems": [

@@ -2,9 +2,16 @@
 title: Regularization
 status: tested
 sources:
-  - machine-learning-repo-derived §5
+  - machine-learning-repo-derived ch.teaching-synthesis
+  - docs/machine-learning-source-notes.md
+  - docs/machine-learning-cross-index.md
+  - MML Ch 8
+  - Goodfellow Deep Learning Part II
+  - d2l.ai MLP chapters
 kg_deps:
-  def:machine-learning-regularization: []
+  def:machine-learning-regularization:
+    - def:machine-learning-loss-and-risk
+    - def:machine-learning-optimization
   thm:machine-learning-regularization-test:
     - def:machine-learning-regularization
 exports:
@@ -16,103 +23,64 @@ exports:
 
 ## Question
 
-How should a learner use regularization without treating it as a memorized
-formula list?
+How does regularization control capacity rather than merely lower training loss?
 
-## Objections
-
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
-
-## On The Contrary
-
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
-
-## Main Answer
+## Answer
 
 > [!def] Machine Learning Regularization {#def:machine-learning-regularization}
-> In this chapter, machine learning regularization means the structured object or method used to handle Overfitting, underfitting, capacity, L2/ridge.
+> Regularization modifies training or model selection to improve generalization, usually by penalizing complexity, adding noise, stopping early, or selecting by validation performance.
+
+Ridge regression uses:
+
+$$
+\min_w {1\over n}\|Xw-y\|_2^2+\lambda\|w\|_2^2.
+$$
+
+Lasso uses $\lambda\|w\|_1$ and can set coefficients exactly to zero. Neural weight decay is the same L2 idea applied inside gradient updates. Dropout randomly masks hidden units during training, forcing redundant representations. Early stopping treats the validation curve as a regularizer: keep the parameters from the epoch before validation loss starts rising.
+
+Bias-variance language: too little capacity underfits with high train and validation error. Too much capacity can overfit with low train error and high validation error. Regularization chooses a useful middle.
 
 > [!thm] Machine Learning Regularization Test {#thm:machine-learning-regularization-test}
-> A solution for regularization is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> A regularization claim is valid only when it compares training error, validation error, complexity setting, and selected model.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> A penalty can raise training loss while lowering validation loss. Without both curves and the complexity setting, the word "regularized" has no measurable content.
 
-The load-bearing ideas are:
-
-- Overfitting
-- underfitting
-- capacity
-- L2/ridge
-- L1/lasso intuition
-- weight decay
-- early stopping
-- dropout as neural regularization preview
-
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
-
-The recommended specification for this chapter is: Overfitting, underfitting, capacity, L2/ridge, L1/lasso intuition, weight decay, early stopping, dropout as neural regularization preview, bias-variance trade-off, validation-based model selection..
-The material standard is: Gives penalized objective formulas and explains effect on parameters or hypothesis class; aligns with Smola regularization material, MML model selection sections, and deep-learning regularization notes; includes train/validation curve interpretation and one exercise choosing regularization strength; clearly depends on risk, optimization, and validation concepts..
-
-> [!example] Routine construction {#ex:05-regularization-routine}
-> **Problem.** Build a small example involving Overfitting.
+> [!example] Ridge objective value {#ex:05-regularization-routine}
+> **Problem.** Two one-parameter models have squared-error averages $0.20$ and $0.18$ with weights $w=1$ and $w=3$. With $\lambda=0.05$, compare ridge objectives.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Objective is training loss plus $\lambda w^2$.
 >
 > **Steps.**
+> 1. Model A: $0.20+0.05(1)^2=0.25$.
+> 2. Model B: $0.18+0.05(3)^2=0.63$.
+> 3. Lower penalized objective selects A.
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> **Answer.** Ridge chooses the smaller-weight model even though its raw training loss is higher.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** This is intentional capacity control, not a fitting mistake.
 
-> [!example] Diagnostic check {#ex:05-regularization-diagnostic}
-> **Problem.** Explain how a solution can fail when handling underfitting.
+> [!example] Validation-curve diagnostic {#ex:05-regularization-diagnostic}
+> **Problem.** Polynomial degrees $1,3,9$ have train MSE $8,2,0.1$ and validation MSE $9,3,12$.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Select by validation, not training.
 >
 > **Steps.**
+> 1. Degree $1$ underfits: both errors high.
+> 2. Degree $9$ overfits: train low, validation high.
+> 3. Degree $3$ has lowest validation MSE.
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> **Answer.** Choose degree $3$.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** More complex is not better once validation error rises.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Pick a complexity knob: $\lambda$, depth, dropout rate, epochs, or feature count.
+2. Train candidates on training data only.
+3. Select by validation metric.
+4. Report final test performance once.
+5. Explain the bias-variance trade-off observed.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
-
-## Replies
-
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+The common failure is tuning regularization on the test set. Repair by reserving test data until final reporting.

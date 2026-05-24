@@ -1,7 +1,6 @@
 # Source Map
 
-- Clean-room source: `machine-learning-repo-derived` §8.
-- Boundary source: standard syllabus scope for trees and ensembles was checked for
-  topic coverage only.
-- Load-bearing topics: Decision trees, recursive splitting, impurity or information gain, pruning, bagging, random forests, boosting, weak learners.
+- Core docs: `docs/machine-learning-source-notes.md`, `docs/machine-learning-cross-index.md`.
+- Source anchors: Smola Ch 4 for online learning and boosting; continuation-derived standard ML syllabus for tree-specific material.
+- Load-bearing topics: splits, impurity, pruning, bagging, random forests, boosting.
 - Rights status: repository-owned synthesis; no restricted prose copied.

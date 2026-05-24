@@ -9,13 +9,8 @@
   "theorems": [
     {
       "id": "thm:machine-learning-regularization-test",
-      "deps": [
-        "def:machine-learning-regularization"
-      ]
+      "deps": []
     }
   ],
-  "exports": [
-    "def:machine-learning-regularization",
-    "thm:machine-learning-regularization-test"
-  ]
+  "exports": []
 }

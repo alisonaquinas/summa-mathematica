@@ -1,7 +1,6 @@
 # Source Map
 
-- Clean-room source: `machine-learning-repo-derived` §9.
-- Boundary source: standard syllabus scope for neural networks was checked for
-  topic coverage only.
-- Load-bearing topics: Neurons as affine maps plus nonlinearities, MLPs, activations, forward pass, backpropagation, chain rule, initialization, minibatch training.
+- Core docs: `docs/machine-learning-source-notes.md`, `docs/machine-learning-cross-index.md`.
+- Source anchors: d2l.ai MLP chapters; Goodfellow Deep Learning Ch 6.
+- Load-bearing topics: layer equations, activations, backpropagation, initialization, minibatches, gradient diagnostics.
 - Rights status: repository-owned synthesis; no restricted prose copied.

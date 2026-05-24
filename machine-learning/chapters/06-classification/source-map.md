@@ -1,7 +1,6 @@
 # Source Map
 
-- Clean-room source: `machine-learning-repo-derived` §6.
-- Boundary source: standard syllabus scope for classification was checked for
-  topic coverage only.
-- Load-bearing topics: Binary, multiclass classification, decision boundaries, scores vs probabilities, logistic regression, naive Bayes, nearest neighbor, confusion matrix.
+- Core docs: `docs/machine-learning-source-notes.md`, `docs/machine-learning-cross-index.md`.
+- Source anchors: Barber Ch 10 and Ch 14; Smola Ch 1.
+- Load-bearing topics: binary/multiclass classification, decision rules, naive Bayes, nearest neighbor, confusion matrix metrics.
 - Rights status: repository-owned synthesis; no restricted prose copied.

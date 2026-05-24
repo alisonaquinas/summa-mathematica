@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:15-responsible-ml-routine",
-    "problem": "Build a small example involving Bias.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Group A has TP=80, FN=20. Group B has TP=45, FN=45. Compare recall.",
+    "setup": "Recall is $TP/(TP+FN)$.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Group A recall is $80/(80+20)=0.80$.",
+      "Group B recall is $45/(45+45)=0.50$.",
+      "Gap is $0.30$."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "The model finds positives much less often in Group B.",
+    "check": "Aggregate recall could hide this gap if Group A is larger."
   },
   {
     "id": "ex:15-responsible-ml-diagnostic",
-    "problem": "Explain how a solution can fail when handling fairness metrics.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "A resume-screening model performs well overall but uses ZIP code and has low recall for one protected subgroup.",
+    "setup": "ZIP code may proxy socioeconomic or demographic variables.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Run subgroup metrics and feature review.",
+      "Test alternatives without proxy features.",
+      "Add human review, documentation, monitoring, or stop deployment if harm remains."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "The model needs mitigation before use.",
+    "check": "High average accuracy is not a defense against measurable subgroup harm."
   }
 ]

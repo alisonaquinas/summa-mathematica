@@ -9,13 +9,8 @@
   "theorems": [
     {
       "id": "thm:machine-learning-evaluation-test",
-      "deps": [
-        "def:machine-learning-evaluation"
-      ]
+      "deps": []
     }
   ],
-  "exports": [
-    "def:machine-learning-evaluation",
-    "thm:machine-learning-evaluation-test"
-  ]
+  "exports": []
 }

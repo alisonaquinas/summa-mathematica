@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:07-kernels-routine",
       "difficulty": "routine",
-      "originality_signature": "07-kernels-routine-signature",
+      "prompt": "For points 1 and 3 with kernel k(x,z)=xz, compute the 2 by 2 Gram matrix.",
+      "originality_signature": "07-kernels-routine-gram-linear",
       "solution_anchor": "sol:07-kernels-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:07-kernels-conceptual",
       "difficulty": "medium",
-      "originality_signature": "07-kernels-conceptual-signature",
+      "prompt": "Explain why symmetry alone is not enough for a valid kernel.",
+      "originality_signature": "07-kernels-conceptual-psd",
       "solution_anchor": "sol:07-kernels-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:07-kernels-derivation",
       "difficulty": "medium",
-      "originality_signature": "07-kernels-derivation-signature",
+      "prompt": "For RBF kernel with sigma=1, compute k(0,2).",
+      "originality_signature": "07-kernels-derivation-rbf",
       "solution_anchor": "sol:07-kernels-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:07-kernels-synthesis",
       "difficulty": "medium",
-      "originality_signature": "07-kernels-synthesis-signature",
+      "prompt": "Choose between a linear kernel and RBF kernel for circular class structure in 2D, and justify validation needs.",
+      "originality_signature": "07-kernels-synthesis-circular",
       "solution_anchor": "sol:07-kernels-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:07-kernels-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "07-kernels-error-diagnosis-signature",
+      "prompt": "An RBF SVM with tiny sigma has near-perfect train accuracy and poor validation accuracy. Diagnose.",
+      "originality_signature": "07-kernels-error-bandwidth",
       "solution_anchor": "sol:07-kernels-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:07-kernels-routine",
       "exercise_anchor": "exr:07-kernels-routine",
-      "solution": "For kernels, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "K=[[1*1,1*3],[3*1,3*3]]=[[1,3],[3,9]]."
     },
     {
       "anchor": "sol:07-kernels-conceptual",
       "exercise_anchor": "exr:07-kernels-conceptual",
-      "solution": "For kernels, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "A kernel must also be positive semidefinite so it corresponds to an inner product in some feature space."
     },
     {
       "anchor": "sol:07-kernels-derivation",
       "exercise_anchor": "exr:07-kernels-derivation",
-      "solution": "For kernels, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "k(0,2)=exp(-||0-2||^2/(2*1^2))=exp(-2)."
     },
     {
       "anchor": "sol:07-kernels-synthesis",
       "exercise_anchor": "exr:07-kernels-synthesis",
-      "solution": "For kernels, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "RBF is a plausible candidate because circular boundaries are nonlinear in input space; tune sigma and C by validation against a linear baseline."
     },
     {
       "anchor": "sol:07-kernels-error-diagnosis",
       "exercise_anchor": "exr:07-kernels-error-diagnosis",
-      "solution": "For kernels, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Tiny sigma makes similarities too local and overfits; increase sigma or regularization and validate."
     }
   ]
 }

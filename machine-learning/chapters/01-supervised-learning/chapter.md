@@ -2,7 +2,11 @@
 title: Supervised Learning
 status: tested
 sources:
-  - machine-learning-repo-derived §1
+  - machine-learning-repo-derived ch.teaching-synthesis
+  - docs/machine-learning-source-notes.md
+  - docs/machine-learning-cross-index.md
+  - MML Ch 8
+  - Barber Ch 13
 kg_deps:
   def:machine-learning-supervised-learning: []
   thm:machine-learning-supervised-learning-test:
@@ -16,103 +20,67 @@ exports:
 
 ## Question
 
-How should a learner use supervised learning without treating it as a memorized
-formula list?
+How is a supervised learning problem specified before choosing an algorithm?
 
-## Objections
-
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
-
-## On The Contrary
-
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
-
-## Main Answer
+## Answer
 
 > [!def] Machine Learning Supervised Learning {#def:machine-learning-supervised-learning}
-> In this chapter, machine learning supervised learning means the structured object or method used to handle Learning setup with examples, features, labels, targets.
+> A supervised learning problem is a sample $D=\{(x_i,y_i)\}_{i=1}^n$ of input-output pairs, a hypothesis class $\mathcal H=\{f_\theta:\mathcal X\to\mathcal Y\}$, a loss interface $\ell(f_\theta(x),y)$, and a train/test goal: choose $\theta$ from training data so predictions remain accurate on unseen examples from the same task distribution.
+
+The object is not "data" in the abstract. It is a typed table. Each $x_i$ is a feature vector or structured input; each $y_i$ is the target. Regression uses numeric targets, such as price or temperature. Classification uses labels, such as spam/not-spam. A baseline is part of the specification because it tells whether learning added value. For regression, a mean predictor $\hat y=\bar y_{\text{train}}$ is a common baseline. For classification, a majority-class predictor is a common baseline.
+
+The mathematical contract is:
+
+$$
+\hat \theta \in \arg\min_{\theta} {1\over n}\sum_{i=1}^n \ell(f_\theta(x_i),y_i),
+\qquad
+\text{report performance on held-out data.}
+$$
+
+This chapter follows the source split in MML Ch 8 and Barber Ch 13: first define data, model, loss, and generalization; later chapters refine the loss, optimizer, and model family.
 
 > [!thm] Machine Learning Supervised Learning Test {#thm:machine-learning-supervised-learning-test}
-> A solution for supervised learning is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> A supervised-learning specification is complete only when it states inputs, targets, task type, hypothesis class, loss, baseline, and held-out evaluation rule.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Without typed inputs and targets, prediction is undefined. Without a hypothesis class and loss, fitting is undefined. Without a baseline and held-out rule, a low training error cannot be interpreted as useful learning.
 
-The load-bearing ideas are:
-
-- Learning setup with examples
-- features
-- labels
-- targets
-- hypothesis class
-- train/test goal
-- regression vs classification
-- supervised vs unsupervised boundaries
-
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
-
-The recommended specification for this chapter is: Learning setup with examples, features, labels, targets, hypothesis class, train/test goal, regression vs classification, supervised vs unsupervised boundaries, baseline model..
-The material standard is: Defines data objects mathematically as `(x_i, y_i)`, model `f_\theta`, prediction target, and loss interface; aligns with MML Ch 8 and Barber Ch 13 or documented repo-derived anchors; includes one worked labeled dataset example and one exercise identifying task type, features, labels, and baseline; states prerequisites in probability, linear algebra, and functions..
-
-> [!example] Routine construction {#ex:01-supervised-learning-routine}
-> **Problem.** Build a small example involving Learning setup with examples.
+> [!example] Labeled dataset specification {#ex:01-supervised-learning-routine}
+> **Problem.** Four apartments have feature $x=(\text{size in 1000 sq ft},\text{bedrooms})$ and target $y=\text{rent in dollars}$: $((0.7,1),1400)$, $((1.0,2),1900)$, $((1.2,2),2100)$, $((1.5,3),2700)$. Specify the supervised task and a baseline.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Inputs are two-dimensional real vectors. Targets are real numbers, so the task is regression.
 >
 > **Steps.**
+> 1. Write $D=\{(x_i,y_i)\}_{i=1}^4$ with $x_i\in\mathbb R^2$ and $y_i\in\mathbb R$.
+> 2. Choose a simple class, for example $f_w(x)=w_0+w_1x_1+w_2x_2$.
+> 3. Use squared loss $\ell(\hat y,y)=(\hat y-y)^2$.
+> 4. Baseline: predict the training mean $(1400+1900+2100+2700)/4=2025$.
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> **Answer.** This is supervised regression with linear hypotheses and mean baseline $\hat y=2025$.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** The target is not an input feature; bedrooms and size may be used to predict rent, but rent cannot be leaked into $x$.
 
-> [!example] Diagnostic check {#ex:01-supervised-learning-diagnostic}
-> **Problem.** Explain how a solution can fail when handling features.
+> [!example] Task-boundary diagnostic {#ex:01-supervised-learning-diagnostic}
+> **Problem.** A student has customer records with no churn labels and proposes "supervised classification."
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Classification requires pairs $(x_i,y_i)$ where $y_i$ is a class label.
 >
 > **Steps.**
+> 1. Inspect the table: it has demographics and usage features but no churn column.
+> 2. Note that $D=\{x_i\}$, not $\{(x_i,y_i)\}$.
+> 3. Reclassify the immediate task as unsupervised segmentation, or collect labels before training a classifier.
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> **Answer.** The proposed supervised task is invalid until labels exist.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** A model cannot learn a mapping to a target that is absent from the training data.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Identify each $x_i$ and $y_i$.
+2. Decide regression, binary classification, multiclass classification, or structured prediction.
+3. Name $\mathcal H$, $\ell$, and a baseline.
+4. Split train/validation/test before model selection.
+5. Report whether test performance beats the baseline.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
-
-## Replies
-
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+The common failure is leakage: a feature contains the answer, future information, or a duplicate of the target. Repair it by writing the prediction-time feature list and deleting any column unavailable when the prediction is made.

@@ -2,9 +2,15 @@
 title: Classification
 status: tested
 sources:
-  - machine-learning-repo-derived §6
+  - machine-learning-repo-derived ch.teaching-synthesis
+  - docs/machine-learning-source-notes.md
+  - docs/machine-learning-cross-index.md
+  - Barber Ch 10
+  - Barber Ch 14
+  - Smola Ch 1
 kg_deps:
-  def:machine-learning-classification: []
+  def:machine-learning-classification:
+    - def:machine-learning-loss-and-risk
   thm:machine-learning-classification-test:
     - def:machine-learning-classification
 exports:
@@ -16,103 +22,70 @@ exports:
 
 ## Question
 
-How should a learner use classification without treating it as a memorized
-formula list?
+What must be specified when predictions are class labels?
 
-## Objections
-
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
-
-## On The Contrary
-
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
-
-## Main Answer
+## Answer
 
 > [!def] Machine Learning Classification {#def:machine-learning-classification}
-> In this chapter, machine learning classification means the structured object or method used to handle Binary, multiclass classification, decision boundaries, scores vs probabilities.
+> Classification learns a map from inputs to a finite label set. A classifier may output scores $s_k(x)$, probabilities $p(y=k\mid x)$, or labels $\hat y$. A decision rule converts scores or probabilities to labels, for example $\hat y=\arg\max_k p(y=k\mid x)$.
+
+Binary classification often uses a threshold: predict positive when $p(y=1\mid x)\ge \tau$. Changing $\tau$ changes false positives and false negatives. Multiclass classification uses one score per class. Nearest neighbor predicts from nearby labeled examples. Naive Bayes predicts by proportional posterior:
+
+$$
+p(y=k\mid x)\propto p(y=k)\prod_j p(x_j\mid y=k),
+$$
+
+with the conditional independence assumption made explicit.
+
+Core metrics come from the confusion matrix: TP, FP, TN, FN.
+
+$$
+\text{precision}={TP\over TP+FP},\quad
+\text{recall}={TP\over TP+FN},\quad
+\text{accuracy}={TP+TN\over TP+FP+TN+FN}.
+$$
 
 > [!thm] Machine Learning Classification Test {#thm:machine-learning-classification-test}
-> A solution for classification is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> A classification result is complete only when it states label set, score/probability meaning, decision rule, threshold if any, confusion matrix, and task metric.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Scores alone are not decisions. Decisions alone hide threshold trade-offs. Metrics without a confusion matrix hide which error type dominates.
 
-The load-bearing ideas are:
-
-- Binary
-- multiclass classification
-- decision boundaries
-- scores vs probabilities
-- logistic regression
-- naive Bayes
-- nearest neighbor
-- confusion matrix
-
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
-
-The recommended specification for this chapter is: Binary and multiclass classification, decision boundaries, scores vs probabilities, logistic regression, naive Bayes, nearest neighbor, confusion matrix, accuracy, precision, recall, ROC or threshold trade-offs..
-The material standard is: Defines classifier outputs and decision rules mathematically; compares at least two classifier families from source anchors such as Barber Ch 10 and 14, Smola Ch 1, and MML linear/SVM bridges; includes a worked confusion-matrix or threshold example; exercises must require metric computation and boundary interpretation; separates classification from regression..
-
-> [!example] Routine construction {#ex:06-classification-routine}
-> **Problem.** Build a small example involving Binary.
+> [!example] Confusion-matrix metrics {#ex:06-classification-routine}
+> **Problem.** On 20 cases, a model has TP=8, FP=2, TN=7, FN=3. Compute accuracy, precision, and recall.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Use the positive class as the event of interest.
 >
 > **Steps.**
+> 1. Accuracy is $(8+7)/20=0.75$.
+> 2. Precision is $8/(8+2)=0.80$.
+> 3. Recall is $8/(8+3)\approx 0.727$.
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> **Answer.** Accuracy $0.75$, precision $0.80$, recall about $0.73$.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** High precision does not imply high recall; three positives were missed.
 
-> [!example] Diagnostic check {#ex:06-classification-diagnostic}
-> **Problem.** Explain how a solution can fail when handling multiclass classification.
+> [!example] Threshold diagnostic {#ex:06-classification-diagnostic}
+> **Problem.** A cancer-screening model uses threshold $0.9$ and misses many true cases.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Missing a positive is a false negative.
 >
 > **Steps.**
+> 1. Lowering the threshold predicts positive more often.
+> 2. Recall tends to increase.
+> 3. False positives also tend to increase, so precision may fall.
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> **Answer.** The threshold is a policy choice tied to error costs, not just model accuracy.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** A single default threshold can be irresponsible when FN and FP costs differ.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Name classes and positive class if binary.
+2. State model output: score, probability, or label.
+3. Choose decision rule and threshold.
+4. Compute the confusion matrix.
+5. Pick metrics that match the cost of errors.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
-
-## Replies
-
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+The common failure is reporting accuracy on imbalanced data. Repair by adding class balance, precision, recall, F1, ROC/PR curves, or cost-weighted evaluation.

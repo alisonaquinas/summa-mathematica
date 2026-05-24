@@ -2,9 +2,15 @@
 title: Optimization
 status: tested
 sources:
-  - machine-learning-repo-derived §4
+  - machine-learning-repo-derived ch.teaching-synthesis
+  - docs/machine-learning-source-notes.md
+  - docs/machine-learning-cross-index.md
+  - MML Ch 7
+  - Smola Ch 3
+  - d2l.ai optimization
 kg_deps:
-  def:machine-learning-optimization: []
+  def:machine-learning-optimization:
+    - def:machine-learning-loss-and-risk
   thm:machine-learning-optimization-test:
     - def:machine-learning-optimization
 exports:
@@ -16,103 +22,68 @@ exports:
 
 ## Question
 
-How should a learner use optimization without treating it as a memorized
-formula list?
+How does training turn a loss into parameter updates?
 
-## Objections
-
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
-
-## On The Contrary
-
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
-
-## Main Answer
+## Answer
 
 > [!def] Machine Learning Optimization {#def:machine-learning-optimization}
-> In this chapter, machine learning optimization means the structured object or method used to handle Objective functions, gradients, gradient descent, SGD.
+> Optimization in machine learning is the procedure for choosing parameters $\theta$ that reduce an objective $J(\theta)$, usually empirical risk plus optional penalties. Gradient descent updates parameters by $\theta_{t+1}=\theta_t-\eta_t\nabla J(\theta_t)$.
+
+For a dataset $D$, empirical-risk training often uses:
+
+$$
+J(\theta)={1\over n}\sum_{i=1}^n \ell(f_\theta(x_i),y_i).
+$$
+
+Full-batch gradient descent uses every example per update. Stochastic gradient descent uses one example or a minibatch $B_t$:
+
+$$
+\theta_{t+1}=\theta_t-\eta_t {1\over |B_t|}\sum_{i\in B_t}\nabla_\theta \ell(f_\theta(x_i),y_i).
+$$
+
+Convex objectives have no bad local minima. Nonconvex neural objectives can have saddles, flat regions, and many local minima; training diagnostics matter more than exact global optimality.
 
 > [!thm] Machine Learning Optimization Test {#thm:machine-learning-optimization-test}
-> A solution for optimization is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> A training loop is specified only when it states objective, gradient estimate, step-size rule, stopping rule, and monitored split.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> The objective defines the target. The gradient estimate and step size define the update. The stopping rule and monitored split distinguish optimization progress from overfitting.
 
-The load-bearing ideas are:
-
-- Objective functions
-- gradients
-- gradient descent
-- SGD
-- minibatches
-- step size
-- convex vs nonconvex objectives
-- momentum or adaptive optimizer overview
-
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
-
-The recommended specification for this chapter is: Objective functions, gradients, gradient descent, SGD, minibatches, step size, convex vs nonconvex objectives, momentum or adaptive optimizer overview, convergence diagnostics..
-The material standard is: Derives at least one gradient update from a loss; distinguishes full-batch and stochastic updates; aligns with MML Ch 7, Smola Ch 3, d2l.ai optimization, and optimization/generalization notes; includes an implementation-style update loop or pseudocode and an exercise diagnosing learning-rate failure; references prior loss and linear-model chapters..
-
-> [!example] Routine construction {#ex:04-optimization-routine}
-> **Problem.** Build a small example involving Objective functions.
+> [!example] One gradient step {#ex:04-optimization-routine}
+> **Problem.** Minimize $J(w)=(w-3)^2$ from $w_0=1$ with learning rate $\eta=0.25$.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Gradient is $J'(w)=2(w-3)$.
 >
 > **Steps.**
+> 1. At $w_0=1$, $J'(1)=-4$.
+> 2. Update $w_1=1-0.25(-4)=2$.
+> 3. New objective is $J(2)=1$, down from $J(1)=4$.
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> **Answer.** One step moves $w$ from $1$ to $2$ and reduces loss.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** A step size of $1$ would give $w_1=5$ and the same loss as the start, showing why step size matters.
 
-> [!example] Diagnostic check {#ex:04-optimization-diagnostic}
-> **Problem.** Explain how a solution can fail when handling gradients.
+> [!example] Minibatch loop diagnostic {#ex:04-optimization-diagnostic}
+> **Problem.** A validation loss rises while training loss falls for ten epochs.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** The optimizer is still reducing empirical risk on the training split.
 >
 > **Steps.**
+> 1. Keep the update rule fixed.
+> 2. Compare train and validation curves.
+> 3. Stop at the epoch with lowest validation loss or add regularization.
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> **Answer.** This is overfitting, not necessarily an optimizer bug.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Optimization success on training data can harm generalization after the validation minimum.
 
-## Working Method
+## Algorithm
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Initialize $\theta$.
+2. Repeat: sample minibatch $B_t$.
+3. Compute $\hat g_t=|B_t|^{-1}\sum_{i\in B_t}\nabla_\theta\ell(f_\theta(x_i),y_i)$.
+4. Update $\theta\leftarrow\theta-\eta_t\hat g_t$.
+5. Monitor training loss, validation metric, and gradient scale.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
-
-## Replies
-
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+The common failure is increasing model complexity or epochs when the real issue is learning rate. Repair by checking whether loss decreases smoothly, oscillates, explodes, or stalls.

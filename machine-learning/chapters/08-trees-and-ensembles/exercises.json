@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:08-trees-and-ensembles-routine",
       "difficulty": "routine",
-      "originality_signature": "08-trees-and-ensembles-routine-signature",
+      "prompt": "Compute Gini impurity for a node with 3 positives and 1 negative.",
+      "originality_signature": "08-trees-routine-gini",
       "solution_anchor": "sol:08-trees-and-ensembles-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:08-trees-and-ensembles-conceptual",
       "difficulty": "medium",
-      "originality_signature": "08-trees-and-ensembles-conceptual-signature",
+      "prompt": "Why does bagging help high-variance trees?",
+      "originality_signature": "08-trees-conceptual-bagging",
       "solution_anchor": "sol:08-trees-and-ensembles-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:08-trees-and-ensembles-derivation",
       "difficulty": "medium",
-      "originality_signature": "08-trees-and-ensembles-derivation-signature",
+      "prompt": "A split creates two children of sizes 5 and 5 with Gini 0.32 and 0.18. Compute weighted child impurity.",
+      "originality_signature": "08-trees-derivation-weighted-gini",
       "solution_anchor": "sol:08-trees-and-ensembles-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:08-trees-and-ensembles-synthesis",
       "difficulty": "medium",
-      "originality_signature": "08-trees-and-ensembles-synthesis-signature",
+      "prompt": "Choose between a shallow tree and random forest when interpretability is required but validation accuracy differs by 1 percent.",
+      "originality_signature": "08-trees-synthesis-interpretability",
       "solution_anchor": "sol:08-trees-and-ensembles-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:08-trees-and-ensembles-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "08-trees-and-ensembles-error-diagnosis-signature",
+      "prompt": "A tree uses customer_id as the first split and gets perfect train accuracy. Diagnose.",
+      "originality_signature": "08-trees-error-id-leakage",
       "solution_anchor": "sol:08-trees-and-ensembles-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:08-trees-and-ensembles-routine",
       "exercise_anchor": "exr:08-trees-and-ensembles-routine",
-      "solution": "For trees and ensembles, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "p+=3/4 and p-=1/4, so Gini=1-(9/16+1/16)=6/16=0.375."
     },
     {
       "anchor": "sol:08-trees-and-ensembles-conceptual",
       "exercise_anchor": "exr:08-trees-and-ensembles-conceptual",
-      "solution": "For trees and ensembles, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Deep trees vary strongly with data samples; averaging many bootstrap-trained trees reduces variance."
     },
     {
       "anchor": "sol:08-trees-and-ensembles-derivation",
       "exercise_anchor": "exr:08-trees-and-ensembles-derivation",
-      "solution": "For trees and ensembles, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Weighted impurity=(5/10)*0.32+(5/10)*0.18=0.25."
     },
     {
       "anchor": "sol:08-trees-and-ensembles-synthesis",
       "exercise_anchor": "exr:08-trees-and-ensembles-synthesis",
-      "solution": "For trees and ensembles, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "If interpretability is binding and accuracy gap is within uncertainty, choose shallow tree; otherwise document why forest gain justifies reduced transparency."
     },
     {
       "anchor": "sol:08-trees-and-ensembles-error-diagnosis",
       "exercise_anchor": "exr:08-trees-and-ensembles-error-diagnosis",
-      "solution": "For trees and ensembles, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "customer_id is likely memorization or leakage, not a stable predictive rule; remove or encode only legitimate aggregate history available at prediction time."
     }
   ]
 }

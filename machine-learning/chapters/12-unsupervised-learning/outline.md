@@ -2,24 +2,20 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on unsupervised learning.
+Teach clustering, projection, density, and model-selection criteria without labels.
 
 ## Sequence
 
-- Unlabeled data
-- clustering
-- K-means
-- distance metrics
-- initialization
-- Gaussian mixtures
-- EM connection
-- PCA
-- worked routine example
-- diagnostic example
-- practice with verification
+- Unlabeled data $\{x_i\}$
+- K-means objective and alternating updates
+- Gaussian mixture likelihood and EM
+- PCA projection/reconstruction
+- Choosing $K$
+- K-means numerical update
+- Training-objective diagnostic
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- Run one K-means iteration.
+- Explain why increasing $K$ can overfit.
+- Separate discovered clusters from ground-truth labels.

@@ -1,6 +1,6 @@
 # Book test report — `machine-learning`
 
-**Generated:** 2026-05-24T06:53:15+00:00
+**Generated:** 2026-05-24T21:30:11+00:00
 
 ## Gate A (build/render)
 

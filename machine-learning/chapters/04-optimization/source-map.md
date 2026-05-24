@@ -1,7 +1,6 @@
 # Source Map
 
-- Clean-room source: `machine-learning-repo-derived` §4.
-- Boundary source: standard syllabus scope for optimization was checked for
-  topic coverage only.
-- Load-bearing topics: Objective functions, gradients, gradient descent, SGD, minibatches, step size, convex vs nonconvex objectives, momentum or adaptive optimizer overview.
+- Core docs: `docs/machine-learning-source-notes.md`, `docs/machine-learning-cross-index.md`.
+- Source anchors: MML Ch 7; Smola Ch 3; d2l.ai optimization chapters.
+- Load-bearing topics: gradient descent, SGD, minibatches, step size, training diagnostics.
 - Rights status: repository-owned synthesis; no restricted prose copied.

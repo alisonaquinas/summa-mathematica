@@ -9,13 +9,8 @@
   "theorems": [
     {
       "id": "thm:machine-learning-linear-models-test",
-      "deps": [
-        "def:machine-learning-linear-models"
-      ]
+      "deps": []
     }
   ],
-  "exports": [
-    "def:machine-learning-linear-models",
-    "thm:machine-learning-linear-models-test"
-  ]
+  "exports": []
 }

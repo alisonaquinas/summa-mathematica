@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:10-representation-learning-routine",
       "difficulty": "routine",
-      "originality_signature": "10-representation-learning-routine-signature",
+      "prompt": "Project x=(3,4) onto unit vector u=(1,0).",
+      "originality_signature": "10-representation-routine-projection",
       "solution_anchor": "sol:10-representation-learning-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:10-representation-learning-conceptual",
       "difficulty": "medium",
-      "originality_signature": "10-representation-learning-conceptual-signature",
+      "prompt": "Why can an autoencoder representation be bad for classification despite low reconstruction loss?",
+      "originality_signature": "10-representation-conceptual-reconstruction",
       "solution_anchor": "sol:10-representation-learning-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:10-representation-learning-derivation",
       "difficulty": "medium",
-      "originality_signature": "10-representation-learning-derivation-signature",
+      "prompt": "For centered scalar scores 2 and -2, compute average squared projection energy.",
+      "originality_signature": "10-representation-derivation-variance",
       "solution_anchor": "sol:10-representation-learning-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:10-representation-learning-synthesis",
       "difficulty": "medium",
-      "originality_signature": "10-representation-learning-synthesis-signature",
+      "prompt": "Pick a representation strategy for image classification with only 500 labeled images.",
+      "originality_signature": "10-representation-synthesis-transfer",
       "solution_anchor": "sol:10-representation-learning-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:10-representation-learning-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "10-representation-learning-error-diagnosis-signature",
+      "prompt": "A 2D embedding plot shows separated clusters, but held-out accuracy is low. Diagnose.",
+      "originality_signature": "10-representation-error-plot",
       "solution_anchor": "sol:10-representation-learning-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:10-representation-learning-routine",
       "exercise_anchor": "exr:10-representation-learning-routine",
-      "solution": "For representation learning, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "u^T x=3, so the one-dimensional representation is 3."
     },
     {
       "anchor": "sol:10-representation-learning-conceptual",
       "exercise_anchor": "exr:10-representation-learning-conceptual",
-      "solution": "For representation learning, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Reconstruction may preserve background or nuisance detail rather than label-relevant variation."
     },
     {
       "anchor": "sol:10-representation-learning-derivation",
       "exercise_anchor": "exr:10-representation-learning-derivation",
-      "solution": "For representation learning, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Average squared energy=(2^2+(-2)^2)/2=4."
     },
     {
       "anchor": "sol:10-representation-learning-synthesis",
       "exercise_anchor": "exr:10-representation-learning-synthesis",
-      "solution": "For representation learning, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use transfer learning from a pretrained vision model, freeze or lightly fine-tune early layers, train a small head, and validate against augmentation and linear baselines."
     },
     {
       "anchor": "sol:10-representation-learning-error-diagnosis",
       "exercise_anchor": "exr:10-representation-learning-error-diagnosis",
-      "solution": "For representation learning, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The plot may be cherry-picked or not predictive; evaluate on held-out data and compare neighborhood purity or classifier performance."
     }
   ]
 }

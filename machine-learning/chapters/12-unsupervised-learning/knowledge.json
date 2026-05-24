@@ -9,13 +9,8 @@
   "theorems": [
     {
       "id": "thm:machine-learning-unsupervised-learning-test",
-      "deps": [
-        "def:machine-learning-unsupervised-learning"
-      ]
+      "deps": []
     }
   ],
-  "exports": [
-    "def:machine-learning-unsupervised-learning",
-    "thm:machine-learning-unsupervised-learning-test"
-  ]
+  "exports": []
 }

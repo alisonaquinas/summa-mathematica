@@ -3,9 +3,23 @@ title: Relations And Equivalence
 status: tested
 sources:
   - proof-and-sets-repo-derived ch.8
-kg_deps: []
+kg_deps:
+  def:relations-and-equivalence:
+    - def:relation
+  def:equivalence-relation:
+    - def:relations-and-equivalence
+  def:equivalence-class:
+    - def:equivalence-relation
+  def:partition:
+    - def:equivalence-class
+  thm:relations-and-equivalence-test:
+    - def:equivalence-relation
+    - def:equivalence-class
 exports:
   - def:relations-and-equivalence
+  - def:equivalence-relation
+  - def:equivalence-class
+  - def:partition
   - thm:relations-and-equivalence-test
 ---
 
@@ -13,49 +27,96 @@ exports:
 
 ## Question
 
-How should a learner recognize the central idea of relations and equivalence?
+When does a relation behave like equality for a chosen purpose?
 
 ## Objections
 
-One objection says that the topic is only a collection of procedures. Another
-objection says that examples are enough and that definitions can wait.
+One objection says that a relation is just a table of pairs and has no proof
+content. Another says that checking a few related pairs is enough to prove
+equivalence. A third says that equivalence classes are only new notation for
+the same old elements.
 
 ## On The Contrary
 
-A procedure is reliable only when the object it acts on has been named.
+An equivalence relation acts like equality only after reflexive, symmetric, and
+transitive behavior have all been proved.
 
 ## Main Answer
 
-> [!def] Relations And Equivalence Anchor {#def:relations-and-equivalence}
-> The working idea of relations and equivalence is the stable object or operation
-> that this chapter teaches the learner to recognize and use.
+> [!def] Relations and equivalence {#def:relations-and-equivalence}
+> A relation on a set `A` is a set of ordered pairs from `A x A`; equivalence
+> theory studies when such a relation groups elements that should be treated as
+> the same for a chosen purpose.
 
-The chapter develops the idea by separating the object, the allowed operation,
-and the test that confirms a correct use. This gives the student a reusable
-method rather than a memorized pattern.
+Write `a ~ b` when `(a,b)` belongs to the relation. This notation is compact,
+but it is still a membership statement about ordered pairs.
 
-> [!thm] Relations And Equivalence Test {#thm:relations-and-equivalence-test}
-> A solution in this chapter is complete when it names the object, applies the
-> allowed operation, and checks the result against the stated condition.
+> [!def] Equivalence relation {#def:equivalence-relation}
+> A relation `~` on `A` is an equivalence relation when it is reflexive,
+> symmetric, and transitive.
+
+Reflexive means `a ~ a` for every `a in A`. Symmetric means that `a ~ b`
+implies `b ~ a`. Transitive means that `a ~ b` and `b ~ c` imply `a ~ c`.
+All three are universal claims and need arbitrary-element proofs.
+
+> [!def] Equivalence class {#def:equivalence-class}
+> The equivalence class of `a`, written `[a]`, is the set of all elements of
+> `A` related to `a`.
+
+The class `[a]` is a set, not a single element. If `b in [a]`, then `b ~ a`.
+For an equivalence relation, related representatives determine the same class.
+
+> [!def] Partition {#def:partition}
+> A partition of `A` is a collection of nonempty subsets of `A` that cover `A`
+> and do not overlap except by being equal.
+
+Equivalence relations and partitions carry the same information: a relation
+tells which elements belong together, and the partition records the resulting
+blocks.
+
+> [!thm] Equivalence relation test {#thm:relations-and-equivalence-test}
+> To prove that `~` is an equivalence relation, prove reflexivity, symmetry,
+> and transitivity separately. To use equivalence classes, show that class
+> membership is controlled by the relation.
 > [!proof]
-> Naming fixes the object under discussion. Applying the operation produces the
-> proposed result. Checking the result shows that the proposal satisfies the
-> condition instead of merely resembling a familiar example.
+> The three properties are independent obligations in the definition, so a
+> proof must establish each one. Once they hold, if `b in [a]`, then `b ~ a`;
+> symmetry and transitivity let any element related to one representative be
+> related to another related representative. Thus related representatives have
+> the same class, and unrelated classes do not overlap.
 
-> [!example] Original check {#ex:relations-and-equivalence-check}
-> **Problem.** Decide whether a proposed response correctly uses the chapter
-> idea in a small constructed case.
-> **Setup.** Identify the object, operation, and check.
+> [!example] Congruence modulo three {#ex:equivalence-mod-three}
+> **Problem.** On the integers, define `a ~ b` when `a-b` is divisible by `3`.
+> Prove that this is an equivalence relation.
+> **Setup.** Check reflexive, symmetric, and transitive separately.
 > **Steps.**
-> 1. Name the object.
-> 2. Apply the operation.
-> 3. Verify the condition.
-> **Answer.** The response is correct exactly when all three parts are present.
-> **Check.** The verification refers to the stated condition, not to source
-> example wording.
+> 1. Reflexive: `a-a = 0`, and `0` is divisible by `3`.
+> 2. Symmetric: if `a-b = 3k`, then `b-a = -3k = 3(-k)`.
+> 3. Transitive: if `a-b = 3k` and `b-c = 3j`, then `a-c = 3(k+j)`.
+> **Answer.** The relation is reflexive, symmetric, and transitive.
+> **Check.** Each property uses arbitrary integers, not sample pairs.
+
+> [!example] Class equality {#ex:equivalence-class-equality}
+> **Problem.** For an equivalence relation, explain why `a ~ b` implies
+> `[a] = [b]`.
+> **Setup.** Prove double containment of the two classes.
+> **Steps.**
+> 1. Let `x in [a]`, so `x ~ a`.
+> 2. Since `a ~ b`, transitivity gives `x ~ b`, so `x in [b]`.
+> 3. The reverse containment uses the same argument with `a` and `b` switched.
+> **Answer.** The two classes are equal.
+> **Check.** The proof uses class membership plus transitivity.
+
+## Practice
+
+1. Check whether a relation is reflexive, symmetric, and transitive.
+2. Give a counterexample showing that one missing property breaks equivalence.
+3. Prove that related representatives have equal equivalence classes.
+4. Build the partition associated to a small equivalence relation.
 
 ## Replies
 
-To the first objection: procedures are included, but they are organized by the
-object they act on. To the second: examples help after the definition is stable;
-without the definition, the example has no reusable target.
+To the first objection: a relation is a set, but its properties are proof
+obligations. To the second: examples cannot prove universal relation
+properties. To the third: an equivalence class is a set of related elements,
+and changing representatives is a theorem, not a notational accident.

@@ -1,30 +1,54 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:counting-and-cardinality-concept",
+      "type": "classification",
+      "anchor": "exr:counting-strategy-classification",
       "difficulty": "routine",
-      "originality_signature": "counting-and-cardinality-concept-original",
-      "solution_anchor": "sol:counting-and-cardinality-concept"
+      "originality_signature": "proof-sets-ch10-counting-classification",
+      "solution_anchor": "sol:counting-strategy-classification"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:counting-and-cardinality-synthesis",
+      "type": "proof",
+      "anchor": "exr:bijection-cardinality-proof",
       "difficulty": "medium",
-      "originality_signature": "counting-and-cardinality-synthesis-original",
-      "solution_anchor": "sol:counting-and-cardinality-synthesis"
+      "originality_signature": "proof-sets-ch10-bijection-proof",
+      "solution_anchor": "sol:bijection-cardinality-proof"
+    },
+    {
+      "type": "proof",
+      "anchor": "exr:countable-listing-proof",
+      "difficulty": "medium",
+      "originality_signature": "proof-sets-ch10-countable-listing",
+      "solution_anchor": "sol:countable-listing-proof"
+    },
+    {
+      "type": "proof-outline",
+      "anchor": "exr:diagonal-proof-outline",
+      "difficulty": "challenge",
+      "originality_signature": "proof-sets-ch10-diagonal-outline",
+      "solution_anchor": "sol:diagonal-proof-outline"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:counting-and-cardinality-concept",
-      "exercise_anchor": "exr:counting-and-cardinality-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:counting-strategy-classification",
+      "exercise_anchor": "exr:counting-strategy-classification",
+      "solution": "Identify the sample space, then decide whether order matters, repetition is allowed, and constraints are better handled directly or by complement."
     },
     {
-      "anchor": "sol:counting-and-cardinality-synthesis",
-      "exercise_anchor": "exr:counting-and-cardinality-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:bijection-cardinality-proof",
+      "exercise_anchor": "exr:bijection-cardinality-proof",
+      "solution": "Define a candidate function between the two sets and prove it is both injective and surjective."
+    },
+    {
+      "anchor": "sol:countable-listing-proof",
+      "exercise_anchor": "exr:countable-listing-proof",
+      "solution": "Give an explicit sequence that eventually lists every element, or give a bijection with a known countable set."
+    },
+    {
+      "anchor": "sol:diagonal-proof-outline",
+      "exercise_anchor": "exr:diagonal-proof-outline",
+      "solution": "Assume a complete list, build a new object by changing the nth feature of the nth listed object, and explain why the new object differs from every list entry."
     }
   ]
 }

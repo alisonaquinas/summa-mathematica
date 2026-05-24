@@ -1,14 +1,26 @@
 [
   {
-    "id": "ex:orders-check",
-    "problem": "Check a constructed orders response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:divisibility-order",
+    "problem": "On positive integers, define `a <= b` to mean `a` divides `b`.\nShow that this is a partial order.",
+    "setup": "Check reflexive, antisymmetric, and transitive.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Reflexive: `a` divides `a` because `a = a * 1`.",
+      "Antisymmetric: if `a` divides `b` and `b` divides `a`, then positive",
+      "Transitive: if `b = ak` and `c = bj`, then `c = a(kj)`."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "Divisibility is a partial order on positive integers.",
+    "check": "It is not total, since neither `2` divides `3` nor `3` divides `2`."
+  },
+  {
+    "id": "ex:minimal-not-least",
+    "problem": "In the containment order on `{{1},{2},{1,2}}`, identify minimal\nand least elements.",
+    "setup": "Compare sets by subset containment.",
+    "steps": [
+      "`{1}` has no listed proper subset below it, so it is minimal.",
+      "`{2}` also has no listed proper subset below it, so it is minimal.",
+      "No one listed set is contained in both `{1}` and `{2}`."
+    ],
+    "answer": "There are two minimal elements and no least element.",
+    "check": "Minimal means no smaller neighbor; least means below all elements."
   }
 ]

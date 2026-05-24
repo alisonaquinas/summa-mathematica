@@ -3,17 +3,52 @@
   "definitions": [
     {
       "id": "def:counting-and-cardinality",
-      "term": "Counting And Cardinality"
+      "deps": [
+        "def:function"
+      ]
+    },
+    {
+      "id": "def:bijection",
+      "deps": [
+        "def:counting-and-cardinality"
+      ]
+    },
+    {
+      "id": "def:injection",
+      "deps": [
+        "def:function"
+      ]
+    },
+    {
+      "id": "def:surjection",
+      "deps": [
+        "def:function"
+      ]
+    },
+    {
+      "id": "def:countable-set",
+      "deps": [
+        "def:bijection"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:counting-and-cardinality-test",
-      "term": "Counting And Cardinality Test"
+      "deps": [
+        "def:bijection",
+        "def:injection",
+        "def:surjection",
+        "def:countable-set"
+      ]
     }
   ],
   "exports": [
     "def:counting-and-cardinality",
+    "def:bijection",
+    "def:injection",
+    "def:surjection",
+    "def:countable-set",
     "thm:counting-and-cardinality-test"
   ]
 }

@@ -1,30 +1,54 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:orders-concept",
+      "type": "property-check",
+      "anchor": "exr:partial-order-check",
       "difficulty": "routine",
-      "originality_signature": "orders-concept-original",
-      "solution_anchor": "sol:orders-concept"
+      "originality_signature": "proof-sets-ch09-partial-order-check",
+      "solution_anchor": "sol:partial-order-check"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:orders-synthesis",
+      "type": "counterexample",
+      "anchor": "exr:not-total-order",
       "difficulty": "medium",
-      "originality_signature": "orders-synthesis-original",
-      "solution_anchor": "sol:orders-synthesis"
+      "originality_signature": "proof-sets-ch09-not-total-order",
+      "solution_anchor": "sol:not-total-order"
+    },
+    {
+      "type": "diagram-reading",
+      "anchor": "exr:hasse-diagram-reading",
+      "difficulty": "medium",
+      "originality_signature": "proof-sets-ch09-hasse-reading",
+      "solution_anchor": "sol:hasse-diagram-reading"
+    },
+    {
+      "type": "concept-check",
+      "anchor": "exr:minimal-versus-least",
+      "difficulty": "medium",
+      "originality_signature": "proof-sets-ch09-minimal-versus-least",
+      "solution_anchor": "sol:minimal-versus-least"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:orders-concept",
-      "exercise_anchor": "exr:orders-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:partial-order-check",
+      "exercise_anchor": "exr:partial-order-check",
+      "solution": "Prove reflexivity, antisymmetry, and transitivity as three separate universal claims."
     },
     {
-      "anchor": "sol:orders-synthesis",
-      "exercise_anchor": "exr:orders-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:not-total-order",
+      "exercise_anchor": "exr:not-total-order",
+      "solution": "Find two elements a and b for which neither a <= b nor b <= a holds."
+    },
+    {
+      "anchor": "sol:hasse-diagram-reading",
+      "exercise_anchor": "exr:hasse-diagram-reading",
+      "solution": "Read upward cover relations from the diagram, then identify elements with no lower covers or no upper covers."
+    },
+    {
+      "anchor": "sol:minimal-versus-least",
+      "exercise_anchor": "exr:minimal-versus-least",
+      "solution": "A least element is below every element; a minimal element merely has no strictly smaller element below it."
     }
   ]
 }

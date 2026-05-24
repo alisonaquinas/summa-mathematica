@@ -1,13 +1,8 @@
 # Outline
 
-## Anchors
-
-- `def:orders`
-- `thm:orders-test`
-
-## Sections
-
-1. Question and objections.
-2. Definition.
-3. Test theorem.
-4. Replies and exercises.
+- Question: how does an order relation organize a set?
+- Definitions: orders, partial order, total order, extremal elements.
+- Theorem: order verification test.
+- Examples: divisibility as a partial order; minimal is not least.
+- Practice: property checks, incomparability, Hasse diagram reading, and
+  extremal-element distinctions.

@@ -3,17 +3,43 @@
   "definitions": [
     {
       "id": "def:relations-and-equivalence",
-      "term": "Relations And Equivalence"
+      "deps": [
+        "def:relation"
+      ]
+    },
+    {
+      "id": "def:equivalence-relation",
+      "deps": [
+        "def:relations-and-equivalence"
+      ]
+    },
+    {
+      "id": "def:equivalence-class",
+      "deps": [
+        "def:equivalence-relation"
+      ]
+    },
+    {
+      "id": "def:partition",
+      "deps": [
+        "def:equivalence-class"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:relations-and-equivalence-test",
-      "term": "Relations And Equivalence Test"
+      "deps": [
+        "def:equivalence-relation",
+        "def:equivalence-class"
+      ]
     }
   ],
   "exports": [
     "def:relations-and-equivalence",
+    "def:equivalence-relation",
+    "def:equivalence-class",
+    "def:partition",
     "thm:relations-and-equivalence-test"
   ]
 }

@@ -1,14 +1,26 @@
 [
   {
-    "id": "ex:relations-and-equivalence-check",
-    "problem": "Check a constructed relations-and-equivalence response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:equivalence-mod-three",
+    "problem": "On the integers, define `a ~ b` when `a-b` is divisible by `3`.\nProve that this is an equivalence relation.",
+    "setup": "Check reflexive, symmetric, and transitive separately.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Reflexive: `a-a = 0`, and `0` is divisible by `3`.",
+      "Symmetric: if `a-b = 3k`, then `b-a = -3k = 3(-k)`.",
+      "Transitive: if `a-b = 3k` and `b-c = 3j`, then `a-c = 3(k+j)`."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The relation is reflexive, symmetric, and transitive.",
+    "check": "Each property uses arbitrary integers, not sample pairs."
+  },
+  {
+    "id": "ex:equivalence-class-equality",
+    "problem": "For an equivalence relation, explain why `a ~ b` implies\n`[a] = [b]`.",
+    "setup": "Prove double containment of the two classes.",
+    "steps": [
+      "Let `x in [a]`, so `x ~ a`.",
+      "Since `a ~ b`, transitivity gives `x ~ b`, so `x in [b]`.",
+      "The reverse containment uses the same argument with `a` and `b` switched."
+    ],
+    "answer": "The two classes are equal.",
+    "check": "The proof uses class membership plus transitivity."
   }
 ]

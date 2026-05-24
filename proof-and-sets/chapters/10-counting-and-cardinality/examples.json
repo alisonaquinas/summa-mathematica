@@ -1,14 +1,26 @@
 [
   {
-    "id": "ex:counting-and-cardinality-check",
-    "problem": "Check a constructed counting-and-cardinality response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:even-integers-countable",
+    "problem": "Prove that the positive even integers are countable.",
+    "setup": "Build a bijection from positive integers to positive even\nintegers.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Define `f(n)=2n`.",
+      "If `f(a)=f(b)`, then `2a=2b`, so `a=b`; the function is injective.",
+      "If `m` is a positive even integer, then `m=2n` for some positive integer"
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The positive even integers are countable.",
+    "check": "The proof supplies the map and both function properties."
+  },
+  {
+    "id": "ex:diagonal-template",
+    "problem": "Explain why all infinite binary sequences cannot be listed in a\nsequence `s1, s2, s3, ...`.",
+    "setup": "Assume a list exists and build a sequence that escapes it.",
+    "steps": [
+      "Look at the nth digit of the nth listed sequence.",
+      "Define a new sequence whose nth digit is the opposite of that digit.",
+      "The new sequence differs from the nth listed sequence in position `n`."
+    ],
+    "answer": "The new sequence is not anywhere on the list, contradicting that\nthe list was complete.",
+    "check": "The construction defeats every row, not just the first few rows."
   }
 ]

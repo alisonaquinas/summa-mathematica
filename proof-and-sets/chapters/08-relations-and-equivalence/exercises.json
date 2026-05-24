@@ -1,30 +1,54 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:relations-and-equivalence-concept",
+      "type": "property-check",
+      "anchor": "exr:relation-property-check",
       "difficulty": "routine",
-      "originality_signature": "relations-and-equivalence-concept-original",
-      "solution_anchor": "sol:relations-and-equivalence-concept"
+      "originality_signature": "proof-sets-ch08-relation-property-check",
+      "solution_anchor": "sol:relation-property-check"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:relations-and-equivalence-synthesis",
+      "type": "counterexample",
+      "anchor": "exr:missing-equivalence-property",
       "difficulty": "medium",
-      "originality_signature": "relations-and-equivalence-synthesis-original",
-      "solution_anchor": "sol:relations-and-equivalence-synthesis"
+      "originality_signature": "proof-sets-ch08-missing-equivalence-property",
+      "solution_anchor": "sol:missing-equivalence-property"
+    },
+    {
+      "type": "proof",
+      "anchor": "exr:equivalence-class-equality",
+      "difficulty": "medium",
+      "originality_signature": "proof-sets-ch08-class-equality",
+      "solution_anchor": "sol:equivalence-class-equality"
+    },
+    {
+      "type": "construction",
+      "anchor": "exr:partition-from-relation",
+      "difficulty": "medium",
+      "originality_signature": "proof-sets-ch08-partition-from-relation",
+      "solution_anchor": "sol:partition-from-relation"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:relations-and-equivalence-concept",
-      "exercise_anchor": "exr:relations-and-equivalence-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:relation-property-check",
+      "exercise_anchor": "exr:relation-property-check",
+      "solution": "Test reflexivity, symmetry, and transitivity as separate universal claims."
     },
     {
-      "anchor": "sol:relations-and-equivalence-synthesis",
-      "exercise_anchor": "exr:relations-and-equivalence-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:missing-equivalence-property",
+      "exercise_anchor": "exr:missing-equivalence-property",
+      "solution": "To disprove equivalence, exhibit one property that fails with explicit elements."
+    },
+    {
+      "anchor": "sol:equivalence-class-equality",
+      "exercise_anchor": "exr:equivalence-class-equality",
+      "solution": "Use double containment: an element related to one representative is related to the other by symmetry and transitivity."
+    },
+    {
+      "anchor": "sol:partition-from-relation",
+      "exercise_anchor": "exr:partition-from-relation",
+      "solution": "List each equivalence class once; the classes are nonempty, cover the set, and any overlap forces equality."
     }
   ]
 }

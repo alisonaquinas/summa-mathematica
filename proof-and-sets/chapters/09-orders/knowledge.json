@@ -3,17 +3,44 @@
   "definitions": [
     {
       "id": "def:orders",
-      "term": "Orders"
+      "deps": [
+        "def:relation"
+      ]
+    },
+    {
+      "id": "def:partial-order",
+      "deps": [
+        "def:orders"
+      ]
+    },
+    {
+      "id": "def:total-order",
+      "deps": [
+        "def:partial-order"
+      ]
+    },
+    {
+      "id": "def:extremal-elements",
+      "deps": [
+        "def:partial-order"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:orders-test",
-      "term": "Orders Test"
+      "deps": [
+        "def:partial-order",
+        "def:total-order",
+        "def:extremal-elements"
+      ]
     }
   ],
   "exports": [
     "def:orders",
+    "def:partial-order",
+    "def:total-order",
+    "def:extremal-elements",
     "thm:orders-test"
   ]
 }

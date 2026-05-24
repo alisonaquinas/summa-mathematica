@@ -3,17 +3,63 @@
   "definitions": [
     {
       "id": "def:algebra-foundations-logarithmic-models",
-      "term": "Logarithmic Models"
+      "deps": []
+    },
+    {
+      "id": "def:logarithm-as-inverse",
+      "deps": [
+        "def:algebra-foundations-logarithmic-models"
+      ]
+    },
+    {
+      "id": "def:logarithm-domain",
+      "deps": [
+        "def:logarithm-as-inverse"
+      ]
+    },
+    {
+      "id": "def:common-natural-log",
+      "deps": [
+        "def:logarithm-as-inverse"
+      ]
     }
   ],
   "theorems": [
     {
+      "id": "thm:logarithm-laws",
+      "deps": [
+        "def:logarithm-domain"
+      ]
+    },
+    {
+      "id": "thm:change-of-base",
+      "deps": [
+        "def:logarithm-as-inverse"
+      ]
+    },
+    {
+      "id": "thm:log-equation-check",
+      "deps": [
+        "def:logarithm-domain"
+      ]
+    },
+    {
       "id": "thm:algebra-foundations-logarithmic-models-test",
-      "term": "Logarithmic Models Test"
+      "deps": [
+        "thm:logarithm-laws",
+        "thm:change-of-base",
+        "thm:log-equation-check"
+      ]
     }
   ],
   "exports": [
     "def:algebra-foundations-logarithmic-models",
+    "def:logarithm-as-inverse",
+    "def:logarithm-domain",
+    "def:common-natural-log",
+    "thm:logarithm-laws",
+    "thm:change-of-base",
+    "thm:log-equation-check",
     "thm:algebra-foundations-logarithmic-models-test"
   ]
 }

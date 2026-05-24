@@ -186,12 +186,22 @@ topics:
   - 10-exponential-models#thm:algebra-foundations-exponential-models-test
 - id: topic-logarithmic-models
   source: algebra-foundations-repo-derived
-  source_note: Repo-derived source records the teaching intent for Logarithmic Models.
+  source_note: Repo-derived source records the teaching intent for logarithms
+    as exponential inverses, exponential/logarithmic form conversion,
+    common and natural logs, positive-argument domains, graph asymptotes,
+    log laws, change of base, logarithmic equations, and extraneous-solution
+    rejection.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
   - 11-logarithmic-models#def:algebra-foundations-logarithmic-models
+  - 11-logarithmic-models#def:logarithm-as-inverse
+  - 11-logarithmic-models#def:logarithm-domain
+  - 11-logarithmic-models#def:common-natural-log
+  - 11-logarithmic-models#thm:logarithm-laws
+  - 11-logarithmic-models#thm:change-of-base
+  - 11-logarithmic-models#thm:log-equation-check
   - 11-logarithmic-models#thm:algebra-foundations-logarithmic-models-test
 - id: topic-systems-of-equations
   source: algebra-foundations-repo-derived

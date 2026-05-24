@@ -1,30 +1,84 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:logarithmic-models-concept",
+      "type": "conversion",
+      "anchor": "exr:logarithmic-models-conversion",
       "difficulty": "routine",
-      "originality_signature": "logarithmic-models-concept-original",
-      "solution_anchor": "sol:logarithmic-models-concept"
+      "prompt": "Convert log_6(216) = 3 to exponential form, and convert 7^-2 = 1/49 to logarithmic form.",
+      "originality_signature": "logarithmic-models-conversion-original",
+      "solution_anchor": "sol:logarithmic-models-conversion"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:logarithmic-models-synthesis",
+      "type": "domain-graph",
+      "anchor": "exr:logarithmic-models-domain-graph",
+      "difficulty": "routine",
+      "prompt": "For f(x) = log_3(x + 4) - 2, state the domain, vertical asymptote, and two points obtained from arguments 1 and 3.",
+      "originality_signature": "logarithmic-models-domain-graph-original",
+      "solution_anchor": "sol:logarithmic-models-domain-graph"
+    },
+    {
+      "type": "log-laws",
+      "anchor": "exr:logarithmic-models-expand-condense",
       "difficulty": "medium",
-      "originality_signature": "logarithmic-models-synthesis-original",
-      "solution_anchor": "sol:logarithmic-models-synthesis"
+      "prompt": "Expand log_5(25a^2/b) and condense 3log_5(a) - log_5(b), stating restrictions.",
+      "originality_signature": "logarithmic-models-expand-condense-original",
+      "solution_anchor": "sol:logarithmic-models-expand-condense"
+    },
+    {
+      "type": "change-of-base",
+      "anchor": "exr:logarithmic-models-change-base",
+      "difficulty": "medium",
+      "prompt": "Use change of base with base 2 to evaluate log_8(16).",
+      "originality_signature": "logarithmic-models-change-base-original",
+      "solution_anchor": "sol:logarithmic-models-change-base"
+    },
+    {
+      "type": "log-equation",
+      "anchor": "exr:logarithmic-models-equation-check",
+      "difficulty": "medium",
+      "prompt": "Solve log_3(x - 2) + log_3(x - 4) = 2 and check for extraneous candidates.",
+      "originality_signature": "logarithmic-models-equation-check-original",
+      "solution_anchor": "sol:logarithmic-models-equation-check"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:logarithmic-models-error-diagnosis",
+      "difficulty": "challenge",
+      "prompt": "A student rewrites log_2(x + 6) as log_2(x) + log_2(6). Identify the error and give a numerical check.",
+      "originality_signature": "logarithmic-models-error-diagnosis-original",
+      "solution_anchor": "sol:logarithmic-models-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:logarithmic-models-concept",
-      "exercise_anchor": "exr:logarithmic-models-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:logarithmic-models-conversion",
+      "exercise_anchor": "exr:logarithmic-models-conversion",
+      "solution": "log_6(216) = 3 means 6^3 = 216. The equation 7^-2 = 1/49 means log_7(1/49) = -2. The logarithmic argument 1/49 is positive."
     },
     {
-      "anchor": "sol:logarithmic-models-synthesis",
-      "exercise_anchor": "exr:logarithmic-models-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:logarithmic-models-domain-graph",
+      "exercise_anchor": "exr:logarithmic-models-domain-graph",
+      "solution": "The argument condition is x + 4 > 0, so the domain is x > -4 and the vertical asymptote is x = -4. If x + 4 = 1, then x = -3 and f(-3) = -2. If x + 4 = 3, then x = -1 and f(-1) = -1."
+    },
+    {
+      "anchor": "sol:logarithmic-models-expand-condense",
+      "exercise_anchor": "exr:logarithmic-models-expand-condense",
+      "solution": "The restrictions are a > 0 and b > 0. Expanding gives log_5(25a^2/b) = log_5(25) + log_5(a^2) - log_5(b) = 2 + 2log_5(a) - log_5(b). Condensing gives 3log_5(a) - log_5(b) = log_5(a^3/b)."
+    },
+    {
+      "anchor": "sol:logarithmic-models-change-base",
+      "exercise_anchor": "exr:logarithmic-models-change-base",
+      "solution": "log_8(16) = log_2(16)/log_2(8) = 4/3. Check: 8^(4/3) = (2^3)^(4/3) = 2^4 = 16."
+    },
+    {
+      "anchor": "sol:logarithmic-models-equation-check",
+      "exercise_anchor": "exr:logarithmic-models-equation-check",
+      "solution": "The original domain requires x > 4. Condense to log_3((x - 2)(x - 4)) = 2, so (x - 2)(x - 4) = 9. Then x^2 - 6x + 8 = 9, so x^2 - 6x - 1 = 0 and x = 3 +/- sqrt(10). Only 3 + sqrt(10) is greater than 4, and substitution gives positive arguments whose product is 9, so the solution is x = 3 + sqrt(10)."
+    },
+    {
+      "anchor": "sol:logarithmic-models-error-diagnosis",
+      "exercise_anchor": "exr:logarithmic-models-error-diagnosis",
+      "solution": "The product law applies to log_2(MN), not to log_2(M + N). For x = 2, the left side is log_2(8) = 3, while the proposed right side is log_2(2) + log_2(6) = 1 + log_2(6), which is not 3."
     }
   ]
 }

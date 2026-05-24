@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:10-network-information-routine",
       "difficulty": "routine",
-      "originality_signature": "10-network-information-routine-signature",
+      "problem": "Slepian-Wolf bounds 0.2, 0.3, 1.1. Test (0.4,0.8).",
+      "originality_signature": "10-network-information-routine-source-aligned",
       "solution_anchor": "sol:10-network-information-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:10-network-information-conceptual",
       "difficulty": "medium",
-      "originality_signature": "10-network-information-conceptual-signature",
+      "problem": "Why can R1 be below H(X)?",
+      "originality_signature": "10-network-information-conceptual-source-aligned",
       "solution_anchor": "sol:10-network-information-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:10-network-information-derivation",
       "difficulty": "medium",
-      "originality_signature": "10-network-information-derivation-signature",
+      "problem": "Explain MAC sum-rate constraint.",
+      "originality_signature": "10-network-information-derivation-source-aligned",
       "solution_anchor": "sol:10-network-information-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:10-network-information-synthesis",
       "difficulty": "medium",
-      "originality_signature": "10-network-information-synthesis-signature",
+      "problem": "Gaussian MAC P1=3, P2=1, N=1. Compute sum bound.",
+      "originality_signature": "10-network-information-synthesis-source-aligned",
       "solution_anchor": "sol:10-network-information-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:10-network-information-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "10-network-information-error-diagnosis-signature",
+      "problem": "A solution checks only individual MAC bounds. Diagnose.",
+      "originality_signature": "10-network-information-error-diagnosis-source-aligned",
       "solution_anchor": "sol:10-network-information-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:10-network-information-routine",
       "exercise_anchor": "exr:10-network-information-routine",
-      "solution": "For network information, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Sum is 1.2 and individual bounds pass, so feasible."
     },
     {
       "anchor": "sol:10-network-information-conceptual",
       "exercise_anchor": "exr:10-network-information-conceptual",
-      "solution": "For network information, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The decoder also has correlated Y information through the other description."
     },
     {
       "anchor": "sol:10-network-information-derivation",
       "exercise_anchor": "exr:10-network-information-derivation",
-      "solution": "For network information, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The receiver must distinguish message pairs, so total rate is bounded by joint information to Y."
     },
     {
       "anchor": "sol:10-network-information-synthesis",
       "exercise_anchor": "exr:10-network-information-synthesis",
-      "solution": "For network information, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "0.5 log_2 5, about 1.161 bits/use."
     },
     {
       "anchor": "sol:10-network-information-error-diagnosis",
       "exercise_anchor": "exr:10-network-information-error-diagnosis",
-      "solution": "For network information, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "It omitted the sum-rate inequality."
     }
   ]
 }

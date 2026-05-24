@@ -1,7 +1,8 @@
 # Source Map
 
-- Clean-room source: `information-theory-repo-derived` §8.
-- Boundary source: standard syllabus scope for rate distortion was checked for
-  topic coverage only.
-- Load-bearing topics: Lossy source coding, distortion measures \(d(x, \hat{x})\), expected distortion constraint, rate-distortion function \(R(D)=\min I(X, \hat X)\), binary/Hamming, Gaussian/squared-error examples.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+- Clean-room gate source: `information-theory-repo-derived` section 8.
+- Teaching sources checked through `docs/information-theory-source-notes.md`:
+- Kramer Graz Ch 5.
+- MacKay compression bridge material.
+- Load-bearing topics: lossy source coding, distortion, test channel, expected distortion, R(D), binary Hamming, Gaussian squared error, operational meaning.
+- Rights status: repository-owned synthesis. No restricted prose copied. PDF sources were used as boundary and topic checks through local notes, not as copied text.

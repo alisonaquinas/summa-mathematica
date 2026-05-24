@@ -1,26 +1,24 @@
 [
   {
-    "id": "ex:11-statistical-learning-links-routine",
-    "problem": "Build a small example involving Information-theory links to inference.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:11-statistical-learning-links-logloss",
+    "problem": "Empirical p(1)=0.8. Compare q_A(1)=0.7 and q_B(1)=0.9.",
+    "setup": "Compute H(p,q).",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "A gives about 0.881 bits.",
+      "B gives about 0.785 bits."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "B has lower expected log loss.",
+    "check": "This is a population cross-entropy comparison."
   },
   {
-    "id": "ex:11-statistical-learning-links-diagnostic",
-    "problem": "Explain how a solution can fail when handling learning: log loss/cross-entropy.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:11-statistical-learning-links-bottleneck",
+    "problem": "Compare T1 with I(X;T)=4, I(T;Y)=1.5 and T2 with 2, 1.3 under I(X;T)-2I(T;Y).",
+    "setup": "Lower is better.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "T1 objective is 1.",
+      "T2 objective is -0.6."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "T2 is preferred.",
+    "check": "Different beta can change the answer."
   }
 ]

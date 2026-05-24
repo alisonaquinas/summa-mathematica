@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:04-channel-capacity-routine",
       "difficulty": "routine",
-      "originality_signature": "04-channel-capacity-routine-signature",
+      "problem": "Compute capacity for BEC(0.125).",
+      "originality_signature": "04-channel-capacity-routine-source-aligned",
       "solution_anchor": "sol:04-channel-capacity-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:04-channel-capacity-conceptual",
       "difficulty": "medium",
-      "originality_signature": "04-channel-capacity-conceptual-signature",
+      "problem": "Why maximize I(X;Y) over inputs?",
+      "originality_signature": "04-channel-capacity-conceptual-source-aligned",
       "solution_anchor": "sol:04-channel-capacity-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:04-channel-capacity-derivation",
       "difficulty": "medium",
-      "originality_signature": "04-channel-capacity-derivation-signature",
+      "problem": "Derive BSC capacity from I=H(Y)-H(Y|X).",
+      "originality_signature": "04-channel-capacity-derivation-source-aligned",
       "solution_anchor": "sol:04-channel-capacity-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:04-channel-capacity-synthesis",
       "difficulty": "medium",
-      "originality_signature": "04-channel-capacity-synthesis-signature",
+      "problem": "For AWGN with P/N=15, compute C.",
+      "originality_signature": "04-channel-capacity-synthesis-source-aligned",
       "solution_anchor": "sol:04-channel-capacity-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:04-channel-capacity-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "04-channel-capacity-error-diagnosis-signature",
+      "problem": "A student says R<C gives zero error at every blocklength. Correct it.",
+      "originality_signature": "04-channel-capacity-error-diagnosis-source-aligned",
       "solution_anchor": "sol:04-channel-capacity-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:04-channel-capacity-routine",
       "exercise_anchor": "exr:04-channel-capacity-routine",
-      "solution": "For channel capacity, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "C=1-0.125=0.875 bits/use."
     },
     {
       "anchor": "sol:04-channel-capacity-conceptual",
       "exercise_anchor": "exr:04-channel-capacity-conceptual",
-      "solution": "For channel capacity, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Capacity asks for the best input law the encoder can use under the stated constraints."
     },
     {
       "anchor": "sol:04-channel-capacity-derivation",
       "exercise_anchor": "exr:04-channel-capacity-derivation",
-      "solution": "For channel capacity, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Uniform input gives H(Y)=1 and H(Y|X)=H_2(p), so C=1-H_2(p)."
     },
     {
       "anchor": "sol:04-channel-capacity-synthesis",
       "exercise_anchor": "exr:04-channel-capacity-synthesis",
-      "solution": "For channel capacity, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "C=(1/2)log_2 16=2 bits/use."
     },
     {
       "anchor": "sol:04-channel-capacity-error-diagnosis",
       "exercise_anchor": "exr:04-channel-capacity-error-diagnosis",
-      "solution": "For channel capacity, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The theorem says there are code sequences whose error tends to zero as blocklength grows."
     }
   ]
 }

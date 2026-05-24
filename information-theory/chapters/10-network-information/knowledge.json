@@ -17,5 +17,13 @@
   "exports": [
     "def:information-theory-network-information",
     "thm:information-theory-network-information-test"
-  ]
+  ],
+  "title": "Network Information",
+  "teaching_topics": [
+    "Slepian-Wolf region",
+    "MAC region",
+    "rate tuple",
+    "sum-rate constraint"
+  ],
+  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, and source-map.md."
 }

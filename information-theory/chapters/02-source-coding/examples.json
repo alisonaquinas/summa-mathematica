@@ -1,26 +1,27 @@
 [
   {
-    "id": "ex:02-source-coding-routine",
-    "problem": "Build a small example involving Lossless source coding.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:02-source-coding-huffman",
+    "problem": "Build a Huffman code for A:0.4, B:0.3, C:0.2, D:0.1.",
+    "setup": "Merge least probabilities.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Merge D and C to 0.3.",
+      "Merge that node with B to 0.6.",
+      "Merge with A. One code is A=0, B=10, C=111, D=110.",
+      "L=0.4*1+0.3*2+0.2*3+0.1*3=1.9 bits."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "A valid Huffman code has expected length 1.9 bits/symbol.",
+    "check": "Entropy is about 1.846 bits, so H <= L < H+1."
   },
   {
-    "id": "ex:02-source-coding-diagnostic",
-    "problem": "Explain how a solution can fail when handling prefix-free.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:02-source-coding-kraft",
+    "problem": "Can lengths (1,2,3,3) be binary prefix-free lengths?",
+    "setup": "Apply Kraft.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Compute 2^{-1}+2^{-2}+2^{-3}+2^{-3}.",
+      "The sum is 1.",
+      "A complete binary prefix tree exists."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "Yes.",
+    "check": "Saturating Kraft means complete, not invalid."
   }
 ]

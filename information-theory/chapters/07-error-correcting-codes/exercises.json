@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:07-error-correcting-codes-routine",
       "difficulty": "routine",
-      "originality_signature": "07-error-correcting-codes-routine-signature",
+      "problem": "For C={000,011,101,110}, compute n, M, R.",
+      "originality_signature": "07-error-correcting-codes-routine-source-aligned",
       "solution_anchor": "sol:07-error-correcting-codes-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:07-error-correcting-codes-conceptual",
       "difficulty": "medium",
-      "originality_signature": "07-error-correcting-codes-conceptual-signature",
+      "problem": "Why can a code detect more errors than it corrects?",
+      "originality_signature": "07-error-correcting-codes-conceptual-source-aligned",
       "solution_anchor": "sol:07-error-correcting-codes-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:07-error-correcting-codes-derivation",
       "difficulty": "medium",
-      "originality_signature": "07-error-correcting-codes-derivation-signature",
+      "problem": "Show d=5 corrects two errors.",
+      "originality_signature": "07-error-correcting-codes-derivation-source-aligned",
       "solution_anchor": "sol:07-error-correcting-codes-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:07-error-correcting-codes-synthesis",
       "difficulty": "medium",
-      "originality_signature": "07-error-correcting-codes-synthesis-signature",
+      "problem": "Compare rate 1/3 repetition with BSC(0.1) capacity.",
+      "originality_signature": "07-error-correcting-codes-synthesis-source-aligned",
       "solution_anchor": "sol:07-error-correcting-codes-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:07-error-correcting-codes-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "07-error-correcting-codes-error-diagnosis-signature",
+      "problem": "A student says d=2 corrects one error. Correct it.",
+      "originality_signature": "07-error-correcting-codes-error-diagnosis-source-aligned",
       "solution_anchor": "sol:07-error-correcting-codes-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:07-error-correcting-codes-routine",
       "exercise_anchor": "exr:07-error-correcting-codes-routine",
-      "solution": "For error correcting codes, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "n=3, M=4, R=2/3 bits/use."
     },
     {
       "anchor": "sol:07-error-correcting-codes-conceptual",
       "exercise_anchor": "exr:07-error-correcting-codes-conceptual",
-      "solution": "For error correcting codes, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Detection only needs avoiding another codeword; correction needs unique recovery."
     },
     {
       "anchor": "sol:07-error-correcting-codes-derivation",
       "exercise_anchor": "exr:07-error-correcting-codes-derivation",
-      "solution": "For error correcting codes, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Radius-2 balls are disjoint because distinct codewords are at least 5 apart."
     },
     {
       "anchor": "sol:07-error-correcting-codes-synthesis",
       "exercise_anchor": "exr:07-error-correcting-codes-synthesis",
-      "solution": "For error correcting codes, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Capacity is about 0.531; rate 1/3 is below capacity but inefficient."
     },
     {
       "anchor": "sol:07-error-correcting-codes-error-diagnosis",
       "exercise_anchor": "exr:07-error-correcting-codes-error-diagnosis",
-      "solution": "For error correcting codes, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Correction capability is floor((d-1)/2)=0."
     }
   ]
 }

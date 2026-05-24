@@ -17,5 +17,13 @@
   "exports": [
     "def:information-theory-error-correcting-codes",
     "thm:information-theory-error-correcting-codes-test"
-  ]
+  ],
+  "title": "Error Correcting Codes",
+  "teaching_topics": [
+    "block code",
+    "Hamming distance",
+    "minimum distance",
+    "nearest-neighbor decoding"
+  ],
+  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, and source-map.md."
 }

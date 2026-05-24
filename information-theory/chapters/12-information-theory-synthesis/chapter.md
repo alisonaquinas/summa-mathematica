@@ -16,103 +16,129 @@ exports:
 
 ## Question
 
-How should a learner use information theory synthesis without treating it as a memorized
-formula list?
+How do entropy, coding, channels, typicality, and learning links fit into one map?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says formulas can be used as recipes. A second says examples can
+skip model assumptions because the notation is familiar. A third says
+operational meaning can wait until after computation.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+The same formula can serve different operational problems, so problem type comes first.
 
 ## Main Answer
 
-> [!def] Information Theory Information Theory Synthesis {#def:information-theory-information-theory-synthesis}
-> In this chapter, information theory information theory synthesis means the structured object or method used to handle Integrated map of entropy, source coding, channel models, capacity.
+> [!def] Information Theory Synthesis {#def:information-theory-information-theory-synthesis}
+> Information-theory synthesis classifies the operational problem, then selects the matching entropy, divergence, mutual-information, rate-distortion, or rate-region calculation.
 
-> [!thm] Information Theory Information Theory Synthesis Test {#thm:information-theory-information-theory-synthesis-test}
-> A solution for information theory synthesis is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Information Theory Synthesis Completion Test {#thm:information-theory-information-theory-synthesis-test}
+> A synthesis answer must classify the problem type, state quantities and prerequisites, compute a diagnostic value, and interpret it without switching models silently.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Information-theory quantities are functions of stated probability models.
+> Once the model, units, and operational question are fixed, the formula has a
+> determinate meaning. If one is missing, the same symbols can answer a
+> different problem.
 
-The load-bearing ideas are:
+Load-bearing ideas:
 
-- Integrated map of entropy
-- source coding
-- channel models
-- capacity
-- mutual information
-- typicality
-- error correction
-- rate-distortion
+- dependency graph
+- formula table
+- source vs channel coding
+- typicality roles
+- rate-distortion vs capacity
+- network regions
+- learning bridges
+- mixed diagnosis
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Core formulas:
 
-The recommended specification for this chapter is: Integrated map of entropy, source coding, channel models, capacity, mutual information, typicality, error correction, rate-distortion, multi-user regions, and learning links; theorem dependency graph; model-selection checklist..
-The material standard is: Provides a dependency-aware synthesis, not a generic recap; includes a table or diagram connecting formulas, assumptions, sources, and chapters; contains mixed exercises requiring students to classify a problem, choose the right theorem, compute a core quantity, and state assumptions; cross-checks source alignment against Shannon, MacKay, Kramer, and Mezard-Montanari; flags boundaries with probability, signal processing, and machine learning..
+- `lossless rate >= H(X)`
+- `channel rate <= max I(X;Y)`
+- `BSC capacity C=1-H_2(p)`
+- `R(D)=min I(X;Xhat)`
+- `Slepian-Wolf lower region`
+- `MAC upper region`
 
-> [!example] Routine construction {#ex:12-information-theory-synthesis-routine}
-> **Problem.** Build a small example involving Integrated map of entropy.
->
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+Exact source representation uses entropy and source coding. Noisy communication uses channel models, MI, capacity, and codes. Approximate reconstruction uses rate-distortion.
+
+Typicality is proof glue for source and channel coding. KL and cross-entropy support model comparison. Network problems require tuple checks.
+
+Do not cross from capacity to rate-distortion, or from log loss to channel coding, unless the operational model changes explicitly.
+
+## Worked Computations
+
+> [!example] A fair bit source is sent over BSC(0.1). Can uncoded one bit/use be reliable asymptotically? {#ex:12-information-theory-synthesis-mixed}
+> **Setup.** Compare source rate with channel capacity.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. Source entropy is 1 bit/symbol.
+> 1. BSC capacity is about 0.531 bits/use.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** No, one channel use per source bit is above capacity.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
-
-> [!example] Diagnostic check {#ex:12-information-theory-synthesis-diagnostic}
-> **Problem.** Explain how a solution can fail when handling source coding.
->
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Check.** This is a channel-coding conclusion.
+> [!example] Minimum bits for sensor values with mean-square error D. Which theory applies? {#ex:12-information-theory-synthesis-route}
+> **Setup.** Approximate reconstruction means rate-distortion.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. State source law and distortion.
+> 1. If Gaussian, use (1/2)log_2(sigma^2/D).
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** Use rate-distortion, not capacity.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Capacity needs a noisy channel model.
+
+## Practice Set
+
+> [!exercise] Routine {#exr:12-information-theory-synthesis-routine}
+> Classify: compute P(Y=1) for BSC input law.
+>
+> [!solution] {#sol:12-information-theory-synthesis-routine}
+> Channel models, using p(y)=sum_x p(x)W(y|x).
+> [!exercise] Conceptual {#exr:12-information-theory-synthesis-conceptual}
+> Why do H(X) and C have opposite inequality directions?
+>
+> [!solution] {#sol:12-information-theory-synthesis-conceptual}
+> Source coding needs rate at least entropy; channel coding needs rate at most capacity.
+> [!exercise] Derivation {#exr:12-information-theory-synthesis-derivation}
+> Source H=0.4 over BEC(0.25), one channel use per symbol. First-order allowed?
+>
+> [!solution] {#sol:12-information-theory-synthesis-derivation}
+> Capacity is 0.75, so 0.4<0.75 is not ruled out.
+> [!exercise] Synthesis {#exr:12-information-theory-synthesis-synthesis}
+> Slepian-Wolf pair passes individual bounds but fails sum bound. Conclusion?
+>
+> [!solution] {#sol:12-information-theory-synthesis-synthesis}
+> Infeasible; all region inequalities must hold.
+> [!exercise] Error Diagnosis {#exr:12-information-theory-synthesis-error-diagnosis}
+> A solution uses cross-entropy to compute channel capacity. Diagnose.
+>
+> [!solution] {#sol:12-information-theory-synthesis-error-diagnosis}
+> Capacity requires maximizing mutual information for a channel; cross-entropy compares model laws.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Name the operational problem: source description, channel transmission,
+   lossy reconstruction, distributed coding, model comparison, or synthesis.
+1. State the random variables, alphabets, distributions, and constraints.
+1. Choose the formula whose hypotheses match the stated model.
+1. Compute in fixed units, usually bits unless another base is stated.
+1. Interpret the number as a rate, uncertainty, divergence, distortion
+   tradeoff, or region membership statement.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is using a familiar symbol without its model. The repair is
+to write the distribution, conditioning, units, and operational question before
+substituting numbers.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: formulas are compact only after the model is stated. To
+the second: examples teach when they include the distribution and check. To the
+third: operational meaning is part of the theorem, not commentary added at the
+end.

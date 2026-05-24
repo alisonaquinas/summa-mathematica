@@ -17,5 +17,13 @@
   "exports": [
     "def:information-theory-typicality",
     "thm:information-theory-typicality-test"
-  ]
+  ],
+  "title": "Typicality",
+  "teaching_topics": [
+    "AEP",
+    "weak typicality",
+    "strong typicality",
+    "typical-set size"
+  ],
+  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, and source-map.md."
 }

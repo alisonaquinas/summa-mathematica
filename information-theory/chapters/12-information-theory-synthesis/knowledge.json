@@ -17,5 +17,13 @@
   "exports": [
     "def:information-theory-information-theory-synthesis",
     "thm:information-theory-information-theory-synthesis-test"
-  ]
+  ],
+  "title": "Information Theory Synthesis",
+  "teaching_topics": [
+    "problem classification",
+    "formula map",
+    "source-channel separation",
+    "mixed diagnosis"
+  ],
+  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, and source-map.md."
 }

@@ -16,102 +16,127 @@ exports:
 
 ## Question
 
-How should a learner use information geometry without treating it as a memorized
-formula list?
+How do KL divergence, cross-entropy, and maximum entropy create geometry on probability models?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says formulas can be used as recipes. A second says examples can
+skip model assumptions because the notation is familiar. A third says
+operational meaning can wait until after computation.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+KL is a directional discrepancy, not a symmetric distance.
 
 ## Main Answer
 
-> [!def] Information Theory Information Geometry {#def:information-theory-information-geometry}
-> In this chapter, information theory information geometry means the structured object or method used to handle KL divergence geometry, cross-entropy, convexity/log-sum inequality, maximum entropy.
+> [!def] Information Geometry {#def:information-theory-information-geometry}
+> For distributions p and q on the same finite alphabet, D(p||q)=sum_x p(x)log[p(x)/q(x)] when q is positive wherever p is positive. Cross-entropy is H(p,q)=-sum_x p(x)log q(x)=H(p)+D(p||q).
 
-> [!thm] Information Theory Information Geometry Test {#thm:information-theory-information-geometry-test}
-> A solution for information geometry is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Information Geometry Completion Test {#thm:information-theory-information-geometry-test}
+> An information-geometry answer must state the probability simplex or model family, check supports, compute KL directionally, and name the constraint or projection.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Information-theory quantities are functions of stated probability models.
+> Once the model, units, and operational question are fixed, the formula has a
+> determinate meaning. If one is missing, the same symbols can answer a
+> different problem.
 
-The load-bearing ideas are:
+Load-bearing ideas:
 
-- KL divergence geometry
+- KL divergence
 - cross-entropy
-- convexity/log-sum inequality
+- support mismatch
+- log-sum inequality
+- convexity
 - maximum entropy
-- projections as optional intuition
-- Fisher-information boundary if introduced
-- information inequalities as geometric constraints
+- projection posture
+- Fisher boundary
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Core formulas:
 
-The recommended specification for this chapter is: KL divergence geometry, cross-entropy, convexity/log-sum inequality, maximum entropy, projections as optional intuition, Fisher-information boundary if introduced, information inequalities as geometric constraints..
-The material standard is: Grounds the chapter in source-backed KL/divergence and convexity material from Kramer Ch 1.7-1.10/Ch 2 and Mezard-Montanari Ch 1; avoids unsupported advanced differential-geometry claims unless defined; includes worked KL/cross-entropy calculations and a maximum-entropy example; exercises check nonnegativity, asymmetry, and constraint handling; states probability/simple optimization prerequisites..
+- `D(p||q)>=0`
+- `H(p,q)=H(p)+D(p||q)`
+- `coarse-graining cannot increase KL`
+- `maximum entropy depends on stated constraints`
 
-> [!example] Routine construction {#ex:09-information-geometry-routine}
-> **Problem.** Build a small example involving KL divergence geometry.
->
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+Information geometry compares distributions and model families using divergence. Direction matters: D(p||q) and D(q||p) answer different coding questions.
+
+Cross-entropy is expected log loss under q for data from p. Minimizing it over q is equivalent to minimizing D(p||q).
+
+Maximum entropy selects the least-committal law under stated constraints.
+
+## Worked Computations
+
+> [!example] Compute D((1/2,1/2)||(3/4,1/4)) in bits. {#ex:09-information-geometry-kl}
+> **Setup.** Use sum p log_2(p/q).
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. 0.5 log_2(2/3)+0.5 log_2 2.
+> 1. Value is about 0.208 bits.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** D is about 0.208 bits.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
-
-> [!example] Diagnostic check {#ex:09-information-geometry-diagnostic}
-> **Problem.** Explain how a solution can fail when handling cross-entropy.
->
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Check.** The reverse divergence is different.
+> [!example] For p=(0.8,0.2), q=(0.6,0.4), compute cross-entropy. {#ex:09-information-geometry-crossentropy}
+> **Setup.** Use -sum p log_2 q.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. -0.8 log_2 0.6 -0.2 log_2 0.4.
+> 1. Value is about 0.854 bits.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** Cross-entropy is about 0.854 bits.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** It exceeds H(p) by D(p||q).
+
+## Practice Set
+
+> [!exercise] Routine {#exr:09-information-geometry-routine}
+> Compute D((0.9,0.1)||(0.5,0.5)) in bits.
+>
+> [!solution] {#sol:09-information-geometry-routine}
+> About 0.299 bits.
+> [!exercise] Conceptual {#exr:09-information-geometry-conceptual}
+> Why is D(p||q) infinite if p(x)>0 and q(x)=0?
+>
+> [!solution] {#sol:09-information-geometry-conceptual}
+> q assigns impossible status to an event p can generate, causing infinite log loss.
+> [!exercise] Derivation {#exr:09-information-geometry-derivation}
+> Show minimizing H(p,q) over q equals minimizing D(p||q).
+>
+> [!solution] {#sol:09-information-geometry-derivation}
+> H(p) is fixed in H(p,q)=H(p)+D(p||q).
+> [!exercise] Synthesis {#exr:09-information-geometry-synthesis}
+> Binary alphabet with P(X=1)=m: maximum entropy distribution?
+>
+> [!solution] {#sol:09-information-geometry-synthesis}
+> The constraint fixes p=(1-m,m); entropy is H_2(m).
+> [!exercise] Error Diagnosis {#exr:09-information-geometry-error-diagnosis}
+> A student symmetrizes KL and calls it KL. Diagnose.
+>
+> [!solution] {#sol:09-information-geometry-error-diagnosis}
+> The symmetrized value is not KL; KL is directional.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Name the operational problem: source description, channel transmission,
+   lossy reconstruction, distributed coding, model comparison, or synthesis.
+1. State the random variables, alphabets, distributions, and constraints.
+1. Choose the formula whose hypotheses match the stated model.
+1. Compute in fixed units, usually bits unless another base is stated.
+1. Interpret the number as a rate, uncertainty, divergence, distortion
+   tradeoff, or region membership statement.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is using a familiar symbol without its model. The repair is
+to write the distribution, conditioning, units, and operational question before
+substituting numbers.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: formulas are compact only after the model is stated. To
+the second: examples teach when they include the distribution and check. To the
+third: operational meaning is part of the theorem, not commentary added at the
+end.

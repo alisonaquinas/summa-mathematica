@@ -2,23 +2,23 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on information geometry.
+Teach information geometry with source-aligned information-theory definitions, formulas, worked computations, and exercises.
 
 ## Sequence
 
-- KL divergence geometry
+- KL divergence
 - cross-entropy
-- convexity/log-sum inequality
+- support mismatch
+- log-sum inequality
+- convexity
 - maximum entropy
-- projections as optional intuition
-- Fisher-information boundary if introduced
-- information inequalities as geometric constraints
-- worked routine example
-- diagnostic example
-- practice with verification
+- projection posture
+- Fisher boundary
+- worked computations
+- practice with solutions
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can state model assumptions before computing.
+- The learner can compute the chapter's core quantity in bits.
+- The learner can reject a near-miss by naming the failed information-theory condition.

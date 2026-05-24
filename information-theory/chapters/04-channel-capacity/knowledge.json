@@ -17,5 +17,13 @@
   "exports": [
     "def:information-theory-channel-capacity",
     "thm:information-theory-channel-capacity-test"
-  ]
+  ],
+  "title": "Channel Capacity",
+  "teaching_topics": [
+    "DMC capacity",
+    "BSC capacity",
+    "BEC capacity",
+    "AWGN capacity"
+  ],
+  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, and source-map.md."
 }

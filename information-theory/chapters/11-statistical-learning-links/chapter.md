@@ -16,101 +16,127 @@ exports:
 
 ## Question
 
-How should a learner use statistical learning links without treating it as a memorized
-formula list?
+Which learning quantities are information-theoretic, and when should the problem hand off to statistics or machine learning?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says formulas can be used as recipes. A second says examples can
+skip model assumptions because the notation is familiar. A third says
+operational meaning can wait until after computation.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Information theory explains loss and dependence; it does not train or validate models by itself.
 
 ## Main Answer
 
-> [!def] Information Theory Statistical Learning Links {#def:information-theory-statistical-learning-links}
-> In this chapter, information theory statistical learning links means the structured object or method used to handle Information-theory links to inference, learning: log loss/cross-entropy, KL divergence in model comparison, mutual information as dependence measure.
+> [!def] Statistical Learning Links {#def:information-theory-statistical-learning-links}
+> For data from p and predictive model q, log loss is -log q(X), and expected log loss is cross-entropy H(p,q)=H(p)+D(p||q). Mutual information measures dependence; information bottleneck balances compression I(X;T) against retained label information I(T;Y).
 
-> [!thm] Information Theory Statistical Learning Links Test {#thm:information-theory-statistical-learning-links-test}
-> A solution for statistical learning links is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Statistical Learning Links Completion Test {#thm:information-theory-statistical-learning-links-test}
+> A learning-link answer must state probabilistic objects, compute log-loss, cross-entropy, KL, or MI, and separate information-theory interpretation from empirical model training.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Information-theory quantities are functions of stated probability models.
+> Once the model, units, and operational question are fixed, the formula has a
+> determinate meaning. If one is missing, the same symbols can answer a
+> different problem.
 
-The load-bearing ideas are:
+Load-bearing ideas:
 
-- Information-theory links to inference
-- learning: log loss/cross-entropy
-- KL divergence in model comparison
-- mutual information as dependence measure
-- information bottleneck as optional
-- neural-network/inference bridge from MacKay without turning into an ML training chapter
+- log loss
+- cross-entropy
+- KL model comparison
+- MI dependence
+- information bottleneck
+- MDL
+- Bayesian evidence bridge
+- handoff boundaries
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Core formulas:
 
-The recommended specification for this chapter is: Information-theory links to inference and learning: log loss/cross-entropy, KL divergence in model comparison, mutual information as dependence measure, information bottleneck as optional, neural-network/inference bridge from MacKay without turning into an ML training chapter..
-The material standard is: Uses MacKay Parts IV-V only as bridge material and keeps the bottleneck information-theoretic; includes formulas for KL/cross-entropy/log loss and one example comparing models or representations; exercises ask when an ML question should hand off to machine-learning rather than information theory; states that optimization/training algorithms are out of scope unless needed to interpret an information quantity..
+- `E_p[-log q(X)]=H(p,q)`
+- `excess log loss = D(p||q)`
+- `bottleneck trades I(X;T) and I(T;Y)`
+- `MDL balances fit and complexity`
 
-> [!example] Routine construction {#ex:11-statistical-learning-links-routine}
-> **Problem.** Build a small example involving Information-theory links to inference.
->
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+MacKay's bridge to inference uses coding interpretations of probability. Higher probability for observed data means shorter log-loss code length.
+
+Cross-entropy training estimates expected log loss; optimization and generalization are learning questions.
+
+MI can describe feature dependence, but sample estimation requires statistical assumptions.
+
+## Worked Computations
+
+> [!example] Empirical p(1)=0.8. Compare q_A(1)=0.7 and q_B(1)=0.9. {#ex:11-statistical-learning-links-logloss}
+> **Setup.** Compute H(p,q).
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. A gives about 0.881 bits.
+> 1. B gives about 0.785 bits.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** B has lower expected log loss.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
-
-> [!example] Diagnostic check {#ex:11-statistical-learning-links-diagnostic}
-> **Problem.** Explain how a solution can fail when handling learning: log loss/cross-entropy.
->
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Check.** This is a population cross-entropy comparison.
+> [!example] Compare T1 with I(X;T)=4, I(T;Y)=1.5 and T2 with 2, 1.3 under I(X;T)-2I(T;Y). {#ex:11-statistical-learning-links-bottleneck}
+> **Setup.** Lower is better.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. T1 objective is 1.
+> 1. T2 objective is -0.6.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** T2 is preferred.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Different beta can change the answer.
+
+## Practice Set
+
+> [!exercise] Routine {#exr:11-statistical-learning-links-routine}
+> For p=(0.6,0.4), q=(0.5,0.5), compute cross-entropy.
+>
+> [!solution] {#sol:11-statistical-learning-links-routine}
+> It is 1 bit.
+> [!exercise] Conceptual {#exr:11-statistical-learning-links-conceptual}
+> Why is low training cross-entropy not a generalization theorem?
+>
+> [!solution] {#sol:11-statistical-learning-links-conceptual}
+> It is empirical; generalization needs assumptions on samples, model class, and validation.
+> [!exercise] Derivation {#exr:11-statistical-learning-links-derivation}
+> Show excess expected log loss equals D(p||q).
+>
+> [!solution] {#sol:11-statistical-learning-links-derivation}
+> H(p,q)-H(p)=D(p||q).
+> [!exercise] Synthesis {#exr:11-statistical-learning-links-synthesis}
+> When should an MI feature-ranking task hand off to ML?
+>
+> [!solution] {#sol:11-statistical-learning-links-synthesis}
+> Computation from a stated joint law stays here; estimation and performance validation hand off.
+> [!exercise] Error Diagnosis {#exr:11-statistical-learning-links-error-diagnosis}
+> A student maximizes I(X;T) only for bottleneck. Correct it.
+>
+> [!solution] {#sol:11-statistical-learning-links-error-diagnosis}
+> Bottleneck balances compression of X and prediction of Y.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Name the operational problem: source description, channel transmission,
+   lossy reconstruction, distributed coding, model comparison, or synthesis.
+1. State the random variables, alphabets, distributions, and constraints.
+1. Choose the formula whose hypotheses match the stated model.
+1. Compute in fixed units, usually bits unless another base is stated.
+1. Interpret the number as a rate, uncertainty, divergence, distortion
+   tradeoff, or region membership statement.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is using a familiar symbol without its model. The repair is
+to write the distribution, conditioning, units, and operational question before
+substituting numbers.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: formulas are compact only after the model is stated. To
+the second: examples teach when they include the distribution and check. To the
+third: operational meaning is part of the theorem, not commentary added at the
+end.

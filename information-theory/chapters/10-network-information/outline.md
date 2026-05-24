@@ -2,24 +2,23 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on network information.
+Teach network information with source-aligned information-theory definitions, formulas, worked computations, and exercises.
 
 ## Sequence
 
-- Multi-user information theory
+- Slepian-Wolf
 - distributed source coding
-- Slepian-Wolf region
-- multiple-access channels
-- MAC capacity region
-- Gaussian MAC example
+- MAC region
 - rate tuples
+- sum-rate constraints
+- Gaussian MAC
 - time sharing
-- worked routine example
-- diagnostic example
-- practice with verification
+- joint decoding
+- worked computations
+- practice with solutions
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can state model assumptions before computing.
+- The learner can compute the chapter's core quantity in bits.
+- The learner can reject a near-miss by naming the failed information-theory condition.

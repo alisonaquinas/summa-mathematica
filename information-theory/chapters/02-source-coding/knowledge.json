@@ -17,5 +17,13 @@
   "exports": [
     "def:information-theory-source-coding",
     "thm:information-theory-source-coding-test"
-  ]
+  ],
+  "title": "Source Coding",
+  "teaching_topics": [
+    "prefix-free code",
+    "Kraft inequality",
+    "expected length",
+    "Huffman code"
+  ],
+  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, and source-map.md."
 }

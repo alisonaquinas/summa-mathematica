@@ -1,26 +1,24 @@
 [
   {
-    "id": "ex:10-network-information-routine",
-    "problem": "Build a small example involving Multi-user information theory.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:10-network-information-slepian",
+    "problem": "Given H(X|Y)=0.4, H(Y|X)=0.7, H(X,Y)=1.5, test (0.5,0.9).",
+    "setup": "Check all inequalities.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Individual bounds pass.",
+      "Sum is 1.4<1.5."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "Not feasible.",
+    "check": "The sum-rate constraint is independent."
   },
   {
-    "id": "ex:10-network-information-diagnostic",
-    "problem": "Explain how a solution can fail when handling distributed source coding.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:10-network-information-mac",
+    "problem": "MAC bounds R1<=1, R2<=0.8, R1+R2<=1.2. Test (0.6,0.7).",
+    "setup": "Check individual and sum constraints.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Individual bounds pass.",
+      "Sum is 1.3>1.2."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "Outside the region.",
+    "check": "Individual feasibility is insufficient."
   }
 ]

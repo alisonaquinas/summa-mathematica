@@ -17,5 +17,13 @@
   "exports": [
     "def:information-theory-channel-models",
     "thm:information-theory-channel-models-test"
-  ]
+  ],
+  "title": "Channel Models",
+  "teaching_topics": [
+    "DMC",
+    "BSC",
+    "BEC",
+    "output law"
+  ],
+  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, and source-map.md."
 }

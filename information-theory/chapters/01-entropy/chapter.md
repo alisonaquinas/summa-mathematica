@@ -16,103 +16,133 @@ exports:
 
 ## Question
 
-How should a learner use entropy without treating it as a memorized
-formula list?
+What does entropy measure, and how do computations keep units and conditioning straight?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says formulas can be used as recipes. A second says examples can
+skip model assumptions because the notation is familiar. A third says
+operational meaning can wait until after computation.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Entropy is a functional of a probability law. It is not a free-standing label for disorder.
 
 ## Main Answer
 
-> [!def] Information Theory Entropy {#def:information-theory-entropy}
-> In this chapter, information theory entropy means the structured object or method used to handle Self-information, Shannon entropy \(H(X)\), binary entropy \(H_2(p)\), joint.
+> [!def] Entropy {#def:information-theory-entropy}
+> For a finite random variable X with mass p(x), self-information is i(x) = -log p(x), and Shannon entropy is H(X) = E i(X) = -sum_x p(x)log p(x). Base 2 gives bits; base e gives nats. Joint entropy uses p(x,y), and conditional entropy is H(X|Y)=sum_y p(y)H(X|Y=y).
 
-> [!thm] Information Theory Entropy Test {#thm:information-theory-entropy-test}
-> A solution for entropy is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Entropy Completion Test {#thm:information-theory-entropy-test}
+> An entropy answer must state the distribution, log base, zero-probability convention 0 log 0 = 0, and whether the target is marginal, joint, conditional, or per-symbol rate.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Information-theory quantities are functions of stated probability models.
+> Once the model, units, and operational question are fixed, the formula has a
+> determinate meaning. If one is missing, the same symbols can answer a
+> different problem.
 
-The load-bearing ideas are:
+Load-bearing ideas:
 
-- Self-information
-- Shannon entropy \(H(X)\)
-- binary entropy \(H_2(p)\)
-- joint
+- self-information
+- Shannon entropy
+- binary entropy H_2(p)
+- joint entropy
 - conditional entropy
-- entropy rate for simple sources
-- KL divergence as a later dependency
+- chain rule
+- entropy rate
 - units
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Core formulas:
 
-The recommended specification for this chapter is: Self-information, Shannon entropy \(H(X)\), binary entropy \(H_2(p)\), joint and conditional entropy, entropy rate for simple sources, KL divergence as a later dependency, units and log bases..
-The material standard is: Defines formulas for \(H(X)\), \(H(X,Y)\), \(H(X\mid Y)\), and \(H_2(p)\); aligns with Shannon 1948, MacKay Ch 1-2, Kramer Ch 1, and Mezard-Montanari Ch 1; includes at least two worked computations beyond a fair bit; exercises check concavity, conditioning, and log-base/unit handling; states probability and finite-alphabet prerequisites explicitly..
+- `i(x)=-log p(x)`
+- `H(X)=-sum_x p(x)log p(x)`
+- `H_2(p)=-p log p-(1-p)log(1-p)`
+- `H(X,Y)=H(X)+H(Y|X)`
+- `H(X|Y)=H(X,Y)-H(Y)`
+- `H_rate=lim_n H(X_1,...,X_n)/n`
 
-> [!example] Routine construction {#ex:01-entropy-routine}
-> **Problem.** Build a small example involving Self-information.
->
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+Entropy is expected ideal code length under the stated distribution. Rare outcomes carry more self-information, but entropy averages before the outcome is known.
+
+For probabilities (1/2,1/4,1/4), H(X)=1/2*1+1/4*2+1/4*2=1.5 bits, below log_2 3 because the source is not uniform.
+
+Conditioning cannot increase average uncertainty for finite variables. It leaves entropy unchanged under independence and gives H(X|Y)=0 when Y determines X.
+
+For a stationary binary Markov source that flips with probability 0.1, the entropy rate is H_2(0.1), about 0.469 bits per symbol, not one bit per symbol.
+
+## Worked Computations
+
+> [!example] A die has p(1)=1/2 and p(2)=...=p(6)=1/10. Compute H(X) in bits. {#ex:01-entropy-loaded-die}
+> **Setup.** Use H(X)=-sum p log_2 p.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. Face 1 contributes 0.5.
+> 1. Each other face contributes 0.1 log_2 10, about 0.3322.
+> 1. Total is 0.5+5(0.3322)=2.161 bits.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** H(X) is about 2.161 bits.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
-
-> [!example] Diagnostic check {#ex:01-entropy-diagnostic}
-> **Problem.** Explain how a solution can fail when handling Shannon entropy \(H(X)\).
->
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Check.** It is below log_2 6 because the distribution is uneven.
+> [!example] Let Y be a fair bit and X=Y with probability 3/4, flipped with probability 1/4. Find H(X|Y). {#ex:01-entropy-conditional}
+> **Setup.** Given Y, X has error probability 1/4.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. For each y, X has masses 3/4 and 1/4.
+> 1. H(X|Y=y)=H_2(1/4).
+> 1. H_2(1/4) is about 0.811 bits.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** H(X|Y) is about 0.811 bits.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Since X is fair, H(X)=1 bit, so conditioning reduced uncertainty.
+
+## Practice Set
+
+> [!exercise] Routine {#exr:01-entropy-routine}
+> Compute entropy in bits for probabilities (1/2,1/4,1/8,1/8).
+>
+> [!solution] {#sol:01-entropy-routine}
+> H=0.5*1+0.25*2+0.125*3+0.125*3=1.75 bits.
+> [!exercise] Conceptual {#exr:01-entropy-conceptual}
+> Explain why base e logs change units but not entropy orderings.
+>
+> [!solution] {#sol:01-entropy-conceptual}
+> Natural-log entropy equals bit entropy times ln 2, a positive constant.
+> [!exercise] Derivation {#exr:01-entropy-derivation}
+> Show H(X|Y)=0 when X is a function of Y.
+>
+> [!solution] {#sol:01-entropy-derivation}
+> Each conditional law X|Y=y is a point mass, so each conditional entropy is zero.
+> [!exercise] Synthesis {#exr:01-entropy-synthesis}
+> A binary Markov source flips with probability 0.2. Give its entropy rate.
+>
+> [!solution] {#sol:01-entropy-synthesis}
+> Given the previous symbol, the next symbol has distribution (0.8,0.2), so the rate is H_2(0.2), about 0.722 bits/symbol.
+> [!exercise] Error Diagnosis {#exr:01-entropy-error-diagnosis}
+> A solution says H(X,Y)=H(X)+H(Y) always. Diagnose.
+>
+> [!solution] {#sol:01-entropy-error-diagnosis}
+> That equality needs independence. In general H(X,Y)=H(X)+H(Y|X).
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Name the operational problem: source description, channel transmission,
+   lossy reconstruction, distributed coding, model comparison, or synthesis.
+1. State the random variables, alphabets, distributions, and constraints.
+1. Choose the formula whose hypotheses match the stated model.
+1. Compute in fixed units, usually bits unless another base is stated.
+1. Interpret the number as a rate, uncertainty, divergence, distortion
+   tradeoff, or region membership statement.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is using a familiar symbol without its model. The repair is
+to write the distribution, conditioning, units, and operational question before
+substituting numbers.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: formulas are compact only after the model is stated. To
+the second: examples teach when they include the distribution and check. To the
+third: operational meaning is part of the theorem, not commentary added at the
+end.

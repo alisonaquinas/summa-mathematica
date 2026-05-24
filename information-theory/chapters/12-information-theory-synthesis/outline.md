@@ -2,24 +2,23 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on information theory synthesis.
+Teach information theory synthesis with source-aligned information-theory definitions, formulas, worked computations, and exercises.
 
 ## Sequence
 
-- Integrated map of entropy
-- source coding
-- channel models
-- capacity
-- mutual information
-- typicality
-- error correction
-- rate-distortion
-- worked routine example
-- diagnostic example
-- practice with verification
+- dependency graph
+- formula table
+- source vs channel coding
+- typicality roles
+- rate-distortion vs capacity
+- network regions
+- learning bridges
+- mixed diagnosis
+- worked computations
+- practice with solutions
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can state model assumptions before computing.
+- The learner can compute the chapter's core quantity in bits.
+- The learner can reject a near-miss by naming the failed information-theory condition.

@@ -1,26 +1,26 @@
 [
   {
-    "id": "ex:01-entropy-routine",
-    "problem": "Build a small example involving Self-information.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:01-entropy-loaded-die",
+    "problem": "A die has p(1)=1/2 and p(2)=...=p(6)=1/10. Compute H(X) in bits.",
+    "setup": "Use H(X)=-sum p log_2 p.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Face 1 contributes 0.5.",
+      "Each other face contributes 0.1 log_2 10, about 0.3322.",
+      "Total is 0.5+5(0.3322)=2.161 bits."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "H(X) is about 2.161 bits.",
+    "check": "It is below log_2 6 because the distribution is uneven."
   },
   {
-    "id": "ex:01-entropy-diagnostic",
-    "problem": "Explain how a solution can fail when handling Shannon entropy \\(H(X)\\).",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:01-entropy-conditional",
+    "problem": "Let Y be a fair bit and X=Y with probability 3/4, flipped with probability 1/4. Find H(X|Y).",
+    "setup": "Given Y, X has error probability 1/4.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "For each y, X has masses 3/4 and 1/4.",
+      "H(X|Y=y)=H_2(1/4).",
+      "H_2(1/4) is about 0.811 bits."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "H(X|Y) is about 0.811 bits.",
+    "check": "Since X is fair, H(X)=1 bit, so conditioning reduced uncertainty."
   }
 ]

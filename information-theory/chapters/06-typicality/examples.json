@@ -1,26 +1,25 @@
 [
   {
-    "id": "ex:06-typicality-routine",
-    "problem": "Build a small example involving AEP.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:06-typicality-bernoulli",
+    "problem": "For Bernoulli(0.25), n=100, tolerance 0.05, is a sequence with 31 ones strong-typical?",
+    "setup": "Check empirical one-frequency.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "31/100=0.31.",
+      "Distance from 0.25 is 0.06.",
+      "0.06>0.05."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "No.",
+    "check": "A sequence with 28 ones would pass this check."
   },
   {
-    "id": "ex:06-typicality-diagnostic",
-    "problem": "Explain how a solution can fail when handling weak/entropy typicality.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:06-typicality-size",
+    "problem": "Estimate typical-set size for Bernoulli(0.1), n=1000.",
+    "setup": "Use 2^{nH_2(0.1)}.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "H_2(0.1) about 0.469.",
+      "nH about 469."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "About 2^{469} sequences.",
+    "check": "Much smaller than 2^{1000}, but probability tends to one."
   }
 ]

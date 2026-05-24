@@ -17,5 +17,13 @@
   "exports": [
     "def:information-theory-mutual-information",
     "thm:information-theory-mutual-information-test"
-  ]
+  ],
+  "title": "Mutual Information",
+  "teaching_topics": [
+    "KL form",
+    "entropy identities",
+    "conditional MI",
+    "data processing"
+  ],
+  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, and source-map.md."
 }

@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:08-rate-distortion-routine",
       "difficulty": "routine",
-      "originality_signature": "08-rate-distortion-routine-signature",
+      "problem": "Fair bit, Hamming D=0.25. Compute R(D).",
+      "originality_signature": "08-rate-distortion-routine-source-aligned",
       "solution_anchor": "sol:08-rate-distortion-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:08-rate-distortion-conceptual",
       "difficulty": "medium",
-      "originality_signature": "08-rate-distortion-conceptual-signature",
+      "problem": "Why specify a distortion function?",
+      "originality_signature": "08-rate-distortion-conceptual-source-aligned",
       "solution_anchor": "sol:08-rate-distortion-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:08-rate-distortion-derivation",
       "difficulty": "medium",
-      "originality_signature": "08-rate-distortion-derivation-signature",
+      "problem": "Why does R(0)=H(X) for lossless discrete reconstruction?",
+      "originality_signature": "08-rate-distortion-derivation-source-aligned",
       "solution_anchor": "sol:08-rate-distortion-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:08-rate-distortion-synthesis",
       "difficulty": "medium",
-      "originality_signature": "08-rate-distortion-synthesis-signature",
+      "problem": "Gaussian variance 4, D=1/4. Compute R.",
+      "originality_signature": "08-rate-distortion-synthesis-source-aligned",
       "solution_anchor": "sol:08-rate-distortion-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:08-rate-distortion-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "08-rate-distortion-error-diagnosis-signature",
+      "problem": "A solution minimizes H(Xhat). Diagnose.",
+      "originality_signature": "08-rate-distortion-error-diagnosis-source-aligned",
       "solution_anchor": "sol:08-rate-distortion-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:08-rate-distortion-routine",
       "exercise_anchor": "exr:08-rate-distortion-routine",
-      "solution": "For rate distortion, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "R=1-H_2(0.25), about 0.189 bits/symbol."
     },
     {
       "anchor": "sol:08-rate-distortion-conceptual",
       "exercise_anchor": "exr:08-rate-distortion-conceptual",
-      "solution": "For rate distortion, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Without d(x,xhat), acceptable reconstruction is undefined."
     },
     {
       "anchor": "sol:08-rate-distortion-derivation",
       "exercise_anchor": "exr:08-rate-distortion-derivation",
-      "solution": "For rate distortion, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Zero distortion forces Xhat=X, so I(X;Xhat)=H(X)."
     },
     {
       "anchor": "sol:08-rate-distortion-synthesis",
       "exercise_anchor": "exr:08-rate-distortion-synthesis",
-      "solution": "For rate distortion, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "R=(1/2)log_2(16)=2 bits/sample."
     },
     {
       "anchor": "sol:08-rate-distortion-error-diagnosis",
       "exercise_anchor": "exr:08-rate-distortion-error-diagnosis",
-      "solution": "For rate distortion, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The objective is I(X;Xhat), with distortion constraint."
     }
   ]
 }

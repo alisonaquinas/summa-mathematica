@@ -2,24 +2,23 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on mutual information.
+Teach mutual information with source-aligned information-theory definitions, formulas, worked computations, and exercises.
 
 ## Sequence
 
-- Mutual information \(I(X
-- Y)\)
-- conditional mutual information
+- MI formulas
+- KL form
 - entropy identities
-- KL form \(D(p(x
-- y)\Vert p(x)p(y))\)
-- independence test
-- data processing inequality
-- worked routine example
-- diagnostic example
-- practice with verification
+- conditional MI
+- independence
+- data processing
+- Fano
+- Pinsker
+- worked computations
+- practice with solutions
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can state model assumptions before computing.
+- The learner can compute the chapter's core quantity in bits.
+- The learner can reject a near-miss by naming the failed information-theory condition.

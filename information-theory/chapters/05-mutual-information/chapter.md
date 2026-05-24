@@ -16,103 +16,128 @@ exports:
 
 ## Question
 
-How should a learner use mutual information without treating it as a memorized
-formula list?
+How does mutual information measure dependence without becoming correlation?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says formulas can be used as recipes. A second says examples can
+skip model assumptions because the notation is familiar. A third says
+operational meaning can wait until after computation.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Mutual information is zero exactly at independence for discrete variables; it is not restricted to linear association.
 
 ## Main Answer
 
-> [!def] Information Theory Mutual Information {#def:information-theory-mutual-information}
-> In this chapter, information theory mutual information means the structured object or method used to handle Mutual information \(I(X, Y)\), conditional mutual information, entropy identities.
+> [!def] Mutual Information {#def:information-theory-mutual-information}
+> Mutual information is I(X;Y)=sum_{x,y} p(x,y)log[p(x,y)/(p(x)p(y))]. Equivalently, I(X;Y)=H(X)-H(X|Y)=H(Y)-H(Y|X)=D(p_{XY}||p_X p_Y).
 
-> [!thm] Information Theory Mutual Information Test {#thm:information-theory-mutual-information-test}
-> A solution for mutual information is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Mutual Information Completion Test {#thm:information-theory-mutual-information-test}
+> A mutual-information answer must state the joint law, choose a suitable identity, handle zero cells correctly, and check nonnegativity and independence behavior.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Information-theory quantities are functions of stated probability models.
+> Once the model, units, and operational question are fixed, the formula has a
+> determinate meaning. If one is missing, the same symbols can answer a
+> different problem.
 
-The load-bearing ideas are:
+Load-bearing ideas:
 
-- Mutual information \(I(X
-- Y)\)
-- conditional mutual information
+- MI formulas
+- KL form
 - entropy identities
-- KL form \(D(p(x
-- y)\Vert p(x)p(y))\)
-- independence test
-- data processing inequality
+- conditional MI
+- independence
+- data processing
+- Fano
+- Pinsker
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Core formulas:
 
-The recommended specification for this chapter is: Mutual information \(I(X;Y)\), conditional mutual information, entropy identities, KL form \(D(p(x,y)\Vert p(x)p(y))\), independence test, data processing inequality, Fano/Pinsker as advanced tools..
-The material standard is: States equivalent formulas and proves or verifies key identities; computes MI for a small joint table and for BSC/BEC-style channels; aligns with Shannon, MacKay Ch 9, Kramer Ch 1.8-1.9, and Mezard-Montanari Ch 1; exercises include independence, conditioning, and channel-output examples; distinguishes MI from correlation and requires explicit random variables/distributions..
+- `I(X;Y)=H(X)+H(Y)-H(X,Y)`
+- `I(X;Y)=D(p_{XY}||p_X p_Y)`
+- `I(X;Y|Z)=H(X|Z)-H(X|Y,Z)`
+- `X->Y->Z implies I(X;Z)<=I(X;Y)`
 
-> [!example] Routine construction {#ex:05-mutual-information-routine}
-> **Problem.** Build a small example involving Mutual information \(I(X.
->
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+The KL form compares the actual joint law to the product law that would hold under independence. This gives I(X;Y)>=0 and equality exactly at independence.
+
+Entropy identities make channel computations fast: fair-input BSC gives I=1-H_2(p), and fair-input BEC gives I=1-e.
+
+Conditional MI measures dependence remaining after side information. Data processing checks that local postprocessing cannot create information about the original variable.
+
+## Worked Computations
+
+> [!example] Compute I(X;Y) for p(0,0)=0.4, p(0,1)=0.1, p(1,0)=0.1, p(1,1)=0.4. {#ex:05-mutual-information-table}
+> **Setup.** Both marginals are fair.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. Use sum p log_2(p/0.25).
+> 1. Two 0.4 cells and two 0.1 cells give about 0.278 bits.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** I(X;Y) is about 0.278 bits.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
-
-> [!example] Diagnostic check {#ex:05-mutual-information-diagnostic}
-> **Problem.** Explain how a solution can fail when handling Y)\).
->
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Check.** Positive association gives positive MI below one bit.
+> [!example] A fair bit goes through BEC(0.25). Compute I(X;Y). {#ex:05-mutual-information-bec}
+> **Setup.** Use I=H(X)-H(X|Y).
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. H(X)=1.
+> 1. Erasure leaves 1 bit with probability 0.25.
+> 1. H(X|Y)=0.25.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** I(X;Y)=0.75 bit.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** This equals BEC capacity for fair input.
+
+## Practice Set
+
+> [!exercise] Routine {#exr:05-mutual-information-routine}
+> If H(X)=2 and H(X|Y)=0.6, compute I(X;Y).
+>
+> [!solution] {#sol:05-mutual-information-routine}
+> I=1.4 bits.
+> [!exercise] Conceptual {#exr:05-mutual-information-conceptual}
+> Why can MI detect zero-correlation dependence?
+>
+> [!solution] {#sol:05-mutual-information-conceptual}
+> MI compares full joint law with product law, not only a linear second moment.
+> [!exercise] Derivation {#exr:05-mutual-information-derivation}
+> Derive I=H(X)+H(Y)-H(X,Y).
+>
+> [!solution] {#sol:05-mutual-information-derivation}
+> Use H(X|Y)=H(X,Y)-H(Y).
+> [!exercise] Synthesis {#exr:05-mutual-information-synthesis}
+> For fair-input BSC(0.25), compute I.
+>
+> [!solution] {#sol:05-mutual-information-synthesis}
+> I=1-H_2(0.25), about 0.189 bits.
+> [!exercise] Error Diagnosis {#exr:05-mutual-information-error-diagnosis}
+> A table computation gives negative MI. Name likely errors.
+>
+> [!solution] {#sol:05-mutual-information-error-diagnosis}
+> Wrong marginals, reversed log ratio, or invalid rounded probabilities.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Name the operational problem: source description, channel transmission,
+   lossy reconstruction, distributed coding, model comparison, or synthesis.
+1. State the random variables, alphabets, distributions, and constraints.
+1. Choose the formula whose hypotheses match the stated model.
+1. Compute in fixed units, usually bits unless another base is stated.
+1. Interpret the number as a rate, uncertainty, divergence, distortion
+   tradeoff, or region membership statement.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is using a familiar symbol without its model. The repair is
+to write the distribution, conditioning, units, and operational question before
+substituting numbers.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: formulas are compact only after the model is stated. To
+the second: examples teach when they include the distribution and check. To the
+third: operational meaning is part of the theorem, not commentary added at the
+end.

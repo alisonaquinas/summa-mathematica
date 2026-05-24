@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:06-typicality-routine",
       "difficulty": "routine",
-      "originality_signature": "06-typicality-routine-signature",
+      "problem": "For Bernoulli(0.4), n=50, tolerance 0.1, test 18 ones.",
+      "originality_signature": "06-typicality-routine-source-aligned",
       "solution_anchor": "sol:06-typicality-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:06-typicality-conceptual",
       "difficulty": "medium",
-      "originality_signature": "06-typicality-conceptual-signature",
+      "problem": "Why is all-zero often not typical for Bernoulli(0.1)?",
+      "originality_signature": "06-typicality-conceptual-source-aligned",
       "solution_anchor": "sol:06-typicality-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:06-typicality-derivation",
       "difficulty": "medium",
-      "originality_signature": "06-typicality-derivation-signature",
+      "problem": "Use weak typicality to bound p(x^n).",
+      "originality_signature": "06-typicality-derivation-source-aligned",
       "solution_anchor": "sol:06-typicality-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:06-typicality-synthesis",
       "difficulty": "medium",
-      "originality_signature": "06-typicality-synthesis-signature",
+      "problem": "Explain the source-code idea from typicality.",
+      "originality_signature": "06-typicality-synthesis-source-aligned",
       "solution_anchor": "sol:06-typicality-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:06-typicality-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "06-typicality-error-diagnosis-signature",
+      "problem": "A student defines typical set as the most probable 2^{nH} sequences. Correct it.",
+      "originality_signature": "06-typicality-error-diagnosis-source-aligned",
       "solution_anchor": "sol:06-typicality-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:06-typicality-routine",
       "exercise_anchor": "exr:06-typicality-routine",
-      "solution": "For typicality, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "18/50=0.36, within 0.1 of 0.4, so it passes the frequency check."
     },
     {
       "anchor": "sol:06-typicality-conceptual",
       "exercise_anchor": "exr:06-typicality-conceptual",
-      "solution": "For typicality, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Its empirical one-frequency is 0, far from 0.1, despite high individual probability."
     },
     {
       "anchor": "sol:06-typicality-derivation",
       "exercise_anchor": "exr:06-typicality-derivation",
-      "solution": "For typicality, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Rearrange |-(1/n)log p(x^n)-H|<=epsilon to get 2^{-n(H+epsilon)} <= p(x^n) <= 2^{-n(H-epsilon)}."
     },
     {
       "anchor": "sol:06-typicality-synthesis",
       "exercise_anchor": "exr:06-typicality-synthesis",
-      "solution": "For typicality, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Encode typical sequences with about n(H+epsilon) bits; atypical probability tends to zero."
     },
     {
       "anchor": "sol:06-typicality-error-diagnosis",
       "exercise_anchor": "exr:06-typicality-error-diagnosis",
-      "solution": "For typicality, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Typicality is defined by likelihood per symbol or frequencies; size is a consequence."
     }
   ]
 }

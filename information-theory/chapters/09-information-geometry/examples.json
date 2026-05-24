@@ -1,26 +1,24 @@
 [
   {
-    "id": "ex:09-information-geometry-routine",
-    "problem": "Build a small example involving KL divergence geometry.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:09-information-geometry-kl",
+    "problem": "Compute D((1/2,1/2)||(3/4,1/4)) in bits.",
+    "setup": "Use sum p log_2(p/q).",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "0.5 log_2(2/3)+0.5 log_2 2.",
+      "Value is about 0.208 bits."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "D is about 0.208 bits.",
+    "check": "The reverse divergence is different."
   },
   {
-    "id": "ex:09-information-geometry-diagnostic",
-    "problem": "Explain how a solution can fail when handling cross-entropy.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:09-information-geometry-crossentropy",
+    "problem": "For p=(0.8,0.2), q=(0.6,0.4), compute cross-entropy.",
+    "setup": "Use -sum p log_2 q.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "-0.8 log_2 0.6 -0.2 log_2 0.4.",
+      "Value is about 0.854 bits."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "Cross-entropy is about 0.854 bits.",
+    "check": "It exceeds H(p) by D(p||q)."
   }
 ]

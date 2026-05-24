@@ -1,26 +1,24 @@
 [
   {
-    "id": "ex:04-channel-capacity-routine",
-    "problem": "Build a small example involving Capacity as supremum achievable reliable rate.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:04-channel-capacity-bsc",
+    "problem": "Compute capacity of BSC(0.11).",
+    "setup": "Use C=1-H_2(p).",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "H_2(0.11) is about 0.500 bits.",
+      "C is about 0.500 bits/use."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "C is about 0.500 bits/use.",
+    "check": "Rates 0.4 and 0.7 fall below and above capacity respectively."
   },
   {
-    "id": "ex:04-channel-capacity-diagnostic",
-    "problem": "Explain how a solution can fail when handling \\(C=\\max_{p(x)} I(X.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:04-channel-capacity-bec",
+    "problem": "A BEC erases 30 percent. Test R=0.6 and R=0.8.",
+    "setup": "BEC capacity is 1-e.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "C=0.7 bits/use.",
+      "0.6<C, but 0.8>C."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "0.6 is capacity-allowed; 0.8 is not.",
+    "check": "This classifies asymptotic rates, not a finite code."
   }
 ]

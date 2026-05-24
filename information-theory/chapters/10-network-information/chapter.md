@@ -16,103 +16,128 @@ exports:
 
 ## Question
 
-How should a learner use network information without treating it as a memorized
-formula list?
+How do information limits change when encoders or senders are distributed?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says formulas can be used as recipes. A second says examples can
+skip model assumptions because the notation is familiar. A third says
+operational meaning can wait until after computation.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Network information theory gives regions, not usually one scalar rate.
 
 ## Main Answer
 
-> [!def] Information Theory Network Information {#def:information-theory-network-information}
-> In this chapter, information theory network information means the structured object or method used to handle Multi-user information theory, distributed source coding, Slepian-Wolf region, multiple-access channels.
+> [!def] Network Information {#def:information-theory-network-information}
+> Network information theory often gives rate regions. Slepian-Wolf requires R1>=H(X|Y), R2>=H(Y|X), and R1+R2>=H(X,Y). A two-user MAC has R1<=I(X1;Y|X2), R2<=I(X2;Y|X1), and R1+R2<=I(X1,X2;Y) for a fixed input law.
 
-> [!thm] Information Theory Network Information Test {#thm:information-theory-network-information-test}
-> A solution for network information is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Network Information Completion Test {#thm:information-theory-network-information-test}
+> A network answer must name the model, list every rate inequality, compute the required quantities, and check the whole tuple.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Information-theory quantities are functions of stated probability models.
+> Once the model, units, and operational question are fixed, the formula has a
+> determinate meaning. If one is missing, the same symbols can answer a
+> different problem.
 
-The load-bearing ideas are:
+Load-bearing ideas:
 
-- Multi-user information theory
+- Slepian-Wolf
 - distributed source coding
-- Slepian-Wolf region
-- multiple-access channels
-- MAC capacity region
-- Gaussian MAC example
+- MAC region
 - rate tuples
+- sum-rate constraints
+- Gaussian MAC
 - time sharing
+- joint decoding
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Core formulas:
 
-The recommended specification for this chapter is: Multi-user information theory, distributed source coding, Slepian-Wolf region, multiple-access channels, MAC capacity region, Gaussian MAC example, rate tuples, time sharing, achievability versus converse..
-The material standard is: States at least one Slepian-Wolf region and one two-user MAC capacity region with inequalities; aligns with Kramer Ch 6-7 and the multi-user skill lane; includes a correlated-source or two-sender worked example plotting/checking a rate pair; exercises test whether proposed rate tuples are inside a region; explicitly distinguishes multi-user rate regions from single-user capacity..
+- `R1>=H(X|Y)`
+- `R2>=H(Y|X)`
+- `R1+R2>=H(X,Y)`
+- `R1+R2<=I(X1,X2;Y)`
+- `Gaussian MAC sum <= (1/2)log_2(1+(P1+P2)/N)`
 
-> [!example] Routine construction {#ex:10-network-information-routine}
-> **Problem.** Build a small example involving Multi-user information theory.
->
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+Separate encoders can exploit correlation at a joint decoder, but the sum rate must still cover joint entropy.
+
+Multiple-access channels can fail by sum-rate overload even when individual rates pass.
+
+Time sharing convexifies regions by alternating strategies.
+
+## Worked Computations
+
+> [!example] Given H(X|Y)=0.4, H(Y|X)=0.7, H(X,Y)=1.5, test (0.5,0.9). {#ex:10-network-information-slepian}
+> **Setup.** Check all inequalities.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. Individual bounds pass.
+> 1. Sum is 1.4<1.5.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** Not feasible.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
-
-> [!example] Diagnostic check {#ex:10-network-information-diagnostic}
-> **Problem.** Explain how a solution can fail when handling distributed source coding.
->
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Check.** The sum-rate constraint is independent.
+> [!example] MAC bounds R1<=1, R2<=0.8, R1+R2<=1.2. Test (0.6,0.7). {#ex:10-network-information-mac}
+> **Setup.** Check individual and sum constraints.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. Individual bounds pass.
+> 1. Sum is 1.3>1.2.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** Outside the region.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Individual feasibility is insufficient.
+
+## Practice Set
+
+> [!exercise] Routine {#exr:10-network-information-routine}
+> Slepian-Wolf bounds 0.2, 0.3, 1.1. Test (0.4,0.8).
+>
+> [!solution] {#sol:10-network-information-routine}
+> Sum is 1.2 and individual bounds pass, so feasible.
+> [!exercise] Conceptual {#exr:10-network-information-conceptual}
+> Why can R1 be below H(X)?
+>
+> [!solution] {#sol:10-network-information-conceptual}
+> The decoder also has correlated Y information through the other description.
+> [!exercise] Derivation {#exr:10-network-information-derivation}
+> Explain MAC sum-rate constraint.
+>
+> [!solution] {#sol:10-network-information-derivation}
+> The receiver must distinguish message pairs, so total rate is bounded by joint information to Y.
+> [!exercise] Synthesis {#exr:10-network-information-synthesis}
+> Gaussian MAC P1=3, P2=1, N=1. Compute sum bound.
+>
+> [!solution] {#sol:10-network-information-synthesis}
+> 0.5 log_2 5, about 1.161 bits/use.
+> [!exercise] Error Diagnosis {#exr:10-network-information-error-diagnosis}
+> A solution checks only individual MAC bounds. Diagnose.
+>
+> [!solution] {#sol:10-network-information-error-diagnosis}
+> It omitted the sum-rate inequality.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Name the operational problem: source description, channel transmission,
+   lossy reconstruction, distributed coding, model comparison, or synthesis.
+1. State the random variables, alphabets, distributions, and constraints.
+1. Choose the formula whose hypotheses match the stated model.
+1. Compute in fixed units, usually bits unless another base is stated.
+1. Interpret the number as a rate, uncertainty, divergence, distortion
+   tradeoff, or region membership statement.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is using a familiar symbol without its model. The repair is
+to write the distribution, conditioning, units, and operational question before
+substituting numbers.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: formulas are compact only after the model is stated. To
+the second: examples teach when they include the distribution and check. To the
+third: operational meaning is part of the theorem, not commentary added at the
+end.

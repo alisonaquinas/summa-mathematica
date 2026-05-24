@@ -2,24 +2,23 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on error correcting codes.
+Teach error correcting codes with source-aligned information-theory definitions, formulas, worked computations, and exercises.
 
 ## Sequence
 
-- Channel coding
 - block codes
-- code rate
+- rate
 - Hamming distance
 - minimum distance
-- decoding rules
-- repetition/parity/Hamming-style examples
-- random coding intuition
-- worked routine example
-- diagnostic example
-- practice with verification
+- detection
+- correction
+- nearest-neighbor decoding
+- channel coding theorem
+- worked computations
+- practice with solutions
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can state model assumptions before computing.
+- The learner can compute the chapter's core quantity in bits.
+- The learner can reject a near-miss by naming the failed information-theory condition.

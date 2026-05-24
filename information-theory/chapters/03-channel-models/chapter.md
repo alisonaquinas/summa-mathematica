@@ -16,103 +16,129 @@ exports:
 
 ## Question
 
-How should a learner use channel models without treating it as a memorized
-formula list?
+What data define a noisy channel before capacity is discussed?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says formulas can be used as recipes. A second says examples can
+skip model assumptions because the notation is familiar. A third says
+operational meaning can wait until after computation.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+A channel is a conditional distribution. It becomes a joint distribution only after an input law is supplied.
 
 ## Main Answer
 
-> [!def] Information Theory Channel Models {#def:information-theory-channel-models}
-> In this chapter, information theory channel models means the structured object or method used to handle Communication-system model, discrete memoryless channels, transition matrices \(p(y\mid x)\), BSC.
+> [!def] Channel Models {#def:information-theory-channel-models}
+> A discrete memoryless channel is a conditional law W(y|x). With input law p(x), it induces p(x,y)=p(x)W(y|x), p(y)=sum_x p(x)W(y|x), and posteriors p(x|y) when p(y)>0.
 
-> [!thm] Information Theory Channel Models Test {#thm:information-theory-channel-models-test}
-> A solution for channel models is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Channel Models Completion Test {#thm:information-theory-channel-models-test}
+> A channel-model answer must state alphabets, transition probabilities, input law when needed, and the performance event being measured.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Information-theory quantities are functions of stated probability models.
+> Once the model, units, and operational question are fixed, the formula has a
+> determinate meaning. If one is missing, the same symbols can answer a
+> different problem.
 
-The load-bearing ideas are:
+Load-bearing ideas:
 
-- Communication-system model
-- discrete memoryless channels
-- transition matrices \(p(y\mid x)\)
+- communication system model
+- DMC matrix
 - BSC
 - BEC
-- symmetric channels
+- Z channel
+- output law
+- posterior law
 - AWGN boundary
-- input/output distributions
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Core formulas:
 
-The recommended specification for this chapter is: Communication-system model, discrete memoryless channels, transition matrices \(p(y\mid x)\), BSC, BEC, symmetric channels, AWGN boundary, input/output distributions, noise and error criteria..
-The material standard is: Gives channel matrices and computes induced \(p(x,y)\), \(p(y)\), and error probabilities; aligns with Shannon Part II, MacKay Ch 10, and Kramer Ch 3.1-3.4/3.7-3.8; includes BSC and BEC worked examples; exercises distinguish source model, channel model, decoder, and reliability criterion; states when AWGN belongs to capacity analysis rather than signal-processing filter design..
+- `p(x,y)=p(x)W(y|x)`
+- `p(y)=sum_x p(x)W(y|x)`
+- `BSC(p): flip with probability p`
+- `BEC(e): erase with probability e`
+- `AWGN: Y=X+Z with power constraint`
 
-> [!example] Routine construction {#ex:03-channel-models-routine}
-> **Problem.** Build a small example involving Communication-system model.
->
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+Shannon separates source, transmitter, channel, receiver, and destination. Confusing those layers causes wrong probability and capacity calculations.
+
+A BSC flips bits; a BEC either reports the correct bit or an erasure mark. These are different receiver information patterns.
+
+Mutual information and error probability depend on both W and p(x). Capacity later optimizes over admissible p(x).
+
+## Worked Computations
+
+> [!example] A BSC has flip probability 0.1 and P(X=1)=0.7. Compute P(Y=1). {#ex:03-channel-models-bsc-output}
+> **Setup.** Y=1 comes from unflipped 1 or flipped 0.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. P(Y=1)=0.7*0.9+0.3*0.1.
+> 1. The value is 0.66.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** P(Y=1)=0.66.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
-
-> [!example] Diagnostic check {#ex:03-channel-models-diagnostic}
-> **Problem.** Explain how a solution can fail when handling discrete memoryless channels.
->
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Check.** The output bias is closer to fair than the input bias.
+> [!example] A BEC has erasure probability 0.2 and fair input. What is P(X=1|Y=?)? {#ex:03-channel-models-bec-posterior}
+> **Setup.** An erasure gives no bit preference under fair input.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. P(X=1,Y=?)=0.5*0.2=0.1.
+> 1. P(Y=?)=0.2.
+> 1. Bayes gives 0.5.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** P(X=1|Y=?)=0.5.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** A non-erased output would determine X exactly.
+
+## Practice Set
+
+> [!exercise] Routine {#exr:03-channel-models-routine}
+> For BSC(0.2) with P(X=1)=0.4, compute P(Y=1).
+>
+> [!solution] {#sol:03-channel-models-routine}
+> P(Y=1)=0.4*0.8+0.6*0.2=0.44.
+> [!exercise] Conceptual {#exr:03-channel-models-conceptual}
+> Contrast an erasure with a flip.
+>
+> [!solution] {#sol:03-channel-models-conceptual}
+> A flip produces a plausible wrong bit; an erasure identifies the unknown positions.
+> [!exercise] Derivation {#exr:03-channel-models-derivation}
+> Write the fair-input BSC(p) joint table.
+>
+> [!solution] {#sol:03-channel-models-derivation}
+> Entries are (1-p)/2, p/2, p/2, (1-p)/2.
+> [!exercise] Synthesis {#exr:03-channel-models-synthesis}
+> Why does AWGN capacity need a power constraint?
+>
+> [!solution] {#sol:03-channel-models-synthesis}
+> Without constraining E[X^2], arbitrarily large signals can overwhelm fixed noise.
+> [!exercise] Error Diagnosis {#exr:03-channel-models-error-diagnosis}
+> A student computes p(y)=W(y|0)+W(y|1). Diagnose.
+>
+> [!solution] {#sol:03-channel-models-error-diagnosis}
+> They omitted p(x). Correct: p(y)=sum_x p(x)W(y|x).
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Name the operational problem: source description, channel transmission,
+   lossy reconstruction, distributed coding, model comparison, or synthesis.
+1. State the random variables, alphabets, distributions, and constraints.
+1. Choose the formula whose hypotheses match the stated model.
+1. Compute in fixed units, usually bits unless another base is stated.
+1. Interpret the number as a rate, uncertainty, divergence, distortion
+   tradeoff, or region membership statement.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is using a familiar symbol without its model. The repair is
+to write the distribution, conditioning, units, and operational question before
+substituting numbers.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: formulas are compact only after the model is stated. To
+the second: examples teach when they include the distribution and check. To the
+third: operational meaning is part of the theorem, not commentary added at the
+end.

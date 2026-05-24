@@ -1,7 +1,9 @@
 # Source Map
 
-- Clean-room source: `information-theory-repo-derived` §9.
-- Boundary source: standard syllabus scope for information geometry was checked for
-  topic coverage only.
-- Load-bearing topics: KL divergence geometry, cross-entropy, convexity/log-sum inequality, maximum entropy, projections as optional intuition, Fisher-information boundary if introduced, information inequalities as geometric constraints.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+- Clean-room gate source: `information-theory-repo-derived` section 9.
+- Teaching sources checked through `docs/information-theory-source-notes.md`:
+- Kramer Graz Ch 1.7, 1.9, Ch 2.5.
+- Mezard-Montanari Part A Ch 1.
+- MacKay inference bridge.
+- Load-bearing topics: KL divergence, cross-entropy, support mismatch, log-sum inequality, convexity, maximum entropy, projection posture, Fisher boundary.
+- Rights status: repository-owned synthesis. No restricted prose copied. PDF sources were used as boundary and topic checks through local notes, not as copied text.

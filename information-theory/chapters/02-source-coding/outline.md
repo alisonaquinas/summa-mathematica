@@ -2,24 +2,23 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on source coding.
+Teach source coding with source-aligned information-theory definitions, formulas, worked computations, and exercises.
 
 ## Sequence
 
-- Lossless source coding
-- prefix-free
-- uniquely decodable codes
+- lossless source coding
+- prefix-free codes
+- unique decodability
 - Kraft inequality
-- expected code length
-- Huffman codes
-- arithmetic/stream coding
+- expected length
+- Huffman coding
+- arithmetic coding
 - source coding theorem
-- worked routine example
-- diagnostic example
-- practice with verification
+- worked computations
+- practice with solutions
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can state model assumptions before computing.
+- The learner can compute the chapter's core quantity in bits.
+- The learner can reject a near-miss by naming the failed information-theory condition.

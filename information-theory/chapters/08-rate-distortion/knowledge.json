@@ -17,5 +17,13 @@
   "exports": [
     "def:information-theory-rate-distortion",
     "thm:information-theory-rate-distortion-test"
-  ]
+  ],
+  "title": "Rate Distortion",
+  "teaching_topics": [
+    "distortion measure",
+    "test channel",
+    "R(D)",
+    "Gaussian example"
+  ],
+  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, and source-map.md."
 }

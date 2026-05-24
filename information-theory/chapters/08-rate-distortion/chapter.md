@@ -16,103 +16,125 @@ exports:
 
 ## Question
 
-How should a learner use rate distortion without treating it as a memorized
-formula list?
+How many bits are needed when exact reconstruction is not required?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says formulas can be used as recipes. A second says examples can
+skip model assumptions because the notation is familiar. A third says
+operational meaning can wait until after computation.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Lossy compression is measured by expected distortion, not decoding success alone.
 
 ## Main Answer
 
-> [!def] Information Theory Rate Distortion {#def:information-theory-rate-distortion}
-> In this chapter, information theory rate distortion means the structured object or method used to handle Lossy source coding, distortion measures \(d(x, \hat{x})\), expected distortion constraint.
+> [!def] Rate Distortion {#def:information-theory-rate-distortion}
+> For source X, reproduction Xhat, distortion d(x,xhat), and budget D, R(D)=min I(X;Xhat) over p(xhat|x) with E d(X,Xhat)<=D.
 
-> [!thm] Information Theory Rate Distortion Test {#thm:information-theory-rate-distortion-test}
-> A solution for rate distortion is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Rate Distortion Completion Test {#thm:information-theory-rate-distortion-test}
+> A rate-distortion answer must state source law, reproduction alphabet, distortion function, test channel, constraint, and resulting rate.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Information-theory quantities are functions of stated probability models.
+> Once the model, units, and operational question are fixed, the formula has a
+> determinate meaning. If one is missing, the same symbols can answer a
+> different problem.
 
-The load-bearing ideas are:
+Load-bearing ideas:
 
-- Lossy source coding
-- distortion measures \(d(x
-- \hat{x})\)
-- expected distortion constraint
-- rate-distortion function \(R(D)=\min I(X
-- \hat X)\)
-- binary/Hamming
-- Gaussian/squared-error examples
+- lossy source coding
+- distortion
+- test channel
+- expected distortion
+- R(D)
+- binary Hamming
+- Gaussian squared error
+- operational meaning
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Core formulas:
 
-The recommended specification for this chapter is: Lossy source coding, distortion measures \(d(x,\hat{x})\), expected distortion constraint, rate-distortion function \(R(D)=\min I(X;\hat X)\), binary/Hamming and Gaussian/squared-error examples, operational meaning..
-The material standard is: States the optimization defining \(R(D)\) with reproduction alphabet and distortion constraint; aligns with Kramer Ch 5 and source-coding context from Shannon/MacKay; includes a binary source with Hamming distortion and a Gaussian/squared-error discussion if continuous prerequisites are declared; exercises vary distortion level and interpret the rate tradeoff; distinguishes lossless source coding from lossy compression..
+- `R(D)=min I(X;Xhat)`
+- `constraint E d(X,Xhat)<=D`
+- `fair bit Hamming: R(D)=1-H_2(D)`
+- `Gaussian: R(D)=(1/2)log_2(sigma^2/D)`
 
-> [!example] Routine construction {#ex:08-rate-distortion-routine}
-> **Problem.** Build a small example involving Lossy source coding.
->
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+Rate-distortion trades exact recovery for fidelity. The optimization variable is a conditional distribution from source symbols to reproduction symbols.
+
+For a fair bit under Hamming distortion, R(0)=1 and R(1/2)=0. For a Gaussian under squared error, each extra bit roughly halves distortion at high resolution.
+
+## Worked Computations
+
+> [!example] Find R(0.11) for a fair bit under Hamming distortion. {#ex:08-rate-distortion-binary}
+> **Setup.** Use 1-H_2(D).
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. H_2(0.11) about 0.500.
+> 1. R about 0.500 bits/symbol.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** R(0.11) is about 0.500 bits/symbol.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
-
-> [!example] Diagnostic check {#ex:08-rate-distortion-diagnostic}
-> **Problem.** Explain how a solution can fail when handling distortion measures \(d(x.
->
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Check.** Same algebra as BSC capacity, different operational problem.
+> [!example] Gaussian variance 9, squared-error D=1. Compute R(D). {#ex:08-rate-distortion-gaussian}
+> **Setup.** Use (1/2)log_2(9/1).
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. log_2 9 about 3.170.
+> 1. Half is 1.585.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** R(1) about 1.585 bits/sample.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** At D=9, rate drops to zero.
+
+## Practice Set
+
+> [!exercise] Routine {#exr:08-rate-distortion-routine}
+> Fair bit, Hamming D=0.25. Compute R(D).
+>
+> [!solution] {#sol:08-rate-distortion-routine}
+> R=1-H_2(0.25), about 0.189 bits/symbol.
+> [!exercise] Conceptual {#exr:08-rate-distortion-conceptual}
+> Why specify a distortion function?
+>
+> [!solution] {#sol:08-rate-distortion-conceptual}
+> Without d(x,xhat), acceptable reconstruction is undefined.
+> [!exercise] Derivation {#exr:08-rate-distortion-derivation}
+> Why does R(0)=H(X) for lossless discrete reconstruction?
+>
+> [!solution] {#sol:08-rate-distortion-derivation}
+> Zero distortion forces Xhat=X, so I(X;Xhat)=H(X).
+> [!exercise] Synthesis {#exr:08-rate-distortion-synthesis}
+> Gaussian variance 4, D=1/4. Compute R.
+>
+> [!solution] {#sol:08-rate-distortion-synthesis}
+> R=(1/2)log_2(16)=2 bits/sample.
+> [!exercise] Error Diagnosis {#exr:08-rate-distortion-error-diagnosis}
+> A solution minimizes H(Xhat). Diagnose.
+>
+> [!solution] {#sol:08-rate-distortion-error-diagnosis}
+> The objective is I(X;Xhat), with distortion constraint.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Name the operational problem: source description, channel transmission,
+   lossy reconstruction, distributed coding, model comparison, or synthesis.
+1. State the random variables, alphabets, distributions, and constraints.
+1. Choose the formula whose hypotheses match the stated model.
+1. Compute in fixed units, usually bits unless another base is stated.
+1. Interpret the number as a rate, uncertainty, divergence, distortion
+   tradeoff, or region membership statement.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is using a familiar symbol without its model. The repair is
+to write the distribution, conditioning, units, and operational question before
+substituting numbers.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: formulas are compact only after the model is stated. To
+the second: examples teach when they include the distribution and check. To the
+third: operational meaning is part of the theorem, not commentary added at the
+end.

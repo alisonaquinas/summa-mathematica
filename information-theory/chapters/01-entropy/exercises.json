@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:01-entropy-routine",
       "difficulty": "routine",
-      "originality_signature": "01-entropy-routine-signature",
+      "problem": "Compute entropy in bits for probabilities (1/2,1/4,1/8,1/8).",
+      "originality_signature": "01-entropy-routine-source-aligned",
       "solution_anchor": "sol:01-entropy-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:01-entropy-conceptual",
       "difficulty": "medium",
-      "originality_signature": "01-entropy-conceptual-signature",
+      "problem": "Explain why base e logs change units but not entropy orderings.",
+      "originality_signature": "01-entropy-conceptual-source-aligned",
       "solution_anchor": "sol:01-entropy-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:01-entropy-derivation",
       "difficulty": "medium",
-      "originality_signature": "01-entropy-derivation-signature",
+      "problem": "Show H(X|Y)=0 when X is a function of Y.",
+      "originality_signature": "01-entropy-derivation-source-aligned",
       "solution_anchor": "sol:01-entropy-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:01-entropy-synthesis",
       "difficulty": "medium",
-      "originality_signature": "01-entropy-synthesis-signature",
+      "problem": "A binary Markov source flips with probability 0.2. Give its entropy rate.",
+      "originality_signature": "01-entropy-synthesis-source-aligned",
       "solution_anchor": "sol:01-entropy-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:01-entropy-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "01-entropy-error-diagnosis-signature",
+      "problem": "A solution says H(X,Y)=H(X)+H(Y) always. Diagnose.",
+      "originality_signature": "01-entropy-error-diagnosis-source-aligned",
       "solution_anchor": "sol:01-entropy-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:01-entropy-routine",
       "exercise_anchor": "exr:01-entropy-routine",
-      "solution": "For entropy, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "H=0.5*1+0.25*2+0.125*3+0.125*3=1.75 bits."
     },
     {
       "anchor": "sol:01-entropy-conceptual",
       "exercise_anchor": "exr:01-entropy-conceptual",
-      "solution": "For entropy, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Natural-log entropy equals bit entropy times ln 2, a positive constant."
     },
     {
       "anchor": "sol:01-entropy-derivation",
       "exercise_anchor": "exr:01-entropy-derivation",
-      "solution": "For entropy, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Each conditional law X|Y=y is a point mass, so each conditional entropy is zero."
     },
     {
       "anchor": "sol:01-entropy-synthesis",
       "exercise_anchor": "exr:01-entropy-synthesis",
-      "solution": "For entropy, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Given the previous symbol, the next symbol has distribution (0.8,0.2), so the rate is H_2(0.2), about 0.722 bits/symbol."
     },
     {
       "anchor": "sol:01-entropy-error-diagnosis",
       "exercise_anchor": "exr:01-entropy-error-diagnosis",
-      "solution": "For entropy, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "That equality needs independence. In general H(X,Y)=H(X)+H(Y|X)."
     }
   ]
 }

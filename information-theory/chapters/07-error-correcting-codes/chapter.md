@@ -16,103 +16,128 @@ exports:
 
 ## Question
 
-How should a learner use error correcting codes without treating it as a memorized
-formula list?
+How does redundancy convert channel noise into correctable uncertainty?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says formulas can be used as recipes. A second says examples can
+skip model assumptions because the notation is familiar. A third says
+operational meaning can wait until after computation.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Rate alone does not determine correction; distance and decoder also matter.
 
 ## Main Answer
 
-> [!def] Information Theory Error Correcting Codes {#def:information-theory-error-correcting-codes}
-> In this chapter, information theory error correcting codes means the structured object or method used to handle Channel coding, block codes, code rate, Hamming distance.
+> [!def] Error Correcting Codes {#def:information-theory-error-correcting-codes}
+> A block code C has M codewords of length n. Binary parameters (n,M,d) record blocklength, message count, and minimum Hamming distance. Rate is R=(1/n)log_2 M.
 
-> [!thm] Information Theory Error Correcting Codes Test {#thm:information-theory-error-correcting-codes-test}
-> A solution for error correcting codes is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Error Correcting Codes Completion Test {#thm:information-theory-error-correcting-codes-test}
+> An error-correcting answer must state parameters, compute distances, apply a decoding rule, and compare rate with the channel model when reliability limits matter.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Information-theory quantities are functions of stated probability models.
+> Once the model, units, and operational question are fixed, the formula has a
+> determinate meaning. If one is missing, the same symbols can answer a
+> different problem.
 
-The load-bearing ideas are:
+Load-bearing ideas:
 
-- Channel coding
 - block codes
-- code rate
+- rate
 - Hamming distance
 - minimum distance
-- decoding rules
-- repetition/parity/Hamming-style examples
-- random coding intuition
+- detection
+- correction
+- nearest-neighbor decoding
+- channel coding theorem
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Core formulas:
 
-The recommended specification for this chapter is: Channel coding, block codes, code rate, Hamming distance, minimum distance, decoding rules, repetition/parity/Hamming-style examples, random coding intuition, noisy-channel coding theorem..
-The material standard is: Defines \((n,M,d)\) or equivalent code parameters and rate \(R=\log M/n\); includes at least one encoding/decoding worked example with a received word; aligns with MacKay Ch 11-12/14, Shannon Part II, and Kramer Ch 3.5-3.6; exercises compute distance, error correction/detection capability, and compare rate to capacity; keeps algebraic-code details secondary to information-theoretic reliability..
+- `d_H(x,y)=number of unequal coordinates`
+- `d=min_{c!=c'} d_H(c,c')`
+- `detect d-1 errors`
+- `correct floor((d-1)/2) errors`
+- `R=(1/n)log_2 M`
 
-> [!example] Routine construction {#ex:07-error-correcting-codes-routine}
-> **Problem.** Build a small example involving Channel coding.
->
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+Coding adds structured redundancy before the channel. The receiver uses that structure to infer the most likely codeword.
+
+Minimum distance controls worst-case correction because error balls must be disjoint.
+
+The repetition code {000,111} has (3,2,3), rate 1/3, and corrects one error. Shannon's theorem says better long codes exist below capacity; it does not say repetition is optimal.
+
+## Worked Computations
+
+> [!example] Decode 101 with code {000,111}. {#ex:07-error-correcting-codes-repetition}
+> **Setup.** Use nearest Hamming distance.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. d(101,000)=2.
+> 1. d(101,111)=1.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** Decode to 111.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
-
-> [!example] Diagnostic check {#ex:07-error-correcting-codes-diagnostic}
-> **Problem.** Explain how a solution can fail when handling block codes.
->
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Check.** One error from 111 is correctable.
+> [!example] For C={0000,1110,0011}, find d and correction capability. {#ex:07-error-correcting-codes-distance}
+> **Setup.** Compute pairwise distances.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. Distances are 3, 2, and 3.
+> 1. d=2, so floor((d-1)/2)=0.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** It detects one error but has no guaranteed one-error correction.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Distance 2 gives overlapping radius-1 balls.
+
+## Practice Set
+
+> [!exercise] Routine {#exr:07-error-correcting-codes-routine}
+> For C={000,011,101,110}, compute n, M, R.
+>
+> [!solution] {#sol:07-error-correcting-codes-routine}
+> n=3, M=4, R=2/3 bits/use.
+> [!exercise] Conceptual {#exr:07-error-correcting-codes-conceptual}
+> Why can a code detect more errors than it corrects?
+>
+> [!solution] {#sol:07-error-correcting-codes-conceptual}
+> Detection only needs avoiding another codeword; correction needs unique recovery.
+> [!exercise] Derivation {#exr:07-error-correcting-codes-derivation}
+> Show d=5 corrects two errors.
+>
+> [!solution] {#sol:07-error-correcting-codes-derivation}
+> Radius-2 balls are disjoint because distinct codewords are at least 5 apart.
+> [!exercise] Synthesis {#exr:07-error-correcting-codes-synthesis}
+> Compare rate 1/3 repetition with BSC(0.1) capacity.
+>
+> [!solution] {#sol:07-error-correcting-codes-synthesis}
+> Capacity is about 0.531; rate 1/3 is below capacity but inefficient.
+> [!exercise] Error Diagnosis {#exr:07-error-correcting-codes-error-diagnosis}
+> A student says d=2 corrects one error. Correct it.
+>
+> [!solution] {#sol:07-error-correcting-codes-error-diagnosis}
+> Correction capability is floor((d-1)/2)=0.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Name the operational problem: source description, channel transmission,
+   lossy reconstruction, distributed coding, model comparison, or synthesis.
+1. State the random variables, alphabets, distributions, and constraints.
+1. Choose the formula whose hypotheses match the stated model.
+1. Compute in fixed units, usually bits unless another base is stated.
+1. Interpret the number as a rate, uncertainty, divergence, distortion
+   tradeoff, or region membership statement.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is using a familiar symbol without its model. The repair is
+to write the distribution, conditioning, units, and operational question before
+substituting numbers.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: formulas are compact only after the model is stated. To
+the second: examples teach when they include the distribution and check. To the
+third: operational meaning is part of the theorem, not commentary added at the
+end.

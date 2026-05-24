@@ -1,7 +1,10 @@
 # Source Map
 
-- Clean-room source: `information-theory-repo-derived` §12.
-- Boundary source: standard syllabus scope for information theory synthesis was checked for
-  topic coverage only.
-- Load-bearing topics: Integrated map of entropy, source coding, channel models, capacity, mutual information, typicality, error correction, rate-distortion.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+- Clean-room gate source: `information-theory-repo-derived` section 12.
+- Teaching sources checked through `docs/information-theory-source-notes.md`:
+- Shannon 1948.
+- MacKay ITILA Parts I-III plus bridge.
+- Kramer Graz Ch 1-7.
+- Mezard-Montanari Part A Ch 1.
+- Load-bearing topics: dependency graph, formula table, source vs channel coding, typicality roles, rate-distortion vs capacity, network regions, learning bridges, mixed diagnosis.
+- Rights status: repository-owned synthesis. No restricted prose copied. PDF sources were used as boundary and topic checks through local notes, not as copied text.

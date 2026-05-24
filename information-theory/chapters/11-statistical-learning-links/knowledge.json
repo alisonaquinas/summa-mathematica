@@ -17,5 +17,13 @@
   "exports": [
     "def:information-theory-statistical-learning-links",
     "thm:information-theory-statistical-learning-links-test"
-  ]
+  ],
+  "title": "Statistical Learning Links",
+  "teaching_topics": [
+    "log loss",
+    "cross-entropy",
+    "information bottleneck",
+    "handoff boundary"
+  ],
+  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, and source-map.md."
 }

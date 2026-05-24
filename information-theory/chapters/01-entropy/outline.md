@@ -2,24 +2,23 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on entropy.
+Teach entropy with source-aligned information-theory definitions, formulas, worked computations, and exercises.
 
 ## Sequence
 
-- Self-information
-- Shannon entropy \(H(X)\)
-- binary entropy \(H_2(p)\)
-- joint
+- self-information
+- Shannon entropy
+- binary entropy H_2(p)
+- joint entropy
 - conditional entropy
-- entropy rate for simple sources
-- KL divergence as a later dependency
+- chain rule
+- entropy rate
 - units
-- worked routine example
-- diagnostic example
-- practice with verification
+- worked computations
+- practice with solutions
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can state model assumptions before computing.
+- The learner can compute the chapter's core quantity in bits.
+- The learner can reject a near-miss by naming the failed information-theory condition.

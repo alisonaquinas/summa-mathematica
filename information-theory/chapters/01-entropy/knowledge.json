@@ -17,5 +17,13 @@
   "exports": [
     "def:information-theory-entropy",
     "thm:information-theory-entropy-test"
-  ]
+  ],
+  "title": "Entropy",
+  "teaching_topics": [
+    "self-information",
+    "Shannon entropy",
+    "conditional entropy",
+    "entropy rate"
+  ],
+  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, and source-map.md."
 }

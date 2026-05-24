@@ -17,5 +17,13 @@
   "exports": [
     "def:information-theory-information-geometry",
     "thm:information-theory-information-geometry-test"
-  ]
+  ],
+  "title": "Information Geometry",
+  "teaching_topics": [
+    "KL divergence",
+    "cross-entropy",
+    "support mismatch",
+    "maximum entropy"
+  ],
+  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, and source-map.md."
 }

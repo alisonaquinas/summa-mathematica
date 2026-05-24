@@ -1,26 +1,24 @@
 [
   {
-    "id": "ex:08-rate-distortion-routine",
-    "problem": "Build a small example involving Lossy source coding.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:08-rate-distortion-binary",
+    "problem": "Find R(0.11) for a fair bit under Hamming distortion.",
+    "setup": "Use 1-H_2(D).",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "H_2(0.11) about 0.500.",
+      "R about 0.500 bits/symbol."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "R(0.11) is about 0.500 bits/symbol.",
+    "check": "Same algebra as BSC capacity, different operational problem."
   },
   {
-    "id": "ex:08-rate-distortion-diagnostic",
-    "problem": "Explain how a solution can fail when handling distortion measures \\(d(x.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:08-rate-distortion-gaussian",
+    "problem": "Gaussian variance 9, squared-error D=1. Compute R(D).",
+    "setup": "Use (1/2)log_2(9/1).",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "log_2 9 about 3.170.",
+      "Half is 1.585."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "R(1) about 1.585 bits/sample.",
+    "check": "At D=9, rate drops to zero."
   }
 ]

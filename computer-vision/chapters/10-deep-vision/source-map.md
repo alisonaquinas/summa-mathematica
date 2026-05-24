@@ -1,7 +1,8 @@
 # Source Map
 
-- Clean-room source: `computer-vision-repo-derived` §10.
-- Boundary source: standard syllabus scope for deep vision was checked for
-  topic coverage only.
-- Load-bearing topics: CNNs, convolutional layers, pooling, receptive fields, transfer learning, augmentation, loss functions, optimization.
+- Clean-room source: `computer-vision-repo-derived` ch.10.
+- Source spine: Szeliski Ch. 5 bridge; ML hand-off for training theory.
+- Repository notes consulted: `docs/computer-vision-source-notes.md`, `docs/computer-vision-cross-index.md`, and relevant computer-vision skill lanes.
+- Load-bearing topics: CNN layers, tensor shapes, pooling, receptive field, transfer learning, augmentation, losses, vision transformers, generative models.
+- Teaching remediation: chapter now includes equations or algorithms, worked numeric/data examples, diagnostics, and exercise prompts with solutions aligned to the topic.
 - Rights status: repository-owned synthesis; no restricted prose copied.

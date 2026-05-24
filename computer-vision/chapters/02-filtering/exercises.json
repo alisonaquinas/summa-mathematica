@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:02-filtering-routine",
       "difficulty": "routine",
-      "originality_signature": "02-filtering-routine-signature",
+      "prompt": "Apply `[1,2,1]/4` to row `[4,8,12]` at the center.",
+      "originality_signature": "02-filtering-routine-cv-teaching-20260524",
       "solution_anchor": "sol:02-filtering-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:02-filtering-conceptual",
       "difficulty": "medium",
-      "originality_signature": "02-filtering-conceptual-signature",
+      "prompt": "When prefer median over Gaussian filtering?",
+      "originality_signature": "02-filtering-conceptual-cv-teaching-20260524",
       "solution_anchor": "sol:02-filtering-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:02-filtering-derivation",
       "difficulty": "medium",
-      "originality_signature": "02-filtering-derivation-signature",
+      "prompt": "Why is separable 5 by 5 Gaussian filtering cheaper than full 2D convolution?",
+      "originality_signature": "02-filtering-derivation-cv-teaching-20260524",
       "solution_anchor": "sol:02-filtering-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:02-filtering-synthesis",
       "difficulty": "medium",
-      "originality_signature": "02-filtering-synthesis-signature",
+      "prompt": "Design preprocessing for noisy edge detection.",
+      "originality_signature": "02-filtering-synthesis-cv-teaching-20260524",
       "solution_anchor": "sol:02-filtering-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:02-filtering-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "02-filtering-error-diagnosis-signature",
+      "prompt": "A bilateral filter leaves grain in a textured wall. What failed?",
+      "originality_signature": "02-filtering-error-diagnosis-cv-teaching-20260524",
       "solution_anchor": "sol:02-filtering-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:02-filtering-routine",
       "exercise_anchor": "exr:02-filtering-routine",
-      "solution": "For filtering, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`(4+16+12)/4=8`."
     },
     {
       "anchor": "sol:02-filtering-conceptual",
       "exercise_anchor": "exr:02-filtering-conceptual",
-      "solution": "For filtering, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Median rejects sparse impulse noise; Gaussian handles small additive noise with blur."
     },
     {
       "anchor": "sol:02-filtering-derivation",
       "exercise_anchor": "exr:02-filtering-derivation",
-      "solution": "For filtering, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Full uses 25 multiplies per pixel; two 1D passes use 10."
     },
     {
       "anchor": "sol:02-filtering-synthesis",
       "exercise_anchor": "exr:02-filtering-synthesis",
-      "solution": "For filtering, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use modest Gaussian or bilateral denoising, state sigma and boundary mode, then compute gradients."
     },
     {
       "anchor": "sol:02-filtering-error-diagnosis",
       "exercise_anchor": "exr:02-filtering-error-diagnosis",
-      "solution": "For filtering, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Range sigma or spatial support is too small for within-region averaging."
     }
   ]
 }

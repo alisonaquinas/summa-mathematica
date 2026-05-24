@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:08-segmentation-routine",
       "difficulty": "routine",
-      "originality_signature": "08-segmentation-routine-signature",
+      "prompt": "Threshold `[5,120,130,80]` at 100.",
+      "originality_signature": "08-segmentation-routine-cv-teaching-20260524",
       "solution_anchor": "sol:08-segmentation-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:08-segmentation-conceptual",
       "difficulty": "medium",
-      "originality_signature": "08-segmentation-conceptual-signature",
+      "prompt": "Distinguish semantic and instance segmentation for three cars.",
+      "originality_signature": "08-segmentation-conceptual-cv-teaching-20260524",
       "solution_anchor": "sol:08-segmentation-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:08-segmentation-derivation",
       "difficulty": "medium",
-      "originality_signature": "08-segmentation-derivation-signature",
+      "prompt": "What happens when graph-cut `lambda` increases?",
+      "originality_signature": "08-segmentation-derivation-cv-teaching-20260524",
       "solution_anchor": "sol:08-segmentation-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:08-segmentation-synthesis",
       "difficulty": "medium",
-      "originality_signature": "08-segmentation-synthesis-signature",
+      "prompt": "Plan aerial road extraction.",
+      "originality_signature": "08-segmentation-synthesis-cv-teaching-20260524",
       "solution_anchor": "sol:08-segmentation-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:08-segmentation-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "08-segmentation-error-diagnosis-signature",
+      "prompt": "Mask leaks from red object into red background. What is missing?",
+      "originality_signature": "08-segmentation-error-diagnosis-cv-teaching-20260524",
       "solution_anchor": "sol:08-segmentation-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:08-segmentation-routine",
       "exercise_anchor": "exr:08-segmentation-routine",
-      "solution": "For segmentation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Mask is `[0,1,1,0]`."
     },
     {
       "anchor": "sol:08-segmentation-conceptual",
       "exercise_anchor": "exr:08-segmentation-conceptual",
-      "solution": "For segmentation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Semantic labels all car pixels; instance separates IDs/masks."
     },
     {
       "anchor": "sol:08-segmentation-derivation",
       "exercise_anchor": "exr:08-segmentation-derivation",
-      "solution": "For segmentation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Masks become smoother; thin structures may disappear."
     },
     {
       "anchor": "sol:08-segmentation-synthesis",
       "exercise_anchor": "exr:08-segmentation-synthesis",
-      "solution": "For segmentation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use preprocessing, semantic model or graph prior, IoU/boundary checks, tile stitching."
     },
     {
       "anchor": "sol:08-segmentation-error-diagnosis",
       "exercise_anchor": "exr:08-segmentation-error-diagnosis",
-      "solution": "For segmentation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Color alone is insufficient; add edges, texture, depth, priors, or context."
     }
   ]
 }

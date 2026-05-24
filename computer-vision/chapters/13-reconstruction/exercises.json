@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:13-reconstruction-routine",
       "difficulty": "routine",
-      "originality_signature": "13-reconstruction-routine-signature",
+      "prompt": "Projection `(102,50)`, observation `(100,53)`: residual and norm?",
+      "originality_signature": "13-reconstruction-routine-cv-teaching-20260524",
       "solution_anchor": "sol:13-reconstruction-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:13-reconstruction-conceptual",
       "difficulty": "medium",
-      "originality_signature": "13-reconstruction-conceptual-signature",
+      "prompt": "Contrast SfM and SLAM.",
+      "originality_signature": "13-reconstruction-conceptual-cv-teaching-20260524",
       "solution_anchor": "sol:13-reconstruction-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:13-reconstruction-derivation",
       "difficulty": "medium",
-      "originality_signature": "13-reconstruction-derivation-signature",
+      "prompt": "Why refine cameras and points in BA?",
+      "originality_signature": "13-reconstruction-derivation-cv-teaching-20260524",
       "solution_anchor": "sol:13-reconstruction-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:13-reconstruction-synthesis",
       "difficulty": "medium",
-      "originality_signature": "13-reconstruction-synthesis-signature",
+      "prompt": "Plan close-range sculpture reconstruction.",
+      "originality_signature": "13-reconstruction-synthesis-cv-teaching-20260524",
       "solution_anchor": "sol:13-reconstruction-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:13-reconstruction-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "13-reconstruction-error-diagnosis-signature",
+      "prompt": "SLAM hallway does not line up on revisit. What is missing?",
+      "originality_signature": "13-reconstruction-error-diagnosis-cv-teaching-20260524",
       "solution_anchor": "sol:13-reconstruction-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:13-reconstruction-routine",
       "exercise_anchor": "exr:13-reconstruction-routine",
-      "solution": "For reconstruction, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Residual `(-2,3)`, norm `sqrt(13)=3.61`."
     },
     {
       "anchor": "sol:13-reconstruction-conceptual",
       "exercise_anchor": "exr:13-reconstruction-conceptual",
-      "solution": "For reconstruction, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "SfM is often offline/global; SLAM is online with drift and loop closure."
     },
     {
       "anchor": "sol:13-reconstruction-derivation",
       "exercise_anchor": "exr:13-reconstruction-derivation",
-      "solution": "For reconstruction, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Projection residuals depend on both."
     },
     {
       "anchor": "sol:13-reconstruction-synthesis",
       "exercise_anchor": "exr:13-reconstruction-synthesis",
-      "solution": "For reconstruction, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Calibrate, capture overlap, use control targets, match, estimate poses, triangulate, BA, dense MVS, report check residuals."
     },
     {
       "anchor": "sol:13-reconstruction-error-diagnosis",
       "exercise_anchor": "exr:13-reconstruction-error-diagnosis",
-      "solution": "For reconstruction, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Loop closure or pose-graph correction failed."
     }
   ]
 }

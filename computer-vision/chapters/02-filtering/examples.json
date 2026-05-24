@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:02-filtering-routine",
-    "problem": "Build a small example involving Convolution.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Compute one filtered pixel.",
+    "setup": "Patch center is 90, all neighbors 10, kernel is `1/9`.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Sum values.",
+      "Multiply by `1/9`.",
+      "Interpret smoothing."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "Output is `170/9=18.89`.",
+    "check": "Weights sum to 1, so constant regions stay constant."
   },
   {
     "id": "ex:02-filtering-diagnostic",
-    "problem": "Explain how a solution can fail when handling correlation.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Diagnose dark borders.",
+    "setup": "A 5 by 5 average uses zero padding on a bright image.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Inspect boundary samples.",
+      "Find artificial zeros.",
+      "Use reflection or valid output."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "The border is a padding artifact.",
+    "check": "Boundary mode explains the artifact."
   }
 ]

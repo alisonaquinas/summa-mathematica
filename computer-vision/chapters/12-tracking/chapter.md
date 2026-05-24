@@ -2,7 +2,7 @@
 title: Tracking
 status: tested
 sources:
-  - computer-vision-repo-derived §12
+  - computer-vision-repo-derived ch.12
 kg_deps:
   def:computer-vision-tracking: []
   thm:computer-vision-tracking-test:
@@ -16,103 +16,100 @@ exports:
 
 ## Question
 
-How should a learner use tracking without treating it as a memorized
-formula list?
+How should a learner use tracking as a real computer-vision tool rather than a vocabulary list?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says practical vision systems only need code and data. Another says modern learned models make classical models optional. A third says visual inspection is enough when outputs look plausible.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+A vision result is trustworthy only when image evidence, model assumptions, and task metrics agree.
 
 ## Main Answer
 
 > [!def] Computer Vision Tracking {#def:computer-vision-tracking}
-> In this chapter, computer vision tracking means the structured object or method used to handle Single-object, multi-object tracking, temporal association, Kalman filtering intuition.
+> Tracking estimates object state over time. A constant-velocity state can be `s=(x,y,v_x,v_y)`, predicted as `(x+v_x,y+v_y,v_x,v_y)`. Observations come from detections, features, masks, or templates.
 
 > [!thm] Computer Vision Tracking Test {#thm:computer-vision-tracking-test}
-> A solution for tracking is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> A solution for tracking is complete when it states the output, assumptions, computation, and a task-specific verification check.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> The output determines what evidence counts. The assumptions determine which equations or algorithms are legal. The computation gives a candidate result. The metric, residual, or diagnostic check decides whether the result answers the intended vision task.
 
-The load-bearing ideas are:
+Load-bearing ideas:
 
-- Single-object
+- single-object tracking
 - multi-object tracking
-- temporal association
-- Kalman filtering intuition
-- particle filtering overview
-- optical-flow tracking
-- tracking-by-detection
+- Kalman filtering
+- particle filtering
+- association
+- tracking by detection
 - identity switches
+- MOTA
+- IDF1
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Tracking estimates object state over time. A constant-velocity state can be `s=(x,y,v_x,v_y)`, predicted as `(x+v_x,y+v_y,v_x,v_y)`. Observations come from detections, features, masks, or templates.
 
-The recommended specification for this chapter is: Single-object and multi-object tracking; temporal association; Kalman filtering intuition; particle filtering overview; optical-flow tracking; tracking-by-detection; identity switches; MOT metrics..
-The material standard is: Aligns to Szeliski Ch. 9 video tracking coverage; includes a frame-sequence example with detections and associations; exercises must handle occlusion or missed detections; includes visual or tabular evidence of tracks over time; states dependencies on motion, detection, and probabilistic state estimates..
+Tracking-by-detection links detections into tracks using motion prediction plus IoU, center distance, and appearance costs. Assignment chooses a minimum-cost matching, often with gating to reject impossible matches.
+
+Tracks `T1=(10,10)`, `T2=(50,10)` and detections `D1=(12,11)`, `D2=(49,12)` clearly assign as `T1-D1`, `T2-D2`; cross distances are much larger.
+
+Report state variables, motion model, observation source, association cost, track age, occlusion policy, ID switches, MOTA, and IDF1.
+
+Occlusion can create missed detections. Keeping tracks alive too briefly fragments identities; too long creates false continuations. Similar-looking targets crossing can cause ID switches.
+
+Figure note: Show three frames with boxes, association arrows, a missed detection, and an ID switch after crossing.
 
 > [!example] Routine construction {#ex:12-tracking-routine}
-> **Problem.** Build a small example involving Single-object.
+> **Problem.** Assign detections to tracks.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Tracks are `(10,10)` and `(50,10)`; detections are `(12,11)` and `(49,12)`.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. Compute center distances.
+> 2. Compare cross distances.
+> 3. Choose minimum cost.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** Assign first-to-first and second-to-second.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** Association cost is stated.
 
 > [!example] Diagnostic check {#ex:12-tracking-diagnostic}
-> **Problem.** Explain how a solution can fail when handling multi-object tracking.
+> **Problem.** Diagnose an ID switch.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Two people overlap for three frames and separate with swapped IDs.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. Inspect misses and costs.
+> 2. Check appearance features.
+> 3. Use re-ID or stricter gating.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** Position evidence was ambiguous during occlusion.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Issue is identity association.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. State the target output and coordinate, label, or state space.
+2. Name assumptions that make the selected model legal.
+3. Compute with units, thresholds, residuals, and confidence visible.
+4. Compare against a task metric and at least one failure case.
+5. Report uncertainty, rejected evidence, or boundary conditions.
+
+## Practice
+
+1. **routine.** State `(5,7,2,-1)` advances one frame. Predict position. Solution: Position becomes `(7,6)`.
+2. **conceptual.** Why can a tracker survive a missed detection? Solution: The motion model predicts likely state for limited time.
+3. **derivation.** GT=100, FP=5, misses=10, ID switches=3. Compute MOTA sketch. Solution: `1-(5+10+3)/100=0.82`.
+4. **synthesis.** Plan vehicle tracking at an intersection. Solution: Detect vehicles, predict Kalman states, associate by IoU/appearance, handle occlusion, report MOTA/IDF1.
+5. **error-diagnosis.** Tracker follows a shadow. What cue failed? Solution: Appearance or motion treated shadow as target; add detector confirmation or robust features.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is choosing an algorithm before naming image evidence and output contract. The repair is to write a one-sentence task statement: input data, assumed model, computed output, and acceptance metric.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: implementation is necessary, but model checks explain when code output means anything. To the second: learned models still use image formation, geometry, data splits, losses, and metrics. To the third: plausible pictures can hide wrong coordinates, labels, identities, scale, or uncertainty.

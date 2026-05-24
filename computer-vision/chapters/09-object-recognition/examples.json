@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:09-object-recognition-routine",
-    "problem": "Build a small example involving Recognition pipeline.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Compute precision and recall.",
+    "setup": "TP=40, FN=10, FP=15 for class cat.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Compute recall.",
+      "Compute precision.",
+      "Interpret denominators."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "Recall is 0.80 and precision is 0.727.",
+    "check": "Recall is actual cats found; precision is predicted cats correct."
   },
   {
     "id": "ex:09-object-recognition-diagnostic",
-    "problem": "Explain how a solution can fail when handling image classification.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Diagnose poor deployment accuracy.",
+    "setup": "Train and validation came from same videos; deployment uses new cameras.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Check leakage.",
+      "Compare distributions.",
+      "Build camera-separated test set."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "Validation likely measured narrow-domain fit.",
+    "check": "Diagnosis names split and domain shift."
   }
 ]

@@ -2,7 +2,7 @@
 title: Detection
 status: tested
 sources:
-  - computer-vision-repo-derived §11
+  - computer-vision-repo-derived ch.11
 kg_deps:
   def:computer-vision-detection: []
   thm:computer-vision-detection-test:
@@ -16,103 +16,101 @@ exports:
 
 ## Question
 
-How should a learner use detection without treating it as a memorized
-formula list?
+How should a learner use detection as a real computer-vision tool rather than a vocabulary list?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says practical vision systems only need code and data. Another says modern learned models make classical models optional. A third says visual inspection is enough when outputs look plausible.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+A vision result is trustworthy only when image evidence, model assumptions, and task metrics agree.
 
 ## Main Answer
 
 > [!def] Computer Vision Detection {#def:computer-vision-detection}
-> In this chapter, computer vision detection means the structured object or method used to handle Bounding boxes, objectness, sliding windows, anchors/proposals.
+> Detection predicts category plus location. Box convention must be stated, such as `(x_min,y_min,x_max,y_max)` or center-width-height, in pixels or normalized coordinates.
 
 > [!thm] Computer Vision Detection Test {#thm:computer-vision-detection-test}
-> A solution for detection is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> A solution for detection is complete when it states the output, assumptions, computation, and a task-specific verification check.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> The output determines what evidence counts. The assumptions determine which equations or algorithms are legal. The computation gives a candidate result. The metric, residual, or diagnostic check decides whether the result answers the intended vision task.
 
-The load-bearing ideas are:
+Load-bearing ideas:
 
-- Bounding boxes
+- bounding boxes
+- IoU
 - objectness
 - sliding windows
-- anchors/proposals
-- one-stage vs two-stage detectors
-- non-maximum suppression
-- precision/recall
-- IoU
+- anchors
+- proposals
+- one-stage detectors
+- two-stage detectors
+- NMS
+- mAP
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Detection predicts category plus location. Box convention must be stated, such as `(x_min,y_min,x_max,y_max)` or center-width-height, in pixels or normalized coordinates.
 
-The recommended specification for this chapter is: Bounding boxes; objectness; sliding windows; anchors/proposals; one-stage vs two-stage detectors; non-maximum suppression; precision/recall; IoU; mAP..
-The material standard is: Aligns to Szeliski Ch. 6 detection coverage; includes labeled-box visual examples and IoU/mAP computations; exercises must perform box matching or NMS by hand or code; distinguishes classification, detection, and segmentation outputs; depends on recognition and deep-vision prerequisites..
+Candidate boxes come from sliding windows, anchors, dense one-stage heads, or two-stage proposal/classification systems. Non-maximum suppression sorts by confidence, keeps the top box, and suppresses lower-score same-class boxes with high IoU.
+
+Box A `(0,0,4,4)` and B `(2,1,6,5)` have areas 16 and 16. Intersection is `2*3=6`, union is 26, so IoU is 0.231.
+
+Evaluate with confidence-ranked precision/recall, AP or mAP, class-specific errors, and IoU threshold used for matching.
+
+Low NMS threshold can remove one of two nearby people; high threshold can leave duplicate boxes around one object.
+
+Figure note: Show ground-truth box, scored predicted boxes, intersection area, and NMS suppression.
 
 > [!example] Routine construction {#ex:11-detection-routine}
-> **Problem.** Build a small example involving Bounding boxes.
+> **Problem.** Compute box IoU.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** A is `(0,0,4,4)`, B is `(2,1,6,5)`.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. Compute intersection.
+> 2. Compute union.
+> 3. Divide.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** IoU is `6/26=0.231`.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** Overlap is counted once in union.
 
 > [!example] Diagnostic check {#ex:11-detection-diagnostic}
-> **Problem.** Explain how a solution can fail when handling objectness.
+> **Problem.** Explain duplicate detections.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Five high-score boxes surround one car.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. Sort by score.
+> 2. Compute IoU with top.
+> 3. Apply NMS.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** Duplicate candidate boxes need suppression.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Do not count duplicates as objects.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. State the target output and coordinate, label, or state space.
+2. Name assumptions that make the selected model legal.
+3. Compute with units, thresholds, residuals, and confidence visible.
+4. Compare against a task metric and at least one failure case.
+5. Report uncertainty, rejected evidence, or boundary conditions.
+
+## Practice
+
+1. **routine.** Ranking gives TP, FP, TP after three detections; total GT is 3. Compute precision/recall. Solution: Precision=2/3, recall=2/3.
+2. **conceptual.** Why is detection stricter than classification? Solution: It requires class plus location overlap.
+3. **derivation.** Describe NMS with threshold 0.5. Solution: Keep top score, remove lower same-class boxes with IoU above 0.5, repeat.
+4. **synthesis.** Plan pedestrian detection evaluation. Solution: Use held-out images, IoU matching, AP, precision-recall, and failure gallery for occlusion/small people.
+5. **error-diagnosis.** NMS removes one of two overlapping people. What can change? Solution: Raise threshold, use soft-NMS, improve separation, or use crowded-scene detector.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is choosing an algorithm before naming image evidence and output contract. The repair is to write a one-sentence task statement: input data, assumed model, computed output, and acceptance metric.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: implementation is necessary, but model checks explain when code output means anything. To the second: learned models still use image formation, geometry, data splits, losses, and metrics. To the third: plausible pictures can hide wrong coordinates, labels, identities, scale, or uncertainty.

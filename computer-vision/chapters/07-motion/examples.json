@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:07-motion-routine",
-    "problem": "Build a small example involving Frame-to-frame motion.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Solve tiny Lucas-Kanade.",
+    "setup": "Two equations are `u=1` and `v=2`.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Stack gradients.",
+      "Solve shared flow.",
+      "Check independent directions."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "Flow is `(1,2)`.",
+    "check": "The patch has two gradient directions."
   },
   {
     "id": "ex:07-motion-diagnostic",
-    "problem": "Explain how a solution can fail when handling brightness constancy.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Diagnose edge-only flow.",
+    "setup": "A vertical edge shifts diagonally.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Write flow constraint.",
+      "Find tangential ambiguity.",
+      "Use corners or regularization."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "Aperture problem underconstrains one component.",
+    "check": "Failure is observability."
   }
 ]

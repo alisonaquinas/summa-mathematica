@@ -2,24 +2,22 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on segmentation.
+Teach segmentation as source-aligned computer vision, with equations, examples, metrics, and failure checks instead of generic scaffold prose.
 
 ## Sequence
 
-- Thresholding
+- thresholding
 - clustering
-- graph cuts
 - region growing
 - superpixels
-- MRF/energy formulations
-- semantic
-- instance
-- worked routine example
-- diagnostic example
-- practice with verification
+- graph cuts
+- MRF energy
+- semantic and instance masks
+- IoU
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can compute or interpret the chapter's central quantity.
+- The learner can name assumptions before using an algorithm.
+- The learner can diagnose at least one realistic computer-vision failure.
+- The learner can connect the chapter to later pipeline stages.

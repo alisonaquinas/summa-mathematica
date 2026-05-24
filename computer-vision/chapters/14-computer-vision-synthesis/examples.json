@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:14-computer-vision-synthesis-routine",
-    "problem": "Build a small example involving End-to-end vision pipelines.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Route car counting in traffic video.",
+    "setup": "Need count without double-counting cars across frames.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Identify output over time.",
+      "Use detection then tracking.",
+      "Name metrics."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "Use detection plus multi-object tracking; evaluate AP, IDF1/MOTA, and count error.",
+    "check": "Classification alone lacks location and identity."
   },
   {
     "id": "ex:14-computer-vision-synthesis-diagnostic",
-    "problem": "Explain how a solution can fail when handling task decomposition.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Diagnose high IoU but bad lengths.",
+    "setup": "Crack masks are good, but calibration and wall scale are absent.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Separate mask quality from measurement.",
+      "Check geometry and scale.",
+      "Add metric control."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "Segmentation works; geometry/photogrammetry is missing.",
+    "check": "Route to missing lane."
   }
 ]

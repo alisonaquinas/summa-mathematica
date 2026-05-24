@@ -2,7 +2,7 @@
 title: Filtering
 status: tested
 sources:
-  - computer-vision-repo-derived §2
+  - computer-vision-repo-derived ch.2
 kg_deps:
   def:computer-vision-filtering: []
   thm:computer-vision-filtering-test:
@@ -16,103 +16,99 @@ exports:
 
 ## Question
 
-How should a learner use filtering without treating it as a memorized
-formula list?
+How should a learner use filtering as a real computer-vision tool rather than a vocabulary list?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says practical vision systems only need code and data. Another says modern learned models make classical models optional. A third says visual inspection is enough when outputs look plausible.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+A vision result is trustworthy only when image evidence, model assumptions, and task metrics agree.
 
 ## Main Answer
 
 > [!def] Computer Vision Filtering {#def:computer-vision-filtering}
-> In this chapter, computer vision filtering means the structured object or method used to handle Convolution, correlation, kernels, smoothing.
+> For image `I`, convolution computes `J[y,x]=sum_i sum_j h[i,j] I[y-i,x-j]`. Correlation uses `I[y+i,x+j]`. Symmetric smoothing kernels hide the difference; derivative kernels change sign.
 
 > [!thm] Computer Vision Filtering Test {#thm:computer-vision-filtering-test}
-> A solution for filtering is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> A solution for filtering is complete when it states the output, assumptions, computation, and a task-specific verification check.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> The output determines what evidence counts. The assumptions determine which equations or algorithms are legal. The computation gives a candidate result. The metric, residual, or diagnostic check decides whether the result answers the intended vision task.
 
-The load-bearing ideas are:
+Load-bearing ideas:
 
-- Convolution
-- correlation
-- kernels
-- smoothing
-- sharpening
-- Gaussian filtering
-- median
+- convolution
+- kernel normalization
+- boundary handling
+- Gaussian smoothing
+- median filtering
 - bilateral filtering
+- frequency intuition
+- image pyramids
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+For image `I`, convolution computes `J[y,x]=sum_i sum_j h[i,j] I[y-i,x-j]`. Correlation uses `I[y+i,x+j]`. Symmetric smoothing kernels hide the difference; derivative kernels change sign.
 
-The recommended specification for this chapter is: Convolution; correlation; kernels; smoothing; sharpening; Gaussian filtering; median and bilateral filtering; separability; boundary handling; frequency-domain intuition; image pyramids..
-The material standard is: Aligns to Szeliski Ch. 3 and Solem-style filtering examples; shows before/after visual or array-level filter evidence; includes at least one hand-computable convolution and one computational exercise; names noise or scale assumptions; distinguishes linear, nonlinear, and edge-preserving filters..
+Linear filters need kernel weights and boundary convention. Zero padding darkens borders, replication extends edge values, reflection avoids artificial dark steps, and valid convolution shrinks output. Gaussian filters are separable; median and bilateral filters are nonlinear.
+
+For patch `[[10,10,10],[10,90,10],[10,10,10]]` and box kernel `1/9`, the center output is `(8*10+90)/9=18.89`. The impulse is suppressed but also spread into neighbors.
+
+Report kernel normalization, boundary mode, scale `sigma`, and whether the target is denoising, sharpening, edge preservation, or multiscale search.
+
+A dark halo after blur often comes from zero padding, not from scene content. A blurred corner after denoising means the smoothing scale is too large for the downstream feature task.
+
+Figure note: Show a 3 by 3 patch, kernel weights, center arithmetic, and a Gaussian pyramid with each level half width and height.
 
 > [!example] Routine construction {#ex:02-filtering-routine}
-> **Problem.** Build a small example involving Convolution.
+> **Problem.** Compute one filtered pixel.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Patch center is 90, all neighbors 10, kernel is `1/9`.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. Sum values.
+> 2. Multiply by `1/9`.
+> 3. Interpret smoothing.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** Output is `170/9=18.89`.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** Weights sum to 1, so constant regions stay constant.
 
 > [!example] Diagnostic check {#ex:02-filtering-diagnostic}
-> **Problem.** Explain how a solution can fail when handling correlation.
+> **Problem.** Diagnose dark borders.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** A 5 by 5 average uses zero padding on a bright image.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. Inspect boundary samples.
+> 2. Find artificial zeros.
+> 3. Use reflection or valid output.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** The border is a padding artifact.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Boundary mode explains the artifact.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. State the target output and coordinate, label, or state space.
+2. Name assumptions that make the selected model legal.
+3. Compute with units, thresholds, residuals, and confidence visible.
+4. Compare against a task metric and at least one failure case.
+5. Report uncertainty, rejected evidence, or boundary conditions.
+
+## Practice
+
+1. **routine.** Apply `[1,2,1]/4` to row `[4,8,12]` at the center. Solution: `(4+16+12)/4=8`.
+2. **conceptual.** When prefer median over Gaussian filtering? Solution: Median rejects sparse impulse noise; Gaussian handles small additive noise with blur.
+3. **derivation.** Why is separable 5 by 5 Gaussian filtering cheaper than full 2D convolution? Solution: Full uses 25 multiplies per pixel; two 1D passes use 10.
+4. **synthesis.** Design preprocessing for noisy edge detection. Solution: Use modest Gaussian or bilateral denoising, state sigma and boundary mode, then compute gradients.
+5. **error-diagnosis.** A bilateral filter leaves grain in a textured wall. What failed? Solution: Range sigma or spatial support is too small for within-region averaging.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is choosing an algorithm before naming image evidence and output contract. The repair is to write a one-sentence task statement: input data, assumed model, computed output, and acceptance metric.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: implementation is necessary, but model checks explain when code output means anything. To the second: learned models still use image formation, geometry, data splits, losses, and metrics. To the third: plausible pictures can hide wrong coordinates, labels, identities, scale, or uncertainty.

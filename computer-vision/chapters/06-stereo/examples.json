@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:06-stereo-routine",
-    "problem": "Build a small example involving Epipolar geometry.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Convert disparity to depth.",
+    "setup": "Use `f=800`, `B=0.12`, `d=24`.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Write `Z=fB/d`.",
+      "Compute numerator.",
+      "Divide."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "Depth is 4.0 meters.",
+    "check": "Units are meters because baseline is meters."
   },
   {
     "id": "ex:06-stereo-diagnostic",
-    "problem": "Explain how a solution can fail when handling fundamental.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Explain blank-wall failure.",
+    "setup": "A textureless region has nearly equal costs for many disparities.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Inspect variation.",
+      "Check cost minimum.",
+      "Mark low confidence."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "Correspondence is ambiguous.",
+    "check": "The issue is matching, not the depth equation."
   }
 ]

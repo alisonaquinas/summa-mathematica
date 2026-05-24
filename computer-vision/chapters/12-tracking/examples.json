@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:12-tracking-routine",
-    "problem": "Build a small example involving Single-object.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Assign detections to tracks.",
+    "setup": "Tracks are `(10,10)` and `(50,10)`; detections are `(12,11)` and `(49,12)`.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Compute center distances.",
+      "Compare cross distances.",
+      "Choose minimum cost."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "Assign first-to-first and second-to-second.",
+    "check": "Association cost is stated."
   },
   {
     "id": "ex:12-tracking-diagnostic",
-    "problem": "Explain how a solution can fail when handling multi-object tracking.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Diagnose an ID switch.",
+    "setup": "Two people overlap for three frames and separate with swapped IDs.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Inspect misses and costs.",
+      "Check appearance features.",
+      "Use re-ID or stricter gating."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "Position evidence was ambiguous during occlusion.",
+    "check": "Issue is identity association."
   }
 ]

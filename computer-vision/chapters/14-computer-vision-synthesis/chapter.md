@@ -2,7 +2,7 @@
 title: Computer Vision Synthesis
 status: tested
 sources:
-  - computer-vision-repo-derived §14
+  - computer-vision-repo-derived ch.14
 kg_deps:
   def:computer-vision-computer-vision-synthesis: []
   thm:computer-vision-computer-vision-synthesis-test:
@@ -16,103 +16,100 @@ exports:
 
 ## Question
 
-How should a learner use computer vision synthesis without treating it as a memorized
-formula list?
+How should a learner use computer vision synthesis as a real computer-vision tool rather than a vocabulary list?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says practical vision systems only need code and data. Another says modern learned models make classical models optional. A third says visual inspection is enough when outputs look plausible.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+A vision result is trustworthy only when image evidence, model assumptions, and task metrics agree.
 
 ## Main Answer
 
 > [!def] Computer Vision Computer Vision Synthesis {#def:computer-vision-computer-vision-synthesis}
-> In this chapter, computer vision computer vision synthesis means the structured object or method used to handle End-to-end vision pipelines, task decomposition, tradeoffs among image formation, filtering.
+> Synthesis starts from output type. Pixel mask routes to segmentation, class label to recognition, box to detection, identity over time to tracking, and metric 3D to calibration, correspondences, triangulation, and reconstruction.
 
 > [!thm] Computer Vision Computer Vision Synthesis Test {#thm:computer-vision-computer-vision-synthesis-test}
-> A solution for computer vision synthesis is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> A solution for computer vision synthesis is complete when it states the output, assumptions, computation, and a task-specific verification check.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> The output determines what evidence counts. The assumptions determine which equations or algorithms are legal. The computation gives a candidate result. The metric, residual, or diagnostic check decides whether the result answers the intended vision task.
 
-The load-bearing ideas are:
+Load-bearing ideas:
 
-- End-to-end vision pipelines
-- task decomposition
-- tradeoffs among image formation
-- filtering
-- geometry
-- recognition
-- detection
-- tracking
+- end-to-end pipelines
+- task routing
+- image evidence
+- geometry evidence
+- learned models
+- temporal evidence
+- 3D evidence
+- evaluation design
+- handoffs
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Synthesis starts from output type. Pixel mask routes to segmentation, class label to recognition, box to detection, identity over time to tracking, and metric 3D to calibration, correspondences, triangulation, and reconstruction.
 
-The recommended specification for this chapter is: End-to-end vision pipelines; task decomposition; tradeoffs among image formation, filtering, geometry, recognition, detection, tracking, and reconstruction; evaluation design; source-backed routing; image-based rendering overview if used as synthesis..
-The material standard is: Aligns to the full Szeliski spine and the repo cross-index without adding unrelated books; includes at least one integrated case study using images, geometry, model output, and evaluation; exercises must require choosing and justifying a pipeline; explicitly records prerequisites and hand-offs to ML, signal processing, linear algebra, and 3D reconstruction only where needed..
+Case study: wall-crack inspection from phone video. Check image formation for blur/exposure/distortion, filter without erasing cracks, align frames with homography or camera motion, segment cracks, track/merge masks, and use scale/control for metric length.
+
+Pipeline: `capture -> calibrate/undistort -> denoise -> align frames -> segment cracks -> track/merge masks -> metric measurement -> error report`.
+
+Use mask IoU, boundary F-score, length error, reprojection residuals, tracking ID metrics, and failure galleries. Metrics must match final output, not just intermediate model accuracy.
+
+A learned segmenter can have high IoU but bad crack lengths if calibration and scale are missing. A homography fails when the wall is not planar. Optical flow fails under flicker.
+
+Figure note: Show a routing decision tree plus the crack-inspection pipeline with feedback from failure analysis to data collection.
 
 > [!example] Routine construction {#ex:14-computer-vision-synthesis-routine}
-> **Problem.** Build a small example involving End-to-end vision pipelines.
+> **Problem.** Route car counting in traffic video.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Need count without double-counting cars across frames.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. Identify output over time.
+> 2. Use detection then tracking.
+> 3. Name metrics.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** Use detection plus multi-object tracking; evaluate AP, IDF1/MOTA, and count error.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** Classification alone lacks location and identity.
 
 > [!example] Diagnostic check {#ex:14-computer-vision-synthesis-diagnostic}
-> **Problem.** Explain how a solution can fail when handling task decomposition.
+> **Problem.** Diagnose high IoU but bad lengths.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Crack masks are good, but calibration and wall scale are absent.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. Separate mask quality from measurement.
+> 2. Check geometry and scale.
+> 3. Add metric control.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** Segmentation works; geometry/photogrammetry is missing.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Route to missing lane.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. State the target output and coordinate, label, or state space.
+2. Name assumptions that make the selected model legal.
+3. Compute with units, thresholds, residuals, and confidence visible.
+4. Compare against a task metric and at least one failure case.
+5. Report uncertainty, rejected evidence, or boundary conditions.
+
+## Practice
+
+1. **routine.** Choose metrics for detection plus tracking in warehouse video. Solution: AP/precision-recall for boxes, IDF1/MOTA and count error for tracks.
+2. **conceptual.** Why start from output type? Solution: Output determines evidence, assumptions, and metrics.
+3. **derivation.** For planar document scanning, what geometry model and check? Solution: Use homography; check reprojection residuals and page curl.
+4. **synthesis.** Design AR tabletop placement pipeline. Solution: Calibrate, detect/track table features, estimate plane pose or SLAM map, render with pose smoothing, evaluate jitter/drift.
+5. **error-diagnosis.** Night detector misses, stereo noisy, tracking fragments. Debug order? Solution: Start exposure/noise, then detector domain shift, stereo confidence, tracker association/occlusion.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is choosing an algorithm before naming image evidence and output contract. The repair is to write a one-sentence task statement: input data, assumed model, computed output, and acceptance metric.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: implementation is necessary, but model checks explain when code output means anything. To the second: learned models still use image formation, geometry, data splits, losses, and metrics. To the third: plausible pictures can hide wrong coordinates, labels, identities, scale, or uncertainty.

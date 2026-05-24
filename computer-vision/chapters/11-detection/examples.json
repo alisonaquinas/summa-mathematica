@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:11-detection-routine",
-    "problem": "Build a small example involving Bounding boxes.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Compute box IoU.",
+    "setup": "A is `(0,0,4,4)`, B is `(2,1,6,5)`.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Compute intersection.",
+      "Compute union.",
+      "Divide."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "IoU is `6/26=0.231`.",
+    "check": "Overlap is counted once in union."
   },
   {
     "id": "ex:11-detection-diagnostic",
-    "problem": "Explain how a solution can fail when handling objectness.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Explain duplicate detections.",
+    "setup": "Five high-score boxes surround one car.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Sort by score.",
+      "Compute IoU with top.",
+      "Apply NMS."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "Duplicate candidate boxes need suppression.",
+    "check": "Do not count duplicates as objects."
   }
 ]

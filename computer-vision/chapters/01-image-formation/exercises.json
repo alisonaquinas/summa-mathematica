@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:01-image-formation-routine",
       "difficulty": "routine",
-      "originality_signature": "01-image-formation-routine-signature",
+      "prompt": "Compute `u,v` for `K=[[600,0,300],[0,600,200],[0,0,1]]` and `X_c=(0.2,0.1,4)`.",
+      "originality_signature": "01-image-formation-routine-cv-teaching-20260524",
       "solution_anchor": "sol:01-image-formation-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:01-image-formation-conceptual",
       "difficulty": "medium",
-      "originality_signature": "01-image-formation-conceptual-signature",
+      "prompt": "Explain why doubling depth halves apparent size.",
+      "originality_signature": "01-image-formation-conceptual-cv-teaching-20260524",
       "solution_anchor": "sol:01-image-formation-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:01-image-formation-derivation",
       "difficulty": "medium",
-      "originality_signature": "01-image-formation-derivation-signature",
+      "prompt": "Derive the pixel equations from `x ~ K [R|t] X_w` for a point already in camera coordinates.",
+      "originality_signature": "01-image-formation-derivation-cv-teaching-20260524",
       "solution_anchor": "sol:01-image-formation-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:01-image-formation-synthesis",
       "difficulty": "medium",
-      "originality_signature": "01-image-formation-synthesis-signature",
+      "prompt": "List checks before measuring a door width from one photo.",
+      "originality_signature": "01-image-formation-synthesis-cv-teaching-20260524",
       "solution_anchor": "sol:01-image-formation-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:01-image-formation-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "01-image-formation-error-diagnosis-signature",
+      "prompt": "A wide-angle image curves straight wall edges. What failed?",
+      "originality_signature": "01-image-formation-error-diagnosis-cv-teaching-20260524",
       "solution_anchor": "sol:01-image-formation-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:01-image-formation-routine",
       "exercise_anchor": "exr:01-image-formation-routine",
-      "solution": "For image formation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Normalized coordinates are `(0.05,0.025)`, so `(u,v)=(330,215)`."
     },
     {
       "anchor": "sol:01-image-formation-conceptual",
       "exercise_anchor": "exr:01-image-formation-conceptual",
-      "solution": "For image formation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Projection divides lateral coordinates by depth, so `X/Z` and `Y/Z` are halved."
     },
     {
       "anchor": "sol:01-image-formation-derivation",
       "exercise_anchor": "exr:01-image-formation-derivation",
-      "solution": "For image formation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Divide by `Z`, then multiply by `K`: `u=f_x X/Z+sY/Z+c_x`, `v=f_y Y/Z+c_y`."
     },
     {
       "anchor": "sol:01-image-formation-synthesis",
       "exercise_anchor": "exr:01-image-formation-synthesis",
-      "solution": "For image formation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Calibration or plane homography, distortion correction, endpoint uncertainty, and known scale/depth."
     },
     {
       "anchor": "sol:01-image-formation-error-diagnosis",
       "exercise_anchor": "exr:01-image-formation-error-diagnosis",
-      "solution": "For image formation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Radial distortion was ignored; undistort or use distorted-ray geometry."
     }
   ]
 }

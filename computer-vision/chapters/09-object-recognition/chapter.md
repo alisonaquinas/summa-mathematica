@@ -2,7 +2,7 @@
 title: Object Recognition
 status: tested
 sources:
-  - computer-vision-repo-derived §9
+  - computer-vision-repo-derived ch.9
 kg_deps:
   def:computer-vision-object-recognition: []
   thm:computer-vision-object-recognition-test:
@@ -16,103 +16,99 @@ exports:
 
 ## Question
 
-How should a learner use object recognition without treating it as a memorized
-formula list?
+How should a learner use object recognition as a real computer-vision tool rather than a vocabulary list?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says practical vision systems only need code and data. Another says modern learned models make classical models optional. A third says visual inspection is enough when outputs look plausible.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+A vision result is trustworthy only when image evidence, model assumptions, and task metrics agree.
 
 ## Main Answer
 
 > [!def] Computer Vision Object Recognition {#def:computer-vision-object-recognition}
-> In this chapter, computer vision object recognition means the structured object or method used to handle Recognition pipeline, image classification, instance recognition, bag-of-features intuition.
+> Recognition maps image evidence to labels or identities. Classification predicts image-level categories. Instance recognition identifies a specific object, often using local features plus geometric verification.
 
 > [!thm] Computer Vision Object Recognition Test {#thm:computer-vision-object-recognition-test}
-> A solution for object recognition is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> A solution for object recognition is complete when it states the output, assumptions, computation, and a task-specific verification check.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> The output determines what evidence counts. The assumptions determine which equations or algorithms are legal. The computation gives a candidate result. The metric, residual, or diagnostic check decides whether the result answers the intended vision task.
 
-The load-bearing ideas are:
+Load-bearing ideas:
 
-- Recognition pipeline
-- image classification
+- classification
 - instance recognition
-- bag-of-features intuition
-- local features vs learned features
-- nearest-neighbor/classifier baselines
-- confusion matrices
-- dataset splits
+- bag of features
+- local versus learned features
+- nearest-neighbor baseline
+- confusion matrix
+- splits
+- false positives
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Recognition maps image evidence to labels or identities. Classification predicts image-level categories. Instance recognition identifies a specific object, often using local features plus geometric verification.
 
-The recommended specification for this chapter is: Recognition pipeline; image classification; instance recognition; bag-of-features intuition; local features vs learned features; nearest-neighbor/classifier baselines; confusion matrices; dataset splits..
-The material standard is: Aligns to Szeliski Ch. 6; includes a concrete recognition task with features, labels, and evaluation; exercises must compare at least one baseline and one failure case; includes visual examples of intra-class variation and false positives; handles prerequisites from descriptors, segmentation, and basic ML..
+A classical bag-of-features pipeline extracts descriptors, assigns them to visual words, counts a normalized histogram, and trains a classifier. Learned pipelines replace hand-designed features but still require splits, baselines, and metrics.
+
+For class cat with TP=40, FN=10, FP=15, recall is `40/(40+10)=0.80` and precision is `40/(40+15)=0.727`.
+
+Report task type, feature representation, train/validation/test split, baseline, confusion matrix, precision/recall, and representative false positives/negatives.
+
+Validation leakage occurs when near-duplicate frames appear in train and test. Context shortcuts occur when a beach classifier fires on blue sky without sand.
+
+Figure note: Show image -> features -> classifier -> confusion matrix, plus instance-recognition branch with descriptor matches.
 
 > [!example] Routine construction {#ex:09-object-recognition-routine}
-> **Problem.** Build a small example involving Recognition pipeline.
+> **Problem.** Compute precision and recall.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** TP=40, FN=10, FP=15 for class cat.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. Compute recall.
+> 2. Compute precision.
+> 3. Interpret denominators.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** Recall is 0.80 and precision is 0.727.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** Recall is actual cats found; precision is predicted cats correct.
 
 > [!example] Diagnostic check {#ex:09-object-recognition-diagnostic}
-> **Problem.** Explain how a solution can fail when handling image classification.
+> **Problem.** Diagnose poor deployment accuracy.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Train and validation came from same videos; deployment uses new cameras.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. Check leakage.
+> 2. Compare distributions.
+> 3. Build camera-separated test set.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** Validation likely measured narrow-domain fit.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Diagnosis names split and domain shift.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. State the target output and coordinate, label, or state space.
+2. Name assumptions that make the selected model legal.
+3. Compute with units, thresholds, residuals, and confidence visible.
+4. Compare against a task metric and at least one failure case.
+5. Report uncertainty, rejected evidence, or boundary conditions.
+
+## Practice
+
+1. **routine.** TP=30, FP=20, FN=10 for sign. Compute precision and recall. Solution: Precision is 0.60; recall is 0.75.
+2. **conceptual.** Why is instance recognition different from category classification? Solution: It identifies a specific object rather than a shared class.
+3. **derivation.** Describe bag-of-features representation. Solution: Extract descriptors, quantize to visual words, count/normalize histogram, classify.
+4. **synthesis.** Design a landmark recognition baseline. Solution: Use local features with geometry, compare to global descriptor nearest neighbor, test on camera-separated images.
+5. **error-diagnosis.** Beach classifier fires on blue sky. What failure is this? Solution: Context/background shortcut.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is choosing an algorithm before naming image evidence and output contract. The repair is to write a one-sentence task statement: input data, assumed model, computed output, and acceptance metric.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: implementation is necessary, but model checks explain when code output means anything. To the second: learned models still use image formation, geometry, data splits, losses, and metrics. To the third: plausible pictures can hide wrong coordinates, labels, identities, scale, or uncertainty.

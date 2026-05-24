@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:13-reconstruction-routine",
-    "problem": "Build a small example involving Structure from motion.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Write BA residual.",
+    "setup": "Camera `P_i` observes point `X_j` at `x_ij`.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Project point.",
+      "Subtract from observation.",
+      "Use residual norm."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "`r_ij=x_ij-project(P_i,X_j)`.",
+    "check": "Residuals are image-coordinate errors."
   },
   {
     "id": "ex:13-reconstruction-diagnostic",
-    "problem": "Explain how a solution can fail when handling SLAM.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Diagnose unknown scale.",
+    "setup": "One moving monocular camera with no baseline or control.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Check metric information.",
+      "Identify scale ambiguity.",
+      "Add known distance, stereo, GPS/IMU, or control points."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "Absolute scale is unavailable.",
+    "check": "Shape and metric measurement are separate."
   }
 ]

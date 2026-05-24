@@ -2,7 +2,7 @@
 title: Segmentation
 status: tested
 sources:
-  - computer-vision-repo-derived §8
+  - computer-vision-repo-derived ch.8
 kg_deps:
   def:computer-vision-segmentation: []
   thm:computer-vision-segmentation-test:
@@ -16,103 +16,99 @@ exports:
 
 ## Question
 
-How should a learner use segmentation without treating it as a memorized
-formula list?
+How should a learner use segmentation as a real computer-vision tool rather than a vocabulary list?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says practical vision systems only need code and data. Another says modern learned models make classical models optional. A third says visual inspection is enough when outputs look plausible.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+A vision result is trustworthy only when image evidence, model assumptions, and task metrics agree.
 
 ## Main Answer
 
 > [!def] Computer Vision Segmentation {#def:computer-vision-segmentation}
-> In this chapter, computer vision segmentation means the structured object or method used to handle Thresholding, clustering, graph cuts, region growing.
+> Segmentation output must be named: binary foreground, semantic class per pixel, instance masks, or panoptic labels. Thresholding row `[20,30,180,190]` at 100 gives mask `[0,0,1,1]`.
 
 > [!thm] Computer Vision Segmentation Test {#thm:computer-vision-segmentation-test}
-> A solution for segmentation is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> A solution for segmentation is complete when it states the output, assumptions, computation, and a task-specific verification check.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> The output determines what evidence counts. The assumptions determine which equations or algorithms are legal. The computation gives a candidate result. The metric, residual, or diagnostic check decides whether the result answers the intended vision task.
 
-The load-bearing ideas are:
+Load-bearing ideas:
 
-- Thresholding
+- thresholding
 - clustering
-- graph cuts
 - region growing
 - superpixels
-- MRF/energy formulations
-- semantic
-- instance
+- graph cuts
+- MRF energy
+- semantic and instance masks
+- IoU
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Segmentation output must be named: binary foreground, semantic class per pixel, instance masks, or panoptic labels. Thresholding row `[20,30,180,190]` at 100 gives mask `[0,0,1,1]`.
 
-The recommended specification for this chapter is: Thresholding; clustering; graph cuts; region growing; superpixels; MRF/energy formulations; semantic, instance, and panoptic segmentation; evaluation with IoU or pixel accuracy..
-The material standard is: Aligns to Szeliski Ch. 6 and Ch. 7 segmentation coverage; includes visual segmentation masks; includes one classical method and one learned/semantic framing where appropriate; exercises must compute or interpret an evaluation metric; states when segmentation is preprocessing versus final prediction..
+Clustering groups pixel features such as `(R,G,B,x,y)`. Region growing uses seeds. Graph cuts and MRFs minimize `E(L)=sum_p D_p(L_p)+lambda sum_(p,q) V_pq(L_p,L_q)`.
+
+If prediction has 8 foreground pixels, truth has 10, and overlap is 6, union is 12 and IoU is 0.5.
+
+Report output type, evidence features, spatial regularization, class definitions, IoU or boundary metric, and class imbalance.
+
+Pixel accuracy can be 95 percent for an all-background mask when foreground is only 5 percent. That is segmentation failure.
+
+Figure note: Show prediction, truth, overlap, false positives, and false negatives.
 
 > [!example] Routine construction {#ex:08-segmentation-routine}
-> **Problem.** Build a small example involving Thresholding.
+> **Problem.** Compute mask IoU.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Prediction 8, truth 10, intersection 6.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. Compute union.
+> 2. Divide intersection.
+> 3. Interpret.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** IoU is `6/12=0.5`.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** Union does not double-count overlap.
 
 > [!example] Diagnostic check {#ex:08-segmentation-diagnostic}
-> **Problem.** Explain how a solution can fail when handling clustering.
+> **Problem.** Diagnose misleading accuracy.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Image is 95 percent background; model predicts all background.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. Compute accuracy.
+> 2. Check foreground IoU.
+> 3. Use class-aware metrics.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** Foreground IoU is 0 despite 95 percent accuracy.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Metric matches objective.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. State the target output and coordinate, label, or state space.
+2. Name assumptions that make the selected model legal.
+3. Compute with units, thresholds, residuals, and confidence visible.
+4. Compare against a task metric and at least one failure case.
+5. Report uncertainty, rejected evidence, or boundary conditions.
+
+## Practice
+
+1. **routine.** Threshold `[5,120,130,80]` at 100. Solution: Mask is `[0,1,1,0]`.
+2. **conceptual.** Distinguish semantic and instance segmentation for three cars. Solution: Semantic labels all car pixels; instance separates IDs/masks.
+3. **derivation.** What happens when graph-cut `lambda` increases? Solution: Masks become smoother; thin structures may disappear.
+4. **synthesis.** Plan aerial road extraction. Solution: Use preprocessing, semantic model or graph prior, IoU/boundary checks, tile stitching.
+5. **error-diagnosis.** Mask leaks from red object into red background. What is missing? Solution: Color alone is insufficient; add edges, texture, depth, priors, or context.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is choosing an algorithm before naming image evidence and output contract. The repair is to write a one-sentence task statement: input data, assumed model, computed output, and acceptance metric.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: implementation is necessary, but model checks explain when code output means anything. To the second: learned models still use image formation, geometry, data splits, losses, and metrics. To the third: plausible pictures can hide wrong coordinates, labels, identities, scale, or uncertainty.

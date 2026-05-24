@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:05-geometry-and-calibration-routine",
-    "problem": "Build a small example involving Homogeneous coordinates.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Compute reprojection error.",
+    "setup": "Measured `(100.0,80.0)`, projection `(101.2,78.5)`.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Subtract projection.",
+      "Compute norm.",
+      "Report pixels."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "Residual is `(-1.2,1.5)`, norm 1.92 pixels.",
+    "check": "Sign convention must be consistent."
   },
   {
     "id": "ex:05-geometry-and-calibration-diagnostic",
-    "problem": "Explain how a solution can fail when handling projective transforms.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Diagnose degenerate homography.",
+    "setup": "All points lie on one road lane marking.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Check configuration.",
+      "Identify missing plane area.",
+      "Choose spread non-collinear points."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "The fit is ill-conditioned.",
+    "check": "Degeneracy comes from scene geometry."
   }
 ]

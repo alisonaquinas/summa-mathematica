@@ -1,6 +1,6 @@
 # Book test report — `computer-vision`
 
-**Generated:** 2026-05-24T06:52:59+00:00
+**Generated:** 2026-05-24T21:46:04+00:00
 
 ## Gate A (build/render)
 

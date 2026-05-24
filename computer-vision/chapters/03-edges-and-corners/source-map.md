@@ -1,7 +1,8 @@
 # Source Map
 
-- Clean-room source: `computer-vision-repo-derived` §3.
-- Boundary source: standard syllabus scope for edges and corners was checked for
-  topic coverage only.
-- Load-bearing topics: Image gradients, edge detectors, Canny-style pipeline, non-maximum suppression, thresholds, structure tensor, Harris corners, scale selection.
+- Clean-room source: `computer-vision-repo-derived` ch.3.
+- Source spine: Szeliski Ch. 7; feature/filtering lane.
+- Repository notes consulted: `docs/computer-vision-source-notes.md`, `docs/computer-vision-cross-index.md`, and relevant computer-vision skill lanes.
+- Load-bearing topics: finite differences, gradient magnitude, Canny pipeline, non-maximum suppression, hysteresis, structure tensor, Harris response, scale selection.
+- Teaching remediation: chapter now includes equations or algorithms, worked numeric/data examples, diagnostics, and exercise prompts with solutions aligned to the topic.
 - Rights status: repository-owned synthesis; no restricted prose copied.

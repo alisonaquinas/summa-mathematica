@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:10-deep-vision-routine",
-    "problem": "Build a small example involving CNNs.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Compute convolution shape.",
+    "setup": "Input `32 x 32 x 3`, kernel 3, stride 1, padding 1, filters 16.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Apply output formula.",
+      "Repeat width.",
+      "Set channels to filters."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "Output is `32 x 32 x 16`.",
+    "check": "Padding preserves spatial size."
   },
   {
     "id": "ex:10-deep-vision-diagnostic",
-    "problem": "Explain how a solution can fail when handling convolutional layers.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Diagnose overfitting.",
+    "setup": "Training loss falls, validation loss rises after epoch 8.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Compare curves.",
+      "Check data size/augmentation.",
+      "Use regularization, early stopping, transfer, or data."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "The model is overfitting.",
+    "check": "Split behavior gives the diagnosis."
   }
 ]

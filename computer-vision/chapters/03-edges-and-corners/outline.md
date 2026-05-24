@@ -2,24 +2,22 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on edges and corners.
+Teach edges and corners as source-aligned computer vision, with equations, examples, metrics, and failure checks instead of generic scaffold prose.
 
 ## Sequence
 
-- Image gradients
-- edge detectors
-- Canny-style pipeline
+- finite differences
+- gradient magnitude
+- Canny pipeline
 - non-maximum suppression
-- thresholds
+- hysteresis
 - structure tensor
-- Harris corners
+- Harris response
 - scale selection
-- worked routine example
-- diagnostic example
-- practice with verification
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can compute or interpret the chapter's central quantity.
+- The learner can name assumptions before using an algorithm.
+- The learner can diagnose at least one realistic computer-vision failure.
+- The learner can connect the chapter to later pipeline stages.

@@ -2,24 +2,22 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on stereo.
+Teach stereo as source-aligned computer vision, with equations, examples, metrics, and failure checks instead of generic scaffold prose.
 
 ## Sequence
 
-- Epipolar geometry
-- fundamental
-- essential matrices
+- epipolar constraint
+- fundamental matrix
+- essential matrix
 - rectification
 - disparity
 - triangulation
 - depth from baseline
-- focal length
-- worked routine example
-- diagnostic example
-- practice with verification
+- occlusion
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can compute or interpret the chapter's central quantity.
+- The learner can name assumptions before using an algorithm.
+- The learner can diagnose at least one realistic computer-vision failure.
+- The learner can connect the chapter to later pipeline stages.

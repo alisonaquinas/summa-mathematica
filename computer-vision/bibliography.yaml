@@ -5,8 +5,8 @@ computer-vision-repo-derived:
   url: https://example.test/summa-mathematica/computer-vision-repo-derived
   manifest: source-pdf-manifest
   key: computer-vision-repo-derived
-  source_role: conceptual-spine
+  source_role: repo-derived-clean-room-with-szeliski-spine
   rights_class: repo-derived
   license: repository-owned
   access_date: '2026-05-21'
-  note: Repository-owned clean-room source notes.
+  note: Repository-owned clean-room source notes aligned to the Szeliski computer-vision spine and companion source notes; manifest key remains the repo-derived source fixture.

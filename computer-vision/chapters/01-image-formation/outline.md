@@ -2,24 +2,22 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on image formation.
+Teach image formation as source-aligned computer vision, with equations, examples, metrics, and failure checks instead of generic scaffold prose.
 
 ## Sequence
 
-- Pinhole camera model
-- pixels as samples of irradiance
-- 2D/3D coordinates
-- projection
-- intrinsic/extrinsic parameters
-- lens distortion
-- photometric image formation
+- pinhole projection
+- intrinsic matrix
+- extrinsic pose
+- homogeneous coordinates
+- radial distortion
+- irradiance sampling
 - color channels
-- worked routine example
-- diagnostic example
-- practice with verification
+- sensor noise
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can compute or interpret the chapter's central quantity.
+- The learner can name assumptions before using an algorithm.
+- The learner can diagnose at least one realistic computer-vision failure.
+- The learner can connect the chapter to later pipeline stages.

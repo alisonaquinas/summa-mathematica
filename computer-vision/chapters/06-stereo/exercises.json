@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:06-stereo-routine",
       "difficulty": "routine",
-      "originality_signature": "06-stereo-routine-signature",
+      "prompt": "For `f=600`, `B=0.20`, `d=30`, compute depth.",
+      "originality_signature": "06-stereo-routine-cv-teaching-20260524",
       "solution_anchor": "sol:06-stereo-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:06-stereo-conceptual",
       "difficulty": "medium",
-      "originality_signature": "06-stereo-conceptual-signature",
+      "prompt": "Why does rectification speed matching?",
+      "originality_signature": "06-stereo-conceptual-cv-teaching-20260524",
       "solution_anchor": "sol:06-stereo-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:06-stereo-derivation",
       "difficulty": "medium",
-      "originality_signature": "06-stereo-derivation-signature",
+      "prompt": "State relation between `F` and `E`.",
+      "originality_signature": "06-stereo-derivation-cv-teaching-20260524",
       "solution_anchor": "sol:06-stereo-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:06-stereo-synthesis",
       "difficulty": "medium",
-      "originality_signature": "06-stereo-synthesis-signature",
+      "prompt": "Plan stereo depth for a robot hallway.",
+      "originality_signature": "06-stereo-synthesis-cv-teaching-20260524",
       "solution_anchor": "sol:06-stereo-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:06-stereo-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "06-stereo-error-diagnosis-signature",
+      "prompt": "Why is far depth noisy with 1-pixel disparity error?",
+      "originality_signature": "06-stereo-error-diagnosis-cv-teaching-20260524",
       "solution_anchor": "sol:06-stereo-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:06-stereo-routine",
       "exercise_anchor": "exr:06-stereo-routine",
-      "solution": "For stereo, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`Z=4.0` meters."
     },
     {
       "anchor": "sol:06-stereo-conceptual",
       "exercise_anchor": "exr:06-stereo-conceptual",
-      "solution": "For stereo, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "It turns 2D search into 1D scanline search."
     },
     {
       "anchor": "sol:06-stereo-derivation",
       "exercise_anchor": "exr:06-stereo-derivation",
-      "solution": "For stereo, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`F=K2^{-T} E K1^{-1}`."
     },
     {
       "anchor": "sol:06-stereo-synthesis",
       "exercise_anchor": "exr:06-stereo-synthesis",
-      "solution": "For stereo, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Calibrate, rectify, match with robust cost, enforce smoothness, mark occlusions, convert disparity."
     },
     {
       "anchor": "sol:06-stereo-error-diagnosis",
       "exercise_anchor": "exr:06-stereo-error-diagnosis",
-      "solution": "For stereo, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Depth is proportional to `1/d`; far disparities are small."
     }
   ]
 }

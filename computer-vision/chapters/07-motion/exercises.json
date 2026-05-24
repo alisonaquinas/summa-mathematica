@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:07-motion-routine",
       "difficulty": "routine",
-      "originality_signature": "07-motion-routine-signature",
+      "prompt": "For `I_x=2`, `I_y=0`, `I_t=-6`, what is constrained?",
+      "originality_signature": "07-motion-routine-cv-teaching-20260524",
       "solution_anchor": "sol:07-motion-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:07-motion-conceptual",
       "difficulty": "medium",
-      "originality_signature": "07-motion-conceptual-signature",
+      "prompt": "Why use coarse-to-fine flow?",
+      "originality_signature": "07-motion-conceptual-cv-teaching-20260524",
       "solution_anchor": "sol:07-motion-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:07-motion-derivation",
       "difficulty": "medium",
-      "originality_signature": "07-motion-derivation-signature",
+      "prompt": "Derive optical-flow equation.",
+      "originality_signature": "07-motion-derivation-cv-teaching-20260524",
       "solution_anchor": "sol:07-motion-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:07-motion-synthesis",
       "difficulty": "medium",
-      "originality_signature": "07-motion-synthesis-signature",
+      "prompt": "Plan video stabilization.",
+      "originality_signature": "07-motion-synthesis-cv-teaching-20260524",
       "solution_anchor": "sol:07-motion-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:07-motion-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "07-motion-error-diagnosis-signature",
+      "prompt": "Flow points outward on flickering light. What failed?",
+      "originality_signature": "07-motion-error-diagnosis-cv-teaching-20260524",
       "solution_anchor": "sol:07-motion-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:07-motion-routine",
       "exercise_anchor": "exr:07-motion-routine",
-      "solution": "For motion, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`u=3`; `v` is unconstrained."
     },
     {
       "anchor": "sol:07-motion-conceptual",
       "exercise_anchor": "exr:07-motion-conceptual",
-      "solution": "For motion, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Linearization assumes small displacement; pyramids reduce apparent motion."
     },
     {
       "anchor": "sol:07-motion-derivation",
       "exercise_anchor": "exr:07-motion-derivation",
-      "solution": "For motion, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Taylor expand brightness constancy and drop higher-order terms."
     },
     {
       "anchor": "sol:07-motion-synthesis",
       "exercise_anchor": "exr:07-motion-synthesis",
-      "solution": "For motion, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Track features, estimate affine/homography with RANSAC, smooth camera path, warp frames."
     },
     {
       "anchor": "sol:07-motion-error-diagnosis",
       "exercise_anchor": "exr:07-motion-error-diagnosis",
-      "solution": "For motion, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Brightness constancy failed."
     }
   ]
 }

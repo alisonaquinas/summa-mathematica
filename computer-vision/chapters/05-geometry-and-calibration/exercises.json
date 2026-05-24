@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:05-geometry-and-calibration-routine",
       "difficulty": "routine",
-      "originality_signature": "05-geometry-and-calibration-routine-signature",
+      "prompt": "Convert homogeneous point `(6,9,3)` to pixels.",
+      "originality_signature": "05-geometry-and-calibration-routine-cv-teaching-20260524",
       "solution_anchor": "sol:05-geometry-and-calibration-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:05-geometry-and-calibration-conceptual",
       "difficulty": "medium",
-      "originality_signature": "05-geometry-and-calibration-conceptual-signature",
+      "prompt": "Why does a poster admit a homography but a room usually does not?",
+      "originality_signature": "05-geometry-and-calibration-conceptual-cv-teaching-20260524",
       "solution_anchor": "sol:05-geometry-and-calibration-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:05-geometry-and-calibration-derivation",
       "difficulty": "medium",
-      "originality_signature": "05-geometry-and-calibration-derivation-signature",
+      "prompt": "State calibration residual check.",
+      "originality_signature": "05-geometry-and-calibration-derivation-cv-teaching-20260524",
       "solution_anchor": "sol:05-geometry-and-calibration-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:05-geometry-and-calibration-synthesis",
       "difficulty": "medium",
-      "originality_signature": "05-geometry-and-calibration-synthesis-signature",
+      "prompt": "Plan phone-camera metric calibration.",
+      "originality_signature": "05-geometry-and-calibration-synthesis-cv-teaching-20260524",
       "solution_anchor": "sol:05-geometry-and-calibration-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:05-geometry-and-calibration-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "05-geometry-and-calibration-error-diagnosis-signature",
+      "prompt": "Model works at center but not corners. What is missing?",
+      "originality_signature": "05-geometry-and-calibration-error-diagnosis-cv-teaching-20260524",
       "solution_anchor": "sol:05-geometry-and-calibration-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:05-geometry-and-calibration-routine",
       "exercise_anchor": "exr:05-geometry-and-calibration-routine",
-      "solution": "For geometry and calibration, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Divide by 3 to get `(2,3)`."
     },
     {
       "anchor": "sol:05-geometry-and-calibration-conceptual",
       "exercise_anchor": "exr:05-geometry-and-calibration-conceptual",
-      "solution": "For geometry and calibration, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "A poster is planar; a room has depth variation and parallax."
     },
     {
       "anchor": "sol:05-geometry-and-calibration-derivation",
       "exercise_anchor": "exr:05-geometry-and-calibration-derivation",
-      "solution": "For geometry and calibration, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Project known target points through intrinsics, pose, and distortion; compare to observed pixels."
     },
     {
       "anchor": "sol:05-geometry-and-calibration-synthesis",
       "exercise_anchor": "exr:05-geometry-and-calibration-synthesis",
-      "solution": "For geometry and calibration, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Capture target across field, estimate intrinsics/distortion, inspect residuals, undistort, use pose or plane geometry."
     },
     {
       "anchor": "sol:05-geometry-and-calibration-error-diagnosis",
       "exercise_anchor": "exr:05-geometry-and-calibration-error-diagnosis",
-      "solution": "For geometry and calibration, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Lens distortion, especially radial distortion."
     }
   ]
 }

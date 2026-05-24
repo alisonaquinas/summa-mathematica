@@ -2,7 +2,7 @@
 title: Deep Vision
 status: tested
 sources:
-  - computer-vision-repo-derived §10
+  - computer-vision-repo-derived ch.10
 kg_deps:
   def:computer-vision-deep-vision: []
   thm:computer-vision-deep-vision-test:
@@ -16,103 +16,100 @@ exports:
 
 ## Question
 
-How should a learner use deep vision without treating it as a memorized
-formula list?
+How should a learner use deep vision as a real computer-vision tool rather than a vocabulary list?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says practical vision systems only need code and data. Another says modern learned models make classical models optional. A third says visual inspection is enough when outputs look plausible.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+A vision result is trustworthy only when image evidence, model assumptions, and task metrics agree.
 
 ## Main Answer
 
 > [!def] Computer Vision Deep Vision {#def:computer-vision-deep-vision}
-> In this chapter, computer vision deep vision means the structured object or method used to handle CNNs, convolutional layers, pooling, receptive fields.
+> A convolution maps `H x W x C_in` to feature maps. With kernel `k`, stride `s`, padding `p`, output height is `floor((H+2p-k)/s)+1`; width is analogous.
 
 > [!thm] Computer Vision Deep Vision Test {#thm:computer-vision-deep-vision-test}
-> A solution for deep vision is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> A solution for deep vision is complete when it states the output, assumptions, computation, and a task-specific verification check.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> The output determines what evidence counts. The assumptions determine which equations or algorithms are legal. The computation gives a candidate result. The metric, residual, or diagnostic check decides whether the result answers the intended vision task.
 
-The load-bearing ideas are:
+Load-bearing ideas:
 
-- CNNs
-- convolutional layers
+- CNN layers
+- tensor shapes
 - pooling
-- receptive fields
+- receptive field
 - transfer learning
 - augmentation
-- loss functions
-- optimization
+- losses
+- vision transformers
+- generative models
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+A convolution maps `H x W x C_in` to feature maps. With kernel `k`, stride `s`, padding `p`, output height is `floor((H+2p-k)/s)+1`; width is analogous.
 
-The recommended specification for this chapter is: CNNs; convolutional layers; pooling; receptive fields; transfer learning; augmentation; loss functions; optimization; overfitting; vision transformers and generative models at overview level..
-The material standard is: Aligns to Szeliski Ch. 5 while marking the machine-learning hand-off; includes architecture diagrams or layer-shape computations; exercises must inspect training/validation behavior or feature maps; compares against a classical baseline where useful; states data, compute, and generalization assumptions..
+Task heads define outputs: classification logits with cross-entropy, per-pixel logits for segmentation, boxes/objectness/classes for detection, and depth values for reconstruction tasks. Transfer learning and augmentation must preserve labels.
+
+`32 x 32 x 3` input with kernel 3, stride 1, padding 1, and 16 filters gives `32 x 32 x 16`. Two stride-1 `3 x 3` convolutions give a `5 x 5` receptive field.
+
+Report tensor shapes, head, loss, augmentation, split, baseline, training/validation curves, and compute/data assumptions.
+
+Training loss falling while validation loss rises indicates overfitting. Color jitter that changes traffic-sign semantics is invalid augmentation.
+
+Figure note: Show tensor shape flow, convolution block, pooling, task head, and train/validation curve.
 
 > [!example] Routine construction {#ex:10-deep-vision-routine}
-> **Problem.** Build a small example involving CNNs.
+> **Problem.** Compute convolution shape.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Input `32 x 32 x 3`, kernel 3, stride 1, padding 1, filters 16.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. Apply output formula.
+> 2. Repeat width.
+> 3. Set channels to filters.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** Output is `32 x 32 x 16`.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** Padding preserves spatial size.
 
 > [!example] Diagnostic check {#ex:10-deep-vision-diagnostic}
-> **Problem.** Explain how a solution can fail when handling convolutional layers.
+> **Problem.** Diagnose overfitting.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Training loss falls, validation loss rises after epoch 8.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. Compare curves.
+> 2. Check data size/augmentation.
+> 3. Use regularization, early stopping, transfer, or data.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** The model is overfitting.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Split behavior gives the diagnosis.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. State the target output and coordinate, label, or state space.
+2. Name assumptions that make the selected model legal.
+3. Compute with units, thresholds, residuals, and confidence visible.
+4. Compare against a task metric and at least one failure case.
+5. Report uncertainty, rejected evidence, or boundary conditions.
+
+## Practice
+
+1. **routine.** Output size for 64 input, kernel 5, stride 2, padding 2. Solution: `floor((64+4-5)/2)+1=32`.
+2. **conceptual.** Why can transfer learning help small datasets? Solution: Early features often encode reusable edges, textures, and shapes.
+3. **derivation.** Receptive field after three stride-1 3 by 3 convolutions? Solution: 3, then 5, then 7.
+4. **synthesis.** Plan deep segmentation with few labels. Solution: Use transfer/self-supervised init, conservative augmentation, separated validation, Dice/IoU, and baseline.
+5. **error-diagnosis.** Road-sign model fails after color jitter. What went wrong? Solution: Augmentation destroyed label-relevant color cues.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is choosing an algorithm before naming image evidence and output contract. The repair is to write a one-sentence task statement: input data, assumed model, computed output, and acceptance metric.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: implementation is necessary, but model checks explain when code output means anything. To the second: learned models still use image formation, geometry, data splits, losses, and metrics. To the third: plausible pictures can hide wrong coordinates, labels, identities, scale, or uncertainty.

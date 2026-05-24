@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:03-edges-and-corners-routine",
-    "problem": "Build a small example involving Image gradients.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Compute a step-edge derivative.",
+    "setup": "Use `[-1,0,1]/2` on row `[20,20,80]`.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Multiply left by `-1/2`.",
+      "Multiply right by `1/2`.",
+      "Add."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "Gradient is 30.",
+    "check": "Sign depends on derivative convention."
   },
   {
     "id": "ex:03-edges-and-corners-diagnostic",
-    "problem": "Explain how a solution can fail when handling edge detectors.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Diagnose noisy corners.",
+    "setup": "No smoothing and low Harris threshold on a dim image.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Check scale.",
+      "Inspect eigenvalue stability.",
+      "Increase smoothing or threshold."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "Noise caused unstable derivatives.",
+    "check": "Repeatability distinguishes structure from noise."
   }
 ]

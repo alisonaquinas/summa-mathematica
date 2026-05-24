@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:03-edges-and-corners-routine",
       "difficulty": "routine",
-      "originality_signature": "03-edges-and-corners-routine-signature",
+      "prompt": "For `I_x=3`, `I_y=4`, compute gradient magnitude.",
+      "originality_signature": "03-edges-and-corners-routine-cv-teaching-20260524",
       "solution_anchor": "sol:03-edges-and-corners-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:03-edges-and-corners-conceptual",
       "difficulty": "medium",
-      "originality_signature": "03-edges-and-corners-conceptual-signature",
+      "prompt": "Why does non-maximum suppression thin an edge?",
+      "originality_signature": "03-edges-and-corners-conceptual-cv-teaching-20260524",
       "solution_anchor": "sol:03-edges-and-corners-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:03-edges-and-corners-derivation",
       "difficulty": "medium",
-      "originality_signature": "03-edges-and-corners-derivation-signature",
+      "prompt": "Classify tensor eigenvalues `(20,1)`, `(18,16)`, `(0.5,0.2)`.",
+      "originality_signature": "03-edges-and-corners-derivation-cv-teaching-20260524",
       "solution_anchor": "sol:03-edges-and-corners-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:03-edges-and-corners-synthesis",
       "difficulty": "medium",
-      "originality_signature": "03-edges-and-corners-synthesis-signature",
+      "prompt": "Design facade point detection across two views.",
+      "originality_signature": "03-edges-and-corners-synthesis-cv-teaching-20260524",
       "solution_anchor": "sol:03-edges-and-corners-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:03-edges-and-corners-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "03-edges-and-corners-error-diagnosis-signature",
+      "prompt": "Canny contours break along a shadow. What matters?",
+      "originality_signature": "03-edges-and-corners-error-diagnosis-cv-teaching-20260524",
       "solution_anchor": "sol:03-edges-and-corners-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:03-edges-and-corners-routine",
       "exercise_anchor": "exr:03-edges-and-corners-routine",
-      "solution": "For edges and corners, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Magnitude is 5."
     },
     {
       "anchor": "sol:03-edges-and-corners-conceptual",
       "exercise_anchor": "exr:03-edges-and-corners-conceptual",
-      "solution": "For edges and corners, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "It keeps responses only if locally maximal along the gradient direction."
     },
     {
       "anchor": "sol:03-edges-and-corners-derivation",
       "exercise_anchor": "exr:03-edges-and-corners-derivation",
-      "solution": "For edges and corners, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Edge, corner, and flat/weak respectively."
     },
     {
       "anchor": "sol:03-edges-and-corners-synthesis",
       "exercise_anchor": "exr:03-edges-and-corners-synthesis",
-      "solution": "For edges and corners, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Smooth, detect Harris/scale-space points, suppress non-maxima, describe patches, check repeatability."
     },
     {
       "anchor": "sol:03-edges-and-corners-error-diagnosis",
       "exercise_anchor": "exr:03-edges-and-corners-error-diagnosis",
-      "solution": "For edges and corners, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Smoothing and hysteresis thresholds, plus whether the shadow edge is task-relevant."
     }
   ]
 }

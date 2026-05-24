@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:12-tracking-routine",
       "difficulty": "routine",
-      "originality_signature": "12-tracking-routine-signature",
+      "prompt": "State `(5,7,2,-1)` advances one frame. Predict position.",
+      "originality_signature": "12-tracking-routine-cv-teaching-20260524",
       "solution_anchor": "sol:12-tracking-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:12-tracking-conceptual",
       "difficulty": "medium",
-      "originality_signature": "12-tracking-conceptual-signature",
+      "prompt": "Why can a tracker survive a missed detection?",
+      "originality_signature": "12-tracking-conceptual-cv-teaching-20260524",
       "solution_anchor": "sol:12-tracking-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:12-tracking-derivation",
       "difficulty": "medium",
-      "originality_signature": "12-tracking-derivation-signature",
+      "prompt": "GT=100, FP=5, misses=10, ID switches=3. Compute MOTA sketch.",
+      "originality_signature": "12-tracking-derivation-cv-teaching-20260524",
       "solution_anchor": "sol:12-tracking-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:12-tracking-synthesis",
       "difficulty": "medium",
-      "originality_signature": "12-tracking-synthesis-signature",
+      "prompt": "Plan vehicle tracking at an intersection.",
+      "originality_signature": "12-tracking-synthesis-cv-teaching-20260524",
       "solution_anchor": "sol:12-tracking-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:12-tracking-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "12-tracking-error-diagnosis-signature",
+      "prompt": "Tracker follows a shadow. What cue failed?",
+      "originality_signature": "12-tracking-error-diagnosis-cv-teaching-20260524",
       "solution_anchor": "sol:12-tracking-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:12-tracking-routine",
       "exercise_anchor": "exr:12-tracking-routine",
-      "solution": "For tracking, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Position becomes `(7,6)`."
     },
     {
       "anchor": "sol:12-tracking-conceptual",
       "exercise_anchor": "exr:12-tracking-conceptual",
-      "solution": "For tracking, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The motion model predicts likely state for limited time."
     },
     {
       "anchor": "sol:12-tracking-derivation",
       "exercise_anchor": "exr:12-tracking-derivation",
-      "solution": "For tracking, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`1-(5+10+3)/100=0.82`."
     },
     {
       "anchor": "sol:12-tracking-synthesis",
       "exercise_anchor": "exr:12-tracking-synthesis",
-      "solution": "For tracking, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Detect vehicles, predict Kalman states, associate by IoU/appearance, handle occlusion, report MOTA/IDF1."
     },
     {
       "anchor": "sol:12-tracking-error-diagnosis",
       "exercise_anchor": "exr:12-tracking-error-diagnosis",
-      "solution": "For tracking, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Appearance or motion treated shadow as target; add detector confirmation or robust features."
     }
   ]
 }

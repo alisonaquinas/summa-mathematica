@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:14-computer-vision-synthesis-routine",
       "difficulty": "routine",
-      "originality_signature": "14-computer-vision-synthesis-routine-signature",
+      "prompt": "Choose metrics for detection plus tracking in warehouse video.",
+      "originality_signature": "14-computer-vision-synthesis-routine-cv-teaching-20260524",
       "solution_anchor": "sol:14-computer-vision-synthesis-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:14-computer-vision-synthesis-conceptual",
       "difficulty": "medium",
-      "originality_signature": "14-computer-vision-synthesis-conceptual-signature",
+      "prompt": "Why start from output type?",
+      "originality_signature": "14-computer-vision-synthesis-conceptual-cv-teaching-20260524",
       "solution_anchor": "sol:14-computer-vision-synthesis-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:14-computer-vision-synthesis-derivation",
       "difficulty": "medium",
-      "originality_signature": "14-computer-vision-synthesis-derivation-signature",
+      "prompt": "For planar document scanning, what geometry model and check?",
+      "originality_signature": "14-computer-vision-synthesis-derivation-cv-teaching-20260524",
       "solution_anchor": "sol:14-computer-vision-synthesis-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:14-computer-vision-synthesis-synthesis",
       "difficulty": "medium",
-      "originality_signature": "14-computer-vision-synthesis-synthesis-signature",
+      "prompt": "Design AR tabletop placement pipeline.",
+      "originality_signature": "14-computer-vision-synthesis-synthesis-cv-teaching-20260524",
       "solution_anchor": "sol:14-computer-vision-synthesis-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:14-computer-vision-synthesis-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "14-computer-vision-synthesis-error-diagnosis-signature",
+      "prompt": "Night detector misses, stereo noisy, tracking fragments. Debug order?",
+      "originality_signature": "14-computer-vision-synthesis-error-diagnosis-cv-teaching-20260524",
       "solution_anchor": "sol:14-computer-vision-synthesis-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:14-computer-vision-synthesis-routine",
       "exercise_anchor": "exr:14-computer-vision-synthesis-routine",
-      "solution": "For computer vision synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "AP/precision-recall for boxes, IDF1/MOTA and count error for tracks."
     },
     {
       "anchor": "sol:14-computer-vision-synthesis-conceptual",
       "exercise_anchor": "exr:14-computer-vision-synthesis-conceptual",
-      "solution": "For computer vision synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Output determines evidence, assumptions, and metrics."
     },
     {
       "anchor": "sol:14-computer-vision-synthesis-derivation",
       "exercise_anchor": "exr:14-computer-vision-synthesis-derivation",
-      "solution": "For computer vision synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use homography; check reprojection residuals and page curl."
     },
     {
       "anchor": "sol:14-computer-vision-synthesis-synthesis",
       "exercise_anchor": "exr:14-computer-vision-synthesis-synthesis",
-      "solution": "For computer vision synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Calibrate, detect/track table features, estimate plane pose or SLAM map, render with pose smoothing, evaluate jitter/drift."
     },
     {
       "anchor": "sol:14-computer-vision-synthesis-error-diagnosis",
       "exercise_anchor": "exr:14-computer-vision-synthesis-error-diagnosis",
-      "solution": "For computer vision synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Start exposure/noise, then detector domain shift, stereo confidence, tracker association/occlusion."
     }
   ]
 }

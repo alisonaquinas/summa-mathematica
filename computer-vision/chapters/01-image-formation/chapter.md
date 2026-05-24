@@ -2,7 +2,7 @@
 title: Image Formation
 status: tested
 sources:
-  - computer-vision-repo-derived §1
+  - computer-vision-repo-derived ch.1
 kg_deps:
   def:computer-vision-image-formation: []
   thm:computer-vision-image-formation-test:
@@ -16,103 +16,99 @@ exports:
 
 ## Question
 
-How should a learner use image formation without treating it as a memorized
-formula list?
+How should a learner use image formation as a real computer-vision tool rather than a vocabulary list?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says practical vision systems only need code and data. Another says modern learned models make classical models optional. A third says visual inspection is enough when outputs look plausible.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+A vision result is trustworthy only when image evidence, model assumptions, and task metrics agree.
 
 ## Main Answer
 
 > [!def] Computer Vision Image Formation {#def:computer-vision-image-formation}
-> In this chapter, computer vision image formation means the structured object or method used to handle Pinhole camera model, pixels as samples of irradiance, 2D/3D coordinates, projection.
+> A pinhole camera first maps a world point into camera coordinates, `X_c = R X_w + t = (X,Y,Z)`, then divides by depth: `(x_n,y_n)=(X/Z,Y/Z)`. Intrinsics convert normalized coordinates to pixels: `u=f_x x_n+s y_n+c_x`, `v=f_y y_n+c_y`, or `x ~ K [R | t] X_w`.
 
 > [!thm] Computer Vision Image Formation Test {#thm:computer-vision-image-formation-test}
-> A solution for image formation is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> A solution for image formation is complete when it states the output, assumptions, computation, and a task-specific verification check.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> The output determines what evidence counts. The assumptions determine which equations or algorithms are legal. The computation gives a candidate result. The metric, residual, or diagnostic check decides whether the result answers the intended vision task.
 
-The load-bearing ideas are:
+Load-bearing ideas:
 
-- Pinhole camera model
-- pixels as samples of irradiance
-- 2D/3D coordinates
-- projection
-- intrinsic/extrinsic parameters
-- lens distortion
-- photometric image formation
+- pinhole projection
+- intrinsic matrix
+- extrinsic pose
+- homogeneous coordinates
+- radial distortion
+- irradiance sampling
 - color channels
+- sensor noise
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+A pinhole camera first maps a world point into camera coordinates, `X_c = R X_w + t = (X,Y,Z)`, then divides by depth: `(x_n,y_n)=(X/Z,Y/Z)`. Intrinsics convert normalized coordinates to pixels: `u=f_x x_n+s y_n+c_x`, `v=f_y y_n+c_y`, or `x ~ K [R | t] X_w`.
 
-The recommended specification for this chapter is: Pinhole camera model; pixels as samples of irradiance; 2D/3D coordinates; projection; intrinsic/extrinsic parameters; lens distortion; photometric image formation; color channels and sensor noise..
-The material standard is: Aligns to Szeliski Ch. 2 and the image-formation skill lane; states camera and radiometric assumptions before algorithms; includes at least one projection diagram or numeric camera-matrix example; includes an exercise computing image coordinates or interpreting distortion/noise; explains prerequisites from linear algebra, coordinates, and basic optics..
+The geometric model must be paired with a photometric model. Pixels integrate irradiance over sensor area, exposure time, and wavelength band. Blur, aliasing, shot noise, read noise, demosaicing, and white balance can change values before later algorithms see them.
+
+With `K=[[800,0,320],[0,800,240],[0,0,1]]` and `X_c=(0.10,-0.05,2.00)`, normalized coordinates are `(0.05,-0.025)`, so the pixel is `(360,220)`. Radial distortion can then move this ideal point by `x_d=x_n(1+k1 r^2+k2 r^4)` and `y_d=y_n(1+k1 r^2+k2 r^4)`.
+
+The check is in pixels and units: positive depth, stated image-coordinate convention, focal length in pixels, and distortion/noise assumptions before metric measurement.
+
+A common failure is subtracting two pixel x-coordinates and calling the result a world width. Without depth, calibration, plane geometry, or scale, that is only an image measurement.
+
+Figure note: Draw camera center, image plane, principal point `(c_x,c_y)`, depth division, and final pixel `(u,v)`.
 
 > [!example] Routine construction {#ex:01-image-formation-routine}
-> **Problem.** Build a small example involving Pinhole camera model.
+> **Problem.** Project a calibrated 3D point.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Use `K=[[800,0,320],[0,800,240],[0,0,1]]`, `R=I`, `t=0`, and `X_c=(0.10,-0.05,2.00)`.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. Divide by depth.
+> 2. Apply intrinsics.
+> 3. Check pixel units.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** The pixel is `(360,220)`.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** Principal-point offset is added after depth division.
 
 > [!example] Diagnostic check {#ex:01-image-formation-diagnostic}
-> **Problem.** Explain how a solution can fail when handling pixels as samples of irradiance.
+> **Problem.** Diagnose failed metric measurement.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** A student measures object width by subtracting image x-coordinates.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. Separate pixel and world distance.
+> 2. Name missing focal length, depth, plane, or scale.
+> 3. Check distortion.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** Pixel separation alone is not metric width.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** The repair states camera geometry first.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. State the target output and coordinate, label, or state space.
+2. Name assumptions that make the selected model legal.
+3. Compute with units, thresholds, residuals, and confidence visible.
+4. Compare against a task metric and at least one failure case.
+5. Report uncertainty, rejected evidence, or boundary conditions.
+
+## Practice
+
+1. **routine.** Compute `u,v` for `K=[[600,0,300],[0,600,200],[0,0,1]]` and `X_c=(0.2,0.1,4)`. Solution: Normalized coordinates are `(0.05,0.025)`, so `(u,v)=(330,215)`.
+2. **conceptual.** Explain why doubling depth halves apparent size. Solution: Projection divides lateral coordinates by depth, so `X/Z` and `Y/Z` are halved.
+3. **derivation.** Derive the pixel equations from `x ~ K [R|t] X_w` for a point already in camera coordinates. Solution: Divide by `Z`, then multiply by `K`: `u=f_x X/Z+sY/Z+c_x`, `v=f_y Y/Z+c_y`.
+4. **synthesis.** List checks before measuring a door width from one photo. Solution: Calibration or plane homography, distortion correction, endpoint uncertainty, and known scale/depth.
+5. **error-diagnosis.** A wide-angle image curves straight wall edges. What failed? Solution: Radial distortion was ignored; undistort or use distorted-ray geometry.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is choosing an algorithm before naming image evidence and output contract. The repair is to write a one-sentence task statement: input data, assumed model, computed output, and acceptance metric.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: implementation is necessary, but model checks explain when code output means anything. To the second: learned models still use image formation, geometry, data splits, losses, and metrics. To the third: plausible pictures can hide wrong coordinates, labels, identities, scale, or uncertainty.

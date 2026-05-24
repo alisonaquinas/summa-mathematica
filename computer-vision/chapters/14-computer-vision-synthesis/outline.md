@@ -2,24 +2,23 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on computer vision synthesis.
+Teach computer vision synthesis as source-aligned computer vision, with equations, examples, metrics, and failure checks instead of generic scaffold prose.
 
 ## Sequence
 
-- End-to-end vision pipelines
-- task decomposition
-- tradeoffs among image formation
-- filtering
-- geometry
-- recognition
-- detection
-- tracking
-- worked routine example
-- diagnostic example
-- practice with verification
+- end-to-end pipelines
+- task routing
+- image evidence
+- geometry evidence
+- learned models
+- temporal evidence
+- 3D evidence
+- evaluation design
+- handoffs
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can compute or interpret the chapter's central quantity.
+- The learner can name assumptions before using an algorithm.
+- The learner can diagnose at least one realistic computer-vision failure.
+- The learner can connect the chapter to later pipeline stages.

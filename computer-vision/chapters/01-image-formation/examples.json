@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:01-image-formation-routine",
-    "problem": "Build a small example involving Pinhole camera model.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Project a calibrated 3D point.",
+    "setup": "Use `K=[[800,0,320],[0,800,240],[0,0,1]]`, `R=I`, `t=0`, and `X_c=(0.10,-0.05,2.00)`.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Divide by depth.",
+      "Apply intrinsics.",
+      "Check pixel units."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "The pixel is `(360,220)`.",
+    "check": "Principal-point offset is added after depth division."
   },
   {
     "id": "ex:01-image-formation-diagnostic",
-    "problem": "Explain how a solution can fail when handling pixels as samples of irradiance.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Diagnose failed metric measurement.",
+    "setup": "A student measures object width by subtracting image x-coordinates.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Separate pixel and world distance.",
+      "Name missing focal length, depth, plane, or scale.",
+      "Check distortion."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "Pixel separation alone is not metric width.",
+    "check": "The repair states camera geometry first."
   }
 ]

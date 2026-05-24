@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:04-feature-descriptors-routine",
       "difficulty": "routine",
-      "originality_signature": "04-feature-descriptors-routine-signature",
+      "prompt": "Compute Hamming distance between `101101` and `111001`.",
+      "originality_signature": "04-feature-descriptors-routine-cv-teaching-20260524",
       "solution_anchor": "sol:04-feature-descriptors-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:04-feature-descriptors-conceptual",
       "difficulty": "medium",
-      "originality_signature": "04-feature-descriptors-conceptual-signature",
+      "prompt": "Why distinguish detector from descriptor?",
+      "originality_signature": "04-feature-descriptors-conceptual-cv-teaching-20260524",
       "solution_anchor": "sol:04-feature-descriptors-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:04-feature-descriptors-derivation",
       "difficulty": "medium",
-      "originality_signature": "04-feature-descriptors-derivation-signature",
+      "prompt": "Distances 30 and 36 with threshold 0.8: pass or reject?",
+      "originality_signature": "04-feature-descriptors-derivation-cv-teaching-20260524",
       "solution_anchor": "sol:04-feature-descriptors-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:04-feature-descriptors-synthesis",
       "difficulty": "medium",
-      "originality_signature": "04-feature-descriptors-synthesis-signature",
+      "prompt": "Plan poster-image stitching.",
+      "originality_signature": "04-feature-descriptors-synthesis-cv-teaching-20260524",
       "solution_anchor": "sol:04-feature-descriptors-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:04-feature-descriptors-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "04-feature-descriptors-error-diagnosis-signature",
+      "prompt": "RANSAC finds two homographies. What scene condition can cause this?",
+      "originality_signature": "04-feature-descriptors-error-diagnosis-cv-teaching-20260524",
       "solution_anchor": "sol:04-feature-descriptors-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:04-feature-descriptors-routine",
       "exercise_anchor": "exr:04-feature-descriptors-routine",
-      "solution": "For feature descriptors, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "They differ at two positions, so distance is 2."
     },
     {
       "anchor": "sol:04-feature-descriptors-conceptual",
       "exercise_anchor": "exr:04-feature-descriptors-conceptual",
-      "solution": "For feature descriptors, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Detector finds repeatable locations; descriptor encodes appearance."
     },
     {
       "anchor": "sol:04-feature-descriptors-derivation",
       "exercise_anchor": "exr:04-feature-descriptors-derivation",
-      "solution": "For feature descriptors, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`30/36=0.833`, reject."
     },
     {
       "anchor": "sol:04-feature-descriptors-synthesis",
       "exercise_anchor": "exr:04-feature-descriptors-synthesis",
-      "solution": "For feature descriptors, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Detect, describe, ratio-test, fit homography with RANSAC, check residuals, warp and blend."
     },
     {
       "anchor": "sol:04-feature-descriptors-error-diagnosis",
       "exercise_anchor": "exr:04-feature-descriptors-error-diagnosis",
-      "solution": "For feature descriptors, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Multiple planes or strong parallax."
     }
   ]
 }

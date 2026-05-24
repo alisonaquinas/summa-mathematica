@@ -2,24 +2,23 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on tracking.
+Teach tracking as source-aligned computer vision, with equations, examples, metrics, and failure checks instead of generic scaffold prose.
 
 ## Sequence
 
-- Single-object
+- single-object tracking
 - multi-object tracking
-- temporal association
-- Kalman filtering intuition
-- particle filtering overview
-- optical-flow tracking
-- tracking-by-detection
+- Kalman filtering
+- particle filtering
+- association
+- tracking by detection
 - identity switches
-- worked routine example
-- diagnostic example
-- practice with verification
+- MOTA
+- IDF1
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can compute or interpret the chapter's central quantity.
+- The learner can name assumptions before using an algorithm.
+- The learner can diagnose at least one realistic computer-vision failure.
+- The learner can connect the chapter to later pipeline stages.

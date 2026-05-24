@@ -2,7 +2,7 @@
 title: Reconstruction
 status: tested
 sources:
-  - computer-vision-repo-derived §13
+  - computer-vision-repo-derived ch.13
 kg_deps:
   def:computer-vision-reconstruction: []
   thm:computer-vision-reconstruction-test:
@@ -16,103 +16,100 @@ exports:
 
 ## Question
 
-How should a learner use reconstruction without treating it as a memorized
-formula list?
+How should a learner use reconstruction as a real computer-vision tool rather than a vocabulary list?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says practical vision systems only need code and data. Another says modern learned models make classical models optional. A third says visual inspection is enough when outputs look plausible.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+A vision result is trustworthy only when image evidence, model assumptions, and task metrics agree.
 
 ## Main Answer
 
 > [!def] Computer Vision Reconstruction {#def:computer-vision-reconstruction}
-> In this chapter, computer vision reconstruction means the structured object or method used to handle Structure from motion, SLAM, triangulation, bundle adjustment.
+> Reconstruction estimates camera poses and 3D structure. SfM is usually offline global reconstruction; SLAM is online pose and map estimation with drift and loop closure.
 
 > [!thm] Computer Vision Reconstruction Test {#thm:computer-vision-reconstruction-test}
-> A solution for reconstruction is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> A solution for reconstruction is complete when it states the output, assumptions, computation, and a task-specific verification check.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> The output determines what evidence counts. The assumptions determine which equations or algorithms are legal. The computation gives a candidate result. The metric, residual, or diagnostic check decides whether the result answers the intended vision task.
 
-The load-bearing ideas are:
+Load-bearing ideas:
 
-- Structure from motion
+- SfM
 - SLAM
 - triangulation
 - bundle adjustment
 - loop closure
-- dense vs sparse reconstruction
+- dense reconstruction
 - multi-view stereo
 - point clouds
+- photogrammetric control
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Reconstruction estimates camera poses and 3D structure. SfM is usually offline global reconstruction; SLAM is online pose and map estimation with drift and loop closure.
 
-The recommended specification for this chapter is: Structure from motion; SLAM; triangulation; bundle adjustment; loop closure; dense vs sparse reconstruction; multi-view stereo; point clouds; surfaces and volumetric representations; reconstruction error..
-The material standard is: Aligns to Szeliski Ch. 11-13 and the 3D reconstruction/SLAM skill; separates SfM from SLAM; includes a reconstruction pipeline diagram and a geometric error check; exercises must cover triangulation, camera pose, or bundle-adjustment interpretation; states calibration, correspondence, and outlier-rejection prerequisites..
+Triangulation finds 3D points from matched image rays. Bundle adjustment refines cameras and points by minimizing residuals `r_ij=x_ij-project(P_i,X_j)` with robust losses. Dense MVS adds surfaces using photo-consistency, smoothness, and visibility.
+
+If a point projects to `(102,50)` but was observed at `(100,53)`, observed-minus-predicted residual is `(-2,3)` and norm is `sqrt(13)=3.61` pixels.
+
+Report calibration, correspondence source, pose/depth model, residuals, outlier rejection, scale source, control/check points, and reconstruction uncertainty.
+
+Monocular SfM without known baseline or control points has unknown absolute scale. Bad loop closures can fold a map. Repeated texture creates false triangulated points.
+
+Figure note: Show cameras around an object, matched rays, point cloud, reprojection residual arrows, and a pose graph loop closure.
 
 > [!example] Routine construction {#ex:13-reconstruction-routine}
-> **Problem.** Build a small example involving Structure from motion.
+> **Problem.** Write BA residual.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Camera `P_i` observes point `X_j` at `x_ij`.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. Project point.
+> 2. Subtract from observation.
+> 3. Use residual norm.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** `r_ij=x_ij-project(P_i,X_j)`.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** Residuals are image-coordinate errors.
 
 > [!example] Diagnostic check {#ex:13-reconstruction-diagnostic}
-> **Problem.** Explain how a solution can fail when handling SLAM.
+> **Problem.** Diagnose unknown scale.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** One moving monocular camera with no baseline or control.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. Check metric information.
+> 2. Identify scale ambiguity.
+> 3. Add known distance, stereo, GPS/IMU, or control points.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** Absolute scale is unavailable.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Shape and metric measurement are separate.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. State the target output and coordinate, label, or state space.
+2. Name assumptions that make the selected model legal.
+3. Compute with units, thresholds, residuals, and confidence visible.
+4. Compare against a task metric and at least one failure case.
+5. Report uncertainty, rejected evidence, or boundary conditions.
+
+## Practice
+
+1. **routine.** Projection `(102,50)`, observation `(100,53)`: residual and norm? Solution: Residual `(-2,3)`, norm `sqrt(13)=3.61`.
+2. **conceptual.** Contrast SfM and SLAM. Solution: SfM is often offline/global; SLAM is online with drift and loop closure.
+3. **derivation.** Why refine cameras and points in BA? Solution: Projection residuals depend on both.
+4. **synthesis.** Plan close-range sculpture reconstruction. Solution: Calibrate, capture overlap, use control targets, match, estimate poses, triangulate, BA, dense MVS, report check residuals.
+5. **error-diagnosis.** SLAM hallway does not line up on revisit. What is missing? Solution: Loop closure or pose-graph correction failed.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is choosing an algorithm before naming image evidence and output contract. The repair is to write a one-sentence task statement: input data, assumed model, computed output, and acceptance metric.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: implementation is necessary, but model checks explain when code output means anything. To the second: learned models still use image formation, geometry, data splits, losses, and metrics. To the third: plausible pictures can hide wrong coordinates, labels, identities, scale, or uncertainty.

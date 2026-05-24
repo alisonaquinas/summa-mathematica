@@ -2,7 +2,7 @@
 title: Motion
 status: tested
 sources:
-  - computer-vision-repo-derived §7
+  - computer-vision-repo-derived ch.7
 kg_deps:
   def:computer-vision-motion: []
   thm:computer-vision-motion-test:
@@ -16,103 +16,99 @@ exports:
 
 ## Question
 
-How should a learner use motion without treating it as a memorized
-formula list?
+How should a learner use motion as a real computer-vision tool rather than a vocabulary list?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says practical vision systems only need code and data. Another says modern learned models make classical models optional. A third says visual inspection is enough when outputs look plausible.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+A vision result is trustworthy only when image evidence, model assumptions, and task metrics agree.
 
 ## Main Answer
 
 > [!def] Computer Vision Motion {#def:computer-vision-motion}
-> In this chapter, computer vision motion means the structured object or method used to handle Frame-to-frame motion, brightness constancy, optical flow, aperture problem.
+> Brightness constancy says `I(x+u,y+v,t+1)=I(x,y,t)`. Linearization gives `I_x u + I_y v + I_t = 0`; one equation cannot determine two unknown flow components.
 
 > [!thm] Computer Vision Motion Test {#thm:computer-vision-motion-test}
-> A solution for motion is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> A solution for motion is complete when it states the output, assumptions, computation, and a task-specific verification check.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> The output determines what evidence counts. The assumptions determine which equations or algorithms are legal. The computation gives a candidate result. The metric, residual, or diagnostic check decides whether the result answers the intended vision task.
 
-The load-bearing ideas are:
+Load-bearing ideas:
 
-- Frame-to-frame motion
 - brightness constancy
-- optical flow
+- optical-flow equation
 - aperture problem
-- Lucas-Kanade/Horn-Schunck ideas
+- Lucas-Kanade
+- Horn-Schunck
 - parametric motion
+- stabilization
 - motion segmentation
-- video stabilization
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Brightness constancy says `I(x+u,y+v,t+1)=I(x,y,t)`. Linearization gives `I_x u + I_y v + I_t = 0`; one equation cannot determine two unknown flow components.
 
-The recommended specification for this chapter is: Frame-to-frame motion; brightness constancy; optical flow; aperture problem; Lucas-Kanade/Horn-Schunck ideas; parametric motion; motion segmentation; video stabilization..
-The material standard is: Aligns to Szeliski Ch. 9 and segmentation/tracking/recognition routing; includes at least one flow-field visualization or small numeric flow example; exercises must test brightness-constancy assumptions and failure under occlusion/illumination change; depends on filtering, gradients, and feature matching..
+Lucas-Kanade stacks patch equations `A [u,v]^T=b`, where rows are `[I_x,I_y]` and `b=-I_t`. Horn-Schunck adds global smoothness. Pyramids support coarse-to-fine large motion.
+
+Pixels `(I_x,I_y,I_t)=(1,0,-1)` and `(0,1,-2)` give equations `u=1`, `v=2`, so flow is `(1,2)` pixels per frame.
+
+Check temporal spacing, brightness assumption, gradient conditioning, residual, confidence, occlusion, and illumination changes.
+
+A single long edge leaves tangential flow unconstrained: the aperture problem. Flicker or shadows violate brightness constancy.
+
+Figure note: Show two frames, flow arrows, and an edge aperture with missing tangential component.
 
 > [!example] Routine construction {#ex:07-motion-routine}
-> **Problem.** Build a small example involving Frame-to-frame motion.
+> **Problem.** Solve tiny Lucas-Kanade.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Two equations are `u=1` and `v=2`.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. Stack gradients.
+> 2. Solve shared flow.
+> 3. Check independent directions.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** Flow is `(1,2)`.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** The patch has two gradient directions.
 
 > [!example] Diagnostic check {#ex:07-motion-diagnostic}
-> **Problem.** Explain how a solution can fail when handling brightness constancy.
+> **Problem.** Diagnose edge-only flow.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** A vertical edge shifts diagonally.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. Write flow constraint.
+> 2. Find tangential ambiguity.
+> 3. Use corners or regularization.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** Aperture problem underconstrains one component.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Failure is observability.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. State the target output and coordinate, label, or state space.
+2. Name assumptions that make the selected model legal.
+3. Compute with units, thresholds, residuals, and confidence visible.
+4. Compare against a task metric and at least one failure case.
+5. Report uncertainty, rejected evidence, or boundary conditions.
+
+## Practice
+
+1. **routine.** For `I_x=2`, `I_y=0`, `I_t=-6`, what is constrained? Solution: `u=3`; `v` is unconstrained.
+2. **conceptual.** Why use coarse-to-fine flow? Solution: Linearization assumes small displacement; pyramids reduce apparent motion.
+3. **derivation.** Derive optical-flow equation. Solution: Taylor expand brightness constancy and drop higher-order terms.
+4. **synthesis.** Plan video stabilization. Solution: Track features, estimate affine/homography with RANSAC, smooth camera path, warp frames.
+5. **error-diagnosis.** Flow points outward on flickering light. What failed? Solution: Brightness constancy failed.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is choosing an algorithm before naming image evidence and output contract. The repair is to write a one-sentence task statement: input data, assumed model, computed output, and acceptance metric.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: implementation is necessary, but model checks explain when code output means anything. To the second: learned models still use image formation, geometry, data splits, losses, and metrics. To the third: plausible pictures can hide wrong coordinates, labels, identities, scale, or uncertainty.

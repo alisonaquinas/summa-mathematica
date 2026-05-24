@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:11-detection-routine",
       "difficulty": "routine",
-      "originality_signature": "11-detection-routine-signature",
+      "prompt": "Ranking gives TP, FP, TP after three detections; total GT is 3. Compute precision/recall.",
+      "originality_signature": "11-detection-routine-cv-teaching-20260524",
       "solution_anchor": "sol:11-detection-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:11-detection-conceptual",
       "difficulty": "medium",
-      "originality_signature": "11-detection-conceptual-signature",
+      "prompt": "Why is detection stricter than classification?",
+      "originality_signature": "11-detection-conceptual-cv-teaching-20260524",
       "solution_anchor": "sol:11-detection-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:11-detection-derivation",
       "difficulty": "medium",
-      "originality_signature": "11-detection-derivation-signature",
+      "prompt": "Describe NMS with threshold 0.5.",
+      "originality_signature": "11-detection-derivation-cv-teaching-20260524",
       "solution_anchor": "sol:11-detection-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:11-detection-synthesis",
       "difficulty": "medium",
-      "originality_signature": "11-detection-synthesis-signature",
+      "prompt": "Plan pedestrian detection evaluation.",
+      "originality_signature": "11-detection-synthesis-cv-teaching-20260524",
       "solution_anchor": "sol:11-detection-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:11-detection-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "11-detection-error-diagnosis-signature",
+      "prompt": "NMS removes one of two overlapping people. What can change?",
+      "originality_signature": "11-detection-error-diagnosis-cv-teaching-20260524",
       "solution_anchor": "sol:11-detection-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:11-detection-routine",
       "exercise_anchor": "exr:11-detection-routine",
-      "solution": "For detection, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Precision=2/3, recall=2/3."
     },
     {
       "anchor": "sol:11-detection-conceptual",
       "exercise_anchor": "exr:11-detection-conceptual",
-      "solution": "For detection, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "It requires class plus location overlap."
     },
     {
       "anchor": "sol:11-detection-derivation",
       "exercise_anchor": "exr:11-detection-derivation",
-      "solution": "For detection, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Keep top score, remove lower same-class boxes with IoU above 0.5, repeat."
     },
     {
       "anchor": "sol:11-detection-synthesis",
       "exercise_anchor": "exr:11-detection-synthesis",
-      "solution": "For detection, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use held-out images, IoU matching, AP, precision-recall, and failure gallery for occlusion/small people."
     },
     {
       "anchor": "sol:11-detection-error-diagnosis",
       "exercise_anchor": "exr:11-detection-error-diagnosis",
-      "solution": "For detection, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Raise threshold, use soft-NMS, improve separation, or use crowded-scene detector."
     }
   ]
 }

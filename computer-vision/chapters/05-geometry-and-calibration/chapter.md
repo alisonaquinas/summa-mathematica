@@ -2,7 +2,7 @@
 title: Geometry And Calibration
 status: tested
 sources:
-  - computer-vision-repo-derived §5
+  - computer-vision-repo-derived ch.5
 kg_deps:
   def:computer-vision-geometry-and-calibration: []
   thm:computer-vision-geometry-and-calibration-test:
@@ -16,103 +16,99 @@ exports:
 
 ## Question
 
-How should a learner use geometry and calibration without treating it as a memorized
-formula list?
+How should a learner use geometry and calibration as a real computer-vision tool rather than a vocabulary list?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says practical vision systems only need code and data. Another says modern learned models make classical models optional. A third says visual inspection is enough when outputs look plausible.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+A vision result is trustworthy only when image evidence, model assumptions, and task metrics agree.
 
 ## Main Answer
 
 > [!def] Computer Vision Geometry And Calibration {#def:computer-vision-geometry-and-calibration}
-> In this chapter, computer vision geometry and calibration means the structured object or method used to handle Homogeneous coordinates, projective transforms, homographies, camera matrix decomposition.
+> Homogeneous image coordinates represent `(u,v)` as any nonzero multiple of `(u,v,1)`. Projective transforms map points by `x' ~ Hx`, then divide by the third coordinate.
 
 > [!thm] Computer Vision Geometry And Calibration Test {#thm:computer-vision-geometry-and-calibration-test}
-> A solution for geometry and calibration is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> A solution for geometry and calibration is complete when it states the output, assumptions, computation, and a task-specific verification check.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> The output determines what evidence counts. The assumptions determine which equations or algorithms are legal. The computation gives a candidate result. The metric, residual, or diagnostic check decides whether the result answers the intended vision task.
 
-The load-bearing ideas are:
+Load-bearing ideas:
 
-- Homogeneous coordinates
+- homogeneous coordinates
 - projective transforms
-- homographies
-- camera matrix decomposition
-- calibration targets
+- homography
+- DLT
+- camera matrix
+- calibration target
 - reprojection error
-- pose estimation
-- radial distortion
+- degeneracy
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Homogeneous image coordinates represent `(u,v)` as any nonzero multiple of `(u,v,1)`. Projective transforms map points by `x' ~ Hx`, then divide by the third coordinate.
 
-The recommended specification for this chapter is: Homogeneous coordinates; projective transforms; homographies; camera matrix decomposition; calibration targets; reprojection error; pose estimation; radial distortion..
-The material standard is: Aligns to Szeliski Ch. 4, Ch. 8, and Ch. 11 plus the multiple-view geometry lane; states calibrated vs uncalibrated assumptions; includes a camera-matrix or homography computation; includes a reprojection-error check; exercises must use correspondences and explain degeneracies..
+A homography relates two views of a plane or a plane to its image. DLT uses equations from `x' cross Hx = 0`. Calibration estimates intrinsics and distortion from known target points, while pose estimates exterior orientation.
+
+Measured `(100.0,80.0)` and predicted `(101.2,78.5)` give residual `(-1.2,1.5)` and error `sqrt(1.44+2.25)=1.92` pixels.
+
+Check camera model, point configuration, non-collinearity, residual magnitude, residual spatial pattern, and calibrated versus uncalibrated assumptions.
+
+Four nearly collinear correspondences make a homography ill-conditioned. Small average calibration error can hide corner distortion if residuals grow toward image edges.
+
+Figure note: Show planar target, four correspondences, homography warp, and residual vectors.
 
 > [!example] Routine construction {#ex:05-geometry-and-calibration-routine}
-> **Problem.** Build a small example involving Homogeneous coordinates.
+> **Problem.** Compute reprojection error.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Measured `(100.0,80.0)`, projection `(101.2,78.5)`.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. Subtract projection.
+> 2. Compute norm.
+> 3. Report pixels.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** Residual is `(-1.2,1.5)`, norm 1.92 pixels.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** Sign convention must be consistent.
 
 > [!example] Diagnostic check {#ex:05-geometry-and-calibration-diagnostic}
-> **Problem.** Explain how a solution can fail when handling projective transforms.
+> **Problem.** Diagnose degenerate homography.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** All points lie on one road lane marking.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. Check configuration.
+> 2. Identify missing plane area.
+> 3. Choose spread non-collinear points.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** The fit is ill-conditioned.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Degeneracy comes from scene geometry.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. State the target output and coordinate, label, or state space.
+2. Name assumptions that make the selected model legal.
+3. Compute with units, thresholds, residuals, and confidence visible.
+4. Compare against a task metric and at least one failure case.
+5. Report uncertainty, rejected evidence, or boundary conditions.
+
+## Practice
+
+1. **routine.** Convert homogeneous point `(6,9,3)` to pixels. Solution: Divide by 3 to get `(2,3)`.
+2. **conceptual.** Why does a poster admit a homography but a room usually does not? Solution: A poster is planar; a room has depth variation and parallax.
+3. **derivation.** State calibration residual check. Solution: Project known target points through intrinsics, pose, and distortion; compare to observed pixels.
+4. **synthesis.** Plan phone-camera metric calibration. Solution: Capture target across field, estimate intrinsics/distortion, inspect residuals, undistort, use pose or plane geometry.
+5. **error-diagnosis.** Model works at center but not corners. What is missing? Solution: Lens distortion, especially radial distortion.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is choosing an algorithm before naming image evidence and output contract. The repair is to write a one-sentence task statement: input data, assumed model, computed output, and acceptance metric.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: implementation is necessary, but model checks explain when code output means anything. To the second: learned models still use image formation, geometry, data splits, losses, and metrics. To the third: plausible pictures can hide wrong coordinates, labels, identities, scale, or uncertainty.

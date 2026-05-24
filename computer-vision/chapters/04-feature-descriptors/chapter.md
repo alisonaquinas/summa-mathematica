@@ -2,7 +2,7 @@
 title: Feature Descriptors
 status: tested
 sources:
-  - computer-vision-repo-derived §4
+  - computer-vision-repo-derived ch.4
 kg_deps:
   def:computer-vision-feature-descriptors: []
   thm:computer-vision-feature-descriptors-test:
@@ -16,103 +16,99 @@ exports:
 
 ## Question
 
-How should a learner use feature descriptors without treating it as a memorized
-formula list?
+How should a learner use feature descriptors as a real computer-vision tool rather than a vocabulary list?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says practical vision systems only need code and data. Another says modern learned models make classical models optional. A third says visual inspection is enough when outputs look plausible.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+A vision result is trustworthy only when image evidence, model assumptions, and task metrics agree.
 
 ## Main Answer
 
 > [!def] Computer Vision Feature Descriptors {#def:computer-vision-feature-descriptors}
-> In this chapter, computer vision feature descriptors means the structured object or method used to handle Keypoints, patches, descriptors, invariance to translation.
+> The detector chooses where to describe; the descriptor chooses what vector or bit string to compare. SIFT-like descriptors pool gradient orientations; ORB-like descriptors store binary intensity comparisons.
 
 > [!thm] Computer Vision Feature Descriptors Test {#thm:computer-vision-feature-descriptors-test}
-> A solution for feature descriptors is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> A solution for feature descriptors is complete when it states the output, assumptions, computation, and a task-specific verification check.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> The output determines what evidence counts. The assumptions determine which equations or algorithms are legal. The computation gives a candidate result. The metric, residual, or diagnostic check decides whether the result answers the intended vision task.
 
-The load-bearing ideas are:
+Load-bearing ideas:
 
-- Keypoints
-- patches
-- descriptors
-- invariance to translation
-- rotation
-- scale
-- illumination
-- SIFT/ORB-style descriptor ideas
+- detector versus descriptor
+- patch normalization
+- SIFT-like histograms
+- ORB-like binary tests
+- nearest-neighbor matching
+- ratio test
+- RANSAC
+- geometric verification
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+The detector chooses where to describe; the descriptor chooses what vector or bit string to compare. SIFT-like descriptors pool gradient orientations; ORB-like descriptors store binary intensity comparisons.
 
-The recommended specification for this chapter is: Keypoints; patches; descriptors; invariance to translation, rotation, scale, and illumination; SIFT/ORB-style descriptor ideas; matching; nearest-neighbor ratio test; outlier rejection with RANSAC..
-The material standard is: Aligns to Szeliski Ch. 7 and Solem feature matching examples; includes a worked matching pipeline with descriptor vectors or match scores; includes a visual correspondence example; exercises must test invariance and false-match rejection; explains dependency on edges/corners and introduces RANSAC only as needed..
+Real-valued descriptors often use Euclidean distance; binary descriptors use Hamming distance. The ratio test compares nearest distance `d1` to second nearest `d2`. RANSAC then verifies whether matches fit a homography, fundamental matrix, or other scene model.
+
+Distances 0.42 and 0.70 give ratio 0.60 and pass a 0.75 rule. Distances 0.42 and 0.47 give 0.89 and should be rejected even though the nearest distance is identical.
+
+Report detected keypoints, descriptor type, distance metric, ratio threshold, RANSAC inliers, and pixel residual threshold.
+
+Repeated windows create ambiguous descriptors; low texture creates too few keypoints; blur changes gradients; specular highlights violate appearance constancy.
+
+Figure note: Show two images with matched keypoints, solid inlier lines, and dashed rejected matches.
 
 > [!example] Routine construction {#ex:04-feature-descriptors-routine}
-> **Problem.** Build a small example involving Keypoints.
+> **Problem.** Apply a ratio test.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Setup.** Nearest distances are `0.42` and `0.70`; threshold is `0.75`.
 >
 > **Steps.**
 >
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
+> 1. Compute ratio.
+> 2. Compare threshold.
+> 3. Require geometry later.
 >
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
+> **Answer.** Ratio is 0.60, so it passes.
 >
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** Descriptor passing is not geometric proof.
 
 > [!example] Diagnostic check {#ex:04-feature-descriptors-diagnostic}
-> **Problem.** Explain how a solution can fail when handling patches.
+> **Problem.** Diagnose false matches on repeated windows.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Setup.** Many windows have nearly identical descriptors.
 >
 > **Steps.**
 >
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
+> 1. Check best and second-best distances.
+> 2. Reject high ratios.
+> 3. Use RANSAC.
 >
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
+> **Answer.** Appearance is ambiguous; geometry must verify.
 >
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** Separates descriptor ambiguity from geometric outliers.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. State the target output and coordinate, label, or state space.
+2. Name assumptions that make the selected model legal.
+3. Compute with units, thresholds, residuals, and confidence visible.
+4. Compare against a task metric and at least one failure case.
+5. Report uncertainty, rejected evidence, or boundary conditions.
+
+## Practice
+
+1. **routine.** Compute Hamming distance between `101101` and `111001`. Solution: They differ at two positions, so distance is 2.
+2. **conceptual.** Why distinguish detector from descriptor? Solution: Detector finds repeatable locations; descriptor encodes appearance.
+3. **derivation.** Distances 30 and 36 with threshold 0.8: pass or reject? Solution: `30/36=0.833`, reject.
+4. **synthesis.** Plan poster-image stitching. Solution: Detect, describe, ratio-test, fit homography with RANSAC, check residuals, warp and blend.
+5. **error-diagnosis.** RANSAC finds two homographies. What scene condition can cause this? Solution: Multiple planes or strong parallax.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is choosing an algorithm before naming image evidence and output contract. The repair is to write a one-sentence task statement: input data, assumed model, computed output, and acceptance metric.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: implementation is necessary, but model checks explain when code output means anything. To the second: learned models still use image formation, geometry, data splits, losses, and metrics. To the third: plausible pictures can hide wrong coordinates, labels, identities, scale, or uncertainty.

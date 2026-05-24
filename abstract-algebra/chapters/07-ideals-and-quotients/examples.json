@@ -1,62 +1,62 @@
 [
   {
     "id": "ex:ideal-vs-subring",
-    "problem": "Compare 2Z as a subset of Z with Z as a subset of Q.",
+    "problem": "Compare $2\\mathbb{Z}\\subseteq\\mathbb{Z}$ with\n$\\mathbb{Z}\\subseteq\\mathbb{Q}$.",
     "setup": "Ideals are tested inside their ambient rings.",
     "steps": [
-      "2Z is closed under subtraction.",
-      "If m is in Z and 2k is in 2Z, then m(2k)=2(mk), so 2Z absorbs multiplication from Z.",
-      "Z is a subring of Q, but (1/2)*1 is not in Z."
+      "$2\\mathbb{Z}$ is closed under subtraction.",
+      "If $m\\in\\mathbb{Z}$ and $2k\\in2\\mathbb{Z}$, then $m(2k)=2(mk)\\in2\\mathbb{Z}$.",
+      "$\\mathbb{Z}$ is a subring of $\\mathbb{Q}$, but $(1/2)\\cdot 1=1/2\\notin\\mathbb{Z}$."
     ],
-    "answer": "2Z is an ideal of Z, while Z is not an ideal of Q.",
-    "check": "The failed condition is absorption by every element of the ambient ring Q."
+    "answer": "$2\\mathbb{Z}$ is an ideal of $\\mathbb{Z}$, while\n$\\mathbb{Z}$ is not an ideal of $\\mathbb{Q}$.",
+    "check": "The failed condition is not closure under integer\nmultiplication; it is absorption by every element of the ambient ring\n$\\mathbb{Q}$."
   },
   {
     "id": "ex:integer-principal-quotient",
-    "problem": "Interpret Z/(6) as a quotient ring.",
-    "setup": "The principal ideal (6)=6Z is an ideal of Z.",
+    "problem": "Interpret $\\mathbb{Z}/(6)$ as a quotient ring.",
+    "setup": "The principal ideal $(6)=6\\mathbb{Z}$ is an ideal of\n$\\mathbb{Z}$.",
     "steps": [
-      "The cosets are a+(6), usually written a-bar modulo 6.",
-      "Addition is a-bar + b-bar = (a+b)-bar.",
-      "Multiplication is a-bar b-bar = (ab)-bar."
+      "The cosets are $a+(6)$, usually written $\\overline{a}$ modulo $6$.",
+      "Addition is $\\overline{a}+\\overline{b}=\\overline{a+b}$.",
+      "Multiplication is $\\overline{a}\\,\\overline{b}=\\overline{ab}$."
     ],
-    "answer": "Z/(6) is the familiar ring Z/6Z.",
-    "check": "Changing representatives changes the product by a multiple of 6."
+    "answer": "$\\mathbb{Z}/(6)$ is the familiar ring\n$\\mathbb{Z}/6\\mathbb{Z}$.",
+    "check": "Replacing $a$ by $a+6u$ and $b$ by $b+6v$ changes the product by\na multiple of $6$."
   },
   {
     "id": "ex:polynomial-x-quotient",
-    "problem": "Identify F[x]/(x).",
-    "setup": "Evaluation at 0 gives a ring homomorphism epsilon:F[x]->F.",
+    "problem": "Identify $F[x]/(x)$.",
+    "setup": "Evaluation at $0$ gives a ring homomorphism\n$\\varepsilon:F[x]\\to F$ by $\\varepsilon(f)=f(0)$.",
     "steps": [
       "The kernel consists of polynomials with zero constant term.",
-      "Those polynomials are exactly the multiples of x, so the kernel is (x).",
-      "The image is all of F because constants occur."
+      "Those are exactly the multiples of $x$, so $\\ker\\varepsilon=(x)$.",
+      "The image is all of $F$, because constants occur."
     ],
-    "answer": "F[x]/(x) is isomorphic to F.",
-    "check": "In the quotient, x=0, so each polynomial has the same class as its constant term."
+    "answer": "By the ring First Isomorphism Theorem,\n$F[x]/(x)\\cong F$.",
+    "check": "In the quotient, $x=0$, so\n$a_0+a_1x+\\cdots+a_nx^n$ has the same class as $a_0$."
   },
   {
     "id": "ex:zx-two-x-quotient",
-    "problem": "Identify Z[x]/(2,x).",
-    "setup": "Use pi:Z[x]->F_2 defined by pi(f)=f(0) mod 2.",
+    "problem": "Identify $\\mathbb{Z}[x]/(2,x)$.",
+    "setup": "Define $\\pi:\\mathbb{Z}[x]\\to\\mathbb{F}_2$ by\n$\\pi(f)=f(0)\\bmod 2$.",
     "steps": [
-      "pi is a ring homomorphism.",
+      "$\\pi$ is a ring homomorphism: constant terms add and multiply as the polynomials do.",
       "Its kernel is the set of polynomials with even constant term.",
-      "This kernel is (2,x)."
+      "This kernel is $(2,x)$, since $2a(x)+xb(x)$ has even constant term, and any polynomial with even constant term can be written in that form."
     ],
-    "answer": "Z[x]/(2,x) is isomorphic to F_2.",
-    "check": "Both generators vanish in the quotient: 2=0 and x=0."
+    "answer": "$\\mathbb{Z}[x]/(2,x)\\cong\\mathbb{F}_2$.",
+    "check": "Both generators vanish in the quotient: $2=0$ and $x=0$."
   },
   {
     "id": "ex:crt-mod-fifteen",
-    "problem": "Solve a == 2 mod 3 and a == 4 mod 5.",
-    "setup": "The ideals (3) and (5) in Z are comaximal.",
+    "problem": "Solve\n$a\\equiv 2\\pmod 3$ and $a\\equiv 4\\pmod 5$.",
+    "setup": "The ideals $(3)$ and $(5)$ in $\\mathbb{Z}$ are comaximal because\n$2\\cdot 3+(-1)\\cdot 5=1$.",
     "steps": [
-      "Check candidates congruent to 4 modulo 5.",
-      "14 is congruent to 2 modulo 3.",
-      "CRT gives uniqueness modulo 15."
+      "Check candidates congruent to $4$ modulo $5$: $4,9,14,\\ldots$.",
+      "Among these, $14\\equiv 2\\pmod 3$.",
+      "CRT gives uniqueness modulo $15$."
     ],
-    "answer": "a is congruent to 14 modulo 15.",
-    "check": "14 maps to (2 mod 3, 4 mod 5) under Z/(15) ~= Z/(3) x Z/(5)."
+    "answer": "$a\\equiv 14\\pmod {15}$.",
+    "check": "$14$ maps to $(2\\bmod 3,4\\bmod 5)$ under\n$\\mathbb{Z}/(15)\\cong\\mathbb{Z}/(3)\\times\\mathbb{Z}/(5)$."
   }
 ]

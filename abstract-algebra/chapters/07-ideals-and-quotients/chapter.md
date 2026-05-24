@@ -163,10 +163,8 @@ is the set of all integer polynomials whose constant term is even.
 > **Setup.** Ideals are tested inside their ambient rings.
 > **Steps.**
 > 1. $2\mathbb{Z}$ is closed under subtraction.
-> 2. If $m\in\mathbb{Z}$ and $2k\in2\mathbb{Z}$, then
->    $m(2k)=2(mk)\in2\mathbb{Z}$.
-> 3. $\mathbb{Z}$ is a subring of $\mathbb{Q}$, but
->    $(1/2)\cdot 1=1/2\notin\mathbb{Z}$.
+> 2. If $m\in\mathbb{Z}$ and $2k\in2\mathbb{Z}$, then $m(2k)=2(mk)\in2\mathbb{Z}$.
+> 3. $\mathbb{Z}$ is a subring of $\mathbb{Q}$, but $(1/2)\cdot 1=1/2\notin\mathbb{Z}$.
 > **Answer.** $2\mathbb{Z}$ is an ideal of $\mathbb{Z}$, while
 > $\mathbb{Z}$ is not an ideal of $\mathbb{Q}$.
 > **Check.** The failed condition is not closure under integer
@@ -248,7 +246,7 @@ modulo $2$ and the variable disappears.
 > Associativity, distributivity, and the additive identity and inverses are
 > inherited from $R$ by applying the definitions to representatives.
 
-> [!example] The quotient by $(n)$ in $\mathbb{Z}$ {#ex:integer-principal-quotient}
+> [!example] The quotient by a principal integer ideal {#ex:integer-principal-quotient}
 > **Problem.** Interpret $\mathbb{Z}/(6)$ as a quotient ring.
 > **Setup.** The principal ideal $(6)=6\mathbb{Z}$ is an ideal of
 > $\mathbb{Z}$.
@@ -261,7 +259,7 @@ modulo $2$ and the variable disappears.
 > **Check.** Replacing $a$ by $a+6u$ and $b$ by $b+6v$ changes the product by
 > a multiple of $6$.
 
-> [!example] The quotient by $(x)$ in $F[x]$ {#ex:polynomial-x-quotient}
+> [!example] The quotient by the polynomial variable {#ex:polynomial-x-quotient}
 > **Problem.** Identify $F[x]/(x)$.
 > **Setup.** Evaluation at $0$ gives a ring homomorphism
 > $\varepsilon:F[x]\to F$ by $\varepsilon(f)=f(0)$.
@@ -274,17 +272,14 @@ modulo $2$ and the variable disappears.
 > **Check.** In the quotient, $x=0$, so
 > $a_0+a_1x+\cdots+a_nx^n$ has the same class as $a_0$.
 
-> [!example] The quotient by $(2,x)$ in $\mathbb{Z}[x]$ {#ex:zx-two-x-quotient}
+> [!example] The quotient by two and the variable {#ex:zx-two-x-quotient}
 > **Problem.** Identify $\mathbb{Z}[x]/(2,x)$.
 > **Setup.** Define $\pi:\mathbb{Z}[x]\to\mathbb{F}_2$ by
 > $\pi(f)=f(0)\bmod 2$.
 > **Steps.**
-> 1. $\pi$ is a ring homomorphism: constant terms add and multiply as the
->    polynomials do.
+> 1. $\pi$ is a ring homomorphism: constant terms add and multiply as the polynomials do.
 > 2. Its kernel is the set of polynomials with even constant term.
-> 3. This kernel is $(2,x)$, since
->    $2a(x)+xb(x)$ has even constant term, and any polynomial with even
->    constant term can be written in that form.
+> 3. This kernel is $(2,x)$, since $2a(x)+xb(x)$ has even constant term, and any polynomial with even constant term can be written in that form.
 > **Answer.** $\mathbb{Z}[x]/(2,x)\cong\mathbb{F}_2$.
 > **Check.** Both generators vanish in the quotient: $2=0$ and $x=0$.
 

@@ -3,51 +3,47 @@
   "definitions": [
     {
       "id": "def:abstract-algebra-subgroups",
-      "term": "Subgroup"
+      "deps": [
+        "01-groups#def:abstract-algebra-groups"
+      ]
     },
     {
       "id": "def:generated-subgroup",
-      "term": "Generated subgroup"
+      "deps": [
+        "01-groups#def:abstract-algebra-groups"
+      ]
     },
     {
       "id": "def:cyclic-subgroup",
-      "term": "Cyclic subgroup"
+      "deps": [
+        "01-groups#def:cyclic-group"
+      ]
     },
     {
       "id": "def:coset-and-index",
-      "term": "Cosets and index"
+      "deps": [
+        "01-groups#def:abstract-algebra-groups"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:abstract-algebra-subgroups-test",
-      "term": "One-step subgroup criterion"
+      "deps": [
+        "def:abstract-algebra-subgroups"
+      ]
     },
     {
       "id": "thm:generated-subgroup-minimality",
-      "term": "Minimality of generated subgroups"
+      "deps": [
+        "def:generated-subgroup"
+      ]
     },
     {
       "id": "thm:lagrange-theorem",
-      "term": "Lagrange theorem"
-    }
-  ],
-  "examples": [
-    {
-      "id": "ex:z12-generated-subgroups",
-      "term": "Generated subgroups in Z/12Z"
-    },
-    {
-      "id": "ex:s3-subgroup-lattice",
-      "term": "Subgroup lattice of S3"
-    },
-    {
-      "id": "ex:z12-cosets",
-      "term": "Cosets in Z/12Z"
-    },
-    {
-      "id": "ex:s3-cosets",
-      "term": "Cosets of the order-three subgroup of S3"
+      "deps": [
+        "def:coset-and-index"
+      ]
     }
   ],
   "exports": [

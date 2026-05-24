@@ -2,80 +2,80 @@
   {
     "id": "ex:z-module-abelian-group",
     "problem": "View $\\mathbb{Z}/8\\mathbb{Z}$ as a module.",
-    "setup": "Base ring: $\\mathbb{Z}$. Module: the abelian group $\\mathbb{Z}/8\\mathbb{Z}$ under addition.",
+    "setup": "Base ring: $\\mathbb{Z}$. Module: the abelian group\n$\\mathbb{Z}/8\\mathbb{Z}$ under addition.",
     "steps": [
       "Define $n\\cdot \\overline{a}=\\overline{na}$.",
       "Check distributivity: $n(\\overline{a}+\\overline{b})=\\overline{na+nb}$.",
       "Check scalar compatibility: $(mn)\\overline{a}=\\overline{mna}=m(n\\overline{a})$."
     ],
     "answer": "$\\mathbb{Z}/8\\mathbb{Z}$ is a $\\mathbb{Z}$-module.",
-    "check": "$\\overline{1}$ is torsion because $8\\overline{1}=\\overline{0}$, so this module is not a vector space over $\\mathbb{Z}$."
+    "check": "The class $\\overline{1}$ is torsion because\n$8\\overline{1}=\\overline{0}$, so this module is not a vector space over\n$\\mathbb{Z}$; $\\mathbb{Z}$ is not a field."
   },
   {
     "id": "ex:vector-space-as-module",
     "problem": "Interpret $\\mathbb{Q}^3$ as a module.",
-    "setup": "Base ring: $\\mathbb{Q}$. Module: $\\mathbb{Q}^3$ with ordinary vector addition and scalar multiplication.",
+    "setup": "Base ring: $\\mathbb{Q}$. Module: the vector space\n$\\mathbb{Q}^3$ with ordinary vector addition and scalar multiplication.",
     "steps": [
       "Vector addition makes $\\mathbb{Q}^3$ an abelian group.",
       "Rational scalar multiplication satisfies the module axioms.",
       "The standard vectors $e_1,e_2,e_3$ express every vector uniquely."
     ],
     "answer": "$\\mathbb{Q}^3$ is a free $\\mathbb{Q}$-module of rank $3$.",
-    "check": "The conclusion uses that the base ring is the field $\\mathbb{Q}$."
+    "check": "The conclusion uses that the base ring is the field\n$\\mathbb{Q}$."
   },
   {
     "id": "ex:ideal-as-module",
     "problem": "View $(6,10)\\subseteq\\mathbb{Z}$ as a module.",
-    "setup": "Base ring: $\\mathbb{Z}$. Module: the ideal $(6,10)=\\{6a+10b:a,b\\in\\mathbb{Z}\\}$.",
+    "setup": "Base ring: $\\mathbb{Z}$. Module: the ideal\n$(6,10)=\\{6a+10b:a,b\\in\\mathbb{Z}\\}$.",
     "steps": [
       "Since $6$ and $10$ have gcd $2$, the ideal is $(2)$.",
       "It is closed under addition: $2a+2b=2(a+b)$.",
       "It is closed under scalar multiplication: $n(2a)=2(na)$ for $n\\in\\mathbb{Z}$."
     ],
-    "answer": "$(6,10)=(2)$ is a $\\mathbb{Z}$-submodule of the regular $\\mathbb{Z}$-module $\\mathbb{Z}$.",
-    "check": "The base ring is named, and closure is checked using $\\mathbb{Z}$-scalars."
+    "answer": "$(6,10)=(2)$ is a $\\mathbb{Z}$-submodule of the regular\n$\\mathbb{Z}$-module $\\mathbb{Z}$.",
+    "check": "The base ring is named, and closure is checked using\n$\\mathbb{Z}$-scalars."
   },
   {
     "id": "ex:quotient-z-module",
     "problem": "Compute a quotient of $\\mathbb{Z}$-modules.",
-    "setup": "Base ring: $\\mathbb{Z}$. Module: $M=\\mathbb{Z}$. Submodule: $N=5\\mathbb{Z}$.",
+    "setup": "Base ring: $\\mathbb{Z}$. Module: $M=\\mathbb{Z}$. Submodule:\n$N=5\\mathbb{Z}$.",
     "steps": [
       "The cosets are $0+5\\mathbb{Z},1+5\\mathbb{Z},\\ldots,4+5\\mathbb{Z}$.",
       "Addition is $(a+5\\mathbb{Z})+(b+5\\mathbb{Z})=(a+b)+5\\mathbb{Z}$.",
       "Scalar multiplication is $n(a+5\\mathbb{Z})=na+5\\mathbb{Z}$."
     ],
-    "answer": "The quotient module $M/N$ is isomorphic to $\\mathbb{Z}/5\\mathbb{Z}$ as a $\\mathbb{Z}$-module.",
-    "check": "If $a-a'\\in5\\mathbb{Z}$, then $n(a-a')\\in5\\mathbb{Z}$, so scalar multiplication is well defined."
+    "answer": "The quotient module $M/N$ is isomorphic to\n$\\mathbb{Z}/5\\mathbb{Z}$ as a $\\mathbb{Z}$-module.",
+    "check": "If $a-a'\\in5\\mathbb{Z}$, then\n$n(a-a')\\in5\\mathbb{Z}$, so scalar multiplication is well defined."
   },
   {
     "id": "ex:module-hom-z-to-z6",
-    "problem": "Find the kernel and image of $f:\\mathbb{Z}\\to\\mathbb{Z}/6\\mathbb{Z}$ given by $f(n)=\\overline{2n}$.",
-    "setup": "Base ring: $\\mathbb{Z}$. Domain and codomain are $\\mathbb{Z}$-modules.",
+    "problem": "Find the kernel and image of $f:\\mathbb{Z}\\to\n\\mathbb{Z}/6\\mathbb{Z}$ given by $f(n)=\\overline{2n}$.",
+    "setup": "Base ring: $\\mathbb{Z}$. Domain and codomain are\n$\\mathbb{Z}$-modules.",
     "steps": [
-      "The map is additive and $f(kn)=\\overline{2kn}=k\\overline{2n}=k f(n)$.",
-      "The kernel consists of $n$ such that $6\\mid2n$, hence $3\\mid n$.",
+      "The map is additive and $f(kn)=\\overline{2kn}=k\\overline{2n}=k f(n)$, so it is $\\mathbb{Z}$-linear.",
+      "The kernel consists of $n$ such that $6\\mid 2n$, hence $3\\mid n$.",
       "The image is $\\{\\overline{0},\\overline{2},\\overline{4}\\}$."
     ],
-    "answer": "$\\ker f=3\\mathbb{Z}$ and $\\operatorname{im}f\\cong\\mathbb{Z}/3\\mathbb{Z}$.",
-    "check": "The first isomorphism theorem gives $\\mathbb{Z}/3\\mathbb{Z}\\cong\\operatorname{im}f$."
+    "answer": "$\\ker f=3\\mathbb{Z}$ and\n$\\operatorname{im} f=\\langle\\overline{2}\\rangle\\cong\n\\mathbb{Z}/3\\mathbb{Z}$.",
+    "check": "The first isomorphism theorem gives\n$\\mathbb{Z}/3\\mathbb{Z}\\cong \\operatorname{im}f$, matching the three image\nelements."
   },
   {
     "id": "ex:short-exact-z-four",
-    "problem": "Check exactness of $0\\to\\mathbb{Z}\\xrightarrow{\\times4}\\mathbb{Z}\\xrightarrow{q}\\mathbb{Z}/4\\mathbb{Z}\\to0$.",
-    "setup": "Base ring: $\\mathbb{Z}$. The map $\\times4$ sends $n$ to $4n$, and $q$ is reduction modulo $4$.",
+    "problem": "Check exactness of\n$0\\to\\mathbb{Z}\\xrightarrow{\\times 4}\\mathbb{Z}\n\\xrightarrow{q}\\mathbb{Z}/4\\mathbb{Z}\\to0$.",
+    "setup": "Base ring: $\\mathbb{Z}$. The map $\\times4$ sends $n$ to $4n$,\nand $q$ is reduction modulo $4$.",
     "steps": [
-      "Multiplication by $4$ is injective.",
-      "$\\operatorname{im}(\\times4)=4\\mathbb{Z}$.",
-      "$\\ker q=4\\mathbb{Z}$.",
-      "$q$ is surjective."
+      "At the first $\\mathbb{Z}$, multiplication by $4$ is injective, so the kernel is $0$.",
+      "At the second $\\mathbb{Z}$, $\\operatorname{im}(\\times4)=4\\mathbb{Z}$.",
+      "The kernel of $q$ is also $4\\mathbb{Z}$.",
+      "The map $q$ is surjective because every residue class has an integer representative."
     ],
     "answer": "The sequence is exact.",
-    "check": "The middle equality is $\\operatorname{im}(\\times4)=\\ker q=4\\mathbb{Z}$."
+    "check": "The middle check is the key equality\n$\\operatorname{im}(\\times4)=\\ker q=4\\mathbb{Z}$."
   },
   {
     "id": "ex:tensor-z-two-z-three",
-    "problem": "Show that $(\\mathbb{Z}/2\\mathbb{Z})\\otimes_{\\mathbb{Z}}(\\mathbb{Z}/3\\mathbb{Z})=0$.",
-    "setup": "Base ring: $\\mathbb{Z}$. Let $a=\\overline{1}$ in $\\mathbb{Z}/2\\mathbb{Z}$ and $b=\\overline{1}$ in $\\mathbb{Z}/3\\mathbb{Z}$.",
+    "problem": "Show that\n$(\\mathbb{Z}/2\\mathbb{Z})\\otimes_{\\mathbb{Z}}\n(\\mathbb{Z}/3\\mathbb{Z})=0$.",
+    "setup": "Base ring: $\\mathbb{Z}$. Let $a=\\overline{1}$ in\n$\\mathbb{Z}/2\\mathbb{Z}$ and $b=\\overline{1}$ in\n$\\mathbb{Z}/3\\mathbb{Z}$.",
     "steps": [
       "Every simple tensor is generated by $a\\otimes b$.",
       "Since $2a=0$, $2(a\\otimes b)=0$.",
@@ -83,6 +83,6 @@
       "Since $1=3-2$, the tensor $a\\otimes b$ is killed by $1$."
     ],
     "answer": "The tensor product is the zero $\\mathbb{Z}$-module.",
-    "check": "The conclusion uses the named base ring $\\mathbb{Z}$ and the coprime torsion orders $2$ and $3$."
+    "check": "The conclusion uses the named base ring $\\mathbb{Z}$ and the\ncoprime torsion orders $2$ and $3$."
   }
 ]

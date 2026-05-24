@@ -144,10 +144,8 @@ module arguments over $\mathbb{Z}$ or over $\mathbb{Z}[x]$ usually cannot.
 > $\mathbb{Z}/8\mathbb{Z}$ under addition.
 > **Steps.**
 > 1. Define $n\cdot \overline{a}=\overline{na}$.
-> 2. Check distributivity:
->    $n(\overline{a}+\overline{b})=\overline{na+nb}$.
-> 3. Check scalar compatibility:
->    $(mn)\overline{a}=\overline{mna}=m(n\overline{a})$.
+> 2. Check distributivity: $n(\overline{a}+\overline{b})=\overline{na+nb}$.
+> 3. Check scalar compatibility: $(mn)\overline{a}=\overline{mna}=m(n\overline{a})$.
 > **Answer.** $\mathbb{Z}/8\mathbb{Z}$ is a $\mathbb{Z}$-module.
 > **Check.** The class $\overline{1}$ is torsion because
 > $8\overline{1}=\overline{0}$, so this module is not a vector space over
@@ -172,8 +170,7 @@ module arguments over $\mathbb{Z}$ or over $\mathbb{Z}[x]$ usually cannot.
 > **Steps.**
 > 1. Since $6$ and $10$ have gcd $2$, the ideal is $(2)$.
 > 2. It is closed under addition: $2a+2b=2(a+b)$.
-> 3. It is closed under scalar multiplication:
->    $n(2a)=2(na)$ for $n\in\mathbb{Z}$.
+> 3. It is closed under scalar multiplication: $n(2a)=2(na)$ for $n\in\mathbb{Z}$.
 > **Answer.** $(6,10)=(2)$ is a $\mathbb{Z}$-submodule of the regular
 > $\mathbb{Z}$-module $\mathbb{Z}$.
 > **Check.** The base ring is named, and closure is checked using
@@ -269,9 +266,7 @@ $R$-linear if it does not commute with the chosen scalar action.
 > **Setup.** Base ring: $\mathbb{Z}$. Domain and codomain are
 > $\mathbb{Z}$-modules.
 > **Steps.**
-> 1. The map is additive and
->    $f(kn)=\overline{2kn}=k\overline{2n}=k f(n)$, so it is
->    $\mathbb{Z}$-linear.
+> 1. The map is additive and $f(kn)=\overline{2kn}=k\overline{2n}=k f(n)$, so it is $\mathbb{Z}$-linear.
 > 2. The kernel consists of $n$ such that $6\mid 2n$, hence $3\mid n$.
 > 3. The image is $\{\overline{0},\overline{2},\overline{4}\}$.
 > **Answer.** $\ker f=3\mathbb{Z}$ and
@@ -315,12 +310,10 @@ zero; the image must be exactly the next kernel.
 > **Setup.** Base ring: $\mathbb{Z}$. The map $\times4$ sends $n$ to $4n$,
 > and $q$ is reduction modulo $4$.
 > **Steps.**
-> 1. At the first $\mathbb{Z}$, multiplication by $4$ is injective, so the
->    kernel is $0$.
+> 1. At the first $\mathbb{Z}$, multiplication by $4$ is injective, so the kernel is $0$.
 > 2. At the second $\mathbb{Z}$, $\operatorname{im}(\times4)=4\mathbb{Z}$.
 > 3. The kernel of $q$ is also $4\mathbb{Z}$.
-> 4. The map $q$ is surjective because every residue class has an integer
->    representative.
+> 4. The map $q$ is surjective because every residue class has an integer representative.
 > **Answer.** The sequence is exact.
 > **Check.** The middle check is the key equality
 > $\operatorname{im}(\times4)=\ker q=4\mathbb{Z}$.

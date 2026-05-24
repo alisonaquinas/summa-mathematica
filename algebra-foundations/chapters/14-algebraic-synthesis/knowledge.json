@@ -3,17 +3,69 @@
   "definitions": [
     {
       "id": "def:algebra-foundations-algebraic-synthesis",
-      "term": "Algebraic Synthesis"
+      "deps": [
+        "def:algebraic-expression-foundation",
+        "def:equivalent-equation-move",
+        "def:equivalent-inequality-move",
+        "def:algebra-foundations-function",
+        "def:polynomial-standard-form",
+        "def:rational-expression-domain",
+        "def:principal-root",
+        "def:exponential-function",
+        "def:logarithm-domain",
+        "def:system-solution"
+      ]
+    },
+    {
+      "id": "def:algebraic-routing-decision",
+      "deps": [
+        "def:algebra-foundations-algebraic-synthesis"
+      ]
+    },
+    {
+      "id": "def:solution-set-invariant",
+      "deps": [
+        "def:equivalent-equation-move",
+        "def:equivalent-inequality-move",
+        "def:rational-expression-domain"
+      ]
+    },
+    {
+      "id": "def:cumulative-verification-test",
+      "deps": [
+        "def:solution-set-invariant"
+      ]
     }
   ],
   "theorems": [
     {
+      "id": "thm:method-selection-principle",
+      "deps": [
+        "def:algebraic-routing-decision",
+        "def:solution-set-invariant"
+      ]
+    },
+    {
+      "id": "thm:cumulative-check-principle",
+      "deps": [
+        "def:cumulative-verification-test"
+      ]
+    },
+    {
       "id": "thm:algebra-foundations-algebraic-synthesis-test",
-      "term": "Algebraic Synthesis Test"
+      "deps": [
+        "thm:method-selection-principle",
+        "thm:cumulative-check-principle"
+      ]
     }
   ],
   "exports": [
     "def:algebra-foundations-algebraic-synthesis",
+    "def:algebraic-routing-decision",
+    "def:solution-set-invariant",
+    "def:cumulative-verification-test",
+    "thm:method-selection-principle",
+    "thm:cumulative-check-principle",
     "thm:algebra-foundations-algebraic-synthesis-test"
   ]
 }

@@ -224,19 +224,41 @@ topics:
   - 12-systems-of-equations#thm:algebra-foundations-systems-of-equations-test
 - id: topic-sequences-and-series
   source: algebra-foundations-repo-derived
-  source_note: Repo-derived source records the teaching intent for Sequences And Series.
+  source_note: Repo-derived source records the teaching intent for sequences,
+    series, sigma notation, arithmetic and geometric patterns, recursive and
+    explicit forms, finite arithmetic sums, finite geometric sums, modeling
+    with indexed terms, and a scoped binomial-coefficient bridge.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
   - 13-sequences-and-series#def:algebra-foundations-sequences-and-series
-  - 13-sequences-and-series#thm:algebra-foundations-sequences-and-series-test
+  - 13-sequences-and-series#def:sequence
+  - 13-sequences-and-series#def:series
+  - 13-sequences-and-series#def:sigma-notation
+  - 13-sequences-and-series#def:arithmetic-sequence
+  - 13-sequences-and-series#def:geometric-sequence
+  - 13-sequences-and-series#thm:arithmetic-explicit-recursive-conversion
+  - 13-sequences-and-series#thm:geometric-explicit-recursive-conversion
+  - 13-sequences-and-series#thm:arithmetic-finite-sum
+  - 13-sequences-and-series#thm:finite-geometric-sum
+  - 13-sequences-and-series#prop:binomial-sequence-bridge
+  - 13-sequences-and-series#thm:sequences-and-series-verification-test
 - id: topic-algebraic-synthesis
   source: algebra-foundations-repo-derived
-  source_note: Repo-derived source records the teaching intent for Algebraic Synthesis.
+  source_note: Repo-derived source records the teaching intent for integrated
+    method selection across expressions, equations, inequalities, functions,
+    models, polynomials, rational/radical/exponential/logarithmic forms,
+    systems, and sequences, with routing decisions, invariant checks, and
+    original-task verification.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
   - 14-algebraic-synthesis#def:algebra-foundations-algebraic-synthesis
+  - 14-algebraic-synthesis#def:algebraic-routing-decision
+  - 14-algebraic-synthesis#def:solution-set-invariant
+  - 14-algebraic-synthesis#def:cumulative-verification-test
+  - 14-algebraic-synthesis#thm:method-selection-principle
+  - 14-algebraic-synthesis#thm:cumulative-check-principle
   - 14-algebraic-synthesis#thm:algebra-foundations-algebraic-synthesis-test

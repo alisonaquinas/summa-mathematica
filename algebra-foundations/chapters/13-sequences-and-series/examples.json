@@ -1,14 +1,98 @@
 [
   {
-    "id": "ex:sequences-and-series-check",
-    "problem": "Check a constructed sequences-and-series response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:arithmetic-common-difference",
+    "problem": "Find the common difference and an explicit rule for \\(7,11,15,19,\\ldots\\).",
+    "setup": "Check consecutive differences before writing a rule.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Compute \\(11-7=4\\), \\(15-11=4\\), and \\(19-15=4\\).",
+      "The first term is \\(a_1=7\\) and the common difference is \\(d=4\\).",
+      "Use \\(a_n=a_1+(n-1)d\\), giving \\(a_n=7+4(n-1)\\)."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "\\(d=4\\) and \\(a_n=7+4(n-1)=4n+3\\) for \\(n\\ge 1\\).",
+    "check": "\\(a_1=7\\), \\(a_2=11\\), and \\(a_3=15\\), matching the given terms."
+  },
+  {
+    "id": "ex:recursive-to-explicit-arithmetic",
+    "problem": "Convert \\(a_1=12\\), \\(a_n=a_{n-1}-5\\) for \\(n\\ge 2\\), into an explicit rule and find \\(a_8\\).",
+    "setup": "The recurrence subtracts \\(5\\) each step, so \\(d=-5\\).",
+    "steps": [
+      "Use \\(a_n=a_1+(n-1)d\\).",
+      "Substitute \\(a_1=12\\) and \\(d=-5\\) to get \\(a_n=12-5(n-1)\\).",
+      "Evaluate \\(a_8=12-5(7)=-23\\)."
+    ],
+    "answer": "\\(a_n=12-5(n-1)\\), so \\(a_8=-23\\).",
+    "check": "Listing terms gives \\(12,7,2,-3,-8,-13,-18,-23\\), so the eighth term agrees."
+  },
+  {
+    "id": "ex:geometric-common-ratio",
+    "problem": "Find the common ratio and an explicit rule for \\(3,12,48,192,\\ldots\\).",
+    "setup": "Check ratios of consecutive nonzero terms.",
+    "steps": [
+      "Compute \\(12/3=4\\), \\(48/12=4\\), and \\(192/48=4\\).",
+      "The first term is \\(a_1=3\\) and the common ratio is \\(r=4\\).",
+      "Use \\(a_n=a_1r^{n-1}\\), giving \\(a_n=3\\cdot 4^{n-1}\\)."
+    ],
+    "answer": "\\(r=4\\) and \\(a_n=3\\cdot 4^{n-1}\\) for \\(n\\ge 1\\).",
+    "check": "\\(a_1=3\\), \\(a_2=12\\), and \\(a_3=48\\), matching the given terms."
+  },
+  {
+    "id": "ex:arithmetic-finite-sum",
+    "problem": "Find the sum of the first \\(20\\) terms of \\(5,8,11,14,\\ldots\\).",
+    "setup": "This is arithmetic with \\(a_1=5\\), \\(d=3\\), and \\(n=20\\).",
+    "steps": [
+      "Find the last term: \\(a_{20}=5+19(3)=62\\).",
+      "Use \\(S_n=\\frac{n}{2}(a_1+a_n)\\).",
+      "Compute \\(S_{20}=\\frac{20}{2}(5+62)=10\\cdot 67=670\\)."
+    ],
+    "answer": "The sum of the first \\(20\\) terms is \\(670\\).",
+    "check": "The average of first and last terms is \\(33.5\\), and \\(20\\cdot 33.5=670\\)."
+  },
+  {
+    "id": "ex:finite-geometric-series",
+    "problem": "Find \\(4+12+36+108+324\\).",
+    "setup": "This is a finite geometric series with \\(a_1=4\\), \\(r=3\\), and \\(n=5\\).",
+    "steps": [
+      "Use \\(S_n=a_1\\frac{1-r^n}{1-r}\\) because \\(r\\ne 1\\).",
+      "Substitute to get \\(S_5=4\\frac{1-3^5}{1-3}\\).",
+      "Compute \\(S_5=4\\frac{1-243}{-2}=4\\cdot 121=484\\)."
+    ],
+    "answer": "\\(4+12+36+108+324=484\\).",
+    "check": "Direct addition gives \\(4+12+36+108+324=484\\)."
+  },
+  {
+    "id": "ex:sigma-index-bounds",
+    "problem": "Expand and evaluate \\(\\sum_{k=2}^{5}(3k-1)\\).",
+    "setup": "The index starts at \\(2\\) and ends at \\(5\\).",
+    "steps": [
+      "Substitute \\(k=2,3,4,5\\) into \\(3k-1\\).",
+      "Expand the sum as \\(5+8+11+14\\).",
+      "Add to get \\(38\\)."
+    ],
+    "answer": "\\(\\sum_{k=2}^{5}(3k-1)=38\\).",
+    "check": "There are \\(5-2+1=4\\) terms, and the expansion has four terms."
+  },
+  {
+    "id": "ex:geometric-modeling",
+    "problem": "A newsletter has \\(120\\) readers in week \\(1\\), and readership doubles each week. Model week \\(n\\), then find the total reader-count entries recorded over the first \\(6\\) weeks.",
+    "setup": "Weekly readership entries form a geometric sequence with \\(a_1=120\\) and \\(r=2\\).",
+    "steps": [
+      "The week \\(n\\) model is \\(a_n=120\\cdot 2^{n-1}\\).",
+      "The first \\(6\\) weeks form a finite geometric sum with \\(n=6\\).",
+      "Compute \\(S_6=120\\frac{1-2^6}{1-2}=120(63)=7560\\)."
+    ],
+    "answer": "\\(a_n=120\\cdot 2^{n-1}\\), and the first \\(6\\) entries sum to \\(7560\\).",
+    "check": "The entries are \\(120,240,480,960,1920,3840\\), whose sum is \\(7560\\)."
+  },
+  {
+    "id": "ex:binomial-coefficient-sequence",
+    "problem": "Read the coefficients of \\((x+y)^4\\) as a finite sequence.",
+    "setup": "The binomial coefficients are \\(\\binom{4}{k}\\) for \\(k=0,1,2,3,4\\).",
+    "steps": [
+      "List the coefficients \\(\\binom{4}{0},\\binom{4}{1},\\binom{4}{2},\\binom{4}{3},\\binom{4}{4}\\).",
+      "Evaluate them as \\(1,4,6,4,1\\).",
+      "Interpret the full expansion as \\(\\sum_{k=0}^{4}\\binom{4}{k}x^{4-k}y^k\\)."
+    ],
+    "answer": "The coefficient sequence is \\(1,4,6,4,1\\).",
+    "check": "The bounds \\(k=0\\) through \\(4\\) give five terms, matching degree \\(4\\) plus one."
   }
 ]

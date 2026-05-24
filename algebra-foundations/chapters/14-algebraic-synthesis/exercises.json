@@ -1,30 +1,110 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:algebraic-synthesis-concept",
+      "type": "routing",
+      "anchor": "exr:synthesis-answer-type",
       "difficulty": "routine",
-      "originality_signature": "algebraic-synthesis-concept-original",
-      "solution_anchor": "sol:algebraic-synthesis-concept"
+      "prompt": "For each prompt, name the requested answer type before solving: simplify (x^2 - 4)/(x - 2); solve (x^2 - 4)/(x - 2) = 0; graph y = 2^x - 3.",
+      "originality_signature": "synthesis-answer-type-original",
+      "solution_anchor": "sol:synthesis-answer-type"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:algebraic-synthesis-synthesis",
+      "type": "cumulative-rational",
+      "anchor": "exr:synthesis-rational-equation",
       "difficulty": "medium",
-      "originality_signature": "algebraic-synthesis-synthesis-original",
-      "solution_anchor": "sol:algebraic-synthesis-synthesis"
+      "prompt": "Solve (x^2 - 1)/(x - 1) = 4, recording the original restriction and checking the solution.",
+      "originality_signature": "synthesis-rational-equation-original",
+      "solution_anchor": "sol:synthesis-rational-equation"
+    },
+    {
+      "type": "inequality-synthesis",
+      "anchor": "exr:synthesis-rational-inequality",
+      "difficulty": "medium",
+      "prompt": "Solve (x + 1)/(x - 4) < 0 and explain why solving the numerator alone is not enough.",
+      "originality_signature": "synthesis-rational-inequality-original",
+      "solution_anchor": "sol:synthesis-rational-inequality"
+    },
+    {
+      "type": "model-selection",
+      "anchor": "exr:synthesis-model-choice",
+      "difficulty": "medium",
+      "prompt": "A table gives t = 0,1,2,3 and A = 40,52,67.6,87.88. Choose a linear or exponential model and verify it.",
+      "originality_signature": "synthesis-model-choice-original",
+      "solution_anchor": "sol:synthesis-model-choice"
+    },
+    {
+      "type": "log-radical-equation",
+      "anchor": "exr:synthesis-log-radical",
+      "difficulty": "challenge",
+      "prompt": "Solve log_3(sqrt(x + 2)) = 1, stating all domain checks.",
+      "originality_signature": "synthesis-log-radical-original",
+      "solution_anchor": "sol:synthesis-log-radical"
+    },
+    {
+      "type": "system-sequence",
+      "anchor": "exr:synthesis-system-sequence",
+      "difficulty": "medium",
+      "prompt": "A geometric sequence has a_2 = 12 and a_5 = 96. Find a formula for a_n.",
+      "originality_signature": "synthesis-system-sequence-original",
+      "solution_anchor": "sol:synthesis-system-sequence"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:synthesis-invariant-justify",
+      "difficulty": "challenge",
+      "prompt": "Explain why clearing denominators, squaring, and condensing logarithms all require final checks in the original problem.",
+      "originality_signature": "synthesis-invariant-justify-original",
+      "solution_anchor": "sol:synthesis-invariant-justify"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:synthesis-error-repair",
+      "difficulty": "medium",
+      "prompt": "A student solves sqrt(x + 5) = x - 1 by squaring and keeps x = 4 and x = -1. Diagnose and repair the solution.",
+      "originality_signature": "synthesis-error-repair-original",
+      "solution_anchor": "sol:synthesis-error-repair"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:algebraic-synthesis-concept",
-      "exercise_anchor": "exr:algebraic-synthesis-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:synthesis-answer-type",
+      "exercise_anchor": "exr:synthesis-answer-type",
+      "solution": "The first prompt asks for an equivalent expression with restriction x != 2; the simplified form is x + 2 with x != 2. The second asks for a solution set; numerator zeros give x = 2 or x = -2, but x = 2 is excluded, so x = -2. The third asks for graph features of a function, including exponential shape and horizontal asymptote y = -3."
     },
     {
-      "anchor": "sol:algebraic-synthesis-synthesis",
-      "exercise_anchor": "exr:algebraic-synthesis-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:synthesis-rational-equation",
+      "exercise_anchor": "exr:synthesis-rational-equation",
+      "solution": "The original restriction is x != 1. On that domain, (x^2 - 1)/(x - 1) = x + 1. Solve x + 1 = 4 to get x = 3. Check in the original equation: (9 - 1)/(3 - 1) = 8/2 = 4, so x = 3 is valid."
+    },
+    {
+      "anchor": "sol:synthesis-rational-inequality",
+      "exercise_anchor": "exr:synthesis-rational-inequality",
+      "solution": "Critical numbers are -1 and 4. The expression is negative on (-1, 4), positive on the other intervals, equals zero at -1, and is undefined at 4. Since the inequality is strict, the solution is (-1, 4). Solving the numerator alone would find only where the expression is zero, not where the quotient is negative."
+    },
+    {
+      "anchor": "sol:synthesis-model-choice",
+      "exercise_anchor": "exr:synthesis-model-choice",
+      "solution": "Differences are 12, 15.6, and 20.28, not constant. Ratios are 52/40 = 1.3, 67.6/52 = 1.3, and 87.88/67.6 = 1.3, so choose A(t)=40(1.3)^t. It reproduces all four listed values."
+    },
+    {
+      "anchor": "sol:synthesis-log-radical",
+      "exercise_anchor": "exr:synthesis-log-radical",
+      "solution": "The square root requires x + 2 >= 0, and the log argument sqrt(x + 2) must be positive, so x > -2. Convert to exponential form: sqrt(x + 2) = 3. Square to get x + 2 = 9, so x = 7. Check: sqrt(9) = 3 and log_3(3) = 1."
+    },
+    {
+      "anchor": "sol:synthesis-system-sequence",
+      "exercise_anchor": "exr:synthesis-system-sequence",
+      "solution": "Use a_n = a_1 r^(n - 1). The conditions give a_1 r = 12 and a_1 r^4 = 96. Dividing gives r^3 = 8, so r = 2. Then a_1 = 6. The formula is a_n = 6*2^(n - 1), which gives a_2 = 12 and a_5 = 96."
+    },
+    {
+      "anchor": "sol:synthesis-invariant-justify",
+      "exercise_anchor": "exr:synthesis-invariant-justify",
+      "solution": "Clearing denominators can hide values where the original denominator was zero. Squaring can make opposite signs look equal. Condensing logarithms can hide separate positive-argument requirements. Each move can change the candidate set, so the final answer must be checked in the original problem."
+    },
+    {
+      "anchor": "sol:synthesis-error-repair",
+      "exercise_anchor": "exr:synthesis-error-repair",
+      "solution": "Squaring gives candidates x = 4 and x = -1, but both must be checked in the original equation. x = 4 works because sqrt(9) = 3 and 4 - 1 = 3. x = -1 fails because sqrt(4) = 2 but -1 - 1 = -2. The repaired solution is x = 4 only."
     }
   ]
 }

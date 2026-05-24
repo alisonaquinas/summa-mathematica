@@ -1,14 +1,70 @@
 [
   {
-    "id": "ex:algebraic-synthesis-check",
-    "problem": "Check a constructed algebraic-synthesis response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:same-form-different-object",
+    "problem": "Simplify \\((x^2-9)/(x^2-3x)\\), then solve \\((x^2-9)/(x^2-3x)=0\\).",
+    "setup": "The first task asks for an equivalent expression on its domain; the second asks for a solution set.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Factor the original denominator \\(x^2-3x=x(x-3)\\), so \\(x \\ne 0\\) and \\(x \\ne 3\\).",
+      "Factor the numerator: \\(x^2-9=(x-3)(x+3)\\).",
+      "For simplification, cancel the common factor to get \\((x+3)/x\\) while keeping \\(x \\ne 0,3\\).",
+      "For the equation, set the original numerator equal to zero and keep the original restrictions.",
+      "The numerator gives \\(x=3\\) or \\(x=-3\\), but \\(x=3\\) is excluded by the original denominator."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The simplified expression is \\((x+3)/x\\), with \\(x \\ne 0,3\\). The equation solution is \\(x=-3\\).",
+    "check": "At \\(x=-3\\), the original fraction has numerator \\(0\\) and nonzero denominator; at \\(x=3\\), the original fraction is undefined."
+  },
+  {
+    "id": "ex:inequality-routing-with-restrictions",
+    "problem": "Solve \\((x-1)(x+2)/(x-3) \\ge 0\\).",
+    "setup": "This is an inequality with a rational expression, so zeros and undefined points split the number line.",
+    "steps": [
+      "The critical numbers are \\(-2\\) and \\(1\\) from numerator zeros and \\(3\\) from the denominator.",
+      "Test intervals \\((-\\infty,-2)\\), \\((-2,1)\\), \\((1,3)\\), and \\((3,\\infty)\\).",
+      "The signs are negative, positive, negative, and positive respectively.",
+      "Include \\(-2\\) and \\(1\\) because they make the numerator zero and the denominator nonzero.",
+      "Exclude \\(3\\) because it makes the original denominator zero."
+    ],
+    "answer": "The solution set is \\([-2,1]\\cup(3,\\infty)\\).",
+    "check": "Testing \\(x=0\\) gives \\(2/(-3)<0\\), so the interval \\((-2,1)\\) would be wrong if signs were not computed from the original expression; testing \\(x=4\\) gives a positive value."
+  },
+  {
+    "id": "ex:choose-linear-or-exponential-model",
+    "problem": "A table gives \\(t=0,1,2\\) and \\(A=100,115,132.25\\). Choose a simple model type and write the model.",
+    "setup": "Model choice depends on how outputs change over equal input steps.",
+    "steps": [
+      "Compute differences: \\(115-100=15\\) and \\(132.25-115=17.25\\), not constant.",
+      "Compute ratios: \\(115/100=1.15\\) and \\(132.25/115=1.15\\), constant.",
+      "Choose an exponential model \\(A(t)=A_0b^t\\).",
+      "Use \\(A_0=100\\) and \\(b=1.15\\)."
+    ],
+    "answer": "\\(A(t)=100(1.15)^t\\), meaning \\(15\\%\\) growth per time step.",
+    "check": "The model gives \\(A(0)=100\\), \\(A(1)=115\\), and \\(A(2)=132.25\\)."
+  },
+  {
+    "id": "ex:log-radical-routing",
+    "problem": "Solve \\(\\log_2(\\sqrt{x+7})=2\\).",
+    "setup": "The logarithm requires \\(\\sqrt{x+7}>0\\), and the square root requires \\(x+7 \\ge 0\\).",
+    "steps": [
+      "Convert the logarithmic equation to exponential form: \\(\\sqrt{x+7}=2^2\\).",
+      "Square both sides to get \\(x+7=16\\).",
+      "Solve \\(x=9\\).",
+      "Check the original argument and equation."
+    ],
+    "answer": "\\(x=9\\).",
+    "check": "\\(\\sqrt{9+7}=4>0\\), and \\(\\log_2(4)=2\\)."
+  },
+  {
+    "id": "ex:sequence-system-routing",
+    "problem": "An arithmetic sequence has \\(a_4=17\\) and \\(a_9=42\\). Find an explicit formula for \\(a_n\\).",
+    "setup": "Use \\(a_n=a_1+(n-1)d\\), then solve the two conditions as a system for \\(a_1\\) and \\(d\\).",
+    "steps": [
+      "From \\(a_4=17\\), write \\(a_1+3d=17\\).",
+      "From \\(a_9=42\\), write \\(a_1+8d=42\\).",
+      "Subtract the first equation from the second to get \\(5d=25\\), so \\(d=5\\).",
+      "Substitute into \\(a_1+3d=17\\) to get \\(a_1=2\\).",
+      "Write \\(a_n=2+5(n-1)\\), or \\(a_n=5n-3\\)."
+    ],
+    "answer": "\\(a_n=5n-3\\).",
+    "check": "\\(a_4=20-3=17\\) and \\(a_9=45-3=42\\)."
   }
 ]

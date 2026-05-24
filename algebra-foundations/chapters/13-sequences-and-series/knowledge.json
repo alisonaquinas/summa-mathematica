@@ -3,17 +3,92 @@
   "definitions": [
     {
       "id": "def:algebra-foundations-sequences-and-series",
-      "term": "Sequences And Series"
+      "deps": []
+    },
+    {
+      "id": "def:sequence",
+      "deps": [
+        "def:algebra-foundations-sequences-and-series"
+      ]
+    },
+    {
+      "id": "def:series",
+      "deps": [
+        "def:sequence"
+      ]
+    },
+    {
+      "id": "def:sigma-notation",
+      "deps": [
+        "def:series"
+      ]
+    },
+    {
+      "id": "def:arithmetic-sequence",
+      "deps": [
+        "def:sequence"
+      ]
+    },
+    {
+      "id": "def:geometric-sequence",
+      "deps": [
+        "def:sequence"
+      ]
     }
   ],
   "theorems": [
     {
-      "id": "thm:algebra-foundations-sequences-and-series-test",
-      "term": "Sequences And Series Test"
+      "id": "thm:arithmetic-explicit-recursive-conversion",
+      "deps": [
+        "def:arithmetic-sequence"
+      ]
+    },
+    {
+      "id": "thm:geometric-explicit-recursive-conversion",
+      "deps": [
+        "def:geometric-sequence"
+      ]
+    },
+    {
+      "id": "thm:arithmetic-finite-sum",
+      "deps": [
+        "def:arithmetic-sequence",
+        "def:sigma-notation"
+      ]
+    },
+    {
+      "id": "thm:finite-geometric-sum",
+      "deps": [
+        "def:geometric-sequence",
+        "def:sigma-notation"
+      ]
+    },
+    {
+      "id": "prop:binomial-sequence-bridge",
+      "deps": [
+        "def:sequence"
+      ]
+    },
+    {
+      "id": "thm:sequences-and-series-verification-test",
+      "deps": [
+        "thm:arithmetic-finite-sum",
+        "thm:finite-geometric-sum"
+      ]
     }
   ],
   "exports": [
     "def:algebra-foundations-sequences-and-series",
-    "thm:algebra-foundations-sequences-and-series-test"
+    "def:sequence",
+    "def:series",
+    "def:sigma-notation",
+    "def:arithmetic-sequence",
+    "def:geometric-sequence",
+    "thm:arithmetic-explicit-recursive-conversion",
+    "thm:geometric-explicit-recursive-conversion",
+    "thm:arithmetic-finite-sum",
+    "thm:finite-geometric-sum",
+    "prop:binomial-sequence-bridge",
+    "thm:sequences-and-series-verification-test"
   ]
 }

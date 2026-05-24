@@ -1,30 +1,136 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:sequences-and-series-concept",
+      "type": "routine-arithmetic-term",
+      "anchor": "exr:sequences-arithmetic-term",
       "difficulty": "routine",
-      "originality_signature": "sequences-and-series-concept-original",
-      "solution_anchor": "sol:sequences-and-series-concept"
+      "prompt": "For the sequence 9, 6, 3, 0, ..., find the common difference, write an explicit rule for n >= 1, and compute a_12.",
+      "originality_signature": "sequences-arithmetic-term-original",
+      "solution_anchor": "sol:sequences-arithmetic-term"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:sequences-and-series-synthesis",
+      "type": "routine-geometric-term",
+      "anchor": "exr:sequences-geometric-term",
+      "difficulty": "routine",
+      "prompt": "For the sequence 5, 15, 45, 135, ..., find the common ratio, write an explicit rule for n >= 1, and compute a_7.",
+      "originality_signature": "sequences-geometric-term-original",
+      "solution_anchor": "sol:sequences-geometric-term"
+    },
+    {
+      "type": "recursive-explicit-conversion",
+      "anchor": "exr:sequences-recursive-explicit",
+      "difficulty": "routine",
+      "prompt": "Convert a_1 = -4 and a_n = a_{n-1} + 6 for n >= 2 into an explicit arithmetic rule.",
+      "originality_signature": "sequences-recursive-explicit-original",
+      "solution_anchor": "sol:sequences-recursive-explicit"
+    },
+    {
+      "type": "sigma-expansion",
+      "anchor": "exr:sequences-sigma-bounds",
+      "difficulty": "routine",
+      "prompt": "Expand and evaluate sum_{k=3}^{7} (2k + 1). State how many terms are included.",
+      "originality_signature": "sequences-sigma-bounds-original",
+      "solution_anchor": "sol:sequences-sigma-bounds"
+    },
+    {
+      "type": "finite-arithmetic-sum",
+      "anchor": "exr:sequences-arithmetic-sum",
       "difficulty": "medium",
-      "originality_signature": "sequences-and-series-synthesis-original",
-      "solution_anchor": "sol:sequences-and-series-synthesis"
+      "prompt": "Find the sum of the first 30 terms of the arithmetic sequence with a_1 = 4 and d = 5. Include a formula check.",
+      "originality_signature": "sequences-arithmetic-sum-original",
+      "solution_anchor": "sol:sequences-arithmetic-sum"
+    },
+    {
+      "type": "finite-geometric-sum",
+      "anchor": "exr:sequences-geometric-sum",
+      "difficulty": "medium",
+      "prompt": "Find the sum of the first 8 terms of the geometric sequence with a_1 = 2 and r = 3.",
+      "originality_signature": "sequences-geometric-sum-original",
+      "solution_anchor": "sol:sequences-geometric-sum"
+    },
+    {
+      "type": "concept-interpretation",
+      "anchor": "exr:sequences-an-vs-sn",
+      "difficulty": "medium",
+      "prompt": "Explain the difference between a_10 and S_10 for a sequence. Give one sentence about why confusing them changes the problem.",
+      "originality_signature": "sequences-an-vs-sn-original",
+      "solution_anchor": "sol:sequences-an-vs-sn"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:sequences-geometric-sum-derive",
+      "difficulty": "challenge",
+      "prompt": "Derive the finite geometric sum formula by subtracting rS_n from S_n for r != 1.",
+      "originality_signature": "sequences-geometric-sum-derive-original",
+      "solution_anchor": "sol:sequences-geometric-sum-derive"
+    },
+    {
+      "type": "modeling",
+      "anchor": "exr:sequences-modeling-savings",
+      "difficulty": "medium",
+      "prompt": "A student saves 40 dollars in week 1 and saves 7 more dollars each week than in the previous week. Model week n and find the total saved over 10 weeks.",
+      "originality_signature": "sequences-modeling-savings-original",
+      "solution_anchor": "sol:sequences-modeling-savings"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:sequences-index-error",
+      "difficulty": "medium",
+      "prompt": "A student says the sequence 8, 13, 18, ... has rule a_n = 8 + 5n. Diagnose the indexing error and give the corrected rule for n >= 1.",
+      "originality_signature": "sequences-index-error-original",
+      "solution_anchor": "sol:sequences-index-error"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:sequences-and-series-concept",
-      "exercise_anchor": "exr:sequences-and-series-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:sequences-arithmetic-term",
+      "exercise_anchor": "exr:sequences-arithmetic-term",
+      "solution": "The common difference is d = 6 - 9 = -3. With a_1 = 9, the explicit rule is a_n = 9 + (n - 1)(-3). Then a_12 = 9 - 33 = -24. Check: each step subtracts 3."
     },
     {
-      "anchor": "sol:sequences-and-series-synthesis",
-      "exercise_anchor": "exr:sequences-and-series-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:sequences-geometric-term",
+      "exercise_anchor": "exr:sequences-geometric-term",
+      "solution": "The common ratio is r = 15/5 = 3. With a_1 = 5, the rule is a_n = 5 * 3^(n - 1). Then a_7 = 5 * 3^6 = 3645."
+    },
+    {
+      "anchor": "sol:sequences-recursive-explicit",
+      "exercise_anchor": "exr:sequences-recursive-explicit",
+      "solution": "The recurrence adds 6 each step, so d = 6. The explicit rule is a_n = -4 + 6(n - 1), equivalently a_n = 6n - 10 for n >= 1."
+    },
+    {
+      "anchor": "sol:sequences-sigma-bounds",
+      "exercise_anchor": "exr:sequences-sigma-bounds",
+      "solution": "Use k = 3, 4, 5, 6, 7. The sum is 7 + 9 + 11 + 13 + 15 = 55. The number of terms is 7 - 3 + 1 = 5."
+    },
+    {
+      "anchor": "sol:sequences-arithmetic-sum",
+      "exercise_anchor": "exr:sequences-arithmetic-sum",
+      "solution": "First find a_30 = 4 + 29(5) = 149. Then S_30 = (30/2)(4 + 149) = 15 * 153 = 2295. Formula check: the average of first and last terms is 76.5, and 30 * 76.5 = 2295."
+    },
+    {
+      "anchor": "sol:sequences-geometric-sum",
+      "exercise_anchor": "exr:sequences-geometric-sum",
+      "solution": "Use S_n = a_1(1 - r^n)/(1 - r) with a_1 = 2, r = 3, and n = 8. Then S_8 = 2(1 - 3^8)/(1 - 3) = 2(1 - 6561)/(-2) = 6560."
+    },
+    {
+      "anchor": "sol:sequences-an-vs-sn",
+      "exercise_anchor": "exr:sequences-an-vs-sn",
+      "solution": "a_10 is the tenth term only. S_10 is the sum of the first ten terms. Confusing them changes a term-finding problem into an accumulation problem."
+    },
+    {
+      "anchor": "sol:sequences-geometric-sum-derive",
+      "exercise_anchor": "exr:sequences-geometric-sum-derive",
+      "solution": "Let S_n = a_1 + a_1r + ... + a_1r^(n - 1). Then rS_n = a_1r + a_1r^2 + ... + a_1r^n. Subtracting gives S_n - rS_n = a_1 - a_1r^n, so S_n(1 - r) = a_1(1 - r^n). Since r != 1, S_n = a_1(1 - r^n)/(1 - r)."
+    },
+    {
+      "anchor": "sol:sequences-modeling-savings",
+      "exercise_anchor": "exr:sequences-modeling-savings",
+      "solution": "Weekly savings form an arithmetic sequence with a_1 = 40 and d = 7. The model is a_n = 40 + 7(n - 1). The tenth term is a_10 = 103, so S_10 = (10/2)(40 + 103) = 715 dollars."
+    },
+    {
+      "anchor": "sol:sequences-index-error",
+      "exercise_anchor": "exr:sequences-index-error",
+      "solution": "The student's rule gives a_1 = 13, not 8, because it adds one extra difference at the first term. For indexing from n = 1, the corrected rule is a_n = 8 + 5(n - 1), or a_n = 5n + 3."
     }
   ]
 }

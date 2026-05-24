@@ -60,12 +60,15 @@ topics:
   - 03-inequalities-and-intervals#thm:algebra-foundations-inequalities-and-intervals-test
 - id: topic-functions-and-graphs
   source: algebra-foundations-repo-derived
-  source_note: Repo-derived source records the teaching intent for Functions And Graphs.
+  source_note: Repo-derived source records the teaching intent for relations versus functions, function notation, domain and range, graph behavior, transformations, composition, and inverse-function status. Chapter 04 now supplies original examples, graph-reading endpoint conventions, and exercise families for these targets.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
   - 04-functions-and-graphs#def:algebra-foundations-functions-and-graphs
+  - 04-functions-and-graphs#def:algebra-foundations-function
+  - 04-functions-and-graphs#def:algebra-foundations-domain-range
+  - 04-functions-and-graphs#def:algebra-foundations-transformations-composition
   - 04-functions-and-graphs#thm:algebra-foundations-functions-and-graphs-test
 - id: topic-linear-models
   source: algebra-foundations-repo-derived

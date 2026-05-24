@@ -3,17 +3,39 @@
   "definitions": [
     {
       "id": "def:algebra-foundations-functions-and-graphs",
-      "term": "Functions And Graphs"
+      "deps": [
+        "def:algebra-foundations-function",
+        "def:algebra-foundations-domain-range",
+        "def:algebra-foundations-transformations-composition"
+      ]
+    },
+    {
+      "id": "def:algebra-foundations-function",
+      "deps": []
+    },
+    {
+      "id": "def:algebra-foundations-domain-range",
+      "deps": []
+    },
+    {
+      "id": "def:algebra-foundations-transformations-composition",
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:algebra-foundations-functions-and-graphs-test",
-      "term": "Functions And Graphs Test"
+      "deps": [
+        "def:algebra-foundations-function",
+        "def:algebra-foundations-domain-range"
+      ]
     }
   ],
   "exports": [
     "def:algebra-foundations-functions-and-graphs",
+    "def:algebra-foundations-function",
+    "def:algebra-foundations-domain-range",
+    "def:algebra-foundations-transformations-composition",
     "thm:algebra-foundations-functions-and-graphs-test"
   ]
 }

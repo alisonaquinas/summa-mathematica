@@ -2,10 +2,20 @@
 title: Functions And Graphs
 status: tested
 sources:
-  - algebra-foundations-repo-derived §4
-kg_deps: []
+  - algebra-foundations-repo-derived section 4
+kg_deps:
+  def:algebra-foundations-functions-and-graphs:
+    - def:algebra-foundations-function
+    - def:algebra-foundations-domain-range
+    - def:algebra-foundations-transformations-composition
+  thm:algebra-foundations-functions-and-graphs-test:
+    - def:algebra-foundations-function
+    - def:algebra-foundations-domain-range
 exports:
   - def:algebra-foundations-functions-and-graphs
+  - def:algebra-foundations-function
+  - def:algebra-foundations-domain-range
+  - def:algebra-foundations-transformations-composition
   - thm:algebra-foundations-functions-and-graphs-test
 ---
 
@@ -13,101 +23,223 @@ exports:
 
 ## Question
 
-How should a learner use functions and graphs in Algebra Foundations without relying on
-memorized patterns?
+How should a learner decide what a function says, what its graph permits, and
+which algebraic changes preserve the same input-output rule?
 
 ## Learning Targets
 
-- Identify the mathematical object controlled by functions and graphs.
-- State the operation or method that is allowed in this chapter.
-- Check a proposed answer against the original condition, not against memory.
-- Explain one common failure mode and how to avoid it.
+- Distinguish a relation from a function.
+- Use function notation to evaluate, compare, and translate statements.
+- Read domain, range, intercepts, intervals of increase or decrease, and
+  endpoint inclusion from equations, tables, contexts, and graphs.
+- Predict the effect of shifts, reflections, and stretches on a graph.
+- Compose functions where the output of the first lies in the domain of the
+  second.
+- Recognize when an inverse relation is a function.
 
 ## Prerequisites
 
-This chapter assumes the earlier book prerequisites and the preceding chapters
-in this volume. The immediate dependency is conceptual: the learner must know
-what counts as a valid object before applying a method to it.
+This chapter uses signed numbers, interval notation, equations, and inequalities
+from the first three chapters. It also uses the habit of checking an answer
+against the original condition rather than against a memorized pattern.
 
 ## Objections
 
-One objection says that functions and graphs is mainly a list of techniques, so a
-definition-first treatment slows the learner down. Another objection says that
-worked examples are enough because the student can imitate the visible steps.
+One objection says that a graph is only a picture, so algebra should be enough.
+Another objection says that function notation is decorative: \(f(3)\) merely
+means "plug in \(3\)," and no further structure is involved.
 
 ## On The Contrary
 
-A procedure is reliable only when the object, allowed move, and verification
-test are all visible.
+A function is a rule with a domain. A graph is evidence about that rule. If the
+domain, output, or endpoint convention changes, the mathematical claim changes.
 
 ## Main Answer
 
 > [!def] Functions And Graphs Anchor {#def:algebra-foundations-functions-and-graphs}
-> Algebra Foundations studies expressions, equations, and functions built from numbers and symbols. This chapter places functions and graphs
-> inside that setting and identifies what can be changed, compared, estimated,
-> or proved without changing the claim being made.
+> In Algebra Foundations, functions and graphs connect four representations of
+> the same input-output relation: a verbal rule, a table, an equation, and a
+> graph. A correct solution keeps the chosen domain, output values, and endpoint
+> conventions fixed while moving between those representations.
 
-The useful habit is to separate four pieces.
+The useful habit is to separate five questions before calculating.
 
-| Piece | What to ask in this chapter |
-|-------|-----------------------------|
-| Object | Which object in the chapter is actually under discussion? |
-| Allowed move | How may we rewrite while preserving value, solution set, or stated relation? |
-| Invariant | What stays true while the representation changes? |
-| Test | How do we substitute or compare both sides against the original condition? |
+| Piece | What to ask |
+|-------|-------------|
+| Input set | Which \(x\)-values are allowed by the formula, table, graph, or context? |
+| Output rule | Does each allowed input have exactly one output? |
+| Representation | Is the information given as words, a table, an equation, or a graph? |
+| Behavior | Where are values positive, negative, increasing, decreasing, or constant? |
+| Check | Does the final statement still use the original domain and endpoints? |
 
-For functions and graphs, the learner should first name the object and then choose the
-method. This order matters because the same visible symbol can have different
-roles in different contexts: it may be data, a variable, a function, a map, a
-space, a graph, an operator, or a statement. The method is justified only after
-that role is fixed.
+> [!def] Function, Domain, And Range {#def:algebra-foundations-function}
+> A relation assigns possible outputs to inputs. A function is a relation in
+> which each input in the domain has exactly one output. The domain is the set
+> of allowed inputs. The range is the set of outputs actually produced from that
+> domain.
 
-### Working Method
+The words "exactly one output" govern all representations.
 
-1. Restate the task in the vocabulary of Algebra Foundations.
-2. Identify the object and the condition it must satisfy.
-3. Apply the chapter method: rewrite while preserving value, solution set, or stated relation.
-4. Record the invariant or hypothesis that makes the move legitimate.
-5. Check the result: substitute or compare both sides against the original condition.
+| Representation | Function test |
+|----------------|---------------|
+| Table | No input appears with two different outputs. |
+| Equation | Each allowed \(x\) determines one \(y\). |
+| Graph | Every vertical line meets the graph at most once. |
+| Context | One stated input gives one stated result in the modeled situation. |
 
-> [!example] Original worked check {#ex:functions-and-graphs-check}
-> **Problem.** Use functions and graphs in a small constructed case.
-> **Setup.** For 2x + 5 = 17, subtract 5, divide by 2, and check x = 6 in the original equation.
+For a table
+
+| \(x\) | -2 | -1 | 0 | 1 | 2 |
+|------|----|----|---|---|---|
+| \(f(x)\) | 6 | 3 | 2 | 3 | 6 |
+
+the domain is \(\{-2,-1,0,1,2\}\) and the range is \(\{2,3,6\}\). Repeated
+outputs do not violate the function rule; repeated inputs with conflicting
+outputs do.
+
+> [!def] Domain And Range From A Graph {#def:algebra-foundations-domain-range}
+> When a graph is given, the domain is read from left to right along the
+> \(x\)-axis, and the range is read from bottom to top along the \(y\)-axis.
+> A filled endpoint is included. An open endpoint is excluded.
+
+Suppose a graph begins with an open point at \((-3,2)\), descends to a filled
+point at \((1,-4)\), and then rises to a filled point at \((5,0)\), with no
+breaks between the drawn pieces. The domain is \((-3,5]\). The range is
+\([-4,2)\). The value \(x=-3\) is excluded because the endpoint is open, but
+\(y=-4\) is included because the lowest point is filled.
+
+Function notation records both the rule and the input. If \(f(x)=2x^2-3x\),
+then
+\[
+f(-1)=2(-1)^2-3(-1)=5.
+\]
+The expression \(f(a+h)\) is not found by changing only the final \(x\). It is
+found by substituting the whole input:
+\[
+f(a+h)=2(a+h)^2-3(a+h).
+\]
+
+Graph behavior is read over intervals of inputs. For example, a graph can be
+negative on \((-2,1)\), increasing on \([0,4]\), and constant on \([4,7]\).
+These statements concern whole intervals, not single points.
+
+> [!def] Transformations, Composition, And Inverses {#def:algebra-foundations-transformations-composition}
+> If \(g(x)=a f(x-h)+k\), then \(h\) shifts the graph horizontally, \(k\)
+> shifts it vertically, \(a\) stretches, compresses, or reflects the outputs,
+> and the domain must shift with the inputs. The composition \(g\circ f\) is
+> defined at \(x\) only when \(x\) is in the domain of \(f\) and \(f(x)\) is in
+> the domain of \(g\). An inverse relation reverses inputs and outputs; it is an
+> inverse function only when the original function has no two different inputs
+> with the same output.
+
+Transformations change graphs in predictable ways.
+
+| New rule | Effect on graph of \(f\) |
+|----------|--------------------------|
+| \(f(x)+3\) | shift up 3 |
+| \(f(x-4)\) | shift right 4 |
+| \(-f(x)\) | reflect across the \(x\)-axis |
+| \(f(-x)\) | reflect across the \(y\)-axis |
+| \(2f(x)\) | double every output |
+
+Composition is order-sensitive. If \(f(x)=x^2+1\) and \(g(x)=3x-2\), then
+\[
+(g\circ f)(x)=g(f(x))=3(x^2+1)-2=3x^2+1,
+\]
+while
+\[
+(f\circ g)(x)=f(g(x))=(3x-2)^2+1.
+\]
+The two rules usually differ.
+
+> [!example] Reading a function from mixed data {#ex:function-table-domain-range}
+> **Problem.** A rule is given by the table below. Decide whether it is a
+> function, then state the domain and range.
+>
+> | input | -1 | 0 | 2 | 2 | 4 |
+> |------:|---:|--:|--:|--:|--:|
+> | output | 5 | 1 | 7 | 9 | 3 |
+>
+> **Setup.** A table represents a function only if no input has two different
+> outputs.
 > **Steps.**
-> 1. Name the object.
-> 2. State the allowed move.
-> 3. Carry out the move without dropping hypotheses.
-> 4. Check the result against the original condition.
-> **Answer.** The response is acceptable only when the object, move, invariant,
-> and check are all explicit.
-> **Check.** The verification uses the chapter condition rather than copied
-> wording from a source.
+> 1. Compare repeated inputs before listing sets.
+> 2. Notice that input \(2\) appears twice.
+> 3. Compare its outputs: \(7\) and \(9\).
+> 4. Since one input has two outputs, reject function status.
+> **Answer.** The relation is not a function. It has no function domain or
+> range as a function, though its relation inputs are \(\{-1,0,2,4\}\).
+> **Check.** The failure comes from one input with two outputs, not from
+> repeated output values.
+
+> [!example] Translating notation and transformations {#ex:function-notation-transform}
+> **Problem.** Let \(f(x)=x^2-4x\). Find \(f(3)\), \(f(t+1)\), and describe
+> the graph of \(h(x)=-f(x-2)+5\) relative to the graph of \(f\).
+> **Setup.** Substitute the entire input expression. For \(h\), read operations
+> from inside to outside.
+> **Steps.**
+> 1. Compute \(f(3)=3^2-4\cdot3=-3\).
+> 2. Compute \(f(t+1)=(t+1)^2-4(t+1)=t^2-2t-3\).
+> 3. The input \(x-2\) shifts the graph right 2.
+> 4. The negative sign reflects outputs across the \(x\)-axis.
+> 5. The \(+5\) shifts the reflected graph up 5.
+> **Answer.** \(f(3)=-3\), \(f(t+1)=t^2-2t-3\), and \(h\) is the graph of
+> \(f\) shifted right 2, reflected across the \(x\)-axis, and shifted up 5.
+> **Check.** Each use of \(f\) replaces every occurrence of \(x\) by the same
+> input expression.
+
+> [!example] Composition and inverse status {#ex:composition-inverse-status}
+> **Problem.** Let \(p(x)=2x-1\) on \([0,4]\) and \(q(x)=\sqrt{x}\) on
+> \([0,\infty)\). Find the domain of \(q\circ p\), compute \((q\circ p)(3)\),
+> and decide whether \(p\) has an inverse function on its stated domain.
+> **Setup.** The composition \(q(p(x))\) requires both \(x\in[0,4]\) and
+> \(p(x)\ge 0\).
+> **Steps.**
+> 1. Solve \(2x-1\ge0\), giving \(x\ge 1/2\).
+> 2. Intersect with the domain of \(p\): \([0,4]\cap[1/2,\infty)=[1/2,4]\).
+> 3. Compute \((q\circ p)(3)=q(5)=\sqrt{5}\).
+> 4. Since \(p(x)=2x-1\) is strictly increasing on \([0,4]\), it passes the horizontal-line test on that interval.
+> **Answer.** The domain of \(q\circ p\) is \([1/2,4]\), \((q\circ p)(3)=\sqrt{5}\), and \(p\) has an inverse function on \([0,4]\).
+> **Check.** The domain was not copied from \(p\) or \(q\) alone; it was found
+> by requiring the output of \(p\) to be an allowed input of \(q\).
 
 > [!thm] Functions And Graphs Test {#thm:algebra-foundations-functions-and-graphs-test}
-> A solution using functions and graphs is complete when it states the object, names
-> the allowed move, preserves the relevant invariant, and verifies the result
-> by the chapter test.
+> A solution about functions and graphs is complete when it identifies the
+> domain, verifies function status, translates notation without changing the
+> input rule, preserves endpoint inclusion, and checks any transformation,
+> composition, or inverse claim against the original representation.
 > [!proof]
-> Naming the object fixes the type of claim. Naming the move gives the rule
-> being used. Preserving the invariant prevents a disguised change of problem.
-> The final check shows that the proposed answer satisfies the original
-> condition and not merely a similar-looking exercise.
+> Function status is a condition on inputs and outputs. Domain and range are
+> conditions on the allowed coordinates. Function notation is substitution into
+> the entire input place. Transformations, compositions, and inverse claims all
+> alter or reverse representations, so each must be checked against the original
+> domain and graph behavior. These checks are exactly what prevent a similar
+> looking statement from replacing the one given.
 
-## Common Failure Mode
+## Common Failure Modes
 
-The most common failure here is changing the solution set while simplifying notation. The repair is to write the
-object and the test before doing any calculation, proof step, or algorithmic
-transformation.
+- Treating a repeated output as a violation of function status.
+- Reading an open endpoint as included.
+- Writing \(f(a+h)=f(a)+f(h)\) without a rule that justifies it.
+- Shifting \(f(x-3)\) left instead of right.
+- Giving the domain of \(g\circ f\) without checking whether \(f(x)\) lies in
+  the domain of \(g\).
+- Claiming every function has an inverse function.
 
 ## Practice Directions
 
-- Give one routine example where the chapter method applies directly.
-- Give one near-miss where a hypothesis fails.
-- Explain why the verification test detects the failure.
-- Create a new exercise by changing the object while keeping the same method.
+- Evaluate functions at numbers and expressions.
+- Decide function status from tables and graph descriptions.
+- State domain and range in set or interval notation, including endpoint
+  conventions.
+- Describe transformations before simplifying formulas.
+- Compute both \(g\circ f\) and \(f\circ g\) when both are defined.
+- Test inverse status by checking whether distinct inputs can share one output.
 
 ## Replies
 
-To the first objection: procedures are included, but they are organized by the
-object and invariant they act on. To the second: examples help after the
-definition is stable; without the definition, imitation has no reliable target.
+To the first objection: a graph is not a decoration. It displays the same
+domain, range, and behavior constraints that an equation may hide. To the
+second: function notation is not merely a plug-in signal. It names a rule and
+an input, so the whole input expression must be substituted and the allowed
+domain must remain visible.

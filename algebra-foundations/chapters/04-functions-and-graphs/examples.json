@@ -1,14 +1,42 @@
 [
   {
-    "id": "ex:functions-and-graphs-check",
-    "problem": "Check a constructed functions-and-graphs response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:function-table-domain-range",
+    "problem": "A rule is given by the table below. Decide whether it is a\nfunction, then state the domain and range.\n\n| input | -1 | 0 | 2 | 2 | 4 |\n|------:|---:|--:|--:|--:|--:|\n| output | 5 | 1 | 7 | 9 | 3 |",
+    "setup": "A table represents a function only if no input has two different\noutputs.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Compare repeated inputs before listing sets.",
+      "Notice that input \\(2\\) appears twice.",
+      "Compare its outputs: \\(7\\) and \\(9\\).",
+      "Since one input has two outputs, reject function status."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The relation is not a function. It has no function domain or\nrange as a function, though its relation inputs are \\(\\{-1,0,2,4\\}\\).",
+    "check": "The failure comes from one input with two outputs, not from\nrepeated output values."
+  },
+  {
+    "id": "ex:function-notation-transform",
+    "problem": "Let \\(f(x)=x^2-4x\\). Find \\(f(3)\\), \\(f(t+1)\\), and describe\nthe graph of \\(h(x)=-f(x-2)+5\\) relative to the graph of \\(f\\).",
+    "setup": "Substitute the entire input expression. For \\(h\\), read operations\nfrom inside to outside.",
+    "steps": [
+      "Compute \\(f(3)=3^2-4\\cdot3=-3\\).",
+      "Compute \\(f(t+1)=(t+1)^2-4(t+1)=t^2-2t-3\\).",
+      "The input \\(x-2\\) shifts the graph right 2.",
+      "The negative sign reflects outputs across the \\(x\\)-axis.",
+      "The \\(+5\\) shifts the reflected graph up 5."
+    ],
+    "answer": "\\(f(3)=-3\\), \\(f(t+1)=t^2-2t-3\\), and \\(h\\) is the graph of\n\\(f\\) shifted right 2, reflected across the \\(x\\)-axis, and shifted up 5.",
+    "check": "Each use of \\(f\\) replaces every occurrence of \\(x\\) by the same\ninput expression."
+  },
+  {
+    "id": "ex:composition-inverse-status",
+    "problem": "Let \\(p(x)=2x-1\\) on \\([0,4]\\) and \\(q(x)=\\sqrt{x}\\) on\n\\([0,\\infty)\\). Find the domain of \\(q\\circ p\\), compute \\((q\\circ p)(3)\\),\nand decide whether \\(p\\) has an inverse function on its stated domain.",
+    "setup": "The composition \\(q(p(x))\\) requires both \\(x\\in[0,4]\\) and\n\\(p(x)\\ge 0\\).",
+    "steps": [
+      "Solve \\(2x-1\\ge0\\), giving \\(x\\ge 1/2\\).",
+      "Intersect with the domain of \\(p\\): \\([0,4]\\cap[1/2,\\infty)=[1/2,4]\\).",
+      "Compute \\((q\\circ p)(3)=q(5)=\\sqrt{5}\\).",
+      "Since \\(p(x)=2x-1\\) is strictly increasing on \\([0,4]\\), it passes the horizontal-line test on that interval."
+    ],
+    "answer": "The domain of \\(q\\circ p\\) is \\([1/2,4]\\), \\((q\\circ p)(3)=\\sqrt{5}\\), and \\(p\\) has an inverse function on \\([0,4]\\).",
+    "check": "The domain was not copied from \\(p\\) or \\(q\\) alone; it was found\nby requiring the output of \\(p\\) to be an allowed input of \\(q\\)."
   }
 ]

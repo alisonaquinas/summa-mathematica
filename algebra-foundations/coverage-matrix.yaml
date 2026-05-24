@@ -87,13 +87,23 @@ topics:
   - 05-linear-models#thm:algebra-foundations-linear-models-test
 - id: topic-quadratic-structure
   source: algebra-foundations-repo-derived
-  source_note: Repo-derived source records the teaching intent for Quadratic Structure.
+  source_note: Repo-derived source records the teaching intent for quadratic
+    equations and functions, factoring, square-root solving, completing the
+    square, quadratic formula use and derivation, discriminant case analysis,
+    vertex/intercept graph features, min/max behavior, method choice, root
+    verification, and error diagnosis.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
   - 06-quadratic-structure#def:algebra-foundations-quadratic-structure
-  - 06-quadratic-structure#thm:algebra-foundations-quadratic-structure-test
+  - 06-quadratic-structure#def:quadratic-equation-standard-form
+  - 06-quadratic-structure#def:quadratic-function-forms
+  - 06-quadratic-structure#def:discriminant
+  - 06-quadratic-structure#def:vertex-and-axis
+  - 06-quadratic-structure#thm:zero-product-and-square-root-methods
+  - 06-quadratic-structure#thm:completing-square-quadratic-formula
+  - 06-quadratic-structure#thm:quadratic-graph-test
 - id: topic-polynomials
   source: algebra-foundations-repo-derived
   source_note: Repo-derived source records the teaching intent for Polynomials.

@@ -1,14 +1,68 @@
 [
   {
-    "id": "ex:quadratic-structure-check",
-    "problem": "Check a constructed quadratic-structure response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:quadratic-factoring-check",
+    "problem": "Solve \\(x^2-7x+10=0\\), and check the roots.",
+    "setup": "The equation is already in standard form with\n\\(a=1\\), \\(b=-7\\), and \\(c=10\\).",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Find two numbers whose product is \\(10\\) and whose sum is \\(-7\\): \\(-5\\) and \\(-2\\).",
+      "Factor: \\(x^2-7x+10=(x-5)(x-2)\\).",
+      "Use the zero-product property: \\(x-5=0\\) or \\(x-2=0\\).",
+      "Solve to get \\(x=5\\) or \\(x=2\\)."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The solutions are \\(x=5\\) and \\(x=2\\).",
+    "check": "In the original equation,\n\\(5^2-7(5)+10=25-35+10=0\\) and\n\\(2^2-7(2)+10=4-14+10=0\\)."
+  },
+  {
+    "id": "ex:quadratic-completing-square",
+    "problem": "Solve \\(x^2+6x+5=0\\) by completing the square. Then state the\nvertex of \\(f(x)=x^2+6x+5\\).",
+    "setup": "Move the constant term and add the square of half the linear\ncoefficient.",
+    "steps": [
+      "Rewrite the equation as \\(x^2+6x=-5\\).",
+      "Half of \\(6\\) is \\(3\\), and \\(3^2=9\\). Add \\(9\\) to both sides: \\(x^2+6x+9=4\\).",
+      "Write the left side as a square: \\((x+3)^2=4\\).",
+      "Take square roots: \\(x+3=\\pm2\\).",
+      "Solve: \\(x=-1\\) or \\(x=-5\\)."
+    ],
+    "answer": "The solutions are \\(-1\\) and \\(-5\\). Also\n\\(f(x)=(x+3)^2-4\\), so the vertex is \\((-3,-4)\\).",
+    "check": "Substitution gives\n\\((-1)^2+6(-1)+5=0\\) and \\((-5)^2+6(-5)+5=0\\)."
+  },
+  {
+    "id": "ex:quadratic-formula-discriminant",
+    "problem": "Solve \\(3x^2+4x+5=0\\) over the real numbers, and describe the\ngraph's \\(x\\)-intercepts.",
+    "setup": "Here \\(a=3\\), \\(b=4\\), and \\(c=5\\).",
+    "steps": [
+      "Compute the discriminant: \\(\\Delta=4^2-4(3)(5)=16-60=-44\\).",
+      "Since \\(\\Delta<0\\), the equation has no real roots.",
+      "The quadratic formula would require \\(\\sqrt{-44}\\), which is not real."
+    ],
+    "answer": "There are no real solutions. The graph of\n\\(f(x)=3x^2+4x+5\\) has no \\(x\\)-intercepts.",
+    "check": "Since \\(a>0\\) and the discriminant is negative, the parabola opens\nupward and stays above the \\(x\\)-axis."
+  },
+  {
+    "id": "ex:quadratic-graph-features",
+    "problem": "For \\(g(x)=-2(x-4)^2+18\\), find the vertex, axis of symmetry,\nmaximum value, vertical intercept, and horizontal intercepts.",
+    "setup": "The function is in vertex form \\(a(x-h)^2+k\\).",
+    "steps": [
+      "Read the vertex as \\((4,18)\\).",
+      "The axis of symmetry is \\(x=4\\).",
+      "Since \\(a=-2<0\\), the parabola opens downward, so the maximum value is \\(18\\).",
+      "Find the vertical intercept: \\(g(0)=-2(0-4)^2+18=-32+18=-14\\).",
+      "Find horizontal intercepts by setting \\(g(x)=0\\): \\(-2(x-4)^2+18=0\\), so \\((x-4)^2=9\\).",
+      "Thus \\(x-4=\\pm3\\), so \\(x=1\\) or \\(x=7\\)."
+    ],
+    "answer": "Vertex \\((4,18)\\), axis \\(x=4\\), maximum value \\(18\\),\nvertical intercept \\((0,-14)\\), and horizontal intercepts \\((1,0)\\) and\n\\((7,0)\\).",
+    "check": "The intercepts are symmetric around \\(x=4\\), and\n\\(g(1)=g(7)=0\\)."
+  },
+  {
+    "id": "ex:quadratic-method-choice",
+    "problem": "Choose an efficient method for each equation:\n\\(x^2-12x+36=49\\), \\(2x^2-5x-3=0\\), and \\(5x^2+x+1=0\\).",
+    "setup": "Match the visible structure to the method before solving.",
+    "steps": [
+      "For \\(x^2-12x+36=49\\), recognize \\((x-6)^2=49\\), so use the square-root method.",
+      "For \\(2x^2-5x-3=0\\), factor as \\((2x+1)(x-3)=0\\).",
+      "For \\(5x^2+x+1=0\\), compute \\(\\Delta=1-20=-19\\), so there are no real solutions."
+    ],
+    "answer": "The solutions are \\(x=13\\) or \\(x=-1\\) for the first equation,\n\\(x=-\\frac12\\) or \\(x=3\\) for the second, and no real solutions for the\nthird.",
+    "check": "The chosen methods match visible structure: an isolated square, a\nfactorable product, and a negative discriminant case."
   }
 ]

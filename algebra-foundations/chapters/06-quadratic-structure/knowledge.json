@@ -3,17 +3,66 @@
   "definitions": [
     {
       "id": "def:algebra-foundations-quadratic-structure",
-      "term": "Quadratic Structure"
+      "deps": [
+        "def:algebra-foundations-function"
+      ]
+    },
+    {
+      "id": "def:quadratic-equation-standard-form",
+      "deps": [
+        "def:algebra-foundations-quadratic-structure"
+      ]
+    },
+    {
+      "id": "def:quadratic-function-forms",
+      "deps": [
+        "def:algebra-foundations-quadratic-structure"
+      ]
+    },
+    {
+      "id": "def:discriminant",
+      "deps": [
+        "def:quadratic-equation-standard-form"
+      ]
+    },
+    {
+      "id": "def:vertex-and-axis",
+      "deps": [
+        "def:quadratic-function-forms"
+      ]
     }
   ],
   "theorems": [
     {
-      "id": "thm:algebra-foundations-quadratic-structure-test",
-      "term": "Quadratic Structure Test"
+      "id": "thm:zero-product-and-square-root-methods",
+      "deps": [
+        "def:quadratic-equation-standard-form"
+      ]
+    },
+    {
+      "id": "thm:completing-square-quadratic-formula",
+      "deps": [
+        "def:quadratic-equation-standard-form",
+        "def:discriminant"
+      ]
+    },
+    {
+      "id": "thm:quadratic-graph-test",
+      "deps": [
+        "def:quadratic-function-forms",
+        "def:vertex-and-axis",
+        "def:discriminant"
+      ]
     }
   ],
   "exports": [
     "def:algebra-foundations-quadratic-structure",
-    "thm:algebra-foundations-quadratic-structure-test"
+    "def:quadratic-equation-standard-form",
+    "def:quadratic-function-forms",
+    "def:discriminant",
+    "def:vertex-and-axis",
+    "thm:zero-product-and-square-root-methods",
+    "thm:completing-square-quadratic-formula",
+    "thm:quadratic-graph-test"
   ]
 }

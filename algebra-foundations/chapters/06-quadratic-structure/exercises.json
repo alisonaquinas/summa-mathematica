@@ -1,30 +1,110 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:quadratic-structure-concept",
+      "type": "routine-factoring",
+      "anchor": "exr:quadratic-factor-check",
       "difficulty": "routine",
-      "originality_signature": "quadratic-structure-concept-original",
-      "solution_anchor": "sol:quadratic-structure-concept"
+      "prompt": "Solve x^2-9x+20=0 by factoring, and check each root in the original equation.",
+      "originality_signature": "quadratic-factoring-nine-twenty-check-roots",
+      "solution_anchor": "sol:quadratic-factor-check"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:quadratic-structure-synthesis",
+      "type": "square-root-method",
+      "anchor": "exr:quadratic-square-root",
+      "difficulty": "routine",
+      "prompt": "Solve 3(x-2)^2=75 over the real numbers. State why two answers appear.",
+      "originality_signature": "quadratic-square-root-three-x-minus-two-squared-seventyfive",
+      "solution_anchor": "sol:quadratic-square-root"
+    },
+    {
+      "type": "completing-square",
+      "anchor": "exr:quadratic-complete-square-vertex",
       "difficulty": "medium",
-      "originality_signature": "quadratic-structure-synthesis-original",
-      "solution_anchor": "sol:quadratic-structure-synthesis"
+      "prompt": "Complete the square for f(x)=x^2-8x+11. Give vertex form, vertex, and minimum value.",
+      "originality_signature": "quadratic-complete-square-x-squared-minus-eight-x-plus-eleven-vertex",
+      "solution_anchor": "sol:quadratic-complete-square-vertex"
+    },
+    {
+      "type": "discriminant-analysis",
+      "anchor": "exr:quadratic-discriminant-cases",
+      "difficulty": "medium",
+      "prompt": "For each equation, use the discriminant to state the number of real solutions before solving: x^2+2x+1=0, x^2-2x-8=0, and 2x^2+x+4=0.",
+      "originality_signature": "quadratic-discriminant-three-cases-repeated-two-real-none",
+      "solution_anchor": "sol:quadratic-discriminant-cases"
+    },
+    {
+      "type": "graph-features",
+      "anchor": "exr:quadratic-graph-vertex-form",
+      "difficulty": "medium",
+      "prompt": "For h(x)=4-(x+1)^2, find the vertex, axis of symmetry, maximum or minimum value, vertical intercept, and horizontal intercepts.",
+      "originality_signature": "quadratic-graph-features-four-minus-x-plus-one-squared",
+      "solution_anchor": "sol:quadratic-graph-vertex-form"
+    },
+    {
+      "type": "method-choice",
+      "anchor": "exr:quadratic-method-choice",
+      "difficulty": "medium",
+      "prompt": "Choose an efficient method and solve: (x+5)^2=12, x^2+x-30=0, and 4x^2-4x+9=0.",
+      "originality_signature": "quadratic-method-choice-square-factor-negative-discriminant",
+      "solution_anchor": "sol:quadratic-method-choice"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:quadratic-formula-derive-monic",
+      "difficulty": "challenge",
+      "prompt": "Starting from x^2+px+q=0, complete the square to derive x=(-p +/- sqrt(p^2-4q))/2.",
+      "originality_signature": "quadratic-formula-monic-p-q-derivation",
+      "solution_anchor": "sol:quadratic-formula-derive-monic"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:quadratic-error-diagnosis",
+      "difficulty": "challenge",
+      "prompt": "A student solves x^2+10x+7=0 by writing (x+5)^2=7 and then x=-5 +/- sqrt(7). Identify the error and give the correct solutions.",
+      "originality_signature": "quadratic-error-diagnosis-completing-square-x-squared-plus-ten-x-plus-seven",
+      "solution_anchor": "sol:quadratic-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:quadratic-structure-concept",
-      "exercise_anchor": "exr:quadratic-structure-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:quadratic-factor-check",
+      "exercise_anchor": "exr:quadratic-factor-check",
+      "solution": "Factor x^2-9x+20 as (x-5)(x-4). The zero-product property gives x=5 or x=4. Checks: 25-45+20=0 and 16-36+20=0, so both roots satisfy the original equation."
     },
     {
-      "anchor": "sol:quadratic-structure-synthesis",
-      "exercise_anchor": "exr:quadratic-structure-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:quadratic-square-root",
+      "exercise_anchor": "exr:quadratic-square-root",
+      "solution": "Divide by 3 to get (x-2)^2=25. Taking square roots gives x-2=+5 or x-2=-5, because both 5 and -5 square to 25. Thus x=7 or x=-3."
+    },
+    {
+      "anchor": "sol:quadratic-complete-square-vertex",
+      "exercise_anchor": "exr:quadratic-complete-square-vertex",
+      "solution": "x^2-8x+11=(x^2-8x+16)-16+11=(x-4)^2-5. The vertex is (4,-5). Since the leading coefficient is positive, the function has minimum value -5 at x=4."
+    },
+    {
+      "anchor": "sol:quadratic-discriminant-cases",
+      "exercise_anchor": "exr:quadratic-discriminant-cases",
+      "solution": "For x^2+2x+1=0, Delta=4-4=0, so there is one repeated real solution, x=-1. For x^2-2x-8=0, Delta=4+32=36>0, so there are two real solutions; factoring gives (x-4)(x+2)=0, so x=4 or x=-2. For 2x^2+x+4=0, Delta=1-32=-31<0, so there are no real solutions."
+    },
+    {
+      "anchor": "sol:quadratic-graph-vertex-form",
+      "exercise_anchor": "exr:quadratic-graph-vertex-form",
+      "solution": "h(x)=4-(x+1)^2=-(x+1)^2+4 has vertex (-1,4) and axis x=-1. The leading coefficient is negative, so the maximum value is 4. The vertical intercept is h(0)=3, so (0,3). For horizontal intercepts, 4-(x+1)^2=0 gives (x+1)^2=4, so x=1 or x=-3. The intercepts are (1,0) and (-3,0)."
+    },
+    {
+      "anchor": "sol:quadratic-method-choice",
+      "exercise_anchor": "exr:quadratic-method-choice",
+      "solution": "For (x+5)^2=12, use square roots: x=-5 +/- sqrt(12)=-5 +/- 2sqrt(3). For x^2+x-30=0, factor: (x+6)(x-5)=0, so x=-6 or x=5. For 4x^2-4x+9=0, Delta=(-4)^2-4(4)(9)=16-144=-128<0, so there are no real solutions."
+    },
+    {
+      "anchor": "sol:quadratic-formula-derive-monic",
+      "exercise_anchor": "exr:quadratic-formula-derive-monic",
+      "solution": "Move q: x^2+px=-q. Add (p/2)^2 to both sides: x^2+px+p^2/4=p^2/4-q. The left side is (x+p/2)^2, and the right side is (p^2-4q)/4. Taking square roots gives x+p/2=+/- sqrt(p^2-4q)/2. Subtract p/2 to get x=(-p +/- sqrt(p^2-4q))/2."
+    },
+    {
+      "anchor": "sol:quadratic-error-diagnosis",
+      "exercise_anchor": "exr:quadratic-error-diagnosis",
+      "solution": "The student added 25 to the left side but did not add 25 to the right side after moving the constant. Correctly, x^2+10x+7=0 gives x^2+10x=-7, then (x+5)^2=18. Thus x=-5 +/- sqrt(18)=-5 +/- 3sqrt(2)."
     }
   ]
 }

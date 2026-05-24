@@ -1,14 +1,54 @@
 [
   {
-    "id": "ex:continuity-check",
-    "problem": "Check a constructed continuity response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:continuity-fill-hole",
+    "problem": "Let `f(x)=(x^2+kx-10)/(x-2)` for `x != 2`. Choose `k` and\nthen choose `f(2)` so that the resulting function is continuous at `2`.",
+    "setup": "Continuity at `2` requires the expression to have a finite limit\nat `2`, and then the assigned value must equal that limit.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Force the numerator to vanish at `x=2` so the factor `x-2` can cancel.",
+      "Solve `2^2+2k-10=0`, giving `k=3`.",
+      "With `k=3`, factor `x^2+3x-10=(x-2)(x+5)`.",
+      "For `x != 2`, simplify to `x+5`, so the limit at `2` is `7`.",
+      "Assign `f(2)=7`."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The continuous extension uses `k=3` and `f(2)=7`.",
+    "check": "The original expression is still undefined at `2` until a value\nis assigned. Continuity is achieved only because the assigned value equals\nthe finite limit `7`."
+  },
+  {
+    "id": "ex:continuity-classify-piecewise",
+    "problem": "Let `p(x)=2x+1` for `x<1`, `p(1)=5`, and `p(x)=4-x` for\n`x>1`. Decide whether `p` is continuous at `1`; if not, classify the\ndiscontinuity.",
+    "setup": "A piecewise point requires one-sided limits before a two-sided\nlimit can be asserted.",
+    "steps": [
+      "Compute the left-hand limit: `lim_{x -> 1^-} p(x)=2(1)+1=3`.",
+      "Compute the right-hand limit: `lim_{x -> 1^+} p(x)=4-1=3`.",
+      "Since the one-sided limits agree, `lim_{x -> 1} p(x)=3`.",
+      "Compare with `p(1)=5`."
+    ],
+    "answer": "The function is not continuous at `1`. The discontinuity is\nremovable because the finite limit exists but the assigned point value is\nwrong.",
+    "check": "A jump would require unequal finite one-sided limits. Here the\none-sided limits agree, so the only obstruction is the mismatched value."
+  },
+  {
+    "id": "ex:continuity-infinite-discontinuity",
+    "problem": "Classify the discontinuity of `q(x)=1/(x+2)^2` at `x=-2`.",
+    "setup": "The denominator tends to `0` and the square keeps the expression\nnonnegative on both sides.",
+    "steps": [
+      "The function is undefined at `-2`, so it is not continuous there.",
+      "As `x` approaches `-2` from either side, `(x+2)^2` approaches `0` through positive values.",
+      "Therefore `1/(x+2)^2` grows beyond every positive bound."
+    ],
+    "answer": "The function has an infinite discontinuity at `-2`.",
+    "check": "No finite value assigned at `-2` could repair the problem, because\nthe nearby outputs are unbounded."
+  },
+  {
+    "id": "ex:continuity-ivt-root",
+    "problem": "Prove that `F(x)=x^3+x-1` has a zero in `(0,1)`.",
+    "setup": "A polynomial is continuous on every closed interval. The goal is\nexistence, not an exact formula for the zero.",
+    "steps": [
+      "Evaluate the endpoints: `F(0)=-1` and `F(1)=1`.",
+      "Since `F` is a polynomial, it is continuous on `[0,1]`.",
+      "The number `0` lies between `-1` and `1`.",
+      "Apply the Intermediate Value Theorem."
+    ],
+    "answer": "There exists some `c` in `(0,1)` such that `F(c)=0`.",
+    "check": "The proof does not claim uniqueness and does not compute `c`.\nIt verifies the closed-interval continuity hypothesis and the endpoint sign\nchange that places `0` between the endpoint values."
   }
 ]

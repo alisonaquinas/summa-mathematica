@@ -17,13 +17,20 @@ topics:
   - 01-change-and-limits#thm:calculus-sequence-change-and-limits-test
 - id: topic-continuity
   source: calculus-sequence-repo-derived
-  source_note: Repo-derived source records the teaching intent for Continuity.
+  source_note: Repo-derived source records the teaching intent for continuity as value-limit agreement, one-sided endpoint behavior, continuity on intervals, discontinuity classification, continuity laws, and IVT-style existence reasoning; OpenStax Calculus Volume 1 section 2.4 was checked only as a boundary source in the chapter source map.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
   - 02-continuity#def:calculus-sequence-continuity
+  - 02-continuity#def:calculus-sequence-one-sided-continuity
+  - 02-continuity#def:calculus-sequence-continuity-on-interval
+  - 02-continuity#def:calculus-sequence-removable-discontinuity
+  - 02-continuity#def:calculus-sequence-jump-discontinuity
+  - 02-continuity#def:calculus-sequence-infinite-discontinuity
   - 02-continuity#thm:calculus-sequence-continuity-test
+  - 02-continuity#thm:calculus-sequence-continuity-laws
+  - 02-continuity#thm:calculus-sequence-intermediate-value-theorem
 - id: topic-derivative-meaning
   source: calculus-sequence-repo-derived
   source_note: Repo-derived source records the teaching intent for Derivative Meaning.

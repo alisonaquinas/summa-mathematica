@@ -3,17 +3,71 @@
   "definitions": [
     {
       "id": "def:calculus-sequence-continuity",
-      "term": "Continuity"
+      "deps": [
+        "def:calculus-sequence-limit"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-one-sided-continuity",
+      "deps": [
+        "def:calculus-sequence-continuity",
+        "def:calculus-sequence-one-sided-limit"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-continuity-on-interval",
+      "deps": [
+        "def:calculus-sequence-one-sided-continuity"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-removable-discontinuity",
+      "deps": [
+        "def:calculus-sequence-continuity"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-jump-discontinuity",
+      "deps": [
+        "def:calculus-sequence-one-sided-limit"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-infinite-discontinuity",
+      "deps": [
+        "def:calculus-sequence-infinite-limit"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:calculus-sequence-continuity-test",
-      "term": "Continuity Test"
+      "deps": [
+        "def:calculus-sequence-continuity"
+      ]
+    },
+    {
+      "id": "thm:calculus-sequence-continuity-laws",
+      "deps": [
+        "def:calculus-sequence-continuity"
+      ]
+    },
+    {
+      "id": "thm:calculus-sequence-intermediate-value-theorem",
+      "deps": [
+        "def:calculus-sequence-continuity-on-interval"
+      ]
     }
   ],
   "exports": [
     "def:calculus-sequence-continuity",
-    "thm:calculus-sequence-continuity-test"
+    "def:calculus-sequence-one-sided-continuity",
+    "def:calculus-sequence-continuity-on-interval",
+    "def:calculus-sequence-removable-discontinuity",
+    "def:calculus-sequence-jump-discontinuity",
+    "def:calculus-sequence-infinite-discontinuity",
+    "thm:calculus-sequence-continuity-test",
+    "thm:calculus-sequence-continuity-laws",
+    "thm:calculus-sequence-intermediate-value-theorem"
   ]
 }

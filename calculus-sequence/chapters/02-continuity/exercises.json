@@ -1,30 +1,71 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:continuity-concept",
+      "type": "routine-point-test",
+      "anchor": "exr:continuity-point-test",
       "difficulty": "routine",
-      "originality_signature": "continuity-concept-original",
-      "solution_anchor": "sol:continuity-concept"
+      "prompt": "Let f(x)=(x^2-16)/(x-4) for x != 4 and f(4)=8. Decide whether f is continuous at 4.",
+      "originality_signature": "continuity-point-test-value-limit-domain-original",
+      "solution_anchor": "sol:continuity-point-test"
+    },
+    {
+      "type": "concept-check",
+      "anchor": "exr:continuity-value-limit",
+      "difficulty": "routine",
+      "prompt": "Give an example of a function for which lim_{x -> 2} f(x)=5 but f(2)=1. State whether the function is continuous at 2 and name the failed condition.",
+      "originality_signature": "continuity-value-limit-separation-original",
+      "solution_anchor": "sol:continuity-value-limit"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:continuity-parameter",
+      "difficulty": "medium",
+      "prompt": "Choose A so that p(x)=x^2+A for x<1 and p(x)=3x+1 for x>=1 is continuous at 1.",
+      "originality_signature": "continuity-parameter-piecewise-original",
+      "solution_anchor": "sol:continuity-parameter"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:continuity-synthesis",
+      "anchor": "exr:continuity-ivt",
       "difficulty": "medium",
-      "originality_signature": "continuity-synthesis-original",
-      "solution_anchor": "sol:continuity-synthesis"
+      "prompt": "Use the Intermediate Value Theorem to prove that x^5+x-3=0 has a solution in (1,2). State every hypothesis used.",
+      "originality_signature": "continuity-ivt-existence-original",
+      "solution_anchor": "sol:continuity-ivt"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:continuity-false-ivt",
+      "difficulty": "challenge",
+      "prompt": "A student says: q(x)=1/x has q(-1)=-1 and q(1)=1, so IVT proves q(c)=0 for some c in (-1,1). Find the error and repair the conclusion.",
+      "originality_signature": "continuity-false-ivt-discontinuity-original",
+      "solution_anchor": "sol:continuity-false-ivt"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:continuity-concept",
-      "exercise_anchor": "exr:continuity-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:continuity-point-test",
+      "exercise_anchor": "exr:continuity-point-test",
+      "solution": "For x != 4, (x^2-16)/(x-4)=((x-4)(x+4))/(x-4)=x+4. Thus lim_{x -> 4} f(x)=8. The assigned value is f(4)=8. The value exists, the finite limit exists, and they agree, so f is continuous at 4."
     },
     {
-      "anchor": "sol:continuity-synthesis",
-      "exercise_anchor": "exr:continuity-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:continuity-value-limit",
+      "exercise_anchor": "exr:continuity-value-limit",
+      "solution": "One example is f(x)=5 for x != 2 and f(2)=1. Then nearby values are constantly 5, so lim_{x -> 2} f(x)=5. But f(2)=1, so the function is not continuous at 2. The failed condition is equality of the function value and the limiting value."
+    },
+    {
+      "anchor": "sol:continuity-parameter",
+      "exercise_anchor": "exr:continuity-parameter",
+      "solution": "Continuity at 1 requires the left-hand limit to equal the value from the right-hand formula. The left-hand limit is 1^2+A=1+A. Since p(1)=3(1)+1=4, require 1+A=4. Hence A=3."
+    },
+    {
+      "anchor": "sol:continuity-ivt",
+      "exercise_anchor": "exr:continuity-ivt",
+      "solution": "Let F(x)=x^5+x-3. Since F is a polynomial, it is continuous on [1,2]. Compute F(1)=1+1-3=-1 and F(2)=32+2-3=31. The number 0 lies between -1 and 31. By IVT, there exists c in (1,2) such that F(c)=0."
+    },
+    {
+      "anchor": "sol:continuity-false-ivt",
+      "exercise_anchor": "exr:continuity-false-ivt",
+      "solution": "The error is that q(x)=1/x is not continuous on [-1,1], because it is undefined at 0 inside the interval. IVT cannot be applied. The repaired conclusion is that the endpoint values alone do not prove an intermediate zero; in fact 1/x is never 0 on its domain."
     }
   ]
 }

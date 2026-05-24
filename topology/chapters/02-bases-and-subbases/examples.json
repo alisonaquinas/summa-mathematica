@@ -1,14 +1,26 @@
 [
   {
-    "id": "ex:bases-and-subbases-check",
-    "problem": "Check a constructed bases-and-subbases response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:interval-basis",
+    "problem": "Verify that open intervals form a basis for the usual topology on `R`.",
+    "setup": "Use the two basis conditions.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Every real number lies in some interval.",
+      "If `x` lies in `(a,b) cap (c,d)`, then it lies in `(max(a,c),min(b,d))`.",
+      "That smaller interval is contained in the intersection."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "Open intervals form a basis.",
+    "check": "The proof uses local refinement."
+  },
+  {
+    "id": "ex:sierpinski-basis",
+    "problem": "Let `X={0,1}` and `B={{1},X}`. Find the generated topology.",
+    "setup": "Take arbitrary unions of basis elements.",
+    "steps": [
+      "The empty union gives `emptyset`.",
+      "The union using `{1}` gives `{1}`.",
+      "The union using `X` gives `X`."
+    ],
+    "answer": "The generated topology is `{emptyset,{1},X}`.",
+    "check": "`{0}` is not open because no basis element around `0` sits inside `{0}`."
   }
 ]

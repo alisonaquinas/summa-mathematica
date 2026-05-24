@@ -1,30 +1,84 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:complex-analysis-synthesis-concept",
+      "type": "triage",
+      "anchor": "exr:complex-analysis-synthesis-choose-cr",
       "difficulty": "routine",
-      "originality_signature": "complex-analysis-synthesis-concept-original",
-      "solution_anchor": "sol:complex-analysis-synthesis-concept"
+      "prompt": "Which method tests holomorphicity from partial derivatives?",
+      "originality_signature": "complex-complex-analysis-synthesis-choose-cr-original",
+      "solution_anchor": "sol:complex-analysis-synthesis-choose-cr"
+    },
+    {
+      "type": "triage",
+      "anchor": "exr:complex-analysis-synthesis-choose-cif",
+      "difficulty": "routine",
+      "prompt": "Which method evaluates `int_C f(z)/(z-a) dz`?",
+      "originality_signature": "complex-complex-analysis-synthesis-choose-cif-original",
+      "solution_anchor": "sol:complex-analysis-synthesis-choose-cif"
+    },
+    {
+      "type": "inventory",
+      "anchor": "exr:complex-analysis-synthesis-singularity-list",
+      "difficulty": "medium",
+      "prompt": "What should be listed before residues?",
+      "originality_signature": "complex-complex-analysis-synthesis-singularity-list-original",
+      "solution_anchor": "sol:complex-analysis-synthesis-singularity-list"
+    },
+    {
+      "type": "mapping",
+      "anchor": "exr:complex-analysis-synthesis-choose-map",
+      "difficulty": "medium",
+      "prompt": "When is a conformal map natural?",
+      "originality_signature": "complex-complex-analysis-synthesis-choose-map-original",
+      "solution_anchor": "sol:complex-analysis-synthesis-choose-map"
+    },
+    {
+      "type": "continuation",
+      "anchor": "exr:complex-analysis-synthesis-identity-choice",
+      "difficulty": "medium",
+      "prompt": "When does the identity theorem fit?",
+      "originality_signature": "complex-complex-analysis-synthesis-identity-choice-original",
+      "solution_anchor": "sol:complex-analysis-synthesis-identity-choice"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:complex-analysis-synthesis-synthesis",
-      "difficulty": "medium",
-      "originality_signature": "complex-analysis-synthesis-synthesis-original",
-      "solution_anchor": "sol:complex-analysis-synthesis-synthesis"
+      "anchor": "exr:complex-analysis-synthesis-verification-ledger",
+      "difficulty": "challenge",
+      "prompt": "Name three ledger items.",
+      "originality_signature": "complex-complex-analysis-synthesis-verification-ledger-original",
+      "solution_anchor": "sol:complex-analysis-synthesis-verification-ledger"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:complex-analysis-synthesis-concept",
-      "exercise_anchor": "exr:complex-analysis-synthesis-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:complex-analysis-synthesis-choose-cr",
+      "exercise_anchor": "exr:complex-analysis-synthesis-choose-cr",
+      "solution": "Use the Cauchy-Riemann equations with regularity hypotheses."
     },
     {
-      "anchor": "sol:complex-analysis-synthesis-synthesis",
-      "exercise_anchor": "exr:complex-analysis-synthesis-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:complex-analysis-synthesis-choose-cif",
+      "exercise_anchor": "exr:complex-analysis-synthesis-choose-cif",
+      "solution": "Use the Cauchy integral formula."
+    },
+    {
+      "anchor": "sol:complex-analysis-synthesis-singularity-list",
+      "exercise_anchor": "exr:complex-analysis-synthesis-singularity-list",
+      "solution": "All singularities, which are inside, their types, and orientation."
+    },
+    {
+      "anchor": "sol:complex-analysis-synthesis-choose-map",
+      "exercise_anchor": "exr:complex-analysis-synthesis-choose-map",
+      "solution": "When changing the domain simplifies boundary geometry while preserving structure."
+    },
+    {
+      "anchor": "sol:complex-analysis-synthesis-identity-choice",
+      "exercise_anchor": "exr:complex-analysis-synthesis-identity-choice",
+      "solution": "When two holomorphic functions agree on a set with an interior limit point."
+    },
+    {
+      "anchor": "sol:complex-analysis-synthesis-verification-ledger",
+      "exercise_anchor": "exr:complex-analysis-synthesis-verification-ledger",
+      "solution": "Checked hypotheses, theorem used, and final result check."
     }
   ]
 }

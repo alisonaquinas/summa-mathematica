@@ -1,14 +1,26 @@
 [
   {
-    "id": "ex:topological-spaces-check",
-    "problem": "Check a constructed topological-spaces response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:topology-check",
+    "problem": "Decide whether `{emptyset,{a},X}` is a topology on `X={a,b}`.",
+    "setup": "Use the topology axioms directly.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "It contains `emptyset` and `X`.",
+      "The only nontrivial union is `{a} union X=X`.",
+      "The only nontrivial finite intersection is `{a} cap X={a}`."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "It is a topology.",
+    "check": "The verification used union and intersection closure, not a picture of intervals."
+  },
+  {
+    "id": "ex:not-topology-check",
+    "problem": "Show that `{emptyset,{a},{b},X}` on `X={a,b,c}` is not a topology.",
+    "setup": "Find one required union or intersection that is missing.",
+    "steps": [
+      "The union `{a} union {b}` equals `{a,b}`.",
+      "The set `{a,b}` is not in the listed collection.",
+      "Closure under arbitrary unions fails."
+    ],
+    "answer": "The collection is not a topology.",
+    "check": "One failed axiom is enough."
   }
 ]

@@ -3,9 +3,19 @@ title: Harmonic Functions
 status: tested
 sources:
   - complex-analysis-repo-derived §9
-kg_deps: []
+kg_deps:
+  thm:complex-analysis-harmonic-functions-test:
+    - def:complex-analysis-harmonic-functions
+    - def:complex-analysis-harmonic-conjugate
+    - def:complex-analysis-laplace-equation
+    - def:complex-analysis-mean-value-property
+    - def:complex-analysis-poisson-view
 exports:
   - def:complex-analysis-harmonic-functions
+  - def:complex-analysis-harmonic-conjugate
+  - def:complex-analysis-laplace-equation
+  - def:complex-analysis-mean-value-property
+  - def:complex-analysis-poisson-view
   - thm:complex-analysis-harmonic-functions-test
 ---
 
@@ -13,101 +23,71 @@ exports:
 
 ## Question
 
-How should a learner use harmonic functions in Complex Analysis without relying on
-memorized patterns?
-
-## Learning Targets
-
-- Identify the mathematical object controlled by harmonic functions.
-- State the operation or method that is allowed in this chapter.
-- Check a proposed answer against the original condition, not against memory.
-- Explain one common failure mode and how to avoid it.
-
-## Prerequisites
-
-This chapter assumes the earlier book prerequisites and the preceding chapters
-in this volume. The immediate dependency is conceptual: the learner must know
-what counts as a valid object before applying a method to it.
+How are harmonic functions linked to holomorphic functions and boundary values?
 
 ## Objections
 
-One objection says that harmonic functions is mainly a list of techniques, so a
-definition-first treatment slows the learner down. Another objection says that
-worked examples are enough because the student can imitate the visible steps.
+One objection says that harmonic functions can be handled by pattern matching once formulas are visible. Another says that the domain hypotheses can be repaired after the computation is done.
 
 ## On The Contrary
 
-A procedure is reliable only when the object, allowed move, and verification
-test are all visible.
+The reliable route is to name the complex object, state the domain, and preserve the invariant that makes the method valid.
 
 ## Main Answer
 
-> [!def] Harmonic Functions Anchor {#def:complex-analysis-harmonic-functions}
-> Complex Analysis studies complex-valued functions whose differentiability controls geometry and integrals. This chapter places harmonic functions
-> inside that setting and identifies what can be changed, compared, estimated,
-> or proved without changing the claim being made.
+This chapter's load-bearing content is Laplace equation, harmonic conjugates, real and imaginary parts of holomorphic functions, mean value behavior, and boundary control. The working rule is to use CR equations to build local conjugates, check topology for global conjugates, and use boundary principles for interior control.
 
-The useful habit is to separate four pieces.
+> [!def] Harmonic function {#def:complex-analysis-harmonic-functions}
+> A twice continuously differentiable real-valued function `u(x,y)` is harmonic when `u_xx+u_yy=0`.
 
-| Piece | What to ask in this chapter |
-|-------|-----------------------------|
-| Object | Which object in the chapter is actually under discussion? |
-| Allowed move | How may we use holomorphic structure, contours, residues, and power series to transfer information? |
-| Invariant | What stays true while the representation changes? |
-| Test | How do we verify domain hypotheses, singularities, orientations, and local series behavior? |
+> [!def] Harmonic conjugate {#def:complex-analysis-harmonic-conjugate}
+> A harmonic conjugate of `u` is a function `v` such that `u+iv` is holomorphic.
 
-For harmonic functions, the learner should first name the object and then choose the
-method. This order matters because the same visible symbol can have different
-roles in different contexts: it may be data, a variable, a function, a map, a
-space, a graph, an operator, or a statement. The method is justified only after
-that role is fixed.
+> [!def] Laplace equation {#def:complex-analysis-laplace-equation}
+> The equation `Delta u=0` is the condition `u_xx+u_yy=0` in the plane.
 
-### Working Method
+> [!def] Mean value property {#def:complex-analysis-mean-value-property}
+> A harmonic function equals the average of its values on sufficiently small circles centered at the point.
 
-1. Restate the task in the vocabulary of Complex Analysis.
-2. Identify the object and the condition it must satisfy.
-3. Apply the chapter method: use holomorphic structure, contours, residues, and power series to transfer information.
-4. Record the invariant or hypothesis that makes the move legitimate.
-5. Check the result: verify domain hypotheses, singularities, orientations, and local series behavior.
+> [!def] Poisson boundary view {#def:complex-analysis-poisson-view}
+> In a disk, boundary data can determine a harmonic function inside through a Poisson-type averaging kernel.
 
-> [!example] Original worked check {#ex:harmonic-functions-check}
-> **Problem.** Use harmonic functions in a small constructed case.
-> **Setup.** For f(z)=z^2, complex differentiability follows from the same limit in every complex direction.
-> **Steps.**
-> 1. Name the object.
-> 2. State the allowed move.
-> 3. Carry out the move without dropping hypotheses.
-> 4. Check the result against the original condition.
-> **Answer.** The response is acceptable only when the object, move, invariant,
-> and check are all explicit.
-> **Check.** The verification uses the chapter condition rather than copied
-> wording from a source.
+If `f=u+iv` is holomorphic and derivatives are continuous, CR equations imply `u_xx+u_yy=0` and `v_xx+v_yy=0`.
+
+To find a conjugate locally, use `v_y=u_x` and `v_x=-u_y`. Integrate one equation, then use the other to determine the leftover one-variable term.
+
+Boundary values matter because harmonic functions satisfy averaging and maximum-principle behavior. A nonconstant harmonic function cannot have a strict interior maximum.
+
+### Worked Example
+
+> [!example] Harmonic Functions worked check {#ex:harmonic-functions-worked-check}
+> **Problem.** Find a harmonic conjugate for `u=x^2-y^2`.
+> > **Setup.** Use `v_y=u_x=2x` and `v_x=-u_y=2y`.
+> > **Steps.**
+> > 1. Integrate `v_y=2x` in `y`.
+> > 2. Get `v=2xy+phi(x)`.
+> > 3. Use `v_x=2y` to show `phi` is constant.
+> > **Answer.** A conjugate is `v=2xy`.
+> > **Check.** `u+iv=z^2`, so the check is holomorphic.
+
+### Chapter Test
 
 > [!thm] Harmonic Functions Test {#thm:complex-analysis-harmonic-functions-test}
-> A solution using harmonic functions is complete when it states the object, names
-> the allowed move, preserves the relevant invariant, and verifies the result
-> by the chapter test.
-> [!proof]
-> Naming the object fixes the type of claim. Naming the move gives the rule
-> being used. Preserving the invariant prevents a disguised change of problem.
-> The final check shows that the proposed answer satisfies the original
-> condition and not merely a similar-looking exercise.
+> A solution using harmonic functions is complete when it identifies the object, states the domain and hypotheses, uses the chapter method, and checks the result against the original condition.
+> > [!proof]
+> > The object and domain determine which definitions apply. The hypotheses license the method: use CR equations to build local conjugates, check topology for global conjugates, and use boundary principles for interior control. The final check prevents a calculation that solves a nearby problem but not the stated one.
 
 ## Common Failure Mode
 
-The most common failure here is using real-variable intuition while ignoring complex path dependence. The repair is to write the
-object and the test before doing any calculation, proof step, or algorithmic
-transformation.
+Assuming a local conjugate is globally single-valued without checking the domain is unsafe.
 
 ## Practice Directions
 
-- Give one routine example where the chapter method applies directly.
-- Give one near-miss where a hypothesis fails.
-- Explain why the verification test detects the failure.
-- Create a new exercise by changing the object while keeping the same method.
+- laplacian: Check whether `x^2-y^2` is harmonic.
+- conjugate: Find a conjugate for `u=x`.
+- concept: Why is the real part of a holomorphic function harmonic?
+- boundary: What does the maximum principle suggest about interior peaks?
 
 ## Replies
 
-To the first objection: procedures are included, but they are organized by the
-object and invariant they act on. To the second: examples help after the
-definition is stable; without the definition, imitation has no reliable target.
+To the first objection: formulas become useful only after the object and invariant are explicit. To the second: domain hypotheses are part of the mathematical claim, not a proofreading step.

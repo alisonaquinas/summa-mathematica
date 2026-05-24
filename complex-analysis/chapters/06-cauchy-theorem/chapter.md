@@ -3,9 +3,19 @@ title: Cauchy Theorem
 status: tested
 sources:
   - complex-analysis-repo-derived §6
-kg_deps: []
+kg_deps:
+  thm:complex-analysis-cauchy-theorem-test:
+    - def:complex-analysis-cauchy-theorem
+    - def:complex-analysis-simply-connected-domain
+    - def:complex-analysis-cauchy-integral-formula
+    - def:complex-analysis-contour-deformation
+    - def:complex-analysis-primitive-domain
 exports:
   - def:complex-analysis-cauchy-theorem
+  - def:complex-analysis-simply-connected-domain
+  - def:complex-analysis-cauchy-integral-formula
+  - def:complex-analysis-contour-deformation
+  - def:complex-analysis-primitive-domain
   - thm:complex-analysis-cauchy-theorem-test
 ---
 
@@ -13,101 +23,71 @@ exports:
 
 ## Question
 
-How should a learner use cauchy theorem in Complex Analysis without relying on
-memorized patterns?
-
-## Learning Targets
-
-- Identify the mathematical object controlled by cauchy theorem.
-- State the operation or method that is allowed in this chapter.
-- Check a proposed answer against the original condition, not against memory.
-- Explain one common failure mode and how to avoid it.
-
-## Prerequisites
-
-This chapter assumes the earlier book prerequisites and the preceding chapters
-in this volume. The immediate dependency is conceptual: the learner must know
-what counts as a valid object before applying a method to it.
+When does holomorphicity force closed contour integrals to vanish and values to be controlled by boundary data?
 
 ## Objections
 
-One objection says that cauchy theorem is mainly a list of techniques, so a
-definition-first treatment slows the learner down. Another objection says that
-worked examples are enough because the student can imitate the visible steps.
+One objection says that cauchy theorem can be handled by pattern matching once formulas are visible. Another says that the domain hypotheses can be repaired after the computation is done.
 
 ## On The Contrary
 
-A procedure is reliable only when the object, allowed move, and verification
-test are all visible.
+The reliable route is to name the complex object, state the domain, and preserve the invariant that makes the method valid.
 
 ## Main Answer
 
-> [!def] Cauchy Theorem Anchor {#def:complex-analysis-cauchy-theorem}
-> Complex Analysis studies complex-valued functions whose differentiability controls geometry and integrals. This chapter places cauchy theorem
-> inside that setting and identifies what can be changed, compared, estimated,
-> or proved without changing the claim being made.
+This chapter's load-bearing content is Cauchy's theorem, simply connected domains, primitives, contour deformation, and the Cauchy integral formula. The working rule is to verify holomorphicity on the relevant domain and inside the contour before declaring a closed integral zero or applying Cauchy's formula.
 
-The useful habit is to separate four pieces.
+> [!def] Cauchy theorem {#def:complex-analysis-cauchy-theorem}
+> In a standard simply connected setting, the integral of a holomorphic function over a closed contour is zero.
 
-| Piece | What to ask in this chapter |
-|-------|-----------------------------|
-| Object | Which object in the chapter is actually under discussion? |
-| Allowed move | How may we use holomorphic structure, contours, residues, and power series to transfer information? |
-| Invariant | What stays true while the representation changes? |
-| Test | How do we verify domain hypotheses, singularities, orientations, and local series behavior? |
+> [!def] Simply connected domain {#def:complex-analysis-simply-connected-domain}
+> A simply connected domain has no holes that obstruct shrinking closed curves to a point within the domain.
 
-For cauchy theorem, the learner should first name the object and then choose the
-method. This order matters because the same visible symbol can have different
-roles in different contexts: it may be data, a variable, a function, a map, a
-space, a graph, an operator, or a statement. The method is justified only after
-that role is fixed.
+> [!def] Cauchy integral formula {#def:complex-analysis-cauchy-integral-formula}
+> If `f` is holomorphic on and inside a positively oriented simple closed contour `C`, then `f(a)=1/(2 pi i) int_C f(z)/(z-a) dz` for `a` inside `C`.
 
-### Working Method
+> [!def] Contour deformation {#def:complex-analysis-contour-deformation}
+> A contour may be deformed through a region of holomorphicity without changing the integral.
 
-1. Restate the task in the vocabulary of Complex Analysis.
-2. Identify the object and the condition it must satisfy.
-3. Apply the chapter method: use holomorphic structure, contours, residues, and power series to transfer information.
-4. Record the invariant or hypothesis that makes the move legitimate.
-5. Check the result: verify domain hypotheses, singularities, orientations, and local series behavior.
+> [!def] Primitive on a domain {#def:complex-analysis-primitive-domain}
+> A holomorphic function with a primitive on a domain has path-independent integrals there and zero integrals on closed contours.
 
-> [!example] Original worked check {#ex:cauchy-theorem-check}
-> **Problem.** Use cauchy theorem in a small constructed case.
-> **Setup.** For f(z)=z^2, complex differentiability follows from the same limit in every complex direction.
-> **Steps.**
-> 1. Name the object.
-> 2. State the allowed move.
-> 3. Carry out the move without dropping hypotheses.
-> 4. Check the result against the original condition.
-> **Answer.** The response is acceptable only when the object, move, invariant,
-> and check are all explicit.
-> **Check.** The verification uses the chapter condition rather than copied
-> wording from a source.
+The hypothesis is the theorem. `1/z` around the unit circle is not a counterexample to Cauchy's theorem because the origin is a singularity inside the contour.
+
+The Cauchy integral formula says that boundary values control interior values. It is the first major reason holomorphic functions are rigid.
+
+Contour deformation works only through regions where the integrand remains holomorphic. A hole or singularity blocks the motion.
+
+### Worked Example
+
+> [!example] Cauchy Theorem worked check {#ex:cauchy-theorem-worked-check}
+> **Problem.** Evaluate `int_{|z|=2} e^z/(z-1) dz` counterclockwise.
+> > **Setup.** `e^z` is holomorphic and `1` lies inside the circle.
+> > **Steps.**
+> > 1. Recognize Cauchy's formula with `a=1`.
+> > 2. Compute `f(1)=e`.
+> > 3. Multiply by `2 pi i`.
+> > **Answer.** The integral is `2 pi i e`.
+> > **Check.** The only denominator zero inside the contour is the Cauchy point.
+
+### Chapter Test
 
 > [!thm] Cauchy Theorem Test {#thm:complex-analysis-cauchy-theorem-test}
-> A solution using cauchy theorem is complete when it states the object, names
-> the allowed move, preserves the relevant invariant, and verifies the result
-> by the chapter test.
-> [!proof]
-> Naming the object fixes the type of claim. Naming the move gives the rule
-> being used. Preserving the invariant prevents a disguised change of problem.
-> The final check shows that the proposed answer satisfies the original
-> condition and not merely a similar-looking exercise.
+> A solution using cauchy theorem is complete when it identifies the object, states the domain and hypotheses, uses the chapter method, and checks the result against the original condition.
+> > [!proof]
+> > The object and domain determine which definitions apply. The hypotheses license the method: verify holomorphicity on the relevant domain and inside the contour before declaring a closed integral zero or applying Cauchy's formula. The final check prevents a calculation that solves a nearby problem but not the stated one.
 
 ## Common Failure Mode
 
-The most common failure here is using real-variable intuition while ignoring complex path dependence. The repair is to write the
-object and the test before doing any calculation, proof step, or algorithmic
-transformation.
+Calling a closed integral zero while ignoring a singularity inside the contour misuses Cauchy's theorem.
 
 ## Practice Directions
 
-- Give one routine example where the chapter method applies directly.
-- Give one near-miss where a hypothesis fails.
-- Explain why the verification test detects the failure.
-- Create a new exercise by changing the object while keeping the same method.
+- theorem: Why is `int_C z^2 dz=0` for closed `C`?
+- formula: Compute `int_{|z|=3} cos z/(z-i) dz`.
+- domain: Why does `int_{|z|=1} 1/z dz` not contradict Cauchy's theorem?
+- deformation: When may a circle of radius `2` be replaced by one of radius `1`?
 
 ## Replies
 
-To the first objection: procedures are included, but they are organized by the
-object and invariant they act on. To the second: examples help after the
-definition is stable; without the definition, imitation has no reliable target.
+To the first objection: formulas become useful only after the object and invariant are explicit. To the second: domain hypotheses are part of the mathematical claim, not a proofreading step.

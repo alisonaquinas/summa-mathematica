@@ -3,17 +3,43 @@
   "definitions": [
     {
       "id": "def:complex-analysis-meromorphic-functions",
-      "term": "Meromorphic Functions"
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-principal-part",
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-order-zero-pole",
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-argument-principle",
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-rouche-principle",
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:complex-analysis-meromorphic-functions-test",
-      "term": "Meromorphic Functions Test"
+      "deps": [
+        "def:complex-analysis-meromorphic-functions",
+        "def:complex-analysis-principal-part",
+        "def:complex-analysis-order-zero-pole",
+        "def:complex-analysis-argument-principle",
+        "def:complex-analysis-rouche-principle"
+      ]
     }
   ],
   "exports": [
     "def:complex-analysis-meromorphic-functions",
+    "def:complex-analysis-principal-part",
+    "def:complex-analysis-order-zero-pole",
+    "def:complex-analysis-argument-principle",
+    "def:complex-analysis-rouche-principle",
     "thm:complex-analysis-meromorphic-functions-test"
   ]
 }

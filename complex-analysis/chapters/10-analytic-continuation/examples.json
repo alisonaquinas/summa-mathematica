@@ -1,14 +1,10 @@
 [
   {
-    "id": "ex:analytic-continuation-check",
-    "problem": "Check a constructed analytic-continuation response.",
-    "setup": "Name the object, operation, and verification condition.",
-    "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
-    ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "id": "ex:analytic-continuation-worked-check",
+    "problem": "Why does a holomorphic function that vanishes on `1/n` near `0` vanish identically on the connected domain?\n>",
+    "setup": "The zeros have the limit point `0` inside the domain.\n>",
+    "steps": [],
+    "answer": "The function is identically zero there.\n>",
+    "check": "The limit point is inside the domain."
   }
 ]

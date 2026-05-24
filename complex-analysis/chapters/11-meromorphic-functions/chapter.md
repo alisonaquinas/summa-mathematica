@@ -3,9 +3,19 @@ title: Meromorphic Functions
 status: tested
 sources:
   - complex-analysis-repo-derived §11
-kg_deps: []
+kg_deps:
+  thm:complex-analysis-meromorphic-functions-test:
+    - def:complex-analysis-meromorphic-functions
+    - def:complex-analysis-principal-part
+    - def:complex-analysis-order-zero-pole
+    - def:complex-analysis-argument-principle
+    - def:complex-analysis-rouche-principle
 exports:
   - def:complex-analysis-meromorphic-functions
+  - def:complex-analysis-principal-part
+  - def:complex-analysis-order-zero-pole
+  - def:complex-analysis-argument-principle
+  - def:complex-analysis-rouche-principle
   - thm:complex-analysis-meromorphic-functions-test
 ---
 
@@ -13,101 +23,71 @@ exports:
 
 ## Question
 
-How should a learner use meromorphic functions in Complex Analysis without relying on
-memorized patterns?
-
-## Learning Targets
-
-- Identify the mathematical object controlled by meromorphic functions.
-- State the operation or method that is allowed in this chapter.
-- Check a proposed answer against the original condition, not against memory.
-- Explain one common failure mode and how to avoid it.
-
-## Prerequisites
-
-This chapter assumes the earlier book prerequisites and the preceding chapters
-in this volume. The immediate dependency is conceptual: the learner must know
-what counts as a valid object before applying a method to it.
+How do holomorphic functions with isolated poles support global counting principles?
 
 ## Objections
 
-One objection says that meromorphic functions is mainly a list of techniques, so a
-definition-first treatment slows the learner down. Another objection says that
-worked examples are enough because the student can imitate the visible steps.
+One objection says that meromorphic functions can be handled by pattern matching once formulas are visible. Another says that the domain hypotheses can be repaired after the computation is done.
 
 ## On The Contrary
 
-A procedure is reliable only when the object, allowed move, and verification
-test are all visible.
+The reliable route is to name the complex object, state the domain, and preserve the invariant that makes the method valid.
 
 ## Main Answer
 
-> [!def] Meromorphic Functions Anchor {#def:complex-analysis-meromorphic-functions}
-> Complex Analysis studies complex-valued functions whose differentiability controls geometry and integrals. This chapter places meromorphic functions
-> inside that setting and identifies what can be changed, compared, estimated,
-> or proved without changing the claim being made.
+This chapter's load-bearing content is meromorphic functions, principal parts, orders of zeros and poles, logarithmic derivatives, argument principle, and Rouche's theorem. The working rule is to encode zeros and poles locally, use `f'/f` to turn multiplicity into residues, and verify no zero or pole lies on the contour.
 
-The useful habit is to separate four pieces.
+> [!def] Meromorphic function {#def:complex-analysis-meromorphic-functions}
+> A function is meromorphic on a domain when it is holomorphic except at isolated poles.
 
-| Piece | What to ask in this chapter |
-|-------|-----------------------------|
-| Object | Which object in the chapter is actually under discussion? |
-| Allowed move | How may we use holomorphic structure, contours, residues, and power series to transfer information? |
-| Invariant | What stays true while the representation changes? |
-| Test | How do we verify domain hypotheses, singularities, orientations, and local series behavior? |
+> [!def] Principal part {#def:complex-analysis-principal-part}
+> The principal part of a Laurent expansion is the finite sum of negative-power terms at a pole.
 
-For meromorphic functions, the learner should first name the object and then choose the
-method. This order matters because the same visible symbol can have different
-roles in different contexts: it may be data, a variable, a function, a map, a
-space, a graph, an operator, or a statement. The method is justified only after
-that role is fixed.
+> [!def] Order of zero or pole {#def:complex-analysis-order-zero-pole}
+> The order records the exponent of the first nonzero factor in a local product representation, positive for zeros and negative for poles.
 
-### Working Method
+> [!def] Argument principle {#def:complex-analysis-argument-principle}
+> For a meromorphic function with no zeros or poles on a contour, `1/(2 pi i) int f'/f dz` equals zeros minus poles inside, counted with multiplicity.
 
-1. Restate the task in the vocabulary of Complex Analysis.
-2. Identify the object and the condition it must satisfy.
-3. Apply the chapter method: use holomorphic structure, contours, residues, and power series to transfer information.
-4. Record the invariant or hypothesis that makes the move legitimate.
-5. Check the result: verify domain hypotheses, singularities, orientations, and local series behavior.
+> [!def] Rouche principle {#def:complex-analysis-rouche-principle}
+> If one holomorphic term dominates another on a contour, their sum has the same number of zeros inside as the dominant term.
 
-> [!example] Original worked check {#ex:meromorphic-functions-check}
-> **Problem.** Use meromorphic functions in a small constructed case.
-> **Setup.** For f(z)=z^2, complex differentiability follows from the same limit in every complex direction.
-> **Steps.**
-> 1. Name the object.
-> 2. State the allowed move.
-> 3. Carry out the move without dropping hypotheses.
-> 4. Check the result against the original condition.
-> **Answer.** The response is acceptable only when the object, move, invariant,
-> and check are all explicit.
-> **Check.** The verification uses the chapter condition rather than copied
-> wording from a source.
+A meromorphic function is not an uncontrolled failure of holomorphicity. Around each pole, the negative-power part of the Laurent expansion is finite.
+
+The logarithmic derivative converts local products into counts. If `f=(z-a)^m g` with `g(a) not=0`, then `f'/f=m/(z-a)+g'/g`, so the residue is `m`.
+
+The argument principle is the residue theorem applied to `f'/f`. It counts zeros minus poles inside a contour, but only if none lies on the contour.
+
+### Worked Example
+
+> [!example] Meromorphic Functions worked check {#ex:meromorphic-functions-worked-check}
+> **Problem.** Use the argument principle idea for `f(z)=z^3-2` on a large circle.
+> > **Setup.** The polynomial has degree three and no poles.
+> > **Steps.**
+> > 1. Choose a circle containing all zeros.
+> > 2. Use `f'/f`.
+> > 3. Count zeros minus poles.
+> > **Answer.** The normalized integral is `3`.
+> > **Check.** This agrees with the cubic degree.
+
+### Chapter Test
 
 > [!thm] Meromorphic Functions Test {#thm:complex-analysis-meromorphic-functions-test}
-> A solution using meromorphic functions is complete when it states the object, names
-> the allowed move, preserves the relevant invariant, and verifies the result
-> by the chapter test.
-> [!proof]
-> Naming the object fixes the type of claim. Naming the move gives the rule
-> being used. Preserving the invariant prevents a disguised change of problem.
-> The final check shows that the proposed answer satisfies the original
-> condition and not merely a similar-looking exercise.
+> A solution using meromorphic functions is complete when it identifies the object, states the domain and hypotheses, uses the chapter method, and checks the result against the original condition.
+> > [!proof]
+> > The object and domain determine which definitions apply. The hypotheses license the method: encode zeros and poles locally, use `f'/f` to turn multiplicity into residues, and verify no zero or pole lies on the contour. The final check prevents a calculation that solves a nearby problem but not the stated one.
 
 ## Common Failure Mode
 
-The most common failure here is using real-variable intuition while ignoring complex path dependence. The repair is to write the
-object and the test before doing any calculation, proof step, or algorithmic
-transformation.
+Applying the argument principle when a zero or pole lies on the contour leaves the integral undefined.
 
 ## Practice Directions
 
-- Give one routine example where the chapter method applies directly.
-- Give one near-miss where a hypothesis fails.
-- Explain why the verification test detects the failure.
-- Create a new exercise by changing the object while keeping the same method.
+- classification: Why is `1/(z^2+1)` meromorphic on `C`?
+- principal-part: Give the principal part of `3/(z-1)^2+5+z`.
+- order: What is the zero order of `(z-2)^4 e^z` at `2`?
+- argument: What residue does `f'/f` have at a simple zero?
 
 ## Replies
 
-To the first objection: procedures are included, but they are organized by the
-object and invariant they act on. To the second: examples help after the
-definition is stable; without the definition, imitation has no reliable target.
+To the first objection: formulas become useful only after the object and invariant are explicit. To the second: domain hypotheses are part of the mathematical claim, not a proofreading step.

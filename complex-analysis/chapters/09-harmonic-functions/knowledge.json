@@ -3,17 +3,43 @@
   "definitions": [
     {
       "id": "def:complex-analysis-harmonic-functions",
-      "term": "Harmonic Functions"
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-harmonic-conjugate",
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-laplace-equation",
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-mean-value-property",
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-poisson-view",
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:complex-analysis-harmonic-functions-test",
-      "term": "Harmonic Functions Test"
+      "deps": [
+        "def:complex-analysis-harmonic-functions",
+        "def:complex-analysis-harmonic-conjugate",
+        "def:complex-analysis-laplace-equation",
+        "def:complex-analysis-mean-value-property",
+        "def:complex-analysis-poisson-view"
+      ]
     }
   ],
   "exports": [
     "def:complex-analysis-harmonic-functions",
+    "def:complex-analysis-harmonic-conjugate",
+    "def:complex-analysis-laplace-equation",
+    "def:complex-analysis-mean-value-property",
+    "def:complex-analysis-poisson-view",
     "thm:complex-analysis-harmonic-functions-test"
   ]
 }

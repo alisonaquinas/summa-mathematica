@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:bases-and-subbases-concept",
+      "type": "definition-check",
+      "anchor": "exr:topology-bases-and-subbases-routine",
       "difficulty": "routine",
-      "originality_signature": "bases-and-subbases-concept-original",
-      "solution_anchor": "sol:bases-and-subbases-concept"
+      "originality_signature": "topology-02-bases-and-subbases-routine-clean-room",
+      "solution_anchor": "sol:topology-bases-and-subbases-routine"
+    },
+    {
+      "type": "conceptual-explanation",
+      "anchor": "exr:topology-bases-and-subbases-concept",
+      "difficulty": "medium",
+      "originality_signature": "topology-02-bases-and-subbases-concept-clean-room",
+      "solution_anchor": "sol:topology-bases-and-subbases-concept"
+    },
+    {
+      "type": "proof",
+      "anchor": "exr:topology-bases-and-subbases-proof",
+      "difficulty": "medium",
+      "originality_signature": "topology-02-bases-and-subbases-proof-clean-room",
+      "solution_anchor": "sol:topology-bases-and-subbases-proof"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:bases-and-subbases-synthesis",
+      "anchor": "exr:topology-bases-and-subbases-synthesis",
+      "difficulty": "challenge",
+      "originality_signature": "topology-02-bases-and-subbases-synthesis-clean-room",
+      "solution_anchor": "sol:topology-bases-and-subbases-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:topology-bases-and-subbases-diagnosis",
       "difficulty": "medium",
-      "originality_signature": "bases-and-subbases-synthesis-original",
-      "solution_anchor": "sol:bases-and-subbases-synthesis"
+      "originality_signature": "topology-02-bases-and-subbases-diagnosis-clean-room",
+      "solution_anchor": "sol:topology-bases-and-subbases-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:bases-and-subbases-concept",
-      "exercise_anchor": "exr:bases-and-subbases-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:topology-bases-and-subbases-routine",
+      "exercise_anchor": "exr:topology-bases-and-subbases-routine",
+      "solution": "Use `def:topology-bases-and-subbases` and `thm:topology-bases-and-subbases-test`: identify the topology and hypotheses, perform the definition-check task, and verify the conclusion against the original definition."
     },
     {
-      "anchor": "sol:bases-and-subbases-synthesis",
-      "exercise_anchor": "exr:bases-and-subbases-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:topology-bases-and-subbases-concept",
+      "exercise_anchor": "exr:topology-bases-and-subbases-concept",
+      "solution": "Use `def:topology-bases-and-subbases` and `thm:topology-bases-and-subbases-test`: identify the topology and hypotheses, perform the conceptual-explanation task, and verify the conclusion against the original definition."
+    },
+    {
+      "anchor": "sol:topology-bases-and-subbases-proof",
+      "exercise_anchor": "exr:topology-bases-and-subbases-proof",
+      "solution": "Use `def:topology-bases-and-subbases` and `thm:topology-bases-and-subbases-test`: identify the topology and hypotheses, perform the proof task, and verify the conclusion against the original definition."
+    },
+    {
+      "anchor": "sol:topology-bases-and-subbases-synthesis",
+      "exercise_anchor": "exr:topology-bases-and-subbases-synthesis",
+      "solution": "Use `def:topology-bases-and-subbases` and `thm:topology-bases-and-subbases-test`: identify the topology and hypotheses, perform the synthesis task, and verify the conclusion against the original definition."
+    },
+    {
+      "anchor": "sol:topology-bases-and-subbases-diagnosis",
+      "exercise_anchor": "exr:topology-bases-and-subbases-diagnosis",
+      "solution": "Use `def:topology-bases-and-subbases` and `thm:topology-bases-and-subbases-test`: identify the topology and hypotheses, perform the error-diagnosis task, and verify the conclusion against the original definition."
     }
   ]
 }

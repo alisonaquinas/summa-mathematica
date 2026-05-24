@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:fundamental-group-concept",
+      "type": "definition-check",
+      "anchor": "exr:topology-fundamental-group-routine",
       "difficulty": "routine",
-      "originality_signature": "fundamental-group-concept-original",
-      "solution_anchor": "sol:fundamental-group-concept"
+      "originality_signature": "topology-11-fundamental-group-routine-clean-room",
+      "solution_anchor": "sol:topology-fundamental-group-routine"
+    },
+    {
+      "type": "conceptual-explanation",
+      "anchor": "exr:topology-fundamental-group-concept",
+      "difficulty": "medium",
+      "originality_signature": "topology-11-fundamental-group-concept-clean-room",
+      "solution_anchor": "sol:topology-fundamental-group-concept"
+    },
+    {
+      "type": "proof",
+      "anchor": "exr:topology-fundamental-group-proof",
+      "difficulty": "medium",
+      "originality_signature": "topology-11-fundamental-group-proof-clean-room",
+      "solution_anchor": "sol:topology-fundamental-group-proof"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:fundamental-group-synthesis",
+      "anchor": "exr:topology-fundamental-group-synthesis",
+      "difficulty": "challenge",
+      "originality_signature": "topology-11-fundamental-group-synthesis-clean-room",
+      "solution_anchor": "sol:topology-fundamental-group-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:topology-fundamental-group-diagnosis",
       "difficulty": "medium",
-      "originality_signature": "fundamental-group-synthesis-original",
-      "solution_anchor": "sol:fundamental-group-synthesis"
+      "originality_signature": "topology-11-fundamental-group-diagnosis-clean-room",
+      "solution_anchor": "sol:topology-fundamental-group-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:fundamental-group-concept",
-      "exercise_anchor": "exr:fundamental-group-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:topology-fundamental-group-routine",
+      "exercise_anchor": "exr:topology-fundamental-group-routine",
+      "solution": "Use `def:topology-fundamental-group` and `thm:topology-fundamental-group-test`: identify the topology and hypotheses, perform the definition-check task, and verify the conclusion against the original definition."
     },
     {
-      "anchor": "sol:fundamental-group-synthesis",
-      "exercise_anchor": "exr:fundamental-group-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:topology-fundamental-group-concept",
+      "exercise_anchor": "exr:topology-fundamental-group-concept",
+      "solution": "Use `def:topology-fundamental-group` and `thm:topology-fundamental-group-test`: identify the topology and hypotheses, perform the conceptual-explanation task, and verify the conclusion against the original definition."
+    },
+    {
+      "anchor": "sol:topology-fundamental-group-proof",
+      "exercise_anchor": "exr:topology-fundamental-group-proof",
+      "solution": "Use `def:topology-fundamental-group` and `thm:topology-fundamental-group-test`: identify the topology and hypotheses, perform the proof task, and verify the conclusion against the original definition."
+    },
+    {
+      "anchor": "sol:topology-fundamental-group-synthesis",
+      "exercise_anchor": "exr:topology-fundamental-group-synthesis",
+      "solution": "Use `def:topology-fundamental-group` and `thm:topology-fundamental-group-test`: identify the topology and hypotheses, perform the synthesis task, and verify the conclusion against the original definition."
+    },
+    {
+      "anchor": "sol:topology-fundamental-group-diagnosis",
+      "exercise_anchor": "exr:topology-fundamental-group-diagnosis",
+      "solution": "Use `def:topology-fundamental-group` and `thm:topology-fundamental-group-test`: identify the topology and hypotheses, perform the error-diagnosis task, and verify the conclusion against the original definition."
     }
   ]
 }

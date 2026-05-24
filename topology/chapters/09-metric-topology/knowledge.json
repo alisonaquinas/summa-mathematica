@@ -3,17 +3,53 @@
   "definitions": [
     {
       "id": "def:topology-metric-topology",
-      "term": "Metric Topology"
+      "deps": [
+        "def:topology-metric-topology"
+      ]
+    },
+    {
+      "id": "def:topology-metric",
+      "deps": [
+        "def:topology-metric-topology"
+      ]
+    },
+    {
+      "id": "def:topology-open-ball",
+      "deps": [
+        "def:topology-metric-topology"
+      ]
+    },
+    {
+      "id": "def:topology-metric-topology",
+      "deps": [
+        "def:topology-metric-topology"
+      ]
+    },
+    {
+      "id": "def:topology-complete-metric-space",
+      "deps": [
+        "def:topology-metric-topology"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:topology-metric-topology-test",
-      "term": "Metric Topology Test"
+      "deps": [
+        "def:topology-metric-topology",
+        "def:topology-metric",
+        "def:topology-open-ball",
+        "def:topology-metric-topology",
+        "def:topology-complete-metric-space"
+      ]
     }
   ],
   "exports": [
     "def:topology-metric-topology",
+    "def:topology-metric",
+    "def:topology-open-ball",
+    "def:topology-metric-topology",
+    "def:topology-complete-metric-space",
     "thm:topology-metric-topology-test"
   ]
 }

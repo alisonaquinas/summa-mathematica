@@ -3,17 +3,43 @@
   "definitions": [
     {
       "id": "def:complex-analysis-residues",
-      "term": "Residues"
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-laurent-series",
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-isolated-singularity",
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-pole-order",
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-residue-theorem",
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:complex-analysis-residues-test",
-      "term": "Residues Test"
+      "deps": [
+        "def:complex-analysis-residues",
+        "def:complex-analysis-laurent-series",
+        "def:complex-analysis-isolated-singularity",
+        "def:complex-analysis-pole-order",
+        "def:complex-analysis-residue-theorem"
+      ]
     }
   ],
   "exports": [
     "def:complex-analysis-residues",
+    "def:complex-analysis-laurent-series",
+    "def:complex-analysis-isolated-singularity",
+    "def:complex-analysis-pole-order",
+    "def:complex-analysis-residue-theorem",
     "thm:complex-analysis-residues-test"
   ]
 }

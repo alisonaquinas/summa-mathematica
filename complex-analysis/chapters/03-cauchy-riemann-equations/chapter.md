@@ -3,9 +3,19 @@ title: Cauchy Riemann Equations
 status: tested
 sources:
   - complex-analysis-repo-derived §3
-kg_deps: []
+kg_deps:
+  thm:complex-analysis-cauchy-riemann-equations-test:
+    - def:complex-analysis-cauchy-riemann-equations
+    - def:complex-analysis-real-coordinate-form
+    - def:complex-analysis-cr-sufficiency
+    - def:complex-analysis-complex-linear-jacobian
+    - def:complex-analysis-cr-derivative
 exports:
   - def:complex-analysis-cauchy-riemann-equations
+  - def:complex-analysis-real-coordinate-form
+  - def:complex-analysis-cr-sufficiency
+  - def:complex-analysis-complex-linear-jacobian
+  - def:complex-analysis-cr-derivative
   - thm:complex-analysis-cauchy-riemann-equations-test
 ---
 
@@ -13,101 +23,71 @@ exports:
 
 ## Question
 
-How should a learner use cauchy riemann equations in Complex Analysis without relying on
-memorized patterns?
-
-## Learning Targets
-
-- Identify the mathematical object controlled by cauchy riemann equations.
-- State the operation or method that is allowed in this chapter.
-- Check a proposed answer against the original condition, not against memory.
-- Explain one common failure mode and how to avoid it.
-
-## Prerequisites
-
-This chapter assumes the earlier book prerequisites and the preceding chapters
-in this volume. The immediate dependency is conceptual: the learner must know
-what counts as a valid object before applying a method to it.
+How do the Cauchy-Riemann equations recognize complex differentiability in real coordinates?
 
 ## Objections
 
-One objection says that cauchy riemann equations is mainly a list of techniques, so a
-definition-first treatment slows the learner down. Another objection says that
-worked examples are enough because the student can imitate the visible steps.
+One objection says that cauchy riemann equations can be handled by pattern matching once formulas are visible. Another says that the domain hypotheses can be repaired after the computation is done.
 
 ## On The Contrary
 
-A procedure is reliable only when the object, allowed move, and verification
-test are all visible.
+The reliable route is to name the complex object, state the domain, and preserve the invariant that makes the method valid.
 
 ## Main Answer
 
-> [!def] Cauchy Riemann Equations Anchor {#def:complex-analysis-cauchy-riemann-equations}
-> Complex Analysis studies complex-valued functions whose differentiability controls geometry and integrals. This chapter places cauchy riemann equations
-> inside that setting and identifies what can be changed, compared, estimated,
-> or proved without changing the claim being made.
+This chapter's load-bearing content is real and imaginary parts, CR equations, smoothness hypotheses, complex-linear Jacobians, and derivative recovery. The working rule is to write `f=u+iv`, compute all first partials, verify both equations, and state the regularity and open-set hypotheses.
 
-The useful habit is to separate four pieces.
+> [!def] Cauchy-Riemann equations {#def:complex-analysis-cauchy-riemann-equations}
+> For `f=u+iv`, the equations are `u_x=v_y` and `u_y=-v_x`.
 
-| Piece | What to ask in this chapter |
-|-------|-----------------------------|
-| Object | Which object in the chapter is actually under discussion? |
-| Allowed move | How may we use holomorphic structure, contours, residues, and power series to transfer information? |
-| Invariant | What stays true while the representation changes? |
-| Test | How do we verify domain hypotheses, singularities, orientations, and local series behavior? |
+> [!def] Real coordinate form {#def:complex-analysis-real-coordinate-form}
+> Writing `z=x+iy` turns a complex function into `(x,y)->(u(x,y),v(x,y))`.
 
-For cauchy riemann equations, the learner should first name the object and then choose the
-method. This order matters because the same visible symbol can have different
-roles in different contexts: it may be data, a variable, a function, a map, a
-space, a graph, an operator, or a statement. The method is justified only after
-that role is fixed.
+> [!def] CR sufficiency with continuity {#def:complex-analysis-cr-sufficiency}
+> If the first partial derivatives are continuous on an open set and satisfy CR there, then the function is holomorphic on that set.
 
-### Working Method
+> [!def] Complex-linear Jacobian {#def:complex-analysis-complex-linear-jacobian}
+> A real `2 by 2` Jacobian is complex-linear precisely when it has the form `[[a,-b],[b,a]]`.
 
-1. Restate the task in the vocabulary of Complex Analysis.
-2. Identify the object and the condition it must satisfy.
-3. Apply the chapter method: use holomorphic structure, contours, residues, and power series to transfer information.
-4. Record the invariant or hypothesis that makes the move legitimate.
-5. Check the result: verify domain hypotheses, singularities, orientations, and local series behavior.
+> [!def] CR derivative formula {#def:complex-analysis-cr-derivative}
+> When the hypotheses hold, `f'(z)=u_x+i v_x=v_y-i u_y`.
 
-> [!example] Original worked check {#ex:cauchy-riemann-equations-check}
-> **Problem.** Use cauchy riemann equations in a small constructed case.
-> **Setup.** For f(z)=z^2, complex differentiability follows from the same limit in every complex direction.
-> **Steps.**
-> 1. Name the object.
-> 2. State the allowed move.
-> 3. Carry out the move without dropping hypotheses.
-> 4. Check the result against the original condition.
-> **Answer.** The response is acceptable only when the object, move, invariant,
-> and check are all explicit.
-> **Check.** The verification uses the chapter condition rather than copied
-> wording from a source.
+For `f(z)=z^2=(x^2-y^2)+i(2xy)`, the partials satisfy `u_x=v_y=2x` and `u_y=-v_x=-2y`. The derivative recovered from the equations is `2x+i2y=2z`.
+
+The equations describe the matrix shape of multiplication by a complex number. Multiplication by `a+bi` has real matrix `[[a,-b],[b,a]]`, so CR is the coordinate test for complex-linearity.
+
+Pointwise equations alone do not prove holomorphicity on a neighborhood. In this book, use the continuous-partials-on-an-open-set version unless a sharper theorem has been stated.
+
+### Worked Example
+
+> [!example] Cauchy Riemann Equations worked check {#ex:cauchy-riemann-equations-worked-check}
+> **Problem.** Test `f(z)=x^2-y^2+i2xy` for holomorphicity.
+> > **Setup.** The first partial derivatives are continuous everywhere.
+> > **Steps.**
+> > 1. Compute `u_x`, `u_y`, `v_x`, and `v_y`.
+> > 2. Check both CR equations.
+> > 3. Recover the derivative from `u_x+i v_x`.
+> > **Answer.** The function is entire and `f'(z)=2z`.
+> > **Check.** This agrees with direct differentiation of `z^2`.
+
+### Chapter Test
 
 > [!thm] Cauchy Riemann Equations Test {#thm:complex-analysis-cauchy-riemann-equations-test}
-> A solution using cauchy riemann equations is complete when it states the object, names
-> the allowed move, preserves the relevant invariant, and verifies the result
-> by the chapter test.
-> [!proof]
-> Naming the object fixes the type of claim. Naming the move gives the rule
-> being used. Preserving the invariant prevents a disguised change of problem.
-> The final check shows that the proposed answer satisfies the original
-> condition and not merely a similar-looking exercise.
+> A solution using cauchy riemann equations is complete when it identifies the object, states the domain and hypotheses, uses the chapter method, and checks the result against the original condition.
+> > [!proof]
+> > The object and domain determine which definitions apply. The hypotheses license the method: write `f=u+iv`, compute all first partials, verify both equations, and state the regularity and open-set hypotheses. The final check prevents a calculation that solves a nearby problem but not the stated one.
 
 ## Common Failure Mode
 
-The most common failure here is using real-variable intuition while ignoring complex path dependence. The repair is to write the
-object and the test before doing any calculation, proof step, or algorithmic
-transformation.
+Verifying one CR equation or omitting the open-set regularity hypothesis leaves the conclusion unsupported.
 
 ## Practice Directions
 
-- Give one routine example where the chapter method applies directly.
-- Give one near-miss where a hypothesis fails.
-- Explain why the verification test detects the failure.
-- Create a new exercise by changing the object while keeping the same method.
+- calculation: Apply CR to `bar z`.
+- calculation: Use CR for `z^3` in real coordinates.
+- hypothesis: State the missing hypothesis in a CR sufficiency claim.
+- geometry: Which real matrices can be complex derivatives?
 
 ## Replies
 
-To the first objection: procedures are included, but they are organized by the
-object and invariant they act on. To the second: examples help after the
-definition is stable; without the definition, imitation has no reliable target.
+To the first objection: formulas become useful only after the object and invariant are explicit. To the second: domain hypotheses are part of the mathematical claim, not a proofreading step.

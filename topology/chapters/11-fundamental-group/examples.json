@@ -1,14 +1,26 @@
 [
   {
-    "id": "ex:fundamental-group-check",
-    "problem": "Check a constructed fundamental-group response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:constant-loop-identity",
+    "problem": "Explain why the constant loop is the identity in `pi_1(X,x0)`.",
+    "setup": "Use concatenation and path homotopy classes.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Concatenating with the constant loop changes only speed.",
+      "A reparameterization homotopy fixes endpoints.",
+      "The class is unchanged."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The constant-loop class is the identity.",
+    "check": "This is about classes, not literal parametrized equality."
+  },
+  {
+    "id": "ex:circle-generator",
+    "problem": "State what the generator of `pi_1(S^1,1)` represents.",
+    "setup": "Use winding once around the circle.",
+    "steps": [
+      "A counterclockwise loop represents `1 in Z`.",
+      "A clockwise loop represents `-1`.",
+      "Concatenation adds winding numbers."
+    ],
+    "answer": "`pi_1(S^1,1)` is recorded by winding number.",
+    "check": "The computation uses based loop classes."
   }
 ]

@@ -1,14 +1,10 @@
 [
   {
-    "id": "ex:contour-integration-check",
-    "problem": "Check a constructed contour-integration response.",
-    "setup": "Name the object, operation, and verification condition.",
-    "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
-    ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "id": "ex:contour-integration-worked-check",
+    "problem": "Compute `int_gamma z dz` along the segment from `0` to `1+i`.\n>",
+    "setup": "Use `gamma(t)=t(1+i)` for `0<=t<=1`.\n>",
+    "steps": [],
+    "answer": "The integral is `i`.\n>",
+    "check": "The primitive `z^2/2` gives the same endpoint difference."
   }
 ]

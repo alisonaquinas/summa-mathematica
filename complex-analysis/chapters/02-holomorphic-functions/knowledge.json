@@ -3,17 +3,43 @@
   "definitions": [
     {
       "id": "def:complex-analysis-holomorphic-functions",
-      "term": "Holomorphic Functions"
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-complex-derivative",
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-domain",
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-entire-function",
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-local-linearization",
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:complex-analysis-holomorphic-functions-test",
-      "term": "Holomorphic Functions Test"
+      "deps": [
+        "def:complex-analysis-holomorphic-functions",
+        "def:complex-analysis-complex-derivative",
+        "def:complex-analysis-domain",
+        "def:complex-analysis-entire-function",
+        "def:complex-analysis-local-linearization"
+      ]
     }
   ],
   "exports": [
     "def:complex-analysis-holomorphic-functions",
+    "def:complex-analysis-complex-derivative",
+    "def:complex-analysis-domain",
+    "def:complex-analysis-entire-function",
+    "def:complex-analysis-local-linearization",
     "thm:complex-analysis-holomorphic-functions-test"
   ]
 }

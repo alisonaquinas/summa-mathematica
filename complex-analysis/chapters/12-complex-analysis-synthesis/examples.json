@@ -1,14 +1,10 @@
 [
   {
-    "id": "ex:complex-analysis-synthesis-check",
-    "problem": "Check a constructed complex-analysis-synthesis response.",
-    "setup": "Name the object, operation, and verification condition.",
-    "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
-    ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "id": "ex:complex-analysis-synthesis-worked-check",
+    "problem": "Choose a method for `int_{|z|=2} e^z/(z^2+1) dz`.\n>",
+    "setup": "This is a contour integral with isolated simple poles.\n>",
+    "steps": [],
+    "answer": "Use residues and multiply the sum by `2 pi i`.\n>",
+    "check": "The method matches the object and singularity inventory."
   }
 ]

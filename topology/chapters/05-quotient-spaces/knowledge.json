@@ -3,17 +3,43 @@
   "definitions": [
     {
       "id": "def:topology-quotient-spaces",
-      "term": "Quotient Spaces"
+      "deps": []
+    },
+    {
+      "id": "def:topology-quotient-map",
+      "deps": [
+        "def:topology-quotient-spaces"
+      ]
+    },
+    {
+      "id": "def:topology-quotient-topology",
+      "deps": [
+        "def:topology-quotient-spaces"
+      ]
+    },
+    {
+      "id": "def:topology-saturated-set",
+      "deps": [
+        "def:topology-quotient-spaces"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:topology-quotient-spaces-test",
-      "term": "Quotient Spaces Test"
+      "deps": [
+        "def:topology-quotient-spaces",
+        "def:topology-quotient-map",
+        "def:topology-quotient-topology",
+        "def:topology-saturated-set"
+      ]
     }
   ],
   "exports": [
     "def:topology-quotient-spaces",
+    "def:topology-quotient-map",
+    "def:topology-quotient-topology",
+    "def:topology-saturated-set",
     "thm:topology-quotient-spaces-test"
   ]
 }

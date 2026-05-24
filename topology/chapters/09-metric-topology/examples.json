@@ -1,14 +1,26 @@
 [
   {
-    "id": "ex:metric-topology-check",
-    "problem": "Check a constructed metric-topology response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:discrete-metric",
+    "problem": "Show the discrete metric generates the discrete topology.",
+    "setup": "Use `d(x,y)=0` if `x=y` and `1` otherwise.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "For each `x`, `B(x,1/2)={x}`.",
+      "Every subset is a union of singleton balls.",
+      "Therefore every subset is open."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The metric topology is discrete.",
+    "check": "Singleton balls form a basis."
+  },
+  {
+    "id": "ex:usual-ball-open",
+    "problem": "Prove `(a,b)` is open in the usual metric on `R`.",
+    "setup": "Find a ball around each point.",
+    "steps": [
+      "Let `x in (a,b)`.",
+      "Choose `r=min(x-a,b-x)/2`.",
+      "Then `B(x,r) subset (a,b)`."
+    ],
+    "answer": "The interval is open.",
+    "check": "The radius depends on distance to the boundary."
   }
 ]

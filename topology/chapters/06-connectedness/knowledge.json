@@ -3,17 +3,51 @@
   "definitions": [
     {
       "id": "def:topology-connectedness",
-      "term": "Connectedness"
+      "deps": []
+    },
+    {
+      "id": "def:topology-separation",
+      "deps": [
+        "def:topology-connectedness"
+      ]
+    },
+    {
+      "id": "def:topology-connected-space",
+      "deps": [
+        "def:topology-connectedness"
+      ]
+    },
+    {
+      "id": "def:topology-path-connected-space",
+      "deps": [
+        "def:topology-connectedness"
+      ]
+    },
+    {
+      "id": "def:topology-component",
+      "deps": [
+        "def:topology-connectedness"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:topology-connectedness-test",
-      "term": "Connectedness Test"
+      "deps": [
+        "def:topology-connectedness",
+        "def:topology-separation",
+        "def:topology-connected-space",
+        "def:topology-path-connected-space",
+        "def:topology-component"
+      ]
     }
   ],
   "exports": [
     "def:topology-connectedness",
+    "def:topology-separation",
+    "def:topology-connected-space",
+    "def:topology-path-connected-space",
+    "def:topology-component",
     "thm:topology-connectedness-test"
   ]
 }

@@ -1,12 +1,13 @@
 # Aquinas Style Scorecard
 
-score: 16/20
+score: 18/20
 
-- question form: present
-- objections: two learner objections are included
-- contrary section: present
-- main answer: definition and test answer the question
-- replies: replies address both objections
-- logical flow: object, operation, verification
+- question form: explicit chapter question frames the article
+- objections: two serious learner objections are answered
+- contrary section: present and states the governing distinction
+- main answer: definitions, method, theorem, and examples answer the question
+- replies: replies match the stated objections
+- logical flow: object, construction, hypothesis, verification
 - voice: impersonal and restrained
-- term control: core terms are stable
+- term control: anchors and terminology are stable across chapter and sidecars
+- revision note: remediation replaced generic scaffold with topic-specific topology prose, examples, exercises, and source mapping

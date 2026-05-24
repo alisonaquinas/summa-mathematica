@@ -3,9 +3,19 @@ title: Complex Analysis Synthesis
 status: tested
 sources:
   - complex-analysis-repo-derived §12
-kg_deps: []
+kg_deps:
+  thm:complex-analysis-complex-analysis-synthesis-test:
+    - def:complex-analysis-complex-analysis-synthesis
+    - def:complex-analysis-domain-singularity-inventory
+    - def:complex-analysis-local-global-split
+    - def:complex-analysis-method-selection
+    - def:complex-analysis-verification-ledger
 exports:
   - def:complex-analysis-complex-analysis-synthesis
+  - def:complex-analysis-domain-singularity-inventory
+  - def:complex-analysis-local-global-split
+  - def:complex-analysis-method-selection
+  - def:complex-analysis-verification-ledger
   - thm:complex-analysis-complex-analysis-synthesis-test
 ---
 
@@ -13,101 +23,71 @@ exports:
 
 ## Question
 
-How should a learner use complex analysis synthesis in Complex Analysis without relying on
-memorized patterns?
-
-## Learning Targets
-
-- Identify the mathematical object controlled by complex analysis synthesis.
-- State the operation or method that is allowed in this chapter.
-- Check a proposed answer against the original condition, not against memory.
-- Explain one common failure mode and how to avoid it.
-
-## Prerequisites
-
-This chapter assumes the earlier book prerequisites and the preceding chapters
-in this volume. The immediate dependency is conceptual: the learner must know
-what counts as a valid object before applying a method to it.
+How should a learner choose between algebra, series, contour, residue, mapping, and continuation methods?
 
 ## Objections
 
-One objection says that complex analysis synthesis is mainly a list of techniques, so a
-definition-first treatment slows the learner down. Another objection says that
-worked examples are enough because the student can imitate the visible steps.
+One objection says that complex analysis synthesis can be handled by pattern matching once formulas are visible. Another says that the domain hypotheses can be repaired after the computation is done.
 
 ## On The Contrary
 
-A procedure is reliable only when the object, allowed move, and verification
-test are all visible.
+The reliable route is to name the complex object, state the domain, and preserve the invariant that makes the method valid.
 
 ## Main Answer
 
-> [!def] Complex Analysis Synthesis Anchor {#def:complex-analysis-complex-analysis-synthesis}
-> Complex Analysis studies complex-valued functions whose differentiability controls geometry and integrals. This chapter places complex analysis synthesis
-> inside that setting and identifies what can be changed, compared, estimated,
-> or proved without changing the claim being made.
+This chapter's load-bearing content is method triage, domain-singularity inventories, local-global separation, theorem selection, and verification ledgers. The working rule is to identify the object, domain, singularities, and requested output before selecting the theorem or computation.
 
-The useful habit is to separate four pieces.
+> [!def] Complex-analysis method map {#def:complex-analysis-complex-analysis-synthesis}
+> A method map records the object, domain, singularities, boundary data, and target output before choosing a theorem or computation.
 
-| Piece | What to ask in this chapter |
-|-------|-----------------------------|
-| Object | Which object in the chapter is actually under discussion? |
-| Allowed move | How may we use holomorphic structure, contours, residues, and power series to transfer information? |
-| Invariant | What stays true while the representation changes? |
-| Test | How do we verify domain hypotheses, singularities, orientations, and local series behavior? |
+> [!def] Domain-singularity inventory {#def:complex-analysis-domain-singularity-inventory}
+> A domain-singularity inventory lists where the function is holomorphic, where it fails, and which failures lie inside or on relevant contours.
 
-For complex analysis synthesis, the learner should first name the object and then choose the
-method. This order matters because the same visible symbol can have different
-roles in different contexts: it may be data, a variable, a function, a map, a
-space, a graph, an operator, or a statement. The method is justified only after
-that role is fixed.
+> [!def] Local-global split {#def:complex-analysis-local-global-split}
+> The local-global split separates behavior near one point from behavior forced across a connected domain or contour.
 
-### Working Method
+> [!def] Method selection {#def:complex-analysis-method-selection}
+> Method selection chooses algebra, CR equations, power series, Cauchy theory, residues, conformal maps, harmonic methods, or continuation according to hypotheses.
 
-1. Restate the task in the vocabulary of Complex Analysis.
-2. Identify the object and the condition it must satisfy.
-3. Apply the chapter method: use holomorphic structure, contours, residues, and power series to transfer information.
-4. Record the invariant or hypothesis that makes the move legitimate.
-5. Check the result: verify domain hypotheses, singularities, orientations, and local series behavior.
+> [!def] Verification ledger {#def:complex-analysis-verification-ledger}
+> A verification ledger records the hypotheses checked, the theorem used, and the final consistency test.
 
-> [!example] Original worked check {#ex:complex-analysis-synthesis-check}
-> **Problem.** Use complex analysis synthesis in a small constructed case.
-> **Setup.** For f(z)=z^2, complex differentiability follows from the same limit in every complex direction.
-> **Steps.**
-> 1. Name the object.
-> 2. State the allowed move.
-> 3. Carry out the move without dropping hypotheses.
-> 4. Check the result against the original condition.
-> **Answer.** The response is acceptable only when the object, move, invariant,
-> and check are all explicit.
-> **Check.** The verification uses the chapter condition rather than copied
-> wording from a source.
+Start with an inventory: object, domain, known hypotheses, singularities, boundary data, and requested output. This prevents method choice from becoming guesswork.
+
+Local questions usually ask for a derivative, CR check, Taylor or Laurent coefficient, pole order, or conformality test. Global questions usually ask for a contour integral, zero count, continuation, or boundary-controlled value.
+
+A final answer needs a verification ledger. A correct-looking computation is unfinished until the theorem hypotheses and final result check have been stated.
+
+### Worked Example
+
+> [!example] Complex Analysis Synthesis worked check {#ex:complex-analysis-synthesis-worked-check}
+> **Problem.** Choose a method for `int_{|z|=2} e^z/(z^2+1) dz`.
+> > **Setup.** This is a contour integral with isolated simple poles.
+> > **Steps.**
+> > 1. List the poles `i` and `-i`.
+> > 2. Check both are inside the contour.
+> > 3. Choose the residue theorem.
+> > **Answer.** Use residues and multiply the sum by `2 pi i`.
+> > **Check.** The method matches the object and singularity inventory.
+
+### Chapter Test
 
 > [!thm] Complex Analysis Synthesis Test {#thm:complex-analysis-complex-analysis-synthesis-test}
-> A solution using complex analysis synthesis is complete when it states the object, names
-> the allowed move, preserves the relevant invariant, and verifies the result
-> by the chapter test.
-> [!proof]
-> Naming the object fixes the type of claim. Naming the move gives the rule
-> being used. Preserving the invariant prevents a disguised change of problem.
-> The final check shows that the proposed answer satisfies the original
-> condition and not merely a similar-looking exercise.
+> A solution using complex analysis synthesis is complete when it identifies the object, states the domain and hypotheses, uses the chapter method, and checks the result against the original condition.
+> > [!proof]
+> > The object and domain determine which definitions apply. The hypotheses license the method: identify the object, domain, singularities, and requested output before selecting the theorem or computation. The final check prevents a calculation that solves a nearby problem but not the stated one.
 
 ## Common Failure Mode
 
-The most common failure here is using real-variable intuition while ignoring complex path dependence. The repair is to write the
-object and the test before doing any calculation, proof step, or algorithmic
-transformation.
+Choosing a familiar theorem before checking hypotheses leads to elegant wrong answers.
 
 ## Practice Directions
 
-- Give one routine example where the chapter method applies directly.
-- Give one near-miss where a hypothesis fails.
-- Explain why the verification test detects the failure.
-- Create a new exercise by changing the object while keeping the same method.
+- triage: Which method tests holomorphicity from partial derivatives?
+- triage: Which method evaluates `int_C f(z)/(z-a) dz`?
+- inventory: What should be listed before residues?
+- mapping: When is a conformal map natural?
 
 ## Replies
 
-To the first objection: procedures are included, but they are organized by the
-object and invariant they act on. To the second: examples help after the
-definition is stable; without the definition, imitation has no reliable target.
+To the first objection: formulas become useful only after the object and invariant are explicit. To the second: domain hypotheses are part of the mathematical claim, not a proofreading step.

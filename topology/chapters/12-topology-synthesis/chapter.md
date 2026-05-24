@@ -3,9 +3,24 @@ title: Topology Synthesis
 status: tested
 sources:
   - topology-repo-derived §12
-kg_deps: []
+kg_deps:
+  def:topology-topology-synthesis: []
+  def:topology-topology-synthesis:
+    - def:topology-topology-synthesis
+  def:topology-construction-check:
+    - def:topology-topology-synthesis
+  def:topology-invariant-check:
+    - def:topology-topology-synthesis
+  thm:topology-topology-synthesis-test:
+    - def:topology-topology-synthesis
+    - def:topology-topology-synthesis
+    - def:topology-construction-check
+    - def:topology-invariant-check
 exports:
   - def:topology-topology-synthesis
+  - def:topology-topology-synthesis
+  - def:topology-construction-check
+  - def:topology-invariant-check
   - thm:topology-topology-synthesis-test
 ---
 
@@ -13,101 +28,86 @@ exports:
 
 ## Question
 
-How should a learner use topology synthesis in Topology without relying on
-memorized patterns?
-
-## Learning Targets
-
-- Identify the mathematical object controlled by topology synthesis.
-- State the operation or method that is allowed in this chapter.
-- Check a proposed answer against the original condition, not against memory.
-- Explain one common failure mode and how to avoid it.
-
-## Prerequisites
-
-This chapter assumes the earlier book prerequisites and the preceding chapters
-in this volume. The immediate dependency is conceptual: the learner must know
-what counts as a valid object before applying a method to it.
+How do point-set constructions and algebraic invariants work together in a topology problem?
 
 ## Objections
 
-One objection says that topology synthesis is mainly a list of techniques, so a
-definition-first treatment slows the learner down. Another objection says that
-worked examples are enough because the student can imitate the visible steps.
+One objection says point-set topology and algebraic topology are separate subjects.
+
+Another objection says the correct invariant can be guessed from the picture.
 
 ## On The Contrary
 
-A procedure is reliable only when the object, allowed move, and verification
-test are all visible.
+Topology problems often have two layers: construct the space correctly, then choose an invariant or theorem that respects that construction.
 
 ## Main Answer
 
-> [!def] Topology Synthesis Anchor {#def:topology-topology-synthesis}
-> Topology studies spaces described by open sets, continuity, compactness, connectedness, and quotient data. This chapter places topology synthesis
-> inside that setting and identifies what can be changed, compared, estimated,
-> or proved without changing the claim being made.
+> [!def] Topology Synthesis {#def:topology-topology-synthesis}
+> Topology synthesis are treated here through explicit data, allowed tests, and verification obligations.
 
-The useful habit is to separate four pieces.
+> [!def] Topology Synthesis {#def:topology-topology-synthesis}
+> Topology synthesis combines open-set constructions, separation or compactness hypotheses, and homotopy invariants without changing the space under study.
 
-| Piece | What to ask in this chapter |
-|-------|-----------------------------|
-| Object | Which object in the chapter is actually under discussion? |
-| Allowed move | How may we reason from neighborhoods and inverse images instead of coordinates? |
-| Invariant | What stays true while the representation changes? |
-| Test | How do we verify the definition for arbitrary open sets, covers, paths, or equivalence classes? |
+> [!def] Construction Check {#def:topology-construction-check}
+> A construction check identifies whether the space uses subspace, product, quotient, metric, or another topology.
 
-For topology synthesis, the learner should first name the object and then choose the
-method. This order matters because the same visible symbol can have different
-roles in different contexts: it may be data, a variable, a function, a map, a
-space, a graph, an operator, or a statement. The method is justified only after
-that role is fixed.
+> [!def] Invariant Check {#def:topology-invariant-check}
+> An invariant check uses a property preserved by homeomorphism or homotopy equivalence.
+
+The working discipline in this chapter is to state the topology before applying a theorem.
+
+A reliable solution first asks how the space was made.
+
+After the construction is stable, choose the property or invariant.
+
+A synthesis proof records construction, property, theorem, hypotheses, conclusion, and a countercheck against illegal shortcuts.
 
 ### Working Method
 
-1. Restate the task in the vocabulary of Topology.
-2. Identify the object and the condition it must satisfy.
-3. Apply the chapter method: reason from neighborhoods and inverse images instead of coordinates.
-4. Record the invariant or hypothesis that makes the move legitimate.
-5. Check the result: verify the definition for arbitrary open sets, covers, paths, or equivalence classes.
-
-> [!example] Original worked check {#ex:topology-synthesis-check}
-> **Problem.** Use topology synthesis in a small constructed case.
-> **Setup.** A map is continuous when the inverse image of every open set is open.
-> **Steps.**
-> 1. Name the object.
-> 2. State the allowed move.
-> 3. Carry out the move without dropping hypotheses.
-> 4. Check the result against the original condition.
-> **Answer.** The response is acceptable only when the object, move, invariant,
-> and check are all explicit.
-> **Check.** The verification uses the chapter condition rather than copied
-> wording from a source.
+1. Identify how the space is built.
+2. List the open-set test attached to that construction.
+3. Choose the invariant or theorem.
+4. Verify hypotheses such as Hausdorff, compact, path-connected, or basepoint conditions.
+5. Conclude in the language of the original problem.
 
 > [!thm] Topology Synthesis Test {#thm:topology-topology-synthesis-test}
-> A solution using topology synthesis is complete when it states the object, names
-> the allowed move, preserves the relevant invariant, and verifies the result
-> by the chapter test.
+> A solution about topology synthesis is complete when it identifies the space and topology, states the relevant definition or construction, checks all hypotheses, performs the required open-set, cover, path, or invariant test, and explains why the conclusion is preserved.
 > [!proof]
-> Naming the object fixes the type of claim. Naming the move gives the rule
-> being used. Preserving the invariant prevents a disguised change of problem.
-> The final check shows that the proposed answer satisfies the original
-> condition and not merely a similar-looking exercise.
+> The space and topology fix the object. The definition or construction supplies the legal test. Hypothesis checks prevent importing stronger metric, Hausdorff, compactness, or path assumptions. The final verification shows that the conclusion follows from the topology actually present.
+
+> [!example] Quotient Circle Synthesis {#ex:quotient-circle-synthesis}
+> **Problem.** Show how to analyze `[0,1]/{0~1}` as a circle-like space.
+> **Setup.** Combine quotient construction with an invariant plan.
+> **Steps.**
+> 1. The topology is quotient.
+> 2. The quotient compares to `S^1` by `t |-> (cos 2*pi*t, sin 2*pi*t)`.
+> 3. Then connectedness, compactness, and `pi_1=Z` become available.
+> **Answer.** Construction check comes before invariant claims.
+> **Check.** Endpoint identification cannot be replaced by arbitrary representatives.
+
+> [!example] Compact Hausdorff Synthesis {#ex:compact-hausdorff-synthesis}
+> **Problem.** Use compactness and Hausdorff hypotheses to prove a compact subset is closed.
+> **Setup.** This is theorem-selection synthesis.
+> **Steps.**
+> 1. Take `x` outside compact `K`.
+> 2. Separate `x` from each `k in K` by Hausdorff neighborhoods.
+> 3. Compactness extracts finitely many neighborhoods covering `K`; intersect the corresponding neighborhoods of `x`.
+> **Answer.** The complement of `K` is open, so `K` is closed.
+> **Check.** Both compactness and Hausdorff separation are used.
 
 ## Common Failure Mode
 
-The most common failure here is importing metric assumptions into a topological space that has no chosen metric. The repair is to write the
-object and the test before doing any calculation, proof step, or algorithmic
-transformation.
+The common failure is applying an invariant before the space construction is verified. Repair it by returning to the exact definition.
 
 ## Practice Directions
 
-- Give one routine example where the chapter method applies directly.
-- Give one near-miss where a hypothesis fails.
-- Explain why the verification test detects the failure.
-- Create a new exercise by changing the object while keeping the same method.
+- Verify a routine example directly from the definition.
+- Diagnose a near-miss where one hypothesis fails.
+- Build an example in a finite space or a familiar metric space.
+- Explain which theorem is legal and which stronger theorem would need more hypotheses.
 
 ## Replies
 
-To the first objection: procedures are included, but they are organized by the
-object and invariant they act on. To the second: examples help after the
-definition is stable; without the definition, imitation has no reliable target.
+To the first objection: The two parts interact: point-set hypotheses control whether algebraic and compactness arguments are legal.
+
+To the second objection: Pictures help choose an invariant, but topology determines whether it applies.

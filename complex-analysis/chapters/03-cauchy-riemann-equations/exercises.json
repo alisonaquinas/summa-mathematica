@@ -1,30 +1,84 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:cauchy-riemann-equations-concept",
+      "type": "calculation",
+      "anchor": "exr:cauchy-riemann-equations-cr-zbar",
       "difficulty": "routine",
-      "originality_signature": "cauchy-riemann-equations-concept-original",
-      "solution_anchor": "sol:cauchy-riemann-equations-concept"
+      "prompt": "Apply CR to `bar z`.",
+      "originality_signature": "complex-cauchy-riemann-equations-cr-zbar-original",
+      "solution_anchor": "sol:cauchy-riemann-equations-cr-zbar"
+    },
+    {
+      "type": "calculation",
+      "anchor": "exr:cauchy-riemann-equations-cr-polynomial",
+      "difficulty": "routine",
+      "prompt": "Use CR for `z^3` in real coordinates.",
+      "originality_signature": "complex-cauchy-riemann-equations-cr-polynomial-original",
+      "solution_anchor": "sol:cauchy-riemann-equations-cr-polynomial"
+    },
+    {
+      "type": "hypothesis",
+      "anchor": "exr:cauchy-riemann-equations-cr-continuity",
+      "difficulty": "medium",
+      "prompt": "State the missing hypothesis in a CR sufficiency claim.",
+      "originality_signature": "complex-cauchy-riemann-equations-cr-continuity-original",
+      "solution_anchor": "sol:cauchy-riemann-equations-cr-continuity"
+    },
+    {
+      "type": "geometry",
+      "anchor": "exr:cauchy-riemann-equations-jacobian-shape",
+      "difficulty": "medium",
+      "prompt": "Which real matrices can be complex derivatives?",
+      "originality_signature": "complex-cauchy-riemann-equations-jacobian-shape-original",
+      "solution_anchor": "sol:cauchy-riemann-equations-jacobian-shape"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:cauchy-riemann-equations-single-point-cr",
+      "difficulty": "medium",
+      "prompt": "Why is CR at one point not enough for holomorphicity nearby?",
+      "originality_signature": "complex-cauchy-riemann-equations-single-point-cr-original",
+      "solution_anchor": "sol:cauchy-riemann-equations-single-point-cr"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:cauchy-riemann-equations-synthesis",
-      "difficulty": "medium",
-      "originality_signature": "cauchy-riemann-equations-synthesis-original",
-      "solution_anchor": "sol:cauchy-riemann-equations-synthesis"
+      "anchor": "exr:cauchy-riemann-equations-recover-derivative",
+      "difficulty": "challenge",
+      "prompt": "If `u_x=4`, `u_y=-3`, `v_x=3`, `v_y=4`, find `f'`.",
+      "originality_signature": "complex-cauchy-riemann-equations-recover-derivative-original",
+      "solution_anchor": "sol:cauchy-riemann-equations-recover-derivative"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:cauchy-riemann-equations-concept",
-      "exercise_anchor": "exr:cauchy-riemann-equations-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:cauchy-riemann-equations-cr-zbar",
+      "exercise_anchor": "exr:cauchy-riemann-equations-cr-zbar",
+      "solution": "`u_x=1` and `v_y=-1`, so CR fails everywhere."
     },
     {
-      "anchor": "sol:cauchy-riemann-equations-synthesis",
-      "exercise_anchor": "exr:cauchy-riemann-equations-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:cauchy-riemann-equations-cr-polynomial",
+      "exercise_anchor": "exr:cauchy-riemann-equations-cr-polynomial",
+      "solution": "The expanded real and imaginary parts satisfy CR and give derivative `3z^2`."
+    },
+    {
+      "anchor": "sol:cauchy-riemann-equations-cr-continuity",
+      "exercise_anchor": "exr:cauchy-riemann-equations-cr-continuity",
+      "solution": "Continuous first partials on an open set are a standard sufficient hypothesis."
+    },
+    {
+      "anchor": "sol:cauchy-riemann-equations-jacobian-shape",
+      "exercise_anchor": "exr:cauchy-riemann-equations-jacobian-shape",
+      "solution": "Exactly matrices `[[a,-b],[b,a]]`."
+    },
+    {
+      "anchor": "sol:cauchy-riemann-equations-single-point-cr",
+      "exercise_anchor": "exr:cauchy-riemann-equations-single-point-cr",
+      "solution": "Holomorphicity is a neighborhood property."
+    },
+    {
+      "anchor": "sol:cauchy-riemann-equations-recover-derivative",
+      "exercise_anchor": "exr:cauchy-riemann-equations-recover-derivative",
+      "solution": "`f'=4+3i`."
     }
   ]
 }

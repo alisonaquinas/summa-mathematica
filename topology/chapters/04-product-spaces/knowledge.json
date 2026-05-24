@@ -3,17 +3,43 @@
   "definitions": [
     {
       "id": "def:topology-product-spaces",
-      "term": "Product Spaces"
+      "deps": []
+    },
+    {
+      "id": "def:topology-product-topology",
+      "deps": [
+        "def:topology-product-spaces"
+      ]
+    },
+    {
+      "id": "def:topology-basic-product-open",
+      "deps": [
+        "def:topology-product-spaces"
+      ]
+    },
+    {
+      "id": "def:topology-projection-map",
+      "deps": [
+        "def:topology-product-spaces"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:topology-product-spaces-test",
-      "term": "Product Spaces Test"
+      "deps": [
+        "def:topology-product-spaces",
+        "def:topology-product-topology",
+        "def:topology-basic-product-open",
+        "def:topology-projection-map"
+      ]
     }
   ],
   "exports": [
     "def:topology-product-spaces",
+    "def:topology-product-topology",
+    "def:topology-basic-product-open",
+    "def:topology-projection-map",
     "thm:topology-product-spaces-test"
   ]
 }

@@ -3,9 +3,19 @@ title: Residues
 status: tested
 sources:
   - complex-analysis-repo-derived §7
-kg_deps: []
+kg_deps:
+  thm:complex-analysis-residues-test:
+    - def:complex-analysis-residues
+    - def:complex-analysis-laurent-series
+    - def:complex-analysis-isolated-singularity
+    - def:complex-analysis-pole-order
+    - def:complex-analysis-residue-theorem
 exports:
   - def:complex-analysis-residues
+  - def:complex-analysis-laurent-series
+  - def:complex-analysis-isolated-singularity
+  - def:complex-analysis-pole-order
+  - def:complex-analysis-residue-theorem
   - thm:complex-analysis-residues-test
 ---
 
@@ -13,101 +23,71 @@ exports:
 
 ## Question
 
-How should a learner use residues in Complex Analysis without relying on
-memorized patterns?
-
-## Learning Targets
-
-- Identify the mathematical object controlled by residues.
-- State the operation or method that is allowed in this chapter.
-- Check a proposed answer against the original condition, not against memory.
-- Explain one common failure mode and how to avoid it.
-
-## Prerequisites
-
-This chapter assumes the earlier book prerequisites and the preceding chapters
-in this volume. The immediate dependency is conceptual: the learner must know
-what counts as a valid object before applying a method to it.
+How do isolated singularities reduce contour integrals to local coefficients?
 
 ## Objections
 
-One objection says that residues is mainly a list of techniques, so a
-definition-first treatment slows the learner down. Another objection says that
-worked examples are enough because the student can imitate the visible steps.
+One objection says that residues can be handled by pattern matching once formulas are visible. Another says that the domain hypotheses can be repaired after the computation is done.
 
 ## On The Contrary
 
-A procedure is reliable only when the object, allowed move, and verification
-test are all visible.
+The reliable route is to name the complex object, state the domain, and preserve the invariant that makes the method valid.
 
 ## Main Answer
 
-> [!def] Residues Anchor {#def:complex-analysis-residues}
-> Complex Analysis studies complex-valued functions whose differentiability controls geometry and integrals. This chapter places residues
-> inside that setting and identifies what can be changed, compared, estimated,
-> or proved without changing the claim being made.
+This chapter's load-bearing content is Laurent series, isolated singularities, residues, poles, and the residue theorem. The working rule is to locate singularities, keep only those inside the contour, compute residues, and multiply their sum by `2 pi i` with orientation.
 
-The useful habit is to separate four pieces.
+> [!def] Residue {#def:complex-analysis-residues}
+> The residue of `f` at an isolated singularity `a` is the coefficient of `(z-a)^(-1)` in the Laurent expansion.
 
-| Piece | What to ask in this chapter |
-|-------|-----------------------------|
-| Object | Which object in the chapter is actually under discussion? |
-| Allowed move | How may we use holomorphic structure, contours, residues, and power series to transfer information? |
-| Invariant | What stays true while the representation changes? |
-| Test | How do we verify domain hypotheses, singularities, orientations, and local series behavior? |
+> [!def] Laurent series {#def:complex-analysis-laurent-series}
+> A Laurent series permits negative powers and represents a function on an annulus around a singular point.
 
-For residues, the learner should first name the object and then choose the
-method. This order matters because the same visible symbol can have different
-roles in different contexts: it may be data, a variable, a function, a map, a
-space, a graph, an operator, or a statement. The method is justified only after
-that role is fixed.
+> [!def] Isolated singularity {#def:complex-analysis-isolated-singularity}
+> An isolated singularity is a point where `f` may fail to be holomorphic but is holomorphic on a punctured disk around it.
 
-### Working Method
+> [!def] Pole order {#def:complex-analysis-pole-order}
+> A pole of order `m` at `a` is a singularity where `(z-a)^m f(z)` becomes holomorphic and nonzero at `a`.
 
-1. Restate the task in the vocabulary of Complex Analysis.
-2. Identify the object and the condition it must satisfy.
-3. Apply the chapter method: use holomorphic structure, contours, residues, and power series to transfer information.
-4. Record the invariant or hypothesis that makes the move legitimate.
-5. Check the result: verify domain hypotheses, singularities, orientations, and local series behavior.
+> [!def] Residue theorem {#def:complex-analysis-residue-theorem}
+> For a meromorphic function inside and on a positively oriented contour, the integral equals `2 pi i` times the sum of residues inside.
 
-> [!example] Original worked check {#ex:residues-check}
-> **Problem.** Use residues in a small constructed case.
-> **Setup.** For f(z)=z^2, complex differentiability follows from the same limit in every complex direction.
-> **Steps.**
-> 1. Name the object.
-> 2. State the allowed move.
-> 3. Carry out the move without dropping hypotheses.
-> 4. Check the result against the original condition.
-> **Answer.** The response is acceptable only when the object, move, invariant,
-> and check are all explicit.
-> **Check.** The verification uses the chapter condition rather than copied
-> wording from a source.
+In a Laurent series, every term except `(z-a)^(-1)` integrates to zero around a small circle centered at `a`. That coefficient is exactly what the contour detects.
+
+At a simple pole of `g/h`, with `h(a)=0` and `h'(a) not=0`, the residue is `g(a)/h'(a)`. For higher-order poles, expand or use the derivative formula carefully.
+
+The residue theorem turns a global contour integral into a finite local inventory of singularities inside the contour.
+
+### Worked Example
+
+> [!example] Residues worked check {#ex:residues-worked-check}
+> **Problem.** Evaluate `int_{|z|=2} e^z/(z^2+1) dz`.
+> > **Setup.** The simple poles `i` and `-i` are both inside.
+> > **Steps.**
+> > 1. Factor the denominator.
+> > 2. Compute residues `e^i/(2i)` and `e^{-i}/(-2i)`.
+> > 3. Sum and multiply by `2 pi i`.
+> > **Answer.** The integral is `2 pi i sin(1)`.
+> > **Check.** Both poles are inside and no pole lies on the contour.
+
+### Chapter Test
 
 > [!thm] Residues Test {#thm:complex-analysis-residues-test}
-> A solution using residues is complete when it states the object, names
-> the allowed move, preserves the relevant invariant, and verifies the result
-> by the chapter test.
-> [!proof]
-> Naming the object fixes the type of claim. Naming the move gives the rule
-> being used. Preserving the invariant prevents a disguised change of problem.
-> The final check shows that the proposed answer satisfies the original
-> condition and not merely a similar-looking exercise.
+> A solution using residues is complete when it identifies the object, states the domain and hypotheses, uses the chapter method, and checks the result against the original condition.
+> > [!proof]
+> > The object and domain determine which definitions apply. The hypotheses license the method: locate singularities, keep only those inside the contour, compute residues, and multiply their sum by `2 pi i` with orientation. The final check prevents a calculation that solves a nearby problem but not the stated one.
 
 ## Common Failure Mode
 
-The most common failure here is using real-variable intuition while ignoring complex path dependence. The repair is to write the
-object and the test before doing any calculation, proof step, or algorithmic
-transformation.
+Including singularities outside the contour corrupts the residue sum.
 
 ## Practice Directions
 
-- Give one routine example where the chapter method applies directly.
-- Give one near-miss where a hypothesis fails.
-- Explain why the verification test detects the failure.
-- Create a new exercise by changing the object while keeping the same method.
+- residue: Find the residue of `1/(z-3)` at `3`.
+- residue: Find the residue of `cos z/(z-pi/2)` at `pi/2`.
+- classification: What is the pole order of `1/(z-1)^4`?
+- integral: Compute `int_{|z|=2} 1/(z-1) dz`.
 
 ## Replies
 
-To the first objection: procedures are included, but they are organized by the
-object and invariant they act on. To the second: examples help after the
-definition is stable; without the definition, imitation has no reliable target.
+To the first objection: formulas become useful only after the object and invariant are explicit. To the second: domain hypotheses are part of the mathematical claim, not a proofreading step.

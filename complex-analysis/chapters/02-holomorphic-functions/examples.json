@@ -1,14 +1,10 @@
 [
   {
-    "id": "ex:holomorphic-functions-check",
-    "problem": "Check a constructed holomorphic-functions response.",
-    "setup": "Name the object, operation, and verification condition.",
-    "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
-    ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "id": "ex:holomorphic-functions-worked-check",
+    "problem": "Decide whether `f(z)=z^2+3z` is holomorphic and find the derivative.\n>",
+    "setup": "Polynomial terms are built from additions and products of `z`.\n>",
+    "steps": [],
+    "answer": "The derivative is `2z+3`, so the function is entire.\n>",
+    "check": "The quotient has a unique complex limit."
   }
 ]

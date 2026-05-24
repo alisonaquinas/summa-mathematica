@@ -3,17 +3,43 @@
   "definitions": [
     {
       "id": "def:complex-analysis-complex-analysis-synthesis",
-      "term": "Complex Analysis Synthesis"
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-domain-singularity-inventory",
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-local-global-split",
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-method-selection",
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-verification-ledger",
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:complex-analysis-complex-analysis-synthesis-test",
-      "term": "Complex Analysis Synthesis Test"
+      "deps": [
+        "def:complex-analysis-complex-analysis-synthesis",
+        "def:complex-analysis-domain-singularity-inventory",
+        "def:complex-analysis-local-global-split",
+        "def:complex-analysis-method-selection",
+        "def:complex-analysis-verification-ledger"
+      ]
     }
   ],
   "exports": [
     "def:complex-analysis-complex-analysis-synthesis",
+    "def:complex-analysis-domain-singularity-inventory",
+    "def:complex-analysis-local-global-split",
+    "def:complex-analysis-method-selection",
+    "def:complex-analysis-verification-ledger",
     "thm:complex-analysis-complex-analysis-synthesis-test"
   ]
 }

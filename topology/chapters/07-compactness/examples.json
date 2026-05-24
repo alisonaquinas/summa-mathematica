@@ -1,14 +1,26 @@
 [
   {
-    "id": "ex:compactness-check",
-    "problem": "Check a constructed compactness response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:finite-space-compact",
+    "problem": "Prove every finite topological space is compact.",
+    "setup": "Use any open cover.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "List the finitely many points.",
+      "Choose one cover set containing each point.",
+      "The chosen finite subcollection covers the space."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "Every finite topological space is compact.",
+    "check": "No metric language was used."
+  },
+  {
+    "id": "ex:continuous-image-compact",
+    "problem": "Prove the continuous image of a compact space is compact.",
+    "setup": "Pull back an open cover of the image.",
+    "steps": [
+      "Let `{V_a}` cover `f(X)`.",
+      "Then `{f^{-1}(V_a)}` covers `X`.",
+      "Compactness gives finitely many inverse images and hence finitely many `V_a`."
+    ],
+    "answer": "The image is compact.",
+    "check": "The finite subcover downstairs comes from compactness upstairs."
   }
 ]

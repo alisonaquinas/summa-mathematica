@@ -1,30 +1,84 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:complex-numbers-concept",
+      "type": "calculation",
+      "anchor": "exr:complex-numbers-complex-division",
       "difficulty": "routine",
-      "originality_signature": "complex-numbers-concept-original",
-      "solution_anchor": "sol:complex-numbers-concept"
+      "prompt": "Compute `(4+i)/(2-3i)` and state the conjugate step.",
+      "originality_signature": "complex-complex-numbers-complex-division-original",
+      "solution_anchor": "sol:complex-numbers-complex-division"
+    },
+    {
+      "type": "geometry",
+      "anchor": "exr:complex-numbers-modulus-argument",
+      "difficulty": "routine",
+      "prompt": "Convert `-sqrt(3)+i` to polar form.",
+      "originality_signature": "complex-complex-numbers-modulus-argument-original",
+      "solution_anchor": "sol:complex-numbers-modulus-argument"
+    },
+    {
+      "type": "roots",
+      "anchor": "exr:complex-numbers-fourth-roots",
+      "difficulty": "medium",
+      "prompt": "List the fourth roots of `16`.",
+      "originality_signature": "complex-complex-numbers-fourth-roots-original",
+      "solution_anchor": "sol:complex-numbers-fourth-roots"
+    },
+    {
+      "type": "topology",
+      "anchor": "exr:complex-numbers-open-disk-test",
+      "difficulty": "medium",
+      "prompt": "Explain why `D(1+i,2)` is open in `C`.",
+      "originality_signature": "complex-complex-numbers-open-disk-test-original",
+      "solution_anchor": "sol:complex-numbers-open-disk-test"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:complex-numbers-argument-error",
+      "difficulty": "medium",
+      "prompt": "A solution takes only the principal argument when finding cube roots. Diagnose the failure.",
+      "originality_signature": "complex-complex-numbers-argument-error-original",
+      "solution_anchor": "sol:complex-numbers-argument-error"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:complex-numbers-synthesis",
-      "difficulty": "medium",
-      "originality_signature": "complex-numbers-synthesis-original",
-      "solution_anchor": "sol:complex-numbers-synthesis"
+      "anchor": "exr:complex-numbers-algebra-geometry-choice",
+      "difficulty": "challenge",
+      "prompt": "Choose rectangular or polar form to compute `(1+i)^8`.",
+      "originality_signature": "complex-complex-numbers-algebra-geometry-choice-original",
+      "solution_anchor": "sol:complex-numbers-algebra-geometry-choice"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:complex-numbers-concept",
-      "exercise_anchor": "exr:complex-numbers-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:complex-numbers-complex-division",
+      "exercise_anchor": "exr:complex-numbers-complex-division",
+      "solution": "Multiply by `2+3i`; the quotient is `(5+14i)/13`."
     },
     {
-      "anchor": "sol:complex-numbers-synthesis",
-      "exercise_anchor": "exr:complex-numbers-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:complex-numbers-modulus-argument",
+      "exercise_anchor": "exr:complex-numbers-modulus-argument",
+      "solution": "The modulus is `2` and one argument is `5 pi/6`, so `2e^{5 pi i/6}`."
+    },
+    {
+      "anchor": "sol:complex-numbers-fourth-roots",
+      "exercise_anchor": "exr:complex-numbers-fourth-roots",
+      "solution": "They are `2`, `2i`, `-2`, and `-2i`."
+    },
+    {
+      "anchor": "sol:complex-numbers-open-disk-test",
+      "exercise_anchor": "exr:complex-numbers-open-disk-test",
+      "solution": "Each point inside has a smaller disk that remains inside."
+    },
+    {
+      "anchor": "sol:complex-numbers-argument-error",
+      "exercise_anchor": "exr:complex-numbers-argument-error",
+      "solution": "All arguments `theta+2 pi k` must be included before division by three."
+    },
+    {
+      "anchor": "sol:complex-numbers-algebra-geometry-choice",
+      "exercise_anchor": "exr:complex-numbers-algebra-geometry-choice",
+      "solution": "Polar form gives `(sqrt(2))^8 e^{2 pi i}=16`."
     }
   ]
 }

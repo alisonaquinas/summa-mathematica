@@ -3,17 +3,43 @@
   "definitions": [
     {
       "id": "def:complex-analysis-cauchy-riemann-equations",
-      "term": "Cauchy Riemann Equations"
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-real-coordinate-form",
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-cr-sufficiency",
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-complex-linear-jacobian",
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-cr-derivative",
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:complex-analysis-cauchy-riemann-equations-test",
-      "term": "Cauchy Riemann Equations Test"
+      "deps": [
+        "def:complex-analysis-cauchy-riemann-equations",
+        "def:complex-analysis-real-coordinate-form",
+        "def:complex-analysis-cr-sufficiency",
+        "def:complex-analysis-complex-linear-jacobian",
+        "def:complex-analysis-cr-derivative"
+      ]
     }
   ],
   "exports": [
     "def:complex-analysis-cauchy-riemann-equations",
+    "def:complex-analysis-real-coordinate-form",
+    "def:complex-analysis-cr-sufficiency",
+    "def:complex-analysis-complex-linear-jacobian",
+    "def:complex-analysis-cr-derivative",
     "thm:complex-analysis-cauchy-riemann-equations-test"
   ]
 }

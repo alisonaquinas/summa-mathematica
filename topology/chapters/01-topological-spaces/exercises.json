@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:topological-spaces-concept",
+      "type": "definition-check",
+      "anchor": "exr:topology-topological-spaces-routine",
       "difficulty": "routine",
-      "originality_signature": "topological-spaces-concept-original",
-      "solution_anchor": "sol:topological-spaces-concept"
+      "originality_signature": "topology-01-topological-spaces-routine-clean-room",
+      "solution_anchor": "sol:topology-topological-spaces-routine"
+    },
+    {
+      "type": "conceptual-explanation",
+      "anchor": "exr:topology-topological-spaces-concept",
+      "difficulty": "medium",
+      "originality_signature": "topology-01-topological-spaces-concept-clean-room",
+      "solution_anchor": "sol:topology-topological-spaces-concept"
+    },
+    {
+      "type": "proof",
+      "anchor": "exr:topology-topological-spaces-proof",
+      "difficulty": "medium",
+      "originality_signature": "topology-01-topological-spaces-proof-clean-room",
+      "solution_anchor": "sol:topology-topological-spaces-proof"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:topological-spaces-synthesis",
+      "anchor": "exr:topology-topological-spaces-synthesis",
+      "difficulty": "challenge",
+      "originality_signature": "topology-01-topological-spaces-synthesis-clean-room",
+      "solution_anchor": "sol:topology-topological-spaces-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:topology-topological-spaces-diagnosis",
       "difficulty": "medium",
-      "originality_signature": "topological-spaces-synthesis-original",
-      "solution_anchor": "sol:topological-spaces-synthesis"
+      "originality_signature": "topology-01-topological-spaces-diagnosis-clean-room",
+      "solution_anchor": "sol:topology-topological-spaces-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:topological-spaces-concept",
-      "exercise_anchor": "exr:topological-spaces-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:topology-topological-spaces-routine",
+      "exercise_anchor": "exr:topology-topological-spaces-routine",
+      "solution": "Use `def:topology-topological-spaces` and `thm:topology-topological-spaces-test`: identify the topology and hypotheses, perform the definition-check task, and verify the conclusion against the original definition."
     },
     {
-      "anchor": "sol:topological-spaces-synthesis",
-      "exercise_anchor": "exr:topological-spaces-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:topology-topological-spaces-concept",
+      "exercise_anchor": "exr:topology-topological-spaces-concept",
+      "solution": "Use `def:topology-topological-spaces` and `thm:topology-topological-spaces-test`: identify the topology and hypotheses, perform the conceptual-explanation task, and verify the conclusion against the original definition."
+    },
+    {
+      "anchor": "sol:topology-topological-spaces-proof",
+      "exercise_anchor": "exr:topology-topological-spaces-proof",
+      "solution": "Use `def:topology-topological-spaces` and `thm:topology-topological-spaces-test`: identify the topology and hypotheses, perform the proof task, and verify the conclusion against the original definition."
+    },
+    {
+      "anchor": "sol:topology-topological-spaces-synthesis",
+      "exercise_anchor": "exr:topology-topological-spaces-synthesis",
+      "solution": "Use `def:topology-topological-spaces` and `thm:topology-topological-spaces-test`: identify the topology and hypotheses, perform the synthesis task, and verify the conclusion against the original definition."
+    },
+    {
+      "anchor": "sol:topology-topological-spaces-diagnosis",
+      "exercise_anchor": "exr:topology-topological-spaces-diagnosis",
+      "solution": "Use `def:topology-topological-spaces` and `thm:topology-topological-spaces-test`: identify the topology and hypotheses, perform the error-diagnosis task, and verify the conclusion against the original definition."
     }
   ]
 }

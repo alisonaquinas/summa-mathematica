@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:metric-topology-concept",
+      "type": "definition-check",
+      "anchor": "exr:topology-metric-topology-routine",
       "difficulty": "routine",
-      "originality_signature": "metric-topology-concept-original",
-      "solution_anchor": "sol:metric-topology-concept"
+      "originality_signature": "topology-09-metric-topology-routine-clean-room",
+      "solution_anchor": "sol:topology-metric-topology-routine"
+    },
+    {
+      "type": "conceptual-explanation",
+      "anchor": "exr:topology-metric-topology-concept",
+      "difficulty": "medium",
+      "originality_signature": "topology-09-metric-topology-concept-clean-room",
+      "solution_anchor": "sol:topology-metric-topology-concept"
+    },
+    {
+      "type": "proof",
+      "anchor": "exr:topology-metric-topology-proof",
+      "difficulty": "medium",
+      "originality_signature": "topology-09-metric-topology-proof-clean-room",
+      "solution_anchor": "sol:topology-metric-topology-proof"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:metric-topology-synthesis",
+      "anchor": "exr:topology-metric-topology-synthesis",
+      "difficulty": "challenge",
+      "originality_signature": "topology-09-metric-topology-synthesis-clean-room",
+      "solution_anchor": "sol:topology-metric-topology-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:topology-metric-topology-diagnosis",
       "difficulty": "medium",
-      "originality_signature": "metric-topology-synthesis-original",
-      "solution_anchor": "sol:metric-topology-synthesis"
+      "originality_signature": "topology-09-metric-topology-diagnosis-clean-room",
+      "solution_anchor": "sol:topology-metric-topology-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:metric-topology-concept",
-      "exercise_anchor": "exr:metric-topology-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:topology-metric-topology-routine",
+      "exercise_anchor": "exr:topology-metric-topology-routine",
+      "solution": "Use `def:topology-metric-topology` and `thm:topology-metric-topology-test`: identify the topology and hypotheses, perform the definition-check task, and verify the conclusion against the original definition."
     },
     {
-      "anchor": "sol:metric-topology-synthesis",
-      "exercise_anchor": "exr:metric-topology-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:topology-metric-topology-concept",
+      "exercise_anchor": "exr:topology-metric-topology-concept",
+      "solution": "Use `def:topology-metric-topology` and `thm:topology-metric-topology-test`: identify the topology and hypotheses, perform the conceptual-explanation task, and verify the conclusion against the original definition."
+    },
+    {
+      "anchor": "sol:topology-metric-topology-proof",
+      "exercise_anchor": "exr:topology-metric-topology-proof",
+      "solution": "Use `def:topology-metric-topology` and `thm:topology-metric-topology-test`: identify the topology and hypotheses, perform the proof task, and verify the conclusion against the original definition."
+    },
+    {
+      "anchor": "sol:topology-metric-topology-synthesis",
+      "exercise_anchor": "exr:topology-metric-topology-synthesis",
+      "solution": "Use `def:topology-metric-topology` and `thm:topology-metric-topology-test`: identify the topology and hypotheses, perform the synthesis task, and verify the conclusion against the original definition."
+    },
+    {
+      "anchor": "sol:topology-metric-topology-diagnosis",
+      "exercise_anchor": "exr:topology-metric-topology-diagnosis",
+      "solution": "Use `def:topology-metric-topology` and `thm:topology-metric-topology-test`: identify the topology and hypotheses, perform the error-diagnosis task, and verify the conclusion against the original definition."
     }
   ]
 }

@@ -1,30 +1,84 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:conformal-maps-concept",
+      "type": "derivative",
+      "anchor": "exr:conformal-maps-conformal-test",
       "difficulty": "routine",
-      "originality_signature": "conformal-maps-concept-original",
-      "solution_anchor": "sol:conformal-maps-concept"
+      "prompt": "Where is `e^z` conformal?",
+      "originality_signature": "complex-conformal-maps-conformal-test-original",
+      "solution_anchor": "sol:conformal-maps-conformal-test"
+    },
+    {
+      "type": "critical",
+      "anchor": "exr:conformal-maps-z-cubed",
+      "difficulty": "routine",
+      "prompt": "Where does `z^3` fail the test?",
+      "originality_signature": "complex-conformal-maps-z-cubed-original",
+      "solution_anchor": "sol:conformal-maps-z-cubed"
+    },
+    {
+      "type": "mobius",
+      "anchor": "exr:conformal-maps-mobius-pole",
+      "difficulty": "medium",
+      "prompt": "Where is `(z+1)/(z-2)` undefined?",
+      "originality_signature": "complex-conformal-maps-mobius-pole-original",
+      "solution_anchor": "sol:conformal-maps-mobius-pole"
+    },
+    {
+      "type": "boundary",
+      "anchor": "exr:conformal-maps-disk-map",
+      "difficulty": "medium",
+      "prompt": "What must be checked for a disk-to-half-plane claim?",
+      "originality_signature": "complex-conformal-maps-disk-map-original",
+      "solution_anchor": "sol:conformal-maps-disk-map"
+    },
+    {
+      "type": "geometry",
+      "anchor": "exr:conformal-maps-local-scale",
+      "difficulty": "medium",
+      "prompt": "If `f'(a)=3e^{i pi/4}`, describe the local action.",
+      "originality_signature": "complex-conformal-maps-local-scale-original",
+      "solution_anchor": "sol:conformal-maps-local-scale"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:conformal-maps-synthesis",
-      "difficulty": "medium",
-      "originality_signature": "conformal-maps-synthesis-original",
-      "solution_anchor": "sol:conformal-maps-synthesis"
+      "anchor": "exr:conformal-maps-boundary-correspondence",
+      "difficulty": "challenge",
+      "prompt": "Why are three boundary points useful for Mobius maps?",
+      "originality_signature": "complex-conformal-maps-boundary-correspondence-original",
+      "solution_anchor": "sol:conformal-maps-boundary-correspondence"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:conformal-maps-concept",
-      "exercise_anchor": "exr:conformal-maps-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:conformal-maps-conformal-test",
+      "exercise_anchor": "exr:conformal-maps-conformal-test",
+      "solution": "Everywhere, since `e^z` never vanishes."
     },
     {
-      "anchor": "sol:conformal-maps-synthesis",
-      "exercise_anchor": "exr:conformal-maps-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:conformal-maps-z-cubed",
+      "exercise_anchor": "exr:conformal-maps-z-cubed",
+      "solution": "At `0`."
+    },
+    {
+      "anchor": "sol:conformal-maps-mobius-pole",
+      "exercise_anchor": "exr:conformal-maps-mobius-pole",
+      "solution": "At `z=2`."
+    },
+    {
+      "anchor": "sol:conformal-maps-disk-map",
+      "exercise_anchor": "exr:conformal-maps-disk-map",
+      "solution": "Boundary images and absence of forbidden poles."
+    },
+    {
+      "anchor": "sol:conformal-maps-local-scale",
+      "exercise_anchor": "exr:conformal-maps-local-scale",
+      "solution": "Scale by `3` and rotate by `pi/4`."
+    },
+    {
+      "anchor": "sol:conformal-maps-boundary-correspondence",
+      "exercise_anchor": "exr:conformal-maps-boundary-correspondence",
+      "solution": "They determine a Mobius transformation."
     }
   ]
 }

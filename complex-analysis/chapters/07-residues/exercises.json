@@ -1,30 +1,84 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:residues-concept",
+      "type": "residue",
+      "anchor": "exr:residues-simple-pole",
       "difficulty": "routine",
-      "originality_signature": "residues-concept-original",
-      "solution_anchor": "sol:residues-concept"
+      "prompt": "Find the residue of `1/(z-3)` at `3`.",
+      "originality_signature": "complex-residues-simple-pole-original",
+      "solution_anchor": "sol:residues-simple-pole"
+    },
+    {
+      "type": "residue",
+      "anchor": "exr:residues-quotient-pole",
+      "difficulty": "routine",
+      "prompt": "Find the residue of `cos z/(z-pi/2)` at `pi/2`.",
+      "originality_signature": "complex-residues-quotient-pole-original",
+      "solution_anchor": "sol:residues-quotient-pole"
+    },
+    {
+      "type": "classification",
+      "anchor": "exr:residues-pole-order",
+      "difficulty": "medium",
+      "prompt": "What is the pole order of `1/(z-1)^4`?",
+      "originality_signature": "complex-residues-pole-order-original",
+      "solution_anchor": "sol:residues-pole-order"
+    },
+    {
+      "type": "integral",
+      "anchor": "exr:residues-residue-circle",
+      "difficulty": "medium",
+      "prompt": "Compute `int_{|z|=2} 1/(z-1) dz`.",
+      "originality_signature": "complex-residues-residue-circle-original",
+      "solution_anchor": "sol:residues-residue-circle"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:residues-outside-pole",
+      "difficulty": "medium",
+      "prompt": "Why does a pole at `5` not affect an integral over `|z|=2`?",
+      "originality_signature": "complex-residues-outside-pole-original",
+      "solution_anchor": "sol:residues-outside-pole"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:residues-synthesis",
-      "difficulty": "medium",
-      "originality_signature": "residues-synthesis-original",
-      "solution_anchor": "sol:residues-synthesis"
+      "anchor": "exr:residues-laurent-coefficient",
+      "difficulty": "challenge",
+      "prompt": "Why is the residue the `(z-a)^(-1)` coefficient?",
+      "originality_signature": "complex-residues-laurent-coefficient-original",
+      "solution_anchor": "sol:residues-laurent-coefficient"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:residues-concept",
-      "exercise_anchor": "exr:residues-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:residues-simple-pole",
+      "exercise_anchor": "exr:residues-simple-pole",
+      "solution": "It is `1`."
     },
     {
-      "anchor": "sol:residues-synthesis",
-      "exercise_anchor": "exr:residues-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:residues-quotient-pole",
+      "exercise_anchor": "exr:residues-quotient-pole",
+      "solution": "It is `0`."
+    },
+    {
+      "anchor": "sol:residues-pole-order",
+      "exercise_anchor": "exr:residues-pole-order",
+      "solution": "Order `4`."
+    },
+    {
+      "anchor": "sol:residues-residue-circle",
+      "exercise_anchor": "exr:residues-residue-circle",
+      "solution": "`2 pi i`."
+    },
+    {
+      "anchor": "sol:residues-outside-pole",
+      "exercise_anchor": "exr:residues-outside-pole",
+      "solution": "It lies outside the contour."
+    },
+    {
+      "anchor": "sol:residues-laurent-coefficient",
+      "exercise_anchor": "exr:residues-laurent-coefficient",
+      "solution": "Only that term has nonzero small-circle integral."
     }
   ]
 }

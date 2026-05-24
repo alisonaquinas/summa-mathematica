@@ -3,17 +3,43 @@
   "definitions": [
     {
       "id": "def:complex-analysis-power-series",
-      "term": "Power Series"
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-radius-convergence",
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-analytic-function",
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-termwise-calculus",
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-taylor-series",
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:complex-analysis-power-series-test",
-      "term": "Power Series Test"
+      "deps": [
+        "def:complex-analysis-power-series",
+        "def:complex-analysis-radius-convergence",
+        "def:complex-analysis-analytic-function",
+        "def:complex-analysis-termwise-calculus",
+        "def:complex-analysis-taylor-series"
+      ]
     }
   ],
   "exports": [
     "def:complex-analysis-power-series",
+    "def:complex-analysis-radius-convergence",
+    "def:complex-analysis-analytic-function",
+    "def:complex-analysis-termwise-calculus",
+    "def:complex-analysis-taylor-series",
     "thm:complex-analysis-power-series-test"
   ]
 }

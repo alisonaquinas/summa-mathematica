@@ -3,17 +3,53 @@
   "definitions": [
     {
       "id": "def:topology-homotopy",
-      "term": "Homotopy"
+      "deps": [
+        "def:topology-homotopy"
+      ]
+    },
+    {
+      "id": "def:topology-homotopy",
+      "deps": [
+        "def:topology-homotopy"
+      ]
+    },
+    {
+      "id": "def:topology-path-homotopy",
+      "deps": [
+        "def:topology-homotopy"
+      ]
+    },
+    {
+      "id": "def:topology-homotopy-equivalence",
+      "deps": [
+        "def:topology-homotopy"
+      ]
+    },
+    {
+      "id": "def:topology-deformation-retract",
+      "deps": [
+        "def:topology-homotopy"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:topology-homotopy-test",
-      "term": "Homotopy Test"
+      "deps": [
+        "def:topology-homotopy",
+        "def:topology-homotopy",
+        "def:topology-path-homotopy",
+        "def:topology-homotopy-equivalence",
+        "def:topology-deformation-retract"
+      ]
     }
   ],
   "exports": [
     "def:topology-homotopy",
+    "def:topology-homotopy",
+    "def:topology-path-homotopy",
+    "def:topology-homotopy-equivalence",
+    "def:topology-deformation-retract",
     "thm:topology-homotopy-test"
   ]
 }

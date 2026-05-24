@@ -3,9 +3,28 @@ title: Fundamental Group
 status: tested
 sources:
   - topology-repo-derived §11
-kg_deps: []
+kg_deps:
+  def:topology-fundamental-group: []
+  def:topology-based-loop:
+    - def:topology-fundamental-group
+  def:topology-fundamental-group:
+    - def:topology-fundamental-group
+  def:topology-simply-connected:
+    - def:topology-fundamental-group
+  def:topology-covering-map:
+    - def:topology-fundamental-group
+  thm:topology-fundamental-group-test:
+    - def:topology-fundamental-group
+    - def:topology-based-loop
+    - def:topology-fundamental-group
+    - def:topology-simply-connected
+    - def:topology-covering-map
 exports:
   - def:topology-fundamental-group
+  - def:topology-based-loop
+  - def:topology-fundamental-group
+  - def:topology-simply-connected
+  - def:topology-covering-map
   - thm:topology-fundamental-group-test
 ---
 
@@ -13,101 +32,89 @@ exports:
 
 ## Question
 
-How should a learner use fundamental group in Topology without relying on
-memorized patterns?
-
-## Learning Targets
-
-- Identify the mathematical object controlled by fundamental group.
-- State the operation or method that is allowed in this chapter.
-- Check a proposed answer against the original condition, not against memory.
-- Explain one common failure mode and how to avoid it.
-
-## Prerequisites
-
-This chapter assumes the earlier book prerequisites and the preceding chapters
-in this volume. The immediate dependency is conceptual: the learner must know
-what counts as a valid object before applying a method to it.
+How do loops based at one point become a group that detects holes?
 
 ## Objections
 
-One objection says that fundamental group is mainly a list of techniques, so a
-definition-first treatment slows the learner down. Another objection says that
-worked examples are enough because the student can imitate the visible steps.
+One objection says the fundamental group is just the set of loops.
+
+Another objection says the basepoint is cosmetic.
 
 ## On The Contrary
 
-A procedure is reliable only when the object, allowed move, and verification
-test are all visible.
+The fundamental group uses path-homotopy classes of based loops.
 
 ## Main Answer
 
-> [!def] Fundamental Group Anchor {#def:topology-fundamental-group}
-> Topology studies spaces described by open sets, continuity, compactness, connectedness, and quotient data. This chapter places fundamental group
-> inside that setting and identifies what can be changed, compared, estimated,
-> or proved without changing the claim being made.
+> [!def] Fundamental Group {#def:topology-fundamental-group}
+> Fundamental group are treated here through explicit data, allowed tests, and verification obligations.
 
-The useful habit is to separate four pieces.
+> [!def] Based Loop {#def:topology-based-loop}
+> A based loop in `X` at `x0` is a continuous path `alpha:[0,1]->X` with `alpha(0)=alpha(1)=x0`.
 
-| Piece | What to ask in this chapter |
-|-------|-----------------------------|
-| Object | Which object in the chapter is actually under discussion? |
-| Allowed move | How may we reason from neighborhoods and inverse images instead of coordinates? |
-| Invariant | What stays true while the representation changes? |
-| Test | How do we verify the definition for arbitrary open sets, covers, paths, or equivalence classes? |
+> [!def] Fundamental Group {#def:topology-fundamental-group}
+> `pi_1(X,x0)` is the set of path-homotopy classes of based loops at `x0`, with multiplication by concatenation.
 
-For fundamental group, the learner should first name the object and then choose the
-method. This order matters because the same visible symbol can have different
-roles in different contexts: it may be data, a variable, a function, a map, a
-space, a graph, an operator, or a statement. The method is justified only after
-that role is fixed.
+> [!def] Simply Connected {#def:topology-simply-connected}
+> A space is simply connected when it is path-connected and has trivial fundamental group.
+
+> [!def] Covering Map {#def:topology-covering-map}
+> A covering map `p:E->B` evenly covers neighborhoods in `B` by disjoint open slices in `E`.
+
+The working discipline in this chapter is to state the topology before applying a theorem.
+
+The group operation is concatenation of loop classes.
+
+The basepoint matters; path-connectedness lets basepoints be compared after choosing a path.
+
+Landmark computations include `pi_1(R^n)=0`, `pi_1(S^1)=Z`, and free groups for wedges of circles.
 
 ### Working Method
 
-1. Restate the task in the vocabulary of Topology.
-2. Identify the object and the condition it must satisfy.
-3. Apply the chapter method: reason from neighborhoods and inverse images instead of coordinates.
-4. Record the invariant or hypothesis that makes the move legitimate.
-5. Check the result: verify the definition for arbitrary open sets, covers, paths, or equivalence classes.
-
-> [!example] Original worked check {#ex:fundamental-group-check}
-> **Problem.** Use fundamental group in a small constructed case.
-> **Setup.** A map is continuous when the inverse image of every open set is open.
-> **Steps.**
-> 1. Name the object.
-> 2. State the allowed move.
-> 3. Carry out the move without dropping hypotheses.
-> 4. Check the result against the original condition.
-> **Answer.** The response is acceptable only when the object, move, invariant,
-> and check are all explicit.
-> **Check.** The verification uses the chapter condition rather than copied
-> wording from a source.
+1. Choose the basepoint.
+2. Describe based loops and path homotopies.
+3. Use concatenation on classes.
+4. Check path-connectedness before suppressing basepoint choices.
+5. Compute by deformation retracts, covering spaces, or van Kampen when legal.
 
 > [!thm] Fundamental Group Test {#thm:topology-fundamental-group-test}
-> A solution using fundamental group is complete when it states the object, names
-> the allowed move, preserves the relevant invariant, and verifies the result
-> by the chapter test.
+> A solution about fundamental group is complete when it identifies the space and topology, states the relevant definition or construction, checks all hypotheses, performs the required open-set, cover, path, or invariant test, and explains why the conclusion is preserved.
 > [!proof]
-> Naming the object fixes the type of claim. Naming the move gives the rule
-> being used. Preserving the invariant prevents a disguised change of problem.
-> The final check shows that the proposed answer satisfies the original
-> condition and not merely a similar-looking exercise.
+> The space and topology fix the object. The definition or construction supplies the legal test. Hypothesis checks prevent importing stronger metric, Hausdorff, compactness, or path assumptions. The final verification shows that the conclusion follows from the topology actually present.
+
+> [!example] Constant Loop Identity {#ex:constant-loop-identity}
+> **Problem.** Explain why the constant loop is the identity in `pi_1(X,x0)`.
+> **Setup.** Use concatenation and path homotopy classes.
+> **Steps.**
+> 1. Concatenating with the constant loop changes only speed.
+> 2. A reparameterization homotopy fixes endpoints.
+> 3. The class is unchanged.
+> **Answer.** The constant-loop class is the identity.
+> **Check.** This is about classes, not literal parametrized equality.
+
+> [!example] Circle Generator {#ex:circle-generator}
+> **Problem.** State what the generator of `pi_1(S^1,1)` represents.
+> **Setup.** Use winding once around the circle.
+> **Steps.**
+> 1. A counterclockwise loop represents `1 in Z`.
+> 2. A clockwise loop represents `-1`.
+> 3. Concatenation adds winding numbers.
+> **Answer.** `pi_1(S^1,1)` is recorded by winding number.
+> **Check.** The computation uses based loop classes.
 
 ## Common Failure Mode
 
-The most common failure here is importing metric assumptions into a topological space that has no chosen metric. The repair is to write the
-object and the test before doing any calculation, proof step, or algorithmic
-transformation.
+The common failure is ignoring basepoints or treating raw loops as group elements. Repair it by returning to the exact definition.
 
 ## Practice Directions
 
-- Give one routine example where the chapter method applies directly.
-- Give one near-miss where a hypothesis fails.
-- Explain why the verification test detects the failure.
-- Create a new exercise by changing the object while keeping the same method.
+- Verify a routine example directly from the definition.
+- Diagnose a near-miss where one hypothesis fails.
+- Build an example in a finite space or a familiar metric space.
+- Explain which theorem is legal and which stronger theorem would need more hypotheses.
 
 ## Replies
 
-To the first objection: procedures are included, but they are organized by the
-object and invariant they act on. To the second: examples help after the
-definition is stable; without the definition, imitation has no reliable target.
+To the first objection: Loops must be identified by path homotopy to make the group law robust.
+
+To the second objection: Basepoints can be moved in path-connected spaces, but only through a chosen path.

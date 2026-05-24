@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:compactness-concept",
+      "type": "definition-check",
+      "anchor": "exr:topology-compactness-routine",
       "difficulty": "routine",
-      "originality_signature": "compactness-concept-original",
-      "solution_anchor": "sol:compactness-concept"
+      "originality_signature": "topology-07-compactness-routine-clean-room",
+      "solution_anchor": "sol:topology-compactness-routine"
+    },
+    {
+      "type": "conceptual-explanation",
+      "anchor": "exr:topology-compactness-concept",
+      "difficulty": "medium",
+      "originality_signature": "topology-07-compactness-concept-clean-room",
+      "solution_anchor": "sol:topology-compactness-concept"
+    },
+    {
+      "type": "proof",
+      "anchor": "exr:topology-compactness-proof",
+      "difficulty": "medium",
+      "originality_signature": "topology-07-compactness-proof-clean-room",
+      "solution_anchor": "sol:topology-compactness-proof"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:compactness-synthesis",
+      "anchor": "exr:topology-compactness-synthesis",
+      "difficulty": "challenge",
+      "originality_signature": "topology-07-compactness-synthesis-clean-room",
+      "solution_anchor": "sol:topology-compactness-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:topology-compactness-diagnosis",
       "difficulty": "medium",
-      "originality_signature": "compactness-synthesis-original",
-      "solution_anchor": "sol:compactness-synthesis"
+      "originality_signature": "topology-07-compactness-diagnosis-clean-room",
+      "solution_anchor": "sol:topology-compactness-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:compactness-concept",
-      "exercise_anchor": "exr:compactness-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:topology-compactness-routine",
+      "exercise_anchor": "exr:topology-compactness-routine",
+      "solution": "Use `def:topology-compactness` and `thm:topology-compactness-test`: identify the topology and hypotheses, perform the definition-check task, and verify the conclusion against the original definition."
     },
     {
-      "anchor": "sol:compactness-synthesis",
-      "exercise_anchor": "exr:compactness-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:topology-compactness-concept",
+      "exercise_anchor": "exr:topology-compactness-concept",
+      "solution": "Use `def:topology-compactness` and `thm:topology-compactness-test`: identify the topology and hypotheses, perform the conceptual-explanation task, and verify the conclusion against the original definition."
+    },
+    {
+      "anchor": "sol:topology-compactness-proof",
+      "exercise_anchor": "exr:topology-compactness-proof",
+      "solution": "Use `def:topology-compactness` and `thm:topology-compactness-test`: identify the topology and hypotheses, perform the proof task, and verify the conclusion against the original definition."
+    },
+    {
+      "anchor": "sol:topology-compactness-synthesis",
+      "exercise_anchor": "exr:topology-compactness-synthesis",
+      "solution": "Use `def:topology-compactness` and `thm:topology-compactness-test`: identify the topology and hypotheses, perform the synthesis task, and verify the conclusion against the original definition."
+    },
+    {
+      "anchor": "sol:topology-compactness-diagnosis",
+      "exercise_anchor": "exr:topology-compactness-diagnosis",
+      "solution": "Use `def:topology-compactness` and `thm:topology-compactness-test`: identify the topology and hypotheses, perform the error-diagnosis task, and verify the conclusion against the original definition."
     }
   ]
 }

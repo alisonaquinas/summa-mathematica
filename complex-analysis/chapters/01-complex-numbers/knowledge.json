@@ -3,17 +3,43 @@
   "definitions": [
     {
       "id": "def:complex-analysis-complex-numbers",
-      "term": "Complex Numbers"
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-conjugate-modulus",
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-polar-form",
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-roots-unity",
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-complex-neighborhood",
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:complex-analysis-complex-numbers-test",
-      "term": "Complex Numbers Test"
+      "deps": [
+        "def:complex-analysis-complex-numbers",
+        "def:complex-analysis-conjugate-modulus",
+        "def:complex-analysis-polar-form",
+        "def:complex-analysis-roots-unity",
+        "def:complex-analysis-complex-neighborhood"
+      ]
     }
   ],
   "exports": [
     "def:complex-analysis-complex-numbers",
+    "def:complex-analysis-conjugate-modulus",
+    "def:complex-analysis-polar-form",
+    "def:complex-analysis-roots-unity",
+    "def:complex-analysis-complex-neighborhood",
     "thm:complex-analysis-complex-numbers-test"
   ]
 }

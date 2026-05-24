@@ -1,13 +1,14 @@
-# Outline
+# Bases and Subbases Outline
 
-## Anchors
-
-- `def:topology-bases-and-subbases`
-- `thm:topology-bases-and-subbases-test`
-
-## Sections
-
-1. Question and objections.
-2. Definition.
-3. Test theorem.
-4. Replies and exercises.
+- Question: How can a topology be specified by smaller local data without listing every open set?
+- Primary anchor: `def:topology-bases-and-subbases`
+- Definitions:
+  - `def:topology-basis`
+  - `def:topology-basis-generated-topology`
+  - `def:topology-subbasis`
+- Theorem/test anchor: `thm:topology-bases-and-subbases-test`
+- Worked examples:
+  - `ex:interval-basis`
+  - `ex:sierpinski-basis`
+- Exercises: routine, conceptual, proof, synthesis, and error diagnosis.
+- Source stance: clean-room prose with named boundary-source scope checks.

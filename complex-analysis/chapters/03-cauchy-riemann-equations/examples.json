@@ -1,14 +1,10 @@
 [
   {
-    "id": "ex:cauchy-riemann-equations-check",
-    "problem": "Check a constructed cauchy-riemann-equations response.",
-    "setup": "Name the object, operation, and verification condition.",
-    "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
-    ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "id": "ex:cauchy-riemann-equations-worked-check",
+    "problem": "Test `f(z)=x^2-y^2+i2xy` for holomorphicity.\n>",
+    "setup": "The first partial derivatives are continuous everywhere.\n>",
+    "steps": [],
+    "answer": "The function is entire and `f'(z)=2z`.\n>",
+    "check": "This agrees with direct differentiation of `z^2`."
   }
 ]

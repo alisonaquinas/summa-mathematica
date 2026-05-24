@@ -1,14 +1,26 @@
 [
   {
-    "id": "ex:continuous-maps-check",
-    "problem": "Check a constructed continuous-maps response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:sierpinski-continuity",
+    "problem": "Let `X={0,1}` be discrete and `Y={0,1}` have topology `{emptyset,{1},Y}`. Show every function `X->Y` is continuous.",
+    "setup": "A discrete domain makes every subset open.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "The only codomain opens are `emptyset`, `{1}`, and `Y`.",
+      "Their inverse images are subsets of `X`.",
+      "Every subset of a discrete space is open."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "Every function from this `X` to `Y` is continuous.",
+    "check": "The proof used inverse images and the domain topology."
+  },
+  {
+    "id": "ex:identity-not-homeomorphism",
+    "problem": "Compare the identity map from discrete `X={0,1}` to indiscrete `X`.",
+    "setup": "The underlying function is bijective, but topologies differ.",
+    "steps": [
+      "The map from discrete to indiscrete is continuous.",
+      "The inverse would need `{0}` open in the indiscrete topology.",
+      "That fails."
+    ],
+    "answer": "It is a continuous bijection in one direction, not a homeomorphism.",
+    "check": "Checking the inverse detects the lost open set."
   }
 ]

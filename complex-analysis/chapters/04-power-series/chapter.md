@@ -3,9 +3,19 @@ title: Power Series
 status: tested
 sources:
   - complex-analysis-repo-derived §4
-kg_deps: []
+kg_deps:
+  thm:complex-analysis-power-series-test:
+    - def:complex-analysis-power-series
+    - def:complex-analysis-radius-convergence
+    - def:complex-analysis-analytic-function
+    - def:complex-analysis-termwise-calculus
+    - def:complex-analysis-taylor-series
 exports:
   - def:complex-analysis-power-series
+  - def:complex-analysis-radius-convergence
+  - def:complex-analysis-analytic-function
+  - def:complex-analysis-termwise-calculus
+  - def:complex-analysis-taylor-series
   - thm:complex-analysis-power-series-test
 ---
 
@@ -13,101 +23,71 @@ exports:
 
 ## Question
 
-How should a learner use power series in Complex Analysis without relying on
-memorized patterns?
-
-## Learning Targets
-
-- Identify the mathematical object controlled by power series.
-- State the operation or method that is allowed in this chapter.
-- Check a proposed answer against the original condition, not against memory.
-- Explain one common failure mode and how to avoid it.
-
-## Prerequisites
-
-This chapter assumes the earlier book prerequisites and the preceding chapters
-in this volume. The immediate dependency is conceptual: the learner must know
-what counts as a valid object before applying a method to it.
+Why do power series turn local estimates into holomorphic functions with termwise calculus?
 
 ## Objections
 
-One objection says that power series is mainly a list of techniques, so a
-definition-first treatment slows the learner down. Another objection says that
-worked examples are enough because the student can imitate the visible steps.
+One objection says that power series can be handled by pattern matching once formulas are visible. Another says that the domain hypotheses can be repaired after the computation is done.
 
 ## On The Contrary
 
-A procedure is reliable only when the object, allowed move, and verification
-test are all visible.
+The reliable route is to name the complex object, state the domain, and preserve the invariant that makes the method valid.
 
 ## Main Answer
 
-> [!def] Power Series Anchor {#def:complex-analysis-power-series}
-> Complex Analysis studies complex-valued functions whose differentiability controls geometry and integrals. This chapter places power series
-> inside that setting and identifies what can be changed, compared, estimated,
-> or proved without changing the claim being made.
+This chapter's load-bearing content is power series, radius and disk of convergence, analytic representation, Taylor coefficients, and termwise calculus. The working rule is to find the convergence disk first, then use termwise differentiation or integration only inside that disk.
 
-The useful habit is to separate four pieces.
+> [!def] Power series {#def:complex-analysis-power-series}
+> A power series centered at `a` is `sum_{n>=0} c_n (z-a)^n`.
 
-| Piece | What to ask in this chapter |
-|-------|-----------------------------|
-| Object | Which object in the chapter is actually under discussion? |
-| Allowed move | How may we use holomorphic structure, contours, residues, and power series to transfer information? |
-| Invariant | What stays true while the representation changes? |
-| Test | How do we verify domain hypotheses, singularities, orientations, and local series behavior? |
+> [!def] Radius of convergence {#def:complex-analysis-radius-convergence}
+> The radius of convergence is `R` such that the series converges for `|z-a|<R` and diverges for `|z-a|>R`.
 
-For power series, the learner should first name the object and then choose the
-method. This order matters because the same visible symbol can have different
-roles in different contexts: it may be data, a variable, a function, a map, a
-space, a graph, an operator, or a statement. The method is justified only after
-that role is fixed.
+> [!def] Analytic function {#def:complex-analysis-analytic-function}
+> A function is analytic at `a` when it agrees with a power series on some disk around `a`.
 
-### Working Method
+> [!def] Termwise calculus {#def:complex-analysis-termwise-calculus}
+> Inside the disk of convergence, a power series may be differentiated and integrated term by term with the same radius.
 
-1. Restate the task in the vocabulary of Complex Analysis.
-2. Identify the object and the condition it must satisfy.
-3. Apply the chapter method: use holomorphic structure, contours, residues, and power series to transfer information.
-4. Record the invariant or hypothesis that makes the move legitimate.
-5. Check the result: verify domain hypotheses, singularities, orientations, and local series behavior.
+> [!def] Taylor series {#def:complex-analysis-taylor-series}
+> For a holomorphic function represented near `a`, the coefficients are `c_n=f^{(n)}(a)/n!`.
 
-> [!example] Original worked check {#ex:power-series-check}
-> **Problem.** Use power series in a small constructed case.
-> **Setup.** For f(z)=z^2, complex differentiability follows from the same limit in every complex direction.
-> **Steps.**
-> 1. Name the object.
-> 2. State the allowed move.
-> 3. Carry out the move without dropping hypotheses.
-> 4. Check the result against the original condition.
-> **Answer.** The response is acceptable only when the object, move, invariant,
-> and check are all explicit.
-> **Check.** The verification uses the chapter condition rather than copied
-> wording from a source.
+Convergence depends on `|z-a|`, so the natural region is a disk. Convergence at one point implies absolute convergence at closer points; divergence at one point implies divergence farther out.
+
+Inside the disk, power series behave like polynomials for calculus. From `1/(1-z)=sum z^n` on `|z|<1`, termwise differentiation gives `1/(1-z)^2=sum_{n>=1} n z^{n-1}` on the same disk.
+
+The closed-form expression may exist outside the disk, but the series expression is licensed only where the convergence statement permits it.
+
+### Worked Example
+
+> [!example] Power Series worked check {#ex:power-series-worked-check}
+> **Problem.** Find the radius of convergence of `sum n z^n/3^n`.
+> > **Setup.** Use the ratio of successive absolute terms.
+> > **Steps.**
+> > 1. Compute the ratio of term `n+1` to term `n`.
+> > 2. The limit is `|z|/3`.
+> > 3. Require the limit to be less than `1`.
+> > **Answer.** The radius is `3`.
+> > **Check.** The boundary circle still needs separate tests.
+
+### Chapter Test
 
 > [!thm] Power Series Test {#thm:complex-analysis-power-series-test}
-> A solution using power series is complete when it states the object, names
-> the allowed move, preserves the relevant invariant, and verifies the result
-> by the chapter test.
-> [!proof]
-> Naming the object fixes the type of claim. Naming the move gives the rule
-> being used. Preserving the invariant prevents a disguised change of problem.
-> The final check shows that the proposed answer satisfies the original
-> condition and not merely a similar-looking exercise.
+> A solution using power series is complete when it identifies the object, states the domain and hypotheses, uses the chapter method, and checks the result against the original condition.
+> > [!proof]
+> > The object and domain determine which definitions apply. The hypotheses license the method: find the convergence disk first, then use termwise differentiation or integration only inside that disk. The final check prevents a calculation that solves a nearby problem but not the stated one.
 
 ## Common Failure Mode
 
-The most common failure here is using real-variable intuition while ignoring complex path dependence. The repair is to write the
-object and the test before doing any calculation, proof step, or algorithmic
-transformation.
+Using a series representation outside its convergence disk because the closed form still exists there is invalid.
 
 ## Practice Directions
 
-- Give one routine example where the chapter method applies directly.
-- Give one near-miss where a hypothesis fails.
-- Explain why the verification test detects the failure.
-- Create a new exercise by changing the object while keeping the same method.
+- radius: Find the radius of `sum ((z-2i)/5)^n`.
+- series: Differentiate `sum z^n` inside `|z|<1`.
+- domain: Why does `1/(1-z)=sum z^n` not hold at `z=2`?
+- coefficients: Find the coefficient of `(z-a)^3` in a Taylor series.
 
 ## Replies
 
-To the first objection: procedures are included, but they are organized by the
-object and invariant they act on. To the second: examples help after the
-definition is stable; without the definition, imitation has no reliable target.
+To the first objection: formulas become useful only after the object and invariant are explicit. To the second: domain hypotheses are part of the mathematical claim, not a proofreading step.

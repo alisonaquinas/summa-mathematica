@@ -3,17 +3,43 @@
   "definitions": [
     {
       "id": "def:topology-bases-and-subbases",
-      "term": "Bases And Subbases"
+      "deps": []
+    },
+    {
+      "id": "def:topology-basis",
+      "deps": [
+        "def:topology-bases-and-subbases"
+      ]
+    },
+    {
+      "id": "def:topology-basis-generated-topology",
+      "deps": [
+        "def:topology-bases-and-subbases"
+      ]
+    },
+    {
+      "id": "def:topology-subbasis",
+      "deps": [
+        "def:topology-bases-and-subbases"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:topology-bases-and-subbases-test",
-      "term": "Bases And Subbases Test"
+      "deps": [
+        "def:topology-bases-and-subbases",
+        "def:topology-basis",
+        "def:topology-basis-generated-topology",
+        "def:topology-subbasis"
+      ]
     }
   ],
   "exports": [
     "def:topology-bases-and-subbases",
+    "def:topology-basis",
+    "def:topology-basis-generated-topology",
+    "def:topology-subbasis",
     "thm:topology-bases-and-subbases-test"
   ]
 }

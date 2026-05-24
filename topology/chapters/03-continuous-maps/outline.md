@@ -1,13 +1,14 @@
-# Outline
+# Continuous Maps Outline
 
-## Anchors
-
-- `def:topology-continuous-maps`
-- `thm:topology-continuous-maps-test`
-
-## Sections
-
-1. Question and objections.
-2. Definition.
-3. Test theorem.
-4. Replies and exercises.
+- Question: How does continuity become an inverse-image condition between topological spaces?
+- Primary anchor: `def:topology-continuous-maps`
+- Definitions:
+  - `def:topology-continuous-map`
+  - `def:topology-homeomorphism`
+  - `def:topology-topological-invariant`
+- Theorem/test anchor: `thm:topology-continuous-maps-test`
+- Worked examples:
+  - `ex:sierpinski-continuity`
+  - `ex:identity-not-homeomorphism`
+- Exercises: routine, conceptual, proof, synthesis, and error diagnosis.
+- Source stance: clean-room prose with named boundary-source scope checks.

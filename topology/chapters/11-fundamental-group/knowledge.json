@@ -3,17 +3,53 @@
   "definitions": [
     {
       "id": "def:topology-fundamental-group",
-      "term": "Fundamental Group"
+      "deps": [
+        "def:topology-fundamental-group"
+      ]
+    },
+    {
+      "id": "def:topology-based-loop",
+      "deps": [
+        "def:topology-fundamental-group"
+      ]
+    },
+    {
+      "id": "def:topology-fundamental-group",
+      "deps": [
+        "def:topology-fundamental-group"
+      ]
+    },
+    {
+      "id": "def:topology-simply-connected",
+      "deps": [
+        "def:topology-fundamental-group"
+      ]
+    },
+    {
+      "id": "def:topology-covering-map",
+      "deps": [
+        "def:topology-fundamental-group"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:topology-fundamental-group-test",
-      "term": "Fundamental Group Test"
+      "deps": [
+        "def:topology-fundamental-group",
+        "def:topology-based-loop",
+        "def:topology-fundamental-group",
+        "def:topology-simply-connected",
+        "def:topology-covering-map"
+      ]
     }
   ],
   "exports": [
     "def:topology-fundamental-group",
+    "def:topology-based-loop",
+    "def:topology-fundamental-group",
+    "def:topology-simply-connected",
+    "def:topology-covering-map",
     "thm:topology-fundamental-group-test"
   ]
 }

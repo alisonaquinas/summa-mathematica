@@ -1,30 +1,84 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:power-series-concept",
+      "type": "radius",
+      "anchor": "exr:power-series-geometric-shift",
       "difficulty": "routine",
-      "originality_signature": "power-series-concept-original",
-      "solution_anchor": "sol:power-series-concept"
+      "prompt": "Find the radius of `sum ((z-2i)/5)^n`.",
+      "originality_signature": "complex-power-series-geometric-shift-original",
+      "solution_anchor": "sol:power-series-geometric-shift"
+    },
+    {
+      "type": "series",
+      "anchor": "exr:power-series-differentiate-geometric",
+      "difficulty": "routine",
+      "prompt": "Differentiate `sum z^n` inside `|z|<1`.",
+      "originality_signature": "complex-power-series-differentiate-geometric-original",
+      "solution_anchor": "sol:power-series-differentiate-geometric"
+    },
+    {
+      "type": "domain",
+      "anchor": "exr:power-series-local-equality",
+      "difficulty": "medium",
+      "prompt": "Why does `1/(1-z)=sum z^n` not hold at `z=2`?",
+      "originality_signature": "complex-power-series-local-equality-original",
+      "solution_anchor": "sol:power-series-local-equality"
+    },
+    {
+      "type": "coefficients",
+      "anchor": "exr:power-series-taylor-coefficient",
+      "difficulty": "medium",
+      "prompt": "Find the coefficient of `(z-a)^3` in a Taylor series.",
+      "originality_signature": "complex-power-series-taylor-coefficient-original",
+      "solution_anchor": "sol:power-series-taylor-coefficient"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:power-series-boundary-ratio",
+      "difficulty": "medium",
+      "prompt": "A ratio test gives radius `2`; what remains unknown?",
+      "originality_signature": "complex-power-series-boundary-ratio-original",
+      "solution_anchor": "sol:power-series-boundary-ratio"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:power-series-synthesis",
-      "difficulty": "medium",
-      "originality_signature": "power-series-synthesis-original",
-      "solution_anchor": "sol:power-series-synthesis"
+      "anchor": "exr:power-series-series-product",
+      "difficulty": "challenge",
+      "prompt": "Why are products analytic inside a common smaller disk?",
+      "originality_signature": "complex-power-series-series-product-original",
+      "solution_anchor": "sol:power-series-series-product"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:power-series-concept",
-      "exercise_anchor": "exr:power-series-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:power-series-geometric-shift",
+      "exercise_anchor": "exr:power-series-geometric-shift",
+      "solution": "The radius is `5`."
     },
     {
-      "anchor": "sol:power-series-synthesis",
-      "exercise_anchor": "exr:power-series-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:power-series-differentiate-geometric",
+      "exercise_anchor": "exr:power-series-differentiate-geometric",
+      "solution": "The derivative is `sum_{n>=1} n z^{n-1}`."
+    },
+    {
+      "anchor": "sol:power-series-local-equality",
+      "exercise_anchor": "exr:power-series-local-equality",
+      "solution": "The series diverges at `z=2`."
+    },
+    {
+      "anchor": "sol:power-series-taylor-coefficient",
+      "exercise_anchor": "exr:power-series-taylor-coefficient",
+      "solution": "It is `f'''(a)/3!`."
+    },
+    {
+      "anchor": "sol:power-series-boundary-ratio",
+      "exercise_anchor": "exr:power-series-boundary-ratio",
+      "solution": "Boundary behavior on `|z-a|=2`."
+    },
+    {
+      "anchor": "sol:power-series-series-product",
+      "exercise_anchor": "exr:power-series-series-product",
+      "solution": "Absolute convergence supports the Cauchy product and termwise operations there."
     }
   ]
 }

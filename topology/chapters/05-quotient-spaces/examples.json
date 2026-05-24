@@ -1,14 +1,26 @@
 [
   {
-    "id": "ex:quotient-spaces-check",
-    "problem": "Check a constructed quotient-spaces response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:interval-circle-quotient",
+    "problem": "Explain why identifying `0` and `1` in `[0,1]` gives circle-like neighborhoods at the glued point.",
+    "setup": "Use the quotient map from the interval.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "The glued point has inverse image `{0,1}`.",
+      "A neighborhood pulls back to a set containing neighborhoods of both endpoints.",
+      "Thus the two interval ends become adjacent."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The quotient topology forces neighborhoods to wrap across the identified endpoints.",
+    "check": "The full inverse image is used."
+  },
+  {
+    "id": "ex:quotient-map-test",
+    "problem": "Let `q:X->Y` be quotient and `h:Y->Z`. Give the continuity test for `h`.",
+    "setup": "Use the quotient universal property.",
+    "steps": [
+      "Assume `h o q` is continuous.",
+      "Then `q^{-1}(h^{-1}(W))` is open for each open `W` in `Z`.",
+      "By quotientness, `h^{-1}(W)` is open in `Y`."
+    ],
+    "answer": "`h` is continuous exactly when `h o q` is continuous.",
+    "check": "Surjectivity and quotient topology are essential."
   }
 ]

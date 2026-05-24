@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:topology-synthesis-concept",
+      "type": "definition-check",
+      "anchor": "exr:topology-topology-synthesis-routine",
       "difficulty": "routine",
-      "originality_signature": "topology-synthesis-concept-original",
-      "solution_anchor": "sol:topology-synthesis-concept"
+      "originality_signature": "topology-12-topology-synthesis-routine-clean-room",
+      "solution_anchor": "sol:topology-topology-synthesis-routine"
+    },
+    {
+      "type": "conceptual-explanation",
+      "anchor": "exr:topology-topology-synthesis-concept",
+      "difficulty": "medium",
+      "originality_signature": "topology-12-topology-synthesis-concept-clean-room",
+      "solution_anchor": "sol:topology-topology-synthesis-concept"
+    },
+    {
+      "type": "proof",
+      "anchor": "exr:topology-topology-synthesis-proof",
+      "difficulty": "medium",
+      "originality_signature": "topology-12-topology-synthesis-proof-clean-room",
+      "solution_anchor": "sol:topology-topology-synthesis-proof"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:topology-synthesis-synthesis",
+      "anchor": "exr:topology-topology-synthesis-synthesis",
+      "difficulty": "challenge",
+      "originality_signature": "topology-12-topology-synthesis-synthesis-clean-room",
+      "solution_anchor": "sol:topology-topology-synthesis-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:topology-topology-synthesis-diagnosis",
       "difficulty": "medium",
-      "originality_signature": "topology-synthesis-synthesis-original",
-      "solution_anchor": "sol:topology-synthesis-synthesis"
+      "originality_signature": "topology-12-topology-synthesis-diagnosis-clean-room",
+      "solution_anchor": "sol:topology-topology-synthesis-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:topology-synthesis-concept",
-      "exercise_anchor": "exr:topology-synthesis-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:topology-topology-synthesis-routine",
+      "exercise_anchor": "exr:topology-topology-synthesis-routine",
+      "solution": "Use `def:topology-topology-synthesis` and `thm:topology-topology-synthesis-test`: identify the topology and hypotheses, perform the definition-check task, and verify the conclusion against the original definition."
     },
     {
-      "anchor": "sol:topology-synthesis-synthesis",
-      "exercise_anchor": "exr:topology-synthesis-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:topology-topology-synthesis-concept",
+      "exercise_anchor": "exr:topology-topology-synthesis-concept",
+      "solution": "Use `def:topology-topology-synthesis` and `thm:topology-topology-synthesis-test`: identify the topology and hypotheses, perform the conceptual-explanation task, and verify the conclusion against the original definition."
+    },
+    {
+      "anchor": "sol:topology-topology-synthesis-proof",
+      "exercise_anchor": "exr:topology-topology-synthesis-proof",
+      "solution": "Use `def:topology-topology-synthesis` and `thm:topology-topology-synthesis-test`: identify the topology and hypotheses, perform the proof task, and verify the conclusion against the original definition."
+    },
+    {
+      "anchor": "sol:topology-topology-synthesis-synthesis",
+      "exercise_anchor": "exr:topology-topology-synthesis-synthesis",
+      "solution": "Use `def:topology-topology-synthesis` and `thm:topology-topology-synthesis-test`: identify the topology and hypotheses, perform the synthesis task, and verify the conclusion against the original definition."
+    },
+    {
+      "anchor": "sol:topology-topology-synthesis-diagnosis",
+      "exercise_anchor": "exr:topology-topology-synthesis-diagnosis",
+      "solution": "Use `def:topology-topology-synthesis` and `thm:topology-topology-synthesis-test`: identify the topology and hypotheses, perform the error-diagnosis task, and verify the conclusion against the original definition."
     }
   ]
 }

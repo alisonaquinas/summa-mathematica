@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:separation-axioms-concept",
+      "type": "definition-check",
+      "anchor": "exr:topology-separation-axioms-routine",
       "difficulty": "routine",
-      "originality_signature": "separation-axioms-concept-original",
-      "solution_anchor": "sol:separation-axioms-concept"
+      "originality_signature": "topology-08-separation-axioms-routine-clean-room",
+      "solution_anchor": "sol:topology-separation-axioms-routine"
+    },
+    {
+      "type": "conceptual-explanation",
+      "anchor": "exr:topology-separation-axioms-concept",
+      "difficulty": "medium",
+      "originality_signature": "topology-08-separation-axioms-concept-clean-room",
+      "solution_anchor": "sol:topology-separation-axioms-concept"
+    },
+    {
+      "type": "proof",
+      "anchor": "exr:topology-separation-axioms-proof",
+      "difficulty": "medium",
+      "originality_signature": "topology-08-separation-axioms-proof-clean-room",
+      "solution_anchor": "sol:topology-separation-axioms-proof"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:separation-axioms-synthesis",
+      "anchor": "exr:topology-separation-axioms-synthesis",
+      "difficulty": "challenge",
+      "originality_signature": "topology-08-separation-axioms-synthesis-clean-room",
+      "solution_anchor": "sol:topology-separation-axioms-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:topology-separation-axioms-diagnosis",
       "difficulty": "medium",
-      "originality_signature": "separation-axioms-synthesis-original",
-      "solution_anchor": "sol:separation-axioms-synthesis"
+      "originality_signature": "topology-08-separation-axioms-diagnosis-clean-room",
+      "solution_anchor": "sol:topology-separation-axioms-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:separation-axioms-concept",
-      "exercise_anchor": "exr:separation-axioms-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:topology-separation-axioms-routine",
+      "exercise_anchor": "exr:topology-separation-axioms-routine",
+      "solution": "Use `def:topology-separation-axioms` and `thm:topology-separation-axioms-test`: identify the topology and hypotheses, perform the definition-check task, and verify the conclusion against the original definition."
     },
     {
-      "anchor": "sol:separation-axioms-synthesis",
-      "exercise_anchor": "exr:separation-axioms-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:topology-separation-axioms-concept",
+      "exercise_anchor": "exr:topology-separation-axioms-concept",
+      "solution": "Use `def:topology-separation-axioms` and `thm:topology-separation-axioms-test`: identify the topology and hypotheses, perform the conceptual-explanation task, and verify the conclusion against the original definition."
+    },
+    {
+      "anchor": "sol:topology-separation-axioms-proof",
+      "exercise_anchor": "exr:topology-separation-axioms-proof",
+      "solution": "Use `def:topology-separation-axioms` and `thm:topology-separation-axioms-test`: identify the topology and hypotheses, perform the proof task, and verify the conclusion against the original definition."
+    },
+    {
+      "anchor": "sol:topology-separation-axioms-synthesis",
+      "exercise_anchor": "exr:topology-separation-axioms-synthesis",
+      "solution": "Use `def:topology-separation-axioms` and `thm:topology-separation-axioms-test`: identify the topology and hypotheses, perform the synthesis task, and verify the conclusion against the original definition."
+    },
+    {
+      "anchor": "sol:topology-separation-axioms-diagnosis",
+      "exercise_anchor": "exr:topology-separation-axioms-diagnosis",
+      "solution": "Use `def:topology-separation-axioms` and `thm:topology-separation-axioms-test`: identify the topology and hypotheses, perform the error-diagnosis task, and verify the conclusion against the original definition."
     }
   ]
 }

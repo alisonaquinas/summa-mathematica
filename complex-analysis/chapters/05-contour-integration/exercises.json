@@ -1,30 +1,84 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:contour-integration-concept",
+      "type": "parameterization",
+      "anchor": "exr:contour-integration-line-segment",
       "difficulty": "routine",
-      "originality_signature": "contour-integration-concept-original",
-      "solution_anchor": "sol:contour-integration-concept"
+      "prompt": "Parameterize the segment from `2` to `2+i`.",
+      "originality_signature": "complex-contour-integration-line-segment-original",
+      "solution_anchor": "sol:contour-integration-line-segment"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:contour-integration-synthesis",
+      "type": "calculation",
+      "anchor": "exr:contour-integration-closed-primitive",
+      "difficulty": "routine",
+      "prompt": "Compute `int_C z dz` for a closed contour.",
+      "originality_signature": "complex-contour-integration-closed-primitive-original",
+      "solution_anchor": "sol:contour-integration-closed-primitive"
+    },
+    {
+      "type": "orientation",
+      "anchor": "exr:contour-integration-reverse-path",
       "difficulty": "medium",
-      "originality_signature": "contour-integration-synthesis-original",
-      "solution_anchor": "sol:contour-integration-synthesis"
+      "prompt": "What happens when orientation is reversed?",
+      "originality_signature": "complex-contour-integration-reverse-path-original",
+      "solution_anchor": "sol:contour-integration-reverse-path"
+    },
+    {
+      "type": "estimate",
+      "anchor": "exr:contour-integration-ml-bound",
+      "difficulty": "medium",
+      "prompt": "If `|f|<=3` and length is `5`, bound the integral.",
+      "originality_signature": "complex-contour-integration-ml-bound-original",
+      "solution_anchor": "sol:contour-integration-ml-bound"
+    },
+    {
+      "type": "primitive",
+      "anchor": "exr:contour-integration-endpoint-test",
+      "difficulty": "medium",
+      "prompt": "Integrate `e^z dz` from `0` to `i pi`.",
+      "originality_signature": "complex-contour-integration-endpoint-test-original",
+      "solution_anchor": "sol:contour-integration-endpoint-test"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:contour-integration-missing-gammaprime",
+      "difficulty": "challenge",
+      "prompt": "Diagnose a solution that integrates `gamma(t)^2 dt` for `int z^2 dz`.",
+      "originality_signature": "complex-contour-integration-missing-gammaprime-original",
+      "solution_anchor": "sol:contour-integration-missing-gammaprime"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:contour-integration-concept",
-      "exercise_anchor": "exr:contour-integration-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:contour-integration-line-segment",
+      "exercise_anchor": "exr:contour-integration-line-segment",
+      "solution": "`gamma(t)=2+it`, `0<=t<=1`."
     },
     {
-      "anchor": "sol:contour-integration-synthesis",
-      "exercise_anchor": "exr:contour-integration-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:contour-integration-closed-primitive",
+      "exercise_anchor": "exr:contour-integration-closed-primitive",
+      "solution": "It is `0` because `z^2/2` is a primitive."
+    },
+    {
+      "anchor": "sol:contour-integration-reverse-path",
+      "exercise_anchor": "exr:contour-integration-reverse-path",
+      "solution": "The integral changes sign."
+    },
+    {
+      "anchor": "sol:contour-integration-ml-bound",
+      "exercise_anchor": "exr:contour-integration-ml-bound",
+      "solution": "At most `15`."
+    },
+    {
+      "anchor": "sol:contour-integration-endpoint-test",
+      "exercise_anchor": "exr:contour-integration-endpoint-test",
+      "solution": "`e^{i pi}-1=-2`."
+    },
+    {
+      "anchor": "sol:contour-integration-missing-gammaprime",
+      "exercise_anchor": "exr:contour-integration-missing-gammaprime",
+      "solution": "It omitted `gamma'(t)`."
     }
   ]
 }

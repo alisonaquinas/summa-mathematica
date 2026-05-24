@@ -1,30 +1,84 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:holomorphic-functions-concept",
+      "type": "definition",
+      "anchor": "exr:holomorphic-functions-derivative-limit",
       "difficulty": "routine",
-      "originality_signature": "holomorphic-functions-concept-original",
-      "solution_anchor": "sol:holomorphic-functions-concept"
+      "prompt": "Use the limit definition to differentiate `z^3`.",
+      "originality_signature": "complex-holomorphic-functions-derivative-limit-original",
+      "solution_anchor": "sol:holomorphic-functions-derivative-limit"
+    },
+    {
+      "type": "counterexample",
+      "anchor": "exr:holomorphic-functions-conjugate-not-holomorphic",
+      "difficulty": "routine",
+      "prompt": "Show that `bar z` is not complex differentiable.",
+      "originality_signature": "complex-holomorphic-functions-conjugate-not-holomorphic-original",
+      "solution_anchor": "sol:holomorphic-functions-conjugate-not-holomorphic"
+    },
+    {
+      "type": "domain",
+      "anchor": "exr:holomorphic-functions-domain-open",
+      "difficulty": "medium",
+      "prompt": "Why is openness part of holomorphic-on-a-set?",
+      "originality_signature": "complex-holomorphic-functions-domain-open-original",
+      "solution_anchor": "sol:holomorphic-functions-domain-open"
+    },
+    {
+      "type": "operation",
+      "anchor": "exr:holomorphic-functions-quotient-rule-domain",
+      "difficulty": "medium",
+      "prompt": "Where is `1/(z^2+1)` holomorphic?",
+      "originality_signature": "complex-holomorphic-functions-quotient-rule-domain-original",
+      "solution_anchor": "sol:holomorphic-functions-quotient-rule-domain"
+    },
+    {
+      "type": "local",
+      "anchor": "exr:holomorphic-functions-linearization",
+      "difficulty": "medium",
+      "prompt": "Interpret `f'(z_0)=2i` geometrically.",
+      "originality_signature": "complex-holomorphic-functions-linearization-original",
+      "solution_anchor": "sol:holomorphic-functions-linearization"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:holomorphic-functions-synthesis",
-      "difficulty": "medium",
-      "originality_signature": "holomorphic-functions-synthesis-original",
-      "solution_anchor": "sol:holomorphic-functions-synthesis"
+      "anchor": "exr:holomorphic-functions-build-holomorphic",
+      "difficulty": "challenge",
+      "prompt": "Explain why `exp(z^2)/(z-1)` is holomorphic on `C` minus `1`.",
+      "originality_signature": "complex-holomorphic-functions-build-holomorphic-original",
+      "solution_anchor": "sol:holomorphic-functions-build-holomorphic"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:holomorphic-functions-concept",
-      "exercise_anchor": "exr:holomorphic-functions-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:holomorphic-functions-derivative-limit",
+      "exercise_anchor": "exr:holomorphic-functions-derivative-limit",
+      "solution": "Expansion gives derivative `3z^2`."
     },
     {
-      "anchor": "sol:holomorphic-functions-synthesis",
-      "exercise_anchor": "exr:holomorphic-functions-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:holomorphic-functions-conjugate-not-holomorphic",
+      "exercise_anchor": "exr:holomorphic-functions-conjugate-not-holomorphic",
+      "solution": "`bar h/h` has different limits along real and imaginary directions."
+    },
+    {
+      "anchor": "sol:holomorphic-functions-domain-open",
+      "exercise_anchor": "exr:holomorphic-functions-domain-open",
+      "solution": "The derivative test requires small increments in all directions."
+    },
+    {
+      "anchor": "sol:holomorphic-functions-quotient-rule-domain",
+      "exercise_anchor": "exr:holomorphic-functions-quotient-rule-domain",
+      "solution": "On `C` except at `i` and `-i`."
+    },
+    {
+      "anchor": "sol:holomorphic-functions-linearization",
+      "exercise_anchor": "exr:holomorphic-functions-linearization",
+      "solution": "It scales by `2` and rotates by `pi/2`."
+    },
+    {
+      "anchor": "sol:holomorphic-functions-build-holomorphic",
+      "exercise_anchor": "exr:holomorphic-functions-build-holomorphic",
+      "solution": "Composition, products, and division away from zero preserve holomorphicity."
     }
   ]
 }

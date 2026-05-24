@@ -3,17 +3,51 @@
   "definitions": [
     {
       "id": "def:topology-compactness",
-      "term": "Compactness"
+      "deps": []
+    },
+    {
+      "id": "def:topology-open-cover",
+      "deps": [
+        "def:topology-compactness"
+      ]
+    },
+    {
+      "id": "def:topology-compact-space",
+      "deps": [
+        "def:topology-compactness"
+      ]
+    },
+    {
+      "id": "def:topology-finite-subcover",
+      "deps": [
+        "def:topology-compactness"
+      ]
+    },
+    {
+      "id": "def:topology-sequential-compactness",
+      "deps": [
+        "def:topology-compactness"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:topology-compactness-test",
-      "term": "Compactness Test"
+      "deps": [
+        "def:topology-compactness",
+        "def:topology-open-cover",
+        "def:topology-compact-space",
+        "def:topology-finite-subcover",
+        "def:topology-sequential-compactness"
+      ]
     }
   ],
   "exports": [
     "def:topology-compactness",
+    "def:topology-open-cover",
+    "def:topology-compact-space",
+    "def:topology-finite-subcover",
+    "def:topology-sequential-compactness",
     "thm:topology-compactness-test"
   ]
 }

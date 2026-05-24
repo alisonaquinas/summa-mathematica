@@ -3,9 +3,19 @@ title: Holomorphic Functions
 status: tested
 sources:
   - complex-analysis-repo-derived §2
-kg_deps: []
+kg_deps:
+  thm:complex-analysis-holomorphic-functions-test:
+    - def:complex-analysis-holomorphic-functions
+    - def:complex-analysis-complex-derivative
+    - def:complex-analysis-domain
+    - def:complex-analysis-entire-function
+    - def:complex-analysis-local-linearization
 exports:
   - def:complex-analysis-holomorphic-functions
+  - def:complex-analysis-complex-derivative
+  - def:complex-analysis-domain
+  - def:complex-analysis-entire-function
+  - def:complex-analysis-local-linearization
   - thm:complex-analysis-holomorphic-functions-test
 ---
 
@@ -13,101 +23,71 @@ exports:
 
 ## Question
 
-How should a learner use holomorphic functions in Complex Analysis without relying on
-memorized patterns?
-
-## Learning Targets
-
-- Identify the mathematical object controlled by holomorphic functions.
-- State the operation or method that is allowed in this chapter.
-- Check a proposed answer against the original condition, not against memory.
-- Explain one common failure mode and how to avoid it.
-
-## Prerequisites
-
-This chapter assumes the earlier book prerequisites and the preceding chapters
-in this volume. The immediate dependency is conceptual: the learner must know
-what counts as a valid object before applying a method to it.
+What extra condition makes complex differentiability much stronger than real differentiability?
 
 ## Objections
 
-One objection says that holomorphic functions is mainly a list of techniques, so a
-definition-first treatment slows the learner down. Another objection says that
-worked examples are enough because the student can imitate the visible steps.
+One objection says that holomorphic functions can be handled by pattern matching once formulas are visible. Another says that the domain hypotheses can be repaired after the computation is done.
 
 ## On The Contrary
 
-A procedure is reliable only when the object, allowed move, and verification
-test are all visible.
+The reliable route is to name the complex object, state the domain, and preserve the invariant that makes the method valid.
 
 ## Main Answer
 
-> [!def] Holomorphic Functions Anchor {#def:complex-analysis-holomorphic-functions}
-> Complex Analysis studies complex-valued functions whose differentiability controls geometry and integrals. This chapter places holomorphic functions
-> inside that setting and identifies what can be changed, compared, estimated,
-> or proved without changing the claim being made.
+This chapter's load-bearing content is complex difference quotients, domains, holomorphic and entire functions, local complex linearization, and closure rules. The working rule is to check that the difference quotient has one limit from every complex direction, then use holomorphic closure rules only on open sets.
 
-The useful habit is to separate four pieces.
+> [!def] Holomorphic function {#def:complex-analysis-holomorphic-functions}
+> A function is holomorphic on an open set when it has a complex derivative at every point of that set.
 
-| Piece | What to ask in this chapter |
-|-------|-----------------------------|
-| Object | Which object in the chapter is actually under discussion? |
-| Allowed move | How may we use holomorphic structure, contours, residues, and power series to transfer information? |
-| Invariant | What stays true while the representation changes? |
-| Test | How do we verify domain hypotheses, singularities, orientations, and local series behavior? |
+> [!def] Complex derivative {#def:complex-analysis-complex-derivative}
+> The complex derivative at `z_0` is `lim_{h->0}(f(z_0+h)-f(z_0))/h`, when the same limit is obtained for all nonzero complex increments `h` tending to zero.
 
-For holomorphic functions, the learner should first name the object and then choose the
-method. This order matters because the same visible symbol can have different
-roles in different contexts: it may be data, a variable, a function, a map, a
-space, a graph, an operator, or a statement. The method is justified only after
-that role is fixed.
+> [!def] Domain {#def:complex-analysis-domain}
+> A domain is an open connected subset of the complex plane, large enough for local disks and connected enough for analytic information to propagate.
 
-### Working Method
+> [!def] Entire function {#def:complex-analysis-entire-function}
+> An entire function is holomorphic on all of `C`.
 
-1. Restate the task in the vocabulary of Complex Analysis.
-2. Identify the object and the condition it must satisfy.
-3. Apply the chapter method: use holomorphic structure, contours, residues, and power series to transfer information.
-4. Record the invariant or hypothesis that makes the move legitimate.
-5. Check the result: verify domain hypotheses, singularities, orientations, and local series behavior.
+> [!def] Complex local linearization {#def:complex-analysis-local-linearization}
+> Near a point where `f'(z_0)` exists, the first-order behavior is multiplication by the complex number `f'(z_0)`, plus an error small compared with `|h|`.
 
-> [!example] Original worked check {#ex:holomorphic-functions-check}
-> **Problem.** Use holomorphic functions in a small constructed case.
-> **Setup.** For f(z)=z^2, complex differentiability follows from the same limit in every complex direction.
-> **Steps.**
-> 1. Name the object.
-> 2. State the allowed move.
-> 3. Carry out the move without dropping hypotheses.
-> 4. Check the result against the original condition.
-> **Answer.** The response is acceptable only when the object, move, invariant,
-> and check are all explicit.
-> **Check.** The verification uses the chapter condition rather than copied
-> wording from a source.
+For `f(z)=z^2`, the quotient `((z_0+h)^2-z_0^2)/h=2z_0+h` tends to `2z_0` no matter how `h` approaches zero. For `f(z)=bar z`, the quotient `bar h/h` gives different limits along real and imaginary increments, so the complex derivative fails.
+
+The open-set hypothesis is not decoration. A derivative at a point uses increments from all sufficiently small complex directions. Holomorphicity on a set repeats that local demand at every point of the set.
+
+Sums, products, quotients away from zeros, and compositions preserve holomorphicity. These are not mere algebraic conveniences; they preserve the local complex-linear structure.
+
+### Worked Example
+
+> [!example] Holomorphic Functions worked check {#ex:holomorphic-functions-worked-check}
+> **Problem.** Decide whether `f(z)=z^2+3z` is holomorphic and find the derivative.
+> > **Setup.** Polynomial terms are built from additions and products of `z`.
+> > **Steps.**
+> > 1. Expand `f(z+h)-f(z)`.
+> > 2. Divide by `h`.
+> > 3. Let `h` tend to zero without choosing a direction.
+> > **Answer.** The derivative is `2z+3`, so the function is entire.
+> > **Check.** The quotient has a unique complex limit.
+
+### Chapter Test
 
 > [!thm] Holomorphic Functions Test {#thm:complex-analysis-holomorphic-functions-test}
-> A solution using holomorphic functions is complete when it states the object, names
-> the allowed move, preserves the relevant invariant, and verifies the result
-> by the chapter test.
-> [!proof]
-> Naming the object fixes the type of claim. Naming the move gives the rule
-> being used. Preserving the invariant prevents a disguised change of problem.
-> The final check shows that the proposed answer satisfies the original
-> condition and not merely a similar-looking exercise.
+> A solution using holomorphic functions is complete when it identifies the object, states the domain and hypotheses, uses the chapter method, and checks the result against the original condition.
+> > [!proof]
+> > The object and domain determine which definitions apply. The hypotheses license the method: check that the difference quotient has one limit from every complex direction, then use holomorphic closure rules only on open sets. The final check prevents a calculation that solves a nearby problem but not the stated one.
 
 ## Common Failure Mode
 
-The most common failure here is using real-variable intuition while ignoring complex path dependence. The repair is to write the
-object and the test before doing any calculation, proof step, or algorithmic
-transformation.
+Computing real partial derivatives and stopping before checking complex linearity mistakes real differentiability for holomorphicity.
 
 ## Practice Directions
 
-- Give one routine example where the chapter method applies directly.
-- Give one near-miss where a hypothesis fails.
-- Explain why the verification test detects the failure.
-- Create a new exercise by changing the object while keeping the same method.
+- definition: Use the limit definition to differentiate `z^3`.
+- counterexample: Show that `bar z` is not complex differentiable.
+- domain: Why is openness part of holomorphic-on-a-set?
+- operation: Where is `1/(z^2+1)` holomorphic?
 
 ## Replies
 
-To the first objection: procedures are included, but they are organized by the
-object and invariant they act on. To the second: examples help after the
-definition is stable; without the definition, imitation has no reliable target.
+To the first objection: formulas become useful only after the object and invariant are explicit. To the second: domain hypotheses are part of the mathematical claim, not a proofreading step.

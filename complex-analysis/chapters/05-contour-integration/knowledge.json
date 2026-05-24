@@ -3,17 +3,43 @@
   "definitions": [
     {
       "id": "def:complex-analysis-contour-integration",
-      "term": "Contour Integration"
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-path",
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-reparameterization",
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-ml-estimate",
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-primitive-test",
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:complex-analysis-contour-integration-test",
-      "term": "Contour Integration Test"
+      "deps": [
+        "def:complex-analysis-contour-integration",
+        "def:complex-analysis-path",
+        "def:complex-analysis-reparameterization",
+        "def:complex-analysis-ml-estimate",
+        "def:complex-analysis-primitive-test"
+      ]
     }
   ],
   "exports": [
     "def:complex-analysis-contour-integration",
+    "def:complex-analysis-path",
+    "def:complex-analysis-reparameterization",
+    "def:complex-analysis-ml-estimate",
+    "def:complex-analysis-primitive-test",
     "thm:complex-analysis-contour-integration-test"
   ]
 }

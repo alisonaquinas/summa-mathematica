@@ -1,30 +1,84 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:harmonic-functions-concept",
+      "type": "laplacian",
+      "anchor": "exr:harmonic-functions-check-harmonic",
       "difficulty": "routine",
-      "originality_signature": "harmonic-functions-concept-original",
-      "solution_anchor": "sol:harmonic-functions-concept"
+      "prompt": "Check whether `x^2-y^2` is harmonic.",
+      "originality_signature": "complex-harmonic-functions-check-harmonic-original",
+      "solution_anchor": "sol:harmonic-functions-check-harmonic"
+    },
+    {
+      "type": "conjugate",
+      "anchor": "exr:harmonic-functions-linear-conjugate",
+      "difficulty": "routine",
+      "prompt": "Find a conjugate for `u=x`.",
+      "originality_signature": "complex-harmonic-functions-linear-conjugate-original",
+      "solution_anchor": "sol:harmonic-functions-linear-conjugate"
+    },
+    {
+      "type": "concept",
+      "anchor": "exr:harmonic-functions-real-part",
+      "difficulty": "medium",
+      "prompt": "Why is the real part of a holomorphic function harmonic?",
+      "originality_signature": "complex-harmonic-functions-real-part-original",
+      "solution_anchor": "sol:harmonic-functions-real-part"
+    },
+    {
+      "type": "boundary",
+      "anchor": "exr:harmonic-functions-maximum-principle",
+      "difficulty": "medium",
+      "prompt": "What does the maximum principle suggest about interior peaks?",
+      "originality_signature": "complex-harmonic-functions-maximum-principle-original",
+      "solution_anchor": "sol:harmonic-functions-maximum-principle"
+    },
+    {
+      "type": "topology",
+      "anchor": "exr:harmonic-functions-global-conjugate",
+      "difficulty": "medium",
+      "prompt": "Why might a global conjugate fail?",
+      "originality_signature": "complex-harmonic-functions-global-conjugate-original",
+      "solution_anchor": "sol:harmonic-functions-global-conjugate"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:harmonic-functions-synthesis",
-      "difficulty": "medium",
-      "originality_signature": "harmonic-functions-synthesis-original",
-      "solution_anchor": "sol:harmonic-functions-synthesis"
+      "anchor": "exr:harmonic-functions-poisson-view",
+      "difficulty": "challenge",
+      "prompt": "Describe the role of boundary data in a disk.",
+      "originality_signature": "complex-harmonic-functions-poisson-view-original",
+      "solution_anchor": "sol:harmonic-functions-poisson-view"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:harmonic-functions-concept",
-      "exercise_anchor": "exr:harmonic-functions-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:harmonic-functions-check-harmonic",
+      "exercise_anchor": "exr:harmonic-functions-check-harmonic",
+      "solution": "`u_xx=2` and `u_yy=-2`, so the sum is `0`."
     },
     {
-      "anchor": "sol:harmonic-functions-synthesis",
-      "exercise_anchor": "exr:harmonic-functions-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:harmonic-functions-linear-conjugate",
+      "exercise_anchor": "exr:harmonic-functions-linear-conjugate",
+      "solution": "`v=y` up to a constant."
+    },
+    {
+      "anchor": "sol:harmonic-functions-real-part",
+      "exercise_anchor": "exr:harmonic-functions-real-part",
+      "solution": "CR equations make the Laplacian vanish under mixed-partial equality."
+    },
+    {
+      "anchor": "sol:harmonic-functions-maximum-principle",
+      "exercise_anchor": "exr:harmonic-functions-maximum-principle",
+      "solution": "A nonconstant harmonic function has no strict interior maximum."
+    },
+    {
+      "anchor": "sol:harmonic-functions-global-conjugate",
+      "exercise_anchor": "exr:harmonic-functions-global-conjugate",
+      "solution": "Topology can make the conjugate path-dependent."
+    },
+    {
+      "anchor": "sol:harmonic-functions-poisson-view",
+      "exercise_anchor": "exr:harmonic-functions-poisson-view",
+      "solution": "Boundary data determines the harmonic interior under the Poisson framework."
     }
   ]
 }

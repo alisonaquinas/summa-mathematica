@@ -1,14 +1,10 @@
 [
   {
-    "id": "ex:power-series-check",
-    "problem": "Check a constructed power-series response.",
-    "setup": "Name the object, operation, and verification condition.",
-    "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
-    ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "id": "ex:power-series-worked-check",
+    "problem": "Find the radius of convergence of `sum n z^n/3^n`.\n>",
+    "setup": "Use the ratio of successive absolute terms.\n>",
+    "steps": [],
+    "answer": "The radius is `3`.\n>",
+    "check": "The boundary circle still needs separate tests."
   }
 ]

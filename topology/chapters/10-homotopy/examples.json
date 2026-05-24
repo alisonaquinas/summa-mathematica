@@ -1,14 +1,26 @@
 [
   {
-    "id": "ex:homotopy-check",
-    "problem": "Check a constructed homotopy response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:straight-line-homotopy",
+    "problem": "Show two maps `f,g:X->R^n` are homotopic when both are continuous.",
+    "setup": "Use convexity of `R^n`.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Define `H(x,t)=(1-t)f(x)+t g(x)`.",
+      "The formula is continuous.",
+      "At `t=0` it is `f`, and at `t=1` it is `g`."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The maps are homotopic.",
+    "check": "Convex codomain is the key hypothesis."
+  },
+  {
+    "id": "ex:circle-hole-warning",
+    "problem": "Explain why a loop around the missing origin in `R^2 minus {0}` is not obviously null-homotopic.",
+    "setup": "Use the target-space restriction.",
+    "steps": [
+      "A filling disk would cross the missing origin.",
+      "A legal homotopy must stay in `R^2 minus {0}`.",
+      "The fundamental group later detects this obstruction."
+    ],
+    "answer": "The visual filling is not a valid proof.",
+    "check": "The codomain restriction is active for every `t`."
   }
 ]

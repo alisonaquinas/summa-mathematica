@@ -3,9 +3,19 @@ title: Contour Integration
 status: tested
 sources:
   - complex-analysis-repo-derived §5
-kg_deps: []
+kg_deps:
+  thm:complex-analysis-contour-integration-test:
+    - def:complex-analysis-contour-integration
+    - def:complex-analysis-path
+    - def:complex-analysis-reparameterization
+    - def:complex-analysis-ml-estimate
+    - def:complex-analysis-primitive-test
 exports:
   - def:complex-analysis-contour-integration
+  - def:complex-analysis-path
+  - def:complex-analysis-reparameterization
+  - def:complex-analysis-ml-estimate
+  - def:complex-analysis-primitive-test
   - thm:complex-analysis-contour-integration-test
 ---
 
@@ -13,101 +23,71 @@ exports:
 
 ## Question
 
-How should a learner use contour integration in Complex Analysis without relying on
-memorized patterns?
-
-## Learning Targets
-
-- Identify the mathematical object controlled by contour integration.
-- State the operation or method that is allowed in this chapter.
-- Check a proposed answer against the original condition, not against memory.
-- Explain one common failure mode and how to avoid it.
-
-## Prerequisites
-
-This chapter assumes the earlier book prerequisites and the preceding chapters
-in this volume. The immediate dependency is conceptual: the learner must know
-what counts as a valid object before applying a method to it.
+How does a complex line integral depend on a path rather than only on endpoints?
 
 ## Objections
 
-One objection says that contour integration is mainly a list of techniques, so a
-definition-first treatment slows the learner down. Another objection says that
-worked examples are enough because the student can imitate the visible steps.
+One objection says that contour integration can be handled by pattern matching once formulas are visible. Another says that the domain hypotheses can be repaired after the computation is done.
 
 ## On The Contrary
 
-A procedure is reliable only when the object, allowed move, and verification
-test are all visible.
+The reliable route is to name the complex object, state the domain, and preserve the invariant that makes the method valid.
 
 ## Main Answer
 
-> [!def] Contour Integration Anchor {#def:complex-analysis-contour-integration}
-> Complex Analysis studies complex-valued functions whose differentiability controls geometry and integrals. This chapter places contour integration
-> inside that setting and identifies what can be changed, compared, estimated,
-> or proved without changing the claim being made.
+This chapter's load-bearing content is paths, parameterization, contour integrals, orientation, ML estimates, and primitive tests. The working rule is to parameterize the directed path, include `gamma'(t)`, evaluate or estimate the resulting real integral, and check orientation.
 
-The useful habit is to separate four pieces.
+> [!def] Contour integral {#def:complex-analysis-contour-integration}
+> For a piecewise smooth path `gamma:[a,b]->C`, the contour integral is `int_a^b f(gamma(t)) gamma'(t) dt`.
 
-| Piece | What to ask in this chapter |
-|-------|-----------------------------|
-| Object | Which object in the chapter is actually under discussion? |
-| Allowed move | How may we use holomorphic structure, contours, residues, and power series to transfer information? |
-| Invariant | What stays true while the representation changes? |
-| Test | How do we verify domain hypotheses, singularities, orientations, and local series behavior? |
+> [!def] Path {#def:complex-analysis-path}
+> A path is a continuous curve with a parameter interval; contours here are piecewise smooth paths with orientation.
 
-For contour integration, the learner should first name the object and then choose the
-method. This order matters because the same visible symbol can have different
-roles in different contexts: it may be data, a variable, a function, a map, a
-space, a graph, an operator, or a statement. The method is justified only after
-that role is fixed.
+> [!def] Reparameterization invariance {#def:complex-analysis-reparameterization}
+> A positive smooth change of parameter preserves the value of a contour integral over the same directed path.
 
-### Working Method
+> [!def] ML estimate {#def:complex-analysis-ml-estimate}
+> If `|f(z)|<=M` on a contour of length `L`, then `|int_gamma f(z) dz|<=ML`.
 
-1. Restate the task in the vocabulary of Complex Analysis.
-2. Identify the object and the condition it must satisfy.
-3. Apply the chapter method: use holomorphic structure, contours, residues, and power series to transfer information.
-4. Record the invariant or hypothesis that makes the move legitimate.
-5. Check the result: verify domain hypotheses, singularities, orientations, and local series behavior.
+> [!def] Primitive test {#def:complex-analysis-primitive-test}
+> If `f=F'` on a domain containing the path, then `int_gamma f(z) dz=F(gamma(b))-F(gamma(a))`.
 
-> [!example] Original worked check {#ex:contour-integration-check}
-> **Problem.** Use contour integration in a small constructed case.
-> **Setup.** For f(z)=z^2, complex differentiability follows from the same limit in every complex direction.
-> **Steps.**
-> 1. Name the object.
-> 2. State the allowed move.
-> 3. Carry out the move without dropping hypotheses.
-> 4. Check the result against the original condition.
-> **Answer.** The response is acceptable only when the object, move, invariant,
-> and check are all explicit.
-> **Check.** The verification uses the chapter condition rather than copied
-> wording from a source.
+`gamma'(t)dt` is the directed displacement. Reversing orientation changes its sign; traversing a contour twice doubles the integral.
+
+Choose parameterizations that expose geometry: `gamma(t)=a+t(b-a)` for a segment and `gamma(t)=re^{it}` for a circle. After substitution, the problem becomes an ordinary integral in `t`.
+
+Estimates often matter more than exact values. The ML estimate bounds an integral using only a supremum for `|f|` and the path length.
+
+### Worked Example
+
+> [!example] Contour Integration worked check {#ex:contour-integration-worked-check}
+> **Problem.** Compute `int_gamma z dz` along the segment from `0` to `1+i`.
+> > **Setup.** Use `gamma(t)=t(1+i)` for `0<=t<=1`.
+> > **Steps.**
+> > 1. Substitute `z=gamma(t)`.
+> > 2. Include `gamma'(t)=1+i`.
+> > 3. Integrate `t(1+i)^2` from `0` to `1`.
+> > **Answer.** The integral is `i`.
+> > **Check.** The primitive `z^2/2` gives the same endpoint difference.
+
+### Chapter Test
 
 > [!thm] Contour Integration Test {#thm:complex-analysis-contour-integration-test}
-> A solution using contour integration is complete when it states the object, names
-> the allowed move, preserves the relevant invariant, and verifies the result
-> by the chapter test.
-> [!proof]
-> Naming the object fixes the type of claim. Naming the move gives the rule
-> being used. Preserving the invariant prevents a disguised change of problem.
-> The final check shows that the proposed answer satisfies the original
-> condition and not merely a similar-looking exercise.
+> A solution using contour integration is complete when it identifies the object, states the domain and hypotheses, uses the chapter method, and checks the result against the original condition.
+> > [!proof]
+> > The object and domain determine which definitions apply. The hypotheses license the method: parameterize the directed path, include `gamma'(t)`, evaluate or estimate the resulting real integral, and check orientation. The final check prevents a calculation that solves a nearby problem but not the stated one.
 
 ## Common Failure Mode
 
-The most common failure here is using real-variable intuition while ignoring complex path dependence. The repair is to write the
-object and the test before doing any calculation, proof step, or algorithmic
-transformation.
+Forgetting the factor `gamma'(t)` drops the directed displacement and computes the wrong integral.
 
 ## Practice Directions
 
-- Give one routine example where the chapter method applies directly.
-- Give one near-miss where a hypothesis fails.
-- Explain why the verification test detects the failure.
-- Create a new exercise by changing the object while keeping the same method.
+- parameterization: Parameterize the segment from `2` to `2+i`.
+- calculation: Compute `int_C z dz` for a closed contour.
+- orientation: What happens when orientation is reversed?
+- estimate: If `|f|<=3` and length is `5`, bound the integral.
 
 ## Replies
 
-To the first objection: procedures are included, but they are organized by the
-object and invariant they act on. To the second: examples help after the
-definition is stable; without the definition, imitation has no reliable target.
+To the first objection: formulas become useful only after the object and invariant are explicit. To the second: domain hypotheses are part of the mathematical claim, not a proofreading step.

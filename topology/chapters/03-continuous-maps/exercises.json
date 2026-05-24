@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:continuous-maps-concept",
+      "type": "definition-check",
+      "anchor": "exr:topology-continuous-maps-routine",
       "difficulty": "routine",
-      "originality_signature": "continuous-maps-concept-original",
-      "solution_anchor": "sol:continuous-maps-concept"
+      "originality_signature": "topology-03-continuous-maps-routine-clean-room",
+      "solution_anchor": "sol:topology-continuous-maps-routine"
+    },
+    {
+      "type": "conceptual-explanation",
+      "anchor": "exr:topology-continuous-maps-concept",
+      "difficulty": "medium",
+      "originality_signature": "topology-03-continuous-maps-concept-clean-room",
+      "solution_anchor": "sol:topology-continuous-maps-concept"
+    },
+    {
+      "type": "proof",
+      "anchor": "exr:topology-continuous-maps-proof",
+      "difficulty": "medium",
+      "originality_signature": "topology-03-continuous-maps-proof-clean-room",
+      "solution_anchor": "sol:topology-continuous-maps-proof"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:continuous-maps-synthesis",
+      "anchor": "exr:topology-continuous-maps-synthesis",
+      "difficulty": "challenge",
+      "originality_signature": "topology-03-continuous-maps-synthesis-clean-room",
+      "solution_anchor": "sol:topology-continuous-maps-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:topology-continuous-maps-diagnosis",
       "difficulty": "medium",
-      "originality_signature": "continuous-maps-synthesis-original",
-      "solution_anchor": "sol:continuous-maps-synthesis"
+      "originality_signature": "topology-03-continuous-maps-diagnosis-clean-room",
+      "solution_anchor": "sol:topology-continuous-maps-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:continuous-maps-concept",
-      "exercise_anchor": "exr:continuous-maps-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:topology-continuous-maps-routine",
+      "exercise_anchor": "exr:topology-continuous-maps-routine",
+      "solution": "Use `def:topology-continuous-maps` and `thm:topology-continuous-maps-test`: identify the topology and hypotheses, perform the definition-check task, and verify the conclusion against the original definition."
     },
     {
-      "anchor": "sol:continuous-maps-synthesis",
-      "exercise_anchor": "exr:continuous-maps-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:topology-continuous-maps-concept",
+      "exercise_anchor": "exr:topology-continuous-maps-concept",
+      "solution": "Use `def:topology-continuous-maps` and `thm:topology-continuous-maps-test`: identify the topology and hypotheses, perform the conceptual-explanation task, and verify the conclusion against the original definition."
+    },
+    {
+      "anchor": "sol:topology-continuous-maps-proof",
+      "exercise_anchor": "exr:topology-continuous-maps-proof",
+      "solution": "Use `def:topology-continuous-maps` and `thm:topology-continuous-maps-test`: identify the topology and hypotheses, perform the proof task, and verify the conclusion against the original definition."
+    },
+    {
+      "anchor": "sol:topology-continuous-maps-synthesis",
+      "exercise_anchor": "exr:topology-continuous-maps-synthesis",
+      "solution": "Use `def:topology-continuous-maps` and `thm:topology-continuous-maps-test`: identify the topology and hypotheses, perform the synthesis task, and verify the conclusion against the original definition."
+    },
+    {
+      "anchor": "sol:topology-continuous-maps-diagnosis",
+      "exercise_anchor": "exr:topology-continuous-maps-diagnosis",
+      "solution": "Use `def:topology-continuous-maps` and `thm:topology-continuous-maps-test`: identify the topology and hypotheses, perform the error-diagnosis task, and verify the conclusion against the original definition."
     }
   ]
 }

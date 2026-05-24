@@ -3,9 +3,19 @@ title: Conformal Maps
 status: tested
 sources:
   - complex-analysis-repo-derived §8
-kg_deps: []
+kg_deps:
+  thm:complex-analysis-conformal-maps-test:
+    - def:complex-analysis-conformal-maps
+    - def:complex-analysis-mobius-map
+    - def:complex-analysis-local-invertibility
+    - def:complex-analysis-cross-ratio
+    - def:complex-analysis-disk-halfplane-map
 exports:
   - def:complex-analysis-conformal-maps
+  - def:complex-analysis-mobius-map
+  - def:complex-analysis-local-invertibility
+  - def:complex-analysis-cross-ratio
+  - def:complex-analysis-disk-halfplane-map
   - thm:complex-analysis-conformal-maps-test
 ---
 
@@ -13,101 +23,71 @@ exports:
 
 ## Question
 
-How should a learner use conformal maps in Complex Analysis without relying on
-memorized patterns?
-
-## Learning Targets
-
-- Identify the mathematical object controlled by conformal maps.
-- State the operation or method that is allowed in this chapter.
-- Check a proposed answer against the original condition, not against memory.
-- Explain one common failure mode and how to avoid it.
-
-## Prerequisites
-
-This chapter assumes the earlier book prerequisites and the preceding chapters
-in this volume. The immediate dependency is conceptual: the learner must know
-what counts as a valid object before applying a method to it.
+When does a complex function preserve local angles while changing scale and position?
 
 ## Objections
 
-One objection says that conformal maps is mainly a list of techniques, so a
-definition-first treatment slows the learner down. Another objection says that
-worked examples are enough because the student can imitate the visible steps.
+One objection says that conformal maps can be handled by pattern matching once formulas are visible. Another says that the domain hypotheses can be repaired after the computation is done.
 
 ## On The Contrary
 
-A procedure is reliable only when the object, allowed move, and verification
-test are all visible.
+The reliable route is to name the complex object, state the domain, and preserve the invariant that makes the method valid.
 
 ## Main Answer
 
-> [!def] Conformal Maps Anchor {#def:complex-analysis-conformal-maps}
-> Complex Analysis studies complex-valued functions whose differentiability controls geometry and integrals. This chapter places conformal maps
-> inside that setting and identifies what can be changed, compared, estimated,
-> or proved without changing the claim being made.
+This chapter's load-bearing content is conformality, nonzero derivative, Mobius transformations, local inverses, boundary correspondence, and disk-half-plane maps. The working rule is to check holomorphicity and nonzero derivative locally, then verify boundary and pole behavior for global mapping claims.
 
-The useful habit is to separate four pieces.
+> [!def] Conformal map {#def:complex-analysis-conformal-maps}
+> A map is conformal at a point when it preserves oriented angles there; holomorphicity plus nonzero derivative gives conformality.
 
-| Piece | What to ask in this chapter |
-|-------|-----------------------------|
-| Object | Which object in the chapter is actually under discussion? |
-| Allowed move | How may we use holomorphic structure, contours, residues, and power series to transfer information? |
-| Invariant | What stays true while the representation changes? |
-| Test | How do we verify domain hypotheses, singularities, orientations, and local series behavior? |
+> [!def] Mobius map {#def:complex-analysis-mobius-map}
+> A Mobius transformation has form `(az+b)/(cz+d)` with `ad-bc not=0`, defined where `cz+d not=0`.
 
-For conformal maps, the learner should first name the object and then choose the
-method. This order matters because the same visible symbol can have different
-roles in different contexts: it may be data, a variable, a function, a map, a
-space, a graph, an operator, or a statement. The method is justified only after
-that role is fixed.
+> [!def] Local invertibility {#def:complex-analysis-local-invertibility}
+> If `f` is holomorphic and `f'(a) not=0`, then near `a` the map has a local inverse and behaves like multiplication by `f'(a)`.
 
-### Working Method
+> [!def] Cross-ratio {#def:complex-analysis-cross-ratio}
+> The cross-ratio is a projective quantity preserved by Mobius transformations.
 
-1. Restate the task in the vocabulary of Complex Analysis.
-2. Identify the object and the condition it must satisfy.
-3. Apply the chapter method: use holomorphic structure, contours, residues, and power series to transfer information.
-4. Record the invariant or hypothesis that makes the move legitimate.
-5. Check the result: verify domain hypotheses, singularities, orientations, and local series behavior.
+> [!def] Disk-half-plane map {#def:complex-analysis-disk-halfplane-map}
+> Certain Mobius maps send the unit disk to a half-plane by sending boundary circles to boundary lines.
 
-> [!example] Original worked check {#ex:conformal-maps-check}
-> **Problem.** Use conformal maps in a small constructed case.
-> **Setup.** For f(z)=z^2, complex differentiability follows from the same limit in every complex direction.
-> **Steps.**
-> 1. Name the object.
-> 2. State the allowed move.
-> 3. Carry out the move without dropping hypotheses.
-> 4. Check the result against the original condition.
-> **Answer.** The response is acceptable only when the object, move, invariant,
-> and check are all explicit.
-> **Check.** The verification uses the chapter condition rather than copied
-> wording from a source.
+Conformality is local. The map `z^2` is conformal away from `0`, but at `0` its derivative vanishes and angle preservation fails.
+
+Mobius transformations are useful because they send generalized circles to generalized circles. They can move boundary points to simpler positions without losing holomorphic structure.
+
+A mapping claim must identify the domain, the target, and the boundary correspondence. The formula alone is not enough if it has a pole in the wrong place.
+
+### Worked Example
+
+> [!example] Conformal Maps worked check {#ex:conformal-maps-worked-check}
+> **Problem.** Explain why `z^2` is conformal at `1+i` but not at `0`.
+> > **Setup.** The derivative is `2z`.
+> > **Steps.**
+> > 1. Evaluate the derivative at both points.
+> > 2. Use holomorphic plus nonzero derivative.
+> > 3. Compare with angle-doubling near zero.
+> > **Answer.** It is conformal at `1+i` and not conformal at `0`.
+> > **Check.** The derivative test matches the local geometry.
+
+### Chapter Test
 
 > [!thm] Conformal Maps Test {#thm:complex-analysis-conformal-maps-test}
-> A solution using conformal maps is complete when it states the object, names
-> the allowed move, preserves the relevant invariant, and verifies the result
-> by the chapter test.
-> [!proof]
-> Naming the object fixes the type of claim. Naming the move gives the rule
-> being used. Preserving the invariant prevents a disguised change of problem.
-> The final check shows that the proposed answer satisfies the original
-> condition and not merely a similar-looking exercise.
+> A solution using conformal maps is complete when it identifies the object, states the domain and hypotheses, uses the chapter method, and checks the result against the original condition.
+> > [!proof]
+> > The object and domain determine which definitions apply. The hypotheses license the method: check holomorphicity and nonzero derivative locally, then verify boundary and pole behavior for global mapping claims. The final check prevents a calculation that solves a nearby problem but not the stated one.
 
 ## Common Failure Mode
 
-The most common failure here is using real-variable intuition while ignoring complex path dependence. The repair is to write the
-object and the test before doing any calculation, proof step, or algorithmic
-transformation.
+Calling a holomorphic map conformal at a critical point ignores the nonzero derivative requirement.
 
 ## Practice Directions
 
-- Give one routine example where the chapter method applies directly.
-- Give one near-miss where a hypothesis fails.
-- Explain why the verification test detects the failure.
-- Create a new exercise by changing the object while keeping the same method.
+- derivative: Where is `e^z` conformal?
+- critical: Where does `z^3` fail the test?
+- mobius: Where is `(z+1)/(z-2)` undefined?
+- boundary: What must be checked for a disk-to-half-plane claim?
 
 ## Replies
 
-To the first objection: procedures are included, but they are organized by the
-object and invariant they act on. To the second: examples help after the
-definition is stable; without the definition, imitation has no reliable target.
+To the first objection: formulas become useful only after the object and invariant are explicit. To the second: domain hypotheses are part of the mathematical claim, not a proofreading step.

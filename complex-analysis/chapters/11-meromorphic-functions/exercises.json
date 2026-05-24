@@ -1,30 +1,84 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:meromorphic-functions-concept",
+      "type": "classification",
+      "anchor": "exr:meromorphic-functions-meromorphic-example",
       "difficulty": "routine",
-      "originality_signature": "meromorphic-functions-concept-original",
-      "solution_anchor": "sol:meromorphic-functions-concept"
+      "prompt": "Why is `1/(z^2+1)` meromorphic on `C`?",
+      "originality_signature": "complex-meromorphic-functions-meromorphic-example-original",
+      "solution_anchor": "sol:meromorphic-functions-meromorphic-example"
+    },
+    {
+      "type": "principal-part",
+      "anchor": "exr:meromorphic-functions-principal-part-basic",
+      "difficulty": "routine",
+      "prompt": "Give the principal part of `3/(z-1)^2+5+z`.",
+      "originality_signature": "complex-meromorphic-functions-principal-part-basic-original",
+      "solution_anchor": "sol:meromorphic-functions-principal-part-basic"
+    },
+    {
+      "type": "order",
+      "anchor": "exr:meromorphic-functions-zero-order",
+      "difficulty": "medium",
+      "prompt": "What is the zero order of `(z-2)^4 e^z` at `2`?",
+      "originality_signature": "complex-meromorphic-functions-zero-order-original",
+      "solution_anchor": "sol:meromorphic-functions-zero-order"
+    },
+    {
+      "type": "argument",
+      "anchor": "exr:meromorphic-functions-log-derivative",
+      "difficulty": "medium",
+      "prompt": "What residue does `f'/f` have at a simple zero?",
+      "originality_signature": "complex-meromorphic-functions-log-derivative-original",
+      "solution_anchor": "sol:meromorphic-functions-log-derivative"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:meromorphic-functions-contour-zero",
+      "difficulty": "medium",
+      "prompt": "Why must zeros and poles be absent from the contour?",
+      "originality_signature": "complex-meromorphic-functions-contour-zero-original",
+      "solution_anchor": "sol:meromorphic-functions-contour-zero"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:meromorphic-functions-synthesis",
-      "difficulty": "medium",
-      "originality_signature": "meromorphic-functions-synthesis-original",
-      "solution_anchor": "sol:meromorphic-functions-synthesis"
+      "anchor": "exr:meromorphic-functions-rouche-use",
+      "difficulty": "challenge",
+      "prompt": "State the role of a domination inequality in Rouche's theorem.",
+      "originality_signature": "complex-meromorphic-functions-rouche-use-original",
+      "solution_anchor": "sol:meromorphic-functions-rouche-use"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:meromorphic-functions-concept",
-      "exercise_anchor": "exr:meromorphic-functions-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:meromorphic-functions-meromorphic-example",
+      "exercise_anchor": "exr:meromorphic-functions-meromorphic-example",
+      "solution": "It is holomorphic except at isolated poles `i` and `-i`."
     },
     {
-      "anchor": "sol:meromorphic-functions-synthesis",
-      "exercise_anchor": "exr:meromorphic-functions-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:meromorphic-functions-principal-part-basic",
+      "exercise_anchor": "exr:meromorphic-functions-principal-part-basic",
+      "solution": "`3/(z-1)^2`."
+    },
+    {
+      "anchor": "sol:meromorphic-functions-zero-order",
+      "exercise_anchor": "exr:meromorphic-functions-zero-order",
+      "solution": "Order `4`."
+    },
+    {
+      "anchor": "sol:meromorphic-functions-log-derivative",
+      "exercise_anchor": "exr:meromorphic-functions-log-derivative",
+      "solution": "`1`."
+    },
+    {
+      "anchor": "sol:meromorphic-functions-contour-zero",
+      "exercise_anchor": "exr:meromorphic-functions-contour-zero",
+      "solution": "`f'/f` would be singular on the path."
+    },
+    {
+      "anchor": "sol:meromorphic-functions-rouche-use",
+      "exercise_anchor": "exr:meromorphic-functions-rouche-use",
+      "solution": "If `|g|<|f|` on the contour, then `f` and `f+g` have the same number of zeros inside."
     }
   ]
 }

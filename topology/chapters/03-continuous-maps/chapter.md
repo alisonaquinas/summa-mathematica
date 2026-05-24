@@ -3,9 +3,24 @@ title: Continuous Maps
 status: tested
 sources:
   - topology-repo-derived §3
-kg_deps: []
+kg_deps:
+  def:topology-continuous-maps: []
+  def:topology-continuous-map:
+    - def:topology-continuous-maps
+  def:topology-homeomorphism:
+    - def:topology-continuous-maps
+  def:topology-topological-invariant:
+    - def:topology-continuous-maps
+  thm:topology-continuous-maps-test:
+    - def:topology-continuous-maps
+    - def:topology-continuous-map
+    - def:topology-homeomorphism
+    - def:topology-topological-invariant
 exports:
   - def:topology-continuous-maps
+  - def:topology-continuous-map
+  - def:topology-homeomorphism
+  - def:topology-topological-invariant
   - thm:topology-continuous-maps-test
 ---
 
@@ -13,101 +28,86 @@ exports:
 
 ## Question
 
-How should a learner use continuous maps in Topology without relying on
-memorized patterns?
-
-## Learning Targets
-
-- Identify the mathematical object controlled by continuous maps.
-- State the operation or method that is allowed in this chapter.
-- Check a proposed answer against the original condition, not against memory.
-- Explain one common failure mode and how to avoid it.
-
-## Prerequisites
-
-This chapter assumes the earlier book prerequisites and the preceding chapters
-in this volume. The immediate dependency is conceptual: the learner must know
-what counts as a valid object before applying a method to it.
+How does continuity become an inverse-image condition between topological spaces?
 
 ## Objections
 
-One objection says that continuous maps is mainly a list of techniques, so a
-definition-first treatment slows the learner down. Another objection says that
-worked examples are enough because the student can imitate the visible steps.
+One objection says continuity should mean no jumps, so formulas or graphs should be required.
+
+Another objection says it is enough to check images of open sets.
 
 ## On The Contrary
 
-A procedure is reliable only when the object, allowed move, and verification
-test are all visible.
+Topological continuity is defined by inverse images of open sets.
 
 ## Main Answer
 
-> [!def] Continuous Maps Anchor {#def:topology-continuous-maps}
-> Topology studies spaces described by open sets, continuity, compactness, connectedness, and quotient data. This chapter places continuous maps
-> inside that setting and identifies what can be changed, compared, estimated,
-> or proved without changing the claim being made.
+> [!def] Continuous Maps {#def:topology-continuous-maps}
+> Continuous maps are treated here through explicit data, allowed tests, and verification obligations.
 
-The useful habit is to separate four pieces.
+> [!def] Continuous Map {#def:topology-continuous-map}
+> A function `f:X->Y` between topological spaces is continuous when `f^{-1}(V)` is open in `X` for every open set `V` in `Y`.
 
-| Piece | What to ask in this chapter |
-|-------|-----------------------------|
-| Object | Which object in the chapter is actually under discussion? |
-| Allowed move | How may we reason from neighborhoods and inverse images instead of coordinates? |
-| Invariant | What stays true while the representation changes? |
-| Test | How do we verify the definition for arbitrary open sets, covers, paths, or equivalence classes? |
+> [!def] Homeomorphism {#def:topology-homeomorphism}
+> A homeomorphism is a bijection whose forward map and inverse map are continuous.
 
-For continuous maps, the learner should first name the object and then choose the
-method. This order matters because the same visible symbol can have different
-roles in different contexts: it may be data, a variable, a function, a map, a
-space, a graph, an operator, or a statement. The method is justified only after
-that role is fixed.
+> [!def] Topological Invariant {#def:topology-topological-invariant}
+> A topological invariant is a property preserved by homeomorphisms.
+
+The working discipline in this chapter is to state the topology before applying a theorem.
+
+The inverse-image direction is forced by logic: inverse images preserve arbitrary unions and finite intersections.
+
+If the codomain has a basis, it is enough to check inverse images of basis elements.
+
+A continuous bijection need not be a homeomorphism unless the inverse is also continuous.
 
 ### Working Method
 
-1. Restate the task in the vocabulary of Topology.
-2. Identify the object and the condition it must satisfy.
-3. Apply the chapter method: reason from neighborhoods and inverse images instead of coordinates.
-4. Record the invariant or hypothesis that makes the move legitimate.
-5. Check the result: verify the definition for arbitrary open sets, covers, paths, or equivalence classes.
-
-> [!example] Original worked check {#ex:continuous-maps-check}
-> **Problem.** Use continuous maps in a small constructed case.
-> **Setup.** A map is continuous when the inverse image of every open set is open.
-> **Steps.**
-> 1. Name the object.
-> 2. State the allowed move.
-> 3. Carry out the move without dropping hypotheses.
-> 4. Check the result against the original condition.
-> **Answer.** The response is acceptable only when the object, move, invariant,
-> and check are all explicit.
-> **Check.** The verification uses the chapter condition rather than copied
-> wording from a source.
+1. State domain and codomain topologies.
+2. Choose a codomain basis if available.
+3. Compute inverse images.
+4. Check openness in the domain.
+5. For homeomorphism claims, check the inverse map too.
 
 > [!thm] Continuous Maps Test {#thm:topology-continuous-maps-test}
-> A solution using continuous maps is complete when it states the object, names
-> the allowed move, preserves the relevant invariant, and verifies the result
-> by the chapter test.
+> A solution about continuous maps is complete when it identifies the space and topology, states the relevant definition or construction, checks all hypotheses, performs the required open-set, cover, path, or invariant test, and explains why the conclusion is preserved.
 > [!proof]
-> Naming the object fixes the type of claim. Naming the move gives the rule
-> being used. Preserving the invariant prevents a disguised change of problem.
-> The final check shows that the proposed answer satisfies the original
-> condition and not merely a similar-looking exercise.
+> The space and topology fix the object. The definition or construction supplies the legal test. Hypothesis checks prevent importing stronger metric, Hausdorff, compactness, or path assumptions. The final verification shows that the conclusion follows from the topology actually present.
+
+> [!example] Sierpinski Continuity {#ex:sierpinski-continuity}
+> **Problem.** Let `X={0,1}` be discrete and `Y={0,1}` have topology `{emptyset,{1},Y}`. Show every function `X->Y` is continuous.
+> **Setup.** A discrete domain makes every subset open.
+> **Steps.**
+> 1. The only codomain opens are `emptyset`, `{1}`, and `Y`.
+> 2. Their inverse images are subsets of `X`.
+> 3. Every subset of a discrete space is open.
+> **Answer.** Every function from this `X` to `Y` is continuous.
+> **Check.** The proof used inverse images and the domain topology.
+
+> [!example] Identity Not Homeomorphism {#ex:identity-not-homeomorphism}
+> **Problem.** Compare the identity map from discrete `X={0,1}` to indiscrete `X`.
+> **Setup.** The underlying function is bijective, but topologies differ.
+> **Steps.**
+> 1. The map from discrete to indiscrete is continuous.
+> 2. The inverse would need `{0}` open in the indiscrete topology.
+> 3. That fails.
+> **Answer.** It is a continuous bijection in one direction, not a homeomorphism.
+> **Check.** Checking the inverse detects the lost open set.
 
 ## Common Failure Mode
 
-The most common failure here is importing metric assumptions into a topological space that has no chosen metric. The repair is to write the
-object and the test before doing any calculation, proof step, or algorithmic
-transformation.
+The common failure is checking images of open sets instead of inverse images. Repair it by returning to the exact definition.
 
 ## Practice Directions
 
-- Give one routine example where the chapter method applies directly.
-- Give one near-miss where a hypothesis fails.
-- Explain why the verification test detects the failure.
-- Create a new exercise by changing the object while keeping the same method.
+- Verify a routine example directly from the definition.
+- Diagnose a near-miss where one hypothesis fails.
+- Build an example in a finite space or a familiar metric space.
+- Explain which theorem is legal and which stronger theorem would need more hypotheses.
 
 ## Replies
 
-To the first objection: procedures are included, but they are organized by the
-object and invariant they act on. To the second: examples help after the
-definition is stable; without the definition, imitation has no reliable target.
+To the first objection: No-jump intuition is metric intuition; the topological definition is inverse-image openness.
+
+To the second objection: Open maps are a separate concept; continuity does not generally preserve open sets by direct image.

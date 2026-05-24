@@ -3,17 +3,43 @@
   "definitions": [
     {
       "id": "def:complex-analysis-conformal-maps",
-      "term": "Conformal Maps"
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-mobius-map",
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-local-invertibility",
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-cross-ratio",
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-disk-halfplane-map",
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:complex-analysis-conformal-maps-test",
-      "term": "Conformal Maps Test"
+      "deps": [
+        "def:complex-analysis-conformal-maps",
+        "def:complex-analysis-mobius-map",
+        "def:complex-analysis-local-invertibility",
+        "def:complex-analysis-cross-ratio",
+        "def:complex-analysis-disk-halfplane-map"
+      ]
     }
   ],
   "exports": [
     "def:complex-analysis-conformal-maps",
+    "def:complex-analysis-mobius-map",
+    "def:complex-analysis-local-invertibility",
+    "def:complex-analysis-cross-ratio",
+    "def:complex-analysis-disk-halfplane-map",
     "thm:complex-analysis-conformal-maps-test"
   ]
 }

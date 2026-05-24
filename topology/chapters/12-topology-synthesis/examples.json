@@ -1,14 +1,26 @@
 [
   {
-    "id": "ex:topology-synthesis-check",
-    "problem": "Check a constructed topology-synthesis response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:quotient-circle-synthesis",
+    "problem": "Show how to analyze `[0,1]/{0~1}` as a circle-like space.",
+    "setup": "Combine quotient construction with an invariant plan.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "The topology is quotient.",
+      "The quotient compares to `S^1` by `t |-> (cos 2*pi*t, sin 2*pi*t)`.",
+      "Then connectedness, compactness, and `pi_1=Z` become available."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "Construction check comes before invariant claims.",
+    "check": "Endpoint identification cannot be replaced by arbitrary representatives."
+  },
+  {
+    "id": "ex:compact-hausdorff-synthesis",
+    "problem": "Use compactness and Hausdorff hypotheses to prove a compact subset is closed.",
+    "setup": "This is theorem-selection synthesis.",
+    "steps": [
+      "Take `x` outside compact `K`.",
+      "Separate `x` from each `k in K` by Hausdorff neighborhoods.",
+      "Compactness extracts finitely many neighborhoods covering `K`; intersect the corresponding neighborhoods of `x`."
+    ],
+    "answer": "The complement of `K` is open, so `K` is closed.",
+    "check": "Both compactness and Hausdorff separation are used."
   }
 ]

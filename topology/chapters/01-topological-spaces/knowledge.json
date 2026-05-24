@@ -3,17 +3,43 @@
   "definitions": [
     {
       "id": "def:topology-topological-spaces",
-      "term": "Topological Spaces"
+      "deps": []
+    },
+    {
+      "id": "def:topology-topological-space",
+      "deps": [
+        "def:topology-topological-spaces"
+      ]
+    },
+    {
+      "id": "def:topology-open-set",
+      "deps": [
+        "def:topology-topological-spaces"
+      ]
+    },
+    {
+      "id": "def:topology-neighborhood",
+      "deps": [
+        "def:topology-topological-spaces"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:topology-topological-spaces-test",
-      "term": "Topological Spaces Test"
+      "deps": [
+        "def:topology-topological-spaces",
+        "def:topology-topological-space",
+        "def:topology-open-set",
+        "def:topology-neighborhood"
+      ]
     }
   ],
   "exports": [
     "def:topology-topological-spaces",
+    "def:topology-topological-space",
+    "def:topology-open-set",
+    "def:topology-neighborhood",
     "thm:topology-topological-spaces-test"
   ]
 }

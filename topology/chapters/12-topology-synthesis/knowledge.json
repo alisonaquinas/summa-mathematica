@@ -3,17 +3,45 @@
   "definitions": [
     {
       "id": "def:topology-topology-synthesis",
-      "term": "Topology Synthesis"
+      "deps": [
+        "def:topology-topology-synthesis"
+      ]
+    },
+    {
+      "id": "def:topology-topology-synthesis",
+      "deps": [
+        "def:topology-topology-synthesis"
+      ]
+    },
+    {
+      "id": "def:topology-construction-check",
+      "deps": [
+        "def:topology-topology-synthesis"
+      ]
+    },
+    {
+      "id": "def:topology-invariant-check",
+      "deps": [
+        "def:topology-topology-synthesis"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:topology-topology-synthesis-test",
-      "term": "Topology Synthesis Test"
+      "deps": [
+        "def:topology-topology-synthesis",
+        "def:topology-topology-synthesis",
+        "def:topology-construction-check",
+        "def:topology-invariant-check"
+      ]
     }
   ],
   "exports": [
     "def:topology-topology-synthesis",
+    "def:topology-topology-synthesis",
+    "def:topology-construction-check",
+    "def:topology-invariant-check",
     "thm:topology-topology-synthesis-test"
   ]
 }

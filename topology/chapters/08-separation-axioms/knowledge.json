@@ -3,17 +3,51 @@
   "definitions": [
     {
       "id": "def:topology-separation-axioms",
-      "term": "Separation Axioms"
+      "deps": []
+    },
+    {
+      "id": "def:topology-t0-space",
+      "deps": [
+        "def:topology-separation-axioms"
+      ]
+    },
+    {
+      "id": "def:topology-t1-space",
+      "deps": [
+        "def:topology-separation-axioms"
+      ]
+    },
+    {
+      "id": "def:topology-hausdorff-space",
+      "deps": [
+        "def:topology-separation-axioms"
+      ]
+    },
+    {
+      "id": "def:topology-normal-space",
+      "deps": [
+        "def:topology-separation-axioms"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:topology-separation-axioms-test",
-      "term": "Separation Axioms Test"
+      "deps": [
+        "def:topology-separation-axioms",
+        "def:topology-t0-space",
+        "def:topology-t1-space",
+        "def:topology-hausdorff-space",
+        "def:topology-normal-space"
+      ]
     }
   ],
   "exports": [
     "def:topology-separation-axioms",
+    "def:topology-t0-space",
+    "def:topology-t1-space",
+    "def:topology-hausdorff-space",
+    "def:topology-normal-space",
     "thm:topology-separation-axioms-test"
   ]
 }

@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:quotient-spaces-concept",
+      "type": "definition-check",
+      "anchor": "exr:topology-quotient-spaces-routine",
       "difficulty": "routine",
-      "originality_signature": "quotient-spaces-concept-original",
-      "solution_anchor": "sol:quotient-spaces-concept"
+      "originality_signature": "topology-05-quotient-spaces-routine-clean-room",
+      "solution_anchor": "sol:topology-quotient-spaces-routine"
+    },
+    {
+      "type": "conceptual-explanation",
+      "anchor": "exr:topology-quotient-spaces-concept",
+      "difficulty": "medium",
+      "originality_signature": "topology-05-quotient-spaces-concept-clean-room",
+      "solution_anchor": "sol:topology-quotient-spaces-concept"
+    },
+    {
+      "type": "proof",
+      "anchor": "exr:topology-quotient-spaces-proof",
+      "difficulty": "medium",
+      "originality_signature": "topology-05-quotient-spaces-proof-clean-room",
+      "solution_anchor": "sol:topology-quotient-spaces-proof"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:quotient-spaces-synthesis",
+      "anchor": "exr:topology-quotient-spaces-synthesis",
+      "difficulty": "challenge",
+      "originality_signature": "topology-05-quotient-spaces-synthesis-clean-room",
+      "solution_anchor": "sol:topology-quotient-spaces-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:topology-quotient-spaces-diagnosis",
       "difficulty": "medium",
-      "originality_signature": "quotient-spaces-synthesis-original",
-      "solution_anchor": "sol:quotient-spaces-synthesis"
+      "originality_signature": "topology-05-quotient-spaces-diagnosis-clean-room",
+      "solution_anchor": "sol:topology-quotient-spaces-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:quotient-spaces-concept",
-      "exercise_anchor": "exr:quotient-spaces-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:topology-quotient-spaces-routine",
+      "exercise_anchor": "exr:topology-quotient-spaces-routine",
+      "solution": "Use `def:topology-quotient-spaces` and `thm:topology-quotient-spaces-test`: identify the topology and hypotheses, perform the definition-check task, and verify the conclusion against the original definition."
     },
     {
-      "anchor": "sol:quotient-spaces-synthesis",
-      "exercise_anchor": "exr:quotient-spaces-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:topology-quotient-spaces-concept",
+      "exercise_anchor": "exr:topology-quotient-spaces-concept",
+      "solution": "Use `def:topology-quotient-spaces` and `thm:topology-quotient-spaces-test`: identify the topology and hypotheses, perform the conceptual-explanation task, and verify the conclusion against the original definition."
+    },
+    {
+      "anchor": "sol:topology-quotient-spaces-proof",
+      "exercise_anchor": "exr:topology-quotient-spaces-proof",
+      "solution": "Use `def:topology-quotient-spaces` and `thm:topology-quotient-spaces-test`: identify the topology and hypotheses, perform the proof task, and verify the conclusion against the original definition."
+    },
+    {
+      "anchor": "sol:topology-quotient-spaces-synthesis",
+      "exercise_anchor": "exr:topology-quotient-spaces-synthesis",
+      "solution": "Use `def:topology-quotient-spaces` and `thm:topology-quotient-spaces-test`: identify the topology and hypotheses, perform the synthesis task, and verify the conclusion against the original definition."
+    },
+    {
+      "anchor": "sol:topology-quotient-spaces-diagnosis",
+      "exercise_anchor": "exr:topology-quotient-spaces-diagnosis",
+      "solution": "Use `def:topology-quotient-spaces` and `thm:topology-quotient-spaces-test`: identify the topology and hypotheses, perform the error-diagnosis task, and verify the conclusion against the original definition."
     }
   ]
 }

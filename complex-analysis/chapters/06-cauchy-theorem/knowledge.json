@@ -3,17 +3,43 @@
   "definitions": [
     {
       "id": "def:complex-analysis-cauchy-theorem",
-      "term": "Cauchy Theorem"
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-simply-connected-domain",
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-cauchy-integral-formula",
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-contour-deformation",
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-primitive-domain",
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:complex-analysis-cauchy-theorem-test",
-      "term": "Cauchy Theorem Test"
+      "deps": [
+        "def:complex-analysis-cauchy-theorem",
+        "def:complex-analysis-simply-connected-domain",
+        "def:complex-analysis-cauchy-integral-formula",
+        "def:complex-analysis-contour-deformation",
+        "def:complex-analysis-primitive-domain"
+      ]
     }
   ],
   "exports": [
     "def:complex-analysis-cauchy-theorem",
+    "def:complex-analysis-simply-connected-domain",
+    "def:complex-analysis-cauchy-integral-formula",
+    "def:complex-analysis-contour-deformation",
+    "def:complex-analysis-primitive-domain",
     "thm:complex-analysis-cauchy-theorem-test"
   ]
 }

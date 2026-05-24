@@ -1,14 +1,10 @@
 [
   {
-    "id": "ex:cauchy-theorem-check",
-    "problem": "Check a constructed cauchy-theorem response.",
-    "setup": "Name the object, operation, and verification condition.",
-    "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
-    ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "id": "ex:cauchy-theorem-worked-check",
+    "problem": "Evaluate `int_{|z|=2} e^z/(z-1) dz` counterclockwise.\n>",
+    "setup": "`e^z` is holomorphic and `1` lies inside the circle.\n>",
+    "steps": [],
+    "answer": "The integral is `2 pi i e`.\n>",
+    "check": "The only denominator zero inside the contour is the Cauchy point."
   }
 ]

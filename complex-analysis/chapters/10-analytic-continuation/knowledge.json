@@ -3,17 +3,43 @@
   "definitions": [
     {
       "id": "def:complex-analysis-analytic-continuation",
-      "term": "Analytic Continuation"
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-identity-theorem",
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-continuation-chain",
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-branch-cut",
+      "deps": []
+    },
+    {
+      "id": "def:complex-analysis-monodromy-warning",
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:complex-analysis-analytic-continuation-test",
-      "term": "Analytic Continuation Test"
+      "deps": [
+        "def:complex-analysis-analytic-continuation",
+        "def:complex-analysis-identity-theorem",
+        "def:complex-analysis-continuation-chain",
+        "def:complex-analysis-branch-cut",
+        "def:complex-analysis-monodromy-warning"
+      ]
     }
   ],
   "exports": [
     "def:complex-analysis-analytic-continuation",
+    "def:complex-analysis-identity-theorem",
+    "def:complex-analysis-continuation-chain",
+    "def:complex-analysis-branch-cut",
+    "def:complex-analysis-monodromy-warning",
     "thm:complex-analysis-analytic-continuation-test"
   ]
 }

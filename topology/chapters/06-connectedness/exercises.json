@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:connectedness-concept",
+      "type": "definition-check",
+      "anchor": "exr:topology-connectedness-routine",
       "difficulty": "routine",
-      "originality_signature": "connectedness-concept-original",
-      "solution_anchor": "sol:connectedness-concept"
+      "originality_signature": "topology-06-connectedness-routine-clean-room",
+      "solution_anchor": "sol:topology-connectedness-routine"
+    },
+    {
+      "type": "conceptual-explanation",
+      "anchor": "exr:topology-connectedness-concept",
+      "difficulty": "medium",
+      "originality_signature": "topology-06-connectedness-concept-clean-room",
+      "solution_anchor": "sol:topology-connectedness-concept"
+    },
+    {
+      "type": "proof",
+      "anchor": "exr:topology-connectedness-proof",
+      "difficulty": "medium",
+      "originality_signature": "topology-06-connectedness-proof-clean-room",
+      "solution_anchor": "sol:topology-connectedness-proof"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:connectedness-synthesis",
+      "anchor": "exr:topology-connectedness-synthesis",
+      "difficulty": "challenge",
+      "originality_signature": "topology-06-connectedness-synthesis-clean-room",
+      "solution_anchor": "sol:topology-connectedness-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:topology-connectedness-diagnosis",
       "difficulty": "medium",
-      "originality_signature": "connectedness-synthesis-original",
-      "solution_anchor": "sol:connectedness-synthesis"
+      "originality_signature": "topology-06-connectedness-diagnosis-clean-room",
+      "solution_anchor": "sol:topology-connectedness-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:connectedness-concept",
-      "exercise_anchor": "exr:connectedness-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:topology-connectedness-routine",
+      "exercise_anchor": "exr:topology-connectedness-routine",
+      "solution": "Use `def:topology-connectedness` and `thm:topology-connectedness-test`: identify the topology and hypotheses, perform the definition-check task, and verify the conclusion against the original definition."
     },
     {
-      "anchor": "sol:connectedness-synthesis",
-      "exercise_anchor": "exr:connectedness-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:topology-connectedness-concept",
+      "exercise_anchor": "exr:topology-connectedness-concept",
+      "solution": "Use `def:topology-connectedness` and `thm:topology-connectedness-test`: identify the topology and hypotheses, perform the conceptual-explanation task, and verify the conclusion against the original definition."
+    },
+    {
+      "anchor": "sol:topology-connectedness-proof",
+      "exercise_anchor": "exr:topology-connectedness-proof",
+      "solution": "Use `def:topology-connectedness` and `thm:topology-connectedness-test`: identify the topology and hypotheses, perform the proof task, and verify the conclusion against the original definition."
+    },
+    {
+      "anchor": "sol:topology-connectedness-synthesis",
+      "exercise_anchor": "exr:topology-connectedness-synthesis",
+      "solution": "Use `def:topology-connectedness` and `thm:topology-connectedness-test`: identify the topology and hypotheses, perform the synthesis task, and verify the conclusion against the original definition."
+    },
+    {
+      "anchor": "sol:topology-connectedness-diagnosis",
+      "exercise_anchor": "exr:topology-connectedness-diagnosis",
+      "solution": "Use `def:topology-connectedness` and `thm:topology-connectedness-test`: identify the topology and hypotheses, perform the error-diagnosis task, and verify the conclusion against the original definition."
     }
   ]
 }

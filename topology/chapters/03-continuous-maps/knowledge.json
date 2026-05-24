@@ -3,17 +3,43 @@
   "definitions": [
     {
       "id": "def:topology-continuous-maps",
-      "term": "Continuous Maps"
+      "deps": []
+    },
+    {
+      "id": "def:topology-continuous-map",
+      "deps": [
+        "def:topology-continuous-maps"
+      ]
+    },
+    {
+      "id": "def:topology-homeomorphism",
+      "deps": [
+        "def:topology-continuous-maps"
+      ]
+    },
+    {
+      "id": "def:topology-topological-invariant",
+      "deps": [
+        "def:topology-continuous-maps"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:topology-continuous-maps-test",
-      "term": "Continuous Maps Test"
+      "deps": [
+        "def:topology-continuous-maps",
+        "def:topology-continuous-map",
+        "def:topology-homeomorphism",
+        "def:topology-topological-invariant"
+      ]
     }
   ],
   "exports": [
     "def:topology-continuous-maps",
+    "def:topology-continuous-map",
+    "def:topology-homeomorphism",
+    "def:topology-topological-invariant",
     "thm:topology-continuous-maps-test"
   ]
 }

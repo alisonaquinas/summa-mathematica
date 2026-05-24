@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:product-spaces-concept",
+      "type": "definition-check",
+      "anchor": "exr:topology-product-spaces-routine",
       "difficulty": "routine",
-      "originality_signature": "product-spaces-concept-original",
-      "solution_anchor": "sol:product-spaces-concept"
+      "originality_signature": "topology-04-product-spaces-routine-clean-room",
+      "solution_anchor": "sol:topology-product-spaces-routine"
+    },
+    {
+      "type": "conceptual-explanation",
+      "anchor": "exr:topology-product-spaces-concept",
+      "difficulty": "medium",
+      "originality_signature": "topology-04-product-spaces-concept-clean-room",
+      "solution_anchor": "sol:topology-product-spaces-concept"
+    },
+    {
+      "type": "proof",
+      "anchor": "exr:topology-product-spaces-proof",
+      "difficulty": "medium",
+      "originality_signature": "topology-04-product-spaces-proof-clean-room",
+      "solution_anchor": "sol:topology-product-spaces-proof"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:product-spaces-synthesis",
+      "anchor": "exr:topology-product-spaces-synthesis",
+      "difficulty": "challenge",
+      "originality_signature": "topology-04-product-spaces-synthesis-clean-room",
+      "solution_anchor": "sol:topology-product-spaces-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:topology-product-spaces-diagnosis",
       "difficulty": "medium",
-      "originality_signature": "product-spaces-synthesis-original",
-      "solution_anchor": "sol:product-spaces-synthesis"
+      "originality_signature": "topology-04-product-spaces-diagnosis-clean-room",
+      "solution_anchor": "sol:topology-product-spaces-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:product-spaces-concept",
-      "exercise_anchor": "exr:product-spaces-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:topology-product-spaces-routine",
+      "exercise_anchor": "exr:topology-product-spaces-routine",
+      "solution": "Use `def:topology-product-spaces` and `thm:topology-product-spaces-test`: identify the topology and hypotheses, perform the definition-check task, and verify the conclusion against the original definition."
     },
     {
-      "anchor": "sol:product-spaces-synthesis",
-      "exercise_anchor": "exr:product-spaces-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:topology-product-spaces-concept",
+      "exercise_anchor": "exr:topology-product-spaces-concept",
+      "solution": "Use `def:topology-product-spaces` and `thm:topology-product-spaces-test`: identify the topology and hypotheses, perform the conceptual-explanation task, and verify the conclusion against the original definition."
+    },
+    {
+      "anchor": "sol:topology-product-spaces-proof",
+      "exercise_anchor": "exr:topology-product-spaces-proof",
+      "solution": "Use `def:topology-product-spaces` and `thm:topology-product-spaces-test`: identify the topology and hypotheses, perform the proof task, and verify the conclusion against the original definition."
+    },
+    {
+      "anchor": "sol:topology-product-spaces-synthesis",
+      "exercise_anchor": "exr:topology-product-spaces-synthesis",
+      "solution": "Use `def:topology-product-spaces` and `thm:topology-product-spaces-test`: identify the topology and hypotheses, perform the synthesis task, and verify the conclusion against the original definition."
+    },
+    {
+      "anchor": "sol:topology-product-spaces-diagnosis",
+      "exercise_anchor": "exr:topology-product-spaces-diagnosis",
+      "solution": "Use `def:topology-product-spaces` and `thm:topology-product-spaces-test`: identify the topology and hypotheses, perform the error-diagnosis task, and verify the conclusion against the original definition."
     }
   ]
 }

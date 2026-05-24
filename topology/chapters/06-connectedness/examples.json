@@ -1,14 +1,26 @@
 [
   {
-    "id": "ex:connectedness-check",
-    "problem": "Check a constructed connectedness response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:two-intervals-separated",
+    "problem": "Show `[0,1] union [2,3]` is disconnected as a subspace of `R`.",
+    "setup": "Use relatively open pieces.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Let `X=[0,1] union [2,3]`.",
+      "`[0,1]=(-1,1.5) cap X` and `[2,3]=(1.5,4) cap X`.",
+      "They are disjoint, nonempty, open in `X`, and cover `X`."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "`X` is disconnected.",
+    "check": "The opens are subspace opens."
+  },
+  {
+    "id": "ex:path-implies-connected",
+    "problem": "Prove a path-connected space is connected.",
+    "setup": "Use images of paths from a fixed basepoint.",
+    "steps": [
+      "Pick `x0`.",
+      "For any `x`, a path from `x0` to `x` has connected image.",
+      "These connected images share `x0` and their union is the whole space."
+    ],
+    "answer": "The space is connected.",
+    "check": "The proof does not claim every connected space has paths."
   }
 ]

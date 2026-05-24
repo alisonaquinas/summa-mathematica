@@ -3,9 +3,28 @@ title: Connectedness
 status: tested
 sources:
   - topology-repo-derived §6
-kg_deps: []
+kg_deps:
+  def:topology-connectedness: []
+  def:topology-separation:
+    - def:topology-connectedness
+  def:topology-connected-space:
+    - def:topology-connectedness
+  def:topology-path-connected-space:
+    - def:topology-connectedness
+  def:topology-component:
+    - def:topology-connectedness
+  thm:topology-connectedness-test:
+    - def:topology-connectedness
+    - def:topology-separation
+    - def:topology-connected-space
+    - def:topology-path-connected-space
+    - def:topology-component
 exports:
   - def:topology-connectedness
+  - def:topology-separation
+  - def:topology-connected-space
+  - def:topology-path-connected-space
+  - def:topology-component
   - thm:topology-connectedness-test
 ---
 
@@ -13,101 +32,89 @@ exports:
 
 ## Question
 
-How should a learner use connectedness in Topology without relying on
-memorized patterns?
-
-## Learning Targets
-
-- Identify the mathematical object controlled by connectedness.
-- State the operation or method that is allowed in this chapter.
-- Check a proposed answer against the original condition, not against memory.
-- Explain one common failure mode and how to avoid it.
-
-## Prerequisites
-
-This chapter assumes the earlier book prerequisites and the preceding chapters
-in this volume. The immediate dependency is conceptual: the learner must know
-what counts as a valid object before applying a method to it.
+How does connectedness rule out a space being separated into two open pieces?
 
 ## Objections
 
-One objection says that connectedness is mainly a list of techniques, so a
-definition-first treatment slows the learner down. Another objection says that
-worked examples are enough because the student can imitate the visible steps.
+One objection says connected means path-connected.
+
+Another objection says a connected subset of `R` is obvious from its picture.
 
 ## On The Contrary
 
-A procedure is reliable only when the object, allowed move, and verification
-test are all visible.
+Connectedness is the absence of a separation; path-connectedness implies connectedness, but not conversely.
 
 ## Main Answer
 
-> [!def] Connectedness Anchor {#def:topology-connectedness}
-> Topology studies spaces described by open sets, continuity, compactness, connectedness, and quotient data. This chapter places connectedness
-> inside that setting and identifies what can be changed, compared, estimated,
-> or proved without changing the claim being made.
+> [!def] Connectedness {#def:topology-connectedness}
+> Connectedness are treated here through explicit data, allowed tests, and verification obligations.
 
-The useful habit is to separate four pieces.
+> [!def] Separation {#def:topology-separation}
+> A separation of `X` is a pair of disjoint nonempty open subsets whose union is `X`.
 
-| Piece | What to ask in this chapter |
-|-------|-----------------------------|
-| Object | Which object in the chapter is actually under discussion? |
-| Allowed move | How may we reason from neighborhoods and inverse images instead of coordinates? |
-| Invariant | What stays true while the representation changes? |
-| Test | How do we verify the definition for arbitrary open sets, covers, paths, or equivalence classes? |
+> [!def] Connected Space {#def:topology-connected-space}
+> A space is connected when it has no separation.
 
-For connectedness, the learner should first name the object and then choose the
-method. This order matters because the same visible symbol can have different
-roles in different contexts: it may be data, a variable, a function, a map, a
-space, a graph, an operator, or a statement. The method is justified only after
-that role is fixed.
+> [!def] Path Connected Space {#def:topology-path-connected-space}
+> A space is path-connected when every two points can be joined by a continuous path from `[0,1]`.
+
+> [!def] Component {#def:topology-component}
+> A connected component is a maximal connected subspace.
+
+The working discipline in this chapter is to state the topology before applying a theorem.
+
+To prove disconnectedness, exhibit a separation.
+
+To prove connectedness, rule out all possible separations or use continuous-image preservation.
+
+In `R`, connected subsets are intervals; that theorem explains intermediate-value behavior.
 
 ### Working Method
 
-1. Restate the task in the vocabulary of Topology.
-2. Identify the object and the condition it must satisfy.
-3. Apply the chapter method: reason from neighborhoods and inverse images instead of coordinates.
-4. Record the invariant or hypothesis that makes the move legitimate.
-5. Check the result: verify the definition for arbitrary open sets, covers, paths, or equivalence classes.
-
-> [!example] Original worked check {#ex:connectedness-check}
-> **Problem.** Use connectedness in a small constructed case.
-> **Setup.** A map is continuous when the inverse image of every open set is open.
-> **Steps.**
-> 1. Name the object.
-> 2. State the allowed move.
-> 3. Carry out the move without dropping hypotheses.
-> 4. Check the result against the original condition.
-> **Answer.** The response is acceptable only when the object, move, invariant,
-> and check are all explicit.
-> **Check.** The verification uses the chapter condition rather than copied
-> wording from a source.
+1. Search for two disjoint nonempty open sets covering the space.
+2. Assume a separation and derive contradiction when proving connectedness.
+3. Use continuous-image preservation.
+4. Distinguish path-connected from connected.
+5. Use components to organize maximal connected pieces.
 
 > [!thm] Connectedness Test {#thm:topology-connectedness-test}
-> A solution using connectedness is complete when it states the object, names
-> the allowed move, preserves the relevant invariant, and verifies the result
-> by the chapter test.
+> A solution about connectedness is complete when it identifies the space and topology, states the relevant definition or construction, checks all hypotheses, performs the required open-set, cover, path, or invariant test, and explains why the conclusion is preserved.
 > [!proof]
-> Naming the object fixes the type of claim. Naming the move gives the rule
-> being used. Preserving the invariant prevents a disguised change of problem.
-> The final check shows that the proposed answer satisfies the original
-> condition and not merely a similar-looking exercise.
+> The space and topology fix the object. The definition or construction supplies the legal test. Hypothesis checks prevent importing stronger metric, Hausdorff, compactness, or path assumptions. The final verification shows that the conclusion follows from the topology actually present.
+
+> [!example] Two Intervals Separated {#ex:two-intervals-separated}
+> **Problem.** Show `[0,1] union [2,3]` is disconnected as a subspace of `R`.
+> **Setup.** Use relatively open pieces.
+> **Steps.**
+> 1. Let `X=[0,1] union [2,3]`.
+> 2. `[0,1]=(-1,1.5) cap X` and `[2,3]=(1.5,4) cap X`.
+> 3. They are disjoint, nonempty, open in `X`, and cover `X`.
+> **Answer.** `X` is disconnected.
+> **Check.** The opens are subspace opens.
+
+> [!example] Path Implies Connected {#ex:path-implies-connected}
+> **Problem.** Prove a path-connected space is connected.
+> **Setup.** Use images of paths from a fixed basepoint.
+> **Steps.**
+> 1. Pick `x0`.
+> 2. For any `x`, a path from `x0` to `x` has connected image.
+> 3. These connected images share `x0` and their union is the whole space.
+> **Answer.** The space is connected.
+> **Check.** The proof does not claim every connected space has paths.
 
 ## Common Failure Mode
 
-The most common failure here is importing metric assumptions into a topological space that has no chosen metric. The repair is to write the
-object and the test before doing any calculation, proof step, or algorithmic
-transformation.
+The common failure is proving path-connectedness when only connectedness is required, or assuming the converse. Repair it by returning to the exact definition.
 
 ## Practice Directions
 
-- Give one routine example where the chapter method applies directly.
-- Give one near-miss where a hypothesis fails.
-- Explain why the verification test detects the failure.
-- Create a new exercise by changing the object while keeping the same method.
+- Verify a routine example directly from the definition.
+- Diagnose a near-miss where one hypothesis fails.
+- Build an example in a finite space or a familiar metric space.
+- Explain which theorem is legal and which stronger theorem would need more hypotheses.
 
 ## Replies
 
-To the first objection: procedures are included, but they are organized by the
-object and invariant they act on. To the second: examples help after the
-definition is stable; without the definition, imitation has no reliable target.
+To the first objection: Paths are sufficient for connectedness, not necessary in every topological space.
+
+To the second objection: Pictures must still be translated into separations or interval theorems.

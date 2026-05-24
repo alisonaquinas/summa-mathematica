@@ -1,30 +1,84 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:cauchy-theorem-concept",
+      "type": "theorem",
+      "anchor": "exr:cauchy-theorem-closed-holomorphic",
       "difficulty": "routine",
-      "originality_signature": "cauchy-theorem-concept-original",
-      "solution_anchor": "sol:cauchy-theorem-concept"
+      "prompt": "Why is `int_C z^2 dz=0` for closed `C`?",
+      "originality_signature": "complex-cauchy-theorem-closed-holomorphic-original",
+      "solution_anchor": "sol:cauchy-theorem-closed-holomorphic"
+    },
+    {
+      "type": "formula",
+      "anchor": "exr:cauchy-theorem-cif-basic",
+      "difficulty": "routine",
+      "prompt": "Compute `int_{|z|=3} cos z/(z-i) dz`.",
+      "originality_signature": "complex-cauchy-theorem-cif-basic-original",
+      "solution_anchor": "sol:cauchy-theorem-cif-basic"
+    },
+    {
+      "type": "domain",
+      "anchor": "exr:cauchy-theorem-hole-check",
+      "difficulty": "medium",
+      "prompt": "Why does `int_{|z|=1} 1/z dz` not contradict Cauchy's theorem?",
+      "originality_signature": "complex-cauchy-theorem-hole-check-original",
+      "solution_anchor": "sol:cauchy-theorem-hole-check"
+    },
+    {
+      "type": "deformation",
+      "anchor": "exr:cauchy-theorem-annulus-deform",
+      "difficulty": "medium",
+      "prompt": "When may a circle of radius `2` be replaced by one of radius `1`?",
+      "originality_signature": "complex-cauchy-theorem-annulus-deform-original",
+      "solution_anchor": "sol:cauchy-theorem-annulus-deform"
+    },
+    {
+      "type": "primitive",
+      "anchor": "exr:cauchy-theorem-path-independent",
+      "difficulty": "medium",
+      "prompt": "State a primitive-based reason for path independence.",
+      "originality_signature": "complex-cauchy-theorem-path-independent-original",
+      "solution_anchor": "sol:cauchy-theorem-path-independent"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:cauchy-theorem-synthesis",
-      "difficulty": "medium",
-      "originality_signature": "cauchy-theorem-synthesis-original",
-      "solution_anchor": "sol:cauchy-theorem-synthesis"
+      "anchor": "exr:cauchy-theorem-interior-value",
+      "difficulty": "challenge",
+      "prompt": "What does Cauchy's formula say about interior values?",
+      "originality_signature": "complex-cauchy-theorem-interior-value-original",
+      "solution_anchor": "sol:cauchy-theorem-interior-value"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:cauchy-theorem-concept",
-      "exercise_anchor": "exr:cauchy-theorem-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:cauchy-theorem-closed-holomorphic",
+      "exercise_anchor": "exr:cauchy-theorem-closed-holomorphic",
+      "solution": "`z^3/3` is a primitive."
     },
     {
-      "anchor": "sol:cauchy-theorem-synthesis",
-      "exercise_anchor": "exr:cauchy-theorem-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:cauchy-theorem-cif-basic",
+      "exercise_anchor": "exr:cauchy-theorem-cif-basic",
+      "solution": "`2 pi i cos(i)`."
+    },
+    {
+      "anchor": "sol:cauchy-theorem-hole-check",
+      "exercise_anchor": "exr:cauchy-theorem-hole-check",
+      "solution": "`1/z` is not holomorphic at `0`."
+    },
+    {
+      "anchor": "sol:cauchy-theorem-annulus-deform",
+      "exercise_anchor": "exr:cauchy-theorem-annulus-deform",
+      "solution": "When the integrand is holomorphic on the annulus between them."
+    },
+    {
+      "anchor": "sol:cauchy-theorem-path-independent",
+      "exercise_anchor": "exr:cauchy-theorem-path-independent",
+      "solution": "If `f=F'`, integrals equal endpoint differences."
+    },
+    {
+      "anchor": "sol:cauchy-theorem-interior-value",
+      "exercise_anchor": "exr:cauchy-theorem-interior-value",
+      "solution": "They are determined by boundary integrals."
     }
   ]
 }

@@ -1,13 +1,15 @@
-# Outline
+# Homotopy Outline
 
-## Anchors
-
-- `def:topology-homotopy`
-- `thm:topology-homotopy-test`
-
-## Sections
-
-1. Question and objections.
-2. Definition.
-3. Test theorem.
-4. Replies and exercises.
+- Question: How does homotopy record continuous deformation while preserving endpoints or maps as required?
+- Primary anchor: `def:topology-homotopy`
+- Definitions:
+  - `def:topology-homotopy`
+  - `def:topology-path-homotopy`
+  - `def:topology-homotopy-equivalence`
+  - `def:topology-deformation-retract`
+- Theorem/test anchor: `thm:topology-homotopy-test`
+- Worked examples:
+  - `ex:straight-line-homotopy`
+  - `ex:circle-hole-warning`
+- Exercises: routine, conceptual, proof, synthesis, and error diagnosis.
+- Source stance: clean-room prose with named boundary-source scope checks.

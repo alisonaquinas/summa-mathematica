@@ -1,13 +1,25 @@
-# Outline
+# Hilbert Spaces
 
-## Anchors
+## Aim
 
-- `def:functional-analysis-hilbert-spaces`
-- `thm:functional-analysis-hilbert-spaces-test`
+Replace the generic scaffold with a topic-specific chapter on hilbert spaces.
 
-## Sections
+## Sequence
 
-1. Question and objections.
-2. Definition.
-3. Test theorem.
-4. Replies and exercises.
+- Inner products
+- Cauchy-Schwarz
+- parallelogram law
+- Hilbert completeness
+- orthogonal complements
+- projection theorem
+- orthonormal systems
+- Bessel
+- worked routine example
+- diagnostic example
+- practice with verification
+
+## Transfer Checks
+
+- The learner can name the object and hypotheses.
+- The learner can perform a representative construction.
+- The learner can reject a near-miss by citing the failed condition.

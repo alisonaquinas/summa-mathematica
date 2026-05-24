@@ -1,13 +1,25 @@
-# Outline
+# Sobolev Spaces
 
-## Anchors
+## Aim
 
-- `def:harmonic-analysis-sobolev-spaces`
-- `thm:harmonic-analysis-sobolev-spaces-test`
+Replace the generic scaffold with a topic-specific chapter on sobolev spaces.
 
-## Sections
+## Sequence
 
-1. Question and objections.
-2. Definition.
-3. Test theorem.
-4. Replies and exercises.
+- Weak derivatives
+- `W^{k
+- p}`
+- `H^s`
+- Fourier characterization of Sobolev spaces
+- Sobolev embedding
+- trace theorem
+- interpolation/product estimates where relevant
+- worked routine example
+- diagnostic example
+- practice with verification
+
+## Transfer Checks
+
+- The learner can name the object and hypotheses.
+- The learner can perform a representative construction.
+- The learner can reject a near-miss by citing the failed condition.

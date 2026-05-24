@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:differential-equations-series-solutions",
-      "term": "Series Solutions"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:differential-equations-series-solutions-test",
-      "term": "Series Solutions Test"
+      "deps": [
+        "def:differential-equations-series-solutions"
+      ]
     }
   ],
   "exports": [

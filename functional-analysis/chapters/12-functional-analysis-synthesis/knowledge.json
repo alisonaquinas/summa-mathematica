@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:functional-analysis-functional-analysis-synthesis",
-      "term": "Functional Analysis Synthesis"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:functional-analysis-functional-analysis-synthesis-test",
-      "term": "Functional Analysis Synthesis Test"
+      "deps": [
+        "def:functional-analysis-functional-analysis-synthesis"
+      ]
     }
   ],
   "exports": [

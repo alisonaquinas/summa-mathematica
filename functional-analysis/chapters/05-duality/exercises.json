@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:duality-concept",
+      "type": "routine",
+      "anchor": "exr:05-duality-routine",
       "difficulty": "routine",
-      "originality_signature": "duality-concept-original",
-      "solution_anchor": "sol:duality-concept"
+      "originality_signature": "05-duality-routine-signature",
+      "solution_anchor": "sol:05-duality-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:05-duality-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "05-duality-conceptual-signature",
+      "solution_anchor": "sol:05-duality-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:05-duality-derivation",
+      "difficulty": "medium",
+      "originality_signature": "05-duality-derivation-signature",
+      "solution_anchor": "sol:05-duality-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:duality-synthesis",
+      "anchor": "exr:05-duality-synthesis",
       "difficulty": "medium",
-      "originality_signature": "duality-synthesis-original",
-      "solution_anchor": "sol:duality-synthesis"
+      "originality_signature": "05-duality-synthesis-signature",
+      "solution_anchor": "sol:05-duality-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:05-duality-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "05-duality-error-diagnosis-signature",
+      "solution_anchor": "sol:05-duality-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:duality-concept",
-      "exercise_anchor": "exr:duality-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:05-duality-routine",
+      "exercise_anchor": "exr:05-duality-routine",
+      "solution": "For duality, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:duality-synthesis",
-      "exercise_anchor": "exr:duality-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:05-duality-conceptual",
+      "exercise_anchor": "exr:05-duality-conceptual",
+      "solution": "For duality, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:05-duality-derivation",
+      "exercise_anchor": "exr:05-duality-derivation",
+      "solution": "For duality, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:05-duality-synthesis",
+      "exercise_anchor": "exr:05-duality-synthesis",
+      "solution": "For duality, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:05-duality-error-diagnosis",
+      "exercise_anchor": "exr:05-duality-error-diagnosis",
+      "solution": "For duality, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

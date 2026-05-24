@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:functional-analysis-weak-topologies",
-      "term": "Weak Topologies"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:functional-analysis-weak-topologies-test",
-      "term": "Weak Topologies Test"
+      "deps": [
+        "def:functional-analysis-weak-topologies"
+      ]
     }
   ],
   "exports": [

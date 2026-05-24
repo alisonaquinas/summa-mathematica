@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:harmonic-analysis-pde-applications",
-      "term": "Pde Applications"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:harmonic-analysis-pde-applications-test",
-      "term": "Pde Applications Test"
+      "deps": [
+        "def:harmonic-analysis-pde-applications"
+      ]
     }
   ],
   "exports": [

@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:sobolev-spaces-concept",
+      "type": "routine",
+      "anchor": "exr:09-sobolev-spaces-routine",
       "difficulty": "routine",
-      "originality_signature": "sobolev-spaces-concept-original",
-      "solution_anchor": "sol:sobolev-spaces-concept"
+      "originality_signature": "09-sobolev-spaces-routine-signature",
+      "solution_anchor": "sol:09-sobolev-spaces-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:09-sobolev-spaces-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "09-sobolev-spaces-conceptual-signature",
+      "solution_anchor": "sol:09-sobolev-spaces-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:09-sobolev-spaces-derivation",
+      "difficulty": "medium",
+      "originality_signature": "09-sobolev-spaces-derivation-signature",
+      "solution_anchor": "sol:09-sobolev-spaces-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:sobolev-spaces-synthesis",
+      "anchor": "exr:09-sobolev-spaces-synthesis",
       "difficulty": "medium",
-      "originality_signature": "sobolev-spaces-synthesis-original",
-      "solution_anchor": "sol:sobolev-spaces-synthesis"
+      "originality_signature": "09-sobolev-spaces-synthesis-signature",
+      "solution_anchor": "sol:09-sobolev-spaces-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:09-sobolev-spaces-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "09-sobolev-spaces-error-diagnosis-signature",
+      "solution_anchor": "sol:09-sobolev-spaces-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:sobolev-spaces-concept",
-      "exercise_anchor": "exr:sobolev-spaces-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:09-sobolev-spaces-routine",
+      "exercise_anchor": "exr:09-sobolev-spaces-routine",
+      "solution": "For sobolev spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:sobolev-spaces-synthesis",
-      "exercise_anchor": "exr:sobolev-spaces-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:09-sobolev-spaces-conceptual",
+      "exercise_anchor": "exr:09-sobolev-spaces-conceptual",
+      "solution": "For sobolev spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:09-sobolev-spaces-derivation",
+      "exercise_anchor": "exr:09-sobolev-spaces-derivation",
+      "solution": "For sobolev spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:09-sobolev-spaces-synthesis",
+      "exercise_anchor": "exr:09-sobolev-spaces-synthesis",
+      "solution": "For sobolev spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:09-sobolev-spaces-error-diagnosis",
+      "exercise_anchor": "exr:09-sobolev-spaces-error-diagnosis",
+      "solution": "For sobolev spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

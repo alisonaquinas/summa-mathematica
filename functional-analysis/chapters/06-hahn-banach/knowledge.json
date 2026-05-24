@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:functional-analysis-hahn-banach",
-      "term": "Hahn Banach"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:functional-analysis-hahn-banach-test",
-      "term": "Hahn Banach Test"
+      "deps": [
+        "def:functional-analysis-hahn-banach"
+      ]
     }
   ],
   "exports": [

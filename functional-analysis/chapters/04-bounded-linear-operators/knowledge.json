@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:functional-analysis-bounded-linear-operators",
-      "term": "Bounded Linear Operators"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:functional-analysis-bounded-linear-operators-test",
-      "term": "Bounded Linear Operators Test"
+      "deps": [
+        "def:functional-analysis-bounded-linear-operators"
+      ]
     }
   ],
   "exports": [

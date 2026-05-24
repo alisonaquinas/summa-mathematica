@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:series-solutions-concept",
+      "type": "routine",
+      "anchor": "exr:09-series-solutions-routine",
       "difficulty": "routine",
-      "originality_signature": "series-solutions-concept-original",
-      "solution_anchor": "sol:series-solutions-concept"
+      "originality_signature": "09-series-solutions-routine-signature",
+      "solution_anchor": "sol:09-series-solutions-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:09-series-solutions-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "09-series-solutions-conceptual-signature",
+      "solution_anchor": "sol:09-series-solutions-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:09-series-solutions-derivation",
+      "difficulty": "medium",
+      "originality_signature": "09-series-solutions-derivation-signature",
+      "solution_anchor": "sol:09-series-solutions-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:series-solutions-synthesis",
+      "anchor": "exr:09-series-solutions-synthesis",
       "difficulty": "medium",
-      "originality_signature": "series-solutions-synthesis-original",
-      "solution_anchor": "sol:series-solutions-synthesis"
+      "originality_signature": "09-series-solutions-synthesis-signature",
+      "solution_anchor": "sol:09-series-solutions-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:09-series-solutions-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "09-series-solutions-error-diagnosis-signature",
+      "solution_anchor": "sol:09-series-solutions-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:series-solutions-concept",
-      "exercise_anchor": "exr:series-solutions-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:09-series-solutions-routine",
+      "exercise_anchor": "exr:09-series-solutions-routine",
+      "solution": "For series solutions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:series-solutions-synthesis",
-      "exercise_anchor": "exr:series-solutions-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:09-series-solutions-conceptual",
+      "exercise_anchor": "exr:09-series-solutions-conceptual",
+      "solution": "For series solutions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:09-series-solutions-derivation",
+      "exercise_anchor": "exr:09-series-solutions-derivation",
+      "solution": "For series solutions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:09-series-solutions-synthesis",
+      "exercise_anchor": "exr:09-series-solutions-synthesis",
+      "solution": "For series solutions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:09-series-solutions-error-diagnosis",
+      "exercise_anchor": "exr:09-series-solutions-error-diagnosis",
+      "solution": "For series solutions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

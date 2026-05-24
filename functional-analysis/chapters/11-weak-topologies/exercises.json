@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:weak-topologies-concept",
+      "type": "routine",
+      "anchor": "exr:11-weak-topologies-routine",
       "difficulty": "routine",
-      "originality_signature": "weak-topologies-concept-original",
-      "solution_anchor": "sol:weak-topologies-concept"
+      "originality_signature": "11-weak-topologies-routine-signature",
+      "solution_anchor": "sol:11-weak-topologies-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:11-weak-topologies-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "11-weak-topologies-conceptual-signature",
+      "solution_anchor": "sol:11-weak-topologies-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:11-weak-topologies-derivation",
+      "difficulty": "medium",
+      "originality_signature": "11-weak-topologies-derivation-signature",
+      "solution_anchor": "sol:11-weak-topologies-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:weak-topologies-synthesis",
+      "anchor": "exr:11-weak-topologies-synthesis",
       "difficulty": "medium",
-      "originality_signature": "weak-topologies-synthesis-original",
-      "solution_anchor": "sol:weak-topologies-synthesis"
+      "originality_signature": "11-weak-topologies-synthesis-signature",
+      "solution_anchor": "sol:11-weak-topologies-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:11-weak-topologies-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "11-weak-topologies-error-diagnosis-signature",
+      "solution_anchor": "sol:11-weak-topologies-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:weak-topologies-concept",
-      "exercise_anchor": "exr:weak-topologies-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:11-weak-topologies-routine",
+      "exercise_anchor": "exr:11-weak-topologies-routine",
+      "solution": "For weak topologies, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:weak-topologies-synthesis",
-      "exercise_anchor": "exr:weak-topologies-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:11-weak-topologies-conceptual",
+      "exercise_anchor": "exr:11-weak-topologies-conceptual",
+      "solution": "For weak topologies, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:11-weak-topologies-derivation",
+      "exercise_anchor": "exr:11-weak-topologies-derivation",
+      "solution": "For weak topologies, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:11-weak-topologies-synthesis",
+      "exercise_anchor": "exr:11-weak-topologies-synthesis",
+      "solution": "For weak topologies, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:11-weak-topologies-error-diagnosis",
+      "exercise_anchor": "exr:11-weak-topologies-error-diagnosis",
+      "solution": "For weak topologies, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

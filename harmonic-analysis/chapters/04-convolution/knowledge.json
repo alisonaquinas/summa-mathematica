@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:harmonic-analysis-convolution",
-      "term": "Convolution"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:harmonic-analysis-convolution-test",
-      "term": "Convolution Test"
+      "deps": [
+        "def:harmonic-analysis-convolution"
+      ]
     }
   ],
   "exports": [

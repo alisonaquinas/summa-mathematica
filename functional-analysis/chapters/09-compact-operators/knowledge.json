@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:functional-analysis-compact-operators",
-      "term": "Compact Operators"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:functional-analysis-compact-operators-test",
-      "term": "Compact Operators Test"
+      "deps": [
+        "def:functional-analysis-compact-operators"
+      ]
     }
   ],
   "exports": [

@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:differential-equations-forcing-and-resonance",
-      "term": "Forcing And Resonance"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:differential-equations-forcing-and-resonance-test",
-      "term": "Forcing And Resonance Test"
+      "deps": [
+        "def:differential-equations-forcing-and-resonance"
+      ]
     }
   ],
   "exports": [

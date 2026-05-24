@@ -1,13 +1,22 @@
-# Outline
+# Uniform Boundedness
 
-## Anchors
+## Aim
 
-- `def:functional-analysis-uniform-boundedness`
-- `thm:functional-analysis-uniform-boundedness-test`
+Replace the generic scaffold with a topic-specific chapter on uniform boundedness.
 
-## Sections
+## Sequence
 
-1. Question and objections.
-2. Definition.
-3. Test theorem.
-4. Replies and exercises.
+- Baire category prerequisite
+- Banach-Steinhaus theorem
+- pointwise bounded families imply uniform operator norm bound
+- consequences for pointwise limits of bounded operators
+- examples showing completeness is essential
+- worked routine example
+- diagnostic example
+- practice with verification
+
+## Transfer Checks
+
+- The learner can name the object and hypotheses.
+- The learner can perform a representative construction.
+- The learner can reject a near-miss by citing the failed condition.

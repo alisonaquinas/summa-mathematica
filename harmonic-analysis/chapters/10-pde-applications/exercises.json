@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:pde-applications-concept",
+      "type": "routine",
+      "anchor": "exr:10-pde-applications-routine",
       "difficulty": "routine",
-      "originality_signature": "pde-applications-concept-original",
-      "solution_anchor": "sol:pde-applications-concept"
+      "originality_signature": "10-pde-applications-routine-signature",
+      "solution_anchor": "sol:10-pde-applications-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:10-pde-applications-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "10-pde-applications-conceptual-signature",
+      "solution_anchor": "sol:10-pde-applications-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:10-pde-applications-derivation",
+      "difficulty": "medium",
+      "originality_signature": "10-pde-applications-derivation-signature",
+      "solution_anchor": "sol:10-pde-applications-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:pde-applications-synthesis",
+      "anchor": "exr:10-pde-applications-synthesis",
       "difficulty": "medium",
-      "originality_signature": "pde-applications-synthesis-original",
-      "solution_anchor": "sol:pde-applications-synthesis"
+      "originality_signature": "10-pde-applications-synthesis-signature",
+      "solution_anchor": "sol:10-pde-applications-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:10-pde-applications-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "10-pde-applications-error-diagnosis-signature",
+      "solution_anchor": "sol:10-pde-applications-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:pde-applications-concept",
-      "exercise_anchor": "exr:pde-applications-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:10-pde-applications-routine",
+      "exercise_anchor": "exr:10-pde-applications-routine",
+      "solution": "For pde applications, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:pde-applications-synthesis",
-      "exercise_anchor": "exr:pde-applications-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:10-pde-applications-conceptual",
+      "exercise_anchor": "exr:10-pde-applications-conceptual",
+      "solution": "For pde applications, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:10-pde-applications-derivation",
+      "exercise_anchor": "exr:10-pde-applications-derivation",
+      "solution": "For pde applications, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:10-pde-applications-synthesis",
+      "exercise_anchor": "exr:10-pde-applications-synthesis",
+      "solution": "For pde applications, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:10-pde-applications-error-diagnosis",
+      "exercise_anchor": "exr:10-pde-applications-error-diagnosis",
+      "solution": "For pde applications, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

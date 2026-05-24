@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:harmonic-analysis-singular-integrals",
-      "term": "Singular Integrals"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:harmonic-analysis-singular-integrals-test",
-      "term": "Singular Integrals Test"
+      "deps": [
+        "def:harmonic-analysis-singular-integrals"
+      ]
     }
   ],
   "exports": [

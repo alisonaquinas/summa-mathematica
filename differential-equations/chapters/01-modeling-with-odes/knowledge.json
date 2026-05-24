@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:differential-equations-modeling-with-odes",
-      "term": "Modeling With Odes"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:differential-equations-modeling-with-odes-test",
-      "term": "Modeling With Odes Test"
+      "deps": [
+        "def:differential-equations-modeling-with-odes"
+      ]
     }
   ],
   "exports": [

@@ -1,13 +1,24 @@
-# Outline
+# Phase Plane
 
-## Anchors
+## Aim
 
-- `def:differential-equations-phase-plane`
-- `thm:differential-equations-phase-plane-test`
+Replace the generic scaffold with a topic-specific chapter on phase plane.
 
-## Sections
+## Sequence
 
-1. Question and objections.
-2. Definition.
-3. Test theorem.
-4. Replies and exercises.
+- Phase plane
+- nullclines
+- trajectories
+- equilibria
+- linearization where appropriate
+- node/saddle/spiral/center classification
+- stability
+- worked routine example
+- diagnostic example
+- practice with verification
+
+## Transfer Checks
+
+- The learner can name the object and hypotheses.
+- The learner can perform a representative construction.
+- The learner can reject a near-miss by citing the failed condition.

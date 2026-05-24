@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:differential-equations-systems-of-equations",
-      "term": "Systems Of Equations"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:differential-equations-systems-of-equations-test",
-      "term": "Systems Of Equations Test"
+      "deps": [
+        "def:differential-equations-systems-of-equations"
+      ]
     }
   ],
   "exports": [

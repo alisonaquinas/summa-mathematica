@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:systems-of-equations-concept",
+      "type": "routine",
+      "anchor": "exr:07-systems-of-equations-routine",
       "difficulty": "routine",
-      "originality_signature": "systems-of-equations-concept-original",
-      "solution_anchor": "sol:systems-of-equations-concept"
+      "originality_signature": "07-systems-of-equations-routine-signature",
+      "solution_anchor": "sol:07-systems-of-equations-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:07-systems-of-equations-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "07-systems-of-equations-conceptual-signature",
+      "solution_anchor": "sol:07-systems-of-equations-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:07-systems-of-equations-derivation",
+      "difficulty": "medium",
+      "originality_signature": "07-systems-of-equations-derivation-signature",
+      "solution_anchor": "sol:07-systems-of-equations-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:systems-of-equations-synthesis",
+      "anchor": "exr:07-systems-of-equations-synthesis",
       "difficulty": "medium",
-      "originality_signature": "systems-of-equations-synthesis-original",
-      "solution_anchor": "sol:systems-of-equations-synthesis"
+      "originality_signature": "07-systems-of-equations-synthesis-signature",
+      "solution_anchor": "sol:07-systems-of-equations-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:07-systems-of-equations-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "07-systems-of-equations-error-diagnosis-signature",
+      "solution_anchor": "sol:07-systems-of-equations-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:systems-of-equations-concept",
-      "exercise_anchor": "exr:systems-of-equations-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:07-systems-of-equations-routine",
+      "exercise_anchor": "exr:07-systems-of-equations-routine",
+      "solution": "For systems of equations, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:systems-of-equations-synthesis",
-      "exercise_anchor": "exr:systems-of-equations-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:07-systems-of-equations-conceptual",
+      "exercise_anchor": "exr:07-systems-of-equations-conceptual",
+      "solution": "For systems of equations, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:07-systems-of-equations-derivation",
+      "exercise_anchor": "exr:07-systems-of-equations-derivation",
+      "solution": "For systems of equations, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:07-systems-of-equations-synthesis",
+      "exercise_anchor": "exr:07-systems-of-equations-synthesis",
+      "solution": "For systems of equations, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:07-systems-of-equations-error-diagnosis",
+      "exercise_anchor": "exr:07-systems-of-equations-error-diagnosis",
+      "solution": "For systems of equations, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:functional-analysis-spectral-theory",
-      "term": "Spectral Theory"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:functional-analysis-spectral-theory-test",
-      "term": "Spectral Theory Test"
+      "deps": [
+        "def:functional-analysis-spectral-theory"
+      ]
     }
   ],
   "exports": [

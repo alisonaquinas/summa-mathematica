@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:differential-equations-boundary-value-problems",
-      "term": "Boundary Value Problems"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:differential-equations-boundary-value-problems-test",
-      "term": "Boundary Value Problems Test"
+      "deps": [
+        "def:differential-equations-boundary-value-problems"
+      ]
     }
   ],
   "exports": [

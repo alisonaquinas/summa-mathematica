@@ -1,13 +1,24 @@
-# Outline
+# Duality
 
-## Anchors
+## Aim
 
-- `def:functional-analysis-duality`
-- `thm:functional-analysis-duality-test`
+Replace the generic scaffold with a topic-specific chapter on duality.
 
-## Sections
+## Sequence
 
-1. Question and objections.
-2. Definition.
-3. Test theorem.
-4. Replies and exercises.
+- Continuous dual `X*`
+- duality pairing
+- finite-dimensional
+- Hilbert-space examples via Riesz
+- `l^p`/`L^p` duality at appropriate level
+- bidual/reflexivity
+- weak/weak-star preview
+- worked routine example
+- diagnostic example
+- practice with verification
+
+## Transfer Checks
+
+- The learner can name the object and hypotheses.
+- The learner can perform a representative construction.
+- The learner can reject a near-miss by citing the failed condition.

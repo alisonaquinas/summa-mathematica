@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:separable-equations-concept",
+      "type": "routine",
+      "anchor": "exr:02-separable-equations-routine",
       "difficulty": "routine",
-      "originality_signature": "separable-equations-concept-original",
-      "solution_anchor": "sol:separable-equations-concept"
+      "originality_signature": "02-separable-equations-routine-signature",
+      "solution_anchor": "sol:02-separable-equations-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:02-separable-equations-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "02-separable-equations-conceptual-signature",
+      "solution_anchor": "sol:02-separable-equations-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:02-separable-equations-derivation",
+      "difficulty": "medium",
+      "originality_signature": "02-separable-equations-derivation-signature",
+      "solution_anchor": "sol:02-separable-equations-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:separable-equations-synthesis",
+      "anchor": "exr:02-separable-equations-synthesis",
       "difficulty": "medium",
-      "originality_signature": "separable-equations-synthesis-original",
-      "solution_anchor": "sol:separable-equations-synthesis"
+      "originality_signature": "02-separable-equations-synthesis-signature",
+      "solution_anchor": "sol:02-separable-equations-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:02-separable-equations-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "02-separable-equations-error-diagnosis-signature",
+      "solution_anchor": "sol:02-separable-equations-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:separable-equations-concept",
-      "exercise_anchor": "exr:separable-equations-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:02-separable-equations-routine",
+      "exercise_anchor": "exr:02-separable-equations-routine",
+      "solution": "For separable equations, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:separable-equations-synthesis",
-      "exercise_anchor": "exr:separable-equations-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:02-separable-equations-conceptual",
+      "exercise_anchor": "exr:02-separable-equations-conceptual",
+      "solution": "For separable equations, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:02-separable-equations-derivation",
+      "exercise_anchor": "exr:02-separable-equations-derivation",
+      "solution": "For separable equations, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:02-separable-equations-synthesis",
+      "exercise_anchor": "exr:02-separable-equations-synthesis",
+      "solution": "For separable equations, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:02-separable-equations-error-diagnosis",
+      "exercise_anchor": "exr:02-separable-equations-error-diagnosis",
+      "solution": "For separable equations, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

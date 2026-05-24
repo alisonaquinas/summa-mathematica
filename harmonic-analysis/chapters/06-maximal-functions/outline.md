@@ -1,13 +1,24 @@
-# Outline
+# Maximal Functions
 
-## Anchors
+## Aim
 
-- `def:harmonic-analysis-maximal-functions`
-- `thm:harmonic-analysis-maximal-functions-test`
+Replace the generic scaffold with a topic-specific chapter on maximal functions.
 
-## Sections
+## Sequence
 
-1. Question and objections.
-2. Definition.
-3. Test theorem.
-4. Replies and exercises.
+- Hardy-Littlewood maximal operator
+- centered/uncentered versions
+- covering lemmas
+- weak `(1
+- 1)` estimate
+- strong `L^p` for `p > 1`
+- differentiation theorem connection
+- worked routine example
+- diagnostic example
+- practice with verification
+
+## Transfer Checks
+
+- The learner can name the object and hypotheses.
+- The learner can perform a representative construction.
+- The learner can reject a near-miss by citing the failed condition.

@@ -1,13 +1,24 @@
-# Outline
+# L2 Methods
 
-## Anchors
+## Aim
 
-- `def:harmonic-analysis-l2-methods`
-- `thm:harmonic-analysis-l2-methods-test`
+Replace the generic scaffold with a topic-specific chapter on l2 methods.
 
-## Sections
+## Sequence
 
-1. Question and objections.
-2. Definition.
-3. Test theorem.
-4. Replies and exercises.
+- Hilbert-space geometry
+- orthogonal projections
+- complete orthonormal systems
+- Parseval/Plancherel
+- `L^2(T)` Fourier series
+- `L^2(R^n)` Fourier transform
+- density arguments
+- worked routine example
+- diagnostic example
+- practice with verification
+
+## Transfer Checks
+
+- The learner can name the object and hypotheses.
+- The learner can perform a representative construction.
+- The learner can reject a near-miss by citing the failed condition.

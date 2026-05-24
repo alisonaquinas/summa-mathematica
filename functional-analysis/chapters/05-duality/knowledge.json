@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:functional-analysis-duality",
-      "term": "Duality"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:functional-analysis-duality-test",
-      "term": "Duality Test"
+      "deps": [
+        "def:functional-analysis-duality"
+      ]
     }
   ],
   "exports": [

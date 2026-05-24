@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:hilbert-spaces-concept",
+      "type": "routine",
+      "anchor": "exr:03-hilbert-spaces-routine",
       "difficulty": "routine",
-      "originality_signature": "hilbert-spaces-concept-original",
-      "solution_anchor": "sol:hilbert-spaces-concept"
+      "originality_signature": "03-hilbert-spaces-routine-signature",
+      "solution_anchor": "sol:03-hilbert-spaces-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:03-hilbert-spaces-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "03-hilbert-spaces-conceptual-signature",
+      "solution_anchor": "sol:03-hilbert-spaces-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:03-hilbert-spaces-derivation",
+      "difficulty": "medium",
+      "originality_signature": "03-hilbert-spaces-derivation-signature",
+      "solution_anchor": "sol:03-hilbert-spaces-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:hilbert-spaces-synthesis",
+      "anchor": "exr:03-hilbert-spaces-synthesis",
       "difficulty": "medium",
-      "originality_signature": "hilbert-spaces-synthesis-original",
-      "solution_anchor": "sol:hilbert-spaces-synthesis"
+      "originality_signature": "03-hilbert-spaces-synthesis-signature",
+      "solution_anchor": "sol:03-hilbert-spaces-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:03-hilbert-spaces-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "03-hilbert-spaces-error-diagnosis-signature",
+      "solution_anchor": "sol:03-hilbert-spaces-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:hilbert-spaces-concept",
-      "exercise_anchor": "exr:hilbert-spaces-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:03-hilbert-spaces-routine",
+      "exercise_anchor": "exr:03-hilbert-spaces-routine",
+      "solution": "For hilbert spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:hilbert-spaces-synthesis",
-      "exercise_anchor": "exr:hilbert-spaces-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:03-hilbert-spaces-conceptual",
+      "exercise_anchor": "exr:03-hilbert-spaces-conceptual",
+      "solution": "For hilbert spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:03-hilbert-spaces-derivation",
+      "exercise_anchor": "exr:03-hilbert-spaces-derivation",
+      "solution": "For hilbert spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:03-hilbert-spaces-synthesis",
+      "exercise_anchor": "exr:03-hilbert-spaces-synthesis",
+      "solution": "For hilbert spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:03-hilbert-spaces-error-diagnosis",
+      "exercise_anchor": "exr:03-hilbert-spaces-error-diagnosis",
+      "solution": "For hilbert spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

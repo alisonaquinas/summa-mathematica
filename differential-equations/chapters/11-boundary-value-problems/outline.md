@@ -1,13 +1,24 @@
-# Outline
+# Boundary Value Problems
 
-## Anchors
+## Aim
 
-- `def:differential-equations-boundary-value-problems`
-- `thm:differential-equations-boundary-value-problems-test`
+Replace the generic scaffold with a topic-specific chapter on boundary value problems.
 
-## Sections
+## Sequence
 
-1. Question and objections.
-2. Definition.
-3. Test theorem.
-4. Replies and exercises.
+- Boundary data versus initial data
+- eigenvalue BVPs
+- separated ODEs
+- eigenfunctions
+- orthogonality
+- Fourier coefficient expansion
+- basic separation for heat/wave/Laplace where in scope
+- worked routine example
+- diagnostic example
+- practice with verification
+
+## Transfer Checks
+
+- The learner can name the object and hypotheses.
+- The learner can perform a representative construction.
+- The learner can reject a near-miss by citing the failed condition.

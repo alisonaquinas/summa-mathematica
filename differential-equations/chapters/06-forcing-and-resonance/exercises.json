@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:forcing-and-resonance-concept",
+      "type": "routine",
+      "anchor": "exr:06-forcing-and-resonance-routine",
       "difficulty": "routine",
-      "originality_signature": "forcing-and-resonance-concept-original",
-      "solution_anchor": "sol:forcing-and-resonance-concept"
+      "originality_signature": "06-forcing-and-resonance-routine-signature",
+      "solution_anchor": "sol:06-forcing-and-resonance-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:06-forcing-and-resonance-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "06-forcing-and-resonance-conceptual-signature",
+      "solution_anchor": "sol:06-forcing-and-resonance-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:06-forcing-and-resonance-derivation",
+      "difficulty": "medium",
+      "originality_signature": "06-forcing-and-resonance-derivation-signature",
+      "solution_anchor": "sol:06-forcing-and-resonance-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:forcing-and-resonance-synthesis",
+      "anchor": "exr:06-forcing-and-resonance-synthesis",
       "difficulty": "medium",
-      "originality_signature": "forcing-and-resonance-synthesis-original",
-      "solution_anchor": "sol:forcing-and-resonance-synthesis"
+      "originality_signature": "06-forcing-and-resonance-synthesis-signature",
+      "solution_anchor": "sol:06-forcing-and-resonance-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:06-forcing-and-resonance-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "06-forcing-and-resonance-error-diagnosis-signature",
+      "solution_anchor": "sol:06-forcing-and-resonance-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:forcing-and-resonance-concept",
-      "exercise_anchor": "exr:forcing-and-resonance-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:06-forcing-and-resonance-routine",
+      "exercise_anchor": "exr:06-forcing-and-resonance-routine",
+      "solution": "For forcing and resonance, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:forcing-and-resonance-synthesis",
-      "exercise_anchor": "exr:forcing-and-resonance-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:06-forcing-and-resonance-conceptual",
+      "exercise_anchor": "exr:06-forcing-and-resonance-conceptual",
+      "solution": "For forcing and resonance, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:06-forcing-and-resonance-derivation",
+      "exercise_anchor": "exr:06-forcing-and-resonance-derivation",
+      "solution": "For forcing and resonance, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:06-forcing-and-resonance-synthesis",
+      "exercise_anchor": "exr:06-forcing-and-resonance-synthesis",
+      "solution": "For forcing and resonance, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:06-forcing-and-resonance-error-diagnosis",
+      "exercise_anchor": "exr:06-forcing-and-resonance-error-diagnosis",
+      "solution": "For forcing and resonance, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

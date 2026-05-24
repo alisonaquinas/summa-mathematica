@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:harmonic-analysis-fourier-series",
-      "term": "Fourier Series"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:harmonic-analysis-fourier-series-test",
-      "term": "Fourier Series Test"
+      "deps": [
+        "def:harmonic-analysis-fourier-series"
+      ]
     }
   ],
   "exports": [

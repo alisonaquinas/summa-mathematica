@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:phase-plane-concept",
+      "type": "routine",
+      "anchor": "exr:08-phase-plane-routine",
       "difficulty": "routine",
-      "originality_signature": "phase-plane-concept-original",
-      "solution_anchor": "sol:phase-plane-concept"
+      "originality_signature": "08-phase-plane-routine-signature",
+      "solution_anchor": "sol:08-phase-plane-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:08-phase-plane-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "08-phase-plane-conceptual-signature",
+      "solution_anchor": "sol:08-phase-plane-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:08-phase-plane-derivation",
+      "difficulty": "medium",
+      "originality_signature": "08-phase-plane-derivation-signature",
+      "solution_anchor": "sol:08-phase-plane-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:phase-plane-synthesis",
+      "anchor": "exr:08-phase-plane-synthesis",
       "difficulty": "medium",
-      "originality_signature": "phase-plane-synthesis-original",
-      "solution_anchor": "sol:phase-plane-synthesis"
+      "originality_signature": "08-phase-plane-synthesis-signature",
+      "solution_anchor": "sol:08-phase-plane-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:08-phase-plane-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "08-phase-plane-error-diagnosis-signature",
+      "solution_anchor": "sol:08-phase-plane-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:phase-plane-concept",
-      "exercise_anchor": "exr:phase-plane-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:08-phase-plane-routine",
+      "exercise_anchor": "exr:08-phase-plane-routine",
+      "solution": "For phase plane, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:phase-plane-synthesis",
-      "exercise_anchor": "exr:phase-plane-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:08-phase-plane-conceptual",
+      "exercise_anchor": "exr:08-phase-plane-conceptual",
+      "solution": "For phase plane, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:08-phase-plane-derivation",
+      "exercise_anchor": "exr:08-phase-plane-derivation",
+      "solution": "For phase plane, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:08-phase-plane-synthesis",
+      "exercise_anchor": "exr:08-phase-plane-synthesis",
+      "solution": "For phase plane, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:08-phase-plane-error-diagnosis",
+      "exercise_anchor": "exr:08-phase-plane-error-diagnosis",
+      "solution": "For phase plane, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

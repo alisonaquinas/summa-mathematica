@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:normed-spaces-concept",
+      "type": "routine",
+      "anchor": "exr:01-normed-spaces-routine",
       "difficulty": "routine",
-      "originality_signature": "normed-spaces-concept-original",
-      "solution_anchor": "sol:normed-spaces-concept"
+      "originality_signature": "01-normed-spaces-routine-signature",
+      "solution_anchor": "sol:01-normed-spaces-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:01-normed-spaces-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "01-normed-spaces-conceptual-signature",
+      "solution_anchor": "sol:01-normed-spaces-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:01-normed-spaces-derivation",
+      "difficulty": "medium",
+      "originality_signature": "01-normed-spaces-derivation-signature",
+      "solution_anchor": "sol:01-normed-spaces-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:normed-spaces-synthesis",
+      "anchor": "exr:01-normed-spaces-synthesis",
       "difficulty": "medium",
-      "originality_signature": "normed-spaces-synthesis-original",
-      "solution_anchor": "sol:normed-spaces-synthesis"
+      "originality_signature": "01-normed-spaces-synthesis-signature",
+      "solution_anchor": "sol:01-normed-spaces-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:01-normed-spaces-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "01-normed-spaces-error-diagnosis-signature",
+      "solution_anchor": "sol:01-normed-spaces-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:normed-spaces-concept",
-      "exercise_anchor": "exr:normed-spaces-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:01-normed-spaces-routine",
+      "exercise_anchor": "exr:01-normed-spaces-routine",
+      "solution": "For normed spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:normed-spaces-synthesis",
-      "exercise_anchor": "exr:normed-spaces-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:01-normed-spaces-conceptual",
+      "exercise_anchor": "exr:01-normed-spaces-conceptual",
+      "solution": "For normed spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:01-normed-spaces-derivation",
+      "exercise_anchor": "exr:01-normed-spaces-derivation",
+      "solution": "For normed spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:01-normed-spaces-synthesis",
+      "exercise_anchor": "exr:01-normed-spaces-synthesis",
+      "solution": "For normed spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:01-normed-spaces-error-diagnosis",
+      "exercise_anchor": "exr:01-normed-spaces-error-diagnosis",
+      "solution": "For normed spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

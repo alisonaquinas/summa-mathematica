@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:functional-analysis-normed-spaces",
-      "term": "Normed Spaces"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:functional-analysis-normed-spaces-test",
-      "term": "Normed Spaces Test"
+      "deps": [
+        "def:functional-analysis-normed-spaces"
+      ]
     }
   ],
   "exports": [

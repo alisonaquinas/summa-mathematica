@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:differential-equations-linear-first-order-equations",
-      "term": "Linear First Order Equations"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:differential-equations-linear-first-order-equations-test",
-      "term": "Linear First Order Equations Test"
+      "deps": [
+        "def:differential-equations-linear-first-order-equations"
+      ]
     }
   ],
   "exports": [

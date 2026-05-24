@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:differential-equations-differential-equations-synthesis",
-      "term": "Differential Equations Synthesis"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:differential-equations-differential-equations-synthesis-test",
-      "term": "Differential Equations Synthesis Test"
+      "deps": [
+        "def:differential-equations-differential-equations-synthesis"
+      ]
     }
   ],
   "exports": [

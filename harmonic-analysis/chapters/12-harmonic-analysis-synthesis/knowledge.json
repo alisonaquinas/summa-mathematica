@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:harmonic-analysis-harmonic-analysis-synthesis",
-      "term": "Harmonic Analysis Synthesis"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:harmonic-analysis-harmonic-analysis-synthesis-test",
-      "term": "Harmonic Analysis Synthesis Test"
+      "deps": [
+        "def:harmonic-analysis-harmonic-analysis-synthesis"
+      ]
     }
   ],
   "exports": [

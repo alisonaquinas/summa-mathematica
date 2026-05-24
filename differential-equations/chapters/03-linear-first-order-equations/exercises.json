@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:linear-first-order-equations-concept",
+      "type": "routine",
+      "anchor": "exr:03-linear-first-order-equations-routine",
       "difficulty": "routine",
-      "originality_signature": "linear-first-order-equations-concept-original",
-      "solution_anchor": "sol:linear-first-order-equations-concept"
+      "originality_signature": "03-linear-first-order-equations-routine-signature",
+      "solution_anchor": "sol:03-linear-first-order-equations-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:03-linear-first-order-equations-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "03-linear-first-order-equations-conceptual-signature",
+      "solution_anchor": "sol:03-linear-first-order-equations-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:03-linear-first-order-equations-derivation",
+      "difficulty": "medium",
+      "originality_signature": "03-linear-first-order-equations-derivation-signature",
+      "solution_anchor": "sol:03-linear-first-order-equations-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:linear-first-order-equations-synthesis",
+      "anchor": "exr:03-linear-first-order-equations-synthesis",
       "difficulty": "medium",
-      "originality_signature": "linear-first-order-equations-synthesis-original",
-      "solution_anchor": "sol:linear-first-order-equations-synthesis"
+      "originality_signature": "03-linear-first-order-equations-synthesis-signature",
+      "solution_anchor": "sol:03-linear-first-order-equations-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:03-linear-first-order-equations-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "03-linear-first-order-equations-error-diagnosis-signature",
+      "solution_anchor": "sol:03-linear-first-order-equations-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:linear-first-order-equations-concept",
-      "exercise_anchor": "exr:linear-first-order-equations-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:03-linear-first-order-equations-routine",
+      "exercise_anchor": "exr:03-linear-first-order-equations-routine",
+      "solution": "For linear first order equations, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:linear-first-order-equations-synthesis",
-      "exercise_anchor": "exr:linear-first-order-equations-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:03-linear-first-order-equations-conceptual",
+      "exercise_anchor": "exr:03-linear-first-order-equations-conceptual",
+      "solution": "For linear first order equations, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:03-linear-first-order-equations-derivation",
+      "exercise_anchor": "exr:03-linear-first-order-equations-derivation",
+      "solution": "For linear first order equations, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:03-linear-first-order-equations-synthesis",
+      "exercise_anchor": "exr:03-linear-first-order-equations-synthesis",
+      "solution": "For linear first order equations, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:03-linear-first-order-equations-error-diagnosis",
+      "exercise_anchor": "exr:03-linear-first-order-equations-error-diagnosis",
+      "solution": "For linear first order equations, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

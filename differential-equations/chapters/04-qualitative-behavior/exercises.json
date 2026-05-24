@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:qualitative-behavior-concept",
+      "type": "routine",
+      "anchor": "exr:04-qualitative-behavior-routine",
       "difficulty": "routine",
-      "originality_signature": "qualitative-behavior-concept-original",
-      "solution_anchor": "sol:qualitative-behavior-concept"
+      "originality_signature": "04-qualitative-behavior-routine-signature",
+      "solution_anchor": "sol:04-qualitative-behavior-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:04-qualitative-behavior-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "04-qualitative-behavior-conceptual-signature",
+      "solution_anchor": "sol:04-qualitative-behavior-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:04-qualitative-behavior-derivation",
+      "difficulty": "medium",
+      "originality_signature": "04-qualitative-behavior-derivation-signature",
+      "solution_anchor": "sol:04-qualitative-behavior-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:qualitative-behavior-synthesis",
+      "anchor": "exr:04-qualitative-behavior-synthesis",
       "difficulty": "medium",
-      "originality_signature": "qualitative-behavior-synthesis-original",
-      "solution_anchor": "sol:qualitative-behavior-synthesis"
+      "originality_signature": "04-qualitative-behavior-synthesis-signature",
+      "solution_anchor": "sol:04-qualitative-behavior-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:04-qualitative-behavior-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "04-qualitative-behavior-error-diagnosis-signature",
+      "solution_anchor": "sol:04-qualitative-behavior-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:qualitative-behavior-concept",
-      "exercise_anchor": "exr:qualitative-behavior-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:04-qualitative-behavior-routine",
+      "exercise_anchor": "exr:04-qualitative-behavior-routine",
+      "solution": "For qualitative behavior, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:qualitative-behavior-synthesis",
-      "exercise_anchor": "exr:qualitative-behavior-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:04-qualitative-behavior-conceptual",
+      "exercise_anchor": "exr:04-qualitative-behavior-conceptual",
+      "solution": "For qualitative behavior, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:04-qualitative-behavior-derivation",
+      "exercise_anchor": "exr:04-qualitative-behavior-derivation",
+      "solution": "For qualitative behavior, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:04-qualitative-behavior-synthesis",
+      "exercise_anchor": "exr:04-qualitative-behavior-synthesis",
+      "solution": "For qualitative behavior, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:04-qualitative-behavior-error-diagnosis",
+      "exercise_anchor": "exr:04-qualitative-behavior-error-diagnosis",
+      "solution": "For qualitative behavior, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

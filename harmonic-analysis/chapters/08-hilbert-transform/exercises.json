@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:hilbert-transform-concept",
+      "type": "routine",
+      "anchor": "exr:08-hilbert-transform-routine",
       "difficulty": "routine",
-      "originality_signature": "hilbert-transform-concept-original",
-      "solution_anchor": "sol:hilbert-transform-concept"
+      "originality_signature": "08-hilbert-transform-routine-signature",
+      "solution_anchor": "sol:08-hilbert-transform-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:08-hilbert-transform-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "08-hilbert-transform-conceptual-signature",
+      "solution_anchor": "sol:08-hilbert-transform-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:08-hilbert-transform-derivation",
+      "difficulty": "medium",
+      "originality_signature": "08-hilbert-transform-derivation-signature",
+      "solution_anchor": "sol:08-hilbert-transform-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:hilbert-transform-synthesis",
+      "anchor": "exr:08-hilbert-transform-synthesis",
       "difficulty": "medium",
-      "originality_signature": "hilbert-transform-synthesis-original",
-      "solution_anchor": "sol:hilbert-transform-synthesis"
+      "originality_signature": "08-hilbert-transform-synthesis-signature",
+      "solution_anchor": "sol:08-hilbert-transform-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:08-hilbert-transform-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "08-hilbert-transform-error-diagnosis-signature",
+      "solution_anchor": "sol:08-hilbert-transform-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:hilbert-transform-concept",
-      "exercise_anchor": "exr:hilbert-transform-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:08-hilbert-transform-routine",
+      "exercise_anchor": "exr:08-hilbert-transform-routine",
+      "solution": "For hilbert transform, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:hilbert-transform-synthesis",
-      "exercise_anchor": "exr:hilbert-transform-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:08-hilbert-transform-conceptual",
+      "exercise_anchor": "exr:08-hilbert-transform-conceptual",
+      "solution": "For hilbert transform, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:08-hilbert-transform-derivation",
+      "exercise_anchor": "exr:08-hilbert-transform-derivation",
+      "solution": "For hilbert transform, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:08-hilbert-transform-synthesis",
+      "exercise_anchor": "exr:08-hilbert-transform-synthesis",
+      "solution": "For hilbert transform, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:08-hilbert-transform-error-diagnosis",
+      "exercise_anchor": "exr:08-hilbert-transform-error-diagnosis",
+      "solution": "For hilbert transform, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

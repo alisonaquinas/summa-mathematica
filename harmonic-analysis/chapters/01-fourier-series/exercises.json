@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:fourier-series-concept",
+      "type": "routine",
+      "anchor": "exr:01-fourier-series-routine",
       "difficulty": "routine",
-      "originality_signature": "fourier-series-concept-original",
-      "solution_anchor": "sol:fourier-series-concept"
+      "originality_signature": "01-fourier-series-routine-signature",
+      "solution_anchor": "sol:01-fourier-series-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:01-fourier-series-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "01-fourier-series-conceptual-signature",
+      "solution_anchor": "sol:01-fourier-series-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:01-fourier-series-derivation",
+      "difficulty": "medium",
+      "originality_signature": "01-fourier-series-derivation-signature",
+      "solution_anchor": "sol:01-fourier-series-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:fourier-series-synthesis",
+      "anchor": "exr:01-fourier-series-synthesis",
       "difficulty": "medium",
-      "originality_signature": "fourier-series-synthesis-original",
-      "solution_anchor": "sol:fourier-series-synthesis"
+      "originality_signature": "01-fourier-series-synthesis-signature",
+      "solution_anchor": "sol:01-fourier-series-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:01-fourier-series-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "01-fourier-series-error-diagnosis-signature",
+      "solution_anchor": "sol:01-fourier-series-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:fourier-series-concept",
-      "exercise_anchor": "exr:fourier-series-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:01-fourier-series-routine",
+      "exercise_anchor": "exr:01-fourier-series-routine",
+      "solution": "For fourier series, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:fourier-series-synthesis",
-      "exercise_anchor": "exr:fourier-series-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:01-fourier-series-conceptual",
+      "exercise_anchor": "exr:01-fourier-series-conceptual",
+      "solution": "For fourier series, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:01-fourier-series-derivation",
+      "exercise_anchor": "exr:01-fourier-series-derivation",
+      "solution": "For fourier series, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:01-fourier-series-synthesis",
+      "exercise_anchor": "exr:01-fourier-series-synthesis",
+      "solution": "For fourier series, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:01-fourier-series-error-diagnosis",
+      "exercise_anchor": "exr:01-fourier-series-error-diagnosis",
+      "solution": "For fourier series, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

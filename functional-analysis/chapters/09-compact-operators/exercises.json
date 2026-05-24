@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:compact-operators-concept",
+      "type": "routine",
+      "anchor": "exr:09-compact-operators-routine",
       "difficulty": "routine",
-      "originality_signature": "compact-operators-concept-original",
-      "solution_anchor": "sol:compact-operators-concept"
+      "originality_signature": "09-compact-operators-routine-signature",
+      "solution_anchor": "sol:09-compact-operators-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:09-compact-operators-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "09-compact-operators-conceptual-signature",
+      "solution_anchor": "sol:09-compact-operators-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:09-compact-operators-derivation",
+      "difficulty": "medium",
+      "originality_signature": "09-compact-operators-derivation-signature",
+      "solution_anchor": "sol:09-compact-operators-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:compact-operators-synthesis",
+      "anchor": "exr:09-compact-operators-synthesis",
       "difficulty": "medium",
-      "originality_signature": "compact-operators-synthesis-original",
-      "solution_anchor": "sol:compact-operators-synthesis"
+      "originality_signature": "09-compact-operators-synthesis-signature",
+      "solution_anchor": "sol:09-compact-operators-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:09-compact-operators-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "09-compact-operators-error-diagnosis-signature",
+      "solution_anchor": "sol:09-compact-operators-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:compact-operators-concept",
-      "exercise_anchor": "exr:compact-operators-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:09-compact-operators-routine",
+      "exercise_anchor": "exr:09-compact-operators-routine",
+      "solution": "For compact operators, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:compact-operators-synthesis",
-      "exercise_anchor": "exr:compact-operators-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:09-compact-operators-conceptual",
+      "exercise_anchor": "exr:09-compact-operators-conceptual",
+      "solution": "For compact operators, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:09-compact-operators-derivation",
+      "exercise_anchor": "exr:09-compact-operators-derivation",
+      "solution": "For compact operators, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:09-compact-operators-synthesis",
+      "exercise_anchor": "exr:09-compact-operators-synthesis",
+      "solution": "For compact operators, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:09-compact-operators-error-diagnosis",
+      "exercise_anchor": "exr:09-compact-operators-error-diagnosis",
+      "solution": "For compact operators, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

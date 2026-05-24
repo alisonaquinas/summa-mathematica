@@ -1,12 +1,14 @@
 # Aquinas Style Scorecard
 
-score: 16/20
+score: 18/20
 
-- question form: present
-- objections: two learner objections are included
-- contrary section: present
-- main answer: definition and test answer the question
-- replies: replies address both objections
-- logical flow: object, operation, verification
-- voice: impersonal and restrained
-- term control: core terms are stable
+- question form: explicit opening question.
+- objections: procedure-only, example-only, and edge-case objections are
+  addressed.
+- contrary: concise principle about object, hypotheses, construction, and
+  verification.
+- main answer: definitions/theorems precede examples.
+- replies: replies match all objections.
+- logical flow: topic concepts lead to method and verification.
+- voice: impersonal mathematical exposition.
+- term control: Compact operator definition, finite-rank operators, compact versus bounded, compactness criteria are distinguished.

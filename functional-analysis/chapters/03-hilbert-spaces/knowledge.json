@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:functional-analysis-hilbert-spaces",
-      "term": "Hilbert Spaces"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:functional-analysis-hilbert-spaces-test",
-      "term": "Hilbert Spaces Test"
+      "deps": [
+        "def:functional-analysis-hilbert-spaces"
+      ]
     }
   ],
   "exports": [

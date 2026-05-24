@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:functional-analysis-open-mapping",
-      "term": "Open Mapping"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:functional-analysis-open-mapping-test",
-      "term": "Open Mapping Test"
+      "deps": [
+        "def:functional-analysis-open-mapping"
+      ]
     }
   ],
   "exports": [

@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:functional-analysis-banach-spaces",
-      "term": "Banach Spaces"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:functional-analysis-banach-spaces-test",
-      "term": "Banach Spaces Test"
+      "deps": [
+        "def:functional-analysis-banach-spaces"
+      ]
     }
   ],
   "exports": [

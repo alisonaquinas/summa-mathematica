@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:spectral-theory-concept",
+      "type": "routine",
+      "anchor": "exr:10-spectral-theory-routine",
       "difficulty": "routine",
-      "originality_signature": "spectral-theory-concept-original",
-      "solution_anchor": "sol:spectral-theory-concept"
+      "originality_signature": "10-spectral-theory-routine-signature",
+      "solution_anchor": "sol:10-spectral-theory-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:10-spectral-theory-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "10-spectral-theory-conceptual-signature",
+      "solution_anchor": "sol:10-spectral-theory-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:10-spectral-theory-derivation",
+      "difficulty": "medium",
+      "originality_signature": "10-spectral-theory-derivation-signature",
+      "solution_anchor": "sol:10-spectral-theory-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:spectral-theory-synthesis",
+      "anchor": "exr:10-spectral-theory-synthesis",
       "difficulty": "medium",
-      "originality_signature": "spectral-theory-synthesis-original",
-      "solution_anchor": "sol:spectral-theory-synthesis"
+      "originality_signature": "10-spectral-theory-synthesis-signature",
+      "solution_anchor": "sol:10-spectral-theory-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:10-spectral-theory-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "10-spectral-theory-error-diagnosis-signature",
+      "solution_anchor": "sol:10-spectral-theory-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:spectral-theory-concept",
-      "exercise_anchor": "exr:spectral-theory-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:10-spectral-theory-routine",
+      "exercise_anchor": "exr:10-spectral-theory-routine",
+      "solution": "For spectral theory, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:spectral-theory-synthesis",
-      "exercise_anchor": "exr:spectral-theory-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:10-spectral-theory-conceptual",
+      "exercise_anchor": "exr:10-spectral-theory-conceptual",
+      "solution": "For spectral theory, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:10-spectral-theory-derivation",
+      "exercise_anchor": "exr:10-spectral-theory-derivation",
+      "solution": "For spectral theory, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:10-spectral-theory-synthesis",
+      "exercise_anchor": "exr:10-spectral-theory-synthesis",
+      "solution": "For spectral theory, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:10-spectral-theory-error-diagnosis",
+      "exercise_anchor": "exr:10-spectral-theory-error-diagnosis",
+      "solution": "For spectral theory, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

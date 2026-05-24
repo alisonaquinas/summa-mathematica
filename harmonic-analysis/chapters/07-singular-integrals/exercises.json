@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:singular-integrals-concept",
+      "type": "routine",
+      "anchor": "exr:07-singular-integrals-routine",
       "difficulty": "routine",
-      "originality_signature": "singular-integrals-concept-original",
-      "solution_anchor": "sol:singular-integrals-concept"
+      "originality_signature": "07-singular-integrals-routine-signature",
+      "solution_anchor": "sol:07-singular-integrals-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:07-singular-integrals-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "07-singular-integrals-conceptual-signature",
+      "solution_anchor": "sol:07-singular-integrals-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:07-singular-integrals-derivation",
+      "difficulty": "medium",
+      "originality_signature": "07-singular-integrals-derivation-signature",
+      "solution_anchor": "sol:07-singular-integrals-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:singular-integrals-synthesis",
+      "anchor": "exr:07-singular-integrals-synthesis",
       "difficulty": "medium",
-      "originality_signature": "singular-integrals-synthesis-original",
-      "solution_anchor": "sol:singular-integrals-synthesis"
+      "originality_signature": "07-singular-integrals-synthesis-signature",
+      "solution_anchor": "sol:07-singular-integrals-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:07-singular-integrals-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "07-singular-integrals-error-diagnosis-signature",
+      "solution_anchor": "sol:07-singular-integrals-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:singular-integrals-concept",
-      "exercise_anchor": "exr:singular-integrals-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:07-singular-integrals-routine",
+      "exercise_anchor": "exr:07-singular-integrals-routine",
+      "solution": "For singular integrals, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:singular-integrals-synthesis",
-      "exercise_anchor": "exr:singular-integrals-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:07-singular-integrals-conceptual",
+      "exercise_anchor": "exr:07-singular-integrals-conceptual",
+      "solution": "For singular integrals, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:07-singular-integrals-derivation",
+      "exercise_anchor": "exr:07-singular-integrals-derivation",
+      "solution": "For singular integrals, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:07-singular-integrals-synthesis",
+      "exercise_anchor": "exr:07-singular-integrals-synthesis",
+      "solution": "For singular integrals, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:07-singular-integrals-error-diagnosis",
+      "exercise_anchor": "exr:07-singular-integrals-error-diagnosis",
+      "solution": "For singular integrals, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

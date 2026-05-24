@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:harmonic-analysis-l2-methods",
-      "term": "L2 Methods"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:harmonic-analysis-l2-methods-test",
-      "term": "L2 Methods Test"
+      "deps": [
+        "def:harmonic-analysis-l2-methods"
+      ]
     }
   ],
   "exports": [

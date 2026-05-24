@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:harmonic-analysis-sobolev-spaces",
-      "term": "Sobolev Spaces"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:harmonic-analysis-sobolev-spaces-test",
-      "term": "Sobolev Spaces Test"
+      "deps": [
+        "def:harmonic-analysis-sobolev-spaces"
+      ]
     }
   ],
   "exports": [

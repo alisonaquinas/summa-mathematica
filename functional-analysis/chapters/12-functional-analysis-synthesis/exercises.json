@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:functional-analysis-synthesis-concept",
+      "type": "routine",
+      "anchor": "exr:12-functional-analysis-synthesis-routine",
       "difficulty": "routine",
-      "originality_signature": "functional-analysis-synthesis-concept-original",
-      "solution_anchor": "sol:functional-analysis-synthesis-concept"
+      "originality_signature": "12-functional-analysis-synthesis-routine-signature",
+      "solution_anchor": "sol:12-functional-analysis-synthesis-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:12-functional-analysis-synthesis-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "12-functional-analysis-synthesis-conceptual-signature",
+      "solution_anchor": "sol:12-functional-analysis-synthesis-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:12-functional-analysis-synthesis-derivation",
+      "difficulty": "medium",
+      "originality_signature": "12-functional-analysis-synthesis-derivation-signature",
+      "solution_anchor": "sol:12-functional-analysis-synthesis-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:functional-analysis-synthesis-synthesis",
+      "anchor": "exr:12-functional-analysis-synthesis-synthesis",
       "difficulty": "medium",
-      "originality_signature": "functional-analysis-synthesis-synthesis-original",
-      "solution_anchor": "sol:functional-analysis-synthesis-synthesis"
+      "originality_signature": "12-functional-analysis-synthesis-synthesis-signature",
+      "solution_anchor": "sol:12-functional-analysis-synthesis-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:12-functional-analysis-synthesis-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "12-functional-analysis-synthesis-error-diagnosis-signature",
+      "solution_anchor": "sol:12-functional-analysis-synthesis-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:functional-analysis-synthesis-concept",
-      "exercise_anchor": "exr:functional-analysis-synthesis-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:12-functional-analysis-synthesis-routine",
+      "exercise_anchor": "exr:12-functional-analysis-synthesis-routine",
+      "solution": "For functional analysis synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:functional-analysis-synthesis-synthesis",
-      "exercise_anchor": "exr:functional-analysis-synthesis-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:12-functional-analysis-synthesis-conceptual",
+      "exercise_anchor": "exr:12-functional-analysis-synthesis-conceptual",
+      "solution": "For functional analysis synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:12-functional-analysis-synthesis-derivation",
+      "exercise_anchor": "exr:12-functional-analysis-synthesis-derivation",
+      "solution": "For functional analysis synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:12-functional-analysis-synthesis-synthesis",
+      "exercise_anchor": "exr:12-functional-analysis-synthesis-synthesis",
+      "solution": "For functional analysis synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:12-functional-analysis-synthesis-error-diagnosis",
+      "exercise_anchor": "exr:12-functional-analysis-synthesis-error-diagnosis",
+      "solution": "For functional analysis synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

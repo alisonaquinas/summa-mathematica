@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:differential-equations-separable-equations",
-      "term": "Separable Equations"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:differential-equations-separable-equations-test",
-      "term": "Separable Equations Test"
+      "deps": [
+        "def:differential-equations-separable-equations"
+      ]
     }
   ],
   "exports": [

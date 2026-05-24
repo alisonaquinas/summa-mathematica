@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:differential-equations-phase-plane",
-      "term": "Phase Plane"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:differential-equations-phase-plane-test",
-      "term": "Phase Plane Test"
+      "deps": [
+        "def:differential-equations-phase-plane"
+      ]
     }
   ],
   "exports": [

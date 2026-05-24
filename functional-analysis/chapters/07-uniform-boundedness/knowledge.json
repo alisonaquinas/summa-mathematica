@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:functional-analysis-uniform-boundedness",
-      "term": "Uniform Boundedness"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:functional-analysis-uniform-boundedness-test",
-      "term": "Uniform Boundedness Test"
+      "deps": [
+        "def:functional-analysis-uniform-boundedness"
+      ]
     }
   ],
   "exports": [

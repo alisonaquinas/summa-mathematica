@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:harmonic-analysis-maximal-functions",
-      "term": "Maximal Functions"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:harmonic-analysis-maximal-functions-test",
-      "term": "Maximal Functions Test"
+      "deps": [
+        "def:harmonic-analysis-maximal-functions"
+      ]
     }
   ],
   "exports": [

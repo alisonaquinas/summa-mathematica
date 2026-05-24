@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:harmonic-analysis-hilbert-transform",
-      "term": "Hilbert Transform"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:harmonic-analysis-hilbert-transform-test",
-      "term": "Hilbert Transform Test"
+      "deps": [
+        "def:harmonic-analysis-hilbert-transform"
+      ]
     }
   ],
   "exports": [

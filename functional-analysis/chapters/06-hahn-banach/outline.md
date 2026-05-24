@@ -1,13 +1,25 @@
-# Outline
+# Hahn Banach
 
-## Anchors
+## Aim
 
-- `def:functional-analysis-hahn-banach`
-- `thm:functional-analysis-hahn-banach-test`
+Replace the generic scaffold with a topic-specific chapter on hahn banach.
 
-## Sections
+## Sequence
 
-1. Question and objections.
-2. Definition.
-3. Test theorem.
-4. Replies and exercises.
+- Hahn-Banach extension theorem
+- dominated extension by sublinear functionals
+- norm-preserving extension
+- separation form
+- geometric meaning
+- applications to nonzero functionals
+- distance to subspace
+- dual norm attainment where valid
+- worked routine example
+- diagnostic example
+- practice with verification
+
+## Transfer Checks
+
+- The learner can name the object and hypotheses.
+- The learner can perform a representative construction.
+- The learner can reject a near-miss by citing the failed condition.

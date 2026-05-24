@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:differential-equations-laplace-transform",
-      "term": "Laplace Transform"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:differential-equations-laplace-transform-test",
-      "term": "Laplace Transform Test"
+      "deps": [
+        "def:differential-equations-laplace-transform"
+      ]
     }
   ],
   "exports": [

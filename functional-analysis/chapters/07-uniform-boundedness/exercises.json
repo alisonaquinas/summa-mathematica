@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:uniform-boundedness-concept",
+      "type": "routine",
+      "anchor": "exr:07-uniform-boundedness-routine",
       "difficulty": "routine",
-      "originality_signature": "uniform-boundedness-concept-original",
-      "solution_anchor": "sol:uniform-boundedness-concept"
+      "originality_signature": "07-uniform-boundedness-routine-signature",
+      "solution_anchor": "sol:07-uniform-boundedness-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:07-uniform-boundedness-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "07-uniform-boundedness-conceptual-signature",
+      "solution_anchor": "sol:07-uniform-boundedness-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:07-uniform-boundedness-derivation",
+      "difficulty": "medium",
+      "originality_signature": "07-uniform-boundedness-derivation-signature",
+      "solution_anchor": "sol:07-uniform-boundedness-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:uniform-boundedness-synthesis",
+      "anchor": "exr:07-uniform-boundedness-synthesis",
       "difficulty": "medium",
-      "originality_signature": "uniform-boundedness-synthesis-original",
-      "solution_anchor": "sol:uniform-boundedness-synthesis"
+      "originality_signature": "07-uniform-boundedness-synthesis-signature",
+      "solution_anchor": "sol:07-uniform-boundedness-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:07-uniform-boundedness-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "07-uniform-boundedness-error-diagnosis-signature",
+      "solution_anchor": "sol:07-uniform-boundedness-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:uniform-boundedness-concept",
-      "exercise_anchor": "exr:uniform-boundedness-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:07-uniform-boundedness-routine",
+      "exercise_anchor": "exr:07-uniform-boundedness-routine",
+      "solution": "For uniform boundedness, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:uniform-boundedness-synthesis",
-      "exercise_anchor": "exr:uniform-boundedness-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:07-uniform-boundedness-conceptual",
+      "exercise_anchor": "exr:07-uniform-boundedness-conceptual",
+      "solution": "For uniform boundedness, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:07-uniform-boundedness-derivation",
+      "exercise_anchor": "exr:07-uniform-boundedness-derivation",
+      "solution": "For uniform boundedness, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:07-uniform-boundedness-synthesis",
+      "exercise_anchor": "exr:07-uniform-boundedness-synthesis",
+      "solution": "For uniform boundedness, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:07-uniform-boundedness-error-diagnosis",
+      "exercise_anchor": "exr:07-uniform-boundedness-error-diagnosis",
+      "solution": "For uniform boundedness, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

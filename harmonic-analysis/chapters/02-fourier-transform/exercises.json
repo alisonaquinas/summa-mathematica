@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:fourier-transform-concept",
+      "type": "routine",
+      "anchor": "exr:02-fourier-transform-routine",
       "difficulty": "routine",
-      "originality_signature": "fourier-transform-concept-original",
-      "solution_anchor": "sol:fourier-transform-concept"
+      "originality_signature": "02-fourier-transform-routine-signature",
+      "solution_anchor": "sol:02-fourier-transform-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:02-fourier-transform-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "02-fourier-transform-conceptual-signature",
+      "solution_anchor": "sol:02-fourier-transform-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:02-fourier-transform-derivation",
+      "difficulty": "medium",
+      "originality_signature": "02-fourier-transform-derivation-signature",
+      "solution_anchor": "sol:02-fourier-transform-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:fourier-transform-synthesis",
+      "anchor": "exr:02-fourier-transform-synthesis",
       "difficulty": "medium",
-      "originality_signature": "fourier-transform-synthesis-original",
-      "solution_anchor": "sol:fourier-transform-synthesis"
+      "originality_signature": "02-fourier-transform-synthesis-signature",
+      "solution_anchor": "sol:02-fourier-transform-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:02-fourier-transform-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "02-fourier-transform-error-diagnosis-signature",
+      "solution_anchor": "sol:02-fourier-transform-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:fourier-transform-concept",
-      "exercise_anchor": "exr:fourier-transform-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:02-fourier-transform-routine",
+      "exercise_anchor": "exr:02-fourier-transform-routine",
+      "solution": "For fourier transform, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:fourier-transform-synthesis",
-      "exercise_anchor": "exr:fourier-transform-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:02-fourier-transform-conceptual",
+      "exercise_anchor": "exr:02-fourier-transform-conceptual",
+      "solution": "For fourier transform, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:02-fourier-transform-derivation",
+      "exercise_anchor": "exr:02-fourier-transform-derivation",
+      "solution": "For fourier transform, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:02-fourier-transform-synthesis",
+      "exercise_anchor": "exr:02-fourier-transform-synthesis",
+      "solution": "For fourier transform, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:02-fourier-transform-error-diagnosis",
+      "exercise_anchor": "exr:02-fourier-transform-error-diagnosis",
+      "solution": "For fourier transform, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

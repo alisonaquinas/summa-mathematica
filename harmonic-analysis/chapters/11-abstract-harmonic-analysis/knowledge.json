@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:harmonic-analysis-abstract-harmonic-analysis",
-      "term": "Abstract Harmonic Analysis"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:harmonic-analysis-abstract-harmonic-analysis-test",
-      "term": "Abstract Harmonic Analysis Test"
+      "deps": [
+        "def:harmonic-analysis-abstract-harmonic-analysis"
+      ]
     }
   ],
   "exports": [

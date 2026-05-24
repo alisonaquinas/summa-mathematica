@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:harmonic-analysis-distributions",
-      "term": "Distributions"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:harmonic-analysis-distributions-test",
-      "term": "Distributions Test"
+      "deps": [
+        "def:harmonic-analysis-distributions"
+      ]
     }
   ],
   "exports": [

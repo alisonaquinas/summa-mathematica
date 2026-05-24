@@ -1,7 +1,10 @@
 # Source Map
 
-- Clean-room source: `harmonic-analysis-repo-derived` §9.
-- Boundary source: standard syllabus scope for sobolev spaces was checked for
-  topic coverage only.
-- Load-bearing topics: Weak derivatives, `W^{k, p}`, `H^s`, Fourier characterization of Sobolev spaces, Sobolev embedding, trace theorem, interpolation/product estimates where relevant.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+- Machine-readable clean-room source: `harmonic-analysis-repo-derived` ch.9.
+- Teaching spine used for this replacement: Murphy 6.2 and 9; harmonic-analysis/PDE bridge material.
+- Local scouting PDFs checked through docs and source cache:
+  - `sources/harmonic-analysis/pdf/harmonic-analysis-course-notes.pdf`
+  - `sources/harmonic-analysis/pdf/harmonic-analysis-fourier-wavelets-pereyra-ward.pdf`
+  - `sources/harmonic-analysis/pdf/introduction-to-harmonic-analysis-katznelson.pdf`
+- Load-bearing topics: weak derivatives, Wkp, Hs Fourier norm, Sobolev embedding, trace theorem, interpolation, product estimates, domain and exponent hypotheses.
+- Rights status: clean-room synthesis and boundary-check use only; no restricted prose copied.

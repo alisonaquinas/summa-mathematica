@@ -2,24 +2,29 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on convolution.
+Teach convolution with source-aligned harmonic-analysis content.
+
+## Source Spine
+
+Pereyra-Ward 4.2 and 7.5; Murphy 2.5 and 6.2; Katznelson I and VI.
 
 ## Sequence
 
-- Convolution on groups/lines
-- support behavior
-- smoothing
-- approximation identities
+- convolution on R, Rn, and T
 - Young inequality
+- support
+- smoothing
+- approximate identities
 - convolution theorem
-- convolution with distributions where legal
-- kernels as operators
-- worked routine example
+- kernel operators
+- theorem statement and proof sketch
+- worked computation
 - diagnostic example
-- practice with verification
+- routine, conceptual, derivation, synthesis, and error-diagnosis practice
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- Learner states definitions with hypotheses.
+- Learner computes one representative example.
+- Learner names the convergence, norm, or operator theorem used.
+- Learner rejects near-misses by naming the failed condition.

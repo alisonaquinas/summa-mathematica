@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:09-sobolev-spaces-routine",
       "difficulty": "routine",
-      "originality_signature": "09-sobolev-spaces-routine-signature",
+      "prompt": "Define weak first derivative.",
+      "originality_signature": "09-sobolev-spaces-routine-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:09-sobolev-spaces-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:09-sobolev-spaces-conceptual",
       "difficulty": "medium",
-      "originality_signature": "09-sobolev-spaces-conceptual-signature",
+      "prompt": "Why mention n and p in embeddings?",
+      "originality_signature": "09-sobolev-spaces-conceptual-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:09-sobolev-spaces-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:09-sobolev-spaces-derivation",
       "difficulty": "medium",
-      "originality_signature": "09-sobolev-spaces-derivation-signature",
+      "prompt": "Show H1 controls first derivatives in L2.",
+      "originality_signature": "09-sobolev-spaces-derivation-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:09-sobolev-spaces-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:09-sobolev-spaces-synthesis",
       "difficulty": "medium",
-      "originality_signature": "09-sobolev-spaces-synthesis-signature",
+      "prompt": "When can an Hs trace be expected?",
+      "originality_signature": "09-sobolev-spaces-synthesis-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:09-sobolev-spaces-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:09-sobolev-spaces-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "09-sobolev-spaces-error-diagnosis-signature",
+      "prompt": "A solution says Hs is always an algebra. Correct it.",
+      "originality_signature": "09-sobolev-spaces-error-diagnosis-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:09-sobolev-spaces-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:09-sobolev-spaces-routine",
       "exercise_anchor": "exr:09-sobolev-spaces-routine",
-      "solution": "For sobolev spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "v is `partial_j u` if `integral u partial_j phi=-integral v phi` for all compactly supported smooth phi."
     },
     {
       "anchor": "sol:09-sobolev-spaces-conceptual",
       "exercise_anchor": "exr:09-sobolev-spaces-conceptual",
-      "solution": "For sobolev spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Scaling and the relation `1/q=1/p-s/n` depend on dimension and p."
     },
     {
       "anchor": "sol:09-sobolev-spaces-derivation",
       "exercise_anchor": "exr:09-sobolev-spaces-derivation",
-      "solution": "For sobolev spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`hat(partial_j f)=2pi i xi_j hat f`, and the H1 weight controls `|xi_j|^2|hat f|^2`."
     },
     {
       "anchor": "sol:09-sobolev-spaces-synthesis",
       "exercise_anchor": "exr:09-sobolev-spaces-synthesis",
-      "solution": "For sobolev spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "On smooth domains, typically for `s>1/2`, mapping to boundary regularity `s-1/2`."
     },
     {
       "anchor": "sol:09-sobolev-spaces-error-diagnosis",
       "exercise_anchor": "exr:09-sobolev-spaces-error-diagnosis",
-      "solution": "For sobolev spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Algebra estimates require enough smoothness, commonly `s>n/2`."
     }
   ]
 }

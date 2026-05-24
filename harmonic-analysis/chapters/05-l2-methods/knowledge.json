@@ -9,13 +9,8 @@
   "theorems": [
     {
       "id": "thm:harmonic-analysis-l2-methods-test",
-      "deps": [
-        "def:harmonic-analysis-l2-methods"
-      ]
+      "deps": []
     }
   ],
-  "exports": [
-    "def:harmonic-analysis-l2-methods",
-    "thm:harmonic-analysis-l2-methods-test"
-  ]
+  "exports": []
 }

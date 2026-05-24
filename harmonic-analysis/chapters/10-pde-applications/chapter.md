@@ -1,8 +1,8 @@
 ---
-title: Pde Applications
+title: PDE Applications
 status: tested
 sources:
-  - harmonic-analysis-repo-derived §10
+  - harmonic-analysis-repo-derived ch.10
 kg_deps:
   def:harmonic-analysis-pde-applications: []
   thm:harmonic-analysis-pde-applications-test:
@@ -16,103 +16,96 @@ exports:
 
 ## Question
 
-How should a learner use pde applications without treating it as a memorized
-formula list?
+What must a learner know to use pde applications as harmonic analysis rather
+than as a memorized label?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says formulas are enough. Another says theorem names can be used
+without stating hypotheses. A third says convergence modes, endpoint cases, and
+normalizations can be repaired after the computation.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Harmonic-analysis methods work only when the domain, normalization, function
+space, and theorem output are explicit.
 
 ## Main Answer
 
-> [!def] Harmonic Analysis Pde Applications {#def:harmonic-analysis-pde-applications}
-> In this chapter, harmonic analysis pde applications means the structured object or method used to handle Fourier solution methods for heat, wave, Laplace/Poisson equations, fundamental solutions.
+> [!def] PDE Applications {#def:harmonic-analysis-pde-applications}
+> For constant-coefficient PDE on Rn or Tn, Fourier transform diagonalizes translation-invariant differential operators: derivatives become polynomial multipliers. A fundamental solution E satisfies `L E=delta`, so `Lu=f` becomes `u=E*f` when justified. Sobolev spaces encode weak solutions and energy estimates.
 
-> [!thm] Harmonic Analysis Pde Applications Test {#thm:harmonic-analysis-pde-applications-test}
-> A solution for pde applications is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] PDE Applications Working Test {#thm:harmonic-analysis-pde-applications-test}
+> The heat equation has multiplier `e^{-4 pi^2 t |xi|^2}`, smoothing high frequencies for t>0. Poisson `-Delta u=f` has multiplier `(4 pi^2 |xi|^2)^{-1}` away from zero frequency, so mean-zero or compatibility conditions matter. Dispersive PDE require restriction and Strichartz estimates beyond pointwise multipliers.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Fourier transform converts constant-coefficient PDE into algebraic equations or ODEs in frequency. Multiplier bounds give Sobolev estimates. Heat smoothing follows from exponential high-frequency damping. Poisson gains two derivatives away from zero frequency. Dispersive estimates use oscillatory-integral decay.
 
-The load-bearing ideas are:
+Source alignment: Murphy 2.6 and 8-11, especially sharp Sobolev, restriction, Strichartz, and scattering topics.
 
-- Fourier solution methods for heat
-- wave
-- Laplace/Poisson equations
+Load-bearing ideas:
+
+- heat, wave, Laplace, and Poisson equations
 - fundamental solutions
 - Sobolev weak formulations
-- multiplier estimates
-- Littlewood-Paley decomposition
-- Strichartz/restriction overview for dispersive PDE
-
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
-
-The recommended specification for this chapter is: Fourier solution methods for heat, wave, and Laplace/Poisson equations; fundamental solutions; Sobolev weak formulations; multiplier estimates; Littlewood-Paley decomposition; Strichartz/restriction overview for dispersive PDE..
-The material standard is: Connects each PDE estimate to a named harmonic-analysis tool; includes at least one full transform-domain solution and one weak/Sobolev estimate; tracks function spaces and exponents; exercises verify PDE solution, data, and estimate assumptions..
-
-> [!example] Routine construction {#ex:10-pde-applications-routine}
-> **Problem.** Build a small example involving Fourier solution methods for heat.
->
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
->
-> **Steps.**
->
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
-
-> [!example] Diagnostic check {#ex:10-pde-applications-diagnostic}
-> **Problem.** Explain how a solution can fail when handling wave.
->
-> **Setup.** Track the hypothesis or invariant before computing.
->
-> **Steps.**
->
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+- Fourier multipliers
+- Littlewood-Paley estimates
+- restriction and Strichartz outlook
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. State the domain and normalization.
+2. State the function space and hypotheses.
+3. Choose the representation or operator theorem.
+4. Perform the computation or estimate.
+5. Verify the output in the original variables.
+
+## Worked Examples
+
+> [!example] Show why heat smooths high frequencies. {#ex:10-pde-applications-heat}
+> **Problem.** Show why heat smooths high frequencies.
+>
+> **Setup.** Transform `u_t=Delta u`.
+>
+> **Steps.**
+> 1. Get `partial_t hat u=-4pi^2|xi|^2 hat u`.
+> 2. Solve the ODE.
+> 3. Read high-frequency damping.
+>
+> **Answer.** `hat u(t,xi)=e^{-4pi^2t|xi|^2}hat f(xi)`.
+>
+> **Check.** Smoothing starts only for t>0.
+
+> [!example] Solve `-Delta u=f` on Tn by coefficients. {#ex:10-pde-applications-poisson}
+> **Problem.** Solve `-Delta u=f` on Tn by coefficients.
+>
+> **Setup.** The zero mode is not invertible.
+>
+> **Steps.**
+> 1. For k not zero, solve `4pi^2|k|^2 hat u(k)=hat f(k)`.
+> 2. Require `hat f(0)=0`.
+> 3. Normalize `hat u(0)=0`.
+>
+> **Answer.** `hat u(k)=hat f(k)/(4pi^2|k|^2)` for k not zero.
+>
+> **Check.** The zero mode is the solvability condition.
+
+## Practice Prompts
+
+- What is the multiplier for `partial_j`?
+- Why can Fourier methods fail on bounded rough domains?
+- Derive the heat multiplier.
+- Explain the two-derivative gain for Poisson.
+- A solution inverts `-Delta` on Tn without checking mean f. Fix it.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is to use a keyword before verifying the space where the
+keyword is legal. Repair it by writing:
+`domain + normalization + function class + theorem output + endpoint behavior`.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: formulas are part of the method, but hypotheses decide
+whether they describe functions, L2 limits, distributions, or operators. To the
+second: theorem names carry side conditions. To the third: endpoints and
+normalizations change the answer, so they must be fixed before computing.

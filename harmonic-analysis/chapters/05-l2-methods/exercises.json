@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:05-l2-methods-routine",
       "difficulty": "routine",
-      "originality_signature": "05-l2-methods-routine-signature",
+      "prompt": "State Bessel's inequality.",
+      "originality_signature": "05-l2-methods-routine-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:05-l2-methods-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:05-l2-methods-conceptual",
       "difficulty": "medium",
-      "originality_signature": "05-l2-methods-conceptual-signature",
+      "prompt": "Why can L2 convergence fail to determine point values?",
+      "originality_signature": "05-l2-methods-conceptual-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:05-l2-methods-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:05-l2-methods-derivation",
       "difficulty": "medium",
-      "originality_signature": "05-l2-methods-derivation-signature",
+      "prompt": "Prove the projection error identity.",
+      "originality_signature": "05-l2-methods-derivation-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:05-l2-methods-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:05-l2-methods-synthesis",
       "difficulty": "medium",
-      "originality_signature": "05-l2-methods-synthesis-signature",
+      "prompt": "Do coefficients `1/(1+|n|)` define an L2(T) function?",
+      "originality_signature": "05-l2-methods-synthesis-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:05-l2-methods-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:05-l2-methods-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "05-l2-methods-error-diagnosis-signature",
+      "prompt": "A proof uses Parseval before completeness. What's wrong?",
+      "originality_signature": "05-l2-methods-error-diagnosis-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:05-l2-methods-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:05-l2-methods-routine",
       "exercise_anchor": "exr:05-l2-methods-routine",
-      "solution": "For l2 methods, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`sum |<f,e_n>|^2<=||f||^2` for any orthonormal sequence."
     },
     {
       "anchor": "sol:05-l2-methods-conceptual",
       "exercise_anchor": "exr:05-l2-methods-conceptual",
-      "solution": "For l2 methods, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "L2 functions are equivalence classes modulo null sets; a single point has measure zero."
     },
     {
       "anchor": "sol:05-l2-methods-derivation",
       "exercise_anchor": "exr:05-l2-methods-derivation",
-      "solution": "For l2 methods, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Write `f=Pf+(f-Pf)` with orthogonal terms and apply Pythagoras."
     },
     {
       "anchor": "sol:05-l2-methods-synthesis",
       "exercise_anchor": "exr:05-l2-methods-synthesis",
-      "solution": "For l2 methods, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Yes, their squares are summable, so Riesz-Fischer gives an L2 function."
     },
     {
       "anchor": "sol:05-l2-methods-error-diagnosis",
       "exercise_anchor": "exr:05-l2-methods-error-diagnosis",
-      "solution": "For l2 methods, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Orthonormality gives Bessel; Parseval also requires completeness."
     }
   ]
 }

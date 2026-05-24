@@ -1,115 +1,114 @@
 sources:
 - key: harmonic-analysis-repo-derived
-  role: conceptual-spine
+  role: clean-room-teaching-synthesis
   rights_class: repo-derived
+  source_spine: Murphy, Pereyra-Ward, Katznelson scouting PDFs
 topics:
 - id: topic-fourier-series
   source: harmonic-analysis-repo-derived
-  source_note: Repo-derived source records the teaching intent for Fourier Series.
+  source_note: "Clean-room chapter aligned to Murphy 2.1-2.4; Pereyra-Ward 1, 3-5; Katznelson I-II."
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: clean-room-synthesis-with-boundary-checks
   summa_targets:
   - 01-fourier-series#def:harmonic-analysis-fourier-series
   - 01-fourier-series#thm:harmonic-analysis-fourier-series-test
 - id: topic-fourier-transform
   source: harmonic-analysis-repo-derived
-  source_note: Repo-derived source records the teaching intent for Fourier Transform.
+  source_note: "Clean-room chapter aligned to Murphy 2.5-2.8; Pereyra-Ward 7-8; Katznelson VI."
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: clean-room-synthesis-with-boundary-checks
   summa_targets:
   - 02-fourier-transform#def:harmonic-analysis-fourier-transform
   - 02-fourier-transform#thm:harmonic-analysis-fourier-transform-test
 - id: topic-distributions
   source: harmonic-analysis-repo-derived
-  source_note: Repo-derived source records the teaching intent for Distributions.
+  source_note: "Clean-room chapter aligned to Murphy 2.7; Pereyra-Ward 8; Katznelson VI.4."
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: clean-room-synthesis-with-boundary-checks
   summa_targets:
   - 03-distributions#def:harmonic-analysis-distributions
   - 03-distributions#thm:harmonic-analysis-distributions-test
 - id: topic-convolution
   source: harmonic-analysis-repo-derived
-  source_note: Repo-derived source records the teaching intent for Convolution.
+  source_note: "Clean-room chapter aligned to Pereyra-Ward 4.2 and 7.5; Murphy 2.5 and 6.2; Katznelson I and VI."
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: clean-room-synthesis-with-boundary-checks
   summa_targets:
   - 04-convolution#def:harmonic-analysis-convolution
   - 04-convolution#thm:harmonic-analysis-convolution-test
 - id: topic-l2-methods
   source: harmonic-analysis-repo-derived
-  source_note: Repo-derived source records the teaching intent for L2 Methods.
+  source_note: "Clean-room chapter aligned to Murphy 2 and Appendix A; Pereyra-Ward 5 and 7.6; Katznelson I.5 and VI.3."
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: clean-room-synthesis-with-boundary-checks
   summa_targets:
   - 05-l2-methods#def:harmonic-analysis-l2-methods
   - 05-l2-methods#thm:harmonic-analysis-l2-methods-test
 - id: topic-maximal-functions
   source: harmonic-analysis-repo-derived
-  source_note: Repo-derived source records the teaching intent for Maximal Functions.
+  source_note: "Clean-room chapter aligned to Murphy 6.3; Katznelson III.2."
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: clean-room-synthesis-with-boundary-checks
   summa_targets:
   - 06-maximal-functions#def:harmonic-analysis-maximal-functions
   - 06-maximal-functions#thm:harmonic-analysis-maximal-functions-test
 - id: topic-singular-integrals
   source: harmonic-analysis-repo-derived
-  source_note: Repo-derived source records the teaching intent for Singular Integrals.
+  source_note: "Clean-room chapter aligned to Murphy 6.4 and 7.1-7.4; Katznelson III-IV."
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: clean-room-synthesis-with-boundary-checks
   summa_targets:
   - 07-singular-integrals#def:harmonic-analysis-singular-integrals
   - 07-singular-integrals#thm:harmonic-analysis-singular-integrals-test
 - id: topic-hilbert-transform
   source: harmonic-analysis-repo-derived
-  source_note: Repo-derived source records the teaching intent for Hilbert Transform.
+  source_note: "Clean-room chapter aligned to Katznelson III; Pereyra-Ward 6.8 and 8.7 project material; Murphy 6-7."
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: clean-room-synthesis-with-boundary-checks
   summa_targets:
   - 08-hilbert-transform#def:harmonic-analysis-hilbert-transform
   - 08-hilbert-transform#thm:harmonic-analysis-hilbert-transform-test
 - id: topic-sobolev-spaces
   source: harmonic-analysis-repo-derived
-  source_note: Repo-derived source records the teaching intent for Sobolev Spaces.
+  source_note: "Clean-room chapter aligned to Murphy 6.2 and 9; harmonic-analysis/PDE bridge material."
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: clean-room-synthesis-with-boundary-checks
   summa_targets:
   - 09-sobolev-spaces#def:harmonic-analysis-sobolev-spaces
   - 09-sobolev-spaces#thm:harmonic-analysis-sobolev-spaces-test
 - id: topic-pde-applications
   source: harmonic-analysis-repo-derived
-  source_note: Repo-derived source records the teaching intent for Pde Applications.
+  source_note: "Clean-room chapter aligned to Murphy 2.6 and 8-11, especially sharp Sobolev, restriction, Strichartz, and scattering topics."
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: clean-room-synthesis-with-boundary-checks
   summa_targets:
   - 10-pde-applications#def:harmonic-analysis-pde-applications
   - 10-pde-applications#thm:harmonic-analysis-pde-applications-test
 - id: topic-abstract-harmonic-analysis
   source: harmonic-analysis-repo-derived
-  source_note: Repo-derived source records the teaching intent for Abstract Harmonic
-    Analysis.
+  source_note: "Clean-room chapter aligned to Murphy 4; Pereyra-Ward 6.9; Katznelson VII-VIII."
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: clean-room-synthesis-with-boundary-checks
   summa_targets:
   - 11-abstract-harmonic-analysis#def:harmonic-analysis-abstract-harmonic-analysis
   - 11-abstract-harmonic-analysis#thm:harmonic-analysis-abstract-harmonic-analysis-test
 - id: topic-harmonic-analysis-synthesis
   source: harmonic-analysis-repo-derived
-  source_note: Repo-derived source records the teaching intent for Harmonic Analysis
-    Synthesis.
+  source_note: "Clean-room chapter aligned to Full family map: Murphy, Pereyra-Ward, Katznelson, and repository cross-index boundaries."
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: clean-room-synthesis-with-boundary-checks
   summa_targets:
   - 12-harmonic-analysis-synthesis#def:harmonic-analysis-harmonic-analysis-synthesis
   - 12-harmonic-analysis-synthesis#thm:harmonic-analysis-harmonic-analysis-synthesis-test

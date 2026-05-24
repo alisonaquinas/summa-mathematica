@@ -2,7 +2,7 @@
 title: Fourier Series
 status: tested
 sources:
-  - harmonic-analysis-repo-derived §1
+  - harmonic-analysis-repo-derived ch.1
 kg_deps:
   def:harmonic-analysis-fourier-series: []
   thm:harmonic-analysis-fourier-series-test:
@@ -16,103 +16,96 @@ exports:
 
 ## Question
 
-How should a learner use fourier series without treating it as a memorized
-formula list?
+What must a learner know to use fourier series as harmonic analysis rather
+than as a memorized label?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says formulas are enough. Another says theorem names can be used
+without stating hypotheses. A third says convergence modes, endpoint cases, and
+normalizations can be repaired after the computation.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Harmonic-analysis methods work only when the domain, normalization, function
+space, and theorem output are explicit.
 
 ## Main Answer
 
-> [!def] Harmonic Analysis Fourier Series {#def:harmonic-analysis-fourier-series}
-> In this chapter, harmonic analysis fourier series means the structured object or method used to handle Fourier coefficients on `T`, trigonometric orthogonality, partial sums, Dirichlet kernel.
+> [!def] Fourier Series {#def:harmonic-analysis-fourier-series}
+> On T = R/(2 pi Z), the Fourier coefficient of f in L1(T) is `hat f(n) = (1/2pi) integral_0^{2pi} f(t)e^{-int} dt`. The partial sum is `S_N f(t)=sum_{|n|<=N} hat f(n)e^{int}`. In L2 this is orthogonal projection onto trigonometric modes; in L1 it is convolution with the Dirichlet kernel.
 
-> [!thm] Harmonic Analysis Fourier Series Test {#thm:harmonic-analysis-fourier-series-test}
-> A solution for fourier series is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Fourier Series Working Test {#thm:harmonic-analysis-fourier-series-test}
+> The exponentials `e^{int}` are orthonormal in L2(T). If f is in L2(T), then `S_N f` converges to f in L2 and Parseval holds. If f is continuous, Fejer means converge uniformly to f. At a jump with one-sided limits, Fejer means converge to the midpoint, while ordinary partial sums may show Gibbs overshoot.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Orthogonality comes from integrating `e^{i(n-m)t}` over one period. Completeness gives L2 convergence and Parseval. Fejer kernels are positive approximate identities: mass one, bounded L1 norm, and tail mass tending to zero. The Dirichlet kernel is oscillatory and its L1 norm grows, explaining partial-sum instability.
 
-The load-bearing ideas are:
+Source alignment: Murphy 2.1-2.4; Pereyra-Ward 1, 3-5; Katznelson I-II.
 
-- Fourier coefficients on `T`
-- trigonometric orthogonality
-- partial sums
-- Dirichlet kernel
-- pointwise/uniform/`L^2`/`L^p` convergence
-- Fejer/Cesaro
-- Poisson/Abel summability
+Load-bearing ideas:
+
+- Fourier coefficients on T
+- orthogonality of exponentials
+- partial sums and Dirichlet kernels
+- Fejer/Cesaro and Poisson/Abel summability
+- pointwise, uniform, L2, and Lp convergence
 - Gibbs phenomenon
-
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
-
-The recommended specification for this chapter is: Fourier coefficients on `T`, trigonometric orthogonality, partial sums, Dirichlet kernel, pointwise/uniform/`L^2`/`L^p` convergence, Fejer/Cesaro and Poisson/Abel summability, and Gibbs phenomenon..
-The material standard is: States definitions and hypotheses precisely; proves or sketches orthogonality and coefficient formulas; distinguishes convergence modes; includes worked examples with smooth, discontinuous, and `L^2` data; exercises require kernel estimates and convergence classification..
-
-> [!example] Routine construction {#ex:01-fourier-series-routine}
-> **Problem.** Build a small example involving Fourier coefficients on `T`.
->
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
->
-> **Steps.**
->
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
-
-> [!example] Diagnostic check {#ex:01-fourier-series-diagnostic}
-> **Problem.** Explain how a solution can fail when handling trigonometric orthogonality.
->
-> **Setup.** Track the hypothesis or invariant before computing.
->
-> **Steps.**
->
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. State the domain and normalization.
+2. State the function space and hypotheses.
+3. Choose the representation or operator theorem.
+4. Perform the computation or estimate.
+5. Verify the output in the original variables.
+
+## Worked Examples
+
+> [!example] Find the nonzero Fourier coefficients of `cos(2t)+3 sin(t)`. {#ex:01-fourier-series-coefficients}
+> **Problem.** Find the nonzero Fourier coefficients of `cos(2t)+3 sin(t)`.
+>
+> **Setup.** Rewrite with exponentials.
+>
+> **Steps.**
+> 1. Use `cos(2t)=(e^{2it}+e^{-2it})/2`.
+> 2. Use `sin(t)=(e^{it}-e^{-it})/(2i)`.
+> 3. Read coefficients of each mode.
+>
+> **Answer.** `hat f(2)=hat f(-2)=1/2`, `hat f(1)=-3i/2`, `hat f(-1)=3i/2`, others zero.
+>
+> **Check.** Recombining gives the original trigonometric polynomial.
+
+> [!example] A periodic step has left limit 0 and right limit 2 at t=0. What do Fejer means approach there? {#ex:01-fourier-series-fejer}
+> **Problem.** A periodic step has left limit 0 and right limit 2 at t=0. What do Fejer means approach there?
+>
+> **Setup.** Use Fejer summability, not ordinary partial sums.
+>
+> **Steps.**
+> 1. Identify the one-sided limits.
+> 2. Average them.
+> 3. Separate this claim from Gibbs behavior of partial sums.
+>
+> **Answer.** The limit is `(0+2)/2=1`.
+>
+> **Check.** The theorem used is Cesaro/Fejer convergence at a jump.
+
+## Practice Prompts
+
+- Compute the Fourier coefficients of `2+4 cos t - sin(3t)`.
+- Why does L2 convergence not imply convergence at a named point?
+- Derive orthogonality of `e^{int}` and `e^{imt}`.
+- For continuous periodic f, choose a stable uniform approximation method.
+- A solution says Gibbs disappears because coefficients tend to zero. Find the error.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is to use a keyword before verifying the space where the
+keyword is legal. Repair it by writing:
+`domain + normalization + function class + theorem output + endpoint behavior`.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: formulas are part of the method, but hypotheses decide
+whether they describe functions, L2 limits, distributions, or operators. To the
+second: theorem names carry side conditions. To the third: endpoints and
+normalizations change the answer, so they must be fixed before computing.

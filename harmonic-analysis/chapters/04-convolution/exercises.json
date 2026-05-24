@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:04-convolution-routine",
       "difficulty": "routine",
-      "originality_signature": "04-convolution-routine-signature",
+      "prompt": "When is `f*g` bounded if f is in L1?",
+      "originality_signature": "04-convolution-routine-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:04-convolution-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:04-convolution-conceptual",
       "difficulty": "medium",
-      "originality_signature": "04-convolution-conceptual-signature",
+      "prompt": "Why does convolution with a smooth compact kernel smooth f?",
+      "originality_signature": "04-convolution-conceptual-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:04-convolution-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:04-convolution-derivation",
       "difficulty": "medium",
-      "originality_signature": "04-convolution-derivation-signature",
+      "prompt": "Derive `hat(f*g)=hat f hat g`.",
+      "originality_signature": "04-convolution-derivation-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:04-convolution-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:04-convolution-synthesis",
       "difficulty": "medium",
-      "originality_signature": "04-convolution-synthesis-signature",
+      "prompt": "Solve `u-lambda u''=f` formally by convolution.",
+      "originality_signature": "04-convolution-synthesis-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:04-convolution-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:04-convolution-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "04-convolution-error-diagnosis-signature",
+      "prompt": "A solution claims convolution preserves support size. Correct it.",
+      "originality_signature": "04-convolution-error-diagnosis-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:04-convolution-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:04-convolution-routine",
       "exercise_anchor": "exr:04-convolution-routine",
-      "solution": "For convolution, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "If g is in L infinity, then `||f*g||_infinity<=||f||_1||g||_infinity`."
     },
     {
       "anchor": "sol:04-convolution-conceptual",
       "exercise_anchor": "exr:04-convolution-conceptual",
-      "solution": "For convolution, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Derivatives move to the kernel: `partial^alpha(K*f)=(partial^alpha K)*f`."
     },
     {
       "anchor": "sol:04-convolution-derivation",
       "exercise_anchor": "exr:04-convolution-derivation",
-      "solution": "For convolution, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Insert the integral, use Fubini, set u=x-y, and separate the two Fourier integrals."
     },
     {
       "anchor": "sol:04-convolution-synthesis",
       "exercise_anchor": "exr:04-convolution-synthesis",
-      "solution": "For convolution, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Fourier transform gives `hat u=hat f/(1+4 pi^2 lambda xi^2)`. The inverse multiplier is a kernel G, so `u=G*f`."
     },
     {
       "anchor": "sol:04-convolution-error-diagnosis",
       "exercise_anchor": "exr:04-convolution-error-diagnosis",
-      "solution": "For convolution, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Support usually expands: `supp(f*g)` is contained in `supp f + supp g`, as [0,1]*[0,1] shows."
     }
   ]
 }

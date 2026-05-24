@@ -2,7 +2,7 @@
 title: Distributions
 status: tested
 sources:
-  - harmonic-analysis-repo-derived §3
+  - harmonic-analysis-repo-derived ch.3
 kg_deps:
   def:harmonic-analysis-distributions: []
   thm:harmonic-analysis-distributions-test:
@@ -16,103 +16,97 @@ exports:
 
 ## Question
 
-How should a learner use distributions without treating it as a memorized
-formula list?
+What must a learner know to use distributions as harmonic analysis rather
+than as a memorized label?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says formulas are enough. Another says theorem names can be used
+without stating hypotheses. A third says convergence modes, endpoint cases, and
+normalizations can be repaired after the computation.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Harmonic-analysis methods work only when the domain, normalization, function
+space, and theorem output are explicit.
 
 ## Main Answer
 
-> [!def] Harmonic Analysis Distributions {#def:harmonic-analysis-distributions}
-> In this chapter, harmonic analysis distributions means the structured object or method used to handle Test functions `C_c^\infty`, Schwartz space, distributions, tempered distributions.
+> [!def] Distributions {#def:harmonic-analysis-distributions}
+> A distribution is a continuous linear functional on a test-function space, written `<T,phi>`. Compactly supported smooth tests give D'(Omega); Schwartz tests give tempered distributions S'(Rn). Operations are defined by duality, for example `<partial_j T,phi>=-<T,partial_j phi>`. Delta satisfies `<delta_a,phi>=phi(a)`.
 
-> [!thm] Harmonic Analysis Distributions Test {#thm:harmonic-analysis-distributions-test}
-> A solution for distributions is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Distributions Working Test {#thm:harmonic-analysis-distributions-test}
+> Every locally integrable function f defines a distribution by `<T_f,phi>=integral f phi`. Weak derivatives, multiplication by smooth functions, translations, and Fourier transforms of tempered distributions are defined by moving the operation to the test function with the right sign or inverse convention. The derivative of Heaviside H is delta_0.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Test functions have compact support or rapid decay, so integration by parts has no boundary term. Defining operations by adjoint action preserves linearity and continuity. For H, `<H',phi>=-integral_0^infty phi'(x) dx=phi(0)`.
 
-The load-bearing ideas are:
+Source alignment: Murphy 2.7; Pereyra-Ward 8; Katznelson VI.4.
 
-- Test functions `C_c^\infty`
+Load-bearing ideas:
+
+- test functions
 - Schwartz space
-- distributions
-- tempered distributions
-- duality pairing
-- Dirac delta
+- distributions and tempered distributions
+- delta
 - principal value
-- weak/distributional derivatives
-
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
-
-The recommended specification for this chapter is: Test functions `C_c^\infty`, Schwartz space, distributions, tempered distributions, duality pairing, Dirac delta, principal value, weak/distributional derivatives, and Fourier transform on `S'`..
-The material standard is: Uses pairing notation throughout; defines operations by duality; includes delta, Heaviside derivative, and principal value `1/x`; proves or sketches derivative and Fourier-transform identities; exercises classify objects as functions, measures, or distributions..
-
-> [!example] Routine construction {#ex:03-distributions-routine}
-> **Problem.** Build a small example involving Test functions `C_c^\infty`.
->
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
->
-> **Steps.**
->
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
-
-> [!example] Diagnostic check {#ex:03-distributions-diagnostic}
-> **Problem.** Explain how a solution can fail when handling Schwartz space.
->
-> **Setup.** Track the hypothesis or invariant before computing.
->
-> **Steps.**
->
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+- weak derivatives
+- distributional Fourier transform
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. State the domain and normalization.
+2. State the function space and hypotheses.
+3. Choose the representation or operator theorem.
+4. Perform the computation or estimate.
+5. Verify the output in the original variables.
+
+## Worked Examples
+
+> [!example] Show that `H'=delta_0` distributionally. {#ex:03-distributions-heaviside}
+> **Problem.** Show that `H'=delta_0` distributionally.
+>
+> **Setup.** Test against phi.
+>
+> **Steps.**
+> 1. Use `<H',phi>=-<H,phi'>`.
+> 2. Integrate over `(0,infty)`.
+> 3. Use compact support at infinity.
+>
+> **Answer.** `<H',phi>=phi(0)=<delta_0,phi>`.
+>
+> **Check.** The jump is recorded as delta mass.
+
+> [!example] Find the Fourier transform of delta_0. {#ex:03-distributions-delta}
+> **Problem.** Find the Fourier transform of delta_0.
+>
+> **Setup.** Use distributional duality.
+>
+> **Steps.**
+> 1. Pair `hat delta_0` with phi.
+> 2. Move the transform to phi.
+> 3. Evaluate at zero.
+>
+> **Answer.** `hat delta_0` is the constant distribution 1.
+>
+> **Check.** This is an identity in S', not an L1 computation.
+
+## Practice Prompts
+
+- Compute `<delta_a',phi>`.
+- Why is principal value `1/x` a distribution?
+- Show locally integrable f defines a distribution.
+- How do distributions justify weak derivatives of discontinuous functions?
+- A solution says H'=0 because H is classically constant off 0. Find the error.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is to use a keyword before verifying the space where the
+keyword is legal. Repair it by writing:
+`domain + normalization + function class + theorem output + endpoint behavior`.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: formulas are part of the method, but hypotheses decide
+whether they describe functions, L2 limits, distributions, or operators. To the
+second: theorem names carry side conditions. To the third: endpoints and
+normalizations change the answer, so they must be fixed before computing.

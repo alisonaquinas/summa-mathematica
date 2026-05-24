@@ -1,7 +1,10 @@
 # Source Map
 
-- Clean-room source: `harmonic-analysis-repo-derived` §3.
-- Boundary source: standard syllabus scope for distributions was checked for
-  topic coverage only.
-- Load-bearing topics: Test functions `C_c^\infty`, Schwartz space, distributions, tempered distributions, duality pairing, Dirac delta, principal value, weak/distributional derivatives.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+- Machine-readable clean-room source: `harmonic-analysis-repo-derived` ch.3.
+- Teaching spine used for this replacement: Murphy 2.7; Pereyra-Ward 8; Katznelson VI.4.
+- Local scouting PDFs checked through docs and source cache:
+  - `sources/harmonic-analysis/pdf/harmonic-analysis-course-notes.pdf`
+  - `sources/harmonic-analysis/pdf/harmonic-analysis-fourier-wavelets-pereyra-ward.pdf`
+  - `sources/harmonic-analysis/pdf/introduction-to-harmonic-analysis-katznelson.pdf`
+- Load-bearing topics: test functions, Schwartz space, distributions and tempered distributions, delta, principal value, weak derivatives, distributional Fourier transform.
+- Rights status: clean-room synthesis and boundary-check use only; no restricted prose copied.

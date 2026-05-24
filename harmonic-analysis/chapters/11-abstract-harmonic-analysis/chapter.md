@@ -2,7 +2,7 @@
 title: Abstract Harmonic Analysis
 status: tested
 sources:
-  - harmonic-analysis-repo-derived §11
+  - harmonic-analysis-repo-derived ch.11
 kg_deps:
   def:harmonic-analysis-abstract-harmonic-analysis: []
   thm:harmonic-analysis-abstract-harmonic-analysis-test:
@@ -16,103 +16,97 @@ exports:
 
 ## Question
 
-How should a learner use abstract harmonic analysis without treating it as a memorized
-formula list?
+What must a learner know to use abstract harmonic analysis as harmonic analysis rather
+than as a memorized label?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says formulas are enough. Another says theorem names can be used
+without stating hypotheses. A third says convergence modes, endpoint cases, and
+normalizations can be repaired after the computation.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Harmonic-analysis methods work only when the domain, normalization, function
+space, and theorem output are explicit.
 
 ## Main Answer
 
-> [!def] Harmonic Analysis Abstract Harmonic Analysis {#def:harmonic-analysis-abstract-harmonic-analysis}
-> In this chapter, harmonic analysis abstract harmonic analysis means the structured object or method used to handle Locally compact abelian groups, Haar measure, characters, dual group.
+> [!def] Abstract Harmonic Analysis {#def:harmonic-analysis-abstract-harmonic-analysis}
+> A locally compact abelian group G has Haar measure: a nonzero translation-invariant measure, unique up to scale. A character is a continuous homomorphism `gamma:G->T`. The dual group `G_hat` is the character group. For integrable f, `hat f(gamma)=integral_G f(x)conjugate(gamma(x)) dx` after Haar normalization.
 
-> [!thm] Harmonic Analysis Abstract Harmonic Analysis Test {#thm:harmonic-analysis-abstract-harmonic-analysis-test}
-> A solution for abstract harmonic analysis is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Abstract Harmonic Analysis Working Test {#thm:harmonic-analysis-abstract-harmonic-analysis-test}
+> Finite abelian groups, Z, T, Rn, and products fit one character framework. With compatible Haar measures, inversion and Plancherel hold in the LCA setting. Key dualities are `Z_hat=T`, `T_hat=Z`, `R_hat=R`, and finite cyclic groups dual to themselves. Banach algebra methods reinterpret convolution and lead toward Wiener Tauberian and spectral synthesis.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Characters diagonalize translations. Haar measure supplies invariant integration for orthogonality. Finite groups reduce to character tables; compact groups use discrete duals; noncompact groups require integration over the dual. Pontryagin duality identifies G with its double dual under standard hypotheses.
 
-The load-bearing ideas are:
+Source alignment: Murphy 4; Pereyra-Ward 6.9; Katznelson VII-VIII.
 
-- Locally compact abelian groups
+Load-bearing ideas:
+
+- locally compact abelian groups
 - Haar measure
 - characters
 - dual group
-- Fourier transform on finite/compact/LCA groups
-- Pontryagin dual examples
-- compact group/torus comparison
-- Banach algebra or Tauberian outlook
-
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
-
-The recommended specification for this chapter is: Locally compact abelian groups, Haar measure, characters, dual group, Fourier transform on finite/compact/LCA groups, Pontryagin dual examples, compact group/torus comparison, and Banach algebra or Tauberian outlook..
-The material standard is: States group hypotheses before theorems; gives examples such as finite cyclic group, `T`, `R`, and `Z`; defines Haar measure and characters structurally; includes transform/inversion examples on groups; exercises identify dual groups and Haar normalization..
-
-> [!example] Routine construction {#ex:11-abstract-harmonic-analysis-routine}
-> **Problem.** Build a small example involving Locally compact abelian groups.
->
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
->
-> **Steps.**
->
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
-
-> [!example] Diagnostic check {#ex:11-abstract-harmonic-analysis-diagnostic}
-> **Problem.** Explain how a solution can fail when handling Haar measure.
->
-> **Setup.** Track the hypothesis or invariant before computing.
->
-> **Steps.**
->
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+- finite, compact, and LCA transforms
+- Pontryagin duality
+- Banach algebra and Tauberian outlook
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. State the domain and normalization.
+2. State the function space and hypotheses.
+3. Choose the representation or operator theorem.
+4. Perform the computation or estimate.
+5. Verify the output in the original variables.
+
+## Worked Examples
+
+> [!example] Describe characters of C3. {#ex:11-abstract-harmonic-analysis-c3}
+> **Problem.** Describe characters of C3.
+>
+> **Setup.** Write C3 as `{0,1,2}` and `omega=e^{2pi i/3}`.
+>
+> **Steps.**
+> 1. Define `gamma_j(k)=omega^{jk}` for j=0,1,2.
+> 2. Check homomorphism.
+> 3. Use the three characters as basis.
+>
+> **Answer.** The dual has three characters and is isomorphic to C3.
+>
+> **Check.** The count matches the group order.
+
+> [!example] Compare duals of Z, T, and R. {#ex:11-abstract-harmonic-analysis-duals}
+> **Problem.** Compare duals of Z, T, and R.
+>
+> **Setup.** Use continuous characters.
+>
+> **Steps.**
+> 1. Z characters are determined by image of 1 in T.
+> 2. T characters are integer modes.
+> 3. R characters are `x->e^{2pi i x xi}`.
+>
+> **Answer.** `Z_hat=T`, `T_hat=Z`, `R_hat=R`.
+>
+> **Check.** Compact/discrete swap is the main lesson.
+
+## Practice Prompts
+
+- Define Haar measure.
+- Why state Haar normalization?
+- Show characters of Z are determined by one unit complex number.
+- Why does convolution become multiplication on an LCA group?
+- A solution treats the dual of T as T. Correct it.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is to use a keyword before verifying the space where the
+keyword is legal. Repair it by writing:
+`domain + normalization + function class + theorem output + endpoint behavior`.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: formulas are part of the method, but hypotheses decide
+whether they describe functions, L2 limits, distributions, or operators. To the
+second: theorem names carry side conditions. To the third: endpoints and
+normalizations change the answer, so they must be fixed before computing.

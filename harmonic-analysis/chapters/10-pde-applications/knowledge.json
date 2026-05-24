@@ -9,13 +9,8 @@
   "theorems": [
     {
       "id": "thm:harmonic-analysis-pde-applications-test",
-      "deps": [
-        "def:harmonic-analysis-pde-applications"
-      ]
+      "deps": []
     }
   ],
-  "exports": [
-    "def:harmonic-analysis-pde-applications",
-    "thm:harmonic-analysis-pde-applications-test"
-  ]
+  "exports": []
 }

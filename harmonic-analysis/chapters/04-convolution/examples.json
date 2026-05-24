@@ -1,26 +1,26 @@
 [
   {
-    "id": "ex:04-convolution-routine",
-    "problem": "Build a small example involving Convolution on groups/lines.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:04-convolution-indicators",
+    "problem": "Compute `(1_[0,1]*1_[0,1])(x)`.",
+    "setup": "Measure overlap of `[0,1]` and `[x-1,x]`.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Find constraints `0<=y<=1` and `0<=x-y<=1`.",
+      "Intersect intervals.",
+      "Take length."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "It is 0 outside [0,2], equals x on [0,1], and equals `2-x` on [1,2].",
+    "check": "Support expands to the sum of supports."
   },
   {
-    "id": "ex:04-convolution-diagnostic",
-    "problem": "Explain how a solution can fail when handling support behavior.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:04-convolution-approximate-identity",
+    "problem": "Explain Fejer means as convolution.",
+    "setup": "Fejer kernels have mass one, positivity, and concentration.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Write `sigma_N f=F_N*f`.",
+      "Use positivity as weighted averaging.",
+      "Use tail concentration."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "For continuous f, `F_N*f` converges uniformly to f.",
+    "check": "The proof uses kernel properties, not partial-sum convergence."
   }
 ]

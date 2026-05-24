@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:10-pde-applications-routine",
       "difficulty": "routine",
-      "originality_signature": "10-pde-applications-routine-signature",
+      "prompt": "What is the multiplier for `partial_j`?",
+      "originality_signature": "10-pde-applications-routine-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:10-pde-applications-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:10-pde-applications-conceptual",
       "difficulty": "medium",
-      "originality_signature": "10-pde-applications-conceptual-signature",
+      "prompt": "Why can Fourier methods fail on bounded rough domains?",
+      "originality_signature": "10-pde-applications-conceptual-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:10-pde-applications-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:10-pde-applications-derivation",
       "difficulty": "medium",
-      "originality_signature": "10-pde-applications-derivation-signature",
+      "prompt": "Derive the heat multiplier.",
+      "originality_signature": "10-pde-applications-derivation-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:10-pde-applications-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:10-pde-applications-synthesis",
       "difficulty": "medium",
-      "originality_signature": "10-pde-applications-synthesis-signature",
+      "prompt": "Explain the two-derivative gain for Poisson.",
+      "originality_signature": "10-pde-applications-synthesis-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:10-pde-applications-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:10-pde-applications-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "10-pde-applications-error-diagnosis-signature",
+      "prompt": "A solution inverts `-Delta` on Tn without checking mean f. Fix it.",
+      "originality_signature": "10-pde-applications-error-diagnosis-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:10-pde-applications-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:10-pde-applications-routine",
       "exercise_anchor": "exr:10-pde-applications-routine",
-      "solution": "For pde applications, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`2 pi i xi_j` on Rn under this convention."
     },
     {
       "anchor": "sol:10-pde-applications-conceptual",
       "exercise_anchor": "exr:10-pde-applications-conceptual",
-      "solution": "For pde applications, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Boundary conditions and rough geometry destroy global translation invariance."
     },
     {
       "anchor": "sol:10-pde-applications-derivation",
       "exercise_anchor": "exr:10-pde-applications-derivation",
-      "solution": "For pde applications, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Transform `u_t=Delta u` to `partial_t hat u=-4pi^2|xi|^2hat u` and solve the ODE."
     },
     {
       "anchor": "sol:10-pde-applications-synthesis",
       "exercise_anchor": "exr:10-pde-applications-synthesis",
-      "solution": "For pde applications, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The multiplier `|xi|^{-2}` divides by two powers of frequency when low frequencies are controlled."
     },
     {
       "anchor": "sol:10-pde-applications-error-diagnosis",
       "exercise_anchor": "exr:10-pde-applications-error-diagnosis",
-      "solution": "For pde applications, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Need `hat f(0)=0`; then choose a normalization such as `hat u(0)=0`."
     }
   ]
 }

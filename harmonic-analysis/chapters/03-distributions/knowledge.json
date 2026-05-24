@@ -9,13 +9,8 @@
   "theorems": [
     {
       "id": "thm:harmonic-analysis-distributions-test",
-      "deps": [
-        "def:harmonic-analysis-distributions"
-      ]
+      "deps": []
     }
   ],
-  "exports": [
-    "def:harmonic-analysis-distributions",
-    "thm:harmonic-analysis-distributions-test"
-  ]
+  "exports": []
 }

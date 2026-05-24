@@ -2,7 +2,7 @@
 title: Maximal Functions
 status: tested
 sources:
-  - harmonic-analysis-repo-derived §6
+  - harmonic-analysis-repo-derived ch.6
 kg_deps:
   def:harmonic-analysis-maximal-functions: []
   thm:harmonic-analysis-maximal-functions-test:
@@ -16,102 +16,96 @@ exports:
 
 ## Question
 
-How should a learner use maximal functions without treating it as a memorized
-formula list?
+What must a learner know to use maximal functions as harmonic analysis rather
+than as a memorized label?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says formulas are enough. Another says theorem names can be used
+without stating hypotheses. A third says convergence modes, endpoint cases, and
+normalizations can be repaired after the computation.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Harmonic-analysis methods work only when the domain, normalization, function
+space, and theorem output are explicit.
 
 ## Main Answer
 
-> [!def] Harmonic Analysis Maximal Functions {#def:harmonic-analysis-maximal-functions}
-> In this chapter, harmonic analysis maximal functions means the structured object or method used to handle Hardy-Littlewood maximal operator, centered/uncentered versions, covering lemmas, weak `(1.
+> [!def] Maximal Functions {#def:harmonic-analysis-maximal-functions}
+> The uncentered Hardy-Littlewood maximal function is `Mf(x)=sup_{B contains x} (1/|B|) integral_B |f(y)| dy`. The centered version uses balls centered at x. They are comparable up to dimensional constants.
 
-> [!thm] Harmonic Analysis Maximal Functions Test {#thm:harmonic-analysis-maximal-functions-test}
-> A solution for maximal functions is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Maximal Functions Working Test {#thm:harmonic-analysis-maximal-functions-test}
+> For f in L1(Rn), `measure{x: Mf(x)>lambda} <= C_n ||f||_1/lambda`. For `1<p<=infinity`, M is bounded on Lp. These estimates imply the Lebesgue differentiation theorem for locally integrable functions.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Choose balls where averages exceed lambda and use a Vitali covering lemma to select disjoint representatives whose dilates cover the bad set. The average condition bounds volume by `||f||_1/lambda`. Interpolation with L infinity gives strong Lp. Differentiation follows by approximation plus maximal control.
 
-The load-bearing ideas are:
+Source alignment: Murphy 6.3; Katznelson III.2.
+
+Load-bearing ideas:
 
 - Hardy-Littlewood maximal operator
-- centered/uncentered versions
+- centered and uncentered averages
 - covering lemmas
-- weak `(1
-- 1)` estimate
-- strong `L^p` for `p > 1`
-- differentiation theorem connection
-
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
-
-The recommended specification for this chapter is: Hardy-Littlewood maximal operator, centered/uncentered versions, covering lemmas, weak `(1,1)` estimate, strong `L^p` for `p > 1`, and differentiation theorem connection..
-The material standard is: Defines maximal operators and measure assumptions; proves or sketches weak `(1,1)` using covering; derives strong `L^p` by interpolation or distribution functions; includes endpoint-failure examples; exercises estimate level sets..
-
-> [!example] Routine construction {#ex:06-maximal-functions-routine}
-> **Problem.** Build a small example involving Hardy-Littlewood maximal operator.
->
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
->
-> **Steps.**
->
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
-
-> [!example] Diagnostic check {#ex:06-maximal-functions-diagnostic}
-> **Problem.** Explain how a solution can fail when handling centered/uncentered versions.
->
-> **Setup.** Track the hypothesis or invariant before computing.
->
-> **Steps.**
->
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+- weak type (1,1)
+- strong Lp bounds
+- Lebesgue differentiation theorem
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. State the domain and normalization.
+2. State the function space and hypotheses.
+3. Choose the representation or operator theorem.
+4. Perform the computation or estimate.
+5. Verify the output in the original variables.
+
+## Worked Examples
+
+> [!example] Estimate `M 1_[0,1](x)` for large x>1. {#ex:06-maximal-functions-indicator}
+> **Problem.** Estimate `M 1_[0,1](x)` for large x>1.
+>
+> **Setup.** Intervals must reach [0,1].
+>
+> **Steps.**
+> 1. Captured mass is at most 1.
+> 2. Useful interval length is comparable to x.
+> 3. Take supremum over such intervals.
+>
+> **Answer.** It decays like a constant times `1/x`.
+>
+> **Check.** M of a compactly supported function need not be compactly supported.
+
+> [!example] If `||f||_1=3`, bound `{Mf>10}`. {#ex:06-maximal-functions-weak}
+> **Problem.** If `||f||_1=3`, bound `{Mf>10}`.
+>
+> **Setup.** Apply weak type (1,1).
+>
+> **Steps.**
+> 1. Set lambda=10.
+> 2. Insert the L1 norm.
+> 3. Keep the dimensional constant.
+>
+> **Answer.** `measure{Mf>10} <= 3C_n/10`.
+>
+> **Check.** This is weak endpoint control, not L1 boundedness.
+
+## Practice Prompts
+
+- Define the centered maximal function.
+- Why is weak (1,1) not L1 boundedness?
+- Outline the covering step in weak type.
+- How does M prove differentiation?
+- A solution says `Mf(x)<=|f(x)|`. Correct it.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is to use a keyword before verifying the space where the
+keyword is legal. Repair it by writing:
+`domain + normalization + function class + theorem output + endpoint behavior`.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: formulas are part of the method, but hypotheses decide
+whether they describe functions, L2 limits, distributions, or operators. To the
+second: theorem names carry side conditions. To the third: endpoints and
+normalizations change the answer, so they must be fixed before computing.

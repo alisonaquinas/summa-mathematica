@@ -1,26 +1,26 @@
 [
   {
-    "id": "ex:12-harmonic-analysis-synthesis-routine",
-    "problem": "Build a small example involving Integrated map across Fourier series.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:12-harmonic-analysis-synthesis-decision",
+    "problem": "A discontinuous periodic signal needs stable approximation near jumps. Which tool first?",
+    "setup": "Periodic plus discontinuous plus stable approximation.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Choose Fourier series on T.",
+      "Avoid ordinary partial sums near jumps.",
+      "Use Fejer or Poisson summability."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "Use Fejer means or Poisson means; expect midpoint values at jumps.",
+    "check": "The choice follows domain and convergence target."
   },
   {
-    "id": "ex:12-harmonic-analysis-synthesis-diagnostic",
-    "problem": "Explain how a solution can fail when handling transforms.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:12-harmonic-analysis-synthesis-integrated",
+    "problem": "A constant-coefficient PDE has rough L2 data. What is a minimal harmonic plan?",
+    "setup": "Translation invariance and L2 data suggest transform plus Plancherel.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Transform to a multiplier or ODE.",
+      "Use Plancherel for energy.",
+      "Use Sobolev or multiplier estimates for regularity."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "Fourier transform, L2/Plancherel, then Sobolev estimates as needed.",
+    "check": "The plan does not overclaim pointwise smoothness."
   }
 ]

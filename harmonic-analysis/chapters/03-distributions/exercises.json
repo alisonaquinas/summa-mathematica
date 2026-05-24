@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:03-distributions-routine",
       "difficulty": "routine",
-      "originality_signature": "03-distributions-routine-signature",
+      "prompt": "Compute `<delta_a',phi>`.",
+      "originality_signature": "03-distributions-routine-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:03-distributions-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:03-distributions-conceptual",
       "difficulty": "medium",
-      "originality_signature": "03-distributions-conceptual-signature",
+      "prompt": "Why is principal value `1/x` a distribution?",
+      "originality_signature": "03-distributions-conceptual-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:03-distributions-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:03-distributions-derivation",
       "difficulty": "medium",
-      "originality_signature": "03-distributions-derivation-signature",
+      "prompt": "Show locally integrable f defines a distribution.",
+      "originality_signature": "03-distributions-derivation-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:03-distributions-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:03-distributions-synthesis",
       "difficulty": "medium",
-      "originality_signature": "03-distributions-synthesis-signature",
+      "prompt": "How do distributions justify weak derivatives of discontinuous functions?",
+      "originality_signature": "03-distributions-synthesis-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:03-distributions-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:03-distributions-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "03-distributions-error-diagnosis-signature",
+      "prompt": "A solution says H'=0 because H is classically constant off 0. Find the error.",
+      "originality_signature": "03-distributions-error-diagnosis-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:03-distributions-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:03-distributions-routine",
       "exercise_anchor": "exr:03-distributions-routine",
-      "solution": "For distributions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "It is `-phi'(a)` by the derivative definition."
     },
     {
       "anchor": "sol:03-distributions-conceptual",
       "exercise_anchor": "exr:03-distributions-conceptual",
-      "solution": "For distributions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Symmetric cancellation may converge although absolute integration diverges near zero. The object is defined by action on tests."
     },
     {
       "anchor": "sol:03-distributions-derivation",
       "exercise_anchor": "exr:03-distributions-derivation",
-      "solution": "For distributions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`<T_f,phi>=integral f phi` is finite on compact support; linearity is immediate and continuity follows from local integrability."
     },
     {
       "anchor": "sol:03-distributions-synthesis",
       "exercise_anchor": "exr:03-distributions-synthesis",
-      "solution": "For distributions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Pair with tests and move derivatives onto tests. Jumps become delta terms, so singular parts are retained."
     },
     {
       "anchor": "sol:03-distributions-error-diagnosis",
       "exercise_anchor": "exr:03-distributions-error-diagnosis",
-      "solution": "For distributions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Classical differentiation misses the jump. Distributional testing produces `phi(0)`, hence delta_0."
     }
   ]
 }

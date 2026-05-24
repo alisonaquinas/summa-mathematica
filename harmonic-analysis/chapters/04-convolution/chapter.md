@@ -2,7 +2,7 @@
 title: Convolution
 status: tested
 sources:
-  - harmonic-analysis-repo-derived §4
+  - harmonic-analysis-repo-derived ch.4
 kg_deps:
   def:harmonic-analysis-convolution: []
   thm:harmonic-analysis-convolution-test:
@@ -16,103 +16,97 @@ exports:
 
 ## Question
 
-How should a learner use convolution without treating it as a memorized
-formula list?
+What must a learner know to use convolution as harmonic analysis rather
+than as a memorized label?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says formulas are enough. Another says theorem names can be used
+without stating hypotheses. A third says convergence modes, endpoint cases, and
+normalizations can be repaired after the computation.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Harmonic-analysis methods work only when the domain, normalization, function
+space, and theorem output are explicit.
 
 ## Main Answer
 
-> [!def] Harmonic Analysis Convolution {#def:harmonic-analysis-convolution}
-> In this chapter, harmonic analysis convolution means the structured object or method used to handle Convolution on groups/lines, support behavior, smoothing, approximation identities.
+> [!def] Convolution {#def:harmonic-analysis-convolution}
+> For functions on Rn, `(f*g)(x)=integral f(x-y)g(y) dy` when the integral is meaningful. On T, integrate over one period with normalized Haar measure. Convolution makes translation structure algebraic: kernels average, approximate identities recover f, and Fourier transform turns convolution into multiplication.
 
-> [!thm] Harmonic Analysis Convolution Test {#thm:harmonic-analysis-convolution-test}
-> A solution for convolution is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Convolution Working Test {#thm:harmonic-analysis-convolution-test}
+> If `1<=p,q,r<=infinity` and `1+1/r=1/p+1/q`, Young's inequality gives `||f*g||_r<=||f||_p||g||_q`. For integrable f and g, `hat(f*g)=hat f hat g`. If `K_epsilon` is an approximate identity, then `K_epsilon*f` converges to f in Lp for finite p and uniformly for suitably continuous f.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Young's inequality follows from Holder and Minkowski with interpolation. The Fourier identity follows from Fubini and a change of variables. Approximate identity convergence splits the integral into a local part controlled by continuity or Lp translation continuity and a tail controlled by kernel concentration.
 
-The load-bearing ideas are:
+Source alignment: Pereyra-Ward 4.2 and 7.5; Murphy 2.5 and 6.2; Katznelson I and VI.
 
-- Convolution on groups/lines
-- support behavior
-- smoothing
-- approximation identities
+Load-bearing ideas:
+
+- convolution on R, Rn, and T
 - Young inequality
+- support
+- smoothing
+- approximate identities
 - convolution theorem
-- convolution with distributions where legal
-- kernels as operators
-
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
-
-The recommended specification for this chapter is: Convolution on groups/lines, support behavior, smoothing, approximation identities, Young inequality, convolution theorem, convolution with distributions where legal, and kernels as operators..
-The material standard is: States integrability/support assumptions; proves basic algebraic properties and convolution theorem under valid hypotheses; shows smoothing and approximate identity examples; exercises check when convolution is defined and its target space..
-
-> [!example] Routine construction {#ex:04-convolution-routine}
-> **Problem.** Build a small example involving Convolution on groups/lines.
->
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
->
-> **Steps.**
->
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
-
-> [!example] Diagnostic check {#ex:04-convolution-diagnostic}
-> **Problem.** Explain how a solution can fail when handling support behavior.
->
-> **Setup.** Track the hypothesis or invariant before computing.
->
-> **Steps.**
->
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+- kernel operators
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. State the domain and normalization.
+2. State the function space and hypotheses.
+3. Choose the representation or operator theorem.
+4. Perform the computation or estimate.
+5. Verify the output in the original variables.
+
+## Worked Examples
+
+> [!example] Compute `(1_[0,1]*1_[0,1])(x)`. {#ex:04-convolution-indicators}
+> **Problem.** Compute `(1_[0,1]*1_[0,1])(x)`.
+>
+> **Setup.** Measure overlap of `[0,1]` and `[x-1,x]`.
+>
+> **Steps.**
+> 1. Find constraints `0<=y<=1` and `0<=x-y<=1`.
+> 2. Intersect intervals.
+> 3. Take length.
+>
+> **Answer.** It is 0 outside [0,2], equals x on [0,1], and equals `2-x` on [1,2].
+>
+> **Check.** Support expands to the sum of supports.
+
+> [!example] Explain Fejer means as convolution. {#ex:04-convolution-approximate-identity}
+> **Problem.** Explain Fejer means as convolution.
+>
+> **Setup.** Fejer kernels have mass one, positivity, and concentration.
+>
+> **Steps.**
+> 1. Write `sigma_N f=F_N*f`.
+> 2. Use positivity as weighted averaging.
+> 3. Use tail concentration.
+>
+> **Answer.** For continuous f, `F_N*f` converges uniformly to f.
+>
+> **Check.** The proof uses kernel properties, not partial-sum convergence.
+
+## Practice Prompts
+
+- When is `f*g` bounded if f is in L1?
+- Why does convolution with a smooth compact kernel smooth f?
+- Derive `hat(f*g)=hat f hat g`.
+- Solve `u-lambda u''=f` formally by convolution.
+- A solution claims convolution preserves support size. Correct it.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is to use a keyword before verifying the space where the
+keyword is legal. Repair it by writing:
+`domain + normalization + function class + theorem output + endpoint behavior`.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: formulas are part of the method, but hypotheses decide
+whether they describe functions, L2 limits, distributions, or operators. To the
+second: theorem names carry side conditions. To the third: endpoints and
+normalizations change the answer, so they must be fixed before computing.

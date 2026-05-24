@@ -1,7 +1,10 @@
 # Source Map
 
-- Clean-room source: `harmonic-analysis-repo-derived` §5.
-- Boundary source: standard syllabus scope for l2 methods was checked for
-  topic coverage only.
-- Load-bearing topics: Hilbert-space geometry, orthogonal projections, complete orthonormal systems, Parseval/Plancherel, `L^2(T)` Fourier series, `L^2(R^n)` Fourier transform, density arguments.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+- Machine-readable clean-room source: `harmonic-analysis-repo-derived` ch.5.
+- Teaching spine used for this replacement: Murphy 2 and Appendix A; Pereyra-Ward 5 and 7.6; Katznelson I.5 and VI.3.
+- Local scouting PDFs checked through docs and source cache:
+  - `sources/harmonic-analysis/pdf/harmonic-analysis-course-notes.pdf`
+  - `sources/harmonic-analysis/pdf/harmonic-analysis-fourier-wavelets-pereyra-ward.pdf`
+  - `sources/harmonic-analysis/pdf/introduction-to-harmonic-analysis-katznelson.pdf`
+- Load-bearing topics: Hilbert geometry, orthogonal projections, complete orthonormal systems, Bessel inequality, Parseval, Riesz-Fischer, Plancherel, L2 convergence versus pointwise behavior.
+- Rights status: clean-room synthesis and boundary-check use only; no restricted prose copied.

@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:07-singular-integrals-routine",
       "difficulty": "routine",
-      "originality_signature": "07-singular-integrals-routine-signature",
+      "prompt": "State a kernel size condition.",
+      "originality_signature": "07-singular-integrals-routine-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:07-singular-integrals-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:07-singular-integrals-conceptual",
       "difficulty": "medium",
-      "originality_signature": "07-singular-integrals-conceptual-signature",
+      "prompt": "Why is cancellation needed?",
+      "originality_signature": "07-singular-integrals-conceptual-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:07-singular-integrals-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:07-singular-integrals-derivation",
       "difficulty": "medium",
-      "originality_signature": "07-singular-integrals-derivation-signature",
+      "prompt": "Use Plancherel for bounded multipliers.",
+      "originality_signature": "07-singular-integrals-derivation-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:07-singular-integrals-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:07-singular-integrals-synthesis",
       "difficulty": "medium",
-      "originality_signature": "07-singular-integrals-synthesis-signature",
+      "prompt": "Which theorem fits smooth dyadic multiplier bounds?",
+      "originality_signature": "07-singular-integrals-synthesis-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:07-singular-integrals-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:07-singular-integrals-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "07-singular-integrals-error-diagnosis-signature",
+      "prompt": "Why can absolute integration of a singular kernel fail?",
+      "originality_signature": "07-singular-integrals-error-diagnosis-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:07-singular-integrals-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:07-singular-integrals-routine",
       "exercise_anchor": "exr:07-singular-integrals-routine",
-      "solution": "For singular integrals, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`|K(x,y)|<=C/|x-y|^n` for x not equal y."
     },
     {
       "anchor": "sol:07-singular-integrals-conceptual",
       "exercise_anchor": "exr:07-singular-integrals-conceptual",
-      "solution": "For singular integrals, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The size bound is not locally integrable near the diagonal; principal values need cancellation."
     },
     {
       "anchor": "sol:07-singular-integrals-derivation",
       "exercise_anchor": "exr:07-singular-integrals-derivation",
-      "solution": "For singular integrals, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`||T_m f||_2=||m hat f||_2<=||m||_infinity||f||_2`."
     },
     {
       "anchor": "sol:07-singular-integrals-synthesis",
       "exercise_anchor": "exr:07-singular-integrals-synthesis",
-      "solution": "For singular integrals, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The Mihlin multiplier theorem."
     },
     {
       "anchor": "sol:07-singular-integrals-error-diagnosis",
       "exercise_anchor": "exr:07-singular-integrals-error-diagnosis",
-      "solution": "For singular integrals, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Taking absolute values destroys cancellation and may diverge near the diagonal."
     }
   ]
 }

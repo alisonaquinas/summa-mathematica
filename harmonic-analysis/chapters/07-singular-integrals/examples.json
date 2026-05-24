@@ -1,26 +1,26 @@
 [
   {
-    "id": "ex:07-singular-integrals-routine",
-    "problem": "Build a small example involving Singular kernels.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:07-singular-integrals-riesz",
+    "problem": "Why is the Riesz transform a model singular integral?",
+    "setup": "Its multiplier is `-i xi_j/|xi|`.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Plancherel gives L2 boundedness.",
+      "Mihlin derivative bounds hold on annuli.",
+      "The kernel has principal-value cancellation."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "It is Lp bounded for `1<p<infinity`.",
+    "check": "The singularity is controlled by cancellation, not absolute integrability."
   },
   {
-    "id": "ex:07-singular-integrals-diagnostic",
-    "problem": "Explain how a solution can fail when handling principal value operators.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:07-singular-integrals-littlewood-paley",
+    "problem": "What does a Littlewood-Paley square function measure?",
+    "setup": "Use dyadic pieces `P_k f`.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Localize to frequency annuli.",
+      "Form `(sum |P_k f|^2)^{1/2}`.",
+      "Compare its Lp norm with `||f||_p`."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "It measures energy by frequency scale.",
+    "check": "This is scale analysis, not pointwise Fourier summation."
   }
 ]

@@ -2,24 +2,29 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on distributions.
+Teach distributions with source-aligned harmonic-analysis content.
+
+## Source Spine
+
+Murphy 2.7; Pereyra-Ward 8; Katznelson VI.4.
 
 ## Sequence
 
-- Test functions `C_c^\infty`
+- test functions
 - Schwartz space
-- distributions
-- tempered distributions
-- duality pairing
-- Dirac delta
+- distributions and tempered distributions
+- delta
 - principal value
-- weak/distributional derivatives
-- worked routine example
+- weak derivatives
+- distributional Fourier transform
+- theorem statement and proof sketch
+- worked computation
 - diagnostic example
-- practice with verification
+- routine, conceptual, derivation, synthesis, and error-diagnosis practice
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- Learner states definitions with hypotheses.
+- Learner computes one representative example.
+- Learner names the convergence, norm, or operator theorem used.
+- Learner rejects near-misses by naming the failed condition.

@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:06-maximal-functions-routine",
       "difficulty": "routine",
-      "originality_signature": "06-maximal-functions-routine-signature",
+      "prompt": "Define the centered maximal function.",
+      "originality_signature": "06-maximal-functions-routine-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:06-maximal-functions-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:06-maximal-functions-conceptual",
       "difficulty": "medium",
-      "originality_signature": "06-maximal-functions-conceptual-signature",
+      "prompt": "Why is weak (1,1) not L1 boundedness?",
+      "originality_signature": "06-maximal-functions-conceptual-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:06-maximal-functions-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:06-maximal-functions-derivation",
       "difficulty": "medium",
-      "originality_signature": "06-maximal-functions-derivation-signature",
+      "prompt": "Outline the covering step in weak type.",
+      "originality_signature": "06-maximal-functions-derivation-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:06-maximal-functions-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:06-maximal-functions-synthesis",
       "difficulty": "medium",
-      "originality_signature": "06-maximal-functions-synthesis-signature",
+      "prompt": "How does M prove differentiation?",
+      "originality_signature": "06-maximal-functions-synthesis-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:06-maximal-functions-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:06-maximal-functions-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "06-maximal-functions-error-diagnosis-signature",
+      "prompt": "A solution says `Mf(x)<=|f(x)|`. Correct it.",
+      "originality_signature": "06-maximal-functions-error-diagnosis-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:06-maximal-functions-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:06-maximal-functions-routine",
       "exercise_anchor": "exr:06-maximal-functions-routine",
-      "solution": "For maximal functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`M_c f(x)=sup_{r>0} |B(x,r)|^{-1} integral_{B(x,r)} |f|`."
     },
     {
       "anchor": "sol:06-maximal-functions-conceptual",
       "exercise_anchor": "exr:06-maximal-functions-conceptual",
-      "solution": "For maximal functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Weak type bounds level-set measure. It does not give `||Mf||_1<=C||f||_1`."
     },
     {
       "anchor": "sol:06-maximal-functions-derivation",
       "exercise_anchor": "exr:06-maximal-functions-derivation",
-      "solution": "For maximal functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Select disjoint balls from the bad family so fixed dilates cover the bad set; their total volume is controlled by `||f||_1/lambda`."
     },
     {
       "anchor": "sol:06-maximal-functions-synthesis",
       "exercise_anchor": "exr:06-maximal-functions-synthesis",
-      "solution": "For maximal functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Approximate by continuous g; averages of g converge, and the error is controlled by M(f-g)."
     },
     {
       "anchor": "sol:06-maximal-functions-error-diagnosis",
       "exercise_anchor": "exr:06-maximal-functions-error-diagnosis",
-      "solution": "For maximal functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "M is a supremum over all balls, not a small-radius limit. Large balls can have larger averages."
     }
   ]
 }

@@ -2,7 +2,7 @@
   "slug": "harmonic-analysis",
   "title": "Harmonic Analysis",
   "version": "1.0.0",
-  "scope_statement": "Replacement-quality Harmonic Analysis book generated for S3.",
+  "scope_statement": "Replacement-quality Harmonic Analysis book revised after the 2026-05-24 teaching audit with source-aligned Fourier, distribution, convolution, L2, maximal, singular-integral, Sobolev, PDE, and abstract harmonic-analysis instruction.",
   "prerequisites": [
     "proof-and-sets"
   ],
@@ -80,5 +80,25 @@
     "tier_b_required": true,
     "aquinas_required": true
   },
-  "replacement_value": "Harmonic Analysis stands alone for its declared syllabus with clean-room prose and exercises."
+  "replacement_value": "Harmonic Analysis now teaches its declared syllabus with source-aligned definitions, theorem statements, proof sketches, worked examples, and real exercise solutions.",
+  "teaching_source_spine": [
+    {
+      "short_name": "Murphy",
+      "title": "A Course in Harmonic Analysis",
+      "local_path": "sources/harmonic-analysis/pdf/harmonic-analysis-course-notes.pdf",
+      "role": "broad modern spine"
+    },
+    {
+      "short_name": "Pereyra-Ward",
+      "title": "Harmonic Analysis: From Fourier to Wavelets",
+      "local_path": "sources/harmonic-analysis/pdf/harmonic-analysis-fourier-wavelets-pereyra-ward.pdf",
+      "role": "pedagogical Fourier-to-wavelets companion"
+    },
+    {
+      "short_name": "Katznelson",
+      "title": "An Introduction to Harmonic Analysis",
+      "local_path": "sources/harmonic-analysis/pdf/introduction-to-harmonic-analysis-katznelson.pdf",
+      "role": "rigorous classical companion"
+    }
+  ]
 }

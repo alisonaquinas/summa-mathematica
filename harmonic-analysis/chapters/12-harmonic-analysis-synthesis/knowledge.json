@@ -9,13 +9,8 @@
   "theorems": [
     {
       "id": "thm:harmonic-analysis-harmonic-analysis-synthesis-test",
-      "deps": [
-        "def:harmonic-analysis-harmonic-analysis-synthesis"
-      ]
+      "deps": []
     }
   ],
-  "exports": [
-    "def:harmonic-analysis-harmonic-analysis-synthesis",
-    "thm:harmonic-analysis-harmonic-analysis-synthesis-test"
-  ]
+  "exports": []
 }

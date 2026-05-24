@@ -1,7 +1,10 @@
 # Source Map
 
-- Clean-room source: `harmonic-analysis-repo-derived` §2.
-- Boundary source: standard syllabus scope for fourier transform was checked for
-  topic coverage only.
-- Load-bearing topics: Fourier transform conventions on `R`/`R^n`, Schwartz class, `L^1` transform, inversion, Riemann-Lebesgue lemma, Plancherel, Parseval, Poisson summation.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+- Machine-readable clean-room source: `harmonic-analysis-repo-derived` ch.2.
+- Teaching spine used for this replacement: Murphy 2.5-2.8; Pereyra-Ward 7-8; Katznelson VI.
+- Local scouting PDFs checked through docs and source cache:
+  - `sources/harmonic-analysis/pdf/harmonic-analysis-course-notes.pdf`
+  - `sources/harmonic-analysis/pdf/harmonic-analysis-fourier-wavelets-pereyra-ward.pdf`
+  - `sources/harmonic-analysis/pdf/introduction-to-harmonic-analysis-katznelson.pdf`
+- Load-bearing topics: transform convention on R and Rn, Schwartz class, L1 inversion, Plancherel on L2, Riemann-Lebesgue lemma, Poisson summation, PDE multipliers.
+- Rights status: clean-room synthesis and boundary-check use only; no restricted prose copied.

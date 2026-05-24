@@ -2,24 +2,29 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on abstract harmonic analysis.
+Teach abstract harmonic analysis with source-aligned harmonic-analysis content.
+
+## Source Spine
+
+Murphy 4; Pereyra-Ward 6.9; Katznelson VII-VIII.
 
 ## Sequence
 
-- Locally compact abelian groups
+- locally compact abelian groups
 - Haar measure
 - characters
 - dual group
-- Fourier transform on finite/compact/LCA groups
-- Pontryagin dual examples
-- compact group/torus comparison
-- Banach algebra or Tauberian outlook
-- worked routine example
+- finite, compact, and LCA transforms
+- Pontryagin duality
+- Banach algebra and Tauberian outlook
+- theorem statement and proof sketch
+- worked computation
 - diagnostic example
-- practice with verification
+- routine, conceptual, derivation, synthesis, and error-diagnosis practice
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- Learner states definitions with hypotheses.
+- Learner computes one representative example.
+- Learner names the convergence, norm, or operator theorem used.
+- Learner rejects near-misses by naming the failed condition.

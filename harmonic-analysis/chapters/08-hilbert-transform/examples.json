@@ -1,26 +1,26 @@
 [
   {
-    "id": "ex:08-hilbert-transform-routine",
-    "problem": "Build a small example involving Hilbert transform on `R`.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:08-hilbert-transform-cosine",
+    "problem": "Compute H(cos t) on T.",
+    "setup": "Use complex modes.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Write cos as `(e^{it}+e^{-it})/2`.",
+      "Apply `-i sign(n)`.",
+      "Recombine."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "`H(cos t)=sin t`.",
+    "check": "The zero mode is absent and the convention is stated."
   },
   {
-    "id": "ex:08-hilbert-transform-diagnostic",
-    "problem": "Explain how a solution can fail when handling conjugate function on `T`.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:08-hilbert-transform-interval",
+    "problem": "Compute H of `1_[a,b]` for x outside [a,b].",
+    "setup": "No singularity occurs outside the interval.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Integrate `(1/pi) integral_a^b 1/(x-t) dt`.",
+      "Use antiderivative `-log|x-t|`.",
+      "Simplify endpoints."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "`(1/pi) log |(x-a)/(x-b)|`.",
+    "check": "Log blow-up near endpoints signals the singular operator."
   }
 ]

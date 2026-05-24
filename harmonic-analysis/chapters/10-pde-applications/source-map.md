@@ -1,7 +1,10 @@
 # Source Map
 
-- Clean-room source: `harmonic-analysis-repo-derived` §10.
-- Boundary source: standard syllabus scope for pde applications was checked for
-  topic coverage only.
-- Load-bearing topics: Fourier solution methods for heat, wave, Laplace/Poisson equations, fundamental solutions, Sobolev weak formulations, multiplier estimates, Littlewood-Paley decomposition, Strichartz/restriction overview for dispersive PDE.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+- Machine-readable clean-room source: `harmonic-analysis-repo-derived` ch.10.
+- Teaching spine used for this replacement: Murphy 2.6 and 8-11, especially sharp Sobolev, restriction, Strichartz, and scattering topics.
+- Local scouting PDFs checked through docs and source cache:
+  - `sources/harmonic-analysis/pdf/harmonic-analysis-course-notes.pdf`
+  - `sources/harmonic-analysis/pdf/harmonic-analysis-fourier-wavelets-pereyra-ward.pdf`
+  - `sources/harmonic-analysis/pdf/introduction-to-harmonic-analysis-katznelson.pdf`
+- Load-bearing topics: heat, wave, Laplace, and Poisson equations, fundamental solutions, Sobolev weak formulations, Fourier multipliers, Littlewood-Paley estimates, restriction and Strichartz outlook.
+- Rights status: clean-room synthesis and boundary-check use only; no restricted prose copied.

@@ -9,13 +9,8 @@
   "theorems": [
     {
       "id": "thm:harmonic-analysis-fourier-transform-test",
-      "deps": [
-        "def:harmonic-analysis-fourier-transform"
-      ]
+      "deps": []
     }
   ],
-  "exports": [
-    "def:harmonic-analysis-fourier-transform",
-    "thm:harmonic-analysis-fourier-transform-test"
-  ]
+  "exports": []
 }

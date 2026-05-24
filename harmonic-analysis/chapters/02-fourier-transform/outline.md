@@ -2,24 +2,29 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on fourier transform.
+Teach fourier transform with source-aligned harmonic-analysis content.
+
+## Source Spine
+
+Murphy 2.5-2.8; Pereyra-Ward 7-8; Katznelson VI.
 
 ## Sequence
 
-- Fourier transform conventions on `R`/`R^n`
+- transform convention on R and Rn
 - Schwartz class
-- `L^1` transform
-- inversion
+- L1 inversion
+- Plancherel on L2
 - Riemann-Lebesgue lemma
-- Plancherel
-- Parseval
 - Poisson summation
-- worked routine example
+- PDE multipliers
+- theorem statement and proof sketch
+- worked computation
 - diagnostic example
-- practice with verification
+- routine, conceptual, derivation, synthesis, and error-diagnosis practice
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- Learner states definitions with hypotheses.
+- Learner computes one representative example.
+- Learner names the convergence, norm, or operator theorem used.
+- Learner rejects near-misses by naming the failed condition.

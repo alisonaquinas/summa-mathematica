@@ -2,7 +2,7 @@
 title: Singular Integrals
 status: tested
 sources:
-  - harmonic-analysis-repo-derived §7
+  - harmonic-analysis-repo-derived ch.7
 kg_deps:
   def:harmonic-analysis-singular-integrals: []
   thm:harmonic-analysis-singular-integrals-test:
@@ -16,102 +16,97 @@ exports:
 
 ## Question
 
-How should a learner use singular integrals without treating it as a memorized
-formula list?
+What must a learner know to use singular integrals as harmonic analysis rather
+than as a memorized label?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says formulas are enough. Another says theorem names can be used
+without stating hypotheses. A third says convergence modes, endpoint cases, and
+normalizations can be repaired after the computation.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Harmonic-analysis methods work only when the domain, normalization, function
+space, and theorem output are explicit.
 
 ## Main Answer
 
-> [!def] Harmonic Analysis Singular Integrals {#def:harmonic-analysis-singular-integrals}
-> In this chapter, harmonic analysis singular integrals means the structured object or method used to handle Singular kernels, principal value operators, Calderon-Zygmund kernel size/smoothness/cancellation, weak-type estimates.
+> [!def] Singular Integrals {#def:harmonic-analysis-singular-integrals}
+> A Calderon-Zygmund kernel is singular near the diagonal but satisfies size such as `|K(x,y)|<=C/|x-y|^n` and smoothness differences away from the diagonal. Operators are interpreted by principal values or by an L2-bounded operator agreeing with the kernel off support.
 
-> [!thm] Harmonic Analysis Singular Integrals Test {#thm:harmonic-analysis-singular-integrals-test}
-> A solution for singular integrals is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Singular Integrals Working Test {#thm:harmonic-analysis-singular-integrals-test}
+> A standard Calderon-Zygmund operator bounded on L2 extends to weak type (1,1) and bounded maps on Lp for `1<p<infinity`. Mihlin multiplier estimates are a main source: enough scale-invariant derivative bounds on m imply Lp boundedness of `inverseFT(m hat f)`.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Calderon-Zygmund decomposition splits f into bounded good part and mean-zero bad pieces. L2 handles the good part. Kernel smoothness and cancellation control the bad part away from selected cubes. Interpolation gives the full p range.
 
-The load-bearing ideas are:
+Source alignment: Murphy 6.4 and 7.1-7.4; Katznelson III-IV.
 
-- Singular kernels
+Load-bearing ideas:
+
 - principal value operators
-- Calderon-Zygmund kernel size/smoothness/cancellation
-- weak-type estimates
-- `L^p` boundedness
-- Fourier multipliers
-- Mihlin/Littlewood-Paley overview
-
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
-
-The recommended specification for this chapter is: Singular kernels, principal value operators, Calderon-Zygmund kernel size/smoothness/cancellation, weak-type estimates, `L^p` boundedness, Fourier multipliers, and Mihlin/Littlewood-Paley overview..
-The material standard is: Distinguishes ordinary convolution from singular integrals; states kernel conditions explicitly; includes proof skeleton for CZ decomposition or boundedness route; includes valid/invalid kernel examples; exercises verify cancellation, truncation, and exponent ranges..
-
-> [!example] Routine construction {#ex:07-singular-integrals-routine}
-> **Problem.** Build a small example involving Singular kernels.
->
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
->
-> **Steps.**
->
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
-
-> [!example] Diagnostic check {#ex:07-singular-integrals-diagnostic}
-> **Problem.** Explain how a solution can fail when handling principal value operators.
->
-> **Setup.** Track the hypothesis or invariant before computing.
->
-> **Steps.**
->
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+- Calderon-Zygmund kernels
+- size and smoothness conditions
+- cancellation
+- weak type and Lp boundedness
+- Mihlin multipliers
+- Littlewood-Paley square functions
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. State the domain and normalization.
+2. State the function space and hypotheses.
+3. Choose the representation or operator theorem.
+4. Perform the computation or estimate.
+5. Verify the output in the original variables.
+
+## Worked Examples
+
+> [!example] Why is the Riesz transform a model singular integral? {#ex:07-singular-integrals-riesz}
+> **Problem.** Why is the Riesz transform a model singular integral?
+>
+> **Setup.** Its multiplier is `-i xi_j/|xi|`.
+>
+> **Steps.**
+> 1. Plancherel gives L2 boundedness.
+> 2. Mihlin derivative bounds hold on annuli.
+> 3. The kernel has principal-value cancellation.
+>
+> **Answer.** It is Lp bounded for `1<p<infinity`.
+>
+> **Check.** The singularity is controlled by cancellation, not absolute integrability.
+
+> [!example] What does a Littlewood-Paley square function measure? {#ex:07-singular-integrals-littlewood-paley}
+> **Problem.** What does a Littlewood-Paley square function measure?
+>
+> **Setup.** Use dyadic pieces `P_k f`.
+>
+> **Steps.**
+> 1. Localize to frequency annuli.
+> 2. Form `(sum |P_k f|^2)^{1/2}`.
+> 3. Compare its Lp norm with `||f||_p`.
+>
+> **Answer.** It measures energy by frequency scale.
+>
+> **Check.** This is scale analysis, not pointwise Fourier summation.
+
+## Practice Prompts
+
+- State a kernel size condition.
+- Why is cancellation needed?
+- Use Plancherel for bounded multipliers.
+- Which theorem fits smooth dyadic multiplier bounds?
+- Why can absolute integration of a singular kernel fail?
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is to use a keyword before verifying the space where the
+keyword is legal. Repair it by writing:
+`domain + normalization + function class + theorem output + endpoint behavior`.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: formulas are part of the method, but hypotheses decide
+whether they describe functions, L2 limits, distributions, or operators. To the
+second: theorem names carry side conditions. To the third: endpoints and
+normalizations change the answer, so they must be fixed before computing.

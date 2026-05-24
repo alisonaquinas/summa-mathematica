@@ -9,13 +9,8 @@
   "theorems": [
     {
       "id": "thm:harmonic-analysis-singular-integrals-test",
-      "deps": [
-        "def:harmonic-analysis-singular-integrals"
-      ]
+      "deps": []
     }
   ],
-  "exports": [
-    "def:harmonic-analysis-singular-integrals",
-    "thm:harmonic-analysis-singular-integrals-test"
-  ]
+  "exports": []
 }

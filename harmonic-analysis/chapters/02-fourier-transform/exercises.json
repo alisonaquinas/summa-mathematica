@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:02-fourier-transform-routine",
       "difficulty": "routine",
-      "originality_signature": "02-fourier-transform-routine-signature",
+      "prompt": "What is the transform of `f(x-a)`?",
+      "originality_signature": "02-fourier-transform-routine-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:02-fourier-transform-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:02-fourier-transform-conceptual",
       "difficulty": "medium",
-      "originality_signature": "02-fourier-transform-conceptual-signature",
+      "prompt": "Why state L1 or L2 before inversion?",
+      "originality_signature": "02-fourier-transform-conceptual-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:02-fourier-transform-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:02-fourier-transform-derivation",
       "difficulty": "medium",
-      "originality_signature": "02-fourier-transform-derivation-signature",
+      "prompt": "Prove `hat(f')(xi)=2 pi i xi hat f(xi)` for Schwartz f.",
+      "originality_signature": "02-fourier-transform-derivation-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:02-fourier-transform-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:02-fourier-transform-synthesis",
       "difficulty": "medium",
-      "originality_signature": "02-fourier-transform-synthesis-signature",
+      "prompt": "Use the transform to solve `u_t=-u`.",
+      "originality_signature": "02-fourier-transform-synthesis-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:02-fourier-transform-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:02-fourier-transform-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "02-fourier-transform-error-diagnosis-signature",
+      "prompt": "A solution computes the transform of `f=1` using the L1 integral. Diagnose.",
+      "originality_signature": "02-fourier-transform-error-diagnosis-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:02-fourier-transform-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:02-fourier-transform-routine",
       "exercise_anchor": "exr:02-fourier-transform-routine",
-      "solution": "For fourier transform, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`e^{-2 pi i a xi}hat f(xi)`, by the change of variable y=x-a."
     },
     {
       "anchor": "sol:02-fourier-transform-conceptual",
       "exercise_anchor": "exr:02-fourier-transform-conceptual",
-      "solution": "For fourier transform, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "L1 gives an integral transform and pointwise inversion under extra hypotheses. L2 gives a unitary extension and L2 equality, not automatic pointwise integrals."
     },
     {
       "anchor": "sol:02-fourier-transform-derivation",
       "exercise_anchor": "exr:02-fourier-transform-derivation",
-      "solution": "For fourier transform, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Integrate by parts. Boundary terms vanish by rapid decay; differentiating the exponential contributes `-2 pi i xi`."
     },
     {
       "anchor": "sol:02-fourier-transform-synthesis",
       "exercise_anchor": "exr:02-fourier-transform-synthesis",
-      "solution": "For fourier transform, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`partial_t hat u=-hat u`, so `hat u=e^{-t}hat f` and `u=e^{-t}f`; no frequency mixing occurs."
     },
     {
       "anchor": "sol:02-fourier-transform-error-diagnosis",
       "exercise_anchor": "exr:02-fourier-transform-error-diagnosis",
-      "solution": "For fourier transform, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The constant function is not in L1(R). Its transform is delta_0 as a tempered distribution, not an ordinary integral."
     }
   ]
 }

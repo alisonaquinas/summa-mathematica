@@ -9,13 +9,8 @@
   "theorems": [
     {
       "id": "thm:harmonic-analysis-sobolev-spaces-test",
-      "deps": [
-        "def:harmonic-analysis-sobolev-spaces"
-      ]
+      "deps": []
     }
   ],
-  "exports": [
-    "def:harmonic-analysis-sobolev-spaces",
-    "thm:harmonic-analysis-sobolev-spaces-test"
-  ]
+  "exports": []
 }

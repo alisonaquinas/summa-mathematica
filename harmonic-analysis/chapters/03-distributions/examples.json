@@ -1,26 +1,26 @@
 [
   {
-    "id": "ex:03-distributions-routine",
-    "problem": "Build a small example involving Test functions `C_c^\\infty`.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:03-distributions-heaviside",
+    "problem": "Show that `H'=delta_0` distributionally.",
+    "setup": "Test against phi.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Use `<H',phi>=-<H,phi'>`.",
+      "Integrate over `(0,infty)`.",
+      "Use compact support at infinity."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "`<H',phi>=phi(0)=<delta_0,phi>`.",
+    "check": "The jump is recorded as delta mass."
   },
   {
-    "id": "ex:03-distributions-diagnostic",
-    "problem": "Explain how a solution can fail when handling Schwartz space.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:03-distributions-delta",
+    "problem": "Find the Fourier transform of delta_0.",
+    "setup": "Use distributional duality.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Pair `hat delta_0` with phi.",
+      "Move the transform to phi.",
+      "Evaluate at zero."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "`hat delta_0` is the constant distribution 1.",
+    "check": "This is an identity in S', not an L1 computation."
   }
 ]

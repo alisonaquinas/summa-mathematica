@@ -1,7 +1,10 @@
 # Source Map
 
-- Clean-room source: `harmonic-analysis-repo-derived` §6.
-- Boundary source: standard syllabus scope for maximal functions was checked for
-  topic coverage only.
-- Load-bearing topics: Hardy-Littlewood maximal operator, centered/uncentered versions, covering lemmas, weak `(1, 1)` estimate, strong `L^p` for `p > 1`, differentiation theorem connection.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+- Machine-readable clean-room source: `harmonic-analysis-repo-derived` ch.6.
+- Teaching spine used for this replacement: Murphy 6.3; Katznelson III.2.
+- Local scouting PDFs checked through docs and source cache:
+  - `sources/harmonic-analysis/pdf/harmonic-analysis-course-notes.pdf`
+  - `sources/harmonic-analysis/pdf/harmonic-analysis-fourier-wavelets-pereyra-ward.pdf`
+  - `sources/harmonic-analysis/pdf/introduction-to-harmonic-analysis-katznelson.pdf`
+- Load-bearing topics: Hardy-Littlewood maximal operator, centered and uncentered averages, covering lemmas, weak type (1,1), strong Lp bounds, Lebesgue differentiation theorem.
+- Rights status: clean-room synthesis and boundary-check use only; no restricted prose copied.

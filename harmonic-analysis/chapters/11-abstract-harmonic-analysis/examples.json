@@ -1,26 +1,26 @@
 [
   {
-    "id": "ex:11-abstract-harmonic-analysis-routine",
-    "problem": "Build a small example involving Locally compact abelian groups.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:11-abstract-harmonic-analysis-c3",
+    "problem": "Describe characters of C3.",
+    "setup": "Write C3 as `{0,1,2}` and `omega=e^{2pi i/3}`.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Define `gamma_j(k)=omega^{jk}` for j=0,1,2.",
+      "Check homomorphism.",
+      "Use the three characters as basis."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "The dual has three characters and is isomorphic to C3.",
+    "check": "The count matches the group order."
   },
   {
-    "id": "ex:11-abstract-harmonic-analysis-diagnostic",
-    "problem": "Explain how a solution can fail when handling Haar measure.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:11-abstract-harmonic-analysis-duals",
+    "problem": "Compare duals of Z, T, and R.",
+    "setup": "Use continuous characters.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Z characters are determined by image of 1 in T.",
+      "T characters are integer modes.",
+      "R characters are `x->e^{2pi i x xi}`."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "`Z_hat=T`, `T_hat=Z`, `R_hat=R`.",
+    "check": "Compact/discrete swap is the main lesson."
   }
 ]

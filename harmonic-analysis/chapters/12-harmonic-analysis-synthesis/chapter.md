@@ -2,7 +2,7 @@
 title: Harmonic Analysis Synthesis
 status: tested
 sources:
-  - harmonic-analysis-repo-derived §12
+  - harmonic-analysis-repo-derived ch.12
 kg_deps:
   def:harmonic-analysis-harmonic-analysis-synthesis: []
   thm:harmonic-analysis-harmonic-analysis-synthesis-test:
@@ -16,103 +16,98 @@ exports:
 
 ## Question
 
-How should a learner use harmonic analysis synthesis without treating it as a memorized
-formula list?
+What must a learner know to use harmonic analysis synthesis as harmonic analysis rather
+than as a memorized label?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says formulas are enough. Another says theorem names can be used
+without stating hypotheses. A third says convergence modes, endpoint cases, and
+normalizations can be repaired after the computation.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Harmonic-analysis methods work only when the domain, normalization, function
+space, and theorem output are explicit.
 
 ## Main Answer
 
-> [!def] Harmonic Analysis Harmonic Analysis Synthesis {#def:harmonic-analysis-harmonic-analysis-synthesis}
-> In this chapter, harmonic analysis harmonic analysis synthesis means the structured object or method used to handle Integrated map across Fourier series, transforms, distributions, convolution.
+> [!def] Harmonic Analysis Synthesis {#def:harmonic-analysis-harmonic-analysis-synthesis}
+> Synthesis means matching domain, function class, operator, and desired output to the right tool. Periodic data suggests Fourier series; Euclidean translation invariance suggests Fourier transform; singular objects need distributions; local averages use maximal functions; rough PDE estimates use Sobolev and multipliers; group symmetry suggests characters; localized transients may call for wavelets.
 
-> [!thm] Harmonic Analysis Harmonic Analysis Synthesis Test {#thm:harmonic-analysis-harmonic-analysis-synthesis-test}
-> A solution for harmonic analysis synthesis is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Harmonic Analysis Synthesis Working Test {#thm:harmonic-analysis-harmonic-analysis-synthesis-test}
+> A reliable harmonic-analysis solution has five checks: domain and normalization, function space, representation, estimate or convergence theorem, and return to the original problem. Missing any check makes the solution formally plausible but unsupported.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Earlier failures are missing checks: series without convergence mode, transforms without function space, distributions without pairing, convolution without hypotheses, Sobolev embeddings without exponents, singular integrals without cancellation, and abstract transforms without Haar normalization.
 
-The load-bearing ideas are:
+Source alignment: Full family map: Murphy, Pereyra-Ward, Katznelson, and repository cross-index boundaries.
 
-- Integrated map across Fourier series
-- transforms
+Load-bearing ideas:
+
+- method selection
+- series versus transform
 - distributions
-- convolution
-- `L^2`
-- maximal functions
-- singular integrals
-- Sobolev/PDE
-
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
-
-The recommended specification for this chapter is: Integrated map across Fourier series, transforms, distributions, convolution, `L^2`, maximal functions, singular integrals, Sobolev/PDE, abstract groups, and time-frequency/wavelet outlook..
-The material standard is: Provides non-generic synthesis problems spanning multiple chapters; includes routing rules for series versus transform versus distribution versus singular-integral versus abstract group settings; includes theorem dependency map and exercises requiring tool choice and hypothesis checks..
-
-> [!example] Routine construction {#ex:12-harmonic-analysis-synthesis-routine}
-> **Problem.** Build a small example involving Integrated map across Fourier series.
->
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
->
-> **Steps.**
->
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
-
-> [!example] Diagnostic check {#ex:12-harmonic-analysis-synthesis-diagnostic}
-> **Problem.** Explain how a solution can fail when handling transforms.
->
-> **Setup.** Track the hypothesis or invariant before computing.
->
-> **Steps.**
->
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+- convolution kernels
+- L2 and Sobolev estimates
+- maximal and singular-integral operators
+- abstract groups
+- wavelet/time-frequency handoff
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. State the domain and normalization.
+2. State the function space and hypotheses.
+3. Choose the representation or operator theorem.
+4. Perform the computation or estimate.
+5. Verify the output in the original variables.
+
+## Worked Examples
+
+> [!example] A discontinuous periodic signal needs stable approximation near jumps. Which tool first? {#ex:12-harmonic-analysis-synthesis-decision}
+> **Problem.** A discontinuous periodic signal needs stable approximation near jumps. Which tool first?
+>
+> **Setup.** Periodic plus discontinuous plus stable approximation.
+>
+> **Steps.**
+> 1. Choose Fourier series on T.
+> 2. Avoid ordinary partial sums near jumps.
+> 3. Use Fejer or Poisson summability.
+>
+> **Answer.** Use Fejer means or Poisson means; expect midpoint values at jumps.
+>
+> **Check.** The choice follows domain and convergence target.
+
+> [!example] A constant-coefficient PDE has rough L2 data. What is a minimal harmonic plan? {#ex:12-harmonic-analysis-synthesis-integrated}
+> **Problem.** A constant-coefficient PDE has rough L2 data. What is a minimal harmonic plan?
+>
+> **Setup.** Translation invariance and L2 data suggest transform plus Plancherel.
+>
+> **Steps.**
+> 1. Transform to a multiplier or ODE.
+> 2. Use Plancherel for energy.
+> 3. Use Sobolev or multiplier estimates for regularity.
+>
+> **Answer.** Fourier transform, L2/Plancherel, then Sobolev estimates as needed.
+>
+> **Check.** The plan does not overclaim pointwise smoothness.
+
+## Practice Prompts
+
+- Choose the Fourier setting for functions on Z/NZ.
+- Why is method selection mathematical?
+- Build a five-check PDE Fourier summary.
+- A problem combines Hilbert transform with an Hs norm. Which chapters matter?
+- A solution claims wavelets are better but proves only Fourier L2 convergence. Diagnose.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is to use a keyword before verifying the space where the
+keyword is legal. Repair it by writing:
+`domain + normalization + function class + theorem output + endpoint behavior`.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: formulas are part of the method, but hypotheses decide
+whether they describe functions, L2 limits, distributions, or operators. To the
+second: theorem names carry side conditions. To the third: endpoints and
+normalizations change the answer, so they must be fixed before computing.

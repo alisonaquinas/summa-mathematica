@@ -1,26 +1,26 @@
 [
   {
-    "id": "ex:01-fourier-series-routine",
-    "problem": "Build a small example involving Fourier coefficients on `T`.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:01-fourier-series-coefficients",
+    "problem": "Find the nonzero Fourier coefficients of `cos(2t)+3 sin(t)`.",
+    "setup": "Rewrite with exponentials.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Use `cos(2t)=(e^{2it}+e^{-2it})/2`.",
+      "Use `sin(t)=(e^{it}-e^{-it})/(2i)`.",
+      "Read coefficients of each mode."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "`hat f(2)=hat f(-2)=1/2`, `hat f(1)=-3i/2`, `hat f(-1)=3i/2`, others zero.",
+    "check": "Recombining gives the original trigonometric polynomial."
   },
   {
-    "id": "ex:01-fourier-series-diagnostic",
-    "problem": "Explain how a solution can fail when handling trigonometric orthogonality.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:01-fourier-series-fejer",
+    "problem": "A periodic step has left limit 0 and right limit 2 at t=0. What do Fejer means approach there?",
+    "setup": "Use Fejer summability, not ordinary partial sums.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Identify the one-sided limits.",
+      "Average them.",
+      "Separate this claim from Gibbs behavior of partial sums."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "The limit is `(0+2)/2=1`.",
+    "check": "The theorem used is Cesaro/Fejer convergence at a jump."
   }
 ]

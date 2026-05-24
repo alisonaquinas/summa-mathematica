@@ -1,26 +1,14 @@
 [
   {
-    "id": "ex:02-fourier-transform-routine",
-    "problem": "Build a small example involving Fourier transform conventions on `R`/`R^n`.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:02-fourier-transform-heat",
+    "problem": "Solve `u_t=u_xx` on R for Schwartz initial data f.",
+    "setup": "Transform in x.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Write `partial_t hat u=-4 pi^2 xi^2 hat u`.",
+      "Solve the scalar ODE.",
+      "Invert."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
-  },
-  {
-    "id": "ex:02-fourier-transform-diagnostic",
-    "problem": "Explain how a solution can fail when handling Schwartz class.",
-    "setup": "Track the hypothesis or invariant before computing.",
-    "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
-    ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "`hat u(t,xi)=e^{-4 pi^2 xi^2 t}hat f(xi)`, so `u=G_t*f`.",
+    "check": "At t=0 the multiplier is 1; for t>0 high frequencies are damped."
   }
 ]

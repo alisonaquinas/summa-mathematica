@@ -2,7 +2,7 @@
 title: Sobolev Spaces
 status: tested
 sources:
-  - harmonic-analysis-repo-derived §9
+  - harmonic-analysis-repo-derived ch.9
 kg_deps:
   def:harmonic-analysis-sobolev-spaces: []
   thm:harmonic-analysis-sobolev-spaces-test:
@@ -16,103 +16,98 @@ exports:
 
 ## Question
 
-How should a learner use sobolev spaces without treating it as a memorized
-formula list?
+What must a learner know to use sobolev spaces as harmonic analysis rather
+than as a memorized label?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says formulas are enough. Another says theorem names can be used
+without stating hypotheses. A third says convergence modes, endpoint cases, and
+normalizations can be repaired after the computation.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+Harmonic-analysis methods work only when the domain, normalization, function
+space, and theorem output are explicit.
 
 ## Main Answer
 
-> [!def] Harmonic Analysis Sobolev Spaces {#def:harmonic-analysis-sobolev-spaces}
-> In this chapter, harmonic analysis sobolev spaces means the structured object or method used to handle Weak derivatives, `W^{k, p}`, `H^s`.
+> [!def] Sobolev Spaces {#def:harmonic-analysis-sobolev-spaces}
+> `W^{k,p}(Omega)` consists of Lp functions whose weak derivatives up to order k lie in Lp. On Rn, `H^s` can be defined by `integral (1+|xi|^2)^s |hat f(xi)|^2 dxi`. Weak derivatives satisfy `integral u partial^alpha phi=(-1)^{|alpha|} integral v_alpha phi`.
 
-> [!thm] Harmonic Analysis Sobolev Spaces Test {#thm:harmonic-analysis-sobolev-spaces-test}
-> A solution for sobolev spaces is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Sobolev Spaces Working Test {#thm:harmonic-analysis-sobolev-spaces-test}
+> Sobolev embedding is hypothesis-sensitive. If `0<s<n/p` and `1/q=1/p-s/n`, then standard Sobolev theory embeds `W^{s,p}` into Lq. If `s>n/2`, Hs often has continuous representatives and algebra estimates. Trace theorems on smooth domains typically require `s>1/2` and map to boundary regularity `s-1/2`.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Fourier weights show derivatives as powers of frequency. Embeddings follow from fractional integration or Littlewood-Paley estimates. Trace estimates separate normal and tangential regularity and require enough normal smoothness to define boundary values.
 
-The load-bearing ideas are:
+Source alignment: Murphy 6.2 and 9; harmonic-analysis/PDE bridge material.
 
-- Weak derivatives
-- `W^{k
-- p}`
-- `H^s`
-- Fourier characterization of Sobolev spaces
+Load-bearing ideas:
+
+- weak derivatives
+- Wkp
+- Hs Fourier norm
 - Sobolev embedding
 - trace theorem
-- interpolation/product estimates where relevant
-
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
-
-The recommended specification for this chapter is: Weak derivatives, `W^{k,p}` and `H^s`, Fourier characterization of Sobolev spaces, Sobolev embedding, trace theorem, and interpolation/product estimates where relevant..
-The material standard is: Names domain, dimension, exponent, and order in every theorem; states embeddings with correct critical relations; includes weak derivative and Fourier-side `H^s` examples; exercises check hypotheses before embedding/trace use..
-
-> [!example] Routine construction {#ex:09-sobolev-spaces-routine}
-> **Problem.** Build a small example involving Weak derivatives.
->
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
->
-> **Steps.**
->
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
-
-> [!example] Diagnostic check {#ex:09-sobolev-spaces-diagnostic}
-> **Problem.** Explain how a solution can fail when handling `W^{k.
->
-> **Setup.** Track the hypothesis or invariant before computing.
->
-> **Steps.**
->
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+- interpolation
+- product estimates
+- domain and exponent hypotheses
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. State the domain and normalization.
+2. State the function space and hypotheses.
+3. Choose the representation or operator theorem.
+4. Perform the computation or estimate.
+5. Verify the output in the original variables.
+
+## Worked Examples
+
+> [!example] Find the target for `W^{1,2}(R^3)`. {#ex:09-sobolev-spaces-embedding}
+> **Problem.** Find the target for `W^{1,2}(R^3)`.
+>
+> **Setup.** Use `1/q=1/p-s/n`.
+>
+> **Steps.**
+> 1. Set p=2, s=1, n=3.
+> 2. Compute `1/q=1/2-1/3=1/6`.
+> 3. Read q.
+>
+> **Answer.** The target is L6.
+>
+> **Check.** Dimension is essential.
+
+> [!example] Why is a step function not H1 across its jump? {#ex:09-sobolev-spaces-jump}
+> **Problem.** Why is a step function not H1 across its jump?
+>
+> **Setup.** Its weak derivative contains delta.
+>
+> **Steps.**
+> 1. Compute distributional derivative.
+> 2. Observe delta is not L2.
+> 3. Compare with H1 definition.
+>
+> **Answer.** It fails H1 because its weak derivative is not in L2.
+>
+> **Check.** The value at the jump is irrelevant.
+
+## Practice Prompts
+
+- Define weak first derivative.
+- Why mention n and p in embeddings?
+- Show H1 controls first derivatives in L2.
+- When can an Hs trace be expected?
+- A solution says Hs is always an algebra. Correct it.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is to use a keyword before verifying the space where the
+keyword is legal. Repair it by writing:
+`domain + normalization + function class + theorem output + endpoint behavior`.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: formulas are part of the method, but hypotheses decide
+whether they describe functions, L2 limits, distributions, or operators. To the
+second: theorem names carry side conditions. To the third: endpoints and
+normalizations change the answer, so they must be fixed before computing.

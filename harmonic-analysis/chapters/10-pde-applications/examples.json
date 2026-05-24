@@ -1,26 +1,26 @@
 [
   {
-    "id": "ex:10-pde-applications-routine",
-    "problem": "Build a small example involving Fourier solution methods for heat.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:10-pde-applications-heat",
+    "problem": "Show why heat smooths high frequencies.",
+    "setup": "Transform `u_t=Delta u`.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Get `partial_t hat u=-4pi^2|xi|^2 hat u`.",
+      "Solve the ODE.",
+      "Read high-frequency damping."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "`hat u(t,xi)=e^{-4pi^2t|xi|^2}hat f(xi)`.",
+    "check": "Smoothing starts only for t>0."
   },
   {
-    "id": "ex:10-pde-applications-diagnostic",
-    "problem": "Explain how a solution can fail when handling wave.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:10-pde-applications-poisson",
+    "problem": "Solve `-Delta u=f` on Tn by coefficients.",
+    "setup": "The zero mode is not invertible.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "For k not zero, solve `4pi^2|k|^2 hat u(k)=hat f(k)`.",
+      "Require `hat f(0)=0`.",
+      "Normalize `hat u(0)=0`."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "`hat u(k)=hat f(k)/(4pi^2|k|^2)` for k not zero.",
+    "check": "The zero mode is the solvability condition."
   }
 ]

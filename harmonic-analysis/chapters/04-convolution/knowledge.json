@@ -9,13 +9,8 @@
   "theorems": [
     {
       "id": "thm:harmonic-analysis-convolution-test",
-      "deps": [
-        "def:harmonic-analysis-convolution"
-      ]
+      "deps": []
     }
   ],
-  "exports": [
-    "def:harmonic-analysis-convolution",
-    "thm:harmonic-analysis-convolution-test"
-  ]
+  "exports": []
 }

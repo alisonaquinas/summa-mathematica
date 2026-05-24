@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:12-harmonic-analysis-synthesis-routine",
       "difficulty": "routine",
-      "originality_signature": "12-harmonic-analysis-synthesis-routine-signature",
+      "prompt": "Choose the Fourier setting for functions on Z/NZ.",
+      "originality_signature": "12-harmonic-analysis-synthesis-routine-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:12-harmonic-analysis-synthesis-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:12-harmonic-analysis-synthesis-conceptual",
       "difficulty": "medium",
-      "originality_signature": "12-harmonic-analysis-synthesis-conceptual-signature",
+      "prompt": "Why is method selection mathematical?",
+      "originality_signature": "12-harmonic-analysis-synthesis-conceptual-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:12-harmonic-analysis-synthesis-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:12-harmonic-analysis-synthesis-derivation",
       "difficulty": "medium",
-      "originality_signature": "12-harmonic-analysis-synthesis-derivation-signature",
+      "prompt": "Build a five-check PDE Fourier summary.",
+      "originality_signature": "12-harmonic-analysis-synthesis-derivation-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:12-harmonic-analysis-synthesis-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:12-harmonic-analysis-synthesis-synthesis",
       "difficulty": "medium",
-      "originality_signature": "12-harmonic-analysis-synthesis-synthesis-signature",
+      "prompt": "A problem combines Hilbert transform with an Hs norm. Which chapters matter?",
+      "originality_signature": "12-harmonic-analysis-synthesis-synthesis-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:12-harmonic-analysis-synthesis-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:12-harmonic-analysis-synthesis-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "12-harmonic-analysis-synthesis-error-diagnosis-signature",
+      "prompt": "A solution claims wavelets are better but proves only Fourier L2 convergence. Diagnose.",
+      "originality_signature": "12-harmonic-analysis-synthesis-error-diagnosis-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:12-harmonic-analysis-synthesis-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:12-harmonic-analysis-synthesis-routine",
       "exercise_anchor": "exr:12-harmonic-analysis-synthesis-routine",
-      "solution": "For harmonic analysis synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use finite-group Fourier analysis, equivalently the DFT on the cyclic group."
     },
     {
       "anchor": "sol:12-harmonic-analysis-synthesis-conceptual",
       "exercise_anchor": "exr:12-harmonic-analysis-synthesis-conceptual",
-      "solution": "For harmonic analysis synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Each method has hypotheses and outputs: norm convergence, pointwise value, weak identity, or operator bound."
     },
     {
       "anchor": "sol:12-harmonic-analysis-synthesis-derivation",
       "exercise_anchor": "exr:12-harmonic-analysis-synthesis-derivation",
-      "solution": "For harmonic analysis synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "State domain, function space, convention, multiplier equation, estimate/inversion theorem, and compatibility conditions."
     },
     {
       "anchor": "sol:12-harmonic-analysis-synthesis-synthesis",
       "exercise_anchor": "exr:12-harmonic-analysis-synthesis-synthesis",
-      "solution": "For harmonic analysis synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use Hilbert-transform multipliers, singular-integral boundedness, and Sobolev frequency weights."
     },
     {
       "anchor": "sol:12-harmonic-analysis-synthesis-error-diagnosis",
       "exercise_anchor": "exr:12-harmonic-analysis-synthesis-error-diagnosis",
-      "solution": "For harmonic analysis synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The method and proof do not match; wavelet claims need time-frequency or multiresolution arguments."
     }
   ]
 }

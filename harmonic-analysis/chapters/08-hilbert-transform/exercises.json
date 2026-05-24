@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:08-hilbert-transform-routine",
       "difficulty": "routine",
-      "originality_signature": "08-hilbert-transform-routine-signature",
+      "prompt": "What is H(sin t)?",
+      "originality_signature": "08-hilbert-transform-routine-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:08-hilbert-transform-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:08-hilbert-transform-conceptual",
       "difficulty": "medium",
-      "originality_signature": "08-hilbert-transform-conceptual-signature",
+      "prompt": "Why does H kill constants on T?",
+      "originality_signature": "08-hilbert-transform-conceptual-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:08-hilbert-transform-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:08-hilbert-transform-derivation",
       "difficulty": "medium",
-      "originality_signature": "08-hilbert-transform-derivation-signature",
+      "prompt": "Use the multiplier to prove L2 boundedness.",
+      "originality_signature": "08-hilbert-transform-derivation-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:08-hilbert-transform-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:08-hilbert-transform-synthesis",
       "difficulty": "medium",
-      "originality_signature": "08-hilbert-transform-synthesis-signature",
+      "prompt": "Why is H both a multiplier and a singular integral?",
+      "originality_signature": "08-hilbert-transform-synthesis-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:08-hilbert-transform-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:08-hilbert-transform-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "08-hilbert-transform-error-diagnosis-signature",
+      "prompt": "A solution says H is undefined on support of f. Correct it.",
+      "originality_signature": "08-hilbert-transform-error-diagnosis-harmonic-analysis-teaching-replacement",
       "solution_anchor": "sol:08-hilbert-transform-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:08-hilbert-transform-routine",
       "exercise_anchor": "exr:08-hilbert-transform-routine",
-      "solution": "For hilbert transform, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "`-cos t` under the stated circle convention."
     },
     {
       "anchor": "sol:08-hilbert-transform-conceptual",
       "exercise_anchor": "exr:08-hilbert-transform-conceptual",
-      "solution": "For hilbert transform, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The constant is the n=0 mode, and the multiplier is zero there."
     },
     {
       "anchor": "sol:08-hilbert-transform-derivation",
       "exercise_anchor": "exr:08-hilbert-transform-derivation",
-      "solution": "For hilbert transform, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Plancherel gives `||Hf||_2=||-i sign(xi)hat f||_2<=||f||_2`, then use density."
     },
     {
       "anchor": "sol:08-hilbert-transform-synthesis",
       "exercise_anchor": "exr:08-hilbert-transform-synthesis",
-      "solution": "For hilbert transform, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The multiplier `-i sign(xi)` has inverse transform the principal-value kernel `1/(pi x)`."
     },
     {
       "anchor": "sol:08-hilbert-transform-error-diagnosis",
       "exercise_anchor": "exr:08-hilbert-transform-error-diagnosis",
-      "solution": "For hilbert transform, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The ordinary integral may diverge, but the principal value can exist by symmetric cancellation."
     }
   ]
 }

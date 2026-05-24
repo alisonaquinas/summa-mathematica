@@ -195,13 +195,25 @@ topics:
   - 09-modules#ex:tensor-z-two-z-three
 - id: topic-fields
   source: abstract-algebra-repo-derived
-  source_note: Repo-derived source records the teaching intent for Fields.
+  source_note: Repo-derived source remains the repository-owned source role. Real-source verification maps field definitions, fields versus domains, characteristic and prime fields, fields of fractions, polynomial quotients by irreducibles, extension entry points, and finite fields to Judson Ch. 16, Ch. 18, Ch. 21, and Ch. 22; Dummit-Foote Part II Ch. 7 and Part IV Ch. 13; and Pinter Ch. 21 and Ch. 23-27. The chapter now includes original field/domain, fraction-field, quotient-field, finite-field, proof, synthesis, and error-diagnosis exercises with complete solutions.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
+  - 10-fields#def:field
+  - 10-fields#def:characteristic-prime-field
+  - 10-fields#prop:field-characteristic-prime
+  - 10-fields#def:field-of-fractions
+  - 10-fields#thm:field-of-fractions-construction
+  - 10-fields#thm:irreducible-quotient-field
+  - 10-fields#def:finite-field
+  - 10-fields#prop:finite-field-size-construction
   - 10-fields#def:abstract-algebra-fields
   - 10-fields#thm:abstract-algebra-fields-test
+  - 10-fields#ex:field-domain-classification
+  - 10-fields#ex:fraction-field-f3t
+  - 10-fields#ex:f2-quadratic-field
+  - 10-fields#ex:reducible-quotient-failure
 - id: topic-field-extensions
   source: abstract-algebra-repo-derived
   source_note: Repo-derived source records the teaching intent for Field Extensions.

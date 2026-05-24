@@ -1,14 +1,50 @@
 [
   {
-    "id": "ex:fields-check",
-    "problem": "Check a constructed fields response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:field-domain-classification",
+    "problem": "Decide which of\n$\\mathbb{Z}/9\\mathbb{Z}$, $\\mathbb{Z}/11\\mathbb{Z}$, and\n$\\mathbb{Q}[x]/(x^2)$ are fields.",
+    "setup": "A field has no zero divisors and every nonzero element must be a\nunit.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "In $\\mathbb{Z}/9\\mathbb{Z}$, the nonzero classes $3$ and $6$ multiply to $0$.",
+      "In $\\mathbb{Z}/11\\mathbb{Z}$, every nonzero class has an inverse because $11$ is prime.",
+      "In $\\mathbb{Q}[x]/(x^2)$, the class $\\alpha=x+(x^2)$ is nonzero but $\\alpha^2=0$."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "Only $\\mathbb{Z}/11\\mathbb{Z}$ is a field.",
+    "check": "The failures are structural: zero divisors prevent inverses for\nall nonzero elements."
+  },
+  {
+    "id": "ex:fraction-field-f3t",
+    "problem": "Describe the fraction field of $\\mathbb{F}_3[t]$ and invert\n$t+1$ in it.",
+    "setup": "$\\mathbb{F}_3[t]$ is an integral domain, so its fractions form\n$\\mathbb{F}_3(t)$.",
+    "steps": [
+      "Elements look like $a(t)/b(t)$ with $b(t)\\ne 0$.",
+      "The embedded polynomial $t+1$ is $(t+1)/1$.",
+      "Its inverse is $1/(t+1)$."
+    ],
+    "answer": "$\\operatorname{Frac}(\\mathbb{F}_3[t])=\\mathbb{F}_3(t)$, and\n$(t+1)^{-1}=1/(t+1)$.",
+    "check": "$(t+1)\\cdot 1/(t+1)=1$ in the fraction field."
+  },
+  {
+    "id": "ex:f2-quadratic-field",
+    "problem": "Construct a field with four elements from\n$\\mathbb{F}_2[x]/(x^2+x+1)$.",
+    "setup": "The polynomial $x^2+x+1$ has no root in $\\mathbb{F}_2$, so this\nquadratic is irreducible.",
+    "steps": [
+      "Let $\\alpha=x+(x^2+x+1)$.",
+      "The relation $x^2+x+1=0$ becomes $\\alpha^2=\\alpha+1$.",
+      "Every class has a unique representative $a+b\\alpha$ with $a,b\\in\\mathbb{F}_2$."
+    ],
+    "answer": "The four elements are $0,1,\\alpha,\\alpha+1$. The nonzero\nelements have inverses: $\\alpha^{-1}=\\alpha+1$ and\n$(\\alpha+1)^{-1}=\\alpha$.",
+    "check": "$\\alpha(\\alpha+1)=\\alpha^2+\\alpha=(\\alpha+1)+\\alpha=1$."
+  },
+  {
+    "id": "ex:reducible-quotient-failure",
+    "problem": "Decide whether $\\mathbb{Q}[x]/(x^2-1)$ is a field.",
+    "setup": "The polynomial $x^2-1=(x-1)(x+1)$ is reducible in\n$\\mathbb{Q}[x]$.",
+    "steps": [
+      "Let $\\beta=x+(x^2-1)$.",
+      "Then $(\\beta-1)(\\beta+1)=\\beta^2-1=0$ in the quotient.",
+      "Neither $\\beta-1$ nor $\\beta+1$ is the zero class."
+    ],
+    "answer": "The quotient is not a field.",
+    "check": "A field cannot contain two nonzero elements whose product is\nzero."
   }
 ]

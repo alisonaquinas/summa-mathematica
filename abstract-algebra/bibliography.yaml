@@ -9,7 +9,7 @@ judson-aata:
   source_role: boundary-check
   rights_class: restricted-reference
   access_date: '2026-05-22'
-  note: Open-access undergraduate abstract algebra source; source notes map Ch. 3-5 and Ch. 11 to groups, cyclic groups, permutation groups, and matrix/symmetry examples, Ch. 16-17 to rings, ideals, polynomials, integral domains, and field examples, and Ch. 20 to vector-space pacing used as a module-specialization boundary check. Classified as restricted-reference here because no normalized source text companion is present for originality checking.
+  note: Open-access undergraduate abstract algebra source; source notes map Ch. 3-5 and Ch. 11 to groups, cyclic groups, permutation groups, and matrix/symmetry examples, Ch. 16-18 to rings, ideals, polynomials, integral domains, characteristic, and fields of fractions, Ch. 21-22 to field extensions and finite fields, and Ch. 20 to vector-space pacing used as a module-specialization boundary check. Classified as restricted-reference here because no normalized source text companion is present for originality checking.
 dummit-foote-abstract-algebra:
   title: Abstract Algebra
   author: David S. Dummit and Richard M. Foote
@@ -21,7 +21,7 @@ dummit-foote-abstract-algebra:
   source_role: boundary-check
   rights_class: restricted-reference
   access_date: '2026-05-22'
-  note: Used only to verify standard group definitions, Part II ring definitions, ideals, polynomial rings, Euclidean domains, irreducibility criteria, and Part III module definitions, submodules, quotients, homomorphisms, exact sequences, tensor products, and PID-structure-theorem hypotheses.
+  note: Used only to verify standard group definitions, Part II ring definitions, ideals, fields, quotient rings, polynomial rings, Euclidean domains, irreducibility criteria, Part III module definitions, submodules, quotients, homomorphisms, exact sequences, tensor products, PID-structure-theorem hypotheses, and Part IV first field-extension constructions.
 pinter-book-of-abstract-algebra:
   title: A Book of Abstract Algebra
   author: Charles C. Pinter

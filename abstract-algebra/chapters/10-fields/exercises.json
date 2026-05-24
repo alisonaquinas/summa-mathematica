@@ -1,30 +1,110 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:fields-concept",
+      "type": "routine-field-domain-classification",
+      "anchor": "exr:classify-basic-fields",
       "difficulty": "routine",
-      "originality_signature": "fields-concept-original",
-      "solution_anchor": "sol:fields-concept"
+      "originality_signature": "classify-z8-z13-qx-x2plus1-qx-x2-fields",
+      "solution_anchor": "sol:classify-basic-fields",
+      "problem": "Decide which of Z/8Z, Z/13Z, Q[x]/(x^2+1), and Q[x]/(x^2) are fields."
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:fields-synthesis",
+      "type": "conceptual-characteristic-prime-field",
+      "anchor": "exr:characteristic-prime-field",
+      "difficulty": "routine",
+      "originality_signature": "characteristic-prime-field-q-f7-f2-quadratic-quotient",
+      "solution_anchor": "sol:characteristic-prime-field",
+      "problem": "Find the characteristic and prime field of Q, F_7, and F_2[x]/(x^2+x+1)."
+    },
+    {
+      "type": "routine-field-of-fractions",
+      "anchor": "exr:fraction-field-finite-polynomial",
+      "difficulty": "routine",
+      "originality_signature": "fraction-field-f5-t-invert-2t-plus-1",
+      "solution_anchor": "sol:fraction-field-finite-polynomial",
+      "problem": "Let D=F_5[t]. Describe Frac(D) and compute the inverse of 2t+1 in it."
+    },
+    {
+      "type": "quotient-field-computation",
+      "anchor": "exr:build-f4-quotient",
+      "difficulty": "routine",
+      "originality_signature": "f2-x2-plus-x-plus-1-nonzero-multiplication-table",
+      "solution_anchor": "sol:build-f4-quotient",
+      "problem": "In K=F_2[x]/(x^2+x+1), write the multiplication table for nonzero elements 1, alpha, alpha+1."
+    },
+    {
+      "type": "proof",
+      "anchor": "exr:finite-domain-field-proof",
       "difficulty": "medium",
-      "originality_signature": "fields-synthesis-original",
-      "solution_anchor": "sol:fields-synthesis"
+      "originality_signature": "finite-integral-domain-field-injective-multiplication-proof",
+      "solution_anchor": "sol:finite-domain-field-proof",
+      "problem": "Prove that every finite integral domain is a field."
+    },
+    {
+      "type": "quotient-field-proof",
+      "anchor": "exr:irreducible-quotient-proof",
+      "difficulty": "medium",
+      "originality_signature": "f3-x2-plus-1-field-nine-elements-root-test",
+      "solution_anchor": "sol:irreducible-quotient-proof",
+      "problem": "Prove directly that F_3[x]/(x^2+1) is a field and list its nine elements."
+    },
+    {
+      "type": "synthesis-finite-field-computation",
+      "anchor": "exr:synthesize-f9-computation",
+      "difficulty": "medium",
+      "originality_signature": "f9-u2-plus-1-compute-square-and-inverse-u-plus-1",
+      "solution_anchor": "sol:synthesize-f9-computation",
+      "problem": "In F_3[u]/(u^2+1), compute (u+1)^2 and (u+1)^(-1)."
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:quotient-field-error",
+      "difficulty": "medium",
+      "originality_signature": "diagnose-every-fx-quotient-field-error-x2-minus-1",
+      "solution_anchor": "sol:quotient-field-error",
+      "problem": "Diagnose the claim that every quotient F[x]/(f) is a field because F is a field, using Q[x]/(x^2-1)."
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:fields-concept",
-      "exercise_anchor": "exr:fields-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:classify-basic-fields",
+      "exercise_anchor": "exr:classify-basic-fields",
+      "solution": "Z/8Z is not a field because 2*4=0 with both factors nonzero. Z/13Z is a field because 13 is prime. Q[x]/(x^2+1) is a field because x^2+1 is irreducible over Q. Q[x]/(x^2) is not a field because the class of x is nonzero and nilpotent."
     },
     {
-      "anchor": "sol:fields-synthesis",
-      "exercise_anchor": "exr:fields-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:characteristic-prime-field",
+      "exercise_anchor": "exr:characteristic-prime-field",
+      "solution": "Q has characteristic 0 and prime field Q. F_7 has characteristic 7 and prime field F_7. F_2[x]/(x^2+x+1) has characteristic 2 and prime field F_2."
+    },
+    {
+      "anchor": "sol:fraction-field-finite-polynomial",
+      "exercise_anchor": "exr:fraction-field-finite-polynomial",
+      "solution": "Frac(F_5[t]) is F_5(t), the rational function field over F_5. The inverse of 2t+1 is 1/(2t+1)."
+    },
+    {
+      "anchor": "sol:build-f4-quotient",
+      "exercise_anchor": "exr:build-f4-quotient",
+      "solution": "With alpha^2=alpha+1, alpha*alpha=alpha+1, alpha(alpha+1)=1, and (alpha+1)^2=alpha. The nonzero elements form a cyclic multiplicative group of order 3."
+    },
+    {
+      "anchor": "sol:finite-domain-field-proof",
+      "exercise_anchor": "exr:finite-domain-field-proof",
+      "solution": "For nonzero a in finite domain D, multiplication by a is injective by cancellation. Since D is finite, it is surjective, so ax=1 for some x. Every nonzero element has an inverse, hence D is a field."
+    },
+    {
+      "anchor": "sol:irreducible-quotient-proof",
+      "exercise_anchor": "exr:irreducible-quotient-proof",
+      "solution": "x^2+1 has values 1, 2, 2 at 0, 1, 2 in F_3, so it has no root and is irreducible. The quotient is a field. Its elements are a+b theta with a,b in F_3, where theta is the class of x, giving 9 elements."
+    },
+    {
+      "anchor": "sol:synthesize-f9-computation",
+      "exercise_anchor": "exr:synthesize-f9-computation",
+      "solution": "Since u^2=-1=2 in F_3, (u+1)^2=u^2+2u+1=2u. Solving (u+1)(a+bu)=1 gives a-b=1 and a+b=0, so a=2 and b=1. Thus (u+1)^(-1)=u+2."
+    },
+    {
+      "anchor": "sol:quotient-field-error",
+      "exercise_anchor": "exr:quotient-field-error",
+      "solution": "The missing hypothesis is irreducibility. In Q[x], x^2-1=(x-1)(x+1). In the quotient, if beta is the class of x, then (beta-1)(beta+1)=0 with both factors nonzero, so the quotient has zero divisors and is not a field."
     }
   ]
 }

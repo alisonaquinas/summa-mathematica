@@ -2,18 +2,94 @@
   "chapter": "10-fields",
   "definitions": [
     {
+      "id": "def:field",
+      "deps": [
+        "06-rings#def:ring-with-identity",
+        "06-rings#def:commutative-ring",
+        "06-rings#def:unit-zero-divisor"
+      ]
+    },
+    {
+      "id": "def:characteristic-prime-field",
+      "deps": [
+        "def:field"
+      ]
+    },
+    {
+      "id": "def:field-of-fractions",
+      "deps": [
+        "06-rings#def:integral-domain-field"
+      ]
+    },
+    {
+      "id": "def:finite-field",
+      "deps": [
+        "def:field",
+        "def:characteristic-prime-field"
+      ]
+    },
+    {
       "id": "def:abstract-algebra-fields",
-      "term": "Fields"
+      "deps": [
+        "def:field",
+        "def:field-of-fractions",
+        "thm:irreducible-quotient-field",
+        "def:finite-field"
+      ]
     }
   ],
   "theorems": [
     {
+      "id": "prop:field-characteristic-prime",
+      "deps": [
+        "def:characteristic-prime-field",
+        "06-rings#def:integral-domain-field"
+      ]
+    },
+    {
+      "id": "thm:field-of-fractions-construction",
+      "deps": [
+        "def:field-of-fractions"
+      ]
+    },
+    {
+      "id": "thm:irreducible-quotient-field",
+      "deps": [
+        "08-polynomial-rings#def:irreducible-polynomial",
+        "07-ideals-and-quotients#def:quotient-ring",
+        "08-polynomial-rings#thm:fx-euclidean-pid"
+      ]
+    },
+    {
+      "id": "prop:finite-field-size-construction",
+      "deps": [
+        "def:finite-field",
+        "thm:irreducible-quotient-field"
+      ]
+    },
+    {
       "id": "thm:abstract-algebra-fields-test",
-      "term": "Fields Test"
+      "deps": [
+        "prop:field-characteristic-prime",
+        "thm:field-of-fractions-construction",
+        "prop:finite-field-size-construction"
+      ]
     }
   ],
   "exports": [
+    "def:field",
+    "def:characteristic-prime-field",
+    "prop:field-characteristic-prime",
+    "def:field-of-fractions",
+    "thm:field-of-fractions-construction",
+    "thm:irreducible-quotient-field",
+    "def:finite-field",
+    "prop:finite-field-size-construction",
     "def:abstract-algebra-fields",
-    "thm:abstract-algebra-fields-test"
+    "thm:abstract-algebra-fields-test",
+    "ex:field-domain-classification",
+    "ex:fraction-field-f3t",
+    "ex:f2-quadratic-field",
+    "ex:reducible-quotient-failure"
   ]
 }

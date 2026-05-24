@@ -1,42 +1,71 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:numerical-analysis-linear-lagrange",
+      "type": "calculation",
+      "anchor": "exr:numerical-analysis-interpolation-divided-table",
       "difficulty": "routine",
-      "originality_signature": "numerical-analysis-linear-lagrange-original",
-      "solution_anchor": "sol:numerical-analysis-linear-lagrange"
+      "originality_signature": "numerical-analysis-interpolation-divided-table-original",
+      "solution_anchor": "sol:numerical-analysis-interpolation-divided-table",
+      "prompt": "Compute first divided differences for (0,1),(2,5),(3,10)."
     },
     {
       "type": "calculation",
-      "anchor": "exr:numerical-analysis-divided-table",
+      "anchor": "exr:numerical-analysis-interpolation-error-bound",
       "difficulty": "medium",
-      "originality_signature": "numerical-analysis-divided-table-original",
-      "solution_anchor": "sol:numerical-analysis-divided-table"
+      "originality_signature": "numerical-analysis-interpolation-error-bound-original",
+      "solution_anchor": "sol:numerical-analysis-interpolation-error-bound",
+      "prompt": "If the third derivative magnitude is at most 6 on [0,2], bound quadratic interpolation error at x=1.5 for nodes 0,1,2."
+    },
+    {
+      "type": "concept-check",
+      "anchor": "exr:numerical-analysis-interpolation-noisy-data",
+      "difficulty": "routine",
+      "originality_signature": "numerical-analysis-interpolation-noisy-data-original",
+      "solution_anchor": "sol:numerical-analysis-interpolation-noisy-data",
+      "prompt": "Why not force a high-degree interpolant through noisy measurements?"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:numerical-analysis-runge-warning",
+      "anchor": "exr:numerical-analysis-interpolation-basis-choice",
+      "difficulty": "medium",
+      "originality_signature": "numerical-analysis-interpolation-basis-choice-original",
+      "solution_anchor": "sol:numerical-analysis-interpolation-basis-choice",
+      "prompt": "Why prefer barycentric evaluation to monomial coefficients?"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:numerical-analysis-interpolation-spline-choice",
       "difficulty": "challenge",
-      "originality_signature": "numerical-analysis-runge-warning-original",
-      "solution_anchor": "sol:numerical-analysis-runge-warning"
+      "originality_signature": "numerical-analysis-interpolation-spline-choice-original",
+      "solution_anchor": "sol:numerical-analysis-interpolation-spline-choice",
+      "prompt": "When is a cubic spline preferable to one global polynomial?"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:numerical-analysis-linear-lagrange",
-      "exercise_anchor": "exr:numerical-analysis-linear-lagrange",
-      "solution": "The interpolant is `(3/2)x+1/2`."
+      "anchor": "sol:numerical-analysis-interpolation-divided-table",
+      "exercise_anchor": "exr:numerical-analysis-interpolation-divided-table",
+      "solution": "They are (5-1)/(2-0)=2 and (10-5)/(3-2)=5."
     },
     {
-      "anchor": "sol:numerical-analysis-divided-table",
-      "exercise_anchor": "exr:numerical-analysis-divided-table",
-      "solution": "Compute first differences over node gaps, then divide their difference by the total node span."
+      "anchor": "sol:numerical-analysis-interpolation-error-bound",
+      "exercise_anchor": "exr:numerical-analysis-interpolation-error-bound",
+      "solution": "The error bound is (6/6)*|1.5*0.5*(-0.5)| = 0.375."
     },
     {
-      "anchor": "sol:numerical-analysis-runge-warning",
-      "exercise_anchor": "exr:numerical-analysis-runge-warning",
-      "solution": "They reduce the node-product amplification that drives endpoint oscillation."
+      "anchor": "sol:numerical-analysis-interpolation-noisy-data",
+      "exercise_anchor": "exr:numerical-analysis-interpolation-noisy-data",
+      "solution": "It fits noise exactly and can amplify perturbations between nodes."
+    },
+    {
+      "anchor": "sol:numerical-analysis-interpolation-basis-choice",
+      "exercise_anchor": "exr:numerical-analysis-interpolation-basis-choice",
+      "solution": "It evaluates the same interpolant with better numerical behavior and avoids ill-conditioned coefficient conversion."
+    },
+    {
+      "anchor": "sol:numerical-analysis-interpolation-spline-choice",
+      "exercise_anchor": "exr:numerical-analysis-interpolation-spline-choice",
+      "solution": "For many smooth tabulated points where locality and endpoint behavior matter."
     }
   ]
 }

@@ -86,6 +86,26 @@ Stopping rules should combine residual, step size, iteration limit, and method-s
 > [!proof]
 > The target fixes what the computation is supposed to approximate. The method and hypotheses say when the approximation is legitimate. The error scale prevents unqualified digit claims. The final check connects the computed object back to the original problem rather than to a copied pattern.
 
+## Teaching Expansion
+
+Root-finding begins with existence evidence. Bisection needs continuity and a sign change. After `n` bisections, interval length is `(b-a)/2^n`, so an interval of length `1` needs `10` bisections to get below `1e-3`. False position keeps the same bracket but uses a secant intercept; it can stagnate, so reliable solvers use safeguards.
+
+Fixed-point iteration must be checked as a contraction, not only tried. If `g` maps an interval into itself and `|g'(x)| <= L < 1` there, then the iteration converges and the error can be estimated from successive iterates. Without this check, a rearrangement of the same equation can diverge.
+
+Newton is locally quadratic for a simple root when the derivative is nonzero and the start is close enough. It can fail from a poor start, a small derivative, or a step outside the trusted region. For a multiple root such as `(x-1)^2`, ordinary Newton converges only linearly; if the multiplicity `m` is known, `x_{n+1}=x_n - m f(x_n)/f'(x_n)` repairs the local order.
+
+Pseudocode for safeguarded Newton:
+
+```text
+start with bracket [a,b] and trial x inside it
+propose y = x - f(x) / f'(x)
+if derivative unsafe or y outside [a,b], set y = (a+b)/2
+replace the endpoint with the same sign as f(y)
+stop only when residual, step, and bracket width meet requested scales
+```
+
+Worked comparison for `x^2-2`: bisection on `[1,2]` gives midpoint `1.5` and bracket `[1,1.5]`; the next midpoint is `1.25`, so bracket `[1.25,1.5]`. Newton from `1.5` gives `1.4166667`, then about `1.4142157`. Bisection supplies a certificate; Newton supplies fast local digits.
+
 ## Common Failure Mode
 
 The common failure is to report a number or formula without the assumptions and verification evidence that make it numerically meaningful. The repair is to write the target, method, error scale, and check before interpreting the result.

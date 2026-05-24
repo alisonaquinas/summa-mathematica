@@ -1,42 +1,71 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:numerical-analysis-error-measures",
+      "type": "calculation",
+      "anchor": "exr:numerical-analysis-floating-point-arithmetic-error-measures",
       "difficulty": "routine",
-      "originality_signature": "numerical-analysis-error-measures-original",
-      "solution_anchor": "sol:numerical-analysis-error-measures"
+      "originality_signature": "numerical-analysis-floating-point-arithmetic-error-measures-original",
+      "solution_anchor": "sol:numerical-analysis-floating-point-arithmetic-error-measures",
+      "prompt": "Round 12.346 to four significant decimal digits. Report absolute and relative error."
     },
     {
       "type": "calculation",
-      "anchor": "exr:numerical-analysis-cancellation-repair",
+      "anchor": "exr:numerical-analysis-floating-point-arithmetic-cancellation-repair",
       "difficulty": "medium",
-      "originality_signature": "numerical-analysis-cancellation-repair-original",
-      "solution_anchor": "sol:numerical-analysis-cancellation-repair"
+      "originality_signature": "numerical-analysis-floating-point-arithmetic-cancellation-repair-original",
+      "solution_anchor": "sol:numerical-analysis-floating-point-arithmetic-cancellation-repair",
+      "prompt": "Explain why (1-cos h)/h^2 is fragile for small h and give a safer equivalent form."
+    },
+    {
+      "type": "calculation",
+      "anchor": "exr:numerical-analysis-floating-point-arithmetic-roundoff-truncation",
+      "difficulty": "challenge",
+      "originality_signature": "numerical-analysis-floating-point-arithmetic-roundoff-truncation-original",
+      "solution_anchor": "sol:numerical-analysis-floating-point-arithmetic-roundoff-truncation",
+      "prompt": "For error model h^2 + 1e-16/h, estimate the minimizing h."
     },
     {
       "type": "synthesis",
-      "anchor": "exr:numerical-analysis-roundoff-truncation",
-      "difficulty": "challenge",
-      "originality_signature": "numerical-analysis-roundoff-truncation-original",
-      "solution_anchor": "sol:numerical-analysis-roundoff-truncation"
+      "anchor": "exr:numerical-analysis-floating-point-arithmetic-scaled-norm",
+      "difficulty": "medium",
+      "originality_signature": "numerical-analysis-floating-point-arithmetic-scaled-norm-original",
+      "solution_anchor": "sol:numerical-analysis-floating-point-arithmetic-scaled-norm",
+      "prompt": "Why does scaling by max |x_i| help compute a norm for very large entries?"
+    },
+    {
+      "type": "concept-check",
+      "anchor": "exr:numerical-analysis-floating-point-arithmetic-rounding-mode",
+      "difficulty": "routine",
+      "originality_signature": "numerical-analysis-floating-point-arithmetic-rounding-mode-original",
+      "solution_anchor": "sol:numerical-analysis-floating-point-arithmetic-rounding-mode",
+      "prompt": "Why might directed rounding be used in verification?"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:numerical-analysis-error-measures",
-      "exercise_anchor": "exr:numerical-analysis-error-measures",
-      "solution": "Use `|x-xhat|` and `|x-xhat|/|x|`, then interpret the relative value only when the exact value is safely away from zero."
+      "anchor": "sol:numerical-analysis-floating-point-arithmetic-error-measures",
+      "exercise_anchor": "exr:numerical-analysis-floating-point-arithmetic-error-measures",
+      "solution": "Stored value is 12.35. Absolute error is 0.004. Relative error is 0.004/12.346, about 3.24e-4."
     },
     {
-      "anchor": "sol:numerical-analysis-cancellation-repair",
-      "exercise_anchor": "exr:numerical-analysis-cancellation-repair",
-      "solution": "The numerator subtracts nearly equal values; use `1-cos h=2 sin^2(h/2)` to avoid the direct cancellation."
+      "anchor": "sol:numerical-analysis-floating-point-arithmetic-cancellation-repair",
+      "exercise_anchor": "exr:numerical-analysis-floating-point-arithmetic-cancellation-repair",
+      "solution": "The numerator subtracts nearly equal numbers. Use 1-cos h = 2 sin(h/2)^2, so the quotient becomes 2(sin(h/2)/h)^2."
     },
     {
-      "anchor": "sol:numerical-analysis-roundoff-truncation",
-      "exercise_anchor": "exr:numerical-analysis-roundoff-truncation",
-      "solution": "Subtractive formulas divide small representation errors by the step size, so roundoff amplification can grow as the step shrinks."
+      "anchor": "sol:numerical-analysis-floating-point-arithmetic-roundoff-truncation",
+      "exercise_anchor": "exr:numerical-analysis-floating-point-arithmetic-roundoff-truncation",
+      "solution": "Set derivative 2h - 1e-16/h^2 to zero. Then h^3=5e-17, so h is about 3.7e-6."
+    },
+    {
+      "anchor": "sol:numerical-analysis-floating-point-arithmetic-scaled-norm",
+      "exercise_anchor": "exr:numerical-analysis-floating-point-arithmetic-scaled-norm",
+      "solution": "It avoids squaring huge numbers first. Compute ratios x_i/m, form the norm of ratios, then multiply by m."
+    },
+    {
+      "anchor": "sol:numerical-analysis-floating-point-arithmetic-rounding-mode",
+      "exercise_anchor": "exr:numerical-analysis-floating-point-arithmetic-rounding-mode",
+      "solution": "Upward and downward rounded runs can bracket a result, giving interval evidence instead of a single rounded value."
     }
   ]
 }

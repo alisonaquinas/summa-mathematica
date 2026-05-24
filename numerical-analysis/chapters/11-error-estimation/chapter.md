@@ -87,6 +87,28 @@ Observed convergence requires related refinements, not one lucky computation.
 > [!proof]
 > The target fixes what the computation is supposed to approximate. The method and hypotheses say when the approximation is legitimate. The error scale prevents unqualified digit claims. The final check connects the computed object back to the original problem rather than to a copied pattern.
 
+## Teaching Expansion
+
+Error estimation is method-specific. In root finding, a bracket gives a certified location interval; Newton needs residual plus derivative scale. In interpolation, the derivative bound and node product give an a priori bound, while node refinement gives an observed warning. In quadrature, halving `h` should reduce trapezoid error by about `4` and Simpson error by about `16` only in the smooth asymptotic range.
+
+Linear algebra uses computable residuals, but residuals become forward statements only after conditioning. For a least-squares fit, report residual norm, residual orthogonality, rank or singular-value warning, and coefficient scaling. For eigenpairs of a symmetric matrix, `||A x - mu x||` bounds nearness to some eigenvalue; for nonnormal matrices, the same residual is weaker evidence.
+
+ODE error estimates are local until propagated. Embedded pairs estimate one-step local error and control step size, but global accuracy also depends on stability and problem stiffness. A step-rejection history is evidence: frequent rejection at small `h` may indicate stiffness, discontinuity, or wrong tolerance scaling.
+
+Observed order is useful but fragile. If errors at `h`, `h/2`, `h/4` are available, estimate `p = log(E_h/E_{h/2})/log(2)`. This requires comparable error measures and an asymptotic range. Unknown exact solutions require surrogate estimates such as Richardson differences. Roundoff plateaus, nonsmooth data, and adaptive meshes can invalidate the simple ratio.
+
+Pseudocode for an error budget:
+
+```text
+list data error, truncation error, roundoff error, and solver residual
+attach each item to a computable bound or diagnostic
+amplify input and residual terms by conditioning when needed
+check observed refinement against expected order
+state which terms are estimates, bounds, or unknown risks
+```
+
+Example: a quadrature computation with estimates `0.375`, `0.34375`, and extrapolated `0.333333` has a visible truncation story. If the integrand values came from noisy sensors with noise `1e-3`, the final digits beyond that scale should not be claimed even if extrapolation looks high order.
+
 ## Common Failure Mode
 
 The common failure is to report a number or formula without the assumptions and verification evidence that make it numerically meaningful. The repair is to write the target, method, error scale, and check before interpreting the result.

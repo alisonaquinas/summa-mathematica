@@ -1,42 +1,71 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:numerical-analysis-derive-forward",
+      "type": "calculation",
+      "anchor": "exr:numerical-analysis-numerical-differentiation-forward-derivation",
       "difficulty": "routine",
-      "originality_signature": "numerical-analysis-derive-forward-original",
-      "solution_anchor": "sol:numerical-analysis-derive-forward"
+      "originality_signature": "numerical-analysis-numerical-differentiation-forward-derivation-original",
+      "solution_anchor": "sol:numerical-analysis-numerical-differentiation-forward-derivation",
+      "prompt": "Derive the leading error term for the forward difference."
     },
     {
       "type": "calculation",
-      "anchor": "exr:numerical-analysis-compare-central",
+      "anchor": "exr:numerical-analysis-numerical-differentiation-endpoint-stencil",
       "difficulty": "medium",
-      "originality_signature": "numerical-analysis-compare-central-original",
-      "solution_anchor": "sol:numerical-analysis-compare-central"
+      "originality_signature": "numerical-analysis-numerical-differentiation-endpoint-stencil-original",
+      "solution_anchor": "sol:numerical-analysis-numerical-differentiation-endpoint-stencil",
+      "prompt": "Use (-3f0+4f1-f2)/(2h) with f0=1, f1=1.1052, f2=1.2214, h=0.1."
+    },
+    {
+      "type": "concept-check",
+      "anchor": "exr:numerical-analysis-numerical-differentiation-noise-amplification",
+      "difficulty": "routine",
+      "originality_signature": "numerical-analysis-numerical-differentiation-noise-amplification-original",
+      "solution_anchor": "sol:numerical-analysis-numerical-differentiation-noise-amplification",
+      "prompt": "Why does differentiation amplify noise?"
+    },
+    {
+      "type": "calculation",
+      "anchor": "exr:numerical-analysis-numerical-differentiation-richardson",
+      "difficulty": "medium",
+      "originality_signature": "numerical-analysis-numerical-differentiation-richardson-original",
+      "solution_anchor": "sol:numerical-analysis-numerical-differentiation-richardson",
+      "prompt": "Given central estimates 1.01 at h and 1.0025 at h/2, extrapolate."
     },
     {
       "type": "synthesis",
-      "anchor": "exr:numerical-analysis-step-tradeoff",
+      "anchor": "exr:numerical-analysis-numerical-differentiation-step-scan",
       "difficulty": "challenge",
-      "originality_signature": "numerical-analysis-step-tradeoff-original",
-      "solution_anchor": "sol:numerical-analysis-step-tradeoff"
+      "originality_signature": "numerical-analysis-numerical-differentiation-step-scan-original",
+      "solution_anchor": "sol:numerical-analysis-numerical-differentiation-step-scan",
+      "prompt": "What step-scan pattern signals roundoff domination?"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:numerical-analysis-derive-forward",
-      "exercise_anchor": "exr:numerical-analysis-derive-forward",
-      "solution": "Taylor expansion gives `(f(x+h)-f(x))/h=f'(x)+h f''(x)/2+O(h^2)`."
+      "anchor": "sol:numerical-analysis-numerical-differentiation-forward-derivation",
+      "exercise_anchor": "exr:numerical-analysis-numerical-differentiation-forward-derivation",
+      "solution": "Taylor expansion gives (f(x+h)-f(x))/h = f prime(x) + h f double-prime(x)/2 + O(h^2)."
     },
     {
-      "anchor": "sol:numerical-analysis-compare-central",
-      "exercise_anchor": "exr:numerical-analysis-compare-central",
-      "solution": "Symmetry cancels the first-order truncation term."
+      "anchor": "sol:numerical-analysis-numerical-differentiation-endpoint-stencil",
+      "exercise_anchor": "exr:numerical-analysis-numerical-differentiation-endpoint-stencil",
+      "solution": "The estimate is (-3+4.4208-1.2214)/0.2 = 0.997."
     },
     {
-      "anchor": "sol:numerical-analysis-step-tradeoff",
-      "exercise_anchor": "exr:numerical-analysis-step-tradeoff",
-      "solution": "The first decreases with step size; the second grows as roundoff is divided by a small step."
+      "anchor": "sol:numerical-analysis-numerical-differentiation-noise-amplification",
+      "exercise_anchor": "exr:numerical-analysis-numerical-differentiation-noise-amplification",
+      "solution": "Noise differences are divided by h, so smaller spacing can increase derivative noise."
+    },
+    {
+      "anchor": "sol:numerical-analysis-numerical-differentiation-richardson",
+      "exercise_anchor": "exr:numerical-analysis-numerical-differentiation-richardson",
+      "solution": "(4*1.0025-1.01)/3 = 1.0."
+    },
+    {
+      "anchor": "sol:numerical-analysis-numerical-differentiation-step-scan",
+      "exercise_anchor": "exr:numerical-analysis-numerical-differentiation-step-scan",
+      "solution": "Estimates improve, flatten, then oscillate or worsen as h shrinks."
     }
   ]
 }

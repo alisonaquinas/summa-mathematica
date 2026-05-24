@@ -87,6 +87,28 @@ A small residual does not imply stable coefficients when columns are nearly depe
 > [!proof]
 > The target fixes what the computation is supposed to approximate. The method and hypotheses say when the approximation is legitimate. The error scale prevents unqualified digit claims. The final check connects the computed object back to the original problem rather than to a copied pattern.
 
+## Teaching Expansion
+
+Least squares solves `min ||A x-b||_2`. At the minimizer, the residual is orthogonal to the column space: `A^T(b-Ax)=0`. The normal equations `A^T A x=A^T b` express that condition, but forming `A^T A` squares the condition number and can turn a marginal problem into an unreliable one.
+
+QR least squares avoids that squaring. If `A=Q R` with orthonormal columns in `Q`, then `min ||A x-b||` becomes `min ||R x - Q^T b||` plus an unchanged orthogonal residual component. Solve the triangular system `R x=Q^T b`. Householder QR is the standard dense stable method; modified Gram-Schmidt is easier to teach but less robust unless reorthogonalized.
+
+SVD gives the diagnostic route. If `A=U Sigma V^T`, then small singular values reveal directions in parameter space that are poorly determined by the data. In rank-deficient or nearly rank-deficient problems, the minimum-norm solution discards or regularizes directions with tiny singular values. Scaling columns before solving can also reduce misleading coefficient sensitivity.
+
+Worked QR-sized example: fitting `y=a+b x` to `(0,1),(1,2),(2,2)` uses design rows `(1,0),(1,1),(1,2)`. The normal equations are `3a+3b=5` and `3a+5b=6`, so `b=0.5`, `a=7/6`, and residuals are `-1/6, 1/3, -1/6`. Their sum and weighted sum by `x` are zero, confirming residual orthogonality.
+
+Pseudocode for stable dense least squares:
+
+```text
+scale columns if units differ strongly
+compute Householder QR of A
+solve R x = Q^T b
+compute residual r = b - A x
+inspect rank or singular values if coefficients are unstable
+```
+
+Parameter accuracy and residual size are not the same. A small residual says the model fits the data; a large condition number says many coefficient vectors may fit almost equally well.
+
 ## Common Failure Mode
 
 The common failure is to report a number or formula without the assumptions and verification evidence that make it numerically meaningful. The repair is to write the target, method, error scale, and check before interpreting the result.

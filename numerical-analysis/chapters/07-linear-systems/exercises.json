@@ -1,42 +1,71 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:numerical-analysis-pa-lu",
+      "type": "calculation",
+      "anchor": "exr:numerical-analysis-linear-systems-elimination",
       "difficulty": "routine",
-      "originality_signature": "numerical-analysis-pa-lu-original",
-      "solution_anchor": "sol:numerical-analysis-pa-lu"
+      "originality_signature": "numerical-analysis-linear-systems-elimination-original",
+      "solution_anchor": "sol:numerical-analysis-linear-systems-elimination",
+      "prompt": "Eliminate the system 2x+y=5, 4x+5y=17."
     },
     {
       "type": "calculation",
-      "anchor": "exr:numerical-analysis-cholesky",
+      "anchor": "exr:numerical-analysis-linear-systems-pivoting",
       "difficulty": "medium",
-      "originality_signature": "numerical-analysis-cholesky-original",
-      "solution_anchor": "sol:numerical-analysis-cholesky"
+      "originality_signature": "numerical-analysis-linear-systems-pivoting-original",
+      "solution_anchor": "sol:numerical-analysis-linear-systems-pivoting",
+      "prompt": "Why should rows be swapped for 0.0001x+y=1, x+y=2?"
+    },
+    {
+      "type": "concept-check",
+      "anchor": "exr:numerical-analysis-linear-systems-lu-solve",
+      "difficulty": "routine",
+      "originality_signature": "numerical-analysis-linear-systems-lu-solve-original",
+      "solution_anchor": "sol:numerical-analysis-linear-systems-lu-solve",
+      "prompt": "After PA=LU, what two triangular systems are solved?"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:numerical-analysis-residual-bound",
+      "anchor": "exr:numerical-analysis-linear-systems-iterative-residual",
+      "difficulty": "medium",
+      "originality_signature": "numerical-analysis-linear-systems-iterative-residual-original",
+      "solution_anchor": "sol:numerical-analysis-linear-systems-iterative-residual",
+      "prompt": "What does a decreasing residual history show and not show?"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:numerical-analysis-linear-systems-preconditioner",
       "difficulty": "challenge",
-      "originality_signature": "numerical-analysis-residual-bound-original",
-      "solution_anchor": "sol:numerical-analysis-residual-bound"
+      "originality_signature": "numerical-analysis-linear-systems-preconditioner-original",
+      "solution_anchor": "sol:numerical-analysis-linear-systems-preconditioner",
+      "prompt": "What is the point of a preconditioner?"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:numerical-analysis-pa-lu",
-      "exercise_anchor": "exr:numerical-analysis-pa-lu",
-      "solution": "`P` records row swaps used for pivoting."
+      "anchor": "sol:numerical-analysis-linear-systems-elimination",
+      "exercise_anchor": "exr:numerical-analysis-linear-systems-elimination",
+      "solution": "Use row2 <- row2 - 2 row1 to get 3y=7, so y=7/3 and x=4/3."
     },
     {
-      "anchor": "sol:numerical-analysis-cholesky",
-      "exercise_anchor": "exr:numerical-analysis-cholesky",
-      "solution": "Use it for symmetric positive definite matrices."
+      "anchor": "sol:numerical-analysis-linear-systems-pivoting",
+      "exercise_anchor": "exr:numerical-analysis-linear-systems-pivoting",
+      "solution": "The first pivot 0.0001 creates a huge multiplier. Swapping uses pivot 1 and avoids avoidable amplification."
     },
     {
-      "anchor": "sol:numerical-analysis-residual-bound",
-      "exercise_anchor": "exr:numerical-analysis-residual-bound",
-      "solution": "Residual measures equation mismatch; conditioning controls how that mismatch affects the solution."
+      "anchor": "sol:numerical-analysis-linear-systems-lu-solve",
+      "exercise_anchor": "exr:numerical-analysis-linear-systems-lu-solve",
+      "solution": "Solve L y = P b, then U x = y."
+    },
+    {
+      "anchor": "sol:numerical-analysis-linear-systems-iterative-residual",
+      "exercise_anchor": "exr:numerical-analysis-linear-systems-iterative-residual",
+      "solution": "It shows equation defect is shrinking; forward accuracy still needs conditioning information."
+    },
+    {
+      "anchor": "sol:numerical-analysis-linear-systems-preconditioner",
+      "exercise_anchor": "exr:numerical-analysis-linear-systems-preconditioner",
+      "solution": "It changes the linear system to one with the same solution but better spectral or conditioning properties for iteration."
     }
   ]
 }

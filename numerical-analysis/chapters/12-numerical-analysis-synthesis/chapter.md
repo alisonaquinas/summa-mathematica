@@ -86,6 +86,29 @@ A SciPy-style workflow can implement the method, but it cannot decide whether th
 > [!proof]
 > The target fixes what the computation is supposed to approximate. The method and hypotheses say when the approximation is legitimate. The error scale prevents unqualified digit claims. The final check connects the computed object back to the original problem rather than to a copied pattern.
 
+## Teaching Expansion
+
+A book-level workflow starts by classifying the target: scalar root, interpolant, derivative, integral, linear solve, eigenpair, least-squares fit, ODE trajectory, or discretized PDE. Then choose a method whose assumptions match the data: smooth exact function values, noisy measurements, sparse matrix, stiff dynamics, conservation law, or parallel workload.
+
+PDE discretization is the continuation lane. A finite-difference heat equation step replaces derivatives by grid differences and creates a matrix or recurrence. Explicit time stepping has a CFL-like stability restriction tying `dt` to `dx`; implicit stepping relaxes that restriction but requires linear solves. Finite-volume methods track fluxes across cell boundaries and are preferred when conservation is central.
+
+HPC constraints are numerical constraints. A dense direct method may be mathematically valid but impossible at scale. Sparse ordering, preconditioned Krylov methods, multigrid, domain decomposition, cache behavior, and communication cost can decide the algorithm. Verification must include grid refinement, residual history, conserved quantities, and sensitivity to solver tolerance.
+
+Capstone case study: solve a 1D heat equation. Choose a grid, derive the tridiagonal matrix, pick explicit Euler only if the stability ratio is acceptable, otherwise use backward Euler or Crank-Nicolson. Each implicit step needs a tridiagonal or sparse linear solve. Check maximum-principle behavior, grid refinement, and final-time residuals. This connects ODE stepping, linear systems, stability, and error estimation.
+
+Second case study: fit a model to noisy data and integrate the fitted curve. Do not interpolate the noise. Use scaled QR or SVD least squares, inspect residuals and singular values, then use quadrature on the fitted smooth model. The reported uncertainty combines data noise, coefficient sensitivity, and quadrature error.
+
+Synthesis pseudocode:
+
+```text
+classify mathematical target and data quality
+state conditioning risks and stability needs
+choose algorithm plus fallback
+set tolerances in physical or normwise units
+run independent checks: residual, refinement, conservation, perturbation
+report what is verified and what remains model or data uncertainty
+```
+
 ## Common Failure Mode
 
 The common failure is to report a number or formula without the assumptions and verification evidence that make it numerically meaningful. The repair is to write the target, method, error scale, and check before interpreting the result.

@@ -2,41 +2,70 @@
   "exercises": [
     {
       "type": "concept-check",
-      "anchor": "exr:numerical-analysis-forward-backward",
+      "anchor": "exr:numerical-analysis-conditioning-and-stability-error-types",
       "difficulty": "routine",
-      "originality_signature": "numerical-analysis-forward-backward-original",
-      "solution_anchor": "sol:numerical-analysis-forward-backward"
+      "originality_signature": "numerical-analysis-conditioning-and-stability-error-types-original",
+      "solution_anchor": "sol:numerical-analysis-conditioning-and-stability-error-types",
+      "prompt": "Separate conditioning, stability, forward error, backward error, and residual in one sentence each."
     },
     {
       "type": "calculation",
-      "anchor": "exr:numerical-analysis-conditioning-role",
+      "anchor": "exr:numerical-analysis-conditioning-and-stability-residual-warning",
       "difficulty": "medium",
-      "originality_signature": "numerical-analysis-conditioning-role-original",
-      "solution_anchor": "sol:numerical-analysis-conditioning-role"
+      "originality_signature": "numerical-analysis-conditioning-and-stability-residual-warning-original",
+      "solution_anchor": "sol:numerical-analysis-conditioning-and-stability-residual-warning",
+      "prompt": "If relative residual is 3e-9 and cond(A)=200, estimate the forward-error warning."
     },
     {
       "type": "synthesis",
-      "anchor": "exr:numerical-analysis-stable-not-well-conditioned",
+      "anchor": "exr:numerical-analysis-conditioning-and-stability-stable-ill-conditioned",
+      "difficulty": "medium",
+      "originality_signature": "numerical-analysis-conditioning-and-stability-stable-ill-conditioned-original",
+      "solution_anchor": "sol:numerical-analysis-conditioning-and-stability-stable-ill-conditioned",
+      "prompt": "Give an example where backward stability still gives poor forward accuracy."
+    },
+    {
+      "type": "calculation",
+      "anchor": "exr:numerical-analysis-conditioning-and-stability-unstable-formula",
       "difficulty": "challenge",
-      "originality_signature": "numerical-analysis-stable-not-well-conditioned-original",
-      "solution_anchor": "sol:numerical-analysis-stable-not-well-conditioned"
+      "originality_signature": "numerical-analysis-conditioning-and-stability-unstable-formula-original",
+      "solution_anchor": "sol:numerical-analysis-conditioning-and-stability-unstable-formula",
+      "prompt": "Explain why sqrt(x+1)-sqrt(x) is unstable for large x and repair it."
+    },
+    {
+      "type": "concept-check",
+      "anchor": "exr:numerical-analysis-conditioning-and-stability-measurable-error",
+      "difficulty": "routine",
+      "originality_signature": "numerical-analysis-conditioning-and-stability-measurable-error-original",
+      "solution_anchor": "sol:numerical-analysis-conditioning-and-stability-measurable-error",
+      "prompt": "Which error is usually computable without the exact solution?"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:numerical-analysis-forward-backward",
-      "exercise_anchor": "exr:numerical-analysis-forward-backward",
-      "solution": "Forward error measures answer error; backward error measures the input perturbation that would make the computed answer exact."
+      "anchor": "sol:numerical-analysis-conditioning-and-stability-error-types",
+      "exercise_anchor": "exr:numerical-analysis-conditioning-and-stability-error-types",
+      "solution": "Conditioning is problem sensitivity. Stability is algorithm behavior. Forward error compares answers. Backward error perturbs inputs. Residual checks equation defect."
     },
     {
-      "anchor": "sol:numerical-analysis-conditioning-role",
-      "exercise_anchor": "exr:numerical-analysis-conditioning-role",
-      "solution": "The residual measures equation mismatch; the condition number estimates how mismatch can be amplified into solution error."
+      "anchor": "sol:numerical-analysis-conditioning-and-stability-residual-warning",
+      "exercise_anchor": "exr:numerical-analysis-conditioning-and-stability-residual-warning",
+      "solution": "The warning is about 200*3e-9 = 6e-7."
     },
     {
-      "anchor": "sol:numerical-analysis-stable-not-well-conditioned",
-      "exercise_anchor": "exr:numerical-analysis-stable-not-well-conditioned",
-      "solution": "A backward stable solve for an ill-conditioned matrix can solve a nearby system accurately while the exact solution remains sensitive."
+      "anchor": "sol:numerical-analysis-conditioning-and-stability-stable-ill-conditioned",
+      "exercise_anchor": "exr:numerical-analysis-conditioning-and-stability-stable-ill-conditioned",
+      "solution": "A backward stable solve with cond(A)=1e12 can have large forward error because tiny data perturbations are amplified."
+    },
+    {
+      "anchor": "sol:numerical-analysis-conditioning-and-stability-unstable-formula",
+      "exercise_anchor": "exr:numerical-analysis-conditioning-and-stability-unstable-formula",
+      "solution": "It subtracts nearly equal numbers. Rationalize to 1/(sqrt(x+1)+sqrt(x))."
+    },
+    {
+      "anchor": "sol:numerical-analysis-conditioning-and-stability-measurable-error",
+      "exercise_anchor": "exr:numerical-analysis-conditioning-and-stability-measurable-error",
+      "solution": "Residual or backward error is usually computable. Forward error usually needs the unknown exact answer."
     }
   ]
 }

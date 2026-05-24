@@ -87,6 +87,29 @@ A small residual is interpreted through conditioning before it becomes a forward
 > [!proof]
 > The target fixes what the computation is supposed to approximate. The method and hypotheses say when the approximation is legitimate. The error scale prevents unqualified digit claims. The final check connects the computed object back to the original problem rather than to a copied pattern.
 
+## Teaching Expansion
+
+Gaussian elimination is a sequence of row operations that reduce `A x=b` to triangular form, then solve by back substitution. A worked two-by-two elimination already shows the mechanism: for `2x+y=5`, `4x+5y=17`, eliminate with multiplier `2`, giving `3y=7`, so `y=7/3` and `x=4/3`. A triangular solve is not a slogan; it is the recurrence `x_i=(b_i - sum_{j>i} u_ij x_j)/u_ii` from bottom row upward.
+
+Pivoting prevents division by tiny pivots and controls element growth. For equations `0.0001x+y=1` and `x+y=2`, using `0.0001` as first pivot creates huge multipliers. Swapping rows first makes the pivot `1`, reducing avoidable amplification. Partial pivoting chooses the largest available pivot in the current column; complete pivoting also swaps columns, at more cost.
+
+LU factorization stores the elimination once. With pivoting, `P A = L U`; solve `L y = P b`, then `U x = y`. Cholesky uses `A = R^T R` or `L L^T` for symmetric positive definite matrices and is faster and more structured, but fails if the hypotheses are false.
+
+Iterative solvers use residuals as progress measures. Jacobi and Gauss-Seidel split `A` and update components repeatedly; convergence depends on matrix structure such as diagonal dominance or spectral radius. Conjugate gradient is the central Krylov method for symmetric positive definite sparse systems. Preconditioning replaces the system by one with the same solution but better spectral properties.
+
+Pseudocode for residual-monitored iteration:
+
+```text
+choose x0 and preconditioner M
+repeat
+  r = b - A x
+  stop if ||r|| / ||b|| is below tolerance and condition warning is acceptable
+  approximately solve M z = r
+  update x using the method-specific rule
+```
+
+Sparse structure changes method choice. Dense elimination costs about cubic work and fills memory. Banded, sparse, and PDE-derived matrices require ordering, preconditioning, or multigrid to scale. A small residual is still interpreted through conditioning, exactly as in the conditioning chapter.
+
 ## Common Failure Mode
 
 The common failure is to report a number or formula without the assumptions and verification evidence that make it numerically meaningful. The repair is to write the target, method, error scale, and check before interpreting the result.

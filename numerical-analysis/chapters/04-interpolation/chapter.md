@@ -86,6 +86,26 @@ Chebyshev-style nodes reduce the maximum size of the node product and motivate b
 > [!proof]
 > The target fixes what the computation is supposed to approximate. The method and hypotheses say when the approximation is legitimate. The error scale prevents unqualified digit claims. The final check connects the computed object back to the original problem rather than to a copied pattern.
 
+## Teaching Expansion
+
+The interpolating polynomial is unique, but the computational form is a choice. Monomial coefficients are often ill-conditioned. Newton form supports incremental divided-difference tables. Barycentric Lagrange form is the preferred evaluation form for a fixed node set because it evaluates the same polynomial while avoiding unnecessary coefficient conversion.
+
+Divided-difference algorithm:
+
+```text
+for j = 0..n: c[j] = y[j]
+for level = 1..n:
+  for j = n down to level:
+    c[j] = (c[j] - c[j-1]) / (x[j] - x[j-level])
+evaluate by nested multiplication from c[n] down to c[0]
+```
+
+The error formula separates smoothness from node geometry: `f(x)-p_n(x)=f^(n+1)(xi)/(n+1)! * product(x-x_i)`. If `|f'''| <= 6` and nodes are `0,1,2`, then at `x=1.5` the quadratic interpolation error is bounded by `6/6 * |1.5 * 0.5 * (-0.5)| = 0.375`. This is a real calculation, not just a theorem label.
+
+Node choice matters. Equally spaced high-degree interpolation can oscillate near endpoints. Chebyshev-like nodes cluster near endpoints and reduce worst-case amplification. The Lebesgue constant gives a data-error amplification warning. If the data are noisy, exact interpolation is usually the wrong contract; use least squares, a smoothing spline, or local low-degree fitting.
+
+Hermite interpolation adds derivative data. Cubic splines replace one global high-degree polynomial with piecewise cubics joined by continuity conditions. Splines are often the better numerical tool for many smooth tabulated data points because a local data change has mostly local effect.
+
 ## Common Failure Mode
 
 The common failure is to report a number or formula without the assumptions and verification evidence that make it numerically meaningful. The repair is to write the target, method, error scale, and check before interpreting the result.

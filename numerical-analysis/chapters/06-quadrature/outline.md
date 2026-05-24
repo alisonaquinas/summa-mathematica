@@ -1,15 +1,19 @@
 # Quadrature Outline
 
 ## Anchor Plan
-- `def:numerical-analysis-quadrature` - Quadrature rule.
-- `def:numerical-analysis-composite-rule` - Composite rule.
-- `def:numerical-analysis-degree-of-exactness` - Degree of exactness.
-- `thm:numerical-analysis-quadrature-test` - chapter-level verification test.
+- def:numerical-analysis-quadrature - retained export anchor.
+- def:numerical-analysis-composite-rule - retained export anchor.
+- def:numerical-analysis-degree-of-exactness - retained export anchor.
+- thm:numerical-analysis-quadrature-test - retained export anchor.
 
 ## Section Plan
 
-1. Aquinas-style question, objections, and contrary.
-2. Definitions and method-specific formulas.
-3. Worked examples with numerical checks.
-4. Common failure mode and practice directions.
-5. Replies tied to verification discipline.
+1. Aquinas-style question, objections, contrary, and main definitions.
+2. Source-aligned algorithm formulas and pseudocode.
+3. Worked numerical examples with checks and interpretation.
+4. Error, stability, conditioning, or refinement analysis.
+5. Real exercise prompts with complete solution sidecar entries.
+
+## Added Teaching Coverage
+
+composite trapezoid and Simpson formulas; error constants by observed order; Romberg extrapolation; adaptive Simpson pseudocode; Gaussian exactness and data caveats

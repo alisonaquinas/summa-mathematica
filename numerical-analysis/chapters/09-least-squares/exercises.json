@@ -1,42 +1,71 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:numerical-analysis-orthogonality",
+      "type": "calculation",
+      "anchor": "exr:numerical-analysis-least-squares-line-fit",
       "difficulty": "routine",
-      "originality_signature": "numerical-analysis-orthogonality-original",
-      "solution_anchor": "sol:numerical-analysis-orthogonality"
+      "originality_signature": "numerical-analysis-least-squares-line-fit-original",
+      "solution_anchor": "sol:numerical-analysis-least-squares-line-fit",
+      "prompt": "Fit y=a+bx to (0,1),(1,2),(2,2) using normal equations."
     },
     {
-      "type": "calculation",
-      "anchor": "exr:numerical-analysis-condition-square",
-      "difficulty": "medium",
-      "originality_signature": "numerical-analysis-condition-square-original",
-      "solution_anchor": "sol:numerical-analysis-condition-square"
+      "type": "concept-check",
+      "anchor": "exr:numerical-analysis-least-squares-orthogonality",
+      "difficulty": "routine",
+      "originality_signature": "numerical-analysis-least-squares-orthogonality-original",
+      "solution_anchor": "sol:numerical-analysis-least-squares-orthogonality",
+      "prompt": "What orthogonality condition characterizes least squares?"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:numerical-analysis-fit-meaning",
+      "anchor": "exr:numerical-analysis-least-squares-normal-warning",
+      "difficulty": "medium",
+      "originality_signature": "numerical-analysis-least-squares-normal-warning-original",
+      "solution_anchor": "sol:numerical-analysis-least-squares-normal-warning",
+      "prompt": "Why can normal equations be unstable?"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:numerical-analysis-least-squares-svd-rank",
+      "difficulty": "medium",
+      "originality_signature": "numerical-analysis-least-squares-svd-rank-original",
+      "solution_anchor": "sol:numerical-analysis-least-squares-svd-rank",
+      "prompt": "What does a tiny singular value mean for coefficient estimates?"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:numerical-analysis-least-squares-scaling",
       "difficulty": "challenge",
-      "originality_signature": "numerical-analysis-fit-meaning-original",
-      "solution_anchor": "sol:numerical-analysis-fit-meaning"
+      "originality_signature": "numerical-analysis-least-squares-scaling-original",
+      "solution_anchor": "sol:numerical-analysis-least-squares-scaling",
+      "prompt": "Why scale columns before least squares?"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:numerical-analysis-orthogonality",
-      "exercise_anchor": "exr:numerical-analysis-orthogonality",
-      "solution": "At the minimizer, `A^T(b-Axhat)=0`."
+      "anchor": "sol:numerical-analysis-least-squares-line-fit",
+      "exercise_anchor": "exr:numerical-analysis-least-squares-line-fit",
+      "solution": "Equations are 3a+3b=5 and 3a+5b=6. Thus b=0.5 and a=7/6."
     },
     {
-      "anchor": "sol:numerical-analysis-condition-square",
-      "exercise_anchor": "exr:numerical-analysis-condition-square",
-      "solution": "`kappa(A^T A)=kappa(A)^2` for full-rank `A` in the two-norm."
+      "anchor": "sol:numerical-analysis-least-squares-orthogonality",
+      "exercise_anchor": "exr:numerical-analysis-least-squares-orthogonality",
+      "solution": "The residual b-Ax is orthogonal to every column of A, so A^T(b-Ax)=0."
     },
     {
-      "anchor": "sol:numerical-analysis-fit-meaning",
-      "exercise_anchor": "exr:numerical-analysis-fit-meaning",
-      "solution": "Near-dependent columns can leave coefficients sensitive despite good predictions."
+      "anchor": "sol:numerical-analysis-least-squares-normal-warning",
+      "exercise_anchor": "exr:numerical-analysis-least-squares-normal-warning",
+      "solution": "They form A^T A and square the condition number."
+    },
+    {
+      "anchor": "sol:numerical-analysis-least-squares-svd-rank",
+      "exercise_anchor": "exr:numerical-analysis-least-squares-svd-rank",
+      "solution": "Some parameter direction is poorly determined, so coefficients may be sensitive even when residual is small."
+    },
+    {
+      "anchor": "sol:numerical-analysis-least-squares-scaling",
+      "exercise_anchor": "exr:numerical-analysis-least-squares-scaling",
+      "solution": "Different units or magnitudes can make coefficients and conditioning misleading; scaling improves numerical balance."
     }
   ]
 }

@@ -86,6 +86,25 @@ Refinement compares related meshes and looks for the expected shrinkage in diffe
 > [!proof]
 > The target fixes what the computation is supposed to approximate. The method and hypotheses say when the approximation is legitimate. The error scale prevents unqualified digit claims. The final check connects the computed object back to the original problem rather than to a copied pattern.
 
+## Teaching Expansion
+
+Composite trapezoid with `h=(b-a)/n` is `h( f(a)/2 + f(x1)+...+f(x_{n-1})+f(b)/2 )`. For smooth functions the global error is proportional to `h^2`. Composite Simpson uses pairs of subintervals: `h/3( f0 + 4f1 + 2f2 + ... + 4f_{n-1} + fn )`, so `n` must be even and smooth-function error is fourth order.
+
+Refinement should show the expected order before digits are trusted. For `integral_0^1 x^2 dx`, trapezoid with `n=1` gives `0.5`; with `n=2` gives `0.375`; exact value is `1/3`. The error drops from about `0.1667` to `0.0417`, a factor of `4`, matching second order.
+
+Romberg integration is Richardson extrapolation on the composite trapezoid sequence. If `T(h)=I+C h^2+...`, then `(4T(h/2)-T(h))/3` cancels the leading term. Adaptive quadrature instead compares a rule on an interval with the sum of the rule on two halves, then subdivides only where the local estimate is too large.
+
+Adaptive Simpson pattern:
+
+```text
+S = Simpson(a,b)
+S2 = Simpson(a,m) + Simpson(m,b)
+if |S2 - S| <= 15 * tolerance, accept corrected value
+else recursively split each half with half tolerance
+```
+
+Gaussian quadrature chooses both nodes and weights so `n` nodes integrate polynomials through degree `2n-1` exactly under the relevant weight. It is strongest for smooth function evaluations. For fixed noisy data, increasing order may amplify noise; composite low-order or statistical treatment may be more honest.
+
 ## Common Failure Mode
 
 The common failure is to report a number or formula without the assumptions and verification evidence that make it numerically meaningful. The repair is to write the target, method, error scale, and check before interpreting the result.

@@ -1,42 +1,71 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:numerical-analysis-dominant-source",
+      "type": "calculation",
+      "anchor": "exr:numerical-analysis-error-estimation-observed-order",
       "difficulty": "routine",
-      "originality_signature": "numerical-analysis-dominant-source-original",
-      "solution_anchor": "sol:numerical-analysis-dominant-source"
+      "originality_signature": "numerical-analysis-error-estimation-observed-order-original",
+      "solution_anchor": "sol:numerical-analysis-error-estimation-observed-order",
+      "prompt": "Errors 0.04, 0.01, 0.0025 occur when h halves. Estimate order."
     },
     {
-      "type": "calculation",
-      "anchor": "exr:numerical-analysis-order-eight",
-      "difficulty": "medium",
-      "originality_signature": "numerical-analysis-order-eight-original",
-      "solution_anchor": "sol:numerical-analysis-order-eight"
+      "type": "concept-check",
+      "anchor": "exr:numerical-analysis-error-estimation-residual-limit",
+      "difficulty": "routine",
+      "originality_signature": "numerical-analysis-error-estimation-residual-limit-original",
+      "solution_anchor": "sol:numerical-analysis-error-estimation-residual-limit",
+      "prompt": "Why is a residual not automatically a forward error?"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:numerical-analysis-residual-limit",
+      "anchor": "exr:numerical-analysis-error-estimation-quadrature-budget",
+      "difficulty": "medium",
+      "originality_signature": "numerical-analysis-error-estimation-quadrature-budget-original",
+      "solution_anchor": "sol:numerical-analysis-error-estimation-quadrature-budget",
+      "prompt": "List truncation, roundoff, and data-noise entries for a quadrature budget."
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:numerical-analysis-error-estimation-ode-budget",
+      "difficulty": "medium",
+      "originality_signature": "numerical-analysis-error-estimation-ode-budget-original",
+      "solution_anchor": "sol:numerical-analysis-error-estimation-ode-budget",
+      "prompt": "What does repeated adaptive step rejection suggest?"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:numerical-analysis-error-estimation-plateau",
       "difficulty": "challenge",
-      "originality_signature": "numerical-analysis-residual-limit-original",
-      "solution_anchor": "sol:numerical-analysis-residual-limit"
+      "originality_signature": "numerical-analysis-error-estimation-plateau-original",
+      "solution_anchor": "sol:numerical-analysis-error-estimation-plateau",
+      "prompt": "Why can observed order fail after h becomes very small?"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:numerical-analysis-dominant-source",
-      "exercise_anchor": "exr:numerical-analysis-dominant-source",
-      "solution": "Discretization choices suggest truncation; tiny subtractive steps suggest roundoff; sensitive maps suggest conditioning."
+      "anchor": "sol:numerical-analysis-error-estimation-observed-order",
+      "exercise_anchor": "exr:numerical-analysis-error-estimation-observed-order",
+      "solution": "Each halving divides error by 4, so order is 2."
     },
     {
-      "anchor": "sol:numerical-analysis-order-eight",
-      "exercise_anchor": "exr:numerical-analysis-order-eight",
-      "solution": "`2^p=8`, so `p=3`."
+      "anchor": "sol:numerical-analysis-error-estimation-residual-limit",
+      "exercise_anchor": "exr:numerical-analysis-error-estimation-residual-limit",
+      "solution": "It is backward evidence and must be amplified by conditioning to warn about solution error."
     },
     {
-      "anchor": "sol:numerical-analysis-residual-limit",
-      "exercise_anchor": "exr:numerical-analysis-residual-limit",
-      "solution": "Residual needs conditioning or stability information before it becomes an error bound."
+      "anchor": "sol:numerical-analysis-error-estimation-quadrature-budget",
+      "exercise_anchor": "exr:numerical-analysis-error-estimation-quadrature-budget",
+      "solution": "Truncation from rule/refinement, roundoff from weighted summation, and data noise from function values or sensors."
+    },
+    {
+      "anchor": "sol:numerical-analysis-error-estimation-ode-budget",
+      "exercise_anchor": "exr:numerical-analysis-error-estimation-ode-budget",
+      "solution": "Possible stiffness, nonsmooth forcing, bad scaling, or tolerance inconsistent with the model."
+    },
+    {
+      "anchor": "sol:numerical-analysis-error-estimation-plateau",
+      "exercise_anchor": "exr:numerical-analysis-error-estimation-plateau",
+      "solution": "Roundoff, noise, or non-smoothness can dominate, creating a plateau or erratic errors."
     }
   ]
 }

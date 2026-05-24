@@ -1,15 +1,19 @@
 # Numerical Differentiation Outline
 
 ## Anchor Plan
-- `def:numerical-analysis-numerical-differentiation` - Forward difference.
-- `def:numerical-analysis-central-difference` - Central difference.
-- `def:numerical-analysis-richardson-extrapolation` - Richardson extrapolation.
-- `thm:numerical-analysis-numerical-differentiation-test` - chapter-level verification test.
+- def:numerical-analysis-numerical-differentiation - retained export anchor.
+- def:numerical-analysis-central-difference - retained export anchor.
+- def:numerical-analysis-richardson-extrapolation - retained export anchor.
+- thm:numerical-analysis-numerical-differentiation-test - retained export anchor.
 
 ## Section Plan
 
-1. Aquinas-style question, objections, and contrary.
-2. Definitions and method-specific formulas.
-3. Worked examples with numerical checks.
-4. Common failure mode and practice directions.
-5. Replies tied to verification discipline.
+1. Aquinas-style question, objections, contrary, and main definitions.
+2. Source-aligned algorithm formulas and pseudocode.
+3. Worked numerical examples with checks and interpretation.
+4. Error, stability, conditioning, or refinement analysis.
+5. Real exercise prompts with complete solution sidecar entries.
+
+## Added Teaching Coverage
+
+Taylor stencil derivation; endpoint stencils; truncation-roundoff-noise balance; step scans; Richardson extrapolation limits

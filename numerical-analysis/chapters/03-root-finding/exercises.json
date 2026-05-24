@@ -1,42 +1,71 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:numerical-analysis-bisection-count",
+      "type": "calculation",
+      "anchor": "exr:numerical-analysis-root-finding-bisection-count",
       "difficulty": "routine",
-      "originality_signature": "numerical-analysis-bisection-count-original",
-      "solution_anchor": "sol:numerical-analysis-bisection-count"
+      "originality_signature": "numerical-analysis-root-finding-bisection-count-original",
+      "solution_anchor": "sol:numerical-analysis-root-finding-bisection-count",
+      "prompt": "How many bisections reduce an interval of length 1 below 1e-3?"
     },
     {
       "type": "calculation",
-      "anchor": "exr:numerical-analysis-newton-two-steps",
+      "anchor": "exr:numerical-analysis-root-finding-newton-step",
+      "difficulty": "routine",
+      "originality_signature": "numerical-analysis-root-finding-newton-step-original",
+      "solution_anchor": "sol:numerical-analysis-root-finding-newton-step",
+      "prompt": "Compute one Newton step for f(x)=x^2-3 from x0=2."
+    },
+    {
+      "type": "concept-check",
+      "anchor": "exr:numerical-analysis-root-finding-contraction-check",
       "difficulty": "medium",
-      "originality_signature": "numerical-analysis-newton-two-steps-original",
-      "solution_anchor": "sol:numerical-analysis-newton-two-steps"
+      "originality_signature": "numerical-analysis-root-finding-contraction-check-original",
+      "solution_anchor": "sol:numerical-analysis-root-finding-contraction-check",
+      "prompt": "If |g prime(x)| <= 0.6 on an interval mapped into itself, what follows?"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:numerical-analysis-residual-warning",
+      "anchor": "exr:numerical-analysis-root-finding-multiple-root",
+      "difficulty": "medium",
+      "originality_signature": "numerical-analysis-root-finding-multiple-root-original",
+      "solution_anchor": "sol:numerical-analysis-root-finding-multiple-root",
+      "prompt": "Why does Newton slow down on (x-1)^2?"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:numerical-analysis-root-finding-safeguard",
       "difficulty": "challenge",
-      "originality_signature": "numerical-analysis-residual-warning-original",
-      "solution_anchor": "sol:numerical-analysis-residual-warning"
+      "originality_signature": "numerical-analysis-root-finding-safeguard-original",
+      "solution_anchor": "sol:numerical-analysis-root-finding-safeguard",
+      "prompt": "What should safeguarded Newton do when the proposed step leaves a sign-change bracket?"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:numerical-analysis-bisection-count",
-      "exercise_anchor": "exr:numerical-analysis-bisection-count",
-      "solution": "Solve `3/2^n <= 1e-4`; `15` steps suffice."
+      "anchor": "sol:numerical-analysis-root-finding-bisection-count",
+      "exercise_anchor": "exr:numerical-analysis-root-finding-bisection-count",
+      "solution": "Need 1/2^n < 1e-3. Since 2^10=1024, n=10 works."
     },
     {
-      "anchor": "sol:numerical-analysis-newton-two-steps",
-      "exercise_anchor": "exr:numerical-analysis-newton-two-steps",
-      "solution": "`x_1=1.75`; `x_2=1.732142857`."
+      "anchor": "sol:numerical-analysis-root-finding-newton-step",
+      "exercise_anchor": "exr:numerical-analysis-root-finding-newton-step",
+      "solution": "x1=2-(4-3)/(4)=1.75."
     },
     {
-      "anchor": "sol:numerical-analysis-residual-warning",
-      "exercise_anchor": "exr:numerical-analysis-residual-warning",
-      "solution": "Flat functions or clustered roots can make residual small over a wide region; bracketing or conditioning evidence is needed."
+      "anchor": "sol:numerical-analysis-root-finding-contraction-check",
+      "exercise_anchor": "exr:numerical-analysis-root-finding-contraction-check",
+      "solution": "Fixed-point iteration converges to the unique fixed point in that interval."
+    },
+    {
+      "anchor": "sol:numerical-analysis-root-finding-multiple-root",
+      "exercise_anchor": "exr:numerical-analysis-root-finding-multiple-root",
+      "solution": "The derivative vanishes at the root and ordinary Newton contracts the error linearly."
+    },
+    {
+      "anchor": "sol:numerical-analysis-root-finding-safeguard",
+      "exercise_anchor": "exr:numerical-analysis-root-finding-safeguard",
+      "solution": "Reject the Newton step, bisect the bracket, and update the endpoint by sign."
     }
   ]
 }

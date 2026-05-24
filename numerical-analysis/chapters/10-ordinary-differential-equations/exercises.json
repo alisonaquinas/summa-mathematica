@@ -1,42 +1,71 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:numerical-analysis-midpoint",
+      "type": "calculation",
+      "anchor": "exr:numerical-analysis-ordinary-differential-equations-euler-step",
       "difficulty": "routine",
-      "originality_signature": "numerical-analysis-midpoint-original",
-      "solution_anchor": "sol:numerical-analysis-midpoint"
+      "originality_signature": "numerical-analysis-ordinary-differential-equations-euler-step-original",
+      "solution_anchor": "sol:numerical-analysis-ordinary-differential-equations-euler-step",
+      "prompt": "For y prime=y, y0=1, h=0.1, compute one Euler step."
     },
     {
       "type": "calculation",
-      "anchor": "exr:numerical-analysis-local-global",
+      "anchor": "exr:numerical-analysis-ordinary-differential-equations-rk4-step",
       "difficulty": "medium",
-      "originality_signature": "numerical-analysis-local-global-original",
-      "solution_anchor": "sol:numerical-analysis-local-global"
+      "originality_signature": "numerical-analysis-ordinary-differential-equations-rk4-step-original",
+      "solution_anchor": "sol:numerical-analysis-ordinary-differential-equations-rk4-step",
+      "prompt": "For y prime=y, y0=1, h=0.1, compute the RK4 weighted slope value."
+    },
+    {
+      "type": "concept-check",
+      "anchor": "exr:numerical-analysis-ordinary-differential-equations-stability-factor",
+      "difficulty": "routine",
+      "originality_signature": "numerical-analysis-ordinary-differential-equations-stability-factor-original",
+      "solution_anchor": "sol:numerical-analysis-ordinary-differential-equations-stability-factor",
+      "prompt": "For y prime=lambda y, what is explicit Euler stability factor?"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:numerical-analysis-stability-factor",
+      "anchor": "exr:numerical-analysis-ordinary-differential-equations-stiffness",
+      "difficulty": "medium",
+      "originality_signature": "numerical-analysis-ordinary-differential-equations-stiffness-original",
+      "solution_anchor": "sol:numerical-analysis-ordinary-differential-equations-stiffness",
+      "prompt": "Why does lambda=-100 and h=0.05 make explicit Euler unstable?"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:numerical-analysis-ordinary-differential-equations-adaptive-reject",
       "difficulty": "challenge",
-      "originality_signature": "numerical-analysis-stability-factor-original",
-      "solution_anchor": "sol:numerical-analysis-stability-factor"
+      "originality_signature": "numerical-analysis-ordinary-differential-equations-adaptive-reject-original",
+      "solution_anchor": "sol:numerical-analysis-ordinary-differential-equations-adaptive-reject",
+      "prompt": "What should an adaptive solver do when embedded error is too large?"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:numerical-analysis-midpoint",
-      "exercise_anchor": "exr:numerical-analysis-midpoint",
-      "solution": "Use `k1=f(t_n,y_n)`, then `y_{n+1}=y_n+h f(t_n+h/2,y_n+h k1/2)`."
+      "anchor": "sol:numerical-analysis-ordinary-differential-equations-euler-step",
+      "exercise_anchor": "exr:numerical-analysis-ordinary-differential-equations-euler-step",
+      "solution": "y1=1+0.1*1=1.1."
     },
     {
-      "anchor": "sol:numerical-analysis-local-global",
-      "exercise_anchor": "exr:numerical-analysis-local-global",
-      "solution": "Local error is one-step error from exact data; global error is accumulated over many steps."
+      "anchor": "sol:numerical-analysis-ordinary-differential-equations-rk4-step",
+      "exercise_anchor": "exr:numerical-analysis-ordinary-differential-equations-rk4-step",
+      "solution": "k1=1, k2=1.05, k3=1.0525, k4=1.10525, so y1=1.1051708."
     },
     {
-      "anchor": "sol:numerical-analysis-stability-factor",
-      "exercise_anchor": "exr:numerical-analysis-stability-factor",
-      "solution": "The factor is `1+h lambda`."
+      "anchor": "sol:numerical-analysis-ordinary-differential-equations-stability-factor",
+      "exercise_anchor": "exr:numerical-analysis-ordinary-differential-equations-stability-factor",
+      "solution": "The factor is 1+h lambda."
+    },
+    {
+      "anchor": "sol:numerical-analysis-ordinary-differential-equations-stiffness",
+      "exercise_anchor": "exr:numerical-analysis-ordinary-differential-equations-stiffness",
+      "solution": "The factor is 1-5=-4, whose magnitude exceeds 1, so numerical values grow while the exact solution decays."
+    },
+    {
+      "anchor": "sol:numerical-analysis-ordinary-differential-equations-adaptive-reject",
+      "exercise_anchor": "exr:numerical-analysis-ordinary-differential-equations-adaptive-reject",
+      "solution": "Reject the step, reduce h using a safety factor, and retry from the old state."
     }
   ]
 }

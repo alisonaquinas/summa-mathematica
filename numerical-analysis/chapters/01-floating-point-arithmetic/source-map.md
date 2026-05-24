@@ -1,7 +1,7 @@
 # Source Map
 
-- Clean-room source: `numerical-analysis-repo-derived` section 1.
-- Boundary source role: standard numerical-analysis topic expectations were checked only for coverage scope for floating point arithmetic.
-- Load-bearing topics: floating-point model, unit roundoff, cancellation, worked numerical checks, method hypotheses, error scale, and verification practice.
-- Chapter exports: `def:numerical-analysis-floating-point-arithmetic`, `def:numerical-analysis-unit-roundoff`, `def:numerical-analysis-cancellation`, `thm:numerical-analysis-floating-point-arithmetic-test`.
+- Clean-room source: numerical-analysis-repo-derived remains the registered book source.
+- Supporting source alignment: Burden/Faires chapter 1; Scott convergence and floating-point notes; Chapra engineering error workflow.
+- Load-bearing topics: toy floating-point systems; rounding modes; unit roundoff propagation; cancellation repair; overflow/underflow scaling; roundoff-truncation tradeoffs.
+- Chapter exports: def:numerical-analysis-floating-point-arithmetic, def:numerical-analysis-unit-roundoff, def:numerical-analysis-cancellation, thm:numerical-analysis-floating-point-arithmetic-test.
 - Rights status: repository-owned synthesis; no restricted prose copied.

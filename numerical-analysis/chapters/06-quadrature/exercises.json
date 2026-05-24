@@ -1,42 +1,71 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:numerical-analysis-trapezoid-formula",
+      "type": "calculation",
+      "anchor": "exr:numerical-analysis-quadrature-trapezoid",
       "difficulty": "routine",
-      "originality_signature": "numerical-analysis-trapezoid-formula-original",
-      "solution_anchor": "sol:numerical-analysis-trapezoid-formula"
+      "originality_signature": "numerical-analysis-quadrature-trapezoid-original",
+      "solution_anchor": "sol:numerical-analysis-quadrature-trapezoid",
+      "prompt": "Compute composite trapezoid for x^2 on [0,1] with n=2."
     },
     {
       "type": "calculation",
-      "anchor": "exr:numerical-analysis-simpson-condition",
+      "anchor": "exr:numerical-analysis-quadrature-simpson",
+      "difficulty": "routine",
+      "originality_signature": "numerical-analysis-quadrature-simpson-original",
+      "solution_anchor": "sol:numerical-analysis-quadrature-simpson",
+      "prompt": "Compute Simpson for x^2 on [0,1] using 0,0.5,1."
+    },
+    {
+      "type": "concept-check",
+      "anchor": "exr:numerical-analysis-quadrature-even-subintervals",
+      "difficulty": "routine",
+      "originality_signature": "numerical-analysis-quadrature-even-subintervals-original",
+      "solution_anchor": "sol:numerical-analysis-quadrature-even-subintervals",
+      "prompt": "Why must composite Simpson use an even number of subintervals?"
+    },
+    {
+      "type": "calculation",
+      "anchor": "exr:numerical-analysis-quadrature-romberg",
       "difficulty": "medium",
-      "originality_signature": "numerical-analysis-simpson-condition-original",
-      "solution_anchor": "sol:numerical-analysis-simpson-condition"
+      "originality_signature": "numerical-analysis-quadrature-romberg-original",
+      "solution_anchor": "sol:numerical-analysis-quadrature-romberg",
+      "prompt": "Given T(h)=0.375 and T(h/2)=0.34375, form first Romberg estimate."
     },
     {
       "type": "synthesis",
-      "anchor": "exr:numerical-analysis-gaussian-idea",
+      "anchor": "exr:numerical-analysis-quadrature-adaptive",
       "difficulty": "challenge",
-      "originality_signature": "numerical-analysis-gaussian-idea-original",
-      "solution_anchor": "sol:numerical-analysis-gaussian-idea"
+      "originality_signature": "numerical-analysis-quadrature-adaptive-original",
+      "solution_anchor": "sol:numerical-analysis-quadrature-adaptive",
+      "prompt": "Why split near a sharp peak instead of refining uniformly?"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:numerical-analysis-trapezoid-formula",
-      "exercise_anchor": "exr:numerical-analysis-trapezoid-formula",
-      "solution": "Use `h[(f_0+f_n)/2 + sum_{j=1}^{n-1} f_j]`."
+      "anchor": "sol:numerical-analysis-quadrature-trapezoid",
+      "exercise_anchor": "exr:numerical-analysis-quadrature-trapezoid",
+      "solution": "h=0.5, value is 0.5*(0/2 + 0.25 + 1/2)=0.375."
     },
     {
-      "anchor": "sol:numerical-analysis-simpson-condition",
-      "exercise_anchor": "exr:numerical-analysis-simpson-condition",
-      "solution": "The number of subintervals must be even."
+      "anchor": "sol:numerical-analysis-quadrature-simpson",
+      "exercise_anchor": "exr:numerical-analysis-quadrature-simpson",
+      "solution": "(1/6)*(0 + 4*0.25 + 1)=1/3."
     },
     {
-      "anchor": "sol:numerical-analysis-gaussian-idea",
-      "exercise_anchor": "exr:numerical-analysis-gaussian-idea",
-      "solution": "The nodes and weights are chosen to integrate a high-degree polynomial space exactly."
+      "anchor": "sol:numerical-analysis-quadrature-even-subintervals",
+      "exercise_anchor": "exr:numerical-analysis-quadrature-even-subintervals",
+      "solution": "Each Simpson panel spans two subintervals and three nodes."
+    },
+    {
+      "anchor": "sol:numerical-analysis-quadrature-romberg",
+      "exercise_anchor": "exr:numerical-analysis-quadrature-romberg",
+      "solution": "(4*0.34375 - 0.375)/3 = 1/3."
+    },
+    {
+      "anchor": "sol:numerical-analysis-quadrature-adaptive",
+      "exercise_anchor": "exr:numerical-analysis-quadrature-adaptive",
+      "solution": "Adaptive refinement spends evaluations where local error is large and avoids wasting work on smooth regions."
     }
   ]
 }

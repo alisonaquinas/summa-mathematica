@@ -86,6 +86,24 @@ Every error statement needs a norm, unit, or relative scale.
 > [!proof]
 > The target fixes what the computation is supposed to approximate. The method and hypotheses say when the approximation is legitimate. The error scale prevents unqualified digit claims. The final check connects the computed object back to the original problem rather than to a copied pattern.
 
+## Teaching Expansion
+
+Conditioning asks how much the exact answer changes under small input changes. Stability asks whether the algorithm behaves like the exact problem with small input changes. These are independent questions. A stable subtraction can still lose all reliable relative digits in `x-y` when the data nearly agree, because the problem itself is sensitive. A well-conditioned expression can also be damaged by a poor formula, such as `sqrt(x+1)-sqrt(x)` for large `x`; the stable rewrite is `1/(sqrt(x+1)+sqrt(x))`.
+
+For linear systems, residuals need a condition number. If `r=b-A xhat`, then `xhat` exactly solves `A x = b-r`. This is backward evidence. A forward warning is roughly `cond(A) * ||r||/||b||`. Thus `||r||/||b||=1e-8` means different things for `cond(A)=10` and `cond(A)=1e8`: the first suggests about `1e-7` relative solution uncertainty, while the second can allow order-one solution error.
+
+Pseudocode for diagnosis:
+
+```text
+compute xhat and residual r
+estimate backward error eta = ||r|| / (||A|| ||xhat|| + ||b||)
+estimate or bound condition number kappa
+report forward warning kappa * eta
+separately state whether chosen algorithm is known to be backward stable
+```
+
+Example contrast: solving a Hilbert-like system by a backward stable method may have tiny backward error but poor coefficients because the matrix is ill-conditioned. Solving a benign least-squares problem by normal equations may introduce avoidable instability because forming `A^T A` squares the condition number. Good interpretation requires both parts: what the problem permits and what the algorithm adds.
+
 ## Common Failure Mode
 
 The common failure is to report a number or formula without the assumptions and verification evidence that make it numerically meaningful. The repair is to write the target, method, error scale, and check before interpreting the result.

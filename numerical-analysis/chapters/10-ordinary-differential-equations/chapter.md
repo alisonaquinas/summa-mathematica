@@ -86,6 +86,29 @@ Adaptive methods compare embedded estimates or refinements to accept, reject, an
 > [!proof]
 > The target fixes what the computation is supposed to approximate. The method and hypotheses say when the approximation is legitimate. The error scale prevents unqualified digit claims. The final check connects the computed object back to the original problem rather than to a copied pattern.
 
+## Teaching Expansion
+
+For `y'=f(t,y)`, explicit Euler is `y_{n+1}=y_n+h f(t_n,y_n)`. Improved Euler and midpoint methods sample an intermediate slope. Classical RK4 uses four stages: `k1=f(t_n,y_n)`, `k2=f(t_n+h/2,y_n+h k1/2)`, `k3=f(t_n+h/2,y_n+h k2/2)`, `k4=f(t_n+h,y_n+h k3)`, then `y_{n+1}=y_n+h(k1+2k2+2k3+k4)/6`.
+
+A step table teaches more than a method name. For `y'=y`, `y(0)=1`, `h=0.1`, Euler gives `y1=1.1`. RK4 gives `1 + 0.1(1 + 2*1.05 + 2*1.0525 + 1.10525)/6 = 1.1051708`, matching `e^0.1` to about seven digits.
+
+Stability is separate from local accuracy. For the test equation `y'=lambda y`, explicit Euler multiplies by `1+h lambda`. If `lambda=-100` and `h=0.05`, the factor is `-4`, so the numerical solution grows in magnitude even though the exact solution decays. Backward Euler gives factor `1/(1-h lambda)`, which is stable for this negative real case but requires solving an implicit equation.
+
+Adaptive methods compare two estimates of different orders from shared stages. If the error estimate is too large, reject the step and retry with smaller `h`; if it is much smaller than tolerance, enlarge `h`. Embedded Runge-Kutta pairs are standard for nonstiff problems. Stiff problems often need implicit Runge-Kutta, backward differentiation formulas, or specialized solvers.
+
+Pseudocode for adaptive stepping:
+
+```text
+while t < T:
+  compute high-order and low-order estimates over proposed h
+  err = scaled norm of their difference
+  if err <= tolerance, accept step and advance
+  choose next h using safety * h * err^(-1/(order+1))
+  if repeated rejections occur, suspect stiffness or bad scaling
+```
+
+Multistep methods reuse previous values; they need startup values and have their own stability regions. No ODE answer is complete without naming local error, global error, stability restriction, and how tolerances scale across components.
+
 ## Common Failure Mode
 
 The common failure is to report a number or formula without the assumptions and verification evidence that make it numerically meaningful. The repair is to write the target, method, error scale, and check before interpreting the result.

@@ -86,6 +86,30 @@ Residual interpretation is clearest for normal matrices; nonnormal eigenproblems
 > [!proof]
 > The target fixes what the computation is supposed to approximate. The method and hypotheses say when the approximation is legitimate. The error scale prevents unqualified digit claims. The final check connects the computed object back to the original problem rather than to a copied pattern.
 
+## Teaching Expansion
+
+The characteristic polynomial is a poor numerical path because coefficient perturbations can move roots badly. Iterative matrix methods use multiplication, orthogonal transformations, and linear solves instead. The Rayleigh quotient `rho(x)=x^T A x / x^T x` is the natural eigenvalue estimate for a trial vector; for symmetric matrices it gives a best scalar fit in the direction `x`.
+
+Power iteration converges at a rate controlled by `|lambda_2/lambda_1|` when there is a unique dominant eigenvalue and the starting vector has a component in its eigenvector direction. For `A=diag(4,2)` and `x0=(1,1)`, repeated multiplication gives `(4,2)`, then `(16,4)`. After normalization, the second component shrinks by about `1/2` each step.
+
+Shifted inverse iteration solves `(A-sigma I)y=x` and normalizes. It targets the eigenvalue nearest `sigma`; convergence improves when the shift is close, but each step requires a linear solve. Rayleigh quotient iteration updates the shift from the current vector and can converge very fast for symmetric problems, but it is a local method.
+
+QR iteration repeatedly factors `A_k=Q_k R_k` and sets `A_{k+1}=R_k Q_k`. This is an orthogonal similarity transformation, so eigenvalues are preserved while the matrix tends toward triangular or diagonal form under appropriate conditions. Production QR first reduces a dense matrix to Hessenberg form, then uses shifts for speed.
+
+Residual interpretation depends on normality. If `r=A x - mu x`, then for a symmetric or normal matrix, a small residual means `mu` is close to some eigenvalue. For nonnormal matrices, small residuals can coexist with sensitive eigenvectors and misleading eigenvalue estimates; pseudospectral behavior matters.
+
+Pseudocode for inverse iteration:
+
+```text
+choose shift sigma and normalized x
+factor A - sigma I once if sigma is fixed
+repeat
+  solve (A - sigma I) y = x
+  x = y / ||y||
+  mu = Rayleigh quotient of x
+  stop when ||A x - mu x|| is small on the chosen scale
+```
+
 ## Common Failure Mode
 
 The common failure is to report a number or formula without the assumptions and verification evidence that make it numerically meaningful. The repair is to write the target, method, error scale, and check before interpreting the result.

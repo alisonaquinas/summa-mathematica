@@ -86,6 +86,26 @@ Richardson extrapolation uses `D(h)=D+c h^p+...` to remove the leading term when
 > [!proof]
 > The target fixes what the computation is supposed to approximate. The method and hypotheses say when the approximation is legitimate. The error scale prevents unqualified digit claims. The final check connects the computed object back to the original problem rather than to a copied pattern.
 
+## Teaching Expansion
+
+Finite-difference formulas come from Taylor expansion. `f(x+h)=f(x)+h f'(x)+h^2 f''(x)/2+...`, so the forward difference is `f'(x)+h f''(x)/2+O(h^2)`. Subtracting `f(x-h)` from `f(x+h)` cancels even terms and gives the central difference `f'(x)+h^2 f'''(x)/6+O(h^4)`.
+
+Endpoint formulas are not optional in tabulated data. At a left endpoint, a second-order one-sided stencil is `(-3f(x)+4f(x+h)-f(x+2h))/(2h)`. Nonuniform stencils are found by solving moment equations so the formula differentiates constants, linears, and other low-degree polynomials correctly.
+
+The useful error model is `C1 h^p + C2 u/h`, or `C1 h^p + noise/h` for measured data. The truncation term decreases as `h` shrinks; roundoff and noise grow because subtraction error is divided by `h`. A step scan should improve, plateau, then deteriorate. The plateau is more trustworthy than the smallest step.
+
+Pseudocode for step selection:
+
+```text
+choose h values decreasing by factor 2
+compute the derivative estimate at each h
+look for predicted order before the plateau
+avoid values after estimates begin oscillating or growing
+use Richardson only inside the asymptotic smooth range
+```
+
+Worked Richardson check: if central estimates for `sin'(0)` are `D(0.2)=0.993347` and `D(0.1)=0.998334`, then `(4D(0.1)-D(0.2))/3 approx 0.999996`. The improvement is justified because the function is smooth and the central-difference leading error is proportional to `h^2`.
+
 ## Common Failure Mode
 
 The common failure is to report a number or formula without the assumptions and verification evidence that make it numerically meaningful. The repair is to write the target, method, error scale, and check before interpreting the result.

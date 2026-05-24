@@ -1,42 +1,71 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:numerical-analysis-route-quadrature",
+      "type": "synthesis",
+      "anchor": "exr:numerical-analysis-numerical-analysis-synthesis-classify-target",
       "difficulty": "routine",
-      "originality_signature": "numerical-analysis-route-quadrature-original",
-      "solution_anchor": "sol:numerical-analysis-route-quadrature"
-    },
-    {
-      "type": "calculation",
-      "anchor": "exr:numerical-analysis-ode-plan",
-      "difficulty": "medium",
-      "originality_signature": "numerical-analysis-ode-plan-original",
-      "solution_anchor": "sol:numerical-analysis-ode-plan"
+      "originality_signature": "numerical-analysis-numerical-analysis-synthesis-classify-target-original",
+      "solution_anchor": "sol:numerical-analysis-numerical-analysis-synthesis-classify-target",
+      "prompt": "Classify targets for root, integral, linear solve, and ODE trajectory and name one diagnostic each."
     },
     {
       "type": "synthesis",
-      "anchor": "exr:numerical-analysis-library-boundary",
+      "anchor": "exr:numerical-analysis-numerical-analysis-synthesis-heat-equation",
+      "difficulty": "medium",
+      "originality_signature": "numerical-analysis-numerical-analysis-synthesis-heat-equation-original",
+      "solution_anchor": "sol:numerical-analysis-numerical-analysis-synthesis-heat-equation",
+      "prompt": "For a 1D heat equation discretization, why might implicit stepping be chosen?"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:numerical-analysis-numerical-analysis-synthesis-finite-volume",
+      "difficulty": "medium",
+      "originality_signature": "numerical-analysis-numerical-analysis-synthesis-finite-volume-original",
+      "solution_anchor": "sol:numerical-analysis-numerical-analysis-synthesis-finite-volume",
+      "prompt": "When is finite volume preferred?"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:numerical-analysis-numerical-analysis-synthesis-hpc-choice",
       "difficulty": "challenge",
-      "originality_signature": "numerical-analysis-library-boundary-original",
-      "solution_anchor": "sol:numerical-analysis-library-boundary"
+      "originality_signature": "numerical-analysis-numerical-analysis-synthesis-hpc-choice-original",
+      "solution_anchor": "sol:numerical-analysis-numerical-analysis-synthesis-hpc-choice",
+      "prompt": "Why can dense direct solving be the wrong algorithm even if mathematically valid?"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:numerical-analysis-numerical-analysis-synthesis-case-study",
+      "difficulty": "challenge",
+      "originality_signature": "numerical-analysis-numerical-analysis-synthesis-case-study-original",
+      "solution_anchor": "sol:numerical-analysis-numerical-analysis-synthesis-case-study",
+      "prompt": "For noisy data then integration, why fit before integrating?"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:numerical-analysis-route-quadrature",
-      "exercise_anchor": "exr:numerical-analysis-route-quadrature",
-      "solution": "Use data-aware quadrature or fit-then-integrate; avoid smooth exact-function assumptions unless justified."
+      "anchor": "sol:numerical-analysis-numerical-analysis-synthesis-classify-target",
+      "exercise_anchor": "exr:numerical-analysis-numerical-analysis-synthesis-classify-target",
+      "solution": "Root: residual/bracket. Integral: refinement. Linear solve: residual/condition. ODE: local error/stability."
     },
     {
-      "anchor": "sol:numerical-analysis-ode-plan",
-      "exercise_anchor": "exr:numerical-analysis-ode-plan",
-      "solution": "Use step refinement, local error estimates, stability checks, invariants, and reference comparisons when available."
+      "anchor": "sol:numerical-analysis-numerical-analysis-synthesis-heat-equation",
+      "exercise_anchor": "exr:numerical-analysis-numerical-analysis-synthesis-heat-equation",
+      "solution": "Explicit stepping has a stability restriction tying dt to dx; implicit stepping allows larger steps but needs linear solves."
     },
     {
-      "anchor": "sol:numerical-analysis-library-boundary",
-      "exercise_anchor": "exr:numerical-analysis-library-boundary",
-      "solution": "It cannot decide whether assumptions, scaling, tolerances, or interpretation match the mathematical target."
+      "anchor": "sol:numerical-analysis-numerical-analysis-synthesis-finite-volume",
+      "exercise_anchor": "exr:numerical-analysis-numerical-analysis-synthesis-finite-volume",
+      "solution": "When conservation through cell fluxes is central, such as transport or fluid models."
+    },
+    {
+      "anchor": "sol:numerical-analysis-numerical-analysis-synthesis-hpc-choice",
+      "exercise_anchor": "exr:numerical-analysis-numerical-analysis-synthesis-hpc-choice",
+      "solution": "Large sparse problems may exceed memory or time; sparse iterative, preconditioned, or multigrid methods scale better."
+    },
+    {
+      "anchor": "sol:numerical-analysis-numerical-analysis-synthesis-case-study",
+      "exercise_anchor": "exr:numerical-analysis-numerical-analysis-synthesis-case-study",
+      "solution": "Interpolation would fit noise. A scaled QR/SVD least-squares fit controls data noise before quadrature on the model."
     }
   ]
 }

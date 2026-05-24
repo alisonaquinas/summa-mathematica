@@ -1,15 +1,19 @@
 # Least Squares Outline
 
 ## Anchor Plan
-- `def:numerical-analysis-least-squares` - Least-squares problem.
-- `def:numerical-analysis-normal-equations` - Normal equations.
-- `def:numerical-analysis-qr-least-squares` - QR least squares.
-- `thm:numerical-analysis-least-squares-test` - chapter-level verification test.
+- def:numerical-analysis-least-squares - retained export anchor.
+- def:numerical-analysis-normal-equations - retained export anchor.
+- def:numerical-analysis-qr-least-squares - retained export anchor.
+- thm:numerical-analysis-least-squares-test - retained export anchor.
 
 ## Section Plan
 
-1. Aquinas-style question, objections, and contrary.
-2. Definitions and method-specific formulas.
-3. Worked examples with numerical checks.
-4. Common failure mode and practice directions.
-5. Replies tied to verification discipline.
+1. Aquinas-style question, objections, contrary, and main definitions.
+2. Source-aligned algorithm formulas and pseudocode.
+3. Worked numerical examples with checks and interpretation.
+4. Error, stability, conditioning, or refinement analysis.
+5. Real exercise prompts with complete solution sidecar entries.
+
+## Added Teaching Coverage
+
+residual orthogonality; normal-equation sensitivity; QR route; SVD rank diagnostics; scaling and coefficient sensitivity

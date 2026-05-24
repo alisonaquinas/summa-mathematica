@@ -87,6 +87,26 @@ Truncation error comes from replacing an infinite or exact mathematical process 
 > [!proof]
 > The target fixes what the computation is supposed to approximate. The method and hypotheses say when the approximation is legitimate. The error scale prevents unqualified digit claims. The final check connects the computed object back to the original problem rather than to a copied pattern.
 
+## Teaching Expansion
+
+Use a toy floating-point system before treating real hardware as black box. In base 10 with precision `p=4`, rounding to nearest sends `12.346` to `1.235 * 10^1` and `0.0012346` to `1.235 * 10^-3`. The same four stored digits have different absolute spacing at different exponents. Machine epsilon describes spacing near `1`; unit roundoff is the one-operation relative-error bound for rounding to nearest.
+
+Rounding modes matter. Chopping biases toward zero; directed rounding can bracket results for interval checks; rounding to nearest gives the usual model `fl(a op b)=(a op b)(1+delta)`. This model assumes no overflow or underflow. If a norm forms `x_i^2` before scaling and `x_i` is near `1e200`, the algorithm can overflow even when the final norm is representable. Safer norm computation first sets `m=max |x_i|`, computes `sqrt(sum (x_i/m)^2)`, then multiplies by `m`.
+
+Roundoff accumulates and sometimes gets amplified. In a benign chain of `n` operations, a first warning is order `n u`; after cancellation, previous absolute errors are divided by a small result. For `1-cos h`, direct subtraction loses digits when `h` is small. The identity `1-cos h=2 sin(h/2)^2` computes the same exact quantity with a safer scale.
+
+Pseudocode for a floating-point check:
+
+```text
+state exact target and input scale
+identify format, precision, and rounding model
+avoid overflow/underflow by scaling if magnitudes are extreme
+avoid cancellation by algebraic reformulation when available
+compare output with residual, invariant, or recomputation at changed precision
+```
+
+Worked tradeoff: if a derivative formula has error model `h^2 + 1e-16/h`, minimizing gives `2h - 1e-16/h^2 = 0`, so `h^3 = 5e-17` and `h approx 3.7e-6`. Smaller `h` is worse after that point. This is why floating-point arithmetic is the foundation for later stability claims, not a detail postponed to programming.
+
 ## Common Failure Mode
 
 The common failure is to report a number or formula without the assumptions and verification evidence that make it numerically meaningful. The repair is to write the target, method, error scale, and check before interpreting the result.

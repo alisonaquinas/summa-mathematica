@@ -1,42 +1,71 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:numerical-analysis-power-rate",
+      "type": "calculation",
+      "anchor": "exr:numerical-analysis-eigenvalue-computation-power-rate",
       "difficulty": "routine",
-      "originality_signature": "numerical-analysis-power-rate-original",
-      "solution_anchor": "sol:numerical-analysis-power-rate"
+      "originality_signature": "numerical-analysis-eigenvalue-computation-power-rate-original",
+      "solution_anchor": "sol:numerical-analysis-eigenvalue-computation-power-rate",
+      "prompt": "For diag(4,2), what factor controls power-method convergence?"
     },
     {
       "type": "calculation",
-      "anchor": "exr:numerical-analysis-inverse-target",
+      "anchor": "exr:numerical-analysis-eigenvalue-computation-rayleigh",
+      "difficulty": "routine",
+      "originality_signature": "numerical-analysis-eigenvalue-computation-rayleigh-original",
+      "solution_anchor": "sol:numerical-analysis-eigenvalue-computation-rayleigh",
+      "prompt": "Compute Rayleigh quotient for A=diag(3,1), x=(1,1)."
+    },
+    {
+      "type": "concept-check",
+      "anchor": "exr:numerical-analysis-eigenvalue-computation-inverse-shift",
       "difficulty": "medium",
-      "originality_signature": "numerical-analysis-inverse-target-original",
-      "solution_anchor": "sol:numerical-analysis-inverse-target"
+      "originality_signature": "numerical-analysis-eigenvalue-computation-inverse-shift-original",
+      "solution_anchor": "sol:numerical-analysis-eigenvalue-computation-inverse-shift",
+      "prompt": "Why does shifted inverse iteration target eigenvalues near sigma?"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:numerical-analysis-residual-meaning",
+      "anchor": "exr:numerical-analysis-eigenvalue-computation-qr-hessenberg",
+      "difficulty": "medium",
+      "originality_signature": "numerical-analysis-eigenvalue-computation-qr-hessenberg-original",
+      "solution_anchor": "sol:numerical-analysis-eigenvalue-computation-qr-hessenberg",
+      "prompt": "Why reduce to Hessenberg form before QR iteration?"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:numerical-analysis-eigenvalue-computation-nonnormal",
       "difficulty": "challenge",
-      "originality_signature": "numerical-analysis-residual-meaning-original",
-      "solution_anchor": "sol:numerical-analysis-residual-meaning"
+      "originality_signature": "numerical-analysis-eigenvalue-computation-nonnormal-original",
+      "solution_anchor": "sol:numerical-analysis-eigenvalue-computation-nonnormal",
+      "prompt": "Why is a small eigen-residual weaker for nonnormal matrices?"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:numerical-analysis-power-rate",
-      "exercise_anchor": "exr:numerical-analysis-power-rate",
-      "solution": "The direction error tends to shrink like `2/5` per step."
+      "anchor": "sol:numerical-analysis-eigenvalue-computation-power-rate",
+      "exercise_anchor": "exr:numerical-analysis-eigenvalue-computation-power-rate",
+      "solution": "The ratio |2/4|=0.5 controls decay of the non-dominant component."
     },
     {
-      "anchor": "sol:numerical-analysis-inverse-target",
-      "exercise_anchor": "exr:numerical-analysis-inverse-target",
-      "solution": "The inverse transform makes eigenvalues near the shift correspond to large transformed eigenvalues."
+      "anchor": "sol:numerical-analysis-eigenvalue-computation-rayleigh",
+      "exercise_anchor": "exr:numerical-analysis-eigenvalue-computation-rayleigh",
+      "solution": "(x^T A x)/(x^T x)=(3+1)/2=2."
     },
     {
-      "anchor": "sol:numerical-analysis-residual-meaning",
-      "exercise_anchor": "exr:numerical-analysis-residual-meaning",
-      "solution": "It is `Av_hat-lambda_hat v_hat`, the defect in the eigen-equation."
+      "anchor": "sol:numerical-analysis-eigenvalue-computation-inverse-shift",
+      "exercise_anchor": "exr:numerical-analysis-eigenvalue-computation-inverse-shift",
+      "solution": "Eigenvalues transform to 1/(lambda-sigma), so the nearest lambda gives the dominant transformed magnitude."
+    },
+    {
+      "anchor": "sol:numerical-analysis-eigenvalue-computation-qr-hessenberg",
+      "exercise_anchor": "exr:numerical-analysis-eigenvalue-computation-qr-hessenberg",
+      "solution": "It preserves eigenvalues by orthogonal similarity and makes each QR step much cheaper."
+    },
+    {
+      "anchor": "sol:numerical-analysis-eigenvalue-computation-nonnormal",
+      "exercise_anchor": "exr:numerical-analysis-eigenvalue-computation-nonnormal",
+      "solution": "Eigenvectors and eigenvalues can be highly sensitive; residual-to-error bounds depend on conditioning of eigenvectors."
     }
   ]
 }

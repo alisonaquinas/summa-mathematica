@@ -1,14 +1,26 @@
 [
   {
-    "id": "ex:sequences-and-series-check",
-    "problem": "Check a constructed sequences-and-series response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:harmonic-warning",
+    "problem": "Explain why `sum 1/n` diverges even though `1/n -> 0`.",
+    "setup": "Use the p-series model.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "The terms satisfy `1/n -> 0`, so the term test does not force divergence.",
+      "The series is a p-series with `p=1`.",
+      "A p-series converges only when `p>1`."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The harmonic series diverges.",
+    "check": "The term limit being zero was treated as necessary, not sufficient."
+  },
+  {
+    "id": "ex:alternating-series-classification",
+    "problem": "Classify `sum (-1)^(n+1)/n`.",
+    "setup": "Check alternating behavior and absolute convergence separately.",
+    "steps": [
+      "The magnitudes `1/n` decrease to `0`, so the alternating series test gives convergence.",
+      "The absolute series is `sum 1/n`, which diverges.",
+      "Therefore the original series is not absolutely convergent."
+    ],
+    "answer": "The series converges conditionally.",
+    "check": "The answer distinguishes conditional from absolute convergence."
   }
 ]

@@ -3,17 +3,42 @@
   "definitions": [
     {
       "id": "def:calculus-sequence-sequences-and-series",
-      "term": "Sequences And Series"
+      "deps": [
+        "def:calculus-sequence-limit"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-sequence-convergence",
+      "deps": [
+        "def:calculus-sequence-sequences-and-series"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-series",
+      "deps": [
+        "def:calculus-sequence-sequence-convergence"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-convergence-test",
+      "deps": [
+        "def:calculus-sequence-series"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:calculus-sequence-sequences-and-series-test",
-      "term": "Sequences And Series Test"
+      "deps": [
+        "def:calculus-sequence-convergence-test"
+      ]
     }
   ],
   "exports": [
     "def:calculus-sequence-sequences-and-series",
+    "def:calculus-sequence-sequence-convergence",
+    "def:calculus-sequence-series",
+    "def:calculus-sequence-convergence-test",
     "thm:calculus-sequence-sequences-and-series-test"
   ]
 }

@@ -1,30 +1,78 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:applications-of-integrals-concept",
+      "type": "routine-area",
+      "anchor": "exr:applications-integrals-area",
       "difficulty": "routine",
-      "originality_signature": "applications-of-integrals-concept-original",
-      "solution_anchor": "sol:applications-of-integrals-concept"
+      "originality_signature": "area-between-curves-small-piece-bounds-units",
+      "solution_anchor": "sol:applications-integrals-area"
+    },
+    {
+      "type": "volume-setup",
+      "anchor": "exr:applications-integrals-volume",
+      "difficulty": "routine",
+      "originality_signature": "washer-shell-slice-direction-axis-check",
+      "solution_anchor": "sol:applications-integrals-volume"
+    },
+    {
+      "type": "physical-model",
+      "anchor": "exr:applications-integrals-work",
+      "difficulty": "medium",
+      "originality_signature": "variable-force-units-signed-work",
+      "solution_anchor": "sol:applications-integrals-work"
+    },
+    {
+      "type": "conceptual-average",
+      "anchor": "exr:applications-integrals-average",
+      "difficulty": "medium",
+      "originality_signature": "average-value-not-endpoint-average",
+      "solution_anchor": "sol:applications-integrals-average"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:applications-of-integrals-synthesis",
-      "difficulty": "medium",
-      "originality_signature": "applications-of-integrals-synthesis-original",
-      "solution_anchor": "sol:applications-of-integrals-synthesis"
+      "anchor": "exr:applications-integrals-mass-moment",
+      "difficulty": "challenge",
+      "originality_signature": "density-moment-center-of-mass-unit-check",
+      "solution_anchor": "sol:applications-integrals-mass-moment"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:applications-integrals-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "bounds-variable-sign-unit-diagnosis",
+      "solution_anchor": "sol:applications-integrals-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:applications-of-integrals-concept",
-      "exercise_anchor": "exr:applications-of-integrals-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:applications-integrals-area",
+      "exercise_anchor": "exr:applications-integrals-area",
+      "solution": "Find intersections, choose vertical or horizontal slices, integrate upper minus lower or right minus left, and verify that the integrand is nonnegative on each subinterval."
     },
     {
-      "anchor": "sol:applications-of-integrals-synthesis",
-      "exercise_anchor": "exr:applications-of-integrals-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:applications-integrals-volume",
+      "exercise_anchor": "exr:applications-integrals-volume",
+      "solution": "State the axis first. Perpendicular slices give disks or washers; parallel slices give shells. Bounds must be in the variable used by the differential."
+    },
+    {
+      "anchor": "sol:applications-integrals-work",
+      "exercise_anchor": "exr:applications-integrals-work",
+      "solution": "Use W = integral F(x) dx on the displacement interval. The answer has force-distance units, and sign depends on whether force and displacement have the same orientation."
+    },
+    {
+      "anchor": "sol:applications-integrals-average",
+      "exercise_anchor": "exr:applications-integrals-average",
+      "solution": "Compute (1/(b-a)) times the integral over [a,b]. The result has the same unit as the function and need not equal the average of endpoint values."
+    },
+    {
+      "anchor": "sol:applications-integrals-mass-moment",
+      "exercise_anchor": "exr:applications-integrals-mass-moment",
+      "solution": "For a rod, m = integral rho(x) dx and M_y = integral x rho(x) dx. The center is x-bar = M_y/m and should lie inside the rod if density is nonnegative."
+    },
+    {
+      "anchor": "sol:applications-integrals-diagnosis",
+      "exercise_anchor": "exr:applications-integrals-diagnosis",
+      "solution": "Check four failure points: the slice variable does not match the bounds, a radius is measured from the wrong axis, a signed integral is used for a positive quantity, or the final unit does not match the requested quantity."
     }
   ]
 }

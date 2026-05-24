@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:power-series-concept",
+      "type": "convergence-interval",
+      "anchor": "exr:power-series-radius-interval",
       "difficulty": "routine",
-      "originality_signature": "power-series-concept-original",
-      "solution_anchor": "sol:power-series-concept"
+      "originality_signature": "calculus-ch10-radius-interval",
+      "solution_anchor": "sol:power-series-radius-interval"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:power-series-synthesis",
+      "type": "endpoint-test",
+      "anchor": "exr:power-series-endpoints",
       "difficulty": "medium",
-      "originality_signature": "power-series-synthesis-original",
-      "solution_anchor": "sol:power-series-synthesis"
+      "originality_signature": "calculus-ch10-endpoint-tests",
+      "solution_anchor": "sol:power-series-endpoints"
+    },
+    {
+      "type": "series-transformation",
+      "anchor": "exr:known-series-transform",
+      "difficulty": "medium",
+      "originality_signature": "calculus-ch10-known-series-transform",
+      "solution_anchor": "sol:known-series-transform"
+    },
+    {
+      "type": "approximation",
+      "anchor": "exr:taylor-error-control",
+      "difficulty": "challenge",
+      "originality_signature": "calculus-ch10-taylor-error-control",
+      "solution_anchor": "sol:taylor-error-control"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:radius-only-error",
+      "difficulty": "medium",
+      "originality_signature": "calculus-ch10-radius-only-error",
+      "solution_anchor": "sol:radius-only-error"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:power-series-concept",
-      "exercise_anchor": "exr:power-series-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:power-series-radius-interval",
+      "exercise_anchor": "exr:power-series-radius-interval",
+      "solution": "Identify the center, apply the ratio or root test to find the radius, then translate the radius into an open interval around the center."
     },
     {
-      "anchor": "sol:power-series-synthesis",
-      "exercise_anchor": "exr:power-series-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:power-series-endpoints",
+      "exercise_anchor": "exr:power-series-endpoints",
+      "solution": "Substitute each endpoint into the original series and test the resulting numerical series separately."
+    },
+    {
+      "anchor": "sol:known-series-transform",
+      "exercise_anchor": "exr:known-series-transform",
+      "solution": "Start from a known series, substitute the new expression, simplify the powers, and transform the convergence condition at the same time."
+    },
+    {
+      "anchor": "sol:taylor-error-control",
+      "exercise_anchor": "exr:taylor-error-control",
+      "solution": "Choose an error estimate appropriate to the series, such as alternating-series error or Taylor remainder, and solve the bound for the required number of terms."
+    },
+    {
+      "anchor": "sol:radius-only-error",
+      "exercise_anchor": "exr:radius-only-error",
+      "solution": "A radius describes only the open convergence interval; the interval of convergence requires separate endpoint decisions."
     }
   ]
 }

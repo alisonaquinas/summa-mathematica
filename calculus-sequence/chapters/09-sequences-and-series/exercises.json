@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:sequences-and-series-concept",
+      "type": "sequence-limit",
+      "anchor": "exr:sequence-convergence-classification",
       "difficulty": "routine",
-      "originality_signature": "sequences-and-series-concept-original",
-      "solution_anchor": "sol:sequences-and-series-concept"
+      "originality_signature": "calculus-ch09-sequence-convergence",
+      "solution_anchor": "sol:sequence-convergence-classification"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:sequences-and-series-synthesis",
+      "type": "divergence-test",
+      "anchor": "exr:term-test-divergence",
+      "difficulty": "routine",
+      "originality_signature": "calculus-ch09-term-test",
+      "solution_anchor": "sol:term-test-divergence"
+    },
+    {
+      "type": "method-selection",
+      "anchor": "exr:series-test-selection",
       "difficulty": "medium",
-      "originality_signature": "sequences-and-series-synthesis-original",
-      "solution_anchor": "sol:sequences-and-series-synthesis"
+      "originality_signature": "calculus-ch09-test-selection",
+      "solution_anchor": "sol:series-test-selection"
+    },
+    {
+      "type": "classification",
+      "anchor": "exr:absolute-conditional-divergent",
+      "difficulty": "medium",
+      "originality_signature": "calculus-ch09-absolute-conditional",
+      "solution_anchor": "sol:absolute-conditional-divergent"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:zero-terms-not-enough",
+      "difficulty": "challenge",
+      "originality_signature": "calculus-ch09-zero-terms-not-enough",
+      "solution_anchor": "sol:zero-terms-not-enough"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:sequences-and-series-concept",
-      "exercise_anchor": "exr:sequences-and-series-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:sequence-convergence-classification",
+      "exercise_anchor": "exr:sequence-convergence-classification",
+      "solution": "Compute or estimate the limit of a_n as n tends to infinity; classify oscillation or unbounded behavior separately from finite convergence."
     },
     {
-      "anchor": "sol:sequences-and-series-synthesis",
-      "exercise_anchor": "exr:sequences-and-series-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:term-test-divergence",
+      "exercise_anchor": "exr:term-test-divergence",
+      "solution": "If a_n does not tend to zero, the series diverges; if a_n tends to zero, choose another convergence test."
+    },
+    {
+      "anchor": "sol:series-test-selection",
+      "exercise_anchor": "exr:series-test-selection",
+      "solution": "Match the structure to the test: geometric or p-model, comparison, integral, alternating, ratio, or root."
+    },
+    {
+      "anchor": "sol:absolute-conditional-divergent",
+      "exercise_anchor": "exr:absolute-conditional-divergent",
+      "solution": "Test the absolute-value series first; if it diverges but the original alternating series converges, the convergence is conditional."
+    },
+    {
+      "anchor": "sol:zero-terms-not-enough",
+      "exercise_anchor": "exr:zero-terms-not-enough",
+      "solution": "The condition a_n -> 0 is necessary for convergence, but examples such as the harmonic series show it is not sufficient."
     }
   ]
 }

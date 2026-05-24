@@ -3,17 +3,42 @@
   "definitions": [
     {
       "id": "def:calculus-sequence-applications-of-integrals",
-      "term": "Applications Of Integrals"
+      "deps": []
+    },
+    {
+      "id": "def:calculus-sequence-integral-application-model",
+      "deps": [
+        "def:calculus-sequence-applications-of-integrals"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-volume-model",
+      "deps": [
+        "def:calculus-sequence-integral-application-model"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-physical-accumulation",
+      "deps": [
+        "def:calculus-sequence-integral-application-model"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:calculus-sequence-applications-of-integrals-test",
-      "term": "Applications Of Integrals Test"
+      "deps": [
+        "def:calculus-sequence-integral-application-model",
+        "def:calculus-sequence-volume-model",
+        "def:calculus-sequence-physical-accumulation"
+      ]
     }
   ],
   "exports": [
     "def:calculus-sequence-applications-of-integrals",
+    "def:calculus-sequence-integral-application-model",
+    "def:calculus-sequence-volume-model",
+    "def:calculus-sequence-physical-accumulation",
     "thm:calculus-sequence-applications-of-integrals-test"
   ]
 }

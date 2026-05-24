@@ -3,17 +3,51 @@
   "definitions": [
     {
       "id": "def:calculus-sequence-power-series",
-      "term": "Power Series"
+      "deps": [
+        "def:calculus-sequence-sequences-and-series"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-radius-of-convergence",
+      "deps": [
+        "def:calculus-sequence-power-series"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-interval-of-convergence",
+      "deps": [
+        "def:calculus-sequence-radius-of-convergence"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-taylor-series",
+      "deps": [
+        "def:calculus-sequence-power-series"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-series-error-control",
+      "deps": [
+        "def:calculus-sequence-taylor-series"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:calculus-sequence-power-series-test",
-      "term": "Power Series Test"
+      "deps": [
+        "def:calculus-sequence-interval-of-convergence",
+        "def:calculus-sequence-taylor-series",
+        "def:calculus-sequence-series-error-control"
+      ]
     }
   ],
   "exports": [
     "def:calculus-sequence-power-series",
+    "def:calculus-sequence-radius-of-convergence",
+    "def:calculus-sequence-interval-of-convergence",
+    "def:calculus-sequence-taylor-series",
+    "def:calculus-sequence-series-error-control",
     "thm:calculus-sequence-power-series-test"
   ]
 }

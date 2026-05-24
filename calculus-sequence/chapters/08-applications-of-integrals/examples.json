@@ -1,14 +1,38 @@
 [
   {
-    "id": "ex:applications-of-integrals-check",
-    "problem": "Check a constructed applications-of-integrals response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:applications-integrals-area-between-curves",
+    "problem": "Find the area enclosed by $y=2x$ and $y=x^2$.",
+    "setup": "The curves meet where $2x=x^2$, so $x=0$ and $x=2$. On this\ninterval $2x\\ge x^2$, so the vertical-slice height is $2x-x^2$.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Name the piece: rectangle height $(2x-x^2)$ and width $dx$.",
+      "Use the intersection points as bounds.",
+      "Integrate the positive height: $\\int_0^2(2x-x^2)\\,dx$."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The area is $\\left[x^2-\\frac{x^3}{3}\\right]_0^2=\\frac{4}{3}$ square units.",
+    "check": "The integrand is nonnegative on $[0,2]$, and area has square-unit\ndimensions."
+  },
+  {
+    "id": "ex:applications-integrals-volume-choice",
+    "problem": "The region under $y=\\sqrt{x}$ on $0\\le x\\le4$ is rotated about\nthe $x$-axis. Set up the volume.",
+    "setup": "Vertical slices are perpendicular to the axis of rotation and\nproduce disks of radius $\\sqrt{x}$.",
+    "steps": [
+      "The disk area is $\\pi(\\sqrt{x})^2=\\pi x$.",
+      "The thickness is $dx$ and the bounds are $0$ to $4$.",
+      "The volume is $\\pi\\int_0^4 x\\,dx$."
+    ],
+    "answer": "$V=8\\pi$ cubic units.",
+    "check": "The radius has length units, so $\\pi r^2\\,dx$ has cubic units."
+  },
+  {
+    "id": "ex:applications-integrals-work-units",
+    "problem": "A spring requires force $F(x)=12x$ newtons to stretch it $x$\nmeters from equilibrium. Find the work to stretch it from $0.1$ m to $0.4$ m.",
+    "setup": "Work is force times displacement. The force varies with $x$, so add\nthin pieces $F(x)\\,dx$.",
+    "steps": [
+      "Use bounds that match the displacement variable: $0.1\\le x\\le0.4$.",
+      "Write $W=\\int_{0.1}^{0.4}12x\\,dx$.",
+      "Compute $6x^2\\big|_{0.1}^{0.4}$."
+    ],
+    "answer": "$W=6(0.16-0.01)=0.9$ joules.",
+    "check": "Newtons times meters are joules, and the positive answer matches a\nstretching force acting in the direction of displacement."
   }
 ]

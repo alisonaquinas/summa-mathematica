@@ -3,9 +3,22 @@ title: Sequences And Series
 status: tested
 sources:
   - calculus-sequence-repo-derived §9
-kg_deps: []
+kg_deps:
+  def:calculus-sequence-sequences-and-series:
+    - def:calculus-sequence-limit
+  def:calculus-sequence-sequence-convergence:
+    - def:calculus-sequence-sequences-and-series
+  def:calculus-sequence-series:
+    - def:calculus-sequence-sequence-convergence
+  def:calculus-sequence-convergence-test:
+    - def:calculus-sequence-series
+  thm:calculus-sequence-sequences-and-series-test:
+    - def:calculus-sequence-convergence-test
 exports:
   - def:calculus-sequence-sequences-and-series
+  - def:calculus-sequence-sequence-convergence
+  - def:calculus-sequence-series
+  - def:calculus-sequence-convergence-test
   - thm:calculus-sequence-sequences-and-series-test
 ---
 
@@ -13,101 +26,102 @@ exports:
 
 ## Question
 
-How should a learner use sequences and series in Calculus: Single and Multivariable without relying on
-memorized patterns?
-
-## Learning Targets
-
-- Identify the mathematical object controlled by sequences and series.
-- State the operation or method that is allowed in this chapter.
-- Check a proposed answer against the original condition, not against memory.
-- Explain one common failure mode and how to avoid it.
-
-## Prerequisites
-
-This chapter assumes the earlier book prerequisites and the preceding chapters
-in this volume. The immediate dependency is conceptual: the learner must know
-what counts as a valid object before applying a method to it.
+How can infinitely many terms produce a finite answer?
 
 ## Objections
 
-One objection says that sequences and series is mainly a list of techniques, so a
-definition-first treatment slows the learner down. Another objection says that
-worked examples are enough because the student can imitate the visible steps.
+One objection says that if the terms of a series go to zero, then the series
+must converge. Another says that all convergence tests are interchangeable.
+Another says that numerical partial sums are enough evidence without a named
+test.
 
 ## On The Contrary
 
-A procedure is reliable only when the object, allowed move, and verification
-test are all visible.
+A series converges only when its sequence of partial sums converges; individual
+terms tending to zero is necessary but not sufficient.
 
 ## Main Answer
 
-> [!def] Sequences And Series Anchor {#def:calculus-sequence-sequences-and-series}
-> Calculus: Single and Multivariable studies functions whose local change, accumulated change, or spatial variation is being measured. This chapter places sequences and series
-> inside that setting and identifies what can be changed, compared, estimated,
-> or proved without changing the claim being made.
+> [!def] Sequences and series {#def:calculus-sequence-sequences-and-series}
+> A sequence is an ordered list of numbers indexed by integers, and a series is
+> the limit problem formed by adding the terms of a sequence.
 
-The useful habit is to separate four pieces.
+The notation `a_n` names the nth term. The notation `sum a_n` asks about the
+limit of partial sums `s_N = a_1 + ... + a_N`. This distinction matters: the
+terms of the harmonic series tend to zero, but its partial sums grow without
+bound.
 
-| Piece | What to ask in this chapter |
-|-------|-----------------------------|
-| Object | Which object in the chapter is actually under discussion? |
-| Allowed move | How may we pass between limits, derivatives, integrals, series, and geometric interpretations? |
-| Invariant | What stays true while the representation changes? |
-| Test | How do we check units, hypotheses, endpoint behavior, and agreement with a simple model? |
+> [!def] Sequence convergence {#def:calculus-sequence-sequence-convergence}
+> A sequence converges to `L` when its terms approach `L` as the index tends to
+> infinity.
 
-For sequences and series, the learner should first name the object and then choose the
-method. This order matters because the same visible symbol can have different
-roles in different contexts: it may be data, a variable, a function, a map, a
-space, a graph, an operator, or a statement. The method is justified only after
-that role is fixed.
+Sequence convergence is a limit question. Oscillation, unbounded growth, or
+settling near two different values prevents convergence.
 
-### Working Method
+> [!def] Series {#def:calculus-sequence-series}
+> A series `sum a_n` converges when the sequence of partial sums converges to a
+> finite limit.
 
-1. Restate the task in the vocabulary of Calculus: Single and Multivariable.
-2. Identify the object and the condition it must satisfy.
-3. Apply the chapter method: pass between limits, derivatives, integrals, series, and geometric interpretations.
-4. Record the invariant or hypothesis that makes the move legitimate.
-5. Check the result: check units, hypotheses, endpoint behavior, and agreement with a simple model.
+Geometric series and p-series are the first reference models. A geometric
+series `sum ar^n` converges when `|r|<1`. A p-series `sum 1/n^p` converges when
+`p>1` and diverges when `p <= 1`.
 
-> [!example] Original worked check {#ex:sequences-and-series-check}
-> **Problem.** Use sequences and series in a small constructed case.
-> **Setup.** For f(t) = t^2 + 3t, the derivative 2t + 3 predicts the instantaneous rate at time t.
-> **Steps.**
-> 1. Name the object.
-> 2. State the allowed move.
-> 3. Carry out the move without dropping hypotheses.
-> 4. Check the result against the original condition.
-> **Answer.** The response is acceptable only when the object, move, invariant,
-> and check are all explicit.
-> **Check.** The verification uses the chapter condition rather than copied
-> wording from a source.
+> [!def] Convergence test {#def:calculus-sequence-convergence-test}
+> A convergence test is a theorem that compares a series to a known behavior or
+> analyzes the terms strongly enough to decide convergence or divergence.
 
-> [!thm] Sequences And Series Test {#thm:calculus-sequence-sequences-and-series-test}
-> A solution using sequences and series is complete when it states the object, names
-> the allowed move, preserves the relevant invariant, and verifies the result
-> by the chapter test.
+Choose the test from the structure. Positive decreasing terms may suggest the
+integral test. A series comparable to a p-series or geometric series suggests
+comparison. Alternating signs suggest the alternating series test. Factorials
+or powers depending on `n` suggest ratio or root tests.
+
+> [!thm] Sequences and series test {#thm:calculus-sequence-sequences-and-series-test}
+> A series solution is complete when it identifies the term structure, checks
+> the basic term test, chooses a convergence test suited to that structure, and
+> states whether the conclusion is convergence, absolute convergence,
+> conditional convergence, or divergence.
 > [!proof]
-> Naming the object fixes the type of claim. Naming the move gives the rule
-> being used. Preserving the invariant prevents a disguised change of problem.
-> The final check shows that the proposed answer satisfies the original
-> condition and not merely a similar-looking exercise.
+> The term test catches the necessary condition `a_n -> 0`. It cannot prove
+> convergence by itself, so a structural test must follow. Comparison and
+> integral tests use known positive models; alternating tests use monotone
+> decreasing magnitudes; ratio and root tests measure exponential or factorial
+> growth. The final classification records what the test actually proves.
 
-## Common Failure Mode
+> [!example] Divergence despite terms tending to zero {#ex:harmonic-warning}
+> **Problem.** Explain why `sum 1/n` diverges even though `1/n -> 0`.
+> **Setup.** Use the p-series model.
+> **Steps.**
+> 1. The terms satisfy `1/n -> 0`, so the term test does not force divergence.
+> 2. The series is a p-series with `p=1`.
+> 3. A p-series converges only when `p>1`.
+> **Answer.** The harmonic series diverges.
+> **Check.** The term limit being zero was treated as necessary, not sufficient.
 
-The most common failure here is using a rule before verifying that the required continuity or differentiability condition holds. The repair is to write the
-object and the test before doing any calculation, proof step, or algorithmic
-transformation.
+> [!example] Alternating classification {#ex:alternating-series-classification}
+> **Problem.** Classify `sum (-1)^(n+1)/n`.
+> **Setup.** Check alternating behavior and absolute convergence separately.
+> **Steps.**
+> 1. The magnitudes `1/n` decrease to `0`, so the alternating series test gives convergence.
+> 2. The absolute series is `sum 1/n`, which diverges.
+> 3. Therefore the original series is not absolutely convergent.
+> **Answer.** The series converges conditionally.
+> **Check.** The answer distinguishes conditional from absolute convergence.
 
-## Practice Directions
+## Practice
 
-- Give one routine example where the chapter method applies directly.
-- Give one near-miss where a hypothesis fails.
-- Explain why the verification test detects the failure.
-- Create a new exercise by changing the object while keeping the same method.
+1. Decide whether a sequence converges, diverges, oscillates, or grows without
+   bound.
+2. Use the term test to detect divergence or to decide that more work is
+   needed.
+3. Choose among geometric, p-series, comparison, integral, alternating, ratio,
+   and root tests.
+4. Classify a series as absolutely convergent, conditionally convergent, or
+   divergent.
+5. Diagnose a solution that treats `a_n -> 0` as proof of convergence.
 
 ## Replies
 
-To the first objection: procedures are included, but they are organized by the
-object and invariant they act on. To the second: examples help after the
-definition is stable; without the definition, imitation has no reliable target.
+To the first objection: terms tending to zero is only the first gate. To the
+second: convergence tests have structural triggers and prove different kinds of
+conclusions. To the third: partial sums can suggest behavior, but a convergence
+claim needs a test that controls all later terms.

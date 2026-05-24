@@ -2,112 +2,484 @@
 title: Group Actions
 status: tested
 sources:
-  - abstract-algebra-repo-derived §5
-kg_deps: []
+  - abstract-algebra-repo-derived
+  - dummit-foote-abstract-algebra section 4.1
+  - dummit-foote-abstract-algebra section 4.3
+  - dummit-foote-abstract-algebra section 4.5
+  - judson-aata Ch. 14
+  - judson-aata Ch. 15
+kg_deps:
+  def:group-action:
+    - 01-groups#def:abstract-algebra-groups
+  def:orbit:
+    - def:group-action
+  def:stabilizer:
+    - def:group-action
+    - 02-subgroups#def:abstract-algebra-subgroups
+  def:fixed-point-set:
+    - def:group-action
+  def:centralizer-conjugacy-class:
+    - def:group-action
+  def:abstract-algebra-group-actions:
+    - def:group-action
+    - def:orbit
+    - def:stabilizer
+  thm:orbits-partition:
+    - def:orbit
+  thm:orbit-stabilizer-theorem:
+    - def:orbit
+    - def:stabilizer
+    - 02-subgroups#thm:lagrange-theorem
+  thm:conjugation-centralizer-class:
+    - def:centralizer-conjugacy-class
+    - thm:orbit-stabilizer-theorem
+  thm:class-equation:
+    - thm:conjugation-centralizer-class
+  thm:burnside-lemma:
+    - def:fixed-point-set
+    - thm:orbit-stabilizer-theorem
+  thm:sylow-counting-entry-point:
+    - thm:conjugation-centralizer-class
+  thm:abstract-algebra-group-actions-test:
+    - thm:orbit-stabilizer-theorem
+    - thm:conjugation-centralizer-class
+    - thm:burnside-lemma
 exports:
   - def:abstract-algebra-group-actions
+  - def:group-action
+  - def:orbit
+  - def:stabilizer
+  - def:fixed-point-set
+  - def:centralizer-conjugacy-class
+  - thm:orbits-partition
+  - thm:orbit-stabilizer-theorem
+  - thm:conjugation-centralizer-class
+  - thm:class-equation
+  - thm:burnside-lemma
+  - thm:sylow-counting-entry-point
   - thm:abstract-algebra-group-actions-test
+  - ex:d4-vertex-action
+  - ex:s3-conjugation-centralizer
+  - ex:burnside-square-colorings
+  - ex:sylow-order-twenty-one
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How should a learner use group actions in Abstract Algebra without relying on
-memorized patterns?
+Whether a group action is only a vocabulary for symmetry, or a method for
+counting, comparing, and constraining finite groups.
 
 ## Learning Targets
 
-- Identify the mathematical object controlled by group actions.
-- State the operation or method that is allowed in this chapter.
-- Check a proposed answer against the original condition, not against memory.
-- Explain one common failure mode and how to avoid it.
+- Define a left group action and translate it into a homomorphism
+  $G\to \operatorname{Sym}(X)$.
+- Compute orbits and stabilizers in actions on sets, vertices, and conjugacy
+  classes.
+- Prove orbit-stabilizer and use it to compute class sizes.
+- Use conjugation to connect centralizers, conjugacy classes, normal subgroups,
+  and the class equation.
+- Apply Burnside's lemma to a finite coloring problem.
+- State the Sylow counting constraints at the point where conjugation actions
+  first make them natural.
 
 ## Prerequisites
 
-This chapter assumes the earlier book prerequisites and the preceding chapters
-in this volume. The immediate dependency is conceptual: the learner must know
-what counts as a valid object before applying a method to it.
+This chapter uses groups from [[01-groups#def:abstract-algebra-groups|Groups]],
+subgroups and Lagrange theorem from
+[[02-subgroups#thm:lagrange-theorem|Subgroups]], and normality from
+[[04-quotient-groups#def:normal-subgroup|Quotient Groups]]. Groups are written
+multiplicatively unless an example says otherwise.
 
 ## Objections
 
-One objection says that group actions is mainly a list of techniques, so a
-definition-first treatment slows the learner down. Another objection says that
-worked examples are enough because the student can imitate the visible steps.
+One objection says that actions add notation but not substance: if a group is
+already known, the action seems to be decoration. Another objection says that
+Burnside's lemma and Sylow constraints are advanced counting tricks and should
+not appear in the first group-actions chapter.
 
 ## On The Contrary
 
-A procedure is reliable only when the object, allowed move, and verification
-test are all visible.
+The same symmetry can be studied by watching what it moves. Orbits measure the
+places an element may be sent, stabilizers measure the symmetries that leave it
+fixed, and orbit-stabilizer turns this into a divisibility statement
+[cite: dummit-foote-abstract-algebra section 4.1] [cite: judson-aata Ch. 14].
 
-## Main Answer
+## I Answer That
 
-> [!def] Group Actions Anchor {#def:abstract-algebra-group-actions}
-> Abstract Algebra studies sets equipped with operations, maps, quotients, and universal properties. This chapter places group actions
-> inside that setting and identifies what can be changed, compared, estimated,
-> or proved without changing the claim being made.
+A group action is a representation of group elements as permutations of a set.
+It converts internal algebra into visible motion. The essential questions are:
+what is being moved, what remains fixed, and how many ways can the same result
+be reached?
 
-The useful habit is to separate four pieces.
+> [!def] Group action {#def:group-action}
+> Let $G$ be a group and $X$ a set. A **left action** of $G$ on $X$ is a map
+> $G\times X\to X$, written $(g,x)\mapsto g\cdot x$, such that
+> $$
+> e\cdot x=x,\qquad (gh)\cdot x=g\cdot(h\cdot x)
+> $$
+> for all $g,h\in G$ and $x\in X$. Equivalently, an action is a homomorphism
+> $G\to \operatorname{Sym}(X)$, where $g$ is sent to the permutation
+> $x\mapsto g\cdot x$ [cite: dummit-foote-abstract-algebra section 4.1]
+> [cite: judson-aata Ch. 14].
 
-| Piece | What to ask in this chapter |
-|-------|-----------------------------|
-| Object | Which object in the chapter is actually under discussion? |
-| Allowed move | How may we identify the structure preserved by a map or created by a quotient? |
-| Invariant | What stays true while the representation changes? |
-| Test | How do we check closure, identities, inverses, operation compatibility, and defining relations? |
+The two axioms prevent false motion. The identity element must do nothing, and
+the product $gh$ must act in the same way as first applying $h$ and then
+applying $g$. When either rule fails, there may be functions $X\to X$, but
+there is no group action.
 
-For group actions, the learner should first name the object and then choose the
-method. This order matters because the same visible symbol can have different
-roles in different contexts: it may be data, a variable, a function, a map, a
-space, a graph, an operator, or a statement. The method is justified only after
-that role is fixed.
+> [!def] Orbits {#def:orbit}
+> For an action of $G$ on $X$ and $x\in X$, the **orbit** of $x$ is
+> $$
+> G\cdot x=\{g\cdot x:g\in G\}.
+> $$
+> It is the set of all positions reachable from $x$ by elements of $G$
+> [cite: judson-aata Ch. 14.1].
+
+> [!def] Stabilizers {#def:stabilizer}
+> For an action of $G$ on $X$ and $x\in X$, the **stabilizer** of $x$ is
+> $$
+> G_x=\operatorname{Stab}_G(x)=\{g\in G:g\cdot x=x\}.
+> $$
+> It is a subgroup of $G$: the identity fixes $x$, products of elements fixing
+> $x$ still fix $x$, and inverses of elements fixing $x$ also fix $x$
+> [cite: dummit-foote-abstract-algebra section 4.1]
+> [cite: judson-aata Ch. 14.2].
+
+> [!def] Fixed point set {#def:fixed-point-set}
+> For $g\in G$, the **fixed point set** of $g$ is
+> $$
+> \operatorname{Fix}(g)=\{x\in X:g\cdot x=x\}.
+> $$
+> Stabilizers fix one point and vary the group element; fixed point sets fix
+> one group element and vary the point. Burnside's lemma counts with the
+> second viewpoint [cite: judson-aata Ch. 14.4].
+
+> [!def] Group actions chapter anchor {#def:abstract-algebra-group-actions}
+> In this chapter, **group actions** means the finite-group toolkit built from
+> actions, orbits, stabilizers, conjugation, class equations, Burnside counting,
+> and the Sylow-counting entry point.
+
+## Orbits And Stabilizers
+
+> [!thm] Orbits partition the acted-on set {#thm:orbits-partition}
+> If $G$ acts on $X$, then the orbits form a partition of $X$.
+>
+> [!proof]
+> Define $x\sim y$ when $y=g\cdot x$ for some $g\in G$. Reflexivity follows
+> from $x=e\cdot x$. Symmetry follows because if $y=g\cdot x$, then
+> $x=g^{-1}\cdot y$. Transitivity follows because if $y=g\cdot x$ and
+> $z=h\cdot y$, then $z=(hg)\cdot x$. Thus $\sim$ is an equivalence relation,
+> and its equivalence classes are exactly the orbits.
+
+> [!thm] Orbit-stabilizer theorem {#thm:orbit-stabilizer-theorem}
+> Let a finite group $G$ act on $X$. For every $x\in X$,
+> $$
+> |G|=|G\cdot x|\,|\operatorname{Stab}_G(x)|.
+> $$
+> Equivalently, the orbit of $x$ is in bijection with the left cosets
+> $G/\operatorname{Stab}_G(x)$.
+>
+> [!proof]
+> Let $H=\operatorname{Stab}_G(x)$. Define
+> $\Phi:G/H\to G\cdot x$ by $\Phi(gH)=g\cdot x$.
+>
+> This is well-defined. If $gH=hH$, then $h^{-1}g\in H$, so
+> $(h^{-1}g)\cdot x=x$. Applying $h$ gives $g\cdot x=h\cdot x$.
+>
+> The map is surjective by the definition of the orbit. It is injective because
+> if $g\cdot x=h\cdot x$, then $h^{-1}g\cdot x=x$, so $h^{-1}g\in H$, hence
+> $gH=hH$.
+>
+> Therefore $G/H$ and $G\cdot x$ have the same size. Since
+> $|G/H|=|G|/|H|$ by Lagrange theorem, the formula follows.
+
+> [!example] Vertices of a square {#ex:d4-vertex-action}
+> **Problem.** Let $D_4$ act on the four vertices of a square. Find the orbit
+> and stabilizer of vertex $1$.
+> **Setup.** Label the vertices $1,2,3,4$ around the square. The dihedral group
+> $D_4$ has $8$ elements: four rotations and four reflections.
+> **Steps.**
+> 1. Rotations send vertex $1$ to each of the four vertices.
+> 2. Hence the orbit of $1$ is $\{1,2,3,4\}$.
+> 3. The elements fixing vertex $1$ are the identity and the reflection across the diagonal through vertices $1$ and $3$.
+> **Answer.** $|D_4\cdot 1|=4$ and
+> $|\operatorname{Stab}_{D_4}(1)|=2$.
+> **Check.** Orbit-stabilizer gives $4\cdot 2=8=|D_4|$.
+
+## Conjugation And The Class Equation
+
+Groups act on themselves in several ways. The most important internal action
+is conjugation:
+$$
+g\cdot x=gxg^{-1}.
+$$
+It records which elements are the same after a change of coordinates inside the
+group.
+
+> [!def] Centralizers and conjugacy classes {#def:centralizer-conjugacy-class}
+> For $x\in G$, the **centralizer** of $x$ is
+> $$
+> C_G(x)=\{g\in G:gx=xg\}.
+> $$
+> The **conjugacy class** of $x$ is
+> $$
+> \operatorname{Cl}_G(x)=\{gxg^{-1}:g\in G\}.
+> $$
+> A subset closed under conjugation is a union of conjugacy classes. In
+> particular, a normal subgroup is a union of conjugacy classes
+> [cite: dummit-foote-abstract-algebra section 4.1].
+
+> [!thm] Conjugation turns stabilizers into centralizers {#thm:conjugation-centralizer-class}
+> Under the conjugation action of $G$ on itself, the orbit of $x$ is
+> $\operatorname{Cl}_G(x)$ and the stabilizer of $x$ is $C_G(x)$. Therefore,
+> for finite $G$,
+> $$
+> |\operatorname{Cl}_G(x)|=[G:C_G(x)].
+> $$
+>
+> [!proof]
+> The orbit of $x$ under conjugation is exactly
+> $\{gxg^{-1}:g\in G\}$, which is the conjugacy class. The stabilizer consists
+> of all $g$ such that $gxg^{-1}=x$. This condition is equivalent to
+> $gx=xg$, so the stabilizer is $C_G(x)$. Orbit-stabilizer now gives
+> $|\operatorname{Cl}_G(x)|=|G|/|C_G(x)|=[G:C_G(x)]$.
+
+> [!example] A transposition in $S_3$ {#ex:s3-conjugation-centralizer}
+> **Problem.** Compute the conjugacy class and centralizer of $(12)$ in $S_3$.
+> **Setup.** Conjugating a permutation relabels the symbols it moves.
+> **Steps.**
+> 1. The conjugates of $(12)$ are the three transpositions $(12),(13),(23)$.
+> 2. The elements commuting with $(12)$ are $e$ and $(12)$.
+> 3. Thus $|\operatorname{Cl}_{S_3}((12))|=3$ and $|C_{S_3}((12))|=2$.
+> **Answer.** $\operatorname{Cl}_{S_3}((12))=\{(12),(13),(23)\}$ and
+> $C_{S_3}((12))=\{e,(12)\}$.
+> **Check.** $3\cdot 2=6=|S_3|$, matching orbit-stabilizer.
+
+> [!thm] Class equation {#thm:class-equation}
+> Let $G$ be finite and let $Z(G)$ be its center. If
+> $x_1,\ldots,x_r$ are representatives for the noncentral conjugacy classes,
+> then
+> $$
+> |G|=|Z(G)|+\sum_{i=1}^r [G:C_G(x_i)].
+> $$
+>
+> [!proof]
+> The conjugacy classes partition $G$. An element has a one-element conjugacy
+> class exactly when it commutes with every element of $G$, that is, when it
+> lies in $Z(G)$. Every other conjugacy class has size
+> $[G:C_G(x_i)]$ by the conjugation-centralizer theorem. Adding the sizes of
+> all classes gives the formula.
+
+For $S_3$, the class equation is
+$$
+6=1+3+2,
+$$
+coming from $\{e\}$, the three transpositions, and the two $3$-cycles. This
+small example explains why class equations are structural, not merely
+enumerative: centralizers control class sizes.
+
+## Burnside Counting
+
+Orbit-stabilizer counts the size of one orbit. Burnside's lemma counts how
+many orbits an action has. It is useful when the objects are colorings,
+arrangements, or configurations considered the same up to symmetry.
+
+> [!thm] Burnside's lemma {#thm:burnside-lemma}
+> Let a finite group $G$ act on a finite set $X$. The number of orbits is
+> $$
+> \frac{1}{|G|}\sum_{g\in G}|\operatorname{Fix}(g)|.
+> $$
+> This result is also called the Cauchy-Frobenius lemma
+> [cite: dummit-foote-abstract-algebra section 4.3]
+> [cite: judson-aata Ch. 14.4].
+>
+> [!proof]
+> Count the pairs $(g,x)\in G\times X$ such that $g\cdot x=x$. Counting first
+> by $g$ gives $\sum_{g\in G}|\operatorname{Fix}(g)|$. Counting first by $x$
+> gives $\sum_{x\in X}|\operatorname{Stab}_G(x)|$.
+>
+> Now split $X$ into orbits. If $O=G\cdot x$, then every point of $O$ has a
+> stabilizer of size $|G|/|O|$ by orbit-stabilizer. Therefore the total
+> stabilizer contribution from that orbit is
+> $|O|\cdot |G|/|O|=|G|$. Each orbit contributes exactly $|G|$ to the pair
+> count, so dividing by $|G|$ gives the number of orbits.
+
+> [!example] Two-colorings of a square {#ex:burnside-square-colorings}
+> **Problem.** Count the colorings of the four vertices of a square with two
+> colors, up to all symmetries of the square.
+> **Setup.** Let $D_4$ act on the $2^4=16$ vertex colorings.
+> **Steps.**
+> 1. The identity fixes all $16$ colorings.
+> 2. Rotations by $90^\circ$ and $270^\circ$ each fix $2$ colorings; rotation by $180^\circ$ fixes $4$.
+> 3. The two diagonal reflections fix $8$ colorings each; the two midline reflections fix $4$ colorings each.
+> **Answer.** Burnside's average is
+> $$
+> \frac{16+2+2+4+8+8+4+4}{8}=6.
+> $$
+> There are $6$ colorings up to dihedral symmetry.
+> **Check.** The answer is an integer because it counts orbits, not fixed
+> colorings of a single symmetry.
+
+## Sylow Entry Point
+
+Sylow theory is not proved in this chapter, but its counting constraints belong
+here because their natural language is action by conjugation on subgroups.
+
+> [!thm] Sylow counting entry point {#thm:sylow-counting-entry-point}
+> Let $|G|=p^a m$ with $p$ prime and $\gcd(p,m)=1$. A Sylow $p$-subgroup is a
+> subgroup of order $p^a$. The Sylow theorems assert:
+>
+> 1. at least one Sylow $p$-subgroup exists;
+> 2. all Sylow $p$-subgroups are conjugate;
+> 3. the number $n_p$ of Sylow $p$-subgroups satisfies
+> $n_p\mid m$ and $n_p\equiv 1\pmod p$.
+>
+> In particular, if $n_p=1$, then the unique Sylow $p$-subgroup is normal
+> [cite: dummit-foote-abstract-algebra section 4.5]
+> [cite: judson-aata Ch. 15].
+
+> [!example] Order $21$ constraint {#ex:sylow-order-twenty-one}
+> **Problem.** Let $|G|=21$. What does Sylow theory force about subgroups of
+> order $7$?
+> **Setup.** Here $21=3\cdot 7$, so for $p=7$ we have $a=1$ and $m=3$.
+> **Steps.**
+> 1. Sylow gives $n_7\mid 3$.
+> 2. Sylow also gives $n_7\equiv 1\pmod 7$.
+> 3. The only divisor of $3$ congruent to $1$ modulo $7$ is $1$.
+> **Answer.** $G$ has a unique subgroup of order $7$, and it is normal.
+> **Check.** The conclusion uses both constraints. Divisibility alone would
+> allow $n_7=3$, but the congruence excludes it.
+
+> [!thm] Group action test {#thm:abstract-algebra-group-actions-test}
+> A group-action solution is complete when it names the acting group and acted
+> set, verifies the action rule if the action is new, computes the orbit and
+> stabilizer appropriate to the question, invokes orbit-stabilizer only for a
+> finite orbit/counting step, and uses Burnside or Sylow constraints only after
+> their finiteness and divisibility hypotheses are stated.
 
 ### Working Method
 
-1. Restate the task in the vocabulary of Abstract Algebra.
-2. Identify the object and the condition it must satisfy.
-3. Apply the chapter method: identify the structure preserved by a map or created by a quotient.
-4. Record the invariant or hypothesis that makes the move legitimate.
-5. Check the result: check closure, identities, inverses, operation compatibility, and defining relations.
-
-> [!example] Original worked check {#ex:group-actions-check}
-> **Problem.** Use group actions in a small constructed case.
-> **Setup.** Integers modulo 5 form a group under addition because every class has an additive inverse.
-> **Steps.**
-> 1. Name the object.
-> 2. State the allowed move.
-> 3. Carry out the move without dropping hypotheses.
-> 4. Check the result against the original condition.
-> **Answer.** The response is acceptable only when the object, move, invariant,
-> and check are all explicit.
-> **Check.** The verification uses the chapter condition rather than copied
-> wording from a source.
-
-> [!thm] Group Actions Test {#thm:abstract-algebra-group-actions-test}
-> A solution using group actions is complete when it states the object, names
-> the allowed move, preserves the relevant invariant, and verifies the result
-> by the chapter test.
-> [!proof]
-> Naming the object fixes the type of claim. Naming the move gives the rule
-> being used. Preserving the invariant prevents a disguised change of problem.
-> The final check shows that the proposed answer satisfies the original
-> condition and not merely a similar-looking exercise.
+1. Name $G$, $X$, and the formula for $g\cdot x$.
+2. Check $e\cdot x=x$ and $(gh)\cdot x=g\cdot(h\cdot x)$ if the action is not
+   standard.
+3. Compute orbits by asking where a point can move.
+4. Compute stabilizers by asking which group elements fix the point.
+5. For conjugation, translate stabilizers into centralizers and orbits into
+   conjugacy classes.
+6. For Burnside, list group elements by fixed-point behavior, then average.
+7. For Sylow entry questions, factor $|G|=p^a m$ and use both
+   $n_p\mid m$ and $n_p\equiv 1\pmod p$.
 
 ## Common Failure Mode
 
-The most common failure here is proving a property of elements while forgetting compatibility with the operation. The repair is to write the
-object and the test before doing any calculation, proof step, or algorithmic
-transformation.
+The most common failure is swapping orbit and stabilizer. An orbit lives in the
+acted-on set $X$; a stabilizer lives inside the group $G$. Their sizes multiply
+to $|G|$ in the finite case, but they are not the same kind of object.
 
-## Practice Directions
+## Exercises
 
-- Give one routine example where the chapter method applies directly.
-- Give one near-miss where a hypothesis fails.
-- Explain why the verification test detects the failure.
-- Create a new exercise by changing the object while keeping the same method.
+**Exercise 1 {#exr:d4-vertex-orbit-stabilizer}.** Let $D_4$ act on the vertices
+$\{1,2,3,4\}$ of a square. Compute the orbit and stabilizer of vertex $2$ and
+verify orbit-stabilizer.
+
+**Exercise 2 {#exr:action-kernel-concept}.** For an action of $G$ on $X$, define
+the kernel
+$$
+K=\{g\in G:g\cdot x=x\text{ for every }x\in X\}.
+$$
+Explain why $K$ is a normal subgroup of $G$, and explain what it means for the
+action to be faithful.
+
+**Exercise 3 {#exr:orbit-stabilizer-proof}.** Prove orbit-stabilizer by
+constructing a bijection from cosets of $\operatorname{Stab}_G(x)$ to the orbit
+$G\cdot x$.
+
+**Exercise 4 {#exr:s3-three-cycle-conjugation}.** In the conjugation action of
+$S_3$ on itself, compute the conjugacy class and centralizer of $(123)$.
+
+**Exercise 5 {#exr:s3-class-equation}.** Use the conjugacy classes of $S_3$ to
+write its class equation and identify its center.
+
+**Exercise 6 {#exr:burnside-square-edge-colorings}.** Count the colorings of
+the four edges of a square with two colors, up to the full dihedral group
+$D_4$.
+
+**Exercise 7 {#exr:sylow-order-twenty-one}.** Let $|G|=21$. State all possible
+values of $n_7$ and $n_3$ permitted by the Sylow divisibility and congruence
+conditions.
+
+**Exercise 8 {#exr:orbit-stabilizer-error}.** A student says: "In the action of
+$D_4$ on square vertices, the orbit of a vertex has $4$ elements, so the
+stabilizer also has $4$ elements." Diagnose the error.
+
+## Complete Solutions
+
+**Solution 1 {#sol:d4-vertex-orbit-stabilizer}.** The orbit of vertex $2$ is
+all four vertices, since rotations move $2$ to every vertex. The stabilizer has
+two elements: the identity and the reflection across the diagonal through
+vertices $2$ and $4$. Thus
+$|D_4\cdot 2|=4$, $|\operatorname{Stab}_{D_4}(2)|=2$, and
+$4\cdot 2=8=|D_4|$.
+
+**Solution 2 {#sol:action-kernel-concept}.** The kernel is the kernel of the
+homomorphism $G\to\operatorname{Sym}(X)$ induced by the action, so it is normal.
+Directly, if $k$ fixes every $x$ and $g\in G$, then
+$(gkg^{-1})\cdot x=g\cdot(k\cdot(g^{-1}\cdot x))=g\cdot(g^{-1}\cdot x)=x$.
+Thus $gkg^{-1}\in K$. The action is faithful when $K=\{e\}$, meaning no
+nonidentity element acts as the identity permutation on $X$.
+
+**Solution 3 {#sol:orbit-stabilizer-proof}.** Let
+$H=\operatorname{Stab}_G(x)$. Define $\Phi:G/H\to G\cdot x$ by
+$\Phi(gH)=g\cdot x$. If $gH=hH$, then $h^{-1}g\in H$, so
+$g\cdot x=h\cdot x$; hence the map is well-defined. It is surjective by the
+definition of orbit. If $g\cdot x=h\cdot x$, then $h^{-1}g\in H$, so $gH=hH$;
+hence it is injective. Therefore $|G\cdot x|=[G:H]$, giving
+$|G|=|G\cdot x||H|$ when $G$ is finite.
+
+**Solution 4 {#sol:s3-three-cycle-conjugation}.** The conjugates of $(123)$ are
+the two $3$-cycles $(123)$ and $(132)$. Its centralizer is
+$\langle(123)\rangle=\{e,(123),(132)\}$, since the powers of $(123)$ commute
+with it and the centralizer size must be $6/2=3$. Thus the class has size $2$
+and the centralizer has size $3$.
+
+**Solution 5 {#sol:s3-class-equation}.** The conjugacy classes are
+$\{e\}$, $\{(12),(13),(23)\}$, and $\{(123),(132)\}$. Thus
+$$
+|S_3|=1+3+2.
+$$
+Only $e$ has a one-element conjugacy class, so $Z(S_3)=\{e\}$.
+
+**Solution 6 {#sol:burnside-square-edge-colorings}.** The action on four edges
+has the same cycle types as the action on four vertices. The fixed-coloring
+counts are $16$ for the identity, $2$ for each $90^\circ$ rotation, $4$ for
+the $180^\circ$ rotation, $8$ for each reflection across midpoints of opposite
+edges, and $4$ for each reflection across opposite vertices. The average is
+$$
+\frac{16+2+2+4+8+8+4+4}{8}=6.
+$$
+So there are $6$ edge colorings up to dihedral symmetry.
+
+**Solution 7 {#sol:sylow-order-twenty-one}.** For $p=7$, $n_7\mid 3$ and
+$n_7\equiv 1\pmod 7$, so $n_7=1$. For $p=3$, $n_3\mid 7$ and
+$n_3\equiv 1\pmod 3$, so $n_3\in\{1,7\}$. Thus the subgroup of order $7$ is
+forced to be normal, while the Sylow $3$-subgroups are not forced to be unique
+by these constraints alone.
+
+**Solution 8 {#sol:orbit-stabilizer-error}.** The student confused the orbit
+with the stabilizer. The orbit is a subset of the vertex set and has size $4$.
+The stabilizer is a subgroup of $D_4$. Orbit-stabilizer gives
+$4\cdot |\operatorname{Stab}_{D_4}(v)|=8$, so the stabilizer has size $2$, not
+$4$.
 
 ## Replies
 
-To the first objection: procedures are included, but they are organized by the
-object and invariant they act on. To the second: examples help after the
-definition is stable; without the definition, imitation has no reliable target.
+To the first objection: actions are not decoration. They expose the way a group
+permutes a set, and orbit-stabilizer turns that motion into exact divisibility
+and counting information.
+
+To the second objection: Burnside's lemma and Sylow counting are introduced
+only at their natural entry point. Burnside uses fixed points of a finite
+action; Sylow counting uses conjugation on subgroups and requires the precise
+constraints $n_p\mid m$ and $n_p\equiv 1\pmod p$.

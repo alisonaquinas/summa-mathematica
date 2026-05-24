@@ -83,12 +83,21 @@ topics:
   - 04-quotient-groups#thm:abstract-algebra-quotient-groups-test
 - id: topic-group-actions
   source: abstract-algebra-repo-derived
-  source_note: Repo-derived source records the teaching intent for Group Actions.
+  source_note: Repo-derived clean-room source remains the drafting spine. Real-source verification maps group actions, orbits, stabilizers, orbit-stabilizer, conjugation, centralizers, class equation, Burnside/Cauchy-Frobenius counting, and Sylow counting constraints to Dummit-Foote Part I Ch. 4 and Judson Ch. 14-15 as boundary and pedagogy checks. The chapter now includes original D4, S3, Burnside, and Sylow entry examples plus complete exercises.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
   - 05-group-actions#def:abstract-algebra-group-actions
+  - 05-group-actions#def:group-action
+  - 05-group-actions#def:orbit
+  - 05-group-actions#def:stabilizer
+  - 05-group-actions#def:centralizer-conjugacy-class
+  - 05-group-actions#thm:orbit-stabilizer-theorem
+  - 05-group-actions#thm:conjugation-centralizer-class
+  - 05-group-actions#thm:class-equation
+  - 05-group-actions#thm:burnside-lemma
+  - 05-group-actions#thm:sylow-counting-entry-point
   - 05-group-actions#thm:abstract-algebra-group-actions-test
 - id: topic-rings
   source: abstract-algebra-repo-derived

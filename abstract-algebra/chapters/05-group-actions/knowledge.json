@@ -2,18 +2,112 @@
   "chapter": "05-group-actions",
   "definitions": [
     {
+      "id": "def:group-action",
+      "deps": [
+        "01-groups#def:abstract-algebra-groups"
+      ]
+    },
+    {
+      "id": "def:orbit",
+      "deps": [
+        "def:group-action"
+      ]
+    },
+    {
+      "id": "def:stabilizer",
+      "deps": [
+        "def:group-action",
+        "02-subgroups#def:abstract-algebra-subgroups"
+      ]
+    },
+    {
+      "id": "def:fixed-point-set",
+      "deps": [
+        "def:group-action"
+      ]
+    },
+    {
       "id": "def:abstract-algebra-group-actions",
-      "term": "Group Actions"
+      "deps": [
+        "def:group-action",
+        "def:orbit",
+        "def:stabilizer"
+      ]
+    },
+    {
+      "id": "def:centralizer-conjugacy-class",
+      "deps": [
+        "def:group-action"
+      ]
     }
   ],
   "theorems": [
     {
+      "id": "thm:orbits-partition",
+      "deps": [
+        "def:orbit"
+      ]
+    },
+    {
+      "id": "thm:orbit-stabilizer-theorem",
+      "deps": [
+        "def:orbit",
+        "def:stabilizer",
+        "02-subgroups#thm:lagrange-theorem"
+      ]
+    },
+    {
+      "id": "thm:conjugation-centralizer-class",
+      "deps": [
+        "def:centralizer-conjugacy-class",
+        "thm:orbit-stabilizer-theorem"
+      ]
+    },
+    {
+      "id": "thm:class-equation",
+      "deps": [
+        "thm:conjugation-centralizer-class"
+      ]
+    },
+    {
+      "id": "thm:burnside-lemma",
+      "deps": [
+        "def:fixed-point-set",
+        "thm:orbit-stabilizer-theorem"
+      ]
+    },
+    {
+      "id": "thm:sylow-counting-entry-point",
+      "deps": [
+        "thm:conjugation-centralizer-class"
+      ]
+    },
+    {
       "id": "thm:abstract-algebra-group-actions-test",
-      "term": "Group Actions Test"
+      "deps": [
+        "thm:orbit-stabilizer-theorem",
+        "thm:conjugation-centralizer-class",
+        "thm:burnside-lemma"
+      ]
     }
   ],
   "exports": [
     "def:abstract-algebra-group-actions",
-    "thm:abstract-algebra-group-actions-test"
+    "def:group-action",
+    "def:orbit",
+    "def:stabilizer",
+    "def:fixed-point-set",
+    "def:centralizer-conjugacy-class",
+    "thm:orbits-partition",
+    "thm:orbit-stabilizer-theorem",
+    "thm:conjugation-centralizer-class",
+    "thm:class-equation",
+    "thm:burnside-lemma",
+    "thm:sylow-counting-entry-point",
+    "thm:abstract-algebra-group-actions-test",
+    "ex:d4-vertex-action",
+    "ex:s3-conjugation-centralizer",
+    "ex:burnside-square-colorings",
+    "ex:sylow-order-twenty-one"
   ]
 }

@@ -1,30 +1,110 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:group-actions-concept",
+      "type": "routine-orbit-stabilizer",
+      "anchor": "exr:d4-vertex-orbit-stabilizer",
       "difficulty": "routine",
-      "originality_signature": "group-actions-concept-original",
-      "solution_anchor": "sol:group-actions-concept"
+      "originality_signature": "d4-vertex-two-orbit-stabilizer-diagonal-reflection",
+      "solution_anchor": "sol:d4-vertex-orbit-stabilizer",
+      "problem": "Let D_4 act on the vertices {1,2,3,4} of a square. Compute the orbit and stabilizer of vertex 2 and verify orbit-stabilizer."
+    },
+    {
+      "type": "conceptual-kernel",
+      "anchor": "exr:action-kernel-concept",
+      "difficulty": "medium",
+      "originality_signature": "action-kernel-normality-faithfulness-direct-conjugation-proof",
+      "solution_anchor": "sol:action-kernel-concept",
+      "problem": "For an action of G on X, prove the kernel K={g in G : g.x=x for every x in X} is normal and explain faithfulness."
+    },
+    {
+      "type": "proof",
+      "anchor": "exr:orbit-stabilizer-proof",
+      "difficulty": "medium",
+      "originality_signature": "coset-bijection-proof-orbit-stabilizer",
+      "solution_anchor": "sol:orbit-stabilizer-proof",
+      "problem": "Prove orbit-stabilizer by constructing a bijection from cosets of Stab_G(x) to G.x."
+    },
+    {
+      "type": "conjugation-computation",
+      "anchor": "exr:s3-three-cycle-conjugation",
+      "difficulty": "routine",
+      "originality_signature": "s3-three-cycle-class-centralizer",
+      "solution_anchor": "sol:s3-three-cycle-conjugation",
+      "problem": "In the conjugation action of S_3 on itself, compute the conjugacy class and centralizer of (123)."
     },
     {
       "type": "synthesis",
-      "anchor": "exr:group-actions-synthesis",
+      "anchor": "exr:s3-class-equation",
       "difficulty": "medium",
-      "originality_signature": "group-actions-synthesis-original",
-      "solution_anchor": "sol:group-actions-synthesis"
+      "originality_signature": "s3-class-equation-center-from-classes",
+      "solution_anchor": "sol:s3-class-equation",
+      "problem": "Use the conjugacy classes of S_3 to write its class equation and identify its center."
+    },
+    {
+      "type": "burnside-counting",
+      "anchor": "exr:burnside-square-edge-colorings",
+      "difficulty": "medium",
+      "originality_signature": "burnside-two-color-square-edge-colorings-d4",
+      "solution_anchor": "sol:burnside-square-edge-colorings",
+      "problem": "Count the colorings of the four edges of a square with two colors up to the full dihedral group D_4."
+    },
+    {
+      "type": "sylow-entry",
+      "anchor": "exr:sylow-order-twenty-one",
+      "difficulty": "medium",
+      "originality_signature": "order-21-sylow-n7-n3-constraints",
+      "solution_anchor": "sol:sylow-order-twenty-one",
+      "problem": "Let |G|=21. State all possible values of n_7 and n_3 permitted by Sylow divisibility and congruence."
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:orbit-stabilizer-error",
+      "difficulty": "routine",
+      "originality_signature": "d4-orbit-stabilizer-size-confusion",
+      "solution_anchor": "sol:orbit-stabilizer-error",
+      "problem": "A student says the D_4 orbit of a square vertex has 4 elements, so the stabilizer also has 4 elements. Diagnose the error."
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:group-actions-concept",
-      "exercise_anchor": "exr:group-actions-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:d4-vertex-orbit-stabilizer",
+      "exercise_anchor": "exr:d4-vertex-orbit-stabilizer",
+      "solution": "The orbit of vertex 2 is all four vertices. Its stabilizer is the identity and the reflection across the diagonal through vertices 2 and 4, so the stabilizer has size 2. Then 4*2=8=|D_4|."
     },
     {
-      "anchor": "sol:group-actions-synthesis",
-      "exercise_anchor": "exr:group-actions-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:action-kernel-concept",
+      "exercise_anchor": "exr:action-kernel-concept",
+      "solution": "K is the kernel of the homomorphism G -> Sym(X), hence normal. Directly, if k fixes every point, then (gkg^-1).x=g.(k.(g^-1.x))=x. The action is faithful when K={e}."
+    },
+    {
+      "anchor": "sol:orbit-stabilizer-proof",
+      "exercise_anchor": "exr:orbit-stabilizer-proof",
+      "solution": "Let H=Stab_G(x). The map gH -> g.x is well-defined, surjective, and injective: g.x=h.x iff h^-1g in H iff gH=hH. Thus |G.x|=[G:H], so |G|=|G.x||H|."
+    },
+    {
+      "anchor": "sol:s3-three-cycle-conjugation",
+      "exercise_anchor": "exr:s3-three-cycle-conjugation",
+      "solution": "The conjugacy class of (123) is {(123),(132)}. Its centralizer is <(123)>={e,(123),(132)}, of size 3."
+    },
+    {
+      "anchor": "sol:s3-class-equation",
+      "exercise_anchor": "exr:s3-class-equation",
+      "solution": "The conjugacy classes are {e}, the three transpositions, and the two 3-cycles. Thus 6=1+3+2, and the center is {e}."
+    },
+    {
+      "anchor": "sol:burnside-square-edge-colorings",
+      "exercise_anchor": "exr:burnside-square-edge-colorings",
+      "solution": "The fixed counts are 16,2,2,4,8,8,4,4 across the eight elements of D_4, so Burnside gives (16+2+2+4+8+8+4+4)/8=6."
+    },
+    {
+      "anchor": "sol:sylow-order-twenty-one",
+      "exercise_anchor": "exr:sylow-order-twenty-one",
+      "solution": "n_7 divides 3 and is 1 mod 7, so n_7=1. n_3 divides 7 and is 1 mod 3, so n_3 is 1 or 7."
+    },
+    {
+      "anchor": "sol:orbit-stabilizer-error",
+      "exercise_anchor": "exr:orbit-stabilizer-error",
+      "solution": "The orbit is a subset of vertices; the stabilizer is a subgroup of D_4. Since the orbit size is 4 and |D_4|=8, orbit-stabilizer gives stabilizer size 2."
     }
   ]
 }

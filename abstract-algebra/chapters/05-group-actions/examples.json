@@ -1,14 +1,50 @@
 [
   {
-    "id": "ex:group-actions-check",
-    "problem": "Check a constructed group-actions response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:d4-vertex-action",
+    "problem": "Let $D_4$ act on the four vertices of a square. Find the orbit\nand stabilizer of vertex $1$.",
+    "setup": "Label the vertices $1,2,3,4$ around the square. The dihedral group\n$D_4$ has $8$ elements: four rotations and four reflections.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Rotations send vertex $1$ to each of the four vertices.",
+      "Hence the orbit of $1$ is $\\{1,2,3,4\\}$.",
+      "The elements fixing vertex $1$ are the identity and the reflection across the diagonal through vertices $1$ and $3$."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "$|D_4\\cdot 1|=4$ and\n$|\\operatorname{Stab}_{D_4}(1)|=2$.",
+    "check": "Orbit-stabilizer gives $4\\cdot 2=8=|D_4|$."
+  },
+  {
+    "id": "ex:s3-conjugation-centralizer",
+    "problem": "Compute the conjugacy class and centralizer of $(12)$ in $S_3$.",
+    "setup": "Conjugating a permutation relabels the symbols it moves.",
+    "steps": [
+      "The conjugates of $(12)$ are the three transpositions $(12),(13),(23)$.",
+      "The elements commuting with $(12)$ are $e$ and $(12)$.",
+      "Thus $|\\operatorname{Cl}_{S_3}((12))|=3$ and $|C_{S_3}((12))|=2$."
+    ],
+    "answer": "$\\operatorname{Cl}_{S_3}((12))=\\{(12),(13),(23)\\}$ and\n$C_{S_3}((12))=\\{e,(12)\\}$.",
+    "check": "$3\\cdot 2=6=|S_3|$, matching orbit-stabilizer."
+  },
+  {
+    "id": "ex:burnside-square-colorings",
+    "problem": "Count the colorings of the four vertices of a square with two\ncolors, up to all symmetries of the square.",
+    "setup": "Let $D_4$ act on the $2^4=16$ vertex colorings.",
+    "steps": [
+      "The identity fixes all $16$ colorings.",
+      "Rotations by $90^\\circ$ and $270^\\circ$ each fix $2$ colorings; rotation by $180^\\circ$ fixes $4$.",
+      "The two diagonal reflections fix $8$ colorings each; the two midline reflections fix $4$ colorings each."
+    ],
+    "answer": "Burnside's average is\n$$\n\\frac{16+2+2+4+8+8+4+4}{8}=6.\n$$\nThere are $6$ colorings up to dihedral symmetry.",
+    "check": "The answer is an integer because it counts orbits, not fixed\ncolorings of a single symmetry."
+  },
+  {
+    "id": "ex:sylow-order-twenty-one",
+    "problem": "Let $|G|=21$. What does Sylow theory force about subgroups of\norder $7$?",
+    "setup": "Here $21=3\\cdot 7$, so for $p=7$ we have $a=1$ and $m=3$.",
+    "steps": [
+      "Sylow gives $n_7\\mid 3$.",
+      "Sylow also gives $n_7\\equiv 1\\pmod 7$.",
+      "The only divisor of $3$ congruent to $1$ modulo $7$ is $1$."
+    ],
+    "answer": "$G$ has a unique subgroup of order $7$, and it is normal.",
+    "check": "The conclusion uses both constraints. Divisibility alone would\nallow $n_7=3$, but the congruence excludes it."
   }
 ]

@@ -17,6 +17,13 @@ kg_deps:
   def:coproduct:
     - def:universal-property
     - 13-categories#def:category
+  def:limits-colimits:
+    - def:product
+    - def:coproduct
+  def:equalizer-pullback:
+    - def:limits-colimits
+  def:pushout-coequalizer:
+    - def:limits-colimits
   thm:quotient-group-universal-property:
     - def:universal-property
     - 04-quotient-groups#def:quotient-group
@@ -38,6 +45,9 @@ kg_deps:
   def:adjunction:
     - def:free-object
     - thm:tensor-product-universal-property
+  def:yoneda-preview:
+    - def:universal-property
+    - 13-categories#def:functor
   def:abstract-algebra-universal-properties:
     - def:universal-property
     - def:product
@@ -53,6 +63,9 @@ exports:
   - thm:unique-isomorphism-principle
   - def:product
   - def:coproduct
+  - def:limits-colimits
+  - def:equalizer-pullback
+  - def:pushout-coequalizer
   - thm:quotient-group-universal-property
   - thm:quotient-ring-universal-property
   - def:free-object
@@ -60,10 +73,13 @@ exports:
   - thm:free-group-universal-property
   - thm:tensor-product-universal-property
   - def:adjunction
+  - def:yoneda-preview
   - def:abstract-algebra-universal-properties
   - thm:abstract-algebra-universal-properties-test
   - ex:product-zmod-projections
   - ex:module-coproduct-direct-sum
+  - ex:equalizer-kernel-like
+  - ex:pushout-amalgamated-modules
   - ex:quotient-group-factor-map
   - ex:quotient-ring-factor-map
   - ex:free-module-extension
@@ -83,6 +99,8 @@ construct algebraic objects by their maps.
 - State a universal property with its data, existence clause, and unique
   factorization clause.
 - Use products and coproducts by their projection and injection maps.
+- Recognize products, equalizers, and pullbacks as limits, and coproducts,
+  coequalizers, and pushouts as colimits.
 - State quotient group and quotient ring universal properties with explicit
   factor maps.
 - Use free modules and free groups as objects that extend set maps uniquely.
@@ -90,6 +108,8 @@ construct algebraic objects by their maps.
 - Explain uniqueness up to unique isomorphism.
 - Recognize free-forgetful and tensor-Hom adjunctions as systematic forms of
   the same factorization idea.
+- State the Yoneda idea as a preview: an object is determined by its maps to
+  or from all test objects.
 
 ## Prerequisites
 
@@ -233,6 +253,69 @@ In `Grp`, the coproduct is the free product $G*H$
 > 4. Any $\mathbb Z$-linear map from the direct sum with those restrictions must send $(a,b)$ to $f(a)+g(b)$.
 > **Answer.** The unique coproduct factor is $h(a,b)=f(a)+g(b)$.
 > **Check.** The injections determine the map out of the direct sum.
+
+### Limits And Colimits
+
+Products and coproducts are the first examples of a broader pattern. A
+**limit** maps into a diagram in the most efficient compatible way. A
+**colimit** maps out of a diagram in the most efficient compatible way.
+
+> [!def] Limits and colimits {#def:limits-colimits}
+> A limit of a diagram is an object with maps to the diagram objects such that
+> every other compatible cone factors uniquely through it. A colimit is the
+> dual notion: it has maps from the diagram objects, and every compatible
+> cocone factors uniquely out of it.
+
+> [!def] Equalizers and pullbacks {#def:equalizer-pullback}
+> For parallel morphisms $f,g:A\to B$, an **equalizer** is a morphism
+> $e:E\to A$ with $fe=ge$ such that every $h:X\to A$ with $fh=gh$ factors
+> uniquely through $e$. A **pullback** of $A\xrightarrow f C\xleftarrow g B$
+> is an object $P$ with maps $P\to A$ and $P\to B$ whose composites to $C$
+> agree, universal among such compatible pairs.
+
+In groups, the equalizer of $f,g:G\to H$ is
+$$
+\{x\in G:f(x)=g(x)\}.
+$$
+If $g$ is the zero map in an abelian category, this is the kernel-like object
+of $f$.
+
+> [!example] Equalizer as a kernel-like subgroup {#ex:equalizer-kernel-like}
+> **Problem.** In `Grp`, find the equalizer of
+> $f,g:\mathbb Z\to\mathbb Z/6\mathbb Z$ where
+> $f(n)=\overline n$ and $g(n)=\overline{3n}$.
+> **Setup.** Equalizer means all integers where the two maps agree.
+> **Steps.**
+> 1. Solve $\overline n=\overline{3n}$ modulo $6$.
+> 2. This is $2n\equiv0\pmod6$, hence $3\mid n$.
+> 3. The inclusion $3\mathbb Z\hookrightarrow\mathbb Z$ is universal among maps landing where $f$ and $g$ agree.
+> **Answer.** The equalizer is $3\mathbb Z\hookrightarrow\mathbb Z$.
+> **Check.** This is a subgroup of the domain, not a quotient of the codomain.
+
+> [!def] Coequalizers and pushouts {#def:pushout-coequalizer}
+> A **coequalizer** of parallel morphisms $f,g:A\to B$ is a morphism
+> $q:B\to Q$ with $qf=qg$, universal among maps out of $B$ that identify
+> $f(a)$ with $g(a)$. A **pushout** of $A\xleftarrow f C\xrightarrow g B$
+> is the dual of a pullback: it glues $A$ and $B$ along the common data from
+> $C$ and is universal among objects receiving compatible maps from $A$ and
+> $B$.
+
+In modules, a pushout can be built from a direct sum by quotienting the
+relations that force the two copies of the shared module to agree.
+
+> [!example] Pushout by quotienting a direct sum {#ex:pushout-amalgamated-modules}
+> **Problem.** In `Z-Mod`, form the pushout of
+> $\mathbb Z\xleftarrow{\times2}\mathbb Z\xrightarrow{\times3}\mathbb Z$.
+> **Setup.** Start with $\mathbb Z\oplus\mathbb Z$ and impose
+> $(2c,0)=(0,3c)$ for every $c\in\mathbb Z$.
+> **Steps.**
+> 1. The relation submodule is generated by $(2,-3)$.
+> 2. The pushout is $(\mathbb Z\oplus\mathbb Z)/\langle(2,-3)\rangle$.
+> 3. Since $\gcd(2,3)=1$, this quotient is isomorphic to $\mathbb Z$.
+> **Answer.** The pushout is a copy of $\mathbb Z$, with the two incoming
+> maps compatible because $2$ from the left equals $3$ from the right.
+> **Check.** Pushout is a colimit: it receives maps from the two outer
+> modules after forcing agreement on the shared middle module.
 
 ### Quotients
 
@@ -437,11 +520,25 @@ $\operatorname{Hom}_R(M\otimes_R N,P)\cong
 hypotheses. This chapter uses the idea only as an introduction: an adjunction
 packages a universal property into a natural family of bijections.
 
+### Yoneda Preview
+
+> [!def] Yoneda orientation {#def:yoneda-preview}
+> The Yoneda idea says that an object of a category is determined, up to unique
+> isomorphism, by how every test object maps into it. Dually, it is determined
+> by how it maps into every test object. In symbols, the functor
+> $\operatorname{Hom}_{\mathcal C}(-,A)$ remembers all incoming maps to $A$.
+
+This is not used as a computational theorem in this book. It explains why
+universal properties are powerful: they describe an object by its complete
+mapping behavior. Products, quotients, free objects, and tensor products are
+small concrete instances of this larger principle.
+
 > [!def] Universal properties chapter anchor {#def:abstract-algebra-universal-properties}
 > Universal-property arguments in abstract algebra define objects by their
-> unique mapping behavior. Products, coproducts, quotients, free objects, and
-> tensor products are standard examples: each states existence of a factor map,
-> uniqueness of that factor map, and the equations the factor map must satisfy.
+> unique mapping behavior. Products, coproducts, limits, colimits, quotients,
+> free objects, and tensor products are standard examples: each states
+> existence of a factor map, uniqueness of that factor map, and the equations
+> the factor map must satisfy.
 
 > [!thm] Universal Properties Test {#thm:abstract-algebra-universal-properties-test}
 > A solution using a universal property is complete only when it names the
@@ -454,8 +551,8 @@ packages a universal property into a natural family of bijections.
 > factor. The diagram equations prove existence of the claimed factorization.
 > The uniqueness argument prevents two different maps from satisfying the same
 > role. Hypotheses such as normality, ideal containment, freeness, bilinearity,
-> and commutativity of the base ring are exactly what make the factor maps
-> well defined.
+> diagram compatibility, and commutativity of the base ring are exactly what
+> make the factor maps well defined.
 
 ## Common Failure Modes
 
@@ -467,6 +564,10 @@ packages a universal property into a natural family of bijections.
 - Treating a tensor product as a Cartesian product instead of as the target of
   a universal bilinear map.
 - Calling a generated object free while ignoring extra relations.
+- Calling a square a pullback or pushout without checking the universal
+  factorization property.
+- Treating Yoneda as a new construction rather than a statement about all maps
+  into or out of an object.
 
 ## Exercises
 
@@ -524,6 +625,18 @@ $bN$ to $y$.
 **Exercise 10 {#exr:tensor-product-error}.** Diagnose this claim:
 "The tensor product $M\otimes_R N$ is the same thing as the Cartesian product
 $M\times N$ because both are built from pairs $(m,n)$."
+
+**Exercise 11 {#exr:equalizer-computation}.** In `Grp`, compute the equalizer
+of $f,g:\mathbb Z\to\mathbb Z/8\mathbb Z$ where
+$f(n)=\overline n$ and $g(n)=\overline{5n}$.
+
+**Exercise 12 {#exr:pushout-zmod}.** In `Z-Mod`, describe the pushout of
+$\mathbb Z\xleftarrow{\times4}\mathbb Z\xrightarrow{\times6}\mathbb Z$ as a
+quotient of $\mathbb Z\oplus\mathbb Z$ and simplify it using Smith form.
+
+**Exercise 13 {#exr:adjunction-yoneda-concept}.** Explain the difference
+between an adjunction such as free module versus forgetful functor, and the
+Yoneda preview in this chapter.
 
 ## Solutions
 
@@ -602,6 +715,24 @@ symbol $m\otimes n$ records a bilinear generator subject to linearity
 relations; it is not an ordered pair. For example,
 $(m+m')\otimes n=m\otimes n+m'\otimes n$, while
 $(m+m',n)$ is just one ordered pair in a Cartesian product.
+
+**Solution 11 {#sol:equalizer-computation}.** The equalizer is the subgroup
+of integers satisfying $\overline n=\overline{5n}$ modulo $8$. This is
+$4n\equiv0\pmod8$, so $n$ is even. Thus the equalizer is
+$2\mathbb Z\hookrightarrow\mathbb Z$. Any map into $\mathbb Z$ on which
+$f$ and $g$ agree has image in $2\mathbb Z$, giving the unique factorization.
+
+**Solution 12 {#sol:pushout-zmod}.** The pushout is
+$(\mathbb Z\oplus\mathbb Z)/\langle(4,-6)\rangle$. The gcd of $4$ and $6$ is
+$2$, so Smith form changes the relation vector to $(2,0)$. Therefore the
+pushout is isomorphic to $\mathbb Z\oplus\mathbb Z/2\mathbb Z$.
+
+**Solution 13 {#sol:adjunction-yoneda-concept}.** An adjunction is a natural
+bijection between two specific Hom-sets, such as maps out of the free module
+$R^{(S)}$ and set maps out of $S$. The Yoneda preview is broader: it says an
+object is determined by the whole pattern of maps from all test objects into
+it, or dually by maps out of it to all test objects. Adjunctions compare two
+mapping problems; Yoneda treats all maps as the object's fingerprint.
 
 ## Replies
 

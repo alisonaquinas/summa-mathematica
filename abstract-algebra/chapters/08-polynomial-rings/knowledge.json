@@ -44,7 +44,8 @@
       "id": "thm:fx-euclidean-pid",
       "deps": [
         "thm:division-algorithm-fx",
-        "07-ideals-and-quotients#def:ideal"
+        "07-ideals-and-quotients#def:ideal",
+        "06-rings#def:domain-tower"
       ]
     },
     {
@@ -92,11 +93,13 @@
     "thm:gauss-lemma-polynomials",
     "thm:eisenstein-criterion",
     "thm:mod-p-reduction-criterion",
+    "ex:mod-p-inconclusive",
     "def:abstract-algebra-polynomial-rings",
     "thm:abstract-algebra-polynomial-rings-test",
     "ex:polynomial-division-q",
     "ex:principal-ideal-fx",
     "ex:factor-q-r-c",
-    "ex:finite-field-factorization"
+    "ex:finite-field-factorization",
+    "ex:finite-field-squarefree-factorization"
   ]
 }

@@ -46,5 +46,17 @@
     ],
     "answer": "$G$ has a unique subgroup of order $7$, and it is normal.",
     "check": "The conclusion uses both constraints. Divisibility alone would\nallow $n_7=3$, but the congruence excludes it."
+  },
+  {
+    "id": "ex:sylow-proof-route-order-forty-five",
+    "problem": "Let $|G|=45$. What do the Sylow theorems force?",
+    "setup": "Since $45=3^2\\cdot5$, Sylow $3$-subgroups have order $9$ and\nSylow $5$-subgroups have order $5$.",
+    "steps": [
+      "For $p=5$, $n_5\\mid9$ and $n_5\\equiv1\\pmod5$; among $1,3,9$, only $1$ works.",
+      "For $p=3$, $n_3\\mid5$ and $n_3\\equiv1\\pmod3$; among $1,5$, only $1$ works.",
+      "A unique Sylow subgroup is normal because conjugation sends Sylow subgroups to Sylow subgroups."
+    ],
+    "answer": "$G$ has a normal subgroup of order $9$ and a normal subgroup of\norder $5$.",
+    "check": "The normality conclusion comes from uniqueness plus conjugation,\nnot from the subgroup orders alone."
   }
 ]

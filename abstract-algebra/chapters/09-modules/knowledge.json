@@ -50,6 +50,13 @@
       ]
     },
     {
+      "id": "def:fx-module-linear-operator",
+      "deps": [
+        "thm:pid-structure-theorem",
+        "08-polynomial-rings#thm:fx-euclidean-pid"
+      ]
+    },
+    {
       "id": "def:abstract-algebra-modules",
       "deps": [
         "def:left-module",
@@ -86,12 +93,26 @@
       ]
     },
     {
+      "id": "thm:pid-structure-theorem",
+      "deps": [
+        "thm:pid-structure-theorem-hypothesis"
+      ]
+    },
+    {
+      "id": "thm:smith-normal-form-modules",
+      "deps": [
+        "thm:pid-structure-theorem"
+      ]
+    },
+    {
       "id": "thm:abstract-algebra-modules-test",
       "deps": [
         "thm:submodule-criterion",
         "thm:first-isomorphism-theorem-modules",
         "def:exact-sequence",
-        "def:tensor-product-intro"
+        "def:tensor-product-intro",
+        "thm:pid-structure-theorem",
+        "thm:smith-normal-form-modules"
       ]
     }
   ],
@@ -108,6 +129,9 @@
     "def:exact-sequence",
     "def:tensor-product-intro",
     "thm:pid-structure-theorem-hypothesis",
+    "thm:pid-structure-theorem",
+    "thm:smith-normal-form-modules",
+    "def:fx-module-linear-operator",
     "def:abstract-algebra-modules",
     "thm:abstract-algebra-modules-test",
     "ex:z-module-abelian-group",
@@ -116,6 +140,8 @@
     "ex:quotient-z-module",
     "ex:module-hom-z-to-z6",
     "ex:short-exact-z-four",
-    "ex:tensor-z-two-z-three"
+    "ex:tensor-z-two-z-three",
+    "ex:smith-z-presentation",
+    "ex:fx-module-jordan-bridge"
   ]
 }

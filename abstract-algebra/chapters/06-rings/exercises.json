@@ -63,6 +63,22 @@
       "originality_signature": "additive-inverse-confused-with-unit-in-z12",
       "solution_anchor": "sol:ring-error-diagnosis",
       "problem": "Diagnose the claim that 4-bar in Z/12Z is a unit because it has additive inverse 8-bar."
+    },
+    {
+      "type": "domain-tower",
+      "anchor": "exr:domain-tower-placement",
+      "difficulty": "medium",
+      "originality_signature": "q-z-qx-domain-tower-placement",
+      "solution_anchor": "sol:domain-tower-placement",
+      "problem": "Place Q, Z, and Q[x] as far up the domain tower as possible. Which are fields?"
+    },
+    {
+      "type": "prime-maximal",
+      "anchor": "exr:prime-maximal-z",
+      "difficulty": "medium",
+      "originality_signature": "prime-maximal-ideals-zero-six-five-in-z",
+      "solution_anchor": "sol:prime-maximal-z",
+      "problem": "In Z, decide whether (0), (6), and (5) are prime or maximal ideals."
     }
   ],
   "solutions": [
@@ -105,6 +121,16 @@
       "anchor": "sol:ring-error-diagnosis",
       "exercise_anchor": "exr:ring-error-diagnosis",
       "solution": "The student used additive inverse instead of multiplicative inverse. Since gcd(4,12)=4, 4-bar is not a unit. It is a zero divisor because 4-bar times 3-bar is 0-bar."
+    },
+    {
+      "anchor": "sol:domain-tower-placement",
+      "exercise_anchor": "exr:domain-tower-placement",
+      "solution": "Q is a field and therefore Euclidean, PID, UFD, and domain. Z is Euclidean by integer division, hence PID and UFD, but not a field. Q[x] is Euclidean by polynomial division, hence PID and UFD, but not a field."
+    },
+    {
+      "anchor": "sol:prime-maximal-z",
+      "exercise_anchor": "exr:prime-maximal-z",
+      "solution": "(0) is prime but not maximal because Z is a domain but not a field. (6) is not prime because 2*3 is in (6) but neither factor is; hence not maximal. (5) is maximal because Z/(5) is F_5, so it is also prime."
     }
   ]
 }

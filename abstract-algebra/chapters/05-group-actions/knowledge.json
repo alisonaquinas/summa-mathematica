@@ -39,6 +39,12 @@
       "deps": [
         "def:group-action"
       ]
+    },
+    {
+      "id": "def:sylow-subgroup",
+      "deps": [
+        "thm:conjugation-centralizer-class"
+      ]
     }
   ],
   "theorems": [
@@ -77,8 +83,9 @@
       ]
     },
     {
-      "id": "thm:sylow-counting-entry-point",
+      "id": "thm:sylow-theorems",
       "deps": [
+        "def:sylow-subgroup",
         "thm:conjugation-centralizer-class"
       ]
     },
@@ -87,7 +94,8 @@
       "deps": [
         "thm:orbit-stabilizer-theorem",
         "thm:conjugation-centralizer-class",
-        "thm:burnside-lemma"
+        "thm:burnside-lemma",
+        "thm:sylow-theorems"
       ]
     }
   ],
@@ -98,16 +106,18 @@
     "def:stabilizer",
     "def:fixed-point-set",
     "def:centralizer-conjugacy-class",
+    "def:sylow-subgroup",
     "thm:orbits-partition",
     "thm:orbit-stabilizer-theorem",
     "thm:conjugation-centralizer-class",
     "thm:class-equation",
     "thm:burnside-lemma",
-    "thm:sylow-counting-entry-point",
+    "thm:sylow-theorems",
     "thm:abstract-algebra-group-actions-test",
     "ex:d4-vertex-action",
     "ex:s3-conjugation-centralizer",
     "ex:burnside-square-colorings",
-    "ex:sylow-order-twenty-one"
+    "ex:sylow-order-twenty-one",
+    "ex:sylow-proof-route-order-forty-five"
   ]
 }

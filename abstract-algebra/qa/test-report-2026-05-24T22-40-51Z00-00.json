@@ -1,0 +1,75 @@
+{
+  "book": "abstract-algebra",
+  "timestamp": "2026-05-24T22:40:51+00:00",
+  "overall_pass": true,
+  "gates": {
+    "A": [
+      {
+        "gate": "A:markdownlint",
+        "status": "skip",
+        "note": "markdownlint-cli2 not available (npx probe failed); skipped",
+        "output": ""
+      },
+      {
+        "gate": "A:validate_manifest",
+        "status": "pass",
+        "note": "",
+        "output": "# Book manifest validation\n\n- book: C:\\Users\\aaqui\\math-student-skills\\summa-mathematica\\abstract-algebra\n- issues: 0\n\nAll checks passed.\n"
+      },
+      {
+        "gate": "A:lint_cross_refs",
+        "status": "pass",
+        "note": "",
+        "output": "lint_cross_refs: all checks passed\n"
+      },
+      {
+        "gate": "A:build_figures",
+        "status": "pass",
+        "note": "",
+        "output": "# build_figures\n- book: C:\\Users\\aaqui\\math-student-skills\\summa-mathematica\\abstract-algebra\n- mode: check\n\n\n## Summary: 0 ok, 0 xfail, 0 error(s)\n"
+      },
+      {
+        "gate": "A:latex",
+        "status": "pass",
+        "note": "",
+        "output": "LaTeX balance: OK\n"
+      },
+      {
+        "gate": "A:coverage_matrix",
+        "status": "pass",
+        "note": "",
+        "output": "# Coverage matrix validation\n\n- book: C:\\Users\\aaqui\\math-student-skills\\summa-mathematica\\abstract-algebra\n- issues: 0\n\nAll checks passed.\n"
+      },
+      {
+        "gate": "A:exercises",
+        "status": "pass",
+        "note": "",
+        "output": "# Exercise validation\n\n- book: C:\\Users\\aaqui\\math-student-skills\\summa-mathematica\\abstract-algebra\n- issues: 0\n\nAll checks passed.\n"
+      }
+    ],
+    "D": {
+      "gate": "D",
+      "status": "pass",
+      "note": "",
+      "output": "## Tier A n-gram\n# Originality report\n\n**Book:** `abstract-algebra`\n\n## Warnings\n\n- WARNING: source-judson-aata has no normalized text companion at C:\\Users\\aaqui\\math-student-skills\\sources\\abstract-algebra\\text\\judson-aata.txt, skipping\n- WARNING: source-dummit-foote-abstract-algebra has no normalized text companion at C:\\Users\\aaqui\\math-student-skills\\sources\\abstract-algebra\\text\\dummit-foote-abstract-algebra.txt, skipping\n- WARNING: source-pinter-book-of-abstract-algebra has no normalized text companion at C:\\Users\\aaqui\\math-student-skills\\sources\\abstract-algebra\\text\\pinter-book-of-abstract-algebra.txt, skipping\n- WARNING: source-sagemath-docs has no normalized text companion at C:\\Users\\aaqui\\math-student-skills\\sources\\text\\sagemath-docs.txt, skipping\n\n**Result: PASS** — no n-gram matches found.\n\nWARNING: source-judson-aata has no normalized text companion at C:\\Users\\aaqui\\math-student-skills\\sources\\abstract-algebra\\text\\judson-aata.txt, skipping\nWARNING: source-dummit-foote-abstract-algebra has no normalized text companion at C:\\Users\\aaqui\\math-student-skills\\sources\\abstract-algebra\\text\\dummit-foote-abstract-algebra.txt, skipping\nWARNING: source-pinter-book-of-abstract-algebra has no normalized text companion at C:\\Users\\aaqui\\math-student-skills\\sources\\abstract-algebra\\text\\pinter-book-of-abstract-algebra.txt, skipping\nWARNING: source-sagemath-docs has no normalized text companion at C:\\Users\\aaqui\\math-student-skills\\sources\\text\\sagemath-docs.txt, skipping\n\n## Tier B examples\n# Example originality report (Tier-B)\n\n**Book:** `abstract-algebra`\n\n## Cache warnings\n\n- WARNING: no example cache for judson-aata\n- WARNING: no example cache for dummit-foote-abstract-algebra\n- WARNING: no example cache for pinter-book-of-abstract-algebra\n- WARNING: no example cache for sagemath-docs\n\n**Result: WARN** — 0 overlap(s), 4 missing cache(s).  Tier-B requires review when enabled.\n\nWARNING: no example cache for judson-aata\nWARNING: no example cache for dummit-foote-abstract-algebra\nWARNING: no example cache for pinter-book-of-abstract-algebra\nWARNING: no example cache for sagemath-docs\n"
+    },
+    "E": {
+      "gate": "E",
+      "status": "pass",
+      "note": "",
+      "output": "# Source coverage report\n\n- book: abstract-algebra\n- issues: 0\n\n| source | listed in book? | referenced by chapters | load-bearing covered? |\n|--------|----------------|----------------------|----------------------|\n| judson-aata | yes | yes | n/a |\n| dummit-foote-abstract-algebra | yes | yes | n/a |\n| pinter-book-of-abstract-algebra | yes | yes | n/a |\n| abstract-algebra-repo-derived | yes | yes | n/a |\n| sagemath-docs | yes | yes | n/a |\n\n## Warnings\n- WARNING: could not resolve family for source 'sagemath-docs'; skipping load-bearing check\n- WARNING: no source-notes file found for family 'summa-abstract-algebra' (expected summa-abstract-algebra-source-notes.md); skipping load-bearing check\n\nAll checks passed.\n\nWARNING: could not resolve family for source 'sagemath-docs'; skipping load-bearing check\nWARNING: no source-notes file found for family 'summa-abstract-algebra' (expected summa-abstract-algebra-source-notes.md); skipping load-bearing check\n"
+    },
+    "STYLE": {
+      "gate": "STYLE",
+      "status": "pass",
+      "note": "",
+      "output": "# Aquinas style validation\n\n- book: C:\\Users\\aaqui\\math-student-skills\\summa-mathematica\\abstract-algebra\n- issues: 0\n\nAll checks passed.\n"
+    },
+    "REPLACEMENT": {
+      "gate": "REPLACEMENT",
+      "status": "pass",
+      "note": "",
+      "output": "# Replacement audit\n\n- book: abstract-algebra\n- issues: 0\n\nAll replacement audit checks passed.\n"
+    }
+  }
+}

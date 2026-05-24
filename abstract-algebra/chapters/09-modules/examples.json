@@ -84,5 +84,29 @@
     ],
     "answer": "The tensor product is the zero $\\mathbb{Z}$-module.",
     "check": "The conclusion uses the named base ring $\\mathbb{Z}$ and the\ncoprime torsion orders $2$ and $3$."
+  },
+  {
+    "id": "ex:smith-z-presentation",
+    "problem": "Classify $M=\\mathbb Z^2/\\langle(6,0),(0,10)\\rangle$.",
+    "setup": "The relation matrix is $\\operatorname{diag}(6,10)$ over the PID $\\mathbb Z$.",
+    "steps": [
+      "The first Smith invariant is $\\gcd(6,10)=2$.",
+      "The product of both Smith invariants is the determinant absolute value $60$.",
+      "The second invariant is $60/2=30$."
+    ],
+    "answer": "$M\\cong\\mathbb Z/2\\mathbb Z\\oplus\\mathbb Z/30\\mathbb Z$.",
+    "check": "The invariant factors satisfy $2\\mid30$ and have product $60$."
+  },
+  {
+    "id": "ex:fx-module-jordan-bridge",
+    "problem": "Interpret a nilpotent operator $T$ with $T^2=0$ on a two-dimensional vector space and $T\\ne0$.",
+    "setup": "View $V$ as an $F[x]$-module by $x\\cdot v=T(v)$.",
+    "steps": [
+      "$T^2=0$ says $x^2$ kills every vector.",
+      "$T\\ne0$ says not every vector is killed by $x$.",
+      "A two-dimensional cyclic $F[x]$-module with annihilator $(x^2)$ is $F[x]/(x^2)$."
+    ],
+    "answer": "The module is $F[x]/(x^2)$, corresponding to one Jordan block of size $2$ with eigenvalue $0$.",
+    "check": "The conclusion uses that $F[x]$ is a PID."
   }
 ]

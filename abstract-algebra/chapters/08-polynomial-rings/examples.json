@@ -46,5 +46,29 @@
     ],
     "answer": "$x^4+x^2+1=(x^2+x+1)^2$, while $x^3+x+1$ is irreducible in\n$\\mathbb{F}_2[x]$.",
     "check": "The cubic has no root in the only two elements of $\\mathbb{F}_2$."
+  },
+  {
+    "id": "ex:mod-p-inconclusive",
+    "problem": "Explain why reducing $x^4+1$ modulo $2$ cannot prove reducibility over $\\mathbb Q$.",
+    "setup": "The mod-$p$ criterion works only from irreducible reduction to rational irreducibility.",
+    "steps": [
+      "Modulo $2$, $x^4+1=(x+1)^4$ in $\\mathbb F_2[x]$, so the reduction is reducible.",
+      "A reducible reduction gives no implication back in $\\mathbb Q[x]$.",
+      "The shifted polynomial $(y+1)^4+1$ is Eisenstein at $2$."
+    ],
+    "answer": "The modulo-$2$ computation gives no conclusion. The polynomial is irreducible over $\\mathbb Q$ by shifted Eisenstein.",
+    "check": "Only irreducible reduction is a certificate in this criterion."
+  },
+  {
+    "id": "ex:finite-field-squarefree-factorization",
+    "problem": "Factor $x^4+x^3+x^2+x+1$ in $\\mathbb F_2[x]$.",
+    "setup": "Root testing alone is not enough for quartics; after checking roots, test $x^2+x+1$.",
+    "steps": [
+      "Values at $0$ and $1$ are both $1$, so there is no linear factor.",
+      "Division by $x^2+x+1$ leaves remainder $x+1$, so this quadratic is not a factor.",
+      "A reducible quartic over a field with no linear factor must split as two quadratics."
+    ],
+    "answer": "$x^4+x^3+x^2+x+1$ is irreducible in $\\mathbb F_2[x]$.",
+    "check": "The workflow tested all possible lower-degree factors over $\\mathbb F_2$."
   }
 ]

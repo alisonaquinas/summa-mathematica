@@ -86,7 +86,7 @@ topics:
   - 04-quotient-groups#thm:abstract-algebra-quotient-groups-test
 - id: topic-group-actions
   source: abstract-algebra-repo-derived
-  source_note: Repo-derived clean-room source remains the drafting spine. Real-source verification maps group actions, orbits, stabilizers, orbit-stabilizer, conjugation, centralizers, class equation, Burnside/Cauchy-Frobenius counting, and Sylow counting constraints to Dummit-Foote Part I Ch. 4 and Judson Ch. 14-15 as boundary and pedagogy checks. The chapter now includes original D4, S3, Burnside, and Sylow entry examples plus complete exercises.
+  source_note: Repo-derived clean-room source remains the drafting spine. Real-source verification maps group actions, orbits, stabilizers, orbit-stabilizer, conjugation, centralizers, class equation, Burnside/Cauchy-Frobenius counting, Sylow existence/conjugacy/counting, normal Sylow applications, and a simple-group/Jordan-Holder endpoint to Dummit-Foote Part I Ch. 4 and Judson Ch. 14-15 as boundary and pedagogy checks. The chapter now includes original D4, S3, Burnside, Sylow proof-route, normality, and simplicity exercises with complete solutions.
   status: covered
   required: true
   source_use: conceptual-spine
@@ -100,11 +100,12 @@ topics:
   - 05-group-actions#thm:conjugation-centralizer-class
   - 05-group-actions#thm:class-equation
   - 05-group-actions#thm:burnside-lemma
-  - 05-group-actions#thm:sylow-counting-entry-point
+  - 05-group-actions#def:sylow-subgroup
+  - 05-group-actions#thm:sylow-theorems
   - 05-group-actions#thm:abstract-algebra-group-actions-test
 - id: topic-rings
   source: abstract-algebra-repo-derived
-  source_note: Repo-derived clean-room source remains the drafting spine. Real-source verification maps ring axioms, rings with and without identity, commutative and noncommutative examples, units, zero divisors, integral domains, fields as rings, polynomial rings, matrix rings, and ideal absorption context to Dummit-Foote Part II section 7.1 and section 7.3, Judson Ch. 16-17, and Pinter Ch. 17, Ch. 20-21, and Ch. 23 as boundary and pedagogy checks. The chapter now includes original Z, Z/nZ, polynomial-ring, and matrix-ring examples plus complete classification, proof, synthesis, and error-diagnosis exercises.
+  source_note: Repo-derived clean-room source remains the drafting spine. Real-source verification maps ring axioms, rings with and without identity, commutative and noncommutative examples, units, zero divisors, integral domains, fields as rings, the field/Euclidean/PID/UFD/domain tower, prime/maximal ideals, polynomial rings, matrix rings, and ideal absorption context to Dummit-Foote Part II section 7.1, section 7.3, and Ch. 8, Judson Ch. 16-17, and Pinter Ch. 17, Ch. 20-21, and Ch. 23 as boundary and pedagogy checks. The chapter now includes original Z, Z/nZ, domain-tower, polynomial-ring, matrix-ring, and ideal examples plus complete classification, proof, synthesis, and error-diagnosis exercises.
   status: covered
   required: true
   source_use: conceptual-spine
@@ -114,9 +115,12 @@ topics:
   - 06-rings#def:commutative-ring
   - 06-rings#def:unit-zero-divisor
   - 06-rings#def:integral-domain-field
+  - 06-rings#def:domain-tower
+  - 06-rings#thm:domain-tower-implications
   - 06-rings#def:polynomial-ring
   - 06-rings#def:matrix-ring
   - 06-rings#def:ideal-preview
+  - 06-rings#def:prime-maximal-ideal
   - 06-rings#def:abstract-algebra-rings
   - 06-rings#thm:zero-product-with-unit
   - 06-rings#thm:field-is-domain
@@ -147,7 +151,7 @@ topics:
   - 07-ideals-and-quotients#ex:crt-mod-fifteen
 - id: topic-polynomial-rings
   source: abstract-algebra-repo-derived
-  source_note: Repo-derived clean-room source remains the drafting spine. Real-source verification maps polynomial arithmetic, degree, division in F[x], Euclidean/PID behavior, Gauss lemma, Eisenstein, mod-p reduction, and factorization over Q/R/C/finite fields to Dummit-Foote Part II Ch. 7-9, Judson Ch. 17 and Ch. 21, and Pinter Ch. 23-27 as boundary and pedagogy checks. The chapter now includes original division, ideal, irreducibility, finite-field, synthesis, proof, and error-diagnosis exercises with complete solutions.
+  source_note: Repo-derived clean-room source remains the drafting spine. Real-source verification maps polynomial arithmetic, degree, division in F[x], Euclidean/PID/UFD domain-tower placement, Gauss lemma, Eisenstein, mod-p reduction including the false-converse trap, and factorization over Q/R/C/finite fields to Dummit-Foote Part II Ch. 7-9, Judson Ch. 17 and Ch. 21, and Pinter Ch. 23-27 as boundary and pedagogy checks. The chapter now includes original division, ideal, irreducibility, mod-p inconclusive, finite-field quartic workflow, synthesis, proof, and error-diagnosis exercises with complete solutions.
   status: covered
   required: true
   source_use: conceptual-spine
@@ -168,9 +172,11 @@ topics:
   - 08-polynomial-rings#ex:principal-ideal-fx
   - 08-polynomial-rings#ex:factor-q-r-c
   - 08-polynomial-rings#ex:finite-field-factorization
+  - 08-polynomial-rings#ex:mod-p-inconclusive
+  - 08-polynomial-rings#ex:finite-field-squarefree-factorization
 - id: topic-modules
   source: abstract-algebra-repo-derived
-  source_note: Repo-derived clean-room source remains the drafting spine. Real-source verification maps module axioms, modules versus vector spaces, submodules, quotient modules, homomorphisms, free modules, exact sequences, tensor products, and the PID structure theorem hypothesis to Dummit-Foote Part III Ch. 10-12, with vector-space pacing cross-checked against Judson Ch. 20 and Pinter Ch. 28. The chapter now includes original examples over Z, Q, Q[x], and Z[x], exactness checks, tensor-product computations, and PID-hypothesis error diagnosis.
+  source_note: Repo-derived clean-room source remains the drafting spine. Real-source verification maps module axioms, modules versus vector spaces, submodules, quotient modules, homomorphisms, free modules, exact sequences, tensor products, the PID structure theorem in invariant-factor and elementary-divisor forms, Smith normal form, projective/free cautions, and the F[x]-module bridge to rational/Jordan canonical forms to Dummit-Foote Part III Ch. 10-12, with vector-space pacing cross-checked against Judson Ch. 20 and Pinter Ch. 28. The chapter now includes original examples over Z, Q, Q[x], and Z[x], exactness checks, tensor-product computations, Smith form, canonical-form bridge, and PID-hypothesis error diagnosis.
   status: covered
   required: true
   source_use: conceptual-spine
@@ -187,6 +193,9 @@ topics:
   - 09-modules#def:exact-sequence
   - 09-modules#def:tensor-product-intro
   - 09-modules#thm:pid-structure-theorem-hypothesis
+  - 09-modules#thm:pid-structure-theorem
+  - 09-modules#thm:smith-normal-form-modules
+  - 09-modules#def:fx-module-linear-operator
   - 09-modules#def:abstract-algebra-modules
   - 09-modules#thm:abstract-algebra-modules-test
   - 09-modules#ex:z-module-abelian-group
@@ -196,6 +205,8 @@ topics:
   - 09-modules#ex:module-hom-z-to-z6
   - 09-modules#ex:short-exact-z-four
   - 09-modules#ex:tensor-z-two-z-three
+  - 09-modules#ex:smith-z-presentation
+  - 09-modules#ex:fx-module-jordan-bridge
 - id: topic-fields
   source: abstract-algebra-repo-derived
   source_note: Repo-derived source remains the repository-owned source role. Real-source verification maps field definitions, fields versus domains, characteristic and prime fields, fields of fractions, polynomial quotients by irreducibles, extension entry points, and finite fields to Judson Ch. 16, Ch. 18, Ch. 21, and Ch. 22; Dummit-Foote Part II Ch. 7 and Part IV Ch. 13; and Pinter Ch. 21 and Ch. 23-27. The chapter now includes original field/domain, fraction-field, quotient-field, finite-field, proof, synthesis, and error-diagnosis exercises with complete solutions.
@@ -273,7 +284,7 @@ topics:
   - 13-categories#thm:abstract-algebra-categories-test
 - id: topic-universal-properties
   source: abstract-algebra-repo-derived
-  source_note: Repo-derived source remains the repository-owned drafting spine. Real-source verification maps category-level universal-property language, products, coproducts, free objects, quotients, tensor products, and adjunctions to Dummit-Foote Appendix II, Part I Ch. 6, Part II Ch. 7, and Part III Ch. 10; quotient-group pacing to Judson Ch. 10-11 and Pinter Ch. 15-16; quotient-ring pacing to Pinter Ch. 18-20; and vector-space/free-module pacing to Judson Ch. 20 and Pinter Ch. 28. The chapter now includes original factor-map examples and complete routine, conceptual, proof, synthesis, and error-diagnosis exercises.
+  source_note: Repo-derived source remains the repository-owned drafting spine. Real-source verification maps category-level universal-property language, products, coproducts, equalizers, pullbacks, coequalizers, pushouts, free objects, quotients, tensor products, adjunctions, and Yoneda orientation to Dummit-Foote Appendix II, Part I Ch. 6, Part II Ch. 7, and Part III Ch. 10; quotient-group pacing to Judson Ch. 10-11 and Pinter Ch. 15-16; quotient-ring pacing to Pinter Ch. 18-20; and vector-space/free-module pacing to Judson Ch. 20 and Pinter Ch. 28. The chapter now includes original product, coproduct, equalizer, pushout, quotient, free-object, tensor, adjunction, and Yoneda exercises with complete solutions.
   status: covered
   required: true
   source_use: conceptual-spine
@@ -282,6 +293,9 @@ topics:
   - 14-universal-properties#thm:unique-isomorphism-principle
   - 14-universal-properties#def:product
   - 14-universal-properties#def:coproduct
+  - 14-universal-properties#def:limits-colimits
+  - 14-universal-properties#def:equalizer-pullback
+  - 14-universal-properties#def:pushout-coequalizer
   - 14-universal-properties#thm:quotient-group-universal-property
   - 14-universal-properties#thm:quotient-ring-universal-property
   - 14-universal-properties#def:free-object
@@ -289,10 +303,13 @@ topics:
   - 14-universal-properties#thm:free-group-universal-property
   - 14-universal-properties#thm:tensor-product-universal-property
   - 14-universal-properties#def:adjunction
+  - 14-universal-properties#def:yoneda-preview
   - 14-universal-properties#def:abstract-algebra-universal-properties
   - 14-universal-properties#thm:abstract-algebra-universal-properties-test
   - 14-universal-properties#ex:product-zmod-projections
   - 14-universal-properties#ex:module-coproduct-direct-sum
+  - 14-universal-properties#ex:equalizer-kernel-like
+  - 14-universal-properties#ex:pushout-amalgamated-modules
   - 14-universal-properties#ex:quotient-group-factor-map
   - 14-universal-properties#ex:quotient-ring-factor-map
   - 14-universal-properties#ex:free-module-extension

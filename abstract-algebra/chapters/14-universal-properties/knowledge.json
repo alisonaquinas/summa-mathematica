@@ -22,6 +22,25 @@
       ]
     },
     {
+      "id": "def:limits-colimits",
+      "deps": [
+        "def:product",
+        "def:coproduct"
+      ]
+    },
+    {
+      "id": "def:equalizer-pullback",
+      "deps": [
+        "def:limits-colimits"
+      ]
+    },
+    {
+      "id": "def:pushout-coequalizer",
+      "deps": [
+        "def:limits-colimits"
+      ]
+    },
+    {
       "id": "def:free-object",
       "deps": [
         "def:universal-property",
@@ -36,11 +55,19 @@
       ]
     },
     {
+      "id": "def:yoneda-preview",
+      "deps": [
+        "def:universal-property",
+        "13-categories#def:functor"
+      ]
+    },
+    {
       "id": "def:abstract-algebra-universal-properties",
       "deps": [
         "def:universal-property",
         "def:product",
         "def:coproduct",
+        "def:limits-colimits",
         "def:free-object"
       ]
     }
@@ -102,6 +129,9 @@
     "thm:unique-isomorphism-principle",
     "def:product",
     "def:coproduct",
+    "def:limits-colimits",
+    "def:equalizer-pullback",
+    "def:pushout-coequalizer",
     "thm:quotient-group-universal-property",
     "thm:quotient-ring-universal-property",
     "def:free-object",
@@ -109,10 +139,13 @@
     "thm:free-group-universal-property",
     "thm:tensor-product-universal-property",
     "def:adjunction",
+    "def:yoneda-preview",
     "def:abstract-algebra-universal-properties",
     "thm:abstract-algebra-universal-properties-test",
     "ex:product-zmod-projections",
     "ex:module-coproduct-direct-sum",
+    "ex:equalizer-kernel-like",
+    "ex:pushout-amalgamated-modules",
     "ex:quotient-group-factor-map",
     "ex:quotient-ring-factor-map",
     "ex:free-module-extension",

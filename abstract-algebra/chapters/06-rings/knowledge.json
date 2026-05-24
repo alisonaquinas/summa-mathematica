@@ -32,6 +32,12 @@
       ]
     },
     {
+      "id": "def:domain-tower",
+      "deps": [
+        "def:integral-domain-field"
+      ]
+    },
+    {
       "id": "def:polynomial-ring",
       "deps": [
         "def:ring"
@@ -50,13 +56,21 @@
       ]
     },
     {
+      "id": "def:prime-maximal-ideal",
+      "deps": [
+        "def:ideal-preview",
+        "def:integral-domain-field"
+      ]
+    },
+    {
       "id": "def:abstract-algebra-rings",
       "deps": [
         "def:ring",
         "def:ring-with-identity",
         "def:commutative-ring",
         "def:unit-zero-divisor",
-        "def:integral-domain-field"
+        "def:integral-domain-field",
+        "def:domain-tower"
       ]
     }
   ],
@@ -71,6 +85,12 @@
       "id": "thm:field-is-domain",
       "deps": [
         "def:integral-domain-field"
+      ]
+    },
+    {
+      "id": "thm:domain-tower-implications",
+      "deps": [
+        "def:domain-tower"
       ]
     },
     {
@@ -95,16 +115,20 @@
     "def:commutative-ring",
     "def:unit-zero-divisor",
     "def:integral-domain-field",
+    "def:domain-tower",
     "def:polynomial-ring",
     "def:matrix-ring",
     "def:ideal-preview",
+    "def:prime-maximal-ideal",
     "def:abstract-algebra-rings",
     "thm:zero-product-with-unit",
     "thm:field-is-domain",
+    "thm:domain-tower-implications",
     "thm:zmodn-unit-zero-divisor-test",
     "thm:abstract-algebra-rings-test",
     "ex:zmod-twelve-elements",
     "ex:matrix-noncommutative-ring",
-    "ex:polynomial-ring-check"
+    "ex:polynomial-ring-check",
+    "ex:domain-tower-z-and-fx"
   ]
 }

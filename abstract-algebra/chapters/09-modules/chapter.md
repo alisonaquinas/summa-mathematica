@@ -33,6 +33,13 @@ kg_deps:
     - def:left-module
   thm:pid-structure-theorem-hypothesis:
     - def:free-module-basis
+  thm:pid-structure-theorem:
+    - thm:pid-structure-theorem-hypothesis
+  thm:smith-normal-form-modules:
+    - thm:pid-structure-theorem
+  def:fx-module-linear-operator:
+    - thm:pid-structure-theorem
+    - 08-polynomial-rings#thm:fx-euclidean-pid
   def:abstract-algebra-modules:
     - def:left-module
     - def:submodule
@@ -55,6 +62,9 @@ exports:
   - def:exact-sequence
   - def:tensor-product-intro
   - thm:pid-structure-theorem-hypothesis
+  - thm:pid-structure-theorem
+  - thm:smith-normal-form-modules
+  - def:fx-module-linear-operator
   - def:abstract-algebra-modules
   - thm:abstract-algebra-modules-test
   - ex:z-module-abelian-group
@@ -64,6 +74,8 @@ exports:
   - ex:module-hom-z-to-z6
   - ex:short-exact-z-four
   - ex:tensor-z-two-z-three
+  - ex:smith-z-presentation
+  - ex:fx-module-jordan-bridge
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
@@ -85,7 +97,12 @@ exactness, and tensor products over an explicitly named base ring.
 - Compute kernels and images of module homomorphisms.
 - Check exactness by comparing an image with the next kernel.
 - Use free modules and tensor products with their hypotheses visible.
-- Invoke the structure theorem only over a PID.
+- State the PID structure theorem in invariant-factor and elementary-divisor
+  forms.
+- Use Smith normal form to classify finitely generated abelian groups from
+  presentations.
+- Connect finitely generated $F[x]$-modules to rational and Jordan canonical
+  forms.
 
 ## Prerequisites
 
@@ -349,7 +366,7 @@ $(rm)\otimes n=m\otimes(rn)=r(m\otimes n)$.
 > **Check.** The conclusion uses the named base ring $\mathbb{Z}$ and the
 > coprime torsion orders $2$ and $3$.
 
-### PID Hypothesis
+### PID Structure Theorem
 
 > [!thm] PID structure theorem requires a PID {#thm:pid-structure-theorem-hypothesis}
 > The structure theorem for finitely generated modules applies when the base
@@ -363,10 +380,90 @@ finitely generated $F[x]$-modules when $F$ is a field. It does not apply to
 $\mathbb{Z}[x]$-modules merely because they are finitely generated, since
 $\mathbb{Z}[x]$ is not a PID.
 
+> [!thm] PID structure theorem {#thm:pid-structure-theorem}
+> Let $R$ be a PID and let $M$ be a finitely generated $R$-module. Then
+> $$
+> M\cong R^r\oplus R/(a_1)\oplus\cdots\oplus R/(a_t),
+> $$
+> where $r\ge0$, each $a_i$ is a nonzero nonunit, and
+> $a_1\mid a_2\mid\cdots\mid a_t$. These are the **invariant factors**.
+> They are unique up to multiplication by units.
+>
+> Equivalently, after factoring the $a_i$ into prime powers, $M$ decomposes
+> as a direct sum of a free part and cyclic modules $R/(p^k)$. These are the
+> **elementary divisors** [cite: dummit-foote-abstract-algebra Part III
+> Ch. 12].
+
+For $R=\mathbb Z$, this classifies finitely generated abelian groups. For
+example,
+$$
+\mathbb Z/12\mathbb Z\oplus\mathbb Z/18\mathbb Z
+\cong
+\mathbb Z/6\mathbb Z\oplus\mathbb Z/36\mathbb Z
+$$
+in invariant-factor form, because the elementary divisors combine into a chain
+with $6\mid36$.
+
+> [!thm] Smith normal form for presentations {#thm:smith-normal-form-modules}
+> Let $R$ be a PID. If a finitely generated module has presentation
+> $R^m\xrightarrow{A}R^n\to M\to0$, then invertible row and column operations
+> over $R$ transform $A$ to a diagonal matrix
+> $\operatorname{diag}(d_1,\ldots,d_s,0,\ldots,0)$ with
+> $d_1\mid d_2\mid\cdots\mid d_s$. Then
+> $$
+> M\cong R^{n-s}\oplus R/(d_1)\oplus\cdots\oplus R/(d_s),
+> $$
+> omitting factors where $d_i$ is a unit.
+
+> [!example] Smith form of a Z-module presentation {#ex:smith-z-presentation}
+> **Problem.** Classify
+> $M=\mathbb Z^2/\langle(6,0),(0,10)\rangle$.
+> **Setup.** The relation matrix is $\operatorname{diag}(6,10)$ over the PID
+> $\mathbb Z$.
+> **Steps.**
+> 1. The first Smith invariant is the gcd of all entries: $\gcd(6,10)=2$.
+> 2. The product of both Smith invariants is the gcd of all $2\times2$ minors, here $60$.
+> 3. Hence the second invariant is $60/2=30$.
+> **Answer.** $M\cong\mathbb Z/2\mathbb Z\oplus\mathbb Z/30\mathbb Z$.
+> **Check.** The invariant factors satisfy $2\mid30$ and have product $60$,
+> the order of the finite quotient.
+
+> [!def] $F[x]$-modules from linear operators {#def:fx-module-linear-operator}
+> Let $V$ be a vector space over a field $F$ and let $T:V\to V$ be linear.
+> Make $V$ an $F[x]$-module by declaring
+> $$
+> f(x)\cdot v=f(T)(v).
+> $$
+> Since $F[x]$ is a PID, the PID structure theorem applies to finite-dimensional
+> $V$. The invariant factors give rational canonical form. If the invariant
+> factors split into powers of linear factors, the elementary divisors give
+> the Jordan-block data.
+
+> [!example] Operator module bridge {#ex:fx-module-jordan-bridge}
+> **Problem.** Interpret a nilpotent operator $T$ with $T^2=0$ on a
+> two-dimensional vector space $V$ and $T\ne0$.
+> **Setup.** View $V$ as an $F[x]$-module by $x\cdot v=T(v)$.
+> **Steps.**
+> 1. The relation $T^2=0$ says $x^2$ kills every vector.
+> 2. Since $T\ne0$, not every vector is killed by $x$.
+> 3. A two-dimensional cyclic $F[x]$-module with annihilator $(x^2)$ is $F[x]/(x^2)$.
+> **Answer.** The module is $F[x]/(x^2)$, corresponding to one Jordan block
+> of size $2$ with eigenvalue $0$.
+> **Check.** The conclusion uses that $F[x]$ is a PID; it is not a generic
+> statement about modules over arbitrary rings.
+
+Free and projective modules also separate vector-space habits from module
+habits. Every free module is projective, meaning maps out of it lift across
+surjections. The converse is not automatic over arbitrary rings. Over a PID,
+finitely generated torsion-free modules are free, which is one reason the PID
+hypothesis makes classification possible.
+
 > [!def] Modules chapter anchor {#def:abstract-algebra-modules}
 > Module theory studies abelian groups with compatible scalar action by a
 > named base ring. Its basic constructions are submodules, quotient modules,
-> homomorphisms, free modules, exact sequences, and tensor products.
+> homomorphisms, free modules, exact sequences, tensor products, PID
+> structure, Smith normal form, and the $F[x]$-module bridge to canonical
+> forms.
 
 > [!thm] Modules work test {#thm:abstract-algebra-modules-test}
 > A solution in this chapter is complete only when it names the base ring,
@@ -378,8 +475,9 @@ $\mathbb{Z}[x]$ is not a PID.
 > addition and scalar multiplication. Quotients require a submodule so that
 > coset operations are well defined. Homomorphism arguments require
 > $R$-linearity, and exactness requires the equality of an image with the next
-> kernel. The structure theorem adds a PID hypothesis. Omitting any one of
-> these checks changes the mathematical claim.
+> kernel. The structure theorem adds a PID hypothesis, and Smith normal form
+> also requires row and column operations over a PID. Omitting any one of these
+> checks changes the mathematical claim.
 
 ## Common Failure Modes
 
@@ -391,6 +489,10 @@ $\mathbb{Z}[x]$ is not a PID.
   without proving image equals kernel.
 - Applying the PID structure theorem to a finitely generated module over a
   ring that has not been proved to be a PID.
+- Giving cyclic torsion factors but not arranging invariant factors in a
+  divisibility chain.
+- Using Jordan form without first identifying the $F[x]$-module and checking
+  that the relevant polynomials split.
 
 ## Exercises
 
@@ -432,7 +534,14 @@ criterion from the axioms of a left module over a unital ring.
 $R=\mathbb{Q}[x]$ and let $I=(x^2)$. Build the short exact sequence of
 $R$-modules involving $I$, $R$, and $R/I$, and check exactness.
 
-**Exercise 10 {#exr:pid-hypothesis-error}.** A student says:
+**Exercise 10 {#exr:smith-diagonal-presentation}.** Classify
+$\mathbb Z^2/\langle(4,0),(0,18)\rangle$ using Smith invariants.
+
+**Exercise 11 {#exr:fx-module-operator}.** Let $T$ be a linear operator on a
+three-dimensional $F$-vector space with one cyclic $F[x]$-module summand
+$F[x]/((x-2)^3)$. What Jordan data does this give when $F$ contains $2$?
+
+**Exercise 12 {#exr:pid-hypothesis-error}.** A student says:
 "The ideal $(2,x)$ is generated by two elements as a $\mathbb{Z}[x]$-module,
 so the PID structure theorem classifies it." Diagnose the error.
 
@@ -502,7 +611,18 @@ $R=\mathbb{Q}[x]$. The inclusion is injective. The image of $i$ is $I$,
 and the kernel of $q$ is exactly $I$. The quotient map is surjective by
 definition. Therefore the sequence is exact.
 
-**Solution 10 {#sol:pid-hypothesis-error}.** The missing hypothesis is that
+**Solution 10 {#sol:smith-diagonal-presentation}.** The relation matrix is
+$\operatorname{diag}(4,18)$. The first Smith invariant is
+$\gcd(4,18)=2$. The product of the two invariants is the absolute value of
+the determinant, $72$, so the second invariant is $72/2=36$. Thus the module
+is $\mathbb Z/2\mathbb Z\oplus\mathbb Z/36\mathbb Z$.
+
+**Solution 11 {#sol:fx-module-operator}.** The summand
+$F[x]/((x-2)^3)$ is a primary cyclic module for the linear factor $x-2$.
+It corresponds to one Jordan block of size $3$ with eigenvalue $2$. The
+$F[x]$-module language records the operator by letting $x$ act as $T$.
+
+**Solution 12 {#sol:pid-hypothesis-error}.** The missing hypothesis is that
 the base ring must be a PID. The base ring here is $\mathbb{Z}[x]$, which is
 not a PID. Finite generation of a module is not enough. One may discuss
 $(2,x)$ as a $\mathbb{Z}[x]$-submodule of the regular module

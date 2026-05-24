@@ -14,6 +14,9 @@
 - `def:exact-sequence`
 - `def:tensor-product-intro`
 - `thm:pid-structure-theorem-hypothesis`
+- `thm:pid-structure-theorem`
+- `thm:smith-normal-form-modules`
+- `def:fx-module-linear-operator`
 - `def:abstract-algebra-modules`
 - `thm:abstract-algebra-modules-test`
 - `ex:z-module-abelian-group`
@@ -23,6 +26,8 @@
 - `ex:module-hom-z-to-z6`
 - `ex:short-exact-z-four`
 - `ex:tensor-z-two-z-three`
+- `ex:smith-z-presentation`
+- `ex:fx-module-jordan-bridge`
 
 ## Sections
 
@@ -35,5 +40,7 @@
 7. Free modules and basis cautions.
 8. Exact sequences with image-kernel checks.
 9. Tensor product introduction over a commutative base ring.
-10. PID structure theorem hypothesis warning.
-11. Exercises, complete solutions, and replies.
+10. PID structure theorem in invariant-factor and elementary-divisor forms.
+11. Smith normal form for module presentations.
+12. `F[x]`-module bridge to rational and Jordan canonical forms.
+13. Exercises, complete solutions, and replies.

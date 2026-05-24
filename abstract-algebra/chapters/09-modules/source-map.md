@@ -32,7 +32,10 @@
 | Free modules and basis cautions | `def:free-module-basis`, Exercise 5 | Dummit-Foote Part III Ch. 10; Judson Ch. 20; Pinter Ch. 28 | Chapter gives `Q^3` as a free module and contrasts generated torsion `Z/6Z` with free `Z^2`. |
 | Exact sequences | `def:exact-sequence`, `ex:short-exact-z-four`, Exercises 6 and 9 | Dummit-Foote Part III Ch. 10 | Examples check image equals next kernel and include injectivity/surjectivity for short exact sequences. |
 | Tensor product introduction | `def:tensor-product-intro`, `ex:tensor-z-two-z-three`, Exercise 7 | Dummit-Foote Part III Ch. 10 | Chapter states bilinearity relations and the universal property, restricted to commutative base rings for the introductory left-module treatment. |
-| PID structure theorem hypothesis | `thm:pid-structure-theorem-hypothesis`, Exercise 10 | Dummit-Foote Part III Ch. 12 | Chapter states the PID hypothesis explicitly and diagnoses misuse over `Z[x]`. |
+| PID structure theorem hypothesis | `thm:pid-structure-theorem-hypothesis`, Exercise 12 | Dummit-Foote Part III Ch. 12 | Chapter states the PID hypothesis explicitly and diagnoses misuse over `Z[x]`. |
+| PID structure theorem forms | `thm:pid-structure-theorem` | Dummit-Foote Part III Ch. 12 | Chapter states invariant-factor and elementary-divisor forms, uniqueness up to associates, and the finitely generated abelian group specialization. |
+| Smith normal form presentations | `thm:smith-normal-form-modules`, `ex:smith-z-presentation`, Exercise 10 | Dummit-Foote Part III Ch. 12 | Chapter teaches diagonalization by invertible row/column operations over a PID and computes invariant factors for diagonal integer presentations. |
+| `F[x]`-module canonical-form bridge | `def:fx-module-linear-operator`, `ex:fx-module-jordan-bridge`, Exercise 11 | Dummit-Foote Part III Ch. 12 plus polynomial PID result from Ch. 8 | Chapter explains how a linear operator makes a vector space into an `F[x]`-module, with invariant factors giving rational canonical form and elementary divisors giving Jordan data when polynomials split. |
 | Chapter-level verification test | `thm:abstract-algebra-modules-test` | Repo-derived source plus Dummit-Foote Part III Ch. 10-12 | Test requires base ring, module/submodule/homomorphism data, closure or exactness, and theorem hypotheses. |
 
 ## Crossrefs And Figures

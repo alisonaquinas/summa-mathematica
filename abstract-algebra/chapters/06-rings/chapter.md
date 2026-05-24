@@ -5,6 +5,7 @@ sources:
   - abstract-algebra-repo-derived §6
   - dummit-foote-abstract-algebra section 7.1
   - dummit-foote-abstract-algebra section 7.3
+  - dummit-foote-abstract-algebra Part II Ch. 8
   - judson-aata Ch. 16
   - judson-aata Ch. 17
   - pinter-book-of-abstract-algebra Ch. 17
@@ -21,6 +22,13 @@ kg_deps:
     - def:ring-with-identity
   "def:integral-domain-field":
     - def:unit-zero-divisor
+  "def:domain-tower":
+    - def:integral-domain-field
+  "thm:domain-tower-implications":
+    - def:domain-tower
+  "def:prime-maximal-ideal":
+    - def:ideal-preview
+    - def:integral-domain-field
   "def:polynomial-ring":
     - def:ring
   "def:matrix-ring":
@@ -33,6 +41,7 @@ kg_deps:
     - def:commutative-ring
     - def:unit-zero-divisor
     - def:integral-domain-field
+    - def:domain-tower
   "thm:zero-product-with-unit":
     - def:unit-zero-divisor
   "thm:field-is-domain":
@@ -50,17 +59,21 @@ exports:
   - "def:commutative-ring"
   - "def:unit-zero-divisor"
   - "def:integral-domain-field"
+  - "def:domain-tower"
+  - "def:prime-maximal-ideal"
   - "def:polynomial-ring"
   - "def:matrix-ring"
   - "def:ideal-preview"
   - "def:abstract-algebra-rings"
   - "thm:zero-product-with-unit"
   - "thm:field-is-domain"
+  - "thm:domain-tower-implications"
   - "thm:zmodn-unit-zero-divisor-test"
   - "thm:abstract-algebra-rings-test"
   - "ex:zmod-twelve-elements"
   - "ex:matrix-noncommutative-ring"
   - "ex:polynomial-ring-check"
+  - "ex:domain-tower-z-and-fx"
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
@@ -79,6 +92,9 @@ checked.
 - Identify units and zero divisors in familiar rings such as
   $\mathbb{Z}$, $\mathbb{Z}/n\mathbb{Z}$, polynomial rings, and matrix rings.
 - Explain why integral domains and fields are special kinds of rings.
+- Place fields, Euclidean domains, PIDs, UFDs, and integral domains in the
+  domain tower, with examples showing that the implications do not reverse.
+- Distinguish prime ideals from maximal ideals in commutative rings with $1$.
 - Use ideals as the absorption condition that prepares quotient rings.
 
 ## Prerequisites
@@ -175,6 +191,54 @@ argument.
 > Let $ab=0$ in $F$ with $a\ne 0$. Since $F$ is a field, $a$ is a unit. By the
 > unit theorem, $b=0$. Therefore a product in a field can be zero only when at
 > least one factor is zero.
+
+## Domain Tower
+
+The source of many ring-theory errors is treating all domains like fields.
+There is a useful hierarchy:
+$$
+\text{field}\Rightarrow\text{Euclidean domain}\Rightarrow
+\text{PID}\Rightarrow\text{UFD}\Rightarrow\text{integral domain}.
+$$
+Each arrow is a theorem, and none of the arrows reverses in general.
+
+> [!def] Domain tower {#def:domain-tower}
+> Let $R$ be an integral domain.
+>
+> - $R$ is a **Euclidean domain** if there is a function
+>   $\delta:R\setminus\{0\}\to\mathbb N$ such that division with smaller
+>   remainder is possible: for $a,b\in R$ with $b\ne0$, there are
+>   $q,r\in R$ with $a=qb+r$ and either $r=0$ or $\delta(r)<\delta(b)$.
+> - $R$ is a **principal ideal domain** or **PID** if every ideal is generated
+>   by one element.
+> - $R$ is a **unique factorization domain** or **UFD** if every nonzero
+>   nonunit factors into irreducibles uniquely up to associates and order.
+
+> [!thm] Domain tower implications {#thm:domain-tower-implications}
+> Every field is Euclidean, every Euclidean domain is a PID, every PID is a
+> UFD, and every UFD is an integral domain
+> [cite: dummit-foote-abstract-algebra Part II Ch. 8].
+>
+> [!proof]
+> A field is Euclidean by taking every nonzero element to have the same norm:
+> divide by $b$ exactly, with remainder $0$. In a Euclidean domain, the
+> least-norm nonzero element of a nonzero ideal generates the ideal by the
+> same division argument used later for $F[x]$. In a PID, gcds and Bezout
+> identities are controlled by principal ideals, and the standard ascending
+> divisor argument gives unique factorization. A UFD is already an integral
+> domain by definition.
+
+> [!example] Locating $\mathbb Z$ and $F[x]$ in the tower {#ex:domain-tower-z-and-fx}
+> **Problem.** Place $\mathbb Z$, $\mathbb Q$, and $\mathbb Q[x]$ in the
+> domain tower.
+> **Setup.** Use absolute value on $\mathbb Z$ and degree on $\mathbb Q[x]$.
+> **Steps.**
+> 1. $\mathbb Q$ is a field, hence Euclidean, PID, UFD, and domain.
+> 2. $\mathbb Z$ is Euclidean by integer division, hence PID and UFD, but not a field.
+> 3. $\mathbb Q[x]$ is Euclidean by polynomial division, hence PID and UFD, but not a field.
+> **Answer.** All three are domains. Only $\mathbb Q$ is a field.
+> **Check.** The examples show that "PID" does not imply "field":
+> $\mathbb Z$ and $\mathbb Q[x]$ are PIDs with nonzero nonunits.
 
 ## Basic Ring Examples
 
@@ -278,11 +342,23 @@ even. In $\mathbb{Q}$, the subset $\mathbb{Z}$ is a subring but not an ideal,
 because $(1/2)\cdot 1$ is not in $\mathbb{Z}$. This is the ring-native test
 that the next chapter uses to build quotient rings.
 
+> [!def] Prime and maximal ideals {#def:prime-maximal-ideal}
+> In a commutative ring with identity, a proper ideal $P$ is **prime** if
+> $ab\in P$ implies $a\in P$ or $b\in P$. Equivalently, $R/P$ is an integral
+> domain. A proper ideal $M$ is **maximal** if there is no ideal strictly
+> between $M$ and $R$. Equivalently, $R/M$ is a field.
+
+Every maximal ideal is prime because every field is a domain. The converse can
+fail: $(0)$ is prime in $\mathbb Z$ because $\mathbb Z$ is a domain, but it is
+not maximal because $\mathbb Z/(0)\cong\mathbb Z$ is not a field. In
+$\mathbb Z$, the ideal $(p)$ is maximal exactly when $p$ is prime, since
+$\mathbb Z/(p)\cong\mathbb F_p$.
+
 > [!def] Rings chapter anchor {#def:abstract-algebra-rings}
 > In this chapter, **rings** means the two-operation structures controlled by
 > ring axioms, identity and commutativity choices, units, zero divisors,
-> integral domains, fields, standard examples, and the ideal absorption
-> condition.
+> integral domains, fields, the domain tower, prime/maximal ideals, standard
+> examples, and the ideal absorption condition.
 
 > [!thm] Ring-work test {#thm:abstract-algebra-rings-test}
 > A first ring solution is complete when it names the ambient ring, states
@@ -300,7 +376,9 @@ that the next chapter uses to build quotient rings.
 5. Test zero divisor by producing a nonzero annihilating partner.
 6. Classify domains and fields only after commutativity, identity, and zero
    divisors or units are checked.
-7. For a subset intended for quotienting, check ideal absorption, not only
+7. Locate domains in the tower only after checking the required theorem:
+   Euclidean division, principal ideals, or unique factorization.
+8. For a subset intended for quotienting, check ideal absorption, not only
    closure under addition and multiplication.
 
 ## Common Failure Mode
@@ -341,6 +419,13 @@ ideal of $\mathbb{Z}$ and whether $\mathbb{Z}$ is an ideal of $\mathbb{Q}$.
 "$\overline{4}$ in $\mathbb{Z}/12\mathbb{Z}$ has additive inverse
 $\overline{8}$, so it is a unit." Diagnose the error and give the correct
 classification.
+
+**Exercise 9 {#exr:domain-tower-placement}.** Place $\mathbb Q$,
+$\mathbb Z$, and $\mathbb Q[x]$ as far up the domain tower as possible. Which
+of them are fields?
+
+**Exercise 10 {#exr:prime-maximal-z}.** In $\mathbb Z$, decide whether
+$(0)$, $(6)$, and $(5)$ are prime or maximal ideals.
 
 ## Complete Solutions
 
@@ -405,6 +490,19 @@ $\overline{4}+\overline{8}=\overline{0}$, but a unit must multiply with some
 class to give $\overline{1}$. Since $\gcd(4,12)=4$, $\overline{4}$ is not a
 unit. It is a zero divisor because
 $\overline{4}\,\overline{3}=\overline{0}$ with $\overline{3}\ne\overline{0}$.
+
+**Solution 9 {#sol:domain-tower-placement}.** $\mathbb Q$ is a field, hence
+Euclidean, PID, UFD, and domain. The ring $\mathbb Z$ is Euclidean by integer
+division, hence PID and UFD, but it is not a field because $2$ is not a unit.
+The ring $\mathbb Q[x]$ is Euclidean by polynomial division, hence PID and
+UFD, but it is not a field because $x$ is not a unit.
+
+**Solution 10 {#sol:prime-maximal-z}.** The ideal $(0)$ is prime because
+$\mathbb Z/(0)\cong\mathbb Z$ is a domain, but it is not maximal because
+$\mathbb Z$ is not a field. The ideal $(6)$ is not prime because
+$2\cdot3\in(6)$ while neither $2$ nor $3$ lies in $(6)$; hence it is not
+maximal. The ideal $(5)$ is maximal because
+$\mathbb Z/(5)\cong\mathbb F_5$ is a field, and therefore it is also prime.
 
 ## Replies
 

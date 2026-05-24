@@ -38,7 +38,9 @@ kg_deps:
   thm:burnside-lemma:
     - def:fixed-point-set
     - thm:orbit-stabilizer-theorem
-  thm:sylow-counting-entry-point:
+  def:sylow-subgroup:
+    - thm:conjugation-centralizer-class
+  thm:sylow-theorems:
     - thm:conjugation-centralizer-class
   thm:abstract-algebra-group-actions-test:
     - thm:orbit-stabilizer-theorem
@@ -56,12 +58,14 @@ exports:
   - thm:conjugation-centralizer-class
   - thm:class-equation
   - thm:burnside-lemma
-  - thm:sylow-counting-entry-point
+  - def:sylow-subgroup
+  - thm:sylow-theorems
   - thm:abstract-algebra-group-actions-test
   - ex:d4-vertex-action
   - ex:s3-conjugation-centralizer
   - ex:burnside-square-colorings
   - ex:sylow-order-twenty-one
+  - ex:sylow-proof-route-order-forty-five
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
@@ -81,8 +85,8 @@ counting, comparing, and constraining finite groups.
 - Use conjugation to connect centralizers, conjugacy classes, normal subgroups,
   and the class equation.
 - Apply Burnside's lemma to a finite coloring problem.
-- State the Sylow counting constraints at the point where conjugation actions
-  first make them natural.
+- Use the Sylow theorems through their action proof route: existence,
+  conjugacy, counting congruence, and the normality test.
 
 ## Prerequisites
 
@@ -322,14 +326,24 @@ arrangements, or configurations considered the same up to symmetry.
 > **Check.** The answer is an integer because it counts orbits, not fixed
 > colorings of a single symmetry.
 
-## Sylow Entry Point
+## Sylow Theorems From Actions
 
-Sylow theory is not proved in this chapter, but its counting constraints belong
-here because their natural language is action by conjugation on subgroups.
+Sylow theory belongs here because every part of it is an action statement. The
+existence theorem uses a $p$-group action on a finite set whose size is not
+divisible by $p$. The conjugacy theorem uses one Sylow subgroup acting on
+cosets of another. The congruence theorem uses conjugation on the set of Sylow
+subgroups.
 
-> [!thm] Sylow counting entry point {#thm:sylow-counting-entry-point}
-> Let $|G|=p^a m$ with $p$ prime and $\gcd(p,m)=1$. A Sylow $p$-subgroup is a
-> subgroup of order $p^a$. The Sylow theorems assert:
+> [!def] Sylow subgroup {#def:sylow-subgroup}
+> Let $|G|=p^a m$ with $p$ prime and $\gcd(p,m)=1$. A **Sylow
+> $p$-subgroup** of $G$ is a subgroup of order $p^a$.
+
+The phrase "largest $p$-subgroup" means largest possible order, not largest by
+inclusion alone. If $|G|=72=2^3\cdot3^2$, then Sylow $2$-subgroups have order
+$8$ and Sylow $3$-subgroups have order $9$.
+
+> [!thm] Sylow theorems {#thm:sylow-theorems}
+> Let $|G|=p^a m$ with $p$ prime and $\gcd(p,m)=1$. Then:
 >
 > 1. at least one Sylow $p$-subgroup exists;
 > 2. all Sylow $p$-subgroups are conjugate;
@@ -339,6 +353,29 @@ here because their natural language is action by conjugation on subgroups.
 > In particular, if $n_p=1$, then the unique Sylow $p$-subgroup is normal
 > [cite: dummit-foote-abstract-algebra section 4.5]
 > [cite: judson-aata Ch. 15].
+>
+> [!proof]
+> Here is the first-course proof route. If a finite $p$-group $P$ acts on a
+> finite set $X$, then
+> $$
+> |X|\equiv |X^P|\pmod p,
+> $$
+> because each non-fixed orbit has size divisible by $p$.
+>
+> Existence is proved by induction on $|G|$, using this fixed-point
+> congruence on coset or subset actions to enlarge a $p$-subgroup until its
+> order is $p^a$. Conjugacy is more direct. Let $P$ be Sylow and let $Q$ be a
+> $p$-subgroup. Make $Q$ act on $G/P$ by left multiplication. Since
+> $|G/P|=m$ is not divisible by $p$, some coset $gP$ is fixed. Then
+> $qgP=gP$ for all $q\in Q$, so $g^{-1}Qg\subseteq P$. If $Q$ is also Sylow,
+> equal orders force $g^{-1}Qg=P$.
+>
+> For counting, $G$ acts by conjugation on the set $\mathcal S_p$ of Sylow
+> $p$-subgroups. Conjugacy makes this action transitive, so
+> $n_p=|\mathcal S_p|=[G:N_G(P)]$, which divides $[G:P]=m$. Restrict the same
+> action to $P$. The fixed-point congruence gives
+> $n_p\equiv |\mathcal S_p^P|\pmod p$, and the normalizer argument gives
+> $\mathcal S_p^P=\{P\}$. Hence $n_p\equiv1\pmod p$.
 
 > [!example] Order $21$ constraint {#ex:sylow-order-twenty-one}
 > **Problem.** Let $|G|=21$. What does Sylow theory force about subgroups of
@@ -351,6 +388,28 @@ here because their natural language is action by conjugation on subgroups.
 > **Answer.** $G$ has a unique subgroup of order $7$, and it is normal.
 > **Check.** The conclusion uses both constraints. Divisibility alone would
 > allow $n_7=3$, but the congruence excludes it.
+
+> [!example] Order $45$ with two normal Sylow subgroups {#ex:sylow-proof-route-order-forty-five}
+> **Problem.** Let $|G|=45$. What do the Sylow theorems force?
+> **Setup.** Since $45=3^2\cdot5$, Sylow $3$-subgroups have order $9$ and
+> Sylow $5$-subgroups have order $5$.
+> **Steps.**
+> 1. For $p=5$, $n_5\mid9$ and $n_5\equiv1\pmod5$; among $1,3,9$, only $1$ works.
+> 2. For $p=3$, $n_3\mid5$ and $n_3\equiv1\pmod3$; among $1,5$, only $1$ works.
+> 3. A unique Sylow subgroup is normal because conjugation sends Sylow subgroups to Sylow subgroups.
+> **Answer.** $G$ has a normal subgroup of order $9$ and a normal subgroup of
+> order $5$.
+> **Check.** The normality conclusion comes from uniqueness plus conjugation,
+> not from the subgroup orders alone.
+
+### Simple Groups And Jordan-Holder Endpoint
+
+Sylow theory is also the first practical test for simplicity. A finite group is
+**simple** when its only normal subgroups are $\{e\}$ and itself. If a Sylow
+count forces $n_p=1$ for a proper Sylow subgroup, the group is not simple.
+This is why Sylow appears before composition series and the Jordan-Holder
+theorem: composition factors are simple groups, and Sylow counting is often the
+quickest way to find unavoidable normal subgroups in small finite groups.
 
 > [!thm] Group action test {#thm:abstract-algebra-group-actions-test}
 > A group-action solution is complete when it names the acting group and acted
@@ -369,8 +428,8 @@ here because their natural language is action by conjugation on subgroups.
 5. For conjugation, translate stabilizers into centralizers and orbits into
    conjugacy classes.
 6. For Burnside, list group elements by fixed-point behavior, then average.
-7. For Sylow entry questions, factor $|G|=p^a m$ and use both
-   $n_p\mid m$ and $n_p\equiv 1\pmod p$.
+7. For Sylow questions, factor $|G|=p^a m$ and use existence, conjugacy,
+   $n_p\mid m$, and $n_p\equiv 1\pmod p$.
 
 ## Common Failure Mode
 
@@ -410,7 +469,13 @@ $D_4$.
 values of $n_7$ and $n_3$ permitted by the Sylow divisibility and congruence
 conditions.
 
-**Exercise 8 {#exr:orbit-stabilizer-error}.** A student says: "In the action of
+**Exercise 8 {#exr:sylow-order-forty-five}.** Let $|G|=45$. Determine
+$n_3$ and $n_5$, and state the normality consequences.
+
+**Exercise 9 {#exr:simple-order-thirty}.** Prove that no group of order $30$
+is simple by using Sylow counts and element counting.
+
+**Exercise 10 {#exr:orbit-stabilizer-error}.** A student says: "In the action of
 $D_4$ on square vertices, the orbit of a vertex has $4$ elements, so the
 stabilizer also has $4$ elements." Diagnose the error.
 
@@ -467,7 +532,22 @@ $n_3\equiv 1\pmod 3$, so $n_3\in\{1,7\}$. Thus the subgroup of order $7$ is
 forced to be normal, while the Sylow $3$-subgroups are not forced to be unique
 by these constraints alone.
 
-**Solution 8 {#sol:orbit-stabilizer-error}.** The student confused the orbit
+**Solution 8 {#sol:sylow-order-forty-five}.** For $p=5$, $n_5\mid9$ and
+$n_5\equiv1\pmod5$, so $n_5=1$. For $p=3$, $n_3\mid5$ and
+$n_3\equiv1\pmod3$, so $n_3=1$. Therefore both the Sylow $5$-subgroup and
+the Sylow $3$-subgroup are normal.
+
+**Solution 9 {#sol:simple-order-thirty}.** Let $|G|=30=2\cdot3\cdot5$. For
+$p=5$, $n_5\mid6$ and $n_5\equiv1\pmod5$, so $n_5=1$ or $6$. If $n_5=1$,
+there is a proper nontrivial normal subgroup. If $n_5=6$, then the six Sylow
+$5$-subgroups are distinct and contribute $6\cdot4=24$ nonidentity elements
+of order $5$. For $p=3$, $n_3\mid10$ and $n_3\equiv1\pmod3$, so
+$n_3=1$ or $10$. If $n_3=10$, the ten Sylow $3$-subgroups contribute
+$10\cdot2=20$ nonidentity elements of order $3$, disjoint from the order-$5$
+elements, impossible because $24+20>29$. Thus $n_3=1$, giving a proper
+normal Sylow $3$-subgroup. In every case $G$ is not simple.
+
+**Solution 10 {#sol:orbit-stabilizer-error}.** The student confused the orbit
 with the stabilizer. The orbit is a subset of the vertex set and has size $4$.
 The stabilizer is a subgroup of $D_4$. Orbit-stabilizer gives
 $4\cdot |\operatorname{Stab}_{D_4}(v)|=8$, so the stabilizer has size $2$, not

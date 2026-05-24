@@ -57,6 +57,22 @@
       "problem": "Let |G|=21. State all possible values of n_7 and n_3 permitted by Sylow divisibility and congruence."
     },
     {
+      "type": "sylow-normality",
+      "anchor": "exr:sylow-order-forty-five",
+      "difficulty": "medium",
+      "originality_signature": "order-45-sylow-unique-normal-subgroups",
+      "solution_anchor": "sol:sylow-order-forty-five",
+      "problem": "Let |G|=45. Determine n_3 and n_5 and state the normality consequences."
+    },
+    {
+      "type": "sylow-simplicity",
+      "anchor": "exr:simple-order-thirty",
+      "difficulty": "challenge",
+      "originality_signature": "order-30-no-simple-sylow-element-count",
+      "solution_anchor": "sol:simple-order-thirty",
+      "problem": "Prove no group of order 30 is simple using Sylow counts and element counting."
+    },
+    {
       "type": "error-diagnosis",
       "anchor": "exr:orbit-stabilizer-error",
       "difficulty": "routine",
@@ -100,6 +116,16 @@
       "anchor": "sol:sylow-order-twenty-one",
       "exercise_anchor": "exr:sylow-order-twenty-one",
       "solution": "n_7 divides 3 and is 1 mod 7, so n_7=1. n_3 divides 7 and is 1 mod 3, so n_3 is 1 or 7."
+    },
+    {
+      "anchor": "sol:sylow-order-forty-five",
+      "exercise_anchor": "exr:sylow-order-forty-five",
+      "solution": "For p=5, n_5 divides 9 and is 1 mod 5, so n_5=1. For p=3, n_3 divides 5 and is 1 mod 3, so n_3=1. Both Sylow subgroups are normal."
+    },
+    {
+      "anchor": "sol:simple-order-thirty",
+      "exercise_anchor": "exr:simple-order-thirty",
+      "solution": "If n_5=1, the Sylow 5-subgroup is normal. If n_5=6, the Sylow 5-subgroups contribute 24 nonidentity elements. Then n_3 cannot be 10, since that would add 20 disjoint nonidentity elements of order 3, so n_3=1 and the Sylow 3-subgroup is normal. Thus no group of order 30 is simple."
     },
     {
       "anchor": "sol:orbit-stabilizer-error",

@@ -34,5 +34,17 @@
     ],
     "answer": "$M_2(\\mathbb{R})$ is a ring with identity, but it is not\ncommutative.",
     "check": "The example uses the ring multiplication, not entrywise\nmultiplication."
+  },
+  {
+    "id": "ex:domain-tower-z-and-fx",
+    "problem": "Place $\\mathbb Z$, $\\mathbb Q$, and $\\mathbb Q[x]$ in the domain tower.",
+    "setup": "Use absolute value on $\\mathbb Z$ and degree on $\\mathbb Q[x]$.",
+    "steps": [
+      "$\\mathbb Q$ is a field, hence Euclidean, PID, UFD, and domain.",
+      "$\\mathbb Z$ is Euclidean by integer division, hence PID and UFD, but not a field.",
+      "$\\mathbb Q[x]$ is Euclidean by polynomial division, hence PID and UFD, but not a field."
+    ],
+    "answer": "All three are domains. Only $\\mathbb Q$ is a field.",
+    "check": "$\\mathbb Z$ and $\\mathbb Q[x]$ show that PID does not imply field."
   }
 ]

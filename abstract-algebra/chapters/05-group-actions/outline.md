@@ -13,12 +13,14 @@
 - `thm:conjugation-centralizer-class`
 - `thm:class-equation`
 - `thm:burnside-lemma`
-- `thm:sylow-counting-entry-point`
+- `def:sylow-subgroup`
+- `thm:sylow-theorems`
 - `thm:abstract-algebra-group-actions-test`
 - `ex:d4-vertex-action`
 - `ex:s3-conjugation-centralizer`
 - `ex:burnside-square-colorings`
 - `ex:sylow-order-twenty-one`
+- `ex:sylow-proof-route-order-forty-five`
 
 ## Sections
 
@@ -29,7 +31,8 @@
    orbit-stabilizer.
 4. Conjugation action, centralizers, conjugacy classes, and class equation.
 5. Burnside counting with a two-color square example.
-6. Sylow entry point with correct divisibility and congruence constraints.
+6. Sylow theorem proof route through actions, with existence, conjugacy,
+   divisibility, congruence, normality, and a simple-group endpoint.
 7. Working method, failure mode, exercises, complete solutions, and replies.
 
 ## Source Plan
@@ -37,5 +40,6 @@
 - Drafting spine: `abstract-algebra-repo-derived` clean-room source note.
 - Boundary checks: Dummit-Foote section 4.1 for actions/orbits/stabilizers and
   conjugation; Dummit-Foote section 4.3 and Judson Ch. 14.4 for Burnside;
-  Dummit-Foote section 4.5 and Judson Ch. 15 for Sylow constraints.
+  Dummit-Foote section 4.5 and Judson Ch. 15 for Sylow theorem proof route
+  and constraints.
 - No figure required; examples are text/table computations.

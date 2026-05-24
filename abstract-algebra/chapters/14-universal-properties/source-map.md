@@ -25,12 +25,16 @@
 | Uniqueness up to unique isomorphism | `thm:unique-isomorphism-principle`, Exercise 8 | Dummit-Foote Appendix II | Proof uses the universal property twice and verifies inverse composites by uniqueness. |
 | Products | `def:product`, `ex:product-zmod-projections`, Exercise 1 | Dummit-Foote Appendix II | Chapter includes projection equations and an explicit group product factor map. |
 | Coproducts | `def:coproduct`, `ex:module-coproduct-direct-sum`, Exercise 2 | Dummit-Foote Appendix II; Dummit-Foote Part III Ch. 10 | Chapter states injection equations, module direct-sum coproduct, and group free-product locator. |
+| Limits and colimits | `def:limits-colimits`, `def:equalizer-pullback`, `def:pushout-coequalizer` | Dummit-Foote Appendix II | Chapter frames products/equalizers/pullbacks as limits and coproducts/coequalizers/pushouts as colimits. |
+| Equalizers and pullbacks | `def:equalizer-pullback`, `ex:equalizer-kernel-like`, Exercise 11 | Dummit-Foote Appendix II | Chapter gives an equalizer computation in `Grp` and explains the kernel-like special case. |
+| Pushouts and coequalizers | `def:pushout-coequalizer`, `ex:pushout-amalgamated-modules`, Exercise 12 | Dummit-Foote Appendix II; module quotient background from Ch. 09 | Chapter constructs pushouts in `Z-Mod` as quotients of direct sums by gluing relations. |
 | Quotient group universal property | `thm:quotient-group-universal-property`, `ex:quotient-group-factor-map`, Exercise 3 | Judson Ch. 10-11; Pinter Ch. 15-16; Dummit-Foote Part I Ch. 3 | Chapter proves well-definedness and unique factorization through `G/N`. |
 | Quotient ring universal property | `thm:quotient-ring-universal-property`, `ex:quotient-ring-factor-map`, Exercise 4 | Dummit-Foote Part II Ch. 7; Pinter Ch. 18-20 | Chapter proves well-definedness and unique factorization through `R/I`. |
 | Free modules | `def:free-object`, `thm:free-module-universal-property`, `ex:free-module-extension`, Exercise 5 | Dummit-Foote Part III Ch. 10; Judson Ch. 20; Pinter Ch. 28 | Chapter gives finitely supported construction and a fresh `Z^2 -> Z/9Z` exercise. |
 | Free groups | `def:free-object`, `thm:free-group-universal-property`, `ex:free-group-extension`, Exercises 6 and 9 | Dummit-Foote Part I Ch. 6 | Chapter states the set-map extension property and uses a quotient of a free group for synthesis. |
 | Tensor product universal property | `thm:tensor-product-universal-property`, `ex:tensor-factor-map`, Exercise 7 | Dummit-Foote Part III Ch. 10; module bridge from Ch. 09 | Chapter states the bilinear-to-linear factorization and gives explicit induced maps. |
-| Adjunction introduction | `def:adjunction` | Dummit-Foote Appendix II; Dummit-Foote Part III Ch. 10 | Chapter introduces natural Hom-set bijections for free-forgetful examples and tensor-Hom framing. |
+| Adjunction introduction | `def:adjunction`, Exercise 13 | Dummit-Foote Appendix II; Dummit-Foote Part III Ch. 10 | Chapter introduces natural Hom-set bijections for free-forgetful examples and tensor-Hom framing. |
+| Yoneda orientation | `def:yoneda-preview`, Exercise 13 | Dummit-Foote Appendix II and category source notes | Chapter marks Yoneda as conceptual preview: objects are determined by complete incoming or outgoing Hom-functor behavior. |
 | Exercises and complete solutions | `exercises.json`; chapter Exercises and Solutions sections | Original exercises derived from chapter anchors and examples | Exercise set covers routine, conceptual, proof, synthesis, and error-diagnosis work. |
 
 ## Crossrefs And Figures

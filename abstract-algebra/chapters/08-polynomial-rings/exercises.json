@@ -71,6 +71,14 @@
       "originality_signature": "diagnose-false-converse-of-mod-p-reduction-using-x4-plus-1",
       "solution_anchor": "sol:reduction-error-diagnosis",
       "problem": "Diagnose the claim that since x^4+1 becomes (x+1)^4 modulo 2, x^4+1 must be reducible over Q."
+    },
+    {
+      "type": "finite-field-factorization",
+      "anchor": "exr:finite-field-quartic-workflow",
+      "difficulty": "medium",
+      "originality_signature": "f2-quartic-x4-plus-x3-plus-1-factor-workflow",
+      "solution_anchor": "sol:finite-field-quartic-workflow",
+      "problem": "In F_2[x], prove x^4+x^3+1 is irreducible by checking all possible lower-degree factor types."
     }
   ],
   "solutions": [
@@ -118,6 +126,11 @@
       "anchor": "sol:reduction-error-diagnosis",
       "exercise_anchor": "exr:reduction-error-diagnosis",
       "solution": "The mod-p test has only one direction: irreducible reduction implies irreducibility over Q under the primitive and leading-coefficient hypotheses. A reducible reduction gives no conclusion. Here x^4+1 is irreducible over Q by shifted Eisenstein."
+    },
+    {
+      "anchor": "sol:finite-field-quartic-workflow",
+      "exercise_anchor": "exr:finite-field-quartic-workflow",
+      "solution": "At 0 and 1, x^4+x^3+1 has value 1, so it has no linear factor. A reducible quartic with no linear factor must factor as two quadratics. The only monic irreducible quadratic over F_2 is x^2+x+1. Division leaves remainder x, so no quadratic factor exists. Hence the quartic is irreducible."
     }
   ]
 }

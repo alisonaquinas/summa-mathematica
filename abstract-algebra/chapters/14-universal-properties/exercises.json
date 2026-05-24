@@ -79,6 +79,30 @@
       "originality_signature": "diagnose-tensor-product-as-cartesian-product-confusion",
       "solution_anchor": "sol:tensor-product-error",
       "problem": "Diagnose the claim that M tensor_R N is the same as M x N because both are built from pairs."
+    },
+    {
+      "type": "equalizer",
+      "anchor": "exr:equalizer-computation",
+      "difficulty": "medium",
+      "originality_signature": "equalizer-z-to-z8-n-and-5n",
+      "solution_anchor": "sol:equalizer-computation",
+      "problem": "In Grp, compute the equalizer of f,g:Z->Z/8Z where f(n)=n and g(n)=5n."
+    },
+    {
+      "type": "pushout",
+      "anchor": "exr:pushout-zmod",
+      "difficulty": "medium",
+      "originality_signature": "pushout-zmod-times-four-times-six-smith-form",
+      "solution_anchor": "sol:pushout-zmod",
+      "problem": "In Z-Mod, describe the pushout of Z <-times4- Z -times6-> Z as a quotient of Z+Z and simplify using Smith form."
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:adjunction-yoneda-concept",
+      "difficulty": "medium",
+      "originality_signature": "adjunction-versus-yoneda-preview-comparison",
+      "solution_anchor": "sol:adjunction-yoneda-concept",
+      "problem": "Explain the difference between an adjunction such as free module versus forgetful functor and the Yoneda preview."
     }
   ],
   "solutions": [
@@ -131,6 +155,21 @@
       "anchor": "sol:tensor-product-error",
       "exercise_anchor": "exr:tensor-product-error",
       "solution": "The claim confuses universal properties. A product is controlled by maps into its two factors. A tensor product is controlled by bilinear maps out of M x N, which become linear maps out of M tensor_R N. The symbol m tensor n is subject to bilinearity relations and is not an ordered pair."
+    },
+    {
+      "anchor": "sol:equalizer-computation",
+      "exercise_anchor": "exr:equalizer-computation",
+      "solution": "The equalizer consists of n with n=5n mod 8, so 4n=0 mod 8. Thus n is even and the equalizer is 2Z -> Z."
+    },
+    {
+      "anchor": "sol:pushout-zmod",
+      "exercise_anchor": "exr:pushout-zmod",
+      "solution": "The pushout is (Z direct sum Z)/<(4,-6)>. Smith form changes the relation vector to (2,0), so the pushout is Z direct sum Z/2Z."
+    },
+    {
+      "anchor": "sol:adjunction-yoneda-concept",
+      "exercise_anchor": "exr:adjunction-yoneda-concept",
+      "solution": "An adjunction is a natural bijection between two specific Hom-set families. Yoneda says an object is determined by the whole pattern of maps from all test objects into it, or dually out of it."
     }
   ]
 }

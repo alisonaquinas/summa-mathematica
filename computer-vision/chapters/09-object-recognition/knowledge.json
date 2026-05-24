@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:computer-vision-object-recognition",
-      "term": "Object Recognition"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:computer-vision-object-recognition-test",
-      "term": "Object Recognition Test"
+      "deps": [
+        "def:computer-vision-object-recognition"
+      ]
     }
   ],
   "exports": [

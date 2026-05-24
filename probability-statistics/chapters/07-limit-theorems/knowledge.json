@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:probability-statistics-limit-theorems",
-      "term": "Limit Theorems"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:probability-statistics-limit-theorems-test",
-      "term": "Limit Theorems Test"
+      "deps": [
+        "def:probability-statistics-limit-theorems"
+      ]
     }
   ],
   "exports": [

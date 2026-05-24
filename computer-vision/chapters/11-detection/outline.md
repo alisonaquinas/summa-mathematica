@@ -1,13 +1,25 @@
-# Outline
+# Detection
 
-## Anchors
+## Aim
 
-- `def:computer-vision-detection`
-- `thm:computer-vision-detection-test`
+Replace the generic scaffold with a topic-specific chapter on detection.
 
-## Sections
+## Sequence
 
-1. Question and objections.
-2. Definition.
-3. Test theorem.
-4. Replies and exercises.
+- Bounding boxes
+- objectness
+- sliding windows
+- anchors/proposals
+- one-stage vs two-stage detectors
+- non-maximum suppression
+- precision/recall
+- IoU
+- worked routine example
+- diagnostic example
+- practice with verification
+
+## Transfer Checks
+
+- The learner can name the object and hypotheses.
+- The learner can perform a representative construction.
+- The learner can reject a near-miss by citing the failed condition.

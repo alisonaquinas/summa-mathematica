@@ -1,14 +1,26 @@
 [
   {
-    "id": "ex:segmentation-check",
-    "problem": "Check a constructed segmentation response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:08-segmentation-routine",
+    "problem": "Build a small example involving Thresholding.",
+    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Write the relevant definition in the notation of the problem.",
+      "Perform the computation or construction in that notation.",
+      "Compare the result with the original condition."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The result is accepted only after the defining condition is\nverified.",
+    "check": "The check uses the chapter criterion rather than pattern matching."
+  },
+  {
+    "id": "ex:08-segmentation-diagnostic",
+    "problem": "Explain how a solution can fail when handling clustering.",
+    "setup": "Track the hypothesis or invariant before computing.",
+    "steps": [
+      "Identify the tempting but invalid shortcut.",
+      "State which hypothesis, dimension, domain, or compatibility condition it",
+      "Repair the solution by returning to the definition."
+    ],
+    "answer": "The repaired solution records the missing condition before using\nthe method.",
+    "check": "A near-miss is rejected for a stated mathematical reason."
   }
 ]

@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:computer-vision-motion",
-      "term": "Motion"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:computer-vision-motion-test",
-      "term": "Motion Test"
+      "deps": [
+        "def:computer-vision-motion"
+      ]
     }
   ],
   "exports": [

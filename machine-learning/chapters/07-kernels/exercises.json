@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:kernels-concept",
+      "type": "routine",
+      "anchor": "exr:07-kernels-routine",
       "difficulty": "routine",
-      "originality_signature": "kernels-concept-original",
-      "solution_anchor": "sol:kernels-concept"
+      "originality_signature": "07-kernels-routine-signature",
+      "solution_anchor": "sol:07-kernels-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:07-kernels-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "07-kernels-conceptual-signature",
+      "solution_anchor": "sol:07-kernels-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:07-kernels-derivation",
+      "difficulty": "medium",
+      "originality_signature": "07-kernels-derivation-signature",
+      "solution_anchor": "sol:07-kernels-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:kernels-synthesis",
+      "anchor": "exr:07-kernels-synthesis",
       "difficulty": "medium",
-      "originality_signature": "kernels-synthesis-original",
-      "solution_anchor": "sol:kernels-synthesis"
+      "originality_signature": "07-kernels-synthesis-signature",
+      "solution_anchor": "sol:07-kernels-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:07-kernels-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "07-kernels-error-diagnosis-signature",
+      "solution_anchor": "sol:07-kernels-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:kernels-concept",
-      "exercise_anchor": "exr:kernels-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:07-kernels-routine",
+      "exercise_anchor": "exr:07-kernels-routine",
+      "solution": "For kernels, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:kernels-synthesis",
-      "exercise_anchor": "exr:kernels-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:07-kernels-conceptual",
+      "exercise_anchor": "exr:07-kernels-conceptual",
+      "solution": "For kernels, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:07-kernels-derivation",
+      "exercise_anchor": "exr:07-kernels-derivation",
+      "solution": "For kernels, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:07-kernels-synthesis",
+      "exercise_anchor": "exr:07-kernels-synthesis",
+      "solution": "For kernels, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:07-kernels-error-diagnosis",
+      "exercise_anchor": "exr:07-kernels-error-diagnosis",
+      "solution": "For kernels, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

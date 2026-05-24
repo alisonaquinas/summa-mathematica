@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:supervised-learning-concept",
+      "type": "routine",
+      "anchor": "exr:01-supervised-learning-routine",
       "difficulty": "routine",
-      "originality_signature": "supervised-learning-concept-original",
-      "solution_anchor": "sol:supervised-learning-concept"
+      "originality_signature": "01-supervised-learning-routine-signature",
+      "solution_anchor": "sol:01-supervised-learning-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:01-supervised-learning-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "01-supervised-learning-conceptual-signature",
+      "solution_anchor": "sol:01-supervised-learning-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:01-supervised-learning-derivation",
+      "difficulty": "medium",
+      "originality_signature": "01-supervised-learning-derivation-signature",
+      "solution_anchor": "sol:01-supervised-learning-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:supervised-learning-synthesis",
+      "anchor": "exr:01-supervised-learning-synthesis",
       "difficulty": "medium",
-      "originality_signature": "supervised-learning-synthesis-original",
-      "solution_anchor": "sol:supervised-learning-synthesis"
+      "originality_signature": "01-supervised-learning-synthesis-signature",
+      "solution_anchor": "sol:01-supervised-learning-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:01-supervised-learning-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "01-supervised-learning-error-diagnosis-signature",
+      "solution_anchor": "sol:01-supervised-learning-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:supervised-learning-concept",
-      "exercise_anchor": "exr:supervised-learning-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:01-supervised-learning-routine",
+      "exercise_anchor": "exr:01-supervised-learning-routine",
+      "solution": "For supervised learning, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:supervised-learning-synthesis",
-      "exercise_anchor": "exr:supervised-learning-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:01-supervised-learning-conceptual",
+      "exercise_anchor": "exr:01-supervised-learning-conceptual",
+      "solution": "For supervised learning, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:01-supervised-learning-derivation",
+      "exercise_anchor": "exr:01-supervised-learning-derivation",
+      "solution": "For supervised learning, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:01-supervised-learning-synthesis",
+      "exercise_anchor": "exr:01-supervised-learning-synthesis",
+      "solution": "For supervised learning, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:01-supervised-learning-error-diagnosis",
+      "exercise_anchor": "exr:01-supervised-learning-error-diagnosis",
+      "solution": "For supervised learning, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

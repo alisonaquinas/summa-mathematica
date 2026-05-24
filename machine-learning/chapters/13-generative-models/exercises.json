@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:generative-models-concept",
+      "type": "routine",
+      "anchor": "exr:13-generative-models-routine",
       "difficulty": "routine",
-      "originality_signature": "generative-models-concept-original",
-      "solution_anchor": "sol:generative-models-concept"
+      "originality_signature": "13-generative-models-routine-signature",
+      "solution_anchor": "sol:13-generative-models-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:13-generative-models-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "13-generative-models-conceptual-signature",
+      "solution_anchor": "sol:13-generative-models-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:13-generative-models-derivation",
+      "difficulty": "medium",
+      "originality_signature": "13-generative-models-derivation-signature",
+      "solution_anchor": "sol:13-generative-models-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:generative-models-synthesis",
+      "anchor": "exr:13-generative-models-synthesis",
       "difficulty": "medium",
-      "originality_signature": "generative-models-synthesis-original",
-      "solution_anchor": "sol:generative-models-synthesis"
+      "originality_signature": "13-generative-models-synthesis-signature",
+      "solution_anchor": "sol:13-generative-models-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:13-generative-models-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "13-generative-models-error-diagnosis-signature",
+      "solution_anchor": "sol:13-generative-models-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:generative-models-concept",
-      "exercise_anchor": "exr:generative-models-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:13-generative-models-routine",
+      "exercise_anchor": "exr:13-generative-models-routine",
+      "solution": "For generative models, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:generative-models-synthesis",
-      "exercise_anchor": "exr:generative-models-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:13-generative-models-conceptual",
+      "exercise_anchor": "exr:13-generative-models-conceptual",
+      "solution": "For generative models, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:13-generative-models-derivation",
+      "exercise_anchor": "exr:13-generative-models-derivation",
+      "solution": "For generative models, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:13-generative-models-synthesis",
+      "exercise_anchor": "exr:13-generative-models-synthesis",
+      "solution": "For generative models, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:13-generative-models-error-diagnosis",
+      "exercise_anchor": "exr:13-generative-models-error-diagnosis",
+      "solution": "For generative models, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

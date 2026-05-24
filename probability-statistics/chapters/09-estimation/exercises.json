@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:estimation-concept",
+      "type": "routine",
+      "anchor": "exr:09-estimation-routine",
       "difficulty": "routine",
-      "originality_signature": "estimation-concept-original",
-      "solution_anchor": "sol:estimation-concept"
+      "originality_signature": "09-estimation-routine-signature",
+      "solution_anchor": "sol:09-estimation-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:09-estimation-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "09-estimation-conceptual-signature",
+      "solution_anchor": "sol:09-estimation-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:09-estimation-derivation",
+      "difficulty": "medium",
+      "originality_signature": "09-estimation-derivation-signature",
+      "solution_anchor": "sol:09-estimation-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:estimation-synthesis",
+      "anchor": "exr:09-estimation-synthesis",
       "difficulty": "medium",
-      "originality_signature": "estimation-synthesis-original",
-      "solution_anchor": "sol:estimation-synthesis"
+      "originality_signature": "09-estimation-synthesis-signature",
+      "solution_anchor": "sol:09-estimation-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:09-estimation-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "09-estimation-error-diagnosis-signature",
+      "solution_anchor": "sol:09-estimation-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:estimation-concept",
-      "exercise_anchor": "exr:estimation-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:09-estimation-routine",
+      "exercise_anchor": "exr:09-estimation-routine",
+      "solution": "For estimation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:estimation-synthesis",
-      "exercise_anchor": "exr:estimation-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:09-estimation-conceptual",
+      "exercise_anchor": "exr:09-estimation-conceptual",
+      "solution": "For estimation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:09-estimation-derivation",
+      "exercise_anchor": "exr:09-estimation-derivation",
+      "solution": "For estimation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:09-estimation-synthesis",
+      "exercise_anchor": "exr:09-estimation-synthesis",
+      "solution": "For estimation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:09-estimation-error-diagnosis",
+      "exercise_anchor": "exr:09-estimation-error-diagnosis",
+      "solution": "For estimation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

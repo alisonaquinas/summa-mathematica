@@ -3,7 +3,10 @@ title: Edges And Corners
 status: tested
 sources:
   - computer-vision-repo-derived §3
-kg_deps: []
+kg_deps:
+  def:computer-vision-edges-and-corners: []
+  thm:computer-vision-edges-and-corners-test:
+    - def:computer-vision-edges-and-corners
 exports:
   - def:computer-vision-edges-and-corners
   - thm:computer-vision-edges-and-corners-test
@@ -13,101 +16,103 @@ exports:
 
 ## Question
 
-How should a learner use edges and corners in Computer Vision without relying on
-memorized patterns?
-
-## Learning Targets
-
-- Identify the mathematical object controlled by edges and corners.
-- State the operation or method that is allowed in this chapter.
-- Check a proposed answer against the original condition, not against memory.
-- Explain one common failure mode and how to avoid it.
-
-## Prerequisites
-
-This chapter assumes the earlier book prerequisites and the preceding chapters
-in this volume. The immediate dependency is conceptual: the learner must know
-what counts as a valid object before applying a method to it.
+How should a learner use edges and corners without treating it as a memorized
+formula list?
 
 ## Objections
 
-One objection says that edges and corners is mainly a list of techniques, so a
-definition-first treatment slows the learner down. Another objection says that
-worked examples are enough because the student can imitate the visible steps.
+One objection says that the chapter is mainly procedural, so definitions and
+checks slow down the work. Another says that examples alone are enough because
+the notation reveals the method. A third says that edge cases can be handled
+after the main calculation.
 
 ## On The Contrary
 
-A procedure is reliable only when the object, allowed move, and verification
-test are all visible.
+The method is reliable only when the object, hypotheses, construction, and
+verification test are all visible.
 
 ## Main Answer
 
-> [!def] Edges And Corners Anchor {#def:computer-vision-edges-and-corners}
-> Computer Vision studies images, cameras, geometry, features, and learned visual representations. This chapter places edges and corners
-> inside that setting and identifies what can be changed, compared, estimated,
-> or proved without changing the claim being made.
+> [!def] Computer Vision Edges And Corners {#def:computer-vision-edges-and-corners}
+> In this chapter, computer vision edges and corners means the structured object or method used to handle Image gradients, edge detectors, Canny-style pipeline, non-maximum suppression.
 
-The useful habit is to separate four pieces.
-
-| Piece | What to ask in this chapter |
-|-------|-----------------------------|
-| Object | Which object in the chapter is actually under discussion? |
-| Allowed move | How may we turn pixel arrays into stable measurements, correspondences, or semantic predictions? |
-| Invariant | What stays true while the representation changes? |
-| Test | How do we check invariance, calibration assumptions, noise sensitivity, and evaluation data? |
-
-For edges and corners, the learner should first name the object and then choose the
-method. This order matters because the same visible symbol can have different
-roles in different contexts: it may be data, a variable, a function, a map, a
-space, a graph, an operator, or a statement. The method is justified only after
-that role is fixed.
-
-### Working Method
-
-1. Restate the task in the vocabulary of Computer Vision.
-2. Identify the object and the condition it must satisfy.
-3. Apply the chapter method: turn pixel arrays into stable measurements, correspondences, or semantic predictions.
-4. Record the invariant or hypothesis that makes the move legitimate.
-5. Check the result: check invariance, calibration assumptions, noise sensitivity, and evaluation data.
-
-> [!example] Original worked check {#ex:edges-and-corners-check}
-> **Problem.** Use edges and corners in a small constructed case.
-> **Setup.** An edge detector responds where intensity changes rapidly across neighboring pixels.
-> **Steps.**
-> 1. Name the object.
-> 2. State the allowed move.
-> 3. Carry out the move without dropping hypotheses.
-> 4. Check the result against the original condition.
-> **Answer.** The response is acceptable only when the object, move, invariant,
-> and check are all explicit.
-> **Check.** The verification uses the chapter condition rather than copied
-> wording from a source.
-
-> [!thm] Edges And Corners Test {#thm:computer-vision-edges-and-corners-test}
-> A solution using edges and corners is complete when it states the object, names
-> the allowed move, preserves the relevant invariant, and verifies the result
-> by the chapter test.
+> [!thm] Computer Vision Edges And Corners Test {#thm:computer-vision-edges-and-corners-test}
+> A solution for edges and corners is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
 > [!proof]
-> Naming the object fixes the type of claim. Naming the move gives the rule
-> being used. Preserving the invariant prevents a disguised change of problem.
-> The final check shows that the proposed answer satisfies the original
-> condition and not merely a similar-looking exercise.
+> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+
+The load-bearing ideas are:
+
+- Image gradients
+- edge detectors
+- Canny-style pipeline
+- non-maximum suppression
+- thresholds
+- structure tensor
+- Harris corners
+- scale selection
+
+The learner should first identify the object under discussion. Then the
+learner should choose a representation, carry out the allowed construction,
+and preserve the invariant named by the chapter. The acceptance criterion is
+not that the calculation resembles an example; it is that the result satisfies
+the original definition, equation, region, model, or theorem hypothesis.
+
+The recommended specification for this chapter is: Image gradients; edge detectors; Canny-style pipeline; non-maximum suppression; thresholds; structure tensor; Harris corners; scale selection; repeatability..
+The material standard is: Aligns to Szeliski Ch. 7 and the features/filtering lane; includes visual evidence of edges and corners on an image; includes exercises varying smoothing and thresholds; states failure modes from noise, texture, blur, and scale; depends explicitly on filtering and gradient prerequisites..
+
+> [!example] Routine construction {#ex:03-edges-and-corners-routine}
+> **Problem.** Build a small example involving Image gradients.
+>
+> **Setup.** Name the object, the allowed operation, and the condition to be
+> checked.
+>
+> **Steps.**
+>
+> 1. Write the relevant definition in the notation of the problem.
+> 2. Perform the computation or construction in that notation.
+> 3. Compare the result with the original condition.
+>
+> **Answer.** The result is accepted only after the defining condition is
+> verified.
+>
+> **Check.** The check uses the chapter criterion rather than pattern matching.
+
+> [!example] Diagnostic check {#ex:03-edges-and-corners-diagnostic}
+> **Problem.** Explain how a solution can fail when handling edge detectors.
+>
+> **Setup.** Track the hypothesis or invariant before computing.
+>
+> **Steps.**
+>
+> 1. Identify the tempting but invalid shortcut.
+> 2. State which hypothesis, dimension, domain, or compatibility condition it
+> ignores.
+> 3. Repair the solution by returning to the definition.
+>
+> **Answer.** The repaired solution records the missing condition before using
+> the method.
+>
+> **Check.** A near-miss is rejected for a stated mathematical reason.
+
+## Working Method
+
+1. Classify the object and the requested output.
+2. List the hypotheses or compatibility conditions.
+3. Choose the representation that makes the structure visible.
+4. Carry out the construction without changing the object.
+5. Verify the result by direct substitution, boundary check, dimension count,
+   universal property, or theorem hypothesis.
 
 ## Common Failure Mode
 
-The most common failure here is confusing visual plausibility with a measured geometric or statistical guarantee. The repair is to write the
-object and the test before doing any calculation, proof step, or algorithmic
-transformation.
-
-## Practice Directions
-
-- Give one routine example where the chapter method applies directly.
-- Give one near-miss where a hypothesis fails.
-- Explain why the verification test detects the failure.
-- Create a new exercise by changing the object while keeping the same method.
+The common failure is choosing a technique from the chapter title before
+checking whether the object satisfies the hypotheses. The repair is to write a
+one-sentence object-hypothesis-test summary before any calculation.
 
 ## Replies
 
-To the first objection: procedures are included, but they are organized by the
-object and invariant they act on. To the second: examples help after the
-definition is stable; without the definition, imitation has no reliable target.
+To the first objection: procedures are included, but definitions tell when
+they apply. To the second: examples help only after the object is stable. To
+the third: edge cases are part of the method because they identify when the
+theorem or construction is not available.

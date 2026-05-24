@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:probability-statistics-estimation",
-      "term": "Estimation"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:probability-statistics-estimation-test",
-      "term": "Estimation Test"
+      "deps": [
+        "def:probability-statistics-estimation"
+      ]
     }
   ],
   "exports": [

@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:machine-learning-representation-learning",
-      "term": "Representation Learning"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:machine-learning-representation-learning-test",
-      "term": "Representation Learning Test"
+      "deps": [
+        "def:machine-learning-representation-learning"
+      ]
     }
   ],
   "exports": [

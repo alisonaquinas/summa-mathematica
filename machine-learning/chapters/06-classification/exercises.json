@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:classification-concept",
+      "type": "routine",
+      "anchor": "exr:06-classification-routine",
       "difficulty": "routine",
-      "originality_signature": "classification-concept-original",
-      "solution_anchor": "sol:classification-concept"
+      "originality_signature": "06-classification-routine-signature",
+      "solution_anchor": "sol:06-classification-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:06-classification-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "06-classification-conceptual-signature",
+      "solution_anchor": "sol:06-classification-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:06-classification-derivation",
+      "difficulty": "medium",
+      "originality_signature": "06-classification-derivation-signature",
+      "solution_anchor": "sol:06-classification-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:classification-synthesis",
+      "anchor": "exr:06-classification-synthesis",
       "difficulty": "medium",
-      "originality_signature": "classification-synthesis-original",
-      "solution_anchor": "sol:classification-synthesis"
+      "originality_signature": "06-classification-synthesis-signature",
+      "solution_anchor": "sol:06-classification-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:06-classification-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "06-classification-error-diagnosis-signature",
+      "solution_anchor": "sol:06-classification-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:classification-concept",
-      "exercise_anchor": "exr:classification-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:06-classification-routine",
+      "exercise_anchor": "exr:06-classification-routine",
+      "solution": "For classification, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:classification-synthesis",
-      "exercise_anchor": "exr:classification-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:06-classification-conceptual",
+      "exercise_anchor": "exr:06-classification-conceptual",
+      "solution": "For classification, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:06-classification-derivation",
+      "exercise_anchor": "exr:06-classification-derivation",
+      "solution": "For classification, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:06-classification-synthesis",
+      "exercise_anchor": "exr:06-classification-synthesis",
+      "solution": "For classification, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:06-classification-error-diagnosis",
+      "exercise_anchor": "exr:06-classification-error-diagnosis",
+      "solution": "For classification, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

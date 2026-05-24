@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:deep-vision-concept",
+      "type": "routine",
+      "anchor": "exr:10-deep-vision-routine",
       "difficulty": "routine",
-      "originality_signature": "deep-vision-concept-original",
-      "solution_anchor": "sol:deep-vision-concept"
+      "originality_signature": "10-deep-vision-routine-signature",
+      "solution_anchor": "sol:10-deep-vision-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:10-deep-vision-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "10-deep-vision-conceptual-signature",
+      "solution_anchor": "sol:10-deep-vision-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:10-deep-vision-derivation",
+      "difficulty": "medium",
+      "originality_signature": "10-deep-vision-derivation-signature",
+      "solution_anchor": "sol:10-deep-vision-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:deep-vision-synthesis",
+      "anchor": "exr:10-deep-vision-synthesis",
       "difficulty": "medium",
-      "originality_signature": "deep-vision-synthesis-original",
-      "solution_anchor": "sol:deep-vision-synthesis"
+      "originality_signature": "10-deep-vision-synthesis-signature",
+      "solution_anchor": "sol:10-deep-vision-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:10-deep-vision-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "10-deep-vision-error-diagnosis-signature",
+      "solution_anchor": "sol:10-deep-vision-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:deep-vision-concept",
-      "exercise_anchor": "exr:deep-vision-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:10-deep-vision-routine",
+      "exercise_anchor": "exr:10-deep-vision-routine",
+      "solution": "For deep vision, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:deep-vision-synthesis",
-      "exercise_anchor": "exr:deep-vision-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:10-deep-vision-conceptual",
+      "exercise_anchor": "exr:10-deep-vision-conceptual",
+      "solution": "For deep vision, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:10-deep-vision-derivation",
+      "exercise_anchor": "exr:10-deep-vision-derivation",
+      "solution": "For deep vision, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:10-deep-vision-synthesis",
+      "exercise_anchor": "exr:10-deep-vision-synthesis",
+      "solution": "For deep vision, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:10-deep-vision-error-diagnosis",
+      "exercise_anchor": "exr:10-deep-vision-error-diagnosis",
+      "solution": "For deep vision, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

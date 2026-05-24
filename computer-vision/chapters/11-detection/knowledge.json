@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:computer-vision-detection",
-      "term": "Detection"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:computer-vision-detection-test",
-      "term": "Detection Test"
+      "deps": [
+        "def:computer-vision-detection"
+      ]
     }
   ],
   "exports": [

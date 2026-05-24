@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:computer-vision-image-formation",
-      "term": "Image Formation"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:computer-vision-image-formation-test",
-      "term": "Image Formation Test"
+      "deps": [
+        "def:computer-vision-image-formation"
+      ]
     }
   ],
   "exports": [

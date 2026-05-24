@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:regularization-concept",
+      "type": "routine",
+      "anchor": "exr:05-regularization-routine",
       "difficulty": "routine",
-      "originality_signature": "regularization-concept-original",
-      "solution_anchor": "sol:regularization-concept"
+      "originality_signature": "05-regularization-routine-signature",
+      "solution_anchor": "sol:05-regularization-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:05-regularization-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "05-regularization-conceptual-signature",
+      "solution_anchor": "sol:05-regularization-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:05-regularization-derivation",
+      "difficulty": "medium",
+      "originality_signature": "05-regularization-derivation-signature",
+      "solution_anchor": "sol:05-regularization-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:regularization-synthesis",
+      "anchor": "exr:05-regularization-synthesis",
       "difficulty": "medium",
-      "originality_signature": "regularization-synthesis-original",
-      "solution_anchor": "sol:regularization-synthesis"
+      "originality_signature": "05-regularization-synthesis-signature",
+      "solution_anchor": "sol:05-regularization-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:05-regularization-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "05-regularization-error-diagnosis-signature",
+      "solution_anchor": "sol:05-regularization-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:regularization-concept",
-      "exercise_anchor": "exr:regularization-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:05-regularization-routine",
+      "exercise_anchor": "exr:05-regularization-routine",
+      "solution": "For regularization, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:regularization-synthesis",
-      "exercise_anchor": "exr:regularization-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:05-regularization-conceptual",
+      "exercise_anchor": "exr:05-regularization-conceptual",
+      "solution": "For regularization, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:05-regularization-derivation",
+      "exercise_anchor": "exr:05-regularization-derivation",
+      "solution": "For regularization, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:05-regularization-synthesis",
+      "exercise_anchor": "exr:05-regularization-synthesis",
+      "solution": "For regularization, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:05-regularization-error-diagnosis",
+      "exercise_anchor": "exr:05-regularization-error-diagnosis",
+      "solution": "For regularization, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

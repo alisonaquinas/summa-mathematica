@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:computer-vision-geometry-and-calibration",
-      "term": "Geometry And Calibration"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:computer-vision-geometry-and-calibration-test",
-      "term": "Geometry And Calibration Test"
+      "deps": [
+        "def:computer-vision-geometry-and-calibration"
+      ]
     }
   ],
   "exports": [

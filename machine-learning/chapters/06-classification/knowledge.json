@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:machine-learning-classification",
-      "term": "Classification"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:machine-learning-classification-test",
-      "term": "Classification Test"
+      "deps": [
+        "def:machine-learning-classification"
+      ]
     }
   ],
   "exports": [

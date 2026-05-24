@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:computer-vision-reconstruction",
-      "term": "Reconstruction"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:computer-vision-reconstruction-test",
-      "term": "Reconstruction Test"
+      "deps": [
+        "def:computer-vision-reconstruction"
+      ]
     }
   ],
   "exports": [

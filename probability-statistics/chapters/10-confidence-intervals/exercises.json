@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:confidence-intervals-concept",
+      "type": "routine",
+      "anchor": "exr:10-confidence-intervals-routine",
       "difficulty": "routine",
-      "originality_signature": "confidence-intervals-concept-original",
-      "solution_anchor": "sol:confidence-intervals-concept"
+      "originality_signature": "10-confidence-intervals-routine-signature",
+      "solution_anchor": "sol:10-confidence-intervals-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:10-confidence-intervals-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "10-confidence-intervals-conceptual-signature",
+      "solution_anchor": "sol:10-confidence-intervals-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:10-confidence-intervals-derivation",
+      "difficulty": "medium",
+      "originality_signature": "10-confidence-intervals-derivation-signature",
+      "solution_anchor": "sol:10-confidence-intervals-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:confidence-intervals-synthesis",
+      "anchor": "exr:10-confidence-intervals-synthesis",
       "difficulty": "medium",
-      "originality_signature": "confidence-intervals-synthesis-original",
-      "solution_anchor": "sol:confidence-intervals-synthesis"
+      "originality_signature": "10-confidence-intervals-synthesis-signature",
+      "solution_anchor": "sol:10-confidence-intervals-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:10-confidence-intervals-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "10-confidence-intervals-error-diagnosis-signature",
+      "solution_anchor": "sol:10-confidence-intervals-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:confidence-intervals-concept",
-      "exercise_anchor": "exr:confidence-intervals-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:10-confidence-intervals-routine",
+      "exercise_anchor": "exr:10-confidence-intervals-routine",
+      "solution": "For confidence intervals, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:confidence-intervals-synthesis",
-      "exercise_anchor": "exr:confidence-intervals-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:10-confidence-intervals-conceptual",
+      "exercise_anchor": "exr:10-confidence-intervals-conceptual",
+      "solution": "For confidence intervals, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:10-confidence-intervals-derivation",
+      "exercise_anchor": "exr:10-confidence-intervals-derivation",
+      "solution": "For confidence intervals, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:10-confidence-intervals-synthesis",
+      "exercise_anchor": "exr:10-confidence-intervals-synthesis",
+      "solution": "For confidence intervals, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:10-confidence-intervals-error-diagnosis",
+      "exercise_anchor": "exr:10-confidence-intervals-error-diagnosis",
+      "solution": "For confidence intervals, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

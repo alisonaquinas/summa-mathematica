@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:computer-vision-computer-vision-synthesis",
-      "term": "Computer Vision Synthesis"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:computer-vision-computer-vision-synthesis-test",
-      "term": "Computer Vision Synthesis Test"
+      "deps": [
+        "def:computer-vision-computer-vision-synthesis"
+      ]
     }
   ],
   "exports": [

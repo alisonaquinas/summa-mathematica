@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:feature-descriptors-concept",
+      "type": "routine",
+      "anchor": "exr:04-feature-descriptors-routine",
       "difficulty": "routine",
-      "originality_signature": "feature-descriptors-concept-original",
-      "solution_anchor": "sol:feature-descriptors-concept"
+      "originality_signature": "04-feature-descriptors-routine-signature",
+      "solution_anchor": "sol:04-feature-descriptors-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:04-feature-descriptors-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "04-feature-descriptors-conceptual-signature",
+      "solution_anchor": "sol:04-feature-descriptors-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:04-feature-descriptors-derivation",
+      "difficulty": "medium",
+      "originality_signature": "04-feature-descriptors-derivation-signature",
+      "solution_anchor": "sol:04-feature-descriptors-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:feature-descriptors-synthesis",
+      "anchor": "exr:04-feature-descriptors-synthesis",
       "difficulty": "medium",
-      "originality_signature": "feature-descriptors-synthesis-original",
-      "solution_anchor": "sol:feature-descriptors-synthesis"
+      "originality_signature": "04-feature-descriptors-synthesis-signature",
+      "solution_anchor": "sol:04-feature-descriptors-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:04-feature-descriptors-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "04-feature-descriptors-error-diagnosis-signature",
+      "solution_anchor": "sol:04-feature-descriptors-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:feature-descriptors-concept",
-      "exercise_anchor": "exr:feature-descriptors-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:04-feature-descriptors-routine",
+      "exercise_anchor": "exr:04-feature-descriptors-routine",
+      "solution": "For feature descriptors, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:feature-descriptors-synthesis",
-      "exercise_anchor": "exr:feature-descriptors-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:04-feature-descriptors-conceptual",
+      "exercise_anchor": "exr:04-feature-descriptors-conceptual",
+      "solution": "For feature descriptors, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:04-feature-descriptors-derivation",
+      "exercise_anchor": "exr:04-feature-descriptors-derivation",
+      "solution": "For feature descriptors, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:04-feature-descriptors-synthesis",
+      "exercise_anchor": "exr:04-feature-descriptors-synthesis",
+      "solution": "For feature descriptors, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:04-feature-descriptors-error-diagnosis",
+      "exercise_anchor": "exr:04-feature-descriptors-error-diagnosis",
+      "solution": "For feature descriptors, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

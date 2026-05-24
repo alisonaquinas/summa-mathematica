@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:machine-learning-linear-models",
-      "term": "Linear Models"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:machine-learning-linear-models-test",
-      "term": "Linear Models Test"
+      "deps": [
+        "def:machine-learning-linear-models"
+      ]
     }
   ],
   "exports": [

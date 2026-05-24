@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:conditional-probability-concept",
+      "type": "routine",
+      "anchor": "exr:02-conditional-probability-routine",
       "difficulty": "routine",
-      "originality_signature": "conditional-probability-concept-original",
-      "solution_anchor": "sol:conditional-probability-concept"
+      "originality_signature": "02-conditional-probability-routine-signature",
+      "solution_anchor": "sol:02-conditional-probability-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:02-conditional-probability-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "02-conditional-probability-conceptual-signature",
+      "solution_anchor": "sol:02-conditional-probability-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:02-conditional-probability-derivation",
+      "difficulty": "medium",
+      "originality_signature": "02-conditional-probability-derivation-signature",
+      "solution_anchor": "sol:02-conditional-probability-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:conditional-probability-synthesis",
+      "anchor": "exr:02-conditional-probability-synthesis",
       "difficulty": "medium",
-      "originality_signature": "conditional-probability-synthesis-original",
-      "solution_anchor": "sol:conditional-probability-synthesis"
+      "originality_signature": "02-conditional-probability-synthesis-signature",
+      "solution_anchor": "sol:02-conditional-probability-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:02-conditional-probability-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "02-conditional-probability-error-diagnosis-signature",
+      "solution_anchor": "sol:02-conditional-probability-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:conditional-probability-concept",
-      "exercise_anchor": "exr:conditional-probability-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:02-conditional-probability-routine",
+      "exercise_anchor": "exr:02-conditional-probability-routine",
+      "solution": "For conditional probability, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:conditional-probability-synthesis",
-      "exercise_anchor": "exr:conditional-probability-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:02-conditional-probability-conceptual",
+      "exercise_anchor": "exr:02-conditional-probability-conceptual",
+      "solution": "For conditional probability, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:02-conditional-probability-derivation",
+      "exercise_anchor": "exr:02-conditional-probability-derivation",
+      "solution": "For conditional probability, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:02-conditional-probability-synthesis",
+      "exercise_anchor": "exr:02-conditional-probability-synthesis",
+      "solution": "For conditional probability, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:02-conditional-probability-error-diagnosis",
+      "exercise_anchor": "exr:02-conditional-probability-error-diagnosis",
+      "solution": "For conditional probability, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

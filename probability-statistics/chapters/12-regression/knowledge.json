@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:probability-statistics-regression",
-      "term": "Regression"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:probability-statistics-regression-test",
-      "term": "Regression Test"
+      "deps": [
+        "def:probability-statistics-regression"
+      ]
     }
   ],
   "exports": [

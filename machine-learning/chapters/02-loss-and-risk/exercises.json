@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:loss-and-risk-concept",
+      "type": "routine",
+      "anchor": "exr:02-loss-and-risk-routine",
       "difficulty": "routine",
-      "originality_signature": "loss-and-risk-concept-original",
-      "solution_anchor": "sol:loss-and-risk-concept"
+      "originality_signature": "02-loss-and-risk-routine-signature",
+      "solution_anchor": "sol:02-loss-and-risk-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:02-loss-and-risk-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "02-loss-and-risk-conceptual-signature",
+      "solution_anchor": "sol:02-loss-and-risk-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:02-loss-and-risk-derivation",
+      "difficulty": "medium",
+      "originality_signature": "02-loss-and-risk-derivation-signature",
+      "solution_anchor": "sol:02-loss-and-risk-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:loss-and-risk-synthesis",
+      "anchor": "exr:02-loss-and-risk-synthesis",
       "difficulty": "medium",
-      "originality_signature": "loss-and-risk-synthesis-original",
-      "solution_anchor": "sol:loss-and-risk-synthesis"
+      "originality_signature": "02-loss-and-risk-synthesis-signature",
+      "solution_anchor": "sol:02-loss-and-risk-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:02-loss-and-risk-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "02-loss-and-risk-error-diagnosis-signature",
+      "solution_anchor": "sol:02-loss-and-risk-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:loss-and-risk-concept",
-      "exercise_anchor": "exr:loss-and-risk-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:02-loss-and-risk-routine",
+      "exercise_anchor": "exr:02-loss-and-risk-routine",
+      "solution": "For loss and risk, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:loss-and-risk-synthesis",
-      "exercise_anchor": "exr:loss-and-risk-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:02-loss-and-risk-conceptual",
+      "exercise_anchor": "exr:02-loss-and-risk-conceptual",
+      "solution": "For loss and risk, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:02-loss-and-risk-derivation",
+      "exercise_anchor": "exr:02-loss-and-risk-derivation",
+      "solution": "For loss and risk, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:02-loss-and-risk-synthesis",
+      "exercise_anchor": "exr:02-loss-and-risk-synthesis",
+      "solution": "For loss and risk, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:02-loss-and-risk-error-diagnosis",
+      "exercise_anchor": "exr:02-loss-and-risk-error-diagnosis",
+      "solution": "For loss and risk, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

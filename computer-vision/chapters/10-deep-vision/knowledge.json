@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:computer-vision-deep-vision",
-      "term": "Deep Vision"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:computer-vision-deep-vision-test",
-      "term": "Deep Vision Test"
+      "deps": [
+        "def:computer-vision-deep-vision"
+      ]
     }
   ],
   "exports": [

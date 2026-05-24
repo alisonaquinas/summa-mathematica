@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:machine-learning-neural-networks",
-      "term": "Neural Networks"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:machine-learning-neural-networks-test",
-      "term": "Neural Networks Test"
+      "deps": [
+        "def:machine-learning-neural-networks"
+      ]
     }
   ],
   "exports": [

@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:random-variables-concept",
+      "type": "routine",
+      "anchor": "exr:03-random-variables-routine",
       "difficulty": "routine",
-      "originality_signature": "random-variables-concept-original",
-      "solution_anchor": "sol:random-variables-concept"
+      "originality_signature": "03-random-variables-routine-signature",
+      "solution_anchor": "sol:03-random-variables-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:03-random-variables-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "03-random-variables-conceptual-signature",
+      "solution_anchor": "sol:03-random-variables-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:03-random-variables-derivation",
+      "difficulty": "medium",
+      "originality_signature": "03-random-variables-derivation-signature",
+      "solution_anchor": "sol:03-random-variables-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:random-variables-synthesis",
+      "anchor": "exr:03-random-variables-synthesis",
       "difficulty": "medium",
-      "originality_signature": "random-variables-synthesis-original",
-      "solution_anchor": "sol:random-variables-synthesis"
+      "originality_signature": "03-random-variables-synthesis-signature",
+      "solution_anchor": "sol:03-random-variables-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:03-random-variables-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "03-random-variables-error-diagnosis-signature",
+      "solution_anchor": "sol:03-random-variables-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:random-variables-concept",
-      "exercise_anchor": "exr:random-variables-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:03-random-variables-routine",
+      "exercise_anchor": "exr:03-random-variables-routine",
+      "solution": "For random variables, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:random-variables-synthesis",
-      "exercise_anchor": "exr:random-variables-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:03-random-variables-conceptual",
+      "exercise_anchor": "exr:03-random-variables-conceptual",
+      "solution": "For random variables, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:03-random-variables-derivation",
+      "exercise_anchor": "exr:03-random-variables-derivation",
+      "solution": "For random variables, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:03-random-variables-synthesis",
+      "exercise_anchor": "exr:03-random-variables-synthesis",
+      "solution": "For random variables, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:03-random-variables-error-diagnosis",
+      "exercise_anchor": "exr:03-random-variables-error-diagnosis",
+      "solution": "For random variables, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

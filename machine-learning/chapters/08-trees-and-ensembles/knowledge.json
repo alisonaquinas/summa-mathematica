@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:machine-learning-trees-and-ensembles",
-      "term": "Trees And Ensembles"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:machine-learning-trees-and-ensembles-test",
-      "term": "Trees And Ensembles Test"
+      "deps": [
+        "def:machine-learning-trees-and-ensembles"
+      ]
     }
   ],
   "exports": [

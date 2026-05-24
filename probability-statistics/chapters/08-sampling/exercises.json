@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:sampling-concept",
+      "type": "routine",
+      "anchor": "exr:08-sampling-routine",
       "difficulty": "routine",
-      "originality_signature": "sampling-concept-original",
-      "solution_anchor": "sol:sampling-concept"
+      "originality_signature": "08-sampling-routine-signature",
+      "solution_anchor": "sol:08-sampling-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:08-sampling-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "08-sampling-conceptual-signature",
+      "solution_anchor": "sol:08-sampling-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:08-sampling-derivation",
+      "difficulty": "medium",
+      "originality_signature": "08-sampling-derivation-signature",
+      "solution_anchor": "sol:08-sampling-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:sampling-synthesis",
+      "anchor": "exr:08-sampling-synthesis",
       "difficulty": "medium",
-      "originality_signature": "sampling-synthesis-original",
-      "solution_anchor": "sol:sampling-synthesis"
+      "originality_signature": "08-sampling-synthesis-signature",
+      "solution_anchor": "sol:08-sampling-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:08-sampling-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "08-sampling-error-diagnosis-signature",
+      "solution_anchor": "sol:08-sampling-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:sampling-concept",
-      "exercise_anchor": "exr:sampling-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:08-sampling-routine",
+      "exercise_anchor": "exr:08-sampling-routine",
+      "solution": "For sampling, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:sampling-synthesis",
-      "exercise_anchor": "exr:sampling-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:08-sampling-conceptual",
+      "exercise_anchor": "exr:08-sampling-conceptual",
+      "solution": "For sampling, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:08-sampling-derivation",
+      "exercise_anchor": "exr:08-sampling-derivation",
+      "solution": "For sampling, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:08-sampling-synthesis",
+      "exercise_anchor": "exr:08-sampling-synthesis",
+      "solution": "For sampling, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:08-sampling-error-diagnosis",
+      "exercise_anchor": "exr:08-sampling-error-diagnosis",
+      "solution": "For sampling, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:object-recognition-concept",
+      "type": "routine",
+      "anchor": "exr:09-object-recognition-routine",
       "difficulty": "routine",
-      "originality_signature": "object-recognition-concept-original",
-      "solution_anchor": "sol:object-recognition-concept"
+      "originality_signature": "09-object-recognition-routine-signature",
+      "solution_anchor": "sol:09-object-recognition-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:09-object-recognition-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "09-object-recognition-conceptual-signature",
+      "solution_anchor": "sol:09-object-recognition-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:09-object-recognition-derivation",
+      "difficulty": "medium",
+      "originality_signature": "09-object-recognition-derivation-signature",
+      "solution_anchor": "sol:09-object-recognition-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:object-recognition-synthesis",
+      "anchor": "exr:09-object-recognition-synthesis",
       "difficulty": "medium",
-      "originality_signature": "object-recognition-synthesis-original",
-      "solution_anchor": "sol:object-recognition-synthesis"
+      "originality_signature": "09-object-recognition-synthesis-signature",
+      "solution_anchor": "sol:09-object-recognition-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:09-object-recognition-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "09-object-recognition-error-diagnosis-signature",
+      "solution_anchor": "sol:09-object-recognition-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:object-recognition-concept",
-      "exercise_anchor": "exr:object-recognition-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:09-object-recognition-routine",
+      "exercise_anchor": "exr:09-object-recognition-routine",
+      "solution": "For object recognition, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:object-recognition-synthesis",
-      "exercise_anchor": "exr:object-recognition-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:09-object-recognition-conceptual",
+      "exercise_anchor": "exr:09-object-recognition-conceptual",
+      "solution": "For object recognition, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:09-object-recognition-derivation",
+      "exercise_anchor": "exr:09-object-recognition-derivation",
+      "solution": "For object recognition, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:09-object-recognition-synthesis",
+      "exercise_anchor": "exr:09-object-recognition-synthesis",
+      "solution": "For object recognition, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:09-object-recognition-error-diagnosis",
+      "exercise_anchor": "exr:09-object-recognition-error-diagnosis",
+      "solution": "For object recognition, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

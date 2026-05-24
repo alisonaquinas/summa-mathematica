@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:computer-vision-feature-descriptors",
-      "term": "Feature Descriptors"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:computer-vision-feature-descriptors-test",
-      "term": "Feature Descriptors Test"
+      "deps": [
+        "def:computer-vision-feature-descriptors"
+      ]
     }
   ],
   "exports": [

@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:expectation-and-variance-concept",
+      "type": "routine",
+      "anchor": "exr:04-expectation-and-variance-routine",
       "difficulty": "routine",
-      "originality_signature": "expectation-and-variance-concept-original",
-      "solution_anchor": "sol:expectation-and-variance-concept"
+      "originality_signature": "04-expectation-and-variance-routine-signature",
+      "solution_anchor": "sol:04-expectation-and-variance-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:04-expectation-and-variance-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "04-expectation-and-variance-conceptual-signature",
+      "solution_anchor": "sol:04-expectation-and-variance-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:04-expectation-and-variance-derivation",
+      "difficulty": "medium",
+      "originality_signature": "04-expectation-and-variance-derivation-signature",
+      "solution_anchor": "sol:04-expectation-and-variance-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:expectation-and-variance-synthesis",
+      "anchor": "exr:04-expectation-and-variance-synthesis",
       "difficulty": "medium",
-      "originality_signature": "expectation-and-variance-synthesis-original",
-      "solution_anchor": "sol:expectation-and-variance-synthesis"
+      "originality_signature": "04-expectation-and-variance-synthesis-signature",
+      "solution_anchor": "sol:04-expectation-and-variance-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:04-expectation-and-variance-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "04-expectation-and-variance-error-diagnosis-signature",
+      "solution_anchor": "sol:04-expectation-and-variance-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:expectation-and-variance-concept",
-      "exercise_anchor": "exr:expectation-and-variance-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:04-expectation-and-variance-routine",
+      "exercise_anchor": "exr:04-expectation-and-variance-routine",
+      "solution": "For expectation and variance, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:expectation-and-variance-synthesis",
-      "exercise_anchor": "exr:expectation-and-variance-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:04-expectation-and-variance-conceptual",
+      "exercise_anchor": "exr:04-expectation-and-variance-conceptual",
+      "solution": "For expectation and variance, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:04-expectation-and-variance-derivation",
+      "exercise_anchor": "exr:04-expectation-and-variance-derivation",
+      "solution": "For expectation and variance, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:04-expectation-and-variance-synthesis",
+      "exercise_anchor": "exr:04-expectation-and-variance-synthesis",
+      "solution": "For expectation and variance, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:04-expectation-and-variance-error-diagnosis",
+      "exercise_anchor": "exr:04-expectation-and-variance-error-diagnosis",
+      "solution": "For expectation and variance, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

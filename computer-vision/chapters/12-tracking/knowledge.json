@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:computer-vision-tracking",
-      "term": "Tracking"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:computer-vision-tracking-test",
-      "term": "Tracking Test"
+      "deps": [
+        "def:computer-vision-tracking"
+      ]
     }
   ],
   "exports": [

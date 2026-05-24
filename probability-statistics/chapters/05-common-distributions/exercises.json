@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:common-distributions-concept",
+      "type": "routine",
+      "anchor": "exr:05-common-distributions-routine",
       "difficulty": "routine",
-      "originality_signature": "common-distributions-concept-original",
-      "solution_anchor": "sol:common-distributions-concept"
+      "originality_signature": "05-common-distributions-routine-signature",
+      "solution_anchor": "sol:05-common-distributions-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:05-common-distributions-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "05-common-distributions-conceptual-signature",
+      "solution_anchor": "sol:05-common-distributions-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:05-common-distributions-derivation",
+      "difficulty": "medium",
+      "originality_signature": "05-common-distributions-derivation-signature",
+      "solution_anchor": "sol:05-common-distributions-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:common-distributions-synthesis",
+      "anchor": "exr:05-common-distributions-synthesis",
       "difficulty": "medium",
-      "originality_signature": "common-distributions-synthesis-original",
-      "solution_anchor": "sol:common-distributions-synthesis"
+      "originality_signature": "05-common-distributions-synthesis-signature",
+      "solution_anchor": "sol:05-common-distributions-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:05-common-distributions-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "05-common-distributions-error-diagnosis-signature",
+      "solution_anchor": "sol:05-common-distributions-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:common-distributions-concept",
-      "exercise_anchor": "exr:common-distributions-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:05-common-distributions-routine",
+      "exercise_anchor": "exr:05-common-distributions-routine",
+      "solution": "For common distributions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:common-distributions-synthesis",
-      "exercise_anchor": "exr:common-distributions-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:05-common-distributions-conceptual",
+      "exercise_anchor": "exr:05-common-distributions-conceptual",
+      "solution": "For common distributions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:05-common-distributions-derivation",
+      "exercise_anchor": "exr:05-common-distributions-derivation",
+      "solution": "For common distributions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:05-common-distributions-synthesis",
+      "exercise_anchor": "exr:05-common-distributions-synthesis",
+      "solution": "For common distributions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:05-common-distributions-error-diagnosis",
+      "exercise_anchor": "exr:05-common-distributions-error-diagnosis",
+      "solution": "For common distributions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

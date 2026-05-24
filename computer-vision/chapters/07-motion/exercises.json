@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:motion-concept",
+      "type": "routine",
+      "anchor": "exr:07-motion-routine",
       "difficulty": "routine",
-      "originality_signature": "motion-concept-original",
-      "solution_anchor": "sol:motion-concept"
+      "originality_signature": "07-motion-routine-signature",
+      "solution_anchor": "sol:07-motion-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:07-motion-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "07-motion-conceptual-signature",
+      "solution_anchor": "sol:07-motion-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:07-motion-derivation",
+      "difficulty": "medium",
+      "originality_signature": "07-motion-derivation-signature",
+      "solution_anchor": "sol:07-motion-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:motion-synthesis",
+      "anchor": "exr:07-motion-synthesis",
       "difficulty": "medium",
-      "originality_signature": "motion-synthesis-original",
-      "solution_anchor": "sol:motion-synthesis"
+      "originality_signature": "07-motion-synthesis-signature",
+      "solution_anchor": "sol:07-motion-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:07-motion-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "07-motion-error-diagnosis-signature",
+      "solution_anchor": "sol:07-motion-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:motion-concept",
-      "exercise_anchor": "exr:motion-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:07-motion-routine",
+      "exercise_anchor": "exr:07-motion-routine",
+      "solution": "For motion, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:motion-synthesis",
-      "exercise_anchor": "exr:motion-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:07-motion-conceptual",
+      "exercise_anchor": "exr:07-motion-conceptual",
+      "solution": "For motion, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:07-motion-derivation",
+      "exercise_anchor": "exr:07-motion-derivation",
+      "solution": "For motion, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:07-motion-synthesis",
+      "exercise_anchor": "exr:07-motion-synthesis",
+      "solution": "For motion, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:07-motion-error-diagnosis",
+      "exercise_anchor": "exr:07-motion-error-diagnosis",
+      "solution": "For motion, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

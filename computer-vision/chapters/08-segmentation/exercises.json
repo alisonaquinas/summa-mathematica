@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:segmentation-concept",
+      "type": "routine",
+      "anchor": "exr:08-segmentation-routine",
       "difficulty": "routine",
-      "originality_signature": "segmentation-concept-original",
-      "solution_anchor": "sol:segmentation-concept"
+      "originality_signature": "08-segmentation-routine-signature",
+      "solution_anchor": "sol:08-segmentation-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:08-segmentation-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "08-segmentation-conceptual-signature",
+      "solution_anchor": "sol:08-segmentation-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:08-segmentation-derivation",
+      "difficulty": "medium",
+      "originality_signature": "08-segmentation-derivation-signature",
+      "solution_anchor": "sol:08-segmentation-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:segmentation-synthesis",
+      "anchor": "exr:08-segmentation-synthesis",
       "difficulty": "medium",
-      "originality_signature": "segmentation-synthesis-original",
-      "solution_anchor": "sol:segmentation-synthesis"
+      "originality_signature": "08-segmentation-synthesis-signature",
+      "solution_anchor": "sol:08-segmentation-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:08-segmentation-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "08-segmentation-error-diagnosis-signature",
+      "solution_anchor": "sol:08-segmentation-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:segmentation-concept",
-      "exercise_anchor": "exr:segmentation-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:08-segmentation-routine",
+      "exercise_anchor": "exr:08-segmentation-routine",
+      "solution": "For segmentation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:segmentation-synthesis",
-      "exercise_anchor": "exr:segmentation-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:08-segmentation-conceptual",
+      "exercise_anchor": "exr:08-segmentation-conceptual",
+      "solution": "For segmentation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:08-segmentation-derivation",
+      "exercise_anchor": "exr:08-segmentation-derivation",
+      "solution": "For segmentation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:08-segmentation-synthesis",
+      "exercise_anchor": "exr:08-segmentation-synthesis",
+      "solution": "For segmentation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:08-segmentation-error-diagnosis",
+      "exercise_anchor": "exr:08-segmentation-error-diagnosis",
+      "solution": "For segmentation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

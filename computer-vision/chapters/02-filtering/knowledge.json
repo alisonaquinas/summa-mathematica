@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:computer-vision-filtering",
-      "term": "Filtering"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:computer-vision-filtering-test",
-      "term": "Filtering Test"
+      "deps": [
+        "def:computer-vision-filtering"
+      ]
     }
   ],
   "exports": [

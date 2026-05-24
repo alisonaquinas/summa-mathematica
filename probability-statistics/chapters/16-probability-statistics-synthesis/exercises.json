@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:probability-statistics-synthesis-concept",
+      "type": "routine",
+      "anchor": "exr:16-probability-statistics-synthesis-routine",
       "difficulty": "routine",
-      "originality_signature": "probability-statistics-synthesis-concept-original",
-      "solution_anchor": "sol:probability-statistics-synthesis-concept"
+      "originality_signature": "16-probability-statistics-synthesis-routine-signature",
+      "solution_anchor": "sol:16-probability-statistics-synthesis-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:16-probability-statistics-synthesis-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "16-probability-statistics-synthesis-conceptual-signature",
+      "solution_anchor": "sol:16-probability-statistics-synthesis-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:16-probability-statistics-synthesis-derivation",
+      "difficulty": "medium",
+      "originality_signature": "16-probability-statistics-synthesis-derivation-signature",
+      "solution_anchor": "sol:16-probability-statistics-synthesis-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:probability-statistics-synthesis-synthesis",
+      "anchor": "exr:16-probability-statistics-synthesis-synthesis",
       "difficulty": "medium",
-      "originality_signature": "probability-statistics-synthesis-synthesis-original",
-      "solution_anchor": "sol:probability-statistics-synthesis-synthesis"
+      "originality_signature": "16-probability-statistics-synthesis-synthesis-signature",
+      "solution_anchor": "sol:16-probability-statistics-synthesis-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:16-probability-statistics-synthesis-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "16-probability-statistics-synthesis-error-diagnosis-signature",
+      "solution_anchor": "sol:16-probability-statistics-synthesis-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:probability-statistics-synthesis-concept",
-      "exercise_anchor": "exr:probability-statistics-synthesis-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:16-probability-statistics-synthesis-routine",
+      "exercise_anchor": "exr:16-probability-statistics-synthesis-routine",
+      "solution": "For probability statistics synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:probability-statistics-synthesis-synthesis",
-      "exercise_anchor": "exr:probability-statistics-synthesis-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:16-probability-statistics-synthesis-conceptual",
+      "exercise_anchor": "exr:16-probability-statistics-synthesis-conceptual",
+      "solution": "For probability statistics synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:16-probability-statistics-synthesis-derivation",
+      "exercise_anchor": "exr:16-probability-statistics-synthesis-derivation",
+      "solution": "For probability statistics synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:16-probability-statistics-synthesis-synthesis",
+      "exercise_anchor": "exr:16-probability-statistics-synthesis-synthesis",
+      "solution": "For probability statistics synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:16-probability-statistics-synthesis-error-diagnosis",
+      "exercise_anchor": "exr:16-probability-statistics-synthesis-error-diagnosis",
+      "solution": "For probability statistics synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

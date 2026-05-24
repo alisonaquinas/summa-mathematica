@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:probability-statistics-joint-distributions",
-      "term": "Joint Distributions"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:probability-statistics-joint-distributions-test",
-      "term": "Joint Distributions Test"
+      "deps": [
+        "def:probability-statistics-joint-distributions"
+      ]
     }
   ],
   "exports": [

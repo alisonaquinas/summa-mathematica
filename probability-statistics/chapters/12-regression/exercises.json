@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:regression-concept",
+      "type": "routine",
+      "anchor": "exr:12-regression-routine",
       "difficulty": "routine",
-      "originality_signature": "regression-concept-original",
-      "solution_anchor": "sol:regression-concept"
+      "originality_signature": "12-regression-routine-signature",
+      "solution_anchor": "sol:12-regression-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:12-regression-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "12-regression-conceptual-signature",
+      "solution_anchor": "sol:12-regression-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:12-regression-derivation",
+      "difficulty": "medium",
+      "originality_signature": "12-regression-derivation-signature",
+      "solution_anchor": "sol:12-regression-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:regression-synthesis",
+      "anchor": "exr:12-regression-synthesis",
       "difficulty": "medium",
-      "originality_signature": "regression-synthesis-original",
-      "solution_anchor": "sol:regression-synthesis"
+      "originality_signature": "12-regression-synthesis-signature",
+      "solution_anchor": "sol:12-regression-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:12-regression-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "12-regression-error-diagnosis-signature",
+      "solution_anchor": "sol:12-regression-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:regression-concept",
-      "exercise_anchor": "exr:regression-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:12-regression-routine",
+      "exercise_anchor": "exr:12-regression-routine",
+      "solution": "For regression, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:regression-synthesis",
-      "exercise_anchor": "exr:regression-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:12-regression-conceptual",
+      "exercise_anchor": "exr:12-regression-conceptual",
+      "solution": "For regression, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:12-regression-derivation",
+      "exercise_anchor": "exr:12-regression-derivation",
+      "solution": "For regression, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:12-regression-synthesis",
+      "exercise_anchor": "exr:12-regression-synthesis",
+      "solution": "For regression, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:12-regression-error-diagnosis",
+      "exercise_anchor": "exr:12-regression-error-diagnosis",
+      "solution": "For regression, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

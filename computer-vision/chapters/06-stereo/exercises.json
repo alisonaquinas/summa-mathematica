@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:stereo-concept",
+      "type": "routine",
+      "anchor": "exr:06-stereo-routine",
       "difficulty": "routine",
-      "originality_signature": "stereo-concept-original",
-      "solution_anchor": "sol:stereo-concept"
+      "originality_signature": "06-stereo-routine-signature",
+      "solution_anchor": "sol:06-stereo-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:06-stereo-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "06-stereo-conceptual-signature",
+      "solution_anchor": "sol:06-stereo-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:06-stereo-derivation",
+      "difficulty": "medium",
+      "originality_signature": "06-stereo-derivation-signature",
+      "solution_anchor": "sol:06-stereo-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:stereo-synthesis",
+      "anchor": "exr:06-stereo-synthesis",
       "difficulty": "medium",
-      "originality_signature": "stereo-synthesis-original",
-      "solution_anchor": "sol:stereo-synthesis"
+      "originality_signature": "06-stereo-synthesis-signature",
+      "solution_anchor": "sol:06-stereo-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:06-stereo-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "06-stereo-error-diagnosis-signature",
+      "solution_anchor": "sol:06-stereo-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:stereo-concept",
-      "exercise_anchor": "exr:stereo-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:06-stereo-routine",
+      "exercise_anchor": "exr:06-stereo-routine",
+      "solution": "For stereo, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:stereo-synthesis",
-      "exercise_anchor": "exr:stereo-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:06-stereo-conceptual",
+      "exercise_anchor": "exr:06-stereo-conceptual",
+      "solution": "For stereo, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:06-stereo-derivation",
+      "exercise_anchor": "exr:06-stereo-derivation",
+      "solution": "For stereo, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:06-stereo-synthesis",
+      "exercise_anchor": "exr:06-stereo-synthesis",
+      "solution": "For stereo, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:06-stereo-error-diagnosis",
+      "exercise_anchor": "exr:06-stereo-error-diagnosis",
+      "solution": "For stereo, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

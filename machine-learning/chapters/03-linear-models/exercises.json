@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:linear-models-concept",
+      "type": "routine",
+      "anchor": "exr:03-linear-models-routine",
       "difficulty": "routine",
-      "originality_signature": "linear-models-concept-original",
-      "solution_anchor": "sol:linear-models-concept"
+      "originality_signature": "03-linear-models-routine-signature",
+      "solution_anchor": "sol:03-linear-models-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:03-linear-models-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "03-linear-models-conceptual-signature",
+      "solution_anchor": "sol:03-linear-models-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:03-linear-models-derivation",
+      "difficulty": "medium",
+      "originality_signature": "03-linear-models-derivation-signature",
+      "solution_anchor": "sol:03-linear-models-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:linear-models-synthesis",
+      "anchor": "exr:03-linear-models-synthesis",
       "difficulty": "medium",
-      "originality_signature": "linear-models-synthesis-original",
-      "solution_anchor": "sol:linear-models-synthesis"
+      "originality_signature": "03-linear-models-synthesis-signature",
+      "solution_anchor": "sol:03-linear-models-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:03-linear-models-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "03-linear-models-error-diagnosis-signature",
+      "solution_anchor": "sol:03-linear-models-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:linear-models-concept",
-      "exercise_anchor": "exr:linear-models-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:03-linear-models-routine",
+      "exercise_anchor": "exr:03-linear-models-routine",
+      "solution": "For linear models, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:linear-models-synthesis",
-      "exercise_anchor": "exr:linear-models-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:03-linear-models-conceptual",
+      "exercise_anchor": "exr:03-linear-models-conceptual",
+      "solution": "For linear models, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:03-linear-models-derivation",
+      "exercise_anchor": "exr:03-linear-models-derivation",
+      "solution": "For linear models, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:03-linear-models-synthesis",
+      "exercise_anchor": "exr:03-linear-models-synthesis",
+      "solution": "For linear models, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:03-linear-models-error-diagnosis",
+      "exercise_anchor": "exr:03-linear-models-error-diagnosis",
+      "solution": "For linear models, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

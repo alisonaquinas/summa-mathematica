@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:geometry-and-calibration-concept",
+      "type": "routine",
+      "anchor": "exr:05-geometry-and-calibration-routine",
       "difficulty": "routine",
-      "originality_signature": "geometry-and-calibration-concept-original",
-      "solution_anchor": "sol:geometry-and-calibration-concept"
+      "originality_signature": "05-geometry-and-calibration-routine-signature",
+      "solution_anchor": "sol:05-geometry-and-calibration-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:05-geometry-and-calibration-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "05-geometry-and-calibration-conceptual-signature",
+      "solution_anchor": "sol:05-geometry-and-calibration-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:05-geometry-and-calibration-derivation",
+      "difficulty": "medium",
+      "originality_signature": "05-geometry-and-calibration-derivation-signature",
+      "solution_anchor": "sol:05-geometry-and-calibration-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:geometry-and-calibration-synthesis",
+      "anchor": "exr:05-geometry-and-calibration-synthesis",
       "difficulty": "medium",
-      "originality_signature": "geometry-and-calibration-synthesis-original",
-      "solution_anchor": "sol:geometry-and-calibration-synthesis"
+      "originality_signature": "05-geometry-and-calibration-synthesis-signature",
+      "solution_anchor": "sol:05-geometry-and-calibration-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:05-geometry-and-calibration-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "05-geometry-and-calibration-error-diagnosis-signature",
+      "solution_anchor": "sol:05-geometry-and-calibration-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:geometry-and-calibration-concept",
-      "exercise_anchor": "exr:geometry-and-calibration-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:05-geometry-and-calibration-routine",
+      "exercise_anchor": "exr:05-geometry-and-calibration-routine",
+      "solution": "For geometry and calibration, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:geometry-and-calibration-synthesis",
-      "exercise_anchor": "exr:geometry-and-calibration-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:05-geometry-and-calibration-conceptual",
+      "exercise_anchor": "exr:05-geometry-and-calibration-conceptual",
+      "solution": "For geometry and calibration, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:05-geometry-and-calibration-derivation",
+      "exercise_anchor": "exr:05-geometry-and-calibration-derivation",
+      "solution": "For geometry and calibration, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:05-geometry-and-calibration-synthesis",
+      "exercise_anchor": "exr:05-geometry-and-calibration-synthesis",
+      "solution": "For geometry and calibration, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:05-geometry-and-calibration-error-diagnosis",
+      "exercise_anchor": "exr:05-geometry-and-calibration-error-diagnosis",
+      "solution": "For geometry and calibration, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

@@ -3,7 +3,10 @@ title: Sample Spaces
 status: tested
 sources:
   - probability-statistics-repo-derived §1
-kg_deps: []
+kg_deps:
+  def:probability-statistics-sample-spaces: []
+  thm:probability-statistics-sample-spaces-test:
+    - def:probability-statistics-sample-spaces
 exports:
   - def:probability-statistics-sample-spaces
   - thm:probability-statistics-sample-spaces-test
@@ -13,101 +16,103 @@ exports:
 
 ## Question
 
-How should a learner use sample spaces in Probability and Statistics without relying on
-memorized patterns?
-
-## Learning Targets
-
-- Identify the mathematical object controlled by sample spaces.
-- State the operation or method that is allowed in this chapter.
-- Check a proposed answer against the original condition, not against memory.
-- Explain one common failure mode and how to avoid it.
-
-## Prerequisites
-
-This chapter assumes the earlier book prerequisites and the preceding chapters
-in this volume. The immediate dependency is conceptual: the learner must know
-what counts as a valid object before applying a method to it.
+How should a learner use sample spaces without treating it as a memorized
+formula list?
 
 ## Objections
 
-One objection says that sample spaces is mainly a list of techniques, so a
-definition-first treatment slows the learner down. Another objection says that
-worked examples are enough because the student can imitate the visible steps.
+One objection says that the chapter is mainly procedural, so definitions and
+checks slow down the work. Another says that examples alone are enough because
+the notation reveals the method. A third says that edge cases can be handled
+after the main calculation.
 
 ## On The Contrary
 
-A procedure is reliable only when the object, allowed move, and verification
-test are all visible.
+The method is reliable only when the object, hypotheses, construction, and
+verification test are all visible.
 
 ## Main Answer
 
-> [!def] Sample Spaces Anchor {#def:probability-statistics-sample-spaces}
-> Probability and Statistics studies random experiments, distributions, data summaries, and inferential claims. This chapter places sample spaces
-> inside that setting and identifies what can be changed, compared, estimated,
-> or proved without changing the claim being made.
+> [!def] Probability Statistics Sample Spaces {#def:probability-statistics-sample-spaces}
+> In this chapter, probability statistics sample spaces means the structured object or method used to handle Experiments, outcome granularity, sample spaces, events.
 
-The useful habit is to separate four pieces.
-
-| Piece | What to ask in this chapter |
-|-------|-----------------------------|
-| Object | Which object in the chapter is actually under discussion? |
-| Allowed move | How may we model uncertainty, compute summaries, and separate sample evidence from population claims? |
-| Invariant | What stays true while the representation changes? |
-| Test | How do we check conditioning, assumptions, units, and whether uncertainty has been quantified? |
-
-For sample spaces, the learner should first name the object and then choose the
-method. This order matters because the same visible symbol can have different
-roles in different contexts: it may be data, a variable, a function, a map, a
-space, a graph, an operator, or a statement. The method is justified only after
-that role is fixed.
-
-### Working Method
-
-1. Restate the task in the vocabulary of Probability and Statistics.
-2. Identify the object and the condition it must satisfy.
-3. Apply the chapter method: model uncertainty, compute summaries, and separate sample evidence from population claims.
-4. Record the invariant or hypothesis that makes the move legitimate.
-5. Check the result: check conditioning, assumptions, units, and whether uncertainty has been quantified.
-
-> [!example] Original worked check {#ex:sample-spaces-check}
-> **Problem.** Use sample spaces in a small constructed case.
-> **Setup.** For an indicator variable I_A, E[I_A] = P(A), so expectation can encode probability.
-> **Steps.**
-> 1. Name the object.
-> 2. State the allowed move.
-> 3. Carry out the move without dropping hypotheses.
-> 4. Check the result against the original condition.
-> **Answer.** The response is acceptable only when the object, move, invariant,
-> and check are all explicit.
-> **Check.** The verification uses the chapter condition rather than copied
-> wording from a source.
-
-> [!thm] Sample Spaces Test {#thm:probability-statistics-sample-spaces-test}
-> A solution using sample spaces is complete when it states the object, names
-> the allowed move, preserves the relevant invariant, and verifies the result
-> by the chapter test.
+> [!thm] Probability Statistics Sample Spaces Test {#thm:probability-statistics-sample-spaces-test}
+> A solution for sample spaces is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
 > [!proof]
-> Naming the object fixes the type of claim. Naming the move gives the rule
-> being used. Preserving the invariant prevents a disguised change of problem.
-> The final check shows that the proposed answer satisfies the original
-> condition and not merely a similar-looking exercise.
+> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+
+The load-bearing ideas are:
+
+- Experiments
+- outcome granularity
+- sample spaces
+- events
+- complements
+- unions/intersections
+- probability axioms
+- equally likely versus modeled probabilities
+
+The learner should first identify the object under discussion. Then the
+learner should choose a representation, carry out the allowed construction,
+and preserve the invariant named by the chapter. The acceptance criterion is
+not that the calculation resembles an example; it is that the result satisfies
+the original definition, equation, region, model, or theorem hypothesis.
+
+The recommended specification for this chapter is: Experiments, outcome granularity, sample spaces, events, complements, unions/intersections, probability axioms, and equally likely versus modeled probabilities..
+The material standard is: Defines a real sample space and named events; uses set notation correctly; states assumptions such as symmetry or replacement; includes at least one probability tree/table or event diagram exercise..
+
+> [!example] Routine construction {#ex:01-sample-spaces-routine}
+> **Problem.** Build a small example involving Experiments.
+>
+> **Setup.** Name the object, the allowed operation, and the condition to be
+> checked.
+>
+> **Steps.**
+>
+> 1. Write the relevant definition in the notation of the problem.
+> 2. Perform the computation or construction in that notation.
+> 3. Compare the result with the original condition.
+>
+> **Answer.** The result is accepted only after the defining condition is
+> verified.
+>
+> **Check.** The check uses the chapter criterion rather than pattern matching.
+
+> [!example] Diagnostic check {#ex:01-sample-spaces-diagnostic}
+> **Problem.** Explain how a solution can fail when handling outcome granularity.
+>
+> **Setup.** Track the hypothesis or invariant before computing.
+>
+> **Steps.**
+>
+> 1. Identify the tempting but invalid shortcut.
+> 2. State which hypothesis, dimension, domain, or compatibility condition it
+> ignores.
+> 3. Repair the solution by returning to the definition.
+>
+> **Answer.** The repaired solution records the missing condition before using
+> the method.
+>
+> **Check.** A near-miss is rejected for a stated mathematical reason.
+
+## Working Method
+
+1. Classify the object and the requested output.
+2. List the hypotheses or compatibility conditions.
+3. Choose the representation that makes the structure visible.
+4. Carry out the construction without changing the object.
+5. Verify the result by direct substitution, boundary check, dimension count,
+   universal property, or theorem hypothesis.
 
 ## Common Failure Mode
 
-The most common failure here is treating observed frequency as certainty about the generating process. The repair is to write the
-object and the test before doing any calculation, proof step, or algorithmic
-transformation.
-
-## Practice Directions
-
-- Give one routine example where the chapter method applies directly.
-- Give one near-miss where a hypothesis fails.
-- Explain why the verification test detects the failure.
-- Create a new exercise by changing the object while keeping the same method.
+The common failure is choosing a technique from the chapter title before
+checking whether the object satisfies the hypotheses. The repair is to write a
+one-sentence object-hypothesis-test summary before any calculation.
 
 ## Replies
 
-To the first objection: procedures are included, but they are organized by the
-object and invariant they act on. To the second: examples help after the
-definition is stable; without the definition, imitation has no reliable target.
+To the first objection: procedures are included, but definitions tell when
+they apply. To the second: examples help only after the object is stable. To
+the third: edge cases are part of the method because they identify when the
+theorem or construction is not available.

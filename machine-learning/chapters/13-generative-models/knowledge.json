@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:machine-learning-generative-models",
-      "term": "Generative Models"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:machine-learning-generative-models-test",
-      "term": "Generative Models Test"
+      "deps": [
+        "def:machine-learning-generative-models"
+      ]
     }
   ],
   "exports": [

@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:machine-learning-unsupervised-learning",
-      "term": "Unsupervised Learning"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:machine-learning-unsupervised-learning-test",
-      "term": "Unsupervised Learning Test"
+      "deps": [
+        "def:machine-learning-unsupervised-learning"
+      ]
     }
   ],
   "exports": [

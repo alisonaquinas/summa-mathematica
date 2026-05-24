@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:machine-learning-kernels",
-      "term": "Kernels"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:machine-learning-kernels-test",
-      "term": "Kernels Test"
+      "deps": [
+        "def:machine-learning-kernels"
+      ]
     }
   ],
   "exports": [

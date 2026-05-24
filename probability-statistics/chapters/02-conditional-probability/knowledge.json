@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:probability-statistics-conditional-probability",
-      "term": "Conditional Probability"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:probability-statistics-conditional-probability-test",
-      "term": "Conditional Probability Test"
+      "deps": [
+        "def:probability-statistics-conditional-probability"
+      ]
     }
   ],
   "exports": [

@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:computer-vision-stereo",
-      "term": "Stereo"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:computer-vision-stereo-test",
-      "term": "Stereo Test"
+      "deps": [
+        "def:computer-vision-stereo"
+      ]
     }
   ],
   "exports": [

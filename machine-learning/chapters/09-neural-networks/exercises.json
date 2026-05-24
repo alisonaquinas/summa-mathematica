@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:neural-networks-concept",
+      "type": "routine",
+      "anchor": "exr:09-neural-networks-routine",
       "difficulty": "routine",
-      "originality_signature": "neural-networks-concept-original",
-      "solution_anchor": "sol:neural-networks-concept"
+      "originality_signature": "09-neural-networks-routine-signature",
+      "solution_anchor": "sol:09-neural-networks-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:09-neural-networks-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "09-neural-networks-conceptual-signature",
+      "solution_anchor": "sol:09-neural-networks-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:09-neural-networks-derivation",
+      "difficulty": "medium",
+      "originality_signature": "09-neural-networks-derivation-signature",
+      "solution_anchor": "sol:09-neural-networks-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:neural-networks-synthesis",
+      "anchor": "exr:09-neural-networks-synthesis",
       "difficulty": "medium",
-      "originality_signature": "neural-networks-synthesis-original",
-      "solution_anchor": "sol:neural-networks-synthesis"
+      "originality_signature": "09-neural-networks-synthesis-signature",
+      "solution_anchor": "sol:09-neural-networks-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:09-neural-networks-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "09-neural-networks-error-diagnosis-signature",
+      "solution_anchor": "sol:09-neural-networks-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:neural-networks-concept",
-      "exercise_anchor": "exr:neural-networks-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:09-neural-networks-routine",
+      "exercise_anchor": "exr:09-neural-networks-routine",
+      "solution": "For neural networks, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:neural-networks-synthesis",
-      "exercise_anchor": "exr:neural-networks-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:09-neural-networks-conceptual",
+      "exercise_anchor": "exr:09-neural-networks-conceptual",
+      "solution": "For neural networks, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:09-neural-networks-derivation",
+      "exercise_anchor": "exr:09-neural-networks-derivation",
+      "solution": "For neural networks, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:09-neural-networks-synthesis",
+      "exercise_anchor": "exr:09-neural-networks-synthesis",
+      "solution": "For neural networks, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:09-neural-networks-error-diagnosis",
+      "exercise_anchor": "exr:09-neural-networks-error-diagnosis",
+      "solution": "For neural networks, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

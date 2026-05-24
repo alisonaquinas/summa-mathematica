@@ -1,13 +1,25 @@
-# Outline
+# Statistical Reporting
 
-## Anchors
+## Aim
 
-- `def:probability-statistics-statistical-reporting`
-- `thm:probability-statistics-statistical-reporting-test`
+Replace the generic scaffold with a topic-specific chapter on statistical reporting.
 
-## Sections
+## Sequence
 
-1. Question and objections.
-2. Definition.
-3. Test theorem.
-4. Replies and exercises.
+- Reporting data source
+- design
+- assumptions
+- uncertainty
+- effect sizes
+- intervals
+- p-values
+- plots
+- worked routine example
+- diagnostic example
+- practice with verification
+
+## Transfer Checks
+
+- The learner can name the object and hypotheses.
+- The learner can perform a representative construction.
+- The learner can reject a near-miss by citing the failed condition.

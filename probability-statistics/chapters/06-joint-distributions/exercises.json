@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:joint-distributions-concept",
+      "type": "routine",
+      "anchor": "exr:06-joint-distributions-routine",
       "difficulty": "routine",
-      "originality_signature": "joint-distributions-concept-original",
-      "solution_anchor": "sol:joint-distributions-concept"
+      "originality_signature": "06-joint-distributions-routine-signature",
+      "solution_anchor": "sol:06-joint-distributions-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:06-joint-distributions-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "06-joint-distributions-conceptual-signature",
+      "solution_anchor": "sol:06-joint-distributions-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:06-joint-distributions-derivation",
+      "difficulty": "medium",
+      "originality_signature": "06-joint-distributions-derivation-signature",
+      "solution_anchor": "sol:06-joint-distributions-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:joint-distributions-synthesis",
+      "anchor": "exr:06-joint-distributions-synthesis",
       "difficulty": "medium",
-      "originality_signature": "joint-distributions-synthesis-original",
-      "solution_anchor": "sol:joint-distributions-synthesis"
+      "originality_signature": "06-joint-distributions-synthesis-signature",
+      "solution_anchor": "sol:06-joint-distributions-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:06-joint-distributions-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "06-joint-distributions-error-diagnosis-signature",
+      "solution_anchor": "sol:06-joint-distributions-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:joint-distributions-concept",
-      "exercise_anchor": "exr:joint-distributions-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:06-joint-distributions-routine",
+      "exercise_anchor": "exr:06-joint-distributions-routine",
+      "solution": "For joint distributions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:joint-distributions-synthesis",
-      "exercise_anchor": "exr:joint-distributions-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:06-joint-distributions-conceptual",
+      "exercise_anchor": "exr:06-joint-distributions-conceptual",
+      "solution": "For joint distributions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:06-joint-distributions-derivation",
+      "exercise_anchor": "exr:06-joint-distributions-derivation",
+      "solution": "For joint distributions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:06-joint-distributions-synthesis",
+      "exercise_anchor": "exr:06-joint-distributions-synthesis",
+      "solution": "For joint distributions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:06-joint-distributions-error-diagnosis",
+      "exercise_anchor": "exr:06-joint-distributions-error-diagnosis",
+      "solution": "For joint distributions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

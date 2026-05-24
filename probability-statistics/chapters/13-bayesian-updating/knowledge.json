@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:probability-statistics-bayesian-updating",
-      "term": "Bayesian Updating"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:probability-statistics-bayesian-updating-test",
-      "term": "Bayesian Updating Test"
+      "deps": [
+        "def:probability-statistics-bayesian-updating"
+      ]
     }
   ],
   "exports": [

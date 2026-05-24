@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:tracking-concept",
+      "type": "routine",
+      "anchor": "exr:12-tracking-routine",
       "difficulty": "routine",
-      "originality_signature": "tracking-concept-original",
-      "solution_anchor": "sol:tracking-concept"
+      "originality_signature": "12-tracking-routine-signature",
+      "solution_anchor": "sol:12-tracking-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:12-tracking-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "12-tracking-conceptual-signature",
+      "solution_anchor": "sol:12-tracking-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:12-tracking-derivation",
+      "difficulty": "medium",
+      "originality_signature": "12-tracking-derivation-signature",
+      "solution_anchor": "sol:12-tracking-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:tracking-synthesis",
+      "anchor": "exr:12-tracking-synthesis",
       "difficulty": "medium",
-      "originality_signature": "tracking-synthesis-original",
-      "solution_anchor": "sol:tracking-synthesis"
+      "originality_signature": "12-tracking-synthesis-signature",
+      "solution_anchor": "sol:12-tracking-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:12-tracking-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "12-tracking-error-diagnosis-signature",
+      "solution_anchor": "sol:12-tracking-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:tracking-concept",
-      "exercise_anchor": "exr:tracking-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:12-tracking-routine",
+      "exercise_anchor": "exr:12-tracking-routine",
+      "solution": "For tracking, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:tracking-synthesis",
-      "exercise_anchor": "exr:tracking-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:12-tracking-conceptual",
+      "exercise_anchor": "exr:12-tracking-conceptual",
+      "solution": "For tracking, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:12-tracking-derivation",
+      "exercise_anchor": "exr:12-tracking-derivation",
+      "solution": "For tracking, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:12-tracking-synthesis",
+      "exercise_anchor": "exr:12-tracking-synthesis",
+      "solution": "For tracking, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:12-tracking-error-diagnosis",
+      "exercise_anchor": "exr:12-tracking-error-diagnosis",
+      "solution": "For tracking, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

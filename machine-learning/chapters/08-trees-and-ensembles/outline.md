@@ -1,13 +1,25 @@
-# Outline
+# Trees And Ensembles
 
-## Anchors
+## Aim
 
-- `def:machine-learning-trees-and-ensembles`
-- `thm:machine-learning-trees-and-ensembles-test`
+Replace the generic scaffold with a topic-specific chapter on trees and ensembles.
 
-## Sections
+## Sequence
 
-1. Question and objections.
-2. Definition.
-3. Test theorem.
-4. Replies and exercises.
+- Decision trees
+- recursive splitting
+- impurity or information gain
+- pruning
+- bagging
+- random forests
+- boosting
+- weak learners
+- worked routine example
+- diagnostic example
+- practice with verification
+
+## Transfer Checks
+
+- The learner can name the object and hypotheses.
+- The learner can perform a representative construction.
+- The learner can reject a near-miss by citing the failed condition.

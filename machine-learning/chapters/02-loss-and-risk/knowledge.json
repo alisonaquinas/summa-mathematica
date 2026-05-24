@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:machine-learning-loss-and-risk",
-      "term": "Loss And Risk"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:machine-learning-loss-and-risk-test",
-      "term": "Loss And Risk Test"
+      "deps": [
+        "def:machine-learning-loss-and-risk"
+      ]
     }
   ],
   "exports": [

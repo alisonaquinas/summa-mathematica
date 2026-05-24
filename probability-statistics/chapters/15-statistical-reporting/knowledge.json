@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:probability-statistics-statistical-reporting",
-      "term": "Statistical Reporting"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:probability-statistics-statistical-reporting-test",
-      "term": "Statistical Reporting Test"
+      "deps": [
+        "def:probability-statistics-statistical-reporting"
+      ]
     }
   ],
   "exports": [

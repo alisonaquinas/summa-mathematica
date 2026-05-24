@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:probability-statistics-sample-spaces",
-      "term": "Sample Spaces"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:probability-statistics-sample-spaces-test",
-      "term": "Sample Spaces Test"
+      "deps": [
+        "def:probability-statistics-sample-spaces"
+      ]
     }
   ],
   "exports": [

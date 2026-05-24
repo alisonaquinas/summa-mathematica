@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:probability-statistics-hypothesis-tests",
-      "term": "Hypothesis Tests"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:probability-statistics-hypothesis-tests-test",
-      "term": "Hypothesis Tests Test"
+      "deps": [
+        "def:probability-statistics-hypothesis-tests"
+      ]
     }
   ],
   "exports": [

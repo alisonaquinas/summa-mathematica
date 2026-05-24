@@ -1,13 +1,25 @@
-# Outline
+# Loss And Risk
 
-## Anchors
+## Aim
 
-- `def:machine-learning-loss-and-risk`
-- `thm:machine-learning-loss-and-risk-test`
+Replace the generic scaffold with a topic-specific chapter on loss and risk.
 
-## Sections
+## Sequence
 
-1. Question and objections.
-2. Definition.
-3. Test theorem.
-4. Replies and exercises.
+- Loss functions
+- empirical risk
+- expected risk
+- risk minimization
+- squared loss
+- absolute loss
+- logistic/cross-entropy loss
+- hinge loss
+- worked routine example
+- diagnostic example
+- practice with verification
+
+## Transfer Checks
+
+- The learner can name the object and hypotheses.
+- The learner can perform a representative construction.
+- The learner can reject a near-miss by citing the failed condition.

@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:trees-and-ensembles-concept",
+      "type": "routine",
+      "anchor": "exr:08-trees-and-ensembles-routine",
       "difficulty": "routine",
-      "originality_signature": "trees-and-ensembles-concept-original",
-      "solution_anchor": "sol:trees-and-ensembles-concept"
+      "originality_signature": "08-trees-and-ensembles-routine-signature",
+      "solution_anchor": "sol:08-trees-and-ensembles-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:08-trees-and-ensembles-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "08-trees-and-ensembles-conceptual-signature",
+      "solution_anchor": "sol:08-trees-and-ensembles-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:08-trees-and-ensembles-derivation",
+      "difficulty": "medium",
+      "originality_signature": "08-trees-and-ensembles-derivation-signature",
+      "solution_anchor": "sol:08-trees-and-ensembles-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:trees-and-ensembles-synthesis",
+      "anchor": "exr:08-trees-and-ensembles-synthesis",
       "difficulty": "medium",
-      "originality_signature": "trees-and-ensembles-synthesis-original",
-      "solution_anchor": "sol:trees-and-ensembles-synthesis"
+      "originality_signature": "08-trees-and-ensembles-synthesis-signature",
+      "solution_anchor": "sol:08-trees-and-ensembles-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:08-trees-and-ensembles-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "08-trees-and-ensembles-error-diagnosis-signature",
+      "solution_anchor": "sol:08-trees-and-ensembles-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:trees-and-ensembles-concept",
-      "exercise_anchor": "exr:trees-and-ensembles-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:08-trees-and-ensembles-routine",
+      "exercise_anchor": "exr:08-trees-and-ensembles-routine",
+      "solution": "For trees and ensembles, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:trees-and-ensembles-synthesis",
-      "exercise_anchor": "exr:trees-and-ensembles-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:08-trees-and-ensembles-conceptual",
+      "exercise_anchor": "exr:08-trees-and-ensembles-conceptual",
+      "solution": "For trees and ensembles, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:08-trees-and-ensembles-derivation",
+      "exercise_anchor": "exr:08-trees-and-ensembles-derivation",
+      "solution": "For trees and ensembles, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:08-trees-and-ensembles-synthesis",
+      "exercise_anchor": "exr:08-trees-and-ensembles-synthesis",
+      "solution": "For trees and ensembles, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:08-trees-and-ensembles-error-diagnosis",
+      "exercise_anchor": "exr:08-trees-and-ensembles-error-diagnosis",
+      "solution": "For trees and ensembles, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

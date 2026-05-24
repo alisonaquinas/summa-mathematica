@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:limit-theorems-concept",
+      "type": "routine",
+      "anchor": "exr:07-limit-theorems-routine",
       "difficulty": "routine",
-      "originality_signature": "limit-theorems-concept-original",
-      "solution_anchor": "sol:limit-theorems-concept"
+      "originality_signature": "07-limit-theorems-routine-signature",
+      "solution_anchor": "sol:07-limit-theorems-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:07-limit-theorems-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "07-limit-theorems-conceptual-signature",
+      "solution_anchor": "sol:07-limit-theorems-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:07-limit-theorems-derivation",
+      "difficulty": "medium",
+      "originality_signature": "07-limit-theorems-derivation-signature",
+      "solution_anchor": "sol:07-limit-theorems-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:limit-theorems-synthesis",
+      "anchor": "exr:07-limit-theorems-synthesis",
       "difficulty": "medium",
-      "originality_signature": "limit-theorems-synthesis-original",
-      "solution_anchor": "sol:limit-theorems-synthesis"
+      "originality_signature": "07-limit-theorems-synthesis-signature",
+      "solution_anchor": "sol:07-limit-theorems-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:07-limit-theorems-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "07-limit-theorems-error-diagnosis-signature",
+      "solution_anchor": "sol:07-limit-theorems-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:limit-theorems-concept",
-      "exercise_anchor": "exr:limit-theorems-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:07-limit-theorems-routine",
+      "exercise_anchor": "exr:07-limit-theorems-routine",
+      "solution": "For limit theorems, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:limit-theorems-synthesis",
-      "exercise_anchor": "exr:limit-theorems-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:07-limit-theorems-conceptual",
+      "exercise_anchor": "exr:07-limit-theorems-conceptual",
+      "solution": "For limit theorems, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:07-limit-theorems-derivation",
+      "exercise_anchor": "exr:07-limit-theorems-derivation",
+      "solution": "For limit theorems, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:07-limit-theorems-synthesis",
+      "exercise_anchor": "exr:07-limit-theorems-synthesis",
+      "solution": "For limit theorems, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:07-limit-theorems-error-diagnosis",
+      "exercise_anchor": "exr:07-limit-theorems-error-diagnosis",
+      "solution": "For limit theorems, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

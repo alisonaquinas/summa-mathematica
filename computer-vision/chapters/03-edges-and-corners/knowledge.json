@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:computer-vision-edges-and-corners",
-      "term": "Edges And Corners"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:computer-vision-edges-and-corners-test",
-      "term": "Edges And Corners Test"
+      "deps": [
+        "def:computer-vision-edges-and-corners"
+      ]
     }
   ],
   "exports": [

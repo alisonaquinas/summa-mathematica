@@ -1,13 +1,25 @@
-# Outline
+# Computer Vision Synthesis
 
-## Anchors
+## Aim
 
-- `def:computer-vision-computer-vision-synthesis`
-- `thm:computer-vision-computer-vision-synthesis-test`
+Replace the generic scaffold with a topic-specific chapter on computer vision synthesis.
 
-## Sections
+## Sequence
 
-1. Question and objections.
-2. Definition.
-3. Test theorem.
-4. Replies and exercises.
+- End-to-end vision pipelines
+- task decomposition
+- tradeoffs among image formation
+- filtering
+- geometry
+- recognition
+- detection
+- tracking
+- worked routine example
+- diagnostic example
+- practice with verification
+
+## Transfer Checks
+
+- The learner can name the object and hypotheses.
+- The learner can perform a representative construction.
+- The learner can reject a near-miss by citing the failed condition.

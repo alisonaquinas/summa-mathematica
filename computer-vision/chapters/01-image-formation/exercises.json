@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:image-formation-concept",
+      "type": "routine",
+      "anchor": "exr:01-image-formation-routine",
       "difficulty": "routine",
-      "originality_signature": "image-formation-concept-original",
-      "solution_anchor": "sol:image-formation-concept"
+      "originality_signature": "01-image-formation-routine-signature",
+      "solution_anchor": "sol:01-image-formation-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:01-image-formation-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "01-image-formation-conceptual-signature",
+      "solution_anchor": "sol:01-image-formation-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:01-image-formation-derivation",
+      "difficulty": "medium",
+      "originality_signature": "01-image-formation-derivation-signature",
+      "solution_anchor": "sol:01-image-formation-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:image-formation-synthesis",
+      "anchor": "exr:01-image-formation-synthesis",
       "difficulty": "medium",
-      "originality_signature": "image-formation-synthesis-original",
-      "solution_anchor": "sol:image-formation-synthesis"
+      "originality_signature": "01-image-formation-synthesis-signature",
+      "solution_anchor": "sol:01-image-formation-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:01-image-formation-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "01-image-formation-error-diagnosis-signature",
+      "solution_anchor": "sol:01-image-formation-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:image-formation-concept",
-      "exercise_anchor": "exr:image-formation-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:01-image-formation-routine",
+      "exercise_anchor": "exr:01-image-formation-routine",
+      "solution": "For image formation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:image-formation-synthesis",
-      "exercise_anchor": "exr:image-formation-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:01-image-formation-conceptual",
+      "exercise_anchor": "exr:01-image-formation-conceptual",
+      "solution": "For image formation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:01-image-formation-derivation",
+      "exercise_anchor": "exr:01-image-formation-derivation",
+      "solution": "For image formation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:01-image-formation-synthesis",
+      "exercise_anchor": "exr:01-image-formation-synthesis",
+      "solution": "For image formation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:01-image-formation-error-diagnosis",
+      "exercise_anchor": "exr:01-image-formation-error-diagnosis",
+      "solution": "For image formation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:sample-spaces-concept",
+      "type": "routine",
+      "anchor": "exr:01-sample-spaces-routine",
       "difficulty": "routine",
-      "originality_signature": "sample-spaces-concept-original",
-      "solution_anchor": "sol:sample-spaces-concept"
+      "originality_signature": "01-sample-spaces-routine-signature",
+      "solution_anchor": "sol:01-sample-spaces-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:01-sample-spaces-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "01-sample-spaces-conceptual-signature",
+      "solution_anchor": "sol:01-sample-spaces-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:01-sample-spaces-derivation",
+      "difficulty": "medium",
+      "originality_signature": "01-sample-spaces-derivation-signature",
+      "solution_anchor": "sol:01-sample-spaces-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:sample-spaces-synthesis",
+      "anchor": "exr:01-sample-spaces-synthesis",
       "difficulty": "medium",
-      "originality_signature": "sample-spaces-synthesis-original",
-      "solution_anchor": "sol:sample-spaces-synthesis"
+      "originality_signature": "01-sample-spaces-synthesis-signature",
+      "solution_anchor": "sol:01-sample-spaces-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:01-sample-spaces-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "01-sample-spaces-error-diagnosis-signature",
+      "solution_anchor": "sol:01-sample-spaces-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:sample-spaces-concept",
-      "exercise_anchor": "exr:sample-spaces-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:01-sample-spaces-routine",
+      "exercise_anchor": "exr:01-sample-spaces-routine",
+      "solution": "For sample spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:sample-spaces-synthesis",
-      "exercise_anchor": "exr:sample-spaces-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:01-sample-spaces-conceptual",
+      "exercise_anchor": "exr:01-sample-spaces-conceptual",
+      "solution": "For sample spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:01-sample-spaces-derivation",
+      "exercise_anchor": "exr:01-sample-spaces-derivation",
+      "solution": "For sample spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:01-sample-spaces-synthesis",
+      "exercise_anchor": "exr:01-sample-spaces-synthesis",
+      "solution": "For sample spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:01-sample-spaces-error-diagnosis",
+      "exercise_anchor": "exr:01-sample-spaces-error-diagnosis",
+      "solution": "For sample spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

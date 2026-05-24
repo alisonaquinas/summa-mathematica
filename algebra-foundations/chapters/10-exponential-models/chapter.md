@@ -2,7 +2,7 @@
 title: Exponential Models
 status: tested
 sources:
-  - algebra-foundations-repo-derived section 10
+  - algebra-foundations-repo-derived ch.10
 kg_deps:
   def:exponential-function:
     - def:algebra-foundations-exponential-models

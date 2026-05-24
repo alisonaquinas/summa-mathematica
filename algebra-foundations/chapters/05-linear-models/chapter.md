@@ -2,7 +2,7 @@
 title: Linear Models
 status: tested
 sources:
-  - algebra-foundations-repo-derived section 5
+  - algebra-foundations-repo-derived ch.5
 kg_deps:
   def:algebra-foundations-linear-models:
     - def:algebra-foundations-function

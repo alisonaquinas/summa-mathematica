@@ -2,7 +2,7 @@
 title: Polynomials
 status: tested
 sources:
-  - algebra-foundations-repo-derived section 7
+  - algebra-foundations-repo-derived ch.7
 kg_deps:
   def:polynomial-standard-form:
     - def:algebra-foundations-polynomials

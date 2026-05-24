@@ -2,7 +2,7 @@
 title: Algebraic Synthesis
 status: tested
 sources:
-  - algebra-foundations-repo-derived section 14
+  - algebra-foundations-repo-derived ch.14
 kg_deps:
   def:algebra-foundations-algebraic-synthesis:
     - def:algebraic-expression-foundation

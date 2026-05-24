@@ -2,7 +2,7 @@
 title: Rational Expressions
 status: tested
 sources:
-  - algebra-foundations-repo-derived section 8
+  - algebra-foundations-repo-derived ch.8
 kg_deps:
   def:rational-expression-domain:
     - def:algebra-foundations-rational-expressions

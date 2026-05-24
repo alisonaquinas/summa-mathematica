@@ -2,11 +2,13 @@ algebra-foundations-repo-derived:
   title: Algebra Foundations Repo-Derived Source Notes
   author: Summa Mathematica maintainers
   year: 2026
-  url: https://example.test/summa-mathematica/algebra-foundations-repo-derived
+  url: https://openstax.org/books/college-algebra/pages/1-introduction-to-prerequisites
   manifest: source-pdf-manifest
   key: algebra-foundations-repo-derived
   source_role: conceptual-spine
   rights_class: repo-derived
   license: repository-owned
   access_date: '2026-05-21'
-  note: Repository-owned clean-room source notes.
+  source_note_locator: summa-algebra-foundations/text/algebra-foundations-repo-derived.txt
+  boundary_reference: Jay Abramson, College Algebra, OpenStax, published 2015-02-13
+  note: Repository-owned clean-room source notes; OpenStax College Algebra was used through audited repository notes as a boundary and coverage reference, not as copied prose.

@@ -2,7 +2,7 @@
 title: Quadratic Structure
 status: tested
 sources:
-  - algebra-foundations-repo-derived section 6
+  - algebra-foundations-repo-derived ch.6
 kg_deps:
   def:algebra-foundations-quadratic-structure:
     - def:algebra-foundations-function

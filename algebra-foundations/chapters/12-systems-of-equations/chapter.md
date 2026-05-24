@@ -2,7 +2,7 @@
 title: Systems Of Equations
 status: tested
 sources:
-  - algebra-foundations-repo-derived section 12
+  - algebra-foundations-repo-derived ch.12
 kg_deps:
   def:system-of-equations:
     - def:algebra-foundations-systems-of-equations

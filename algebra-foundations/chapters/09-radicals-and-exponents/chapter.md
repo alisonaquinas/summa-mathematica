@@ -2,7 +2,7 @@
 title: Radicals And Exponents
 status: tested
 sources:
-  - algebra-foundations-repo-derived section 9
+  - algebra-foundations-repo-derived ch.9
 kg_deps:
   def:exponent-law-domain:
     - def:algebra-foundations-radicals-and-exponents

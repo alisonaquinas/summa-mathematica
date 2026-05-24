@@ -2,7 +2,7 @@
 title: Sequences And Series
 status: tested
 sources:
-  - algebra-foundations-repo-derived section 13
+  - algebra-foundations-repo-derived ch.13
 kg_deps:
   def:sequence:
     - def:algebra-foundations-sequences-and-series

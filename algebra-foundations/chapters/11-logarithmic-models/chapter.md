@@ -2,7 +2,7 @@
 title: Logarithmic Models
 status: tested
 sources:
-  - algebra-foundations-repo-derived section 11
+  - algebra-foundations-repo-derived ch.11
 kg_deps:
   def:logarithm-as-inverse:
     - def:algebra-foundations-logarithmic-models

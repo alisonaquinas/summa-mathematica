@@ -2,7 +2,7 @@
 title: Functions And Graphs
 status: tested
 sources:
-  - algebra-foundations-repo-derived section 4
+  - algebra-foundations-repo-derived ch.4
 kg_deps:
   def:algebra-foundations-functions-and-graphs:
     - def:algebra-foundations-function

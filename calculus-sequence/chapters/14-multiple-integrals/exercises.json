@@ -2,29 +2,101 @@
   "exercises": [
     {
       "type": "concept-check",
-      "anchor": "exr:multiple-integrals-concept",
+      "anchor": "exr:fubini-tonelli-intuition",
       "difficulty": "routine",
-      "originality_signature": "multiple-integrals-concept-original",
-      "solution_anchor": "sol:multiple-integrals-concept"
+      "originality_signature": "calculus-ch14-fubini-tonelli-intuition",
+      "solution_anchor": "sol:fubini-tonelli-intuition"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:multiple-integrals-synthesis",
+      "type": "calculation",
+      "anchor": "exr:multiple-integral-rectangle",
+      "difficulty": "routine",
+      "originality_signature": "calculus-ch14-rectangle-integral",
+      "solution_anchor": "sol:multiple-integral-rectangle"
+    },
+    {
+      "type": "region-setup",
+      "anchor": "exr:multiple-integral-order-change",
       "difficulty": "medium",
-      "originality_signature": "multiple-integrals-synthesis-original",
-      "solution_anchor": "sol:multiple-integrals-synthesis"
+      "originality_signature": "calculus-ch14-order-change-region",
+      "solution_anchor": "sol:multiple-integral-order-change"
+    },
+    {
+      "type": "coordinate-change",
+      "anchor": "exr:polar-coordinate-jacobian",
+      "difficulty": "medium",
+      "originality_signature": "calculus-ch14-polar-jacobian",
+      "solution_anchor": "sol:polar-coordinate-jacobian"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:linear-change-jacobian",
+      "difficulty": "challenge",
+      "originality_signature": "calculus-ch14-linear-change-jacobian",
+      "solution_anchor": "sol:linear-change-jacobian"
+    },
+    {
+      "type": "triple-integral",
+      "anchor": "exr:cylindrical-spherical-selection",
+      "difficulty": "challenge",
+      "originality_signature": "calculus-ch14-coordinate-solid-selection",
+      "solution_anchor": "sol:cylindrical-spherical-selection"
+    },
+    {
+      "type": "application-modeling",
+      "anchor": "exr:mass-center-model",
+      "difficulty": "medium",
+      "originality_signature": "calculus-ch14-mass-center-model",
+      "solution_anchor": "sol:mass-center-model"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:missing-jacobian-error",
+      "difficulty": "medium",
+      "originality_signature": "calculus-ch14-missing-jacobian-error",
+      "solution_anchor": "sol:missing-jacobian-error"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:multiple-integrals-concept",
-      "exercise_anchor": "exr:multiple-integrals-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:fubini-tonelli-intuition",
+      "exercise_anchor": "exr:fubini-tonelli-intuition",
+      "solution": "For continuous functions on the chapter's bounded regions, Fubini permits iterated evaluation; for nonnegative integrands, the Tonelli intuition is that changing order does not depend on cancellation."
     },
     {
-      "anchor": "sol:multiple-integrals-synthesis",
-      "exercise_anchor": "exr:multiple-integrals-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:multiple-integral-rectangle",
+      "exercise_anchor": "exr:multiple-integral-rectangle",
+      "solution": "Use constant bounds for the rectangular region, integrate the inner variable first, and check that the answer has integrand units times area."
+    },
+    {
+      "anchor": "sol:multiple-integral-order-change",
+      "exercise_anchor": "exr:multiple-integral-order-change",
+      "solution": "Translate the original bounds into inequalities for the region, solve those inequalities for the new inner variable, and verify with a boundary point and an interior point."
+    },
+    {
+      "anchor": "sol:polar-coordinate-jacobian",
+      "exercise_anchor": "exr:polar-coordinate-jacobian",
+      "solution": "Use x=r cos(theta), y=r sin(theta), rewrite circular boundaries in r and theta, and include dA=r dr dtheta."
+    },
+    {
+      "anchor": "sol:linear-change-jacobian",
+      "exercise_anchor": "exr:linear-change-jacobian",
+      "solution": "Compute the determinant of the matrix of partial derivatives of x and y with respect to the new variables, take its absolute value, and multiply the transformed integrand by that area factor."
+    },
+    {
+      "anchor": "sol:cylindrical-spherical-selection",
+      "exercise_anchor": "exr:cylindrical-spherical-selection",
+      "solution": "Choose cylindrical coordinates for vertical-axis circular symmetry and spherical coordinates when distance from the origin or cones through the origin control the region; then attach r or rho^2 sin(phi) as the volume factor."
+    },
+    {
+      "anchor": "sol:mass-center-model",
+      "exercise_anchor": "exr:mass-center-model",
+      "solution": "Compute mass by integrating density over the region; compute a center coordinate by integrating coordinate times density and dividing by total mass."
+    },
+    {
+      "anchor": "sol:missing-jacobian-error",
+      "exercise_anchor": "exr:missing-jacobian-error",
+      "solution": "The setup is incomplete if it changes coordinates but keeps dA or dV unchanged; insert the appropriate absolute Jacobian factor before evaluating."
     }
   ]
 }

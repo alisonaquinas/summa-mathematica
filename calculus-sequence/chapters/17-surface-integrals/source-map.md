@@ -1,4 +1,10 @@
 # Source Map
 
-- Clean-room source: `calculus-sequence-repo-derived`.
-- Raw external prose was not used for drafting.
+- Clean-room source: `calculus-sequence-repo-derived` §17.
+- Boundary source: OpenStax Calculus Volume 3 sections on surface integrals,
+  parametrized surfaces, surface area, and flux were checked for coverage scope
+  only.
+- Load-bearing topics: parametric surfaces, parameter regions, tangent
+  vectors, cross-product area factors, graph surface factors, scalar surface
+  integrals, flux, normals, and orientation.
+- Rights status: repository-owned synthesis; no restricted prose copied.

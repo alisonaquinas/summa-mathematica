@@ -1,12 +1,16 @@
 # Aquinas Style Scorecard
 
-score: 16/20
+score: 18/20
 
-- question form: present
-- objections: two learner objections are included
-- contrary section: present
-- main answer: definition and test answer the question
-- replies: replies address both objections
-- logical flow: object, operation, verification
-- voice: impersonal and restrained
-- term control: core terms are stable
+- question form: explicit opening question about accumulation across a
+  surface.
+- objections: formula, normal-choice, and parametrization objections are
+  addressed.
+- contrary: concise principle connecting surface geometry to double
+  integration.
+- main answer: definitions precede theorem and examples.
+- replies: replies match all objections.
+- logical flow: parametric surfaces precede scalar integrals and flux.
+- voice: impersonal mathematical exposition.
+- term control: parameter region, area factor, flux, normal, and orientation
+  are distinguished.

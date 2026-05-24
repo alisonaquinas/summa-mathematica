@@ -1,30 +1,78 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:vector-fields-concept",
+      "type": "field-sketch",
+      "anchor": "exr:vector-field-sketch",
       "difficulty": "routine",
-      "originality_signature": "vector-fields-concept-original",
-      "solution_anchor": "sol:vector-fields-concept"
+      "originality_signature": "calculus-ch15-vector-field-sketch",
+      "solution_anchor": "sol:vector-field-sketch"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:vector-fields-synthesis",
+      "type": "conservative-field",
+      "anchor": "exr:conservative-potential-test",
       "difficulty": "medium",
-      "originality_signature": "vector-fields-synthesis-original",
-      "solution_anchor": "sol:vector-fields-synthesis"
+      "originality_signature": "calculus-ch15-conservative-potential-test",
+      "solution_anchor": "sol:conservative-potential-test"
+    },
+    {
+      "type": "divergence-curl",
+      "anchor": "exr:divergence-curl-interpret",
+      "difficulty": "medium",
+      "originality_signature": "calculus-ch15-divergence-curl-interpret",
+      "solution_anchor": "sol:divergence-curl-interpret"
+    },
+    {
+      "type": "flow-equation",
+      "anchor": "exr:flow-equation-interpret",
+      "difficulty": "medium",
+      "originality_signature": "calculus-ch15-flow-equation-interpret",
+      "solution_anchor": "sol:flow-equation-interpret"
+    },
+    {
+      "type": "modeling",
+      "anchor": "exr:field-model-drain",
+      "difficulty": "challenge",
+      "originality_signature": "calculus-ch15-field-model-drain",
+      "solution_anchor": "sol:field-model-drain"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:conservative-region-error",
+      "difficulty": "medium",
+      "originality_signature": "calculus-ch15-conservative-region-error",
+      "solution_anchor": "sol:conservative-region-error"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:vector-fields-concept",
-      "exercise_anchor": "exr:vector-fields-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:vector-field-sketch",
+      "exercise_anchor": "exr:vector-field-sketch",
+      "solution": "For `F(x,y)=<y,-x>`, sample points on the axes. At `(1,0)` the vector is `<0,-1>`, at `(0,1)` it is `<1,0>`, at `(-1,0)` it is `<0,1>`, and at `(0,-1)` it is `<-1,0>`. The arrows rotate clockwise around the origin."
     },
     {
-      "anchor": "sol:vector-fields-synthesis",
-      "exercise_anchor": "exr:vector-fields-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:conservative-potential-test",
+      "exercise_anchor": "exr:conservative-potential-test",
+      "solution": "For `F(x,y)=<3x^2y,x^3+2y>`, `P_y=3x^2` and `Q_x=3x^2`, so the field is conservative on the plane. Integrating `f_x=3x^2y` gives `f=x^3y+g(y)`. Matching `f_y=x^3+g'(y)` to `x^3+2y` gives `g(y)=y^2+C`, so one potential is `f=x^3y+y^2`."
+    },
+    {
+      "anchor": "sol:divergence-curl-interpret",
+      "exercise_anchor": "exr:divergence-curl-interpret",
+      "solution": "For `F(x,y)=<x-y,x+y>`, divergence is `partial_x(x-y)+partial_y(x+y)=2`, so the field has positive local source behavior. Plane curl is `partial_x(x+y)-partial_y(x-y)=1-(-1)=2`, so it also has positive local rotation."
+    },
+    {
+      "anchor": "sol:flow-equation-interpret",
+      "exercise_anchor": "exr:flow-equation-interpret",
+      "solution": "For `F(x,y)=<1,y>`, a flow line satisfies `x'=1` and `y'=y`. The horizontal coordinate increases at constant speed, while the vertical coordinate grows or decays exponentially depending on its initial value."
+    },
+    {
+      "anchor": "sol:field-model-drain",
+      "exercise_anchor": "exr:field-model-drain",
+      "solution": "One model is `F(x,y)=<2,0>-k<x,y>` with `k>0`. The vector `<2,0>` models rightward drift, while `-k<x,y>` points toward the origin and models draining. Its divergence is `-2k`, confirming sink behavior."
+    },
+    {
+      "anchor": "sol:conservative-region-error",
+      "exercise_anchor": "exr:conservative-region-error",
+      "solution": "The equality `P_y=Q_x` is not by itself a global conclusion on arbitrary regions. A standard plane test also requires a suitable region such as a simply connected region with continuous partial derivatives."
     }
   ]
 }

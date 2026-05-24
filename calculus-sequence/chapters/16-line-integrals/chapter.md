@@ -3,9 +3,26 @@ title: Line Integrals
 status: tested
 sources:
   - calculus-sequence-repo-derived §16
-kg_deps: []
+kg_deps:
+  def:calculus-sequence-line-integrals:
+    - def:calculus-sequence-line-integral-scalar
+    - def:calculus-sequence-line-integral-vector
+  def:calculus-sequence-line-integral-scalar:
+    - def:calculus-sequence-parametric-curve
+  def:calculus-sequence-line-integral-vector:
+    - def:calculus-sequence-vector-field
+  def:calculus-sequence-conservative-field:
+    - def:calculus-sequence-line-integral-vector
+  thm:calculus-sequence-fundamental-theorem-line-integrals:
+    - def:calculus-sequence-conservative-field
+  thm:calculus-sequence-line-integrals-test:
+    - def:calculus-sequence-line-integrals
 exports:
   - def:calculus-sequence-line-integrals
+  - def:calculus-sequence-line-integral-scalar
+  - def:calculus-sequence-line-integral-vector
+  - def:calculus-sequence-conservative-field
+  - thm:calculus-sequence-fundamental-theorem-line-integrals
   - thm:calculus-sequence-line-integrals-test
 ---
 
@@ -13,101 +30,142 @@ exports:
 
 ## Question
 
-How should a learner use line integrals in Calculus: Single and Multivariable without relying on
-memorized patterns?
-
-## Learning Targets
-
-- Identify the mathematical object controlled by line integrals.
-- State the operation or method that is allowed in this chapter.
-- Check a proposed answer against the original condition, not against memory.
-- Explain one common failure mode and how to avoid it.
-
-## Prerequisites
-
-This chapter assumes the earlier book prerequisites and the preceding chapters
-in this volume. The immediate dependency is conceptual: the learner must know
-what counts as a valid object before applying a method to it.
+How does an integral accumulate a quantity along a curve?
 
 ## Objections
 
-One objection says that line integrals is mainly a list of techniques, so a
-definition-first treatment slows the learner down. Another objection says that
-worked examples are enough because the student can imitate the visible steps.
+One objection says that a line integral is just an ordinary integral with a
+parameter substituted. Another says that orientation is a notational detail.
+Another says that conservative-field tests are shortcuts rather than structural
+claims about path independence.
 
 ## On The Contrary
 
-A procedure is reliable only when the object, allowed move, and verification
-test are all visible.
+A line integral is determined by the curve, the quantity being accumulated,
+and whether direction matters.
 
 ## Main Answer
 
-> [!def] Line Integrals Anchor {#def:calculus-sequence-line-integrals}
-> Calculus: Single and Multivariable studies functions whose local change, accumulated change, or spatial variation is being measured. This chapter places line integrals
-> inside that setting and identifies what can be changed, compared, estimated,
-> or proved without changing the claim being made.
+> [!def] Scalar line integral {#def:calculus-sequence-line-integral-scalar}
+> A scalar line integral accumulates a scalar function along a curve, weighting
+> the function by arclength.
 
-The useful habit is to separate four pieces.
+> [!def] Line integrals {#def:calculus-sequence-line-integrals}
+> Line integrals accumulate scalar quantities or vector-field tangential
+> components along parametrized curves.
 
-| Piece | What to ask in this chapter |
-|-------|-----------------------------|
-| Object | Which object in the chapter is actually under discussion? |
-| Allowed move | How may we pass between limits, derivatives, integrals, series, and geometric interpretations? |
-| Invariant | What stays true while the representation changes? |
-| Test | How do we check units, hypotheses, endpoint behavior, and agreement with a simple model? |
+If a smooth curve is parametrized by `r(t)` for `a <= t <= b`, then
 
-For line integrals, the learner should first name the object and then choose the
-method. This order matters because the same visible symbol can have different
-roles in different contexts: it may be data, a variable, a function, a map, a
-space, a graph, an operator, or a statement. The method is justified only after
-that role is fixed.
+`int_C f ds = int_a^b f(r(t)) |r'(t)| dt`.
 
-### Working Method
+The factor `|r'(t)|` converts parameter change into distance along the curve.
+This is why a scalar line integral does not change when the same curve is
+traversed by another increasing parametrization. It measures weighted length,
+mass of a wire, or cost along a path.
 
-1. Restate the task in the vocabulary of Calculus: Single and Multivariable.
-2. Identify the object and the condition it must satisfy.
-3. Apply the chapter method: pass between limits, derivatives, integrals, series, and geometric interpretations.
-4. Record the invariant or hypothesis that makes the move legitimate.
-5. Check the result: check units, hypotheses, endpoint behavior, and agreement with a simple model.
+> [!def] Vector line integral {#def:calculus-sequence-line-integral-vector}
+> A vector line integral accumulates the tangential component of a vector field
+> along an oriented curve.
 
-> [!example] Original worked check {#ex:line-integrals-check}
-> **Problem.** Use line integrals in a small constructed case.
-> **Setup.** For f(t) = t^2 + 3t, the derivative 2t + 3 predicts the instantaneous rate at time t.
-> **Steps.**
-> 1. Name the object.
-> 2. State the allowed move.
-> 3. Carry out the move without dropping hypotheses.
-> 4. Check the result against the original condition.
-> **Answer.** The response is acceptable only when the object, move, invariant,
-> and check are all explicit.
-> **Check.** The verification uses the chapter condition rather than copied
-> wording from a source.
+For a vector field `F` and an oriented parametrized curve `r(t)`,
 
-> [!thm] Line Integrals Test {#thm:calculus-sequence-line-integrals-test}
-> A solution using line integrals is complete when it states the object, names
-> the allowed move, preserves the relevant invariant, and verifies the result
-> by the chapter test.
+`int_C F dot dr = int_a^b F(r(t)) dot r'(t) dt`.
+
+Here orientation matters. Reversing the path changes `r'(t)` to the opposite
+direction and changes the sign of the integral. In physical language this
+integral computes work: only the component of the force in the direction of
+motion contributes.
+
+> [!def] Conservative field {#def:calculus-sequence-conservative-field}
+> A vector field is conservative on a region when it is the gradient of a
+> potential function on that region.
+
+If `F = grad phi`, then the vector line integral of `F` depends only on the
+endpoints of the curve. This is path independence. The condition is stronger
+than a single equality of mixed partials at a point; the field and region must
+support a potential on the whole domain being used.
+
+### Choosing The Integral
+
+| Task | Integral | Parameter factor | Orientation |
+|------|----------|------------------|-------------|
+| Weighted length or wire mass | `int_C f ds` | `|r'(t)|` | no sign change under reversal |
+| Work by a field | `int_C F dot dr` | `r'(t)` | sign changes under reversal |
+| Circulation along a closed curve | `oint_C F dot dr` | tangent direction | orientation controls sign |
+| Endpoint potential change | `int_C grad phi dot dr` | tangent direction | equals `phi(end)-phi(start)` |
+
+> [!thm] Fundamental theorem for line integrals {#thm:calculus-sequence-fundamental-theorem-line-integrals}
+> If `F = grad phi` on a region containing a smooth oriented curve from `A` to
+> `B`, then `int_C F dot dr = phi(B)-phi(A)`.
 > [!proof]
-> Naming the object fixes the type of claim. Naming the move gives the rule
-> being used. Preserving the invariant prevents a disguised change of problem.
-> The final check shows that the proposed answer satisfies the original
-> condition and not merely a similar-looking exercise.
+> Write the curve as `r(t)`, with `r(a)=A` and `r(b)=B`. Since
+> `F(r(t)) = grad phi(r(t))`, the chain rule gives
+> `grad phi(r(t)) dot r'(t) = d/dt phi(r(t))`. Therefore the line integral is
+> `int_a^b d/dt phi(r(t)) dt = phi(r(b))-phi(r(a))`.
+
+> [!thm] Line integrals test {#thm:calculus-sequence-line-integrals-test}
+> A line-integral setup is complete when it states the curve, parametrization,
+> scalar or vector integrand, differential, interval, and orientation when
+> orientation affects the answer.
+> [!proof]
+> These data determine the object being integrated, the geometric factor, and
+> the sign convention. Omitting one of them changes the problem or leaves the
+> integral ambiguous.
+
+> [!example] Work along a curve {#ex:line-integral-work}
+> **Problem.** Let `F(x,y)=<y,x>` and let `C` be `r(t)=<t,t^2>` for
+> `0 <= t <= 1`. Compute `int_C F dot dr`.
+>
+> **Setup.** Use the vector line integral because a vector field is being
+> paired with an oriented path.
+>
+> **Steps.**
+>
+> 1. `r'(t)=<1,2t>`.
+> 2. `F(r(t))=<t^2,t>`.
+> 3. `F(r(t)) dot r'(t)=t^2+2t^2=3t^2`.
+> 4. `int_0^1 3t^2 dt = 1`.
+>
+> **Answer.** The work along the oriented curve is `1`.
+>
+> **Check.** The answer used `r'(t)`, not `|r'(t)|`, because work is oriented.
+
+> [!example] Weighted length {#ex:line-integral-scalar}
+> **Problem.** Let `f(x,y)=x+y` on the line segment `r(t)=<t,2t>`,
+> `0 <= t <= 1`. Compute `int_C f ds`.
+>
+> **Setup.** This is a scalar line integral, so include the speed.
+>
+> **Steps.**
+>
+> 1. `f(r(t))=3t`.
+> 2. `r'(t)=<1,2>`, so `|r'(t)|=sqrt(5)`.
+> 3. `int_0^1 3t sqrt(5) dt = 3sqrt(5)/2`.
+>
+> **Answer.** The weighted length is `3sqrt(5)/2`.
+>
+> **Check.** Reversing the parametrization would not change this scalar line
+> integral.
+
+## Working Method
+
+1. Decide whether the input is a scalar function or vector field.
+2. Parametrize the curve and record the parameter interval.
+3. For `ds`, multiply by speed `|r'(t)|`; for `dr`, dot with `r'(t)`.
+4. Track orientation when the integral is vector-valued work or circulation.
+5. Check whether a conservative-field theorem can replace path calculation.
 
 ## Common Failure Mode
 
-The most common failure here is using a rule before verifying that the required continuity or differentiability condition holds. The repair is to write the
-object and the test before doing any calculation, proof step, or algorithmic
-transformation.
-
-## Practice Directions
-
-- Give one routine example where the chapter method applies directly.
-- Give one near-miss where a hypothesis fails.
-- Explain why the verification test detects the failure.
-- Create a new exercise by changing the object while keeping the same method.
+The common error is using the scalar formula for a work integral or the work
+formula for weighted length. The repair is to write `ds` or `dr` before
+substitution. That symbol tells whether speed loses direction or tangent
+velocity keeps it.
 
 ## Replies
 
-To the first objection: procedures are included, but they are organized by the
-object and invariant they act on. To the second: examples help after the
-definition is stable; without the definition, imitation has no reliable target.
+To the first objection: parametrization is only the computational interface;
+the curve and accumulated quantity define the integral. To the second:
+orientation changes vector line integrals and cannot be treated as decoration.
+To the third: conservative-field results are endpoint theorems, not merely
+shortcuts for avoiding integration.

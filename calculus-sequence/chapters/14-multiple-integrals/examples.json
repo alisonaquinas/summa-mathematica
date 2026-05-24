@@ -1,14 +1,52 @@
 [
   {
-    "id": "ex:multiple-integrals-check",
-    "problem": "Check a constructed multiple-integrals response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:multiple-integral-triangle",
+    "problem": "Compute `iint_R (x+2y) dA`, where `R` is the triangle\n`0 <= x <= 1`, `0 <= y <= 1-x`.",
+    "setup": "Use vertical slices: for each fixed `x`, `y` runs from `0` to\n`1-x`.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Write the iterated integral as `int_0^1 int_0^{1-x} (x+2y) dy dx`.",
+      "The inner integral is `x(1-x)+(1-x)^2`.",
+      "Simplify the inner result to `1-x`.",
+      "Integrate `int_0^1 (1-x) dx = 1/2`."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The accumulated value is `1/2`.",
+    "check": "The integrand is positive on the region, so a positive answer\nwith the same scale as the triangular area is reasonable."
+  },
+  {
+    "id": "ex:order-change-region",
+    "problem": "Rewrite `int_0^1 int_{x^2}^1 f(x,y) dy dx` with `dx` first.",
+    "setup": "The original bounds say `0 <= x <= 1` and `x^2 <= y <= 1`.",
+    "steps": [
+      "The lowest possible `y` is `0`; the highest is `1`.",
+      "For a fixed `y` between `0` and `1`, the condition `x^2 <= y` gives `0 <= x <= sqrt(y)`.",
+      "Write the reversed order as `int_0^1 int_0^{sqrt(y)} f(x,y) dx dy`."
+    ],
+    "answer": "The equivalent setup is\n`int_0^1 int_0^{sqrt(y)} f(x,y) dx dy`.",
+    "check": "A test point such as `(1/2,1/4)` lies on the boundary in both\ndescriptions, and `(1/2,1/2)` lies inside both."
+  },
+  {
+    "id": "ex:polar-quarter-annulus",
+    "problem": "Integrate `x^2+y^2` over the quarter annulus\n`1 <= x^2+y^2 <= 4` in the first quadrant.",
+    "setup": "In polar coordinates, `x^2+y^2=r^2`, the region is\n`1 <= r <= 2`, `0 <= theta <= pi/2`, and `dA=r dr dtheta`.",
+    "steps": [
+      "Rewrite the integral as `int_0^{pi/2} int_1^2 r^2 r dr dtheta`.",
+      "Integrate in `r`: `int_1^2 r^3 dr = (16-1)/4 = 15/4`.",
+      "Multiply by the angular width `pi/2`."
+    ],
+    "answer": "The value is `15 pi / 8`.",
+    "check": "The extra factor `r` appears because area sectors widen as\ndistance from the origin increases."
+  },
+  {
+    "id": "ex:spherical-ball-volume",
+    "problem": "Use spherical coordinates to compute the volume of a ball of\nradius `a`.",
+    "setup": "Use `0 <= rho <= a`, `0 <= phi <= pi`, `0 <= theta <= 2pi`, and\n`dV=rho^2 sin(phi) d rho d phi dtheta`.",
+    "steps": [
+      "Write `int_0^{2pi} int_0^pi int_0^a rho^2 sin(phi) d rho d phi dtheta`.",
+      "The `rho` integral gives `a^3/3`.",
+      "The `phi` integral gives `2`.",
+      "The `theta` integral gives `2pi`."
+    ],
+    "answer": "The volume is `4 pi a^3 / 3`.",
+    "check": "The result matches the known scaling law for a ball: volume is\nproportional to the cube of the radius."
   }
 ]

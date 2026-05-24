@@ -1,12 +1,15 @@
 # Aquinas Style Scorecard
 
-score: 16/20
+score: 18/20
 
-- question form: present
-- objections: two learner objections are included
-- contrary section: present
-- main answer: definition and test answer the question
-- replies: replies address both objections
-- logical flow: object, operation, verification
-- voice: impersonal and restrained
-- term control: core terms are stable
+- question form: explicit opening question about selecting object, operation,
+  and verification.
+- objections: review-only, formula-list, and single/multivariable separation
+  objections are addressed.
+- contrary: concise principle about local and accumulated change.
+- main answer: synthesis map precedes test and examples.
+- replies: replies match all objections.
+- logical flow: object classification precedes method choice and verification.
+- voice: impersonal mathematical exposition.
+- term control: object, operation, hypotheses, coordinates, orientation, and
+  units are distinguished.

@@ -2,18 +2,33 @@
   "chapter": "18-calculus-synthesis",
   "definitions": [
     {
+      "id": "def:calculus-sequence-calculus-synthesis-map",
+      "deps": [
+        "def:calculus-sequence-derivative-at-a-point",
+        "def:calculus-sequence-definite-integral",
+        "def:calculus-sequence-gradient",
+        "def:calculus-sequence-line-integral-vector",
+        "def:calculus-sequence-flux-integral"
+      ]
+    },
+    {
       "id": "def:calculus-sequence-calculus-synthesis",
-      "term": "Calculus Synthesis"
+      "deps": [
+        "def:calculus-sequence-calculus-synthesis-map"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:calculus-sequence-calculus-synthesis-test",
-      "term": "Calculus Synthesis Test"
+      "deps": [
+        "def:calculus-sequence-calculus-synthesis-map"
+      ]
     }
   ],
   "exports": [
     "def:calculus-sequence-calculus-synthesis",
+    "def:calculus-sequence-calculus-synthesis-map",
     "thm:calculus-sequence-calculus-synthesis-test"
   ]
 }

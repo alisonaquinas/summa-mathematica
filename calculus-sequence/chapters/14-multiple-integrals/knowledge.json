@@ -3,17 +3,58 @@
   "definitions": [
     {
       "id": "def:calculus-sequence-multiple-integrals",
-      "term": "Multiple Integrals"
+      "deps": []
+    },
+    {
+      "id": "def:calculus-sequence-iterated-integral",
+      "deps": [
+        "def:calculus-sequence-multiple-integrals"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-region-setup",
+      "deps": [
+        "def:calculus-sequence-multiple-integrals"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-jacobian-factor",
+      "deps": [
+        "def:calculus-sequence-region-setup"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-coordinate-multiple-integrals",
+      "deps": [
+        "def:calculus-sequence-jacobian-factor"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-multiple-integral-application",
+      "deps": [
+        "def:calculus-sequence-multiple-integrals"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:calculus-sequence-multiple-integrals-test",
-      "term": "Multiple Integrals Test"
+      "deps": [
+        "def:calculus-sequence-iterated-integral",
+        "def:calculus-sequence-region-setup",
+        "def:calculus-sequence-jacobian-factor",
+        "def:calculus-sequence-coordinate-multiple-integrals",
+        "def:calculus-sequence-multiple-integral-application"
+      ]
     }
   ],
   "exports": [
     "def:calculus-sequence-multiple-integrals",
+    "def:calculus-sequence-iterated-integral",
+    "def:calculus-sequence-region-setup",
+    "def:calculus-sequence-jacobian-factor",
+    "def:calculus-sequence-coordinate-multiple-integrals",
+    "def:calculus-sequence-multiple-integral-application",
     "thm:calculus-sequence-multiple-integrals-test"
   ]
 }

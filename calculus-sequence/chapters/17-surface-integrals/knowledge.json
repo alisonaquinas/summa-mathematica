@@ -2,18 +2,52 @@
   "chapter": "17-surface-integrals",
   "definitions": [
     {
+      "id": "def:calculus-sequence-parametric-surface",
+      "deps": [
+        "def:calculus-sequence-vectors-in-space"
+      ]
+    },
+    {
       "id": "def:calculus-sequence-surface-integrals",
-      "term": "Surface Integrals"
+      "deps": [
+        "def:calculus-sequence-surface-integral-scalar",
+        "def:calculus-sequence-flux-integral"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-surface-integral-scalar",
+      "deps": [
+        "def:calculus-sequence-parametric-surface"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-flux-integral",
+      "deps": [
+        "def:calculus-sequence-vector-field"
+      ]
     }
   ],
   "theorems": [
     {
+      "id": "thm:calculus-sequence-surface-integral-test",
+      "deps": [
+        "def:calculus-sequence-surface-integral-scalar",
+        "def:calculus-sequence-flux-integral"
+      ]
+    },
+    {
       "id": "thm:calculus-sequence-surface-integrals-test",
-      "term": "Surface Integrals Test"
+      "deps": [
+        "def:calculus-sequence-surface-integrals"
+      ]
     }
   ],
   "exports": [
     "def:calculus-sequence-surface-integrals",
+    "def:calculus-sequence-parametric-surface",
+    "def:calculus-sequence-surface-integral-scalar",
+    "def:calculus-sequence-flux-integral",
+    "thm:calculus-sequence-surface-integral-test",
     "thm:calculus-sequence-surface-integrals-test"
   ]
 }

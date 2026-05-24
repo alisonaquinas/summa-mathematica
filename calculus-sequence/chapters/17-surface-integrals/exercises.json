@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:surface-integrals-concept",
+      "type": "classification",
+      "anchor": "exr:surface-integral-scalar-or-flux",
       "difficulty": "routine",
-      "originality_signature": "surface-integrals-concept-original",
-      "solution_anchor": "sol:surface-integrals-concept"
+      "originality_signature": "calculus-ch17-scalar-flux-choice",
+      "solution_anchor": "sol:surface-integral-scalar-or-flux"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:surface-integrals-synthesis",
+      "type": "calculation",
+      "anchor": "exr:graph-surface-area",
+      "difficulty": "routine",
+      "originality_signature": "calculus-ch17-graph-area",
+      "solution_anchor": "sol:graph-surface-area"
+    },
+    {
+      "type": "calculation",
+      "anchor": "exr:parametric-surface-factor",
       "difficulty": "medium",
-      "originality_signature": "surface-integrals-synthesis-original",
-      "solution_anchor": "sol:surface-integrals-synthesis"
+      "originality_signature": "calculus-ch17-parametric-factor",
+      "solution_anchor": "sol:parametric-surface-factor"
+    },
+    {
+      "type": "calculation",
+      "anchor": "exr:flux-orientation",
+      "difficulty": "medium",
+      "originality_signature": "calculus-ch17-flux-orientation",
+      "solution_anchor": "sol:flux-orientation"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:surface-factor-error",
+      "difficulty": "medium",
+      "originality_signature": "calculus-ch17-surface-factor-error",
+      "solution_anchor": "sol:surface-factor-error"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:surface-integrals-concept",
-      "exercise_anchor": "exr:surface-integrals-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:surface-integral-scalar-or-flux",
+      "exercise_anchor": "exr:surface-integral-scalar-or-flux",
+      "solution": "Use a scalar surface integral for density, mass, or area; use a flux integral for a vector field crossing an oriented surface."
     },
     {
-      "anchor": "sol:surface-integrals-synthesis",
-      "exercise_anchor": "exr:surface-integrals-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:graph-surface-area",
+      "exercise_anchor": "exr:graph-surface-area",
+      "solution": "For `z=g(x,y)`, integrate `sqrt(1+g_x^2+g_y^2)` over the projection region."
+    },
+    {
+      "anchor": "sol:parametric-surface-factor",
+      "exercise_anchor": "exr:parametric-surface-factor",
+      "solution": "Compute `r_u` and `r_v`; the scalar surface factor is `|r_u x r_v|`."
+    },
+    {
+      "anchor": "sol:flux-orientation",
+      "exercise_anchor": "exr:flux-orientation",
+      "solution": "Use the oriented normal specified by the problem; reversing the normal reverses the flux sign."
+    },
+    {
+      "anchor": "sol:surface-factor-error",
+      "exercise_anchor": "exr:surface-factor-error",
+      "solution": "The projection area is not generally the surface area; insert the graph or cross-product factor before integrating."
     }
   ]
 }

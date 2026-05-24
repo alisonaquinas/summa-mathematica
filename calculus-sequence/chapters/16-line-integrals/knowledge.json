@@ -2,18 +2,51 @@
   "chapter": "16-line-integrals",
   "definitions": [
     {
+      "id": "def:calculus-sequence-line-integral-scalar",
+      "deps": [
+        "def:calculus-sequence-parametric-curve"
+      ]
+    },
+    {
       "id": "def:calculus-sequence-line-integrals",
-      "term": "Line Integrals"
+      "deps": [
+        "def:calculus-sequence-line-integral-scalar",
+        "def:calculus-sequence-line-integral-vector"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-line-integral-vector",
+      "deps": [
+        "def:calculus-sequence-vector-field"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-conservative-field",
+      "deps": [
+        "def:calculus-sequence-line-integral-vector"
+      ]
     }
   ],
   "theorems": [
     {
+      "id": "thm:calculus-sequence-fundamental-theorem-line-integrals",
+      "deps": [
+        "def:calculus-sequence-conservative-field"
+      ]
+    },
+    {
       "id": "thm:calculus-sequence-line-integrals-test",
-      "term": "Line Integrals Test"
+      "deps": [
+        "def:calculus-sequence-line-integrals"
+      ]
     }
   ],
   "exports": [
     "def:calculus-sequence-line-integrals",
+    "def:calculus-sequence-line-integral-scalar",
+    "def:calculus-sequence-line-integral-vector",
+    "def:calculus-sequence-conservative-field",
+    "thm:calculus-sequence-fundamental-theorem-line-integrals",
     "thm:calculus-sequence-line-integrals-test"
   ]
 }

@@ -3,9 +3,27 @@ title: Surface Integrals
 status: tested
 sources:
   - calculus-sequence-repo-derived §17
-kg_deps: []
+kg_deps:
+  def:calculus-sequence-surface-integrals:
+    - def:calculus-sequence-surface-integral-scalar
+    - def:calculus-sequence-flux-integral
+  def:calculus-sequence-parametric-surface:
+    - def:calculus-sequence-vectors-in-space
+  def:calculus-sequence-surface-integral-scalar:
+    - def:calculus-sequence-parametric-surface
+  def:calculus-sequence-flux-integral:
+    - def:calculus-sequence-vector-field
+  thm:calculus-sequence-surface-integral-test:
+    - def:calculus-sequence-surface-integral-scalar
+    - def:calculus-sequence-flux-integral
+  thm:calculus-sequence-surface-integrals-test:
+    - def:calculus-sequence-surface-integrals
 exports:
   - def:calculus-sequence-surface-integrals
+  - def:calculus-sequence-parametric-surface
+  - def:calculus-sequence-surface-integral-scalar
+  - def:calculus-sequence-flux-integral
+  - thm:calculus-sequence-surface-integral-test
   - thm:calculus-sequence-surface-integrals-test
 ---
 
@@ -13,101 +31,137 @@ exports:
 
 ## Question
 
-How should a learner use surface integrals in Calculus: Single and Multivariable without relying on
-memorized patterns?
-
-## Learning Targets
-
-- Identify the mathematical object controlled by surface integrals.
-- State the operation or method that is allowed in this chapter.
-- Check a proposed answer against the original condition, not against memory.
-- Explain one common failure mode and how to avoid it.
-
-## Prerequisites
-
-This chapter assumes the earlier book prerequisites and the preceding chapters
-in this volume. The immediate dependency is conceptual: the learner must know
-what counts as a valid object before applying a method to it.
+How does one accumulate scalar density or vector flow across a surface?
 
 ## Objections
 
-One objection says that surface integrals is mainly a list of techniques, so a
-definition-first treatment slows the learner down. Another objection says that
-worked examples are enough because the student can imitate the visible steps.
+One objection says that surface integrals are just double integrals with a
+longer formula. Another says that normals are arbitrary, so flux has no stable
+meaning. Another says that parametrizing a surface is mechanical and separate
+from the calculus idea.
 
 ## On The Contrary
 
-A procedure is reliable only when the object, allowed move, and verification
-test are all visible.
+A surface integral is a double integral after the surface geometry supplies the
+correct area or oriented-area factor.
 
 ## Main Answer
 
-> [!def] Surface Integrals Anchor {#def:calculus-sequence-surface-integrals}
-> Calculus: Single and Multivariable studies functions whose local change, accumulated change, or spatial variation is being measured. This chapter places surface integrals
-> inside that setting and identifies what can be changed, compared, estimated,
-> or proved without changing the claim being made.
+> [!def] Parametric surface {#def:calculus-sequence-parametric-surface}
+> A parametric surface is a vector-valued map `r(u,v)` whose parameter region
+> in the `uv`-plane traces a surface in space.
 
-The useful habit is to separate four pieces.
+> [!def] Surface integrals {#def:calculus-sequence-surface-integrals}
+> Surface integrals accumulate scalar density over a surface or vector-field
+> flux through an oriented surface.
 
-| Piece | What to ask in this chapter |
-|-------|-----------------------------|
-| Object | Which object in the chapter is actually under discussion? |
-| Allowed move | How may we pass between limits, derivatives, integrals, series, and geometric interpretations? |
-| Invariant | What stays true while the representation changes? |
-| Test | How do we check units, hypotheses, endpoint behavior, and agreement with a simple model? |
+The tangent vectors `r_u` and `r_v` describe how the surface moves in two
+parameter directions. Their cross product `r_u x r_v` is perpendicular to the
+surface. Its length gives an area-scaling factor, while its direction gives an
+orientation.
 
-For surface integrals, the learner should first name the object and then choose the
-method. This order matters because the same visible symbol can have different
-roles in different contexts: it may be data, a variable, a function, a map, a
-space, a graph, an operator, or a statement. The method is justified only after
-that role is fixed.
+> [!def] Scalar surface integral {#def:calculus-sequence-surface-integral-scalar}
+> A scalar surface integral accumulates a scalar density over a surface.
 
-### Working Method
+For a parametrized surface `S` with `r(u,v)` over a region `D`,
 
-1. Restate the task in the vocabulary of Calculus: Single and Multivariable.
-2. Identify the object and the condition it must satisfy.
-3. Apply the chapter method: pass between limits, derivatives, integrals, series, and geometric interpretations.
-4. Record the invariant or hypothesis that makes the move legitimate.
-5. Check the result: check units, hypotheses, endpoint behavior, and agreement with a simple model.
+`int_S f dS = int_int_D f(r(u,v)) |r_u x r_v| dA`.
 
-> [!example] Original worked check {#ex:surface-integrals-check}
-> **Problem.** Use surface integrals in a small constructed case.
-> **Setup.** For f(t) = t^2 + 3t, the derivative 2t + 3 predicts the instantaneous rate at time t.
-> **Steps.**
-> 1. Name the object.
-> 2. State the allowed move.
-> 3. Carry out the move without dropping hypotheses.
-> 4. Check the result against the original condition.
-> **Answer.** The response is acceptable only when the object, move, invariant,
-> and check are all explicit.
-> **Check.** The verification uses the chapter condition rather than copied
-> wording from a source.
+This is the surface analogue of `int_C f ds`: the geometric factor converts
+parameter area into actual surface area.
 
-> [!thm] Surface Integrals Test {#thm:calculus-sequence-surface-integrals-test}
-> A solution using surface integrals is complete when it states the object, names
-> the allowed move, preserves the relevant invariant, and verifies the result
-> by the chapter test.
+> [!def] Flux integral {#def:calculus-sequence-flux-integral}
+> A flux integral accumulates the normal component of a vector field through
+> an oriented surface.
+
+For an oriented parametrized surface,
+
+`int_S F dot n dS = int_int_D F(r(u,v)) dot (r_u x r_v) dA`.
+
+Changing the orientation changes the sign of the flux. This sign is not a
+defect: it records whether the field crosses in the chosen normal direction or
+against it.
+
+### Choosing The Surface Integral
+
+| Task | Integral | Geometry factor | Orientation |
+|------|----------|-----------------|-------------|
+| Surface area | `int_S 1 dS` | `|r_u x r_v|` | no sign |
+| Surface mass | `int_S rho dS` | `|r_u x r_v|` | no sign |
+| Flux of a field | `int_S F dot n dS` | `r_u x r_v` | sign matters |
+| Graph surface `z=g(x,y)` | `int_int_D f(x,y,g) sqrt(1+g_x^2+g_y^2) dA` | graph area factor | no sign unless flux |
+
+> [!thm] Surface integral test {#thm:calculus-sequence-surface-integral-test}
+> A surface-integral setup is complete when it states the surface, parameter
+> region, area or oriented-area factor, integrand, and orientation convention
+> when flux is involved.
 > [!proof]
-> Naming the object fixes the type of claim. Naming the move gives the rule
-> being used. Preserving the invariant prevents a disguised change of problem.
-> The final check shows that the proposed answer satisfies the original
-> condition and not merely a similar-looking exercise.
+> The parameter region gives the bounds of integration. The surface map gives
+> the geometric conversion from parameter area to surface area. The integrand
+> states what is accumulated. For flux, the chosen normal fixes the sign.
+> Omitting any one of these data changes the mathematical problem.
+
+> [!thm] Surface integrals test {#thm:calculus-sequence-surface-integrals-test}
+> A surface-integral solution is complete when it states the surface,
+> parameter region, area or oriented normal factor, integrand, and orientation
+> convention for flux.
+> [!proof]
+> The surface and parameter region determine bounds. The area or normal factor
+> converts parameter area into surface geometry. The integrand and orientation
+> determine what is accumulated and with which sign.
+
+> [!example] Scalar surface integral on a graph {#ex:surface-integral-graph}
+> **Problem.** Find the surface area of the graph `z=x+2y` over
+> `0 <= x <= 1`, `0 <= y <= 2`.
+>
+> **Setup.** Use `f=1` and the graph area factor.
+>
+> **Steps.**
+>
+> 1. `g_x=1` and `g_y=2`.
+> 2. The area factor is `sqrt(1+1^2+2^2)=sqrt(6)`.
+> 3. The parameter region has area `2`.
+> 4. `int_int_D sqrt(6) dA = 2sqrt(6)`.
+>
+> **Answer.** The surface area is `2sqrt(6)`.
+>
+> **Check.** A tilted plane has area larger than its projection by a constant
+> factor, and `sqrt(6)>1`.
+
+> [!example] Flux through a square {#ex:flux-square}
+> **Problem.** Let `S` be the square `0 <= x <= 1`, `0 <= y <= 1`, `z=0`,
+> oriented upward. Compute the flux of `F(x,y,z)=<x,y,3>` through `S`.
+>
+> **Setup.** The upward normal is `<0,0,1>`.
+>
+> **Steps.**
+>
+> 1. `F dot n = 3`.
+> 2. `dS=dA` on the horizontal square.
+> 3. `int_0^1 int_0^1 3 dy dx = 3`.
+>
+> **Answer.** The upward flux is `3`.
+>
+> **Check.** Reversing the orientation would give `-3`.
+
+## Working Method
+
+1. Describe the surface as a graph, level surface, or parametrized surface.
+2. Identify the parameter region.
+3. Compute the surface-area factor or oriented normal vector.
+4. Use absolute length for scalar accumulation and oriented normal for flux.
+5. Check dimensions, bounds, and orientation sign.
 
 ## Common Failure Mode
 
-The most common failure here is using a rule before verifying that the required continuity or differentiability condition holds. The repair is to write the
-object and the test before doing any calculation, proof step, or algorithmic
-transformation.
-
-## Practice Directions
-
-- Give one routine example where the chapter method applies directly.
-- Give one near-miss where a hypothesis fails.
-- Explain why the verification test detects the failure.
-- Create a new exercise by changing the object while keeping the same method.
+The common failure is forgetting the surface factor and integrating over the
+projection as if it were the surface itself. The repair is to compute the
+geometric factor before writing the final double integral.
 
 ## Replies
 
-To the first objection: procedures are included, but they are organized by the
-object and invariant they act on. To the second: examples help after the
-definition is stable; without the definition, imitation has no reliable target.
+To the first objection: a double integral appears only after the surface
+geometry has been translated into the integrand. To the second: a chosen
+normal fixes flux sign, and changing it deliberately changes the answer. To
+the third: parametrization is the mechanism that exposes tangent directions,
+area scaling, and orientation.

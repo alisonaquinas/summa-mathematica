@@ -3,9 +3,20 @@ title: Calculus Synthesis
 status: tested
 sources:
   - calculus-sequence-repo-derived §18
-kg_deps: []
+kg_deps:
+  def:calculus-sequence-calculus-synthesis:
+    - def:calculus-sequence-calculus-synthesis-map
+  def:calculus-sequence-calculus-synthesis-map:
+    - def:calculus-sequence-derivative-at-a-point
+    - def:calculus-sequence-definite-integral
+    - def:calculus-sequence-gradient
+    - def:calculus-sequence-line-integral-vector
+    - def:calculus-sequence-flux-integral
+  thm:calculus-sequence-calculus-synthesis-test:
+    - def:calculus-sequence-calculus-synthesis-map
 exports:
   - def:calculus-sequence-calculus-synthesis
+  - def:calculus-sequence-calculus-synthesis-map
   - thm:calculus-sequence-calculus-synthesis-test
 ---
 
@@ -13,101 +24,143 @@ exports:
 
 ## Question
 
-How should a learner use calculus synthesis in Calculus: Single and Multivariable without relying on
-memorized patterns?
-
-## Learning Targets
-
-- Identify the mathematical object controlled by calculus synthesis.
-- State the operation or method that is allowed in this chapter.
-- Check a proposed answer against the original condition, not against memory.
-- Explain one common failure mode and how to avoid it.
-
-## Prerequisites
-
-This chapter assumes the earlier book prerequisites and the preceding chapters
-in this volume. The immediate dependency is conceptual: the learner must know
-what counts as a valid object before applying a method to it.
+How does a learner decide which calculus object, operation, and verification
+test belong to a new problem?
 
 ## Objections
 
-One objection says that calculus synthesis is mainly a list of techniques, so a
-definition-first treatment slows the learner down. Another objection says that
-worked examples are enough because the student can imitate the visible steps.
+One objection says that synthesis is only review, so it adds no new
+mathematics. Another says that a formula list is enough because calculus
+problems announce their topic. Another says that single-variable and
+multivariable techniques are too different to organize under one framework.
 
 ## On The Contrary
 
-A procedure is reliable only when the object, allowed move, and verification
-test are all visible.
+Calculus is the study of controlled local change and accumulated change; the
+problem type is determined by the object being measured.
 
 ## Main Answer
 
-> [!def] Calculus Synthesis Anchor {#def:calculus-sequence-calculus-synthesis}
-> Calculus: Single and Multivariable studies functions whose local change, accumulated change, or spatial variation is being measured. This chapter places calculus synthesis
-> inside that setting and identifies what can be changed, compared, estimated,
-> or proved without changing the claim being made.
+> [!def] Calculus synthesis map {#def:calculus-sequence-calculus-synthesis-map}
+> A calculus synthesis map is a decision procedure that identifies the object,
+> the kind of change or accumulation, the hypotheses, and the check before
+> choosing a computational method.
 
-The useful habit is to separate four pieces.
+> [!def] Calculus synthesis {#def:calculus-sequence-calculus-synthesis}
+> Calculus synthesis is the practice of routing a problem by object,
+> operation, hypotheses, representation, and verification rather than by
+> memorized topic label.
 
-| Piece | What to ask in this chapter |
-|-------|-----------------------------|
-| Object | Which object in the chapter is actually under discussion? |
-| Allowed move | How may we pass between limits, derivatives, integrals, series, and geometric interpretations? |
-| Invariant | What stays true while the representation changes? |
-| Test | How do we check units, hypotheses, endpoint behavior, and agreement with a simple model? |
+The whole sequence can be read as one pattern:
 
-For calculus synthesis, the learner should first name the object and then choose the
-method. This order matters because the same visible symbol can have different
-roles in different contexts: it may be data, a variable, a function, a map, a
-space, a graph, an operator, or a statement. The method is justified only after
-that role is fixed.
+| Object | Local question | Accumulation question | Usual check |
+|--------|----------------|-----------------------|-------------|
+| Function of one variable | derivative, linearization | definite integral | units, endpoints, monotonicity |
+| Infinite process | sequence or series behavior | power-series representation | convergence test and interval |
+| Parametric or polar curve | velocity, tangent, curvature idea | arclength or area | parameter interval and orientation |
+| Function of several variables | gradient, tangent plane, extrema | multiple integral | region, bounds, and variables |
+| Vector field | divergence, curl, potential | work, circulation, flux | orientation and hypotheses |
 
-### Working Method
+The method follows the object. A scalar field on a region calls for an
+ordinary, double, or triple integral. A scalar field on a curve calls for a
+line integral with `ds`. A vector field along a curve calls for `F dot dr`. A
+vector field through a surface calls for flux. A local approximation calls for
+a derivative, gradient, tangent line, or tangent plane.
 
-1. Restate the task in the vocabulary of Calculus: Single and Multivariable.
-2. Identify the object and the condition it must satisfy.
-3. Apply the chapter method: pass between limits, derivatives, integrals, series, and geometric interpretations.
-4. Record the invariant or hypothesis that makes the move legitimate.
-5. Check the result: check units, hypotheses, endpoint behavior, and agreement with a simple model.
+### Choosing A Method
 
-> [!example] Original worked check {#ex:calculus-synthesis-check}
-> **Problem.** Use calculus synthesis in a small constructed case.
-> **Setup.** For f(t) = t^2 + 3t, the derivative 2t + 3 predicts the instantaneous rate at time t.
-> **Steps.**
-> 1. Name the object.
-> 2. State the allowed move.
-> 3. Carry out the move without dropping hypotheses.
-> 4. Check the result against the original condition.
-> **Answer.** The response is acceptable only when the object, move, invariant,
-> and check are all explicit.
-> **Check.** The verification uses the chapter condition rather than copied
-> wording from a source.
+1. Name the object: scalar function, vector field, curve, surface, sequence,
+   series, region, or constraint.
+2. State the operation: local change, total accumulation, approximation,
+   optimization, or limiting behavior.
+3. Record hypotheses: continuity, differentiability, convergence, region
+   type, domain, orientation, or constraint qualification.
+4. Choose coordinates only after the object and region are clear.
+5. Verify by units, boundary behavior, sign, orientation, and a simple model.
 
-> [!thm] Calculus Synthesis Test {#thm:calculus-sequence-calculus-synthesis-test}
-> A solution using calculus synthesis is complete when it states the object, names
-> the allowed move, preserves the relevant invariant, and verifies the result
-> by the chapter test.
+Coordinates are tools, not the main idea. Rectangular, polar, cylindrical, and
+spherical coordinates are different descriptions of a region or object. A good
+solution explains why the chosen coordinates simplify the geometry without
+changing the problem.
+
+### Single And Multivariable Bridge
+
+Single-variable calculus already contains the synthesis principle. A
+derivative is local change; an integral is accumulated change; the fundamental
+theorem connects them. Multivariable calculus repeats the same idea with more
+geometric objects. Gradients measure local scalar change, multiple integrals
+accumulate over regions, line integrals accumulate along curves, and surface
+integrals accumulate across surfaces.
+
+> [!thm] Calculus synthesis test {#thm:calculus-sequence-calculus-synthesis-test}
+> A calculus solution is replacement-ready when it identifies the mathematical
+> object, states the operation, records the needed hypotheses, carries out the
+> computation in suitable coordinates, and checks the result against the
+> original model.
 > [!proof]
-> Naming the object fixes the type of claim. Naming the move gives the rule
-> being used. Preserving the invariant prevents a disguised change of problem.
-> The final check shows that the proposed answer satisfies the original
-> condition and not merely a similar-looking exercise.
+> The object determines what kind of expression can answer the question. The
+> operation determines which calculus tool is legitimate. The hypotheses make
+> the tool applicable. Coordinates and computation produce a candidate answer.
+> The final check prevents a correct-looking calculation from answering a
+> different problem.
+
+> [!example] Choosing between three integrals {#ex:synthesis-integral-choice}
+> **Problem.** A density `rho(x,y,z)` is given in a solid ball, on a wire
+> curve, and on a thin surface. Which integrals model total mass?
+>
+> **Setup.** Total mass is scalar accumulation, but the supporting object
+> changes.
+>
+> **Steps.**
+>
+> 1. In the solid ball use a triple integral `int_int_int_E rho dV`.
+> 2. On the wire use a scalar line integral `int_C rho ds`.
+> 3. On the surface use a scalar surface integral `int_S rho dS`.
+>
+> **Answer.** The same density idea uses different geometric factors because
+> the support has different dimension.
+>
+> **Check.** None of the three models uses orientation, because mass is scalar.
+
+> [!example] Local versus accumulated change {#ex:synthesis-local-global}
+> **Problem.** For temperature `T(x,y,z)`, decide whether to use `grad T`,
+> `int_C T ds`, or `int_S grad T dot n dS`.
+>
+> **Setup.** Match each expression to the question it answers.
+>
+> **Steps.**
+>
+> 1. Use `grad T` for direction and rate of steepest local temperature
+>    increase.
+> 2. Use `int_C T ds` for accumulated temperature-weighted length along a
+>    path.
+> 3. Use `int_S grad T dot n dS` for net outward heat-flow tendency through a
+>    surface in the gradient model.
+>
+> **Answer.** The right tool depends on whether the problem asks for local
+> change, curve accumulation, or surface flux.
+>
+> **Check.** The units differ in the three answers, so they cannot be
+> interchangeable formulas.
 
 ## Common Failure Mode
 
-The most common failure here is using a rule before verifying that the required continuity or differentiability condition holds. The repair is to write the
-object and the test before doing any calculation, proof step, or algorithmic
-transformation.
+The common failure is choosing a formula from a remembered topic label instead
+of from the object. The repair is to write one sentence before calculation:
+`This is a [object] question asking for [operation] under [hypotheses].`
 
 ## Practice Directions
 
-- Give one routine example where the chapter method applies directly.
-- Give one near-miss where a hypothesis fails.
-- Explain why the verification test detects the failure.
-- Create a new exercise by changing the object while keeping the same method.
+- For each problem, classify the object before naming a formula.
+- State whether orientation affects the answer.
+- Include one units check or limiting-case check.
+- Rework one problem in a different coordinate system and explain what stayed
+  invariant.
 
 ## Replies
 
-To the first objection: procedures are included, but they are organized by the
-object and invariant they act on. To the second: examples help after the
-definition is stable; without the definition, imitation has no reliable target.
+To the first objection: synthesis adds the decision procedure that connects
+the chapters. To the second: formulas answer only after the object and
+hypotheses are fixed. To the third: single-variable and multivariable calculus
+share the local-change and accumulated-change structure, but apply it to
+different geometric objects.

@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:calculus-synthesis-concept",
+      "type": "classification",
+      "anchor": "exr:synthesis-object-operation",
       "difficulty": "routine",
-      "originality_signature": "calculus-synthesis-concept-original",
-      "solution_anchor": "sol:calculus-synthesis-concept"
+      "originality_signature": "calculus-ch18-object-operation",
+      "solution_anchor": "sol:synthesis-object-operation"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:calculus-synthesis-synthesis",
+      "type": "method-selection",
+      "anchor": "exr:synthesis-coordinate-choice",
       "difficulty": "medium",
-      "originality_signature": "calculus-synthesis-synthesis-original",
-      "solution_anchor": "sol:calculus-synthesis-synthesis"
+      "originality_signature": "calculus-ch18-coordinate-choice",
+      "solution_anchor": "sol:synthesis-coordinate-choice"
+    },
+    {
+      "type": "method-selection",
+      "anchor": "exr:synthesis-vector-field-choice",
+      "difficulty": "medium",
+      "originality_signature": "calculus-ch18-vector-field-choice",
+      "solution_anchor": "sol:synthesis-vector-field-choice"
+    },
+    {
+      "type": "verification",
+      "anchor": "exr:synthesis-units-check",
+      "difficulty": "medium",
+      "originality_signature": "calculus-ch18-units-check",
+      "solution_anchor": "sol:synthesis-units-check"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:synthesis-formula-label-error",
+      "difficulty": "challenge",
+      "originality_signature": "calculus-ch18-formula-label-error",
+      "solution_anchor": "sol:synthesis-formula-label-error"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:calculus-synthesis-concept",
-      "exercise_anchor": "exr:calculus-synthesis-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:synthesis-object-operation",
+      "exercise_anchor": "exr:synthesis-object-operation",
+      "solution": "First name the object, then name whether the problem asks for local change, accumulation, approximation, optimization, or limiting behavior."
     },
     {
-      "anchor": "sol:calculus-synthesis-synthesis",
-      "exercise_anchor": "exr:calculus-synthesis-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:synthesis-coordinate-choice",
+      "exercise_anchor": "exr:synthesis-coordinate-choice",
+      "solution": "Choose coordinates that match the region or symmetry after the object and bounds are clear; coordinates should simplify the model without changing it."
+    },
+    {
+      "anchor": "sol:synthesis-vector-field-choice",
+      "exercise_anchor": "exr:synthesis-vector-field-choice",
+      "solution": "Use potential methods for conservative work, divergence for source behavior, curl for rotation behavior, line integrals for work/circulation, and flux integrals for crossing a surface."
+    },
+    {
+      "anchor": "sol:synthesis-units-check",
+      "exercise_anchor": "exr:synthesis-units-check",
+      "solution": "Track the units contributed by derivative, length, area, volume, or orientation; mismatched units often reveal the wrong calculus object."
+    },
+    {
+      "anchor": "sol:synthesis-formula-label-error",
+      "exercise_anchor": "exr:synthesis-formula-label-error",
+      "solution": "A topic label is not enough. Rewrite the prompt as an object-operation-hypotheses sentence before selecting a formula."
     }
   ]
 }

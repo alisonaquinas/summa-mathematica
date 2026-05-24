@@ -1,14 +1,42 @@
 [
   {
-    "id": "ex:vector-fields-check",
-    "problem": "Check a constructed vector-fields response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:radial-field-flow",
+    "problem": "Interpret `F(x,y)=<x,y>` as a vector field.",
+    "setup": "Read the field first as a point-to-vector function, then compute\ndivergence and curl.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "At `(x,y)`, the arrow points directly away from the origin.",
+      "The magnitude is `sqrt(x^2+y^2)`, so arrows grow farther from the origin.",
+      "`div F = partial_x x + partial_y y = 2`.",
+      "The plane curl is `Q_x-P_y = partial_x y - partial_y x = 0`."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The field is an outward radial flow with a uniform positive\nsource measurement and no local rotation.",
+    "check": "Direction, magnitude, divergence, and curl all agree with the\noutward-source interpretation."
+  },
+  {
+    "id": "ex:conservative-potential",
+    "problem": "Decide whether `F(x,y)=<2xy,x^2+3y^2>` is conservative on the\nplane, and find a potential if it is.",
+    "setup": "Compare cross partials, then integrate one component.",
+    "steps": [
+      "Here `P=2xy` and `Q=x^2+3y^2`.",
+      "`P_y=2x` and `Q_x=2x`, so the plane test passes on the whole plane.",
+      "Integrate `f_x=2xy` with respect to `x`: `f=x^2y+g(y)`.",
+      "Then `f_y=x^2+g'(y)` must equal `x^2+3y^2`, so `g'(y)=3y^2`.",
+      "Thus `g(y)=y^3+C`."
+    ],
+    "answer": "A potential is `f(x,y)=x^2y+y^3`.",
+    "check": "`grad f=<2xy,x^2+3y^2>`, matching the field."
+  },
+  {
+    "id": "ex:wind-field-model",
+    "problem": "A simple wind model near a flat sensor is\n`W(x,y)=<4-y,1+x>`. Interpret the constant, shear, and rotation features.",
+    "setup": "Separate base motion from position-dependent change.",
+    "steps": [
+      "The constant part `<4,1>` gives a steady northeast drift.",
+      "The term `<-y,x>` turns arrows counterclockwise around the origin.",
+      "`div W = partial_x(4-y)+partial_y(1+x)=0`.",
+      "Plane curl is `partial_x(1+x)-partial_y(4-y)=1-(-1)=2`."
+    ],
+    "answer": "The model has no local source or sink, but it has positive local\nrotation superimposed on steady drift.",
+    "check": "The divergence and curl support the physical interpretation."
   }
 ]

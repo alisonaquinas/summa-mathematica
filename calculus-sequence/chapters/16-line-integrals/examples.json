@@ -1,14 +1,27 @@
 [
   {
-    "id": "ex:line-integrals-check",
-    "problem": "Check a constructed line-integrals response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:line-integral-work",
+    "problem": "Let `F(x,y)=<y,x>` and let `C` be `r(t)=<t,t^2>` for\n`0 <= t <= 1`. Compute `int_C F dot dr`.",
+    "setup": "Use the vector line integral because a vector field is being\npaired with an oriented path.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "`r'(t)=<1,2t>`.",
+      "`F(r(t))=<t^2,t>`.",
+      "`F(r(t)) dot r'(t)=t^2+2t^2=3t^2`.",
+      "`int_0^1 3t^2 dt = 1`."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The work along the oriented curve is `1`.",
+    "check": "The answer used `r'(t)`, not `|r'(t)|`, because work is oriented."
+  },
+  {
+    "id": "ex:line-integral-scalar",
+    "problem": "Let `f(x,y)=x+y` on the line segment `r(t)=<t,2t>`,\n`0 <= t <= 1`. Compute `int_C f ds`.",
+    "setup": "This is a scalar line integral, so include the speed.",
+    "steps": [
+      "`f(r(t))=3t`.",
+      "`r'(t)=<1,2>`, so `|r'(t)|=sqrt(5)`.",
+      "`int_0^1 3t sqrt(5) dt = 3sqrt(5)/2`."
+    ],
+    "answer": "The weighted length is `3sqrt(5)/2`.",
+    "check": "Reversing the parametrization would not change this scalar line\nintegral."
   }
 ]

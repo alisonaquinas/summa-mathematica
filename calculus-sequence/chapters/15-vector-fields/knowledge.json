@@ -2,18 +2,69 @@
   "chapter": "15-vector-fields",
   "definitions": [
     {
+      "id": "def:calculus-sequence-vector-field",
+      "deps": [
+        "def:calculus-sequence-parametric-curve",
+        "def:calculus-sequence-gradient"
+      ]
+    },
+    {
       "id": "def:calculus-sequence-vector-fields",
-      "term": "Vector Fields"
+      "deps": [
+        "def:calculus-sequence-vector-field"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-flow-line",
+      "deps": [
+        "def:calculus-sequence-vector-field"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-gradient-field",
+      "deps": [
+        "def:calculus-sequence-gradient",
+        "def:calculus-sequence-vector-field"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-conservative-field",
+      "deps": [
+        "def:calculus-sequence-gradient-field"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-divergence",
+      "deps": [
+        "def:calculus-sequence-vector-field"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-curl",
+      "deps": [
+        "def:calculus-sequence-vector-field"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:calculus-sequence-vector-fields-test",
-      "term": "Vector Fields Test"
+      "deps": [
+        "def:calculus-sequence-flow-line",
+        "def:calculus-sequence-conservative-field",
+        "def:calculus-sequence-divergence",
+        "def:calculus-sequence-curl"
+      ]
     }
   ],
   "exports": [
     "def:calculus-sequence-vector-fields",
+    "def:calculus-sequence-vector-field",
+    "def:calculus-sequence-flow-line",
+    "def:calculus-sequence-gradient-field",
+    "def:calculus-sequence-conservative-field",
+    "def:calculus-sequence-divergence",
+    "def:calculus-sequence-curl",
     "thm:calculus-sequence-vector-fields-test"
   ]
 }

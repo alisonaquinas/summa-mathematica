@@ -3,17 +3,47 @@
   "definitions": [
     {
       "id": "def:algebra-foundations-linear-equations",
-      "term": "Linear Equations"
+      "deps": []
+    },
+    {
+      "id": "def:linear-equation-one-variable",
+      "deps": [
+        "def:algebraic-expression-foundation"
+      ]
+    },
+    {
+      "id": "def:equivalent-equation-move",
+      "deps": [
+        "def:linear-equation-one-variable"
+      ]
+    },
+    {
+      "id": "def:linear-solution-classification",
+      "deps": [
+        "def:linear-equation-one-variable"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:algebra-foundations-linear-equations-test",
-      "term": "Linear Equations Test"
+      "deps": []
+    },
+    {
+      "id": "thm:linear-equation-completeness-test",
+      "deps": [
+        "def:linear-equation-one-variable",
+        "def:equivalent-equation-move",
+        "def:linear-solution-classification"
+      ]
     }
   ],
   "exports": [
     "def:algebra-foundations-linear-equations",
-    "thm:algebra-foundations-linear-equations-test"
+    "def:linear-equation-one-variable",
+    "def:equivalent-equation-move",
+    "def:linear-solution-classification",
+    "thm:algebra-foundations-linear-equations-test",
+    "thm:linear-equation-completeness-test"
   ]
 }

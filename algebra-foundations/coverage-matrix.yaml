@@ -20,13 +20,21 @@ topics:
   - 01-numbers-and-expressions#thm:algebra-foundations-numbers-and-expressions-test
 - id: topic-linear-equations
   source: algebra-foundations-repo-derived
-  source_note: Repo-derived source records the teaching intent for Linear Equations.
+  source_note: Repo-derived source plus documented OpenStax College Algebra Chapter
+    2.2 notes cover one-variable linear equations, equivalent solving moves,
+    distribution and collection, clearing fractions and decimals, conditional
+    / identity / contradiction classification, substitution checks, and basic
+    word-equation setup.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
   - 02-linear-equations#def:algebra-foundations-linear-equations
+  - 02-linear-equations#def:linear-equation-one-variable
+  - 02-linear-equations#def:equivalent-equation-move
+  - 02-linear-equations#def:linear-solution-classification
   - 02-linear-equations#thm:algebra-foundations-linear-equations-test
+  - 02-linear-equations#thm:linear-equation-completeness-test
 - id: topic-inequalities-and-intervals
   source: algebra-foundations-repo-derived
   source_note: Repo-derived source records the teaching intent for Inequalities And

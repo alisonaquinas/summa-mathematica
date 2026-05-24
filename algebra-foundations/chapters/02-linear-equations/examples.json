@@ -1,14 +1,70 @@
 [
   {
-    "id": "ex:linear-equations-check",
-    "problem": "Check a constructed linear-equations response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:linear-equation-isolate",
+    "problem": "Solve \\(4x-7=2x+11\\), then check the answer.",
+    "setup": "This is a one-variable linear equation with variable terms on both\nsides.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Subtract \\(2x\\) from both sides: \\(2x-7=11\\).",
+      "Add \\(7\\) to both sides: \\(2x=18\\).",
+      "Divide by \\(2\\): \\(x=9\\).",
+      "Substitute into the original equation."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "The solution is \\(x=9\\).",
+    "check": "Original left side: \\(4(9)-7=29\\). Original right side:\n\\(2(9)+11=29\\). Since both sides match, \\(9\\) satisfies the original\nequation."
+  },
+  {
+    "id": "ex:linear-equation-distribute",
+    "problem": "Solve \\(5-2(3x-4)=3(x+1)-7\\).",
+    "setup": "Both sides contain parentheses, so first rewrite each side as a\nsimpler linear expression.",
+    "steps": [
+      "Distribute: \\(5-6x+8=3x+3-7\\).",
+      "Combine like terms: \\(13-6x=3x-4\\).",
+      "Subtract \\(3x\\): \\(13-9x=-4\\).",
+      "Subtract \\(13\\): \\(-9x=-17\\).",
+      "Divide by \\(-9\\): \\(x=17/9\\)."
+    ],
+    "answer": "The solution is \\(x=17/9\\).",
+    "check": "Substitution gives\n\\(5-2(3(17/9)-4)=5-2(5/3)=5/3\\), while\n\\(3(17/9+1)-7=3(26/9)-7=26/3-21/3=5/3\\)."
+  },
+  {
+    "id": "ex:linear-equation-clear-fractions",
+    "problem": "Solve \\((x-3)/4+(2x+1)/6=5/3\\).",
+    "setup": "The least common denominator of \\(4\\), \\(6\\), and \\(3\\) is \\(12\\).",
+    "steps": [
+      "Multiply every term on both sides by \\(12\\): \\(3(x-3)+2(2x+1)=20\\).",
+      "Distribute: \\(3x-9+4x+2=20\\).",
+      "Combine like terms: \\(7x-7=20\\).",
+      "Add \\(7\\): \\(7x=27\\).",
+      "Divide by \\(7\\): \\(x=27/7\\)."
+    ],
+    "answer": "The solution is \\(x=27/7\\).",
+    "check": "In the original equation,\n\\((27/7-3)/4=3/14\\) and \\((2(27/7)+1)/6=61/42\\). Their sum is\n\\(9/42+61/42=70/42=5/3\\)."
+  },
+  {
+    "id": "ex:linear-equation-classify",
+    "problem": "Classify and solve each equation:\n\\(3(x+2)=3x+6\\) and \\(2(x-5)+8=2x+1\\).",
+    "setup": "Both equations are linear; collect terms and inspect the constant\nstatement left behind.",
+    "steps": [
+      "For \\(3(x+2)=3x+6\\), distribution gives \\(3x+6=3x+6\\).",
+      "Subtract \\(3x\\): \\(6=6\\), a true statement.",
+      "For \\(2(x-5)+8=2x+1\\), distribution gives \\(2x-10+8=2x+1\\).",
+      "Combine and subtract \\(2x\\): \\(-2=1\\), a false statement."
+    ],
+    "answer": "The first equation is an identity with all real numbers as\nsolutions. The second is a contradiction with no solution.",
+    "check": "The identity check is structural: every \\(x\\) makes both sides\n\\(3x+6\\). The contradiction check is structural: no \\(x\\) can make the\nconstant statement \\(-2=1\\) true."
+  },
+  {
+    "id": "ex:linear-equation-word",
+    "problem": "A notebook and three pens cost \\(13.55\\). The notebook costs\n\\(2.15\\) more than one pen. Find the cost of one pen.",
+    "setup": "Let \\(p\\) be the cost in dollars of one pen. Then the notebook\ncosts \\(p+2.15\\).",
+    "steps": [
+      "Write the total-cost equation: \\((p+2.15)+3p=13.55\\).",
+      "Combine like terms: \\(4p+2.15=13.55\\).",
+      "Subtract \\(2.15\\): \\(4p=11.40\\).",
+      "Divide by \\(4\\): \\(p=2.85\\).",
+      "Interpret the result in dollars."
+    ],
+    "answer": "One pen costs \\(2.85\\) dollars, and the notebook costs \\(5.00\\)\ndollars.",
+    "check": "In the original condition, \\(5.00+3(2.85)=5.00+8.55=13.55\\)."
   }
 ]

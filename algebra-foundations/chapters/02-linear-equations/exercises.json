@@ -1,30 +1,110 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:linear-equations-concept",
+      "type": "routine-solving",
+      "anchor": "exr:linear-equations-routine",
       "difficulty": "routine",
-      "originality_signature": "linear-equations-concept-original",
-      "solution_anchor": "sol:linear-equations-concept"
+      "prompt": "Solve 7x - 9 = 3x + 15 and verify in the original equation.",
+      "originality_signature": "linear-equations-routine-7x-minus9-3x-plus15-original",
+      "solution_anchor": "sol:linear-equations-routine"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:linear-equations-synthesis",
+      "type": "distribution-solving",
+      "anchor": "exr:linear-equations-distribution",
+      "difficulty": "routine",
+      "prompt": "Solve 4(2 - y) - 3 = 5 - y, naming the distribution and collection steps.",
+      "originality_signature": "linear-equations-distribution-4-2minusy-minus3-original",
+      "solution_anchor": "sol:linear-equations-distribution"
+    },
+    {
+      "type": "clearing-fractions",
+      "anchor": "exr:linear-equations-fractions",
       "difficulty": "medium",
-      "originality_signature": "linear-equations-synthesis-original",
-      "solution_anchor": "sol:linear-equations-synthesis"
+      "prompt": "Solve (3x + 2)/5 - (x - 4)/3 = 2 by clearing fractions.",
+      "originality_signature": "linear-equations-fractions-3xplus2-over5-xminus4-over3-original",
+      "solution_anchor": "sol:linear-equations-fractions"
+    },
+    {
+      "type": "clearing-decimals",
+      "anchor": "exr:linear-equations-decimals",
+      "difficulty": "medium",
+      "prompt": "Solve 0.08m + 1.6 = 0.2m - 2 by clearing decimals, then check.",
+      "originality_signature": "linear-equations-decimals-008m-16-02m-minus2-original",
+      "solution_anchor": "sol:linear-equations-decimals"
+    },
+    {
+      "type": "classification",
+      "anchor": "exr:linear-equations-classify",
+      "difficulty": "routine",
+      "prompt": "Classify 5(2t - 1) = 10t - 5 as conditional, identity, or contradiction.",
+      "originality_signature": "linear-equations-classify-5-2tminus1-original",
+      "solution_anchor": "sol:linear-equations-classify"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:linear-equations-error",
+      "difficulty": "medium",
+      "prompt": "A learner solves 2(x + 3) = 2x + 9, reaches 6 = 9, and writes x = 3. Diagnose the error and give the correct solution set.",
+      "originality_signature": "linear-equations-error-2xplus3-2xplus9-original",
+      "solution_anchor": "sol:linear-equations-error"
+    },
+    {
+      "type": "word-equation-setup",
+      "anchor": "exr:linear-equations-word",
+      "difficulty": "medium",
+      "prompt": "The sum of three consecutive integers is 84. Write a linear equation and find the integers.",
+      "originality_signature": "linear-equations-word-three-consecutive-84-original",
+      "solution_anchor": "sol:linear-equations-word"
+    },
+    {
+      "type": "conceptual-equivalence",
+      "anchor": "exr:linear-equations-equivalence",
+      "difficulty": "challenge",
+      "prompt": "Explain why multiplying an equation by 12 can be legal while dividing an equation by x may be illegal.",
+      "originality_signature": "linear-equations-equivalence-multiply12-dividebyx-original",
+      "solution_anchor": "sol:linear-equations-equivalence"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:linear-equations-concept",
-      "exercise_anchor": "exr:linear-equations-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:linear-equations-routine",
+      "exercise_anchor": "exr:linear-equations-routine",
+      "solution": "Subtract 3x to get 4x - 9 = 15. Add 9 to get 4x = 24. Divide by 4, so x = 6. Check: 7(6) - 9 = 33 and 3(6) + 15 = 33."
     },
     {
-      "anchor": "sol:linear-equations-synthesis",
-      "exercise_anchor": "exr:linear-equations-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:linear-equations-distribution",
+      "exercise_anchor": "exr:linear-equations-distribution",
+      "solution": "Distribute to get 8 - 4y - 3 = 5 - y, hence 5 - 4y = 5 - y. Subtract 5: -4y = -y. Add 4y: 0 = 3y, so y = 0. Check gives 5 = 5."
+    },
+    {
+      "anchor": "sol:linear-equations-fractions",
+      "exercise_anchor": "exr:linear-equations-fractions",
+      "solution": "Multiply every term by 15: 3(3x + 2) - 5(x - 4) = 30. Then 9x + 6 - 5x + 20 = 30, so 4x + 26 = 30 and x = 1. Check: 5/5 - (-3)/3 = 2."
+    },
+    {
+      "anchor": "sol:linear-equations-decimals",
+      "exercise_anchor": "exr:linear-equations-decimals",
+      "solution": "Multiply by 100 to get 8m + 160 = 20m - 200. Then 360 = 12m, so m = 30. Check: 0.08(30) + 1.6 = 4.0 and 0.2(30) - 2 = 4.0."
+    },
+    {
+      "anchor": "sol:linear-equations-classify",
+      "exercise_anchor": "exr:linear-equations-classify",
+      "solution": "Distribute to get 10t - 5 = 10t - 5. Subtracting 10t gives -5 = -5, a true constant statement. The equation is an identity, so every real t is a solution."
+    },
+    {
+      "anchor": "sol:linear-equations-error",
+      "exercise_anchor": "exr:linear-equations-error",
+      "solution": "The line 6 = 9 is false and contains no variable. It does not mean x = 3; it means the original equation is a contradiction. The solution set is empty."
+    },
+    {
+      "anchor": "sol:linear-equations-word",
+      "exercise_anchor": "exr:linear-equations-word",
+      "solution": "Let the integers be n, n + 1, and n + 2. Then n + (n + 1) + (n + 2) = 84, so 3n + 3 = 84, 3n = 81, and n = 27. The integers are 27, 28, and 29."
+    },
+    {
+      "anchor": "sol:linear-equations-equivalence",
+      "exercise_anchor": "exr:linear-equations-equivalence",
+      "solution": "Multiplying both sides by 12 preserves the solution set because 12 is known to be nonzero and every term is scaled equally. Dividing by x may be illegal because x could be 0, and division by 0 is undefined; it can also remove the x = 0 case from consideration."
     }
   ]
 }

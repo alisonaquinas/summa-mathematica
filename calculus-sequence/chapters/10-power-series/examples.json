@@ -23,5 +23,50 @@
     ],
     "answer": "The series is `sum (-1)^n x^(2n)` for `-1<x<1`.",
     "check": "The convergence condition was transformed with the series."
+  },
+  {
+    "id": "ex:maclaurin-from-derivatives",
+    "problem": "Build the Maclaurin series for `e^(2x)`.",
+    "setup": "Use `f^(n)(0)/n!`.",
+    "steps": [
+      "`f^(n)(x)=2^n e^(2x)`.",
+      "So `f^(n)(0)=2^n`.",
+      "Insert these coefficients."
+    ],
+    "answer": "`sum_(n=0)^infinity (2x)^n/n!`, valid for all real `x`.",
+    "check": "Coefficients come from derivatives at the center."
+  },
+  {
+    "id": "ex:power-series-differentiate",
+    "problem": "Use `1/(1-x)=sum x^n` to find a series for `1/(1-x)^2`.",
+    "setup": "Differentiate inside `|x|<1`.",
+    "steps": [
+      "Differentiate the function side.",
+      "Differentiate the series term by term."
+    ],
+    "answer": "`1/(1-x)^2=sum_(n=1)^infinity n x^(n-1)` for `|x|<1`.",
+    "check": "Operations stay inside the convergence interval."
+  },
+  {
+    "id": "ex:power-series-integrate",
+    "problem": "Build a series for `ln(1+x)`.",
+    "setup": "Integrate the series for `1/(1+x)`.",
+    "steps": [
+      "Use `1/(1+x)=sum (-1)^n x^n`.",
+      "Integrate term by term from `0` to `x`."
+    ],
+    "answer": "`x-x^2/2+x^3/3-x^4/4+...`, for `-1<x<=1`.",
+    "check": "Endpoint `x=1` is added by a separate alternating check."
+  },
+  {
+    "id": "ex:taylor-remainder-bound",
+    "problem": "Approximate `sin(0.2)` with `x-x^3/6` and bound the error.",
+    "setup": "Use the next alternating sine-series term.",
+    "steps": [
+      "Approximation is `0.198666...`.",
+      "Error is at most `0.2^5/120`."
+    ],
+    "answer": "About `0.198666...`, error less than `2.7e-6`.",
+    "check": "The decimal has a tail bound."
   }
 ]

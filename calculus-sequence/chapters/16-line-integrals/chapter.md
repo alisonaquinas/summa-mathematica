@@ -94,6 +94,16 @@ support a potential on the whole domain being used.
 | Circulation along a closed curve | `oint_C F dot dr` | tangent direction | orientation controls sign |
 | Endpoint potential change | `int_C grad phi dot dr` | tangent direction | equals `phi(end)-phi(start)` |
 
+Green's theorem is the first bridge from line integrals to region integrals.
+For a positively oriented, simple, closed plane curve `C` bounding a region
+`D`, it converts circulation into a double integral:
+
+`oint_C P dx + Q dy = int_int_D (Q_x - P_y) dA`.
+
+Use it when a closed curve and a planar region are both clear. Do not use it
+for an open path, a nonplanar curve, or a field with singularities inside the
+region unless the hypotheses have been repaired.
+
 > [!thm] Fundamental theorem for line integrals {#thm:calculus-sequence-fundamental-theorem-line-integrals}
 > If `F = grad phi` on a region containing a smooth oriented curve from `A` to
 > `B`, then `int_C F dot dr = phi(B)-phi(A)`.
@@ -146,6 +156,79 @@ support a potential on the whole domain being used.
 >
 > **Check.** Reversing the parametrization would not change this scalar line
 > integral.
+
+> [!example] Potential function endpoint shortcut {#ex:line-integral-potential-endpoints}
+> **Problem.** Compute `int_C F dot dr` from `(0,0)` to `(1,2)` for
+> `F(x,y)=<2x+y,x+2y>`.
+>
+> **Setup.** Check whether `F` is a gradient field.
+>
+> **Steps.**
+>
+> 1. Need `phi_x=2x+y`, so `phi=x^2+xy+h(y)`.
+> 2. Then `phi_y=x+h'(y)` must equal `x+2y`, so `h'(y)=2y`.
+> 3. A potential is `phi=x^2+xy+y^2`.
+> 4. The endpoint value is `phi(1,2)-phi(0,0)=1+2+4=7`.
+>
+> **Answer.** Every path in the domain gives work `7`.
+>
+> **Check.** The shortcut used a potential on all of `R^2`, not only a mixed
+> partial equality at one point.
+
+> [!example] Closed circulation by direct parametrization {#ex:line-integral-closed-circulation}
+> **Problem.** Compute the counterclockwise circulation of
+> `F(x,y)=<-y,x>` around the unit circle.
+>
+> **Setup.** Parametrize `r(t)=<cos t,sin t>`, `0<=t<=2pi`.
+>
+> **Steps.**
+>
+> 1. `r'(t)=<-sin t,cos t>`.
+> 2. `F(r(t))=<-sin t,cos t>`.
+> 3. The dot product is `1`.
+> 4. The integral is `int_0^(2pi) 1 dt = 2pi`.
+>
+> **Answer.** The counterclockwise circulation is `2pi`.
+>
+> **Check.** Reversing orientation would change the sign.
+
+> [!example] Path dependence versus path independence {#ex:line-integral-path-comparison}
+> **Problem.** For `F(x,y)=<y,0>`, compare work from `(0,0)` to `(1,1)` along
+> the straight line and along the path right then up.
+>
+> **Setup.** A single endpoint pair may still give different work if the field
+> is not conservative.
+>
+> **Steps.**
+>
+> 1. Straight line: `r(t)=<t,t>`, so `F(r)=<t,0>` and `r'=<1,1>`.
+>    Work is `int_0^1 t dt=1/2`.
+> 2. Right then up: on the first segment `y=0`, so work is `0`; on the second
+>    segment `dr=<0,dy>`, so `<y,0> dot dr=0`.
+> 3. The total work on the broken path is `0`.
+>
+> **Answer.** The field is path dependent on these paths.
+>
+> **Check.** Same endpoints but different values rule out a potential on the
+> region.
+
+> [!example] Green theorem routing {#ex:line-integral-green-theorem}
+> **Problem.** Use Green's theorem to compute the counterclockwise circulation
+> of `F=<P,Q>=<-y/2,x/2>` around a simple closed curve enclosing area `A`.
+>
+> **Setup.** The curve is closed, positively oriented, planar, and the field is
+> smooth.
+>
+> **Steps.**
+>
+> 1. `Q_x=1/2` and `P_y=-1/2`.
+> 2. Thus `Q_x-P_y=1`.
+> 3. Green's theorem gives `oint_C P dx+Q dy = int_int_D 1 dA = A`.
+>
+> **Answer.** The circulation equals the enclosed area.
+>
+> **Check.** This theorem changed a boundary integral into a region integral
+> only because the hypotheses were visible.
 
 ## Working Method
 

@@ -9,4 +9,4 @@ calculus-sequence-repo-derived:
   rights_class: repo-derived
   license: repository-owned
   access_date: '2026-05-21'
-  note: Repository-owned clean-room source notes; source-note locator summa-calculus-sequence/text/calculus-sequence-repo-derived.txt.
+  note: Repository-owned clean-room source notes. Primary chapter-scope locator is docs/summa-calculus-sequence-source-notes.md for all 18 chapters; legacy text cache locator summa-calculus-sequence/text/calculus-sequence-repo-derived.txt is retained as repo-derived provenance.

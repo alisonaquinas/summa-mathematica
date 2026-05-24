@@ -83,6 +83,28 @@ spherical coordinates are different descriptions of a region or object. A good
 solution explains why the chosen coordinates simplify the geometry without
 changing the problem.
 
+### Theorem And Test Routing
+
+| Situation | First route | Hypotheses to check |
+|---|---|---|
+| Numerical series with positive terms | comparison, integral, ratio, or root test | positivity, eventual decrease when needed, limit value |
+| Alternating series | alternating series test, then absolute test | decreasing magnitudes tending to zero |
+| Power series | ratio/root test plus endpoint tests | center, radius, endpoint behavior |
+| First-order differential equation | separable or linear form | interval of validity and initial condition |
+| Work along a path | direct line integral or potential | curve orientation, field domain, path independence |
+| Closed plane circulation | Green's theorem | simple closed curve, positive orientation, smooth field on region |
+| Surface flux | direct flux or divergence theorem | chosen normal, closed surface if using divergence |
+| Boundary circulation in space | Stokes's theorem | oriented surface, matching boundary orientation, smooth field |
+
+Differential equations appear in the broader calculus source spine even though
+this book has no separate chapter for them. The synthesis role is diagnostic:
+identify whether an equation is separable, linear first order, or second order
+with constant coefficients, and then route it to the appropriate follow-on
+book or local supplement. A quick separation model is
+`dy/dx=ky`, which becomes `dy/y=k dx` and yields exponential growth or decay
+after integration. A solution also needs an initial condition and an interval
+where the formula is valid.
+
 ### Single And Multivariable Bridge
 
 Single-variable calculus already contains the synthesis principle. A
@@ -142,6 +164,84 @@ integrals accumulate across surfaces.
 >
 > **Check.** The units differ in the three answers, so they cannot be
 > interchangeable formulas.
+
+> [!example] Series test routing {#ex:synthesis-series-routing}
+> **Problem.** Classify `sum_(n=1)^infinity (-1)^(n+1)n/(n^2+1)`.
+>
+> **Setup.** The signs alternate, but absolute convergence must be checked
+> separately.
+>
+> **Steps.**
+>
+> 1. Magnitudes `n/(n^2+1)` tend to `0` and are eventually decreasing, so the
+>    alternating series test gives convergence.
+> 2. The absolute series behaves like `sum 1/n` by limit comparison:
+>    `lim (n/(n^2+1))/(1/n)=1`.
+> 3. Since the harmonic series diverges, absolute convergence fails.
+>
+> **Answer.** The series converges conditionally.
+>
+> **Check.** Alternating convergence was not mistaken for absolute convergence.
+
+> [!example] Integral coordinate routing {#ex:synthesis-coordinate-routing}
+> **Problem.** Find the volume inside the sphere `x^2+y^2+z^2<=9` and above
+> the cone `z=sqrt(x^2+y^2)`.
+>
+> **Setup.** The sphere and cone are simplest in spherical coordinates.
+>
+> **Steps.**
+>
+> 1. The sphere is `rho<=3`.
+> 2. The cone `z=r` becomes `phi=pi/4`; above the cone means
+>    `0<=phi<=pi/4`.
+> 3. The full rotation gives `0<=theta<=2pi`.
+> 4. Volume is `int_0^(2pi) int_0^(pi/4) int_0^3 rho^2 sin(phi) d rho d phi d theta`.
+>
+> **Answer.** The setup is the main synthesis decision; evaluation gives
+> `18pi(1-sqrt(2)/2)`.
+>
+> **Check.** The Jacobian `rho^2 sin(phi)` belongs to the coordinate change,
+> not to the sphere itself.
+
+> [!example] Vector theorem selection {#ex:synthesis-vector-theorem-selection}
+> **Problem.** A field is smooth on a solid ball. The task is outward flux
+> through the whole sphere. Should the solution start with a direct surface
+> integral, Stokes's theorem, or the divergence theorem?
+>
+> **Setup.** The object is a closed surface and the operation is outward flux.
+>
+> **Steps.**
+>
+> 1. Stokes's theorem is for circulation around a boundary curve, not outward
+>    flux through a closed surface.
+> 2. A direct flux integral may work, but it requires a surface parametrization
+>    and normal.
+> 3. The divergence theorem is designed for outward flux through a closed
+>    surface when the field is smooth on the enclosed solid.
+>
+> **Answer.** Start with the divergence theorem.
+>
+> **Check.** The word "closed" is decisive; without it, divergence theorem
+> routing would fail.
+
+> [!example] Differential equation diagnostic {#ex:synthesis-differential-equation}
+> **Problem.** Solve the initial-value model `dy/dt=0.4y`, `y(0)=5`, and state
+> what calculus idea is being used.
+>
+> **Setup.** The equation is separable and says the instantaneous rate is
+> proportional to the current amount.
+>
+> **Steps.**
+>
+> 1. Separate: `dy/y=0.4 dt`.
+> 2. Integrate: `ln|y|=0.4t+C`.
+> 3. Exponentiate: `y=Ae^(0.4t)`.
+> 4. Use `y(0)=5` to get `A=5`.
+>
+> **Answer.** `y=5e^(0.4t)`.
+>
+> **Check.** The derivative relation was converted into an accumulated
+> integral relation before solving.
 
 ## Common Failure Mode
 

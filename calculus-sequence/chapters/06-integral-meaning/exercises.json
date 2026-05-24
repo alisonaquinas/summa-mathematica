@@ -5,98 +5,106 @@
       "anchor": "exr:integral-left-right-midpoint-sums",
       "difficulty": "routine",
       "originality_signature": "integral-table-sums-cooling-fan-rate",
-      "solution_anchor": "sol:integral-left-right-midpoint-sums"
+      "solution_anchor": "sol:integral-left-right-midpoint-sums",
+      "prompt": "For `f(x)=x^2` on `[0,2]` with `n=4`, compute the left Riemann sum."
     },
     {
       "type": "concept-check",
       "anchor": "exr:integral-notation-units",
       "difficulty": "routine",
       "originality_signature": "integral-units-variable-bound-check",
-      "solution_anchor": "sol:integral-notation-units"
+      "solution_anchor": "sol:integral-notation-units",
+      "prompt": "If `v(t)` is meters per second, explain the units of `int_0^5 v(t)dt`."
     },
     {
       "type": "signed-area",
       "anchor": "exr:integral-net-versus-total",
       "difficulty": "medium",
       "originality_signature": "integral-piecewise-triangle-net-total-original",
-      "solution_anchor": "sol:integral-net-versus-total"
+      "solution_anchor": "sol:integral-net-versus-total",
+      "prompt": "For velocity `v(t)=t-1` on `[0,2]`, compare net change and total distance."
     },
     {
       "type": "derivation",
       "anchor": "exr:integral-properties-derivation",
       "difficulty": "medium",
       "originality_signature": "integral-riemann-linearity-derivation",
-      "solution_anchor": "sol:integral-properties-derivation"
+      "solution_anchor": "sol:integral-properties-derivation",
+      "prompt": "Use integral properties to simplify `int_0^1(3x^2+2)dx`."
     },
     {
       "type": "accumulation",
       "anchor": "exr:integral-accumulation-sign-chart",
       "difficulty": "medium",
       "originality_signature": "integral-accumulation-sign-chart-custom",
-      "solution_anchor": "sol:integral-accumulation-sign-chart"
+      "solution_anchor": "sol:integral-accumulation-sign-chart",
+      "prompt": "If `A(x)=int_0^x f(t)dt`, state when `A` increases or decreases."
     },
     {
       "type": "average-value",
       "anchor": "exr:integral-average-value",
       "difficulty": "routine",
       "originality_signature": "integral-average-value-linear-temperature",
-      "solution_anchor": "sol:integral-average-value"
+      "solution_anchor": "sol:integral-average-value",
+      "prompt": "Find the average value of `f(x)=x^2` on `[0,3]`."
     },
     {
       "type": "synthesis",
       "anchor": "exr:integral-ftc-setup-synthesis",
       "difficulty": "challenge",
       "originality_signature": "integral-ftc-accumulation-rate-synthesis",
-      "solution_anchor": "sol:integral-ftc-setup-synthesis"
+      "solution_anchor": "sol:integral-ftc-setup-synthesis",
+      "prompt": "Differentiate `G(x)=int_1^(x^2) cos(t)dt`."
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:integral-error-total-area",
       "difficulty": "challenge",
       "originality_signature": "integral-error-canceling-areas-as-zero-distance",
-      "solution_anchor": "sol:integral-error-total-area"
+      "solution_anchor": "sol:integral-error-total-area",
+      "prompt": "A solution computes total area by `int_-1^1 x dx`. What is wrong?"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:integral-left-right-midpoint-sums",
       "exercise_anchor": "exr:integral-left-right-midpoint-sums",
-      "solution": "For a rate table at t=0,1,2,3,4 with values 12, 15, 14, 10, 9 and width 1, the left sum on [0,4] is 12+15+14+10=51, the right sum is 15+14+10+9=48. If midpoint data at 0.5,1.5,2.5,3.5 are 13,16,12,8, the midpoint sum is 49. Each answer has units of accumulated output because rate is multiplied by time."
+      "solution": "`Delta x=1/2`; left points `0,0.5,1,1.5`; sum is `(1/2)(0+0.25+1+2.25)=1.75`."
     },
     {
       "anchor": "sol:integral-notation-units",
       "exercise_anchor": "exr:integral-notation-units",
-      "solution": "In int_2^7 r(t) dt, the integrand is r(t), the input variable is t, and the interval is [2,7]. If r is gallons per hour and t is hours, the integral has units of gallons. Replacing dt by dx without changing the integrand would make the notation fail to identify the intended input variable."
+      "solution": "Velocity times time gives meters; the integral represents signed displacement over the interval."
     },
     {
       "anchor": "sol:integral-net-versus-total",
       "exercise_anchor": "exr:integral-net-versus-total",
-      "solution": "If a graph has a rectangle of area 8 above the axis, a triangle of area 5 below the axis, and a rectangle of area 3 above the axis, then the definite integral is 8-5+3=6. The total geometric area is 8+5+3=16. The first is net signed accumulation; the second is total area."
+      "solution": "Net change is `0`; total distance is `int_0^1(1-t)dt+int_1^2(t-1)dt=1`."
     },
     {
       "anchor": "sol:integral-properties-derivation",
       "exercise_anchor": "exr:integral-properties-derivation",
-      "solution": "A Riemann sum for f+g on a fixed partition is sum (f(x_i^*)+g(x_i^*)) Delta x_i. Distributing across each product gives sum f(x_i^*) Delta x_i + sum g(x_i^*) Delta x_i. Passing to the common limiting values gives int_a^b (f+g) dx = int_a^b f dx + int_a^b g dx."
+      "solution": "Linearity gives `3int_0^1x^2dx+2int_0^1 1dx = 3(1/3)+2=3`."
     },
     {
       "anchor": "sol:integral-accumulation-sign-chart",
       "exercise_anchor": "exr:integral-accumulation-sign-chart",
-      "solution": "For A(x)=int_1^x f(t) dt, A increases where f is positive and decreases where f is negative. If f is positive on (1,3), negative on (3,6), and positive on (6,7), then A increases on (1,3), decreases on (3,6), and increases on (6,7). The sign of A itself is not what decides monotonicity; the sign of f does."
+      "solution": "By FTC, `A prime(x)=f(x)`. Thus `A` increases where `f>0` and decreases where `f<0`."
     },
     {
       "anchor": "sol:integral-average-value",
       "exercise_anchor": "exr:integral-average-value",
-      "solution": "For T(t)=68+4t on [0,6], the integral is the trapezoid area with heights 68 and 92 and base 6: (1/2)(68+92)(6)=480. The average value is 480/6=80 degrees. This equals the midpoint value T(3)=80 because T is linear."
+      "solution": "Average value is `(1/3)int_0^3x^2dx=(1/3)*9=3`."
     },
     {
       "anchor": "sol:integral-ftc-setup-synthesis",
       "exercise_anchor": "exr:integral-ftc-setup-synthesis",
-      "solution": "If B(x)=int_4^x b(t) dt and b is continuous, then B'(x)=b(x). Also B(4)=0 because no interval has been accumulated. If b is measured in kilograms per day, B is measured in kilograms and B' returns to kilograms per day. The theorem says the derivative of accumulated amount recovers the local rate."
+      "solution": "FTC plus chain rule gives `G prime(x)=cos(x^2)*2x`."
     },
     {
       "anchor": "sol:integral-error-total-area",
       "exercise_anchor": "exr:integral-error-total-area",
-      "solution": "The error is concluding that zero displacement means zero distance. Equal positive and negative signed velocity areas cancel in int v(t) dt, but distance uses int |v(t)| dt. The correct response must separate net change from total accumulated path length."
+      "solution": "That integral gives signed area `0`; total area is `int_-1^0(-x)dx+int_0^1 x dx=1`."
     }
   ]
 }

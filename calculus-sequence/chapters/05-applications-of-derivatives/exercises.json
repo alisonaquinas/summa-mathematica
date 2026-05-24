@@ -5,98 +5,106 @@
       "anchor": "exr:applications-closed-interval-extrema",
       "difficulty": "routine",
       "originality_signature": "applications-extrema-cubic-on-custom-interval",
-      "solution_anchor": "sol:applications-closed-interval-extrema"
+      "solution_anchor": "sol:applications-closed-interval-extrema",
+      "prompt": "Find absolute extrema of `f(x)=x^3-3x` on `[-2,2]`."
     },
     {
       "type": "concept-check",
       "anchor": "exr:applications-critical-number-endpoint",
       "difficulty": "routine",
       "originality_signature": "applications-endpoint-not-critical-number",
-      "solution_anchor": "sol:applications-critical-number-endpoint"
+      "solution_anchor": "sol:applications-critical-number-endpoint",
+      "prompt": "Explain why endpoints are checked for absolute extrema but are not critical numbers."
     },
     {
       "type": "curve-sketching",
       "anchor": "exr:applications-sign-chart",
       "difficulty": "medium",
       "originality_signature": "applications-sign-chart-quartic-shifted",
-      "solution_anchor": "sol:applications-sign-chart"
+      "solution_anchor": "sol:applications-sign-chart",
+      "prompt": "Use a derivative sign chart for `f prime(x)=(x-1)(x+2)`."
     },
     {
       "type": "optimization",
       "anchor": "exr:applications-box-optimization",
       "difficulty": "medium",
       "originality_signature": "applications-open-box-18-by-10-corners",
-      "solution_anchor": "sol:applications-box-optimization"
+      "solution_anchor": "sol:applications-box-optimization",
+      "prompt": "An open box is made by cutting squares of side `x` from a `10` by `16` sheet. Set up the volume optimization."
     },
     {
       "type": "related-rates",
       "anchor": "exr:applications-cone-related-rate",
       "difficulty": "medium",
       "originality_signature": "applications-conical-tank-radius-half-height",
-      "solution_anchor": "sol:applications-cone-related-rate"
+      "solution_anchor": "sol:applications-cone-related-rate",
+      "prompt": "A cone has fixed height `12` and radius `4`; water height rises at `0.5`. Find `dV/dt` when `h=6`."
     },
     {
       "type": "estimation",
       "anchor": "exr:applications-linearization-error",
       "difficulty": "routine",
       "originality_signature": "applications-linearization-cuberoot-65",
-      "solution_anchor": "sol:applications-linearization-error"
+      "solution_anchor": "sol:applications-linearization-error",
+      "prompt": "Linearize `sqrt(x)` at `x=4` and estimate `sqrt(4.1)`."
     },
     {
       "type": "synthesis",
       "anchor": "exr:applications-newton-lhopital",
       "difficulty": "challenge",
       "originality_signature": "applications-newton-cos-minus-x-lhopital-exp",
-      "solution_anchor": "sol:applications-newton-lhopital"
+      "solution_anchor": "sol:applications-newton-lhopital",
+      "prompt": "Use Newton once from `x0=1` for `x^2-2=0`, then state when L Hopital applies."
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:applications-error-diagnosis",
       "difficulty": "challenge",
       "originality_signature": "applications-error-substitute-before-related-rate",
-      "solution_anchor": "sol:applications-error-diagnosis"
+      "solution_anchor": "sol:applications-error-diagnosis",
+      "prompt": "A solution uses L Hopital on `lim_(x->0) sin x / 1`. Diagnose it."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:applications-closed-interval-extrema",
       "exercise_anchor": "exr:applications-closed-interval-extrema",
-      "solution": "For f(x)=2x^3-9x^2+12x+4 on [0,4], f'(x)=6x^2-18x+12=6(x-1)(x-2). Candidates are 0, 1, 2, 4. Values are f(0)=4, f(1)=9, f(2)=8, f(4)=12. Absolute minimum is 4 at x=0; absolute maximum is 12 at x=4."
+      "solution": "Critical points satisfy `3x^2-3=0`, so `x=+/-1`. Check endpoints and critical points: values are `-2,2,2,-2`; max `2`, min `-2`."
     },
     {
       "anchor": "sol:applications-critical-number-endpoint",
       "exercise_anchor": "exr:applications-critical-number-endpoint",
-      "solution": "An endpoint can be an absolute maximum or minimum without being a critical number, because critical numbers are defined at interior-style derivative candidates where f'=0 or f' does not exist. Closed-interval extrema require endpoints plus interior critical numbers."
+      "solution": "Critical numbers are interior domain points where `f prime=0` or undefined. Endpoints can still give absolute extrema and must be evaluated separately on closed intervals."
     },
     {
       "anchor": "sol:applications-sign-chart",
       "exercise_anchor": "exr:applications-sign-chart",
-      "solution": "For h(x)=x^4-2x^2, h'(x)=4x(x^2-1), so h decreases on (-infty,-1), increases on (-1,0), decreases on (0,1), and increases on (1,infty). Also h''(x)=12x^2-4, so concavity changes at x=+-1/sqrt(3). It is concave up outside those points and concave down between them."
+      "solution": "Signs are positive on `(-infinity,-2)`, negative on `(-2,1)`, positive on `(1,infinity)`, so `f` has local max at `-2` and local min at `1`."
     },
     {
       "anchor": "sol:applications-box-optimization",
       "exercise_anchor": "exr:applications-box-optimization",
-      "solution": "Cut squares of side x from an 18 by 10 sheet. Volume is V(x)=x(18-2x)(10-2x)=180x-56x^2+4x^3, with 0<x<5. V'(x)=180-112x+12x^2=4(3x^2-28x+45). Critical values solve 3x^2-28x+45=0, so x=(14+-sqrt(61))/3. Only x=(14-sqrt(61))/3 lies in (0,5). End behavior gives volume 0 at the excluded endpoints, so this feasible critical value gives the maximum."
+      "solution": "Volume is `V=x(10-2x)(16-2x)` with domain `0<x<5`; maximize by solving `V prime=0` and checking feasible endpoints as limits."
     },
     {
       "anchor": "sol:applications-cone-related-rate",
       "exercise_anchor": "exr:applications-cone-related-rate",
-      "solution": "If a conical tank keeps r=h/2, then V=(1/3)pi r^2 h=(pi/12)h^3. Differentiate: dV/dt=(pi/4)h^2 dh/dt. If h=6 and dV/dt=9 cubic meters per minute, then 9=9pi dh/dt, so dh/dt=1/pi meters per minute. The relation r=h/2 must be used before differentiating."
+      "solution": "Similarity gives `r=h/3`; `V=(pi/3)(h/3)^2h=pi h^3/27`; `dV/dt=(pi/9)h^2 dh/dt=2pi` at `h=6`."
     },
     {
       "anchor": "sol:applications-linearization-error",
       "exercise_anchor": "exr:applications-linearization-error",
-      "solution": "For f(x)=cuberoot(x), use a=64. Then f(64)=4 and f'(x)=1/(3x^(2/3)), so f'(64)=1/48. Thus cuberoot(65) is approximately 4+(1/48)(1)=4.020833. This is local because 65 is close to 64."
+      "solution": "`L(x)=2+(1/4)(x-4)`, so `L(4.1)=2.025`; concavity down means this is slightly high."
     },
     {
       "anchor": "sol:applications-newton-lhopital",
       "exercise_anchor": "exr:applications-newton-lhopital",
-      "solution": "For f(x)=cos x-x from x0=0.7, x1=0.7-(cos(0.7)-0.7)/(-sin(0.7)-1). For lim_(x->0)(e^x-1)/x, the form is 0/0 and the needed derivatives exist near 0, so L'Hopital gives lim e^x/1=1."
+      "solution": "Newton gives `x1=1-(1-2)/2=1.5`. L Hopital applies to differentiable numerator/denominator limits of indeterminate form such as `0/0` or `infinity/infinity`."
     },
     {
       "anchor": "sol:applications-error-diagnosis",
       "exercise_anchor": "exr:applications-error-diagnosis",
-      "solution": "The error is substituting x=5 and y=12 into x^2+y^2=169 before differentiating, which turns the relation into a constant equality and loses the changing variables. Differentiate first to get 2x dx/dt+2y dy/dt=0, then substitute the instant's values."
+      "solution": "The form is `0/1`, not indeterminate. The limit is `0`; L Hopital is not justified."
     }
   ]
 }

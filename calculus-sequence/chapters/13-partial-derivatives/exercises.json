@@ -5,62 +5,67 @@
       "anchor": "exr:partial-derivatives-compute",
       "difficulty": "routine",
       "originality_signature": "calculus-ch13-partial-compute",
-      "solution_anchor": "sol:partial-derivatives-compute"
+      "solution_anchor": "sol:partial-derivatives-compute",
+      "prompt": "For `f=x^2y+e^y`, compute `f_x` and `f_y`."
     },
     {
       "type": "directional-derivative",
       "anchor": "exr:directional-derivative-normalize",
       "difficulty": "medium",
       "originality_signature": "calculus-ch13-directional-normalize",
-      "solution_anchor": "sol:directional-derivative-normalize"
+      "solution_anchor": "sol:directional-derivative-normalize",
+      "prompt": "Find the directional derivative of `f=x^2+y^2` at `(1,2)` in direction `<3,4>`."
     },
     {
       "type": "linearization",
       "anchor": "exr:tangent-plane-linearization",
       "difficulty": "medium",
       "originality_signature": "calculus-ch13-tangent-plane",
-      "solution_anchor": "sol:tangent-plane-linearization"
+      "solution_anchor": "sol:tangent-plane-linearization",
+      "prompt": "Find the tangent plane to `z=x^2+y^2` at `(1,2)`."
     },
     {
       "type": "optimization",
       "anchor": "exr:lagrange-system-setup",
       "difficulty": "challenge",
       "originality_signature": "calculus-ch13-lagrange-setup",
-      "solution_anchor": "sol:lagrange-system-setup"
+      "solution_anchor": "sol:lagrange-system-setup",
+      "prompt": "Set up Lagrange equations for maximizing `x+y` subject to `x^2+y^2=4`."
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:direction-vector-error",
       "difficulty": "medium",
       "originality_signature": "calculus-ch13-direction-vector-error",
-      "solution_anchor": "sol:direction-vector-error"
+      "solution_anchor": "sol:direction-vector-error",
+      "prompt": "A directional derivative uses `<3,4>` directly instead of a unit vector. Fix it."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:partial-derivatives-compute",
       "exercise_anchor": "exr:partial-derivatives-compute",
-      "solution": "Differentiate with respect to one variable while holding the other variables constant, then evaluate at the stated point if one is given."
+      "solution": "Holding the other variable fixed gives `f_x=2xy` and `f_y=x^2+e^y`."
     },
     {
       "anchor": "sol:directional-derivative-normalize",
       "exercise_anchor": "exr:directional-derivative-normalize",
-      "solution": "Compute the gradient at the point, normalize the direction vector, then take the dot product."
+      "solution": "`grad f=<2,4>`; unit direction `<3/5,4/5>`; derivative `6/5+16/5=22/5`."
     },
     {
       "anchor": "sol:tangent-plane-linearization",
       "exercise_anchor": "exr:tangent-plane-linearization",
-      "solution": "Use f(a,b), f_x(a,b), and f_y(a,b) in z=f(a,b)+f_x(a,b)(x-a)+f_y(a,b)(y-b)."
+      "solution": "`f(1,2)=5`, `f_x=2`, `f_y=4`; plane `z=5+2(x-1)+4(y-2)`."
     },
     {
       "anchor": "sol:lagrange-system-setup",
       "exercise_anchor": "exr:lagrange-system-setup",
-      "solution": "Write grad f=lambda grad g together with the constraint g=c, then solve candidates and compare objective values when needed."
+      "solution": "`grad f=<1,1>`, `grad g=<2x,2y>`; equations `1=2lambda x`, `1=2lambda y`, `x^2+y^2=4`."
     },
     {
       "anchor": "sol:direction-vector-error",
       "exercise_anchor": "exr:direction-vector-error",
-      "solution": "The gradient dot product formula assumes a unit direction; divide the direction vector by its magnitude first."
+      "solution": "Normalize to `<3/5,4/5>` before dotting with the gradient; otherwise the rate is scaled by speed `5`."
     }
   ]
 }

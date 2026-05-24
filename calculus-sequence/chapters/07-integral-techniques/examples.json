@@ -22,5 +22,53 @@
     ],
     "answer": "Partial fractions is the appropriate technique.",
     "check": "The denominator is factored and the rational function is proper\nbefore decomposition begins."
+  },
+  {
+    "id": "ex:integral-techniques-trig-powers",
+    "problem": "Compute `int sin^3(x) cos^2(x) dx`.",
+    "setup": "Save one sine factor and convert the remaining sine power using `sin^2(x)=1-cos^2(x)`.",
+    "steps": [
+      "Rewrite as `(1-cos^2(x)) cos^2(x) sin(x)`.",
+      "Let `u=cos(x)`, so `du=-sin(x) dx`.",
+      "Integrate `-int (u^2-u^4) du`."
+    ],
+    "answer": "`-cos^3(x)/3 + cos^5(x)/5 + C`.",
+    "check": "The saved sine factor supplied the substitution differential."
+  },
+  {
+    "id": "ex:integral-techniques-trig-substitution",
+    "problem": "Compute `int sqrt(9-x^2) dx`.",
+    "setup": "Use `x=3 sin(theta)` for the form `a^2-x^2`.",
+    "steps": [
+      "Substitute `x=3 sin(theta)` and `dx=3 cos(theta)dtheta`.",
+      "Convert the radical to `3cos(theta)`.",
+      "Integrate `9 int cos^2(theta)dtheta` and back-substitute."
+    ],
+    "answer": "`(x/2)sqrt(9-x^2)+(9/2)arcsin(x/3)+C`.",
+    "check": "Back-substitution uses the reference triangle for `x=3sin(theta)`."
+  },
+  {
+    "id": "ex:integral-techniques-simpson",
+    "problem": "Approximate `int_0^2 e^(-x^2) dx` with Simpson rule and `n=4`.",
+    "setup": "The integrand is smooth but has no elementary antiderivative.",
+    "steps": [
+      "Use `h=1/2`.",
+      "Apply `(h/3)[f(0)+4f(0.5)+2f(1)+4f(1.5)+f(2)]`.",
+      "Substitute values to get about `0.8821`."
+    ],
+    "answer": "Approximately `0.8821`.",
+    "check": "The result is an approximation and needs an error statement for certified accuracy."
+  },
+  {
+    "id": "ex:integral-techniques-improper",
+    "problem": "Decide whether `int_1^infinity 1/x^2 dx` converges and compute it.",
+    "setup": "Replace the infinite endpoint by a limit.",
+    "steps": [
+      "Write `lim_(b->infinity) int_1^b x^(-2) dx`.",
+      "Evaluate as `lim_(b->infinity)(-1/b+1)`.",
+      "Take the limit."
+    ],
+    "answer": "The integral converges to `1`.",
+    "check": "The FTC was applied only on finite intervals before taking the limit."
   }
 ]

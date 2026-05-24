@@ -124,6 +124,54 @@ stated reliability.
 > **Answer.** The series is `sum (-1)^n x^(2n)` for `-1<x<1`.
 > **Check.** The convergence condition was transformed with the series.
 
+> [!example] Constructing a Maclaurin series from derivatives {#ex:maclaurin-from-derivatives}
+> **Problem.** Build the Maclaurin series for `e^(2x)`.
+> **Setup.** Use the Taylor coefficient formula `f^(n)(0)/n!`.
+> **Steps.**
+> 1. If `f(x)=e^(2x)`, then `f^(n)(x)=2^n e^(2x)`.
+> 2. Therefore `f^(n)(0)=2^n`.
+> 3. The Maclaurin series is `sum_(n=0)^infinity (2^n/n!)x^n`.
+> **Answer.** `e^(2x)=sum_(n=0)^infinity (2x)^n/n!` for all real `x`.
+> **Check.** The coefficients came from derivatives at the center, not from
+> pattern guessing alone.
+
+> [!example] Differentiating a power series {#ex:power-series-differentiate}
+> **Problem.** Use `1/(1-x)=sum_(n=0)^infinity x^n` to find a series for
+> `1/(1-x)^2`.
+> **Setup.** Differentiate both sides inside the interval `|x|<1`.
+> **Steps.**
+> 1. `d/dx[1/(1-x)] = 1/(1-x)^2`.
+> 2. `d/dx[sum_(n=0)^infinity x^n] = sum_(n=1)^infinity n x^(n-1)`.
+> 3. The radius remains `1`; endpoints still require separate attention if
+>    needed.
+> **Answer.** `1/(1-x)^2=sum_(n=1)^infinity n x^(n-1)` for `|x|<1`.
+> **Check.** Term-by-term differentiation was used only inside the convergence
+> interval.
+
+> [!example] Integrating a power series {#ex:power-series-integrate}
+> **Problem.** Build a series for `ln(1+x)` from the geometric series.
+> **Setup.** Since `1/(1+x)=1/(1-(-x))`, start with
+> `sum_(n=0)^infinity (-1)^n x^n` for `|x|<1`.
+> **Steps.**
+> 1. Integrate term by term from `0` to `x`.
+> 2. `int_0^x 1/(1+t) dt = ln(1+x)`.
+> 3. The series becomes `sum_(n=0)^infinity (-1)^n x^(n+1)/(n+1)`.
+> **Answer.** `ln(1+x)=x-x^2/2+x^3/3-x^4/4+...` for `-1<x<=1`.
+> **Check.** The endpoint `x=1` is added by an alternating-series check; the
+> endpoint `x=-1` diverges.
+
+> [!example] Certified Taylor approximation {#ex:taylor-remainder-bound}
+> **Problem.** Approximate `sin(0.2)` with `x-x^3/6` and bound the error.
+> **Setup.** The next nonzero term in the alternating Maclaurin series for
+> sine has magnitude `x^5/120`.
+> **Steps.**
+> 1. The approximation is `0.2 - 0.2^3/6 = 0.198666...`.
+> 2. The alternating remainder is at most `0.2^5/120`.
+> 3. This bound is about `0.00000267`.
+> **Answer.** `sin(0.2)` is approximately `0.198666...` with error less than
+> `2.7e-6`.
+> **Check.** The decimal is paired with an explicit tail bound.
+
 ## Practice
 
 1. Find the radius and interval of convergence for a power series, including

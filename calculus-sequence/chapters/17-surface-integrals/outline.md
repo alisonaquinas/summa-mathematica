@@ -12,10 +12,14 @@ clear distinction between scalar density and oriented flux.
 3. Scalar surface integrals.
 4. Flux integrals and orientation.
 5. Graph-surface formulas as special cases.
-6. Worked checks for surface area and flux.
+6. Stokes theorem and divergence theorem as routing tools.
+7. Worked checks for graph area, parametrized cylinder area, direct closed
+   flux, Stokes routing, and divergence routing.
 
 ## Transfer Checks
 
 - The learner can identify the correct surface factor.
 - The learner can separate scalar surface integrals from flux integrals.
 - The learner can predict the sign change under orientation reversal.
+- The learner can distinguish open-surface Stokes routing from closed-surface
+  divergence routing.

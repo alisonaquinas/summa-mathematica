@@ -5,6 +5,7 @@
   infinite series, divergence/integral/comparison/alternating/ratio/root tests
   were checked for coverage scope only.
 - Load-bearing topics: sequence convergence, partial sums, geometric series,
-  p-series, divergence test, comparison, integral test, alternating series,
-  ratio/root tests, absolute convergence, and conditional convergence.
+  p-series, divergence test, direct and limit comparison, integral test,
+  alternating series and error estimates, ratio/root tests, absolute
+  convergence, conditional convergence, and test-selection routing.
 - Rights status: repository-owned synthesis; no restricted prose copied.

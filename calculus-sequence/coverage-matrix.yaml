@@ -96,7 +96,10 @@ topics:
   - 06-integral-meaning#thm:calculus-sequence-integral-meaning-test
 - id: topic-integral-techniques
   source: calculus-sequence-repo-derived
-  source_note: Repo-derived source records the teaching intent for Integral Techniques.
+  source_note: Repo-derived source records the teaching intent for integral
+    techniques, including substitution, parts, trig powers, trig substitution,
+    partial fractions, numerical approximation, improper-integral limits, and
+    endpoint/domain checks.
   status: covered
   required: true
   source_use: conceptual-spine
@@ -105,8 +108,10 @@ topics:
   - 07-integral-techniques#thm:calculus-sequence-integral-techniques-test
 - id: topic-applications-of-integrals
   source: calculus-sequence-repo-derived
-  source_note: Repo-derived source records the teaching intent for Applications Of
-    Integrals.
+  source_note: Repo-derived source records the teaching intent for applications
+    of integrals, including area, washer/shell volume choice, arc length,
+    surface area of revolution, average value, work, mass, moments, center of
+    mass, signed accumulation, and unit checks.
   status: covered
   required: true
   source_use: conceptual-spine
@@ -115,7 +120,10 @@ topics:
   - 08-applications-of-integrals#thm:calculus-sequence-applications-of-integrals-test
 - id: topic-sequences-and-series
   source: calculus-sequence-repo-derived
-  source_note: Repo-derived source records the teaching intent for Sequences And Series.
+  source_note: Repo-derived source records the teaching intent for sequences
+    and series, including sequence limits, partial sums, geometric and
+    p-series models, divergence, comparison, integral, alternating, ratio, and
+    root tests, absolute/conditional convergence, and test-selection routing.
   status: covered
   required: true
   source_use: conceptual-spine
@@ -124,7 +132,10 @@ topics:
   - 09-sequences-and-series#thm:calculus-sequence-sequences-and-series-test
 - id: topic-power-series
   source: calculus-sequence-repo-derived
-  source_note: Repo-derived source records the teaching intent for Power Series.
+  source_note: Repo-derived source records the teaching intent for power
+    series, including centers, radii, endpoint tests, operations on power
+    series, Taylor/Maclaurin construction, known-series transformations, and
+    explicit remainder/error bounds.
   status: covered
   required: true
   source_use: conceptual-spine
@@ -152,7 +163,10 @@ topics:
   - 12-vectors-and-space#thm:calculus-sequence-vectors-and-space-test
 - id: topic-partial-derivatives
   source: calculus-sequence-repo-derived
-  source_note: Repo-derived source records the teaching intent for Partial Derivatives.
+  source_note: Repo-derived source records the teaching intent for partial
+    derivatives, including multivariable limits, differentiability cautions,
+    gradients, directional derivatives, tangent planes, chain rule, extrema
+    classification, and Lagrange multipliers.
   status: covered
   required: true
   source_use: conceptual-spine
@@ -179,7 +193,10 @@ topics:
   - 15-vector-fields#thm:calculus-sequence-vector-fields-test
 - id: topic-line-integrals
   source: calculus-sequence-repo-derived
-  source_note: Repo-derived source records the teaching intent for Line Integrals.
+  source_note: Repo-derived source records the teaching intent for line
+    integrals, including scalar `ds` integrals, vector `dr` work integrals,
+    orientation, potentials, endpoint shortcuts, path dependence, closed
+    circulation, and Green theorem routing.
   status: covered
   required: true
   source_use: conceptual-spine
@@ -188,7 +205,10 @@ topics:
   - 16-line-integrals#thm:calculus-sequence-line-integrals-test
 - id: topic-surface-integrals
   source: calculus-sequence-repo-derived
-  source_note: Repo-derived source records the teaching intent for Surface Integrals.
+  source_note: Repo-derived source records the teaching intent for surface
+    integrals, including graph and parametric surface factors, scalar surface
+    integrals, flux orientation, closed-surface flux, Stokes theorem routing,
+    and divergence theorem routing.
   status: covered
   required: true
   source_use: conceptual-spine
@@ -197,7 +217,10 @@ topics:
   - 17-surface-integrals#thm:calculus-sequence-surface-integrals-test
 - id: topic-calculus-synthesis
   source: calculus-sequence-repo-derived
-  source_note: Repo-derived source records the teaching intent for Calculus Synthesis.
+  source_note: Repo-derived source records the teaching intent for calculus
+    synthesis, including object/operation routing, theorem selection across
+    series and vector calculus, coordinate choice, unit checks, and
+    differential-equation diagnostics for the broader calculus spine.
   status: covered
   required: true
   source_use: conceptual-spine

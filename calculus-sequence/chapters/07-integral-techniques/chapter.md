@@ -136,6 +136,58 @@ undefined cannot be treated like an ordinary endpoint.
 > **Check.** The denominator is factored and the rational function is proper
 > before decomposition begins.
 
+> [!example] Trigonometric powers {#ex:integral-techniques-trig-powers}
+> **Problem.** Compute `int sin^3(x) cos^2(x) dx`.
+> **Setup.** An odd power of sine is present, so save one sine factor and
+> convert the remaining sine power with `sin^2(x)=1-cos^2(x)`.
+> **Steps.**
+> 1. Write `sin^3(x) cos^2(x) = (1-cos^2(x)) cos^2(x) sin(x)`.
+> 2. Let `u=cos(x)`, so `du=-sin(x) dx`.
+> 3. The integral becomes `-int (1-u^2)u^2 du = -int (u^2-u^4) du`.
+> 4. Integrate: `-u^3/3+u^5/5+C`.
+> **Answer.** `-cos^3(x)/3 + cos^5(x)/5 + C`.
+> **Check.** The saved sine factor supplied the differential for `u=cos(x)`.
+
+> [!example] Trigonometric substitution {#ex:integral-techniques-trig-substitution}
+> **Problem.** Compute `int sqrt(9-x^2) dx`.
+> **Setup.** The radical has form `a^2-x^2`, so use `x=3 sin(theta)`.
+> **Steps.**
+> 1. Let `x=3 sin(theta)`, `dx=3 cos(theta)dtheta`.
+> 2. Then `sqrt(9-x^2)=sqrt(9-9sin^2(theta))=3cos(theta)` on the chosen
+>    substitution interval.
+> 3. The integral becomes `9 int cos^2(theta)dtheta`.
+> 4. Use `cos^2(theta)=(1+cos(2theta))/2` and integrate.
+> **Answer.** `(x/2)sqrt(9-x^2)+(9/2)arcsin(x/3)+C`.
+> **Check.** Back-substitution uses a triangle with opposite side `x`,
+> hypotenuse `3`, and adjacent side `sqrt(9-x^2)`.
+
+> [!example] Numerical integration with rule awareness {#ex:integral-techniques-simpson}
+> **Problem.** Approximate `int_0^2 e^(-x^2) dx` using Simpson's rule with
+> `n=4` subintervals.
+> **Setup.** No elementary antiderivative is available, but the integrand is
+> smooth on a finite interval.
+> **Steps.**
+> 1. The step size is `h=(2-0)/4=1/2`.
+> 2. Simpson's rule gives `(h/3)[f(0)+4f(0.5)+2f(1)+4f(1.5)+f(2)]`.
+> 3. Substitute values:
+>    `(1/6)[1+4e^(-0.25)+2e^(-1)+4e^(-2.25)+e^(-4)]`.
+> **Answer.** The approximation is about `0.8821`.
+> **Check.** This is an approximation, not an antiderivative. More subintervals
+> or an error bound is needed if certified accuracy is required.
+
+> [!example] Improper integral workflow {#ex:integral-techniques-improper}
+> **Problem.** Decide whether `int_1^infinity 1/x^2 dx` converges and compute
+> it if it does.
+> **Setup.** The upper endpoint is infinite, so replace the integral by a
+> limit.
+> **Steps.**
+> 1. Write `lim_(b->infinity) int_1^b x^(-2) dx`.
+> 2. An antiderivative is `-1/x`.
+> 3. Evaluate: `lim_(b->infinity) (-1/b+1)=1`.
+> **Answer.** The improper integral converges to `1`.
+> **Check.** The finite answer came from a limit; the FTC was not applied
+> directly at infinity.
+
 ## Practice
 
 1. Classify an integral before calculating, naming the visible structural

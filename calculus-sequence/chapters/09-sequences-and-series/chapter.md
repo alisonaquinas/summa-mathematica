@@ -75,6 +75,17 @@ integral test. A series comparable to a p-series or geometric series suggests
 comparison. Alternating signs suggest the alternating series test. Factorials
 or powers depending on `n` suggest ratio or root tests.
 
+| Visible structure | First test to try | What it can prove |
+|---|---|---|
+| `a_n` does not approach `0` | nth-term divergence test | divergence only |
+| `ar^n` or a constant ratio | geometric series | exact sum when `|r|<1` |
+| `1/n^p` behavior | p-series or comparison | convergence for `p>1`, divergence for `p<=1` |
+| positive decreasing term like `f(n)` | integral test | convergence or divergence with an improper integral |
+| bounded above/below by a model series | direct or limit comparison | transfer behavior from a known positive series |
+| alternating signs with decreasing magnitudes | alternating series test | convergence and remainder estimate |
+| factorials, exponentials, products in `n` | ratio test | absolute convergence, divergence, or inconclusive |
+| nth powers such as `(b_n)^n` | root test | absolute convergence, divergence, or inconclusive |
+
 > [!thm] Sequences and series test {#thm:calculus-sequence-sequences-and-series-test}
 > A series solution is complete when it identifies the term structure, checks
 > the basic term test, chooses a convergence test suited to that structure, and
@@ -97,6 +108,61 @@ or powers depending on `n` suggest ratio or root tests.
 > **Answer.** The harmonic series diverges.
 > **Check.** The term limit being zero was treated as necessary, not sufficient.
 
+> [!example] Sequence limit before series work {#ex:sequence-limit-rational}
+> **Problem.** Decide whether `a_n=(3n^2-n)/(2n^2+5)` converges.
+> **Setup.** This is a sequence, not a series. Compare leading powers.
+> **Steps.**
+> 1. Divide numerator and denominator by `n^2`.
+> 2. `a_n=(3-1/n)/(2+5/n^2)`.
+> 3. As `n` tends to infinity, the lower-order terms go to `0`.
+> **Answer.** The sequence converges to `3/2`.
+> **Check.** No summation sign appears, so no convergence test for series is
+> needed.
+
+> [!example] Geometric series with sum {#ex:geometric-series-sum}
+> **Problem.** Find the sum of `sum_(n=0)^infinity 5(2/3)^n`.
+> **Setup.** This is geometric with first term `5` and ratio `2/3`.
+> **Steps.**
+> 1. Check `|r|=2/3<1`, so the series converges.
+> 2. Use `a/(1-r)` for a geometric series beginning at `n=0`.
+> **Answer.** The sum is `5/(1-2/3)=15`.
+> **Check.** A geometric formula is valid only after the ratio test `|r|<1`.
+
+> [!example] Direct comparison {#ex:series-direct-comparison}
+> **Problem.** Decide whether `sum 1/(n^2+4)` converges.
+> **Setup.** Terms are positive and resemble `1/n^2`.
+> **Steps.**
+> 1. For `n>=1`, `n^2+4 >= n^2`.
+> 2. Therefore `0 < 1/(n^2+4) <= 1/n^2`.
+> 3. The p-series `sum 1/n^2` converges.
+> **Answer.** The given series converges by direct comparison.
+> **Check.** A smaller positive series under a convergent positive model also
+> converges.
+
+> [!example] Limit comparison {#ex:series-limit-comparison}
+> **Problem.** Decide whether `sum (3n+1)/(n^2+2)` converges.
+> **Setup.** The dominant behavior is `3n/n^2=3/n`, so compare with the
+> harmonic series.
+> **Steps.**
+> 1. Compute `lim ((3n+1)/(n^2+2))/(1/n)`.
+> 2. This equals `lim n(3n+1)/(n^2+2)=3`.
+> 3. The comparison limit is positive and finite.
+> **Answer.** The series diverges because `sum 1/n` diverges.
+> **Check.** Limit comparison transfers behavior only for positive-term
+> series.
+
+> [!example] Integral test {#ex:series-integral-test}
+> **Problem.** Decide whether `sum_(n=2)^infinity 1/(n ln n)` converges.
+> **Setup.** The term comes from a positive decreasing function
+> `f(x)=1/(x ln x)` on `x>=2`.
+> **Steps.**
+> 1. Test the improper integral `int_2^infinity dx/(x ln x)`.
+> 2. Let `u=ln x`, so `du=dx/x`.
+> 3. The integral becomes `int_(ln 2)^infinity du/u`, which diverges.
+> **Answer.** The series diverges by the integral test.
+> **Check.** The integral test required positivity, eventual decrease, and an
+> improper integral.
+
 > [!example] Alternating classification {#ex:alternating-series-classification}
 > **Problem.** Classify `sum (-1)^(n+1)/n`.
 > **Setup.** Check alternating behavior and absolute convergence separately.
@@ -106,6 +172,40 @@ or powers depending on `n` suggest ratio or root tests.
 > 3. Therefore the original series is not absolutely convergent.
 > **Answer.** The series converges conditionally.
 > **Check.** The answer distinguishes conditional from absolute convergence.
+
+> [!example] Alternating estimate {#ex:alternating-estimate}
+> **Problem.** How many terms of `sum_(n=1)^infinity (-1)^(n+1)/n^2` ensure
+> error at most `0.01`?
+> **Setup.** For alternating series with decreasing terms to zero, the error
+> after `N` terms is at most the first omitted magnitude.
+> **Steps.**
+> 1. Need `1/(N+1)^2 <= 0.01`.
+> 2. This means `(N+1)^2 >= 100`, so `N+1 >= 10`.
+> **Answer.** Use at least `9` terms.
+> **Check.** The estimate uses alternating cancellation, not absolute
+> convergence.
+
+> [!example] Ratio test {#ex:series-ratio-test}
+> **Problem.** Decide whether `sum n!/3^n` converges.
+> **Setup.** Factorials suggest the ratio test.
+> **Steps.**
+> 1. Compute `|a_(n+1)/a_n| = ((n+1)!/3^(n+1))/(n!/3^n)`.
+> 2. This simplifies to `(n+1)/3`.
+> 3. The limit is infinity, greater than `1`.
+> **Answer.** The series diverges by the ratio test.
+> **Check.** The terms themselves do not go to zero, consistent with
+> divergence.
+
+> [!example] Root test {#ex:series-root-test}
+> **Problem.** Decide whether `sum ((2n+1)/(5n))^n` converges.
+> **Setup.** The nth power suggests the root test.
+> **Steps.**
+> 1. Compute the nth root of the absolute term:
+>    `((2n+1)/(5n))`.
+> 2. Its limit is `2/5`.
+> 3. Since `2/5<1`, the root test gives absolute convergence.
+> **Answer.** The series converges absolutely.
+> **Check.** The root test directly measures the exponential base.
 
 ## Practice
 

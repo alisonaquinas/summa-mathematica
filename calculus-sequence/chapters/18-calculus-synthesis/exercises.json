@@ -5,62 +5,67 @@
       "anchor": "exr:synthesis-object-operation",
       "difficulty": "routine",
       "originality_signature": "calculus-ch18-object-operation",
-      "solution_anchor": "sol:synthesis-object-operation"
+      "solution_anchor": "sol:synthesis-object-operation",
+      "prompt": "Classify: find total mass of a lamina with density on a region."
     },
     {
       "type": "method-selection",
       "anchor": "exr:synthesis-coordinate-choice",
       "difficulty": "medium",
       "originality_signature": "calculus-ch18-coordinate-choice",
-      "solution_anchor": "sol:synthesis-coordinate-choice"
+      "solution_anchor": "sol:synthesis-coordinate-choice",
+      "prompt": "Which coordinates fit a ball centered at the origin, and why?"
     },
     {
       "type": "method-selection",
       "anchor": "exr:synthesis-vector-field-choice",
       "difficulty": "medium",
       "originality_signature": "calculus-ch18-vector-field-choice",
-      "solution_anchor": "sol:synthesis-vector-field-choice"
+      "solution_anchor": "sol:synthesis-vector-field-choice",
+      "prompt": "Choose between Green, Stokes, and divergence for circulation around a closed plane curve."
     },
     {
       "type": "verification",
       "anchor": "exr:synthesis-units-check",
       "difficulty": "medium",
       "originality_signature": "calculus-ch18-units-check",
-      "solution_anchor": "sol:synthesis-units-check"
+      "solution_anchor": "sol:synthesis-units-check",
+      "prompt": "If force is in newtons and distance in meters, what unit should a work integral return?"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:synthesis-formula-label-error",
       "difficulty": "challenge",
       "originality_signature": "calculus-ch18-formula-label-error",
-      "solution_anchor": "sol:synthesis-formula-label-error"
+      "solution_anchor": "sol:synthesis-formula-label-error",
+      "prompt": "A solution picks a formula because the problem says vector field, without checking object or operation. Diagnose it."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:synthesis-object-operation",
       "exercise_anchor": "exr:synthesis-object-operation",
-      "solution": "First name the object, then name whether the problem asks for local change, accumulation, approximation, optimization, or limiting behavior."
+      "solution": "Object: scalar density on a planar region. Operation: accumulation. Use a double integral `int_int_R rho dA`."
     },
     {
       "anchor": "sol:synthesis-coordinate-choice",
       "exercise_anchor": "exr:synthesis-coordinate-choice",
-      "solution": "Choose coordinates that match the region or symmetry after the object and bounds are clear; coordinates should simplify the model without changing it."
+      "solution": "Spherical coordinates fit because the boundary is `rho=constant` and the volume element matches radial symmetry."
     },
     {
       "anchor": "sol:synthesis-vector-field-choice",
       "exercise_anchor": "exr:synthesis-vector-field-choice",
-      "solution": "Use potential methods for conservative work, divergence for source behavior, curl for rotation behavior, line integrals for work/circulation, and flux integrals for crossing a surface."
+      "solution": "Green theorem is the natural plane-region route when the curve is simple, closed, positively oriented, and the field is smooth on the region."
     },
     {
       "anchor": "sol:synthesis-units-check",
       "exercise_anchor": "exr:synthesis-units-check",
-      "solution": "Track the units contributed by derivative, length, area, volume, or orientation; mismatched units often reveal the wrong calculus object."
+      "solution": "Newton-meters, also called joules. A different unit indicates a modeling or differential error."
     },
     {
       "anchor": "sol:synthesis-formula-label-error",
       "exercise_anchor": "exr:synthesis-formula-label-error",
-      "solution": "A topic label is not enough. Rewrite the prompt as an object-operation-hypotheses sentence before selecting a formula."
+      "solution": "Vector field is only the object. The operation decides among work, circulation, flux, divergence, curl, or potential methods."
     }
   ]
 }

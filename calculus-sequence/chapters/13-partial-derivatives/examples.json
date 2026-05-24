@@ -23,5 +23,51 @@
     ],
     "answer": "The tangent plane is `z=3+4(x-1)+(y-2)`.",
     "check": "The plane uses data at `(1,2)`, not variable partials left\nunevaluated."
+  },
+  {
+    "id": "ex:multivariable-limit-path-test",
+    "problem": "Does `lim_((x,y)->(0,0)) xy/(x^2+y^2)` exist?",
+    "setup": "Compare paths.",
+    "steps": [
+      "Along `y=0`, the value tends to `0`.",
+      "Along `y=x`, the value tends to `1/2`."
+    ],
+    "answer": "The limit does not exist.",
+    "check": "Different path limits disprove existence."
+  },
+  {
+    "id": "ex:multivariable-chain-rule",
+    "problem": "For `z=x^2y+sin(y)`, `x=t^2`, `y=3t`, find `dz/dt` at `t=1`.",
+    "setup": "Use the multivariable chain rule.",
+    "steps": [
+      "`z_x=2xy`, `z_y=x^2+cos y`.",
+      "At `t=1`, `x=1`, `y=3`, `dx/dt=2`, `dy/dt=3`.",
+      "Combine rates."
+    ],
+    "answer": "`15+3cos 3`.",
+    "check": "Partials are evaluated along the path."
+  },
+  {
+    "id": "ex:multivariable-second-derivative-test",
+    "problem": "Classify the critical point of `f=x^2+4xy+y^2`.",
+    "setup": "Use the second derivative discriminant.",
+    "steps": [
+      "`grad f=0` at `(0,0)`.",
+      "`D=2*2-4^2=-12<0`."
+    ],
+    "answer": "The point is a saddle.",
+    "check": "Critical does not imply extremum."
+  },
+  {
+    "id": "ex:lagrange-multiplier-full",
+    "problem": "Maximize/minimize `xy` on `x^2+y^2=1`.",
+    "setup": "Use `grad f=lambda grad g`.",
+    "steps": [
+      "Equations are `y=2lambda x`, `x=2lambda y`, `x^2+y^2=1`.",
+      "Get `x=y` or `x=-y`.",
+      "Evaluate `xy` at the four resulting points."
+    ],
+    "answer": "Maximum `1/2`; minimum `-1/2`.",
+    "check": "Constraint compactness gives actual extrema."
   }
 ]

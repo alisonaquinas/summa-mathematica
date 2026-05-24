@@ -5,62 +5,67 @@
       "anchor": "exr:power-series-radius-interval",
       "difficulty": "routine",
       "originality_signature": "calculus-ch10-radius-interval",
-      "solution_anchor": "sol:power-series-radius-interval"
+      "solution_anchor": "sol:power-series-radius-interval",
+      "prompt": "Find the radius and interval for `sum (x-1)^n/2^n`."
     },
     {
       "type": "endpoint-test",
       "anchor": "exr:power-series-endpoints",
       "difficulty": "medium",
       "originality_signature": "calculus-ch10-endpoint-tests",
-      "solution_anchor": "sol:power-series-endpoints"
+      "solution_anchor": "sol:power-series-endpoints",
+      "prompt": "For `sum (x^n)/n`, check endpoints after finding radius."
     },
     {
       "type": "series-transformation",
       "anchor": "exr:known-series-transform",
       "difficulty": "medium",
       "originality_signature": "calculus-ch10-known-series-transform",
-      "solution_anchor": "sol:known-series-transform"
+      "solution_anchor": "sol:known-series-transform",
+      "prompt": "Build a series for `1/(1-3x)` and state validity."
     },
     {
       "type": "approximation",
       "anchor": "exr:taylor-error-control",
       "difficulty": "challenge",
       "originality_signature": "calculus-ch10-taylor-error-control",
-      "solution_anchor": "sol:taylor-error-control"
+      "solution_anchor": "sol:taylor-error-control",
+      "prompt": "How many nonzero terms of sine series approximate `sin(0.1)` within `1e-6`?"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:radius-only-error",
       "difficulty": "medium",
       "originality_signature": "calculus-ch10-radius-only-error",
-      "solution_anchor": "sol:radius-only-error"
+      "solution_anchor": "sol:radius-only-error",
+      "prompt": "A solution reports only radius `R=3` for a power series. What is missing?"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:power-series-radius-interval",
       "exercise_anchor": "exr:power-series-radius-interval",
-      "solution": "Identify the center, apply the ratio or root test to find the radius, then translate the radius into an open interval around the center."
+      "solution": "Geometric ratio `(x-1)/2`; converge when `|x-1|<2`, so radius `2`. Endpoints give terms `(-1)^n` and `1`, both divergent; interval `(-1,3)`."
     },
     {
       "anchor": "sol:power-series-endpoints",
       "exercise_anchor": "exr:power-series-endpoints",
-      "solution": "Substitute each endpoint into the original series and test the resulting numerical series separately."
+      "solution": "Radius is `1`. At `x=1`, harmonic diverges; at `x=-1`, alternating harmonic converges. Interval `[-1,1)`."
     },
     {
       "anchor": "sol:known-series-transform",
       "exercise_anchor": "exr:known-series-transform",
-      "solution": "Start from a known series, substitute the new expression, simplify the powers, and transform the convergence condition at the same time."
+      "solution": "Use geometric series with `u=3x`: `sum (3x)^n`, valid when `|3x|<1`, so `|x|<1/3`."
     },
     {
       "anchor": "sol:taylor-error-control",
       "exercise_anchor": "exr:taylor-error-control",
-      "solution": "Choose an error estimate appropriate to the series, such as alternating-series error or Taylor remainder, and solve the bound for the required number of terms."
+      "solution": "Using `0.1` alone has next-term error about `0.1^3/6=0.000167`, too large. Using `0.1-0.1^3/6` has next error `0.1^5/120<1e-6`, so two nonzero terms suffice."
     },
     {
       "anchor": "sol:radius-only-error",
       "exercise_anchor": "exr:radius-only-error",
-      "solution": "A radius describes only the open convergence interval; the interval of convergence requires separate endpoint decisions."
+      "solution": "It must state the center/open interval and test both endpoints separately to give the interval of convergence."
     }
   ]
 }

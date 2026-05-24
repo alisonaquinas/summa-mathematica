@@ -5,62 +5,67 @@
       "anchor": "exr:sequence-convergence-classification",
       "difficulty": "routine",
       "originality_signature": "calculus-ch09-sequence-convergence",
-      "solution_anchor": "sol:sequence-convergence-classification"
+      "solution_anchor": "sol:sequence-convergence-classification",
+      "prompt": "Classify `a_n=(-1)^n n/(n+1)`."
     },
     {
       "type": "divergence-test",
       "anchor": "exr:term-test-divergence",
       "difficulty": "routine",
       "originality_signature": "calculus-ch09-term-test",
-      "solution_anchor": "sol:term-test-divergence"
+      "solution_anchor": "sol:term-test-divergence",
+      "prompt": "Use the term test on `sum n/(n+1)`."
     },
     {
       "type": "method-selection",
       "anchor": "exr:series-test-selection",
       "difficulty": "medium",
       "originality_signature": "calculus-ch09-test-selection",
-      "solution_anchor": "sol:series-test-selection"
+      "solution_anchor": "sol:series-test-selection",
+      "prompt": "Choose tests for `sum 1/(n^2+1)`, `sum n!/10^n`, and `sum (-1)^n/n`."
     },
     {
       "type": "classification",
       "anchor": "exr:absolute-conditional-divergent",
       "difficulty": "medium",
       "originality_signature": "calculus-ch09-absolute-conditional",
-      "solution_anchor": "sol:absolute-conditional-divergent"
+      "solution_anchor": "sol:absolute-conditional-divergent",
+      "prompt": "Classify `sum (-1)^(n+1)/sqrt(n)`."
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:zero-terms-not-enough",
       "difficulty": "challenge",
       "originality_signature": "calculus-ch09-zero-terms-not-enough",
-      "solution_anchor": "sol:zero-terms-not-enough"
+      "solution_anchor": "sol:zero-terms-not-enough",
+      "prompt": "Explain why `a_n->0` does not prove `sum a_n` converges."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:sequence-convergence-classification",
       "exercise_anchor": "exr:sequence-convergence-classification",
-      "solution": "Compute or estimate the limit of a_n as n tends to infinity; classify oscillation or unbounded behavior separately from finite convergence."
+      "solution": "The magnitudes tend to `1` while signs alternate, so the sequence diverges by oscillation."
     },
     {
       "anchor": "sol:term-test-divergence",
       "exercise_anchor": "exr:term-test-divergence",
-      "solution": "If a_n does not tend to zero, the series diverges; if a_n tends to zero, choose another convergence test."
+      "solution": "Terms tend to `1`, not `0`; the series diverges by nth-term divergence."
     },
     {
       "anchor": "sol:series-test-selection",
       "exercise_anchor": "exr:series-test-selection",
-      "solution": "Match the structure to the test: geometric or p-model, comparison, integral, alternating, ratio, or root."
+      "solution": "Use comparison with `1/n^2`, ratio test, and alternating plus absolute classification, respectively."
     },
     {
       "anchor": "sol:absolute-conditional-divergent",
       "exercise_anchor": "exr:absolute-conditional-divergent",
-      "solution": "Test the absolute-value series first; if it diverges but the original alternating series converges, the convergence is conditional."
+      "solution": "Alternating test gives convergence; absolute series is p-series with `p=1/2`, divergent. Conditional convergence."
     },
     {
       "anchor": "sol:zero-terms-not-enough",
       "exercise_anchor": "exr:zero-terms-not-enough",
-      "solution": "The condition a_n -> 0 is necessary for convergence, but examples such as the harmonic series show it is not sufficient."
+      "solution": "The harmonic series has terms tending to zero but diverges; convergence depends on partial sums, not only term limit."
     }
   ]
 }

@@ -5,74 +5,80 @@
       "anchor": "exr:vector-field-sketch",
       "difficulty": "routine",
       "originality_signature": "calculus-ch15-vector-field-sketch",
-      "solution_anchor": "sol:vector-field-sketch"
+      "solution_anchor": "sol:vector-field-sketch",
+      "prompt": "Describe the field `F=<x,y>` qualitatively."
     },
     {
       "type": "conservative-field",
       "anchor": "exr:conservative-potential-test",
       "difficulty": "medium",
       "originality_signature": "calculus-ch15-conservative-potential-test",
-      "solution_anchor": "sol:conservative-potential-test"
+      "solution_anchor": "sol:conservative-potential-test",
+      "prompt": "Find a potential for `F=<2x,y^2>` if one exists."
     },
     {
       "type": "divergence-curl",
       "anchor": "exr:divergence-curl-interpret",
       "difficulty": "medium",
       "originality_signature": "calculus-ch15-divergence-curl-interpret",
-      "solution_anchor": "sol:divergence-curl-interpret"
+      "solution_anchor": "sol:divergence-curl-interpret",
+      "prompt": "Compute divergence and 2D curl for `F=<-y,x>`."
     },
     {
       "type": "flow-equation",
       "anchor": "exr:flow-equation-interpret",
       "difficulty": "medium",
       "originality_signature": "calculus-ch15-flow-equation-interpret",
-      "solution_anchor": "sol:flow-equation-interpret"
+      "solution_anchor": "sol:flow-equation-interpret",
+      "prompt": "For velocity field `F=<1,0>`, describe flow lines."
     },
     {
       "type": "modeling",
       "anchor": "exr:field-model-drain",
       "difficulty": "challenge",
       "originality_signature": "calculus-ch15-field-model-drain",
-      "solution_anchor": "sol:field-model-drain"
+      "solution_anchor": "sol:field-model-drain",
+      "prompt": "Give a qualitative vector field for flow toward a drain at the origin."
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:conservative-region-error",
       "difficulty": "medium",
       "originality_signature": "calculus-ch15-conservative-region-error",
-      "solution_anchor": "sol:conservative-region-error"
+      "solution_anchor": "sol:conservative-region-error",
+      "prompt": "Why can mixed partial equality fail to prove conservative behavior on a punctured plane?"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:vector-field-sketch",
       "exercise_anchor": "exr:vector-field-sketch",
-      "solution": "For `F(x,y)=<y,-x>`, sample points on the axes. At `(1,0)` the vector is `<0,-1>`, at `(0,1)` it is `<1,0>`, at `(-1,0)` it is `<0,1>`, and at `(0,-1)` it is `<-1,0>`. The arrows rotate clockwise around the origin."
+      "solution": "Vectors point radially outward from the origin and grow in magnitude with distance."
     },
     {
       "anchor": "sol:conservative-potential-test",
       "exercise_anchor": "exr:conservative-potential-test",
-      "solution": "For `F(x,y)=<3x^2y,x^3+2y>`, `P_y=3x^2` and `Q_x=3x^2`, so the field is conservative on the plane. Integrating `f_x=3x^2y` gives `f=x^3y+g(y)`. Matching `f_y=x^3+g'(y)` to `x^3+2y` gives `g(y)=y^2+C`, so one potential is `f=x^3y+y^2`."
+      "solution": "Integrate `phi_x=2x` to get `x^2+h(y)`; match `phi_y=h prime=y^2`; potential `x^2+y^3/3`."
     },
     {
       "anchor": "sol:divergence-curl-interpret",
       "exercise_anchor": "exr:divergence-curl-interpret",
-      "solution": "For `F(x,y)=<x-y,x+y>`, divergence is `partial_x(x-y)+partial_y(x+y)=2`, so the field has positive local source behavior. Plane curl is `partial_x(x+y)-partial_y(x-y)=1-(-1)=2`, so it also has positive local rotation."
+      "solution": "Divergence `P_x+Q_y=0+0=0`; curl scalar `Q_x-P_y=1-(-1)=2`, indicating rotation without source."
     },
     {
       "anchor": "sol:flow-equation-interpret",
       "exercise_anchor": "exr:flow-equation-interpret",
-      "solution": "For `F(x,y)=<1,y>`, a flow line satisfies `x'=1` and `y'=y`. The horizontal coordinate increases at constant speed, while the vertical coordinate grows or decays exponentially depending on its initial value."
+      "solution": "Flow lines are horizontal lines moving in the positive `x` direction at constant speed."
     },
     {
       "anchor": "sol:field-model-drain",
       "exercise_anchor": "exr:field-model-drain",
-      "solution": "One model is `F(x,y)=<2,0>-k<x,y>` with `k>0`. The vector `<2,0>` models rightward drift, while `-k<x,y>` points toward the origin and models draining. Its divergence is `-2k`, confirming sink behavior."
+      "solution": "A radial inward field such as `F=<-x,-y>` models motion toward the origin, with speed increasing farther away."
     },
     {
       "anchor": "sol:conservative-region-error",
       "exercise_anchor": "exr:conservative-region-error",
-      "solution": "The equality `P_y=Q_x` is not by itself a global conclusion on arbitrary regions. A standard plane test also requires a suitable region such as a simply connected region with continuous partial derivatives."
+      "solution": "The domain may not be simply connected; circulation around the hole can be nonzero even when local curl vanishes away from the singularity."
     }
   ]
 }

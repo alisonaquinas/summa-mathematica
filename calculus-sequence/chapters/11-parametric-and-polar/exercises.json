@@ -5,74 +5,80 @@
       "anchor": "exr:parametric-polar-parametric-slope",
       "difficulty": "routine",
       "originality_signature": "parametric-slope-dxdt-zero-check",
-      "solution_anchor": "sol:parametric-polar-parametric-slope"
+      "solution_anchor": "sol:parametric-polar-parametric-slope",
+      "prompt": "For `x=t^2`, `y=t^3`, find `dy/dx` where `t!=0`."
     },
     {
       "type": "arc-length",
       "anchor": "exr:parametric-polar-arc-length",
       "difficulty": "routine",
       "originality_signature": "parametric-speed-arc-length-interval",
-      "solution_anchor": "sol:parametric-polar-arc-length"
+      "solution_anchor": "sol:parametric-polar-arc-length",
+      "prompt": "Set up arc length for `r(t)=<t,t^2>`, `0<=t<=1`."
     },
     {
       "type": "polar-graphing",
       "anchor": "exr:parametric-polar-graphing",
       "difficulty": "medium",
       "originality_signature": "polar-signed-radius-angle-table",
-      "solution_anchor": "sol:parametric-polar-graphing"
+      "solution_anchor": "sol:parametric-polar-graphing",
+      "prompt": "Convert polar point `(r,theta)=(-2,pi/3)` to an equivalent positive-radius point."
     },
     {
       "type": "polar-area",
       "anchor": "exr:parametric-polar-area",
       "difficulty": "medium",
       "originality_signature": "polar-area-one-tracing-interval",
-      "solution_anchor": "sol:parametric-polar-area"
+      "solution_anchor": "sol:parametric-polar-area",
+      "prompt": "Set up area inside `r=2sin(theta)` for `0<=theta<=pi`."
     },
     {
       "type": "polar-tangent",
       "anchor": "exr:parametric-polar-tangent",
       "difficulty": "challenge",
       "originality_signature": "polar-slope-numerator-denominator-test",
-      "solution_anchor": "sol:parametric-polar-tangent"
+      "solution_anchor": "sol:parametric-polar-tangent",
+      "prompt": "Find polar slope formula data for `r=1+cos theta` at `theta=pi/2`."
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:parametric-polar-diagnosis",
       "difficulty": "challenge",
       "originality_signature": "double-tracing-negative-radius-conic-diagnosis",
-      "solution_anchor": "sol:parametric-polar-diagnosis"
+      "solution_anchor": "sol:parametric-polar-diagnosis",
+      "prompt": "A polar area solution integrates `r` instead of `r^2/2`. Diagnose it."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:parametric-polar-parametric-slope",
       "exercise_anchor": "exr:parametric-polar-parametric-slope",
-      "solution": "Compute dx/dt and dy/dt first. If dx/dt is nonzero, slope is (dy/dt)/(dx/dt); if dx/dt is zero and dy/dt is nonzero, the tangent is vertical."
+      "solution": "`dy/dx=(dy/dt)/(dx/dt)=3t^2/(2t)=3t/2`."
     },
     {
       "anchor": "sol:parametric-polar-arc-length",
       "exercise_anchor": "exr:parametric-polar-arc-length",
-      "solution": "Use L = integral from a to b of sqrt((dx/dt)^2 + (dy/dt)^2) dt. The bounds are parameter values, and repeated tracing counts repeated length unless the prompt says otherwise."
+      "solution": "Speed is `sqrt(1+4t^2)`, so length is `int_0^1 sqrt(1+4t^2)dt`."
     },
     {
       "anchor": "sol:parametric-polar-graphing",
       "exercise_anchor": "exr:parametric-polar-graphing",
-      "solution": "Choose the angle interval, list zeros and signs of r, mark any negative-radius points in the opposite direction, then use symmetry only as a check."
+      "solution": "Use `(2, pi/3+pi)=(2,4pi/3)`."
     },
     {
       "anchor": "sol:parametric-polar-area",
       "exercise_anchor": "exr:parametric-polar-area",
-      "solution": "Use A = one half integral r(theta)^2 dtheta on the first interval that traces the requested region exactly once; split at intersections or zeros when needed."
+      "solution": "Polar area is `(1/2)int_0^pi (2sin theta)^2 dtheta`."
     },
     {
       "anchor": "sol:parametric-polar-tangent",
       "exercise_anchor": "exr:parametric-polar-tangent",
-      "solution": "Compute dy/dx = (r' sin theta + r cos theta)/(r' cos theta - r sin theta). Numerator zero with denominator nonzero gives a horizontal tangent; denominator zero with numerator nonzero gives a vertical tangent."
+      "solution": "Use `dy/dx=(r prime sin theta + r cos theta)/(r prime cos theta - r sin theta)`. Here `r=1`, `r prime=-1`, so slope is `(-1)/( -1)=1`."
     },
     {
       "anchor": "sol:parametric-polar-diagnosis",
       "exercise_anchor": "exr:parametric-polar-diagnosis",
-      "solution": "Check whether the work discarded the parameter interval, used too long a polar area interval, ignored negative r, divided by zero in a slope formula, or classified a conic before putting it in standard eccentricity form."
+      "solution": "Polar sector area comes from triangular pieces, so the element is `(1/2)r^2 dtheta`, not `r dtheta`."
     }
   ]
 }

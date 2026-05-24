@@ -5,74 +5,80 @@
       "anchor": "exr:derivative-rules-polynomial",
       "difficulty": "routine",
       "originality_signature": "derivative-rules-polynomial-7x4-minus-3sqrtx",
-      "solution_anchor": "sol:derivative-rules-polynomial"
+      "solution_anchor": "sol:derivative-rules-polynomial",
+      "prompt": "Differentiate `f(x)=4x^5-3x^2+7x-9` and name each rule used."
     },
     {
       "type": "concept-check",
       "anchor": "exr:derivative-rules-product-chain-choice",
       "difficulty": "routine",
       "originality_signature": "derivative-rules-product-versus-chain-same-pieces",
-      "solution_anchor": "sol:derivative-rules-product-chain-choice"
+      "solution_anchor": "sol:derivative-rules-product-chain-choice",
+      "prompt": "Differentiate `g(x)=x^2 sin(x^3)` and explain why product and chain rules both appear."
     },
     {
       "type": "derivation",
       "anchor": "exr:derivative-rules-product-proof",
       "difficulty": "medium",
       "originality_signature": "derivative-rules-product-proof-added-term",
-      "solution_anchor": "sol:derivative-rules-product-proof"
+      "solution_anchor": "sol:derivative-rules-product-proof",
+      "prompt": "Use the limit definition to justify the product rule outline for `(fg) prime`."
     },
     {
       "type": "synthesis",
       "anchor": "exr:derivative-rules-rule-stack",
       "difficulty": "medium",
       "originality_signature": "derivative-rules-exp-log-tangent-stack",
-      "solution_anchor": "sol:derivative-rules-rule-stack"
+      "solution_anchor": "sol:derivative-rules-rule-stack",
+      "prompt": "Differentiate `h(x)=ln(1+x^2)/(1+x)` and state the rule order."
     },
     {
       "type": "implicit",
       "anchor": "exr:derivative-rules-implicit",
       "difficulty": "medium",
       "originality_signature": "derivative-rules-implicit-ellipse-line-slope",
-      "solution_anchor": "sol:derivative-rules-implicit"
+      "solution_anchor": "sol:derivative-rules-implicit",
+      "prompt": "For `x^2+xy+y^2=7`, find `dy/dx`."
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:derivative-rules-error-diagnosis",
       "difficulty": "challenge",
       "originality_signature": "derivative-rules-error-dropped-inner-denominator",
-      "solution_anchor": "sol:derivative-rules-error-diagnosis"
+      "solution_anchor": "sol:derivative-rules-error-diagnosis",
+      "prompt": "A solution differentiates `sin(x^2)` as `cos(x^2)`. Identify and fix the error."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:derivative-rules-polynomial",
       "exercise_anchor": "exr:derivative-rules-polynomial",
-      "solution": "For f(x)=7x^4-3sqrt(x)+9 on x>0, rewrite sqrt(x)=x^(1/2). Then f'(x)=28x^3-(3/2)x^(-1/2). The constant term contributes 0, and the domain x>0 is retained for the square-root derivative."
+      "solution": "Use linearity and the power rule: `f prime(x)=20x^4-6x+7`; the constant term differentiates to `0`."
     },
     {
       "anchor": "sol:derivative-rules-product-chain-choice",
       "exercise_anchor": "exr:derivative-rules-product-chain-choice",
-      "solution": "For A(x)=(x^3-2)cos x, the top-level operation is product, so A'=3x^2 cos x-(x^3-2)sin x. For B(x)=cos(x^3-2), the top-level operation is composition, so B'=-sin(x^3-2)(3x^2)."
+      "solution": "Product rule: `2x sin(x^3)+x^2 cos(x^3)*3x^2 = 2x sin(x^3)+3x^4 cos(x^3)`."
     },
     {
       "anchor": "sol:derivative-rules-product-proof",
       "exercise_anchor": "exr:derivative-rules-product-proof",
-      "solution": "Start with f(x+h)g(x+h)-f(x)g(x). Add and subtract f(x+h)g(x), then divide by h. The two terms are f(x+h)(g(x+h)-g(x))/h and g(x)(f(x+h)-f(x))/h. Taking h -> 0 gives f(x)g'(x)+g(x)f'(x), using differentiability to get continuity of f."
+      "solution": "Add and subtract `f(x+h)g(x)`, split the quotient, then take limits to get `f prime(x)g(x)+f(x)g prime(x)`."
     },
     {
       "anchor": "sol:derivative-rules-rule-stack",
       "exercise_anchor": "exr:derivative-rules-rule-stack",
-      "solution": "For Q(x)=e^(3x)ln(2+tan x), use product first. The first factor gives 3e^(3x). The second gives sec^2 x/(2+tan x). Hence Q'=3e^(3x)ln(2+tan x)+e^(3x)sec^2 x/(2+tan x), where tan x is defined and 2+tan x>0."
+      "solution": "Use quotient rule outside and chain rule inside: `h prime=[(1+x)(2x/(1+x^2))-ln(1+x^2)]/(1+x)^2`."
     },
     {
       "anchor": "sol:derivative-rules-implicit",
       "exercise_anchor": "exr:derivative-rules-implicit",
-      "solution": "For 4x^2+y^2=20, differentiating gives 8x+2y dy/dx=0, so dy/dx=-4x/y where y != 0. At (2,2), the slope is -4. The point satisfies the equation, and y is nonzero, so solving for dy/dx is legitimate."
+      "solution": "Differentiate implicitly: `2x + y + x y prime + 2y y prime=0`, so `y prime=-(2x+y)/(x+2y)`."
     },
     {
       "anchor": "sol:derivative-rules-error-diagnosis",
       "exercise_anchor": "exr:derivative-rules-error-diagnosis",
-      "solution": "The answer d/dx ln(1+x^2)=1/(1+x^2) is missing the inner derivative. The outer rule gives 1/u and the inner function u=1+x^2 gives u'=2x, so the correct derivative is 2x/(1+x^2). If this term appears inside a product or quotient, the surrounding rule must still be applied to the original top-level structure."
+      "solution": "The chain rule is missing. Correct derivative: `2x cos(x^2)`."
     }
   ]
 }

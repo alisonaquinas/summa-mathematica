@@ -6,6 +6,7 @@
   trigonometric substitution, partial fractions, strategy selection, numerical
   integration, and improper integrals.
 - Load-bearing topics: technique triggers, alternative-method rejection,
-  partial-fraction setup, numerical/improper classification, and endpoint
-  hypotheses.
+  substitution, integration by parts, trigonometric powers, trigonometric
+  substitution, partial-fraction setup, numerical approximation,
+  improper-integral limits, and endpoint hypotheses.
 - Rights status: repository-owned synthesis; no restricted prose copied.

@@ -5,74 +5,80 @@
       "anchor": "exr:applications-integrals-area",
       "difficulty": "routine",
       "originality_signature": "area-between-curves-small-piece-bounds-units",
-      "solution_anchor": "sol:applications-integrals-area"
+      "solution_anchor": "sol:applications-integrals-area",
+      "prompt": "Find the area between `y=x` and `y=x^2` on `[0,1]`."
     },
     {
       "type": "volume-setup",
       "anchor": "exr:applications-integrals-volume",
       "difficulty": "routine",
       "originality_signature": "washer-shell-slice-direction-axis-check",
-      "solution_anchor": "sol:applications-integrals-volume"
+      "solution_anchor": "sol:applications-integrals-volume",
+      "prompt": "Set up the shell volume when that same region rotates about the `y`-axis."
     },
     {
       "type": "physical-model",
       "anchor": "exr:applications-integrals-work",
       "difficulty": "medium",
       "originality_signature": "variable-force-units-signed-work",
-      "solution_anchor": "sol:applications-integrals-work"
+      "solution_anchor": "sol:applications-integrals-work",
+      "prompt": "A force `F(x)=5x^2` N moves an object from `0` to `2` m. Find work."
     },
     {
       "type": "conceptual-average",
       "anchor": "exr:applications-integrals-average",
       "difficulty": "medium",
       "originality_signature": "average-value-not-endpoint-average",
-      "solution_anchor": "sol:applications-integrals-average"
+      "solution_anchor": "sol:applications-integrals-average",
+      "prompt": "Find average value of `f(x)=1+x` on `[0,4]`."
     },
     {
       "type": "synthesis",
       "anchor": "exr:applications-integrals-mass-moment",
       "difficulty": "challenge",
       "originality_signature": "density-moment-center-of-mass-unit-check",
-      "solution_anchor": "sol:applications-integrals-mass-moment"
+      "solution_anchor": "sol:applications-integrals-mass-moment",
+      "prompt": "For density `rho(x)=2x` on `[0,1]`, find mass and center of mass."
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:applications-integrals-diagnosis",
       "difficulty": "challenge",
       "originality_signature": "bounds-variable-sign-unit-diagnosis",
-      "solution_anchor": "sol:applications-integrals-diagnosis"
+      "solution_anchor": "sol:applications-integrals-diagnosis",
+      "prompt": "A washer setup uses `x`-bounds with `dy`. Diagnose the setup."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:applications-integrals-area",
       "exercise_anchor": "exr:applications-integrals-area",
-      "solution": "Find intersections, choose vertical or horizontal slices, integrate upper minus lower or right minus left, and verify that the integrand is nonnegative on each subinterval."
+      "solution": "Top minus bottom is `x-x^2`; area `int_0^1(x-x^2)dx=1/6`."
     },
     {
       "anchor": "sol:applications-integrals-volume",
       "exercise_anchor": "exr:applications-integrals-volume",
-      "solution": "State the axis first. Perpendicular slices give disks or washers; parallel slices give shells. Bounds must be in the variable used by the differential."
+      "solution": "Use radius `x`, height `x-x^2`, thickness `dx`: `V=2pi int_0^1 x(x-x^2)dx`."
     },
     {
       "anchor": "sol:applications-integrals-work",
       "exercise_anchor": "exr:applications-integrals-work",
-      "solution": "Use W = integral F(x) dx on the displacement interval. The answer has force-distance units, and sign depends on whether force and displacement have the same orientation."
+      "solution": "`W=int_0^2 5x^2 dx = 40/3` joules."
     },
     {
       "anchor": "sol:applications-integrals-average",
       "exercise_anchor": "exr:applications-integrals-average",
-      "solution": "Compute (1/(b-a)) times the integral over [a,b]. The result has the same unit as the function and need not equal the average of endpoint values."
+      "solution": "`(1/4)int_0^4(1+x)dx=(1/4)(4+8)=3`."
     },
     {
       "anchor": "sol:applications-integrals-mass-moment",
       "exercise_anchor": "exr:applications-integrals-mass-moment",
-      "solution": "For a rod, m = integral rho(x) dx and M_y = integral x rho(x) dx. The center is x-bar = M_y/m and should lie inside the rod if density is nonnegative."
+      "solution": "Mass `m=int_0^1 2x dx=1`; moment `int_0^1 2x^2 dx=2/3`; center `2/3`."
     },
     {
       "anchor": "sol:applications-integrals-diagnosis",
       "exercise_anchor": "exr:applications-integrals-diagnosis",
-      "solution": "Check four failure points: the slice variable does not match the bounds, a radius is measured from the wrong axis, a signed integral is used for a positive quantity, or the final unit does not match the requested quantity."
+      "solution": "Bounds must match the differential variable. Either change to `dx` slices or rewrite the radii and bounds in terms of `y`."
     }
   ]
 }

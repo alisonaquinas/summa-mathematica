@@ -23,5 +23,52 @@
     ],
     "answer": "The upward flux is `3`.",
     "check": "Reversing the orientation would give `-3`."
+  },
+  {
+    "id": "ex:parametric-cylinder-surface",
+    "problem": "Find lateral area of `x^2+y^2=4`, `0<=z<=3`.",
+    "setup": "Parametrize by angle and height.",
+    "steps": [
+      "`r(theta,z)=<2cos theta,2sin theta,z>`.",
+      "`|r_theta x r_z|=2`.",
+      "Integrate over `0<=theta<=2pi`, `0<=z<=3`."
+    ],
+    "answer": "`12pi`.",
+    "check": "Equals circumference times height."
+  },
+  {
+    "id": "ex:closed-surface-flux-direct",
+    "problem": "Find outward flux of `F=<x,y,z>` through sphere radius `a`.",
+    "setup": "Use outward unit normal `<x,y,z>/a`.",
+    "steps": [
+      "On sphere, `F dot n=a`.",
+      "Multiply by sphere area `4pi a^2`."
+    ],
+    "answer": "`4pi a^3`.",
+    "check": "Divergence theorem gives the same value."
+  },
+  {
+    "id": "ex:surface-stokes-routing",
+    "problem": "Compute circulation of `F=<-y/2,x/2,0>` around the unit circle in `z=0`.",
+    "setup": "Use Stokes on the flat disk.",
+    "steps": [
+      "`curl F=<0,0,1>`.",
+      "Dot with upward normal gives `1`.",
+      "Integrate over unit disk."
+    ],
+    "answer": "`pi`.",
+    "check": "Boundary orientation must match the normal."
+  },
+  {
+    "id": "ex:surface-divergence-routing",
+    "problem": "Compute outward flux of `F=<x,y,z>` through the box `[0,1]x[0,2]x[0,3]`.",
+    "setup": "Use divergence theorem.",
+    "steps": [
+      "`div F=3`.",
+      "Box volume is `6`.",
+      "Flux is `18`."
+    ],
+    "answer": "`18`.",
+    "check": "Surface must be closed."
   }
 ]

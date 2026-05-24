@@ -5,98 +5,106 @@
       "anchor": "exr:fubini-tonelli-intuition",
       "difficulty": "routine",
       "originality_signature": "calculus-ch14-fubini-tonelli-intuition",
-      "solution_anchor": "sol:fubini-tonelli-intuition"
+      "solution_anchor": "sol:fubini-tonelli-intuition",
+      "prompt": "Explain when order of integration can be changed for a continuous function on a bounded region."
     },
     {
       "type": "calculation",
       "anchor": "exr:multiple-integral-rectangle",
       "difficulty": "routine",
       "originality_signature": "calculus-ch14-rectangle-integral",
-      "solution_anchor": "sol:multiple-integral-rectangle"
+      "solution_anchor": "sol:multiple-integral-rectangle",
+      "prompt": "Compute `int_0^1 int_0^2 (x+y) dy dx`."
     },
     {
       "type": "region-setup",
       "anchor": "exr:multiple-integral-order-change",
       "difficulty": "medium",
       "originality_signature": "calculus-ch14-order-change-region",
-      "solution_anchor": "sol:multiple-integral-order-change"
+      "solution_anchor": "sol:multiple-integral-order-change",
+      "prompt": "Rewrite region `0<=x<=1`, `x<=y<=1` with `dy` outermost."
     },
     {
       "type": "coordinate-change",
       "anchor": "exr:polar-coordinate-jacobian",
       "difficulty": "medium",
       "originality_signature": "calculus-ch14-polar-jacobian",
-      "solution_anchor": "sol:polar-coordinate-jacobian"
+      "solution_anchor": "sol:polar-coordinate-jacobian",
+      "prompt": "Set up area of disk `x^2+y^2<=9` in polar coordinates."
     },
     {
       "type": "derivation",
       "anchor": "exr:linear-change-jacobian",
       "difficulty": "challenge",
       "originality_signature": "calculus-ch14-linear-change-jacobian",
-      "solution_anchor": "sol:linear-change-jacobian"
+      "solution_anchor": "sol:linear-change-jacobian",
+      "prompt": "If `x=2u`, `y=3v`, what Jacobian factor appears?"
     },
     {
       "type": "triple-integral",
       "anchor": "exr:cylindrical-spherical-selection",
       "difficulty": "challenge",
       "originality_signature": "calculus-ch14-coordinate-solid-selection",
-      "solution_anchor": "sol:cylindrical-spherical-selection"
+      "solution_anchor": "sol:cylindrical-spherical-selection",
+      "prompt": "Choose coordinates for a solid cylinder `x^2+y^2<=4`, `0<=z<=5`."
     },
     {
       "type": "application-modeling",
       "anchor": "exr:mass-center-model",
       "difficulty": "medium",
       "originality_signature": "calculus-ch14-mass-center-model",
-      "solution_anchor": "sol:mass-center-model"
+      "solution_anchor": "sol:mass-center-model",
+      "prompt": "Set up mass for density `rho=x+y` on rectangle `[0,1]x[0,2]`."
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:missing-jacobian-error",
       "difficulty": "medium",
       "originality_signature": "calculus-ch14-missing-jacobian-error",
-      "solution_anchor": "sol:missing-jacobian-error"
+      "solution_anchor": "sol:missing-jacobian-error",
+      "prompt": "A polar integral for area uses `dr dtheta` without `r`. Diagnose it."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:fubini-tonelli-intuition",
       "exercise_anchor": "exr:fubini-tonelli-intuition",
-      "solution": "For continuous functions on the chapter's bounded regions, Fubini permits iterated evaluation; for nonnegative integrands, the Tonelli intuition is that changing order does not depend on cancellation."
+      "solution": "Continuity on a bounded region gives integrability; describe the same region with new bounds, then integrate in the new order."
     },
     {
       "anchor": "sol:multiple-integral-rectangle",
       "exercise_anchor": "exr:multiple-integral-rectangle",
-      "solution": "Use constant bounds for the rectangular region, integrate the inner variable first, and check that the answer has integrand units times area."
+      "solution": "Inner integral gives `2x+2`; outer integral gives `1+2=3`."
     },
     {
       "anchor": "sol:multiple-integral-order-change",
       "exercise_anchor": "exr:multiple-integral-order-change",
-      "solution": "Translate the original bounds into inequalities for the region, solve those inequalities for the new inner variable, and verify with a boundary point and an interior point."
+      "solution": "Equivalent: `0<=y<=1`, `0<=x<=y`."
     },
     {
       "anchor": "sol:polar-coordinate-jacobian",
       "exercise_anchor": "exr:polar-coordinate-jacobian",
-      "solution": "Use x=r cos(theta), y=r sin(theta), rewrite circular boundaries in r and theta, and include dA=r dr dtheta."
+      "solution": "`int_0^(2pi) int_0^3 r dr dtheta`; the Jacobian is `r`."
     },
     {
       "anchor": "sol:linear-change-jacobian",
       "exercise_anchor": "exr:linear-change-jacobian",
-      "solution": "Compute the determinant of the matrix of partial derivatives of x and y with respect to the new variables, take its absolute value, and multiply the transformed integrand by that area factor."
+      "solution": "Absolute determinant is `|2*3-0|=6`, so `dA=6 dudv`."
     },
     {
       "anchor": "sol:cylindrical-spherical-selection",
       "exercise_anchor": "exr:cylindrical-spherical-selection",
-      "solution": "Choose cylindrical coordinates for vertical-axis circular symmetry and spherical coordinates when distance from the origin or cones through the origin control the region; then attach r or rho^2 sin(phi) as the volume factor."
+      "solution": "Cylindrical coordinates match the circular base: `0<=r<=2`, `0<=theta<=2pi`, `0<=z<=5`."
     },
     {
       "anchor": "sol:mass-center-model",
       "exercise_anchor": "exr:mass-center-model",
-      "solution": "Compute mass by integrating density over the region; compute a center coordinate by integrating coordinate times density and dividing by total mass."
+      "solution": "Mass is `int_0^1 int_0^2 (x+y) dy dx` with bounds matching the region."
     },
     {
       "anchor": "sol:missing-jacobian-error",
       "exercise_anchor": "exr:missing-jacobian-error",
-      "solution": "The setup is incomplete if it changes coordinates but keeps dA or dV unchanged; insert the appropriate absolute Jacobian factor before evaluating."
+      "solution": "Polar coordinate area elements scale by radius; the correct element is `r dr dtheta`."
     }
   ]
 }

@@ -91,6 +91,21 @@ against it.
 | Flux of a field | `int_S F dot n dS` | `r_u x r_v` | sign matters |
 | Graph surface `z=g(x,y)` | `int_int_D f(x,y,g) sqrt(1+g_x^2+g_y^2) dA` | graph area factor | no sign unless flux |
 
+Stokes's theorem and the divergence theorem are routing tools for harder flux
+and circulation problems. Stokes converts circulation around a boundary curve
+into flux of curl through any oriented surface with that boundary:
+
+`oint_boundary(S) F dot dr = int_S curl(F) dot n dS`.
+
+The divergence theorem converts outward flux through a closed surface into a
+triple integral over the enclosed solid:
+
+`int_S F dot n dS = int_int_int_E div(F) dV`.
+
+Use Stokes when the boundary is easier than the surface or vice versa. Use the
+divergence theorem only for closed surfaces with outward orientation and a
+field smooth on the enclosed solid.
+
 > [!thm] Surface integral test {#thm:calculus-sequence-surface-integral-test}
 > A surface-integral setup is complete when it states the surface, parameter
 > region, area or oriented-area factor, integrand, and orientation convention
@@ -143,6 +158,76 @@ against it.
 > **Answer.** The upward flux is `3`.
 >
 > **Check.** Reversing the orientation would give `-3`.
+
+> [!example] Parametrized cylinder surface area {#ex:parametric-cylinder-surface}
+> **Problem.** Find the lateral surface area of the cylinder `x^2+y^2=4`,
+> `0<=z<=3`.
+>
+> **Setup.** Parametrize the side by `r(theta,z)=<2cos theta,2sin theta,z>`.
+>
+> **Steps.**
+>
+> 1. `r_theta=<-2sin theta,2cos theta,0>` and `r_z=<0,0,1>`.
+> 2. `|r_theta x r_z|=2`.
+> 3. The parameter region is `0<=theta<=2pi`, `0<=z<=3`.
+> 4. Surface area is `int_0^3 int_0^(2pi) 2 dtheta dz=12pi`.
+>
+> **Answer.** The lateral area is `12pi`.
+>
+> **Check.** This agrees with circumference `4pi` times height `3`.
+
+> [!example] Closed surface flux by direct normals {#ex:closed-surface-flux-direct}
+> **Problem.** Find the outward flux of `F=<x,y,z>` through the sphere
+> `x^2+y^2+z^2=a^2`.
+>
+> **Setup.** On the sphere, the outward unit normal is
+> `n=<x,y,z>/a`.
+>
+> **Steps.**
+>
+> 1. `F dot n = <x,y,z> dot <x,y,z>/a = a`.
+> 2. The sphere area is `4pi a^2`.
+> 3. Flux is `a(4pi a^2)=4pi a^3`.
+>
+> **Answer.** The outward flux is `4pi a^3`.
+>
+> **Check.** The divergence theorem gives the same result because
+> `div F=3` and the ball volume is `4pi a^3/3`.
+
+> [!example] Stokes theorem routing {#ex:surface-stokes-routing}
+> **Problem.** Let `F=<-y/2,x/2,0>` and let `C` be the unit circle in the
+> plane `z=0`, oriented counterclockwise as seen from above. Compute
+> `oint_C F dot dr`.
+>
+> **Setup.** Use the flat disk with upward normal.
+>
+> **Steps.**
+>
+> 1. `curl F=<0,0,1>`.
+> 2. `curl F dot n=1` on the disk.
+> 3. Stokes's theorem gives `int_int_D 1 dA=pi`.
+>
+> **Answer.** The circulation is `pi`.
+>
+> **Check.** The boundary orientation matches the upward normal by the
+> right-hand rule.
+
+> [!example] Divergence theorem routing {#ex:surface-divergence-routing}
+> **Problem.** Compute outward flux of `F=<x,y,z>` through the boundary of the
+> box `0<=x<=1`, `0<=y<=2`, `0<=z<=3`.
+>
+> **Setup.** The surface is closed and outward oriented, so use divergence.
+>
+> **Steps.**
+>
+> 1. `div F = 1+1+1=3`.
+> 2. The box volume is `1*2*3=6`.
+> 3. The flux is `int_int_int_E 3 dV = 18`.
+>
+> **Answer.** The outward flux is `18`.
+>
+> **Check.** A closed surface was required; a single face would not qualify for
+> the divergence theorem by itself.
 
 ## Working Method
 

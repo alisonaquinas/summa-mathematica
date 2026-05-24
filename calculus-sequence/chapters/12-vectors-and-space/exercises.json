@@ -5,62 +5,67 @@
       "anchor": "exr:vectors-displacement-unit",
       "difficulty": "routine",
       "originality_signature": "vectors-displacement-unit-original-2026-05-24",
-      "solution_anchor": "sol:vectors-displacement-unit"
+      "solution_anchor": "sol:vectors-displacement-unit",
+      "prompt": "Find displacement from `P=(1,2,3)` to `Q=(3,1,5)` and its length."
     },
     {
       "type": "concept-check",
       "anchor": "exr:vectors-point-versus-vector",
       "difficulty": "routine",
       "originality_signature": "vectors-point-versus-vector-original-2026-05-24",
-      "solution_anchor": "sol:vectors-point-versus-vector"
+      "solution_anchor": "sol:vectors-point-versus-vector",
+      "prompt": "Explain why `(1,2,3)` can mean point or vector only after context is stated."
     },
     {
       "type": "derivation",
       "anchor": "exr:vectors-projection-check",
       "difficulty": "medium",
       "originality_signature": "vectors-projection-check-original-2026-05-24",
-      "solution_anchor": "sol:vectors-projection-check"
+      "solution_anchor": "sol:vectors-projection-check",
+      "prompt": "Project `a=<3,4,0>` onto `b=<1,0,0>`."
     },
     {
       "type": "synthesis",
       "anchor": "exr:vectors-plane-distance",
       "difficulty": "medium",
       "originality_signature": "vectors-plane-distance-original-2026-05-24",
-      "solution_anchor": "sol:vectors-plane-distance"
+      "solution_anchor": "sol:vectors-plane-distance",
+      "prompt": "Find distance from `(0,0,0)` to plane `2x-y+2z=6`."
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:vectors-cross-orientation-error",
       "difficulty": "challenge",
       "originality_signature": "vectors-cross-orientation-error-original-2026-05-24",
-      "solution_anchor": "sol:vectors-cross-orientation-error"
+      "solution_anchor": "sol:vectors-cross-orientation-error",
+      "prompt": "A solution claims `i x j=-k`. Diagnose it."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:vectors-displacement-unit",
       "exercise_anchor": "exr:vectors-displacement-unit",
-      "solution": "For P=(-1,2,4) and Q=(3,0,5), the displacement is <4,-2,1>, its length is sqrt(21), and the unit vector is <4,-2,1>/sqrt(21). The check is that the unit vector has magnitude 1."
+      "solution": "Displacement `Q-P=<2,-1,2>`; length `sqrt(4+1+4)=3`."
     },
     {
       "anchor": "sol:vectors-point-versus-vector",
       "exercise_anchor": "exr:vectors-point-versus-vector",
-      "solution": "A point names a location, a position vector starts at the origin and ends at that location, and a displacement vector compares two points. The same component list can represent different objects only after its role is stated."
+      "solution": "A point locates position; a vector represents displacement. The same coordinates can represent either, but operations and meanings differ."
     },
     {
       "anchor": "sol:vectors-projection-check",
       "exercise_anchor": "exr:vectors-projection-check",
-      "solution": "Project v onto u by ((v dot u)/(u dot u))u. The error check is to subtract the projection from v and verify that the remainder has dot product zero with u."
+      "solution": "Projection is `(a dot b)/(b dot b)b = 3<1,0,0>=<3,0,0>`."
     },
     {
       "anchor": "sol:vectors-plane-distance",
       "exercise_anchor": "exr:vectors-plane-distance",
-      "solution": "Use a cross product of two in-plane directions to get a normal, write n dot (x-P0)=0, then use |Ax1+By1+Cz1-D|/sqrt(A^2+B^2+C^2) for the distance. Substituting the original points checks incidence."
+      "solution": "Distance is `| -6 |/sqrt(4+1+4)=6/3=2`."
     },
     {
       "anchor": "sol:vectors-cross-orientation-error",
       "exercise_anchor": "exr:vectors-cross-orientation-error",
-      "solution": "Switching u cross v to v cross u reverses the normal. The magnitude and area stay the same, but an oriented normal, surface orientation, or signed flux calculation changes sign."
+      "solution": "Right-hand orientation gives `i x j=k`; reversing order gives `j x i=-k`."
     }
   ]
 }

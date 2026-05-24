@@ -5,6 +5,7 @@
   parts, partial fractions, improper integral check.
 - Theorem: integral techniques test.
 - Examples: choosing parts over substitution; partial fractions after division
-  check.
+  check; trigonometric powers; trigonometric substitution; Simpson
+  approximation; improper-integral convergence.
 - Practice: classification, method selection, rational setup, improper limits,
   and endpoint error diagnosis.

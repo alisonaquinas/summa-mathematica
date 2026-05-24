@@ -23,5 +23,52 @@
     ],
     "answer": "The weighted length is `3sqrt(5)/2`.",
     "check": "Reversing the parametrization would not change this scalar line\nintegral."
+  },
+  {
+    "id": "ex:line-integral-potential-endpoints",
+    "problem": "Compute work for `F=<2x+y,x+2y>` from `(0,0)` to `(1,2)`.",
+    "setup": "Find a potential.",
+    "steps": [
+      "Integrate `phi_x=2x+y` to get `phi=x^2+xy+h(y)`.",
+      "Match `phi_y=x+2y` to get `h=y^2`.",
+      "Compute endpoint difference."
+    ],
+    "answer": "`7`.",
+    "check": "Potential exists on the whole plane."
+  },
+  {
+    "id": "ex:line-integral-closed-circulation",
+    "problem": "Compute circulation of `F=<-y,x>` around the unit circle counterclockwise.",
+    "setup": "Parametrize the unit circle.",
+    "steps": [
+      "`r=<cos t,sin t>`, `r prime=<-sin t,cos t>`.",
+      "`F(r)=<-sin t,cos t>`.",
+      "Dot product is `1`; integrate over `[0,2pi]`."
+    ],
+    "answer": "`2pi`.",
+    "check": "Orientation controls sign."
+  },
+  {
+    "id": "ex:line-integral-path-comparison",
+    "problem": "Compare work for `F=<y,0>` from `(0,0)` to `(1,1)` along two paths.",
+    "setup": "Compute straight path and broken path.",
+    "steps": [
+      "Straight path gives `int_0^1 t dt=1/2`.",
+      "Right-then-up path gives `0`."
+    ],
+    "answer": "The field is path dependent.",
+    "check": "Same endpoints with different work rule out path independence."
+  },
+  {
+    "id": "ex:line-integral-green-theorem",
+    "problem": "Use Green theorem for `F=<-y/2,x/2>` around a positive simple closed curve enclosing area `A`.",
+    "setup": "Convert circulation to area integral.",
+    "steps": [
+      "`Q_x=1/2`, `P_y=-1/2`.",
+      "`Q_x-P_y=1`.",
+      "Integrate `1` over the region."
+    ],
+    "answer": "Circulation equals `A`.",
+    "check": "Closed planar hypotheses are required."
   }
 ]

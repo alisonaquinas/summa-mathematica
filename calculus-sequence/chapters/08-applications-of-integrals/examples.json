@@ -34,5 +34,63 @@
     ],
     "answer": "$W=6(0.16-0.01)=0.9$ joules.",
     "check": "Newtons times meters are joules, and the positive answer matches a\nstretching force acting in the direction of displacement."
+  },
+  {
+    "id": "ex:applications-integrals-shell-washer-contrast",
+    "problem": "Rotate the region bounded by `y=x` and `y=x^2` about the `y`-axis; set up shell and washer integrals.",
+    "setup": "Vertical slices make shells; horizontal slices make washers.",
+    "steps": [
+      "Shells: `V=2pi int_0^1 x(x-x^2) dx`.",
+      "Washers: solve for `x` to get radii `sqrt(y)` and `y`.",
+      "Washer setup: `V=pi int_0^1 (y-y^2) dy`."
+    ],
+    "answer": "Both compute the same volume; shells avoid inverse curves.",
+    "check": "Each setup uses bounds matching its differential."
+  },
+  {
+    "id": "ex:applications-integrals-arc-length",
+    "problem": "Find the length of `y=(2/3)x^(3/2)` on `[0,1]`.",
+    "setup": "Use `L=int sqrt(1+(f prime)^2) dx`.",
+    "steps": [
+      "`f prime(x)=sqrt(x)`.",
+      "Integrate `int_0^1 sqrt(1+x) dx`.",
+      "Evaluate `(2/3)(2^(3/2)-1)`."
+    ],
+    "answer": "`(2/3)(2^(3/2)-1)`.",
+    "check": "Length is greater than the horizontal distance."
+  },
+  {
+    "id": "ex:applications-integrals-surface-area",
+    "problem": "Rotate `y=x`, `0<=x<=2`, about the `x`-axis.",
+    "setup": "Use radius `x` and arc-length factor `sqrt(2)`.",
+    "steps": [
+      "Write `S=2pi int_0^2 x sqrt(2) dx`.",
+      "Evaluate the integral."
+    ],
+    "answer": "`4pi sqrt(2)`.",
+    "check": "Matches cone lateral area."
+  },
+  {
+    "id": "ex:applications-integrals-center-of-mass",
+    "problem": "A rod on `[0,2]` has density `rho(x)=1+x`; find mass and center of mass.",
+    "setup": "Use `m=int rho dx` and `xbar=(int x rho dx)/m`.",
+    "steps": [
+      "`m=int_0^2(1+x)dx=4`.",
+      "`M_y=int_0^2 x(1+x)dx=14/3`.",
+      "`xbar=(14/3)/4=7/6`."
+    ],
+    "answer": "Mass `4`; center of mass `7/6`.",
+    "check": "The balance point lies right of the midpoint because density increases."
+  },
+  {
+    "id": "ex:applications-integrals-signed-total",
+    "problem": "For velocity `v(t)=t-1` on `[0,2]`, find displacement and total distance.",
+    "setup": "Use signed velocity for displacement and speed for distance.",
+    "steps": [
+      "Displacement is `int_0^2(t-1)dt=0`.",
+      "Distance splits at `t=1`: `int_0^1(1-t)dt+int_1^2(t-1)dt=1`."
+    ],
+    "answer": "Displacement `0`; distance `1`.",
+    "check": "Cancellation is intended only for displacement."
   }
 ]

@@ -12,10 +12,14 @@ between scalar accumulation with `ds` and vector-field work with `dr`.
 3. Orientation and path reversal.
 4. Conservative fields and path independence.
 5. Fundamental theorem for line integrals.
-6. Worked checks for work and weighted length.
+6. Green theorem as a bridge from closed circulation to region integrals.
+7. Worked checks for work, weighted length, potential endpoints, closed
+   circulation, path comparison, and Green theorem routing.
 
 ## Transfer Checks
 
 - The learner can choose `ds` or `dr` from the meaning of the task.
 - The learner can parametrize a curve and identify the correct factor.
 - The learner can explain when endpoints determine a line integral.
+- The learner can route closed planar circulation to Green theorem when
+  hypotheses hold.

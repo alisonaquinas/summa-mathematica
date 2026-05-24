@@ -157,6 +157,22 @@ makes radius, height, and bounds simple in the variable being integrated.
 > **Answer.** $V=8\pi$ cubic units.
 > **Check.** The radius has length units, so $\pi r^2\,dx$ has cubic units.
 
+> [!example] Shells versus washers {#ex:applications-integrals-shell-washer-contrast}
+> **Problem.** The region bounded by $y=x$ and $y=x^2$ is rotated about the
+> $y$-axis. Set up a shell integral and a washer integral for the volume.
+> **Setup.** The curves meet at $x=0$ and $x=1$. Vertical slices are parallel
+> to the axis, so they form shells. Horizontal slices are perpendicular to the
+> axis, so they form washers.
+> **Steps.**
+> 1. Shells: radius $x$, height $x-x^2$, bounds $0\le x\le1$.
+> 2. The shell setup is $V=2\pi\int_0^1 x(x-x^2)\,dx$.
+> 3. Washers require solving for $x$: right radius $\sqrt{y}$ and inner radius
+>    $y$, for $0\le y\le1$.
+> 4. The washer setup is $V=\pi\int_0^1((\sqrt{y})^2-y^2)\,dy$.
+> **Answer.** Both integrals compute the same volume; shells avoid solving for
+> both inverse curves.
+> **Check.** Shell bounds are $x$-values and washer bounds are $y$-values.
+
 For arc length, the small piece is not a rectangle. A small change $dx$
 combined with a vertical change $dy=f'(x)\,dx$ gives a small segment length
 
@@ -179,6 +195,28 @@ $$
 
 The radius must be a distance from the axis, not merely the displayed function.
 For another axis, replace $f(x)$ with the appropriate distance to that axis.
+
+> [!example] Arc length {#ex:applications-integrals-arc-length}
+> **Problem.** Find the length of $y=\frac{2}{3}x^{3/2}$ on $0\le x\le1$.
+> **Setup.** Use $L=\int_a^b\sqrt{1+(f'(x))^2}\,dx$.
+> **Steps.**
+> 1. $f'(x)=\sqrt{x}$.
+> 2. The length integral is $\int_0^1\sqrt{1+x}\,dx$.
+> 3. Integrate: $\left.\frac{2}{3}(1+x)^{3/2}\right|_0^1$.
+> **Answer.** $L=\frac{2}{3}(2^{3/2}-1)$.
+> **Check.** The answer is greater than the horizontal distance $1$, as it
+> should be for a nonhorizontal curve.
+
+> [!example] Surface area of revolution {#ex:applications-integrals-surface-area}
+> **Problem.** Rotate $y=x$ on $0\le x\le2$ about the $x$-axis. Find the
+> surface area.
+> **Setup.** Radius is $y=x$, and $ds=\sqrt{1+(1)^2}\,dx=\sqrt{2}\,dx$.
+> **Steps.**
+> 1. Use $S=2\pi\int_0^2 x\sqrt{2}\,dx$.
+> 2. Compute $2\pi\sqrt{2}\left[x^2/2\right]_0^2$.
+> **Answer.** $S=4\pi\sqrt{2}$.
+> **Check.** This matches the lateral area of a cone with radius $2$ and slant
+> height $2\sqrt{2}$.
 
 ## Average Value And Physical Accumulation
 
@@ -234,6 +272,30 @@ hull of the object when density is nonnegative.
 > **Answer.** $W=6(0.16-0.01)=0.9$ joules.
 > **Check.** Newtons times meters are joules, and the positive answer matches a
 > stretching force acting in the direction of displacement.
+
+> [!example] Mass and center of mass {#ex:applications-integrals-center-of-mass}
+> **Problem.** A rod on $0\le x\le2$ has density $\rho(x)=1+x$ kg/m. Find its
+> mass and center of mass.
+> **Setup.** Use $m=\int_0^2\rho(x)\,dx$ and
+> $\bar{x}=\frac{1}{m}\int_0^2x\rho(x)\,dx$.
+> **Steps.**
+> 1. $m=\int_0^2(1+x)\,dx=\left[x+x^2/2\right]_0^2=4$ kg.
+> 2. $M_y=\int_0^2x(1+x)\,dx=\int_0^2(x+x^2)\,dx=2+8/3=14/3$ kg-m.
+> 3. $\bar{x}=M_y/m=(14/3)/4=7/6$ m.
+> **Answer.** The center of mass is at $x=7/6$.
+> **Check.** Since density is larger near $x=2$, the balance point lies to the
+> right of the midpoint $1$.
+
+> [!example] Signed versus total accumulation {#ex:applications-integrals-signed-total}
+> **Problem.** A particle has velocity $v(t)=t-1$ on $0\le t\le2$. Find
+> displacement and total distance.
+> **Setup.** Displacement uses signed velocity. Total distance uses speed
+> $|v(t)|$ and must split at $t=1$.
+> **Steps.**
+> 1. Displacement is $\int_0^2(t-1)\,dt=0$.
+> 2. Distance is $\int_0^1(1-t)\,dt+\int_1^2(t-1)\,dt=1/2+1/2=1$.
+> **Answer.** Displacement is `0`; total distance is `1`.
+> **Check.** Cancellation is intended for displacement but not for distance.
 
 ## Model Checks
 

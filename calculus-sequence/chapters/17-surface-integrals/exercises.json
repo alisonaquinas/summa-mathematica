@@ -5,62 +5,67 @@
       "anchor": "exr:surface-integral-scalar-or-flux",
       "difficulty": "routine",
       "originality_signature": "calculus-ch17-scalar-flux-choice",
-      "solution_anchor": "sol:surface-integral-scalar-or-flux"
+      "solution_anchor": "sol:surface-integral-scalar-or-flux",
+      "prompt": "Choose scalar surface integral or flux for paint amount on a surface."
     },
     {
       "type": "calculation",
       "anchor": "exr:graph-surface-area",
       "difficulty": "routine",
       "originality_signature": "calculus-ch17-graph-area",
-      "solution_anchor": "sol:graph-surface-area"
+      "solution_anchor": "sol:graph-surface-area",
+      "prompt": "Set up area of `z=x+y` over unit square."
     },
     {
       "type": "calculation",
       "anchor": "exr:parametric-surface-factor",
       "difficulty": "medium",
       "originality_signature": "calculus-ch17-parametric-factor",
-      "solution_anchor": "sol:parametric-surface-factor"
+      "solution_anchor": "sol:parametric-surface-factor",
+      "prompt": "For `r(u,v)=<u,v,u+v>`, compute `|r_u x r_v|`."
     },
     {
       "type": "calculation",
       "anchor": "exr:flux-orientation",
       "difficulty": "medium",
       "originality_signature": "calculus-ch17-flux-orientation",
-      "solution_anchor": "sol:flux-orientation"
+      "solution_anchor": "sol:flux-orientation",
+      "prompt": "How does reversing a surface normal affect flux?"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:surface-factor-error",
       "difficulty": "medium",
       "originality_signature": "calculus-ch17-surface-factor-error",
-      "solution_anchor": "sol:surface-factor-error"
+      "solution_anchor": "sol:surface-factor-error",
+      "prompt": "A solution integrates over the projection without a graph area factor. Fix it."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:surface-integral-scalar-or-flux",
       "exercise_anchor": "exr:surface-integral-scalar-or-flux",
-      "solution": "Use a scalar surface integral for density, mass, or area; use a flux integral for a vector field crossing an oriented surface."
+      "solution": "Use scalar `int_S rho dS`; paint amount has no orientation sign."
     },
     {
       "anchor": "sol:graph-surface-area",
       "exercise_anchor": "exr:graph-surface-area",
-      "solution": "For `z=g(x,y)`, integrate `sqrt(1+g_x^2+g_y^2)` over the projection region."
+      "solution": "Area factor `sqrt(1+1^2+1^2)=sqrt(3)`; integral `int_0^1 int_0^1 sqrt(3)dA`."
     },
     {
       "anchor": "sol:parametric-surface-factor",
       "exercise_anchor": "exr:parametric-surface-factor",
-      "solution": "Compute `r_u` and `r_v`; the scalar surface factor is `|r_u x r_v|`."
+      "solution": "`r_u=<1,0,1>`, `r_v=<0,1,1>`, cross `<-1,-1,1>`, length `sqrt(3)`."
     },
     {
       "anchor": "sol:flux-orientation",
       "exercise_anchor": "exr:flux-orientation",
-      "solution": "Use the oriented normal specified by the problem; reversing the normal reverses the flux sign."
+      "solution": "It multiplies the flux by `-1` because `F dot n` changes sign."
     },
     {
       "anchor": "sol:surface-factor-error",
       "exercise_anchor": "exr:surface-factor-error",
-      "solution": "The projection area is not generally the surface area; insert the graph or cross-product factor before integrating."
+      "solution": "For `z=g(x,y)`, include `sqrt(1+g_x^2+g_y^2)` for scalar surface area or mass."
     }
   ]
 }

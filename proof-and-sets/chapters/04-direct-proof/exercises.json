@@ -1,30 +1,54 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:direct-proof-concept",
+      "type": "given-to-show",
+      "anchor": "exr:direct-proof-given-to-show",
       "difficulty": "routine",
-      "originality_signature": "direct-proof-concept-original",
-      "solution_anchor": "sol:direct-proof-concept"
+      "originality_signature": "proof-sets-ch04-direct-given-to-show",
+      "solution_anchor": "sol:direct-proof-given-to-show"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:direct-proof-synthesis",
+      "type": "proof",
+      "anchor": "exr:direct-proof-divisibility",
       "difficulty": "medium",
-      "originality_signature": "direct-proof-synthesis-original",
-      "solution_anchor": "sol:direct-proof-synthesis"
+      "originality_signature": "proof-sets-ch04-direct-divisibility",
+      "solution_anchor": "sol:direct-proof-divisibility"
+    },
+    {
+      "type": "proof",
+      "anchor": "exr:direct-proof-subset-chain",
+      "difficulty": "medium",
+      "originality_signature": "proof-sets-ch04-direct-subset-chain",
+      "solution_anchor": "sol:direct-proof-subset-chain"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:direct-proof-assumes-conclusion",
+      "difficulty": "medium",
+      "originality_signature": "proof-sets-ch04-direct-assumes-conclusion",
+      "solution_anchor": "sol:direct-proof-assumes-conclusion"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:direct-proof-concept",
-      "exercise_anchor": "exr:direct-proof-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:direct-proof-given-to-show",
+      "exercise_anchor": "exr:direct-proof-given-to-show",
+      "solution": "List the hypothesis as usable data and rewrite the conclusion as the exact definition or condition that must be reached."
     },
     {
-      "anchor": "sol:direct-proof-synthesis",
-      "exercise_anchor": "exr:direct-proof-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:direct-proof-divisibility",
+      "exercise_anchor": "exr:direct-proof-divisibility",
+      "solution": "Introduce an arbitrary integer satisfying the divisibility hypothesis, write it in the required form, then factor the expression into the form demanded by the conclusion."
+    },
+    {
+      "anchor": "sol:direct-proof-subset-chain",
+      "exercise_anchor": "exr:direct-proof-subset-chain",
+      "solution": "Let x be arbitrary in the first set, use the first containment to move x to the middle set, then use the second containment to move x to the final set."
+    },
+    {
+      "anchor": "sol:direct-proof-assumes-conclusion",
+      "exercise_anchor": "exr:direct-proof-assumes-conclusion",
+      "solution": "The proof is circular if it treats the target conclusion as available data; replace that move by expanding the hypothesis and deriving the target condition."
     }
   ]
 }

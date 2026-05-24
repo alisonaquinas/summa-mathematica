@@ -1,15 +1,53 @@
 {
   "chapter": "02-sets-and-membership",
   "definitions": [
-    {"id": "def:set", "term": "set"},
-    {"id": "def:subset", "term": "subset"}
+    {
+      "id": "def:set",
+      "deps": [
+        "def:statement"
+      ]
+    },
+    {
+      "id": "def:element",
+      "deps": [
+        "def:set"
+      ]
+    },
+    {
+      "id": "def:set-builder-notation",
+      "deps": [
+        "def:set",
+        "def:element"
+      ]
+    },
+    {
+      "id": "def:subset",
+      "deps": [
+        "def:set",
+        "def:element"
+      ]
+    },
+    {
+      "id": "def:empty-set",
+      "deps": [
+        "def:set"
+      ]
+    }
   ],
   "theorems": [
-    {"id": "thm:set-equality-test", "term": "set equality test"}
+    {
+      "id": "thm:set-equality-test",
+      "deps": [
+        "def:subset"
+      ]
+    }
   ],
   "exports": [
     "def:set",
+    "def:element",
+    "def:set-builder-notation",
     "def:subset",
+    "def:empty-set",
     "thm:set-equality-test"
   ]
 }

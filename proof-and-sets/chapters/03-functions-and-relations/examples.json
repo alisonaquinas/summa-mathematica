@@ -1,10 +1,26 @@
 [
   {
     "id": "ex:function-check",
-    "problem": "Check whether a color-to-number assignment is a function.",
-    "setup": "Each input color has one listed output.",
-    "steps": ["Red maps to 2.", "Blue maps to 2.", "Green maps to 3."],
-    "answer": "The rule is a function.",
-    "check": "Each input has exactly one output."
+    "problem": "Let `A = {red, blue, green}` and `B = {1,2,3}`. The relation\n`R = {(red,2),(blue,2),(green,3)}` is given from `A` to `B`. Is `R` a\nfunction?",
+    "setup": "Check every input in `A` for exactly one output in `B`.",
+    "steps": [
+      "`red` appears once, with output `2`.",
+      "`blue` appears once, with output `2`.",
+      "`green` appears once, with output `3`."
+    ],
+    "answer": "Yes, `R` is a function from `A` to `B`.",
+    "check": "Repeated outputs are allowed; repeated outputs for one input are\nnot."
+  },
+  {
+    "id": "ex:image-preimage",
+    "problem": "Let `f : {1,2,3,4} -> {0,1,2,3,4,5}` be defined by `f(n)=n+1`.\nFind the image of `{1,3}` and the preimage of `{3,5}`.",
+    "setup": "For the image, evaluate selected inputs. For the preimage, solve\nthe output condition inside the domain.",
+    "steps": [
+      "`f(1)=2` and `f(3)=4`, so the image of `{1,3}` is `{2,4}`.",
+      "`f(n) in {3,5}` means `n+1` is `3` or `5`.",
+      "The domain solutions are `n=2` and `n=4`."
+    ],
+    "answer": "The image is `{2,4}` and the preimage is `{2,4}`.",
+    "check": "The two sets happen to match here, but they answer different\nquestions."
   }
 ]

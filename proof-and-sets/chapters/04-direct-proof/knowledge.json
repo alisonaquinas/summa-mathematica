@@ -3,17 +3,36 @@
   "definitions": [
     {
       "id": "def:direct-proof",
-      "term": "Direct Proof"
+      "deps": [
+        "def:statement"
+      ]
+    },
+    {
+      "id": "def:given-to-show-split",
+      "deps": [
+        "def:direct-proof"
+      ]
+    },
+    {
+      "id": "def:arbitrary-object",
+      "deps": [
+        "def:direct-proof"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:direct-proof-test",
-      "term": "Direct Proof Test"
+      "deps": [
+        "def:given-to-show-split",
+        "def:arbitrary-object"
+      ]
     }
   ],
   "exports": [
     "def:direct-proof",
+    "def:given-to-show-split",
+    "def:arbitrary-object",
     "thm:direct-proof-test"
   ]
 }

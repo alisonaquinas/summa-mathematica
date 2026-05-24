@@ -1,14 +1,26 @@
 [
   {
-    "id": "ex:direct-proof-check",
-    "problem": "Check a constructed direct-proof response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:direct-proof-divisibility",
+    "problem": "Prove directly: if an integer `n` is divisible by `6`, then `n`\nis even.",
+    "setup": "Split the claim into given and to-show parts.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Let `n` be an arbitrary integer divisible by `6`.",
+      "Then `n = 6k` for some integer `k`.",
+      "Since `6k = 2(3k)` and `3k` is an integer, `n` has the form `2m`."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "Therefore `n` is even.",
+    "check": "The proof begins from the hypothesis and ends with the definition\nof even."
+  },
+  {
+    "id": "ex:direct-proof-subset",
+    "problem": "Prove directly: if `A subseteq B` and `B subseteq C`, then\n`A subseteq C`.",
+    "setup": "To prove a subset statement, begin with an arbitrary element of\nthe first set.",
+    "steps": [
+      "Let `x in A` be arbitrary.",
+      "Since `A subseteq B`, the element `x` lies in `B`.",
+      "Since `B subseteq C`, the element `x` lies in `C`."
+    ],
+    "answer": "Every element of `A` lies in `C`, so `A subseteq C`.",
+    "check": "The proof uses the subset hypotheses in order and never assumes\nthe conclusion."
   }
 ]

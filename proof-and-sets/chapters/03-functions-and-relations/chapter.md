@@ -3,16 +3,33 @@ title: Functions and Relations
 status: tested
 sources:
   - proof-and-sets-repo-derived ch.3
-  - book-of-proof §boundary
 kg_deps:
-  - 02-sets-and-membership#def:set
+  def:function:
+    - def:set
+  def:domain:
+    - def:function
+  def:codomain:
+    - def:function
+  def:image:
+    - def:function
+  def:preimage:
+    - def:function
+  def:relation:
+    - def:set
+  thm:function-relation-test:
+    - def:function
+    - def:relation
 exports:
   - def:function
+  - def:domain
+  - def:codomain
   - def:image
+  - def:preimage
   - def:relation
+  - thm:function-relation-test
 ---
 
-<!-- markdownlint-disable MD028 -->
+<!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
@@ -21,49 +38,104 @@ When does a rule between two sets deserve to be called a function?
 ## Objections
 
 One objection says that any formula is automatically a function. Another says
-that relations are unnecessary once functions are available.
+that the codomain is irrelevant once the formula is known. A third says that
+relations are unnecessary once functions are available.
 
 ## On The Contrary
 
 A formula without declared inputs and outputs is incomplete, and many useful
-comparisons allow more than one output.
+comparisons allow one input to be related to several outputs.
 
 ## Main Answer
 
 > [!def] Function {#def:function}
-> A function from a set `A` to a set `B` assigns each element of `A` exactly one
-> element of `B`.
+> A function from a set `A` to a set `B` assigns each element of `A` exactly
+> one element of `B`.
 
-The set `A` is the domain. The set `B` is the codomain. The word "exactly" does
-two jobs: every input must receive an output, and no input may receive two
-different outputs.
+The phrase "from `A` to `B`" is part of the data. The same formula may define
+different functions when the allowed inputs or declared outputs change. The
+word "exactly" has two parts: every input must have an output, and no input may
+have two different outputs.
+
+> [!def] Domain {#def:domain}
+> The domain of a function is the set of inputs on which the function is
+> required to be defined.
+
+> [!def] Codomain {#def:codomain}
+> The codomain of a function is the declared set in which every output must
+> live.
+
+The codomain is not always the same as the set of outputs that actually occur.
+For example, a function `f : {1,2,3} -> {0,1,2,3,4}` given by `f(n)=n+1` has
+codomain `{0,1,2,3,4}`, but its actual outputs are `{2,3,4}`.
 
 > [!def] Image {#def:image}
-> The image of a subset `S` of the domain is the set of outputs assigned to
-> elements of `S`.
+> The image of a subset `S` of the domain is the set of all outputs `f(s)` with
+> `s in S`.
+
+> [!def] Preimage {#def:preimage}
+> The preimage of a subset `T` of the codomain is the set of all inputs whose
+> outputs lie in `T`.
+
+Images move from inputs to outputs. Preimages move from output conditions back
+to input conditions. Both are sets and should be proved with membership tests.
 
 > [!def] Relation {#def:relation}
 > A relation from `A` to `B` is a set of ordered pairs whose first entries lie
 > in `A` and whose second entries lie in `B`.
 
-Every function can be viewed as a relation with a single second entry for each
-first entry. A general relation may connect one input to several outputs, or to
-none.
+Every function is a relation, but not every relation is a function. A relation
+may connect one input to several outputs, or to no output at all.
 
-> [!example] Function check {#ex:function-check}
-> **Problem.** Let `A = {red, blue, green}` and `B = {1, 2, 3}`. The rule sends
-> red to 2, blue to 2, and green to 3. Is this a function from `A` to `B`?
-> **Setup.** Check whether every input in `A` has exactly one output in `B`.
+> [!thm] Function relation test {#thm:function-relation-test}
+> A relation `R` from `A` to `B` is a function from `A` to `B` exactly when
+> each `a in A` appears as the first coordinate of one and only one ordered
+> pair in `R`.
+> [!proof]
+> If `R` is a function, then the definition of function assigns each input
+> exactly one output, so each `a in A` appears with one second coordinate.
+> Conversely, if each `a in A` appears in exactly one pair `(a,b)` of `R`, then
+> the rule "send `a` to that unique `b`" assigns every input exactly one output
+> in `B`. Hence `R` is a function.
+
+> [!example] Checking function data {#ex:function-check}
+> **Problem.** Let `A = {red, blue, green}` and `B = {1,2,3}`. The relation
+> `R = {(red,2),(blue,2),(green,3)}` is given from `A` to `B`. Is `R` a
+> function?
+> **Setup.** Check every input in `A` for exactly one output in `B`.
 > **Steps.**
-> 1. Red has one output, 2.
-> 2. Blue has one output, 2.
-> 3. Green has one output, 3.
-> **Answer.** Yes, it is a function.
+> 1. `red` appears once, with output `2`.
+> 2. `blue` appears once, with output `2`.
+> 3. `green` appears once, with output `3`.
+> **Answer.** Yes, `R` is a function from `A` to `B`.
 > **Check.** Repeated outputs are allowed; repeated outputs for one input are
 > not.
+
+> [!example] Image and preimage {#ex:image-preimage}
+> **Problem.** Let `f : {1,2,3,4} -> {0,1,2,3,4,5}` be defined by `f(n)=n+1`.
+> Find the image of `{1,3}` and the preimage of `{3,5}`.
+> **Setup.** For the image, evaluate selected inputs. For the preimage, solve
+> the output condition inside the domain.
+> **Steps.**
+> 1. `f(1)=2` and `f(3)=4`, so the image of `{1,3}` is `{2,4}`.
+> 2. `f(n) in {3,5}` means `n+1` is `3` or `5`.
+> 3. The domain solutions are `n=2` and `n=4`.
+> **Answer.** The image is `{2,4}` and the preimage is `{2,4}`.
+> **Check.** The two sets happen to match here, but they answer different
+> questions.
+
+## Practice
+
+1. Decide whether a listed relation is a function.
+2. Give the domain, codomain, image of a subset, and preimage of a subset.
+3. Prove that a relation is not a function by identifying either a missing
+   input or an input with two outputs.
+4. Explain why changing the codomain can change the function statement.
 
 ## Replies
 
 To the first objection: a formula still needs a domain and codomain before its
-function claim is complete. To the second: relations are broader; they describe
-connections that need not choose a single output.
+function claim is complete. To the second: the codomain controls what outputs
+are allowed and what claims such as surjectivity will later mean. To the third:
+relations are broader; they describe connections that need not choose a single
+output.

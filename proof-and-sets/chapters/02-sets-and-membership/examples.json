@@ -1,10 +1,26 @@
 [
   {
     "id": "ex:set-membership-test",
-    "problem": "Test membership for 9, 10, and 13 in a remainder-defined set.",
-    "setup": "Compute each integer modulo 4.",
-    "steps": ["9 leaves remainder 1.", "10 leaves remainder 2.", "13 leaves remainder 1."],
-    "answer": "9 and 13 belong; 10 does not.",
-    "check": "All decisions use the same rule."
+    "problem": "Let `A = {n in Z : n = 4k + 1 for some k in Z}`. Decide whether\n`9`, `10`, and `13` belong to `A`.",
+    "setup": "Check each candidate against the same membership rule.",
+    "steps": [
+      "`9 = 4 * 2 + 1`, so `9 in A`.",
+      "`10` cannot be written as `4k + 1` with integer `k`, so `10 notin A`.",
+      "`13 = 4 * 3 + 1`, so `13 in A`."
+    ],
+    "answer": "`9` and `13` belong to `A`; `10` does not.",
+    "check": "Each decision uses the declared rule, not a visual pattern."
+  },
+  {
+    "id": "ex:subset-proof",
+    "problem": "Prove `{n in Z : n = 6k for some k in Z} subseteq {n in Z : n = 3j for some j in Z}`.",
+    "setup": "Start with an arbitrary element of the first set and show it has\nthe form required by the second set.",
+    "steps": [
+      "Let `x` belong to the first set.",
+      "Then `x = 6k` for some `k in Z`.",
+      "Since `6k = 3(2k)` and `2k in Z`, `x` has the form `3j`."
+    ],
+    "answer": "Every element of the first set belongs to the second, so the\nfirst set is a subset of the second.",
+    "check": "The proof did not choose a special multiple of `6`; it used an\narbitrary element."
   }
 ]

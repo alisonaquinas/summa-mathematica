@@ -1,12 +1,12 @@
 # Aquinas Style Scorecard
 
-score: 17/20
+score: 18/20
 
-- question form: chapter asks what it means to know a set
-- objections: list-only and notation-only objections are present
-- contrary section: membership tests answer the objections
-- main answer: definitions and equality theorem develop the answer
-- replies: replies connect listing and notation back to membership
-- logical flow: set, subset, equality, operations
-- voice: concise teaching voice
-- term control: membership, subset, equality are stable
+- question form: explicit opening question.
+- objections: three serious misconceptions about listing, notation, and examples.
+- contrary: concise contrary principle about membership tests.
+- main answer: definition-led answer with theorem and examples.
+- replies: replies match all objections.
+- logical flow: membership precedes subset, and subset precedes equality.
+- voice: impersonal mathematical exposition.
+- term control: set, element, subset, empty set, and equality are separated.

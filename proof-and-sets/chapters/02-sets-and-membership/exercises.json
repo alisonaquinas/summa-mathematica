@@ -2,29 +2,53 @@
   "exercises": [
     {
       "type": "membership-test",
-      "anchor": "exr:set-multiples",
+      "anchor": "exr:set-builder-membership",
       "difficulty": "routine",
-      "originality_signature": "phase7-set-multiples-original",
-      "solution_anchor": "sol:set-multiples"
+      "originality_signature": "proof-sets-ch02-set-builder-membership",
+      "solution_anchor": "sol:set-builder-membership"
     },
     {
       "type": "proof",
-      "anchor": "exr:set-equality-two-inclusions",
+      "anchor": "exr:subset-arbitrary-element",
       "difficulty": "medium",
-      "originality_signature": "phase7-set-equality-original",
-      "solution_anchor": "sol:set-equality-two-inclusions"
+      "originality_signature": "proof-sets-ch02-subset-arbitrary-element",
+      "solution_anchor": "sol:subset-arbitrary-element"
+    },
+    {
+      "type": "proof",
+      "anchor": "exr:set-equality-two-containments",
+      "difficulty": "medium",
+      "originality_signature": "proof-sets-ch02-set-equality-two-containments",
+      "solution_anchor": "sol:set-equality-two-containments"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:subset-example-error",
+      "difficulty": "medium",
+      "originality_signature": "proof-sets-ch02-subset-example-error",
+      "solution_anchor": "sol:subset-example-error"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:set-multiples",
-      "exercise_anchor": "exr:set-multiples",
-      "solution": "Apply the membership rule separately to each candidate element."
+      "anchor": "sol:set-builder-membership",
+      "exercise_anchor": "exr:set-builder-membership",
+      "solution": "Apply the stated set-builder condition to each candidate; do not infer membership from nearby examples."
     },
     {
-      "anchor": "sol:set-equality-two-inclusions",
-      "exercise_anchor": "exr:set-equality-two-inclusions",
-      "solution": "Prove the first set is contained in the second, then reverse the containment."
+      "anchor": "sol:subset-arbitrary-element",
+      "exercise_anchor": "exr:subset-arbitrary-element",
+      "solution": "Let x be an arbitrary element of the first set, translate its membership condition, and algebraically rewrite that condition into the membership condition for the second set."
+    },
+    {
+      "anchor": "sol:set-equality-two-containments",
+      "exercise_anchor": "exr:set-equality-two-containments",
+      "solution": "Prove A subseteq B and B subseteq A separately; together these prove that the two membership tests accept exactly the same objects."
+    },
+    {
+      "anchor": "sol:subset-example-error",
+      "exercise_anchor": "exr:subset-example-error",
+      "solution": "The proposed proof checks examples but never introduces an arbitrary element, so it does not rule out a later counterexample."
     }
   ]
 }

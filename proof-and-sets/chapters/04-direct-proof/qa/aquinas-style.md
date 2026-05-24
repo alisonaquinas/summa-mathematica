@@ -1,12 +1,13 @@
 # Aquinas Style Scorecard
 
-score: 16/20
+score: 18/20
 
-- question form: present
-- objections: two learner objections are included
-- contrary section: present
-- main answer: definition and test answer the question
-- replies: replies address both objections
-- logical flow: object, operation, verification
-- voice: impersonal and restrained
-- term control: core terms are stable
+- question form: explicit opening question.
+- objections: vague directness, conclusion-first work, and example-checking
+  misconceptions are named.
+- contrary: concise contrary principle about hypothesis-to-conclusion motion.
+- main answer: definition-led answer with theorem and model proofs.
+- replies: replies answer all objections.
+- logical flow: direct proof precedes given-to-show and examples.
+- voice: impersonal mathematical exposition.
+- term control: direct proof, arbitrary object, and given-to-show are separated.

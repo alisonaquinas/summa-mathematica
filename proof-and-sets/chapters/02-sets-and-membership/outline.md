@@ -1,24 +1,7 @@
 # Outline
 
-## Question
-
-How can a set be understood through the test for membership?
-
-## Anchors
-
-- `def:set`
-- `def:subset`
-- `thm:set-equality-test`
-
-## Sections
-
-1. Membership language.
-2. Subsets.
-3. Equality by two inclusions.
-4. Basic operations.
-
-## Examples And Exercises
-
-- Decide membership in a finite described set.
-- Prove equality by proving two subset claims.
-- Compute union and intersection from membership tests.
+- Question: what does it mean to know a set?
+- Definitions: set, element, set-builder notation, subset, empty set.
+- Theorem: set equality test by two containments.
+- Examples: membership from a rule; subset proof by arbitrary element.
+- Practice: membership, subset proof, equality proof, and error diagnosis.

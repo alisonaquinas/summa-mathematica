@@ -2,29 +2,53 @@
   "exercises": [
     {
       "type": "function-check",
-      "anchor": "exr:function-single-output",
+      "anchor": "exr:relation-function-check",
       "difficulty": "routine",
-      "originality_signature": "phase7-function-single-output-original",
-      "solution_anchor": "sol:function-single-output"
+      "originality_signature": "proof-sets-ch03-relation-function-check",
+      "solution_anchor": "sol:relation-function-check"
     },
     {
-      "type": "relation-property",
-      "anchor": "exr:relation-properties",
+      "type": "calculation",
+      "anchor": "exr:image-preimage-computation",
+      "difficulty": "routine",
+      "originality_signature": "proof-sets-ch03-image-preimage-computation",
+      "solution_anchor": "sol:image-preimage-computation"
+    },
+    {
+      "type": "proof",
+      "anchor": "exr:not-a-function-proof",
       "difficulty": "medium",
-      "originality_signature": "phase7-relation-properties-original",
-      "solution_anchor": "sol:relation-properties"
+      "originality_signature": "proof-sets-ch03-not-a-function-proof",
+      "solution_anchor": "sol:not-a-function-proof"
+    },
+    {
+      "type": "concept-check",
+      "anchor": "exr:codomain-change",
+      "difficulty": "medium",
+      "originality_signature": "proof-sets-ch03-codomain-change",
+      "solution_anchor": "sol:codomain-change"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:function-single-output",
-      "exercise_anchor": "exr:function-single-output",
-      "solution": "Check every input; the rule fails only if an input has no output or more than one output."
+      "anchor": "sol:relation-function-check",
+      "exercise_anchor": "exr:relation-function-check",
+      "solution": "List each domain element and count its outputs; the relation is a function exactly when every count is one."
     },
     {
-      "anchor": "sol:relation-properties",
-      "exercise_anchor": "exr:relation-properties",
-      "solution": "Test reflexivity on each element, symmetry by reversing each listed pair, and transitivity by composing matching pairs."
+      "anchor": "sol:image-preimage-computation",
+      "exercise_anchor": "exr:image-preimage-computation",
+      "solution": "Compute images by evaluating selected inputs; compute preimages by solving the output membership condition over the domain."
+    },
+    {
+      "anchor": "sol:not-a-function-proof",
+      "exercise_anchor": "exr:not-a-function-proof",
+      "solution": "A relation fails to be a function if some input has no ordered pair or if some input appears with two different second coordinates."
+    },
+    {
+      "anchor": "sol:codomain-change",
+      "exercise_anchor": "exr:codomain-change",
+      "solution": "Changing the codomain changes the declared target set, so it can change whether the assignment is well-typed and later whether it is onto."
     }
   ]
 }

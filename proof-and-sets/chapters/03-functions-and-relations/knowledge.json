@@ -1,14 +1,59 @@
 {
   "chapter": "03-functions-and-relations",
   "definitions": [
-    {"id": "def:function", "term": "function"},
-    {"id": "def:image", "term": "image"},
-    {"id": "def:relation", "term": "relation"}
+    {
+      "id": "def:function",
+      "deps": [
+        "def:set"
+      ]
+    },
+    {
+      "id": "def:domain",
+      "deps": [
+        "def:function"
+      ]
+    },
+    {
+      "id": "def:codomain",
+      "deps": [
+        "def:function"
+      ]
+    },
+    {
+      "id": "def:image",
+      "deps": [
+        "def:function"
+      ]
+    },
+    {
+      "id": "def:preimage",
+      "deps": [
+        "def:function"
+      ]
+    },
+    {
+      "id": "def:relation",
+      "deps": [
+        "def:set"
+      ]
+    }
   ],
-  "theorems": [],
+  "theorems": [
+    {
+      "id": "thm:function-relation-test",
+      "deps": [
+        "def:function",
+        "def:relation"
+      ]
+    }
+  ],
   "exports": [
     "def:function",
+    "def:domain",
+    "def:codomain",
     "def:image",
-    "def:relation"
+    "def:preimage",
+    "def:relation",
+    "thm:function-relation-test"
   ]
 }

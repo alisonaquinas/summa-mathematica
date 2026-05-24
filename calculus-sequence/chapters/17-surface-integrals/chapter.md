@@ -86,8 +86,8 @@ against it.
 
 | Task | Integral | Geometry factor | Orientation |
 |------|----------|-----------------|-------------|
-| Surface area | `int_S 1 dS` | `|r_u x r_v|` | no sign |
-| Surface mass | `int_S rho dS` | `|r_u x r_v|` | no sign |
+| Surface area | `int_S 1 dS` | cross-product area scale | no sign |
+| Surface mass | `int_S rho dS` | cross-product area scale | no sign |
 | Flux of a field | `int_S F dot n dS` | `r_u x r_v` | sign matters |
 | Graph surface `z=g(x,y)` | `int_int_D f(x,y,g) sqrt(1+g_x^2+g_y^2) dA` | graph area factor | no sign unless flux |
 

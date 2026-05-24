@@ -1,6 +1,6 @@
 # Book test report — `calculus-sequence`
 
-**Generated:** 2026-05-21T02:39:59+00:00
+**Generated:** 2026-05-24T06:52:56+00:00
 
 ## Gate A (build/render)
 
@@ -12,7 +12,7 @@
 ```
 # Book manifest validation
 
-- book: calculus-sequence
+- book: C:\Users\aaqui\math-student-skills\summa-mathematica\calculus-sequence
 - issues: 0
 
 All checks passed.
@@ -28,7 +28,7 @@ lint_cross_refs: all checks passed
 
 ```
 # build_figures
-- book: calculus-sequence
+- book: C:\Users\aaqui\math-student-skills\summa-mathematica\calculus-sequence
 - mode: check
 
 
@@ -46,7 +46,7 @@ LaTeX balance: OK
 ```
 # Coverage matrix validation
 
-- book: calculus-sequence
+- book: C:\Users\aaqui\math-student-skills\summa-mathematica\calculus-sequence
 - issues: 0
 
 All checks passed.
@@ -57,7 +57,7 @@ All checks passed.
 ```
 # Exercise validation
 
-- book: calculus-sequence
+- book: C:\Users\aaqui\math-student-skills\summa-mathematica\calculus-sequence
 - issues: 0
 
 All checks passed.
@@ -97,14 +97,9 @@ All checks passed.
 
 | source | listed in book? | referenced by chapters | load-bearing covered? |
 |--------|----------------|----------------------|----------------------|
-| calculus-sequence-repo-derived | yes | yes | n/a |
-
-## Warnings
-- WARNING: no source-notes file found for family 'summa-calculus-sequence' (expected summa-calculus-sequence-source-notes.md); skipping load-bearing check
+| calculus-sequence-repo-derived | yes | yes | yes |
 
 All checks passed.
-
-WARNING: no source-notes file found for family 'summa-calculus-sequence' (expected summa-calculus-sequence-source-notes.md); skipping load-bearing check
 ```
 
 ## Aquinas Style
@@ -114,7 +109,7 @@ WARNING: no source-notes file found for family 'summa-calculus-sequence' (expect
 ```
 # Aquinas style validation
 
-- book: calculus-sequence
+- book: C:\Users\aaqui\math-student-skills\summa-mathematica\calculus-sequence
 - issues: 0
 
 All checks passed.

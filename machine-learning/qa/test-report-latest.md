@@ -1,6 +1,6 @@
 # Book test report — `machine-learning`
 
-**Generated:** 2026-05-21T02:41:08+00:00
+**Generated:** 2026-05-24T06:53:15+00:00
 
 ## Gate A (build/render)
 
@@ -12,7 +12,7 @@
 ```
 # Book manifest validation
 
-- book: machine-learning
+- book: C:\Users\aaqui\math-student-skills\summa-mathematica\machine-learning
 - issues: 0
 
 All checks passed.
@@ -28,7 +28,7 @@ lint_cross_refs: all checks passed
 
 ```
 # build_figures
-- book: machine-learning
+- book: C:\Users\aaqui\math-student-skills\summa-mathematica\machine-learning
 - mode: check
 
 
@@ -46,7 +46,7 @@ LaTeX balance: OK
 ```
 # Coverage matrix validation
 
-- book: machine-learning
+- book: C:\Users\aaqui\math-student-skills\summa-mathematica\machine-learning
 - issues: 0
 
 All checks passed.
@@ -57,7 +57,7 @@ All checks passed.
 ```
 # Exercise validation
 
-- book: machine-learning
+- book: C:\Users\aaqui\math-student-skills\summa-mathematica\machine-learning
 - issues: 0
 
 All checks passed.
@@ -114,7 +114,7 @@ WARNING: no source-notes file found for family 'summa-machine-learning' (expecte
 ```
 # Aquinas style validation
 
-- book: machine-learning
+- book: C:\Users\aaqui\math-student-skills\summa-mathematica\machine-learning
 - issues: 0
 
 All checks passed.

@@ -323,7 +323,7 @@ least \(0\).
 | Writing \([a,\infty]\) | Infinity is not a real endpoint | Always use a parenthesis with \(\pm\infty\) |
 | Using a bracket for \(<\) or \(>\) | Strict comparison excludes equality | Substitute the boundary point |
 | Treating `or` like `and` | Union and intersection are different sets | Test one value in each region |
-| Solving \(|u|>k\) as \(-k<u<k\) | Greater-than distance means outside, not between | Use outward rays for `greater than` |
+| Solving \(\lvert u\rvert>k\) as \(-k<u<k\) | Greater-than distance means outside, not between | Use outward rays for `greater than` |
 
 ## Practice Directions
 

@@ -1,6 +1,6 @@
 # Book test report — `proof-and-sets`
 
-**Generated:** 2026-05-21T02:40:03+00:00
+**Generated:** 2026-05-24T06:53:24+00:00
 
 ## Gate A (build/render)
 
@@ -12,7 +12,7 @@
 ```
 # Book manifest validation
 
-- book: proof-and-sets
+- book: C:\Users\aaqui\math-student-skills\summa-mathematica\proof-and-sets
 - issues: 0
 
 All checks passed.
@@ -28,7 +28,7 @@ lint_cross_refs: all checks passed
 
 ```
 # build_figures
-- book: proof-and-sets
+- book: C:\Users\aaqui\math-student-skills\summa-mathematica\proof-and-sets
 - mode: check
 
 
@@ -46,7 +46,7 @@ LaTeX balance: OK
 ```
 # Coverage matrix validation
 
-- book: proof-and-sets
+- book: C:\Users\aaqui\math-student-skills\summa-mathematica\proof-and-sets
 - issues: 0
 
 All checks passed.
@@ -57,7 +57,7 @@ All checks passed.
 ```
 # Exercise validation
 
-- book: proof-and-sets
+- book: C:\Users\aaqui\math-student-skills\summa-mathematica\proof-and-sets
 - issues: 0
 
 All checks passed.
@@ -97,14 +97,9 @@ All checks passed.
 
 | source | listed in book? | referenced by chapters | load-bearing covered? |
 |--------|----------------|----------------------|----------------------|
-| proof-and-sets-repo-derived | yes | yes | n/a |
-
-## Warnings
-- WARNING: no source-notes file found for family 'summa-proof-and-sets' (expected summa-proof-and-sets-source-notes.md); skipping load-bearing check
+| proof-and-sets-repo-derived | yes | yes | yes |
 
 All checks passed.
-
-WARNING: no source-notes file found for family 'summa-proof-and-sets' (expected summa-proof-and-sets-source-notes.md); skipping load-bearing check
 ```
 
 ## Aquinas Style
@@ -114,7 +109,7 @@ WARNING: no source-notes file found for family 'summa-proof-and-sets' (expected 
 ```
 # Aquinas style validation
 
-- book: proof-and-sets
+- book: C:\Users\aaqui\math-student-skills\summa-mathematica\proof-and-sets
 - issues: 0
 
 All checks passed.

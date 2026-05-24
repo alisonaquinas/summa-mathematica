@@ -34,7 +34,7 @@ Relevant local source-note and manifest evidence:
 | Conjugation action, centralizers, and conjugacy classes | `def:centralizer-conjugacy-class`, `thm:conjugation-centralizer-class`, `ex:s3-conjugation-centralizer`; Exercises 4 and 5 | Dummit-Foote section 4.1; Judson Ch. 14 conjugation-action treatment |
 | Class equation context | `thm:class-equation`; Exercise 5 | Dummit-Foote section 4.1; Judson Ch. 14 |
 | Fixed point sets and Burnside lemma | `def:fixed-point-set`, `thm:burnside-lemma`, `ex:burnside-square-colorings`; Exercise 6 | Dummit-Foote section 4.3; Judson Ch. 14.4; glossary locator for Burnside/Cauchy-Frobenius |
-| Sylow entry point and constraints | `thm:sylow-counting-entry-point`, `ex:sylow-order-twenty-one`; Exercise 7 | Dummit-Foote section 4.5; Judson Ch. 15; glossary locator for Sylow count `n_p | m` and `n_p = 1 mod p` |
+| Sylow entry point and constraints | `thm:sylow-counting-entry-point`, `ex:sylow-order-twenty-one`; Exercise 7 | Dummit-Foote section 4.5; Judson Ch. 15; glossary locator for Sylow count divisibility and `n_p = 1 mod p` |
 | Exercise set and complete solutions | `exercises.json`; chapter Exercises and Complete Solutions sections | Original exercises derived from the chapter theorem inventory and examples |
 
 ## Integrity Notes

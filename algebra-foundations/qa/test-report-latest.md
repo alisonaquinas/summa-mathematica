@@ -1,6 +1,6 @@
 # Book test report — `algebra-foundations`
 
-**Generated:** 2026-05-21T02:39:54+00:00
+**Generated:** 2026-05-24T06:52:54+00:00
 
 ## Gate A (build/render)
 
@@ -12,7 +12,7 @@
 ```
 # Book manifest validation
 
-- book: algebra-foundations
+- book: C:\Users\aaqui\math-student-skills\summa-mathematica\algebra-foundations
 - issues: 0
 
 All checks passed.
@@ -28,7 +28,7 @@ lint_cross_refs: all checks passed
 
 ```
 # build_figures
-- book: algebra-foundations
+- book: C:\Users\aaqui\math-student-skills\summa-mathematica\algebra-foundations
 - mode: check
 
 
@@ -46,7 +46,7 @@ LaTeX balance: OK
 ```
 # Coverage matrix validation
 
-- book: algebra-foundations
+- book: C:\Users\aaqui\math-student-skills\summa-mathematica\algebra-foundations
 - issues: 0
 
 All checks passed.
@@ -57,7 +57,7 @@ All checks passed.
 ```
 # Exercise validation
 
-- book: algebra-foundations
+- book: C:\Users\aaqui\math-student-skills\summa-mathematica\algebra-foundations
 - issues: 0
 
 All checks passed.
@@ -97,14 +97,9 @@ All checks passed.
 
 | source | listed in book? | referenced by chapters | load-bearing covered? |
 |--------|----------------|----------------------|----------------------|
-| algebra-foundations-repo-derived | yes | yes | n/a |
-
-## Warnings
-- WARNING: no source-notes file found for family 'summa-algebra-foundations' (expected summa-algebra-foundations-source-notes.md); skipping load-bearing check
+| algebra-foundations-repo-derived | yes | yes | yes |
 
 All checks passed.
-
-WARNING: no source-notes file found for family 'summa-algebra-foundations' (expected summa-algebra-foundations-source-notes.md); skipping load-bearing check
 ```
 
 ## Aquinas Style
@@ -114,7 +109,7 @@ WARNING: no source-notes file found for family 'summa-algebra-foundations' (expe
 ```
 # Aquinas style validation
 
-- book: algebra-foundations
+- book: C:\Users\aaqui\math-student-skills\summa-mathematica\algebra-foundations
 - issues: 0
 
 All checks passed.

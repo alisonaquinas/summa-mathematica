@@ -1,6 +1,6 @@
 # Book test report — `differential-equations`
 
-**Generated:** 2026-05-21T02:40:11+00:00
+**Generated:** 2026-05-24T06:53:03+00:00
 
 ## Gate A (build/render)
 
@@ -12,7 +12,7 @@
 ```
 # Book manifest validation
 
-- book: differential-equations
+- book: C:\Users\aaqui\math-student-skills\summa-mathematica\differential-equations
 - issues: 0
 
 All checks passed.
@@ -28,7 +28,7 @@ lint_cross_refs: all checks passed
 
 ```
 # build_figures
-- book: differential-equations
+- book: C:\Users\aaqui\math-student-skills\summa-mathematica\differential-equations
 - mode: check
 
 
@@ -46,7 +46,7 @@ LaTeX balance: OK
 ```
 # Coverage matrix validation
 
-- book: differential-equations
+- book: C:\Users\aaqui\math-student-skills\summa-mathematica\differential-equations
 - issues: 0
 
 All checks passed.
@@ -57,7 +57,7 @@ All checks passed.
 ```
 # Exercise validation
 
-- book: differential-equations
+- book: C:\Users\aaqui\math-student-skills\summa-mathematica\differential-equations
 - issues: 0
 
 All checks passed.
@@ -114,7 +114,7 @@ WARNING: no source-notes file found for family 'summa-differential-equations' (e
 ```
 # Aquinas style validation
 
-- book: differential-equations
+- book: C:\Users\aaqui\math-student-skills\summa-mathematica\differential-equations
 - issues: 0
 
 All checks passed.

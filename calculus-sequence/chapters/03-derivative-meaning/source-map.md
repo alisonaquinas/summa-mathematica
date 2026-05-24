@@ -13,7 +13,7 @@
 ## Boundary Sources Checked
 
 - OpenStax, *Calculus Volume 1*, section 3.1, "Defining the Derivative".
-  - URL: https://openstax.org/books/calculus-volume-1/pages/3-1-defining-the-derivative
+  - URL: <https://openstax.org/books/calculus-volume-1/pages/3-1-defining-the-derivative>
   - Authors: Gilbert Strang and Edwin "Jed" Herman.
   - Publisher: OpenStax, Houston, Texas.
   - Publication date: 2016-03-30.
@@ -26,7 +26,7 @@
     rate-of-change interpretation.
 
 - OpenStax, *Calculus Volume 1*, section 3.2, "The Derivative as a Function".
-  - URL: https://openstax.org/books/calculus-volume-1/pages/3-2-the-derivative-as-a-function
+  - URL: <https://openstax.org/books/calculus-volume-1/pages/3-2-the-derivative-as-a-function>
   - Authors: Gilbert Strang and Edwin "Jed" Herman.
   - Publisher: OpenStax, Houston, Texas.
   - Publication date: 2016-03-30.

@@ -89,7 +89,7 @@ support a potential on the whole domain being used.
 
 | Task | Integral | Parameter factor | Orientation |
 |------|----------|------------------|-------------|
-| Weighted length or wire mass | `int_C f ds` | `|r'(t)|` | no sign change under reversal |
+| Weighted length or wire mass | `int_C f ds` | speed factor | no sign change under reversal |
 | Work by a field | `int_C F dot dr` | `r'(t)` | sign changes under reversal |
 | Circulation along a closed curve | `oint_C F dot dr` | tangent direction | orientation controls sign |
 | Endpoint potential change | `int_C grad phi dot dr` | tangent direction | equals `phi(end)-phi(start)` |

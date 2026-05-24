@@ -1,6 +1,6 @@
 # Book test report — `number-theory`
 
-**Generated:** 2026-05-23T23:31:13+00:00
+**Generated:** 2026-05-24T06:53:16+00:00
 
 ## Gate A (build/render)
 

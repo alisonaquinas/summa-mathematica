@@ -1,6 +1,6 @@
 # Book test report — `abstract-algebra`
 
-**Generated:** 2026-05-23T23:34:48+00:00
+**Generated:** 2026-05-24T06:52:52+00:00
 
 ## Gate A (build/render)
 
@@ -80,12 +80,14 @@ All checks passed.
 - WARNING: source-judson-aata has no normalized text companion at C:\Users\aaqui\math-student-skills\sources\abstract-algebra\text\judson-aata.txt, skipping
 - WARNING: source-dummit-foote-abstract-algebra has no normalized text companion at C:\Users\aaqui\math-student-skills\sources\abstract-algebra\text\dummit-foote-abstract-algebra.txt, skipping
 - WARNING: source-pinter-book-of-abstract-algebra has no normalized text companion at C:\Users\aaqui\math-student-skills\sources\abstract-algebra\text\pinter-book-of-abstract-algebra.txt, skipping
+- WARNING: source-sagemath-docs has no normalized text companion at C:\Users\aaqui\math-student-skills\sources\text\sagemath-docs.txt, skipping
 
 **Result: PASS** — no n-gram matches found.
 
 WARNING: source-judson-aata has no normalized text companion at C:\Users\aaqui\math-student-skills\sources\abstract-algebra\text\judson-aata.txt, skipping
 WARNING: source-dummit-foote-abstract-algebra has no normalized text companion at C:\Users\aaqui\math-student-skills\sources\abstract-algebra\text\dummit-foote-abstract-algebra.txt, skipping
 WARNING: source-pinter-book-of-abstract-algebra has no normalized text companion at C:\Users\aaqui\math-student-skills\sources\abstract-algebra\text\pinter-book-of-abstract-algebra.txt, skipping
+WARNING: source-sagemath-docs has no normalized text companion at C:\Users\aaqui\math-student-skills\sources\text\sagemath-docs.txt, skipping
 
 ## Tier B examples
 # Example originality report (Tier-B)
@@ -97,12 +99,14 @@ WARNING: source-pinter-book-of-abstract-algebra has no normalized text companion
 - WARNING: no example cache for judson-aata
 - WARNING: no example cache for dummit-foote-abstract-algebra
 - WARNING: no example cache for pinter-book-of-abstract-algebra
+- WARNING: no example cache for sagemath-docs
 
-**Result: WARN** — 0 overlap(s), 3 missing cache(s).  Tier-B requires review when enabled.
+**Result: WARN** — 0 overlap(s), 4 missing cache(s).  Tier-B requires review when enabled.
 
 WARNING: no example cache for judson-aata
 WARNING: no example cache for dummit-foote-abstract-algebra
 WARNING: no example cache for pinter-book-of-abstract-algebra
+WARNING: no example cache for sagemath-docs
 ```
 
 ## Gate E (coverage)
@@ -121,12 +125,15 @@ WARNING: no example cache for pinter-book-of-abstract-algebra
 | dummit-foote-abstract-algebra | yes | yes | n/a |
 | pinter-book-of-abstract-algebra | yes | yes | n/a |
 | abstract-algebra-repo-derived | yes | yes | n/a |
+| sagemath-docs | yes | yes | n/a |
 
 ## Warnings
+- WARNING: could not resolve family for source 'sagemath-docs'; skipping load-bearing check
 - WARNING: no source-notes file found for family 'summa-abstract-algebra' (expected summa-abstract-algebra-source-notes.md); skipping load-bearing check
 
 All checks passed.
 
+WARNING: could not resolve family for source 'sagemath-docs'; skipping load-bearing check
 WARNING: no source-notes file found for family 'summa-abstract-algebra' (expected summa-abstract-algebra-source-notes.md); skipping load-bearing check
 ```
 

@@ -13,7 +13,7 @@
 ## Boundary Source Checked
 
 - OpenStax, *Calculus Volume 1*, section 2.4, "Continuity".
-  - URL: https://openstax.org/books/calculus-volume-1/pages/2-4-continuity
+  - URL: <https://openstax.org/books/calculus-volume-1/pages/2-4-continuity>
   - Access date: 2026-05-23.
   - License checked: CC BY-NC-SA 4.0 for the OpenStax Calculus series; used
     here only as a restricted boundary check, not as a drafting source.

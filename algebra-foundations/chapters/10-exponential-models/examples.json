@@ -1,14 +1,82 @@
 [
   {
-    "id": "ex:exponential-models-check",
-    "problem": "Check a constructed exponential-models response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:build-discrete-growth-model",
+    "problem": "A culture has \\(500\\) cells at \\(t=0\\) hours and \\(864\\) cells after \\(3\\) hours. Build a discrete exponential model with \\(t\\) in hours.",
+    "setup": "Use \\(A(t)=A_0b^t\\) because the task asks for a factor per equal hour.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "The initial value is \\(A_0=500\\).",
+      "The later data point gives \\(500b^3=864\\).",
+      "Divide by \\(500\\): \\(b^3=1.728\\).",
+      "Take the positive cube root: \\(b=1.2\\).",
+      "The model is \\(A(t)=500(1.2)^t\\)."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "\\(A(t)=500(1.2)^t\\), with growth factor \\(1.2\\) per hour, meaning \\(20\\%\\) growth per hour.",
+    "check": "\\(A(0)=500\\), and \\(A(3)=500(1.2)^3=864\\), so the model reproduces the given data."
+  },
+  {
+    "id": "ex:continuous-decay-interpretation",
+    "problem": "Interpret \\(A(t)=120e^{-0.18t}\\), where \\(t\\) is measured in days.",
+    "setup": "This is a continuous exponential model because the base is \\(e\\).",
+    "steps": [
+      "The initial value is \\(A(0)=120e^0=120\\).",
+      "The rate constant is \\(k=-0.18\\) per day.",
+      "Since \\(k<0\\), the model describes decay.",
+      "The amount stays positive and approaches \\(0\\) as \\(t\\) increases."
+    ],
+    "answer": "The model starts at \\(120\\) units and continuously decays with rate constant \\(-0.18\\) per day.",
+    "check": "At \\(t=0\\), the model gives the stated initial amount; the negative exponent makes later values smaller than \\(120\\)."
+  },
+  {
+    "id": "ex:compound-interest-comparison",
+    "problem": "Find the amount from \\(\\$2000\\) invested for \\(4\\) years at \\(6\\%\\) annual interest compounded quarterly, and state the continuous-compounding model for the same \\(P,r,t\\).",
+    "setup": "Quarterly compounding uses \\(P=2000\\), \\(r=0.06\\), \\(n=4\\), and \\(t=4\\).",
+    "steps": [
+      "Substitute into \\(A=P(1+r/n)^{nt}\\): \\(A=2000(1+0.06/4)^{4\\cdot 4}\\).",
+      "Simplify the period factor: \\(1+0.06/4=1.015\\).",
+      "Count periods: \\(4\\cdot 4=16\\).",
+      "The quarterly model gives \\(A=2000(1.015)^{16}\\), about \\(\\$2537.97\\).",
+      "The continuous model with the same annual rate is \\(A=2000e^{0.06\\cdot 4}\\)."
+    ],
+    "answer": "Quarterly compounding gives about \\(\\$2537.97\\). Continuous compounding is represented by \\(A=2000e^{0.24}\\), about \\(\\$2542.50\\).",
+    "check": "The quarterly exponent is \\(16\\) periods, while the continuous exponent uses \\(rt=0.24\\); the two formulas are not interchangeable."
+  },
+  {
+    "id": "ex:half-life-prediction",
+    "problem": "A \\(96\\)-gram sample has half-life \\(6\\) years. Model the amount remaining after \\(18\\) years.",
+    "setup": "Use \\(A(t)=A_0(1/2)^{t/H}\\) with \\(A_0=96\\), \\(H=6\\), and \\(t\\) in years.",
+    "steps": [
+      "Substitute the data: \\(A(t)=96(1/2)^{t/6}\\).",
+      "Evaluate at \\(t=18\\): \\(A(18)=96(1/2)^{18/6}\\).",
+      "Simplify the exponent: \\(18/6=3\\).",
+      "Three half-lives leave \\(96(1/2)^3=12\\)."
+    ],
+    "answer": "\\(A(t)=96(1/2)^{t/6}\\), and \\(12\\) grams remain after \\(18\\) years.",
+    "check": "The elapsed time is exactly three half-life intervals, so the amount halves from \\(96\\) to \\(48\\), then \\(24\\), then \\(12\\)."
+  },
+  {
+    "id": "ex:transformed-exponential-features",
+    "problem": "Describe the key features of \\(g(t)=3(2)^{t-1}-4\\).",
+    "setup": "Compare with \\(g(t)=a b^{t-h}+c\\).",
+    "steps": [
+      "The base is \\(2\\), so the graph has exponential growth shape.",
+      "The shift \\(t-1\\) moves the basic graph \\(1\\) unit right.",
+      "The vertical shift is \\(-4\\), so the horizontal asymptote is \\(y=-4\\).",
+      "The value at \\(t=1\\) is \\(3(2)^0-4=-1\\), giving a convenient point."
+    ],
+    "answer": "The graph grows, is shifted right \\(1\\), is shifted down \\(4\\), has horizontal asymptote \\(y=-4\\), and passes through \\((1,-1)\\).",
+    "check": "As \\(t\\) becomes very negative, \\(2^{t-1}\\) approaches \\(0\\), so \\(g(t)\\) approaches \\(-4\\)."
+  },
+  {
+    "id": "ex:diagnose-non-exponential-data",
+    "problem": "A table gives \\(t=0,1,2,3\\) and \\(A=10,16,22,28\\). A student claims the data are exponential because the amount increases quickly. Diagnose the claim.",
+    "setup": "Exponential data should have a constant ratio over equal time steps.",
+    "steps": [
+      "Compute ratios: \\(16/10=1.6\\), \\(22/16=1.375\\), and \\(28/22\\approx 1.273\\).",
+      "The ratios are not constant.",
+      "Compute differences: \\(16-10=6\\), \\(22-16=6\\), and \\(28-22=6\\).",
+      "Constant differences support a linear model over this table, not an exponential one."
+    ],
+    "answer": "The student's claim is not supported. The table shows constant additive change, not constant multiplicative change.",
+    "check": "The model-type test rejects the exponential claim before any exponential formula is chosen."
   }
 ]

@@ -1,30 +1,110 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:exponential-models-concept",
+      "type": "model-classification",
+      "anchor": "exr:exponential-models-classify-base",
       "difficulty": "routine",
-      "originality_signature": "exponential-models-concept-original",
-      "solution_anchor": "sol:exponential-models-concept"
+      "prompt": "For each model, identify the initial value, classify growth or decay, and interpret the factor or rate with units: A(t)=350(1.12)^t with t in years; B(t)=80e^-0.07t with t in days.",
+      "originality_signature": "exponential-models-classify-base-original",
+      "solution_anchor": "sol:exponential-models-classify-base"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:exponential-models-synthesis",
+      "type": "parameter-derivation",
+      "anchor": "exr:exponential-models-two-point-base",
       "difficulty": "medium",
-      "originality_signature": "exponential-models-synthesis-original",
-      "solution_anchor": "sol:exponential-models-synthesis"
+      "prompt": "A quantity is 40 at t=0 and 135 at t=3, with t measured in hours. Build A(t)=A0 b^t, interpret b, and verify both data points.",
+      "originality_signature": "exponential-models-two-point-base-original",
+      "solution_anchor": "sol:exponential-models-two-point-base"
+    },
+    {
+      "type": "compound-interest",
+      "anchor": "exr:exponential-models-compound-interest",
+      "difficulty": "medium",
+      "prompt": "Write the model and approximate the amount for $1500 invested for 5 years at 4.8% annual interest compounded monthly. State what the exponent counts.",
+      "originality_signature": "exponential-models-compound-interest-original",
+      "solution_anchor": "sol:exponential-models-compound-interest"
+    },
+    {
+      "type": "half-life",
+      "anchor": "exr:exponential-models-half-life",
+      "difficulty": "routine",
+      "prompt": "A 72 mg medicine dose has half-life 4 hours. Write the model and find the amount after 12 hours.",
+      "originality_signature": "exponential-models-half-life-original",
+      "solution_anchor": "sol:exponential-models-half-life"
+    },
+    {
+      "type": "graph-features",
+      "anchor": "exr:exponential-models-transformation-asymptote",
+      "difficulty": "medium",
+      "prompt": "For g(x)=-2(3)^(x+1)+5, state the base, reflection or scale information, one convenient point, and the horizontal asymptote.",
+      "originality_signature": "exponential-models-transformation-asymptote-original",
+      "solution_anchor": "sol:exponential-models-transformation-asymptote"
+    },
+    {
+      "type": "discrete-continuous-comparison",
+      "anchor": "exr:exponential-models-discrete-continuous",
+      "difficulty": "medium",
+      "prompt": "Compare A(t)=900(1.03)^t and C(t)=900e^0.03t for t in years. Which is discrete, which is continuous, and why are their parameters not identical objects?",
+      "originality_signature": "exponential-models-discrete-continuous-original",
+      "solution_anchor": "sol:exponential-models-discrete-continuous"
+    },
+    {
+      "type": "prediction-limits",
+      "anchor": "exr:exponential-models-data-diagnosis",
+      "difficulty": "challenge",
+      "prompt": "A table gives t=0,1,2,3 and values 12,18,27,41. Decide whether an exact exponential model is supported by constant ratios. If not exact, state the prediction warning.",
+      "originality_signature": "exponential-models-data-diagnosis-original",
+      "solution_anchor": "sol:exponential-models-data-diagnosis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:exponential-models-rate-error",
+      "difficulty": "medium",
+      "prompt": "A student says A(t)=500(0.82)^t decreases by 0.82% each time unit. Identify the error and give the correct interpretation.",
+      "originality_signature": "exponential-models-rate-error-original",
+      "solution_anchor": "sol:exponential-models-rate-error"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:exponential-models-concept",
-      "exercise_anchor": "exr:exponential-models-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:exponential-models-classify-base",
+      "exercise_anchor": "exr:exponential-models-classify-base",
+      "solution": "A(t)=350(1.12)^t has initial value 350 and base 1.12, so it grows by 12% per year. B(t)=80e^-0.07t has initial value 80 and continuous rate constant -0.07 per day, so it is continuous decay."
     },
     {
-      "anchor": "sol:exponential-models-synthesis",
-      "exercise_anchor": "exr:exponential-models-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:exponential-models-two-point-base",
+      "exercise_anchor": "exr:exponential-models-two-point-base",
+      "solution": "Use A(t)=40b^t. The data point at t=3 gives 40b^3=135, so b^3=3.375 and b=1.5. The model is A(t)=40(1.5)^t. The factor 1.5 means 50% growth per hour. Check: A(0)=40 and A(3)=40(1.5)^3=135."
+    },
+    {
+      "anchor": "sol:exponential-models-compound-interest",
+      "exercise_anchor": "exr:exponential-models-compound-interest",
+      "solution": "Here P=1500, r=0.048, n=12, and t=5. The model is A=1500(1+0.048/12)^(12*5)=1500(1.004)^60, which is about $1905.71. The exponent 60 counts monthly compounding periods."
+    },
+    {
+      "anchor": "sol:exponential-models-half-life",
+      "exercise_anchor": "exr:exponential-models-half-life",
+      "solution": "Use A(t)=72(1/2)^(t/4), with t in hours. At t=12, A(12)=72(1/2)^3=9 mg. Twelve hours is three half-life intervals."
+    },
+    {
+      "anchor": "sol:exponential-models-transformation-asymptote",
+      "exercise_anchor": "exr:exponential-models-transformation-asymptote",
+      "solution": "The base is 3, giving growth shape before transformations. The coefficient -2 reflects across the horizontal asymptote and stretches by factor 2. Since x+1=0 at x=-1, a convenient point is g(-1)=-2(1)+5=3. The horizontal asymptote is y=5."
+    },
+    {
+      "anchor": "sol:exponential-models-discrete-continuous",
+      "exercise_anchor": "exr:exponential-models-discrete-continuous",
+      "solution": "A(t)=900(1.03)^t is a discrete-factor model with multiplier 1.03 per year. C(t)=900e^0.03t is a continuous model with rate constant 0.03 per year. Both describe growth from 900, but 1.03 is a one-year multiplier while 0.03 is a continuous rate constant."
+    },
+    {
+      "anchor": "sol:exponential-models-data-diagnosis",
+      "exercise_anchor": "exr:exponential-models-data-diagnosis",
+      "solution": "The ratios are 18/12=1.5, 27/18=1.5, and 41/27 about 1.519. They are close but not equal, so the table does not support an exact exponential model by constant ratios. Any fitted exponential prediction should be labeled approximate and limited to the observed context."
+    },
+    {
+      "anchor": "sol:exponential-models-rate-error",
+      "exercise_anchor": "exr:exponential-models-rate-error",
+      "solution": "The base 0.82 is the remaining factor, not the percent decrease. Each time unit keeps 82% of the current amount and loses 18% of the current amount."
     }
   ]
 }

@@ -164,12 +164,25 @@ topics:
   - 09-radicals-and-exponents#thm:algebra-foundations-radicals-and-exponents-test
 - id: topic-exponential-models
   source: algebra-foundations-repo-derived
-  source_note: Repo-derived source records the teaching intent for Exponential Models.
+  source_note: Repo-derived source records the teaching intent for exponential
+    functions, growth and decay factors, discrete and continuous exponential
+    models, compound interest, doubling time, half-life, transformed
+    exponential graphs, horizontal asymptotes, two-point parameter derivation,
+    model verification, and prediction limits.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
   - 10-exponential-models#def:algebra-foundations-exponential-models
+  - 10-exponential-models#def:exponential-function
+  - 10-exponential-models#def:exponential-growth-and-decay
+  - 10-exponential-models#def:discrete-exponential-model
+  - 10-exponential-models#def:continuous-exponential-model
+  - 10-exponential-models#def:doubling-time-and-half-life
+  - 10-exponential-models#def:compound-interest-model
+  - 10-exponential-models#def:exponential-transformation
+  - 10-exponential-models#thm:two-point-exponential-parameter-test
+  - 10-exponential-models#thm:exponential-model-verification-test
   - 10-exponential-models#thm:algebra-foundations-exponential-models-test
 - id: topic-logarithmic-models
   source: algebra-foundations-repo-derived

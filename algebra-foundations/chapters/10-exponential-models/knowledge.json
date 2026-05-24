@@ -3,17 +3,86 @@
   "definitions": [
     {
       "id": "def:algebra-foundations-exponential-models",
-      "term": "Exponential Models"
+      "deps": []
+    },
+    {
+      "id": "def:exponential-function",
+      "deps": [
+        "def:algebra-foundations-exponential-models"
+      ]
+    },
+    {
+      "id": "def:exponential-growth-and-decay",
+      "deps": [
+        "def:exponential-function"
+      ]
+    },
+    {
+      "id": "def:discrete-exponential-model",
+      "deps": [
+        "def:exponential-growth-and-decay"
+      ]
+    },
+    {
+      "id": "def:continuous-exponential-model",
+      "deps": [
+        "def:exponential-growth-and-decay"
+      ]
+    },
+    {
+      "id": "def:compound-interest-model",
+      "deps": [
+        "def:discrete-exponential-model",
+        "def:continuous-exponential-model"
+      ]
+    },
+    {
+      "id": "def:doubling-time-and-half-life",
+      "deps": [
+        "def:exponential-growth-and-decay"
+      ]
+    },
+    {
+      "id": "def:exponential-transformation",
+      "deps": [
+        "def:exponential-function"
+      ]
     }
   ],
   "theorems": [
     {
+      "id": "thm:two-point-exponential-parameter-test",
+      "deps": [
+        "def:discrete-exponential-model"
+      ]
+    },
+    {
+      "id": "thm:exponential-model-verification-test",
+      "deps": [
+        "thm:two-point-exponential-parameter-test",
+        "def:continuous-exponential-model"
+      ]
+    },
+    {
       "id": "thm:algebra-foundations-exponential-models-test",
-      "term": "Exponential Models Test"
+      "deps": [
+        "thm:exponential-model-verification-test",
+        "def:compound-interest-model",
+        "def:doubling-time-and-half-life"
+      ]
     }
   ],
   "exports": [
     "def:algebra-foundations-exponential-models",
+    "def:exponential-function",
+    "def:exponential-growth-and-decay",
+    "def:discrete-exponential-model",
+    "def:continuous-exponential-model",
+    "def:doubling-time-and-half-life",
+    "def:compound-interest-model",
+    "def:exponential-transformation",
+    "thm:two-point-exponential-parameter-test",
+    "thm:exponential-model-verification-test",
     "thm:algebra-foundations-exponential-models-test"
   ]
 }

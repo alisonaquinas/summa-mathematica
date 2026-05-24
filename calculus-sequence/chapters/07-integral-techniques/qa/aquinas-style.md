@@ -1,12 +1,14 @@
 # Aquinas Style Scorecard
 
-score: 16/20
+score: 18/20
 
-- question form: present
-- objections: two learner objections are included
-- contrary section: present
-- main answer: definition and test answer the question
-- replies: replies address both objections
-- logical flow: object, operation, verification
-- voice: impersonal and restrained
-- term control: core terms are stable
+- question form: explicit opening question.
+- objections: memorization, product-overgeneralization, and numerical/improper
+  afterthought objections are addressed.
+- contrary: concise contrary principle about choosing from structure.
+- main answer: definitions and a method table precede examples.
+- replies: replies match all objections.
+- logical flow: classification precedes calculation.
+- voice: impersonal mathematical exposition.
+- term control: substitution, parts, partial fractions, numerical integration,
+  and improper integrals are distinguished.

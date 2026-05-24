@@ -2,7 +2,7 @@
 title: Continuity
 status: tested
 sources:
-  - calculus-sequence-repo-derived section 2
+  - calculus-sequence-repo-derived §2
 kg_deps:
   def:calculus-sequence-continuity:
     - def:calculus-sequence-limit

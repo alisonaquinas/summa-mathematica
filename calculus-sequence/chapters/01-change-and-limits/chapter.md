@@ -2,7 +2,7 @@
 title: Change And Limits
 status: tested
 sources:
-  - calculus-sequence-repo-derived section 1
+  - calculus-sequence-repo-derived §1
 kg_deps:
   def:calculus-sequence-average-rate-of-change: []
   def:calculus-sequence-limit:

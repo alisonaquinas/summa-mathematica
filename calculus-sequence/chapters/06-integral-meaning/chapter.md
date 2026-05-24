@@ -2,7 +2,7 @@
 title: Integral Meaning
 status: tested
 sources:
-  - calculus-sequence-repo-derived section 6
+  - calculus-sequence-repo-derived §6
 kg_deps:
   def:calculus-sequence-riemann-sum:
     - def:calculus-sequence-continuity-on-interval

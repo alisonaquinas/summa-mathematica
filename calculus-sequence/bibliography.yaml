@@ -2,11 +2,11 @@ calculus-sequence-repo-derived:
   title: 'Calculus: Single and Multivariable Repo-Derived Source Notes'
   author: Summa Mathematica maintainers
   year: 2026
-  url: https://example.test/summa-mathematica/calculus-sequence-repo-derived
+  url: https://github.com/alisonaquinas/math-student-skills
   manifest: source-pdf-manifest
   key: calculus-sequence-repo-derived
   source_role: conceptual-spine
   rights_class: repo-derived
   license: repository-owned
   access_date: '2026-05-21'
-  note: Repository-owned clean-room source notes.
+  note: Repository-owned clean-room source notes; source-note locator summa-calculus-sequence/text/calculus-sequence-repo-derived.txt.

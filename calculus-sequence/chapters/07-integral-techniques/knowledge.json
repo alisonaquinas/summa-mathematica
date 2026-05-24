@@ -3,17 +3,52 @@
   "definitions": [
     {
       "id": "def:calculus-sequence-integral-techniques",
-      "term": "Integral Techniques"
+      "deps": [
+        "def:calculus-sequence-definite-integral"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-substitution-trigger",
+      "deps": [
+        "def:calculus-sequence-integral-techniques"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-integration-by-parts",
+      "deps": [
+        "def:calculus-sequence-integral-techniques"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-partial-fractions",
+      "deps": [
+        "def:calculus-sequence-integral-techniques"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-improper-integral-check",
+      "deps": [
+        "def:calculus-sequence-integral-techniques"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:calculus-sequence-integral-techniques-test",
-      "term": "Integral Techniques Test"
+      "deps": [
+        "def:calculus-sequence-substitution-trigger",
+        "def:calculus-sequence-integration-by-parts",
+        "def:calculus-sequence-partial-fractions",
+        "def:calculus-sequence-improper-integral-check"
+      ]
     }
   ],
   "exports": [
     "def:calculus-sequence-integral-techniques",
+    "def:calculus-sequence-substitution-trigger",
+    "def:calculus-sequence-integration-by-parts",
+    "def:calculus-sequence-partial-fractions",
+    "def:calculus-sequence-improper-integral-check",
     "thm:calculus-sequence-integral-techniques-test"
   ]
 }

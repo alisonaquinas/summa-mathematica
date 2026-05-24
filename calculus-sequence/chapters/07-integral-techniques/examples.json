@@ -1,14 +1,26 @@
 [
   {
-    "id": "ex:integral-techniques-check",
-    "problem": "Check a constructed integral-techniques response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:integral-techniques-parts",
+    "problem": "Classify `int x e^x dx` and choose a technique.",
+    "setup": "The integrand is a product of unlike factors. No composite\nexpression has its derivative nearby.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Reject substitution because there is no inner function whose derivative is another visible factor.",
+      "Choose parts with `u=x` and `dv=e^x dx`.",
+      "Then `du=dx` and `v=e^x`, so the remaining integral is simpler."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "Integration by parts is the appropriate first technique.",
+    "check": "Differentiating `x` simplifies the product, which is the parts\ntrigger."
+  },
+  {
+    "id": "ex:integral-techniques-partial-fractions",
+    "problem": "Classify `int (3x+5)/(x^2-x-2) dx`.",
+    "setup": "The integrand is a proper rational function because the numerator\ndegree is less than the denominator degree.",
+    "steps": [
+      "Factor the denominator: `x^2-x-2=(x-2)(x+1)`.",
+      "Use partial fractions: `(3x+5)/((x-2)(x+1)) = A/(x-2) + B/(x+1)`.",
+      "Solve for `A` and `B`, then integrate logarithmic terms."
+    ],
+    "answer": "Partial fractions is the appropriate technique.",
+    "check": "The denominator is factored and the rational function is proper\nbefore decomposition begins."
   }
 ]

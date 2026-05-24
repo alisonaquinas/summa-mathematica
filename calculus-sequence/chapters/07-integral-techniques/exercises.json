@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:integral-techniques-concept",
+      "type": "classification",
+      "anchor": "exr:integral-technique-classification",
       "difficulty": "routine",
-      "originality_signature": "integral-techniques-concept-original",
-      "solution_anchor": "sol:integral-techniques-concept"
+      "originality_signature": "calculus-ch07-technique-classification",
+      "solution_anchor": "sol:integral-technique-classification"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:integral-techniques-synthesis",
+      "type": "method-selection",
+      "anchor": "exr:substitution-versus-parts",
       "difficulty": "medium",
-      "originality_signature": "integral-techniques-synthesis-original",
-      "solution_anchor": "sol:integral-techniques-synthesis"
+      "originality_signature": "calculus-ch07-substitution-versus-parts",
+      "solution_anchor": "sol:substitution-versus-parts"
+    },
+    {
+      "type": "setup",
+      "anchor": "exr:partial-fractions-setup",
+      "difficulty": "medium",
+      "originality_signature": "calculus-ch07-partial-fractions-setup",
+      "solution_anchor": "sol:partial-fractions-setup"
+    },
+    {
+      "type": "improper-integral",
+      "anchor": "exr:improper-integral-limit",
+      "difficulty": "medium",
+      "originality_signature": "calculus-ch07-improper-limit",
+      "solution_anchor": "sol:improper-integral-limit"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:bad-endpoint-ftc",
+      "difficulty": "challenge",
+      "originality_signature": "calculus-ch07-bad-endpoint-ftc",
+      "solution_anchor": "sol:bad-endpoint-ftc"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:integral-techniques-concept",
-      "exercise_anchor": "exr:integral-techniques-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:integral-technique-classification",
+      "exercise_anchor": "exr:integral-technique-classification",
+      "solution": "Name the integrand structure first: composite-with-derivative, simplifying product, rational function, trig power, radical quadratic, numerical-only, or improper endpoint."
     },
     {
-      "anchor": "sol:integral-techniques-synthesis",
-      "exercise_anchor": "exr:integral-techniques-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:substitution-versus-parts",
+      "exercise_anchor": "exr:substitution-versus-parts",
+      "solution": "Use substitution when an inner function and its derivative are both visible; use parts when a product has one factor that simplifies under differentiation."
+    },
+    {
+      "anchor": "sol:partial-fractions-setup",
+      "exercise_anchor": "exr:partial-fractions-setup",
+      "solution": "Check whether the rational function is proper, divide if needed, factor the denominator, then assign terms for linear and irreducible quadratic factors."
+    },
+    {
+      "anchor": "sol:improper-integral-limit",
+      "exercise_anchor": "exr:improper-integral-limit",
+      "solution": "Replace the infinite interval or bad endpoint by a limit before evaluating; convergence depends on the limit existing as a finite number."
+    },
+    {
+      "anchor": "sol:bad-endpoint-ftc",
+      "exercise_anchor": "exr:bad-endpoint-ftc",
+      "solution": "The fundamental theorem cannot be applied directly at an endpoint where the integrand is undefined; rewrite the integral as a one-sided limit."
     }
   ]
 }

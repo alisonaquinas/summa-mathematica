@@ -1,13 +1,10 @@
 # Outline
 
-## Anchors
-
-- `def:calculus-sequence-integral-techniques`
-- `thm:calculus-sequence-integral-techniques-test`
-
-## Sections
-
-1. Question and objections.
-2. Definition.
-3. Test theorem.
-4. Replies and exercises.
+- Question: how should a learner choose an integration technique?
+- Definitions: integral techniques, substitution trigger, integration by
+  parts, partial fractions, improper integral check.
+- Theorem: integral techniques test.
+- Examples: choosing parts over substitution; partial fractions after division
+  check.
+- Practice: classification, method selection, rational setup, improper limits,
+  and endpoint error diagnosis.

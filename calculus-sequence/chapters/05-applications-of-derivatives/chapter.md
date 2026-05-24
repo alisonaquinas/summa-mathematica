@@ -2,7 +2,7 @@
 title: Applications Of Derivatives
 status: tested
 sources:
-  - calculus-sequence-repo-derived section 5
+  - calculus-sequence-repo-derived §5
 kg_deps:
   def:calculus-sequence-critical-number:
     - def:calculus-sequence-derivative-function

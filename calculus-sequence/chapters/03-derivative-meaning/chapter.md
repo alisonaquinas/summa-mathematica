@@ -2,7 +2,7 @@
 title: Derivative Meaning
 status: tested
 sources:
-  - calculus-sequence-repo-derived section 3
+  - calculus-sequence-repo-derived §3
 kg_deps:
   def:calculus-sequence-secant-slope:
     - def:calculus-sequence-average-rate-of-change

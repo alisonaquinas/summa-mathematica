@@ -2,7 +2,7 @@
 title: Derivative Rules
 status: tested
 sources:
-  - calculus-sequence-repo-derived section 4
+  - calculus-sequence-repo-derived §4
 kg_deps:
   def:calculus-sequence-derivative-rule:
     - def:calculus-sequence-derivative-function

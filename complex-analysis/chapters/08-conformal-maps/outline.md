@@ -11,8 +11,9 @@
 
 ## Sections
 
-1. Question, objections, and contrary statement.
-2. Topic-specific definitions and hypotheses.
-3. Concrete worked example and verification.
-4. Chapter test theorem and proof.
-5. Common failure mode, practice directions, and replies.
+1. Conformality, Mobius maps, local invertibility, cross-ratio, and disk-half-plane maps.
+2. Local derivative test and critical-point failure.
+3. Standard domain maps, Cayley transform, boundary correspondence, and Mobius normalization.
+4. Riemann mapping context and explicit-map caveat.
+5. Worked examples on derivative conformality and disk-to-half-plane mapping.
+6. Chapter test, common failure mode, expanded practice, and replies.

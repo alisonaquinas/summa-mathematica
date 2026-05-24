@@ -1,10 +1,27 @@
 [
   {
     "id": "ex:holomorphic-functions-worked-check",
-    "problem": "Decide whether `f(z)=z^2+3z` is holomorphic and find the derivative.\n>",
-    "setup": "Polynomial terms are built from additions and products of `z`.\n>",
-    "steps": [],
-    "answer": "The derivative is `2z+3`, so the function is entire.\n>",
+    "problem": "Decide whether `f(z)=z^2+3z` is holomorphic and find the derivative.",
+    "setup": "Polynomial terms are built from additions and products of `z`.",
+    "steps": [
+      "Expand `f(z+h)-f(z)`.",
+      "Divide by `h`.",
+      "Let `h` tend to zero without choosing a direction."
+    ],
+    "answer": "The derivative is `2z+3`, so the function is entire.",
     "check": "The quotient has a unique complex limit."
+  },
+  {
+    "id": "ex:holomorphic-functions-branch-domain",
+    "problem": "Is `Log(z-1)` holomorphic on `C` minus `[1,infty)` if `Log` denotes the principal logarithm?",
+    "setup": "The principal logarithm is holomorphic on `C` minus `(-infty,0]`.",
+    "steps": [
+      "Set `w=z-1`.",
+      "Require `w` to avoid `(-infty,0]`.",
+      "Translate back: `z` must avoid `1+(-infty,0]=(-infty,1]`.",
+      "Compare this with the proposed domain."
+    ],
+    "answer": "No. The principal `Log(z-1)` is holomorphic on `C` minus `(-infty,1]`, not on `C` minus `[1,infty)`.",
+    "check": "A branch-domain problem is solved by translating the branch cut, not by differentiating the formal expression."
   }
 ]

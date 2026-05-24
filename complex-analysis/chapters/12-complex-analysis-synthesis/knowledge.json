@@ -25,21 +25,8 @@
   "theorems": [
     {
       "id": "thm:complex-analysis-complex-analysis-synthesis-test",
-      "deps": [
-        "def:complex-analysis-complex-analysis-synthesis",
-        "def:complex-analysis-domain-singularity-inventory",
-        "def:complex-analysis-local-global-split",
-        "def:complex-analysis-method-selection",
-        "def:complex-analysis-verification-ledger"
-      ]
+      "deps": []
     }
   ],
-  "exports": [
-    "def:complex-analysis-complex-analysis-synthesis",
-    "def:complex-analysis-domain-singularity-inventory",
-    "def:complex-analysis-local-global-split",
-    "def:complex-analysis-method-selection",
-    "def:complex-analysis-verification-ledger",
-    "thm:complex-analysis-complex-analysis-synthesis-test"
-  ]
+  "exports": []
 }

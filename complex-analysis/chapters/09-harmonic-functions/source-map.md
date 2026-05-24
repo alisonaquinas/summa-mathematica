@@ -1,15 +1,16 @@
 # Source Map
 
 - Clean-room source: `complex-analysis-repo-derived §9`.
+- Alignment references: `docs/complex-analysis-source-notes.md`, `docs/complex-analysis-cross-index.md`, and `Skills/conformal-mapping-and-harmonic-functions-guide/references/workflow.md`.
 - Raw external prose was not used for drafting.
-- Load-bearing claims are mapped below for audit traceability.
 
 | Artifact | Source role | Evidence |
 |---|---|---|
-| `complex-analysis-harmonic-functions` | repo-derived conceptual spine | Original definition for harmonic function in complex-analysis §9. |
-| `complex-analysis-harmonic-conjugate` | repo-derived conceptual spine | Original definition for harmonic conjugate in complex-analysis §9. |
-| `complex-analysis-laplace-equation` | repo-derived conceptual spine | Original definition for laplace equation in complex-analysis §9. |
-| `complex-analysis-mean-value-property` | repo-derived conceptual spine | Original definition for mean value property in complex-analysis §9. |
-| `complex-analysis-poisson-view` | repo-derived conceptual spine | Original definition for poisson boundary view in complex-analysis §9. |
-| `harmonic-functions-worked-check` | clean-room worked example | Original setup and numbers drafted for this remediation pass. |
-| `complex-analysis-harmonic-functions-test` | chapter verification gate | Original theorem summarizing required hypotheses and checks. |
+| `complex-analysis-harmonic-functions` | repo-derived conceptual spine | Laplace equation definition retained and connected to holomorphic real parts. |
+| `complex-analysis-harmonic-conjugate` | conformal/harmonic lane | CR construction and topology warning are included. |
+| `complex-analysis-laplace-equation` | harmonic function lane | `u_xx+u_yy=0` is used in checks and examples. |
+| `complex-analysis-mean-value-property` | boundary principle lane | Maximum principle proof sketch uses mean values. |
+| `complex-analysis-poisson-view` | Dirichlet/Poisson lane | Poisson kernel and Fourier-mode examples are added. |
+| `harmonic-functions-worked-check` | clean-room worked example | Builds a conjugate by integrating CR equations. |
+| `harmonic-functions-poisson-mode` | clean-room worked example | Extends one Fourier mode harmonically into the disk. |
+| `complex-analysis-harmonic-functions-test` | chapter verification gate | Requires CR, topology, and boundary-principle checks. |

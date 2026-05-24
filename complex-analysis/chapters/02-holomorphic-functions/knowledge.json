@@ -25,21 +25,8 @@
   "theorems": [
     {
       "id": "thm:complex-analysis-holomorphic-functions-test",
-      "deps": [
-        "def:complex-analysis-holomorphic-functions",
-        "def:complex-analysis-complex-derivative",
-        "def:complex-analysis-domain",
-        "def:complex-analysis-entire-function",
-        "def:complex-analysis-local-linearization"
-      ]
+      "deps": []
     }
   ],
-  "exports": [
-    "def:complex-analysis-holomorphic-functions",
-    "def:complex-analysis-complex-derivative",
-    "def:complex-analysis-domain",
-    "def:complex-analysis-entire-function",
-    "def:complex-analysis-local-linearization",
-    "thm:complex-analysis-holomorphic-functions-test"
-  ]
+  "exports": []
 }

@@ -1,10 +1,27 @@
 [
   {
     "id": "ex:cauchy-theorem-worked-check",
-    "problem": "Evaluate `int_{|z|=2} e^z/(z-1) dz` counterclockwise.\n>",
-    "setup": "`e^z` is holomorphic and `1` lies inside the circle.\n>",
-    "steps": [],
-    "answer": "The integral is `2 pi i e`.\n>",
+    "problem": "Evaluate `int_{|z|=2} e^z/(z-1) dz` counterclockwise.",
+    "setup": "`e^z` is holomorphic and `1` lies inside the circle.",
+    "steps": [
+      "Recognize Cauchy's formula with `a=1`.",
+      "Compute `f(1)=e`.",
+      "Multiply by `2 pi i`."
+    ],
+    "answer": "The integral is `2 pi i e`.",
     "check": "The only denominator zero inside the contour is the Cauchy point."
+  },
+  {
+    "id": "ex:cauchy-theorem-derivative-formula",
+    "problem": "Evaluate `int_{|z|=2} sin z/z^3 dz`.",
+    "setup": "Match `f(z)/(z-a)^(n+1)` with `f(z)=sin z`, `a=0`, and `n=2`.",
+    "steps": [
+      "Check that `sin z` is entire and `0` lies inside the contour.",
+      "Use `int_C f(z)/(z-a)^3 dz=2 pi i f''(a)/2!`.",
+      "Compute `f''(z)=-sin z`.",
+      "Evaluate `f''(0)=0`."
+    ],
+    "answer": "The integral is `0`.",
+    "check": "This is zero by the derivative formula, not because the integrand is holomorphic at `0`."
   }
 ]

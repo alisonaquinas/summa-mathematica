@@ -25,21 +25,8 @@
   "theorems": [
     {
       "id": "thm:complex-analysis-meromorphic-functions-test",
-      "deps": [
-        "def:complex-analysis-meromorphic-functions",
-        "def:complex-analysis-principal-part",
-        "def:complex-analysis-order-zero-pole",
-        "def:complex-analysis-argument-principle",
-        "def:complex-analysis-rouche-principle"
-      ]
+      "deps": []
     }
   ],
-  "exports": [
-    "def:complex-analysis-meromorphic-functions",
-    "def:complex-analysis-principal-part",
-    "def:complex-analysis-order-zero-pole",
-    "def:complex-analysis-argument-principle",
-    "def:complex-analysis-rouche-principle",
-    "thm:complex-analysis-meromorphic-functions-test"
-  ]
+  "exports": []
 }

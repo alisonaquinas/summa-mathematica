@@ -2,83 +2,83 @@
   "exercises": [
     {
       "type": "residue",
-      "anchor": "exr:residues-simple-pole",
+      "anchor": "exr:residues-simple-one-over",
       "difficulty": "routine",
       "prompt": "Find the residue of `1/(z-3)` at `3`.",
-      "originality_signature": "complex-residues-simple-pole-original",
-      "solution_anchor": "sol:residues-simple-pole"
+      "originality_signature": "complex-residues-simple-one-over-original",
+      "solution_anchor": "sol:residues-simple-one-over"
     },
     {
       "type": "residue",
-      "anchor": "exr:residues-quotient-pole",
+      "anchor": "exr:residues-cos-simple",
       "difficulty": "routine",
       "prompt": "Find the residue of `cos z/(z-pi/2)` at `pi/2`.",
-      "originality_signature": "complex-residues-quotient-pole-original",
-      "solution_anchor": "sol:residues-quotient-pole"
+      "originality_signature": "complex-residues-cos-simple-original",
+      "solution_anchor": "sol:residues-cos-simple"
     },
     {
       "type": "classification",
-      "anchor": "exr:residues-pole-order",
-      "difficulty": "medium",
+      "anchor": "exr:residues-pole-order-four",
+      "difficulty": "routine",
       "prompt": "What is the pole order of `1/(z-1)^4`?",
-      "originality_signature": "complex-residues-pole-order-original",
-      "solution_anchor": "sol:residues-pole-order"
+      "originality_signature": "complex-residues-pole-order-four-original",
+      "solution_anchor": "sol:residues-pole-order-four"
     },
     {
       "type": "integral",
-      "anchor": "exr:residues-residue-circle",
+      "anchor": "exr:residues-basic-contour",
       "difficulty": "medium",
       "prompt": "Compute `int_{|z|=2} 1/(z-1) dz`.",
-      "originality_signature": "complex-residues-residue-circle-original",
-      "solution_anchor": "sol:residues-residue-circle"
+      "originality_signature": "complex-residues-basic-contour-original",
+      "solution_anchor": "sol:residues-basic-contour"
     },
     {
-      "type": "error-diagnosis",
-      "anchor": "exr:residues-outside-pole",
+      "type": "higher-order",
+      "anchor": "exr:residues-exponential-double-pole",
       "difficulty": "medium",
-      "prompt": "Why does a pole at `5` not affect an integral over `|z|=2`?",
-      "originality_signature": "complex-residues-outside-pole-original",
-      "solution_anchor": "sol:residues-outside-pole"
+      "prompt": "Find the residue of `e^z/(z-1)^2` at `1`.",
+      "originality_signature": "complex-residues-exponential-double-pole-original",
+      "solution_anchor": "sol:residues-exponential-double-pole"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:residues-laurent-coefficient",
+      "type": "real-integral",
+      "anchor": "exr:residues-real-integral-quadratic",
       "difficulty": "challenge",
-      "prompt": "Why is the residue the `(z-a)^(-1)` coefficient?",
-      "originality_signature": "complex-residues-laurent-coefficient-original",
-      "solution_anchor": "sol:residues-laurent-coefficient"
+      "prompt": "Use a semicircle contour to evaluate `int_{-infty}^{infty} dx/(x^2+4)`.",
+      "originality_signature": "complex-residues-real-integral-quadratic-original",
+      "solution_anchor": "sol:residues-real-integral-quadratic"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:residues-simple-pole",
-      "exercise_anchor": "exr:residues-simple-pole",
-      "solution": "It is `1`."
+      "anchor": "sol:residues-simple-one-over",
+      "exercise_anchor": "exr:residues-simple-one-over",
+      "solution": "The Laurent expansion is exactly `(z-3)^(-1)`, so the residue is `1`."
     },
     {
-      "anchor": "sol:residues-quotient-pole",
-      "exercise_anchor": "exr:residues-quotient-pole",
-      "solution": "It is `0`."
+      "anchor": "sol:residues-cos-simple",
+      "exercise_anchor": "exr:residues-cos-simple",
+      "solution": "At a simple kernel pole, the residue is the numerator value. Here it is `cos(pi/2)=0`."
     },
     {
-      "anchor": "sol:residues-pole-order",
-      "exercise_anchor": "exr:residues-pole-order",
-      "solution": "Order `4`."
+      "anchor": "sol:residues-pole-order-four",
+      "exercise_anchor": "exr:residues-pole-order-four",
+      "solution": "`(z-1)^4 f(z)=1` is holomorphic and nonzero at `1`, so the pole order is `4`."
     },
     {
-      "anchor": "sol:residues-residue-circle",
-      "exercise_anchor": "exr:residues-residue-circle",
-      "solution": "`2 pi i`."
+      "anchor": "sol:residues-basic-contour",
+      "exercise_anchor": "exr:residues-basic-contour",
+      "solution": "The simple pole at `1` lies inside the positively oriented circle. The residue is `1`, so the integral is `2 pi i`."
     },
     {
-      "anchor": "sol:residues-outside-pole",
-      "exercise_anchor": "exr:residues-outside-pole",
-      "solution": "It lies outside the contour."
+      "anchor": "sol:residues-exponential-double-pole",
+      "exercise_anchor": "exr:residues-exponential-double-pole",
+      "solution": "For a double pole, differentiate `(z-1)^2 e^z/(z-1)^2=e^z` once and evaluate at `1`. The residue is `e`."
     },
     {
-      "anchor": "sol:residues-laurent-coefficient",
-      "exercise_anchor": "exr:residues-laurent-coefficient",
-      "solution": "Only that term has nonzero small-circle integral."
+      "anchor": "sol:residues-real-integral-quadratic",
+      "exercise_anchor": "exr:residues-real-integral-quadratic",
+      "solution": "Close in the upper half-plane. The pole inside is `2i`, with residue `1/(4i)`. The arc integral tends to zero, so the real integral is `2 pi i * 1/(4i)=pi/2`."
     }
   ]
 }

@@ -25,21 +25,8 @@
   "theorems": [
     {
       "id": "thm:complex-analysis-residues-test",
-      "deps": [
-        "def:complex-analysis-residues",
-        "def:complex-analysis-laurent-series",
-        "def:complex-analysis-isolated-singularity",
-        "def:complex-analysis-pole-order",
-        "def:complex-analysis-residue-theorem"
-      ]
+      "deps": []
     }
   ],
-  "exports": [
-    "def:complex-analysis-residues",
-    "def:complex-analysis-laurent-series",
-    "def:complex-analysis-isolated-singularity",
-    "def:complex-analysis-pole-order",
-    "def:complex-analysis-residue-theorem",
-    "thm:complex-analysis-residues-test"
-  ]
+  "exports": []
 }

@@ -58,17 +58,34 @@ The logarithmic derivative converts local products into counts. If `f=(z-a)^m g`
 
 The argument principle is the residue theorem applied to `f'/f`. It counts zeros minus poles inside a contour, but only if none lies on the contour.
 
+Local factorization is the organizing tool. Near a zero of order `m`, write `f(z)=(z-a)^m g(z)` with `g(a) not=0`. Near a pole of order `m`, write `f(z)=(z-a)^(-m) g(z)`. The logarithmic derivative has residue `m` at a zero and `-m` at a pole. This sign convention is the reason the argument principle counts zeros minus poles.
+
+A compact Riemann-surface viewpoint explains why meromorphic functions behave like maps to the Riemann sphere: a pole is not a wild point but a point sent to infinity. This global view is different from Chapter 7. Chapter 7 asks for local residue coefficients and integrals. This chapter asks how zeros, poles, orders, and maps are counted across a domain or surface.
+
+Rouche's theorem is the practical zero-counting tool. If `|g|<|f|` on a contour, then `f` and `f+g` have the same number of zeros inside. The contour condition is strict and must hold on the boundary, not merely inside.
+
 ### Worked Example
 
 > [!example] Meromorphic Functions worked check {#ex:meromorphic-functions-worked-check}
 > **Problem.** Use the argument principle idea for `f(z)=z^3-2` on a large circle.
-> > **Setup.** The polynomial has degree three and no poles.
-> > **Steps.**
-> > 1. Choose a circle containing all zeros.
-> > 2. Use `f'/f`.
-> > 3. Count zeros minus poles.
-> > **Answer.** The normalized integral is `3`.
-> > **Check.** This agrees with the cubic degree.
+> **Setup.** The polynomial has degree three and no poles.
+> **Steps.**
+> 1. Choose a circle containing all zeros.
+> 2. Use `f'/f`.
+> 3. Count zeros minus poles.
+> **Answer.** The normalized integral is `3`.
+> **Check.** This agrees with the cubic degree.
+
+> [!example] Rouche zero count {#ex:meromorphic-functions-rouche}
+> **Problem.** Count the zeros of `p(z)=z^5+3z+1` in `|z|<2`.
+> **Setup.** On `|z|=2`, compare `z^5` with `3z+1`.
+> **Steps.**
+> 1. On the boundary, `|z^5|=32`.
+> 2. Also `|3z+1|<=7`.
+> 3. Since `7<32`, `z^5` dominates `3z+1`.
+> 4. Rouche gives the same number of zeros as `z^5` inside.
+> **Answer.** The polynomial has `5` zeros in `|z|<2`, counted with multiplicity.
+> **Check.** The inequality was verified on the contour, which is the required place.
 
 ### Chapter Test
 
@@ -87,6 +104,8 @@ Applying the argument principle when a zero or pole lies on the contour leaves t
 - principal-part: Give the principal part of `3/(z-1)^2+5+z`.
 - order: What is the zero order of `(z-2)^4 e^z` at `2`?
 - argument: What residue does `f'/f` have at a simple zero?
+- argument: Compute zeros minus poles for `(z-1)^3/(z+2)^2` inside `|z|=3`.
+- rouche: Count zeros of `z^4+z+1` in `|z|<2`.
 
 ## Replies
 

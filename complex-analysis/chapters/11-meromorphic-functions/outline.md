@@ -11,8 +11,9 @@
 
 ## Sections
 
-1. Question, objections, and contrary statement.
-2. Topic-specific definitions and hypotheses.
-3. Concrete worked example and verification.
-4. Chapter test theorem and proof.
-5. Common failure mode, practice directions, and replies.
+1. Meromorphic functions, principal parts, orders, argument principle, and Rouche.
+2. Local factorization of zeros and poles.
+3. Logarithmic derivative residues and zeros-minus-poles counting.
+4. Global meromorphic viewpoint and separation from local residue computation.
+5. Worked examples for argument principle and Rouche.
+6. Chapter test, common failure mode, expanded practice, and replies.

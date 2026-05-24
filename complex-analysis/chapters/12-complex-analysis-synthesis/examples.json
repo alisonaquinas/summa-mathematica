@@ -1,10 +1,57 @@
 [
   {
     "id": "ex:complex-analysis-synthesis-worked-check",
-    "problem": "Choose a method for `int_{|z|=2} e^z/(z^2+1) dz`.\n>",
-    "setup": "This is a contour integral with isolated simple poles.\n>",
-    "steps": [],
-    "answer": "Use residues and multiply the sum by `2 pi i`.\n>",
-    "check": "The method matches the object and singularity inventory."
+    "problem": "Evaluate `int_{|z|=2} e^z/(z^2+1) dz`, with positive orientation.",
+    "setup": "The integrand is meromorphic. Its denominator factors as `(z-i)(z+i)`, and both simple poles lie inside `|z|=2`.",
+    "steps": [
+      "Build the inventory: holomorphic numerator, simple poles at `i` and `-i`, no pole on the contour.",
+      "Compute `Res(e^z/(z^2+1), i)=e^i/(2i)`.",
+      "Compute `Res(e^z/(z^2+1), -i)=e^{-i}/(-2i)`.",
+      "Sum: `e^i/(2i)-e^{-i}/(2i)=(e^i-e^{-i})/(2i)=sin(1)`.",
+      "Multiply by `2 pi i`."
+    ],
+    "answer": "The integral is `2 pi i sin(1)`.",
+    "check": "The answer is purely imaginary, consistent with residue sum `sin(1)` being real and orientation positive."
+  },
+  {
+    "id": "ex:complex-analysis-synthesis-cauchy-selection",
+    "problem": "Evaluate `int_{|z|=3} cos z/(z-i)^2 dz`.",
+    "setup": "This is not a simple-pole residue problem first; it is Cauchy's derivative formula with `f(z)=cos z` and `a=i`.",
+    "steps": [
+      "Match the denominator to `(z-a)^(n+1)` with `n=1`.",
+      "Check that `cos z` is entire and `i` lies inside the contour.",
+      "Use `int_C f(z)/(z-a)^2 dz=2 pi i f'(a)`.",
+      "Compute `f'(z)=-sin z`, so `f'(i)=-sin i`.",
+      "Use `sin i=i sinh 1`."
+    ],
+    "answer": "The integral is `2 pi sinh(1)`.",
+    "check": "The result is real because `2 pi i (-i sinh 1)=2 pi sinh 1`."
+  },
+  {
+    "id": "ex:complex-analysis-synthesis-harmonic-map",
+    "problem": "Solve a disk boundary problem by identifying a natural harmonic method: boundary values on `|z|=1` are `u(e^{it})=cos(2t)`.",
+    "setup": "The boundary data is one Fourier mode. In the disk, real parts of holomorphic powers are harmonic.",
+    "steps": [
+      "Recognize `cos(2t)=Re(e^{2it})`.",
+      "Use the holomorphic function `z^2`.",
+      "Take `u(r e^{it})=Re(r^2 e^{2it})=r^2 cos(2t)`.",
+      "Check harmonicity from `u=Re(z^2)`.",
+      "Check boundary values at `r=1`."
+    ],
+    "answer": "The harmonic extension is `u(r e^{it})=r^2 cos(2t)`.",
+    "check": "This matches the Poisson-kernel answer for a single Fourier mode without doing the full integral."
+  },
+  {
+    "id": "ex:complex-analysis-synthesis-continuation-branch",
+    "problem": "Can a single branch of `log z` be used on the annulus `1<|z|<3`?",
+    "setup": "The annulus avoids `0`, but it still contains loops winding around `0`.",
+    "steps": [
+      "Note that local logarithms exist near every point of the annulus.",
+      "Continue a branch once around a circle in the annulus.",
+      "The value changes by `2 pi i`.",
+      "A single-valued holomorphic branch would have to return to the same value."
+    ],
+    "answer": "No global single-valued logarithm exists on the full annulus.",
+    "check": "Cutting the annulus along one radial segment would remove the loop obstruction."
   }
 ]

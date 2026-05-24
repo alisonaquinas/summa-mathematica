@@ -1,10 +1,27 @@
 [
   {
     "id": "ex:meromorphic-functions-worked-check",
-    "problem": "Use the argument principle idea for `f(z)=z^3-2` on a large circle.\n>",
-    "setup": "The polynomial has degree three and no poles.\n>",
-    "steps": [],
-    "answer": "The normalized integral is `3`.\n>",
+    "problem": "Use the argument principle idea for `f(z)=z^3-2` on a large circle.",
+    "setup": "The polynomial has degree three and no poles.",
+    "steps": [
+      "Choose a circle containing all zeros.",
+      "Use `f'/f`.",
+      "Count zeros minus poles."
+    ],
+    "answer": "The normalized integral is `3`.",
     "check": "This agrees with the cubic degree."
+  },
+  {
+    "id": "ex:meromorphic-functions-rouche",
+    "problem": "Count the zeros of `p(z)=z^5+3z+1` in `|z|<2`.",
+    "setup": "On `|z|=2`, compare `z^5` with `3z+1`.",
+    "steps": [
+      "On the boundary, `|z^5|=32`.",
+      "Also `|3z+1|<=7`.",
+      "Since `7<32`, `z^5` dominates `3z+1`.",
+      "Rouche gives the same number of zeros as `z^5` inside."
+    ],
+    "answer": "The polynomial has `5` zeros in `|z|<2`, counted with multiplicity.",
+    "check": "The inequality was verified on the contour, which is the required place."
   }
 ]

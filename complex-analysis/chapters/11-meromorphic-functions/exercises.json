@@ -2,83 +2,83 @@
   "exercises": [
     {
       "type": "classification",
-      "anchor": "exr:meromorphic-functions-meromorphic-example",
+      "anchor": "exr:meromorphic-functions-rational",
       "difficulty": "routine",
       "prompt": "Why is `1/(z^2+1)` meromorphic on `C`?",
-      "originality_signature": "complex-meromorphic-functions-meromorphic-example-original",
-      "solution_anchor": "sol:meromorphic-functions-meromorphic-example"
+      "originality_signature": "complex-meromorphic-functions-rational-original",
+      "solution_anchor": "sol:meromorphic-functions-rational"
     },
     {
       "type": "principal-part",
-      "anchor": "exr:meromorphic-functions-principal-part-basic",
+      "anchor": "exr:meromorphic-functions-principal-part",
       "difficulty": "routine",
       "prompt": "Give the principal part of `3/(z-1)^2+5+z`.",
-      "originality_signature": "complex-meromorphic-functions-principal-part-basic-original",
-      "solution_anchor": "sol:meromorphic-functions-principal-part-basic"
+      "originality_signature": "complex-meromorphic-functions-principal-part-original",
+      "solution_anchor": "sol:meromorphic-functions-principal-part"
     },
     {
       "type": "order",
       "anchor": "exr:meromorphic-functions-zero-order",
-      "difficulty": "medium",
+      "difficulty": "routine",
       "prompt": "What is the zero order of `(z-2)^4 e^z` at `2`?",
       "originality_signature": "complex-meromorphic-functions-zero-order-original",
       "solution_anchor": "sol:meromorphic-functions-zero-order"
     },
     {
       "type": "argument",
-      "anchor": "exr:meromorphic-functions-log-derivative",
+      "anchor": "exr:meromorphic-functions-log-derivative-simple-zero",
       "difficulty": "medium",
       "prompt": "What residue does `f'/f` have at a simple zero?",
-      "originality_signature": "complex-meromorphic-functions-log-derivative-original",
-      "solution_anchor": "sol:meromorphic-functions-log-derivative"
+      "originality_signature": "complex-meromorphic-functions-log-derivative-simple-zero-original",
+      "solution_anchor": "sol:meromorphic-functions-log-derivative-simple-zero"
     },
     {
-      "type": "error-diagnosis",
-      "anchor": "exr:meromorphic-functions-contour-zero",
+      "type": "argument",
+      "anchor": "exr:meromorphic-functions-zeros-minus-poles",
       "difficulty": "medium",
-      "prompt": "Why must zeros and poles be absent from the contour?",
-      "originality_signature": "complex-meromorphic-functions-contour-zero-original",
-      "solution_anchor": "sol:meromorphic-functions-contour-zero"
+      "prompt": "Compute zeros minus poles for `(z-1)^3/(z+2)^2` inside `|z|=3`.",
+      "originality_signature": "complex-meromorphic-functions-zeros-minus-poles-original",
+      "solution_anchor": "sol:meromorphic-functions-zeros-minus-poles"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:meromorphic-functions-rouche-use",
+      "type": "rouche",
+      "anchor": "exr:meromorphic-functions-rouche-quartic",
       "difficulty": "challenge",
-      "prompt": "State the role of a domination inequality in Rouche's theorem.",
-      "originality_signature": "complex-meromorphic-functions-rouche-use-original",
-      "solution_anchor": "sol:meromorphic-functions-rouche-use"
+      "prompt": "Count zeros of `z^4+z+1` in `|z|<2`.",
+      "originality_signature": "complex-meromorphic-functions-rouche-quartic-original",
+      "solution_anchor": "sol:meromorphic-functions-rouche-quartic"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:meromorphic-functions-meromorphic-example",
-      "exercise_anchor": "exr:meromorphic-functions-meromorphic-example",
-      "solution": "It is holomorphic except at isolated poles `i` and `-i`."
+      "anchor": "sol:meromorphic-functions-rational",
+      "exercise_anchor": "exr:meromorphic-functions-rational",
+      "solution": "The denominator factors as `(z-i)(z+i)`. The function is holomorphic away from `i` and `-i`, and both failures are isolated poles, so it is meromorphic on `C`."
     },
     {
-      "anchor": "sol:meromorphic-functions-principal-part-basic",
-      "exercise_anchor": "exr:meromorphic-functions-principal-part-basic",
-      "solution": "`3/(z-1)^2`."
+      "anchor": "sol:meromorphic-functions-principal-part",
+      "exercise_anchor": "exr:meromorphic-functions-principal-part",
+      "solution": "The principal part is the negative-power part at `z=1`, namely `3/(z-1)^2`. The terms `5+z` are holomorphic at `1`."
     },
     {
       "anchor": "sol:meromorphic-functions-zero-order",
       "exercise_anchor": "exr:meromorphic-functions-zero-order",
-      "solution": "Order `4`."
+      "solution": "Since `e^2` is nonzero, the factor `e^z` does not change the zero order. The zero order at `2` is `4`."
     },
     {
-      "anchor": "sol:meromorphic-functions-log-derivative",
-      "exercise_anchor": "exr:meromorphic-functions-log-derivative",
-      "solution": "`1`."
+      "anchor": "sol:meromorphic-functions-log-derivative-simple-zero",
+      "exercise_anchor": "exr:meromorphic-functions-log-derivative-simple-zero",
+      "solution": "If `f=(z-a)g` with `g(a) not=0`, then `f'/f=1/(z-a)+g'/g`. The residue is `1`."
     },
     {
-      "anchor": "sol:meromorphic-functions-contour-zero",
-      "exercise_anchor": "exr:meromorphic-functions-contour-zero",
-      "solution": "`f'/f` would be singular on the path."
+      "anchor": "sol:meromorphic-functions-zeros-minus-poles",
+      "exercise_anchor": "exr:meromorphic-functions-zeros-minus-poles",
+      "solution": "Inside `|z|=3`, there is a zero of order `3` at `1` and a pole of order `2` at `-2`. Zeros minus poles is `3-2=1`."
     },
     {
-      "anchor": "sol:meromorphic-functions-rouche-use",
-      "exercise_anchor": "exr:meromorphic-functions-rouche-use",
-      "solution": "If `|g|<|f|` on the contour, then `f` and `f+g` have the same number of zeros inside."
+      "anchor": "sol:meromorphic-functions-rouche-quartic",
+      "exercise_anchor": "exr:meromorphic-functions-rouche-quartic",
+      "solution": "On `|z|=2`, `|z^4|=16` and `|z+1|<=3`. Since `16>3`, Rouche gives the same number of zeros as `z^4`, so there are `4` zeros in `|z|<2`, counted with multiplicity."
     }
   ]
 }

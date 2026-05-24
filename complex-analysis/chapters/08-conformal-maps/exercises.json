@@ -2,83 +2,83 @@
   "exercises": [
     {
       "type": "derivative",
-      "anchor": "exr:conformal-maps-conformal-test",
+      "anchor": "exr:conformal-maps-exp",
       "difficulty": "routine",
       "prompt": "Where is `e^z` conformal?",
-      "originality_signature": "complex-conformal-maps-conformal-test-original",
-      "solution_anchor": "sol:conformal-maps-conformal-test"
+      "originality_signature": "complex-conformal-maps-exp-original",
+      "solution_anchor": "sol:conformal-maps-exp"
     },
     {
       "type": "critical",
-      "anchor": "exr:conformal-maps-z-cubed",
+      "anchor": "exr:conformal-maps-cubic-critical",
       "difficulty": "routine",
       "prompt": "Where does `z^3` fail the test?",
-      "originality_signature": "complex-conformal-maps-z-cubed-original",
-      "solution_anchor": "sol:conformal-maps-z-cubed"
+      "originality_signature": "complex-conformal-maps-cubic-critical-original",
+      "solution_anchor": "sol:conformal-maps-cubic-critical"
     },
     {
       "type": "mobius",
       "anchor": "exr:conformal-maps-mobius-pole",
-      "difficulty": "medium",
+      "difficulty": "routine",
       "prompt": "Where is `(z+1)/(z-2)` undefined?",
       "originality_signature": "complex-conformal-maps-mobius-pole-original",
       "solution_anchor": "sol:conformal-maps-mobius-pole"
     },
     {
       "type": "boundary",
-      "anchor": "exr:conformal-maps-disk-map",
+      "anchor": "exr:conformal-maps-boundary-check",
       "difficulty": "medium",
       "prompt": "What must be checked for a disk-to-half-plane claim?",
-      "originality_signature": "complex-conformal-maps-disk-map-original",
-      "solution_anchor": "sol:conformal-maps-disk-map"
+      "originality_signature": "complex-conformal-maps-boundary-check-original",
+      "solution_anchor": "sol:conformal-maps-boundary-check"
     },
     {
-      "type": "geometry",
-      "anchor": "exr:conformal-maps-local-scale",
+      "type": "cayley",
+      "anchor": "exr:conformal-maps-upper-to-disk",
       "difficulty": "medium",
-      "prompt": "If `f'(a)=3e^{i pi/4}`, describe the local action.",
-      "originality_signature": "complex-conformal-maps-local-scale-original",
-      "solution_anchor": "sol:conformal-maps-local-scale"
+      "prompt": "Verify that `(z-i)/(z+i)` maps the upper half-plane to the unit disk.",
+      "originality_signature": "complex-conformal-maps-upper-to-disk-original",
+      "solution_anchor": "sol:conformal-maps-upper-to-disk"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:conformal-maps-boundary-correspondence",
+      "type": "normalization",
+      "anchor": "exr:conformal-maps-three-points",
       "difficulty": "challenge",
-      "prompt": "Why are three boundary points useful for Mobius maps?",
-      "originality_signature": "complex-conformal-maps-boundary-correspondence-original",
-      "solution_anchor": "sol:conformal-maps-boundary-correspondence"
+      "prompt": "Why do three boundary point images determine a Mobius map?",
+      "originality_signature": "complex-conformal-maps-three-points-original",
+      "solution_anchor": "sol:conformal-maps-three-points"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:conformal-maps-conformal-test",
-      "exercise_anchor": "exr:conformal-maps-conformal-test",
-      "solution": "Everywhere, since `e^z` never vanishes."
+      "anchor": "sol:conformal-maps-exp",
+      "exercise_anchor": "exr:conformal-maps-exp",
+      "solution": "`e^z` is entire and its derivative is also `e^z`, which is never zero. Therefore it is conformal at every point of `C`."
     },
     {
-      "anchor": "sol:conformal-maps-z-cubed",
-      "exercise_anchor": "exr:conformal-maps-z-cubed",
-      "solution": "At `0`."
+      "anchor": "sol:conformal-maps-cubic-critical",
+      "exercise_anchor": "exr:conformal-maps-cubic-critical",
+      "solution": "The derivative is `3z^2`, which vanishes only at `0`. Thus `z^3` fails the conformal derivative test at `0` and passes away from `0`."
     },
     {
       "anchor": "sol:conformal-maps-mobius-pole",
       "exercise_anchor": "exr:conformal-maps-mobius-pole",
-      "solution": "At `z=2`."
+      "solution": "The denominator is zero at `z=2`, so the formula is undefined there. As a Mobius map on the Riemann sphere, that point maps to infinity."
     },
     {
-      "anchor": "sol:conformal-maps-disk-map",
-      "exercise_anchor": "exr:conformal-maps-disk-map",
-      "solution": "Boundary images and absence of forbidden poles."
+      "anchor": "sol:conformal-maps-boundary-check",
+      "exercise_anchor": "exr:conformal-maps-boundary-check",
+      "solution": "Check the map is holomorphic with nonzero derivative inside the disk, has no interior pole, sends boundary arcs to the claimed boundary line or circle, and sends at least one interior test point to the claimed side."
     },
     {
-      "anchor": "sol:conformal-maps-local-scale",
-      "exercise_anchor": "exr:conformal-maps-local-scale",
-      "solution": "Scale by `3` and rotate by `pi/4`."
+      "anchor": "sol:conformal-maps-upper-to-disk",
+      "exercise_anchor": "exr:conformal-maps-upper-to-disk",
+      "solution": "For `z=x+iy` with `y>0`, compare distances: `|z-i|^2=x^2+(y-1)^2` and `|z+i|^2=x^2+(y+1)^2`. The numerator distance is smaller, so `|(z-i)/(z+i)|<1`."
     },
     {
-      "anchor": "sol:conformal-maps-boundary-correspondence",
-      "exercise_anchor": "exr:conformal-maps-boundary-correspondence",
-      "solution": "They determine a Mobius transformation."
+      "anchor": "sol:conformal-maps-three-points",
+      "exercise_anchor": "exr:conformal-maps-three-points",
+      "solution": "Mobius maps preserve cross-ratios, and a nondegenerate Mobius transformation is determined by the images of three distinct points. After fixing three boundary correspondences, any other candidate has the same cross-ratio action and must be the same map."
     }
   ]
 }

@@ -2,83 +2,83 @@
   "exercises": [
     {
       "type": "identity",
-      "anchor": "exr:analytic-continuation-zero-sequence",
+      "anchor": "exr:analytic-continuation-identity-agreement",
       "difficulty": "routine",
-      "prompt": "If `f(1/n)=0` and `f` is holomorphic near `0`, what follows?",
-      "originality_signature": "complex-analytic-continuation-zero-sequence-original",
-      "solution_anchor": "sol:analytic-continuation-zero-sequence"
+      "prompt": "If `f(1/n)=g(1/n)` for all large `n` and both functions are holomorphic near `0`, prove equality on the connected component.",
+      "originality_signature": "complex-analytic-continuation-identity-agreement-original",
+      "solution_anchor": "sol:analytic-continuation-identity-agreement"
     },
     {
       "type": "overlap",
-      "anchor": "exr:analytic-continuation-continuation-chain",
-      "difficulty": "routine",
-      "prompt": "What must hold on overlaps during continuation?",
-      "originality_signature": "complex-analytic-continuation-continuation-chain-original",
-      "solution_anchor": "sol:analytic-continuation-continuation-chain"
+      "anchor": "exr:analytic-continuation-overlap-chain",
+      "difficulty": "medium",
+      "prompt": "Explain why two continuation chains that meet on a disk cannot disagree afterward.",
+      "originality_signature": "complex-analytic-continuation-overlap-chain-original",
+      "solution_anchor": "sol:analytic-continuation-overlap-chain"
     },
     {
       "type": "branch",
-      "anchor": "exr:analytic-continuation-log-cut",
+      "anchor": "exr:analytic-continuation-square-root-branch",
       "difficulty": "medium",
-      "prompt": "Why introduce a branch cut for logarithm?",
-      "originality_signature": "complex-analytic-continuation-log-cut-original",
-      "solution_anchor": "sol:analytic-continuation-log-cut"
+      "prompt": "Construct a branch of `sqrt z` on `C` minus `(-infty,0]` and state why it cannot be global on `C` minus `{0}`.",
+      "originality_signature": "complex-analytic-continuation-square-root-branch-original",
+      "solution_anchor": "sol:analytic-continuation-square-root-branch"
     },
     {
-      "type": "existence",
-      "anchor": "exr:analytic-continuation-singularity-block",
+      "type": "monodromy",
+      "anchor": "exr:analytic-continuation-monodromy-condition",
       "difficulty": "medium",
-      "prompt": "What can block continuation?",
-      "originality_signature": "complex-analytic-continuation-singularity-block-original",
-      "solution_anchor": "sol:analytic-continuation-singularity-block"
+      "prompt": "State the extra topological condition that turns pathwise continuation into a single-valued function.",
+      "originality_signature": "complex-analytic-continuation-monodromy-condition-original",
+      "solution_anchor": "sol:analytic-continuation-monodromy-condition"
     },
     {
-      "type": "error-diagnosis",
-      "anchor": "exr:analytic-continuation-boundary-limit",
-      "difficulty": "medium",
-      "prompt": "Why is a boundary accumulation point insufficient?",
-      "originality_signature": "complex-analytic-continuation-boundary-limit-original",
-      "solution_anchor": "sol:analytic-continuation-boundary-limit"
-    },
-    {
-      "type": "synthesis",
-      "anchor": "exr:analytic-continuation-unique-not-exist",
+      "type": "runge",
+      "anchor": "exr:analytic-continuation-runge-annulus",
       "difficulty": "challenge",
-      "prompt": "Why is uniqueness not existence?",
-      "originality_signature": "complex-analytic-continuation-unique-not-exist-original",
-      "solution_anchor": "sol:analytic-continuation-unique-not-exist"
+      "prompt": "Decide whether polynomial or rational approximation is natural for a compact annulus.",
+      "originality_signature": "complex-analytic-continuation-runge-annulus-original",
+      "solution_anchor": "sol:analytic-continuation-runge-annulus"
+    },
+    {
+      "type": "mittag-leffler",
+      "anchor": "exr:analytic-continuation-mittag-leffler-data",
+      "difficulty": "challenge",
+      "prompt": "Describe the data needed to prescribe simple poles and residues of a meromorphic function.",
+      "originality_signature": "complex-analytic-continuation-mittag-leffler-data-original",
+      "solution_anchor": "sol:analytic-continuation-mittag-leffler-data"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:analytic-continuation-zero-sequence",
-      "exercise_anchor": "exr:analytic-continuation-zero-sequence",
-      "solution": "`f` is identically zero on the connected domain."
+      "anchor": "sol:analytic-continuation-identity-agreement",
+      "exercise_anchor": "exr:analytic-continuation-identity-agreement",
+      "solution": "Apply the identity theorem to `h=f-g`. The points `1/n` are zeros of `h` and accumulate at `0`, which is inside the local domain. Therefore `h` is zero near `0`, and by connectedness the equality propagates to the whole connected component."
     },
     {
-      "anchor": "sol:analytic-continuation-continuation-chain",
-      "exercise_anchor": "exr:analytic-continuation-continuation-chain",
-      "solution": "The local definitions must agree on overlap sets with limit points."
+      "anchor": "sol:analytic-continuation-overlap-chain",
+      "exercise_anchor": "exr:analytic-continuation-overlap-chain",
+      "solution": "On the meeting disk, the two representatives agree on an open set. The identity theorem forces agreement on the connected overlap of their domains. Repeating this argument along later overlaps prevents the chains from splitting into two different continuations."
     },
     {
-      "anchor": "sol:analytic-continuation-log-cut",
-      "exercise_anchor": "exr:analytic-continuation-log-cut",
-      "solution": "To prevent loops around zero and choose a single-valued argument."
+      "anchor": "sol:analytic-continuation-square-root-branch",
+      "exercise_anchor": "exr:analytic-continuation-square-root-branch",
+      "solution": "On the slit plane write `z=re^{i theta}` with `-pi<theta<pi` and define `sqrt z=sqrt(r)e^{i theta/2}`. This is holomorphic on the slit plane. On `C` minus `{0}`, going once around `0` changes `theta` by `2 pi`, so the square root changes sign; a single-valued global branch cannot exist."
     },
     {
-      "anchor": "sol:analytic-continuation-singularity-block",
-      "exercise_anchor": "exr:analytic-continuation-singularity-block",
-      "solution": "A singularity, branch point, natural boundary, or incompatible loop continuation."
+      "anchor": "sol:analytic-continuation-monodromy-condition",
+      "exercise_anchor": "exr:analytic-continuation-monodromy-condition",
+      "solution": "A standard sufficient condition is simple connectedness of the domain together with continuation possible along every path and compatible under homotopy. Then monodromy makes the continuation independent of path."
     },
     {
-      "anchor": "sol:analytic-continuation-boundary-limit",
-      "exercise_anchor": "exr:analytic-continuation-boundary-limit",
-      "solution": "The identity theorem needs a limit point inside the domain."
+      "anchor": "sol:analytic-continuation-runge-annulus",
+      "exercise_anchor": "exr:analytic-continuation-runge-annulus",
+      "solution": "A compact annulus has a hole in its complement. Polynomial approximation is not the natural first choice because polynomials have no allowed pole in that hole. Runge's rational approximation, with poles permitted in the complementary hole and outside the outer boundary, matches the geometry."
     },
     {
-      "anchor": "sol:analytic-continuation-unique-not-exist",
-      "exercise_anchor": "exr:analytic-continuation-unique-not-exist",
-      "solution": "The identity theorem compares continuations if they exist; it does not remove obstructions."
+      "anchor": "sol:analytic-continuation-mittag-leffler-data",
+      "exercise_anchor": "exr:analytic-continuation-mittag-leffler-data",
+      "solution": "Specify a discrete set of pole locations with no interior accumulation and a principal part at each location. For simple poles this means the point `a_k` and coefficient `r_k/(z-a_k)`. Mittag-Leffler then asks for a meromorphic function whose principal parts match those data, after adding holomorphic correction terms to ensure convergence."
     }
   ]
 }

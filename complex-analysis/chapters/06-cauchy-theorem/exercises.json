@@ -2,83 +2,83 @@
   "exercises": [
     {
       "type": "theorem",
-      "anchor": "exr:cauchy-theorem-closed-holomorphic",
+      "anchor": "exr:cauchy-theorem-polynomial-closed",
       "difficulty": "routine",
       "prompt": "Why is `int_C z^2 dz=0` for closed `C`?",
-      "originality_signature": "complex-cauchy-theorem-closed-holomorphic-original",
-      "solution_anchor": "sol:cauchy-theorem-closed-holomorphic"
+      "originality_signature": "complex-cauchy-theorem-polynomial-closed-original",
+      "solution_anchor": "sol:cauchy-theorem-polynomial-closed"
     },
     {
       "type": "formula",
-      "anchor": "exr:cauchy-theorem-cif-basic",
+      "anchor": "exr:cauchy-theorem-cos-kernel",
       "difficulty": "routine",
       "prompt": "Compute `int_{|z|=3} cos z/(z-i) dz`.",
-      "originality_signature": "complex-cauchy-theorem-cif-basic-original",
-      "solution_anchor": "sol:cauchy-theorem-cif-basic"
+      "originality_signature": "complex-cauchy-theorem-cos-kernel-original",
+      "solution_anchor": "sol:cauchy-theorem-cos-kernel"
     },
     {
       "type": "domain",
-      "anchor": "exr:cauchy-theorem-hole-check",
+      "anchor": "exr:cauchy-theorem-one-over-z",
       "difficulty": "medium",
       "prompt": "Why does `int_{|z|=1} 1/z dz` not contradict Cauchy's theorem?",
-      "originality_signature": "complex-cauchy-theorem-hole-check-original",
-      "solution_anchor": "sol:cauchy-theorem-hole-check"
+      "originality_signature": "complex-cauchy-theorem-one-over-z-original",
+      "solution_anchor": "sol:cauchy-theorem-one-over-z"
     },
     {
       "type": "deformation",
-      "anchor": "exr:cauchy-theorem-annulus-deform",
+      "anchor": "exr:cauchy-theorem-deformation-allowed",
       "difficulty": "medium",
       "prompt": "When may a circle of radius `2` be replaced by one of radius `1`?",
-      "originality_signature": "complex-cauchy-theorem-annulus-deform-original",
-      "solution_anchor": "sol:cauchy-theorem-annulus-deform"
+      "originality_signature": "complex-cauchy-theorem-deformation-allowed-original",
+      "solution_anchor": "sol:cauchy-theorem-deformation-allowed"
     },
     {
-      "type": "primitive",
-      "anchor": "exr:cauchy-theorem-path-independent",
+      "type": "derivative",
+      "anchor": "exr:cauchy-theorem-derivative-kernel",
       "difficulty": "medium",
-      "prompt": "State a primitive-based reason for path independence.",
-      "originality_signature": "complex-cauchy-theorem-path-independent-original",
-      "solution_anchor": "sol:cauchy-theorem-path-independent"
+      "prompt": "Evaluate `int_{|z|=3} e^z/(z-i)^2 dz`.",
+      "originality_signature": "complex-cauchy-theorem-derivative-kernel-original",
+      "solution_anchor": "sol:cauchy-theorem-derivative-kernel"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:cauchy-theorem-interior-value",
+      "type": "morera",
+      "anchor": "exr:cauchy-theorem-morera-hypotheses",
       "difficulty": "challenge",
-      "prompt": "What does Cauchy's formula say about interior values?",
-      "originality_signature": "complex-cauchy-theorem-interior-value-original",
-      "solution_anchor": "sol:cauchy-theorem-interior-value"
+      "prompt": "What continuity and triangle-integral hypotheses imply holomorphicity?",
+      "originality_signature": "complex-cauchy-theorem-morera-hypotheses-original",
+      "solution_anchor": "sol:cauchy-theorem-morera-hypotheses"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:cauchy-theorem-closed-holomorphic",
-      "exercise_anchor": "exr:cauchy-theorem-closed-holomorphic",
-      "solution": "`z^3/3` is a primitive."
+      "anchor": "sol:cauchy-theorem-polynomial-closed",
+      "exercise_anchor": "exr:cauchy-theorem-polynomial-closed",
+      "solution": "`z^2` is entire and has primitive `z^3/3`. The integral over any closed contour is the endpoint difference of the primitive, hence zero."
     },
     {
-      "anchor": "sol:cauchy-theorem-cif-basic",
-      "exercise_anchor": "exr:cauchy-theorem-cif-basic",
-      "solution": "`2 pi i cos(i)`."
+      "anchor": "sol:cauchy-theorem-cos-kernel",
+      "exercise_anchor": "exr:cauchy-theorem-cos-kernel",
+      "solution": "Use Cauchy's formula with `f(z)=cos z` and `a=i`. Since `i` lies inside `|z|=3`, the integral is `2 pi i cos(i)=2 pi i cosh(1)`."
     },
     {
-      "anchor": "sol:cauchy-theorem-hole-check",
-      "exercise_anchor": "exr:cauchy-theorem-hole-check",
-      "solution": "`1/z` is not holomorphic at `0`."
+      "anchor": "sol:cauchy-theorem-one-over-z",
+      "exercise_anchor": "exr:cauchy-theorem-one-over-z",
+      "solution": "The integrand `1/z` is not holomorphic at `0`, and `0` lies inside the unit circle. Cauchy's theorem does not apply on the filled disk."
     },
     {
-      "anchor": "sol:cauchy-theorem-annulus-deform",
-      "exercise_anchor": "exr:cauchy-theorem-annulus-deform",
-      "solution": "When the integrand is holomorphic on the annulus between them."
+      "anchor": "sol:cauchy-theorem-deformation-allowed",
+      "exercise_anchor": "exr:cauchy-theorem-deformation-allowed",
+      "solution": "The replacement is allowed when the annular region swept out between the two circles contains no singularities of the integrand and the deformation preserves orientation."
     },
     {
-      "anchor": "sol:cauchy-theorem-path-independent",
-      "exercise_anchor": "exr:cauchy-theorem-path-independent",
-      "solution": "If `f=F'`, integrals equal endpoint differences."
+      "anchor": "sol:cauchy-theorem-derivative-kernel",
+      "exercise_anchor": "exr:cauchy-theorem-derivative-kernel",
+      "solution": "Use the derivative formula with `f(z)=e^z`, `a=i`, and `n=1`: `int f(z)/(z-i)^2 dz=2 pi i f'(i)=2 pi i e^i`."
     },
     {
-      "anchor": "sol:cauchy-theorem-interior-value",
-      "exercise_anchor": "exr:cauchy-theorem-interior-value",
-      "solution": "They are determined by boundary integrals."
+      "anchor": "sol:cauchy-theorem-morera-hypotheses",
+      "exercise_anchor": "exr:cauchy-theorem-morera-hypotheses",
+      "solution": "Morera's theorem says that if `f` is continuous on a domain and the integral of `f` around every triangle in the domain is zero, then `f` is holomorphic on that domain."
     }
   ]
 }

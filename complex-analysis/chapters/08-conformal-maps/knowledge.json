@@ -25,21 +25,8 @@
   "theorems": [
     {
       "id": "thm:complex-analysis-conformal-maps-test",
-      "deps": [
-        "def:complex-analysis-conformal-maps",
-        "def:complex-analysis-mobius-map",
-        "def:complex-analysis-local-invertibility",
-        "def:complex-analysis-cross-ratio",
-        "def:complex-analysis-disk-halfplane-map"
-      ]
+      "deps": []
     }
   ],
-  "exports": [
-    "def:complex-analysis-conformal-maps",
-    "def:complex-analysis-mobius-map",
-    "def:complex-analysis-local-invertibility",
-    "def:complex-analysis-cross-ratio",
-    "def:complex-analysis-disk-halfplane-map",
-    "thm:complex-analysis-conformal-maps-test"
-  ]
+  "exports": []
 }

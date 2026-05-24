@@ -25,21 +25,8 @@
   "theorems": [
     {
       "id": "thm:complex-analysis-power-series-test",
-      "deps": [
-        "def:complex-analysis-power-series",
-        "def:complex-analysis-radius-convergence",
-        "def:complex-analysis-analytic-function",
-        "def:complex-analysis-termwise-calculus",
-        "def:complex-analysis-taylor-series"
-      ]
+      "deps": []
     }
   ],
-  "exports": [
-    "def:complex-analysis-power-series",
-    "def:complex-analysis-radius-convergence",
-    "def:complex-analysis-analytic-function",
-    "def:complex-analysis-termwise-calculus",
-    "def:complex-analysis-taylor-series",
-    "thm:complex-analysis-power-series-test"
-  ]
+  "exports": []
 }

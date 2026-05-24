@@ -1,10 +1,27 @@
 [
   {
     "id": "ex:conformal-maps-worked-check",
-    "problem": "Explain why `z^2` is conformal at `1+i` but not at `0`.\n>",
-    "setup": "The derivative is `2z`.\n>",
-    "steps": [],
-    "answer": "It is conformal at `1+i` and not conformal at `0`.\n>",
+    "problem": "Explain why `z^2` is conformal at `1+i` but not at `0`.",
+    "setup": "The derivative is `2z`.",
+    "steps": [
+      "Evaluate the derivative at both points.",
+      "Use holomorphic plus nonzero derivative.",
+      "Compare with angle-doubling near zero."
+    ],
+    "answer": "It is conformal at `1+i` and not conformal at `0`.",
     "check": "The derivative test matches the local geometry."
+  },
+  {
+    "id": "ex:conformal-maps-cayley",
+    "problem": "Show that `w=(1+z)/(1-z)` maps the unit disk to the right half-plane.",
+    "setup": "Compute the real part of `w` for `|z|<1`.",
+    "steps": [
+      "Multiply by `(1-bar z)/(1-bar z)`.",
+      "Get `w=((1+z)(1-bar z))/|1-z|^2`.",
+      "Take real parts: `Re w=(1-|z|^2)/|1-z|^2`.",
+      "Since `|z|<1`, the numerator is positive."
+    ],
+    "answer": "The image lies in `Re w>0`; boundary points `|z|=1`, except `z=1`, map to `Re w=0`.",
+    "check": "The pole is on the boundary, not inside the disk."
   }
 ]

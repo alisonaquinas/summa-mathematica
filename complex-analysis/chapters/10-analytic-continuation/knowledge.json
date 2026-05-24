@@ -25,21 +25,8 @@
   "theorems": [
     {
       "id": "thm:complex-analysis-analytic-continuation-test",
-      "deps": [
-        "def:complex-analysis-analytic-continuation",
-        "def:complex-analysis-identity-theorem",
-        "def:complex-analysis-continuation-chain",
-        "def:complex-analysis-branch-cut",
-        "def:complex-analysis-monodromy-warning"
-      ]
+      "deps": []
     }
   ],
-  "exports": [
-    "def:complex-analysis-analytic-continuation",
-    "def:complex-analysis-identity-theorem",
-    "def:complex-analysis-continuation-chain",
-    "def:complex-analysis-branch-cut",
-    "def:complex-analysis-monodromy-warning",
-    "thm:complex-analysis-analytic-continuation-test"
-  ]
+  "exports": []
 }

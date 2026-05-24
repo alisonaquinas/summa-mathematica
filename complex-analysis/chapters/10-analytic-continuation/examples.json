@@ -1,10 +1,41 @@
 [
   {
     "id": "ex:analytic-continuation-worked-check",
-    "problem": "Why does a holomorphic function that vanishes on `1/n` near `0` vanish identically on the connected domain?\n>",
-    "setup": "The zeros have the limit point `0` inside the domain.\n>",
-    "steps": [],
-    "answer": "The function is identically zero there.\n>",
-    "check": "The limit point is inside the domain."
+    "problem": "Let `D` be a connected domain containing `0`. If `f` is holomorphic on `D` and `f(1/n)=0` for all large `n`, prove that `f` is identically zero on `D`.",
+    "setup": "The zero function is holomorphic on `D`, and the zeros `1/n` accumulate at `0`, which lies inside `D`.",
+    "steps": [
+      "Compare `f` with the zero function on the set `{1/n}`.",
+      "Check that the accumulating point `0` belongs to the same connected domain.",
+      "Apply the identity theorem to `f-0`.",
+      "Conclude that `f=0` on all of `D`, not only near `0`."
+    ],
+    "answer": "The function is identically zero on `D`.",
+    "check": "If `0` were only a boundary point, the argument would fail; the limit point must be inside the domain."
+  },
+  {
+    "id": "ex:analytic-continuation-log-monodromy",
+    "problem": "Explain why a holomorphic `L` on `C` minus `{0}` with `exp(L(z))=z` cannot exist.",
+    "setup": "Locally `L=log r+i theta`, but the argument `theta` changes by `2 pi` after one counterclockwise loop around `0`.",
+    "steps": [
+      "Continue a local logarithm along the unit circle.",
+      "Track the value after one full turn: `theta` becomes `theta+2 pi`.",
+      "The continued value is `L(z)+2 pi i`, not the starting value.",
+      "A single-valued holomorphic function cannot return two different values at the same point."
+    ],
+    "answer": "The punctured plane has nontrivial loop behavior around `0`, so no global single-valued logarithm exists there.",
+    "check": "On the slit plane `C` minus `(-infty,0]`, the obstruction is removed and a principal branch exists."
+  },
+  {
+    "id": "ex:analytic-continuation-runge-choice",
+    "problem": "A function is holomorphic near a compact set `K` whose complement is connected. Which approximation family should be tried first?",
+    "setup": "The complement has no separated hole requiring an allowed pole.",
+    "steps": [
+      "Check that the target function is holomorphic on a neighborhood of `K`.",
+      "Inspect the complement of `K` for holes.",
+      "With connected complement, choose polynomial approximation.",
+      "If holes were present, allow rational functions with poles placed outside `K` in the relevant complement components."
+    ],
+    "answer": "Try polynomial approximation first.",
+    "check": "This is an approximation theorem choice, not a claim that the Taylor series at one point reaches all of `K`."
   }
 ]

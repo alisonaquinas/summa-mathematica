@@ -58,17 +58,34 @@ Inside the disk, power series behave like polynomials for calculus. From `1/(1-z
 
 The closed-form expression may exist outside the disk, but the series expression is licensed only where the convergence statement permits it.
 
+Uniform convergence is the bridge from numerical series to function theory. A power series converges uniformly on every closed smaller disk `|z-a|<=r<R`. That compact-inside-disk fact is what licenses termwise differentiation, integration, and continuity arguments. Boundary points `|z-a|=R` remain separate problems; one boundary point may converge while another diverges.
+
+Taylor theory gives the local representation: if `f` is holomorphic on a disk around `a`, then `f(z)=sum f^(n)(a)(z-a)^n/n!` on every smaller disk. Zeros are then rigid. If the first nonzero Taylor coefficient is order `m`, then `f(z)=(z-a)^m g(z)` with `g(a) not=0`. If all coefficients vanish, the identity theorem forces the function to vanish on the connected component.
+
+The handoff to Laurent theory occurs when the center is not holomorphic. Around an isolated singularity, the right object is an annulus and negative powers may appear. The coefficient of `(z-a)^(-1)` becomes the residue in Chapter 7.
+
 ### Worked Example
 
 > [!example] Power Series worked check {#ex:power-series-worked-check}
 > **Problem.** Find the radius of convergence of `sum n z^n/3^n`.
-> > **Setup.** Use the ratio of successive absolute terms.
-> > **Steps.**
-> > 1. Compute the ratio of term `n+1` to term `n`.
-> > 2. The limit is `|z|/3`.
-> > 3. Require the limit to be less than `1`.
-> > **Answer.** The radius is `3`.
-> > **Check.** The boundary circle still needs separate tests.
+> **Setup.** Use the ratio of successive absolute terms.
+> **Steps.**
+> 1. Compute the ratio of term `n+1` to term `n`.
+> 2. The limit is `|z|/3`.
+> 3. Require the limit to be less than `1`.
+> **Answer.** The radius is `3`.
+> **Check.** The boundary circle still needs separate tests.
+
+> [!example] Taylor coefficient and zero order {#ex:power-series-zero-order}
+> **Problem.** Find the order of the zero of `f(z)=e^z-1-z` at `0`.
+> **Setup.** Use the Taylor series `e^z=1+z+z^2/2+z^3/6+...`.
+> **Steps.**
+> 1. Subtract `1+z` from the Taylor series.
+> 2. The first remaining term is `z^2/2`.
+> 3. Factor `f(z)=z^2(1/2+z/6+...)`.
+> 4. Check that the remaining factor is nonzero at `0`.
+> **Answer.** The zero has order `2`.
+> **Check.** This is a Taylor argument inside the disk where the series represents the function, here all of `C`.
 
 ### Chapter Test
 
@@ -87,6 +104,8 @@ Using a series representation outside its convergence disk because the closed fo
 - series: Differentiate `sum z^n` inside `|z|<1`.
 - domain: Why does `1/(1-z)=sum z^n` not hold at `z=2`?
 - coefficients: Find the coefficient of `(z-a)^3` in a Taylor series.
+- uniform: Why is termwise integration valid on `|z|<=1/2` for `sum z^n`?
+- zeros: Find the order of the zero of `sin z` at `0`.
 
 ## Replies
 

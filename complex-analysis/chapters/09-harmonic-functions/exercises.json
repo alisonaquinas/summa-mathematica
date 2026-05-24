@@ -2,19 +2,19 @@
   "exercises": [
     {
       "type": "laplacian",
-      "anchor": "exr:harmonic-functions-check-harmonic",
+      "anchor": "exr:harmonic-functions-laplacian-check",
       "difficulty": "routine",
       "prompt": "Check whether `x^2-y^2` is harmonic.",
-      "originality_signature": "complex-harmonic-functions-check-harmonic-original",
-      "solution_anchor": "sol:harmonic-functions-check-harmonic"
+      "originality_signature": "complex-harmonic-functions-laplacian-check-original",
+      "solution_anchor": "sol:harmonic-functions-laplacian-check"
     },
     {
       "type": "conjugate",
-      "anchor": "exr:harmonic-functions-linear-conjugate",
+      "anchor": "exr:harmonic-functions-conjugate-x",
       "difficulty": "routine",
       "prompt": "Find a conjugate for `u=x`.",
-      "originality_signature": "complex-harmonic-functions-linear-conjugate-original",
-      "solution_anchor": "sol:harmonic-functions-linear-conjugate"
+      "originality_signature": "complex-harmonic-functions-conjugate-x-original",
+      "solution_anchor": "sol:harmonic-functions-conjugate-x"
     },
     {
       "type": "concept",
@@ -33,52 +33,52 @@
       "solution_anchor": "sol:harmonic-functions-maximum-principle"
     },
     {
-      "type": "topology",
-      "anchor": "exr:harmonic-functions-global-conjugate",
+      "type": "poisson",
+      "anchor": "exr:harmonic-functions-poisson-sine-mode",
       "difficulty": "medium",
-      "prompt": "Why might a global conjugate fail?",
-      "originality_signature": "complex-harmonic-functions-global-conjugate-original",
-      "solution_anchor": "sol:harmonic-functions-global-conjugate"
+      "prompt": "Extend boundary data `sin(2 theta)` harmonically into the unit disk.",
+      "originality_signature": "complex-harmonic-functions-poisson-sine-mode-original",
+      "solution_anchor": "sol:harmonic-functions-poisson-sine-mode"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:harmonic-functions-poisson-view",
+      "type": "uniqueness",
+      "anchor": "exr:harmonic-functions-dirichlet-uniqueness",
       "difficulty": "challenge",
-      "prompt": "Describe the role of boundary data in a disk.",
-      "originality_signature": "complex-harmonic-functions-poisson-view-original",
-      "solution_anchor": "sol:harmonic-functions-poisson-view"
+      "prompt": "Why do two disk harmonic functions with the same continuous boundary values agree?",
+      "originality_signature": "complex-harmonic-functions-dirichlet-uniqueness-original",
+      "solution_anchor": "sol:harmonic-functions-dirichlet-uniqueness"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:harmonic-functions-check-harmonic",
-      "exercise_anchor": "exr:harmonic-functions-check-harmonic",
-      "solution": "`u_xx=2` and `u_yy=-2`, so the sum is `0`."
+      "anchor": "sol:harmonic-functions-laplacian-check",
+      "exercise_anchor": "exr:harmonic-functions-laplacian-check",
+      "solution": "For `u=x^2-y^2`, `u_xx=2` and `u_yy=-2`. Their sum is zero, so `u` is harmonic."
     },
     {
-      "anchor": "sol:harmonic-functions-linear-conjugate",
-      "exercise_anchor": "exr:harmonic-functions-linear-conjugate",
-      "solution": "`v=y` up to a constant."
+      "anchor": "sol:harmonic-functions-conjugate-x",
+      "exercise_anchor": "exr:harmonic-functions-conjugate-x",
+      "solution": "Use CR equations: `v_y=u_x=1` and `v_x=-u_y=0`. Thus `v=y+C`, and `x+i y` is holomorphic."
     },
     {
       "anchor": "sol:harmonic-functions-real-part",
       "exercise_anchor": "exr:harmonic-functions-real-part",
-      "solution": "CR equations make the Laplacian vanish under mixed-partial equality."
+      "solution": "If `f=u+iv` is holomorphic with sufficient smoothness, the CR equations give `u_x=v_y` and `u_y=-v_x`. Differentiating and using equality of mixed partials gives `u_xx+u_yy=v_yx-v_xy=0`."
     },
     {
       "anchor": "sol:harmonic-functions-maximum-principle",
       "exercise_anchor": "exr:harmonic-functions-maximum-principle",
-      "solution": "A nonconstant harmonic function has no strict interior maximum."
+      "solution": "A nonconstant harmonic function cannot have a strict interior maximum or minimum. Its extrema on a compact region with boundary are forced to the boundary."
     },
     {
-      "anchor": "sol:harmonic-functions-global-conjugate",
-      "exercise_anchor": "exr:harmonic-functions-global-conjugate",
-      "solution": "Topology can make the conjugate path-dependent."
+      "anchor": "sol:harmonic-functions-poisson-sine-mode",
+      "exercise_anchor": "exr:harmonic-functions-poisson-sine-mode",
+      "solution": "The boundary mode `sin(2 theta)` extends as `r^2 sin(2 theta)`, the imaginary part of `z^2`. At `r=1` it recovers the boundary data."
     },
     {
-      "anchor": "sol:harmonic-functions-poisson-view",
-      "exercise_anchor": "exr:harmonic-functions-poisson-view",
-      "solution": "Boundary data determines the harmonic interior under the Poisson framework."
+      "anchor": "sol:harmonic-functions-dirichlet-uniqueness",
+      "exercise_anchor": "exr:harmonic-functions-dirichlet-uniqueness",
+      "solution": "Subtract the two functions. The difference is harmonic and has zero boundary values. By the maximum and minimum principles, the difference is both at most zero and at least zero inside, so it is identically zero."
     }
   ]
 }

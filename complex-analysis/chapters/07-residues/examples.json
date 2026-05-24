@@ -1,10 +1,29 @@
 [
   {
     "id": "ex:residues-worked-check",
-    "problem": "Evaluate `int_{|z|=2} e^z/(z^2+1) dz`.\n>",
-    "setup": "The simple poles `i` and `-i` are both inside.\n>",
-    "steps": [],
-    "answer": "The integral is `2 pi i sin(1)`.\n>",
+    "problem": "Evaluate `int_{|z|=2} e^z/(z^2+1) dz`.",
+    "setup": "The simple poles `i` and `-i` are both inside.",
+    "steps": [
+      "Factor the denominator.",
+      "Compute residues `e^i/(2i)` and `e^{-i}/(-2i)`.",
+      "Sum the residues to get `sin(1)`.",
+      "Multiply by `2 pi i`."
+    ],
+    "answer": "The integral is `2 pi i sin(1)`.",
     "check": "Both poles are inside and no pole lies on the contour."
+  },
+  {
+    "id": "ex:residues-real-integral",
+    "problem": "Evaluate `int_{-infty}^{infty} dx/(x^2+1)`.",
+    "setup": "Close the contour in the upper half-plane for `1/(z^2+1)`.",
+    "steps": [
+      "The upper half-plane pole is `z=i`.",
+      "Its residue is `1/(2i)`.",
+      "The large semicircle contribution tends to `0` by the ML estimate.",
+      "The closed contour integral tends to the real integral.",
+      "Multiply the residue by `2 pi i`."
+    ],
+    "answer": "The real integral is `pi`.",
+    "check": "The lower pole `-i` is not inside the chosen upper contour."
   }
 ]

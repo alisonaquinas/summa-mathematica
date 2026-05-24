@@ -1,15 +1,16 @@
 # Source Map
 
 - Clean-room source: `complex-analysis-repo-derived §6`.
+- Alignment references: `docs/complex-analysis-source-notes.md`, `docs/complex-analysis-cross-index.md`, and `Skills/contour-integration-and-cauchy-integral-guide/references/workflow.md`.
 - Raw external prose was not used for drafting.
-- Load-bearing claims are mapped below for audit traceability.
 
 | Artifact | Source role | Evidence |
 |---|---|---|
-| `complex-analysis-cauchy-theorem` | repo-derived conceptual spine | Original definition for cauchy theorem in complex-analysis §6. |
-| `complex-analysis-simply-connected-domain` | repo-derived conceptual spine | Original definition for simply connected domain in complex-analysis §6. |
-| `complex-analysis-cauchy-integral-formula` | repo-derived conceptual spine | Original definition for cauchy integral formula in complex-analysis §6. |
-| `complex-analysis-contour-deformation` | repo-derived conceptual spine | Original definition for contour deformation in complex-analysis §6. |
-| `complex-analysis-primitive-domain` | repo-derived conceptual spine | Original definition for primitive on a domain in complex-analysis §6. |
-| `cauchy-theorem-worked-check` | clean-room worked example | Original setup and numbers drafted for this remediation pass. |
-| `complex-analysis-cauchy-theorem-test` | chapter verification gate | Original theorem summarizing required hypotheses and checks. |
+| `complex-analysis-cauchy-theorem` | repo-derived conceptual spine | Cauchy theorem is tied to holomorphic interior hypotheses. |
+| `complex-analysis-simply-connected-domain` | topology hypothesis | No-hole condition supports primitives and deformation. |
+| `complex-analysis-cauchy-integral-formula` | Cauchy machinery lane | Boundary-to-interior formula and derivative formula are included. |
+| `complex-analysis-contour-deformation` | contour workflow | Deformation is restricted to holomorphic regions. |
+| `complex-analysis-primitive-domain` | primitive theorem lane | Path independence and zero closed integrals are separated from Cauchy formula. |
+| `cauchy-theorem-worked-check` | clean-room worked example | Cauchy's formula evaluates a first-order kernel integral. |
+| `cauchy-theorem-derivative-formula` | clean-room worked example | Derivative formula handles a higher-order kernel. |
+| `complex-analysis-cauchy-theorem-test` | chapter verification gate | Requires holomorphicity on the relevant domain and contour interior. |

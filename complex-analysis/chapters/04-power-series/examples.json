@@ -1,10 +1,27 @@
 [
   {
     "id": "ex:power-series-worked-check",
-    "problem": "Find the radius of convergence of `sum n z^n/3^n`.\n>",
-    "setup": "Use the ratio of successive absolute terms.\n>",
-    "steps": [],
-    "answer": "The radius is `3`.\n>",
+    "problem": "Find the radius of convergence of `sum n z^n/3^n`.",
+    "setup": "Use the ratio of successive absolute terms.",
+    "steps": [
+      "Compute the ratio of term `n+1` to term `n`.",
+      "The limit is `|z|/3`.",
+      "Require the limit to be less than `1`."
+    ],
+    "answer": "The radius is `3`.",
     "check": "The boundary circle still needs separate tests."
+  },
+  {
+    "id": "ex:power-series-zero-order",
+    "problem": "Find the order of the zero of `f(z)=e^z-1-z` at `0`.",
+    "setup": "Use the Taylor series `e^z=1+z+z^2/2+z^3/6+...`.",
+    "steps": [
+      "Subtract `1+z` from the Taylor series.",
+      "The first remaining term is `z^2/2`.",
+      "Factor `f(z)=z^2(1/2+z/6+...)`.",
+      "Check that the remaining factor is nonzero at `0`."
+    ],
+    "answer": "The zero has order `2`.",
+    "check": "This is a Taylor argument inside the disk where the series represents the function, here all of `C`."
   }
 ]

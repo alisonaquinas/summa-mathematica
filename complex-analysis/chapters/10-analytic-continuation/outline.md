@@ -12,7 +12,8 @@
 ## Sections
 
 1. Question, objections, and contrary statement.
-2. Topic-specific definitions and hypotheses.
-3. Concrete worked example and verification.
-4. Chapter test theorem and proof.
-5. Common failure mode, practice directions, and replies.
+2. Definitions for continuation, identity theorem, chains, branches, and monodromy.
+3. Uniqueness versus existence, including logarithm monodromy.
+4. Source-aligned theorem ladder: identity theorem, germs, monodromy, Runge, Mittag-Leffler, Weierstrass products, and Riemann surfaces.
+5. Worked examples on zero accumulation, logarithm monodromy, and Runge method choice.
+6. Chapter test, failure modes, expanded practice directions, and replies.

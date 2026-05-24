@@ -1,15 +1,19 @@
 # Source Map
 
 - Clean-room source: `complex-analysis-repo-derived §12`.
+- Alignment references: `docs/complex-analysis-source-notes.md`, `docs/complex-analysis-cross-index.md`, and the complex-analysis skill workflows for holomorphicity, Cauchy machinery, residues, conformal/harmonic methods, and analytic continuation.
 - Raw external prose was not used for drafting.
 - Load-bearing claims are mapped below for audit traceability.
 
 | Artifact | Source role | Evidence |
 |---|---|---|
-| `complex-analysis-complex-analysis-synthesis` | repo-derived conceptual spine | Original definition for complex-analysis method map in complex-analysis §12. |
-| `complex-analysis-domain-singularity-inventory` | repo-derived conceptual spine | Original definition for domain-singularity inventory in complex-analysis §12. |
-| `complex-analysis-local-global-split` | repo-derived conceptual spine | Original definition for local-global split in complex-analysis §12. |
-| `complex-analysis-method-selection` | repo-derived conceptual spine | Original definition for method selection in complex-analysis §12. |
-| `complex-analysis-verification-ledger` | repo-derived conceptual spine | Original definition for verification ledger in complex-analysis §12. |
-| `complex-analysis-synthesis-worked-check` | clean-room worked example | Original setup and numbers drafted for this remediation pass. |
-| `complex-analysis-complex-analysis-synthesis-test` | chapter verification gate | Original theorem summarizing required hypotheses and checks. |
+| `complex-analysis-complex-analysis-synthesis` | repo-derived conceptual spine | Method map expanded to cover every documented complex-analysis lane. |
+| `complex-analysis-domain-singularity-inventory` | residue and meromorphic lanes | Inventory now includes classification, contour location, and branch obstructions. |
+| `complex-analysis-local-global-split` | cross-index lane distinction | Separates local derivative/series questions from contour, boundary, counting, mapping, and continuation questions. |
+| `complex-analysis-method-selection` | source-aligned synthesis | Selection ladder aligns with first-course and advanced source maps. |
+| `complex-analysis-verification-ledger` | chapter verification gate | Tracks hypotheses, orientation, branch choices, boundary data, and theorem use. |
+| `complex-analysis-synthesis-worked-check` | clean-room worked example | Fully computes the previously incomplete residue integral. |
+| `complex-analysis-synthesis-cauchy-selection` | clean-room worked example | Demonstrates Cauchy derivative formula as distinct from simple residue patterning. |
+| `complex-analysis-synthesis-harmonic-map` | clean-room worked example | Uses real parts of holomorphic functions for a harmonic boundary mode. |
+| `complex-analysis-synthesis-continuation-branch` | clean-room worked example | Uses monodromy to reject a global logarithm branch on an annulus. |
+| `complex-analysis-complex-analysis-synthesis-test` | chapter verification gate | Requires inventory, method choice, computation, and final consistency checks. |

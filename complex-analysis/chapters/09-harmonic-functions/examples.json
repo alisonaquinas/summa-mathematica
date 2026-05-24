@@ -1,10 +1,27 @@
 [
   {
     "id": "ex:harmonic-functions-worked-check",
-    "problem": "Find a harmonic conjugate for `u=x^2-y^2`.\n>",
-    "setup": "Use `v_y=u_x=2x` and `v_x=-u_y=2y`.\n>",
-    "steps": [],
-    "answer": "A conjugate is `v=2xy`.\n>",
+    "problem": "Find a harmonic conjugate for `u=x^2-y^2`.",
+    "setup": "Use `v_y=u_x=2x` and `v_x=-u_y=2y`.",
+    "steps": [
+      "Integrate `v_y=2x` in `y`.",
+      "Get `v=2xy+phi(x)`.",
+      "Use `v_x=2y` to show `phi` is constant."
+    ],
+    "answer": "A conjugate is `v=2xy`.",
     "check": "`u+iv=z^2`, so the check is holomorphic."
+  },
+  {
+    "id": "ex:harmonic-functions-poisson-mode",
+    "problem": "Find the harmonic function in the unit disk with boundary values `cos(3 theta)`.",
+    "setup": "`Re(z^3)=r^3 cos(3 theta)` is harmonic because `z^3` is holomorphic.",
+    "steps": [
+      "Match the boundary mode `cos(3 theta)` with `Re(e^{3i theta})`.",
+      "Replace `e^{3i theta}` by `r^3 e^{3i theta}` inside the disk.",
+      "Take the real part.",
+      "Check the boundary at `r=1`."
+    ],
+    "answer": "The solution is `u(r e^{i theta})=r^3 cos(3 theta)`.",
+    "check": "This agrees with the Poisson integral for one Fourier mode."
   }
 ]

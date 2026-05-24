@@ -11,8 +11,9 @@
 
 ## Sections
 
-1. Question, objections, and contrary statement.
-2. Topic-specific definitions and hypotheses.
-3. Concrete worked example and verification.
-4. Chapter test theorem and proof.
-5. Common failure mode, practice directions, and replies.
+1. Complex derivative and domain hypotheses.
+2. Holomorphic, entire, and local-linearization definitions.
+3. Closure rules and counterexample `bar z`.
+4. Source-aligned function zoo: polynomials, rational functions, exponential, trigonometric functions, logarithms, powers, and branch domains.
+5. Worked examples on polynomial differentiation and branch-cut translation.
+6. Chapter test, common failure mode, expanded practice, and replies.

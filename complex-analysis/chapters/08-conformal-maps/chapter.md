@@ -58,17 +58,34 @@ Mobius transformations are useful because they send generalized circles to gener
 
 A mapping claim must identify the domain, the target, and the boundary correspondence. The formula alone is not enough if it has a pole in the wrong place.
 
+Standard maps are reusable because they come with boundary data. The Cayley map `w=(1+z)/(1-z)` sends the unit disk to the right half-plane: the pole is on the boundary at `1`, `0` maps to `1`, and `|z|=1` maps to the imaginary axis except for the pole. A Mobius map is usually determined by three point correspondences, so boundary normalization is a calculation, not a guess.
+
+Critical points control local geometry. If `f'(a)=0`, the map may multiply angles or fold neighborhoods, as `z^2` does at `0`. If `f'(a) not=0`, the inverse function theorem gives local one-to-one behavior and angle preservation.
+
+Riemann mapping gives the background principle: every proper simply connected plane domain, except the whole plane, is conformally equivalent to the unit disk. The theorem is an existence result; explicit maps still require boundary correspondence, symmetry, Mobius normalization, or special functions such as Joukowski and Schwarz-Christoffel maps.
+
 ### Worked Example
 
 > [!example] Conformal Maps worked check {#ex:conformal-maps-worked-check}
 > **Problem.** Explain why `z^2` is conformal at `1+i` but not at `0`.
-> > **Setup.** The derivative is `2z`.
-> > **Steps.**
-> > 1. Evaluate the derivative at both points.
-> > 2. Use holomorphic plus nonzero derivative.
-> > 3. Compare with angle-doubling near zero.
-> > **Answer.** It is conformal at `1+i` and not conformal at `0`.
-> > **Check.** The derivative test matches the local geometry.
+> **Setup.** The derivative is `2z`.
+> **Steps.**
+> 1. Evaluate the derivative at both points.
+> 2. Use holomorphic plus nonzero derivative.
+> 3. Compare with angle-doubling near zero.
+> **Answer.** It is conformal at `1+i` and not conformal at `0`.
+> **Check.** The derivative test matches the local geometry.
+
+> [!example] Disk to half-plane map {#ex:conformal-maps-cayley}
+> **Problem.** Show that `w=(1+z)/(1-z)` maps the unit disk to the right half-plane.
+> **Setup.** Compute the real part of `w` for `|z|<1`.
+> **Steps.**
+> 1. Multiply by `(1-bar z)/(1-bar z)`.
+> 2. Get `w=((1+z)(1-bar z))/|1-z|^2`.
+> 3. Take real parts: `Re w=(1-|z|^2)/|1-z|^2`.
+> 4. Since `|z|<1`, the numerator is positive.
+> **Answer.** The image lies in `Re w>0`; boundary points `|z|=1`, except `z=1`, map to `Re w=0`.
+> **Check.** The pole is on the boundary, not inside the disk.
 
 ### Chapter Test
 
@@ -87,6 +104,8 @@ Calling a holomorphic map conformal at a critical point ignores the nonzero deri
 - critical: Where does `z^3` fail the test?
 - mobius: Where is `(z+1)/(z-2)` undefined?
 - boundary: What must be checked for a disk-to-half-plane claim?
+- cayley: Verify that `(z-i)/(z+i)` maps the upper half-plane to the unit disk.
+- normalization: Why do three boundary point images determine a Mobius map?
 
 ## Replies
 

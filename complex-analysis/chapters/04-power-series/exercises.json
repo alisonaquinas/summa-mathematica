@@ -2,11 +2,11 @@
   "exercises": [
     {
       "type": "radius",
-      "anchor": "exr:power-series-geometric-shift",
+      "anchor": "exr:power-series-radius-shifted",
       "difficulty": "routine",
       "prompt": "Find the radius of `sum ((z-2i)/5)^n`.",
-      "originality_signature": "complex-power-series-geometric-shift-original",
-      "solution_anchor": "sol:power-series-geometric-shift"
+      "originality_signature": "complex-power-series-radius-shifted-original",
+      "solution_anchor": "sol:power-series-radius-shifted"
     },
     {
       "type": "series",
@@ -18,11 +18,11 @@
     },
     {
       "type": "domain",
-      "anchor": "exr:power-series-local-equality",
+      "anchor": "exr:power-series-geometric-domain",
       "difficulty": "medium",
       "prompt": "Why does `1/(1-z)=sum z^n` not hold at `z=2`?",
-      "originality_signature": "complex-power-series-local-equality-original",
-      "solution_anchor": "sol:power-series-local-equality"
+      "originality_signature": "complex-power-series-geometric-domain-original",
+      "solution_anchor": "sol:power-series-geometric-domain"
     },
     {
       "type": "coefficients",
@@ -33,52 +33,52 @@
       "solution_anchor": "sol:power-series-taylor-coefficient"
     },
     {
-      "type": "error-diagnosis",
-      "anchor": "exr:power-series-boundary-ratio",
+      "type": "uniform",
+      "anchor": "exr:power-series-uniform-termwise",
       "difficulty": "medium",
-      "prompt": "A ratio test gives radius `2`; what remains unknown?",
-      "originality_signature": "complex-power-series-boundary-ratio-original",
-      "solution_anchor": "sol:power-series-boundary-ratio"
+      "prompt": "Why is termwise integration valid on `|z|<=1/2` for `sum z^n`?",
+      "originality_signature": "complex-power-series-uniform-termwise-original",
+      "solution_anchor": "sol:power-series-uniform-termwise"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:power-series-series-product",
-      "difficulty": "challenge",
-      "prompt": "Why are products analytic inside a common smaller disk?",
-      "originality_signature": "complex-power-series-series-product-original",
-      "solution_anchor": "sol:power-series-series-product"
+      "type": "zeros",
+      "anchor": "exr:power-series-sine-zero-order",
+      "difficulty": "medium",
+      "prompt": "Find the order of the zero of `sin z` at `0`.",
+      "originality_signature": "complex-power-series-sine-zero-order-original",
+      "solution_anchor": "sol:power-series-sine-zero-order"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:power-series-geometric-shift",
-      "exercise_anchor": "exr:power-series-geometric-shift",
-      "solution": "The radius is `5`."
+      "anchor": "sol:power-series-radius-shifted",
+      "exercise_anchor": "exr:power-series-radius-shifted",
+      "solution": "The series is geometric in `(z-2i)/5`. It converges when `|(z-2i)/5|<1`, so the radius is `5` around center `2i`."
     },
     {
       "anchor": "sol:power-series-differentiate-geometric",
       "exercise_anchor": "exr:power-series-differentiate-geometric",
-      "solution": "The derivative is `sum_{n>=1} n z^{n-1}`."
+      "solution": "Inside `|z|<1`, `sum_{n>=0} z^n=1/(1-z)`. Termwise differentiation gives `sum_{n>=1} n z^{n-1}=1/(1-z)^2`, with the same radius of convergence."
     },
     {
-      "anchor": "sol:power-series-local-equality",
-      "exercise_anchor": "exr:power-series-local-equality",
-      "solution": "The series diverges at `z=2`."
+      "anchor": "sol:power-series-geometric-domain",
+      "exercise_anchor": "exr:power-series-geometric-domain",
+      "solution": "The geometric series represents `1/(1-z)` only for `|z|<1`. At `z=2`, the terms are `2^n`, which do not tend to zero, so the series diverges even though the closed form has value `-1`."
     },
     {
       "anchor": "sol:power-series-taylor-coefficient",
       "exercise_anchor": "exr:power-series-taylor-coefficient",
-      "solution": "It is `f'''(a)/3!`."
+      "solution": "For `f(z)=sum c_n(z-a)^n`, Taylor's formula gives `c_3=f'''(a)/3!`, so the coefficient is `f'''(a)/6`."
     },
     {
-      "anchor": "sol:power-series-boundary-ratio",
-      "exercise_anchor": "exr:power-series-boundary-ratio",
-      "solution": "Boundary behavior on `|z-a|=2`."
+      "anchor": "sol:power-series-uniform-termwise",
+      "exercise_anchor": "exr:power-series-uniform-termwise",
+      "solution": "The disk `|z|<=1/2` lies strictly inside the radius `1`. The Weierstrass bound `|z^n|<=2^{-n}` gives uniform convergence, and power series may be integrated term by term on compact subdisks."
     },
     {
-      "anchor": "sol:power-series-series-product",
-      "exercise_anchor": "exr:power-series-series-product",
-      "solution": "Absolute convergence supports the Cauchy product and termwise operations there."
+      "anchor": "sol:power-series-sine-zero-order",
+      "exercise_anchor": "exr:power-series-sine-zero-order",
+      "solution": "`sin z=z-z^3/3!+...`; the first nonzero Taylor term at `0` is `z`. Therefore the zero at `0` has order `1`."
     }
   ]
 }

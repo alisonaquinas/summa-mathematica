@@ -25,21 +25,8 @@
   "theorems": [
     {
       "id": "thm:complex-analysis-harmonic-functions-test",
-      "deps": [
-        "def:complex-analysis-harmonic-functions",
-        "def:complex-analysis-harmonic-conjugate",
-        "def:complex-analysis-laplace-equation",
-        "def:complex-analysis-mean-value-property",
-        "def:complex-analysis-poisson-view"
-      ]
+      "deps": []
     }
   ],
-  "exports": [
-    "def:complex-analysis-harmonic-functions",
-    "def:complex-analysis-harmonic-conjugate",
-    "def:complex-analysis-laplace-equation",
-    "def:complex-analysis-mean-value-property",
-    "def:complex-analysis-poisson-view",
-    "thm:complex-analysis-harmonic-functions-test"
-  ]
+  "exports": []
 }

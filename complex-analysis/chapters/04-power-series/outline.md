@@ -11,8 +11,9 @@
 
 ## Sections
 
-1. Question, objections, and contrary statement.
-2. Topic-specific definitions and hypotheses.
-3. Concrete worked example and verification.
-4. Chapter test theorem and proof.
-5. Common failure mode, practice directions, and replies.
+1. Power series, convergence disks, analytic functions, termwise calculus, and Taylor coefficients.
+2. Radius examples and boundary caution.
+3. Uniform convergence on compact subdisks and why termwise calculus is valid.
+4. Taylor theorem, zero order, identity theorem bridge, and Laurent handoff.
+5. Worked examples on radius and zero order.
+6. Chapter test, common failure mode, expanded practice, and replies.

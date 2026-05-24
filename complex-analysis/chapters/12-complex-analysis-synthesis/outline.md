@@ -12,7 +12,7 @@
 ## Sections
 
 1. Question, objections, and contrary statement.
-2. Topic-specific definitions and hypotheses.
-3. Concrete worked example and verification.
-4. Chapter test theorem and proof.
-5. Common failure mode, practice directions, and replies.
+2. Definitions for method maps, inventories, local-global splits, method selection, and verification ledgers.
+3. Method-selection ladder across holomorphicity, series, Cauchy theory, residues, counting, mapping, harmonic, and continuation lanes.
+4. Fully solved synthesis examples: residue integral, Cauchy derivative formula, harmonic extension, and logarithm branch obstruction.
+5. Chapter test, common failure mode, expanded practice directions, and replies.

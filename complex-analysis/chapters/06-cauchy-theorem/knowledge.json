@@ -25,21 +25,8 @@
   "theorems": [
     {
       "id": "thm:complex-analysis-cauchy-theorem-test",
-      "deps": [
-        "def:complex-analysis-cauchy-theorem",
-        "def:complex-analysis-simply-connected-domain",
-        "def:complex-analysis-cauchy-integral-formula",
-        "def:complex-analysis-contour-deformation",
-        "def:complex-analysis-primitive-domain"
-      ]
+      "deps": []
     }
   ],
-  "exports": [
-    "def:complex-analysis-cauchy-theorem",
-    "def:complex-analysis-simply-connected-domain",
-    "def:complex-analysis-cauchy-integral-formula",
-    "def:complex-analysis-contour-deformation",
-    "def:complex-analysis-primitive-domain",
-    "thm:complex-analysis-cauchy-theorem-test"
-  ]
+  "exports": []
 }

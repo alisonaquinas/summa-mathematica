@@ -58,17 +58,41 @@ At a simple pole of `g/h`, with `h(a)=0` and `h'(a) not=0`, the residue is `g(a)
 
 The residue theorem turns a global contour integral into a finite local inventory of singularities inside the contour.
 
+Isolated singularities split into three types. A removable singularity has no negative Laurent powers after extension. A pole has finitely many negative powers, equivalently `(z-a)^m f(z)` becomes holomorphic and nonzero for some `m`. An essential singularity has infinitely many negative powers. The residue is only one coefficient, so classification must happen before computation.
+
+Residue extraction methods:
+
+1. Simple pole: if `f=g/h`, `h(a)=0`, `h'(a) not=0`, then `Res(f,a)=g(a)/h'(a)`.
+2. Pole of order `m`: `Res(f,a)=1/(m-1)!` times the `(m-1)`st derivative at `a` of `(z-a)^m f(z)`.
+3. Series method: expand the analytic factors and read the coefficient of `(z-a)^(-1)`.
+4. Symmetry method for real integrals: close a contour, show the added arc vanishes, then relate the real integral to residues in the chosen half-plane.
+
+Argument principle and Rouche are residue tools with a different output. They count zeros, not integrals. Chapter 11 uses them for meromorphic functions after this chapter has built local singularity computation.
+
 ### Worked Example
 
 > [!example] Residues worked check {#ex:residues-worked-check}
 > **Problem.** Evaluate `int_{|z|=2} e^z/(z^2+1) dz`.
-> > **Setup.** The simple poles `i` and `-i` are both inside.
-> > **Steps.**
-> > 1. Factor the denominator.
-> > 2. Compute residues `e^i/(2i)` and `e^{-i}/(-2i)`.
-> > 3. Sum and multiply by `2 pi i`.
-> > **Answer.** The integral is `2 pi i sin(1)`.
-> > **Check.** Both poles are inside and no pole lies on the contour.
+> **Setup.** The simple poles `i` and `-i` are both inside.
+> **Steps.**
+> 1. Factor the denominator.
+> 2. Compute residues `e^i/(2i)` and `e^{-i}/(-2i)`.
+> 3. Sum the residues to get `sin(1)`.
+> 4. Multiply by `2 pi i`.
+> **Answer.** The integral is `2 pi i sin(1)`.
+> **Check.** Both poles are inside and no pole lies on the contour.
+
+> [!example] Real integral by residues {#ex:residues-real-integral}
+> **Problem.** Evaluate `int_{-infty}^{infty} dx/(x^2+1)`.
+> **Setup.** Close the contour in the upper half-plane for `1/(z^2+1)`.
+> **Steps.**
+> 1. The upper half-plane pole is `z=i`.
+> 2. Its residue is `1/(2i)`.
+> 3. The large semicircle contribution tends to `0` by the ML estimate.
+> 4. The closed contour integral tends to the real integral.
+> 5. Multiply the residue by `2 pi i`.
+> **Answer.** The real integral is `pi`.
+> **Check.** The lower pole `-i` is not inside the chosen upper contour.
 
 ### Chapter Test
 
@@ -87,6 +111,8 @@ Including singularities outside the contour corrupts the residue sum.
 - residue: Find the residue of `cos z/(z-pi/2)` at `pi/2`.
 - classification: What is the pole order of `1/(z-1)^4`?
 - integral: Compute `int_{|z|=2} 1/(z-1) dz`.
+- higher-order: Find the residue of `e^z/(z-1)^2` at `1`.
+- real-integral: Use a semicircle contour to evaluate `int_{-infty}^{infty} dx/(x^2+4)`.
 
 ## Replies
 

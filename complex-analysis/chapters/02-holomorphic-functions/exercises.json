@@ -33,10 +33,18 @@
       "solution_anchor": "sol:holomorphic-functions-quotient-rule-domain"
     },
     {
+      "type": "branch",
+      "anchor": "exr:holomorphic-functions-log-branch-domain",
+      "difficulty": "medium",
+      "prompt": "Determine a domain where `Log(z-2)` is holomorphic.",
+      "originality_signature": "complex-holomorphic-functions-log-branch-domain-original",
+      "solution_anchor": "sol:holomorphic-functions-log-branch-domain"
+    },
+    {
       "type": "local",
       "anchor": "exr:holomorphic-functions-linearization",
       "difficulty": "medium",
-      "prompt": "Interpret `f'(z_0)=2i` geometrically.",
+      "prompt": "Interpret `f'(z_0)=3e^{i pi/4}` as a local map.",
       "originality_signature": "complex-holomorphic-functions-linearization-original",
       "solution_anchor": "sol:holomorphic-functions-linearization"
     },
@@ -53,32 +61,37 @@
     {
       "anchor": "sol:holomorphic-functions-derivative-limit",
       "exercise_anchor": "exr:holomorphic-functions-derivative-limit",
-      "solution": "Expansion gives derivative `3z^2`."
+      "solution": "Compute `((z+h)^3-z^3)/h=3z^2+3zh+h^2`. The expression tends to `3z^2` as `h->0` from any complex direction."
     },
     {
       "anchor": "sol:holomorphic-functions-conjugate-not-holomorphic",
       "exercise_anchor": "exr:holomorphic-functions-conjugate-not-holomorphic",
-      "solution": "`bar h/h` has different limits along real and imaginary directions."
+      "solution": "At `z`, the difference quotient for `bar z` reduces to `bar h/h`. Along real `h` it tends to `1`; along imaginary `h=it` it tends to `-1`. The limit is direction-dependent, so the complex derivative fails."
     },
     {
       "anchor": "sol:holomorphic-functions-domain-open",
       "exercise_anchor": "exr:holomorphic-functions-domain-open",
-      "solution": "The derivative test requires small increments in all directions."
+      "solution": "Complex differentiability uses increments from every sufficiently small direction. At a boundary point of a non-open set, some directions immediately leave the set, so the all-directions derivative defining holomorphicity on a region is not available."
     },
     {
       "anchor": "sol:holomorphic-functions-quotient-rule-domain",
       "exercise_anchor": "exr:holomorphic-functions-quotient-rule-domain",
-      "solution": "On `C` except at `i` and `-i`."
+      "solution": "The denominator factors as `(z-i)(z+i)`. The quotient is holomorphic on `C` except at `i` and `-i`, where the denominator is zero."
+    },
+    {
+      "anchor": "sol:holomorphic-functions-log-branch-domain",
+      "exercise_anchor": "exr:holomorphic-functions-log-branch-domain",
+      "solution": "For the principal logarithm, `Log w` is holomorphic on `C` minus `(-infty,0]`. With `w=z-2`, a valid principal-branch domain is `C` minus `(-infty,2]`."
     },
     {
       "anchor": "sol:holomorphic-functions-linearization",
       "exercise_anchor": "exr:holomorphic-functions-linearization",
-      "solution": "It scales by `2` and rotates by `pi/2`."
+      "solution": "Near `z_0`, the function behaves like multiplication by `3e^{i pi/4}` plus smaller error. That means local scaling by `3` and counterclockwise rotation by `pi/4`."
     },
     {
       "anchor": "sol:holomorphic-functions-build-holomorphic",
       "exercise_anchor": "exr:holomorphic-functions-build-holomorphic",
-      "solution": "Composition, products, and division away from zero preserve holomorphicity."
+      "solution": "`z^2` is entire, `exp` is entire, and their composition is entire. Dividing by `z-1` is allowed exactly where `z-1` is nonzero, so the result is holomorphic on `C` minus `{1}`."
     }
   ]
 }

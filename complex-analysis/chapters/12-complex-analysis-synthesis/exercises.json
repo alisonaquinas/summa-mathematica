@@ -2,83 +2,83 @@
   "exercises": [
     {
       "type": "triage",
-      "anchor": "exr:complex-analysis-synthesis-choose-cr",
+      "anchor": "exr:complex-analysis-synthesis-cr-regularity",
       "difficulty": "routine",
-      "prompt": "Which method tests holomorphicity from partial derivatives?",
-      "originality_signature": "complex-complex-analysis-synthesis-choose-cr-original",
-      "solution_anchor": "sol:complex-analysis-synthesis-choose-cr"
+      "prompt": "Which method tests holomorphicity from partial derivatives, and what regularity must be checked?",
+      "originality_signature": "complex-synthesis-cr-regularity-original",
+      "solution_anchor": "sol:complex-analysis-synthesis-cr-regularity"
     },
     {
-      "type": "triage",
-      "anchor": "exr:complex-analysis-synthesis-choose-cif",
+      "type": "cauchy",
+      "anchor": "exr:complex-analysis-synthesis-cauchy-integral",
       "difficulty": "routine",
-      "prompt": "Which method evaluates `int_C f(z)/(z-a) dz`?",
-      "originality_signature": "complex-complex-analysis-synthesis-choose-cif-original",
-      "solution_anchor": "sol:complex-analysis-synthesis-choose-cif"
+      "prompt": "Evaluate `int_{|z|=2} z^3/(z-1) dz`.",
+      "originality_signature": "complex-synthesis-cauchy-integral-original",
+      "solution_anchor": "sol:complex-analysis-synthesis-cauchy-integral"
     },
     {
-      "type": "inventory",
-      "anchor": "exr:complex-analysis-synthesis-singularity-list",
+      "type": "residues",
+      "anchor": "exr:complex-analysis-synthesis-residue-cancel",
       "difficulty": "medium",
-      "prompt": "What should be listed before residues?",
-      "originality_signature": "complex-complex-analysis-synthesis-singularity-list-original",
-      "solution_anchor": "sol:complex-analysis-synthesis-singularity-list"
+      "prompt": "Evaluate `int_{|z|=3} 1/(z^2-1) dz`.",
+      "originality_signature": "complex-synthesis-residue-cancel-original",
+      "solution_anchor": "sol:complex-analysis-synthesis-residue-cancel"
+    },
+    {
+      "type": "counting",
+      "anchor": "exr:complex-analysis-synthesis-rouche-count",
+      "difficulty": "challenge",
+      "prompt": "Use Rouche to count zeros of `z^5+3z+1` in `|z|<2`.",
+      "originality_signature": "complex-synthesis-rouche-count-original",
+      "solution_anchor": "sol:complex-analysis-synthesis-rouche-count"
     },
     {
       "type": "mapping",
-      "anchor": "exr:complex-analysis-synthesis-choose-map",
+      "anchor": "exr:complex-analysis-synthesis-disk-right-half-plane",
       "difficulty": "medium",
-      "prompt": "When is a conformal map natural?",
-      "originality_signature": "complex-complex-analysis-synthesis-choose-map-original",
-      "solution_anchor": "sol:complex-analysis-synthesis-choose-map"
+      "prompt": "Find a Mobius map sending the unit disk to the right half-plane.",
+      "originality_signature": "complex-synthesis-disk-right-half-plane-original",
+      "solution_anchor": "sol:complex-analysis-synthesis-disk-right-half-plane"
     },
     {
       "type": "continuation",
-      "anchor": "exr:complex-analysis-synthesis-identity-choice",
+      "anchor": "exr:complex-analysis-synthesis-square-root-monodromy",
       "difficulty": "medium",
-      "prompt": "When does the identity theorem fit?",
-      "originality_signature": "complex-complex-analysis-synthesis-identity-choice-original",
-      "solution_anchor": "sol:complex-analysis-synthesis-identity-choice"
-    },
-    {
-      "type": "synthesis",
-      "anchor": "exr:complex-analysis-synthesis-verification-ledger",
-      "difficulty": "challenge",
-      "prompt": "Name three ledger items.",
-      "originality_signature": "complex-complex-analysis-synthesis-verification-ledger-original",
-      "solution_anchor": "sol:complex-analysis-synthesis-verification-ledger"
+      "prompt": "Explain why a local square root of `z` cannot be made single-valued on `C` minus `{0}`.",
+      "originality_signature": "complex-synthesis-square-root-monodromy-original",
+      "solution_anchor": "sol:complex-analysis-synthesis-square-root-monodromy"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:complex-analysis-synthesis-choose-cr",
-      "exercise_anchor": "exr:complex-analysis-synthesis-choose-cr",
-      "solution": "Use the Cauchy-Riemann equations with regularity hypotheses."
+      "anchor": "sol:complex-analysis-synthesis-cr-regularity",
+      "exercise_anchor": "exr:complex-analysis-synthesis-cr-regularity",
+      "solution": "Use the Cauchy-Riemann equations, but also check the real partial derivatives exist and are continuous on an open neighborhood. The equations alone at isolated points do not prove holomorphicity."
     },
     {
-      "anchor": "sol:complex-analysis-synthesis-choose-cif",
-      "exercise_anchor": "exr:complex-analysis-synthesis-choose-cif",
-      "solution": "Use the Cauchy integral formula."
+      "anchor": "sol:complex-analysis-synthesis-cauchy-integral",
+      "exercise_anchor": "exr:complex-analysis-synthesis-cauchy-integral",
+      "solution": "Use Cauchy's formula with `f(z)=z^3` and `a=1`. The point is inside `|z|=2`, so the integral is `2 pi i f(1)=2 pi i`."
     },
     {
-      "anchor": "sol:complex-analysis-synthesis-singularity-list",
-      "exercise_anchor": "exr:complex-analysis-synthesis-singularity-list",
-      "solution": "All singularities, which are inside, their types, and orientation."
+      "anchor": "sol:complex-analysis-synthesis-residue-cancel",
+      "exercise_anchor": "exr:complex-analysis-synthesis-residue-cancel",
+      "solution": "The poles `1` and `-1` are both inside. The residues are `1/2` at `1` and `-1/2` at `-1`, so the residue sum is zero. The integral is `0`."
     },
     {
-      "anchor": "sol:complex-analysis-synthesis-choose-map",
-      "exercise_anchor": "exr:complex-analysis-synthesis-choose-map",
-      "solution": "When changing the domain simplifies boundary geometry while preserving structure."
+      "anchor": "sol:complex-analysis-synthesis-rouche-count",
+      "exercise_anchor": "exr:complex-analysis-synthesis-rouche-count",
+      "solution": "On `|z|=2`, `|z^5|=32` while `|3z+1|<=7`. Since `32>7`, Rouche says `z^5+3z+1` has the same number of zeros as `z^5` in the disk, namely `5` counted with multiplicity."
     },
     {
-      "anchor": "sol:complex-analysis-synthesis-identity-choice",
-      "exercise_anchor": "exr:complex-analysis-synthesis-identity-choice",
-      "solution": "When two holomorphic functions agree on a set with an interior limit point."
+      "anchor": "sol:complex-analysis-synthesis-disk-right-half-plane",
+      "exercise_anchor": "exr:complex-analysis-synthesis-disk-right-half-plane",
+      "solution": "One choice is `w=(1+z)/(1-z)`. For `|z|<1`, `Re w=(1-|z|^2)/|1-z|^2>0`, so the disk maps into the right half-plane; the unit circle maps to the imaginary axis except at the boundary pole `z=1`."
     },
     {
-      "anchor": "sol:complex-analysis-synthesis-verification-ledger",
-      "exercise_anchor": "exr:complex-analysis-synthesis-verification-ledger",
-      "solution": "Checked hypotheses, theorem used, and final result check."
+      "anchor": "sol:complex-analysis-synthesis-square-root-monodromy",
+      "exercise_anchor": "exr:complex-analysis-synthesis-square-root-monodromy",
+      "solution": "A local branch can be written as `sqrt(r)e^{i theta/2}`. After one loop around `0`, `theta` changes by `2 pi`, so the value changes sign. Returning to the same point with a different value contradicts single-valuedness."
     }
   ]
 }

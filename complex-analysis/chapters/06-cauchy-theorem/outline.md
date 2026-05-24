@@ -11,8 +11,8 @@
 
 ## Sections
 
-1. Question, objections, and contrary statement.
-2. Topic-specific definitions and hypotheses.
-3. Concrete worked example and verification.
-4. Chapter test theorem and proof.
-5. Common failure mode, practice directions, and replies.
+1. Cauchy theorem, simply connected domains, Cauchy formula, deformation, and primitives.
+2. Singularity obstruction and boundary-value rigidity.
+3. Theorem ladder: primitive theorem, Cauchy-Goursat, simply connected consequence, Cauchy formula, derivative formulas, estimates/Liouville, and Morera.
+4. Worked examples using Cauchy's formula and the derivative formula.
+5. Chapter test, common failure mode, expanded practice, and replies.

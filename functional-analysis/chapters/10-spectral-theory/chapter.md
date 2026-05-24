@@ -2,7 +2,12 @@
 title: Spectral Theory
 status: tested
 sources:
-  - functional-analysis-repo-derived §10
+  - functional-analysis-repo-derived
+  - conway-course-in-functional-analysis
+  - brezis-functional-analysis-sobolev-pde
+  - rudin-functional-analysis-2e
+  - kreyszig-introductory-functional-analysis
+  - reed-simon-functional-analysis-vol1
 kg_deps:
   def:functional-analysis-spectral-theory: []
   thm:functional-analysis-spectral-theory-test:
@@ -16,103 +21,73 @@ exports:
 
 ## Question
 
-How should a learner use spectral theory without treating it as a memorized
-formula list?
+How does spectral theory teach functional analysis rather than a generic procedure list?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says the topic is only terminology. Another says examples are enough without hypotheses. A third treats infinite-dimensional cases as if finite-dimensional linear algebra already explains them.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+The core theorems of functional analysis work only when the norm, topology, linearity, completeness, and boundedness assumptions are explicit.
 
 ## Main Answer
 
 > [!def] Functional Analysis Spectral Theory {#def:functional-analysis-spectral-theory}
-> In this chapter, functional analysis spectral theory means the structured object or method used to handle Spectrum `sigma(T)`, resolvent set/operator, point/continuous/residual spectrum, spectral radius.
+> For bounded T on a complex Banach space, rho(T) is the set where T-lambda I is bijective with bounded inverse; sigma(T)=C minus rho(T).
 
 > [!thm] Functional Analysis Spectral Theory Test {#thm:functional-analysis-spectral-theory-test}
-> A solution for spectral theory is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> The spectrum is nonempty compact and lies in |lambda|<=||T||. r(T)=lim ||T^n||^(1/n). Compact self-adjoint operators decompose into orthogonal eigenspaces.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> For |lambda|>||T||, Neumann series in T/lambda inverts T-lambda I. Infinite-dimensional spectrum is not just eigenvalues: shifts and multiplication operators have spectral values without eigenvectors.
 
-The load-bearing ideas are:
+## Source-Aligned Teaching Core
 
-- Spectrum `sigma(T)`
-- resolvent set/operator
+- Spectrum/resolvent
 - point/continuous/residual spectrum
 - spectral radius
-- finite-dimensional contrast
-- compact-operator spectrum
-- compact self-adjoint spectral theorem
-- bounded self-adjoint/normal theorem as advanced endpoint
+- shift/multiplication examples
+- compact self-adjoint theorem
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
-
-The recommended specification for this chapter is: Spectrum `sigma(T)`, resolvent set/operator, point/continuous/residual spectrum, spectral radius, finite-dimensional contrast, compact-operator spectrum, compact self-adjoint spectral theorem, and bounded self-adjoint/normal theorem as advanced endpoint..
-The material standard is: Defines spectrum/resolvent precisely for bounded `T:X -> X`; shows spectrum is not merely eigenvalues in infinite dimension; includes shift or multiplication operator example; states compact self-adjoint spectral theorem with eigenvalue/orthogonality/accumulation facts..
+## Worked Example
 
 > [!example] Routine construction {#ex:10-spectral-theory-routine}
-> **Problem.** Build a small example involving Spectrum `sigma(T)`.
+> **Problem.** Find sigma(cI).
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Solution.** cI-lambda I is invertible exactly when lambda != c, so sigma(cI)={c}.
 >
-> **Steps.**
->
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** The answer names the space, verifies the relevant hypothesis, and uses the chapter definition or theorem.
 
-> [!example] Diagnostic check {#ex:10-spectral-theory-diagnostic}
-> **Problem.** Explain how a solution can fail when handling resolvent set/operator.
+## Diagnostic Example
+
+> [!example] Boundary check {#ex:10-spectral-theory-diagnostic}
+> **Problem.** Give a near-miss for spectral theory.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Solution.** A typical error is dropping a load-bearing hypothesis: completeness for Banach pillars, boundedness for operators, closedness for projection or graph arguments, compactness for spectral decomposition, or the correct weak versus weak-star test family.
 >
-> **Steps.**
->
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** The repaired statement identifies the exact missing hypothesis.
+
+## Practice
+
+- **routine.** Find sigma(cI).
+  **Solution.** cI-lambda I is invertible exactly when lambda != c, so sigma(cI)={c}.
+- **conceptual.** State the definition and one theorem hypothesis that cannot be omitted.
+  **Solution.** Use the definition block and theorem block above; the omitted hypothesis changes the conclusion or makes it false.
+- **derivation.** Reproduce the proof sketch in three sentences.
+  **Solution.** Identify the structural input, the main inequality/category/compactness step, and the final verification.
+- **synthesis.** Connect this chapter to a later topic in the book.
+  **Solution.** Use the dependency list: Spectrum/resolvent feeds into compact self-adjoint theorem.
+- **error-diagnosis.** Explain why the finite-dimensional shortcut can fail.
+  **Solution.** Infinite-dimensional spaces distinguish bounded from compact, weak from norm convergence, and eigenvalues from spectrum.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
-
-## Common Failure Mode
-
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+1. Name the space, scalar field, and topology.
+2. State the exact definition or theorem.
+3. Check completeness, boundedness, closedness, compactness, or dual-pairing hypotheses.
+4. Work the example in the given norm or topology.
+5. Reject conclusions that use a missing or stronger hypothesis.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+Definitions do not slow the work; they say when the work is legal. Examples teach only after hypotheses are visible. Infinite-dimensional counterexamples are central evidence, not edge decoration.

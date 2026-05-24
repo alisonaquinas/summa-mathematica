@@ -2,24 +2,18 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on spectral theory.
+Replace scaffold prose with source-aligned functional-analysis teaching.
 
 ## Sequence
 
-- Spectrum `sigma(T)`
-- resolvent set/operator
+- Spectrum/resolvent
 - point/continuous/residual spectrum
 - spectral radius
-- finite-dimensional contrast
-- compact-operator spectrum
-- compact self-adjoint spectral theorem
-- bounded self-adjoint/normal theorem as advanced endpoint
-- worked routine example
-- diagnostic example
-- practice with verification
+- shift/multiplication examples
+- compact self-adjoint theorem
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can state definitions and hypotheses.
+- The learner can work a concrete example.
+- The learner can reject a near-miss by naming the failed condition.

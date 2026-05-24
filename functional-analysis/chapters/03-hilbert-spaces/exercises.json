@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:03-hilbert-spaces-routine",
       "difficulty": "routine",
-      "originality_signature": "03-hilbert-spaces-routine-signature",
+      "prompt": "Project (1,2,3) onto span{(1,1,1)}.",
+      "originality_signature": "03-hilbert-spaces-routine-clean-room-fa",
       "solution_anchor": "sol:03-hilbert-spaces-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:03-hilbert-spaces-conceptual",
       "difficulty": "medium",
-      "originality_signature": "03-hilbert-spaces-conceptual-signature",
+      "prompt": "State the central definition and one required hypothesis.",
+      "originality_signature": "03-hilbert-spaces-conceptual-clean-room-fa",
       "solution_anchor": "sol:03-hilbert-spaces-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:03-hilbert-spaces-derivation",
       "difficulty": "medium",
-      "originality_signature": "03-hilbert-spaces-derivation-signature",
+      "prompt": "Summarize the proof sketch.",
+      "originality_signature": "03-hilbert-spaces-derivation-clean-room-fa",
       "solution_anchor": "sol:03-hilbert-spaces-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:03-hilbert-spaces-synthesis",
       "difficulty": "medium",
-      "originality_signature": "03-hilbert-spaces-synthesis-signature",
+      "prompt": "Connect this topic to a later chapter.",
+      "originality_signature": "03-hilbert-spaces-synthesis-clean-room-fa",
       "solution_anchor": "sol:03-hilbert-spaces-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:03-hilbert-spaces-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "03-hilbert-spaces-error-diagnosis-signature",
+      "prompt": "Diagnose a finite-dimensional shortcut.",
+      "originality_signature": "03-hilbert-spaces-error-diagnosis-clean-room-fa",
       "solution_anchor": "sol:03-hilbert-spaces-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:03-hilbert-spaces-routine",
       "exercise_anchor": "exr:03-hilbert-spaces-routine",
-      "solution": "For hilbert spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "(<x,u>/<u,u>)u=(6/3)(1,1,1)=(2,2,2)."
     },
     {
       "anchor": "sol:03-hilbert-spaces-conceptual",
       "exercise_anchor": "exr:03-hilbert-spaces-conceptual",
-      "solution": "For hilbert spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The definition and theorem statement in the chapter give the required hypothesis."
     },
     {
       "anchor": "sol:03-hilbert-spaces-derivation",
       "exercise_anchor": "exr:03-hilbert-spaces-derivation",
-      "solution": "For hilbert spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use the proof paragraph: structural input, main tool, conclusion."
     },
     {
       "anchor": "sol:03-hilbert-spaces-synthesis",
       "exercise_anchor": "exr:03-hilbert-spaces-synthesis",
-      "solution": "For hilbert spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use the dependency list in the teaching core."
     },
     {
       "anchor": "sol:03-hilbert-spaces-error-diagnosis",
       "exercise_anchor": "exr:03-hilbert-spaces-error-diagnosis",
-      "solution": "For hilbert spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The shortcut fails when compactness, weak topology, spectrum, or completeness differs in infinite dimension."
     }
   ]
 }

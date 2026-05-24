@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:12-functional-analysis-synthesis-routine",
       "difficulty": "routine",
-      "originality_signature": "12-functional-analysis-synthesis-routine-signature",
+      "prompt": "Choose the theorem for inverse continuity of a bounded bijection between Banach spaces.",
+      "originality_signature": "12-functional-analysis-synthesis-routine-clean-room-fa",
       "solution_anchor": "sol:12-functional-analysis-synthesis-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:12-functional-analysis-synthesis-conceptual",
       "difficulty": "medium",
-      "originality_signature": "12-functional-analysis-synthesis-conceptual-signature",
+      "prompt": "State the central definition and one required hypothesis.",
+      "originality_signature": "12-functional-analysis-synthesis-conceptual-clean-room-fa",
       "solution_anchor": "sol:12-functional-analysis-synthesis-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:12-functional-analysis-synthesis-derivation",
       "difficulty": "medium",
-      "originality_signature": "12-functional-analysis-synthesis-derivation-signature",
+      "prompt": "Summarize the proof sketch.",
+      "originality_signature": "12-functional-analysis-synthesis-derivation-clean-room-fa",
       "solution_anchor": "sol:12-functional-analysis-synthesis-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:12-functional-analysis-synthesis-synthesis",
       "difficulty": "medium",
-      "originality_signature": "12-functional-analysis-synthesis-synthesis-signature",
+      "prompt": "Connect this topic to a later chapter.",
+      "originality_signature": "12-functional-analysis-synthesis-synthesis-clean-room-fa",
       "solution_anchor": "sol:12-functional-analysis-synthesis-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:12-functional-analysis-synthesis-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "12-functional-analysis-synthesis-error-diagnosis-signature",
+      "prompt": "Diagnose a finite-dimensional shortcut.",
+      "originality_signature": "12-functional-analysis-synthesis-error-diagnosis-clean-room-fa",
       "solution_anchor": "sol:12-functional-analysis-synthesis-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:12-functional-analysis-synthesis-routine",
       "exercise_anchor": "exr:12-functional-analysis-synthesis-routine",
-      "solution": "For functional analysis synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use the bounded inverse theorem, derived from open mapping."
     },
     {
       "anchor": "sol:12-functional-analysis-synthesis-conceptual",
       "exercise_anchor": "exr:12-functional-analysis-synthesis-conceptual",
-      "solution": "For functional analysis synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The definition and theorem statement in the chapter give the required hypothesis."
     },
     {
       "anchor": "sol:12-functional-analysis-synthesis-derivation",
       "exercise_anchor": "exr:12-functional-analysis-synthesis-derivation",
-      "solution": "For functional analysis synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use the proof paragraph: structural input, main tool, conclusion."
     },
     {
       "anchor": "sol:12-functional-analysis-synthesis-synthesis",
       "exercise_anchor": "exr:12-functional-analysis-synthesis-synthesis",
-      "solution": "For functional analysis synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use the dependency list in the teaching core."
     },
     {
       "anchor": "sol:12-functional-analysis-synthesis-error-diagnosis",
       "exercise_anchor": "exr:12-functional-analysis-synthesis-error-diagnosis",
-      "solution": "For functional analysis synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The shortcut fails when compactness, weak topology, spectrum, or completeness differs in infinite dimension."
     }
   ]
 }

@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:06-hahn-banach-routine",
-    "problem": "Build a small example involving Hahn-Banach extension theorem.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Extend f(a,0)=2a from span{(1,0)} in R^2 with sup norm.",
+    "setup": "State the chapter definition and hypotheses before computing.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Identify the space/topology.",
+      "Apply the relevant theorem.",
+      "Check the conclusion."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "F(a,b)=2a extends f and has norm 2.",
+    "check": "Uses the chapter structure."
   },
   {
     "id": "ex:06-hahn-banach-diagnostic",
-    "problem": "Explain how a solution can fail when handling dominated extension by sublinear functionals.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Find a near-miss for Hahn Banach.",
+    "setup": "Drop one hypothesis and explain the failure.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Name the theorem.",
+      "Find the missing hypothesis.",
+      "Repair the statement."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "The missing hypothesis is load-bearing; restore it before applying the theorem.",
+    "check": "Names the failed condition."
   }
 ]

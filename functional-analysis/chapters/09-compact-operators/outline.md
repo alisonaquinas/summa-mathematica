@@ -2,23 +2,18 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on compact operators.
+Replace scaffold prose with source-aligned functional-analysis teaching.
 
 ## Sequence
 
-- Compact operator definition
-- finite-rank operators
-- compact versus bounded
-- compactness criteria
-- compact operators on Banach/Hilbert spaces
+- Compact definition
+- finite-rank/integral examples
+- noncompact identity/shift
 - Fredholm alternative
-- spectral facts for compact operators
-- worked routine example
-- diagnostic example
-- practice with verification
+- compact self-adjoint spectrum
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can state definitions and hypotheses.
+- The learner can work a concrete example.
+- The learner can reject a near-miss by naming the failed condition.

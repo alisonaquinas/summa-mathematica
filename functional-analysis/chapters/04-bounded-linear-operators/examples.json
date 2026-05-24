@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:04-bounded-linear-operators-routine",
-    "problem": "Build a small example involving Linear maps between normed spaces.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "problem": "Compute ||T|| for T(a,b)=a-b from (R^2,||.||_1) to R.",
+    "setup": "State the chapter definition and hypotheses before computing.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Identify the space/topology.",
+      "Apply the relevant theorem.",
+      "Check the conclusion."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "|a-b|<=|a|+|b| and equality at (1,0), so ||T||=1.",
+    "check": "Uses the chapter structure."
   },
   {
     "id": "ex:04-bounded-linear-operators-diagnostic",
-    "problem": "Explain how a solution can fail when handling boundedness/continuity equivalence.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "problem": "Find a near-miss for Bounded Linear Operators.",
+    "setup": "Drop one hypothesis and explain the failure.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Name the theorem.",
+      "Find the missing hypothesis.",
+      "Repair the statement."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "The missing hypothesis is load-bearing; restore it before applying the theorem.",
+    "check": "Names the failed condition."
   }
 ]

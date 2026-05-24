@@ -1,7 +1,6 @@
 # Source Map
 
-- Clean-room source: `functional-analysis-repo-derived` §9.
-- Boundary source: standard syllabus scope for compact operators was checked for
-  topic coverage only.
-- Load-bearing topics: Compact operator definition, finite-rank operators, compact versus bounded, compactness criteria, compact operators on Banach/Hilbert spaces, Fredholm alternative, spectral facts for compact operators.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+- Clean-room source: `functional-analysis-repo-derived`.
+- Primary alignment: FA1 Conway, FA2 Brezis, FA4 Rudin, FA6 Kreyszig, and FA7 Reed-Simon as recorded in `docs/functional-analysis-source-notes.md`.
+- Load-bearing topics: Compact definition; finite-rank/integral examples; noncompact identity/shift; Fredholm alternative; compact self-adjoint spectrum.
+- Rights status: repository-owned synthesis. Restricted PDFs are boundary-check references only; no restricted prose copied.

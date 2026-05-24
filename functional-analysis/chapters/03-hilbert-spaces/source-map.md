@@ -1,7 +1,6 @@
 # Source Map
 
-- Clean-room source: `functional-analysis-repo-derived` §3.
-- Boundary source: standard syllabus scope for hilbert spaces was checked for
-  topic coverage only.
-- Load-bearing topics: Inner products, Cauchy-Schwarz, parallelogram law, Hilbert completeness, orthogonal complements, projection theorem, orthonormal systems, Bessel.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+- Clean-room source: `functional-analysis-repo-derived`.
+- Primary alignment: FA1 Conway, FA2 Brezis, FA4 Rudin, FA6 Kreyszig, and FA7 Reed-Simon as recorded in `docs/functional-analysis-source-notes.md`.
+- Load-bearing topics: Inner products; Cauchy-Schwarz; projection; ONB/Parseval; Riesz representation.
+- Rights status: repository-owned synthesis. Restricted PDFs are boundary-check references only; no restricted prose copied.

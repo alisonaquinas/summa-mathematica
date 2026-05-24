@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:06-hahn-banach-routine",
       "difficulty": "routine",
-      "originality_signature": "06-hahn-banach-routine-signature",
+      "prompt": "Extend f(a,0)=2a from span{(1,0)} in R^2 with sup norm.",
+      "originality_signature": "06-hahn-banach-routine-clean-room-fa",
       "solution_anchor": "sol:06-hahn-banach-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:06-hahn-banach-conceptual",
       "difficulty": "medium",
-      "originality_signature": "06-hahn-banach-conceptual-signature",
+      "prompt": "State the central definition and one required hypothesis.",
+      "originality_signature": "06-hahn-banach-conceptual-clean-room-fa",
       "solution_anchor": "sol:06-hahn-banach-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:06-hahn-banach-derivation",
       "difficulty": "medium",
-      "originality_signature": "06-hahn-banach-derivation-signature",
+      "prompt": "Summarize the proof sketch.",
+      "originality_signature": "06-hahn-banach-derivation-clean-room-fa",
       "solution_anchor": "sol:06-hahn-banach-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:06-hahn-banach-synthesis",
       "difficulty": "medium",
-      "originality_signature": "06-hahn-banach-synthesis-signature",
+      "prompt": "Connect this topic to a later chapter.",
+      "originality_signature": "06-hahn-banach-synthesis-clean-room-fa",
       "solution_anchor": "sol:06-hahn-banach-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:06-hahn-banach-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "06-hahn-banach-error-diagnosis-signature",
+      "prompt": "Diagnose a finite-dimensional shortcut.",
+      "originality_signature": "06-hahn-banach-error-diagnosis-clean-room-fa",
       "solution_anchor": "sol:06-hahn-banach-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:06-hahn-banach-routine",
       "exercise_anchor": "exr:06-hahn-banach-routine",
-      "solution": "For hahn banach, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "F(a,b)=2a extends f and has norm 2."
     },
     {
       "anchor": "sol:06-hahn-banach-conceptual",
       "exercise_anchor": "exr:06-hahn-banach-conceptual",
-      "solution": "For hahn banach, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The definition and theorem statement in the chapter give the required hypothesis."
     },
     {
       "anchor": "sol:06-hahn-banach-derivation",
       "exercise_anchor": "exr:06-hahn-banach-derivation",
-      "solution": "For hahn banach, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use the proof paragraph: structural input, main tool, conclusion."
     },
     {
       "anchor": "sol:06-hahn-banach-synthesis",
       "exercise_anchor": "exr:06-hahn-banach-synthesis",
-      "solution": "For hahn banach, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use the dependency list in the teaching core."
     },
     {
       "anchor": "sol:06-hahn-banach-error-diagnosis",
       "exercise_anchor": "exr:06-hahn-banach-error-diagnosis",
-      "solution": "For hahn banach, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The shortcut fails when compactness, weak topology, spectrum, or completeness differs in infinite dimension."
     }
   ]
 }

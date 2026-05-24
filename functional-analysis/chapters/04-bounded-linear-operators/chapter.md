@@ -2,7 +2,12 @@
 title: Bounded Linear Operators
 status: tested
 sources:
-  - functional-analysis-repo-derived §4
+  - functional-analysis-repo-derived
+  - conway-course-in-functional-analysis
+  - brezis-functional-analysis-sobolev-pde
+  - rudin-functional-analysis-2e
+  - kreyszig-introductory-functional-analysis
+  - reed-simon-functional-analysis-vol1
 kg_deps:
   def:functional-analysis-bounded-linear-operators: []
   thm:functional-analysis-bounded-linear-operators-test:
@@ -16,102 +21,73 @@ exports:
 
 ## Question
 
-How should a learner use bounded linear operators without treating it as a memorized
-formula list?
+How does bounded linear operators teach functional analysis rather than a generic procedure list?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says the topic is only terminology. Another says examples are enough without hypotheses. A third treats infinite-dimensional cases as if finite-dimensional linear algebra already explains them.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+The core theorems of functional analysis work only when the norm, topology, linearity, completeness, and boundedness assumptions are explicit.
 
 ## Main Answer
 
 > [!def] Functional Analysis Bounded Linear Operators {#def:functional-analysis-bounded-linear-operators}
-> In this chapter, functional analysis bounded linear operators means the structured object or method used to handle Linear maps between normed spaces, boundedness/continuity equivalence, operator norm, spaces `B(X.
+> A linear T:X -> Y is bounded if ||Tx|| <= C||x||. Its norm is sup{||Tx||:||x||<=1}.
 
 > [!thm] Functional Analysis Bounded Linear Operators Test {#thm:functional-analysis-bounded-linear-operators-test}
-> A solution for bounded linear operators is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> For linear maps, boundedness, continuity at 0, and continuity everywhere are equivalent. B(X,Y) is Banach when Y is Banach.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> A bound gives Lipschitz continuity. Continuity at 0 plus scaling gives a global bound. Shifts, multiplication operators, finite-rank maps, and integral operators are core examples. Differentiation on polynomials with sup norm is linear but unbounded.
 
-The load-bearing ideas are:
+## Source-Aligned Teaching Core
 
-- Linear maps between normed spaces
-- boundedness/continuity equivalence
-- operator norm
-- spaces `B(X
-- Y)`
-- shift/multiplication/integral/finite-rank examples
-- adjoints in Hilbert space as preview
+- Operator norm
+- bounded iff continuous
+- B(X,Y)
+- examples
+- unbounded/domain-sensitive maps
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
-
-The recommended specification for this chapter is: Linear maps between normed spaces, boundedness/continuity equivalence, operator norm, spaces `B(X,Y)`, shift/multiplication/integral/finite-rank examples, and adjoints in Hilbert space as preview..
-The material standard is: States and proves bounded iff continuous iff continuous at 0; computes operator norms in at least three examples; shows `B(X,Y)` is Banach when `Y` is Banach; separates bounded operators from unbounded/domain-sensitive operators..
+## Worked Example
 
 > [!example] Routine construction {#ex:04-bounded-linear-operators-routine}
-> **Problem.** Build a small example involving Linear maps between normed spaces.
+> **Problem.** Compute ||T|| for T(a,b)=a-b from (R^2,||.||_1) to R.
 >
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
+> **Solution.** |a-b|<=|a|+|b| and equality at (1,0), so ||T||=1.
 >
-> **Steps.**
->
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+> **Check.** The answer names the space, verifies the relevant hypothesis, and uses the chapter definition or theorem.
 
-> [!example] Diagnostic check {#ex:04-bounded-linear-operators-diagnostic}
-> **Problem.** Explain how a solution can fail when handling boundedness/continuity equivalence.
+## Diagnostic Example
+
+> [!example] Boundary check {#ex:04-bounded-linear-operators-diagnostic}
+> **Problem.** Give a near-miss for bounded linear operators.
 >
-> **Setup.** Track the hypothesis or invariant before computing.
+> **Solution.** A typical error is dropping a load-bearing hypothesis: completeness for Banach pillars, boundedness for operators, closedness for projection or graph arguments, compactness for spectral decomposition, or the correct weak versus weak-star test family.
 >
-> **Steps.**
->
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+> **Check.** The repaired statement identifies the exact missing hypothesis.
+
+## Practice
+
+- **routine.** Compute ||T|| for T(a,b)=a-b from (R^2,||.||_1) to R.
+  **Solution.** |a-b|<=|a|+|b| and equality at (1,0), so ||T||=1.
+- **conceptual.** State the definition and one theorem hypothesis that cannot be omitted.
+  **Solution.** Use the definition block and theorem block above; the omitted hypothesis changes the conclusion or makes it false.
+- **derivation.** Reproduce the proof sketch in three sentences.
+  **Solution.** Identify the structural input, the main inequality/category/compactness step, and the final verification.
+- **synthesis.** Connect this chapter to a later topic in the book.
+  **Solution.** Use the dependency list: Operator norm feeds into unbounded/domain-sensitive maps.
+- **error-diagnosis.** Explain why the finite-dimensional shortcut can fail.
+  **Solution.** Infinite-dimensional spaces distinguish bounded from compact, weak from norm convergence, and eigenvalues from spectrum.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
-
-## Common Failure Mode
-
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+1. Name the space, scalar field, and topology.
+2. State the exact definition or theorem.
+3. Check completeness, boundedness, closedness, compactness, or dual-pairing hypotheses.
+4. Work the example in the given norm or topology.
+5. Reject conclusions that use a missing or stronger hypothesis.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+Definitions do not slow the work; they say when the work is legal. Examples teach only after hypotheses are visible. Infinite-dimensional counterexamples are central evidence, not edge decoration.

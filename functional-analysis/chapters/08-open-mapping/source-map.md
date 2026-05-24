@@ -1,7 +1,6 @@
 # Source Map
 
-- Clean-room source: `functional-analysis-repo-derived` §8.
-- Boundary source: standard syllabus scope for open mapping was checked for
-  topic coverage only.
-- Load-bearing topics: Open mapping theorem, bounded inverse theorem, closed graph theorem, quotient-map intuition, surjectivity, Banach hypotheses, equivalent norms, inverse continuity.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+- Clean-room source: `functional-analysis-repo-derived`.
+- Primary alignment: FA1 Conway, FA2 Brezis, FA4 Rudin, FA6 Kreyszig, and FA7 Reed-Simon as recorded in `docs/functional-analysis-source-notes.md`.
+- Load-bearing topics: Open mapping; bounded inverse; closed graph; quotients/equivalent norms; failure cases.
+- Rights status: repository-owned synthesis. Restricted PDFs are boundary-check references only; no restricted prose copied.

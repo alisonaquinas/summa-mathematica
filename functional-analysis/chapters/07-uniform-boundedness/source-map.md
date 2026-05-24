@@ -1,7 +1,6 @@
 # Source Map
 
-- Clean-room source: `functional-analysis-repo-derived` §7.
-- Boundary source: standard syllabus scope for uniform boundedness was checked for
-  topic coverage only.
-- Load-bearing topics: Baire category prerequisite, Banach-Steinhaus theorem, pointwise bounded families imply uniform operator norm bound, consequences for pointwise limits of bounded operators, examples showing completeness is essential.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+- Clean-room source: `functional-analysis-repo-derived`.
+- Primary alignment: FA1 Conway, FA2 Brezis, FA4 Rudin, FA6 Kreyszig, and FA7 Reed-Simon as recorded in `docs/functional-analysis-source-notes.md`.
+- Load-bearing topics: Pointwise vs uniform bounds; Banach-Steinhaus; Baire proof; examples; pointwise limits.
+- Rights status: repository-owned synthesis. Restricted PDFs are boundary-check references only; no restricted prose copied.

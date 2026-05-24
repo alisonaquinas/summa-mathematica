@@ -1,7 +1,6 @@
 # Source Map
 
-- Clean-room source: `functional-analysis-repo-derived` §12.
-- Boundary source: standard syllabus scope for functional analysis synthesis was checked for
-  topic coverage only.
-- Load-bearing topics: Integrated theorem map: normed/Banach/Hilbert hierarchy, operator norm, duality, four Banach pillars, weak/weak-star topology, compact, spectral theory, FA-to-PDE bridge via Sobolev/Lax-Milgram.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+- Clean-room source: `functional-analysis-repo-derived`.
+- Primary alignment: FA1 Conway, FA2 Brezis, FA4 Rudin, FA6 Kreyszig, and FA7 Reed-Simon as recorded in `docs/functional-analysis-source-notes.md`.
+- Load-bearing topics: Dependency graph; four Banach pillars; weak/weak-star placement; compact/spectral diagnostics; PDE/QM boundaries.
+- Rights status: repository-owned synthesis. Restricted PDFs are boundary-check references only; no restricted prose copied.

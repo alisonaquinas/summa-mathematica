@@ -2,12 +2,17 @@
   "slug": "functional-analysis",
   "title": "Functional Analysis",
   "version": "1.0.0",
-  "scope_statement": "Replacement-quality Functional Analysis book generated for S3.",
+  "scope_statement": "Replacement-quality Functional Analysis book for S3 with source-aligned clean-room teaching.",
   "prerequisites": [
     "proof-and-sets"
   ],
   "sources": [
-    "functional-analysis-repo-derived"
+    "functional-analysis-repo-derived",
+    "conway-course-in-functional-analysis",
+    "brezis-functional-analysis-sobolev-pde",
+    "rudin-functional-analysis-2e",
+    "kreyszig-introductory-functional-analysis",
+    "reed-simon-functional-analysis-vol1"
   ],
   "chapters": [
     {

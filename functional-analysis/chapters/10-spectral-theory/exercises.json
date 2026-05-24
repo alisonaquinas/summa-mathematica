@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:10-spectral-theory-routine",
       "difficulty": "routine",
-      "originality_signature": "10-spectral-theory-routine-signature",
+      "prompt": "Find sigma(cI).",
+      "originality_signature": "10-spectral-theory-routine-clean-room-fa",
       "solution_anchor": "sol:10-spectral-theory-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:10-spectral-theory-conceptual",
       "difficulty": "medium",
-      "originality_signature": "10-spectral-theory-conceptual-signature",
+      "prompt": "State the central definition and one required hypothesis.",
+      "originality_signature": "10-spectral-theory-conceptual-clean-room-fa",
       "solution_anchor": "sol:10-spectral-theory-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:10-spectral-theory-derivation",
       "difficulty": "medium",
-      "originality_signature": "10-spectral-theory-derivation-signature",
+      "prompt": "Summarize the proof sketch.",
+      "originality_signature": "10-spectral-theory-derivation-clean-room-fa",
       "solution_anchor": "sol:10-spectral-theory-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:10-spectral-theory-synthesis",
       "difficulty": "medium",
-      "originality_signature": "10-spectral-theory-synthesis-signature",
+      "prompt": "Connect this topic to a later chapter.",
+      "originality_signature": "10-spectral-theory-synthesis-clean-room-fa",
       "solution_anchor": "sol:10-spectral-theory-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:10-spectral-theory-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "10-spectral-theory-error-diagnosis-signature",
+      "prompt": "Diagnose a finite-dimensional shortcut.",
+      "originality_signature": "10-spectral-theory-error-diagnosis-clean-room-fa",
       "solution_anchor": "sol:10-spectral-theory-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:10-spectral-theory-routine",
       "exercise_anchor": "exr:10-spectral-theory-routine",
-      "solution": "For spectral theory, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "cI-lambda I is invertible exactly when lambda != c, so sigma(cI)={c}."
     },
     {
       "anchor": "sol:10-spectral-theory-conceptual",
       "exercise_anchor": "exr:10-spectral-theory-conceptual",
-      "solution": "For spectral theory, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The definition and theorem statement in the chapter give the required hypothesis."
     },
     {
       "anchor": "sol:10-spectral-theory-derivation",
       "exercise_anchor": "exr:10-spectral-theory-derivation",
-      "solution": "For spectral theory, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use the proof paragraph: structural input, main tool, conclusion."
     },
     {
       "anchor": "sol:10-spectral-theory-synthesis",
       "exercise_anchor": "exr:10-spectral-theory-synthesis",
-      "solution": "For spectral theory, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use the dependency list in the teaching core."
     },
     {
       "anchor": "sol:10-spectral-theory-error-diagnosis",
       "exercise_anchor": "exr:10-spectral-theory-error-diagnosis",
-      "solution": "For spectral theory, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The shortcut fails when compactness, weak topology, spectrum, or completeness differs in infinite dimension."
     }
   ]
 }

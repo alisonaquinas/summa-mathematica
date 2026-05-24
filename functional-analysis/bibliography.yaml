@@ -10,3 +10,53 @@ functional-analysis-repo-derived:
   license: repository-owned
   access_date: '2026-05-21'
   note: Repository-owned clean-room source notes.
+conway-course-in-functional-analysis:
+  title: A Course in Functional Analysis
+  author: John B. Conway
+  year: 1990
+  manifest: source-pdf-manifest
+  key: conway-course-in-functional-analysis
+  source_role: boundary-check
+  rights_class: restricted-reference
+  access_date: '2026-05-24'
+  note: FA1 restricted boundary-check reference.
+brezis-functional-analysis-sobolev-pde:
+  title: Functional Analysis, Sobolev Spaces and Partial Differential Equations
+  author: Haim Brezis
+  year: 2011
+  manifest: source-pdf-manifest
+  key: brezis-functional-analysis-sobolev-pde
+  source_role: boundary-check
+  rights_class: restricted-reference
+  access_date: '2026-05-24'
+  note: FA2 restricted boundary-check reference.
+rudin-functional-analysis-2e:
+  title: Functional Analysis
+  author: Walter Rudin
+  year: 1991
+  manifest: source-pdf-manifest
+  key: rudin-functional-analysis-2e
+  source_role: boundary-check
+  rights_class: restricted-reference
+  access_date: '2026-05-24'
+  note: FA4 restricted boundary-check reference.
+kreyszig-introductory-functional-analysis:
+  title: Introductory Functional Analysis with Applications
+  author: Erwin Kreyszig
+  year: 1978
+  manifest: source-pdf-manifest
+  key: kreyszig-introductory-functional-analysis
+  source_role: boundary-check
+  rights_class: restricted-reference
+  access_date: '2026-05-24'
+  note: FA6 restricted boundary-check reference.
+reed-simon-functional-analysis-vol1:
+  title: 'Methods of Modern Mathematical Physics, I: Functional Analysis'
+  author: Michael Reed and Barry Simon
+  year: 1980
+  manifest: source-pdf-manifest
+  key: reed-simon-functional-analysis-vol1
+  source_role: boundary-check
+  rights_class: restricted-reference
+  access_date: '2026-05-24'
+  note: FA7 restricted boundary-check reference.

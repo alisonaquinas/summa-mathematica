@@ -2,10 +2,25 @@ sources:
 - key: functional-analysis-repo-derived
   role: conceptual-spine
   rights_class: repo-derived
+- key: conway-course-in-functional-analysis
+  role: boundary-check
+  rights_class: restricted-reference
+- key: brezis-functional-analysis-sobolev-pde
+  role: boundary-check
+  rights_class: restricted-reference
+- key: rudin-functional-analysis-2e
+  role: boundary-check
+  rights_class: restricted-reference
+- key: kreyszig-introductory-functional-analysis
+  role: boundary-check
+  rights_class: restricted-reference
+- key: reed-simon-functional-analysis-vol1
+  role: boundary-check
+  rights_class: restricted-reference
 topics:
 - id: topic-normed-spaces
   source: functional-analysis-repo-derived
-  source_note: Repo-derived source records the teaching intent for Normed Spaces.
+  source_note: "Clean-room chapter teaches Normed Spaces with FA1/FA2/FA4/FA6/FA7 topic alignment and restricted references used only for boundary checks."
   status: covered
   required: true
   source_use: conceptual-spine
@@ -14,7 +29,7 @@ topics:
   - 01-normed-spaces#thm:functional-analysis-normed-spaces-test
 - id: topic-banach-spaces
   source: functional-analysis-repo-derived
-  source_note: Repo-derived source records the teaching intent for Banach Spaces.
+  source_note: "Clean-room chapter teaches Banach Spaces with FA1/FA2/FA4/FA6/FA7 topic alignment and restricted references used only for boundary checks."
   status: covered
   required: true
   source_use: conceptual-spine
@@ -23,7 +38,7 @@ topics:
   - 02-banach-spaces#thm:functional-analysis-banach-spaces-test
 - id: topic-hilbert-spaces
   source: functional-analysis-repo-derived
-  source_note: Repo-derived source records the teaching intent for Hilbert Spaces.
+  source_note: "Clean-room chapter teaches Hilbert Spaces with FA1/FA2/FA4/FA6/FA7 topic alignment and restricted references used only for boundary checks."
   status: covered
   required: true
   source_use: conceptual-spine
@@ -32,8 +47,7 @@ topics:
   - 03-hilbert-spaces#thm:functional-analysis-hilbert-spaces-test
 - id: topic-bounded-linear-operators
   source: functional-analysis-repo-derived
-  source_note: Repo-derived source records the teaching intent for Bounded Linear
-    Operators.
+  source_note: "Clean-room chapter teaches Bounded Linear Operators with FA1/FA2/FA4/FA6/FA7 topic alignment and restricted references used only for boundary checks."
   status: covered
   required: true
   source_use: conceptual-spine
@@ -42,7 +56,7 @@ topics:
   - 04-bounded-linear-operators#thm:functional-analysis-bounded-linear-operators-test
 - id: topic-duality
   source: functional-analysis-repo-derived
-  source_note: Repo-derived source records the teaching intent for Duality.
+  source_note: "Clean-room chapter teaches Duality with FA1/FA2/FA4/FA6/FA7 topic alignment and restricted references used only for boundary checks."
   status: covered
   required: true
   source_use: conceptual-spine
@@ -51,7 +65,7 @@ topics:
   - 05-duality#thm:functional-analysis-duality-test
 - id: topic-hahn-banach
   source: functional-analysis-repo-derived
-  source_note: Repo-derived source records the teaching intent for Hahn Banach.
+  source_note: "Clean-room chapter teaches Hahn Banach with FA1/FA2/FA4/FA6/FA7 topic alignment and restricted references used only for boundary checks."
   status: covered
   required: true
   source_use: conceptual-spine
@@ -60,7 +74,7 @@ topics:
   - 06-hahn-banach#thm:functional-analysis-hahn-banach-test
 - id: topic-uniform-boundedness
   source: functional-analysis-repo-derived
-  source_note: Repo-derived source records the teaching intent for Uniform Boundedness.
+  source_note: "Clean-room chapter teaches Uniform Boundedness with FA1/FA2/FA4/FA6/FA7 topic alignment and restricted references used only for boundary checks."
   status: covered
   required: true
   source_use: conceptual-spine
@@ -69,7 +83,7 @@ topics:
   - 07-uniform-boundedness#thm:functional-analysis-uniform-boundedness-test
 - id: topic-open-mapping
   source: functional-analysis-repo-derived
-  source_note: Repo-derived source records the teaching intent for Open Mapping.
+  source_note: "Clean-room chapter teaches Open Mapping with FA1/FA2/FA4/FA6/FA7 topic alignment and restricted references used only for boundary checks."
   status: covered
   required: true
   source_use: conceptual-spine
@@ -78,7 +92,7 @@ topics:
   - 08-open-mapping#thm:functional-analysis-open-mapping-test
 - id: topic-compact-operators
   source: functional-analysis-repo-derived
-  source_note: Repo-derived source records the teaching intent for Compact Operators.
+  source_note: "Clean-room chapter teaches Compact Operators with FA1/FA2/FA4/FA6/FA7 topic alignment and restricted references used only for boundary checks."
   status: covered
   required: true
   source_use: conceptual-spine
@@ -87,7 +101,7 @@ topics:
   - 09-compact-operators#thm:functional-analysis-compact-operators-test
 - id: topic-spectral-theory
   source: functional-analysis-repo-derived
-  source_note: Repo-derived source records the teaching intent for Spectral Theory.
+  source_note: "Clean-room chapter teaches Spectral Theory with FA1/FA2/FA4/FA6/FA7 topic alignment and restricted references used only for boundary checks."
   status: covered
   required: true
   source_use: conceptual-spine
@@ -96,7 +110,7 @@ topics:
   - 10-spectral-theory#thm:functional-analysis-spectral-theory-test
 - id: topic-weak-topologies
   source: functional-analysis-repo-derived
-  source_note: Repo-derived source records the teaching intent for Weak Topologies.
+  source_note: "Clean-room chapter teaches Weak Topologies with FA1/FA2/FA4/FA6/FA7 topic alignment and restricted references used only for boundary checks."
   status: covered
   required: true
   source_use: conceptual-spine
@@ -105,8 +119,7 @@ topics:
   - 11-weak-topologies#thm:functional-analysis-weak-topologies-test
 - id: topic-functional-analysis-synthesis
   source: functional-analysis-repo-derived
-  source_note: Repo-derived source records the teaching intent for Functional Analysis
-    Synthesis.
+  source_note: "Clean-room chapter teaches Functional Analysis Synthesis with FA1/FA2/FA4/FA6/FA7 topic alignment and restricted references used only for boundary checks."
   status: covered
   required: true
   source_use: conceptual-spine

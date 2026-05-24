@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:02-banach-spaces-routine",
       "difficulty": "routine",
-      "originality_signature": "02-banach-spaces-routine-signature",
+      "prompt": "Prove c_0 is closed in l^infty.",
+      "originality_signature": "02-banach-spaces-routine-clean-room-fa",
       "solution_anchor": "sol:02-banach-spaces-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:02-banach-spaces-conceptual",
       "difficulty": "medium",
-      "originality_signature": "02-banach-spaces-conceptual-signature",
+      "prompt": "State the central definition and one required hypothesis.",
+      "originality_signature": "02-banach-spaces-conceptual-clean-room-fa",
       "solution_anchor": "sol:02-banach-spaces-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:02-banach-spaces-derivation",
       "difficulty": "medium",
-      "originality_signature": "02-banach-spaces-derivation-signature",
+      "prompt": "Summarize the proof sketch.",
+      "originality_signature": "02-banach-spaces-derivation-clean-room-fa",
       "solution_anchor": "sol:02-banach-spaces-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:02-banach-spaces-synthesis",
       "difficulty": "medium",
-      "originality_signature": "02-banach-spaces-synthesis-signature",
+      "prompt": "Connect this topic to a later chapter.",
+      "originality_signature": "02-banach-spaces-synthesis-clean-room-fa",
       "solution_anchor": "sol:02-banach-spaces-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:02-banach-spaces-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "02-banach-spaces-error-diagnosis-signature",
+      "prompt": "Diagnose a finite-dimensional shortcut.",
+      "originality_signature": "02-banach-spaces-error-diagnosis-clean-room-fa",
       "solution_anchor": "sol:02-banach-spaces-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:02-banach-spaces-routine",
       "exercise_anchor": "exr:02-banach-spaces-routine",
-      "solution": "For banach spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Approximate x by x^k in c_0 in sup norm, then use the tail of x^k to make the tail of x small."
     },
     {
       "anchor": "sol:02-banach-spaces-conceptual",
       "exercise_anchor": "exr:02-banach-spaces-conceptual",
-      "solution": "For banach spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The definition and theorem statement in the chapter give the required hypothesis."
     },
     {
       "anchor": "sol:02-banach-spaces-derivation",
       "exercise_anchor": "exr:02-banach-spaces-derivation",
-      "solution": "For banach spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use the proof paragraph: structural input, main tool, conclusion."
     },
     {
       "anchor": "sol:02-banach-spaces-synthesis",
       "exercise_anchor": "exr:02-banach-spaces-synthesis",
-      "solution": "For banach spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use the dependency list in the teaching core."
     },
     {
       "anchor": "sol:02-banach-spaces-error-diagnosis",
       "exercise_anchor": "exr:02-banach-spaces-error-diagnosis",
-      "solution": "For banach spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The shortcut fails when compactness, weak topology, spectrum, or completeness differs in infinite dimension."
     }
   ]
 }

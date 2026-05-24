@@ -1,7 +1,6 @@
 # Source Map
 
-- Clean-room source: `functional-analysis-repo-derived` §6.
-- Boundary source: standard syllabus scope for hahn banach was checked for
-  topic coverage only.
-- Load-bearing topics: Hahn-Banach extension theorem, dominated extension by sublinear functionals, norm-preserving extension, separation form, geometric meaning, applications to nonzero functionals, distance to subspace, dual norm attainment where valid.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+- Clean-room source: `functional-analysis-repo-derived`.
+- Primary alignment: FA1 Conway, FA2 Brezis, FA4 Rudin, FA6 Kreyszig, and FA7 Reed-Simon as recorded in `docs/functional-analysis-source-notes.md`.
+- Load-bearing topics: Dominated extension; norm-preserving extension; Zorn proof sketch; separation; valid applications.
+- Rights status: repository-owned synthesis. Restricted PDFs are boundary-check references only; no restricted prose copied.

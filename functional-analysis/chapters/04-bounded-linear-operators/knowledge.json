@@ -17,5 +17,19 @@
   "exports": [
     "def:functional-analysis-bounded-linear-operators",
     "thm:functional-analysis-bounded-linear-operators-test"
+  ],
+  "teaching_topics": [
+    "Operator norm",
+    "bounded iff continuous",
+    "B(X,Y)",
+    "examples",
+    "unbounded/domain-sensitive maps"
+  ],
+  "source_alignment": [
+    "FA1 Conway",
+    "FA2 Brezis",
+    "FA4 Rudin",
+    "FA6 Kreyszig",
+    "FA7 Reed-Simon"
   ]
 }

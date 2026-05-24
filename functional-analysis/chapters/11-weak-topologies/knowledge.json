@@ -17,5 +17,19 @@
   "exports": [
     "def:functional-analysis-weak-topologies",
     "thm:functional-analysis-weak-topologies-test"
+  ],
+  "teaching_topics": [
+    "Weak topology",
+    "weak-star topology",
+    "weak vs norm convergence",
+    "Banach-Alaoglu",
+    "reflexivity"
+  ],
+  "source_alignment": [
+    "FA1 Conway",
+    "FA2 Brezis",
+    "FA4 Rudin",
+    "FA6 Kreyszig",
+    "FA7 Reed-Simon"
   ]
 }

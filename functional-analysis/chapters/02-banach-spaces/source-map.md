@@ -1,7 +1,6 @@
 # Source Map
 
-- Clean-room source: `functional-analysis-repo-derived` §2.
-- Boundary source: standard syllabus scope for banach spaces was checked for
-  topic coverage only.
-- Load-bearing topics: Completeness, Cauchy sequences, Banach examples, completion, closed subspaces, `L^p`/`l^p` completeness at statement or proof-sketch level, Banach fixed-point theorem as application context.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+- Clean-room source: `functional-analysis-repo-derived`.
+- Primary alignment: FA1 Conway, FA2 Brezis, FA4 Rudin, FA6 Kreyszig, and FA7 Reed-Simon as recorded in `docs/functional-analysis-source-notes.md`.
+- Load-bearing topics: Completeness; closed subspaces; completions; Banach examples; Banach fixed point.
+- Rights status: repository-owned synthesis. Restricted PDFs are boundary-check references only; no restricted prose copied.

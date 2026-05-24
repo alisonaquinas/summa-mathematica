@@ -17,5 +17,19 @@
   "exports": [
     "def:functional-analysis-spectral-theory",
     "thm:functional-analysis-spectral-theory-test"
+  ],
+  "teaching_topics": [
+    "Spectrum/resolvent",
+    "point/continuous/residual spectrum",
+    "spectral radius",
+    "shift/multiplication examples",
+    "compact self-adjoint theorem"
+  ],
+  "source_alignment": [
+    "FA1 Conway",
+    "FA2 Brezis",
+    "FA4 Rudin",
+    "FA6 Kreyszig",
+    "FA7 Reed-Simon"
   ]
 }

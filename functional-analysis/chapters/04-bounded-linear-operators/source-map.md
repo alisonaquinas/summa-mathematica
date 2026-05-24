@@ -1,7 +1,6 @@
 # Source Map
 
-- Clean-room source: `functional-analysis-repo-derived` §4.
-- Boundary source: standard syllabus scope for bounded linear operators was checked for
-  topic coverage only.
-- Load-bearing topics: Linear maps between normed spaces, boundedness/continuity equivalence, operator norm, spaces `B(X, Y)`, shift/multiplication/integral/finite-rank examples, adjoints in Hilbert space as preview.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+- Clean-room source: `functional-analysis-repo-derived`.
+- Primary alignment: FA1 Conway, FA2 Brezis, FA4 Rudin, FA6 Kreyszig, and FA7 Reed-Simon as recorded in `docs/functional-analysis-source-notes.md`.
+- Load-bearing topics: Operator norm; bounded iff continuous; B(X,Y); examples; unbounded/domain-sensitive maps.
+- Rights status: repository-owned synthesis. Restricted PDFs are boundary-check references only; no restricted prose copied.

@@ -1,6 +1,6 @@
 # Book test report — `functional-analysis`
 
-**Generated:** 2026-05-24T06:53:05+00:00
+**Generated:** 2026-05-24T22:08:34+00:00
 
 ## Gate A (build/render)
 
@@ -75,14 +75,42 @@ All checks passed.
 
 **Book:** `functional-analysis`
 
+## Warnings
+
+- WARNING: source-conway-course-in-functional-analysis has no normalized text companion at C:\Users\aaqui\math-student-skills\sources\functional-analysis\text\conway-course-in-functional-analysis.txt, skipping
+- WARNING: source-brezis-functional-analysis-sobolev-pde has no normalized text companion at C:\Users\aaqui\math-student-skills\sources\functional-analysis\text\brezis-functional-analysis-sobolev-pde.txt, skipping
+- WARNING: source-rudin-functional-analysis-2e has no normalized text companion at C:\Users\aaqui\math-student-skills\sources\functional-analysis\text\rudin-functional-analysis-2e.txt, skipping
+- WARNING: source-kreyszig-introductory-functional-analysis has no normalized text companion at C:\Users\aaqui\math-student-skills\sources\functional-analysis\text\kreyszig-introductory-functional-analysis.txt, skipping
+- WARNING: source-reed-simon-functional-analysis-vol1 has no normalized text companion at C:\Users\aaqui\math-student-skills\sources\functional-analysis\text\reed-simon-functional-analysis-vol1.txt, skipping
+
 **Result: PASS** — no n-gram matches found.
+
+WARNING: source-conway-course-in-functional-analysis has no normalized text companion at C:\Users\aaqui\math-student-skills\sources\functional-analysis\text\conway-course-in-functional-analysis.txt, skipping
+WARNING: source-brezis-functional-analysis-sobolev-pde has no normalized text companion at C:\Users\aaqui\math-student-skills\sources\functional-analysis\text\brezis-functional-analysis-sobolev-pde.txt, skipping
+WARNING: source-rudin-functional-analysis-2e has no normalized text companion at C:\Users\aaqui\math-student-skills\sources\functional-analysis\text\rudin-functional-analysis-2e.txt, skipping
+WARNING: source-kreyszig-introductory-functional-analysis has no normalized text companion at C:\Users\aaqui\math-student-skills\sources\functional-analysis\text\kreyszig-introductory-functional-analysis.txt, skipping
+WARNING: source-reed-simon-functional-analysis-vol1 has no normalized text companion at C:\Users\aaqui\math-student-skills\sources\functional-analysis\text\reed-simon-functional-analysis-vol1.txt, skipping
 
 ## Tier B examples
 # Example originality report (Tier-B)
 
 **Book:** `functional-analysis`
 
-**Result: PASS** — no example signature overlaps found.
+## Cache warnings
+
+- WARNING: no example cache for conway-course-in-functional-analysis
+- WARNING: no example cache for brezis-functional-analysis-sobolev-pde
+- WARNING: no example cache for rudin-functional-analysis-2e
+- WARNING: no example cache for kreyszig-introductory-functional-analysis
+- WARNING: no example cache for reed-simon-functional-analysis-vol1
+
+**Result: WARN** — 0 overlap(s), 5 missing cache(s).  Tier-B requires review when enabled.
+
+WARNING: no example cache for conway-course-in-functional-analysis
+WARNING: no example cache for brezis-functional-analysis-sobolev-pde
+WARNING: no example cache for rudin-functional-analysis-2e
+WARNING: no example cache for kreyszig-introductory-functional-analysis
+WARNING: no example cache for reed-simon-functional-analysis-vol1
 ```
 
 ## Gate E (coverage)
@@ -98,6 +126,11 @@ All checks passed.
 | source | listed in book? | referenced by chapters | load-bearing covered? |
 |--------|----------------|----------------------|----------------------|
 | functional-analysis-repo-derived | yes | yes | n/a |
+| conway-course-in-functional-analysis | yes | yes | n/a |
+| brezis-functional-analysis-sobolev-pde | yes | yes | n/a |
+| rudin-functional-analysis-2e | yes | yes | n/a |
+| kreyszig-introductory-functional-analysis | yes | yes | n/a |
+| reed-simon-functional-analysis-vol1 | yes | yes | n/a |
 
 ## Warnings
 - WARNING: no source-notes file found for family 'summa-functional-analysis' (expected summa-functional-analysis-source-notes.md); skipping load-bearing check

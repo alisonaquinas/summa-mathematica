@@ -4,35 +4,40 @@
       "type": "routine",
       "anchor": "exr:08-open-mapping-routine",
       "difficulty": "routine",
-      "originality_signature": "08-open-mapping-routine-signature",
+      "prompt": "Which theorem proves a closed everywhere-defined linear map between Banach spaces is bounded?",
+      "originality_signature": "08-open-mapping-routine-clean-room-fa",
       "solution_anchor": "sol:08-open-mapping-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:08-open-mapping-conceptual",
       "difficulty": "medium",
-      "originality_signature": "08-open-mapping-conceptual-signature",
+      "prompt": "State the central definition and one required hypothesis.",
+      "originality_signature": "08-open-mapping-conceptual-clean-room-fa",
       "solution_anchor": "sol:08-open-mapping-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:08-open-mapping-derivation",
       "difficulty": "medium",
-      "originality_signature": "08-open-mapping-derivation-signature",
+      "prompt": "Summarize the proof sketch.",
+      "originality_signature": "08-open-mapping-derivation-clean-room-fa",
       "solution_anchor": "sol:08-open-mapping-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:08-open-mapping-synthesis",
       "difficulty": "medium",
-      "originality_signature": "08-open-mapping-synthesis-signature",
+      "prompt": "Connect this topic to a later chapter.",
+      "originality_signature": "08-open-mapping-synthesis-clean-room-fa",
       "solution_anchor": "sol:08-open-mapping-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:08-open-mapping-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "08-open-mapping-error-diagnosis-signature",
+      "prompt": "Diagnose a finite-dimensional shortcut.",
+      "originality_signature": "08-open-mapping-error-diagnosis-clean-room-fa",
       "solution_anchor": "sol:08-open-mapping-error-diagnosis"
     }
   ],
@@ -40,27 +45,27 @@
     {
       "anchor": "sol:08-open-mapping-routine",
       "exercise_anchor": "exr:08-open-mapping-routine",
-      "solution": "For open mapping, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The closed graph theorem."
     },
     {
       "anchor": "sol:08-open-mapping-conceptual",
       "exercise_anchor": "exr:08-open-mapping-conceptual",
-      "solution": "For open mapping, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The definition and theorem statement in the chapter give the required hypothesis."
     },
     {
       "anchor": "sol:08-open-mapping-derivation",
       "exercise_anchor": "exr:08-open-mapping-derivation",
-      "solution": "For open mapping, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use the proof paragraph: structural input, main tool, conclusion."
     },
     {
       "anchor": "sol:08-open-mapping-synthesis",
       "exercise_anchor": "exr:08-open-mapping-synthesis",
-      "solution": "For open mapping, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "Use the dependency list in the teaching core."
     },
     {
       "anchor": "sol:08-open-mapping-error-diagnosis",
       "exercise_anchor": "exr:08-open-mapping-error-diagnosis",
-      "solution": "For open mapping, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "solution": "The shortcut fails when compactness, weak topology, spectrum, or completeness differs in infinite dimension."
     }
   ]
 }

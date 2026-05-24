@@ -3,111 +3,416 @@ title: Rings
 status: tested
 sources:
   - abstract-algebra-repo-derived §6
-kg_deps: []
+  - dummit-foote-abstract-algebra section 7.1
+  - dummit-foote-abstract-algebra section 7.3
+  - judson-aata Ch. 16
+  - judson-aata Ch. 17
+  - pinter-book-of-abstract-algebra Ch. 17
+  - pinter-book-of-abstract-algebra Ch. 20
+  - pinter-book-of-abstract-algebra Ch. 21
+kg_deps:
+  "def:ring":
+    - 01-groups#def:abstract-algebra-groups
+  "def:ring-with-identity":
+    - def:ring
+  "def:commutative-ring":
+    - def:ring
+  "def:unit-zero-divisor":
+    - def:ring-with-identity
+  "def:integral-domain-field":
+    - def:unit-zero-divisor
+  "def:polynomial-ring":
+    - def:ring
+  "def:matrix-ring":
+    - def:ring-with-identity
+  "def:ideal-preview":
+    - def:ring
+  "def:abstract-algebra-rings":
+    - def:ring
+    - def:ring-with-identity
+    - def:commutative-ring
+    - def:unit-zero-divisor
+    - def:integral-domain-field
+  "thm:zero-product-with-unit":
+    - def:unit-zero-divisor
+  "thm:field-is-domain":
+    - def:integral-domain-field
+  "thm:zmodn-unit-zero-divisor-test":
+    - def:unit-zero-divisor
+    - def:integral-domain-field
+  "thm:abstract-algebra-rings-test":
+    - def:ring
+    - def:unit-zero-divisor
+    - def:ideal-preview
 exports:
-  - def:abstract-algebra-rings
-  - thm:abstract-algebra-rings-test
+  - "def:ring"
+  - "def:ring-with-identity"
+  - "def:commutative-ring"
+  - "def:unit-zero-divisor"
+  - "def:integral-domain-field"
+  - "def:polynomial-ring"
+  - "def:matrix-ring"
+  - "def:ideal-preview"
+  - "def:abstract-algebra-rings"
+  - "thm:zero-product-with-unit"
+  - "thm:field-is-domain"
+  - "thm:zmodn-unit-zero-divisor-test"
+  - "thm:abstract-algebra-rings-test"
+  - "ex:zmod-twelve-elements"
+  - "ex:matrix-noncommutative-ring"
+  - "ex:polynomial-ring-check"
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How should a learner use rings in Abstract Algebra without relying on
-memorized patterns?
+Whether rings are only groups with a second operation, or whether the second
+operation changes the kinds of examples, failures, and proofs that must be
+checked.
 
 ## Learning Targets
 
-- Identify the mathematical object controlled by rings.
-- State the operation or method that is allowed in this chapter.
-- Check a proposed answer against the original condition, not against memory.
-- Explain one common failure mode and how to avoid it.
+- State the ring axioms and distinguish rings with identity from rings without
+  identity.
+- Distinguish commutative rings from noncommutative rings.
+- Identify units and zero divisors in familiar rings such as
+  $\mathbb{Z}$, $\mathbb{Z}/n\mathbb{Z}$, polynomial rings, and matrix rings.
+- Explain why integral domains and fields are special kinds of rings.
+- Use ideals as the absorption condition that prepares quotient rings.
 
 ## Prerequisites
 
-This chapter assumes the earlier book prerequisites and the preceding chapters
-in this volume. The immediate dependency is conceptual: the learner must know
-what counts as a valid object before applying a method to it.
+This chapter uses the group axioms from
+[[01-groups#def:abstract-algebra-groups|Groups]] only for the additive part:
+$(R,+)$ must be an abelian group. Multiplication is a separate operation. It
+need not have inverses, need not commute, and in some conventions need not have
+an identity.
 
 ## Objections
 
-One objection says that rings is mainly a list of techniques, so a
-definition-first treatment slows the learner down. Another objection says that
-worked examples are enough because the student can imitate the visible steps.
+One objection says that a ring is just an abelian group with extra notation, so
+the group habits from earlier chapters should be enough. Another objection says
+that the examples are confusing because $\mathbb{Z}$, $\mathbb{Z}/6\mathbb{Z}$,
+$M_2(\mathbb{R})$, and $\mathbb{Q}[x]$ all count as rings but behave very
+differently.
 
 ## On The Contrary
 
-A procedure is reliable only when the object, allowed move, and verification
-test are all visible.
+The point of a ring is exactly the interaction between addition and
+multiplication. Addition gives the abelian-group background, but
+distributivity, units, zero divisors, and ideals are multiplicative tests
+[cite: dummit-foote-abstract-algebra section 7.1] [cite: judson-aata Ch. 16].
 
-## Main Answer
+## I Answer That
 
-> [!def] Rings Anchor {#def:abstract-algebra-rings}
-> Abstract Algebra studies sets equipped with operations, maps, quotients, and universal properties. This chapter places rings
-> inside that setting and identifies what can be changed, compared, estimated,
-> or proved without changing the claim being made.
+A ring is a setting where addition is reversible but multiplication is only
+partly reversible. The learner should therefore stop asking whether every
+nonzero element has an inverse. That question belongs to fields. In a general
+ring one asks instead: is multiplication associative, is there a $1$, does
+multiplication commute, which elements are units, which nonzero products can
+become $0$, and which subsets absorb multiplication from the ambient ring?
 
-The useful habit is to separate four pieces.
+> [!def] Ring {#def:ring}
+> A **ring** is a set $R$ with operations $+$ and $\cdot$ such that:
+>
+> 1. $(R,+)$ is an abelian group with additive identity $0$;
+> 2. multiplication is associative:
+>    $(ab)c=a(bc)$ for all $a,b,c\in R$;
+> 3. multiplication distributes over addition on both sides:
+>    $a(b+c)=ab+ac$ and $(a+b)c=ac+bc$.
+>
+> This definition does not by itself require a multiplicative identity or
+> commutative multiplication [cite: dummit-foote-abstract-algebra section 7.1]
+> [cite: judson-aata Ch. 16].
 
-| Piece | What to ask in this chapter |
-|-------|-----------------------------|
-| Object | Which object in the chapter is actually under discussion? |
-| Allowed move | How may we identify the structure preserved by a map or created by a quotient? |
-| Invariant | What stays true while the representation changes? |
-| Test | How do we check closure, identities, inverses, operation compatibility, and defining relations? |
+The additive inverse of $a$ is written $-a$. Multiplicative inverses are not
+automatic. The ring axioms force $0a=a0=0$ and
+$(-a)b=-(ab)=a(-b)$, but they do not force cancellation for multiplication.
 
-For rings, the learner should first name the object and then choose the
-method. This order matters because the same visible symbol can have different
-roles in different contexts: it may be data, a variable, a function, a map, a
-space, a graph, an operator, or a statement. The method is justified only after
-that role is fixed.
+> [!def] Ring with identity {#def:ring-with-identity}
+> A ring has **identity** or is **unital** if there is an element $1\in R$ such
+> that $1a=a=a1$ for every $a\in R$. The zero ring may be treated separately;
+> in this chapter, when a ring with identity is used for units or fields, the
+> intended case is $1\ne 0$.
+
+> [!def] Commutative ring {#def:commutative-ring}
+> A ring is **commutative** if $ab=ba$ for all $a,b\in R$. Rings of integers,
+> residue classes, and polynomials over a commutative coefficient ring are
+> commutative. Matrix rings $M_n(R)$ for $n\ge 2$ are generally
+> noncommutative.
+
+> [!def] Units and zero divisors {#def:unit-zero-divisor}
+> Let $R$ be a ring with identity. A **unit** is an element $u\in R$ for which
+> there is a $v\in R$ with $uv=vu=1$. A nonzero element $a\in R$ is a **zero
+> divisor** if there is a nonzero $b\in R$ such that $ab=0$ or $ba=0$.
+
+The same element cannot be both a unit and a zero divisor. This simple fact is
+one of the first places where multiplication, not only addition, controls the
+argument.
+
+> [!thm] Units are not zero divisors {#thm:zero-product-with-unit}
+> In a ring with identity, if $u$ is a unit and $ux=0$ or $xu=0$, then $x=0$.
+> Hence a unit is not a zero divisor.
+>
+> [!proof]
+> Suppose $uv=vu=1$. If $ux=0$, multiply on the left by $v$:
+> $x=1x=(vu)x=v(ux)=v0=0$. If $xu=0$, multiply on the right by $v$:
+> $x=x1=x(uv)=(xu)v=0v=0$. Thus no nonzero $x$ can witness that $u$ is a zero
+> divisor.
+
+> [!def] Integral domains and fields {#def:integral-domain-field}
+> An **integral domain** is a commutative ring with identity $1\ne 0$ and no
+> zero divisors. A **field** is a commutative ring with identity $1\ne 0$ in
+> which every nonzero element is a unit [cite: judson-aata Ch. 17]
+> [cite: pinter-book-of-abstract-algebra Ch. 20]
+> [cite: pinter-book-of-abstract-algebra Ch. 21].
+
+> [!thm] Every field is an integral domain {#thm:field-is-domain}
+> If $F$ is a field, then $F$ has no zero divisors.
+>
+> [!proof]
+> Let $ab=0$ in $F$ with $a\ne 0$. Since $F$ is a field, $a$ is a unit. By the
+> unit theorem, $b=0$. Therefore a product in a field can be zero only when at
+> least one factor is zero.
+
+## Basic Ring Examples
+
+The ring $\mathbb{Z}$ is commutative and unital. Its only units are $1$ and
+$-1$, and it has no zero divisors. Thus $\mathbb{Z}$ is an integral domain,
+but not a field because $2$ has no inverse in $\mathbb{Z}$.
+
+The residue ring $\mathbb{Z}/n\mathbb{Z}$ has elements
+$\overline{0},\ldots,\overline{n-1}$ with addition and multiplication modulo
+$n$. It is commutative and unital. Its behavior depends on the factorization
+of $n$.
+
+> [!thm] Unit and zero-divisor test modulo n {#thm:zmodn-unit-zero-divisor-test}
+> In $\mathbb{Z}/n\mathbb{Z}$, the class $\overline{a}$ is a unit exactly when
+> $\gcd(a,n)=1$. If $1<\gcd(a,n)<n$, then $\overline{a}$ is a nonzero zero
+> divisor. Consequently $\mathbb{Z}/n\mathbb{Z}$ is a field exactly when $n$
+> is prime.
+>
+> [!proof]
+> If $\gcd(a,n)=1$, Bezout gives integers $s,t$ with $sa+tn=1$. Modulo $n$,
+> this says $\overline{s}\,\overline{a}=\overline{1}$, so $\overline{a}$ is a
+> unit. Conversely, if $\overline{b}\,\overline{a}=\overline{1}$, then
+> $ab-1$ is divisible by $n$, so any common divisor of $a$ and $n$ divides
+> $1$. Thus $\gcd(a,n)=1$.
+>
+> If $d=\gcd(a,n)$ satisfies $1<d<n$, write $a=da'$ and $n=dn'$. Then
+> $\overline{a}\,\overline{n'}=\overline{dn'a'}=\overline{na'}=\overline{0}$,
+> while both factors are nonzero modulo $n$. Hence $\overline{a}$ is a zero
+> divisor. If $n$ is prime, every nonzero class is relatively prime to $n$ and
+> is therefore a unit. If $n$ is composite, a proper divisor of $n$ gives a
+> nonzero zero divisor, so the ring is not a field.
+
+> [!example] Units and zero divisors modulo twelve {#ex:zmod-twelve-elements}
+> **Problem.** Classify $\overline{5}$, $\overline{8}$, and $\overline{9}$ in
+> $\mathbb{Z}/12\mathbb{Z}$ as units or zero divisors.
+> **Setup.** Use the gcd test with $n=12$.
+> **Steps.**
+> 1. $\gcd(5,12)=1$, so $\overline{5}$ is a unit.
+> 2. $\gcd(8,12)=4$, so $\overline{8}$ is a zero divisor; indeed $\overline{8}\,\overline{3}=\overline{0}$.
+> 3. $\gcd(9,12)=3$, so $\overline{9}$ is a zero divisor; indeed $\overline{9}\,\overline{4}=\overline{0}$.
+> **Answer.** $\overline{5}$ is a unit; $\overline{8}$ and $\overline{9}$ are
+> zero divisors.
+> **Check.** The classifications do not depend on additive inverses. They use
+> multiplication modulo $12$.
+
+> [!def] Polynomial ring {#def:polynomial-ring}
+> If $R$ is a ring, the **polynomial ring** $R[x]$ consists of expressions
+> $a_0+a_1x+\cdots+a_mx^m$ with coefficients in $R$, added coefficientwise
+> and multiplied by distributing terms. If $R$ is commutative with identity,
+> then $R[x]$ is also a commutative ring with identity [cite: judson-aata
+> Ch. 17] [cite: pinter-book-of-abstract-algebra Ch. 23].
+
+> [!example] Checking a polynomial ring {#ex:polynomial-ring-check}
+> **Problem.** Decide whether $\mathbb{F}_5[x]$ is a field, an integral
+> domain, both, or neither.
+> **Setup.** $\mathbb{F}_5$ is a field. Polynomial multiplication over a field
+> has no zero divisors, but most nonzero polynomials have no polynomial
+> inverse.
+> **Steps.**
+> 1. Since $\mathbb{F}_5$ is a field, $\mathbb{F}_5[x]$ is an integral domain.
+> 2. The nonzero polynomial $x$ has no inverse in $\mathbb{F}_5[x]$ because a product $xg(x)$ has degree at least $1$ when $g(x)\ne 0$.
+> 3. Therefore not every nonzero element is a unit.
+> **Answer.** $\mathbb{F}_5[x]$ is an integral domain but not a field.
+> **Check.** The answer separates the no-zero-divisor condition from the
+> stronger all-nonzero-elements-are-units condition.
+
+> [!def] Matrix ring {#def:matrix-ring}
+> For a ring $R$ with identity, $M_n(R)$ is the ring of $n\times n$ matrices
+> with entries in $R$, using matrix addition and matrix multiplication. For
+> $n\ge 2$, this ring is usually noncommutative and has zero divisors even
+> when $R$ is a field.
+
+> [!example] Matrix multiplication need not commute {#ex:matrix-noncommutative-ring}
+> **Problem.** Show that $M_2(\mathbb{R})$ is not commutative.
+> **Setup.** Use two elementary matrices:
+> $A=\begin{pmatrix}0&1\\0&0\end{pmatrix}$ and
+> $B=\begin{pmatrix}0&0\\1&0\end{pmatrix}$.
+> **Steps.**
+> 1. Compute $AB=\begin{pmatrix}1&0\\0&0\end{pmatrix}$.
+> 2. Compute $BA=\begin{pmatrix}0&0\\0&1\end{pmatrix}$.
+> 3. These products are not equal.
+> **Answer.** $M_2(\mathbb{R})$ is a ring with identity, but it is not
+> commutative.
+> **Check.** The example uses the ring multiplication, not entrywise
+> multiplication.
+
+## Ideals As Ring-Native Subsets
+
+Subgroups are not enough for quotient rings. Multiplication must also respect
+the subset used for quotienting.
+
+> [!def] Ideal preview {#def:ideal-preview}
+> Let $R$ be a ring. A two-sided **ideal** is an additive subgroup $I\subseteq R$
+> such that $ri\in I$ and $ir\in I$ for all $r\in R$ and $i\in I$
+> [cite: dummit-foote-abstract-algebra section 7.3] [cite: judson-aata
+> Ch. 16].
+
+In $\mathbb{Z}$, the even integers $2\mathbb{Z}$ form an ideal: adding even
+integers stays even, and multiplying an even integer by any integer stays
+even. In $\mathbb{Q}$, the subset $\mathbb{Z}$ is a subring but not an ideal,
+because $(1/2)\cdot 1$ is not in $\mathbb{Z}$. This is the ring-native test
+that the next chapter uses to build quotient rings.
+
+> [!def] Rings chapter anchor {#def:abstract-algebra-rings}
+> In this chapter, **rings** means the two-operation structures controlled by
+> ring axioms, identity and commutativity choices, units, zero divisors,
+> integral domains, fields, standard examples, and the ideal absorption
+> condition.
+
+> [!thm] Ring-work test {#thm:abstract-algebra-rings-test}
+> A first ring solution is complete when it names the ambient ring, states
+> whether identity and commutativity are being assumed, uses ring-native
+> examples or counterexamples, and verifies the relevant condition: ring
+> axioms, unit equation, zero-divisor equation, domain/field condition, or
+> ideal absorption.
 
 ### Working Method
 
-1. Restate the task in the vocabulary of Abstract Algebra.
-2. Identify the object and the condition it must satisfy.
-3. Apply the chapter method: identify the structure preserved by a map or created by a quotient.
-4. Record the invariant or hypothesis that makes the move legitimate.
-5. Check the result: check closure, identities, inverses, operation compatibility, and defining relations.
-
-> [!example] Original worked check {#ex:rings-check}
-> **Problem.** Use rings in a small constructed case.
-> **Setup.** Integers modulo 5 form a group under addition because every class has an additive inverse.
-> **Steps.**
-> 1. Name the object.
-> 2. State the allowed move.
-> 3. Carry out the move without dropping hypotheses.
-> 4. Check the result against the original condition.
-> **Answer.** The response is acceptable only when the object, move, invariant,
-> and check are all explicit.
-> **Check.** The verification uses the chapter condition rather than copied
-> wording from a source.
-
-> [!thm] Rings Test {#thm:abstract-algebra-rings-test}
-> A solution using rings is complete when it states the object, names
-> the allowed move, preserves the relevant invariant, and verifies the result
-> by the chapter test.
-> [!proof]
-> Naming the object fixes the type of claim. Naming the move gives the rule
-> being used. Preserving the invariant prevents a disguised change of problem.
-> The final check shows that the proposed answer satisfies the original
-> condition and not merely a similar-looking exercise.
+1. Name the ring and both operations.
+2. State whether a multiplicative identity is present.
+3. State whether multiplication is commutative.
+4. For an element, test unit first by looking for a two-sided inverse.
+5. Test zero divisor by producing a nonzero annihilating partner.
+6. Classify domains and fields only after commutativity, identity, and zero
+   divisors or units are checked.
+7. For a subset intended for quotienting, check ideal absorption, not only
+   closure under addition and multiplication.
 
 ## Common Failure Mode
 
-The most common failure here is proving a property of elements while forgetting compatibility with the operation. The repair is to write the
-object and the test before doing any calculation, proof step, or algorithmic
-transformation.
+The most common failure is importing group intuition into multiplication. In a
+ring, every element has an additive inverse, but a nonzero element may fail to
+have a multiplicative inverse and may even multiply a nonzero element to $0$.
+The repair is to write the exact multiplicative test before classifying the
+element or ring.
 
-## Practice Directions
+## Exercises
 
-- Give one routine example where the chapter method applies directly.
-- Give one near-miss where a hypothesis fails.
-- Explain why the verification test detects the failure.
-- Create a new exercise by changing the object while keeping the same method.
+**Exercise 1 {#exr:ring-classify-basic}.** Classify each ring as commutative or
+noncommutative, with identity or without identity, and domain/field/neither:
+$\mathbb{Z}$, $\mathbb{Z}/7\mathbb{Z}$, $\mathbb{Z}/10\mathbb{Z}$, and
+$M_2(\mathbb{R})$.
+
+**Exercise 2 {#exr:zmod-twelve-units-zero-divisors}.** List all units and all
+nonzero zero divisors in $\mathbb{Z}/12\mathbb{Z}$.
+
+**Exercise 3 {#exr:unit-not-zero-divisor-proof}.** Prove that a unit in a ring
+with identity cannot be a left or right zero divisor.
+
+**Exercise 4 {#exr:field-domain-proof}.** Prove directly that every field is an
+integral domain.
+
+**Exercise 5 {#exr:polynomial-domain-not-field}.** Let $F$ be a field. Explain
+why $F[x]$ is an integral domain but not a field.
+
+**Exercise 6 {#exr:matrix-ring-zero-divisor}.** In $M_2(\mathbb{R})$, find two
+nonzero matrices whose product is the zero matrix. Explain why this does not
+contradict the fact that $\mathbb{R}$ is a field.
+
+**Exercise 7 {#exr:ideal-vs-subring}.** Decide whether $2\mathbb{Z}$ is an
+ideal of $\mathbb{Z}$ and whether $\mathbb{Z}$ is an ideal of $\mathbb{Q}$.
+
+**Exercise 8 {#exr:ring-error-diagnosis}.** A student says:
+"$\overline{4}$ in $\mathbb{Z}/12\mathbb{Z}$ has additive inverse
+$\overline{8}$, so it is a unit." Diagnose the error and give the correct
+classification.
+
+## Complete Solutions
+
+**Solution 1 {#sol:ring-classify-basic}.** $\mathbb{Z}$ is commutative with
+identity, an integral domain, and not a field because only $\pm 1$ are units.
+$\mathbb{Z}/7\mathbb{Z}$ is commutative with identity and is a field, hence an
+integral domain, because $7$ is prime. $\mathbb{Z}/10\mathbb{Z}$ is
+commutative with identity but neither a domain nor a field because
+$\overline{2}\,\overline{5}=\overline{0}$ with both factors nonzero.
+$M_2(\mathbb{R})$ has identity but is noncommutative and not a domain or field;
+for instance nonzero singular matrices can multiply to $0$.
+
+**Solution 2 {#sol:zmod-twelve-units-zero-divisors}.** The units are the classes
+relatively prime to $12$:
+$$
+\overline{1},\overline{5},\overline{7},\overline{11}.
+$$
+The nonzero zero divisors are the nonzero nonunits:
+$$
+\overline{2},\overline{3},\overline{4},\overline{6},
+\overline{8},\overline{9},\overline{10}.
+$$
+For example $\overline{2}\,\overline{6}=\overline{0}$,
+$\overline{3}\,\overline{4}=\overline{0}$, and every listed element has
+$1<\gcd(a,12)<12$ except $\overline{6}$, where $\gcd(6,12)=6$ still gives
+$\overline{6}\,\overline{2}=\overline{0}$.
+
+**Solution 3 {#sol:unit-not-zero-divisor-proof}.** Let $u$ be a unit with
+inverse $v$. If $ux=0$, then $x=(vu)x=v(ux)=0$. If $xu=0$, then
+$x=x(uv)=(xu)v=0$. Thus no nonzero $x$ can be killed by multiplication by
+$u$ on either side.
+
+**Solution 4 {#sol:field-domain-proof}.** Let $F$ be a field and suppose
+$ab=0$. If $a=0$, there is nothing to prove. If $a\ne 0$, then $a^{-1}$ exists,
+so $b=1b=(a^{-1}a)b=a^{-1}(ab)=a^{-1}0=0$. Hence one factor is zero, so $F$
+has no zero divisors and is an integral domain.
+
+**Solution 5 {#sol:polynomial-domain-not-field}.** If $f(x),g(x)\in F[x]$ are
+nonzero, then their leading coefficients multiply to a nonzero element of
+$F$, so $f(x)g(x)\ne 0$. Thus $F[x]$ has no zero divisors. It is not a field
+because $x$ has no inverse in $F[x]$: if $xg(x)=1$, then the left side has
+positive degree unless $g=0$, and $g=0$ gives $0$, not $1$.
+
+**Solution 6 {#sol:matrix-ring-zero-divisor}.** Let
+$$
+A=\begin{pmatrix}1&0\\0&0\end{pmatrix},\qquad
+B=\begin{pmatrix}0&0\\0&1\end{pmatrix}.
+$$
+Both are nonzero, but $AB$ is the zero matrix. This does not contradict
+$\mathbb{R}$ being a field because the matrix ring $M_2(\mathbb{R})$ is not
+the field $\mathbb{R}$; its multiplication has new zero divisors.
+
+**Solution 7 {#sol:ideal-vs-subring}.** $2\mathbb{Z}$ is an ideal of
+$\mathbb{Z}$ because it is closed under addition and additive inverses, and
+$n(2k)=2(nk)\in 2\mathbb{Z}$ for all integers $n,k$. The subset
+$\mathbb{Z}\subseteq \mathbb{Q}$ is not an ideal of $\mathbb{Q}$ because
+$(1/2)\cdot 1=1/2$ is not an integer.
+
+**Solution 8 {#sol:ring-error-diagnosis}.** The student used the additive
+inverse test instead of the multiplicative inverse test. It is true that
+$\overline{4}+\overline{8}=\overline{0}$, but a unit must multiply with some
+class to give $\overline{1}$. Since $\gcd(4,12)=4$, $\overline{4}$ is not a
+unit. It is a zero divisor because
+$\overline{4}\,\overline{3}=\overline{0}$ with $\overline{3}\ne\overline{0}$.
 
 ## Replies
 
-To the first objection: procedures are included, but they are organized by the
-object and invariant they act on. To the second: examples help after the
-definition is stable; without the definition, imitation has no reliable target.
+To the first objection: rings use the additive group, but the ring-specific
+work begins when multiplication is tested. Units, zero divisors, and ideals do
+not reduce to group calculations.
+
+To the second objection: the variety of examples is the lesson. The integers
+show a domain that is not a field; $\mathbb{Z}/n\mathbb{Z}$ shows how
+factorization creates units and zero divisors; polynomial rings separate
+domains from fields; matrix rings show why commutativity cannot be assumed.

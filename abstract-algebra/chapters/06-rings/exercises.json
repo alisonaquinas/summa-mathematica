@@ -1,30 +1,110 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:rings-concept",
+      "type": "routine-classification",
+      "anchor": "exr:ring-classify-basic",
       "difficulty": "routine",
-      "originality_signature": "rings-concept-original",
-      "solution_anchor": "sol:rings-concept"
+      "originality_signature": "classify-z-z7-z10-m2r-by-ring-properties",
+      "solution_anchor": "sol:ring-classify-basic",
+      "problem": "Classify Z, Z/7Z, Z/10Z, and M_2(R) by commutativity, identity, domain status, and field status."
+    },
+    {
+      "type": "element-classification",
+      "anchor": "exr:zmod-twelve-units-zero-divisors",
+      "difficulty": "routine",
+      "originality_signature": "units-zero-divisors-z12-complete-list",
+      "solution_anchor": "sol:zmod-twelve-units-zero-divisors",
+      "problem": "List all units and all nonzero zero divisors in Z/12Z."
+    },
+    {
+      "type": "proof",
+      "anchor": "exr:unit-not-zero-divisor-proof",
+      "difficulty": "medium",
+      "originality_signature": "two-sided-unit-annihilator-proof",
+      "solution_anchor": "sol:unit-not-zero-divisor-proof",
+      "problem": "Prove that a unit in a ring with identity cannot be a left or right zero divisor."
+    },
+    {
+      "type": "proof",
+      "anchor": "exr:field-domain-proof",
+      "difficulty": "routine",
+      "originality_signature": "field-domain-proof-via-inverses",
+      "solution_anchor": "sol:field-domain-proof",
+      "problem": "Prove directly that every field is an integral domain."
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:polynomial-domain-not-field",
+      "difficulty": "medium",
+      "originality_signature": "fx-domain-not-field-degree-check",
+      "solution_anchor": "sol:polynomial-domain-not-field",
+      "problem": "Let F be a field. Explain why F[x] is an integral domain but not a field."
     },
     {
       "type": "synthesis",
-      "anchor": "exr:rings-synthesis",
+      "anchor": "exr:matrix-ring-zero-divisor",
       "difficulty": "medium",
-      "originality_signature": "rings-synthesis-original",
-      "solution_anchor": "sol:rings-synthesis"
+      "originality_signature": "m2r-zero-divisor-matrices-field-contrast",
+      "solution_anchor": "sol:matrix-ring-zero-divisor",
+      "problem": "In M_2(R), find two nonzero matrices whose product is zero and explain why this does not contradict R being a field."
+    },
+    {
+      "type": "ideal-check",
+      "anchor": "exr:ideal-vs-subring",
+      "difficulty": "routine",
+      "originality_signature": "2z-ideal-z-subring-q-not-ideal",
+      "solution_anchor": "sol:ideal-vs-subring",
+      "problem": "Decide whether 2Z is an ideal of Z and whether Z is an ideal of Q."
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:ring-error-diagnosis",
+      "difficulty": "medium",
+      "originality_signature": "additive-inverse-confused-with-unit-in-z12",
+      "solution_anchor": "sol:ring-error-diagnosis",
+      "problem": "Diagnose the claim that 4-bar in Z/12Z is a unit because it has additive inverse 8-bar."
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:rings-concept",
-      "exercise_anchor": "exr:rings-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:ring-classify-basic",
+      "exercise_anchor": "exr:ring-classify-basic",
+      "solution": "Z is commutative with identity, an integral domain, and not a field. Z/7Z is a field and hence a domain. Z/10Z is commutative with identity but has zero divisors, for example 2-bar times 5-bar is 0-bar, so it is neither a domain nor a field. M_2(R) has identity but is noncommutative and has zero divisors, so it is neither a domain nor a field."
     },
     {
-      "anchor": "sol:rings-synthesis",
-      "exercise_anchor": "exr:rings-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:zmod-twelve-units-zero-divisors",
+      "exercise_anchor": "exr:zmod-twelve-units-zero-divisors",
+      "solution": "The units are 1-bar, 5-bar, 7-bar, and 11-bar, the classes relatively prime to 12. The nonzero zero divisors are 2-bar, 3-bar, 4-bar, 6-bar, 8-bar, 9-bar, and 10-bar."
+    },
+    {
+      "anchor": "sol:unit-not-zero-divisor-proof",
+      "exercise_anchor": "exr:unit-not-zero-divisor-proof",
+      "solution": "Let u have inverse v. If ux=0, multiply by v on the left to get x=(vu)x=v(ux)=0. If xu=0, multiply by v on the right to get x=x(uv)=(xu)v=0. Thus u kills no nonzero element on either side."
+    },
+    {
+      "anchor": "sol:field-domain-proof",
+      "exercise_anchor": "exr:field-domain-proof",
+      "solution": "If ab=0 in a field and a is nonzero, multiply by a^{-1} to get b=0. Therefore a product can be zero only when one factor is zero, so the field has no zero divisors."
+    },
+    {
+      "anchor": "sol:polynomial-domain-not-field",
+      "exercise_anchor": "exr:polynomial-domain-not-field",
+      "solution": "The product of nonzero polynomials over a field has nonzero leading coefficient, so F[x] has no zero divisors. But x has no inverse in F[x], since xg(x)=1 is impossible by degree. Hence F[x] is a domain, not a field."
+    },
+    {
+      "anchor": "sol:matrix-ring-zero-divisor",
+      "exercise_anchor": "exr:matrix-ring-zero-divisor",
+      "solution": "Use A = [[1,0],[0,0]] and B = [[0,0],[0,1]]. Both are nonzero and AB is the zero matrix. This concerns M_2(R), not R itself; matrix multiplication creates zero divisors even over a field."
+    },
+    {
+      "anchor": "sol:ideal-vs-subring",
+      "exercise_anchor": "exr:ideal-vs-subring",
+      "solution": "2Z is an ideal of Z because integer multiples of even integers remain even. Z is not an ideal of Q because (1/2)*1 is not an integer."
+    },
+    {
+      "anchor": "sol:ring-error-diagnosis",
+      "exercise_anchor": "exr:ring-error-diagnosis",
+      "solution": "The student used additive inverse instead of multiplicative inverse. Since gcd(4,12)=4, 4-bar is not a unit. It is a zero divisor because 4-bar times 3-bar is 0-bar."
     }
   ]
 }

@@ -101,12 +101,23 @@ topics:
   - 05-group-actions#thm:abstract-algebra-group-actions-test
 - id: topic-rings
   source: abstract-algebra-repo-derived
-  source_note: Repo-derived source records the teaching intent for Rings.
+  source_note: Repo-derived clean-room source remains the drafting spine. Real-source verification maps ring axioms, rings with and without identity, commutative and noncommutative examples, units, zero divisors, integral domains, fields as rings, polynomial rings, matrix rings, and ideal absorption context to Dummit-Foote Part II section 7.1 and section 7.3, Judson Ch. 16-17, and Pinter Ch. 17, Ch. 20-21, and Ch. 23 as boundary and pedagogy checks. The chapter now includes original Z, Z/nZ, polynomial-ring, and matrix-ring examples plus complete classification, proof, synthesis, and error-diagnosis exercises.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
+  - 06-rings#def:ring
+  - 06-rings#def:ring-with-identity
+  - 06-rings#def:commutative-ring
+  - 06-rings#def:unit-zero-divisor
+  - 06-rings#def:integral-domain-field
+  - 06-rings#def:polynomial-ring
+  - 06-rings#def:matrix-ring
+  - 06-rings#def:ideal-preview
   - 06-rings#def:abstract-algebra-rings
+  - 06-rings#thm:zero-product-with-unit
+  - 06-rings#thm:field-is-domain
+  - 06-rings#thm:zmodn-unit-zero-divisor-test
   - 06-rings#thm:abstract-algebra-rings-test
 - id: topic-ideals-and-quotients
   source: abstract-algebra-repo-derived

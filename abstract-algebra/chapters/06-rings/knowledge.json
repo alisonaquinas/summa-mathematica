@@ -2,18 +2,109 @@
   "chapter": "06-rings",
   "definitions": [
     {
+      "id": "def:ring",
+      "deps": [
+        "01-groups#def:abstract-algebra-groups"
+      ]
+    },
+    {
+      "id": "def:ring-with-identity",
+      "deps": [
+        "def:ring"
+      ]
+    },
+    {
+      "id": "def:commutative-ring",
+      "deps": [
+        "def:ring"
+      ]
+    },
+    {
+      "id": "def:unit-zero-divisor",
+      "deps": [
+        "def:ring-with-identity"
+      ]
+    },
+    {
+      "id": "def:integral-domain-field",
+      "deps": [
+        "def:unit-zero-divisor"
+      ]
+    },
+    {
+      "id": "def:polynomial-ring",
+      "deps": [
+        "def:ring"
+      ]
+    },
+    {
+      "id": "def:matrix-ring",
+      "deps": [
+        "def:ring-with-identity"
+      ]
+    },
+    {
+      "id": "def:ideal-preview",
+      "deps": [
+        "def:ring"
+      ]
+    },
+    {
       "id": "def:abstract-algebra-rings",
-      "term": "Rings"
+      "deps": [
+        "def:ring",
+        "def:ring-with-identity",
+        "def:commutative-ring",
+        "def:unit-zero-divisor",
+        "def:integral-domain-field"
+      ]
     }
   ],
   "theorems": [
     {
+      "id": "thm:zero-product-with-unit",
+      "deps": [
+        "def:unit-zero-divisor"
+      ]
+    },
+    {
+      "id": "thm:field-is-domain",
+      "deps": [
+        "def:integral-domain-field"
+      ]
+    },
+    {
+      "id": "thm:zmodn-unit-zero-divisor-test",
+      "deps": [
+        "def:unit-zero-divisor",
+        "def:integral-domain-field"
+      ]
+    },
+    {
       "id": "thm:abstract-algebra-rings-test",
-      "term": "Rings Test"
+      "deps": [
+        "def:ring",
+        "def:unit-zero-divisor",
+        "def:ideal-preview"
+      ]
     }
   ],
   "exports": [
+    "def:ring",
+    "def:ring-with-identity",
+    "def:commutative-ring",
+    "def:unit-zero-divisor",
+    "def:integral-domain-field",
+    "def:polynomial-ring",
+    "def:matrix-ring",
+    "def:ideal-preview",
     "def:abstract-algebra-rings",
-    "thm:abstract-algebra-rings-test"
+    "thm:zero-product-with-unit",
+    "thm:field-is-domain",
+    "thm:zmodn-unit-zero-divisor-test",
+    "thm:abstract-algebra-rings-test",
+    "ex:zmod-twelve-elements",
+    "ex:matrix-noncommutative-ring",
+    "ex:polynomial-ring-check"
   ]
 }

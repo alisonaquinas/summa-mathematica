@@ -1,14 +1,38 @@
 [
   {
-    "id": "ex:rings-check",
-    "problem": "Check a constructed rings response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:zmod-twelve-elements",
+    "problem": "Classify $\\overline{5}$, $\\overline{8}$, and $\\overline{9}$ in\n$\\mathbb{Z}/12\\mathbb{Z}$ as units or zero divisors.",
+    "setup": "Use the gcd test with $n=12$.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "$\\gcd(5,12)=1$, so $\\overline{5}$ is a unit.",
+      "$\\gcd(8,12)=4$, so $\\overline{8}$ is a zero divisor; indeed $\\overline{8}\\,\\overline{3}=\\overline{0}$.",
+      "$\\gcd(9,12)=3$, so $\\overline{9}$ is a zero divisor; indeed $\\overline{9}\\,\\overline{4}=\\overline{0}$."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "$\\overline{5}$ is a unit; $\\overline{8}$ and $\\overline{9}$ are\nzero divisors.",
+    "check": "The classifications do not depend on additive inverses. They use\nmultiplication modulo $12$."
+  },
+  {
+    "id": "ex:polynomial-ring-check",
+    "problem": "Decide whether $\\mathbb{F}_5[x]$ is a field, an integral\ndomain, both, or neither.",
+    "setup": "$\\mathbb{F}_5$ is a field. Polynomial multiplication over a field\nhas no zero divisors, but most nonzero polynomials have no polynomial\ninverse.",
+    "steps": [
+      "Since $\\mathbb{F}_5$ is a field, $\\mathbb{F}_5[x]$ is an integral domain.",
+      "The nonzero polynomial $x$ has no inverse in $\\mathbb{F}_5[x]$ because a product $xg(x)$ has degree at least $1$ when $g(x)\\ne 0$.",
+      "Therefore not every nonzero element is a unit."
+    ],
+    "answer": "$\\mathbb{F}_5[x]$ is an integral domain but not a field.",
+    "check": "The answer separates the no-zero-divisor condition from the\nstronger all-nonzero-elements-are-units condition."
+  },
+  {
+    "id": "ex:matrix-noncommutative-ring",
+    "problem": "Show that $M_2(\\mathbb{R})$ is not commutative.",
+    "setup": "Use two elementary matrices:\n$A=\\begin{pmatrix}0&1\\\\0&0\\end{pmatrix}$ and\n$B=\\begin{pmatrix}0&0\\\\1&0\\end{pmatrix}$.",
+    "steps": [
+      "Compute $AB=\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix}$.",
+      "Compute $BA=\\begin{pmatrix}0&0\\\\0&1\\end{pmatrix}$.",
+      "These products are not equal."
+    ],
+    "answer": "$M_2(\\mathbb{R})$ is a ring with identity, but it is not\ncommutative.",
+    "check": "The example uses the ring multiplication, not entrywise\nmultiplication."
   }
 ]

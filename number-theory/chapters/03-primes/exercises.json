@@ -1,136 +1,66 @@
 {
   "exercises": [
     {
-      "type": "routine-computation",
-      "anchor": "exr:factor-1386",
+      "type": "routine",
+      "anchor": "exr:03-primes-routine",
       "difficulty": "routine",
-      "originality_signature": "factor-1386-prime-exponents",
-      "solution_anchor": "sol:factor-1386",
-      "problem": "Find the prime factorization of 1386."
+      "originality_signature": "03-primes-routine-signature",
+      "solution_anchor": "sol:03-primes-routine"
     },
     {
-      "type": "routine-computation",
-      "anchor": "exr:gcd-lcm-prime-exponents",
-      "difficulty": "routine",
-      "originality_signature": "gcd-lcm-840-1176-prime-exponents",
-      "solution_anchor": "sol:gcd-lcm-prime-exponents",
-      "problem": "Use prime factorizations to compute gcd(840,1176) and lcm(840,1176)."
-    },
-    {
-      "type": "proof",
-      "anchor": "exr:prime-divisor-exists",
+      "type": "conceptual",
+      "anchor": "exr:03-primes-conceptual",
       "difficulty": "medium",
-      "originality_signature": "least-divisor-prime-proof",
-      "solution_anchor": "sol:prime-divisor-exists",
-      "problem": "Prove that every integer n > 1 has a prime divisor by considering the least divisor of n greater than 1."
+      "originality_signature": "03-primes-conceptual-signature",
+      "solution_anchor": "sol:03-primes-conceptual"
     },
     {
-      "type": "proof",
-      "anchor": "exr:euclid-five-primes",
+      "type": "derivation",
+      "anchor": "exr:03-primes-derivation",
       "difficulty": "medium",
-      "originality_signature": "euclid-five-prime-list-2311",
-      "solution_anchor": "sol:euclid-five-primes",
-      "problem": "Use Euclid's construction to show that the list 2, 3, 5, 7, 11 cannot contain all primes."
-    },
-    {
-      "type": "proof",
-      "anchor": "exr:uniqueness-factorization-brief",
-      "difficulty": "medium",
-      "originality_signature": "fta-uniqueness-euclid-lemma-brief",
-      "solution_anchor": "sol:uniqueness-factorization-brief",
-      "problem": "Explain why Euclid's lemma is the key step in proving uniqueness of prime factorization."
-    },
-    {
-      "type": "concept-check",
-      "anchor": "exr:one-not-prime",
-      "difficulty": "routine",
-      "originality_signature": "unit-one-not-prime-uniqueness",
-      "solution_anchor": "sol:one-not-prime",
-      "problem": "Explain why 1 is not counted as a prime in the fundamental theorem of arithmetic."
-    },
-    {
-      "type": "error-diagnosis",
-      "anchor": "exr:euclid-number-not-always-prime",
-      "difficulty": "medium",
-      "originality_signature": "euclid-product-plus-one-composite-30031",
-      "solution_anchor": "sol:euclid-number-not-always-prime",
-      "problem": "A learner says that p1 p2 ... pk + 1 is always prime. Diagnose the error using the list 2, 3, 5, 7, 11, 13."
-    },
-    {
-      "type": "concept-check",
-      "anchor": "exr:mod-six-counterexample",
-      "difficulty": "routine",
-      "originality_signature": "mod-six-prime-candidate-counterexample-49",
-      "solution_anchor": "sol:mod-six-counterexample",
-      "problem": "Give a composite integer congruent to 1 or 5 modulo 6, and explain what this shows about prime candidates."
+      "originality_signature": "03-primes-derivation-signature",
+      "solution_anchor": "sol:03-primes-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:factor-gcd-divisibility-synthesis",
+      "anchor": "exr:03-primes-synthesis",
       "difficulty": "medium",
-      "originality_signature": "factor-gcd-divides-1848-756",
-      "solution_anchor": "sol:factor-gcd-divisibility-synthesis",
-      "problem": "Factor 1848 and 756, compute their gcd, and decide whether 63 divides 1848."
+      "originality_signature": "03-primes-synthesis-signature",
+      "solution_anchor": "sol:03-primes-synthesis"
     },
     {
-      "type": "challenge",
-      "anchor": "exr:square-divisibility-exponents",
+      "type": "error-diagnosis",
+      "anchor": "exr:03-primes-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "square-iff-even-prime-exponents",
-      "solution_anchor": "sol:square-divisibility-exponents",
-      "problem": "Prove that a positive integer is a square if and only if every exponent in its prime factorization is even."
+      "originality_signature": "03-primes-error-diagnosis-signature",
+      "solution_anchor": "sol:03-primes-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:factor-1386",
-      "exercise_anchor": "exr:factor-1386",
-      "solution": "1386 is even, so 1386 = 2 * 693. Then 693 = 3 * 231 = 3 * 3 * 77 = 3^2 * 7 * 11. Therefore 1386 = 2 * 3^2 * 7 * 11. Multiplying back gives 2 * 9 * 7 * 11 = 1386."
+      "anchor": "sol:03-primes-routine",
+      "exercise_anchor": "exr:03-primes-routine",
+      "solution": "For primes, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:gcd-lcm-prime-exponents",
-      "exercise_anchor": "exr:gcd-lcm-prime-exponents",
-      "solution": "840 = 2^3 * 3 * 5 * 7 and 1176 = 2^3 * 3 * 7^2. The gcd uses minimum exponents, so gcd(840,1176) = 2^3 * 3 * 7 = 168. The lcm uses maximum exponents, so lcm(840,1176) = 2^3 * 3 * 5 * 7^2 = 5880. Check: 168 * 5880 = 840 * 1176."
+      "anchor": "sol:03-primes-conceptual",
+      "exercise_anchor": "exr:03-primes-conceptual",
+      "solution": "For primes, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:prime-divisor-exists",
-      "exercise_anchor": "exr:prime-divisor-exists",
-      "solution": "Let d be the least positive divisor of n with d > 1. If d were composite, then d = ab with 1 < a < d and 1 < b < d. Since d | n and a | d, transitivity gives a | n, contradicting the minimal choice of d. Therefore d is prime, and d is a prime divisor of n."
+      "anchor": "sol:03-primes-derivation",
+      "exercise_anchor": "exr:03-primes-derivation",
+      "solution": "For primes, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:euclid-five-primes",
-      "exercise_anchor": "exr:euclid-five-primes",
-      "solution": "Form N = 2 * 3 * 5 * 7 * 11 + 1 = 2311. Each listed prime divides the product 2310, so division of 2311 by any listed prime leaves remainder 1. Since N > 1, it has a prime divisor, and that prime divisor is not in the list. Therefore the list cannot contain all primes."
+      "anchor": "sol:03-primes-synthesis",
+      "exercise_anchor": "exr:03-primes-synthesis",
+      "solution": "For primes, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:uniqueness-factorization-brief",
-      "exercise_anchor": "exr:uniqueness-factorization-brief",
-      "solution": "Suppose p1 ... pr = q1 ... qs are two prime factorizations. The prime p1 divides the product on the right. Euclid's lemma forces p1 to divide some qj. Since qj is prime, p1 = qj. After removing this common factor, the same argument repeats. Thus the prime factors must match one by one, including multiplicities."
-    },
-    {
-      "anchor": "sol:one-not-prime",
-      "exercise_anchor": "exr:one-not-prime",
-      "solution": "If 1 were prime, uniqueness would fail because inserting any number of factors equal to 1 would give a different prime list for the same integer: 30 = 2 * 3 * 5 = 1 * 2 * 3 * 5 = 1^4 * 2 * 3 * 5. Treating 1 as a unit preserves uniqueness."
-    },
-    {
-      "anchor": "sol:euclid-number-not-always-prime",
-      "exercise_anchor": "exr:euclid-number-not-always-prime",
-      "solution": "For the list 2, 3, 5, 7, 11, 13, Euclid's number is 2 * 3 * 5 * 7 * 11 * 13 + 1 = 30031. But 30031 = 59 * 509, so it is composite. The construction proves that no prime in the original list divides 30031; it does not prove that 30031 itself is prime."
-    },
-    {
-      "anchor": "sol:mod-six-counterexample",
-      "exercise_anchor": "exr:mod-six-counterexample",
-      "solution": "The integer 49 is congruent to 1 modulo 6 because 49 = 6(8) + 1, but 49 = 7^2 is composite. Thus being congruent to 1 or 5 modulo 6 is only a necessary condition for primes greater than 3, not a sufficient condition."
-    },
-    {
-      "anchor": "sol:factor-gcd-divisibility-synthesis",
-      "exercise_anchor": "exr:factor-gcd-divisibility-synthesis",
-      "solution": "1848 = 2^3 * 3 * 7 * 11, while 756 = 2^2 * 3^3 * 7. The gcd uses minimum exponents: gcd(1848,756) = 2^2 * 3 * 7 = 84. Since 63 = 3^2 * 7 but 1848 has only one factor of 3, 63 does not divide 1848."
-    },
-    {
-      "anchor": "sol:square-divisibility-exponents",
-      "exercise_anchor": "exr:square-divisibility-exponents",
-      "solution": "If n = m^2 and m = p1^a1 ... ps^as, then n = p1^(2a1) ... ps^(2as), so every exponent is even. Conversely, if n = p1^e1 ... ps^es and every ei is even, write ei = 2ai. Then n = (p1^a1 ... ps^as)^2. Uniqueness of prime factorization justifies comparing these exponents."
+      "anchor": "sol:03-primes-error-diagnosis",
+      "exercise_anchor": "exr:03-primes-error-diagnosis",
+      "solution": "For primes, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

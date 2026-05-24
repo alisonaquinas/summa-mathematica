@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:limits-and-continuity-concept",
+      "type": "routine",
+      "anchor": "exr:03-limits-and-continuity-routine",
       "difficulty": "routine",
-      "originality_signature": "limits-and-continuity-concept-original",
-      "solution_anchor": "sol:limits-and-continuity-concept"
+      "originality_signature": "03-limits-and-continuity-routine-signature",
+      "solution_anchor": "sol:03-limits-and-continuity-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:03-limits-and-continuity-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "03-limits-and-continuity-conceptual-signature",
+      "solution_anchor": "sol:03-limits-and-continuity-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:03-limits-and-continuity-derivation",
+      "difficulty": "medium",
+      "originality_signature": "03-limits-and-continuity-derivation-signature",
+      "solution_anchor": "sol:03-limits-and-continuity-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:limits-and-continuity-synthesis",
+      "anchor": "exr:03-limits-and-continuity-synthesis",
       "difficulty": "medium",
-      "originality_signature": "limits-and-continuity-synthesis-original",
-      "solution_anchor": "sol:limits-and-continuity-synthesis"
+      "originality_signature": "03-limits-and-continuity-synthesis-signature",
+      "solution_anchor": "sol:03-limits-and-continuity-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:03-limits-and-continuity-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "03-limits-and-continuity-error-diagnosis-signature",
+      "solution_anchor": "sol:03-limits-and-continuity-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:limits-and-continuity-concept",
-      "exercise_anchor": "exr:limits-and-continuity-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:03-limits-and-continuity-routine",
+      "exercise_anchor": "exr:03-limits-and-continuity-routine",
+      "solution": "For limits and continuity, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:limits-and-continuity-synthesis",
-      "exercise_anchor": "exr:limits-and-continuity-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:03-limits-and-continuity-conceptual",
+      "exercise_anchor": "exr:03-limits-and-continuity-conceptual",
+      "solution": "For limits and continuity, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:03-limits-and-continuity-derivation",
+      "exercise_anchor": "exr:03-limits-and-continuity-derivation",
+      "solution": "For limits and continuity, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:03-limits-and-continuity-synthesis",
+      "exercise_anchor": "exr:03-limits-and-continuity-synthesis",
+      "solution": "For limits and continuity, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:03-limits-and-continuity-error-diagnosis",
+      "exercise_anchor": "exr:03-limits-and-continuity-error-diagnosis",
+      "solution": "For limits and continuity, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

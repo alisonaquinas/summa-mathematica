@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:number-theory-diophantine-equations",
-      "term": "Diophantine Equations"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:number-theory-diophantine-equations-test",
-      "term": "Diophantine Equations Test"
+      "deps": [
+        "def:number-theory-diophantine-equations"
+      ]
     }
   ],
   "exports": [

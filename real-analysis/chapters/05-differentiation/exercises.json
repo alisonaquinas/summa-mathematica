@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:differentiation-concept",
+      "type": "routine",
+      "anchor": "exr:05-differentiation-routine",
       "difficulty": "routine",
-      "originality_signature": "differentiation-concept-original",
-      "solution_anchor": "sol:differentiation-concept"
+      "originality_signature": "05-differentiation-routine-signature",
+      "solution_anchor": "sol:05-differentiation-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:05-differentiation-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "05-differentiation-conceptual-signature",
+      "solution_anchor": "sol:05-differentiation-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:05-differentiation-derivation",
+      "difficulty": "medium",
+      "originality_signature": "05-differentiation-derivation-signature",
+      "solution_anchor": "sol:05-differentiation-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:differentiation-synthesis",
+      "anchor": "exr:05-differentiation-synthesis",
       "difficulty": "medium",
-      "originality_signature": "differentiation-synthesis-original",
-      "solution_anchor": "sol:differentiation-synthesis"
+      "originality_signature": "05-differentiation-synthesis-signature",
+      "solution_anchor": "sol:05-differentiation-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:05-differentiation-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "05-differentiation-error-diagnosis-signature",
+      "solution_anchor": "sol:05-differentiation-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:differentiation-concept",
-      "exercise_anchor": "exr:differentiation-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:05-differentiation-routine",
+      "exercise_anchor": "exr:05-differentiation-routine",
+      "solution": "For differentiation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:differentiation-synthesis",
-      "exercise_anchor": "exr:differentiation-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:05-differentiation-conceptual",
+      "exercise_anchor": "exr:05-differentiation-conceptual",
+      "solution": "For differentiation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:05-differentiation-derivation",
+      "exercise_anchor": "exr:05-differentiation-derivation",
+      "solution": "For differentiation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:05-differentiation-synthesis",
+      "exercise_anchor": "exr:05-differentiation-synthesis",
+      "solution": "For differentiation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:05-differentiation-error-diagnosis",
+      "exercise_anchor": "exr:05-differentiation-error-diagnosis",
+      "solution": "For differentiation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

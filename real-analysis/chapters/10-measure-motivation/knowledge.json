@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:real-analysis-measure-motivation",
-      "term": "Measure Motivation"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:real-analysis-measure-motivation-test",
-      "term": "Measure Motivation Test"
+      "deps": [
+        "def:real-analysis-measure-motivation"
+      ]
     }
   ],
   "exports": [

@@ -1,13 +1,24 @@
-# Outline
+# Limits And Continuity
 
-## Anchors
+## Aim
 
-- `def:real-analysis-limits-and-continuity`
-- `thm:real-analysis-limits-and-continuity-test`
+Replace the generic scaffold with a topic-specific chapter on limits and continuity.
 
-## Sections
+## Sequence
 
-1. Question and objections.
-2. Definition.
-3. Test theorem.
-4. Replies and exercises.
+- Function limits
+- epsilon-delta continuity
+- sequential continuity
+- IVT
+- EVT
+- uniform continuity
+- continuity on compact sets
+- worked routine example
+- diagnostic example
+- practice with verification
+
+## Transfer Checks
+
+- The learner can name the object and hypotheses.
+- The learner can perform a representative construction.
+- The learner can reject a near-miss by citing the failed condition.

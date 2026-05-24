@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:partial-differential-equations-elliptic-equations",
-      "term": "Elliptic Equations"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:partial-differential-equations-elliptic-equations-test",
-      "term": "Elliptic Equations Test"
+      "deps": [
+        "def:partial-differential-equations-elliptic-equations"
+      ]
     }
   ],
   "exports": [

@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:heat-equation-concept",
+      "type": "routine",
+      "anchor": "exr:02-heat-equation-routine",
       "difficulty": "routine",
-      "originality_signature": "heat-equation-concept-original",
-      "solution_anchor": "sol:heat-equation-concept"
+      "originality_signature": "02-heat-equation-routine-signature",
+      "solution_anchor": "sol:02-heat-equation-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:02-heat-equation-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "02-heat-equation-conceptual-signature",
+      "solution_anchor": "sol:02-heat-equation-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:02-heat-equation-derivation",
+      "difficulty": "medium",
+      "originality_signature": "02-heat-equation-derivation-signature",
+      "solution_anchor": "sol:02-heat-equation-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:heat-equation-synthesis",
+      "anchor": "exr:02-heat-equation-synthesis",
       "difficulty": "medium",
-      "originality_signature": "heat-equation-synthesis-original",
-      "solution_anchor": "sol:heat-equation-synthesis"
+      "originality_signature": "02-heat-equation-synthesis-signature",
+      "solution_anchor": "sol:02-heat-equation-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:02-heat-equation-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "02-heat-equation-error-diagnosis-signature",
+      "solution_anchor": "sol:02-heat-equation-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:heat-equation-concept",
-      "exercise_anchor": "exr:heat-equation-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:02-heat-equation-routine",
+      "exercise_anchor": "exr:02-heat-equation-routine",
+      "solution": "For heat equation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:heat-equation-synthesis",
-      "exercise_anchor": "exr:heat-equation-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:02-heat-equation-conceptual",
+      "exercise_anchor": "exr:02-heat-equation-conceptual",
+      "solution": "For heat equation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:02-heat-equation-derivation",
+      "exercise_anchor": "exr:02-heat-equation-derivation",
+      "solution": "For heat equation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:02-heat-equation-synthesis",
+      "exercise_anchor": "exr:02-heat-equation-synthesis",
+      "solution": "For heat equation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:02-heat-equation-error-diagnosis",
+      "exercise_anchor": "exr:02-heat-equation-error-diagnosis",
+      "solution": "For heat equation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

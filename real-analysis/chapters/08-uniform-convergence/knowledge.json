@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:real-analysis-uniform-convergence",
-      "term": "Uniform Convergence"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:real-analysis-uniform-convergence-test",
-      "term": "Uniform Convergence Test"
+      "deps": [
+        "def:real-analysis-uniform-convergence"
+      ]
     }
   ],
   "exports": [

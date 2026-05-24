@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:real-numbers-concept",
+      "type": "routine",
+      "anchor": "exr:01-real-numbers-routine",
       "difficulty": "routine",
-      "originality_signature": "real-numbers-concept-original",
-      "solution_anchor": "sol:real-numbers-concept"
+      "originality_signature": "01-real-numbers-routine-signature",
+      "solution_anchor": "sol:01-real-numbers-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:01-real-numbers-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "01-real-numbers-conceptual-signature",
+      "solution_anchor": "sol:01-real-numbers-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:01-real-numbers-derivation",
+      "difficulty": "medium",
+      "originality_signature": "01-real-numbers-derivation-signature",
+      "solution_anchor": "sol:01-real-numbers-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:real-numbers-synthesis",
+      "anchor": "exr:01-real-numbers-synthesis",
       "difficulty": "medium",
-      "originality_signature": "real-numbers-synthesis-original",
-      "solution_anchor": "sol:real-numbers-synthesis"
+      "originality_signature": "01-real-numbers-synthesis-signature",
+      "solution_anchor": "sol:01-real-numbers-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:01-real-numbers-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "01-real-numbers-error-diagnosis-signature",
+      "solution_anchor": "sol:01-real-numbers-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:real-numbers-concept",
-      "exercise_anchor": "exr:real-numbers-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:01-real-numbers-routine",
+      "exercise_anchor": "exr:01-real-numbers-routine",
+      "solution": "For real numbers, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:real-numbers-synthesis",
-      "exercise_anchor": "exr:real-numbers-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:01-real-numbers-conceptual",
+      "exercise_anchor": "exr:01-real-numbers-conceptual",
+      "solution": "For real numbers, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:01-real-numbers-derivation",
+      "exercise_anchor": "exr:01-real-numbers-derivation",
+      "solution": "For real numbers, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:01-real-numbers-synthesis",
+      "exercise_anchor": "exr:01-real-numbers-synthesis",
+      "solution": "For real numbers, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:01-real-numbers-error-diagnosis",
+      "exercise_anchor": "exr:01-real-numbers-error-diagnosis",
+      "solution": "For real numbers, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:partial-differential-equations-fourier-methods",
-      "term": "Fourier Methods"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:partial-differential-equations-fourier-methods-test",
-      "term": "Fourier Methods Test"
+      "deps": [
+        "def:partial-differential-equations-fourier-methods"
+      ]
     }
   ],
   "exports": [

@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:partial-differential-equations-green-functions",
-      "term": "Green Functions"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:partial-differential-equations-green-functions-test",
-      "term": "Green Functions Test"
+      "deps": [
+        "def:partial-differential-equations-green-functions"
+      ]
     }
   ],
   "exports": [

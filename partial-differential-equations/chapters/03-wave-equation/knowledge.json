@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:partial-differential-equations-wave-equation",
-      "term": "Wave Equation"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:partial-differential-equations-wave-equation-test",
-      "term": "Wave Equation Test"
+      "deps": [
+        "def:partial-differential-equations-wave-equation"
+      ]
     }
   ],
   "exports": [

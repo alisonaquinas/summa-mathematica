@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:number-theory-cryptographic-number-theory",
-      "term": "Cryptographic Number Theory"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:number-theory-cryptographic-number-theory-test",
-      "term": "Cryptographic Number Theory Test"
+      "deps": [
+        "def:number-theory-cryptographic-number-theory"
+      ]
     }
   ],
   "exports": [

@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:measure-motivation-concept",
+      "type": "routine",
+      "anchor": "exr:10-measure-motivation-routine",
       "difficulty": "routine",
-      "originality_signature": "measure-motivation-concept-original",
-      "solution_anchor": "sol:measure-motivation-concept"
+      "originality_signature": "10-measure-motivation-routine-signature",
+      "solution_anchor": "sol:10-measure-motivation-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:10-measure-motivation-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "10-measure-motivation-conceptual-signature",
+      "solution_anchor": "sol:10-measure-motivation-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:10-measure-motivation-derivation",
+      "difficulty": "medium",
+      "originality_signature": "10-measure-motivation-derivation-signature",
+      "solution_anchor": "sol:10-measure-motivation-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:measure-motivation-synthesis",
+      "anchor": "exr:10-measure-motivation-synthesis",
       "difficulty": "medium",
-      "originality_signature": "measure-motivation-synthesis-original",
-      "solution_anchor": "sol:measure-motivation-synthesis"
+      "originality_signature": "10-measure-motivation-synthesis-signature",
+      "solution_anchor": "sol:10-measure-motivation-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:10-measure-motivation-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "10-measure-motivation-error-diagnosis-signature",
+      "solution_anchor": "sol:10-measure-motivation-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:measure-motivation-concept",
-      "exercise_anchor": "exr:measure-motivation-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:10-measure-motivation-routine",
+      "exercise_anchor": "exr:10-measure-motivation-routine",
+      "solution": "For measure motivation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:measure-motivation-synthesis",
-      "exercise_anchor": "exr:measure-motivation-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:10-measure-motivation-conceptual",
+      "exercise_anchor": "exr:10-measure-motivation-conceptual",
+      "solution": "For measure motivation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:10-measure-motivation-derivation",
+      "exercise_anchor": "exr:10-measure-motivation-derivation",
+      "solution": "For measure motivation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:10-measure-motivation-synthesis",
+      "exercise_anchor": "exr:10-measure-motivation-synthesis",
+      "solution": "For measure motivation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:10-measure-motivation-error-diagnosis",
+      "exercise_anchor": "exr:10-measure-motivation-error-diagnosis",
+      "solution": "For measure motivation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

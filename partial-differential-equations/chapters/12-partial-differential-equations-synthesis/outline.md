@@ -1,13 +1,25 @@
-# Outline
+# Partial Differential Equations Synthesis
 
-## Anchors
+## Aim
 
-- `def:partial-differential-equations-partial-differential-equations-synthesis`
-- `thm:partial-differential-equations-partial-differential-equations-synthesis-test`
+Replace the generic scaffold with a topic-specific chapter on partial differential equations synthesis.
 
-## Sections
+## Sequence
 
-1. Question and objections.
-2. Definition.
-3. Test theorem.
-4. Replies and exercises.
+- Method selection across first-order
+- heat
+- wave
+- Laplace
+- weak
+- Sobolev
+- Green
+- distribution
+- worked routine example
+- diagnostic example
+- practice with verification
+
+## Transfer Checks
+
+- The learner can name the object and hypotheses.
+- The learner can perform a representative construction.
+- The learner can reject a near-miss by citing the failed condition.

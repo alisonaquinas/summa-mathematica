@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:number-theory-congruences",
-      "term": "Congruences"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:number-theory-congruences-test",
-      "term": "Congruences Test"
+      "deps": [
+        "def:number-theory-congruences"
+      ]
     }
   ],
   "exports": [

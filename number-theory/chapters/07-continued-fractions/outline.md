@@ -1,13 +1,24 @@
-# Outline
+# Continued Fractions
 
-## Anchors
+## Aim
 
-- `def:number-theory-continued-fractions`
-- `thm:number-theory-continued-fractions-test`
+Replace the generic scaffold with a topic-specific chapter on continued fractions.
 
-## Sections
+## Sequence
 
-1. Question and objections.
-2. Definition.
-3. Test theorem.
-4. Replies and exercises.
+- Finite
+- infinite continued fractions
+- convergents
+- Euclidean algorithm connection
+- best approximations
+- periodic continued fractions
+- Pell equation applications
+- worked routine example
+- diagnostic example
+- practice with verification
+
+## Transfer Checks
+
+- The learner can name the object and hypotheses.
+- The learner can perform a representative construction.
+- The learner can reject a near-miss by citing the failed condition.

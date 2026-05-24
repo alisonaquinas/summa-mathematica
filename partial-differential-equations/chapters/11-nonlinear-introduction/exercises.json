@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:nonlinear-introduction-concept",
+      "type": "routine",
+      "anchor": "exr:11-nonlinear-introduction-routine",
       "difficulty": "routine",
-      "originality_signature": "nonlinear-introduction-concept-original",
-      "solution_anchor": "sol:nonlinear-introduction-concept"
+      "originality_signature": "11-nonlinear-introduction-routine-signature",
+      "solution_anchor": "sol:11-nonlinear-introduction-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:11-nonlinear-introduction-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "11-nonlinear-introduction-conceptual-signature",
+      "solution_anchor": "sol:11-nonlinear-introduction-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:11-nonlinear-introduction-derivation",
+      "difficulty": "medium",
+      "originality_signature": "11-nonlinear-introduction-derivation-signature",
+      "solution_anchor": "sol:11-nonlinear-introduction-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:nonlinear-introduction-synthesis",
+      "anchor": "exr:11-nonlinear-introduction-synthesis",
       "difficulty": "medium",
-      "originality_signature": "nonlinear-introduction-synthesis-original",
-      "solution_anchor": "sol:nonlinear-introduction-synthesis"
+      "originality_signature": "11-nonlinear-introduction-synthesis-signature",
+      "solution_anchor": "sol:11-nonlinear-introduction-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:11-nonlinear-introduction-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "11-nonlinear-introduction-error-diagnosis-signature",
+      "solution_anchor": "sol:11-nonlinear-introduction-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:nonlinear-introduction-concept",
-      "exercise_anchor": "exr:nonlinear-introduction-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:11-nonlinear-introduction-routine",
+      "exercise_anchor": "exr:11-nonlinear-introduction-routine",
+      "solution": "For nonlinear introduction, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:nonlinear-introduction-synthesis",
-      "exercise_anchor": "exr:nonlinear-introduction-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:11-nonlinear-introduction-conceptual",
+      "exercise_anchor": "exr:11-nonlinear-introduction-conceptual",
+      "solution": "For nonlinear introduction, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:11-nonlinear-introduction-derivation",
+      "exercise_anchor": "exr:11-nonlinear-introduction-derivation",
+      "solution": "For nonlinear introduction, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:11-nonlinear-introduction-synthesis",
+      "exercise_anchor": "exr:11-nonlinear-introduction-synthesis",
+      "solution": "For nonlinear introduction, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:11-nonlinear-introduction-error-diagnosis",
+      "exercise_anchor": "exr:11-nonlinear-introduction-error-diagnosis",
+      "solution": "For nonlinear introduction, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

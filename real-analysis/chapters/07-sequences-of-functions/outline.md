@@ -1,13 +1,22 @@
-# Outline
+# Sequences Of Functions
 
-## Anchors
+## Aim
 
-- `def:real-analysis-sequences-of-functions`
-- `thm:real-analysis-sequences-of-functions-test`
+Replace the generic scaffold with a topic-specific chapter on sequences of functions.
 
-## Sections
+## Sequence
 
-1. Question and objections.
-2. Definition.
-3. Test theorem.
-4. Replies and exercises.
+- Pointwise convergence
+- uniform convergence
+- Cauchy uniform criterion
+- convergence examples
+- failure modes
+- worked routine example
+- diagnostic example
+- practice with verification
+
+## Transfer Checks
+
+- The learner can name the object and hypotheses.
+- The learner can perform a representative construction.
+- The learner can reject a near-miss by citing the failed condition.

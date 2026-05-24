@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:wave-equation-concept",
+      "type": "routine",
+      "anchor": "exr:03-wave-equation-routine",
       "difficulty": "routine",
-      "originality_signature": "wave-equation-concept-original",
-      "solution_anchor": "sol:wave-equation-concept"
+      "originality_signature": "03-wave-equation-routine-signature",
+      "solution_anchor": "sol:03-wave-equation-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:03-wave-equation-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "03-wave-equation-conceptual-signature",
+      "solution_anchor": "sol:03-wave-equation-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:03-wave-equation-derivation",
+      "difficulty": "medium",
+      "originality_signature": "03-wave-equation-derivation-signature",
+      "solution_anchor": "sol:03-wave-equation-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:wave-equation-synthesis",
+      "anchor": "exr:03-wave-equation-synthesis",
       "difficulty": "medium",
-      "originality_signature": "wave-equation-synthesis-original",
-      "solution_anchor": "sol:wave-equation-synthesis"
+      "originality_signature": "03-wave-equation-synthesis-signature",
+      "solution_anchor": "sol:03-wave-equation-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:03-wave-equation-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "03-wave-equation-error-diagnosis-signature",
+      "solution_anchor": "sol:03-wave-equation-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:wave-equation-concept",
-      "exercise_anchor": "exr:wave-equation-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:03-wave-equation-routine",
+      "exercise_anchor": "exr:03-wave-equation-routine",
+      "solution": "For wave equation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:wave-equation-synthesis",
-      "exercise_anchor": "exr:wave-equation-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:03-wave-equation-conceptual",
+      "exercise_anchor": "exr:03-wave-equation-conceptual",
+      "solution": "For wave equation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:03-wave-equation-derivation",
+      "exercise_anchor": "exr:03-wave-equation-derivation",
+      "solution": "For wave equation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:03-wave-equation-synthesis",
+      "exercise_anchor": "exr:03-wave-equation-synthesis",
+      "solution": "For wave equation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:03-wave-equation-error-diagnosis",
+      "exercise_anchor": "exr:03-wave-equation-error-diagnosis",
+      "solution": "For wave equation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

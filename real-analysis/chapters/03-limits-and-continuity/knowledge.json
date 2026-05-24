@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:real-analysis-limits-and-continuity",
-      "term": "Limits And Continuity"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:real-analysis-limits-and-continuity-test",
-      "term": "Limits And Continuity Test"
+      "deps": [
+        "def:real-analysis-limits-and-continuity"
+      ]
     }
   ],
   "exports": [

@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:number-theory-quadratic-reciprocity",
-      "term": "Quadratic Reciprocity"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:number-theory-quadratic-reciprocity-test",
-      "term": "Quadratic Reciprocity Test"
+      "deps": [
+        "def:number-theory-quadratic-reciprocity"
+      ]
     }
   ],
   "exports": [

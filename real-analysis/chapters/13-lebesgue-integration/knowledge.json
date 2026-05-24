@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:real-analysis-lebesgue-integration",
-      "term": "Lebesgue Integration"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:real-analysis-lebesgue-integration-test",
-      "term": "Lebesgue Integration Test"
+      "deps": [
+        "def:real-analysis-lebesgue-integration"
+      ]
     }
   ],
   "exports": [

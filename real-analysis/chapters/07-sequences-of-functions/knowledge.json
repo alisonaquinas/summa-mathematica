@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:real-analysis-sequences-of-functions",
-      "term": "Sequences Of Functions"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:real-analysis-sequences-of-functions-test",
-      "term": "Sequences Of Functions Test"
+      "deps": [
+        "def:real-analysis-sequences-of-functions"
+      ]
     }
   ],
   "exports": [

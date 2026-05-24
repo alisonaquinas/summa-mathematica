@@ -1,13 +1,25 @@
-# Outline
+# Algebraic Number Theory
 
-## Anchors
+## Aim
 
-- `def:number-theory-algebraic-number-theory`
-- `thm:number-theory-algebraic-number-theory-test`
+Replace the generic scaffold with a topic-specific chapter on algebraic number theory.
 
-## Sections
+## Sequence
 
-1. Question and objections.
-2. Definition.
-3. Test theorem.
-4. Replies and exercises.
+- Algebraic numbers
+- number fields
+- rings of integers
+- norms/traces
+- ideals
+- unique factorization failure
+- ideal factorization
+- class group motivation
+- worked routine example
+- diagnostic example
+- practice with verification
+
+## Transfer Checks
+
+- The learner can name the object and hypotheses.
+- The learner can perform a representative construction.
+- The learner can reject a near-miss by citing the failed condition.

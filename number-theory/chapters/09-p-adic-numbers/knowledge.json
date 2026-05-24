@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:number-theory-p-adic-numbers",
-      "term": "P Adic Numbers"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:number-theory-p-adic-numbers-test",
-      "term": "P Adic Numbers Test"
+      "deps": [
+        "def:number-theory-p-adic-numbers"
+      ]
     }
   ],
   "exports": [

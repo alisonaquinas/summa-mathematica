@@ -1,13 +1,24 @@
-# Outline
+# Elliptic Curves
 
-## Anchors
+## Aim
 
-- `def:number-theory-elliptic-curves`
-- `thm:number-theory-elliptic-curves-test`
+Replace the generic scaffold with a topic-specific chapter on elliptic curves.
 
-## Sections
+## Sequence
 
-1. Question and objections.
-2. Definition.
-3. Test theorem.
-4. Replies and exercises.
+- Weierstrass equations
+- nonsingularity/discriminant
+- point at infinity
+- chord-tangent group law
+- finite-field curves
+- point counting
+- torsion/rank orientation
+- worked routine example
+- diagnostic example
+- practice with verification
+
+## Transfer Checks
+
+- The learner can name the object and hypotheses.
+- The learner can perform a representative construction.
+- The learner can reject a near-miss by citing the failed condition.

@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:laplace-equation-concept",
+      "type": "routine",
+      "anchor": "exr:04-laplace-equation-routine",
       "difficulty": "routine",
-      "originality_signature": "laplace-equation-concept-original",
-      "solution_anchor": "sol:laplace-equation-concept"
+      "originality_signature": "04-laplace-equation-routine-signature",
+      "solution_anchor": "sol:04-laplace-equation-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:04-laplace-equation-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "04-laplace-equation-conceptual-signature",
+      "solution_anchor": "sol:04-laplace-equation-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:04-laplace-equation-derivation",
+      "difficulty": "medium",
+      "originality_signature": "04-laplace-equation-derivation-signature",
+      "solution_anchor": "sol:04-laplace-equation-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:laplace-equation-synthesis",
+      "anchor": "exr:04-laplace-equation-synthesis",
       "difficulty": "medium",
-      "originality_signature": "laplace-equation-synthesis-original",
-      "solution_anchor": "sol:laplace-equation-synthesis"
+      "originality_signature": "04-laplace-equation-synthesis-signature",
+      "solution_anchor": "sol:04-laplace-equation-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:04-laplace-equation-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "04-laplace-equation-error-diagnosis-signature",
+      "solution_anchor": "sol:04-laplace-equation-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:laplace-equation-concept",
-      "exercise_anchor": "exr:laplace-equation-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:04-laplace-equation-routine",
+      "exercise_anchor": "exr:04-laplace-equation-routine",
+      "solution": "For laplace equation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:laplace-equation-synthesis",
-      "exercise_anchor": "exr:laplace-equation-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:04-laplace-equation-conceptual",
+      "exercise_anchor": "exr:04-laplace-equation-conceptual",
+      "solution": "For laplace equation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:04-laplace-equation-derivation",
+      "exercise_anchor": "exr:04-laplace-equation-derivation",
+      "solution": "For laplace equation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:04-laplace-equation-synthesis",
+      "exercise_anchor": "exr:04-laplace-equation-synthesis",
+      "solution": "For laplace equation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:04-laplace-equation-error-diagnosis",
+      "exercise_anchor": "exr:04-laplace-equation-error-diagnosis",
+      "solution": "For laplace equation, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

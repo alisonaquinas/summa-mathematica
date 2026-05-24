@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:number-theory-modular-arithmetic-algorithms",
-      "term": "Modular Arithmetic Algorithms"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:number-theory-modular-arithmetic-algorithms-test",
-      "term": "Modular Arithmetic Algorithms Test"
+      "deps": [
+        "def:number-theory-modular-arithmetic-algorithms"
+      ]
     }
   ],
   "exports": [

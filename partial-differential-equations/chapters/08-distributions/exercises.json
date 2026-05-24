@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:distributions-concept",
+      "type": "routine",
+      "anchor": "exr:08-distributions-routine",
       "difficulty": "routine",
-      "originality_signature": "distributions-concept-original",
-      "solution_anchor": "sol:distributions-concept"
+      "originality_signature": "08-distributions-routine-signature",
+      "solution_anchor": "sol:08-distributions-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:08-distributions-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "08-distributions-conceptual-signature",
+      "solution_anchor": "sol:08-distributions-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:08-distributions-derivation",
+      "difficulty": "medium",
+      "originality_signature": "08-distributions-derivation-signature",
+      "solution_anchor": "sol:08-distributions-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:distributions-synthesis",
+      "anchor": "exr:08-distributions-synthesis",
       "difficulty": "medium",
-      "originality_signature": "distributions-synthesis-original",
-      "solution_anchor": "sol:distributions-synthesis"
+      "originality_signature": "08-distributions-synthesis-signature",
+      "solution_anchor": "sol:08-distributions-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:08-distributions-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "08-distributions-error-diagnosis-signature",
+      "solution_anchor": "sol:08-distributions-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:distributions-concept",
-      "exercise_anchor": "exr:distributions-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:08-distributions-routine",
+      "exercise_anchor": "exr:08-distributions-routine",
+      "solution": "For distributions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:distributions-synthesis",
-      "exercise_anchor": "exr:distributions-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:08-distributions-conceptual",
+      "exercise_anchor": "exr:08-distributions-conceptual",
+      "solution": "For distributions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:08-distributions-derivation",
+      "exercise_anchor": "exr:08-distributions-derivation",
+      "solution": "For distributions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:08-distributions-synthesis",
+      "exercise_anchor": "exr:08-distributions-synthesis",
+      "solution": "For distributions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:08-distributions-error-diagnosis",
+      "exercise_anchor": "exr:08-distributions-error-diagnosis",
+      "solution": "For distributions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

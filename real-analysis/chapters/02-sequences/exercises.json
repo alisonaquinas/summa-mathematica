@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:sequences-concept",
+      "type": "routine",
+      "anchor": "exr:02-sequences-routine",
       "difficulty": "routine",
-      "originality_signature": "sequences-concept-original",
-      "solution_anchor": "sol:sequences-concept"
+      "originality_signature": "02-sequences-routine-signature",
+      "solution_anchor": "sol:02-sequences-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:02-sequences-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "02-sequences-conceptual-signature",
+      "solution_anchor": "sol:02-sequences-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:02-sequences-derivation",
+      "difficulty": "medium",
+      "originality_signature": "02-sequences-derivation-signature",
+      "solution_anchor": "sol:02-sequences-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:sequences-synthesis",
+      "anchor": "exr:02-sequences-synthesis",
       "difficulty": "medium",
-      "originality_signature": "sequences-synthesis-original",
-      "solution_anchor": "sol:sequences-synthesis"
+      "originality_signature": "02-sequences-synthesis-signature",
+      "solution_anchor": "sol:02-sequences-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:02-sequences-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "02-sequences-error-diagnosis-signature",
+      "solution_anchor": "sol:02-sequences-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:sequences-concept",
-      "exercise_anchor": "exr:sequences-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:02-sequences-routine",
+      "exercise_anchor": "exr:02-sequences-routine",
+      "solution": "For sequences, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:sequences-synthesis",
-      "exercise_anchor": "exr:sequences-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:02-sequences-conceptual",
+      "exercise_anchor": "exr:02-sequences-conceptual",
+      "solution": "For sequences, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:02-sequences-derivation",
+      "exercise_anchor": "exr:02-sequences-derivation",
+      "solution": "For sequences, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:02-sequences-synthesis",
+      "exercise_anchor": "exr:02-sequences-synthesis",
+      "solution": "For sequences, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:02-sequences-error-diagnosis",
+      "exercise_anchor": "exr:02-sequences-error-diagnosis",
+      "solution": "For sequences, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

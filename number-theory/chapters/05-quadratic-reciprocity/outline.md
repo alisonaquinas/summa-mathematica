@@ -1,13 +1,24 @@
-# Outline
+# Quadratic Reciprocity
 
-## Anchors
+## Aim
 
-- `def:number-theory-quadratic-reciprocity`
-- `thm:number-theory-quadratic-reciprocity-test`
+Replace the generic scaffold with a topic-specific chapter on quadratic reciprocity.
 
-## Sections
+## Sequence
 
-1. Question and objections.
-2. Definition.
-3. Test theorem.
-4. Replies and exercises.
+- Quadratic residues
+- Legendre symbol
+- Euler criterion
+- Gauss lemma or equivalent route
+- quadratic reciprocity
+- supplement laws
+- Jacobi symbol
+- worked routine example
+- diagnostic example
+- practice with verification
+
+## Transfer Checks
+
+- The learner can name the object and hypotheses.
+- The learner can perform a representative construction.
+- The learner can reject a near-miss by citing the failed condition.

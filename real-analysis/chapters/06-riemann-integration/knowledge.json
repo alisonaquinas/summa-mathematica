@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:real-analysis-riemann-integration",
-      "term": "Riemann Integration"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:real-analysis-riemann-integration-test",
-      "term": "Riemann Integration Test"
+      "deps": [
+        "def:real-analysis-riemann-integration"
+      ]
     }
   ],
   "exports": [

@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:real-analysis-measurable-functions",
-      "term": "Measurable Functions"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:real-analysis-measurable-functions-test",
-      "term": "Measurable Functions Test"
+      "deps": [
+        "def:real-analysis-measurable-functions"
+      ]
     }
   ],
   "exports": [

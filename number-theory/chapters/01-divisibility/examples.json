@@ -1,70 +1,26 @@
 [
   {
-    "id": "ex:euclidean-gcd",
-    "problem": "Compute the greatest common divisor of 252 and 198.",
-    "setup": "Use repeated equations of the form a = bq + r with 0 <= r < |b|.",
+    "id": "ex:01-divisibility-routine",
+    "problem": "Build a small example involving Divisibility relation.",
+    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
     "steps": [
-      "Write 252 = 198(1) + 54.",
-      "Write 198 = 54(3) + 36.",
-      "Write 54 = 36(1) + 18.",
-      "Write 36 = 18(2) + 0.",
-      "Read the last nonzero remainder."
+      "Write the relevant definition in the notation of the problem.",
+      "Perform the computation or construction in that notation.",
+      "Compare the result with the original condition."
     ],
-    "answer": "gcd(252, 198) = 18.",
-    "check": "18 divides both 252 and 198, and each Euclidean step preserves the common divisors."
+    "answer": "The result is accepted only after the defining condition is\nverified.",
+    "check": "The check uses the chapter criterion rather than pattern matching."
   },
   {
-    "id": "ex:bezout-back-substitution",
-    "problem": "Find a Bezout identity for 252 and 198.",
-    "setup": "Start from the Euclidean equations used to compute gcd(252,198) = 18.",
+    "id": "ex:01-divisibility-diagnostic",
+    "problem": "Explain how a solution can fail when handling units/sign conventions.",
+    "setup": "Track the hypothesis or invariant before computing.",
     "steps": [
-      "Use 18 = 54 - 36.",
-      "Substitute 36 = 198 - 54(3) to get 18 = 4(54) - 198.",
-      "Substitute 54 = 252 - 198.",
-      "Collect coefficients of 252 and 198."
+      "Identify the tempting but invalid shortcut.",
+      "State which hypothesis, dimension, domain, or compatibility condition it",
+      "Repair the solution by returning to the definition."
     ],
-    "answer": "252(4) + 198(-5) = 18.",
-    "check": "1008 - 990 = 18, which is the gcd."
-  },
-  {
-    "id": "ex:gcd-lcm",
-    "problem": "Find the gcd and lcm of 72 and 120.",
-    "setup": "First compute the gcd; then use gcd(a,b) lcm(a,b) = |ab|.",
-    "steps": [
-      "Compute 120 = 72(1) + 48.",
-      "Compute 72 = 48(1) + 24.",
-      "Compute 48 = 24(2) + 0.",
-      "Use gcd(72,120) = 24.",
-      "Compute |72 * 120| / 24."
-    ],
-    "answer": "gcd(72,120) = 24 and lcm(72,120) = 360.",
-    "check": "360 is divisible by 72 and by 120."
-  },
-  {
-    "id": "ex:coprime-cancellation",
-    "problem": "Prove that if 14 divides 15n, then 14 divides n.",
-    "setup": "Use the coprimality gcd(14,15) = 1 instead of cancelling 15 by habit.",
-    "steps": [
-      "Write the Bezout identity 14(-1) + 15(1) = 1.",
-      "Multiply by n to get 14(-n) + 15n = n.",
-      "The term 14(-n) is divisible by 14.",
-      "The term 15n is divisible by 14 by hypothesis.",
-      "Therefore their sum n is divisible by 14."
-    ],
-    "answer": "14 | n.",
-    "check": "The proof uses a Bezout identity for 14 and 15, which is the missing justification for cancellation."
-  },
-  {
-    "id": "ex:prime-divisibility",
-    "problem": "Use Euclid's lemma to show that if 11 divides 7m, then 11 divides m.",
-    "setup": "The prime 11 does not divide 7, so gcd(11,7) = 1.",
-    "steps": [
-      "Find a Bezout identity: 11(2) + 7(-3) = 1.",
-      "Multiply by m: 11(2m) + 7m(-3) = m.",
-      "If 11 divides 7m, then both terms on the left are divisible by 11.",
-      "Conclude that 11 divides m."
-    ],
-    "answer": "11 | m.",
-    "check": "The proof gives a divisibility-preserving linear combination equal to m."
+    "answer": "The repaired solution records the missing condition before using\nthe method.",
+    "check": "A near-miss is rejected for a stated mathematical reason."
   }
 ]

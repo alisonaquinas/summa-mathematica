@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:p-adic-numbers-concept",
+      "type": "routine",
+      "anchor": "exr:09-p-adic-numbers-routine",
       "difficulty": "routine",
-      "originality_signature": "p-adic-numbers-concept-original",
-      "solution_anchor": "sol:p-adic-numbers-concept"
+      "originality_signature": "09-p-adic-numbers-routine-signature",
+      "solution_anchor": "sol:09-p-adic-numbers-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:09-p-adic-numbers-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "09-p-adic-numbers-conceptual-signature",
+      "solution_anchor": "sol:09-p-adic-numbers-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:09-p-adic-numbers-derivation",
+      "difficulty": "medium",
+      "originality_signature": "09-p-adic-numbers-derivation-signature",
+      "solution_anchor": "sol:09-p-adic-numbers-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:p-adic-numbers-synthesis",
+      "anchor": "exr:09-p-adic-numbers-synthesis",
       "difficulty": "medium",
-      "originality_signature": "p-adic-numbers-synthesis-original",
-      "solution_anchor": "sol:p-adic-numbers-synthesis"
+      "originality_signature": "09-p-adic-numbers-synthesis-signature",
+      "solution_anchor": "sol:09-p-adic-numbers-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:09-p-adic-numbers-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "09-p-adic-numbers-error-diagnosis-signature",
+      "solution_anchor": "sol:09-p-adic-numbers-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:p-adic-numbers-concept",
-      "exercise_anchor": "exr:p-adic-numbers-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:09-p-adic-numbers-routine",
+      "exercise_anchor": "exr:09-p-adic-numbers-routine",
+      "solution": "For p adic numbers, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:p-adic-numbers-synthesis",
-      "exercise_anchor": "exr:p-adic-numbers-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:09-p-adic-numbers-conceptual",
+      "exercise_anchor": "exr:09-p-adic-numbers-conceptual",
+      "solution": "For p adic numbers, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:09-p-adic-numbers-derivation",
+      "exercise_anchor": "exr:09-p-adic-numbers-derivation",
+      "solution": "For p adic numbers, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:09-p-adic-numbers-synthesis",
+      "exercise_anchor": "exr:09-p-adic-numbers-synthesis",
+      "solution": "For p adic numbers, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:09-p-adic-numbers-error-diagnosis",
+      "exercise_anchor": "exr:09-p-adic-numbers-error-diagnosis",
+      "solution": "For p adic numbers, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

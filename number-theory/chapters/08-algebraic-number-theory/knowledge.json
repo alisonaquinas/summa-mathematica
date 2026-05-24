@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:number-theory-algebraic-number-theory",
-      "term": "Algebraic Number Theory"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:number-theory-algebraic-number-theory-test",
-      "term": "Algebraic Number Theory Test"
+      "deps": [
+        "def:number-theory-algebraic-number-theory"
+      ]
     }
   ],
   "exports": [

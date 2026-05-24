@@ -1,13 +1,25 @@
-# Outline
+# Number Theory Synthesis
 
-## Anchors
+## Aim
 
-- `def:number-theory-number-theory-synthesis`
-- `thm:number-theory-number-theory-synthesis-test`
+Replace the generic scaffold with a topic-specific chapter on number theory synthesis.
 
-## Sections
+## Sequence
 
-1. Question and objections.
-2. Definition.
-3. Test theorem.
-4. Replies and exercises.
+- Integration of elementary
+- algebraic
+- p-adic
+- elliptic-curve
+- algorithmic
+- cryptographic
+- analytic lanes
+- problem-routing heuristics
+- worked routine example
+- diagnostic example
+- practice with verification
+
+## Transfer Checks
+
+- The learner can name the object and hypotheses.
+- The learner can perform a representative construction.
+- The learner can reject a near-miss by citing the failed condition.

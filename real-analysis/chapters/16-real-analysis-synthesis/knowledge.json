@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:real-analysis-real-analysis-synthesis",
-      "term": "Real Analysis Synthesis"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:real-analysis-real-analysis-synthesis-test",
-      "term": "Real Analysis Synthesis Test"
+      "deps": [
+        "def:real-analysis-real-analysis-synthesis"
+      ]
     }
   ],
   "exports": [

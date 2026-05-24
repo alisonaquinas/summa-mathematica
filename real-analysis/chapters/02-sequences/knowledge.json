@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:real-analysis-sequences",
-      "term": "Sequences"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:real-analysis-sequences-test",
-      "term": "Sequences Test"
+      "deps": [
+        "def:real-analysis-sequences"
+      ]
     }
   ],
   "exports": [

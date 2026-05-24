@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:number-theory-multiplicative-functions",
-      "term": "Multiplicative Functions"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:number-theory-multiplicative-functions-test",
-      "term": "Multiplicative Functions Test"
+      "deps": [
+        "def:number-theory-multiplicative-functions"
+      ]
     }
   ],
   "exports": [

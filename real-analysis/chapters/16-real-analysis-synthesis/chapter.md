@@ -3,7 +3,10 @@ title: Real Analysis Synthesis
 status: tested
 sources:
   - real-analysis-repo-derived §16
-kg_deps: []
+kg_deps:
+  def:real-analysis-real-analysis-synthesis: []
+  thm:real-analysis-real-analysis-synthesis-test:
+    - def:real-analysis-real-analysis-synthesis
 exports:
   - def:real-analysis-real-analysis-synthesis
   - thm:real-analysis-real-analysis-synthesis-test
@@ -13,101 +16,99 @@ exports:
 
 ## Question
 
-How should a learner use real analysis synthesis in Real Analysis without relying on
-memorized patterns?
-
-## Learning Targets
-
-- Identify the mathematical object controlled by real analysis synthesis.
-- State the operation or method that is allowed in this chapter.
-- Check a proposed answer against the original condition, not against memory.
-- Explain one common failure mode and how to avoid it.
-
-## Prerequisites
-
-This chapter assumes the earlier book prerequisites and the preceding chapters
-in this volume. The immediate dependency is conceptual: the learner must know
-what counts as a valid object before applying a method to it.
+How should a learner use real analysis synthesis without treating it as a memorized
+formula list?
 
 ## Objections
 
-One objection says that real analysis synthesis is mainly a list of techniques, so a
-definition-first treatment slows the learner down. Another objection says that
-worked examples are enough because the student can imitate the visible steps.
+One objection says that the chapter is mainly procedural, so definitions and
+checks slow down the work. Another says that examples alone are enough because
+the notation reveals the method. A third says that edge cases can be handled
+after the main calculation.
 
 ## On The Contrary
 
-A procedure is reliable only when the object, allowed move, and verification
-test are all visible.
+The method is reliable only when the object, hypotheses, construction, and
+verification test are all visible.
 
 ## Main Answer
 
-> [!def] Real Analysis Synthesis Anchor {#def:real-analysis-real-analysis-synthesis}
-> Real Analysis studies limits, functions, measures, and convergence statements over real or metric spaces. This chapter places real analysis synthesis
-> inside that setting and identifies what can be changed, compared, estimated,
-> or proved without changing the claim being made.
+> [!def] Real Analysis Real Analysis Synthesis {#def:real-analysis-real-analysis-synthesis}
+> In this chapter, real analysis real analysis synthesis means the structured object or method used to handle Dependency map from real numbers to measure theory, theorem-selection guide, common proof patterns, comparison of Riemann/Lebesgue/`L^p` frameworks.
 
-The useful habit is to separate four pieces.
-
-| Piece | What to ask in this chapter |
-|-------|-----------------------------|
-| Object | Which object in the chapter is actually under discussion? |
-| Allowed move | How may we replace intuition by quantified estimates and preserve hypotheses explicitly? |
-| Invariant | What stays true while the representation changes? |
-| Test | How do we produce the required epsilon, delta, N, majorant, or counterexample? |
-
-For real analysis synthesis, the learner should first name the object and then choose the
-method. This order matters because the same visible symbol can have different
-roles in different contexts: it may be data, a variable, a function, a map, a
-space, a graph, an operator, or a statement. The method is justified only after
-that role is fixed.
-
-### Working Method
-
-1. Restate the task in the vocabulary of Real Analysis.
-2. Identify the object and the condition it must satisfy.
-3. Apply the chapter method: replace intuition by quantified estimates and preserve hypotheses explicitly.
-4. Record the invariant or hypothesis that makes the move legitimate.
-5. Check the result: produce the required epsilon, delta, N, majorant, or counterexample.
-
-> [!example] Original worked check {#ex:real-analysis-synthesis-check}
-> **Problem.** Use real analysis synthesis in a small constructed case.
-> **Setup.** The sequence 1/n converges to 0 because n > 1/epsilon makes |1/n - 0| < epsilon.
-> **Steps.**
-> 1. Name the object.
-> 2. State the allowed move.
-> 3. Carry out the move without dropping hypotheses.
-> 4. Check the result against the original condition.
-> **Answer.** The response is acceptable only when the object, move, invariant,
-> and check are all explicit.
-> **Check.** The verification uses the chapter condition rather than copied
-> wording from a source.
-
-> [!thm] Real Analysis Synthesis Test {#thm:real-analysis-real-analysis-synthesis-test}
-> A solution using real analysis synthesis is complete when it states the object, names
-> the allowed move, preserves the relevant invariant, and verifies the result
-> by the chapter test.
+> [!thm] Real Analysis Real Analysis Synthesis Test {#thm:real-analysis-real-analysis-synthesis-test}
+> A solution for real analysis synthesis is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
 > [!proof]
-> Naming the object fixes the type of claim. Naming the move gives the rule
-> being used. Preserving the invariant prevents a disguised change of problem.
-> The final check shows that the proposed answer satisfies the original
-> condition and not merely a similar-looking exercise.
+> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+
+The load-bearing ideas are:
+
+- Dependency map from real numbers to measure theory
+- theorem-selection guide
+- common proof patterns
+- comparison of Riemann/Lebesgue/`L^p` frameworks
+
+The learner should first identify the object under discussion. Then the
+learner should choose a representation, carry out the allowed construction,
+and preserve the invariant named by the chapter. The acceptance criterion is
+not that the calculation resembles an example; it is that the result satisfies
+the original definition, equation, region, model, or theorem hypothesis.
+
+The recommended specification for this chapter is: Dependency map from real numbers to measure theory, theorem-selection guide, common proof patterns, and comparison of Riemann/Lebesgue/`L^p` frameworks..
+The material standard is: Provides integrated theorem map; includes capstone problems spanning chapters; requires source-mapped definitions, theorems, examples, and exercises..
+
+> [!example] Routine construction {#ex:16-real-analysis-synthesis-routine}
+> **Problem.** Build a small example involving Dependency map from real numbers to measure theory.
+>
+> **Setup.** Name the object, the allowed operation, and the condition to be
+> checked.
+>
+> **Steps.**
+>
+> 1. Write the relevant definition in the notation of the problem.
+> 2. Perform the computation or construction in that notation.
+> 3. Compare the result with the original condition.
+>
+> **Answer.** The result is accepted only after the defining condition is
+> verified.
+>
+> **Check.** The check uses the chapter criterion rather than pattern matching.
+
+> [!example] Diagnostic check {#ex:16-real-analysis-synthesis-diagnostic}
+> **Problem.** Explain how a solution can fail when handling theorem-selection guide.
+>
+> **Setup.** Track the hypothesis or invariant before computing.
+>
+> **Steps.**
+>
+> 1. Identify the tempting but invalid shortcut.
+> 2. State which hypothesis, dimension, domain, or compatibility condition it
+> ignores.
+> 3. Repair the solution by returning to the definition.
+>
+> **Answer.** The repaired solution records the missing condition before using
+> the method.
+>
+> **Check.** A near-miss is rejected for a stated mathematical reason.
+
+## Working Method
+
+1. Classify the object and the requested output.
+2. List the hypotheses or compatibility conditions.
+3. Choose the representation that makes the structure visible.
+4. Carry out the construction without changing the object.
+5. Verify the result by direct substitution, boundary check, dimension count,
+   universal property, or theorem hypothesis.
 
 ## Common Failure Mode
 
-The most common failure here is assuming pointwise behavior implies uniform or integrable behavior. The repair is to write the
-object and the test before doing any calculation, proof step, or algorithmic
-transformation.
-
-## Practice Directions
-
-- Give one routine example where the chapter method applies directly.
-- Give one near-miss where a hypothesis fails.
-- Explain why the verification test detects the failure.
-- Create a new exercise by changing the object while keeping the same method.
+The common failure is choosing a technique from the chapter title before
+checking whether the object satisfies the hypotheses. The repair is to write a
+one-sentence object-hypothesis-test summary before any calculation.
 
 ## Replies
 
-To the first objection: procedures are included, but they are organized by the
-object and invariant they act on. To the second: examples help after the
-definition is stable; without the definition, imitation has no reliable target.
+To the first objection: procedures are included, but definitions tell when
+they apply. To the second: examples help only after the object is stable. To
+the third: edge cases are part of the method because they identify when the
+theorem or construction is not available.

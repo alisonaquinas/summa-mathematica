@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:real-analysis-lp-spaces",
-      "term": "Lp Spaces"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:real-analysis-lp-spaces-test",
-      "term": "Lp Spaces Test"
+      "deps": [
+        "def:real-analysis-lp-spaces"
+      ]
     }
   ],
   "exports": [

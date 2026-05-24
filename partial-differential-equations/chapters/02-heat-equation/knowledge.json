@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:partial-differential-equations-heat-equation",
-      "term": "Heat Equation"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:partial-differential-equations-heat-equation-test",
-      "term": "Heat Equation Test"
+      "deps": [
+        "def:partial-differential-equations-heat-equation"
+      ]
     }
   ],
   "exports": [

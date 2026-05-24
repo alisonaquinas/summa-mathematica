@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:real-analysis-metric-spaces",
-      "term": "Metric Spaces"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:real-analysis-metric-spaces-test",
-      "term": "Metric Spaces Test"
+      "deps": [
+        "def:real-analysis-metric-spaces"
+      ]
     }
   ],
   "exports": [

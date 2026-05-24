@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:riemann-integration-concept",
+      "type": "routine",
+      "anchor": "exr:06-riemann-integration-routine",
       "difficulty": "routine",
-      "originality_signature": "riemann-integration-concept-original",
-      "solution_anchor": "sol:riemann-integration-concept"
+      "originality_signature": "06-riemann-integration-routine-signature",
+      "solution_anchor": "sol:06-riemann-integration-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:06-riemann-integration-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "06-riemann-integration-conceptual-signature",
+      "solution_anchor": "sol:06-riemann-integration-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:06-riemann-integration-derivation",
+      "difficulty": "medium",
+      "originality_signature": "06-riemann-integration-derivation-signature",
+      "solution_anchor": "sol:06-riemann-integration-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:riemann-integration-synthesis",
+      "anchor": "exr:06-riemann-integration-synthesis",
       "difficulty": "medium",
-      "originality_signature": "riemann-integration-synthesis-original",
-      "solution_anchor": "sol:riemann-integration-synthesis"
+      "originality_signature": "06-riemann-integration-synthesis-signature",
+      "solution_anchor": "sol:06-riemann-integration-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:06-riemann-integration-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "06-riemann-integration-error-diagnosis-signature",
+      "solution_anchor": "sol:06-riemann-integration-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:riemann-integration-concept",
-      "exercise_anchor": "exr:riemann-integration-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:06-riemann-integration-routine",
+      "exercise_anchor": "exr:06-riemann-integration-routine",
+      "solution": "For riemann integration, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:riemann-integration-synthesis",
-      "exercise_anchor": "exr:riemann-integration-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:06-riemann-integration-conceptual",
+      "exercise_anchor": "exr:06-riemann-integration-conceptual",
+      "solution": "For riemann integration, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:06-riemann-integration-derivation",
+      "exercise_anchor": "exr:06-riemann-integration-derivation",
+      "solution": "For riemann integration, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:06-riemann-integration-synthesis",
+      "exercise_anchor": "exr:06-riemann-integration-synthesis",
+      "solution": "For riemann integration, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:06-riemann-integration-error-diagnosis",
+      "exercise_anchor": "exr:06-riemann-integration-error-diagnosis",
+      "solution": "For riemann integration, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

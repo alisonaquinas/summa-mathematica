@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:number-theory-analytic-number-theory",
-      "term": "Analytic Number Theory"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:number-theory-analytic-number-theory-test",
-      "term": "Analytic Number Theory Test"
+      "deps": [
+        "def:number-theory-analytic-number-theory"
+      ]
     }
   ],
   "exports": [

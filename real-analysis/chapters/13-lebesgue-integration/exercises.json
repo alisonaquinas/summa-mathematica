@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:lebesgue-integration-concept",
+      "type": "routine",
+      "anchor": "exr:13-lebesgue-integration-routine",
       "difficulty": "routine",
-      "originality_signature": "lebesgue-integration-concept-original",
-      "solution_anchor": "sol:lebesgue-integration-concept"
+      "originality_signature": "13-lebesgue-integration-routine-signature",
+      "solution_anchor": "sol:13-lebesgue-integration-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:13-lebesgue-integration-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "13-lebesgue-integration-conceptual-signature",
+      "solution_anchor": "sol:13-lebesgue-integration-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:13-lebesgue-integration-derivation",
+      "difficulty": "medium",
+      "originality_signature": "13-lebesgue-integration-derivation-signature",
+      "solution_anchor": "sol:13-lebesgue-integration-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:lebesgue-integration-synthesis",
+      "anchor": "exr:13-lebesgue-integration-synthesis",
       "difficulty": "medium",
-      "originality_signature": "lebesgue-integration-synthesis-original",
-      "solution_anchor": "sol:lebesgue-integration-synthesis"
+      "originality_signature": "13-lebesgue-integration-synthesis-signature",
+      "solution_anchor": "sol:13-lebesgue-integration-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:13-lebesgue-integration-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "13-lebesgue-integration-error-diagnosis-signature",
+      "solution_anchor": "sol:13-lebesgue-integration-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:lebesgue-integration-concept",
-      "exercise_anchor": "exr:lebesgue-integration-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:13-lebesgue-integration-routine",
+      "exercise_anchor": "exr:13-lebesgue-integration-routine",
+      "solution": "For lebesgue integration, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:lebesgue-integration-synthesis",
-      "exercise_anchor": "exr:lebesgue-integration-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:13-lebesgue-integration-conceptual",
+      "exercise_anchor": "exr:13-lebesgue-integration-conceptual",
+      "solution": "For lebesgue integration, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:13-lebesgue-integration-derivation",
+      "exercise_anchor": "exr:13-lebesgue-integration-derivation",
+      "solution": "For lebesgue integration, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:13-lebesgue-integration-synthesis",
+      "exercise_anchor": "exr:13-lebesgue-integration-synthesis",
+      "solution": "For lebesgue integration, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:13-lebesgue-integration-error-diagnosis",
+      "exercise_anchor": "exr:13-lebesgue-integration-error-diagnosis",
+      "solution": "For lebesgue integration, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

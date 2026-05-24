@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:number-theory-continued-fractions",
-      "term": "Continued Fractions"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:number-theory-continued-fractions-test",
-      "term": "Continued Fractions Test"
+      "deps": [
+        "def:number-theory-continued-fractions"
+      ]
     }
   ],
   "exports": [

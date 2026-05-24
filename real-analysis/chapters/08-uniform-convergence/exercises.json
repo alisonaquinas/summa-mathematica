@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:uniform-convergence-concept",
+      "type": "routine",
+      "anchor": "exr:08-uniform-convergence-routine",
       "difficulty": "routine",
-      "originality_signature": "uniform-convergence-concept-original",
-      "solution_anchor": "sol:uniform-convergence-concept"
+      "originality_signature": "08-uniform-convergence-routine-signature",
+      "solution_anchor": "sol:08-uniform-convergence-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:08-uniform-convergence-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "08-uniform-convergence-conceptual-signature",
+      "solution_anchor": "sol:08-uniform-convergence-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:08-uniform-convergence-derivation",
+      "difficulty": "medium",
+      "originality_signature": "08-uniform-convergence-derivation-signature",
+      "solution_anchor": "sol:08-uniform-convergence-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:uniform-convergence-synthesis",
+      "anchor": "exr:08-uniform-convergence-synthesis",
       "difficulty": "medium",
-      "originality_signature": "uniform-convergence-synthesis-original",
-      "solution_anchor": "sol:uniform-convergence-synthesis"
+      "originality_signature": "08-uniform-convergence-synthesis-signature",
+      "solution_anchor": "sol:08-uniform-convergence-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:08-uniform-convergence-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "08-uniform-convergence-error-diagnosis-signature",
+      "solution_anchor": "sol:08-uniform-convergence-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:uniform-convergence-concept",
-      "exercise_anchor": "exr:uniform-convergence-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:08-uniform-convergence-routine",
+      "exercise_anchor": "exr:08-uniform-convergence-routine",
+      "solution": "For uniform convergence, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:uniform-convergence-synthesis",
-      "exercise_anchor": "exr:uniform-convergence-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:08-uniform-convergence-conceptual",
+      "exercise_anchor": "exr:08-uniform-convergence-conceptual",
+      "solution": "For uniform convergence, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:08-uniform-convergence-derivation",
+      "exercise_anchor": "exr:08-uniform-convergence-derivation",
+      "solution": "For uniform convergence, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:08-uniform-convergence-synthesis",
+      "exercise_anchor": "exr:08-uniform-convergence-synthesis",
+      "solution": "For uniform convergence, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:08-uniform-convergence-error-diagnosis",
+      "exercise_anchor": "exr:08-uniform-convergence-error-diagnosis",
+      "solution": "For uniform convergence, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

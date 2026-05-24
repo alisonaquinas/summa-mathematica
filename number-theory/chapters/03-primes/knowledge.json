@@ -3,65 +3,50 @@
   "definitions": [
     {
       "id": "def:number-theory-prime",
-      "deps": [
-        "def:number-theory-divisibility"
-      ]
+      "deps": []
     },
     {
       "id": "def:number-theory-composite",
-      "deps": [
-        "def:number-theory-prime"
-      ]
+      "deps": []
     },
     {
       "id": "def:number-theory-prime-factorization",
-      "deps": [
-        "def:number-theory-prime"
-      ]
+      "deps": []
     },
     {
       "id": "def:number-theory-prime-counting-function",
-      "deps": [
-        "def:number-theory-prime"
-      ]
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:number-theory-prime-divisor-exists",
       "deps": [
-        "def:number-theory-prime",
-        "def:number-theory-composite"
+        "def:number-theory-prime"
       ]
     },
     {
       "id": "thm:number-theory-infinitely-many-primes",
       "deps": [
-        "thm:number-theory-prime-divisor-exists",
-        "def:number-theory-divisibility"
+        "def:number-theory-prime"
       ]
     },
     {
       "id": "thm:number-theory-fundamental-theorem-arithmetic",
       "deps": [
-        "thm:number-theory-prime-divisor-exists",
-        "thm:number-theory-euclid-lemma"
+        "def:number-theory-prime"
       ]
     },
     {
       "id": "thm:number-theory-gcd-lcm-prime-exponents",
       "deps": [
-        "thm:number-theory-fundamental-theorem-arithmetic",
-        "def:number-theory-gcd",
-        "def:number-theory-lcm"
+        "def:number-theory-prime"
       ]
     },
     {
       "id": "thm:number-theory-primes-test",
       "deps": [
-        "def:number-theory-prime",
-        "thm:number-theory-infinitely-many-primes",
-        "thm:number-theory-fundamental-theorem-arithmetic"
+        "def:number-theory-prime"
       ]
     }
   ],

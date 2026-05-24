@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:real-analysis-lebesgue-measure",
-      "term": "Lebesgue Measure"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:real-analysis-lebesgue-measure-test",
-      "term": "Lebesgue Measure Test"
+      "deps": [
+        "def:real-analysis-lebesgue-measure"
+      ]
     }
   ],
   "exports": [

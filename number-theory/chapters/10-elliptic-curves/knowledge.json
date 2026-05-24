@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:number-theory-elliptic-curves",
-      "term": "Elliptic Curves"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:number-theory-elliptic-curves-test",
-      "term": "Elliptic Curves Test"
+      "deps": [
+        "def:number-theory-elliptic-curves"
+      ]
     }
   ],
   "exports": [

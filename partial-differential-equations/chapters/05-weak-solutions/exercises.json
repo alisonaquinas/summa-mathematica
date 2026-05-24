@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:weak-solutions-concept",
+      "type": "routine",
+      "anchor": "exr:05-weak-solutions-routine",
       "difficulty": "routine",
-      "originality_signature": "weak-solutions-concept-original",
-      "solution_anchor": "sol:weak-solutions-concept"
+      "originality_signature": "05-weak-solutions-routine-signature",
+      "solution_anchor": "sol:05-weak-solutions-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:05-weak-solutions-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "05-weak-solutions-conceptual-signature",
+      "solution_anchor": "sol:05-weak-solutions-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:05-weak-solutions-derivation",
+      "difficulty": "medium",
+      "originality_signature": "05-weak-solutions-derivation-signature",
+      "solution_anchor": "sol:05-weak-solutions-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:weak-solutions-synthesis",
+      "anchor": "exr:05-weak-solutions-synthesis",
       "difficulty": "medium",
-      "originality_signature": "weak-solutions-synthesis-original",
-      "solution_anchor": "sol:weak-solutions-synthesis"
+      "originality_signature": "05-weak-solutions-synthesis-signature",
+      "solution_anchor": "sol:05-weak-solutions-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:05-weak-solutions-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "05-weak-solutions-error-diagnosis-signature",
+      "solution_anchor": "sol:05-weak-solutions-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:weak-solutions-concept",
-      "exercise_anchor": "exr:weak-solutions-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:05-weak-solutions-routine",
+      "exercise_anchor": "exr:05-weak-solutions-routine",
+      "solution": "For weak solutions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:weak-solutions-synthesis",
-      "exercise_anchor": "exr:weak-solutions-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:05-weak-solutions-conceptual",
+      "exercise_anchor": "exr:05-weak-solutions-conceptual",
+      "solution": "For weak solutions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:05-weak-solutions-derivation",
+      "exercise_anchor": "exr:05-weak-solutions-derivation",
+      "solution": "For weak solutions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:05-weak-solutions-synthesis",
+      "exercise_anchor": "exr:05-weak-solutions-synthesis",
+      "solution": "For weak solutions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:05-weak-solutions-error-diagnosis",
+      "exercise_anchor": "exr:05-weak-solutions-error-diagnosis",
+      "solution": "For weak solutions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

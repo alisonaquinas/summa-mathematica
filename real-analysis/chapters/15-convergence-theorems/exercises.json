@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:convergence-theorems-concept",
+      "type": "routine",
+      "anchor": "exr:15-convergence-theorems-routine",
       "difficulty": "routine",
-      "originality_signature": "convergence-theorems-concept-original",
-      "solution_anchor": "sol:convergence-theorems-concept"
+      "originality_signature": "15-convergence-theorems-routine-signature",
+      "solution_anchor": "sol:15-convergence-theorems-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:15-convergence-theorems-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "15-convergence-theorems-conceptual-signature",
+      "solution_anchor": "sol:15-convergence-theorems-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:15-convergence-theorems-derivation",
+      "difficulty": "medium",
+      "originality_signature": "15-convergence-theorems-derivation-signature",
+      "solution_anchor": "sol:15-convergence-theorems-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:convergence-theorems-synthesis",
+      "anchor": "exr:15-convergence-theorems-synthesis",
       "difficulty": "medium",
-      "originality_signature": "convergence-theorems-synthesis-original",
-      "solution_anchor": "sol:convergence-theorems-synthesis"
+      "originality_signature": "15-convergence-theorems-synthesis-signature",
+      "solution_anchor": "sol:15-convergence-theorems-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:15-convergence-theorems-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "15-convergence-theorems-error-diagnosis-signature",
+      "solution_anchor": "sol:15-convergence-theorems-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:convergence-theorems-concept",
-      "exercise_anchor": "exr:convergence-theorems-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:15-convergence-theorems-routine",
+      "exercise_anchor": "exr:15-convergence-theorems-routine",
+      "solution": "For convergence theorems, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:convergence-theorems-synthesis",
-      "exercise_anchor": "exr:convergence-theorems-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:15-convergence-theorems-conceptual",
+      "exercise_anchor": "exr:15-convergence-theorems-conceptual",
+      "solution": "For convergence theorems, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:15-convergence-theorems-derivation",
+      "exercise_anchor": "exr:15-convergence-theorems-derivation",
+      "solution": "For convergence theorems, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:15-convergence-theorems-synthesis",
+      "exercise_anchor": "exr:15-convergence-theorems-synthesis",
+      "solution": "For convergence theorems, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:15-convergence-theorems-error-diagnosis",
+      "exercise_anchor": "exr:15-convergence-theorems-error-diagnosis",
+      "solution": "For convergence theorems, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

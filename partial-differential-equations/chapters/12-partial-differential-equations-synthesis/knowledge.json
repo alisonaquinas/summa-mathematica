@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:partial-differential-equations-partial-differential-equations-synthesis",
-      "term": "Partial Differential Equations Synthesis"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:partial-differential-equations-partial-differential-equations-synthesis-test",
-      "term": "Partial Differential Equations Synthesis Test"
+      "deps": [
+        "def:partial-differential-equations-partial-differential-equations-synthesis"
+      ]
     }
   ],
   "exports": [

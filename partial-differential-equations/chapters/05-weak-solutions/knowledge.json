@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:partial-differential-equations-weak-solutions",
-      "term": "Weak Solutions"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:partial-differential-equations-weak-solutions-test",
-      "term": "Weak Solutions Test"
+      "deps": [
+        "def:partial-differential-equations-weak-solutions"
+      ]
     }
   ],
   "exports": [

@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:real-analysis-convergence-theorems",
-      "term": "Convergence Theorems"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:real-analysis-convergence-theorems-test",
-      "term": "Convergence Theorems Test"
+      "deps": [
+        "def:real-analysis-convergence-theorems"
+      ]
     }
   ],
   "exports": [

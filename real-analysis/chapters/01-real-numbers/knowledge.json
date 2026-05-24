@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:real-analysis-real-numbers",
-      "term": "Real Numbers"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:real-analysis-real-numbers-test",
-      "term": "Real Numbers Test"
+      "deps": [
+        "def:real-analysis-real-numbers"
+      ]
     }
   ],
   "exports": [

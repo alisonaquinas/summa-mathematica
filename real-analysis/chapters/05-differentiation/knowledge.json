@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:real-analysis-differentiation",
-      "term": "Differentiation"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:real-analysis-differentiation-test",
-      "term": "Differentiation Test"
+      "deps": [
+        "def:real-analysis-differentiation"
+      ]
     }
   ],
   "exports": [

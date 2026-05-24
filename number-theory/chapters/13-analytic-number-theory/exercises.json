@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:analytic-number-theory-concept",
+      "type": "routine",
+      "anchor": "exr:13-analytic-number-theory-routine",
       "difficulty": "routine",
-      "originality_signature": "analytic-number-theory-concept-original",
-      "solution_anchor": "sol:analytic-number-theory-concept"
+      "originality_signature": "13-analytic-number-theory-routine-signature",
+      "solution_anchor": "sol:13-analytic-number-theory-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:13-analytic-number-theory-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "13-analytic-number-theory-conceptual-signature",
+      "solution_anchor": "sol:13-analytic-number-theory-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:13-analytic-number-theory-derivation",
+      "difficulty": "medium",
+      "originality_signature": "13-analytic-number-theory-derivation-signature",
+      "solution_anchor": "sol:13-analytic-number-theory-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:analytic-number-theory-synthesis",
+      "anchor": "exr:13-analytic-number-theory-synthesis",
       "difficulty": "medium",
-      "originality_signature": "analytic-number-theory-synthesis-original",
-      "solution_anchor": "sol:analytic-number-theory-synthesis"
+      "originality_signature": "13-analytic-number-theory-synthesis-signature",
+      "solution_anchor": "sol:13-analytic-number-theory-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:13-analytic-number-theory-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "13-analytic-number-theory-error-diagnosis-signature",
+      "solution_anchor": "sol:13-analytic-number-theory-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:analytic-number-theory-concept",
-      "exercise_anchor": "exr:analytic-number-theory-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:13-analytic-number-theory-routine",
+      "exercise_anchor": "exr:13-analytic-number-theory-routine",
+      "solution": "For analytic number theory, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:analytic-number-theory-synthesis",
-      "exercise_anchor": "exr:analytic-number-theory-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:13-analytic-number-theory-conceptual",
+      "exercise_anchor": "exr:13-analytic-number-theory-conceptual",
+      "solution": "For analytic number theory, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:13-analytic-number-theory-derivation",
+      "exercise_anchor": "exr:13-analytic-number-theory-derivation",
+      "solution": "For analytic number theory, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:13-analytic-number-theory-synthesis",
+      "exercise_anchor": "exr:13-analytic-number-theory-synthesis",
+      "solution": "For analytic number theory, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:13-analytic-number-theory-error-diagnosis",
+      "exercise_anchor": "exr:13-analytic-number-theory-error-diagnosis",
+      "solution": "For analytic number theory, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

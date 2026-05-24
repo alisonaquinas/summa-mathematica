@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:lp-spaces-concept",
+      "type": "routine",
+      "anchor": "exr:14-lp-spaces-routine",
       "difficulty": "routine",
-      "originality_signature": "lp-spaces-concept-original",
-      "solution_anchor": "sol:lp-spaces-concept"
+      "originality_signature": "14-lp-spaces-routine-signature",
+      "solution_anchor": "sol:14-lp-spaces-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:14-lp-spaces-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "14-lp-spaces-conceptual-signature",
+      "solution_anchor": "sol:14-lp-spaces-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:14-lp-spaces-derivation",
+      "difficulty": "medium",
+      "originality_signature": "14-lp-spaces-derivation-signature",
+      "solution_anchor": "sol:14-lp-spaces-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:lp-spaces-synthesis",
+      "anchor": "exr:14-lp-spaces-synthesis",
       "difficulty": "medium",
-      "originality_signature": "lp-spaces-synthesis-original",
-      "solution_anchor": "sol:lp-spaces-synthesis"
+      "originality_signature": "14-lp-spaces-synthesis-signature",
+      "solution_anchor": "sol:14-lp-spaces-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:14-lp-spaces-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "14-lp-spaces-error-diagnosis-signature",
+      "solution_anchor": "sol:14-lp-spaces-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:lp-spaces-concept",
-      "exercise_anchor": "exr:lp-spaces-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:14-lp-spaces-routine",
+      "exercise_anchor": "exr:14-lp-spaces-routine",
+      "solution": "For lp spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:lp-spaces-synthesis",
-      "exercise_anchor": "exr:lp-spaces-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:14-lp-spaces-conceptual",
+      "exercise_anchor": "exr:14-lp-spaces-conceptual",
+      "solution": "For lp spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:14-lp-spaces-derivation",
+      "exercise_anchor": "exr:14-lp-spaces-derivation",
+      "solution": "For lp spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:14-lp-spaces-synthesis",
+      "exercise_anchor": "exr:14-lp-spaces-synthesis",
+      "solution": "For lp spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:14-lp-spaces-error-diagnosis",
+      "exercise_anchor": "exr:14-lp-spaces-error-diagnosis",
+      "solution": "For lp spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

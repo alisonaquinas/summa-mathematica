@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:partial-differential-equations-laplace-equation",
-      "term": "Laplace Equation"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:partial-differential-equations-laplace-equation-test",
-      "term": "Laplace Equation Test"
+      "deps": [
+        "def:partial-differential-equations-laplace-equation"
+      ]
     }
   ],
   "exports": [

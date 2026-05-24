@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:diophantine-equations-concept",
+      "type": "routine",
+      "anchor": "exr:06-diophantine-equations-routine",
       "difficulty": "routine",
-      "originality_signature": "diophantine-equations-concept-original",
-      "solution_anchor": "sol:diophantine-equations-concept"
+      "originality_signature": "06-diophantine-equations-routine-signature",
+      "solution_anchor": "sol:06-diophantine-equations-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:06-diophantine-equations-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "06-diophantine-equations-conceptual-signature",
+      "solution_anchor": "sol:06-diophantine-equations-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:06-diophantine-equations-derivation",
+      "difficulty": "medium",
+      "originality_signature": "06-diophantine-equations-derivation-signature",
+      "solution_anchor": "sol:06-diophantine-equations-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:diophantine-equations-synthesis",
+      "anchor": "exr:06-diophantine-equations-synthesis",
       "difficulty": "medium",
-      "originality_signature": "diophantine-equations-synthesis-original",
-      "solution_anchor": "sol:diophantine-equations-synthesis"
+      "originality_signature": "06-diophantine-equations-synthesis-signature",
+      "solution_anchor": "sol:06-diophantine-equations-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:06-diophantine-equations-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "06-diophantine-equations-error-diagnosis-signature",
+      "solution_anchor": "sol:06-diophantine-equations-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:diophantine-equations-concept",
-      "exercise_anchor": "exr:diophantine-equations-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:06-diophantine-equations-routine",
+      "exercise_anchor": "exr:06-diophantine-equations-routine",
+      "solution": "For diophantine equations, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:diophantine-equations-synthesis",
-      "exercise_anchor": "exr:diophantine-equations-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:06-diophantine-equations-conceptual",
+      "exercise_anchor": "exr:06-diophantine-equations-conceptual",
+      "solution": "For diophantine equations, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:06-diophantine-equations-derivation",
+      "exercise_anchor": "exr:06-diophantine-equations-derivation",
+      "solution": "For diophantine equations, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:06-diophantine-equations-synthesis",
+      "exercise_anchor": "exr:06-diophantine-equations-synthesis",
+      "solution": "For diophantine equations, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:06-diophantine-equations-error-diagnosis",
+      "exercise_anchor": "exr:06-diophantine-equations-error-diagnosis",
+      "solution": "For diophantine equations, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

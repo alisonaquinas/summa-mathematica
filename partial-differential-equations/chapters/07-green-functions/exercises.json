@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:green-functions-concept",
+      "type": "routine",
+      "anchor": "exr:07-green-functions-routine",
       "difficulty": "routine",
-      "originality_signature": "green-functions-concept-original",
-      "solution_anchor": "sol:green-functions-concept"
+      "originality_signature": "07-green-functions-routine-signature",
+      "solution_anchor": "sol:07-green-functions-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:07-green-functions-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "07-green-functions-conceptual-signature",
+      "solution_anchor": "sol:07-green-functions-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:07-green-functions-derivation",
+      "difficulty": "medium",
+      "originality_signature": "07-green-functions-derivation-signature",
+      "solution_anchor": "sol:07-green-functions-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:green-functions-synthesis",
+      "anchor": "exr:07-green-functions-synthesis",
       "difficulty": "medium",
-      "originality_signature": "green-functions-synthesis-original",
-      "solution_anchor": "sol:green-functions-synthesis"
+      "originality_signature": "07-green-functions-synthesis-signature",
+      "solution_anchor": "sol:07-green-functions-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:07-green-functions-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "07-green-functions-error-diagnosis-signature",
+      "solution_anchor": "sol:07-green-functions-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:green-functions-concept",
-      "exercise_anchor": "exr:green-functions-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:07-green-functions-routine",
+      "exercise_anchor": "exr:07-green-functions-routine",
+      "solution": "For green functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:green-functions-synthesis",
-      "exercise_anchor": "exr:green-functions-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:07-green-functions-conceptual",
+      "exercise_anchor": "exr:07-green-functions-conceptual",
+      "solution": "For green functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:07-green-functions-derivation",
+      "exercise_anchor": "exr:07-green-functions-derivation",
+      "solution": "For green functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:07-green-functions-synthesis",
+      "exercise_anchor": "exr:07-green-functions-synthesis",
+      "solution": "For green functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:07-green-functions-error-diagnosis",
+      "exercise_anchor": "exr:07-green-functions-error-diagnosis",
+      "solution": "For green functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

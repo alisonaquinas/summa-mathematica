@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:power-series-concept",
+      "type": "routine",
+      "anchor": "exr:09-power-series-routine",
       "difficulty": "routine",
-      "originality_signature": "power-series-concept-original",
-      "solution_anchor": "sol:power-series-concept"
+      "originality_signature": "09-power-series-routine-signature",
+      "solution_anchor": "sol:09-power-series-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:09-power-series-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "09-power-series-conceptual-signature",
+      "solution_anchor": "sol:09-power-series-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:09-power-series-derivation",
+      "difficulty": "medium",
+      "originality_signature": "09-power-series-derivation-signature",
+      "solution_anchor": "sol:09-power-series-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:power-series-synthesis",
+      "anchor": "exr:09-power-series-synthesis",
       "difficulty": "medium",
-      "originality_signature": "power-series-synthesis-original",
-      "solution_anchor": "sol:power-series-synthesis"
+      "originality_signature": "09-power-series-synthesis-signature",
+      "solution_anchor": "sol:09-power-series-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:09-power-series-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "09-power-series-error-diagnosis-signature",
+      "solution_anchor": "sol:09-power-series-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:power-series-concept",
-      "exercise_anchor": "exr:power-series-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:09-power-series-routine",
+      "exercise_anchor": "exr:09-power-series-routine",
+      "solution": "For power series, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:power-series-synthesis",
-      "exercise_anchor": "exr:power-series-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:09-power-series-conceptual",
+      "exercise_anchor": "exr:09-power-series-conceptual",
+      "solution": "For power series, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:09-power-series-derivation",
+      "exercise_anchor": "exr:09-power-series-derivation",
+      "solution": "For power series, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:09-power-series-synthesis",
+      "exercise_anchor": "exr:09-power-series-synthesis",
+      "solution": "For power series, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:09-power-series-error-diagnosis",
+      "exercise_anchor": "exr:09-power-series-error-diagnosis",
+      "solution": "For power series, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

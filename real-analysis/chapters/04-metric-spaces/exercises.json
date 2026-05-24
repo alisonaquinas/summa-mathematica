@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:metric-spaces-concept",
+      "type": "routine",
+      "anchor": "exr:04-metric-spaces-routine",
       "difficulty": "routine",
-      "originality_signature": "metric-spaces-concept-original",
-      "solution_anchor": "sol:metric-spaces-concept"
+      "originality_signature": "04-metric-spaces-routine-signature",
+      "solution_anchor": "sol:04-metric-spaces-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:04-metric-spaces-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "04-metric-spaces-conceptual-signature",
+      "solution_anchor": "sol:04-metric-spaces-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:04-metric-spaces-derivation",
+      "difficulty": "medium",
+      "originality_signature": "04-metric-spaces-derivation-signature",
+      "solution_anchor": "sol:04-metric-spaces-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:metric-spaces-synthesis",
+      "anchor": "exr:04-metric-spaces-synthesis",
       "difficulty": "medium",
-      "originality_signature": "metric-spaces-synthesis-original",
-      "solution_anchor": "sol:metric-spaces-synthesis"
+      "originality_signature": "04-metric-spaces-synthesis-signature",
+      "solution_anchor": "sol:04-metric-spaces-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:04-metric-spaces-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "04-metric-spaces-error-diagnosis-signature",
+      "solution_anchor": "sol:04-metric-spaces-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:metric-spaces-concept",
-      "exercise_anchor": "exr:metric-spaces-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:04-metric-spaces-routine",
+      "exercise_anchor": "exr:04-metric-spaces-routine",
+      "solution": "For metric spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:metric-spaces-synthesis",
-      "exercise_anchor": "exr:metric-spaces-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:04-metric-spaces-conceptual",
+      "exercise_anchor": "exr:04-metric-spaces-conceptual",
+      "solution": "For metric spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:04-metric-spaces-derivation",
+      "exercise_anchor": "exr:04-metric-spaces-derivation",
+      "solution": "For metric spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:04-metric-spaces-synthesis",
+      "exercise_anchor": "exr:04-metric-spaces-synthesis",
+      "solution": "For metric spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:04-metric-spaces-error-diagnosis",
+      "exercise_anchor": "exr:04-metric-spaces-error-diagnosis",
+      "solution": "For metric spaces, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

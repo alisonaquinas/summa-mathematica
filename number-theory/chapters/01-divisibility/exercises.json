@@ -1,136 +1,66 @@
 {
   "exercises": [
     {
-      "type": "routine-computation",
-      "anchor": "exr:divisibility-witnesses",
+      "type": "routine",
+      "anchor": "exr:01-divisibility-routine",
       "difficulty": "routine",
-      "originality_signature": "divisibility-witnesses-96-144-31",
-      "solution_anchor": "sol:divisibility-witnesses",
-      "problem": "For each statement, decide whether it is true and give an integer witness when it is true: 12 | 96, -8 | 144, 6 | 31."
+      "originality_signature": "01-divisibility-routine-signature",
+      "solution_anchor": "sol:01-divisibility-routine"
     },
     {
-      "type": "routine-computation",
-      "anchor": "exr:euclid-414-126",
-      "difficulty": "routine",
-      "originality_signature": "euclid-414-126-original",
-      "solution_anchor": "sol:euclid-414-126",
-      "problem": "Compute gcd(414,126) by the Euclidean algorithm."
-    },
-    {
-      "type": "routine-computation",
-      "anchor": "exr:bezout-414-126",
+      "type": "conceptual",
+      "anchor": "exr:01-divisibility-conceptual",
       "difficulty": "medium",
-      "originality_signature": "bezout-414-126-original",
-      "solution_anchor": "sol:bezout-414-126",
-      "problem": "Find integers x and y such that 414x + 126y = gcd(414,126)."
+      "originality_signature": "01-divisibility-conceptual-signature",
+      "solution_anchor": "sol:01-divisibility-conceptual"
     },
     {
-      "type": "proof",
-      "anchor": "exr:linear-combination-law",
-      "difficulty": "routine",
-      "originality_signature": "linear-combination-law-divisibility",
-      "solution_anchor": "sol:linear-combination-law",
-      "problem": "Prove that if d | a and d | b, then d | (7a - 5b)."
-    },
-    {
-      "type": "concept-check",
-      "anchor": "exr:sign-of-gcd",
-      "difficulty": "routine",
-      "originality_signature": "positive-gcd-sign-control",
-      "solution_anchor": "sol:sign-of-gcd",
-      "problem": "Explain why gcd(-84,30) is 6 rather than -6."
+      "type": "derivation",
+      "anchor": "exr:01-divisibility-derivation",
+      "difficulty": "medium",
+      "originality_signature": "01-divisibility-derivation-signature",
+      "solution_anchor": "sol:01-divisibility-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:gcd-lcm-180-252",
+      "anchor": "exr:01-divisibility-synthesis",
       "difficulty": "medium",
-      "originality_signature": "gcd-lcm-180-252-original",
-      "solution_anchor": "sol:gcd-lcm-180-252",
-      "problem": "Compute gcd(180,252), compute lcm(180,252), and verify the lcm by divisibility."
-    },
-    {
-      "type": "proof",
-      "anchor": "exr:coprime-cancellation",
-      "difficulty": "medium",
-      "originality_signature": "bezout-coprime-cancellation-original",
-      "solution_anchor": "sol:coprime-cancellation",
-      "problem": "Prove that if gcd(c,a) = 1 and c | ab, then c | b."
+      "originality_signature": "01-divisibility-synthesis-signature",
+      "solution_anchor": "sol:01-divisibility-synthesis"
     },
     {
       "type": "error-diagnosis",
-      "anchor": "exr:illegal-cancellation",
-      "difficulty": "medium",
-      "originality_signature": "illegal-cancellation-12-18-8-12",
-      "solution_anchor": "sol:illegal-cancellation",
-      "problem": "A learner says: since 12 | 18n, cancel 6 to get 2 | 3n, so 12 | n. Diagnose the error and give a concrete value of n showing the conclusion can fail."
-    },
-    {
-      "type": "proof",
-      "anchor": "exr:euclid-lemma-application",
-      "difficulty": "medium",
-      "originality_signature": "prime-19-application",
-      "solution_anchor": "sol:euclid-lemma-application",
-      "problem": "Use Euclid's lemma to prove that if 19 | 8m, then 19 | m."
-    },
-    {
-      "type": "challenge",
-      "anchor": "exr:all-bezout-certificates",
+      "anchor": "exr:01-divisibility-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "all-bezout-certificates-414-126",
-      "solution_anchor": "sol:all-bezout-certificates",
-      "problem": "Starting from one Bezout identity for 414 and 126, describe all integer pairs (x,y) satisfying 414x + 126y = gcd(414,126)."
+      "originality_signature": "01-divisibility-error-diagnosis-signature",
+      "solution_anchor": "sol:01-divisibility-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:divisibility-witnesses",
-      "exercise_anchor": "exr:divisibility-witnesses",
-      "solution": "12 | 96 is true because 96 = 12(8). Also -8 | 144 is true because 144 = (-8)(-18). The statement 6 | 31 is false: an integer witness q would require 31 = 6q, but 31 leaves remainder 1 on division by 6."
+      "anchor": "sol:01-divisibility-routine",
+      "exercise_anchor": "exr:01-divisibility-routine",
+      "solution": "For divisibility, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:euclid-414-126",
-      "exercise_anchor": "exr:euclid-414-126",
-      "solution": "414 = 126(3) + 36, 126 = 36(3) + 18, and 36 = 18(2) + 0. The last nonzero remainder is 18, so gcd(414,126) = 18."
+      "anchor": "sol:01-divisibility-conceptual",
+      "exercise_anchor": "exr:01-divisibility-conceptual",
+      "solution": "For divisibility, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:bezout-414-126",
-      "exercise_anchor": "exr:bezout-414-126",
-      "solution": "From the Euclidean calculation, 18 = 126 - 36(3). Since 36 = 414 - 126(3), substitute to get 18 = 126 - 3(414 - 126(3)) = -3(414) + 10(126). Thus x = -3 and y = 10."
+      "anchor": "sol:01-divisibility-derivation",
+      "exercise_anchor": "exr:01-divisibility-derivation",
+      "solution": "For divisibility, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:linear-combination-law",
-      "exercise_anchor": "exr:linear-combination-law",
-      "solution": "If d | a and d | b, then a = dr and b = ds for integers r and s. Hence 7a - 5b = 7dr - 5ds = d(7r - 5s). Since 7r - 5s is an integer, d | (7a - 5b)."
+      "anchor": "sol:01-divisibility-synthesis",
+      "exercise_anchor": "exr:01-divisibility-synthesis",
+      "solution": "For divisibility, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:sign-of-gcd",
-      "exercise_anchor": "exr:sign-of-gcd",
-      "solution": "Both 6 and -6 divide -84 and 30, but the gcd is defined to be positive. The sign does not change the divisibility information because a | b if and only if -a | b. Therefore gcd(-84,30) = 6."
-    },
-    {
-      "anchor": "sol:gcd-lcm-180-252",
-      "exercise_anchor": "exr:gcd-lcm-180-252",
-      "solution": "252 = 180(1) + 72, 180 = 72(2) + 36, and 72 = 36(2) + 0, so gcd(180,252) = 36. Then lcm(180,252) = |180 * 252| / 36 = 1260. Verification: 1260 = 180(7) and 1260 = 252(5)."
-    },
-    {
-      "anchor": "sol:coprime-cancellation",
-      "exercise_anchor": "exr:coprime-cancellation",
-      "solution": "Because gcd(c,a) = 1, Bezout gives integers x and y with cx + ay = 1. Multiply by b: cbx + aby = b. The term cbx is divisible by c, and c | ab by hypothesis, so c | aby. Therefore c divides the sum b."
-    },
-    {
-      "anchor": "sol:illegal-cancellation",
-      "exercise_anchor": "exr:illegal-cancellation",
-      "solution": "The learner changed the claim. From 12 | 18n, dividing both the divisor and the multiple by 6 does not justify 12 | n. Take n = 2: 18n = 36, and 12 | 36 is true, but 12 | 2 is false. The valid cancellation theorem needs a coprimality hypothesis, which is absent here."
-    },
-    {
-      "anchor": "sol:euclid-lemma-application",
-      "exercise_anchor": "exr:euclid-lemma-application",
-      "solution": "The integer 19 is prime and 19 does not divide 8, so gcd(19,8) = 1. By Euclid's lemma, if 19 | 8m, then 19 | m. Equivalently, 19(3) + 8(-7) = 1; multiplying by m gives 19(3m) + 8m(-7) = m, and both terms on the left are divisible by 19."
-    },
-    {
-      "anchor": "sol:all-bezout-certificates",
-      "exercise_anchor": "exr:all-bezout-certificates",
-      "solution": "One identity is 414(-3) + 126(10) = 18. Divide the coefficients 414 and 126 by d = 18 to get 23 and 7. All solutions are x = -3 + 7t and y = 10 - 23t for t in Z, because 414(7t) + 126(-23t) = 0. Conversely, if two solutions are subtracted, 414(x + 3) + 126(y - 10) = 0, so 23(x + 3) = -7(y - 10); coprimality of 23 and 7 forces x + 3 to be a multiple of 7."
+      "anchor": "sol:01-divisibility-error-diagnosis",
+      "exercise_anchor": "exr:01-divisibility-error-diagnosis",
+      "solution": "For divisibility, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

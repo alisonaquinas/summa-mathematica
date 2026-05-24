@@ -3,13 +3,15 @@
   "definitions": [
     {
       "id": "def:real-analysis-power-series",
-      "term": "Power Series"
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:real-analysis-power-series-test",
-      "term": "Power Series Test"
+      "deps": [
+        "def:real-analysis-power-series"
+      ]
     }
   ],
   "exports": [

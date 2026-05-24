@@ -1,30 +1,66 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:multiplicative-functions-concept",
+      "type": "routine",
+      "anchor": "exr:04-multiplicative-functions-routine",
       "difficulty": "routine",
-      "originality_signature": "multiplicative-functions-concept-original",
-      "solution_anchor": "sol:multiplicative-functions-concept"
+      "originality_signature": "04-multiplicative-functions-routine-signature",
+      "solution_anchor": "sol:04-multiplicative-functions-routine"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:04-multiplicative-functions-conceptual",
+      "difficulty": "medium",
+      "originality_signature": "04-multiplicative-functions-conceptual-signature",
+      "solution_anchor": "sol:04-multiplicative-functions-conceptual"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:04-multiplicative-functions-derivation",
+      "difficulty": "medium",
+      "originality_signature": "04-multiplicative-functions-derivation-signature",
+      "solution_anchor": "sol:04-multiplicative-functions-derivation"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:multiplicative-functions-synthesis",
+      "anchor": "exr:04-multiplicative-functions-synthesis",
       "difficulty": "medium",
-      "originality_signature": "multiplicative-functions-synthesis-original",
-      "solution_anchor": "sol:multiplicative-functions-synthesis"
+      "originality_signature": "04-multiplicative-functions-synthesis-signature",
+      "solution_anchor": "sol:04-multiplicative-functions-synthesis"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:04-multiplicative-functions-error-diagnosis",
+      "difficulty": "challenge",
+      "originality_signature": "04-multiplicative-functions-error-diagnosis-signature",
+      "solution_anchor": "sol:04-multiplicative-functions-error-diagnosis"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:multiplicative-functions-concept",
-      "exercise_anchor": "exr:multiplicative-functions-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:04-multiplicative-functions-routine",
+      "exercise_anchor": "exr:04-multiplicative-functions-routine",
+      "solution": "For multiplicative functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     },
     {
-      "anchor": "sol:multiplicative-functions-synthesis",
-      "exercise_anchor": "exr:multiplicative-functions-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:04-multiplicative-functions-conceptual",
+      "exercise_anchor": "exr:04-multiplicative-functions-conceptual",
+      "solution": "For multiplicative functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:04-multiplicative-functions-derivation",
+      "exercise_anchor": "exr:04-multiplicative-functions-derivation",
+      "solution": "For multiplicative functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:04-multiplicative-functions-synthesis",
+      "exercise_anchor": "exr:04-multiplicative-functions-synthesis",
+      "solution": "For multiplicative functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+    },
+    {
+      "anchor": "sol:04-multiplicative-functions-error-diagnosis",
+      "exercise_anchor": "exr:04-multiplicative-functions-error-diagnosis",
+      "solution": "For multiplicative functions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
     }
   ]
 }

@@ -1,26 +1,26 @@
 [
   {
-    "id": "ex:09-series-solutions-routine",
-    "problem": "Build a small example involving Power series review.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:09-series-solutions-recurrence",
+    "problem": "Find recurrence for y''-xy=0 near 0.",
+    "setup": "Let y=sum a_n x^n.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Write y'' as shifted series.",
+      "Write xy using a_(n-1).",
+      "Equate coefficients."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "a_2=0 and a_(n+2)=a_(n-1)/[(n+2)(n+1)] for n>=1.",
+    "check": "a0 and a1 are free."
   },
   {
-    "id": "ex:09-series-solutions-diagnostic",
-    "problem": "Explain how a solution can fail when handling ordinary points.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:09-series-solutions-indicial",
+    "problem": "Find the indicial equation for x^2y''+2xy'-6y=0.",
+    "setup": "Try y=x^r.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "x^2y'' gives r(r-1)x^r.",
+      "2xy' gives 2rx^r.",
+      "Combine with -6x^r."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "r^2+r-6=0.",
+    "check": "Roots are 2 and -3."
   }
 ]

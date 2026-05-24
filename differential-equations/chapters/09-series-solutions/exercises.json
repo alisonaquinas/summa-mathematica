@@ -2,65 +2,70 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:09-series-solutions-routine",
+      "anchor": "exr:09-series-solutions-routine-1",
       "difficulty": "routine",
-      "originality_signature": "09-series-solutions-routine-signature",
-      "solution_anchor": "sol:09-series-solutions-routine"
+      "problem": "Find recurrence for y''+y=0.",
+      "originality_signature": "09-series-solutions-routine-1",
+      "solution_anchor": "sol:09-series-solutions-routine-1"
     },
     {
       "type": "conceptual",
-      "anchor": "exr:09-series-solutions-conceptual",
+      "anchor": "exr:09-series-solutions-conceptual-2",
       "difficulty": "medium",
-      "originality_signature": "09-series-solutions-conceptual-signature",
-      "solution_anchor": "sol:09-series-solutions-conceptual"
+      "problem": "What is an ordinary point?",
+      "originality_signature": "09-series-solutions-conceptual-2",
+      "solution_anchor": "sol:09-series-solutions-conceptual-2"
     },
     {
       "type": "derivation",
-      "anchor": "exr:09-series-solutions-derivation",
+      "anchor": "exr:09-series-solutions-derivation-3",
       "difficulty": "medium",
-      "originality_signature": "09-series-solutions-derivation-signature",
-      "solution_anchor": "sol:09-series-solutions-derivation"
+      "problem": "Find indicial equation for x^2y''+xy'+4y=0.",
+      "originality_signature": "09-series-solutions-derivation-3",
+      "solution_anchor": "sol:09-series-solutions-derivation-3"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:09-series-solutions-synthesis",
+      "anchor": "exr:09-series-solutions-synthesis-4",
       "difficulty": "medium",
-      "originality_signature": "09-series-solutions-synthesis-signature",
-      "solution_anchor": "sol:09-series-solutions-synthesis"
+      "problem": "Why two free coefficients in y''+xy=0?",
+      "originality_signature": "09-series-solutions-synthesis-4",
+      "solution_anchor": "sol:09-series-solutions-synthesis-4"
     },
     {
       "type": "error-diagnosis",
-      "anchor": "exr:09-series-solutions-error-diagnosis",
+      "anchor": "exr:09-series-solutions-error-diagnosis-5",
       "difficulty": "challenge",
-      "originality_signature": "09-series-solutions-error-diagnosis-signature",
-      "solution_anchor": "sol:09-series-solutions-error-diagnosis"
+      "problem": "Why is xy not aligned as sum a_n x^n?",
+      "originality_signature": "09-series-solutions-error-diagnosis-5",
+      "solution_anchor": "sol:09-series-solutions-error-diagnosis-5"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:09-series-solutions-routine",
-      "exercise_anchor": "exr:09-series-solutions-routine",
-      "solution": "For series solutions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:09-series-solutions-routine-1",
+      "exercise_anchor": "exr:09-series-solutions-routine-1",
+      "solution": "a_(n+2)=-a_n/[(n+2)(n+1)]."
     },
     {
-      "anchor": "sol:09-series-solutions-conceptual",
-      "exercise_anchor": "exr:09-series-solutions-conceptual",
-      "solution": "For series solutions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:09-series-solutions-conceptual-2",
+      "exercise_anchor": "exr:09-series-solutions-conceptual-2",
+      "solution": "A point where standard-form coefficient functions are analytic."
     },
     {
-      "anchor": "sol:09-series-solutions-derivation",
-      "exercise_anchor": "exr:09-series-solutions-derivation",
-      "solution": "For series solutions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:09-series-solutions-derivation-3",
+      "exercise_anchor": "exr:09-series-solutions-derivation-3",
+      "solution": "r(r-1)+r+4=r^2+4=0."
     },
     {
-      "anchor": "sol:09-series-solutions-synthesis",
-      "exercise_anchor": "exr:09-series-solutions-synthesis",
-      "solution": "For series solutions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:09-series-solutions-synthesis-4",
+      "exercise_anchor": "exr:09-series-solutions-synthesis-4",
+      "solution": "It is second order; a0 and a1 correspond to y(0) and y'(0)."
     },
     {
-      "anchor": "sol:09-series-solutions-error-diagnosis",
-      "exercise_anchor": "exr:09-series-solutions-error-diagnosis",
-      "solution": "For series solutions, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:09-series-solutions-error-diagnosis-5",
+      "exercise_anchor": "exr:09-series-solutions-error-diagnosis-5",
+      "solution": "Multiplication by x shifts coefficients; coefficient of x^n is a_(n-1)."
     }
   ]
 }

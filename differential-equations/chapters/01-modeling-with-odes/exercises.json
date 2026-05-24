@@ -2,65 +2,70 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:01-modeling-with-odes-routine",
+      "anchor": "exr:01-modeling-with-odes-routine-1",
       "difficulty": "routine",
-      "originality_signature": "01-modeling-with-odes-routine-signature",
-      "solution_anchor": "sol:01-modeling-with-odes-routine"
+      "problem": "A population starts at 900 and decays at 4 percent per year. Write and solve the IVP.",
+      "originality_signature": "01-modeling-with-odes-routine-1",
+      "solution_anchor": "sol:01-modeling-with-odes-routine-1"
     },
     {
       "type": "conceptual",
-      "anchor": "exr:01-modeling-with-odes-conceptual",
+      "anchor": "exr:01-modeling-with-odes-conceptual-2",
       "difficulty": "medium",
-      "originality_signature": "01-modeling-with-odes-conceptual-signature",
-      "solution_anchor": "sol:01-modeling-with-odes-conceptual"
+      "problem": "Why is T'=-kT wrong for cooling in a 20 C room?",
+      "originality_signature": "01-modeling-with-odes-conceptual-2",
+      "solution_anchor": "sol:01-modeling-with-odes-conceptual-2"
     },
     {
       "type": "derivation",
-      "anchor": "exr:01-modeling-with-odes-derivation",
+      "anchor": "exr:01-modeling-with-odes-derivation-3",
       "difficulty": "medium",
-      "originality_signature": "01-modeling-with-odes-derivation-signature",
-      "solution_anchor": "sol:01-modeling-with-odes-derivation"
+      "problem": "A 60 L tank receives 4 L/min with 0.2 g/L salt and drains at 4 L/min. Derive S'.",
+      "originality_signature": "01-modeling-with-odes-derivation-3",
+      "solution_anchor": "sol:01-modeling-with-odes-derivation-3"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:01-modeling-with-odes-synthesis",
+      "anchor": "exr:01-modeling-with-odes-synthesis-4",
       "difficulty": "medium",
-      "originality_signature": "01-modeling-with-odes-synthesis-signature",
-      "solution_anchor": "sol:01-modeling-with-odes-synthesis"
+      "problem": "Find the tank equilibrium in the previous exercise and interpret it.",
+      "originality_signature": "01-modeling-with-odes-synthesis-4",
+      "solution_anchor": "sol:01-modeling-with-odes-synthesis-4"
     },
     {
       "type": "error-diagnosis",
-      "anchor": "exr:01-modeling-with-odes-error-diagnosis",
+      "anchor": "exr:01-modeling-with-odes-error-diagnosis-5",
       "difficulty": "challenge",
-      "originality_signature": "01-modeling-with-odes-error-diagnosis-signature",
-      "solution_anchor": "sol:01-modeling-with-odes-error-diagnosis"
+      "problem": "Why is A'=-0.06tA not constant 6 percent decay?",
+      "originality_signature": "01-modeling-with-odes-error-diagnosis-5",
+      "solution_anchor": "sol:01-modeling-with-odes-error-diagnosis-5"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:01-modeling-with-odes-routine",
-      "exercise_anchor": "exr:01-modeling-with-odes-routine",
-      "solution": "For modeling with odes, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:01-modeling-with-odes-routine-1",
+      "exercise_anchor": "exr:01-modeling-with-odes-routine-1",
+      "solution": "P'=-0.04P, P(0)=900, so P(t)=900e^(-0.04t)."
     },
     {
-      "anchor": "sol:01-modeling-with-odes-conceptual",
-      "exercise_anchor": "exr:01-modeling-with-odes-conceptual",
-      "solution": "For modeling with odes, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:01-modeling-with-odes-conceptual-2",
+      "exercise_anchor": "exr:01-modeling-with-odes-conceptual-2",
+      "solution": "It cools toward 0 C. The ambient-correct model is T'=-k(T-20)."
     },
     {
-      "anchor": "sol:01-modeling-with-odes-derivation",
-      "exercise_anchor": "exr:01-modeling-with-odes-derivation",
-      "solution": "For modeling with odes, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:01-modeling-with-odes-derivation-3",
+      "exercise_anchor": "exr:01-modeling-with-odes-derivation-3",
+      "solution": "Input is 0.8 g/min; output is 4S/60=S/15. Thus S'=0.8-S/15."
     },
     {
-      "anchor": "sol:01-modeling-with-odes-synthesis",
-      "exercise_anchor": "exr:01-modeling-with-odes-synthesis",
-      "solution": "For modeling with odes, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:01-modeling-with-odes-synthesis-4",
+      "exercise_anchor": "exr:01-modeling-with-odes-synthesis-4",
+      "solution": "0.8-S/15=0 gives S=12 g, concentration 0.2 g/L, matching inflow."
     },
     {
-      "anchor": "sol:01-modeling-with-odes-error-diagnosis",
-      "exercise_anchor": "exr:01-modeling-with-odes-error-diagnosis",
-      "solution": "For modeling with odes, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:01-modeling-with-odes-error-diagnosis-5",
+      "exercise_anchor": "exr:01-modeling-with-odes-error-diagnosis-5",
+      "solution": "The percentage loss rate changes with t. Constant 6 percent decay is A'=-0.06A."
     }
   ]
 }

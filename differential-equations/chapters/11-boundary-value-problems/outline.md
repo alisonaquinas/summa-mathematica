@@ -2,23 +2,29 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on boundary value problems.
+Teach boundary value problems with definitions, method hypotheses, worked examples, verification, and exercises.
 
 ## Sequence
 
-- Boundary data versus initial data
+- Definition and working theorem
+- Source-aligned method scope
+- Worked routine example
+- Worked edge-case or diagnostic example
+- Verification and interpretation
+- Practice set with solutions
+
+## Load-Bearing Topics
+
+- boundary data
 - eigenvalue BVPs
 - separated ODEs
 - eigenfunctions
 - orthogonality
-- Fourier coefficient expansion
-- basic separation for heat/wave/Laplace where in scope
-- worked routine example
-- diagnostic example
-- practice with verification
+- Fourier coefficients
+- heat equation
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can classify when the method applies.
+- The learner can execute the method on concrete data.
+- The learner can verify or reject a candidate answer.

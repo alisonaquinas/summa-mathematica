@@ -2,23 +2,30 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on forcing and resonance.
+Teach forcing and resonance with definitions, method hypotheses, worked examples, verification, and exercises.
 
 ## Sequence
 
-- Undetermined coefficients
-- variation of parameters
-- forcing terms
+- Definition and working theorem
+- Source-aligned method scope
+- Worked routine example
+- Worked edge-case or diagnostic example
+- Verification and interpretation
+- Practice set with solutions
+
+## Load-Bearing Topics
+
+- forced oscillators
+- damping
+- transient
+- steady state
 - resonance
 - beats
-- steady-state versus transient behavior
-- spring/RLC applications
-- worked routine example
-- diagnostic example
-- practice with verification
+- springs
+- RLC circuits
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can classify when the method applies.
+- The learner can execute the method on concrete data.
+- The learner can verify or reject a candidate answer.

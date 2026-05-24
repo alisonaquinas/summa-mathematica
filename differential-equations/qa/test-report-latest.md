@@ -1,6 +1,6 @@
 # Book test report — `differential-equations`
 
-**Generated:** 2026-05-24T06:53:03+00:00
+**Generated:** 2026-05-24T22:11:06+00:00
 
 ## Gate A (build/render)
 
@@ -75,14 +75,34 @@ All checks passed.
 
 **Book:** `differential-equations`
 
+## Warnings
+
+- WARNING: source-trench-elementary-differential-equations has no normalized text companion at C:\Users\aaqui\math-student-skills\sources\differential-equations\text\trench-elementary-differential-equations.txt, skipping
+- WARNING: source-raisinghania-advanced-differential-equations has no normalized text companion at C:\Users\aaqui\math-student-skills\sources\partial-differential-equations\text\raisinghania-advanced-differential-equations.txt, skipping
+- WARNING: source-mat-504-advanced-differential-equations-1 has no normalized text companion at C:\Users\aaqui\math-student-skills\sources\advanced-ode-special-functions\text\mat-504-advanced-differential-equations-1.txt, skipping
+
 **Result: PASS** — no n-gram matches found.
+
+WARNING: source-trench-elementary-differential-equations has no normalized text companion at C:\Users\aaqui\math-student-skills\sources\differential-equations\text\trench-elementary-differential-equations.txt, skipping
+WARNING: source-raisinghania-advanced-differential-equations has no normalized text companion at C:\Users\aaqui\math-student-skills\sources\partial-differential-equations\text\raisinghania-advanced-differential-equations.txt, skipping
+WARNING: source-mat-504-advanced-differential-equations-1 has no normalized text companion at C:\Users\aaqui\math-student-skills\sources\advanced-ode-special-functions\text\mat-504-advanced-differential-equations-1.txt, skipping
 
 ## Tier B examples
 # Example originality report (Tier-B)
 
 **Book:** `differential-equations`
 
-**Result: PASS** — no example signature overlaps found.
+## Cache warnings
+
+- WARNING: no example cache for trench-elementary-differential-equations
+- WARNING: no example cache for raisinghania-advanced-differential-equations
+- WARNING: no example cache for mat-504-advanced-differential-equations-1
+
+**Result: WARN** — 0 overlap(s), 3 missing cache(s).  Tier-B requires review when enabled.
+
+WARNING: no example cache for trench-elementary-differential-equations
+WARNING: no example cache for raisinghania-advanced-differential-equations
+WARNING: no example cache for mat-504-advanced-differential-equations-1
 ```
 
 ## Gate E (coverage)
@@ -98,12 +118,17 @@ All checks passed.
 | source | listed in book? | referenced by chapters | load-bearing covered? |
 |--------|----------------|----------------------|----------------------|
 | differential-equations-repo-derived | yes | yes | n/a |
+| trench-elementary-differential-equations | yes | yes | n/a |
+| raisinghania-advanced-differential-equations | yes | yes | n/a |
+| mat-504-advanced-differential-equations-1 | yes | yes | n/a |
 
 ## Warnings
+- WARNING: no source-notes file found for family 'differential-equations' (expected differential-equations-source-notes.md); skipping load-bearing check
 - WARNING: no source-notes file found for family 'summa-differential-equations' (expected summa-differential-equations-source-notes.md); skipping load-bearing check
 
 All checks passed.
 
+WARNING: no source-notes file found for family 'differential-equations' (expected differential-equations-source-notes.md); skipping load-bearing check
 WARNING: no source-notes file found for family 'summa-differential-equations' (expected summa-differential-equations-source-notes.md); skipping load-bearing check
 ```
 

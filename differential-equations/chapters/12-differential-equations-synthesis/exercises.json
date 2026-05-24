@@ -2,65 +2,70 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:12-differential-equations-synthesis-routine",
+      "anchor": "exr:12-differential-equations-synthesis-routine-1",
       "difficulty": "routine",
-      "originality_signature": "12-differential-equations-synthesis-routine-signature",
-      "solution_anchor": "sol:12-differential-equations-synthesis-routine"
+      "problem": "Choose a method and solve y'=2xy, y(0)=4.",
+      "originality_signature": "12-differential-equations-synthesis-routine-1",
+      "solution_anchor": "sol:12-differential-equations-synthesis-routine-1"
     },
     {
       "type": "conceptual",
-      "anchor": "exr:12-differential-equations-synthesis-conceptual",
+      "anchor": "exr:12-differential-equations-synthesis-conceptual-2",
       "difficulty": "medium",
-      "originality_signature": "12-differential-equations-synthesis-conceptual-signature",
-      "solution_anchor": "sol:12-differential-equations-synthesis-conceptual"
+      "problem": "Why is y''+y=0, y(0)=1, y(pi)=0 not a standard IVP?",
+      "originality_signature": "12-differential-equations-synthesis-conceptual-2",
+      "solution_anchor": "sol:12-differential-equations-synthesis-conceptual-2"
     },
     {
       "type": "derivation",
-      "anchor": "exr:12-differential-equations-synthesis-derivation",
+      "anchor": "exr:12-differential-equations-synthesis-derivation-3",
       "difficulty": "medium",
-      "originality_signature": "12-differential-equations-synthesis-derivation-signature",
-      "solution_anchor": "sol:12-differential-equations-synthesis-derivation"
+      "problem": "Take one Euler step for y'=y-t, y(0)=2, h=0.1.",
+      "originality_signature": "12-differential-equations-synthesis-derivation-3",
+      "solution_anchor": "sol:12-differential-equations-synthesis-derivation-3"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:12-differential-equations-synthesis-synthesis",
+      "anchor": "exr:12-differential-equations-synthesis-synthesis-4",
       "difficulty": "medium",
-      "originality_signature": "12-differential-equations-synthesis-synthesis-signature",
-      "solution_anchor": "sol:12-differential-equations-synthesis-synthesis"
+      "problem": "Solve x'=[[0,-1],[1,0]]x, x(0)=(1,0).",
+      "originality_signature": "12-differential-equations-synthesis-synthesis-4",
+      "solution_anchor": "sol:12-differential-equations-synthesis-synthesis-4"
     },
     {
       "type": "error-diagnosis",
-      "anchor": "exr:12-differential-equations-synthesis-error-diagnosis",
+      "anchor": "exr:12-differential-equations-synthesis-error-diagnosis-5",
       "difficulty": "challenge",
-      "originality_signature": "12-differential-equations-synthesis-error-diagnosis-signature",
-      "solution_anchor": "sol:12-differential-equations-synthesis-error-diagnosis"
+      "problem": "Why not separate y'+y=t directly?",
+      "originality_signature": "12-differential-equations-synthesis-error-diagnosis-5",
+      "solution_anchor": "sol:12-differential-equations-synthesis-error-diagnosis-5"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:12-differential-equations-synthesis-routine",
-      "exercise_anchor": "exr:12-differential-equations-synthesis-routine",
-      "solution": "For differential equations synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:12-differential-equations-synthesis-routine-1",
+      "exercise_anchor": "exr:12-differential-equations-synthesis-routine-1",
+      "solution": "Separable; y=4e^(x^2)."
     },
     {
-      "anchor": "sol:12-differential-equations-synthesis-conceptual",
-      "exercise_anchor": "exr:12-differential-equations-synthesis-conceptual",
-      "solution": "For differential equations synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:12-differential-equations-synthesis-conceptual-2",
+      "exercise_anchor": "exr:12-differential-equations-synthesis-conceptual-2",
+      "solution": "Data are split across two points, so it is a boundary value problem type."
     },
     {
-      "anchor": "sol:12-differential-equations-synthesis-derivation",
-      "exercise_anchor": "exr:12-differential-equations-synthesis-derivation",
-      "solution": "For differential equations synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:12-differential-equations-synthesis-derivation-3",
+      "exercise_anchor": "exr:12-differential-equations-synthesis-derivation-3",
+      "solution": "y1=2.2."
     },
     {
-      "anchor": "sol:12-differential-equations-synthesis-synthesis",
-      "exercise_anchor": "exr:12-differential-equations-synthesis-synthesis",
-      "solution": "For differential equations synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:12-differential-equations-synthesis-synthesis-4",
+      "exercise_anchor": "exr:12-differential-equations-synthesis-synthesis-4",
+      "solution": "x(t)=(cos t, sin t)."
     },
     {
-      "anchor": "sol:12-differential-equations-synthesis-error-diagnosis",
-      "exercise_anchor": "exr:12-differential-equations-synthesis-error-diagnosis",
-      "solution": "For differential equations synthesis, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:12-differential-equations-synthesis-error-diagnosis-5",
+      "exercise_anchor": "exr:12-differential-equations-synthesis-error-diagnosis-5",
+      "solution": "It is linear but not separable in product form; use integrating factor."
     }
   ]
 }

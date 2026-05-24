@@ -1,7 +1,7 @@
 # Source Map
 
-- Clean-room source: `differential-equations-repo-derived` §2.
-- Boundary source: standard syllabus scope for separable equations was checked for
-  topic coverage only.
-- Load-bearing topics: Recognition of separable form, separation, integration, implicit versus explicit solutions, constants from IVPs, domain restrictions, lost-solution checks.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+- Clean-room spine: `differential-equations-repo-derived` section 1.
+- Boundary/source alignment: Trench sections 2.2, 2.4.
+- Load-bearing topics: separable form, implicit solutions, constant solutions, IVP constants, domain intervals.
+- Chapter anchors: `def:differential-equations-separable-equations`, `thm:differential-equations-separable-equations-test`.
+- Rights status: repository-owned synthesis, boundary-checked against local source notes and source manifests; no restricted prose copied.

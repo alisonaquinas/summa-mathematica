@@ -1,7 +1,7 @@
 # Source Map
 
-- Clean-room source: `differential-equations-repo-derived` §8.
-- Boundary source: standard syllabus scope for phase plane was checked for
-  topic coverage only.
-- Load-bearing topics: Phase plane, nullclines, trajectories, equilibria, linearization where appropriate, node/saddle/spiral/center classification, stability.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+- Clean-room spine: `differential-equations-repo-derived` section 1.
+- Boundary/source alignment: Trench sections 4.4, 10.1-10.6.
+- Load-bearing topics: planar autonomous systems, nullclines, equilibria, Jacobian, node, saddle, spiral, center, limits of linearization.
+- Chapter anchors: `def:differential-equations-phase-plane`, `thm:differential-equations-phase-plane-test`.
+- Rights status: repository-owned synthesis, boundary-checked against local source notes and source manifests; no restricted prose copied.

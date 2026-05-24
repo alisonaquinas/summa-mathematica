@@ -2,24 +2,33 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on modeling with odes.
+Teach modeling with odes with definitions, method hypotheses, worked examples, verification, and exercises.
 
 ## Sequence
 
-- Differential equation
+- Definition and working theorem
+- Source-aligned method scope
+- Worked routine example
+- Worked edge-case or diagnostic example
+- Verification and interpretation
+- Practice set with solutions
+
+## Load-Bearing Topics
+
+- differential equation
 - order
 - solution
 - integral curve
 - IVP
-- modeling assumptions
+- assumptions
 - variables
 - units
-- worked routine example
-- diagnostic example
-- practice with verification
+- growth
+- cooling
+- mixing
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can classify when the method applies.
+- The learner can execute the method on concrete data.
+- The learner can verify or reject a candidate answer.

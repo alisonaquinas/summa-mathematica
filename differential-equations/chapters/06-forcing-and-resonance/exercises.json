@@ -2,65 +2,70 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:06-forcing-and-resonance-routine",
+      "anchor": "exr:06-forcing-and-resonance-routine-1",
       "difficulty": "routine",
-      "originality_signature": "06-forcing-and-resonance-routine-signature",
-      "solution_anchor": "sol:06-forcing-and-resonance-routine"
+      "problem": "For y''+2y'+10y=6cos t, write the steady-state trial.",
+      "originality_signature": "06-forcing-and-resonance-routine-1",
+      "solution_anchor": "sol:06-forcing-and-resonance-routine-1"
     },
     {
       "type": "conceptual",
-      "anchor": "exr:06-forcing-and-resonance-conceptual",
+      "anchor": "exr:06-forcing-and-resonance-conceptual-2",
       "difficulty": "medium",
-      "originality_signature": "06-forcing-and-resonance-conceptual-signature",
-      "solution_anchor": "sol:06-forcing-and-resonance-conceptual"
+      "problem": "Which part is transient in a damped oscillator?",
+      "originality_signature": "06-forcing-and-resonance-conceptual-2",
+      "solution_anchor": "sol:06-forcing-and-resonance-conceptual-2"
     },
     {
       "type": "derivation",
-      "anchor": "exr:06-forcing-and-resonance-derivation",
+      "anchor": "exr:06-forcing-and-resonance-derivation-3",
       "difficulty": "medium",
-      "originality_signature": "06-forcing-and-resonance-derivation-signature",
-      "solution_anchor": "sol:06-forcing-and-resonance-derivation"
+      "problem": "Find resonant particular solution for y''+y=sin t.",
+      "originality_signature": "06-forcing-and-resonance-derivation-3",
+      "solution_anchor": "sol:06-forcing-and-resonance-derivation-3"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:06-forcing-and-resonance-synthesis",
+      "anchor": "exr:06-forcing-and-resonance-synthesis-4",
       "difficulty": "medium",
-      "originality_signature": "06-forcing-and-resonance-synthesis-signature",
-      "solution_anchor": "sol:06-forcing-and-resonance-synthesis"
+      "problem": "Map RLC terms to a spring equation.",
+      "originality_signature": "06-forcing-and-resonance-synthesis-4",
+      "solution_anchor": "sol:06-forcing-and-resonance-synthesis-4"
     },
     {
       "type": "error-diagnosis",
-      "anchor": "exr:06-forcing-and-resonance-error-diagnosis",
+      "anchor": "exr:06-forcing-and-resonance-error-diagnosis-5",
       "difficulty": "challenge",
-      "originality_signature": "06-forcing-and-resonance-error-diagnosis-signature",
-      "solution_anchor": "sol:06-forcing-and-resonance-error-diagnosis"
+      "problem": "Why is resonance not just large forcing amplitude?",
+      "originality_signature": "06-forcing-and-resonance-error-diagnosis-5",
+      "solution_anchor": "sol:06-forcing-and-resonance-error-diagnosis-5"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:06-forcing-and-resonance-routine",
-      "exercise_anchor": "exr:06-forcing-and-resonance-routine",
-      "solution": "For forcing and resonance, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:06-forcing-and-resonance-routine-1",
+      "exercise_anchor": "exr:06-forcing-and-resonance-routine-1",
+      "solution": "Use y_p=Acos t+Bsin t."
     },
     {
-      "anchor": "sol:06-forcing-and-resonance-conceptual",
-      "exercise_anchor": "exr:06-forcing-and-resonance-conceptual",
-      "solution": "For forcing and resonance, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:06-forcing-and-resonance-conceptual-2",
+      "exercise_anchor": "exr:06-forcing-and-resonance-conceptual-2",
+      "solution": "The homogeneous solution, when its exponentials decay."
     },
     {
-      "anchor": "sol:06-forcing-and-resonance-derivation",
-      "exercise_anchor": "exr:06-forcing-and-resonance-derivation",
-      "solution": "For forcing and resonance, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:06-forcing-and-resonance-derivation-3",
+      "exercise_anchor": "exr:06-forcing-and-resonance-derivation-3",
+      "solution": "Try At cos t; substitution gives -2A sin t, so y_p=-(t/2)cos t."
     },
     {
-      "anchor": "sol:06-forcing-and-resonance-synthesis",
-      "exercise_anchor": "exr:06-forcing-and-resonance-synthesis",
-      "solution": "For forcing and resonance, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:06-forcing-and-resonance-synthesis-4",
+      "exercise_anchor": "exr:06-forcing-and-resonance-synthesis-4",
+      "solution": "L to mass, R to damping, 1/C to stiffness, E(t) to forcing."
     },
     {
-      "anchor": "sol:06-forcing-and-resonance-error-diagnosis",
-      "exercise_anchor": "exr:06-forcing-and-resonance-error-diagnosis",
-      "solution": "For forcing and resonance, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:06-forcing-and-resonance-error-diagnosis-5",
+      "exercise_anchor": "exr:06-forcing-and-resonance-error-diagnosis-5",
+      "solution": "It is frequency matching with a natural mode; amplitude alone is not resonance."
     }
   ]
 }

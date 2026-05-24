@@ -2,65 +2,70 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:11-boundary-value-problems-routine",
+      "anchor": "exr:11-boundary-value-problems-routine-1",
       "difficulty": "routine",
-      "originality_signature": "11-boundary-value-problems-routine-signature",
-      "solution_anchor": "sol:11-boundary-value-problems-routine"
+      "problem": "Find eigenfunctions for X''+lambda X=0, X(0)=X(3)=0.",
+      "originality_signature": "11-boundary-value-problems-routine-1",
+      "solution_anchor": "sol:11-boundary-value-problems-routine-1"
     },
     {
       "type": "conceptual",
-      "anchor": "exr:11-boundary-value-problems-conceptual",
+      "anchor": "exr:11-boundary-value-problems-conceptual-2",
       "difficulty": "medium",
-      "originality_signature": "11-boundary-value-problems-conceptual-signature",
-      "solution_anchor": "sol:11-boundary-value-problems-conceptual"
+      "problem": "Why is lambda=0 not an eigenvalue here?",
+      "originality_signature": "11-boundary-value-problems-conceptual-2",
+      "solution_anchor": "sol:11-boundary-value-problems-conceptual-2"
     },
     {
       "type": "derivation",
-      "anchor": "exr:11-boundary-value-problems-derivation",
+      "anchor": "exr:11-boundary-value-problems-derivation-3",
       "difficulty": "medium",
-      "originality_signature": "11-boundary-value-problems-derivation-signature",
-      "solution_anchor": "sol:11-boundary-value-problems-derivation"
+      "problem": "Write the heat time factor for mode n.",
+      "originality_signature": "11-boundary-value-problems-derivation-3",
+      "solution_anchor": "sol:11-boundary-value-problems-derivation-3"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:11-boundary-value-problems-synthesis",
+      "anchor": "exr:11-boundary-value-problems-synthesis-4",
       "difficulty": "medium",
-      "originality_signature": "11-boundary-value-problems-synthesis-signature",
-      "solution_anchor": "sol:11-boundary-value-problems-synthesis"
+      "problem": "For f=sin(pi x)+3sin(2pi x), L=1, write heat solution.",
+      "originality_signature": "11-boundary-value-problems-synthesis-4",
+      "solution_anchor": "sol:11-boundary-value-problems-synthesis-4"
     },
     {
       "type": "error-diagnosis",
-      "anchor": "exr:11-boundary-value-problems-error-diagnosis",
+      "anchor": "exr:11-boundary-value-problems-error-diagnosis-5",
       "difficulty": "challenge",
-      "originality_signature": "11-boundary-value-problems-error-diagnosis-signature",
-      "solution_anchor": "sol:11-boundary-value-problems-error-diagnosis"
+      "problem": "Why reject cosine terms for zero endpoint sine data?",
+      "originality_signature": "11-boundary-value-problems-error-diagnosis-5",
+      "solution_anchor": "sol:11-boundary-value-problems-error-diagnosis-5"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:11-boundary-value-problems-routine",
-      "exercise_anchor": "exr:11-boundary-value-problems-routine",
-      "solution": "For boundary value problems, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:11-boundary-value-problems-routine-1",
+      "exercise_anchor": "exr:11-boundary-value-problems-routine-1",
+      "solution": "X_n=sin(n pi x/3), lambda_n=(n pi/3)^2."
     },
     {
-      "anchor": "sol:11-boundary-value-problems-conceptual",
-      "exercise_anchor": "exr:11-boundary-value-problems-conceptual",
-      "solution": "For boundary value problems, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:11-boundary-value-problems-conceptual-2",
+      "exercise_anchor": "exr:11-boundary-value-problems-conceptual-2",
+      "solution": "X=A+Bx and both endpoint conditions force A=B=0."
     },
     {
-      "anchor": "sol:11-boundary-value-problems-derivation",
-      "exercise_anchor": "exr:11-boundary-value-problems-derivation",
-      "solution": "For boundary value problems, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:11-boundary-value-problems-derivation-3",
+      "exercise_anchor": "exr:11-boundary-value-problems-derivation-3",
+      "solution": "T_n=e^(-k(n pi/L)^2t)."
     },
     {
-      "anchor": "sol:11-boundary-value-problems-synthesis",
-      "exercise_anchor": "exr:11-boundary-value-problems-synthesis",
-      "solution": "For boundary value problems, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:11-boundary-value-problems-synthesis-4",
+      "exercise_anchor": "exr:11-boundary-value-problems-synthesis-4",
+      "solution": "u=e^(-k pi^2t)sin(pi x)+3e^(-4k pi^2t)sin(2pi x)."
     },
     {
-      "anchor": "sol:11-boundary-value-problems-error-diagnosis",
-      "exercise_anchor": "exr:11-boundary-value-problems-error-diagnosis",
-      "solution": "For boundary value problems, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:11-boundary-value-problems-error-diagnosis-5",
+      "exercise_anchor": "exr:11-boundary-value-problems-error-diagnosis-5",
+      "solution": "cos(0)=1, so nonzero cosine terms violate the boundary condition at x=0."
     }
   ]
 }

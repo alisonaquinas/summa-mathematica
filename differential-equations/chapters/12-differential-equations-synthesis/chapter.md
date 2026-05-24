@@ -2,7 +2,9 @@
 title: Differential Equations Synthesis
 status: tested
 sources:
-  - differential-equations-repo-derived §12
+  - trench-elementary-differential-equations sections 1.1-10.7
+  - raisinghania-advanced-differential-equations Part III
+  - differential-equations-repo-derived section 1
 kg_deps:
   def:differential-equations-differential-equations-synthesis: []
   thm:differential-equations-differential-equations-synthesis-test:
@@ -16,103 +18,48 @@ exports:
 
 ## Question
 
-How should a learner use differential equations synthesis without treating it as a memorized
-formula list?
+How should a learner use differential equations synthesis without reducing it to a memorized formula?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says worked examples are enough. Another says the chapter title already tells the method. A third says checking is optional after algebra is finished.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+A differential-equations answer is correct only when the equation form, data, hypotheses, and verification all agree.
 
 ## Main Answer
 
-> [!def] Differential Equations Differential Equations Synthesis {#def:differential-equations-differential-equations-synthesis}
-> In this chapter, differential equations differential equations synthesis means the structured object or method used to handle Method routing across modeling, separable, linear first-order, exact/integrating factor.
+> [!def] Differential Equations Synthesis {#def:differential-equations-differential-equations-synthesis}
+> Synthesis means classifying the equation, matching the data type, choosing a justified method, solving or approximating, and checking the result.
 
-> [!thm] Differential Equations Differential Equations Synthesis Test {#thm:differential-equations-differential-equations-synthesis-test}
-> A solution for differential equations synthesis is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Differential Equations Synthesis Working Test {#thm:differential-equations-differential-equations-synthesis-test}
+> A valid method choice accounts for equation form, coefficient structure, data type, domain restrictions, and requested output.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Separation can lose equilibria, linear methods require linearity, Laplace methods encode initial data, and BVP methods impose endpoint compatibility. Ignoring any condition solves a different problem.
 
-The load-bearing ideas are:
+The load-bearing ideas are: method routing, symbolic solving, qualitative reasoning, numerical stepping, Laplace, systems, series, BVP checks.
 
-- Method routing across modeling
-- separable
-- linear first-order
-- exact/integrating factor
-- qualitative
-- numerical
-- second-order
-- systems
+### Decision map
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+`y'=f(t)g(y)`: separable; record equilibria first. `y'+p(t)y=g(t)`: linear; standard form first. `Mdx+Ndy=0` with `M_y=N_x`: exact. No closed form needed: direction field, phase line, or numerical method. Constant-coefficient second order: characteristic equation. Switching or impulse IVP: Laplace transform. Vector state: system eigenvalues and fundamental matrices. Endpoint data: BVP eigenfunction expansion. Local analytic solution: series or Frobenius.
 
-The recommended specification for this chapter is: Method routing across modeling, separable, linear first-order, exact/integrating factor, qualitative, numerical, second-order, systems, series, Laplace, and BVP lanes..
-The material standard is: Provides a decision map and mixed review problems; each solution begins with classification and method justification; includes checks for domains, initial/boundary data, and interpretation..
+### Mixed checks
 
-> [!example] Routine construction {#ex:12-differential-equations-synthesis-routine}
-> **Problem.** Build a small example involving Method routing across modeling.
->
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
->
-> **Steps.**
->
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
-
-> [!example] Diagnostic check {#ex:12-differential-equations-synthesis-diagnostic}
-> **Problem.** Explain how a solution can fail when handling separable.
->
-> **Setup.** Track the hypothesis or invariant before computing.
->
-> **Steps.**
->
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+`y'=ty(1-y)` is separable, but `y=0` and `y=1` must be recorded before division; the sign chart shows `y=1` stable. For `y'=t^2-y`, `y(0)=1`, one Euler step with `h=0.2` gives 0.8, and the exact route is linear integrating factor. For `y''+4y=cos2t`, resonance requires a multiplied trial. For `y''+y=u_3(t)`, zero initial data, Laplace gives `Y=e^(-3s)/(s(s^2+1))`, so `y=u_3(t)[1-cos(t-3)]`. For `X''+lambda X=0`, `X(0)=X(pi)=0`, the data are boundary data and eigenvalues are `n^2`.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Classify the equation and the data.
+2. State why the method applies.
+3. Solve while preserving constants, domains, and exceptional cases.
+4. Verify by substitution and by the initial, boundary, qualitative, numerical, or modeling check.
+5. Interpret the answer in the original variables.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is choosing a method from a surface pattern before checking hypotheses. The repair is to write one sentence before solving: `This method applies because ...`, and one sentence after solving: `This answer checks because ...`.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: examples teach only when the definition names what is being used. To the second: method names do not replace hypotheses. To the third: ODE work often creates lost equilibria, extraneous branches, wrong intervals, or data mismatches, so verification is part of the method.

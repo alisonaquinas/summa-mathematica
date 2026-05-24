@@ -1,26 +1,25 @@
 [
   {
-    "id": "ex:12-differential-equations-synthesis-routine",
-    "problem": "Build a small example involving Method routing across modeling.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:12-differential-equations-synthesis-route",
+    "problem": "Choose a method for y'+(2/t)y=t^2, y(1)=0.",
+    "setup": "First-order linear on t>0.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Use mu=t^2.",
+      "Solve (t^2y)'=t^4.",
+      "Apply y(1)=0."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "y=t^3/5-1/(5t^2).",
+    "check": "Domain is t>0 because coefficient is singular at 0."
   },
   {
-    "id": "ex:12-differential-equations-synthesis-diagnostic",
-    "problem": "Explain how a solution can fail when handling separable.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:12-differential-equations-synthesis-mixed",
+    "problem": "Classify y''+9y=delta(t-2), y(0)=0, y'(0)=1.",
+    "setup": "Second-order IVP with impulse forcing.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Use Laplace for impulse and initial data.",
+      "Do not use BVP methods."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "Laplace is the direct route because L{delta(t-2)}=e^(-2s).",
+    "check": "Data are initial values, not endpoint values."
   }
 ]

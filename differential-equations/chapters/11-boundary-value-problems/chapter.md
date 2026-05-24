@@ -2,7 +2,8 @@
 title: Boundary Value Problems
 status: tested
 sources:
-  - differential-equations-repo-derived §11
+  - raisinghania-advanced-differential-equations Part III
+  - differential-equations-repo-derived section 1
 kg_deps:
   def:differential-equations-boundary-value-problems: []
   thm:differential-equations-boundary-value-problems-test:
@@ -16,102 +17,52 @@ exports:
 
 ## Question
 
-How should a learner use boundary value problems without treating it as a memorized
-formula list?
+How should a learner use boundary value problems without reducing it to a memorized formula?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says worked examples are enough. Another says the chapter title already tells the method. A third says checking is optional after algebra is finished.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+A differential-equations answer is correct only when the equation form, data, hypotheses, and verification all agree.
 
 ## Main Answer
 
-> [!def] Differential Equations Boundary Value Problems {#def:differential-equations-boundary-value-problems}
-> In this chapter, differential equations boundary value problems means the structured object or method used to handle Boundary data versus initial data, eigenvalue BVPs, separated ODEs, eigenfunctions.
+> [!def] Boundary Value Problems {#def:differential-equations-boundary-value-problems}
+> A boundary value problem specifies conditions at boundary points; an eigenvalue BVP has nonzero solutions only for special parameter values.
 
-> [!thm] Differential Equations Boundary Value Problems Test {#thm:differential-equations-boundary-value-problems-test}
-> A solution for boundary value problems is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Boundary Value Problems Working Test {#thm:differential-equations-boundary-value-problems-test}
+> For `X''+lambda X=0`, `X(0)=X(L)=0`, nonzero solutions occur only for `lambda=(n pi/L)^2` with eigenfunctions `sin(n pi x/L)`.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> For zero or negative lambda, boundary conditions force the zero solution. For positive lambda `mu^2`, `X=Acos(mu x)+Bsin(mu x)`; `X(0)=0` gives A=0 and `X(L)=0` requires `mu L=n pi`.
 
-The load-bearing ideas are:
+The load-bearing ideas are: boundary data, eigenvalue BVPs, separated ODEs, eigenfunctions, orthogonality, Fourier coefficients, heat equation.
 
-- Boundary data versus initial data
-- eigenvalue BVPs
-- separated ODEs
-- eigenfunctions
-- orthogonality
-- Fourier coefficient expansion
-- basic separation for heat/wave/Laplace where in scope
+### Eigenvalues and orthogonality
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Solving `X''+lambda X=0`, `X(0)=X(L)=0` gives `lambda_n=(n pi/L)^2`, `X_n=sin(n pi x/L)`. For `m!=n`, `int_0^L sin(m pi x/L)sin(n pi x/L)dx=0`. Therefore an initial profile may be expanded as `f(x)=sum b_n sin(n pi x/L)`, with `b_n=(2/L)int_0^L f(x)sin(n pi x/L)dx`.
 
-The recommended specification for this chapter is: Boundary data versus initial data, eigenvalue BVPs, separated ODEs, eigenfunctions, orthogonality, Fourier coefficient expansion, and basic separation for heat/wave/Laplace where in scope..
-The material standard is: States separated ODE/eigenvalue problem; finds eigenvalues/eigenfunctions; applies boundary conditions; gives solution as an eigenfunction/Fourier series with coefficient integrals..
+### Heat equation
 
-> [!example] Routine construction {#ex:11-boundary-value-problems-routine}
-> **Problem.** Build a small example involving Boundary data versus initial data.
->
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
->
-> **Steps.**
->
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+For `u_t=k u_xx`, `u(0,t)=u(L,t)=0`, `u(x,0)=f(x)`, set `u=XT`. Separation gives `T'/(kT)=X''/X=-lambda`. Hence `u=sum b_n e^(-k(n pi/L)^2t)sin(n pi x/L)`.
 
-> [!example] Diagnostic check {#ex:11-boundary-value-problems-diagnostic}
-> **Problem.** Explain how a solution can fail when handling eigenvalue BVPs.
->
-> **Setup.** Track the hypothesis or invariant before computing.
->
-> **Steps.**
->
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+### Coefficient example
+
+For `L=1` and `f(x)=1`, `b_n=2int_0^1 sin(n pi x)dx=2(1-(-1)^n)/(n pi)`. Even modes vanish; odd modes have coefficient `4/(n pi)`.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Classify the equation and the data.
+2. State why the method applies.
+3. Solve while preserving constants, domains, and exceptional cases.
+4. Verify by substitution and by the initial, boundary, qualitative, numerical, or modeling check.
+5. Interpret the answer in the original variables.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is choosing a method from a surface pattern before checking hypotheses. The repair is to write one sentence before solving: `This method applies because ...`, and one sentence after solving: `This answer checks because ...`.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: examples teach only when the definition names what is being used. To the second: method names do not replace hypotheses. To the third: ODE work often creates lost equilibria, extraneous branches, wrong intervals, or data mismatches, so verification is part of the method.

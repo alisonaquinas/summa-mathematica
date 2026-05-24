@@ -1,26 +1,25 @@
 [
   {
-    "id": "ex:10-laplace-transform-routine",
-    "problem": "Build a small example involving Laplace definition.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:10-laplace-transform-ivp",
+    "problem": "Solve y'+2y=3, y(0)=4 by Laplace transform.",
+    "setup": "Use L{y'}=sY-y(0).",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "sY-4+2Y=3/s.",
+      "Solve for Y.",
+      "Use partial fractions."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "y=3/2+(5/2)e^(-2t).",
+    "check": "Substitution gives y'+2y=3 and y(0)=4."
   },
   {
-    "id": "ex:10-laplace-transform-diagnostic",
-    "problem": "Explain how a solution can fail when handling transform table.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:10-laplace-transform-step",
+    "problem": "Invert e^(-5s)/(s^2+4).",
+    "setup": "Use second shifting.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Identify inverse of 1/(s^2+4) as (1/2)sin2t.",
+      "Shift by 5."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "u_5(t)(1/2)sin(2(t-5)).",
+    "check": "Zero before t=5."
   }
 ]

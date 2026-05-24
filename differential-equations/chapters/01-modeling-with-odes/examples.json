@@ -1,26 +1,26 @@
 [
   {
-    "id": "ex:01-modeling-with-odes-routine",
-    "problem": "Build a small example involving Differential equation.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:01-modeling-with-odes-growth",
+    "problem": "A culture has 250 cells and grows at 18 percent per hour. Build and solve the IVP.",
+    "setup": "Let P(t) be cells after t hours. Use P'=0.18P and P(0)=250.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Separate P'/P=0.18.",
+      "Integrate ln P=0.18t+C.",
+      "Use P(0)=250."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "P(t)=250e^(0.18t).",
+    "check": "Units are cells/hour; positive coefficient gives growth."
   },
   {
-    "id": "ex:01-modeling-with-odes-diagnostic",
-    "problem": "Explain how a solution can fail when handling order.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:01-modeling-with-odes-mixing",
+    "problem": "A 40 L tank contains 10 g salt. Pure water enters and exits at 2 L/min. Model and solve salt amount.",
+    "setup": "Let S(t) be grams. Input is 0; output is 2S/40=S/20.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Write S'=-S/20.",
+      "Use S(0)=10.",
+      "Solve the separable equation."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "S(t)=10e^(-t/20).",
+    "check": "Salt decreases to 0 because no salt enters."
   }
 ]

@@ -2,7 +2,10 @@
 title: Linear First Order Equations
 status: tested
 sources:
-  - differential-equations-repo-derived §3
+  - trench-elementary-differential-equations section 2.1
+  - trench-elementary-differential-equations section 2.5
+  - trench-elementary-differential-equations section 2.6
+  - differential-equations-repo-derived section 1
 kg_deps:
   def:differential-equations-linear-first-order-equations: []
   thm:differential-equations-linear-first-order-equations-test:
@@ -16,101 +19,52 @@ exports:
 
 ## Question
 
-How should a learner use linear first order equations without treating it as a memorized
-formula list?
+How should a learner use linear first order equations without reducing it to a memorized formula?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says worked examples are enough. Another says the chapter title already tells the method. A third says checking is optional after algebra is finished.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+A differential-equations answer is correct only when the equation form, data, hypotheses, and verification all agree.
 
 ## Main Answer
 
-> [!def] Differential Equations Linear First Order Equations {#def:differential-equations-linear-first-order-equations}
-> In this chapter, differential equations linear first order equations means the structured object or method used to handle Standard form `y' + p(t)y = g(t)`, integrating factor, solution formula, distinction from separable.
+> [!def] Linear First Order Equations {#def:differential-equations-linear-first-order-equations}
+> A first-order linear equation has standard form `y'+p(t)y=g(t)` after the coefficient of `y'` is made 1.
 
-> [!thm] Differential Equations Linear First Order Equations Test {#thm:differential-equations-linear-first-order-equations-test}
-> A solution for linear first order equations is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Linear First Order Equations Working Test {#thm:differential-equations-linear-first-order-equations-test}
+> Multiplication by `mu(t)=exp(int p(t)dt)` turns `y'+p(t)y=g(t)` into `(mu y)'=mu g`.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Choose `mu` with `mu'=p mu`. Then `(mu y)'=mu y'+mu'y=mu(y'+py)=mu g`.
 
-The load-bearing ideas are:
+The load-bearing ideas are: standard form, integrating factors, IVPs, exact equations, Bernoulli reduction, method selection.
 
-- Standard form `y' + p(t)y = g(t)`
-- integrating factor
-- solution formula
-- distinction from separable
-- exact
-- nonlinear transformed forms
+### Derivation and IVP
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+The integrating factor is not guessed from the right side. It is chosen so product rule matches the left side. For `y'+2y=e^t`, `y(0)=1`, `mu=e^(2t)`, so `(e^(2t)y)'=e^(3t)`. Integrating gives `y=e^t/3+Ce^(-2t)`, and `C=2/3`.
 
-The recommended specification for this chapter is: Standard form `y' + p(t)y = g(t)`, integrating factor, solution formula, and distinction from separable, exact, and nonlinear transformed forms..
-The material standard is: Derives and uses integrating factors; solves at least one IVP; includes method-selection contrast with separable and exact equations..
+### Method routing
 
-> [!example] Routine construction {#ex:03-linear-first-order-equations-routine}
-> **Problem.** Build a small example involving Standard form `y' + p(t)y = g(t)`.
->
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
->
-> **Steps.**
->
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+Separable: `y'=f(t)g(y)`. Linear: `y'+p(t)y=g(t)`. Exact: `Mdx+Ndy=0` with `M_y=N_x`. Bernoulli: `y'+p(t)y=q(t)y^n`, reduced by `v=y^(1-n)` when `y!=0`.
 
-> [!example] Diagnostic check {#ex:03-linear-first-order-equations-diagnostic}
-> **Problem.** Explain how a solution can fail when handling integrating factor.
->
-> **Setup.** Track the hypothesis or invariant before computing.
->
-> **Steps.**
->
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+### Bernoulli example
+
+For `y'+y=ty^2`, divide by `y^2` and set `v=1/y`. Since `v'=-y'/y^2`, the equation becomes `v'-v=-t`, a linear first-order equation.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Classify the equation and the data.
+2. State why the method applies.
+3. Solve while preserving constants, domains, and exceptional cases.
+4. Verify by substitution and by the initial, boundary, qualitative, numerical, or modeling check.
+5. Interpret the answer in the original variables.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is choosing a method from a surface pattern before checking hypotheses. The repair is to write one sentence before solving: `This method applies because ...`, and one sentence after solving: `This answer checks because ...`.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: examples teach only when the definition names what is being used. To the second: method names do not replace hypotheses. To the third: ODE work often creates lost equilibria, extraneous branches, wrong intervals, or data mismatches, so verification is part of the method.

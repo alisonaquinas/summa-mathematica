@@ -2,65 +2,70 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:07-systems-of-equations-routine",
+      "anchor": "exr:07-systems-of-equations-routine-1",
       "difficulty": "routine",
-      "originality_signature": "07-systems-of-equations-routine-signature",
-      "solution_anchor": "sol:07-systems-of-equations-routine"
+      "problem": "Solve x'=[[1,0],[0,2]]x.",
+      "originality_signature": "07-systems-of-equations-routine-1",
+      "solution_anchor": "sol:07-systems-of-equations-routine-1"
     },
     {
       "type": "conceptual",
-      "anchor": "exr:07-systems-of-equations-conceptual",
+      "anchor": "exr:07-systems-of-equations-conceptual-2",
       "difficulty": "medium",
-      "originality_signature": "07-systems-of-equations-conceptual-signature",
-      "solution_anchor": "sol:07-systems-of-equations-conceptual"
+      "problem": "What makes Phi(t) fundamental?",
+      "originality_signature": "07-systems-of-equations-conceptual-2",
+      "solution_anchor": "sol:07-systems-of-equations-conceptual-2"
     },
     {
       "type": "derivation",
-      "anchor": "exr:07-systems-of-equations-derivation",
+      "anchor": "exr:07-systems-of-equations-derivation-3",
       "difficulty": "medium",
-      "originality_signature": "07-systems-of-equations-derivation-signature",
-      "solution_anchor": "sol:07-systems-of-equations-derivation"
+      "problem": "Write real solutions for A=[[0,-1],[1,0]].",
+      "originality_signature": "07-systems-of-equations-derivation-3",
+      "solution_anchor": "sol:07-systems-of-equations-derivation-3"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:07-systems-of-equations-synthesis",
+      "anchor": "exr:07-systems-of-equations-synthesis-4",
       "difficulty": "medium",
-      "originality_signature": "07-systems-of-equations-synthesis-signature",
-      "solution_anchor": "sol:07-systems-of-equations-synthesis"
+      "problem": "Solve x1'=2x1+e^(2t), x2'=-x2.",
+      "originality_signature": "07-systems-of-equations-synthesis-4",
+      "solution_anchor": "sol:07-systems-of-equations-synthesis-4"
     },
     {
       "type": "error-diagnosis",
-      "anchor": "exr:07-systems-of-equations-error-diagnosis",
+      "anchor": "exr:07-systems-of-equations-error-diagnosis-5",
       "difficulty": "challenge",
-      "originality_signature": "07-systems-of-equations-error-diagnosis-signature",
-      "solution_anchor": "sol:07-systems-of-equations-error-diagnosis"
+      "problem": "Why not use two copies of the same eigenvector?",
+      "originality_signature": "07-systems-of-equations-error-diagnosis-5",
+      "solution_anchor": "sol:07-systems-of-equations-error-diagnosis-5"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:07-systems-of-equations-routine",
-      "exercise_anchor": "exr:07-systems-of-equations-routine",
-      "solution": "For systems of equations, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:07-systems-of-equations-routine-1",
+      "exercise_anchor": "exr:07-systems-of-equations-routine-1",
+      "solution": "x=C1e^t(1,0)+C2e^(2t)(0,1)."
     },
     {
-      "anchor": "sol:07-systems-of-equations-conceptual",
-      "exercise_anchor": "exr:07-systems-of-equations-conceptual",
-      "solution": "For systems of equations, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:07-systems-of-equations-conceptual-2",
+      "exercise_anchor": "exr:07-systems-of-equations-conceptual-2",
+      "solution": "Its columns solve the homogeneous system and det Phi is nonzero."
     },
     {
-      "anchor": "sol:07-systems-of-equations-derivation",
-      "exercise_anchor": "exr:07-systems-of-equations-derivation",
-      "solution": "For systems of equations, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:07-systems-of-equations-derivation-3",
+      "exercise_anchor": "exr:07-systems-of-equations-derivation-3",
+      "solution": "(cos t,sin t) and (-sin t,cos t)."
     },
     {
-      "anchor": "sol:07-systems-of-equations-synthesis",
-      "exercise_anchor": "exr:07-systems-of-equations-synthesis",
-      "solution": "For systems of equations, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:07-systems-of-equations-synthesis-4",
+      "exercise_anchor": "exr:07-systems-of-equations-synthesis-4",
+      "solution": "x1=C1e^(2t)+te^(2t), x2=C2e^(-t)."
     },
     {
-      "anchor": "sol:07-systems-of-equations-error-diagnosis",
-      "exercise_anchor": "exr:07-systems-of-equations-error-diagnosis",
-      "solution": "For systems of equations, name the object, list the hypotheses, perform the indicated construction, and verify the answer against the defining condition."
+      "anchor": "sol:07-systems-of-equations-error-diagnosis-5",
+      "exercise_anchor": "exr:07-systems-of-equations-error-diagnosis-5",
+      "solution": "The columns are dependent, so no fundamental matrix results."
     }
   ]
 }

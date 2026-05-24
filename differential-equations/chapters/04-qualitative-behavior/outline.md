@@ -2,23 +2,30 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on qualitative behavior.
+Teach qualitative behavior with definitions, method hypotheses, worked examples, verification, and exercises.
 
 ## Sequence
 
-- Direction fields
-- solution curves
+- Definition and working theorem
+- Source-aligned method scope
+- Worked routine example
+- Worked edge-case or diagnostic example
+- Verification and interpretation
+- Practice set with solutions
+
+## Load-Bearing Topics
+
+- direction fields
 - equilibria
+- phase lines
 - stability
-- autonomous equations
-- existence/uniqueness warnings
-- singular regions
-- worked routine example
-- diagnostic example
-- practice with verification
+- existence/uniqueness
+- Euler
+- improved Euler
+- Runge-Kutta
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can classify when the method applies.
+- The learner can execute the method on concrete data.
+- The learner can verify or reject a candidate answer.

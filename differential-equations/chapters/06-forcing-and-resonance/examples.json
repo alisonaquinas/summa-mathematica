@@ -1,26 +1,25 @@
 [
   {
-    "id": "ex:06-forcing-and-resonance-routine",
-    "problem": "Build a small example involving Undetermined coefficients.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:06-forcing-and-resonance-steady",
+    "problem": "Find steady-state form for y''+4y'+13y=5cos2t.",
+    "setup": "Try A cos2t+B sin2t.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Substitute the trial.",
+      "Collect cos and sin terms.",
+      "Solve 9A+8B=5, -8A+9B=0."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "A=45/145, B=40/145.",
+    "check": "Damping makes the homogeneous part transient."
   },
   {
-    "id": "ex:06-forcing-and-resonance-diagnostic",
-    "problem": "Explain how a solution can fail when handling variation of parameters.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:06-forcing-and-resonance-resonance",
+    "problem": "Find resonant particular solution for y''+16y=cos4t.",
+    "setup": "Use At sin4t.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Substitute into y''+16y.",
+      "Set 8A=1."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "y_p=(t/8)sin4t.",
+    "check": "The factor t marks ideal resonance."
   }
 ]

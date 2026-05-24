@@ -1,7 +1,7 @@
 # Source Map
 
-- Clean-room source: `differential-equations-repo-derived` §3.
-- Boundary source: standard syllabus scope for linear first order equations was checked for
-  topic coverage only.
-- Load-bearing topics: Standard form `y' + p(t)y = g(t)`, integrating factor, solution formula, distinction from separable, exact, nonlinear transformed forms.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+- Clean-room spine: `differential-equations-repo-derived` section 1.
+- Boundary/source alignment: Trench sections 2.1, 2.5, 2.6.
+- Load-bearing topics: standard form, integrating factors, IVPs, exact equations, Bernoulli reduction, method selection.
+- Chapter anchors: `def:differential-equations-linear-first-order-equations`, `thm:differential-equations-linear-first-order-equations-test`.
+- Rights status: repository-owned synthesis, boundary-checked against local source notes and source manifests; no restricted prose copied.

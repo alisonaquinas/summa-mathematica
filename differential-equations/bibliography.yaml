@@ -10,3 +10,33 @@ differential-equations-repo-derived:
   license: repository-owned
   access_date: '2026-05-21'
   note: Repository-owned clean-room source notes.
+trench-elementary-differential-equations:
+  title: Elementary Differential Equations
+  author: William F. Trench
+  year: 2013
+  manifest: source-pdf-manifest
+  key: trench-elementary-differential-equations
+  source_role: boundary-check
+  rights_class: restricted-reference
+  access_date: '2026-05-24'
+  note: Local AIM/Trench source used for section-level boundary checks only; chapter prose and examples are clean-room synthesis.
+raisinghania-advanced-differential-equations:
+  title: Advanced Differential Equations
+  author: Dr. M.D. Raisinghania
+  year: 2015
+  manifest: source-pdf-manifest
+  key: raisinghania-advanced-differential-equations
+  source_role: boundary-check
+  rights_class: restricted-reference
+  access_date: '2026-05-24'
+  note: Local PDE/BVP/Laplace reference used for boundary-value and transform scope checks only.
+mat-504-advanced-differential-equations-1:
+  title: Advanced Differential Equations-I
+  author: Uttarakhand Open University, Department of Mathematics
+  year: 2023
+  manifest: source-pdf-manifest
+  key: mat-504-advanced-differential-equations-1
+  source_role: boundary-check
+  rights_class: restricted-reference
+  access_date: '2026-05-24'
+  note: Local advanced ODE source used for singular-point and Frobenius boundary checks only.

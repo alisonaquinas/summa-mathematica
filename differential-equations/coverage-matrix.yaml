@@ -2,115 +2,121 @@ sources:
 - key: differential-equations-repo-derived
   role: conceptual-spine
   rights_class: repo-derived
+- key: trench-elementary-differential-equations
+  role: boundary-check
+  rights_class: restricted-reference
+- key: raisinghania-advanced-differential-equations
+  role: boundary-check
+  rights_class: restricted-reference
+- key: mat-504-advanced-differential-equations-1
+  role: boundary-check
+  rights_class: restricted-reference
 topics:
 - id: topic-modeling-with-odes
-  source: differential-equations-repo-derived
-  source_note: Repo-derived source records the teaching intent for Modeling With Odes.
+  source: trench-elementary-differential-equations
+  source_note: Trench sections 1.1, 1.2, 4.1, 4.2 boundary-checks the chapter scope and worked-method coverage.
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: boundary-check
   summa_targets:
   - 01-modeling-with-odes#def:differential-equations-modeling-with-odes
   - 01-modeling-with-odes#thm:differential-equations-modeling-with-odes-test
 - id: topic-separable-equations
-  source: differential-equations-repo-derived
-  source_note: Repo-derived source records the teaching intent for Separable Equations.
+  source: trench-elementary-differential-equations
+  source_note: Trench sections 2.2, 2.4 boundary-checks the chapter scope and worked-method coverage.
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: boundary-check
   summa_targets:
   - 02-separable-equations#def:differential-equations-separable-equations
   - 02-separable-equations#thm:differential-equations-separable-equations-test
 - id: topic-linear-first-order-equations
-  source: differential-equations-repo-derived
-  source_note: Repo-derived source records the teaching intent for Linear First Order
-    Equations.
+  source: trench-elementary-differential-equations
+  source_note: Trench sections 2.1, 2.5, 2.6 boundary-checks the chapter scope and worked-method coverage.
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: boundary-check
   summa_targets:
   - 03-linear-first-order-equations#def:differential-equations-linear-first-order-equations
   - 03-linear-first-order-equations#thm:differential-equations-linear-first-order-equations-test
 - id: topic-qualitative-behavior
-  source: differential-equations-repo-derived
-  source_note: Repo-derived source records the teaching intent for Qualitative Behavior.
+  source: trench-elementary-differential-equations
+  source_note: Trench sections 1.3, 2.3, 3.1-3.3, 4.4 boundary-checks the chapter scope and worked-method coverage.
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: boundary-check
   summa_targets:
   - 04-qualitative-behavior#def:differential-equations-qualitative-behavior
   - 04-qualitative-behavior#thm:differential-equations-qualitative-behavior-test
 - id: topic-second-order-equations
-  source: differential-equations-repo-derived
-  source_note: Repo-derived source records the teaching intent for Second Order Equations.
+  source: trench-elementary-differential-equations
+  source_note: Trench sections 5.1-5.7 boundary-checks the chapter scope and worked-method coverage.
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: boundary-check
   summa_targets:
   - 05-second-order-equations#def:differential-equations-second-order-equations
   - 05-second-order-equations#thm:differential-equations-second-order-equations-test
 - id: topic-forcing-and-resonance
-  source: differential-equations-repo-derived
-  source_note: Repo-derived source records the teaching intent for Forcing And Resonance.
+  source: trench-elementary-differential-equations
+  source_note: Trench sections 5.4, 5.5, 6.1-6.3 boundary-checks the chapter scope and worked-method coverage.
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: boundary-check
   summa_targets:
   - 06-forcing-and-resonance#def:differential-equations-forcing-and-resonance
   - 06-forcing-and-resonance#thm:differential-equations-forcing-and-resonance-test
 - id: topic-systems-of-equations
-  source: differential-equations-repo-derived
-  source_note: Repo-derived source records the teaching intent for Systems Of Equations.
+  source: trench-elementary-differential-equations
+  source_note: Trench sections 10.1-10.7 boundary-checks the chapter scope and worked-method coverage.
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: boundary-check
   summa_targets:
   - 07-systems-of-equations#def:differential-equations-systems-of-equations
   - 07-systems-of-equations#thm:differential-equations-systems-of-equations-test
 - id: topic-phase-plane
-  source: differential-equations-repo-derived
-  source_note: Repo-derived source records the teaching intent for Phase Plane.
+  source: trench-elementary-differential-equations
+  source_note: Trench sections 4.4, 10.1-10.6 boundary-checks the chapter scope and worked-method coverage.
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: boundary-check
   summa_targets:
   - 08-phase-plane#def:differential-equations-phase-plane
   - 08-phase-plane#thm:differential-equations-phase-plane-test
 - id: topic-series-solutions
-  source: differential-equations-repo-derived
-  source_note: Repo-derived source records the teaching intent for Series Solutions.
+  source: mat-504-advanced-differential-equations-1
+  source_note: Trench sections 7.1-7.7 and MAT-504 singular-point notes boundary-checks the chapter scope and worked-method coverage.
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: boundary-check
   summa_targets:
   - 09-series-solutions#def:differential-equations-series-solutions
   - 09-series-solutions#thm:differential-equations-series-solutions-test
 - id: topic-laplace-transform
-  source: differential-equations-repo-derived
-  source_note: Repo-derived source records the teaching intent for Laplace Transform.
+  source: trench-elementary-differential-equations
+  source_note: Trench sections 8.1-8.8 and Raisinghania Part IV-A boundary-checks the chapter scope and worked-method coverage.
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: boundary-check
   summa_targets:
   - 10-laplace-transform#def:differential-equations-laplace-transform
   - 10-laplace-transform#thm:differential-equations-laplace-transform-test
 - id: topic-boundary-value-problems
-  source: differential-equations-repo-derived
-  source_note: Repo-derived source records the teaching intent for Boundary Value
-    Problems.
+  source: raisinghania-advanced-differential-equations
+  source_note: Raisinghania Part III and PDE source notes Part III boundary-checks the chapter scope and worked-method coverage.
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: boundary-check
   summa_targets:
   - 11-boundary-value-problems#def:differential-equations-boundary-value-problems
   - 11-boundary-value-problems#thm:differential-equations-boundary-value-problems-test
 - id: topic-differential-equations-synthesis
-  source: differential-equations-repo-derived
-  source_note: Repo-derived source records the teaching intent for Differential Equations
-    Synthesis.
+  source: trench-elementary-differential-equations
+  source_note: Trench sections 1.1-10.7 and Raisinghania Part III boundary-checks the chapter scope and worked-method coverage.
   status: covered
   required: true
-  source_use: conceptual-spine
+  source_use: boundary-check
   summa_targets:
   - 12-differential-equations-synthesis#def:differential-equations-differential-equations-synthesis
   - 12-differential-equations-synthesis#thm:differential-equations-differential-equations-synthesis-test

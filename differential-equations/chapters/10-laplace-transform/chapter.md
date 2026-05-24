@@ -2,7 +2,9 @@
 title: Laplace Transform
 status: tested
 sources:
-  - differential-equations-repo-derived §10
+  - trench-elementary-differential-equations sections 8.1-8.8
+  - raisinghania-advanced-differential-equations Part IV-A
+  - differential-equations-repo-derived section 1
 kg_deps:
   def:differential-equations-laplace-transform: []
   thm:differential-equations-laplace-transform-test:
@@ -16,103 +18,48 @@ exports:
 
 ## Question
 
-How should a learner use laplace transform without treating it as a memorized
-formula list?
+How should a learner use laplace transform without reducing it to a memorized formula?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says worked examples are enough. Another says the chapter title already tells the method. A third says checking is optional after algebra is finished.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+A differential-equations answer is correct only when the equation form, data, hypotheses, and verification all agree.
 
 ## Main Answer
 
-> [!def] Differential Equations Laplace Transform {#def:differential-equations-laplace-transform}
-> In this chapter, differential equations laplace transform means the structured object or method used to handle Laplace definition, transform table, derivative transforms with initial conditions, inverse transforms.
+> [!def] Laplace Transform {#def:differential-equations-laplace-transform}
+> The Laplace transform is `F(s)=int_0^infinity e^(-st)f(t)dt` when the integral converges.
 
-> [!thm] Differential Equations Laplace Transform Test {#thm:differential-equations-laplace-transform-test}
-> A solution for laplace transform is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Laplace Transform Working Test {#thm:differential-equations-laplace-transform-test}
+> For suitable y, `L{y'}=sY-y(0)` and `L{y''}=s^2Y-sy(0)-y'(0)`, so constant-coefficient IVPs become algebraic equations for Y.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Integration by parts moves derivatives from y onto the exponential kernel and produces boundary terms at t=0; convergence removes the infinite endpoint term.
 
-The load-bearing ideas are:
+The load-bearing ideas are: Laplace definition, table, inverse transforms, derivative transforms, partial fractions, unit step, impulse, convolution, IVPs.
 
-- Laplace definition
-- transform table
-- derivative transforms with initial conditions
-- inverse transforms
-- partial fractions
-- shifting
-- unit step
-- impulse
+### Table and IVP
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+Basic entries: `L{1}=1/s`, `L{e^(at)}=1/(s-a)`, `L{cos bt}=s/(s^2+b^2)`, `L{sin bt}=b/(s^2+b^2)`. For `y''+3y'+2y=0`, `y(0)=1`, `y'(0)=0`, transform gives `(s^2Y-s)+3(sY-1)+2Y=0`, so `Y=(s+3)/[(s+1)(s+2)] = 2/(s+1)-1/(s+2)`. Thus `y=2e^(-t)-e^(-2t)`.
 
-The recommended specification for this chapter is: Laplace definition, transform table, derivative transforms with initial conditions, inverse transforms, partial fractions, shifting, unit step, impulse, convolution, and IVP solving..
-The material standard is: Solves IVPs in transform domain; shows `Y(s)` algebra and inverse transform; includes step/piecewise or impulse forcing; verifies initial data..
+### Step, convolution, impulse
 
-> [!example] Routine construction {#ex:10-laplace-transform-routine}
-> **Problem.** Build a small example involving Laplace definition.
->
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
->
-> **Steps.**
->
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
-
-> [!example] Diagnostic check {#ex:10-laplace-transform-diagnostic}
-> **Problem.** Explain how a solution can fail when handling transform table.
->
-> **Setup.** Track the hypothesis or invariant before computing.
->
-> **Steps.**
->
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+For `y'+y=u_2(t)`, `y(0)=0`, transform gives `Y=e^(-2s)/(s(s+1))`, hence `y=u_2(t)[1-e^(-(t-2))]`. If `Y=1/[s(s^2+1)]`, convolution gives `y=int_0^t sin tau d tau=1-cos t`. For `y'+y=delta(t-3)`, `Y=e^(-3s)/(s+1)`, so `y=u_3(t)e^(-(t-3))`.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Classify the equation and the data.
+2. State why the method applies.
+3. Solve while preserving constants, domains, and exceptional cases.
+4. Verify by substitution and by the initial, boundary, qualitative, numerical, or modeling check.
+5. Interpret the answer in the original variables.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is choosing a method from a surface pattern before checking hypotheses. The repair is to write one sentence before solving: `This method applies because ...`, and one sentence after solving: `This answer checks because ...`.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: examples teach only when the definition names what is being used. To the second: method names do not replace hypotheses. To the third: ODE work often creates lost equilibria, extraneous branches, wrong intervals, or data mismatches, so verification is part of the method.

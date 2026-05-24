@@ -2,7 +2,8 @@
 title: Forcing And Resonance
 status: tested
 sources:
-  - differential-equations-repo-derived §6
+  - trench-elementary-differential-equations sections 5.4, 5.5, 6.1-6.3
+  - differential-equations-repo-derived section 1
 kg_deps:
   def:differential-equations-forcing-and-resonance: []
   thm:differential-equations-forcing-and-resonance-test:
@@ -16,102 +17,52 @@ exports:
 
 ## Question
 
-How should a learner use forcing and resonance without treating it as a memorized
-formula list?
+How should a learner use forcing and resonance without reducing it to a memorized formula?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says worked examples are enough. Another says the chapter title already tells the method. A third says checking is optional after algebra is finished.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+A differential-equations answer is correct only when the equation form, data, hypotheses, and verification all agree.
 
 ## Main Answer
 
-> [!def] Differential Equations Forcing And Resonance {#def:differential-equations-forcing-and-resonance}
-> In this chapter, differential equations forcing and resonance means the structured object or method used to handle Undetermined coefficients, variation of parameters, forcing terms, resonance.
+> [!def] Forcing And Resonance {#def:differential-equations-forcing-and-resonance}
+> A forced oscillator has form `my''+cy'+ky=F(t)`, with inertia, damping, restoring force, and external forcing.
 
-> [!thm] Differential Equations Forcing And Resonance Test {#thm:differential-equations-forcing-and-resonance-test}
-> A solution for forcing and resonance is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Forcing And Resonance Working Test {#thm:differential-equations-forcing-and-resonance-test}
+> With positive damping and periodic forcing, the homogeneous solution is transient and a periodic particular solution is the steady-state response.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Positive damping gives homogeneous exponents with negative real part, so those terms decay. The particular solution remains tied to the forcing frequency.
 
-The load-bearing ideas are:
+The load-bearing ideas are: forced oscillators, damping, transient, steady state, resonance, beats, springs, RLC circuits.
 
-- Undetermined coefficients
-- variation of parameters
-- forcing terms
-- resonance
-- beats
-- steady-state versus transient behavior
-- spring/RLC applications
+### Forced spring
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+For `y''+2y'+5y=10cos t`, homogeneous roots are `-1 +/- 2i`, so `y_h=e^(-t)(C1cos2t+C2sin2t)`. Try `y_p=Acos t+Bsin t`. Substitution gives equations `4A+2B=10` and `-2A+4B=0`, so `A=2`, `B=1`. The transient is the exponential term; steady state is `2cos t+sin t`.
 
-The recommended specification for this chapter is: Undetermined coefficients, variation of parameters, forcing terms, resonance, beats, steady-state versus transient behavior, and spring/RLC applications..
-The material standard is: Includes forced oscillator or circuit examples; shows particular-solution method choice; identifies resonance conditions and interprets parameters physically..
+### Resonance and beats
 
-> [!example] Routine construction {#ex:06-forcing-and-resonance-routine}
-> **Problem.** Build a small example involving Undetermined coefficients.
->
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
->
-> **Steps.**
->
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+For `y''+9y=cos3t`, forcing frequency equals natural frequency. Try `At sin3t`; substitution gives `6Acos3t`, so `y_p=(t/6)sin3t`. For `cos3.2t`, frequencies 3 and 3.2 interfere, producing beats rather than exact resonance.
 
-> [!example] Diagnostic check {#ex:06-forcing-and-resonance-diagnostic}
-> **Problem.** Explain how a solution can fail when handling variation of parameters.
->
-> **Setup.** Track the hypothesis or invariant before computing.
->
-> **Steps.**
->
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+### RLC analogy
+
+A series RLC circuit satisfies `Lq''+Rq'+(1/C)q=E(t)`. Inductance acts like mass, resistance like damping, reciprocal capacitance like spring stiffness, and voltage like forcing.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Classify the equation and the data.
+2. State why the method applies.
+3. Solve while preserving constants, domains, and exceptional cases.
+4. Verify by substitution and by the initial, boundary, qualitative, numerical, or modeling check.
+5. Interpret the answer in the original variables.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is choosing a method from a surface pattern before checking hypotheses. The repair is to write one sentence before solving: `This method applies because ...`, and one sentence after solving: `This answer checks because ...`.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: examples teach only when the definition names what is being used. To the second: method names do not replace hypotheses. To the third: ODE work often creates lost equilibria, extraneous branches, wrong intervals, or data mismatches, so verification is part of the method.

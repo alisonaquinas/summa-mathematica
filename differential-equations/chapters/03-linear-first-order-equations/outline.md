@@ -2,22 +2,28 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on linear first order equations.
+Teach linear first order equations with definitions, method hypotheses, worked examples, verification, and exercises.
 
 ## Sequence
 
-- Standard form `y' + p(t)y = g(t)`
-- integrating factor
-- solution formula
-- distinction from separable
-- exact
-- nonlinear transformed forms
-- worked routine example
-- diagnostic example
-- practice with verification
+- Definition and working theorem
+- Source-aligned method scope
+- Worked routine example
+- Worked edge-case or diagnostic example
+- Verification and interpretation
+- Practice set with solutions
+
+## Load-Bearing Topics
+
+- standard form
+- integrating factors
+- IVPs
+- exact equations
+- Bernoulli reduction
+- method selection
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can classify when the method applies.
+- The learner can execute the method on concrete data.
+- The learner can verify or reject a candidate answer.

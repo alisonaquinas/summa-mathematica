@@ -2,23 +2,29 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on second order equations.
+Teach second order equations with definitions, method hypotheses, worked examples, verification, and exercises.
 
 ## Sequence
 
-- Linear second-order structure
-- homogeneous/nonhomogeneous split
-- characteristic equations
-- real/repeated/complex roots
-- fundamental solutions
-- Wronskian idea
+- Definition and working theorem
+- Source-aligned method scope
+- Worked routine example
+- Worked edge-case or diagnostic example
+- Verification and interpretation
+- Practice set with solutions
+
+## Load-Bearing Topics
+
+- linear second-order equations
+- characteristic roots
+- Wronskian
 - IVPs
-- worked routine example
-- diagnostic example
-- practice with verification
+- undetermined coefficients
+- reduction of order
+- variation of parameters
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can classify when the method applies.
+- The learner can execute the method on concrete data.
+- The learner can verify or reject a candidate answer.

@@ -1,26 +1,25 @@
 [
   {
-    "id": "ex:11-boundary-value-problems-routine",
-    "problem": "Build a small example involving Boundary data versus initial data.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:11-boundary-value-problems-eigen",
+    "problem": "Find eigenvalues for X''+lambda X=0, X(0)=X(2)=0.",
+    "setup": "Use L=2.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Nonzero sine solutions require mu L=n pi.",
+      "mu=n pi/2.",
+      "Square."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "lambda_n=(n pi/2)^2, X_n=sin(n pi x/2).",
+    "check": "Endpoint values are zero."
   },
   {
-    "id": "ex:11-boundary-value-problems-diagnostic",
-    "problem": "Explain how a solution can fail when handling eigenvalue BVPs.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:11-boundary-value-problems-coeff",
+    "problem": "Find sine coefficient b_n for f(x)=1 on 0<x<1.",
+    "setup": "b_n=2int_0^1 sin(n pi x)dx.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Integrate.",
+      "Evaluate endpoints."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "b_n=2(1-(-1)^n)/(n pi).",
+    "check": "Even coefficients vanish."
   }
 ]

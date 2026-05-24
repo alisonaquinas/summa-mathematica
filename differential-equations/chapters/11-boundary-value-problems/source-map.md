@@ -1,7 +1,7 @@
 # Source Map
 
-- Clean-room source: `differential-equations-repo-derived` §11.
-- Boundary source: standard syllabus scope for boundary value problems was checked for
-  topic coverage only.
-- Load-bearing topics: Boundary data versus initial data, eigenvalue BVPs, separated ODEs, eigenfunctions, orthogonality, Fourier coefficient expansion, basic separation for heat/wave/Laplace where in scope.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+- Clean-room spine: `differential-equations-repo-derived` section 1.
+- Boundary/source alignment: Raisinghania Part III and PDE source notes Part III.
+- Load-bearing topics: boundary data, eigenvalue BVPs, separated ODEs, eigenfunctions, orthogonality, Fourier coefficients, heat equation.
+- Chapter anchors: `def:differential-equations-boundary-value-problems`, `thm:differential-equations-boundary-value-problems-test`.
+- Rights status: repository-owned synthesis, boundary-checked against local source notes and source manifests; no restricted prose copied.

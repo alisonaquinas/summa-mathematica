@@ -1,26 +1,26 @@
 [
   {
-    "id": "ex:03-linear-first-order-equations-routine",
-    "problem": "Build a small example involving Standard form `y' + p(t)y = g(t)`.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:03-linear-first-order-equations-ivp",
+    "problem": "Solve y'-3y=6, y(0)=1.",
+    "setup": "Standard form has p=-3 and mu=e^(-3t).",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Multiply by e^(-3t).",
+      "Use (e^(-3t)y)'=6e^(-3t).",
+      "Apply y(0)=1."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "y=-2+3e^(3t).",
+    "check": "Substitution gives y'-3y=6."
   },
   {
-    "id": "ex:03-linear-first-order-equations-diagnostic",
-    "problem": "Explain how a solution can fail when handling integrating factor.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:03-linear-first-order-equations-classify",
+    "problem": "Classify y'=xy, y'+xy=sin x, and (2xy)dx+x^2dy=0.",
+    "setup": "Use separable, linear, and exact tests.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Check product form.",
+      "Check linear standard form.",
+      "Compare M_y and N_x."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "First is separable and linear; second is linear; third is exact because M_y=N_x=2x.",
+    "check": "Classification happens before solving."
   }
 ]

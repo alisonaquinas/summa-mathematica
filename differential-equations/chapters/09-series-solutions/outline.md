@@ -2,24 +2,30 @@
 
 ## Aim
 
-Replace the generic scaffold with a topic-specific chapter on series solutions.
+Teach series solutions with definitions, method hypotheses, worked examples, verification, and exercises.
 
 ## Sequence
 
-- Power series review
+- Definition and working theorem
+- Source-aligned method scope
+- Worked routine example
+- Worked edge-case or diagnostic example
+- Verification and interpretation
+- Practice set with solutions
+
+## Load-Bearing Topics
+
+- power series
 - ordinary points
 - recurrence relations
-- radius/local validity
-- singular
-- regular singular points
+- local radius
 - Euler equations
-- Frobenius setup
-- worked routine example
-- diagnostic example
-- practice with verification
+- regular singular points
+- Frobenius
+- indicial equations
 
 ## Transfer Checks
 
-- The learner can name the object and hypotheses.
-- The learner can perform a representative construction.
-- The learner can reject a near-miss by citing the failed condition.
+- The learner can classify when the method applies.
+- The learner can execute the method on concrete data.
+- The learner can verify or reject a candidate answer.

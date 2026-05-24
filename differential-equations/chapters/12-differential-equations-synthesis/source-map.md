@@ -1,7 +1,7 @@
 # Source Map
 
-- Clean-room source: `differential-equations-repo-derived` §12.
-- Boundary source: standard syllabus scope for differential equations synthesis was checked for
-  topic coverage only.
-- Load-bearing topics: Method routing across modeling, separable, linear first-order, exact/integrating factor, qualitative, numerical, second-order, systems.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+- Clean-room spine: `differential-equations-repo-derived` section 1.
+- Boundary/source alignment: Trench sections 1.1-10.7 and Raisinghania Part III.
+- Load-bearing topics: method routing, symbolic solving, qualitative reasoning, numerical stepping, Laplace, systems, series, BVP checks.
+- Chapter anchors: `def:differential-equations-differential-equations-synthesis`, `thm:differential-equations-differential-equations-synthesis-test`.
+- Rights status: repository-owned synthesis, boundary-checked against local source notes and source manifests; no restricted prose copied.

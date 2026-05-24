@@ -1,26 +1,25 @@
 [
   {
-    "id": "ex:08-phase-plane-routine",
-    "problem": "Build a small example involving Phase plane.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:08-phase-plane-nullclines",
+    "problem": "Find equilibria for x'=x(3-x-y), y'=y(1-x).",
+    "setup": "Set both right sides to zero.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "x'=0 gives x=0 or x+y=3.",
+      "y'=0 gives y=0 or x=1.",
+      "Intersect."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "(0,0), (3,0), and (1,2).",
+    "check": "Each makes both derivatives zero."
   },
   {
-    "id": "ex:08-phase-plane-diagnostic",
-    "problem": "Explain how a solution can fail when handling nullclines.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:08-phase-plane-classify",
+    "problem": "Classify A=[[0,1],[-2,-3]].",
+    "setup": "Use characteristic equation.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "lambda^2+3lambda+2=0.",
+      "Roots are -1 and -2."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "Stable node.",
+    "check": "Both eigenvalues are real negative."
   }
 ]

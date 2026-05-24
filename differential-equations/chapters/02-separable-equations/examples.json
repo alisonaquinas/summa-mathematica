@@ -1,26 +1,26 @@
 [
   {
-    "id": "ex:02-separable-equations-routine",
-    "problem": "Build a small example involving Recognition of separable form.",
-    "setup": "Name the object, the allowed operation, and the condition to be\nchecked.",
+    "id": "ex:02-separable-equations-explicit",
+    "problem": "Solve dy/dx=4xy, y(0)=2.",
+    "setup": "Use dy/y=4x dx.",
     "steps": [
-      "Write the relevant definition in the notation of the problem.",
-      "Perform the computation or construction in that notation.",
-      "Compare the result with the original condition."
+      "Integrate ln|y|=2x^2+C.",
+      "Write y=Ce^(2x^2).",
+      "Apply y(0)=2."
     ],
-    "answer": "The result is accepted only after the defining condition is\nverified.",
-    "check": "The check uses the chapter criterion rather than pattern matching."
+    "answer": "y=2e^(2x^2).",
+    "check": "Differentiate to get 4xy."
   },
   {
-    "id": "ex:02-separable-equations-diagnostic",
-    "problem": "Explain how a solution can fail when handling separation.",
-    "setup": "Track the hypothesis or invariant before computing.",
+    "id": "ex:02-separable-equations-equilibrium",
+    "problem": "Solve y'=y(1-y) and name lost constant solutions.",
+    "setup": "Check factors before division.",
     "steps": [
-      "Identify the tempting but invalid shortcut.",
-      "State which hypothesis, dimension, domain, or compatibility condition it",
-      "Repair the solution by returning to the definition."
+      "Record y=0 and y=1.",
+      "Separate dy/[y(1-y)]=dt.",
+      "Integrate ln|y/(1-y)|=t+C."
     ],
-    "answer": "The repaired solution records the missing condition before using\nthe method.",
-    "check": "A near-miss is rejected for a stated mathematical reason."
+    "answer": "Nonconstant: y=Ce^t/(1+Ce^t), plus y=0 and y=1.",
+    "check": "Division would remove both equilibria."
   }
 ]

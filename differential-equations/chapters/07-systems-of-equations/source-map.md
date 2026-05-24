@@ -1,7 +1,7 @@
 # Source Map
 
-- Clean-room source: `differential-equations-repo-derived` §7.
-- Boundary source: standard syllabus scope for systems of equations was checked for
-  topic coverage only.
-- Load-bearing topics: First-order systems, matrix form `x' = Ax + f(t)`, eigenvalue/eigenvector solution structure, fundamental matrices, nonhomogeneous variation of parameters.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+- Clean-room spine: `differential-equations-repo-derived` section 1.
+- Boundary/source alignment: Trench sections 10.1-10.7.
+- Load-bearing topics: matrix systems, eigenpairs, fundamental matrices, complex/repeated eigenvalues, nonhomogeneous variation of parameters.
+- Chapter anchors: `def:differential-equations-systems-of-equations`, `thm:differential-equations-systems-of-equations-test`.
+- Rights status: repository-owned synthesis, boundary-checked against local source notes and source manifests; no restricted prose copied.

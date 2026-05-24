@@ -2,7 +2,8 @@
 title: Second Order Equations
 status: tested
 sources:
-  - differential-equations-repo-derived §5
+  - trench-elementary-differential-equations sections 5.1-5.7
+  - differential-equations-repo-derived section 1
 kg_deps:
   def:differential-equations-second-order-equations: []
   thm:differential-equations-second-order-equations-test:
@@ -16,102 +17,52 @@ exports:
 
 ## Question
 
-How should a learner use second order equations without treating it as a memorized
-formula list?
+How should a learner use second order equations without reducing it to a memorized formula?
 
 ## Objections
 
-One objection says that the chapter is mainly procedural, so definitions and
-checks slow down the work. Another says that examples alone are enough because
-the notation reveals the method. A third says that edge cases can be handled
-after the main calculation.
+One objection says worked examples are enough. Another says the chapter title already tells the method. A third says checking is optional after algebra is finished.
 
 ## On The Contrary
 
-The method is reliable only when the object, hypotheses, construction, and
-verification test are all visible.
+A differential-equations answer is correct only when the equation form, data, hypotheses, and verification all agree.
 
 ## Main Answer
 
-> [!def] Differential Equations Second Order Equations {#def:differential-equations-second-order-equations}
-> In this chapter, differential equations second order equations means the structured object or method used to handle Linear second-order structure, homogeneous/nonhomogeneous split, characteristic equations, real/repeated/complex roots.
+> [!def] Second Order Equations {#def:differential-equations-second-order-equations}
+> A second-order linear equation has the form `a(t)y''+b(t)y'+c(t)y=g(t)` with y and its derivatives appearing linearly.
 
-> [!thm] Differential Equations Second Order Equations Test {#thm:differential-equations-second-order-equations-test}
-> A solution for second order equations is complete when it states the object, verifies the required hypotheses, performs the construction, and checks the result against the original problem.
+> [!thm] Second Order Equations Working Test {#thm:differential-equations-second-order-equations-test}
+> For `ay''+by'+cy=0`, substituting `e^(rt)` gives the characteristic equation `ar^2+br+c=0`, whose roots determine the homogeneous solution pattern.
 > [!proof]
-> The object determines which operations are legal. The hypotheses make those operations applicable. The construction gives a candidate answer, and the final check confirms that the candidate satisfies the defining condition rather than a similar-looking task.
+> Substitution factors out nonzero `e^(rt)`, leaving the algebraic characteristic equation. The second-order solution space has dimension two, producing the repeated and complex root forms.
 
-The load-bearing ideas are:
+The load-bearing ideas are: linear second-order equations, characteristic roots, Wronskian, IVPs, undetermined coefficients, reduction of order, variation of parameters.
 
-- Linear second-order structure
-- homogeneous/nonhomogeneous split
-- characteristic equations
-- real/repeated/complex roots
-- fundamental solutions
-- Wronskian idea
-- IVPs
+### Root cases
 
-The learner should first identify the object under discussion. Then the
-learner should choose a representation, carry out the allowed construction,
-and preserve the invariant named by the chapter. The acceptance criterion is
-not that the calculation resembles an example; it is that the result satisfies
-the original definition, equation, region, model, or theorem hypothesis.
+`y''-y'-6y=0` has roots 3 and -2, so `y=C1e^(3t)+C2e^(-2t)`. `y''-4y'+4y=0` has repeated root 2, so `y=(C1+C2t)e^(2t)`. `y''+2y'+5y=0` has roots `-1 +/- 2i`, so `y=e^(-t)(C1cos2t+C2sin2t)`.
 
-The recommended specification for this chapter is: Linear second-order structure, homogeneous/nonhomogeneous split, characteristic equations, real/repeated/complex roots, fundamental solutions, Wronskian idea, and IVPs..
-The material standard is: Solves representative homogeneous and nonhomogeneous examples; handles root cases explicitly; verifies solution and initial conditions..
+### Forcing and IVP
 
-> [!example] Routine construction {#ex:05-second-order-equations-routine}
-> **Problem.** Build a small example involving Linear second-order structure.
->
-> **Setup.** Name the object, the allowed operation, and the condition to be
-> checked.
->
-> **Steps.**
->
-> 1. Write the relevant definition in the notation of the problem.
-> 2. Perform the computation or construction in that notation.
-> 3. Compare the result with the original condition.
->
-> **Answer.** The result is accepted only after the defining condition is
-> verified.
->
-> **Check.** The check uses the chapter criterion rather than pattern matching.
+For `y''-3y'+2y=e^(4t)`, homogeneous roots are 1 and 2. Try `y_p=Ae^(4t)`; substitution gives `6Ae^(4t)=e^(4t)`, so `A=1/6`. For `y''+y=0`, `y(0)=2`, `y'(0)=3`, solution is `2cos t+3sin t`.
 
-> [!example] Diagnostic check {#ex:05-second-order-equations-diagnostic}
-> **Problem.** Explain how a solution can fail when handling homogeneous/nonhomogeneous split.
->
-> **Setup.** Track the hypothesis or invariant before computing.
->
-> **Steps.**
->
-> 1. Identify the tempting but invalid shortcut.
-> 2. State which hypothesis, dimension, domain, or compatibility condition it
-> ignores.
-> 3. Repair the solution by returning to the definition.
->
-> **Answer.** The repaired solution records the missing condition before using
-> the method.
->
-> **Check.** A near-miss is rejected for a stated mathematical reason.
+### Reduction and variation of parameters
+
+Given solution `y1=t` of `t^2y''-2ty'+2y=0`, set `y=vt`; substitution reduces to `t^3v''=0`, so a second solution is `t^2`. Variation of parameters uses a fundamental pair and Wronskian to build a particular solution when no undetermined-coefficients trial fits.
 
 ## Working Method
 
-1. Classify the object and the requested output.
-2. List the hypotheses or compatibility conditions.
-3. Choose the representation that makes the structure visible.
-4. Carry out the construction without changing the object.
-5. Verify the result by direct substitution, boundary check, dimension count,
-   universal property, or theorem hypothesis.
+1. Classify the equation and the data.
+2. State why the method applies.
+3. Solve while preserving constants, domains, and exceptional cases.
+4. Verify by substitution and by the initial, boundary, qualitative, numerical, or modeling check.
+5. Interpret the answer in the original variables.
 
 ## Common Failure Mode
 
-The common failure is choosing a technique from the chapter title before
-checking whether the object satisfies the hypotheses. The repair is to write a
-one-sentence object-hypothesis-test summary before any calculation.
+The common failure is choosing a method from a surface pattern before checking hypotheses. The repair is to write one sentence before solving: `This method applies because ...`, and one sentence after solving: `This answer checks because ...`.
 
 ## Replies
 
-To the first objection: procedures are included, but definitions tell when
-they apply. To the second: examples help only after the object is stable. To
-the third: edge cases are part of the method because they identify when the
-theorem or construction is not available.
+To the first objection: examples teach only when the definition names what is being used. To the second: method names do not replace hypotheses. To the third: ODE work often creates lost equilibria, extraneous branches, wrong intervals, or data mismatches, so verification is part of the method.

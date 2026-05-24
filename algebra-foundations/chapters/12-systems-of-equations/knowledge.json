@@ -3,17 +3,61 @@
   "definitions": [
     {
       "id": "def:algebra-foundations-systems-of-equations",
-      "term": "Systems Of Equations"
+      "deps": []
+    },
+    {
+      "id": "def:system-of-equations",
+      "deps": [
+        "def:algebra-foundations-systems-of-equations"
+      ]
+    },
+    {
+      "id": "def:system-solution",
+      "deps": [
+        "def:system-of-equations"
+      ]
+    },
+    {
+      "id": "def:system-solution-types",
+      "deps": [
+        "def:system-solution"
+      ]
+    },
+    {
+      "id": "def:augmented-matrix",
+      "deps": [
+        "def:system-of-equations"
+      ]
     }
   ],
   "theorems": [
     {
+      "id": "thm:substitution-elimination-equivalence",
+      "deps": [
+        "def:system-solution"
+      ]
+    },
+    {
+      "id": "thm:systems-verification-test",
+      "deps": [
+        "def:system-solution"
+      ]
+    },
+    {
       "id": "thm:algebra-foundations-systems-of-equations-test",
-      "term": "Systems Of Equations Test"
+      "deps": [
+        "thm:systems-verification-test"
+      ]
     }
   ],
   "exports": [
     "def:algebra-foundations-systems-of-equations",
+    "def:system-of-equations",
+    "def:system-solution",
+    "def:system-solution-types",
+    "def:augmented-matrix",
+    "thm:substitution-elimination-equivalence",
+    "thm:systems-verification-test",
     "thm:algebra-foundations-systems-of-equations-test"
   ]
 }

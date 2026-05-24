@@ -1,30 +1,110 @@
 {
   "exercises": [
     {
-      "type": "concept-check",
-      "anchor": "exr:systems-of-equations-concept",
+      "type": "routine-substitution",
+      "anchor": "exr:systems-substitution",
       "difficulty": "routine",
-      "originality_signature": "systems-of-equations-concept-original",
-      "solution_anchor": "sol:systems-of-equations-concept"
+      "prompt": "Solve y = x + 4 and 2x + y = 13 by substitution, then check the ordered pair.",
+      "originality_signature": "systems-substitution-original",
+      "solution_anchor": "sol:systems-substitution"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:systems-of-equations-synthesis",
+      "type": "routine-elimination",
+      "anchor": "exr:systems-elimination",
+      "difficulty": "routine",
+      "prompt": "Solve 3x + 2y = 16 and 3x - 2y = 8 by elimination.",
+      "originality_signature": "systems-elimination-original",
+      "solution_anchor": "sol:systems-elimination"
+    },
+    {
+      "type": "solution-type",
+      "anchor": "exr:systems-solution-type",
       "difficulty": "medium",
-      "originality_signature": "systems-of-equations-synthesis-original",
-      "solution_anchor": "sol:systems-of-equations-synthesis"
+      "prompt": "Classify the system x - 2y = 3 and 2x - 4y = 6 as one solution, no solution, or infinitely many solutions.",
+      "originality_signature": "systems-solution-type-original",
+      "solution_anchor": "sol:systems-solution-type"
+    },
+    {
+      "type": "graph-concept",
+      "anchor": "exr:systems-graph-meaning",
+      "difficulty": "routine",
+      "prompt": "Explain what the intersection point of two line graphs means for the original equations.",
+      "originality_signature": "systems-graph-meaning-original",
+      "solution_anchor": "sol:systems-graph-meaning"
+    },
+    {
+      "type": "application",
+      "anchor": "exr:systems-application",
+      "difficulty": "medium",
+      "prompt": "A jar has 26 coins, all nickels and quarters, worth 330 cents. Set up and solve a system for the number of each coin.",
+      "originality_signature": "systems-application-original",
+      "solution_anchor": "sol:systems-application"
+    },
+    {
+      "type": "matrix-bridge",
+      "anchor": "exr:systems-matrix-record",
+      "difficulty": "medium",
+      "prompt": "Write the augmented matrix for 2x - y = 5 and x + 3y = 4.",
+      "originality_signature": "systems-matrix-record-original",
+      "solution_anchor": "sol:systems-matrix-record"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:systems-elimination-justify",
+      "difficulty": "challenge",
+      "prompt": "Explain why adding two equations in a system can preserve every common solution.",
+      "originality_signature": "systems-elimination-justify-original",
+      "solution_anchor": "sol:systems-elimination-justify"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:systems-one-equation-error",
+      "difficulty": "medium",
+      "prompt": "A student solves x + y = 9 by choosing (4,5) and reports it as the solution of the system x + y = 9 and x - y = 1. Diagnose the missing check.",
+      "originality_signature": "systems-one-equation-error-original",
+      "solution_anchor": "sol:systems-one-equation-error"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:systems-of-equations-concept",
-      "exercise_anchor": "exr:systems-of-equations-concept",
-      "solution": "Name the central object and state the condition it must satisfy."
+      "anchor": "sol:systems-substitution",
+      "exercise_anchor": "exr:systems-substitution",
+      "solution": "Substitute y = x + 4 into 2x + y = 13 to get 2x + x + 4 = 13, so 3x = 9 and x = 3. Then y = 7. Check: 7 = 3 + 4 and 2(3) + 7 = 13."
     },
     {
-      "anchor": "sol:systems-of-equations-synthesis",
-      "exercise_anchor": "exr:systems-of-equations-synthesis",
-      "solution": "Combine the definition with the chapter test, then verify the result."
+      "anchor": "sol:systems-elimination",
+      "exercise_anchor": "exr:systems-elimination",
+      "solution": "Add the equations: 6x = 24, so x = 4. Substitute into 3x + 2y = 16 to get 12 + 2y = 16, so y = 2. The solution is (4,2)."
+    },
+    {
+      "anchor": "sol:systems-solution-type",
+      "exercise_anchor": "exr:systems-solution-type",
+      "solution": "The second equation is exactly twice the first. They describe the same line, so the system has infinitely many solutions: every point on x - 2y = 3."
+    },
+    {
+      "anchor": "sol:systems-graph-meaning",
+      "exercise_anchor": "exr:systems-graph-meaning",
+      "solution": "A point on a line satisfies that line's equation. An intersection point lies on both lines, so its coordinates satisfy both original equations at the same time."
+    },
+    {
+      "anchor": "sol:systems-application",
+      "exercise_anchor": "exr:systems-application",
+      "solution": "Let n be nickels and q be quarters. Then n + q = 26 and 5n + 25q = 330. Substitute n = 26 - q: 5(26 - q) + 25q = 330, so 130 + 20q = 330 and q = 10. Thus n = 16. Check: 16 + 10 = 26 and 80 + 250 = 330."
+    },
+    {
+      "anchor": "sol:systems-matrix-record",
+      "exercise_anchor": "exr:systems-matrix-record",
+      "solution": "The augmented matrix is [[2, -1, |, 5], [1, 3, |, 4]], where the last column records constants."
+    },
+    {
+      "anchor": "sol:systems-elimination-justify",
+      "exercise_anchor": "exr:systems-elimination-justify",
+      "solution": "If an ordered pair makes both equations true, then the left sides equal their right sides for that same pair. Adding equal quantities to equal quantities gives another true equation, so every common solution remains a solution after the addition step."
+    },
+    {
+      "anchor": "sol:systems-one-equation-error",
+      "exercise_anchor": "exr:systems-one-equation-error",
+      "solution": "The pair (4,5) satisfies x + y = 9, but it does not satisfy x - y = 1 because 4 - 5 = -1. A system solution must satisfy both equations, so the missing check invalidates the answer."
     }
   ]
 }

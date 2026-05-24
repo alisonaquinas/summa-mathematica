@@ -182,12 +182,22 @@ topics:
   - 11-logarithmic-models#thm:algebra-foundations-logarithmic-models-test
 - id: topic-systems-of-equations
   source: algebra-foundations-repo-derived
-  source_note: Repo-derived source records the teaching intent for Systems Of Equations.
+  source_note: Repo-derived source records the teaching intent for systems as
+    common-solution problems, graph/intersection meaning, substitution,
+    elimination, one/no/infinite solution classifications, application setup,
+    augmented-matrix bookkeeping, and ordered-pair verification in every
+    original equation.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
   - 12-systems-of-equations#def:algebra-foundations-systems-of-equations
+  - 12-systems-of-equations#def:system-of-equations
+  - 12-systems-of-equations#def:system-solution
+  - 12-systems-of-equations#def:system-solution-types
+  - 12-systems-of-equations#def:augmented-matrix
+  - 12-systems-of-equations#thm:substitution-elimination-equivalence
+  - 12-systems-of-equations#thm:systems-verification-test
   - 12-systems-of-equations#thm:algebra-foundations-systems-of-equations-test
 - id: topic-sequences-and-series
   source: algebra-foundations-repo-derived

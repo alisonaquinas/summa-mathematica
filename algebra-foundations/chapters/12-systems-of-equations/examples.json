@@ -1,14 +1,63 @@
 [
   {
-    "id": "ex:systems-of-equations-check",
-    "problem": "Check a constructed systems-of-equations response.",
-    "setup": "Name the object, operation, and verification condition.",
+    "id": "ex:graph-interpretation-system",
+    "problem": "Classify the system \\(y=2x+1\\) and \\(y=-x+7\\).",
+    "setup": "A solution is an intersection point, so set the two right sides equal.",
     "steps": [
-      "Name the object.",
-      "Apply the operation.",
-      "Verify the condition."
+      "Solve \\(2x+1=-x+7\\).",
+      "Then \\(3x=6\\), so \\(x=2\\).",
+      "Substitute into \\(y=2x+1\\) to get \\(y=5\\)."
     ],
-    "answer": "The response is correct when all three parts are present.",
-    "check": "The verification uses the stated condition."
+    "answer": "One solution: \\((2,5)\\).",
+    "check": "The pair satisfies both equations: \\(5=2(2)+1\\) and \\(5=-2+7\\)."
+  },
+  {
+    "id": "ex:solution-type-classification",
+    "problem": "Classify \\(2x+y=4\\) with \\(4x+2y=10\\), and classify \\(2x+y=4\\) with \\(4x+2y=8\\).",
+    "setup": "Compare multiples of the first equation.",
+    "steps": [
+      "Multiplying \\(2x+y=4\\) by \\(2\\) gives \\(4x+2y=8\\).",
+      "The equation \\(4x+2y=10\\) has the same left side but a different right side, so it is parallel and inconsistent.",
+      "The equation \\(4x+2y=8\\) is exactly the same line as the doubled first equation."
+    ],
+    "answer": "The first system has no solution; the second has infinitely many solutions.",
+    "check": "A common solution cannot make \\(4x+2y\\) equal both \\(8\\) and \\(10\\)."
+  },
+  {
+    "id": "ex:substitution-system",
+    "problem": "Solve \\(y=2x+1\\) and \\(3x-y=5\\).",
+    "setup": "The first equation already isolates \\(y\\).",
+    "steps": [
+      "Substitute \\(2x+1\\) for \\(y\\) in \\(3x-y=5\\).",
+      "Solve \\(3x-(2x+1)=5\\), so \\(x-1=5\\), hence \\(x=6\\).",
+      "Substitute into \\(y=2x+1\\) to get \\(y=13\\)."
+    ],
+    "answer": "\\((6,13)\\).",
+    "check": "\\(13=2(6)+1\\), and \\(3(6)-13=5\\)."
+  },
+  {
+    "id": "ex:elimination-system",
+    "problem": "Solve \\(2x+3y=7\\) and \\(4x-3y=5\\).",
+    "setup": "The \\(y\\)-coefficients are opposites.",
+    "steps": [
+      "Add the equations to eliminate \\(y\\): \\(6x=12\\).",
+      "Solve \\(x=2\\).",
+      "Substitute into \\(2x+3y=7\\): \\(4+3y=7\\), so \\(y=1\\)."
+    ],
+    "answer": "\\((2,1)\\).",
+    "check": "\\(2(2)+3(1)=7\\), and \\(4(2)-3(1)=5\\)."
+  },
+  {
+    "id": "ex:application-system-setup",
+    "problem": "A theater sells 30 tickets. Adult tickets cost 12 dollars and student tickets cost 7 dollars. The total is 270 dollars. How many of each ticket were sold?",
+    "setup": "Let \\(a\\) be adult tickets and \\(s\\) be student tickets.",
+    "steps": [
+      "Count constraint: \\(a+s=30\\).",
+      "Revenue constraint: \\(12a+7s=270\\).",
+      "Substitute \\(s=30-a\\) into the revenue equation.",
+      "Solve \\(12a+7(30-a)=270\\), so \\(5a=60\\), hence \\(a=12\\) and \\(s=18\\)."
+    ],
+    "answer": "12 adult tickets and 18 student tickets.",
+    "check": "\\(12+18=30\\), and \\(12(12)+7(18)=270\\)."
   }
 ]

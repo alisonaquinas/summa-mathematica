@@ -4,20 +4,48 @@
     {
       "id": "def:partial-differential-equations-sobolev-methods",
       "deps": []
+    },
+    {
+      "id": "def:sobolev-trace-boundary-space",
+      "deps": [
+        "def:partial-differential-equations-sobolev-methods"
+      ]
+    },
+    {
+      "id": "def:sobolev-dual-functional",
+      "deps": [
+        "def:partial-differential-equations-sobolev-methods"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:partial-differential-equations-sobolev-methods-test",
       "deps": [
+        "def:partial-differential-equations-sobolev-methods",
+        "def:sobolev-trace-boundary-space"
+      ]
+    },
+    {
+      "id": "thm:sobolev-embedding-use-test",
+      "deps": [
         "def:partial-differential-equations-sobolev-methods"
       ]
     }
   ],
+  "dependencies": [
+    "05-weak-solutions",
+    "10-elliptic-equations"
+  ],
   "exports": [
     "def:partial-differential-equations-sobolev-methods",
+    "def:sobolev-trace-boundary-space",
+    "def:sobolev-dual-functional",
     "thm:partial-differential-equations-sobolev-methods-test",
+    "thm:sobolev-embedding-use-test",
     "ex:sobolev-weak-derivative",
-    "ex:lax-milgram-poisson"
+    "ex:lax-milgram-poisson",
+    "ex:sobolev-trace-choice",
+    "ex:sobolev-dual-load"
   ]
 }

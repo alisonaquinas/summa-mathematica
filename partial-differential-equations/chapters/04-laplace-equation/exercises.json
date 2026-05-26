@@ -15,6 +15,14 @@
       "prompt": "State the compatibility condition for a Neumann problem Delta u=0 with prescribed normal derivative h on the boundary.",
       "originality_signature": "laplace-neumann-flux-compatibility",
       "solution_anchor": "sol:04-laplace-equation-neumann-compatibility"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:04-laplace-equation-mean-value-check",
+      "difficulty": "medium",
+      "prompt": "Explain how the mean-value property supports the maximum principle for harmonic functions.",
+      "originality_signature": "laplace-mean-value-maximum-principle-link",
+      "solution_anchor": "sol:04-laplace-equation-mean-value-check"
     }
   ],
   "solutions": [
@@ -27,6 +35,11 @@
       "anchor": "sol:04-laplace-equation-neumann-compatibility",
       "exercise_anchor": "exr:04-laplace-equation-neumann-compatibility",
       "solution": "Integrating Delta u=0 over the domain and using the divergence theorem gives integral_boundary h dS=0. Solutions are determined only up to an additive constant."
+    },
+    {
+      "anchor": "sol:04-laplace-equation-mean-value-check",
+      "exercise_anchor": "exr:04-laplace-equation-mean-value-check",
+      "solution": "If a harmonic function equals the average of its values on small circles or balls, an interior strict maximum would force nearby values not to exceed it while averaging to it. That can happen only if the nearby values are all equal, leading to local constancy and then the maximum principle conclusion."
     }
   ]
 }

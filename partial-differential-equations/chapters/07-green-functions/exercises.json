@@ -15,6 +15,14 @@
       "prompt": "Why does Gamma(x-y)=1/(4pi|x-y|) not by itself solve a Dirichlet problem on a ball?",
       "originality_signature": "green-free-space-versus-bounded-boundary",
       "solution_anchor": "sol:07-green-functions-boundary-correction"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:07-green-functions-symmetry-check",
+      "difficulty": "medium",
+      "prompt": "For a self-adjoint interval operator with Dirichlet data, explain why the Green kernel should satisfy G(x,xi)=G(xi,x).",
+      "originality_signature": "green-function-self-adjoint-symmetry-check",
+      "solution_anchor": "sol:07-green-functions-symmetry-check"
     }
   ],
   "solutions": [
@@ -27,6 +35,11 @@
       "anchor": "sol:07-green-functions-boundary-correction",
       "exercise_anchor": "exr:07-green-functions-boundary-correction",
       "solution": "The free-space kernel has the right delta singularity but generally has nonzero boundary values on the ball. A Dirichlet Green function subtracts a harmonic correction so the boundary value becomes zero."
+    },
+    {
+      "anchor": "sol:07-green-functions-symmetry-check",
+      "exercise_anchor": "exr:07-green-functions-symmetry-check",
+      "solution": "Self-adjointness means the inverse operator is symmetric in the L^2 pairing. Since u(x)=integral G(x,xi)f(xi)dxi represents that inverse, equality of pairings for arbitrary f and g forces the kernel symmetry G(x,xi)=G(xi,x) almost everywhere."
     }
   ]
 }

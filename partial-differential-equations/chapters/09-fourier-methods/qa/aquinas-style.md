@@ -1,6 +1,6 @@
 # Aquinas Style And Teaching Scorecard
 
-score: 19/20
+score: 17/20
 
 - question form: asks how Fourier methods reduce PDEs by diagonalization.
 - objections: addresses recipe use, transform choice, and convergence.
@@ -11,3 +11,5 @@ score: 19/20
 - voice: concise mathematical exposition.
 - term control: Fourier series, sine and cosine modes, Fourier transform, inversion, convolution, Parseval, and convergence are distinguished.
 - teaching quality: includes explicit coefficient calculation and transformed heat-equation ODE.
+
+- post-remediation calibration: score now reflects chapter-specific remaining limits rather than a uniform mechanical pass.

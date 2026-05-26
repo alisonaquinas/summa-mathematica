@@ -15,6 +15,14 @@
       "prompt": "Why is H_0^1 the right space for zero Dirichlet data in the weak Poisson problem?",
       "originality_signature": "sobolev-trace-zero-dirichlet",
       "solution_anchor": "sol:06-sobolev-methods-trace"
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:06-sobolev-methods-dual-load",
+      "difficulty": "medium",
+      "prompt": "Show that F(v)=integral_0^1 x v(x) dx is bounded on H_0^1(0,1).",
+      "originality_signature": "sobolev-dual-load-poincare-functional",
+      "solution_anchor": "sol:06-sobolev-methods-dual-load"
     }
   ],
   "solutions": [
@@ -27,6 +35,11 @@
       "anchor": "sol:06-sobolev-methods-trace",
       "exercise_anchor": "exr:06-sobolev-methods-trace",
       "solution": "H_0^1 is the closure of compactly supported smooth functions and has zero trace on the boundary. It encodes the boundary condition while still allowing weak first derivatives."
+    },
+    {
+      "anchor": "sol:06-sobolev-methods-dual-load",
+      "exercise_anchor": "exr:06-sobolev-methods-dual-load",
+      "solution": "Cauchy-Schwarz gives |F(v)| <= ||x||_2 ||v||_2. Poincare gives ||v||_2 <= C||v'||_2 <= C||v||_{H^1}. Hence F is bounded on H_0^1 and belongs to H^{-1}."
     }
   ]
 }

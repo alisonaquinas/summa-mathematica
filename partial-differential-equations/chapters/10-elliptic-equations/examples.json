@@ -22,5 +22,29 @@
     ],
     "answer": "w=0, so the solution is unique.",
     "check": "The boundary values must agree."
+  },
+  {
+    "id": "ex:elliptic-variable-coefficient-check",
+    "problem": "Check coercivity when A has eigenvalues between 2 and 5.",
+    "setup": "Use the lower eigenvalue bound and Poincare.",
+    "steps": [
+      "Bound A grad u dot grad u below by 2|grad u|^2.",
+      "Integrate over the domain.",
+      "Use Poincare on H_0^1."
+    ],
+    "answer": "The form is coercive on H_0^1.",
+    "check": "Boundary space is part of the estimate."
+  },
+  {
+    "id": "ex:elliptic-regularity-limit",
+    "problem": "Explain why weak existence does not imply C^2 regularity.",
+    "setup": "Separate existence from regularity.",
+    "steps": [
+      "Lax-Milgram gives an H_0^1 solution.",
+      "Pointwise second derivatives need more hypotheses.",
+      "Domain, coefficients, data, and boundary regularity control upgrades."
+    ],
+    "answer": "Regularity is a separate theorem.",
+    "check": "This prevents illegal use of classical maximum-principle arguments."
   }
 ]

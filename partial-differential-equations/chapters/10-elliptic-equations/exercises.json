@@ -15,6 +15,14 @@
       "prompt": "Use an energy argument to prove uniqueness for -Delta u=f with zero Dirichlet data.",
       "originality_signature": "elliptic-energy-uniqueness-dirichlet",
       "solution_anchor": "sol:10-elliptic-equations-energy-uniqueness"
+    },
+    {
+      "type": "diagnostic",
+      "anchor": "exr:10-elliptic-equations-regularity-boundary",
+      "difficulty": "medium",
+      "prompt": "Explain why weak existence for -Delta u=f does not by itself justify a pointwise maximum-principle proof.",
+      "originality_signature": "elliptic-weak-existence-regularity-boundary",
+      "solution_anchor": "sol:10-elliptic-equations-regularity-boundary"
     }
   ],
   "solutions": [
@@ -27,6 +35,11 @@
       "anchor": "sol:10-elliptic-equations-energy-uniqueness",
       "exercise_anchor": "exr:10-elliptic-equations-energy-uniqueness",
       "solution": "Subtract two solutions to get -Delta w=0 with w=0 on the boundary. Test with w: integral |grad w|^2=0, so grad w=0. Since w has zero trace, w=0."
+    },
+    {
+      "anchor": "sol:10-elliptic-equations-regularity-boundary",
+      "exercise_anchor": "exr:10-elliptic-equations-regularity-boundary",
+      "solution": "Lax-Milgram gives u in H_0^1, where pointwise second derivatives and classical interior maxima may not be available. A pointwise maximum-principle proof needs extra regularity hypotheses or must be replaced by a weak comparison argument."
     }
   ]
 }

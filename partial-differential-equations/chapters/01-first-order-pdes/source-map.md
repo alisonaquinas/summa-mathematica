@@ -1,6 +1,10 @@
 # Source Map
 
-- Clean-room source: `partial-differential-equations-repo-derived` §1.
-- Source alignment: follows the repository source notes for Raisinghania Part II chapters 1-3 and Ivrii's introductory characteristic viewpoint.
-- Load-bearing topics: first-order classification, $Pp+Qq=R$, Lagrange auxiliary equations, characteristic curves, complete/general/singular integrals, Charpit equations, direct verification.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+- Clean-room source: `partial-differential-equations-repo-derived`.
+- Boundary/reference alignment: Raisinghania Parts II-IV and Ivrii PDE chapters are used as topic-scope checks only; no restricted prose is copied.
+- Load-bearing topics:
+  - origin and classification of first-order PDEs
+  - Cauchy data through curves
+  - Lagrange auxiliary equations
+  - Charpit and nonlinear complete integrals
+- Rights status: repository-owned synthesis; external PDFs remain boundary references, not normalized drafting caches.

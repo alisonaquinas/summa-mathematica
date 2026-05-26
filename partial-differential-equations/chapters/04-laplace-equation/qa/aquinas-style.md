@@ -1,6 +1,6 @@
 # Aquinas Style And Teaching Scorecard
 
-score: 19/20
+score: 18/20
 
 - question form: asks how boundary data determine a harmonic interior.
 - objections: addresses absence of time, separated products, and uniqueness.
@@ -11,3 +11,5 @@ score: 19/20
 - voice: concise mathematical exposition.
 - term control: harmonic function, Dirichlet problem, Neumann problem, compatibility, maximum principle, and uniqueness are distinguished.
 - teaching quality: includes explicit rectangle formula, coefficient computation, and maximum-principle verification.
+
+- post-remediation calibration: score now reflects chapter-specific remaining limits rather than a uniform mechanical pass.

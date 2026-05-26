@@ -15,6 +15,14 @@
       "prompt": "A learner uses a whole-line Fourier transform for a heat equation on (0,L) with zero endpoint data. Diagnose the method mismatch and repair it.",
       "originality_signature": "pde-synthesis-wrong-fourier-domain",
       "solution_anchor": "sol:12-partial-differential-equations-synthesis-wrong-tool"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:12-pde-synthesis-special-function-route",
+      "difficulty": "medium",
+      "prompt": "A bounded cylindrical-domain heat problem separates into a radial ODE with r^{-1}R' terms. Which outside topic should the learner route to, and why?",
+      "originality_signature": "pde-synthesis-cylindrical-bessel-route",
+      "solution_anchor": "sol:12-pde-synthesis-special-function-route"
     }
   ],
   "solutions": [
@@ -27,6 +35,11 @@
       "anchor": "sol:12-partial-differential-equations-synthesis-wrong-tool",
       "exercise_anchor": "exr:12-partial-differential-equations-synthesis-wrong-tool",
       "solution": "The whole-line transform ignores endpoints. For zero endpoint data on (0,L), use a Fourier sine series with eigenvalues (n pi/L)^2 and coefficients from the initial data; then check both endpoint values are zero."
+    },
+    {
+      "anchor": "sol:12-pde-synthesis-special-function-route",
+      "exercise_anchor": "exr:12-pde-synthesis-special-function-route",
+      "solution": "The radial equation is a Bessel-type Sturm-Liouville problem, so the learner should route to Bessel/special-function support before finishing the eigenfunction expansion. The PDE method is separation of variables, but the radial eigenfunctions are not ordinary sines."
     }
   ]
 }

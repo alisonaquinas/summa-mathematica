@@ -1,6 +1,6 @@
 # Aquinas Style And Teaching Scorecard
 
-score: 19/20
+score: 18/20
 
 - question form: asks how Green functions solve source problems with boundary data.
 - objections: separates fundamental solution, delta identity, and symmetry assumptions.
@@ -11,3 +11,5 @@ score: 19/20
 - voice: concise mathematical exposition.
 - term control: Green function, fundamental solution, delta source, jump condition, representation formula, and boundary correction are distinguished.
 - teaching quality: includes a fully verified interval kernel and a bounded-domain vs free-space diagnostic.
+
+- post-remediation calibration: score now reflects chapter-specific remaining limits rather than a uniform mechanical pass.

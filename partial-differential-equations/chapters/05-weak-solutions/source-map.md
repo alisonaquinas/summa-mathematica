@@ -1,6 +1,10 @@
 # Source Map
 
-- Clean-room source: `partial-differential-equations-repo-derived` §5.
-- Source alignment: follows Ivrii's distributions/weak-solutions lane and Raisinghania's generalized transport-solution note.
-- Load-bearing topics: test functions, integration by parts, boundary terms, weak Poisson form, weak transport jumps, classical-vs-weak comparison.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+- Clean-room source: `partial-differential-equations-repo-derived`.
+- Boundary/reference alignment: Raisinghania Parts II-IV and Ivrii PDE chapters are used as topic-scope checks only; no restricted prose is copied.
+- Load-bearing topics:
+  - test-function identities
+  - integration by parts and boundary terms
+  - natural Neumann data
+  - jump and transport weak forms
+- Rights status: repository-owned synthesis; external PDFs remain boundary references, not normalized drafting caches.

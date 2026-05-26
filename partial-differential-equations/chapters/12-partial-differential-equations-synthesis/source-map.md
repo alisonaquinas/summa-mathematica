@@ -1,6 +1,10 @@
 # Source Map
 
-- Clean-room source: `partial-differential-equations-repo-derived` §12.
-- Source alignment: synthesizes the repository source notes across Raisinghania's classical methods and Ivrii's rigorous extension lane.
-- Load-bearing topics: method-selection matrix, first-order/heat/wave/Laplace routing, weak/Sobolev/Green/distribution/Fourier/elliptic routing, nonlinear shocks and entropy, verification principles.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+- Clean-room source: `partial-differential-equations-repo-derived`.
+- Boundary/reference alignment: Raisinghania Parts II-IV and Ivrii PDE chapters are used as topic-scope checks only; no restricted prose is copied.
+- Load-bearing topics:
+  - method selection across PDE type
+  - constant-coefficient operator and canonical-form handoff
+  - Laplace/Fourier transform applications
+  - coordinate BVPs with Bessel/Legendre and eigenvalue/spectrum routing
+- Rights status: repository-owned synthesis; external PDFs remain boundary references, not normalized drafting caches.

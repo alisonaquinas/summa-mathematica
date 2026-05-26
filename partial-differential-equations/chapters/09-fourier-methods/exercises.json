@@ -15,6 +15,14 @@
       "prompt": "State what Parseval's identity says for Fourier coefficients and why it is useful for heat decay.",
       "originality_signature": "fourier-parseval-energy-decay",
       "solution_anchor": "sol:09-fourier-methods-parseval"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:09-fourier-methods-convolution-kernel",
+      "difficulty": "medium",
+      "prompt": "Use the Fourier transform to explain why multiplying by exp(-k xi^2 t) corresponds to convolution with the heat kernel.",
+      "originality_signature": "fourier-heat-multiplier-convolution-kernel",
+      "solution_anchor": "sol:09-fourier-methods-convolution-kernel"
     }
   ],
   "solutions": [
@@ -27,6 +35,11 @@
       "anchor": "sol:09-fourier-methods-parseval",
       "exercise_anchor": "exr:09-fourier-methods-parseval",
       "solution": "Parseval identifies the L^2 norm of a function with the squared norm of its Fourier coefficients, up to the convention's constants. For heat flow, each nonzero coefficient is multiplied by a decaying exponential, so Parseval turns mode decay into L^2 decay."
+    },
+    {
+      "anchor": "sol:09-fourier-methods-convolution-kernel",
+      "exercise_anchor": "exr:09-fourier-methods-convolution-kernel",
+      "solution": "The convolution theorem says products of transforms invert to convolutions in physical space. The inverse transform of exp(-k xi^2 t) is the Gaussian heat kernel, so u(.,t)=G_t*f."
     }
   ]
 }

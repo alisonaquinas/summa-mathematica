@@ -15,6 +15,14 @@
       "prompt": "A learner claims that z=ax+by+ab solves z=px+qy-pq for all a,b. Diagnose the sign error and give a correct complete integral.",
       "originality_signature": "first-order-clairaut-sign-check",
       "solution_anchor": "sol:01-first-order-pdes-charpit"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:01-first-order-pdes-cauchy-curve",
+      "difficulty": "medium",
+      "prompt": "Given u_x+u_y=0 and Cauchy data u(s,0)=s^2, find the characteristic invariant and recover u(x,y).",
+      "originality_signature": "first-order-cauchy-curve-characteristics",
+      "solution_anchor": "sol:01-first-order-pdes-cauchy-curve"
     }
   ],
   "solutions": [
@@ -27,6 +35,11 @@
       "anchor": "sol:01-first-order-pdes-charpit",
       "exercise_anchor": "exr:01-first-order-pdes-charpit",
       "solution": "For z=px+qy-pq, Clairaut form uses p=a, q=b and gives z=ax+by-ab. Then z_x=a, z_y=b, and px+qy-pq=ax+by-ab. The proposed +ab has the wrong sign."
+    },
+    {
+      "anchor": "sol:01-first-order-pdes-cauchy-curve",
+      "exercise_anchor": "exr:01-first-order-pdes-cauchy-curve",
+      "solution": "Characteristics satisfy dy/dx=1, so x-y is constant. The point (x,y) reaches the initial line at (x-y,0), hence u(x,y)=(x-y)^2. Substitution gives u_x+u_y=2(x-y)-2(x-y)=0."
     }
   ]
 }

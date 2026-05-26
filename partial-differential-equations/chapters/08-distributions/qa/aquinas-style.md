@@ -1,6 +1,6 @@
 # Aquinas Style And Teaching Scorecard
 
-score: 19/20
+score: 18/20
 
 - question form: asks how distributions represent sources and weak derivatives.
 - objections: addresses delta-as-function, formal-derivative, and verification errors.
@@ -11,3 +11,5 @@ score: 19/20
 - voice: concise mathematical exposition.
 - term control: distribution, test function, pairing, distributional derivative, Heaviside function, delta, and fundamental solution are distinguished.
 - teaching quality: includes explicit test-function computations rather than formal symbols only.
+
+- post-remediation calibration: score now reflects chapter-specific remaining limits rather than a uniform mechanical pass.

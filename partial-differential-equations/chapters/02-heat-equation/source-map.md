@@ -1,6 +1,10 @@
 # Source Map
 
-- Clean-room source: `partial-differential-equations-repo-derived` §2.
-- Source alignment: follows Raisinghania Part III heat-equation separation and Ivrii's heat-equation/Fourier-kernel viewpoint.
-- Load-bearing topics: $u_t=k u_{xx}$, initial data, Dirichlet and Neumann boundary behavior, eigenvalues, Fourier coefficients, heat kernel, decay and smoothing.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+- Clean-room source: `partial-differential-equations-repo-derived`.
+- Boundary/reference alignment: Raisinghania Parts II-IV and Ivrii PDE chapters are used as topic-scope checks only; no restricted prose is copied.
+- Load-bearing topics:
+  - parabolic model equation
+  - Dirichlet and Neumann boundary data
+  - steady-state subtraction for nonhomogeneous boundaries
+  - heat kernel and initial-limit checks
+- Rights status: repository-owned synthesis; external PDFs remain boundary references, not normalized drafting caches.

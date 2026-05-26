@@ -15,6 +15,14 @@
       "prompt": "For insulated endpoints u_x(0,t)=u_x(pi,t)=0, explain why a nonzero constant part of the initial data does not decay.",
       "originality_signature": "heat-neumann-zero-eigenvalue",
       "solution_anchor": "sol:02-heat-equation-neumann-mode"
+    },
+    {
+      "type": "diagnostic",
+      "anchor": "exr:02-heat-equation-nonhomogeneous-boundary",
+      "difficulty": "medium",
+      "prompt": "For u_t=u_xx on 0<x<1 with u(0,t)=1 and u(1,t)=0, explain the steady-state subtraction before using sine series.",
+      "originality_signature": "heat-nonhomogeneous-boundary-steady-subtraction",
+      "solution_anchor": "sol:02-heat-equation-nonhomogeneous-boundary"
     }
   ],
   "solutions": [
@@ -27,6 +35,11 @@
       "anchor": "sol:02-heat-equation-neumann-mode",
       "exercise_anchor": "exr:02-heat-equation-neumann-mode",
       "solution": "Neumann eigenfunctions include cos(0x)=1 with eigenvalue 0. Its time factor is e^{-k*0*t}=1, so the average temperature is conserved while higher cosine modes decay."
+    },
+    {
+      "anchor": "sol:02-heat-equation-nonhomogeneous-boundary",
+      "exercise_anchor": "exr:02-heat-equation-nonhomogeneous-boundary",
+      "solution": "Use w(x)=1-x, the steady solution with the required boundary values. Let v=u-w. Then v_t=v_xx, v(0,t)=v(1,t)=0, and v(x,0)=u(x,0)-w(x), so the sine series applies to v rather than directly to u."
     }
   ]
 }

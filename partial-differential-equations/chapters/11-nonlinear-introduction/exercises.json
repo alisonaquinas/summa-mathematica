@@ -15,6 +15,14 @@
       "prompt": "What does the Cole-Hopf substitution accomplish for viscous Burgers u_t+u u_x=nu u_xx?",
       "originality_signature": "nonlinear-viscous-burgers-cole-hopf-role",
       "solution_anchor": "sol:11-nonlinear-introduction-cole-hopf"
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:11-nonlinear-introduction-rarefaction",
+      "difficulty": "medium",
+      "prompt": "For inviscid Burgers with u_L<u_R, describe the rarefaction fan and its characteristic speeds.",
+      "originality_signature": "burgers-rarefaction-fan-speed-order",
+      "solution_anchor": "sol:11-nonlinear-introduction-rarefaction"
     }
   ],
   "solutions": [
@@ -27,6 +35,11 @@
       "anchor": "sol:11-nonlinear-introduction-cole-hopf",
       "exercise_anchor": "exr:11-nonlinear-introduction-cole-hopf",
       "solution": "Cole-Hopf transforms viscous Burgers into a linear heat equation for an auxiliary function. It shows how viscosity smooths shocks and gives an explicit solution route in that special nonlinear model."
+    },
+    {
+      "anchor": "sol:11-nonlinear-introduction-rarefaction",
+      "exercise_anchor": "exr:11-nonlinear-introduction-rarefaction",
+      "solution": "When u_L<u_R, characteristics spread out instead of crossing. The entropy solution is u_L for x/t<u_L, x/t for u_L<x/t<u_R, and u_R for x/t>u_R."
     }
   ]
 }

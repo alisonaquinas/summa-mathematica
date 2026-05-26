@@ -4,20 +4,50 @@
     {
       "id": "def:partial-differential-equations-elliptic-equations",
       "deps": []
+    },
+    {
+      "id": "def:elliptic-divergence-vs-nondivergence",
+      "deps": [
+        "def:partial-differential-equations-elliptic-equations"
+      ]
+    },
+    {
+      "id": "def:elliptic-regularity-boundary",
+      "deps": [
+        "def:partial-differential-equations-elliptic-equations"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:partial-differential-equations-elliptic-equations-test",
       "deps": [
+        "def:partial-differential-equations-elliptic-equations",
+        "def:elliptic-divergence-vs-nondivergence"
+      ]
+    },
+    {
+      "id": "thm:elliptic-maximum-principle-hypotheses",
+      "deps": [
         "def:partial-differential-equations-elliptic-equations"
       ]
     }
   ],
+  "dependencies": [
+    "04-laplace-equation",
+    "05-weak-solutions",
+    "06-sobolev-methods",
+    "08-distributions"
+  ],
   "exports": [
     "def:partial-differential-equations-elliptic-equations",
+    "def:elliptic-divergence-vs-nondivergence",
+    "def:elliptic-regularity-boundary",
     "thm:partial-differential-equations-elliptic-equations-test",
+    "thm:elliptic-maximum-principle-hypotheses",
     "ex:elliptic-weak-poisson",
-    "ex:elliptic-maximum-uniqueness"
+    "ex:elliptic-maximum-uniqueness",
+    "ex:elliptic-variable-coefficient-check",
+    "ex:elliptic-regularity-limit"
   ]
 }

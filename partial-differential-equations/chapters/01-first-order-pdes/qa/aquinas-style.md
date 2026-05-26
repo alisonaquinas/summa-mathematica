@@ -1,6 +1,6 @@
 # Aquinas Style And Teaching Scorecard
 
-score: 19/20
+score: 18/20
 
 - question form: asks how first-order PDEs become characteristic ODEs.
 - objections: addresses ODE analogy, formula memorization, and guessing.
@@ -11,3 +11,5 @@ score: 19/20
 - voice: concise mathematical exposition.
 - term control: first-order PDE, characteristic curve, Lagrange auxiliary equations, complete integral, singular integral, and Charpit equations are distinguished.
 - teaching quality: includes solved Lagrange and Clairaut examples with direct substitution checks and nonempty exercises.
+
+- post-remediation calibration: score now reflects chapter-specific remaining limits rather than a uniform mechanical pass.

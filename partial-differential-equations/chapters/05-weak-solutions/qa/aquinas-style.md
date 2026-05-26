@@ -1,6 +1,6 @@
 # Aquinas Style And Teaching Scorecard
 
-score: 19/20
+score: 17/20
 
 - question form: asks what solution means without classical derivatives.
 - objections: addresses approximate-solution confusion, boundary terms, and discontinuities.
@@ -11,3 +11,5 @@ score: 19/20
 - voice: concise mathematical exposition.
 - term control: weak solution, test function, $H_0^1$, boundary term, classical solution, and distributional solution are distinguished.
 - teaching quality: includes explicit weak-form derivation and an example where delta terms cancel.
+
+- post-remediation calibration: score now reflects chapter-specific remaining limits rather than a uniform mechanical pass.

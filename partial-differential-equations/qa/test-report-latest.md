@@ -1,6 +1,6 @@
 # Book test report — `partial-differential-equations`
 
-**Generated:** 2026-05-24T22:05:20+00:00
+**Generated:** 2026-05-26T13:57:16+00:00
 
 ## Gate A (build/render)
 
@@ -97,14 +97,9 @@ All checks passed.
 
 | source | listed in book? | referenced by chapters | load-bearing covered? |
 |--------|----------------|----------------------|----------------------|
-| partial-differential-equations-repo-derived | yes | yes | n/a |
-
-## Warnings
-- WARNING: no source-notes file found for family 'summa-partial-differential-equations' (expected summa-partial-differential-equations-source-notes.md); skipping load-bearing check
+| partial-differential-equations-repo-derived | yes | yes | yes |
 
 All checks passed.
-
-WARNING: no source-notes file found for family 'summa-partial-differential-equations' (expected summa-partial-differential-equations-source-notes.md); skipping load-bearing check
 ```
 
 ## Aquinas Style

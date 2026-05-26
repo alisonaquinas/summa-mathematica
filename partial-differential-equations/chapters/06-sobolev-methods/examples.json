@@ -22,5 +22,29 @@
     ],
     "answer": "There is a unique weak solution in H_0^1.",
     "check": "No classical second derivative is assumed."
+  },
+  {
+    "id": "ex:sobolev-trace-choice",
+    "problem": "Choose the weak space for zero Dirichlet Poisson data.",
+    "setup": "Compare H^1 and H_0^1 through the trace and coercivity.",
+    "steps": [
+      "H^1 does not encode zero boundary values.",
+      "The trace theorem gives a weak boundary value on regular domains.",
+      "H_0^1 is the trace-zero space and Poincare restores coercivity."
+    ],
+    "answer": "Use H_0^1 for homogeneous Dirichlet data.",
+    "check": "Constants show why plain H^1 is the wrong energy space."
+  },
+  {
+    "id": "ex:sobolev-dual-load",
+    "problem": "Show that F(v)=integral x v is bounded on H_0^1(0,1).",
+    "setup": "Bound the load in the dual of the test space.",
+    "steps": [
+      "Apply Cauchy-Schwarz in L^2.",
+      "Apply Poincare to control ||v||_2.",
+      "Conclude a bound by ||v||_{H^1}."
+    ],
+    "answer": "F belongs to H^{-1}(0,1).",
+    "check": "The load estimate uses the same boundary-space hypothesis as coercivity."
   }
 ]

@@ -15,6 +15,14 @@
       "prompt": "On 0<x<pi with fixed endpoints, solve u_tt=u_xx, u(x,0)=sin(2x), u_t(x,0)=3 sin(2x).",
       "originality_signature": "wave-single-string-mode-with-velocity",
       "solution_anchor": "sol:03-wave-equation-fixed-string"
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:03-wave-equation-initial-velocity",
+      "difficulty": "medium",
+      "prompt": "For u_tt=c^2u_xx on the line, state how the initial velocity g enters dAlembert formula.",
+      "originality_signature": "wave-dalembert-initial-velocity-integral",
+      "solution_anchor": "sol:03-wave-equation-initial-velocity"
     }
   ],
   "solutions": [
@@ -27,6 +35,11 @@
       "anchor": "sol:03-wave-equation-fixed-string",
       "exercise_anchor": "exr:03-wave-equation-fixed-string",
       "solution": "The mode sin(2x) has frequency 2. Write u=(A cos 2t+B sin 2t) sin 2x. From u(x,0)=sin 2x, A=1. From u_t(x,0)=2B sin 2x=3 sin 2x, B=3/2."
+    },
+    {
+      "anchor": "sol:03-wave-equation-initial-velocity",
+      "exercise_anchor": "exr:03-wave-equation-initial-velocity",
+      "solution": "The solution is u(x,t)=(f(x-ct)+f(x+ct))/2+(1/(2c)) integral from x-ct to x+ct of g(s) ds. The velocity contributes through an interval average over the domain of dependence."
     }
   ]
 }

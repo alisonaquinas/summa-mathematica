@@ -1,6 +1,6 @@
 # Aquinas Style And Teaching Scorecard
 
-score: 19/20
+score: 18/20
 
 - question form: asks how the wave equation encodes propagation and energy.
 - objections: distinguishes wave from heat, d'Alembert from separation, and energy from formula use.
@@ -11,3 +11,5 @@ score: 19/20
 - voice: concise mathematical exposition.
 - term control: displacement, velocity data, wave speed, fixed endpoints, d'Alembert formula, string modes, and energy are distinguished.
 - teaching quality: includes a worked whole-line solve and an energy proof with boundary-term handling.
+
+- post-remediation calibration: score now reflects chapter-specific remaining limits rather than a uniform mechanical pass.

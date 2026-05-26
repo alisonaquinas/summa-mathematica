@@ -22,5 +22,29 @@
     ],
     "answer": "u(x,t)=(2pi)^-1 integral exp(ix xi) exp(-k xi^2 t) fhat(xi) dxi.",
     "check": "The multiplier tends to 1 as t tends to 0."
+  },
+  {
+    "id": "ex:fourier-half-line-sine-transform",
+    "problem": "Select a transform for a heat problem on x>0 with u(0,t)=0.",
+    "setup": "Use boundary data to choose symmetry.",
+    "steps": [
+      "Reflect the initial data oddly.",
+      "Odd whole-line Fourier representations use sine modes.",
+      "The heat multiplier preserves oddness."
+    ],
+    "answer": "Use the sine transform.",
+    "check": "A cosine transform would impose the wrong endpoint behavior."
+  },
+  {
+    "id": "ex:fourier-parseval-decay",
+    "problem": "Use Parseval to show heat energy decreases on an interval.",
+    "setup": "Represent the solution by sine modes.",
+    "steps": [
+      "Write u as sum b_n exp(-n^2 t) sin(nx).",
+      "Apply orthogonality or Parseval.",
+      "Compare each decayed coefficient with its initial value."
+    ],
+    "answer": "The L^2 norm is nonincreasing.",
+    "check": "This verifies stability, not merely formal inversion."
   }
 ]

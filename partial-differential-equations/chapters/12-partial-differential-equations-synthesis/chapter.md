@@ -57,6 +57,12 @@ PDE method choice depends on type, domain, boundary data, regularity, and whethe
 > | Rough data/source | weak or distributional form | tested identity |
 > | Elliptic existence | Sobolev/Lax-Milgram | boundedness, coercivity, functional bound |
 > | Burgers/conservation law | nonlinear characteristics then weak entropy | Rankine-Hugoniot and entropy |
+> | Linear constant-coefficient PDE | operator factorization or Fourier symbol | complementary function plus particular integral or multiplier check |
+> | Second-order variable-coefficient PDE | canonical-form reduction | discriminant/type and transformed equation |
+> | Hyperbolic canonical problem | Riemann or characteristic method | data on characteristic/noncharacteristic curves |
+> | Laplace-transform-friendly BVP | Laplace transform in time or space | transformed ODE, inverse transform, boundary recovery |
+> | Cylindrical or spherical BVP | separation with Bessel or Legendre bridge | Sturm-Liouville orthogonality and endpoint behavior |
+> | Eigenvalue/spectrum question | variational/eigenfunction route | Rayleigh quotient, orthogonality, spectral boundary conditions |
 >
 > **Check.** The table uses mathematical problem features, not chapter titles.
 
@@ -75,9 +81,9 @@ PDE method choice depends on type, domain, boundary data, regularity, and whethe
 
 1. Classify: first-order, parabolic, hyperbolic, elliptic, distributional, or nonlinear.
 2. Record domain and boundary/initial data.
-3. Decide whether a classical formula is available.
-4. If regularity or geometry blocks formulas, use weak, Green, or variational tools.
-5. Verify using substitution, boundary checks, energy, maximum principle, weak identity, or entropy condition.
+3. Decide whether a classical formula, transform, canonical-form reduction, or special-function separation route is available.
+4. If regularity or geometry blocks formulas, use weak, Green, variational, or spectral tools.
+5. Verify using substitution, boundary checks, energy, maximum principle, weak identity, transform inversion, orthogonality, or entropy condition.
 
 ## Common Failure Mode
 

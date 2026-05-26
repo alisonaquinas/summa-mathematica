@@ -15,6 +15,14 @@
       "prompt": "Explain why every C^2 solution of -Delta u=f with zero Dirichlet data is a weak solution.",
       "originality_signature": "weak-classical-to-integrated-identity",
       "solution_anchor": "sol:05-weak-solutions-classical-implies-weak"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:05-weak-solutions-neumann-natural",
+      "difficulty": "medium",
+      "prompt": "Derive the weak form for -u\"=f on (0,1) with u'(0)=0 and u(1)=0, identifying the natural boundary term.",
+      "originality_signature": "weak-form-neumann-natural-boundary-term",
+      "solution_anchor": "sol:05-weak-solutions-neumann-natural"
     }
   ],
   "solutions": [
@@ -27,6 +35,11 @@
       "anchor": "sol:05-weak-solutions-classical-implies-weak",
       "exercise_anchor": "exr:05-weak-solutions-classical-implies-weak",
       "solution": "Multiply by v in H_0^1, integrate, and use Green's identity. The boundary term vanishes because v has zero trace, leaving integral grad u dot grad v = integral fv."
+    },
+    {
+      "anchor": "sol:05-weak-solutions-neumann-natural",
+      "exercise_anchor": "exr:05-weak-solutions-neumann-natural",
+      "solution": "Multiply by test functions v with v(1)=0 and integrate by parts: integral u'v' dx - u'v evaluated at 0 and 1 equals integral fv dx. The v(1) term vanishes and u'(0)=0 removes the left endpoint term, so integral u'v'=integral fv."
     }
   ]
 }

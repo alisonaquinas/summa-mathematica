@@ -4,20 +4,49 @@
     {
       "id": "def:partial-differential-equations-fourier-methods",
       "deps": []
+    },
+    {
+      "id": "def:fourier-boundary-basis",
+      "deps": [
+        "def:partial-differential-equations-fourier-methods"
+      ]
+    },
+    {
+      "id": "def:fourier-transform-convention",
+      "deps": [
+        "def:partial-differential-equations-fourier-methods"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:partial-differential-equations-fourier-methods-test",
       "deps": [
-        "def:partial-differential-equations-fourier-methods"
+        "def:partial-differential-equations-fourier-methods",
+        "def:fourier-boundary-basis"
+      ]
+    },
+    {
+      "id": "thm:fourier-inversion-convolution-parseval",
+      "deps": [
+        "def:fourier-transform-convention"
       ]
     }
   ],
+  "dependencies": [
+    "02-heat-equation",
+    "03-wave-equation",
+    "04-laplace-equation"
+  ],
   "exports": [
     "def:partial-differential-equations-fourier-methods",
+    "def:fourier-boundary-basis",
+    "def:fourier-transform-convention",
     "thm:partial-differential-equations-fourier-methods-test",
+    "thm:fourier-inversion-convolution-parseval",
     "ex:fourier-sine-coefficients",
-    "ex:fourier-transform-heat"
+    "ex:fourier-transform-heat",
+    "ex:fourier-half-line-sine-transform",
+    "ex:fourier-parseval-decay"
   ]
 }

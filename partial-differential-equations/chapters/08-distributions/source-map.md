@@ -1,6 +1,10 @@
 # Source Map
 
-- Clean-room source: `partial-differential-equations-repo-derived` §8.
-- Source alignment: follows Ivrii's distributions and weak-solutions chapter.
-- Load-bearing topics: test functions, distribution pairing, derivative rule, Heaviside derivative, delta source, fundamental solution interpretation.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+- Clean-room source: `partial-differential-equations-repo-derived`.
+- Boundary/reference alignment: Raisinghania Parts II-IV and Ivrii PDE chapters are used as topic-scope checks only; no restricted prose is copied.
+- Load-bearing topics:
+  - test-function pairings
+  - distributional derivatives and divergence
+  - Heaviside and delta sources
+  - bridge to weak PDE identities
+- Rights status: repository-owned synthesis; external PDFs remain boundary references, not normalized drafting caches.

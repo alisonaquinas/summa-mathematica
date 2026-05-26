@@ -98,6 +98,30 @@
     "check": "The invariant factors satisfy $2\\mid30$ and have product $60$."
   },
   {
+    "id": "ex:projective-lifting-z",
+    "problem": "Lift the map $f:\\mathbb Z\\to\\mathbb Z/2\\mathbb Z$,\n$f(n)=\\overline n$, across the surjection $\\pi:\\mathbb Z^2\\to\n\\mathbb Z/2\\mathbb Z$ given by $\\pi(a,b)=\\overline a$.",
+    "setup": "The domain $\\mathbb Z$ is a free $\\mathbb Z$-module on the basis\nelement $1$.",
+    "steps": [
+      "The target value is $f(1)=\\overline1$.",
+      "Choose a preimage of $\\overline1$ under $\\pi$, for example $(1,0)$.",
+      "Extend linearly by setting $\\widetilde f(n)=(n,0)$."
+    ],
+    "answer": "$\\pi(\\widetilde f(n))=\\pi(n,0)=\\overline n=f(n)$, so\n$\\widetilde f$ is a lift.",
+    "check": "This is the concrete lifting property that free, hence\nprojective, modules satisfy."
+  },
+  {
+    "id": "ex:smith-row-column-workflow",
+    "problem": "Classify the $\\mathbb Z$-module presented by the relation\nmatrix $A=\\begin{pmatrix}2&4\\\\6&10\\end{pmatrix}$.",
+    "setup": "The module is $\\mathbb Z^2/\\operatorname{im}(A)$, with columns\ngiving relations in the two generators.",
+    "steps": [
+      "Replace row 2 by row 2 - 3 row 1 to get $\\begin{pmatrix}2&4\\\\0&-2\\end{pmatrix}$.",
+      "Replace column 2 by column 2 - 2 column 1 to get $\\begin{pmatrix}2&0\\\\0&-2\\end{pmatrix}$.",
+      "Multiply row 2 by -1 to get $\\begin{pmatrix}2&0\\\\0&2\\end{pmatrix}$."
+    ],
+    "answer": "The Smith form is $\\operatorname{diag}(2,2)$, so the module is\n$\\mathbb Z/2\\mathbb Z\\oplus\\mathbb Z/2\\mathbb Z$.",
+    "check": "The allowed operations are invertible over $\\mathbb Z$, and\n$2\\mid2$, so the diagonal is in invariant-factor order."
+  },
+  {
     "id": "ex:fx-module-jordan-bridge",
     "problem": "Interpret a nilpotent operator $T$ with $T^2=0$ on a two-dimensional vector space and $T\\ne0$.",
     "setup": "View $V$ as an $F[x]$-module by $x\\cdot v=T(v)$.",
@@ -108,5 +132,17 @@
     ],
     "answer": "The module is $F[x]/(x^2)$, corresponding to one Jordan block of size $2$ with eigenvalue $0$.",
     "check": "The conclusion uses that $F[x]$ is a PID."
+  },
+  {
+    "id": "ex:rational-canonical-invariant-factors",
+    "problem": "Over $\\mathbb Q$, suppose the $F[x]$-module attached to $T$\nhas invariant factors $f_1=x-1$ and $f_2=(x-1)(x^2+1)$. What canonical-form\ndata follows?",
+    "setup": "The divisibility condition $f_1\\mid f_2$ holds, so these are a\nvalid invariant-factor chain.",
+    "steps": [
+      "The rational canonical form has one companion block for $x-1$ and one companion block for $(x-1)(x^2+1)$.",
+      "The minimal polynomial is the largest invariant factor, $(x-1)(x^2+1)$.",
+      "The characteristic polynomial is the product, $(x-1)^2(x^2+1)$."
+    ],
+    "answer": "The rational canonical form is $C(x-1)\\oplus C((x-1)(x^2+1))$.",
+    "check": "Over $\\mathbb C$, the data splits into elementary divisors\n$(x-1),(x-1),(x-i),(x+i)$; over $\\mathbb Q$, the irreducible quadratic remains\ninside a rational companion block."
   }
 ]

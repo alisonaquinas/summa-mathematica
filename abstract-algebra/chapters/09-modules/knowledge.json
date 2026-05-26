@@ -38,6 +38,13 @@
       ]
     },
     {
+      "id": "def:projective-module",
+      "deps": [
+        "def:free-module-basis",
+        "def:module-homomorphism"
+      ]
+    },
+    {
       "id": "def:exact-sequence",
       "deps": [
         "def:module-homomorphism"
@@ -54,6 +61,12 @@
       "deps": [
         "thm:pid-structure-theorem",
         "08-polynomial-rings#thm:fx-euclidean-pid"
+      ]
+    },
+    {
+      "id": "def:rational-canonical-form-bridge",
+      "deps": [
+        "def:fx-module-linear-operator"
       ]
     },
     {
@@ -105,6 +118,19 @@
       ]
     },
     {
+      "id": "thm:projective-lifting-splitting-test",
+      "deps": [
+        "def:projective-module",
+        "def:exact-sequence"
+      ]
+    },
+    {
+      "id": "thm:smith-row-column-workflow",
+      "deps": [
+        "thm:smith-normal-form-modules"
+      ]
+    },
+    {
       "id": "thm:abstract-algebra-modules-test",
       "deps": [
         "thm:submodule-criterion",
@@ -126,12 +152,16 @@
     "thm:kernel-image-submodules",
     "thm:first-isomorphism-theorem-modules",
     "def:free-module-basis",
+    "def:projective-module",
     "def:exact-sequence",
     "def:tensor-product-intro",
     "thm:pid-structure-theorem-hypothesis",
     "thm:pid-structure-theorem",
     "thm:smith-normal-form-modules",
+    "thm:projective-lifting-splitting-test",
+    "thm:smith-row-column-workflow",
     "def:fx-module-linear-operator",
+    "def:rational-canonical-form-bridge",
     "def:abstract-algebra-modules",
     "thm:abstract-algebra-modules-test",
     "ex:z-module-abelian-group",
@@ -142,6 +172,28 @@
     "ex:short-exact-z-four",
     "ex:tensor-z-two-z-three",
     "ex:smith-z-presentation",
-    "ex:fx-module-jordan-bridge"
+    "ex:projective-lifting-z",
+    "ex:smith-row-column-workflow",
+    "ex:fx-module-jordan-bridge",
+    "ex:rational-canonical-invariant-factors"
+  ],
+  "dependencies": [
+    "06-rings#def:ring-with-identity",
+    "def:left-module",
+    "thm:submodule-criterion",
+    "def:free-module-basis",
+    "def:module-homomorphism",
+    "thm:pid-structure-theorem",
+    "08-polynomial-rings#thm:fx-euclidean-pid",
+    "def:fx-module-linear-operator",
+    "def:submodule",
+    "def:quotient-module",
+    "thm:kernel-image-submodules",
+    "thm:pid-structure-theorem-hypothesis",
+    "def:projective-module",
+    "def:exact-sequence",
+    "thm:smith-normal-form-modules",
+    "thm:first-isomorphism-theorem-modules",
+    "def:tensor-product-intro"
   ]
 }

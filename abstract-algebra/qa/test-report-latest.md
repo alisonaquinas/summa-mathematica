@@ -1,6 +1,6 @@
 # Book test report — `abstract-algebra`
 
-**Generated:** 2026-05-24T22:48:12+00:00
+**Generated:** 2026-05-26T14:03:36+00:00
 
 ## Gate A (build/render)
 
@@ -129,12 +129,10 @@ WARNING: no example cache for sagemath-docs
 
 ## Warnings
 - WARNING: could not resolve family for source 'sagemath-docs'; skipping load-bearing check
-- WARNING: no source-notes file found for family 'summa-abstract-algebra' (expected summa-abstract-algebra-source-notes.md); skipping load-bearing check
 
 All checks passed.
 
 WARNING: could not resolve family for source 'sagemath-docs'; skipping load-bearing check
-WARNING: no source-notes file found for family 'summa-abstract-algebra' (expected summa-abstract-algebra-source-notes.md); skipping load-bearing check
 ```
 
 ## Aquinas Style

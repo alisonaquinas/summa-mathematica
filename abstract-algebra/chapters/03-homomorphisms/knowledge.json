@@ -92,5 +92,16 @@
     "lemma:fibers-are-kernel-cosets",
     "thm:first-isomorphism-preview",
     "thm:abstract-algebra-homomorphisms-test"
+  ],
+  "dependencies": [
+    "def:abstract-algebra-groups",
+    "def:abstract-algebra-homomorphisms",
+    "def:homomorphism-image",
+    "def:homomorphism-kernel",
+    "def:isomorphism-automorphism",
+    "lemma:fibers-are-kernel-cosets",
+    "thm:kernel-normal",
+    "thm:image-subgroup",
+    "thm:trivial-kernel-injective"
   ]
 }

@@ -65,5 +65,22 @@
     "ex:quotient-field-module-universal",
     "ex:galois-root-action-synthesis",
     "ex:pid-module-presentation-synthesis"
+  ],
+  "dependencies": [
+    "01-groups#def:abstract-algebra-groups",
+    "03-homomorphisms#def:abstract-algebra-homomorphisms",
+    "06-rings#def:ring",
+    "09-modules#def:left-module",
+    "10-fields#def:field",
+    "12-galois-correspondence#def:abstract-algebra-galois-correspondence",
+    "13-categories#def:category",
+    "def:integrated-algebra-map",
+    "03-homomorphisms#def:homomorphism-kernel",
+    "07-ideals-and-quotients#def:ring-kernel-image",
+    "05-group-actions#def:group-action",
+    "14-universal-properties#def:universal-property",
+    "def:recurring-algebraic-construction",
+    "def:representation-as-action",
+    "thm:synthesis-verification-test"
   ]
 }

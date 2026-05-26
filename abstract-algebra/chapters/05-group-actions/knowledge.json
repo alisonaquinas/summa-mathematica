@@ -83,10 +83,25 @@
       ]
     },
     {
+      "id": "thm:p-group-fixed-point-congruence",
+      "deps": [
+        "thm:orbits-partition"
+      ]
+    },
+    {
+      "id": "thm:sylow-existence-by-subset-action",
+      "deps": [
+        "def:sylow-subgroup",
+        "thm:p-group-fixed-point-congruence"
+      ]
+    },
+    {
       "id": "thm:sylow-theorems",
       "deps": [
         "def:sylow-subgroup",
-        "thm:conjugation-centralizer-class"
+        "thm:conjugation-centralizer-class",
+        "thm:p-group-fixed-point-congruence",
+        "thm:sylow-existence-by-subset-action"
       ]
     },
     {
@@ -112,12 +127,33 @@
     "thm:conjugation-centralizer-class",
     "thm:class-equation",
     "thm:burnside-lemma",
+    "thm:p-group-fixed-point-congruence",
+    "thm:sylow-existence-by-subset-action",
     "thm:sylow-theorems",
     "thm:abstract-algebra-group-actions-test",
     "ex:d4-vertex-action",
     "ex:s3-conjugation-centralizer",
     "ex:burnside-square-colorings",
+    "ex:sylow-conjugacy-coset-action",
     "ex:sylow-order-twenty-one",
     "ex:sylow-proof-route-order-forty-five"
+  ],
+  "dependencies": [
+    "01-groups#def:abstract-algebra-groups",
+    "def:group-action",
+    "02-subgroups#def:abstract-algebra-subgroups",
+    "def:orbit",
+    "def:stabilizer",
+    "thm:conjugation-centralizer-class",
+    "02-subgroups#thm:lagrange-theorem",
+    "def:centralizer-conjugacy-class",
+    "thm:orbit-stabilizer-theorem",
+    "def:fixed-point-set",
+    "thm:orbits-partition",
+    "def:sylow-subgroup",
+    "thm:p-group-fixed-point-congruence",
+    "thm:sylow-existence-by-subset-action",
+    "thm:burnside-lemma",
+    "thm:sylow-theorems"
   ]
 }

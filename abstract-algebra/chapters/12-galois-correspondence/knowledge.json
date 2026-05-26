@@ -73,5 +73,17 @@
     "ex:quadratic-correspondence",
     "ex:biquadratic-correspondence",
     "ex:non-galois-cubic-warning"
+  ],
+  "dependencies": [
+    "11-field-extensions#def:field-extension",
+    "03-homomorphisms#def:isomorphism-automorphism",
+    "def:galois-automorphism-group",
+    "11-field-extensions#def:separable-extension",
+    "11-field-extensions#def:normal-extension",
+    "def:fixed-field",
+    "thm:fundamental-theorem-galois-theory",
+    "def:galois-extension",
+    "thm:galois-order-degree",
+    "prop:normal-subgroups-intermediate-galois"
   ]
 }

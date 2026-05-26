@@ -71,5 +71,16 @@
     "ex:unit-group-functor",
     "ex:double-dual-naturality",
     "ex:abelianization-naturality"
+  ],
+  "dependencies": [
+    "03-homomorphisms#def:abstract-algebra-homomorphisms",
+    "def:category",
+    "01-groups#def:abstract-algebra-groups",
+    "06-rings#def:ring-with-identity",
+    "09-modules#def:left-module",
+    "10-fields#def:field",
+    "def:functor",
+    "def:algebraic-categories",
+    "def:natural-transformation"
   ]
 }

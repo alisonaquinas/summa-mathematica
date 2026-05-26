@@ -40,8 +40,15 @@ kg_deps:
     - thm:orbit-stabilizer-theorem
   def:sylow-subgroup:
     - thm:conjugation-centralizer-class
+  thm:p-group-fixed-point-congruence:
+    - thm:orbits-partition
+  thm:sylow-existence-by-subset-action:
+    - def:sylow-subgroup
+    - thm:p-group-fixed-point-congruence
   thm:sylow-theorems:
     - thm:conjugation-centralizer-class
+    - thm:p-group-fixed-point-congruence
+    - thm:sylow-existence-by-subset-action
   thm:abstract-algebra-group-actions-test:
     - thm:orbit-stabilizer-theorem
     - thm:conjugation-centralizer-class
@@ -59,11 +66,14 @@ exports:
   - thm:class-equation
   - thm:burnside-lemma
   - def:sylow-subgroup
+  - thm:p-group-fixed-point-congruence
+  - thm:sylow-existence-by-subset-action
   - thm:sylow-theorems
   - thm:abstract-algebra-group-actions-test
   - ex:d4-vertex-action
   - ex:s3-conjugation-centralizer
   - ex:burnside-square-colorings
+  - ex:sylow-conjugacy-coset-action
   - ex:sylow-order-twenty-one
   - ex:sylow-proof-route-order-forty-five
 ---
@@ -342,6 +352,56 @@ The phrase "largest $p$-subgroup" means largest possible order, not largest by
 inclusion alone. If $|G|=72=2^3\cdot3^2$, then Sylow $2$-subgroups have order
 $8$ and Sylow $3$-subgroups have order $9$.
 
+> [!thm] Fixed-point congruence for p-group actions {#thm:p-group-fixed-point-congruence}
+> Let $P$ be a finite $p$-group acting on a finite set $X$. If
+> $X^P=\{x\in X:g\cdot x=x\text{ for every }g\in P\}$ is the set of points
+> fixed by all of $P$, then
+> $$
+> |X|\equiv |X^P|\pmod p.
+> $$
+>
+> [!proof]
+> Split $X$ into $P$-orbits. An orbit has size
+> $[P:\operatorname{Stab}_P(x)]$, so its size is a power of $p$. The orbits
+> of size $1$ are exactly the points fixed by all of $P$. Every other orbit
+> has size divisible by $p$. Adding orbit sizes gives
+> $|X|=|X^P|+p(\text{integer})$, which is the congruence.
+
+This small lemma is the engine behind Sylow. It says a $p$-group cannot act on
+a set of size prime to $p$ without fixing something.
+
+> [!thm] Sylow existence by subset action {#thm:sylow-existence-by-subset-action}
+> If $|G|=p^a m$ with $\gcd(p,m)=1$, then $G$ contains a subgroup of order
+> $p^a$.
+>
+> [!proof]
+> Let $X$ be the set of all subsets of $G$ having $p^a$ elements. The group
+> $G$ acts on $X$ by left multiplication: $g\cdot S=gS=\{gs:s\in S\}$.
+>
+> The number of such subsets is $\binom{p^a m}{p^a}$, which is not divisible
+> by $p$. Equivalently, in the base-$p$ expansion, choosing $p^a$ objects from
+> $p^a m$ creates no carry in the lowest $a$ digits, so Kummer's divisibility
+> criterion gives $p\nmid\binom{p^a m}{p^a}$. This is the only counting fact
+> imported into the proof.
+>
+> Since $|X|$ is not divisible by $p$, not every $G$-orbit on $X$ can have
+> size divisible by $p$. Choose an orbit whose size is prime to $p$, and let
+> $S\in X$ lie in that orbit. By orbit-stabilizer,
+> $$
+> |G\cdot S|=[G:\operatorname{Stab}_G(S)].
+> $$
+> The index is prime to $p$, so the stabilizer contains the full $p^a$ part
+> of $|G|$; hence $p^a\mid |\operatorname{Stab}_G(S)|$.
+>
+> On the other hand, if $h\in\operatorname{Stab}_G(S)$, then $hS=S$. Fix
+> $s_0\in S$. The map $h\mapsto hs_0$ injects
+> $\operatorname{Stab}_G(S)$ into $S$, because $h_1s_0=h_2s_0$ implies
+> $h_1=h_2$. Therefore $|\operatorname{Stab}_G(S)|\le |S|=p^a$.
+>
+> Combining the divisibility lower bound with the size upper bound gives
+> $|\operatorname{Stab}_G(S)|=p^a$. This stabilizer is the required Sylow
+> $p$-subgroup.
+
 > [!thm] Sylow theorems {#thm:sylow-theorems}
 > Let $|G|=p^a m$ with $p$ prime and $\gcd(p,m)=1$. Then:
 >
@@ -355,20 +415,14 @@ $8$ and Sylow $3$-subgroups have order $9$.
 > [cite: judson-aata Ch. 15].
 >
 > [!proof]
-> Here is the first-course proof route. If a finite $p$-group $P$ acts on a
-> finite set $X$, then
-> $$
-> |X|\equiv |X^P|\pmod p,
-> $$
-> because each non-fixed orbit has size divisible by $p$.
->
-> Existence is proved by induction on $|G|$, using this fixed-point
-> congruence on coset or subset actions to enlarge a $p$-subgroup until its
-> order is $p^a$. Conjugacy is more direct. Let $P$ be Sylow and let $Q$ be a
-> $p$-subgroup. Make $Q$ act on $G/P$ by left multiplication. Since
-> $|G/P|=m$ is not divisible by $p$, some coset $gP$ is fixed. Then
-> $qgP=gP$ for all $q\in Q$, so $g^{-1}Qg\subseteq P$. If $Q$ is also Sylow,
-> equal orders force $g^{-1}Qg=P$.
+> Existence is the subset-action theorem just proved. For conjugacy, let
+> $P$ be Sylow and let $Q$ be any $p$-subgroup of $G$. Make $Q$ act on the
+> left cosets $G/P$ by left multiplication. Since $|G/P|=m$ is not divisible
+> by $p$, the fixed-point congruence gives at least one fixed coset $gP$.
+> Fixed means $qgP=gP$ for every $q\in Q$. Multiplying by $g^{-1}$ on the
+> left gives $g^{-1}qg\in P$ for every $q\in Q$, so
+> $g^{-1}Qg\subseteq P$. If $Q$ is also Sylow, then $Q$ and $P$ have the
+> same order $p^a$, so containment becomes equality: $g^{-1}Qg=P$.
 >
 > For counting, $G$ acts by conjugation on the set $\mathcal S_p$ of Sylow
 > $p$-subgroups. Conjugacy makes this action transitive, so
@@ -401,6 +455,21 @@ $8$ and Sylow $3$-subgroups have order $9$.
 > order $5$.
 > **Check.** The normality conclusion comes from uniqueness plus conjugation,
 > not from the subgroup orders alone.
+
+> [!example] Sylow conjugacy through a coset action {#ex:sylow-conjugacy-coset-action}
+> **Problem.** Let $P$ be a Sylow $p$-subgroup of $G$, and let $Q$ be a
+> $p$-subgroup. Show how the action of $Q$ on $G/P$ produces a conjugate of
+> $Q$ inside $P$.
+> **Setup.** Write $|G|=p^a m$ with $\gcd(p,m)=1$ and $|P|=p^a$. The coset
+> set $G/P$ has $m$ elements.
+> **Steps.**
+> 1. Let $Q$ act on $G/P$ by $q\cdot(gP)=qgP$.
+> 2. Because $Q$ is a $p$-group and $m$ is not divisible by $p$, the fixed-point congruence forces a fixed coset $gP$.
+> 3. Fixed means $qgP=gP$ for all $q\in Q$, hence $g^{-1}qg\in P$ for all $q\in Q$.
+> **Answer.** $g^{-1}Qg\subseteq P$. If $Q$ is also Sylow, then
+> $g^{-1}Qg=P$, so $Q$ is conjugate to $P$.
+> **Check.** The proof uses the action of the smaller $p$-subgroup $Q$, not
+> an unsupported assumption that all large $p$-subgroups already look alike.
 
 ### Simple Groups And Jordan-Holder Endpoint
 
@@ -479,6 +548,18 @@ is simple by using Sylow counts and element counting.
 $D_4$ on square vertices, the orbit of a vertex has $4$ elements, so the
 stabilizer also has $4$ elements." Diagnose the error.
 
+**Exercise 11 {#exr:p-group-fixed-point-congruence}.** Prove the fixed-point
+congruence for a $p$-group action by decomposing the acted-on set into
+orbits.
+
+**Exercise 12 {#exr:sylow-existence-subset-action}.** In the subset-action
+proof of Sylow existence, explain why
+$|\operatorname{Stab}_G(S)|\le |S|$ for a subset $S\subseteq G$.
+
+**Exercise 13 {#exr:sylow-conjugacy-coset-action}.** Let $P$ be Sylow and
+$Q$ a $p$-subgroup. Reproduce the coset-action proof that some conjugate of
+$Q$ lies in $P$.
+
 ## Complete Solutions
 
 **Solution 1 {#sol:d4-vertex-orbit-stabilizer}.** The orbit of vertex $2$ is
@@ -552,6 +633,24 @@ with the stabilizer. The orbit is a subset of the vertex set and has size $4$.
 The stabilizer is a subgroup of $D_4$. Orbit-stabilizer gives
 $4\cdot |\operatorname{Stab}_{D_4}(v)|=8$, so the stabilizer has size $2$, not
 $4$.
+
+**Solution 11 {#sol:p-group-fixed-point-congruence}.** Every orbit under a
+$p$-group has size $[P:\operatorname{Stab}_P(x)]$, a power of $p$. The
+one-point orbits are exactly the points fixed by all of $P$. All other orbits
+have size divisible by $p$. Summing orbit sizes gives
+$|X|\equiv |X^P|\pmod p$.
+
+**Solution 12 {#sol:sylow-existence-subset-action}.** If $h$ stabilizes $S$,
+then $hS=S$. Choose $s_0\in S$. The map
+$h\mapsto hs_0$ from $\operatorname{Stab}_G(S)$ to $S$ is injective, because
+$h_1s_0=h_2s_0$ implies $h_1=h_2$ after right-multiplying by $s_0^{-1}$.
+Thus the stabilizer has at most $|S|$ elements.
+
+**Solution 13 {#sol:sylow-conjugacy-coset-action}.** Let $Q$ act on $G/P$ by
+left multiplication. Since $|G/P|$ is prime to $p$, the fixed-point
+congruence gives a coset $gP$ fixed by all of $Q$. Then $qgP=gP$ for every
+$q\in Q$, so $g^{-1}qg\in P$ for every $q$. Hence $g^{-1}Qg\subseteq P$.
+If $Q$ has the same order as $P$, the containment is equality.
 
 ## Replies
 

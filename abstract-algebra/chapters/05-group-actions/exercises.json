@@ -79,6 +79,30 @@
       "originality_signature": "d4-orbit-stabilizer-size-confusion",
       "solution_anchor": "sol:orbit-stabilizer-error",
       "problem": "A student says the D_4 orbit of a square vertex has 4 elements, so the stabilizer also has 4 elements. Diagnose the error."
+    },
+    {
+      "type": "proof",
+      "anchor": "exr:p-group-fixed-point-congruence",
+      "difficulty": "medium",
+      "originality_signature": "p-group-action-fixed-point-congruence-from-orbit-sizes",
+      "solution_anchor": "sol:p-group-fixed-point-congruence",
+      "problem": "Prove the fixed-point congruence for a p-group action by decomposing the acted-on set into orbits."
+    },
+    {
+      "type": "sylow-existence",
+      "anchor": "exr:sylow-existence-subset-action",
+      "difficulty": "medium",
+      "originality_signature": "sylow-subset-action-stabilizer-injects-into-subset",
+      "solution_anchor": "sol:sylow-existence-subset-action",
+      "problem": "In the subset-action proof of Sylow existence, explain why |Stab_G(S)| <= |S| for a subset S of G."
+    },
+    {
+      "type": "sylow-conjugacy",
+      "anchor": "exr:sylow-conjugacy-coset-action",
+      "difficulty": "medium",
+      "originality_signature": "sylow-conjugacy-q-action-on-left-cosets",
+      "solution_anchor": "sol:sylow-conjugacy-coset-action",
+      "problem": "Let P be Sylow and Q a p-subgroup. Reproduce the coset-action proof that some conjugate of Q lies in P."
     }
   ],
   "solutions": [
@@ -131,6 +155,21 @@
       "anchor": "sol:orbit-stabilizer-error",
       "exercise_anchor": "exr:orbit-stabilizer-error",
       "solution": "The orbit is a subset of vertices; the stabilizer is a subgroup of D_4. Since the orbit size is 4 and |D_4|=8, orbit-stabilizer gives stabilizer size 2."
+    },
+    {
+      "anchor": "sol:p-group-fixed-point-congruence",
+      "exercise_anchor": "exr:p-group-fixed-point-congruence",
+      "solution": "Every orbit under a p-group has size [P:Stab_P(x)], a power of p. One-point orbits are exactly the points fixed by all of P. Every other orbit has size divisible by p, so |X| is congruent to the number of fixed points modulo p."
+    },
+    {
+      "anchor": "sol:sylow-existence-subset-action",
+      "exercise_anchor": "exr:sylow-existence-subset-action",
+      "solution": "If h stabilizes S, then hS=S. Choose s0 in S. The map h -> h s0 from Stab_G(S) to S is injective, because h1 s0=h2 s0 implies h1=h2. Hence |Stab_G(S)| <= |S|."
+    },
+    {
+      "anchor": "sol:sylow-conjugacy-coset-action",
+      "exercise_anchor": "exr:sylow-conjugacy-coset-action",
+      "solution": "Let Q act on G/P by left multiplication. Since |G/P| is prime to p, the fixed-point congruence gives a fixed coset gP. Then qgP=gP for every q in Q, so g^{-1}qg lies in P for every q. Hence g^{-1}Qg is contained in P; if Q is Sylow too, the containment is equality."
     }
   ]
 }

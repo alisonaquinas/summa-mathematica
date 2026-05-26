@@ -35,5 +35,8 @@
   "exports": [
     "def:abstract-algebra-groups",
     "thm:abstract-algebra-groups-test"
+  ],
+  "dependencies": [
+    "proof-and-sets"
   ]
 }

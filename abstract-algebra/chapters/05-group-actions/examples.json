@@ -58,5 +58,17 @@
     ],
     "answer": "$G$ has a normal subgroup of order $9$ and a normal subgroup of\norder $5$.",
     "check": "The normality conclusion comes from uniqueness plus conjugation,\nnot from the subgroup orders alone."
+  },
+  {
+    "id": "ex:sylow-conjugacy-coset-action",
+    "problem": "Let $P$ be a Sylow $p$-subgroup of $G$, and let $Q$ be a\n$p$-subgroup. Show how the action of $Q$ on $G/P$ produces a conjugate of\n$Q$ inside $P$.",
+    "setup": "Write $|G|=p^a m$ with $\\gcd(p,m)=1$ and $|P|=p^a$. The coset\nset $G/P$ has $m$ elements.",
+    "steps": [
+      "Let $Q$ act on $G/P$ by $q\\cdot(gP)=qgP$.",
+      "Because $Q$ is a $p$-group and $m$ is not divisible by $p$, the fixed-point congruence forces a fixed coset $gP$.",
+      "Fixed means $qgP=gP$ for all $q\\in Q$, hence $g^{-1}qg\\in P$ for all $q\\in Q$."
+    ],
+    "answer": "$g^{-1}Qg\\subseteq P$. If $Q$ is also Sylow, then\n$g^{-1}Qg=P$, so $Q$ is conjugate to $P$.",
+    "check": "The proof uses the action of the smaller $p$-subgroup $Q$, not\nan unsupported assumption that all large $p$-subgroups already look alike."
   }
 ]

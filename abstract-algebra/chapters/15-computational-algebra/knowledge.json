@@ -83,5 +83,20 @@
     "ex:inverse-mod-seventy-nine",
     "ex:factor-screen-f3",
     "ex:groebner-normal-form"
+  ],
+  "dependencies": [
+    "03-homomorphisms#def:abstract-algebra-homomorphisms",
+    "06-rings#def:ring",
+    "08-polynomial-rings#def:polynomial-over-ring",
+    "10-fields#def:field",
+    "def:computational-algebra-workflow",
+    "07-ideals-and-quotients#def:ideal",
+    "def:exact-symbolic-computation",
+    "thm:extended-euclidean-certificate",
+    "08-polynomial-rings#thm:mod-p-reduction-criterion",
+    "08-polynomial-rings#def:irreducible-polynomial",
+    "def:groebner-basis-overview",
+    "thm:mod-p-factor-screen",
+    "thm:buchberger-criterion-overview"
   ]
 }

@@ -95,6 +95,30 @@
       "originality_signature": "fx-module-single-jordan-block-eigenvalue-two-size-three",
       "solution_anchor": "sol:fx-module-operator",
       "problem": "Let T have one cyclic F[x]-module summand F[x]/((x-2)^3). What Jordan data does this give when F contains 2?"
+    },
+    {
+      "type": "projective-lifting",
+      "anchor": "exr:projective-lifting",
+      "difficulty": "medium",
+      "originality_signature": "projection-r-plus-n-splits-free-module-lift",
+      "solution_anchor": "sol:projective-lifting",
+      "problem": "Let pi:R direct_sum N -> R be projection onto the first factor. Show that the identity map on the free module R lifts across pi, and identify the resulting splitting."
+    },
+    {
+      "type": "smith-normal-form",
+      "anchor": "exr:smith-row-column-operations",
+      "difficulty": "medium",
+      "originality_signature": "smith-row-column-3-6-0-12-diagonal-presentation",
+      "solution_anchor": "sol:smith-row-column-operations",
+      "problem": "Put [[3,6],[0,12]] into Smith normal form over Z using row and column operations, then classify the presented module."
+    },
+    {
+      "type": "canonical-form-bridge",
+      "anchor": "exr:rational-canonical-data",
+      "difficulty": "medium",
+      "originality_signature": "rational-canonical-invariant-factors-x2-plus-one-chain",
+      "solution_anchor": "sol:rational-canonical-data",
+      "problem": "Over Q, an operator has invariant factors x^2+1 and (x^2+1)^2. State its minimal polynomial, characteristic polynomial, and rational canonical block structure."
     }
   ],
   "solutions": [
@@ -157,6 +181,21 @@
       "anchor": "sol:fx-module-operator",
       "exercise_anchor": "exr:fx-module-operator",
       "solution": "The summand F[x]/((x-2)^3) is primary for the linear factor x-2. It gives one Jordan block of size 3 with eigenvalue 2."
+    },
+    {
+      "anchor": "sol:projective-lifting",
+      "exercise_anchor": "exr:projective-lifting",
+      "solution": "Define s:R -> R direct_sum N by s(r)=(r,0). Then pi(s(r))=r, so pi s is the identity on R. This gives a lift of the identity and splits 0 -> N -> R direct_sum N -> R -> 0."
+    },
+    {
+      "anchor": "sol:smith-row-column-operations",
+      "exercise_anchor": "exr:smith-row-column-operations",
+      "solution": "Replace column 2 by column 2 - 2 column 1 to get diag(3,12). Since 3 divides 12, this is Smith normal form. The presented module is Z/3Z direct sum Z/12Z."
+    },
+    {
+      "anchor": "sol:rational-canonical-data",
+      "exercise_anchor": "exr:rational-canonical-data",
+      "solution": "The minimal polynomial is (x^2+1)^2. The characteristic polynomial is (x^2+1)^3. The rational canonical form has one companion block for x^2+1 and one companion block for (x^2+1)^2."
     }
   ]
 }

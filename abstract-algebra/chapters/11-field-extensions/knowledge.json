@@ -121,5 +121,22 @@
     "ex:tower-degree",
     "ex:splitting-field-cubic",
     "ex:characteristic-p-separability"
+  ],
+  "dependencies": [
+    "10-fields#def:field",
+    "def:field-extension",
+    "08-polynomial-rings#def:polynomial-over-ring",
+    "def:algebraic-transcendental",
+    "08-polynomial-rings#def:irreducible-polynomial",
+    "def:minimal-polynomial",
+    "def:splitting-field",
+    "def:degree-of-extension",
+    "def:separable-extension",
+    "def:normal-extension",
+    "08-polynomial-rings#thm:polynomial-degree-laws",
+    "thm:simple-algebraic-degree",
+    "thm:tower-law-field-extensions",
+    "lemma:separability-derivative-test",
+    "prop:splitting-fields-normal"
   ]
 }

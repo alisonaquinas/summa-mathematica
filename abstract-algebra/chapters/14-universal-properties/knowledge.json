@@ -151,5 +151,23 @@
     "ex:free-module-extension",
     "ex:free-group-extension",
     "ex:tensor-factor-map"
+  ],
+  "dependencies": [
+    "13-categories#def:category",
+    "def:universal-property",
+    "def:product",
+    "def:coproduct",
+    "def:limits-colimits",
+    "13-categories#def:functor",
+    "def:free-object",
+    "thm:tensor-product-universal-property",
+    "04-quotient-groups#def:quotient-group",
+    "07-ideals-and-quotients#def:quotient-ring",
+    "09-modules#def:free-module-basis",
+    "01-groups#def:abstract-algebra-groups",
+    "09-modules#def:tensor-product-intro",
+    "thm:unique-isomorphism-principle",
+    "thm:quotient-group-universal-property",
+    "thm:quotient-ring-universal-property"
   ]
 }

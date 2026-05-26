@@ -91,5 +91,22 @@
     "ex:fraction-field-f3t",
     "ex:f2-quadratic-field",
     "ex:reducible-quotient-failure"
+  ],
+  "dependencies": [
+    "06-rings#def:ring-with-identity",
+    "06-rings#def:commutative-ring",
+    "06-rings#def:unit-zero-divisor",
+    "def:field",
+    "06-rings#def:integral-domain-field",
+    "def:characteristic-prime-field",
+    "def:field-of-fractions",
+    "thm:irreducible-quotient-field",
+    "def:finite-field",
+    "08-polynomial-rings#def:irreducible-polynomial",
+    "07-ideals-and-quotients#def:quotient-ring",
+    "08-polynomial-rings#thm:fx-euclidean-pid",
+    "prop:field-characteristic-prime",
+    "thm:field-of-fractions-construction",
+    "prop:finite-field-size-construction"
   ]
 }

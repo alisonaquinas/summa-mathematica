@@ -1,50 +1,74 @@
 [
   {
     "id": "ex:additive-residue-groups",
-    "problem": "",
-    "setup": "",
-    "steps": [],
-    "answer": "",
-    "check": ""
+    "problem": "Verify that $\\mathbb Z/5\\mathbb Z$ is a group under addition.",
+    "setup": "The elements are residue classes $\\overline0,\\ldots,\\overline4$ and the operation is addition modulo $5$.",
+    "steps": [
+      "Closure holds because the sum of two residue classes has another residue class modulo $5$.",
+      "Associativity comes from associativity of integer addition before reducing modulo $5$.",
+      "The identity is $\\overline0$, and the inverse of $\\overline a$ is $\\overline{-a}$."
+    ],
+    "answer": "$\\mathbb Z/5\\mathbb Z$ is an additive group.",
+    "check": "The proof uses addition only; multiplication modulo $5$ is a different operation."
   },
   {
     "id": "ex:unit-group-u12",
-    "problem": "",
-    "setup": "",
-    "steps": [],
-    "answer": "",
-    "check": ""
+    "problem": "Find the group of units $U(12)$ under multiplication modulo $12$.",
+    "setup": "A residue class is a unit modulo $12$ exactly when it is relatively prime to $12$.",
+    "steps": [
+      "The relatively prime residue classes are $\\overline1,\\overline5,\\overline7,\\overline{11}$.",
+      "Multiplying any two of these classes modulo $12$ gives another class in the same set.",
+      "Each element is its own inverse except as verified by direct multiplication: $5^2,7^2,11^2$ are all $1$ modulo $12$."
+    ],
+    "answer": "$U(12)=\\{\\overline1,\\overline5,\\overline7,\\overline{11}\\}$.",
+    "check": "The nonunits, such as $\\overline2$ and $\\overline3$, are excluded because they have no multiplicative inverse modulo $12$."
   },
   {
     "id": "ex:permutation-s3",
-    "problem": "",
-    "setup": "",
-    "steps": [],
-    "answer": "",
-    "check": ""
+    "problem": "Explain why $S_3$ is a group under permutation composition.",
+    "setup": "$S_3$ is the set of all bijections from $\\{1,2,3\\}$ to itself.",
+    "steps": [
+      "The composite of two bijections is again a bijection, giving closure.",
+      "Composition of functions is associative.",
+      "The identity permutation fixes every symbol, and every bijection has an inverse bijection."
+    ],
+    "answer": "$S_3$ is a group with $6$ elements.",
+    "check": "The operation is composition, which is generally noncommutative in $S_3$."
   },
   {
     "id": "ex:dihedral-square",
-    "problem": "",
-    "setup": "",
-    "steps": [],
-    "answer": "",
-    "check": ""
+    "problem": "Identify the group operation in the symmetry group $D_4$ of a square.",
+    "setup": "$D_4$ consists of four rotations and four reflections preserving the square.",
+    "steps": [
+      "Composing two square symmetries gives another square symmetry.",
+      "The do-nothing symmetry is the identity.",
+      "Every symmetry can be undone by the inverse rotation or the same reflection."
+    ],
+    "answer": "$D_4$ is a group of order $8$ under composition of symmetries.",
+    "check": "A rotation followed by a reflection need not equal the reflection followed by the rotation, so this is a nonabelian example."
   },
   {
     "id": "ex:matrix-group",
-    "problem": "",
-    "setup": "",
-    "steps": [],
-    "answer": "",
-    "check": ""
+    "problem": "State why $GL_2(\\mathbb R)$ is a group under matrix multiplication.",
+    "setup": "$GL_2(\\mathbb R)$ is the set of invertible $2\\times2$ real matrices.",
+    "steps": [
+      "The product of invertible matrices is invertible, with inverse $(AB)^{-1}=B^{-1}A^{-1}$.",
+      "Matrix multiplication is associative.",
+      "The identity matrix acts as identity, and each matrix in the set has its inverse in the set."
+    ],
+    "answer": "$GL_2(\\mathbb R)$ is a group.",
+    "check": "The set of all $2\\times2$ matrices would fail because singular matrices do not have inverses."
   },
   {
     "id": "ex:group-nonexamples",
-    "problem": "",
-    "setup": "",
-    "steps": [],
-    "answer": "",
-    "check": ""
+    "problem": "Give two common nonexamples of groups.",
+    "setup": "A nonexample should fail at least one group axiom under the stated operation.",
+    "steps": [
+      "The natural numbers under addition have identity $0$ only if $0$ is included, but positive elements have no additive inverses in the natural numbers.",
+      "The nonzero integers under multiplication are closed and have identity $1$, but $2$ has no multiplicative inverse in the integers.",
+      "Naming the failed axiom is more useful than merely saying the set is not a group."
+    ],
+    "answer": "$\\mathbb N$ under addition and $\\mathbb Z\\setminus\\{0\\}$ under multiplication are not groups under the usual conventions.",
+    "check": "Both failures are inverse failures, not associativity failures."
   }
 ]

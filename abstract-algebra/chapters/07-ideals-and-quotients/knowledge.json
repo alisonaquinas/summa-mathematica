@@ -95,5 +95,15 @@
     "ex:polynomial-x-quotient",
     "ex:zx-two-x-quotient",
     "ex:crt-mod-fifteen"
+  ],
+  "dependencies": [
+    "06-rings#def:ring",
+    "def:ideal",
+    "def:ring-homomorphism",
+    "def:quotient-ring",
+    "def:ring-kernel-image",
+    "thm:quotient-ring-construction",
+    "thm:ring-first-isomorphism-theorem",
+    "thm:ideal-test"
   ]
 }

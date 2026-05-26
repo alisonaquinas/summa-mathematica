@@ -101,5 +101,18 @@
     "ex:factor-q-r-c",
     "ex:finite-field-factorization",
     "ex:finite-field-squarefree-factorization"
+  ],
+  "dependencies": [
+    "06-rings#def:polynomial-ring",
+    "def:polynomial-over-ring",
+    "def:irreducible-polynomial",
+    "def:degree-leading-monic",
+    "thm:division-algorithm-fx",
+    "07-ideals-and-quotients#def:ideal",
+    "06-rings#def:domain-tower",
+    "thm:gauss-lemma-polynomials",
+    "thm:fx-euclidean-pid",
+    "thm:eisenstein-criterion",
+    "thm:mod-p-reduction-criterion"
   ]
 }

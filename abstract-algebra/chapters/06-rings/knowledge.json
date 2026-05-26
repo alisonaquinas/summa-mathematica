@@ -130,5 +130,15 @@
     "ex:matrix-noncommutative-ring",
     "ex:polynomial-ring-check",
     "ex:domain-tower-z-and-fx"
+  ],
+  "dependencies": [
+    "01-groups#def:abstract-algebra-groups",
+    "def:ring",
+    "def:ring-with-identity",
+    "def:unit-zero-divisor",
+    "def:integral-domain-field",
+    "def:ideal-preview",
+    "def:commutative-ring",
+    "def:domain-tower"
   ]
 }

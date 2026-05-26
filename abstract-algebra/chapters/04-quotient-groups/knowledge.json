@@ -92,5 +92,16 @@
     "ex:s3-mod-a3",
     "ex:nonnormal-coset-failure",
     "ex:commutator-quotient-s3"
+  ],
+  "dependencies": [
+    "02-subgroups#def:abstract-algebra-subgroups",
+    "02-subgroups#def:coset-and-index",
+    "def:normal-subgroup",
+    "def:quotient-group",
+    "03-homomorphisms#def:homomorphism-kernel",
+    "03-homomorphisms#def:homomorphism-image",
+    "thm:first-isomorphism-theorem",
+    "def:commutator-subgroup",
+    "thm:quotient-group-construction"
   ]
 }

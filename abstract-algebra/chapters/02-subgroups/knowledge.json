@@ -58,5 +58,12 @@
     "ex:s3-subgroup-lattice",
     "ex:z12-cosets",
     "ex:s3-cosets"
+  ],
+  "dependencies": [
+    "01-groups#def:abstract-algebra-groups",
+    "01-groups#def:cyclic-group",
+    "def:abstract-algebra-subgroups",
+    "def:generated-subgroup",
+    "def:coset-and-index"
   ]
 }

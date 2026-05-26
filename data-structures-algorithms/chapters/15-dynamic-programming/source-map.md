@@ -2,10 +2,11 @@
 
 Load-bearing sources used for teaching alignment:
 
-- `open-guide-dsa-pdf ch.10`: Open Guide concept-first sequence
-- `opendsa-everything-web dynamic-programming`: OpenDSA module boundary map
+- `data-structures-algorithms-repo-derived §15`: Summa clean-room section for DP state design, recurrence tables, reconstruction, and optimization diagnostics.
+- `open-guide-dsa-pdf ch.10`: concept-first DP chapter covering Fibonacci, matrix-chain style recurrence work, LCS, memoization, and tabulation.
+- `opendsa-everything-web dynamic-programming`: module boundary check.
 
 Chapter remediation:
-- Replaced generic scaffold prose with source-aligned DSA teaching.
-- Added pseudocode, traces, correctness and complexity reasoning, examples, and solved exercises.
+- Added an actual LCS table, reconstruction path, memoization/tabulation distinction, and matrix-chain recurrence shape.
+- Added state-meaning diagnostics and space optimization boundary.
 - Rights posture: clean-room synthesis; no restricted prose copied.

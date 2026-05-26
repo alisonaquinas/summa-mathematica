@@ -2,6 +2,7 @@
 title: Sorting
 status: tested
 sources:
+  - data-structures-algorithms-repo-derived §12
   - ods-python-pdf ch.11
   - open-guide-dsa-pdf ch.3
   - opendsa-everything-web sorting

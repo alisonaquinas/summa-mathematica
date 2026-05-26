@@ -5,7 +5,7 @@
       "anchor": "exr:18-data-structures-algorithms-synthesis-routine",
       "difficulty": "routine",
       "prompt": "Pick a structure for duplicate detection in an unordered stream.",
-      "originality_signature": "18-data-structures-algorithms-synthesis-routine-remediated",
+      "originality_signature": "18-data-structures-algorithms-synthesis-routine-remediation-2026-05-26",
       "solution_anchor": "sol:18-data-structures-algorithms-synthesis-routine"
     },
     {
@@ -13,7 +13,7 @@
       "anchor": "exr:18-data-structures-algorithms-synthesis-conceptual",
       "difficulty": "medium",
       "prompt": "Why count preprocessing?",
-      "originality_signature": "18-data-structures-algorithms-synthesis-conceptual-remediated",
+      "originality_signature": "18-data-structures-algorithms-synthesis-conceptual-remediation-2026-05-26",
       "solution_anchor": "sol:18-data-structures-algorithms-synthesis-conceptual"
     },
     {
@@ -21,23 +21,23 @@
       "anchor": "exr:18-data-structures-algorithms-synthesis-derivation",
       "difficulty": "medium",
       "prompt": "Total cost for sorting once then binary-searching `q` queries?",
-      "originality_signature": "18-data-structures-algorithms-synthesis-derivation-remediated",
+      "originality_signature": "18-data-structures-algorithms-synthesis-derivation-remediation-2026-05-26",
       "solution_anchor": "sol:18-data-structures-algorithms-synthesis-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:18-data-structures-algorithms-synthesis-synthesis",
       "difficulty": "medium",
-      "prompt": "Task manager: add, finish highest-priority, lookup by id.",
-      "originality_signature": "18-data-structures-algorithms-synthesis-synthesis-remediated",
+      "prompt": "Task manager: add, finish highest-priority, lookup by id, cancel by id.",
+      "originality_signature": "18-data-structures-algorithms-synthesis-synthesis-remediation-2026-05-26",
       "solution_anchor": "sol:18-data-structures-algorithms-synthesis-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:18-data-structures-algorithms-synthesis-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "Dijkstra used with negative discounts. Fix?",
-      "originality_signature": "18-data-structures-algorithms-synthesis-error-diagnosis-remediated",
+      "prompt": "A design uses an in-memory red-black tree for a disk index with huge records. What may be wrong?",
+      "originality_signature": "18-data-structures-algorithms-synthesis-error-diagnosis-remediation-2026-05-26",
       "solution_anchor": "sol:18-data-structures-algorithms-synthesis-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:18-data-structures-algorithms-synthesis-routine",
       "exercise_anchor": "exr:18-data-structures-algorithms-synthesis-routine",
-      "solution": "Use a hash set for expected constant-time membership and insertion."
+      "solution": "Use a hash set for expected constant-time membership and insertion, unless adversarial hashing or ordering requirements change the workload."
     },
     {
       "anchor": "sol:18-data-structures-algorithms-synthesis-conceptual",
       "exercise_anchor": "exr:18-data-structures-algorithms-synthesis-conceptual",
-      "solution": "Sorting once may make queries fast, but `O(n log n)` preprocessing dominates if queries are few."
+      "solution": "A design that sorts once may answer queries quickly, but `O(n log n)` preprocessing is wasteful when there are only a few queries."
     },
     {
       "anchor": "sol:18-data-structures-algorithms-synthesis-derivation",
       "exercise_anchor": "exr:18-data-structures-algorithms-synthesis-derivation",
-      "solution": "`O(n log n + q log n)`."
+      "solution": "The total is `O(n log n + q log n)`: sort once, then perform `q` logarithmic searches."
     },
     {
       "anchor": "sol:18-data-structures-algorithms-synthesis-synthesis",
       "exercise_anchor": "exr:18-data-structures-algorithms-synthesis-synthesis",
-      "solution": "Use a heap plus hash map from id to heap position or record."
+      "solution": "Use a heap plus an id map with positions, or use lazy deletion with an id map if cancellation does not need immediate heap cleanup."
     },
     {
       "anchor": "sol:18-data-structures-algorithms-synthesis-error-diagnosis",
       "exercise_anchor": "exr:18-data-structures-algorithms-synthesis-error-diagnosis",
-      "solution": "Use Bellman-Ford or a valid reweighting method; Dijkstra precondition fails."
+      "solution": "The memory model is wrong. A B-tree can reduce page I/O by storing many keys per node, so asymptotic RAM comparisons hide the actual bottleneck."
     }
   ]
 }

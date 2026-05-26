@@ -1,26 +1,21 @@
-# Binary Search Trees
+# 07 Binary Search Trees
 
 ## Aim
 
-Teach with definitions, pseudocode, traces, correctness reasoning, complexity analysis, examples, and solved exercises.
+Teach the chapter-specific DSA workload with definitions, traces, proof obligations, costs, and diagnostics.
 
 ## Sequence
 
-- BST invariant
-- search
-- insert
-- delete cases
-- predecessor and successor
+- global BST invariant
+- search/insert/delete routes
+- successor replacement
 - height dependence
-- pseudocode
-- worked trace
-- correctness and cost
-- diagnostics
-- five solved exercise types
+- balanced-tree families
+- skiplist ordered-set bridge
 
 ## Transfer Checks
 
-- State the invariant or model.
-- Trace a small instance.
-- Derive operation costs.
-- Diagnose a near miss.
+- State the operation contract and representation invariant.
+- Trace a small concrete instance.
+- Derive preprocessing, query, update, and space costs where relevant.
+- Diagnose the nearest invalid assumption or wrong structure choice.

@@ -5,31 +5,31 @@
       "anchor": "exr:11-shortest-paths-routine",
       "difficulty": "routine",
       "prompt": "Given `dist[u]=7`, edge weight 3, and `dist[v]=12`, relax.",
-      "originality_signature": "11-shortest-paths-routine-remediated",
+      "originality_signature": "11-shortest-paths-routine-remediation-2026-05-26",
       "solution_anchor": "sol:11-shortest-paths-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:11-shortest-paths-conceptual",
       "difficulty": "medium",
-      "prompt": "Why no negative edges for Dijkstra?",
-      "originality_signature": "11-shortest-paths-conceptual-remediated",
+      "prompt": "Why does Dijkstra require nonnegative edge weights?",
+      "originality_signature": "11-shortest-paths-conceptual-remediation-2026-05-26",
       "solution_anchor": "sol:11-shortest-paths-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:11-shortest-paths-derivation",
       "difficulty": "medium",
-      "prompt": "How many Bellman-Ford passes before cycle check?",
-      "originality_signature": "11-shortest-paths-derivation-remediated",
+      "prompt": "How many Bellman-Ford passes are needed before the cycle check?",
+      "originality_signature": "11-shortest-paths-derivation-remediation-2026-05-26",
       "solution_anchor": "sol:11-shortest-paths-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:11-shortest-paths-synthesis",
       "difficulty": "medium",
-      "prompt": "Pick algorithm for unweighted social distance.",
-      "originality_signature": "11-shortest-paths-synthesis-remediated",
+      "prompt": "Pick an algorithm for unweighted social distance.",
+      "originality_signature": "11-shortest-paths-synthesis-remediation-2026-05-26",
       "solution_anchor": "sol:11-shortest-paths-synthesis"
     },
     {
@@ -37,7 +37,7 @@
       "anchor": "exr:11-shortest-paths-error-diagnosis",
       "difficulty": "challenge",
       "prompt": "Distances decrease after `V-1` Bellman-Ford passes. Meaning?",
-      "originality_signature": "11-shortest-paths-error-diagnosis-remediated",
+      "originality_signature": "11-shortest-paths-error-diagnosis-remediation-2026-05-26",
       "solution_anchor": "sol:11-shortest-paths-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:11-shortest-paths-routine",
       "exercise_anchor": "exr:11-shortest-paths-routine",
-      "solution": "Candidate 10 improves 12; set `dist[v]=10`, parent `u`."
+      "solution": "The candidate is 10, which improves 12. Set `dist[v]=10` and parent of `v` to `u`."
     },
     {
       "anchor": "sol:11-shortest-paths-conceptual",
       "exercise_anchor": "exr:11-shortest-paths-conceptual",
-      "solution": "A finalized vertex could later be improved through a negative edge."
+      "solution": "Once the smallest tentative vertex is settled, the proof assumes every later extension adds nonnegative length. A negative edge can later produce a smaller path to an already settled vertex."
     },
     {
       "anchor": "sol:11-shortest-paths-derivation",
       "exercise_anchor": "exr:11-shortest-paths-derivation",
-      "solution": "`V-1` full passes."
+      "solution": "Use `V-1` full relaxation passes because any simple path has at most `V-1` edges. Then run one extra pass to detect a reachable negative cycle."
     },
     {
       "anchor": "sol:11-shortest-paths-synthesis",
       "exercise_anchor": "exr:11-shortest-paths-synthesis",
-      "solution": "Use BFS."
+      "solution": "Use BFS. Every edge has unit weight, so BFS layers are shortest-path distances and cost `O(V+E)`."
     },
     {
       "anchor": "sol:11-shortest-paths-error-diagnosis",
       "exercise_anchor": "exr:11-shortest-paths-error-diagnosis",
-      "solution": "A reachable negative-weight cycle exists."
+      "solution": "A reachable negative-weight cycle exists, so finite shortest paths are undefined for vertices reachable through that cycle."
     }
   ]
 }

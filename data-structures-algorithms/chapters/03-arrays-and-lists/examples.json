@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:03-arrays-and-lists-worked-1",
-    "problem": "Start capacity 1. Append `A,B,C,D,E`; record capacities.",
-    "setup": "Topic: Arrays And Lists; focus: Resize trace.",
+    "problem": "Start capacity 1. Append `A,B,C,D,E`; record capacities and total copied items.",
+    "setup": "Topic: 03-arrays-and-lists; focus: remediation worked example.",
     "steps": [
-      "State the contract or representation.",
-      "Trace the concrete state changes.",
-      "Check the result against the rule."
+      "Track size and capacity before each append.",
+      "When size equals capacity, double and count copied live items.",
+      "Separate copy cost from the constant write of the new item."
     ],
-    "answer": "Capacities after appends: 1,2,4,4,8.",
-    "check": "The answer must satisfy the chapter invariant or operation contract."
+    "answer": "Capacities are 1, 2, 4, 4, 8. Resize copies are 1, 2, and 4, for 7 copied old items across 5 appends.",
+    "check": "The geometric copy total stays linear in the number of appends."
   },
   {
     "id": "ex:03-arrays-and-lists-worked-2",
-    "problem": "Remove index 1 from `[10,20,30,40]`.",
-    "setup": "Topic: Arrays And Lists; focus: Shift trace.",
+    "problem": "Insert `30` after node `20` in `10 -> 20 -> 40`.",
+    "setup": "Topic: 03-arrays-and-lists; focus: remediation worked example.",
     "steps": [
-      "State the contract or representation.",
-      "Trace the concrete state changes.",
-      "Check the result against the rule."
+      "Save the old successor before changing links.",
+      "Point the new node at the saved successor.",
+      "Point the predecessor at the new node and verify traversal."
     ],
-    "answer": "Return 20, shift 30 and 40 left, and set size to 3.",
-    "check": "The answer must satisfy the chapter invariant or operation contract."
+    "answer": "Save `40`, set `30.next = 40`, then set `20.next = 30`, giving `10 -> 20 -> 30 -> 40`.",
+    "check": "No suffix node is orphaned and order is preserved."
   }
 ]

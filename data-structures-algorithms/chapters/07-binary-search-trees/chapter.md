@@ -2,7 +2,12 @@
 title: Binary Search Trees
 status: tested
 sources:
+  - data-structures-algorithms-repo-derived §7
+  - ods-python-pdf ch.4
   - ods-python-pdf ch.6
+  - ods-python-pdf ch.7
+  - ods-python-pdf ch.8
+  - ods-python-pdf ch.9
   - open-guide-dsa-pdf ch.8
   - opendsa-everything-web binary-search-trees
 kg_deps:
@@ -30,6 +35,8 @@ Load-bearing ideas:
 - delete cases
 - predecessor and successor
 - height dependence
+- balanced trees
+- skiplists
 
 ### Definitions And Contracts
 
@@ -62,9 +69,30 @@ Insert 8,3,10,1,6,14,4. Search for 4: compare with 8, go left to 3, go right to 
 
 Search, insert, and delete follow one root-to-leaf path and cost `O(h)`. Balanced height gives `O(log n)`; sorted insertion into a plain BST gives height `n-1`. The comparison step is correct because the invariant excludes the discarded subtree.
 
+### Balance And Ordered-Set Families
+
+Plain BSTs explain the invariant, but production ordered sets usually add a
+height-control rule. A treap stores a random priority at each node and maintains
+both BST order by key and heap order by priority. A scapegoat tree rebuilds a
+too-heavy subtree after imbalance is detected. A red-black tree simulates a
+balanced multiway tree with colors and rotations. A skiplist is not a tree, but
+it solves the same ordered-set problem with probabilistic towers: search moves
+right while possible and drops down when the next key is too large.
+
+| Family | Search/update target | Extra invariant |
+| --- | --- | --- |
+| plain BST | `O(h)` | key order only |
+| treap | expected `O(log n)` | key order plus heap priorities |
+| red-black tree | worst-case `O(log n)` | color/black-height rules |
+| skiplist | expected `O(log n)` | random tower levels |
+
+The synthesis lesson is that "BST" names the ordering invariant, not an
+automatic `O(log n)` guarantee. To claim logarithmic worst-case time, cite the
+balancing mechanism.
+
 ### Failure Diagnostics
 
-Checking only parent-child order misses violations such as root 10, right child 15, and 15 left child 8. Validation needs inherited lower and upper bounds.
+Checking only parent-child order misses violations such as root 10, right child 15, and 15 left child 8. Validation needs inherited lower and upper bounds. A second failure is claiming `O(log n)` for a plain BST after sorted insertion; the height certificate must be shown or a balanced family chosen.
 
 ### Worked Examples
 
@@ -79,3 +107,12 @@ Checking only parent-child order misses violations such as root 10, right child 
 **Problem.** Root 10 has right child 15, and 15 left child 8. Is this a BST?
 
 **Solution.** No. The 8 lies in the right subtree of 10 but is less than 10.
+
+#### Worked Example 3: Skiplist search route
+
+**Problem.** A skiplist search for 23 at the top level sees next keys 10, 19,
+and 31. What happens at 19?
+
+**Solution.** Move right from 10 to 19, but do not move to 31 because it exceeds
+23. Drop down a level at 19 and continue. The route preserves the same
+predecessor/successor logic as a search tree.

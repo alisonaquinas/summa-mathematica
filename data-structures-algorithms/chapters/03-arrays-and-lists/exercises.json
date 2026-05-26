@@ -5,15 +5,15 @@
       "anchor": "exr:03-arrays-and-lists-routine",
       "difficulty": "routine",
       "prompt": "Circular buffer capacity 8, head 6: where is logical index 3?",
-      "originality_signature": "03-arrays-and-lists-routine-remediated",
+      "originality_signature": "03-arrays-and-lists-routine-remediation-2026-05-26",
       "solution_anchor": "sol:03-arrays-and-lists-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:03-arrays-and-lists-conceptual",
       "difficulty": "medium",
-      "prompt": "Why is middle insertion not `O(1)`?",
-      "originality_signature": "03-arrays-and-lists-conceptual-remediated",
+      "prompt": "Why is middle insertion in an array-backed list not `O(1)`?",
+      "originality_signature": "03-arrays-and-lists-conceptual-remediation-2026-05-26",
       "solution_anchor": "sol:03-arrays-and-lists-conceptual"
     },
     {
@@ -21,7 +21,7 @@
       "anchor": "exr:03-arrays-and-lists-derivation",
       "difficulty": "medium",
       "prompt": "Prove doubling append is amortized `O(1)`.",
-      "originality_signature": "03-arrays-and-lists-derivation-remediated",
+      "originality_signature": "03-arrays-and-lists-derivation-remediation-2026-05-26",
       "solution_anchor": "sol:03-arrays-and-lists-derivation"
     },
     {
@@ -29,15 +29,15 @@
       "anchor": "exr:03-arrays-and-lists-synthesis",
       "difficulty": "medium",
       "prompt": "Pick array list or linked list for random access plus rare deletion.",
-      "originality_signature": "03-arrays-and-lists-synthesis-remediated",
+      "originality_signature": "03-arrays-and-lists-synthesis-remediation-2026-05-26",
       "solution_anchor": "sol:03-arrays-and-lists-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:03-arrays-and-lists-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "Queue increments `head` without modulo. What fails?",
-      "originality_signature": "03-arrays-and-lists-error-diagnosis-remediated",
+      "prompt": "A singly linked insertion sets `u.next = v` before setting `v.next`. What can fail?",
+      "originality_signature": "03-arrays-and-lists-error-diagnosis-remediation-2026-05-26",
       "solution_anchor": "sol:03-arrays-and-lists-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:03-arrays-and-lists-routine",
       "exercise_anchor": "exr:03-arrays-and-lists-routine",
-      "solution": "`(6+3) mod 8 = 1`."
+      "solution": "`(6+3) mod 8 = 1`; the modulo maps the logical position back into the allocated array."
     },
     {
       "anchor": "sol:03-arrays-and-lists-conceptual",
       "exercise_anchor": "exr:03-arrays-and-lists-conceptual",
-      "solution": "Preserving order requires shifting later items."
+      "solution": "The array must preserve order, so all later elements shift one slot. Inserting at index `i` moves `n-i` items."
     },
     {
       "anchor": "sol:03-arrays-and-lists-derivation",
       "exercise_anchor": "exr:03-arrays-and-lists-derivation",
-      "solution": "Resize copies form a geometric sum below `2m` over `m` appends."
+      "solution": "Across `m` appends, copy counts are bounded by a geometric series `1+2+4+... < 2m`. Adding the `m` ordinary writes gives total `O(m)`, hence amortized `O(1)`."
     },
     {
       "anchor": "sol:03-arrays-and-lists-synthesis",
       "exercise_anchor": "exr:03-arrays-and-lists-synthesis",
-      "solution": "Array list, because `O(1)` access dominates rare shifting."
+      "solution": "Use an array-backed list. The dominant operation is random access, which is `O(1)` in arrays and `O(n)` in linked lists; rare deletion does not outweigh that."
     },
     {
       "anchor": "sol:03-arrays-and-lists-error-diagnosis",
       "exercise_anchor": "exr:03-arrays-and-lists-error-diagnosis",
-      "solution": "It leaves the allocated range even when earlier slots are free."
+      "solution": "The old successor can be lost. Save `old = u.next`, set `v.next = old`, then set `u.next = v`."
     }
   ]
 }

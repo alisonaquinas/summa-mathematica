@@ -4,6 +4,18 @@
     {
       "id": "def:data-structures-algorithms-binary-search-trees",
       "deps": []
+    },
+    {
+      "id": "def:07-binary-search-trees-balanced-tree",
+      "term": "balanced tree"
+    },
+    {
+      "id": "def:07-binary-search-trees-skiplist",
+      "term": "skiplist"
+    },
+    {
+      "id": "def:07-binary-search-trees-height-control",
+      "term": "height control"
     }
   ],
   "theorems": [
@@ -12,7 +24,19 @@
       "deps": [
         "def:data-structures-algorithms-binary-search-trees"
       ]
+    },
+    {
+      "id": "thm:07-binary-search-trees-cost-boundary",
+      "deps": [
+        "def:data-structures-algorithms-binary-search-trees"
+      ]
     }
+  ],
+  "dependencies": [
+    "balanced tree",
+    "skiplist",
+    "height control",
+    "ordered set"
   ],
   "exports": [
     "def:data-structures-algorithms-binary-search-trees",

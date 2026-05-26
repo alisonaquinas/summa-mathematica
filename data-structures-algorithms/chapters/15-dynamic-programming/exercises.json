@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:15-dynamic-programming-routine",
       "difficulty": "routine",
-      "prompt": "Fill `F(0)..F(6)` with `F(0)=0`, `F(1)=1`.",
-      "originality_signature": "15-dynamic-programming-routine-remediated",
+      "prompt": "If `X[i-1] != Y[j-1]` in LCS, what is `dp[i][j]`?",
+      "originality_signature": "15-dynamic-programming-routine-remediation-2026-05-26",
       "solution_anchor": "sol:15-dynamic-programming-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:15-dynamic-programming-conceptual",
       "difficulty": "medium",
-      "prompt": "What properties suggest DP?",
-      "originality_signature": "15-dynamic-programming-conceptual-remediated",
+      "prompt": "Why is a table without a state meaning not a DP solution?",
+      "originality_signature": "15-dynamic-programming-conceptual-remediation-2026-05-26",
       "solution_anchor": "sol:15-dynamic-programming-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:15-dynamic-programming-derivation",
       "difficulty": "medium",
-      "prompt": "State minimum-coin recurrence.",
-      "originality_signature": "15-dynamic-programming-derivation-remediated",
+      "prompt": "Derive LCS time and space from the table dimensions.",
+      "originality_signature": "15-dynamic-programming-derivation-remediation-2026-05-26",
       "solution_anchor": "sol:15-dynamic-programming-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:15-dynamic-programming-synthesis",
       "difficulty": "medium",
-      "prompt": "Memoization or tabulation for sparse reachable states?",
-      "originality_signature": "15-dynamic-programming-synthesis-remediated",
+      "prompt": "When may LCS space be reduced to two rows?",
+      "originality_signature": "15-dynamic-programming-synthesis-remediation-2026-05-26",
       "solution_anchor": "sol:15-dynamic-programming-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:15-dynamic-programming-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "Knapsack state stores only value so far. Missing what?",
-      "originality_signature": "15-dynamic-programming-error-diagnosis-remediated",
+      "prompt": "A recurrence refers to a future state in the proposed fill order. What must change?",
+      "originality_signature": "15-dynamic-programming-error-diagnosis-remediation-2026-05-26",
       "solution_anchor": "sol:15-dynamic-programming-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:15-dynamic-programming-routine",
       "exercise_anchor": "exr:15-dynamic-programming-routine",
-      "solution": "`0,1,1,2,3,5,8`."
+      "solution": "Use `max(dp[i-1][j], dp[i][j-1])`, because one of the two last characters must be excluded."
     },
     {
       "anchor": "sol:15-dynamic-programming-conceptual",
       "exercise_anchor": "exr:15-dynamic-programming-conceptual",
-      "solution": "Overlapping subproblems and optimal substructure."
+      "solution": "The state meaning tells which subproblem each entry solves. Without it, the recurrence cannot be checked for correctness or dependency order."
     },
     {
       "anchor": "sol:15-dynamic-programming-derivation",
       "exercise_anchor": "exr:15-dynamic-programming-derivation",
-      "solution": "`dp[0]=0`; `dp[a]=1+min(dp[a-d])` over feasible coins `d`."
+      "solution": "There are `(m+1)(n+1)` cells, each filled in constant time, so time is `O(mn)`. Full reconstruction stores `O(mn)` table/parents."
     },
     {
       "anchor": "sol:15-dynamic-programming-synthesis",
       "exercise_anchor": "exr:15-dynamic-programming-synthesis",
-      "solution": "Memoization, because it computes only reached states."
+      "solution": "When only the length is needed. Reconstruction needs parent information or another recovery pass, so a two-row table alone is insufficient."
     },
     {
       "anchor": "sol:15-dynamic-programming-error-diagnosis",
       "exercise_anchor": "exr:15-dynamic-programming-error-diagnosis",
-      "solution": "Item position and remaining capacity."
+      "solution": "Change the evaluation order or redefine the state so every transition uses already-computed prerequisites."
     }
   ]
 }

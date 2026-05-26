@@ -2,6 +2,7 @@
 title: Graph Search
 status: tested
 sources:
+  - data-structures-algorithms-repo-derived §10
   - ods-python-pdf ch.12
   - open-guide-dsa-pdf ch.11
   - opendsa-everything-web graph-traversal

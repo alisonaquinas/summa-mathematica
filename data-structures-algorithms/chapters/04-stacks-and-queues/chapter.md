@@ -2,6 +2,7 @@
 title: Stacks And Queues
 status: tested
 sources:
+  - data-structures-algorithms-repo-derived §4
   - ods-python-pdf ch.1
   - ods-python-pdf ch.2
   - open-guide-dsa-pdf ch.6

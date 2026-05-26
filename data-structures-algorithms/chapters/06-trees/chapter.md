@@ -2,6 +2,7 @@
 title: Trees
 status: tested
 sources:
+  - data-structures-algorithms-repo-derived §6
   - ods-python-pdf ch.6
   - open-guide-dsa-pdf ch.8
   - opendsa-everything-web trees

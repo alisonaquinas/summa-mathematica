@@ -2,7 +2,7 @@
 
 Load-bearing sources used for teaching alignment:
 
-- `data-structures-algorithms-repo-derived scope`: legacy QA roster only
+- `data-structures-algorithms-repo-derived §1`: legacy QA roster only
 - `open-guide-dsa-pdf ch.1`: Open Guide concept-first sequence
 - `ods-python-pdf ch.1`: Open Data Structures implementation backbone
 - `opendsa-everything-web algorithm-analysis`: OpenDSA module boundary map

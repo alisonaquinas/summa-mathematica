@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:11-shortest-paths-worked-1",
-    "problem": "Relax `S->A:6`, `S->B:2`, `B->A:1`.",
-    "setup": "Topic: Shortest Paths; focus: Relaxation.",
+    "problem": "Run Dijkstra on `A->B:4`, `A->C:1`, `C->B:2`, `B->D:1`, `C->D:7`.",
+    "setup": "Topic: 11-shortest-paths; focus: remediation worked example.",
     "steps": [
-      "State the contract or representation.",
-      "Trace the concrete state changes.",
-      "Check the result against the rule."
+      "Initialize `A=0` and all other distances infinity.",
+      "Settle the smallest tentative vertex and relax outgoing edges.",
+      "Track parent changes whenever a distance improves."
     ],
-    "answer": "After `S`, `A=6`, `B=2`; relaxing `B->A` improves `A` to 3.",
-    "check": "The answer must satisfy the chapter invariant or operation contract."
+    "answer": "Settle A, then C, then B, then D. Final distances are `A=0`, `C=1`, `B=3`, `D=4`, with path `A,C,B,D` to D.",
+    "check": "Every settled vertex had the smallest tentative nonnegative distance."
   },
   {
     "id": "ex:11-shortest-paths-worked-2",
-    "problem": "Parents are `D<-B`, `B<-A`, `A<-S`; reconstruct path to `D`.",
-    "setup": "Topic: Shortest Paths; focus: Path reconstruction.",
+    "problem": "Bellman-Ford on `S->A:6`, `S->B:2`, `B->A:1`: what happens after pass 1?",
+    "setup": "Topic: 11-shortest-paths; focus: remediation worked example.",
     "steps": [
-      "State the contract or representation.",
-      "Trace the concrete state changes.",
-      "Check the result against the rule."
+      "Relax each edge in the pass.",
+      "Compare each candidate value with the current distance.",
+      "Use a later pass to check whether values still decrease."
     ],
-    "answer": "Reverse the chain: `S,A,B,D`.",
-    "check": "The answer must satisfy the chapter invariant or operation contract."
+    "answer": "Pass 1 sets `B=2` and improves `A` to 3 through B. A later no-change pass confirms stability.",
+    "check": "The improvement uses a two-edge path that a single source relaxation missed."
   }
 ]

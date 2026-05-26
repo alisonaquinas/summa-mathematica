@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:18-data-structures-algorithms-synthesis-worked-1",
-    "problem": "Choose a structure for `insert`, `delete`, `contains`, and sorted iteration.",
-    "setup": "Topic: Data Structures Algorithms Synthesis; focus: Decision matrix.",
+    "problem": "Design autocomplete for exact lookup, prefix lookup, and popular suggestions.",
+    "setup": "Topic: 18-data-structures-algorithms-synthesis; focus: remediation worked example.",
     "steps": [
-      "State the contract or representation.",
-      "Trace the concrete state changes.",
-      "Check the result against the rule."
+      "Separate exact lookup from prefix range lookup.",
+      "Compare hash table, sorted array, trie, and B-tree locality.",
+      "Add a top-k support structure only after the prefix structure is chosen."
     ],
-    "answer": "Use a balanced BST; hash tables lack sorted iteration and arrays make updates costly.",
-    "check": "The answer must satisfy the chapter invariant or operation contract."
+    "answer": "Use a trie for in-memory prefix navigation, or a B-tree/sorted index for disk-backed lexicographic ranges; pair with cached top-k lists or heaps for suggestions.",
+    "check": "The design accounts for query type, update cost, and storage model."
   },
   {
     "id": "ex:18-data-structures-algorithms-synthesis-worked-2",
-    "problem": "Shortest paths in a road graph with nonnegative travel times.",
-    "setup": "Topic: Data Structures Algorithms Synthesis; focus: Algorithm package.",
+    "problem": "Choose a structure for `insert`, `delete`, `contains`, predecessor, successor, and sorted iteration.",
+    "setup": "Topic: 18-data-structures-algorithms-synthesis; focus: remediation worked example.",
     "steps": [
-      "State the contract or representation.",
-      "Trace the concrete state changes.",
-      "Check the result against the rule."
+      "Reject unordered structures that cannot answer predecessor/successor.",
+      "Reject arrays if updates dominate.",
+      "Choose an ordered logarithmic structure and state its guarantee."
     ],
-    "answer": "Use adjacency lists plus Dijkstra with a priority queue and predecessor reconstruction.",
-    "check": "The answer must satisfy the chapter invariant or operation contract."
+    "answer": "Use a balanced BST for worst-case logarithmic operations or a skiplist for expected logarithmic operations.",
+    "check": "The chosen structure matches the ordered-update workload."
   }
 ]

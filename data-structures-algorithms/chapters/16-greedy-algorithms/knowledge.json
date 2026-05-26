@@ -4,6 +4,18 @@
     {
       "id": "def:data-structures-algorithms-greedy-algorithms",
       "deps": []
+    },
+    {
+      "id": "def:16-greedy-algorithms-exchange-proof",
+      "term": "exchange proof"
+    },
+    {
+      "id": "def:16-greedy-algorithms-Huffman-merging",
+      "term": "Huffman merging"
+    },
+    {
+      "id": "def:16-greedy-algorithms-counterexample",
+      "term": "counterexample"
     }
   ],
   "theorems": [
@@ -12,7 +24,19 @@
       "deps": [
         "def:data-structures-algorithms-greedy-algorithms"
       ]
+    },
+    {
+      "id": "thm:16-greedy-algorithms-cost-boundary",
+      "deps": [
+        "def:data-structures-algorithms-greedy-algorithms"
+      ]
     }
+  ],
+  "dependencies": [
+    "exchange proof",
+    "Huffman merging",
+    "counterexample",
+    "heuristic boundary"
   ],
   "exports": [
     "def:data-structures-algorithms-greedy-algorithms",

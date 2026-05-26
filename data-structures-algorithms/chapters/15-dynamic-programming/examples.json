@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:15-dynamic-programming-worked-1",
-    "problem": "How many memoized states are needed for `F(6)`?",
-    "setup": "Topic: Dynamic Programming; focus: Fibonacci states.",
+    "problem": "Fill the LCS length table for `X=AB`, `Y=ACB`.",
+    "setup": "Topic: 15-dynamic-programming; focus: remediation worked example.",
     "steps": [
-      "State the contract or representation.",
-      "Trace the concrete state changes.",
-      "Check the result against the rule."
+      "Create a zero row and zero column for empty prefixes.",
+      "Fill each cell from diagonal/up/left according to the character comparison.",
+      "Read the bottom-right value and reconstruct with parent pointers if needed."
     ],
-    "answer": "Seven states: `F(0)` through `F(6)`.",
-    "check": "The answer must satisfy the chapter invariant or operation contract."
+    "answer": "The table bottom-right value is 2, and parent pointers recover `AB`.",
+    "check": "The state `dp[i][j]` always means best LCS length for the two prefixes."
   },
   {
     "id": "ex:15-dynamic-programming-worked-2",
-    "problem": "If `X[i-1] != Y[j-1]`, what is `dp[i][j]`?",
-    "setup": "Topic: Dynamic Programming; focus: LCS transition.",
+    "problem": "How many memoized states are needed for `F(6)`?",
+    "setup": "Topic: 15-dynamic-programming; focus: remediation worked example.",
     "steps": [
-      "State the contract or representation.",
-      "Trace the concrete state changes.",
-      "Check the result against the rule."
+      "Name the state `F(k)`.",
+      "List the base states and all demanded states up to 6.",
+      "Count each state once because memoization caches repeats."
     ],
-    "answer": "`max(dp[i-1][j], dp[i][j-1])`.",
-    "check": "The answer must satisfy the chapter invariant or operation contract."
+    "answer": "Seven states are needed: `F(0)` through `F(6)`.",
+    "check": "The exponential recursive call tree collapses to a linear number of states."
   }
 ]

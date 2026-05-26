@@ -1,26 +1,21 @@
-# Arrays And Lists
+# 03 Arrays And Lists
 
 ## Aim
 
-Teach the topic with concrete definitions, pseudocode, traces, correctness reasoning, complexity analysis, examples, and solved exercises.
+Teach the chapter-specific DSA workload with definitions, traces, proof obligations, costs, and diagnostics.
 
 ## Sequence
 
-- array indexing
-- logical size
-- capacity
-- resizing
-- shifts
-- circular buffers
-- pseudocode
-- worked trace
-- correctness and cost
-- diagnostics
-- routine, conceptual, derivation, synthesis, and error-diagnosis practice
+- list ADT contract
+- array representation and resizing
+- linked-node representation
+- pointer-splice traces
+- amortized and traversal costs
+- array/list decision checks
 
 ## Transfer Checks
 
-- State the contract or invariant.
-- Trace a small instance.
-- Justify the cost.
-- Diagnose a near miss.
+- State the operation contract and representation invariant.
+- Trace a small concrete instance.
+- Derive preprocessing, query, update, and space costs where relevant.
+- Diagnose the nearest invalid assumption or wrong structure choice.

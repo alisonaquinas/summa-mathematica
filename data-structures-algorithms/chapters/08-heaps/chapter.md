@@ -2,6 +2,7 @@
 title: Heaps
 status: tested
 sources:
+  - data-structures-algorithms-repo-derived §8
   - ods-python-pdf ch.10
   - open-guide-dsa-pdf ch.9
   - opendsa-everything-web heaps

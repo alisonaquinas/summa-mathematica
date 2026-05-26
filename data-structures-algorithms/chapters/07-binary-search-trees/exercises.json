@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:07-binary-search-trees-routine",
       "difficulty": "routine",
-      "prompt": "Insert 5,2,8,1,3 and give the path for 3.",
-      "originality_signature": "07-binary-search-trees-routine-remediated",
+      "prompt": "Trace the search path for 4 after inserting 8,3,10,1,6,14,4.",
+      "originality_signature": "07-binary-search-trees-routine-remediation-2026-05-26",
       "solution_anchor": "sol:07-binary-search-trees-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:07-binary-search-trees-conceptual",
       "difficulty": "medium",
-      "prompt": "Why is sorted insertion bad?",
-      "originality_signature": "07-binary-search-trees-conceptual-remediated",
+      "prompt": "Why does sorted insertion break a plain BST cost claim?",
+      "originality_signature": "07-binary-search-trees-conceptual-remediation-2026-05-26",
       "solution_anchor": "sol:07-binary-search-trees-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:07-binary-search-trees-derivation",
       "difficulty": "medium",
-      "prompt": "State the bounds validation rule.",
-      "originality_signature": "07-binary-search-trees-derivation-remediated",
+      "prompt": "Give the bound needed to validate root 10 with right child 15 and 15 left child 8.",
+      "originality_signature": "07-binary-search-trees-derivation-remediation-2026-05-26",
       "solution_anchor": "sol:07-binary-search-trees-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:07-binary-search-trees-synthesis",
       "difficulty": "medium",
-      "prompt": "Hash table or BST for sorted iteration?",
-      "originality_signature": "07-binary-search-trees-synthesis-remediated",
+      "prompt": "Choose between hash table, red-black tree, and skiplist for ordered iteration with updates.",
+      "originality_signature": "07-binary-search-trees-synthesis-remediation-2026-05-26",
       "solution_anchor": "sol:07-binary-search-trees-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:07-binary-search-trees-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "Deletion copies successor but leaves old successor. What fails?",
-      "originality_signature": "07-binary-search-trees-error-diagnosis-remediated",
+      "prompt": "A solution says every BST operation is `O(log n)`. What is missing?",
+      "originality_signature": "07-binary-search-trees-error-diagnosis-remediation-2026-05-26",
       "solution_anchor": "sol:07-binary-search-trees-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:07-binary-search-trees-routine",
       "exercise_anchor": "exr:07-binary-search-trees-routine",
-      "solution": "Path is 5 -> 2 -> 3."
+      "solution": "The path is 8 left to 3, right to 6, left to 4."
     },
     {
       "anchor": "sol:07-binary-search-trees-conceptual",
       "exercise_anchor": "exr:07-binary-search-trees-conceptual",
-      "solution": "It creates a chain with height `n-1`."
+      "solution": "Sorted keys create a chain of height `n-1`, so search/update operations cost `O(n)`, not `O(log n)`."
     },
     {
       "anchor": "sol:07-binary-search-trees-derivation",
       "exercise_anchor": "exr:07-binary-search-trees-derivation",
-      "solution": "Require `low < key < high`, recurse left with high=`key`, right with low=`key`."
+      "solution": "Node 8 inherits lower bound 10 from the root and upper bound 15 from its parent. Since `8 < 10`, validation fails."
     },
     {
       "anchor": "sol:07-binary-search-trees-synthesis",
       "exercise_anchor": "exr:07-binary-search-trees-synthesis",
-      "solution": "Use a BST or balanced BST; hash tables do not maintain order."
+      "solution": "Use a red-black tree for worst-case logarithmic ordered operations, or a skiplist when expected logarithmic time and simpler randomized structure are acceptable. A hash table lacks order."
     },
     {
       "anchor": "sol:07-binary-search-trees-error-diagnosis",
       "exercise_anchor": "exr:07-binary-search-trees-error-diagnosis",
-      "solution": "The key appears twice and set semantics or duplicate policy breaks."
+      "solution": "It must cite a height-control mechanism such as red-black rules, treap priorities, rebuilding, or skiplist levels. Plain BST height can be linear."
     }
   ]
 }

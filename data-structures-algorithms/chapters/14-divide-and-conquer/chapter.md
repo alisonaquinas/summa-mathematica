@@ -2,6 +2,7 @@
 title: Divide And Conquer
 status: tested
 sources:
+  - data-structures-algorithms-repo-derived §14
   - open-guide-dsa-pdf ch.2
   - open-guide-dsa-pdf ch.3
   - ods-python-pdf ch.11

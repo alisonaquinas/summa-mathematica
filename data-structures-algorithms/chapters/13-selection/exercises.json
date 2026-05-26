@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:13-selection-routine",
       "difficulty": "routine",
-      "prompt": "Find zero-based rank 1 of `[4,9,1,7]`.",
-      "originality_signature": "13-selection-routine-remediated",
+      "prompt": "For `[8,1,6,3,6]` with pivot 6, which zero-based ranks does the equal group cover?",
+      "originality_signature": "13-selection-routine-remediation-2026-05-26",
       "solution_anchor": "sol:13-selection-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:13-selection-conceptual",
       "difficulty": "medium",
-      "prompt": "Why can selection be faster than sorting?",
-      "originality_signature": "13-selection-conceptual-remediated",
+      "prompt": "Why is kth order statistic not the same as kth distinct value?",
+      "originality_signature": "13-selection-conceptual-remediation-2026-05-26",
       "solution_anchor": "sol:13-selection-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:13-selection-derivation",
       "difficulty": "medium",
-      "prompt": "Balanced quickselect recurrence?",
-      "originality_signature": "13-selection-derivation-remediated",
+      "prompt": "State why ordinary quickselect is not worst-case linear.",
+      "originality_signature": "13-selection-derivation-remediation-2026-05-26",
       "solution_anchor": "sol:13-selection-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:13-selection-synthesis",
       "difficulty": "medium",
-      "prompt": "Sort or heap for top 100 stream scores?",
-      "originality_signature": "13-selection-synthesis-remediated",
+      "prompt": "Choose sorting, quickselect, or a heap for one median query on a static array.",
+      "originality_signature": "13-selection-synthesis-remediation-2026-05-26",
       "solution_anchor": "sol:13-selection-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:13-selection-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "Asked for third smallest but code uses zero-based `k=3`.",
-      "originality_signature": "13-selection-error-diagnosis-remediated",
+      "prompt": "A solution claims a top-k heap finds the median faster when `k=n/2`. What is weak?",
+      "originality_signature": "13-selection-error-diagnosis-remediation-2026-05-26",
       "solution_anchor": "sol:13-selection-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:13-selection-routine",
       "exercise_anchor": "exr:13-selection-routine",
-      "solution": "Sorted `[1,4,7,9]`, so rank 1 is 4."
+      "solution": "The smaller group has two items, and the equal group has two items, so 6 occupies ranks 2 and 3."
     },
     {
       "anchor": "sol:13-selection-conceptual",
       "exercise_anchor": "exr:13-selection-conceptual",
-      "solution": "It discards partitions and only finds one rank."
+      "solution": "Duplicates occupy separate ranks in the sorted order. The kth distinct value first removes duplicates, which is a different contract."
     },
     {
       "anchor": "sol:13-selection-derivation",
       "exercise_anchor": "exr:13-selection-derivation",
-      "solution": "`T(n)=T(n/2)+Theta(n)=Theta(n)`."
+      "solution": "A bad pivot can discard only one item each time, producing `n + (n-1) + ... + 1 = Theta(n^2)` work."
     },
     {
       "anchor": "sol:13-selection-synthesis",
       "exercise_anchor": "exr:13-selection-synthesis",
-      "solution": "Use a size-100 min-heap if only top scores are needed."
+      "solution": "Use quickselect for expected linear time, or deterministic selection if worst-case linear time is required. Sorting does extra work by producing all ranks."
     },
     {
       "anchor": "sol:13-selection-error-diagnosis",
       "exercise_anchor": "exr:13-selection-error-diagnosis",
-      "solution": "It returns fourth smallest; third smallest is `k=2`."
+      "solution": "The heap cost becomes `O(n log n)` scale because `log k` is `log n`; selection is the better fit for one exact median."
     }
   ]
 }

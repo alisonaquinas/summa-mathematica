@@ -4,6 +4,18 @@
     {
       "id": "def:data-structures-algorithms-dynamic-programming",
       "deps": []
+    },
+    {
+      "id": "def:15-dynamic-programming-state",
+      "term": "state"
+    },
+    {
+      "id": "def:15-dynamic-programming-recurrence",
+      "term": "recurrence"
+    },
+    {
+      "id": "def:15-dynamic-programming-tabulation",
+      "term": "tabulation"
     }
   ],
   "theorems": [
@@ -12,7 +24,20 @@
       "deps": [
         "def:data-structures-algorithms-dynamic-programming"
       ]
+    },
+    {
+      "id": "thm:15-dynamic-programming-cost-boundary",
+      "deps": [
+        "def:data-structures-algorithms-dynamic-programming"
+      ]
     }
+  ],
+  "dependencies": [
+    "state",
+    "recurrence",
+    "tabulation",
+    "memoization",
+    "reconstruction"
   ],
   "exports": [
     "def:data-structures-algorithms-dynamic-programming",

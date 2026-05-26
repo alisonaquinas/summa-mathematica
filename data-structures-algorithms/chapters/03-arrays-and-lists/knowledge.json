@@ -4,6 +4,18 @@
     {
       "id": "def:data-structures-algorithms-arrays-and-lists",
       "deps": []
+    },
+    {
+      "id": "def:03-arrays-and-lists-dynamic-array",
+      "term": "dynamic array"
+    },
+    {
+      "id": "def:03-arrays-and-lists-linked-list",
+      "term": "linked list"
+    },
+    {
+      "id": "def:03-arrays-and-lists-circular-buffer",
+      "term": "circular buffer"
     }
   ],
   "theorems": [
@@ -12,7 +24,20 @@
       "deps": [
         "def:data-structures-algorithms-arrays-and-lists"
       ]
+    },
+    {
+      "id": "thm:03-arrays-and-lists-cost-boundary",
+      "deps": [
+        "def:data-structures-algorithms-arrays-and-lists"
+      ]
     }
+  ],
+  "dependencies": [
+    "dynamic array",
+    "linked list",
+    "circular buffer",
+    "amortized append",
+    "pointer update"
   ],
   "exports": [
     "def:data-structures-algorithms-arrays-and-lists",

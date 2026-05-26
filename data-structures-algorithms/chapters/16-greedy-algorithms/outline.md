@@ -1,26 +1,22 @@
-# Greedy Algorithms
+# 16 Greedy Algorithms
 
 ## Aim
 
-Teach with definitions, pseudocode, traces, correctness reasoning, complexity analysis, examples, and solved exercises.
+Teach the chapter-specific DSA workload with definitions, traces, proof obligations, costs, and diagnostics.
 
 ## Sequence
 
-- local choice
-- exchange proof
-- staying ahead
-- counterexample
-- interval scheduling
-- Huffman-style merging
-- pseudocode
-- worked trace
-- correctness and cost
-- diagnostics
-- five solved exercise types
+- greedy local choice
+- proof shapes
+- interval scheduling exchange proof
+- Huffman merge trace
+- Dijkstra precondition bridge
+- coin-change counterexample
+- heuristic boundary
 
 ## Transfer Checks
 
-- State the proof obligation or workload.
-- Trace a small instance.
-- Derive operation costs.
-- Diagnose a near miss.
+- State the operation contract and representation invariant.
+- Trace a small concrete instance.
+- Derive preprocessing, query, update, and space costs where relevant.
+- Diagnose the nearest invalid assumption or wrong structure choice.

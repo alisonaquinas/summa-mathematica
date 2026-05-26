@@ -1,6 +1,6 @@
 # Book test report — `data-structures-algorithms`
 
-**Generated:** 2026-05-24T22:48:13+00:00
+**Generated:** 2026-05-26T13:54:10+00:00
 
 ## Gate A (build/render)
 
@@ -97,14 +97,9 @@ All checks passed.
 
 | source | listed in book? | referenced by chapters | load-bearing covered? |
 |--------|----------------|----------------------|----------------------|
-| data-structures-algorithms-repo-derived | yes | yes | n/a |
-
-## Warnings
-- WARNING: no source-notes file found for family 'summa-data-structures-algorithms' (expected summa-data-structures-algorithms-source-notes.md); skipping load-bearing check
+| data-structures-algorithms-repo-derived | yes | yes | yes |
 
 All checks passed.
-
-WARNING: no source-notes file found for family 'summa-data-structures-algorithms' (expected summa-data-structures-algorithms-source-notes.md); skipping load-bearing check
 ```
 
 ## Aquinas Style

@@ -2,10 +2,12 @@
 
 Load-bearing sources used for teaching alignment:
 
-- `open-guide-dsa-pdf ch.10`: Open Guide concept-first sequence
-- `opendsa-everything-web greedy-algorithms`: OpenDSA module boundary map
+- `data-structures-algorithms-repo-derived §16`: Summa clean-room section for greedy proof patterns, interval scheduling, Huffman-style merging, and counterexamples.
+- `open-guide-dsa-pdf ch.11`: graph context where greedy shortest-path behavior appears through Dijkstra under nonnegative weights.
+- `open-guide-dsa-pdf ch.12`: hard-problem and heuristic boundary context.
+- `opendsa-everything-web greedy-algorithms`: greedy module boundary check.
 
 Chapter remediation:
-- Replaced generic scaffold prose with source-aligned DSA teaching.
-- Added pseudocode, traces, correctness and complexity reasoning, examples, and solved exercises.
+- Corrected the prior Open Guide ch.10 citation drift; chapter 10 is DP, not the primary greedy lane.
+- Added Huffman-style merge trace and stronger proof/counterexample distinction.
 - Rights posture: clean-room synthesis; no restricted prose copied.

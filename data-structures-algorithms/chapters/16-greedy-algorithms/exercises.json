@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:16-greedy-algorithms-routine",
       "difficulty": "routine",
-      "prompt": "Run earliest-finish on `(0,2),(1,3),(2,5),(3,4)`.",
-      "originality_signature": "16-greedy-algorithms-routine-remediated",
+      "prompt": "Run earliest-finish interval selection on `(0,6),(1,2),(2,4),(4,7)`.",
+      "originality_signature": "16-greedy-algorithms-routine-remediation-2026-05-26",
       "solution_anchor": "sol:16-greedy-algorithms-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:16-greedy-algorithms-conceptual",
       "difficulty": "medium",
-      "prompt": "What must be proved for greedy correctness?",
-      "originality_signature": "16-greedy-algorithms-conceptual-remediated",
+      "prompt": "Why is greedy-without-proof only a heuristic?",
+      "originality_signature": "16-greedy-algorithms-conceptual-remediation-2026-05-26",
       "solution_anchor": "sol:16-greedy-algorithms-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:16-greedy-algorithms-derivation",
       "difficulty": "medium",
-      "prompt": "State the interval exchange step.",
-      "originality_signature": "16-greedy-algorithms-derivation-remediated",
+      "prompt": "Give the first-step exchange for interval scheduling.",
+      "originality_signature": "16-greedy-algorithms-derivation-remediation-2026-05-26",
       "solution_anchor": "sol:16-greedy-algorithms-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:16-greedy-algorithms-synthesis",
       "difficulty": "medium",
-      "prompt": "Greedy or DP for arbitrary coin systems?",
-      "originality_signature": "16-greedy-algorithms-synthesis-remediated",
+      "prompt": "Choose greedy or DP for coin denominations 1,3,4 and amount 6.",
+      "originality_signature": "16-greedy-algorithms-synthesis-remediation-2026-05-26",
       "solution_anchor": "sol:16-greedy-algorithms-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:16-greedy-algorithms-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "Refute earliest-start interval scheduling.",
-      "originality_signature": "16-greedy-algorithms-error-diagnosis-remediated",
+      "prompt": "A source map cites a DP chapter as the primary greedy source. What is wrong?",
+      "originality_signature": "16-greedy-algorithms-error-diagnosis-remediation-2026-05-26",
       "solution_anchor": "sol:16-greedy-algorithms-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:16-greedy-algorithms-routine",
       "exercise_anchor": "exr:16-greedy-algorithms-routine",
-      "solution": "Pick `(0,2)`, then `(3,4)`."
+      "solution": "Pick `(1,2)`, then `(2,4)`, then `(4,7)`. The long interval `(0,6)` is skipped because it blocks more choices."
     },
     {
       "anchor": "sol:16-greedy-algorithms-conceptual",
       "exercise_anchor": "exr:16-greedy-algorithms-conceptual",
-      "solution": "Some optimum contains the greedy choice and the remaining subproblem has the same structure."
+      "solution": "A local choice may look good but block a globally optimal solution. A proof must show that at least one optimum can include the local choice."
     },
     {
       "anchor": "sol:16-greedy-algorithms-derivation",
       "exercise_anchor": "exr:16-greedy-algorithms-derivation",
-      "solution": "Replace the first optimum interval by the earliest-finishing compatible interval; later intervals remain feasible."
+      "solution": "Let `G` be the earliest-finishing interval and `O` the first interval in an optimum. Since `finish(G) <= finish(O)`, replacing `O` by `G` preserves compatibility with the rest."
     },
     {
       "anchor": "sol:16-greedy-algorithms-synthesis",
       "exercise_anchor": "exr:16-greedy-algorithms-synthesis",
-      "solution": "Use DP unless the coin system has a proof that greedy is safe."
+      "solution": "Use DP or search, not largest-first greedy. Greedy gives `4+1+1`; optimum is `3+3`."
     },
     {
       "anchor": "sol:16-greedy-algorithms-error-diagnosis",
       "exercise_anchor": "exr:16-greedy-algorithms-error-diagnosis",
-      "solution": "A long early interval can block many short compatible intervals."
+      "solution": "DP and greedy are adjacent optimization patterns but have different proof obligations; the source map must cite a greedy or graph/heuristic boundary source."
     }
   ]
 }

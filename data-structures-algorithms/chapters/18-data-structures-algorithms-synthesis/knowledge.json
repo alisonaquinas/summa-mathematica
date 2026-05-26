@@ -4,6 +4,18 @@
     {
       "id": "def:data-structures-algorithms-data-structures-algorithms-synthesis",
       "deps": []
+    },
+    {
+      "id": "def:18-data-structures-algorithms-synthesis-workload-modeling",
+      "term": "workload modeling"
+    },
+    {
+      "id": "def:18-data-structures-algorithms-synthesis-trie",
+      "term": "trie"
+    },
+    {
+      "id": "def:18-data-structures-algorithms-synthesis-B-tree",
+      "term": "B-tree"
     }
   ],
   "theorems": [
@@ -12,7 +24,20 @@
       "deps": [
         "def:data-structures-algorithms-data-structures-algorithms-synthesis"
       ]
+    },
+    {
+      "id": "thm:18-data-structures-algorithms-synthesis-cost-boundary",
+      "deps": [
+        "def:data-structures-algorithms-data-structures-algorithms-synthesis"
+      ]
     }
+  ],
+  "dependencies": [
+    "workload modeling",
+    "trie",
+    "B-tree",
+    "external memory",
+    "proof obligation"
   ],
   "exports": [
     "def:data-structures-algorithms-data-structures-algorithms-synthesis",

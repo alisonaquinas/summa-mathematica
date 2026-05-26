@@ -1,14 +1,12 @@
 # Aquinas Style Scorecard
 
-score: 18/20
+score: 17/20
 
-- question form: explicit opening question.
-- objections: procedure-only, example-only, and edge-case objections are
-  addressed.
-- contrary: concise principle about object, hypotheses, construction, and
-  verification.
-- main answer: definitions/theorems precede examples.
-- replies: replies match all objections.
-- logical flow: topic concepts lead to method and verification.
+- question form: chapter opens with an explicit learner task and source boundary.
+- objections: procedure-only, example-only, source-drift, and edge-case objections are addressed.
+- contrary: the controlling principle is stated before the worked trace.
+- main answer: definitions and invariants precede algorithms and examples.
+- replies: diagnostics answer plausible wrong methods for this topic.
+- logical flow: contract, representation, trace, proof, cost, and transfer are connected.
 - voice: impersonal mathematical exposition.
-- term control: Weighted shortest paths, relaxation, Dijkstra assumptions, priority queues are distinguished.
+- term control: key terms include relaxation, Dijkstra, Bellman-Ford, negative edge, negative cycle, predecessor reconstruction.

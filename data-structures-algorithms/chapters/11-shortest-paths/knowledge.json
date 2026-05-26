@@ -4,6 +4,18 @@
     {
       "id": "def:data-structures-algorithms-shortest-paths",
       "deps": []
+    },
+    {
+      "id": "def:11-shortest-paths-relaxation",
+      "term": "relaxation"
+    },
+    {
+      "id": "def:11-shortest-paths-Dijkstra",
+      "term": "Dijkstra"
+    },
+    {
+      "id": "def:11-shortest-paths-Bellman-Ford",
+      "term": "Bellman-Ford"
     }
   ],
   "theorems": [
@@ -12,7 +24,20 @@
       "deps": [
         "def:data-structures-algorithms-shortest-paths"
       ]
+    },
+    {
+      "id": "thm:11-shortest-paths-cost-boundary",
+      "deps": [
+        "def:data-structures-algorithms-shortest-paths"
+      ]
     }
+  ],
+  "dependencies": [
+    "relaxation",
+    "Dijkstra",
+    "Bellman-Ford",
+    "negative cycle",
+    "predecessor reconstruction"
   ],
   "exports": [
     "def:data-structures-algorithms-shortest-paths",

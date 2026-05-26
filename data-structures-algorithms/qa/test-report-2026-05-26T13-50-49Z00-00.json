@@ -1,0 +1,69 @@
+{
+  "book": "data-structures-algorithms",
+  "timestamp": "2026-05-26T13:50:49+00:00",
+  "overall_pass": false,
+  "gates": {
+    "A": [
+      {
+        "gate": "A:markdownlint",
+        "status": "skip",
+        "note": "markdownlint-cli2 not available (npx probe failed); skipped",
+        "output": ""
+      },
+      {
+        "gate": "A:validate_manifest",
+        "status": "pass",
+        "note": "",
+        "output": "# Book manifest validation\n\n- book: C:\\Users\\aaqui\\math-student-skills\\summa-mathematica\\data-structures-algorithms\n- issues: 0\n\nAll checks passed.\n"
+      },
+      {
+        "gate": "A:lint_cross_refs",
+        "status": "pass",
+        "note": "",
+        "output": "lint_cross_refs: all checks passed\n"
+      },
+      {
+        "gate": "A:build_figures",
+        "status": "pass",
+        "note": "",
+        "output": "# build_figures\n- book: C:\\Users\\aaqui\\math-student-skills\\summa-mathematica\\data-structures-algorithms\n- mode: check\n\n\n## Summary: 0 ok, 0 xfail, 0 error(s)\n"
+      },
+      {
+        "gate": "A:latex",
+        "status": "pass",
+        "note": "",
+        "output": "LaTeX balance: OK\n"
+      },
+      {
+        "gate": "A:coverage_matrix",
+        "status": "fail",
+        "note": "",
+        "output": "# Coverage matrix validation\n\n- book: C:\\Users\\aaqui\\math-student-skills\\summa-mathematica\\data-structures-algorithms\n- issues: 21\n\n## Issues\n- topic topic-arrays-and-lists: target '03-arrays-and-lists#def:data-structures-algorithms-arrays-and-lists' does not resolve\n- topic topic-arrays-and-lists: target '03-arrays-and-lists#thm:data-structures-algorithms-arrays-and-lists-test' does not resolve\n- topic topic-linked-lists: target '03-arrays-and-lists#def:data-structures-algorithms-arrays-and-lists' does not resolve\n- topic topic-binary-search-trees: target '07-binary-search-trees#def:data-structures-algorithms-binary-search-trees' does not resolve\n- topic topic-binary-search-trees: target '07-binary-search-trees#thm:data-structures-algorithms-binary-search-trees-test' does not resolve\n- topic topic-skiplists: target '07-binary-search-trees#def:data-structures-algorithms-binary-search-trees' does not resolve\n- topic topic-skiplists: target '18-data-structures-algorithms-synthesis#def:data-structures-algorithms-data-structures-algorithms-synthesis' does not resolve\n- topic topic-balanced-trees: target '07-binary-search-trees#def:data-structures-algorithms-binary-search-trees' does not resolve\n- topic topic-balanced-trees: target '18-data-structures-algorithms-synthesis#def:data-structures-algorithms-data-structures-algorithms-synthesis' does not resolve\n- topic topic-shortest-paths: target '11-shortest-paths#def:data-structures-algorithms-shortest-paths' does not resolve\n- topic topic-shortest-paths: target '11-shortest-paths#thm:data-structures-algorithms-shortest-paths-test' does not resolve\n- topic topic-selection: target '13-selection#def:data-structures-algorithms-selection' does not resolve\n- topic topic-selection: target '13-selection#thm:data-structures-algorithms-selection-test' does not resolve\n- topic topic-dynamic-programming: target '15-dynamic-programming#def:data-structures-algorithms-dynamic-programming' does not resolve\n- topic topic-dynamic-programming: target '15-dynamic-programming#thm:data-structures-algorithms-dynamic-programming-test' does not resolve\n- topic topic-greedy-algorithms: target '16-greedy-algorithms#def:data-structures-algorithms-greedy-algorithms' does not resolve\n- topic topic-greedy-algorithms: target '16-greedy-algorithms#thm:data-structures-algorithms-greedy-algorithms-test' does not resolve\n- topic topic-data-structures-algorithms-synthesis: target '18-data-structures-algorithms-synthesis#def:data-structures-algorithms-data-structures-algorithms-synthesis' does not resolve\n- topic topic-data-structures-algorithms-synthesis: target '18-data-structures-algorithms-synthesis#thm:data-structures-algorithms-data-structures-algorithms-synthesis-test' does not resolve\n- topic topic-tries-and-integer-structures: target '18-data-structures-algorithms-synthesis#def:data-structures-algorithms-data-structures-algorithms-synthesis' does not resolve\n- topic topic-btrees-and-external-memory: target '18-data-structures-algorithms-synthesis#def:data-structures-algorithms-data-structures-algorithms-synthesis' does not resolve\n"
+      }
+    ],
+    "D": {
+      "gate": "D",
+      "status": "not_run",
+      "note": "not run (Gate A failed)",
+      "output": ""
+    },
+    "E": {
+      "gate": "E",
+      "status": "not_run",
+      "note": "not run (Gate A or D failed)",
+      "output": ""
+    },
+    "STYLE": {
+      "gate": "STYLE",
+      "status": "not_run",
+      "note": "not run (prior mandatory gate failed)",
+      "output": ""
+    },
+    "REPLACEMENT": {
+      "gate": "REPLACEMENT",
+      "status": "not_run",
+      "note": "not run (prior mandatory gate failed)",
+      "output": ""
+    }
+  }
+}

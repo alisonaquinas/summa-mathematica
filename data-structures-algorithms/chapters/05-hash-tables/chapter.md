@@ -2,6 +2,7 @@
 title: Hash Tables
 status: tested
 sources:
+  - data-structures-algorithms-repo-derived §5
   - ods-python-pdf ch.5
   - open-guide-dsa-pdf ch.7
   - opendsa-everything-web hashing

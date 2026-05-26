@@ -2,25 +2,25 @@
   {
     "id": "ex:07-binary-search-trees-worked-1",
     "problem": "Root 20, left 10, right 30, and 10 right child 15: search for 15.",
-    "setup": "Topic: Binary Search Trees; focus: Search path.",
+    "setup": "Topic: 07-binary-search-trees; focus: remediation worked example.",
     "steps": [
-      "State the invariant or representation.",
-      "Trace state changes.",
-      "Check result and cost."
+      "Compare target with the root.",
+      "Discard the impossible subtree by the BST invariant.",
+      "Continue until the key is found or a null link appears."
     ],
-    "answer": "Compare 15<20, go left; 15>10, go right; find 15.",
-    "check": "The answer must satisfy the chapter invariant or operation contract."
+    "answer": "Compare `15<20`, go left; compare `15>10`, go right; find 15.",
+    "check": "Each discarded subtree is excluded by inherited bounds."
   },
   {
     "id": "ex:07-binary-search-trees-worked-2",
-    "problem": "Root 10 has right child 15, and 15 left child 8. Is this a BST?",
-    "setup": "Topic: Binary Search Trees; focus: Invariant violation.",
+    "problem": "A skiplist search for 23 sees top-level next keys 10, 19, and 31. What route is taken?",
+    "setup": "Topic: 07-binary-search-trees; focus: remediation worked example.",
     "steps": [
-      "State the invariant or representation.",
-      "Trace state changes.",
-      "Check result and cost."
+      "Move right while the next key is at most the target.",
+      "Stop before the first key larger than the target.",
+      "Drop down and repeat from the current predecessor."
     ],
-    "answer": "No. The 8 lies in the right subtree of 10 but is less than 10.",
-    "check": "The answer must satisfy the chapter invariant or operation contract."
+    "answer": "Move to 10, then 19; do not move to 31. Drop down at 19 and continue.",
+    "check": "The route maintains the current predecessor of 23 at each level."
   }
 ]

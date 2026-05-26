@@ -1,26 +1,21 @@
-# Selection
+# 13 Selection
 
 ## Aim
 
-Teach with definitions, pseudocode, traces, correctness reasoning, complexity analysis, examples, and solved exercises.
+Teach the chapter-specific DSA workload with definitions, traces, proof obligations, costs, and diagnostics.
 
 ## Sequence
 
-- order statistic
-- minimum and maximum
-- partition
-- quickselect
-- expected cost
-- top-k
-- pseudocode
-- worked trace
-- correctness and cost
-- diagnostics
-- five solved exercise types
+- rank convention
+- partition invariant
+- quickselect trace
+- deterministic selection sketch
+- top-k heap strategy
+- sorting versus selection workload
 
 ## Transfer Checks
 
-- State the invariant or recurrence.
-- Trace a small instance.
-- Derive operation costs.
-- Diagnose a near miss.
+- State the operation contract and representation invariant.
+- Trace a small concrete instance.
+- Derive preprocessing, query, update, and space costs where relevant.
+- Diagnose the nearest invalid assumption or wrong structure choice.

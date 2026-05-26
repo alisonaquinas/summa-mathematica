@@ -2,6 +2,7 @@
 title: Intractability
 status: tested
 sources:
+  - data-structures-algorithms-repo-derived §17
   - open-guide-dsa-pdf ch.12
   - opendsa-everything-web limits-of-computing
 kg_deps:

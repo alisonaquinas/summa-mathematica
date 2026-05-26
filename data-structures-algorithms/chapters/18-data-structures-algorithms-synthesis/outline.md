@@ -1,26 +1,23 @@
-# Data Structures Algorithms Synthesis
+# 18 Data Structures Algorithms Synthesis
 
 ## Aim
 
-Teach with definitions, pseudocode, traces, correctness reasoning, complexity analysis, examples, and solved exercises.
+Teach the chapter-specific DSA workload with definitions, traces, proof obligations, costs, and diagnostics.
 
 ## Sequence
 
-- workload modeling
-- operation mix
-- representation tradeoff
-- algorithm selection
-- correctness evidence
-- complexity budget
-- pseudocode
-- worked trace
-- correctness and cost
-- diagnostics
-- five solved exercise types
+- operation inventory
+- decision matrix
+- linear structures
+- ordered structures
+- tries and B-trees
+- graph/optimization routing
+- proof obligations
+- case-study diagnostics
 
 ## Transfer Checks
 
-- State the proof obligation or workload.
-- Trace a small instance.
-- Derive operation costs.
-- Diagnose a near miss.
+- State the operation contract and representation invariant.
+- Trace a small concrete instance.
+- Derive preprocessing, query, update, and space costs where relevant.
+- Diagnose the nearest invalid assumption or wrong structure choice.

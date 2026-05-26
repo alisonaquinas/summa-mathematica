@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:13-selection-worked-1",
-    "problem": "For `[8,1,6,3,6]` pivot 6, which ranks does the equal group cover?",
-    "setup": "Topic: Selection; focus: Partition rank.",
+    "problem": "Find zero-based `k=2` in `[7,2,9,4,5]` with pivot 5.",
+    "setup": "Topic: 13-selection; focus: remediation worked example.",
     "steps": [
-      "State the contract or representation.",
-      "Trace the concrete state changes.",
-      "Check the result against the rule."
+      "Partition into items below, equal to, and above the pivot.",
+      "Compare `k` with the smaller and equal group sizes.",
+      "Return or recurse with an adjusted rank."
     ],
-    "answer": "Smaller group length 2; two equal 6s cover zero-based ranks 2 and 3.",
-    "check": "The answer must satisfy the chapter invariant or operation contract."
+    "answer": "`L=[2,4]`, `E=[5]`, `G=[7,9]`; rank 2 lies in `E`, so the answer is 5.",
+    "check": "The equal group occupies exactly the ranks after the smaller group."
   },
   {
     "id": "ex:13-selection-worked-2",
-    "problem": "Stream one million numbers and keep 10 largest.",
-    "setup": "Topic: Selection; focus: Top-k choice.",
+    "problem": "Stream one million numbers and keep the 10 largest.",
+    "setup": "Topic: 13-selection; focus: remediation worked example.",
     "steps": [
-      "State the contract or representation.",
-      "Trace the concrete state changes.",
-      "Check the result against the rule."
+      "Maintain a size-10 min-heap.",
+      "Discard values no larger than the heap minimum.",
+      "Replace the heap minimum when a larger value arrives."
     ],
-    "answer": "Maintain a size-10 min-heap and discard values not larger than the heap minimum.",
-    "check": "The answer must satisfy the chapter invariant or operation contract."
+    "answer": "The heap contains the current ten largest values and costs `O(log 10)` per accepted replacement.",
+    "check": "The structure stores only `k` candidates, not the whole stream."
   }
 ]

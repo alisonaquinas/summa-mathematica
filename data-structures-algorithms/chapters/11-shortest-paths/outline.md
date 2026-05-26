@@ -1,26 +1,21 @@
-# Shortest Paths
+# 11 Shortest Paths
 
 ## Aim
 
-Teach with definitions, pseudocode, traces, correctness reasoning, complexity analysis, examples, and solved exercises.
+Teach the chapter-specific DSA workload with definitions, traces, proof obligations, costs, and diagnostics.
 
 ## Sequence
 
-- weighted paths
-- relaxation
-- Dijkstra
-- Bellman-Ford
-- negative edges
-- predecessor reconstruction
-- pseudocode
-- worked trace
-- correctness and cost
-- diagnostics
-- five solved exercise types
+- weighted path contract
+- relaxation step
+- Dijkstra table
+- Bellman-Ford passes
+- negative-cycle check
+- algorithm-choice diagnostics
 
 ## Transfer Checks
 
-- State the invariant or model.
-- Trace a small instance.
-- Derive operation costs.
-- Diagnose a near miss.
+- State the operation contract and representation invariant.
+- Trace a small concrete instance.
+- Derive preprocessing, query, update, and space costs where relevant.
+- Diagnose the nearest invalid assumption or wrong structure choice.

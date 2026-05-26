@@ -38,13 +38,21 @@ topics:
   - 02-asymptotic-analysis#thm:data-structures-algorithms-asymptotic-analysis-test
 - id: topic-arrays-and-lists
   source: ods-python-pdf
-  source_note: Remediated chapter teaches from the DSA source spine with definitions, pseudocode, worked traces, correctness reasoning, complexity analysis, examples, and solved exercises.
+  source_note: Remediated chapter teaches array-backed lists, linked-list nodes, circular buffers, resizing, pointer updates, and array/list tradeoffs.
   status: covered
   required: true
   source_use: teaching-spine
   summa_targets:
   - 03-arrays-and-lists#def:data-structures-algorithms-arrays-and-lists
   - 03-arrays-and-lists#thm:data-structures-algorithms-arrays-and-lists-test
+- id: topic-linked-lists
+  source: open-guide-dsa-pdf
+  source_note: Linked-list insertion, deletion, traversal, and pointer-loss diagnostics are now taught inside chapter 3.
+  status: covered
+  required: true
+  source_use: teaching-spine
+  summa_targets:
+  - 03-arrays-and-lists#def:data-structures-algorithms-arrays-and-lists
 - id: topic-stacks-and-queues
   source: ods-python-pdf
   source_note: Remediated chapter teaches from the DSA source spine with definitions, pseudocode, worked traces, correctness reasoning, complexity analysis, examples, and solved exercises.
@@ -74,13 +82,31 @@ topics:
   - 06-trees#thm:data-structures-algorithms-trees-test
 - id: topic-binary-search-trees
   source: ods-python-pdf
-  source_note: Remediated chapter teaches from the DSA source spine with definitions, pseudocode, worked traces, correctness reasoning, complexity analysis, examples, and solved exercises.
+  source_note: Remediated chapter teaches BST invariants, deletion, height dependence, balanced-tree families, and skiplist ordered-set contrast.
   status: covered
   required: true
   source_use: teaching-spine
   summa_targets:
   - 07-binary-search-trees#def:data-structures-algorithms-binary-search-trees
   - 07-binary-search-trees#thm:data-structures-algorithms-binary-search-trees-test
+- id: topic-skiplists
+  source: ods-python-pdf
+  source_note: Skiplist search and probabilistic ordered-set role are taught as the ordered-set bridge in chapter 7 and synthesized in chapter 18.
+  status: covered
+  required: true
+  source_use: teaching-spine
+  summa_targets:
+  - 07-binary-search-trees#def:data-structures-algorithms-binary-search-trees
+  - 18-data-structures-algorithms-synthesis#def:data-structures-algorithms-data-structures-algorithms-synthesis
+- id: topic-balanced-trees
+  source: ods-python-pdf
+  source_note: Treap, scapegoat, and red-black roles are introduced as height-control mechanisms in chapter 7 and selected in chapter 18.
+  status: covered
+  required: true
+  source_use: teaching-spine
+  summa_targets:
+  - 07-binary-search-trees#def:data-structures-algorithms-binary-search-trees
+  - 18-data-structures-algorithms-synthesis#def:data-structures-algorithms-data-structures-algorithms-synthesis
 - id: topic-heaps
   source: ods-python-pdf
   source_note: Remediated chapter teaches from the DSA source spine with definitions, pseudocode, worked traces, correctness reasoning, complexity analysis, examples, and solved exercises.
@@ -173,10 +199,26 @@ topics:
   - 17-intractability#thm:data-structures-algorithms-intractability-test
 - id: topic-data-structures-algorithms-synthesis
   source: open-guide-dsa-pdf
-  source_note: Remediated chapter teaches from the DSA source spine with definitions, pseudocode, worked traces, correctness reasoning, complexity analysis, examples, and solved exercises.
+  source_note: Remediated chapter now routes across arrays, linked lists, hash tables, skiplists, balanced trees, tries, B-trees, external memory, heaps, graphs, shortest paths, sorting, selection, DP, greedy, and intractability.
   status: covered
   required: true
   source_use: teaching-spine
   summa_targets:
   - 18-data-structures-algorithms-synthesis#def:data-structures-algorithms-data-structures-algorithms-synthesis
   - 18-data-structures-algorithms-synthesis#thm:data-structures-algorithms-data-structures-algorithms-synthesis-test
+- id: topic-tries-and-integer-structures
+  source: ods-python-pdf
+  source_note: Trie and integer-set structure routing is taught in the synthesis decision matrix and autocomplete case study.
+  status: covered
+  required: true
+  source_use: routing-and-synthesis
+  summa_targets:
+  - 18-data-structures-algorithms-synthesis#def:data-structures-algorithms-data-structures-algorithms-synthesis
+- id: topic-btrees-and-external-memory
+  source: ods-python-pdf
+  source_note: B-tree and external-memory tradeoffs are taught in the synthesis matrix, autocomplete case, and memory-model diagnostics.
+  status: covered
+  required: true
+  source_use: routing-and-synthesis
+  summa_targets:
+  - 18-data-structures-algorithms-synthesis#def:data-structures-algorithms-data-structures-algorithms-synthesis

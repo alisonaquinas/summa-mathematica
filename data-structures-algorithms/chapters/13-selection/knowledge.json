@@ -4,6 +4,18 @@
     {
       "id": "def:data-structures-algorithms-selection",
       "deps": []
+    },
+    {
+      "id": "def:13-selection-partition",
+      "term": "partition"
+    },
+    {
+      "id": "def:13-selection-quickselect",
+      "term": "quickselect"
+    },
+    {
+      "id": "def:13-selection-median-of-medians",
+      "term": "median-of-medians"
     }
   ],
   "theorems": [
@@ -12,7 +24,20 @@
       "deps": [
         "def:data-structures-algorithms-selection"
       ]
+    },
+    {
+      "id": "thm:13-selection-cost-boundary",
+      "deps": [
+        "def:data-structures-algorithms-selection"
+      ]
     }
+  ],
+  "dependencies": [
+    "partition",
+    "quickselect",
+    "median-of-medians",
+    "top-k heap",
+    "rank convention"
   ],
   "exports": [
     "def:data-structures-algorithms-selection",

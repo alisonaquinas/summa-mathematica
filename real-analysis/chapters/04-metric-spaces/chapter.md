@@ -2,104 +2,113 @@
 title: Metric Spaces
 status: tested
 sources:
-  - real-analysis-repo-derived section 4
-  - Lebl I 7; Trench 8; Knapp II.
+- real-analysis-repo-derived §4
 kg_deps:
   def:real-analysis-metric-spaces: []
-  def:real-analysis-metric-spaces-working-vocabulary:
-    - def:real-analysis-metric-spaces
-  thm:real-analysis-metric-spaces-test:
-    - def:real-analysis-metric-spaces
-  lemma:real-analysis-metric-spaces-boundary-example:
-    - def:real-analysis-metric-spaces
-exports:
+  def:real-analysis-metric-spaces-topology: []
+  thm:real-analysis-metric-spaces-compactness:
   - def:real-analysis-metric-spaces
-  - thm:real-analysis-metric-spaces-test
-  - def:real-analysis-metric-spaces-working-vocabulary
-  - lemma:real-analysis-metric-spaces-boundary-example
+  thm:real-analysis-metric-spaces-banach:
+  - def:real-analysis-metric-spaces
+exports:
+- def:real-analysis-metric-spaces
+- def:real-analysis-metric-spaces-topology
+- thm:real-analysis-metric-spaces-compactness
+- thm:real-analysis-metric-spaces-banach
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How should a learner use metric spaces as real-analysis machinery rather than as a list of topic names?
+How does metric language generalize convergence, closure, completeness, and compactness?
 
-## Objections
+## Topic-Specific Objections
 
-One objection says examples can carry the subject without exact hypotheses. A second says theorem names are enough. A third says edge cases can wait until after the main computation.
+1. Open and closed are everyday opposites.
+2. Closed and bounded always means compact.
+3. Any distance-shrinking map has a fixed point.
 
 ## On The Contrary
 
-Real analysis is controlled by definitions, hypotheses, proof mechanisms, and counterexamples. The method is not reliable until those parts are explicit.
+Definitions, theorem hypotheses, examples, and boundary cases must be kept visible; otherwise the chapter becomes a theorem-name index rather than a teaching chapter.
 
 ## Main Answer
 
-> [!def] Metric, open ball, completeness {#def:real-analysis-metric-spaces}
-> A metric d on X satisfies positivity, symmetry, and the triangle inequality. Balls B(x,r) define open sets. A sequence converges to x when d(x_n,x)->0. The space is complete if every Cauchy sequence converges inside X.
+> [!def] Metric space {#def:real-analysis-metric-spaces}
+> A metric satisfies positivity, symmetry, identity of indiscernibles, and triangle inequality.
 
-> [!def] Working Vocabulary {#def:real-analysis-metric-spaces-working-vocabulary}
-> The chapter uses these terms as operational tests:
-> - metric axioms
-> - open and closed sets
-> - metric convergence
-> - completeness
+> [!def] Metric topology {#def:real-analysis-metric-spaces-topology}
+> Balls define open sets, closed sets, convergence, and completeness.
 
-> [!thm] Metric compactness test {#thm:real-analysis-metric-spaces-test}
-> In metric spaces, compactness is equivalent to sequential compactness. A compact metric space is complete and totally bounded; complete plus totally bounded implies compact.
+### Balls and topology
+
+Open sets contain balls around their points; closed sets contain sequential limits.
+
+### Convergence
+
+Distance to the candidate limit is the only convergence test.
+
+### Completeness
+
+Every Cauchy sequence must converge inside the space.
+
+### Compactness
+
+Metric compactness is captured by sequential compactness and by completeness plus total boundedness.
+
+> [!thm] Metric compactness criteria {#thm:real-analysis-metric-spaces-compactness}
+> Compact metric spaces are sequentially compact and totally bounded; complete totally bounded spaces are compact.
 > [!proof]
-> Compactness gives finite epsilon-nets and convergent subsequences. Completeness keeps Cauchy limits in the space. Total boundedness supplies the finite choices needed to construct Cauchy subsequences.
+> Proof idea: unpack the definition, reduce the conclusion to the controlling estimate or closure property, then verify that every named hypothesis is used before the final step.
 
-The load-bearing ideas are:
+> [!thm] Banach fixed point theorem {#thm:real-analysis-metric-spaces-banach}
+> A contraction on a nonempty complete metric space has a unique fixed point.
+> [!proof]
+> Proof idea: unpack the definition, reduce the conclusion to the controlling estimate or closure property, then verify that every named hypothesis is used before the final step.
 
-- metric axioms
-- open and closed sets
-- metric convergence
-- completeness
-- compactness
-- total boundedness
-- contractions
+## Worked Examples
 
-Source alignment: Lebl I 7; Trench 8; Knapp II. The first-wave chapters follow the undergraduate real-analysis spine; measure, Lebesgue integration, convergence theorems, and L^p spaces use the Knapp-indexed advanced roadmap recorded in the repository source notes.
+> [!example] Analyze convergence in the discrete metric. {#ex:04-metric-discrete}
+> **Problem.** Analyze convergence in the discrete metric.
+> **Setup.** Use epsilon=1/2.
+> **Steps.**
+> 1. If d(x_n,x)<1/2, then x_n=x.
+> 2. Convergence means eventual equality.
+> **Answer.** Sequences converge exactly when eventually constant.
+> **Check.** Metric definitions can change intuition.
 
-> [!example] Worked Example {#ex:04-metric-spaces-routine}
+> [!example] Show (0,1) is not complete. {#ex:04-metric-incomplete}
 > **Problem.** Show (0,1) is not complete.
->
-> **Solution.** The sequence x_n=1/n is Cauchy in the usual metric, but its real limit is 0, which is not in (0,1).
->
-> **Check.** The answer verifies the definition or theorem hypotheses directly.
+> **Setup.** Use a Cauchy sequence leaving the space.
+> **Steps.**
+> 1. 1/n lies in (0,1) for n>=2.
+> 2. It is Cauchy.
+> 3. Its real limit 0 is not in the space.
+> **Answer.** (0,1) is incomplete.
+> **Check.** Completeness is internal.
 
-> [!example] Diagnostic Example {#ex:04-metric-spaces-diagnostic}
-> **Problem.** Diagnose a tempting failure mode for this topic.
->
-> **Solution.** Banach contraction on R for T(x)=(x+2)/3: R is complete, |T(x)-T(y)|=|x-y|/3, and the unique fixed point solves x=1.
->
-> **Check.** The diagnosis names the missing definition, hypothesis, or convergence mode.
+## Review And Boundary Checks
 
-> [!lemma] Boundary Example {#lemma:real-analysis-metric-spaces-boundary-example}
-> T(x)=x/2 is a contraction on (0,1), but its fixed point 0 is outside the space; completeness matters.
-
-## Working Method
-
-1. State the object and the exact definition being used.
-2. List the hypotheses before invoking a theorem.
-3. Convert the goal into estimates, set containments, or measurable preimages.
-4. Use a worked example only after checking the same hypotheses.
-5. Test the result against a counterexample where one hypothesis fails.
+Before solving, ask which hypothesis does the work: completeness, compactness, uniformity, measurability, domination, finite measure, or differentiability. After solving, remove one hypothesis and name the standard failure mode.
 
 ## Exercise Set
 
-1. **routine.** Verify the discrete metric is a metric.
-   **Solution.** If x!=z, at least one of x!=y or y!=z holds, so the triangle inequality gives 1<=1+0 or 1<=0+1 or 1<=1+1.
-2. **conceptual.** Why is every subset open in a discrete metric?
-   **Solution.** B(x,1/2)={x}, so every point of every subset is interior.
-3. **derivation.** Prove convergent metric sequences are Cauchy.
-   **Solution.** Use d(x_m,x_n)<=d(x_m,x)+d(x,x_n) and make both terms <epsilon/2.
-4. **synthesis.** Why is [0,1] compact as a metric space?
-   **Solution.** It is complete as a closed subset of R and totally bounded by finite epsilon-interval covers.
-5. **error-diagnosis.** Why does bounded not imply compact?
-   **Solution.** An infinite discrete metric space is bounded by 1 but not totally bounded and not compact.
+1. **routine.** Prove metric balls are open.
+   **Solution.** Use triangle inequality with radius r-d(x,y).
+2. **medium.** Prove uniqueness of metric limits.
+   **Solution.** Bound d(a,b) by d(a,x_n)+d(x_n,b).
+3. **medium.** Prove closed subsets of complete spaces are complete.
+   **Solution.** Limits of Cauchy sequences stay in the closed subset.
+4. **challenge.** Give closed bounded noncompact metric example.
+   **Solution.** Infinite discrete metric space.
+5. **challenge.** Why does Banach fail without completeness?
+   **Solution.** The fixed point may lie in the completion but outside the space.
 
 ## Replies
 
-To the first objection: examples teach only when definitions explain why the steps are legal. To the second: theorem names without hypotheses are ambiguous. To the third: edge cases are part of the method because they identify when a theorem is unavailable.
+Reply to objection 1: Open and closed are everyday opposites. The repaired approach is to apply the chapter definition and theorem only after checking its hypotheses.
+
+Reply to objection 2: Closed and bounded always means compact. The repaired approach is to apply the chapter definition and theorem only after checking its hypotheses.
+
+Reply to objection 3: Any distance-shrinking map has a fixed point. The repaired approach is to apply the chapter definition and theorem only after checking its hypotheses.

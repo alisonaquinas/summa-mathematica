@@ -1,18 +1,17 @@
 # Convergence Theorems Outline
 
-## Teaching Goal
+Source token: `real-analysis-repo-derived §15`
 
-Teach convergence theorems with exact definitions, theorem hypotheses, proof sketches, counterexamples, worked examples, and solved exercises.
+## Teaching Arc
 
-## Sequence
+- **MCT.** Monotone convergence applies to nonnegative measurable f_n increasing pointwise to f and allows infinite limits.
+- **Fatou.** Fatou gives int liminf f_n <= liminf int f_n for nonnegative functions; equality can fail.
+- **DCT.** Dominated convergence requires a.e. convergence plus an integrable g with |f_n|<=g.
+- **Counterexample selection.** Spikes and moving bumps show which hypothesis is missing: monotonicity, domination, or nonnegativity.
 
-1. Definition: A.e. convergence and convergence in measure.
-2. Main theorem: Lebesgue convergence test.
-3. Worked example: Apply DCT to x^n on [0,1].
-4. Diagnostic example: The spikes f_n=n 1_(0,1/n) converge a.e. and in measure to 0, but their integrals equal 1.
-5. Boundary example: A.e. convergence alone does not justify passing limits through integrals.
-6. Exercises: routine, conceptual, derivation, synthesis, and error diagnosis.
+## Required Outcomes
 
-## Source Alignment
-
-Knapp V convergence theorem roadmap.
+- Define `real-analysis-convergence-theorems`: Integral convergence problem.
+- Define `real-analysis-convergence-theorems-domination`: Dominating function.
+- Apply `real-analysis-convergence-theorems-mct-fatou`: MCT and Fatou.
+- Apply `real-analysis-convergence-theorems-dct`: Dominated convergence theorem.

@@ -6,21 +6,19 @@
       "deps": []
     },
     {
-      "id": "def:real-analysis-lebesgue-integration-working-vocabulary",
-      "deps": [
-        "def:real-analysis-lebesgue-integration"
-      ]
+      "id": "def:real-analysis-lebesgue-integration-integrable",
+      "deps": []
     }
   ],
   "theorems": [
     {
-      "id": "thm:real-analysis-lebesgue-integration-test",
+      "id": "thm:real-analysis-lebesgue-integration-properties",
       "deps": [
         "def:real-analysis-lebesgue-integration"
       ]
     },
     {
-      "id": "lemma:real-analysis-lebesgue-integration-boundary-example",
+      "id": "thm:real-analysis-lebesgue-integration-riemann",
       "deps": [
         "def:real-analysis-lebesgue-integration"
       ]
@@ -28,8 +26,8 @@
   ],
   "exports": [
     "def:real-analysis-lebesgue-integration",
-    "thm:real-analysis-lebesgue-integration-test",
-    "def:real-analysis-lebesgue-integration-working-vocabulary",
-    "lemma:real-analysis-lebesgue-integration-boundary-example"
+    "def:real-analysis-lebesgue-integration-integrable",
+    "thm:real-analysis-lebesgue-integration-properties",
+    "thm:real-analysis-lebesgue-integration-riemann"
   ]
 }

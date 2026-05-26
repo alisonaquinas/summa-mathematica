@@ -6,21 +6,19 @@
       "deps": []
     },
     {
-      "id": "def:real-analysis-sequences-working-vocabulary",
-      "deps": [
-        "def:real-analysis-sequences"
-      ]
+      "id": "def:real-analysis-sequences-limsup",
+      "deps": []
     }
   ],
   "theorems": [
     {
-      "id": "thm:real-analysis-sequences-test",
+      "id": "thm:real-analysis-sequences-cauchy",
       "deps": [
         "def:real-analysis-sequences"
       ]
     },
     {
-      "id": "lemma:real-analysis-sequences-boundary-example",
+      "id": "thm:real-analysis-sequences-bolzano-weierstrass",
       "deps": [
         "def:real-analysis-sequences"
       ]
@@ -28,8 +26,8 @@
   ],
   "exports": [
     "def:real-analysis-sequences",
-    "thm:real-analysis-sequences-test",
-    "def:real-analysis-sequences-working-vocabulary",
-    "lemma:real-analysis-sequences-boundary-example"
+    "def:real-analysis-sequences-limsup",
+    "thm:real-analysis-sequences-cauchy",
+    "thm:real-analysis-sequences-bolzano-weierstrass"
   ]
 }

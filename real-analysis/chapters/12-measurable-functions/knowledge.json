@@ -6,21 +6,19 @@
       "deps": []
     },
     {
-      "id": "def:real-analysis-measurable-functions-working-vocabulary",
-      "deps": [
-        "def:real-analysis-measurable-functions"
-      ]
+      "id": "def:real-analysis-measurable-functions-simple",
+      "deps": []
     }
   ],
   "theorems": [
     {
-      "id": "thm:real-analysis-measurable-functions-test",
+      "id": "thm:real-analysis-measurable-functions-closure",
       "deps": [
         "def:real-analysis-measurable-functions"
       ]
     },
     {
-      "id": "lemma:real-analysis-measurable-functions-boundary-example",
+      "id": "thm:real-analysis-measurable-functions-approximation",
       "deps": [
         "def:real-analysis-measurable-functions"
       ]
@@ -28,8 +26,8 @@
   ],
   "exports": [
     "def:real-analysis-measurable-functions",
-    "thm:real-analysis-measurable-functions-test",
-    "def:real-analysis-measurable-functions-working-vocabulary",
-    "lemma:real-analysis-measurable-functions-boundary-example"
+    "def:real-analysis-measurable-functions-simple",
+    "thm:real-analysis-measurable-functions-closure",
+    "thm:real-analysis-measurable-functions-approximation"
   ]
 }

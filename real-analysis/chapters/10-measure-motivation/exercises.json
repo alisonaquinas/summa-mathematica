@@ -2,70 +2,70 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:10-measure-motivation-routine",
+      "anchor": "exr:10-measure-motivation-1",
       "difficulty": "routine",
-      "prompt": "Define a null set.",
-      "originality_signature": "10-measure-motivation-routine-teaching-rewrite",
-      "solution_anchor": "sol:10-measure-motivation-routine"
+      "prompt": "Prove singleton sets are null.",
+      "originality_signature": "10-measure-motivation-1-specific-remediation-2026-05-26",
+      "solution_anchor": "sol:10-measure-motivation-1"
     },
     {
-      "type": "conceptual",
-      "anchor": "exr:10-measure-motivation-conceptual",
+      "type": "medium",
+      "anchor": "exr:10-measure-motivation-2",
       "difficulty": "medium",
-      "prompt": "Why is Q cap [0,1] null?",
-      "originality_signature": "10-measure-motivation-conceptual-teaching-rewrite",
-      "solution_anchor": "sol:10-measure-motivation-conceptual"
+      "prompt": "Prove countable sets are null.",
+      "originality_signature": "10-measure-motivation-2-specific-remediation-2026-05-26",
+      "solution_anchor": "sol:10-measure-motivation-2"
     },
     {
-      "type": "derivation",
-      "anchor": "exr:10-measure-motivation-derivation",
+      "type": "medium",
+      "anchor": "exr:10-measure-motivation-3",
       "difficulty": "medium",
-      "prompt": "Show countable union of null sets is null.",
-      "originality_signature": "10-measure-motivation-derivation-teaching-rewrite",
-      "solution_anchor": "sol:10-measure-motivation-derivation"
+      "prompt": "Give a finite-union collection not closed under countable unions.",
+      "originality_signature": "10-measure-motivation-3-specific-remediation-2026-05-26",
+      "solution_anchor": "sol:10-measure-motivation-3"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:10-measure-motivation-synthesis",
-      "difficulty": "medium",
-      "prompt": "Explain why 1_Q motivates Lebesgue integration.",
-      "originality_signature": "10-measure-motivation-synthesis-teaching-rewrite",
-      "solution_anchor": "sol:10-measure-motivation-synthesis"
-    },
-    {
-      "type": "error-diagnosis",
-      "anchor": "exr:10-measure-motivation-error-diagnosis",
+      "type": "challenge",
+      "anchor": "exr:10-measure-motivation-4",
       "difficulty": "challenge",
-      "prompt": "Why does 'points have length zero, so intervals have length zero' fail?",
-      "originality_signature": "10-measure-motivation-error-diagnosis-teaching-rewrite",
-      "solution_anchor": "sol:10-measure-motivation-error-diagnosis"
+      "prompt": "Compare Riemann and Lebesgue views of 1_Q.",
+      "originality_signature": "10-measure-motivation-4-specific-remediation-2026-05-26",
+      "solution_anchor": "sol:10-measure-motivation-4"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:10-measure-motivation-5",
+      "difficulty": "challenge",
+      "prompt": "Why is countable additivity needed for increasing unions?",
+      "originality_signature": "10-measure-motivation-5-specific-remediation-2026-05-26",
+      "solution_anchor": "sol:10-measure-motivation-5"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:10-measure-motivation-routine",
-      "exercise_anchor": "exr:10-measure-motivation-routine",
-      "solution": "For every epsilon>0 it has a countable interval cover with total length less than epsilon."
+      "anchor": "sol:10-measure-motivation-1",
+      "exercise_anchor": "exr:10-measure-motivation-1",
+      "solution": "Cover the point by an interval of length epsilon."
     },
     {
-      "anchor": "sol:10-measure-motivation-conceptual",
-      "exercise_anchor": "exr:10-measure-motivation-conceptual",
-      "solution": "List rationals q_k and cover q_k by intervals with lengths summing below epsilon."
+      "anchor": "sol:10-measure-motivation-2",
+      "exercise_anchor": "exr:10-measure-motivation-2",
+      "solution": "Use epsilon/2^n covers."
     },
     {
-      "anchor": "sol:10-measure-motivation-derivation",
-      "exercise_anchor": "exr:10-measure-motivation-derivation",
-      "solution": "Cover N_j with total length below epsilon/2^j and combine the covers."
+      "anchor": "sol:10-measure-motivation-3",
+      "exercise_anchor": "exr:10-measure-motivation-3",
+      "solution": "Finite subsets of N."
     },
     {
-      "anchor": "sol:10-measure-motivation-synthesis",
-      "exercise_anchor": "exr:10-measure-motivation-synthesis",
-      "solution": "It is Riemann-nonintegrable but is nonzero only on a null set."
+      "anchor": "sol:10-measure-motivation-4",
+      "exercise_anchor": "exr:10-measure-motivation-4",
+      "solution": "Riemann sees oscillation; Lebesgue sees an indicator of a null set."
     },
     {
-      "anchor": "sol:10-measure-motivation-error-diagnosis",
-      "exercise_anchor": "exr:10-measure-motivation-error-diagnosis",
-      "solution": "Countable additivity does not apply to uncountable unions of points."
+      "anchor": "sol:10-measure-motivation-5",
+      "exercise_anchor": "exr:10-measure-motivation-5",
+      "solution": "Finite additivity does not control limits over infinitely many sets."
     }
   ]
 }

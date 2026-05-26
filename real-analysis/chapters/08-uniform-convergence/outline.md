@@ -1,18 +1,17 @@
 # Uniform Convergence Outline
 
-## Teaching Goal
+Source token: `real-analysis-repo-derived §8`
 
-Teach uniform convergence with exact definitions, theorem hypotheses, proof sketches, counterexamples, worked examples, and solved exercises.
+## Teaching Arc
 
-## Sequence
+- **Series and M-test.** A function series converges uniformly if its tails are uniformly small; the M-test gives this from a summable numerical majorant.
+- **Continuity and integration.** Uniform convergence preserves continuity and permits integral interchange on bounded intervals.
+- **Derivative interchange.** Derivative limits require more: typically uniform convergence of derivatives plus convergence at one base point.
+- **Counterexamples.** Each interchange theorem has missing-hypothesis failures, especially for derivatives and pointwise-only convergence.
 
-1. Definition: Uniform limit interchange.
-2. Main theorem: Limit interchange test.
-3. Worked example: Apply the M-test to sum x^n/n^2 on [0,1].
-4. Diagnostic example: x^n on [0,1] does not permit continuity interchange because the pointwise limit is discontinuous.
-5. Boundary example: Uniform convergence of functions alone does not justify differentiating limits; derivative convergence needs extra hypotheses.
-6. Exercises: routine, conceptual, derivation, synthesis, and error diagnosis.
+## Required Outcomes
 
-## Source Alignment
-
-Lebl I 6.2; Trench 4.4; Knapp I uniform convergence.
+- Define `real-analysis-uniform-convergence`: Uniform convergence toolkit.
+- Define `real-analysis-uniform-convergence-series`: Uniform convergence of series.
+- Apply `real-analysis-uniform-convergence-mtest`: Weierstrass M-test.
+- Apply `real-analysis-uniform-convergence-interchange`: Interchange theorems.

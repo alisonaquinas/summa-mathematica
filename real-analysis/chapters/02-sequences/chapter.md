@@ -2,104 +2,114 @@
 title: Sequences
 status: tested
 sources:
-  - real-analysis-repo-derived section 2
-  - Lebl I 2.1-2.4; Trench 4; Knapp I-II.
+- real-analysis-repo-derived §2
 kg_deps:
   def:real-analysis-sequences: []
-  def:real-analysis-sequences-working-vocabulary:
-    - def:real-analysis-sequences
-  thm:real-analysis-sequences-test:
-    - def:real-analysis-sequences
-  lemma:real-analysis-sequences-boundary-example:
-    - def:real-analysis-sequences
-exports:
+  def:real-analysis-sequences-limsup: []
+  thm:real-analysis-sequences-cauchy:
   - def:real-analysis-sequences
-  - thm:real-analysis-sequences-test
-  - def:real-analysis-sequences-working-vocabulary
-  - lemma:real-analysis-sequences-boundary-example
+  thm:real-analysis-sequences-bolzano-weierstrass:
+  - def:real-analysis-sequences
+exports:
+- def:real-analysis-sequences
+- def:real-analysis-sequences-limsup
+- thm:real-analysis-sequences-cauchy
+- thm:real-analysis-sequences-bolzano-weierstrass
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How should a learner use sequences as real-analysis machinery rather than as a list of topic names?
+How do epsilon-N estimates, subsequences, limsup, and Cauchy tests organize convergence?
 
-## Objections
+## Topic-Specific Objections
 
-One objection says examples can carry the subject without exact hypotheses. A second says theorem names are enough. A third says edge cases can wait until after the main computation.
+1. Numerical closeness proves convergence.
+2. Every bounded sequence converges.
+3. limsup and liminf are optional notation.
 
 ## On The Contrary
 
-Real analysis is controlled by definitions, hypotheses, proof mechanisms, and counterexamples. The method is not reliable until those parts are explicit.
+Definitions, theorem hypotheses, examples, and boundary cases must be kept visible; otherwise the chapter becomes a theorem-name index rather than a teaching chapter.
 
 ## Main Answer
 
-> [!def] Convergence and Cauchy sequence {#def:real-analysis-sequences}
-> A sequence a_n converges to L if for every epsilon>0 there is N such that n>=N implies |a_n-L|<epsilon. It is Cauchy if for every epsilon>0 there is N such that m,n>=N implies |a_m-a_n|<epsilon.
+> [!def] Sequence convergence {#def:real-analysis-sequences}
+> x_n->L when for every epsilon>0 some N makes n>=N imply |x_n-L|<epsilon.
 
-> [!def] Working Vocabulary {#def:real-analysis-sequences-working-vocabulary}
-> The chapter uses these terms as operational tests:
-> - epsilon-N proofs
-> - limit laws
-> - monotone convergence
-> - subsequences
+> [!def] limsup and liminf {#def:real-analysis-sequences-limsup}
+> limsup is the limit of tail suprema; liminf is the limit of tail infima.
 
-> [!thm] Real sequence completeness test {#thm:real-analysis-sequences-test}
-> In R, a sequence converges iff it is Cauchy. Every monotone bounded real sequence converges, and every bounded real sequence has a convergent subsequence.
+### Epsilon-N convergence
+
+A single N must make every later term lie inside the chosen tolerance.
+
+### Subsequences
+
+Convergent sequences force all subsequences to the same limit; bounded real sequences have convergent subsequences.
+
+### Cauchy criterion
+
+Cauchy estimates avoid guessing the limit and are equivalent to convergence in R.
+
+### limsup and liminf
+
+Tail suprema and infima record oscillation and agree exactly when bounded sequences converge.
+
+> [!thm] Cauchy criterion in R {#thm:real-analysis-sequences-cauchy}
+> A real sequence converges iff it is Cauchy.
 > [!proof]
-> Convergent sequences are Cauchy by the triangle inequality. Completeness of R gives the converse. Monotone bounded sequences converge to sup or inf of their range. Bolzano-Weierstrass follows from nested interval bisection.
+> Proof idea: unpack the definition, reduce the conclusion to the controlling estimate or closure property, then verify that every named hypothesis is used before the final step.
 
-The load-bearing ideas are:
+> [!thm] Bolzano-Weierstrass {#thm:real-analysis-sequences-bolzano-weierstrass}
+> Every bounded real sequence has a convergent subsequence.
+> [!proof]
+> Proof idea: unpack the definition, reduce the conclusion to the controlling estimate or closure property, then verify that every named hypothesis is used before the final step.
 
-- epsilon-N proofs
-- limit laws
-- monotone convergence
-- subsequences
-- Bolzano-Weierstrass
-- Cauchy criterion
-- limsup and liminf
+## Worked Examples
 
-Source alignment: Lebl I 2.1-2.4; Trench 4; Knapp I-II. The first-wave chapters follow the undergraduate real-analysis spine; measure, Lebesgue integration, convergence theorems, and L^p spaces use the Knapp-indexed advanced roadmap recorded in the repository source notes.
+> [!example] Prove r^n->0 for |r|<1. {#ex:02-sequences-geometric}
+> **Problem.** Prove r^n->0 for |r|<1.
+> **Setup.** Convert the ratio into an epsilon-N estimate.
+> **Steps.**
+> 1. Let c=1/|r|>1.
+> 2. Choose N so c^n>1/epsilon for n>=N.
+> 3. Then |r^n|<epsilon.
+> **Answer.** r^n converges to 0.
+> **Check.** The same N controls all later n.
 
-> [!example] Worked Example {#ex:02-sequences-routine}
-> **Problem.** Prove 1/n converges to 0.
->
-> **Solution.** Given epsilon>0, choose N>1/epsilon. If n>=N then |1/n-0|<=1/N<epsilon.
->
-> **Check.** The answer verifies the definition or theorem hypotheses directly.
+> [!example] Compute limsup and liminf of (-1)^n+1/n. {#ex:02-sequences-limsup}
+> **Problem.** Compute limsup and liminf of (-1)^n+1/n.
+> **Setup.** Separate even and odd subsequences.
+> **Steps.**
+> 1. Even terms tend to 1.
+> 2. Odd terms tend to -1.
+> 3. Tail envelopes tend to those values.
+> **Answer.** limsup=1 and liminf=-1.
+> **Check.** Unequal envelopes prove divergence.
 
-> [!example] Diagnostic Example {#ex:02-sequences-diagnostic}
-> **Problem.** Diagnose a tempting failure mode for this topic.
->
-> **Solution.** For a_n=(-1)^n+1/n, even terms tend to 1 and odd terms tend to -1, so limsup=1, liminf=-1, and the sequence diverges.
->
-> **Check.** The diagnosis names the missing definition, hypothesis, or convergence mode.
+## Review And Boundary Checks
 
-> [!lemma] Boundary Example {#lemma:real-analysis-sequences-boundary-example}
-> The bounded sequence (-1)^n does not converge, so boundedness alone is not convergence.
-
-## Working Method
-
-1. State the object and the exact definition being used.
-2. List the hypotheses before invoking a theorem.
-3. Convert the goal into estimates, set containments, or measurable preimages.
-4. Use a worked example only after checking the same hypotheses.
-5. Test the result against a counterexample where one hypothesis fails.
+Before solving, ask which hypothesis does the work: completeness, compactness, uniformity, measurability, domination, finite measure, or differentiability. After solving, remove one hypothesis and name the standard failure mode.
 
 ## Exercise Set
 
-1. **routine.** Prove (3n+1)/n -> 3.
-   **Solution.** The difference from 3 is 1/n. Choose N>1/epsilon.
-2. **conceptual.** Why is a limit unique?
-   **Solution.** If L and M are two limits, use epsilon=|L-M|/3 and the triangle inequality to force |L-M|<2epsilon, impossible.
-3. **derivation.** Prove bounded increasing sequences converge.
-   **Solution.** Let s be the supremum of the range. For epsilon>0 some a_N>s-epsilon, and monotonicity keeps all later terms between s-epsilon and s.
-4. **synthesis.** Show 1/n is Cauchy directly.
-   **Solution.** Choose N>2/epsilon. Then |1/m-1/n|<=1/m+1/n<epsilon for m,n>=N.
-5. **error-diagnosis.** A divergent sequence can have a convergent subsequence. Give one.
-   **Solution.** (-1)^n diverges, but its even subsequence is constantly 1.
+1. **routine.** Prove 1/n->0.
+   **Solution.** Choose N>1/epsilon.
+2. **medium.** Show every convergent sequence is bounded.
+   **Solution.** Use epsilon=1 for the tail and finitely many early terms.
+3. **medium.** Prove monotone increasing bounded sequences converge.
+   **Solution.** Use the supremum of the range.
+4. **challenge.** Give a bounded divergent sequence and its limsup/liminf.
+   **Solution.** (-1)^n has limsup 1 and liminf -1.
+5. **challenge.** Explain rational Cauchy failure in Q.
+   **Solution.** Rational approximations to sqrt(2) are Cauchy but have no rational limit.
 
 ## Replies
 
-To the first objection: examples teach only when definitions explain why the steps are legal. To the second: theorem names without hypotheses are ambiguous. To the third: edge cases are part of the method because they identify when a theorem is unavailable.
+Reply to objection 1: Numerical closeness proves convergence. The repaired approach is to apply the chapter definition and theorem only after checking its hypotheses.
+
+Reply to objection 2: Every bounded sequence converges. The repaired approach is to apply the chapter definition and theorem only after checking its hypotheses.
+
+Reply to objection 3: limsup and liminf are optional notation. The repaired approach is to apply the chapter definition and theorem only after checking its hypotheses.

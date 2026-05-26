@@ -1,18 +1,17 @@
 # Sequences Of Functions Outline
 
-## Teaching Goal
+Source token: `real-analysis-repo-derived §7`
 
-Teach sequences of functions with exact definitions, theorem hypotheses, proof sketches, counterexamples, worked examples, and solved exercises.
+## Teaching Arc
 
-## Sequence
+- **Pointwise convergence.** For each fixed x, f_n(x) is an ordinary sequence. N may depend on x.
+- **Uniform convergence.** Uniform convergence requires one N working for every x, usually proved by a supremum bound.
+- **Uniform Cauchy.** For real-valued functions, uniform Cauchy is equivalent to uniform convergence because R is complete.
+- **Preservation and failure.** Uniform limits of continuous functions are continuous; pointwise limits need not be.
 
-1. Definition: Pointwise and uniform convergence.
-2. Main theorem: Uniform Cauchy test.
-3. Worked example: Analyze f_n(x)=x^n on [0,1].
-4. Diagnostic example: On [0,a] with a<1, x^n converges uniformly to 0 because 0<=x^n<=a^n and a^n->0.
-5. Boundary example: Pointwise limits of continuous functions can be discontinuous; uniform convergence is the missing strength.
-6. Exercises: routine, conceptual, derivation, synthesis, and error diagnosis.
+## Required Outcomes
 
-## Source Alignment
-
-Lebl I 6.1; Trench 4.4; Knapp I.2-I.3.
+- Define `real-analysis-sequences-of-functions`: Pointwise and uniform convergence.
+- Define `real-analysis-sequences-of-functions-uniform-cauchy`: Uniform Cauchy.
+- Apply `real-analysis-sequences-of-functions-uniform-limit`: Uniform limit theorem.
+- Apply `real-analysis-sequences-of-functions-cauchy-test`: Uniform Cauchy criterion.

@@ -2,70 +2,70 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:03-limits-and-continuity-routine",
+      "anchor": "exr:03-limits-and-continuity-1",
       "difficulty": "routine",
-      "prompt": "Prove 3x-2 is continuous at a.",
-      "originality_signature": "03-limits-and-continuity-routine-teaching-rewrite",
-      "solution_anchor": "sol:03-limits-and-continuity-routine"
+      "prompt": "Prove lim_{x->2}(3x+1)=7.",
+      "originality_signature": "03-limits-and-continuity-1-clean-room-remediation-2026-05-26",
+      "solution_anchor": "sol:03-limits-and-continuity-1"
     },
     {
-      "type": "conceptual",
-      "anchor": "exr:03-limits-and-continuity-conceptual",
+      "type": "medium",
+      "anchor": "exr:03-limits-and-continuity-2",
       "difficulty": "medium",
-      "prompt": "State IVT hypotheses.",
-      "originality_signature": "03-limits-and-continuity-conceptual-teaching-rewrite",
-      "solution_anchor": "sol:03-limits-and-continuity-conceptual"
+      "prompt": "Use sequences to show 1/x is not continuous at 0.",
+      "originality_signature": "03-limits-and-continuity-2-clean-room-remediation-2026-05-26",
+      "solution_anchor": "sol:03-limits-and-continuity-2"
     },
     {
-      "type": "derivation",
-      "anchor": "exr:03-limits-and-continuity-derivation",
+      "type": "medium",
+      "anchor": "exr:03-limits-and-continuity-3",
       "difficulty": "medium",
-      "prompt": "Prove sums of continuous functions are continuous sequentially.",
-      "originality_signature": "03-limits-and-continuity-derivation-teaching-rewrite",
-      "solution_anchor": "sol:03-limits-and-continuity-derivation"
+      "prompt": "State exact EVT hypotheses.",
+      "originality_signature": "03-limits-and-continuity-3-clean-room-remediation-2026-05-26",
+      "solution_anchor": "sol:03-limits-and-continuity-3"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:03-limits-and-continuity-synthesis",
-      "difficulty": "medium",
-      "prompt": "Why is continuous f:[0,1]->R uniformly continuous?",
-      "originality_signature": "03-limits-and-continuity-synthesis-teaching-rewrite",
-      "solution_anchor": "sol:03-limits-and-continuity-synthesis"
-    },
-    {
-      "type": "error-diagnosis",
-      "anchor": "exr:03-limits-and-continuity-error-diagnosis",
+      "type": "challenge",
+      "anchor": "exr:03-limits-and-continuity-4",
       "difficulty": "challenge",
-      "prompt": "Why is 'continuous functions attain maxima' false?",
-      "originality_signature": "03-limits-and-continuity-error-diagnosis-teaching-rewrite",
-      "solution_anchor": "sol:03-limits-and-continuity-error-diagnosis"
+      "prompt": "Explain why IVT fails for 1/x on [-1,1].",
+      "originality_signature": "03-limits-and-continuity-4-clean-room-remediation-2026-05-26",
+      "solution_anchor": "sol:03-limits-and-continuity-4"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:03-limits-and-continuity-5",
+      "difficulty": "challenge",
+      "prompt": "Prove continuous image of compact metric set is compact.",
+      "originality_signature": "03-limits-and-continuity-5-clean-room-remediation-2026-05-26",
+      "solution_anchor": "sol:03-limits-and-continuity-5"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:03-limits-and-continuity-routine",
-      "exercise_anchor": "exr:03-limits-and-continuity-routine",
-      "solution": "|3x-2-(3a-2)|=3|x-a|, so choose delta=epsilon/3."
+      "anchor": "sol:03-limits-and-continuity-1",
+      "exercise_anchor": "exr:03-limits-and-continuity-1",
+      "solution": "Use delta=epsilon/3."
     },
     {
-      "anchor": "sol:03-limits-and-continuity-conceptual",
-      "exercise_anchor": "exr:03-limits-and-continuity-conceptual",
-      "solution": "Continuity on an interval, or more generally on a connected domain, is required."
+      "anchor": "sol:03-limits-and-continuity-2",
+      "exercise_anchor": "exr:03-limits-and-continuity-2",
+      "solution": "Take x_n=1/n."
     },
     {
-      "anchor": "sol:03-limits-and-continuity-derivation",
-      "exercise_anchor": "exr:03-limits-and-continuity-derivation",
-      "solution": "If x_n->a, then f(x_n)->f(a) and g(x_n)->g(a), so f(x_n)+g(x_n)->f(a)+g(a)."
+      "anchor": "sol:03-limits-and-continuity-3",
+      "exercise_anchor": "exr:03-limits-and-continuity-3",
+      "solution": "Compact domain and continuous function."
     },
     {
-      "anchor": "sol:03-limits-and-continuity-synthesis",
-      "exercise_anchor": "exr:03-limits-and-continuity-synthesis",
-      "solution": "Compactness turns pointwise continuity neighborhoods into a finite subcover, giving one global delta."
+      "anchor": "sol:03-limits-and-continuity-4",
+      "exercise_anchor": "exr:03-limits-and-continuity-4",
+      "solution": "The function is not continuous on the whole interval."
     },
     {
-      "anchor": "sol:03-limits-and-continuity-error-diagnosis",
-      "exercise_anchor": "exr:03-limits-and-continuity-error-diagnosis",
-      "solution": "They do on compact domains; f(x)=x on (0,1) does not."
+      "anchor": "sol:03-limits-and-continuity-5",
+      "exercise_anchor": "exr:03-limits-and-continuity-5",
+      "solution": "Pull back sequences and use continuity on convergent subsequences."
     }
   ]
 }

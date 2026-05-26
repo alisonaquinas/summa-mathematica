@@ -1,22 +1,26 @@
 [
   {
-    "id": "ex:03-limits-and-continuity-routine",
-    "problem": "Prove x^2 is continuous at a.",
-    "setup": "Use Function limit and continuity.",
+    "id": "ex:03-continuity-square",
+    "problem": "Prove x^2 is continuous at c.",
+    "setup": "Factor and bound x near c.",
     "steps": [
-      "If |x-a|<1 then |x+a|<1+2|a|. Choose delta=min(1,epsilon/(1+2|a|)); then |x^2-a^2|=|x-a||x+a|<epsilon."
+      "Assume |x-c|<1.",
+      "Then |x+c|<=2|c|+1.",
+      "Choose delta=min(1,epsilon/(2|c|+1))."
     ],
-    "answer": "If |x-a|<1 then |x+a|<1+2|a|. Choose delta=min(1,epsilon/(1+2|a|)); then |x^2-a^2|=|x-a||x+a|<epsilon.",
-    "check": "Definition and hypotheses verified."
+    "answer": "Continuity follows.",
+    "check": "Delta may depend on c."
   },
   {
-    "id": "ex:03-limits-and-continuity-diagnostic",
-    "problem": "Diagnose a common failure mode.",
-    "setup": "Remove or misuse one hypothesis.",
+    "id": "ex:03-continuity-uniform-fail",
+    "problem": "Show x^2 is not uniformly continuous on R.",
+    "setup": "Use pairs with small input gap and large output gap.",
     "steps": [
-      "1/x is continuous on (0,1) but not uniformly continuous: x_n=1/n and y_n=1/(n+1) satisfy |x_n-y_n|->0 while |1/x_n-1/y_n|=1."
+      "Take x_n=n and y_n=n+1/n.",
+      "|x_n-y_n|->0.",
+      "|y_n^2-x_n^2|->2."
     ],
-    "answer": "1/x is continuous on (0,1) but not uniformly continuous: x_n=1/n and y_n=1/(n+1) satisfy |x_n-y_n|->0 while |1/x_n-1/y_n|=1.",
-    "check": "The failed hypothesis is identified."
+    "answer": "Uniform continuity fails.",
+    "check": "Global control is missing."
   }
 ]

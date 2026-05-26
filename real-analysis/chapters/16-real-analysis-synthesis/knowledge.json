@@ -6,21 +6,19 @@
       "deps": []
     },
     {
-      "id": "def:real-analysis-real-analysis-synthesis-working-vocabulary",
-      "deps": [
-        "def:real-analysis-real-analysis-synthesis"
-      ]
+      "id": "def:real-analysis-real-analysis-synthesis-convergence-map",
+      "deps": []
     }
   ],
   "theorems": [
     {
-      "id": "thm:real-analysis-real-analysis-synthesis-test",
+      "id": "thm:real-analysis-real-analysis-synthesis-selection",
       "deps": [
         "def:real-analysis-real-analysis-synthesis"
       ]
     },
     {
-      "id": "lemma:real-analysis-real-analysis-synthesis-boundary-example",
+      "id": "thm:real-analysis-real-analysis-synthesis-diagnostics",
       "deps": [
         "def:real-analysis-real-analysis-synthesis"
       ]
@@ -28,8 +26,8 @@
   ],
   "exports": [
     "def:real-analysis-real-analysis-synthesis",
-    "thm:real-analysis-real-analysis-synthesis-test",
-    "def:real-analysis-real-analysis-synthesis-working-vocabulary",
-    "lemma:real-analysis-real-analysis-synthesis-boundary-example"
+    "def:real-analysis-real-analysis-synthesis-convergence-map",
+    "thm:real-analysis-real-analysis-synthesis-selection",
+    "thm:real-analysis-real-analysis-synthesis-diagnostics"
   ]
 }

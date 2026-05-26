@@ -1,22 +1,26 @@
 [
   {
-    "id": "ex:15-convergence-theorems-routine",
-    "problem": "Apply DCT to x^n on [0,1].",
-    "setup": "Use A.e. convergence and convergence in measure.",
+    "id": "ex:15-convergence-mct",
+    "problem": "Apply MCT to 1_[0,n] on [0,infinity).",
+    "setup": "Check monotone nonnegative convergence.",
     "steps": [
-      "x^n->0 a.e.; the exceptional point 1 is null. Also |x^n|<=1 and 1 is integrable, so int_0^1 x^n dx ->0."
+      "The sequence increases to 1.",
+      "The integrals are n.",
+      "The limit integral is infinity."
     ],
-    "answer": "x^n->0 a.e.; the exceptional point 1 is null. Also |x^n|<=1 and 1 is integrable, so int_0^1 x^n dx ->0.",
-    "check": "Definition and hypotheses verified."
+    "answer": "MCT gives n->infinity.",
+    "check": "Infinite values are allowed."
   },
   {
-    "id": "ex:15-convergence-theorems-diagnostic",
-    "problem": "Diagnose a common failure mode.",
-    "setup": "Remove or misuse one hypothesis.",
+    "id": "ex:15-convergence-spike",
+    "problem": "Show pointwise convergence need not imply integral convergence.",
+    "setup": "Use f_n=n1_(0,1/n).",
     "steps": [
-      "The spikes f_n=n 1_(0,1/n) converge a.e. and in measure to 0, but their integrals equal 1."
+      "f_n->0 pointwise a.e.",
+      "Each integral equals 1.",
+      "No integrable dominator exists."
     ],
-    "answer": "The spikes f_n=n 1_(0,1/n) converge a.e. and in measure to 0, but their integrals equal 1.",
-    "check": "The failed hypothesis is identified."
+    "answer": "The integrals do not converge to 0.",
+    "check": "DCT hypothesis is missing."
   }
 ]

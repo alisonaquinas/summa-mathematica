@@ -6,21 +6,19 @@
       "deps": []
     },
     {
-      "id": "def:real-analysis-riemann-integration-working-vocabulary",
-      "deps": [
-        "def:real-analysis-riemann-integration"
-      ]
+      "id": "def:real-analysis-riemann-integration-improper",
+      "deps": []
     }
   ],
   "theorems": [
     {
-      "id": "thm:real-analysis-riemann-integration-test",
+      "id": "thm:real-analysis-riemann-integration-criterion",
       "deps": [
         "def:real-analysis-riemann-integration"
       ]
     },
     {
-      "id": "lemma:real-analysis-riemann-integration-boundary-example",
+      "id": "thm:real-analysis-riemann-integration-ftc",
       "deps": [
         "def:real-analysis-riemann-integration"
       ]
@@ -28,8 +26,8 @@
   ],
   "exports": [
     "def:real-analysis-riemann-integration",
-    "thm:real-analysis-riemann-integration-test",
-    "def:real-analysis-riemann-integration-working-vocabulary",
-    "lemma:real-analysis-riemann-integration-boundary-example"
+    "def:real-analysis-riemann-integration-improper",
+    "thm:real-analysis-riemann-integration-criterion",
+    "thm:real-analysis-riemann-integration-ftc"
   ]
 }

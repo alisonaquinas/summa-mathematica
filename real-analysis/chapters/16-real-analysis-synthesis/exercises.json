@@ -2,70 +2,70 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:16-real-analysis-synthesis-routine",
+      "anchor": "exr:16-real-analysis-synthesis-1",
       "difficulty": "routine",
-      "prompt": "Which theorem handles bounded monotone sequences?",
-      "originality_signature": "16-real-analysis-synthesis-routine-teaching-rewrite",
-      "solution_anchor": "sol:16-real-analysis-synthesis-routine"
+      "prompt": "Choose the theorem for a Cauchy real sequence.",
+      "originality_signature": "16-real-analysis-synthesis-1-specific-remediation-2026-05-26",
+      "solution_anchor": "sol:16-real-analysis-synthesis-1"
     },
     {
-      "type": "conceptual",
-      "anchor": "exr:16-real-analysis-synthesis-conceptual",
+      "type": "medium",
+      "anchor": "exr:16-real-analysis-synthesis-2",
       "difficulty": "medium",
-      "prompt": "When should compactness be tried?",
-      "originality_signature": "16-real-analysis-synthesis-conceptual-teaching-rewrite",
-      "solution_anchor": "sol:16-real-analysis-synthesis-conceptual"
+      "prompt": "Choose the theorem for maximum of continuous f on [a,b].",
+      "originality_signature": "16-real-analysis-synthesis-2-specific-remediation-2026-05-26",
+      "solution_anchor": "sol:16-real-analysis-synthesis-2"
     },
     {
-      "type": "derivation",
-      "anchor": "exr:16-real-analysis-synthesis-derivation",
+      "type": "medium",
+      "anchor": "exr:16-real-analysis-synthesis-3",
       "difficulty": "medium",
-      "prompt": "Route proof that continuous functions on [0,1] are Riemann integrable.",
-      "originality_signature": "16-real-analysis-synthesis-derivation-teaching-rewrite",
-      "solution_anchor": "sol:16-real-analysis-synthesis-derivation"
+      "prompt": "Choose the theorem for continuous f_n converging uniformly.",
+      "originality_signature": "16-real-analysis-synthesis-3-specific-remediation-2026-05-26",
+      "solution_anchor": "sol:16-real-analysis-synthesis-3"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:16-real-analysis-synthesis-synthesis",
-      "difficulty": "medium",
-      "prompt": "Compare 1_Q in Riemann and Lebesgue frameworks.",
-      "originality_signature": "16-real-analysis-synthesis-synthesis-teaching-rewrite",
-      "solution_anchor": "sol:16-real-analysis-synthesis-synthesis"
-    },
-    {
-      "type": "error-diagnosis",
-      "anchor": "exr:16-real-analysis-synthesis-error-diagnosis",
+      "type": "challenge",
+      "anchor": "exr:16-real-analysis-synthesis-4",
       "difficulty": "challenge",
-      "prompt": "Why does DCT not follow from a.e. convergence alone?",
-      "originality_signature": "16-real-analysis-synthesis-error-diagnosis-teaching-rewrite",
-      "solution_anchor": "sol:16-real-analysis-synthesis-error-diagnosis"
+      "prompt": "List failed convergence theorems for n1_(0,1/n).",
+      "originality_signature": "16-real-analysis-synthesis-4-specific-remediation-2026-05-26",
+      "solution_anchor": "sol:16-real-analysis-synthesis-4"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:16-real-analysis-synthesis-5",
+      "difficulty": "challenge",
+      "prompt": "Build a limit-through-integral checklist.",
+      "originality_signature": "16-real-analysis-synthesis-5-specific-remediation-2026-05-26",
+      "solution_anchor": "sol:16-real-analysis-synthesis-5"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:16-real-analysis-synthesis-routine",
-      "exercise_anchor": "exr:16-real-analysis-synthesis-routine",
-      "solution": "The monotone convergence theorem for sequences, using supremum or infimum of the range."
+      "anchor": "sol:16-real-analysis-synthesis-1",
+      "exercise_anchor": "exr:16-real-analysis-synthesis-1",
+      "solution": "Use completeness of R."
     },
     {
-      "anchor": "sol:16-real-analysis-synthesis-conceptual",
-      "exercise_anchor": "exr:16-real-analysis-synthesis-conceptual",
-      "solution": "For extrema, finite subcovers, uniform continuity, and convergent subsequences."
+      "anchor": "sol:16-real-analysis-synthesis-2",
+      "exercise_anchor": "exr:16-real-analysis-synthesis-2",
+      "solution": "Use EVT on compact interval."
     },
     {
-      "anchor": "sol:16-real-analysis-synthesis-derivation",
-      "exercise_anchor": "exr:16-real-analysis-synthesis-derivation",
-      "solution": "Continuity plus compactness gives uniform continuity, which controls Darboux oscillation."
+      "anchor": "sol:16-real-analysis-synthesis-3",
+      "exercise_anchor": "exr:16-real-analysis-synthesis-3",
+      "solution": "Use uniform limit theorem."
     },
     {
-      "anchor": "sol:16-real-analysis-synthesis-synthesis",
-      "exercise_anchor": "exr:16-real-analysis-synthesis-synthesis",
-      "solution": "Riemann rejects it because every interval oscillates; Lebesgue integrates it to 0 because Q is null."
+      "anchor": "sol:16-real-analysis-synthesis-4",
+      "exercise_anchor": "exr:16-real-analysis-synthesis-4",
+      "solution": "MCT not monotone; DCT lacks dominator; Fatou gives only an inequality."
     },
     {
-      "anchor": "sol:16-real-analysis-synthesis-error-diagnosis",
-      "exercise_anchor": "exr:16-real-analysis-synthesis-error-diagnosis",
-      "solution": "It also requires an integrable dominator, as the spike example shows."
+      "anchor": "sol:16-real-analysis-synthesis-5",
+      "exercise_anchor": "exr:16-real-analysis-synthesis-5",
+      "solution": "Check nonnegativity/monotonicity for MCT, domination for DCT, or L1 convergence directly."
     }
   ]
 }

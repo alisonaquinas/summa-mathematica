@@ -2,70 +2,70 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:09-power-series-routine",
+      "anchor": "exr:09-power-series-1",
       "difficulty": "routine",
-      "prompt": "Find the radius of sum n x^n.",
-      "originality_signature": "09-power-series-routine-teaching-rewrite",
-      "solution_anchor": "sol:09-power-series-routine"
+      "prompt": "Find radius of sum n x^n.",
+      "originality_signature": "09-power-series-1-specific-remediation-2026-05-26",
+      "solution_anchor": "sol:09-power-series-1"
     },
     {
-      "type": "conceptual",
-      "anchor": "exr:09-power-series-conceptual",
+      "type": "medium",
+      "anchor": "exr:09-power-series-2",
       "difficulty": "medium",
-      "prompt": "Why must endpoints be checked separately?",
-      "originality_signature": "09-power-series-conceptual-teaching-rewrite",
-      "solution_anchor": "sol:09-power-series-conceptual"
+      "prompt": "Test endpoints for sum x^n/n^2.",
+      "originality_signature": "09-power-series-2-specific-remediation-2026-05-26",
+      "solution_anchor": "sol:09-power-series-2"
     },
     {
-      "type": "derivation",
-      "anchor": "exr:09-power-series-derivation",
+      "type": "medium",
+      "anchor": "exr:09-power-series-3",
       "difficulty": "medium",
-      "prompt": "Find convergence interval of sum (x-2)^n/n^2.",
-      "originality_signature": "09-power-series-derivation-teaching-rewrite",
-      "solution_anchor": "sol:09-power-series-derivation"
+      "prompt": "Prove uniform convergence on [-r,r] for r<1.",
+      "originality_signature": "09-power-series-3-specific-remediation-2026-05-26",
+      "solution_anchor": "sol:09-power-series-3"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:09-power-series-synthesis",
-      "difficulty": "medium",
-      "prompt": "Differentiate the geometric series.",
-      "originality_signature": "09-power-series-synthesis-teaching-rewrite",
-      "solution_anchor": "sol:09-power-series-synthesis"
-    },
-    {
-      "type": "error-diagnosis",
-      "anchor": "exr:09-power-series-error-diagnosis",
+      "type": "challenge",
+      "anchor": "exr:09-power-series-4",
       "difficulty": "challenge",
-      "prompt": "Why does endpoint convergence not imply uniform convergence on the full closed interval?",
-      "originality_signature": "09-power-series-error-diagnosis-teaching-rewrite",
-      "solution_anchor": "sol:09-power-series-error-diagnosis"
+      "prompt": "Show sum x^n is not uniform on (-1,1).",
+      "originality_signature": "09-power-series-4-specific-remediation-2026-05-26",
+      "solution_anchor": "sol:09-power-series-4"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:09-power-series-5",
+      "difficulty": "challenge",
+      "prompt": "State safe Abel endpoint nuance.",
+      "originality_signature": "09-power-series-5-specific-remediation-2026-05-26",
+      "solution_anchor": "sol:09-power-series-5"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:09-power-series-routine",
-      "exercise_anchor": "exr:09-power-series-routine",
-      "solution": "Root test gives lim n^(1/n)=1, so R=1."
+      "anchor": "sol:09-power-series-1",
+      "exercise_anchor": "exr:09-power-series-1",
+      "solution": "lim n^(1/n)=1, so R=1."
     },
     {
-      "anchor": "sol:09-power-series-conceptual",
-      "exercise_anchor": "exr:09-power-series-conceptual",
-      "solution": "The radius test is inconclusive at |x-c|=R; coefficient details decide."
+      "anchor": "sol:09-power-series-2",
+      "exercise_anchor": "exr:09-power-series-2",
+      "solution": "Both endpoints converge absolutely."
     },
     {
-      "anchor": "sol:09-power-series-derivation",
-      "exercise_anchor": "exr:09-power-series-derivation",
-      "solution": "R=1; both endpoints converge absolutely, so [1,3]."
+      "anchor": "sol:09-power-series-3",
+      "exercise_anchor": "exr:09-power-series-3",
+      "solution": "Use |x^n|<=r^n."
     },
     {
-      "anchor": "sol:09-power-series-synthesis",
-      "exercise_anchor": "exr:09-power-series-synthesis",
-      "solution": "For |x|<1, sum x^n=1/(1-x), so sum_{n>=1} n x^(n-1)=1/(1-x)^2."
+      "anchor": "sol:09-power-series-4",
+      "exercise_anchor": "exr:09-power-series-4",
+      "solution": "Tails near x=1 are not uniformly small."
     },
     {
-      "anchor": "sol:09-power-series-error-diagnosis",
-      "exercise_anchor": "exr:09-power-series-error-diagnosis",
-      "solution": "Compact-subinterval uniform convergence is automatic only strictly inside the radius; endpoints require extra tests."
+      "anchor": "sol:09-power-series-5",
+      "exercise_anchor": "exr:09-power-series-5",
+      "solution": "Endpoint limiting requires convergence of the endpoint series and Abel's hypotheses."
     }
   ]
 }

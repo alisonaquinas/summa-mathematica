@@ -6,21 +6,19 @@
       "deps": []
     },
     {
-      "id": "def:real-analysis-lebesgue-measure-working-vocabulary",
-      "deps": [
-        "def:real-analysis-lebesgue-measure"
-      ]
+      "id": "def:real-analysis-lebesgue-measure-caratheodory",
+      "deps": []
     }
   ],
   "theorems": [
     {
-      "id": "thm:real-analysis-lebesgue-measure-test",
+      "id": "thm:real-analysis-lebesgue-measure-sigma",
       "deps": [
         "def:real-analysis-lebesgue-measure"
       ]
     },
     {
-      "id": "lemma:real-analysis-lebesgue-measure-boundary-example",
+      "id": "thm:real-analysis-lebesgue-measure-properties",
       "deps": [
         "def:real-analysis-lebesgue-measure"
       ]
@@ -28,8 +26,8 @@
   ],
   "exports": [
     "def:real-analysis-lebesgue-measure",
-    "thm:real-analysis-lebesgue-measure-test",
-    "def:real-analysis-lebesgue-measure-working-vocabulary",
-    "lemma:real-analysis-lebesgue-measure-boundary-example"
+    "def:real-analysis-lebesgue-measure-caratheodory",
+    "thm:real-analysis-lebesgue-measure-sigma",
+    "thm:real-analysis-lebesgue-measure-properties"
   ]
 }

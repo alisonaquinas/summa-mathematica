@@ -1,22 +1,25 @@
 [
   {
-    "id": "ex:01-real-numbers-routine",
-    "problem": "Find sup and inf of A={x in R: x^2<2 and x>0}.",
-    "setup": "Use Complete ordered field and least upper bound.",
+    "id": "ex:01-real-numbers-sqrt2",
+    "problem": "Find sup and inf of {x in R: x>0 and x^2<2}.",
+    "setup": "Use completeness, then rule out s^2<2 and s^2>2.",
     "steps": [
-      "A is nonempty and bounded. Completeness gives s=sup A. If s^2<2, a small increase keeps the square below 2; if s^2>2, a small decrease is still an upper bound. Hence s^2=2 and s>0, so sup A=sqrt(2). Since positive elements approach 0, inf A=0."
+      "The set is nonempty and bounded above.",
+      "Let s be its supremum.",
+      "Small perturbations rule out s^2<2 and s^2>2."
     ],
-    "answer": "A is nonempty and bounded. Completeness gives s=sup A. If s^2<2, a small increase keeps the square below 2; if s^2>2, a small decrease is still an upper bound. Hence s^2=2 and s>0, so sup A=sqrt(2). Since positive elements approach 0, inf A=0.",
-    "check": "Definition and hypotheses verified."
+    "answer": "sup is sqrt(2) and inf is 0.",
+    "check": "This uses the supremum definition, not decimal evidence."
   },
   {
-    "id": "ex:01-real-numbers-diagnostic",
-    "problem": "Diagnose a common failure mode.",
-    "setup": "Remove or misuse one hypothesis.",
+    "id": "ex:01-real-numbers-density",
+    "problem": "Prove a rational lies between 1.41 and sqrt(2).",
+    "setup": "First prove strict inequality, then apply density.",
     "steps": [
-      "The false proof '1.414 is the largest element' fails because decimal evidence is not an upper-bound proof and A has no largest element."
+      "1.41^2<2, so 1.41<sqrt(2).",
+      "Density of Q gives q in Q with 1.41<q<sqrt(2)."
     ],
-    "answer": "The false proof '1.414 is the largest element' fails because decimal evidence is not an upper-bound proof and A has no largest element.",
-    "check": "The failed hypothesis is identified."
+    "answer": "Such q exists.",
+    "check": "Density is applied after the needed strict inequality."
   }
 ]

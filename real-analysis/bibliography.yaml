@@ -2,11 +2,13 @@ real-analysis-repo-derived:
   title: Real Analysis Repo-Derived Source Notes
   author: Summa Mathematica maintainers
   year: 2026
-  url: https://example.test/summa-mathematica/real-analysis-repo-derived
+  url: repo://sources/summa-real-analysis/text/real-analysis-repo-derived.txt
   manifest: source-pdf-manifest
   key: real-analysis-repo-derived
   source_role: conceptual-spine
   rights_class: repo-derived
   license: repository-owned
-  access_date: '2026-05-21'
-  note: Repository-owned clean-room source notes.
+  access_date: '2026-05-26'
+  note: Repository-owned clean-room source notes expanded for all 16 Real Analysis
+    Summa chapters. External PDFs are boundary references only; no restricted source
+    prose is copied.

@@ -1,22 +1,26 @@
 [
   {
-    "id": "ex:06-riemann-integration-routine",
-    "problem": "Show f(x)=x is integrable on [0,1].",
-    "setup": "Use Darboux sums and Riemann integrability.",
+    "id": "ex:06-riemann-x",
+    "problem": "Compute int_0^1 x dx by Darboux sums.",
+    "setup": "Use equal partitions.",
     "steps": [
-      "Using n equal subintervals, upper sum=(n+1)/(2n), lower sum=(n-1)/(2n), and the gap is 1/n. Hence the integral exists and equals 1/2."
+      "Lower sum is (n-1)/(2n).",
+      "Upper sum is (n+1)/(2n).",
+      "Both tend to 1/2."
     ],
-    "answer": "Using n equal subintervals, upper sum=(n+1)/(2n), lower sum=(n-1)/(2n), and the gap is 1/n. Hence the integral exists and equals 1/2.",
-    "check": "Definition and hypotheses verified."
+    "answer": "The integral is 1/2.",
+    "check": "The upper-lower gap is 1/n."
   },
   {
-    "id": "ex:06-riemann-integration-diagnostic",
-    "problem": "Diagnose a common failure mode.",
-    "setup": "Remove or misuse one hypothesis.",
+    "id": "ex:06-riemann-dirichlet",
+    "problem": "Show 1_Q on [0,1] is not Riemann integrable.",
+    "setup": "Use density of Q and its complement.",
     "steps": [
-      "The Dirichlet function 1_Q is not Riemann integrable because every interval has infimum 0 and supremum 1."
+      "Every subinterval has infimum 0.",
+      "Every subinterval has supremum 1.",
+      "All lower sums are 0 and all upper sums are 1."
     ],
-    "answer": "The Dirichlet function 1_Q is not Riemann integrable because every interval has infimum 0 and supremum 1.",
-    "check": "The failed hypothesis is identified."
+    "answer": "The function is not Riemann integrable.",
+    "check": "Boundedness alone is insufficient."
   }
 ]

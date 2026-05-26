@@ -2,70 +2,70 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:04-metric-spaces-routine",
+      "anchor": "exr:04-metric-spaces-1",
       "difficulty": "routine",
-      "prompt": "Verify the discrete metric is a metric.",
-      "originality_signature": "04-metric-spaces-routine-teaching-rewrite",
-      "solution_anchor": "sol:04-metric-spaces-routine"
+      "prompt": "Prove metric balls are open.",
+      "originality_signature": "04-metric-spaces-1-clean-room-remediation-2026-05-26",
+      "solution_anchor": "sol:04-metric-spaces-1"
     },
     {
-      "type": "conceptual",
-      "anchor": "exr:04-metric-spaces-conceptual",
+      "type": "medium",
+      "anchor": "exr:04-metric-spaces-2",
       "difficulty": "medium",
-      "prompt": "Why is every subset open in a discrete metric?",
-      "originality_signature": "04-metric-spaces-conceptual-teaching-rewrite",
-      "solution_anchor": "sol:04-metric-spaces-conceptual"
+      "prompt": "Prove uniqueness of metric limits.",
+      "originality_signature": "04-metric-spaces-2-clean-room-remediation-2026-05-26",
+      "solution_anchor": "sol:04-metric-spaces-2"
     },
     {
-      "type": "derivation",
-      "anchor": "exr:04-metric-spaces-derivation",
+      "type": "medium",
+      "anchor": "exr:04-metric-spaces-3",
       "difficulty": "medium",
-      "prompt": "Prove convergent metric sequences are Cauchy.",
-      "originality_signature": "04-metric-spaces-derivation-teaching-rewrite",
-      "solution_anchor": "sol:04-metric-spaces-derivation"
+      "prompt": "Prove closed subsets of complete spaces are complete.",
+      "originality_signature": "04-metric-spaces-3-clean-room-remediation-2026-05-26",
+      "solution_anchor": "sol:04-metric-spaces-3"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:04-metric-spaces-synthesis",
-      "difficulty": "medium",
-      "prompt": "Why is [0,1] compact as a metric space?",
-      "originality_signature": "04-metric-spaces-synthesis-teaching-rewrite",
-      "solution_anchor": "sol:04-metric-spaces-synthesis"
-    },
-    {
-      "type": "error-diagnosis",
-      "anchor": "exr:04-metric-spaces-error-diagnosis",
+      "type": "challenge",
+      "anchor": "exr:04-metric-spaces-4",
       "difficulty": "challenge",
-      "prompt": "Why does bounded not imply compact?",
-      "originality_signature": "04-metric-spaces-error-diagnosis-teaching-rewrite",
-      "solution_anchor": "sol:04-metric-spaces-error-diagnosis"
+      "prompt": "Give closed bounded noncompact metric example.",
+      "originality_signature": "04-metric-spaces-4-clean-room-remediation-2026-05-26",
+      "solution_anchor": "sol:04-metric-spaces-4"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:04-metric-spaces-5",
+      "difficulty": "challenge",
+      "prompt": "Why does Banach fail without completeness?",
+      "originality_signature": "04-metric-spaces-5-clean-room-remediation-2026-05-26",
+      "solution_anchor": "sol:04-metric-spaces-5"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:04-metric-spaces-routine",
-      "exercise_anchor": "exr:04-metric-spaces-routine",
-      "solution": "If x!=z, at least one of x!=y or y!=z holds, so the triangle inequality gives 1<=1+0 or 1<=0+1 or 1<=1+1."
+      "anchor": "sol:04-metric-spaces-1",
+      "exercise_anchor": "exr:04-metric-spaces-1",
+      "solution": "Use triangle inequality with radius r-d(x,y)."
     },
     {
-      "anchor": "sol:04-metric-spaces-conceptual",
-      "exercise_anchor": "exr:04-metric-spaces-conceptual",
-      "solution": "B(x,1/2)={x}, so every point of every subset is interior."
+      "anchor": "sol:04-metric-spaces-2",
+      "exercise_anchor": "exr:04-metric-spaces-2",
+      "solution": "Bound d(a,b) by d(a,x_n)+d(x_n,b)."
     },
     {
-      "anchor": "sol:04-metric-spaces-derivation",
-      "exercise_anchor": "exr:04-metric-spaces-derivation",
-      "solution": "Use d(x_m,x_n)<=d(x_m,x)+d(x,x_n) and make both terms <epsilon/2."
+      "anchor": "sol:04-metric-spaces-3",
+      "exercise_anchor": "exr:04-metric-spaces-3",
+      "solution": "Limits of Cauchy sequences stay in the closed subset."
     },
     {
-      "anchor": "sol:04-metric-spaces-synthesis",
-      "exercise_anchor": "exr:04-metric-spaces-synthesis",
-      "solution": "It is complete as a closed subset of R and totally bounded by finite epsilon-interval covers."
+      "anchor": "sol:04-metric-spaces-4",
+      "exercise_anchor": "exr:04-metric-spaces-4",
+      "solution": "Infinite discrete metric space."
     },
     {
-      "anchor": "sol:04-metric-spaces-error-diagnosis",
-      "exercise_anchor": "exr:04-metric-spaces-error-diagnosis",
-      "solution": "An infinite discrete metric space is bounded by 1 but not totally bounded and not compact."
+      "anchor": "sol:04-metric-spaces-5",
+      "exercise_anchor": "exr:04-metric-spaces-5",
+      "solution": "The fixed point may lie in the completion but outside the space."
     }
   ]
 }

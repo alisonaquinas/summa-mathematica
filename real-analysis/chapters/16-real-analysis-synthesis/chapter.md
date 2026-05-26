@@ -2,103 +2,114 @@
 title: Real Analysis Synthesis
 status: tested
 sources:
-  - real-analysis-repo-derived section 16
-  - docs/real-analysis-source-notes.md, cross-index, and glossary.
+- real-analysis-repo-derived §16
 kg_deps:
   def:real-analysis-real-analysis-synthesis: []
-  def:real-analysis-real-analysis-synthesis-working-vocabulary:
-    - def:real-analysis-real-analysis-synthesis
-  thm:real-analysis-real-analysis-synthesis-test:
-    - def:real-analysis-real-analysis-synthesis
-  lemma:real-analysis-real-analysis-synthesis-boundary-example:
-    - def:real-analysis-real-analysis-synthesis
-exports:
+  def:real-analysis-real-analysis-synthesis-convergence-map: []
+  thm:real-analysis-real-analysis-synthesis-selection:
   - def:real-analysis-real-analysis-synthesis
-  - thm:real-analysis-real-analysis-synthesis-test
-  - def:real-analysis-real-analysis-synthesis-working-vocabulary
-  - lemma:real-analysis-real-analysis-synthesis-boundary-example
+  thm:real-analysis-real-analysis-synthesis-diagnostics:
+  - def:real-analysis-real-analysis-synthesis
+exports:
+- def:real-analysis-real-analysis-synthesis
+- def:real-analysis-real-analysis-synthesis-convergence-map
+- thm:real-analysis-real-analysis-synthesis-selection
+- thm:real-analysis-real-analysis-synthesis-diagnostics
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How should a learner use real analysis synthesis as real-analysis machinery rather than as a list of topic names?
+How should a learner choose among completeness, compactness, uniform convergence, integration, and measure tools?
 
-## Objections
+## Topic-Specific Objections
 
-One objection says examples can carry the subject without exact hypotheses. A second says theorem names are enough. A third says edge cases can wait until after the main computation.
+1. A familiar conclusion justifies theorem use.
+2. All convergence modes behave alike.
+3. Measure tools replace earlier analysis instead of extending it.
 
 ## On The Contrary
 
-Real analysis is controlled by definitions, hypotheses, proof mechanisms, and counterexamples. The method is not reliable until those parts are explicit.
+Definitions, theorem hypotheses, examples, and boundary cases must stay visible. This chapter teaches when a theorem is available and what fails when a hypothesis is missing.
 
 ## Main Answer
 
-> [!def] Theorem selection in real analysis {#def:real-analysis-real-analysis-synthesis}
-> A real-analysis solution chooses the structure that matches the problem: completeness for suprema and Cauchy limits, compactness for finite subcovers and subsequences, uniform convergence for classical interchange, measurability for countable operations, and domination or monotonicity for Lebesgue interchange.
+> [!def] Theorem-selection workflow {#def:real-analysis-real-analysis-synthesis}
+> A synthesis proof names the object, hypotheses, convergence mode, intended conclusion, and boundary failure.
 
-> [!def] Working Vocabulary {#def:real-analysis-real-analysis-synthesis-working-vocabulary}
-> The chapter uses these terms as operational tests:
-> - dependency map
-> - theorem-selection guide
-> - proof patterns
-> - Riemann vs Lebesgue
+> [!def] Convergence map {#def:real-analysis-real-analysis-synthesis-convergence-map}
+> Different convergence modes answer different questions and cannot be substituted without a theorem.
 
-> [!thm] Synthesis selection test {#thm:real-analysis-real-analysis-synthesis-test}
-> Use the weakest theorem whose hypotheses match the object and conclusion: completeness, compactness, Darboux integrability, uniform convergence, MCT, Fatou, DCT, or L^p inequalities.
+### Completeness vs compactness
+
+Completeness solves Cauchy and fixed-point questions; compactness gives subsequences, extrema, and uniform continuity.
+
+### Convergence modes
+
+Pointwise, uniform, a.e., in measure, and Lp convergence preserve different structures.
+
+### Riemann vs Lebesgue
+
+Riemann integration uses partition oscillation; Lebesgue integration uses measurable sets and null-set stability.
+
+### Workflow
+
+State object, topology or sigma-algebra, convergence mode, hypotheses, conclusion, and a counterexample for a missing hypothesis.
+
+> [!thm] Selection principle {#thm:real-analysis-real-analysis-synthesis-selection}
+> Use completeness for Cauchy tasks, compactness for extrema/subsequences, uniform convergence for continuity/integral preservation, and MCT/Fatou/DCT for Lebesgue limits.
 > [!proof]
-> The chapters form a dependency chain from completeness to sequences, compactness, Riemann integration, uniform convergence, measure, Lebesgue integration, and L^p spaces.
+> Proof idea: expand the definitions, isolate the controlling estimate or closure property, and check where each hypothesis is used. The result is not a naming convention; it is a legal move under those hypotheses.
 
-The load-bearing ideas are:
+> [!thm] Wrong-theorem diagnostic {#thm:real-analysis-real-analysis-synthesis-diagnostics}
+> If a named hypothesis fails, strengthen assumptions, weaken the conclusion, or give a counterexample.
+> [!proof]
+> Proof idea: expand the definitions, isolate the controlling estimate or closure property, and check where each hypothesis is used. The result is not a naming convention; it is a legal move under those hypotheses.
 
-- dependency map
-- theorem-selection guide
-- proof patterns
-- Riemann vs Lebesgue
-- L^p framework comparison
-- capstone synthesis
+## Worked Examples
 
-Source alignment: docs/real-analysis-source-notes.md, cross-index, and glossary. The first-wave chapters follow the undergraduate real-analysis spine; measure, Lebesgue integration, convergence theorems, and L^p spaces use the Knapp-indexed advanced roadmap recorded in the repository source notes.
+> [!example] Justify exchanging int_0^1 and sum x^n/2^n. {#ex:16-synthesis-series}
+> **Problem.** Justify exchanging int_0^1 and sum x^n/2^n.
+> **Setup.** Use M-test then uniform integral interchange.
+> **Steps.**
+> 1. |x^n/2^n|<=1/2^n.
+> 2. The M-test gives uniform convergence.
+> 3. Uniform convergence on [0,1] permits integration term by term.
+> **Answer.** The exchange is valid.
+> **Check.** The selected tool is uniform convergence.
 
-> [!example] Worked Example {#ex:16-real-analysis-synthesis-routine}
-> **Problem.** Choose a theorem for lim int_0^1 x^n dx=0.
->
-> **Solution.** Uniform convergence fails on [0,1], but DCT works because x^n->0 a.e. and |x^n|<=1. Direct Riemann computation also gives 1/(n+1)->0.
->
-> **Check.** The answer verifies the definition or theorem hypotheses directly.
+> [!example] Diagnose false claim: pointwise f_n->0 implies int f_n->0. {#ex:16-synthesis-spike}
+> **Problem.** Diagnose false claim: pointwise f_n->0 implies int f_n->0.
+> **Setup.** Use spike functions.
+> **Steps.**
+> 1. Let f_n=n1_(0,1/n).
+> 2. Then f_n->0 pointwise a.e.
+> 3. But int f_n=1.
+> **Answer.** Pointwise convergence alone is insufficient.
+> **Check.** DCT lacks an integrable dominator.
 
-> [!example] Diagnostic Example {#ex:16-real-analysis-synthesis-diagnostic}
-> **Problem.** Diagnose a tempting failure mode for this topic.
->
-> **Solution.** Using EVT to prove every Cauchy sequence converges is a theorem-selection error; completeness is the relevant property.
->
-> **Check.** The diagnosis names the missing definition, hypothesis, or convergence mode.
+## Review And Boundary Checks
 
-> [!lemma] Boundary Example {#lemma:real-analysis-real-analysis-synthesis-boundary-example}
-> No single convergence mode solves everything: pointwise is weak, uniform is strong but unavailable often, and a.e. needs domination or monotonicity for integrals.
-
-## Working Method
-
-1. State the object and the exact definition being used.
-2. List the hypotheses before invoking a theorem.
-3. Convert the goal into estimates, set containments, or measurable preimages.
-4. Use a worked example only after checking the same hypotheses.
-5. Test the result against a counterexample where one hypothesis fails.
+Before applying a theorem, name the domain, codomain, convergence mode, boundedness, compactness, measurability, domination, differentiability, or finite-measure condition doing the work. Then remove one hypothesis and identify the failure mode.
 
 ## Exercise Set
 
-1. **routine.** Which theorem handles bounded monotone sequences?
-   **Solution.** The monotone convergence theorem for sequences, using supremum or infimum of the range.
-2. **conceptual.** When should compactness be tried?
-   **Solution.** For extrema, finite subcovers, uniform continuity, and convergent subsequences.
-3. **derivation.** Route proof that continuous functions on [0,1] are Riemann integrable.
-   **Solution.** Continuity plus compactness gives uniform continuity, which controls Darboux oscillation.
-4. **synthesis.** Compare 1_Q in Riemann and Lebesgue frameworks.
-   **Solution.** Riemann rejects it because every interval oscillates; Lebesgue integrates it to 0 because Q is null.
-5. **error-diagnosis.** Why does DCT not follow from a.e. convergence alone?
-   **Solution.** It also requires an integrable dominator, as the spike example shows.
+1. **routine.** Choose the theorem for a Cauchy real sequence.
+   **Solution.** Use completeness of R.
+2. **medium.** Choose the theorem for maximum of continuous f on [a,b].
+   **Solution.** Use EVT on compact interval.
+3. **medium.** Choose the theorem for continuous f_n converging uniformly.
+   **Solution.** Use uniform limit theorem.
+4. **challenge.** List failed convergence theorems for n1_(0,1/n).
+   **Solution.** MCT not monotone; DCT lacks dominator; Fatou gives only an inequality.
+5. **challenge.** Build a limit-through-integral checklist.
+   **Solution.** Check nonnegativity/monotonicity for MCT, domination for DCT, or L1 convergence directly.
 
 ## Replies
 
-To the first objection: examples teach only when definitions explain why the steps are legal. To the second: theorem names without hypotheses are ambiguous. To the third: edge cases are part of the method because they identify when a theorem is unavailable.
+Reply to objection 1: A familiar conclusion justifies theorem use. The corrected method is to check the chapter's definitions and theorem hypotheses before using the conclusion.
+
+Reply to objection 2: All convergence modes behave alike. The corrected method is to check the chapter's definitions and theorem hypotheses before using the conclusion.
+
+Reply to objection 3: Measure tools replace earlier analysis instead of extending it. The corrected method is to check the chapter's definitions and theorem hypotheses before using the conclusion.

@@ -1,22 +1,26 @@
 [
   {
-    "id": "ex:05-differentiation-routine",
-    "problem": "Use MVT to prove |sin b - sin a|<=|b-a|.",
-    "setup": "Use Derivative as first-order approximation.",
+    "id": "ex:05-differentiation-abs",
+    "problem": "Show |x| is not differentiable at 0.",
+    "setup": "Compare one-sided difference quotients.",
     "steps": [
-      "MVT gives sin b - sin a = cos(c)(b-a) for c between a and b. Since |cos c|<=1, the estimate follows."
+      "For h>0 the quotient is 1.",
+      "For h<0 the quotient is -1.",
+      "The two one-sided limits differ."
     ],
-    "answer": "MVT gives sin b - sin a = cos(c)(b-a) for c between a and b. Since |cos c|<=1, the estimate follows.",
-    "check": "Definition and hypotheses verified."
+    "answer": "The derivative at 0 does not exist.",
+    "check": "Continuity does not imply differentiability."
   },
   {
-    "id": "ex:05-differentiation-diagnostic",
-    "problem": "Diagnose a common failure mode.",
-    "setup": "Remove or misuse one hypothesis.",
+    "id": "ex:05-differentiation-lipschitz",
+    "problem": "Prove |sin x-sin y|<=|x-y|.",
+    "setup": "Use MVT and |cos c|<=1.",
     "steps": [
-      "|x| is continuous at 0 but not differentiable there: right quotient is 1 and left quotient is -1."
+      "If x=y the result is trivial.",
+      "For x!=y, MVT gives sin x-sin y=cos(c)(x-y).",
+      "Taking absolute values gives the bound."
     ],
-    "answer": "|x| is continuous at 0 but not differentiable there: right quotient is 1 and left quotient is -1.",
-    "check": "The failed hypothesis is identified."
+    "answer": "sin is 1-Lipschitz on R.",
+    "check": "The hypotheses of MVT are satisfied on the interval between x and y."
   }
 ]

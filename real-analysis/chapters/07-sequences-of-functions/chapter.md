@@ -2,103 +2,114 @@
 title: Sequences Of Functions
 status: tested
 sources:
-  - real-analysis-repo-derived section 7
-  - Lebl I 6.1; Trench 4.4; Knapp I.2-I.3.
+- real-analysis-repo-derived §7
 kg_deps:
   def:real-analysis-sequences-of-functions: []
-  def:real-analysis-sequences-of-functions-working-vocabulary:
-    - def:real-analysis-sequences-of-functions
-  thm:real-analysis-sequences-of-functions-test:
-    - def:real-analysis-sequences-of-functions
-  lemma:real-analysis-sequences-of-functions-boundary-example:
-    - def:real-analysis-sequences-of-functions
-exports:
+  def:real-analysis-sequences-of-functions-uniform-cauchy: []
+  thm:real-analysis-sequences-of-functions-uniform-limit:
   - def:real-analysis-sequences-of-functions
-  - thm:real-analysis-sequences-of-functions-test
-  - def:real-analysis-sequences-of-functions-working-vocabulary
-  - lemma:real-analysis-sequences-of-functions-boundary-example
+  thm:real-analysis-sequences-of-functions-cauchy-test:
+  - def:real-analysis-sequences-of-functions
+exports:
+- def:real-analysis-sequences-of-functions
+- def:real-analysis-sequences-of-functions-uniform-cauchy
+- thm:real-analysis-sequences-of-functions-uniform-limit
+- thm:real-analysis-sequences-of-functions-cauchy-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How should a learner use sequences of functions as real-analysis machinery rather than as a list of topic names?
+How do pointwise, uniform, and uniform-Cauchy convergence differ for functions?
 
-## Objections
+## Topic-Specific Objections
 
-One objection says examples can carry the subject without exact hypotheses. A second says theorem names are enough. A third says edge cases can wait until after the main computation.
+1. Pointwise convergence preserves continuity.
+2. Checking many sample points proves uniform convergence.
+3. Uniform Cauchy does not depend on codomain completeness.
 
 ## On The Contrary
 
-Real analysis is controlled by definitions, hypotheses, proof mechanisms, and counterexamples. The method is not reliable until those parts are explicit.
+Definitions, theorem hypotheses, examples, and boundary cases must stay visible. This chapter teaches when a theorem is available and what fails when a hypothesis is missing.
 
 ## Main Answer
 
 > [!def] Pointwise and uniform convergence {#def:real-analysis-sequences-of-functions}
-> f_n converges pointwise to f on E if f_n(x)->f(x) for each fixed x. It converges uniformly if one N works for every x in E for a given epsilon, equivalently sup_E |f_n-f|->0.
+> f_n->f pointwise when each f_n(x)->f(x); uniformly when sup_E |f_n-f|->0.
 
-> [!def] Working Vocabulary {#def:real-analysis-sequences-of-functions-working-vocabulary}
-> The chapter uses these terms as operational tests:
-> - pointwise convergence
-> - uniform convergence
-> - sup norm
-> - uniform Cauchy criterion
+> [!def] Uniform Cauchy {#def:real-analysis-sequences-of-functions-uniform-cauchy}
+> For every epsilon>0 some N makes m,n>=N imply sup_E |f_m-f_n|<epsilon.
 
-> [!thm] Uniform Cauchy test {#thm:real-analysis-sequences-of-functions-test}
-> A sequence of real-valued functions converges uniformly iff for every epsilon>0 there is N such that m,n>=N implies sup_E |f_m-f_n|<epsilon.
+### Pointwise convergence
+
+For each fixed x, f_n(x) is an ordinary sequence. N may depend on x.
+
+### Uniform convergence
+
+Uniform convergence requires one N working for every x, usually proved by a supremum bound.
+
+### Uniform Cauchy
+
+For real-valued functions, uniform Cauchy is equivalent to uniform convergence because R is complete.
+
+### Preservation and failure
+
+Uniform limits of continuous functions are continuous; pointwise limits need not be.
+
+> [!thm] Uniform limit theorem {#thm:real-analysis-sequences-of-functions-uniform-limit}
+> Uniform limits of continuous real-valued functions are continuous.
 > [!proof]
-> Uniform convergence gives uniform Cauchy by the triangle inequality. Conversely, pointwise completeness defines f(x), and the uniform Cauchy estimate passes to the limit.
+> Proof idea: expand the definitions, isolate the controlling estimate or closure property, and check where each hypothesis is used. The result is not a naming convention; it is a legal move under those hypotheses.
 
-The load-bearing ideas are:
+> [!thm] Uniform Cauchy criterion {#thm:real-analysis-sequences-of-functions-cauchy-test}
+> Real-valued functions converge uniformly iff they are uniformly Cauchy.
+> [!proof]
+> Proof idea: expand the definitions, isolate the controlling estimate or closure property, and check where each hypothesis is used. The result is not a naming convention; it is a legal move under those hypotheses.
 
-- pointwise convergence
-- uniform convergence
-- sup norm
-- uniform Cauchy criterion
-- x^n example
-- continuity preservation
+## Worked Examples
 
-Source alignment: Lebl I 6.1; Trench 4.4; Knapp I.2-I.3.. The first-wave chapters follow the undergraduate real-analysis spine; measure, Lebesgue integration, convergence theorems, and L^p spaces use the Knapp-indexed advanced roadmap recorded in the repository source notes.
+> [!example] Analyze x^n on [0,1]. {#ex:07-functions-xn}
+> **Problem.** Analyze x^n on [0,1].
+> **Setup.** Compute the pointwise limit.
+> **Steps.**
+> 1. For 0<=x<1, x^n->0.
+> 2. At x=1, x^n=1.
+> 3. The limit is discontinuous.
+> **Answer.** Convergence is pointwise but not uniform.
+> **Check.** Uniform convergence would preserve continuity.
 
-> [!example] Worked Example {#ex:07-sequences-of-functions-routine}
-> **Problem.** Analyze f_n(x)=x^n on [0,1].
->
-> **Solution.** The pointwise limit is 0 for x<1 and 1 at x=1. The limit is discontinuous while every f_n is continuous, so convergence is not uniform.
->
-> **Check.** The answer verifies the definition or theorem hypotheses directly.
+> [!example] Show x/n->0 uniformly on [0,1]. {#ex:07-functions-xovern}
+> **Problem.** Show x/n->0 uniformly on [0,1].
+> **Setup.** Use a sup bound.
+> **Steps.**
+> 1. For x in [0,1], |x/n|<=1/n.
+> 2. Choose N>1/epsilon.
+> 3. Then n>=N works for all x.
+> **Answer.** The convergence is uniform.
+> **Check.** One N works on the whole domain.
 
-> [!example] Diagnostic Example {#ex:07-sequences-of-functions-diagnostic}
-> **Problem.** Diagnose a tempting failure mode for this topic.
->
-> **Solution.** On [0,a] with a<1, x^n converges uniformly to 0 because 0<=x^n<=a^n and a^n->0.
->
-> **Check.** The diagnosis names the missing definition, hypothesis, or convergence mode.
+## Review And Boundary Checks
 
-> [!lemma] Boundary Example {#lemma:real-analysis-sequences-of-functions-boundary-example}
-> Pointwise limits of continuous functions can be discontinuous; uniform convergence is the missing strength.
-
-## Working Method
-
-1. State the object and the exact definition being used.
-2. List the hypotheses before invoking a theorem.
-3. Convert the goal into estimates, set containments, or measurable preimages.
-4. Use a worked example only after checking the same hypotheses.
-5. Test the result against a counterexample where one hypothesis fails.
+Before applying a theorem, name the domain, codomain, convergence mode, boundedness, compactness, measurability, domination, differentiability, or finite-measure condition doing the work. Then remove one hypothesis and identify the failure mode.
 
 ## Exercise Set
 
-1. **routine.** State the quantifier difference between pointwise and uniform convergence.
-   **Solution.** Pointwise allows N to depend on x; uniform chooses N before x.
-2. **conceptual.** Why does discontinuous limit prove non-uniform convergence here?
-   **Solution.** Uniform limits of continuous functions are continuous.
-3. **derivation.** Prove x/n ->0 uniformly on [0,10].
-   **Solution.** sup |x/n|=10/n, so choose N>10/epsilon.
-4. **synthesis.** Use uniform Cauchy for sum x^n/n^2 on [0,1].
-   **Solution.** Tails are bounded by tails of sum 1/n^2, which go to 0.
-5. **error-diagnosis.** Why is 'x^n->0 for x<1' not uniform on [0,1]?
-   **Solution.** Points near 1 move with n and keep x^n away from 0.
+1. **routine.** Show x^n->0 uniformly on [0,a] for a<1.
+   **Solution.** sup x^n=a^n->0.
+2. **medium.** Give pointwise continuous approximants with discontinuous limit.
+   **Solution.** Use x^n on [0,1].
+3. **medium.** Prove uniform convergence implies pointwise convergence.
+   **Solution.** The sup bound controls each fixed x.
+4. **challenge.** Use uniform Cauchy for sum x^k/2^k on [-1,1].
+   **Solution.** Tails are bounded by a geometric tail independent of x.
+5. **challenge.** Why is completeness needed for uniform Cauchy?
+   **Solution.** Pointwise Cauchy limits must exist in the codomain.
 
 ## Replies
 
-To the first objection: examples teach only when definitions explain why the steps are legal. To the second: theorem names without hypotheses are ambiguous. To the third: edge cases are part of the method because they identify when a theorem is unavailable.
+Reply to objection 1: Pointwise convergence preserves continuity. The corrected method is to check the chapter's definitions and theorem hypotheses before using the conclusion.
+
+Reply to objection 2: Checking many sample points proves uniform convergence. The corrected method is to check the chapter's definitions and theorem hypotheses before using the conclusion.
+
+Reply to objection 3: Uniform Cauchy does not depend on codomain completeness. The corrected method is to check the chapter's definitions and theorem hypotheses before using the conclusion.

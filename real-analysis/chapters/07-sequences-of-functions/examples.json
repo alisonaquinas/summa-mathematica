@@ -1,22 +1,26 @@
 [
   {
-    "id": "ex:07-sequences-of-functions-routine",
-    "problem": "Analyze f_n(x)=x^n on [0,1].",
-    "setup": "Use Pointwise and uniform convergence.",
+    "id": "ex:07-functions-xn",
+    "problem": "Analyze x^n on [0,1].",
+    "setup": "Compute the pointwise limit.",
     "steps": [
-      "The pointwise limit is 0 for x<1 and 1 at x=1. The limit is discontinuous while every f_n is continuous, so convergence is not uniform."
+      "For 0<=x<1, x^n->0.",
+      "At x=1, x^n=1.",
+      "The limit is discontinuous."
     ],
-    "answer": "The pointwise limit is 0 for x<1 and 1 at x=1. The limit is discontinuous while every f_n is continuous, so convergence is not uniform.",
-    "check": "Definition and hypotheses verified."
+    "answer": "Convergence is pointwise but not uniform.",
+    "check": "Uniform convergence would preserve continuity."
   },
   {
-    "id": "ex:07-sequences-of-functions-diagnostic",
-    "problem": "Diagnose a common failure mode.",
-    "setup": "Remove or misuse one hypothesis.",
+    "id": "ex:07-functions-xovern",
+    "problem": "Show x/n->0 uniformly on [0,1].",
+    "setup": "Use a sup bound.",
     "steps": [
-      "On [0,a] with a<1, x^n converges uniformly to 0 because 0<=x^n<=a^n and a^n->0."
+      "For x in [0,1], |x/n|<=1/n.",
+      "Choose N>1/epsilon.",
+      "Then n>=N works for all x."
     ],
-    "answer": "On [0,a] with a<1, x^n converges uniformly to 0 because 0<=x^n<=a^n and a^n->0.",
-    "check": "The failed hypothesis is identified."
+    "answer": "The convergence is uniform.",
+    "check": "One N works on the whole domain."
   }
 ]

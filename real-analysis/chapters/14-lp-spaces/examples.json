@@ -1,22 +1,26 @@
 [
   {
-    "id": "ex:14-lp-spaces-routine",
-    "problem": "Compute ||1_[0,2]||_p.",
-    "setup": "Use Lp norm and a.e. equivalence.",
+    "id": "ex:14-lp-null",
+    "problem": "Show 1_Q is the zero element of Lp on [0,1].",
+    "setup": "Use that Q is null.",
     "steps": [
-      "Since |1_[0,2]|^p=1_[0,2], the integral is 2, so the norm is 2^(1/p)."
+      "int |1_Q|^p=0 for finite p.",
+      "1_Q=0 almost everywhere.",
+      "Thus its equivalence class is zero."
     ],
-    "answer": "Since |1_[0,2]|^p=1_[0,2], the integral is 2, so the norm is 2^(1/p).",
-    "check": "Definition and hypotheses verified."
+    "answer": "A nonzero pointwise function can be zero in Lp.",
+    "check": "Lp equality is a.e. equality."
   },
   {
-    "id": "ex:14-lp-spaces-diagnostic",
-    "problem": "Diagnose a common failure mode.",
-    "setup": "Remove or misuse one hypothesis.",
+    "id": "ex:14-lp-inclusion",
+    "problem": "On [0,1], show L^q subset L^p for q>p.",
+    "setup": "Use Holder and finite measure.",
     "steps": [
-      "Changing a function at one point does not change its L^p class because a point has measure zero."
+      "Write |f|^p times 1.",
+      "Apply Holder with exponent q/p.",
+      "The measure factor is finite."
     ],
-    "answer": "Changing a function at one point does not change its L^p class because a point has measure zero.",
-    "check": "The failed hypothesis is identified."
+    "answer": "Finite measure gives the inclusion.",
+    "check": "This can fail on infinite measure spaces."
   }
 ]

@@ -1,13 +1,17 @@
-# Source Map: Real Numbers
+# Real Numbers Source Map
 
-- Primary repo source: `sources/summa-real-analysis/text/real-analysis-repo-derived.txt`, section 1.
-- Supporting docs: `docs/real-analysis-source-notes.md`, `docs/real-analysis-skills.md`, `docs/real-analysis-cross-index.md`, and `docs/real-analysis-glossary.md`.
-- Textbook alignment: Lebl I 1.1-1.4; Trench 1.1; Knapp I review.
-- Definition anchor: `def:real-analysis-real-numbers`.
-- Theorem anchor: `thm:real-analysis-real-numbers-test`.
-- Example anchors: `ex:01-real-numbers-routine` and `ex:01-real-numbers-diagnostic`.
-- Exercise anchors: `exr:01-real-numbers-routine`, `exr:01-real-numbers-conceptual`, `exr:01-real-numbers-derivation`, `exr:01-real-numbers-synthesis`, and `exr:01-real-numbers-error-diagnosis`.
+## Clean-Room Source Use
 
-## Rights And Use
+- `real-analysis-repo-derived §1` is the load-bearing repository-owned source note for this chapter.
+- Lebl, Trench, and Knapp are boundary references only; no restricted source prose is copied.
 
-The prose is clean-room synthesis. Source texts are used for scope, sequencing, theorem selection, and boundary checks, not copied exposition.
+## Covered Anchors
+
+- `def:real-analysis-real-numbers`: Complete ordered field
+- `def:real-analysis-real-numbers-supremum-test`: Supremum test
+- `thm:real-analysis-real-numbers-archimedean-density`: Archimedean and density package
+- `thm:real-analysis-real-numbers-nested-intervals`: Nested interval principle
+
+## Source Exception
+
+No normalized external PDF text cache is asserted. Local or manifest-listed PDFs are not treated as extracted source prose in this remediation.

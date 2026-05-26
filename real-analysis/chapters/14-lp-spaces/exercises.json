@@ -2,70 +2,70 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:14-lp-spaces-routine",
+      "anchor": "exr:14-lp-spaces-1",
       "difficulty": "routine",
-      "prompt": "State Holder inequality.",
-      "originality_signature": "14-lp-spaces-routine-teaching-rewrite",
-      "solution_anchor": "sol:14-lp-spaces-routine"
+      "prompt": "Prove ||cf||_p=|c|||f||_p.",
+      "originality_signature": "14-lp-spaces-1-specific-remediation-2026-05-26",
+      "solution_anchor": "sol:14-lp-spaces-1"
     },
     {
-      "type": "conceptual",
-      "anchor": "exr:14-lp-spaces-conceptual",
+      "type": "medium",
+      "anchor": "exr:14-lp-spaces-2",
       "difficulty": "medium",
-      "prompt": "Why use equivalence classes?",
-      "originality_signature": "14-lp-spaces-conceptual-teaching-rewrite",
-      "solution_anchor": "sol:14-lp-spaces-conceptual"
+      "prompt": "Show norm zero implies f=0 a.e.",
+      "originality_signature": "14-lp-spaces-2-specific-remediation-2026-05-26",
+      "solution_anchor": "sol:14-lp-spaces-2"
     },
     {
-      "type": "derivation",
-      "anchor": "exr:14-lp-spaces-derivation",
+      "type": "medium",
+      "anchor": "exr:14-lp-spaces-3",
       "difficulty": "medium",
-      "prompt": "Compute ||c 1_E||_p.",
-      "originality_signature": "14-lp-spaces-derivation-teaching-rewrite",
-      "solution_anchor": "sol:14-lp-spaces-derivation"
+      "prompt": "Use Holder to prove fg is integrable.",
+      "originality_signature": "14-lp-spaces-3-specific-remediation-2026-05-26",
+      "solution_anchor": "sol:14-lp-spaces-3"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:14-lp-spaces-synthesis",
-      "difficulty": "medium",
-      "prompt": "Use Holder for f,g in L^2.",
-      "originality_signature": "14-lp-spaces-synthesis-teaching-rewrite",
-      "solution_anchor": "sol:14-lp-spaces-synthesis"
-    },
-    {
-      "type": "error-diagnosis",
-      "anchor": "exr:14-lp-spaces-error-diagnosis",
+      "type": "challenge",
+      "anchor": "exr:14-lp-spaces-4",
       "difficulty": "challenge",
-      "prompt": "Why does f=0 a.e. not mean f is pointwise zero?",
-      "originality_signature": "14-lp-spaces-error-diagnosis-teaching-rewrite",
-      "solution_anchor": "sol:14-lp-spaces-error-diagnosis"
+      "prompt": "Give an infinite-measure warning for Lq subset Lp.",
+      "originality_signature": "14-lp-spaces-4-specific-remediation-2026-05-26",
+      "solution_anchor": "sol:14-lp-spaces-4"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:14-lp-spaces-5",
+      "difficulty": "challenge",
+      "prompt": "Explain why completeness is about equivalence classes.",
+      "originality_signature": "14-lp-spaces-5-specific-remediation-2026-05-26",
+      "solution_anchor": "sol:14-lp-spaces-5"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:14-lp-spaces-routine",
-      "exercise_anchor": "exr:14-lp-spaces-routine",
-      "solution": "If 1/p+1/q=1, then ||fg||_1<=||f||_p||g||_q."
+      "anchor": "sol:14-lp-spaces-1",
+      "exercise_anchor": "exr:14-lp-spaces-1",
+      "solution": "Pull |c|^p out of the integral."
     },
     {
-      "anchor": "sol:14-lp-spaces-conceptual",
-      "exercise_anchor": "exr:14-lp-spaces-conceptual",
-      "solution": "The norm cannot detect changes on null sets; otherwise norm zero would not mean zero element."
+      "anchor": "sol:14-lp-spaces-2",
+      "exercise_anchor": "exr:14-lp-spaces-2",
+      "solution": "Use sets {|f|>1/n}."
     },
     {
-      "anchor": "sol:14-lp-spaces-derivation",
-      "exercise_anchor": "exr:14-lp-spaces-derivation",
-      "solution": "The norm is |c| mu(E)^(1/p) for finite-measure E."
+      "anchor": "sol:14-lp-spaces-3",
+      "exercise_anchor": "exr:14-lp-spaces-3",
+      "solution": "Holder bounds int |fg| by finite norms."
     },
     {
-      "anchor": "sol:14-lp-spaces-synthesis",
-      "exercise_anchor": "exr:14-lp-spaces-synthesis",
-      "solution": "With p=q=2, ||fg||_1<=||f||_2||g||_2."
+      "anchor": "sol:14-lp-spaces-4",
+      "exercise_anchor": "exr:14-lp-spaces-4",
+      "solution": "Finite-measure inclusions can fail on R."
     },
     {
-      "anchor": "sol:14-lp-spaces-error-diagnosis",
-      "exercise_anchor": "exr:14-lp-spaces-error-diagnosis",
-      "solution": "It may be nonzero on a null set, but that is the zero L^p element."
+      "anchor": "sol:14-lp-spaces-5",
+      "exercise_anchor": "exr:14-lp-spaces-5",
+      "solution": "The norm limit is an Lp class, not a chosen pointwise representative everywhere."
     }
   ]
 }

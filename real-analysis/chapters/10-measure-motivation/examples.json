@@ -1,22 +1,26 @@
 [
   {
-    "id": "ex:10-measure-motivation-routine",
-    "problem": "Contrast Riemann and measure views of 1_Q on [0,1].",
-    "setup": "Use Null sets, sigma-algebras, countable additivity.",
+    "id": "ex:10-measure-q-null",
+    "problem": "Show Q cap [0,1] has outer length zero.",
+    "setup": "Enumerate rationals and cover them.",
     "steps": [
-      "Riemann: every interval contains rationals and irrationals, so lower sums are 0 and upper sums are 1. Measure: rationals are countable and null, so the expected Lebesgue integral is 0."
+      "List rationals as q_n.",
+      "Cover q_n by interval length epsilon/2^n.",
+      "Total length is at most epsilon."
     ],
-    "answer": "Riemann: every interval contains rationals and irrationals, so lower sums are 0 and upper sums are 1. Measure: rationals are countable and null, so the expected Lebesgue integral is 0.",
-    "check": "Definition and hypotheses verified."
+    "answer": "The rationals are null.",
+    "check": "Density does not imply positive measure."
   },
   {
-    "id": "ex:10-measure-motivation-diagnostic",
-    "problem": "Diagnose a common failure mode.",
-    "setup": "Remove or misuse one hypothesis.",
+    "id": "ex:10-measure-not-sigma",
+    "problem": "Show finite subsets of N are not a sigma-algebra.",
+    "setup": "Check countable unions.",
     "steps": [
-      "Finite additivity is too weak for limits because analysis repeatedly forms countable unions and intersections."
+      "Each singleton is finite.",
+      "The countable union of all singletons is N.",
+      "N is not finite under this collection."
     ],
-    "answer": "Finite additivity is too weak for limits because analysis repeatedly forms countable unions and intersections.",
-    "check": "The failed hypothesis is identified."
+    "answer": "Finite subsets are not closed under countable unions.",
+    "check": "Finite closure is not enough."
   }
 ]

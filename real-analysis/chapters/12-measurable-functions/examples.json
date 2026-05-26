@@ -1,22 +1,26 @@
 [
   {
-    "id": "ex:12-measurable-functions-routine",
+    "id": "ex:12-measurable-indicator",
     "problem": "Show 1_E is measurable iff E is measurable.",
-    "setup": "Use Measurable and simple functions.",
+    "setup": "Compute ray preimages.",
     "steps": [
-      "{x:1_E(x)>1/2}=E, so measurability of the indicator implies measurability of E. Conversely, if E is measurable then every Borel preimage is one of empty, X, E, or X\\E."
+      "If E is measurable, ray preimages are E, X, or empty.",
+      "If 1_E is measurable, E={1_E>1/2}.",
+      "Thus the conditions are equivalent."
     ],
-    "answer": "{x:1_E(x)>1/2}=E, so measurability of the indicator implies measurability of E. Conversely, if E is measurable then every Borel preimage is one of empty, X, E, or X\\E.",
-    "check": "Definition and hypotheses verified."
+    "answer": "Indicators translate set measurability into function measurability.",
+    "check": "This is the set-function bridge."
   },
   {
-    "id": "ex:12-measurable-functions-diagnostic",
-    "problem": "Diagnose a common failure mode.",
-    "setup": "Remove or misuse one hypothesis.",
+    "id": "ex:12-measurable-limit",
+    "problem": "Show pointwise limits of measurable functions are measurable.",
+    "setup": "Use limsup and countable operations.",
     "steps": [
-      "A simple function such as 2*1_A+5*1_B is measurable when A and B are measurable."
+      "sup_{n>=N} f_n is measurable.",
+      "inf_N sup_{n>=N} f_n is measurable.",
+      "For a convergent sequence this equals the limit."
     ],
-    "answer": "A simple function such as 2*1_A+5*1_B is measurable when A and B are measurable.",
-    "check": "The failed hypothesis is identified."
+    "answer": "The pointwise limit is measurable.",
+    "check": "Countable closure is essential."
   }
 ]

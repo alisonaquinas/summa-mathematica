@@ -1,13 +1,17 @@
-# Source Map: Uniform Convergence
+# Uniform Convergence Source Map
 
-- Primary repo source: `sources/summa-real-analysis/text/real-analysis-repo-derived.txt`, section 8.
-- Supporting docs: `docs/real-analysis-source-notes.md`, `docs/real-analysis-skills.md`, `docs/real-analysis-cross-index.md`, and `docs/real-analysis-glossary.md`.
-- Textbook alignment: Lebl I 6.2; Trench 4.4; Knapp I uniform convergence.
-- Definition anchor: `def:real-analysis-uniform-convergence`.
-- Theorem anchor: `thm:real-analysis-uniform-convergence-test`.
-- Example anchors: `ex:08-uniform-convergence-routine` and `ex:08-uniform-convergence-diagnostic`.
-- Exercise anchors: `exr:08-uniform-convergence-routine`, `exr:08-uniform-convergence-conceptual`, `exr:08-uniform-convergence-derivation`, `exr:08-uniform-convergence-synthesis`, and `exr:08-uniform-convergence-error-diagnosis`.
+## Clean-Room Source Use
 
-## Rights And Use
+- `real-analysis-repo-derived §8` is the load-bearing repository-owned source note.
+- Lebl, Trench, and Knapp are boundary references only; no restricted source prose is copied.
 
-The prose is clean-room synthesis. Source texts are used for scope, sequencing, theorem selection, and boundary checks, not copied exposition.
+## Covered Anchors
+
+- `def:real-analysis-uniform-convergence`: Uniform convergence toolkit
+- `def:real-analysis-uniform-convergence-series`: Uniform convergence of series
+- `thm:real-analysis-uniform-convergence-mtest`: Weierstrass M-test
+- `thm:real-analysis-uniform-convergence-interchange`: Interchange theorems
+
+## Source Exception
+
+No normalized external PDF text cache is asserted for this chapter.

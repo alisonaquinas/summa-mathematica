@@ -1,18 +1,17 @@
 # Power Series Outline
 
-## Teaching Goal
+Source token: `real-analysis-repo-derived §9`
 
-Teach power series with exact definitions, theorem hypotheses, proof sketches, counterexamples, worked examples, and solved exercises.
+## Teaching Arc
 
-## Sequence
+- **Radius.** A power series converges absolutely inside its radius and diverges outside; endpoints are separate numerical series.
+- **Compact-inside uniformity.** On every closed subinterval strictly inside the radius, geometric domination gives uniform convergence.
+- **Termwise operations.** Inside the radius, differentiation and integration term by term are valid and keep the same radius.
+- **Endpoint nuance.** Abel-type endpoint statements require hypotheses and do not license blanket uniform endpoint claims.
 
-1. Definition: Power series and radius of convergence.
-2. Main theorem: Power series operation test.
-3. Worked example: Find the interval of convergence of sum x^n/n.
-4. Diagnostic example: Differentiating sum x^n/n is justified only for |x|<1 and gives sum x^(n-1)=1/(1-x).
-5. Boundary example: Endpoint convergence need not survive differentiation.
-6. Exercises: routine, conceptual, derivation, synthesis, and error diagnosis.
+## Required Outcomes
 
-## Source Alignment
-
-Trench 4.5; Knapp I.7; Lebl II 11.3.
+- Define `real-analysis-power-series`: Power series and radius.
+- Define `real-analysis-power-series-endpoints`: Endpoint analysis.
+- Apply `real-analysis-power-series-radius`: Root-test radius.
+- Apply `real-analysis-power-series-termwise`: Termwise operations.

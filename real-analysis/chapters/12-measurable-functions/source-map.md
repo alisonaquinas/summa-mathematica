@@ -1,13 +1,17 @@
-# Source Map: Measurable Functions
+# Measurable Functions Source Map
 
-- Primary repo source: `sources/summa-real-analysis/text/real-analysis-repo-derived.txt`, section 12.
-- Supporting docs: `docs/real-analysis-source-notes.md`, `docs/real-analysis-skills.md`, `docs/real-analysis-cross-index.md`, and `docs/real-analysis-glossary.md`.
-- Textbook alignment: Knapp V.2 indexed measure roadmap.
-- Definition anchor: `def:real-analysis-measurable-functions`.
-- Theorem anchor: `thm:real-analysis-measurable-functions-test`.
-- Example anchors: `ex:12-measurable-functions-routine` and `ex:12-measurable-functions-diagnostic`.
-- Exercise anchors: `exr:12-measurable-functions-routine`, `exr:12-measurable-functions-conceptual`, `exr:12-measurable-functions-derivation`, `exr:12-measurable-functions-synthesis`, and `exr:12-measurable-functions-error-diagnosis`.
+## Clean-Room Source Use
 
-## Rights And Use
+- `real-analysis-repo-derived §12` is the load-bearing repository-owned source note.
+- Lebl, Trench, and Knapp are boundary references only; no restricted source prose is copied.
 
-The prose is clean-room synthesis. Source texts are used for scope, sequencing, theorem selection, and boundary checks, not copied exposition.
+## Covered Anchors
+
+- `def:real-analysis-measurable-functions`: Measurable function
+- `def:real-analysis-measurable-functions-simple`: Simple function
+- `thm:real-analysis-measurable-functions-closure`: Closure under limits and algebra
+- `thm:real-analysis-measurable-functions-approximation`: Simple approximation theorem
+
+## Source Exception
+
+No normalized external PDF text cache is asserted for this chapter.

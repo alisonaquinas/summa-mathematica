@@ -6,21 +6,19 @@
       "deps": []
     },
     {
-      "id": "def:real-analysis-metric-spaces-working-vocabulary",
-      "deps": [
-        "def:real-analysis-metric-spaces"
-      ]
+      "id": "def:real-analysis-metric-spaces-topology",
+      "deps": []
     }
   ],
   "theorems": [
     {
-      "id": "thm:real-analysis-metric-spaces-test",
+      "id": "thm:real-analysis-metric-spaces-compactness",
       "deps": [
         "def:real-analysis-metric-spaces"
       ]
     },
     {
-      "id": "lemma:real-analysis-metric-spaces-boundary-example",
+      "id": "thm:real-analysis-metric-spaces-banach",
       "deps": [
         "def:real-analysis-metric-spaces"
       ]
@@ -28,8 +26,8 @@
   ],
   "exports": [
     "def:real-analysis-metric-spaces",
-    "thm:real-analysis-metric-spaces-test",
-    "def:real-analysis-metric-spaces-working-vocabulary",
-    "lemma:real-analysis-metric-spaces-boundary-example"
+    "def:real-analysis-metric-spaces-topology",
+    "thm:real-analysis-metric-spaces-compactness",
+    "thm:real-analysis-metric-spaces-banach"
   ]
 }

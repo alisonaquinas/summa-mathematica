@@ -1,18 +1,17 @@
 # Differentiation Outline
 
-## Teaching Goal
+Source token: `real-analysis-repo-derived §5`
 
-Teach differentiation with exact definitions, theorem hypotheses, proof sketches, counterexamples, worked examples, and solved exercises.
+## Teaching Arc
 
-## Sequence
+- **Derivative as approximation.** The derivative at a is the coefficient of the linear approximation whose error is small compared with |x-a|. Difference quotients prove this; memorized rules only shorten later computations.
+- **Rolle and MVT chain.** Rolle's theorem uses continuity on [a,b], differentiability on (a,b), and equal endpoint values. The mean value theorem reduces to Rolle by subtracting the secant line.
+- **Consequences.** Derivative sign controls monotonicity. A derivative bound controls Lipschitz estimates. If f'=0 on an interval, MVT proves f is constant there.
+- **Taylor boundary.** Taylor's theorem is a polynomial plus a remainder. The theorem teaches approximation only when the remainder is bounded or tends to zero.
 
-1. Definition: Derivative as first-order approximation.
-2. Main theorem: Mean value test.
-3. Worked example: Use MVT to prove |sin b - sin a|<=|b-a|.
-4. Diagnostic example: |x| is continuous at 0 but not differentiable there: right quotient is 1 and left quotient is -1.
-5. Boundary example: Continuity does not imply differentiability; corners are the basic counterexample.
-6. Exercises: routine, conceptual, derivation, synthesis, and error diagnosis.
+## Required Outcomes
 
-## Source Alignment
-
-Lebl I 4; Trench 2.3 and 2.5; Knapp I Taylor review.
+- Define `real-analysis-differentiation`: Derivative.
+- Define `real-analysis-differentiation-taylor`: Taylor remainder.
+- Apply `real-analysis-differentiation-mvt`: Mean value theorem.
+- Apply `real-analysis-differentiation-consequences`: MVT consequences.

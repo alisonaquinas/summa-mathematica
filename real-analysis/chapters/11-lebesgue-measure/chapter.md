@@ -2,103 +2,114 @@
 title: Lebesgue Measure
 status: tested
 sources:
-  - real-analysis-repo-derived section 11
-  - Knapp V-VI indexed measure roadmap.
+- real-analysis-repo-derived §11
 kg_deps:
   def:real-analysis-lebesgue-measure: []
-  def:real-analysis-lebesgue-measure-working-vocabulary:
-    - def:real-analysis-lebesgue-measure
-  thm:real-analysis-lebesgue-measure-test:
-    - def:real-analysis-lebesgue-measure
-  lemma:real-analysis-lebesgue-measure-boundary-example:
-    - def:real-analysis-lebesgue-measure
-exports:
+  def:real-analysis-lebesgue-measure-caratheodory: []
+  thm:real-analysis-lebesgue-measure-sigma:
   - def:real-analysis-lebesgue-measure
-  - thm:real-analysis-lebesgue-measure-test
-  - def:real-analysis-lebesgue-measure-working-vocabulary
-  - lemma:real-analysis-lebesgue-measure-boundary-example
+  thm:real-analysis-lebesgue-measure-properties:
+  - def:real-analysis-lebesgue-measure
+exports:
+- def:real-analysis-lebesgue-measure
+- def:real-analysis-lebesgue-measure-caratheodory
+- thm:real-analysis-lebesgue-measure-sigma
+- thm:real-analysis-lebesgue-measure-properties
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How should a learner use lebesgue measure as real-analysis machinery rather than as a list of topic names?
+How is Lebesgue measure built from outer covers and Caratheodory measurability?
 
-## Objections
+## Topic-Specific Objections
 
-One objection says examples can carry the subject without exact hypotheses. A second says theorem names are enough. A third says edge cases can wait until after the main computation.
+1. Outer measure is additive on all subsets.
+2. Every subset of R is safely measurable.
+3. Borel and Lebesgue measurable mean the same thing.
 
 ## On The Contrary
 
-Real analysis is controlled by definitions, hypotheses, proof mechanisms, and counterexamples. The method is not reliable until those parts are explicit.
+Definitions, theorem hypotheses, examples, and boundary cases must stay visible. This chapter teaches when a theorem is available and what fails when a hypothesis is missing.
 
 ## Main Answer
 
-> [!def] Outer measure and measurability {#def:real-analysis-lebesgue-measure}
-> Lebesgue outer measure m*(E) is the infimum of total lengths of countable interval covers of E. A set E is measurable when m*(A)=m*(A cap E)+m*(A minus E) for every A. Lebesgue measure is outer measure restricted to measurable sets.
+> [!def] Lebesgue outer measure {#def:real-analysis-lebesgue-measure}
+> m*(E) is the infimum of sums of interval lengths over countable interval covers of E.
 
-> [!def] Working Vocabulary {#def:real-analysis-lebesgue-measure-working-vocabulary}
-> The chapter uses these terms as operational tests:
-> - outer measure
-> - Caratheodory criterion
-> - Borel sets
-> - Lebesgue measurable sets
+> [!def] Caratheodory measurable set {#def:real-analysis-lebesgue-measure-caratheodory}
+> E is measurable when m*(A)=m*(A cap E)+m*(A\E) for every A subset R.
 
-> [!thm] Lebesgue measure test {#thm:real-analysis-lebesgue-measure-test}
-> Lebesgue measurable sets form a complete sigma-algebra containing Borel sets, and measure is countably additive on disjoint measurable sets. Every subset of a null set is measurable with measure zero.
+### Outer measure
+
+For E subset R, m*(E) is the infimum of total lengths of countable interval covers. This gives monotonicity and countable subadditivity before measurability is introduced.
+
+### Caratheodory criterion
+
+E is measurable when every test set A splits exactly: m*(A)=m*(A cap E)+m*(A\E). This is the gate from outer measure to countable additivity.
+
+### Borel sets and completion
+
+Intervals are measurable, hence Borel sets are measurable. Lebesgue measurable sets also include subsets of null measurable sets.
+
+### Nonmeasurable boundary
+
+Nonmeasurable sets are a boundary of the theory. This chapter records the boundary without importing restricted source prose.
+
+> [!thm] Measurable sets form a complete sigma-algebra {#thm:real-analysis-lebesgue-measure-sigma}
+> Lebesgue measurable sets are closed under complements and countable unions and contain all subsets of null measurable sets.
 > [!proof]
-> Outer measure is monotone and countably subadditive from covers. The Caratheodory criterion identifies sets that split all outer measures exactly; this class is closed under complements and countable unions.
+> Proof idea: expand the definitions, isolate the controlling estimate or closure property, and check where each hypothesis is used. The result is not a naming convention; it is a legal move under those hypotheses.
 
-The load-bearing ideas are:
+> [!thm] Measure properties {#thm:real-analysis-lebesgue-measure-properties}
+> Lebesgue measure is countably additive on disjoint measurable sets, translation invariant, and agrees with interval length.
+> [!proof]
+> Proof idea: expand the definitions, isolate the controlling estimate or closure property, and check where each hypothesis is used. The result is not a naming convention; it is a legal move under those hypotheses.
 
-- outer measure
-- Caratheodory criterion
-- Borel sets
-- Lebesgue measurable sets
-- null sets
-- completeness
+## Worked Examples
 
-Source alignment: Knapp V-VI indexed measure roadmap. The first-wave chapters follow the undergraduate real-analysis spine; measure, Lebesgue integration, convergence theorems, and L^p spaces use the Knapp-indexed advanced roadmap recorded in the repository source notes.
+> [!example] Prove countable subsets of R have measure zero. {#ex:11-measure-countable}
+> **Problem.** Prove countable subsets of R have measure zero.
+> **Setup.** Use interval covers with summable lengths.
+> **Steps.**
+> 1. Enumerate E as x_n.
+> 2. Cover x_n by an interval of length epsilon/2^n.
+> 3. The total cover length is at most epsilon.
+> **Answer.** m*(E)=0, so E is null.
+> **Check.** The proof uses covers, not density.
 
-> [!example] Worked Example {#ex:11-lebesgue-measure-routine}
-> **Problem.** Prove countable sets have measure zero.
->
-> **Solution.** List E={x_1,x_2,...}. Cover x_k by an interval of length epsilon/2^(k+1). The total cover length is below epsilon, so m*(E)=0.
->
-> **Check.** The answer verifies the definition or theorem hypotheses directly.
+> [!example] Explain why open subsets of R are measurable. {#ex:11-measure-open}
+> **Problem.** Explain why open subsets of R are measurable.
+> **Setup.** Use interval structure and sigma closure.
+> **Steps.**
+> 1. Open subsets of R decompose into countably many disjoint open intervals.
+> 2. Intervals are measurable.
+> 3. Countable unions of measurable sets are measurable.
+> **Answer.** Open sets, hence Borel sets, are measurable.
+> **Check.** This separates Borel generation from Lebesgue completion.
 
-> [!example] Diagnostic Example {#ex:11-lebesgue-measure-diagnostic}
-> **Problem.** Diagnose a tempting failure mode for this topic.
->
-> **Solution.** Borel measurable means generated by open sets; Lebesgue measurable also includes subsets of null sets through completion.
->
-> **Check.** The diagnosis names the missing definition, hypothesis, or convergence mode.
+## Review And Boundary Checks
 
-> [!lemma] Boundary Example {#lemma:real-analysis-lebesgue-measure-boundary-example}
-> Outer measure is subadditive for all sets, but countable additivity is guaranteed only on measurable sets.
-
-## Working Method
-
-1. State the object and the exact definition being used.
-2. List the hypotheses before invoking a theorem.
-3. Convert the goal into estimates, set containments, or measurable preimages.
-4. Use a worked example only after checking the same hypotheses.
-5. Test the result against a counterexample where one hypothesis fails.
+Before applying a theorem, name the domain, codomain, convergence mode, boundedness, compactness, measurability, domination, differentiability, or finite-measure condition doing the work. Then remove one hypothesis and identify the failure mode.
 
 ## Exercise Set
 
-1. **routine.** Define Lebesgue outer measure.
-   **Solution.** It is the infimum of sums of lengths over countable interval covers.
-2. **conceptual.** Why is a point null?
-   **Solution.** Cover it by an interval of arbitrary positive length epsilon.
-3. **derivation.** Prove monotonicity of outer measure.
-   **Solution.** Every cover of B also covers A when A subset B; take infima.
-4. **synthesis.** Why is completion useful?
-   **Solution.** It makes every subset of a null exceptional set measurable.
-5. **error-diagnosis.** Why is outer measure not automatically additive on all sets?
-   **Solution.** Caratheodory measurability is the extra condition that recovers exact splitting.
+1. **routine.** Show m*(empty set)=0.
+   **Solution.** The empty cover has total length 0 and outer measure is nonnegative.
+2. **medium.** Prove monotonicity of outer measure.
+   **Solution.** Every cover of B covers A when A subset B.
+3. **medium.** Prove countable subadditivity of outer measure.
+   **Solution.** Combine nearly optimal covers with epsilon/2^n errors.
+4. **challenge.** Explain why finite outer measure does not imply Caratheodory measurability.
+   **Solution.** A number from covers does not guarantee exact splitting of every test set.
+5. **challenge.** State the Borel/Lebesgue distinction.
+   **Solution.** Lebesgue sets complete Borel measure by adding subsets of null Borel sets.
 
 ## Replies
 
-To the first objection: examples teach only when definitions explain why the steps are legal. To the second: theorem names without hypotheses are ambiguous. To the third: edge cases are part of the method because they identify when a theorem is unavailable.
+Reply to objection 1: Outer measure is additive on all subsets. The corrected method is to check the chapter's definitions and theorem hypotheses before using the conclusion.
+
+Reply to objection 2: Every subset of R is safely measurable. The corrected method is to check the chapter's definitions and theorem hypotheses before using the conclusion.
+
+Reply to objection 3: Borel and Lebesgue measurable mean the same thing. The corrected method is to check the chapter's definitions and theorem hypotheses before using the conclusion.

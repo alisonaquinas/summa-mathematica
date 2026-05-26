@@ -1,22 +1,26 @@
 [
   {
-    "id": "ex:08-uniform-convergence-routine",
-    "problem": "Apply the M-test to sum x^n/n^2 on [0,1].",
-    "setup": "Use Uniform limit interchange.",
+    "id": "ex:08-uniform-mtest",
+    "problem": "Prove sum x^n/n^2 converges uniformly on [-1,1].",
+    "setup": "Use M_n=1/n^2.",
     "steps": [
-      "Since |x^n/n^2|<=1/n^2 and sum 1/n^2 converges, the series converges uniformly by the Weierstrass M-test."
+      "|x^n/n^2|<=1/n^2.",
+      "sum 1/n^2 converges.",
+      "The M-test applies."
     ],
-    "answer": "Since |x^n/n^2|<=1/n^2 and sum 1/n^2 converges, the series converges uniformly by the Weierstrass M-test.",
-    "check": "Definition and hypotheses verified."
+    "answer": "The series converges uniformly and absolutely.",
+    "check": "The bound is independent of x."
   },
   {
-    "id": "ex:08-uniform-convergence-diagnostic",
-    "problem": "Diagnose a common failure mode.",
-    "setup": "Remove or misuse one hypothesis.",
+    "id": "ex:08-uniform-derivative-fail",
+    "problem": "Show uniform convergence need not preserve differentiability.",
+    "setup": "Use smooth approximants to |x|.",
     "steps": [
-      "x^n on [0,1] does not permit continuity interchange because the pointwise limit is discontinuous."
+      "f_n=sqrt(x^2+1/n) are differentiable.",
+      "f_n->|x| uniformly on [-1,1].",
+      "|x| is not differentiable at 0."
     ],
-    "answer": "x^n on [0,1] does not permit continuity interchange because the pointwise limit is discontinuous.",
-    "check": "The failed hypothesis is identified."
+    "answer": "Derivative preservation fails.",
+    "check": "Function uniformity alone is not enough."
   }
 ]

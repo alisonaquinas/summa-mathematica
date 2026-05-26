@@ -1,22 +1,26 @@
 [
   {
-    "id": "ex:09-power-series-routine",
-    "problem": "Find the interval of convergence of sum x^n/n.",
-    "setup": "Use Power series and radius of convergence.",
+    "id": "ex:09-power-xovern",
+    "problem": "Find interval of convergence for sum x^n/n.",
+    "setup": "Use root test and endpoints.",
     "steps": [
-      "Root test gives radius 1. At x=1 the harmonic series diverges. At x=-1 the alternating harmonic series converges. Interval: [-1,1)."
+      "The radius is 1.",
+      "At x=1 the harmonic series diverges.",
+      "At x=-1 the alternating harmonic series converges."
     ],
-    "answer": "Root test gives radius 1. At x=1 the harmonic series diverges. At x=-1 the alternating harmonic series converges. Interval: [-1,1).",
-    "check": "Definition and hypotheses verified."
+    "answer": "The interval is [-1,1).",
+    "check": "Endpoints differ."
   },
   {
-    "id": "ex:09-power-series-diagnostic",
-    "problem": "Diagnose a common failure mode.",
-    "setup": "Remove or misuse one hypothesis.",
+    "id": "ex:09-power-geometric-derivative",
+    "problem": "Differentiate sum x^n inside (-1,1).",
+    "setup": "Use termwise differentiation.",
     "steps": [
-      "Differentiating sum x^n/n is justified only for |x|<1 and gives sum x^(n-1)=1/(1-x)."
+      "sum x^n=1/(1-x).",
+      "Differentiate termwise.",
+      "The derivative is sum n x^(n-1)=1/(1-x)^2."
     ],
-    "answer": "Differentiating sum x^n/n is justified only for |x|<1 and gives sum x^(n-1)=1/(1-x).",
-    "check": "The failed hypothesis is identified."
+    "answer": "The identity holds for |x|<1.",
+    "check": "No endpoint claim is made."
   }
 ]

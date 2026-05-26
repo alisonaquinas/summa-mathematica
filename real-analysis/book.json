@@ -2,7 +2,7 @@
   "slug": "real-analysis",
   "title": "Real Analysis",
   "version": "1.0.0",
-  "scope_statement": "Replacement-quality Real Analysis book generated for S2.",
+  "scope_statement": "Replacement-quality clean-room Real Analysis book covering the declared 16-chapter syllabus, with source-truth notes and documented source-cache limits.",
   "prerequisites": [
     "proof-and-sets"
   ],
@@ -100,5 +100,11 @@
     "tier_b_required": true,
     "aquinas_required": true
   },
-  "replacement_value": "Real Analysis stands alone for its declared syllabus with clean-room prose and exercises."
+  "replacement_value": "Real Analysis stands alone for its declared syllabus with section-level teaching prose, theorem-selection practice, clean-room examples, and source-aligned sidecars.",
+  "teaching_remediation": {
+    "audit": "obsidian-llm-wiki/audits/real-analysis/teaching-audit-2026-05-25.md",
+    "date": "2026-05-26",
+    "status": "remediated",
+    "source_cache_exception": "No normalized external PDF prose cache is claimed; repo-derived notes are the load-bearing clean-room source."
+  }
 }

@@ -1,13 +1,17 @@
-# Source Map: Real Analysis Synthesis
+# Real Analysis Synthesis Source Map
 
-- Primary repo source: `sources/summa-real-analysis/text/real-analysis-repo-derived.txt`, section 16.
-- Supporting docs: `docs/real-analysis-source-notes.md`, `docs/real-analysis-skills.md`, `docs/real-analysis-cross-index.md`, and `docs/real-analysis-glossary.md`.
-- Textbook alignment: docs/real-analysis-source-notes.md, cross-index, and glossary.
-- Definition anchor: `def:real-analysis-real-analysis-synthesis`.
-- Theorem anchor: `thm:real-analysis-real-analysis-synthesis-test`.
-- Example anchors: `ex:16-real-analysis-synthesis-routine` and `ex:16-real-analysis-synthesis-diagnostic`.
-- Exercise anchors: `exr:16-real-analysis-synthesis-routine`, `exr:16-real-analysis-synthesis-conceptual`, `exr:16-real-analysis-synthesis-derivation`, `exr:16-real-analysis-synthesis-synthesis`, and `exr:16-real-analysis-synthesis-error-diagnosis`.
+## Clean-Room Source Use
 
-## Rights And Use
+- `real-analysis-repo-derived §16` is the load-bearing repository-owned source note.
+- Lebl, Trench, and Knapp are boundary references only; no restricted source prose is copied.
 
-The prose is clean-room synthesis. Source texts are used for scope, sequencing, theorem selection, and boundary checks, not copied exposition.
+## Covered Anchors
+
+- `def:real-analysis-real-analysis-synthesis`: Theorem-selection workflow
+- `def:real-analysis-real-analysis-synthesis-convergence-map`: Convergence map
+- `thm:real-analysis-real-analysis-synthesis-selection`: Selection principle
+- `thm:real-analysis-real-analysis-synthesis-diagnostics`: Wrong-theorem diagnostic
+
+## Source Exception
+
+No normalized external PDF text cache is asserted for this chapter.

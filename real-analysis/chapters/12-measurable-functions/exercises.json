@@ -2,70 +2,70 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:12-measurable-functions-routine",
+      "anchor": "exr:12-measurable-functions-1",
       "difficulty": "routine",
-      "prompt": "State a half-line measurability criterion.",
-      "originality_signature": "12-measurable-functions-routine-teaching-rewrite",
-      "solution_anchor": "sol:12-measurable-functions-routine"
+      "prompt": "Prove constant functions are measurable.",
+      "originality_signature": "12-measurable-functions-1-specific-remediation-2026-05-26",
+      "solution_anchor": "sol:12-measurable-functions-1"
     },
     {
-      "type": "conceptual",
-      "anchor": "exr:12-measurable-functions-conceptual",
+      "type": "medium",
+      "anchor": "exr:12-measurable-functions-2",
       "difficulty": "medium",
-      "prompt": "Why are simple functions central?",
-      "originality_signature": "12-measurable-functions-conceptual-teaching-rewrite",
-      "solution_anchor": "sol:12-measurable-functions-conceptual"
+      "prompt": "Show max(f,g) is measurable.",
+      "originality_signature": "12-measurable-functions-2-specific-remediation-2026-05-26",
+      "solution_anchor": "sol:12-measurable-functions-2"
     },
     {
-      "type": "derivation",
-      "anchor": "exr:12-measurable-functions-derivation",
+      "type": "medium",
+      "anchor": "exr:12-measurable-functions-3",
       "difficulty": "medium",
-      "prompt": "Prove max(f,g) is measurable.",
-      "originality_signature": "12-measurable-functions-derivation-teaching-rewrite",
-      "solution_anchor": "sol:12-measurable-functions-derivation"
+      "prompt": "Build simple functions increasing to x on [0,1].",
+      "originality_signature": "12-measurable-functions-3-specific-remediation-2026-05-26",
+      "solution_anchor": "sol:12-measurable-functions-3"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:12-measurable-functions-synthesis",
-      "difficulty": "medium",
-      "prompt": "Why are pointwise limits measurable?",
-      "originality_signature": "12-measurable-functions-synthesis-teaching-rewrite",
-      "solution_anchor": "sol:12-measurable-functions-synthesis"
-    },
-    {
-      "type": "error-diagnosis",
-      "anchor": "exr:12-measurable-functions-error-diagnosis",
+      "type": "challenge",
+      "anchor": "exr:12-measurable-functions-4",
       "difficulty": "challenge",
-      "prompt": "Why is not every function measurable?",
-      "originality_signature": "12-measurable-functions-error-diagnosis-teaching-rewrite",
-      "solution_anchor": "sol:12-measurable-functions-error-diagnosis"
+      "prompt": "Prove a.e. equality is transitive.",
+      "originality_signature": "12-measurable-functions-4-specific-remediation-2026-05-26",
+      "solution_anchor": "sol:12-measurable-functions-4"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:12-measurable-functions-5",
+      "difficulty": "challenge",
+      "prompt": "Why do extended values need care?",
+      "originality_signature": "12-measurable-functions-5-specific-remediation-2026-05-26",
+      "solution_anchor": "sol:12-measurable-functions-5"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:12-measurable-functions-routine",
-      "exercise_anchor": "exr:12-measurable-functions-routine",
-      "solution": "f is measurable iff {x:f(x)>a} is measurable for every real a."
+      "anchor": "sol:12-measurable-functions-1",
+      "exercise_anchor": "exr:12-measurable-functions-1",
+      "solution": "Borel preimages are X or empty."
     },
     {
-      "anchor": "sol:12-measurable-functions-conceptual",
-      "exercise_anchor": "exr:12-measurable-functions-conceptual",
-      "solution": "Their integrals reduce to finite sums of value times measure."
+      "anchor": "sol:12-measurable-functions-2",
+      "exercise_anchor": "exr:12-measurable-functions-2",
+      "solution": "{max(f,g)>a}={f>a} union {g>a}."
     },
     {
-      "anchor": "sol:12-measurable-functions-derivation",
-      "exercise_anchor": "exr:12-measurable-functions-derivation",
-      "solution": "max(f,g)=(f+g+|f-g|)/2, and measurable functions are closed under these operations."
+      "anchor": "sol:12-measurable-functions-3",
+      "exercise_anchor": "exr:12-measurable-functions-3",
+      "solution": "Use dyadic lower step functions 2^-n floor(2^n x)."
     },
     {
-      "anchor": "sol:12-measurable-functions-synthesis",
-      "exercise_anchor": "exr:12-measurable-functions-synthesis",
-      "solution": "lim f_n can be written using countable suprema and infima of measurable functions."
+      "anchor": "sol:12-measurable-functions-4",
+      "exercise_anchor": "exr:12-measurable-functions-4",
+      "solution": "Unite the two null exceptional sets."
     },
     {
-      "anchor": "sol:12-measurable-functions-error-diagnosis",
-      "exercise_anchor": "exr:12-measurable-functions-error-diagnosis",
-      "solution": "Arbitrary functions can have nonmeasurable preimages of Borel sets."
+      "anchor": "sol:12-measurable-functions-5",
+      "exercise_anchor": "exr:12-measurable-functions-5",
+      "solution": "Operations such as infinity minus infinity are undefined."
     }
   ]
 }

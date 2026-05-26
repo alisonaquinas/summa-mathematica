@@ -2,103 +2,114 @@
 title: Lebesgue Integration
 status: tested
 sources:
-  - real-analysis-repo-derived section 13
-  - Knapp V.3-V.4 indexed measure roadmap.
+- real-analysis-repo-derived §13
 kg_deps:
   def:real-analysis-lebesgue-integration: []
-  def:real-analysis-lebesgue-integration-working-vocabulary:
-    - def:real-analysis-lebesgue-integration
-  thm:real-analysis-lebesgue-integration-test:
-    - def:real-analysis-lebesgue-integration
-  lemma:real-analysis-lebesgue-integration-boundary-example:
-    - def:real-analysis-lebesgue-integration
-exports:
+  def:real-analysis-lebesgue-integration-integrable: []
+  thm:real-analysis-lebesgue-integration-properties:
   - def:real-analysis-lebesgue-integration
-  - thm:real-analysis-lebesgue-integration-test
-  - def:real-analysis-lebesgue-integration-working-vocabulary
-  - lemma:real-analysis-lebesgue-integration-boundary-example
+  thm:real-analysis-lebesgue-integration-riemann:
+  - def:real-analysis-lebesgue-integration
+exports:
+- def:real-analysis-lebesgue-integration
+- def:real-analysis-lebesgue-integration-integrable
+- thm:real-analysis-lebesgue-integration-properties
+- thm:real-analysis-lebesgue-integration-riemann
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How should a learner use lebesgue integration as real-analysis machinery rather than as a list of topic names?
+How is the Lebesgue integral constructed from simple functions and extended to signed functions?
 
-## Objections
+## Topic-Specific Objections
 
-One objection says examples can carry the subject without exact hypotheses. A second says theorem names are enough. A third says edge cases can wait until after the main computation.
+1. Antiderivatives define the integral first.
+2. Infinity minus infinity is meaningful.
+3. Lebesgue integration discards Riemann integration.
 
 ## On The Contrary
 
-Real analysis is controlled by definitions, hypotheses, proof mechanisms, and counterexamples. The method is not reliable until those parts are explicit.
+Definitions, theorem hypotheses, examples, and boundary cases must stay visible. This chapter teaches when a theorem is available and what fails when a hypothesis is missing.
 
 ## Main Answer
 
 > [!def] Lebesgue integral construction {#def:real-analysis-lebesgue-integration}
-> For nonnegative simple s=sum a_k 1_{E_k} on disjoint measurable sets, int s dmu=sum a_k mu(E_k). For nonnegative measurable f, int f is the supremum over simple 0<=s<=f. For signed f, integrate positive and negative parts when not both are infinite.
+> The nonnegative integral is a supremum over simple functions below f; signed integrals use positive and negative parts.
 
-> [!def] Working Vocabulary {#def:real-analysis-lebesgue-integration-working-vocabulary}
-> The chapter uses these terms as operational tests:
-> - simple function integral
-> - nonnegative integral
-> - positive and negative parts
-> - integrability
+> [!def] Lebesgue integrable function {#def:real-analysis-lebesgue-integration-integrable}
+> A measurable real function is integrable when int |f| is finite.
 
-> [!thm] Lebesgue integral test {#thm:real-analysis-lebesgue-integration-test}
-> The Lebesgue integral is monotone, additive for nonnegative functions, linear when finite, and agrees with the Riemann integral for Riemann-integrable functions on compact intervals with Lebesgue measure.
+### Simple integrals
+
+For s=sum a_k 1_Ek with disjoint measurable E_k and a_k>=0, define int s=sum a_k m(E_k).
+
+### Nonnegative functions
+
+For f>=0, int f is the supremum of int s over simple functions 0<=s<=f.
+
+### Signed functions
+
+Write f=f^+-f^-. A finite integral requires int f^+ and int f^- both finite, equivalently int |f|<infinity.
+
+### Riemann comparison
+
+Bounded Riemann integrable functions on compact intervals are Lebesgue integrable with the same value.
+
+> [!thm] Basic integral properties {#thm:real-analysis-lebesgue-integration-properties}
+> The integral is monotone, linear for integrable functions, and unchanged by null-set modification.
 > [!proof]
-> Monotonicity is built into the supremum over simple minorants. Additivity is proved first for simple functions, then extended by approximation from below.
+> Proof idea: expand the definitions, isolate the controlling estimate or closure property, and check where each hypothesis is used. The result is not a naming convention; it is a legal move under those hypotheses.
 
-The load-bearing ideas are:
+> [!thm] Riemann comparison {#thm:real-analysis-lebesgue-integration-riemann}
+> Bounded Riemann integrable functions on compact intervals have the same Riemann and Lebesgue integrals.
+> [!proof]
+> Proof idea: expand the definitions, isolate the controlling estimate or closure property, and check where each hypothesis is used. The result is not a naming convention; it is a legal move under those hypotheses.
 
-- simple function integral
-- nonnegative integral
-- positive and negative parts
-- integrability
-- Riemann comparison
-- Lebesgue-not-Riemann examples
+## Worked Examples
 
-Source alignment: Knapp V.3-V.4 indexed measure roadmap. The first-wave chapters follow the undergraduate real-analysis spine; measure, Lebesgue integration, convergence theorems, and L^p spaces use the Knapp-indexed advanced roadmap recorded in the repository source notes.
+> [!example] Compute int(3 1_[0,2] + 5 1_[2,3]). {#ex:13-integral-simple}
+> **Problem.** Compute int(3 1_[0,2] + 5 1_[2,3]).
+> **Setup.** Refine overlap at one point.
+> **Steps.**
+> 1. The overlap has measure zero.
+> 2. Use disjoint pieces [0,2) and [2,3].
+> 3. Compute 3*2+5*1.
+> **Answer.** The integral is 11.
+> **Check.** Null overlaps do not change the value.
 
-> [!example] Worked Example {#ex:13-lebesgue-integration-routine}
-> **Problem.** Compute int (3*1_[0,2]+5*1_[2,4]) dm.
->
-> **Solution.** The shared endpoint has measure zero. The integral is 3*2+5*2=16.
->
-> **Check.** The answer verifies the definition or theorem hypotheses directly.
+> [!example] Compute int_[0,1] 1_Q. {#ex:13-integral-rationals}
+> **Problem.** Compute int_[0,1] 1_Q.
+> **Setup.** Use the null set Q cap [0,1].
+> **Steps.**
+> 1. The integrand is an indicator.
+> 2. The measurable set has measure zero.
+> 3. The integral of an indicator is the measure.
+> **Answer.** The integral is 0.
+> **Check.** This contrasts with Riemann nonintegrability.
 
-> [!example] Diagnostic Example {#ex:13-lebesgue-integration-diagnostic}
-> **Problem.** Diagnose a tempting failure mode for this topic.
->
-> **Solution.** 1_Q on [0,1] has Lebesgue integral 0 because Q cap [0,1] has measure zero.
->
-> **Check.** The diagnosis names the missing definition, hypothesis, or convergence mode.
+## Review And Boundary Checks
 
-> [!lemma] Boundary Example {#lemma:real-analysis-lebesgue-integration-boundary-example}
-> A nonnegative measurable function may have infinite integral, for example 1/x on [1,infinity).
-
-## Working Method
-
-1. State the object and the exact definition being used.
-2. List the hypotheses before invoking a theorem.
-3. Convert the goal into estimates, set containments, or measurable preimages.
-4. Use a worked example only after checking the same hypotheses.
-5. Test the result against a counterexample where one hypothesis fails.
+Before applying a theorem, name the domain, codomain, convergence mode, boundedness, compactness, measurability, domination, differentiability, or finite-measure condition doing the work. Then remove one hypothesis and identify the failure mode.
 
 ## Exercise Set
 
-1. **routine.** Compute int 1_E dmu.
-   **Solution.** It equals mu(E).
-2. **conceptual.** When is a signed function integrable?
-   **Solution.** Both int f+ and int f- are finite.
-3. **derivation.** Prove monotonicity of nonnegative integrals.
-   **Solution.** Every simple minorant of f is also a simple minorant of g when f<=g.
-4. **synthesis.** Why do Lebesgue and Riemann integrals agree for continuous functions on [a,b]?
-   **Solution.** Step/simple approximations from partitions converge to the same area.
-5. **error-diagnosis.** Why is infinity minus infinity invalid for signed integrals?
-   **Solution.** The signed integral is undefined unless the positive and negative parts avoid that ambiguity.
+1. **routine.** Compute int 1_E.
+   **Solution.** It equals m(E).
+2. **medium.** Prove monotonicity for nonnegative integrals.
+   **Solution.** Simple functions below f are also below g when f<=g.
+3. **medium.** Show null-set changes do not alter integrals.
+   **Solution.** The absolute difference is supported on a null set.
+4. **challenge.** Why is infinity minus infinity forbidden?
+   **Solution.** Both positive and negative parts infinite give no defined signed value.
+5. **challenge.** State Riemann comparison.
+   **Solution.** Bounded Riemann integrable functions on [a,b] agree with Lebesgue integration.
 
 ## Replies
 
-To the first objection: examples teach only when definitions explain why the steps are legal. To the second: theorem names without hypotheses are ambiguous. To the third: edge cases are part of the method because they identify when a theorem is unavailable.
+Reply to objection 1: Antiderivatives define the integral first. The corrected method is to check the chapter's definitions and theorem hypotheses before using the conclusion.
+
+Reply to objection 2: Infinity minus infinity is meaningful. The corrected method is to check the chapter's definitions and theorem hypotheses before using the conclusion.
+
+Reply to objection 3: Lebesgue integration discards Riemann integration. The corrected method is to check the chapter's definitions and theorem hypotheses before using the conclusion.

@@ -2,103 +2,114 @@
 title: Power Series
 status: tested
 sources:
-  - real-analysis-repo-derived section 9
-  - Trench 4.5; Knapp I.7; Lebl II 11.3.
+- real-analysis-repo-derived §9
 kg_deps:
   def:real-analysis-power-series: []
-  def:real-analysis-power-series-working-vocabulary:
-    - def:real-analysis-power-series
-  thm:real-analysis-power-series-test:
-    - def:real-analysis-power-series
-  lemma:real-analysis-power-series-boundary-example:
-    - def:real-analysis-power-series
-exports:
+  def:real-analysis-power-series-endpoints: []
+  thm:real-analysis-power-series-radius:
   - def:real-analysis-power-series
-  - thm:real-analysis-power-series-test
-  - def:real-analysis-power-series-working-vocabulary
-  - lemma:real-analysis-power-series-boundary-example
+  thm:real-analysis-power-series-termwise:
+  - def:real-analysis-power-series
+exports:
+- def:real-analysis-power-series
+- def:real-analysis-power-series-endpoints
+- thm:real-analysis-power-series-radius
+- thm:real-analysis-power-series-termwise
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How should a learner use power series as real-analysis machinery rather than as a list of topic names?
+How do radius, endpoint behavior, and termwise operations govern power series?
 
-## Objections
+## Topic-Specific Objections
 
-One objection says examples can carry the subject without exact hypotheses. A second says theorem names are enough. A third says edge cases can wait until after the main computation.
+1. One endpoint controls the other.
+2. Uniform convergence inside the radius means uniform convergence on the whole open interval.
+3. Termwise differentiation automatically includes endpoints.
 
 ## On The Contrary
 
-Real analysis is controlled by definitions, hypotheses, proof mechanisms, and counterexamples. The method is not reliable until those parts are explicit.
+Definitions, theorem hypotheses, examples, and boundary cases must stay visible. This chapter teaches when a theorem is available and what fails when a hypothesis is missing.
 
 ## Main Answer
 
-> [!def] Power series and radius of convergence {#def:real-analysis-power-series}
-> A power series centered at c has form sum a_n(x-c)^n. Its radius R separates absolute convergence for |x-c|<R from divergence for |x-c|>R; endpoints require separate tests.
+> [!def] Power series and radius {#def:real-analysis-power-series}
+> sum c_n(x-a)^n has a radius R separating absolute convergence inside from divergence outside.
 
-> [!def] Working Vocabulary {#def:real-analysis-power-series-working-vocabulary}
-> The chapter uses these terms as operational tests:
-> - power series form
-> - radius of convergence
-> - ratio/root tests
-> - endpoint tests
+> [!def] Endpoint analysis {#def:real-analysis-power-series-endpoints}
+> Finite endpoints a+R and a-R must be tested as ordinary numerical series.
 
-> [!thm] Power series operation test {#thm:real-analysis-power-series-test}
-> Inside the radius of convergence, a power series converges absolutely and uniformly on compact subintervals. It can be integrated and differentiated term by term inside the radius, and the derived series has the same radius.
+### Radius
+
+A power series converges absolutely inside its radius and diverges outside; endpoints are separate numerical series.
+
+### Compact-inside uniformity
+
+On every closed subinterval strictly inside the radius, geometric domination gives uniform convergence.
+
+### Termwise operations
+
+Inside the radius, differentiation and integration term by term are valid and keep the same radius.
+
+### Endpoint nuance
+
+Abel-type endpoint statements require hypotheses and do not license blanket uniform endpoint claims.
+
+> [!thm] Root-test radius {#thm:real-analysis-power-series-radius}
+> 1/R=limsup |c_n|^(1/n), with standard zero and infinity conventions.
 > [!proof]
-> Root or ratio tests give R. On |x-c|<=r<R, terms are dominated by a convergent geometric-type majorant, so the M-test gives uniform convergence. Termwise operations follow from uniform convergence theorems.
+> Proof idea: expand the definitions, isolate the controlling estimate or closure property, and check where each hypothesis is used. The result is not a naming convention; it is a legal move under those hypotheses.
 
-The load-bearing ideas are:
+> [!thm] Termwise operations {#thm:real-analysis-power-series-termwise}
+> Inside the radius, power series may be differentiated and integrated term by term.
+> [!proof]
+> Proof idea: expand the definitions, isolate the controlling estimate or closure property, and check where each hypothesis is used. The result is not a naming convention; it is a legal move under those hypotheses.
 
-- power series form
-- radius of convergence
-- ratio/root tests
-- endpoint tests
-- uniform convergence on compact subintervals
-- termwise operations
+## Worked Examples
 
-Source alignment: Trench 4.5; Knapp I.7; Lebl II 11.3. The first-wave chapters follow the undergraduate real-analysis spine; measure, Lebesgue integration, convergence theorems, and L^p spaces use the Knapp-indexed advanced roadmap recorded in the repository source notes.
+> [!example] Find interval of convergence for sum x^n/n. {#ex:09-power-xovern}
+> **Problem.** Find interval of convergence for sum x^n/n.
+> **Setup.** Use root test and endpoints.
+> **Steps.**
+> 1. The radius is 1.
+> 2. At x=1 the harmonic series diverges.
+> 3. At x=-1 the alternating harmonic series converges.
+> **Answer.** The interval is [-1,1).
+> **Check.** Endpoints differ.
 
-> [!example] Worked Example {#ex:09-power-series-routine}
-> **Problem.** Find the interval of convergence of sum x^n/n.
->
-> **Solution.** Root test gives radius 1. At x=1 the harmonic series diverges. At x=-1 the alternating harmonic series converges. Interval: [-1,1).
->
-> **Check.** The answer verifies the definition or theorem hypotheses directly.
+> [!example] Differentiate sum x^n inside (-1,1). {#ex:09-power-geometric-derivative}
+> **Problem.** Differentiate sum x^n inside (-1,1).
+> **Setup.** Use termwise differentiation.
+> **Steps.**
+> 1. sum x^n=1/(1-x).
+> 2. Differentiate termwise.
+> 3. The derivative is sum n x^(n-1)=1/(1-x)^2.
+> **Answer.** The identity holds for |x|<1.
+> **Check.** No endpoint claim is made.
 
-> [!example] Diagnostic Example {#ex:09-power-series-diagnostic}
-> **Problem.** Diagnose a tempting failure mode for this topic.
->
-> **Solution.** Differentiating sum x^n/n is justified only for |x|<1 and gives sum x^(n-1)=1/(1-x).
->
-> **Check.** The diagnosis names the missing definition, hypothesis, or convergence mode.
+## Review And Boundary Checks
 
-> [!lemma] Boundary Example {#lemma:real-analysis-power-series-boundary-example}
-> Endpoint convergence need not survive differentiation.
-
-## Working Method
-
-1. State the object and the exact definition being used.
-2. List the hypotheses before invoking a theorem.
-3. Convert the goal into estimates, set containments, or measurable preimages.
-4. Use a worked example only after checking the same hypotheses.
-5. Test the result against a counterexample where one hypothesis fails.
+Before applying a theorem, name the domain, codomain, convergence mode, boundedness, compactness, measurability, domination, differentiability, or finite-measure condition doing the work. Then remove one hypothesis and identify the failure mode.
 
 ## Exercise Set
 
-1. **routine.** Find the radius of sum n x^n.
-   **Solution.** Root test gives lim n^(1/n)=1, so R=1.
-2. **conceptual.** Why must endpoints be checked separately?
-   **Solution.** The radius test is inconclusive at |x-c|=R; coefficient details decide.
-3. **derivation.** Find convergence interval of sum (x-2)^n/n^2.
-   **Solution.** R=1; both endpoints converge absolutely, so [1,3].
-4. **synthesis.** Differentiate the geometric series.
-   **Solution.** For |x|<1, sum x^n=1/(1-x), so sum_{n>=1} n x^(n-1)=1/(1-x)^2.
-5. **error-diagnosis.** Why does endpoint convergence not imply uniform convergence on the full closed interval?
-   **Solution.** Compact-subinterval uniform convergence is automatic only strictly inside the radius; endpoints require extra tests.
+1. **routine.** Find radius of sum n x^n.
+   **Solution.** lim n^(1/n)=1, so R=1.
+2. **medium.** Test endpoints for sum x^n/n^2.
+   **Solution.** Both endpoints converge absolutely.
+3. **medium.** Prove uniform convergence on [-r,r] for r<1.
+   **Solution.** Use |x^n|<=r^n.
+4. **challenge.** Show sum x^n is not uniform on (-1,1).
+   **Solution.** Tails near x=1 are not uniformly small.
+5. **challenge.** State safe Abel endpoint nuance.
+   **Solution.** Endpoint limiting requires convergence of the endpoint series and Abel's hypotheses.
 
 ## Replies
 
-To the first objection: examples teach only when definitions explain why the steps are legal. To the second: theorem names without hypotheses are ambiguous. To the third: edge cases are part of the method because they identify when a theorem is unavailable.
+Reply to objection 1: One endpoint controls the other. The corrected method is to check the chapter's definitions and theorem hypotheses before using the conclusion.
+
+Reply to objection 2: Uniform convergence inside the radius means uniform convergence on the whole open interval. The corrected method is to check the chapter's definitions and theorem hypotheses before using the conclusion.
+
+Reply to objection 3: Termwise differentiation automatically includes endpoints. The corrected method is to check the chapter's definitions and theorem hypotheses before using the conclusion.

@@ -1,18 +1,17 @@
 # Measure Motivation Outline
 
-## Teaching Goal
+Source token: `real-analysis-repo-derived §10`
 
-Teach measure motivation with exact definitions, theorem hypotheses, proof sketches, counterexamples, worked examples, and solved exercises.
+## Teaching Arc
 
-## Sequence
+- **Riemann failures.** 1_Q is bounded but not Riemann integrable because every interval sees both values.
+- **Null sets.** A null set can be covered by countably many intervals with arbitrarily small total length.
+- **Sigma-algebras.** Complements and countable unions are required because analysis takes limits and countable approximations.
+- **Outer measure preview.** Outer measure assigns size from countable covers; measurability identifies sets where additive splitting is valid.
 
-1. Definition: Null sets, sigma-algebras, countable additivity.
-2. Main theorem: Riemann limitation test.
-3. Worked example: Contrast Riemann and measure views of 1_Q on [0,1].
-4. Diagnostic example: Finite additivity is too weak for limits because analysis repeatedly forms countable unions and intersections.
-5. Boundary example: The finite unions of intervals are not a sigma-algebra; countable unions of points already produce more sets.
-6. Exercises: routine, conceptual, derivation, synthesis, and error diagnosis.
+## Required Outcomes
 
-## Source Alignment
-
-Lebl II 10.3-10.5; Knapp V-VI indexed measure roadmap.
+- Define `real-analysis-measure-motivation`: Measure bridge.
+- Define `real-analysis-measure-motivation-sigma`: Sigma-algebra.
+- Apply `real-analysis-measure-motivation-null-countable`: Countable sets are null.
+- Apply `real-analysis-measure-motivation-countable-additivity`: Countable additivity.

@@ -6,21 +6,19 @@
       "deps": []
     },
     {
-      "id": "def:real-analysis-differentiation-working-vocabulary",
-      "deps": [
-        "def:real-analysis-differentiation"
-      ]
+      "id": "def:real-analysis-differentiation-taylor",
+      "deps": []
     }
   ],
   "theorems": [
     {
-      "id": "thm:real-analysis-differentiation-test",
+      "id": "thm:real-analysis-differentiation-mvt",
       "deps": [
         "def:real-analysis-differentiation"
       ]
     },
     {
-      "id": "lemma:real-analysis-differentiation-boundary-example",
+      "id": "thm:real-analysis-differentiation-consequences",
       "deps": [
         "def:real-analysis-differentiation"
       ]
@@ -28,8 +26,8 @@
   ],
   "exports": [
     "def:real-analysis-differentiation",
-    "thm:real-analysis-differentiation-test",
-    "def:real-analysis-differentiation-working-vocabulary",
-    "lemma:real-analysis-differentiation-boundary-example"
+    "def:real-analysis-differentiation-taylor",
+    "thm:real-analysis-differentiation-mvt",
+    "thm:real-analysis-differentiation-consequences"
   ]
 }

@@ -1,18 +1,17 @@
 # Lp Spaces Outline
 
-## Teaching Goal
+Source token: `real-analysis-repo-derived §14`
 
-Teach lp spaces with exact definitions, theorem hypotheses, proof sketches, counterexamples, worked examples, and solved exercises.
+## Teaching Arc
 
-## Sequence
+- **Equivalence classes.** Functions equal almost everywhere represent the same Lp element; null-set differences have norm zero.
+- **Norms.** For 1<=p<infinity, ||f||_p=(int |f|^p)^(1/p). For p=infinity, use essential supremum.
+- **Inequalities.** Holder controls products with conjugate exponents, and Minkowski gives the triangle inequality.
+- **Completeness.** Lp is complete for 1<=p<=infinity. Norm convergence is not the same as pointwise convergence.
 
-1. Definition: Lp norm and a.e. equivalence.
-2. Main theorem: Lp inequality test.
-3. Worked example: Compute ||1_[0,2]||_p.
-4. Diagnostic example: Changing a function at one point does not change its L^p class because a point has measure zero.
-5. Boundary example: On infinite measure spaces, L^q is not automatically contained in L^p; inclusions depend on measure size.
-6. Exercises: routine, conceptual, derivation, synthesis, and error diagnosis.
+## Required Outcomes
 
-## Source Alignment
-
-Knapp V.9 and IX indexed L^p roadmap.
+- Define `real-analysis-lp-spaces`: Lp space.
+- Define `real-analysis-lp-spaces-essential-supremum`: Essential supremum.
+- Apply `real-analysis-lp-spaces-holder-minkowski`: Holder and Minkowski.
+- Apply `real-analysis-lp-spaces-completeness`: Riesz-Fischer completeness.

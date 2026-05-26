@@ -1,18 +1,17 @@
 # Riemann Integration Outline
 
-## Teaching Goal
+Source token: `real-analysis-repo-derived §6`
 
-Teach riemann integration with exact definitions, theorem hypotheses, proof sketches, counterexamples, worked examples, and solved exercises.
+## Teaching Arc
 
-## Sequence
+- **Darboux sums.** A partition cuts [a,b] into subintervals. Lower sums use infima and upper sums use suprema on each subinterval.
+- **Criterion.** A bounded function is Riemann integrable exactly when some partition makes U(f,P)-L(f,P) smaller than any prescribed epsilon.
+- **Integrable classes.** Continuous and monotone functions are integrable. The indicator of Q is not, because every interval contains rational and irrational points.
+- **FTC and improper integrals.** FTC connects continuous integrands with antiderivatives. Infinite or singular endpoints require separate limiting definitions.
 
-1. Definition: Darboux sums and Riemann integrability.
-2. Main theorem: Darboux integrability test.
-3. Worked example: Show f(x)=x is integrable on [0,1].
-4. Diagnostic example: The Dirichlet function 1_Q is not Riemann integrable because every interval has infimum 0 and supremum 1.
-5. Boundary example: A step function with one jump is Riemann integrable; discontinuity alone is not the issue.
-6. Exercises: routine, conceptual, derivation, synthesis, and error diagnosis.
+## Required Outcomes
 
-## Source Alignment
-
-Lebl I 5; Trench 3; Knapp I.4.
+- Define `real-analysis-riemann-integration`: Darboux integrability.
+- Define `real-analysis-riemann-integration-improper`: Improper integral.
+- Apply `real-analysis-riemann-integration-criterion`: Darboux criterion.
+- Apply `real-analysis-riemann-integration-ftc`: Fundamental theorem of calculus.

@@ -1,22 +1,26 @@
 [
   {
-    "id": "ex:16-real-analysis-synthesis-routine",
-    "problem": "Choose a theorem for lim int_0^1 x^n dx=0.",
-    "setup": "Use Theorem selection in real analysis.",
+    "id": "ex:16-synthesis-series",
+    "problem": "Justify exchanging int_0^1 and sum x^n/2^n.",
+    "setup": "Use M-test then uniform integral interchange.",
     "steps": [
-      "Uniform convergence fails on [0,1], but DCT works because x^n->0 a.e. and |x^n|<=1. Direct Riemann computation also gives 1/(n+1)->0."
+      "|x^n/2^n|<=1/2^n.",
+      "The M-test gives uniform convergence.",
+      "Uniform convergence on [0,1] permits integration term by term."
     ],
-    "answer": "Uniform convergence fails on [0,1], but DCT works because x^n->0 a.e. and |x^n|<=1. Direct Riemann computation also gives 1/(n+1)->0.",
-    "check": "Definition and hypotheses verified."
+    "answer": "The exchange is valid.",
+    "check": "The selected tool is uniform convergence."
   },
   {
-    "id": "ex:16-real-analysis-synthesis-diagnostic",
-    "problem": "Diagnose a common failure mode.",
-    "setup": "Remove or misuse one hypothesis.",
+    "id": "ex:16-synthesis-spike",
+    "problem": "Diagnose false claim: pointwise f_n->0 implies int f_n->0.",
+    "setup": "Use spike functions.",
     "steps": [
-      "Using EVT to prove every Cauchy sequence converges is a theorem-selection error; completeness is the relevant property."
+      "Let f_n=n1_(0,1/n).",
+      "Then f_n->0 pointwise a.e.",
+      "But int f_n=1."
     ],
-    "answer": "Using EVT to prove every Cauchy sequence converges is a theorem-selection error; completeness is the relevant property.",
-    "check": "The failed hypothesis is identified."
+    "answer": "Pointwise convergence alone is insufficient.",
+    "check": "DCT lacks an integrable dominator."
   }
 ]

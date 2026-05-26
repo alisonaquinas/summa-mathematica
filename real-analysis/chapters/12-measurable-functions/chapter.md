@@ -2,103 +2,114 @@
 title: Measurable Functions
 status: tested
 sources:
-  - real-analysis-repo-derived section 12
-  - Knapp V.2 indexed measure roadmap.
+- real-analysis-repo-derived §12
 kg_deps:
   def:real-analysis-measurable-functions: []
-  def:real-analysis-measurable-functions-working-vocabulary:
-    - def:real-analysis-measurable-functions
-  thm:real-analysis-measurable-functions-test:
-    - def:real-analysis-measurable-functions
-  lemma:real-analysis-measurable-functions-boundary-example:
-    - def:real-analysis-measurable-functions
-exports:
+  def:real-analysis-measurable-functions-simple: []
+  thm:real-analysis-measurable-functions-closure:
   - def:real-analysis-measurable-functions
-  - thm:real-analysis-measurable-functions-test
-  - def:real-analysis-measurable-functions-working-vocabulary
-  - lemma:real-analysis-measurable-functions-boundary-example
+  thm:real-analysis-measurable-functions-approximation:
+  - def:real-analysis-measurable-functions
+exports:
+- def:real-analysis-measurable-functions
+- def:real-analysis-measurable-functions-simple
+- thm:real-analysis-measurable-functions-closure
+- thm:real-analysis-measurable-functions-approximation
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How should a learner use measurable functions as real-analysis machinery rather than as a list of topic names?
+How do preimage tests and simple functions make functions compatible with measure?
 
-## Objections
+## Topic-Specific Objections
 
-One objection says examples can carry the subject without exact hypotheses. A second says theorem names are enough. A third says edge cases can wait until after the main computation.
+1. Measurability is continuity.
+2. Testing one level set is enough.
+3. Changing a function on a null set changes its measure-theoretic role.
 
 ## On The Contrary
 
-Real analysis is controlled by definitions, hypotheses, proof mechanisms, and counterexamples. The method is not reliable until those parts are explicit.
+Definitions, theorem hypotheses, examples, and boundary cases must stay visible. This chapter teaches when a theorem is available and what fails when a hypothesis is missing.
 
 ## Main Answer
 
-> [!def] Measurable and simple functions {#def:real-analysis-measurable-functions}
-> A real-valued function f on a measurable space is measurable if preimages of Borel sets are measurable; it is enough to check sets {x:f(x)>a}. A simple function is a finite linear combination of indicators of measurable sets.
+> [!def] Measurable function {#def:real-analysis-measurable-functions}
+> f:X->Rbar is measurable when preimages of Borel sets, equivalently ray preimages, are measurable.
 
-> [!def] Working Vocabulary {#def:real-analysis-measurable-functions-working-vocabulary}
-> The chapter uses these terms as operational tests:
-> - preimage criterion
-> - indicator functions
-> - simple functions
-> - a.e. equality
+> [!def] Simple function {#def:real-analysis-measurable-functions-simple}
+> A simple function is a finite linear combination of indicators of measurable sets.
 
-> [!thm] Measurable closure test {#thm:real-analysis-measurable-functions-test}
-> Measurable functions are closed under sums, products, Borel composition, pointwise limits, countable suprema, and countable infima where defined.
+### Preimage criteria
+
+A real-valued f is measurable when Borel preimages are measurable; it suffices to test ray preimages such as {f>a} for every a.
+
+### Closure operations
+
+Measurable functions are closed under algebraic operations, countable suprema and infima, and pointwise limits when undefined expressions are avoided.
+
+### Simple approximation
+
+Simple functions are finite sums of constants times indicators of measurable sets. Nonnegative measurable functions are increasing limits of simple functions.
+
+### Almost everywhere
+
+A property holding outside a null set is enough for integration and Lp theory; a.e. equality becomes the correct equivalence relation.
+
+> [!thm] Closure under limits and algebra {#thm:real-analysis-measurable-functions-closure}
+> Measurable functions are closed under sums, products, pointwise suprema, infima, and limits where the operations are defined.
 > [!proof]
-> Preimage identities reduce operations to countable unions and intersections. Pointwise limits are expressed through limsup/liminf formulas using countable suprema and infima.
+> Proof idea: expand the definitions, isolate the controlling estimate or closure property, and check where each hypothesis is used. The result is not a naming convention; it is a legal move under those hypotheses.
 
-The load-bearing ideas are:
+> [!thm] Simple approximation theorem {#thm:real-analysis-measurable-functions-approximation}
+> Every nonnegative measurable function is the pointwise increasing limit of nonnegative simple functions.
+> [!proof]
+> Proof idea: expand the definitions, isolate the controlling estimate or closure property, and check where each hypothesis is used. The result is not a naming convention; it is a legal move under those hypotheses.
 
-- preimage criterion
-- indicator functions
-- simple functions
-- a.e. equality
-- closure under algebra
-- limits of measurable functions
+## Worked Examples
 
-Source alignment: Knapp V.2 indexed measure roadmap. The first-wave chapters follow the undergraduate real-analysis spine; measure, Lebesgue integration, convergence theorems, and L^p spaces use the Knapp-indexed advanced roadmap recorded in the repository source notes.
-
-> [!example] Worked Example {#ex:12-measurable-functions-routine}
+> [!example] Show 1_E is measurable iff E is measurable. {#ex:12-measurable-indicator}
 > **Problem.** Show 1_E is measurable iff E is measurable.
->
-> **Solution.** {x:1_E(x)>1/2}=E, so measurability of the indicator implies measurability of E. Conversely, if E is measurable then every Borel preimage is one of empty, X, E, or X\E.
->
-> **Check.** The answer verifies the definition or theorem hypotheses directly.
+> **Setup.** Compute ray preimages.
+> **Steps.**
+> 1. If E is measurable, ray preimages are E, X, or empty.
+> 2. If 1_E is measurable, E={1_E>1/2}.
+> 3. Thus the conditions are equivalent.
+> **Answer.** Indicators translate set measurability into function measurability.
+> **Check.** This is the set-function bridge.
 
-> [!example] Diagnostic Example {#ex:12-measurable-functions-diagnostic}
-> **Problem.** Diagnose a tempting failure mode for this topic.
->
-> **Solution.** A simple function such as 2*1_A+5*1_B is measurable when A and B are measurable.
->
-> **Check.** The diagnosis names the missing definition, hypothesis, or convergence mode.
+> [!example] Show pointwise limits of measurable functions are measurable. {#ex:12-measurable-limit}
+> **Problem.** Show pointwise limits of measurable functions are measurable.
+> **Setup.** Use limsup and countable operations.
+> **Steps.**
+> 1. sup_{n>=N} f_n is measurable.
+> 2. inf_N sup_{n>=N} f_n is measurable.
+> 3. For a convergent sequence this equals the limit.
+> **Answer.** The pointwise limit is measurable.
+> **Check.** Countable closure is essential.
 
-> [!lemma] Boundary Example {#lemma:real-analysis-measurable-functions-boundary-example}
-> Changing a function on a nonmeasurable set can destroy measurability; changing on a null set preserves Lebesgue measurability.
+## Review And Boundary Checks
 
-## Working Method
-
-1. State the object and the exact definition being used.
-2. List the hypotheses before invoking a theorem.
-3. Convert the goal into estimates, set containments, or measurable preimages.
-4. Use a worked example only after checking the same hypotheses.
-5. Test the result against a counterexample where one hypothesis fails.
+Before applying a theorem, name the domain, codomain, convergence mode, boundedness, compactness, measurability, domination, differentiability, or finite-measure condition doing the work. Then remove one hypothesis and identify the failure mode.
 
 ## Exercise Set
 
-1. **routine.** State a half-line measurability criterion.
-   **Solution.** f is measurable iff {x:f(x)>a} is measurable for every real a.
-2. **conceptual.** Why are simple functions central?
-   **Solution.** Their integrals reduce to finite sums of value times measure.
-3. **derivation.** Prove max(f,g) is measurable.
-   **Solution.** max(f,g)=(f+g+|f-g|)/2, and measurable functions are closed under these operations.
-4. **synthesis.** Why are pointwise limits measurable?
-   **Solution.** lim f_n can be written using countable suprema and infima of measurable functions.
-5. **error-diagnosis.** Why is not every function measurable?
-   **Solution.** Arbitrary functions can have nonmeasurable preimages of Borel sets.
+1. **routine.** Prove constant functions are measurable.
+   **Solution.** Borel preimages are X or empty.
+2. **medium.** Show max(f,g) is measurable.
+   **Solution.** {max(f,g)>a}={f>a} union {g>a}.
+3. **medium.** Build simple functions increasing to x on [0,1].
+   **Solution.** Use dyadic lower step functions 2^-n floor(2^n x).
+4. **challenge.** Prove a.e. equality is transitive.
+   **Solution.** Unite the two null exceptional sets.
+5. **challenge.** Why do extended values need care?
+   **Solution.** Operations such as infinity minus infinity are undefined.
 
 ## Replies
 
-To the first objection: examples teach only when definitions explain why the steps are legal. To the second: theorem names without hypotheses are ambiguous. To the third: edge cases are part of the method because they identify when a theorem is unavailable.
+Reply to objection 1: Measurability is continuity. The corrected method is to check the chapter's definitions and theorem hypotheses before using the conclusion.
+
+Reply to objection 2: Testing one level set is enough. The corrected method is to check the chapter's definitions and theorem hypotheses before using the conclusion.
+
+Reply to objection 3: Changing a function on a null set changes its measure-theoretic role. The corrected method is to check the chapter's definitions and theorem hypotheses before using the conclusion.

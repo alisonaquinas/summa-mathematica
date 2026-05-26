@@ -6,21 +6,19 @@
       "deps": []
     },
     {
-      "id": "def:real-analysis-real-numbers-working-vocabulary",
-      "deps": [
-        "def:real-analysis-real-numbers"
-      ]
+      "id": "def:real-analysis-real-numbers-supremum-test",
+      "deps": []
     }
   ],
   "theorems": [
     {
-      "id": "thm:real-analysis-real-numbers-test",
+      "id": "thm:real-analysis-real-numbers-archimedean-density",
       "deps": [
         "def:real-analysis-real-numbers"
       ]
     },
     {
-      "id": "lemma:real-analysis-real-numbers-boundary-example",
+      "id": "thm:real-analysis-real-numbers-nested-intervals",
       "deps": [
         "def:real-analysis-real-numbers"
       ]
@@ -28,8 +26,8 @@
   ],
   "exports": [
     "def:real-analysis-real-numbers",
-    "thm:real-analysis-real-numbers-test",
-    "def:real-analysis-real-numbers-working-vocabulary",
-    "lemma:real-analysis-real-numbers-boundary-example"
+    "def:real-analysis-real-numbers-supremum-test",
+    "thm:real-analysis-real-numbers-archimedean-density",
+    "thm:real-analysis-real-numbers-nested-intervals"
   ]
 }

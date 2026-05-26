@@ -1,13 +1,17 @@
-# Source Map: Limits And Continuity
+# Limits And Continuity Source Map
 
-- Primary repo source: `sources/summa-real-analysis/text/real-analysis-repo-derived.txt`, section 3.
-- Supporting docs: `docs/real-analysis-source-notes.md`, `docs/real-analysis-skills.md`, `docs/real-analysis-cross-index.md`, and `docs/real-analysis-glossary.md`.
-- Textbook alignment: Lebl I 3.1-3.4; Trench 2.1-2.2; Knapp II compactness routing.
-- Definition anchor: `def:real-analysis-limits-and-continuity`.
-- Theorem anchor: `thm:real-analysis-limits-and-continuity-test`.
-- Example anchors: `ex:03-limits-and-continuity-routine` and `ex:03-limits-and-continuity-diagnostic`.
-- Exercise anchors: `exr:03-limits-and-continuity-routine`, `exr:03-limits-and-continuity-conceptual`, `exr:03-limits-and-continuity-derivation`, `exr:03-limits-and-continuity-synthesis`, and `exr:03-limits-and-continuity-error-diagnosis`.
+## Clean-Room Source Use
 
-## Rights And Use
+- `real-analysis-repo-derived §3` is the load-bearing repository-owned source note for this chapter.
+- Lebl, Trench, and Knapp are boundary references only; no restricted source prose is copied.
 
-The prose is clean-room synthesis. Source texts are used for scope, sequencing, theorem selection, and boundary checks, not copied exposition.
+## Covered Anchors
+
+- `def:real-analysis-limits-and-continuity`: Limit and continuity
+- `def:real-analysis-limits-and-continuity-uniform`: Uniform continuity
+- `thm:real-analysis-limits-and-continuity-sequential`: Sequential criterion
+- `thm:real-analysis-limits-and-continuity-compact-connected`: EVT, Heine-Cantor, and IVT
+
+## Source Exception
+
+No normalized external PDF text cache is asserted. Local or manifest-listed PDFs are not treated as extracted source prose in this remediation.

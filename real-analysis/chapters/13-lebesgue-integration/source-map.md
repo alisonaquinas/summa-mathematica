@@ -1,13 +1,17 @@
-# Source Map: Lebesgue Integration
+# Lebesgue Integration Source Map
 
-- Primary repo source: `sources/summa-real-analysis/text/real-analysis-repo-derived.txt`, section 13.
-- Supporting docs: `docs/real-analysis-source-notes.md`, `docs/real-analysis-skills.md`, `docs/real-analysis-cross-index.md`, and `docs/real-analysis-glossary.md`.
-- Textbook alignment: Knapp V.3-V.4 indexed measure roadmap.
-- Definition anchor: `def:real-analysis-lebesgue-integration`.
-- Theorem anchor: `thm:real-analysis-lebesgue-integration-test`.
-- Example anchors: `ex:13-lebesgue-integration-routine` and `ex:13-lebesgue-integration-diagnostic`.
-- Exercise anchors: `exr:13-lebesgue-integration-routine`, `exr:13-lebesgue-integration-conceptual`, `exr:13-lebesgue-integration-derivation`, `exr:13-lebesgue-integration-synthesis`, and `exr:13-lebesgue-integration-error-diagnosis`.
+## Clean-Room Source Use
 
-## Rights And Use
+- `real-analysis-repo-derived §13` is the load-bearing repository-owned source note.
+- Lebl, Trench, and Knapp are boundary references only; no restricted source prose is copied.
 
-The prose is clean-room synthesis. Source texts are used for scope, sequencing, theorem selection, and boundary checks, not copied exposition.
+## Covered Anchors
+
+- `def:real-analysis-lebesgue-integration`: Lebesgue integral construction
+- `def:real-analysis-lebesgue-integration-integrable`: Lebesgue integrable function
+- `thm:real-analysis-lebesgue-integration-properties`: Basic integral properties
+- `thm:real-analysis-lebesgue-integration-riemann`: Riemann comparison
+
+## Source Exception
+
+No normalized external PDF text cache is asserted for this chapter.

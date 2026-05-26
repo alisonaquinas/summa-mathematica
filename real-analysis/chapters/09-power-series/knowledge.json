@@ -6,21 +6,19 @@
       "deps": []
     },
     {
-      "id": "def:real-analysis-power-series-working-vocabulary",
-      "deps": [
-        "def:real-analysis-power-series"
-      ]
+      "id": "def:real-analysis-power-series-endpoints",
+      "deps": []
     }
   ],
   "theorems": [
     {
-      "id": "thm:real-analysis-power-series-test",
+      "id": "thm:real-analysis-power-series-radius",
       "deps": [
         "def:real-analysis-power-series"
       ]
     },
     {
-      "id": "lemma:real-analysis-power-series-boundary-example",
+      "id": "thm:real-analysis-power-series-termwise",
       "deps": [
         "def:real-analysis-power-series"
       ]
@@ -28,8 +26,8 @@
   ],
   "exports": [
     "def:real-analysis-power-series",
-    "thm:real-analysis-power-series-test",
-    "def:real-analysis-power-series-working-vocabulary",
-    "lemma:real-analysis-power-series-boundary-example"
+    "def:real-analysis-power-series-endpoints",
+    "thm:real-analysis-power-series-radius",
+    "thm:real-analysis-power-series-termwise"
   ]
 }

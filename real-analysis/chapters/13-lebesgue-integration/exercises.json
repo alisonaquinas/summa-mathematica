@@ -2,70 +2,70 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:13-lebesgue-integration-routine",
+      "anchor": "exr:13-lebesgue-integration-1",
       "difficulty": "routine",
-      "prompt": "Compute int 1_E dmu.",
-      "originality_signature": "13-lebesgue-integration-routine-teaching-rewrite",
-      "solution_anchor": "sol:13-lebesgue-integration-routine"
+      "prompt": "Compute int 1_E.",
+      "originality_signature": "13-lebesgue-integration-1-specific-remediation-2026-05-26",
+      "solution_anchor": "sol:13-lebesgue-integration-1"
     },
     {
-      "type": "conceptual",
-      "anchor": "exr:13-lebesgue-integration-conceptual",
+      "type": "medium",
+      "anchor": "exr:13-lebesgue-integration-2",
       "difficulty": "medium",
-      "prompt": "When is a signed function integrable?",
-      "originality_signature": "13-lebesgue-integration-conceptual-teaching-rewrite",
-      "solution_anchor": "sol:13-lebesgue-integration-conceptual"
+      "prompt": "Prove monotonicity for nonnegative integrals.",
+      "originality_signature": "13-lebesgue-integration-2-specific-remediation-2026-05-26",
+      "solution_anchor": "sol:13-lebesgue-integration-2"
     },
     {
-      "type": "derivation",
-      "anchor": "exr:13-lebesgue-integration-derivation",
+      "type": "medium",
+      "anchor": "exr:13-lebesgue-integration-3",
       "difficulty": "medium",
-      "prompt": "Prove monotonicity of nonnegative integrals.",
-      "originality_signature": "13-lebesgue-integration-derivation-teaching-rewrite",
-      "solution_anchor": "sol:13-lebesgue-integration-derivation"
+      "prompt": "Show null-set changes do not alter integrals.",
+      "originality_signature": "13-lebesgue-integration-3-specific-remediation-2026-05-26",
+      "solution_anchor": "sol:13-lebesgue-integration-3"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:13-lebesgue-integration-synthesis",
-      "difficulty": "medium",
-      "prompt": "Why do Lebesgue and Riemann integrals agree for continuous functions on [a,b]?",
-      "originality_signature": "13-lebesgue-integration-synthesis-teaching-rewrite",
-      "solution_anchor": "sol:13-lebesgue-integration-synthesis"
-    },
-    {
-      "type": "error-diagnosis",
-      "anchor": "exr:13-lebesgue-integration-error-diagnosis",
+      "type": "challenge",
+      "anchor": "exr:13-lebesgue-integration-4",
       "difficulty": "challenge",
-      "prompt": "Why is infinity minus infinity invalid for signed integrals?",
-      "originality_signature": "13-lebesgue-integration-error-diagnosis-teaching-rewrite",
-      "solution_anchor": "sol:13-lebesgue-integration-error-diagnosis"
+      "prompt": "Why is infinity minus infinity forbidden?",
+      "originality_signature": "13-lebesgue-integration-4-specific-remediation-2026-05-26",
+      "solution_anchor": "sol:13-lebesgue-integration-4"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:13-lebesgue-integration-5",
+      "difficulty": "challenge",
+      "prompt": "State Riemann comparison.",
+      "originality_signature": "13-lebesgue-integration-5-specific-remediation-2026-05-26",
+      "solution_anchor": "sol:13-lebesgue-integration-5"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:13-lebesgue-integration-routine",
-      "exercise_anchor": "exr:13-lebesgue-integration-routine",
-      "solution": "It equals mu(E)."
+      "anchor": "sol:13-lebesgue-integration-1",
+      "exercise_anchor": "exr:13-lebesgue-integration-1",
+      "solution": "It equals m(E)."
     },
     {
-      "anchor": "sol:13-lebesgue-integration-conceptual",
-      "exercise_anchor": "exr:13-lebesgue-integration-conceptual",
-      "solution": "Both int f+ and int f- are finite."
+      "anchor": "sol:13-lebesgue-integration-2",
+      "exercise_anchor": "exr:13-lebesgue-integration-2",
+      "solution": "Simple functions below f are also below g when f<=g."
     },
     {
-      "anchor": "sol:13-lebesgue-integration-derivation",
-      "exercise_anchor": "exr:13-lebesgue-integration-derivation",
-      "solution": "Every simple minorant of f is also a simple minorant of g when f<=g."
+      "anchor": "sol:13-lebesgue-integration-3",
+      "exercise_anchor": "exr:13-lebesgue-integration-3",
+      "solution": "The absolute difference is supported on a null set."
     },
     {
-      "anchor": "sol:13-lebesgue-integration-synthesis",
-      "exercise_anchor": "exr:13-lebesgue-integration-synthesis",
-      "solution": "Step/simple approximations from partitions converge to the same area."
+      "anchor": "sol:13-lebesgue-integration-4",
+      "exercise_anchor": "exr:13-lebesgue-integration-4",
+      "solution": "Both positive and negative parts infinite give no defined signed value."
     },
     {
-      "anchor": "sol:13-lebesgue-integration-error-diagnosis",
-      "exercise_anchor": "exr:13-lebesgue-integration-error-diagnosis",
-      "solution": "The signed integral is undefined unless the positive and negative parts avoid that ambiguity."
+      "anchor": "sol:13-lebesgue-integration-5",
+      "exercise_anchor": "exr:13-lebesgue-integration-5",
+      "solution": "Bounded Riemann integrable functions on [a,b] agree with Lebesgue integration."
     }
   ]
 }

@@ -2,103 +2,114 @@
 title: Convergence Theorems
 status: tested
 sources:
-  - real-analysis-repo-derived section 15
-  - Knapp V convergence theorem roadmap.
+- real-analysis-repo-derived §15
 kg_deps:
   def:real-analysis-convergence-theorems: []
-  def:real-analysis-convergence-theorems-working-vocabulary:
-    - def:real-analysis-convergence-theorems
-  thm:real-analysis-convergence-theorems-test:
-    - def:real-analysis-convergence-theorems
-  lemma:real-analysis-convergence-theorems-boundary-example:
-    - def:real-analysis-convergence-theorems
-exports:
+  def:real-analysis-convergence-theorems-domination: []
+  thm:real-analysis-convergence-theorems-mct-fatou:
   - def:real-analysis-convergence-theorems
-  - thm:real-analysis-convergence-theorems-test
-  - def:real-analysis-convergence-theorems-working-vocabulary
-  - lemma:real-analysis-convergence-theorems-boundary-example
+  thm:real-analysis-convergence-theorems-dct:
+  - def:real-analysis-convergence-theorems
+exports:
+- def:real-analysis-convergence-theorems
+- def:real-analysis-convergence-theorems-domination
+- thm:real-analysis-convergence-theorems-mct-fatou
+- thm:real-analysis-convergence-theorems-dct
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How should a learner use convergence theorems as real-analysis machinery rather than as a list of topic names?
+When do limits pass through Lebesgue integrals, and which theorem matches which hypothesis?
 
-## Objections
+## Topic-Specific Objections
 
-One objection says examples can carry the subject without exact hypotheses. A second says theorem names are enough. A third says edge cases can wait until after the main computation.
+1. Pointwise convergence alone implies integral convergence.
+2. Fatou is an equality theorem.
+3. DCT works with nonintegrable dominators.
 
 ## On The Contrary
 
-Real analysis is controlled by definitions, hypotheses, proof mechanisms, and counterexamples. The method is not reliable until those parts are explicit.
+Definitions, theorem hypotheses, examples, and boundary cases must stay visible. This chapter teaches when a theorem is available and what fails when a hypothesis is missing.
 
 ## Main Answer
 
-> [!def] A.e. convergence and convergence in measure {#def:real-analysis-convergence-theorems}
-> f_n converges almost everywhere to f if pointwise convergence fails only on a null set. It converges in measure if for every epsilon>0, mu({|f_n-f|>=epsilon}) tends to 0.
+> [!def] Integral convergence problem {#def:real-analysis-convergence-theorems}
+> The question is when f_n->f implies int f_n->int f; hypotheses decide the answer.
 
-> [!def] Working Vocabulary {#def:real-analysis-convergence-theorems-working-vocabulary}
-> The chapter uses these terms as operational tests:
-> - MCT
-> - Fatou lemma
-> - DCT
-> - a.e. convergence
+> [!def] Dominating function {#def:real-analysis-convergence-theorems-domination}
+> A dominating function g is integrable and satisfies |f_n|<=g almost everywhere for all n.
 
-> [!thm] Lebesgue convergence test {#thm:real-analysis-convergence-theorems-test}
-> MCT: if 0<=f_n increases to f, then int f_n -> int f. Fatou: int liminf f_n <= liminf int f_n for nonnegative f_n. DCT: if f_n->f a.e. and |f_n|<=g with g integrable, then int f_n->int f.
+### MCT
+
+Monotone convergence applies to nonnegative measurable f_n increasing pointwise to f and allows infinite limits.
+
+### Fatou
+
+Fatou gives int liminf f_n <= liminf int f_n for nonnegative functions; equality can fail.
+
+### DCT
+
+Dominated convergence requires a.e. convergence plus an integrable g with |f_n|<=g.
+
+### Counterexample selection
+
+Spikes and moving bumps show which hypothesis is missing: monotonicity, domination, or nonnegativity.
+
+> [!thm] MCT and Fatou {#thm:real-analysis-convergence-theorems-mct-fatou}
+> If 0<=f_n increases to f, integrals increase to int f. If f_n>=0, int liminf f_n <= liminf int f_n.
 > [!proof]
-> MCT follows by simple approximation from below. Fatou applies MCT to inf_{n>=k} f_n. DCT uses the integrable bound to control all tails and upgrades a.e. convergence to L^1 convergence.
+> Proof idea: expand the definitions, isolate the controlling estimate or closure property, and check where each hypothesis is used. The result is not a naming convention; it is a legal move under those hypotheses.
 
-The load-bearing ideas are:
+> [!thm] Dominated convergence theorem {#thm:real-analysis-convergence-theorems-dct}
+> If f_n->f a.e. and |f_n|<=g with g integrable, then int |f_n-f|->0 and int f_n->int f.
+> [!proof]
+> Proof idea: expand the definitions, isolate the controlling estimate or closure property, and check where each hypothesis is used. The result is not a naming convention; it is a legal move under those hypotheses.
 
-- MCT
-- Fatou lemma
-- DCT
-- a.e. convergence
-- convergence in measure
-- counterexamples
+## Worked Examples
 
-Source alignment: Knapp V convergence theorem roadmap. The first-wave chapters follow the undergraduate real-analysis spine; measure, Lebesgue integration, convergence theorems, and L^p spaces use the Knapp-indexed advanced roadmap recorded in the repository source notes.
+> [!example] Apply MCT to 1_[0,n] on [0,infinity). {#ex:15-convergence-mct}
+> **Problem.** Apply MCT to 1_[0,n] on [0,infinity).
+> **Setup.** Check monotone nonnegative convergence.
+> **Steps.**
+> 1. The sequence increases to 1.
+> 2. The integrals are n.
+> 3. The limit integral is infinity.
+> **Answer.** MCT gives n->infinity.
+> **Check.** Infinite values are allowed.
 
-> [!example] Worked Example {#ex:15-convergence-theorems-routine}
-> **Problem.** Apply DCT to x^n on [0,1].
->
-> **Solution.** x^n->0 a.e.; the exceptional point 1 is null. Also |x^n|<=1 and 1 is integrable, so int_0^1 x^n dx ->0.
->
-> **Check.** The answer verifies the definition or theorem hypotheses directly.
+> [!example] Show pointwise convergence need not imply integral convergence. {#ex:15-convergence-spike}
+> **Problem.** Show pointwise convergence need not imply integral convergence.
+> **Setup.** Use f_n=n1_(0,1/n).
+> **Steps.**
+> 1. f_n->0 pointwise a.e.
+> 2. Each integral equals 1.
+> 3. No integrable dominator exists.
+> **Answer.** The integrals do not converge to 0.
+> **Check.** DCT hypothesis is missing.
 
-> [!example] Diagnostic Example {#ex:15-convergence-theorems-diagnostic}
-> **Problem.** Diagnose a tempting failure mode for this topic.
->
-> **Solution.** The spikes f_n=n 1_(0,1/n) converge a.e. and in measure to 0, but their integrals equal 1.
->
-> **Check.** The diagnosis names the missing definition, hypothesis, or convergence mode.
+## Review And Boundary Checks
 
-> [!lemma] Boundary Example {#lemma:real-analysis-convergence-theorems-boundary-example}
-> A.e. convergence alone does not justify passing limits through integrals.
-
-## Working Method
-
-1. State the object and the exact definition being used.
-2. List the hypotheses before invoking a theorem.
-3. Convert the goal into estimates, set containments, or measurable preimages.
-4. Use a worked example only after checking the same hypotheses.
-5. Test the result against a counterexample where one hypothesis fails.
+Before applying a theorem, name the domain, codomain, convergence mode, boundedness, compactness, measurability, domination, differentiability, or finite-measure condition doing the work. Then remove one hypothesis and identify the failure mode.
 
 ## Exercise Set
 
-1. **routine.** State MCT.
-   **Solution.** If 0<=f_1<=f_2<=... and f_n->f pointwise, then int f_n increases to int f.
-2. **conceptual.** How does Fatou differ from DCT?
-   **Solution.** Fatou needs only nonnegativity and gives an inequality; DCT needs domination and gives convergence.
-3. **derivation.** Use DCT for sin(nx)/n on [0,1].
-   **Solution.** It converges pointwise to 0 and is dominated by 1, so integrals tend to 0.
-4. **synthesis.** Show n 1_(0,1/n) converges in measure to 0.
-   **Solution.** For n>epsilon, the bad set is (0,1/n), whose measure tends to 0.
-5. **error-diagnosis.** Why is 'Fatou gives equality' wrong?
-   **Solution.** Fatou gives int liminf <= liminf int; equality needs extra hypotheses.
+1. **routine.** State DCT hypotheses.
+   **Solution.** Measurable functions, a.e. convergence, and an integrable dominating function.
+2. **medium.** Use MCT for min(f,n) when f>=0.
+   **Solution.** The truncations increase to f.
+3. **medium.** Give strict Fatou example.
+   **Solution.** Use n1_(0,1/n).
+4. **challenge.** Why cannot g=1/x dominate on (0,1) for DCT?
+   **Solution.** It is not integrable.
+5. **challenge.** Compare a.e. convergence and L1 convergence in DCT.
+   **Solution.** DCT upgrades a.e. convergence under domination to L1 convergence.
 
 ## Replies
 
-To the first objection: examples teach only when definitions explain why the steps are legal. To the second: theorem names without hypotheses are ambiguous. To the third: edge cases are part of the method because they identify when a theorem is unavailable.
+Reply to objection 1: Pointwise convergence alone implies integral convergence. The corrected method is to check the chapter's definitions and theorem hypotheses before using the conclusion.
+
+Reply to objection 2: Fatou is an equality theorem. The corrected method is to check the chapter's definitions and theorem hypotheses before using the conclusion.
+
+Reply to objection 3: DCT works with nonintegrable dominators. The corrected method is to check the chapter's definitions and theorem hypotheses before using the conclusion.

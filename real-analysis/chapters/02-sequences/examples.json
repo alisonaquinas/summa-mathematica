@@ -1,22 +1,26 @@
 [
   {
-    "id": "ex:02-sequences-routine",
-    "problem": "Prove 1/n converges to 0.",
-    "setup": "Use Convergence and Cauchy sequence.",
+    "id": "ex:02-sequences-geometric",
+    "problem": "Prove r^n->0 for |r|<1.",
+    "setup": "Convert the ratio into an epsilon-N estimate.",
     "steps": [
-      "Given epsilon>0, choose N>1/epsilon. If n>=N then |1/n-0|<=1/N<epsilon."
+      "Let c=1/|r|>1.",
+      "Choose N so c^n>1/epsilon for n>=N.",
+      "Then |r^n|<epsilon."
     ],
-    "answer": "Given epsilon>0, choose N>1/epsilon. If n>=N then |1/n-0|<=1/N<epsilon.",
-    "check": "Definition and hypotheses verified."
+    "answer": "r^n converges to 0.",
+    "check": "The same N controls all later n."
   },
   {
-    "id": "ex:02-sequences-diagnostic",
-    "problem": "Diagnose a common failure mode.",
-    "setup": "Remove or misuse one hypothesis.",
+    "id": "ex:02-sequences-limsup",
+    "problem": "Compute limsup and liminf of (-1)^n+1/n.",
+    "setup": "Separate even and odd subsequences.",
     "steps": [
-      "For a_n=(-1)^n+1/n, even terms tend to 1 and odd terms tend to -1, so limsup=1, liminf=-1, and the sequence diverges."
+      "Even terms tend to 1.",
+      "Odd terms tend to -1.",
+      "Tail envelopes tend to those values."
     ],
-    "answer": "For a_n=(-1)^n+1/n, even terms tend to 1 and odd terms tend to -1, so limsup=1, liminf=-1, and the sequence diverges.",
-    "check": "The failed hypothesis is identified."
+    "answer": "limsup=1 and liminf=-1.",
+    "check": "Unequal envelopes prove divergence."
   }
 ]

@@ -1,13 +1,17 @@
-# Source Map: Lebesgue Measure
+# Lebesgue Measure Source Map
 
-- Primary repo source: `sources/summa-real-analysis/text/real-analysis-repo-derived.txt`, section 11.
-- Supporting docs: `docs/real-analysis-source-notes.md`, `docs/real-analysis-skills.md`, `docs/real-analysis-cross-index.md`, and `docs/real-analysis-glossary.md`.
-- Textbook alignment: Knapp V-VI indexed measure roadmap.
-- Definition anchor: `def:real-analysis-lebesgue-measure`.
-- Theorem anchor: `thm:real-analysis-lebesgue-measure-test`.
-- Example anchors: `ex:11-lebesgue-measure-routine` and `ex:11-lebesgue-measure-diagnostic`.
-- Exercise anchors: `exr:11-lebesgue-measure-routine`, `exr:11-lebesgue-measure-conceptual`, `exr:11-lebesgue-measure-derivation`, `exr:11-lebesgue-measure-synthesis`, and `exr:11-lebesgue-measure-error-diagnosis`.
+## Clean-Room Source Use
 
-## Rights And Use
+- `real-analysis-repo-derived §11` is the load-bearing repository-owned source note.
+- Lebl, Trench, and Knapp are boundary references only; no restricted source prose is copied.
 
-The prose is clean-room synthesis. Source texts are used for scope, sequencing, theorem selection, and boundary checks, not copied exposition.
+## Covered Anchors
+
+- `def:real-analysis-lebesgue-measure`: Lebesgue outer measure
+- `def:real-analysis-lebesgue-measure-caratheodory`: Caratheodory measurable set
+- `thm:real-analysis-lebesgue-measure-sigma`: Measurable sets form a complete sigma-algebra
+- `thm:real-analysis-lebesgue-measure-properties`: Measure properties
+
+## Source Exception
+
+No normalized external PDF text cache is asserted for this chapter.

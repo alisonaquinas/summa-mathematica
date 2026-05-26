@@ -2,70 +2,70 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:07-sequences-of-functions-routine",
+      "anchor": "exr:07-sequences-of-functions-1",
       "difficulty": "routine",
-      "prompt": "State the quantifier difference between pointwise and uniform convergence.",
-      "originality_signature": "07-sequences-of-functions-routine-teaching-rewrite",
-      "solution_anchor": "sol:07-sequences-of-functions-routine"
+      "prompt": "Show x^n->0 uniformly on [0,a] for a<1.",
+      "originality_signature": "07-sequences-of-functions-1-specific-remediation-2026-05-26",
+      "solution_anchor": "sol:07-sequences-of-functions-1"
     },
     {
-      "type": "conceptual",
-      "anchor": "exr:07-sequences-of-functions-conceptual",
+      "type": "medium",
+      "anchor": "exr:07-sequences-of-functions-2",
       "difficulty": "medium",
-      "prompt": "Why does discontinuous limit prove non-uniform convergence here?",
-      "originality_signature": "07-sequences-of-functions-conceptual-teaching-rewrite",
-      "solution_anchor": "sol:07-sequences-of-functions-conceptual"
+      "prompt": "Give pointwise continuous approximants with discontinuous limit.",
+      "originality_signature": "07-sequences-of-functions-2-specific-remediation-2026-05-26",
+      "solution_anchor": "sol:07-sequences-of-functions-2"
     },
     {
-      "type": "derivation",
-      "anchor": "exr:07-sequences-of-functions-derivation",
+      "type": "medium",
+      "anchor": "exr:07-sequences-of-functions-3",
       "difficulty": "medium",
-      "prompt": "Prove x/n ->0 uniformly on [0,10].",
-      "originality_signature": "07-sequences-of-functions-derivation-teaching-rewrite",
-      "solution_anchor": "sol:07-sequences-of-functions-derivation"
+      "prompt": "Prove uniform convergence implies pointwise convergence.",
+      "originality_signature": "07-sequences-of-functions-3-specific-remediation-2026-05-26",
+      "solution_anchor": "sol:07-sequences-of-functions-3"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:07-sequences-of-functions-synthesis",
-      "difficulty": "medium",
-      "prompt": "Use uniform Cauchy for sum x^n/n^2 on [0,1].",
-      "originality_signature": "07-sequences-of-functions-synthesis-teaching-rewrite",
-      "solution_anchor": "sol:07-sequences-of-functions-synthesis"
-    },
-    {
-      "type": "error-diagnosis",
-      "anchor": "exr:07-sequences-of-functions-error-diagnosis",
+      "type": "challenge",
+      "anchor": "exr:07-sequences-of-functions-4",
       "difficulty": "challenge",
-      "prompt": "Why is 'x^n->0 for x<1' not uniform on [0,1]?",
-      "originality_signature": "07-sequences-of-functions-error-diagnosis-teaching-rewrite",
-      "solution_anchor": "sol:07-sequences-of-functions-error-diagnosis"
+      "prompt": "Use uniform Cauchy for sum x^k/2^k on [-1,1].",
+      "originality_signature": "07-sequences-of-functions-4-specific-remediation-2026-05-26",
+      "solution_anchor": "sol:07-sequences-of-functions-4"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:07-sequences-of-functions-5",
+      "difficulty": "challenge",
+      "prompt": "Why is completeness needed for uniform Cauchy?",
+      "originality_signature": "07-sequences-of-functions-5-specific-remediation-2026-05-26",
+      "solution_anchor": "sol:07-sequences-of-functions-5"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:07-sequences-of-functions-routine",
-      "exercise_anchor": "exr:07-sequences-of-functions-routine",
-      "solution": "Pointwise allows N to depend on x; uniform chooses N before x."
+      "anchor": "sol:07-sequences-of-functions-1",
+      "exercise_anchor": "exr:07-sequences-of-functions-1",
+      "solution": "sup x^n=a^n->0."
     },
     {
-      "anchor": "sol:07-sequences-of-functions-conceptual",
-      "exercise_anchor": "exr:07-sequences-of-functions-conceptual",
-      "solution": "Uniform limits of continuous functions are continuous."
+      "anchor": "sol:07-sequences-of-functions-2",
+      "exercise_anchor": "exr:07-sequences-of-functions-2",
+      "solution": "Use x^n on [0,1]."
     },
     {
-      "anchor": "sol:07-sequences-of-functions-derivation",
-      "exercise_anchor": "exr:07-sequences-of-functions-derivation",
-      "solution": "sup |x/n|=10/n, so choose N>10/epsilon."
+      "anchor": "sol:07-sequences-of-functions-3",
+      "exercise_anchor": "exr:07-sequences-of-functions-3",
+      "solution": "The sup bound controls each fixed x."
     },
     {
-      "anchor": "sol:07-sequences-of-functions-synthesis",
-      "exercise_anchor": "exr:07-sequences-of-functions-synthesis",
-      "solution": "Tails are bounded by tails of sum 1/n^2, which go to 0."
+      "anchor": "sol:07-sequences-of-functions-4",
+      "exercise_anchor": "exr:07-sequences-of-functions-4",
+      "solution": "Tails are bounded by a geometric tail independent of x."
     },
     {
-      "anchor": "sol:07-sequences-of-functions-error-diagnosis",
-      "exercise_anchor": "exr:07-sequences-of-functions-error-diagnosis",
-      "solution": "Points near 1 move with n and keep x^n away from 0."
+      "anchor": "sol:07-sequences-of-functions-5",
+      "exercise_anchor": "exr:07-sequences-of-functions-5",
+      "solution": "Pointwise Cauchy limits must exist in the codomain."
     }
   ]
 }

@@ -1,22 +1,26 @@
 [
   {
-    "id": "ex:13-lebesgue-integration-routine",
-    "problem": "Compute int (3*1_[0,2]+5*1_[2,4]) dm.",
-    "setup": "Use Lebesgue integral construction.",
+    "id": "ex:13-integral-simple",
+    "problem": "Compute int(3 1_[0,2] + 5 1_[2,3]).",
+    "setup": "Refine overlap at one point.",
     "steps": [
-      "The shared endpoint has measure zero. The integral is 3*2+5*2=16."
+      "The overlap has measure zero.",
+      "Use disjoint pieces [0,2) and [2,3].",
+      "Compute 3*2+5*1."
     ],
-    "answer": "The shared endpoint has measure zero. The integral is 3*2+5*2=16.",
-    "check": "Definition and hypotheses verified."
+    "answer": "The integral is 11.",
+    "check": "Null overlaps do not change the value."
   },
   {
-    "id": "ex:13-lebesgue-integration-diagnostic",
-    "problem": "Diagnose a common failure mode.",
-    "setup": "Remove or misuse one hypothesis.",
+    "id": "ex:13-integral-rationals",
+    "problem": "Compute int_[0,1] 1_Q.",
+    "setup": "Use the null set Q cap [0,1].",
     "steps": [
-      "1_Q on [0,1] has Lebesgue integral 0 because Q cap [0,1] has measure zero."
+      "The integrand is an indicator.",
+      "The measurable set has measure zero.",
+      "The integral of an indicator is the measure."
     ],
-    "answer": "1_Q on [0,1] has Lebesgue integral 0 because Q cap [0,1] has measure zero.",
-    "check": "The failed hypothesis is identified."
+    "answer": "The integral is 0.",
+    "check": "This contrasts with Riemann nonintegrability."
   }
 ]

@@ -6,21 +6,19 @@
       "deps": []
     },
     {
-      "id": "def:real-analysis-limits-and-continuity-working-vocabulary",
-      "deps": [
-        "def:real-analysis-limits-and-continuity"
-      ]
+      "id": "def:real-analysis-limits-and-continuity-uniform",
+      "deps": []
     }
   ],
   "theorems": [
     {
-      "id": "thm:real-analysis-limits-and-continuity-test",
+      "id": "thm:real-analysis-limits-and-continuity-sequential",
       "deps": [
         "def:real-analysis-limits-and-continuity"
       ]
     },
     {
-      "id": "lemma:real-analysis-limits-and-continuity-boundary-example",
+      "id": "thm:real-analysis-limits-and-continuity-compact-connected",
       "deps": [
         "def:real-analysis-limits-and-continuity"
       ]
@@ -28,8 +26,8 @@
   ],
   "exports": [
     "def:real-analysis-limits-and-continuity",
-    "thm:real-analysis-limits-and-continuity-test",
-    "def:real-analysis-limits-and-continuity-working-vocabulary",
-    "lemma:real-analysis-limits-and-continuity-boundary-example"
+    "def:real-analysis-limits-and-continuity-uniform",
+    "thm:real-analysis-limits-and-continuity-sequential",
+    "thm:real-analysis-limits-and-continuity-compact-connected"
   ]
 }

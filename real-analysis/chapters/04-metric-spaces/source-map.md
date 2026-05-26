@@ -1,13 +1,17 @@
-# Source Map: Metric Spaces
+# Metric Spaces Source Map
 
-- Primary repo source: `sources/summa-real-analysis/text/real-analysis-repo-derived.txt`, section 4.
-- Supporting docs: `docs/real-analysis-source-notes.md`, `docs/real-analysis-skills.md`, `docs/real-analysis-cross-index.md`, and `docs/real-analysis-glossary.md`.
-- Textbook alignment: Lebl I 7; Trench 8; Knapp II.
-- Definition anchor: `def:real-analysis-metric-spaces`.
-- Theorem anchor: `thm:real-analysis-metric-spaces-test`.
-- Example anchors: `ex:04-metric-spaces-routine` and `ex:04-metric-spaces-diagnostic`.
-- Exercise anchors: `exr:04-metric-spaces-routine`, `exr:04-metric-spaces-conceptual`, `exr:04-metric-spaces-derivation`, `exr:04-metric-spaces-synthesis`, and `exr:04-metric-spaces-error-diagnosis`.
+## Clean-Room Source Use
 
-## Rights And Use
+- `real-analysis-repo-derived §4` is the load-bearing repository-owned source note for this chapter.
+- Lebl, Trench, and Knapp are boundary references only; no restricted source prose is copied.
 
-The prose is clean-room synthesis. Source texts are used for scope, sequencing, theorem selection, and boundary checks, not copied exposition.
+## Covered Anchors
+
+- `def:real-analysis-metric-spaces`: Metric space
+- `def:real-analysis-metric-spaces-topology`: Metric topology
+- `thm:real-analysis-metric-spaces-compactness`: Metric compactness criteria
+- `thm:real-analysis-metric-spaces-banach`: Banach fixed point theorem
+
+## Source Exception
+
+No normalized external PDF text cache is asserted. Local or manifest-listed PDFs are not treated as extracted source prose in this remediation.

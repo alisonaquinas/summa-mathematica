@@ -6,21 +6,19 @@
       "deps": []
     },
     {
-      "id": "def:real-analysis-lp-spaces-working-vocabulary",
-      "deps": [
-        "def:real-analysis-lp-spaces"
-      ]
+      "id": "def:real-analysis-lp-spaces-essential-supremum",
+      "deps": []
     }
   ],
   "theorems": [
     {
-      "id": "thm:real-analysis-lp-spaces-test",
+      "id": "thm:real-analysis-lp-spaces-holder-minkowski",
       "deps": [
         "def:real-analysis-lp-spaces"
       ]
     },
     {
-      "id": "lemma:real-analysis-lp-spaces-boundary-example",
+      "id": "thm:real-analysis-lp-spaces-completeness",
       "deps": [
         "def:real-analysis-lp-spaces"
       ]
@@ -28,8 +26,8 @@
   ],
   "exports": [
     "def:real-analysis-lp-spaces",
-    "thm:real-analysis-lp-spaces-test",
-    "def:real-analysis-lp-spaces-working-vocabulary",
-    "lemma:real-analysis-lp-spaces-boundary-example"
+    "def:real-analysis-lp-spaces-essential-supremum",
+    "thm:real-analysis-lp-spaces-holder-minkowski",
+    "thm:real-analysis-lp-spaces-completeness"
   ]
 }

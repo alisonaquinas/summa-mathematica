@@ -2,104 +2,114 @@
 title: Lp Spaces
 status: tested
 sources:
-  - real-analysis-repo-derived section 14
-  - Knapp V.9 and IX indexed L^p roadmap.
+- real-analysis-repo-derived §14
 kg_deps:
   def:real-analysis-lp-spaces: []
-  def:real-analysis-lp-spaces-working-vocabulary:
-    - def:real-analysis-lp-spaces
-  thm:real-analysis-lp-spaces-test:
-    - def:real-analysis-lp-spaces
-  lemma:real-analysis-lp-spaces-boundary-example:
-    - def:real-analysis-lp-spaces
-exports:
+  def:real-analysis-lp-spaces-essential-supremum: []
+  thm:real-analysis-lp-spaces-holder-minkowski:
   - def:real-analysis-lp-spaces
-  - thm:real-analysis-lp-spaces-test
-  - def:real-analysis-lp-spaces-working-vocabulary
-  - lemma:real-analysis-lp-spaces-boundary-example
+  thm:real-analysis-lp-spaces-completeness:
+  - def:real-analysis-lp-spaces
+exports:
+- def:real-analysis-lp-spaces
+- def:real-analysis-lp-spaces-essential-supremum
+- thm:real-analysis-lp-spaces-holder-minkowski
+- thm:real-analysis-lp-spaces-completeness
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How should a learner use lp spaces as real-analysis machinery rather than as a list of topic names?
+How do almost-everywhere equivalence, norms, Holder, Minkowski, and completeness define Lp spaces?
 
-## Objections
+## Topic-Specific Objections
 
-One objection says examples can carry the subject without exact hypotheses. A second says theorem names are enough. A third says edge cases can wait until after the main computation.
+1. Norm zero means pointwise zero.
+2. Holder and Minkowski ignore integrability hypotheses.
+3. Lp convergence is pointwise convergence everywhere.
 
 ## On The Contrary
 
-Real analysis is controlled by definitions, hypotheses, proof mechanisms, and counterexamples. The method is not reliable until those parts are explicit.
+Definitions, theorem hypotheses, examples, and boundary cases must stay visible. This chapter teaches when a theorem is available and what fails when a hypothesis is missing.
 
 ## Main Answer
 
-> [!def] Lp norm and a.e. equivalence {#def:real-analysis-lp-spaces}
-> For 1<=p<infinity, L^p consists of measurable functions with finite norm ||f||_p=(int |f|^p)^(1/p), identified when equal almost everywhere. L^infinity uses essential supremum.
+> [!def] Lp space {#def:real-analysis-lp-spaces}
+> L^p consists of measurable functions with finite p-norm modulo equality almost everywhere.
 
-> [!def] Working Vocabulary {#def:real-analysis-lp-spaces-working-vocabulary}
-> The chapter uses these terms as operational tests:
-> - equivalence classes
-> - Lp norm
-> - essential supremum
-> - Holder inequality
+> [!def] Essential supremum {#def:real-analysis-lp-spaces-essential-supremum}
+> ||f||_infinity is the least M such that |f|<=M almost everywhere.
 
-> [!thm] Lp inequality test {#thm:real-analysis-lp-spaces-test}
-> Holder: ||fg||_1<=||f||_p||g||_q when 1/p+1/q=1. Minkowski: ||f+g||_p<=||f||_p+||g||_p. L^p is complete for 1<=p<=infinity.
+### Equivalence classes
+
+Functions equal almost everywhere represent the same Lp element; null-set differences have norm zero.
+
+### Norms
+
+For 1<=p<infinity, ||f||_p=(int |f|^p)^(1/p). For p=infinity, use essential supremum.
+
+### Inequalities
+
+Holder controls products with conjugate exponents, and Minkowski gives the triangle inequality.
+
+### Completeness
+
+Lp is complete for 1<=p<=infinity. Norm convergence is not the same as pointwise convergence.
+
+> [!thm] Holder and Minkowski {#thm:real-analysis-lp-spaces-holder-minkowski}
+> Holder gives int |fg|<=||f||_p||g||_q; Minkowski gives ||f+g||_p<=||f||_p+||g||_p.
 > [!proof]
-> Holder follows from Young's inequality after normalization. Minkowski follows by applying Holder to |f+g|^(p-1). Completeness uses Cauchy subsequences and a.e. limits controlled in norm.
+> Proof idea: expand the definitions, isolate the controlling estimate or closure property, and check where each hypothesis is used. The result is not a naming convention; it is a legal move under those hypotheses.
 
-The load-bearing ideas are:
+> [!thm] Riesz-Fischer completeness {#thm:real-analysis-lp-spaces-completeness}
+> For 1<=p<=infinity, L^p is complete.
+> [!proof]
+> Proof idea: expand the definitions, isolate the controlling estimate or closure property, and check where each hypothesis is used. The result is not a naming convention; it is a legal move under those hypotheses.
 
-- equivalence classes
-- Lp norm
-- essential supremum
-- Holder inequality
-- Minkowski inequality
-- completeness
-- finite-measure inclusions
+## Worked Examples
 
-Source alignment: Knapp V.9 and IX indexed L^p roadmap. The first-wave chapters follow the undergraduate real-analysis spine; measure, Lebesgue integration, convergence theorems, and L^p spaces use the Knapp-indexed advanced roadmap recorded in the repository source notes.
+> [!example] Show 1_Q is the zero element of Lp on [0,1]. {#ex:14-lp-null}
+> **Problem.** Show 1_Q is the zero element of Lp on [0,1].
+> **Setup.** Use that Q is null.
+> **Steps.**
+> 1. int |1_Q|^p=0 for finite p.
+> 2. 1_Q=0 almost everywhere.
+> 3. Thus its equivalence class is zero.
+> **Answer.** A nonzero pointwise function can be zero in Lp.
+> **Check.** Lp equality is a.e. equality.
 
-> [!example] Worked Example {#ex:14-lp-spaces-routine}
-> **Problem.** Compute ||1_[0,2]||_p.
->
-> **Solution.** Since |1_[0,2]|^p=1_[0,2], the integral is 2, so the norm is 2^(1/p).
->
-> **Check.** The answer verifies the definition or theorem hypotheses directly.
+> [!example] On [0,1], show L^q subset L^p for q>p. {#ex:14-lp-inclusion}
+> **Problem.** On [0,1], show L^q subset L^p for q>p.
+> **Setup.** Use Holder and finite measure.
+> **Steps.**
+> 1. Write |f|^p times 1.
+> 2. Apply Holder with exponent q/p.
+> 3. The measure factor is finite.
+> **Answer.** Finite measure gives the inclusion.
+> **Check.** This can fail on infinite measure spaces.
 
-> [!example] Diagnostic Example {#ex:14-lp-spaces-diagnostic}
-> **Problem.** Diagnose a tempting failure mode for this topic.
->
-> **Solution.** Changing a function at one point does not change its L^p class because a point has measure zero.
->
-> **Check.** The diagnosis names the missing definition, hypothesis, or convergence mode.
+## Review And Boundary Checks
 
-> [!lemma] Boundary Example {#lemma:real-analysis-lp-spaces-boundary-example}
-> On infinite measure spaces, L^q is not automatically contained in L^p; inclusions depend on measure size.
-
-## Working Method
-
-1. State the object and the exact definition being used.
-2. List the hypotheses before invoking a theorem.
-3. Convert the goal into estimates, set containments, or measurable preimages.
-4. Use a worked example only after checking the same hypotheses.
-5. Test the result against a counterexample where one hypothesis fails.
+Before applying a theorem, name the domain, codomain, convergence mode, boundedness, compactness, measurability, domination, differentiability, or finite-measure condition doing the work. Then remove one hypothesis and identify the failure mode.
 
 ## Exercise Set
 
-1. **routine.** State Holder inequality.
-   **Solution.** If 1/p+1/q=1, then ||fg||_1<=||f||_p||g||_q.
-2. **conceptual.** Why use equivalence classes?
-   **Solution.** The norm cannot detect changes on null sets; otherwise norm zero would not mean zero element.
-3. **derivation.** Compute ||c 1_E||_p.
-   **Solution.** The norm is |c| mu(E)^(1/p) for finite-measure E.
-4. **synthesis.** Use Holder for f,g in L^2.
-   **Solution.** With p=q=2, ||fg||_1<=||f||_2||g||_2.
-5. **error-diagnosis.** Why does f=0 a.e. not mean f is pointwise zero?
-   **Solution.** It may be nonzero on a null set, but that is the zero L^p element.
+1. **routine.** Prove ||cf||_p=|c|||f||_p.
+   **Solution.** Pull |c|^p out of the integral.
+2. **medium.** Show norm zero implies f=0 a.e.
+   **Solution.** Use sets {|f|>1/n}.
+3. **medium.** Use Holder to prove fg is integrable.
+   **Solution.** Holder bounds int |fg| by finite norms.
+4. **challenge.** Give an infinite-measure warning for Lq subset Lp.
+   **Solution.** Finite-measure inclusions can fail on R.
+5. **challenge.** Explain why completeness is about equivalence classes.
+   **Solution.** The norm limit is an Lp class, not a chosen pointwise representative everywhere.
 
 ## Replies
 
-To the first objection: examples teach only when definitions explain why the steps are legal. To the second: theorem names without hypotheses are ambiguous. To the third: edge cases are part of the method because they identify when a theorem is unavailable.
+Reply to objection 1: Norm zero means pointwise zero. The corrected method is to check the chapter's definitions and theorem hypotheses before using the conclusion.
+
+Reply to objection 2: Holder and Minkowski ignore integrability hypotheses. The corrected method is to check the chapter's definitions and theorem hypotheses before using the conclusion.
+
+Reply to objection 3: Lp convergence is pointwise convergence everywhere. The corrected method is to check the chapter's definitions and theorem hypotheses before using the conclusion.

@@ -1,13 +1,17 @@
-# Source Map: Sequences
+# Sequences Source Map
 
-- Primary repo source: `sources/summa-real-analysis/text/real-analysis-repo-derived.txt`, section 2.
-- Supporting docs: `docs/real-analysis-source-notes.md`, `docs/real-analysis-skills.md`, `docs/real-analysis-cross-index.md`, and `docs/real-analysis-glossary.md`.
-- Textbook alignment: Lebl I 2.1-2.4; Trench 4; Knapp I-II.
-- Definition anchor: `def:real-analysis-sequences`.
-- Theorem anchor: `thm:real-analysis-sequences-test`.
-- Example anchors: `ex:02-sequences-routine` and `ex:02-sequences-diagnostic`.
-- Exercise anchors: `exr:02-sequences-routine`, `exr:02-sequences-conceptual`, `exr:02-sequences-derivation`, `exr:02-sequences-synthesis`, and `exr:02-sequences-error-diagnosis`.
+## Clean-Room Source Use
 
-## Rights And Use
+- `real-analysis-repo-derived §2` is the load-bearing repository-owned source note for this chapter.
+- Lebl, Trench, and Knapp are boundary references only; no restricted source prose is copied.
 
-The prose is clean-room synthesis. Source texts are used for scope, sequencing, theorem selection, and boundary checks, not copied exposition.
+## Covered Anchors
+
+- `def:real-analysis-sequences`: Sequence convergence
+- `def:real-analysis-sequences-limsup`: limsup and liminf
+- `thm:real-analysis-sequences-cauchy`: Cauchy criterion in R
+- `thm:real-analysis-sequences-bolzano-weierstrass`: Bolzano-Weierstrass
+
+## Source Exception
+
+No normalized external PDF text cache is asserted. Local or manifest-listed PDFs are not treated as extracted source prose in this remediation.

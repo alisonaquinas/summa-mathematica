@@ -2,70 +2,70 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:15-convergence-theorems-routine",
+      "anchor": "exr:15-convergence-theorems-1",
       "difficulty": "routine",
-      "prompt": "State MCT.",
-      "originality_signature": "15-convergence-theorems-routine-teaching-rewrite",
-      "solution_anchor": "sol:15-convergence-theorems-routine"
+      "prompt": "State DCT hypotheses.",
+      "originality_signature": "15-convergence-theorems-1-specific-remediation-2026-05-26",
+      "solution_anchor": "sol:15-convergence-theorems-1"
     },
     {
-      "type": "conceptual",
-      "anchor": "exr:15-convergence-theorems-conceptual",
+      "type": "medium",
+      "anchor": "exr:15-convergence-theorems-2",
       "difficulty": "medium",
-      "prompt": "How does Fatou differ from DCT?",
-      "originality_signature": "15-convergence-theorems-conceptual-teaching-rewrite",
-      "solution_anchor": "sol:15-convergence-theorems-conceptual"
+      "prompt": "Use MCT for min(f,n) when f>=0.",
+      "originality_signature": "15-convergence-theorems-2-specific-remediation-2026-05-26",
+      "solution_anchor": "sol:15-convergence-theorems-2"
     },
     {
-      "type": "derivation",
-      "anchor": "exr:15-convergence-theorems-derivation",
+      "type": "medium",
+      "anchor": "exr:15-convergence-theorems-3",
       "difficulty": "medium",
-      "prompt": "Use DCT for sin(nx)/n on [0,1].",
-      "originality_signature": "15-convergence-theorems-derivation-teaching-rewrite",
-      "solution_anchor": "sol:15-convergence-theorems-derivation"
+      "prompt": "Give strict Fatou example.",
+      "originality_signature": "15-convergence-theorems-3-specific-remediation-2026-05-26",
+      "solution_anchor": "sol:15-convergence-theorems-3"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:15-convergence-theorems-synthesis",
-      "difficulty": "medium",
-      "prompt": "Show n 1_(0,1/n) converges in measure to 0.",
-      "originality_signature": "15-convergence-theorems-synthesis-teaching-rewrite",
-      "solution_anchor": "sol:15-convergence-theorems-synthesis"
-    },
-    {
-      "type": "error-diagnosis",
-      "anchor": "exr:15-convergence-theorems-error-diagnosis",
+      "type": "challenge",
+      "anchor": "exr:15-convergence-theorems-4",
       "difficulty": "challenge",
-      "prompt": "Why is 'Fatou gives equality' wrong?",
-      "originality_signature": "15-convergence-theorems-error-diagnosis-teaching-rewrite",
-      "solution_anchor": "sol:15-convergence-theorems-error-diagnosis"
+      "prompt": "Why cannot g=1/x dominate on (0,1) for DCT?",
+      "originality_signature": "15-convergence-theorems-4-specific-remediation-2026-05-26",
+      "solution_anchor": "sol:15-convergence-theorems-4"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:15-convergence-theorems-5",
+      "difficulty": "challenge",
+      "prompt": "Compare a.e. convergence and L1 convergence in DCT.",
+      "originality_signature": "15-convergence-theorems-5-specific-remediation-2026-05-26",
+      "solution_anchor": "sol:15-convergence-theorems-5"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:15-convergence-theorems-routine",
-      "exercise_anchor": "exr:15-convergence-theorems-routine",
-      "solution": "If 0<=f_1<=f_2<=... and f_n->f pointwise, then int f_n increases to int f."
+      "anchor": "sol:15-convergence-theorems-1",
+      "exercise_anchor": "exr:15-convergence-theorems-1",
+      "solution": "Measurable functions, a.e. convergence, and an integrable dominating function."
     },
     {
-      "anchor": "sol:15-convergence-theorems-conceptual",
-      "exercise_anchor": "exr:15-convergence-theorems-conceptual",
-      "solution": "Fatou needs only nonnegativity and gives an inequality; DCT needs domination and gives convergence."
+      "anchor": "sol:15-convergence-theorems-2",
+      "exercise_anchor": "exr:15-convergence-theorems-2",
+      "solution": "The truncations increase to f."
     },
     {
-      "anchor": "sol:15-convergence-theorems-derivation",
-      "exercise_anchor": "exr:15-convergence-theorems-derivation",
-      "solution": "It converges pointwise to 0 and is dominated by 1, so integrals tend to 0."
+      "anchor": "sol:15-convergence-theorems-3",
+      "exercise_anchor": "exr:15-convergence-theorems-3",
+      "solution": "Use n1_(0,1/n)."
     },
     {
-      "anchor": "sol:15-convergence-theorems-synthesis",
-      "exercise_anchor": "exr:15-convergence-theorems-synthesis",
-      "solution": "For n>epsilon, the bad set is (0,1/n), whose measure tends to 0."
+      "anchor": "sol:15-convergence-theorems-4",
+      "exercise_anchor": "exr:15-convergence-theorems-4",
+      "solution": "It is not integrable."
     },
     {
-      "anchor": "sol:15-convergence-theorems-error-diagnosis",
-      "exercise_anchor": "exr:15-convergence-theorems-error-diagnosis",
-      "solution": "Fatou gives int liminf <= liminf int; equality needs extra hypotheses."
+      "anchor": "sol:15-convergence-theorems-5",
+      "exercise_anchor": "exr:15-convergence-theorems-5",
+      "solution": "DCT upgrades a.e. convergence under domination to L1 convergence."
     }
   ]
 }

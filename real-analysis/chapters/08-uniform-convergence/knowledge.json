@@ -6,21 +6,19 @@
       "deps": []
     },
     {
-      "id": "def:real-analysis-uniform-convergence-working-vocabulary",
-      "deps": [
-        "def:real-analysis-uniform-convergence"
-      ]
+      "id": "def:real-analysis-uniform-convergence-series",
+      "deps": []
     }
   ],
   "theorems": [
     {
-      "id": "thm:real-analysis-uniform-convergence-test",
+      "id": "thm:real-analysis-uniform-convergence-mtest",
       "deps": [
         "def:real-analysis-uniform-convergence"
       ]
     },
     {
-      "id": "lemma:real-analysis-uniform-convergence-boundary-example",
+      "id": "thm:real-analysis-uniform-convergence-interchange",
       "deps": [
         "def:real-analysis-uniform-convergence"
       ]
@@ -28,8 +26,8 @@
   ],
   "exports": [
     "def:real-analysis-uniform-convergence",
-    "thm:real-analysis-uniform-convergence-test",
-    "def:real-analysis-uniform-convergence-working-vocabulary",
-    "lemma:real-analysis-uniform-convergence-boundary-example"
+    "def:real-analysis-uniform-convergence-series",
+    "thm:real-analysis-uniform-convergence-mtest",
+    "thm:real-analysis-uniform-convergence-interchange"
   ]
 }

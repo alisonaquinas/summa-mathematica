@@ -1,18 +1,17 @@
 # Real Analysis Synthesis Outline
 
-## Teaching Goal
+Source token: `real-analysis-repo-derived §16`
 
-Teach real analysis synthesis with exact definitions, theorem hypotheses, proof sketches, counterexamples, worked examples, and solved exercises.
+## Teaching Arc
 
-## Sequence
+- **Completeness vs compactness.** Completeness solves Cauchy and fixed-point questions; compactness gives subsequences, extrema, and uniform continuity.
+- **Convergence modes.** Pointwise, uniform, a.e., in measure, and Lp convergence preserve different structures.
+- **Riemann vs Lebesgue.** Riemann integration uses partition oscillation; Lebesgue integration uses measurable sets and null-set stability.
+- **Workflow.** State object, topology or sigma-algebra, convergence mode, hypotheses, conclusion, and a counterexample for a missing hypothesis.
 
-1. Definition: Theorem selection in real analysis.
-2. Main theorem: Synthesis selection test.
-3. Worked example: Choose a theorem for lim int_0^1 x^n dx=0.
-4. Diagnostic example: Using EVT to prove every Cauchy sequence converges is a theorem-selection error; completeness is the relevant property.
-5. Boundary example: No single convergence mode solves everything: pointwise is weak, uniform is strong but unavailable often, and a.e. needs domination or monotonicity for integrals.
-6. Exercises: routine, conceptual, derivation, synthesis, and error diagnosis.
+## Required Outcomes
 
-## Source Alignment
-
-docs/real-analysis-source-notes.md, cross-index, and glossary.
+- Define `real-analysis-real-analysis-synthesis`: Theorem-selection workflow.
+- Define `real-analysis-real-analysis-synthesis-convergence-map`: Convergence map.
+- Apply `real-analysis-real-analysis-synthesis-selection`: Selection principle.
+- Apply `real-analysis-real-analysis-synthesis-diagnostics`: Wrong-theorem diagnostic.

@@ -6,21 +6,19 @@
       "deps": []
     },
     {
-      "id": "def:real-analysis-sequences-of-functions-working-vocabulary",
-      "deps": [
-        "def:real-analysis-sequences-of-functions"
-      ]
+      "id": "def:real-analysis-sequences-of-functions-uniform-cauchy",
+      "deps": []
     }
   ],
   "theorems": [
     {
-      "id": "thm:real-analysis-sequences-of-functions-test",
+      "id": "thm:real-analysis-sequences-of-functions-uniform-limit",
       "deps": [
         "def:real-analysis-sequences-of-functions"
       ]
     },
     {
-      "id": "lemma:real-analysis-sequences-of-functions-boundary-example",
+      "id": "thm:real-analysis-sequences-of-functions-cauchy-test",
       "deps": [
         "def:real-analysis-sequences-of-functions"
       ]
@@ -28,8 +26,8 @@
   ],
   "exports": [
     "def:real-analysis-sequences-of-functions",
-    "thm:real-analysis-sequences-of-functions-test",
-    "def:real-analysis-sequences-of-functions-working-vocabulary",
-    "lemma:real-analysis-sequences-of-functions-boundary-example"
+    "def:real-analysis-sequences-of-functions-uniform-cauchy",
+    "thm:real-analysis-sequences-of-functions-uniform-limit",
+    "thm:real-analysis-sequences-of-functions-cauchy-test"
   ]
 }

@@ -2,70 +2,70 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:01-real-numbers-routine",
+      "anchor": "exr:01-real-numbers-1",
       "difficulty": "routine",
       "prompt": "Prove sup(0,1)=1 and inf(0,1)=0.",
-      "originality_signature": "01-real-numbers-routine-teaching-rewrite",
-      "solution_anchor": "sol:01-real-numbers-routine"
+      "originality_signature": "01-real-numbers-1-clean-room-remediation-2026-05-26",
+      "solution_anchor": "sol:01-real-numbers-1"
     },
     {
-      "type": "conceptual",
-      "anchor": "exr:01-real-numbers-conceptual",
+      "type": "medium",
+      "anchor": "exr:01-real-numbers-2",
       "difficulty": "medium",
-      "prompt": "Explain why no positive real is smaller than every 1/n.",
-      "originality_signature": "01-real-numbers-conceptual-teaching-rewrite",
-      "solution_anchor": "sol:01-real-numbers-conceptual"
+      "prompt": "Use Archimedean property to prove x>=0 and x<epsilon for every epsilon>0 implies x=0.",
+      "originality_signature": "01-real-numbers-2-clean-room-remediation-2026-05-26",
+      "solution_anchor": "sol:01-real-numbers-2"
     },
     {
-      "type": "derivation",
-      "anchor": "exr:01-real-numbers-derivation",
+      "type": "medium",
+      "anchor": "exr:01-real-numbers-3",
       "difficulty": "medium",
-      "prompt": "Prove density of rationals between a<b.",
-      "originality_signature": "01-real-numbers-derivation-teaching-rewrite",
-      "solution_anchor": "sol:01-real-numbers-derivation"
+      "prompt": "Prove rational density between a<b.",
+      "originality_signature": "01-real-numbers-3-clean-room-remediation-2026-05-26",
+      "solution_anchor": "sol:01-real-numbers-3"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:01-real-numbers-synthesis",
-      "difficulty": "medium",
-      "prompt": "Convert |x-c|<r into an interval statement.",
-      "originality_signature": "01-real-numbers-synthesis-teaching-rewrite",
-      "solution_anchor": "sol:01-real-numbers-synthesis"
-    },
-    {
-      "type": "error-diagnosis",
-      "anchor": "exr:01-real-numbers-error-diagnosis",
+      "type": "challenge",
+      "anchor": "exr:01-real-numbers-4",
       "difficulty": "challenge",
-      "prompt": "Why does a bounded set need not have a maximum?",
-      "originality_signature": "01-real-numbers-error-diagnosis-teaching-rewrite",
-      "solution_anchor": "sol:01-real-numbers-error-diagnosis"
+      "prompt": "Show (0,1) has no maximum.",
+      "originality_signature": "01-real-numbers-4-clean-room-remediation-2026-05-26",
+      "solution_anchor": "sol:01-real-numbers-4"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:01-real-numbers-5",
+      "difficulty": "challenge",
+      "prompt": "Explain why the sqrt(2) supremum argument fails in Q.",
+      "originality_signature": "01-real-numbers-5-clean-room-remediation-2026-05-26",
+      "solution_anchor": "sol:01-real-numbers-5"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:01-real-numbers-routine",
-      "exercise_anchor": "exr:01-real-numbers-routine",
-      "solution": "1 bounds (0,1) above, and any u<1 is beaten by a point of (0,1), for instance (u+1)/2 when u>0. Similarly 0 bounds below and any l>0 is beaten below by l/2."
+      "anchor": "sol:01-real-numbers-1",
+      "exercise_anchor": "exr:01-real-numbers-1",
+      "solution": "Use the upper-bound/lower-bound tests and points between any proposed smaller bound and the endpoint."
     },
     {
-      "anchor": "sol:01-real-numbers-conceptual",
-      "exercise_anchor": "exr:01-real-numbers-conceptual",
-      "solution": "If x>0 and x<1/n for all n, then n<1/x for all n, contradicting the Archimedean property."
+      "anchor": "sol:01-real-numbers-2",
+      "exercise_anchor": "exr:01-real-numbers-2",
+      "solution": "If x>0, epsilon=x/2 contradicts x<epsilon."
     },
     {
-      "anchor": "sol:01-real-numbers-derivation",
-      "exercise_anchor": "exr:01-real-numbers-derivation",
-      "solution": "Choose n with n(b-a)>1. Pick an integer m with na<m<nb. Then a<m/n<b."
+      "anchor": "sol:01-real-numbers-3",
+      "exercise_anchor": "exr:01-real-numbers-3",
+      "solution": "Choose n with n(b-a)>1 and an integer m with an<m<bn."
     },
     {
-      "anchor": "sol:01-real-numbers-synthesis",
-      "exercise_anchor": "exr:01-real-numbers-synthesis",
-      "solution": "It is equivalent to -r<x-c<r, hence c-r<x<c+r."
+      "anchor": "sol:01-real-numbers-4",
+      "exercise_anchor": "exr:01-real-numbers-4",
+      "solution": "For m in (0,1), (m+1)/2 is larger and still in (0,1)."
     },
     {
-      "anchor": "sol:01-real-numbers-error-diagnosis",
-      "exercise_anchor": "exr:01-real-numbers-error-diagnosis",
-      "solution": "Completeness gives a supremum, not membership. (0,1) has supremum 1 but no maximum."
+      "anchor": "sol:01-real-numbers-5",
+      "exercise_anchor": "exr:01-real-numbers-5",
+      "solution": "The least upper bound is irrational, so it is not available inside Q."
     }
   ]
 }

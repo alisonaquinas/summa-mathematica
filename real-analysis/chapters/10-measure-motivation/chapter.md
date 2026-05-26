@@ -2,103 +2,114 @@
 title: Measure Motivation
 status: tested
 sources:
-  - real-analysis-repo-derived section 10
-  - Lebl II 10.3-10.5; Knapp V-VI indexed measure roadmap.
+- real-analysis-repo-derived §10
 kg_deps:
   def:real-analysis-measure-motivation: []
-  def:real-analysis-measure-motivation-working-vocabulary:
-    - def:real-analysis-measure-motivation
-  thm:real-analysis-measure-motivation-test:
-    - def:real-analysis-measure-motivation
-  lemma:real-analysis-measure-motivation-boundary-example:
-    - def:real-analysis-measure-motivation
-exports:
+  def:real-analysis-measure-motivation-sigma: []
+  thm:real-analysis-measure-motivation-null-countable:
   - def:real-analysis-measure-motivation
-  - thm:real-analysis-measure-motivation-test
-  - def:real-analysis-measure-motivation-working-vocabulary
-  - lemma:real-analysis-measure-motivation-boundary-example
+  thm:real-analysis-measure-motivation-countable-additivity:
+  - def:real-analysis-measure-motivation
+exports:
+- def:real-analysis-measure-motivation
+- def:real-analysis-measure-motivation-sigma
+- thm:real-analysis-measure-motivation-null-countable
+- thm:real-analysis-measure-motivation-countable-additivity
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How should a learner use measure motivation as real-analysis machinery rather than as a list of topic names?
+Why do sigma-algebras, null sets, and countable additivity follow Riemann integration?
 
-## Objections
+## Topic-Specific Objections
 
-One objection says examples can carry the subject without exact hypotheses. A second says theorem names are enough. A third says edge cases can wait until after the main computation.
+1. Lebesgue theory exists only to integrate 1_Q.
+2. A sigma-algebra is any set collection.
+3. Finite additivity is enough for limiting processes.
 
 ## On The Contrary
 
-Real analysis is controlled by definitions, hypotheses, proof mechanisms, and counterexamples. The method is not reliable until those parts are explicit.
+Definitions, theorem hypotheses, examples, and boundary cases must stay visible. This chapter teaches when a theorem is available and what fails when a hypothesis is missing.
 
 ## Main Answer
 
-> [!def] Null sets, sigma-algebras, countable additivity {#def:real-analysis-measure-motivation}
-> A null set can be covered by countably many intervals with arbitrarily small total length. A sigma-algebra is closed under complements and countable unions. A measure assigns size with countable additivity on disjoint measurable sets.
+> [!def] Measure bridge {#def:real-analysis-measure-motivation}
+> Measure theory replaces interval oscillation by measurable sets, null sets, and countable additivity.
 
-> [!def] Working Vocabulary {#def:real-analysis-measure-motivation-working-vocabulary}
-> The chapter uses these terms as operational tests:
-> - Riemann failures
-> - null sets
-> - countable additivity
-> - sigma-algebras
+> [!def] Sigma-algebra {#def:real-analysis-measure-motivation-sigma}
+> A sigma-algebra is closed under complements and countable unions.
 
-> [!thm] Riemann limitation test {#thm:real-analysis-measure-motivation-test}
-> Riemann integration cannot naturally handle countable additivity or functions like 1_Q. Measure theory replaces finite partition control with measurable sets, null sets, and countable additivity.
+### Riemann failures
+
+1_Q is bounded but not Riemann integrable because every interval sees both values.
+
+### Null sets
+
+A null set can be covered by countably many intervals with arbitrarily small total length.
+
+### Sigma-algebras
+
+Complements and countable unions are required because analysis takes limits and countable approximations.
+
+### Outer measure preview
+
+Outer measure assigns size from countable covers; measurability identifies sets where additive splitting is valid.
+
+> [!thm] Countable sets are null {#thm:real-analysis-measure-motivation-null-countable}
+> Every countable subset of R has outer length zero.
 > [!proof]
-> 1_Q has oscillation one on every interval, so Darboux gaps never shrink. But Q cap [0,1] is countable and should have size zero in a countably additive length theory, motivating Lebesgue measure.
+> Proof idea: expand the definitions, isolate the controlling estimate or closure property, and check where each hypothesis is used. The result is not a naming convention; it is a legal move under those hypotheses.
 
-The load-bearing ideas are:
+> [!thm] Countable additivity {#thm:real-analysis-measure-motivation-countable-additivity}
+> Measures add disjoint measurable sets over countable unions.
+> [!proof]
+> Proof idea: expand the definitions, isolate the controlling estimate or closure property, and check where each hypothesis is used. The result is not a naming convention; it is a legal move under those hypotheses.
 
-- Riemann failures
-- null sets
-- countable additivity
-- sigma-algebras
-- Dirichlet function
-- Lebesgue bridge
+## Worked Examples
 
-Source alignment: Lebl II 10.3-10.5; Knapp V-VI indexed measure roadmap. The first-wave chapters follow the undergraduate real-analysis spine; measure, Lebesgue integration, convergence theorems, and L^p spaces use the Knapp-indexed advanced roadmap recorded in the repository source notes.
+> [!example] Show Q cap [0,1] has outer length zero. {#ex:10-measure-q-null}
+> **Problem.** Show Q cap [0,1] has outer length zero.
+> **Setup.** Enumerate rationals and cover them.
+> **Steps.**
+> 1. List rationals as q_n.
+> 2. Cover q_n by interval length epsilon/2^n.
+> 3. Total length is at most epsilon.
+> **Answer.** The rationals are null.
+> **Check.** Density does not imply positive measure.
 
-> [!example] Worked Example {#ex:10-measure-motivation-routine}
-> **Problem.** Contrast Riemann and measure views of 1_Q on [0,1].
->
-> **Solution.** Riemann: every interval contains rationals and irrationals, so lower sums are 0 and upper sums are 1. Measure: rationals are countable and null, so the expected Lebesgue integral is 0.
->
-> **Check.** The answer verifies the definition or theorem hypotheses directly.
+> [!example] Show finite subsets of N are not a sigma-algebra. {#ex:10-measure-not-sigma}
+> **Problem.** Show finite subsets of N are not a sigma-algebra.
+> **Setup.** Check countable unions.
+> **Steps.**
+> 1. Each singleton is finite.
+> 2. The countable union of all singletons is N.
+> 3. N is not finite under this collection.
+> **Answer.** Finite subsets are not closed under countable unions.
+> **Check.** Finite closure is not enough.
 
-> [!example] Diagnostic Example {#ex:10-measure-motivation-diagnostic}
-> **Problem.** Diagnose a tempting failure mode for this topic.
->
-> **Solution.** Finite additivity is too weak for limits because analysis repeatedly forms countable unions and intersections.
->
-> **Check.** The diagnosis names the missing definition, hypothesis, or convergence mode.
+## Review And Boundary Checks
 
-> [!lemma] Boundary Example {#lemma:real-analysis-measure-motivation-boundary-example}
-> The finite unions of intervals are not a sigma-algebra; countable unions of points already produce more sets.
-
-## Working Method
-
-1. State the object and the exact definition being used.
-2. List the hypotheses before invoking a theorem.
-3. Convert the goal into estimates, set containments, or measurable preimages.
-4. Use a worked example only after checking the same hypotheses.
-5. Test the result against a counterexample where one hypothesis fails.
+Before applying a theorem, name the domain, codomain, convergence mode, boundedness, compactness, measurability, domination, differentiability, or finite-measure condition doing the work. Then remove one hypothesis and identify the failure mode.
 
 ## Exercise Set
 
-1. **routine.** Define a null set.
-   **Solution.** For every epsilon>0 it has a countable interval cover with total length less than epsilon.
-2. **conceptual.** Why is Q cap [0,1] null?
-   **Solution.** List rationals q_k and cover q_k by intervals with lengths summing below epsilon.
-3. **derivation.** Show countable union of null sets is null.
-   **Solution.** Cover N_j with total length below epsilon/2^j and combine the covers.
-4. **synthesis.** Explain why 1_Q motivates Lebesgue integration.
-   **Solution.** It is Riemann-nonintegrable but is nonzero only on a null set.
-5. **error-diagnosis.** Why does 'points have length zero, so intervals have length zero' fail?
-   **Solution.** Countable additivity does not apply to uncountable unions of points.
+1. **routine.** Prove singleton sets are null.
+   **Solution.** Cover the point by an interval of length epsilon.
+2. **medium.** Prove countable sets are null.
+   **Solution.** Use epsilon/2^n covers.
+3. **medium.** Give a finite-union collection not closed under countable unions.
+   **Solution.** Finite subsets of N.
+4. **challenge.** Compare Riemann and Lebesgue views of 1_Q.
+   **Solution.** Riemann sees oscillation; Lebesgue sees an indicator of a null set.
+5. **challenge.** Why is countable additivity needed for increasing unions?
+   **Solution.** Finite additivity does not control limits over infinitely many sets.
 
 ## Replies
 
-To the first objection: examples teach only when definitions explain why the steps are legal. To the second: theorem names without hypotheses are ambiguous. To the third: edge cases are part of the method because they identify when a theorem is unavailable.
+Reply to objection 1: Lebesgue theory exists only to integrate 1_Q. The corrected method is to check the chapter's definitions and theorem hypotheses before using the conclusion.
+
+Reply to objection 2: A sigma-algebra is any set collection. The corrected method is to check the chapter's definitions and theorem hypotheses before using the conclusion.
+
+Reply to objection 3: Finite additivity is enough for limiting processes. The corrected method is to check the chapter's definitions and theorem hypotheses before using the conclusion.

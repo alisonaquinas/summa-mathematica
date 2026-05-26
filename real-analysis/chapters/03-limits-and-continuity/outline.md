@@ -1,18 +1,21 @@
 # Limits And Continuity Outline
 
-## Teaching Goal
+Source token: `real-analysis-repo-derived §3`
 
-Teach limits and continuity with exact definitions, theorem hypotheses, proof sketches, counterexamples, worked examples, and solved exercises.
+## Teaching Arc
 
-## Sequence
+- **Point limits.** A limit controls nearby domain points and ignores the function value at the center.
+- **Continuity and sequences.** In metric settings, continuity is equivalent to preserving limits of sequences.
+- **Compactness consequences.** EVT and Heine-Cantor require compact domains.
+- **Connectedness consequences.** IVT says continuous images of intervals are intervals.
 
-1. Definition: Function limit and continuity.
-2. Main theorem: Compact continuity test.
-3. Worked example: Prove x^2 is continuous at a.
-4. Diagnostic example: 1/x is continuous on (0,1) but not uniformly continuous: x_n=1/n and y_n=1/(n+1) satisfy |x_n-y_n|->0 while |1/x_n-1/y_n|=1.
-5. Boundary example: f(x)=x on (0,1) is continuous and bounded but has no maximum, so EVT needs compactness.
-6. Exercises: routine, conceptual, derivation, synthesis, and error diagnosis.
+## Required Outcomes
 
-## Source Alignment
+- Define `real-analysis-limits-and-continuity`: Limit and continuity.
+- Define `real-analysis-limits-and-continuity-uniform`: Uniform continuity.
+- Apply `real-analysis-limits-and-continuity-sequential`: Sequential criterion.
+- Apply `real-analysis-limits-and-continuity-compact-connected`: EVT, Heine-Cantor, and IVT.
 
-Lebl I 3.1-3.4; Trench 2.1-2.2; Knapp II compactness routing.
+## Audit Remediation
+
+Expanded from lesson-card form into a sectioned teaching chapter with topic-specific misconceptions, worked examples, graded exercises, and source-aligned anchors.

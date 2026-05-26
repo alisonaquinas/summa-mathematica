@@ -1,18 +1,17 @@
 # Lebesgue Integration Outline
 
-## Teaching Goal
+Source token: `real-analysis-repo-derived §13`
 
-Teach lebesgue integration with exact definitions, theorem hypotheses, proof sketches, counterexamples, worked examples, and solved exercises.
+## Teaching Arc
 
-## Sequence
+- **Simple integrals.** For s=sum a_k 1_Ek with disjoint measurable E_k and a_k>=0, define int s=sum a_k m(E_k).
+- **Nonnegative functions.** For f>=0, int f is the supremum of int s over simple functions 0<=s<=f.
+- **Signed functions.** Write f=f^+-f^-. A finite integral requires int f^+ and int f^- both finite, equivalently int |f|<infinity.
+- **Riemann comparison.** Bounded Riemann integrable functions on compact intervals are Lebesgue integrable with the same value.
 
-1. Definition: Lebesgue integral construction.
-2. Main theorem: Lebesgue integral test.
-3. Worked example: Compute int (3*1_[0,2]+5*1_[2,4]) dm.
-4. Diagnostic example: 1_Q on [0,1] has Lebesgue integral 0 because Q cap [0,1] has measure zero.
-5. Boundary example: A nonnegative measurable function may have infinite integral, for example 1/x on [1,infinity).
-6. Exercises: routine, conceptual, derivation, synthesis, and error diagnosis.
+## Required Outcomes
 
-## Source Alignment
-
-Knapp V.3-V.4 indexed measure roadmap.
+- Define `real-analysis-lebesgue-integration`: Lebesgue integral construction.
+- Define `real-analysis-lebesgue-integration-integrable`: Lebesgue integrable function.
+- Apply `real-analysis-lebesgue-integration-properties`: Basic integral properties.
+- Apply `real-analysis-lebesgue-integration-riemann`: Riemann comparison.

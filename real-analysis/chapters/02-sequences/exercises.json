@@ -2,70 +2,70 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:02-sequences-routine",
+      "anchor": "exr:02-sequences-1",
       "difficulty": "routine",
-      "prompt": "Prove (3n+1)/n -> 3.",
-      "originality_signature": "02-sequences-routine-teaching-rewrite",
-      "solution_anchor": "sol:02-sequences-routine"
+      "prompt": "Prove 1/n->0.",
+      "originality_signature": "02-sequences-1-clean-room-remediation-2026-05-26",
+      "solution_anchor": "sol:02-sequences-1"
     },
     {
-      "type": "conceptual",
-      "anchor": "exr:02-sequences-conceptual",
+      "type": "medium",
+      "anchor": "exr:02-sequences-2",
       "difficulty": "medium",
-      "prompt": "Why is a limit unique?",
-      "originality_signature": "02-sequences-conceptual-teaching-rewrite",
-      "solution_anchor": "sol:02-sequences-conceptual"
+      "prompt": "Show every convergent sequence is bounded.",
+      "originality_signature": "02-sequences-2-clean-room-remediation-2026-05-26",
+      "solution_anchor": "sol:02-sequences-2"
     },
     {
-      "type": "derivation",
-      "anchor": "exr:02-sequences-derivation",
+      "type": "medium",
+      "anchor": "exr:02-sequences-3",
       "difficulty": "medium",
-      "prompt": "Prove bounded increasing sequences converge.",
-      "originality_signature": "02-sequences-derivation-teaching-rewrite",
-      "solution_anchor": "sol:02-sequences-derivation"
+      "prompt": "Prove monotone increasing bounded sequences converge.",
+      "originality_signature": "02-sequences-3-clean-room-remediation-2026-05-26",
+      "solution_anchor": "sol:02-sequences-3"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:02-sequences-synthesis",
-      "difficulty": "medium",
-      "prompt": "Show 1/n is Cauchy directly.",
-      "originality_signature": "02-sequences-synthesis-teaching-rewrite",
-      "solution_anchor": "sol:02-sequences-synthesis"
-    },
-    {
-      "type": "error-diagnosis",
-      "anchor": "exr:02-sequences-error-diagnosis",
+      "type": "challenge",
+      "anchor": "exr:02-sequences-4",
       "difficulty": "challenge",
-      "prompt": "A divergent sequence can have a convergent subsequence. Give one.",
-      "originality_signature": "02-sequences-error-diagnosis-teaching-rewrite",
-      "solution_anchor": "sol:02-sequences-error-diagnosis"
+      "prompt": "Give a bounded divergent sequence and its limsup/liminf.",
+      "originality_signature": "02-sequences-4-clean-room-remediation-2026-05-26",
+      "solution_anchor": "sol:02-sequences-4"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:02-sequences-5",
+      "difficulty": "challenge",
+      "prompt": "Explain rational Cauchy failure in Q.",
+      "originality_signature": "02-sequences-5-clean-room-remediation-2026-05-26",
+      "solution_anchor": "sol:02-sequences-5"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:02-sequences-routine",
-      "exercise_anchor": "exr:02-sequences-routine",
-      "solution": "The difference from 3 is 1/n. Choose N>1/epsilon."
+      "anchor": "sol:02-sequences-1",
+      "exercise_anchor": "exr:02-sequences-1",
+      "solution": "Choose N>1/epsilon."
     },
     {
-      "anchor": "sol:02-sequences-conceptual",
-      "exercise_anchor": "exr:02-sequences-conceptual",
-      "solution": "If L and M are two limits, use epsilon=|L-M|/3 and the triangle inequality to force |L-M|<2epsilon, impossible."
+      "anchor": "sol:02-sequences-2",
+      "exercise_anchor": "exr:02-sequences-2",
+      "solution": "Use epsilon=1 for the tail and finitely many early terms."
     },
     {
-      "anchor": "sol:02-sequences-derivation",
-      "exercise_anchor": "exr:02-sequences-derivation",
-      "solution": "Let s be the supremum of the range. For epsilon>0 some a_N>s-epsilon, and monotonicity keeps all later terms between s-epsilon and s."
+      "anchor": "sol:02-sequences-3",
+      "exercise_anchor": "exr:02-sequences-3",
+      "solution": "Use the supremum of the range."
     },
     {
-      "anchor": "sol:02-sequences-synthesis",
-      "exercise_anchor": "exr:02-sequences-synthesis",
-      "solution": "Choose N>2/epsilon. Then |1/m-1/n|<=1/m+1/n<epsilon for m,n>=N."
+      "anchor": "sol:02-sequences-4",
+      "exercise_anchor": "exr:02-sequences-4",
+      "solution": "(-1)^n has limsup 1 and liminf -1."
     },
     {
-      "anchor": "sol:02-sequences-error-diagnosis",
-      "exercise_anchor": "exr:02-sequences-error-diagnosis",
-      "solution": "(-1)^n diverges, but its even subsequence is constantly 1."
+      "anchor": "sol:02-sequences-5",
+      "exercise_anchor": "exr:02-sequences-5",
+      "solution": "Rational approximations to sqrt(2) are Cauchy but have no rational limit."
     }
   ]
 }

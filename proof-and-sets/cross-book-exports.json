@@ -12,12 +12,42 @@
       "kind": "definition"
     },
     {
-      "anchor": "proof-and-sets:prop:implication-test",
+      "anchor": "proof-and-sets:def:logical-negation",
       "chapter": "01-mathematical-speech",
       "kind": "definition"
     },
     {
+      "anchor": "proof-and-sets:def:biconditional",
+      "chapter": "01-mathematical-speech",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:vacuous-truth",
+      "chapter": "01-mathematical-speech",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:prop:implication-test",
+      "chapter": "01-mathematical-speech",
+      "kind": "proposition"
+    },
+    {
+      "anchor": "proof-and-sets:prop:quantifier-negation-test",
+      "chapter": "01-mathematical-speech",
+      "kind": "proposition"
+    },
+    {
       "anchor": "proof-and-sets:def:set",
+      "chapter": "02-sets-and-membership",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:element",
+      "chapter": "02-sets-and-membership",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:set-builder-notation",
       "chapter": "02-sets-and-membership",
       "kind": "definition"
     },
@@ -27,12 +57,37 @@
       "kind": "definition"
     },
     {
-      "anchor": "proof-and-sets:thm:set-equality-test",
+      "anchor": "proof-and-sets:def:empty-set",
       "chapter": "02-sets-and-membership",
       "kind": "definition"
     },
     {
+      "anchor": "proof-and-sets:def:power-set",
+      "chapter": "02-sets-and-membership",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:cartesian-product",
+      "chapter": "02-sets-and-membership",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:thm:set-equality-test",
+      "chapter": "02-sets-and-membership",
+      "kind": "theorem"
+    },
+    {
       "anchor": "proof-and-sets:def:function",
+      "chapter": "03-functions-and-relations",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:domain",
+      "chapter": "03-functions-and-relations",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:codomain",
       "chapter": "03-functions-and-relations",
       "kind": "definition"
     },
@@ -42,9 +97,39 @@
       "kind": "definition"
     },
     {
+      "anchor": "proof-and-sets:def:preimage",
+      "chapter": "03-functions-and-relations",
+      "kind": "definition"
+    },
+    {
       "anchor": "proof-and-sets:def:relation",
       "chapter": "03-functions-and-relations",
       "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:composition",
+      "chapter": "03-functions-and-relations",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:inverse-function",
+      "chapter": "03-functions-and-relations",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:injective",
+      "chapter": "03-functions-and-relations",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:surjective",
+      "chapter": "03-functions-and-relations",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:thm:function-relation-test",
+      "chapter": "03-functions-and-relations",
+      "kind": "theorem"
     },
     {
       "anchor": "proof-and-sets:def:direct-proof",
@@ -52,9 +137,19 @@
       "kind": "definition"
     },
     {
-      "anchor": "proof-and-sets:thm:direct-proof-test",
+      "anchor": "proof-and-sets:def:given-to-show-split",
       "chapter": "04-direct-proof",
       "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:arbitrary-object",
+      "chapter": "04-direct-proof",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:thm:direct-proof-test",
+      "chapter": "04-direct-proof",
+      "kind": "theorem"
     },
     {
       "anchor": "proof-and-sets:def:contrapositive-and-contradiction",
@@ -62,9 +157,24 @@
       "kind": "definition"
     },
     {
-      "anchor": "proof-and-sets:thm:contrapositive-and-contradiction-test",
+      "anchor": "proof-and-sets:def:contrapositive",
       "chapter": "05-contrapositive-and-contradiction",
       "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:contradiction-proof",
+      "chapter": "05-contrapositive-and-contradiction",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:quantified-negation",
+      "chapter": "05-contrapositive-and-contradiction",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:thm:contrapositive-and-contradiction-test",
+      "chapter": "05-contrapositive-and-contradiction",
+      "kind": "theorem"
     },
     {
       "anchor": "proof-and-sets:def:induction",
@@ -72,9 +182,29 @@
       "kind": "definition"
     },
     {
-      "anchor": "proof-and-sets:thm:induction-test",
+      "anchor": "proof-and-sets:def:induction-statement",
       "chapter": "06-induction",
       "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:strong-induction",
+      "chapter": "06-induction",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:recursive-definition",
+      "chapter": "06-induction",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:induction-invariant",
+      "chapter": "06-induction",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:thm:induction-test",
+      "chapter": "06-induction",
+      "kind": "theorem"
     },
     {
       "anchor": "proof-and-sets:def:set-operations",
@@ -82,9 +212,34 @@
       "kind": "definition"
     },
     {
-      "anchor": "proof-and-sets:thm:set-operations-test",
+      "anchor": "proof-and-sets:def:union",
       "chapter": "07-set-operations",
       "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:intersection",
+      "chapter": "07-set-operations",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:set-difference",
+      "chapter": "07-set-operations",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:complement",
+      "chapter": "07-set-operations",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:indexed-family",
+      "chapter": "07-set-operations",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:thm:set-operations-test",
+      "chapter": "07-set-operations",
+      "kind": "theorem"
     },
     {
       "anchor": "proof-and-sets:def:relations-and-equivalence",
@@ -92,9 +247,29 @@
       "kind": "definition"
     },
     {
-      "anchor": "proof-and-sets:thm:relations-and-equivalence-test",
+      "anchor": "proof-and-sets:def:equivalence-relation",
       "chapter": "08-relations-and-equivalence",
       "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:equivalence-class",
+      "chapter": "08-relations-and-equivalence",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:partition",
+      "chapter": "08-relations-and-equivalence",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:well-defined-on-classes",
+      "chapter": "08-relations-and-equivalence",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:thm:relations-and-equivalence-test",
+      "chapter": "08-relations-and-equivalence",
+      "kind": "theorem"
     },
     {
       "anchor": "proof-and-sets:def:orders",
@@ -102,9 +277,44 @@
       "kind": "definition"
     },
     {
-      "anchor": "proof-and-sets:thm:orders-test",
+      "anchor": "proof-and-sets:def:partial-order",
       "chapter": "09-orders",
       "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:total-order",
+      "chapter": "09-orders",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:extremal-elements",
+      "chapter": "09-orders",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:bounds",
+      "chapter": "09-orders",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:chain",
+      "chapter": "09-orders",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:hasse-diagram",
+      "chapter": "09-orders",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:well-order",
+      "chapter": "09-orders",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:thm:orders-test",
+      "chapter": "09-orders",
+      "kind": "theorem"
     },
     {
       "anchor": "proof-and-sets:def:counting-and-cardinality",
@@ -112,9 +322,49 @@
       "kind": "definition"
     },
     {
-      "anchor": "proof-and-sets:thm:counting-and-cardinality-test",
+      "anchor": "proof-and-sets:def:bijection",
       "chapter": "10-counting-and-cardinality",
       "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:injection",
+      "chapter": "10-counting-and-cardinality",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:surjection",
+      "chapter": "10-counting-and-cardinality",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:countable-set",
+      "chapter": "10-counting-and-cardinality",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:addition-principle",
+      "chapter": "10-counting-and-cardinality",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:multiplication-principle",
+      "chapter": "10-counting-and-cardinality",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:pigeonhole-principle",
+      "chapter": "10-counting-and-cardinality",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:cantor-theorem",
+      "chapter": "10-counting-and-cardinality",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:thm:counting-and-cardinality-test",
+      "chapter": "10-counting-and-cardinality",
+      "kind": "theorem"
     },
     {
       "anchor": "proof-and-sets:def:proof-strategy",
@@ -122,9 +372,34 @@
       "kind": "definition"
     },
     {
-      "anchor": "proof-and-sets:thm:proof-strategy-test",
+      "anchor": "proof-and-sets:def:proof-obligation",
       "chapter": "11-proof-strategy",
       "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:strategy-decision-tree",
+      "chapter": "11-proof-strategy",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:fallback-proof-strategy",
+      "chapter": "11-proof-strategy",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:thm:statement-form-strategy-principle",
+      "chapter": "11-proof-strategy",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "proof-and-sets:thm:first-legal-move-test",
+      "chapter": "11-proof-strategy",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "proof-and-sets:thm:proof-strategy-test",
+      "chapter": "11-proof-strategy",
+      "kind": "theorem"
     },
     {
       "anchor": "proof-and-sets:def:proof-and-sets-synthesis",
@@ -132,9 +407,29 @@
       "kind": "definition"
     },
     {
-      "anchor": "proof-and-sets:thm:proof-and-sets-synthesis-test",
+      "anchor": "proof-and-sets:def:cumulative-proof-thread",
       "chapter": "12-proof-and-sets-synthesis",
       "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:proof-repair",
+      "chapter": "12-proof-and-sets-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:def:dependency-map",
+      "chapter": "12-proof-and-sets-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "proof-and-sets:thm:mixed-proof-verification-test",
+      "chapter": "12-proof-and-sets-synthesis",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "proof-and-sets:thm:proof-and-sets-synthesis-test",
+      "chapter": "12-proof-and-sets-synthesis",
+      "kind": "theorem"
     }
   ]
 }

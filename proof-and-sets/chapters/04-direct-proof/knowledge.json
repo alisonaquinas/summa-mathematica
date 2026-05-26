@@ -1,5 +1,10 @@
 {
   "chapter": "04-direct-proof",
+  "dependencies": [
+    "def:statement",
+    "def:quantifier-scope",
+    "def:logical-negation"
+  ],
   "definitions": [
     {
       "id": "def:direct-proof",

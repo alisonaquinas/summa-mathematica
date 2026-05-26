@@ -1,5 +1,10 @@
 {
   "chapter": "09-orders",
+  "dependencies": [
+    "def:relation",
+    "def:subset",
+    "def:equivalence-relation"
+  ],
   "definitions": [
     {
       "id": "def:orders",

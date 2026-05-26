@@ -1,5 +1,10 @@
 {
   "chapter": "06-induction",
+  "dependencies": [
+    "def:statement",
+    "def:direct-proof",
+    "def:arbitrary-object"
+  ],
   "definitions": [
     {
       "id": "def:induction",

@@ -1,5 +1,10 @@
 {
   "chapter": "02-sets-and-membership",
+  "dependencies": [
+    "def:statement",
+    "def:quantifier-scope",
+    "prop:implication-test"
+  ],
   "definitions": [
     {
       "id": "def:set",

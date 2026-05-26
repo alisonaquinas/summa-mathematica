@@ -3,6 +3,7 @@
 ## Clean-Room Inputs
 
 - Repo-derived source note: proof-language intent and topic boundaries.
+- Book source key: `proof-and-sets-repo-derived`.
 - Wiki and skill context: proof-router, direct-proof, contradiction, and
   argument-spotter workflows.
 - Additional aligned proof-language topics from local proof docs: truth tables,

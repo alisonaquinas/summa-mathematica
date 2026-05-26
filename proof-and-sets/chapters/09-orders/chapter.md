@@ -165,6 +165,15 @@ least element.
 > **Problem.** For divisibility on `{1,2,3,6}`, list the cover relations and
 > identify least and greatest elements.
 > **Setup.** A cover has no listed element strictly between the two endpoints.
+>
+> ```text
+>     6
+>    / \
+>   2   3
+>    \ /
+>     1
+> ```
+>
 > **Steps.**
 > 1. `1` is covered by `2` and by `3`.
 > 2. `2` and `3` are each covered by `6`.

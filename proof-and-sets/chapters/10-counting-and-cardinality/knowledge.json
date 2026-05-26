@@ -1,5 +1,10 @@
 {
   "chapter": "10-counting-and-cardinality",
+  "dependencies": [
+    "def:function",
+    "def:injective",
+    "def:surjective"
+  ],
   "definitions": [
     {
       "id": "def:counting-and-cardinality",

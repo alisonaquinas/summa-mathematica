@@ -48,6 +48,19 @@
     "check": "The contradiction is a parity clash in the same integer equation."
   },
   {
+    "id": "ex:contradiction-irrational-square-root-two",
+    "problem": "Prove by contradiction that there is no rational number whose square is `2`.",
+    "setup": "Assume a reduced fraction exists, then force both numerator and denominator to be even.",
+    "steps": [
+      "Suppose `(a/b)^2=2` with integers `a,b`, `b != 0`, and the fraction `a/b` reduced.",
+      "Then `a^2=2b^2`, so `a^2` is even, hence `a` is even. Write `a=2k`.",
+      "Substituting gives `4k^2=2b^2`, so `b^2=2k^2`; hence `b` is even.",
+      "Both `a` and `b` are even, contradicting that `a/b` was reduced."
+    ],
+    "answer": "No rational number squares to `2`.",
+    "check": "The contradiction is the clash between reduced form and a common factor `2`."
+  },
+  {
     "id": "ex:indirect-method-choice",
     "problem": "For \"if `n^2` is even, then `n` is even,\" choose a proof method.",
     "setup": "Compare the first legal move for each method.",

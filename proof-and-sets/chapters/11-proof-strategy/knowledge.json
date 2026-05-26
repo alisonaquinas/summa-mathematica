@@ -1,5 +1,10 @@
 {
   "chapter": "11-proof-strategy",
+  "dependencies": [
+    "def:direct-proof",
+    "def:contrapositive-and-contradiction",
+    "def:induction"
+  ],
   "definitions": [
     {
       "id": "def:proof-strategy",

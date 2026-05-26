@@ -1,5 +1,10 @@
 {
   "chapter": "08-relations-and-equivalence",
+  "dependencies": [
+    "def:relation",
+    "def:set",
+    "def:direct-proof"
+  ],
   "definitions": [
     {
       "id": "def:relations-and-equivalence",

@@ -86,6 +86,11 @@ Permutations count ordered selections without repetition. Combinations count
 unordered selections without repetition. Before using either formula, decide
 whether order matters and whether repetition is allowed.
 
+For `n` distinct objects, the number of ordered selections of length `r`
+without repetition is `n(n-1)...(n-r+1)`. The number of unordered selections
+of size `r` is that ordered count divided by `r!`, because each chosen group
+can be ordered in `r!` ways.
+
 > [!def] Pigeonhole principle {#def:pigeonhole-principle}
 > If more than `n` objects are placed into `n` boxes, at least one box contains
 > two or more objects.
@@ -179,6 +184,22 @@ uses explicit maps, listings, and diagonal arguments.
 > 3. There are `3` choices for the second digit.
 > **Answer.** There are `2*3*3=18` codes.
 > **Check.** Order matters because `A01` and `A10` are different codes.
+
+> [!example] Permutations versus combinations {#ex:permutation-combination-formula}
+> **Problem.** From five students, how many ways are there to choose a
+> president and secretary? How many ways are there to choose a two-person
+> committee?
+> **Setup.** The offices are ordered roles; the committee is unordered.
+> **Steps.**
+> 1. President-secretary choices: choose the president in `5` ways, then the
+> secretary in `4` ways, for `5*4=20`.
+> 2. Two-person committee choices: the ordered count `5*4` counts each pair
+> twice, once in each order.
+> 3. Divide by `2!`, giving `(5*4)/2=10`.
+> **Answer.** There are `20` president-secretary assignments and `10`
+> two-person committees.
+> **Check.** The difference is whether swapping the two chosen students makes
+> a new outcome.
 
 > [!example] Pigeonhole proof {#ex:pigeonhole-residue}
 > **Problem.** Prove that among five integers, two have the same remainder

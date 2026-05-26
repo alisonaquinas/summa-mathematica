@@ -1,5 +1,10 @@
 {
   "chapter": "01-mathematical-speech",
+  "dependencies": [
+    "high-school algebra",
+    "ordinary language statements",
+    "basic true/false reasoning"
+  ],
   "definitions": [
     {
       "id": "def:statement",

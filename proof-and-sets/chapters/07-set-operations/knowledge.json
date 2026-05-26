@@ -1,5 +1,10 @@
 {
   "chapter": "07-set-operations",
+  "dependencies": [
+    "def:set",
+    "def:subset",
+    "thm:set-equality-test"
+  ],
   "definitions": [
     {
       "id": "def:set-operations",

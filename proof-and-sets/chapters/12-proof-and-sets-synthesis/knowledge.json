@@ -1,5 +1,12 @@
 {
   "chapter": "12-proof-and-sets-synthesis",
+  "dependencies": [
+    "def:proof-strategy",
+    "def:set",
+    "def:function",
+    "def:relation",
+    "def:counting-and-cardinality"
+  ],
   "definitions": [
     {
       "id": "def:proof-and-sets-synthesis",

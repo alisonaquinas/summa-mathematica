@@ -113,9 +113,11 @@ then any class-level rule must give the same result from `a` as from `a'`.
 > **Steps.**
 > 1. Let `x in [a]`, so `x ~ a`.
 > 2. Since `a ~ b`, transitivity gives `x ~ b`, so `x in [b]`.
-> 3. The reverse containment uses the same argument with `a` and `b` switched.
+> 3. For the reverse containment, let `y in [b]`, so `y ~ b`. Symmetry turns
+> `a ~ b` into `b ~ a`, and transitivity gives `y ~ a`, so `y in [a]`.
 > **Answer.** The two classes are equal.
-> **Check.** The proof uses class membership plus transitivity.
+> **Check.** The forward containment uses transitivity; the reverse containment
+> explicitly uses symmetry before transitivity.
 
 > [!example] A relation that fails equivalence {#ex:failed-equivalence-relation}
 > **Problem.** On `{1,2,3}`, define `a ~ b` when `a < b`. Is this an

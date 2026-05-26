@@ -18,10 +18,10 @@
     "steps": [
       "Let `x in [a]`, so `x ~ a`.",
       "Since `a ~ b`, transitivity gives `x ~ b`, so `x in [b]`.",
-      "The reverse containment uses the same argument with `a` and `b` switched."
+      "For the reverse containment, let `y in [b]`, so `y ~ b`; symmetry gives `b ~ a`, and transitivity gives `y ~ a`, so `y in [a]`."
     ],
     "answer": "The two classes are equal.",
-    "check": "The proof uses class membership plus transitivity."
+    "check": "The reverse containment explicitly uses symmetry before transitivity."
   },
   {
     "id": "ex:failed-equivalence-relation",

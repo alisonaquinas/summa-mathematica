@@ -136,6 +136,21 @@ at a time.
 > **Answer.** No integer is both even and odd.
 > **Check.** The contradiction is a parity clash in the same integer equation.
 
+> [!example] Contradiction from irrationality {#ex:contradiction-irrational-square-root-two}
+> **Problem.** Prove by contradiction that there is no rational number whose
+> square is `2`.
+> **Setup.** Assume a reduced fraction exists, then force both numerator and
+> denominator to be even.
+> **Steps.**
+> 1. Suppose `(a/b)^2=2` with integers `a,b`, `b != 0`, and the fraction
+> `a/b` reduced.
+> 2. Then `a^2=2b^2`, so `a^2` is even, hence `a` is even. Write `a=2k`.
+> 3. Substituting gives `4k^2=2b^2`, so `b^2=2k^2`; hence `b` is even.
+> 4. Both `a` and `b` are even, contradicting that `a/b` was reduced.
+> **Answer.** No rational number squares to `2`.
+> **Check.** The contradiction is not just "impossible"; it is the clash
+> between reduced form and a common factor `2`.
+
 > [!example] Choosing direct, contrapositive, or contradiction {#ex:indirect-method-choice}
 > **Problem.** For "if `n^2` is even, then `n` is even," choose a proof method.
 > **Setup.** Compare the first legal move for each method.
@@ -158,7 +173,9 @@ at a time.
 4. Diagnose a proof that claims contradiction without naming the incompatible
    pair.
 5. Negate a nested quantified statement before starting an indirect proof.
-6. Choose among direct, contrapositive, and contradiction for a parity claim,
+6. Prove an irrationality or divisibility impossibility by contradiction while
+   naming the exact incompatible pair.
+7. Choose among direct, contrapositive, and contradiction for a parity claim,
    and justify the first legal move.
 
 ## Replies

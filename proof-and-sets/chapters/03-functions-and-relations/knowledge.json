@@ -1,5 +1,10 @@
 {
   "chapter": "03-functions-and-relations",
+  "dependencies": [
+    "def:set",
+    "def:element",
+    "def:cartesian-product"
+  ],
   "definitions": [
     {
       "id": "def:function",

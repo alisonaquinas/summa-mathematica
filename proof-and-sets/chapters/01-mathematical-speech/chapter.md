@@ -3,7 +3,6 @@ title: Mathematical Speech
 status: tested
 sources:
   - proof-and-sets-repo-derived ch.1
-  - book-of-proof §boundary
 kg_deps: []
 exports:
   - def:statement

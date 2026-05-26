@@ -36,6 +36,18 @@
     "check": "Order matters because `A01` and `A10` are different codes."
   },
   {
+    "id": "ex:permutation-combination-formula",
+    "problem": "From five students, how many ways are there to choose a president and secretary? How many ways are there to choose a two-person committee?",
+    "setup": "The offices are ordered roles; the committee is unordered.",
+    "steps": [
+      "President-secretary choices: choose the president in `5` ways, then the secretary in `4` ways, for `5*4=20`.",
+      "Two-person committee choices: the ordered count `5*4` counts each pair twice, once in each order.",
+      "Divide by `2!`, giving `(5*4)/2=10`."
+    ],
+    "answer": "There are `20` president-secretary assignments and `10` two-person committees.",
+    "check": "The difference is whether swapping the two chosen students makes a new outcome."
+  },
+  {
     "id": "ex:pigeonhole-residue",
     "problem": "Prove that among five integers, two have the same remainder\nafter division by `4`.",
     "setup": "The boxes are the four possible remainders.",

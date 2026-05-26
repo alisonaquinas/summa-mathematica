@@ -82,15 +82,16 @@ A cumulative proof is reliable when each step names its prerequisite and the fin
 ### Mixed Proof Threads
 
 > [!example] Sets functions relations cardinality thread {#ex:sets-functions-relations-cardinality-thread}
-> **Problem.** Let \(f:X\to Y\). Define a relation on \(X\) by \(a\sim b\) when \(f(a)=f(b)\). Prove this is an equivalence relation and explain why the equivalence classes correspond to fibers of \(f\).
-> **Setup.** Prerequisites: function value, relation, equivalence relation, fiber, set equality.
+> **Problem.** Let \(f:X\to Y\). Define a relation on \(X\) by \(a\sim b\) when \(f(a)=f(b)\). Prove this is an equivalence relation, explain why the equivalence classes correspond to fibers of \(f\), and in the finite case connect the number of classes to \(\operatorname{im}(f)\).
+> **Setup.** Prerequisites: function value, relation, equivalence relation, fiber, set equality, image, and finite cardinality.
 > **Steps.**
 > 1. Reflexive: for any \(a\in X\), \(f(a)=f(a)\), so \(a\sim a\).
 > 2. Symmetric: if \(a\sim b\), then \(f(a)=f(b)\), so \(f(b)=f(a)\), hence \(b\sim a\).
 > 3. Transitive: if \(a\sim b\) and \(b\sim c\), then \(f(a)=f(b)=f(c)\), so \(a\sim c\).
 > 4. The class of \(a\) is \(\{x\in X:f(x)=f(a)\}\), which is the fiber over \(f(a)\).
-> **Answer.** The relation is an equivalence relation, and its classes are the nonempty fibers of \(f\).
-> **Check.** The proof uses all three equivalence clauses and identifies classes by a set-builder equality.
+> 5. If \(X\) is finite, sending each class to its common value \(f(a)\) gives a bijection from classes to \(\operatorname{im}(f)\).
+> **Answer.** The relation is an equivalence relation, its classes are the nonempty fibers of \(f\), and in the finite case the number of classes is \(|\operatorname{im}(f)|\).
+> **Check.** The proof uses all three equivalence clauses, identifies classes by a set-builder equality, and adds an explicit class-counting bijection.
 
 > [!example] Order and set proof thread {#ex:order-set-proof-thread}
 > **Problem.** Prove that \((\mathcal P(S),\subseteq)\) is a partial order.

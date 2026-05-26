@@ -1,5 +1,10 @@
 {
   "chapter": "05-contrapositive-and-contradiction",
+  "dependencies": [
+    "def:direct-proof",
+    "prop:implication-test",
+    "prop:quantifier-negation-test"
+  ],
   "definitions": [
     {
       "id": "def:contrapositive-and-contradiction",

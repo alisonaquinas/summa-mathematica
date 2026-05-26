@@ -1,26 +1,50 @@
 [
   {
-    "id": "ex:05-trees-and-connectivity-routine",
-    "problem": "A connected graph has 9 vertices and 8 edges. What is it?",
-    "setup": "A connected n-vertex graph with n-1 edges is a tree.",
+    "id": "ex:05-trees-and-connectivity-trees-edge-count",
+    "problem": "A connected graph has 10 vertices and 9 edges. What can you conclude?",
+    "setup": "Connected plus `n-1` edges triggers the tree criterion.",
     "steps": [
-      "Identify the object and hypotheses.",
-      "Apply the chapter theorem, formula, or construction.",
-      "Verify the certificate against the original question."
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
     ],
-    "answer": "It is acyclic and every edge is a bridge.",
-    "check": "Connectedness is essential."
+    "answer": "It is a tree.",
+    "check": "No cycle can remain."
   },
   {
-    "id": "ex:05-trees-and-connectivity-diagnostic",
-    "problem": "In a square with one diagonal, is every edge a bridge?",
-    "setup": "No edge is a bridge; each lies on a cycle or has an alternate route.",
+    "id": "ex:05-trees-and-connectivity-trees-bridge",
+    "problem": "In a tree, why is every edge a bridge?",
+    "setup": "Deleting edge `uv` removes the unique path from u to v.",
     "steps": [
-      "Identify the object and hypotheses.",
-      "Apply the chapter theorem, formula, or construction.",
-      "Verify the certificate against the original question."
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
     ],
-    "answer": "Deleting any one edge does not disconnect the graph.",
-    "check": "Bridge status depends on alternate paths."
+    "answer": "The graph disconnects.",
+    "check": "Alternative path would create a cycle."
+  },
+  {
+    "id": "ex:05-trees-and-connectivity-trees-cut-vertex",
+    "problem": "In path `P_5`, which vertices are cut vertices?",
+    "setup": "Deleting an internal vertex splits the path; deleting an endpoint does not.",
+    "steps": [
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
+    ],
+    "answer": "The three internal vertices are cut vertices.",
+    "check": "Vertex deletion includes incident edges."
+  },
+  {
+    "id": "ex:05-trees-and-connectivity-trees-spanning",
+    "problem": "How many edges must any spanning tree of a connected 8-vertex graph have?",
+    "setup": "A spanning tree has all 8 vertices and is a tree.",
+    "steps": [
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
+    ],
+    "answer": "7 edges.",
+    "check": "This is independent of the original graph edge count."
   }
 ]

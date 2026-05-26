@@ -1,26 +1,50 @@
 [
   {
-    "id": "ex:10-extremal-graphs-routine",
-    "problem": "Find ex(7,K3).",
-    "setup": "Mantel gives floor(7^2/4)=12, achieved by K3,4.",
+    "id": "ex:10-extremal-graphs-extremal-mantel",
+    "problem": "Find `ex(9,K_3)`.",
+    "setup": "Mantel gives `floor(81/4)`.",
     "steps": [
-      "Identify the object and hypotheses.",
-      "Apply the chapter theorem, formula, or construction.",
-      "Verify the certificate against the original question."
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
     ],
-    "answer": "ex(7,K3)=12.",
+    "answer": "`ex(9,K_3)=20`, achieved by `K_{4,5}`.",
     "check": "Construction and upper bound match."
   },
   {
-    "id": "ex:10-extremal-graphs-diagnostic",
-    "problem": "Why is K4-free not the same as triangle-free?",
-    "setup": "K3 is K4-free but contains a triangle.",
+    "id": "ex:10-extremal-graphs-extremal-turan-k4",
+    "problem": "What graph gives the Turan lower bound for forbidding `K_4` on 8 vertices?",
+    "setup": "Use balanced complete 3-partite graph with parts `3,3,2`.",
     "steps": [
-      "Identify the object and hypotheses.",
-      "Apply the chapter theorem, formula, or construction.",
-      "Verify the certificate against the original question."
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
     ],
-    "answer": "The forbidden graph must be named exactly.",
-    "check": "Mantel applies to K3-free graphs only."
+    "answer": "It has `3*3+3*2+3*2=21` edges.",
+    "check": "It is `K_4`-free because a clique uses at most one vertex per part."
+  },
+  {
+    "id": "ex:10-extremal-graphs-extremal-proof-step",
+    "problem": "Why is 'neighbors of v are independent' not enough to bound all edges by `d(n-d)`?",
+    "setup": "Edges may still occur inside the complement of `{v} union N(v)`.",
+    "steps": [
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
+    ],
+    "answer": "The proof needs another argument, such as the degree-sum proof.",
+    "check": "This directly repairs the audited failure."
+  },
+  {
+    "id": "ex:10-extremal-graphs-extremal-asymptotic",
+    "problem": "What does an asymptotic bound say that exact `ex(n,F)` does not?",
+    "setup": "It controls growth as n becomes large, often up to constants or lower-order terms.",
+    "steps": [
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
+    ],
+    "answer": "It may not determine exact values for fixed n.",
+    "check": "Do not label it exact without proof."
   }
 ]

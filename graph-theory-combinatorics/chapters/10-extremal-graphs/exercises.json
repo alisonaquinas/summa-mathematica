@@ -4,40 +4,56 @@
       "type": "routine",
       "anchor": "exr:10-extremal-graphs-routine",
       "difficulty": "routine",
-      "problem": "How many edges are in T(8,2)?",
-      "originality_signature": "10-extremal-graphs-routine-teaching-remediation",
+      "problem": "Compute `ex(6,K_3)`.",
+      "originality_signature": "10-extremal-graphs-routine-2026-05-25-remediation",
       "solution_anchor": "sol:10-extremal-graphs-routine"
     },
     {
-      "type": "conceptual",
-      "anchor": "exr:10-extremal-graphs-conceptual",
-      "difficulty": "medium",
-      "problem": "What does a lower-bound construction for ex(n,F) prove?",
-      "originality_signature": "10-extremal-graphs-conceptual-teaching-remediation",
-      "solution_anchor": "sol:10-extremal-graphs-conceptual"
+      "type": "proof",
+      "anchor": "exr:10-extremal-graphs-proof",
+      "difficulty": "challenge",
+      "problem": "Fill in the Mantel proof step `sum over edges (d_i+d_j)=sum_i d_i^2`.",
+      "originality_signature": "10-extremal-graphs-proof-2026-05-25-remediation",
+      "solution_anchor": "sol:10-extremal-graphs-proof"
     },
     {
-      "type": "derivation",
-      "anchor": "exr:10-extremal-graphs-derivation",
+      "type": "construction",
+      "anchor": "exr:10-extremal-graphs-construction",
       "difficulty": "medium",
-      "problem": "Use Mantel to show every 10-vertex graph with 26 edges contains a triangle.",
-      "originality_signature": "10-extremal-graphs-derivation-teaching-remediation",
-      "solution_anchor": "sol:10-extremal-graphs-derivation"
+      "problem": "Construct a triangle-free graph on 11 vertices with 30 edges if possible.",
+      "originality_signature": "10-extremal-graphs-construction-2026-05-25-remediation",
+      "solution_anchor": "sol:10-extremal-graphs-construction"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:10-extremal-graphs-synthesis",
+      "type": "turan",
+      "anchor": "exr:10-extremal-graphs-turan",
       "difficulty": "medium",
-      "problem": "State Turan theorem in words for K4-free graphs.",
-      "originality_signature": "10-extremal-graphs-synthesis-teaching-remediation",
-      "solution_anchor": "sol:10-extremal-graphs-synthesis"
+      "problem": "How many edges does `T(10,3)` have?",
+      "originality_signature": "10-extremal-graphs-turan-2026-05-25-remediation",
+      "solution_anchor": "sol:10-extremal-graphs-turan"
+    },
+    {
+      "type": "upper-lower",
+      "anchor": "exr:10-extremal-graphs-upper-lower",
+      "difficulty": "medium",
+      "problem": "Explain why a complete bipartite construction alone does not prove Mantel.",
+      "originality_signature": "10-extremal-graphs-upper-lower-2026-05-25-remediation",
+      "solution_anchor": "sol:10-extremal-graphs-upper-lower"
+    },
+    {
+      "type": "boundary",
+      "anchor": "exr:10-extremal-graphs-boundary",
+      "difficulty": "challenge",
+      "problem": "State Turan's theorem for `K_{r+1}`.",
+      "originality_signature": "10-extremal-graphs-boundary-2026-05-25-remediation",
+      "solution_anchor": "sol:10-extremal-graphs-boundary"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:10-extremal-graphs-error-diagnosis",
       "difficulty": "challenge",
-      "problem": "A student gives K3,4 as extremal triangle-free on 8 vertices. Fix it.",
-      "originality_signature": "10-extremal-graphs-error-diagnosis-teaching-remediation",
+      "problem": "A proof bounds triangle-free edges by choosing a maximum-degree vertex and ignoring complement edges. Identify the gap.",
+      "originality_signature": "10-extremal-graphs-error-diagnosis-2026-05-25-remediation",
       "solution_anchor": "sol:10-extremal-graphs-error-diagnosis"
     }
   ],
@@ -45,27 +61,37 @@
     {
       "anchor": "sol:10-extremal-graphs-routine",
       "exercise_anchor": "exr:10-extremal-graphs-routine",
-      "solution": "T(8,2)=K4,4, so it has 16 edges."
+      "solution": "`floor(36/4)=9`, achieved by `K_{3,3}`."
     },
     {
-      "anchor": "sol:10-extremal-graphs-conceptual",
-      "exercise_anchor": "exr:10-extremal-graphs-conceptual",
-      "solution": "It proves ex(n,F) is at least that many edges."
+      "anchor": "sol:10-extremal-graphs-proof",
+      "exercise_anchor": "exr:10-extremal-graphs-proof",
+      "solution": "Vertex i appears in exactly `d_i` edge-summands, each contributing `d_i`, so its total contribution is `d_i^2`."
     },
     {
-      "anchor": "sol:10-extremal-graphs-derivation",
-      "exercise_anchor": "exr:10-extremal-graphs-derivation",
-      "solution": "Triangle-free graphs have at most 25 edges, so 26 edges force a triangle."
+      "anchor": "sol:10-extremal-graphs-construction",
+      "exercise_anchor": "exr:10-extremal-graphs-construction",
+      "solution": "Impossible by Mantel: `floor(121/4)=30`, so 30 is possible, achieved by `K_{5,6}`."
     },
     {
-      "anchor": "sol:10-extremal-graphs-synthesis",
-      "exercise_anchor": "exr:10-extremal-graphs-synthesis",
-      "solution": "The maximum K4-free graph is the balanced complete 3-partite graph T(n,3)."
+      "anchor": "sol:10-extremal-graphs-turan",
+      "exercise_anchor": "exr:10-extremal-graphs-turan",
+      "solution": "Parts are `4,3,3`; edges are `4*3+4*3+3*3=33`."
+    },
+    {
+      "anchor": "sol:10-extremal-graphs-upper-lower",
+      "exercise_anchor": "exr:10-extremal-graphs-upper-lower",
+      "solution": "It proves only `ex(n,K_3)>=floor(n^2/4)`. The upper bound must show no triangle-free graph is denser."
+    },
+    {
+      "anchor": "sol:10-extremal-graphs-boundary",
+      "exercise_anchor": "exr:10-extremal-graphs-boundary",
+      "solution": "Every `K_{r+1}`-free n-vertex graph has at most `e(T(n,r))` edges, with equality attained by the Turan graph."
     },
     {
       "anchor": "sol:10-extremal-graphs-error-diagnosis",
       "exercise_anchor": "exr:10-extremal-graphs-error-diagnosis",
-      "solution": "K3,4 has 7 vertices. For 8 vertices use K4,4 with 16 edges."
+      "solution": "The complement of the chosen vertex and its neighbors can contain edges. Independence of the neighbor set alone does not control those edges."
     }
   ]
 }

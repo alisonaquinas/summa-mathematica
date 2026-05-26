@@ -12,10 +12,17 @@
       "deps": [
         "def:graph-theory-combinatorics-generating-functions"
       ]
+    },
+    {
+      "id": "thm:graph-theory-combinatorics-generating-functions-method",
+      "deps": [
+        "def:graph-theory-combinatorics-generating-functions"
+      ]
     }
   ],
   "exports": [
     "def:graph-theory-combinatorics-generating-functions",
-    "thm:graph-theory-combinatorics-generating-functions-test"
+    "thm:graph-theory-combinatorics-generating-functions-test",
+    "thm:graph-theory-combinatorics-generating-functions-method"
   ]
 }

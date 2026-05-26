@@ -1,26 +1,50 @@
 [
   {
-    "id": "ex:06-matching-routine",
-    "problem": "Left vertices a,b,c have N(a)={1,2}, N(b)={2,3}, N(c)={2}. Find a saturating matching.",
-    "setup": "Vertex c must use 2; then a can use 1 and b can use 3.",
+    "id": "ex:06-matching-matching-hall-success",
+    "problem": "Does `x1:{y1,y2}`, `x2:{y2,y3}`, `x3:{y1,y3}` satisfy Hall?",
+    "setup": "Check singletons, pairs, and all three left vertices.",
     "steps": [
-      "Identify the object and hypotheses.",
-      "Apply the chapter theorem, formula, or construction.",
-      "Verify the certificate against the original question."
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
     ],
-    "answer": "{a1,b3,c2} saturates the left side.",
-    "check": "The tight singleton guides the construction."
+    "answer": "Yes; a saturating matching exists.",
+    "check": "For example match `x1-y2`, `x2-y3`, `x3-y1`."
   },
   {
-    "id": "ex:06-matching-diagnostic",
-    "problem": "Left vertices a,b,c have N(a)=N(b)={1}, N(c)={2,3}. Why no saturating matching?",
-    "setup": "For S={a,b}, N(S)={1}.",
+    "id": "ex:06-matching-matching-hall-obstruction",
+    "problem": "If `x1,x2,x3` all have neighborhood `{y1,y2}`, can X be saturated?",
+    "setup": "Take `S={x1,x2,x3}`.",
     "steps": [
-      "Identify the object and hypotheses.",
-      "Apply the chapter theorem, formula, or construction.",
-      "Verify the certificate against the original question."
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
     ],
-    "answer": "|N(S)|=1<2, so Hall fails.",
-    "check": "The obstruction is a subset, not a bad greedy choice."
+    "answer": "No, since `|N(S)|=2<3`.",
+    "check": "This is a Hall obstruction certificate."
+  },
+  {
+    "id": "ex:06-matching-matching-augmenting",
+    "problem": "In path `u1-v1-u2-v2-u3-v3`, with matching `u2v1,u3v2`, find an augmenting path.",
+    "setup": "The path `u1-v1-u2-v2-u3-v3` alternates unmatched, matched, unmatched, matched, unmatched.",
+    "steps": [
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
+    ],
+    "answer": "Flip along it to get three matched edges.",
+    "check": "Matching size increases by one."
+  },
+  {
+    "id": "ex:06-matching-matching-maximal",
+    "problem": "Why is matching `{middle edge}` in `P_4` maximal but not maximum?",
+    "setup": "No disjoint edge can be added, but the two endpoint edges form a larger matching.",
+    "steps": [
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
+    ],
+    "answer": "Maximal need not be maximum.",
+    "check": "This separates local blockage from optimality."
   }
 ]

@@ -1,26 +1,50 @@
 [
   {
-    "id": "ex:04-graph-basics-routine",
-    "problem": "A graph has degree sequence 3,3,2,2,2,0. How many edges does it have?",
-    "setup": "The degree sum is 12.",
+    "id": "ex:04-graph-basics-graph-basics-handshaking",
+    "problem": "A graph has degrees `3,3,2,2,2`. How many edges?",
+    "setup": "Sum degrees: 12.",
     "steps": [
-      "Identify the object and hypotheses.",
-      "Apply the chapter theorem, formula, or construction.",
-      "Verify the certificate against the original question."
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
     ],
-    "answer": "The graph has 6 edges, and the degree-0 vertex is an isolated component.",
-    "check": "Handshaking gives edges but not full structure."
+    "answer": "There are 6 edges.",
+    "check": "The sum is even, so parity is possible."
   },
   {
-    "id": "ex:04-graph-basics-diagnostic",
-    "problem": "Two graphs have degree sequence 2,2,2,2,2,2. Must they be isomorphic?",
-    "setup": "No: C6 and two disjoint triangles have that sequence.",
+    "id": "ex:04-graph-basics-graph-basics-isomorphism-obstruction",
+    "problem": "Can degree sequences `3,2,2,1` and `2,2,2,2` describe isomorphic graphs?",
+    "setup": "Isomorphism preserves degrees vertex by vertex after relabeling.",
     "steps": [
-      "Identify the object and hypotheses.",
-      "Apply the chapter theorem, formula, or construction.",
-      "Verify the certificate against the original question."
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
     ],
-    "answer": "They differ by number of connected components.",
-    "check": "Degree sequence is useful but incomplete."
+    "answer": "No.",
+    "check": "Different sorted degree sequences obstruct isomorphism."
+  },
+  {
+    "id": "ex:04-graph-basics-graph-basics-components",
+    "problem": "A graph consists of a triangle and a path on four vertices. How many components?",
+    "setup": "The triangle and path have no edge between them.",
+    "steps": [
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
+    ],
+    "answer": "Two components.",
+    "check": "Component count is label-invariant."
+  },
+  {
+    "id": "ex:04-graph-basics-graph-basics-boundary",
+    "problem": "Does a directed edge `u->v` contribute to the same degree counts as an undirected edge?",
+    "setup": "In a digraph it contributes 1 to out-degree of u and 1 to in-degree of v.",
+    "steps": [
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
+    ],
+    "answer": "No; use the directed model.",
+    "check": "The object must be fixed before applying theorems."
   }
 ]

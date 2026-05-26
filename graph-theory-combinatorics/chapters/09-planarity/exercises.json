@@ -4,40 +4,56 @@
       "type": "routine",
       "anchor": "exr:09-planarity-routine",
       "difficulty": "routine",
-      "problem": "A connected plane graph has n=8 and m=10. Find f.",
-      "originality_signature": "09-planarity-routine-teaching-remediation",
+      "problem": "A connected plane graph has 10 vertices and 15 edges. Find f.",
+      "originality_signature": "09-planarity-routine-2026-05-25-remediation",
       "solution_anchor": "sol:09-planarity-routine"
     },
     {
-      "type": "conceptual",
-      "anchor": "exr:09-planarity-conceptual",
+      "type": "edge-bound",
+      "anchor": "exr:09-planarity-edge-bound",
       "difficulty": "medium",
-      "problem": "Distinguish planar from plane.",
-      "originality_signature": "09-planarity-conceptual-teaching-remediation",
-      "solution_anchor": "sol:09-planarity-conceptual"
+      "problem": "Prove `e<=3v-6` for simple connected planar graphs with `v>=3`.",
+      "originality_signature": "09-planarity-edge-bound-2026-05-25-remediation",
+      "solution_anchor": "sol:09-planarity-edge-bound"
     },
     {
-      "type": "derivation",
-      "anchor": "exr:09-planarity-derivation",
+      "type": "bipartite-bound",
+      "anchor": "exr:09-planarity-bipartite-bound",
       "difficulty": "medium",
-      "problem": "Derive m<=3n-6 for simple planar graphs.",
-      "originality_signature": "09-planarity-derivation-teaching-remediation",
-      "solution_anchor": "sol:09-planarity-derivation"
+      "problem": "Prove `e<=2v-4` for simple bipartite planar graphs with `v>=3`.",
+      "originality_signature": "09-planarity-bipartite-bound-2026-05-25-remediation",
+      "solution_anchor": "sol:09-planarity-bipartite-bound"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:09-planarity-synthesis",
+      "type": "k33",
+      "anchor": "exr:09-planarity-k33",
       "difficulty": "medium",
-      "problem": "Can a simple planar graph with 6 vertices and 13 edges exist?",
-      "originality_signature": "09-planarity-synthesis-teaching-remediation",
-      "solution_anchor": "sol:09-planarity-synthesis"
+      "problem": "Use the bipartite bound to show `K_{3,3}` is nonplanar.",
+      "originality_signature": "09-planarity-k33-2026-05-25-remediation",
+      "solution_anchor": "sol:09-planarity-k33"
+    },
+    {
+      "type": "disconnected",
+      "anchor": "exr:09-planarity-disconnected",
+      "difficulty": "challenge",
+      "problem": "State Euler's formula for c components.",
+      "originality_signature": "09-planarity-disconnected-2026-05-25-remediation",
+      "solution_anchor": "sol:09-planarity-disconnected"
+    },
+    {
+      "type": "kuratowski",
+      "anchor": "exr:09-planarity-kuratowski",
+      "difficulty": "challenge",
+      "problem": "State the Kuratowski obstruction at a high level.",
+      "originality_signature": "09-planarity-kuratowski-2026-05-25-remediation",
+      "solution_anchor": "sol:09-planarity-kuratowski"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:09-planarity-error-diagnosis",
       "difficulty": "challenge",
-      "problem": "A student applies the bipartite planar bound to K5. Explain the error.",
-      "originality_signature": "09-planarity-error-diagnosis-teaching-remediation",
+      "problem": "A student points to one crossed drawing and declares nonplanar. Correct it.",
+      "originality_signature": "09-planarity-error-diagnosis-2026-05-25-remediation",
       "solution_anchor": "sol:09-planarity-error-diagnosis"
     }
   ],
@@ -45,27 +61,37 @@
     {
       "anchor": "sol:09-planarity-routine",
       "exercise_anchor": "exr:09-planarity-routine",
-      "solution": "Euler gives f=2-n+m=4."
+      "solution": "`10-15+f=2`, so `f=7`."
     },
     {
-      "anchor": "sol:09-planarity-conceptual",
-      "exercise_anchor": "exr:09-planarity-conceptual",
-      "solution": "Planar means an embedding exists. Plane means a particular embedding is fixed."
+      "anchor": "sol:09-planarity-edge-bound",
+      "exercise_anchor": "exr:09-planarity-edge-bound",
+      "solution": "Each face has length at least 3, so `3f<=2e`. Combine with `v-e+f=2`."
     },
     {
-      "anchor": "sol:09-planarity-derivation",
-      "exercise_anchor": "exr:09-planarity-derivation",
-      "solution": "Each face has length at least 3, so 2m>=3f. Combine with f=2-n+m to get m<=3n-6."
+      "anchor": "sol:09-planarity-bipartite-bound",
+      "exercise_anchor": "exr:09-planarity-bipartite-bound",
+      "solution": "Every face has length at least 4, so `4f<=2e`; combine with Euler."
     },
     {
-      "anchor": "sol:09-planarity-synthesis",
-      "exercise_anchor": "exr:09-planarity-synthesis",
-      "solution": "No. The bound gives m<=12."
+      "anchor": "sol:09-planarity-k33",
+      "exercise_anchor": "exr:09-planarity-k33",
+      "solution": "`v=6`, `e=9`, but `2v-4=8`."
+    },
+    {
+      "anchor": "sol:09-planarity-disconnected",
+      "exercise_anchor": "exr:09-planarity-disconnected",
+      "solution": "`v-e+f=1+c`."
+    },
+    {
+      "anchor": "sol:09-planarity-kuratowski",
+      "exercise_anchor": "exr:09-planarity-kuratowski",
+      "solution": "A finite graph is planar iff it contains no subdivision of `K_5` or `K_{3,3}`."
     },
     {
       "anchor": "sol:09-planarity-error-diagnosis",
       "exercise_anchor": "exr:09-planarity-error-diagnosis",
-      "solution": "K5 is not bipartite, so m<=2n-4 does not apply."
+      "solution": "Nonplanarity means no crossing-free drawing exists; one poor drawing is not a proof."
     }
   ]
 }

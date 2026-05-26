@@ -2,89 +2,126 @@
 title: Combinatorial Designs
 status: tested
 sources:
-  - graph-theory-combinatorics-repo-derived §1
+  - graph-theory-combinatorics-repo-derived §12
 kg_deps:
   def:graph-theory-combinatorics-combinatorial-designs: []
   thm:graph-theory-combinatorics-combinatorial-designs-test:
     - def:graph-theory-combinatorics-combinatorial-designs
+  thm:graph-theory-combinatorics-combinatorial-designs-method:
+    - def:graph-theory-combinatorics-combinatorial-designs
 exports:
   - def:graph-theory-combinatorics-combinatorial-designs
   - thm:graph-theory-combinatorics-combinatorial-designs-test
+  - thm:graph-theory-combinatorics-combinatorial-designs-method
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How do design parameters encode uniform incidence?
+When can blocks cover points with exactly controlled incidence?
 
 ## Objections
 
-One objection treats this as a pattern-matching topic. Another treats the theorem name as a substitute for hypotheses. A third postpones edge cases until after the answer.
+1. Parameter equations can be mistaken for existence theorems.
+2. The Fano plane can be named without showing its incidences.
+3. Design theory source support can be overstated beyond the local shelf.
 
 ## On The Contrary
 
-A teachable solution states the object, the hypotheses, the construction, and the certificate that proves the required conclusion.
+A reliable solution begins by naming the object, the hypotheses, and the certificate the final line must provide.
 
 ## Main Answer
 
 > [!def] Combinatorial Designs Core Definition {#def:graph-theory-combinatorics-combinatorial-designs}
-> A t-(v,k,lambda) design has v points and k-subset blocks such that every t-subset of points lies in exactly lambda blocks. A BIBD is a 2-(v,k,lambda) design.
+> A `t-(v,k,lambda)` design is a set of v points and k-element blocks such that every t-subset of points lies in exactly lambda blocks.
 
 > [!thm] Combinatorial Designs Main Theorem {#thm:graph-theory-combinatorics-combinatorial-designs-test}
-> For a 2-(v,k,lambda) design with b blocks and replication number r, bk=vr and r(k-1)=lambda(v-1). Hence b=lambda v(v-1)/(k(k-1)).
+> In a `2-(v,k,lambda)` design, the number b of blocks and the replication number r satisfy `bk=vr` and `r(k-1)=lambda(v-1)`.
 > [!proof]
-> Count point-block incidences by blocks and by points to get bk=vr. Fix a point x and
-> count pairs (y,B) where y is not x and B contains x,y. This gives lambda(v-1)=r(k-1).
-> Substitute r into bk=vr.
+> Count point-block incidences two ways to get `bk=vr`. Then fix a point p and count pairs `(q,B)` where `q!=p` and B contains both p and q. There are `r(k-1)` such pairs by blocks through p, and `lambda(v-1)` by choosing q first.
 
-The load-bearing ideas are:
+> [!thm] Combinatorial Designs Method Check {#thm:graph-theory-combinatorics-combinatorial-designs-method}
+> A method is valid only when its output certificate proves the requested direction.
+> [!proof]
+> The final certificate must imply the claim. A construction, obstruction, equality, upper bound, lower bound, or existence proof has a specific logical direction; using the wrong type leaves a gap.
 
-- Blocks are k-subsets of the point set.
-- Incidence means point lies in block.
-- BIBD equations give necessary integrality tests.
-- The Fano plane is a 2-(7,3,1) design.
-- Parameter equations are necessary, not always sufficient.
+Load-bearing ideas:
 
-Working sequence:
+- Incidence structures have points, blocks, and containment.
+- BIBD means the `t=2` case with constant block size and pair coverage.
+- Parameter equations are necessary conditions.
+- Incidence matrices encode designs algebraically.
+- Resolvable and symmetric designs are extra structure, not automatic.
 
-1. points and blocks.
-1. incidence.
-1. t-(v,k,lambda) designs.
-1. BIBDs.
-1. replication number.
-1. parameter equations.
+Teaching development:
 
-> [!example] Fano parameters {#ex:12-combinatorial-designs-routine}
-> **Problem.** Check v=7,k=3,lambda=1 for the Fano plane.
->
-> **Setup.** r(k-1)=lambda(v-1) gives 2r=6, so r=3. Then 3b=7*3.
->
-> **Answer.** b=7 and r=3.
->
-> **Check.** The known Fano plane matches the equations.
+The Fano plane is the standard small example: 7 points, 7 lines, each line has 3 points, each point lies on 3 lines, and each pair of points lies on exactly one line.
 
-> [!example] Nonexistence by integrality {#ex:12-combinatorial-designs-diagnostic}
-> **Problem.** Can a 2-(6,3,1) design exist?
+A concrete block list for the Fano plane on points `{0,...,6}` is `{0,1,3}`, `{1,2,4}`, `{2,3,5}`, `{3,4,6}`, `{4,5,0}`, `{5,6,1}`, `{6,0,2}`. Modular patterns are convenient, but incidence must still be checked.
+
+This chapter is intentionally conservative about sources: local graph and enumerative sources support incidence counting and examples, but the repository does not currently expose a dedicated normalized design-theory primary cache.
+
+A structural picture for the workflow:
+
+```mermaid
+graph TD
+  P[points] --> I[incidences]
+  B[blocks] --> I
+  I --> E[parameter equations]
+  I --> M[incidence matrix]
+```
+
+Worked examples:
+
+> [!example] Verify Fano parameters. {#ex:12-combinatorial-designs-designs-fano-parameters}
+> **Problem.** Verify Fano parameters.
 >
-> **Setup.** 2r=5 from r(k-1)=lambda(v-1).
+> **Setup.** Use `v=7`, `k=3`, `lambda=1`.
 >
-> **Answer.** No, since r is not an integer.
+> **Answer.** `r(k-1)=6`, so `r=3`; `bk=vr` gives `b=7`.
 >
-> **Check.** Parameter arithmetic can rule out designs.
+> **Check.** Matches the Fano plane.
+
+> [!example] Can a `2-(6,3,1)` design exist? {#ex:12-combinatorial-designs-designs-nonexistence}
+> **Problem.** Can a `2-(6,3,1)` design exist?
+>
+> **Setup.** `r(k-1)=lambda(v-1)` gives `2r=5`.
+>
+> **Answer.** No, r is not integral.
+>
+> **Check.** Parameter failure proves nonexistence.
+
+> [!example] What does a row sum in the incidence matrix count? {#ex:12-combinatorial-designs-designs-incidence-matrix}
+> **Problem.** What does a row sum in the incidence matrix count?
+>
+> **Setup.** Rows are points and columns are blocks.
+>
+> **Answer.** A row sum is the number of blocks containing that point, r.
+>
+> **Check.** Column sums are block sizes k.
+
+> [!example] If parameters are integral, does a design exist? {#ex:12-combinatorial-designs-designs-sufficiency-warning}
+> **Problem.** If parameters are integral, does a design exist?
+>
+> **Setup.** No general sufficiency follows from the two equations.
+>
+> **Answer.** Further construction or nonexistence theory is needed.
+>
+> **Check.** Necessary is not sufficient.
 
 ## Working Method
 
-1. Name the exact object and target.
-2. Check the theorem or algorithm hypotheses.
-3. Carry out the count, construction, proof, or obstruction.
-4. Verify that the final certificate proves the requested direction.
-5. Test a small boundary case.
+1. Classify the object and the requested certificate.
+1. State the hypotheses before using a theorem or formula.
+1. Compute or construct with labels, order, and boundary cases visible.
+1. Verify that the certificate proves the requested direction.
+1. Test a small case or known obstruction.
 
 ## Common Failure Mode
 
-The common failure is using a topic label where a certificate is needed. The repair is to state whether the last line proves an equality, construction, upper bound, lower bound, existence statement, or impossibility statement.
+The recurring failure is a type mismatch: a computation is correct, but it proves a different claim. Repair it by naming the certificate type before the final line.
 
 ## Replies
 
-Procedures are useful only after definitions fix the object. Theorem names matter only with their hypotheses. Edge cases are not cosmetic; they often reveal the wrong model.
+Formula lists are secondary to object models. Theorem names are useful only with hypotheses. Boundary cases are part of the proof, because they expose hidden assumptions.

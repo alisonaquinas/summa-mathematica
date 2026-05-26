@@ -4,40 +4,56 @@
       "type": "routine",
       "anchor": "exr:06-matching-routine",
       "difficulty": "routine",
-      "problem": "For path 1-2-3-4, give a maximal matching that is not maximum.",
-      "originality_signature": "06-matching-routine-teaching-remediation",
+      "problem": "Find a maximum matching in cycle `C_6`.",
+      "originality_signature": "06-matching-routine-2026-05-25-remediation",
       "solution_anchor": "sol:06-matching-routine"
     },
     {
-      "type": "conceptual",
-      "anchor": "exr:06-matching-conceptual",
+      "type": "hall",
+      "anchor": "exr:06-matching-hall",
       "difficulty": "medium",
-      "problem": "Why is checking only singleton neighborhoods insufficient for Hall?",
-      "originality_signature": "06-matching-conceptual-teaching-remediation",
-      "solution_anchor": "sol:06-matching-conceptual"
+      "problem": "Use Hall to disprove saturation when four left vertices have only three total neighbors.",
+      "originality_signature": "06-matching-hall-2026-05-25-remediation",
+      "solution_anchor": "sol:06-matching-hall"
     },
     {
-      "type": "derivation",
-      "anchor": "exr:06-matching-derivation",
+      "type": "augmenting",
+      "anchor": "exr:06-matching-augmenting",
       "difficulty": "medium",
-      "problem": "Prove the necessary direction of Hall theorem.",
-      "originality_signature": "06-matching-derivation-teaching-remediation",
-      "solution_anchor": "sol:06-matching-derivation"
+      "problem": "Explain why flipping an augmenting path increases matching size.",
+      "originality_signature": "06-matching-augmenting-2026-05-25-remediation",
+      "solution_anchor": "sol:06-matching-augmenting"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:06-matching-synthesis",
+      "type": "maximal",
+      "anchor": "exr:06-matching-maximal",
       "difficulty": "medium",
-      "problem": "For N(a)={1,2}, N(b)={1,2}, N(c)={2,3}, find a saturating matching.",
-      "originality_signature": "06-matching-synthesis-teaching-remediation",
-      "solution_anchor": "sol:06-matching-synthesis"
+      "problem": "Give a maximal nonmaximum matching in a path.",
+      "originality_signature": "06-matching-maximal-2026-05-25-remediation",
+      "solution_anchor": "sol:06-matching-maximal"
+    },
+    {
+      "type": "flow",
+      "anchor": "exr:06-matching-flow",
+      "difficulty": "challenge",
+      "problem": "Describe the max-flow construction for bipartite matching.",
+      "originality_signature": "06-matching-flow-2026-05-25-remediation",
+      "solution_anchor": "sol:06-matching-flow"
+    },
+    {
+      "type": "duality",
+      "anchor": "exr:06-matching-duality",
+      "difficulty": "challenge",
+      "problem": "State the bipartite matching-cover duality.",
+      "originality_signature": "06-matching-duality-2026-05-25-remediation",
+      "solution_anchor": "sol:06-matching-duality"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:06-matching-error-diagnosis",
       "difficulty": "challenge",
-      "problem": "A student says a maximal matching is always maximum. Refute it.",
-      "originality_signature": "06-matching-error-diagnosis-teaching-remediation",
+      "problem": "A student checks only `|N({x})|>=1` for every left vertex. Why insufficient?",
+      "originality_signature": "06-matching-error-diagnosis-2026-05-25-remediation",
       "solution_anchor": "sol:06-matching-error-diagnosis"
     }
   ],
@@ -45,27 +61,37 @@
     {
       "anchor": "sol:06-matching-routine",
       "exercise_anchor": "exr:06-matching-routine",
-      "solution": "{2-3} is maximal but maximum size is 2, achieved by {1-2,3-4}."
+      "solution": "Take every other edge. Size 3, and no matching can exceed half the 6 vertices."
     },
     {
-      "anchor": "sol:06-matching-conceptual",
-      "exercise_anchor": "exr:06-matching-conceptual",
-      "solution": "Two vertices can each have a neighbor but share the same only neighbor, so a larger subset violates Hall."
+      "anchor": "sol:06-matching-hall",
+      "exercise_anchor": "exr:06-matching-hall",
+      "solution": "Take S to be all four left vertices; `|N(S)|<=3<4`."
     },
     {
-      "anchor": "sol:06-matching-derivation",
-      "exercise_anchor": "exr:06-matching-derivation",
-      "solution": "A matching saturating S assigns distinct partners in N(S), so |N(S)|>=|S|."
+      "anchor": "sol:06-matching-augmenting",
+      "exercise_anchor": "exr:06-matching-augmenting",
+      "solution": "The path has one more unmatched edge than matched edge; flipping adds that net one edge while preserving disjointness."
     },
     {
-      "anchor": "sol:06-matching-synthesis",
-      "exercise_anchor": "exr:06-matching-synthesis",
-      "solution": "One matching is a1,b2,c3."
+      "anchor": "sol:06-matching-maximal",
+      "exercise_anchor": "exr:06-matching-maximal",
+      "solution": "In `P_4`, choose the middle edge. It blocks all other edges but size 1 is less than maximum size 2."
+    },
+    {
+      "anchor": "sol:06-matching-flow",
+      "exercise_anchor": "exr:06-matching-flow",
+      "solution": "Add source to each left vertex, capacity 1; left-to-right edges capacity 1; each right vertex to sink capacity 1. Integral max flow gives a matching."
+    },
+    {
+      "anchor": "sol:06-matching-duality",
+      "exercise_anchor": "exr:06-matching-duality",
+      "solution": "In a bipartite graph, maximum matching size equals minimum vertex cover size."
     },
     {
       "anchor": "sol:06-matching-error-diagnosis",
       "exercise_anchor": "exr:06-matching-error-diagnosis",
-      "solution": "In P4, {2-3} is maximal but has size 1, while {1-2,3-4} has size 2."
+      "solution": "Hall requires every subset. Several left vertices may compete for the same small neighbor set."
     }
   ]
 }

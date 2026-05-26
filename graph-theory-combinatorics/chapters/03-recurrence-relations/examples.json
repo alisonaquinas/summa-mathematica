@@ -1,26 +1,50 @@
 [
   {
-    "id": "ex:03-recurrence-relations-routine",
-    "problem": "Count tilings of a 2 by n board by vertical dominoes and 2 by 2 squares.",
-    "setup": "The last piece is a domino after size n-1 or a square after size n-2.",
+    "id": "ex:03-recurrence-relations-recurrences-fibonacci-style",
+    "problem": "Solve `a_n=3a_{n-1}-2a_{n-2}`, `a_0=1`, `a_1=4`.",
+    "setup": "Roots are 1 and 2, so `a_n=A+B2^n`. Initial values give `A+B=1`, `A+2B=4`.",
     "steps": [
-      "Identify the object and hypotheses.",
-      "Apply the chapter theorem, formula, or construction.",
-      "Verify the certificate against the original question."
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
     ],
-    "answer": "a_n=a_{n-1}+a_{n-2}, a_0=1, a_1=1, so a_5=8.",
-    "check": "The last-piece cases are disjoint and exhaustive."
+    "answer": "`B=3`, `A=-2`; hence `a_n=-2+3*2^n`.",
+    "check": "Check `a_2=10`, matching `3*4-2*1`."
   },
   {
-    "id": "ex:03-recurrence-relations-diagnostic",
-    "problem": "A recurrence a_n=2a_{n-1}+1, a_0=0, is solved as a_n=2^n. What failed?",
-    "setup": "Substitution gives 2^n=2*2^(n-1), missing the +1.",
+    "id": "ex:03-recurrence-relations-recurrences-repeated-root",
+    "problem": "Solve homogeneous shape with characteristic `(t-2)^2`.",
+    "setup": "Use `a_n=(A+Bn)2^n`.",
     "steps": [
-      "Identify the object and hypotheses.",
-      "Apply the chapter theorem, formula, or construction.",
-      "Verify the certificate against the original question."
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
     ],
-    "answer": "The correct solution is a_n=2^n-1.",
-    "check": "Always substitute the closed form back."
+    "answer": "Initial values determine A and B.",
+    "check": "The extra factor n replaces the missing second root."
+  },
+  {
+    "id": "ex:03-recurrence-relations-recurrences-modeling",
+    "problem": "Let `a_n` count binary strings of length n with no adjacent 1s.",
+    "setup": "A valid string ends in 0 after any valid length `n-1` string, or ends in 10 after any valid length `n-2` string.",
+    "steps": [
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
+    ],
+    "answer": "`a_n=a_{n-1}+a_{n-2}` with `a_0=1`, `a_1=2`.",
+    "check": "The two cases are disjoint and exhaustive."
+  },
+  {
+    "id": "ex:03-recurrence-relations-recurrences-ogf",
+    "problem": "Find the OGF for `a_n=2a_{n-1}`, `a_0=3`.",
+    "setup": "Let `A=sum a_n x^n`; then `A-3=2xA`.",
+    "steps": [
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
+    ],
+    "answer": "`A=3/(1-2x)`.",
+    "check": "Coefficient extraction gives `a_n=3*2^n`."
   }
 ]

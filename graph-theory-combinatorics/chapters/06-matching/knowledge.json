@@ -12,10 +12,17 @@
       "deps": [
         "def:graph-theory-combinatorics-matching"
       ]
+    },
+    {
+      "id": "thm:graph-theory-combinatorics-matching-method",
+      "deps": [
+        "def:graph-theory-combinatorics-matching"
+      ]
     }
   ],
   "exports": [
     "def:graph-theory-combinatorics-matching",
-    "thm:graph-theory-combinatorics-matching-test"
+    "thm:graph-theory-combinatorics-matching-test",
+    "thm:graph-theory-combinatorics-matching-method"
   ]
 }

@@ -2,90 +2,123 @@
 title: Coloring
 status: tested
 sources:
-  - graph-theory-combinatorics-repo-derived §1
+  - graph-theory-combinatorics-repo-derived §8
 kg_deps:
   def:graph-theory-combinatorics-coloring: []
   thm:graph-theory-combinatorics-coloring-test:
     - def:graph-theory-combinatorics-coloring
+  thm:graph-theory-combinatorics-coloring-method:
+    - def:graph-theory-combinatorics-coloring
 exports:
   - def:graph-theory-combinatorics-coloring
   - thm:graph-theory-combinatorics-coloring-test
+  - thm:graph-theory-combinatorics-coloring-method
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How can colorability be proved instead of guessed?
+How do color assignments give upper bounds, and how do obstructions give lower bounds?
 
 ## Objections
 
-One objection treats this as a pattern-matching topic. Another treats the theorem name as a substitute for hypotheses. A third postpones edge cases until after the answer.
+1. A greedy coloring can be mistaken for the chromatic number.
+2. A bad coloring can be mistaken for a proof that few colors are impossible.
+3. Vertex coloring, edge coloring, and fractional coloring can be conflated.
 
 ## On The Contrary
 
-A teachable solution states the object, the hypotheses, the construction, and the certificate that proves the required conclusion.
+A reliable solution begins by naming the object, the hypotheses, and the certificate the final line must provide.
 
 ## Main Answer
 
 > [!def] Coloring Core Definition {#def:graph-theory-combinatorics-coloring}
-> A proper vertex coloring assigns colors so adjacent vertices receive different colors. The chromatic number chi(G) is the minimum number of colors in a proper coloring.
+> A proper vertex coloring assigns colors to vertices so adjacent vertices receive different colors; the chromatic number `chi(G)` is the least number of colors in such a coloring.
 
 > [!thm] Coloring Main Theorem {#thm:graph-theory-combinatorics-coloring-test}
 > A graph is bipartite if and only if it has no odd cycle.
 > [!proof]
-> In a bipartite graph every cycle alternates between parts, so cycles are even.
-> Conversely, if no odd cycle exists, color each component by parity of distance from a
-> root. An edge within one parity class would form an odd cycle, so the coloring is
-> bipartite.
+> A bipartite graph alternates sides along any cycle, so every cycle has even length. Conversely, in a connected graph with no odd cycle, fix a root and color vertices by parity of shortest-path distance from the root. An edge joining same-parity vertices would create an odd cycle with the two root paths, so the parity coloring is proper.
 
-The load-bearing ideas are:
+> [!thm] Coloring Method Check {#thm:graph-theory-combinatorics-coloring-method}
+> A method is valid only when its output certificate proves the requested direction.
+> [!proof]
+> The final certificate must imply the claim. A construction, obstruction, equality, upper bound, lower bound, or existence proof has a specific logical direction; using the wrong type leaves a gap.
 
-- A k-coloring proves chi(G)<=k.
-- A k-clique proves chi(G)>=k.
-- Greedy coloring gives at most Delta+1 colors.
-- Odd cycles are exactly the obstruction to bipartiteness.
-- For a tree on n vertices, P_T(k)=k(k-1)^(n-1).
+Load-bearing ideas:
 
-Working sequence:
+- A k-coloring proves `chi(G)<=k`.
+- A clique of size k proves `chi(G)>=k`.
+- Odd cycles prove non-bipartiteness.
+- The chromatic polynomial counts proper k-colorings as a function of k.
+- Edge coloring and fractional coloring are related but distinct problems.
 
-1. proper vertex coloring.
-1. chromatic number.
-1. greedy coloring.
-1. bipartite coloring.
-1. odd cycles.
-1. chromatic polynomial examples.
+Teaching development:
 
-> [!example] Odd cycle color count {#ex:08-coloring-routine}
-> **Problem.** Compute chi(C5).
+Greedy coloring depends on vertex order. It always gives an upper bound, but not necessarily the best one. Reordering vertices can change the number of colors used.
+
+Lower bounds require obstructions. Cliques, odd cycles, and degree/parity arguments are common in early coloring. A failed attempted coloring proves only that the attempt failed.
+
+For a tree on n vertices, the chromatic polynomial is `k(k-1)^{n-1}`: choose the root color, then each new leaf has any color except its parent color.
+
+A structural picture for the workflow:
+
+```mermaid
+graph LR
+  v1((1)) --- v2((2)) --- v3((3)) --- v4((4)) --- v5((5)) --- v1
+```
+
+Worked examples:
+
+> [!example] Find `chi(C_5)`. {#ex:08-coloring-coloring-c5}
+> **Problem.** Find `chi(C_5)`.
 >
-> **Setup.** C5 is odd, so it is not bipartite and needs at least 3 colors. A coloring 1,2,1,2,3 works.
+> **Setup.** An odd cycle is not bipartite, so at least 3 colors; a direct 3-coloring exists.
 >
-> **Answer.** chi(C5)=3.
+> **Answer.** `chi(C_5)=3`.
 >
 > **Check.** Upper and lower certificates match.
 
-> [!example] Greedy direction {#ex:08-coloring-diagnostic}
-> **Problem.** A greedy order uses 4 colors on a graph with maximum degree 3. Does that prove chi=4?
+> [!example] A greedy order uses 4 colors. What is proved? {#ex:08-coloring-coloring-greedy}
+> **Problem.** A greedy order uses 4 colors. What is proved?
 >
-> **Setup.** No. It proves only that this greedy run used 4 colors.
+> **Setup.** It displays a 4-coloring.
 >
-> **Answer.** A lower-bound certificate is still needed.
+> **Answer.** `chi(G)<=4` only.
 >
-> **Check.** Algorithm output has a logical direction.
+> **Check.** No lower bound follows from greedy failure.
+
+> [!example] Count proper k-colorings of a path on 4 vertices. {#ex:08-coloring-coloring-polynomial-tree}
+> **Problem.** Count proper k-colorings of a path on 4 vertices.
+>
+> **Setup.** Choose first color k ways; each next vertex has `k-1` choices.
+>
+> **Answer.** `k(k-1)^3`.
+>
+> **Check.** This is the tree formula.
+
+> [!example] Is edge coloring the same as vertex coloring of the same graph? {#ex:08-coloring-coloring-edge-boundary}
+> **Problem.** Is edge coloring the same as vertex coloring of the same graph?
+>
+> **Setup.** No. Edge coloring assigns colors to edges sharing endpoints; it is vertex coloring of the line graph.
+>
+> **Answer.** Use the correct model.
+>
+> **Check.** Vizing-type bounds belong to edge coloring.
 
 ## Working Method
 
-1. Name the exact object and target.
-2. Check the theorem or algorithm hypotheses.
-3. Carry out the count, construction, proof, or obstruction.
-4. Verify that the final certificate proves the requested direction.
-5. Test a small boundary case.
+1. Classify the object and the requested certificate.
+1. State the hypotheses before using a theorem or formula.
+1. Compute or construct with labels, order, and boundary cases visible.
+1. Verify that the certificate proves the requested direction.
+1. Test a small case or known obstruction.
 
 ## Common Failure Mode
 
-The common failure is using a topic label where a certificate is needed. The repair is to state whether the last line proves an equality, construction, upper bound, lower bound, existence statement, or impossibility statement.
+The recurring failure is a type mismatch: a computation is correct, but it proves a different claim. Repair it by naming the certificate type before the final line.
 
 ## Replies
 
-Procedures are useful only after definitions fix the object. Theorem names matter only with their hypotheses. Edge cases are not cosmetic; they often reveal the wrong model.
+Formula lists are secondary to object models. Theorem names are useful only with hypotheses. Boundary cases are part of the proof, because they expose hidden assumptions.

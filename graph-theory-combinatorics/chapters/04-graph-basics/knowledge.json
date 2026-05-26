@@ -12,10 +12,17 @@
       "deps": [
         "def:graph-theory-combinatorics-graph-basics"
       ]
+    },
+    {
+      "id": "thm:graph-theory-combinatorics-graph-basics-method",
+      "deps": [
+        "def:graph-theory-combinatorics-graph-basics"
+      ]
     }
   ],
   "exports": [
     "def:graph-theory-combinatorics-graph-basics",
-    "thm:graph-theory-combinatorics-graph-basics-test"
+    "thm:graph-theory-combinatorics-graph-basics-test",
+    "thm:graph-theory-combinatorics-graph-basics-method"
   ]
 }

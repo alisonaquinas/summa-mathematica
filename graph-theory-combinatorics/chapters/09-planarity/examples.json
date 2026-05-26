@@ -1,26 +1,50 @@
 [
   {
-    "id": "ex:09-planarity-routine",
-    "problem": "Use Euler bounds to prove K3,3 is nonplanar.",
-    "setup": "K3,3 is bipartite with n=6 and m=9.",
+    "id": "ex:09-planarity-planarity-k5",
+    "problem": "Use Euler's bound on `K_5`.",
+    "setup": "`v=5`, `e=10`; a simple planar graph would need `e<=3v-6=9`.",
     "steps": [
-      "Identify the object and hypotheses.",
-      "Apply the chapter theorem, formula, or construction.",
-      "Verify the certificate against the original question."
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
     ],
-    "answer": "Bipartite planar graphs have m<=2n-4=8, contradiction.",
-    "check": "The bipartite bound is the right one."
+    "answer": "`K_5` is nonplanar.",
+    "check": "The edge bound is enough here."
   },
   {
-    "id": "ex:09-planarity-diagnostic",
-    "problem": "Does a drawing with crossings prove nonplanarity?",
-    "setup": "No. Planarity asks whether some crossing-free drawing exists.",
+    "id": "ex:09-planarity-planarity-k33",
+    "problem": "Use the triangle-free planar bound on `K_{3,3}`.",
+    "setup": "`v=6`, `e=9`; triangle-free planar would need `e<=2v-4=8`.",
     "steps": [
-      "Identify the object and hypotheses.",
-      "Apply the chapter theorem, formula, or construction.",
-      "Verify the certificate against the original question."
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
     ],
-    "answer": "Need an invariant obstruction or a proof no embedding exists.",
-    "check": "A messy drawing is not a theorem."
+    "answer": "`K_{3,3}` is nonplanar.",
+    "check": "Bipartite graphs have no odd cycles, hence no triangles."
+  },
+  {
+    "id": "ex:09-planarity-planarity-faces",
+    "problem": "A connected plane graph has `v=8`, `e=11`. How many faces?",
+    "setup": "Use `v-e+f=2`.",
+    "steps": [
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
+    ],
+    "answer": "`f=5`.",
+    "check": "Connectedness is included."
+  },
+  {
+    "id": "ex:09-planarity-planarity-boundary",
+    "problem": "A graph has `v=6`, `e=8`. Is it planar?",
+    "setup": "The simple Euler bound gives `8<=12`, so no obstruction.",
+    "steps": [
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
+    ],
+    "answer": "The bound alone does not decide.",
+    "check": "Need an embedding or a stronger obstruction."
   }
 ]

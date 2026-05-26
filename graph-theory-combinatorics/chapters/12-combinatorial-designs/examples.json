@@ -1,26 +1,50 @@
 [
   {
-    "id": "ex:12-combinatorial-designs-routine",
-    "problem": "Check v=7,k=3,lambda=1 for the Fano plane.",
-    "setup": "r(k-1)=lambda(v-1) gives 2r=6, so r=3. Then 3b=7*3.",
+    "id": "ex:12-combinatorial-designs-designs-fano-parameters",
+    "problem": "Verify Fano parameters.",
+    "setup": "Use `v=7`, `k=3`, `lambda=1`.",
     "steps": [
-      "Identify the object and hypotheses.",
-      "Apply the chapter theorem, formula, or construction.",
-      "Verify the certificate against the original question."
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
     ],
-    "answer": "b=7 and r=3.",
-    "check": "The known Fano plane matches the equations."
+    "answer": "`r(k-1)=6`, so `r=3`; `bk=vr` gives `b=7`.",
+    "check": "Matches the Fano plane."
   },
   {
-    "id": "ex:12-combinatorial-designs-diagnostic",
-    "problem": "Can a 2-(6,3,1) design exist?",
-    "setup": "2r=5 from r(k-1)=lambda(v-1).",
+    "id": "ex:12-combinatorial-designs-designs-nonexistence",
+    "problem": "Can a `2-(6,3,1)` design exist?",
+    "setup": "`r(k-1)=lambda(v-1)` gives `2r=5`.",
     "steps": [
-      "Identify the object and hypotheses.",
-      "Apply the chapter theorem, formula, or construction.",
-      "Verify the certificate against the original question."
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
     ],
-    "answer": "No, since r is not an integer.",
-    "check": "Parameter arithmetic can rule out designs."
+    "answer": "No, r is not integral.",
+    "check": "Parameter failure proves nonexistence."
+  },
+  {
+    "id": "ex:12-combinatorial-designs-designs-incidence-matrix",
+    "problem": "What does a row sum in the incidence matrix count?",
+    "setup": "Rows are points and columns are blocks.",
+    "steps": [
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
+    ],
+    "answer": "A row sum is the number of blocks containing that point, r.",
+    "check": "Column sums are block sizes k."
+  },
+  {
+    "id": "ex:12-combinatorial-designs-designs-sufficiency-warning",
+    "problem": "If parameters are integral, does a design exist?",
+    "setup": "No general sufficiency follows from the two equations.",
+    "steps": [
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
+    ],
+    "answer": "Further construction or nonexistence theory is needed.",
+    "check": "Necessary is not sufficient."
   }
 ]

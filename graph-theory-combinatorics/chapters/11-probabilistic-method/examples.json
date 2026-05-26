@@ -1,26 +1,50 @@
 [
   {
-    "id": "ex:11-probabilistic-method-routine",
-    "problem": "In G(n,p), compute the expected number of triangles.",
-    "setup": "Each 3-set forms a triangle with probability p^3.",
+    "id": "ex:11-probabilistic-method-probabilistic-fixed-points",
+    "problem": "Expected fixed points of a random permutation of n elements?",
+    "setup": "Let `I_i=1` if i is fixed. Each has probability `1/n`.",
     "steps": [
-      "Identify the object and hypotheses.",
-      "Apply the chapter theorem, formula, or construction.",
-      "Verify the certificate against the original question."
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
     ],
-    "answer": "E[triangles]=binomial(n,3)p^3.",
-    "check": "Indicators make the count linear."
+    "answer": "`E[sum I_i]=1`.",
+    "check": "No independence is needed."
   },
   {
-    "id": "ex:11-probabilistic-method-diagnostic",
-    "problem": "A proof says E[X]=0.7, so every outcome has X=0. What is wrong?",
-    "setup": "Expectation below 1 gives at least one zero outcome for integer X.",
+    "id": "ex:11-probabilistic-method-probabilistic-independent-set",
+    "problem": "Show a graph with average degree d has an independent set of size at least `n/(2d)` for d>=1 by alteration sketch.",
+    "setup": "Choose each vertex with probability `1/d`; expected chosen vertices is `n/d`; expected chosen edges is at most `n/d` up to constants.",
     "steps": [
-      "Identify the object and hypotheses.",
-      "Apply the chapter theorem, formula, or construction.",
-      "Verify the certificate against the original question."
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
     ],
-    "answer": "Other outcomes may still have X>0.",
-    "check": "The first moment conclusion is existential."
+    "answer": "Delete one endpoint from each chosen edge to leave a large independent set after optimizing constants.",
+    "check": "This illustrates alteration; sharper constants need a refined choice."
+  },
+  {
+    "id": "ex:11-probabilistic-method-probabilistic-first-moment",
+    "problem": "If expected number of monochromatic edges in a random 2-coloring is 0.7, what follows?",
+    "setup": "The count is nonnegative integer-valued.",
+    "steps": [
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
+    ],
+    "answer": "Some coloring has zero monochromatic edges.",
+    "check": "This is the first-moment zero criterion."
+  },
+  {
+    "id": "ex:11-probabilistic-method-probabilistic-lll",
+    "problem": "What must be checked before using the local lemma?",
+    "setup": "Bound each bad-event probability and the number of dependent bad events.",
+    "steps": [
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
+    ],
+    "answer": "Then verify an inequality such as `ep(d+1)<=1`.",
+    "check": "Rarity alone is insufficient."
   }
 ]

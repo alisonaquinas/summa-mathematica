@@ -12,10 +12,22 @@
       "deps": [
         "def:graph-theory-combinatorics-extremal-graphs"
       ]
+    },
+    {
+      "id": "thm:graph-theory-combinatorics-extremal-graphs-method",
+      "deps": [
+        "def:graph-theory-combinatorics-extremal-graphs"
+      ]
     }
+  ],
+  "dependencies": [
+    "def:graph-theory-combinatorics-graph-basics",
+    "thm:graph-theory-combinatorics-counting-principles-test",
+    "thm:graph-theory-combinatorics-coloring-method"
   ],
   "exports": [
     "def:graph-theory-combinatorics-extremal-graphs",
-    "thm:graph-theory-combinatorics-extremal-graphs-test"
+    "thm:graph-theory-combinatorics-extremal-graphs-test",
+    "thm:graph-theory-combinatorics-extremal-graphs-method"
   ]
 }

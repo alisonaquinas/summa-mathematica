@@ -12,10 +12,17 @@
       "deps": [
         "def:graph-theory-combinatorics-flows"
       ]
+    },
+    {
+      "id": "thm:graph-theory-combinatorics-flows-method",
+      "deps": [
+        "def:graph-theory-combinatorics-flows"
+      ]
     }
   ],
   "exports": [
     "def:graph-theory-combinatorics-flows",
-    "thm:graph-theory-combinatorics-flows-test"
+    "thm:graph-theory-combinatorics-flows-test",
+    "thm:graph-theory-combinatorics-flows-method"
   ]
 }

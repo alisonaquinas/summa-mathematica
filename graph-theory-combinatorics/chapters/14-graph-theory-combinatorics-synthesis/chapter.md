@@ -2,90 +2,140 @@
 title: Graph Theory Combinatorics Synthesis
 status: tested
 sources:
-  - graph-theory-combinatorics-repo-derived §1
+  - graph-theory-combinatorics-repo-derived §14
 kg_deps:
   def:graph-theory-combinatorics-graph-theory-combinatorics-synthesis: []
   thm:graph-theory-combinatorics-graph-theory-combinatorics-synthesis-test:
     - def:graph-theory-combinatorics-graph-theory-combinatorics-synthesis
+  thm:graph-theory-combinatorics-graph-theory-combinatorics-synthesis-method:
+    - def:graph-theory-combinatorics-graph-theory-combinatorics-synthesis
 exports:
   - def:graph-theory-combinatorics-graph-theory-combinatorics-synthesis
   - thm:graph-theory-combinatorics-graph-theory-combinatorics-synthesis-test
+  - thm:graph-theory-combinatorics-graph-theory-combinatorics-synthesis-method
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How should a student choose among counting, graph, extremal, probabilistic, and algebraic methods?
+How do we choose a method when a problem could be counted, graphed, optimized, or randomized?
 
 ## Objections
 
-One objection treats this as a pattern-matching topic. Another treats the theorem name as a substitute for hypotheses. A third postpones edge cases until after the answer.
+1. A familiar theorem can be applied before identifying the certificate direction.
+2. Counting, recurrence, and generating functions can be treated as interchangeable.
+3. Synthesis can become a list of topics rather than a decision workflow.
 
 ## On The Contrary
 
-A teachable solution states the object, the hypotheses, the construction, and the certificate that proves the required conclusion.
+A reliable solution begins by naming the object, the hypotheses, and the certificate the final line must provide.
 
 ## Main Answer
 
 > [!def] Graph Theory Combinatorics Synthesis Core Definition {#def:graph-theory-combinatorics-graph-theory-combinatorics-synthesis}
-> A method-selection certificate states the object, target, obstruction or invariant, and answer type: exact count, construction, upper bound, lower bound, algorithm, existence, or nonexistence.
+> A synthesis workflow matches the requested certificate to a method: count, construction, obstruction, optimization duality, algebraic encoding, or probabilistic existence.
 
 > [!thm] Graph Theory Combinatorics Synthesis Main Theorem {#thm:graph-theory-combinatorics-graph-theory-combinatorics-synthesis-test}
-> A solution is reliable when its final certificate has the same logical direction as the question. Exact optimality needs matching lower and upper certificates.
+> Method-selection principle: if a proposed method's output certificate does not prove the requested direction, the method is incomplete even when its computation is correct.
 > [!proof]
-> A construction proves existence or a lower bound, not optimality. An obstruction
-> proves impossibility or an upper bound, not existence. Exact answers need both
-> directions or a bijective equality. Matching the certificate direction prevents false
-> conclusions.
+> A correct computation has a logical type: equality count, upper bound, lower-bound construction, obstruction, existence proof, or optimality certificate. A problem also asks for one of these types. If the types differ, the final line does not imply the claim. Matching types is therefore necessary for a valid solution.
 
-The load-bearing ideas are:
+> [!thm] Graph Theory Combinatorics Synthesis Method Check {#thm:graph-theory-combinatorics-graph-theory-combinatorics-synthesis-method}
+> A method is valid only when its output certificate proves the requested direction.
+> [!proof]
+> The final certificate must imply the claim. A construction, obstruction, equality, upper bound, lower bound, or existence proof has a specific logical direction; using the wrong type leaves a gap.
 
-- Exact enumeration suggests direct counts, bijections, recurrences, or generating functions.
-- Feasibility suggests matching, flow, coloring, planarity, or design certificates.
-- Optimal graph thresholds suggest extremal constructions plus upper bounds.
-- Existence without construction suggests probabilistic method.
-- Algebraic encodings help when matrices, spectra, or poset sums expose invariants.
+Load-bearing ideas:
 
-Working sequence:
+- Use direct counting for explicit finite choices.
+- Use OGFs or recurrences when size decomposes across n.
+- Use matching/flow when an optimum has a dual certificate.
+- Use coloring/planarity/extremal methods when obstructions matter.
+- Use probabilistic or algebraic methods when explicit construction is hard or structure is encoded.
 
-1. method selection.
-1. counting versus structure.
-1. generating functions versus recurrences.
-1. matching versus flow.
-1. coloring versus planarity.
-1. extremal versus probabilistic method.
+Teaching development:
 
-> [!example] Method choice {#ex:14-graph-theory-combinatorics-synthesis-routine}
-> **Problem.** Choose a method to prove every 10-vertex graph with 26 edges has a triangle.
->
-> **Setup.** This is a forbidden-subgraph threshold question.
->
-> **Answer.** Use Mantel: triangle-free graphs have at most 25 edges.
->
-> **Check.** Extremal upper bound is the right certificate.
+| Problem signal | First method to test | Certificate |
+| --- | --- | --- |
+| ordered finite construction | product/sum rules | exact count |
+| size split or recurrence | generating function | coefficient identity |
+| pair vertices without conflict | matching/Hall | matching or obstruction subset |
+| route under capacities | max flow | flow plus cut |
+| draw without crossings | planarity | embedding or obstruction |
+| forbid dense subgraph | extremal theorem | construction plus upper bound |
+| prove existence indirectly | probabilistic method | positive-probability outcome |
+| reverse cumulative sums | Mobius inversion | poset inversion |
 
-> [!example] Certificate direction {#ex:14-graph-theory-combinatorics-synthesis-diagnostic}
-> **Problem.** A student finds a 3-coloring and concludes chi(G)=3. What is missing?
+Multi-method problems often need two certificates. Mantel needs a construction and an upper bound. Coloring needs an upper coloring and a lower obstruction. Flow optimality needs a feasible flow and a cut of equal value.
+
+Small boundary cases are part of synthesis: `n=0`, disconnected graphs, repeated roots, nonintegral design parameters, and nonregular graph matrices catch method mismatch early.
+
+A structural picture for the workflow:
+
+```mermaid
+flowchart TD
+  Q[Question asks what?] --> C{Certificate type}
+  C --> Count[Exact count]
+  C --> Opt[Optimum]
+  C --> Obs[Obstruction]
+  C --> Exist[Existence]
+  Count --> GF[Counting or GF]
+  Opt --> Flow[Matching or flow]
+  Obs --> Planar[Coloring, planarity, extremal]
+  Exist --> Prob[Probabilistic or construction]
+```
+
+Worked examples:
+
+> [!example] Problem: maximize edges in a triangle-free graph. {#ex:14-graph-theory-combinatorics-synthesis-synthesis-mantel}
+> **Problem.** Problem: maximize edges in a triangle-free graph.
 >
-> **Setup.** The coloring proves chi(G)<=3.
+> **Setup.** Need both lower and upper bounds.
 >
-> **Answer.** Need a lower bound such as a triangle or odd cycle.
+> **Answer.** Use `K_{floor n/2,ceil n/2}` for lower bound and Mantel proof for upper bound.
 >
-> **Check.** Upper and lower certificates must match.
+> **Check.** One side alone is incomplete.
+
+> [!example] Problem: prove `chi(C_5)=3`. {#ex:14-graph-theory-combinatorics-synthesis-synthesis-coloring}
+> **Problem.** Problem: prove `chi(C_5)=3`.
+>
+> **Setup.** Need upper and lower certificates.
+>
+> **Answer.** Display a 3-coloring and cite odd cycle for non-bipartite lower bound.
+>
+> **Check.** Certificates match.
+
+> [!example] Problem: find largest bipartite matching. {#ex:14-graph-theory-combinatorics-synthesis-synthesis-flow-matching}
+> **Problem.** Problem: find largest bipartite matching.
+>
+> **Setup.** Optimization with dual certificate.
+>
+> **Answer.** Use augmenting paths or max flow, then Hall/cover/cut certificate.
+>
+> **Check.** A maximal matching alone may fail.
+
+> [!example] Problem: count solutions to `a+b+c=n` for variable n. {#ex:14-graph-theory-combinatorics-synthesis-synthesis-count-gf}
+> **Problem.** Problem: count solutions to `a+b+c=n` for variable n.
+>
+> **Setup.** Parameter n suggests a generating function.
+>
+> **Answer.** Use `(1-x)^{-3}` and extract `binomial(n+2,2)`.
+>
+> **Check.** For one fixed n, direct stars-and-bars also works.
 
 ## Working Method
 
-1. Name the exact object and target.
-2. Check the theorem or algorithm hypotheses.
-3. Carry out the count, construction, proof, or obstruction.
-4. Verify that the final certificate proves the requested direction.
-5. Test a small boundary case.
+1. Classify the object and the requested certificate.
+1. State the hypotheses before using a theorem or formula.
+1. Compute or construct with labels, order, and boundary cases visible.
+1. Verify that the certificate proves the requested direction.
+1. Test a small case or known obstruction.
 
 ## Common Failure Mode
 
-The common failure is using a topic label where a certificate is needed. The repair is to state whether the last line proves an equality, construction, upper bound, lower bound, existence statement, or impossibility statement.
+The recurring failure is a type mismatch: a computation is correct, but it proves a different claim. Repair it by naming the certificate type before the final line.
 
 ## Replies
 
-Procedures are useful only after definitions fix the object. Theorem names matter only with their hypotheses. Edge cases are not cosmetic; they often reveal the wrong model.
+Formula lists are secondary to object models. Theorem names are useful only with hypotheses. Boundary cases are part of the proof, because they expose hidden assumptions.

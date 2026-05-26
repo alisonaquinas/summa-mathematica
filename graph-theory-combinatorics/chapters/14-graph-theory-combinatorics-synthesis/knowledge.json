@@ -12,10 +12,26 @@
       "deps": [
         "def:graph-theory-combinatorics-graph-theory-combinatorics-synthesis"
       ]
+    },
+    {
+      "id": "thm:graph-theory-combinatorics-graph-theory-combinatorics-synthesis-method",
+      "deps": [
+        "def:graph-theory-combinatorics-graph-theory-combinatorics-synthesis"
+      ]
     }
+  ],
+  "dependencies": [
+    "thm:graph-theory-combinatorics-counting-principles-test",
+    "thm:graph-theory-combinatorics-generating-functions-test",
+    "thm:graph-theory-combinatorics-matching-test",
+    "thm:graph-theory-combinatorics-flows-test",
+    "thm:graph-theory-combinatorics-extremal-graphs-test",
+    "thm:graph-theory-combinatorics-probabilistic-method-test",
+    "thm:graph-theory-combinatorics-algebraic-combinatorics-test"
   ],
   "exports": [
     "def:graph-theory-combinatorics-graph-theory-combinatorics-synthesis",
-    "thm:graph-theory-combinatorics-graph-theory-combinatorics-synthesis-test"
+    "thm:graph-theory-combinatorics-graph-theory-combinatorics-synthesis-test",
+    "thm:graph-theory-combinatorics-graph-theory-combinatorics-synthesis-method"
   ]
 }

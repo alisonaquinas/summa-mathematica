@@ -4,40 +4,56 @@
       "type": "routine",
       "anchor": "exr:11-probabilistic-method-routine",
       "difficulty": "routine",
-      "problem": "Let X count fixed points of a random permutation of n elements. Compute E[X].",
-      "originality_signature": "11-probabilistic-method-routine-teaching-remediation",
+      "problem": "Let X count heads in 10 fair coin flips. Compute E[X].",
+      "originality_signature": "11-probabilistic-method-routine-2026-05-25-remediation",
       "solution_anchor": "sol:11-probabilistic-method-routine"
     },
     {
-      "type": "conceptual",
-      "anchor": "exr:11-probabilistic-method-conceptual",
+      "type": "linearity",
+      "anchor": "exr:11-probabilistic-method-linearity",
       "difficulty": "medium",
-      "problem": "Why is independence unnecessary for linearity of expectation?",
-      "originality_signature": "11-probabilistic-method-conceptual-teaching-remediation",
-      "solution_anchor": "sol:11-probabilistic-method-conceptual"
+      "problem": "Why does linearity of expectation not require independent indicators?",
+      "originality_signature": "11-probabilistic-method-linearity-2026-05-25-remediation",
+      "solution_anchor": "sol:11-probabilistic-method-linearity"
     },
     {
-      "type": "derivation",
-      "anchor": "exr:11-probabilistic-method-derivation",
+      "type": "first-moment",
+      "anchor": "exr:11-probabilistic-method-first-moment",
       "difficulty": "medium",
-      "problem": "Prove that expected bad events below 1 imply an outcome with no bad events.",
-      "originality_signature": "11-probabilistic-method-derivation-teaching-remediation",
-      "solution_anchor": "sol:11-probabilistic-method-derivation"
+      "problem": "If expected bad clauses under a random assignment is 0.4, what can you conclude?",
+      "originality_signature": "11-probabilistic-method-first-moment-2026-05-25-remediation",
+      "solution_anchor": "sol:11-probabilistic-method-first-moment"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:11-probabilistic-method-synthesis",
-      "difficulty": "medium",
-      "problem": "Use alteration language for triangle-free subgraphs in a random graph.",
-      "originality_signature": "11-probabilistic-method-synthesis-teaching-remediation",
-      "solution_anchor": "sol:11-probabilistic-method-synthesis"
+      "type": "alteration",
+      "anchor": "exr:11-probabilistic-method-alteration",
+      "difficulty": "challenge",
+      "problem": "Describe an alteration proof template for finding a large substructure with no forbidden pairs.",
+      "originality_signature": "11-probabilistic-method-alteration-2026-05-25-remediation",
+      "solution_anchor": "sol:11-probabilistic-method-alteration"
+    },
+    {
+      "type": "second-moment",
+      "anchor": "exr:11-probabilistic-method-second-moment",
+      "difficulty": "challenge",
+      "problem": "What extra information does variance provide beyond expectation?",
+      "originality_signature": "11-probabilistic-method-second-moment-2026-05-25-remediation",
+      "solution_anchor": "sol:11-probabilistic-method-second-moment"
+    },
+    {
+      "type": "lll",
+      "anchor": "exr:11-probabilistic-method-lll",
+      "difficulty": "challenge",
+      "problem": "State the symmetric Lovasz local lemma condition used in this chapter.",
+      "originality_signature": "11-probabilistic-method-lll-2026-05-25-remediation",
+      "solution_anchor": "sol:11-probabilistic-method-lll"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:11-probabilistic-method-error-diagnosis",
       "difficulty": "challenge",
-      "problem": "A student multiplies dependent bad-event probabilities in a first-moment proof. Repair it.",
-      "originality_signature": "11-probabilistic-method-error-diagnosis-teaching-remediation",
+      "problem": "A student multiplies probabilities of dependent events. What repair is available?",
+      "originality_signature": "11-probabilistic-method-error-diagnosis-2026-05-25-remediation",
       "solution_anchor": "sol:11-probabilistic-method-error-diagnosis"
     }
   ],
@@ -45,27 +61,37 @@
     {
       "anchor": "sol:11-probabilistic-method-routine",
       "exercise_anchor": "exr:11-probabilistic-method-routine",
-      "solution": "Let I_i indicate that i is fixed. P(I_i=1)=1/n, so E[X]=sum_i 1/n=1."
+      "solution": "Sum 10 indicators, each with expectation `1/2`; answer 5."
     },
     {
-      "anchor": "sol:11-probabilistic-method-conceptual",
-      "exercise_anchor": "exr:11-probabilistic-method-conceptual",
-      "solution": "Expectation of a sum is the sum of expectations by definition; independence is needed for products, not sums."
+      "anchor": "sol:11-probabilistic-method-linearity",
+      "exercise_anchor": "exr:11-probabilistic-method-linearity",
+      "solution": "Expectation of a sum equals sum of expectations for all integrable random variables."
     },
     {
-      "anchor": "sol:11-probabilistic-method-derivation",
-      "exercise_anchor": "exr:11-probabilistic-method-derivation",
-      "solution": "Let X be the integer number of bad events. If every outcome had a bad event, X>=1 always, so E[X]>=1."
+      "anchor": "sol:11-probabilistic-method-first-moment",
+      "exercise_anchor": "exr:11-probabilistic-method-first-moment",
+      "solution": "There exists an assignment with no bad clauses."
     },
     {
-      "anchor": "sol:11-probabilistic-method-synthesis",
-      "exercise_anchor": "exr:11-probabilistic-method-synthesis",
-      "solution": "Choose a random graph, count expected edges and expected triangles, then delete one edge from each triangle. Some outcome keeps at least E[edges]-E[triangles] edges."
+      "anchor": "sol:11-probabilistic-method-alteration",
+      "exercise_anchor": "exr:11-probabilistic-method-alteration",
+      "solution": "Randomly choose many elements, bound expected forbidden pairs, then delete one endpoint from each forbidden pair."
+    },
+    {
+      "anchor": "sol:11-probabilistic-method-second-moment",
+      "exercise_anchor": "exr:11-probabilistic-method-second-moment",
+      "solution": "It bounds how far X typically is from its mean, enabling positive-probability lower bounds when first moment alone is too weak."
+    },
+    {
+      "anchor": "sol:11-probabilistic-method-lll",
+      "exercise_anchor": "exr:11-probabilistic-method-lll",
+      "solution": "If bad events have probability at most p, each depends on at most d others, and `ep(d+1)<=1`, then with positive probability no bad event occurs."
     },
     {
       "anchor": "sol:11-probabilistic-method-error-diagnosis",
       "exercise_anchor": "exr:11-probabilistic-method-error-diagnosis",
-      "solution": "Compute each bad-event probability separately with indicators and sum them. Do not multiply without independence."
+      "solution": "Use conditional probabilities with justification, or avoid the product by using indicators, union bounds, second moment, or local lemma."
     }
   ]
 }

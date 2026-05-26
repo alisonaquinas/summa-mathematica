@@ -12,10 +12,17 @@
       "deps": [
         "def:graph-theory-combinatorics-algebraic-combinatorics"
       ]
+    },
+    {
+      "id": "thm:graph-theory-combinatorics-algebraic-combinatorics-method",
+      "deps": [
+        "def:graph-theory-combinatorics-algebraic-combinatorics"
+      ]
     }
   ],
   "exports": [
     "def:graph-theory-combinatorics-algebraic-combinatorics",
-    "thm:graph-theory-combinatorics-algebraic-combinatorics-test"
+    "thm:graph-theory-combinatorics-algebraic-combinatorics-test",
+    "thm:graph-theory-combinatorics-algebraic-combinatorics-method"
   ]
 }

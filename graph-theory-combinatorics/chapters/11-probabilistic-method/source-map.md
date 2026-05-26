@@ -1,10 +1,7 @@
 # Source Map
 
-- Manifest source retained for Gate E compatibility: `graph-theory-combinatorics-repo-derived` section 1.
-- Teaching alignment sources consulted:
-  - Alon-Spencer Part I
-  - Stanley probabilistic support
-  - docs/combinatorics-source-notes.md
-- Load-bearing topics: random model, indicator variables, linearity of expectation, first moment existence, alteration, second moment preview, Lovasz local lemma statement-level use, random graph examples.
-- Rights status: clean-room synthesis; no restricted source prose copied.
-- Audit remediation: replaces scaffold prose with source-aligned teaching, examples, and exercises.
+- Manifest source for Gate E: `graph-theory-combinatorics-repo-derived` section 11.
+- Source-backed teaching alignment: Alon-Spencer Part I supports first moment, alterations, second moment, local lemma conditions, and random graph existence proofs; Stanley and graph theory notes supply combinatorial applications.
+- Rights status: clean-room synthesis. No restricted source prose was copied into the chapter, examples, or solutions.
+- Normalized external-cache status: no chapter text is derived from external normalized caches. Local external PDFs are used only through repo source notes and high-level source maps unless a legally usable cache is later added.
+- Remediation status: expanded from mini-lesson to chapter-scale teaching with corrected proof logic, more worked examples, richer exercises, and explicit boundary warnings.

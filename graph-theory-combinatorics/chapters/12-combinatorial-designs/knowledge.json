@@ -12,10 +12,17 @@
       "deps": [
         "def:graph-theory-combinatorics-combinatorial-designs"
       ]
+    },
+    {
+      "id": "thm:graph-theory-combinatorics-combinatorial-designs-method",
+      "deps": [
+        "def:graph-theory-combinatorics-combinatorial-designs"
+      ]
     }
   ],
   "exports": [
     "def:graph-theory-combinatorics-combinatorial-designs",
-    "thm:graph-theory-combinatorics-combinatorial-designs-test"
+    "thm:graph-theory-combinatorics-combinatorial-designs-test",
+    "thm:graph-theory-combinatorics-combinatorial-designs-method"
   ]
 }

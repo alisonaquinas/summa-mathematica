@@ -4,68 +4,94 @@
       "type": "routine",
       "anchor": "exr:12-combinatorial-designs-routine",
       "difficulty": "routine",
-      "problem": "For a 2-(9,3,1) design, compute r and b if it exists.",
-      "originality_signature": "12-combinatorial-designs-routine-teaching-remediation",
+      "problem": "For a `2-(9,3,1)` design, compute r.",
+      "originality_signature": "12-combinatorial-designs-routine-2026-05-25-remediation",
       "solution_anchor": "sol:12-combinatorial-designs-routine"
     },
     {
-      "type": "conceptual",
-      "anchor": "exr:12-combinatorial-designs-conceptual",
-      "difficulty": "medium",
-      "problem": "What is the difference between a point and a block?",
-      "originality_signature": "12-combinatorial-designs-conceptual-teaching-remediation",
-      "solution_anchor": "sol:12-combinatorial-designs-conceptual"
+      "type": "blocks",
+      "anchor": "exr:12-combinatorial-designs-blocks",
+      "difficulty": "routine",
+      "problem": "For the same design, compute b.",
+      "originality_signature": "12-combinatorial-designs-blocks-2026-05-25-remediation",
+      "solution_anchor": "sol:12-combinatorial-designs-blocks"
     },
     {
-      "type": "derivation",
-      "anchor": "exr:12-combinatorial-designs-derivation",
+      "type": "incidence",
+      "anchor": "exr:12-combinatorial-designs-incidence",
       "difficulty": "medium",
-      "problem": "Derive b=lambda v(v-1)/(k(k-1)).",
-      "originality_signature": "12-combinatorial-designs-derivation-teaching-remediation",
-      "solution_anchor": "sol:12-combinatorial-designs-derivation"
+      "problem": "Explain why every column of a BIBD incidence matrix has sum k.",
+      "originality_signature": "12-combinatorial-designs-incidence-2026-05-25-remediation",
+      "solution_anchor": "sol:12-combinatorial-designs-incidence"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:12-combinatorial-designs-synthesis",
+      "type": "fano",
+      "anchor": "exr:12-combinatorial-designs-fano",
       "difficulty": "medium",
-      "problem": "Test a 2-(10,4,2) design with parameter equations.",
-      "originality_signature": "12-combinatorial-designs-synthesis-teaching-remediation",
-      "solution_anchor": "sol:12-combinatorial-designs-synthesis"
+      "problem": "Using the Fano block list, find all blocks containing point 0.",
+      "originality_signature": "12-combinatorial-designs-fano-2026-05-25-remediation",
+      "solution_anchor": "sol:12-combinatorial-designs-fano"
     },
     {
-      "type": "error-diagnosis",
-      "anchor": "exr:12-combinatorial-designs-error-diagnosis",
+      "type": "nonexistence",
+      "anchor": "exr:12-combinatorial-designs-nonexistence",
       "difficulty": "challenge",
-      "problem": "A student writes t-(v,lambda,k). Correct the notation.",
-      "originality_signature": "12-combinatorial-designs-error-diagnosis-teaching-remediation",
-      "solution_anchor": "sol:12-combinatorial-designs-error-diagnosis"
+      "problem": "Show a `2-(8,4,1)` design fails a parameter condition.",
+      "originality_signature": "12-combinatorial-designs-nonexistence-2026-05-25-remediation",
+      "solution_anchor": "sol:12-combinatorial-designs-nonexistence"
+    },
+    {
+      "type": "sufficiency",
+      "anchor": "exr:12-combinatorial-designs-sufficiency",
+      "difficulty": "challenge",
+      "problem": "Why do BIBD equations not prove existence?",
+      "originality_signature": "12-combinatorial-designs-sufficiency-2026-05-25-remediation",
+      "solution_anchor": "sol:12-combinatorial-designs-sufficiency"
+    },
+    {
+      "type": "source-hygiene",
+      "anchor": "exr:12-combinatorial-designs-source-hygiene",
+      "difficulty": "medium",
+      "problem": "State the source-hygiene limitation for this chapter.",
+      "originality_signature": "12-combinatorial-designs-source-hygiene-2026-05-25-remediation",
+      "solution_anchor": "sol:12-combinatorial-designs-source-hygiene"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:12-combinatorial-designs-routine",
       "exercise_anchor": "exr:12-combinatorial-designs-routine",
-      "solution": "2r=8, so r=4. Then 3b=9*4, so b=12."
+      "solution": "`r(2)=8`, so `r=4`."
     },
     {
-      "anchor": "sol:12-combinatorial-designs-conceptual",
-      "exercise_anchor": "exr:12-combinatorial-designs-conceptual",
-      "solution": "Points are ground-set elements. Blocks are selected k-subsets of points."
+      "anchor": "sol:12-combinatorial-designs-blocks",
+      "exercise_anchor": "exr:12-combinatorial-designs-blocks",
+      "solution": "`bk=vr`, so `3b=9*4`; hence `b=12`."
     },
     {
-      "anchor": "sol:12-combinatorial-designs-derivation",
-      "exercise_anchor": "exr:12-combinatorial-designs-derivation",
-      "solution": "Use r=lambda(v-1)/(k-1) and bk=vr."
+      "anchor": "sol:12-combinatorial-designs-incidence",
+      "exercise_anchor": "exr:12-combinatorial-designs-incidence",
+      "solution": "Each block contains exactly k points."
     },
     {
-      "anchor": "sol:12-combinatorial-designs-synthesis",
-      "exercise_anchor": "exr:12-combinatorial-designs-synthesis",
-      "solution": "3r=18, so r=6. Then 4b=60, so b=15. The equations do not rule it out."
+      "anchor": "sol:12-combinatorial-designs-fano",
+      "exercise_anchor": "exr:12-combinatorial-designs-fano",
+      "solution": "`{0,1,3}`, `{4,5,0}`, and `{6,0,2}`."
     },
     {
-      "anchor": "sol:12-combinatorial-designs-error-diagnosis",
-      "exercise_anchor": "exr:12-combinatorial-designs-error-diagnosis",
-      "solution": "Use t-(v,k,lambda): v points, block size k, each t-subset in lambda blocks."
+      "anchor": "sol:12-combinatorial-designs-nonexistence",
+      "exercise_anchor": "exr:12-combinatorial-designs-nonexistence",
+      "solution": "`r(3)=7`, so r is not integral."
+    },
+    {
+      "anchor": "sol:12-combinatorial-designs-sufficiency",
+      "exercise_anchor": "exr:12-combinatorial-designs-sufficiency",
+      "solution": "They count incidences any design would have, but do not construct blocks or rule out higher-order conflicts."
+    },
+    {
+      "anchor": "sol:12-combinatorial-designs-source-hygiene",
+      "exercise_anchor": "exr:12-combinatorial-designs-source-hygiene",
+      "solution": "The local shelf supports incidence counting and Fano-style examples, but no dedicated normalized external design-theory text is used as a full source spine."
     }
   ]
 }

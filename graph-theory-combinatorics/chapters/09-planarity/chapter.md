@@ -2,89 +2,124 @@
 title: Planarity
 status: tested
 sources:
-  - graph-theory-combinatorics-repo-derived §1
+  - graph-theory-combinatorics-repo-derived §9
 kg_deps:
   def:graph-theory-combinatorics-planarity: []
   thm:graph-theory-combinatorics-planarity-test:
     - def:graph-theory-combinatorics-planarity
+  thm:graph-theory-combinatorics-planarity-method:
+    - def:graph-theory-combinatorics-planarity
 exports:
   - def:graph-theory-combinatorics-planarity
   - thm:graph-theory-combinatorics-planarity-test
+  - thm:graph-theory-combinatorics-planarity-method
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How can a drawing be turned into a proof of planarity or nonplanarity?
+When can a graph be drawn in the plane without edge crossings, and what can faces prove?
 
 ## Objections
 
-One objection treats this as a pattern-matching topic. Another treats the theorem name as a substitute for hypotheses. A third postpones edge cases until after the answer.
+1. A crossed drawing can be mistaken for nonplanarity.
+2. Euler's formula can be applied without connectedness or face data.
+3. Euler edge bounds can be mistaken for complete planarity tests.
 
 ## On The Contrary
 
-A teachable solution states the object, the hypotheses, the construction, and the certificate that proves the required conclusion.
+A reliable solution begins by naming the object, the hypotheses, and the certificate the final line must provide.
 
 ## Main Answer
 
 > [!def] Planarity Core Definition {#def:graph-theory-combinatorics-planarity}
-> A graph is planar if it has a crossing-free drawing. A plane graph is a fixed embedding, whose complementary regions are faces.
+> A graph is planar if it has some drawing in the plane with edges meeting only at common endpoints; a plane graph is a particular crossing-free embedding with faces.
 
 > [!thm] Planarity Main Theorem {#thm:graph-theory-combinatorics-planarity-test}
-> Euler formula: every connected plane graph has n-m+f=2. Consequently simple planar graphs satisfy m<=3n-6, and simple bipartite planar graphs satisfy m<=2n-4.
+> If a connected plane graph has v vertices, e edges, and f faces, then `v-e+f=2`.
 > [!proof]
-> If the graph is a tree, m=n-1 and f=1. If there is a cycle, delete one cycle edge;
-> connectedness remains while m and f both decrease by 1. Repeating reaches a tree, so
-> n-m+f stays 2. Face-length bounds give the edge inequalities.
+> Start with a tree embedding, where `e=v-1` and there is one face, so `v-e+f=2`. Adding one edge inside a face creates exactly one new face and increases e by one, leaving `v-e+f` unchanged. Repeat until all edges of the connected plane graph are present.
 
-The load-bearing ideas are:
+> [!thm] Planarity Method Check {#thm:graph-theory-combinatorics-planarity-method}
+> A method is valid only when its output certificate proves the requested direction.
+> [!proof]
+> The final certificate must imply the claim. A construction, obstruction, equality, upper bound, lower bound, or existence proof has a specific logical direction; using the wrong type leaves a gap.
 
-- Planar means some embedding exists; plane means one is fixed.
-- Every connected plane graph satisfies n-m+f=2.
-- Simple planar graphs have m<=3n-6 for n>=3.
-- Simple bipartite planar graphs have m<=2n-4.
-- K5 and K3,3 are standard nonplanar obstructions.
+Load-bearing ideas:
 
-Working sequence:
+- Planar means some crossing-free drawing exists.
+- Faces belong to a chosen plane embedding.
+- For simple planar graphs with `v>=3`, `e<=3v-6`.
+- If the graph is triangle-free and planar with `v>=3`, then `e<=2v-4`.
+- `K_5` and `K_{3,3}` are the standard early obstructions.
 
-1. planar versus plane graph.
-1. embeddings.
-1. faces.
-1. Euler formula.
-1. edge bound m<=3n-6.
-1. bipartite planar bound.
+Teaching development:
 
-> [!example] K3,3 obstruction {#ex:09-planarity-routine}
-> **Problem.** Use Euler bounds to prove K3,3 is nonplanar.
->
-> **Setup.** K3,3 is bipartite with n=6 and m=9.
->
-> **Answer.** Bipartite planar graphs have m<=2n-4=8, contradiction.
->
-> **Check.** The bipartite bound is the right one.
+Euler's formula is a face-counting identity, not just an edge bound. The inequality `e<=3v-6` follows because every face has length at least 3 and each edge borders at most two face-sides.
 
-> [!example] Bad drawing trap {#ex:09-planarity-diagnostic}
-> **Problem.** Does a drawing with crossings prove nonplanarity?
+For disconnected plane graphs with c components, the adjusted formula is `v-e+f=1+c`. A chapter proof should not silently use the connected form on disconnected graphs.
+
+Euler bounds do not decide every case. Some nonplanar graphs pass simple edge-count tests; Kuratowski's theorem supplies a full obstruction statement using subdivisions of `K_5` and `K_{3,3}`.
+
+A structural picture for the workflow:
+
+```mermaid
+graph LR
+  a((a)) --- b((b)) --- c((c)) --- d((d)) --- a
+  a --- c
+```
+
+Worked examples:
+
+> [!example] Use Euler's bound on `K_5`. {#ex:09-planarity-planarity-k5}
+> **Problem.** Use Euler's bound on `K_5`.
 >
-> **Setup.** No. Planarity asks whether some crossing-free drawing exists.
+> **Setup.** `v=5`, `e=10`; a simple planar graph would need `e<=3v-6=9`.
 >
-> **Answer.** Need an invariant obstruction or a proof no embedding exists.
+> **Answer.** `K_5` is nonplanar.
 >
-> **Check.** A messy drawing is not a theorem.
+> **Check.** The edge bound is enough here.
+
+> [!example] Use the triangle-free planar bound on `K_{3,3}`. {#ex:09-planarity-planarity-k33}
+> **Problem.** Use the triangle-free planar bound on `K_{3,3}`.
+>
+> **Setup.** `v=6`, `e=9`; triangle-free planar would need `e<=2v-4=8`.
+>
+> **Answer.** `K_{3,3}` is nonplanar.
+>
+> **Check.** Bipartite graphs have no odd cycles, hence no triangles.
+
+> [!example] A connected plane graph has `v=8`, `e=11`. How many faces? {#ex:09-planarity-planarity-faces}
+> **Problem.** A connected plane graph has `v=8`, `e=11`. How many faces?
+>
+> **Setup.** Use `v-e+f=2`.
+>
+> **Answer.** `f=5`.
+>
+> **Check.** Connectedness is included.
+
+> [!example] A graph has `v=6`, `e=8`. Is it planar? {#ex:09-planarity-planarity-boundary}
+> **Problem.** A graph has `v=6`, `e=8`. Is it planar?
+>
+> **Setup.** The simple Euler bound gives `8<=12`, so no obstruction.
+>
+> **Answer.** The bound alone does not decide.
+>
+> **Check.** Need an embedding or a stronger obstruction.
 
 ## Working Method
 
-1. Name the exact object and target.
-2. Check the theorem or algorithm hypotheses.
-3. Carry out the count, construction, proof, or obstruction.
-4. Verify that the final certificate proves the requested direction.
-5. Test a small boundary case.
+1. Classify the object and the requested certificate.
+1. State the hypotheses before using a theorem or formula.
+1. Compute or construct with labels, order, and boundary cases visible.
+1. Verify that the certificate proves the requested direction.
+1. Test a small case or known obstruction.
 
 ## Common Failure Mode
 
-The common failure is using a topic label where a certificate is needed. The repair is to state whether the last line proves an equality, construction, upper bound, lower bound, existence statement, or impossibility statement.
+The recurring failure is a type mismatch: a computation is correct, but it proves a different claim. Repair it by naming the certificate type before the final line.
 
 ## Replies
 
-Procedures are useful only after definitions fix the object. Theorem names matter only with their hypotheses. Edge cases are not cosmetic; they often reveal the wrong model.
+Formula lists are secondary to object models. Theorem names are useful only with hypotheses. Boundary cases are part of the proof, because they expose hidden assumptions.

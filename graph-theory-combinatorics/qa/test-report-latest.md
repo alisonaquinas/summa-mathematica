@@ -1,6 +1,6 @@
 # Book test report — `graph-theory-combinatorics`
 
-**Generated:** 2026-05-24T21:46:43+00:00
+**Generated:** 2026-05-26T13:21:11+00:00
 
 ## Gate A (build/render)
 
@@ -97,14 +97,9 @@ All checks passed.
 
 | source | listed in book? | referenced by chapters | load-bearing covered? |
 |--------|----------------|----------------------|----------------------|
-| graph-theory-combinatorics-repo-derived | yes | yes | n/a |
-
-## Warnings
-- WARNING: no source-notes file found for family 'summa-graph-theory-combinatorics' (expected summa-graph-theory-combinatorics-source-notes.md); skipping load-bearing check
+| graph-theory-combinatorics-repo-derived | yes | yes | yes |
 
 All checks passed.
-
-WARNING: no source-notes file found for family 'summa-graph-theory-combinatorics' (expected summa-graph-theory-combinatorics-source-notes.md); skipping load-bearing check
 ```
 
 ## Aquinas Style

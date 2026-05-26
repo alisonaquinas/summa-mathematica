@@ -1,26 +1,50 @@
 [
   {
-    "id": "ex:01-counting-principles-routine",
-    "problem": "Count length-5 codes over {A,B,C,D} with no repeated letter and first letter not A.",
-    "setup": "First letter has 3 choices; the next positions use the remaining 3, then 2, then 1 letters.",
+    "id": "ex:01-counting-principles-counting-principles-cases",
+    "problem": "Count length-4 strings on `{a,b,c,d,e}` with exactly three distinct symbols.",
+    "setup": "Choose the repeated symbol, choose its two positions, then order the two singleton symbols.",
     "steps": [
-      "Identify the object and hypotheses.",
-      "Apply the chapter theorem, formula, or construction.",
-      "Verify the certificate against the original question."
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
     ],
-    "answer": "3*3*2*1=18 codes.",
-    "check": "Order matters and repetition is forbidden."
+    "answer": "There are `5 * binomial(4,2) * 4 * 3 = 360` strings.",
+    "check": "Each string has a unique repeated symbol, so no double count."
   },
   {
-    "id": "ex:01-counting-principles-diagnostic",
-    "problem": "How many nonnegative triples satisfy a+b+c=8 with a at least 2?",
-    "setup": "Set a=a_prime+2, so a_prime+b+c=6.",
+    "id": "ex:01-counting-principles-counting-principles-stars-bars",
+    "problem": "How many positive triples solve `x+y+z=12`?",
+    "setup": "Write `x=x'+1`, `y=y'+1`, `z=z'+1`; then `x'+y'+z'=9`.",
     "steps": [
-      "Identify the object and hypotheses.",
-      "Apply the chapter theorem, formula, or construction.",
-      "Verify the certificate against the original question."
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
     ],
-    "answer": "binomial(8,2)=28.",
-    "check": "The lower bound is handled before applying stars-and-bars."
+    "answer": "The count is `binomial(11,2)=55`.",
+    "check": "Positive variables were converted before stars-and-bars."
+  },
+  {
+    "id": "ex:01-counting-principles-counting-principles-proof",
+    "problem": "Prove `sum_{i=0}^n binomial(n,i)=2^n`.",
+    "setup": "Count subsets of an n-set by size, and also by choosing in/out for each element.",
+    "steps": [
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
+    ],
+    "answer": "Both counts enumerate the same power set.",
+    "check": "This is a bijective/double-counting proof, not algebra alone."
+  },
+  {
+    "id": "ex:01-counting-principles-counting-principles-sieve",
+    "problem": "Count subsets of `{1,...,8}` containing 1 or 2 but not both 7 and 8.",
+    "setup": "Start with subsets containing 1 or 2, then subtract those also containing 7 and 8.",
+    "steps": [
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
+    ],
+    "answer": "`2^8-2^6 - (2^6-2^4)=144`.",
+    "check": "The forbidden condition is handled by a second inclusion-exclusion step."
   }
 ]

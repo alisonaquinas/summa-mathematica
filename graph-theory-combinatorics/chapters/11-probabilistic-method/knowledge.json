@@ -12,10 +12,17 @@
       "deps": [
         "def:graph-theory-combinatorics-probabilistic-method"
       ]
+    },
+    {
+      "id": "thm:graph-theory-combinatorics-probabilistic-method-method",
+      "deps": [
+        "def:graph-theory-combinatorics-probabilistic-method"
+      ]
     }
   ],
   "exports": [
     "def:graph-theory-combinatorics-probabilistic-method",
-    "thm:graph-theory-combinatorics-probabilistic-method-test"
+    "thm:graph-theory-combinatorics-probabilistic-method-test",
+    "thm:graph-theory-combinatorics-probabilistic-method-method"
   ]
 }

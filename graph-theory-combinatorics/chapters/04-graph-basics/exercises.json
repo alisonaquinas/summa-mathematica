@@ -4,40 +4,56 @@
       "type": "routine",
       "anchor": "exr:04-graph-basics-routine",
       "difficulty": "routine",
-      "problem": "How many edges does K_7 have?",
-      "originality_signature": "04-graph-basics-routine-teaching-remediation",
+      "problem": "A simple graph has 9 vertices and 14 edges. What is the degree sum?",
+      "originality_signature": "04-graph-basics-routine-2026-05-25-remediation",
       "solution_anchor": "sol:04-graph-basics-routine"
     },
     {
-      "type": "conceptual",
-      "anchor": "exr:04-graph-basics-conceptual",
+      "type": "parity",
+      "anchor": "exr:04-graph-basics-parity",
       "difficulty": "medium",
-      "problem": "Explain the difference between a walk and a path.",
-      "originality_signature": "04-graph-basics-conceptual-teaching-remediation",
-      "solution_anchor": "sol:04-graph-basics-conceptual"
+      "problem": "Can a graph have exactly three odd-degree vertices?",
+      "originality_signature": "04-graph-basics-parity-2026-05-25-remediation",
+      "solution_anchor": "sol:04-graph-basics-parity"
     },
     {
-      "type": "derivation",
-      "anchor": "exr:04-graph-basics-derivation",
-      "difficulty": "medium",
-      "problem": "Prove the number of odd-degree vertices is even.",
-      "originality_signature": "04-graph-basics-derivation-teaching-remediation",
-      "solution_anchor": "sol:04-graph-basics-derivation"
+      "type": "families",
+      "anchor": "exr:04-graph-basics-families",
+      "difficulty": "routine",
+      "problem": "Give the edge count of `K_{m,n}`.",
+      "originality_signature": "04-graph-basics-families-2026-05-25-remediation",
+      "solution_anchor": "sol:04-graph-basics-families"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:04-graph-basics-synthesis",
+      "type": "isomorphism",
+      "anchor": "exr:04-graph-basics-isomorphism",
       "difficulty": "medium",
-      "problem": "Show C4 and K1,3 are not isomorphic.",
-      "originality_signature": "04-graph-basics-synthesis-teaching-remediation",
-      "solution_anchor": "sol:04-graph-basics-synthesis"
+      "problem": "Explain why equal edge counts do not prove isomorphism.",
+      "originality_signature": "04-graph-basics-isomorphism-2026-05-25-remediation",
+      "solution_anchor": "sol:04-graph-basics-isomorphism"
+    },
+    {
+      "type": "induced",
+      "anchor": "exr:04-graph-basics-induced",
+      "difficulty": "medium",
+      "problem": "What is the induced subgraph on vertices `{1,2,3}` of a 4-cycle `1-2-3-4-1`?",
+      "originality_signature": "04-graph-basics-induced-2026-05-25-remediation",
+      "solution_anchor": "sol:04-graph-basics-induced"
+    },
+    {
+      "type": "digraph",
+      "anchor": "exr:04-graph-basics-digraph",
+      "difficulty": "challenge",
+      "problem": "State the handshaking identity for finite digraphs.",
+      "originality_signature": "04-graph-basics-digraph-2026-05-25-remediation",
+      "solution_anchor": "sol:04-graph-basics-digraph"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:04-graph-basics-error-diagnosis",
       "difficulty": "challenge",
-      "problem": "A proof counts each edge once in the degree sum. Find the error.",
-      "originality_signature": "04-graph-basics-error-diagnosis-teaching-remediation",
+      "problem": "A student treats crossings in a drawing as vertices. What should be checked?",
+      "originality_signature": "04-graph-basics-error-diagnosis-2026-05-25-remediation",
       "solution_anchor": "sol:04-graph-basics-error-diagnosis"
     }
   ],
@@ -45,27 +61,37 @@
     {
       "anchor": "sol:04-graph-basics-routine",
       "exercise_anchor": "exr:04-graph-basics-routine",
-      "solution": "binomial(7,2)=21."
+      "solution": "`2|E|=28`."
     },
     {
-      "anchor": "sol:04-graph-basics-conceptual",
-      "exercise_anchor": "exr:04-graph-basics-conceptual",
-      "solution": "A walk may repeat vertices and edges. A path has no repeated vertices."
+      "anchor": "sol:04-graph-basics-parity",
+      "exercise_anchor": "exr:04-graph-basics-parity",
+      "solution": "No. The number of odd-degree vertices must be even."
     },
     {
-      "anchor": "sol:04-graph-basics-derivation",
-      "exercise_anchor": "exr:04-graph-basics-derivation",
-      "solution": "Use handshaking: the degree sum is even, so the count of odd summands is even."
+      "anchor": "sol:04-graph-basics-families",
+      "exercise_anchor": "exr:04-graph-basics-families",
+      "solution": "Every left vertex connects to every right vertex, so `mn` edges."
     },
     {
-      "anchor": "sol:04-graph-basics-synthesis",
-      "exercise_anchor": "exr:04-graph-basics-synthesis",
-      "solution": "C4 has degree sequence 2,2,2,2. K1,3 has 3,1,1,1. Isomorphism preserves degrees."
+      "anchor": "sol:04-graph-basics-isomorphism",
+      "exercise_anchor": "exr:04-graph-basics-isomorphism",
+      "solution": "Many nonisomorphic graphs share the same number of edges; adjacency structure and invariants such as degrees and cycles must also match."
+    },
+    {
+      "anchor": "sol:04-graph-basics-induced",
+      "exercise_anchor": "exr:04-graph-basics-induced",
+      "solution": "It has edges `12` and `23`, but not `13`. It is a path on three vertices."
+    },
+    {
+      "anchor": "sol:04-graph-basics-digraph",
+      "exercise_anchor": "exr:04-graph-basics-digraph",
+      "solution": "The sum of out-degrees equals the number of arcs, and the sum of in-degrees equals the number of arcs."
     },
     {
       "anchor": "sol:04-graph-basics-error-diagnosis",
       "exercise_anchor": "exr:04-graph-basics-error-diagnosis",
-      "solution": "Each edge contributes to the degrees of both endpoints, so it is counted twice."
+      "solution": "Only declared vertices count. A crossing is a vertex only if the graph definition or embedding says so."
     }
   ]
 }

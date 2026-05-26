@@ -1,10 +1,7 @@
 # Source Map
 
-- Manifest source retained for Gate E compatibility: `graph-theory-combinatorics-repo-derived` section 1.
-- Teaching alignment sources consulted:
-  - Wilf Ch. 1
-  - Stanley EC1 Ch. 4
-  - docs/combinatorics-source-notes.md
-- Load-bearing topics: recurrences from decompositions, initial conditions, first-order iteration, characteristic equations, generating-function solution, Fibonacci tilings, checking small values.
-- Rights status: clean-room synthesis; no restricted source prose copied.
-- Audit remediation: replaces scaffold prose with source-aligned teaching, examples, and exercises.
+- Manifest source for Gate E: `graph-theory-combinatorics-repo-derived` section 3.
+- Source-backed teaching alignment: Wilf Ch. 1 and Stanley EC1 rational generating functions support recurrence-to-series workflows and coefficient checks.
+- Rights status: clean-room synthesis. No restricted source prose was copied into the chapter, examples, or solutions.
+- Normalized external-cache status: no chapter text is derived from external normalized caches. Local external PDFs are used only through repo source notes and high-level source maps unless a legally usable cache is later added.
+- Remediation status: expanded from mini-lesson to chapter-scale teaching with corrected proof logic, more worked examples, richer exercises, and explicit boundary warnings.

@@ -1,26 +1,50 @@
 [
   {
-    "id": "ex:14-graph-theory-combinatorics-synthesis-routine",
-    "problem": "Choose a method to prove every 10-vertex graph with 26 edges has a triangle.",
-    "setup": "This is a forbidden-subgraph threshold question.",
+    "id": "ex:14-graph-theory-combinatorics-synthesis-synthesis-mantel",
+    "problem": "Problem: maximize edges in a triangle-free graph.",
+    "setup": "Need both lower and upper bounds.",
     "steps": [
-      "Identify the object and hypotheses.",
-      "Apply the chapter theorem, formula, or construction.",
-      "Verify the certificate against the original question."
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
     ],
-    "answer": "Use Mantel: triangle-free graphs have at most 25 edges.",
-    "check": "Extremal upper bound is the right certificate."
+    "answer": "Use `K_{floor n/2,ceil n/2}` for lower bound and Mantel proof for upper bound.",
+    "check": "One side alone is incomplete."
   },
   {
-    "id": "ex:14-graph-theory-combinatorics-synthesis-diagnostic",
-    "problem": "A student finds a 3-coloring and concludes chi(G)=3. What is missing?",
-    "setup": "The coloring proves chi(G)<=3.",
+    "id": "ex:14-graph-theory-combinatorics-synthesis-synthesis-coloring",
+    "problem": "Problem: prove `chi(C_5)=3`.",
+    "setup": "Need upper and lower certificates.",
     "steps": [
-      "Identify the object and hypotheses.",
-      "Apply the chapter theorem, formula, or construction.",
-      "Verify the certificate against the original question."
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
     ],
-    "answer": "Need a lower bound such as a triangle or odd cycle.",
-    "check": "Upper and lower certificates must match."
+    "answer": "Display a 3-coloring and cite odd cycle for non-bipartite lower bound.",
+    "check": "Certificates match."
+  },
+  {
+    "id": "ex:14-graph-theory-combinatorics-synthesis-synthesis-flow-matching",
+    "problem": "Problem: find largest bipartite matching.",
+    "setup": "Optimization with dual certificate.",
+    "steps": [
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
+    ],
+    "answer": "Use augmenting paths or max flow, then Hall/cover/cut certificate.",
+    "check": "A maximal matching alone may fail."
+  },
+  {
+    "id": "ex:14-graph-theory-combinatorics-synthesis-synthesis-count-gf",
+    "problem": "Problem: count solutions to `a+b+c=n` for variable n.",
+    "setup": "Parameter n suggests a generating function.",
+    "steps": [
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
+    ],
+    "answer": "Use `(1-x)^{-3}` and extract `binomial(n+2,2)`.",
+    "check": "For one fixed n, direct stars-and-bars also works."
   }
 ]

@@ -2,91 +2,127 @@
 title: Matching
 status: tested
 sources:
-  - graph-theory-combinatorics-repo-derived §1
+  - graph-theory-combinatorics-repo-derived §6
 kg_deps:
   def:graph-theory-combinatorics-matching: []
   thm:graph-theory-combinatorics-matching-test:
     - def:graph-theory-combinatorics-matching
+  thm:graph-theory-combinatorics-matching-method:
+    - def:graph-theory-combinatorics-matching
 exports:
   - def:graph-theory-combinatorics-matching
   - thm:graph-theory-combinatorics-matching-test
+  - thm:graph-theory-combinatorics-matching-method
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How can a matching problem be proved possible or impossible?
+When can vertices be paired without conflict, and how do obstructions prove failure?
 
 ## Objections
 
-One objection treats this as a pattern-matching topic. Another treats the theorem name as a substitute for hypotheses. A third postpones edge cases until after the answer.
+1. A large matching can be mistaken for a maximum matching.
+2. Hall's condition can be checked only on singleton neighborhoods.
+3. Augmenting paths can look like an algorithmic detail rather than a proof certificate.
 
 ## On The Contrary
 
-A teachable solution states the object, the hypotheses, the construction, and the certificate that proves the required conclusion.
+A reliable solution begins by naming the object, the hypotheses, and the certificate the final line must provide.
 
 ## Main Answer
 
 > [!def] Matching Core Definition {#def:graph-theory-combinatorics-matching}
-> A matching is a set of pairwise disjoint edges. In a bipartite graph with left part X and right part Y, a matching saturates X when every vertex of X is matched.
+> A matching is a set of pairwise disjoint edges; in a bipartite graph with left side X, a matching saturates X if every vertex of X is incident to one matching edge.
 
 > [!thm] Matching Main Theorem {#thm:graph-theory-combinatorics-matching-test}
-> Hall theorem: a finite bipartite graph has a matching saturating X if and only if |N(S)|>=|S| for every S subset X.
+> Hall's theorem: a bipartite graph has a matching saturating X if and only if `|N(S)|>=|S|` for every subset `S` of X.
 > [!proof]
-> If S is saturated, its matched partners are distinct vertices in N(S), so Hall is
-> necessary. For sufficiency, induct on |X|. Either all proper nonempty subsets have
-> strict inequality, so one matched pair can be deleted safely, or some subset is tight
-> and the problem splits into that subset and its complement. Induction combines the
-> matchings.
+> If a matching saturates X, the matched neighbors of S are distinct members of `N(S)`, so Hall's inequalities are necessary. For sufficiency, start with a maximum matching. If some x in X is unmatched, follow alternating paths from x. If no augmenting path reaches an unmatched right vertex, the reached left vertices S have all their neighbors among fewer reached right vertices, contradicting Hall. Hence an augmenting path exists unless X is saturated.
 
-The load-bearing ideas are:
+> [!thm] Matching Method Check {#thm:graph-theory-combinatorics-matching-method}
+> A method is valid only when its output certificate proves the requested direction.
+> [!proof]
+> The final certificate must imply the claim. A construction, obstruction, equality, upper bound, lower bound, or existence proof has a specific logical direction; using the wrong type leaves a gap.
 
-- Maximal means no edge can be added; maximum means largest size.
-- Augmenting paths increase matching size by flipping edge status.
-- Hall obstruction is a set S with |N(S)|<|S|.
-- Hall must be checked for all subsets, not only vertices.
-- Konig duality compares maximum matching with minimum vertex cover in bipartite graphs.
+Load-bearing ideas:
 
-Working sequence:
+- Maximal means no edge can be added; maximum means largest possible.
+- Alternating paths switch between nonmatching and matching edges.
+- An augmenting path starts and ends unmatched and increases matching size by one.
+- Hall obstructions are subset obstructions, not just local degree failures.
+- Bipartite matching can be reduced to max flow.
 
-1. matchings.
-1. maximal versus maximum.
-1. perfect matching.
-1. bipartite graphs.
-1. alternating paths.
-1. augmenting paths.
+Teaching development:
 
-> [!example] Hall construction {#ex:06-matching-routine}
-> **Problem.** Left vertices a,b,c have N(a)={1,2}, N(b)={2,3}, N(c)={2}. Find a saturating matching.
->
-> **Setup.** Vertex c must use 2; then a can use 1 and b can use 3.
->
-> **Answer.** {a1,b3,c2} saturates the left side.
->
-> **Check.** The tight singleton guides the construction.
+The core workflow is certificate-driven: either display a matching of target size, or display a subset S with too few neighbors. Both are short, checkable certificates.
 
-> [!example] Hall obstruction {#ex:06-matching-diagnostic}
-> **Problem.** Left vertices a,b,c have N(a)=N(b)={1}, N(c)={2,3}. Why no saturating matching?
+In an alternating path, flipping edge status preserves the matching property because every internal vertex loses one matched edge and gains one matched edge. Endpoints gain matched edges.
+
+Konig's theorem, stated at boundary level here, says maximum bipartite matching size equals minimum vertex-cover size. It explains the dual certificate behind many matching computations.
+
+A structural picture for the workflow:
+
+```mermaid
+graph LR
+  x1((x1)) --- y1((y1))
+  x1 --- y2((y2))
+  x2((x2)) --- y2
+  x3((x3)) --- y2
+  x3 --- y3((y3))
+```
+
+Worked examples:
+
+> [!example] Does `x1:{y1,y2}`, `x2:{y2,y3}`, `x3:{y1,y3}` satisfy Hall? {#ex:06-matching-matching-hall-success}
+> **Problem.** Does `x1:{y1,y2}`, `x2:{y2,y3}`, `x3:{y1,y3}` satisfy Hall?
 >
-> **Setup.** For S={a,b}, N(S)={1}.
+> **Setup.** Check singletons, pairs, and all three left vertices.
 >
-> **Answer.** |N(S)|=1<2, so Hall fails.
+> **Answer.** Yes; a saturating matching exists.
 >
-> **Check.** The obstruction is a subset, not a bad greedy choice.
+> **Check.** For example match `x1-y2`, `x2-y3`, `x3-y1`.
+
+> [!example] If `x1,x2,x3` all have neighborhood `{y1,y2}`, can X be saturated? {#ex:06-matching-matching-hall-obstruction}
+> **Problem.** If `x1,x2,x3` all have neighborhood `{y1,y2}`, can X be saturated?
+>
+> **Setup.** Take `S={x1,x2,x3}`.
+>
+> **Answer.** No, since `|N(S)|=2<3`.
+>
+> **Check.** This is a Hall obstruction certificate.
+
+> [!example] In path `u1-v1-u2-v2-u3-v3`, with matching `u2v1,u3v2`, find an augmenting path. {#ex:06-matching-matching-augmenting}
+> **Problem.** In path `u1-v1-u2-v2-u3-v3`, with matching `u2v1,u3v2`, find an augmenting path.
+>
+> **Setup.** The path `u1-v1-u2-v2-u3-v3` alternates unmatched, matched, unmatched, matched, unmatched.
+>
+> **Answer.** Flip along it to get three matched edges.
+>
+> **Check.** Matching size increases by one.
+
+> [!example] Why is matching `{middle edge}` in `P_4` maximal but not maximum? {#ex:06-matching-matching-maximal}
+> **Problem.** Why is matching `{middle edge}` in `P_4` maximal but not maximum?
+>
+> **Setup.** No disjoint edge can be added, but the two endpoint edges form a larger matching.
+>
+> **Answer.** Maximal need not be maximum.
+>
+> **Check.** This separates local blockage from optimality.
 
 ## Working Method
 
-1. Name the exact object and target.
-2. Check the theorem or algorithm hypotheses.
-3. Carry out the count, construction, proof, or obstruction.
-4. Verify that the final certificate proves the requested direction.
-5. Test a small boundary case.
+1. Classify the object and the requested certificate.
+1. State the hypotheses before using a theorem or formula.
+1. Compute or construct with labels, order, and boundary cases visible.
+1. Verify that the certificate proves the requested direction.
+1. Test a small case or known obstruction.
 
 ## Common Failure Mode
 
-The common failure is using a topic label where a certificate is needed. The repair is to state whether the last line proves an equality, construction, upper bound, lower bound, existence statement, or impossibility statement.
+The recurring failure is a type mismatch: a computation is correct, but it proves a different claim. Repair it by naming the certificate type before the final line.
 
 ## Replies
 
-Procedures are useful only after definitions fix the object. Theorem names matter only with their hypotheses. Edge cases are not cosmetic; they often reveal the wrong model.
+Formula lists are secondary to object models. Theorem names are useful only with hypotheses. Boundary cases are part of the proof, because they expose hidden assumptions.

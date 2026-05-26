@@ -12,10 +12,17 @@
       "deps": [
         "def:graph-theory-combinatorics-planarity"
       ]
+    },
+    {
+      "id": "thm:graph-theory-combinatorics-planarity-method",
+      "deps": [
+        "def:graph-theory-combinatorics-planarity"
+      ]
     }
   ],
   "exports": [
     "def:graph-theory-combinatorics-planarity",
-    "thm:graph-theory-combinatorics-planarity-test"
+    "thm:graph-theory-combinatorics-planarity-test",
+    "thm:graph-theory-combinatorics-planarity-method"
   ]
 }

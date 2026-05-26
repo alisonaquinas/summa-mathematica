@@ -11,4 +11,4 @@ score: 18/20
 - replies: replies match all objections.
 - logical flow: topic concepts lead to method and verification.
 - voice: impersonal mathematical exposition.
-- term control: Incidence, adjacency matrices, eigenvalue methods at intro level, association-scheme or strongly regular graph context are distinguished.
+- term control: Incidence, adjacency matrices, finite-poset Mobius inversion, and symmetric-function boundaries are distinguished.

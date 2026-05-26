@@ -2,88 +2,126 @@
 title: Algebraic Combinatorics
 status: tested
 sources:
-  - graph-theory-combinatorics-repo-derived §1
+  - graph-theory-combinatorics-repo-derived §13
 kg_deps:
   def:graph-theory-combinatorics-algebraic-combinatorics: []
   thm:graph-theory-combinatorics-algebraic-combinatorics-test:
     - def:graph-theory-combinatorics-algebraic-combinatorics
+  thm:graph-theory-combinatorics-algebraic-combinatorics-method:
+    - def:graph-theory-combinatorics-algebraic-combinatorics
 exports:
   - def:graph-theory-combinatorics-algebraic-combinatorics
   - thm:graph-theory-combinatorics-algebraic-combinatorics-test
+  - thm:graph-theory-combinatorics-algebraic-combinatorics-method
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-What changes when combinatorial structure is encoded by algebra?
+How do matrices, posets, and symmetric-function language encode combinatorial structure?
 
 ## Objections
 
-One objection treats this as a pattern-matching topic. Another treats the theorem name as a substitute for hypotheses. A third postpones edge cases until after the answer.
+1. One adjacency-matrix fact can be mistaken for the whole field.
+2. Mobius inversion can be mentioned without defining the poset order.
+3. Symmetric functions and RSK can be overclaimed without teaching their boundary role.
 
 ## On The Contrary
 
-A teachable solution states the object, the hypotheses, the construction, and the certificate that proves the required conclusion.
+A reliable solution begins by naming the object, the hypotheses, and the certificate the final line must provide.
 
 ## Main Answer
 
 > [!def] Algebraic Combinatorics Core Definition {#def:graph-theory-combinatorics-algebraic-combinatorics}
-> Algebraic combinatorics studies combinatorial objects through matrices, posets, Mobius functions, symmetric functions, and related algebraic encodings.
+> Algebraic combinatorics encodes combinatorial objects by algebraic structures such as matrices, posets and incidence algebras, symmetric functions, and representation-flavored correspondences.
 
 > [!thm] Algebraic Combinatorics Main Theorem {#thm:graph-theory-combinatorics-algebraic-combinatorics-test}
-> If G is d-regular with adjacency matrix A and all-ones vector 1, then A1=d1, so d is an eigenvalue.
+> Finite-poset Mobius inversion: if `f(x)=sum_{y<=x} g(y)` on a finite poset P, then `g(x)=sum_{y<=x} mu(y,x)f(y)`, where `mu(x,x)=1` and `sum_{x<=z<=y} mu(x,z)=0` for `x<y`.
 > [!proof]
-> The ith entry of A1 is the sum of row i of A, which counts neighbors of vertex i. In a
-> d-regular graph each row sum is d, so A1=d1.
+> Substitute the proposed formula for g into the cumulative sum for f. The coefficient of `f(z)` in `sum_{y<=x} g(y)` becomes `sum_{z<=y<=x} mu(z,y)`, which is 1 when z=x and 0 otherwise by the recursive definition of mu. Thus the inversion recovers f exactly.
 
-The load-bearing ideas are:
+> [!thm] Algebraic Combinatorics Method Check {#thm:graph-theory-combinatorics-algebraic-combinatorics-method}
+> A method is valid only when its output certificate proves the requested direction.
+> [!proof]
+> The final certificate must imply the claim. A construction, obstruction, equality, upper bound, lower bound, or existence proof has a specific logical direction; using the wrong type leaves a gap.
 
-- Adjacency matrices encode graph edges.
-- A1 is the degree vector for any graph.
-- Regular graphs make the all-ones vector an eigenvector.
-- Incidence matrices record point-block membership.
-- Mobius inversion reverses cumulative sums over posets.
+Load-bearing ideas:
 
-Working sequence:
+- Adjacency matrices encode graph edges; `A1` is the degree vector.
+- Regular graphs have the all-ones vector as an adjacency eigenvector.
+- Incidence matrices encode containment between two finite sets.
+- Mobius inversion reverses cumulative sums on posets.
+- Symmetric functions and RSK are introduced as source-backed boundary topics, not fully developed here.
 
-1. adjacency matrices.
-1. incidence matrices.
-1. degree matrices.
-1. eigenvalue certificates.
-1. regular graphs.
-1. strongly regular graph context.
+Teaching development:
 
-> [!example] Adjacency matrix degree vector {#ex:13-algebraic-combinatorics-routine}
-> **Problem.** Write A1 for path P3.
->
-> **Setup.** With vertices 1-2-3, row sums are 1,2,1.
->
-> **Answer.** A1=(1,2,1), the degree vector.
->
-> **Check.** P3 is not regular, so this is not a scalar multiple of 1.
+The chapter is rebuilt as an introductory algebraic-combinatorics sampler. It now teaches one matrix certificate, one incidence-matrix model, and one actual Mobius inversion theorem, then clearly marks symmetric functions and RSK as onward topics.
 
-> [!example] Regularity hypothesis {#ex:13-algebraic-combinatorics-diagnostic}
-> **Problem.** A student says every graph has its degree as an eigenvalue. What failed?
+On the Boolean lattice of subsets, Mobius inversion becomes inclusion-exclusion: if `f(S)=sum_{T subset S} g(T)`, then `g(S)=sum_{T subset S} (-1)^{|S|-|T|}f(T)`.
+
+Symmetric functions package information about partitions and tableaux. Schur functions and RSK belong to the Stanley EC2 source lane, but this chapter only prepares the vocabulary needed to recognize that lane.
+
+A structural picture for the workflow:
+
+```mermaid
+flowchart LR
+  G[Graph] --> A[Adjacency matrix]
+  D[Design] --> M[Incidence matrix]
+  P[Poset] --> I[Incidence algebra]
+  Part[Partitions] --> S[Symmetric functions]
+```
+
+Worked examples:
+
+> [!example] For path `1-2-3`, compute `A1`. {#ex:13-algebraic-combinatorics-algebraic-adjacency}
+> **Problem.** For path `1-2-3`, compute `A1`.
 >
-> **Setup.** Nonregular graphs have no single degree.
+> **Setup.** Row sums are degrees 1, 2, 1.
 >
-> **Answer.** The theorem requires regularity.
+> **Answer.** `A1=(1,2,1)`.
 >
-> **Check.** A1 must be a scalar multiple of 1.
+> **Check.** The graph is not regular, so 1 is not an eigenvector direction.
+
+> [!example] For cycle `C_5`, what eigenvalue comes from the all-ones vector? {#ex:13-algebraic-combinatorics-algebraic-regular}
+> **Problem.** For cycle `C_5`, what eigenvalue comes from the all-ones vector?
+>
+> **Setup.** Every vertex has degree 2.
+>
+> **Answer.** `A1=2*1`, so 2 is an eigenvalue.
+>
+> **Check.** Regularity is the hypothesis.
+
+> [!example] If `f(S)=sum_{T subset S}g(T)`, recover `g({a,b})`. {#ex:13-algebraic-combinatorics-algebraic-mobius-boolean}
+> **Problem.** If `f(S)=sum_{T subset S}g(T)`, recover `g({a,b})`.
+>
+> **Setup.** Use Boolean Mobius signs.
+>
+> **Answer.** `g(ab)=f(ab)-f(a)-f(b)+f(empty)`.
+>
+> **Check.** This is inclusion-exclusion as inversion.
+
+> [!example] What does `M M^T` record for a point-block incidence matrix M? {#ex:13-algebraic-combinatorics-algebraic-incidence}
+> **Problem.** What does `M M^T` record for a point-block incidence matrix M?
+>
+> **Setup.** Entry `(i,j)` counts blocks containing both points i and j.
+>
+> **Answer.** Diagonal entries are replications; off-diagonal entries are pair incidences.
+>
+> **Check.** For a BIBD, these values are controlled.
 
 ## Working Method
 
-1. Name the exact object and target.
-2. Check the theorem or algorithm hypotheses.
-3. Carry out the count, construction, proof, or obstruction.
-4. Verify that the final certificate proves the requested direction.
-5. Test a small boundary case.
+1. Classify the object and the requested certificate.
+1. State the hypotheses before using a theorem or formula.
+1. Compute or construct with labels, order, and boundary cases visible.
+1. Verify that the certificate proves the requested direction.
+1. Test a small case or known obstruction.
 
 ## Common Failure Mode
 
-The common failure is using a topic label where a certificate is needed. The repair is to state whether the last line proves an equality, construction, upper bound, lower bound, existence statement, or impossibility statement.
+The recurring failure is a type mismatch: a computation is correct, but it proves a different claim. Repair it by naming the certificate type before the final line.
 
 ## Replies
 
-Procedures are useful only after definitions fix the object. Theorem names matter only with their hypotheses. Edge cases are not cosmetic; they often reveal the wrong model.
+Formula lists are secondary to object models. Theorem names are useful only with hypotheses. Boundary cases are part of the proof, because they expose hidden assumptions.

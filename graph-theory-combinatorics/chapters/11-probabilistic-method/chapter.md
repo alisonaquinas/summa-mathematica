@@ -2,89 +2,127 @@
 title: Probabilistic Method
 status: tested
 sources:
-  - graph-theory-combinatorics-repo-derived §1
+  - graph-theory-combinatorics-repo-derived §11
 kg_deps:
   def:graph-theory-combinatorics-probabilistic-method: []
   thm:graph-theory-combinatorics-probabilistic-method-test:
     - def:graph-theory-combinatorics-probabilistic-method
+  thm:graph-theory-combinatorics-probabilistic-method-method:
+    - def:graph-theory-combinatorics-probabilistic-method
 exports:
   - def:graph-theory-combinatorics-probabilistic-method
   - thm:graph-theory-combinatorics-probabilistic-method-test
+  - thm:graph-theory-combinatorics-probabilistic-method-method
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How can randomness prove that a deterministic object exists?
+How can random choice prove that at least one deterministic object exists?
 
 ## Objections
 
-One objection treats this as a pattern-matching topic. Another treats the theorem name as a substitute for hypotheses. A third postpones edge cases until after the answer.
+1. Positive probability can be mistaken for a randomized algorithm output.
+2. Linearity of expectation can be confused with independence.
+3. The local lemma can be cited without checking dependence and probability bounds.
 
 ## On The Contrary
 
-A teachable solution states the object, the hypotheses, the construction, and the certificate that proves the required conclusion.
+A reliable solution begins by naming the object, the hypotheses, and the certificate the final line must provide.
 
 ## Main Answer
 
 > [!def] Probabilistic Method Core Definition {#def:graph-theory-combinatorics-probabilistic-method}
-> The probabilistic method chooses a random object from a specified probability space and proves the desired property has positive probability. The conclusion is deterministic existence.
+> The probabilistic method proves existence by defining a probability space and showing that the desired event has positive probability, or that the expected number of defects is less than a removable threshold.
 
 > [!thm] Probabilistic Method Main Theorem {#thm:graph-theory-combinatorics-probabilistic-method-test}
-> If X is a nonnegative integer random variable and E[X]<1, then some outcome has X=0. In alteration, if expected kept objects minus expected bad objects is positive, some repaired object exists.
+> First-moment zero criterion: if X is a nonnegative integer-valued random variable and `E[X]<1`, then there exists an outcome with `X=0`.
 > [!proof]
-> If every outcome had X>=1, then E[X]>=1. Thus E[X]<1 forces an outcome with X=0. For
-> alteration, define kept minus deletions. Some outcome is at least its expectation, and
-> deleting one witness for each bad event leaves a valid object.
+> If every outcome had `X>=1`, then the average value of X would be at least 1. Since `E[X]<1`, at least one outcome has `X<1`; integer nonnegativity forces `X=0`.
 
-The load-bearing ideas are:
+> [!thm] Probabilistic Method Method Check {#thm:graph-theory-combinatorics-probabilistic-method-method}
+> A method is valid only when its output certificate proves the requested direction.
+> [!proof]
+> The final certificate must imply the claim. A construction, obstruction, equality, upper bound, lower bound, or existence proof has a specific logical direction; using the wrong type leaves a gap.
 
-- Indicator variables turn counts into sums.
+Load-bearing ideas:
+
+- Indicator variables convert counts of bad events into expectations.
 - Linearity of expectation does not require independence.
-- First moment proves existence of a zero-bad-event outcome when expectation is below 1.
-- Alteration deletes or repairs bad structures.
-- The Lovasz local lemma handles rare, limited-dependence bad events.
+- Alteration deletes or repairs defects after a random construction.
+- Second moment controls concentration, not just average defect count.
+- Lovasz local lemma handles many rare, weakly dependent bad events.
 
-Working sequence:
+Teaching development:
 
-1. random model.
-1. indicator variables.
-1. linearity of expectation.
-1. first moment existence.
-1. alteration.
-1. second moment preview.
+A complete first-moment proof names the random experiment, defines bad-event indicators, computes or bounds their expectations, and concludes that some outcome has fewer bad events than the average.
 
-> [!example] Expected triangles {#ex:11-probabilistic-method-routine}
-> **Problem.** In G(n,p), compute the expected number of triangles.
->
-> **Setup.** Each 3-set forms a triangle with probability p^3.
->
-> **Answer.** E[triangles]=binomial(n,3)p^3.
->
-> **Check.** Indicators make the count linear.
+Alteration is useful when zero defects are too much to expect directly. Build a random object, estimate bad structures, then delete or modify a small number of vertices, edges, or choices.
 
-> [!example] Existential not universal {#ex:11-probabilistic-method-diagnostic}
-> **Problem.** A proof says E[X]=0.7, so every outcome has X=0. What is wrong?
+The symmetric local lemma, at statement level, says that if each bad event has probability at most p and depends on at most d others, then `ep(d+1)<=1` guarantees positive probability that no bad event occurs.
+
+A structural picture for the workflow:
+
+```mermaid
+flowchart LR
+  A[Random experiment] --> B[Bad-event indicators]
+  B --> C[Expectation bound]
+  C --> D{Zero or alteration?}
+  D --> E[Existence certificate]
+  D --> F[Repair then certify]
+```
+
+Worked examples:
+
+> [!example] Expected fixed points of a random permutation of n elements? {#ex:11-probabilistic-method-probabilistic-fixed-points}
+> **Problem.** Expected fixed points of a random permutation of n elements?
 >
-> **Setup.** Expectation below 1 gives at least one zero outcome for integer X.
+> **Setup.** Let `I_i=1` if i is fixed. Each has probability `1/n`.
 >
-> **Answer.** Other outcomes may still have X>0.
+> **Answer.** `E[sum I_i]=1`.
 >
-> **Check.** The first moment conclusion is existential.
+> **Check.** No independence is needed.
+
+> [!example] Show a graph with average degree d has an independent set of size at least `n/(2d)` for d>=1 by alteration sketch. {#ex:11-probabilistic-method-probabilistic-independent-set}
+> **Problem.** Show a graph with average degree d has an independent set of size at least `n/(2d)` for d>=1 by alteration sketch.
+>
+> **Setup.** Choose each vertex with probability `1/d`; expected chosen vertices is `n/d`; expected chosen edges is at most `n/d` up to constants.
+>
+> **Answer.** Delete one endpoint from each chosen edge to leave a large independent set after optimizing constants.
+>
+> **Check.** This illustrates alteration; sharper constants need a refined choice.
+
+> [!example] If expected number of monochromatic edges in a random 2-coloring is 0.7, what follows? {#ex:11-probabilistic-method-probabilistic-first-moment}
+> **Problem.** If expected number of monochromatic edges in a random 2-coloring is 0.7, what follows?
+>
+> **Setup.** The count is nonnegative integer-valued.
+>
+> **Answer.** Some coloring has zero monochromatic edges.
+>
+> **Check.** This is the first-moment zero criterion.
+
+> [!example] What must be checked before using the local lemma? {#ex:11-probabilistic-method-probabilistic-lll}
+> **Problem.** What must be checked before using the local lemma?
+>
+> **Setup.** Bound each bad-event probability and the number of dependent bad events.
+>
+> **Answer.** Then verify an inequality such as `ep(d+1)<=1`.
+>
+> **Check.** Rarity alone is insufficient.
 
 ## Working Method
 
-1. Name the exact object and target.
-2. Check the theorem or algorithm hypotheses.
-3. Carry out the count, construction, proof, or obstruction.
-4. Verify that the final certificate proves the requested direction.
-5. Test a small boundary case.
+1. Classify the object and the requested certificate.
+1. State the hypotheses before using a theorem or formula.
+1. Compute or construct with labels, order, and boundary cases visible.
+1. Verify that the certificate proves the requested direction.
+1. Test a small case or known obstruction.
 
 ## Common Failure Mode
 
-The common failure is using a topic label where a certificate is needed. The repair is to state whether the last line proves an equality, construction, upper bound, lower bound, existence statement, or impossibility statement.
+The recurring failure is a type mismatch: a computation is correct, but it proves a different claim. Repair it by naming the certificate type before the final line.
 
 ## Replies
 
-Procedures are useful only after definitions fix the object. Theorem names matter only with their hypotheses. Edge cases are not cosmetic; they often reveal the wrong model.
+Formula lists are secondary to object models. Theorem names are useful only with hypotheses. Boundary cases are part of the proof, because they expose hidden assumptions.

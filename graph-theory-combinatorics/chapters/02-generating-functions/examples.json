@@ -1,26 +1,50 @@
 [
   {
-    "id": "ex:02-generating-functions-routine",
-    "problem": "Find the OGF for triples of nonnegative integers with total n.",
-    "setup": "Each coordinate contributes 1+x+x^2+...=1/(1-x).",
+    "id": "ex:02-generating-functions-generating-functions-weak-compositions",
+    "problem": "Find `[x^9] 1/(1-x)^4`.",
+    "setup": "Use the weak-composition OGF with four parts.",
     "steps": [
-      "Identify the object and hypotheses.",
-      "Apply the chapter theorem, formula, or construction.",
-      "Verify the certificate against the original question."
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
     ],
-    "answer": "The OGF is (1-x)^(-3), and [x^n] is binomial(n+2,2).",
-    "check": "This agrees with stars-and-bars."
+    "answer": "The coefficient is `binomial(12,3)=220`.",
+    "check": "It counts four nonnegative parts summing to 9."
   },
   {
-    "id": "ex:02-generating-functions-diagnostic",
-    "problem": "Why is an EGF inappropriate for ordinary coin-change combinations?",
-    "setup": "Coin types are unlabelled and repeated denominations are allowed.",
+    "id": "ex:02-generating-functions-generating-functions-convolution",
+    "problem": "How many ways split weight 6 into a red part counted by `a_i=i+1` and blue part counted by `b_j=1`?",
+    "setup": "Use the product coefficient `sum_{i=0}^6 (i+1)`.",
     "steps": [
-      "Identify the object and hypotheses.",
-      "Apply the chapter theorem, formula, or construction.",
-      "Verify the certificate against the original question."
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
     ],
-    "answer": "Use an OGF such as 1/((1-x)(1-x^5)(1-x^10)).",
-    "check": "An EGF would introduce label factors with no coin meaning."
+    "answer": "The answer is 28.",
+    "check": "The index split is ordered: red size first, blue size second."
+  },
+  {
+    "id": "ex:02-generating-functions-generating-functions-recurrence",
+    "problem": "Solve `a_n=a_{n-1}+1`, `a_0=2`, by OGF.",
+    "setup": "Let `A=sum a_n x^n`. Then `A-2=xA+x/(1-x)`.",
+    "steps": [
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
+    ],
+    "answer": "Thus `A=2/(1-x)+x/(1-x)^2`, so `a_n=n+2`.",
+    "check": "Check small values: 2,3,4."
+  },
+  {
+    "id": "ex:02-generating-functions-generating-functions-egf-choice",
+    "problem": "Which generating function suits labelled sets of labelled blocks?",
+    "setup": "Labels must be split among blocks; ordinary multiplication would not account for label choices.",
+    "steps": [
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
+    ],
+    "answer": "Use an EGF model.",
+    "check": "This is a modeling decision before algebra."
   }
 ]

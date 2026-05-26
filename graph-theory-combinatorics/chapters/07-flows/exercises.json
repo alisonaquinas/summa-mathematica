@@ -4,40 +4,56 @@
       "type": "routine",
       "anchor": "exr:07-flows-routine",
       "difficulty": "routine",
-      "problem": "State capacity and conservation constraints.",
-      "originality_signature": "07-flows-routine-teaching-remediation",
+      "problem": "State the conservation equation at an internal vertex v.",
+      "originality_signature": "07-flows-routine-2026-05-25-remediation",
       "solution_anchor": "sol:07-flows-routine"
     },
     {
-      "type": "conceptual",
-      "anchor": "exr:07-flows-conceptual",
+      "type": "augment",
+      "anchor": "exr:07-flows-augment",
       "difficulty": "medium",
-      "problem": "What does a backward residual edge mean?",
-      "originality_signature": "07-flows-conceptual-teaching-remediation",
-      "solution_anchor": "sol:07-flows-conceptual"
+      "problem": "A residual path has capacities 5, 2, 7. How much can be augmented?",
+      "originality_signature": "07-flows-augment-2026-05-25-remediation",
+      "solution_anchor": "sol:07-flows-augment"
     },
     {
-      "type": "derivation",
-      "anchor": "exr:07-flows-derivation",
+      "type": "cut",
+      "anchor": "exr:07-flows-cut",
       "difficulty": "medium",
+      "problem": "If a displayed flow has value 6 and a cut has capacity 6, what follows?",
+      "originality_signature": "07-flows-cut-2026-05-25-remediation",
+      "solution_anchor": "sol:07-flows-cut"
+    },
+    {
+      "type": "backward",
+      "anchor": "exr:07-flows-backward",
+      "difficulty": "medium",
+      "problem": "Explain backward residual capacity on an edge carrying 4 units.",
+      "originality_signature": "07-flows-backward-2026-05-25-remediation",
+      "solution_anchor": "sol:07-flows-backward"
+    },
+    {
+      "type": "matching",
+      "anchor": "exr:07-flows-matching",
+      "difficulty": "challenge",
+      "problem": "Why does integral flow matter for matching?",
+      "originality_signature": "07-flows-matching-2026-05-25-remediation",
+      "solution_anchor": "sol:07-flows-matching"
+    },
+    {
+      "type": "proof",
+      "anchor": "exr:07-flows-proof",
+      "difficulty": "challenge",
       "problem": "Prove weak duality for flows and cuts.",
-      "originality_signature": "07-flows-derivation-teaching-remediation",
-      "solution_anchor": "sol:07-flows-derivation"
-    },
-    {
-      "type": "synthesis",
-      "anchor": "exr:07-flows-synthesis",
-      "difficulty": "medium",
-      "problem": "Describe the flow network for bipartite matching.",
-      "originality_signature": "07-flows-synthesis-teaching-remediation",
-      "solution_anchor": "sol:07-flows-synthesis"
+      "originality_signature": "07-flows-proof-2026-05-25-remediation",
+      "solution_anchor": "sol:07-flows-proof"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:07-flows-error-diagnosis",
       "difficulty": "challenge",
-      "problem": "A student sums capacities both directions across a cut. Fix it.",
-      "originality_signature": "07-flows-error-diagnosis-teaching-remediation",
+      "problem": "A student includes edges entering S in cut capacity. Correct the definition.",
+      "originality_signature": "07-flows-error-diagnosis-2026-05-25-remediation",
       "solution_anchor": "sol:07-flows-error-diagnosis"
     }
   ],
@@ -45,27 +61,37 @@
     {
       "anchor": "sol:07-flows-routine",
       "exercise_anchor": "exr:07-flows-routine",
-      "solution": "For each edge, 0<=f(e)<=c(e). At each internal vertex, inflow equals outflow."
+      "solution": "Total inflow to v equals total outflow from v."
     },
     {
-      "anchor": "sol:07-flows-conceptual",
-      "exercise_anchor": "exr:07-flows-conceptual",
-      "solution": "It allows canceling some existing flow to reroute globally."
+      "anchor": "sol:07-flows-augment",
+      "exercise_anchor": "exr:07-flows-augment",
+      "solution": "The bottleneck is 2."
     },
     {
-      "anchor": "sol:07-flows-derivation",
-      "exercise_anchor": "exr:07-flows-derivation",
-      "solution": "Net flow across any s-t cut equals flow value and is at most the sum of capacities from S to T."
+      "anchor": "sol:07-flows-cut",
+      "exercise_anchor": "exr:07-flows-cut",
+      "solution": "The flow is maximum and the cut is minimum."
     },
     {
-      "anchor": "sol:07-flows-synthesis",
-      "exercise_anchor": "exr:07-flows-synthesis",
-      "solution": "Add s to each left vertex, directed unit edges for graph edges left to right, and unit edges from right vertices to t."
+      "anchor": "sol:07-flows-backward",
+      "exercise_anchor": "exr:07-flows-backward",
+      "solution": "Up to 4 units can be canceled, so the reverse residual capacity is 4."
+    },
+    {
+      "anchor": "sol:07-flows-matching",
+      "exercise_anchor": "exr:07-flows-matching",
+      "solution": "A fractional unit across several left-right edges would not be a matching. Integral max flow with unit capacities selects whole edges."
+    },
+    {
+      "anchor": "sol:07-flows-proof",
+      "exercise_anchor": "exr:07-flows-proof",
+      "solution": "For any cut, net flow out of the source side equals the flow value and is bounded by the sum of capacities leaving that side."
     },
     {
       "anchor": "sol:07-flows-error-diagnosis",
       "exercise_anchor": "exr:07-flows-error-diagnosis",
-      "solution": "Cut capacity uses only directed edges from the source side S to sink side T."
+      "solution": "An s-t cut capacity sums capacities of directed edges from S to V-S, where s is in S and t is not."
     }
   ]
 }

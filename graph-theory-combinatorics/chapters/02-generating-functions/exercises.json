@@ -4,40 +4,56 @@
       "type": "routine",
       "anchor": "exr:02-generating-functions-routine",
       "difficulty": "routine",
-      "problem": "Compute [x^7]1/(1-x)^4.",
-      "originality_signature": "02-generating-functions-routine-teaching-remediation",
+      "problem": "Compute `[x^8](1+x+x^2)^3`.",
+      "originality_signature": "02-generating-functions-routine-2026-05-25-remediation",
       "solution_anchor": "sol:02-generating-functions-routine"
+    },
+    {
+      "type": "routine2",
+      "anchor": "exr:02-generating-functions-routine2",
+      "difficulty": "routine",
+      "problem": "Compute `[x^5] x^2/(1-x)^3`.",
+      "originality_signature": "02-generating-functions-routine2-2026-05-25-remediation",
+      "solution_anchor": "sol:02-generating-functions-routine2"
     },
     {
       "type": "conceptual",
       "anchor": "exr:02-generating-functions-conceptual",
       "difficulty": "medium",
-      "problem": "Give one test for choosing OGF rather than EGF.",
-      "originality_signature": "02-generating-functions-conceptual-teaching-remediation",
+      "problem": "Why does multiplying OGFs correspond to size addition?",
+      "originality_signature": "02-generating-functions-conceptual-2026-05-25-remediation",
       "solution_anchor": "sol:02-generating-functions-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:02-generating-functions-derivation",
       "difficulty": "medium",
-      "problem": "Use generating functions to prove sum_{i=0}^n binomial(i,2)=binomial(n+1,3).",
-      "originality_signature": "02-generating-functions-derivation-teaching-remediation",
+      "problem": "Derive the OGF for partial sums `s_n=sum_{i<=n}a_i`.",
+      "originality_signature": "02-generating-functions-derivation-2026-05-25-remediation",
       "solution_anchor": "sol:02-generating-functions-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:02-generating-functions-synthesis",
       "difficulty": "medium",
-      "problem": "Find the OGF for partitions using parts 1,3,4 and compute [x^6].",
-      "originality_signature": "02-generating-functions-synthesis-teaching-remediation",
+      "problem": "Use an OGF to count solutions to `a+b+c=10` with `a>=2` and `b` odd.",
+      "originality_signature": "02-generating-functions-synthesis-2026-05-25-remediation",
       "solution_anchor": "sol:02-generating-functions-synthesis"
+    },
+    {
+      "type": "proof",
+      "anchor": "exr:02-generating-functions-proof",
+      "difficulty": "challenge",
+      "problem": "Prove the convolution theorem by coefficient comparison.",
+      "originality_signature": "02-generating-functions-proof-2026-05-25-remediation",
+      "solution_anchor": "sol:02-generating-functions-proof"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:02-generating-functions-error-diagnosis",
       "difficulty": "challenge",
-      "problem": "A student says [x^n](A+B)=sum a_i b_{n-i}. Fix it.",
-      "originality_signature": "02-generating-functions-error-diagnosis-teaching-remediation",
+      "problem": "A student uses an OGF for labelled permutations assembled from labelled components. What is the warning?",
+      "originality_signature": "02-generating-functions-error-diagnosis-2026-05-25-remediation",
       "solution_anchor": "sol:02-generating-functions-error-diagnosis"
     }
   ],
@@ -45,27 +61,37 @@
     {
       "anchor": "sol:02-generating-functions-routine",
       "exercise_anchor": "exr:02-generating-functions-routine",
-      "solution": "The coefficient is binomial(10,3)=120."
+      "solution": "Count triples from `{0,1,2}` summing to 8. Only permutations of `(2,2,4)` fail, so impossible except `(2,2,4)` not allowed. Answer 0."
+    },
+    {
+      "anchor": "sol:02-generating-functions-routine2",
+      "exercise_anchor": "exr:02-generating-functions-routine2",
+      "solution": "This is `[x^3](1-x)^{-3}=binomial(5,2)=10`."
     },
     {
       "anchor": "sol:02-generating-functions-conceptual",
       "exercise_anchor": "exr:02-generating-functions-conceptual",
-      "solution": "Use an OGF when objects are unlabelled and size adds across components."
+      "solution": "A degree n term in a product chooses degree i from one factor and degree n-i from the other; degrees add."
     },
     {
       "anchor": "sol:02-generating-functions-derivation",
       "exercise_anchor": "exr:02-generating-functions-derivation",
-      "solution": "The OGF for binomial(n,2) is x^2/(1-x)^3. Partial sums multiply by 1/(1-x), giving x^2/(1-x)^4, whose x^n coefficient is binomial(n+1,3)."
+      "solution": "`S(x)=sum_n sum_{i<=n} a_i x^n=sum_i a_i x^i(1+x+...)=A(x)/(1-x)`."
     },
     {
       "anchor": "sol:02-generating-functions-synthesis",
       "exercise_anchor": "exr:02-generating-functions-synthesis",
-      "solution": "The OGF is 1/((1-x)(1-x^3)(1-x^4)). Solutions to a+3b+4c=6 are four, so coefficient is 4."
+      "solution": "The OGF is `x^2 * x/(1-x^2) * 1/(1-x)^2`. Coefficient is `[x^7]1/((1-x^2)(1-x)^2)=20`."
+    },
+    {
+      "anchor": "sol:02-generating-functions-proof",
+      "exercise_anchor": "exr:02-generating-functions-proof",
+      "solution": "Expand both series, group all products `a_i b_j x^{i+j}` with `i+j=n`, and sum their coefficients."
     },
     {
       "anchor": "sol:02-generating-functions-error-diagnosis",
       "exercise_anchor": "exr:02-generating-functions-error-diagnosis",
-      "solution": "That is the product rule. [x^n](A+B)=a_n+b_n; [x^n]AB=sum a_i b_{n-i}."
+      "solution": "Label distribution is not captured by ordinary multiplication alone. An EGF or a direct labelled construction is needed."
     }
   ]
 }

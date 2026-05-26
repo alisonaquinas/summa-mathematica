@@ -1,10 +1,7 @@
 # Source Map
 
-- Manifest source retained for Gate E compatibility: `graph-theory-combinatorics-repo-derived` section 1.
-- Teaching alignment sources consulted:
-  - Wilson planarity chapters
-  - Diestel companion archive
-  - Grinberg structural graph chapters
-- Load-bearing topics: planar versus plane graph, embeddings, faces, Euler formula, edge bound m<=3n-6, bipartite planar bound, K5, K3,3, subdivision obstruction, Kuratowski context.
-- Rights status: clean-room synthesis; no restricted source prose copied.
-- Audit remediation: replaces scaffold prose with source-aligned teaching, examples, and exercises.
+- Manifest source for Gate E: `graph-theory-combinatorics-repo-derived` section 9.
+- Source-backed teaching alignment: Wilson planarity chapters, Grinberg structural graph material, and Diestel minor/planarity context support embeddings, Euler formula, edge bounds, and Kuratowski-level boundaries.
+- Rights status: clean-room synthesis. No restricted source prose was copied into the chapter, examples, or solutions.
+- Normalized external-cache status: no chapter text is derived from external normalized caches. Local external PDFs are used only through repo source notes and high-level source maps unless a legally usable cache is later added.
+- Remediation status: expanded from mini-lesson to chapter-scale teaching with corrected proof logic, more worked examples, richer exercises, and explicit boundary warnings.

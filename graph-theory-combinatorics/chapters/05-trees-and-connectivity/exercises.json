@@ -4,40 +4,56 @@
       "type": "routine",
       "anchor": "exr:05-trees-and-connectivity-routine",
       "difficulty": "routine",
-      "problem": "How many edges does a forest with 12 vertices and 4 components have?",
-      "originality_signature": "05-trees-and-connectivity-routine-teaching-remediation",
+      "problem": "A forest has 12 vertices and 4 components. How many edges?",
+      "originality_signature": "05-trees-and-connectivity-routine-2026-05-25-remediation",
       "solution_anchor": "sol:05-trees-and-connectivity-routine"
     },
     {
-      "type": "conceptual",
-      "anchor": "exr:05-trees-and-connectivity-conceptual",
-      "difficulty": "medium",
-      "problem": "Why does a cycle edge fail to be a bridge?",
-      "originality_signature": "05-trees-and-connectivity-conceptual-teaching-remediation",
-      "solution_anchor": "sol:05-trees-and-connectivity-conceptual"
-    },
-    {
-      "type": "derivation",
-      "anchor": "exr:05-trees-and-connectivity-derivation",
+      "type": "proof",
+      "anchor": "exr:05-trees-and-connectivity-proof",
       "difficulty": "medium",
       "problem": "Prove every connected graph has a spanning tree.",
-      "originality_signature": "05-trees-and-connectivity-derivation-teaching-remediation",
-      "solution_anchor": "sol:05-trees-and-connectivity-derivation"
+      "originality_signature": "05-trees-and-connectivity-proof-2026-05-25-remediation",
+      "solution_anchor": "sol:05-trees-and-connectivity-proof"
+    },
+    {
+      "type": "bridge",
+      "anchor": "exr:05-trees-and-connectivity-bridge",
+      "difficulty": "medium",
+      "problem": "Give a graph with a bridge and a cycle.",
+      "originality_signature": "05-trees-and-connectivity-bridge-2026-05-25-remediation",
+      "solution_anchor": "sol:05-trees-and-connectivity-bridge"
+    },
+    {
+      "type": "cut",
+      "anchor": "exr:05-trees-and-connectivity-cut",
+      "difficulty": "medium",
+      "problem": "Can an endpoint of a path be a cut vertex?",
+      "originality_signature": "05-trees-and-connectivity-cut-2026-05-25-remediation",
+      "solution_anchor": "sol:05-trees-and-connectivity-cut"
     },
     {
       "type": "synthesis",
       "anchor": "exr:05-trees-and-connectivity-synthesis",
-      "difficulty": "medium",
-      "problem": "A graph has 7 vertices, 6 edges, and two components. Can it be a forest?",
-      "originality_signature": "05-trees-and-connectivity-synthesis-teaching-remediation",
+      "difficulty": "challenge",
+      "problem": "A connected graph has 7 vertices and 8 edges. Must it contain a cycle?",
+      "originality_signature": "05-trees-and-connectivity-synthesis-2026-05-25-remediation",
       "solution_anchor": "sol:05-trees-and-connectivity-synthesis"
+    },
+    {
+      "type": "connectivity",
+      "anchor": "exr:05-trees-and-connectivity-connectivity",
+      "difficulty": "challenge",
+      "problem": "Explain the difference between edge connectivity and vertex connectivity.",
+      "originality_signature": "05-trees-and-connectivity-connectivity-2026-05-25-remediation",
+      "solution_anchor": "sol:05-trees-and-connectivity-connectivity"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:05-trees-and-connectivity-error-diagnosis",
       "difficulty": "challenge",
-      "problem": "A student says every cut vertex is incident to a bridge. Give a counterexample.",
-      "originality_signature": "05-trees-and-connectivity-error-diagnosis-teaching-remediation",
+      "problem": "A proof says a graph with `n-1` edges is a tree. What hypothesis is missing?",
+      "originality_signature": "05-trees-and-connectivity-error-diagnosis-2026-05-25-remediation",
       "solution_anchor": "sol:05-trees-and-connectivity-error-diagnosis"
     }
   ],
@@ -45,27 +61,37 @@
     {
       "anchor": "sol:05-trees-and-connectivity-routine",
       "exercise_anchor": "exr:05-trees-and-connectivity-routine",
-      "solution": "A forest has n-c edges, so 12-4=8."
+      "solution": "Each component tree contributes vertices minus one. Total edges `12-4=8`."
     },
     {
-      "anchor": "sol:05-trees-and-connectivity-conceptual",
-      "exercise_anchor": "exr:05-trees-and-connectivity-conceptual",
-      "solution": "The rest of the cycle gives an alternate path after the edge is deleted."
+      "anchor": "sol:05-trees-and-connectivity-proof",
+      "exercise_anchor": "exr:05-trees-and-connectivity-proof",
+      "solution": "If a connected graph has a cycle, delete one cycle edge; connectedness remains. Repeat until acyclic."
     },
     {
-      "anchor": "sol:05-trees-and-connectivity-derivation",
-      "exercise_anchor": "exr:05-trees-and-connectivity-derivation",
-      "solution": "Repeatedly delete an edge from a cycle. Connectedness remains, and the finite process ends with a connected acyclic spanning subgraph."
+      "anchor": "sol:05-trees-and-connectivity-bridge",
+      "exercise_anchor": "exr:05-trees-and-connectivity-bridge",
+      "solution": "Take a triangle and attach a pendant edge to one triangle vertex. The pendant edge is a bridge."
+    },
+    {
+      "anchor": "sol:05-trees-and-connectivity-cut",
+      "exercise_anchor": "exr:05-trees-and-connectivity-cut",
+      "solution": "No. Removing an endpoint leaves a shorter connected path."
     },
     {
       "anchor": "sol:05-trees-and-connectivity-synthesis",
       "exercise_anchor": "exr:05-trees-and-connectivity-synthesis",
-      "solution": "No. A forest with 7 vertices and 2 components has 5 edges."
+      "solution": "Yes. A connected acyclic graph on 7 vertices would have 6 edges; extra edges force a cycle."
+    },
+    {
+      "anchor": "sol:05-trees-and-connectivity-connectivity",
+      "exercise_anchor": "exr:05-trees-and-connectivity-connectivity",
+      "solution": "Edge connectivity deletes edges; vertex connectivity deletes vertices. They can differ because vertices remove all incident edges at once."
     },
     {
       "anchor": "sol:05-trees-and-connectivity-error-diagnosis",
       "exercise_anchor": "exr:05-trees-and-connectivity-error-diagnosis",
-      "solution": "Two triangles sharing one vertex have a cut vertex but no bridge."
+      "solution": "Connectedness or acyclicity. A disconnected forest can have fewer than `n-1` edges."
     }
   ]
 }

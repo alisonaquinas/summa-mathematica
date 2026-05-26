@@ -4,68 +4,94 @@
       "type": "routine",
       "anchor": "exr:01-counting-principles-routine",
       "difficulty": "routine",
-      "problem": "Count 4-letter strings over {a,b,c,d,e} with exactly one repeated letter and three distinct letters total.",
-      "originality_signature": "01-counting-principles-routine-teaching-remediation",
+      "problem": "Count 6-letter strings over `{a,b,c,d}` with exactly two `a` symbols.",
+      "originality_signature": "01-counting-principles-routine-2026-05-25-remediation",
       "solution_anchor": "sol:01-counting-principles-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:01-counting-principles-conceptual",
       "difficulty": "medium",
-      "problem": "Why is binomial(n,k) wrong for passwords using k distinct symbols in sequence?",
-      "originality_signature": "01-counting-principles-conceptual-teaching-remediation",
+      "problem": "Explain why `binomial(10,3)3!` counts ordered triples of distinct elements from a 10-set.",
+      "originality_signature": "01-counting-principles-conceptual-2026-05-25-remediation",
       "solution_anchor": "sol:01-counting-principles-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:01-counting-principles-derivation",
       "difficulty": "medium",
-      "problem": "Prove k*binomial(n,k)=n*binomial(n-1,k-1).",
-      "originality_signature": "01-counting-principles-derivation-teaching-remediation",
+      "problem": "Prove `r binomial(n,r)=(n-r+1)binomial(n,r-1)` by counting incidences.",
+      "originality_signature": "01-counting-principles-derivation-2026-05-25-remediation",
       "solution_anchor": "sol:01-counting-principles-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:01-counting-principles-synthesis",
       "difficulty": "medium",
-      "problem": "Count subsets of {1,...,10} that contain 1 or 2 but not both 9 and 10.",
-      "originality_signature": "01-counting-principles-synthesis-teaching-remediation",
+      "problem": "Count nonnegative solutions to `a+b+c+d=11` with `a>=3` and `b` even.",
+      "originality_signature": "01-counting-principles-synthesis-2026-05-25-remediation",
       "solution_anchor": "sol:01-counting-principles-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:01-counting-principles-error-diagnosis",
       "difficulty": "challenge",
-      "problem": "A solution counts positive solutions to x+y+z=12 as binomial(14,2). Correct it.",
-      "originality_signature": "01-counting-principles-error-diagnosis-teaching-remediation",
+      "problem": "A solution counts committees with a chair by `binomial(n,k)`. Find the missing factor.",
+      "originality_signature": "01-counting-principles-error-diagnosis-2026-05-25-remediation",
       "solution_anchor": "sol:01-counting-principles-error-diagnosis"
+    },
+    {
+      "type": "proof",
+      "anchor": "exr:01-counting-principles-proof",
+      "difficulty": "challenge",
+      "problem": "Use complements to count subsets of a 12-set that contain at least one of three named elements.",
+      "originality_signature": "01-counting-principles-proof-2026-05-25-remediation",
+      "solution_anchor": "sol:01-counting-principles-proof"
+    },
+    {
+      "type": "boundary",
+      "anchor": "exr:01-counting-principles-boundary",
+      "difficulty": "medium",
+      "problem": "Why does stars-and-bars fail for distinct positive parts without extra work?",
+      "originality_signature": "01-counting-principles-boundary-2026-05-25-remediation",
+      "solution_anchor": "sol:01-counting-principles-boundary"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:01-counting-principles-routine",
       "exercise_anchor": "exr:01-counting-principles-routine",
-      "solution": "Choose the repeated letter in 5 ways, the other two letters in binomial(4,2) ways, the repeated positions in binomial(4,2) ways, and order the remaining two letters in 2 ways. Total 360."
+      "solution": "Choose the two positions for `a`; fill the other four positions with `{b,c,d}`. Total `binomial(6,2)3^4=1215`."
     },
     {
       "anchor": "sol:01-counting-principles-conceptual",
       "exercise_anchor": "exr:01-counting-principles-conceptual",
-      "solution": "binomial(n,k) forgets order. The password count is n(n-1)...(n-k+1)."
+      "solution": "Choose the underlying 3-set, then order its elements. Every ordered triple has exactly one underlying set and one ordering."
     },
     {
       "anchor": "sol:01-counting-principles-derivation",
       "exercise_anchor": "exr:01-counting-principles-derivation",
-      "solution": "Count pairs (S,s), where S is a k-subset of an n-set and s is in S, in two ways."
+      "solution": "Count pairs `(S,T)` where `T` is an `(r-1)`-subset of `S` and `S` is an r-subset. Choose `S` then omitted element, or choose `T` then the new element."
     },
     {
       "anchor": "sol:01-counting-principles-synthesis",
       "exercise_anchor": "exr:01-counting-principles-synthesis",
-      "solution": "Subsets containing 1 or 2: 2^10-2^8=768. Those also containing 9 and 10: 2^8-2^6=192. Answer 576."
+      "solution": "Set `a'=a-3`. For each even `b=2j`, count `a'+c+d=8-2j`, for `j=0..4`. Sum `binomial(10,2)+binomial(8,2)+binomial(6,2)+binomial(4,2)+binomial(2,2)=95`."
     },
     {
       "anchor": "sol:01-counting-principles-error-diagnosis",
       "exercise_anchor": "exr:01-counting-principles-error-diagnosis",
-      "solution": "That counts nonnegative solutions. Set x=x_prime+1, y=y_prime+1, z=z_prime+1. Then x_prime+y_prime+z_prime=9, so answer binomial(11,2)=55."
+      "solution": "After choosing the k-person committee, choose one of its k members as chair. The count is `k binomial(n,k)`."
+    },
+    {
+      "anchor": "sol:01-counting-principles-proof",
+      "exercise_anchor": "exr:01-counting-principles-proof",
+      "solution": "There are `2^12` subsets total. Avoiding all three named elements leaves `2^9`. Answer `2^12-2^9=3584`."
+    },
+    {
+      "anchor": "sol:01-counting-principles-boundary",
+      "exercise_anchor": "exr:01-counting-principles-boundary",
+      "solution": "Stars-and-bars allows equal parts. Distinctness is a global inequality condition, so the bars model no longer gives a one-to-one representation."
     }
   ]
 }

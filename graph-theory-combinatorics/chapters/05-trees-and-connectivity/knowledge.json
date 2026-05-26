@@ -12,10 +12,17 @@
       "deps": [
         "def:graph-theory-combinatorics-trees-and-connectivity"
       ]
+    },
+    {
+      "id": "thm:graph-theory-combinatorics-trees-and-connectivity-method",
+      "deps": [
+        "def:graph-theory-combinatorics-trees-and-connectivity"
+      ]
     }
   ],
   "exports": [
     "def:graph-theory-combinatorics-trees-and-connectivity",
-    "thm:graph-theory-combinatorics-trees-and-connectivity-test"
+    "thm:graph-theory-combinatorics-trees-and-connectivity-test",
+    "thm:graph-theory-combinatorics-trees-and-connectivity-method"
   ]
 }

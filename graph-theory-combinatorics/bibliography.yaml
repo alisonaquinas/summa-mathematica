@@ -8,5 +8,5 @@ graph-theory-combinatorics-repo-derived:
   source_role: conceptual-spine
   rights_class: repo-derived
   license: repository-owned
-  access_date: '2026-05-21'
-  note: Repository-owned clean-room source notes.
+  access_date: '2026-05-25'
+  note: Repository-owned clean-room source notes, updated after the 2026-05-25 teaching audit. External graph/combinatorics texts are boundary references in source maps, not copied prose.

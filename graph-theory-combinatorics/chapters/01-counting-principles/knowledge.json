@@ -12,10 +12,17 @@
       "deps": [
         "def:graph-theory-combinatorics-counting-principles"
       ]
+    },
+    {
+      "id": "thm:graph-theory-combinatorics-counting-principles-method",
+      "deps": [
+        "def:graph-theory-combinatorics-counting-principles"
+      ]
     }
   ],
   "exports": [
     "def:graph-theory-combinatorics-counting-principles",
-    "thm:graph-theory-combinatorics-counting-principles-test"
+    "thm:graph-theory-combinatorics-counting-principles-test",
+    "thm:graph-theory-combinatorics-counting-principles-method"
   ]
 }

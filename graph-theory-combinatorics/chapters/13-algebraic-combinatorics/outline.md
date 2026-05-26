@@ -11,10 +11,10 @@ Teach algebraic combinatorics with definitions, theorem statements, proofs, work
 - degree matrices
 - eigenvalue certificates
 - regular graphs
-- strongly regular graph context
 - posets
 - Mobius inversion
-- symmetric functions and RSK survey boundary
+- Boolean-lattice inclusion-exclusion as Mobius inversion
+- symmetric functions and RSK as survey boundaries only
 
 ## Transfer Checks
 

@@ -2,89 +2,116 @@
 title: Recurrence Relations
 status: tested
 sources:
-  - graph-theory-combinatorics-repo-derived §1
+  - graph-theory-combinatorics-repo-derived §3
 kg_deps:
   def:graph-theory-combinatorics-recurrence-relations: []
   thm:graph-theory-combinatorics-recurrence-relations-test:
     - def:graph-theory-combinatorics-recurrence-relations
+  thm:graph-theory-combinatorics-recurrence-relations-method:
+    - def:graph-theory-combinatorics-recurrence-relations
 exports:
   - def:graph-theory-combinatorics-recurrence-relations
   - thm:graph-theory-combinatorics-recurrence-relations-test
+  - thm:graph-theory-combinatorics-recurrence-relations-method
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How does a recurrence become a complete counting solution?
+How does a recurrence determine a sequence, and how can we solve or verify it?
 
 ## Objections
 
-One objection treats this as a pattern-matching topic. Another treats the theorem name as a substitute for hypotheses. A third postpones edge cases until after the answer.
+1. Initial values look like bookkeeping rather than hypotheses.
+2. The characteristic equation may seem to solve every recurrence.
+3. A closed form may look correct without small-value checks.
 
 ## On The Contrary
 
-A teachable solution states the object, the hypotheses, the construction, and the certificate that proves the required conclusion.
+A reliable solution begins by naming the object, the hypotheses, and the certificate the final line must provide.
 
 ## Main Answer
 
 > [!def] Recurrence Relations Core Definition {#def:graph-theory-combinatorics-recurrence-relations}
-> A recurrence defines later sequence terms from earlier terms. It is complete only with a domain and enough initial values to start every backward reference.
+> A recurrence relation defines later terms from earlier terms; its order and initial conditions are part of the data, not afterthoughts.
 
 > [!thm] Recurrence Relations Main Theorem {#thm:graph-theory-combinatorics-recurrence-relations-test}
-> If a_n=p a_{n-1}+q a_{n-2} and r^2-pr-q has distinct roots r1,r2, then a_n=alpha r1^n+beta r2^n for constants set by a_0,a_1.
+> For `a_n=c_1 a_{n-1}+c_2 a_{n-2}` with distinct characteristic roots r and s, every solution has form `A r^n+B s^n`, with A and B fixed by two initial values.
 > [!proof]
-> Substitute r^n into the recurrence to get r^2-pr-q=0. Each root sequence satisfies the
-> recurrence, and linearity preserves solutions. Distinct roots make the two initial
-> equations determine alpha and beta.
+> Substituting `r^n` gives the characteristic equation `r^2-c_1 r-c_2=0`, so each root gives a solution. Linearity lets combinations remain solutions. Two initial values determine A and B because the resulting two-by-two system has determinant `s-r`, nonzero for distinct roots.
 
-The load-bearing ideas are:
+> [!thm] Recurrence Relations Method Check {#thm:graph-theory-combinatorics-recurrence-relations-method}
+> A method is valid only when its output certificate proves the requested direction.
+> [!proof]
+> The final certificate must imply the claim. A construction, obstruction, equality, upper bound, lower bound, or existence proof has a specific logical direction; using the wrong type leaves a gap.
 
-- A recurrence needs initial conditions.
-- Combinatorial recurrences come from disjoint last-step cases.
-- Characteristic roots solve homogeneous linear recurrences.
-- Generating functions turn shifts into algebra.
-- Small n checks catch bad indexing.
+Load-bearing ideas:
 
-Working sequence:
+- Order tells how many initial conditions are required.
+- Repeated roots require polynomial factors such as `n r^n`.
+- Nonhomogeneous recurrences need a particular solution plus the homogeneous solution.
+- Combinatorial recurrences should come from a last-step or first-step decomposition.
+- OGFs turn many recurrences into algebraic equations.
 
-1. recurrences from decompositions.
-1. initial conditions.
-1. first-order iteration.
-1. characteristic equations.
-1. generating-function solution.
-1. Fibonacci tilings.
+Teaching development:
 
-> [!example] Domino-square tilings {#ex:03-recurrence-relations-routine}
-> **Problem.** Count tilings of a 2 by n board by vertical dominoes and 2 by 2 squares.
->
-> **Setup.** The last piece is a domino after size n-1 or a square after size n-2.
->
-> **Answer.** a_n=a_{n-1}+a_{n-2}, a_0=1, a_1=1, so a_5=8.
->
-> **Check.** The last-piece cases are disjoint and exhaustive.
+A recurrence is not complete until its starting window is fixed. The same rule `a_n=a_{n-1}+a_{n-2}` gives many sequences depending on `a_0,a_1`.
 
-> [!example] Nonhomogeneous trap {#ex:03-recurrence-relations-diagnostic}
-> **Problem.** A recurrence a_n=2a_{n-1}+1, a_0=0, is solved as a_n=2^n. What failed?
+Repeated roots are a common boundary case. If the characteristic polynomial has `(t-r)^2`, the homogeneous solutions are `r^n` and `n r^n`, not two copies of `r^n`.
+
+For `a_n=a_{n-1}+n`, summing first differences may be cleaner than characteristic roots. Method selection follows the structure of the recurrence.
+
+Worked examples:
+
+> [!example] Solve `a_n=3a_{n-1}-2a_{n-2}`, `a_0=1`, `a_1=4`. {#ex:03-recurrence-relations-recurrences-fibonacci-style}
+> **Problem.** Solve `a_n=3a_{n-1}-2a_{n-2}`, `a_0=1`, `a_1=4`.
 >
-> **Setup.** Substitution gives 2^n=2*2^(n-1), missing the +1.
+> **Setup.** Roots are 1 and 2, so `a_n=A+B2^n`. Initial values give `A+B=1`, `A+2B=4`.
 >
-> **Answer.** The correct solution is a_n=2^n-1.
+> **Answer.** `B=3`, `A=-2`; hence `a_n=-2+3*2^n`.
 >
-> **Check.** Always substitute the closed form back.
+> **Check.** Check `a_2=10`, matching `3*4-2*1`.
+
+> [!example] Solve homogeneous shape with characteristic `(t-2)^2`. {#ex:03-recurrence-relations-recurrences-repeated-root}
+> **Problem.** Solve homogeneous shape with characteristic `(t-2)^2`.
+>
+> **Setup.** Use `a_n=(A+Bn)2^n`.
+>
+> **Answer.** Initial values determine A and B.
+>
+> **Check.** The extra factor n replaces the missing second root.
+
+> [!example] Let `a_n` count binary strings of length n with no adjacent 1s. {#ex:03-recurrence-relations-recurrences-modeling}
+> **Problem.** Let `a_n` count binary strings of length n with no adjacent 1s.
+>
+> **Setup.** A valid string ends in 0 after any valid length `n-1` string, or ends in 10 after any valid length `n-2` string.
+>
+> **Answer.** `a_n=a_{n-1}+a_{n-2}` with `a_0=1`, `a_1=2`.
+>
+> **Check.** The two cases are disjoint and exhaustive.
+
+> [!example] Find the OGF for `a_n=2a_{n-1}`, `a_0=3`. {#ex:03-recurrence-relations-recurrences-ogf}
+> **Problem.** Find the OGF for `a_n=2a_{n-1}`, `a_0=3`.
+>
+> **Setup.** Let `A=sum a_n x^n`; then `A-3=2xA`.
+>
+> **Answer.** `A=3/(1-2x)`.
+>
+> **Check.** Coefficient extraction gives `a_n=3*2^n`.
 
 ## Working Method
 
-1. Name the exact object and target.
-2. Check the theorem or algorithm hypotheses.
-3. Carry out the count, construction, proof, or obstruction.
-4. Verify that the final certificate proves the requested direction.
-5. Test a small boundary case.
+1. Classify the object and the requested certificate.
+1. State the hypotheses before using a theorem or formula.
+1. Compute or construct with labels, order, and boundary cases visible.
+1. Verify that the certificate proves the requested direction.
+1. Test a small case or known obstruction.
 
 ## Common Failure Mode
 
-The common failure is using a topic label where a certificate is needed. The repair is to state whether the last line proves an equality, construction, upper bound, lower bound, existence statement, or impossibility statement.
+The recurring failure is a type mismatch: a computation is correct, but it proves a different claim. Repair it by naming the certificate type before the final line.
 
 ## Replies
 
-Procedures are useful only after definitions fix the object. Theorem names matter only with their hypotheses. Edge cases are not cosmetic; they often reveal the wrong model.
+Formula lists are secondary to object models. Theorem names are useful only with hypotheses. Boundary cases are part of the proof, because they expose hidden assumptions.

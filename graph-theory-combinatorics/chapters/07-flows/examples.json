@@ -1,26 +1,50 @@
 [
   {
-    "id": "ex:07-flows-routine",
-    "problem": "Edges are s->a cap 3, s->b cap 2, a->t cap 2, b->t cap 3, a->b cap 1. Find a max flow.",
-    "setup": "Send 2 on s-a-t, 2 on s-b-t, and 1 on s-a-b-t.",
+    "id": "ex:07-flows-flows-augmenting-table",
+    "problem": "Run two augmentations on paths `s-a-t` capacity 2 and `s-b-t` capacity 2.",
+    "setup": "First send 2 on `s-a-t`; then send 2 on `s-b-t`.",
     "steps": [
-      "Identify the object and hypotheses.",
-      "Apply the chapter theorem, formula, or construction.",
-      "Verify the certificate against the original question."
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
     ],
-    "answer": "Flow value is 5; cut {s} has capacity 5.",
-    "check": "Flow equals cut capacity, so it is maximum."
+    "answer": "Flow value is 4.",
+    "check": "Cut `{s}` has capacity 4, so the flow is maximum."
   },
   {
-    "id": "ex:07-flows-diagnostic",
-    "problem": "Why does one saturated path not prove a flow maximum?",
-    "setup": "Other residual paths, possibly using backward edges, may remain.",
+    "id": "ex:07-flows-flows-backward-edge",
+    "problem": "Why can a residual graph contain edge `v->u` when original edge is `u->v`?",
+    "setup": "If some flow uses `u->v`, reducing it frees capacity for a different route.",
     "steps": [
-      "Identify the object and hypotheses.",
-      "Apply the chapter theorem, formula, or construction.",
-      "Verify the certificate against the original question."
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
     ],
-    "answer": "Optimality requires no residual s-t path or a matching cut.",
-    "check": "Local saturation is not a global certificate."
+    "answer": "The backward edge records cancelable flow.",
+    "check": "It is not a new original capacity."
+  },
+  {
+    "id": "ex:07-flows-flows-cut-bound",
+    "problem": "A cut S has outgoing capacities 3, 5, and 1. What does it prove?",
+    "setup": "Every flow is at most the cut capacity.",
+    "steps": [
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
+    ],
+    "answer": "Flow value is at most 9.",
+    "check": "It proves optimality only if a flow of value 9 is displayed."
+  },
+  {
+    "id": "ex:07-flows-flows-matching",
+    "problem": "How does a size k bipartite matching appear in the flow network?",
+    "setup": "Each matched edge carries one unit from source through a left vertex to a right vertex and sink.",
+    "steps": [
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
+    ],
+    "answer": "The flow value is k.",
+    "check": "Capacity 1 enforces vertex-disjoint matching edges."
   }
 ]

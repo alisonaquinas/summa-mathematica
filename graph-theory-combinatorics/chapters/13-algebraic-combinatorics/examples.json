@@ -1,26 +1,50 @@
 [
   {
-    "id": "ex:13-algebraic-combinatorics-routine",
-    "problem": "Write A1 for path P3.",
-    "setup": "With vertices 1-2-3, row sums are 1,2,1.",
+    "id": "ex:13-algebraic-combinatorics-algebraic-adjacency",
+    "problem": "For path `1-2-3`, compute `A1`.",
+    "setup": "Row sums are degrees 1, 2, 1.",
     "steps": [
-      "Identify the object and hypotheses.",
-      "Apply the chapter theorem, formula, or construction.",
-      "Verify the certificate against the original question."
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
     ],
-    "answer": "A1=(1,2,1), the degree vector.",
-    "check": "P3 is not regular, so this is not a scalar multiple of 1."
+    "answer": "`A1=(1,2,1)`.",
+    "check": "The graph is not regular, so 1 is not an eigenvector direction."
   },
   {
-    "id": "ex:13-algebraic-combinatorics-diagnostic",
-    "problem": "A student says every graph has its degree as an eigenvalue. What failed?",
-    "setup": "Nonregular graphs have no single degree.",
+    "id": "ex:13-algebraic-combinatorics-algebraic-regular",
+    "problem": "For cycle `C_5`, what eigenvalue comes from the all-ones vector?",
+    "setup": "Every vertex has degree 2.",
     "steps": [
-      "Identify the object and hypotheses.",
-      "Apply the chapter theorem, formula, or construction.",
-      "Verify the certificate against the original question."
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
     ],
-    "answer": "The theorem requires regularity.",
-    "check": "A1 must be a scalar multiple of 1."
+    "answer": "`A1=2*1`, so 2 is an eigenvalue.",
+    "check": "Regularity is the hypothesis."
+  },
+  {
+    "id": "ex:13-algebraic-combinatorics-algebraic-mobius-boolean",
+    "problem": "If `f(S)=sum_{T subset S}g(T)`, recover `g({a,b})`.",
+    "setup": "Use Boolean Mobius signs.",
+    "steps": [
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
+    ],
+    "answer": "`g(ab)=f(ab)-f(a)-f(b)+f(empty)`.",
+    "check": "This is inclusion-exclusion as inversion."
+  },
+  {
+    "id": "ex:13-algebraic-combinatorics-algebraic-incidence",
+    "problem": "What does `M M^T` record for a point-block incidence matrix M?",
+    "setup": "Entry `(i,j)` counts blocks containing both points i and j.",
+    "steps": [
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
+    ],
+    "answer": "Diagonal entries are replications; off-diagonal entries are pair incidences.",
+    "check": "For a BIBD, these values are controlled."
   }
 ]

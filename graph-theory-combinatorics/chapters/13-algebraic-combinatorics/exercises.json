@@ -4,40 +4,56 @@
       "type": "routine",
       "anchor": "exr:13-algebraic-combinatorics-routine",
       "difficulty": "routine",
-      "problem": "Find the all-ones eigenvalue for C6.",
-      "originality_signature": "13-algebraic-combinatorics-routine-teaching-remediation",
+      "problem": "Compute `A1` for star `K_{1,4}`.",
+      "originality_signature": "13-algebraic-combinatorics-routine-2026-05-25-remediation",
       "solution_anchor": "sol:13-algebraic-combinatorics-routine"
     },
     {
-      "type": "conceptual",
-      "anchor": "exr:13-algebraic-combinatorics-conceptual",
+      "type": "regular",
+      "anchor": "exr:13-algebraic-combinatorics-regular",
       "difficulty": "medium",
-      "problem": "What does incidence matrix entry M_{pB}=1 mean?",
-      "originality_signature": "13-algebraic-combinatorics-conceptual-teaching-remediation",
-      "solution_anchor": "sol:13-algebraic-combinatorics-conceptual"
+      "problem": "Why does every d-regular graph have d as an adjacency eigenvalue?",
+      "originality_signature": "13-algebraic-combinatorics-regular-2026-05-25-remediation",
+      "solution_anchor": "sol:13-algebraic-combinatorics-regular"
     },
     {
-      "type": "derivation",
-      "anchor": "exr:13-algebraic-combinatorics-derivation",
+      "type": "mobius",
+      "anchor": "exr:13-algebraic-combinatorics-mobius",
       "difficulty": "medium",
-      "problem": "Prove A1 is the degree vector for any simple graph.",
-      "originality_signature": "13-algebraic-combinatorics-derivation-teaching-remediation",
-      "solution_anchor": "sol:13-algebraic-combinatorics-derivation"
+      "problem": "On a chain `0<1<2`, compute `mu(0,2)`.",
+      "originality_signature": "13-algebraic-combinatorics-mobius-2026-05-25-remediation",
+      "solution_anchor": "sol:13-algebraic-combinatorics-mobius"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:13-algebraic-combinatorics-synthesis",
+      "type": "boolean",
+      "anchor": "exr:13-algebraic-combinatorics-boolean",
       "difficulty": "medium",
-      "problem": "If g(n)=sum_{d|n}f(d), f(1)=1, f(2)=2, f(3)=3, and g(6)=12, find f(6).",
-      "originality_signature": "13-algebraic-combinatorics-synthesis-teaching-remediation",
-      "solution_anchor": "sol:13-algebraic-combinatorics-synthesis"
+      "problem": "Invert `f(S)=sum_{T subset S}g(T)` for a 1-element set.",
+      "originality_signature": "13-algebraic-combinatorics-boolean-2026-05-25-remediation",
+      "solution_anchor": "sol:13-algebraic-combinatorics-boolean"
+    },
+    {
+      "type": "incidence",
+      "anchor": "exr:13-algebraic-combinatorics-incidence",
+      "difficulty": "challenge",
+      "problem": "For a BIBD incidence matrix M, describe off-diagonal entries of `M M^T`.",
+      "originality_signature": "13-algebraic-combinatorics-incidence-2026-05-25-remediation",
+      "solution_anchor": "sol:13-algebraic-combinatorics-incidence"
+    },
+    {
+      "type": "boundary",
+      "anchor": "exr:13-algebraic-combinatorics-boundary",
+      "difficulty": "challenge",
+      "problem": "What is the role of symmetric functions in this chapter?",
+      "originality_signature": "13-algebraic-combinatorics-boundary-2026-05-25-remediation",
+      "solution_anchor": "sol:13-algebraic-combinatorics-boundary"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:13-algebraic-combinatorics-error-diagnosis",
       "difficulty": "challenge",
-      "problem": "A student assumes an incidence matrix is square. Fix it.",
-      "originality_signature": "13-algebraic-combinatorics-error-diagnosis-teaching-remediation",
+      "problem": "A student says every graph has its degree as an eigenvalue. Correct the claim.",
+      "originality_signature": "13-algebraic-combinatorics-error-diagnosis-2026-05-25-remediation",
       "solution_anchor": "sol:13-algebraic-combinatorics-error-diagnosis"
     }
   ],
@@ -45,27 +61,37 @@
     {
       "anchor": "sol:13-algebraic-combinatorics-routine",
       "exercise_anchor": "exr:13-algebraic-combinatorics-routine",
-      "solution": "C6 is 2-regular, so the eigenvalue is 2."
+      "solution": "The vector is `(4,1,1,1,1)` after listing the center first."
     },
     {
-      "anchor": "sol:13-algebraic-combinatorics-conceptual",
-      "exercise_anchor": "exr:13-algebraic-combinatorics-conceptual",
-      "solution": "Point p lies in block B."
+      "anchor": "sol:13-algebraic-combinatorics-regular",
+      "exercise_anchor": "exr:13-algebraic-combinatorics-regular",
+      "solution": "Each row sum is d, so multiplying by the all-ones vector gives `d1`."
     },
     {
-      "anchor": "sol:13-algebraic-combinatorics-derivation",
-      "exercise_anchor": "exr:13-algebraic-combinatorics-derivation",
-      "solution": "The ith row sum counts neighbors of vertex i, which is deg(i)."
+      "anchor": "sol:13-algebraic-combinatorics-mobius",
+      "exercise_anchor": "exr:13-algebraic-combinatorics-mobius",
+      "solution": "The recursion gives `mu(0,0)=1`, `mu(0,1)=-1`, and `mu(0,0)+mu(0,1)+mu(0,2)=0`, so `mu(0,2)=0`."
     },
     {
-      "anchor": "sol:13-algebraic-combinatorics-synthesis",
-      "exercise_anchor": "exr:13-algebraic-combinatorics-synthesis",
-      "solution": "12=1+2+3+f(6), so f(6)=6."
+      "anchor": "sol:13-algebraic-combinatorics-boolean",
+      "exercise_anchor": "exr:13-algebraic-combinatorics-boolean",
+      "solution": "`g(empty)=f(empty)` and `g({a})=f({a})-f(empty)`."
+    },
+    {
+      "anchor": "sol:13-algebraic-combinatorics-incidence",
+      "exercise_anchor": "exr:13-algebraic-combinatorics-incidence",
+      "solution": "They equal lambda, because every pair of distinct points lies in lambda blocks."
+    },
+    {
+      "anchor": "sol:13-algebraic-combinatorics-boundary",
+      "exercise_anchor": "exr:13-algebraic-combinatorics-boundary",
+      "solution": "They are source-backed onward vocabulary for partitions/tableaux and RSK, not a full developed theory here."
     },
     {
       "anchor": "sol:13-algebraic-combinatorics-error-diagnosis",
       "exercise_anchor": "exr:13-algebraic-combinatorics-error-diagnosis",
-      "solution": "It is point-by-block, so it is square only when numbers of points and blocks match."
+      "solution": "Only regular graphs have one common degree d satisfying `A1=d1`; nonregular graphs have a degree vector instead."
     }
   ]
 }

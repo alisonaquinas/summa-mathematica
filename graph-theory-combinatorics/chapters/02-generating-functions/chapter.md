@@ -2,88 +2,126 @@
 title: Generating Functions
 status: tested
 sources:
-  - graph-theory-combinatorics-repo-derived §1
+  - graph-theory-combinatorics-repo-derived §2
 kg_deps:
   def:graph-theory-combinatorics-generating-functions: []
   thm:graph-theory-combinatorics-generating-functions-test:
     - def:graph-theory-combinatorics-generating-functions
+  thm:graph-theory-combinatorics-generating-functions-method:
+    - def:graph-theory-combinatorics-generating-functions
 exports:
   - def:graph-theory-combinatorics-generating-functions
   - thm:graph-theory-combinatorics-generating-functions-test
+  - thm:graph-theory-combinatorics-generating-functions-method
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-When does a sequence become easier to study as a power series?
+How can a power series store a whole counting sequence and make operations visible?
 
 ## Objections
 
-One objection treats this as a pattern-matching topic. Another treats the theorem name as a substitute for hypotheses. A third postpones edge cases until after the answer.
+1. A generating function may look like analytic calculus rather than counting.
+2. Ordinary and exponential generating functions may look interchangeable.
+3. Coefficient extraction can hide the combinatorial operation being used.
 
 ## On The Contrary
 
-A teachable solution states the object, the hypotheses, the construction, and the certificate that proves the required conclusion.
+A reliable solution begins by naming the object, the hypotheses, and the certificate the final line must provide.
 
 ## Main Answer
 
 > [!def] Generating Functions Core Definition {#def:graph-theory-combinatorics-generating-functions}
-> The OGF of a sequence a_n is A(x)=sum a_n x^n. The EGF is E(x)=sum a_n x^n/n!. OGFs fit unlabelled additive size; EGFs fit labelled structures.
+> An ordinary generating function for a sequence `a_n` is `A(x)=sum a_n x^n`; an exponential generating function is `sum a_n x^n/n!` and is used when labels are distributed among components.
 
 > [!thm] Generating Functions Main Theorem {#thm:graph-theory-combinatorics-generating-functions-test}
-> If A(x)=sum a_n x^n and B(x)=sum b_n x^n, then [x^n]A(x)B(x)=sum_{i=0}^n a_i b_{n-i}.
+> If `A(x)=sum a_n x^n` and `B(x)=sum b_n x^n`, then the coefficient of `x^n` in `A(x)B(x)` is `sum_{i=0}^n a_i b_{n-i}`.
 > [!proof]
-> A term contributing x^n chooses x^i from A and x^(n-i) from B. Summing over all i
-> gives the coefficient. This is formal-series algebra, so convergence is irrelevant.
+> A term of degree n in the product must choose degree i from A and degree n-i from B. For each i this contributes `a_i b_{n-i}` choices. The possible i are disjoint, so the coefficient is their sum.
 
-The load-bearing ideas are:
+> [!thm] Generating Functions Method Check {#thm:graph-theory-combinatorics-generating-functions-method}
+> A method is valid only when its output certificate proves the requested direction.
+> [!proof]
+> The final certificate must imply the claim. A construction, obstruction, equality, upper bound, lower bound, or existence proof has a specific logical direction; using the wrong type leaves a gap.
 
-- Coefficient extraction writes a_n=[x^n]A(x).
-- Products encode splitting total size among independent components.
-- 1/(1-x)^r counts weak compositions into r parts.
-- EGFs divide by n! to handle labelled objects.
-- Rational OGFs often encode constant-coefficient recurrences.
+Load-bearing ideas:
 
-Working sequence:
+- OGFs track unlabelled size addition and ordered decomposition.
+- EGFs track labelled decomposition where labels are split among components.
+- Multiplication means combine structures whose sizes add.
+- Division by `1-x` forms partial sums.
+- A recurrence often becomes an algebraic equation for the generating function.
 
-1. formal power series.
-1. ordinary generating functions.
-1. exponential generating functions.
-1. coefficient extraction.
-1. rational OGFs.
-1. products as choices.
+Teaching development:
 
-> [!example] Weak compositions by OGF {#ex:02-generating-functions-routine}
-> **Problem.** Find the OGF for triples of nonnegative integers with total n.
->
-> **Setup.** Each coordinate contributes 1+x+x^2+...=1/(1-x).
->
-> **Answer.** The OGF is (1-x)^(-3), and [x^n] is binomial(n+2,2).
->
-> **Check.** This agrees with stars-and-bars.
+The series is formal unless analytic convergence is part of the problem. Algebraic manipulation is justified coefficient by coefficient, so finite coefficient extraction remains meaningful even when no numeric value for x is chosen.
 
-> [!example] Wrong generating function type {#ex:02-generating-functions-diagnostic}
-> **Problem.** Why is an EGF inappropriate for ordinary coin-change combinations?
+The OGF for weak compositions into k parts is `(1-x)^{-k}` because each part contributes `1+x+x^2+...`. Thus `[x^n](1-x)^{-k}=binomial(n+k-1,k-1)`.
+
+For labelled sets of components, EGFs carry label choices automatically. This book uses the EGF idea only at entry level; deeper species theory and symmetric functions are flagged as boundary topics.
+
+A structural picture for the workflow:
+
+```mermaid
+flowchart LR
+  A[Sequence a_n] --> B[OGF A(x)]
+  B --> C[Algebraic operation]
+  C --> D[Coefficient extraction]
+  D --> E[Count or recurrence]
+```
+
+Worked examples:
+
+> [!example] Find `[x^9] 1/(1-x)^4`. {#ex:02-generating-functions-generating-functions-weak-compositions}
+> **Problem.** Find `[x^9] 1/(1-x)^4`.
 >
-> **Setup.** Coin types are unlabelled and repeated denominations are allowed.
+> **Setup.** Use the weak-composition OGF with four parts.
 >
-> **Answer.** Use an OGF such as 1/((1-x)(1-x^5)(1-x^10)).
+> **Answer.** The coefficient is `binomial(12,3)=220`.
 >
-> **Check.** An EGF would introduce label factors with no coin meaning.
+> **Check.** It counts four nonnegative parts summing to 9.
+
+> [!example] How many ways split weight 6 into a red part counted by `a_i=i+1` and blue part counted by `b_j=1`? {#ex:02-generating-functions-generating-functions-convolution}
+> **Problem.** How many ways split weight 6 into a red part counted by `a_i=i+1` and blue part counted by `b_j=1`?
+>
+> **Setup.** Use the product coefficient `sum_{i=0}^6 (i+1)`.
+>
+> **Answer.** The answer is 28.
+>
+> **Check.** The index split is ordered: red size first, blue size second.
+
+> [!example] Solve `a_n=a_{n-1}+1`, `a_0=2`, by OGF. {#ex:02-generating-functions-generating-functions-recurrence}
+> **Problem.** Solve `a_n=a_{n-1}+1`, `a_0=2`, by OGF.
+>
+> **Setup.** Let `A=sum a_n x^n`. Then `A-2=xA+x/(1-x)`.
+>
+> **Answer.** Thus `A=2/(1-x)+x/(1-x)^2`, so `a_n=n+2`.
+>
+> **Check.** Check small values: 2,3,4.
+
+> [!example] Which generating function suits labelled sets of labelled blocks? {#ex:02-generating-functions-generating-functions-egf-choice}
+> **Problem.** Which generating function suits labelled sets of labelled blocks?
+>
+> **Setup.** Labels must be split among blocks; ordinary multiplication would not account for label choices.
+>
+> **Answer.** Use an EGF model.
+>
+> **Check.** This is a modeling decision before algebra.
 
 ## Working Method
 
-1. Name the exact object and target.
-2. Check the theorem or algorithm hypotheses.
-3. Carry out the count, construction, proof, or obstruction.
-4. Verify that the final certificate proves the requested direction.
-5. Test a small boundary case.
+1. Classify the object and the requested certificate.
+1. State the hypotheses before using a theorem or formula.
+1. Compute or construct with labels, order, and boundary cases visible.
+1. Verify that the certificate proves the requested direction.
+1. Test a small case or known obstruction.
 
 ## Common Failure Mode
 
-The common failure is using a topic label where a certificate is needed. The repair is to state whether the last line proves an equality, construction, upper bound, lower bound, existence statement, or impossibility statement.
+The recurring failure is a type mismatch: a computation is correct, but it proves a different claim. Repair it by naming the certificate type before the final line.
 
 ## Replies
 
-Procedures are useful only after definitions fix the object. Theorem names matter only with their hypotheses. Edge cases are not cosmetic; they often reveal the wrong model.
+Formula lists are secondary to object models. Theorem names are useful only with hypotheses. Boundary cases are part of the proof, because they expose hidden assumptions.

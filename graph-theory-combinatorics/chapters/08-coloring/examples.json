@@ -1,26 +1,50 @@
 [
   {
-    "id": "ex:08-coloring-routine",
-    "problem": "Compute chi(C5).",
-    "setup": "C5 is odd, so it is not bipartite and needs at least 3 colors. A coloring 1,2,1,2,3 works.",
+    "id": "ex:08-coloring-coloring-c5",
+    "problem": "Find `chi(C_5)`.",
+    "setup": "An odd cycle is not bipartite, so at least 3 colors; a direct 3-coloring exists.",
     "steps": [
-      "Identify the object and hypotheses.",
-      "Apply the chapter theorem, formula, or construction.",
-      "Verify the certificate against the original question."
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
     ],
-    "answer": "chi(C5)=3.",
+    "answer": "`chi(C_5)=3`.",
     "check": "Upper and lower certificates match."
   },
   {
-    "id": "ex:08-coloring-diagnostic",
-    "problem": "A greedy order uses 4 colors on a graph with maximum degree 3. Does that prove chi=4?",
-    "setup": "No. It proves only that this greedy run used 4 colors.",
+    "id": "ex:08-coloring-coloring-greedy",
+    "problem": "A greedy order uses 4 colors. What is proved?",
+    "setup": "It displays a 4-coloring.",
     "steps": [
-      "Identify the object and hypotheses.",
-      "Apply the chapter theorem, formula, or construction.",
-      "Verify the certificate against the original question."
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
     ],
-    "answer": "A lower-bound certificate is still needed.",
-    "check": "Algorithm output has a logical direction."
+    "answer": "`chi(G)<=4` only.",
+    "check": "No lower bound follows from greedy failure."
+  },
+  {
+    "id": "ex:08-coloring-coloring-polynomial-tree",
+    "problem": "Count proper k-colorings of a path on 4 vertices.",
+    "setup": "Choose first color k ways; each next vertex has `k-1` choices.",
+    "steps": [
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
+    ],
+    "answer": "`k(k-1)^3`.",
+    "check": "This is the tree formula."
+  },
+  {
+    "id": "ex:08-coloring-coloring-edge-boundary",
+    "problem": "Is edge coloring the same as vertex coloring of the same graph?",
+    "setup": "No. Edge coloring assigns colors to edges sharing endpoints; it is vertex coloring of the line graph.",
+    "steps": [
+      "Name the object and certificate type.",
+      "Apply the specific theorem, construction, or counting model.",
+      "Check the result against a boundary case or obstruction."
+    ],
+    "answer": "Use the correct model.",
+    "check": "Vizing-type bounds belong to edge coloring."
   }
 ]

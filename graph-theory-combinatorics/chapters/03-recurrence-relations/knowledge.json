@@ -12,10 +12,17 @@
       "deps": [
         "def:graph-theory-combinatorics-recurrence-relations"
       ]
+    },
+    {
+      "id": "thm:graph-theory-combinatorics-recurrence-relations-method",
+      "deps": [
+        "def:graph-theory-combinatorics-recurrence-relations"
+      ]
     }
   ],
   "exports": [
     "def:graph-theory-combinatorics-recurrence-relations",
-    "thm:graph-theory-combinatorics-recurrence-relations-test"
+    "thm:graph-theory-combinatorics-recurrence-relations-test",
+    "thm:graph-theory-combinatorics-recurrence-relations-method"
   ]
 }

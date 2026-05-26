@@ -12,10 +12,17 @@
       "deps": [
         "def:graph-theory-combinatorics-coloring"
       ]
+    },
+    {
+      "id": "thm:graph-theory-combinatorics-coloring-method",
+      "deps": [
+        "def:graph-theory-combinatorics-coloring"
+      ]
     }
   ],
   "exports": [
     "def:graph-theory-combinatorics-coloring",
-    "thm:graph-theory-combinatorics-coloring-test"
+    "thm:graph-theory-combinatorics-coloring-test",
+    "thm:graph-theory-combinatorics-coloring-method"
   ]
 }

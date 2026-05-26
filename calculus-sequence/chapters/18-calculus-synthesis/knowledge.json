@@ -30,5 +30,12 @@
     "def:calculus-sequence-calculus-synthesis",
     "def:calculus-sequence-calculus-synthesis-map",
     "thm:calculus-sequence-calculus-synthesis-test"
+  ],
+  "dependencies": [
+    "def:calculus-sequence-derivative-at-a-point",
+    "def:calculus-sequence-definite-integral",
+    "def:calculus-sequence-gradient",
+    "def:calculus-sequence-line-integral-vector",
+    "def:calculus-sequence-flux-integral"
   ]
 }

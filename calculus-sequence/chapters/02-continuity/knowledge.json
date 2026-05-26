@@ -69,5 +69,10 @@
     "thm:calculus-sequence-continuity-test",
     "thm:calculus-sequence-continuity-laws",
     "thm:calculus-sequence-intermediate-value-theorem"
+  ],
+  "dependencies": [
+    "def:calculus-sequence-limit",
+    "def:calculus-sequence-one-sided-limit",
+    "def:calculus-sequence-infinite-limit"
   ]
 }

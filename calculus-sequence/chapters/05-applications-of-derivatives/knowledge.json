@@ -64,5 +64,10 @@
     "def:calculus-sequence-linearization",
     "def:calculus-sequence-related-rates-model",
     "thm:calculus-sequence-applications-of-derivatives-test"
+  ],
+  "dependencies": [
+    "def:calculus-sequence-derivative-function",
+    "def:calculus-sequence-differentiability",
+    "def:calculus-sequence-standard-function-rules"
   ]
 }

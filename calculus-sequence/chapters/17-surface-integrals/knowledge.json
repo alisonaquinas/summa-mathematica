@@ -49,5 +49,10 @@
     "def:calculus-sequence-flux-integral",
     "thm:calculus-sequence-surface-integral-test",
     "thm:calculus-sequence-surface-integrals-test"
+  ],
+  "dependencies": [
+    "def:calculus-sequence-vector-fields",
+    "def:calculus-sequence-multiple-integrals",
+    "def:calculus-sequence-line-integrals"
   ]
 }

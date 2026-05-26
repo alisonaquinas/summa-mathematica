@@ -59,5 +59,10 @@
     "def:calculus-sequence-differentiability",
     "thm:calculus-sequence-differentiability-implies-continuity",
     "thm:calculus-sequence-derivative-meaning-test"
+  ],
+  "dependencies": [
+    "def:calculus-sequence-average-rate-of-change",
+    "def:calculus-sequence-limit",
+    "def:calculus-sequence-continuity"
   ]
 }

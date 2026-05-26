@@ -56,5 +56,10 @@
     "def:calculus-sequence-coordinate-multiple-integrals",
     "def:calculus-sequence-multiple-integral-application",
     "thm:calculus-sequence-multiple-integrals-test"
+  ],
+  "dependencies": [
+    "def:calculus-sequence-definite-integral",
+    "def:calculus-sequence-vectors-and-space",
+    "def:calculus-sequence-partial-derivatives"
   ]
 }

@@ -48,5 +48,10 @@
     "def:calculus-sequence-conservative-field",
     "thm:calculus-sequence-fundamental-theorem-line-integrals",
     "thm:calculus-sequence-line-integrals-test"
+  ],
+  "dependencies": [
+    "def:calculus-sequence-vector-fields",
+    "def:calculus-sequence-parametric-and-polar",
+    "def:calculus-sequence-definite-integral"
   ]
 }

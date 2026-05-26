@@ -72,5 +72,10 @@
     "def:calculus-sequence-average-value",
     "thm:calculus-sequence-ftc-setup",
     "thm:calculus-sequence-integral-meaning-test"
+  ],
+  "dependencies": [
+    "def:calculus-sequence-limit",
+    "def:calculus-sequence-continuity",
+    "def:calculus-sequence-average-rate-of-change"
   ]
 }

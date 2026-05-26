@@ -40,5 +40,10 @@
     "def:calculus-sequence-series",
     "def:calculus-sequence-convergence-test",
     "thm:calculus-sequence-sequences-and-series-test"
+  ],
+  "dependencies": [
+    "def:calculus-sequence-limit",
+    "def:calculus-sequence-improper-integral",
+    "def:calculus-sequence-integral-techniques"
   ]
 }

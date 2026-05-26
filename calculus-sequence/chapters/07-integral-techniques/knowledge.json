@@ -50,5 +50,10 @@
     "def:calculus-sequence-partial-fractions",
     "def:calculus-sequence-improper-integral-check",
     "thm:calculus-sequence-integral-techniques-test"
+  ],
+  "dependencies": [
+    "def:calculus-sequence-definite-integral",
+    "thm:calculus-sequence-ftc-setup",
+    "def:calculus-sequence-derivative-rule"
   ]
 }

@@ -49,5 +49,10 @@
     "def:calculus-sequence-taylor-series",
     "def:calculus-sequence-series-error-control",
     "thm:calculus-sequence-power-series-test"
+  ],
+  "dependencies": [
+    "def:calculus-sequence-sequences-and-series",
+    "thm:calculus-sequence-sequences-and-series-test",
+    "def:calculus-sequence-derivative-rules"
   ]
 }

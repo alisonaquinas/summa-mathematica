@@ -40,5 +40,10 @@
     "def:calculus-sequence-volume-model",
     "def:calculus-sequence-physical-accumulation",
     "thm:calculus-sequence-applications-of-integrals-test"
+  ],
+  "dependencies": [
+    "def:calculus-sequence-definite-integral",
+    "def:calculus-sequence-average-value",
+    "thm:calculus-sequence-ftc-setup"
   ]
 }

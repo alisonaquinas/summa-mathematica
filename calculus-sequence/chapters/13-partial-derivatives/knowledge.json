@@ -50,5 +50,10 @@
     "def:calculus-sequence-tangent-plane",
     "def:calculus-sequence-lagrange-multiplier",
     "thm:calculus-sequence-partial-derivatives-test"
+  ],
+  "dependencies": [
+    "def:calculus-sequence-derivative-at-a-point",
+    "def:calculus-sequence-continuity",
+    "def:calculus-sequence-vectors-and-space"
   ]
 }

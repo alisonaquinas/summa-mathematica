@@ -66,5 +66,10 @@
     "def:calculus-sequence-divergence",
     "def:calculus-sequence-curl",
     "thm:calculus-sequence-vector-fields-test"
+  ],
+  "dependencies": [
+    "def:calculus-sequence-vectors-and-space",
+    "def:calculus-sequence-partial-derivatives",
+    "def:calculus-sequence-gradient"
   ]
 }

@@ -74,5 +74,10 @@
     "def:calculus-sequence-standard-function-rules",
     "def:calculus-sequence-implicit-differentiation",
     "thm:calculus-sequence-derivative-rules-test"
+  ],
+  "dependencies": [
+    "def:calculus-sequence-derivative-at-a-point",
+    "def:calculus-sequence-derivative-function",
+    "def:calculus-sequence-derivative-notation"
   ]
 }

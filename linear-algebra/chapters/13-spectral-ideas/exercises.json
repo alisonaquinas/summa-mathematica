@@ -33,6 +33,22 @@
       "solution_anchor": "sol:spectral-ideas-synthesis"
     },
     {
+      "type": "calculation",
+      "anchor": "exr:spectral-ideas-svd",
+      "difficulty": "medium",
+      "problem": "For `A=[0 2; 0 0]`, compute `A^T A`, find the singular values, and name one right singular direction for the nonzero singular value.",
+      "originality_signature": "linear-algebra-spectral-ideas-svd",
+      "solution_anchor": "sol:spectral-ideas-svd"
+    },
+    {
+      "type": "application",
+      "anchor": "exr:spectral-ideas-pca",
+      "difficulty": "medium",
+      "problem": "A centered data matrix has singular values `5`, `3`, and `0`. What proportion of squared variation is captured by the first two principal directions?",
+      "originality_signature": "linear-algebra-spectral-ideas-pca",
+      "solution_anchor": "sol:spectral-ideas-pca"
+    },
+    {
       "type": "error-diagnosis",
       "anchor": "exr:spectral-ideas-error-diagnosis",
       "difficulty": "challenge",
@@ -61,6 +77,16 @@
       "anchor": "sol:spectral-ideas-synthesis",
       "exercise_anchor": "exr:spectral-ideas-synthesis",
       "solution": "It is indefinite because one eigenvalue is positive and one is negative."
+    },
+    {
+      "anchor": "sol:spectral-ideas-svd",
+      "exercise_anchor": "exr:spectral-ideas-svd",
+      "solution": "`A^T A=[0 0; 0 4]`. Its eigenvalues are `4` and `0`, so the singular values are `2` and `0`. A right singular direction for the nonzero singular value is `e_2=(0,1)`, since `Ae_2=(2,0)` has length `2`."
+    },
+    {
+      "anchor": "sol:spectral-ideas-pca",
+      "exercise_anchor": "exr:spectral-ideas-pca",
+      "solution": "The squared singular values are `25`, `9`, and `0`, with total `34`. The first two principal directions capture `(25+9)/34=1`, so they capture all squared variation in this rank-two data set."
     },
     {
       "anchor": "sol:spectral-ideas-error-diagnosis",

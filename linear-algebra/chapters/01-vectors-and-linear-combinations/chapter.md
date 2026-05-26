@@ -37,6 +37,10 @@ coordinate calculation, and the column form of a linear system.
 > scaled by numbers. A linear combination of `v_1,...,v_k` is a vector of the
 > form `c_1 v_1 + ... + c_k v_k`.
 
+> [!def] Span Membership {#def:vectors-and-linear-combinations-span-membership}
+> A vector `b` is in the span of `v_1,...,v_k` exactly when some choice of
+> coefficients builds it: `b=c_1v_1+...+c_kv_k`.
+
 A vector in this chapter can be pictured as a displacement arrow, stored as a
 column such as `(3,-1,4)`, or treated abstractly as an element of a vector
 space. The representation changes, but the two operations do not: vectors add

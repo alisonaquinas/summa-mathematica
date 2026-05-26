@@ -33,6 +33,30 @@
       "solution_anchor": "sol:linear-algebra-synthesis-synthesis"
     },
     {
+      "type": "application",
+      "anchor": "exr:linear-algebra-synthesis-markov",
+      "difficulty": "medium",
+      "problem": "For `P=[0.6 0.2; 0.4 0.8]`, route the problem of finding a steady distribution, compute it, and reject one wrong method.",
+      "originality_signature": "linear-algebra-linear-algebra-synthesis-markov",
+      "solution_anchor": "sol:linear-algebra-synthesis-markov"
+    },
+    {
+      "type": "application",
+      "anchor": "exr:linear-algebra-synthesis-compression",
+      "difficulty": "medium",
+      "problem": "A centered data or image matrix has singular values `4`, `2`, and `1`. What squared-energy share is kept by a rank-two approximation, and why is determinant routing irrelevant?",
+      "originality_signature": "linear-algebra-linear-algebra-synthesis-compression",
+      "solution_anchor": "sol:linear-algebra-synthesis-compression"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:linear-algebra-synthesis-coordinate",
+      "difficulty": "medium",
+      "problem": "In basis `B=((2,1),(1,1))`, convert `[v]_B=(3,-1)` to standard coordinates, then verify in the original basis notation.",
+      "originality_signature": "linear-algebra-linear-algebra-synthesis-coordinate",
+      "solution_anchor": "sol:linear-algebra-synthesis-coordinate"
+    },
+    {
       "type": "error-diagnosis",
       "anchor": "exr:linear-algebra-synthesis-error-diagnosis",
       "difficulty": "challenge",
@@ -61,6 +85,21 @@
       "anchor": "sol:linear-algebra-synthesis-synthesis",
       "exercise_anchor": "exr:linear-algebra-synthesis-synthesis",
       "solution": "Use SVD/PCA routing, because rectangular matrices need singular vectors and singular values rather than ordinary eigenvalue diagonalization."
+    },
+    {
+      "anchor": "sol:linear-algebra-synthesis-markov",
+      "exercise_anchor": "exr:linear-algebra-synthesis-markov",
+      "solution": "Route to `Px=x` plus normalization. From `(P-I)x=0`, `-0.4x_1+0.2x_2=0`, so `x_2=2x_1`. Normalizing gives `(1/3,2/3)`. Reject determinant routing because invertibility does not answer the steady-state question."
+    },
+    {
+      "anchor": "sol:linear-algebra-synthesis-compression",
+      "exercise_anchor": "exr:linear-algebra-synthesis-compression",
+      "solution": "Squared singular values are `16`, `4`, and `1`. Rank two keeps `(16+4)/(16+4+1)=20/21`. Determinant routing is irrelevant because compression asks for dominant stretch directions and may involve rectangular matrices."
+    },
+    {
+      "anchor": "sol:linear-algebra-synthesis-coordinate",
+      "exercise_anchor": "exr:linear-algebra-synthesis-coordinate",
+      "solution": "Use the basis matrix `P=[2 1; 1 1]`. Then `v=P(3,-1)^T=(5,2)`. Verification: `3(2,1)-1(1,1)=(5,2)`."
     },
     {
       "anchor": "sol:linear-algebra-synthesis-error-diagnosis",

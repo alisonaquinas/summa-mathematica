@@ -1,6 +1,6 @@
 # Book test report — `linear-algebra`
 
-**Generated:** 2026-05-24T22:01:36+00:00
+**Generated:** 2026-05-26T14:12:18+00:00
 
 ## Gate A (build/render)
 
@@ -97,14 +97,9 @@ All checks passed.
 
 | source | listed in book? | referenced by chapters | load-bearing covered? |
 |--------|----------------|----------------------|----------------------|
-| linear-algebra-repo-derived | yes | yes | n/a |
-
-## Warnings
-- WARNING: no source-notes file found for family 'summa-linear-algebra' (expected summa-linear-algebra-source-notes.md); skipping load-bearing check
+| linear-algebra-repo-derived | yes | yes | yes |
 
 All checks passed.
-
-WARNING: no source-notes file found for family 'summa-linear-algebra' (expected summa-linear-algebra-source-notes.md); skipping load-bearing check
 ```
 
 ## Aquinas Style

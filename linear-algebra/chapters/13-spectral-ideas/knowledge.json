@@ -4,6 +4,18 @@
     {
       "id": "def:linear-algebra-spectral-ideas",
       "deps": []
+    },
+    {
+      "id": "def:spectral-ideas-svd",
+      "deps": [
+        "def:linear-algebra-spectral-ideas"
+      ]
+    },
+    {
+      "id": "def:spectral-ideas-pca",
+      "deps": [
+        "def:spectral-ideas-svd"
+      ]
     }
   ],
   "theorems": [
@@ -14,8 +26,16 @@
       ]
     }
   ],
+  "dependencies": [
+    "09-eigenvalues",
+    "10-diagonalization",
+    "11-inner-products",
+    "12-orthogonality"
+  ],
   "exports": [
     "def:linear-algebra-spectral-ideas",
+    "def:spectral-ideas-svd",
+    "def:spectral-ideas-pca",
     "thm:linear-algebra-spectral-ideas-test"
   ]
 }

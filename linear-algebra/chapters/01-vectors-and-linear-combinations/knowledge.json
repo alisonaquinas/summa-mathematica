@@ -4,6 +4,12 @@
     {
       "id": "def:linear-algebra-vectors-and-linear-combinations",
       "deps": []
+    },
+    {
+      "id": "def:vectors-and-linear-combinations-span-membership",
+      "deps": [
+        "def:linear-algebra-vectors-and-linear-combinations"
+      ]
     }
   ],
   "theorems": [
@@ -16,6 +22,7 @@
   ],
   "exports": [
     "def:linear-algebra-vectors-and-linear-combinations",
+    "def:vectors-and-linear-combinations-span-membership",
     "thm:linear-algebra-vectors-and-linear-combinations-test"
   ]
 }

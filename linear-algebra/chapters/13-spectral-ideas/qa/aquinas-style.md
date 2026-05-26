@@ -11,4 +11,7 @@ score: 18/20
 - replies: replies match all objections.
 - logical flow: concepts build toward computation and verification.
 - voice: impersonal mathematical exposition.
-- term control: symmetric matrix, orthogonal eigenvectors, spectral theorem, quadratic form are distinguished.
+- term control: symmetric matrix, orthogonal eigenvectors, spectral theorem,
+  quadratic form, SVD, singular value, and PCA variance share are distinguished.
+- remediation note: the chapter now includes actual SVD and PCA computations,
+  so the bridge is taught rather than merely named.

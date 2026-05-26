@@ -22,5 +22,30 @@
     ],
     "answer": "Both eigenvalues are positive, so the form is positive definite.",
     "check": "The form is positive on every nonzero vector."
+  },
+  {
+    "id": "ex:spectral-ideas-small-svd",
+    "problem": "Find an SVD-style description of `A=[3 0; 0 1]` and explain the geometry.",
+    "setup": "Use `A^T A` because singular values come from its eigenvalues.",
+    "steps": [
+      "Compute `A^T A=[9 0; 0 1]`.",
+      "Read off right singular vectors `e_1,e_2`.",
+      "Take square roots to get singular values `3` and `1`.",
+      "Check that `Ae_1=3e_1` and `Ae_2=e_2`."
+    ],
+    "answer": "One SVD is `U=I`, `Sigma=[3 0; 0 1]`, `V=I`; the map stretches horizontally by `3` and vertically by `1`.",
+    "check": "`U Sigma V^T=A`, and both direction matrices are orthonormal."
+  },
+  {
+    "id": "ex:spectral-ideas-pca-variance",
+    "problem": "A centered data matrix has singular values `6` and `2`. Find the first principal variance share.",
+    "setup": "PCA variance shares use squared singular values.",
+    "steps": [
+      "Square the singular values to get `36` and `4`.",
+      "Add total squared variation `36+4=40`.",
+      "Divide the leading contribution by the total: `36/40`."
+    ],
+    "answer": "The first principal direction captures `0.9`, or `90%`, of the squared variation.",
+    "check": "The share is between `0` and `1` and matches the dominance of the leading singular value."
   }
 ]

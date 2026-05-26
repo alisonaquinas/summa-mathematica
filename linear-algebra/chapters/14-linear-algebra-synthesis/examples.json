@@ -12,6 +12,19 @@
     "check": "`A^T(b-Ax)=0`."
   },
   {
+    "id": "ex:linear-algebra-synthesis-network-flow",
+    "problem": "For incidence matrix `B=[1 -1 0; 0 1 -1; -1 0 1]`, decide whether `Bx=(1,-1,0)` is feasible.",
+    "setup": "Route to column-space feasibility and conservation, not determinant-only testing.",
+    "steps": [
+      "Check that the demand entries sum to `0`.",
+      "Solve the three balance equations.",
+      "Find one flow `x=(1,0,1)`.",
+      "Substitute back into `Bx`."
+    ],
+    "answer": "The demand is feasible; `x=(1,0,1)` gives `Bx=(1,-1,0)`.",
+    "check": "Direct multiplication verifies the net imbalance."
+  },
+  {
     "id": "ex:linear-algebra-synthesis-square-routing",
     "problem": "For `A=[4 1; 2 3]`, choose tools for invertibility, invariant directions, and powers.",
     "setup": "Use determinant, eigenvalues, and diagonalization.",
@@ -22,5 +35,41 @@
     ],
     "answer": "`det(A)=10`, eigenvectors are `(1,1)` and `(1,-2)`, and `A^k=PD^kP^{-1}` with matching `P,D`.",
     "check": "`AP=PD` verifies the routing."
+  },
+  {
+    "id": "ex:linear-algebra-synthesis-markov",
+    "problem": "For `P=[0.8 0.3; 0.2 0.7]`, find the steady distribution.",
+    "setup": "Route to the eigenvector equation `Px=x` with normalization.",
+    "steps": [
+      "Solve `(P-I)x=0`.",
+      "Use `x_1=1.5x_2`.",
+      "Normalize the entries to sum to `1`."
+    ],
+    "answer": "The steady distribution is `(3/5,2/5)`.",
+    "check": "`P(3/5,2/5)^T=(3/5,2/5)^T` and the entries sum to `1`."
+  },
+  {
+    "id": "ex:linear-algebra-synthesis-compression",
+    "problem": "For image block `A=[3 0; 0 1]`, choose the rank-one approximation direction.",
+    "setup": "Route to SVD because compression keeps largest singular directions.",
+    "steps": [
+      "Read singular values `3` and `1`.",
+      "Keep the direction belonging to singular value `3`.",
+      "Form the rank-one approximation `[3 0; 0 0]`."
+    ],
+    "answer": "Keep the horizontal singular direction; the rank-one model preserves `9/10` of squared energy.",
+    "check": "The discarded singular value contributes only `1` of total squared energy `10`."
+  },
+  {
+    "id": "ex:linear-algebra-synthesis-coordinate-capstone",
+    "problem": "In basis `B=((1,1),(1,-1))`, convert `[v]_B=(2,3)` to standard coordinates.",
+    "setup": "Route to basis-matrix coordinate conversion.",
+    "steps": [
+      "Form `P=[1 1; 1 -1]`.",
+      "Compute `v=P[v]_B`.",
+      "Verify by recombining basis vectors."
+    ],
+    "answer": "`v=(5,-1)`.",
+    "check": "`2(1,1)+3(1,-1)=(5,-1)`."
   }
 ]

@@ -4,6 +4,12 @@
     {
       "id": "def:linear-algebra-linear-algebra-synthesis",
       "deps": []
+    },
+    {
+      "id": "def:linear-algebra-method-router",
+      "deps": [
+        "def:linear-algebra-linear-algebra-synthesis"
+      ]
     }
   ],
   "theorems": [
@@ -14,8 +20,16 @@
       ]
     }
   ],
+  "dependencies": [
+    "02-systems-and-elimination",
+    "07-rank-nullity",
+    "10-diagonalization",
+    "12-orthogonality",
+    "13-spectral-ideas"
+  ],
   "exports": [
     "def:linear-algebra-linear-algebra-synthesis",
+    "def:linear-algebra-method-router",
     "thm:linear-algebra-linear-algebra-synthesis-test"
   ]
 }

@@ -48,12 +48,30 @@ become transparent: if `A=QDQ^T` and `y=Q^T x`, then `x^T A x=y^T D y`, so the
 signs of eigenvalues classify the form as positive definite, negative
 definite, indefinite, or semidefinite.
 
-Singular value decomposition is the rectangular analogue. Every `m x n`
-matrix has a factorization `A=U Sigma V^T` with orthonormal columns in `U` and
-`V` and nonnegative singular values on `Sigma`. SVD describes domain
-directions, output directions, and stretch factors. PCA uses eigenvectors of a
-covariance matrix, or equivalently singular vectors of centered data, to find
-orthogonal directions of greatest variance.
+> [!def] Singular Value Decomposition {#def:spectral-ideas-svd}
+> A singular value decomposition writes an `m x n` matrix as
+> `A=U Sigma V^T`, where the columns of `V` are orthonormal input directions,
+> the columns of `U` are orthonormal output directions, and the nonnegative
+> diagonal entries of `Sigma` are stretch factors.
+
+SVD is the rectangular analogue of orthogonal diagonalization. It does not ask
+for `Ax=lambda x`, which only makes sense for square maps from a space to
+itself. Instead it asks which orthogonal input directions are stretched into
+orthogonal output directions. The singular values are the square roots of the
+eigenvalues of `A^T A`; the right singular vectors are eigenvectors of
+`A^T A`.
+
+> [!def] Principal Component Routing {#def:spectral-ideas-pca}
+> PCA chooses orthogonal directions in centered data that maximize variance.
+> Equivalently, it applies the spectral theorem to the sample covariance
+> matrix or uses the right singular vectors of the centered data matrix.
+
+The PCA bridge is source-aligned but still first-course: it is just
+orthogonality plus variance. If a centered data matrix has singular values
+`sigma_1 >= sigma_2 >= ...`, then the first principal direction captures the
+largest share of squared length, and the ratio
+`sigma_1^2/(sigma_1^2+sigma_2^2+...)` reports the one-dimensional explained
+variance in this simplified setting.
 
 ### Load-Bearing Concepts
 
@@ -105,6 +123,47 @@ orthogonal directions of greatest variance.
 >
 > **Check.** The form is positive for every nonzero vector.
 
+> [!example] A Small SVD Computation {#ex:spectral-ideas-small-svd}
+> **Problem.** Find an SVD-style description of `A=[3 0; 0 1]` and explain
+> what it says geometrically.
+>
+> **Setup.** Since `A` is already diagonal with positive entries, inspect
+> `A^T A`.
+>
+> **Steps.**
+>
+> 1. Compute `A^T A=[9 0; 0 1]`.
+> 2. The eigenvectors are `e_1=(1,0)` and `e_2=(0,1)`.
+> 3. The singular values are `sqrt(9)=3` and `sqrt(1)=1`.
+> 4. Because `Ae_1=3e_1` and `Ae_2=e_2`, the left singular directions are
+>    also `e_1` and `e_2`.
+>
+> **Answer.** One SVD is `A=U Sigma V^T` with `U=I`, `V=I`, and
+> `Sigma=[3 0; 0 1]`. The map stretches the horizontal direction by `3` and
+> the vertical direction by `1`.
+>
+> **Check.** `U Sigma V^T=[3 0; 0 1]`, and the columns of `U` and `V` are
+> orthonormal.
+
+> [!example] PCA From A Centered Data Matrix {#ex:spectral-ideas-pca-variance}
+> **Problem.** A centered data matrix has singular values `6` and `2`. What
+> fraction of total squared variation is captured by the first principal
+> direction?
+>
+> **Setup.** PCA variance shares are computed from squared singular values.
+>
+> **Steps.**
+>
+> 1. Square the singular values: `6^2=36` and `2^2=4`.
+> 2. Add total squared variation: `36+4=40`.
+> 3. Divide the leading squared singular value by the total.
+>
+> **Answer.** The first principal direction captures `36/40=0.9`, or `90%`,
+> of the squared variation.
+>
+> **Check.** The answer is a proportion between `0` and `1`, and it increases
+> when the leading singular value dominates.
+
 ## Working Method
 
 1. Check symmetry before using the real spectral theorem.
@@ -112,8 +171,10 @@ orthogonal directions of greatest variance.
 3. Choose orthonormal eigenvectors, using Gram-Schmidt inside repeated
    eigenspaces if needed.
 4. Assemble `Q` and `D`, then verify `Q^TQ=I` and `AQ=QD`.
-5. For rectangular matrices or data problems, switch to SVD language rather
-   than forcing ordinary eigenvalue diagonalization.
+5. For rectangular matrices, compute through `A^T A` to identify right
+   singular directions and singular values.
+6. For centered data, interpret squared singular values as variance carried by
+   orthogonal principal directions.
 
 ## Common Failure Mode
 

@@ -10,3 +10,66 @@ linear-algebra-repo-derived:
   license: repository-owned
   access_date: '2026-05-21'
   note: Repository-owned clean-room source notes.
+margalit-rabinoff-ila:
+  title: Interactive Linear Algebra
+  author: Dan Margalit and Joseph Rabinoff
+  year: 2023
+  manifest: source-pdf-manifest
+  key: interactive-linear-algebra-gt-pdf
+  source_role: boundary-alignment
+  rights_class: open-license
+  note: Boundary reference for first-course structure, geometry, rank, eigenvalues, orthogonality, and least squares; no prose copied.
+beezer-fcla:
+  title: A First Course in Linear Algebra
+  author: Robert A. Beezer
+  year: 2024
+  manifest: source-pdf-manifest
+  key: beezer-first-course-linear-algebra
+  source_role: boundary-alignment
+  rights_class: open-license
+  note: Boundary reference for proof-aware systems, vector spaces, representations, determinants, and eigenvalue structure; no prose copied.
+hefferon-la:
+  title: Linear Algebra
+  author: Jim Hefferon
+  year: 2024
+  manifest: source-pdf-manifest
+  key: hefferon-linear-algebra
+  source_role: boundary-alignment
+  rights_class: open-license
+  note: Boundary reference for developmental row-reduction, vector-space, map, determinant, and diagonalization routes; no prose copied.
+austin-ula:
+  title: Understanding Linear Algebra
+  author: David Austin
+  year: 2024
+  manifest: source-pdf-manifest
+  key: understanding-linear-algebra-austin
+  source_role: boundary-alignment
+  rights_class: open-license
+  note: Boundary reference for active-learning applications, least squares, SVD, PCA, PageRank, and image-compression motifs; no prose copied.
+nicholson-laa:
+  title: Linear Algebra with Applications
+  author: W. Keith Nicholson
+  year: 2023
+  manifest: source-pdf-manifest
+  key: nicholson-linear-algebra-with-applications
+  source_role: boundary-alignment
+  rights_class: open-license
+  note: Boundary reference for QR, SVD, pseudoinverse, inner products, canonical-form continuation, and applications; no prose copied.
+uc-davis-linear-algebra:
+  title: UC Davis Linear Algebra Courseware
+  author: UC Davis mathematics contributors
+  year: 2024
+  manifest: web-source-manifest
+  key: uc-davis-linear-algebra-web
+  source_role: boundary-alignment
+  rights_class: official-web-reference
+  note: Boundary reference for compact engineering/science sequencing and singular-value coverage; no prose copied.
+pressbooks-linear-transformations:
+  title: Linear Transformations on Vector Spaces
+  author: Pressbooks mirror contributors
+  year: 2024
+  manifest: web-source-manifest
+  key: pressbooks-palni-linear-transformations-on-vector-spaces-web
+  source_role: boundary-alignment
+  rights_class: official-web-reference
+  note: Boundary reference for vector spaces, bases, linear maps, matrices, and invariant-subspace language; no prose copied.

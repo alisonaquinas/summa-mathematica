@@ -3,33 +3,62 @@
   "definitions": [
     {
       "id": "def:functional-analysis-spectral-theory",
-      "deps": []
+      "title": "Spectrum",
+      "deps": [
+        "def:functional-analysis-compact-operators",
+        "def:functional-analysis-bounded-linear-operators"
+      ]
+    },
+    {
+      "id": "def:functional-analysis-spectral-theory-diagnostic",
+      "title": "Spectral Theory diagnostic",
+      "deps": [
+        "def:functional-analysis-compact-operators",
+        "def:functional-analysis-bounded-linear-operators"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:functional-analysis-spectral-theory-test",
+      "title": "Spectral Radius Formula",
       "deps": [
-        "def:functional-analysis-spectral-theory"
+        "def:functional-analysis-spectral-theory",
+        "def:functional-analysis-compact-operators",
+        "def:functional-analysis-bounded-linear-operators"
+      ]
+    },
+    {
+      "id": "thm:functional-analysis-spectral-theory-application",
+      "title": "Spectral Theory application principle",
+      "deps": [
+        "def:functional-analysis-spectral-theory",
+        "def:functional-analysis-compact-operators",
+        "def:functional-analysis-bounded-linear-operators"
       ]
     }
   ],
+  "dependencies": [
+    "def:functional-analysis-compact-operators",
+    "def:functional-analysis-bounded-linear-operators"
+  ],
   "exports": [
     "def:functional-analysis-spectral-theory",
-    "thm:functional-analysis-spectral-theory-test"
+    "def:functional-analysis-spectral-theory-diagnostic",
+    "thm:functional-analysis-spectral-theory-test",
+    "thm:functional-analysis-spectral-theory-application"
   ],
   "teaching_topics": [
-    "Spectrum/resolvent",
-    "point/continuous/residual spectrum",
-    "spectral radius",
-    "shift/multiplication examples",
-    "compact self-adjoint theorem"
+    "Definitions in use",
+    "Canonical examples",
+    "Proof strategy",
+    "Diagnostics",
+    "Source-specific mapping"
   ],
   "source_alignment": [
-    "FA1 Conway",
-    "FA2 Brezis",
-    "FA4 Rudin",
-    "FA6 Kreyszig",
-    "FA7 Reed-Simon"
+    "conway-course-in-functional-analysis: Ch VI, Ch VII, and Ch IX",
+    "rudin-functional-analysis-2e: Part III and Ch 12",
+    "kreyszig-introductory-functional-analysis: Ch 7 through Ch 9",
+    "reed-simon-functional-analysis-vol1: Sec VI and Sec VII"
   ]
 }

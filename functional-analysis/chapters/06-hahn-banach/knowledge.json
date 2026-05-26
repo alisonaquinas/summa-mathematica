@@ -3,33 +3,57 @@
   "definitions": [
     {
       "id": "def:functional-analysis-hahn-banach",
-      "deps": []
+      "title": "Dominated functional",
+      "deps": [
+        "def:functional-analysis-duality"
+      ]
+    },
+    {
+      "id": "def:functional-analysis-hahn-banach-diagnostic",
+      "title": "Hahn Banach diagnostic",
+      "deps": [
+        "def:functional-analysis-duality"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:functional-analysis-hahn-banach-test",
+      "title": "Hahn-Banach Extension",
       "deps": [
-        "def:functional-analysis-hahn-banach"
+        "def:functional-analysis-hahn-banach",
+        "def:functional-analysis-duality"
+      ]
+    },
+    {
+      "id": "thm:functional-analysis-hahn-banach-application",
+      "title": "Hahn Banach application principle",
+      "deps": [
+        "def:functional-analysis-hahn-banach",
+        "def:functional-analysis-duality"
       ]
     }
   ],
+  "dependencies": [
+    "def:functional-analysis-duality"
+  ],
   "exports": [
     "def:functional-analysis-hahn-banach",
-    "thm:functional-analysis-hahn-banach-test"
+    "def:functional-analysis-hahn-banach-diagnostic",
+    "thm:functional-analysis-hahn-banach-test",
+    "thm:functional-analysis-hahn-banach-application"
   ],
   "teaching_topics": [
-    "Dominated extension",
-    "norm-preserving extension",
-    "Zorn proof sketch",
-    "separation",
-    "valid applications"
+    "Definitions in use",
+    "Canonical examples",
+    "Proof strategy",
+    "Diagnostics",
+    "Source-specific mapping"
   ],
   "source_alignment": [
-    "FA1 Conway",
-    "FA2 Brezis",
-    "FA4 Rudin",
-    "FA6 Kreyszig",
-    "FA7 Reed-Simon"
+    "brezis-functional-analysis-sobolev-pde: Ch 1",
+    "kreyszig-introductory-functional-analysis: Ch 4",
+    "rudin-functional-analysis-2e: Part I",
+    "conway-course-in-functional-analysis: Ch III"
   ]
 }

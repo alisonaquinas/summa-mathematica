@@ -1,6 +1,6 @@
 # Book test report — `functional-analysis`
 
-**Generated:** 2026-05-24T22:48:12+00:00
+**Generated:** 2026-05-26T13:31:33+00:00
 
 ## Gate A (build/render)
 
@@ -132,12 +132,7 @@ WARNING: no example cache for reed-simon-functional-analysis-vol1
 | kreyszig-introductory-functional-analysis | yes | yes | n/a |
 | reed-simon-functional-analysis-vol1 | yes | yes | n/a |
 
-## Warnings
-- WARNING: no source-notes file found for family 'summa-functional-analysis' (expected summa-functional-analysis-source-notes.md); skipping load-bearing check
-
 All checks passed.
-
-WARNING: no source-notes file found for family 'summa-functional-analysis' (expected summa-functional-analysis-source-notes.md); skipping load-bearing check
 ```
 
 ## Aquinas Style

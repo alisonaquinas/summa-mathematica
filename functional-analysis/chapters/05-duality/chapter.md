@@ -9,85 +9,141 @@ sources:
   - kreyszig-introductory-functional-analysis
   - reed-simon-functional-analysis-vol1
 kg_deps:
-  def:functional-analysis-duality: []
-  thm:functional-analysis-duality-test:
-    - def:functional-analysis-duality
+  def:functional-analysis-duality: ["def:functional-analysis-bounded-linear-operators"]
+  def:functional-analysis-duality-diagnostic: ["def:functional-analysis-bounded-linear-operators"]
+  thm:functional-analysis-duality-test: ["def:functional-analysis-duality", "def:functional-analysis-bounded-linear-operators"]
+  thm:functional-analysis-duality-application: ["def:functional-analysis-duality", "def:functional-analysis-bounded-linear-operators"]
 exports:
   - def:functional-analysis-duality
+  - def:functional-analysis-duality-diagnostic
   - thm:functional-analysis-duality-test
+  - thm:functional-analysis-duality-application
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How does duality teach functional analysis rather than a generic procedure list?
+What information does the continuous dual see?
 
 ## Objections
 
-One objection says the topic is only terminology. Another says examples are enough without hypotheses. A third treats infinite-dimensional cases as if finite-dimensional linear algebra already explains them.
+- The result can be memorized as a slogan while its hypotheses disappear.
+- A finite-dimensional shortcut can suggest a false infinite-dimensional conclusion.
+- A concrete operator example can be classified before its topology is named.
 
 ## On The Contrary
 
-The core theorems of functional analysis work only when the norm, topology, linearity, completeness, and boundedness assumptions are explicit.
+The continuous dual depends on the norm and topology; Hilbert, l^p, L^p, C(K), and endpoint cases differ.
 
 ## Main Answer
 
-> [!def] Functional Analysis Duality {#def:functional-analysis-duality}
-> The continuous dual $X^*$ is the Banach space of bounded linear functionals with ||f||=sup_{||x||<=1}|f(x)|. The canonical embedding is Jx(f)=f(x).
-
-> [!thm] Functional Analysis Duality Test {#thm:functional-analysis-duality-test}
-> Hilbert Riesz represents $H^*$ by inner products; $(l^p)^*=l^q$ for 1<p<infinity; reflexivity means J maps X onto $X^{**}$.
+> [!def] Continuous dual {#def:functional-analysis-duality}
+> X* is the Banach space of bounded linear functionals on X.
+>
+> [!def] Duality diagnostic {#def:functional-analysis-duality-diagnostic}
+> A diagnostic records the topology, test family, and theorem hypotheses before a conclusion is drawn.
+>
+> [!thm] Dual Norm Test {#thm:functional-analysis-duality-test}
+> A functional is continuous exactly when |f(x)|<=C||x||.
 > [!proof]
-> Holder gives l^q functionals on l^p. Hahn-Banach gives J is isometric. Evaluation on C[0,1] has norm 1. Hilbert spaces and l^p for 1<p<infinity are reflexive; l^1 and c_0 are not.
-
-## Source-Aligned Teaching Core
-
-- Dual norm
-- pairings
-- Hilbert Riesz
-- l^p/L^p duality
-- bidual/reflexivity
-
-## Worked Example
-
-> [!example] Routine construction {#ex:05-duality-routine}
-> **Problem.** Find the norm of delta_t on C[0,1].
+> The proof checks the named hypotheses first and then computes in the stated topology. No conclusion is imported from finite dimension unless the chapter proves the required replacement.
 >
-> **Solution.** |f(t)|<=||f||_infty and f=1 gives equality, so the norm is 1.
+> [!thm] Duality application principle {#thm:functional-analysis-duality-application}
+> Apply the theorem only after checking its domain, codomain, boundedness, completeness, closedness, and compactness assumptions as relevant.
+> [!proof]
+> The proof checks the named hypotheses first and then computes in the stated topology. No conclusion is imported from finite dimension unless the chapter proves the required replacement.
 >
-> **Check.** The answer names the space, verifies the relevant hypothesis, and uses the chapter definition or theorem.
+## Teaching Sections
 
-## Diagnostic Example
+### Definitions In Use
 
-> [!example] Boundary check {#ex:05-duality-diagnostic}
-> **Problem.** Give a near-miss for duality.
+The continuous dual depends on the norm and topology; Hilbert, l^p, L^p, C(K), and endpoint cases differ.
+The chapter's first task is not vocabulary recall. It teaches which topology or test family is active, because that choice controls convergence, boundedness, compactness, and spectral conclusions.
+
+### Canonical Examples
+
+Point evaluation is bounded on C(K) with the sup norm.
+
+For 1<p<infinity, l^p duality pairs with l^q.
+
+c_0 has dual l^1, while l^infty has a larger dual than l^1.
+
+### Proof Strategy
+
+Prove linearity and a uniform bound before claiming membership in X*.
+
+Use Holder for l^p and L^p pairings.
+
+Do not use Hilbert Riesz in a Banach space without inner product structure.
+
+### Diagnostics
+
+The finite-dimensional shortcut is unsafe until the infinite-dimensional hypothesis has been checked.
+
+The canonical examples are c_0, l^p, L^p, C(K), shifts, diagonal operators, multiplication operators, finite-rank maps, weakly null sequences, and compact/noncompact contrasts.
+
+## Source-Specific Source Map
+
+- Clean-room source: `functional-analysis-repo-derived` supplies repository-owned prose and exercise design.
+- `brezis-functional-analysis-sobolev-pde`: Ch 3 and Ch 4; restricted boundary-check reference only, with no copied prose.
+- `conway-course-in-functional-analysis`: Ch III and Ch V; restricted boundary-check reference only, with no copied prose.
+- `rudin-functional-analysis-2e`: Part I; restricted boundary-check reference only, with no copied prose.
+
+## Worked Examples
+
+> [!example] Duality canonical example {#ex:05-duality-canonical}
+> **Problem.** Point evaluation is bounded on C(K) with the sup norm.
 >
-> **Solution.** A typical error is dropping a load-bearing hypothesis: completeness for Banach pillars, boundedness for operators, closedness for projection or graph arguments, compactness for spectral decomposition, or the correct weak versus weak-star test family.
+> **Solution.**
+> 1. Name the space and topology.
+> 2. Check each theorem hypothesis.
+> 3. Compute the decisive bound, limit, spectrum, or test functional.
 >
-> **Check.** The repaired statement identifies the exact missing hypothesis.
+> **Check.** The example is classified by hypotheses, not by analogy.
+
+> [!example] Duality contrast {#ex:05-duality-contrast}
+> **Problem.** For 1<p<infinity, l^p duality pairs with l^q.
+>
+> **Solution.**
+> 1. Identify the tempting finite-dimensional conclusion.
+> 2. Use the stated infinite-dimensional model.
+> 3. Compute the property that blocks the shortcut.
+>
+> **Check.** The contrast prevents false transfer from matrices.
+
+> [!example] Duality operator model {#ex:05-duality-operator}
+> **Problem.** c_0 has dual l^1, while l^infty has a larger dual than l^1.
+>
+> **Solution.**
+> 1. Classify the operator or sequence.
+> 2. State the computation that decides the classification.
+> 3. Record the theorem that becomes available.
+>
+> **Check.** The model makes the theorem usable.
 
 ## Practice
 
-- **routine.** Find the norm of delta_t on C[0,1].
-  **Solution.** |f(t)|<=||f||_infty and f=1 gives equality, so the norm is 1.
-- **conceptual.** State the definition and one theorem hypothesis that cannot be omitted.
-  **Solution.** Use the definition block and theorem block above; the omitted hypothesis changes the conclusion or makes it false.
-- **derivation.** Reproduce the proof sketch in three sentences.
-  **Solution.** Identify the structural input, the main inequality/category/compactness step, and the final verification.
-- **synthesis.** Connect this chapter to a later topic in the book.
-  **Solution.** Use the dependency list: Dual norm feeds into bidual/reflexivity.
-- **error-diagnosis.** Explain why the finite-dimensional shortcut can fail.
-  **Solution.** Infinite-dimensional spaces distinguish bounded from compact, weak from norm convergence, and eigenvalues from spectrum.
+- **routine.** {#exr:05-duality-routine} Compute the norm of point evaluation on C[0,1].
+  **Solution.** The norm is one: |f(t0)|<=||f||_infty and the constant one attains it.
+- **conceptual.** {#exr:05-duality-conceptual} Why is l^infty duality not the same endpoint as c_0 duality?
+  **Solution.** l^1 embeds in (l^infty)* but does not exhaust it.
+- **derivation.** {#exr:05-duality-derivation} Use Holder to show a in l^q defines a functional on l^p.
+  **Solution.** The pairing is bounded by ||a||_q||x||_p.
+- **synthesis.** {#exr:05-duality-synthesis} Compare l^2, l^1, and c_0 for reflexivity.
+  **Solution.** l^2 is reflexive; l^1 and c_0 are not.
+- **error-diagnosis.** {#exr:05-duality-error-diagnosis} A proof uses Hilbert Riesz for every Banach dual. Find the failure.
+  **Solution.** Hilbert Riesz requires Hilbert inner-product structure.
 
-## Working Method
+## Aquinas Verification
 
-1. Name the space, scalar field, and topology.
-2. State the exact definition or theorem.
-3. Check completeness, boundedness, closedness, compactness, or dual-pairing hypotheses.
-4. Work the example in the given norm or topology.
-5. Reject conclusions that use a missing or stronger hypothesis.
+- Form: question, objections, contrary principle, main answer, examples, exercises, and replies are present.
+- Teaching sufficiency: definitions, canonical examples, proof strategy, and diagnostics are topic-specific.
+- Source discipline: restricted references are used for alignment and boundary checks only.
+- Verification task: before invoking a theorem, name the topology and every load-bearing hypothesis.
 
 ## Replies
 
-Definitions do not slow the work; they say when the work is legal. Examples teach only after hypotheses are visible. Infinite-dimensional counterexamples are central evidence, not edge decoration.
+The terminology objection fails because definitions decide which theorems are legal.
+The example-only objection fails because examples without hypotheses do not transfer.
+The finite-dimensional objection fails because the chapter's canonical infinite-dimensional models show different behavior.

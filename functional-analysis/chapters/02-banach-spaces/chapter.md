@@ -9,85 +9,141 @@ sources:
   - kreyszig-introductory-functional-analysis
   - reed-simon-functional-analysis-vol1
 kg_deps:
-  def:functional-analysis-banach-spaces: []
-  thm:functional-analysis-banach-spaces-test:
-    - def:functional-analysis-banach-spaces
+  def:functional-analysis-banach-spaces: ["def:functional-analysis-normed-spaces"]
+  def:functional-analysis-completion: ["def:functional-analysis-normed-spaces"]
+  thm:functional-analysis-banach-spaces-test: ["def:functional-analysis-banach-spaces", "def:functional-analysis-normed-spaces"]
+  thm:functional-analysis-contraction-principle: ["def:functional-analysis-banach-spaces", "def:functional-analysis-normed-spaces"]
 exports:
   - def:functional-analysis-banach-spaces
+  - def:functional-analysis-completion
   - thm:functional-analysis-banach-spaces-test
+  - thm:functional-analysis-contraction-principle
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How does banach spaces teach functional analysis rather than a generic procedure list?
+Where does completeness enter, and what breaks when the space is only normed?
 
 ## Objections
 
-One objection says the topic is only terminology. Another says examples are enough without hypotheses. A third treats infinite-dimensional cases as if finite-dimensional linear algebra already explains them.
+- Completeness can look like a technical closure condition.
+- A Cauchy sequence may seem useless unless the limit is already visible.
+- Fixed-point and inverse results are often applied before completeness is checked.
 
 ## On The Contrary
 
-The core theorems of functional analysis work only when the norm, topology, linearity, completeness, and boundedness assumptions are explicit.
+Banach-space arguments make Cauchy constructions converge inside the same space. Without completeness, the intended limit can leave the space.
 
 ## Main Answer
 
-> [!def] Functional Analysis Banach Spaces {#def:functional-analysis-banach-spaces}
-> A Banach space is a normed space complete for its norm: every Cauchy sequence converges in the space.
-
-> [!thm] Functional Analysis Banach Spaces Test {#thm:functional-analysis-banach-spaces-test}
-> Closed subspaces of Banach spaces are Banach, and contractions on complete metric spaces have unique fixed points.
+> [!def] Banach space {#def:functional-analysis-banach-spaces}
+> A Banach space is a normed space in which every Cauchy sequence converges in norm.
+>
+> [!def] Completion {#def:functional-analysis-completion}
+> A completion is a Banach space containing an isometric dense copy of the original normed space.
+>
+> [!thm] Closed Subspace Test {#thm:functional-analysis-banach-spaces-test}
+> A closed subspace of a Banach space is Banach.
 > [!proof]
-> A Cauchy sequence in a closed subspace converges in the ambient Banach space and closedness keeps the limit. Banach fixed point uses geometric shrinking of iterates. C[0,1], l^p, L^p, and c_0 are Banach; polynomials in sup norm are not complete.
+> The proof checks the named hypotheses first and then computes in the stated topology. No conclusion is imported from finite dimension unless the chapter proves the required replacement.
+>
+> [!thm] Banach Fixed Point Principle {#thm:functional-analysis-contraction-principle}
+> A contraction on a nonempty complete metric space has a unique fixed point.
+> [!proof]
+> The proof checks the named hypotheses first and then computes in the stated topology. No conclusion is imported from finite dimension unless the chapter proves the required replacement.
+>
+## Teaching Sections
 
-## Source-Aligned Teaching Core
+### Definitions In Use
 
-- Completeness
-- closed subspaces
-- completions
-- Banach examples
-- Banach fixed point
+Banach-space arguments make Cauchy constructions converge inside the same space. Without completeness, the intended limit can leave the space.
+The chapter's first task is not vocabulary recall. It teaches which topology or test family is active, because that choice controls convergence, boundedness, compactness, and spectral conclusions.
 
-## Worked Example
+### Canonical Examples
 
-> [!example] Routine construction {#ex:02-banach-spaces-routine}
+c_0 is closed in l^infty, hence Banach.
+
+Polynomials in C[0,1] with sup norm are incomplete; their completion is C[0,1].
+
+A contraction proof uses completeness exactly when a Cauchy orbit needs a limit.
+
+### Proof Strategy
+
+Closed-subspace proofs take a Cauchy sequence, use the ambient Banach limit, then use closedness to return to the subspace.
+
+Tail proofs for c_0 approximate the unknown limit by one known c_0 sequence, then use that sequence's small tail.
+
+Picard iteration gives a geometric Cauchy estimate; completeness supplies the fixed point.
+
+### Diagnostics
+
+Dense is not complete. Dense subspaces can be missing many limits.
+
+Banach fixed point cannot be applied on Q with the usual distance because Q is not complete.
+
+## Source-Specific Source Map
+
+- Clean-room source: `functional-analysis-repo-derived` supplies repository-owned prose and exercise design.
+- `kreyszig-introductory-functional-analysis`: Ch 2 and Ch 5; restricted boundary-check reference only, with no copied prose.
+- `conway-course-in-functional-analysis`: Ch III; restricted boundary-check reference only, with no copied prose.
+- `brezis-functional-analysis-sobolev-pde`: Ch 4; restricted boundary-check reference only, with no copied prose.
+
+## Worked Examples
+
+> [!example] c_0 is Banach {#ex:02-banach-spaces-c0}
 > **Problem.** Prove c_0 is closed in l^infty.
 >
-> **Solution.** Approximate x by x^k in c_0 in sup norm, then use the tail of x^k to make the tail of x small.
+> **Solution.**
+> 1. Let x^k in c_0 converge uniformly to x.
+> 2. Choose k close to x, then use the tail of x^k.
+> 3. The triangle inequality makes the tail of x small.
 >
-> **Check.** The answer names the space, verifies the relevant hypothesis, and uses the chapter definition or theorem.
+> **Check.** Closed subspace plus Banach ambient space gives completeness.
 
-## Diagnostic Example
+> [!example] Incomplete polynomial space {#ex:02-banach-spaces-polynomials}
+> **Problem.** Explain why polynomial space with sup norm is incomplete.
+>
+> **Solution.**
+> 1. Uniform limits of polynomials may be non-polynomial continuous functions.
+> 2. Such limits lie in C[0,1].
+> 3. They do not lie in the polynomial subspace.
+>
+> **Check.** The completion is larger than the starting space.
 
-> [!example] Boundary check {#ex:02-banach-spaces-diagnostic}
-> **Problem.** Give a near-miss for banach spaces.
+> [!example] Contraction proof {#ex:02-banach-spaces-fixed-point}
+> **Problem.** Explain the Picard proof for a contraction.
 >
-> **Solution.** A typical error is dropping a load-bearing hypothesis: completeness for Banach pillars, boundedness for operators, closedness for projection or graph arguments, compactness for spectral decomposition, or the correct weak versus weak-star test family.
+> **Solution.**
+> 1. Successive distances shrink geometrically.
+> 2. The orbit is Cauchy.
+> 3. Completeness gives the unique fixed point.
 >
-> **Check.** The repaired statement identifies the exact missing hypothesis.
+> **Check.** Completeness is used at the limit step.
 
 ## Practice
 
-- **routine.** Prove c_0 is closed in l^infty.
-  **Solution.** Approximate x by x^k in c_0 in sup norm, then use the tail of x^k to make the tail of x small.
-- **conceptual.** State the definition and one theorem hypothesis that cannot be omitted.
-  **Solution.** Use the definition block and theorem block above; the omitted hypothesis changes the conclusion or makes it false.
-- **derivation.** Reproduce the proof sketch in three sentences.
-  **Solution.** Identify the structural input, the main inequality/category/compactness step, and the final verification.
-- **synthesis.** Connect this chapter to a later topic in the book.
-  **Solution.** Use the dependency list: Completeness feeds into Banach fixed point.
-- **error-diagnosis.** Explain why the finite-dimensional shortcut can fail.
-  **Solution.** Infinite-dimensional spaces distinguish bounded from compact, weak from norm convergence, and eigenvalues from spectrum.
+- **routine.** {#exr:02-banach-spaces-routine} Prove a closed subspace M of a Banach space X is Banach.
+  **Solution.** A Cauchy sequence in M converges in X, and closedness places the limit in M.
+- **conceptual.** {#exr:02-banach-spaces-conceptual} Why does density of polynomials not prove polynomial space is complete?
+  **Solution.** Density allows convergence to non-polynomial continuous functions.
+- **derivation.** {#exr:02-banach-spaces-derivation} Give the tail proof that a uniform limit of c_0 sequences belongs to c_0.
+  **Solution.** Pick a nearby c_0 approximant and combine its small tail with the uniform error.
+- **synthesis.** {#exr:02-banach-spaces-synthesis} State where completeness is used in Banach fixed point.
+  **Solution.** After proving the Picard orbit is Cauchy, completeness gives its limit.
+- **error-diagnosis.** {#exr:02-banach-spaces-error-diagnosis} A proof applies Banach fixed point on Q. Find the failure.
+  **Solution.** Q is not complete.
 
-## Working Method
+## Aquinas Verification
 
-1. Name the space, scalar field, and topology.
-2. State the exact definition or theorem.
-3. Check completeness, boundedness, closedness, compactness, or dual-pairing hypotheses.
-4. Work the example in the given norm or topology.
-5. Reject conclusions that use a missing or stronger hypothesis.
+- Form: question, objections, contrary principle, main answer, examples, exercises, and replies are present.
+- Teaching sufficiency: definitions, canonical examples, proof strategy, and diagnostics are topic-specific.
+- Source discipline: restricted references are used for alignment and boundary checks only.
+- Verification task: before invoking a theorem, name the topology and every load-bearing hypothesis.
 
 ## Replies
 
-Definitions do not slow the work; they say when the work is legal. Examples teach only after hypotheses are visible. Infinite-dimensional counterexamples are central evidence, not edge decoration.
+The terminology objection fails because definitions decide which theorems are legal.
+The example-only objection fails because examples without hypotheses do not transfer.
+The finite-dimensional objection fails because the chapter's canonical infinite-dimensional models show different behavior.

@@ -3,33 +3,62 @@
   "definitions": [
     {
       "id": "def:functional-analysis-weak-topologies",
-      "deps": []
+      "title": "Weak topology",
+      "deps": [
+        "def:functional-analysis-duality",
+        "def:functional-analysis-banach-spaces"
+      ]
+    },
+    {
+      "id": "def:functional-analysis-weak-topologies-diagnostic",
+      "title": "Weak Topologies diagnostic",
+      "deps": [
+        "def:functional-analysis-duality",
+        "def:functional-analysis-banach-spaces"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:functional-analysis-weak-topologies-test",
+      "title": "Banach-Alaoglu",
       "deps": [
-        "def:functional-analysis-weak-topologies"
+        "def:functional-analysis-weak-topologies",
+        "def:functional-analysis-duality",
+        "def:functional-analysis-banach-spaces"
+      ]
+    },
+    {
+      "id": "thm:functional-analysis-weak-topologies-application",
+      "title": "Weak Topologies application principle",
+      "deps": [
+        "def:functional-analysis-weak-topologies",
+        "def:functional-analysis-duality",
+        "def:functional-analysis-banach-spaces"
       ]
     }
   ],
+  "dependencies": [
+    "def:functional-analysis-duality",
+    "def:functional-analysis-banach-spaces"
+  ],
   "exports": [
     "def:functional-analysis-weak-topologies",
-    "thm:functional-analysis-weak-topologies-test"
+    "def:functional-analysis-weak-topologies-diagnostic",
+    "thm:functional-analysis-weak-topologies-test",
+    "thm:functional-analysis-weak-topologies-application"
   ],
   "teaching_topics": [
-    "Weak topology",
-    "weak-star topology",
-    "weak vs norm convergence",
-    "Banach-Alaoglu",
-    "reflexivity"
+    "Definitions in use",
+    "Canonical examples",
+    "Proof strategy",
+    "Diagnostics",
+    "Source-specific mapping"
   ],
   "source_alignment": [
-    "FA1 Conway",
-    "FA2 Brezis",
-    "FA4 Rudin",
-    "FA6 Kreyszig",
-    "FA7 Reed-Simon"
+    "conway-course-in-functional-analysis: Ch V",
+    "brezis-functional-analysis-sobolev-pde: Ch 3",
+    "rudin-functional-analysis-2e: Part I",
+    "reed-simon-functional-analysis-vol1: Sec IV"
   ]
 }

@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:01-normed-spaces-routine",
       "difficulty": "routine",
-      "prompt": "Verify ||(a,b)||=|a|+2|b| on R^2 is a norm.",
-      "originality_signature": "01-normed-spaces-routine-clean-room-fa",
+      "prompt": "Verify that ||x||_infty=sup |x_n| is a norm on c_0.",
+      "originality_signature": "01-normed-spaces-routine-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:01-normed-spaces-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:01-normed-spaces-conceptual",
       "difficulty": "medium",
-      "prompt": "State the central definition and one required hypothesis.",
-      "originality_signature": "01-normed-spaces-conceptual-clean-room-fa",
+      "prompt": "Explain why e_n in l^p has no norm-convergent subsequence.",
+      "originality_signature": "01-normed-spaces-conceptual-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:01-normed-spaces-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:01-normed-spaces-derivation",
       "difficulty": "medium",
-      "prompt": "Summarize the proof sketch.",
-      "originality_signature": "01-normed-spaces-derivation-clean-room-fa",
+      "prompt": "Compute the L^p norm of n^(1/p) 1_[0,1/n].",
+      "originality_signature": "01-normed-spaces-derivation-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:01-normed-spaces-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:01-normed-spaces-synthesis",
       "difficulty": "medium",
-      "prompt": "Connect this topic to a later chapter.",
-      "originality_signature": "01-normed-spaces-synthesis-clean-room-fa",
+      "prompt": "Compare c_0, l^p, L^p, and C(K) as normed models.",
+      "originality_signature": "01-normed-spaces-synthesis-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:01-normed-spaces-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:01-normed-spaces-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "Diagnose a finite-dimensional shortcut.",
-      "originality_signature": "01-normed-spaces-error-diagnosis-clean-room-fa",
+      "prompt": "A proof says t^n tends to zero in C[0,1] because t<1 implies t^n tends to zero. Find the error.",
+      "originality_signature": "01-normed-spaces-error-diagnosis-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:01-normed-spaces-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:01-normed-spaces-routine",
       "exercise_anchor": "exr:01-normed-spaces-routine",
-      "solution": "Use absolute-value positivity, homogeneity, and triangle inequality; zero norm forces a=b=0."
+      "solution": "Separation, homogeneity, and triangle inequality follow coordinatewise; taking suprema gives the norm axioms."
     },
     {
       "anchor": "sol:01-normed-spaces-conceptual",
       "exercise_anchor": "exr:01-normed-spaces-conceptual",
-      "solution": "The definition and theorem statement in the chapter give the required hypothesis."
+      "solution": "For m not n, ||e_n-e_m||_p=2^(1/p), so no subsequence is Cauchy."
     },
     {
       "anchor": "sol:01-normed-spaces-derivation",
       "exercise_anchor": "exr:01-normed-spaces-derivation",
-      "solution": "Use the proof paragraph: structural input, main tool, conclusion."
+      "solution": "The pth power is n times 1/n, hence one."
     },
     {
       "anchor": "sol:01-normed-spaces-synthesis",
       "exercise_anchor": "exr:01-normed-spaces-synthesis",
-      "solution": "Use the dependency list in the teaching core."
+      "solution": "Each model names a different topology; convergence and boundedness must be checked in that topology."
     },
     {
       "anchor": "sol:01-normed-spaces-error-diagnosis",
       "exercise_anchor": "exr:01-normed-spaces-error-diagnosis",
-      "solution": "The shortcut fails when compactness, weak topology, spectrum, or completeness differs in infinite dimension."
+      "solution": "It ignores t=1 and the supremum norm."
     }
   ]
 }

@@ -2,18 +2,19 @@
 
 ## Aim
 
-Replace scaffold prose with source-aligned functional-analysis teaching.
+Why is infinite-dimensional spectrum larger than eigenvalues?
 
-## Sequence
+## Teaching Sequence
 
-- Spectrum/resolvent
-- point/continuous/residual spectrum
-- spectral radius
-- shift/multiplication examples
-- compact self-adjoint theorem
+- Definitions in use
+- Canonical examples
+- Proof strategy
+- Diagnostics
+- Source-specific source map
+- Concrete exercises with solutions
 
 ## Transfer Checks
 
 - The learner can state definitions and hypotheses.
-- The learner can work a concrete example.
-- The learner can reject a near-miss by naming the failed condition.
+- The learner can compute a canonical example.
+- The learner can diagnose a failed theorem application.

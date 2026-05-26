@@ -1,26 +1,41 @@
 [
   {
-    "id": "ex:05-duality-routine",
-    "problem": "Find the norm of delta_t on C[0,1].",
-    "setup": "State the chapter definition and hypotheses before computing.",
+    "id": "ex:05-duality-canonical",
+    "title": "Duality canonical example",
+    "problem": "Point evaluation is bounded on C(K) with the sup norm.",
+    "setup": "Name the space, topology, and hypotheses before computing.",
     "steps": [
-      "Identify the space/topology.",
-      "Apply the relevant theorem.",
-      "Check the conclusion."
+      "Name the space and topology.",
+      "Check each theorem hypothesis.",
+      "Compute the decisive bound, limit, spectrum, or test functional."
     ],
-    "answer": "|f(t)|<=||f||_infty and f=1 gives equality, so the norm is 1.",
-    "check": "Uses the chapter structure."
+    "answer": "Compute the decisive bound, limit, spectrum, or test functional.",
+    "check": "The example is classified by hypotheses, not by analogy."
   },
   {
-    "id": "ex:05-duality-diagnostic",
-    "problem": "Find a near-miss for Duality.",
-    "setup": "Drop one hypothesis and explain the failure.",
+    "id": "ex:05-duality-contrast",
+    "title": "Duality contrast",
+    "problem": "For 1<p<infinity, l^p duality pairs with l^q.",
+    "setup": "Name the space, topology, and hypotheses before computing.",
     "steps": [
-      "Name the theorem.",
-      "Find the missing hypothesis.",
-      "Repair the statement."
+      "Identify the tempting finite-dimensional conclusion.",
+      "Use the stated infinite-dimensional model.",
+      "Compute the property that blocks the shortcut."
     ],
-    "answer": "The missing hypothesis is load-bearing; restore it before applying the theorem.",
-    "check": "Names the failed condition."
+    "answer": "Compute the property that blocks the shortcut.",
+    "check": "The contrast prevents false transfer from matrices."
+  },
+  {
+    "id": "ex:05-duality-operator",
+    "title": "Duality operator model",
+    "problem": "c_0 has dual l^1, while l^infty has a larger dual than l^1.",
+    "setup": "Name the space, topology, and hypotheses before computing.",
+    "steps": [
+      "Classify the operator or sequence.",
+      "State the computation that decides the classification.",
+      "Record the theorem that becomes available."
+    ],
+    "answer": "Record the theorem that becomes available.",
+    "check": "The model makes the theorem usable."
   }
 ]

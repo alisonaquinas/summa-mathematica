@@ -2,18 +2,19 @@
 
 ## Aim
 
-Replace scaffold prose with source-aligned functional-analysis teaching.
+What must a norm record before functional-analysis theorems can be used safely?
 
-## Sequence
+## Teaching Sequence
 
-- Norm axioms
-- induced metric
-- l^p/L^p/C(K)/c_0
-- convergence modes
-- finite vs infinite dimension
+- Definitions in use
+- Canonical examples
+- Proof strategy
+- Diagnostics
+- Source-specific source map
+- Concrete exercises with solutions
 
 ## Transfer Checks
 
 - The learner can state definitions and hypotheses.
-- The learner can work a concrete example.
-- The learner can reject a near-miss by naming the failed condition.
+- The learner can compute a canonical example.
+- The learner can diagnose a failed theorem application.

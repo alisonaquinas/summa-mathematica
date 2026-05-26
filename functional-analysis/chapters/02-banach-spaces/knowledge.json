@@ -3,33 +3,56 @@
   "definitions": [
     {
       "id": "def:functional-analysis-banach-spaces",
-      "deps": []
+      "title": "Banach space",
+      "deps": [
+        "def:functional-analysis-normed-spaces"
+      ]
+    },
+    {
+      "id": "def:functional-analysis-completion",
+      "title": "Completion",
+      "deps": [
+        "def:functional-analysis-normed-spaces"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:functional-analysis-banach-spaces-test",
+      "title": "Closed Subspace Test",
       "deps": [
-        "def:functional-analysis-banach-spaces"
+        "def:functional-analysis-banach-spaces",
+        "def:functional-analysis-normed-spaces"
+      ]
+    },
+    {
+      "id": "thm:functional-analysis-contraction-principle",
+      "title": "Banach Fixed Point Principle",
+      "deps": [
+        "def:functional-analysis-banach-spaces",
+        "def:functional-analysis-normed-spaces"
       ]
     }
   ],
+  "dependencies": [
+    "def:functional-analysis-normed-spaces"
+  ],
   "exports": [
     "def:functional-analysis-banach-spaces",
-    "thm:functional-analysis-banach-spaces-test"
+    "def:functional-analysis-completion",
+    "thm:functional-analysis-banach-spaces-test",
+    "thm:functional-analysis-contraction-principle"
   ],
   "teaching_topics": [
-    "Completeness",
-    "closed subspaces",
-    "completions",
-    "Banach examples",
-    "Banach fixed point"
+    "Definitions in use",
+    "Canonical examples",
+    "Proof strategy",
+    "Diagnostics",
+    "Source-specific mapping"
   ],
   "source_alignment": [
-    "FA1 Conway",
-    "FA2 Brezis",
-    "FA4 Rudin",
-    "FA6 Kreyszig",
-    "FA7 Reed-Simon"
+    "kreyszig-introductory-functional-analysis: Ch 2 and Ch 5",
+    "conway-course-in-functional-analysis: Ch III",
+    "brezis-functional-analysis-sobolev-pde: Ch 4"
   ]
 }

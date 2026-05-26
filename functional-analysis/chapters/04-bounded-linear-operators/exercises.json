@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:04-bounded-linear-operators-routine",
       "difficulty": "routine",
-      "prompt": "Compute ||T|| for T(a,b)=a-b from (R^2,||.||_1) to R.",
-      "originality_signature": "04-bounded-linear-operators-routine-clean-room-fa",
+      "prompt": "Compute the norm of the right shift on l^2.",
+      "originality_signature": "04-bounded-linear-operators-routine-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:04-bounded-linear-operators-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:04-bounded-linear-operators-conceptual",
       "difficulty": "medium",
-      "prompt": "State the central definition and one required hypothesis.",
-      "originality_signature": "04-bounded-linear-operators-conceptual-clean-room-fa",
+      "prompt": "Why is differentiation on polynomials with sup norm unbounded?",
+      "originality_signature": "04-bounded-linear-operators-conceptual-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:04-bounded-linear-operators-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:04-bounded-linear-operators-derivation",
       "difficulty": "medium",
-      "prompt": "Summarize the proof sketch.",
-      "originality_signature": "04-bounded-linear-operators-derivation-clean-room-fa",
+      "prompt": "Prove a bounded linear map is continuous at zero.",
+      "originality_signature": "04-bounded-linear-operators-derivation-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:04-bounded-linear-operators-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:04-bounded-linear-operators-synthesis",
       "difficulty": "medium",
-      "prompt": "Connect this topic to a later chapter.",
-      "originality_signature": "04-bounded-linear-operators-synthesis-clean-room-fa",
+      "prompt": "Classify shift, diagonal with a_n->0, multiplication by L^infty g, and differentiation.",
+      "originality_signature": "04-bounded-linear-operators-synthesis-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:04-bounded-linear-operators-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:04-bounded-linear-operators-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "Diagnose a finite-dimensional shortcut.",
-      "originality_signature": "04-bounded-linear-operators-error-diagnosis-clean-room-fa",
+      "prompt": "A proof lets the bound depend on x. Why is that wrong?",
+      "originality_signature": "04-bounded-linear-operators-error-diagnosis-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:04-bounded-linear-operators-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:04-bounded-linear-operators-routine",
       "exercise_anchor": "exr:04-bounded-linear-operators-routine",
-      "solution": "|a-b|<=|a|+|b| and equality at (1,0), so ||T||=1."
+      "solution": "The shift preserves the l^2 norm, so its operator norm is one."
     },
     {
       "anchor": "sol:04-bounded-linear-operators-conceptual",
       "exercise_anchor": "exr:04-bounded-linear-operators-conceptual",
-      "solution": "The definition and theorem statement in the chapter give the required hypothesis."
+      "solution": "p_n(t)=t^n has sup norm one while p_n' has sup norm n."
     },
     {
       "anchor": "sol:04-bounded-linear-operators-derivation",
       "exercise_anchor": "exr:04-bounded-linear-operators-derivation",
-      "solution": "Use the proof paragraph: structural input, main tool, conclusion."
+      "solution": "Use ||Tx||<=C||x|| and choose ||x||<eps/C."
     },
     {
       "anchor": "sol:04-bounded-linear-operators-synthesis",
       "exercise_anchor": "exr:04-bounded-linear-operators-synthesis",
-      "solution": "Use the dependency list in the teaching core."
+      "solution": "The first three are bounded in their stated spaces; differentiation is unbounded in the sup-norm polynomial model."
     },
     {
       "anchor": "sol:04-bounded-linear-operators-error-diagnosis",
       "exercise_anchor": "exr:04-bounded-linear-operators-error-diagnosis",
-      "solution": "The shortcut fails when compactness, weak topology, spectrum, or completeness differs in infinite dimension."
+      "solution": "Operator boundedness requires one constant for all x."
     }
   ]
 }

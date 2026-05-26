@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:11-weak-topologies-routine",
       "difficulty": "routine",
-      "prompt": "Show e_n -> 0 weakly in l^2.",
-      "originality_signature": "11-weak-topologies-routine-clean-room-fa",
+      "prompt": "Show e_n is weakly null in c_0.",
+      "originality_signature": "11-weak-topologies-routine-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:11-weak-topologies-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:11-weak-topologies-conceptual",
       "difficulty": "medium",
-      "prompt": "State the central definition and one required hypothesis.",
-      "originality_signature": "11-weak-topologies-conceptual-clean-room-fa",
+      "prompt": "Why is weak-star topology not the same as weak topology on X*?",
+      "originality_signature": "11-weak-topologies-conceptual-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:11-weak-topologies-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:11-weak-topologies-derivation",
       "difficulty": "medium",
-      "prompt": "Summarize the proof sketch.",
-      "originality_signature": "11-weak-topologies-derivation-clean-room-fa",
+      "prompt": "Sketch Banach-Alaoglu.",
+      "originality_signature": "11-weak-topologies-derivation-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:11-weak-topologies-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:11-weak-topologies-synthesis",
       "difficulty": "medium",
-      "prompt": "Connect this topic to a later chapter.",
-      "originality_signature": "11-weak-topologies-synthesis-clean-room-fa",
+      "prompt": "Compare weakly null e_n in l^p, c_0, and l^1.",
+      "originality_signature": "11-weak-topologies-synthesis-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:11-weak-topologies-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:11-weak-topologies-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "Diagnose a finite-dimensional shortcut.",
-      "originality_signature": "11-weak-topologies-error-diagnosis-clean-room-fa",
+      "prompt": "A proof of weak-star compactness uses only sequences. What is the risk?",
+      "originality_signature": "11-weak-topologies-error-diagnosis-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:11-weak-topologies-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:11-weak-topologies-routine",
       "exercise_anchor": "exr:11-weak-topologies-routine",
-      "solution": "For y in l^2, <e_n,y>=conjugate(y_n), and y_n -> 0."
+      "solution": "Every l^1 test sequence has coordinates tending to zero."
     },
     {
       "anchor": "sol:11-weak-topologies-conceptual",
       "exercise_anchor": "exr:11-weak-topologies-conceptual",
-      "solution": "The definition and theorem statement in the chapter give the required hypothesis."
+      "solution": "Weak-star tests only against X; weak tests against X**."
     },
     {
       "anchor": "sol:11-weak-topologies-derivation",
       "exercise_anchor": "exr:11-weak-topologies-derivation",
-      "solution": "Use the proof paragraph: structural input, main tool, conclusion."
+      "solution": "Embed the dual ball into a product of compact scalar disks and use Tychonoff."
     },
     {
       "anchor": "sol:11-weak-topologies-synthesis",
       "exercise_anchor": "exr:11-weak-topologies-synthesis",
-      "solution": "Use the dependency list in the teaching core."
+      "solution": "It works in l^p for 1<p<infinity and c_0; Schur property blocks the l^1 version."
     },
     {
       "anchor": "sol:11-weak-topologies-error-diagnosis",
       "exercise_anchor": "exr:11-weak-topologies-error-diagnosis",
-      "solution": "The shortcut fails when compactness, weak topology, spectrum, or completeness differs in infinite dimension."
+      "solution": "Nets may be required without metrizability."
     }
   ]
 }

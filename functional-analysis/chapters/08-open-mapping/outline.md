@@ -2,18 +2,19 @@
 
 ## Aim
 
-Replace scaffold prose with source-aligned functional-analysis teaching.
+Why do surjective bounded maps between Banach spaces send balls to neighborhoods?
 
-## Sequence
+## Teaching Sequence
 
-- Open mapping
-- bounded inverse
-- closed graph
-- quotients/equivalent norms
-- failure cases
+- Definitions in use
+- Canonical examples
+- Proof strategy
+- Diagnostics
+- Source-specific source map
+- Concrete exercises with solutions
 
 ## Transfer Checks
 
 - The learner can state definitions and hypotheses.
-- The learner can work a concrete example.
-- The learner can reject a near-miss by naming the failed condition.
+- The learner can compute a canonical example.
+- The learner can diagnose a failed theorem application.

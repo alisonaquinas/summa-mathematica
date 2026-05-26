@@ -3,33 +3,56 @@
   "definitions": [
     {
       "id": "def:functional-analysis-bounded-linear-operators",
-      "deps": []
+      "title": "Bounded linear operator",
+      "deps": [
+        "def:functional-analysis-banach-spaces"
+      ]
+    },
+    {
+      "id": "def:functional-analysis-bounded-linear-operators-diagnostic",
+      "title": "Bounded Linear Operators diagnostic",
+      "deps": [
+        "def:functional-analysis-banach-spaces"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:functional-analysis-bounded-linear-operators-test",
+      "title": "Bounded Iff Continuous",
       "deps": [
-        "def:functional-analysis-bounded-linear-operators"
+        "def:functional-analysis-bounded-linear-operators",
+        "def:functional-analysis-banach-spaces"
+      ]
+    },
+    {
+      "id": "thm:functional-analysis-bounded-linear-operators-application",
+      "title": "Bounded Linear Operators application principle",
+      "deps": [
+        "def:functional-analysis-bounded-linear-operators",
+        "def:functional-analysis-banach-spaces"
       ]
     }
   ],
+  "dependencies": [
+    "def:functional-analysis-banach-spaces"
+  ],
   "exports": [
     "def:functional-analysis-bounded-linear-operators",
-    "thm:functional-analysis-bounded-linear-operators-test"
+    "def:functional-analysis-bounded-linear-operators-diagnostic",
+    "thm:functional-analysis-bounded-linear-operators-test",
+    "thm:functional-analysis-bounded-linear-operators-application"
   ],
   "teaching_topics": [
-    "Operator norm",
-    "bounded iff continuous",
-    "B(X,Y)",
-    "examples",
-    "unbounded/domain-sensitive maps"
+    "Definitions in use",
+    "Canonical examples",
+    "Proof strategy",
+    "Diagnostics",
+    "Source-specific mapping"
   ],
   "source_alignment": [
-    "FA1 Conway",
-    "FA2 Brezis",
-    "FA4 Rudin",
-    "FA6 Kreyszig",
-    "FA7 Reed-Simon"
+    "kreyszig-introductory-functional-analysis: Ch 2 and Ch 7",
+    "conway-course-in-functional-analysis: Ch II and Ch VI",
+    "reed-simon-functional-analysis-vol1: Sec VI"
   ]
 }

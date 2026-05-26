@@ -1,26 +1,41 @@
 [
   {
-    "id": "ex:08-open-mapping-routine",
-    "problem": "Which theorem proves a closed everywhere-defined linear map between Banach spaces is bounded?",
-    "setup": "State the chapter definition and hypotheses before computing.",
+    "id": "ex:08-open-mapping-canonical",
+    "title": "Open Mapping canonical example",
+    "problem": "Bounded inverse theorem says a bounded bijection between Banach spaces has bounded inverse.",
+    "setup": "Name the space, topology, and hypotheses before computing.",
     "steps": [
-      "Identify the space/topology.",
-      "Apply the relevant theorem.",
-      "Check the conclusion."
+      "Name the space and topology.",
+      "Check each theorem hypothesis.",
+      "Compute the decisive bound, limit, spectrum, or test functional."
     ],
-    "answer": "The closed graph theorem.",
-    "check": "Uses the chapter structure."
+    "answer": "Compute the decisive bound, limit, spectrum, or test functional.",
+    "check": "The example is classified by hypotheses, not by analogy."
   },
   {
-    "id": "ex:08-open-mapping-diagnostic",
-    "problem": "Find a near-miss for Open Mapping.",
-    "setup": "Drop one hypothesis and explain the failure.",
+    "id": "ex:08-open-mapping-contrast",
+    "title": "Open Mapping contrast",
+    "problem": "Closed graph theorem says a linear map between Banach spaces with closed graph is bounded.",
+    "setup": "Name the space, topology, and hypotheses before computing.",
     "steps": [
-      "Name the theorem.",
-      "Find the missing hypothesis.",
-      "Repair the statement."
+      "Identify the tempting finite-dimensional conclusion.",
+      "Use the stated infinite-dimensional model.",
+      "Compute the property that blocks the shortcut."
     ],
-    "answer": "The missing hypothesis is load-bearing; restore it before applying the theorem.",
-    "check": "Names the failed condition."
+    "answer": "Compute the property that blocks the shortcut.",
+    "check": "The contrast prevents false transfer from matrices."
+  },
+  {
+    "id": "ex:08-open-mapping-operator",
+    "title": "Open Mapping operator model",
+    "problem": "Polynomial spaces with mismatched incomplete norms warn against inverse claims without Banach hypotheses.",
+    "setup": "Name the space, topology, and hypotheses before computing.",
+    "steps": [
+      "Classify the operator or sequence.",
+      "State the computation that decides the classification.",
+      "Record the theorem that becomes available."
+    ],
+    "answer": "Record the theorem that becomes available.",
+    "check": "The model makes the theorem usable."
   }
 ]

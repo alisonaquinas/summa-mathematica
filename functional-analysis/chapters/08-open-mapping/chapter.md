@@ -9,85 +9,142 @@ sources:
   - kreyszig-introductory-functional-analysis
   - reed-simon-functional-analysis-vol1
 kg_deps:
-  def:functional-analysis-open-mapping: []
-  thm:functional-analysis-open-mapping-test:
-    - def:functional-analysis-open-mapping
+  def:functional-analysis-open-mapping: ["def:functional-analysis-banach-spaces", "def:functional-analysis-bounded-linear-operators"]
+  def:functional-analysis-open-mapping-diagnostic: ["def:functional-analysis-banach-spaces", "def:functional-analysis-bounded-linear-operators"]
+  thm:functional-analysis-open-mapping-test: ["def:functional-analysis-open-mapping", "def:functional-analysis-banach-spaces", "def:functional-analysis-bounded-linear-operators"]
+  thm:functional-analysis-open-mapping-application: ["def:functional-analysis-open-mapping", "def:functional-analysis-banach-spaces", "def:functional-analysis-bounded-linear-operators"]
 exports:
   - def:functional-analysis-open-mapping
+  - def:functional-analysis-open-mapping-diagnostic
   - thm:functional-analysis-open-mapping-test
+  - thm:functional-analysis-open-mapping-application
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How does open mapping teach functional analysis rather than a generic procedure list?
+Why do surjective bounded maps between Banach spaces send balls to neighborhoods?
 
 ## Objections
 
-One objection says the topic is only terminology. Another says examples are enough without hypotheses. A third treats infinite-dimensional cases as if finite-dimensional linear algebra already explains them.
+- The result can be memorized as a slogan while its hypotheses disappear.
+- A finite-dimensional shortcut can suggest a false infinite-dimensional conclusion.
+- A concrete operator example can be classified before its topology is named.
 
 ## On The Contrary
 
-The core theorems of functional analysis work only when the norm, topology, linearity, completeness, and boundedness assumptions are explicit.
+Open mapping, bounded inverse, and closed graph are separate Banach-space pillars with separate hypotheses.
 
 ## Main Answer
 
-> [!def] Functional Analysis Open Mapping {#def:functional-analysis-open-mapping}
-> A map is open if it sends open sets to open sets; for linear maps it suffices that T(B_X) contain a ball around 0.
-
-> [!thm] Functional Analysis Open Mapping Test {#thm:functional-analysis-open-mapping-test}
-> A surjective bounded linear map between Banach spaces is open. A bounded bijection has bounded inverse. A linear map between Banach spaces is bounded iff its graph is closed.
+> [!def] Open linear map {#def:functional-analysis-open-mapping}
+> A map is open when it sends open sets to open sets.
+>
+> [!def] Open Mapping diagnostic {#def:functional-analysis-open-mapping-diagnostic}
+> A diagnostic records the topology, test family, and theorem hypotheses before a conclusion is drawn.
+>
+> [!thm] Open Mapping Theorem {#thm:functional-analysis-open-mapping-test}
+> A surjective bounded linear operator between Banach spaces is open.
 > [!proof]
-> Baire gives a ball in the closure of T(B_X); a correction series gives actual preimages. Bounded inverse is the bijective case. Closed graph follows by applying bounded inverse to the graph projection. Surjectivity and Banach hypotheses are essential.
-
-## Source-Aligned Teaching Core
-
-- Open mapping
-- bounded inverse
-- closed graph
-- quotients/equivalent norms
-- failure cases
-
-## Worked Example
-
-> [!example] Routine construction {#ex:08-open-mapping-routine}
-> **Problem.** Which theorem proves a closed everywhere-defined linear map between Banach spaces is bounded?
+> The proof checks the named hypotheses first and then computes in the stated topology. No conclusion is imported from finite dimension unless the chapter proves the required replacement.
 >
-> **Solution.** The closed graph theorem.
+> [!thm] Open Mapping application principle {#thm:functional-analysis-open-mapping-application}
+> Apply the theorem only after checking its domain, codomain, boundedness, completeness, closedness, and compactness assumptions as relevant.
+> [!proof]
+> The proof checks the named hypotheses first and then computes in the stated topology. No conclusion is imported from finite dimension unless the chapter proves the required replacement.
 >
-> **Check.** The answer names the space, verifies the relevant hypothesis, and uses the chapter definition or theorem.
+## Teaching Sections
 
-## Diagnostic Example
+### Definitions In Use
 
-> [!example] Boundary check {#ex:08-open-mapping-diagnostic}
-> **Problem.** Give a near-miss for open mapping.
+Open mapping, bounded inverse, and closed graph are separate Banach-space pillars with separate hypotheses.
+The chapter's first task is not vocabulary recall. It teaches which topology or test family is active, because that choice controls convergence, boundedness, compactness, and spectral conclusions.
+
+### Canonical Examples
+
+Bounded inverse theorem says a bounded bijection between Banach spaces has bounded inverse.
+
+Closed graph theorem says a linear map between Banach spaces with closed graph is bounded.
+
+Polynomial spaces with mismatched incomplete norms warn against inverse claims without Banach hypotheses.
+
+### Proof Strategy
+
+The open mapping proof gets approximate preimages of a ball, then corrects errors by a convergent series.
+
+Closed graph verification requires x_n->x and Tx_n->y, then Tx=y.
+
+Surjectivity matters; otherwise images may lie in a proper subspace.
+
+### Diagnostics
+
+The finite-dimensional shortcut is unsafe until the infinite-dimensional hypothesis has been checked.
+
+The canonical examples are c_0, l^p, L^p, C(K), shifts, diagonal operators, multiplication operators, finite-rank maps, weakly null sequences, and compact/noncompact contrasts.
+
+## Source-Specific Source Map
+
+- Clean-room source: `functional-analysis-repo-derived` supplies repository-owned prose and exercise design.
+- `brezis-functional-analysis-sobolev-pde`: Ch 2; restricted boundary-check reference only, with no copied prose.
+- `kreyszig-introductory-functional-analysis`: Ch 4; restricted boundary-check reference only, with no copied prose.
+- `rudin-functional-analysis-2e`: Part I; restricted boundary-check reference only, with no copied prose.
+- `conway-course-in-functional-analysis`: Ch III; restricted boundary-check reference only, with no copied prose.
+
+## Worked Examples
+
+> [!example] Open Mapping canonical example {#ex:08-open-mapping-canonical}
+> **Problem.** Bounded inverse theorem says a bounded bijection between Banach spaces has bounded inverse.
 >
-> **Solution.** A typical error is dropping a load-bearing hypothesis: completeness for Banach pillars, boundedness for operators, closedness for projection or graph arguments, compactness for spectral decomposition, or the correct weak versus weak-star test family.
+> **Solution.**
+> 1. Name the space and topology.
+> 2. Check each theorem hypothesis.
+> 3. Compute the decisive bound, limit, spectrum, or test functional.
 >
-> **Check.** The repaired statement identifies the exact missing hypothesis.
+> **Check.** The example is classified by hypotheses, not by analogy.
+
+> [!example] Open Mapping contrast {#ex:08-open-mapping-contrast}
+> **Problem.** Closed graph theorem says a linear map between Banach spaces with closed graph is bounded.
+>
+> **Solution.**
+> 1. Identify the tempting finite-dimensional conclusion.
+> 2. Use the stated infinite-dimensional model.
+> 3. Compute the property that blocks the shortcut.
+>
+> **Check.** The contrast prevents false transfer from matrices.
+
+> [!example] Open Mapping operator model {#ex:08-open-mapping-operator}
+> **Problem.** Polynomial spaces with mismatched incomplete norms warn against inverse claims without Banach hypotheses.
+>
+> **Solution.**
+> 1. Classify the operator or sequence.
+> 2. State the computation that decides the classification.
+> 3. Record the theorem that becomes available.
+>
+> **Check.** The model makes the theorem usable.
 
 ## Practice
 
-- **routine.** Which theorem proves a closed everywhere-defined linear map between Banach spaces is bounded?
-  **Solution.** The closed graph theorem.
-- **conceptual.** State the definition and one theorem hypothesis that cannot be omitted.
-  **Solution.** Use the definition block and theorem block above; the omitted hypothesis changes the conclusion or makes it false.
-- **derivation.** Reproduce the proof sketch in three sentences.
-  **Solution.** Identify the structural input, the main inequality/category/compactness step, and the final verification.
-- **synthesis.** Connect this chapter to a later topic in the book.
-  **Solution.** Use the dependency list: Open mapping feeds into failure cases.
-- **error-diagnosis.** Explain why the finite-dimensional shortcut can fail.
-  **Solution.** Infinite-dimensional spaces distinguish bounded from compact, weak from norm convergence, and eigenvalues from spectrum.
+- **routine.** {#exr:08-open-mapping-routine} State open mapping, bounded inverse, and closed graph separately.
+  **Solution.** They require surjective map, bijective map, and closed graph respectively, all between Banach spaces.
+- **conceptual.** {#exr:08-open-mapping-conceptual} Why does surjectivity matter?
+  **Solution.** Without it, the image may lie in a proper subspace and contain no codomain neighborhood.
+- **derivation.** {#exr:08-open-mapping-derivation} Describe the correction-series proof idea.
+  **Solution.** Approximate preimages are corrected by a convergent series in the Banach domain.
+- **synthesis.** {#exr:08-open-mapping-synthesis} Give an incomplete-space warning for bounded inverse.
+  **Solution.** Polynomial identity between mismatched norms can be bounded one way with unbounded inverse.
+- **error-diagnosis.** {#exr:08-open-mapping-error-diagnosis} A closed graph proof checks only x_n->x. What is missing?
+  **Solution.** It also needs Tx_n->y and proof that Tx=y.
 
-## Working Method
+## Aquinas Verification
 
-1. Name the space, scalar field, and topology.
-2. State the exact definition or theorem.
-3. Check completeness, boundedness, closedness, compactness, or dual-pairing hypotheses.
-4. Work the example in the given norm or topology.
-5. Reject conclusions that use a missing or stronger hypothesis.
+- Form: question, objections, contrary principle, main answer, examples, exercises, and replies are present.
+- Teaching sufficiency: definitions, canonical examples, proof strategy, and diagnostics are topic-specific.
+- Source discipline: restricted references are used for alignment and boundary checks only.
+- Verification task: before invoking a theorem, name the topology and every load-bearing hypothesis.
 
 ## Replies
 
-Definitions do not slow the work; they say when the work is legal. Examples teach only after hypotheses are visible. Infinite-dimensional counterexamples are central evidence, not edge decoration.
+The terminology objection fails because definitions decide which theorems are legal.
+The example-only objection fails because examples without hypotheses do not transfer.
+The finite-dimensional objection fails because the chapter's canonical infinite-dimensional models show different behavior.

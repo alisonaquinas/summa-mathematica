@@ -3,33 +3,63 @@
   "definitions": [
     {
       "id": "def:functional-analysis-functional-analysis-synthesis",
-      "deps": []
+      "title": "Theorem-choice diagnostic",
+      "deps": [
+        "def:functional-analysis-weak-topologies",
+        "def:functional-analysis-spectral-theory"
+      ]
+    },
+    {
+      "id": "def:functional-analysis-functional-analysis-synthesis-diagnostic",
+      "title": "Functional Analysis Synthesis diagnostic",
+      "deps": [
+        "def:functional-analysis-weak-topologies",
+        "def:functional-analysis-spectral-theory"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:functional-analysis-functional-analysis-synthesis-test",
+      "title": "Synthesis Rule",
       "deps": [
-        "def:functional-analysis-functional-analysis-synthesis"
+        "def:functional-analysis-functional-analysis-synthesis",
+        "def:functional-analysis-weak-topologies",
+        "def:functional-analysis-spectral-theory"
+      ]
+    },
+    {
+      "id": "thm:functional-analysis-functional-analysis-synthesis-application",
+      "title": "Functional Analysis Synthesis application principle",
+      "deps": [
+        "def:functional-analysis-functional-analysis-synthesis",
+        "def:functional-analysis-weak-topologies",
+        "def:functional-analysis-spectral-theory"
       ]
     }
   ],
+  "dependencies": [
+    "def:functional-analysis-weak-topologies",
+    "def:functional-analysis-spectral-theory"
+  ],
   "exports": [
     "def:functional-analysis-functional-analysis-synthesis",
-    "thm:functional-analysis-functional-analysis-synthesis-test"
+    "def:functional-analysis-functional-analysis-synthesis-diagnostic",
+    "thm:functional-analysis-functional-analysis-synthesis-test",
+    "thm:functional-analysis-functional-analysis-synthesis-application"
   ],
   "teaching_topics": [
-    "Dependency graph",
-    "four Banach pillars",
-    "weak/weak-star placement",
-    "compact/spectral diagnostics",
-    "PDE/QM boundaries"
+    "Definitions in use",
+    "Canonical examples",
+    "Proof strategy",
+    "Diagnostics",
+    "Source-specific mapping"
   ],
   "source_alignment": [
-    "FA1 Conway",
-    "FA2 Brezis",
-    "FA4 Rudin",
-    "FA6 Kreyszig",
-    "FA7 Reed-Simon"
+    "conway-course-in-functional-analysis: Ch III through Ch X",
+    "brezis-functional-analysis-sobolev-pde: Ch 1 through Ch 7",
+    "rudin-functional-analysis-2e: Parts I, III, and IV",
+    "kreyszig-introductory-functional-analysis: Ch 4 through Ch 10",
+    "reed-simon-functional-analysis-vol1: Sec VI through Sec VIII"
   ]
 }

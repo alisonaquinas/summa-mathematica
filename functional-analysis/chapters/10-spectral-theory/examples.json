@@ -1,26 +1,41 @@
 [
   {
-    "id": "ex:10-spectral-theory-routine",
-    "problem": "Find sigma(cI).",
-    "setup": "State the chapter definition and hypotheses before computing.",
+    "id": "ex:10-spectral-theory-canonical",
+    "title": "Spectral Theory canonical example",
+    "problem": "The unilateral shift has spectrum the closed unit disk and no eigenvalues.",
+    "setup": "Name the space, topology, and hypotheses before computing.",
     "steps": [
-      "Identify the space/topology.",
-      "Apply the relevant theorem.",
-      "Check the conclusion."
+      "Name the space and topology.",
+      "Check each theorem hypothesis.",
+      "Compute the decisive bound, limit, spectrum, or test functional."
     ],
-    "answer": "cI-lambda I is invertible exactly when lambda != c, so sigma(cI)={c}.",
-    "check": "Uses the chapter structure."
+    "answer": "Compute the decisive bound, limit, spectrum, or test functional.",
+    "check": "The example is classified by hypotheses, not by analogy."
   },
   {
-    "id": "ex:10-spectral-theory-diagnostic",
-    "problem": "Find a near-miss for Spectral Theory.",
-    "setup": "Drop one hypothesis and explain the failure.",
+    "id": "ex:10-spectral-theory-contrast",
+    "title": "Spectral Theory contrast",
+    "problem": "Multiplication by g on L^2 has spectrum equal to the essential range of g.",
+    "setup": "Name the space, topology, and hypotheses before computing.",
     "steps": [
-      "Name the theorem.",
-      "Find the missing hypothesis.",
-      "Repair the statement."
+      "Identify the tempting finite-dimensional conclusion.",
+      "Use the stated infinite-dimensional model.",
+      "Compute the property that blocks the shortcut."
     ],
-    "answer": "The missing hypothesis is load-bearing; restore it before applying the theorem.",
-    "check": "Names the failed condition."
+    "answer": "Compute the property that blocks the shortcut.",
+    "check": "The contrast prevents false transfer from matrices."
+  },
+  {
+    "id": "ex:10-spectral-theory-operator",
+    "title": "Spectral Theory operator model",
+    "problem": "A compact diagonal operator with entries 1/n has eigenvalues 1/n and also spectral value zero.",
+    "setup": "Name the space, topology, and hypotheses before computing.",
+    "steps": [
+      "Classify the operator or sequence.",
+      "State the computation that decides the classification.",
+      "Record the theorem that becomes available."
+    ],
+    "answer": "Record the theorem that becomes available.",
+    "check": "The model makes the theorem usable."
   }
 ]

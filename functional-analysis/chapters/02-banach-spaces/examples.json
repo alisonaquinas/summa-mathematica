@@ -1,26 +1,41 @@
 [
   {
-    "id": "ex:02-banach-spaces-routine",
+    "id": "ex:02-banach-spaces-c0",
+    "title": "c_0 is Banach",
     "problem": "Prove c_0 is closed in l^infty.",
-    "setup": "State the chapter definition and hypotheses before computing.",
+    "setup": "Name the space, topology, and hypotheses before computing.",
     "steps": [
-      "Identify the space/topology.",
-      "Apply the relevant theorem.",
-      "Check the conclusion."
+      "Let x^k in c_0 converge uniformly to x.",
+      "Choose k close to x, then use the tail of x^k.",
+      "The triangle inequality makes the tail of x small."
     ],
-    "answer": "Approximate x by x^k in c_0 in sup norm, then use the tail of x^k to make the tail of x small.",
-    "check": "Uses the chapter structure."
+    "answer": "The triangle inequality makes the tail of x small.",
+    "check": "Closed subspace plus Banach ambient space gives completeness."
   },
   {
-    "id": "ex:02-banach-spaces-diagnostic",
-    "problem": "Find a near-miss for Banach Spaces.",
-    "setup": "Drop one hypothesis and explain the failure.",
+    "id": "ex:02-banach-spaces-polynomials",
+    "title": "Incomplete polynomial space",
+    "problem": "Explain why polynomial space with sup norm is incomplete.",
+    "setup": "Name the space, topology, and hypotheses before computing.",
     "steps": [
-      "Name the theorem.",
-      "Find the missing hypothesis.",
-      "Repair the statement."
+      "Uniform limits of polynomials may be non-polynomial continuous functions.",
+      "Such limits lie in C[0,1].",
+      "They do not lie in the polynomial subspace."
     ],
-    "answer": "The missing hypothesis is load-bearing; restore it before applying the theorem.",
-    "check": "Names the failed condition."
+    "answer": "They do not lie in the polynomial subspace.",
+    "check": "The completion is larger than the starting space."
+  },
+  {
+    "id": "ex:02-banach-spaces-fixed-point",
+    "title": "Contraction proof",
+    "problem": "Explain the Picard proof for a contraction.",
+    "setup": "Name the space, topology, and hypotheses before computing.",
+    "steps": [
+      "Successive distances shrink geometrically.",
+      "The orbit is Cauchy.",
+      "Completeness gives the unique fixed point."
+    ],
+    "answer": "Completeness gives the unique fixed point.",
+    "check": "Completeness is used at the limit step."
   }
 ]

@@ -2,18 +2,19 @@
 
 ## Aim
 
-Replace scaffold prose with source-aligned functional-analysis teaching.
+How do boundedness, continuity, and domain choice control linear maps?
 
-## Sequence
+## Teaching Sequence
 
-- Operator norm
-- bounded iff continuous
-- B(X,Y)
-- examples
-- unbounded/domain-sensitive maps
+- Definitions in use
+- Canonical examples
+- Proof strategy
+- Diagnostics
+- Source-specific source map
+- Concrete exercises with solutions
 
 ## Transfer Checks
 
 - The learner can state definitions and hypotheses.
-- The learner can work a concrete example.
-- The learner can reject a near-miss by naming the failed condition.
+- The learner can compute a canonical example.
+- The learner can diagnose a failed theorem application.

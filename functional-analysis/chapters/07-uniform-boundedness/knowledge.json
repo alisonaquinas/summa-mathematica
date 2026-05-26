@@ -3,33 +3,61 @@
   "definitions": [
     {
       "id": "def:functional-analysis-uniform-boundedness",
-      "deps": []
+      "title": "Pointwise bounded family",
+      "deps": [
+        "def:functional-analysis-banach-spaces",
+        "def:functional-analysis-bounded-linear-operators"
+      ]
+    },
+    {
+      "id": "def:functional-analysis-uniform-boundedness-diagnostic",
+      "title": "Uniform Boundedness diagnostic",
+      "deps": [
+        "def:functional-analysis-banach-spaces",
+        "def:functional-analysis-bounded-linear-operators"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:functional-analysis-uniform-boundedness-test",
+      "title": "Uniform Boundedness Principle",
       "deps": [
-        "def:functional-analysis-uniform-boundedness"
+        "def:functional-analysis-uniform-boundedness",
+        "def:functional-analysis-banach-spaces",
+        "def:functional-analysis-bounded-linear-operators"
+      ]
+    },
+    {
+      "id": "thm:functional-analysis-uniform-boundedness-application",
+      "title": "Uniform Boundedness application principle",
+      "deps": [
+        "def:functional-analysis-uniform-boundedness",
+        "def:functional-analysis-banach-spaces",
+        "def:functional-analysis-bounded-linear-operators"
       ]
     }
   ],
+  "dependencies": [
+    "def:functional-analysis-banach-spaces",
+    "def:functional-analysis-bounded-linear-operators"
+  ],
   "exports": [
     "def:functional-analysis-uniform-boundedness",
-    "thm:functional-analysis-uniform-boundedness-test"
+    "def:functional-analysis-uniform-boundedness-diagnostic",
+    "thm:functional-analysis-uniform-boundedness-test",
+    "thm:functional-analysis-uniform-boundedness-application"
   ],
   "teaching_topics": [
-    "Pointwise vs uniform bounds",
-    "Banach-Steinhaus",
-    "Baire proof",
-    "examples",
-    "pointwise limits"
+    "Definitions in use",
+    "Canonical examples",
+    "Proof strategy",
+    "Diagnostics",
+    "Source-specific mapping"
   ],
   "source_alignment": [
-    "FA1 Conway",
-    "FA2 Brezis",
-    "FA4 Rudin",
-    "FA6 Kreyszig",
-    "FA7 Reed-Simon"
+    "brezis-functional-analysis-sobolev-pde: Ch 2",
+    "kreyszig-introductory-functional-analysis: Ch 4",
+    "conway-course-in-functional-analysis: Ch III"
   ]
 }

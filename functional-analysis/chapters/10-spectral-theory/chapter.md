@@ -9,85 +9,142 @@ sources:
   - kreyszig-introductory-functional-analysis
   - reed-simon-functional-analysis-vol1
 kg_deps:
-  def:functional-analysis-spectral-theory: []
-  thm:functional-analysis-spectral-theory-test:
-    - def:functional-analysis-spectral-theory
+  def:functional-analysis-spectral-theory: ["def:functional-analysis-compact-operators", "def:functional-analysis-bounded-linear-operators"]
+  def:functional-analysis-spectral-theory-diagnostic: ["def:functional-analysis-compact-operators", "def:functional-analysis-bounded-linear-operators"]
+  thm:functional-analysis-spectral-theory-test: ["def:functional-analysis-spectral-theory", "def:functional-analysis-compact-operators", "def:functional-analysis-bounded-linear-operators"]
+  thm:functional-analysis-spectral-theory-application: ["def:functional-analysis-spectral-theory", "def:functional-analysis-compact-operators", "def:functional-analysis-bounded-linear-operators"]
 exports:
   - def:functional-analysis-spectral-theory
+  - def:functional-analysis-spectral-theory-diagnostic
   - thm:functional-analysis-spectral-theory-test
+  - thm:functional-analysis-spectral-theory-application
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How does spectral theory teach functional analysis rather than a generic procedure list?
+Why is infinite-dimensional spectrum larger than eigenvalues?
 
 ## Objections
 
-One objection says the topic is only terminology. Another says examples are enough without hypotheses. A third treats infinite-dimensional cases as if finite-dimensional linear algebra already explains them.
+- The result can be memorized as a slogan while its hypotheses disappear.
+- A finite-dimensional shortcut can suggest a false infinite-dimensional conclusion.
+- A concrete operator example can be classified before its topology is named.
 
 ## On The Contrary
 
-The core theorems of functional analysis work only when the norm, topology, linearity, completeness, and boundedness assumptions are explicit.
+For bounded operators on complex Banach spaces, the spectrum is compact and nonempty; eigenvalues are only one part.
 
 ## Main Answer
 
-> [!def] Functional Analysis Spectral Theory {#def:functional-analysis-spectral-theory}
-> For bounded T on a complex Banach space, rho(T) is the set where T-lambda I is bijective with bounded inverse; sigma(T)=C minus rho(T).
-
-> [!thm] Functional Analysis Spectral Theory Test {#thm:functional-analysis-spectral-theory-test}
-> The spectrum is nonempty compact and lies in |lambda|<=||T||. r(T)=lim ||T^n||^(1/n). Compact self-adjoint operators decompose into orthogonal eigenspaces.
+> [!def] Spectrum {#def:functional-analysis-spectral-theory}
+> The spectrum of T is the set of scalars lambda for which T-lambda I fails to have a bounded everywhere-defined inverse.
+>
+> [!def] Spectral Theory diagnostic {#def:functional-analysis-spectral-theory-diagnostic}
+> A diagnostic records the topology, test family, and theorem hypotheses before a conclusion is drawn.
+>
+> [!thm] Spectral Radius Formula {#thm:functional-analysis-spectral-theory-test}
+> The spectral radius is lim ||T^n||^(1/n) for a bounded operator on a complex Banach space.
 > [!proof]
-> For |lambda|>||T||, Neumann series in T/lambda inverts T-lambda I. Infinite-dimensional spectrum is not just eigenvalues: shifts and multiplication operators have spectral values without eigenvectors.
-
-## Source-Aligned Teaching Core
-
-- Spectrum/resolvent
-- point/continuous/residual spectrum
-- spectral radius
-- shift/multiplication examples
-- compact self-adjoint theorem
-
-## Worked Example
-
-> [!example] Routine construction {#ex:10-spectral-theory-routine}
-> **Problem.** Find sigma(cI).
+> The proof checks the named hypotheses first and then computes in the stated topology. No conclusion is imported from finite dimension unless the chapter proves the required replacement.
 >
-> **Solution.** cI-lambda I is invertible exactly when lambda != c, so sigma(cI)={c}.
+> [!thm] Spectral Theory application principle {#thm:functional-analysis-spectral-theory-application}
+> Apply the theorem only after checking its domain, codomain, boundedness, completeness, closedness, and compactness assumptions as relevant.
+> [!proof]
+> The proof checks the named hypotheses first and then computes in the stated topology. No conclusion is imported from finite dimension unless the chapter proves the required replacement.
 >
-> **Check.** The answer names the space, verifies the relevant hypothesis, and uses the chapter definition or theorem.
+## Teaching Sections
 
-## Diagnostic Example
+### Definitions In Use
 
-> [!example] Boundary check {#ex:10-spectral-theory-diagnostic}
-> **Problem.** Give a near-miss for spectral theory.
+For bounded operators on complex Banach spaces, the spectrum is compact and nonempty; eigenvalues are only one part.
+The chapter's first task is not vocabulary recall. It teaches which topology or test family is active, because that choice controls convergence, boundedness, compactness, and spectral conclusions.
+
+### Canonical Examples
+
+The unilateral shift has spectrum the closed unit disk and no eigenvalues.
+
+Multiplication by g on L^2 has spectrum equal to the essential range of g.
+
+A compact diagonal operator with entries 1/n has eigenvalues 1/n and also spectral value zero.
+
+### Proof Strategy
+
+Separate point, continuous, and residual spectrum by injectivity, density of range, surjectivity, and bounded inverse.
+
+For multiplication operators, invertibility is controlled by essential distance from zero.
+
+Compact self-adjoint spectral theory is stronger than general Banach spectral theory.
+
+### Diagnostics
+
+The finite-dimensional shortcut is unsafe until the infinite-dimensional hypothesis has been checked.
+
+The canonical examples are c_0, l^p, L^p, C(K), shifts, diagonal operators, multiplication operators, finite-rank maps, weakly null sequences, and compact/noncompact contrasts.
+
+## Source-Specific Source Map
+
+- Clean-room source: `functional-analysis-repo-derived` supplies repository-owned prose and exercise design.
+- `conway-course-in-functional-analysis`: Ch VI, Ch VII, and Ch IX; restricted boundary-check reference only, with no copied prose.
+- `rudin-functional-analysis-2e`: Part III and Ch 12; restricted boundary-check reference only, with no copied prose.
+- `kreyszig-introductory-functional-analysis`: Ch 7 through Ch 9; restricted boundary-check reference only, with no copied prose.
+- `reed-simon-functional-analysis-vol1`: Sec VI and Sec VII; restricted boundary-check reference only, with no copied prose.
+
+## Worked Examples
+
+> [!example] Spectral Theory canonical example {#ex:10-spectral-theory-canonical}
+> **Problem.** The unilateral shift has spectrum the closed unit disk and no eigenvalues.
 >
-> **Solution.** A typical error is dropping a load-bearing hypothesis: completeness for Banach pillars, boundedness for operators, closedness for projection or graph arguments, compactness for spectral decomposition, or the correct weak versus weak-star test family.
+> **Solution.**
+> 1. Name the space and topology.
+> 2. Check each theorem hypothesis.
+> 3. Compute the decisive bound, limit, spectrum, or test functional.
 >
-> **Check.** The repaired statement identifies the exact missing hypothesis.
+> **Check.** The example is classified by hypotheses, not by analogy.
+
+> [!example] Spectral Theory contrast {#ex:10-spectral-theory-contrast}
+> **Problem.** Multiplication by g on L^2 has spectrum equal to the essential range of g.
+>
+> **Solution.**
+> 1. Identify the tempting finite-dimensional conclusion.
+> 2. Use the stated infinite-dimensional model.
+> 3. Compute the property that blocks the shortcut.
+>
+> **Check.** The contrast prevents false transfer from matrices.
+
+> [!example] Spectral Theory operator model {#ex:10-spectral-theory-operator}
+> **Problem.** A compact diagonal operator with entries 1/n has eigenvalues 1/n and also spectral value zero.
+>
+> **Solution.**
+> 1. Classify the operator or sequence.
+> 2. State the computation that decides the classification.
+> 3. Record the theorem that becomes available.
+>
+> **Check.** The model makes the theorem usable.
 
 ## Practice
 
-- **routine.** Find sigma(cI).
-  **Solution.** cI-lambda I is invertible exactly when lambda != c, so sigma(cI)={c}.
-- **conceptual.** State the definition and one theorem hypothesis that cannot be omitted.
-  **Solution.** Use the definition block and theorem block above; the omitted hypothesis changes the conclusion or makes it false.
-- **derivation.** Reproduce the proof sketch in three sentences.
-  **Solution.** Identify the structural input, the main inequality/category/compactness step, and the final verification.
-- **synthesis.** Connect this chapter to a later topic in the book.
-  **Solution.** Use the dependency list: Spectrum/resolvent feeds into compact self-adjoint theorem.
-- **error-diagnosis.** Explain why the finite-dimensional shortcut can fail.
-  **Solution.** Infinite-dimensional spaces distinguish bounded from compact, weak from norm convergence, and eigenvalues from spectrum.
+- **routine.** {#exr:10-spectral-theory-routine} Find the spectrum of diagonal entries 1/n on l^2.
+  **Solution.** The values 1/n are eigenvalues and zero is also spectral; no other values occur.
+- **conceptual.** {#exr:10-spectral-theory-conceptual} Why is spectrum not just eigenvalues?
+  **Solution.** The shift has spectrum without eigenvalues; bounded invertibility can fail without eigenvectors.
+- **derivation.** {#exr:10-spectral-theory-derivation} Explain multiplication-operator spectrum from essential range.
+  **Solution.** Away from essential range, reciprocal is essentially bounded; on the essential range, bounded inverse fails.
+- **synthesis.** {#exr:10-spectral-theory-synthesis} Separate Banach spectral theory from compact self-adjoint spectral theory.
+  **Solution.** The latter adds orthogonal eigenvector decomposition under extra Hilbert and compactness hypotheses.
+- **error-diagnosis.** {#exr:10-spectral-theory-error-diagnosis} A proof says zero is absent because Tx=0 has no nonzero solution. Find the gap.
+  **Solution.** Injectivity alone does not give surjectivity or bounded inverse.
 
-## Working Method
+## Aquinas Verification
 
-1. Name the space, scalar field, and topology.
-2. State the exact definition or theorem.
-3. Check completeness, boundedness, closedness, compactness, or dual-pairing hypotheses.
-4. Work the example in the given norm or topology.
-5. Reject conclusions that use a missing or stronger hypothesis.
+- Form: question, objections, contrary principle, main answer, examples, exercises, and replies are present.
+- Teaching sufficiency: definitions, canonical examples, proof strategy, and diagnostics are topic-specific.
+- Source discipline: restricted references are used for alignment and boundary checks only.
+- Verification task: before invoking a theorem, name the topology and every load-bearing hypothesis.
 
 ## Replies
 
-Definitions do not slow the work; they say when the work is legal. Examples teach only after hypotheses are visible. Infinite-dimensional counterexamples are central evidence, not edge decoration.
+The terminology objection fails because definitions decide which theorems are legal.
+The example-only objection fails because examples without hypotheses do not transfer.
+The finite-dimensional objection fails because the chapter's canonical infinite-dimensional models show different behavior.

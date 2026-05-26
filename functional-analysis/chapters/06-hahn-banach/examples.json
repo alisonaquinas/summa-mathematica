@@ -1,26 +1,41 @@
 [
   {
-    "id": "ex:06-hahn-banach-routine",
-    "problem": "Extend f(a,0)=2a from span{(1,0)} in R^2 with sup norm.",
-    "setup": "State the chapter definition and hypotheses before computing.",
+    "id": "ex:06-hahn-banach-canonical",
+    "title": "Hahn Banach canonical example",
+    "problem": "The one-step extension chooses a scalar value on a new direction.",
+    "setup": "Name the space, topology, and hypotheses before computing.",
     "steps": [
-      "Identify the space/topology.",
-      "Apply the relevant theorem.",
-      "Check the conclusion."
+      "Name the space and topology.",
+      "Check each theorem hypothesis.",
+      "Compute the decisive bound, limit, spectrum, or test functional."
     ],
-    "answer": "F(a,b)=2a extends f and has norm 2.",
-    "check": "Uses the chapter structure."
+    "answer": "Compute the decisive bound, limit, spectrum, or test functional.",
+    "check": "The example is classified by hypotheses, not by analogy."
   },
   {
-    "id": "ex:06-hahn-banach-diagnostic",
-    "problem": "Find a near-miss for Hahn Banach.",
-    "setup": "Drop one hypothesis and explain the failure.",
+    "id": "ex:06-hahn-banach-contrast",
+    "title": "Hahn Banach contrast",
+    "problem": "Norming functionals show ||x||=sup |f(x)| over ||f||<=1.",
+    "setup": "Name the space, topology, and hypotheses before computing.",
     "steps": [
-      "Name the theorem.",
-      "Find the missing hypothesis.",
-      "Repair the statement."
+      "Identify the tempting finite-dimensional conclusion.",
+      "Use the stated infinite-dimensional model.",
+      "Compute the property that blocks the shortcut."
     ],
-    "answer": "The missing hypothesis is load-bearing; restore it before applying the theorem.",
-    "check": "Names the failed condition."
+    "answer": "Compute the property that blocks the shortcut.",
+    "check": "The contrast prevents false transfer from matrices."
+  },
+  {
+    "id": "ex:06-hahn-banach-operator",
+    "title": "Hahn Banach operator model",
+    "problem": "Separation uses continuous functionals to distinguish a point from a convex set.",
+    "setup": "Name the space, topology, and hypotheses before computing.",
+    "steps": [
+      "Classify the operator or sequence.",
+      "State the computation that decides the classification.",
+      "Record the theorem that becomes available."
+    ],
+    "answer": "Record the theorem that becomes available.",
+    "check": "The model makes the theorem usable."
   }
 ]

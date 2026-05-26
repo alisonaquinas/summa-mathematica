@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:08-open-mapping-routine",
       "difficulty": "routine",
-      "prompt": "Which theorem proves a closed everywhere-defined linear map between Banach spaces is bounded?",
-      "originality_signature": "08-open-mapping-routine-clean-room-fa",
+      "prompt": "State open mapping, bounded inverse, and closed graph separately.",
+      "originality_signature": "08-open-mapping-routine-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:08-open-mapping-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:08-open-mapping-conceptual",
       "difficulty": "medium",
-      "prompt": "State the central definition and one required hypothesis.",
-      "originality_signature": "08-open-mapping-conceptual-clean-room-fa",
+      "prompt": "Why does surjectivity matter?",
+      "originality_signature": "08-open-mapping-conceptual-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:08-open-mapping-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:08-open-mapping-derivation",
       "difficulty": "medium",
-      "prompt": "Summarize the proof sketch.",
-      "originality_signature": "08-open-mapping-derivation-clean-room-fa",
+      "prompt": "Describe the correction-series proof idea.",
+      "originality_signature": "08-open-mapping-derivation-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:08-open-mapping-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:08-open-mapping-synthesis",
       "difficulty": "medium",
-      "prompt": "Connect this topic to a later chapter.",
-      "originality_signature": "08-open-mapping-synthesis-clean-room-fa",
+      "prompt": "Give an incomplete-space warning for bounded inverse.",
+      "originality_signature": "08-open-mapping-synthesis-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:08-open-mapping-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:08-open-mapping-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "Diagnose a finite-dimensional shortcut.",
-      "originality_signature": "08-open-mapping-error-diagnosis-clean-room-fa",
+      "prompt": "A closed graph proof checks only x_n->x. What is missing?",
+      "originality_signature": "08-open-mapping-error-diagnosis-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:08-open-mapping-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:08-open-mapping-routine",
       "exercise_anchor": "exr:08-open-mapping-routine",
-      "solution": "The closed graph theorem."
+      "solution": "They require surjective map, bijective map, and closed graph respectively, all between Banach spaces."
     },
     {
       "anchor": "sol:08-open-mapping-conceptual",
       "exercise_anchor": "exr:08-open-mapping-conceptual",
-      "solution": "The definition and theorem statement in the chapter give the required hypothesis."
+      "solution": "Without it, the image may lie in a proper subspace and contain no codomain neighborhood."
     },
     {
       "anchor": "sol:08-open-mapping-derivation",
       "exercise_anchor": "exr:08-open-mapping-derivation",
-      "solution": "Use the proof paragraph: structural input, main tool, conclusion."
+      "solution": "Approximate preimages are corrected by a convergent series in the Banach domain."
     },
     {
       "anchor": "sol:08-open-mapping-synthesis",
       "exercise_anchor": "exr:08-open-mapping-synthesis",
-      "solution": "Use the dependency list in the teaching core."
+      "solution": "Polynomial identity between mismatched norms can be bounded one way with unbounded inverse."
     },
     {
       "anchor": "sol:08-open-mapping-error-diagnosis",
       "exercise_anchor": "exr:08-open-mapping-error-diagnosis",
-      "solution": "The shortcut fails when compactness, weak topology, spectrum, or completeness differs in infinite dimension."
+      "solution": "It also needs Tx_n->y and proof that Tx=y."
     }
   ]
 }

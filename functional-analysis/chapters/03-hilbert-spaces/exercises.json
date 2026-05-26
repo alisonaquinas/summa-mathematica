@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:03-hilbert-spaces-routine",
       "difficulty": "routine",
-      "prompt": "Project (1,2,3) onto span{(1,1,1)}.",
-      "originality_signature": "03-hilbert-spaces-routine-clean-room-fa",
+      "prompt": "Find the L^2[0,1] projection of f onto constants.",
+      "originality_signature": "03-hilbert-spaces-routine-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:03-hilbert-spaces-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:03-hilbert-spaces-conceptual",
       "difficulty": "medium",
-      "prompt": "State the central definition and one required hypothesis.",
-      "originality_signature": "03-hilbert-spaces-conceptual-clean-room-fa",
+      "prompt": "Why must the projection theorem assume closedness?",
+      "originality_signature": "03-hilbert-spaces-conceptual-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:03-hilbert-spaces-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:03-hilbert-spaces-derivation",
       "difficulty": "medium",
-      "prompt": "Summarize the proof sketch.",
-      "originality_signature": "03-hilbert-spaces-derivation-clean-room-fa",
+      "prompt": "Show e_n is weakly null in l^2 but not norm null.",
+      "originality_signature": "03-hilbert-spaces-derivation-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:03-hilbert-spaces-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:03-hilbert-spaces-synthesis",
       "difficulty": "medium",
-      "prompt": "Connect this topic to a later chapter.",
-      "originality_signature": "03-hilbert-spaces-synthesis-clean-room-fa",
+      "prompt": "Use Riesz representation to estimate a Hilbert functional.",
+      "originality_signature": "03-hilbert-spaces-synthesis-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:03-hilbert-spaces-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:03-hilbert-spaces-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "Diagnose a finite-dimensional shortcut.",
-      "originality_signature": "03-hilbert-spaces-error-diagnosis-clean-room-fa",
+      "prompt": "A proof applies Hilbert Riesz in C[0,1] with sup norm. Find the failure.",
+      "originality_signature": "03-hilbert-spaces-error-diagnosis-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:03-hilbert-spaces-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:03-hilbert-spaces-routine",
       "exercise_anchor": "exr:03-hilbert-spaces-routine",
-      "solution": "(<x,u>/<u,u>)u=(6/3)(1,1,1)=(2,2,2)."
+      "solution": "The projection is the constant integral of f over [0,1]; the error has integral zero."
     },
     {
       "anchor": "sol:03-hilbert-spaces-conceptual",
       "exercise_anchor": "exr:03-hilbert-spaces-conceptual",
-      "solution": "The definition and theorem statement in the chapter give the required hypothesis."
+      "solution": "A dense nonclosed subspace can have distance zero from an outside vector without containing a nearest point."
     },
     {
       "anchor": "sol:03-hilbert-spaces-derivation",
       "exercise_anchor": "exr:03-hilbert-spaces-derivation",
-      "solution": "Use the proof paragraph: structural input, main tool, conclusion."
+      "solution": "For fixed y in l^2, y_n tends to zero, but ||e_n||_2=1."
     },
     {
       "anchor": "sol:03-hilbert-spaces-synthesis",
       "exercise_anchor": "exr:03-hilbert-spaces-synthesis",
-      "solution": "Use the dependency list in the teaching core."
+      "solution": "Represent F by y and use |F(x)|<=||y||||x||."
     },
     {
       "anchor": "sol:03-hilbert-spaces-error-diagnosis",
       "exercise_anchor": "exr:03-hilbert-spaces-error-diagnosis",
-      "solution": "The shortcut fails when compactness, weak topology, spectrum, or completeness differs in infinite dimension."
+      "solution": "C[0,1] with sup norm is not a Hilbert space under that norm."
     }
   ]
 }

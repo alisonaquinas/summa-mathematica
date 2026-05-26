@@ -3,33 +3,48 @@
   "definitions": [
     {
       "id": "def:functional-analysis-normed-spaces",
+      "title": "Normed space",
+      "deps": []
+    },
+    {
+      "id": "def:functional-analysis-norm-convergence",
+      "title": "Norm convergence",
       "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:functional-analysis-normed-spaces-test",
+      "title": "Norm Test",
+      "deps": [
+        "def:functional-analysis-normed-spaces"
+      ]
+    },
+    {
+      "id": "thm:functional-analysis-finite-dimensional-equivalence",
+      "title": "Finite-Dimensional Equivalence",
       "deps": [
         "def:functional-analysis-normed-spaces"
       ]
     }
   ],
+  "dependencies": [],
   "exports": [
     "def:functional-analysis-normed-spaces",
-    "thm:functional-analysis-normed-spaces-test"
+    "def:functional-analysis-norm-convergence",
+    "thm:functional-analysis-normed-spaces-test",
+    "thm:functional-analysis-finite-dimensional-equivalence"
   ],
   "teaching_topics": [
-    "Norm axioms",
-    "induced metric",
-    "l^p/L^p/C(K)/c_0",
-    "convergence modes",
-    "finite vs infinite dimension"
+    "Definitions in use",
+    "Canonical examples",
+    "Proof strategy",
+    "Diagnostics",
+    "Source-specific mapping"
   ],
   "source_alignment": [
-    "FA1 Conway",
-    "FA2 Brezis",
-    "FA4 Rudin",
-    "FA6 Kreyszig",
-    "FA7 Reed-Simon"
+    "kreyszig-introductory-functional-analysis: Ch 2",
+    "brezis-functional-analysis-sobolev-pde: Ch 4",
+    "conway-course-in-functional-analysis: Ch III"
   ]
 }

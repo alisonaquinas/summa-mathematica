@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:02-banach-spaces-routine",
       "difficulty": "routine",
-      "prompt": "Prove c_0 is closed in l^infty.",
-      "originality_signature": "02-banach-spaces-routine-clean-room-fa",
+      "prompt": "Prove a closed subspace M of a Banach space X is Banach.",
+      "originality_signature": "02-banach-spaces-routine-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:02-banach-spaces-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:02-banach-spaces-conceptual",
       "difficulty": "medium",
-      "prompt": "State the central definition and one required hypothesis.",
-      "originality_signature": "02-banach-spaces-conceptual-clean-room-fa",
+      "prompt": "Why does density of polynomials not prove polynomial space is complete?",
+      "originality_signature": "02-banach-spaces-conceptual-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:02-banach-spaces-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:02-banach-spaces-derivation",
       "difficulty": "medium",
-      "prompt": "Summarize the proof sketch.",
-      "originality_signature": "02-banach-spaces-derivation-clean-room-fa",
+      "prompt": "Give the tail proof that a uniform limit of c_0 sequences belongs to c_0.",
+      "originality_signature": "02-banach-spaces-derivation-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:02-banach-spaces-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:02-banach-spaces-synthesis",
       "difficulty": "medium",
-      "prompt": "Connect this topic to a later chapter.",
-      "originality_signature": "02-banach-spaces-synthesis-clean-room-fa",
+      "prompt": "State where completeness is used in Banach fixed point.",
+      "originality_signature": "02-banach-spaces-synthesis-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:02-banach-spaces-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:02-banach-spaces-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "Diagnose a finite-dimensional shortcut.",
-      "originality_signature": "02-banach-spaces-error-diagnosis-clean-room-fa",
+      "prompt": "A proof applies Banach fixed point on Q. Find the failure.",
+      "originality_signature": "02-banach-spaces-error-diagnosis-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:02-banach-spaces-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:02-banach-spaces-routine",
       "exercise_anchor": "exr:02-banach-spaces-routine",
-      "solution": "Approximate x by x^k in c_0 in sup norm, then use the tail of x^k to make the tail of x small."
+      "solution": "A Cauchy sequence in M converges in X, and closedness places the limit in M."
     },
     {
       "anchor": "sol:02-banach-spaces-conceptual",
       "exercise_anchor": "exr:02-banach-spaces-conceptual",
-      "solution": "The definition and theorem statement in the chapter give the required hypothesis."
+      "solution": "Density allows convergence to non-polynomial continuous functions."
     },
     {
       "anchor": "sol:02-banach-spaces-derivation",
       "exercise_anchor": "exr:02-banach-spaces-derivation",
-      "solution": "Use the proof paragraph: structural input, main tool, conclusion."
+      "solution": "Pick a nearby c_0 approximant and combine its small tail with the uniform error."
     },
     {
       "anchor": "sol:02-banach-spaces-synthesis",
       "exercise_anchor": "exr:02-banach-spaces-synthesis",
-      "solution": "Use the dependency list in the teaching core."
+      "solution": "After proving the Picard orbit is Cauchy, completeness gives its limit."
     },
     {
       "anchor": "sol:02-banach-spaces-error-diagnosis",
       "exercise_anchor": "exr:02-banach-spaces-error-diagnosis",
-      "solution": "The shortcut fails when compactness, weak topology, spectrum, or completeness differs in infinite dimension."
+      "solution": "Q is not complete."
     }
   ]
 }

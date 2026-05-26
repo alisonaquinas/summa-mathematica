@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:07-uniform-boundedness-routine",
       "difficulty": "routine",
-      "prompt": "Compute sup_n ||T_n|| for l^2 coordinate truncations.",
-      "originality_signature": "07-uniform-boundedness-routine-clean-room-fa",
+      "prompt": "For T_n(x)=n x_n on c_00 with sup norm, compute ||T_n||.",
+      "originality_signature": "07-uniform-boundedness-routine-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:07-uniform-boundedness-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:07-uniform-boundedness-conceptual",
       "difficulty": "medium",
-      "prompt": "State the central definition and one required hypothesis.",
-      "originality_signature": "07-uniform-boundedness-conceptual-clean-room-fa",
+      "prompt": "Where does Baire enter uniform boundedness?",
+      "originality_signature": "07-uniform-boundedness-conceptual-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:07-uniform-boundedness-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:07-uniform-boundedness-derivation",
       "difficulty": "medium",
-      "prompt": "Summarize the proof sketch.",
-      "originality_signature": "07-uniform-boundedness-derivation-clean-room-fa",
+      "prompt": "Show pointwise limits of bounded operators on a Banach domain are bounded.",
+      "originality_signature": "07-uniform-boundedness-derivation-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:07-uniform-boundedness-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:07-uniform-boundedness-synthesis",
       "difficulty": "medium",
-      "prompt": "Connect this topic to a later chapter.",
-      "originality_signature": "07-uniform-boundedness-synthesis-clean-room-fa",
+      "prompt": "Explain why completeness is essential.",
+      "originality_signature": "07-uniform-boundedness-synthesis-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:07-uniform-boundedness-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:07-uniform-boundedness-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "Diagnose a finite-dimensional shortcut.",
-      "originality_signature": "07-uniform-boundedness-error-diagnosis-clean-room-fa",
+      "prompt": "A proof applies UBP on an incomplete domain. Find the gap.",
+      "originality_signature": "07-uniform-boundedness-error-diagnosis-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:07-uniform-boundedness-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:07-uniform-boundedness-routine",
       "exercise_anchor": "exr:07-uniform-boundedness-routine",
-      "solution": "Each truncation is a projection with norm 1."
+      "solution": "Testing e_n gives ||T_n||=n."
     },
     {
       "anchor": "sol:07-uniform-boundedness-conceptual",
       "exercise_anchor": "exr:07-uniform-boundedness-conceptual",
-      "solution": "The definition and theorem statement in the chapter give the required hypothesis."
+      "solution": "Closed sets E_n cover X; Baire gives one with interior, yielding a norm bound."
     },
     {
       "anchor": "sol:07-uniform-boundedness-derivation",
       "exercise_anchor": "exr:07-uniform-boundedness-derivation",
-      "solution": "Use the proof paragraph: structural input, main tool, conclusion."
+      "solution": "Pointwise convergence gives pointwise boundedness; uniform boundedness gives a common norm bound."
     },
     {
       "anchor": "sol:07-uniform-boundedness-synthesis",
       "exercise_anchor": "exr:07-uniform-boundedness-synthesis",
-      "solution": "Use the dependency list in the teaching core."
+      "solution": "The c_00 example is pointwise bounded but not uniformly bounded."
     },
     {
       "anchor": "sol:07-uniform-boundedness-error-diagnosis",
       "exercise_anchor": "exr:07-uniform-boundedness-error-diagnosis",
-      "solution": "The shortcut fails when compactness, weak topology, spectrum, or completeness differs in infinite dimension."
+      "solution": "The theorem requires a Banach domain."
     }
   ]
 }

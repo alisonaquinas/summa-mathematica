@@ -1,6 +1,19 @@
 # Source Map
 
 - Clean-room source: `functional-analysis-repo-derived`.
-- Primary alignment: FA1 Conway, FA2 Brezis, FA4 Rudin, FA6 Kreyszig, and FA7 Reed-Simon as recorded in `docs/functional-analysis-source-notes.md`.
-- Load-bearing topics: Spectrum/resolvent; point/continuous/residual spectrum; spectral radius; shift/multiplication examples; compact self-adjoint theorem.
 - Rights status: repository-owned synthesis. Restricted PDFs are boundary-check references only; no restricted prose copied.
+
+## Chapter-Specific Alignment
+
+- `conway-course-in-functional-analysis`: Ch VI, Ch VII, and Ch IX; topic roster and boundary check only.
+- `rudin-functional-analysis-2e`: Part III and Ch 12; topic roster and boundary check only.
+- `kreyszig-introductory-functional-analysis`: Ch 7 through Ch 9; topic roster and boundary check only.
+- `reed-simon-functional-analysis-vol1`: Sec VI and Sec VII; topic roster and boundary check only.
+
+## Load-Bearing Topics
+
+- Definitions in use
+- Canonical examples
+- Proof strategy
+- Diagnostics
+- Concrete exercises and solutions

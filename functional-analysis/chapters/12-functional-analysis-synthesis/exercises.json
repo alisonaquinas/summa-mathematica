@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:12-functional-analysis-synthesis-routine",
       "difficulty": "routine",
-      "prompt": "Choose the theorem for inverse continuity of a bounded bijection between Banach spaces.",
-      "originality_signature": "12-functional-analysis-synthesis-routine-clean-room-fa",
+      "prompt": "Match extension, inverse continuity, and weak compactness to theorems.",
+      "originality_signature": "12-functional-analysis-synthesis-routine-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:12-functional-analysis-synthesis-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:12-functional-analysis-synthesis-conceptual",
       "difficulty": "medium",
-      "prompt": "State the central definition and one required hypothesis.",
-      "originality_signature": "12-functional-analysis-synthesis-conceptual-clean-room-fa",
+      "prompt": "Why must a capstone begin by naming topology?",
+      "originality_signature": "12-functional-analysis-synthesis-conceptual-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:12-functional-analysis-synthesis-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:12-functional-analysis-synthesis-derivation",
       "difficulty": "medium",
-      "prompt": "Summarize the proof sketch.",
-      "originality_signature": "12-functional-analysis-synthesis-derivation-clean-room-fa",
+      "prompt": "Solve pointwise operator-limit workflow.",
+      "originality_signature": "12-functional-analysis-synthesis-derivation-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:12-functional-analysis-synthesis-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:12-functional-analysis-synthesis-synthesis",
       "difficulty": "medium",
-      "prompt": "Connect this topic to a later chapter.",
-      "originality_signature": "12-functional-analysis-synthesis-synthesis-clean-room-fa",
+      "prompt": "Classify an integral operator before spectral conclusions.",
+      "originality_signature": "12-functional-analysis-synthesis-synthesis-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:12-functional-analysis-synthesis-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:12-functional-analysis-synthesis-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "Diagnose a finite-dimensional shortcut.",
-      "originality_signature": "12-functional-analysis-synthesis-error-diagnosis-clean-room-fa",
+      "prompt": "A proof uses unbounded self-adjoint spectral theorem here. Mark the scope issue.",
+      "originality_signature": "12-functional-analysis-synthesis-error-diagnosis-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:12-functional-analysis-synthesis-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:12-functional-analysis-synthesis-routine",
       "exercise_anchor": "exr:12-functional-analysis-synthesis-routine",
-      "solution": "Use the bounded inverse theorem, derived from open mapping."
+      "solution": "Use Hahn-Banach, bounded inverse/open mapping, and reflexivity or Banach-Alaoglu respectively."
     },
     {
       "anchor": "sol:12-functional-analysis-synthesis-conceptual",
       "exercise_anchor": "exr:12-functional-analysis-synthesis-conceptual",
-      "solution": "The definition and theorem statement in the chapter give the required hypothesis."
+      "solution": "Norm, weak, and weak-star topologies have different convergence and compactness rules."
     },
     {
       "anchor": "sol:12-functional-analysis-synthesis-derivation",
       "exercise_anchor": "exr:12-functional-analysis-synthesis-derivation",
-      "solution": "Use the proof paragraph: structural input, main tool, conclusion."
+      "solution": "Check bounded linear maps, apply uniform boundedness, then bound the pointwise limit."
     },
     {
       "anchor": "sol:12-functional-analysis-synthesis-synthesis",
       "exercise_anchor": "exr:12-functional-analysis-synthesis-synthesis",
-      "solution": "Use the dependency list in the teaching core."
+      "solution": "Prove boundedness, compactness, and self-adjointness before using compact self-adjoint spectral theory."
     },
     {
       "anchor": "sol:12-functional-analysis-synthesis-error-diagnosis",
       "exercise_anchor": "exr:12-functional-analysis-synthesis-error-diagnosis",
-      "solution": "The shortcut fails when compactness, weak topology, spectrum, or completeness differs in infinite dimension."
+      "solution": "This book only boundaries that lane; it does not prove the full unbounded theorem."
     }
   ]
 }

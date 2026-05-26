@@ -1,26 +1,41 @@
 [
   {
-    "id": "ex:01-normed-spaces-routine",
-    "problem": "Verify ||(a,b)||=|a|+2|b| on R^2 is a norm.",
-    "setup": "State the chapter definition and hypotheses before computing.",
+    "id": "ex:01-normed-spaces-c0",
+    "title": "Coordinate versus norm convergence",
+    "problem": "Show e_n in c_0 converges coordinatewise to zero but not in norm.",
+    "setup": "Name the space, topology, and hypotheses before computing.",
     "steps": [
-      "Identify the space/topology.",
-      "Apply the relevant theorem.",
-      "Check the conclusion."
+      "Each fixed coordinate is eventually zero.",
+      "The c_0 norm of every e_n is one.",
+      "Norm convergence to zero therefore fails."
     ],
-    "answer": "Use absolute-value positivity, homogeneity, and triangle inequality; zero norm forces a=b=0.",
-    "check": "Uses the chapter structure."
+    "answer": "Norm convergence to zero therefore fails.",
+    "check": "Coordinate tests do not replace norm tests."
   },
   {
-    "id": "ex:01-normed-spaces-diagnostic",
-    "problem": "Find a near-miss for Normed Spaces.",
-    "setup": "Drop one hypothesis and explain the failure.",
+    "id": "ex:01-normed-spaces-Ck",
+    "title": "Pointwise failure in C[0,1]",
+    "problem": "Analyze f_n(t)=t^n in the sup norm.",
+    "setup": "Name the space, topology, and hypotheses before computing.",
     "steps": [
-      "Name the theorem.",
-      "Find the missing hypothesis.",
-      "Repair the statement."
+      "For t<1 the values tend to zero, but f_n(1)=1.",
+      "The pointwise limit is discontinuous.",
+      "The sup norm of f_n remains one."
     ],
-    "answer": "The missing hypothesis is load-bearing; restore it before applying the theorem.",
-    "check": "Names the failed condition."
+    "answer": "The sup norm of f_n remains one.",
+    "check": "Sup-norm convergence preserves continuity of limits."
+  },
+  {
+    "id": "ex:01-normed-spaces-seminorm",
+    "title": "Seminorm failure",
+    "problem": "Decide whether p(f)=|f(0)| is a norm.",
+    "setup": "Name the space, topology, and hypotheses before computing.",
+    "steps": [
+      "Nonnegativity, homogeneity, and triangle inequality hold.",
+      "Separation fails for f(t)=t.",
+      "Thus p is only a seminorm."
+    ],
+    "answer": "Thus p is only a seminorm.",
+    "check": "One failed axiom rejects the norm claim."
   }
 ]

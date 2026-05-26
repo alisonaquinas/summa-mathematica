@@ -2,18 +2,19 @@
 
 ## Aim
 
-Replace scaffold prose with source-aligned functional-analysis teaching.
+When does pointwise boundedness force a uniform operator-norm bound?
 
-## Sequence
+## Teaching Sequence
 
-- Pointwise vs uniform bounds
-- Banach-Steinhaus
-- Baire proof
-- examples
-- pointwise limits
+- Definitions in use
+- Canonical examples
+- Proof strategy
+- Diagnostics
+- Source-specific source map
+- Concrete exercises with solutions
 
 ## Transfer Checks
 
 - The learner can state definitions and hypotheses.
-- The learner can work a concrete example.
-- The learner can reject a near-miss by naming the failed condition.
+- The learner can compute a canonical example.
+- The learner can diagnose a failed theorem application.

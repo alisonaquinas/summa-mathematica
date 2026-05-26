@@ -2,18 +2,19 @@
 
 ## Aim
 
-Replace scaffold prose with source-aligned functional-analysis teaching.
+How should one choose the correct theorem for a new problem?
 
-## Sequence
+## Teaching Sequence
 
-- Dependency graph
-- four Banach pillars
-- weak/weak-star placement
-- compact/spectral diagnostics
-- PDE/QM boundaries
+- Definitions in use
+- Canonical examples
+- Proof strategy
+- Diagnostics
+- Source-specific source map
+- Concrete exercises with solutions
 
 ## Transfer Checks
 
 - The learner can state definitions and hypotheses.
-- The learner can work a concrete example.
-- The learner can reject a near-miss by naming the failed condition.
+- The learner can compute a canonical example.
+- The learner can diagnose a failed theorem application.

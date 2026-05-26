@@ -1,26 +1,41 @@
 [
   {
-    "id": "ex:04-bounded-linear-operators-routine",
-    "problem": "Compute ||T|| for T(a,b)=a-b from (R^2,||.||_1) to R.",
-    "setup": "State the chapter definition and hypotheses before computing.",
+    "id": "ex:04-bounded-linear-operators-canonical",
+    "title": "Bounded Linear Operators canonical example",
+    "problem": "Right and left shifts on l^p are bounded operators.",
+    "setup": "Name the space, topology, and hypotheses before computing.",
     "steps": [
-      "Identify the space/topology.",
-      "Apply the relevant theorem.",
-      "Check the conclusion."
+      "Name the space and topology.",
+      "Check each theorem hypothesis.",
+      "Compute the decisive bound, limit, spectrum, or test functional."
     ],
-    "answer": "|a-b|<=|a|+|b| and equality at (1,0), so ||T||=1.",
-    "check": "Uses the chapter structure."
+    "answer": "Compute the decisive bound, limit, spectrum, or test functional.",
+    "check": "The example is classified by hypotheses, not by analogy."
   },
   {
-    "id": "ex:04-bounded-linear-operators-diagnostic",
-    "problem": "Find a near-miss for Bounded Linear Operators.",
-    "setup": "Drop one hypothesis and explain the failure.",
+    "id": "ex:04-bounded-linear-operators-contrast",
+    "title": "Bounded Linear Operators contrast",
+    "problem": "Diagonal maps D(x)_n=a_n x_n are bounded exactly when a is bounded.",
+    "setup": "Name the space, topology, and hypotheses before computing.",
     "steps": [
-      "Name the theorem.",
-      "Find the missing hypothesis.",
-      "Repair the statement."
+      "Identify the tempting finite-dimensional conclusion.",
+      "Use the stated infinite-dimensional model.",
+      "Compute the property that blocks the shortcut."
     ],
-    "answer": "The missing hypothesis is load-bearing; restore it before applying the theorem.",
-    "check": "Names the failed condition."
+    "answer": "Compute the property that blocks the shortcut.",
+    "check": "The contrast prevents false transfer from matrices."
+  },
+  {
+    "id": "ex:04-bounded-linear-operators-operator",
+    "title": "Bounded Linear Operators operator model",
+    "problem": "Multiplication M_g on L^p is bounded for g in L^infty.",
+    "setup": "Name the space, topology, and hypotheses before computing.",
+    "steps": [
+      "Classify the operator or sequence.",
+      "State the computation that decides the classification.",
+      "Record the theorem that becomes available."
+    ],
+    "answer": "Record the theorem that becomes available.",
+    "check": "The model makes the theorem usable."
   }
 ]

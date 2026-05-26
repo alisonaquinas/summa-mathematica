@@ -2,18 +2,19 @@
 
 ## Aim
 
-Replace scaffold prose with source-aligned functional-analysis teaching.
+How does compactness differ from boundedness and finite rank?
 
-## Sequence
+## Teaching Sequence
 
-- Compact definition
-- finite-rank/integral examples
-- noncompact identity/shift
-- Fredholm alternative
-- compact self-adjoint spectrum
+- Definitions in use
+- Canonical examples
+- Proof strategy
+- Diagnostics
+- Source-specific source map
+- Concrete exercises with solutions
 
 ## Transfer Checks
 
 - The learner can state definitions and hypotheses.
-- The learner can work a concrete example.
-- The learner can reject a near-miss by naming the failed condition.
+- The learner can compute a canonical example.
+- The learner can diagnose a failed theorem application.

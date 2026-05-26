@@ -3,33 +3,62 @@
   "definitions": [
     {
       "id": "def:functional-analysis-compact-operators",
-      "deps": []
+      "title": "Compact operator",
+      "deps": [
+        "def:functional-analysis-bounded-linear-operators",
+        "def:functional-analysis-hilbert-spaces"
+      ]
+    },
+    {
+      "id": "def:functional-analysis-compact-operators-diagnostic",
+      "title": "Compact Operators diagnostic",
+      "deps": [
+        "def:functional-analysis-bounded-linear-operators",
+        "def:functional-analysis-hilbert-spaces"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:functional-analysis-compact-operators-test",
+      "title": "Finite-Rank Compactness",
       "deps": [
-        "def:functional-analysis-compact-operators"
+        "def:functional-analysis-compact-operators",
+        "def:functional-analysis-bounded-linear-operators",
+        "def:functional-analysis-hilbert-spaces"
+      ]
+    },
+    {
+      "id": "thm:functional-analysis-compact-operators-application",
+      "title": "Compact Operators application principle",
+      "deps": [
+        "def:functional-analysis-compact-operators",
+        "def:functional-analysis-bounded-linear-operators",
+        "def:functional-analysis-hilbert-spaces"
       ]
     }
   ],
+  "dependencies": [
+    "def:functional-analysis-bounded-linear-operators",
+    "def:functional-analysis-hilbert-spaces"
+  ],
   "exports": [
     "def:functional-analysis-compact-operators",
-    "thm:functional-analysis-compact-operators-test"
+    "def:functional-analysis-compact-operators-diagnostic",
+    "thm:functional-analysis-compact-operators-test",
+    "thm:functional-analysis-compact-operators-application"
   ],
   "teaching_topics": [
-    "Compact definition",
-    "finite-rank/integral examples",
-    "noncompact identity/shift",
-    "Fredholm alternative",
-    "compact self-adjoint spectrum"
+    "Definitions in use",
+    "Canonical examples",
+    "Proof strategy",
+    "Diagnostics",
+    "Source-specific mapping"
   ],
   "source_alignment": [
-    "FA1 Conway",
-    "FA2 Brezis",
-    "FA4 Rudin",
-    "FA6 Kreyszig",
-    "FA7 Reed-Simon"
+    "brezis-functional-analysis-sobolev-pde: Ch 6",
+    "kreyszig-introductory-functional-analysis: Ch 8 and Ch 9",
+    "conway-course-in-functional-analysis: Ch II and Ch VI",
+    "reed-simon-functional-analysis-vol1: Sec VI"
   ]
 }

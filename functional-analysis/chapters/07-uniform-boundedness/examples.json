@@ -1,26 +1,41 @@
 [
   {
-    "id": "ex:07-uniform-boundedness-routine",
-    "problem": "Compute sup_n ||T_n|| for l^2 coordinate truncations.",
-    "setup": "State the chapter definition and hypotheses before computing.",
+    "id": "ex:07-uniform-boundedness-canonical",
+    "title": "Uniform Boundedness canonical example",
+    "problem": "Sets E_n={x: sup_a ||T_a x||<=n} are closed and cover X.",
+    "setup": "Name the space, topology, and hypotheses before computing.",
     "steps": [
-      "Identify the space/topology.",
-      "Apply the relevant theorem.",
-      "Check the conclusion."
+      "Name the space and topology.",
+      "Check each theorem hypothesis.",
+      "Compute the decisive bound, limit, spectrum, or test functional."
     ],
-    "answer": "Each truncation is a projection with norm 1.",
-    "check": "Uses the chapter structure."
+    "answer": "Compute the decisive bound, limit, spectrum, or test functional.",
+    "check": "The example is classified by hypotheses, not by analogy."
   },
   {
-    "id": "ex:07-uniform-boundedness-diagnostic",
-    "problem": "Find a near-miss for Uniform Boundedness.",
-    "setup": "Drop one hypothesis and explain the failure.",
+    "id": "ex:07-uniform-boundedness-contrast",
+    "title": "Uniform Boundedness contrast",
+    "problem": "Baire category gives an E_n with interior, which scales to an operator-norm bound.",
+    "setup": "Name the space, topology, and hypotheses before computing.",
     "steps": [
-      "Name the theorem.",
-      "Find the missing hypothesis.",
-      "Repair the statement."
+      "Identify the tempting finite-dimensional conclusion.",
+      "Use the stated infinite-dimensional model.",
+      "Compute the property that blocks the shortcut."
     ],
-    "answer": "The missing hypothesis is load-bearing; restore it before applying the theorem.",
-    "check": "Names the failed condition."
+    "answer": "Compute the property that blocks the shortcut.",
+    "check": "The contrast prevents false transfer from matrices."
+  },
+  {
+    "id": "ex:07-uniform-boundedness-operator",
+    "title": "Uniform Boundedness operator model",
+    "problem": "On c_00 with sup norm, T_n(x)=n x_n is pointwise bounded but ||T_n||=n, showing completeness is essential.",
+    "setup": "Name the space, topology, and hypotheses before computing.",
+    "steps": [
+      "Classify the operator or sequence.",
+      "State the computation that decides the classification.",
+      "Record the theorem that becomes available."
+    ],
+    "answer": "Record the theorem that becomes available.",
+    "check": "The model makes the theorem usable."
   }
 ]

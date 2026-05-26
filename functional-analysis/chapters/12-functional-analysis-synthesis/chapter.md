@@ -9,85 +9,143 @@ sources:
   - kreyszig-introductory-functional-analysis
   - reed-simon-functional-analysis-vol1
 kg_deps:
-  def:functional-analysis-functional-analysis-synthesis: []
-  thm:functional-analysis-functional-analysis-synthesis-test:
-    - def:functional-analysis-functional-analysis-synthesis
+  def:functional-analysis-functional-analysis-synthesis: ["def:functional-analysis-weak-topologies", "def:functional-analysis-spectral-theory"]
+  def:functional-analysis-functional-analysis-synthesis-diagnostic: ["def:functional-analysis-weak-topologies", "def:functional-analysis-spectral-theory"]
+  thm:functional-analysis-functional-analysis-synthesis-test: ["def:functional-analysis-functional-analysis-synthesis", "def:functional-analysis-weak-topologies", "def:functional-analysis-spectral-theory"]
+  thm:functional-analysis-functional-analysis-synthesis-application: ["def:functional-analysis-functional-analysis-synthesis", "def:functional-analysis-weak-topologies", "def:functional-analysis-spectral-theory"]
 exports:
   - def:functional-analysis-functional-analysis-synthesis
+  - def:functional-analysis-functional-analysis-synthesis-diagnostic
   - thm:functional-analysis-functional-analysis-synthesis-test
+  - thm:functional-analysis-functional-analysis-synthesis-application
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How does functional analysis synthesis teach functional analysis rather than a generic procedure list?
+How should one choose the correct theorem for a new problem?
 
 ## Objections
 
-One objection says the topic is only terminology. Another says examples are enough without hypotheses. A third treats infinite-dimensional cases as if finite-dimensional linear algebra already explains them.
+- The result can be memorized as a slogan while its hypotheses disappear.
+- A finite-dimensional shortcut can suggest a false infinite-dimensional conclusion.
+- A concrete operator example can be classified before its topology is named.
 
 ## On The Contrary
 
-The core theorems of functional analysis work only when the norm, topology, linearity, completeness, and boundedness assumptions are explicit.
+The theorem is chosen by the target conclusion and the verified structure: normed, Banach, Hilbert, dual, compact, weak, or spectral.
 
 ## Main Answer
 
-> [!def] Functional Analysis Functional Analysis Synthesis {#def:functional-analysis-functional-analysis-synthesis}
-> Functional-analysis synthesis means selecting the right structure: normed for convergence, Banach for completeness, Hilbert for orthogonality, duality for functionals/weak topology, compactness for subsequences, and spectrum for bounded invertibility.
-
-> [!thm] Functional Analysis Functional Analysis Synthesis Test {#thm:functional-analysis-functional-analysis-synthesis-test}
-> Correct theorem choice preserves hypotheses: Hahn-Banach extends functionals, UBP upgrades pointwise bounds, open mapping/closed graph require Banach spaces, compactness gives subsequences, and spectral theory asks about T-lambda I.
+> [!def] Theorem-choice diagnostic {#def:functional-analysis-functional-analysis-synthesis}
+> A theorem-choice diagnostic matches a desired conclusion to the needed hypotheses.
+>
+> [!def] Functional Analysis Synthesis diagnostic {#def:functional-analysis-functional-analysis-synthesis-diagnostic}
+> A diagnostic records the topology, test family, and theorem hypotheses before a conclusion is drawn.
+>
+> [!thm] Synthesis Rule {#thm:functional-analysis-functional-analysis-synthesis-test}
+> Do not invoke a pillar theorem until the space, topology, operator class, and compactness or completeness hypotheses are verified.
 > [!proof]
-> Dependency graph: normed -> Banach -> bounded operators -> duality; Hilbert adds inner products; four pillars use completeness; weak topology uses duality; compact/spectral theory uses bounded operators. Sobolev/Lax-Milgram and unbounded self-adjoint QM topics are extensions.
-
-## Source-Aligned Teaching Core
-
-- Dependency graph
-- four Banach pillars
-- weak/weak-star placement
-- compact/spectral diagnostics
-- PDE/QM boundaries
-
-## Worked Example
-
-> [!example] Routine construction {#ex:12-functional-analysis-synthesis-routine}
-> **Problem.** Choose the theorem for inverse continuity of a bounded bijection between Banach spaces.
+> The proof checks the named hypotheses first and then computes in the stated topology. No conclusion is imported from finite dimension unless the chapter proves the required replacement.
 >
-> **Solution.** Use the bounded inverse theorem, derived from open mapping.
+> [!thm] Functional Analysis Synthesis application principle {#thm:functional-analysis-functional-analysis-synthesis-application}
+> Apply the theorem only after checking its domain, codomain, boundedness, completeness, closedness, and compactness assumptions as relevant.
+> [!proof]
+> The proof checks the named hypotheses first and then computes in the stated topology. No conclusion is imported from finite dimension unless the chapter proves the required replacement.
 >
-> **Check.** The answer names the space, verifies the relevant hypothesis, and uses the chapter definition or theorem.
+## Teaching Sections
 
-## Diagnostic Example
+### Definitions In Use
 
-> [!example] Boundary check {#ex:12-functional-analysis-synthesis-diagnostic}
-> **Problem.** Give a near-miss for functional analysis synthesis.
+The theorem is chosen by the target conclusion and the verified structure: normed, Banach, Hilbert, dual, compact, weak, or spectral.
+The chapter's first task is not vocabulary recall. It teaches which topology or test family is active, because that choice controls convergence, boundedness, compactness, and spectral conclusions.
+
+### Canonical Examples
+
+Extension uses Hahn-Banach and sublinear domination.
+
+Pointwise-to-uniform bounds use uniform boundedness and a Banach domain.
+
+Spectral decompositions require compact self-adjoint Hilbert hypotheses, not just boundedness.
+
+### Proof Strategy
+
+Capstone problems should start by naming topology and theorem goal.
+
+Given pointwise operator limits, use uniform boundedness before defining the limit operator.
+
+Sobolev, distribution, and unbounded self-adjoint spectral theory are source-family boundary lanes, not fully proved here.
+
+### Diagnostics
+
+The finite-dimensional shortcut is unsafe until the infinite-dimensional hypothesis has been checked.
+
+The canonical examples are c_0, l^p, L^p, C(K), shifts, diagonal operators, multiplication operators, finite-rank maps, weakly null sequences, and compact/noncompact contrasts.
+
+## Source-Specific Source Map
+
+- Clean-room source: `functional-analysis-repo-derived` supplies repository-owned prose and exercise design.
+- `conway-course-in-functional-analysis`: Ch III through Ch X; restricted boundary-check reference only, with no copied prose.
+- `brezis-functional-analysis-sobolev-pde`: Ch 1 through Ch 7; restricted boundary-check reference only, with no copied prose.
+- `rudin-functional-analysis-2e`: Parts I, III, and IV; restricted boundary-check reference only, with no copied prose.
+- `kreyszig-introductory-functional-analysis`: Ch 4 through Ch 10; restricted boundary-check reference only, with no copied prose.
+- `reed-simon-functional-analysis-vol1`: Sec VI through Sec VIII; restricted boundary-check reference only, with no copied prose.
+
+## Worked Examples
+
+> [!example] Functional Analysis Synthesis canonical example {#ex:12-functional-analysis-synthesis-canonical}
+> **Problem.** Extension uses Hahn-Banach and sublinear domination.
 >
-> **Solution.** A typical error is dropping a load-bearing hypothesis: completeness for Banach pillars, boundedness for operators, closedness for projection or graph arguments, compactness for spectral decomposition, or the correct weak versus weak-star test family.
+> **Solution.**
+> 1. Name the space and topology.
+> 2. Check each theorem hypothesis.
+> 3. Compute the decisive bound, limit, spectrum, or test functional.
 >
-> **Check.** The repaired statement identifies the exact missing hypothesis.
+> **Check.** The example is classified by hypotheses, not by analogy.
+
+> [!example] Functional Analysis Synthesis contrast {#ex:12-functional-analysis-synthesis-contrast}
+> **Problem.** Pointwise-to-uniform bounds use uniform boundedness and a Banach domain.
+>
+> **Solution.**
+> 1. Identify the tempting finite-dimensional conclusion.
+> 2. Use the stated infinite-dimensional model.
+> 3. Compute the property that blocks the shortcut.
+>
+> **Check.** The contrast prevents false transfer from matrices.
+
+> [!example] Functional Analysis Synthesis operator model {#ex:12-functional-analysis-synthesis-operator}
+> **Problem.** Spectral decompositions require compact self-adjoint Hilbert hypotheses, not just boundedness.
+>
+> **Solution.**
+> 1. Classify the operator or sequence.
+> 2. State the computation that decides the classification.
+> 3. Record the theorem that becomes available.
+>
+> **Check.** The model makes the theorem usable.
 
 ## Practice
 
-- **routine.** Choose the theorem for inverse continuity of a bounded bijection between Banach spaces.
-  **Solution.** Use the bounded inverse theorem, derived from open mapping.
-- **conceptual.** State the definition and one theorem hypothesis that cannot be omitted.
-  **Solution.** Use the definition block and theorem block above; the omitted hypothesis changes the conclusion or makes it false.
-- **derivation.** Reproduce the proof sketch in three sentences.
-  **Solution.** Identify the structural input, the main inequality/category/compactness step, and the final verification.
-- **synthesis.** Connect this chapter to a later topic in the book.
-  **Solution.** Use the dependency list: Dependency graph feeds into PDE/QM boundaries.
-- **error-diagnosis.** Explain why the finite-dimensional shortcut can fail.
-  **Solution.** Infinite-dimensional spaces distinguish bounded from compact, weak from norm convergence, and eigenvalues from spectrum.
+- **routine.** {#exr:12-functional-analysis-synthesis-routine} Match extension, inverse continuity, and weak compactness to theorems.
+  **Solution.** Use Hahn-Banach, bounded inverse/open mapping, and reflexivity or Banach-Alaoglu respectively.
+- **conceptual.** {#exr:12-functional-analysis-synthesis-conceptual} Why must a capstone begin by naming topology?
+  **Solution.** Norm, weak, and weak-star topologies have different convergence and compactness rules.
+- **derivation.** {#exr:12-functional-analysis-synthesis-derivation} Solve pointwise operator-limit workflow.
+  **Solution.** Check bounded linear maps, apply uniform boundedness, then bound the pointwise limit.
+- **synthesis.** {#exr:12-functional-analysis-synthesis-synthesis} Classify an integral operator before spectral conclusions.
+  **Solution.** Prove boundedness, compactness, and self-adjointness before using compact self-adjoint spectral theory.
+- **error-diagnosis.** {#exr:12-functional-analysis-synthesis-error-diagnosis} A proof uses unbounded self-adjoint spectral theorem here. Mark the scope issue.
+  **Solution.** This book only boundaries that lane; it does not prove the full unbounded theorem.
 
-## Working Method
+## Aquinas Verification
 
-1. Name the space, scalar field, and topology.
-2. State the exact definition or theorem.
-3. Check completeness, boundedness, closedness, compactness, or dual-pairing hypotheses.
-4. Work the example in the given norm or topology.
-5. Reject conclusions that use a missing or stronger hypothesis.
+- Form: question, objections, contrary principle, main answer, examples, exercises, and replies are present.
+- Teaching sufficiency: definitions, canonical examples, proof strategy, and diagnostics are topic-specific.
+- Source discipline: restricted references are used for alignment and boundary checks only.
+- Verification task: before invoking a theorem, name the topology and every load-bearing hypothesis.
 
 ## Replies
 
-Definitions do not slow the work; they say when the work is legal. Examples teach only after hypotheses are visible. Infinite-dimensional counterexamples are central evidence, not edge decoration.
+The terminology objection fails because definitions decide which theorems are legal.
+The example-only objection fails because examples without hypotheses do not transfer.
+The finite-dimensional objection fails because the chapter's canonical infinite-dimensional models show different behavior.

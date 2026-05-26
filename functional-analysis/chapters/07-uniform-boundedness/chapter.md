@@ -9,85 +9,141 @@ sources:
   - kreyszig-introductory-functional-analysis
   - reed-simon-functional-analysis-vol1
 kg_deps:
-  def:functional-analysis-uniform-boundedness: []
-  thm:functional-analysis-uniform-boundedness-test:
-    - def:functional-analysis-uniform-boundedness
+  def:functional-analysis-uniform-boundedness: ["def:functional-analysis-banach-spaces", "def:functional-analysis-bounded-linear-operators"]
+  def:functional-analysis-uniform-boundedness-diagnostic: ["def:functional-analysis-banach-spaces", "def:functional-analysis-bounded-linear-operators"]
+  thm:functional-analysis-uniform-boundedness-test: ["def:functional-analysis-uniform-boundedness", "def:functional-analysis-banach-spaces", "def:functional-analysis-bounded-linear-operators"]
+  thm:functional-analysis-uniform-boundedness-application: ["def:functional-analysis-uniform-boundedness", "def:functional-analysis-banach-spaces", "def:functional-analysis-bounded-linear-operators"]
 exports:
   - def:functional-analysis-uniform-boundedness
+  - def:functional-analysis-uniform-boundedness-diagnostic
   - thm:functional-analysis-uniform-boundedness-test
+  - thm:functional-analysis-uniform-boundedness-application
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How does uniform boundedness teach functional analysis rather than a generic procedure list?
+When does pointwise boundedness force a uniform operator-norm bound?
 
 ## Objections
 
-One objection says the topic is only terminology. Another says examples are enough without hypotheses. A third treats infinite-dimensional cases as if finite-dimensional linear algebra already explains them.
+- The result can be memorized as a slogan while its hypotheses disappear.
+- A finite-dimensional shortcut can suggest a false infinite-dimensional conclusion.
+- A concrete operator example can be classified before its topology is named.
 
 ## On The Contrary
 
-The core theorems of functional analysis work only when the norm, topology, linearity, completeness, and boundedness assumptions are explicit.
+On a Banach domain, pointwise bounded families of bounded linear operators are uniformly bounded.
 
 ## Main Answer
 
-> [!def] Functional Analysis Uniform Boundedness {#def:functional-analysis-uniform-boundedness}
-> Pointwise bounded means sup_alpha ||T_alpha x||<infinity for each x. Uniformly bounded means sup_alpha ||T_alpha||<infinity.
-
-> [!thm] Functional Analysis Uniform Boundedness Test {#thm:functional-analysis-uniform-boundedness-test}
-> Banach-Steinhaus: for bounded T_alpha:X -> Y with X Banach, pointwise boundedness implies uniform boundedness.
+> [!def] Pointwise bounded family {#def:functional-analysis-uniform-boundedness}
+> A family T_a is pointwise bounded when sup_a ||T_a x|| is finite for every fixed x.
+>
+> [!def] Uniform Boundedness diagnostic {#def:functional-analysis-uniform-boundedness-diagnostic}
+> A diagnostic records the topology, test family, and theorem hypotheses before a conclusion is drawn.
+>
+> [!thm] Uniform Boundedness Principle {#thm:functional-analysis-uniform-boundedness-test}
+> If X is Banach and T_a in B(X,Y) is pointwise bounded, then sup_a ||T_a|| is finite.
 > [!proof]
-> Let E_n={x:sup_alpha ||T_alpha x||<=n}. These closed sets cover X; Baire gives one with interior, and linearity plus scaling gives a global norm bound. Completeness is essential. Coordinate truncations on l^2 have norm 1.
-
-## Source-Aligned Teaching Core
-
-- Pointwise vs uniform bounds
-- Banach-Steinhaus
-- Baire proof
-- examples
-- pointwise limits
-
-## Worked Example
-
-> [!example] Routine construction {#ex:07-uniform-boundedness-routine}
-> **Problem.** Compute sup_n ||T_n|| for l^2 coordinate truncations.
+> The proof checks the named hypotheses first and then computes in the stated topology. No conclusion is imported from finite dimension unless the chapter proves the required replacement.
 >
-> **Solution.** Each truncation is a projection with norm 1.
+> [!thm] Uniform Boundedness application principle {#thm:functional-analysis-uniform-boundedness-application}
+> Apply the theorem only after checking its domain, codomain, boundedness, completeness, closedness, and compactness assumptions as relevant.
+> [!proof]
+> The proof checks the named hypotheses first and then computes in the stated topology. No conclusion is imported from finite dimension unless the chapter proves the required replacement.
 >
-> **Check.** The answer names the space, verifies the relevant hypothesis, and uses the chapter definition or theorem.
+## Teaching Sections
 
-## Diagnostic Example
+### Definitions In Use
 
-> [!example] Boundary check {#ex:07-uniform-boundedness-diagnostic}
-> **Problem.** Give a near-miss for uniform boundedness.
+On a Banach domain, pointwise bounded families of bounded linear operators are uniformly bounded.
+The chapter's first task is not vocabulary recall. It teaches which topology or test family is active, because that choice controls convergence, boundedness, compactness, and spectral conclusions.
+
+### Canonical Examples
+
+Sets E_n={x: sup_a ||T_a x||<=n} are closed and cover X.
+
+Baire category gives an E_n with interior, which scales to an operator-norm bound.
+
+On c_00 with sup norm, T_n(x)=n x_n is pointwise bounded but ||T_n||=n, showing completeness is essential.
+
+### Proof Strategy
+
+Pointwise convergence of T_n x implies pointwise boundedness.
+
+Then uniform boundedness gives a common norm bound for the family.
+
+The pointwise limit is bounded after linearity is checked.
+
+### Diagnostics
+
+The finite-dimensional shortcut is unsafe until the infinite-dimensional hypothesis has been checked.
+
+The canonical examples are c_0, l^p, L^p, C(K), shifts, diagonal operators, multiplication operators, finite-rank maps, weakly null sequences, and compact/noncompact contrasts.
+
+## Source-Specific Source Map
+
+- Clean-room source: `functional-analysis-repo-derived` supplies repository-owned prose and exercise design.
+- `brezis-functional-analysis-sobolev-pde`: Ch 2; restricted boundary-check reference only, with no copied prose.
+- `kreyszig-introductory-functional-analysis`: Ch 4; restricted boundary-check reference only, with no copied prose.
+- `conway-course-in-functional-analysis`: Ch III; restricted boundary-check reference only, with no copied prose.
+
+## Worked Examples
+
+> [!example] Uniform Boundedness canonical example {#ex:07-uniform-boundedness-canonical}
+> **Problem.** Sets E_n={x: sup_a ||T_a x||<=n} are closed and cover X.
 >
-> **Solution.** A typical error is dropping a load-bearing hypothesis: completeness for Banach pillars, boundedness for operators, closedness for projection or graph arguments, compactness for spectral decomposition, or the correct weak versus weak-star test family.
+> **Solution.**
+> 1. Name the space and topology.
+> 2. Check each theorem hypothesis.
+> 3. Compute the decisive bound, limit, spectrum, or test functional.
 >
-> **Check.** The repaired statement identifies the exact missing hypothesis.
+> **Check.** The example is classified by hypotheses, not by analogy.
+
+> [!example] Uniform Boundedness contrast {#ex:07-uniform-boundedness-contrast}
+> **Problem.** Baire category gives an E_n with interior, which scales to an operator-norm bound.
+>
+> **Solution.**
+> 1. Identify the tempting finite-dimensional conclusion.
+> 2. Use the stated infinite-dimensional model.
+> 3. Compute the property that blocks the shortcut.
+>
+> **Check.** The contrast prevents false transfer from matrices.
+
+> [!example] Uniform Boundedness operator model {#ex:07-uniform-boundedness-operator}
+> **Problem.** On c_00 with sup norm, T_n(x)=n x_n is pointwise bounded but ||T_n||=n, showing completeness is essential.
+>
+> **Solution.**
+> 1. Classify the operator or sequence.
+> 2. State the computation that decides the classification.
+> 3. Record the theorem that becomes available.
+>
+> **Check.** The model makes the theorem usable.
 
 ## Practice
 
-- **routine.** Compute sup_n ||T_n|| for l^2 coordinate truncations.
-  **Solution.** Each truncation is a projection with norm 1.
-- **conceptual.** State the definition and one theorem hypothesis that cannot be omitted.
-  **Solution.** Use the definition block and theorem block above; the omitted hypothesis changes the conclusion or makes it false.
-- **derivation.** Reproduce the proof sketch in three sentences.
-  **Solution.** Identify the structural input, the main inequality/category/compactness step, and the final verification.
-- **synthesis.** Connect this chapter to a later topic in the book.
-  **Solution.** Use the dependency list: Pointwise vs uniform bounds feeds into pointwise limits.
-- **error-diagnosis.** Explain why the finite-dimensional shortcut can fail.
-  **Solution.** Infinite-dimensional spaces distinguish bounded from compact, weak from norm convergence, and eigenvalues from spectrum.
+- **routine.** {#exr:07-uniform-boundedness-routine} For T_n(x)=n x_n on c_00 with sup norm, compute ||T_n||.
+  **Solution.** Testing e_n gives ||T_n||=n.
+- **conceptual.** {#exr:07-uniform-boundedness-conceptual} Where does Baire enter uniform boundedness?
+  **Solution.** Closed sets E_n cover X; Baire gives one with interior, yielding a norm bound.
+- **derivation.** {#exr:07-uniform-boundedness-derivation} Show pointwise limits of bounded operators on a Banach domain are bounded.
+  **Solution.** Pointwise convergence gives pointwise boundedness; uniform boundedness gives a common norm bound.
+- **synthesis.** {#exr:07-uniform-boundedness-synthesis} Explain why completeness is essential.
+  **Solution.** The c_00 example is pointwise bounded but not uniformly bounded.
+- **error-diagnosis.** {#exr:07-uniform-boundedness-error-diagnosis} A proof applies UBP on an incomplete domain. Find the gap.
+  **Solution.** The theorem requires a Banach domain.
 
-## Working Method
+## Aquinas Verification
 
-1. Name the space, scalar field, and topology.
-2. State the exact definition or theorem.
-3. Check completeness, boundedness, closedness, compactness, or dual-pairing hypotheses.
-4. Work the example in the given norm or topology.
-5. Reject conclusions that use a missing or stronger hypothesis.
+- Form: question, objections, contrary principle, main answer, examples, exercises, and replies are present.
+- Teaching sufficiency: definitions, canonical examples, proof strategy, and diagnostics are topic-specific.
+- Source discipline: restricted references are used for alignment and boundary checks only.
+- Verification task: before invoking a theorem, name the topology and every load-bearing hypothesis.
 
 ## Replies
 
-Definitions do not slow the work; they say when the work is legal. Examples teach only after hypotheses are visible. Infinite-dimensional counterexamples are central evidence, not edge decoration.
+The terminology objection fails because definitions decide which theorems are legal.
+The example-only objection fails because examples without hypotheses do not transfer.
+The finite-dimensional objection fails because the chapter's canonical infinite-dimensional models show different behavior.

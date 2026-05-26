@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:06-hahn-banach-routine",
       "difficulty": "routine",
-      "prompt": "Extend f(a,0)=2a from span{(1,0)} in R^2 with sup norm.",
-      "originality_signature": "06-hahn-banach-routine-clean-room-fa",
+      "prompt": "Use Hahn-Banach to produce a norming functional for nonzero x.",
+      "originality_signature": "06-hahn-banach-routine-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:06-hahn-banach-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:06-hahn-banach-conceptual",
       "difficulty": "medium",
-      "prompt": "State the central definition and one required hypothesis.",
-      "originality_signature": "06-hahn-banach-conceptual-clean-room-fa",
+      "prompt": "What does the one-step extension choose?",
+      "originality_signature": "06-hahn-banach-conceptual-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:06-hahn-banach-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:06-hahn-banach-derivation",
       "difficulty": "medium",
-      "prompt": "Summarize the proof sketch.",
-      "originality_signature": "06-hahn-banach-derivation-clean-room-fa",
+      "prompt": "Why must the control p be sublinear?",
+      "originality_signature": "06-hahn-banach-derivation-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:06-hahn-banach-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:06-hahn-banach-synthesis",
       "difficulty": "medium",
-      "prompt": "Connect this topic to a later chapter.",
-      "originality_signature": "06-hahn-banach-synthesis-clean-room-fa",
+      "prompt": "Use Hahn-Banach to separate a point from a closed subspace.",
+      "originality_signature": "06-hahn-banach-synthesis-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:06-hahn-banach-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:06-hahn-banach-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "Diagnose a finite-dimensional shortcut.",
-      "originality_signature": "06-hahn-banach-error-diagnosis-clean-room-fa",
+      "prompt": "A proof uses p(x)=x^2 as sublinear control on R. Find the failure.",
+      "originality_signature": "06-hahn-banach-error-diagnosis-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:06-hahn-banach-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:06-hahn-banach-routine",
       "exercise_anchor": "exr:06-hahn-banach-routine",
-      "solution": "F(a,b)=2a extends f and has norm 2."
+      "solution": "Define it on span(x), then extend without increasing norm."
     },
     {
       "anchor": "sol:06-hahn-banach-conceptual",
       "exercise_anchor": "exr:06-hahn-banach-conceptual",
-      "solution": "The definition and theorem statement in the chapter give the required hypothesis."
+      "solution": "It chooses the value of the extension on one new direction inside an interval forced by domination."
     },
     {
       "anchor": "sol:06-hahn-banach-derivation",
       "exercise_anchor": "exr:06-hahn-banach-derivation",
-      "solution": "Use the proof paragraph: structural input, main tool, conclusion."
+      "solution": "Subadditivity and homogeneity make the one-step interval nonempty and preserve domination."
     },
     {
       "anchor": "sol:06-hahn-banach-synthesis",
       "exercise_anchor": "exr:06-hahn-banach-synthesis",
-      "solution": "Use the dependency list in the teaching core."
+      "solution": "Apply the extension theorem to a quotient or distance functional that vanishes on the subspace."
     },
     {
       "anchor": "sol:06-hahn-banach-error-diagnosis",
       "exercise_anchor": "exr:06-hahn-banach-error-diagnosis",
-      "solution": "The shortcut fails when compactness, weak topology, spectrum, or completeness differs in infinite dimension."
+      "solution": "p is not positively homogeneous."
     }
   ]
 }

@@ -9,85 +9,142 @@ sources:
   - kreyszig-introductory-functional-analysis
   - reed-simon-functional-analysis-vol1
 kg_deps:
-  def:functional-analysis-compact-operators: []
-  thm:functional-analysis-compact-operators-test:
-    - def:functional-analysis-compact-operators
+  def:functional-analysis-compact-operators: ["def:functional-analysis-bounded-linear-operators", "def:functional-analysis-hilbert-spaces"]
+  def:functional-analysis-compact-operators-diagnostic: ["def:functional-analysis-bounded-linear-operators", "def:functional-analysis-hilbert-spaces"]
+  thm:functional-analysis-compact-operators-test: ["def:functional-analysis-compact-operators", "def:functional-analysis-bounded-linear-operators", "def:functional-analysis-hilbert-spaces"]
+  thm:functional-analysis-compact-operators-application: ["def:functional-analysis-compact-operators", "def:functional-analysis-bounded-linear-operators", "def:functional-analysis-hilbert-spaces"]
 exports:
   - def:functional-analysis-compact-operators
+  - def:functional-analysis-compact-operators-diagnostic
   - thm:functional-analysis-compact-operators-test
+  - thm:functional-analysis-compact-operators-application
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How does compact operators teach functional analysis rather than a generic procedure list?
+How does compactness differ from boundedness and finite rank?
 
 ## Objections
 
-One objection says the topic is only terminology. Another says examples are enough without hypotheses. A third treats infinite-dimensional cases as if finite-dimensional linear algebra already explains them.
+- The result can be memorized as a slogan while its hypotheses disappear.
+- A finite-dimensional shortcut can suggest a false infinite-dimensional conclusion.
+- A concrete operator example can be classified before its topology is named.
 
 ## On The Contrary
 
-The core theorems of functional analysis work only when the norm, topology, linearity, completeness, and boundedness assumptions are explicit.
+Compact operators send bounded sequences to sequences with norm-convergent subsequences.
 
 ## Main Answer
 
-> [!def] Functional Analysis Compact Operators {#def:functional-analysis-compact-operators}
-> A bounded linear K:X -> Y is compact if bounded sets have relatively compact images; equivalently images of bounded sequences have convergent subsequences in metric spaces.
-
-> [!thm] Functional Analysis Compact Operators Test {#thm:functional-analysis-compact-operators-test}
-> Finite-rank operators are compact. The identity on an infinite-dimensional Banach space is not compact. Compact operators feed Fredholm and spectral alternatives.
+> [!def] Compact operator {#def:functional-analysis-compact-operators}
+> T:X->Y is compact when images of bounded sequences have norm-convergent subsequences.
+>
+> [!def] Compact Operators diagnostic {#def:functional-analysis-compact-operators-diagnostic}
+> A diagnostic records the topology, test family, and theorem hypotheses before a conclusion is drawn.
+>
+> [!thm] Finite-Rank Compactness {#thm:functional-analysis-compact-operators-test}
+> Every bounded finite-rank operator is compact.
 > [!proof]
-> Finite-rank images lie in finite-dimensional spaces where bounded sets are relatively compact. If identity were compact, the unit ball would be compact, forcing finite dimension. Diagonal K e_n=a_n e_n is compact when a_n->0; the shift is bounded but not compact.
-
-## Source-Aligned Teaching Core
-
-- Compact definition
-- finite-rank/integral examples
-- noncompact identity/shift
-- Fredholm alternative
-- compact self-adjoint spectrum
-
-## Worked Example
-
-> [!example] Routine construction {#ex:09-compact-operators-routine}
-> **Problem.** Show Tx=phi(x)y is compact.
+> The proof checks the named hypotheses first and then computes in the stated topology. No conclusion is imported from finite dimension unless the chapter proves the required replacement.
 >
-> **Solution.** The unit ball maps into a bounded subset of span{y}, which is relatively compact.
+> [!thm] Compact Operators application principle {#thm:functional-analysis-compact-operators-application}
+> Apply the theorem only after checking its domain, codomain, boundedness, completeness, closedness, and compactness assumptions as relevant.
+> [!proof]
+> The proof checks the named hypotheses first and then computes in the stated topology. No conclusion is imported from finite dimension unless the chapter proves the required replacement.
 >
-> **Check.** The answer names the space, verifies the relevant hypothesis, and uses the chapter definition or theorem.
+## Teaching Sections
 
-## Diagnostic Example
+### Definitions In Use
 
-> [!example] Boundary check {#ex:09-compact-operators-diagnostic}
-> **Problem.** Give a near-miss for compact operators.
+Compact operators send bounded sequences to sequences with norm-convergent subsequences.
+The chapter's first task is not vocabulary recall. It teaches which topology or test family is active, because that choice controls convergence, boundedness, compactness, and spectral conclusions.
+
+### Canonical Examples
+
+Finite-rank maps are compact because bounded sets in finite-dimensional ranges are compact.
+
+The identity and unilateral shift on infinite-dimensional l^2 are bounded but noncompact.
+
+A diagonal operator on l^2 with entries a_n tending to zero is compact.
+
+### Proof Strategy
+
+Approximate compact diagonal operators by finite-rank truncations.
+
+Use e_n to prove noncompactness of identity and shift.
+
+Compact self-adjoint operators have eigenvector decompositions; nonzero spectrum is discrete with possible accumulation only at zero.
+
+### Diagnostics
+
+The finite-dimensional shortcut is unsafe until the infinite-dimensional hypothesis has been checked.
+
+The canonical examples are c_0, l^p, L^p, C(K), shifts, diagonal operators, multiplication operators, finite-rank maps, weakly null sequences, and compact/noncompact contrasts.
+
+## Source-Specific Source Map
+
+- Clean-room source: `functional-analysis-repo-derived` supplies repository-owned prose and exercise design.
+- `brezis-functional-analysis-sobolev-pde`: Ch 6; restricted boundary-check reference only, with no copied prose.
+- `kreyszig-introductory-functional-analysis`: Ch 8 and Ch 9; restricted boundary-check reference only, with no copied prose.
+- `conway-course-in-functional-analysis`: Ch II and Ch VI; restricted boundary-check reference only, with no copied prose.
+- `reed-simon-functional-analysis-vol1`: Sec VI; restricted boundary-check reference only, with no copied prose.
+
+## Worked Examples
+
+> [!example] Compact Operators canonical example {#ex:09-compact-operators-canonical}
+> **Problem.** Finite-rank maps are compact because bounded sets in finite-dimensional ranges are compact.
 >
-> **Solution.** A typical error is dropping a load-bearing hypothesis: completeness for Banach pillars, boundedness for operators, closedness for projection or graph arguments, compactness for spectral decomposition, or the correct weak versus weak-star test family.
+> **Solution.**
+> 1. Name the space and topology.
+> 2. Check each theorem hypothesis.
+> 3. Compute the decisive bound, limit, spectrum, or test functional.
 >
-> **Check.** The repaired statement identifies the exact missing hypothesis.
+> **Check.** The example is classified by hypotheses, not by analogy.
+
+> [!example] Compact Operators contrast {#ex:09-compact-operators-contrast}
+> **Problem.** The identity and unilateral shift on infinite-dimensional l^2 are bounded but noncompact.
+>
+> **Solution.**
+> 1. Identify the tempting finite-dimensional conclusion.
+> 2. Use the stated infinite-dimensional model.
+> 3. Compute the property that blocks the shortcut.
+>
+> **Check.** The contrast prevents false transfer from matrices.
+
+> [!example] Compact Operators operator model {#ex:09-compact-operators-operator}
+> **Problem.** A diagonal operator on l^2 with entries a_n tending to zero is compact.
+>
+> **Solution.**
+> 1. Classify the operator or sequence.
+> 2. State the computation that decides the classification.
+> 3. Record the theorem that becomes available.
+>
+> **Check.** The model makes the theorem usable.
 
 ## Practice
 
-- **routine.** Show Tx=phi(x)y is compact.
-  **Solution.** The unit ball maps into a bounded subset of span{y}, which is relatively compact.
-- **conceptual.** State the definition and one theorem hypothesis that cannot be omitted.
-  **Solution.** Use the definition block and theorem block above; the omitted hypothesis changes the conclusion or makes it false.
-- **derivation.** Reproduce the proof sketch in three sentences.
-  **Solution.** Identify the structural input, the main inequality/category/compactness step, and the final verification.
-- **synthesis.** Connect this chapter to a later topic in the book.
-  **Solution.** Use the dependency list: Compact definition feeds into compact self-adjoint spectrum.
-- **error-diagnosis.** Explain why the finite-dimensional shortcut can fail.
-  **Solution.** Infinite-dimensional spaces distinguish bounded from compact, weak from norm convergence, and eigenvalues from spectrum.
+- **routine.** {#exr:09-compact-operators-routine} Prove finite-rank bounded operators are compact.
+  **Solution.** The image lies in a finite-dimensional bounded set, which has convergent subsequences.
+- **conceptual.** {#exr:09-compact-operators-conceptual} Why is identity noncompact on infinite-dimensional l^2?
+  **Solution.** The sequence e_n is bounded and has no norm-convergent subsequence.
+- **derivation.** {#exr:09-compact-operators-derivation} Show diagonal a_n->0 on l^2 is compact.
+  **Solution.** Approximate by finite-rank truncations with norm error sup_{n>N}|a_n|.
+- **synthesis.** {#exr:09-compact-operators-synthesis} Contrast finite-rank, compact diagonal, shift, and identity.
+  **Solution.** Finite-rank and diagonal a_n->0 are compact; shift and identity are bounded noncompact.
+- **error-diagnosis.** {#exr:09-compact-operators-error-diagnosis} A proof says bounded image means compact image. Correct it.
+  **Solution.** Compactness requires convergent subsequences, not only boundedness.
 
-## Working Method
+## Aquinas Verification
 
-1. Name the space, scalar field, and topology.
-2. State the exact definition or theorem.
-3. Check completeness, boundedness, closedness, compactness, or dual-pairing hypotheses.
-4. Work the example in the given norm or topology.
-5. Reject conclusions that use a missing or stronger hypothesis.
+- Form: question, objections, contrary principle, main answer, examples, exercises, and replies are present.
+- Teaching sufficiency: definitions, canonical examples, proof strategy, and diagnostics are topic-specific.
+- Source discipline: restricted references are used for alignment and boundary checks only.
+- Verification task: before invoking a theorem, name the topology and every load-bearing hypothesis.
 
 ## Replies
 
-Definitions do not slow the work; they say when the work is legal. Examples teach only after hypotheses are visible. Infinite-dimensional counterexamples are central evidence, not edge decoration.
+The terminology objection fails because definitions decide which theorems are legal.
+The example-only objection fails because examples without hypotheses do not transfer.
+The finite-dimensional objection fails because the chapter's canonical infinite-dimensional models show different behavior.

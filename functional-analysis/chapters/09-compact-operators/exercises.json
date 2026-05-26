@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:09-compact-operators-routine",
       "difficulty": "routine",
-      "prompt": "Show Tx=phi(x)y is compact.",
-      "originality_signature": "09-compact-operators-routine-clean-room-fa",
+      "prompt": "Prove finite-rank bounded operators are compact.",
+      "originality_signature": "09-compact-operators-routine-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:09-compact-operators-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:09-compact-operators-conceptual",
       "difficulty": "medium",
-      "prompt": "State the central definition and one required hypothesis.",
-      "originality_signature": "09-compact-operators-conceptual-clean-room-fa",
+      "prompt": "Why is identity noncompact on infinite-dimensional l^2?",
+      "originality_signature": "09-compact-operators-conceptual-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:09-compact-operators-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:09-compact-operators-derivation",
       "difficulty": "medium",
-      "prompt": "Summarize the proof sketch.",
-      "originality_signature": "09-compact-operators-derivation-clean-room-fa",
+      "prompt": "Show diagonal a_n->0 on l^2 is compact.",
+      "originality_signature": "09-compact-operators-derivation-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:09-compact-operators-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:09-compact-operators-synthesis",
       "difficulty": "medium",
-      "prompt": "Connect this topic to a later chapter.",
-      "originality_signature": "09-compact-operators-synthesis-clean-room-fa",
+      "prompt": "Contrast finite-rank, compact diagonal, shift, and identity.",
+      "originality_signature": "09-compact-operators-synthesis-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:09-compact-operators-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:09-compact-operators-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "Diagnose a finite-dimensional shortcut.",
-      "originality_signature": "09-compact-operators-error-diagnosis-clean-room-fa",
+      "prompt": "A proof says bounded image means compact image. Correct it.",
+      "originality_signature": "09-compact-operators-error-diagnosis-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:09-compact-operators-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:09-compact-operators-routine",
       "exercise_anchor": "exr:09-compact-operators-routine",
-      "solution": "The unit ball maps into a bounded subset of span{y}, which is relatively compact."
+      "solution": "The image lies in a finite-dimensional bounded set, which has convergent subsequences."
     },
     {
       "anchor": "sol:09-compact-operators-conceptual",
       "exercise_anchor": "exr:09-compact-operators-conceptual",
-      "solution": "The definition and theorem statement in the chapter give the required hypothesis."
+      "solution": "The sequence e_n is bounded and has no norm-convergent subsequence."
     },
     {
       "anchor": "sol:09-compact-operators-derivation",
       "exercise_anchor": "exr:09-compact-operators-derivation",
-      "solution": "Use the proof paragraph: structural input, main tool, conclusion."
+      "solution": "Approximate by finite-rank truncations with norm error sup_{n>N}|a_n|."
     },
     {
       "anchor": "sol:09-compact-operators-synthesis",
       "exercise_anchor": "exr:09-compact-operators-synthesis",
-      "solution": "Use the dependency list in the teaching core."
+      "solution": "Finite-rank and diagonal a_n->0 are compact; shift and identity are bounded noncompact."
     },
     {
       "anchor": "sol:09-compact-operators-error-diagnosis",
       "exercise_anchor": "exr:09-compact-operators-error-diagnosis",
-      "solution": "The shortcut fails when compactness, weak topology, spectrum, or completeness differs in infinite dimension."
+      "solution": "Compactness requires convergent subsequences, not only boundedness."
     }
   ]
 }

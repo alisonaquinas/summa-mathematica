@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:10-spectral-theory-routine",
       "difficulty": "routine",
-      "prompt": "Find sigma(cI).",
-      "originality_signature": "10-spectral-theory-routine-clean-room-fa",
+      "prompt": "Find the spectrum of diagonal entries 1/n on l^2.",
+      "originality_signature": "10-spectral-theory-routine-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:10-spectral-theory-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:10-spectral-theory-conceptual",
       "difficulty": "medium",
-      "prompt": "State the central definition and one required hypothesis.",
-      "originality_signature": "10-spectral-theory-conceptual-clean-room-fa",
+      "prompt": "Why is spectrum not just eigenvalues?",
+      "originality_signature": "10-spectral-theory-conceptual-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:10-spectral-theory-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:10-spectral-theory-derivation",
       "difficulty": "medium",
-      "prompt": "Summarize the proof sketch.",
-      "originality_signature": "10-spectral-theory-derivation-clean-room-fa",
+      "prompt": "Explain multiplication-operator spectrum from essential range.",
+      "originality_signature": "10-spectral-theory-derivation-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:10-spectral-theory-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:10-spectral-theory-synthesis",
       "difficulty": "medium",
-      "prompt": "Connect this topic to a later chapter.",
-      "originality_signature": "10-spectral-theory-synthesis-clean-room-fa",
+      "prompt": "Separate Banach spectral theory from compact self-adjoint spectral theory.",
+      "originality_signature": "10-spectral-theory-synthesis-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:10-spectral-theory-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:10-spectral-theory-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "Diagnose a finite-dimensional shortcut.",
-      "originality_signature": "10-spectral-theory-error-diagnosis-clean-room-fa",
+      "prompt": "A proof says zero is absent because Tx=0 has no nonzero solution. Find the gap.",
+      "originality_signature": "10-spectral-theory-error-diagnosis-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:10-spectral-theory-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:10-spectral-theory-routine",
       "exercise_anchor": "exr:10-spectral-theory-routine",
-      "solution": "cI-lambda I is invertible exactly when lambda != c, so sigma(cI)={c}."
+      "solution": "The values 1/n are eigenvalues and zero is also spectral; no other values occur."
     },
     {
       "anchor": "sol:10-spectral-theory-conceptual",
       "exercise_anchor": "exr:10-spectral-theory-conceptual",
-      "solution": "The definition and theorem statement in the chapter give the required hypothesis."
+      "solution": "The shift has spectrum without eigenvalues; bounded invertibility can fail without eigenvectors."
     },
     {
       "anchor": "sol:10-spectral-theory-derivation",
       "exercise_anchor": "exr:10-spectral-theory-derivation",
-      "solution": "Use the proof paragraph: structural input, main tool, conclusion."
+      "solution": "Away from essential range, reciprocal is essentially bounded; on the essential range, bounded inverse fails."
     },
     {
       "anchor": "sol:10-spectral-theory-synthesis",
       "exercise_anchor": "exr:10-spectral-theory-synthesis",
-      "solution": "Use the dependency list in the teaching core."
+      "solution": "The latter adds orthogonal eigenvector decomposition under extra Hilbert and compactness hypotheses."
     },
     {
       "anchor": "sol:10-spectral-theory-error-diagnosis",
       "exercise_anchor": "exr:10-spectral-theory-error-diagnosis",
-      "solution": "The shortcut fails when compactness, weak topology, spectrum, or completeness differs in infinite dimension."
+      "solution": "Injectivity alone does not give surjectivity or bounded inverse."
     }
   ]
 }

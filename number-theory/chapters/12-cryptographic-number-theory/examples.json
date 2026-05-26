@@ -12,15 +12,27 @@
     "check": "Toy RSA is not secure RSA."
   },
   {
-    "id": "ex:12-cryptographic-number-theory-diagnostic",
-    "problem": "Run DH modulo `23` with `g=5`, `a=6`, `b=15`.",
-    "setup": "Exchange powers.",
+    "id": "ex:12-cryptographic-number-theory-boundary",
+    "problem": "Why is unauthenticated Diffie-Hellman vulnerable to active substitution?",
+    "setup": "Separate arithmetic agreement from identity binding.",
     "steps": [
-      "`A=5^6 == 8`.",
-      "`B=5^15 == 19`.",
-      "`B^6 == A^15 == 2`."
+      "Alice sends `g^a`; Bob sends `g^b`.",
+      "An active attacker can replace both values.",
+      "Each party may agree with the attacker rather than with the intended peer."
     ],
-    "answer": "Shared value is `2`.",
-    "check": "Authentication is still missing."
+    "answer": "Authentication is required.",
+    "check": "Correct arithmetic does not imply secure key exchange."
+  },
+  {
+    "id": "ex:12-cryptographic-number-theory-continuation",
+    "problem": "Route ECC public-key validation before scalar multiplication.",
+    "setup": "Treat received input as untrusted.",
+    "steps": [
+      "Check encoding and field-coordinate ranges.",
+      "Check curve equation and reject forbidden identity encodings when required.",
+      "Check subgroup order or specified cofactor procedure before scalar multiplication."
+    ],
+    "answer": "Validation precedes ECDH arithmetic.",
+    "check": "Protocol security continues in the cryptography family."
   }
 ]

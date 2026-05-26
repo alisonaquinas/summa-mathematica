@@ -2,14 +2,32 @@
 title: P Adic Numbers
 status: tested
 sources:
-  - number-theory-repo-derived §1
+  - number-theory-repo-derived section 1
+  - koblitz-p-adic
+  - gouvea-p-adic
+  - schikhof-ultrametric-calculus
 kg_deps:
   def:number-theory-p-adic-numbers: []
-  thm:number-theory-p-adic-numbers-test:
+  def:number-theory-p-adic-valuation:
     - def:number-theory-p-adic-numbers
+  def:number-theory-p-adic-completion:
+    - def:number-theory-p-adic-valuation
+  def:number-theory-p-adic-integers:
+    - def:number-theory-p-adic-completion
+  thm:number-theory-p-adic-numbers-test:
+    - def:number-theory-p-adic-valuation
+  thm:number-theory-ultrametric-inequality:
+    - def:number-theory-p-adic-valuation
+  thm:number-theory-hensel-lift:
+    - def:number-theory-p-adic-integers
 exports:
   - def:number-theory-p-adic-numbers
+  - def:number-theory-p-adic-valuation
+  - def:number-theory-p-adic-completion
+  - def:number-theory-p-adic-integers
   - thm:number-theory-p-adic-numbers-test
+  - thm:number-theory-ultrametric-inequality
+  - thm:number-theory-hensel-lift
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
@@ -20,23 +38,40 @@ How does measuring divisibility by one prime create a new number system?
 
 ## Objections
 
-One objection says computation is enough and definitions can wait. Another says examples can replace theorem statements. A third says edge cases belong outside the first pass.
+One objection says p-adics are just congruences with more digits. Another says Hensel's lemma is the whole subject. A third says p-adic analysis belongs elsewhere.
 
 ## On The Contrary
 
-In p-adics, numbers are close when their difference is divisible by a high power of `p`.
+In p-adics, numbers are close when their difference is divisible by a high power of a fixed prime. Completion turns that rule into a field.
 
 ## Main Answer
 
-> [!def] Number Theory P Adic Numbers {#def:number-theory-p-adic-numbers}
-> For fixed prime `p`, write nonzero `x in Q` as `x=p^k a/b` with `p` dividing neither `a` nor `b`; set `v_p(x)=k` and `|x|_p=p^(-k)`. `Q_p` is the completion of `Q`; `Z_p={x: |x|_p <= 1}`.
+> [!def] P Adic Numbers {#def:number-theory-p-adic-numbers}
+> For a fixed prime `p`, the p-adic numbers `Q_p` are the completion of `Q` for the p-adic absolute value. The p-adic integers are `Z_p={x in Q_p: |x|_p <= 1}`.
 
-> [!thm] Number Theory P Adic Numbers Test {#thm:number-theory-p-adic-numbers-test}
-> The p-adic absolute value is ultrametric: `|x+y|_p <= max(|x|_p,|y|_p)`. Hensel's lemma lifts a simple root modulo `p` to a unique root in `Z_p`.
+> [!def] P Adic Valuation {#def:number-theory-p-adic-valuation}
+> For nonzero `x in Q`, write `x=p^k a/b` with `p` dividing neither `a` nor `b`; set `v_p(x)=k` and `|x|_p=p^(-k)`. Set `v_p(0)=infinity` and `|0|_p=0`.
+
+> [!def] Completion and Inverse Limit {#def:number-theory-p-adic-completion}
+> `Q_p` is built by completing Cauchy sequences for `|.|_p`. `Z_p` can also be viewed as compatible residue classes modulo `p`, `p^2`, `p^3`, and so on.
+
+> [!def] Balls and P Adic Integers {#def:number-theory-p-adic-integers}
+> A p-adic ball has the form `{x: |x-a|_p <= p^(-n)}`. In this geometry, nested residue classes are balls, balls are both open and closed, and `Z_p` is the unit ball.
+
+> [!thm] Ultrametric and Hensel Principles {#thm:number-theory-p-adic-numbers-test}
+> The p-adic absolute value is ultrametric: `|x+y|_p <= max(|x|_p,|y|_p)`. If `f(a) == 0 (mod p)` and `f'(a)` is a unit modulo `p`, Hensel's lemma lifts `a` to a unique root in `Z_p`.
 > [!proof]
-> The valuation satisfies `v_p(x+y) >= min(v_p(x),v_p(y))`. For Hensel, solve the linearized correction modulo each higher power of `p`; the derivative unit makes each correction unique.
+> The valuation inequality `v_p(x+y) >= min(v_p(x),v_p(y))` gives the ultrametric law. For Hensel lifting, write the next approximation as `a+p^n t`; the derivative unit makes the linear correction uniquely solvable modulo `p`.
 
-Elements of `Z_p` have digit expansions `a_0+a_1p+a_2p^2+...`. High powers of `p` are small, so in `Z_7`, `-1=6+6*7+6*7^2+...`.
+> [!thm] Ultrametric Inequality {#thm:number-theory-ultrametric-inequality}
+> If `|x|_p != |y|_p`, then `|x+y|_p=max(|x|_p,|y|_p)`.
+
+> [!thm] Hensel Lift Test {#thm:number-theory-hensel-lift}
+> A simple root modulo `p` gives one compatible root modulo every `p^n`, hence a root in `Z_p`.
+
+Elements of `Z_p` have digit expansions `a_0+a_1p+a_2p^2+...` with digits `0 <= a_i < p`. High powers of `p` are small; for example, in `Z_7`, `-1=6+6*7+6*7^2+...`.
+
+## Worked Examples
 
 > [!example] Routine computation {ex:09-p-adic-numbers-routine}
 > **Problem.** Compute `v_3(45/14)` and `|45/14|_3`.
@@ -47,39 +82,62 @@ Elements of `Z_p` have digit expansions `a_0+a_1p+a_2p^2+...`. High powers of `p
 >
 > 1. `45=3^2*5`.
 > 2. `14` is not divisible by `3`.
-> 3. So `v_3=2`.
+> 3. Thus `v_3(45/14)=2`.
 >
-> **Answer.** `|45/14|_3=1/9`.
+> **Answer.** `|45/14|_3=3^(-2)=1/9`.
 >
-> **Check.** More factors of `3` mean smaller p-adic size.
+> **Check.** More factors of `3` mean smaller 3-adic size.
 
-> [!example] Diagnostic check {ex:09-p-adic-numbers-diagnostic}
-> **Problem.** Lift a square root of `2` from mod `7` to mod `49`.
+> [!example] Conceptual boundary {ex:09-p-adic-numbers-boundary}
+> **Problem.** Why are `1` and `82` close in `Q_3`, but not close on the real line?
 >
-> **Setup.** Use `f(x)=x^2-2`, root `3` modulo `7`.
+> **Setup.** Measure the difference using two absolute values.
+>
+> **Steps.**
+>
+> 1. `82-1=81=3^4`.
+> 2. `|82-1|_3=3^(-4)=1/81`.
+> 3. In the real absolute value, `|82-1|=81`.
+>
+> **Answer.** p-adic closeness means high divisibility by `p`, not small real distance.
+>
+> **Check.** Do not import geometric intuition from `R` without translating the metric.
+
+> [!example] Source-backed continuation {ex:09-p-adic-numbers-continuation}
+> **Problem.** Lift a square root of `2` from modulo `7` to modulo `49`.
+>
+> **Setup.** Use `f(x)=x^2-2`, root `3` modulo `7`, and simple derivative `f'(3)=6`.
 >
 > **Steps.**
 >
 > 1. Write `x=3+7t`.
 > 2. `(3+7t)^2-2 == 7+42t (mod 49)`.
-> 3. Need `1+6t == 0 (mod 7)`.
+> 3. Divide by `7`: need `1+6t == 0 (mod 7)`.
 > 4. Thus `t == 1`.
 >
 > **Answer.** `x == 10 (mod 49)`.
 >
-> **Check.** `10^2 == 2 (mod 49)`.
+> **Source route.** `koblitz-p-adic-numbers-analysis-zeta-functions.pdf` anchors Hensel and p-adic analysis; `gouvea-p-adic-numbers-an-introduction-3e.pdf` anchors completion, inverse limits, balls, compactness, and Ostrowski; `schikhof-ultrametric-calculus-cambridge-csam4-1984.pdf` anchors the analysis continuation on `Z_p`.
+
+## Visible Practice Flow
+
+1. `exr:09-p-adic-numbers-routine`: compute a valuation and absolute value.
+2. `exr:09-p-adic-numbers-conceptual`: compare p-adic and real closeness.
+3. `exr:09-p-adic-numbers-derivation`: prove an ultrametric estimate in a concrete case.
+4. `exr:09-p-adic-numbers-synthesis`: perform a Hensel lift.
+5. `exr:09-p-adic-numbers-error-diagnosis`: reject a real-limit argument used in `Q_p`.
 
 ## Working Method
 
-1. Name the object: integer, residue class, arithmetic function, field, curve, algorithm, protocol, or asymptotic function.
-2. State the invariant: divisibility, gcd, prime exponent, valuation, norm, group law, runtime, hardness assumption, or convergence domain.
-3. Apply the theorem or algorithm with its hypotheses visible.
-4. Verify by substitution, congruence check, norm or valuation check, point membership, runtime bound, or domain check.
+1. Fix the prime `p`.
+2. Compute `v_p` before computing `|.|_p`.
+3. Choose the model: congruence tower, Cauchy completion, ball topology, or analytic functions.
+4. Verify hypotheses: prime fixed, derivative unit for Hensel, convergence radius for series.
 
 ## Common Failure Mode
 
-The common failure is moving a tool to a setting where its hypotheses are false. The repair is to write the object and invariant before computing.
+Do not say a sequence converges p-adically because it converges over `R`. The metric changed, so Cauchy behavior changed.
 
 ## Replies
 
-To the first objection: computation without definitions hides the legal moves. To the second: examples teach only when tied to a theorem or algorithm. To the third: edge cases are often exactly where the number-theory condition lives.
+To the first objection: congruence towers are one model of `Z_p`, but completion gives a field and topology. To the second: Hensel is a central tool, not the whole lane. To the third: analysis is visible as soon as power series and functions on `Z_p` enter.

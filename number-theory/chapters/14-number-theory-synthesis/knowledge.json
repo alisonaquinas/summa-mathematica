@@ -1,21 +1,41 @@
 {
   "chapter": "14-number-theory-synthesis",
   "definitions": [
-    {
-      "id": "def:number-theory-number-theory-synthesis",
-      "deps": []
-    }
+    {"id": "def:number-theory-number-theory-synthesis", "deps": []},
+    {"id": "def:number-theory-route-record", "deps": ["def:number-theory-number-theory-synthesis"]},
+    {"id": "def:number-theory-tool-boundary", "deps": ["def:number-theory-route-record"]},
+    {"id": "def:number-theory-capstone-continuation", "deps": ["def:number-theory-tool-boundary"]}
   ],
   "theorems": [
-    {
-      "id": "thm:number-theory-number-theory-synthesis-test",
-      "deps": [
-        "def:number-theory-number-theory-synthesis"
-      ]
-    }
+    {"id": "thm:number-theory-number-theory-synthesis-test", "deps": ["def:number-theory-route-record"]},
+    {"id": "thm:number-theory-route-table", "deps": ["def:number-theory-tool-boundary"]},
+    {"id": "thm:number-theory-verification-loop", "deps": ["def:number-theory-route-record"]}
+  ],
+  "dependencies": [
+    "01-divisibility#def:number-theory-divisibility",
+    "02-congruences#def:number-theory-congruences",
+    "05-quadratic-reciprocity#def:number-theory-quadratic-reciprocity",
+    "08-algebraic-number-theory#def:number-theory-ideal",
+    "09-p-adic-numbers#def:number-theory-p-adic-valuation",
+    "10-elliptic-curves#def:number-theory-elliptic-group-law",
+    "11-modular-arithmetic-algorithms#def:number-theory-binary-exponentiation",
+    "12-cryptographic-number-theory#def:number-theory-threat-model-boundary",
+    "13-analytic-number-theory#def:number-theory-asymptotic-notation"
+  ],
+  "continuations": [
+    "algebraic number theory",
+    "p-adic analysis",
+    "elliptic curves",
+    "cryptography",
+    "analytic number theory"
   ],
   "exports": [
     "def:number-theory-number-theory-synthesis",
-    "thm:number-theory-number-theory-synthesis-test"
+    "def:number-theory-route-record",
+    "def:number-theory-tool-boundary",
+    "def:number-theory-capstone-continuation",
+    "thm:number-theory-number-theory-synthesis-test",
+    "thm:number-theory-route-table",
+    "thm:number-theory-verification-loop"
   ]
 }

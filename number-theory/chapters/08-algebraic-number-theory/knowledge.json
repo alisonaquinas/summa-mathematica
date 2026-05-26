@@ -1,21 +1,34 @@
 {
   "chapter": "08-algebraic-number-theory",
   "definitions": [
-    {
-      "id": "def:number-theory-algebraic-number-theory",
-      "deps": []
-    }
+    {"id": "def:number-theory-algebraic-number-theory", "deps": []},
+    {"id": "def:number-theory-number-field", "deps": ["def:number-theory-algebraic-number-theory"]},
+    {"id": "def:number-theory-ideal", "deps": ["def:number-theory-number-field"]},
+    {"id": "def:number-theory-class-group", "deps": ["def:number-theory-ideal"]}
   ],
   "theorems": [
-    {
-      "id": "thm:number-theory-algebraic-number-theory-test",
-      "deps": [
-        "def:number-theory-algebraic-number-theory"
-      ]
-    }
+    {"id": "thm:number-theory-algebraic-number-theory-test", "deps": ["def:number-theory-number-field", "def:number-theory-ideal"]},
+    {"id": "thm:number-theory-dedekind-ideal-factorization", "deps": ["def:number-theory-ideal"]},
+    {"id": "thm:number-theory-quadratic-ring-integers", "deps": ["def:number-theory-number-field"]}
+  ],
+  "dependencies": [
+    "01-divisibility#def:number-theory-gcd",
+    "03-primes#thm:number-theory-fundamental-theorem-arithmetic",
+    "06-diophantine-equations#def:number-theory-diophantine-equations",
+    "09-p-adic-numbers#def:number-theory-p-adic-valuation"
+  ],
+  "continuations": [
+    "local fields and ramification",
+    "class groups",
+    "elliptic curves over number fields"
   ],
   "exports": [
     "def:number-theory-algebraic-number-theory",
-    "thm:number-theory-algebraic-number-theory-test"
+    "def:number-theory-number-field",
+    "def:number-theory-ideal",
+    "def:number-theory-class-group",
+    "thm:number-theory-algebraic-number-theory-test",
+    "thm:number-theory-dedekind-ideal-factorization",
+    "thm:number-theory-quadratic-ring-integers"
   ]
 }

@@ -1,6 +1,6 @@
 # Book test report — `number-theory`
 
-**Generated:** 2026-05-24T21:31:37+00:00
+**Generated:** 2026-05-26T13:40:10+00:00
 
 ## Gate A (build/render)
 
@@ -99,12 +99,7 @@ All checks passed.
 |--------|----------------|----------------------|----------------------|
 | number-theory-repo-derived | yes | yes | n/a |
 
-## Warnings
-- WARNING: no source-notes file found for family 'summa-number-theory' (expected summa-number-theory-source-notes.md); skipping load-bearing check
-
 All checks passed.
-
-WARNING: no source-notes file found for family 'summa-number-theory' (expected summa-number-theory-source-notes.md); skipping load-bearing check
 ```
 
 ## Aquinas Style

@@ -2,24 +2,35 @@
   {
     "id": "ex:09-p-adic-numbers-routine",
     "problem": "Compute `v_3(45/14)` and `|45/14|_3`.",
-    "setup": "Extract powers of `3`.",
+    "setup": "Extract powers of `3` from numerator and denominator.",
     "steps": [
       "`45=3^2*5`.",
       "`14` is not divisible by `3`.",
-      "So `v_3=2`."
+      "Thus `v_3(45/14)=2` and `|45/14|_3=3^(-2)`."
     ],
     "answer": "`|45/14|_3=1/9`.",
-    "check": "More factors of `3` mean smaller p-adic size."
+    "check": "More factors of `3` mean smaller 3-adic size."
   },
   {
-    "id": "ex:09-p-adic-numbers-diagnostic",
-    "problem": "Lift a square root of `2` from mod `7` to mod `49`.",
-    "setup": "Use `f(x)=x^2-2`, root `3` modulo `7`.",
+    "id": "ex:09-p-adic-numbers-boundary",
+    "problem": "Explain why `1` and `82` are close in `Q_3` but far in `R`.",
+    "setup": "Compare the same difference under two absolute values.",
+    "steps": [
+      "`82-1=81=3^4`.",
+      "`|82-1|_3=1/81`.",
+      "The real distance is `81`."
+    ],
+    "answer": "p-adic closeness measures divisibility by the fixed prime.",
+    "check": "Metric choice controls convergence."
+  },
+  {
+    "id": "ex:09-p-adic-numbers-continuation",
+    "problem": "Lift a square root of `2` from modulo `7` to modulo `49`.",
+    "setup": "Use `f(x)=x^2-2` and root `3` modulo `7`.",
     "steps": [
       "Write `x=3+7t`.",
       "`(3+7t)^2-2 == 7+42t (mod 49)`.",
-      "Need `1+6t == 0 (mod 7)`.",
-      "Thus `t == 1`."
+      "Need `1+6t == 0 (mod 7)`, so `t == 1`."
     ],
     "answer": "`x == 10 (mod 49)`.",
     "check": "`10^2 == 2 (mod 49)`."

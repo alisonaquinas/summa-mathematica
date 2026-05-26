@@ -1,7 +1,7 @@
 # Source Map
 
-- Clean-room source: `number-theory-repo-derived` §1 for repository-owned scope and assessment policy.
-- Source-aligned topic layer: Washington (S3), Silverman (S6), and finite-field/ECC cross-index notes.
-- Local documentation used: `docs/number-theory-source-notes.md`, `docs/number-theory-glossary.md`, and `docs/number-theory-cross-index.md`.
-- Chapter remediation: replaced scaffold prose with definitions, theorem/proof content, worked computations, algorithms or examples, and exercise prompts with solutions.
+- Clean-room spine: `number-theory-repo-derived` records chapter order and assessment policy.
+- Boundary anchor: repository cryptography docs for the rule that protocol design, padding, authentication, randomness, implementation security, and side channels belong to the cryptography family.
+- Arithmetic anchors: `elliptic-curves-number-theory-and-cryptography-2n.pdf` and `silverman-arithmetic-of-ec.pdf` for RSA-adjacent modular arithmetic, finite-field DLP, elliptic-curve groups, ECDH arithmetic, and ECC validation topics.
+- Claims mapped: toy RSA correctness, DH/ECDH agreement, unauthenticated DH boundary, textbook-RSA caveat, public-key validation, subgroup/cofactor checks.
 - Rights status: repository-owned synthesis; no restricted prose copied.

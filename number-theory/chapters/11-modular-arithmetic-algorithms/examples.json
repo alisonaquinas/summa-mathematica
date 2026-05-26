@@ -4,21 +4,35 @@
     "problem": "Find `37^{-1} mod 101`.",
     "setup": "Use extended Euclid.",
     "steps": [
-      "Euclid yields `1=11*101-30*37`.",
+      "Euclid reduces `101,37` to gcd `1`.",
+      "Back substitution gives `1=11*101-30*37`.",
       "Thus `37*(-30) == 1 (mod 101)`."
     ],
     "answer": "The inverse is `71`.",
     "check": "`37*71 == 1 (mod 101)`."
   },
   {
-    "id": "ex:11-modular-arithmetic-algorithms-diagnostic",
-    "problem": "Compute `5^117 mod 19` efficiently.",
-    "setup": "Use repeated squaring and reduce exponent.",
+    "id": "ex:11-modular-arithmetic-algorithms-boundary",
+    "problem": "Why does `21` have no inverse modulo `35`?",
+    "setup": "Check the gcd first.",
     "steps": [
-      "`5^2 == 6`, `5^4 == 17`, `5^8 == 4`.",
-      "`117 == 9 (mod 18)`, so `5^117 == 5^9 == 4*5 == 1`."
+      "`gcd(21,35)=7`.",
+      "An inverse would make `21x == 1 (mod 35)`.",
+      "The left side stays divisible by `7`, but `1` does not."
     ],
-    "answer": "`1`.",
-    "check": "Few multiplications are needed."
+    "answer": "No inverse exists.",
+    "check": "Only units are invertible modulo `n`."
+  },
+  {
+    "id": "ex:11-modular-arithmetic-algorithms-continuation",
+    "problem": "Compute `5^117 mod 19` by repeated squaring.",
+    "setup": "Use binary exponentiation.",
+    "steps": [
+      "Compute squares modulo `19`: `5^2==6`, `5^4==17`, `5^8==4`, `5^16==16`, `5^32==9`, `5^64==5`.",
+      "`117=64+32+16+4+1`.",
+      "`5*9*16*17*5 == 1 (mod 19)`."
+    ],
+    "answer": "`5^117 == 1 (mod 19)`.",
+    "check": "The method uses `O(log 117)` modular multiplications."
   }
 ]

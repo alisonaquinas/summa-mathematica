@@ -1,21 +1,36 @@
 {
   "chapter": "10-elliptic-curves",
   "definitions": [
-    {
-      "id": "def:number-theory-elliptic-curves",
-      "deps": []
-    }
+    {"id": "def:number-theory-elliptic-curves", "deps": []},
+    {"id": "def:number-theory-weierstrass-curve", "deps": ["def:number-theory-elliptic-curves"]},
+    {"id": "def:number-theory-elliptic-group-law", "deps": ["def:number-theory-weierstrass-curve"]},
+    {"id": "def:number-theory-ec-arithmetic-contexts", "deps": ["def:number-theory-elliptic-group-law"]}
   ],
   "theorems": [
-    {
-      "id": "thm:number-theory-elliptic-curves-test",
-      "deps": [
-        "def:number-theory-elliptic-curves"
-      ]
-    }
+    {"id": "thm:number-theory-elliptic-curves-test", "deps": ["def:number-theory-elliptic-group-law"]},
+    {"id": "thm:number-theory-hasse-bound", "deps": ["def:number-theory-ec-arithmetic-contexts"]},
+    {"id": "thm:number-theory-scalar-multiplication", "deps": ["def:number-theory-elliptic-group-law"]}
+  ],
+  "dependencies": [
+    "02-congruences#def:number-theory-congruences",
+    "03-primes#def:number-theory-prime",
+    "08-algebraic-number-theory#def:number-theory-number-field",
+    "11-modular-arithmetic-algorithms#def:number-theory-binary-exponentiation"
+  ],
+  "continuations": [
+    "rational points and rank",
+    "finite-field point counting",
+    "local reduction",
+    "elliptic-curve cryptography",
+    "modularity and L-functions"
   ],
   "exports": [
     "def:number-theory-elliptic-curves",
-    "thm:number-theory-elliptic-curves-test"
+    "def:number-theory-weierstrass-curve",
+    "def:number-theory-elliptic-group-law",
+    "def:number-theory-ec-arithmetic-contexts",
+    "thm:number-theory-elliptic-curves-test",
+    "thm:number-theory-hasse-bound",
+    "thm:number-theory-scalar-multiplication"
   ]
 }

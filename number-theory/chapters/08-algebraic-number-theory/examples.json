@@ -4,23 +4,35 @@
     "problem": "Compute `N(3+2sqrt(-5))`.",
     "setup": "Multiply by the conjugate.",
     "steps": [
-      "`(3+2sqrt(-5))(3-2sqrt(-5))`.",
-      "Cross terms cancel.",
+      "The conjugate is `3-2sqrt(-5)`.",
+      "`(3+2sqrt(-5))(3-2sqrt(-5)) = 9 - (2sqrt(-5))^2`.",
       "The result is `9+20=29`."
     ],
     "answer": "The norm is `29`.",
     "check": "Norm is multiplicative."
   },
   {
-    "id": "ex:08-algebraic-number-theory-diagnostic",
-    "problem": "Explain the factorization failure of `6` in `Z[sqrt(-5)]`.",
-    "setup": "Compare `6=2*3` and `6=(1+sqrt(-5))(1-sqrt(-5))`.",
+    "id": "ex:08-algebraic-number-theory-boundary",
+    "problem": "Explain why nonunique factorization of `6` in `Z[sqrt(-5)]` is not repaired by norms alone.",
+    "setup": "Compare norms and the prime-divisibility property.",
     "steps": [
-      "The factors have norms `4`, `9`, `6`, and `6`.",
-      "These decompositions cannot be matched by units.",
-      "Element factorization is not unique."
+      "`6=2*3=(1+sqrt(-5))(1-sqrt(-5))`.",
+      "The norms are `4`, `9`, `6`, and `6`, so unit multiplication cannot match the factors.",
+      "The failure is element unique factorization; ideals supply the replacement theorem."
     ],
     "answer": "`Z[sqrt(-5)]` is not a UFD.",
-    "check": "Ideal factorization is the replacement."
+    "check": "Irreducible and prime are separate outside safe rings."
+  },
+  {
+    "id": "ex:08-algebraic-number-theory-continuation",
+    "problem": "Route the factorization of `5` in `Z[i]`.",
+    "setup": "Use the Gaussian norm.",
+    "steps": [
+      "`5=1^2+2^2`.",
+      "`5=(2+i)(2-i)`.",
+      "This is a prime-splitting example and continues to ideals and local/global arithmetic."
+    ],
+    "answer": "The rational prime `5` splits in `Z[i]`.",
+    "check": "Each factor has norm `5`."
   }
 ]

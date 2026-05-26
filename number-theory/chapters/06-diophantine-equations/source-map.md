@@ -1,7 +1,7 @@
 # Source Map
 
-- Clean-room source: `number-theory-repo-derived` §1 for repository-owned scope and assessment policy.
-- Source-aligned topic layer: Crisman NTIC (S5), Gordon web companion (S7), and Pell/Diophantine scope from source notes.
-- Local documentation used: `docs/number-theory-source-notes.md`, `docs/number-theory-glossary.md`, and `docs/number-theory-cross-index.md`.
-- Chapter remediation: replaced scaffold prose with definitions, theorem/proof content, worked computations, algorithms or examples, and exercise prompts with solutions.
+- Clean-room spine: `number-theory-repo-derived` records chapter order and assessment policy.
+- Elementary source anchor: `nticoneside.pdf` for linear Diophantine equations, modular obstructions, Pythagorean triples, and Pell routing.
+- Algebraic continuation anchor: `ectext6.pdf` and `husemoller.pdf` for rational-point continuation beyond elementary equations.
+- Claims mapped: Bezout criterion for `ax+by=c`, parametrization, congruence obstruction, rational-vs-integer distinction, Pell/continued-fraction route.
 - Rights status: repository-owned synthesis; no restricted prose copied.

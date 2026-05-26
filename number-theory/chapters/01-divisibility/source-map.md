@@ -1,7 +1,7 @@
 # Source Map
 
-- Clean-room source: `number-theory-repo-derived` §1 for repository-owned scope and assessment policy.
-- Source-aligned topic layer: Crisman NTIC (S5), Gordon web companion (S7), and repository-derived elementary notes.
-- Local documentation used: `docs/number-theory-source-notes.md`, `docs/number-theory-glossary.md`, and `docs/number-theory-cross-index.md`.
-- Chapter remediation: replaced scaffold prose with definitions, theorem/proof content, worked computations, algorithms or examples, and exercise prompts with solutions.
+- Clean-room spine: `number-theory-repo-derived` records chapter order and assessment policy.
+- Elementary source anchor: `nticoneside.pdf` for divisibility, gcd, lcm, Euclidean algorithm, Bezout, and Euclid's lemma topic placement.
+- Interactive companion anchor: `math-gordon-edu-staging-web-mirror` for computation-first elementary practice patterns.
+- Claims mapped: divisibility conventions, positive gcd/lcm, Euclidean descent, Bezout identity, Euclid's lemma.
 - Rights status: repository-owned synthesis; no restricted prose copied.

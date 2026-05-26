@@ -1,7 +1,7 @@
 # Source Map
 
-- Clean-room source: `number-theory-repo-derived` §1 for repository-owned scope and assessment policy.
-- Source-aligned topic layer: Koblitz (P1), Gouvea (P2), Schikhof (P8), and p-adic glossary/source notes.
-- Local documentation used: `docs/number-theory-source-notes.md`, `docs/number-theory-glossary.md`, and `docs/number-theory-cross-index.md`.
-- Chapter remediation: replaced scaffold prose with definitions, theorem/proof content, worked computations, algorithms or examples, and exercise prompts with solutions.
+- Clean-room spine: `number-theory-repo-derived` records chapter order and assessment policy.
+- Primary p-adic anchors: `koblitz-p-adic` for p-adic numbers, Hensel lifting, p-adic analysis, and zeta interpolation; `gouvea-p-adic` for completion, inverse-limit construction, balls, compactness, and Ostrowski.
+- Analysis continuation anchor: `schikhof-ultrametric-calculus` for functions on `Z_p`, ultrametric calculus, and non-Archimedean Banach spaces.
+- Claims mapped: `v_p`, `|.|_p`, `Q_p`, `Z_p`, ultrametric inequality, Hensel simple-root lift, ball topology, completion versus inverse limit.
 - Rights status: repository-owned synthesis; no restricted prose copied.

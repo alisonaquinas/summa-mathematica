@@ -1,21 +1,34 @@
 {
   "chapter": "12-cryptographic-number-theory",
   "definitions": [
-    {
-      "id": "def:number-theory-cryptographic-number-theory",
-      "deps": []
-    }
+    {"id": "def:number-theory-cryptographic-number-theory", "deps": []},
+    {"id": "def:number-theory-toy-crypto", "deps": ["def:number-theory-cryptographic-number-theory"]},
+    {"id": "def:number-theory-threat-model-boundary", "deps": ["def:number-theory-toy-crypto"]},
+    {"id": "def:number-theory-public-key-validation", "deps": ["def:number-theory-threat-model-boundary"]}
   ],
   "theorems": [
-    {
-      "id": "thm:number-theory-cryptographic-number-theory-test",
-      "deps": [
-        "def:number-theory-cryptographic-number-theory"
-      ]
-    }
+    {"id": "thm:number-theory-cryptographic-number-theory-test", "deps": ["def:number-theory-toy-crypto"]},
+    {"id": "thm:number-theory-rsa-correctness", "deps": ["def:number-theory-toy-crypto"]},
+    {"id": "thm:number-theory-dh-correctness", "deps": ["def:number-theory-toy-crypto"]}
+  ],
+  "dependencies": [
+    "02-congruences#def:number-theory-congruences",
+    "10-elliptic-curves#def:number-theory-elliptic-group-law",
+    "11-modular-arithmetic-algorithms#def:number-theory-binary-exponentiation"
+  ],
+  "continuations": [
+    "authenticated key exchange",
+    "padding and randomized encryption",
+    "side-channel resistance",
+    "protocol proofs"
   ],
   "exports": [
     "def:number-theory-cryptographic-number-theory",
-    "thm:number-theory-cryptographic-number-theory-test"
+    "def:number-theory-toy-crypto",
+    "def:number-theory-threat-model-boundary",
+    "def:number-theory-public-key-validation",
+    "thm:number-theory-cryptographic-number-theory-test",
+    "thm:number-theory-rsa-correctness",
+    "thm:number-theory-dh-correctness"
   ]
 }

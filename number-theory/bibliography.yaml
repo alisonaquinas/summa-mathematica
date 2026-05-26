@@ -10,3 +10,43 @@ number-theory-repo-derived:
   license: repository-owned
   access_date: '2026-05-21'
   note: Repository-owned clean-room source notes.
+math-gordon-edu-staging-web-mirror:
+  title: Gordon College NTIC Web Mirror
+  author: Gordon College mathematics site maintainers
+  year: 2024
+  manifest: web-source-manifest
+  key: math-gordon-edu-staging-web-mirror
+  source_role: boundary-check
+  rights_class: official-web-reference
+  access_date: '2026-05-25'
+  note: Number Theory in Context web mirror used for topic boundary checks only; chapter prose and examples are clean-room synthesis.
+koblitz-p-adic:
+  title: "p-adic Numbers, p-adic Analysis, and Zeta-Functions"
+  author: Neal Koblitz
+  year: 1984
+  manifest: source-pdf-manifest
+  key: koblitz-p-adic
+  source_role: boundary-check
+  rights_class: restricted-reference
+  access_date: '2026-05-25'
+  note: Local p-adic reference used for source-map boundary checks only; no prose copied.
+gouvea-p-adic:
+  title: "p-adic Numbers: An Introduction"
+  author: Fernando Q. Gouvea
+  year: 2020
+  manifest: source-pdf-manifest
+  key: gouvea-p-adic
+  source_role: boundary-check
+  rights_class: restricted-reference
+  access_date: '2026-05-25'
+  note: Local p-adic reference used for construction/topology boundary checks only; no prose copied.
+schikhof-ultrametric-calculus:
+  title: "Ultrametric Calculus: An Introduction to p-adic Analysis"
+  author: W. H. Schikhof
+  year: 1984
+  manifest: source-pdf-manifest
+  key: schikhof-ultrametric-calculus
+  source_role: boundary-check
+  rights_class: restricted-reference
+  access_date: '2026-05-25'
+  note: Local p-adic analysis reference used for continuation boundary checks only; no prose copied.

@@ -1,7 +1,7 @@
 # Source Map
 
-- Clean-room source: `number-theory-repo-derived` §1 for repository-owned scope and assessment policy.
-- Source-aligned topic layer: Crisman NTIC (S5), Gordon web companion (S7), and elementary arithmetic-function scope.
-- Local documentation used: `docs/number-theory-source-notes.md`, `docs/number-theory-glossary.md`, and `docs/number-theory-cross-index.md`.
-- Chapter remediation: replaced scaffold prose with definitions, theorem/proof content, worked computations, algorithms or examples, and exercise prompts with solutions.
+- Clean-room spine: `number-theory-repo-derived` records chapter order and assessment policy.
+- Elementary source anchor: `nticoneside.pdf` for arithmetic functions, multiplicativity, Euler phi, Mobius function, divisor-counting and divisor-sum functions.
+- Analytic continuation anchor: `husemoller.pdf` and `elliptic-curves-number-theory-and-cryptography-2n.pdf` only for later L-series routing where arithmetic functions become coefficients.
+- Claims mapped: multiplicativity, prime-power formulas, Dirichlet convolution, identity function for convolution, Mobius inversion.
 - Rights status: repository-owned synthesis; no restricted prose copied.

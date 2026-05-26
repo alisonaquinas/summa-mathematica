@@ -5,20 +5,34 @@
     "setup": "Use the prime-counting function and a rough estimate.",
     "steps": [
       "`pi(100)=25`.",
-      "`100/log 100` is about `21.7`."
+      "`100/log 100` is about `21.7`.",
+      "The ratio is about `1.15`."
     ],
     "answer": "The estimate has the right scale but is rough at `100`.",
     "check": "PNT is asymptotic."
   },
   {
-    "id": "ex:13-analytic-number-theory-diagnostic",
-    "problem": "Approximate `zeta(2)` with Euler factors for `2,3,5`.",
-    "setup": "Use first prime factors.",
+    "id": "ex:13-analytic-number-theory-boundary",
+    "problem": "Why state the Euler product for `zeta(s)` only for `Re(s)>1` here?",
+    "setup": "Check convergence before rearranging.",
     "steps": [
-      "Factors are `4/3`, `9/8`, `25/24`.",
-      "Product is `1.5625`."
+      "`sum n^(-s)` is absolutely convergent for `Re(s)>1`.",
+      "Absolute convergence permits product expansion and rearrangement.",
+      "Analytic continuation outside the domain needs separate theorems."
     ],
-    "answer": "Partial product is below `zeta(2)`, about `1.645`.",
-    "check": "Omitted factors are greater than `1`."
+    "answer": "`Re(s)>1` is the safe first-pass domain.",
+    "check": "Continuation is not the same as convergence of the original series."
+  },
+  {
+    "id": "ex:13-analytic-number-theory-continuation",
+    "problem": "Approximate `zeta(2)` with Euler factors for `2,3,5`.",
+    "setup": "Multiply the first three prime factors.",
+    "steps": [
+      "Factors are `4/3`, `9/8`, and `25/24`.",
+      "The product is `1.5625`.",
+      "The true value is about `1.645`, so omitted factors matter."
+    ],
+    "answer": "Partial Euler products approximate but need convergence and error control.",
+    "check": "Each omitted factor is greater than `1`."
   }
 ]

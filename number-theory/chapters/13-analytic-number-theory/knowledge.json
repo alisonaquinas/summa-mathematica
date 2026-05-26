@@ -1,21 +1,34 @@
 {
   "chapter": "13-analytic-number-theory",
   "definitions": [
-    {
-      "id": "def:number-theory-analytic-number-theory",
-      "deps": []
-    }
+    {"id": "def:number-theory-analytic-number-theory", "deps": []},
+    {"id": "def:number-theory-asymptotic-notation", "deps": ["def:number-theory-analytic-number-theory"]},
+    {"id": "def:number-theory-dirichlet-series", "deps": ["def:number-theory-asymptotic-notation"]},
+    {"id": "def:number-theory-l-function-route", "deps": ["def:number-theory-dirichlet-series"]}
   ],
   "theorems": [
-    {
-      "id": "thm:number-theory-analytic-number-theory-test",
-      "deps": [
-        "def:number-theory-analytic-number-theory"
-      ]
-    }
+    {"id": "thm:number-theory-analytic-number-theory-test", "deps": ["def:number-theory-dirichlet-series"]},
+    {"id": "thm:number-theory-euler-product", "deps": ["def:number-theory-dirichlet-series"]},
+    {"id": "thm:number-theory-prime-number-theorem", "deps": ["def:number-theory-asymptotic-notation"]}
+  ],
+  "dependencies": [
+    "03-primes#def:number-theory-prime-counting-function",
+    "04-multiplicative-functions#def:number-theory-multiplicative-functions",
+    "10-elliptic-curves#def:number-theory-ec-arithmetic-contexts"
+  ],
+  "continuations": [
+    "Dirichlet L-functions",
+    "elliptic curve L-series",
+    "p-adic L-functions",
+    "modular forms"
   ],
   "exports": [
     "def:number-theory-analytic-number-theory",
-    "thm:number-theory-analytic-number-theory-test"
+    "def:number-theory-asymptotic-notation",
+    "def:number-theory-dirichlet-series",
+    "def:number-theory-l-function-route",
+    "thm:number-theory-analytic-number-theory-test",
+    "thm:number-theory-euler-product",
+    "thm:number-theory-prime-number-theorem"
   ]
 }

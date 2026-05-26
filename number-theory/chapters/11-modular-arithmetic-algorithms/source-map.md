@@ -1,7 +1,7 @@
 # Source Map
 
-- Clean-room source: `number-theory-repo-derived` §1 for repository-owned scope and assessment policy.
-- Source-aligned topic layer: Crisman/Gordon elementary lane plus Washington/Silverman algorithmic EC appendices.
-- Local documentation used: `docs/number-theory-source-notes.md`, `docs/number-theory-glossary.md`, and `docs/number-theory-cross-index.md`.
-- Chapter remediation: replaced scaffold prose with definitions, theorem/proof content, worked computations, algorithms or examples, and exercise prompts with solutions.
+- Clean-room spine: `number-theory-repo-derived` records chapter order and assessment policy.
+- Elementary algorithm anchor: `nticoneside.pdf` for Euclid, modular inverses, modular powers, and CRT computations.
+- Advanced algorithm anchors: `elliptic-curves-number-theory-and-cryptography-2n.pdf` and `silverman-arithmetic-of-ec.pdf` for discrete logarithm algorithms, elliptic-curve scalar multiplication, point counting, and factoring/primality continuations.
+- Claims mapped: extended Euclid inverse criterion, square-and-multiply pseudocode, CRT construction, Miller-Rabin witness framing, primality/factoring/DLP separation.
 - Rights status: repository-owned synthesis; no restricted prose copied.

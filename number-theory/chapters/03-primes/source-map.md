@@ -1,7 +1,7 @@
 # Source Map
 
-- Clean-room source: `number-theory-repo-derived` §1 for repository-owned scope and assessment policy.
-- Source-aligned topic layer: Crisman NTIC (S5), Gordon web companion (S7), and repository-derived elementary notes.
-- Local documentation used: `docs/number-theory-source-notes.md`, `docs/number-theory-glossary.md`, and `docs/number-theory-cross-index.md`.
-- Chapter remediation: replaced scaffold prose with definitions, theorem/proof content, worked computations, algorithms or examples, and exercise prompts with solutions.
+- Clean-room spine: `number-theory-repo-derived` records chapter order and assessment policy.
+- Elementary source anchor: `nticoneside.pdf` for primes, composites, Euclid infinitude, FTA, prime-exponent gcd/lcm, and trial division.
+- Interactive companion anchor: `math-gordon-edu-staging-web-mirror` for elementary factorization exercises.
+- Claims mapped: prime divisor existence, Euclid's proof, FTA dependency on Euclid's lemma, exponent-vector arithmetic, `pi(x)` orientation.
 - Rights status: repository-owned synthesis; no restricted prose copied.

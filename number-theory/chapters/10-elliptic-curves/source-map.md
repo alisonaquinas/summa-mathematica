@@ -1,7 +1,7 @@
 # Source Map
 
-- Clean-room source: `number-theory-repo-derived` §1 for repository-owned scope and assessment policy.
-- Source-aligned topic layer: Milne (S1), Wuthrich (S2), Washington (S3), Husemoller (S4), and Silverman (S6).
-- Local documentation used: `docs/number-theory-source-notes.md`, `docs/number-theory-glossary.md`, and `docs/number-theory-cross-index.md`.
-- Chapter remediation: replaced scaffold prose with definitions, theorem/proof content, worked computations, algorithms or examples, and exercise prompts with solutions.
+- Clean-room spine: `number-theory-repo-derived` records chapter order and assessment policy.
+- Foundations anchors: `ectext6.pdf` and `husemoller.pdf` for cubics, projective point at infinity, group law, rational points, and modularity route.
+- Arithmetic/algorithm anchors: `elliptic-curves-number-theory-and-cryptography-2n.pdf` and `silverman-arithmetic-of-ec.pdf` for finite fields, point counting, torsion/rank context, local/global arithmetic, scalar multiplication, and ECC-adjacent algorithms.
+- Claims mapped: nonsingular short Weierstrass model, discriminant boundary, addition/doubling formulas, point at infinity, Hasse bound, scalar multiplication, arithmetic context split.
 - Rights status: repository-owned synthesis; no restricted prose copied.

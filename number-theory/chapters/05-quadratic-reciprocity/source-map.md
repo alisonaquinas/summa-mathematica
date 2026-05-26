@@ -1,7 +1,7 @@
 # Source Map
 
-- Clean-room source: `number-theory-repo-derived` §1 for repository-owned scope and assessment policy.
-- Source-aligned topic layer: Crisman NTIC (S5), Gordon web companion (S7), and quadratic-residue glossary notes.
-- Local documentation used: `docs/number-theory-source-notes.md`, `docs/number-theory-glossary.md`, and `docs/number-theory-cross-index.md`.
-- Chapter remediation: replaced scaffold prose with definitions, theorem/proof content, worked computations, algorithms or examples, and exercise prompts with solutions.
+- Clean-room spine: `number-theory-repo-derived` records chapter order and assessment policy.
+- Elementary source anchor: `nticoneside.pdf` for Legendre symbols, Euler criterion, supplement laws, quadratic reciprocity, and Jacobi-symbol caution.
+- Interactive companion anchor: `math-gordon-edu-staging-web-mirror` for residue-table computations.
+- Claims mapped: Legendre computation, reciprocity sign, supplements for `-1` and `2`, Jacobi symbol not implying square root for composite modulus.
 - Rights status: repository-owned synthesis; no restricted prose copied.

@@ -1,21 +1,34 @@
 {
   "chapter": "11-modular-arithmetic-algorithms",
   "definitions": [
-    {
-      "id": "def:number-theory-modular-arithmetic-algorithms",
-      "deps": []
-    }
+    {"id": "def:number-theory-modular-arithmetic-algorithms", "deps": []},
+    {"id": "def:number-theory-binary-exponentiation", "deps": ["def:number-theory-modular-arithmetic-algorithms"]},
+    {"id": "def:number-theory-probable-prime-test", "deps": ["def:number-theory-binary-exponentiation"]},
+    {"id": "def:number-theory-algorithmic-hardness", "deps": ["def:number-theory-probable-prime-test"]}
   ],
   "theorems": [
-    {
-      "id": "thm:number-theory-modular-arithmetic-algorithms-test",
-      "deps": [
-        "def:number-theory-modular-arithmetic-algorithms"
-      ]
-    }
+    {"id": "thm:number-theory-modular-arithmetic-algorithms-test", "deps": ["def:number-theory-binary-exponentiation"]},
+    {"id": "thm:number-theory-extended-euclid", "deps": ["def:number-theory-modular-arithmetic-algorithms"]},
+    {"id": "thm:number-theory-crt-algorithm", "deps": ["def:number-theory-modular-arithmetic-algorithms"]}
+  ],
+  "dependencies": [
+    "01-divisibility#thm:number-theory-bezout",
+    "02-congruences#thm:number-theory-congruences-test",
+    "03-primes#thm:number-theory-fundamental-theorem-arithmetic"
+  ],
+  "continuations": [
+    "Miller-Rabin",
+    "integer factorization",
+    "discrete logarithms",
+    "elliptic-curve scalar multiplication"
   ],
   "exports": [
     "def:number-theory-modular-arithmetic-algorithms",
-    "thm:number-theory-modular-arithmetic-algorithms-test"
+    "def:number-theory-binary-exponentiation",
+    "def:number-theory-probable-prime-test",
+    "def:number-theory-algorithmic-hardness",
+    "thm:number-theory-modular-arithmetic-algorithms-test",
+    "thm:number-theory-extended-euclid",
+    "thm:number-theory-crt-algorithm"
   ]
 }

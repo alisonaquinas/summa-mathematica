@@ -2,26 +2,49 @@
   {
     "id": "ex:14-number-theory-synthesis-routine",
     "problem": "Route `x^2 == 14 (mod 29)`.",
-    "setup": "Object: residue modulo an odd prime; invariant: Legendre symbol.",
+    "setup": "Object is a residue modulo an odd prime; invariant is the Legendre symbol.",
     "steps": [
-      "Use quadratic reciprocity.",
-      "`(14|29)=-1`.",
-      "A negative symbol obstructs square roots."
+      "`(14|29)=(2|29)(7|29)`.",
+      "`(2|29)=-1` and `(7|29)=(29|7)=1`.",
+      "The product is `-1`."
     ],
     "answer": "No solution modulo `29`.",
-    "check": "The route matches the object."
+    "check": "A negative Legendre symbol obstructs square roots modulo an odd prime."
   },
   {
-    "id": "ex:14-number-theory-synthesis-diagnostic",
-    "problem": "Route ECC public-key validation.",
-    "setup": "Object: finite-field curve point in a protocol.",
+    "id": "ex:14-number-theory-synthesis-boundary",
+    "problem": "Why not use real approximation first for `x^2-2=0 mod 7^n`?",
+    "setup": "The object is a p-adic lifting problem.",
     "steps": [
-      "Check encoding and curve equation.",
-      "Reject forbidden infinity point.",
-      "Check subgroup or cofactor condition.",
-      "Then use scalar multiplication."
+      "`3^2 == 2 (mod 7)`.",
+      "`2*3=6` is a unit modulo `7`.",
+      "Hensel applies; real closeness is irrelevant."
     ],
-    "answer": "Use elliptic-curve arithmetic plus crypto boundary checks.",
+    "answer": "Use p-adic valuation and Hensel.",
+    "check": "Verify modulo powers of `7`."
+  },
+  {
+    "id": "ex:14-number-theory-synthesis-continuation",
+    "problem": "Route ECDH public-key validation and scalar multiplication.",
+    "setup": "Object is an encoded finite-field curve point inside a protocol.",
+    "steps": [
+      "Check encoding, field ranges, curve equation, and forbidden identity encodings.",
+      "Check subgroup or cofactor requirements.",
+      "Then use scalar multiplication and route authentication/security to cryptography."
+    ],
+    "answer": "This crosses elliptic-curve arithmetic, modular algorithms, and crypto boundary checks.",
     "check": "DLP hardness alone does not validate input."
+  },
+  {
+    "id": "ex:14-number-theory-synthesis-cross-lane",
+    "problem": "Explain why algebraic, p-adic, and analytic examples do not share one proof template.",
+    "setup": "Compare object and invariant.",
+    "steps": [
+      "`Z[sqrt(-5)]` uses norm, ideals, and factorization.",
+      "`Z_7` uses valuation and compatible residues.",
+      "`zeta(s)` uses convergence domain and asymptotic meaning."
+    ],
+    "answer": "The shared discipline is route selection, not one theorem.",
+    "check": "Each answer verifies in its original setting."
   }
 ]

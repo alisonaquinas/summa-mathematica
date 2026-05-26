@@ -4,18 +4,38 @@
     {
       "id": "def:probability-statistics-statistical-reporting",
       "deps": []
+    },
+    {
+      "id": "def:probability-statistics-descriptive-visualization",
+      "deps": [
+        "def:probability-statistics-statistical-reporting"
+      ]
+    },
+    {
+      "id": "def:probability-statistics-model-checking-report",
+      "deps": [
+        "def:probability-statistics-statistical-reporting"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:probability-statistics-statistical-reporting-test",
       "deps": [
-        "def:probability-statistics-statistical-reporting"
+        "def:probability-statistics-statistical-reporting",
+        "def:probability-statistics-descriptive-visualization",
+        "def:probability-statistics-model-checking-report"
       ]
     }
   ],
+  "dependencies": [
+    "12-regression",
+    "14-simulation"
+  ],
   "exports": [
     "def:probability-statistics-statistical-reporting",
+    "def:probability-statistics-descriptive-visualization",
+    "def:probability-statistics-model-checking-report",
     "thm:probability-statistics-statistical-reporting-test"
   ]
 }

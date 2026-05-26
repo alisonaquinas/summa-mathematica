@@ -1,27 +1,42 @@
 [
   {
-    "id": "ex:15-statistical-reporting-routine",
-    "problem": "Rewrite: p=0.01, so the program works. The randomized study of 120 students found a mean gain difference of 3.4 points with 95% CI (0.8,6.0).",
-    "setup": "Include design, effect size, interval, and causal scope.",
+    "id": "ex:15-statistical-reporting-descriptive",
+    "problem": "A study records wait times in minutes for 12 customers: 4, 5, 6, 6, 7, 8, 8, 9, 12, 15, 22, 31. Draft the descriptive part.",
+    "setup": "Use center, spread, and shape.",
     "steps": [
-      "Name the randomized comparison.",
-      "Report the estimated effect in points.",
-      "Report the confidence interval.",
-      "State scope rather than proof."
+      "n=12 and no missing values are reported.",
+      "Mean=11.1 minutes; median=8 minutes.",
+      "The high values 22 and 31 make the mean exceed the median.",
+      "A histogram or box plot should show right skew."
     ],
-    "answer": "In this randomized study of 120 students, the program increased mean score by an estimated 3.4 points versus control (95% CI 0.8 to 6.0; p=0.01), within the study setting.",
-    "check": "The rewrite reports magnitude and uncertainty, not only significance."
+    "answer": "Wait times were right-skewed (n=12, median 8 minutes, mean 11.1 minutes), with two long waits above 20 minutes.",
+    "check": "The median is more representative than the mean for a skewed service-time summary."
   },
   {
-    "id": "ex:15-statistical-reporting-diagnostic",
-    "problem": "A survey report omits response rate and sampling frame. Why does that matter?",
-    "setup": "Generalization depends on who could be sampled and who responded.",
+    "id": "ex:15-statistical-reporting-report",
+    "problem": "A randomized pilot compares reminder messages. Control has n=80, mean completion 62%, and treatment has n=82, mean completion 70%. A 95% CI for treatment minus control is 0.01 to 0.15.",
+    "setup": "Report design, effect, uncertainty, and limits.",
     "steps": [
-      "Missing frame prevents checking coverage.",
-      "Missing response rate prevents judging nonresponse bias.",
-      "Sample size alone cannot repair these omissions."
+      "Name the randomized design.",
+      "State descriptive group summaries.",
+      "Report effect size: 8 percentage points.",
+      "Report uncertainty: 1 to 15 percentage points.",
+      "State limits: pilot sample and short follow-up."
     ],
-    "answer": "The report should disclose frame, recruitment, response rate, weighting, and likely nonresponse direction before population claims.",
-    "check": "This is a reporting failure even if computations are correct."
+    "answer": "The treatment group improved by 8 percentage points, with 95% CI 1 to 15 percentage points, in a randomized pilot with limited follow-up.",
+    "check": "The report includes effect size and uncertainty, not only whether p<0.05."
+  },
+  {
+    "id": "ex:15-statistical-reporting-model-check",
+    "problem": "A regression slope is significant, but residuals grow wider as fitted values increase. How should the report mention this?",
+    "setup": "Separate coefficient evidence from model concern.",
+    "steps": [
+      "State the detected residual pattern.",
+      "Explain that constant-spread assumptions are questionable.",
+      "Avoid overstating precision.",
+      "Suggest robust SEs, transformation, or a different model as follow-up."
+    ],
+    "answer": "The fitted slope was positive, but increasing residual spread weakens standard-error-based precision claims.",
+    "check": "Diagnostics change the strength of the claim even when the coefficient is significant."
   }
 ]

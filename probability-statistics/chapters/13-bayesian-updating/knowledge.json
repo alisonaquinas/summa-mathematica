@@ -4,18 +4,30 @@
     {
       "id": "def:probability-statistics-bayesian-updating",
       "deps": []
+    },
+    {
+      "id": "def:probability-statistics-prior-sensitivity",
+      "deps": [
+        "def:probability-statistics-bayesian-updating"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:probability-statistics-bayesian-updating-test",
       "deps": [
-        "def:probability-statistics-bayesian-updating"
+        "def:probability-statistics-bayesian-updating",
+        "def:probability-statistics-prior-sensitivity"
       ]
     }
   ],
+  "dependencies": [
+    "02-conditional-probability",
+    "09-estimation"
+  ],
   "exports": [
     "def:probability-statistics-bayesian-updating",
+    "def:probability-statistics-prior-sensitivity",
     "thm:probability-statistics-bayesian-updating-test"
   ]
 }

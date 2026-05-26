@@ -2,6 +2,15 @@ sources:
 - key: probability-statistics-repo-derived
   role: conceptual-spine
   rights_class: repo-derived
+- key: evans-rosenthal-probability-statistics
+  role: boundary-check
+  rights_class: restricted-reference
+- key: openstax-introductory-statistics-2e
+  role: applied-statistics-companion
+  rights_class: open-license
+- key: probabilitycourse-web
+  role: modular-web-reference
+  rights_class: official-web-reference
 topics:
 - id: topic-sample-spaces
   source: probability-statistics-repo-derived
@@ -149,3 +158,79 @@ topics:
   summa_targets:
   - 16-probability-statistics-synthesis#def:probability-statistics-probability-statistics-synthesis
   - 16-probability-statistics-synthesis#thm:probability-statistics-probability-statistics-synthesis-test
+- id: topic-descriptive-statistics-visualization
+  source: openstax-introductory-statistics-2e
+  source_note: Applied-statistics alignment requires numerical summaries, plots, and visual checks before inference.
+  status: covered
+  required: true
+  source_use: applied-statistics-companion
+  summa_targets:
+  - 15-statistical-reporting#def:probability-statistics-statistical-reporting
+  - 16-probability-statistics-synthesis#thm:probability-statistics-probability-statistics-synthesis-test
+- id: topic-goodness-of-fit-model-checking
+  source: openstax-introductory-statistics-2e
+  source_note: Hypothesis testing and final reporting now include goodness-of-fit, residual, and assumption checks.
+  status: covered
+  required: true
+  source_use: applied-statistics-companion
+  summa_targets:
+  - 11-hypothesis-tests#thm:probability-statistics-hypothesis-tests-test
+  - 16-probability-statistics-synthesis#thm:probability-statistics-probability-statistics-synthesis-test
+- id: topic-two-sample-inference
+  source: openstax-introductory-statistics-2e
+  source_note: Two independent-sample intervals and tests are included as core inference coverage.
+  status: covered
+  required: true
+  source_use: applied-statistics-companion
+  summa_targets:
+  - 11-hypothesis-tests#thm:probability-statistics-hypothesis-tests-test
+- id: topic-chi-square-tests
+  source: openstax-introductory-statistics-2e
+  source_note: Chi-square goodness-of-fit and independence tests are mapped to the hypothesis-testing chapter and capstone.
+  status: covered
+  required: true
+  source_use: applied-statistics-companion
+  summa_targets:
+  - 11-hypothesis-tests#thm:probability-statistics-hypothesis-tests-test
+- id: topic-regression-inference
+  source: openstax-introductory-statistics-2e
+  source_note: Regression now includes slope standard error, t test, confidence interval, and residual diagnostics.
+  status: covered
+  required: true
+  source_use: applied-statistics-companion
+  summa_targets:
+  - 12-regression#thm:probability-statistics-regression-test
+- id: topic-anova-bridge
+  source: openstax-introductory-statistics-2e
+  source_note: ANOVA is treated as a bridge from grouped means to regression-style explained and residual variation.
+  status: covered
+  required: true
+  source_use: applied-statistics-companion
+  summa_targets:
+  - 12-regression#thm:probability-statistics-regression-test
+- id: topic-power-sample-size
+  source: openstax-introductory-statistics-2e
+  source_note: Power and sample-size examples now appear in hypothesis testing and the synthesis case.
+  status: covered
+  required: true
+  source_use: applied-statistics-companion
+  summa_targets:
+  - 11-hypothesis-tests#thm:probability-statistics-hypothesis-tests-test
+  - 16-probability-statistics-synthesis#thm:probability-statistics-probability-statistics-synthesis-test
+- id: topic-rigorous-probability-boundary
+  source: evans-rosenthal-probability-statistics
+  source_note: Restricted reference is used only to check the probability-to-inference boundary topics and not as drafting text.
+  status: covered
+  required: true
+  source_use: boundary-check
+  summa_targets:
+  - 07-limit-theorems#thm:probability-statistics-limit-theorems-test
+  - 13-bayesian-updating#thm:probability-statistics-bayesian-updating-test
+- id: topic-simulation-routing
+  source: probabilitycourse-web
+  source_note: Web companion supports modular routing for simulation, Monte Carlo error, and probability-model checks.
+  status: covered
+  required: true
+  source_use: modular-web-reference
+  summa_targets:
+  - 14-simulation#thm:probability-statistics-simulation-test

@@ -4,68 +4,68 @@
       "type": "routine",
       "anchor": "exr:15-statistical-reporting-routine",
       "difficulty": "routine",
-      "originality_signature": "15-statistical-reporting-routine-clean-room",
+      "originality_signature": "15-statistical-reporting-routine-clean-room-v2",
       "solution_anchor": "sol:15-statistical-reporting-routine",
-      "problem": "Turn phat=0.62, n=400, 95% CI (0.57,0.67) into one reporting sentence."
+      "problem": "For values 3, 4, 4, 5, 9, compute mean, median, and identify whether the largest value affects the mean or median more."
     },
     {
       "type": "conceptual",
       "anchor": "exr:15-statistical-reporting-conceptual",
       "difficulty": "medium",
-      "originality_signature": "15-statistical-reporting-conceptual-clean-room",
+      "originality_signature": "15-statistical-reporting-conceptual-clean-room-v2",
       "solution_anchor": "sol:15-statistical-reporting-conceptual",
-      "problem": "Why include sample size with an interval?"
-    },
-    {
-      "type": "derivation",
-      "anchor": "exr:15-statistical-reporting-derivation",
-      "difficulty": "medium",
-      "originality_signature": "15-statistical-reporting-derivation-clean-room",
-      "solution_anchor": "sol:15-statistical-reporting-derivation",
-      "problem": "Identify the effect size in a two-mean report with means 18 and 15."
+      "problem": "Name one plot for a single skewed quantitative variable and one plot for two quantitative variables."
     },
     {
       "type": "synthesis",
       "anchor": "exr:15-statistical-reporting-synthesis",
       "difficulty": "medium",
-      "originality_signature": "15-statistical-reporting-synthesis-clean-room",
+      "originality_signature": "15-statistical-reporting-synthesis-clean-room-v2",
       "solution_anchor": "sol:15-statistical-reporting-synthesis",
-      "problem": "List four items needed in a regression report."
+      "problem": "Write a two-sentence report for a difference in means of 4.2 units with 95% CI 1.1 to 7.3 from a randomized study."
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:15-statistical-reporting-missingness",
+      "difficulty": "medium",
+      "originality_signature": "15-statistical-reporting-missingness-clean-room",
+      "solution_anchor": "sol:15-statistical-reporting-missingness",
+      "problem": "A dataset has 250 rows, 12 missing outcomes, and 3 missing treatment labels. What missingness facts belong in the report?"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:15-statistical-reporting-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "15-statistical-reporting-error-diagnosis-clean-room",
+      "originality_signature": "15-statistical-reporting-error-diagnosis-clean-room-v2",
       "solution_anchor": "sol:15-statistical-reporting-error-diagnosis",
-      "problem": "A report says not significant, therefore no effect. Fix it."
+      "problem": "A report says only, 'The treatment worked because p=0.04.' Rewrite it to include missing essentials."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:15-statistical-reporting-routine",
       "exercise_anchor": "exr:15-statistical-reporting-routine",
-      "solution": "In a sample of 400, the estimated proportion was 0.62, with a 95% confidence interval from 0.57 to 0.67, subject to the study design."
+      "solution": "Mean=(3+4+4+5+9)/5=5. Median=4. The largest value pulls the mean upward more than the median."
     },
     {
       "anchor": "sol:15-statistical-reporting-conceptual",
       "exercise_anchor": "exr:15-statistical-reporting-conceptual",
-      "solution": "Sample size helps readers judge precision and design scale."
-    },
-    {
-      "anchor": "sol:15-statistical-reporting-derivation",
-      "exercise_anchor": "exr:15-statistical-reporting-derivation",
-      "solution": "The raw effect size is the difference 3 units, interpreted in response-scale units."
+      "solution": "A histogram or box plot works for one skewed quantitative variable. A scatterplot works for two quantitative variables."
     },
     {
       "anchor": "sol:15-statistical-reporting-synthesis",
       "exercise_anchor": "exr:15-statistical-reporting-synthesis",
-      "solution": "Data source/design, fitted coefficients with SE or intervals, residual/model checks, and limitations including causal/extrapolation cautions."
+      "solution": "Example: In the randomized study, the treatment group averaged 4.2 units higher than control (95% CI 1.1 to 7.3). The interval is above 0, supporting a positive treatment effect for the study population, subject to design and measurement limits."
+    },
+    {
+      "anchor": "sol:15-statistical-reporting-missingness",
+      "exercise_anchor": "exr:15-statistical-reporting-missingness",
+      "solution": "Report that 12/250 rows lacked outcomes and 3/250 lacked treatment labels. State how those rows were handled and whether missingness could bias the comparison."
     },
     {
       "anchor": "sol:15-statistical-reporting-error-diagnosis",
       "exercise_anchor": "exr:15-statistical-reporting-error-diagnosis",
-      "solution": "A nonsignificant result means insufficient evidence against the null at the chosen alpha; report the interval and plausible effect sizes."
+      "solution": "A better report states the design, effect size, uncertainty interval, p-value if useful, assumptions, and limits. The p-value is evidence under the model, not proof or a measure of practical importance."
     }
   ]
 }

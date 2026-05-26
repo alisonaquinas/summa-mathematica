@@ -3,12 +3,17 @@ title: Expectation And Variance
 status: tested
 sources:
   - probability-statistics-repo-derived section 4
+  - evans-rosenthal-probability-statistics moments and conditioning boundary
 kg_deps:
   def:probability-statistics-expectation-and-variance: []
+  def:probability-statistics-conditional-expectation:
+    - def:probability-statistics-expectation-and-variance
   thm:probability-statistics-expectation-and-variance-test:
     - def:probability-statistics-expectation-and-variance
+    - def:probability-statistics-conditional-expectation
 exports:
   - def:probability-statistics-expectation-and-variance
+  - def:probability-statistics-conditional-expectation
   - thm:probability-statistics-expectation-and-variance-test
 ---
 
@@ -35,6 +40,9 @@ the random mechanism, assumptions, computation, and interpretation are visible.
 > [!def] Probability Statistics Expectation And Variance {#def:probability-statistics-expectation-and-variance}
 > Expectation is the probability-weighted long-run average. In the discrete case E[X]=sum_x x p(x). Variance is Var(X)=E[(X-mu)^2]=E[X^2]-mu^2.
 
+> [!def] Conditional Expectation {#def:probability-statistics-conditional-expectation}
+> Conditional expectation averages a random variable after information is fixed; for an event B with P(B)>0, E[X|B] uses the conditional distribution given B.
+
 > [!thm] Probability Statistics Expectation And Variance Test {#thm:probability-statistics-expectation-and-variance-test}
 > A moment calculation is complete when it states the distribution, computes E[X] and E[X^2] or a transformation expectation, and interprets units and spread.
 > [!proof]
@@ -60,8 +68,10 @@ Indicators turn counting into expectation. If I_i marks whether event A_i occurs
 Useful formulas and checks:
 
 - $E[X]=sum_x x p(x)$
+- $E[X]=int x f(x) dx$ for a continuous density
 - $Var(X)=E[X^2]-E[X]^2$
 - $Cov(X,Y)=E[XY]-E[X]E[Y]$
+- $E[X]=E[E[X|Y]]$
 
 A compact teaching table:
 
@@ -97,14 +107,33 @@ A compact teaching table:
 > **Answer.** E[N]=6.
 >
 > **Check.** This agrees with the binomial mean np.
+> [!example] Conditional and continuous expectation {#ex:04-expectation-and-variance-conditional}
+> **Problem.** A part is from machine A with probability 0.7 and has mean lifetime 10, or from machine B with probability 0.3 and has mean lifetime 18. Find the unconditional mean lifetime.
+>
+> **Setup.** Use the law of total expectation.
+>
+> **Steps.**
+>
+> 1. Condition on machine type.
+> 2. E[L]=E[E[L|machine]].
+> 3. Compute 0.7*10+0.3*18=12.4.
+>
+> **Answer.** The mean lifetime is 12.4 units.
+>
+> **Check.** This is an average over sources, not a claim that any part lasts exactly 12.4.
+>
+> For continuous variables, replace sums by integrals. If X has density
+> f(x)=2x on 0<=x<=1, then E[X]=int_0^1 x*2x dx=2/3 and
+> E[X^2]=int_0^1 x^2*2x dx=1/2, so Var(X)=1/2-(2/3)^2=1/18.
 
 ## Working Method
 
 1. Write the distribution or density first.
 2. Compute E[X] from the definition before using shortcuts.
 3. Use E[X^2]-E[X]^2 for variance when convenient.
-4. Use covariance for sums of dependent variables.
-5. Interpret mean as center and variance as spread, not as guaranteed values.
+4. Use total expectation or total variance when groups or conditions matter.
+5. Use covariance for sums of dependent variables.
+6. Interpret mean as center and variance as spread, not as guaranteed values.
 
 ## Common Failure Mode
 

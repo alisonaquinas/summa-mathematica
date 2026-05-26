@@ -9,6 +9,11 @@
   "sources": [
     "probability-statistics-repo-derived"
   ],
+  "source_alignment": [
+    "evans-rosenthal-probability-statistics",
+    "openstax-introductory-statistics-2e",
+    "probabilitycourse-web"
+  ],
   "chapters": [
     {
       "id": "01-sample-spaces",

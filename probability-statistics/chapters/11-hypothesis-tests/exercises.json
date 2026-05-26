@@ -4,23 +4,23 @@
       "type": "routine",
       "anchor": "exr:11-hypothesis-tests-routine",
       "difficulty": "routine",
-      "originality_signature": "11-hypothesis-tests-routine-clean-room",
+      "originality_signature": "11-hypothesis-tests-routine-clean-room-v2",
       "solution_anchor": "sol:11-hypothesis-tests-routine",
-      "problem": "For z=1.5 in a right-tailed z test, approximate the p-value."
+      "problem": "For z=1.5 in a right-tailed z test, approximate the p-value and state the alpha=0.05 decision."
     },
     {
       "type": "conceptual",
       "anchor": "exr:11-hypothesis-tests-conceptual",
       "difficulty": "medium",
-      "originality_signature": "11-hypothesis-tests-conceptual-clean-room",
+      "originality_signature": "11-hypothesis-tests-conceptual-clean-room-v2",
       "solution_anchor": "sol:11-hypothesis-tests-conceptual",
-      "problem": "What is a Type I error in a trial for a new treatment effect?"
+      "problem": "In a trial for a new treatment effect, describe a Type I error, a Type II error, and why increasing sample size can affect power."
     },
     {
       "type": "derivation",
       "anchor": "exr:11-hypothesis-tests-derivation",
       "difficulty": "medium",
-      "originality_signature": "11-hypothesis-tests-derivation-clean-room",
+      "originality_signature": "11-hypothesis-tests-derivation-clean-room-v2",
       "solution_anchor": "sol:11-hypothesis-tests-derivation",
       "problem": "Explain why t replaces z when sigma is unknown in a one-mean test."
     },
@@ -28,44 +28,70 @@
       "type": "synthesis",
       "anchor": "exr:11-hypothesis-tests-synthesis",
       "difficulty": "medium",
-      "originality_signature": "11-hypothesis-tests-synthesis-clean-room",
+      "originality_signature": "11-hypothesis-tests-synthesis-clean-room-v2",
       "solution_anchor": "sol:11-hypothesis-tests-synthesis",
-      "problem": "With n=25, xbar=14, s=5, test H0: mu=12 vs Ha: mu!=12. Compute t."
+      "problem": "With n=25, xbar=14, s=5, test H0: mu=12 vs Ha: mu!=12. Compute t, identify df, and describe the decision rule."
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:11-hypothesis-tests-two-sample",
+      "difficulty": "medium",
+      "originality_signature": "11-hypothesis-tests-two-sample-clean-room",
+      "solution_anchor": "sol:11-hypothesis-tests-two-sample",
+      "problem": "Two independent groups have n1=50, xbar1=31, s1=8 and n2=45, xbar2=27, s2=7. Compute the Welch-style test statistic for H0: mu1=mu2."
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:11-hypothesis-tests-chi-square",
+      "difficulty": "medium",
+      "originality_signature": "11-hypothesis-tests-chi-square-clean-room",
+      "solution_anchor": "sol:11-hypothesis-tests-chi-square",
+      "problem": "A categorical model predicts proportions 0.50, 0.30, 0.20. In n=100 observations, counts are 46, 36, 18. Compute the chi-square statistic."
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:11-hypothesis-tests-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "11-hypothesis-tests-error-diagnosis-clean-room",
+      "originality_signature": "11-hypothesis-tests-error-diagnosis-clean-room-v2",
       "solution_anchor": "sol:11-hypothesis-tests-error-diagnosis",
-      "problem": "A report says p=0.03 means the null has a 3% chance of being true. Correct it."
+      "problem": "A report says p=0.03 means the null has a 3% chance of being true and that the effect is important. Correct both claims."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:11-hypothesis-tests-routine",
       "exercise_anchor": "exr:11-hypothesis-tests-routine",
-      "solution": "P(Z>=1.5) approx 0.067."
+      "solution": "P(Z>=1.5) is about 0.067. Since 0.067>0.05, do not reject H0 at alpha=0.05."
     },
     {
       "anchor": "sol:11-hypothesis-tests-conceptual",
       "exercise_anchor": "exr:11-hypothesis-tests-conceptual",
-      "solution": "Concluding the treatment has an effect when the null no-effect model is true."
+      "solution": "A Type I error is concluding that the treatment has an effect when the no-effect null is true. A Type II error is failing to detect a real treatment effect. Larger n usually lowers standard errors, so a fixed meaningful effect is easier to detect and power increases."
     },
     {
       "anchor": "sol:11-hypothesis-tests-derivation",
       "exercise_anchor": "exr:11-hypothesis-tests-derivation",
-      "solution": "Replacing sigma by s adds sampling uncertainty; under normal assumptions the statistic follows t with n-1 degrees of freedom."
+      "solution": "Replacing sigma by s adds extra sampling uncertainty. Under normal one-sample assumptions, standardizing by s gives a t statistic with n-1 degrees of freedom rather than a standard normal statistic."
     },
     {
       "anchor": "sol:11-hypothesis-tests-synthesis",
       "exercise_anchor": "exr:11-hypothesis-tests-synthesis",
-      "solution": "t=(14-12)/(5/sqrt(25))=2. Use df=24 and a two-sided p-value to decide."
+      "solution": "t=(14-12)/(5/sqrt(25))=2 with df=24. For a two-sided alpha=0.05 test, compare |t| to the t critical value near 2.064 or compute a two-sided p-value near 0.056. This is close but not below 0.05."
+    },
+    {
+      "anchor": "sol:11-hypothesis-tests-two-sample",
+      "exercise_anchor": "exr:11-hypothesis-tests-two-sample",
+      "solution": "Difference is 4. SE=sqrt(8^2/50+7^2/45)=sqrt(1.28+1.089)=1.54. The statistic is t=4/1.54=2.60, using a Welch t reference."
+    },
+    {
+      "anchor": "sol:11-hypothesis-tests-chi-square",
+      "exercise_anchor": "exr:11-hypothesis-tests-chi-square",
+      "solution": "Expected counts are 50, 30, 20. Contributions are (46-50)^2/50=0.32, (36-30)^2/30=1.20, and (18-20)^2/20=0.20. The statistic is 1.72 with df=2."
     },
     {
       "anchor": "sol:11-hypothesis-tests-error-diagnosis",
       "exercise_anchor": "exr:11-hypothesis-tests-error-diagnosis",
-      "solution": "It means that if the null model were true, results at least this extreme would occur with probability 0.03."
+      "solution": "The p-value means that, if the null model were true, results at least this extreme would occur with probability 0.03. It is not P(H0|data). Importance requires an effect size, uncertainty interval, cost context, and design limits."
     }
   ]
 }

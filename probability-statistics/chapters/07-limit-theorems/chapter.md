@@ -3,12 +3,18 @@ title: Limit Theorems
 status: tested
 sources:
   - probability-statistics-repo-derived section 7
+  - evans-rosenthal-probability-statistics limit-theorem boundary
+  - probabilitycourse-web simulation and CLT routing
 kg_deps:
   def:probability-statistics-limit-theorems: []
+  def:probability-statistics-convergence-mode:
+    - def:probability-statistics-limit-theorems
   thm:probability-statistics-limit-theorems-test:
     - def:probability-statistics-limit-theorems
+    - def:probability-statistics-convergence-mode
 exports:
   - def:probability-statistics-limit-theorems
+  - def:probability-statistics-convergence-mode
   - thm:probability-statistics-limit-theorems-test
 ---
 
@@ -35,6 +41,9 @@ the random mechanism, assumptions, computation, and interpretation are visible.
 > [!def] Probability Statistics Limit Theorems {#def:probability-statistics-limit-theorems}
 > Limit theorems describe statistics as sample size grows. The law of large numbers says averages stabilize near the mean; the central limit theorem says standardized sums or means are often approximately normal.
 
+> [!def] Convergence Mode {#def:probability-statistics-convergence-mode}
+> A convergence mode states what kind of limiting claim is made: in probability for stabilization, almost surely for pathwise stabilization, or in distribution for limiting laws.
+
 > [!thm] Probability Statistics Limit Theorems Test {#thm:probability-statistics-limit-theorems-test}
 > A limit-theorem argument is complete when it states independence and moment hypotheses, identifies the statistic, computes center and standard error, and checks whether the approximation is responsible.
 > [!proof]
@@ -50,10 +59,15 @@ The load-bearing ideas are:
 - sampling distributions
 - standard error
 - normal approximation
+- convergence in probability
+- convergence in distribution
+- Monte Carlo error
 
 For iid observations with mean mu, the sample mean stabilizes near mu under law-of-large-numbers conditions. This justifies long-run stability, not exact equality in a small sample.
 
-With finite variance sigma^2, (Xbar-mu)/(sigma/sqrt(n)) is approximately standard normal for large n. The denominator is the standard error of Xbar.
+With finite variance sigma^2, (Xbar-mu)/(sigma/sqrt(n)) is approximately standard normal for large n. This is convergence in distribution after standardization. The denominator is the standard error of Xbar.
+
+The law of large numbers is a stabilization statement. Weak LLN says Xbar gets close to mu in probability. Strong LLN says Xbar converges to mu almost surely under stronger conditions. A Monte Carlo estimate uses the same idea: averaging many simulated outputs reduces standard error at rate 1/sqrt(n).
 
 For binomial counts, mean np and variance np(1-p) support normal approximation when expected successes and failures are not tiny.
 
@@ -99,6 +113,20 @@ A compact teaching table:
 > **Answer.** The approximation is about 0.029.
 >
 > **Check.** Both np and n(1-p) equal 50, so the approximation is plausible.
+> [!example] Monte Carlo error bridge {#ex:07-limit-theorems-monte-carlo}
+> **Problem.** A simulation estimates a probability by the average of 10,000 Bernoulli indicators and gets phat=0.37. Approximate the Monte Carlo standard error.
+>
+> **Setup.** Treat the simulated indicators as iid Bernoulli outputs.
+>
+> **Steps.**
+>
+> 1. Estimate variance by phat(1-phat)=0.37*0.63.
+> 2. Divide by n=10,000 for the variance of the average.
+> 3. MCSE=sqrt(0.37*0.63/10000)=0.0048.
+>
+> **Answer.** The simulation noise is about 0.005.
+>
+> **Check.** More simulation replications reduce Monte Carlo error, not model bias.
 
 ## Working Method
 
@@ -106,7 +134,8 @@ A compact teaching table:
 2. Identify whether the statistic is a sum, mean, or count.
 3. Compute mean and standard error.
 4. Standardize to a z-score when using CLT.
-5. Check finite-sample skew and boundary limitations.
+5. Distinguish stabilization in probability from normal approximation in distribution.
+6. Check finite-sample skew, dependence, and boundary limitations.
 
 ## Common Failure Mode
 

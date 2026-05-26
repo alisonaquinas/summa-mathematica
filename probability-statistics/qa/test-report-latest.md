@@ -1,6 +1,6 @@
 # Book test report — `probability-statistics`
 
-**Generated:** 2026-05-24T21:37:30+00:00
+**Generated:** 2026-05-26T13:37:24+00:00
 
 ## Gate A (build/render)
 
@@ -99,12 +99,7 @@ All checks passed.
 |--------|----------------|----------------------|----------------------|
 | probability-statistics-repo-derived | yes | yes | n/a |
 
-## Warnings
-- WARNING: no source-notes file found for family 'summa-probability-statistics' (expected summa-probability-statistics-source-notes.md); skipping load-bearing check
-
 All checks passed.
-
-WARNING: no source-notes file found for family 'summa-probability-statistics' (expected summa-probability-statistics-source-notes.md); skipping load-bearing check
 ```
 
 ## Aquinas Style

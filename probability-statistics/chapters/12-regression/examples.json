@@ -1,20 +1,46 @@
 [
   {
     "id": "ex:12-regression-routine",
-    "problem": "For data (1,55),(2,60),(3,65),(4,75), fit the least-squares line.",
-    "setup": "xbar=2.5 and ybar=63.75.",
+    "problem": "For data (1,55),(2,60),(3,65),(4,75), fit the least-squares line and list residuals.",
+    "setup": "Use xbar=2.5, ybar=63.75, b1=Sxy/Sxx, and b0=ybar-b1*xbar.",
     "steps": [
-      "S_xx=5.",
-      "S_xy=32.5.",
+      "S_xx=5 and S_xy=32.5.",
       "b1=32.5/5=6.5.",
-      "b0=63.75-6.5*2.5=47.5."
+      "b0=63.75-6.5*2.5=47.5.",
+      "Fitted values are 54.0, 60.5, 67.0, 73.5.",
+      "Residuals are 1.0, -0.5, -2.0, 1.5."
     ],
     "answer": "The fitted line is yhat=47.5+6.5x.",
-    "check": "The slope means about 6.5 more quiz points per additional study hour in this dataset."
+    "check": "Residuals sum to 0 for a least-squares line with an intercept."
+  },
+  {
+    "id": "ex:12-regression-inference",
+    "problem": "For n=20, b1=2.4, S_xx=90, and residual standard error s_e=4.0, test H0: beta1=0.",
+    "setup": "Use SE(b1)=s_e/sqrt(S_xx).",
+    "steps": [
+      "SE(b1)=4/sqrt(90)=0.422.",
+      "t=2.4/0.422=5.69.",
+      "Use df=18.",
+      "The two-sided p-value is very small."
+    ],
+    "answer": "There is strong evidence that the linear slope differs from 0 under the regression model.",
+    "check": "The test supports association, not causation by itself."
+  },
+  {
+    "id": "ex:12-regression-anova",
+    "problem": "A one-predictor regression has SSR=180 and SSE=120 with n=18. Compute the regression F statistic.",
+    "setup": "Use df_model=1 and df_error=16.",
+    "steps": [
+      "MSR=180/1=180.",
+      "MSE=120/16=7.5.",
+      "F=180/7.5=24."
+    ],
+    "answer": "The model explains much more variation per degree of freedom than remains as residual variation.",
+    "check": "With one predictor, the slope t statistic satisfies t^2=F."
   },
   {
     "id": "ex:12-regression-diagnostic",
-    "problem": "Using the fitted line, predict at x=10 and explain the risk.",
+    "problem": "Using yhat=47.5+6.5x, predict at x=10 and explain the risk.",
     "setup": "Observed x values range only from 1 to 4.",
     "steps": [
       "The arithmetic prediction is 47.5+6.5*10=112.5.",

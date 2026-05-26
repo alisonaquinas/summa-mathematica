@@ -10,3 +10,35 @@ probability-statistics-repo-derived:
   license: repository-owned
   access_date: '2026-05-21'
   note: Repository-owned clean-room source notes.
+evans-rosenthal-probability-statistics:
+  title: 'Probability and Statistics: The Science of Uncertainty'
+  author: Michael J. Evans and Jeffrey S. Rosenthal
+  year: 2023
+  manifest: source-pdf-manifest
+  key: evans-rosenthal-probability-statistics
+  source_role: boundary-check
+  rights_class: restricted-reference
+  access_date: '2026-05-25'
+  note: Local calculus-based reference used only for topic-boundary checks and source-map alignment; no source prose is copied.
+openstax-introductory-statistics-2e:
+  title: Introductory Statistics 2e
+  author: Barbara Illowsky, Susan Dean, and OpenStax
+  year: 2023
+  url: https://openstax.org/details/books/introductory-statistics-2e
+  manifest: source-pdf-manifest
+  key: openstax-introductory-statistics-2e
+  source_role: applied-statistics-companion
+  rights_class: open-license
+  access_date: '2026-05-25'
+  note: Used for applied-statistics topic coverage, not for copied exposition.
+probabilitycourse-web:
+  title: ProbabilityCourse.com
+  author: Hossein Pishro-Nik
+  year: 2014
+  url: https://www.probabilitycourse.com/
+  manifest: web-source-manifest
+  key: probabilitycourse-web
+  source_role: modular-web-reference
+  rights_class: official-web-reference
+  access_date: '2026-05-25'
+  note: Used for modular probability, inference, and simulation routing.

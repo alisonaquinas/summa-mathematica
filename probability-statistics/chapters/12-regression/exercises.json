@@ -4,68 +4,81 @@
       "type": "routine",
       "anchor": "exr:12-regression-routine",
       "difficulty": "routine",
-      "originality_signature": "12-regression-routine-clean-room",
+      "originality_signature": "12-regression-routine-clean-room-v2",
       "solution_anchor": "sol:12-regression-routine",
-      "problem": "For yhat=3+2x, find predicted y at x=5 and residual if observed y=15."
+      "problem": "For data (0,2),(1,4),(2,5), compute xbar, ybar, S_xx, S_xy, slope, and intercept."
     },
     {
       "type": "conceptual",
       "anchor": "exr:12-regression-conceptual",
       "difficulty": "medium",
-      "originality_signature": "12-regression-conceptual-clean-room",
+      "originality_signature": "12-regression-conceptual-clean-room-v2",
       "solution_anchor": "sol:12-regression-conceptual",
-      "problem": "What does a positive slope mean?"
+      "problem": "Why does a residual plot with a curved pattern challenge a straight-line regression?"
     },
     {
       "type": "derivation",
       "anchor": "exr:12-regression-derivation",
       "difficulty": "medium",
-      "originality_signature": "12-regression-derivation-clean-room",
+      "originality_signature": "12-regression-derivation-clean-room-v2",
       "solution_anchor": "sol:12-regression-derivation",
-      "problem": "Given S_xy=24 and S_xx=6, compute b1."
+      "problem": "Explain why SE(b1)=s_e/sqrt(S_xx) decreases when the x values are more spread out, holding residual variation fixed."
     },
     {
       "type": "synthesis",
       "anchor": "exr:12-regression-synthesis",
       "difficulty": "medium",
-      "originality_signature": "12-regression-synthesis-clean-room",
+      "originality_signature": "12-regression-synthesis-clean-room-v2",
       "solution_anchor": "sol:12-regression-synthesis",
-      "problem": "Name two residual-plot patterns that challenge a linear model."
+      "problem": "A fitted slope is 1.8 with SE 0.6 and n=14. Test H0: beta1=0 and give a rough conclusion."
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:12-regression-anova",
+      "difficulty": "medium",
+      "originality_signature": "12-regression-anova-clean-room",
+      "solution_anchor": "sol:12-regression-anova",
+      "problem": "A regression has SSR=50, SSE=75, and n=17 with one predictor. Compute MSR, MSE, and F."
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:12-regression-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "12-regression-error-diagnosis-clean-room",
+      "originality_signature": "12-regression-error-diagnosis-clean-room-v2",
       "solution_anchor": "sol:12-regression-error-diagnosis",
-      "problem": "A study finds correlation between ice cream sales and drowning. Why is causal interpretation suspect?"
+      "problem": "A report says r=0.82 proves extra study time caused higher scores. Correct the claim."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:12-regression-routine",
       "exercise_anchor": "exr:12-regression-routine",
-      "solution": "Prediction is 13. Residual is 15-13=2."
+      "solution": "xbar=1 and ybar=11/3. S_xx=(1+0+1)=2. S_xy=(-1)(-5/3)+0(1/3)+1(4/3)=3. Slope=3/2=1.5. Intercept=11/3-1.5=13/6."
     },
     {
       "anchor": "sol:12-regression-conceptual",
       "exercise_anchor": "exr:12-regression-conceptual",
-      "solution": "The fitted mean response increases as x increases; units are response units per x unit."
+      "solution": "A curved residual pattern means errors are systematically positive in some x ranges and negative in others. That suggests the straight line misses the conditional-mean shape."
     },
     {
       "anchor": "sol:12-regression-derivation",
       "exercise_anchor": "exr:12-regression-derivation",
-      "solution": "b1=24/6=4."
+      "solution": "S_xx measures leverage spread around xbar. With the same residual noise, wider x spread makes the slope easier to estimate, so s_e/sqrt(S_xx) is smaller."
     },
     {
       "anchor": "sol:12-regression-synthesis",
       "exercise_anchor": "exr:12-regression-synthesis",
-      "solution": "Curvature and fan-shaped spread; outliers or clusters can also challenge the model."
+      "solution": "t=1.8/0.6=3 with df=12. A two-sided p-value is below 0.05, so there is evidence of a nonzero linear association if residual checks are acceptable."
+    },
+    {
+      "anchor": "sol:12-regression-anova",
+      "exercise_anchor": "exr:12-regression-anova",
+      "solution": "df_model=1 and df_error=15. MSR=50/1=50. MSE=75/15=5. F=50/5=10."
     },
     {
       "anchor": "sol:12-regression-error-diagnosis",
       "exercise_anchor": "exr:12-regression-error-diagnosis",
-      "solution": "A lurking variable such as temperature or season can affect both. Correlation alone does not establish causation."
+      "solution": "r=0.82 shows strong positive linear association in the observed data. It does not prove causation unless the design or assumptions rule out confounding and reverse causation."
     }
   ]
 }

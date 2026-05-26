@@ -4,18 +4,29 @@
     {
       "id": "def:probability-statistics-limit-theorems",
       "deps": []
+    },
+    {
+      "id": "def:probability-statistics-convergence-mode",
+      "deps": [
+        "def:probability-statistics-limit-theorems"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:probability-statistics-limit-theorems-test",
       "deps": [
-        "def:probability-statistics-limit-theorems"
+        "def:probability-statistics-limit-theorems",
+        "def:probability-statistics-convergence-mode"
       ]
     }
   ],
+  "dependencies": [
+    "04-expectation-and-variance"
+  ],
   "exports": [
     "def:probability-statistics-limit-theorems",
+    "def:probability-statistics-convergence-mode",
     "thm:probability-statistics-limit-theorems-test"
   ]
 }

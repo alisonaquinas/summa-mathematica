@@ -3,12 +3,18 @@ title: Estimation
 status: tested
 sources:
   - probability-statistics-repo-derived section 9
+  - evans-rosenthal-probability-statistics likelihood boundary
+  - openstax-introductory-statistics-2e standard-error alignment
 kg_deps:
   def:probability-statistics-estimation: []
+  def:probability-statistics-sufficient-statistic:
+    - def:probability-statistics-estimation
   thm:probability-statistics-estimation-test:
     - def:probability-statistics-estimation
+    - def:probability-statistics-sufficient-statistic
 exports:
   - def:probability-statistics-estimation
+  - def:probability-statistics-sufficient-statistic
   - thm:probability-statistics-estimation-test
 ---
 
@@ -35,6 +41,9 @@ the random mechanism, assumptions, computation, and interpretation are visible.
 > [!def] Probability Statistics Estimation {#def:probability-statistics-estimation}
 > Estimation uses a statistic computed from data to learn an unknown parameter. Quality is judged by bias, variance, mean squared error, likelihood behavior, and standard error.
 
+> [!def] Sufficient Statistic {#def:probability-statistics-sufficient-statistic}
+> A sufficient statistic captures all sample information about a parameter within a chosen model.
+
 > [!thm] Probability Statistics Estimation Test {#thm:probability-statistics-estimation-test}
 > An estimation solution is complete when it states the parameter, defines the estimator, computes or approximates sampling behavior, and interprets uncertainty rather than only reporting a point estimate.
 > [!proof]
@@ -58,7 +67,7 @@ A parameter is fixed inside the model; a statistic varies from sample to sample.
 
 Bias is E[thetahat]-theta. Mean squared error is Var(thetahat)+Bias(thetahat)^2, so an unbiased estimator can still be noisy.
 
-Likelihood treats observed data as fixed and the parameter as variable. Maximum likelihood chooses the value that makes the observed data most probable.
+Likelihood treats observed data as fixed and the parameter as variable. Maximum likelihood chooses the value that makes the observed data most probable. For Bernoulli data, the count of successes is sufficient because the likelihood depends on the sample only through x=sum observations. Method of moments instead equates sample moments to model moments; for a normal model it gives mean xbar and variance average squared deviation from xbar.
 
 Useful formulas and checks:
 
@@ -104,14 +113,28 @@ A compact teaching table:
 > **Answer.** The sample mean has lower variance by a factor of n.
 >
 > **Check.** Unbiasedness alone does not identify the better estimator.
+> [!example] Bias and MSE comparison {#ex:09-estimation-mse}
+> **Problem.** Estimator A has bias 0 and variance 9. Estimator B has bias 1 and variance 4. Compare MSE.
+>
+> **Setup.** Use MSE=variance+bias^2.
+>
+> **Steps.**
+>
+> 1. MSE(A)=9+0^2=9.
+> 2. MSE(B)=4+1^2=5.
+> 3. Smaller MSE means smaller expected squared error under the model.
+>
+> **Answer.** B has lower MSE despite being biased.
+>
+> **Check.** Bias alone is not the full quality criterion.
 
 ## Working Method
 
 1. Name the parameter and estimator.
 2. Separate estimator as random variable from observed estimate as number.
 3. Compute bias, variance, or MSE when possible.
-4. Set up likelihood from the sampling model.
-5. Attach a standard error or uncertainty measure.
+4. Set up likelihood from the sampling model and identify valid data reductions.
+5. Attach a standard error, MSE, or uncertainty measure.
 
 ## Common Failure Mode
 

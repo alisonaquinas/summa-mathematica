@@ -3,12 +3,18 @@ title: Simulation
 status: tested
 sources:
   - probability-statistics-repo-derived section 14
+  - probabilitycourse-web simulation routing
+  - evans-rosenthal-probability-statistics Monte Carlo boundary
 kg_deps:
   def:probability-statistics-simulation: []
+  def:probability-statistics-bootstrap-distribution:
+    - def:probability-statistics-simulation
   thm:probability-statistics-simulation-test:
     - def:probability-statistics-simulation
+    - def:probability-statistics-bootstrap-distribution
 exports:
   - def:probability-statistics-simulation
+  - def:probability-statistics-bootstrap-distribution
   - thm:probability-statistics-simulation-test
 ---
 
@@ -35,6 +41,9 @@ the random mechanism, assumptions, computation, and interpretation are visible.
 > [!def] Probability Statistics Simulation {#def:probability-statistics-simulation}
 > Simulation approximates probabilities, expectations, sampling distributions, or posterior summaries by repeated random generation from a specified model or resampling scheme.
 
+> [!def] Bootstrap Distribution {#def:probability-statistics-bootstrap-distribution}
+> A bootstrap distribution is the distribution of a statistic recomputed across many resamples drawn with replacement from the observed sample.
+
 > [!thm] Probability Statistics Simulation Test {#thm:probability-statistics-simulation-test}
 > A simulation solution is complete when it states the generator, seed policy, statistic, number of replications, uncertainty estimate, and a check against theory or diagnostics when available.
 > [!proof]
@@ -58,6 +67,16 @@ Monte Carlo estimates an expectation by an average of simulated values. If Y_1,.
 Simulation randomness is not a substitute for model specification. Say what is generated: Bernoulli trials, normal errors, bootstrap samples, posterior draws, or stochastic-process paths.
 
 The bootstrap approximates a sampling distribution by resampling with replacement from observed data and recomputing the statistic. It inherits design defects of the original sample.
+
+Basic pseudocode:
+
+```text
+set seed
+for j in 1..m:
+  generate data from model or resample observed data
+  compute statistic T_j
+report mean(T_j), spread(T_j), and MCSE or bootstrap interval
+```
 
 Useful formulas and checks:
 
@@ -103,6 +122,21 @@ A compact teaching table:
 > **Answer.** The result is a bootstrap-estimated SE for the sample median.
 >
 > **Check.** Bootstrap addresses sampling variability, not bad sampling design.
+> [!example] Bootstrap output table {#ex:14-simulation-bootstrap-table}
+> **Problem.** Four bootstrap medians from a toy run are 5, 8, 8, 10. Compute their mean and sample standard deviation as a rough bootstrap SE.
+>
+> **Setup.** Treat the bootstrap medians as a small output table.
+>
+> **Steps.**
+>
+> 1. Mean=(5+8+8+10)/4=7.75.
+> 2. Deviations are -2.75, 0.25, 0.25, 2.25.
+> 3. Sum squared deviations is 12.75.
+> 4. Sample variance is 12.75/3=4.25, so sd=sqrt(4.25)=2.06.
+>
+> **Answer.** The rough bootstrap SE is 2.06.
+>
+> **Check.** Four resamples are too few for a real analysis; this table only teaches the calculation.
 
 ## Working Method
 
@@ -110,7 +144,8 @@ A compact teaching table:
 2. Specify random generator or resampling rule.
 3. Choose replications and seed policy.
 4. Compute estimate and MCSE or bootstrap spread.
-5. Compare with analytic checks or sensitivity runs.
+5. Store enough output to inspect convergence and unusual simulated values.
+6. Compare with analytic checks or sensitivity runs.
 
 ## Common Failure Mode
 

@@ -1,27 +1,41 @@
 [
   {
     "id": "ex:16-probability-statistics-synthesis-routine",
-    "problem": "A random sample of 600 voters has 342 supporting a bond. Build a frequentist estimate, 95% CI, and one-sentence report.",
-    "setup": "Use a Bernoulli model for support with phat=342/600=0.57 and z*=1.96.",
+    "problem": "Using the capstone table, estimate the reminder-control success-rate difference and give a 95% interval.",
+    "setup": "Use independent two-proportion large-sample SE.",
     "steps": [
-      "SE=sqrt(0.57*0.43/600)=0.0202.",
-      "Margin=1.96*0.0202=0.0396.",
-      "CI=(0.530,0.610).",
-      "Report design, estimate, and uncertainty."
+      "phatR=80/118=0.678 and phatC=66/120=0.550.",
+      "Difference=0.128.",
+      "SE=sqrt(0.678*0.322/118+0.550*0.450/120)=0.0625.",
+      "CI=0.128 +/- 1.96*0.0625=(0.006,0.251)."
     ],
-    "answer": "Estimated support is 57.0%, with approximate 95% CI 53.0% to 61.0%. If the sample was random, support appears above 50%.",
-    "check": "The conclusion depends on sampling design, not only on n=600."
+    "answer": "Estimated increase is 12.8 percentage points, with 95% CI about 0.6 to 25.1 points.",
+    "check": "The interval is positive but wide; the practical size is uncertain."
   },
   {
-    "id": "ex:16-probability-statistics-synthesis-diagnostic",
-    "problem": "Analyze the same data with a Beta(2,2) prior and compute posterior mean.",
-    "setup": "For x=342 and n=600, posterior is Beta(344,260).",
+    "id": "ex:16-probability-statistics-synthesis-model-check",
+    "problem": "State two model checks and one simulation check for the capstone.",
+    "setup": "Connect each check to an assumption.",
     "steps": [
-      "Update alpha: 2+342=344.",
-      "Update beta: 2+258=260.",
-      "Posterior mean=344/(344+260)."
+      "Check hall-level success rates for clustering or randomization imbalance.",
+      "Use box plots for meal counts to inspect skew, outliers, and unequal spread.",
+      "Simulate Bernoulli assignments under pooled p=146/238 to approximate the null distribution."
     ],
-    "answer": "The posterior mean is 344/604 approx 0.570, nearly the same as phat.",
-    "check": "Bayesian and frequentist summaries agree because the prior is weak and data are abundant."
+    "answer": "These checks audit independence, two-sample mean assumptions, and the normal approximation behind the proportion test.",
+    "check": "A significant p-value does not remove the need to inspect assumptions."
+  },
+  {
+    "id": "ex:16-probability-statistics-synthesis-report",
+    "problem": "Write the final capstone conclusion.",
+    "setup": "Include design, descriptive result, inference, checks, and limits.",
+    "steps": [
+      "Name the randomized pilot design.",
+      "Report success rates and meal-count means.",
+      "Report interval and p-value scale.",
+      "State missingness and model-check needs.",
+      "Limit the claim to the pilot population."
+    ],
+    "answer": "Reminder students had higher use in the randomized pilot, but the interval is wide and diagnostics plus missingness review are needed before scaling.",
+    "check": "The conclusion reports evidence and limits together."
   }
 ]

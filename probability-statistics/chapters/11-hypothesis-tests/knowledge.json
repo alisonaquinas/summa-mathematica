@@ -4,18 +4,37 @@
     {
       "id": "def:probability-statistics-hypothesis-tests",
       "deps": []
+    },
+    {
+      "id": "def:probability-statistics-power",
+      "deps": [
+        "def:probability-statistics-hypothesis-tests"
+      ]
+    },
+    {
+      "id": "def:probability-statistics-chi-square-tests",
+      "deps": [
+        "def:probability-statistics-hypothesis-tests"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:probability-statistics-hypothesis-tests-test",
       "deps": [
-        "def:probability-statistics-hypothesis-tests"
+        "def:probability-statistics-hypothesis-tests",
+        "def:probability-statistics-power",
+        "def:probability-statistics-chi-square-tests"
       ]
     }
   ],
+  "dependencies": [
+    "10-confidence-intervals"
+  ],
   "exports": [
     "def:probability-statistics-hypothesis-tests",
+    "def:probability-statistics-power",
+    "def:probability-statistics-chi-square-tests",
     "thm:probability-statistics-hypothesis-tests-test"
   ]
 }

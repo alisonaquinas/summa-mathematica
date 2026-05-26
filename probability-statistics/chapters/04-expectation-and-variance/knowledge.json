@@ -4,18 +4,29 @@
     {
       "id": "def:probability-statistics-expectation-and-variance",
       "deps": []
+    },
+    {
+      "id": "def:probability-statistics-conditional-expectation",
+      "deps": [
+        "def:probability-statistics-expectation-and-variance"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:probability-statistics-expectation-and-variance-test",
       "deps": [
-        "def:probability-statistics-expectation-and-variance"
+        "def:probability-statistics-expectation-and-variance",
+        "def:probability-statistics-conditional-expectation"
       ]
     }
   ],
+  "dependencies": [
+    "03-random-variables"
+  ],
   "exports": [
     "def:probability-statistics-expectation-and-variance",
+    "def:probability-statistics-conditional-expectation",
     "thm:probability-statistics-expectation-and-variance-test"
   ]
 }

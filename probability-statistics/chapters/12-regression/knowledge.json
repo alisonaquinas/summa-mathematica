@@ -4,18 +4,37 @@
     {
       "id": "def:probability-statistics-regression",
       "deps": []
+    },
+    {
+      "id": "def:probability-statistics-regression-inference",
+      "deps": [
+        "def:probability-statistics-regression"
+      ]
+    },
+    {
+      "id": "def:probability-statistics-anova-bridge",
+      "deps": [
+        "def:probability-statistics-regression"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:probability-statistics-regression-test",
       "deps": [
-        "def:probability-statistics-regression"
+        "def:probability-statistics-regression",
+        "def:probability-statistics-regression-inference",
+        "def:probability-statistics-anova-bridge"
       ]
     }
   ],
+  "dependencies": [
+    "11-hypothesis-tests"
+  ],
   "exports": [
     "def:probability-statistics-regression",
+    "def:probability-statistics-regression-inference",
+    "def:probability-statistics-anova-bridge",
     "thm:probability-statistics-regression-test"
   ]
 }

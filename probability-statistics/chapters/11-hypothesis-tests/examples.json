@@ -7,21 +7,47 @@
       "SE=12/sqrt(64)=1.5.",
       "z=(103-100)/1.5=2.",
       "One-sided p-value=P(Z>=2) approx 0.0228.",
-      "Compare p with alpha=0.05."
+      "Since 0.0228<0.05, reject H0."
     ],
-    "answer": "Reject H0 at 0.05; the data give statistically significant evidence for an increase.",
+    "answer": "The data give statistically significant evidence that the mean is above 100.",
     "check": "The conclusion is about evidence against mu=100, not proof that assumptions are true."
   },
   {
-    "id": "ex:11-hypothesis-tests-diagnostic",
-    "problem": "A test gives p=0.18 at alpha=0.05. What can and cannot be concluded?",
-    "setup": "Compare p with alpha and avoid probability-of-null language.",
+    "id": "ex:11-hypothesis-tests-two-sample",
+    "problem": "Group A has n=40, xbar=18.2, s=5.0. Group B has n=36, xbar=15.7, s=4.6. Test whether the group means differ.",
+    "setup": "Use a Welch-style two-sample t statistic for H0: muA-muB=0.",
     "steps": [
-      "Since 0.18>0.05, do not reject H0.",
-      "Do not say H0 is proven true.",
-      "Mention that the study may lack power for small effects."
+      "Difference = 18.2-15.7=2.5.",
+      "SE=sqrt(5.0^2/40+4.6^2/36)=1.10.",
+      "t=2.5/1.10=2.27.",
+      "A two-sided t reference gives p about 0.03 for moderate degrees of freedom."
     ],
-    "answer": "The data do not provide statistically significant evidence against H0 at alpha=0.05.",
-    "check": "Failing to reject is not accepting the null as fact."
+    "answer": "The data give evidence of a mean difference, with estimated effect 2.5 units.",
+    "check": "Independence within and between groups is a design assumption, not a calculation result."
+  },
+  {
+    "id": "ex:11-hypothesis-tests-chi-square",
+    "problem": "A six-sided die is rolled 120 times. Counts are 14, 18, 19, 23, 21, 25. Test a fair-die model.",
+    "setup": "Under fairness, each expected count is 20.",
+    "steps": [
+      "Compute standardized count contributions: 1.8, 0.2, 0.05, 0.45, 0.05, 1.25.",
+      "Sum to get chi-square statistic 3.80.",
+      "Degrees of freedom are 6-1=5.",
+      "The statistic is not unusual under chi-square(5)."
+    ],
+    "answer": "Do not reject fairness at usual levels.",
+    "check": "Compatibility with a fair model is not proof of fairness."
+  },
+  {
+    "id": "ex:11-hypothesis-tests-power",
+    "problem": "Plan a two-sided z test at alpha=0.05 with sigma=10. Detect delta=4 with about 80% power.",
+    "setup": "Use z_(0.975)=1.96 and z_(0.80)=0.84.",
+    "steps": [
+      "Add critical and power quantiles: 2.80.",
+      "Multiply by sigma/delta: 2.80*10/4=7.",
+      "Square to get n=49."
+    ],
+    "answer": "About 49 observations are needed under the planning model.",
+    "check": "Sample size is model-based and changes with the target effect and desired power."
   }
 ]

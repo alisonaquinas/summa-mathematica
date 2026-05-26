@@ -4,18 +4,29 @@
     {
       "id": "def:probability-statistics-simulation",
       "deps": []
+    },
+    {
+      "id": "def:probability-statistics-bootstrap-distribution",
+      "deps": [
+        "def:probability-statistics-simulation"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:probability-statistics-simulation-test",
       "deps": [
-        "def:probability-statistics-simulation"
+        "def:probability-statistics-simulation",
+        "def:probability-statistics-bootstrap-distribution"
       ]
     }
   ],
+  "dependencies": [
+    "07-limit-theorems"
+  ],
   "exports": [
     "def:probability-statistics-simulation",
+    "def:probability-statistics-bootstrap-distribution",
     "thm:probability-statistics-simulation-test"
   ]
 }

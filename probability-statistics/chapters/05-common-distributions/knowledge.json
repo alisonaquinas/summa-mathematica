@@ -4,18 +4,29 @@
     {
       "id": "def:probability-statistics-common-distributions",
       "deps": []
+    },
+    {
+      "id": "def:probability-statistics-sampling-distributions",
+      "deps": [
+        "def:probability-statistics-common-distributions"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:probability-statistics-common-distributions-test",
       "deps": [
-        "def:probability-statistics-common-distributions"
+        "def:probability-statistics-common-distributions",
+        "def:probability-statistics-sampling-distributions"
       ]
     }
   ],
+  "dependencies": [
+    "04-expectation-and-variance"
+  ],
   "exports": [
     "def:probability-statistics-common-distributions",
+    "def:probability-statistics-sampling-distributions",
     "thm:probability-statistics-common-distributions-test"
   ]
 }

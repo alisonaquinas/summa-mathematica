@@ -4,18 +4,29 @@
     {
       "id": "def:probability-statistics-joint-distributions",
       "deps": []
+    },
+    {
+      "id": "def:probability-statistics-support-region",
+      "deps": [
+        "def:probability-statistics-joint-distributions"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:probability-statistics-joint-distributions-test",
       "deps": [
-        "def:probability-statistics-joint-distributions"
+        "def:probability-statistics-joint-distributions",
+        "def:probability-statistics-support-region"
       ]
     }
   ],
+  "dependencies": [
+    "04-expectation-and-variance"
+  ],
   "exports": [
     "def:probability-statistics-joint-distributions",
+    "def:probability-statistics-support-region",
     "thm:probability-statistics-joint-distributions-test"
   ]
 }

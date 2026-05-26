@@ -4,18 +4,29 @@
     {
       "id": "def:probability-statistics-estimation",
       "deps": []
+    },
+    {
+      "id": "def:probability-statistics-sufficient-statistic",
+      "deps": [
+        "def:probability-statistics-estimation"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:probability-statistics-estimation-test",
       "deps": [
-        "def:probability-statistics-estimation"
+        "def:probability-statistics-estimation",
+        "def:probability-statistics-sufficient-statistic"
       ]
     }
   ],
+  "dependencies": [
+    "04-expectation-and-variance"
+  ],
   "exports": [
     "def:probability-statistics-estimation",
+    "def:probability-statistics-sufficient-statistic",
     "thm:probability-statistics-estimation-test"
   ]
 }

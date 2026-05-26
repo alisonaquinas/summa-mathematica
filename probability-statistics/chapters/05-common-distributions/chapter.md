@@ -3,12 +3,18 @@ title: Common Distributions
 status: tested
 sources:
   - probability-statistics-repo-derived section 5
+  - openstax-introductory-statistics-2e sampling distributions
+  - probabilitycourse-web distribution routing
 kg_deps:
   def:probability-statistics-common-distributions: []
+  def:probability-statistics-sampling-distributions:
+    - def:probability-statistics-common-distributions
   thm:probability-statistics-common-distributions-test:
     - def:probability-statistics-common-distributions
+    - def:probability-statistics-sampling-distributions
 exports:
   - def:probability-statistics-common-distributions
+  - def:probability-statistics-sampling-distributions
   - thm:probability-statistics-common-distributions-test
 ---
 
@@ -35,6 +41,9 @@ the random mechanism, assumptions, computation, and interpretation are visible.
 > [!def] Probability Statistics Common Distributions {#def:probability-statistics-common-distributions}
 > A named distribution is a probability model with specified support, parameters, mass or density formula, and assumptions about the data-generating process.
 
+> [!def] Sampling Distributions {#def:probability-statistics-sampling-distributions}
+> Sampling distributions describe statistics such as means, variances, and test statistics under repeated sampling.
+
 > [!thm] Probability Statistics Common Distributions Test {#thm:probability-statistics-common-distributions-test}
 > A distribution choice is complete when it states support, parameters, formula, mean/variance when useful, and the modeling reason the family applies.
 > [!proof]
@@ -58,7 +67,14 @@ Bernoulli(p) is one success/failure trial. Binomial(n,p) counts successes in n i
 
 Poisson(lambda) counts rare events in fixed exposure under a constant-rate model. Uniform, exponential, and normal distributions describe common continuous models.
 
-The t, chi-square, and F families are sampling distributions used when estimating variance, testing means, or comparing regression and ANOVA variation.
+The t, chi-square, and F families are sampling distributions used when estimating variance, testing means, or comparing regression and ANOVA variation. They are not interchangeable with the normal distribution:
+
+| Family | Shape/use | Main parameters |
+| --- | --- | --- |
+| normal | symmetric measurement or large-sample approximation | mean mu, sd sigma |
+| t | symmetric but heavier-tailed mean inference with unknown sigma | degrees of freedom |
+| chi-square | right-skewed variance and count-test reference | degrees of freedom |
+| F | right-skewed ratio of variances or mean squares | numerator and denominator df |
 
 Useful formulas and checks:
 
@@ -103,12 +119,26 @@ A compact teaching table:
 > **Answer.** P(X=0)=e^(-2) approx 0.135.
 >
 > **Check.** Using lambda=4 would answer a one-hour question.
+> [!example] Inference distribution choice {#ex:05-common-distributions-inference}
+> **Problem.** A sample of n=16 has unknown population sigma. Which reference family belongs to a one-mean test, and why not z?
+>
+> **Setup.** Unknown sigma is replaced by sample s.
+>
+> **Steps.**
+>
+> 1. The statistic is (xbar-mu0)/(s/sqrt(n)).
+> 2. Replacing sigma by s adds uncertainty.
+> 3. Under normal population assumptions, use t with n-1=15 df.
+>
+> **Answer.** Use the t family with 15 degrees of freedom.
+>
+> **Check.** z is the known-sigma or large-sample approximation, not the exact small-sample reference here.
 
 ## Working Method
 
 1. Identify whether the variable counts, waits, measures, or standardizes.
 2. State the support and parameters.
-3. Check independence, fixed-trial, constant-rate, or normality assumptions.
+3. Check independence, fixed-trial, constant-rate, support, or normality assumptions.
 4. Apply the pmf/pdf/cdf formula.
 5. Connect mean and variance to the context.
 

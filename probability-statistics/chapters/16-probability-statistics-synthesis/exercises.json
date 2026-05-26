@@ -4,68 +4,81 @@
       "type": "routine",
       "anchor": "exr:16-probability-statistics-synthesis-routine",
       "difficulty": "routine",
-      "originality_signature": "16-probability-statistics-synthesis-routine-clean-room",
+      "originality_signature": "16-probability-statistics-synthesis-routine-clean-room-v2",
       "solution_anchor": "sol:16-probability-statistics-synthesis-routine",
-      "problem": "For x=88 successes in n=160, compute phat and SE."
+      "problem": "For 42 successes in n=70 and 33 successes in n=75, compute the two-sample proportion difference."
     },
     {
       "type": "conceptual",
       "anchor": "exr:16-probability-statistics-synthesis-conceptual",
       "difficulty": "medium",
-      "originality_signature": "16-probability-statistics-synthesis-conceptual-clean-room",
+      "originality_signature": "16-probability-statistics-synthesis-conceptual-clean-room-v2",
       "solution_anchor": "sol:16-probability-statistics-synthesis-conceptual",
-      "problem": "Why should sampling design be checked before a confidence interval?"
-    },
-    {
-      "type": "derivation",
-      "anchor": "exr:16-probability-statistics-synthesis-derivation",
-      "difficulty": "medium",
-      "originality_signature": "16-probability-statistics-synthesis-derivation-clean-room",
-      "solution_anchor": "sol:16-probability-statistics-synthesis-derivation",
-      "problem": "With prior Beta(1,1), derive posterior after x successes in n Bernoulli trials."
+      "problem": "Why should descriptive plots come before a two-sample test in a capstone analysis?"
     },
     {
       "type": "synthesis",
       "anchor": "exr:16-probability-statistics-synthesis-synthesis",
       "difficulty": "medium",
-      "originality_signature": "16-probability-statistics-synthesis-synthesis-clean-room",
+      "originality_signature": "16-probability-statistics-synthesis-synthesis-clean-room-v2",
       "solution_anchor": "sol:16-probability-statistics-synthesis-synthesis",
-      "problem": "Plan a full analysis for comparing two app conversion rates."
+      "problem": "Design a capstone checklist for a randomized two-group study with one binary and one quantitative outcome."
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:16-probability-statistics-synthesis-chi-square",
+      "difficulty": "medium",
+      "originality_signature": "16-probability-statistics-synthesis-chi-square-clean-room",
+      "solution_anchor": "sol:16-probability-statistics-synthesis-chi-square",
+      "problem": "For the capstone 2x2 table, compute the expected count for reminder-success under independence."
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:16-probability-statistics-synthesis-power",
+      "difficulty": "medium",
+      "originality_signature": "16-probability-statistics-synthesis-power-clean-room",
+      "solution_anchor": "sol:16-probability-statistics-synthesis-power",
+      "problem": "Using p=0.50, alpha=0.05, 80% power, and target difference 0.10, estimate n per group with 2*(1.96+0.84)^2*p(1-p)/delta^2."
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:16-probability-statistics-synthesis-error-diagnosis",
       "difficulty": "challenge",
-      "originality_signature": "16-probability-statistics-synthesis-error-diagnosis-clean-room",
+      "originality_signature": "16-probability-statistics-synthesis-error-diagnosis-clean-room-v2",
       "solution_anchor": "sol:16-probability-statistics-synthesis-error-diagnosis",
-      "problem": "A report combines a convenience sample, binomial CI, and causal language. Identify three problems."
+      "problem": "A capstone report says 'p=0.04, so deploy the reminder everywhere.' List three missing pieces."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:16-probability-statistics-synthesis-routine",
       "exercise_anchor": "exr:16-probability-statistics-synthesis-routine",
-      "solution": "phat=0.55. SE=sqrt(0.55*0.45/160) approx 0.0393."
+      "solution": "The proportions are 42/70=0.600 and 33/75=0.440. The difference, first minus second, is 0.160 or 16 percentage points."
     },
     {
       "anchor": "sol:16-probability-statistics-synthesis-conceptual",
       "exercise_anchor": "exr:16-probability-statistics-synthesis-conceptual",
-      "solution": "The interval formula describes random sampling variability under a design/model; bias from bad design is not captured by usual SE."
-    },
-    {
-      "anchor": "sol:16-probability-statistics-synthesis-derivation",
-      "exercise_anchor": "exr:16-probability-statistics-synthesis-derivation",
-      "solution": "Posterior is Beta(1+x,1+n-x)."
+      "solution": "Plots reveal skew, outliers, unequal spread, clustering, and data errors. Those features determine whether the planned test is appropriate and how cautious the report should be."
     },
     {
       "anchor": "sol:16-probability-statistics-synthesis-synthesis",
       "exercise_anchor": "exr:16-probability-statistics-synthesis-synthesis",
-      "solution": "Define conversion parameters, audit assignment/sampling, estimate two proportions and their difference, compute interval/test or Bayesian posterior, check practical size, and report limitations."
+      "solution": "Checklist: state question; audit randomization and missingness; summarize binary rates and quantitative centers/spreads; plot bars and box plots; compute two-proportion and two-sample mean inference; check clustering and spread; run simulation or bootstrap; add Bayesian or sensitivity check; report effect, uncertainty, assumptions, and limits."
+    },
+    {
+      "anchor": "sol:16-probability-statistics-synthesis-chi-square",
+      "exercise_anchor": "exr:16-probability-statistics-synthesis-chi-square",
+      "solution": "Reminder row total is 118, success column total is 146, and grand total is 238. Expected reminder-success count is 118*146/238=72.4."
+    },
+    {
+      "anchor": "sol:16-probability-statistics-synthesis-power",
+      "exercise_anchor": "exr:16-probability-statistics-synthesis-power",
+      "solution": "n per group is about 2*(2.80)^2*0.25/0.01 = 392. This is a planning approximation; design effects or attrition would increase it."
     },
     {
       "anchor": "sol:16-probability-statistics-synthesis-error-diagnosis",
       "exercise_anchor": "exr:16-probability-statistics-synthesis-error-diagnosis",
-      "solution": "Convenience sampling threatens generalization, ordinary binomial SE misses design bias, and causal language requires assignment/design support."
+      "solution": "Missing pieces include the effect size and interval, design scope and missingness, diagnostics or model checks, practical cost-benefit limits, and replication or sample-size planning."
     }
   ]
 }

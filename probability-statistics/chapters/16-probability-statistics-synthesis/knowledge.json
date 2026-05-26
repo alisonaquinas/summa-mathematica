@@ -4,18 +4,41 @@
     {
       "id": "def:probability-statistics-probability-statistics-synthesis",
       "deps": []
+    },
+    {
+      "id": "def:probability-statistics-capstone-workflow",
+      "deps": [
+        "def:probability-statistics-probability-statistics-synthesis"
+      ]
+    },
+    {
+      "id": "def:probability-statistics-sensitivity-analysis",
+      "deps": [
+        "def:probability-statistics-probability-statistics-synthesis"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:probability-statistics-probability-statistics-synthesis-test",
       "deps": [
-        "def:probability-statistics-probability-statistics-synthesis"
+        "def:probability-statistics-probability-statistics-synthesis",
+        "def:probability-statistics-capstone-workflow",
+        "def:probability-statistics-sensitivity-analysis"
       ]
     }
   ],
+  "dependencies": [
+    "11-hypothesis-tests",
+    "12-regression",
+    "13-bayesian-updating",
+    "14-simulation",
+    "15-statistical-reporting"
+  ],
   "exports": [
     "def:probability-statistics-probability-statistics-synthesis",
+    "def:probability-statistics-capstone-workflow",
+    "def:probability-statistics-sensitivity-analysis",
     "thm:probability-statistics-probability-statistics-synthesis-test"
   ]
 }

@@ -1,24 +1,26 @@
 [
   {
     "id": "ex:08-rate-distortion-binary",
-    "problem": "Find R(0.11) for a fair bit under Hamming distortion.",
-    "setup": "Use 1-H_2(D).",
+    "problem": "For a fair bit and Hamming distortion D=0.1, compute R(D).",
+    "setup": "State the model and use the chapter's declared units.",
     "steps": [
-      "H_2(0.11) about 0.500.",
-      "R about 0.500 bits/symbol."
+      "The valid range is 0<=D<=1/2.",
+      "H_2(0.1) is about 0.469.",
+      "R(D)=1-H_2(D)."
     ],
-    "answer": "R(0.11) is about 0.500 bits/symbol.",
-    "check": "Same algebra as BSC capacity, different operational problem."
+    "answer": "R(0.1) is about 0.531 bits/symbol.",
+    "check": "The computation names the model before interpreting the number."
   },
   {
-    "id": "ex:08-rate-distortion-gaussian",
-    "problem": "Gaussian variance 9, squared-error D=1. Compute R(D).",
-    "setup": "Use (1/2)log_2(9/1).",
+    "id": "ex:08-rate-distortion-test-channel",
+    "problem": "Why does Xhat=X xor Z with Z~Bernoulli(D) fit the binary Hamming formula?",
+    "setup": "State the model and use the chapter's declared units.",
     "steps": [
-      "log_2 9 about 3.170.",
-      "Half is 1.585."
+      "The expected distortion is P(Z=1)=D.",
+      "For fair X, Xhat is fair.",
+      "I(X;Xhat)=1-H_2(D)."
     ],
-    "answer": "R(1) about 1.585 bits/sample.",
-    "check": "At D=9, rate drops to zero."
+    "answer": "The test channel attains the displayed value in the nontrivial range.",
+    "check": "The computation names the model before interpreting the number."
   }
 ]

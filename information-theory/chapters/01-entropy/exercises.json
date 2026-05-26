@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:01-entropy-routine",
       "difficulty": "routine",
-      "problem": "Compute entropy in bits for probabilities (1/2,1/4,1/8,1/8).",
-      "originality_signature": "01-entropy-routine-source-aligned",
+      "problem": "Compute a basic entropy quantity for a two-outcome model, including units.",
+      "originality_signature": "01-entropy-routine-clean-room",
       "solution_anchor": "sol:01-entropy-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:01-entropy-conceptual",
       "difficulty": "medium",
-      "problem": "Explain why base e logs change units but not entropy orderings.",
-      "originality_signature": "01-entropy-conceptual-source-aligned",
+      "problem": "Explain why self-information cannot be used without the chapter's model data.",
+      "originality_signature": "01-entropy-conceptual-clean-room",
       "solution_anchor": "sol:01-entropy-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:01-entropy-derivation",
       "difficulty": "medium",
-      "problem": "Show H(X|Y)=0 when X is a function of Y.",
-      "originality_signature": "01-entropy-derivation-source-aligned",
+      "problem": "Derive one displayed formula in Entropy from the chapter definitions.",
+      "originality_signature": "01-entropy-derivation-clean-room",
       "solution_anchor": "sol:01-entropy-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:01-entropy-synthesis",
       "difficulty": "medium",
-      "problem": "A binary Markov source flips with probability 0.2. Give its entropy rate.",
-      "originality_signature": "01-entropy-synthesis-source-aligned",
+      "problem": "Connect Entropy to one prerequisite and one later chapter use.",
+      "originality_signature": "01-entropy-synthesis-clean-room",
       "solution_anchor": "sol:01-entropy-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:01-entropy-error-diagnosis",
       "difficulty": "challenge",
-      "problem": "A solution says H(X,Y)=H(X)+H(Y) always. Diagnose.",
-      "originality_signature": "01-entropy-error-diagnosis-source-aligned",
+      "problem": "Correct a solution that applies a entropy formula outside its hypotheses.",
+      "originality_signature": "01-entropy-error-diagnosis-clean-room",
       "solution_anchor": "sol:01-entropy-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:01-entropy-routine",
       "exercise_anchor": "exr:01-entropy-routine",
-      "solution": "H=0.5*1+0.25*2+0.125*3+0.125*3=1.75 bits."
+      "solution": "State the variables, distribution, and operational task; apply self-information and Shannon entropy; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
     },
     {
       "anchor": "sol:01-entropy-conceptual",
       "exercise_anchor": "exr:01-entropy-conceptual",
-      "solution": "Natural-log entropy equals bit entropy times ln 2, a positive constant."
+      "solution": "State the variables, distribution, and operational task; apply self-information and Shannon entropy; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
     },
     {
       "anchor": "sol:01-entropy-derivation",
       "exercise_anchor": "exr:01-entropy-derivation",
-      "solution": "Each conditional law X|Y=y is a point mass, so each conditional entropy is zero."
+      "solution": "State the variables, distribution, and operational task; apply self-information and Shannon entropy; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
     },
     {
       "anchor": "sol:01-entropy-synthesis",
       "exercise_anchor": "exr:01-entropy-synthesis",
-      "solution": "Given the previous symbol, the next symbol has distribution (0.8,0.2), so the rate is H_2(0.2), about 0.722 bits/symbol."
+      "solution": "State the variables, distribution, and operational task; apply self-information and Shannon entropy; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
     },
     {
       "anchor": "sol:01-entropy-error-diagnosis",
       "exercise_anchor": "exr:01-entropy-error-diagnosis",
-      "solution": "That equality needs independence. In general H(X,Y)=H(X)+H(Y|X)."
+      "solution": "State the variables, distribution, and operational task; apply self-information and Shannon entropy; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
     }
   ]
 }

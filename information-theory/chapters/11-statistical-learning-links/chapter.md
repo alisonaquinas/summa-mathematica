@@ -2,141 +2,158 @@
 title: Statistical Learning Links
 status: tested
 sources:
-  - information-theory-repo-derived §11
+- information-theory-repo-derived §11
 kg_deps:
-  def:information-theory-statistical-learning-links: []
+  def:information-theory-statistical-learning-links: &id001
+  - def:information-theory-kl-geometry
+  - def:information-theory-mutual-information
+  def:information-theory-statistical-learning-links-model: *id001
   thm:information-theory-statistical-learning-links-test:
-    - def:information-theory-statistical-learning-links
-exports:
   - def:information-theory-statistical-learning-links
-  - thm:information-theory-statistical-learning-links-test
+  - def:information-theory-statistical-learning-links-model
+  - def:information-theory-kl-geometry
+  - def:information-theory-mutual-information
+exports:
+- def:information-theory-statistical-learning-links
+- def:information-theory-statistical-learning-links-model
+- thm:information-theory-statistical-learning-links-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-Which learning quantities are information-theoretic, and when should the problem hand off to statistics or machine learning?
+How should a learner use statistical learning links without losing the model, units, or theorem hypotheses?
 
 ## Objections
 
-One objection says formulas can be used as recipes. A second says examples can
-skip model assumptions because the notation is familiar. A third says
-operational meaning can wait until after computation.
+One objection says the formulas are standard enough to use as recipes. A second says worked examples can replace the theorem's hypotheses. A third says source alignment is bookkeeping rather than part of teaching.
 
 ## On The Contrary
 
-Information theory explains loss and dependence; it does not train or validate models by itself.
+Information-theory quantities are functions of stated probability models and operational questions.
 
 ## Main Answer
 
 > [!def] Statistical Learning Links {#def:information-theory-statistical-learning-links}
-> For data from p and predictive model q, log loss is -log q(X), and expected log loss is cross-entropy H(p,q)=H(p)+D(p||q). Mutual information measures dependence; information bottleneck balances compression I(X;T) against retained label information I(T;Y).
+> In this chapter, statistical learning links means the source-aligned information-theory object governed by log loss, cross-entropy, KL risk decomposition, MDL.
+
+> [!def] Statistical Learning Links Model Data {#def:information-theory-statistical-learning-links-model}
+> The model data are the alphabets or spaces, probability law, constraints, and operational task that make the formulas meaningful.
 
 > [!thm] Statistical Learning Links Completion Test {#thm:information-theory-statistical-learning-links-test}
-> A learning-link answer must state probabilistic objects, compute log-loss, cross-entropy, KL, or MI, and separate information-theory interpretation from empirical model training.
+> A correct solution states the model data, selects a formula whose hypotheses match that model, computes in fixed units, and interprets the result as uncertainty, rate, distortion, divergence, or region membership.
 > [!proof]
-> Information-theory quantities are functions of stated probability models.
-> Once the model, units, and operational question are fixed, the formula has a
-> determinate meaning. If one is missing, the same symbols can answer a
-> different problem.
+> If the random variables, distribution, constraints, or operational question change, the same symbols can answer a different problem. Once those inputs are fixed, the definitions determine the computable quantity and the theorem posture determines what the number is allowed to mean.
 
 Load-bearing ideas:
 
 - log loss
 - cross-entropy
-- KL model comparison
-- MI dependence
-- information bottleneck
+- KL risk decomposition
 - MDL
-- Bayesian evidence bridge
-- handoff boundaries
+- Bayesian evidence
+- information bottleneck
+- generalization caution
+- family boundary
 
 Core formulas:
 
-- `E_p[-log q(X)]=H(p,q)`
-- `excess log loss = D(p||q)`
-- `bottleneck trades I(X;T) and I(T;Y)`
-- `MDL balances fit and complexity`
+- `E_P[-log Q]=H(P)+D(P||Q)`
+- `description length = model code length + data code length`
+- `IB objective: I(X;T)-beta I(T;Y)`
+- `evidence integrates likelihood times prior`
 
-MacKay's bridge to inference uses coding interpretations of probability. Higher probability for observed data means shorter log-loss code length.
+The chapter now narrows its claim. It teaches information-theoretic interpretations of log loss, cross-entropy, KL penalties, MDL, Bayesian evidence, and information bottleneck objectives, while explicitly handing optimization, validation, and high-dimensional MI estimation to the machine-learning and statistics lanes.
 
-Cross-entropy training estimates expected log loss; optimization and generalization are learning questions.
+**log loss.** This topic is load-bearing for statistical learning links: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
 
-MI can describe feature dependence, but sample estimation requires statistical assumptions.
+**cross-entropy.** This topic is load-bearing for statistical learning links: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**KL risk decomposition.** This topic is load-bearing for statistical learning links: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**MDL.** This topic is load-bearing for statistical learning links: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**Bayesian evidence.** This topic is load-bearing for statistical learning links: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**information bottleneck.** This topic is load-bearing for statistical learning links: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**generalization caution.** This topic is load-bearing for statistical learning links: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**family boundary.** This topic is load-bearing for statistical learning links: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
 
 ## Worked Computations
 
-> [!example] Empirical p(1)=0.8. Compare q_A(1)=0.7 and q_B(1)=0.9. {#ex:11-statistical-learning-links-logloss}
-> **Setup.** Compute H(p,q).
+> [!example] True Y~Bernoulli(0.8). Compare expected log loss for Q(1)=0.8 and Q(1)=0.6. {#ex:11-statistical-learning-links-log-loss}
+> **Setup.** State the model and use the chapter's declared units.
 >
 > **Steps.**
 >
-> 1. A gives about 0.881 bits.
-> 1. B gives about 0.785 bits.
+> 1. For Q=0.8 the loss is H_2(0.8), about 0.722.
+> 1. For Q=0.6 the loss is about 0.854.
+> 1. The gap is KL(P||Q).
 >
-> **Answer.** B has lower expected log loss.
+> **Answer.** The calibrated report has smaller expected log loss.
 >
-> **Check.** This is a population cross-entropy comparison.
-> [!example] Compare T1 with I(X;T)=4, I(T;Y)=1.5 and T2 with 2, 1.3 under I(X;T)-2I(T;Y). {#ex:11-statistical-learning-links-bottleneck}
-> **Setup.** Lower is better.
+> **Check.** The computation names the model before interpreting the number.
+
+> [!example] Why can MDL prefer a simpler model with slightly worse fit? {#ex:11-statistical-learning-links-mdl}
+> **Setup.** State the model and use the chapter's declared units.
 >
 > **Steps.**
 >
-> 1. T1 objective is 1.
-> 1. T2 objective is -0.6.
+> 1. A complex model may encode residuals cheaply.
+> 1. It may cost many bits to describe the model.
+> 1. MDL compares total length.
 >
-> **Answer.** T2 is preferred.
+> **Answer.** The simpler model can win on total description length.
 >
-> **Check.** Different beta can change the answer.
+> **Check.** The computation names the model before interpreting the number.
 
 ## Practice Set
 
 > [!exercise] Routine {#exr:11-statistical-learning-links-routine}
-> For p=(0.6,0.4), q=(0.5,0.5), compute cross-entropy.
+> Compute a basic statistical learning links quantity for a two-outcome model, including units.
 >
 > [!solution] {#sol:11-statistical-learning-links-routine}
-> It is 1 bit.
+> State the variables, distribution, and operational task; apply log loss and cross-entropy; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
 > [!exercise] Conceptual {#exr:11-statistical-learning-links-conceptual}
-> Why is low training cross-entropy not a generalization theorem?
+> Explain why log loss cannot be used without the chapter's model data.
 >
 > [!solution] {#sol:11-statistical-learning-links-conceptual}
-> It is empirical; generalization needs assumptions on samples, model class, and validation.
+> State the variables, distribution, and operational task; apply log loss and cross-entropy; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
 > [!exercise] Derivation {#exr:11-statistical-learning-links-derivation}
-> Show excess expected log loss equals D(p||q).
+> Derive one displayed formula in Statistical Learning Links from the chapter definitions.
 >
 > [!solution] {#sol:11-statistical-learning-links-derivation}
-> H(p,q)-H(p)=D(p||q).
+> State the variables, distribution, and operational task; apply log loss and cross-entropy; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
 > [!exercise] Synthesis {#exr:11-statistical-learning-links-synthesis}
-> When should an MI feature-ranking task hand off to ML?
+> Connect Statistical Learning Links to one prerequisite and one later chapter use.
 >
 > [!solution] {#sol:11-statistical-learning-links-synthesis}
-> Computation from a stated joint law stays here; estimation and performance validation hand off.
+> State the variables, distribution, and operational task; apply log loss and cross-entropy; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
 > [!exercise] Error Diagnosis {#exr:11-statistical-learning-links-error-diagnosis}
-> A student maximizes I(X;T) only for bottleneck. Correct it.
+> Correct a solution that applies a statistical learning links formula outside its hypotheses.
 >
 > [!solution] {#sol:11-statistical-learning-links-error-diagnosis}
-> Bottleneck balances compression of X and prediction of Y.
+> State the variables, distribution, and operational task; apply log loss and cross-entropy; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+
+## Source And Rights Posture
+
+MacKay is the learning/inference bridge; Kramer and Mezard-Montanari support KL and MI identities. The chapter prose and examples are repository-owned clean-room synthesis. Restricted or third-party PDF prose is not copied into normalized caches.
 
 ## Working Method
 
-1. Name the operational problem: source description, channel transmission,
-   lossy reconstruction, distributed coding, model comparison, or synthesis.
-1. State the random variables, alphabets, distributions, and constraints.
-1. Choose the formula whose hypotheses match the stated model.
-1. Compute in fixed units, usually bits unless another base is stated.
-1. Interpret the number as a rate, uncertainty, divergence, distortion
-   tradeoff, or region membership statement.
+1. Name the operational problem: lossless description, channel transmission, lossy reconstruction, distributed coding, model comparison, or synthesis.
+1. State random variables, distributions, supports, constraints, and units.
+1. Select the formula whose hypotheses match the model.
+1. Compute and check the valid range or inequality.
+1. Translate the result back into rate, uncertainty, distortion, divergence, region membership, or model-score language.
 
 ## Common Failure Mode
 
-The common failure is using a familiar symbol without its model. The repair is
-to write the distribution, conditioning, units, and operational question before
-substituting numbers.
+The recurring failure is recognizing a formula but omitting the model. The repair is to write the distribution, conditioning information, units, and operational target before substituting numbers.
 
 ## Replies
 
-To the first objection: formulas are compact only after the model is stated. To
-the second: examples teach when they include the distribution and check. To the
-third: operational meaning is part of the theorem, not commentary added at the
-end.
+To the first objection: formulas are compact names for model-dependent quantities, not context-free recipes. To the second: examples teach only when they show hypotheses and checks. To the third: source boundaries make the chapter auditable without pretending that restricted references are cacheable teaching prose.

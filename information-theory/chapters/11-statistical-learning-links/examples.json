@@ -1,24 +1,26 @@
 [
   {
-    "id": "ex:11-statistical-learning-links-logloss",
-    "problem": "Empirical p(1)=0.8. Compare q_A(1)=0.7 and q_B(1)=0.9.",
-    "setup": "Compute H(p,q).",
+    "id": "ex:11-statistical-learning-links-log-loss",
+    "problem": "True Y~Bernoulli(0.8). Compare expected log loss for Q(1)=0.8 and Q(1)=0.6.",
+    "setup": "State the model and use the chapter's declared units.",
     "steps": [
-      "A gives about 0.881 bits.",
-      "B gives about 0.785 bits."
+      "For Q=0.8 the loss is H_2(0.8), about 0.722.",
+      "For Q=0.6 the loss is about 0.854.",
+      "The gap is KL(P||Q)."
     ],
-    "answer": "B has lower expected log loss.",
-    "check": "This is a population cross-entropy comparison."
+    "answer": "The calibrated report has smaller expected log loss.",
+    "check": "The computation names the model before interpreting the number."
   },
   {
-    "id": "ex:11-statistical-learning-links-bottleneck",
-    "problem": "Compare T1 with I(X;T)=4, I(T;Y)=1.5 and T2 with 2, 1.3 under I(X;T)-2I(T;Y).",
-    "setup": "Lower is better.",
+    "id": "ex:11-statistical-learning-links-mdl",
+    "problem": "Why can MDL prefer a simpler model with slightly worse fit?",
+    "setup": "State the model and use the chapter's declared units.",
     "steps": [
-      "T1 objective is 1.",
-      "T2 objective is -0.6."
+      "A complex model may encode residuals cheaply.",
+      "It may cost many bits to describe the model.",
+      "MDL compares total length."
     ],
-    "answer": "T2 is preferred.",
-    "check": "Different beta can change the answer."
+    "answer": "The simpler model can win on total description length.",
+    "check": "The computation names the model before interpreting the number."
   }
 ]

@@ -1,24 +1,26 @@
 [
   {
-    "id": "ex:09-information-geometry-kl",
-    "problem": "Compute D((1/2,1/2)||(3/4,1/4)) in bits.",
-    "setup": "Use sum p log_2(p/q).",
+    "id": "ex:09-information-geometry-binary-kl",
+    "problem": "Compute D(Bernoulli(0.8)||Bernoulli(0.5)).",
+    "setup": "State the model and use the chapter's declared units.",
     "steps": [
-      "0.5 log_2(2/3)+0.5 log_2 2.",
-      "Value is about 0.208 bits."
+      "Use 0.8log_2(0.8/0.5)+0.2log_2(0.2/0.5).",
+      "Evaluate the two terms.",
+      "The total is about 0.278 bits."
     ],
-    "answer": "D is about 0.208 bits.",
-    "check": "The reverse divergence is different."
+    "answer": "The divergence is about 0.278 bits.",
+    "check": "The computation names the model before interpreting the number."
   },
   {
-    "id": "ex:09-information-geometry-crossentropy",
-    "problem": "For p=(0.8,0.2), q=(0.6,0.4), compute cross-entropy.",
-    "setup": "Use -sum p log_2 q.",
+    "id": "ex:09-information-geometry-projection",
+    "problem": "Among Bernoulli laws with mean 0.3, which has maximum entropy?",
+    "setup": "State the model and use the chapter's declared units.",
     "steps": [
-      "-0.8 log_2 0.6 -0.2 log_2 0.4.",
-      "Value is about 0.854 bits."
+      "A Bernoulli law is fixed by P(1).",
+      "Mean 0.3 forces P(1)=0.3.",
+      "There is no remaining parameter."
     ],
-    "answer": "Cross-entropy is about 0.854 bits.",
-    "check": "It exceeds H(p) by D(p||q)."
+    "answer": "Bernoulli(0.3).",
+    "check": "The computation names the model before interpreting the number."
   }
 ]

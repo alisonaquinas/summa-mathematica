@@ -1,29 +1,51 @@
 {
   "chapter": "06-typicality",
+  "title": "Typicality",
   "definitions": [
     {
       "id": "def:information-theory-typicality",
-      "deps": []
+      "deps": [
+        "def:information-theory-entropy",
+        "def:information-theory-mutual-information"
+      ]
+    },
+    {
+      "id": "def:information-theory-typicality-model",
+      "deps": [
+        "def:information-theory-entropy",
+        "def:information-theory-mutual-information"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:information-theory-typicality-test",
       "deps": [
-        "def:information-theory-typicality"
+        "def:information-theory-typicality",
+        "def:information-theory-typicality-model",
+        "def:information-theory-entropy",
+        "def:information-theory-mutual-information"
       ]
     }
   ],
+  "dependencies": [
+    "def:information-theory-entropy",
+    "def:information-theory-mutual-information"
+  ],
   "exports": [
     "def:information-theory-typicality",
+    "def:information-theory-typicality-model",
     "thm:information-theory-typicality-test"
   ],
-  "title": "Typicality",
   "teaching_topics": [
-    "AEP",
     "weak typicality",
     "strong typicality",
-    "typical-set size"
+    "AEP",
+    "typical-set size",
+    "source coding",
+    "joint typicality",
+    "conditional typicality",
+    "mismatched typicality"
   ],
-  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, and source-map.md."
+  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, source-map.md, and chapter-specific Aquinas review."
 }

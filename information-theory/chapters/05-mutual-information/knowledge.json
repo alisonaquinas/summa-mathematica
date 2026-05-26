@@ -1,29 +1,51 @@
 {
   "chapter": "05-mutual-information",
+  "title": "Mutual Information",
   "definitions": [
     {
       "id": "def:information-theory-mutual-information",
-      "deps": []
+      "deps": [
+        "def:information-theory-entropy",
+        "def:information-theory-channel-models"
+      ]
+    },
+    {
+      "id": "def:information-theory-mutual-information-model",
+      "deps": [
+        "def:information-theory-entropy",
+        "def:information-theory-channel-models"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:information-theory-mutual-information-test",
       "deps": [
-        "def:information-theory-mutual-information"
+        "def:information-theory-mutual-information",
+        "def:information-theory-mutual-information-model",
+        "def:information-theory-entropy",
+        "def:information-theory-channel-models"
       ]
     }
   ],
+  "dependencies": [
+    "def:information-theory-entropy",
+    "def:information-theory-channel-models"
+  ],
   "exports": [
     "def:information-theory-mutual-information",
+    "def:information-theory-mutual-information-model",
     "thm:information-theory-mutual-information-test"
   ],
-  "title": "Mutual Information",
   "teaching_topics": [
+    "MI identities",
     "KL form",
-    "entropy identities",
     "conditional MI",
-    "data processing"
+    "data processing",
+    "Fano posture",
+    "Pinsker posture",
+    "table computation",
+    "independence checks"
   ],
-  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, and source-map.md."
+  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, source-map.md, and chapter-specific Aquinas review."
 }

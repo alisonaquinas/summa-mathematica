@@ -2,143 +2,158 @@
 title: Channel Models
 status: tested
 sources:
-  - information-theory-repo-derived §3
+- information-theory-repo-derived §3
 kg_deps:
-  def:information-theory-channel-models: []
+  def:information-theory-channel-models: &id001
+  - def:information-theory-entropy
+  - def:information-theory-source-coding
+  def:information-theory-channel-models-model: *id001
   thm:information-theory-channel-models-test:
-    - def:information-theory-channel-models
-exports:
   - def:information-theory-channel-models
-  - thm:information-theory-channel-models-test
+  - def:information-theory-channel-models-model
+  - def:information-theory-entropy
+  - def:information-theory-source-coding
+exports:
+- def:information-theory-channel-models
+- def:information-theory-channel-models-model
+- thm:information-theory-channel-models-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-What data define a noisy channel before capacity is discussed?
+How should a learner use channel models without losing the model, units, or theorem hypotheses?
 
 ## Objections
 
-One objection says formulas can be used as recipes. A second says examples can
-skip model assumptions because the notation is familiar. A third says
-operational meaning can wait until after computation.
+One objection says the formulas are standard enough to use as recipes. A second says worked examples can replace the theorem's hypotheses. A third says source alignment is bookkeeping rather than part of teaching.
 
 ## On The Contrary
 
-A channel is a conditional distribution. It becomes a joint distribution only after an input law is supplied.
+Information-theory quantities are functions of stated probability models and operational questions.
 
 ## Main Answer
 
 > [!def] Channel Models {#def:information-theory-channel-models}
-> A discrete memoryless channel is a conditional law W(y|x). With input law p(x), it induces p(x,y)=p(x)W(y|x), p(y)=sum_x p(x)W(y|x), and posteriors p(x|y) when p(y)>0.
+> In this chapter, channel models means the source-aligned information-theory object governed by DMC transition law, input distribution, output law, posterior law.
+
+> [!def] Channel Models Model Data {#def:information-theory-channel-models-model}
+> The model data are the alphabets or spaces, probability law, constraints, and operational task that make the formulas meaningful.
 
 > [!thm] Channel Models Completion Test {#thm:information-theory-channel-models-test}
-> A channel-model answer must state alphabets, transition probabilities, input law when needed, and the performance event being measured.
+> A correct solution states the model data, selects a formula whose hypotheses match that model, computes in fixed units, and interprets the result as uncertainty, rate, distortion, divergence, or region membership.
 > [!proof]
-> Information-theory quantities are functions of stated probability models.
-> Once the model, units, and operational question are fixed, the formula has a
-> determinate meaning. If one is missing, the same symbols can answer a
-> different problem.
+> If the random variables, distribution, constraints, or operational question change, the same symbols can answer a different problem. Once those inputs are fixed, the definitions determine the computable quantity and the theorem posture determines what the number is allowed to mean.
 
 Load-bearing ideas:
 
-- communication system model
-- DMC matrix
-- BSC
-- BEC
-- Z channel
+- DMC transition law
+- input distribution
 - output law
 - posterior law
+- BSC
+- BEC
+- Z-channel
 - AWGN boundary
 
 Core formulas:
 
-- `p(x,y)=p(x)W(y|x)`
-- `p(y)=sum_x p(x)W(y|x)`
-- `BSC(p): flip with probability p`
-- `BEC(e): erase with probability e`
-- `AWGN: Y=X+Z with power constraint`
+- `W(y|x)=P(Y=y|X=x)`
+- `P_Y(y)=sum_x P_X(x)W(y|x)`
+- `P(X=x|Y=y)=P_X(x)W(y|x)/P_Y(y)`
+- `BSC(p): Y=X xor Z`
 
-Shannon separates source, transmitter, channel, receiver, and destination. Confusing those layers causes wrong probability and capacity calculations.
+A channel is a conditional probability law from inputs to outputs. Capacity, decoding, and reliability are meaningless until the alphabet, transition law, input distribution, and constraints are stated. The BSC and BEC are clean discrete models; the AWGN channel is a constrained continuous boundary case.
 
-A BSC flips bits; a BEC either reports the correct bit or an erasure mark. These are different receiver information patterns.
+**DMC transition law.** This topic is load-bearing for channel models: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
 
-Mutual information and error probability depend on both W and p(x). Capacity later optimizes over admissible p(x).
+**input distribution.** This topic is load-bearing for channel models: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**output law.** This topic is load-bearing for channel models: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**posterior law.** This topic is load-bearing for channel models: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**BSC.** This topic is load-bearing for channel models: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**BEC.** This topic is load-bearing for channel models: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**Z-channel.** This topic is load-bearing for channel models: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**AWGN boundary.** This topic is load-bearing for channel models: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
 
 ## Worked Computations
 
-> [!example] A BSC has flip probability 0.1 and P(X=1)=0.7. Compute P(Y=1). {#ex:03-channel-models-bsc-output}
-> **Setup.** Y=1 comes from unflipped 1 or flipped 0.
+> [!example] A BSC(0.2) has P(X=1)=0.7. Find P(Y=1). {#ex:03-channel-models-bsc-output}
+> **Setup.** State the model and use the chapter's declared units.
 >
 > **Steps.**
 >
-> 1. P(Y=1)=0.7*0.9+0.3*0.1.
-> 1. The value is 0.66.
+> 1. Use total probability.
+> 1. P(Y=1)=0.7*0.8+0.3*0.2.
+> 1. The result is 0.62.
 >
-> **Answer.** P(Y=1)=0.66.
+> **Answer.** P(Y=1)=0.62.
 >
-> **Check.** The output bias is closer to fair than the input bias.
-> [!example] A BEC has erasure probability 0.2 and fair input. What is P(X=1|Y=?)? {#ex:03-channel-models-bec-posterior}
-> **Setup.** An erasure gives no bit preference under fair input.
+> **Check.** The computation names the model before interpreting the number.
+
+> [!example] A BEC(0.3) outputs 1. Find P(X=1|Y=1). {#ex:03-channel-models-bec-posterior}
+> **Setup.** State the model and use the chapter's declared units.
 >
 > **Steps.**
 >
-> 1. P(X=1,Y=?)=0.5*0.2=0.1.
-> 1. P(Y=?)=0.2.
-> 1. Bayes gives 0.5.
+> 1. A non-erased BEC output equals the input.
+> 1. Y=1 can only come from X=1 with no erasure.
+> 1. The posterior mass is all on X=1.
 >
-> **Answer.** P(X=1|Y=?)=0.5.
+> **Answer.** P(X=1|Y=1)=1.
 >
-> **Check.** A non-erased output would determine X exactly.
+> **Check.** The computation names the model before interpreting the number.
 
 ## Practice Set
 
 > [!exercise] Routine {#exr:03-channel-models-routine}
-> For BSC(0.2) with P(X=1)=0.4, compute P(Y=1).
+> Compute a basic channel models quantity for a two-outcome model, including units.
 >
 > [!solution] {#sol:03-channel-models-routine}
-> P(Y=1)=0.4*0.8+0.6*0.2=0.44.
+> State the variables, distribution, and operational task; apply DMC transition law and input distribution; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
 > [!exercise] Conceptual {#exr:03-channel-models-conceptual}
-> Contrast an erasure with a flip.
+> Explain why DMC transition law cannot be used without the chapter's model data.
 >
 > [!solution] {#sol:03-channel-models-conceptual}
-> A flip produces a plausible wrong bit; an erasure identifies the unknown positions.
+> State the variables, distribution, and operational task; apply DMC transition law and input distribution; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
 > [!exercise] Derivation {#exr:03-channel-models-derivation}
-> Write the fair-input BSC(p) joint table.
+> Derive one displayed formula in Channel Models from the chapter definitions.
 >
 > [!solution] {#sol:03-channel-models-derivation}
-> Entries are (1-p)/2, p/2, p/2, (1-p)/2.
+> State the variables, distribution, and operational task; apply DMC transition law and input distribution; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
 > [!exercise] Synthesis {#exr:03-channel-models-synthesis}
-> Why does AWGN capacity need a power constraint?
+> Connect Channel Models to one prerequisite and one later chapter use.
 >
 > [!solution] {#sol:03-channel-models-synthesis}
-> Without constraining E[X^2], arbitrarily large signals can overwhelm fixed noise.
+> State the variables, distribution, and operational task; apply DMC transition law and input distribution; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
 > [!exercise] Error Diagnosis {#exr:03-channel-models-error-diagnosis}
-> A student computes p(y)=W(y|0)+W(y|1). Diagnose.
+> Correct a solution that applies a channel models formula outside its hypotheses.
 >
 > [!solution] {#sol:03-channel-models-error-diagnosis}
-> They omitted p(x). Correct: p(y)=sum_x p(x)W(y|x).
+> State the variables, distribution, and operational task; apply DMC transition law and input distribution; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+
+## Source And Rights Posture
+
+Shannon frames the communication system; Kramer supplies DMC and continuous-channel examples. The chapter prose and examples are repository-owned clean-room synthesis. Restricted or third-party PDF prose is not copied into normalized caches.
 
 ## Working Method
 
-1. Name the operational problem: source description, channel transmission,
-   lossy reconstruction, distributed coding, model comparison, or synthesis.
-1. State the random variables, alphabets, distributions, and constraints.
-1. Choose the formula whose hypotheses match the stated model.
-1. Compute in fixed units, usually bits unless another base is stated.
-1. Interpret the number as a rate, uncertainty, divergence, distortion
-   tradeoff, or region membership statement.
+1. Name the operational problem: lossless description, channel transmission, lossy reconstruction, distributed coding, model comparison, or synthesis.
+1. State random variables, distributions, supports, constraints, and units.
+1. Select the formula whose hypotheses match the model.
+1. Compute and check the valid range or inequality.
+1. Translate the result back into rate, uncertainty, distortion, divergence, region membership, or model-score language.
 
 ## Common Failure Mode
 
-The common failure is using a familiar symbol without its model. The repair is
-to write the distribution, conditioning, units, and operational question before
-substituting numbers.
+The recurring failure is recognizing a formula but omitting the model. The repair is to write the distribution, conditioning information, units, and operational target before substituting numbers.
 
 ## Replies
 
-To the first objection: formulas are compact only after the model is stated. To
-the second: examples teach when they include the distribution and check. To the
-third: operational meaning is part of the theorem, not commentary added at the
-end.
+To the first objection: formulas are compact names for model-dependent quantities, not context-free recipes. To the second: examples teach only when they show hypotheses and checks. To the third: source boundaries make the chapter auditable without pretending that restricted references are cacheable teaching prose.

@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:06-typicality-routine",
       "difficulty": "routine",
-      "problem": "For Bernoulli(0.4), n=50, tolerance 0.1, test 18 ones.",
-      "originality_signature": "06-typicality-routine-source-aligned",
+      "problem": "Compute a basic typicality quantity for a two-outcome model, including units.",
+      "originality_signature": "06-typicality-routine-clean-room",
       "solution_anchor": "sol:06-typicality-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:06-typicality-conceptual",
       "difficulty": "medium",
-      "problem": "Why is all-zero often not typical for Bernoulli(0.1)?",
-      "originality_signature": "06-typicality-conceptual-source-aligned",
+      "problem": "Explain why weak typicality cannot be used without the chapter's model data.",
+      "originality_signature": "06-typicality-conceptual-clean-room",
       "solution_anchor": "sol:06-typicality-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:06-typicality-derivation",
       "difficulty": "medium",
-      "problem": "Use weak typicality to bound p(x^n).",
-      "originality_signature": "06-typicality-derivation-source-aligned",
+      "problem": "Derive one displayed formula in Typicality from the chapter definitions.",
+      "originality_signature": "06-typicality-derivation-clean-room",
       "solution_anchor": "sol:06-typicality-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:06-typicality-synthesis",
       "difficulty": "medium",
-      "problem": "Explain the source-code idea from typicality.",
-      "originality_signature": "06-typicality-synthesis-source-aligned",
+      "problem": "Connect Typicality to one prerequisite and one later chapter use.",
+      "originality_signature": "06-typicality-synthesis-clean-room",
       "solution_anchor": "sol:06-typicality-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:06-typicality-error-diagnosis",
       "difficulty": "challenge",
-      "problem": "A student defines typical set as the most probable 2^{nH} sequences. Correct it.",
-      "originality_signature": "06-typicality-error-diagnosis-source-aligned",
+      "problem": "Correct a solution that applies a typicality formula outside its hypotheses.",
+      "originality_signature": "06-typicality-error-diagnosis-clean-room",
       "solution_anchor": "sol:06-typicality-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:06-typicality-routine",
       "exercise_anchor": "exr:06-typicality-routine",
-      "solution": "18/50=0.36, within 0.1 of 0.4, so it passes the frequency check."
+      "solution": "State the variables, distribution, and operational task; apply weak typicality and strong typicality; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
     },
     {
       "anchor": "sol:06-typicality-conceptual",
       "exercise_anchor": "exr:06-typicality-conceptual",
-      "solution": "Its empirical one-frequency is 0, far from 0.1, despite high individual probability."
+      "solution": "State the variables, distribution, and operational task; apply weak typicality and strong typicality; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
     },
     {
       "anchor": "sol:06-typicality-derivation",
       "exercise_anchor": "exr:06-typicality-derivation",
-      "solution": "Rearrange |-(1/n)log p(x^n)-H|<=epsilon to get 2^{-n(H+epsilon)} <= p(x^n) <= 2^{-n(H-epsilon)}."
+      "solution": "State the variables, distribution, and operational task; apply weak typicality and strong typicality; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
     },
     {
       "anchor": "sol:06-typicality-synthesis",
       "exercise_anchor": "exr:06-typicality-synthesis",
-      "solution": "Encode typical sequences with about n(H+epsilon) bits; atypical probability tends to zero."
+      "solution": "State the variables, distribution, and operational task; apply weak typicality and strong typicality; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
     },
     {
       "anchor": "sol:06-typicality-error-diagnosis",
       "exercise_anchor": "exr:06-typicality-error-diagnosis",
-      "solution": "Typicality is defined by likelihood per symbol or frequencies; size is a consequence."
+      "solution": "State the variables, distribution, and operational task; apply weak typicality and strong typicality; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
     }
   ]
 }

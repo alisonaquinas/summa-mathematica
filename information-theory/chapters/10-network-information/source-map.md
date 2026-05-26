@@ -1,8 +1,7 @@
 # Source Map
 
-- Clean-room gate source: `information-theory-repo-derived` section 10.
-- Teaching sources checked through `docs/information-theory-source-notes.md`:
-- Kramer Graz Ch 6 distributed source coding.
-- Kramer Graz Ch 7 multiaccess channels.
-- Load-bearing topics: Slepian-Wolf, distributed source coding, MAC region, rate tuples, sum-rate constraints, Gaussian MAC, time sharing, joint decoding.
-- Rights status: repository-owned synthesis. No restricted prose copied. PDF sources were used as boundary and topic checks through local notes, not as copied text.
+- Clean-room gate source: `information-theory-repo-derived` §10.
+- Boundary source checks: Kramer chapters 6 and 7 are the boundary source for Slepian-Wolf and MAC regions.
+- Load-bearing topics: Slepian-Wolf, correlated sources, joint-law entropy calculation, MAC fixed-input region, capacity-region union, convexification, time sharing, network-model discipline.
+- Metadata alignment: chapter frontmatter, `coverage-matrix.yaml`, and `docs/summa-information-theory-source-notes.md` all use `information-theory-repo-derived` §10 as the auditable source token.
+- Rights status: repository-owned synthesis. Shannon, MacKay, Kramer, and Mezard-Montanari references remain boundary checks through local notes/PDF presence. No restricted prose cache is claimed.

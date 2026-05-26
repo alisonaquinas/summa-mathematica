@@ -1,5 +1,5 @@
 information-theory-repo-derived:
-  title: Information Theory Repo-Derived Source Notes
+  title: Information Theory Clean-Room Teaching Spine
   author: Summa Mathematica maintainers
   year: 2026
   url: https://example.test/summa-mathematica/information-theory-repo-derived
@@ -8,5 +8,6 @@ information-theory-repo-derived:
   source_role: conceptual-spine
   rights_class: repo-derived
   license: repository-owned
-  access_date: '2026-05-21'
-  note: Repository-owned clean-room source notes.
+  access_date: '2026-05-26'
+  note: External PDFs named in docs/summa-information-theory-source-notes.md are boundary
+    references only; no restricted prose cache is claimed.

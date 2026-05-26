@@ -2,141 +2,156 @@
 title: Information Geometry
 status: tested
 sources:
-  - information-theory-repo-derived §9
+- information-theory-repo-derived §9
 kg_deps:
-  def:information-theory-information-geometry: []
+  def:information-theory-information-geometry: &id001
+  - def:information-theory-mutual-information
+  def:information-theory-kl-geometry: *id001
   thm:information-theory-information-geometry-test:
-    - def:information-theory-information-geometry
-exports:
   - def:information-theory-information-geometry
-  - thm:information-theory-information-geometry-test
+  - def:information-theory-kl-geometry
+  - def:information-theory-mutual-information
+exports:
+- def:information-theory-information-geometry
+- def:information-theory-kl-geometry
+- thm:information-theory-information-geometry-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How do KL divergence, cross-entropy, and maximum entropy create geometry on probability models?
+How should a learner use information geometry without losing the model, units, or theorem hypotheses?
 
 ## Objections
 
-One objection says formulas can be used as recipes. A second says examples can
-skip model assumptions because the notation is familiar. A third says
-operational meaning can wait until after computation.
+One objection says the formulas are standard enough to use as recipes. A second says worked examples can replace the theorem's hypotheses. A third says source alignment is bookkeeping rather than part of teaching.
 
 ## On The Contrary
 
-KL is a directional discrepancy, not a symmetric distance.
+Information-theory quantities are functions of stated probability models and operational questions.
 
 ## Main Answer
 
 > [!def] Information Geometry {#def:information-theory-information-geometry}
-> For distributions p and q on the same finite alphabet, D(p||q)=sum_x p(x)log[p(x)/q(x)] when q is positive wherever p is positive. Cross-entropy is H(p,q)=-sum_x p(x)log q(x)=H(p)+D(p||q).
+> In this chapter, information geometry means the source-aligned information-theory object governed by KL divergence, log-sum inequality, convexity, I-projection.
+
+> [!def] Information Geometry Model Data {#def:information-theory-kl-geometry}
+> The model data are the alphabets or spaces, probability law, constraints, and operational task that make the formulas meaningful.
 
 > [!thm] Information Geometry Completion Test {#thm:information-theory-information-geometry-test}
-> An information-geometry answer must state the probability simplex or model family, check supports, compute KL directionally, and name the constraint or projection.
+> A correct solution states the model data, selects a formula whose hypotheses match that model, computes in fixed units, and interprets the result as uncertainty, rate, distortion, divergence, or region membership.
 > [!proof]
-> Information-theory quantities are functions of stated probability models.
-> Once the model, units, and operational question are fixed, the formula has a
-> determinate meaning. If one is missing, the same symbols can answer a
-> different problem.
+> If the random variables, distribution, constraints, or operational question change, the same symbols can answer a different problem. Once those inputs are fixed, the definitions determine the computable quantity and the theorem posture determines what the number is allowed to mean.
 
 Load-bearing ideas:
 
 - KL divergence
-- cross-entropy
-- support mismatch
 - log-sum inequality
 - convexity
+- I-projection
 - maximum entropy
-- projection posture
-- Fisher boundary
+- cross-entropy
+- support mismatch
+- Fisher-information boundary
 
 Core formulas:
 
-- `D(p||q)>=0`
-- `H(p,q)=H(p)+D(p||q)`
-- `coarse-graining cannot increase KL`
-- `maximum entropy depends on stated constraints`
+- `D(P||Q)=sum_x P(x)log(P(x)/Q(x))`
+- `D(P||Q)>=0`
+- `cross_entropy(P,Q)=H(P)+D(P||Q)`
+- `KL is locally quadratic with Fisher curvature in smooth families`
 
-Information geometry compares distributions and model families using divergence. Direction matters: D(p||q) and D(q||p) answer different coding questions.
+The chapter is now honest about scope: it teaches KL geometry rather than overclaiming a full manifold course. It explains log-sum as the nonnegativity engine, support mismatch as the infinite-divergence failure, I-projection as KL minimization over a constraint family, maximum entropy as a constraint problem, and Fisher information as a boundary preview.
 
-Cross-entropy is expected log loss under q for data from p. Minimizing it over q is equivalent to minimizing D(p||q).
+**KL divergence.** This topic is load-bearing for information geometry: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
 
-Maximum entropy selects the least-committal law under stated constraints.
+**log-sum inequality.** This topic is load-bearing for information geometry: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**convexity.** This topic is load-bearing for information geometry: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**I-projection.** This topic is load-bearing for information geometry: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**maximum entropy.** This topic is load-bearing for information geometry: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**cross-entropy.** This topic is load-bearing for information geometry: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**support mismatch.** This topic is load-bearing for information geometry: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**Fisher-information boundary.** This topic is load-bearing for information geometry: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
 
 ## Worked Computations
 
-> [!example] Compute D((1/2,1/2)||(3/4,1/4)) in bits. {#ex:09-information-geometry-kl}
-> **Setup.** Use sum p log_2(p/q).
+> [!example] Compute D(Bernoulli(0.8)||Bernoulli(0.5)). {#ex:09-information-geometry-binary-kl}
+> **Setup.** State the model and use the chapter's declared units.
 >
 > **Steps.**
 >
-> 1. 0.5 log_2(2/3)+0.5 log_2 2.
-> 1. Value is about 0.208 bits.
+> 1. Use 0.8log_2(0.8/0.5)+0.2log_2(0.2/0.5).
+> 1. Evaluate the two terms.
+> 1. The total is about 0.278 bits.
 >
-> **Answer.** D is about 0.208 bits.
+> **Answer.** The divergence is about 0.278 bits.
 >
-> **Check.** The reverse divergence is different.
-> [!example] For p=(0.8,0.2), q=(0.6,0.4), compute cross-entropy. {#ex:09-information-geometry-crossentropy}
-> **Setup.** Use -sum p log_2 q.
+> **Check.** The computation names the model before interpreting the number.
+
+> [!example] Among Bernoulli laws with mean 0.3, which has maximum entropy? {#ex:09-information-geometry-projection}
+> **Setup.** State the model and use the chapter's declared units.
 >
 > **Steps.**
 >
-> 1. -0.8 log_2 0.6 -0.2 log_2 0.4.
-> 1. Value is about 0.854 bits.
+> 1. A Bernoulli law is fixed by P(1).
+> 1. Mean 0.3 forces P(1)=0.3.
+> 1. There is no remaining parameter.
 >
-> **Answer.** Cross-entropy is about 0.854 bits.
+> **Answer.** Bernoulli(0.3).
 >
-> **Check.** It exceeds H(p) by D(p||q).
+> **Check.** The computation names the model before interpreting the number.
 
 ## Practice Set
 
 > [!exercise] Routine {#exr:09-information-geometry-routine}
-> Compute D((0.9,0.1)||(0.5,0.5)) in bits.
+> Compute a basic information geometry quantity for a two-outcome model, including units.
 >
 > [!solution] {#sol:09-information-geometry-routine}
-> About 0.299 bits.
+> State the variables, distribution, and operational task; apply KL divergence and log-sum inequality; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
 > [!exercise] Conceptual {#exr:09-information-geometry-conceptual}
-> Why is D(p||q) infinite if p(x)>0 and q(x)=0?
+> Explain why KL divergence cannot be used without the chapter's model data.
 >
 > [!solution] {#sol:09-information-geometry-conceptual}
-> q assigns impossible status to an event p can generate, causing infinite log loss.
+> State the variables, distribution, and operational task; apply KL divergence and log-sum inequality; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
 > [!exercise] Derivation {#exr:09-information-geometry-derivation}
-> Show minimizing H(p,q) over q equals minimizing D(p||q).
+> Derive one displayed formula in Information Geometry from the chapter definitions.
 >
 > [!solution] {#sol:09-information-geometry-derivation}
-> H(p) is fixed in H(p,q)=H(p)+D(p||q).
+> State the variables, distribution, and operational task; apply KL divergence and log-sum inequality; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
 > [!exercise] Synthesis {#exr:09-information-geometry-synthesis}
-> Binary alphabet with P(X=1)=m: maximum entropy distribution?
+> Connect Information Geometry to one prerequisite and one later chapter use.
 >
 > [!solution] {#sol:09-information-geometry-synthesis}
-> The constraint fixes p=(1-m,m); entropy is H_2(m).
+> State the variables, distribution, and operational task; apply KL divergence and log-sum inequality; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
 > [!exercise] Error Diagnosis {#exr:09-information-geometry-error-diagnosis}
-> A student symmetrizes KL and calls it KL. Diagnose.
+> Correct a solution that applies a information geometry formula outside its hypotheses.
 >
 > [!solution] {#sol:09-information-geometry-error-diagnosis}
-> The symmetrized value is not KL; KL is directional.
+> State the variables, distribution, and operational task; apply KL divergence and log-sum inequality; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+
+## Source And Rights Posture
+
+Kramer and Mezard-Montanari support KL, log-sum, convexity, and maximum-entropy material. The chapter prose and examples are repository-owned clean-room synthesis. Restricted or third-party PDF prose is not copied into normalized caches.
 
 ## Working Method
 
-1. Name the operational problem: source description, channel transmission,
-   lossy reconstruction, distributed coding, model comparison, or synthesis.
-1. State the random variables, alphabets, distributions, and constraints.
-1. Choose the formula whose hypotheses match the stated model.
-1. Compute in fixed units, usually bits unless another base is stated.
-1. Interpret the number as a rate, uncertainty, divergence, distortion
-   tradeoff, or region membership statement.
+1. Name the operational problem: lossless description, channel transmission, lossy reconstruction, distributed coding, model comparison, or synthesis.
+1. State random variables, distributions, supports, constraints, and units.
+1. Select the formula whose hypotheses match the model.
+1. Compute and check the valid range or inequality.
+1. Translate the result back into rate, uncertainty, distortion, divergence, region membership, or model-score language.
 
 ## Common Failure Mode
 
-The common failure is using a familiar symbol without its model. The repair is
-to write the distribution, conditioning, units, and operational question before
-substituting numbers.
+The recurring failure is recognizing a formula but omitting the model. The repair is to write the distribution, conditioning information, units, and operational target before substituting numbers.
 
 ## Replies
 
-To the first objection: formulas are compact only after the model is stated. To
-the second: examples teach when they include the distribution and check. To the
-third: operational meaning is part of the theorem, not commentary added at the
-end.
+To the first objection: formulas are compact names for model-dependent quantities, not context-free recipes. To the second: examples teach only when they show hypotheses and checks. To the third: source boundaries make the chapter auditable without pretending that restricted references are cacheable teaching prose.

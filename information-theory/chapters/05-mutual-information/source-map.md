@@ -1,9 +1,7 @@
 # Source Map
 
-- Clean-room gate source: `information-theory-repo-derived` section 5.
-- Teaching sources checked through `docs/information-theory-source-notes.md`:
-- MacKay ITILA Ch 9.
-- Kramer Graz Ch 1.8-1.9.
-- Mezard-Montanari Part A Ch 1.8.
-- Load-bearing topics: MI formulas, KL form, entropy identities, conditional MI, independence, data processing, Fano, Pinsker.
-- Rights status: repository-owned synthesis. No restricted prose copied. PDF sources were used as boundary and topic checks through local notes, not as copied text.
+- Clean-room gate source: `information-theory-repo-derived` §5.
+- Boundary source checks: Kramer and Mezard-Montanari support identities and inequalities; MacKay connects MI to coding and inference.
+- Load-bearing topics: MI identities, KL form, conditional MI, data processing, Fano posture, Pinsker posture, table computation, independence checks.
+- Metadata alignment: chapter frontmatter, `coverage-matrix.yaml`, and `docs/summa-information-theory-source-notes.md` all use `information-theory-repo-derived` §5 as the auditable source token.
+- Rights status: repository-owned synthesis. Shannon, MacKay, Kramer, and Mezard-Montanari references remain boundary checks through local notes/PDF presence. No restricted prose cache is claimed.

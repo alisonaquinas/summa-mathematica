@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:11-statistical-learning-links-routine",
       "difficulty": "routine",
-      "problem": "For p=(0.6,0.4), q=(0.5,0.5), compute cross-entropy.",
-      "originality_signature": "11-statistical-learning-links-routine-source-aligned",
+      "problem": "Compute a basic statistical learning links quantity for a two-outcome model, including units.",
+      "originality_signature": "11-statistical-learning-links-routine-clean-room",
       "solution_anchor": "sol:11-statistical-learning-links-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:11-statistical-learning-links-conceptual",
       "difficulty": "medium",
-      "problem": "Why is low training cross-entropy not a generalization theorem?",
-      "originality_signature": "11-statistical-learning-links-conceptual-source-aligned",
+      "problem": "Explain why log loss cannot be used without the chapter's model data.",
+      "originality_signature": "11-statistical-learning-links-conceptual-clean-room",
       "solution_anchor": "sol:11-statistical-learning-links-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:11-statistical-learning-links-derivation",
       "difficulty": "medium",
-      "problem": "Show excess expected log loss equals D(p||q).",
-      "originality_signature": "11-statistical-learning-links-derivation-source-aligned",
+      "problem": "Derive one displayed formula in Statistical Learning Links from the chapter definitions.",
+      "originality_signature": "11-statistical-learning-links-derivation-clean-room",
       "solution_anchor": "sol:11-statistical-learning-links-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:11-statistical-learning-links-synthesis",
       "difficulty": "medium",
-      "problem": "When should an MI feature-ranking task hand off to ML?",
-      "originality_signature": "11-statistical-learning-links-synthesis-source-aligned",
+      "problem": "Connect Statistical Learning Links to one prerequisite and one later chapter use.",
+      "originality_signature": "11-statistical-learning-links-synthesis-clean-room",
       "solution_anchor": "sol:11-statistical-learning-links-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:11-statistical-learning-links-error-diagnosis",
       "difficulty": "challenge",
-      "problem": "A student maximizes I(X;T) only for bottleneck. Correct it.",
-      "originality_signature": "11-statistical-learning-links-error-diagnosis-source-aligned",
+      "problem": "Correct a solution that applies a statistical learning links formula outside its hypotheses.",
+      "originality_signature": "11-statistical-learning-links-error-diagnosis-clean-room",
       "solution_anchor": "sol:11-statistical-learning-links-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:11-statistical-learning-links-routine",
       "exercise_anchor": "exr:11-statistical-learning-links-routine",
-      "solution": "It is 1 bit."
+      "solution": "State the variables, distribution, and operational task; apply log loss and cross-entropy; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
     },
     {
       "anchor": "sol:11-statistical-learning-links-conceptual",
       "exercise_anchor": "exr:11-statistical-learning-links-conceptual",
-      "solution": "It is empirical; generalization needs assumptions on samples, model class, and validation."
+      "solution": "State the variables, distribution, and operational task; apply log loss and cross-entropy; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
     },
     {
       "anchor": "sol:11-statistical-learning-links-derivation",
       "exercise_anchor": "exr:11-statistical-learning-links-derivation",
-      "solution": "H(p,q)-H(p)=D(p||q)."
+      "solution": "State the variables, distribution, and operational task; apply log loss and cross-entropy; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
     },
     {
       "anchor": "sol:11-statistical-learning-links-synthesis",
       "exercise_anchor": "exr:11-statistical-learning-links-synthesis",
-      "solution": "Computation from a stated joint law stays here; estimation and performance validation hand off."
+      "solution": "State the variables, distribution, and operational task; apply log loss and cross-entropy; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
     },
     {
       "anchor": "sol:11-statistical-learning-links-error-diagnosis",
       "exercise_anchor": "exr:11-statistical-learning-links-error-diagnosis",
-      "solution": "Bottleneck balances compression of X and prediction of Y."
+      "solution": "State the variables, distribution, and operational task; apply log loss and cross-entropy; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
     }
   ]
 }

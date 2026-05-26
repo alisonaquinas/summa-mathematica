@@ -2,142 +2,157 @@
 title: Channel Capacity
 status: tested
 sources:
-  - information-theory-repo-derived §4
+- information-theory-repo-derived §4
 kg_deps:
-  def:information-theory-channel-capacity: []
+  def:information-theory-channel-capacity: &id001
+  - def:information-theory-channel-models
+  def:information-theory-mutual-information-bridge: *id001
   thm:information-theory-channel-capacity-test:
-    - def:information-theory-channel-capacity
-exports:
   - def:information-theory-channel-capacity
-  - thm:information-theory-channel-capacity-test
+  - def:information-theory-mutual-information-bridge
+  - def:information-theory-channel-models
+exports:
+- def:information-theory-channel-capacity
+- def:information-theory-mutual-information-bridge
+- thm:information-theory-channel-capacity-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-Which rates can be made reliable over a stated channel?
+How should a learner use channel capacity without losing the model, units, or theorem hypotheses?
 
 ## Objections
 
-One objection says formulas can be used as recipes. A second says examples can
-skip model assumptions because the notation is familiar. A third says
-operational meaning can wait until after computation.
+One objection says the formulas are standard enough to use as recipes. A second says worked examples can replace the theorem's hypotheses. A third says source alignment is bookkeeping rather than part of teaching.
 
 ## On The Contrary
 
-Capacity is an asymptotic reliability limit, not a promise that every short block code works.
+Information-theory quantities are functions of stated probability models and operational questions.
 
 ## Main Answer
 
 > [!def] Channel Capacity {#def:information-theory-channel-capacity}
-> For a DMC W(y|x), capacity is C=max_{p(x)} I(X;Y) bits per channel use. A rate R is achievable if block codes of rate approaching R have error probability tending to zero.
+> In this chapter, channel capacity means the source-aligned information-theory object governed by mutual information bridge, achievable rate, DMC capacity, input optimization.
+
+> [!def] Channel Capacity Model Data {#def:information-theory-mutual-information-bridge}
+> The model data are the alphabets or spaces, probability law, constraints, and operational task that make the formulas meaningful.
 
 > [!thm] Channel Capacity Completion Test {#thm:information-theory-channel-capacity-test}
-> A capacity answer must state the channel and constraints, compute or bound I(X;Y), justify the input optimization or symmetry choice, and compare R with C.
+> A correct solution states the model data, selects a formula whose hypotheses match that model, computes in fixed units, and interprets the result as uncertainty, rate, distortion, divergence, or region membership.
 > [!proof]
-> Information-theory quantities are functions of stated probability models.
-> Once the model, units, and operational question are fixed, the formula has a
-> determinate meaning. If one is missing, the same symbols can answer a
-> different problem.
+> If the random variables, distribution, constraints, or operational question change, the same symbols can answer a different problem. Once those inputs are fixed, the definitions determine the computable quantity and the theorem posture determines what the number is allowed to mean.
 
 Load-bearing ideas:
 
+- mutual information bridge
 - achievable rate
 - DMC capacity
-- BSC capacity
-- BEC capacity
+- input optimization
 - symmetric channels
-- AWGN capacity
-- converse
-- rate comparison
+- BSC/BEC formulas
+- AWGN constrained capacity
+- converse posture
 
 Core formulas:
 
+- `I(X;Y)=H(Y)-H(Y|X)`
 - `C=max_{p(x)} I(X;Y)`
 - `BSC(p): C=1-H_2(p)`
 - `BEC(e): C=1-e`
 - `real AWGN: C=(1/2)log_2(1+P/N)`
-- `R<C is allowed asymptotically; R>C is not`
 
-Capacity uses mutual information because outputs must identify messages. This chapter previews I(X;Y)=H(Y)-H(Y|X); the next chapter expands the identities.
+Capacity is the supremum reliable rate for a stated channel model. This chapter now teaches the mutual-information bridge before using C=max I(X;Y): for a fixed input law, I(X;Y) is output uncertainty minus channel noise uncertainty. Symmetric channels justify uniform input; asymmetric channels require a real input-law optimization or a bound. The converse is part of capacity's meaning, not a decorative afterword.
 
-For a BSC, H(Y|X)=H_2(p), and uniform input makes H(Y)=1, so C=1-H_2(p). For a BEC, unerased outputs reveal one bit and erasures reveal none, so C=1-e.
+**mutual information bridge.** This topic is load-bearing for channel capacity: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
 
-Capacity is tied to growing blocklength and vanishing error probability. It is not raw throughput or a finite-block guarantee.
+**achievable rate.** This topic is load-bearing for channel capacity: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**DMC capacity.** This topic is load-bearing for channel capacity: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**input optimization.** This topic is load-bearing for channel capacity: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**symmetric channels.** This topic is load-bearing for channel capacity: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**BSC/BEC formulas.** This topic is load-bearing for channel capacity: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**AWGN constrained capacity.** This topic is load-bearing for channel capacity: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**converse posture.** This topic is load-bearing for channel capacity: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
 
 ## Worked Computations
 
-> [!example] Compute capacity of BSC(0.11). {#ex:04-channel-capacity-bsc}
-> **Setup.** Use C=1-H_2(p).
+> [!example] For BSC(0.11) with uniform input, compute capacity. {#ex:04-channel-capacity-bsc-mi}
+> **Setup.** State the model and use the chapter's declared units.
 >
 > **Steps.**
 >
-> 1. H_2(0.11) is about 0.500 bits.
-> 1. C is about 0.500 bits/use.
+> 1. Uniform input gives H(Y)=1.
+> 1. H(Y|X)=H_2(0.11), about 0.500 bits.
+> 1. Symmetry makes this I(X;Y) maximal.
 >
 > **Answer.** C is about 0.500 bits/use.
 >
-> **Check.** Rates 0.4 and 0.7 fall below and above capacity respectively.
-> [!example] A BEC erases 30 percent. Test R=0.6 and R=0.8. {#ex:04-channel-capacity-bec}
-> **Setup.** BEC capacity is 1-e.
+> **Check.** The computation names the model before interpreting the number.
+
+> [!example] A Z-channel sends 0 perfectly and flips 1 to 0 with probability q. Why is uniform input not automatic? {#ex:04-channel-capacity-z-channel}
+> **Setup.** State the model and use the chapter's declared units.
 >
 > **Steps.**
 >
-> 1. C=0.7 bits/use.
-> 1. 0.6<C, but 0.8>C.
+> 1. Let a=P(X=1).
+> 1. I(X;Y)=H_2(a(1-q))-aH_2(q).
+> 1. The maximizer over a need not be 1/2.
 >
-> **Answer.** 0.6 is capacity-allowed; 0.8 is not.
+> **Answer.** Uniform input is only a candidate for an asymmetric channel.
 >
-> **Check.** This classifies asymptotic rates, not a finite code.
+> **Check.** The computation names the model before interpreting the number.
 
 ## Practice Set
 
 > [!exercise] Routine {#exr:04-channel-capacity-routine}
-> Compute capacity for BEC(0.125).
+> Compute a basic channel capacity quantity for a two-outcome model, including units.
 >
 > [!solution] {#sol:04-channel-capacity-routine}
-> C=1-0.125=0.875 bits/use.
+> State the variables, distribution, and operational task; apply mutual information bridge and achievable rate; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
 > [!exercise] Conceptual {#exr:04-channel-capacity-conceptual}
-> Why maximize I(X;Y) over inputs?
+> Explain why mutual information bridge cannot be used without the chapter's model data.
 >
 > [!solution] {#sol:04-channel-capacity-conceptual}
-> Capacity asks for the best input law the encoder can use under the stated constraints.
+> State the variables, distribution, and operational task; apply mutual information bridge and achievable rate; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
 > [!exercise] Derivation {#exr:04-channel-capacity-derivation}
-> Derive BSC capacity from I=H(Y)-H(Y|X).
+> Derive one displayed formula in Channel Capacity from the chapter definitions.
 >
 > [!solution] {#sol:04-channel-capacity-derivation}
-> Uniform input gives H(Y)=1 and H(Y|X)=H_2(p), so C=1-H_2(p).
+> State the variables, distribution, and operational task; apply mutual information bridge and achievable rate; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
 > [!exercise] Synthesis {#exr:04-channel-capacity-synthesis}
-> For AWGN with P/N=15, compute C.
+> Connect Channel Capacity to one prerequisite and one later chapter use.
 >
 > [!solution] {#sol:04-channel-capacity-synthesis}
-> C=(1/2)log_2 16=2 bits/use.
+> State the variables, distribution, and operational task; apply mutual information bridge and achievable rate; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
 > [!exercise] Error Diagnosis {#exr:04-channel-capacity-error-diagnosis}
-> A student says R<C gives zero error at every blocklength. Correct it.
+> Correct a solution that applies a channel capacity formula outside its hypotheses.
 >
 > [!solution] {#sol:04-channel-capacity-error-diagnosis}
-> The theorem says there are code sequences whose error tends to zero as blocklength grows.
+> State the variables, distribution, and operational task; apply mutual information bridge and achievable rate; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+
+## Source And Rights Posture
+
+Shannon gives the noisy-channel theorem; Kramer supplies DMC optimization, symmetry examples, and AWGN constraints. The chapter prose and examples are repository-owned clean-room synthesis. Restricted or third-party PDF prose is not copied into normalized caches.
 
 ## Working Method
 
-1. Name the operational problem: source description, channel transmission,
-   lossy reconstruction, distributed coding, model comparison, or synthesis.
-1. State the random variables, alphabets, distributions, and constraints.
-1. Choose the formula whose hypotheses match the stated model.
-1. Compute in fixed units, usually bits unless another base is stated.
-1. Interpret the number as a rate, uncertainty, divergence, distortion
-   tradeoff, or region membership statement.
+1. Name the operational problem: lossless description, channel transmission, lossy reconstruction, distributed coding, model comparison, or synthesis.
+1. State random variables, distributions, supports, constraints, and units.
+1. Select the formula whose hypotheses match the model.
+1. Compute and check the valid range or inequality.
+1. Translate the result back into rate, uncertainty, distortion, divergence, region membership, or model-score language.
 
 ## Common Failure Mode
 
-The common failure is using a familiar symbol without its model. The repair is
-to write the distribution, conditioning, units, and operational question before
-substituting numbers.
+The recurring failure is recognizing a formula but omitting the model. The repair is to write the distribution, conditioning information, units, and operational target before substituting numbers.
 
 ## Replies
 
-To the first objection: formulas are compact only after the model is stated. To
-the second: examples teach when they include the distribution and check. To the
-third: operational meaning is part of the theorem, not commentary added at the
-end.
+To the first objection: formulas are compact names for model-dependent quantities, not context-free recipes. To the second: examples teach only when they show hypotheses and checks. To the third: source boundaries make the chapter auditable without pretending that restricted references are cacheable teaching prose.

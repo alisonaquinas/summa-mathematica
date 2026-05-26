@@ -1,29 +1,51 @@
 {
   "chapter": "10-network-information",
+  "title": "Network Information",
   "definitions": [
     {
       "id": "def:information-theory-network-information",
-      "deps": []
+      "deps": [
+        "def:information-theory-entropy",
+        "def:information-theory-mutual-information"
+      ]
+    },
+    {
+      "id": "def:information-theory-network-information-region",
+      "deps": [
+        "def:information-theory-entropy",
+        "def:information-theory-mutual-information"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:information-theory-network-information-test",
       "deps": [
-        "def:information-theory-network-information"
+        "def:information-theory-network-information",
+        "def:information-theory-network-information-region",
+        "def:information-theory-entropy",
+        "def:information-theory-mutual-information"
       ]
     }
   ],
+  "dependencies": [
+    "def:information-theory-entropy",
+    "def:information-theory-mutual-information"
+  ],
   "exports": [
     "def:information-theory-network-information",
+    "def:information-theory-network-information-region",
     "thm:information-theory-network-information-test"
   ],
-  "title": "Network Information",
   "teaching_topics": [
-    "Slepian-Wolf region",
-    "MAC region",
-    "rate tuple",
-    "sum-rate constraint"
+    "Slepian-Wolf",
+    "correlated sources",
+    "joint-law entropy calculation",
+    "MAC fixed-input region",
+    "capacity-region union",
+    "convexification",
+    "time sharing",
+    "network-model discipline"
   ],
-  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, and source-map.md."
+  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, source-map.md, and chapter-specific Aquinas review."
 }

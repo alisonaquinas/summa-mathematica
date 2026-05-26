@@ -1,25 +1,26 @@
 [
   {
-    "id": "ex:05-mutual-information-table",
-    "problem": "Compute I(X;Y) for p(0,0)=0.4, p(0,1)=0.1, p(1,0)=0.1, p(1,1)=0.4.",
-    "setup": "Both marginals are fair.",
+    "id": "ex:05-mutual-information-joint-table",
+    "problem": "Let P(0,0)=P(1,1)=0.4 and P(0,1)=P(1,0)=0.1. Compute I.",
+    "setup": "State the model and use the chapter's declared units.",
     "steps": [
-      "Use sum p log_2(p/0.25).",
-      "Two 0.4 cells and two 0.1 cells give about 0.278 bits."
+      "Both marginals are uniform.",
+      "Use sum p log_2[p/(p_Xp_Y)] over four cells.",
+      "The value is about 0.278 bits."
     ],
     "answer": "I(X;Y) is about 0.278 bits.",
-    "check": "Positive association gives positive MI below one bit."
+    "check": "The computation names the model before interpreting the number."
   },
   {
-    "id": "ex:05-mutual-information-bec",
-    "problem": "A fair bit goes through BEC(0.25). Compute I(X;Y).",
-    "setup": "Use I=H(X)-H(X|Y).",
+    "id": "ex:05-mutual-information-data-processing",
+    "problem": "If X -> Y -> Z and I(X;Y)=0.6, can I(X;Z)=0.9?",
+    "setup": "State the model and use the chapter's declared units.",
     "steps": [
-      "H(X)=1.",
-      "Erasure leaves 1 bit with probability 0.25.",
-      "H(X|Y)=0.25."
+      "The Markov chain authorizes data processing.",
+      "Data processing gives I(X;Z)<=I(X;Y).",
+      "0.9 exceeds 0.6."
     ],
-    "answer": "I(X;Y)=0.75 bit.",
-    "check": "This equals BEC capacity for fair input."
+    "answer": "No, not under that Markov model.",
+    "check": "The computation names the model before interpreting the number."
   }
 ]

@@ -1,6 +1,6 @@
 # Book test report — `information-theory`
 
-**Generated:** 2026-05-24T22:04:35+00:00
+**Generated:** 2026-05-26T13:46:48+00:00
 
 ## Gate A (build/render)
 
@@ -97,14 +97,9 @@ All checks passed.
 
 | source | listed in book? | referenced by chapters | load-bearing covered? |
 |--------|----------------|----------------------|----------------------|
-| information-theory-repo-derived | yes | yes | n/a |
-
-## Warnings
-- WARNING: no source-notes file found for family 'summa-information-theory' (expected summa-information-theory-source-notes.md); skipping load-bearing check
+| information-theory-repo-derived | yes | yes | yes |
 
 All checks passed.
-
-WARNING: no source-notes file found for family 'summa-information-theory' (expected summa-information-theory-source-notes.md); skipping load-bearing check
 ```
 
 ## Aquinas Style

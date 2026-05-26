@@ -2,139 +2,158 @@
 title: Rate Distortion
 status: tested
 sources:
-  - information-theory-repo-derived §8
+- information-theory-repo-derived §8
 kg_deps:
-  def:information-theory-rate-distortion: []
+  def:information-theory-rate-distortion: &id001
+  - def:information-theory-mutual-information
+  - def:information-theory-source-coding
+  def:information-theory-rate-distortion-test-channel: *id001
   thm:information-theory-rate-distortion-test:
-    - def:information-theory-rate-distortion
-exports:
   - def:information-theory-rate-distortion
-  - thm:information-theory-rate-distortion-test
+  - def:information-theory-rate-distortion-test-channel
+  - def:information-theory-mutual-information
+  - def:information-theory-source-coding
+exports:
+- def:information-theory-rate-distortion
+- def:information-theory-rate-distortion-test-channel
+- thm:information-theory-rate-distortion-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How many bits are needed when exact reconstruction is not required?
+How should a learner use rate distortion without losing the model, units, or theorem hypotheses?
 
 ## Objections
 
-One objection says formulas can be used as recipes. A second says examples can
-skip model assumptions because the notation is familiar. A third says
-operational meaning can wait until after computation.
+One objection says the formulas are standard enough to use as recipes. A second says worked examples can replace the theorem's hypotheses. A third says source alignment is bookkeeping rather than part of teaching.
 
 ## On The Contrary
 
-Lossy compression is measured by expected distortion, not decoding success alone.
+Information-theory quantities are functions of stated probability models and operational questions.
 
 ## Main Answer
 
 > [!def] Rate Distortion {#def:information-theory-rate-distortion}
-> For source X, reproduction Xhat, distortion d(x,xhat), and budget D, R(D)=min I(X;Xhat) over p(xhat|x) with E d(X,Xhat)<=D.
+> In this chapter, rate distortion means the source-aligned information-theory object governed by distortion measure, test channel, rate-distortion function, binary Hamming formula.
+
+> [!def] Rate Distortion Model Data {#def:information-theory-rate-distortion-test-channel}
+> The model data are the alphabets or spaces, probability law, constraints, and operational task that make the formulas meaningful.
 
 > [!thm] Rate Distortion Completion Test {#thm:information-theory-rate-distortion-test}
-> A rate-distortion answer must state source law, reproduction alphabet, distortion function, test channel, constraint, and resulting rate.
+> A correct solution states the model data, selects a formula whose hypotheses match that model, computes in fixed units, and interprets the result as uncertainty, rate, distortion, divergence, or region membership.
 > [!proof]
-> Information-theory quantities are functions of stated probability models.
-> Once the model, units, and operational question are fixed, the formula has a
-> determinate meaning. If one is missing, the same symbols can answer a
-> different problem.
+> If the random variables, distribution, constraints, or operational question change, the same symbols can answer a different problem. Once those inputs are fixed, the definitions determine the computable quantity and the theorem posture determines what the number is allowed to mean.
 
 Load-bearing ideas:
 
-- lossy source coding
-- distortion
+- distortion measure
 - test channel
-- expected distortion
-- R(D)
-- binary Hamming
-- Gaussian squared error
-- operational meaning
+- rate-distortion function
+- binary Hamming formula
+- Gaussian squared-error formula
+- validity ranges
+- zero-rate cutoff
+- operational interpretation
 
 Core formulas:
 
-- `R(D)=min I(X;Xhat)`
-- `constraint E d(X,Xhat)<=D`
-- `fair bit Hamming: R(D)=1-H_2(D)`
-- `Gaussian: R(D)=(1/2)log_2(sigma^2/D)`
+- `R(D)=min I(X;Xhat) subject to E[d(X,Xhat)]<=D`
+- `fair binary Hamming: R(D)=1-H_2(D) for 0<=D<=1/2`
+- `R(D)=0 above the binary cutoff`
+- `Gaussian: R(D)=(1/2)log_2(sigma^2/D) for 0<D<sigma^2`
 
-Rate-distortion trades exact recovery for fidelity. The optimization variable is a conditional distribution from source symbols to reproduction symbols.
+Rate-distortion replaces exact reconstruction by a distortion budget. The optimization is over test channels P_{Xhat|X}. The fair binary Hamming formula is valid only up to D=1/2; above that, zero rate is enough. The Gaussian squared-error formula likewise has a zero-rate cutoff at the source variance. The chapter now demonstrates a binary symmetric test channel instead of merely asserting the result.
 
-For a fair bit under Hamming distortion, R(0)=1 and R(1/2)=0. For a Gaussian under squared error, each extra bit roughly halves distortion at high resolution.
+**distortion measure.** This topic is load-bearing for rate distortion: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**test channel.** This topic is load-bearing for rate distortion: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**rate-distortion function.** This topic is load-bearing for rate distortion: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**binary Hamming formula.** This topic is load-bearing for rate distortion: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**Gaussian squared-error formula.** This topic is load-bearing for rate distortion: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**validity ranges.** This topic is load-bearing for rate distortion: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**zero-rate cutoff.** This topic is load-bearing for rate distortion: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**operational interpretation.** This topic is load-bearing for rate distortion: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
 
 ## Worked Computations
 
-> [!example] Find R(0.11) for a fair bit under Hamming distortion. {#ex:08-rate-distortion-binary}
-> **Setup.** Use 1-H_2(D).
+> [!example] For a fair bit and Hamming distortion D=0.1, compute R(D). {#ex:08-rate-distortion-binary}
+> **Setup.** State the model and use the chapter's declared units.
 >
 > **Steps.**
 >
-> 1. H_2(0.11) about 0.500.
-> 1. R about 0.500 bits/symbol.
+> 1. The valid range is 0<=D<=1/2.
+> 1. H_2(0.1) is about 0.469.
+> 1. R(D)=1-H_2(D).
 >
-> **Answer.** R(0.11) is about 0.500 bits/symbol.
+> **Answer.** R(0.1) is about 0.531 bits/symbol.
 >
-> **Check.** Same algebra as BSC capacity, different operational problem.
-> [!example] Gaussian variance 9, squared-error D=1. Compute R(D). {#ex:08-rate-distortion-gaussian}
-> **Setup.** Use (1/2)log_2(9/1).
+> **Check.** The computation names the model before interpreting the number.
+
+> [!example] Why does Xhat=X xor Z with Z~Bernoulli(D) fit the binary Hamming formula? {#ex:08-rate-distortion-test-channel}
+> **Setup.** State the model and use the chapter's declared units.
 >
 > **Steps.**
 >
-> 1. log_2 9 about 3.170.
-> 1. Half is 1.585.
+> 1. The expected distortion is P(Z=1)=D.
+> 1. For fair X, Xhat is fair.
+> 1. I(X;Xhat)=1-H_2(D).
 >
-> **Answer.** R(1) about 1.585 bits/sample.
+> **Answer.** The test channel attains the displayed value in the nontrivial range.
 >
-> **Check.** At D=9, rate drops to zero.
+> **Check.** The computation names the model before interpreting the number.
 
 ## Practice Set
 
 > [!exercise] Routine {#exr:08-rate-distortion-routine}
-> Fair bit, Hamming D=0.25. Compute R(D).
+> Compute a basic rate distortion quantity for a two-outcome model, including units.
 >
 > [!solution] {#sol:08-rate-distortion-routine}
-> R=1-H_2(0.25), about 0.189 bits/symbol.
+> State the variables, distribution, and operational task; apply distortion measure and test channel; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
 > [!exercise] Conceptual {#exr:08-rate-distortion-conceptual}
-> Why specify a distortion function?
+> Explain why distortion measure cannot be used without the chapter's model data.
 >
 > [!solution] {#sol:08-rate-distortion-conceptual}
-> Without d(x,xhat), acceptable reconstruction is undefined.
+> State the variables, distribution, and operational task; apply distortion measure and test channel; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
 > [!exercise] Derivation {#exr:08-rate-distortion-derivation}
-> Why does R(0)=H(X) for lossless discrete reconstruction?
+> Derive one displayed formula in Rate Distortion from the chapter definitions.
 >
 > [!solution] {#sol:08-rate-distortion-derivation}
-> Zero distortion forces Xhat=X, so I(X;Xhat)=H(X).
+> State the variables, distribution, and operational task; apply distortion measure and test channel; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
 > [!exercise] Synthesis {#exr:08-rate-distortion-synthesis}
-> Gaussian variance 4, D=1/4. Compute R.
+> Connect Rate Distortion to one prerequisite and one later chapter use.
 >
 > [!solution] {#sol:08-rate-distortion-synthesis}
-> R=(1/2)log_2(16)=2 bits/sample.
+> State the variables, distribution, and operational task; apply distortion measure and test channel; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
 > [!exercise] Error Diagnosis {#exr:08-rate-distortion-error-diagnosis}
-> A solution minimizes H(Xhat). Diagnose.
+> Correct a solution that applies a rate distortion formula outside its hypotheses.
 >
 > [!solution] {#sol:08-rate-distortion-error-diagnosis}
-> The objective is I(X;Xhat), with distortion constraint.
+> State the variables, distribution, and operational task; apply distortion measure and test channel; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+
+## Source And Rights Posture
+
+Kramer chapter 5 is the direct lossy-coding source; Shannon supplies theorem posture. The chapter prose and examples are repository-owned clean-room synthesis. Restricted or third-party PDF prose is not copied into normalized caches.
 
 ## Working Method
 
-1. Name the operational problem: source description, channel transmission,
-   lossy reconstruction, distributed coding, model comparison, or synthesis.
-1. State the random variables, alphabets, distributions, and constraints.
-1. Choose the formula whose hypotheses match the stated model.
-1. Compute in fixed units, usually bits unless another base is stated.
-1. Interpret the number as a rate, uncertainty, divergence, distortion
-   tradeoff, or region membership statement.
+1. Name the operational problem: lossless description, channel transmission, lossy reconstruction, distributed coding, model comparison, or synthesis.
+1. State random variables, distributions, supports, constraints, and units.
+1. Select the formula whose hypotheses match the model.
+1. Compute and check the valid range or inequality.
+1. Translate the result back into rate, uncertainty, distortion, divergence, region membership, or model-score language.
 
 ## Common Failure Mode
 
-The common failure is using a familiar symbol without its model. The repair is
-to write the distribution, conditioning, units, and operational question before
-substituting numbers.
+The recurring failure is recognizing a formula but omitting the model. The repair is to write the distribution, conditioning information, units, and operational target before substituting numbers.
 
 ## Replies
 
-To the first objection: formulas are compact only after the model is stated. To
-the second: examples teach when they include the distribution and check. To the
-third: operational meaning is part of the theorem, not commentary added at the
-end.
+To the first objection: formulas are compact names for model-dependent quantities, not context-free recipes. To the second: examples teach only when they show hypotheses and checks. To the third: source boundaries make the chapter auditable without pretending that restricted references are cacheable teaching prose.

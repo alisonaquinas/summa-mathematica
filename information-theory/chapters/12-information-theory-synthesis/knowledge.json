@@ -1,29 +1,55 @@
 {
   "chapter": "12-information-theory-synthesis",
+  "title": "Information Theory Synthesis",
   "definitions": [
     {
       "id": "def:information-theory-information-theory-synthesis",
-      "deps": []
+      "deps": [
+        "def:information-theory-channel-capacity",
+        "def:information-theory-rate-distortion",
+        "def:information-theory-network-information"
+      ]
+    },
+    {
+      "id": "def:information-theory-information-theory-synthesis-model",
+      "deps": [
+        "def:information-theory-channel-capacity",
+        "def:information-theory-rate-distortion",
+        "def:information-theory-network-information"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:information-theory-information-theory-synthesis-test",
       "deps": [
-        "def:information-theory-information-theory-synthesis"
+        "def:information-theory-information-theory-synthesis",
+        "def:information-theory-information-theory-synthesis-model",
+        "def:information-theory-channel-capacity",
+        "def:information-theory-rate-distortion",
+        "def:information-theory-network-information"
       ]
     }
   ],
+  "dependencies": [
+    "def:information-theory-channel-capacity",
+    "def:information-theory-rate-distortion",
+    "def:information-theory-network-information"
+  ],
   "exports": [
     "def:information-theory-information-theory-synthesis",
+    "def:information-theory-information-theory-synthesis-model",
     "thm:information-theory-information-theory-synthesis-test"
   ],
-  "title": "Information Theory Synthesis",
   "teaching_topics": [
-    "problem classification",
-    "formula map",
-    "source-channel separation",
-    "mixed diagnosis"
+    "dependency graph",
+    "formula table",
+    "tool routing",
+    "unit conversion",
+    "source/channel separation",
+    "lossy versus lossless",
+    "network regions",
+    "learning boundary"
   ],
-  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, and source-map.md."
+  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, source-map.md, and chapter-specific Aquinas review."
 }

@@ -1,27 +1,26 @@
 [
   {
     "id": "ex:02-source-coding-huffman",
-    "problem": "Build a Huffman code for A:0.4, B:0.3, C:0.2, D:0.1.",
-    "setup": "Merge least probabilities.",
+    "problem": "Build Huffman lengths for probabilities 1/2, 1/4, 1/8, 1/8.",
+    "setup": "State the model and use the chapter's declared units.",
     "steps": [
-      "Merge D and C to 0.3.",
-      "Merge that node with B to 0.6.",
-      "Merge with A. One code is A=0, B=10, C=111, D=110.",
-      "L=0.4*1+0.3*2+0.2*3+0.1*3=1.9 bits."
+      "Merge 1/8 and 1/8 into 1/4.",
+      "Merge the two 1/4 nodes into 1/2.",
+      "Merge the two 1/2 nodes at the root, giving lengths 1, 2, 3, 3."
     ],
-    "answer": "A valid Huffman code has expected length 1.9 bits/symbol.",
-    "check": "Entropy is about 1.846 bits, so H <= L < H+1."
+    "answer": "One optimal expected length is 1.75 bits.",
+    "check": "The computation names the model before interpreting the number."
   },
   {
     "id": "ex:02-source-coding-kraft",
-    "problem": "Can lengths (1,2,3,3) be binary prefix-free lengths?",
-    "setup": "Apply Kraft.",
+    "problem": "Can lengths 1, 2, 2, 3 form a binary prefix code?",
+    "setup": "State the model and use the chapter's declared units.",
     "steps": [
-      "Compute 2^{-1}+2^{-2}+2^{-3}+2^{-3}.",
-      "The sum is 1.",
-      "A complete binary prefix tree exists."
+      "Compute the Kraft sum.",
+      "1/2+1/4+1/4+1/8=9/8.",
+      "The sum exceeds one."
     ],
-    "answer": "Yes.",
-    "check": "Saturating Kraft means complete, not invalid."
+    "answer": "No binary prefix code has those lengths.",
+    "check": "The computation names the model before interpreting the number."
   }
 ]

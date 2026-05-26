@@ -1,24 +1,26 @@
 [
   {
-    "id": "ex:04-channel-capacity-bsc",
-    "problem": "Compute capacity of BSC(0.11).",
-    "setup": "Use C=1-H_2(p).",
+    "id": "ex:04-channel-capacity-bsc-mi",
+    "problem": "For BSC(0.11) with uniform input, compute capacity.",
+    "setup": "State the model and use the chapter's declared units.",
     "steps": [
-      "H_2(0.11) is about 0.500 bits.",
-      "C is about 0.500 bits/use."
+      "Uniform input gives H(Y)=1.",
+      "H(Y|X)=H_2(0.11), about 0.500 bits.",
+      "Symmetry makes this I(X;Y) maximal."
     ],
     "answer": "C is about 0.500 bits/use.",
-    "check": "Rates 0.4 and 0.7 fall below and above capacity respectively."
+    "check": "The computation names the model before interpreting the number."
   },
   {
-    "id": "ex:04-channel-capacity-bec",
-    "problem": "A BEC erases 30 percent. Test R=0.6 and R=0.8.",
-    "setup": "BEC capacity is 1-e.",
+    "id": "ex:04-channel-capacity-z-channel",
+    "problem": "A Z-channel sends 0 perfectly and flips 1 to 0 with probability q. Why is uniform input not automatic?",
+    "setup": "State the model and use the chapter's declared units.",
     "steps": [
-      "C=0.7 bits/use.",
-      "0.6<C, but 0.8>C."
+      "Let a=P(X=1).",
+      "I(X;Y)=H_2(a(1-q))-aH_2(q).",
+      "The maximizer over a need not be 1/2."
     ],
-    "answer": "0.6 is capacity-allowed; 0.8 is not.",
-    "check": "This classifies asymptotic rates, not a finite code."
+    "answer": "Uniform input is only a candidate for an asymmetric channel.",
+    "check": "The computation names the model before interpreting the number."
   }
 ]

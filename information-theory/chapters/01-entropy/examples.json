@@ -1,26 +1,26 @@
 [
   {
     "id": "ex:01-entropy-loaded-die",
-    "problem": "A die has p(1)=1/2 and p(2)=...=p(6)=1/10. Compute H(X) in bits.",
-    "setup": "Use H(X)=-sum p log_2 p.",
+    "problem": "A die has probabilities 1/2, 1/4, 1/8, 1/16, 1/32, 1/32. Find H.",
+    "setup": "State the model and use the chapter's declared units.",
     "steps": [
-      "Face 1 contributes 0.5.",
-      "Each other face contributes 0.1 log_2 10, about 0.3322.",
-      "Total is 0.5+5(0.3322)=2.161 bits."
+      "Compute each contribution -p log_2 p.",
+      "The contributions are 1/2, 1/2, 3/8, 1/4, 5/32, 5/32.",
+      "The total is 31/16=1.9375 bits."
     ],
-    "answer": "H(X) is about 2.161 bits.",
-    "check": "It is below log_2 6 because the distribution is uneven."
+    "answer": "H=1.9375 bits.",
+    "check": "The computation names the model before interpreting the number."
   },
   {
-    "id": "ex:01-entropy-conditional",
-    "problem": "Let Y be a fair bit and X=Y with probability 3/4, flipped with probability 1/4. Find H(X|Y).",
-    "setup": "Given Y, X has error probability 1/4.",
+    "id": "ex:01-entropy-markov-rate",
+    "problem": "A binary Markov chain flips with probability 0.1. Find the stationary entropy rate.",
+    "setup": "State the model and use the chapter's declared units.",
     "steps": [
-      "For each y, X has masses 3/4 and 1/4.",
-      "H(X|Y=y)=H_2(1/4).",
-      "H_2(1/4) is about 0.811 bits."
+      "Given the current state, only the flip decision is uncertain.",
+      "The next-symbol uncertainty is H_2(0.1).",
+      "H_2(0.1) is about 0.469 bits."
     ],
-    "answer": "H(X|Y) is about 0.811 bits.",
-    "check": "Since X is fair, H(X)=1 bit, so conditioning reduced uncertainty."
+    "answer": "The entropy rate is about 0.469 bits/symbol.",
+    "check": "The computation names the model before interpreting the number."
   }
 ]

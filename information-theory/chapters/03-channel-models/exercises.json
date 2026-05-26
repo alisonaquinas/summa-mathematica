@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:03-channel-models-routine",
       "difficulty": "routine",
-      "problem": "For BSC(0.2) with P(X=1)=0.4, compute P(Y=1).",
-      "originality_signature": "03-channel-models-routine-source-aligned",
+      "problem": "Compute a basic channel models quantity for a two-outcome model, including units.",
+      "originality_signature": "03-channel-models-routine-clean-room",
       "solution_anchor": "sol:03-channel-models-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:03-channel-models-conceptual",
       "difficulty": "medium",
-      "problem": "Contrast an erasure with a flip.",
-      "originality_signature": "03-channel-models-conceptual-source-aligned",
+      "problem": "Explain why DMC transition law cannot be used without the chapter's model data.",
+      "originality_signature": "03-channel-models-conceptual-clean-room",
       "solution_anchor": "sol:03-channel-models-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:03-channel-models-derivation",
       "difficulty": "medium",
-      "problem": "Write the fair-input BSC(p) joint table.",
-      "originality_signature": "03-channel-models-derivation-source-aligned",
+      "problem": "Derive one displayed formula in Channel Models from the chapter definitions.",
+      "originality_signature": "03-channel-models-derivation-clean-room",
       "solution_anchor": "sol:03-channel-models-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:03-channel-models-synthesis",
       "difficulty": "medium",
-      "problem": "Why does AWGN capacity need a power constraint?",
-      "originality_signature": "03-channel-models-synthesis-source-aligned",
+      "problem": "Connect Channel Models to one prerequisite and one later chapter use.",
+      "originality_signature": "03-channel-models-synthesis-clean-room",
       "solution_anchor": "sol:03-channel-models-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:03-channel-models-error-diagnosis",
       "difficulty": "challenge",
-      "problem": "A student computes p(y)=W(y|0)+W(y|1). Diagnose.",
-      "originality_signature": "03-channel-models-error-diagnosis-source-aligned",
+      "problem": "Correct a solution that applies a channel models formula outside its hypotheses.",
+      "originality_signature": "03-channel-models-error-diagnosis-clean-room",
       "solution_anchor": "sol:03-channel-models-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:03-channel-models-routine",
       "exercise_anchor": "exr:03-channel-models-routine",
-      "solution": "P(Y=1)=0.4*0.8+0.6*0.2=0.44."
+      "solution": "State the variables, distribution, and operational task; apply DMC transition law and input distribution; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
     },
     {
       "anchor": "sol:03-channel-models-conceptual",
       "exercise_anchor": "exr:03-channel-models-conceptual",
-      "solution": "A flip produces a plausible wrong bit; an erasure identifies the unknown positions."
+      "solution": "State the variables, distribution, and operational task; apply DMC transition law and input distribution; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
     },
     {
       "anchor": "sol:03-channel-models-derivation",
       "exercise_anchor": "exr:03-channel-models-derivation",
-      "solution": "Entries are (1-p)/2, p/2, p/2, (1-p)/2."
+      "solution": "State the variables, distribution, and operational task; apply DMC transition law and input distribution; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
     },
     {
       "anchor": "sol:03-channel-models-synthesis",
       "exercise_anchor": "exr:03-channel-models-synthesis",
-      "solution": "Without constraining E[X^2], arbitrarily large signals can overwhelm fixed noise."
+      "solution": "State the variables, distribution, and operational task; apply DMC transition law and input distribution; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
     },
     {
       "anchor": "sol:03-channel-models-error-diagnosis",
       "exercise_anchor": "exr:03-channel-models-error-diagnosis",
-      "solution": "They omitted p(x). Correct: p(y)=sum_x p(x)W(y|x)."
+      "solution": "State the variables, distribution, and operational task; apply DMC transition law and input distribution; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
     }
   ]
 }

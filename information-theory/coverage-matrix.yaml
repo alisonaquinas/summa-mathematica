@@ -5,7 +5,8 @@ sources:
 topics:
 - id: topic-entropy
   source: information-theory-repo-derived
-  source_note: Repo-derived source records the teaching intent for Entropy.
+  source_note: Clean-room section §1 covers Entropy and was checked against documented
+    boundary notes without copying restricted prose.
   status: covered
   required: true
   source_use: conceptual-spine
@@ -14,7 +15,8 @@ topics:
   - 01-entropy#thm:information-theory-entropy-test
 - id: topic-source-coding
   source: information-theory-repo-derived
-  source_note: Repo-derived source records the teaching intent for Source Coding.
+  source_note: Clean-room section §2 covers Source Coding and was checked against
+    documented boundary notes without copying restricted prose.
   status: covered
   required: true
   source_use: conceptual-spine
@@ -23,7 +25,8 @@ topics:
   - 02-source-coding#thm:information-theory-source-coding-test
 - id: topic-channel-models
   source: information-theory-repo-derived
-  source_note: Repo-derived source records the teaching intent for Channel Models.
+  source_note: Clean-room section §3 covers Channel Models and was checked against
+    documented boundary notes without copying restricted prose.
   status: covered
   required: true
   source_use: conceptual-spine
@@ -32,7 +35,8 @@ topics:
   - 03-channel-models#thm:information-theory-channel-models-test
 - id: topic-channel-capacity
   source: information-theory-repo-derived
-  source_note: Repo-derived source records the teaching intent for Channel Capacity.
+  source_note: Clean-room section §4 covers Channel Capacity and was checked against
+    documented boundary notes without copying restricted prose.
   status: covered
   required: true
   source_use: conceptual-spine
@@ -41,7 +45,8 @@ topics:
   - 04-channel-capacity#thm:information-theory-channel-capacity-test
 - id: topic-mutual-information
   source: information-theory-repo-derived
-  source_note: Repo-derived source records the teaching intent for Mutual Information.
+  source_note: Clean-room section §5 covers Mutual Information and was checked against
+    documented boundary notes without copying restricted prose.
   status: covered
   required: true
   source_use: conceptual-spine
@@ -50,7 +55,8 @@ topics:
   - 05-mutual-information#thm:information-theory-mutual-information-test
 - id: topic-typicality
   source: information-theory-repo-derived
-  source_note: Repo-derived source records the teaching intent for Typicality.
+  source_note: Clean-room section §6 covers Typicality and was checked against documented
+    boundary notes without copying restricted prose.
   status: covered
   required: true
   source_use: conceptual-spine
@@ -59,8 +65,8 @@ topics:
   - 06-typicality#thm:information-theory-typicality-test
 - id: topic-error-correcting-codes
   source: information-theory-repo-derived
-  source_note: Repo-derived source records the teaching intent for Error Correcting
-    Codes.
+  source_note: Clean-room section §7 covers Error Correcting Codes and was checked
+    against documented boundary notes without copying restricted prose.
   status: covered
   required: true
   source_use: conceptual-spine
@@ -69,7 +75,8 @@ topics:
   - 07-error-correcting-codes#thm:information-theory-error-correcting-codes-test
 - id: topic-rate-distortion
   source: information-theory-repo-derived
-  source_note: Repo-derived source records the teaching intent for Rate Distortion.
+  source_note: Clean-room section §8 covers Rate Distortion and was checked against
+    documented boundary notes without copying restricted prose.
   status: covered
   required: true
   source_use: conceptual-spine
@@ -78,7 +85,8 @@ topics:
   - 08-rate-distortion#thm:information-theory-rate-distortion-test
 - id: topic-information-geometry
   source: information-theory-repo-derived
-  source_note: Repo-derived source records the teaching intent for Information Geometry.
+  source_note: Clean-room section §9 covers Information Geometry and was checked against
+    documented boundary notes without copying restricted prose.
   status: covered
   required: true
   source_use: conceptual-spine
@@ -87,7 +95,8 @@ topics:
   - 09-information-geometry#thm:information-theory-information-geometry-test
 - id: topic-network-information
   source: information-theory-repo-derived
-  source_note: Repo-derived source records the teaching intent for Network Information.
+  source_note: Clean-room section §10 covers Network Information and was checked against
+    documented boundary notes without copying restricted prose.
   status: covered
   required: true
   source_use: conceptual-spine
@@ -96,8 +105,8 @@ topics:
   - 10-network-information#thm:information-theory-network-information-test
 - id: topic-statistical-learning-links
   source: information-theory-repo-derived
-  source_note: Repo-derived source records the teaching intent for Statistical Learning
-    Links.
+  source_note: Clean-room section §11 covers Statistical Learning Links and was checked
+    against documented boundary notes without copying restricted prose.
   status: covered
   required: true
   source_use: conceptual-spine
@@ -106,8 +115,8 @@ topics:
   - 11-statistical-learning-links#thm:information-theory-statistical-learning-links-test
 - id: topic-information-theory-synthesis
   source: information-theory-repo-derived
-  source_note: Repo-derived source records the teaching intent for Information Theory
-    Synthesis.
+  source_note: Clean-room section §12 covers Information Theory Synthesis and was
+    checked against documented boundary notes without copying restricted prose.
   status: covered
   required: true
   source_use: conceptual-spine

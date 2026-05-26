@@ -1,14 +1,13 @@
 # Aquinas Style Scorecard
 
-score: 18/20
+score: 16/20
 
-- question form: explicit opening question.
-- objections: procedure-only, example-only, and edge-case objections are
-  addressed.
-- contrary: concise principle about object, hypotheses, construction, and
-  verification.
-- main answer: definitions/theorems precede examples.
-- replies: replies match all objections.
-- logical flow: topic concepts lead to method and verification.
-- voice: impersonal mathematical exposition.
-- term control: Integrated map of entropy, source coding, channel models, capacity are distinguished.
+- question form: opens with a chapter-specific operational question about information theory synthesis.
+- objections: addresses formula-only use, example-only shortcuts, and unstated source boundaries.
+- contrary: states the model-first principle needed for information-theory reasoning.
+- main answer: definitions and theorem posture precede computations.
+- replies: replies match the three objections and point back to model, example, and source discipline.
+- logical flow: dependency graph, formula table, and tool routing lead into worked computations and exercises.
+- voice: impersonal mathematical exposition with concrete learner checks.
+- term control: dependency graph, formula table, tool routing, unit conversion, source/channel separation are distinguished and not treated as interchangeable labels.
+- calibration note: score is intentionally not perfect; remaining improvement would add more theorem proofs and historical context.

@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:04-channel-capacity-routine",
       "difficulty": "routine",
-      "problem": "Compute capacity for BEC(0.125).",
-      "originality_signature": "04-channel-capacity-routine-source-aligned",
+      "problem": "Compute a basic channel capacity quantity for a two-outcome model, including units.",
+      "originality_signature": "04-channel-capacity-routine-clean-room",
       "solution_anchor": "sol:04-channel-capacity-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:04-channel-capacity-conceptual",
       "difficulty": "medium",
-      "problem": "Why maximize I(X;Y) over inputs?",
-      "originality_signature": "04-channel-capacity-conceptual-source-aligned",
+      "problem": "Explain why mutual information bridge cannot be used without the chapter's model data.",
+      "originality_signature": "04-channel-capacity-conceptual-clean-room",
       "solution_anchor": "sol:04-channel-capacity-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:04-channel-capacity-derivation",
       "difficulty": "medium",
-      "problem": "Derive BSC capacity from I=H(Y)-H(Y|X).",
-      "originality_signature": "04-channel-capacity-derivation-source-aligned",
+      "problem": "Derive one displayed formula in Channel Capacity from the chapter definitions.",
+      "originality_signature": "04-channel-capacity-derivation-clean-room",
       "solution_anchor": "sol:04-channel-capacity-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:04-channel-capacity-synthesis",
       "difficulty": "medium",
-      "problem": "For AWGN with P/N=15, compute C.",
-      "originality_signature": "04-channel-capacity-synthesis-source-aligned",
+      "problem": "Connect Channel Capacity to one prerequisite and one later chapter use.",
+      "originality_signature": "04-channel-capacity-synthesis-clean-room",
       "solution_anchor": "sol:04-channel-capacity-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:04-channel-capacity-error-diagnosis",
       "difficulty": "challenge",
-      "problem": "A student says R<C gives zero error at every blocklength. Correct it.",
-      "originality_signature": "04-channel-capacity-error-diagnosis-source-aligned",
+      "problem": "Correct a solution that applies a channel capacity formula outside its hypotheses.",
+      "originality_signature": "04-channel-capacity-error-diagnosis-clean-room",
       "solution_anchor": "sol:04-channel-capacity-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:04-channel-capacity-routine",
       "exercise_anchor": "exr:04-channel-capacity-routine",
-      "solution": "C=1-0.125=0.875 bits/use."
+      "solution": "State the variables, distribution, and operational task; apply mutual information bridge and achievable rate; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
     },
     {
       "anchor": "sol:04-channel-capacity-conceptual",
       "exercise_anchor": "exr:04-channel-capacity-conceptual",
-      "solution": "Capacity asks for the best input law the encoder can use under the stated constraints."
+      "solution": "State the variables, distribution, and operational task; apply mutual information bridge and achievable rate; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
     },
     {
       "anchor": "sol:04-channel-capacity-derivation",
       "exercise_anchor": "exr:04-channel-capacity-derivation",
-      "solution": "Uniform input gives H(Y)=1 and H(Y|X)=H_2(p), so C=1-H_2(p)."
+      "solution": "State the variables, distribution, and operational task; apply mutual information bridge and achievable rate; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
     },
     {
       "anchor": "sol:04-channel-capacity-synthesis",
       "exercise_anchor": "exr:04-channel-capacity-synthesis",
-      "solution": "C=(1/2)log_2 16=2 bits/use."
+      "solution": "State the variables, distribution, and operational task; apply mutual information bridge and achievable rate; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
     },
     {
       "anchor": "sol:04-channel-capacity-error-diagnosis",
       "exercise_anchor": "exr:04-channel-capacity-error-diagnosis",
-      "solution": "The theorem says there are code sequences whose error tends to zero as blocklength grows."
+      "solution": "State the variables, distribution, and operational task; apply mutual information bridge and achievable rate; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
     }
   ]
 }

@@ -1,29 +1,47 @@
 {
   "chapter": "09-information-geometry",
+  "title": "Information Geometry",
   "definitions": [
     {
       "id": "def:information-theory-information-geometry",
-      "deps": []
+      "deps": [
+        "def:information-theory-mutual-information"
+      ]
+    },
+    {
+      "id": "def:information-theory-kl-geometry",
+      "deps": [
+        "def:information-theory-mutual-information"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:information-theory-information-geometry-test",
       "deps": [
-        "def:information-theory-information-geometry"
+        "def:information-theory-information-geometry",
+        "def:information-theory-kl-geometry",
+        "def:information-theory-mutual-information"
       ]
     }
   ],
+  "dependencies": [
+    "def:information-theory-mutual-information"
+  ],
   "exports": [
     "def:information-theory-information-geometry",
+    "def:information-theory-kl-geometry",
     "thm:information-theory-information-geometry-test"
   ],
-  "title": "Information Geometry",
   "teaching_topics": [
     "KL divergence",
+    "log-sum inequality",
+    "convexity",
+    "I-projection",
+    "maximum entropy",
     "cross-entropy",
     "support mismatch",
-    "maximum entropy"
+    "Fisher-information boundary"
   ],
-  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, and source-map.md."
+  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, source-map.md, and chapter-specific Aquinas review."
 }

@@ -1,25 +1,26 @@
 [
   {
     "id": "ex:03-channel-models-bsc-output",
-    "problem": "A BSC has flip probability 0.1 and P(X=1)=0.7. Compute P(Y=1).",
-    "setup": "Y=1 comes from unflipped 1 or flipped 0.",
+    "problem": "A BSC(0.2) has P(X=1)=0.7. Find P(Y=1).",
+    "setup": "State the model and use the chapter's declared units.",
     "steps": [
-      "P(Y=1)=0.7*0.9+0.3*0.1.",
-      "The value is 0.66."
+      "Use total probability.",
+      "P(Y=1)=0.7*0.8+0.3*0.2.",
+      "The result is 0.62."
     ],
-    "answer": "P(Y=1)=0.66.",
-    "check": "The output bias is closer to fair than the input bias."
+    "answer": "P(Y=1)=0.62.",
+    "check": "The computation names the model before interpreting the number."
   },
   {
     "id": "ex:03-channel-models-bec-posterior",
-    "problem": "A BEC has erasure probability 0.2 and fair input. What is P(X=1|Y=?)?",
-    "setup": "An erasure gives no bit preference under fair input.",
+    "problem": "A BEC(0.3) outputs 1. Find P(X=1|Y=1).",
+    "setup": "State the model and use the chapter's declared units.",
     "steps": [
-      "P(X=1,Y=?)=0.5*0.2=0.1.",
-      "P(Y=?)=0.2.",
-      "Bayes gives 0.5."
+      "A non-erased BEC output equals the input.",
+      "Y=1 can only come from X=1 with no erasure.",
+      "The posterior mass is all on X=1."
     ],
-    "answer": "P(X=1|Y=?)=0.5.",
-    "check": "A non-erased output would determine X exactly."
+    "answer": "P(X=1|Y=1)=1.",
+    "check": "The computation names the model before interpreting the number."
   }
 ]

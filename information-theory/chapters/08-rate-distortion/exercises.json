@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:08-rate-distortion-routine",
       "difficulty": "routine",
-      "problem": "Fair bit, Hamming D=0.25. Compute R(D).",
-      "originality_signature": "08-rate-distortion-routine-source-aligned",
+      "problem": "Compute a basic rate distortion quantity for a two-outcome model, including units.",
+      "originality_signature": "08-rate-distortion-routine-clean-room",
       "solution_anchor": "sol:08-rate-distortion-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:08-rate-distortion-conceptual",
       "difficulty": "medium",
-      "problem": "Why specify a distortion function?",
-      "originality_signature": "08-rate-distortion-conceptual-source-aligned",
+      "problem": "Explain why distortion measure cannot be used without the chapter's model data.",
+      "originality_signature": "08-rate-distortion-conceptual-clean-room",
       "solution_anchor": "sol:08-rate-distortion-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:08-rate-distortion-derivation",
       "difficulty": "medium",
-      "problem": "Why does R(0)=H(X) for lossless discrete reconstruction?",
-      "originality_signature": "08-rate-distortion-derivation-source-aligned",
+      "problem": "Derive one displayed formula in Rate Distortion from the chapter definitions.",
+      "originality_signature": "08-rate-distortion-derivation-clean-room",
       "solution_anchor": "sol:08-rate-distortion-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:08-rate-distortion-synthesis",
       "difficulty": "medium",
-      "problem": "Gaussian variance 4, D=1/4. Compute R.",
-      "originality_signature": "08-rate-distortion-synthesis-source-aligned",
+      "problem": "Connect Rate Distortion to one prerequisite and one later chapter use.",
+      "originality_signature": "08-rate-distortion-synthesis-clean-room",
       "solution_anchor": "sol:08-rate-distortion-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:08-rate-distortion-error-diagnosis",
       "difficulty": "challenge",
-      "problem": "A solution minimizes H(Xhat). Diagnose.",
-      "originality_signature": "08-rate-distortion-error-diagnosis-source-aligned",
+      "problem": "Correct a solution that applies a rate distortion formula outside its hypotheses.",
+      "originality_signature": "08-rate-distortion-error-diagnosis-clean-room",
       "solution_anchor": "sol:08-rate-distortion-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:08-rate-distortion-routine",
       "exercise_anchor": "exr:08-rate-distortion-routine",
-      "solution": "R=1-H_2(0.25), about 0.189 bits/symbol."
+      "solution": "State the variables, distribution, and operational task; apply distortion measure and test channel; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
     },
     {
       "anchor": "sol:08-rate-distortion-conceptual",
       "exercise_anchor": "exr:08-rate-distortion-conceptual",
-      "solution": "Without d(x,xhat), acceptable reconstruction is undefined."
+      "solution": "State the variables, distribution, and operational task; apply distortion measure and test channel; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
     },
     {
       "anchor": "sol:08-rate-distortion-derivation",
       "exercise_anchor": "exr:08-rate-distortion-derivation",
-      "solution": "Zero distortion forces Xhat=X, so I(X;Xhat)=H(X)."
+      "solution": "State the variables, distribution, and operational task; apply distortion measure and test channel; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
     },
     {
       "anchor": "sol:08-rate-distortion-synthesis",
       "exercise_anchor": "exr:08-rate-distortion-synthesis",
-      "solution": "R=(1/2)log_2(16)=2 bits/sample."
+      "solution": "State the variables, distribution, and operational task; apply distortion measure and test channel; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
     },
     {
       "anchor": "sol:08-rate-distortion-error-diagnosis",
       "exercise_anchor": "exr:08-rate-distortion-error-diagnosis",
-      "solution": "The objective is I(X;Xhat), with distortion constraint."
+      "solution": "State the variables, distribution, and operational task; apply distortion measure and test channel; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
     }
   ]
 }

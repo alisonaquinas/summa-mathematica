@@ -1,29 +1,51 @@
 {
   "chapter": "07-error-correcting-codes",
+  "title": "Error Correcting Codes",
   "definitions": [
     {
       "id": "def:information-theory-error-correcting-codes",
-      "deps": []
+      "deps": [
+        "def:information-theory-channel-capacity",
+        "def:information-theory-typicality"
+      ]
+    },
+    {
+      "id": "def:information-theory-error-correcting-codes-model",
+      "deps": [
+        "def:information-theory-channel-capacity",
+        "def:information-theory-typicality"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:information-theory-error-correcting-codes-test",
       "deps": [
-        "def:information-theory-error-correcting-codes"
+        "def:information-theory-error-correcting-codes",
+        "def:information-theory-error-correcting-codes-model",
+        "def:information-theory-channel-capacity",
+        "def:information-theory-typicality"
       ]
     }
   ],
+  "dependencies": [
+    "def:information-theory-channel-capacity",
+    "def:information-theory-typicality"
+  ],
   "exports": [
     "def:information-theory-error-correcting-codes",
+    "def:information-theory-error-correcting-codes-model",
     "thm:information-theory-error-correcting-codes-test"
   ],
-  "title": "Error Correcting Codes",
   "teaching_topics": [
-    "block code",
+    "block-code parameters",
     "Hamming distance",
-    "minimum distance",
-    "nearest-neighbor decoding"
+    "detection and correction",
+    "linear codes",
+    "parity checks",
+    "syndrome decoding",
+    "BSC error probability",
+    "distance-rate tradeoff"
   ],
-  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, and source-map.md."
+  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, source-map.md, and chapter-specific Aquinas review."
 }

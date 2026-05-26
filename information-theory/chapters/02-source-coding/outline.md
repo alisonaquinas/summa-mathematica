@@ -2,23 +2,24 @@
 
 ## Aim
 
-Teach source coding with source-aligned information-theory definitions, formulas, worked computations, and exercises.
+Teach Source Coding with explicit models, formulas, derivations, worked computations, source posture, and error diagnosis.
 
 ## Sequence
 
-- lossless source coding
 - prefix-free codes
 - unique decodability
 - Kraft inequality
 - expected length
-- Huffman coding
-- arithmetic coding
+- Huffman merging
+- block coding
+- arithmetic coding posture
 - source coding theorem
 - worked computations
 - practice with solutions
+- source and rights posture
 
 ## Transfer Checks
 
 - The learner can state model assumptions before computing.
-- The learner can compute the chapter's core quantity in bits.
+- The learner can compute the chapter's core quantity in bits or declared units.
 - The learner can reject a near-miss by naming the failed information-theory condition.

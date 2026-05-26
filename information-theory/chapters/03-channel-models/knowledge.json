@@ -1,29 +1,51 @@
 {
   "chapter": "03-channel-models",
+  "title": "Channel Models",
   "definitions": [
     {
       "id": "def:information-theory-channel-models",
-      "deps": []
+      "deps": [
+        "def:information-theory-entropy",
+        "def:information-theory-source-coding"
+      ]
+    },
+    {
+      "id": "def:information-theory-channel-models-model",
+      "deps": [
+        "def:information-theory-entropy",
+        "def:information-theory-source-coding"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:information-theory-channel-models-test",
       "deps": [
-        "def:information-theory-channel-models"
+        "def:information-theory-channel-models",
+        "def:information-theory-channel-models-model",
+        "def:information-theory-entropy",
+        "def:information-theory-source-coding"
       ]
     }
   ],
+  "dependencies": [
+    "def:information-theory-entropy",
+    "def:information-theory-source-coding"
+  ],
   "exports": [
     "def:information-theory-channel-models",
+    "def:information-theory-channel-models-model",
     "thm:information-theory-channel-models-test"
   ],
-  "title": "Channel Models",
   "teaching_topics": [
-    "DMC",
+    "DMC transition law",
+    "input distribution",
+    "output law",
+    "posterior law",
     "BSC",
     "BEC",
-    "output law"
+    "Z-channel",
+    "AWGN boundary"
   ],
-  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, and source-map.md."
+  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, source-map.md, and chapter-specific Aquinas review."
 }

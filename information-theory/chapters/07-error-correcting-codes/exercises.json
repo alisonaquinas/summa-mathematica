@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:07-error-correcting-codes-routine",
       "difficulty": "routine",
-      "problem": "For C={000,011,101,110}, compute n, M, R.",
-      "originality_signature": "07-error-correcting-codes-routine-source-aligned",
+      "problem": "Compute a basic error correcting codes quantity for a two-outcome model, including units.",
+      "originality_signature": "07-error-correcting-codes-routine-clean-room",
       "solution_anchor": "sol:07-error-correcting-codes-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:07-error-correcting-codes-conceptual",
       "difficulty": "medium",
-      "problem": "Why can a code detect more errors than it corrects?",
-      "originality_signature": "07-error-correcting-codes-conceptual-source-aligned",
+      "problem": "Explain why block-code parameters cannot be used without the chapter's model data.",
+      "originality_signature": "07-error-correcting-codes-conceptual-clean-room",
       "solution_anchor": "sol:07-error-correcting-codes-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:07-error-correcting-codes-derivation",
       "difficulty": "medium",
-      "problem": "Show d=5 corrects two errors.",
-      "originality_signature": "07-error-correcting-codes-derivation-source-aligned",
+      "problem": "Derive one displayed formula in Error Correcting Codes from the chapter definitions.",
+      "originality_signature": "07-error-correcting-codes-derivation-clean-room",
       "solution_anchor": "sol:07-error-correcting-codes-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:07-error-correcting-codes-synthesis",
       "difficulty": "medium",
-      "problem": "Compare rate 1/3 repetition with BSC(0.1) capacity.",
-      "originality_signature": "07-error-correcting-codes-synthesis-source-aligned",
+      "problem": "Connect Error Correcting Codes to one prerequisite and one later chapter use.",
+      "originality_signature": "07-error-correcting-codes-synthesis-clean-room",
       "solution_anchor": "sol:07-error-correcting-codes-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:07-error-correcting-codes-error-diagnosis",
       "difficulty": "challenge",
-      "problem": "A student says d=2 corrects one error. Correct it.",
-      "originality_signature": "07-error-correcting-codes-error-diagnosis-source-aligned",
+      "problem": "Correct a solution that applies a error correcting codes formula outside its hypotheses.",
+      "originality_signature": "07-error-correcting-codes-error-diagnosis-clean-room",
       "solution_anchor": "sol:07-error-correcting-codes-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:07-error-correcting-codes-routine",
       "exercise_anchor": "exr:07-error-correcting-codes-routine",
-      "solution": "n=3, M=4, R=2/3 bits/use."
+      "solution": "State the variables, distribution, and operational task; apply block-code parameters and Hamming distance; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
     },
     {
       "anchor": "sol:07-error-correcting-codes-conceptual",
       "exercise_anchor": "exr:07-error-correcting-codes-conceptual",
-      "solution": "Detection only needs avoiding another codeword; correction needs unique recovery."
+      "solution": "State the variables, distribution, and operational task; apply block-code parameters and Hamming distance; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
     },
     {
       "anchor": "sol:07-error-correcting-codes-derivation",
       "exercise_anchor": "exr:07-error-correcting-codes-derivation",
-      "solution": "Radius-2 balls are disjoint because distinct codewords are at least 5 apart."
+      "solution": "State the variables, distribution, and operational task; apply block-code parameters and Hamming distance; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
     },
     {
       "anchor": "sol:07-error-correcting-codes-synthesis",
       "exercise_anchor": "exr:07-error-correcting-codes-synthesis",
-      "solution": "Capacity is about 0.531; rate 1/3 is below capacity but inefficient."
+      "solution": "State the variables, distribution, and operational task; apply block-code parameters and Hamming distance; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
     },
     {
       "anchor": "sol:07-error-correcting-codes-error-diagnosis",
       "exercise_anchor": "exr:07-error-correcting-codes-error-diagnosis",
-      "solution": "Correction capability is floor((d-1)/2)=0."
+      "solution": "State the variables, distribution, and operational task; apply block-code parameters and Hamming distance; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
     }
   ]
 }

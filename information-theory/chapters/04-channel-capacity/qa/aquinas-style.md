@@ -1,14 +1,13 @@
 # Aquinas Style Scorecard
 
-score: 18/20
+score: 17/20
 
-- question form: explicit opening question.
-- objections: procedure-only, example-only, and edge-case objections are
-  addressed.
-- contrary: concise principle about object, hypotheses, construction, and
-  verification.
-- main answer: definitions/theorems precede examples.
-- replies: replies match all objections.
-- logical flow: topic concepts lead to method and verification.
-- voice: impersonal mathematical exposition.
-- term control: Capacity as supremum achievable reliable rate, \(C=\max_{p(x)} I(X, Y)\) for DMCs, BSC/BEC capacity are distinguished.
+- question form: opens with a chapter-specific operational question about channel capacity.
+- objections: addresses formula-only use, example-only shortcuts, and unstated source boundaries.
+- contrary: states the model-first principle needed for information-theory reasoning.
+- main answer: definitions and theorem posture precede computations.
+- replies: replies match the three objections and point back to model, example, and source discipline.
+- logical flow: mutual information bridge, achievable rate, and DMC capacity lead into worked computations and exercises.
+- voice: impersonal mathematical exposition with concrete learner checks.
+- term control: mutual information bridge, achievable rate, DMC capacity, input optimization, symmetric channels are distinguished and not treated as interchangeable labels.
+- calibration note: score is intentionally not perfect; remaining improvement would add more theorem proofs and historical context.

@@ -1,29 +1,51 @@
 {
   "chapter": "11-statistical-learning-links",
+  "title": "Statistical Learning Links",
   "definitions": [
     {
       "id": "def:information-theory-statistical-learning-links",
-      "deps": []
+      "deps": [
+        "def:information-theory-kl-geometry",
+        "def:information-theory-mutual-information"
+      ]
+    },
+    {
+      "id": "def:information-theory-statistical-learning-links-model",
+      "deps": [
+        "def:information-theory-kl-geometry",
+        "def:information-theory-mutual-information"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:information-theory-statistical-learning-links-test",
       "deps": [
-        "def:information-theory-statistical-learning-links"
+        "def:information-theory-statistical-learning-links",
+        "def:information-theory-statistical-learning-links-model",
+        "def:information-theory-kl-geometry",
+        "def:information-theory-mutual-information"
       ]
     }
   ],
+  "dependencies": [
+    "def:information-theory-kl-geometry",
+    "def:information-theory-mutual-information"
+  ],
   "exports": [
     "def:information-theory-statistical-learning-links",
+    "def:information-theory-statistical-learning-links-model",
     "thm:information-theory-statistical-learning-links-test"
   ],
-  "title": "Statistical Learning Links",
   "teaching_topics": [
     "log loss",
     "cross-entropy",
+    "KL risk decomposition",
+    "MDL",
+    "Bayesian evidence",
     "information bottleneck",
-    "handoff boundary"
+    "generalization caution",
+    "family boundary"
   ],
-  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, and source-map.md."
+  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, source-map.md, and chapter-specific Aquinas review."
 }

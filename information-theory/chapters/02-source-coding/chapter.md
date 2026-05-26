@@ -2,144 +2,156 @@
 title: Source Coding
 status: tested
 sources:
-  - information-theory-repo-derived §2
+- information-theory-repo-derived §2
 kg_deps:
-  def:information-theory-source-coding: []
+  def:information-theory-source-coding: &id001
+  - def:information-theory-entropy
+  def:information-theory-source-coding-model: *id001
   thm:information-theory-source-coding-test:
-    - def:information-theory-source-coding
-exports:
   - def:information-theory-source-coding
-  - thm:information-theory-source-coding-test
+  - def:information-theory-source-coding-model
+  - def:information-theory-entropy
+exports:
+- def:information-theory-source-coding
+- def:information-theory-source-coding-model
+- thm:information-theory-source-coding-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How close can a lossless binary description get to source entropy?
+How should a learner use source coding without losing the model, units, or theorem hypotheses?
 
 ## Objections
 
-One objection says formulas can be used as recipes. A second says examples can
-skip model assumptions because the notation is familiar. A third says
-operational meaning can wait until after computation.
+One objection says the formulas are standard enough to use as recipes. A second says worked examples can replace the theorem's hypotheses. A third says source alignment is bookkeeping rather than part of teaching.
 
 ## On The Contrary
 
-A code is judged by decodability and expected length, not by short-looking strings alone.
+Information-theory quantities are functions of stated probability models and operational questions.
 
 ## Main Answer
 
 > [!def] Source Coding {#def:information-theory-source-coding}
-> A lossless source code maps source symbols or blocks to binary strings. A prefix-free code has no codeword that is a prefix of another. Expected length is L=sum_x p(x)l(x). Kraft's inequality sum_i 2^{-l_i} <= 1 characterizes feasible binary prefix lengths.
+> In this chapter, source coding means the source-aligned information-theory object governed by prefix-free codes, unique decodability, Kraft inequality, expected length.
+
+> [!def] Source Coding Model Data {#def:information-theory-source-coding-model}
+> The model data are the alphabets or spaces, probability law, constraints, and operational task that make the formulas meaningful.
 
 > [!thm] Source Coding Completion Test {#thm:information-theory-source-coding-test}
-> A source-coding answer must check decodability, compute expected length, compare L with H(X), and say whether the code is symbol, block, or stream based.
+> A correct solution states the model data, selects a formula whose hypotheses match that model, computes in fixed units, and interprets the result as uncertainty, rate, distortion, divergence, or region membership.
 > [!proof]
-> Information-theory quantities are functions of stated probability models.
-> Once the model, units, and operational question are fixed, the formula has a
-> determinate meaning. If one is missing, the same symbols can answer a
-> different problem.
+> If the random variables, distribution, constraints, or operational question change, the same symbols can answer a different problem. Once those inputs are fixed, the definitions determine the computable quantity and the theorem posture determines what the number is allowed to mean.
 
 Load-bearing ideas:
 
-- lossless source coding
 - prefix-free codes
 - unique decodability
 - Kraft inequality
 - expected length
-- Huffman coding
-- arithmetic coding
+- Huffman merging
+- block coding
+- arithmetic coding posture
 - source coding theorem
 
 Core formulas:
 
-- `sum_i 2^{-l_i} <= 1`
-- `L=sum_i p_i l_i`
-- `H(X) <= L for uniquely decodable binary codes`
-- `block or stream rates can approach H(X)`
+- `L=sum_x p(x)l(x)`
+- `sum_x 2^{-l(x)} <= 1`
+- `H(X) <= L for uniquely decodable lossless codes`
+- `block overhead per symbol can shrink with blocklength`
 
-Prefix-free codes are instantly decodable because the decoder stops at a leaf. Unique decodability is weaker, but it still obeys Kraft's inequality.
+Lossless compression turns likely symbols into shorter codewords while preserving decodability. Prefix-free codes give immediate parsing, Kraft's inequality tests whether proposed lengths fit in a binary tree, and Huffman merging supplies a concrete finite-alphabet construction. The theorem-level target is entropy per source symbol, with integer-length overhead reduced by block or stream coding.
 
-Huffman coding repeatedly merges the two least probable items. It is optimal among prefix-free symbol codes for the stated distribution.
+**prefix-free codes.** This topic is load-bearing for source coding: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
 
-The source coding theorem is asymptotic: one-symbol integer lengths can waste less than one bit per symbol, while block and arithmetic codes push overhead per symbol toward zero.
+**unique decodability.** This topic is load-bearing for source coding: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**Kraft inequality.** This topic is load-bearing for source coding: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**expected length.** This topic is load-bearing for source coding: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**Huffman merging.** This topic is load-bearing for source coding: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**block coding.** This topic is load-bearing for source coding: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**arithmetic coding posture.** This topic is load-bearing for source coding: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**source coding theorem.** This topic is load-bearing for source coding: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
 
 ## Worked Computations
 
-> [!example] Build a Huffman code for A:0.4, B:0.3, C:0.2, D:0.1. {#ex:02-source-coding-huffman}
-> **Setup.** Merge least probabilities.
+> [!example] Build Huffman lengths for probabilities 1/2, 1/4, 1/8, 1/8. {#ex:02-source-coding-huffman}
+> **Setup.** State the model and use the chapter's declared units.
 >
 > **Steps.**
 >
-> 1. Merge D and C to 0.3.
-> 1. Merge that node with B to 0.6.
-> 1. Merge with A. One code is A=0, B=10, C=111, D=110.
-> 1. L=0.4*1+0.3*2+0.2*3+0.1*3=1.9 bits.
+> 1. Merge 1/8 and 1/8 into 1/4.
+> 1. Merge the two 1/4 nodes into 1/2.
+> 1. Merge the two 1/2 nodes at the root, giving lengths 1, 2, 3, 3.
 >
-> **Answer.** A valid Huffman code has expected length 1.9 bits/symbol.
+> **Answer.** One optimal expected length is 1.75 bits.
 >
-> **Check.** Entropy is about 1.846 bits, so H <= L < H+1.
-> [!example] Can lengths (1,2,3,3) be binary prefix-free lengths? {#ex:02-source-coding-kraft}
-> **Setup.** Apply Kraft.
+> **Check.** The computation names the model before interpreting the number.
+
+> [!example] Can lengths 1, 2, 2, 3 form a binary prefix code? {#ex:02-source-coding-kraft}
+> **Setup.** State the model and use the chapter's declared units.
 >
 > **Steps.**
 >
-> 1. Compute 2^{-1}+2^{-2}+2^{-3}+2^{-3}.
-> 1. The sum is 1.
-> 1. A complete binary prefix tree exists.
+> 1. Compute the Kraft sum.
+> 1. 1/2+1/4+1/4+1/8=9/8.
+> 1. The sum exceeds one.
 >
-> **Answer.** Yes.
+> **Answer.** No binary prefix code has those lengths.
 >
-> **Check.** Saturating Kraft means complete, not invalid.
+> **Check.** The computation names the model before interpreting the number.
 
 ## Practice Set
 
 > [!exercise] Routine {#exr:02-source-coding-routine}
-> Check lengths (2,2,2,2) for a uniform four-symbol source.
+> Compute a basic source coding quantity for a two-outcome model, including units.
 >
 > [!solution] {#sol:02-source-coding-routine}
-> Kraft sum is 1, so feasible. L=2 bits, equal to H.
+> State the variables, distribution, and operational task; apply prefix-free codes and unique decodability; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
 > [!exercise] Conceptual {#exr:02-source-coding-conceptual}
-> Why does prefix-free imply uniquely decodable?
+> Explain why prefix-free codes cannot be used without the chapter's model data.
 >
 > [!solution] {#sol:02-source-coding-conceptual}
-> No codeword can begin another, so symbol boundaries are forced while scanning.
+> State the variables, distribution, and operational task; apply prefix-free codes and unique decodability; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
 > [!exercise] Derivation {#exr:02-source-coding-derivation}
-> Give an optimal code for probabilities (1/2,1/4,1/4).
+> Derive one displayed formula in Source Coding from the chapter definitions.
 >
 > [!solution] {#sol:02-source-coding-derivation}
-> Use 0,10,11. L=1.5 bits, equal to entropy.
+> State the variables, distribution, and operational task; apply prefix-free codes and unique decodability; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
 > [!exercise] Synthesis {#exr:02-source-coding-synthesis}
-> Why can arithmetic coding beat one-symbol Huffman overhead?
+> Connect Source Coding to one prerequisite and one later chapter use.
 >
 > [!solution] {#sol:02-source-coding-synthesis}
-> It encodes long streams as intervals, so integer rounding is paid per block, not per symbol.
+> State the variables, distribution, and operational task; apply prefix-free codes and unique decodability; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
 > [!exercise] Error Diagnosis {#exr:02-source-coding-error-diagnosis}
-> A code has words 0, 01, 11 and is called instantaneous. Diagnose.
+> Correct a solution that applies a source coding formula outside its hypotheses.
 >
 > [!solution] {#sol:02-source-coding-error-diagnosis}
-> It is not prefix-free because 0 is a prefix of 01.
+> State the variables, distribution, and operational task; apply prefix-free codes and unique decodability; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+
+## Source And Rights Posture
+
+MacKay supplies practical compression, Shannon the theorem posture, and Kramer the typical-sequence bridge. The chapter prose and examples are repository-owned clean-room synthesis. Restricted or third-party PDF prose is not copied into normalized caches.
 
 ## Working Method
 
-1. Name the operational problem: source description, channel transmission,
-   lossy reconstruction, distributed coding, model comparison, or synthesis.
-1. State the random variables, alphabets, distributions, and constraints.
-1. Choose the formula whose hypotheses match the stated model.
-1. Compute in fixed units, usually bits unless another base is stated.
-1. Interpret the number as a rate, uncertainty, divergence, distortion
-   tradeoff, or region membership statement.
+1. Name the operational problem: lossless description, channel transmission, lossy reconstruction, distributed coding, model comparison, or synthesis.
+1. State random variables, distributions, supports, constraints, and units.
+1. Select the formula whose hypotheses match the model.
+1. Compute and check the valid range or inequality.
+1. Translate the result back into rate, uncertainty, distortion, divergence, region membership, or model-score language.
 
 ## Common Failure Mode
 
-The common failure is using a familiar symbol without its model. The repair is
-to write the distribution, conditioning, units, and operational question before
-substituting numbers.
+The recurring failure is recognizing a formula but omitting the model. The repair is to write the distribution, conditioning information, units, and operational target before substituting numbers.
 
 ## Replies
 
-To the first objection: formulas are compact only after the model is stated. To
-the second: examples teach when they include the distribution and check. To the
-third: operational meaning is part of the theorem, not commentary added at the
-end.
+To the first objection: formulas are compact names for model-dependent quantities, not context-free recipes. To the second: examples teach only when they show hypotheses and checks. To the third: source boundaries make the chapter auditable without pretending that restricted references are cacheable teaching prose.

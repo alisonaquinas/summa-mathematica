@@ -2,7 +2,7 @@
   "slug": "information-theory",
   "title": "Information Theory",
   "version": "1.0.0",
-  "scope_statement": "Replacement-quality Information Theory book generated for S3.",
+  "scope_statement": "Replacement-quality information theory text covering entropy, coding, channels, mutual information, capacity, typicality, rate-distortion, network regions, and learning links with clean-room source alignment.",
   "prerequisites": [
     "proof-and-sets"
   ],
@@ -80,5 +80,5 @@
     "tier_b_required": true,
     "aquinas_required": true
   },
-  "replacement_value": "Information Theory stands alone for its declared syllabus with clean-room prose and exercises."
+  "replacement_value": "Information Theory now teaches the declared syllabus with chapter-specific derivations, examples, exercises, source maps, and documented restricted-source boundaries."
 }

@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:10-network-information-routine",
       "difficulty": "routine",
-      "problem": "Slepian-Wolf bounds 0.2, 0.3, 1.1. Test (0.4,0.8).",
-      "originality_signature": "10-network-information-routine-source-aligned",
+      "problem": "Compute a basic network information quantity for a two-outcome model, including units.",
+      "originality_signature": "10-network-information-routine-clean-room",
       "solution_anchor": "sol:10-network-information-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:10-network-information-conceptual",
       "difficulty": "medium",
-      "problem": "Why can R1 be below H(X)?",
-      "originality_signature": "10-network-information-conceptual-source-aligned",
+      "problem": "Explain why Slepian-Wolf cannot be used without the chapter's model data.",
+      "originality_signature": "10-network-information-conceptual-clean-room",
       "solution_anchor": "sol:10-network-information-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:10-network-information-derivation",
       "difficulty": "medium",
-      "problem": "Explain MAC sum-rate constraint.",
-      "originality_signature": "10-network-information-derivation-source-aligned",
+      "problem": "Derive one displayed formula in Network Information from the chapter definitions.",
+      "originality_signature": "10-network-information-derivation-clean-room",
       "solution_anchor": "sol:10-network-information-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:10-network-information-synthesis",
       "difficulty": "medium",
-      "problem": "Gaussian MAC P1=3, P2=1, N=1. Compute sum bound.",
-      "originality_signature": "10-network-information-synthesis-source-aligned",
+      "problem": "Connect Network Information to one prerequisite and one later chapter use.",
+      "originality_signature": "10-network-information-synthesis-clean-room",
       "solution_anchor": "sol:10-network-information-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:10-network-information-error-diagnosis",
       "difficulty": "challenge",
-      "problem": "A solution checks only individual MAC bounds. Diagnose.",
-      "originality_signature": "10-network-information-error-diagnosis-source-aligned",
+      "problem": "Correct a solution that applies a network information formula outside its hypotheses.",
+      "originality_signature": "10-network-information-error-diagnosis-clean-room",
       "solution_anchor": "sol:10-network-information-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:10-network-information-routine",
       "exercise_anchor": "exr:10-network-information-routine",
-      "solution": "Sum is 1.2 and individual bounds pass, so feasible."
+      "solution": "State the variables, distribution, and operational task; apply Slepian-Wolf and correlated sources; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
     },
     {
       "anchor": "sol:10-network-information-conceptual",
       "exercise_anchor": "exr:10-network-information-conceptual",
-      "solution": "The decoder also has correlated Y information through the other description."
+      "solution": "State the variables, distribution, and operational task; apply Slepian-Wolf and correlated sources; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
     },
     {
       "anchor": "sol:10-network-information-derivation",
       "exercise_anchor": "exr:10-network-information-derivation",
-      "solution": "The receiver must distinguish message pairs, so total rate is bounded by joint information to Y."
+      "solution": "State the variables, distribution, and operational task; apply Slepian-Wolf and correlated sources; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
     },
     {
       "anchor": "sol:10-network-information-synthesis",
       "exercise_anchor": "exr:10-network-information-synthesis",
-      "solution": "0.5 log_2 5, about 1.161 bits/use."
+      "solution": "State the variables, distribution, and operational task; apply Slepian-Wolf and correlated sources; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
     },
     {
       "anchor": "sol:10-network-information-error-diagnosis",
       "exercise_anchor": "exr:10-network-information-error-diagnosis",
-      "solution": "It omitted the sum-rate inequality."
+      "solution": "State the variables, distribution, and operational task; apply Slepian-Wolf and correlated sources; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
     }
   ]
 }

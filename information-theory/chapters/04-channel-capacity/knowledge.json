@@ -1,29 +1,47 @@
 {
   "chapter": "04-channel-capacity",
+  "title": "Channel Capacity",
   "definitions": [
     {
       "id": "def:information-theory-channel-capacity",
-      "deps": []
+      "deps": [
+        "def:information-theory-channel-models"
+      ]
+    },
+    {
+      "id": "def:information-theory-mutual-information-bridge",
+      "deps": [
+        "def:information-theory-channel-models"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:information-theory-channel-capacity-test",
       "deps": [
-        "def:information-theory-channel-capacity"
+        "def:information-theory-channel-capacity",
+        "def:information-theory-mutual-information-bridge",
+        "def:information-theory-channel-models"
       ]
     }
   ],
+  "dependencies": [
+    "def:information-theory-channel-models"
+  ],
   "exports": [
     "def:information-theory-channel-capacity",
+    "def:information-theory-mutual-information-bridge",
     "thm:information-theory-channel-capacity-test"
   ],
-  "title": "Channel Capacity",
   "teaching_topics": [
+    "mutual information bridge",
+    "achievable rate",
     "DMC capacity",
-    "BSC capacity",
-    "BEC capacity",
-    "AWGN capacity"
+    "input optimization",
+    "symmetric channels",
+    "BSC/BEC formulas",
+    "AWGN constrained capacity",
+    "converse posture"
   ],
-  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, and source-map.md."
+  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, source-map.md, and chapter-specific Aquinas review."
 }

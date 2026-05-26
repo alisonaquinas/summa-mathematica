@@ -1,24 +1,26 @@
 [
   {
-    "id": "ex:07-error-correcting-codes-repetition",
-    "problem": "Decode 101 with code {000,111}.",
-    "setup": "Use nearest Hamming distance.",
+    "id": "ex:07-error-correcting-codes-syndrome",
+    "problem": "For H rows 110 and 011 over F_2, find the syndrome of r=101.",
+    "setup": "State the model and use the chapter's declared units.",
     "steps": [
-      "d(101,000)=2.",
-      "d(101,111)=1."
+      "The first row dot r is 1.",
+      "The second row dot r is 1.",
+      "The syndrome is 11."
     ],
-    "answer": "Decode to 111.",
-    "check": "One error from 111 is correctable."
+    "answer": "s=11.",
+    "check": "The computation names the model before interpreting the number."
   },
   {
     "id": "ex:07-error-correcting-codes-distance",
-    "problem": "For C={0000,1110,0011}, find d and correction capability.",
-    "setup": "Compute pairwise distances.",
+    "problem": "A code has d_min=5. How many errors can it detect and correct?",
+    "setup": "State the model and use the chapter's declared units.",
     "steps": [
-      "Distances are 3, 2, and 3.",
-      "d=2, so floor((d-1)/2)=0."
+      "Detection reaches d_min-1.",
+      "Correction reaches floor((d_min-1)/2).",
+      "For d_min=5 these are 4 and 2."
     ],
-    "answer": "It detects one error but has no guaranteed one-error correction.",
-    "check": "Distance 2 gives overlapping radius-1 balls."
+    "answer": "Detect 4; correct 2.",
+    "check": "The computation names the model before interpreting the number."
   }
 ]

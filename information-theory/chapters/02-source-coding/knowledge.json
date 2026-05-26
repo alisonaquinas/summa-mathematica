@@ -1,29 +1,47 @@
 {
   "chapter": "02-source-coding",
+  "title": "Source Coding",
   "definitions": [
     {
       "id": "def:information-theory-source-coding",
-      "deps": []
+      "deps": [
+        "def:information-theory-entropy"
+      ]
+    },
+    {
+      "id": "def:information-theory-source-coding-model",
+      "deps": [
+        "def:information-theory-entropy"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:information-theory-source-coding-test",
       "deps": [
-        "def:information-theory-source-coding"
+        "def:information-theory-source-coding",
+        "def:information-theory-source-coding-model",
+        "def:information-theory-entropy"
       ]
     }
   ],
+  "dependencies": [
+    "def:information-theory-entropy"
+  ],
   "exports": [
     "def:information-theory-source-coding",
+    "def:information-theory-source-coding-model",
     "thm:information-theory-source-coding-test"
   ],
-  "title": "Source Coding",
   "teaching_topics": [
-    "prefix-free code",
+    "prefix-free codes",
+    "unique decodability",
     "Kraft inequality",
     "expected length",
-    "Huffman code"
+    "Huffman merging",
+    "block coding",
+    "arithmetic coding posture",
+    "source coding theorem"
   ],
-  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, and source-map.md."
+  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, source-map.md, and chapter-specific Aquinas review."
 }

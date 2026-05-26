@@ -1,8 +1,13 @@
 {
   "chapter": "01-entropy",
+  "title": "Entropy",
   "definitions": [
     {
       "id": "def:information-theory-entropy",
+      "deps": []
+    },
+    {
+      "id": "def:information-theory-entropy-model",
       "deps": []
     }
   ],
@@ -10,20 +15,26 @@
     {
       "id": "thm:information-theory-entropy-test",
       "deps": [
-        "def:information-theory-entropy"
+        "def:information-theory-entropy",
+        "def:information-theory-entropy-model"
       ]
     }
   ],
+  "dependencies": [],
   "exports": [
     "def:information-theory-entropy",
+    "def:information-theory-entropy-model",
     "thm:information-theory-entropy-test"
   ],
-  "title": "Entropy",
   "teaching_topics": [
     "self-information",
     "Shannon entropy",
+    "joint entropy",
     "conditional entropy",
-    "entropy rate"
+    "chain rule",
+    "entropy rate",
+    "units",
+    "zero-probability convention"
   ],
-  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, and source-map.md."
+  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, source-map.md, and chapter-specific Aquinas review."
 }

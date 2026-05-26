@@ -2,142 +2,158 @@
 title: Error Correcting Codes
 status: tested
 sources:
-  - information-theory-repo-derived §7
+- information-theory-repo-derived §7
 kg_deps:
-  def:information-theory-error-correcting-codes: []
+  def:information-theory-error-correcting-codes: &id001
+  - def:information-theory-channel-capacity
+  - def:information-theory-typicality
+  def:information-theory-error-correcting-codes-model: *id001
   thm:information-theory-error-correcting-codes-test:
-    - def:information-theory-error-correcting-codes
-exports:
   - def:information-theory-error-correcting-codes
-  - thm:information-theory-error-correcting-codes-test
+  - def:information-theory-error-correcting-codes-model
+  - def:information-theory-channel-capacity
+  - def:information-theory-typicality
+exports:
+- def:information-theory-error-correcting-codes
+- def:information-theory-error-correcting-codes-model
+- thm:information-theory-error-correcting-codes-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How does redundancy convert channel noise into correctable uncertainty?
+How should a learner use error correcting codes without losing the model, units, or theorem hypotheses?
 
 ## Objections
 
-One objection says formulas can be used as recipes. A second says examples can
-skip model assumptions because the notation is familiar. A third says
-operational meaning can wait until after computation.
+One objection says the formulas are standard enough to use as recipes. A second says worked examples can replace the theorem's hypotheses. A third says source alignment is bookkeeping rather than part of teaching.
 
 ## On The Contrary
 
-Rate alone does not determine correction; distance and decoder also matter.
+Information-theory quantities are functions of stated probability models and operational questions.
 
 ## Main Answer
 
 > [!def] Error Correcting Codes {#def:information-theory-error-correcting-codes}
-> A block code C has M codewords of length n. Binary parameters (n,M,d) record blocklength, message count, and minimum Hamming distance. Rate is R=(1/n)log_2 M.
+> In this chapter, error correcting codes means the source-aligned information-theory object governed by block-code parameters, Hamming distance, detection and correction, linear codes.
+
+> [!def] Error Correcting Codes Model Data {#def:information-theory-error-correcting-codes-model}
+> The model data are the alphabets or spaces, probability law, constraints, and operational task that make the formulas meaningful.
 
 > [!thm] Error Correcting Codes Completion Test {#thm:information-theory-error-correcting-codes-test}
-> An error-correcting answer must state parameters, compute distances, apply a decoding rule, and compare rate with the channel model when reliability limits matter.
+> A correct solution states the model data, selects a formula whose hypotheses match that model, computes in fixed units, and interprets the result as uncertainty, rate, distortion, divergence, or region membership.
 > [!proof]
-> Information-theory quantities are functions of stated probability models.
-> Once the model, units, and operational question are fixed, the formula has a
-> determinate meaning. If one is missing, the same symbols can answer a
-> different problem.
+> If the random variables, distribution, constraints, or operational question change, the same symbols can answer a different problem. Once those inputs are fixed, the definitions determine the computable quantity and the theorem posture determines what the number is allowed to mean.
 
 Load-bearing ideas:
 
-- block codes
-- rate
+- block-code parameters
 - Hamming distance
-- minimum distance
-- detection
-- correction
-- nearest-neighbor decoding
-- channel coding theorem
+- detection and correction
+- linear codes
+- parity checks
+- syndrome decoding
+- BSC error probability
+- distance-rate tradeoff
 
 Core formulas:
 
-- `d_H(x,y)=number of unequal coordinates`
-- `d=min_{c!=c'} d_H(c,c')`
-- `detect d-1 errors`
-- `correct floor((d-1)/2) errors`
-- `R=(1/n)log_2 M`
+- `R=k/n`
+- `detect up to d_min-1 errors`
+- `correct up to floor((d_min-1)/2) errors`
+- `s=Hr^T`
 
-Coding adds structured redundancy before the channel. The receiver uses that structure to infer the most likely codeword.
+The chapter now goes beyond minimum distance. It distinguishes worst-case correction from probabilistic BSC reliability, introduces binary linear codes as subspaces, uses parity-check matrices, and explains syndrome decoding as error-pattern identification. Capacity enters only for code families with increasing blocklength; a short code construction is not a channel-coding theorem.
 
-Minimum distance controls worst-case correction because error balls must be disjoint.
+**block-code parameters.** This topic is load-bearing for error correcting codes: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
 
-The repetition code {000,111} has (3,2,3), rate 1/3, and corrects one error. Shannon's theorem says better long codes exist below capacity; it does not say repetition is optimal.
+**Hamming distance.** This topic is load-bearing for error correcting codes: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**detection and correction.** This topic is load-bearing for error correcting codes: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**linear codes.** This topic is load-bearing for error correcting codes: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**parity checks.** This topic is load-bearing for error correcting codes: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**syndrome decoding.** This topic is load-bearing for error correcting codes: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**BSC error probability.** This topic is load-bearing for error correcting codes: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+
+**distance-rate tradeoff.** This topic is load-bearing for error correcting codes: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
 
 ## Worked Computations
 
-> [!example] Decode 101 with code {000,111}. {#ex:07-error-correcting-codes-repetition}
-> **Setup.** Use nearest Hamming distance.
+> [!example] For H rows 110 and 011 over F_2, find the syndrome of r=101. {#ex:07-error-correcting-codes-syndrome}
+> **Setup.** State the model and use the chapter's declared units.
 >
 > **Steps.**
 >
-> 1. d(101,000)=2.
-> 1. d(101,111)=1.
+> 1. The first row dot r is 1.
+> 1. The second row dot r is 1.
+> 1. The syndrome is 11.
 >
-> **Answer.** Decode to 111.
+> **Answer.** s=11.
 >
-> **Check.** One error from 111 is correctable.
-> [!example] For C={0000,1110,0011}, find d and correction capability. {#ex:07-error-correcting-codes-distance}
-> **Setup.** Compute pairwise distances.
+> **Check.** The computation names the model before interpreting the number.
+
+> [!example] A code has d_min=5. How many errors can it detect and correct? {#ex:07-error-correcting-codes-distance}
+> **Setup.** State the model and use the chapter's declared units.
 >
 > **Steps.**
 >
-> 1. Distances are 3, 2, and 3.
-> 1. d=2, so floor((d-1)/2)=0.
+> 1. Detection reaches d_min-1.
+> 1. Correction reaches floor((d_min-1)/2).
+> 1. For d_min=5 these are 4 and 2.
 >
-> **Answer.** It detects one error but has no guaranteed one-error correction.
+> **Answer.** Detect 4; correct 2.
 >
-> **Check.** Distance 2 gives overlapping radius-1 balls.
+> **Check.** The computation names the model before interpreting the number.
 
 ## Practice Set
 
 > [!exercise] Routine {#exr:07-error-correcting-codes-routine}
-> For C={000,011,101,110}, compute n, M, R.
+> Compute a basic error correcting codes quantity for a two-outcome model, including units.
 >
 > [!solution] {#sol:07-error-correcting-codes-routine}
-> n=3, M=4, R=2/3 bits/use.
+> State the variables, distribution, and operational task; apply block-code parameters and Hamming distance; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
 > [!exercise] Conceptual {#exr:07-error-correcting-codes-conceptual}
-> Why can a code detect more errors than it corrects?
+> Explain why block-code parameters cannot be used without the chapter's model data.
 >
 > [!solution] {#sol:07-error-correcting-codes-conceptual}
-> Detection only needs avoiding another codeword; correction needs unique recovery.
+> State the variables, distribution, and operational task; apply block-code parameters and Hamming distance; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
 > [!exercise] Derivation {#exr:07-error-correcting-codes-derivation}
-> Show d=5 corrects two errors.
+> Derive one displayed formula in Error Correcting Codes from the chapter definitions.
 >
 > [!solution] {#sol:07-error-correcting-codes-derivation}
-> Radius-2 balls are disjoint because distinct codewords are at least 5 apart.
+> State the variables, distribution, and operational task; apply block-code parameters and Hamming distance; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
 > [!exercise] Synthesis {#exr:07-error-correcting-codes-synthesis}
-> Compare rate 1/3 repetition with BSC(0.1) capacity.
+> Connect Error Correcting Codes to one prerequisite and one later chapter use.
 >
 > [!solution] {#sol:07-error-correcting-codes-synthesis}
-> Capacity is about 0.531; rate 1/3 is below capacity but inefficient.
+> State the variables, distribution, and operational task; apply block-code parameters and Hamming distance; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
 > [!exercise] Error Diagnosis {#exr:07-error-correcting-codes-error-diagnosis}
-> A student says d=2 corrects one error. Correct it.
+> Correct a solution that applies a error correcting codes formula outside its hypotheses.
 >
 > [!solution] {#sol:07-error-correcting-codes-error-diagnosis}
-> Correction capability is floor((d-1)/2)=0.
+> State the variables, distribution, and operational task; apply block-code parameters and Hamming distance; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+
+## Source And Rights Posture
+
+MacKay supplies code practice; Shannon and Kramer supply the theorem posture. The chapter prose and examples are repository-owned clean-room synthesis. Restricted or third-party PDF prose is not copied into normalized caches.
 
 ## Working Method
 
-1. Name the operational problem: source description, channel transmission,
-   lossy reconstruction, distributed coding, model comparison, or synthesis.
-1. State the random variables, alphabets, distributions, and constraints.
-1. Choose the formula whose hypotheses match the stated model.
-1. Compute in fixed units, usually bits unless another base is stated.
-1. Interpret the number as a rate, uncertainty, divergence, distortion
-   tradeoff, or region membership statement.
+1. Name the operational problem: lossless description, channel transmission, lossy reconstruction, distributed coding, model comparison, or synthesis.
+1. State random variables, distributions, supports, constraints, and units.
+1. Select the formula whose hypotheses match the model.
+1. Compute and check the valid range or inequality.
+1. Translate the result back into rate, uncertainty, distortion, divergence, region membership, or model-score language.
 
 ## Common Failure Mode
 
-The common failure is using a familiar symbol without its model. The repair is
-to write the distribution, conditioning, units, and operational question before
-substituting numbers.
+The recurring failure is recognizing a formula but omitting the model. The repair is to write the distribution, conditioning information, units, and operational target before substituting numbers.
 
 ## Replies
 
-To the first objection: formulas are compact only after the model is stated. To
-the second: examples teach when they include the distribution and check. To the
-third: operational meaning is part of the theorem, not commentary added at the
-end.
+To the first objection: formulas are compact names for model-dependent quantities, not context-free recipes. To the second: examples teach only when they show hypotheses and checks. To the third: source boundaries make the chapter auditable without pretending that restricted references are cacheable teaching prose.

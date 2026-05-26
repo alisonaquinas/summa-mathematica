@@ -1,6 +1,6 @@
 # Book test report — `numerical-analysis`
 
-**Generated:** 2026-05-26T13:55:39+00:00
+**Generated:** 2026-05-26T14:18:41+00:00
 
 ## Gate A (build/render)
 

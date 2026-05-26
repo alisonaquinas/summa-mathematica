@@ -1,6 +1,6 @@
 # Book test report — `linear-algebra`
 
-**Generated:** 2026-05-26T14:12:18+00:00
+**Generated:** 2026-05-26T14:18:50+00:00
 
 ## Gate A (build/render)
 

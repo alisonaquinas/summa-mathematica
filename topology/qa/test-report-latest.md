@@ -1,6 +1,6 @@
 # Book test report — `topology`
 
-**Generated:** 2026-05-26T13:49:36+00:00
+**Generated:** 2026-05-26T14:18:34+00:00
 
 ## Gate A (build/render)
 

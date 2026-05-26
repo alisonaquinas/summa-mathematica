@@ -4,18 +4,30 @@
     {
       "id": "def:computer-vision-filtering",
       "deps": []
+    },
+    {
+      "id": "def:filtering-workflow",
+      "deps": [
+        "def:computer-vision-filtering"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:computer-vision-filtering-test",
       "deps": [
-        "def:computer-vision-filtering"
+        "def:computer-vision-filtering",
+        "def:filtering-workflow"
       ]
     }
   ],
+  "dependencies": [
+    "def:computer-vision-filtering",
+    "def:filtering-workflow"
+  ],
   "exports": [
     "def:computer-vision-filtering",
+    "def:filtering-workflow",
     "thm:computer-vision-filtering-test"
   ]
 }

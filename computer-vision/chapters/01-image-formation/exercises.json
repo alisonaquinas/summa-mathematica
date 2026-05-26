@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:01-image-formation-routine",
       "difficulty": "routine",
-      "prompt": "Compute `u,v` for `K=[[600,0,300],[0,600,200],[0,0,1]]` and `X_c=(0.2,0.1,4)`.",
-      "originality_signature": "01-image-formation-routine-cv-teaching-20260524",
+      "prompt": "Project `(0.3,0.2,3)` with `fx=600`, `fy=600`, `cx=320`, `cy=240` and identity pose.",
+      "originality_signature": "01-image-formation-routine-cv-remediation-20260526",
       "solution_anchor": "sol:01-image-formation-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:01-image-formation-conceptual",
       "difficulty": "medium",
-      "prompt": "Explain why doubling depth halves apparent size.",
-      "originality_signature": "01-image-formation-conceptual-cv-teaching-20260524",
+      "prompt": "Why must a metric measurement name calibration?",
+      "originality_signature": "01-image-formation-conceptual-cv-remediation-20260526",
       "solution_anchor": "sol:01-image-formation-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:01-image-formation-derivation",
       "difficulty": "medium",
-      "prompt": "Derive the pixel equations from `x ~ K [R|t] X_w` for a point already in camera coordinates.",
-      "originality_signature": "01-image-formation-derivation-cv-teaching-20260524",
+      "prompt": "Show how radial distortion changes normalized coordinate `(0.5,0.4)` with `k1=-0.1`.",
+      "originality_signature": "01-image-formation-derivation-cv-remediation-20260526",
       "solution_anchor": "sol:01-image-formation-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:01-image-formation-synthesis",
       "difficulty": "medium",
-      "prompt": "List checks before measuring a door width from one photo.",
-      "originality_signature": "01-image-formation-synthesis-cv-teaching-20260524",
+      "prompt": "Plan a phone-camera capture for measuring a flat poster.",
+      "originality_signature": "01-image-formation-synthesis-cv-remediation-20260526",
       "solution_anchor": "sol:01-image-formation-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:01-image-formation-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "A wide-angle image curves straight wall edges. What failed?",
-      "originality_signature": "01-image-formation-error-diagnosis-cv-teaching-20260524",
+      "prompt": "Residuals are small at the center and large at corners. What is likely missing?",
+      "originality_signature": "01-image-formation-error-diagnosis-cv-remediation-20260526",
       "solution_anchor": "sol:01-image-formation-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:01-image-formation-routine",
       "exercise_anchor": "exr:01-image-formation-routine",
-      "solution": "Normalized coordinates are `(0.05,0.025)`, so `(u,v)=(330,215)`."
+      "solution": "Normalized coordinates are `(0.1,0.0667)`, so the pixel is approximately `(380,280)`."
     },
     {
       "anchor": "sol:01-image-formation-conceptual",
       "exercise_anchor": "exr:01-image-formation-conceptual",
-      "solution": "Projection divides lateral coordinates by depth, so `X/Z` and `Y/Z` are halved."
+      "solution": "Pixel distances depend on focal length, depth, distortion, and pose; calibration supplies the map from pixels to rays or metric geometry."
     },
     {
       "anchor": "sol:01-image-formation-derivation",
       "exercise_anchor": "exr:01-image-formation-derivation",
-      "solution": "Divide by `Z`, then multiply by `K`: `u=f_x X/Z+sY/Z+c_x`, `v=f_y Y/Z+c_y`."
+      "solution": "`r^2=0.41`, factor `0.959`; the distorted point is about `(0.4795,0.3836)`."
     },
     {
       "anchor": "sol:01-image-formation-synthesis",
       "exercise_anchor": "exr:01-image-formation-synthesis",
-      "solution": "Calibration or plane homography, distortion correction, endpoint uncertainty, and known scale/depth."
+      "solution": "Calibrate intrinsics/distortion, photograph a known planar target, estimate pose or homography, undistort, and report residuals and scale."
     },
     {
       "anchor": "sol:01-image-formation-error-diagnosis",
       "exercise_anchor": "exr:01-image-formation-error-diagnosis",
-      "solution": "Radial distortion was ignored; undistort or use distorted-ray geometry."
+      "solution": "The lens distortion model or its calibration coverage is inadequate."
     }
   ]
 }

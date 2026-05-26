@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:02-filtering-routine",
       "difficulty": "routine",
-      "prompt": "Apply `[1,2,1]/4` to row `[4,8,12]` at the center.",
-      "originality_signature": "02-filtering-routine-cv-teaching-20260524",
+      "prompt": "Average the center of patch `[[1,2,1],[2,6,2],[1,2,1]]` with a normalized box filter.",
+      "originality_signature": "02-filtering-routine-cv-remediation-20260526",
       "solution_anchor": "sol:02-filtering-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:02-filtering-conceptual",
       "difficulty": "medium",
-      "prompt": "When prefer median over Gaussian filtering?",
-      "originality_signature": "02-filtering-conceptual-cv-teaching-20260524",
+      "prompt": "Why does a Gaussian blur remove high-frequency noise?",
+      "originality_signature": "02-filtering-conceptual-cv-remediation-20260526",
       "solution_anchor": "sol:02-filtering-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:02-filtering-derivation",
       "difficulty": "medium",
-      "prompt": "Why is separable 5 by 5 Gaussian filtering cheaper than full 2D convolution?",
-      "originality_signature": "02-filtering-derivation-cv-teaching-20260524",
+      "prompt": "Explain why a two-pass separable `5 x 5` Gaussian costs 10 samples, not 25.",
+      "originality_signature": "02-filtering-derivation-cv-remediation-20260526",
       "solution_anchor": "sol:02-filtering-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:02-filtering-synthesis",
       "difficulty": "medium",
-      "prompt": "Design preprocessing for noisy edge detection.",
-      "originality_signature": "02-filtering-synthesis-cv-teaching-20260524",
+      "prompt": "Choose a denoising method for salt-and-pepper noise on document text.",
+      "originality_signature": "02-filtering-synthesis-cv-remediation-20260526",
       "solution_anchor": "sol:02-filtering-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:02-filtering-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "A bilateral filter leaves grain in a textured wall. What failed?",
-      "originality_signature": "02-filtering-error-diagnosis-cv-teaching-20260524",
+      "prompt": "A bilateral filter leaves speckles in a flat wall. What parameter is too conservative?",
+      "originality_signature": "02-filtering-error-diagnosis-cv-remediation-20260526",
       "solution_anchor": "sol:02-filtering-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:02-filtering-routine",
       "exercise_anchor": "exr:02-filtering-routine",
-      "solution": "`(4+16+12)/4=8`."
+      "solution": "The sum is 18, so the normalized average is 2."
     },
     {
       "anchor": "sol:02-filtering-conceptual",
       "exercise_anchor": "exr:02-filtering-conceptual",
-      "solution": "Median rejects sparse impulse noise; Gaussian handles small additive noise with blur."
+      "solution": "Local averaging damps rapid alternation more than slowly varying structure; in frequency terms it is low-pass."
     },
     {
       "anchor": "sol:02-filtering-derivation",
       "exercise_anchor": "exr:02-filtering-derivation",
-      "solution": "Full uses 25 multiplies per pixel; two 1D passes use 10."
+      "solution": "Apply a length-5 horizontal kernel and then a length-5 vertical kernel."
     },
     {
       "anchor": "sol:02-filtering-synthesis",
       "exercise_anchor": "exr:02-filtering-synthesis",
-      "solution": "Use modest Gaussian or bilateral denoising, state sigma and boundary mode, then compute gradients."
+      "solution": "Use median filtering or a small rank filter, then check that strokes remain connected."
     },
     {
       "anchor": "sol:02-filtering-error-diagnosis",
       "exercise_anchor": "exr:02-filtering-error-diagnosis",
-      "solution": "Range sigma or spatial support is too small for within-region averaging."
+      "solution": "The range or spatial scale may be too small, so similar noisy values are not averaged enough."
     }
   ]
 }

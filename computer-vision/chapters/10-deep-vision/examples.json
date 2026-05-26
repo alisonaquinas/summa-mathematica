@@ -1,26 +1,38 @@
 [
   {
-    "id": "ex:10-deep-vision-routine",
-    "problem": "Compute convolution shape.",
-    "setup": "Input `32 x 32 x 3`, kernel 3, stride 1, padding 1, filters 16.",
+    "id": "ex:10-deep-vision-cross-entropy",
+    "problem": "Compute a two-class cross-entropy loss.",
+    "setup": "Predicted probability for the true class is `0.8`.",
     "steps": [
-      "Apply output formula.",
-      "Repeat width.",
-      "Set channels to filters."
+      "Use negative log likelihood.",
+      "Compute `-log(0.8)`.",
+      "Interpret smaller loss as higher confidence on the true label."
     ],
-    "answer": "Output is `32 x 32 x 16`.",
-    "check": "Padding preserves spatial size."
+    "answer": "The loss is about `0.223`.",
+    "check": "Loss is not accuracy; it measures calibrated confidence."
   },
   {
-    "id": "ex:10-deep-vision-diagnostic",
-    "problem": "Diagnose overfitting.",
-    "setup": "Training loss falls, validation loss rises after epoch 8.",
+    "id": "ex:10-deep-vision-shape-flow",
+    "problem": "Trace a convolution shape.",
+    "setup": "Input `64 x 64 x 3`, kernel 3, stride 2, padding 1, filters 32.",
     "steps": [
-      "Compare curves.",
-      "Check data size/augmentation.",
-      "Use regularization, early stopping, transfer, or data."
+      "Apply `floor((H+2p-k)/s)+1`.",
+      "Repeat for width.",
+      "Set channels to filter count."
     ],
-    "answer": "The model is overfitting.",
-    "check": "Split behavior gives the diagnosis."
+    "answer": "The output is `32 x 32 x 32`.",
+    "check": "Shape arithmetic catches head/backbone mismatches."
+  },
+  {
+    "id": "ex:10-deep-vision-vit-boundary",
+    "problem": "Explain a vision transformer handoff.",
+    "setup": "Images are split into patches and processed by attention.",
+    "steps": [
+      "Identify patch tokens.",
+      "Keep CV discussion focused on visual data, outputs, and metrics.",
+      "Hand general attention training details to machine learning."
+    ],
+    "answer": "The CV chapter should teach when and why patch-token models fit vision tasks.",
+    "check": "Do not turn the chapter into a general transformer course."
   }
 ]

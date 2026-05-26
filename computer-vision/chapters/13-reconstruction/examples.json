@@ -1,26 +1,38 @@
 [
   {
-    "id": "ex:13-reconstruction-routine",
-    "problem": "Write BA residual.",
-    "setup": "Camera `P_i` observes point `X_j` at `x_ij`.",
+    "id": "ex:13-reconstruction-triangulation-rays",
+    "problem": "Explain linear triangulation.",
+    "setup": "Two calibrated image points define two camera rays.",
     "steps": [
-      "Project point.",
-      "Subtract from observation.",
-      "Use residual norm."
+      "Represent the 3D point as the least-squares intersection of rays.",
+      "Reject points behind either camera.",
+      "Project the point back and compute residuals."
     ],
-    "answer": "`r_ij=x_ij-project(P_i,X_j)`.",
-    "check": "Residuals are image-coordinate errors."
+    "answer": "The accepted 3D point minimizes ray and reprojection disagreement.",
+    "check": "Cheirality and reprojection checks are both required."
   },
   {
-    "id": "ex:13-reconstruction-diagnostic",
-    "problem": "Diagnose unknown scale.",
-    "setup": "One moving monocular camera with no baseline or control.",
+    "id": "ex:13-reconstruction-bundle-adjustment",
+    "problem": "Write a bundle-adjustment objective.",
+    "setup": "Cameras `P_i` observe points `X_j` as pixels `x_ij`.",
     "steps": [
-      "Check metric information.",
-      "Identify scale ambiguity.",
-      "Add known distance, stereo, GPS/IMU, or control points."
+      "Project each visible point into each observing camera.",
+      "Subtract predicted pixels from observed pixels.",
+      "Minimize robust sum of residual norms over cameras and points."
     ],
-    "answer": "Absolute scale is unavailable.",
-    "check": "Shape and metric measurement are separate."
+    "answer": "A standard objective is `sum rho(||x_ij - project(P_i,X_j)||^2)`.",
+    "check": "BA refines both structure and cameras."
+  },
+  {
+    "id": "ex:13-reconstruction-photogrammetry-control",
+    "problem": "Use control and check points.",
+    "setup": "A sculpture scan includes coded targets with known metric distances.",
+    "steps": [
+      "Use control points to set orientation and scale.",
+      "Reserve check points for independent accuracy.",
+      "Report residuals in object units, not just pixels."
+    ],
+    "answer": "Metric trust comes from independent check residuals.",
+    "check": "Do not tune on all targets and then call them independent checks."
   }
 ]

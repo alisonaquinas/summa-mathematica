@@ -4,18 +4,30 @@
     {
       "id": "def:computer-vision-feature-descriptors",
       "deps": []
+    },
+    {
+      "id": "def:feature-descriptors-workflow",
+      "deps": [
+        "def:computer-vision-feature-descriptors"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:computer-vision-feature-descriptors-test",
       "deps": [
-        "def:computer-vision-feature-descriptors"
+        "def:computer-vision-feature-descriptors",
+        "def:feature-descriptors-workflow"
       ]
     }
   ],
+  "dependencies": [
+    "def:computer-vision-feature-descriptors",
+    "def:feature-descriptors-workflow"
+  ],
   "exports": [
     "def:computer-vision-feature-descriptors",
+    "def:feature-descriptors-workflow",
     "thm:computer-vision-feature-descriptors-test"
   ]
 }

@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:14-computer-vision-synthesis-routine",
       "difficulty": "routine",
-      "prompt": "Choose metrics for detection plus tracking in warehouse video.",
-      "originality_signature": "14-computer-vision-synthesis-routine-cv-teaching-20260524",
+      "prompt": "Route a task that returns a mask for every road pixel.",
+      "originality_signature": "14-computer-vision-synthesis-routine-cv-remediation-20260526",
       "solution_anchor": "sol:14-computer-vision-synthesis-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:14-computer-vision-synthesis-conceptual",
       "difficulty": "medium",
-      "prompt": "Why start from output type?",
-      "originality_signature": "14-computer-vision-synthesis-conceptual-cv-teaching-20260524",
+      "prompt": "Why does output type come before algorithm choice?",
+      "originality_signature": "14-computer-vision-synthesis-conceptual-cv-remediation-20260526",
       "solution_anchor": "sol:14-computer-vision-synthesis-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:14-computer-vision-synthesis-derivation",
       "difficulty": "medium",
-      "prompt": "For planar document scanning, what geometry model and check?",
-      "originality_signature": "14-computer-vision-synthesis-derivation-cv-teaching-20260524",
+      "prompt": "Explain why metric 3D needs more than two pretty images.",
+      "originality_signature": "14-computer-vision-synthesis-derivation-cv-remediation-20260526",
       "solution_anchor": "sol:14-computer-vision-synthesis-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:14-computer-vision-synthesis-synthesis",
       "difficulty": "medium",
-      "prompt": "Design AR tabletop placement pipeline.",
-      "originality_signature": "14-computer-vision-synthesis-synthesis-cv-teaching-20260524",
+      "prompt": "Design a warehouse inventory vision pipeline.",
+      "originality_signature": "14-computer-vision-synthesis-synthesis-cv-remediation-20260526",
       "solution_anchor": "sol:14-computer-vision-synthesis-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:14-computer-vision-synthesis-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "Night detector misses, stereo noisy, tracking fragments. Debug order?",
-      "originality_signature": "14-computer-vision-synthesis-error-diagnosis-cv-teaching-20260524",
+      "prompt": "A system has high classification accuracy but misses rare defects. What audit is needed?",
+      "originality_signature": "14-computer-vision-synthesis-error-diagnosis-cv-remediation-20260526",
       "solution_anchor": "sol:14-computer-vision-synthesis-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:14-computer-vision-synthesis-routine",
       "exercise_anchor": "exr:14-computer-vision-synthesis-routine",
-      "solution": "AP/precision-recall for boxes, IDF1/MOTA and count error for tracks."
+      "solution": "This is semantic segmentation; use IoU, boundary checks, and class-imbalance diagnostics."
     },
     {
       "anchor": "sol:14-computer-vision-synthesis-conceptual",
       "exercise_anchor": "exr:14-computer-vision-synthesis-conceptual",
-      "solution": "Output determines evidence, assumptions, and metrics."
+      "solution": "The output determines assumptions, evidence, metric, and failure modes."
     },
     {
       "anchor": "sol:14-computer-vision-synthesis-derivation",
       "exercise_anchor": "exr:14-computer-vision-synthesis-derivation",
-      "solution": "Use homography; check reprojection residuals and page curl."
+      "solution": "Metric 3D requires camera geometry, scale, residuals, and independent checks."
     },
     {
       "anchor": "sol:14-computer-vision-synthesis-synthesis",
       "exercise_anchor": "exr:14-computer-vision-synthesis-synthesis",
-      "solution": "Calibrate, detect/track table features, estimate plane pose or SLAM map, render with pose smoothing, evaluate jitter/drift."
+      "solution": "Detect objects, recognize SKUs, track across frames, use calibration for shelf locations, and report AP plus ID metrics."
     },
     {
       "anchor": "sol:14-computer-vision-synthesis-error-diagnosis",
       "exercise_anchor": "exr:14-computer-vision-synthesis-error-diagnosis",
-      "solution": "Start exposure/noise, then detector domain shift, stereo confidence, tracker association/occlusion."
+      "solution": "Inspect class imbalance, recall for rare classes, thresholding, and deployment-domain failures."
     }
   ]
 }

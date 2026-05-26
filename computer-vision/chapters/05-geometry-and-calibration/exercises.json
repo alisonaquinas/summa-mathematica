@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:05-geometry-and-calibration-routine",
       "difficulty": "routine",
-      "prompt": "Convert homogeneous point `(6,9,3)` to pixels.",
-      "originality_signature": "05-geometry-and-calibration-routine-cv-teaching-20260524",
+      "prompt": "Convert homogeneous target `(18,35,1)` to pixels.",
+      "originality_signature": "05-geometry-and-calibration-routine-cv-remediation-20260526",
       "solution_anchor": "sol:05-geometry-and-calibration-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:05-geometry-and-calibration-conceptual",
       "difficulty": "medium",
-      "prompt": "Why does a poster admit a homography but a room usually does not?",
-      "originality_signature": "05-geometry-and-calibration-conceptual-cv-teaching-20260524",
+      "prompt": "Why are four collinear point pairs bad for homography estimation?",
+      "originality_signature": "05-geometry-and-calibration-conceptual-cv-remediation-20260526",
       "solution_anchor": "sol:05-geometry-and-calibration-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:05-geometry-and-calibration-derivation",
       "difficulty": "medium",
-      "prompt": "State calibration residual check.",
-      "originality_signature": "05-geometry-and-calibration-derivation-cv-teaching-20260524",
+      "prompt": "State the residual used after calibration.",
+      "originality_signature": "05-geometry-and-calibration-derivation-cv-remediation-20260526",
       "solution_anchor": "sol:05-geometry-and-calibration-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:05-geometry-and-calibration-synthesis",
       "difficulty": "medium",
-      "prompt": "Plan phone-camera metric calibration.",
-      "originality_signature": "05-geometry-and-calibration-synthesis-cv-teaching-20260524",
+      "prompt": "Design a calibration capture session.",
+      "originality_signature": "05-geometry-and-calibration-synthesis-cv-remediation-20260526",
       "solution_anchor": "sol:05-geometry-and-calibration-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:05-geometry-and-calibration-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "Model works at center but not corners. What is missing?",
-      "originality_signature": "05-geometry-and-calibration-error-diagnosis-cv-teaching-20260524",
+      "prompt": "A homography aligns a poster center but tears at the edges of a room scene. Why?",
+      "originality_signature": "05-geometry-and-calibration-error-diagnosis-cv-remediation-20260526",
       "solution_anchor": "sol:05-geometry-and-calibration-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:05-geometry-and-calibration-routine",
       "exercise_anchor": "exr:05-geometry-and-calibration-routine",
-      "solution": "Divide by 3 to get `(2,3)`."
+      "solution": "The pixel is `(18,35)`."
     },
     {
       "anchor": "sol:05-geometry-and-calibration-conceptual",
       "exercise_anchor": "exr:05-geometry-and-calibration-conceptual",
-      "solution": "A poster is planar; a room has depth variation and parallax."
+      "solution": "They do not constrain the plane transform in two dimensions; the DLT matrix loses stable rank."
     },
     {
       "anchor": "sol:05-geometry-and-calibration-derivation",
       "exercise_anchor": "exr:05-geometry-and-calibration-derivation",
-      "solution": "Project known target points through intrinsics, pose, and distortion; compare to observed pixels."
+      "solution": "Project known target points through intrinsics, distortion, and pose; subtract predicted pixels from observed pixels."
     },
     {
       "anchor": "sol:05-geometry-and-calibration-synthesis",
       "exercise_anchor": "exr:05-geometry-and-calibration-synthesis",
-      "solution": "Capture target across field, estimate intrinsics/distortion, inspect residuals, undistort, use pose or plane geometry."
+      "solution": "Capture a planar target across the image, at multiple orientations and scales, estimate intrinsics/distortion, and inspect residual maps."
     },
     {
       "anchor": "sol:05-geometry-and-calibration-error-diagnosis",
       "exercise_anchor": "exr:05-geometry-and-calibration-error-diagnosis",
-      "solution": "Lens distortion, especially radial distortion."
+      "solution": "The scene is not one plane; depth variation creates parallax."
     }
   ]
 }

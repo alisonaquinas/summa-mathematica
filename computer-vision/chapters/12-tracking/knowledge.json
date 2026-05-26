@@ -4,18 +4,30 @@
     {
       "id": "def:computer-vision-tracking",
       "deps": []
+    },
+    {
+      "id": "def:tracking-workflow",
+      "deps": [
+        "def:computer-vision-tracking"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:computer-vision-tracking-test",
       "deps": [
-        "def:computer-vision-tracking"
+        "def:computer-vision-tracking",
+        "def:tracking-workflow"
       ]
     }
   ],
+  "dependencies": [
+    "def:computer-vision-tracking",
+    "def:tracking-workflow"
+  ],
   "exports": [
     "def:computer-vision-tracking",
+    "def:tracking-workflow",
     "thm:computer-vision-tracking-test"
   ]
 }

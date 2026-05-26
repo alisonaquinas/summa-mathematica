@@ -4,18 +4,30 @@
     {
       "id": "def:computer-vision-segmentation",
       "deps": []
+    },
+    {
+      "id": "def:segmentation-workflow",
+      "deps": [
+        "def:computer-vision-segmentation"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:computer-vision-segmentation-test",
       "deps": [
-        "def:computer-vision-segmentation"
+        "def:computer-vision-segmentation",
+        "def:segmentation-workflow"
       ]
     }
   ],
+  "dependencies": [
+    "def:computer-vision-segmentation",
+    "def:segmentation-workflow"
+  ],
   "exports": [
     "def:computer-vision-segmentation",
+    "def:segmentation-workflow",
     "thm:computer-vision-segmentation-test"
   ]
 }

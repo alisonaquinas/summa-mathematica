@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:06-stereo-routine",
       "difficulty": "routine",
-      "prompt": "For `f=600`, `B=0.20`, `d=30`, compute depth.",
-      "originality_signature": "06-stereo-routine-cv-teaching-20260524",
+      "prompt": "Compute depth for `f=600 px`, `B=0.10 m`, `d=20 px`.",
+      "originality_signature": "06-stereo-routine-cv-remediation-20260526",
       "solution_anchor": "sol:06-stereo-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:06-stereo-conceptual",
       "difficulty": "medium",
-      "prompt": "Why does rectification speed matching?",
-      "originality_signature": "06-stereo-conceptual-cv-teaching-20260524",
+      "prompt": "Why does rectification simplify matching?",
+      "originality_signature": "06-stereo-conceptual-cv-remediation-20260526",
       "solution_anchor": "sol:06-stereo-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:06-stereo-derivation",
       "difficulty": "medium",
-      "prompt": "State relation between `F` and `E`.",
-      "originality_signature": "06-stereo-derivation-cv-teaching-20260524",
+      "prompt": "If disparity decreases from 20 to 10 with fixed `fB`, what happens to depth?",
+      "originality_signature": "06-stereo-derivation-cv-remediation-20260526",
       "solution_anchor": "sol:06-stereo-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:06-stereo-synthesis",
       "difficulty": "medium",
-      "prompt": "Plan stereo depth for a robot hallway.",
-      "originality_signature": "06-stereo-synthesis-cv-teaching-20260524",
+      "prompt": "Plan stereo depth for warehouse shelves.",
+      "originality_signature": "06-stereo-synthesis-cv-remediation-20260526",
       "solution_anchor": "sol:06-stereo-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:06-stereo-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "Why is far depth noisy with 1-pixel disparity error?",
-      "originality_signature": "06-stereo-error-diagnosis-cv-teaching-20260524",
+      "prompt": "A blank wall has unstable disparities. Why?",
+      "originality_signature": "06-stereo-error-diagnosis-cv-remediation-20260526",
       "solution_anchor": "sol:06-stereo-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:06-stereo-routine",
       "exercise_anchor": "exr:06-stereo-routine",
-      "solution": "`Z=4.0` meters."
+      "solution": "`Z=600*0.10/20=3 m`."
     },
     {
       "anchor": "sol:06-stereo-conceptual",
       "exercise_anchor": "exr:06-stereo-conceptual",
-      "solution": "It turns 2D search into 1D scanline search."
+      "solution": "Corresponding points lie on the same image row, so the search becomes one-dimensional."
     },
     {
       "anchor": "sol:06-stereo-derivation",
       "exercise_anchor": "exr:06-stereo-derivation",
-      "solution": "`F=K2^{-T} E K1^{-1}`."
+      "solution": "Depth doubles because `Z` is inversely proportional to disparity."
     },
     {
       "anchor": "sol:06-stereo-synthesis",
       "exercise_anchor": "exr:06-stereo-synthesis",
-      "solution": "Calibrate, rectify, match with robust cost, enforce smoothness, mark occlusions, convert disparity."
+      "solution": "Calibrate, rectify, choose texture-aware matching, reject occlusions, compute depth, and validate with known distances."
     },
     {
       "anchor": "sol:06-stereo-error-diagnosis",
       "exercise_anchor": "exr:06-stereo-error-diagnosis",
-      "solution": "Depth is proportional to `1/d`; far disparities are small."
+      "solution": "Texture is insufficient; many disparities have similar matching costs."
     }
   ]
 }

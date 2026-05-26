@@ -5,10 +5,14 @@ sources:
   - computer-vision-repo-derived ch.7
 kg_deps:
   def:computer-vision-motion: []
+  def:motion-workflow:
+    - def:computer-vision-motion
   thm:computer-vision-motion-test:
     - def:computer-vision-motion
+    - def:motion-workflow
 exports:
   - def:computer-vision-motion
+  - def:motion-workflow
   - thm:computer-vision-motion-test
 ---
 
@@ -16,99 +20,133 @@ exports:
 
 ## Question
 
-How should a learner use motion as a real computer-vision tool rather than a vocabulary list?
+How can a learner actually use motion on image data, with computations and checks visible?
 
 ## Objections
 
-One objection says practical vision systems only need code and data. Another says modern learned models make classical models optional. A third says visual inspection is enough when outputs look plausible.
+One objection says a computer-vision chapter should mostly name the standard algorithms because real systems use libraries. Another says deep models make classical derivations optional. A third says a plausible visual output is enough evidence that the method worked.
 
 ## On The Contrary
 
-A vision result is trustworthy only when image evidence, model assumptions, and task metrics agree.
+A vision result is trustworthy only when the image evidence, model assumptions, computation, and task metric all point to the same conclusion.
 
 ## Main Answer
 
 > [!def] Computer Vision Motion {#def:computer-vision-motion}
-> Brightness constancy says `I(x+u,y+v,t+1)=I(x,y,t)`. Linearization gives `I_x u + I_y v + I_t = 0`; one equation cannot determine two unknown flow components.
+> Motion estimation infers image displacement, object motion, or camera motion from temporal image evidence. Optical flow uses brightness constancy and local spatial gradients to constrain pixel velocity.
+
+> [!def] Motion Workflow {#def:motion-workflow}
+> Lucas-Kanade optical flow stacks many patch equations into a least-squares problem; pyramids, residuals, and conditioning checks decide whether the estimate is trustworthy.
 
 > [!thm] Computer Vision Motion Test {#thm:computer-vision-motion-test}
-> A solution for motion is complete when it states the output, assumptions, computation, and a task-specific verification check.
+> A local flow estimate is observable when the patch has gradient variation in two directions and the least-squares residual is small under the brightness-constancy model.
 > [!proof]
 > The output determines what evidence counts. The assumptions determine which equations or algorithms are legal. The computation gives a candidate result. The metric, residual, or diagnostic check decides whether the result answers the intended vision task.
 
-Load-bearing ideas:
+Source-backed teaching targets:
 
 - brightness constancy
 - optical-flow equation
+- Lucas-Kanade least squares
 - aperture problem
-- Lucas-Kanade
 - Horn-Schunck
+- pyramids
 - parametric motion
-- stabilization
 - motion segmentation
 
-Brightness constancy says `I(x+u,y+v,t+1)=I(x,y,t)`. Linearization gives `I_x u + I_y v + I_t = 0`; one equation cannot determine two unknown flow components.
+### Data Artifact
 
-Lucas-Kanade stacks patch equations `A [u,v]^T=b`, where rows are `[I_x,I_y]` and `b=-I_t`. Horn-Schunck adds global smoothness. Pyramids support coarse-to-fine large motion.
+Lucas-Kanade artifact:
 
-Pixels `(I_x,I_y,I_t)=(1,0,-1)` and `(0,1,-2)` give equations `u=1`, `v=2`, so flow is `(1,2)` pixels per frame.
+| pixel | `I_x` | `I_y` | `I_t` | equation |
+| --- | ---: | ---: | ---: | --- |
+| 1 | 1 | 0 | -1 | `u=1` |
+| 2 | 0 | 1 | -2 | `v=2` |
+| 3 | 1 | 1 | -3 | `u+v=3` |
+| 4 | 2 | 1 | -4 | `2u+v=4` |
 
-Check temporal spacing, brightness assumption, gradient conditioning, residual, confidence, occlusion, and illumination changes.
+The least-squares solution is `(u,v)=(1,2)` with zero residual on these ideal equations. If all rows were multiples of `(1,0)`, the vertical component would be unobservable.
 
-A single long edge leaves tangential flow unconstrained: the aperture problem. Flicker or shadows violate brightness constancy.
+### Worked Procedure
 
-Figure note: Show two frames, flow arrows, and an edge aperture with missing tangential component.
+Motion workflow:
+1. Decide whether the output is dense flow, sparse feature tracks, parametric camera motion, or motion segments.
+2. Check frame spacing so linearized brightness constancy is plausible.
+3. Build `A` from spatial gradients and `b=-I_t` over a patch.
+4. Solve least squares, inspect conditioning and residuals.
+5. Use pyramids for large motion and robust estimation for outliers or independent movers.
 
-> [!example] Routine construction {#ex:07-motion-routine}
-> **Problem.** Solve tiny Lucas-Kanade.
+These steps are deliberately small enough to audit by hand. A library call can replace arithmetic during implementation, but it cannot replace the model statement or the residual check.
+
+### Source-Spine Notes
+
+The chapter is aligned to Szeliski Ch. 9; video and motion lane. Restricted external sources are used as boundary references only; the teachable prose and examples here are clean-room, repo-owned synthesis. The practical requirement is that a learner can execute the core idea without needing the external book open beside them.
+
+> [!example] Lucas Kanade Ls {#ex:07-motion-lucas-kanade-ls}
+> **Problem.** Solve a four-row Lucas-Kanade system.
 >
-> **Setup.** Two equations are `u=1` and `v=2`.
+> **Setup.** Use the equations in the artifact.
 >
 > **Steps.**
 >
-> 1. Stack gradients.
-> 2. Solve shared flow.
-> 3. Check independent directions.
+> 1. Stack rows `[I_x,I_y]` into `A`.
+> 2. Solve `A [u,v]^T=-I_t`.
+> 3. Check residuals.
 >
-> **Answer.** Flow is `(1,2)`.
+> **Answer.** The solution is `(1,2)` pixels per frame with zero residual.
 >
-> **Check.** The patch has two gradient directions.
+> **Check.** Two gradient directions make both components observable.
 
-> [!example] Diagnostic check {#ex:07-motion-diagnostic}
+> [!example] Aperture Conditioning {#ex:07-motion-aperture-conditioning}
 > **Problem.** Diagnose edge-only flow.
 >
-> **Setup.** A vertical edge shifts diagonally.
+> **Setup.** Rows are `[2,0]`, `[3,0]`, `[4,0]`.
 >
 > **Steps.**
 >
-> 1. Write flow constraint.
-> 2. Find tangential ambiguity.
-> 3. Use corners or regularization.
+> 1. Notice all rows point in one gradient direction.
+> 2. Compute that only `u` is constrained.
+> 3. Use corners, regularization, or broader support.
 >
-> **Answer.** Aperture problem underconstrains one component.
+> **Answer.** The vertical component is not observable.
 >
-> **Check.** Failure is observability.
+> **Check.** This is the aperture problem.
+
+> [!example] Stabilization Model {#ex:07-motion-stabilization-model}
+> **Problem.** Choose a video stabilization model.
+>
+> **Setup.** A handheld camera pans across a planar mural.
+>
+> **Steps.**
+>
+> 1. Track features.
+> 2. Fit a homography or affine model with RANSAC.
+> 3. Smooth model parameters over time and warp frames.
+>
+> **Answer.** A parametric global motion model is appropriate.
+>
+> **Check.** Independent moving foreground objects should be outliers.
 
 ## Working Method
 
-1. State the target output and coordinate, label, or state space.
-2. Name assumptions that make the selected model legal.
-3. Compute with units, thresholds, residuals, and confidence visible.
-4. Compare against a task metric and at least one failure case.
-5. Report uncertainty, rejected evidence, or boundary conditions.
+1. State the desired output and coordinate, label, state, or metric space.
+2. Name the assumptions that make the chosen model legal.
+3. Compute one representative artifact by hand: a table, residual, mask, cost, or trace.
+4. Compare the result with the declared task metric.
+5. Report one failure mode and the evidence that would reveal it.
 
 ## Practice
 
-1. **routine.** For `I_x=2`, `I_y=0`, `I_t=-6`, what is constrained? Solution: `u=3`; `v` is unconstrained.
-2. **conceptual.** Why use coarse-to-fine flow? Solution: Linearization assumes small displacement; pyramids reduce apparent motion.
-3. **derivation.** Derive optical-flow equation. Solution: Taylor expand brightness constancy and drop higher-order terms.
-4. **synthesis.** Plan video stabilization. Solution: Track features, estimate affine/homography with RANSAC, smooth camera path, warp frames.
-5. **error-diagnosis.** Flow points outward on flickering light. What failed? Solution: Brightness constancy failed.
+1. **routine.** For equations `u+v=5` and `u-v=1`, solve flow. Solution: Adding gives `2u=6`, so `u=3` and `v=2`.
+2. **conceptual.** Why do pyramids help optical flow? Solution: They reduce apparent displacement at coarse scales so the linear approximation is more plausible.
+3. **derivation.** Derive `I_x u + I_y v + I_t=0` from brightness constancy. Solution: Taylor expand `I(x+u,y+v,t+1)` and drop higher-order terms.
+4. **synthesis.** Plan motion segmentation for a static camera street scene. Solution: Estimate background motion, compute residual flow or foreground masks, cluster coherent movers, and validate with temporal consistency.
+5. **error-diagnosis.** Flow vectors appear on a blinking sign with no motion. What failed? Solution: Brightness constancy failed because intensity changed independently of displacement.
 
 ## Common Failure Mode
 
-The common failure is choosing an algorithm before naming image evidence and output contract. The repair is to write a one-sentence task statement: input data, assumed model, computed output, and acceptance metric.
+The common failure is reporting flow without observability. Repair it with the gradient matrix, residual, condition check, and brightness-constancy diagnostic.
 
 ## Replies
 
-To the first objection: implementation is necessary, but model checks explain when code output means anything. To the second: learned models still use image formation, geometry, data splits, losses, and metrics. To the third: plausible pictures can hide wrong coordinates, labels, identities, scale, or uncertainty.
+To the first objection: libraries are useful after the model and checks are named; otherwise their output is hard to audit. To the second: learned systems still rely on visual data assumptions, losses, metrics, and failure analysis. To the third: plausible pictures can hide wrong coordinates, labels, identities, scale, or uncertainty.

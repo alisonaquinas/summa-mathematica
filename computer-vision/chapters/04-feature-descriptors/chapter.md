@@ -5,10 +5,14 @@ sources:
   - computer-vision-repo-derived ch.4
 kg_deps:
   def:computer-vision-feature-descriptors: []
+  def:feature-descriptors-workflow:
+    - def:computer-vision-feature-descriptors
   thm:computer-vision-feature-descriptors-test:
     - def:computer-vision-feature-descriptors
+    - def:feature-descriptors-workflow
 exports:
   - def:computer-vision-feature-descriptors
+  - def:feature-descriptors-workflow
   - thm:computer-vision-feature-descriptors-test
 ---
 
@@ -16,99 +20,132 @@ exports:
 
 ## Question
 
-How should a learner use feature descriptors as a real computer-vision tool rather than a vocabulary list?
+How can a learner actually use feature descriptors on image data, with computations and checks visible?
 
 ## Objections
 
-One objection says practical vision systems only need code and data. Another says modern learned models make classical models optional. A third says visual inspection is enough when outputs look plausible.
+One objection says a computer-vision chapter should mostly name the standard algorithms because real systems use libraries. Another says deep models make classical derivations optional. A third says a plausible visual output is enough evidence that the method worked.
 
 ## On The Contrary
 
-A vision result is trustworthy only when image evidence, model assumptions, and task metrics agree.
+A vision result is trustworthy only when the image evidence, model assumptions, computation, and task metric all point to the same conclusion.
 
 ## Main Answer
 
 > [!def] Computer Vision Feature Descriptors {#def:computer-vision-feature-descriptors}
-> The detector chooses where to describe; the descriptor chooses what vector or bit string to compare. SIFT-like descriptors pool gradient orientations; ORB-like descriptors store binary intensity comparisons.
+> A feature pipeline first detects repeatable image locations and then describes local appearance so that candidate correspondences can be compared across images.
+
+> [!def] Feature Descriptors Workflow {#def:feature-descriptors-workflow}
+> Descriptor construction normalizes a patch for scale/orientation when needed, pools evidence into a vector or bit string, matches with a declared distance, rejects ambiguous nearest neighbors, and verifies geometry.
 
 > [!thm] Computer Vision Feature Descriptors Test {#thm:computer-vision-feature-descriptors-test}
-> A solution for feature descriptors is complete when it states the output, assumptions, computation, and a task-specific verification check.
+> A descriptor match is usable only after appearance ambiguity and geometric residuals have both been checked. The ratio test rejects ambiguous descriptors; RANSAC rejects matches that do not support a single model.
 > [!proof]
 > The output determines what evidence counts. The assumptions determine which equations or algorithms are legal. The computation gives a candidate result. The metric, residual, or diagnostic check decides whether the result answers the intended vision task.
 
-Load-bearing ideas:
+Source-backed teaching targets:
 
 - detector versus descriptor
-- patch normalization
-- SIFT-like histograms
-- ORB-like binary tests
+- SIFT-style orientation histograms
+- ORB-style binary comparisons
 - nearest-neighbor matching
 - ratio test
 - RANSAC
-- geometric verification
+- geometric residuals
 
-The detector chooses where to describe; the descriptor chooses what vector or bit string to compare. SIFT-like descriptors pool gradient orientations; ORB-like descriptors store binary intensity comparisons.
+### Data Artifact
 
-Real-valued descriptors often use Euclidean distance; binary descriptors use Hamming distance. The ratio test compares nearest distance `d1` to second nearest `d2`. RANSAC then verifies whether matches fit a homography, fundamental matrix, or other scene model.
+Match artifact:
 
-Distances 0.42 and 0.70 give ratio 0.60 and pass a 0.75 rule. Distances 0.42 and 0.47 give 0.89 and should be rejected even though the nearest distance is identical.
+| Match | d1 | d2 | ratio | homography residual px | RANSAC label |
+| --- | ---: | ---: | ---: | ---: | --- |
+| m1 | 0.32 | 0.61 | 0.52 | 1.1 | inlier |
+| m2 | 0.42 | 0.70 | 0.60 | 2.4 | inlier |
+| m3 | 0.44 | 0.49 | 0.90 | not fitted | ratio reject |
+| m4 | 0.35 | 0.76 | 0.46 | 18.0 | geometric outlier |
 
-Report detected keypoints, descriptor type, distance metric, ratio threshold, RANSAC inliers, and pixel residual threshold.
+The table separates appearance filtering from geometric verification. A low descriptor distance is not enough when the model residual is large.
 
-Repeated windows create ambiguous descriptors; low texture creates too few keypoints; blur changes gradients; specular highlights violate appearance constancy.
+### Worked Procedure
 
-Figure note: Show two images with matched keypoints, solid inlier lines, and dashed rejected matches.
+RANSAC feature workflow:
+1. Detect keypoints in both images and compute descriptors.
+2. Match each descriptor to its nearest and second-nearest neighbors.
+3. Keep matches with `d1/d2` below the chosen ratio threshold.
+4. Repeatedly sample the minimal set for the model, such as four point pairs for a homography.
+5. Fit the model, compute reprojection residuals, count inliers under a pixel threshold, and refit on all inliers.
 
-> [!example] Routine construction {#ex:04-feature-descriptors-routine}
-> **Problem.** Apply a ratio test.
+These steps are deliberately small enough to audit by hand. A library call can replace arithmetic during implementation, but it cannot replace the model statement or the residual check.
+
+### Source-Spine Notes
+
+The chapter is aligned to Szeliski Ch. 7-8; Solem feature matching companion. Restricted external sources are used as boundary references only; the teachable prose and examples here are clean-room, repo-owned synthesis. The practical requirement is that a learner can execute the core idea without needing the external book open beside them.
+
+> [!example] Descriptor Histogram {#ex:04-feature-descriptors-descriptor-histogram}
+> **Problem.** Build a tiny orientation descriptor.
 >
-> **Setup.** Nearest distances are `0.42` and `0.70`; threshold is `0.75`.
+> **Setup.** A patch has gradient-orientation counts `[3,1,0,4]` in four bins.
 >
 > **Steps.**
 >
-> 1. Compute ratio.
-> 2. Compare threshold.
-> 3. Require geometry later.
+> 1. Normalize the count vector by its sum.
+> 2. Compare the vector with another patch by Euclidean distance.
+> 3. Remember that a real SIFT-style descriptor pools many cells and orientation bins.
 >
-> **Answer.** Ratio is 0.60, so it passes.
+> **Answer.** The normalized descriptor is `[0.375,0.125,0,0.5]`.
 >
-> **Check.** Descriptor passing is not geometric proof.
+> **Check.** The vector describes a patch, not a point coordinate.
 
-> [!example] Diagnostic check {#ex:04-feature-descriptors-diagnostic}
+> [!example] Ransac Table {#ex:04-feature-descriptors-ransac-table}
+> **Problem.** Classify RANSAC inliers from residuals.
+>
+> **Setup.** Residuals are `1.1`, `2.4`, and `18.0` pixels with threshold 3 pixels.
+>
+> **Steps.**
+>
+> 1. Compare each residual to the threshold.
+> 2. Count inliers.
+> 3. Refit the model on inliers, not on rejected points.
+>
+> **Answer.** The first two are inliers; the last is an outlier.
+>
+> **Check.** The threshold is in pixel residual units.
+
+> [!example] Repeated Window {#ex:04-feature-descriptors-repeated-window}
 > **Problem.** Diagnose false matches on repeated windows.
 >
-> **Setup.** Many windows have nearly identical descriptors.
+> **Setup.** Many windows produce ratios near 0.95 and two plausible homographies.
 >
 > **Steps.**
 >
-> 1. Check best and second-best distances.
+> 1. Check nearest and second-nearest distances.
 > 2. Reject high ratios.
-> 3. Use RANSAC.
+> 3. Segment by plane or gather broader spatial evidence.
 >
-> **Answer.** Appearance is ambiguous; geometry must verify.
+> **Answer.** The scene has appearance repetition and possibly multiple planes.
 >
-> **Check.** Separates descriptor ambiguity from geometric outliers.
+> **Check.** RANSAC cannot make one model fit two genuine planes.
 
 ## Working Method
 
-1. State the target output and coordinate, label, or state space.
-2. Name assumptions that make the selected model legal.
-3. Compute with units, thresholds, residuals, and confidence visible.
-4. Compare against a task metric and at least one failure case.
-5. Report uncertainty, rejected evidence, or boundary conditions.
+1. State the desired output and coordinate, label, state, or metric space.
+2. Name the assumptions that make the chosen model legal.
+3. Compute one representative artifact by hand: a table, residual, mask, cost, or trace.
+4. Compare the result with the declared task metric.
+5. Report one failure mode and the evidence that would reveal it.
 
 ## Practice
 
-1. **routine.** Compute Hamming distance between `101101` and `111001`. Solution: They differ at two positions, so distance is 2.
-2. **conceptual.** Why distinguish detector from descriptor? Solution: Detector finds repeatable locations; descriptor encodes appearance.
-3. **derivation.** Distances 30 and 36 with threshold 0.8: pass or reject? Solution: `30/36=0.833`, reject.
-4. **synthesis.** Plan poster-image stitching. Solution: Detect, describe, ratio-test, fit homography with RANSAC, check residuals, warp and blend.
-5. **error-diagnosis.** RANSAC finds two homographies. What scene condition can cause this? Solution: Multiple planes or strong parallax.
+1. **routine.** Distances `0.28` and `0.40` with threshold `0.75`: pass? Solution: `0.28/0.40=0.70`, so the appearance match passes the ratio test.
+2. **conceptual.** Why can RANSAC reject a descriptor match that passed the ratio test? Solution: Appearance similarity does not guarantee consistency with the scene geometry.
+3. **derivation.** A homography RANSAC sample needs how many point pairs? Solution: Four nondegenerate point correspondences, because a homography has eight degrees of freedom up to scale.
+4. **synthesis.** Plan a PCV-style image stitching baseline. Solution: Detect features, compute descriptors, apply ratio matching, fit homography with RANSAC, refit on inliers, warp, blend, and inspect residuals.
+5. **error-diagnosis.** Many correct-looking local matches fail one homography. What scene issue is likely? Solution: Parallax or multiple planes make a single homography inappropriate.
 
 ## Common Failure Mode
 
-The common failure is choosing an algorithm before naming image evidence and output contract. The repair is to write a one-sentence task statement: input data, assumed model, computed output, and acceptance metric.
+The common failure is stopping after nearest-neighbor matching. Repair it with a match table, ratio threshold, RANSAC residual threshold, and inlier refit.
 
 ## Replies
 
-To the first objection: implementation is necessary, but model checks explain when code output means anything. To the second: learned models still use image formation, geometry, data splits, losses, and metrics. To the third: plausible pictures can hide wrong coordinates, labels, identities, scale, or uncertainty.
+To the first objection: libraries are useful after the model and checks are named; otherwise their output is hard to audit. To the second: learned systems still rely on visual data assumptions, losses, metrics, and failure analysis. To the third: plausible pictures can hide wrong coordinates, labels, identities, scale, or uncertainty.

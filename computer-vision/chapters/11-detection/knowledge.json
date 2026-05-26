@@ -4,18 +4,30 @@
     {
       "id": "def:computer-vision-detection",
       "deps": []
+    },
+    {
+      "id": "def:detection-workflow",
+      "deps": [
+        "def:computer-vision-detection"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:computer-vision-detection-test",
       "deps": [
-        "def:computer-vision-detection"
+        "def:computer-vision-detection",
+        "def:detection-workflow"
       ]
     }
   ],
+  "dependencies": [
+    "def:computer-vision-detection",
+    "def:detection-workflow"
+  ],
   "exports": [
     "def:computer-vision-detection",
+    "def:detection-workflow",
     "thm:computer-vision-detection-test"
   ]
 }

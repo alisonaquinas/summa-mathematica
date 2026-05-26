@@ -4,18 +4,30 @@
     {
       "id": "def:computer-vision-edges-and-corners",
       "deps": []
+    },
+    {
+      "id": "def:edges-and-corners-workflow",
+      "deps": [
+        "def:computer-vision-edges-and-corners"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:computer-vision-edges-and-corners-test",
       "deps": [
-        "def:computer-vision-edges-and-corners"
+        "def:computer-vision-edges-and-corners",
+        "def:edges-and-corners-workflow"
       ]
     }
   ],
+  "dependencies": [
+    "def:computer-vision-edges-and-corners",
+    "def:edges-and-corners-workflow"
+  ],
   "exports": [
     "def:computer-vision-edges-and-corners",
+    "def:edges-and-corners-workflow",
     "thm:computer-vision-edges-and-corners-test"
   ]
 }

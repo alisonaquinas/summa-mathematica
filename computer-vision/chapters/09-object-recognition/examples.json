@@ -1,26 +1,38 @@
 [
   {
-    "id": "ex:09-object-recognition-routine",
-    "problem": "Compute precision and recall.",
-    "setup": "TP=40, FN=10, FP=15 for class cat.",
+    "id": "ex:09-object-recognition-bof-nearest",
+    "problem": "Classify by a bag-of-features histogram.",
+    "setup": "Use the query and prototypes in the artifact.",
     "steps": [
-      "Compute recall.",
-      "Compute precision.",
-      "Interpret denominators."
+      "Normalize counts.",
+      "Compute distance to each prototype.",
+      "Pick the smaller distance and inspect confidence."
     ],
-    "answer": "Recall is 0.80 and precision is 0.727.",
-    "check": "Recall is actual cats found; precision is predicted cats correct."
+    "answer": "The query is classified as sign.",
+    "check": "A histogram ignores spatial arrangement unless geometry is added."
   },
   {
-    "id": "ex:09-object-recognition-diagnostic",
-    "problem": "Diagnose poor deployment accuracy.",
-    "setup": "Train and validation came from same videos; deployment uses new cameras.",
+    "id": "ex:09-object-recognition-confusion-matrix",
+    "problem": "Read a confusion matrix.",
+    "setup": "Rows are true classes: cat row predicts cat 40, dog 10; dog row predicts cat 15, dog 35.",
     "steps": [
-      "Check leakage.",
-      "Compare distributions.",
-      "Build camera-separated test set."
+      "Find cat true positives.",
+      "Compute cat recall.",
+      "Compute cat precision."
     ],
-    "answer": "Validation likely measured narrow-domain fit.",
-    "check": "Diagnosis names split and domain shift."
+    "answer": "Cat recall is `40/50=0.80`; cat precision is `40/55=0.727`.",
+    "check": "Precision denominator is predicted cat, not true cat."
+  },
+  {
+    "id": "ex:09-object-recognition-leakage-diagnosis",
+    "problem": "Diagnose inflated validation accuracy.",
+    "setup": "Train and validation include adjacent frames from the same videos.",
+    "steps": [
+      "Check data grouping.",
+      "Split by video or camera.",
+      "Retest on a new domain."
+    ],
+    "answer": "The split leaks near-duplicate appearance.",
+    "check": "High validation accuracy may not survive deployment."
   }
 ]

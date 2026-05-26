@@ -4,18 +4,30 @@
     {
       "id": "def:computer-vision-reconstruction",
       "deps": []
+    },
+    {
+      "id": "def:reconstruction-workflow",
+      "deps": [
+        "def:computer-vision-reconstruction"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:computer-vision-reconstruction-test",
       "deps": [
-        "def:computer-vision-reconstruction"
+        "def:computer-vision-reconstruction",
+        "def:reconstruction-workflow"
       ]
     }
   ],
+  "dependencies": [
+    "def:computer-vision-reconstruction",
+    "def:reconstruction-workflow"
+  ],
   "exports": [
     "def:computer-vision-reconstruction",
+    "def:reconstruction-workflow",
     "thm:computer-vision-reconstruction-test"
   ]
 }

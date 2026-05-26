@@ -4,24 +4,24 @@
       "type": "routine",
       "anchor": "exr:09-object-recognition-routine",
       "difficulty": "routine",
-      "prompt": "TP=30, FP=20, FN=10 for sign. Compute precision and recall.",
-      "originality_signature": "09-object-recognition-routine-cv-teaching-20260524",
+      "prompt": "For TP=24, FP=6, FN=12, compute precision and recall.",
+      "originality_signature": "09-object-recognition-routine-cv-remediation-20260526",
       "solution_anchor": "sol:09-object-recognition-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:09-object-recognition-conceptual",
       "difficulty": "medium",
-      "prompt": "Why is instance recognition different from category classification?",
-      "originality_signature": "09-object-recognition-conceptual-cv-teaching-20260524",
+      "prompt": "Why is instance recognition often paired with geometric verification?",
+      "originality_signature": "09-object-recognition-conceptual-cv-remediation-20260526",
       "solution_anchor": "sol:09-object-recognition-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:09-object-recognition-derivation",
       "difficulty": "medium",
-      "prompt": "Describe bag-of-features representation.",
-      "originality_signature": "09-object-recognition-derivation-cv-teaching-20260524",
+      "prompt": "Normalize histogram counts `(3,3,4)`.",
+      "originality_signature": "09-object-recognition-derivation-cv-remediation-20260526",
       "solution_anchor": "sol:09-object-recognition-derivation"
     },
     {
@@ -29,15 +29,15 @@
       "anchor": "exr:09-object-recognition-synthesis",
       "difficulty": "medium",
       "prompt": "Design a landmark recognition baseline.",
-      "originality_signature": "09-object-recognition-synthesis-cv-teaching-20260524",
+      "originality_signature": "09-object-recognition-synthesis-cv-remediation-20260526",
       "solution_anchor": "sol:09-object-recognition-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:09-object-recognition-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "Beach classifier fires on blue sky. What failure is this?",
-      "originality_signature": "09-object-recognition-error-diagnosis-cv-teaching-20260524",
+      "prompt": "A beach classifier fires on blue sky. What failure is this?",
+      "originality_signature": "09-object-recognition-error-diagnosis-cv-remediation-20260526",
       "solution_anchor": "sol:09-object-recognition-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:09-object-recognition-routine",
       "exercise_anchor": "exr:09-object-recognition-routine",
-      "solution": "Precision is 0.60; recall is 0.75."
+      "solution": "Precision is `24/30=0.80`; recall is `24/36=0.667`."
     },
     {
       "anchor": "sol:09-object-recognition-conceptual",
       "exercise_anchor": "exr:09-object-recognition-conceptual",
-      "solution": "It identifies a specific object rather than a shared class."
+      "solution": "A specific object should have feature matches consistent with one pose or scene geometry."
     },
     {
       "anchor": "sol:09-object-recognition-derivation",
       "exercise_anchor": "exr:09-object-recognition-derivation",
-      "solution": "Extract descriptors, quantize to visual words, count/normalize histogram, classify."
+      "solution": "The total is 10, so the histogram is `(0.3,0.3,0.4)`."
     },
     {
       "anchor": "sol:09-object-recognition-synthesis",
       "exercise_anchor": "exr:09-object-recognition-synthesis",
-      "solution": "Use local features with geometry, compare to global descriptor nearest neighbor, test on camera-separated images."
+      "solution": "Use local features plus geometry for instance matches, a global descriptor nearest-neighbor baseline, and camera-separated tests."
     },
     {
       "anchor": "sol:09-object-recognition-error-diagnosis",
       "exercise_anchor": "exr:09-object-recognition-error-diagnosis",
-      "solution": "Context/background shortcut."
+      "solution": "It learned a context shortcut rather than the target concept."
     }
   ]
 }

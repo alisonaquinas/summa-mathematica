@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:13-reconstruction-routine",
       "difficulty": "routine",
-      "prompt": "Projection `(102,50)`, observation `(100,53)`: residual and norm?",
-      "originality_signature": "13-reconstruction-routine-cv-teaching-20260524",
+      "prompt": "Observed `(100,53)`, projected `(102,50)`. Compute reprojection residual norm.",
+      "originality_signature": "13-reconstruction-routine-cv-remediation-20260526",
       "solution_anchor": "sol:13-reconstruction-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:13-reconstruction-conceptual",
       "difficulty": "medium",
-      "prompt": "Contrast SfM and SLAM.",
-      "originality_signature": "13-reconstruction-conceptual-cv-teaching-20260524",
+      "prompt": "Why does monocular SfM lack absolute scale?",
+      "originality_signature": "13-reconstruction-conceptual-cv-remediation-20260526",
       "solution_anchor": "sol:13-reconstruction-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:13-reconstruction-derivation",
       "difficulty": "medium",
-      "prompt": "Why refine cameras and points in BA?",
-      "originality_signature": "13-reconstruction-derivation-cv-teaching-20260524",
+      "prompt": "State the photogrammetric collinearity idea in words.",
+      "originality_signature": "13-reconstruction-derivation-cv-remediation-20260526",
       "solution_anchor": "sol:13-reconstruction-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:13-reconstruction-synthesis",
       "difficulty": "medium",
-      "prompt": "Plan close-range sculpture reconstruction.",
-      "originality_signature": "13-reconstruction-synthesis-cv-teaching-20260524",
+      "prompt": "Plan close-range reconstruction of a sculpture.",
+      "originality_signature": "13-reconstruction-synthesis-cv-remediation-20260526",
       "solution_anchor": "sol:13-reconstruction-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:13-reconstruction-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "SLAM hallway does not line up on revisit. What is missing?",
-      "originality_signature": "13-reconstruction-error-diagnosis-cv-teaching-20260524",
+      "prompt": "A SLAM hallway bends when revisited. What failed?",
+      "originality_signature": "13-reconstruction-error-diagnosis-cv-remediation-20260526",
       "solution_anchor": "sol:13-reconstruction-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:13-reconstruction-routine",
       "exercise_anchor": "exr:13-reconstruction-routine",
-      "solution": "Residual `(-2,3)`, norm `sqrt(13)=3.61`."
+      "solution": "Residual is `(-2,3)` and norm is `sqrt(13)=3.61` pixels."
     },
     {
       "anchor": "sol:13-reconstruction-conceptual",
       "exercise_anchor": "exr:13-reconstruction-conceptual",
-      "solution": "SfM is often offline/global; SLAM is online with drift and loop closure."
+      "solution": "Image geometry recovers structure up to a similarity transform unless metric information is added."
     },
     {
       "anchor": "sol:13-reconstruction-derivation",
       "exercise_anchor": "exr:13-reconstruction-derivation",
-      "solution": "Projection residuals depend on both."
+      "solution": "Object point, camera center, and image point lie on one line after applying interior and exterior orientation."
     },
     {
       "anchor": "sol:13-reconstruction-synthesis",
       "exercise_anchor": "exr:13-reconstruction-synthesis",
-      "solution": "Calibrate, capture overlap, use control targets, match, estimate poses, triangulate, BA, dense MVS, report check residuals."
+      "solution": "Calibrate, capture overlap, place control/check targets, match features, estimate poses, triangulate, bundle-adjust, run dense MVS, and report metric residuals."
     },
     {
       "anchor": "sol:13-reconstruction-error-diagnosis",
       "exercise_anchor": "exr:13-reconstruction-error-diagnosis",
-      "solution": "Loop closure or pose-graph correction failed."
+      "solution": "Drift was not corrected by loop closure or pose-graph optimization."
     }
   ]
 }

@@ -1,26 +1,38 @@
 [
   {
-    "id": "ex:01-image-formation-routine",
-    "problem": "Project a calibrated 3D point.",
-    "setup": "Use `K=[[800,0,320],[0,800,240],[0,0,1]]`, `R=I`, `t=0`, and `X_c=(0.10,-0.05,2.00)`.",
+    "id": "ex:01-image-formation-project-depth",
+    "problem": "Project two points at different depths.",
+    "setup": "Use the table above with the same lateral world offset and two depths.",
     "steps": [
-      "Divide by depth.",
-      "Apply intrinsics.",
-      "Check pixel units."
+      "Divide `X` and `Y` by `Z` for each point.",
+      "Multiply by focal length and add the principal point.",
+      "Compare the resulting pixel offsets from `(320,240)`."
     ],
-    "answer": "The pixel is `(360,220)`.",
-    "check": "Principal-point offset is added after depth division."
+    "answer": "The nearer point lands at `(400,280)` and the farther point lands at `(360,260)`.",
+    "check": "Pixel displacement changes with depth, not just lateral world distance."
   },
   {
-    "id": "ex:01-image-formation-diagnostic",
-    "problem": "Diagnose failed metric measurement.",
-    "setup": "A student measures object width by subtracting image x-coordinates.",
+    "id": "ex:01-image-formation-distortion-residual",
+    "problem": "Interpret radial distortion.",
+    "setup": "A corner at normalized radius `r=0.8` uses `k1=-0.20`.",
     "steps": [
-      "Separate pixel and world distance.",
-      "Name missing focal length, depth, plane, or scale.",
-      "Check distortion."
+      "Compute radial factor `1+k1 r^2`.",
+      "Multiply the normalized coordinate by that factor.",
+      "Check whether residuals grow toward image corners."
     ],
-    "answer": "Pixel separation alone is not metric width.",
-    "check": "The repair states camera geometry first."
+    "answer": "The factor is `1-0.20*0.64=0.872`; corners move inward.",
+    "check": "A center-only residual check can miss lens distortion."
+  },
+  {
+    "id": "ex:01-image-formation-sensor-failure",
+    "problem": "Diagnose aliasing in a striped target.",
+    "setup": "A fine stripe pattern is sampled by a low-resolution sensor.",
+    "steps": [
+      "Compare stripe frequency with sampling density.",
+      "Look for alternating false bands.",
+      "Repair with optics, sampling, or low-pass filtering."
+    ],
+    "answer": "The image can show a false low-frequency pattern.",
+    "check": "The artifact comes from sampling, not scene geometry."
   }
 ]

@@ -1,26 +1,38 @@
 [
   {
-    "id": "ex:11-detection-routine",
+    "id": "ex:11-detection-box-iou",
     "problem": "Compute box IoU.",
-    "setup": "A is `(0,0,4,4)`, B is `(2,1,6,5)`.",
+    "setup": "A is `(0,0,4,4)` and B is `(2,1,6,5)`.",
     "steps": [
-      "Compute intersection.",
-      "Compute union.",
-      "Divide."
+      "Compute intersection size `2*3`.",
+      "Compute union `16+16-6`.",
+      "Divide intersection by union."
     ],
     "answer": "IoU is `6/26=0.231`.",
-    "check": "Overlap is counted once in union."
+    "check": "Box convention controls the arithmetic."
   },
   {
-    "id": "ex:11-detection-diagnostic",
-    "problem": "Explain duplicate detections.",
-    "setup": "Five high-score boxes surround one car.",
+    "id": "ex:11-detection-ap-table",
+    "problem": "Build precision-recall from ranked detections.",
+    "setup": "Use the AP artifact with three ground-truth objects.",
+    "steps": [
+      "Mark TP/FP by IoU and unused-GT rule.",
+      "Accumulate precision and recall by rank.",
+      "Integrate or interpolate according to the declared AP convention."
+    ],
+    "answer": "The precision-recall points are shown in the table.",
+    "check": "Duplicate predictions for one object become false positives."
+  },
+  {
+    "id": "ex:11-detection-nms-crowd",
+    "problem": "Diagnose NMS failure in a crowd.",
+    "setup": "Two nearby people have boxes with IoU 0.62 and threshold 0.5.",
     "steps": [
       "Sort by score.",
-      "Compute IoU with top.",
-      "Apply NMS."
+      "Apply same-class suppression.",
+      "Notice the lower-score true person is removed."
     ],
-    "answer": "Duplicate candidate boxes need suppression.",
-    "check": "Do not count duplicates as objects."
+    "answer": "Standard NMS can erase crowded objects.",
+    "check": "Soft-NMS or instance-aware detectors may help."
   }
 ]

@@ -1,26 +1,38 @@
 [
   {
-    "id": "ex:05-geometry-and-calibration-routine",
-    "problem": "Compute reprojection error.",
-    "setup": "Measured `(100.0,80.0)`, projection `(101.2,78.5)`.",
+    "id": "ex:05-geometry-and-calibration-homography-map",
+    "problem": "Map a point by a homography.",
+    "setup": "Let `H=[[2,0,10],[0,3,20],[0,0,1]]` and point `(4,5,1)`.",
     "steps": [
-      "Subtract projection.",
-      "Compute norm.",
-      "Report pixels."
+      "Multiply `H x`.",
+      "Divide by the third coordinate.",
+      "Interpret the target pixel."
     ],
-    "answer": "Residual is `(-1.2,1.5)`, norm 1.92 pixels.",
-    "check": "Sign convention must be consistent."
+    "answer": "The mapped point is `(18,35)`.",
+    "check": "Homogeneous division is still required even when the third coordinate happens to be 1."
   },
   {
-    "id": "ex:05-geometry-and-calibration-diagnostic",
-    "problem": "Diagnose degenerate homography.",
-    "setup": "All points lie on one road lane marking.",
+    "id": "ex:05-geometry-and-calibration-dlt-rows",
+    "problem": "Write DLT rows for one pair.",
+    "setup": "Source `(x,y,1)` maps to target `(u,v,1)`.",
     "steps": [
-      "Check configuration.",
-      "Identify missing plane area.",
-      "Choose spread non-collinear points."
+      "Use `x' cross Hx = 0`.",
+      "Keep two independent equations.",
+      "Stack rows for all pairs."
     ],
-    "answer": "The fit is ill-conditioned.",
-    "check": "Degeneracy comes from scene geometry."
+    "answer": "The two rows are the standard `u` and `v` rows shown in the artifact.",
+    "check": "One pair alone cannot determine `H`."
+  },
+  {
+    "id": "ex:05-geometry-and-calibration-calibration-residuals",
+    "problem": "Diagnose radial distortion.",
+    "setup": "Residual vectors point outward and grow near image corners.",
+    "steps": [
+      "Check residual map by target location.",
+      "Compare center and corner errors.",
+      "Add or refit distortion parameters."
+    ],
+    "answer": "The residual pattern indicates missing or poor distortion calibration.",
+    "check": "Average error alone can hide spatial structure."
   }
 ]

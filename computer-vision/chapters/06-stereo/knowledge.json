@@ -4,18 +4,30 @@
     {
       "id": "def:computer-vision-stereo",
       "deps": []
+    },
+    {
+      "id": "def:stereo-workflow",
+      "deps": [
+        "def:computer-vision-stereo"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:computer-vision-stereo-test",
       "deps": [
-        "def:computer-vision-stereo"
+        "def:computer-vision-stereo",
+        "def:stereo-workflow"
       ]
     }
   ],
+  "dependencies": [
+    "def:computer-vision-stereo",
+    "def:stereo-workflow"
+  ],
   "exports": [
     "def:computer-vision-stereo",
+    "def:stereo-workflow",
     "thm:computer-vision-stereo-test"
   ]
 }

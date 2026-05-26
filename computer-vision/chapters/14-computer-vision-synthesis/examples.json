@@ -1,26 +1,38 @@
 [
   {
-    "id": "ex:14-computer-vision-synthesis-routine",
-    "problem": "Route car counting in traffic video.",
-    "setup": "Need count without double-counting cars across frames.",
+    "id": "ex:14-computer-vision-synthesis-crack-inspection",
+    "problem": "Plan a wall-crack inspection pipeline.",
+    "setup": "The output is crack length in metric units from video.",
     "steps": [
-      "Identify output over time.",
-      "Use detection then tracking.",
-      "Name metrics."
+      "Calibrate camera and capture scale.",
+      "Filter and segment cracks.",
+      "Track cracks across frames and measure in rectified coordinates."
     ],
-    "answer": "Use detection plus multi-object tracking; evaluate AP, IDF1/MOTA, and count error.",
-    "check": "Classification alone lacks location and identity."
+    "answer": "The plan combines image formation, filtering, segmentation, tracking, and geometry.",
+    "check": "High mask IoU is not enough if metric length is wrong."
   },
   {
-    "id": "ex:14-computer-vision-synthesis-diagnostic",
-    "problem": "Diagnose high IoU but bad lengths.",
-    "setup": "Crack masks are good, but calibration and wall scale are absent.",
+    "id": "ex:14-computer-vision-synthesis-lane-routing",
+    "problem": "Route a sign-recognition task.",
+    "setup": "The output is a sign class from dashboard images.",
     "steps": [
-      "Separate mask quality from measurement.",
-      "Check geometry and scale.",
-      "Add metric control."
+      "Check whether the task needs detection before recognition.",
+      "Choose a representation and validation split.",
+      "Report confusion matrix and deployment failures."
     ],
-    "answer": "Segmentation works; geometry/photogrammetry is missing.",
-    "check": "Route to missing lane."
+    "answer": "The core lane is recognition, with detection if signs must be localized.",
+    "check": "Do not solve a localization task with image-level classification only."
+  },
+  {
+    "id": "ex:14-computer-vision-synthesis-rendering-boundary",
+    "problem": "Place image-based rendering in scope.",
+    "setup": "The task synthesizes a new view from captured images.",
+    "steps": [
+      "Identify camera geometry and view sampling.",
+      "State whether learned rendering dominates.",
+      "Handoff deep generative or graphics details when needed."
+    ],
+    "answer": "The CV book covers capture, geometry, and evaluation boundary.",
+    "check": "It should not pretend to be a full rendering textbook."
   }
 ]

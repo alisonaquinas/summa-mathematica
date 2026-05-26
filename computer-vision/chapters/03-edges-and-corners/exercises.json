@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:03-edges-and-corners-routine",
       "difficulty": "routine",
-      "prompt": "For `I_x=3`, `I_y=4`, compute gradient magnitude.",
-      "originality_signature": "03-edges-and-corners-routine-cv-teaching-20260524",
+      "prompt": "For gradients `(I_x,I_y)=(3,4)`, compute magnitude.",
+      "originality_signature": "03-edges-and-corners-routine-cv-remediation-20260526",
       "solution_anchor": "sol:03-edges-and-corners-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:03-edges-and-corners-conceptual",
       "difficulty": "medium",
-      "prompt": "Why does non-maximum suppression thin an edge?",
-      "originality_signature": "03-edges-and-corners-conceptual-cv-teaching-20260524",
+      "prompt": "Why does hysteresis use high and low thresholds?",
+      "originality_signature": "03-edges-and-corners-conceptual-cv-remediation-20260526",
       "solution_anchor": "sol:03-edges-and-corners-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:03-edges-and-corners-derivation",
       "difficulty": "medium",
-      "prompt": "Classify tensor eigenvalues `(20,1)`, `(18,16)`, `(0.5,0.2)`.",
-      "originality_signature": "03-edges-and-corners-derivation-cv-teaching-20260524",
+      "prompt": "A tensor has eigenvalues `(50,2)`. Is it an edge or corner?",
+      "originality_signature": "03-edges-and-corners-derivation-cv-remediation-20260526",
       "solution_anchor": "sol:03-edges-and-corners-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:03-edges-and-corners-synthesis",
       "difficulty": "medium",
-      "prompt": "Design facade point detection across two views.",
-      "originality_signature": "03-edges-and-corners-synthesis-cv-teaching-20260524",
+      "prompt": "Plan feature detection for panorama stitching.",
+      "originality_signature": "03-edges-and-corners-synthesis-cv-remediation-20260526",
       "solution_anchor": "sol:03-edges-and-corners-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:03-edges-and-corners-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "Canny contours break along a shadow. What matters?",
-      "originality_signature": "03-edges-and-corners-error-diagnosis-cv-teaching-20260524",
+      "prompt": "Edge map is full of texture. What should change?",
+      "originality_signature": "03-edges-and-corners-error-diagnosis-cv-remediation-20260526",
       "solution_anchor": "sol:03-edges-and-corners-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:03-edges-and-corners-routine",
       "exercise_anchor": "exr:03-edges-and-corners-routine",
-      "solution": "Magnitude is 5."
+      "solution": "The magnitude is 5."
     },
     {
       "anchor": "sol:03-edges-and-corners-conceptual",
       "exercise_anchor": "exr:03-edges-and-corners-conceptual",
-      "solution": "It keeps responses only if locally maximal along the gradient direction."
+      "solution": "High thresholds seed reliable edges; low thresholds keep connected weak edge pixels without admitting isolated noise."
     },
     {
       "anchor": "sol:03-edges-and-corners-derivation",
       "exercise_anchor": "exr:03-edges-and-corners-derivation",
-      "solution": "Edge, corner, and flat/weak respectively."
+      "solution": "It is edge-like because variation is strong in only one direction."
     },
     {
       "anchor": "sol:03-edges-and-corners-synthesis",
       "exercise_anchor": "exr:03-edges-and-corners-synthesis",
-      "solution": "Smooth, detect Harris/scale-space points, suppress non-maxima, describe patches, check repeatability."
+      "solution": "Use scale-aware corner/blob detection, descriptors, ratio matching, RANSAC, and repeatability checks."
     },
     {
       "anchor": "sol:03-edges-and-corners-error-diagnosis",
       "exercise_anchor": "exr:03-edges-and-corners-error-diagnosis",
-      "solution": "Smoothing and hysteresis thresholds, plus whether the shadow edge is task-relevant."
+      "solution": "Increase smoothing, adjust thresholds, or use task-specific region evidence."
     }
   ]
 }

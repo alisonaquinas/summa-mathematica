@@ -5,10 +5,14 @@ sources:
   - computer-vision-repo-derived ch.2
 kg_deps:
   def:computer-vision-filtering: []
+  def:filtering-workflow:
+    - def:computer-vision-filtering
   thm:computer-vision-filtering-test:
     - def:computer-vision-filtering
+    - def:filtering-workflow
 exports:
   - def:computer-vision-filtering
+  - def:filtering-workflow
   - thm:computer-vision-filtering-test
 ---
 
@@ -16,99 +20,130 @@ exports:
 
 ## Question
 
-How should a learner use filtering as a real computer-vision tool rather than a vocabulary list?
+How can a learner actually use filtering on image data, with computations and checks visible?
 
 ## Objections
 
-One objection says practical vision systems only need code and data. Another says modern learned models make classical models optional. A third says visual inspection is enough when outputs look plausible.
+One objection says a computer-vision chapter should mostly name the standard algorithms because real systems use libraries. Another says deep models make classical derivations optional. A third says a plausible visual output is enough evidence that the method worked.
 
 ## On The Contrary
 
-A vision result is trustworthy only when image evidence, model assumptions, and task metrics agree.
+A vision result is trustworthy only when the image evidence, model assumptions, computation, and task metric all point to the same conclusion.
 
 ## Main Answer
 
 > [!def] Computer Vision Filtering {#def:computer-vision-filtering}
-> For image `I`, convolution computes `J[y,x]=sum_i sum_j h[i,j] I[y-i,x-j]`. Correlation uses `I[y+i,x+j]`. Symmetric smoothing kernels hide the difference; derivative kernels change sign.
+> Filtering replaces each pixel by a function of nearby pixels. Linear filtering uses convolution or correlation with a kernel; nonlinear filtering such as median or bilateral filtering depends on order or intensity similarity.
+
+> [!def] Filtering Workflow {#def:filtering-workflow}
+> A filtering workflow names the kernel, normalization, boundary rule, noise model, and preserved signal before claiming an image has been improved.
 
 > [!thm] Computer Vision Filtering Test {#thm:computer-vision-filtering-test}
-> A solution for filtering is complete when it states the output, assumptions, computation, and a task-specific verification check.
+> A filter choice is justified when the noise or scale target matches the operator and the result is checked against edge preservation, smoothing strength, and boundary artifacts.
 > [!proof]
 > The output determines what evidence counts. The assumptions determine which equations or algorithms are legal. The computation gives a candidate result. The metric, residual, or diagnostic check decides whether the result answers the intended vision task.
 
-Load-bearing ideas:
+Source-backed teaching targets:
 
-- convolution
+- convolution and correlation
 - kernel normalization
-- boundary handling
-- Gaussian smoothing
-- median filtering
+- Gaussian and median filtering
 - bilateral filtering
 - frequency intuition
-- image pyramids
+- pyramids
 
-For image `I`, convolution computes `J[y,x]=sum_i sum_j h[i,j] I[y-i,x-j]`. Correlation uses `I[y+i,x+j]`. Symmetric smoothing kernels hide the difference; derivative kernels change sign.
+### Data Artifact
 
-Linear filters need kernel weights and boundary convention. Zero padding darkens borders, replication extends edge values, reflection avoids artificial dark steps, and valid convolution shrinks output. Gaussian filters are separable; median and bilateral filters are nonlinear.
+Patch artifact:
 
-For patch `[[10,10,10],[10,90,10],[10,10,10]]` and box kernel `1/9`, the center output is `(8*10+90)/9=18.89`. The impulse is suppressed but also spread into neighbors.
+| Patch | Values | Center result |
+| --- | --- | --- |
+| average filter | `[[10,10,10],[10,90,10],[10,10,10]]` | `170/9=18.9` |
+| median filter | same patch | `10` |
+| vertical edge | `[[0,0,80],[0,0,80],[0,0,80]]` | average blurs edge to `26.7` |
 
-Report kernel normalization, boundary mode, scale `sigma`, and whether the target is denoising, sharpening, edge preservation, or multiscale search.
+The numbers show why a median removes an impulse while an average spreads it, and why a plain average damages sharp edges.
 
-A dark halo after blur often comes from zero padding, not from scene content. A blurred corner after denoising means the smoothing scale is too large for the downstream feature task.
+### Worked Procedure
 
-Figure note: Show a 3 by 3 patch, kernel weights, center arithmetic, and a Gaussian pyramid with each level half width and height.
+Filtering workflow:
+1. Identify whether the corruption is impulse noise, Gaussian-like noise, texture, or scale mismatch.
+2. Pick the operator and kernel size from that model.
+3. State boundary handling: crop, zero, reflect, or replicate.
+4. Compute at least one patch by hand to verify normalization.
+5. Inspect edge behavior and low-frequency/high-frequency effect.
 
-> [!example] Routine construction {#ex:02-filtering-routine}
-> **Problem.** Compute one filtered pixel.
+These steps are deliberately small enough to audit by hand. A library call can replace arithmetic during implementation, but it cannot replace the model statement or the residual check.
+
+### Source-Spine Notes
+
+The chapter is aligned to Szeliski Ch. 3; Solem PCV filtering companion. Restricted external sources are used as boundary references only; the teachable prose and examples here are clean-room, repo-owned synthesis. The practical requirement is that a learner can execute the core idea without needing the external book open beside them.
+
+> [!example] Median Impulse {#ex:02-filtering-median-impulse}
+> **Problem.** Compare mean and median on an impulse patch.
 >
-> **Setup.** Patch center is 90, all neighbors 10, kernel is `1/9`.
+> **Setup.** Use `[[10,10,10],[10,90,10],[10,10,10]]`.
 >
 > **Steps.**
 >
-> 1. Sum values.
-> 2. Multiply by `1/9`.
-> 3. Interpret smoothing.
+> 1. Sum the nine values for the mean.
+> 2. Sort the nine values for the median.
+> 3. Interpret which output matches the surrounding region.
 >
-> **Answer.** Output is `170/9=18.89`.
+> **Answer.** The mean is `18.9`; the median is `10`.
 >
-> **Check.** Weights sum to 1, so constant regions stay constant.
+> **Check.** Median is better for isolated impulse noise.
 
-> [!example] Diagnostic check {#ex:02-filtering-diagnostic}
-> **Problem.** Diagnose dark borders.
+> [!example] Separable Gaussian {#ex:02-filtering-separable-gaussian}
+> **Problem.** Estimate separable Gaussian cost.
 >
-> **Setup.** A 5 by 5 average uses zero padding on a bright image.
+> **Setup.** A `7 x 7` kernel is applied to each pixel.
 >
 > **Steps.**
 >
-> 1. Inspect boundary samples.
-> 2. Find artificial zeros.
-> 3. Use reflection or valid output.
+> 1. Count 49 multiply-adds for direct convolution.
+> 2. Use two one-dimensional passes of length 7.
+> 3. Compare 14 operations to 49.
 >
-> **Answer.** The border is a padding artifact.
+> **Answer.** Separable filtering reduces work from 49 to 14 per pixel.
 >
-> **Check.** Boundary mode explains the artifact.
+> **Check.** The kernel must actually be separable.
+
+> [!example] Boundary Check {#ex:02-filtering-boundary-check}
+> **Problem.** Diagnose a dark border after blur.
+>
+> **Setup.** Zero padding was used on a bright image.
+>
+> **Steps.**
+>
+> 1. Check padding rule.
+> 2. Compute a corner average with zeros.
+> 3. Switch to reflect padding if border intensity is artificial.
+>
+> **Answer.** The dark border is a boundary artifact.
+>
+> **Check.** The scene did not contain black pixels outside the image.
 
 ## Working Method
 
-1. State the target output and coordinate, label, or state space.
-2. Name assumptions that make the selected model legal.
-3. Compute with units, thresholds, residuals, and confidence visible.
-4. Compare against a task metric and at least one failure case.
-5. Report uncertainty, rejected evidence, or boundary conditions.
+1. State the desired output and coordinate, label, state, or metric space.
+2. Name the assumptions that make the chosen model legal.
+3. Compute one representative artifact by hand: a table, residual, mask, cost, or trace.
+4. Compare the result with the declared task metric.
+5. Report one failure mode and the evidence that would reveal it.
 
 ## Practice
 
-1. **routine.** Apply `[1,2,1]/4` to row `[4,8,12]` at the center. Solution: `(4+16+12)/4=8`.
-2. **conceptual.** When prefer median over Gaussian filtering? Solution: Median rejects sparse impulse noise; Gaussian handles small additive noise with blur.
-3. **derivation.** Why is separable 5 by 5 Gaussian filtering cheaper than full 2D convolution? Solution: Full uses 25 multiplies per pixel; two 1D passes use 10.
-4. **synthesis.** Design preprocessing for noisy edge detection. Solution: Use modest Gaussian or bilateral denoising, state sigma and boundary mode, then compute gradients.
-5. **error-diagnosis.** A bilateral filter leaves grain in a textured wall. What failed? Solution: Range sigma or spatial support is too small for within-region averaging.
+1. **routine.** Average the center of patch `[[1,2,1],[2,6,2],[1,2,1]]` with a normalized box filter. Solution: The sum is 18, so the normalized average is 2.
+2. **conceptual.** Why does a Gaussian blur remove high-frequency noise? Solution: Local averaging damps rapid alternation more than slowly varying structure; in frequency terms it is low-pass.
+3. **derivation.** Explain why a two-pass separable `5 x 5` Gaussian costs 10 samples, not 25. Solution: Apply a length-5 horizontal kernel and then a length-5 vertical kernel.
+4. **synthesis.** Choose a denoising method for salt-and-pepper noise on document text. Solution: Use median filtering or a small rank filter, then check that strokes remain connected.
+5. **error-diagnosis.** A bilateral filter leaves speckles in a flat wall. What parameter is too conservative? Solution: The range or spatial scale may be too small, so similar noisy values are not averaged enough.
 
 ## Common Failure Mode
 
-The common failure is choosing an algorithm before naming image evidence and output contract. The repair is to write a one-sentence task statement: input data, assumed model, computed output, and acceptance metric.
+The common failure is naming a filter without a noise model. Repair it by pairing the artifact to a noise assumption and one preserved-feature check.
 
 ## Replies
 
-To the first objection: implementation is necessary, but model checks explain when code output means anything. To the second: learned models still use image formation, geometry, data splits, losses, and metrics. To the third: plausible pictures can hide wrong coordinates, labels, identities, scale, or uncertainty.
+To the first objection: libraries are useful after the model and checks are named; otherwise their output is hard to audit. To the second: learned systems still rely on visual data assumptions, losses, metrics, and failure analysis. To the third: plausible pictures can hide wrong coordinates, labels, identities, scale, or uncertainty.

@@ -4,18 +4,30 @@
     {
       "id": "def:computer-vision-object-recognition",
       "deps": []
+    },
+    {
+      "id": "def:object-recognition-workflow",
+      "deps": [
+        "def:computer-vision-object-recognition"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:computer-vision-object-recognition-test",
       "deps": [
-        "def:computer-vision-object-recognition"
+        "def:computer-vision-object-recognition",
+        "def:object-recognition-workflow"
       ]
     }
   ],
+  "dependencies": [
+    "def:computer-vision-object-recognition",
+    "def:object-recognition-workflow"
+  ],
   "exports": [
     "def:computer-vision-object-recognition",
+    "def:object-recognition-workflow",
     "thm:computer-vision-object-recognition-test"
   ]
 }

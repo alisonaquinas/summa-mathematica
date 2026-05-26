@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:10-deep-vision-routine",
       "difficulty": "routine",
-      "prompt": "Output size for 64 input, kernel 5, stride 2, padding 2.",
-      "originality_signature": "10-deep-vision-routine-cv-teaching-20260524",
+      "prompt": "Output size for input 128, kernel 5, stride 2, padding 2.",
+      "originality_signature": "10-deep-vision-routine-cv-remediation-20260526",
       "solution_anchor": "sol:10-deep-vision-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:10-deep-vision-conceptual",
       "difficulty": "medium",
-      "prompt": "Why can transfer learning help small datasets?",
-      "originality_signature": "10-deep-vision-conceptual-cv-teaching-20260524",
+      "prompt": "Why can horizontal flip be invalid for some vision labels?",
+      "originality_signature": "10-deep-vision-conceptual-cv-remediation-20260526",
       "solution_anchor": "sol:10-deep-vision-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:10-deep-vision-derivation",
       "difficulty": "medium",
-      "prompt": "Receptive field after three stride-1 3 by 3 convolutions?",
-      "originality_signature": "10-deep-vision-derivation-cv-teaching-20260524",
+      "prompt": "Compute receptive field after three stride-1 `3 x 3` convolutions.",
+      "originality_signature": "10-deep-vision-derivation-cv-remediation-20260526",
       "solution_anchor": "sol:10-deep-vision-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:10-deep-vision-synthesis",
       "difficulty": "medium",
-      "prompt": "Plan deep segmentation with few labels.",
-      "originality_signature": "10-deep-vision-synthesis-cv-teaching-20260524",
+      "prompt": "Plan transfer learning for small medical segmentation data.",
+      "originality_signature": "10-deep-vision-synthesis-cv-remediation-20260526",
       "solution_anchor": "sol:10-deep-vision-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:10-deep-vision-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "Road-sign model fails after color jitter. What went wrong?",
-      "originality_signature": "10-deep-vision-error-diagnosis-cv-teaching-20260524",
+      "prompt": "Training loss falls while validation loss rises. What should you do?",
+      "originality_signature": "10-deep-vision-error-diagnosis-cv-remediation-20260526",
       "solution_anchor": "sol:10-deep-vision-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:10-deep-vision-routine",
       "exercise_anchor": "exr:10-deep-vision-routine",
-      "solution": "`floor((64+4-5)/2)+1=32`."
+      "solution": "`floor((128+4-5)/2)+1=64`."
     },
     {
       "anchor": "sol:10-deep-vision-conceptual",
       "exercise_anchor": "exr:10-deep-vision-conceptual",
-      "solution": "Early features often encode reusable edges, textures, and shapes."
+      "solution": "If left/right semantics matter, flipping changes the label or target geometry."
     },
     {
       "anchor": "sol:10-deep-vision-derivation",
       "exercise_anchor": "exr:10-deep-vision-derivation",
-      "solution": "3, then 5, then 7."
+      "solution": "The receptive field grows from 3 to 5 to 7."
     },
     {
       "anchor": "sol:10-deep-vision-synthesis",
       "exercise_anchor": "exr:10-deep-vision-synthesis",
-      "solution": "Use transfer/self-supervised init, conservative augmentation, separated validation, Dice/IoU, and baseline."
+      "solution": "Use pretrained encoder, conservative augmentation, patient-separated validation, Dice/IoU, calibration checks, and a simple baseline."
     },
     {
       "anchor": "sol:10-deep-vision-error-diagnosis",
       "exercise_anchor": "exr:10-deep-vision-error-diagnosis",
-      "solution": "Augmentation destroyed label-relevant color cues."
+      "solution": "Use early stopping, regularization, more data, better augmentation, or a smaller model, and inspect leakage."
     }
   ]
 }

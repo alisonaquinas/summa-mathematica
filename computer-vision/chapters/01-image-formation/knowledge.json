@@ -4,18 +4,30 @@
     {
       "id": "def:computer-vision-image-formation",
       "deps": []
+    },
+    {
+      "id": "def:image-formation-workflow",
+      "deps": [
+        "def:computer-vision-image-formation"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:computer-vision-image-formation-test",
       "deps": [
-        "def:computer-vision-image-formation"
+        "def:computer-vision-image-formation",
+        "def:image-formation-workflow"
       ]
     }
   ],
+  "dependencies": [
+    "def:computer-vision-image-formation",
+    "def:image-formation-workflow"
+  ],
   "exports": [
     "def:computer-vision-image-formation",
+    "def:image-formation-workflow",
     "thm:computer-vision-image-formation-test"
   ]
 }

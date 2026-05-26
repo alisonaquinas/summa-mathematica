@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:12-tracking-routine",
       "difficulty": "routine",
-      "prompt": "State `(5,7,2,-1)` advances one frame. Predict position.",
-      "originality_signature": "12-tracking-routine-cv-teaching-20260524",
+      "prompt": "Predict state `(5,7,2,-1)` one frame forward.",
+      "originality_signature": "12-tracking-routine-cv-remediation-20260526",
       "solution_anchor": "sol:12-tracking-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:12-tracking-conceptual",
       "difficulty": "medium",
-      "prompt": "Why can a tracker survive a missed detection?",
-      "originality_signature": "12-tracking-conceptual-cv-teaching-20260524",
+      "prompt": "Why can a tracker keep a missed detection alive briefly?",
+      "originality_signature": "12-tracking-conceptual-cv-remediation-20260526",
       "solution_anchor": "sol:12-tracking-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:12-tracking-derivation",
       "difficulty": "medium",
-      "prompt": "GT=100, FP=5, misses=10, ID switches=3. Compute MOTA sketch.",
-      "originality_signature": "12-tracking-derivation-cv-teaching-20260524",
+      "prompt": "GT=100, FP=5, misses=10, ID switches=3. Compute MOTA.",
+      "originality_signature": "12-tracking-derivation-cv-remediation-20260526",
       "solution_anchor": "sol:12-tracking-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:12-tracking-synthesis",
       "difficulty": "medium",
-      "prompt": "Plan vehicle tracking at an intersection.",
-      "originality_signature": "12-tracking-synthesis-cv-teaching-20260524",
+      "prompt": "Plan multi-person tracking in a hallway.",
+      "originality_signature": "12-tracking-synthesis-cv-remediation-20260526",
       "solution_anchor": "sol:12-tracking-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:12-tracking-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "Tracker follows a shadow. What cue failed?",
-      "originality_signature": "12-tracking-error-diagnosis-cv-teaching-20260524",
+      "prompt": "Two similar people cross and IDs swap. What evidence is missing?",
+      "originality_signature": "12-tracking-error-diagnosis-cv-remediation-20260526",
       "solution_anchor": "sol:12-tracking-error-diagnosis"
     }
   ],
@@ -45,12 +45,12 @@
     {
       "anchor": "sol:12-tracking-routine",
       "exercise_anchor": "exr:12-tracking-routine",
-      "solution": "Position becomes `(7,6)`."
+      "solution": "The predicted position is `(7,6)` with velocity unchanged."
     },
     {
       "anchor": "sol:12-tracking-conceptual",
       "exercise_anchor": "exr:12-tracking-conceptual",
-      "solution": "The motion model predicts likely state for limited time."
+      "solution": "The motion model and uncertainty provide a predicted state while waiting for new evidence."
     },
     {
       "anchor": "sol:12-tracking-derivation",
@@ -60,12 +60,12 @@
     {
       "anchor": "sol:12-tracking-synthesis",
       "exercise_anchor": "exr:12-tracking-synthesis",
-      "solution": "Detect vehicles, predict Kalman states, associate by IoU/appearance, handle occlusion, report MOTA/IDF1."
+      "solution": "Detect people, predict tracks, associate with IoU and appearance, manage occlusion, count ID switches, and report MOTA/IDF1."
     },
     {
       "anchor": "sol:12-tracking-error-diagnosis",
       "exercise_anchor": "exr:12-tracking-error-diagnosis",
-      "solution": "Appearance or motion treated shadow as target; add detector confirmation or robust features."
+      "solution": "The association model lacks enough appearance, motion, or re-identification evidence through occlusion."
     }
   ]
 }

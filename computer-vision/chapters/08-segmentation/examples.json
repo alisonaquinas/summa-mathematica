@@ -1,26 +1,38 @@
 [
   {
-    "id": "ex:08-segmentation-routine",
-    "problem": "Compute mask IoU.",
-    "setup": "Prediction 8, truth 10, intersection 6.",
+    "id": "ex:08-segmentation-mask-iou",
+    "problem": "Compute IoU from a tiny mask.",
+    "setup": "Use the artifact masks.",
     "steps": [
-      "Compute union.",
-      "Divide intersection.",
-      "Interpret."
+      "Count predicted foreground.",
+      "Count truth foreground.",
+      "Count intersection and union."
     ],
-    "answer": "IoU is `6/12=0.5`.",
-    "check": "Union does not double-count overlap."
+    "answer": "IoU is `6/7=0.857`.",
+    "check": "Mask quality and boundary quality can differ."
   },
   {
-    "id": "ex:08-segmentation-diagnostic",
-    "problem": "Diagnose misleading accuracy.",
-    "setup": "Image is 95 percent background; model predicts all background.",
+    "id": "ex:08-segmentation-graph-cut-energy",
+    "problem": "Interpret a two-term segmentation energy.",
+    "setup": "Unary terms favor labels; pairwise terms penalize neighboring label changes.",
     "steps": [
-      "Compute accuracy.",
-      "Check foreground IoU.",
-      "Use class-aware metrics."
+      "Assign pixels with low unary cost.",
+      "Add boundary penalties.",
+      "Recognize that strong image edges can lower pairwise penalties."
     ],
-    "answer": "Foreground IoU is 0 despite 95 percent accuracy.",
-    "check": "Metric matches objective."
+    "answer": "The energy trades data fit against spatial smoothness.",
+    "check": "Oversmoothing can erase thin objects."
+  },
+  {
+    "id": "ex:08-segmentation-superpixel-check",
+    "problem": "Use superpixels for object proposals.",
+    "setup": "Small regions respect image boundaries but are not semantic objects.",
+    "steps": [
+      "Group pixels into superpixels.",
+      "Classify or merge regions.",
+      "Evaluate final masks, not superpixels alone."
+    ],
+    "answer": "Superpixels are intermediate regions.",
+    "check": "They can leak across weak boundaries."
   }
 ]

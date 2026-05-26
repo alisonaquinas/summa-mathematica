@@ -1,26 +1,38 @@
 [
   {
-    "id": "ex:02-filtering-routine",
-    "problem": "Compute one filtered pixel.",
-    "setup": "Patch center is 90, all neighbors 10, kernel is `1/9`.",
+    "id": "ex:02-filtering-median-impulse",
+    "problem": "Compare mean and median on an impulse patch.",
+    "setup": "Use `[[10,10,10],[10,90,10],[10,10,10]]`.",
     "steps": [
-      "Sum values.",
-      "Multiply by `1/9`.",
-      "Interpret smoothing."
+      "Sum the nine values for the mean.",
+      "Sort the nine values for the median.",
+      "Interpret which output matches the surrounding region."
     ],
-    "answer": "Output is `170/9=18.89`.",
-    "check": "Weights sum to 1, so constant regions stay constant."
+    "answer": "The mean is `18.9`; the median is `10`.",
+    "check": "Median is better for isolated impulse noise."
   },
   {
-    "id": "ex:02-filtering-diagnostic",
-    "problem": "Diagnose dark borders.",
-    "setup": "A 5 by 5 average uses zero padding on a bright image.",
+    "id": "ex:02-filtering-separable-gaussian",
+    "problem": "Estimate separable Gaussian cost.",
+    "setup": "A `7 x 7` kernel is applied to each pixel.",
     "steps": [
-      "Inspect boundary samples.",
-      "Find artificial zeros.",
-      "Use reflection or valid output."
+      "Count 49 multiply-adds for direct convolution.",
+      "Use two one-dimensional passes of length 7.",
+      "Compare 14 operations to 49."
     ],
-    "answer": "The border is a padding artifact.",
-    "check": "Boundary mode explains the artifact."
+    "answer": "Separable filtering reduces work from 49 to 14 per pixel.",
+    "check": "The kernel must actually be separable."
+  },
+  {
+    "id": "ex:02-filtering-boundary-check",
+    "problem": "Diagnose a dark border after blur.",
+    "setup": "Zero padding was used on a bright image.",
+    "steps": [
+      "Check padding rule.",
+      "Compute a corner average with zeros.",
+      "Switch to reflect padding if border intensity is artificial."
+    ],
+    "answer": "The dark border is a boundary artifact.",
+    "check": "The scene did not contain black pixels outside the image."
   }
 ]

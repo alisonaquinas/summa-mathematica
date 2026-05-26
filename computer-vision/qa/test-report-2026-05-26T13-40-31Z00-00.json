@@ -1,0 +1,75 @@
+{
+  "book": "computer-vision",
+  "timestamp": "2026-05-26T13:40:31+00:00",
+  "overall_pass": false,
+  "gates": {
+    "A": [
+      {
+        "gate": "A:markdownlint",
+        "status": "skip",
+        "note": "markdownlint-cli2 not available (npx probe failed); skipped",
+        "output": ""
+      },
+      {
+        "gate": "A:validate_manifest",
+        "status": "pass",
+        "note": "",
+        "output": "# Book manifest validation\n\n- book: C:\\Users\\aaqui\\math-student-skills\\summa-mathematica\\computer-vision\n- issues: 0\n\nAll checks passed.\n"
+      },
+      {
+        "gate": "A:lint_cross_refs",
+        "status": "pass",
+        "note": "",
+        "output": "lint_cross_refs: all checks passed\n"
+      },
+      {
+        "gate": "A:build_figures",
+        "status": "pass",
+        "note": "",
+        "output": "# build_figures\n- book: C:\\Users\\aaqui\\math-student-skills\\summa-mathematica\\computer-vision\n- mode: check\n\n\n## Summary: 0 ok, 0 xfail, 0 error(s)\n"
+      },
+      {
+        "gate": "A:latex",
+        "status": "pass",
+        "note": "",
+        "output": "LaTeX balance: OK\n"
+      },
+      {
+        "gate": "A:coverage_matrix",
+        "status": "pass",
+        "note": "",
+        "output": "# Coverage matrix validation\n\n- book: C:\\Users\\aaqui\\math-student-skills\\summa-mathematica\\computer-vision\n- issues: 0\n\nAll checks passed.\n"
+      },
+      {
+        "gate": "A:exercises",
+        "status": "pass",
+        "note": "",
+        "output": "# Exercise validation\n\n- book: C:\\Users\\aaqui\\math-student-skills\\summa-mathematica\\computer-vision\n- issues: 0\n\nAll checks passed.\n"
+      }
+    ],
+    "D": {
+      "gate": "D",
+      "status": "fail",
+      "note": "",
+      "output": "## Tier A n-gram\n# Originality report\n\n**Book:** `computer-vision`\n\n## Flagged matches\n\n### Chapter `01-image-formation` — source `computer-vision-repo-derived`\n\n- `pinhole projection intrinsics and extrinsics depth division radial`\n- `projection intrinsics and extrinsics depth division radial distortion`\n- `intrinsics and extrinsics depth division radial distortion sampling`\n- `and extrinsics depth division radial distortion sampling and`\n- `extrinsics depth division radial distortion sampling and color`\n- *(and 2 more)*\n\n### Chapter `02-filtering` — source `computer-vision-repo-derived`\n\n- `convolution and correlation kernel normalization gaussian and median`\n- `and correlation kernel normalization gaussian and median filtering`\n- `correlation kernel normalization gaussian and median filtering bilateral`\n- `kernel normalization gaussian and median filtering bilateral filtering`\n- `normalization gaussian and median filtering bilateral filtering frequency`\n- *(and 2 more)*\n\n### Chapter `03-edges-and-corners` — source `computer-vision-repo-derived`\n\n- `finite differences canny non maximum suppression hysteresis structure`\n- `differences canny non maximum suppression hysteresis structure tensor`\n- `canny non maximum suppression hysteresis structure tensor harris`\n- `non maximum suppression hysteresis structure tensor harris response`\n- `maximum suppression hysteresis structure tensor harris response scale`\n\n### Chapter `04-feature-descriptors` — source `computer-vision-repo-derived`\n\n- `detector versus descriptor sift style orientation histograms orb`\n- `versus descriptor sift style orientation histograms orb style`\n- `descriptor sift style orientation histograms orb style binary`\n- `sift style orientation histograms orb style binary comparisons`\n- `style orientation histograms orb style binary comparisons nearest`\n- *(and 7 more)*\n\n### Chapter `05-geometry-and-calibration` — source `computer-vision-repo-derived`\n\n- `homogeneous coordinates homography dlt matrix camera matrix intrinsics`\n- `coordinates homography dlt matrix camera matrix intrinsics and`\n- `homography dlt matrix camera matrix intrinsics and extrinsics`\n- `dlt matrix camera matrix intrinsics and extrinsics distortion`\n- `matrix camera matrix intrinsics and extrinsics distortion reprojection`\n- *(and 2 more)*\n\n### Chapter `06-stereo` — source `computer-vision-repo-derived`\n\n- `epipolar constraint rectification matching cost disparity triangulation occlusion`\n- `constraint rectification matching cost disparity triangulation occlusion depth`\n- `rectification matching cost disparity triangulation occlusion depth uncertainty`\n\n### Chapter `07-motion` — source `computer-vision-repo-derived`\n\n- `brightness constancy optical flow equation lucas kanade least`\n- `constancy optical flow equation lucas kanade least squares`\n- `optical flow equation lucas kanade least squares aperture`\n- `flow equation lucas kanade least squares aperture problem`\n- `equation lucas kanade least squares aperture problem horn`\n- *(and 6 more)*\n\n### Chapter `08-segmentation` — source `computer-vision-repo-derived`\n\n- `binary masks semantic and instance labels thresholding clustering`\n- `masks semantic and instance labels thresholding clustering graph`\n- `semantic and instance labels thresholding clustering graph cuts`\n- `and instance labels thresholding clustering graph cuts superpixels`\n- `instance labels thresholding clustering graph cuts superpixels iou`\n- *(and 2 more)*\n\n### Chapter `09-object-recognition` — source `computer-vision-repo-derived`\n\n- `classification instance recognition bag of features nearest neighbor`\n- `instance recognition bag of features nearest neighbor visual`\n- `recognition bag of features nearest neighbor visual word`\n- `bag of features nearest neighbor visual word histograms`\n- `of features nearest neighbor visual word histograms confusion`\n- *(and 8 more)*\n\n### Chapter `10-deep-vision` — source `computer-vision-repo-derived`\n\n- `cnn shapes receptive field task heads cross entropy`\n- `shapes receptive field task heads cross entropy transfer`\n- `receptive field task heads cross entropy transfer learning`\n- `field task heads cross entropy transfer learning augmentation`\n- `task heads cross entropy transfer learning augmentation validation`\n- *(and 5 more)*\n\n### Chapter `11-detection` — source `computer-vision-repo-derived`\n\n- `bounding boxes iou objectness anchors and proposals one`\n- `boxes iou objectness anchors and proposals one stage`\n- `iou objectness anchors and proposals one stage and`\n- `objectness anchors and proposals one stage and two`\n- `anchors and proposals one stage and two stage`\n- *(and 4 more)*\n\n### Chapter `12-tracking` — source `computer-vision-repo-derived`\n\n- `single object tracking multi object tracking kalman filtering`\n- `object tracking multi object tracking kalman filtering particle`\n- `tracking multi object tracking kalman filtering particle filtering`\n- `multi object tracking kalman filtering particle filtering association`\n- `object tracking kalman filtering particle filtering association matrix`\n- *(and 8 more)*\n\n### Chapter `13-reconstruction` — source `computer-vision-repo-derived`\n\n- `triangulation sfm slam bundle adjustment pose graph loop`\n- `sfm slam bundle adjustment pose graph loop closure`\n- `slam bundle adjustment pose graph loop closure multi`\n- `bundle adjustment pose graph loop closure multi view`\n- `adjustment pose graph loop closure multi view stereo`\n- *(and 4 more)*\n\n### Chapter `14-computer-vision-synthesis` — source `computer-vision-repo-derived`\n\n- `task routing output contracts classical versus learned methods`\n- `routing output contracts classical versus learned methods metric`\n- `output contracts classical versus learned methods metric measurement`\n- `contracts classical versus learned methods metric measurement tracking`\n- `classical versus learned methods metric measurement tracking and`\n- *(and 9 more)*\n\n**Result: FAIL** — 14 match(es), 0 lint error(s).\n"
+    },
+    "E": {
+      "gate": "E",
+      "status": "not_run",
+      "note": "not run (Gate A or D failed)",
+      "output": ""
+    },
+    "STYLE": {
+      "gate": "STYLE",
+      "status": "not_run",
+      "note": "not run (prior mandatory gate failed)",
+      "output": ""
+    },
+    "REPLACEMENT": {
+      "gate": "REPLACEMENT",
+      "status": "not_run",
+      "note": "not run (prior mandatory gate failed)",
+      "output": ""
+    }
+  }
+}

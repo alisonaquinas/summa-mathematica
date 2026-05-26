@@ -4,18 +4,30 @@
     {
       "id": "def:computer-vision-motion",
       "deps": []
+    },
+    {
+      "id": "def:motion-workflow",
+      "deps": [
+        "def:computer-vision-motion"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:computer-vision-motion-test",
       "deps": [
-        "def:computer-vision-motion"
+        "def:computer-vision-motion",
+        "def:motion-workflow"
       ]
     }
   ],
+  "dependencies": [
+    "def:computer-vision-motion",
+    "def:motion-workflow"
+  ],
   "exports": [
     "def:computer-vision-motion",
+    "def:motion-workflow",
     "thm:computer-vision-motion-test"
   ]
 }

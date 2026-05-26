@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:07-motion-routine",
       "difficulty": "routine",
-      "prompt": "For `I_x=2`, `I_y=0`, `I_t=-6`, what is constrained?",
-      "originality_signature": "07-motion-routine-cv-teaching-20260524",
+      "prompt": "For equations `u+v=5` and `u-v=1`, solve flow.",
+      "originality_signature": "07-motion-routine-cv-remediation-20260526",
       "solution_anchor": "sol:07-motion-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:07-motion-conceptual",
       "difficulty": "medium",
-      "prompt": "Why use coarse-to-fine flow?",
-      "originality_signature": "07-motion-conceptual-cv-teaching-20260524",
+      "prompt": "Why do pyramids help optical flow?",
+      "originality_signature": "07-motion-conceptual-cv-remediation-20260526",
       "solution_anchor": "sol:07-motion-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:07-motion-derivation",
       "difficulty": "medium",
-      "prompt": "Derive optical-flow equation.",
-      "originality_signature": "07-motion-derivation-cv-teaching-20260524",
+      "prompt": "Derive `I_x u + I_y v + I_t=0` from brightness constancy.",
+      "originality_signature": "07-motion-derivation-cv-remediation-20260526",
       "solution_anchor": "sol:07-motion-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:07-motion-synthesis",
       "difficulty": "medium",
-      "prompt": "Plan video stabilization.",
-      "originality_signature": "07-motion-synthesis-cv-teaching-20260524",
+      "prompt": "Plan motion segmentation for a static camera street scene.",
+      "originality_signature": "07-motion-synthesis-cv-remediation-20260526",
       "solution_anchor": "sol:07-motion-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:07-motion-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "Flow points outward on flickering light. What failed?",
-      "originality_signature": "07-motion-error-diagnosis-cv-teaching-20260524",
+      "prompt": "Flow vectors appear on a blinking sign with no motion. What failed?",
+      "originality_signature": "07-motion-error-diagnosis-cv-remediation-20260526",
       "solution_anchor": "sol:07-motion-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:07-motion-routine",
       "exercise_anchor": "exr:07-motion-routine",
-      "solution": "`u=3`; `v` is unconstrained."
+      "solution": "Adding gives `2u=6`, so `u=3` and `v=2`."
     },
     {
       "anchor": "sol:07-motion-conceptual",
       "exercise_anchor": "exr:07-motion-conceptual",
-      "solution": "Linearization assumes small displacement; pyramids reduce apparent motion."
+      "solution": "They reduce apparent displacement at coarse scales so the linear approximation is more plausible."
     },
     {
       "anchor": "sol:07-motion-derivation",
       "exercise_anchor": "exr:07-motion-derivation",
-      "solution": "Taylor expand brightness constancy and drop higher-order terms."
+      "solution": "Taylor expand `I(x+u,y+v,t+1)` and drop higher-order terms."
     },
     {
       "anchor": "sol:07-motion-synthesis",
       "exercise_anchor": "exr:07-motion-synthesis",
-      "solution": "Track features, estimate affine/homography with RANSAC, smooth camera path, warp frames."
+      "solution": "Estimate background motion, compute residual flow or foreground masks, cluster coherent movers, and validate with temporal consistency."
     },
     {
       "anchor": "sol:07-motion-error-diagnosis",
       "exercise_anchor": "exr:07-motion-error-diagnosis",
-      "solution": "Brightness constancy failed."
+      "solution": "Brightness constancy failed because intensity changed independently of displacement."
     }
   ]
 }

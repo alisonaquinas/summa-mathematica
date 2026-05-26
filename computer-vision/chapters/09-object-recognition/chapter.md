@@ -5,10 +5,14 @@ sources:
   - computer-vision-repo-derived ch.9
 kg_deps:
   def:computer-vision-object-recognition: []
+  def:object-recognition-workflow:
+    - def:computer-vision-object-recognition
   thm:computer-vision-object-recognition-test:
     - def:computer-vision-object-recognition
+    - def:object-recognition-workflow
 exports:
   - def:computer-vision-object-recognition
+  - def:object-recognition-workflow
   - thm:computer-vision-object-recognition-test
 ---
 
@@ -16,99 +20,132 @@ exports:
 
 ## Question
 
-How should a learner use object recognition as a real computer-vision tool rather than a vocabulary list?
+How can a learner actually use object recognition on image data, with computations and checks visible?
 
 ## Objections
 
-One objection says practical vision systems only need code and data. Another says modern learned models make classical models optional. A third says visual inspection is enough when outputs look plausible.
+One objection says a computer-vision chapter should mostly name the standard algorithms because real systems use libraries. Another says deep models make classical derivations optional. A third says a plausible visual output is enough evidence that the method worked.
 
 ## On The Contrary
 
-A vision result is trustworthy only when image evidence, model assumptions, and task metrics agree.
+A vision result is trustworthy only when the image evidence, model assumptions, computation, and task metric all point to the same conclusion.
 
 ## Main Answer
 
 > [!def] Computer Vision Object Recognition {#def:computer-vision-object-recognition}
-> Recognition maps image evidence to labels or identities. Classification predicts image-level categories. Instance recognition identifies a specific object, often using local features plus geometric verification.
+> Object recognition maps image evidence to image-level classes, object identities, or retrieved exemplars. A recognition lesson must show representation, classifier or nearest-neighbor rule, split, and error table.
+
+> [!def] Object Recognition Workflow {#def:object-recognition-workflow}
+> A bag-of-features baseline extracts local descriptors, quantizes them to visual words, normalizes a histogram, and classifies or retrieves by a declared distance or trained model.
 
 > [!thm] Computer Vision Object Recognition Test {#thm:computer-vision-object-recognition-test}
-> A solution for object recognition is complete when it states the output, assumptions, computation, and a task-specific verification check.
+> A recognition claim is valid only when representation and split hygiene are visible and the confusion matrix agrees with the task goal.
 > [!proof]
 > The output determines what evidence counts. The assumptions determine which equations or algorithms are legal. The computation gives a candidate result. The metric, residual, or diagnostic check decides whether the result answers the intended vision task.
 
-Load-bearing ideas:
+Source-backed teaching targets:
 
 - classification
 - instance recognition
 - bag of features
-- local versus learned features
-- nearest-neighbor baseline
+- nearest neighbor
+- visual-word histograms
 - confusion matrix
-- splits
-- false positives
+- precision and recall
+- leakage and domain shift
 
-Recognition maps image evidence to labels or identities. Classification predicts image-level categories. Instance recognition identifies a specific object, often using local features plus geometric verification.
+### Data Artifact
 
-A classical bag-of-features pipeline extracts descriptors, assigns them to visual words, counts a normalized histogram, and trains a classifier. Learned pipelines replace hand-designed features but still require splits, baselines, and metrics.
+Recognition artifact:
 
-For class cat with TP=40, FN=10, FP=15, recall is `40/(40+10)=0.80` and precision is `40/(40+15)=0.727`.
+| image | word1 | word2 | word3 | normalized histogram | nearest class |
+| --- | ---: | ---: | ---: | --- | --- |
+| query | 2 | 6 | 2 | `(0.20,0.60,0.20)` | sign |
+| sign prototype | 1 | 7 | 2 | `(0.10,0.70,0.20)` | sign |
+| tree prototype | 6 | 1 | 3 | `(0.60,0.10,0.30)` | tree |
 
-Report task type, feature representation, train/validation/test split, baseline, confusion matrix, precision/recall, and representative false positives/negatives.
+The query is closer to the sign prototype in histogram space. This is a baseline, not a replacement for proper validation.
 
-Validation leakage occurs when near-duplicate frames appear in train and test. Context shortcuts occur when a beach classifier fires on blue sky without sand.
+### Worked Procedure
 
-Figure note: Show image -> features -> classifier -> confusion matrix, plus instance-recognition branch with descriptor matches.
+Recognition workflow:
+1. Choose image-level classification, instance retrieval, or category recognition.
+2. Extract a representation: local-feature histogram, global descriptor, or learned embedding.
+3. Train or choose a baseline classifier, keeping train/validation/test separated by source scene or camera when needed.
+4. Compute confusion matrix, precision, recall, and failure galleries.
+5. Check for context shortcuts, duplicates, and domain shift.
 
-> [!example] Routine construction {#ex:09-object-recognition-routine}
-> **Problem.** Compute precision and recall.
+These steps are deliberately small enough to audit by hand. A library call can replace arithmetic during implementation, but it cannot replace the model statement or the residual check.
+
+### Source-Spine Notes
+
+The chapter is aligned to Szeliski Ch. 6; recognition lane. Restricted external sources are used as boundary references only; the teachable prose and examples here are clean-room, repo-owned synthesis. The practical requirement is that a learner can execute the core idea without needing the external book open beside them.
+
+> [!example] Bof Nearest {#ex:09-object-recognition-bof-nearest}
+> **Problem.** Classify by a bag-of-features histogram.
 >
-> **Setup.** TP=40, FN=10, FP=15 for class cat.
+> **Setup.** Use the query and prototypes in the artifact.
 >
 > **Steps.**
 >
-> 1. Compute recall.
-> 2. Compute precision.
-> 3. Interpret denominators.
+> 1. Normalize counts.
+> 2. Compute distance to each prototype.
+> 3. Pick the smaller distance and inspect confidence.
 >
-> **Answer.** Recall is 0.80 and precision is 0.727.
+> **Answer.** The query is classified as sign.
 >
-> **Check.** Recall is actual cats found; precision is predicted cats correct.
+> **Check.** A histogram ignores spatial arrangement unless geometry is added.
 
-> [!example] Diagnostic check {#ex:09-object-recognition-diagnostic}
-> **Problem.** Diagnose poor deployment accuracy.
+> [!example] Confusion Matrix {#ex:09-object-recognition-confusion-matrix}
+> **Problem.** Read a confusion matrix.
 >
-> **Setup.** Train and validation came from same videos; deployment uses new cameras.
+> **Setup.** Rows are true classes: cat row predicts cat 40, dog 10; dog row predicts cat 15, dog 35.
 >
 > **Steps.**
 >
-> 1. Check leakage.
-> 2. Compare distributions.
-> 3. Build camera-separated test set.
+> 1. Find cat true positives.
+> 2. Compute cat recall.
+> 3. Compute cat precision.
 >
-> **Answer.** Validation likely measured narrow-domain fit.
+> **Answer.** Cat recall is `40/50=0.80`; cat precision is `40/55=0.727`.
 >
-> **Check.** Diagnosis names split and domain shift.
+> **Check.** Precision denominator is predicted cat, not true cat.
+
+> [!example] Leakage Diagnosis {#ex:09-object-recognition-leakage-diagnosis}
+> **Problem.** Diagnose inflated validation accuracy.
+>
+> **Setup.** Train and validation include adjacent frames from the same videos.
+>
+> **Steps.**
+>
+> 1. Check data grouping.
+> 2. Split by video or camera.
+> 3. Retest on a new domain.
+>
+> **Answer.** The split leaks near-duplicate appearance.
+>
+> **Check.** High validation accuracy may not survive deployment.
 
 ## Working Method
 
-1. State the target output and coordinate, label, or state space.
-2. Name assumptions that make the selected model legal.
-3. Compute with units, thresholds, residuals, and confidence visible.
-4. Compare against a task metric and at least one failure case.
-5. Report uncertainty, rejected evidence, or boundary conditions.
+1. State the desired output and coordinate, label, state, or metric space.
+2. Name the assumptions that make the chosen model legal.
+3. Compute one representative artifact by hand: a table, residual, mask, cost, or trace.
+4. Compare the result with the declared task metric.
+5. Report one failure mode and the evidence that would reveal it.
 
 ## Practice
 
-1. **routine.** TP=30, FP=20, FN=10 for sign. Compute precision and recall. Solution: Precision is 0.60; recall is 0.75.
-2. **conceptual.** Why is instance recognition different from category classification? Solution: It identifies a specific object rather than a shared class.
-3. **derivation.** Describe bag-of-features representation. Solution: Extract descriptors, quantize to visual words, count/normalize histogram, classify.
-4. **synthesis.** Design a landmark recognition baseline. Solution: Use local features with geometry, compare to global descriptor nearest neighbor, test on camera-separated images.
-5. **error-diagnosis.** Beach classifier fires on blue sky. What failure is this? Solution: Context/background shortcut.
+1. **routine.** For TP=24, FP=6, FN=12, compute precision and recall. Solution: Precision is `24/30=0.80`; recall is `24/36=0.667`.
+2. **conceptual.** Why is instance recognition often paired with geometric verification? Solution: A specific object should have feature matches consistent with one pose or scene geometry.
+3. **derivation.** Normalize histogram counts `(3,3,4)`. Solution: The total is 10, so the histogram is `(0.3,0.3,0.4)`.
+4. **synthesis.** Design a landmark recognition baseline. Solution: Use local features plus geometry for instance matches, a global descriptor nearest-neighbor baseline, and camera-separated tests.
+5. **error-diagnosis.** A beach classifier fires on blue sky. What failure is this? Solution: It learned a context shortcut rather than the target concept.
 
 ## Common Failure Mode
 
-The common failure is choosing an algorithm before naming image evidence and output contract. The repair is to write a one-sentence task statement: input data, assumed model, computed output, and acceptance metric.
+The common failure is teaching evaluation hygiene without representation mechanics. Repair it with a histogram, classifier decision, and confusion matrix.
 
 ## Replies
 
-To the first objection: implementation is necessary, but model checks explain when code output means anything. To the second: learned models still use image formation, geometry, data splits, losses, and metrics. To the third: plausible pictures can hide wrong coordinates, labels, identities, scale, or uncertainty.
+To the first objection: libraries are useful after the model and checks are named; otherwise their output is hard to audit. To the second: learned systems still rely on visual data assumptions, losses, metrics, and failure analysis. To the third: plausible pictures can hide wrong coordinates, labels, identities, scale, or uncertainty.

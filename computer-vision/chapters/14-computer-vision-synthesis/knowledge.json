@@ -4,18 +4,30 @@
     {
       "id": "def:computer-vision-computer-vision-synthesis",
       "deps": []
+    },
+    {
+      "id": "def:computer-vision-synthesis-workflow",
+      "deps": [
+        "def:computer-vision-computer-vision-synthesis"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:computer-vision-computer-vision-synthesis-test",
       "deps": [
-        "def:computer-vision-computer-vision-synthesis"
+        "def:computer-vision-computer-vision-synthesis",
+        "def:computer-vision-synthesis-workflow"
       ]
     }
   ],
+  "dependencies": [
+    "def:computer-vision-computer-vision-synthesis",
+    "def:computer-vision-synthesis-workflow"
+  ],
   "exports": [
     "def:computer-vision-computer-vision-synthesis",
+    "def:computer-vision-synthesis-workflow",
     "thm:computer-vision-computer-vision-synthesis-test"
   ]
 }

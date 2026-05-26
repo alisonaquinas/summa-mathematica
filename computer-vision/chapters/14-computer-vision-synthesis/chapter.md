@@ -5,10 +5,14 @@ sources:
   - computer-vision-repo-derived ch.14
 kg_deps:
   def:computer-vision-computer-vision-synthesis: []
+  def:computer-vision-synthesis-workflow:
+    - def:computer-vision-computer-vision-synthesis
   thm:computer-vision-computer-vision-synthesis-test:
     - def:computer-vision-computer-vision-synthesis
+    - def:computer-vision-synthesis-workflow
 exports:
   - def:computer-vision-computer-vision-synthesis
+  - def:computer-vision-synthesis-workflow
   - thm:computer-vision-computer-vision-synthesis-test
 ---
 
@@ -16,100 +20,131 @@ exports:
 
 ## Question
 
-How should a learner use computer vision synthesis as a real computer-vision tool rather than a vocabulary list?
+How can a learner actually use computer vision synthesis on image data, with computations and checks visible?
 
 ## Objections
 
-One objection says practical vision systems only need code and data. Another says modern learned models make classical models optional. A third says visual inspection is enough when outputs look plausible.
+One objection says a computer-vision chapter should mostly name the standard algorithms because real systems use libraries. Another says deep models make classical derivations optional. A third says a plausible visual output is enough evidence that the method worked.
 
 ## On The Contrary
 
-A vision result is trustworthy only when image evidence, model assumptions, and task metrics agree.
+A vision result is trustworthy only when the image evidence, model assumptions, computation, and task metric all point to the same conclusion.
 
 ## Main Answer
 
 > [!def] Computer Vision Computer Vision Synthesis {#def:computer-vision-computer-vision-synthesis}
-> Synthesis starts from output type. Pixel mask routes to segmentation, class label to recognition, box to detection, identity over time to tracking, and metric 3D to calibration, correspondences, triangulation, and reconstruction.
+> Computer-vision synthesis chooses among image formation, filtering, features, geometry, recognition, detection, tracking, reconstruction, deep learning, and computational imaging from the intended output and evidence.
+
+> [!def] Computer Vision Synthesis Workflow {#def:computer-vision-synthesis-workflow}
+> A synthesis workflow routes by output type, checks whether geometry or labels dominate, selects metrics, and reports boundaries where another book owns the deeper method.
 
 > [!thm] Computer Vision Computer Vision Synthesis Test {#thm:computer-vision-computer-vision-synthesis-test}
-> A solution for computer vision synthesis is complete when it states the output, assumptions, computation, and a task-specific verification check.
+> A complete vision plan connects capture assumptions, intermediate representations, algorithm choices, metrics, and failure diagnostics to the final measurement or decision.
 > [!proof]
 > The output determines what evidence counts. The assumptions determine which equations or algorithms are legal. The computation gives a candidate result. The metric, residual, or diagnostic check decides whether the result answers the intended vision task.
 
-Load-bearing ideas:
+Source-backed teaching targets:
 
-- end-to-end pipelines
 - task routing
-- image evidence
-- geometry evidence
-- learned models
-- temporal evidence
-- 3D evidence
-- evaluation design
-- handoffs
+- output contracts
+- classical versus learned methods
+- metric measurement
+- tracking and reconstruction integration
+- image-based rendering boundary
+- computational-imaging boundary
 
-Synthesis starts from output type. Pixel mask routes to segmentation, class label to recognition, box to detection, identity over time to tracking, and metric 3D to calibration, correspondences, triangulation, and reconstruction.
+### Data Artifact
 
-Case study: wall-crack inspection from phone video. Check image formation for blur/exposure/distortion, filter without erasing cracks, align frames with homography or camera motion, segment cracks, track/merge masks, and use scale/control for metric length.
+Decision artifact:
 
-Pipeline: `capture -> calibrate/undistort -> denoise -> align frames -> segment cracks -> track/merge masks -> metric measurement -> error report`.
+| desired output | primary lane | metric | boundary handoff |
+| --- | --- | --- | --- |
+| denoised image | filtering | SNR, edge preservation | signal processing for frequency theory |
+| object boxes | detection | AP/mAP | machine learning for detector training |
+| identities over time | tracking | IDF1, MOTA | probabilistic filtering for state estimation |
+| metric 3D model | reconstruction/photogrammetry | reprojection and check-point residuals | numerical optimization for BA internals |
+| novel view/image synthesis | rendering/deep vision | view error, perceptual/task metric | computational imaging or graphics boundary |
 
-Use mask IoU, boundary F-score, length error, reprojection residuals, tracking ID metrics, and failure galleries. Metrics must match final output, not just intermediate model accuracy.
+### Worked Procedure
 
-A learned segmenter can have high IoU but bad crack lengths if calibration and scale are missing. A homography fails when the wall is not planar. Optical flow fails under flicker.
+Synthesis workflow:
+1. Write the final output in one sentence.
+2. Identify what evidence the images provide and what assumptions make it legal.
+3. Choose the narrowest lane: filtering, geometry, recognition, detection, tracking, reconstruction, deep vision, or computational imaging.
+4. Build a minimum pipeline with one metric per output.
+5. Add one failure diagnostic for capture, model, data, and metric.
 
-Figure note: Show a routing decision tree plus the crack-inspection pipeline with feedback from failure analysis to data collection.
+These steps are deliberately small enough to audit by hand. A library call can replace arithmetic during implementation, but it cannot replace the model statement or the residual check.
 
-> [!example] Routine construction {#ex:14-computer-vision-synthesis-routine}
-> **Problem.** Route car counting in traffic video.
+### Source-Spine Notes
+
+The chapter is aligned to Szeliski full-spine synthesis including Ch. 14 boundary. Restricted external sources are used as boundary references only; the teachable prose and examples here are clean-room, repo-owned synthesis. The practical requirement is that a learner can execute the core idea without needing the external book open beside them.
+
+> [!example] Crack Inspection {#ex:14-computer-vision-synthesis-crack-inspection}
+> **Problem.** Plan a wall-crack inspection pipeline.
 >
-> **Setup.** Need count without double-counting cars across frames.
+> **Setup.** The output is crack length in metric units from video.
 >
 > **Steps.**
 >
-> 1. Identify output over time.
-> 2. Use detection then tracking.
-> 3. Name metrics.
+> 1. Calibrate camera and capture scale.
+> 2. Filter and segment cracks.
+> 3. Track cracks across frames and measure in rectified coordinates.
 >
-> **Answer.** Use detection plus multi-object tracking; evaluate AP, IDF1/MOTA, and count error.
+> **Answer.** The plan combines image formation, filtering, segmentation, tracking, and geometry.
 >
-> **Check.** Classification alone lacks location and identity.
+> **Check.** High mask IoU is not enough if metric length is wrong.
 
-> [!example] Diagnostic check {#ex:14-computer-vision-synthesis-diagnostic}
-> **Problem.** Diagnose high IoU but bad lengths.
+> [!example] Lane Routing {#ex:14-computer-vision-synthesis-lane-routing}
+> **Problem.** Route a sign-recognition task.
 >
-> **Setup.** Crack masks are good, but calibration and wall scale are absent.
+> **Setup.** The output is a sign class from dashboard images.
 >
 > **Steps.**
 >
-> 1. Separate mask quality from measurement.
-> 2. Check geometry and scale.
-> 3. Add metric control.
+> 1. Check whether the task needs detection before recognition.
+> 2. Choose a representation and validation split.
+> 3. Report confusion matrix and deployment failures.
 >
-> **Answer.** Segmentation works; geometry/photogrammetry is missing.
+> **Answer.** The core lane is recognition, with detection if signs must be localized.
 >
-> **Check.** Route to missing lane.
+> **Check.** Do not solve a localization task with image-level classification only.
+
+> [!example] Rendering Boundary {#ex:14-computer-vision-synthesis-rendering-boundary}
+> **Problem.** Place image-based rendering in scope.
+>
+> **Setup.** The task synthesizes a new view from captured images.
+>
+> **Steps.**
+>
+> 1. Identify camera geometry and view sampling.
+> 2. State whether learned rendering dominates.
+> 3. Handoff deep generative or graphics details when needed.
+>
+> **Answer.** The CV book covers capture, geometry, and evaluation boundary.
+>
+> **Check.** It should not pretend to be a full rendering textbook.
 
 ## Working Method
 
-1. State the target output and coordinate, label, or state space.
-2. Name assumptions that make the selected model legal.
-3. Compute with units, thresholds, residuals, and confidence visible.
-4. Compare against a task metric and at least one failure case.
-5. Report uncertainty, rejected evidence, or boundary conditions.
+1. State the desired output and coordinate, label, state, or metric space.
+2. Name the assumptions that make the chosen model legal.
+3. Compute one representative artifact by hand: a table, residual, mask, cost, or trace.
+4. Compare the result with the declared task metric.
+5. Report one failure mode and the evidence that would reveal it.
 
 ## Practice
 
-1. **routine.** Choose metrics for detection plus tracking in warehouse video. Solution: AP/precision-recall for boxes, IDF1/MOTA and count error for tracks.
-2. **conceptual.** Why start from output type? Solution: Output determines evidence, assumptions, and metrics.
-3. **derivation.** For planar document scanning, what geometry model and check? Solution: Use homography; check reprojection residuals and page curl.
-4. **synthesis.** Design AR tabletop placement pipeline. Solution: Calibrate, detect/track table features, estimate plane pose or SLAM map, render with pose smoothing, evaluate jitter/drift.
-5. **error-diagnosis.** Night detector misses, stereo noisy, tracking fragments. Debug order? Solution: Start exposure/noise, then detector domain shift, stereo confidence, tracker association/occlusion.
+1. **routine.** Route a task that returns a mask for every road pixel. Solution: This is semantic segmentation; use IoU, boundary checks, and class-imbalance diagnostics.
+2. **conceptual.** Why does output type come before algorithm choice? Solution: The output determines assumptions, evidence, metric, and failure modes.
+3. **derivation.** Explain why metric 3D needs more than two pretty images. Solution: Metric 3D requires camera geometry, scale, residuals, and independent checks.
+4. **synthesis.** Design a warehouse inventory vision pipeline. Solution: Detect objects, recognize SKUs, track across frames, use calibration for shelf locations, and report AP plus ID metrics.
+5. **error-diagnosis.** A system has high classification accuracy but misses rare defects. What audit is needed? Solution: Inspect class imbalance, recall for rare classes, thresholding, and deployment-domain failures.
 
 ## Common Failure Mode
 
-The common failure is choosing an algorithm before naming image evidence and output contract. The repair is to write a one-sentence task statement: input data, assumed model, computed output, and acceptance metric.
+The common failure is starting from a fashionable model. Repair it by routing from output contract to evidence, metric, and boundary handoff.
 
 ## Replies
 
-To the first objection: implementation is necessary, but model checks explain when code output means anything. To the second: learned models still use image formation, geometry, data splits, losses, and metrics. To the third: plausible pictures can hide wrong coordinates, labels, identities, scale, or uncertainty.
+To the first objection: libraries are useful after the model and checks are named; otherwise their output is hard to audit. To the second: learned systems still rely on visual data assumptions, losses, metrics, and failure analysis. To the third: plausible pictures can hide wrong coordinates, labels, identities, scale, or uncertainty.

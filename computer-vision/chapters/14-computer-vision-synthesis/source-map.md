@@ -1,8 +1,15 @@
 # Source Map
 
 - Clean-room source: `computer-vision-repo-derived` ch.14.
-- Source spine: Full Szeliski spine plus repo cross-index boundaries.
-- Repository notes consulted: `docs/computer-vision-source-notes.md`, `docs/computer-vision-cross-index.md`, and relevant computer-vision skill lanes.
-- Load-bearing topics: end-to-end pipelines, task routing, image evidence, geometry evidence, learned models, temporal evidence, 3D evidence, evaluation design, handoffs.
-- Teaching remediation: chapter now includes equations or algorithms, worked numeric/data examples, diagnostics, and exercise prompts with solutions aligned to the topic.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+- Source spine: Szeliski full-spine synthesis including Ch. 14 boundary.
+- Repository notes consulted: `docs/computer-vision-source-notes.md`, `docs/computer-vision-cross-index.md`, `docs/computer-vision-skills.md`, and `docs/summa-computer-vision-source-notes.md`.
+- Load-bearing topics:
+- task routing
+- output contracts
+- classical versus learned methods
+- metric measurement
+- tracking and reconstruction integration
+- image-based rendering boundary
+- computational-imaging boundary
+- Teaching remediation: chapter includes a concrete data artifact, a worked procedure, three worked examples, five solved exercises, expanded knowledge sidecars, and chapter-specific verification.
+- Rights status: repository-owned synthesis; restricted Szeliski, PCV, and photogrammetry sources are boundary references only and no restricted prose is copied.

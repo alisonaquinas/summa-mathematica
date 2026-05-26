@@ -1,26 +1,38 @@
 [
   {
-    "id": "ex:06-stereo-routine",
-    "problem": "Convert disparity to depth.",
-    "setup": "Use `f=800`, `B=0.12`, `d=24`.",
+    "id": "ex:06-stereo-disparity-depth",
+    "problem": "Compute depth from disparity.",
+    "setup": "Use `f=800 px`, `B=0.12 m`, and `d=24 px`.",
     "steps": [
-      "Write `Z=fB/d`.",
-      "Compute numerator.",
-      "Divide."
+      "Apply `Z=fB/d`.",
+      "Keep units visible.",
+      "Interpret disparity sensitivity."
     ],
-    "answer": "Depth is 4.0 meters.",
-    "check": "Units are meters because baseline is meters."
+    "answer": "Depth is `800*0.12/24=4 m`.",
+    "check": "Small disparity errors matter more at long range."
   },
   {
-    "id": "ex:06-stereo-diagnostic",
-    "problem": "Explain blank-wall failure.",
-    "setup": "A textureless region has nearly equal costs for many disparities.",
+    "id": "ex:06-stereo-cost-table",
+    "problem": "Choose disparity from a cost table.",
+    "setup": "Costs for disparities 2,3,4,5 are 18,4,9,22.",
     "steps": [
-      "Inspect variation.",
-      "Check cost minimum.",
-      "Mark low confidence."
+      "Find the minimum cost.",
+      "Compare with second best.",
+      "Check confidence gap."
     ],
-    "answer": "Correspondence is ambiguous.",
-    "check": "The issue is matching, not the depth equation."
+    "answer": "Disparity 3 wins; the margin to disparity 4 is 5 cost units.",
+    "check": "Best cost alone is weaker than best-versus-second-best."
+  },
+  {
+    "id": "ex:06-stereo-occlusion-check",
+    "problem": "Diagnose unmatched border pixels.",
+    "setup": "A foreground object reveals background in one camera but not the other.",
+    "steps": [
+      "Check left-right consistency.",
+      "Mark occluded pixels.",
+      "Avoid converting invalid disparity to depth."
+    ],
+    "answer": "The missing match is an occlusion, not a far depth.",
+    "check": "Invalid disparity should not become a metric point."
   }
 ]

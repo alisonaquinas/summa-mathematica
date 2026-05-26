@@ -1,26 +1,38 @@
 [
   {
-    "id": "ex:03-edges-and-corners-routine",
-    "problem": "Compute a step-edge derivative.",
-    "setup": "Use `[-1,0,1]/2` on row `[20,20,80]`.",
+    "id": "ex:03-edges-and-corners-nms-trace",
+    "problem": "Apply non-maximum suppression.",
+    "setup": "Magnitude at B is 9, but one directional neighbor is 14.",
     "steps": [
-      "Multiply left by `-1/2`.",
-      "Multiply right by `1/2`.",
-      "Add."
+      "Compare only along the gradient direction.",
+      "Suppress if a directional neighbor is larger.",
+      "Keep local maxima for thresholding."
     ],
-    "answer": "Gradient is 30.",
-    "check": "Sign depends on derivative convention."
+    "answer": "B is suppressed.",
+    "check": "Suppression uses direction, not all eight neighbors indiscriminately."
   },
   {
-    "id": "ex:03-edges-and-corners-diagnostic",
-    "problem": "Diagnose noisy corners.",
-    "setup": "No smoothing and low Harris threshold on a dim image.",
+    "id": "ex:03-edges-and-corners-harris-eigenvalues",
+    "problem": "Classify a structure tensor.",
+    "setup": "A patch has eigenvalues `lambda1=80`, `lambda2=70`.",
     "steps": [
-      "Check scale.",
-      "Inspect eigenvalue stability.",
-      "Increase smoothing or threshold."
+      "Both eigenvalues are large.",
+      "Change is strong in two directions.",
+      "Classify as a corner-like region."
     ],
-    "answer": "Noise caused unstable derivatives.",
-    "check": "Repeatability distinguishes structure from noise."
+    "answer": "The patch is a corner candidate.",
+    "check": "An edge has one large and one small eigenvalue."
+  },
+  {
+    "id": "ex:03-edges-and-corners-scale-failure",
+    "problem": "Diagnose missing large rounded corners.",
+    "setup": "A detector uses a tiny derivative scale on a blurred rounded object.",
+    "steps": [
+      "Compare feature size with derivative scale.",
+      "Increase scale or use scale-space selection.",
+      "Check repeatability across views."
+    ],
+    "answer": "The detector scale is mismatched.",
+    "check": "The feature is not absent from the scene; it is absent at that scale."
   }
 ]

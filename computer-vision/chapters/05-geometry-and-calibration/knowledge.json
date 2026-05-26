@@ -4,18 +4,30 @@
     {
       "id": "def:computer-vision-geometry-and-calibration",
       "deps": []
+    },
+    {
+      "id": "def:geometry-and-calibration-workflow",
+      "deps": [
+        "def:computer-vision-geometry-and-calibration"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:computer-vision-geometry-and-calibration-test",
       "deps": [
-        "def:computer-vision-geometry-and-calibration"
+        "def:computer-vision-geometry-and-calibration",
+        "def:geometry-and-calibration-workflow"
       ]
     }
   ],
+  "dependencies": [
+    "def:computer-vision-geometry-and-calibration",
+    "def:geometry-and-calibration-workflow"
+  ],
   "exports": [
     "def:computer-vision-geometry-and-calibration",
+    "def:geometry-and-calibration-workflow",
     "thm:computer-vision-geometry-and-calibration-test"
   ]
 }

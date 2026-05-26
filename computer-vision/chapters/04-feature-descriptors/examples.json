@@ -1,26 +1,38 @@
 [
   {
-    "id": "ex:04-feature-descriptors-routine",
-    "problem": "Apply a ratio test.",
-    "setup": "Nearest distances are `0.42` and `0.70`; threshold is `0.75`.",
+    "id": "ex:04-feature-descriptors-descriptor-histogram",
+    "problem": "Build a tiny orientation descriptor.",
+    "setup": "A patch has gradient-orientation counts `[3,1,0,4]` in four bins.",
     "steps": [
-      "Compute ratio.",
-      "Compare threshold.",
-      "Require geometry later."
+      "Normalize the count vector by its sum.",
+      "Compare the vector with another patch by Euclidean distance.",
+      "Remember that a real SIFT-style descriptor pools many cells and orientation bins."
     ],
-    "answer": "Ratio is 0.60, so it passes.",
-    "check": "Descriptor passing is not geometric proof."
+    "answer": "The normalized descriptor is `[0.375,0.125,0,0.5]`.",
+    "check": "The vector describes a patch, not a point coordinate."
   },
   {
-    "id": "ex:04-feature-descriptors-diagnostic",
-    "problem": "Diagnose false matches on repeated windows.",
-    "setup": "Many windows have nearly identical descriptors.",
+    "id": "ex:04-feature-descriptors-ransac-table",
+    "problem": "Classify RANSAC inliers from residuals.",
+    "setup": "Residuals are `1.1`, `2.4`, and `18.0` pixels with threshold 3 pixels.",
     "steps": [
-      "Check best and second-best distances.",
-      "Reject high ratios.",
-      "Use RANSAC."
+      "Compare each residual to the threshold.",
+      "Count inliers.",
+      "Refit the model on inliers, not on rejected points."
     ],
-    "answer": "Appearance is ambiguous; geometry must verify.",
-    "check": "Separates descriptor ambiguity from geometric outliers."
+    "answer": "The first two are inliers; the last is an outlier.",
+    "check": "The threshold is in pixel residual units."
+  },
+  {
+    "id": "ex:04-feature-descriptors-repeated-window",
+    "problem": "Diagnose false matches on repeated windows.",
+    "setup": "Many windows produce ratios near 0.95 and two plausible homographies.",
+    "steps": [
+      "Check nearest and second-nearest distances.",
+      "Reject high ratios.",
+      "Segment by plane or gather broader spatial evidence."
+    ],
+    "answer": "The scene has appearance repetition and possibly multiple planes.",
+    "check": "RANSAC cannot make one model fit two genuine planes."
   }
 ]

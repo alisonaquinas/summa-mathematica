@@ -4,18 +4,30 @@
     {
       "id": "def:computer-vision-deep-vision",
       "deps": []
+    },
+    {
+      "id": "def:deep-vision-workflow",
+      "deps": [
+        "def:computer-vision-deep-vision"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:computer-vision-deep-vision-test",
       "deps": [
-        "def:computer-vision-deep-vision"
+        "def:computer-vision-deep-vision",
+        "def:deep-vision-workflow"
       ]
     }
   ],
+  "dependencies": [
+    "def:computer-vision-deep-vision",
+    "def:deep-vision-workflow"
+  ],
   "exports": [
     "def:computer-vision-deep-vision",
+    "def:deep-vision-workflow",
     "thm:computer-vision-deep-vision-test"
   ]
 }

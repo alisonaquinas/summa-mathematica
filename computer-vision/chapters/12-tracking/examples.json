@@ -1,26 +1,38 @@
 [
   {
-    "id": "ex:12-tracking-routine",
-    "problem": "Assign detections to tracks.",
-    "setup": "Tracks are `(10,10)` and `(50,10)`; detections are `(12,11)` and `(49,12)`.",
+    "id": "ex:12-tracking-association-matrix",
+    "problem": "Assign tracks from a cost matrix.",
+    "setup": "Use the association artifact.",
     "steps": [
-      "Compute center distances.",
-      "Compare cross distances.",
-      "Choose minimum cost."
+      "Reject gated-out pairings.",
+      "Choose the minimum nonconflicting assignment.",
+      "Handle unmatched detections separately."
     ],
-    "answer": "Assign first-to-first and second-to-second.",
-    "check": "Association cost is stated."
+    "answer": "`T1-D1` and `T2-D2` are assigned; `D3` is unmatched.",
+    "check": "Assignment is global, not row-by-row if conflicts exist."
   },
   {
-    "id": "ex:12-tracking-diagnostic",
-    "problem": "Diagnose an ID switch.",
-    "setup": "Two people overlap for three frames and separate with swapped IDs.",
+    "id": "ex:12-tracking-kalman-update",
+    "problem": "Sketch a scalar Kalman update.",
+    "setup": "Prediction is `x=10`, variance 4; measurement is `z=12`, measurement variance 1.",
     "steps": [
-      "Inspect misses and costs.",
-      "Check appearance features.",
-      "Use re-ID or stricter gating."
+      "Compute gain `K=4/(4+1)=0.8`.",
+      "Update `x=10+0.8*(12-10)`.",
+      "Update uncertainty downward."
     ],
-    "answer": "Position evidence was ambiguous during occlusion.",
-    "check": "Issue is identity association."
+    "answer": "Updated position is `11.6`.",
+    "check": "The measurement is trusted more because its variance is smaller."
+  },
+  {
+    "id": "ex:12-tracking-particle-contrast",
+    "problem": "Choose particle tracking.",
+    "setup": "Target motion is nonlinear and the posterior may be multimodal after occlusion.",
+    "steps": [
+      "Represent belief by weighted samples.",
+      "Propagate particles through the motion model.",
+      "Reweight by image evidence."
+    ],
+    "answer": "Particle filtering is more flexible than a single Gaussian state.",
+    "check": "It costs more and still needs a good observation model."
   }
 ]

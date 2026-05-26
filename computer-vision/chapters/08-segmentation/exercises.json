@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:08-segmentation-routine",
       "difficulty": "routine",
-      "prompt": "Threshold `[5,120,130,80]` at 100.",
-      "originality_signature": "08-segmentation-routine-cv-teaching-20260524",
+      "prompt": "Prediction foreground 12, truth foreground 10, intersection 8. Compute IoU.",
+      "originality_signature": "08-segmentation-routine-cv-remediation-20260526",
       "solution_anchor": "sol:08-segmentation-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:08-segmentation-conceptual",
       "difficulty": "medium",
-      "prompt": "Distinguish semantic and instance segmentation for three cars.",
-      "originality_signature": "08-segmentation-conceptual-cv-teaching-20260524",
+      "prompt": "Why distinguish semantic from instance segmentation?",
+      "originality_signature": "08-segmentation-conceptual-cv-remediation-20260526",
       "solution_anchor": "sol:08-segmentation-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:08-segmentation-derivation",
       "difficulty": "medium",
-      "prompt": "What happens when graph-cut `lambda` increases?",
-      "originality_signature": "08-segmentation-derivation-cv-teaching-20260524",
+      "prompt": "How does Dice differ from IoU for intersection `I`, sizes `P` and `T`?",
+      "originality_signature": "08-segmentation-derivation-cv-remediation-20260526",
       "solution_anchor": "sol:08-segmentation-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:08-segmentation-synthesis",
       "difficulty": "medium",
-      "prompt": "Plan aerial road extraction.",
-      "originality_signature": "08-segmentation-synthesis-cv-teaching-20260524",
+      "prompt": "Plan crack segmentation for concrete inspection.",
+      "originality_signature": "08-segmentation-synthesis-cv-remediation-20260526",
       "solution_anchor": "sol:08-segmentation-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:08-segmentation-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "Mask leaks from red object into red background. What is missing?",
-      "originality_signature": "08-segmentation-error-diagnosis-cv-teaching-20260524",
+      "prompt": "A model gets high IoU but poor width estimates. What is wrong?",
+      "originality_signature": "08-segmentation-error-diagnosis-cv-remediation-20260526",
       "solution_anchor": "sol:08-segmentation-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:08-segmentation-routine",
       "exercise_anchor": "exr:08-segmentation-routine",
-      "solution": "Mask is `[0,1,1,0]`."
+      "solution": "Union is `12+10-8=14`, so IoU is `8/14=0.571`."
     },
     {
       "anchor": "sol:08-segmentation-conceptual",
       "exercise_anchor": "exr:08-segmentation-conceptual",
-      "solution": "Semantic labels all car pixels; instance separates IDs/masks."
+      "solution": "Semantic labels pixels by class; instance segmentation separates individual objects of the same class."
     },
     {
       "anchor": "sol:08-segmentation-derivation",
       "exercise_anchor": "exr:08-segmentation-derivation",
-      "solution": "Masks become smoother; thin structures may disappear."
+      "solution": "Dice is `2I/(P+T)`; IoU is `I/(P+T-I)`."
     },
     {
       "anchor": "sol:08-segmentation-synthesis",
       "exercise_anchor": "exr:08-segmentation-synthesis",
-      "solution": "Use preprocessing, semantic model or graph prior, IoU/boundary checks, tile stitching."
+      "solution": "Collect labeled masks, account for class imbalance, use boundary-aware metrics, and validate measured crack length."
     },
     {
       "anchor": "sol:08-segmentation-error-diagnosis",
       "exercise_anchor": "exr:08-segmentation-error-diagnosis",
-      "solution": "Color alone is insufficient; add edges, texture, depth, priors, or context."
+      "solution": "The metric tolerates boundary shifts that break the measurement objective."
     }
   ]
 }

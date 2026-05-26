@@ -2,7 +2,7 @@
 title: Floating Point Arithmetic
 status: tested
 sources:
-  - numerical-analysis-repo-derived section 1
+  - numerical-analysis-repo-derived ch.1
 kg_deps:
   def:numerical-analysis-unit-roundoff:
     - def:numerical-analysis-floating-point-arithmetic

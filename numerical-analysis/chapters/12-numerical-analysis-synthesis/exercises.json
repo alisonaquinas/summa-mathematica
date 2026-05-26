@@ -6,23 +6,31 @@
       "difficulty": "routine",
       "originality_signature": "numerical-analysis-numerical-analysis-synthesis-classify-target-original",
       "solution_anchor": "sol:numerical-analysis-numerical-analysis-synthesis-classify-target",
-      "prompt": "Classify targets for root, integral, linear solve, and ODE trajectory and name one diagnostic each."
+      "prompt": "Classify targets for root, integral, linear solve, eigenpair, and ODE trajectory and name one diagnostic for each."
+    },
+    {
+      "type": "calculation",
+      "anchor": "exr:numerical-analysis-numerical-analysis-synthesis-heat-cfl",
+      "difficulty": "routine",
+      "originality_signature": "numerical-analysis-numerical-analysis-synthesis-heat-cfl-original",
+      "solution_anchor": "sol:numerical-analysis-numerical-analysis-synthesis-heat-cfl",
+      "prompt": "For the heat equation with alpha=1, dx=0.1, and dt=0.02, compute r=alpha dt/dx^2 and decide whether explicit Euler passes the r<=1/2 rule."
     },
     {
       "type": "synthesis",
-      "anchor": "exr:numerical-analysis-numerical-analysis-synthesis-heat-equation",
+      "anchor": "exr:numerical-analysis-numerical-analysis-synthesis-implicit-matrix",
       "difficulty": "medium",
-      "originality_signature": "numerical-analysis-numerical-analysis-synthesis-heat-equation-original",
-      "solution_anchor": "sol:numerical-analysis-numerical-analysis-synthesis-heat-equation",
-      "prompt": "For a 1D heat equation discretization, why might implicit stepping be chosen?"
+      "originality_signature": "numerical-analysis-numerical-analysis-synthesis-implicit-matrix-original",
+      "solution_anchor": "sol:numerical-analysis-numerical-analysis-synthesis-implicit-matrix",
+      "prompt": "For a backward-Euler heat step, explain why the matrix is sparse and tridiagonal and how that affects solver choice."
     },
     {
       "type": "synthesis",
-      "anchor": "exr:numerical-analysis-numerical-analysis-synthesis-finite-volume",
+      "anchor": "exr:numerical-analysis-numerical-analysis-synthesis-refinement",
       "difficulty": "medium",
-      "originality_signature": "numerical-analysis-numerical-analysis-synthesis-finite-volume-original",
-      "solution_anchor": "sol:numerical-analysis-numerical-analysis-synthesis-finite-volume",
-      "prompt": "When is finite volume preferred?"
+      "originality_signature": "numerical-analysis-numerical-analysis-synthesis-refinement-original",
+      "solution_anchor": "sol:numerical-analysis-numerical-analysis-synthesis-refinement",
+      "prompt": "Design a refinement protocol for the final heat-equation profile that separates discretization error from linear-solver error."
     },
     {
       "type": "synthesis",
@@ -30,42 +38,47 @@
       "difficulty": "challenge",
       "originality_signature": "numerical-analysis-numerical-analysis-synthesis-hpc-choice-original",
       "solution_anchor": "sol:numerical-analysis-numerical-analysis-synthesis-hpc-choice",
-      "prompt": "Why can dense direct solving be the wrong algorithm even if mathematically valid?"
+      "prompt": "Why can a dense direct solve be the wrong numerical algorithm even if the discretization is mathematically correct?"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:numerical-analysis-numerical-analysis-synthesis-case-study",
+      "anchor": "exr:numerical-analysis-numerical-analysis-synthesis-noisy-data",
       "difficulty": "challenge",
-      "originality_signature": "numerical-analysis-numerical-analysis-synthesis-case-study-original",
-      "solution_anchor": "sol:numerical-analysis-numerical-analysis-synthesis-case-study",
-      "prompt": "For noisy data then integration, why fit before integrating?"
+      "originality_signature": "numerical-analysis-numerical-analysis-synthesis-noisy-data-original",
+      "solution_anchor": "sol:numerical-analysis-numerical-analysis-synthesis-noisy-data",
+      "prompt": "For noisy data followed by integration, explain why a scaled QR or SVD fit should usually precede quadrature."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:numerical-analysis-numerical-analysis-synthesis-classify-target",
       "exercise_anchor": "exr:numerical-analysis-numerical-analysis-synthesis-classify-target",
-      "solution": "Root: residual/bracket. Integral: refinement. Linear solve: residual/condition. ODE: local error/stability."
+      "solution": "Root: bracket width and residual. Integral: refinement ratio and data scale. Linear solve: residual plus conditioning. Eigenpair: eigen-residual plus sensitivity or normality. ODE trajectory: local error estimate, stability, and global refinement."
     },
     {
-      "anchor": "sol:numerical-analysis-numerical-analysis-synthesis-heat-equation",
-      "exercise_anchor": "exr:numerical-analysis-numerical-analysis-synthesis-heat-equation",
-      "solution": "Explicit stepping has a stability restriction tying dt to dx; implicit stepping allows larger steps but needs linear solves."
+      "anchor": "sol:numerical-analysis-numerical-analysis-synthesis-heat-cfl",
+      "exercise_anchor": "exr:numerical-analysis-numerical-analysis-synthesis-heat-cfl",
+      "solution": "dx^2=0.01, so r=0.02/0.01=2. This fails the explicit heat-equation rule r<=1/2, so reduce dt or choose an implicit method."
     },
     {
-      "anchor": "sol:numerical-analysis-numerical-analysis-synthesis-finite-volume",
-      "exercise_anchor": "exr:numerical-analysis-numerical-analysis-synthesis-finite-volume",
-      "solution": "When conservation through cell fluxes is central, such as transport or fluid models."
+      "anchor": "sol:numerical-analysis-numerical-analysis-synthesis-implicit-matrix",
+      "exercise_anchor": "exr:numerical-analysis-numerical-analysis-synthesis-implicit-matrix",
+      "solution": "The second-difference stencil couples each interior point only to its two neighbors, so I-rT is tridiagonal. In one dimension a banded direct solve is natural; in larger sparse problems use ordering, Krylov methods, preconditioning, or multigrid with residual checks."
+    },
+    {
+      "anchor": "sol:numerical-analysis-numerical-analysis-synthesis-refinement",
+      "exercise_anchor": "exr:numerical-analysis-numerical-analysis-synthesis-refinement",
+      "solution": "Rerun with dx/2 and compatible dt, compare final profiles in a fixed norm, keep implicit-solver residuals below the discretization target, and check boundary values and maximum-principle behavior. Vary solver tolerance separately to see whether algebraic error dominates."
     },
     {
       "anchor": "sol:numerical-analysis-numerical-analysis-synthesis-hpc-choice",
       "exercise_anchor": "exr:numerical-analysis-numerical-analysis-synthesis-hpc-choice",
-      "solution": "Large sparse problems may exceed memory or time; sparse iterative, preconditioned, or multigrid methods scale better."
+      "solution": "A dense direct solve can destroy sparsity, exceed memory, and scale cubically. The better numerical algorithm may be sparse direct, preconditioned Krylov, multigrid, or domain decomposition, because cost and communication are part of the numerical method at scale."
     },
     {
-      "anchor": "sol:numerical-analysis-numerical-analysis-synthesis-case-study",
-      "exercise_anchor": "exr:numerical-analysis-numerical-analysis-synthesis-case-study",
-      "solution": "Interpolation would fit noise. A scaled QR/SVD least-squares fit controls data noise before quadrature on the model."
+      "anchor": "sol:numerical-analysis-numerical-analysis-synthesis-noisy-data",
+      "exercise_anchor": "exr:numerical-analysis-numerical-analysis-synthesis-noisy-data",
+      "solution": "Interpolation treats noise as signal. A scaled QR or SVD least-squares fit controls rank and coefficient sensitivity, then quadrature acts on the smoother model. The final uncertainty combines data noise, fit sensitivity, and quadrature error."
     }
   ]
 }

@@ -23,5 +23,44 @@
     ],
     "answer": "Conditioning limits the interpretation of the residual.",
     "check": "The forward-error warning is explicit."
+  },
+  {
+    "id": "ex:numerical-analysis-partial-pivoting-calculation",
+    "problem": "Carry out the first elimination step for `0.0001x+y=1`, `x+y=2` with partial pivoting.",
+    "setup": "The first column entries are `0.0001` and `1`, so the stable pivot is the second row.",
+    "steps": [
+      "Swap rows, giving pivot row `x+y=2`.",
+      "Use multiplier `m=0.0001` on the lower row.",
+      "Compute the updated lower row as `(y - 0.0001y) = 1 - 0.0002`, hence `0.9999y=0.9998`.",
+      "Back substitute after solving the triangular system."
+    ],
+    "answer": "Pivoting keeps the multiplier small and gives a stable triangular system.",
+    "check": "Substitute the computed pair in the original equations, not only in the permuted triangular system."
+  },
+  {
+    "id": "ex:numerical-analysis-jacobi-residual-history",
+    "problem": "Compare two Jacobi iterations for `4x+y=1`, `x+3y=2` from `x_0=(0,0)`.",
+    "setup": "The update is `x_{k+1}=(1-y_k)/4`, `y_{k+1}=(2-x_k)/3`.",
+    "steps": [
+      "First iterate: `x_1=0.25`, `y_1=0.6667`.",
+      "Residual is approximately `(4(0.25)+0.6667-1, 0.25+3(0.6667)-2)=(0.6667,0.25)`.",
+      "Second iterate: `x_2=0.0833`, `y_2=0.5833`.",
+      "Residual is approximately `(-0.0835,-0.1668)`, smaller but not zero."
+    ],
+    "answer": "The residual history is decreasing, so iteration is making progress.",
+    "check": "A stopping claim still needs a tolerance and a conditioning warning."
+  },
+  {
+    "id": "ex:numerical-analysis-cg-method-choice",
+    "problem": "Decide whether conjugate gradient is an appropriate solver for a sparse matrix.",
+    "setup": "The matrix is symmetric positive definite, has five nonzero diagonals, and comes from a one-dimensional elliptic discretization.",
+    "steps": [
+      "Symmetric positive definite structure matches the CG hypothesis.",
+      "Sparse banded structure makes matrix-vector products cheap.",
+      "A diagonal or incomplete factor preconditioner can reduce the iteration count.",
+      "Residual history and refinement tests verify the computed solution."
+    ],
+    "answer": "CG with a simple preconditioner is a natural first solver.",
+    "check": "If symmetry or positive definiteness fails, switch to a method with matching hypotheses."
   }
 ]

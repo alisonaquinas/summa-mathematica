@@ -1,3 +1,22 @@
 {
-  "figures": []
+  "figures": [
+    {
+      "id": "linear-solver-choice",
+      "engine": "mermaid",
+      "src": "linear-solver-choice.mmd",
+      "alt": "Decision flow for direct versus iterative linear solvers"
+    },
+    {
+      "id": "eigen-iteration-evidence",
+      "engine": "mermaid",
+      "src": "eigen-iteration-evidence.mmd",
+      "alt": "Eigenvalue iteration evidence pipeline"
+    },
+    {
+      "id": "heat-equation-capstone",
+      "engine": "mermaid",
+      "src": "heat-equation-capstone.mmd",
+      "alt": "Heat-equation capstone workflow from model to verification"
+    }
+  ]
 }

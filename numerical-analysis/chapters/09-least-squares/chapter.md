@@ -2,7 +2,7 @@
 title: Least Squares
 status: tested
 sources:
-  - numerical-analysis-repo-derived section 9
+  - numerical-analysis-repo-derived ch.9
 kg_deps:
   def:numerical-analysis-normal-equations:
     - def:numerical-analysis-least-squares

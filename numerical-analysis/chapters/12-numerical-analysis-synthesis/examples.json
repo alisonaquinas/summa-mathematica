@@ -22,5 +22,44 @@
     ],
     "answer": "QR or SVD fits the risk better than normal equations.",
     "check": "Residual alone would miss coefficient instability."
+  },
+  {
+    "id": "ex:numerical-analysis-heat-cfl-decision",
+    "problem": "Decide whether explicit heat stepping is appropriate for `dx=0.1`, `alpha=1`, `dt=0.02`.",
+    "setup": "The heat stability ratio is `r=alpha dt/dx^2`.",
+    "steps": [
+      "Compute `dx^2=0.01`.",
+      "Compute `r=1*0.02/0.01=2`.",
+      "Compare with the explicit safety rule `r <= 1/2`.",
+      "Reject explicit Euler at this step size or reduce `dt`."
+    ],
+    "answer": "The proposed explicit step is unstable for the standard heat-equation rule.",
+    "check": "A stable run should also be compared on a refined grid."
+  },
+  {
+    "id": "ex:numerical-analysis-implicit-heat-structure",
+    "problem": "State the linear algebra created by a backward-Euler heat step.",
+    "setup": "Interior finite differences produce a tridiagonal second-difference matrix.",
+    "steps": [
+      "Move the new-time unknowns to the left side.",
+      "Form `(I-rT)u^{n+1}=u^n`.",
+      "Recognize the tridiagonal sparse matrix.",
+      "Choose a banded direct solve or sparse iterative solve with residual checks."
+    ],
+    "answer": "The PDE step becomes a structured sparse linear solve.",
+    "check": "Solver tolerance must be small enough not to dominate discretization error."
+  },
+  {
+    "id": "ex:numerical-analysis-capstone-refinement-protocol",
+    "problem": "Design checks for a heat-equation computation at final time.",
+    "setup": "One run gives a final profile on a grid with spacing `dx` and step `dt`.",
+    "steps": [
+      "Repeat with `dx/2` and a compatible stable or implicit `dt`.",
+      "Compare final profiles in a fixed norm.",
+      "Track residuals of implicit solves at each time step.",
+      "Check boundary values, maximum-principle behavior, and sensitivity to solver tolerance."
+    ],
+    "answer": "The reported profile is credible only when refinement and invariants agree.",
+    "check": "The protocol separates discretization error from linear-solver error."
   }
 ]

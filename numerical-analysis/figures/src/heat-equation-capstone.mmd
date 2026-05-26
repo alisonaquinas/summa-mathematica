@@ -1,0 +1,10 @@
+flowchart TD
+  A["Heat equation model"] --> B["Choose grid dx and step dt"]
+  B --> C["Compute r = alpha dt / dx^2"]
+  C --> D{"Explicit stable?"}
+  D --> E["Use explicit update"]
+  D --> F["Use implicit matrix solve"]
+  F --> G["Tridiagonal or sparse solver"]
+  E --> H["Refine grid and time step"]
+  G --> H
+  H --> I["Check residuals, boundary values, and maximum principle"]

@@ -1,5 +1,9 @@
 {
   "chapter": "07-linear-systems",
+  "dependencies": [
+    "def:numerical-analysis-conditioning-and-stability",
+    "def:numerical-analysis-floating-point-arithmetic"
+  ],
   "definitions": [
     {
       "id": "def:numerical-analysis-linear-systems",
@@ -16,6 +20,19 @@
       "deps": [
         "def:numerical-analysis-linear-systems"
       ]
+    },
+    {
+      "id": "def:numerical-analysis-iterative-residual-history",
+      "deps": [
+        "def:numerical-analysis-linear-systems"
+      ]
+    },
+    {
+      "id": "def:numerical-analysis-preconditioned-solve",
+      "deps": [
+        "def:numerical-analysis-linear-systems",
+        "def:numerical-analysis-iterative-residual-history"
+      ]
     }
   ],
   "theorems": [
@@ -24,7 +41,8 @@
       "deps": [
         "def:numerical-analysis-linear-systems",
         "def:numerical-analysis-pivoting",
-        "def:numerical-analysis-lu-factorization"
+        "def:numerical-analysis-lu-factorization",
+        "def:numerical-analysis-preconditioned-solve"
       ]
     }
   ],
@@ -32,6 +50,8 @@
     "def:numerical-analysis-linear-systems",
     "def:numerical-analysis-pivoting",
     "def:numerical-analysis-lu-factorization",
+    "def:numerical-analysis-iterative-residual-history",
+    "def:numerical-analysis-preconditioned-solve",
     "thm:numerical-analysis-linear-systems-test"
   ]
 }

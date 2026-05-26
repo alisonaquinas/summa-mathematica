@@ -1,5 +1,9 @@
 {
   "chapter": "04-interpolation",
+  "dependencies": [
+    "def:numerical-analysis-conditioning-and-stability",
+    "def:numerical-analysis-root-finding"
+  ],
   "definitions": [
     {
       "id": "def:numerical-analysis-interpolation",

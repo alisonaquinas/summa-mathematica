@@ -22,5 +22,44 @@
     ],
     "answer": "The residual is necessary evidence.",
     "check": "The interpretation names normalization and structure."
+  },
+  {
+    "id": "ex:numerical-analysis-rayleigh-power-step",
+    "problem": "Estimate the dominant eigenvalue of `[[2,1],[1,2]]` after one power step from `(1,0)`.",
+    "setup": "One multiplication gives `(2,1)`, which rescales to `v=(1,0.5)`.",
+    "steps": [
+      "Compute `Av=(2.5,2)`.",
+      "Compute `v^T Av=1*2.5+0.5*2=3.5`.",
+      "Compute `v^T v=1.25`.",
+      "Divide to get `rho(v)=2.8`."
+    ],
+    "answer": "The estimate is `2.8`, close to the true dominant eigenvalue `3`.",
+    "check": "The residual `Av-rho(v)v` is still visible, so the eigenpair is not certified."
+  },
+  {
+    "id": "ex:numerical-analysis-shifted-inverse-target",
+    "problem": "Identify which eigenvalue is targeted by shifted inverse iteration for `diag(5,2,1)` with `sigma=1.8`.",
+    "setup": "Inverse iteration applies `(A-sigma I)^{-1}`.",
+    "steps": [
+      "Transform eigenvalue `5` to `1/(5-1.8)=0.3125`.",
+      "Transform eigenvalue `2` to `1/(2-1.8)=5`.",
+      "Transform eigenvalue `1` to `1/(1-1.8)=-1.25`.",
+      "Compare transformed magnitudes."
+    ],
+    "answer": "The eigenvalue `2` is targeted because it gives the largest transformed magnitude.",
+    "check": "The shift must not equal an eigenvalue exactly unless the singular solve is intentionally handled."
+  },
+  {
+    "id": "ex:numerical-analysis-one-qr-step",
+    "problem": "Interpret one QR step for `[[2,1],[1,2]]`.",
+    "setup": "The first QR step produces approximately `[[2.8,0.6],[0.6,1.2]]`.",
+    "steps": [
+      "Note that `A_{1}=RQ=Q^TAQ`, so eigenvalues are preserved.",
+      "Compare off-diagonal size: `0.6` is smaller than `1`.",
+      "Compare diagonal entries with the true eigenvalues `3` and `1`.",
+      "Use residuals on computed eigenvectors before reporting final accuracy."
+    ],
+    "answer": "QR is moving the symmetric matrix toward diagonal eigenvalue form.",
+    "check": "Similarity preservation is exact in theory; finite precision still requires residual checks."
   }
 ]

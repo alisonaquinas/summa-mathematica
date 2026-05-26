@@ -1,6 +1,6 @@
 # Book test report — `numerical-analysis`
 
-**Generated:** 2026-05-24T22:21:56+00:00
+**Generated:** 2026-05-26T13:55:39+00:00
 
 ## Gate A (build/render)
 
@@ -31,8 +31,11 @@ lint_cross_refs: all checks passed
 - book: C:\Users\aaqui\math-student-skills\summa-mathematica\numerical-analysis
 - mode: check
 
+- OK    [linear-solver-choice] mermaid: syntax OK
+- OK    [eigen-iteration-evidence] mermaid: syntax OK
+- OK    [heat-equation-capstone] mermaid: syntax OK
 
-## Summary: 0 ok, 0 xfail, 0 error(s)
+## Summary: 3 ok, 0 xfail, 0 error(s)
 ```
 
 ### A:latex — PASS
@@ -97,14 +100,9 @@ All checks passed.
 
 | source | listed in book? | referenced by chapters | load-bearing covered? |
 |--------|----------------|----------------------|----------------------|
-| numerical-analysis-repo-derived | yes | yes | n/a |
-
-## Warnings
-- WARNING: no source-notes file found for family 'summa-numerical-analysis' (expected summa-numerical-analysis-source-notes.md); skipping load-bearing check
+| numerical-analysis-repo-derived | yes | yes | yes |
 
 All checks passed.
-
-WARNING: no source-notes file found for family 'summa-numerical-analysis' (expected summa-numerical-analysis-source-notes.md); skipping load-bearing check
 ```
 
 ## Aquinas Style

@@ -2,7 +2,7 @@
 title: Root Finding
 status: tested
 sources:
-  - numerical-analysis-repo-derived section 3
+  - numerical-analysis-repo-derived ch.3
 kg_deps:
   def:numerical-analysis-newton-method:
     - def:numerical-analysis-root-finding

@@ -2,7 +2,7 @@
 title: Ordinary Differential Equations
 status: tested
 sources:
-  - numerical-analysis-repo-derived section 10
+  - numerical-analysis-repo-derived ch.10
 kg_deps:
   def:numerical-analysis-runge-kutta-method:
     - def:numerical-analysis-ordinary-differential-equations

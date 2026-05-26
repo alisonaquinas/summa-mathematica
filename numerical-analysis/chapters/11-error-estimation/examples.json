@@ -23,5 +23,44 @@
     ],
     "answer": "The final error statement has named components.",
     "check": "Each component has its own scale."
+  },
+  {
+    "id": "ex:numerical-analysis-residual-condition-warning",
+    "problem": "Interpret a relative residual of `2e-10` for a linear solve with condition estimate `3e7`.",
+    "setup": "Use the rough warning `relative forward error <= condition * relative residual`, ignoring constants.",
+    "steps": [
+      "Multiply `3e7` by `2e-10`.",
+      "Obtain `6e-3`.",
+      "Interpret this as a possible percent-level forward-error warning.",
+      "Report the residual as backward evidence, not as ten correct digits."
+    ],
+    "answer": "The residual is small, but conditioning may limit the solution accuracy to about three decimal digits.",
+    "check": "A refinement solve or perturbation test should accompany the claim."
+  },
+  {
+    "id": "ex:numerical-analysis-ode-step-rejection-budget",
+    "problem": "Decide what to do when an embedded ODE pair estimates local error `1.6e-5` against tolerance `1e-6`.",
+    "setup": "The step is too inaccurate on the chosen local scale.",
+    "steps": [
+      "Reject the step because `1.6e-5 > 1e-6`.",
+      "Estimate a scale factor `(1e-6/1.6e-5)^(1/5)`, about `0.57`.",
+      "Apply a safety factor, giving a new step around half the old one.",
+      "Watch repeated rejections as a stiffness or nonsmoothness signal."
+    ],
+    "answer": "Retry with a smaller step and record the rejection as diagnostic evidence.",
+    "check": "Local error control does not remove the need for global refinement checks."
+  },
+  {
+    "id": "ex:numerical-analysis-quadrature-noise-budget",
+    "problem": "Combine refinement evidence and data noise for a trapezoid computation.",
+    "setup": "Successive estimates are `0.34375`, `0.3359375`, `0.333984375`; function values have noise about `1e-4`.",
+    "steps": [
+      "Differences are `0.0078125` and `0.001953125`.",
+      "The ratio is `4`, supporting second-order truncation in this range.",
+      "Extrapolate only until truncation is comparable with the data-noise floor.",
+      "Report uncertainty at least on the `1e-4` scale."
+    ],
+    "answer": "Refinement supports the method, but noisy data limits final digits.",
+    "check": "More mesh refinement cannot recover information not present in the data."
   }
 ]

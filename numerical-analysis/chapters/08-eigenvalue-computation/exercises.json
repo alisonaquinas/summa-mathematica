@@ -6,31 +6,39 @@
       "difficulty": "routine",
       "originality_signature": "numerical-analysis-eigenvalue-computation-power-rate-original",
       "solution_anchor": "sol:numerical-analysis-eigenvalue-computation-power-rate",
-      "prompt": "For diag(4,2), what factor controls power-method convergence?"
+      "prompt": "For diag(4,2), what factor controls power-method convergence from a vector with both components nonzero?"
     },
     {
       "type": "calculation",
-      "anchor": "exr:numerical-analysis-eigenvalue-computation-rayleigh",
+      "anchor": "exr:numerical-analysis-eigenvalue-computation-rayleigh-step",
       "difficulty": "routine",
-      "originality_signature": "numerical-analysis-eigenvalue-computation-rayleigh-original",
-      "solution_anchor": "sol:numerical-analysis-eigenvalue-computation-rayleigh",
-      "prompt": "Compute Rayleigh quotient for A=diag(3,1), x=(1,1)."
+      "originality_signature": "numerical-analysis-eigenvalue-computation-rayleigh-step-original",
+      "solution_anchor": "sol:numerical-analysis-eigenvalue-computation-rayleigh-step",
+      "prompt": "For A=[[2,1],[1,2]] and v=(1,0.5), compute the Rayleigh quotient."
     },
     {
-      "type": "concept-check",
+      "type": "calculation",
       "anchor": "exr:numerical-analysis-eigenvalue-computation-inverse-shift",
       "difficulty": "medium",
       "originality_signature": "numerical-analysis-eigenvalue-computation-inverse-shift-original",
       "solution_anchor": "sol:numerical-analysis-eigenvalue-computation-inverse-shift",
-      "prompt": "Why does shifted inverse iteration target eigenvalues near sigma?"
+      "prompt": "For diag(5,2,1) with shift sigma=1.8, compute the transformed inverse-iteration eigenvalue magnitudes and identify the target."
+    },
+    {
+      "type": "calculation",
+      "anchor": "exr:numerical-analysis-eigenvalue-computation-qr-step",
+      "difficulty": "medium",
+      "originality_signature": "numerical-analysis-eigenvalue-computation-qr-step-original",
+      "solution_anchor": "sol:numerical-analysis-eigenvalue-computation-qr-step",
+      "prompt": "One QR step for [[2,1],[1,2]] produces approximately [[2.8,0.6],[0.6,1.2]]. Explain what changed and what was preserved."
     },
     {
       "type": "synthesis",
-      "anchor": "exr:numerical-analysis-eigenvalue-computation-qr-hessenberg",
+      "anchor": "exr:numerical-analysis-eigenvalue-computation-residual",
       "difficulty": "medium",
-      "originality_signature": "numerical-analysis-eigenvalue-computation-qr-hessenberg-original",
-      "solution_anchor": "sol:numerical-analysis-eigenvalue-computation-qr-hessenberg",
-      "prompt": "Why reduce to Hessenberg form before QR iteration?"
+      "originality_signature": "numerical-analysis-eigenvalue-computation-residual-original",
+      "solution_anchor": "sol:numerical-analysis-eigenvalue-computation-residual",
+      "prompt": "An approximate normalized eigenvector has residual norm 3e-7. What must be reported before claiming eigenvalue accuracy?"
     },
     {
       "type": "synthesis",
@@ -38,34 +46,39 @@
       "difficulty": "challenge",
       "originality_signature": "numerical-analysis-eigenvalue-computation-nonnormal-original",
       "solution_anchor": "sol:numerical-analysis-eigenvalue-computation-nonnormal",
-      "prompt": "Why is a small eigen-residual weaker for nonnormal matrices?"
+      "prompt": "Why is a small eigen-residual weaker evidence for a nonnormal matrix than for a symmetric matrix?"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:numerical-analysis-eigenvalue-computation-power-rate",
       "exercise_anchor": "exr:numerical-analysis-eigenvalue-computation-power-rate",
-      "solution": "The ratio |2/4|=0.5 controls decay of the non-dominant component."
+      "solution": "The ratio |2/4|=0.5 controls decay of the non-dominant component, assuming the starting vector has a nonzero dominant component."
     },
     {
-      "anchor": "sol:numerical-analysis-eigenvalue-computation-rayleigh",
-      "exercise_anchor": "exr:numerical-analysis-eigenvalue-computation-rayleigh",
-      "solution": "(x^T A x)/(x^T x)=(3+1)/2=2."
+      "anchor": "sol:numerical-analysis-eigenvalue-computation-rayleigh-step",
+      "exercise_anchor": "exr:numerical-analysis-eigenvalue-computation-rayleigh-step",
+      "solution": "Av=(2.5,2). Then v^T Av=3.5 and v^T v=1.25, so the Rayleigh quotient is 3.5/1.25=2.8."
     },
     {
       "anchor": "sol:numerical-analysis-eigenvalue-computation-inverse-shift",
       "exercise_anchor": "exr:numerical-analysis-eigenvalue-computation-inverse-shift",
-      "solution": "Eigenvalues transform to 1/(lambda-sigma), so the nearest lambda gives the dominant transformed magnitude."
+      "solution": "The transformed magnitudes are |1/(5-1.8)|=0.3125, |1/(2-1.8)|=5, and |1/(1-1.8)|=1.25. The eigenvalue 2 is targeted because it is nearest the shift."
     },
     {
-      "anchor": "sol:numerical-analysis-eigenvalue-computation-qr-hessenberg",
-      "exercise_anchor": "exr:numerical-analysis-eigenvalue-computation-qr-hessenberg",
-      "solution": "It preserves eigenvalues by orthogonal similarity and makes each QR step much cheaper."
+      "anchor": "sol:numerical-analysis-eigenvalue-computation-qr-step",
+      "exercise_anchor": "exr:numerical-analysis-eigenvalue-computation-qr-step",
+      "solution": "The off-diagonal decreased from 1 to 0.6 and the diagonal moved toward 3 and 1. Eigenvalues are preserved because the step is an orthogonal similarity transformation."
+    },
+    {
+      "anchor": "sol:numerical-analysis-eigenvalue-computation-residual",
+      "exercise_anchor": "exr:numerical-analysis-eigenvalue-computation-residual",
+      "solution": "Report the residual scale relative to ||A||, the vector normalization, whether the matrix is normal or symmetric, and any eigenvalue separation or sensitivity warning. Residual alone is necessary but not a full certificate."
     },
     {
       "anchor": "sol:numerical-analysis-eigenvalue-computation-nonnormal",
       "exercise_anchor": "exr:numerical-analysis-eigenvalue-computation-nonnormal",
-      "solution": "Eigenvectors and eigenvalues can be highly sensitive; residual-to-error bounds depend on conditioning of eigenvectors."
+      "solution": "Nonnormal matrices can have ill-conditioned eigenvectors and large pseudospectra. A small residual may only show a nearby pseudoeigenvalue unless eigenvector conditioning or stronger perturbation information is included."
     }
   ]
 }

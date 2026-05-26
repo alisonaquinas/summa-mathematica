@@ -1,5 +1,10 @@
 {
   "chapter": "11-error-estimation",
+  "dependencies": [
+    "def:numerical-analysis-conditioning-and-stability",
+    "def:numerical-analysis-quadrature",
+    "def:numerical-analysis-ordinary-differential-equations"
+  ],
   "definitions": [
     {
       "id": "def:numerical-analysis-error-estimation",
@@ -16,6 +21,19 @@
       "deps": [
         "def:numerical-analysis-error-estimation"
       ]
+    },
+    {
+      "id": "def:numerical-analysis-error-budget",
+      "deps": [
+        "def:numerical-analysis-error-estimation"
+      ]
+    },
+    {
+      "id": "def:numerical-analysis-residual-condition-estimator",
+      "deps": [
+        "def:numerical-analysis-error-estimation",
+        "def:numerical-analysis-a-posteriori-check"
+      ]
     }
   ],
   "theorems": [
@@ -24,7 +42,8 @@
       "deps": [
         "def:numerical-analysis-error-estimation",
         "def:numerical-analysis-a-posteriori-check",
-        "def:numerical-analysis-observed-order"
+        "def:numerical-analysis-observed-order",
+        "def:numerical-analysis-error-budget"
       ]
     }
   ],
@@ -32,6 +51,8 @@
     "def:numerical-analysis-error-estimation",
     "def:numerical-analysis-a-posteriori-check",
     "def:numerical-analysis-observed-order",
+    "def:numerical-analysis-error-budget",
+    "def:numerical-analysis-residual-condition-estimator",
     "thm:numerical-analysis-error-estimation-test"
   ]
 }

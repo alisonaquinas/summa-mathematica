@@ -1,0 +1,14 @@
+flowchart TD
+  A["Eigen target"] --> B{"Dominant eigenvalue?"}
+  B --> C["Power iteration"]
+  B --> D["Near chosen shift"]
+  D --> E["Shifted inverse iteration"]
+  A --> F["General dense matrix"]
+  F --> G["Hessenberg reduction then QR"]
+  C --> H["Rayleigh quotient"]
+  E --> H
+  G --> H
+  H --> I["Eigen-residual"]
+  I --> J{"Normal or symmetric?"}
+  J --> K["Residual gives strong eigenvalue evidence"]
+  J --> L["Add sensitivity warning"]

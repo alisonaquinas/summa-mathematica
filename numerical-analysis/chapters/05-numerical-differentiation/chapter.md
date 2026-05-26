@@ -2,7 +2,7 @@
 title: Numerical Differentiation
 status: tested
 sources:
-  - numerical-analysis-repo-derived section 5
+  - numerical-analysis-repo-derived ch.5
 kg_deps:
   def:numerical-analysis-central-difference:
     - def:numerical-analysis-numerical-differentiation

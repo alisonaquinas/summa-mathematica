@@ -1,5 +1,8 @@
 {
   "chapter": "02-conditioning-and-stability",
+  "dependencies": [
+    "def:numerical-analysis-floating-point-arithmetic"
+  ],
   "definitions": [
     {
       "id": "def:numerical-analysis-conditioning-and-stability",

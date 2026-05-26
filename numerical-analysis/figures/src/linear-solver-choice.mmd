@@ -1,0 +1,11 @@
+flowchart TD
+  A["Ax=b target"] --> B{"Matrix structure?"}
+  B --> C["Dense moderate size"]
+  B --> D["Sparse or matrix-vector only"]
+  C --> E["Pivoted LU or Cholesky if SPD"]
+  D --> F{"SPD?"}
+  F --> G["CG plus preconditioner"]
+  F --> H["GMRES or other matching Krylov method"]
+  E --> I["Residual and condition check"]
+  G --> I
+  H --> I

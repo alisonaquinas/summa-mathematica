@@ -6,15 +6,15 @@
       "difficulty": "routine",
       "originality_signature": "numerical-analysis-error-estimation-observed-order-original",
       "solution_anchor": "sol:numerical-analysis-error-estimation-observed-order",
-      "prompt": "Errors 0.04, 0.01, 0.0025 occur when h halves. Estimate order."
+      "prompt": "Errors 0.04, 0.01, 0.0025 occur when h halves. Estimate the observed order and state one assumption behind that estimate."
     },
     {
-      "type": "concept-check",
-      "anchor": "exr:numerical-analysis-error-estimation-residual-limit",
+      "type": "calculation",
+      "anchor": "exr:numerical-analysis-error-estimation-residual-condition",
       "difficulty": "routine",
-      "originality_signature": "numerical-analysis-error-estimation-residual-limit-original",
-      "solution_anchor": "sol:numerical-analysis-error-estimation-residual-limit",
-      "prompt": "Why is a residual not automatically a forward error?"
+      "originality_signature": "numerical-analysis-error-estimation-residual-condition-original",
+      "solution_anchor": "sol:numerical-analysis-error-estimation-residual-condition",
+      "prompt": "A linear solve has relative residual 2e-10 and condition estimate 3e7. Estimate the forward-error warning scale."
     },
     {
       "type": "synthesis",
@@ -22,50 +22,63 @@
       "difficulty": "medium",
       "originality_signature": "numerical-analysis-error-estimation-quadrature-budget-original",
       "solution_anchor": "sol:numerical-analysis-error-estimation-quadrature-budget",
-      "prompt": "List truncation, roundoff, and data-noise entries for a quadrature budget."
+      "prompt": "For trapezoid estimates 0.34375, 0.3359375, 0.333984375 with data noise about 1e-4, write the truncation and data-noise rows of the error budget."
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:numerical-analysis-error-estimation-ode-budget",
+      "type": "calculation",
+      "anchor": "exr:numerical-analysis-error-estimation-ode-rejection",
       "difficulty": "medium",
-      "originality_signature": "numerical-analysis-error-estimation-ode-budget-original",
-      "solution_anchor": "sol:numerical-analysis-error-estimation-ode-budget",
-      "prompt": "What does repeated adaptive step rejection suggest?"
+      "originality_signature": "numerical-analysis-error-estimation-ode-rejection-original",
+      "solution_anchor": "sol:numerical-analysis-error-estimation-ode-rejection",
+      "prompt": "An embedded ODE pair estimates local error 1.6e-5 against tolerance 1e-6. Should the step be accepted, and what step-size scale factor is suggested before safety factors?"
     },
     {
       "type": "synthesis",
       "anchor": "exr:numerical-analysis-error-estimation-plateau",
-      "difficulty": "challenge",
+      "difficulty": "medium",
       "originality_signature": "numerical-analysis-error-estimation-plateau-original",
       "solution_anchor": "sol:numerical-analysis-error-estimation-plateau",
-      "prompt": "Why can observed order fail after h becomes very small?"
+      "prompt": "A refinement table improves at first and then stops improving as h gets small. Name three possible causes and the next diagnostic."
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:numerical-analysis-error-estimation-method-specific",
+      "difficulty": "challenge",
+      "originality_signature": "numerical-analysis-error-estimation-method-specific-original",
+      "solution_anchor": "sol:numerical-analysis-error-estimation-method-specific",
+      "prompt": "Compare the evidence needed for a root bracket, a least-squares fit, and an eigenpair residual. Why is one generic error sentence inadequate?"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:numerical-analysis-error-estimation-observed-order",
       "exercise_anchor": "exr:numerical-analysis-error-estimation-observed-order",
-      "solution": "Each halving divides error by 4, so order is 2."
+      "solution": "Each halving divides the error by 4, so 2^p=4 and p=2. The estimate assumes the measurements are comparable and lie in the asymptotic range where the leading error term dominates."
     },
     {
-      "anchor": "sol:numerical-analysis-error-estimation-residual-limit",
-      "exercise_anchor": "exr:numerical-analysis-error-estimation-residual-limit",
-      "solution": "It is backward evidence and must be amplified by conditioning to warn about solution error."
+      "anchor": "sol:numerical-analysis-error-estimation-residual-condition",
+      "exercise_anchor": "exr:numerical-analysis-error-estimation-residual-condition",
+      "solution": "The rough scale is 3e7 * 2e-10 = 6e-3. The residual is strong backward evidence, but conditioning may limit forward accuracy to about the 0.1 percent scale."
     },
     {
       "anchor": "sol:numerical-analysis-error-estimation-quadrature-budget",
       "exercise_anchor": "exr:numerical-analysis-error-estimation-quadrature-budget",
-      "solution": "Truncation from rule/refinement, roundoff from weighted summation, and data noise from function values or sensors."
+      "solution": "The refinement differences are 0.0078125 and 0.001953125, a ratio of 4, supporting second-order trapezoid truncation. The data-noise row says final reported uncertainty cannot be below about 1e-4 without an independent noise model."
     },
     {
-      "anchor": "sol:numerical-analysis-error-estimation-ode-budget",
-      "exercise_anchor": "exr:numerical-analysis-error-estimation-ode-budget",
-      "solution": "Possible stiffness, nonsmooth forcing, bad scaling, or tolerance inconsistent with the model."
+      "anchor": "sol:numerical-analysis-error-estimation-ode-rejection",
+      "exercise_anchor": "exr:numerical-analysis-error-estimation-ode-rejection",
+      "solution": "Reject the step because 1.6e-5 exceeds 1e-6. For a fifth-order controller, the scale is approximately (1e-6/1.6e-5)^(1/5), about 0.57, before applying a safety factor."
     },
     {
       "anchor": "sol:numerical-analysis-error-estimation-plateau",
       "exercise_anchor": "exr:numerical-analysis-error-estimation-plateau",
-      "solution": "Roundoff, noise, or non-smoothness can dominate, creating a plateau or erratic errors."
+      "solution": "Possible causes include roundoff, noisy data, and nonsmoothness or a violated asymptotic assumption. Run a step scan, compare precision or summation choices, and inspect whether the same norm and target are used at every refinement."
+    },
+    {
+      "anchor": "sol:numerical-analysis-error-estimation-method-specific",
+      "exercise_anchor": "exr:numerical-analysis-error-estimation-method-specific",
+      "solution": "A root bracket gives an interval certificate, least squares needs residual norm plus orthogonality and rank diagnostics, and an eigenpair residual needs normalization plus matrix sensitivity information. A generic sentence loses the theorem that turns each diagnostic into an error statement."
     }
   ]
 }

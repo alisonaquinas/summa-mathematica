@@ -6,15 +6,15 @@
       "difficulty": "routine",
       "originality_signature": "numerical-analysis-linear-systems-elimination-original",
       "solution_anchor": "sol:numerical-analysis-linear-systems-elimination",
-      "prompt": "Eliminate the system 2x+y=5, 4x+5y=17."
+      "prompt": "Eliminate the system 2x+y=5, 4x+5y=17 and verify the result in the original equations."
     },
     {
       "type": "calculation",
-      "anchor": "exr:numerical-analysis-linear-systems-pivoting",
+      "anchor": "exr:numerical-analysis-linear-systems-pivoting-arithmetic",
       "difficulty": "medium",
-      "originality_signature": "numerical-analysis-linear-systems-pivoting-original",
-      "solution_anchor": "sol:numerical-analysis-linear-systems-pivoting",
-      "prompt": "Why should rows be swapped for 0.0001x+y=1, x+y=2?"
+      "originality_signature": "numerical-analysis-linear-systems-pivoting-arithmetic-original",
+      "solution_anchor": "sol:numerical-analysis-linear-systems-pivoting-arithmetic",
+      "prompt": "For 0.0001x+y=1, x+y=2, perform the first partial-pivoting step and write the new lower row."
     },
     {
       "type": "concept-check",
@@ -22,50 +22,63 @@
       "difficulty": "routine",
       "originality_signature": "numerical-analysis-linear-systems-lu-solve-original",
       "solution_anchor": "sol:numerical-analysis-linear-systems-lu-solve",
-      "prompt": "After PA=LU, what two triangular systems are solved?"
+      "prompt": "After PA=LU, what two triangular systems are solved and why is P applied to b?"
     },
     {
-      "type": "synthesis",
-      "anchor": "exr:numerical-analysis-linear-systems-iterative-residual",
+      "type": "calculation",
+      "anchor": "exr:numerical-analysis-linear-systems-jacobi-history",
       "difficulty": "medium",
-      "originality_signature": "numerical-analysis-linear-systems-iterative-residual-original",
-      "solution_anchor": "sol:numerical-analysis-linear-systems-iterative-residual",
-      "prompt": "What does a decreasing residual history show and not show?"
+      "originality_signature": "numerical-analysis-linear-systems-jacobi-history-original",
+      "solution_anchor": "sol:numerical-analysis-linear-systems-jacobi-history",
+      "prompt": "Run two Jacobi iterations for 4x+y=1, x+3y=2 from (0,0), and compute the residual after the second iterate."
     },
     {
       "type": "synthesis",
-      "anchor": "exr:numerical-analysis-linear-systems-preconditioner",
+      "anchor": "exr:numerical-analysis-linear-systems-cg-choice",
+      "difficulty": "medium",
+      "originality_signature": "numerical-analysis-linear-systems-cg-choice-original",
+      "solution_anchor": "sol:numerical-analysis-linear-systems-cg-choice",
+      "prompt": "A sparse symmetric positive definite matrix has cheap matrix-vector products. Explain why CG with a preconditioner is a reasonable first choice and what diagnostics must be reported."
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:numerical-analysis-linear-systems-residual-condition",
       "difficulty": "challenge",
-      "originality_signature": "numerical-analysis-linear-systems-preconditioner-original",
-      "solution_anchor": "sol:numerical-analysis-linear-systems-preconditioner",
-      "prompt": "What is the point of a preconditioner?"
+      "originality_signature": "numerical-analysis-linear-systems-residual-condition-original",
+      "solution_anchor": "sol:numerical-analysis-linear-systems-residual-condition",
+      "prompt": "A relative residual is 1e-9 and the estimated condition number is 4e6. Give the forward-error warning scale and state what the residual proves."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:numerical-analysis-linear-systems-elimination",
       "exercise_anchor": "exr:numerical-analysis-linear-systems-elimination",
-      "solution": "Use row2 <- row2 - 2 row1 to get 3y=7, so y=7/3 and x=4/3."
+      "solution": "Use row2 <- row2 - 2 row1 to get 3y=7. Thus y=7/3 and x=(5-7/3)/2=4/3. Substitution gives 2(4/3)+7/3=5 and 4(4/3)+5(7/3)=17."
     },
     {
-      "anchor": "sol:numerical-analysis-linear-systems-pivoting",
-      "exercise_anchor": "exr:numerical-analysis-linear-systems-pivoting",
-      "solution": "The first pivot 0.0001 creates a huge multiplier. Swapping uses pivot 1 and avoids avoidable amplification."
+      "anchor": "sol:numerical-analysis-linear-systems-pivoting-arithmetic",
+      "exercise_anchor": "exr:numerical-analysis-linear-systems-pivoting-arithmetic",
+      "solution": "Swap rows so x+y=2 is first. The multiplier is m=0.0001, so the lower row becomes (y-0.0001y)=1-0.0002, or 0.9999y=0.9998. The small multiplier avoids the large-amplification route."
     },
     {
       "anchor": "sol:numerical-analysis-linear-systems-lu-solve",
       "exercise_anchor": "exr:numerical-analysis-linear-systems-lu-solve",
-      "solution": "Solve L y = P b, then U x = y."
+      "solution": "First solve Ly=Pb because row exchanges changed the order of the right-hand side. Then solve Ux=y by back substitution. The factorization is reused for new right-hand sides."
     },
     {
-      "anchor": "sol:numerical-analysis-linear-systems-iterative-residual",
-      "exercise_anchor": "exr:numerical-analysis-linear-systems-iterative-residual",
-      "solution": "It shows equation defect is shrinking; forward accuracy still needs conditioning information."
+      "anchor": "sol:numerical-analysis-linear-systems-jacobi-history",
+      "exercise_anchor": "exr:numerical-analysis-linear-systems-jacobi-history",
+      "solution": "The first iterate is (0.25,0.6667). The second is ((1-0.6667)/4,(2-0.25)/3)=(0.0833,0.5833). The residual is approximately (4(0.0833)+0.5833-1,0.0833+3(0.5833)-2)=(-0.0835,-0.1668)."
     },
     {
-      "anchor": "sol:numerical-analysis-linear-systems-preconditioner",
-      "exercise_anchor": "exr:numerical-analysis-linear-systems-preconditioner",
-      "solution": "It changes the linear system to one with the same solution but better spectral or conditioning properties for iteration."
+      "anchor": "sol:numerical-analysis-linear-systems-cg-choice",
+      "exercise_anchor": "exr:numerical-analysis-linear-systems-cg-choice",
+      "solution": "CG matches the symmetric positive definite hypothesis and uses cheap sparse matrix-vector products. A preconditioner improves the spectrum seen by the method. Report residual history, stopping tolerance, preconditioner choice, and a conditioning or refinement warning."
+    },
+    {
+      "anchor": "sol:numerical-analysis-linear-systems-residual-condition",
+      "exercise_anchor": "exr:numerical-analysis-linear-systems-residual-condition",
+      "solution": "The rough warning is 4e6 * 1e-9 = 4e-3. The residual proves the computed vector nearly satisfies the equations on the chosen scale; it does not by itself prove nine correct digits of the solution."
     }
   ]
 }

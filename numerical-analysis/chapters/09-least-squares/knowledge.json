@@ -1,5 +1,9 @@
 {
   "chapter": "09-least-squares",
+  "dependencies": [
+    "def:numerical-analysis-linear-systems",
+    "def:numerical-analysis-conditioning-and-stability"
+  ],
   "definitions": [
     {
       "id": "def:numerical-analysis-least-squares",

@@ -1,5 +1,9 @@
 {
   "chapter": "08-eigenvalue-computation",
+  "dependencies": [
+    "def:numerical-analysis-linear-systems",
+    "def:numerical-analysis-conditioning-and-stability"
+  ],
   "definitions": [
     {
       "id": "def:numerical-analysis-eigenvalue-computation",
@@ -16,6 +20,19 @@
       "deps": [
         "def:numerical-analysis-eigenvalue-computation"
       ]
+    },
+    {
+      "id": "def:numerical-analysis-rayleigh-quotient",
+      "deps": [
+        "def:numerical-analysis-eigenvalue-computation"
+      ]
+    },
+    {
+      "id": "def:numerical-analysis-qr-iteration",
+      "deps": [
+        "def:numerical-analysis-eigenvalue-computation",
+        "def:numerical-analysis-eigen-residual"
+      ]
     }
   ],
   "theorems": [
@@ -24,7 +41,8 @@
       "deps": [
         "def:numerical-analysis-eigenvalue-computation",
         "def:numerical-analysis-shifted-inverse-iteration",
-        "def:numerical-analysis-eigen-residual"
+        "def:numerical-analysis-eigen-residual",
+        "def:numerical-analysis-qr-iteration"
       ]
     }
   ],
@@ -32,6 +50,8 @@
     "def:numerical-analysis-eigenvalue-computation",
     "def:numerical-analysis-shifted-inverse-iteration",
     "def:numerical-analysis-eigen-residual",
+    "def:numerical-analysis-rayleigh-quotient",
+    "def:numerical-analysis-qr-iteration",
     "thm:numerical-analysis-eigenvalue-computation-test"
   ]
 }

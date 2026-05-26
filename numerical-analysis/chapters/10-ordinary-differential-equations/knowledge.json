@@ -1,5 +1,9 @@
 {
   "chapter": "10-ordinary-differential-equations",
+  "dependencies": [
+    "def:numerical-analysis-quadrature",
+    "def:numerical-analysis-conditioning-and-stability"
+  ],
   "definitions": [
     {
       "id": "def:numerical-analysis-ordinary-differential-equations",

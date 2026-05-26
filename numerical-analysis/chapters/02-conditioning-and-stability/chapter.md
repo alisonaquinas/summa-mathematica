@@ -2,7 +2,7 @@
 title: Conditioning And Stability
 status: tested
 sources:
-  - numerical-analysis-repo-derived section 2
+  - numerical-analysis-repo-derived ch.2
 kg_deps:
   def:numerical-analysis-algorithmic-stability:
     - def:numerical-analysis-conditioning-and-stability

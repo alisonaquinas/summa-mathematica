@@ -1,5 +1,10 @@
 {
   "chapter": "12-numerical-analysis-synthesis",
+  "dependencies": [
+    "def:numerical-analysis-linear-systems",
+    "def:numerical-analysis-error-estimation",
+    "def:numerical-analysis-ordinary-differential-equations"
+  ],
   "definitions": [
     {
       "id": "def:numerical-analysis-numerical-analysis-synthesis",
@@ -16,6 +21,19 @@
       "deps": [
         "def:numerical-analysis-numerical-analysis-synthesis"
       ]
+    },
+    {
+      "id": "def:numerical-analysis-pde-capstone-workflow",
+      "deps": [
+        "def:numerical-analysis-numerical-analysis-synthesis"
+      ]
+    },
+    {
+      "id": "def:numerical-analysis-refinement-protocol",
+      "deps": [
+        "def:numerical-analysis-verification-first-practice",
+        "def:numerical-analysis-pde-capstone-workflow"
+      ]
     }
   ],
   "theorems": [
@@ -24,7 +42,8 @@
       "deps": [
         "def:numerical-analysis-numerical-analysis-synthesis",
         "def:numerical-analysis-verification-first-practice",
-        "def:numerical-analysis-implementation-boundary"
+        "def:numerical-analysis-implementation-boundary",
+        "def:numerical-analysis-refinement-protocol"
       ]
     }
   ],
@@ -32,6 +51,8 @@
     "def:numerical-analysis-numerical-analysis-synthesis",
     "def:numerical-analysis-verification-first-practice",
     "def:numerical-analysis-implementation-boundary",
+    "def:numerical-analysis-pde-capstone-workflow",
+    "def:numerical-analysis-refinement-protocol",
     "thm:numerical-analysis-numerical-analysis-synthesis-test"
   ]
 }

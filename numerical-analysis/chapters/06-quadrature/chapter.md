@@ -2,7 +2,7 @@
 title: Quadrature
 status: tested
 sources:
-  - numerical-analysis-repo-derived section 6
+  - numerical-analysis-repo-derived ch.6
 kg_deps:
   def:numerical-analysis-composite-rule:
     - def:numerical-analysis-quadrature

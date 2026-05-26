@@ -1,5 +1,9 @@
 {
   "chapter": "05-numerical-differentiation",
+  "dependencies": [
+    "def:numerical-analysis-interpolation",
+    "def:numerical-analysis-conditioning-and-stability"
+  ],
   "definitions": [
     {
       "id": "def:numerical-analysis-numerical-differentiation",

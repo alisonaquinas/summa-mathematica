@@ -2,7 +2,7 @@
 title: Interpolation
 status: tested
 sources:
-  - numerical-analysis-repo-derived section 4
+  - numerical-analysis-repo-derived ch.4
 kg_deps:
   def:numerical-analysis-divided-differences:
     - def:numerical-analysis-interpolation

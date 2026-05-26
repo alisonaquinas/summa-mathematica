@@ -32,6 +32,8 @@ which algebraic changes preserve the same input-output rule?
 - Use function notation to evaluate, compare, and translate statements.
 - Read domain, range, intercepts, intervals of increase or decrease, and
   endpoint inclusion from equations, tables, contexts, and graphs.
+- Compute average rate of change from two inputs and interpret the units.
+- Identify local and absolute extrema from a table or graph description.
 - Predict the effect of shifts, reflections, and stretches on a graph.
 - Compose functions where the output of the first lies in the domain of the
   second.
@@ -123,6 +125,52 @@ Graph behavior is read over intervals of inputs. For example, a graph can be
 negative on \((-2,1)\), increasing on \([0,4]\), and constant on \([4,7]\).
 These statements concern whole intervals, not single points.
 
+> [!def] Average Rate Of Change {#def:average-rate-of-change}
+> For a function \(f\), the average rate of change from \(x=a\) to \(x=b\),
+> where \(a\ne b\), is
+> \[
+> \frac{f(b)-f(a)}{b-a}.
+> \]
+> It is the slope of the secant line through \((a,f(a))\) and \((b,f(b))\).
+
+Average rate of change belongs to graph reading because it measures how output
+changes over an interval, not just at one input. If \(x\) is time in seconds
+and \(f(x)\) is distance in meters, then the units are meters per second. A
+positive value means the output increased on average; a negative value means it
+decreased on average. It does not say the function changed by that exact amount
+at every moment inside the interval.
+
+> [!def] Local And Absolute Extrema {#def:local-absolute-extrema}
+> A local maximum is an output larger than nearby outputs. A local minimum is
+> an output smaller than nearby outputs. An absolute maximum is the largest
+> output on the stated domain. An absolute minimum is the smallest output on
+> the stated domain.
+
+A graph-reading answer must name the input and output. Saying "the maximum is
+5" is incomplete if the question asks where it occurs. A better statement is
+"the absolute maximum value is \(5\), attained at \(x=2\)." Endpoint
+conventions matter: an open point can show a value the graph approaches, but
+it is not an attained maximum or minimum.
+
+### Deterministic Graph Reading
+
+Use the following coordinate description as a stand-in for a drawn graph. The
+graph of \(F\) consists of straight segments connecting
+\[
+(-4,1),\ (-1,5),\ (2,-2),\ (5,4),
+\]
+with all four points filled.
+
+| Feature | Reading |
+|---------|---------|
+| Domain | \([-4,5]\) |
+| Range | \([-2,5]\) |
+| Increasing intervals | \([-4,-1]\) and \([2,5]\) |
+| Decreasing interval | \([-1,2]\) |
+| Absolute maximum | \(5\) at \(x=-1\) |
+| Absolute minimum | \(-2\) at \(x=2\) |
+| Average rate from \(-4\) to \(2\) | \(\frac{-2-1}{2-(-4)}=-\frac12\) |
+
 > [!def] Transformations, Composition, And Inverses {#def:algebra-foundations-transformations-composition}
 > If \(g(x)=a f(x-h)+k\), then \(h\) shifts the graph horizontally, \(k\)
 > shifts it vertically, \(a\) stretches, compresses, or reflects the outputs,
@@ -188,6 +236,47 @@ The two rules usually differ.
 > **Check.** Each use of \(f\) replaces every occurrence of \(x\) by the same
 > input expression.
 
+> [!example] Average rate of change from a table {#ex:average-rate-table}
+> **Problem.** The table gives the height \(H(t)\), in meters, of a model
+> rocket \(t\) seconds after launch.
+>
+> | \(t\) | 0 | 1 | 3 | 4 |
+> |------:|--:|--:|--:|--:|
+> | \(H(t)\) | 2 | 18 | 42 | 38 |
+>
+> Find the average rate of change from \(t=1\) to \(t=4\), and interpret it.
+> **Setup.** Use the two function values \(H(1)=18\) and \(H(4)=38\).
+> **Steps.**
+> 1. Subtract the outputs: \(H(4)-H(1)=38-18=20\).
+> 2. Subtract the inputs: \(4-1=3\).
+> 3. Form the quotient:
+>    \[
+>    \frac{H(4)-H(1)}{4-1}=\frac{20}{3}.
+>    \]
+> **Answer.** The average rate of change is \(20/3\) meters per second.
+> **Check.** The word "average" matters: the table also shows the rocket
+> slowing between \(t=3\) and \(t=4\), so \(20/3\) is not a constant speed
+> claim.
+
+> [!example] Extrema from a graph description {#ex:extrema-graph-description}
+> **Problem.** A continuous graph on \([-3,6]\) begins at a filled point
+> \((-3,2)\), rises to \((-1,7)\), falls to \((3,-4)\), and rises again to a
+> filled point \((6,1)\). Identify increasing/decreasing intervals and the
+> absolute extrema.
+> **Setup.** Treat the listed points as the turning and endpoint information.
+> **Steps.**
+> 1. From \(-3\) to \(-1\), outputs rise, so the graph is increasing on
+>    \([-3,-1]\).
+> 2. From \(-1\) to \(3\), outputs fall, so the graph is decreasing on
+>    \([-1,3]\).
+> 3. From \(3\) to \(6\), outputs rise, so the graph is increasing on
+>    \([3,6]\).
+> 4. Compare attained output values: \(2,7,-4,1\).
+> **Answer.** The absolute maximum value is \(7\) at \(x=-1\), and the
+> absolute minimum value is \(-4\) at \(x=3\).
+> **Check.** The endpoints are filled, so their outputs are included in the
+> comparison, even though neither endpoint gives the absolute extremum.
+
 > [!example] Composition and inverse status {#ex:composition-inverse-status}
 > **Problem.** Let \(p(x)=2x-1\) on \([0,4]\) and \(q(x)=\sqrt{x}\) on
 > \([0,\infty)\). Find the domain of \(q\circ p\), compute \((q\circ p)(3)\),
@@ -221,6 +310,9 @@ The two rules usually differ.
 - Treating a repeated output as a violation of function status.
 - Reading an open endpoint as included.
 - Writing \(f(a+h)=f(a)+f(h)\) without a rule that justifies it.
+- Treating average rate of change as a value of the function rather than a
+  quotient of output change by input change.
+- Naming an extremum value without saying where it is attained.
 - Shifting \(f(x-3)\) left instead of right.
 - Giving the domain of \(g\circ f\) without checking whether \(f(x)\) lies in
   the domain of \(g\).
@@ -232,6 +324,9 @@ The two rules usually differ.
 - Decide function status from tables and graph descriptions.
 - State domain and range in set or interval notation, including endpoint
   conventions.
+- Compute average rates of change from tables, formulas, and graph
+  descriptions.
+- Identify local and absolute extrema from deterministic graph descriptions.
 - Describe transformations before simplifying formulas.
 - Compute both \(g\circ f\) and \(f\circ g\) when both are defined.
 - Test inverse status by checking whether distinct inputs can share one output.

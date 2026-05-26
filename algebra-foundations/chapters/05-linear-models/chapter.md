@@ -35,6 +35,8 @@ merely fit numbers into a line formula?
 - Move among slope-intercept, point-slope, and standard forms of a line.
 - Build an exact linear model from two points or a nearly linear model from
   summarized data.
+- Use a given line of fit or regression line to predict from scattered data.
+- Interpret residuals as vertical prediction errors and use them to judge fit.
 - Use parallel and perpendicular slope conditions.
 - Distinguish interpolation from extrapolation and state prediction limits.
 - Check a proposed model against known points and contextual units.
@@ -131,6 +133,31 @@ passes through both. When a data set is only approximately linear, an Algebra
 Foundations model may use a stated representative rate, but the answer should
 say that the line summarizes a trend rather than proves every data point.
 
+> [!def] Line Of Fit And Residual {#def:line-of-fit-residual}
+> A line of fit, including a given regression line, summarizes the linear trend
+> of scattered data. A residual is
+> \[
+> \text{actual output}-\text{predicted output}.
+> \]
+> Small residuals with no clear pattern support a linear summary. Large or
+> patterned residuals warn that the line is a weak model.
+
+At this level, a learner does not need to compute a least-squares regression
+line by hand. The important algebra-foundations skills are to use a given line,
+interpret its slope and intercept, calculate predictions, and compare actual
+values with predicted values. A fitted line need not pass through every point.
+That is the difference between an exact constraint and a statistical summary.
+
+For example, suppose a scatter plot records hours studied \(h\) and quiz score
+\(S\), and a calculator reports the line
+\[
+S=7.4h+51.
+\]
+The slope says the fitted score rises by about \(7.4\) points per additional
+study hour. If \(h=3\), the fitted prediction is \(73.2\). If the actual score
+was \(69\), the residual is \(69-73.2=-4.2\), so the line overpredicted that
+student by \(4.2\) points.
+
 ### Working Method
 
 1. Define the input and output variables with units.
@@ -141,6 +168,8 @@ say that the line summarizes a trend rather than proves every data point.
 5. Interpret slope and intercept in words.
 6. Check the model against known points and state the reasonable prediction
    domain.
+7. For scattered data, compute at least one residual and decide whether the
+   line is an exact model, a useful fit, or a poor fit.
 
 > [!example] Building a line from two exact points {#ex:linear-model-two-points}
 > **Problem.** A water tank contains \(18\) gallons after \(2\) minutes and
@@ -213,12 +242,58 @@ say that the line summarizes a trend rather than proves every data point.
 > **Check.** This is a trend through the endpoint readings, not proof that the
 > drink cools by exactly \(2.2^\circ\)C every minute.
 
+> [!example] Using a given regression line {#ex:linear-model-regression-line}
+> **Problem.** A scatter plot compares advertising spend \(x\), in thousands
+> of dollars, with weekly sales \(S\), in thousands of dollars. A regression
+> line is
+> \[
+> S=2.8x+41.
+> \]
+> Interpret the slope, predict sales for \(x=6\), and classify a prediction
+> at \(x=30\) if the observed data used \(1\le x\le 10\).
+> **Setup.** The line is a fitted trend, not an exact rule through every data
+> point.
+> **Steps.**
+> 1. The slope \(2.8\) means the fitted sales increase by \(2.8\) thousand
+>    dollars for each additional thousand dollars of advertising.
+> 2. Predict at \(x=6\):
+>    \[
+>    S=2.8(6)+41=57.8.
+>    \]
+> 3. Since \(6\) lies between \(1\) and \(10\), that prediction is
+>    interpolation.
+> 4. Since \(30\) lies outside the observed range, a prediction at \(x=30\) is
+>    extrapolation.
+> **Answer.** The model predicts \(57.8\) thousand dollars of weekly sales at
+> \(6\) thousand dollars of advertising. A prediction at \(30\) thousand
+> dollars is extrapolation and needs new evidence.
+> **Check.** The slope and output units are both in thousands of dollars, so
+> the interpretation must keep the two roles separate.
+
+> [!example] Residuals and fit quality {#ex:linear-model-residual-check}
+> **Problem.** A fitted line for delivery time is \(T=4.5d+12\), where \(d\)
+> is distance in miles and \(T\) is minutes. For three deliveries the data are
+> \((2,22)\), \((6,41)\), and \((9,70)\). Compute residuals and comment on
+> fit quality.
+> **Setup.** Residual equals actual minus predicted.
+> **Steps.**
+> 1. At \(d=2\), the line predicts \(4.5(2)+12=21\); residual \(22-21=1\).
+> 2. At \(d=6\), the line predicts \(4.5(6)+12=39\); residual \(41-39=2\).
+> 3. At \(d=9\), the line predicts \(4.5(9)+12=52.5\); residual
+>    \(70-52.5=17.5\).
+> 4. The last residual is much larger than the first two.
+> **Answer.** The residuals are \(1\), \(2\), and \(17.5\) minutes. The fitted
+> line describes the first two deliveries reasonably but underpredicts the
+> 9-mile delivery badly, so the fit is questionable for that point or range.
+> **Check.** A fitted line can be useful without hitting every point, but a
+> large residual is evidence that the model has limits.
+
 > [!thm] Linear Models Test {#thm:algebra-foundations-linear-models-test}
 > A solution about a linear model is complete when it defines the variables and
 > units, computes or states the constant rate, chooses an equation form suited
-> to the data, interprets slope and intercept, checks known points, and states
-> whether the prediction is interpolation, extrapolation, or outside the model's
-> reasonable use.
+> to the data, interprets slope and intercept, checks known points or
+> residuals, and states whether the prediction is interpolation,
+> extrapolation, or outside the model's reasonable use.
 > [!proof]
 > The variables and units determine what the equation claims. The constant rate
 > is the property that makes the model linear. The equation form is only a
@@ -233,6 +308,9 @@ say that the line summarizes a trend rather than proves every data point.
 - Treating every \(y\)-intercept as physically meaningful.
 - Using \(y=mx+b\) before defining what \(x\) and \(y\) measure.
 - Calling a prediction exact when the data are only approximately linear.
+- Expecting a regression line to pass through every scatter-plot point.
+- Treating residuals as horizontal errors instead of actual minus predicted
+  output.
 - Extrapolating far outside the observed domain without a warning.
 - Confusing parallel slopes with perpendicular slopes.
 - Treating a vertical line as a function of \(x\).
@@ -243,6 +321,8 @@ say that the line summarizes a trend rather than proves every data point.
 - Interpret slope and intercept in complete contextual sentences.
 - Convert between slope-intercept, point-slope, and standard forms.
 - Decide whether a prediction is interpolation or extrapolation.
+- Use a given regression line to make a prediction and compute a residual.
+- Decide whether residuals make a linear fit reasonable or suspicious.
 - Compare parallel and perpendicular slopes.
 - Diagnose a model whose units or domain do not match its context.
 

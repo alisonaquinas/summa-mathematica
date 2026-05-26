@@ -1,5 +1,10 @@
 {
   "chapter": "02-linear-equations",
+  "prerequisites": [
+    "def:algebraic-expression-foundation",
+    "def:legal-expression-rewrite",
+    "fraction and decimal arithmetic"
+  ],
   "definitions": [
     {
       "id": "def:algebra-foundations-linear-equations",

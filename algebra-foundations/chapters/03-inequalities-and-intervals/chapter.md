@@ -3,9 +3,6 @@ title: Inequalities And Intervals
 status: tested
 sources:
   - algebra-foundations-repo-derived ch.3
-  - docs/openstax-basic-algebra-source-notes.md Chapter 2.7 section map
-  - docs/openstax-basic-algebra-cross-index.md row inequality
-  - docs/openstax-basic-algebra-glossary.md inequality
 kg_deps:
   def:linear-inequality-one-variable:
     - def:linear-equation-one-variable

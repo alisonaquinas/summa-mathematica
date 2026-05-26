@@ -1,5 +1,10 @@
 {
   "chapter": "04-functions-and-graphs",
+  "prerequisites": [
+    "def:interval-notation",
+    "def:linear-equation-one-variable",
+    "signed-coordinate arithmetic"
+  ],
   "definitions": [
     {
       "id": "def:algebra-foundations-functions-and-graphs",
@@ -16,6 +21,19 @@
     {
       "id": "def:algebra-foundations-domain-range",
       "deps": []
+    },
+    {
+      "id": "def:average-rate-of-change",
+      "deps": [
+        "def:algebra-foundations-function",
+        "def:slope-rate-of-change"
+      ]
+    },
+    {
+      "id": "def:local-absolute-extrema",
+      "deps": [
+        "def:algebra-foundations-domain-range"
+      ]
     },
     {
       "id": "def:algebra-foundations-transformations-composition",
@@ -35,6 +53,8 @@
     "def:algebra-foundations-functions-and-graphs",
     "def:algebra-foundations-function",
     "def:algebra-foundations-domain-range",
+    "def:average-rate-of-change",
+    "def:local-absolute-extrema",
     "def:algebra-foundations-transformations-composition",
     "thm:algebra-foundations-functions-and-graphs-test"
   ]

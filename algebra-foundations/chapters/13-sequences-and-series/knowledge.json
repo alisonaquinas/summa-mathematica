@@ -1,5 +1,10 @@
 {
   "chapter": "13-sequences-and-series",
+  "prerequisites": [
+    "def:algebra-foundations-function",
+    "def:linear-model-forms",
+    "def:algebra-foundations-exponential-models"
+  ],
   "definitions": [
     {
       "id": "def:algebra-foundations-sequences-and-series",

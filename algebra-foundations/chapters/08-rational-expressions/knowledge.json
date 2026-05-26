@@ -1,5 +1,10 @@
 {
   "chapter": "08-rational-expressions",
+  "prerequisites": [
+    "def:algebra-foundations-polynomials",
+    "def:polynomial-standard-form",
+    "def:legal-expression-rewrite"
+  ],
   "definitions": [
     {
       "id": "def:algebra-foundations-rational-expressions",

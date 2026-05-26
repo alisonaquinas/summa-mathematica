@@ -1,5 +1,10 @@
 {
   "chapter": "07-polynomials",
+  "prerequisites": [
+    "def:algebraic-expression-foundation",
+    "def:legal-expression-rewrite",
+    "def:algebra-foundations-function"
+  ],
   "definitions": [
     {
       "id": "def:algebra-foundations-polynomials",

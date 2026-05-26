@@ -1,5 +1,10 @@
 {
   "chapter": "11-logarithmic-models",
+  "prerequisites": [
+    "def:algebra-foundations-exponential-models",
+    "def:exponential-function",
+    "def:algebra-foundations-function"
+  ],
   "definitions": [
     {
       "id": "def:algebra-foundations-logarithmic-models",

@@ -1,5 +1,10 @@
 {
   "chapter": "14-algebraic-synthesis",
+  "prerequisites": [
+    "chapters 01-13 definitions",
+    "solution-set invariants",
+    "domain and restriction checks"
+  ],
   "definitions": [
     {
       "id": "def:algebra-foundations-algebraic-synthesis",

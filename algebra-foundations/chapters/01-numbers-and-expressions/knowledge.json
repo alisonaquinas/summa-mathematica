@@ -1,5 +1,10 @@
 {
   "chapter": "01-numbers-and-expressions",
+  "prerequisites": [
+    "whole-number arithmetic",
+    "fraction and decimal arithmetic",
+    "signed-number arithmetic"
+  ],
   "definitions": [
     {
       "id": "def:algebra-foundations-numbers-and-expressions",

@@ -3,9 +3,6 @@ title: Numbers And Expressions
 status: tested
 sources:
   - algebra-foundations-repo-derived ch.1
-  - docs/openstax-basic-algebra-source-notes.md Chapter 1 section map
-  - docs/openstax-basic-algebra-cross-index.md Topic map
-  - docs/openstax-basic-algebra-glossary.md
 kg_deps: []
 exports:
   - def:algebra-foundations-numbers-and-expressions

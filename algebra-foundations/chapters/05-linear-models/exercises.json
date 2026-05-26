@@ -33,6 +33,22 @@
       "solution_anchor": "sol:linear-model-interpolation-extrapolation"
     },
     {
+      "type": "line-of-fit",
+      "anchor": "exr:linear-model-given-regression",
+      "difficulty": "medium",
+      "prompt": "A regression line for used-car price is P=-1.8a+24, where a is age in years and P is price in thousands of dollars. Interpret the slope, predict the price of a 7-year-old car, and classify a prediction for a 20-year-old car if the data used ages 1 through 9.",
+      "originality_signature": "linear-model-given-regression-used-car-age-price",
+      "solution_anchor": "sol:linear-model-given-regression"
+    },
+    {
+      "type": "residual-check",
+      "anchor": "exr:linear-model-residuals",
+      "difficulty": "medium",
+      "prompt": "A line of fit for shipping cost is C=3.2w+6, where w is package weight in pounds and C is dollars. For packages (2,12), (5,22), and (8,42), compute residuals actual minus predicted and say which point is least well fit.",
+      "originality_signature": "linear-model-residuals-shipping-cost-weight",
+      "solution_anchor": "sol:linear-model-residuals"
+    },
+    {
       "type": "slope-relationship",
       "anchor": "exr:linear-model-parallel-perpendicular",
       "difficulty": "medium",
@@ -69,6 +85,16 @@
       "anchor": "sol:linear-model-interpolation-extrapolation",
       "exercise_anchor": "exr:linear-model-interpolation-extrapolation",
       "solution": "The slope is (26-14)/(17-5)=12/12=1 cm per day. Using day 5, H(d)=d+9. Day 11 gives H(11)=20 cm, an interpolation because 11 lies between 5 and 17. Day 30 gives H(30)=39 cm, but this is extrapolation outside the stated reasonable interval, so the constant-growth assumption needs new evidence."
+    },
+    {
+      "anchor": "sol:linear-model-given-regression",
+      "exercise_anchor": "exr:linear-model-given-regression",
+      "solution": "The slope -1.8 means the fitted price decreases by about 1.8 thousand dollars for each additional year of age. For a=7, P=-1.8(7)+24=11.4, so the predicted price is 11.4 thousand dollars. A prediction at a=20 is extrapolation because 20 is outside the observed 1-through-9-year range."
+    },
+    {
+      "anchor": "sol:linear-model-residuals",
+      "exercise_anchor": "exr:linear-model-residuals",
+      "solution": "At w=2, predicted cost is 12.4, so the residual is 12-12.4=-0.4. At w=5, predicted cost is 22, so the residual is 0. At w=8, predicted cost is 31.6, so the residual is 42-31.6=10.4. The 8-pound package is least well fit because its residual has the largest magnitude."
     },
     {
       "anchor": "sol:linear-model-parallel-perpendicular",

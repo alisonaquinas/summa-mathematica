@@ -1,5 +1,10 @@
 {
   "chapter": "06-quadratic-structure",
+  "prerequisites": [
+    "def:linear-equation-one-variable",
+    "def:algebraic-expression-foundation",
+    "def:algebra-foundations-function"
+  ],
   "definitions": [
     {
       "id": "def:algebra-foundations-quadratic-structure",

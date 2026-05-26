@@ -1,5 +1,10 @@
 {
   "chapter": "03-inequalities-and-intervals",
+  "prerequisites": [
+    "def:linear-equation-one-variable",
+    "def:equivalent-equation-move",
+    "signed-number order"
+  ],
   "definitions": [
     {
       "id": "def:algebra-foundations-inequalities-and-intervals",

@@ -25,6 +25,22 @@
       "solution_anchor": "sol:domain-range-endpoints"
     },
     {
+      "type": "average-rate",
+      "anchor": "exr:average-rate-of-change",
+      "difficulty": "medium",
+      "prompt": "For f(x)=x^2-3x, find the average rate of change from x=-1 to x=4. State whether the output increased or decreased on average.",
+      "originality_signature": "average-rate-of-change-quadratic-negative-one-to-four",
+      "solution_anchor": "sol:average-rate-of-change"
+    },
+    {
+      "type": "graph-reading",
+      "anchor": "exr:extrema-from-description",
+      "difficulty": "medium",
+      "prompt": "A continuous graph on [-5,4] connects filled points (-5,-1), (-2,6), (1,0), and (4,3). State the increasing and decreasing intervals, then identify the absolute maximum and minimum values and where they occur.",
+      "originality_signature": "extrema-from-deterministic-graph-description-four-points",
+      "solution_anchor": "sol:extrema-from-description"
+    },
+    {
       "type": "derivation",
       "anchor": "exr:transformation-justify",
       "difficulty": "medium",
@@ -64,6 +80,16 @@
       "anchor": "sol:domain-range-endpoints",
       "exercise_anchor": "exr:domain-range-endpoints",
       "solution": "The x-values run from -4 through 6, and x=2 is included by the second piece, so the domain is [-4,6]. The y-values from the first piece cover [1,5), while the second covers [-1,3]; together the range is [-1,5)."
+    },
+    {
+      "anchor": "sol:average-rate-of-change",
+      "exercise_anchor": "exr:average-rate-of-change",
+      "solution": "Compute f(4)=16-12=4 and f(-1)=1+3=4. The average rate of change is (4-4)/(4-(-1))=0/5=0. The output had no net increase or decrease over the interval, even though the function may change inside it."
+    },
+    {
+      "anchor": "sol:extrema-from-description",
+      "exercise_anchor": "exr:extrema-from-description",
+      "solution": "The graph increases on [-5,-2], decreases on [-2,1], and increases on [1,4]. The output values at the listed turning/end points are -1, 6, 0, and 3. The absolute maximum value is 6 at x=-2, and the absolute minimum value is -1 at x=-5."
     },
     {
       "anchor": "sol:transformation-justify",

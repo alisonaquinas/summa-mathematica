@@ -1,5 +1,10 @@
 {
   "chapter": "05-linear-models",
+  "prerequisites": [
+    "def:algebra-foundations-function",
+    "def:average-rate-of-change",
+    "def:algebra-foundations-domain-range"
+  ],
   "definitions": [
     {
       "id": "def:algebra-foundations-linear-models",
@@ -20,6 +25,13 @@
     {
       "id": "def:interpolation-and-extrapolation",
       "deps": []
+    },
+    {
+      "id": "def:line-of-fit-residual",
+      "deps": [
+        "def:algebra-foundations-linear-models",
+        "def:slope-rate-of-change"
+      ]
     }
   ],
   "theorems": [
@@ -28,7 +40,8 @@
       "deps": [
         "def:algebra-foundations-linear-models",
         "def:slope-rate-of-change",
-        "def:interpolation-and-extrapolation"
+        "def:interpolation-and-extrapolation",
+        "def:line-of-fit-residual"
       ]
     }
   ],
@@ -37,6 +50,7 @@
     "def:slope-rate-of-change",
     "def:linear-model-forms",
     "def:interpolation-and-extrapolation",
+    "def:line-of-fit-residual",
     "thm:algebra-foundations-linear-models-test"
   ]
 }

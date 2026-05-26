@@ -1,5 +1,10 @@
 {
   "chapter": "10-exponential-models",
+  "prerequisites": [
+    "def:algebra-foundations-function",
+    "def:linear-model-forms",
+    "def:interpolation-and-extrapolation"
+  ],
   "definitions": [
     {
       "id": "def:algebra-foundations-exponential-models",

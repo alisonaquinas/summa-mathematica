@@ -36,5 +36,31 @@
     ],
     "answer": "The trend model is \\(T(t)=82-2.2t\\), and it predicts about\n\\(55.6^\\circ\\)C at \\(12\\) minutes.",
     "check": "This is a trend through the endpoint readings, not proof that the\ndrink cools by exactly \\(2.2^\\circ\\)C every minute."
+  },
+  {
+    "id": "ex:linear-model-regression-line",
+    "problem": "A scatter plot compares advertising spend \\(x\\), in thousands\nof dollars, with weekly sales \\(S\\), in thousands of dollars. A regression\nline is \\(S=2.8x+41\\). Interpret the slope, predict sales for \\(x=6\\), and\nclassify a prediction at \\(x=30\\) if the observed data used \\(1\\le x\\le10\\).",
+    "setup": "The line is a fitted trend, not an exact rule through every data\npoint.",
+    "steps": [
+      "The slope \\(2.8\\) means the fitted sales increase by \\(2.8\\) thousand dollars for each additional thousand dollars of advertising.",
+      "Predict at \\(x=6\\): \\(S=2.8(6)+41=57.8\\).",
+      "Since \\(6\\) lies between \\(1\\) and \\(10\\), that prediction is interpolation.",
+      "Since \\(30\\) lies outside the observed range, a prediction at \\(x=30\\) is extrapolation."
+    ],
+    "answer": "The model predicts \\(57.8\\) thousand dollars of weekly sales at\n\\(6\\) thousand dollars of advertising. A prediction at \\(30\\) thousand dollars\nis extrapolation and needs new evidence.",
+    "check": "The slope and output units are both in thousands of dollars, so\nthe interpretation must keep the two roles separate."
+  },
+  {
+    "id": "ex:linear-model-residual-check",
+    "problem": "A fitted line for delivery time is \\(T=4.5d+12\\), where \\(d\\)\nis distance in miles and \\(T\\) is minutes. For three deliveries the data are\n\\((2,22)\\), \\((6,41)\\), and \\((9,70)\\). Compute residuals and comment on fit\nquality.",
+    "setup": "Residual equals actual minus predicted.",
+    "steps": [
+      "At \\(d=2\\), the line predicts \\(4.5(2)+12=21\\); residual \\(22-21=1\\).",
+      "At \\(d=6\\), the line predicts \\(4.5(6)+12=39\\); residual \\(41-39=2\\).",
+      "At \\(d=9\\), the line predicts \\(4.5(9)+12=52.5\\); residual \\(70-52.5=17.5\\).",
+      "The last residual is much larger than the first two."
+    ],
+    "answer": "The residuals are \\(1\\), \\(2\\), and \\(17.5\\) minutes. The\nfitted line describes the first two deliveries reasonably but underpredicts the\n9-mile delivery badly, so the fit is questionable for that point or range.",
+    "check": "A fitted line can be useful without hitting every point, but a\nlarge residual is evidence that the model has limits."
   }
 ]

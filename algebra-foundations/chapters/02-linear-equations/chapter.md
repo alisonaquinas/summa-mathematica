@@ -3,9 +3,6 @@ title: Linear Equations
 status: tested
 sources:
   - algebra-foundations-repo-derived ch.2
-  - docs/openstax-basic-algebra-source-notes.md Chapter 2.2 section map
-  - docs/openstax-basic-algebra-cross-index.md row linear equation in one variable
-  - docs/openstax-basic-algebra-glossary.md linear equation
 kg_deps:
   def:linear-equation-one-variable:
     - def:algebraic-expression-foundation

@@ -1,5 +1,10 @@
 {
   "chapter": "12-systems-of-equations",
+  "prerequisites": [
+    "def:linear-equation-one-variable",
+    "def:linear-model-forms",
+    "def:algebra-foundations-function"
+  ],
   "definitions": [
     {
       "id": "def:algebra-foundations-systems-of-equations",

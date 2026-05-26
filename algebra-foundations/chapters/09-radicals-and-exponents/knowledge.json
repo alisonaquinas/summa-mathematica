@@ -1,5 +1,10 @@
 {
   "chapter": "09-radicals-and-exponents",
+  "prerequisites": [
+    "def:algebraic-expression-foundation",
+    "def:legal-expression-rewrite",
+    "nonnegative-square-root convention"
+  ],
   "definitions": [
     {
       "id": "def:algebra-foundations-radicals-and-exponents",

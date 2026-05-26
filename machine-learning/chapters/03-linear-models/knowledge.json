@@ -4,13 +4,38 @@
     {
       "id": "def:machine-learning-linear-models",
       "deps": []
+    },
+    {
+      "id": "def:machine-learning-design-matrix",
+      "deps": [
+        "def:machine-learning-linear-models"
+      ]
+    },
+    {
+      "id": "def:machine-learning-linear-score",
+      "deps": [
+        "def:machine-learning-linear-models"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:machine-learning-linear-models-test",
-      "deps": []
+      "deps": [
+        "def:machine-learning-linear-models",
+        "def:machine-learning-design-matrix",
+        "def:machine-learning-linear-score"
+      ]
     }
   ],
-  "exports": []
+  "dependencies": [
+    "01-supervised-learning",
+    "02-loss-and-risk"
+  ],
+  "exports": [
+    "def:machine-learning-linear-models",
+    "def:machine-learning-design-matrix",
+    "def:machine-learning-linear-score",
+    "thm:machine-learning-linear-models-test"
+  ]
 }

@@ -4,13 +4,38 @@
     {
       "id": "def:machine-learning-kernels",
       "deps": []
+    },
+    {
+      "id": "def:machine-learning-gram-matrix",
+      "deps": [
+        "def:machine-learning-kernels"
+      ]
+    },
+    {
+      "id": "def:machine-learning-support-vector-prediction",
+      "deps": [
+        "def:machine-learning-kernels"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:machine-learning-kernels-test",
-      "deps": []
+      "deps": [
+        "def:machine-learning-kernels",
+        "def:machine-learning-gram-matrix",
+        "def:machine-learning-support-vector-prediction"
+      ]
     }
   ],
-  "exports": []
+  "dependencies": [
+    "03-linear-models",
+    "06-classification"
+  ],
+  "exports": [
+    "def:machine-learning-kernels",
+    "def:machine-learning-gram-matrix",
+    "def:machine-learning-support-vector-prediction",
+    "thm:machine-learning-kernels-test"
+  ]
 }

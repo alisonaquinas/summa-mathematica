@@ -4,13 +4,40 @@
     {
       "id": "def:machine-learning-generative-models",
       "deps": []
+    },
+    {
+      "id": "def:machine-learning-likelihood-tractability",
+      "deps": [
+        "def:machine-learning-generative-models"
+      ]
+    },
+    {
+      "id": "def:machine-learning-diffusion-denoising",
+      "deps": [
+        "def:machine-learning-generative-models"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:machine-learning-generative-models-test",
-      "deps": []
+      "deps": [
+        "def:machine-learning-generative-models",
+        "def:machine-learning-likelihood-tractability",
+        "def:machine-learning-diffusion-denoising"
+      ]
     }
   ],
-  "exports": []
+  "dependencies": [
+    "09-neural-networks",
+    "11-probabilistic-models",
+    "12-unsupervised-learning",
+    "14-evaluation"
+  ],
+  "exports": [
+    "def:machine-learning-generative-models",
+    "def:machine-learning-likelihood-tractability",
+    "def:machine-learning-diffusion-denoising",
+    "thm:machine-learning-generative-models-test"
+  ]
 }

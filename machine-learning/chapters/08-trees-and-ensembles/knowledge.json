@@ -4,13 +4,40 @@
     {
       "id": "def:machine-learning-trees-and-ensembles",
       "deps": []
+    },
+    {
+      "id": "def:machine-learning-impurity-reduction",
+      "deps": [
+        "def:machine-learning-trees-and-ensembles"
+      ]
+    },
+    {
+      "id": "def:machine-learning-boosting-residual-step",
+      "deps": [
+        "def:machine-learning-trees-and-ensembles"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:machine-learning-trees-and-ensembles-test",
-      "deps": []
+      "deps": [
+        "def:machine-learning-trees-and-ensembles",
+        "def:machine-learning-impurity-reduction",
+        "def:machine-learning-boosting-residual-step"
+      ]
     }
   ],
-  "exports": []
+  "dependencies": [
+    "02-loss-and-risk",
+    "04-optimization",
+    "06-classification",
+    "14-evaluation"
+  ],
+  "exports": [
+    "def:machine-learning-trees-and-ensembles",
+    "def:machine-learning-impurity-reduction",
+    "def:machine-learning-boosting-residual-step",
+    "thm:machine-learning-trees-and-ensembles-test"
+  ]
 }

@@ -22,5 +22,17 @@
     ],
     "answer": "The forest generalizes better.",
     "check": "Lower training accuracy can be a feature when it buys lower variance."
+  },
+  {
+    "id": "ex:08-trees-and-ensembles-boosting",
+    "problem": "Current predictions are $(2,2,2)$, labels are $(3,1,4)$, residual tree outputs are $(1,-1,2)$, and shrinkage is $0.2$. Update predictions.",
+    "setup": "Residual boosting adds $0.2h_m(x)$ to the current prediction.",
+    "steps": [
+      "Contribution is $(0.2,-0.2,0.4)$.",
+      "Add to current predictions.",
+      "Updated predictions are $(2.2,1.8,2.4)$."
+    ],
+    "answer": "Updated predictions are $(2.2,1.8,2.4)$.",
+    "check": "Shrinkage slows fitting to improve validation behavior."
   }
 ]

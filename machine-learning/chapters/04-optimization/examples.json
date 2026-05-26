@@ -22,5 +22,17 @@
     ],
     "answer": "This is overfitting, not necessarily an optimizer bug.",
     "check": "Optimization success on training data can harm generalization after the validation minimum."
+  },
+  {
+    "id": "ex:04-optimization-momentum",
+    "problem": "A parameter has gradient $g_1=4$, learning rate $\\eta=0.1$, momentum coefficient $\\beta=0.9$, and previous velocity $v_0=0$. Compute the first momentum step.",
+    "setup": "Use $v_1=\\beta v_0+g_1$ and $\\theta_1=\\theta_0-\\eta v_1$.",
+    "steps": [
+      "Velocity is $v_1=4$.",
+      "Parameter change is $-0.4$.",
+      "Later steps accumulate consistent gradients through the velocity."
+    ],
+    "answer": "The first update subtracts $0.4$ from the parameter.",
+    "check": "Momentum changes the optimizer path, not the objective."
   }
 ]

@@ -39,6 +39,14 @@
       "prompt": "A model card reports only aggregate accuracy. Diagnose what is missing.",
       "originality_signature": "15-responsible-error-aggregate-only",
       "solution_anchor": "sol:15-responsible-ml-error-diagnosis"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:15-responsible-ml-fairness-conflict",
+      "difficulty": "challenge",
+      "prompt": "A calibrated model has unequal positive prediction rates across two groups with different base rates. Explain why demographic parity and calibration may conflict and what the review must document.",
+      "originality_signature": "15-responsible-fairness-conflict",
+      "solution_anchor": "sol:15-responsible-ml-fairness-conflict"
     }
   ],
   "solutions": [
@@ -66,6 +74,11 @@
       "anchor": "sol:15-responsible-ml-error-diagnosis",
       "exercise_anchor": "exr:15-responsible-ml-error-diagnosis",
       "solution": "Missing subgroup metrics, affected-party analysis, data limits, fairness criteria, privacy/robustness checks, monitoring, and escalation plan."
+    },
+    {
+      "anchor": "sol:15-responsible-ml-fairness-conflict",
+      "exercise_anchor": "exr:15-responsible-ml-fairness-conflict",
+      "solution": "Equal positive rates can require group-specific thresholds or score transformations, which can break calibration or move error burdens. The review must state the deployment harm, chosen criterion, uncertainty, mitigation, owner, and escalation path."
     }
   ]
 }

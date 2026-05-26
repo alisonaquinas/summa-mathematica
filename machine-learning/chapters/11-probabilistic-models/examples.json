@@ -22,5 +22,17 @@
     ],
     "answer": "The student's update is not standard soft EM.",
     "check": "Latent uncertainty should be carried into the M-step."
+  },
+  {
+    "id": "ex:11-probabilistic-models-factorization",
+    "problem": "Disease $D$ causes test result $T$ and symptom $S$. Write the joint factorization.",
+    "setup": "The graph is $D\\to T$ and $D\\to S$.",
+    "steps": [
+      "Start with root factor $p(D)$.",
+      "Add child conditionals $p(T\\mid D)$ and $p(S\\mid D)$.",
+      "Multiply local factors."
+    ],
+    "answer": "$p(D,T,S)=p(D)p(T\\mid D)p(S\\mid D)$.",
+    "check": "The graph implies conditional, not marginal, independence."
   }
 ]

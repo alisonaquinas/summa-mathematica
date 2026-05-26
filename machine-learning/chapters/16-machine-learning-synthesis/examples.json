@@ -22,5 +22,18 @@
     ],
     "answer": "The result is not credible as final generalization evidence.",
     "check": "The issue is workflow leakage, not the accuracy formula."
+  },
+  {
+    "id": "ex:16-machine-learning-synthesis-capstone",
+    "problem": "A clinic predicts 30-day readmission from visits, labs, medications, and notes with repeated patients and class imbalance.",
+    "setup": "Prediction time is discharge; future information is forbidden.",
+    "steps": [
+      "Split by patient to avoid leakage.",
+      "Start with a regularized logistic baseline.",
+      "Compare more complex models only if validation, calibration, and subgroup evidence improve.",
+      "Document privacy, robustness, monitoring, and nurse-review threshold."
+    ],
+    "answer": "The credible first model is the simplest model that passes leakage, validation, calibration, subgroup, and workflow constraints.",
+    "check": "Accuracy alone is insufficient for a deployed clinical workflow."
   }
 ]

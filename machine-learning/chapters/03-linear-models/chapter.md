@@ -2,12 +2,7 @@
 title: Linear Models
 status: tested
 sources:
-  - machine-learning-repo-derived ch.teaching-synthesis
-  - docs/machine-learning-source-notes.md
-  - docs/machine-learning-cross-index.md
-  - MML Ch 9
-  - Smola Ch 7
-  - Barber Ch 17
+  - machine-learning-repo-derived ch.teaching-synthesis; detailed alignment references are in source-map.md
 kg_deps:
   def:machine-learning-linear-models:
     - def:machine-learning-loss-and-risk
@@ -75,6 +70,21 @@ The geometric view from MML Ch 9: $X\hat w$ is the projection of $y$ onto the co
 > **Answer.** The ratio shortcut is invalid; it changes the hypothesis class.
 >
 > **Check.** Linear in parameters does not mean "line through the origin" unless the intercept is excluded deliberately.
+
+
+> [!example] Linear classification bridge {#ex:03-linear-models-classification}
+> **Problem.** A linear classifier uses score $s(x)=w^T x+b$ with $w=(2,-1)$ and $b=-1$. Classify $x=(2,1)$ by the sign rule.
+>
+> **Setup.** Compute the affine score, then threshold at zero.
+>
+> **Steps.**
+> 1. Form the dot product: $w^T x=2\cdot2+(-1)\cdot1=3$.
+> 2. Add the intercept: $s(x)=3-1=2$.
+> 3. Since $2>0$, assign the positive class.
+>
+> **Answer.** The point is classified as positive.
+>
+> **Check.** The same linear algebra supports regression predictions and margin-style classification; only the loss and decision rule change.
 
 ## Working Method
 

@@ -2,12 +2,7 @@
 title: Generative Models
 status: tested
 sources:
-  - machine-learning-repo-derived ch.teaching-synthesis
-  - docs/machine-learning-source-notes.md
-  - docs/machine-learning-cross-index.md
-  - d2l.ai generative models
-  - Goodfellow Deep Learning Part III
-  - Barber Ch 20
+  - machine-learning-repo-derived ch.teaching-synthesis; detailed alignment references are in source-map.md
 kg_deps:
   def:machine-learning-generative-models:
     - def:machine-learning-probabilistic-models
@@ -85,6 +80,43 @@ Diffusion/score models learn denoising or score fields across noise levels. They
 > **Answer.** The model has good local fidelity but poor coverage.
 >
 > **Check.** A likelihood or diversity metric is needed in addition to visual inspection.
+
+
+## Likelihood, Samples, And Diffusion
+
+Generative families answer different questions:
+
+| Family | Training signal | Likelihood status | Common strength | Common failure |
+| --- | --- | --- | --- | --- |
+| Autoregressive or density model | exact log likelihood | exact or tractable | calibrated density | slow sampling or rigid factorization |
+| VAE | ELBO | lower bound | latent structure | blurry reconstructions |
+| GAN | discriminator game | usually unavailable | sharp samples | mode collapse |
+| Flow | change of variables | exact | invertible density | architectural constraints |
+| Diffusion or score model | denoising/score matching | estimated or indirect | high-fidelity samples | expensive iterative sampling |
+
+Diffusion models teach a useful generative principle even in a compact survey. Add noise through a forward process, then train a network to reverse the corruption. A simple denoising target is
+
+$$
+\min_\theta \mathbb E_{x,\epsilon,t}\|\epsilon-\epsilon_\theta(x_t,t)\|^2,
+$$
+
+where $x_t$ is a noisy version of data and the model predicts the noise to remove. Score-based language describes the same direction as learning gradients of log density across noise levels.
+
+> [!example] Choosing a generative family {#ex:13-generative-models-tradeoff}
+> **Problem.** A medical-density task needs anomaly likelihoods, while a design task needs diverse realistic samples. Which model-family property matters first in each case?
+>
+> **Setup.** Likelihood and sample fidelity are different evaluation axes.
+>
+> **Steps.**
+> 1. For anomaly scoring, prefer an explicit density, flow, or calibrated latent-variable model because likelihood is load-bearing.
+> 2. For design samples, compare fidelity and diversity; a GAN or diffusion model may be appropriate even without exact likelihood.
+> 3. Report the missing axis as a limitation.
+>
+> **Answer.** The medical task prioritizes likelihood; the design task prioritizes fidelity/diversity with diversity checks.
+>
+> **Check.** No family dominates all axes, so the evaluation metric must match the use case.
+
+A chapter-level comparison should always name the target object: $p_\theta(x)$, $p_\theta(x,z)$, $x=g_\theta(z)$, an invertible map, or a denoising chain. Without that object, the training objective cannot be interpreted.
 
 ## Working Method
 

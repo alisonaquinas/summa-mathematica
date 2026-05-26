@@ -2,15 +2,24 @@
 title: Machine Learning Synthesis
 status: tested
 sources:
-  - machine-learning-repo-derived ch.teaching-synthesis
-  - docs/machine-learning-source-notes.md
-  - docs/machine-learning-cross-index.md
-  - docs/machine-learning-skills.md
+  - machine-learning-repo-derived ch.teaching-synthesis; detailed alignment references are in source-map.md
 kg_deps:
   def:machine-learning-machine-learning-synthesis:
     - def:machine-learning-supervised-learning
     - def:machine-learning-loss-and-risk
+    - def:machine-learning-linear-models
+    - def:machine-learning-optimization
+    - def:machine-learning-regularization
+    - def:machine-learning-classification
+    - def:machine-learning-kernels
+    - def:machine-learning-trees-and-ensembles
+    - def:machine-learning-neural-networks
+    - def:machine-learning-representation-learning
+    - def:machine-learning-probabilistic-models
+    - def:machine-learning-unsupervised-learning
+    - def:machine-learning-generative-models
     - def:machine-learning-evaluation
+    - def:machine-learning-responsible-ml
   thm:machine-learning-machine-learning-synthesis-test:
     - def:machine-learning-machine-learning-synthesis
 exports:
@@ -74,6 +83,36 @@ Capstone protocol:
 > **Answer.** The result is not credible as final generalization evidence.
 >
 > **Check.** The issue is workflow leakage, not the accuracy formula.
+
+
+## Full Capstone Pattern
+
+A complete capstone joins the book's lanes in one chain:
+
+1. Supervised-learning contract: define $x$, $y$, prediction time, and forbidden information.
+2. Loss/risk: choose the training loss and the reporting metric separately if needed.
+3. Baseline: compare against majority, mean, or simple linear baseline before complex models.
+4. Model routing: use linear, kernel, probabilistic, tree/ensemble, or neural methods because a data property demands it.
+5. Optimization: state objective, optimizer, stopping rule, and failure diagnostics.
+6. Regularization: tune capacity on validation evidence only.
+7. Evaluation: reserve test evidence, quantify uncertainty, and check calibration or subgroup performance when relevant.
+8. Responsibility: document privacy, robustness, fairness, human review, and monitoring triggers.
+
+> [!example] End-to-end capstone audit {#ex:16-machine-learning-synthesis-capstone}
+> **Problem.** A clinic wants to predict 30-day readmission from visits, labs, medications, and discharge notes. It has 80,000 historical stays, repeated patients, class imbalance, and a deployment rule that nurses review high-risk cases.
+>
+> **Setup.** The prediction time is discharge. Future visits and post-discharge outcomes are forbidden features.
+>
+> **Steps.**
+> 1. Split by patient, not by row, to avoid the same patient appearing in train and test.
+> 2. Start with regularized logistic regression on structured features and a documented majority/risk-score baseline.
+> 3. Compare a tree ensemble for nonlinear interactions and a text representation only if validation lift survives calibration checks.
+> 4. Optimize cross-entropy but report recall at the nurse-capacity threshold, calibration, subgroup recall, and uncertainty.
+> 5. Add privacy review for notes, robustness checks for coding shifts, and monitoring for readmission-rate drift.
+>
+> **Answer.** The first credible model is not the most complex one; it is the simplest model that passes leakage, validation, calibration, subgroup, and workflow constraints.
+>
+> **Check.** The capstone fails if it reports accuracy without patient-level splitting, threshold choice, and deployment review.
 
 ## Handoffs
 

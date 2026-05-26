@@ -3,10 +3,18 @@
   "definitions": [
     {
       "id": "def:machine-learning-machine-learning-synthesis",
+      "deps": []
+    },
+    {
+      "id": "def:machine-learning-capstone-workflow",
       "deps": [
-        "def:machine-learning-supervised-learning",
-        "def:machine-learning-loss-and-risk",
-        "def:machine-learning-evaluation"
+        "def:machine-learning-machine-learning-synthesis"
+      ]
+    },
+    {
+      "id": "def:machine-learning-source-lane-routing",
+      "deps": [
+        "def:machine-learning-machine-learning-synthesis"
       ]
     }
   ],
@@ -14,12 +22,33 @@
     {
       "id": "thm:machine-learning-machine-learning-synthesis-test",
       "deps": [
-        "def:machine-learning-machine-learning-synthesis"
+        "def:machine-learning-machine-learning-synthesis",
+        "def:machine-learning-capstone-workflow",
+        "def:machine-learning-source-lane-routing"
       ]
     }
   ],
+  "dependencies": [
+    "01-supervised-learning",
+    "02-loss-and-risk",
+    "03-linear-models",
+    "04-optimization",
+    "05-regularization",
+    "06-classification",
+    "07-kernels",
+    "08-trees-and-ensembles",
+    "09-neural-networks",
+    "10-representation-learning",
+    "11-probabilistic-models",
+    "12-unsupervised-learning",
+    "13-generative-models",
+    "14-evaluation",
+    "15-responsible-ml"
+  ],
   "exports": [
     "def:machine-learning-machine-learning-synthesis",
+    "def:machine-learning-capstone-workflow",
+    "def:machine-learning-source-lane-routing",
     "thm:machine-learning-machine-learning-synthesis-test"
   ]
 }

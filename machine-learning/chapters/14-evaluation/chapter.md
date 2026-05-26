@@ -2,12 +2,7 @@
 title: Evaluation
 status: tested
 sources:
-  - machine-learning-repo-derived ch.teaching-synthesis
-  - docs/machine-learning-source-notes.md
-  - docs/machine-learning-cross-index.md
-  - MML Ch 8
-  - Barber Ch 13
-  - Goodfellow Deep Learning practical methodology
+  - machine-learning-repo-derived ch.teaching-synthesis; detailed alignment references are in source-map.md
 kg_deps:
   def:machine-learning-evaluation:
     - def:machine-learning-loss-and-risk
@@ -76,6 +71,21 @@ $$
 > **Answer.** The original evaluation is leaked and too optimistic.
 >
 > **Check.** A valid feature must be available when the decision is made.
+
+
+> [!example] Cross-validation mean and uncertainty {#ex:14-evaluation-cross-validation}
+> **Problem.** Five validation folds have accuracies $0.78,0.80,0.79,0.83,0.75$. Report the cross-validation mean and the main caution.
+>
+> **Setup.** Average fold metrics after using the same model-selection protocol in each fold.
+>
+> **Steps.**
+> 1. The mean is $(0.78+0.80+0.79+0.83+0.75)/5=0.79$.
+> 2. The spread is nontrivial: best fold is $0.83$, worst fold is $0.75$.
+> 3. Use the mean for selection, but keep an untouched test set for final reporting.
+>
+> **Answer.** Cross-validation estimates validation accuracy around $0.79$ with visible fold variability.
+>
+> **Check.** Cross-validation is not permission to tune on the final test set.
 
 ## Working Method
 

@@ -2,11 +2,7 @@
 title: Loss And Risk
 status: tested
 sources:
-  - machine-learning-repo-derived ch.teaching-synthesis
-  - docs/machine-learning-source-notes.md
-  - docs/machine-learning-cross-index.md
-  - MML Ch 8
-  - Smola App 3
+  - machine-learning-repo-derived ch.teaching-synthesis; detailed alignment references are in source-map.md
 kg_deps:
   def:machine-learning-loss-and-risk:
     - def:machine-learning-supervised-learning

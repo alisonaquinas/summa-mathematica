@@ -2,11 +2,7 @@
 title: Responsible Ml
 status: tested
 sources:
-  - machine-learning-repo-derived ch.teaching-synthesis
-  - docs/machine-learning-source-notes.md
-  - docs/machine-learning-cross-index.md
-  - MML Ch 8
-  - Goodfellow Deep Learning practical methodology
+  - machine-learning-repo-derived ch.teaching-synthesis; detailed alignment references are in source-map.md
 kg_deps:
   def:machine-learning-responsible-ml:
     - def:machine-learning-evaluation
@@ -70,6 +66,35 @@ Responsibility also includes data consent, minimization, robustness to perturbat
 > **Answer.** The model needs mitigation before use.
 >
 > **Check.** High average accuracy is not a defense against measurable subgroup harm.
+
+
+## Metric Uncertainty And Conflicting Criteria
+
+Subgroup metrics need uncertainty because small groups can produce noisy gaps. If Group B has $45$ true positives and $45$ false negatives, recall is $0.50$ over $90$ positives. A quick standard-error check for recall treats it like a binomial proportion:
+
+$$
+SE\approx\sqrt{0.5(1-0.5)/90}\approx0.053.
+$$
+
+A 30-point recall gap is therefore too large to dismiss as noise, but a 3-point gap with small samples might require more data before final claims.
+
+Fairness criteria can conflict. In a calibrated risk model with different base rates, demographic parity may require changing thresholds in a way that breaks calibration or increases false positives for one group. Equal opportunity may preserve positive-class access but leave false-positive burden unbalanced. The review must state the deployment harm that matters most, not merely list every criterion.
+
+> [!example] Fairness-criterion conflict {#ex:15-responsible-ml-fairness-conflict}
+> **Problem.** A scholarship model is calibrated in two groups. Group A has a higher base rate of later success than Group B. A manager asks for equal positive prediction rates across groups.
+>
+> **Setup.** Equal positive rates are demographic parity; calibration means predicted risks match observed frequencies.
+>
+> **Steps.**
+> 1. Equal positive rates may require different thresholds or score transformations.
+> 2. Those changes can preserve access goals but may break calibration or alter false-positive/false-negative burdens.
+> 3. The team must choose a criterion tied to the real harm: missed qualified students, unfair denial, or unreliable risk scores.
+>
+> **Answer.** The conflict is not a coding bug; it is a policy and measurement choice that must be documented before deployment.
+>
+> **Check.** A responsible review reports trade-offs and escalation, not just the metric that looks best.
+
+Governance artifacts are part of the math workflow when they constrain deployment. A minimal model card records intended use, forbidden use, training data limits, subgroup metrics with uncertainty, known failure modes, monitoring triggers, and rollback owner.
 
 ## Review Checklist
 

@@ -2,12 +2,7 @@
 title: Representation Learning
 status: tested
 sources:
-  - machine-learning-repo-derived ch.teaching-synthesis
-  - docs/machine-learning-source-notes.md
-  - docs/machine-learning-cross-index.md
-  - MML Ch 10
-  - Barber Ch 15
-  - Goodfellow Deep Learning Part III
+  - machine-learning-repo-derived ch.teaching-synthesis; detailed alignment references are in source-map.md
 kg_deps:
   def:machine-learning-representation-learning:
     - def:machine-learning-linear-models

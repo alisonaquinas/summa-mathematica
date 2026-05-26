@@ -22,5 +22,17 @@
     ],
     "answer": "The model is linear in $\\phi(x)$ but can be nonlinear in $x$.",
     "check": "This distinction is the point of kernel methods."
+  },
+  {
+    "id": "ex:07-kernels-support-vector-prediction",
+    "problem": "A kernel classifier has coefficients $0.8$ and $-0.3$, bias $-0.1$, and kernel values $0.5$ and $0.2$. Predict the sign.",
+    "setup": "Use $f(x)=\\sum_i \\alpha_i y_i K(x_i,x)+b$.",
+    "steps": [
+      "Weighted kernel sum is $0.8\\cdot0.5-0.3\\cdot0.2=0.34$.",
+      "Add bias to get $0.24$.",
+      "Positive score means positive class."
+    ],
+    "answer": "The classifier predicts positive.",
+    "check": "Only nonzero support-vector coefficients contribute."
   }
 ]

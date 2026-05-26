@@ -2,11 +2,7 @@
 title: Trees And Ensembles
 status: tested
 sources:
-  - machine-learning-repo-derived ch.teaching-synthesis
-  - docs/machine-learning-source-notes.md
-  - docs/machine-learning-cross-index.md
-  - Smola Ch 4
-  - continuation-derived standard ML syllabus
+  - machine-learning-repo-derived ch.teaching-synthesis; detailed alignment references are in source-map.md
 kg_deps:
   def:machine-learning-trees-and-ensembles:
     - def:machine-learning-classification
@@ -71,6 +67,47 @@ A split is useful when weighted child impurity is lower than parent impurity. Ba
 > **Answer.** The forest generalizes better.
 >
 > **Check.** Lower training accuracy can be a feature when it buys lower variance.
+
+
+## Split, Pruning, And Boosting Mechanics
+
+A tree split is a local optimization problem. For each candidate rule, compute the weighted child impurity and choose the greatest decrease:
+
+$$
+\Delta(S,\text{split})=G(S)-{n_L\over n}G(S_L)-{n_R\over n}G(S_R).
+$$
+
+A large decrease on a tiny leaf is not automatically useful. A replacement-quality tree report names both the split criterion and the stopping rule: maximum depth, minimum leaf size, minimum impurity decrease, or a post-hoc pruning penalty. Cost-complexity pruning uses the idea
+
+$$
+\text{score}(T)=\text{training loss}(T)+\alpha |T|,
+$$
+
+so a deeper tree must buy enough validation-supported error reduction to justify its extra leaves.
+
+Bagging and random forests attack variance. Bootstrap samples make different trees; feature subsampling prevents the same dominant predictor from controlling every split. Boosting attacks bias by adding learners sequentially. In squared-error gradient boosting, the next tree fits residuals $r_i=y_i-\hat y_i$ and updates
+
+$$
+\hat f_{m+1}(x)=\hat f_m(x)+\nu h_m(x),
+$$
+
+where $\nu$ is a shrinkage rate.
+
+> [!example] One boosting residual step {#ex:08-trees-and-ensembles-boosting}
+> **Problem.** Current predictions for three regression examples are $(2,2,2)$ and labels are $(3,1,4)$. A shallow tree predicts residuals $(1,-1,2)$. With shrinkage $\nu=0.2$, update predictions.
+>
+> **Setup.** Residual boosting adds $0.2h_m(x)$ to the current prediction.
+>
+> **Steps.**
+> 1. Residual tree contribution is $(0.2,-0.2,0.4)$.
+> 2. Add to current predictions: $(2.2,1.8,2.4)$.
+> 3. The update moves toward the labels without fully fitting the residual tree.
+>
+> **Answer.** Updated predictions are $(2.2,1.8,2.4)$.
+>
+> **Check.** Shrinkage makes boosting slower but often improves validation behavior.
+
+Feature importance is predictive, not causal. A split on ZIP code, device type, or customer ID can be strong because of leakage or proxy structure. The model card should report validation evidence, leakage review, and whether importance is stable under resampling.
 
 ## Working Method
 

@@ -22,5 +22,17 @@
     ],
     "answer": "The ratio shortcut is invalid; it changes the hypothesis class.",
     "check": "Linear in parameters does not mean \"line through the origin\" unless the intercept is excluded deliberately."
+  },
+  {
+    "id": "ex:03-linear-models-classification",
+    "problem": "A linear classifier uses score $s(x)=w^T x+b$ with $w=(2,-1)$ and $b=-1$. Classify $x=(2,1)$ by the sign rule.",
+    "setup": "Compute the affine score, then threshold at zero.",
+    "steps": [
+      "Form $w^T x=2\\cdot2+(-1)\\cdot1=3$.",
+      "Add the intercept: $s(x)=3-1=2$.",
+      "Since $2>0$, assign the positive class."
+    ],
+    "answer": "The point is classified as positive.",
+    "check": "Regression and classification can use the same linear score with different losses and decision rules."
   }
 ]

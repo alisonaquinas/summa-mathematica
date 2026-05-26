@@ -4,13 +4,39 @@
     {
       "id": "def:machine-learning-evaluation",
       "deps": []
+    },
+    {
+      "id": "def:machine-learning-cross-validation",
+      "deps": [
+        "def:machine-learning-evaluation"
+      ]
+    },
+    {
+      "id": "def:machine-learning-test-set-isolation",
+      "deps": [
+        "def:machine-learning-evaluation"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:machine-learning-evaluation-test",
-      "deps": []
+      "deps": [
+        "def:machine-learning-evaluation",
+        "def:machine-learning-cross-validation",
+        "def:machine-learning-test-set-isolation"
+      ]
     }
   ],
-  "exports": []
+  "dependencies": [
+    "01-supervised-learning",
+    "02-loss-and-risk",
+    "05-regularization"
+  ],
+  "exports": [
+    "def:machine-learning-evaluation",
+    "def:machine-learning-cross-validation",
+    "def:machine-learning-test-set-isolation",
+    "thm:machine-learning-evaluation-test"
+  ]
 }

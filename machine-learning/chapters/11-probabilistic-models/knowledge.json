@@ -4,13 +4,38 @@
     {
       "id": "def:machine-learning-probabilistic-models",
       "deps": []
+    },
+    {
+      "id": "def:machine-learning-graphical-factorization",
+      "deps": [
+        "def:machine-learning-probabilistic-models"
+      ]
+    },
+    {
+      "id": "def:machine-learning-latent-variable",
+      "deps": [
+        "def:machine-learning-probabilistic-models"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:machine-learning-probabilistic-models-test",
-      "deps": []
+      "deps": [
+        "def:machine-learning-probabilistic-models",
+        "def:machine-learning-graphical-factorization",
+        "def:machine-learning-latent-variable"
+      ]
     }
   ],
-  "exports": []
+  "dependencies": [
+    "02-loss-and-risk",
+    "06-classification"
+  ],
+  "exports": [
+    "def:machine-learning-probabilistic-models",
+    "def:machine-learning-graphical-factorization",
+    "def:machine-learning-latent-variable",
+    "thm:machine-learning-probabilistic-models-test"
+  ]
 }

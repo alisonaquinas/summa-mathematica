@@ -2,12 +2,7 @@
 title: Kernels
 status: tested
 sources:
-  - machine-learning-repo-derived ch.teaching-synthesis
-  - docs/machine-learning-source-notes.md
-  - docs/machine-learning-cross-index.md
-  - MML Ch 12
-  - Smola Ch 6
-  - Barber Ch 19
+  - machine-learning-repo-derived ch.teaching-synthesis; detailed alignment references are in source-map.md
 kg_deps:
   def:machine-learning-kernels:
     - def:machine-learning-linear-models
@@ -71,6 +66,21 @@ A valid Gram matrix must be positive semidefinite: for all vectors $a$, $a^\top 
 > **Answer.** The model is linear in $\phi(x)$ but can be nonlinear in $x$.
 >
 > **Check.** This distinction is the point of kernel methods.
+
+
+> [!example] Support-vector prediction form {#ex:07-kernels-support-vector-prediction}
+> **Problem.** A kernel classifier has two support vectors with coefficients $\alpha_1y_1=0.8$, $\alpha_2y_2=-0.3$, bias $b=-0.1$, and kernel values $K(x_1,x)=0.5$, $K(x_2,x)=0.2$. Predict the sign.
+>
+> **Setup.** Use $f(x)=\sum_i \alpha_i y_i K(x_i,x)+b$.
+>
+> **Steps.**
+> 1. Weighted kernel sum is $0.8\cdot0.5+(-0.3)\cdot0.2=0.40-0.06=0.34$.
+> 2. Add bias: $f(x)=0.34-0.10=0.24$.
+> 3. The sign is positive.
+>
+> **Answer.** The classifier predicts the positive class.
+>
+> **Check.** Only support vectors with nonzero coefficients appear in the prediction.
 
 ## Working Method
 

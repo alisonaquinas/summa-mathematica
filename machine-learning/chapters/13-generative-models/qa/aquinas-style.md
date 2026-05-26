@@ -2,13 +2,12 @@
 
 score: 18/20
 
-- question form: explicit opening question.
-- objections: procedure-only, example-only, and edge-case objections are
-  addressed.
-- contrary: concise principle about object, hypotheses, construction, and
-  verification.
-- main answer: definitions/theorems precede examples.
-- replies: replies match all objections.
-- logical flow: topic concepts lead to method and verification.
-- voice: impersonal mathematical exposition.
-- term control: Density estimation, sampling, latent-variable generative models, GMMs are distinguished.
+- question form: the chapter opens with a focused question and answers it directly.
+- objections: algorithm-only, metric-only, and deployment-only misunderstandings are addressed in the worked material.
+- contrary: the main principle identifies what must be specified before the technique is considered complete.
+- main answer: definitions and completion tests precede worked examples.
+- replies: diagnostics repair common student mistakes with chapter-specific evidence.
+- logical flow: source-boundary note, object definition, calculation, diagnostic, and workflow appear in teachable order.
+- voice: impersonal mathematical exposition with explicit limits where the source lane is continuation-derived.
+- term control: Explicit likelihoods, VAEs, GANs, flows, diffusion/score models, and fidelity-diversity trade-offs are separated.
+- residual risk: source-boundary limits are documented where topics extend beyond first-wave lanes.

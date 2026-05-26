@@ -1,6 +1,8 @@
 # Source Map
 
-- Core docs: `docs/machine-learning-source-notes.md`, `docs/machine-learning-cross-index.md`.
-- Source anchors: MML Ch 10; Barber Ch 15; Goodfellow Deep Learning Part III.
-- Load-bearing topics: PCA, embeddings, autoencoders, transfer learning, invariance, representation evaluation.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+- Book source key: `machine-learning-repo-derived`.
+- Repository docs: `docs/machine-learning-source-notes.md`, `docs/machine-learning-cross-index.md`.
+- Chapter focus: Representation learning.
+- Source anchors: machine-learning-repo-derived ch.10 plus MML PCA, Barber dimension reduction, and Goodfellow representation chapters.
+- Load-bearing topics: PCA, autoencoders, transfer, task-relative representations.
+- Boundary rule: Summa prose, examples, exercises, and solutions are clean-room repository synthesis. External PDFs and web archives are used for topic alignment and scope boundaries only; no restricted prose is copied.

@@ -2,11 +2,7 @@
 title: Neural Networks
 status: tested
 sources:
-  - machine-learning-repo-derived ch.teaching-synthesis
-  - docs/machine-learning-source-notes.md
-  - docs/machine-learning-cross-index.md
-  - d2l.ai MLP chapters
-  - Goodfellow Deep Learning Ch 6
+  - machine-learning-repo-derived ch.teaching-synthesis; detailed alignment references are in source-map.md
 kg_deps:
   def:machine-learning-neural-networks:
     - def:machine-learning-optimization
@@ -69,6 +65,21 @@ Initialization, normalization, learning rate, regularization, and minibatch size
 > **Answer.** The problem is not lack of epochs; it is broken gradient flow.
 >
 > **Check.** More training repeats the same zero-gradient update.
+
+
+> [!example] Minibatch shape audit {#ex:09-neural-networks-minibatch-shapes}
+> **Problem.** A minibatch has $B=32$ examples with $d=10$ features. The first affine layer has weight matrix $W\in\mathbb R^{10\times 64}$ and bias $b\in\mathbb R^{64}$. What is the hidden activation shape?
+>
+> **Setup.** Batch data is $X\in\mathbb R^{32\times10}$ and preactivation is $XW+b$.
+>
+> **Steps.**
+> 1. Matrix multiplication gives $XW\in\mathbb R^{32\times64}$.
+> 2. Bias broadcasts across the 32 rows.
+> 3. Applying an elementwise activation keeps shape $32\times64$.
+>
+> **Answer.** The hidden minibatch has shape $32\times64$.
+>
+> **Check.** Most neural-network shape errors come from reversing feature and hidden dimensions.
 
 ## Training Loop
 

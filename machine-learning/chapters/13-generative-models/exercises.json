@@ -39,6 +39,14 @@
       "prompt": "Generated images are sharp but repeat the same few templates. Diagnose.",
       "originality_signature": "13-generative-error-mode-collapse",
       "solution_anchor": "sol:13-generative-models-error-diagnosis"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:13-generative-models-family-choice",
+      "difficulty": "medium",
+      "prompt": "Choose between a flow, VAE, GAN, and diffusion model for anomaly scoring versus image ideation. State which evaluation axis each choice protects.",
+      "originality_signature": "13-generative-family-tradeoff",
+      "solution_anchor": "sol:13-generative-models-family-choice"
     }
   ],
   "solutions": [
@@ -66,6 +74,11 @@
       "anchor": "sol:13-generative-models-error-diagnosis",
       "exercise_anchor": "exr:13-generative-models-error-diagnosis",
       "solution": "This is mode collapse: high local fidelity with poor diversity; evaluate coverage and adjust objective/training."
+    },
+    {
+      "anchor": "sol:13-generative-models-family-choice",
+      "exercise_anchor": "exr:13-generative-models-family-choice",
+      "solution": "Anomaly scoring needs likelihood or calibrated density, so a flow or explicit density model is easiest to justify. Image ideation may prioritize fidelity and diversity, making GAN or diffusion candidates plausible; report lack of exact likelihood as a limitation."
     }
   ]
 }

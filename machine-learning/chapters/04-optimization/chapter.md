@@ -2,12 +2,7 @@
 title: Optimization
 status: tested
 sources:
-  - machine-learning-repo-derived ch.teaching-synthesis
-  - docs/machine-learning-source-notes.md
-  - docs/machine-learning-cross-index.md
-  - MML Ch 7
-  - Smola Ch 3
-  - d2l.ai optimization
+  - machine-learning-repo-derived ch.teaching-synthesis; detailed alignment references are in source-map.md
 kg_deps:
   def:machine-learning-optimization:
     - def:machine-learning-loss-and-risk
@@ -75,6 +70,21 @@ Convex objectives have no bad local minima. Nonconvex neural objectives can have
 > **Answer.** This is overfitting, not necessarily an optimizer bug.
 >
 > **Check.** Optimization success on training data can harm generalization after the validation minimum.
+
+
+> [!example] Momentum versus plain gradient descent {#ex:04-optimization-momentum}
+> **Problem.** A parameter has gradient $g_1=4$, learning rate $\eta=0.1$, momentum coefficient $\beta=0.9$, and previous velocity $v_0=0$. Compute the first momentum step.
+>
+> **Setup.** Use $v_1=\beta v_0+g_1$ and $\theta_1=\theta_0-\eta v_1$.
+>
+> **Steps.**
+> 1. Velocity is $v_1=0.9\cdot0+4=4$.
+> 2. Parameter change is $-0.1\cdot4=-0.4$.
+> 3. Plain gradient descent gives the same first step, but later momentum accumulates consistent gradients.
+>
+> **Answer.** The first update subtracts $0.4$ from the parameter.
+>
+> **Check.** Momentum is not a new objective; it changes the optimizer path through the same objective.
 
 ## Algorithm
 

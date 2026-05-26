@@ -22,5 +22,17 @@
     ],
     "answer": "The model has good local fidelity but poor coverage.",
     "check": "A likelihood or diversity metric is needed in addition to visual inspection."
+  },
+  {
+    "id": "ex:13-generative-models-tradeoff",
+    "problem": "A medical-density task needs anomaly likelihoods, while a design task needs diverse realistic samples. Which property matters first?",
+    "setup": "Likelihood and sample fidelity are different evaluation axes.",
+    "steps": [
+      "For anomaly scoring, prefer likelihood-aware families.",
+      "For design, compare fidelity and diversity.",
+      "Report the missing axis as a limitation."
+    ],
+    "answer": "The medical task prioritizes likelihood; the design task prioritizes fidelity/diversity.",
+    "check": "The evaluation metric must match the use case."
   }
 ]

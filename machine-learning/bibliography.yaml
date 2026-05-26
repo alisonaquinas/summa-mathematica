@@ -9,4 +9,4 @@ machine-learning-repo-derived:
   rights_class: repo-derived
   license: repository-owned
   access_date: '2026-05-21'
-  note: Repository-owned clean-room source notes.
+  note: Repository-owned clean-room source notes. External machine-learning PDFs and web archives are boundary references documented in source maps and docs/summa-machine-learning-source-notes.md, not bibliography entries.

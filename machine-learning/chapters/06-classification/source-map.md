@@ -1,6 +1,8 @@
 # Source Map
 
-- Core docs: `docs/machine-learning-source-notes.md`, `docs/machine-learning-cross-index.md`.
-- Source anchors: Barber Ch 10 and Ch 14; Smola Ch 1.
-- Load-bearing topics: binary/multiclass classification, decision rules, naive Bayes, nearest neighbor, confusion matrix metrics.
-- Rights status: repository-owned synthesis; no restricted prose copied.
+- Book source key: `machine-learning-repo-derived`.
+- Repository docs: `docs/machine-learning-source-notes.md`, `docs/machine-learning-cross-index.md`.
+- Chapter focus: Classification.
+- Source anchors: machine-learning-repo-derived ch.06 plus Barber naive Bayes, Smola linear classification, and MML SVM bridge.
+- Load-bearing topics: scores, probabilities, thresholds, confusion matrices, imbalance.
+- Boundary rule: Summa prose, examples, exercises, and solutions are clean-room repository synthesis. External PDFs and web archives are used for topic alignment and scope boundaries only; no restricted prose is copied.

@@ -4,13 +4,38 @@
     {
       "id": "def:machine-learning-neural-networks",
       "deps": []
+    },
+    {
+      "id": "def:machine-learning-affine-layer",
+      "deps": [
+        "def:machine-learning-neural-networks"
+      ]
+    },
+    {
+      "id": "def:machine-learning-minibatch-shape",
+      "deps": [
+        "def:machine-learning-neural-networks"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:machine-learning-neural-networks-test",
-      "deps": []
+      "deps": [
+        "def:machine-learning-neural-networks",
+        "def:machine-learning-affine-layer",
+        "def:machine-learning-minibatch-shape"
+      ]
     }
   ],
-  "exports": []
+  "dependencies": [
+    "04-optimization",
+    "05-regularization"
+  ],
+  "exports": [
+    "def:machine-learning-neural-networks",
+    "def:machine-learning-affine-layer",
+    "def:machine-learning-minibatch-shape",
+    "thm:machine-learning-neural-networks-test"
+  ]
 }

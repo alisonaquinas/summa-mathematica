@@ -4,13 +4,38 @@
     {
       "id": "def:machine-learning-optimization",
       "deps": []
+    },
+    {
+      "id": "def:machine-learning-gradient-step",
+      "deps": [
+        "def:machine-learning-optimization"
+      ]
+    },
+    {
+      "id": "def:machine-learning-momentum-update",
+      "deps": [
+        "def:machine-learning-optimization"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:machine-learning-optimization-test",
-      "deps": []
+      "deps": [
+        "def:machine-learning-optimization",
+        "def:machine-learning-gradient-step",
+        "def:machine-learning-momentum-update"
+      ]
     }
   ],
-  "exports": []
+  "dependencies": [
+    "02-loss-and-risk",
+    "03-linear-models"
+  ],
+  "exports": [
+    "def:machine-learning-optimization",
+    "def:machine-learning-gradient-step",
+    "def:machine-learning-momentum-update",
+    "thm:machine-learning-optimization-test"
+  ]
 }

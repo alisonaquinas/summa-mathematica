@@ -39,6 +39,14 @@
       "prompt": "A project skips baselines and goes directly to a transformer. Diagnose the process risk.",
       "originality_signature": "16-synthesis-error-fashion",
       "solution_anchor": "sol:16-machine-learning-synthesis-error-diagnosis"
+    },
+    {
+      "type": "capstone",
+      "anchor": "exr:16-machine-learning-synthesis-capstone",
+      "difficulty": "challenge",
+      "prompt": "Design an end-to-end readmission-risk workflow: data contract, leakage split, baseline, model-family comparison, optimizer, validation, final test, responsible review, and monitoring trigger.",
+      "originality_signature": "16-ml-synthesis-readmission-capstone",
+      "solution_anchor": "sol:16-machine-learning-synthesis-capstone"
     }
   ],
   "solutions": [
@@ -66,6 +74,11 @@
       "anchor": "sol:16-machine-learning-synthesis-error-diagnosis",
       "exercise_anchor": "exr:16-machine-learning-synthesis-error-diagnosis",
       "solution": "Without baselines, the team cannot know whether complexity is needed or whether failures come from data, loss, evaluation, or model family; add baseline-first protocol."
+    },
+    {
+      "anchor": "sol:16-machine-learning-synthesis-capstone",
+      "exercise_anchor": "exr:16-machine-learning-synthesis-capstone",
+      "solution": "Define discharge-time features and 30-day readmission label; split by patient; start with majority and regularized logistic baselines; compare tree/text models only on validation; optimize cross-entropy but report thresholded recall, calibration, subgroup metrics, and uncertainty; run privacy and robustness review; monitor drift and capacity-triggered recall after deployment."
     }
   ]
 }

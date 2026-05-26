@@ -4,13 +4,38 @@
     {
       "id": "def:machine-learning-responsible-ml",
       "deps": []
+    },
+    {
+      "id": "def:machine-learning-subgroup-uncertainty",
+      "deps": [
+        "def:machine-learning-responsible-ml"
+      ]
+    },
+    {
+      "id": "def:machine-learning-fairness-conflict",
+      "deps": [
+        "def:machine-learning-responsible-ml"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:machine-learning-responsible-ml-test",
-      "deps": []
+      "deps": [
+        "def:machine-learning-responsible-ml",
+        "def:machine-learning-subgroup-uncertainty",
+        "def:machine-learning-fairness-conflict"
+      ]
     }
   ],
-  "exports": []
+  "dependencies": [
+    "06-classification",
+    "14-evaluation"
+  ],
+  "exports": [
+    "def:machine-learning-responsible-ml",
+    "def:machine-learning-subgroup-uncertainty",
+    "def:machine-learning-fairness-conflict",
+    "thm:machine-learning-responsible-ml-test"
+  ]
 }

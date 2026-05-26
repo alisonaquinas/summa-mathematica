@@ -22,5 +22,17 @@
     ],
     "answer": "The original evaluation is leaked and too optimistic.",
     "check": "A valid feature must be available when the decision is made."
+  },
+  {
+    "id": "ex:14-evaluation-cross-validation",
+    "problem": "Five validation folds have accuracies $0.78,0.80,0.79,0.83,0.75$. Report the mean and caution.",
+    "setup": "Average fold metrics after applying the same selection protocol.",
+    "steps": [
+      "Mean accuracy is $0.79$.",
+      "Fold spread runs from $0.75$ to $0.83$.",
+      "Keep an untouched test set for final reporting."
+    ],
+    "answer": "Cross-validation estimates validation accuracy around $0.79$ with visible fold variability.",
+    "check": "Cross-validation is not final test evidence."
   }
 ]

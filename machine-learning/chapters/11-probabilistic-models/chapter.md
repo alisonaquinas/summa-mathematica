@@ -2,12 +2,7 @@
 title: Probabilistic Models
 status: tested
 sources:
-  - machine-learning-repo-derived ch.teaching-synthesis
-  - docs/machine-learning-source-notes.md
-  - docs/machine-learning-cross-index.md
-  - Barber Ch 1
-  - Barber Ch 3
-  - Barber Ch 11
+  - machine-learning-repo-derived ch.teaching-synthesis; detailed alignment references are in source-map.md
 kg_deps:
   def:machine-learning-probabilistic-models:
     - def:machine-learning-loss-and-risk
@@ -77,6 +72,21 @@ With latent variables $z_i$, EM alternates expected latent assignments and param
 > **Answer.** The student's update is not standard soft EM.
 >
 > **Check.** Latent uncertainty should be carried into the M-step.
+
+
+> [!example] Graphical-model factorization {#ex:11-probabilistic-models-factorization}
+> **Problem.** A model has disease $D$, test result $T$, and symptom $S$, with $D$ causing both $T$ and $S$. Write the joint factorization.
+>
+> **Setup.** The directed graph is $D\to T$ and $D\to S$.
+>
+> **Steps.**
+> 1. Start with the root variable: $p(D)$.
+> 2. Add each child conditional on its parents: $p(T\mid D)$ and $p(S\mid D)$.
+> 3. Multiply the local factors.
+>
+> **Answer.** $p(D,T,S)=p(D)p(T\mid D)p(S\mid D)$.
+>
+> **Check.** This factorization says $T$ and $S$ are conditionally independent given $D$, not marginally independent.
 
 ## Working Method
 

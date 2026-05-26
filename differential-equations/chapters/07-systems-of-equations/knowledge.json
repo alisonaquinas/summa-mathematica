@@ -2,20 +2,47 @@
   "chapter": "07-systems-of-equations",
   "definitions": [
     {
-      "id": "def:differential-equations-systems-of-equations",
+      "id": "def:differential-equations-systems-of-equations-core",
+      "deps": []
+    },
+    {
+      "id": "def:differential-equations-systems-of-equations-verification",
+      "deps": []
+    },
+    {
+      "id": "def:differential-equations-systems-of-equations-source-scope",
       "deps": []
     }
   ],
   "theorems": [
     {
-      "id": "thm:differential-equations-systems-of-equations-test",
+      "id": "thm:differential-equations-systems-of-equations-working-test",
       "deps": [
-        "def:differential-equations-systems-of-equations"
+        "def:differential-equations-systems-of-equations-core"
+      ]
+    },
+    {
+      "id": "thm:differential-equations-systems-of-equations-verification-test",
+      "deps": [
+        "def:differential-equations-systems-of-equations-core"
+      ]
+    },
+    {
+      "id": "thm:differential-equations-systems-of-equations-routing-test",
+      "deps": [
+        "def:differential-equations-systems-of-equations-core"
       ]
     }
   ],
+  "dependencies": [
+    "def:differential-equations-modeling-with-odes-core"
+  ],
   "exports": [
-    "def:differential-equations-systems-of-equations",
-    "thm:differential-equations-systems-of-equations-test"
+    "def:differential-equations-systems-of-equations-core",
+    "def:differential-equations-systems-of-equations-verification",
+    "def:differential-equations-systems-of-equations-source-scope",
+    "thm:differential-equations-systems-of-equations-working-test",
+    "thm:differential-equations-systems-of-equations-verification-test",
+    "thm:differential-equations-systems-of-equations-routing-test"
   ]
 }

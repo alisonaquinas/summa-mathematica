@@ -1,6 +1,6 @@
 # Book test report — `differential-equations`
 
-**Generated:** 2026-05-24T22:11:06+00:00
+**Generated:** 2026-05-26T13:35:58+00:00
 
 ## Gate A (build/render)
 
@@ -122,14 +122,7 @@ WARNING: no example cache for mat-504-advanced-differential-equations-1
 | raisinghania-advanced-differential-equations | yes | yes | n/a |
 | mat-504-advanced-differential-equations-1 | yes | yes | n/a |
 
-## Warnings
-- WARNING: no source-notes file found for family 'differential-equations' (expected differential-equations-source-notes.md); skipping load-bearing check
-- WARNING: no source-notes file found for family 'summa-differential-equations' (expected summa-differential-equations-source-notes.md); skipping load-bearing check
-
 All checks passed.
-
-WARNING: no source-notes file found for family 'differential-equations' (expected differential-equations-source-notes.md); skipping load-bearing check
-WARNING: no source-notes file found for family 'summa-differential-equations' (expected summa-differential-equations-source-notes.md); skipping load-bearing check
 ```
 
 ## Aquinas Style

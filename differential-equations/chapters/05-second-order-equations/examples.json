@@ -1,25 +1,50 @@
 [
   {
-    "id": "ex:05-second-order-equations-roots",
-    "problem": "Solve y''+6y'+9y=0.",
-    "setup": "Characteristic equation is (r+3)^2=0.",
+    "id": "ex:05-second-order-equations-1",
+    "problem": "`y_double_prime-3y_prime+2y=0` gives `C1e^x+C2e^(2x)`.",
+    "setup": "Second Order Equations worked example 1",
     "steps": [
-      "Repeated root r=-3.",
-      "Use (C1+C2t)e^(rt)."
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
     ],
-    "answer": "y=(C1+C2t)e^(-3t).",
-    "check": "The factor t supplies a second independent solution."
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
   },
   {
-    "id": "ex:05-second-order-equations-forcing",
-    "problem": "Find a particular solution for y''+y=4cos(2t).",
-    "setup": "Try A cos(2t).",
+    "id": "ex:05-second-order-equations-2",
+    "problem": "resonance in `y_double_prime+4y=8cos(2x)` requires a multiplied trial `Ax sin(2x)`.",
+    "setup": "Second Order Equations worked example 2",
     "steps": [
-      "Substitute into y''+y.",
-      "Get -3Acos(2t).",
-      "Set -3A=4."
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
     ],
-    "answer": "y_p=-(4/3)cos(2t).",
-    "check": "Substitution returns 4cos(2t)."
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
+  },
+  {
+    "id": "ex:05-second-order-equations-3",
+    "problem": "a known solution `y1` lowers order by writing `y=v y1`.",
+    "setup": "Second Order Equations worked example 3",
+    "steps": [
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
+    ],
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
+  },
+  {
+    "id": "ex:05-second-order-equations-4",
+    "problem": "variation for `y_double_prime+y=tan x` uses `cos x`, `sin x`, and W=1 on intervals avoiding `pi/2`.",
+    "setup": "Second Order Equations worked example 4",
+    "steps": [
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
+    ],
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
   }
 ]

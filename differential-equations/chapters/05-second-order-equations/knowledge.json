@@ -2,20 +2,47 @@
   "chapter": "05-second-order-equations",
   "definitions": [
     {
-      "id": "def:differential-equations-second-order-equations",
+      "id": "def:differential-equations-second-order-equations-core",
+      "deps": []
+    },
+    {
+      "id": "def:differential-equations-second-order-equations-verification",
+      "deps": []
+    },
+    {
+      "id": "def:differential-equations-second-order-equations-source-scope",
       "deps": []
     }
   ],
   "theorems": [
     {
-      "id": "thm:differential-equations-second-order-equations-test",
+      "id": "thm:differential-equations-second-order-equations-working-test",
       "deps": [
-        "def:differential-equations-second-order-equations"
+        "def:differential-equations-second-order-equations-core"
+      ]
+    },
+    {
+      "id": "thm:differential-equations-second-order-equations-verification-test",
+      "deps": [
+        "def:differential-equations-second-order-equations-core"
+      ]
+    },
+    {
+      "id": "thm:differential-equations-second-order-equations-routing-test",
+      "deps": [
+        "def:differential-equations-second-order-equations-core"
       ]
     }
   ],
+  "dependencies": [
+    "def:differential-equations-modeling-with-odes-core"
+  ],
   "exports": [
-    "def:differential-equations-second-order-equations",
-    "thm:differential-equations-second-order-equations-test"
+    "def:differential-equations-second-order-equations-core",
+    "def:differential-equations-second-order-equations-verification",
+    "def:differential-equations-second-order-equations-source-scope",
+    "thm:differential-equations-second-order-equations-working-test",
+    "thm:differential-equations-second-order-equations-verification-test",
+    "thm:differential-equations-second-order-equations-routing-test"
   ]
 }

@@ -2,20 +2,47 @@
   "chapter": "11-boundary-value-problems",
   "definitions": [
     {
-      "id": "def:differential-equations-boundary-value-problems",
+      "id": "def:differential-equations-boundary-value-problems-core",
+      "deps": []
+    },
+    {
+      "id": "def:differential-equations-boundary-value-problems-verification",
+      "deps": []
+    },
+    {
+      "id": "def:differential-equations-boundary-value-problems-source-scope",
       "deps": []
     }
   ],
   "theorems": [
     {
-      "id": "thm:differential-equations-boundary-value-problems-test",
+      "id": "thm:differential-equations-boundary-value-problems-working-test",
       "deps": [
-        "def:differential-equations-boundary-value-problems"
+        "def:differential-equations-boundary-value-problems-core"
+      ]
+    },
+    {
+      "id": "thm:differential-equations-boundary-value-problems-verification-test",
+      "deps": [
+        "def:differential-equations-boundary-value-problems-core"
+      ]
+    },
+    {
+      "id": "thm:differential-equations-boundary-value-problems-routing-test",
+      "deps": [
+        "def:differential-equations-boundary-value-problems-core"
       ]
     }
   ],
+  "dependencies": [
+    "def:differential-equations-modeling-with-odes-core"
+  ],
   "exports": [
-    "def:differential-equations-boundary-value-problems",
-    "thm:differential-equations-boundary-value-problems-test"
+    "def:differential-equations-boundary-value-problems-core",
+    "def:differential-equations-boundary-value-problems-verification",
+    "def:differential-equations-boundary-value-problems-source-scope",
+    "thm:differential-equations-boundary-value-problems-working-test",
+    "thm:differential-equations-boundary-value-problems-verification-test",
+    "thm:differential-equations-boundary-value-problems-routing-test"
   ]
 }

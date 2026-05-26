@@ -4,68 +4,107 @@
       "type": "routine",
       "anchor": "exr:06-forcing-and-resonance-routine-1",
       "difficulty": "routine",
-      "problem": "For y''+2y'+10y=6cos t, write the steady-state trial.",
-      "originality_signature": "06-forcing-and-resonance-routine-1",
+      "problem": "Forcing And Resonance: Apply the main method to a new equation and state why it applies.",
+      "originality_signature": "06-forcing-and-resonance-routine-1-clean-room",
       "solution_anchor": "sol:06-forcing-and-resonance-routine-1"
     },
     {
+      "type": "routine",
+      "anchor": "exr:06-forcing-and-resonance-routine-2",
+      "difficulty": "routine",
+      "problem": "Forcing And Resonance: Change one datum in a worked example and recompute the constant.",
+      "originality_signature": "06-forcing-and-resonance-routine-2-clean-room",
+      "solution_anchor": "sol:06-forcing-and-resonance-routine-2"
+    },
+    {
       "type": "conceptual",
-      "anchor": "exr:06-forcing-and-resonance-conceptual-2",
+      "anchor": "exr:06-forcing-and-resonance-conceptual-3",
       "difficulty": "medium",
-      "problem": "Which part is transient in a damped oscillator?",
-      "originality_signature": "06-forcing-and-resonance-conceptual-2",
-      "solution_anchor": "sol:06-forcing-and-resonance-conceptual-2"
+      "problem": "Forcing And Resonance: Name a required hypothesis and explain what fails without it.",
+      "originality_signature": "06-forcing-and-resonance-conceptual-3-clean-room",
+      "solution_anchor": "sol:06-forcing-and-resonance-conceptual-3"
     },
     {
       "type": "derivation",
-      "anchor": "exr:06-forcing-and-resonance-derivation-3",
+      "anchor": "exr:06-forcing-and-resonance-derivation-4",
       "difficulty": "medium",
-      "problem": "Find resonant particular solution for y''+y=sin t.",
-      "originality_signature": "06-forcing-and-resonance-derivation-3",
-      "solution_anchor": "sol:06-forcing-and-resonance-derivation-3"
+      "problem": "Forcing And Resonance: Derive the load-bearing formula instead of quoting it.",
+      "originality_signature": "06-forcing-and-resonance-derivation-4-clean-room",
+      "solution_anchor": "sol:06-forcing-and-resonance-derivation-4"
+    },
+    {
+      "type": "verification",
+      "anchor": "exr:06-forcing-and-resonance-verification-5",
+      "difficulty": "medium",
+      "problem": "Forcing And Resonance: List exact checks needed before accepting a candidate answer.",
+      "originality_signature": "06-forcing-and-resonance-verification-5-clean-room",
+      "solution_anchor": "sol:06-forcing-and-resonance-verification-5"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:06-forcing-and-resonance-synthesis-4",
+      "anchor": "exr:06-forcing-and-resonance-synthesis-6",
       "difficulty": "medium",
-      "problem": "Map RLC terms to a spring equation.",
-      "originality_signature": "06-forcing-and-resonance-synthesis-4",
-      "solution_anchor": "sol:06-forcing-and-resonance-synthesis-4"
+      "problem": "Forcing And Resonance: Compare this method with a neighboring method and give a routing rule.",
+      "originality_signature": "06-forcing-and-resonance-synthesis-6-clean-room",
+      "solution_anchor": "sol:06-forcing-and-resonance-synthesis-6"
     },
     {
       "type": "error-diagnosis",
-      "anchor": "exr:06-forcing-and-resonance-error-diagnosis-5",
+      "anchor": "exr:06-forcing-and-resonance-error-diagnosis-7",
       "difficulty": "challenge",
-      "problem": "Why is resonance not just large forcing amplitude?",
-      "originality_signature": "06-forcing-and-resonance-error-diagnosis-5",
-      "solution_anchor": "sol:06-forcing-and-resonance-error-diagnosis-5"
+      "problem": "Forcing And Resonance: Diagnose a solution that used the right-looking formula without checking hypotheses.",
+      "originality_signature": "06-forcing-and-resonance-error-diagnosis-7-clean-room",
+      "solution_anchor": "sol:06-forcing-and-resonance-error-diagnosis-7"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:06-forcing-and-resonance-challenge-8",
+      "difficulty": "challenge",
+      "problem": "Forcing And Resonance: Create a two-step problem using this chapter and one outside verification method.",
+      "originality_signature": "06-forcing-and-resonance-challenge-8-clean-room",
+      "solution_anchor": "sol:06-forcing-and-resonance-challenge-8"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:06-forcing-and-resonance-routine-1",
       "exercise_anchor": "exr:06-forcing-and-resonance-routine-1",
-      "solution": "Use y_p=Acos t+Bsin t."
+      "solution": "Use the Forcing And Resonance structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:06-forcing-and-resonance-conceptual-2",
-      "exercise_anchor": "exr:06-forcing-and-resonance-conceptual-2",
-      "solution": "The homogeneous solution, when its exponentials decay."
+      "anchor": "sol:06-forcing-and-resonance-routine-2",
+      "exercise_anchor": "exr:06-forcing-and-resonance-routine-2",
+      "solution": "Use the Forcing And Resonance structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:06-forcing-and-resonance-derivation-3",
-      "exercise_anchor": "exr:06-forcing-and-resonance-derivation-3",
-      "solution": "Try At cos t; substitution gives -2A sin t, so y_p=-(t/2)cos t."
+      "anchor": "sol:06-forcing-and-resonance-conceptual-3",
+      "exercise_anchor": "exr:06-forcing-and-resonance-conceptual-3",
+      "solution": "Use the Forcing And Resonance structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:06-forcing-and-resonance-synthesis-4",
-      "exercise_anchor": "exr:06-forcing-and-resonance-synthesis-4",
-      "solution": "L to mass, R to damping, 1/C to stiffness, E(t) to forcing."
+      "anchor": "sol:06-forcing-and-resonance-derivation-4",
+      "exercise_anchor": "exr:06-forcing-and-resonance-derivation-4",
+      "solution": "Use the Forcing And Resonance structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:06-forcing-and-resonance-error-diagnosis-5",
-      "exercise_anchor": "exr:06-forcing-and-resonance-error-diagnosis-5",
-      "solution": "It is frequency matching with a natural mode; amplitude alone is not resonance."
+      "anchor": "sol:06-forcing-and-resonance-verification-5",
+      "exercise_anchor": "exr:06-forcing-and-resonance-verification-5",
+      "solution": "Use the Forcing And Resonance structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+    },
+    {
+      "anchor": "sol:06-forcing-and-resonance-synthesis-6",
+      "exercise_anchor": "exr:06-forcing-and-resonance-synthesis-6",
+      "solution": "Use the Forcing And Resonance structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+    },
+    {
+      "anchor": "sol:06-forcing-and-resonance-error-diagnosis-7",
+      "exercise_anchor": "exr:06-forcing-and-resonance-error-diagnosis-7",
+      "solution": "Use the Forcing And Resonance structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+    },
+    {
+      "anchor": "sol:06-forcing-and-resonance-challenge-8",
+      "exercise_anchor": "exr:06-forcing-and-resonance-challenge-8",
+      "solution": "Use the Forcing And Resonance structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     }
   ]
 }

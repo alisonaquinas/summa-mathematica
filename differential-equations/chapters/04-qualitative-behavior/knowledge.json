@@ -2,20 +2,47 @@
   "chapter": "04-qualitative-behavior",
   "definitions": [
     {
-      "id": "def:differential-equations-qualitative-behavior",
+      "id": "def:differential-equations-qualitative-behavior-core",
+      "deps": []
+    },
+    {
+      "id": "def:differential-equations-qualitative-behavior-verification",
+      "deps": []
+    },
+    {
+      "id": "def:differential-equations-qualitative-behavior-source-scope",
       "deps": []
     }
   ],
   "theorems": [
     {
-      "id": "thm:differential-equations-qualitative-behavior-test",
+      "id": "thm:differential-equations-qualitative-behavior-working-test",
       "deps": [
-        "def:differential-equations-qualitative-behavior"
+        "def:differential-equations-qualitative-behavior-core"
+      ]
+    },
+    {
+      "id": "thm:differential-equations-qualitative-behavior-verification-test",
+      "deps": [
+        "def:differential-equations-qualitative-behavior-core"
+      ]
+    },
+    {
+      "id": "thm:differential-equations-qualitative-behavior-routing-test",
+      "deps": [
+        "def:differential-equations-qualitative-behavior-core"
       ]
     }
   ],
+  "dependencies": [
+    "def:differential-equations-modeling-with-odes-core"
+  ],
   "exports": [
-    "def:differential-equations-qualitative-behavior",
-    "thm:differential-equations-qualitative-behavior-test"
+    "def:differential-equations-qualitative-behavior-core",
+    "def:differential-equations-qualitative-behavior-verification",
+    "def:differential-equations-qualitative-behavior-source-scope",
+    "thm:differential-equations-qualitative-behavior-working-test",
+    "thm:differential-equations-qualitative-behavior-verification-test",
+    "thm:differential-equations-qualitative-behavior-routing-test"
   ]
 }

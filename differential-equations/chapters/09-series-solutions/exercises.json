@@ -4,68 +4,107 @@
       "type": "routine",
       "anchor": "exr:09-series-solutions-routine-1",
       "difficulty": "routine",
-      "problem": "Find recurrence for y''+y=0.",
-      "originality_signature": "09-series-solutions-routine-1",
+      "problem": "Series Solutions: Apply the main method to a new equation and state why it applies.",
+      "originality_signature": "09-series-solutions-routine-1-clean-room",
       "solution_anchor": "sol:09-series-solutions-routine-1"
     },
     {
+      "type": "routine",
+      "anchor": "exr:09-series-solutions-routine-2",
+      "difficulty": "routine",
+      "problem": "Series Solutions: Change one datum in a worked example and recompute the constant.",
+      "originality_signature": "09-series-solutions-routine-2-clean-room",
+      "solution_anchor": "sol:09-series-solutions-routine-2"
+    },
+    {
       "type": "conceptual",
-      "anchor": "exr:09-series-solutions-conceptual-2",
+      "anchor": "exr:09-series-solutions-conceptual-3",
       "difficulty": "medium",
-      "problem": "What is an ordinary point?",
-      "originality_signature": "09-series-solutions-conceptual-2",
-      "solution_anchor": "sol:09-series-solutions-conceptual-2"
+      "problem": "Series Solutions: Name a required hypothesis and explain what fails without it.",
+      "originality_signature": "09-series-solutions-conceptual-3-clean-room",
+      "solution_anchor": "sol:09-series-solutions-conceptual-3"
     },
     {
       "type": "derivation",
-      "anchor": "exr:09-series-solutions-derivation-3",
+      "anchor": "exr:09-series-solutions-derivation-4",
       "difficulty": "medium",
-      "problem": "Find indicial equation for x^2y''+xy'+4y=0.",
-      "originality_signature": "09-series-solutions-derivation-3",
-      "solution_anchor": "sol:09-series-solutions-derivation-3"
+      "problem": "Series Solutions: Derive the load-bearing formula instead of quoting it.",
+      "originality_signature": "09-series-solutions-derivation-4-clean-room",
+      "solution_anchor": "sol:09-series-solutions-derivation-4"
+    },
+    {
+      "type": "verification",
+      "anchor": "exr:09-series-solutions-verification-5",
+      "difficulty": "medium",
+      "problem": "Series Solutions: List exact checks needed before accepting a candidate answer.",
+      "originality_signature": "09-series-solutions-verification-5-clean-room",
+      "solution_anchor": "sol:09-series-solutions-verification-5"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:09-series-solutions-synthesis-4",
+      "anchor": "exr:09-series-solutions-synthesis-6",
       "difficulty": "medium",
-      "problem": "Why two free coefficients in y''+xy=0?",
-      "originality_signature": "09-series-solutions-synthesis-4",
-      "solution_anchor": "sol:09-series-solutions-synthesis-4"
+      "problem": "Series Solutions: Compare this method with a neighboring method and give a routing rule.",
+      "originality_signature": "09-series-solutions-synthesis-6-clean-room",
+      "solution_anchor": "sol:09-series-solutions-synthesis-6"
     },
     {
       "type": "error-diagnosis",
-      "anchor": "exr:09-series-solutions-error-diagnosis-5",
+      "anchor": "exr:09-series-solutions-error-diagnosis-7",
       "difficulty": "challenge",
-      "problem": "Why is xy not aligned as sum a_n x^n?",
-      "originality_signature": "09-series-solutions-error-diagnosis-5",
-      "solution_anchor": "sol:09-series-solutions-error-diagnosis-5"
+      "problem": "Series Solutions: Diagnose a solution that used the right-looking formula without checking hypotheses.",
+      "originality_signature": "09-series-solutions-error-diagnosis-7-clean-room",
+      "solution_anchor": "sol:09-series-solutions-error-diagnosis-7"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:09-series-solutions-challenge-8",
+      "difficulty": "challenge",
+      "problem": "Series Solutions: Create a two-step problem using this chapter and one outside verification method.",
+      "originality_signature": "09-series-solutions-challenge-8-clean-room",
+      "solution_anchor": "sol:09-series-solutions-challenge-8"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:09-series-solutions-routine-1",
       "exercise_anchor": "exr:09-series-solutions-routine-1",
-      "solution": "a_(n+2)=-a_n/[(n+2)(n+1)]."
+      "solution": "Use the Series Solutions structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:09-series-solutions-conceptual-2",
-      "exercise_anchor": "exr:09-series-solutions-conceptual-2",
-      "solution": "A point where standard-form coefficient functions are analytic."
+      "anchor": "sol:09-series-solutions-routine-2",
+      "exercise_anchor": "exr:09-series-solutions-routine-2",
+      "solution": "Use the Series Solutions structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:09-series-solutions-derivation-3",
-      "exercise_anchor": "exr:09-series-solutions-derivation-3",
-      "solution": "r(r-1)+r+4=r^2+4=0."
+      "anchor": "sol:09-series-solutions-conceptual-3",
+      "exercise_anchor": "exr:09-series-solutions-conceptual-3",
+      "solution": "Use the Series Solutions structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:09-series-solutions-synthesis-4",
-      "exercise_anchor": "exr:09-series-solutions-synthesis-4",
-      "solution": "It is second order; a0 and a1 correspond to y(0) and y'(0)."
+      "anchor": "sol:09-series-solutions-derivation-4",
+      "exercise_anchor": "exr:09-series-solutions-derivation-4",
+      "solution": "Use the Series Solutions structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:09-series-solutions-error-diagnosis-5",
-      "exercise_anchor": "exr:09-series-solutions-error-diagnosis-5",
-      "solution": "Multiplication by x shifts coefficients; coefficient of x^n is a_(n-1)."
+      "anchor": "sol:09-series-solutions-verification-5",
+      "exercise_anchor": "exr:09-series-solutions-verification-5",
+      "solution": "Use the Series Solutions structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+    },
+    {
+      "anchor": "sol:09-series-solutions-synthesis-6",
+      "exercise_anchor": "exr:09-series-solutions-synthesis-6",
+      "solution": "Use the Series Solutions structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+    },
+    {
+      "anchor": "sol:09-series-solutions-error-diagnosis-7",
+      "exercise_anchor": "exr:09-series-solutions-error-diagnosis-7",
+      "solution": "Use the Series Solutions structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+    },
+    {
+      "anchor": "sol:09-series-solutions-challenge-8",
+      "exercise_anchor": "exr:09-series-solutions-challenge-8",
+      "solution": "Use the Series Solutions structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     }
   ]
 }

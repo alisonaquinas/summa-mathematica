@@ -2,20 +2,47 @@
   "chapter": "08-phase-plane",
   "definitions": [
     {
-      "id": "def:differential-equations-phase-plane",
+      "id": "def:differential-equations-phase-plane-core",
+      "deps": []
+    },
+    {
+      "id": "def:differential-equations-phase-plane-verification",
+      "deps": []
+    },
+    {
+      "id": "def:differential-equations-phase-plane-source-scope",
       "deps": []
     }
   ],
   "theorems": [
     {
-      "id": "thm:differential-equations-phase-plane-test",
+      "id": "thm:differential-equations-phase-plane-working-test",
       "deps": [
-        "def:differential-equations-phase-plane"
+        "def:differential-equations-phase-plane-core"
+      ]
+    },
+    {
+      "id": "thm:differential-equations-phase-plane-verification-test",
+      "deps": [
+        "def:differential-equations-phase-plane-core"
+      ]
+    },
+    {
+      "id": "thm:differential-equations-phase-plane-routing-test",
+      "deps": [
+        "def:differential-equations-phase-plane-core"
       ]
     }
   ],
+  "dependencies": [
+    "def:differential-equations-modeling-with-odes-core"
+  ],
   "exports": [
-    "def:differential-equations-phase-plane",
-    "thm:differential-equations-phase-plane-test"
+    "def:differential-equations-phase-plane-core",
+    "def:differential-equations-phase-plane-verification",
+    "def:differential-equations-phase-plane-source-scope",
+    "thm:differential-equations-phase-plane-working-test",
+    "thm:differential-equations-phase-plane-verification-test",
+    "thm:differential-equations-phase-plane-routing-test"
   ]
 }

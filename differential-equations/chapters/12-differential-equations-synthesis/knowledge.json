@@ -2,20 +2,47 @@
   "chapter": "12-differential-equations-synthesis",
   "definitions": [
     {
-      "id": "def:differential-equations-differential-equations-synthesis",
+      "id": "def:differential-equations-differential-equations-synthesis-core",
+      "deps": []
+    },
+    {
+      "id": "def:differential-equations-differential-equations-synthesis-verification",
+      "deps": []
+    },
+    {
+      "id": "def:differential-equations-differential-equations-synthesis-source-scope",
       "deps": []
     }
   ],
   "theorems": [
     {
-      "id": "thm:differential-equations-differential-equations-synthesis-test",
+      "id": "thm:differential-equations-differential-equations-synthesis-working-test",
       "deps": [
-        "def:differential-equations-differential-equations-synthesis"
+        "def:differential-equations-differential-equations-synthesis-core"
+      ]
+    },
+    {
+      "id": "thm:differential-equations-differential-equations-synthesis-verification-test",
+      "deps": [
+        "def:differential-equations-differential-equations-synthesis-core"
+      ]
+    },
+    {
+      "id": "thm:differential-equations-differential-equations-synthesis-routing-test",
+      "deps": [
+        "def:differential-equations-differential-equations-synthesis-core"
       ]
     }
   ],
+  "dependencies": [
+    "def:differential-equations-modeling-with-odes-core"
+  ],
   "exports": [
-    "def:differential-equations-differential-equations-synthesis",
-    "thm:differential-equations-differential-equations-synthesis-test"
+    "def:differential-equations-differential-equations-synthesis-core",
+    "def:differential-equations-differential-equations-synthesis-verification",
+    "def:differential-equations-differential-equations-synthesis-source-scope",
+    "thm:differential-equations-differential-equations-synthesis-working-test",
+    "thm:differential-equations-differential-equations-synthesis-verification-test",
+    "thm:differential-equations-differential-equations-synthesis-routing-test"
   ]
 }

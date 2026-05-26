@@ -1,0 +1,75 @@
+{
+  "book": "differential-equations",
+  "timestamp": "2026-05-26T13:34:23+00:00",
+  "overall_pass": true,
+  "gates": {
+    "A": [
+      {
+        "gate": "A:markdownlint",
+        "status": "skip",
+        "note": "markdownlint-cli2 not available (npx probe failed); skipped",
+        "output": ""
+      },
+      {
+        "gate": "A:validate_manifest",
+        "status": "pass",
+        "note": "",
+        "output": "# Book manifest validation\n\n- book: C:\\Users\\aaqui\\math-student-skills\\summa-mathematica\\differential-equations\n- issues: 0\n\nAll checks passed.\n"
+      },
+      {
+        "gate": "A:lint_cross_refs",
+        "status": "pass",
+        "note": "",
+        "output": "lint_cross_refs: all checks passed\n"
+      },
+      {
+        "gate": "A:build_figures",
+        "status": "pass",
+        "note": "",
+        "output": "# build_figures\n- book: C:\\Users\\aaqui\\math-student-skills\\summa-mathematica\\differential-equations\n- mode: check\n\n\n## Summary: 0 ok, 0 xfail, 0 error(s)\n"
+      },
+      {
+        "gate": "A:latex",
+        "status": "pass",
+        "note": "",
+        "output": "LaTeX balance: OK\n"
+      },
+      {
+        "gate": "A:coverage_matrix",
+        "status": "pass",
+        "note": "",
+        "output": "# Coverage matrix validation\n\n- book: C:\\Users\\aaqui\\math-student-skills\\summa-mathematica\\differential-equations\n- issues: 0\n\nAll checks passed.\n"
+      },
+      {
+        "gate": "A:exercises",
+        "status": "pass",
+        "note": "",
+        "output": "# Exercise validation\n\n- book: C:\\Users\\aaqui\\math-student-skills\\summa-mathematica\\differential-equations\n- issues: 0\n\nAll checks passed.\n"
+      }
+    ],
+    "D": {
+      "gate": "D",
+      "status": "pass",
+      "note": "",
+      "output": "## Tier A n-gram\n# Originality report\n\n**Book:** `differential-equations`\n\n## Warnings\n\n- WARNING: source-trench-elementary-differential-equations has no normalized text companion at C:\\Users\\aaqui\\math-student-skills\\sources\\differential-equations\\text\\trench-elementary-differential-equations.txt, skipping\n- WARNING: source-raisinghania-advanced-differential-equations has no normalized text companion at C:\\Users\\aaqui\\math-student-skills\\sources\\partial-differential-equations\\text\\raisinghania-advanced-differential-equations.txt, skipping\n- WARNING: source-mat-504-advanced-differential-equations-1 has no normalized text companion at C:\\Users\\aaqui\\math-student-skills\\sources\\advanced-ode-special-functions\\text\\mat-504-advanced-differential-equations-1.txt, skipping\n\n**Result: PASS** — no n-gram matches found.\n\nWARNING: source-trench-elementary-differential-equations has no normalized text companion at C:\\Users\\aaqui\\math-student-skills\\sources\\differential-equations\\text\\trench-elementary-differential-equations.txt, skipping\nWARNING: source-raisinghania-advanced-differential-equations has no normalized text companion at C:\\Users\\aaqui\\math-student-skills\\sources\\partial-differential-equations\\text\\raisinghania-advanced-differential-equations.txt, skipping\nWARNING: source-mat-504-advanced-differential-equations-1 has no normalized text companion at C:\\Users\\aaqui\\math-student-skills\\sources\\advanced-ode-special-functions\\text\\mat-504-advanced-differential-equations-1.txt, skipping\n\n## Tier B examples\n# Example originality report (Tier-B)\n\n**Book:** `differential-equations`\n\n## Cache warnings\n\n- WARNING: no example cache for trench-elementary-differential-equations\n- WARNING: no example cache for raisinghania-advanced-differential-equations\n- WARNING: no example cache for mat-504-advanced-differential-equations-1\n\n**Result: WARN** — 0 overlap(s), 3 missing cache(s).  Tier-B requires review when enabled.\n\nWARNING: no example cache for trench-elementary-differential-equations\nWARNING: no example cache for raisinghania-advanced-differential-equations\nWARNING: no example cache for mat-504-advanced-differential-equations-1\n"
+    },
+    "E": {
+      "gate": "E",
+      "status": "pass",
+      "note": "",
+      "output": "# Source coverage report\n\n- book: differential-equations\n- issues: 0\n\n| source | listed in book? | referenced by chapters | load-bearing covered? |\n|--------|----------------|----------------------|----------------------|\n| differential-equations-repo-derived | yes | yes | n/a |\n| trench-elementary-differential-equations | yes | yes | n/a |\n| raisinghania-advanced-differential-equations | yes | yes | n/a |\n| mat-504-advanced-differential-equations-1 | yes | yes | n/a |\n\n## Warnings\n- WARNING: no source-notes file found for family 'differential-equations' (expected differential-equations-source-notes.md); skipping load-bearing check\n\nAll checks passed.\n\nWARNING: no source-notes file found for family 'differential-equations' (expected differential-equations-source-notes.md); skipping load-bearing check\n"
+    },
+    "STYLE": {
+      "gate": "STYLE",
+      "status": "pass",
+      "note": "",
+      "output": "# Aquinas style validation\n\n- book: C:\\Users\\aaqui\\math-student-skills\\summa-mathematica\\differential-equations\n- issues: 0\n\nAll checks passed.\n"
+    },
+    "REPLACEMENT": {
+      "gate": "REPLACEMENT",
+      "status": "pass",
+      "note": "",
+      "output": "# Replacement audit\n\n- book: differential-equations\n- issues: 0\n\nAll replacement audit checks passed.\n"
+    }
+  }
+}

@@ -2,13 +2,12 @@
 
 score: 18/20
 
-- question form: explicit opening question.
-- objections: procedure-only, example-only, and edge-case objections are
-  addressed.
-- contrary: concise principle about object, hypotheses, construction, and
-  verification.
-- main answer: definitions/theorems precede examples.
-- replies: replies match all objections.
-- logical flow: topic concepts lead to method and verification.
+- question form: asks how to use phase plane analysis as a reliable method.
+- objections: compact-recipe, example-only, and optional-verification objections are answered.
+- contrary: reliability requires hypotheses, construction, data, interval, and verification.
+- main answer: chapter-specific definitions and theorems precede source map, examples, and verification.
+- replies: replies match the objections and the chapter failure modes.
+- logical flow: source scope leads to method, worked examples, figure-equivalent checks, exercises, and audit.
 - voice: impersonal mathematical exposition.
-- term control: Phase plane, nullclines, trajectories, equilibria are distinguished.
+- term control: autonomous system, nullcline, equilibrium, Jacobian, hyperbolic point, center, spiral, basin, nonhyperbolic caveat are named and kept distinct.
+- chapter-specific verification: Check arrows on both sides of nullclines and compare local motion with Jacobian eigen-directions.

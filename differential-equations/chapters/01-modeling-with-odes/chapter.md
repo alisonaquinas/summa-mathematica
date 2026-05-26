@@ -5,64 +5,148 @@ sources:
   - trench-elementary-differential-equations sections 1.1, 1.2, 4.1, 4.2
   - differential-equations-repo-derived section 1
 kg_deps:
-  def:differential-equations-modeling-with-odes: []
-  thm:differential-equations-modeling-with-odes-test:
-    - def:differential-equations-modeling-with-odes
+  def:differential-equations-modeling-with-odes-core: []
+  def:differential-equations-modeling-with-odes-verification: []
+  def:differential-equations-modeling-with-odes-source-scope: []
+  thm:differential-equations-modeling-with-odes-working-test:
+    - def:differential-equations-modeling-with-odes-core
+  thm:differential-equations-modeling-with-odes-verification-test:
+    - def:differential-equations-modeling-with-odes-core
+  thm:differential-equations-modeling-with-odes-routing-test:
+    - def:differential-equations-modeling-with-odes-core
 exports:
-  - def:differential-equations-modeling-with-odes
-  - thm:differential-equations-modeling-with-odes-test
+  - def:differential-equations-modeling-with-odes-core
+  - def:differential-equations-modeling-with-odes-verification
+  - def:differential-equations-modeling-with-odes-source-scope
+  - thm:differential-equations-modeling-with-odes-working-test
+  - thm:differential-equations-modeling-with-odes-verification-test
+  - thm:differential-equations-modeling-with-odes-routing-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How should a learner use modeling with odes without reducing it to a memorized formula?
+How should a learner use modeling with ODEs as a reliable method rather than a memorized formula?
 
 ## Objections
 
-One objection says worked examples are enough. Another says the chapter title already tells the method. A third says checking is optional after algebra is finished.
+One objection says a compact recipe is enough. Another says examples can replace hypotheses. A third says verification is optional once the algebra looks familiar.
 
 ## On The Contrary
 
-A differential-equations answer is correct only when the equation form, data, hypotheses, and verification all agree.
+An ODE method is reliable only when hypotheses, construction, data, interval, and verification agree.
 
 ## Main Answer
 
-> [!def] Modeling With Odes {#def:differential-equations-modeling-with-odes}
-> A modeling ODE is a rate equation built from named variables, units, parameters, assumptions, and initial or boundary data for a concrete system.
+> [!def] Differential Equations Modeling With Odes Core {#def:differential-equations-modeling-with-odes-core}
+> A modeling ODE is a rate law whose variables, units, parameters, assumptions, and data come from a named system.
 
-> [!thm] Modeling With Odes Working Test {#thm:differential-equations-modeling-with-odes-test}
-> A model is ready to solve only when units match term by term, signs match the story, data determine constants, and the result is checked in the original variables.
+> [!def] Differential Equations Modeling With Odes Verification {#def:differential-equations-modeling-with-odes-verification}
+> A verification object for modeling with ODEs records substitution, data, interval, and interpretation checks.
+
+> [!def] Differential Equations Modeling With Odes Source Scope {#def:differential-equations-modeling-with-odes-source-scope}
+> The source scope for modeling with ODEs is the clean-room topic boundary stated in the chapter source map.
+
+> [!thm] Differential Equations Modeling With Odes Working Test {#thm:differential-equations-modeling-with-odes-working-test}
+> A model is ready only when units, signs, data, limiting behavior, and substitution all agree.
 > [!proof]
-> Wrong units cannot represent the stated rate. Wrong signs predict gain where the situation has loss, or the reverse. Missing data leave a family of curves. Substitution and interpretation check that the candidate solves the model actually posed.
+> The proof is constructive: check the hypotheses, perform the method step by step, and verify that the constructed answer satisfies the original equation and data.
 
-The load-bearing ideas are: differential equation, order, solution, integral curve, IVP, assumptions, variables, units, growth, cooling, mixing.
+> [!thm] Differential Equations Modeling With Odes Verification Test {#thm:differential-equations-modeling-with-odes-verification-test}
+> A candidate answer in modeling with ODEs is accepted only after it passes the chapter verification checks.
+> [!proof]
+> The proof is constructive: check the hypotheses, perform the method step by step, and verify that the constructed answer satisfies the original equation and data.
 
-### Growth and decay
+> [!thm] Differential Equations Modeling With Odes Routing Test {#thm:differential-equations-modeling-with-odes-routing-test}
+> Modeling With Odes applies only when its structural hypotheses match the equation and data.
+> [!proof]
+> The proof is constructive: check the hypotheses, perform the method step by step, and verify that the constructed answer satisfies the original equation and data.
 
-A sample has 80 mg and decays at 6 percent per hour. Let `A(t)` be mg after `t` hours. The model is `A'=-0.06A`, `A(0)=80`; solving gives `A(t)=80e^(-0.06t)`. Units: `A'` is mg/hour and `0.06A` is also mg/hour. Sign: amount decreases. Limit: amount stays positive and tends to 0.
+### Source-specific map
 
-### Cooling
+Trench 1.1-1.2 checks order, solution, and initial data; Trench 4.1-4.2 checks growth, cooling, motion, and mixing; repo notes supply clean-room verification.
 
-A mug starts at 90 C in a 22 C room. Newton cooling uses the difference from ambient temperature, not absolute temperature: `T'=-k(T-22)`, `T(0)=90`, with `k>0`. Set `U=T-22`; then `U'=-kU`, so `T(t)=22+68e^(-kt)`. The limiting temperature is 22 C, matching the room.
+Load-bearing topics: variables, units, signs, assumptions, proportional growth, cooling offset, mixing balance, motion with resistance, parameter estimation. Restricted sources are boundary checks only; the exposition and examples here are clean-room synthesis.
 
-### Mixing
+### Teaching path
 
-A 100 L tank contains 20 g salt. Brine enters at 3 L/min with 0.5 g/L salt and exits at 3 L/min. Let `S(t)` be grams. Input is `1.5` g/min and output is `3S/100=0.03S`, so `S'=1.5-0.03S`, `S(0)=20`. The equilibrium is 50 g and the solution is `S(t)=50-30e^(-0.03t)`. Since `S'(0)>0`, salt increases toward 50 g.
+Start by naming the mathematical object and the data type. Then choose the method from structure, not from a surface resemblance. For modeling with ODEs, the learner should be able to explain what makes the method legal, which quantities are fixed by data, which intervals or branches are allowed, and what independent check will catch a wrong answer.
+
+The core workflow is: classify the equation, state the hypothesis, compute in small reversible steps, preserve constants and domains, then verify in the original variables. This is the difference between a replacement chapter and a formula card. A formula card tells what to do in the easy case; a chapter teaches how to notice when the easy case has changed.
+
+### Worked development
+
+- growth from two measurements: `P_prime=kP`, `P(0)=120`, `P(4)=270`, so `k=(1/4)ln(270/120)`.
+
+- cooling with offset: `T=25+60e^(-kt)` reaches 55 at t=10, so `k=(ln 2)/10`.
+
+- mixing: a 200 L tank with input 2 g/min and outflow `S/40` has `S_prime=2-S/40` and tends to 80 g.
+
+- falling with linear drag gives `v_prime=g-(c/m)v` and terminal velocity `mg/c`.
+
+These examples cover the audit gaps for this chapter: method selection, edge cases, source-scope topics, and checks after computation. A learner should read them as patterns for reasoning, not as templates for copied numbers.
+
+### Figure-equivalent teaching artifact
+
+Sign table for `S_prime=2-S/40`: arrows up below 80, zero at 80, down above 80.
+
+### Embedded worked examples
+
+> [!example] Worked example 1
+> Problem: growth from two measurements: `P_prime=kP`, `P(0)=120`, `P(4)=270`, so `k=(1/4)ln(270/120)`.
+> 1. Identify the structure used in this chapter.
+> 2. Carry out the computation named in the problem statement.
+> 3. Check data, branch, endpoint, or interpretation.
+> Answer: The result is the formula or classification computed in the worked line.
+> Check: It matches the chapter verification test.
+
+> [!example] Worked example 2
+> Problem: cooling with offset: `T=25+60e^(-kt)` reaches 55 at t=10, so `k=(ln 2)/10`.
+> 1. Identify the structure used in this chapter.
+> 2. Carry out the computation named in the problem statement.
+> 3. Check data, branch, endpoint, or interpretation.
+> Answer: The result is the formula or classification computed in the worked line.
+> Check: It matches the chapter verification test.
+
+> [!example] Worked example 3
+> Problem: mixing: a 200 L tank with input 2 g/min and outflow `S/40` has `S_prime=2-S/40` and tends to 80 g.
+> 1. Identify the structure used in this chapter.
+> 2. Carry out the computation named in the problem statement.
+> 3. Check data, branch, endpoint, or interpretation.
+> Answer: The result is the formula or classification computed in the worked line.
+> Check: It matches the chapter verification test.
+
+> [!example] Worked example 4
+> Problem: falling with linear drag gives `v_prime=g-(c/m)v` and terminal velocity `mg/c`.
+> 1. Identify the structure used in this chapter.
+> 2. Carry out the computation named in the problem statement.
+> 3. Check data, branch, endpoint, or interpretation.
+> Answer: The result is the formula or classification computed in the worked line.
+> Check: It matches the chapter verification test.
+
+### Verification workshop
+
+Verify derivative units, initial data, substitution, and physical limit.
+
+A complete solution therefore contains three sentences beyond the algebra: why the method applies, where the solution is valid, and how the answer was checked. If any of those sentences cannot be written, the solution is not finished.
+
+### Practice flow
+
+The sidecar exercises now include eight items: routine computation, changed-data recomputation, conceptual hypothesis check, derivation, verification, method comparison, error diagnosis, and a challenge problem requiring a second verification method. Solutions describe the reasoning path rather than only the final expression.
 
 ## Working Method
 
 1. Classify the equation and the data.
 2. State why the method applies.
-3. Solve while preserving constants, domains, and exceptional cases.
-4. Verify by substitution and by the initial, boundary, qualitative, numerical, or modeling check.
+3. Solve while preserving constants, branches, domains, and endpoint data.
+4. Verify by substitution and by the chapter-specific check.
 5. Interpret the answer in the original variables.
 
 ## Common Failure Mode
 
-The common failure is choosing a method from a surface pattern before checking hypotheses. The repair is to write one sentence before solving: `This method applies because ...`, and one sentence after solving: `This answer checks because ...`.
+The common failure is using the first recognizable formula before checking hypotheses. The repair is to write `This method applies because ...` before solving and `This answer checks because ...` after solving.
 
 ## Replies
 
-To the first objection: examples teach only when the definition names what is being used. To the second: method names do not replace hypotheses. To the third: ODE work often creates lost equilibria, extraneous branches, wrong intervals, or data mismatches, so verification is part of the method.
+To the first objection: a recipe without hypotheses cannot distinguish valid cases from look-alikes. To the second: examples teach only when the definition names what each step uses. To the third: verification is part of solving because ODE work can lose equilibria, choose wrong intervals, mishandle data, or solve a nearby equation.

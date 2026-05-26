@@ -2,20 +2,47 @@
   "chapter": "02-separable-equations",
   "definitions": [
     {
-      "id": "def:differential-equations-separable-equations",
+      "id": "def:differential-equations-separable-equations-core",
+      "deps": []
+    },
+    {
+      "id": "def:differential-equations-separable-equations-verification",
+      "deps": []
+    },
+    {
+      "id": "def:differential-equations-separable-equations-source-scope",
       "deps": []
     }
   ],
   "theorems": [
     {
-      "id": "thm:differential-equations-separable-equations-test",
+      "id": "thm:differential-equations-separable-equations-working-test",
       "deps": [
-        "def:differential-equations-separable-equations"
+        "def:differential-equations-separable-equations-core"
+      ]
+    },
+    {
+      "id": "thm:differential-equations-separable-equations-verification-test",
+      "deps": [
+        "def:differential-equations-separable-equations-core"
+      ]
+    },
+    {
+      "id": "thm:differential-equations-separable-equations-routing-test",
+      "deps": [
+        "def:differential-equations-separable-equations-core"
       ]
     }
   ],
+  "dependencies": [
+    "def:differential-equations-modeling-with-odes-core"
+  ],
   "exports": [
-    "def:differential-equations-separable-equations",
-    "thm:differential-equations-separable-equations-test"
+    "def:differential-equations-separable-equations-core",
+    "def:differential-equations-separable-equations-verification",
+    "def:differential-equations-separable-equations-source-scope",
+    "thm:differential-equations-separable-equations-working-test",
+    "thm:differential-equations-separable-equations-verification-test",
+    "thm:differential-equations-separable-equations-routing-test"
   ]
 }

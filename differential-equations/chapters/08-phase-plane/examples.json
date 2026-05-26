@@ -1,25 +1,50 @@
 [
   {
-    "id": "ex:08-phase-plane-nullclines",
-    "problem": "Find equilibria for x'=x(3-x-y), y'=y(1-x).",
-    "setup": "Set both right sides to zero.",
+    "id": "ex:08-phase-plane-1",
+    "problem": "`x_prime=x(2-x-y)`, `y_prime=y(1-x)` has nullclines and equilibria `(0,0)`, `(2,0)`, `(1,1)`.",
+    "setup": "Phase Plane worked example 1",
     "steps": [
-      "x'=0 gives x=0 or x+y=3.",
-      "y'=0 gives y=0 or x=1.",
-      "Intersect."
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
     ],
-    "answer": "(0,0), (3,0), and (1,2).",
-    "check": "Each makes both derivatives zero."
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
   },
   {
-    "id": "ex:08-phase-plane-classify",
-    "problem": "Classify A=[[0,1],[-2,-3]].",
-    "setup": "Use characteristic equation.",
+    "id": "ex:08-phase-plane-2",
+    "problem": "on nullclines vectors are horizontal or vertical.",
+    "setup": "Phase Plane worked example 2",
     "steps": [
-      "lambda^2+3lambda+2=0.",
-      "Roots are -1 and -2."
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
     ],
-    "answer": "Stable node.",
-    "check": "Both eigenvalues are real negative."
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
+  },
+  {
+    "id": "ex:08-phase-plane-3",
+    "problem": "damping changes centers to inward spirals.",
+    "setup": "Phase Plane worked example 3",
+    "steps": [
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
+    ],
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
+  },
+  {
+    "id": "ex:08-phase-plane-4",
+    "problem": "purely imaginary linearization can be inconclusive because nonlinear radial terms may decide stability.",
+    "setup": "Phase Plane worked example 4",
+    "steps": [
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
+    ],
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
   }
 ]

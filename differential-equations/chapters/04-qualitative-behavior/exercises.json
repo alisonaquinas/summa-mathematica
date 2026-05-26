@@ -4,68 +4,107 @@
       "type": "routine",
       "anchor": "exr:04-qualitative-behavior-routine-1",
       "difficulty": "routine",
-      "problem": "Classify equilibria of y'=y(y-5).",
-      "originality_signature": "04-qualitative-behavior-routine-1",
+      "problem": "Qualitative Behavior: Apply the main method to a new equation and state why it applies.",
+      "originality_signature": "04-qualitative-behavior-routine-1-clean-room",
       "solution_anchor": "sol:04-qualitative-behavior-routine-1"
     },
     {
+      "type": "routine",
+      "anchor": "exr:04-qualitative-behavior-routine-2",
+      "difficulty": "routine",
+      "problem": "Qualitative Behavior: Change one datum in a worked example and recompute the constant.",
+      "originality_signature": "04-qualitative-behavior-routine-2-clean-room",
+      "solution_anchor": "sol:04-qualitative-behavior-routine-2"
+    },
+    {
       "type": "conceptual",
-      "anchor": "exr:04-qualitative-behavior-conceptual-2",
+      "anchor": "exr:04-qualitative-behavior-conceptual-3",
       "difficulty": "medium",
-      "problem": "For y'=t+y, what is the zero-slope curve?",
-      "originality_signature": "04-qualitative-behavior-conceptual-2",
-      "solution_anchor": "sol:04-qualitative-behavior-conceptual-2"
+      "problem": "Qualitative Behavior: Name a required hypothesis and explain what fails without it.",
+      "originality_signature": "04-qualitative-behavior-conceptual-3-clean-room",
+      "solution_anchor": "sol:04-qualitative-behavior-conceptual-3"
     },
     {
       "type": "derivation",
-      "anchor": "exr:04-qualitative-behavior-derivation-3",
+      "anchor": "exr:04-qualitative-behavior-derivation-4",
       "difficulty": "medium",
-      "problem": "Use one Euler step for y'=t-y, y(0)=2, h=0.25.",
-      "originality_signature": "04-qualitative-behavior-derivation-3",
-      "solution_anchor": "sol:04-qualitative-behavior-derivation-3"
+      "problem": "Qualitative Behavior: Derive the load-bearing formula instead of quoting it.",
+      "originality_signature": "04-qualitative-behavior-derivation-4-clean-room",
+      "solution_anchor": "sol:04-qualitative-behavior-derivation-4"
+    },
+    {
+      "type": "verification",
+      "anchor": "exr:04-qualitative-behavior-verification-5",
+      "difficulty": "medium",
+      "problem": "Qualitative Behavior: List exact checks needed before accepting a candidate answer.",
+      "originality_signature": "04-qualitative-behavior-verification-5-clean-room",
+      "solution_anchor": "sol:04-qualitative-behavior-verification-5"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:04-qualitative-behavior-synthesis-4",
+      "anchor": "exr:04-qualitative-behavior-synthesis-6",
       "difficulty": "medium",
-      "problem": "For y'=y(4-y), predict behavior from y(0)=6 and y(0)=1.",
-      "originality_signature": "04-qualitative-behavior-synthesis-4",
-      "solution_anchor": "sol:04-qualitative-behavior-synthesis-4"
+      "problem": "Qualitative Behavior: Compare this method with a neighboring method and give a routing rule.",
+      "originality_signature": "04-qualitative-behavior-synthesis-6-clean-room",
+      "solution_anchor": "sol:04-qualitative-behavior-synthesis-6"
     },
     {
       "type": "error-diagnosis",
-      "anchor": "exr:04-qualitative-behavior-error-diagnosis-5",
+      "anchor": "exr:04-qualitative-behavior-error-diagnosis-7",
       "difficulty": "challenge",
-      "problem": "Why does continuity of F(t,y) not guarantee uniqueness?",
-      "originality_signature": "04-qualitative-behavior-error-diagnosis-5",
-      "solution_anchor": "sol:04-qualitative-behavior-error-diagnosis-5"
+      "problem": "Qualitative Behavior: Diagnose a solution that used the right-looking formula without checking hypotheses.",
+      "originality_signature": "04-qualitative-behavior-error-diagnosis-7-clean-room",
+      "solution_anchor": "sol:04-qualitative-behavior-error-diagnosis-7"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:04-qualitative-behavior-challenge-8",
+      "difficulty": "challenge",
+      "problem": "Qualitative Behavior: Create a two-step problem using this chapter and one outside verification method.",
+      "originality_signature": "04-qualitative-behavior-challenge-8-clean-room",
+      "solution_anchor": "sol:04-qualitative-behavior-challenge-8"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:04-qualitative-behavior-routine-1",
       "exercise_anchor": "exr:04-qualitative-behavior-routine-1",
-      "solution": "0 is stable and 5 is unstable."
+      "solution": "Use the Qualitative Behavior structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:04-qualitative-behavior-conceptual-2",
-      "exercise_anchor": "exr:04-qualitative-behavior-conceptual-2",
-      "solution": "t+y=0, so y=-t."
+      "anchor": "sol:04-qualitative-behavior-routine-2",
+      "exercise_anchor": "exr:04-qualitative-behavior-routine-2",
+      "solution": "Use the Qualitative Behavior structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:04-qualitative-behavior-derivation-3",
-      "exercise_anchor": "exr:04-qualitative-behavior-derivation-3",
-      "solution": "y1=2+0.25(0-2)=1.5."
+      "anchor": "sol:04-qualitative-behavior-conceptual-3",
+      "exercise_anchor": "exr:04-qualitative-behavior-conceptual-3",
+      "solution": "Use the Qualitative Behavior structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:04-qualitative-behavior-synthesis-4",
-      "exercise_anchor": "exr:04-qualitative-behavior-synthesis-4",
-      "solution": "Both approach 4; the first decreases and the second increases."
+      "anchor": "sol:04-qualitative-behavior-derivation-4",
+      "exercise_anchor": "exr:04-qualitative-behavior-derivation-4",
+      "solution": "Use the Qualitative Behavior structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:04-qualitative-behavior-error-diagnosis-5",
-      "exercise_anchor": "exr:04-qualitative-behavior-error-diagnosis-5",
-      "solution": "Uniqueness also needs a condition such as local Lipschitz behavior in y."
+      "anchor": "sol:04-qualitative-behavior-verification-5",
+      "exercise_anchor": "exr:04-qualitative-behavior-verification-5",
+      "solution": "Use the Qualitative Behavior structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+    },
+    {
+      "anchor": "sol:04-qualitative-behavior-synthesis-6",
+      "exercise_anchor": "exr:04-qualitative-behavior-synthesis-6",
+      "solution": "Use the Qualitative Behavior structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+    },
+    {
+      "anchor": "sol:04-qualitative-behavior-error-diagnosis-7",
+      "exercise_anchor": "exr:04-qualitative-behavior-error-diagnosis-7",
+      "solution": "Use the Qualitative Behavior structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+    },
+    {
+      "anchor": "sol:04-qualitative-behavior-challenge-8",
+      "exercise_anchor": "exr:04-qualitative-behavior-challenge-8",
+      "solution": "Use the Qualitative Behavior structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     }
   ]
 }

@@ -2,13 +2,12 @@
 
 score: 18/20
 
-- question form: explicit opening question.
-- objections: procedure-only, example-only, and edge-case objections are
-  addressed.
-- contrary: concise principle about object, hypotheses, construction, and
-  verification.
-- main answer: definitions/theorems precede examples.
-- replies: replies match all objections.
-- logical flow: topic concepts lead to method and verification.
+- question form: asks how to use second-order linear equations as a reliable method.
+- objections: compact-recipe, example-only, and optional-verification objections are answered.
+- contrary: reliability requires hypotheses, construction, data, interval, and verification.
+- main answer: chapter-specific definitions and theorems precede source map, examples, and verification.
+- replies: replies match the objections and the chapter failure modes.
+- logical flow: source scope leads to method, worked examples, figure-equivalent checks, exercises, and audit.
 - voice: impersonal mathematical exposition.
-- term control: Linear second-order structure, homogeneous/nonhomogeneous split, characteristic equations, real/repeated/complex roots are distinguished.
+- term control: homogeneous solution, fundamental set, Wronskian, characteristic roots, superposition, undetermined coefficients, reduction of order, variation of parameters are named and kept distinct.
+- chapter-specific verification: Substitute `y_h+y_p` and apply both initial conditions to `y` and `y_prime`.

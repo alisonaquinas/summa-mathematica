@@ -2,20 +2,47 @@
   "chapter": "06-forcing-and-resonance",
   "definitions": [
     {
-      "id": "def:differential-equations-forcing-and-resonance",
+      "id": "def:differential-equations-forcing-and-resonance-core",
+      "deps": []
+    },
+    {
+      "id": "def:differential-equations-forcing-and-resonance-verification",
+      "deps": []
+    },
+    {
+      "id": "def:differential-equations-forcing-and-resonance-source-scope",
       "deps": []
     }
   ],
   "theorems": [
     {
-      "id": "thm:differential-equations-forcing-and-resonance-test",
+      "id": "thm:differential-equations-forcing-and-resonance-working-test",
       "deps": [
-        "def:differential-equations-forcing-and-resonance"
+        "def:differential-equations-forcing-and-resonance-core"
+      ]
+    },
+    {
+      "id": "thm:differential-equations-forcing-and-resonance-verification-test",
+      "deps": [
+        "def:differential-equations-forcing-and-resonance-core"
+      ]
+    },
+    {
+      "id": "thm:differential-equations-forcing-and-resonance-routing-test",
+      "deps": [
+        "def:differential-equations-forcing-and-resonance-core"
       ]
     }
   ],
+  "dependencies": [
+    "def:differential-equations-modeling-with-odes-core"
+  ],
   "exports": [
-    "def:differential-equations-forcing-and-resonance",
-    "thm:differential-equations-forcing-and-resonance-test"
+    "def:differential-equations-forcing-and-resonance-core",
+    "def:differential-equations-forcing-and-resonance-verification",
+    "def:differential-equations-forcing-and-resonance-source-scope",
+    "thm:differential-equations-forcing-and-resonance-working-test",
+    "thm:differential-equations-forcing-and-resonance-verification-test",
+    "thm:differential-equations-forcing-and-resonance-routing-test"
   ]
 }

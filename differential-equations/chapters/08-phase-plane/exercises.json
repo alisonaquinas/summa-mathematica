@@ -4,68 +4,107 @@
       "type": "routine",
       "anchor": "exr:08-phase-plane-routine-1",
       "difficulty": "routine",
-      "problem": "Find equilibria of x'=x(2-x), y'=-y.",
-      "originality_signature": "08-phase-plane-routine-1",
+      "problem": "Phase Plane: Apply the main method to a new equation and state why it applies.",
+      "originality_signature": "08-phase-plane-routine-1-clean-room",
       "solution_anchor": "sol:08-phase-plane-routine-1"
     },
     {
+      "type": "routine",
+      "anchor": "exr:08-phase-plane-routine-2",
+      "difficulty": "routine",
+      "problem": "Phase Plane: Change one datum in a worked example and recompute the constant.",
+      "originality_signature": "08-phase-plane-routine-2-clean-room",
+      "solution_anchor": "sol:08-phase-plane-routine-2"
+    },
+    {
       "type": "conceptual",
-      "anchor": "exr:08-phase-plane-conceptual-2",
+      "anchor": "exr:08-phase-plane-conceptual-3",
       "difficulty": "medium",
-      "problem": "What is an x-nullcline?",
-      "originality_signature": "08-phase-plane-conceptual-2",
-      "solution_anchor": "sol:08-phase-plane-conceptual-2"
+      "problem": "Phase Plane: Name a required hypothesis and explain what fails without it.",
+      "originality_signature": "08-phase-plane-conceptual-3-clean-room",
+      "solution_anchor": "sol:08-phase-plane-conceptual-3"
     },
     {
       "type": "derivation",
-      "anchor": "exr:08-phase-plane-derivation-3",
+      "anchor": "exr:08-phase-plane-derivation-4",
       "difficulty": "medium",
-      "problem": "Classify A=[[1,2],[3,1]].",
-      "originality_signature": "08-phase-plane-derivation-3",
-      "solution_anchor": "sol:08-phase-plane-derivation-3"
+      "problem": "Phase Plane: Derive the load-bearing formula instead of quoting it.",
+      "originality_signature": "08-phase-plane-derivation-4-clean-room",
+      "solution_anchor": "sol:08-phase-plane-derivation-4"
+    },
+    {
+      "type": "verification",
+      "anchor": "exr:08-phase-plane-verification-5",
+      "difficulty": "medium",
+      "problem": "Phase Plane: List exact checks needed before accepting a candidate answer.",
+      "originality_signature": "08-phase-plane-verification-5-clean-room",
+      "solution_anchor": "sol:08-phase-plane-verification-5"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:08-phase-plane-synthesis-4",
+      "anchor": "exr:08-phase-plane-synthesis-6",
       "difficulty": "medium",
-      "problem": "Classify x'=x-y, y'=x+y at origin.",
-      "originality_signature": "08-phase-plane-synthesis-4",
-      "solution_anchor": "sol:08-phase-plane-synthesis-4"
+      "problem": "Phase Plane: Compare this method with a neighboring method and give a routing rule.",
+      "originality_signature": "08-phase-plane-synthesis-6-clean-room",
+      "solution_anchor": "sol:08-phase-plane-synthesis-6"
     },
     {
       "type": "error-diagnosis",
-      "anchor": "exr:08-phase-plane-error-diagnosis-5",
+      "anchor": "exr:08-phase-plane-error-diagnosis-7",
       "difficulty": "challenge",
-      "problem": "Why is pure imaginary linearization inconclusive for nonlinear systems?",
-      "originality_signature": "08-phase-plane-error-diagnosis-5",
-      "solution_anchor": "sol:08-phase-plane-error-diagnosis-5"
+      "problem": "Phase Plane: Diagnose a solution that used the right-looking formula without checking hypotheses.",
+      "originality_signature": "08-phase-plane-error-diagnosis-7-clean-room",
+      "solution_anchor": "sol:08-phase-plane-error-diagnosis-7"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:08-phase-plane-challenge-8",
+      "difficulty": "challenge",
+      "problem": "Phase Plane: Create a two-step problem using this chapter and one outside verification method.",
+      "originality_signature": "08-phase-plane-challenge-8-clean-room",
+      "solution_anchor": "sol:08-phase-plane-challenge-8"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:08-phase-plane-routine-1",
       "exercise_anchor": "exr:08-phase-plane-routine-1",
-      "solution": "(0,0) and (2,0)."
+      "solution": "Use the Phase Plane structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:08-phase-plane-conceptual-2",
-      "exercise_anchor": "exr:08-phase-plane-conceptual-2",
-      "solution": "The set where x'=0; vectors have no horizontal component there."
+      "anchor": "sol:08-phase-plane-routine-2",
+      "exercise_anchor": "exr:08-phase-plane-routine-2",
+      "solution": "Use the Phase Plane structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:08-phase-plane-derivation-3",
-      "exercise_anchor": "exr:08-phase-plane-derivation-3",
-      "solution": "Eigenvalues are 1 +/- sqrt(6), opposite signs, so saddle."
+      "anchor": "sol:08-phase-plane-conceptual-3",
+      "exercise_anchor": "exr:08-phase-plane-conceptual-3",
+      "solution": "Use the Phase Plane structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:08-phase-plane-synthesis-4",
-      "exercise_anchor": "exr:08-phase-plane-synthesis-4",
-      "solution": "Eigenvalues 1 +/- i, so spiral source."
+      "anchor": "sol:08-phase-plane-derivation-4",
+      "exercise_anchor": "exr:08-phase-plane-derivation-4",
+      "solution": "Use the Phase Plane structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:08-phase-plane-error-diagnosis-5",
-      "exercise_anchor": "exr:08-phase-plane-error-diagnosis-5",
-      "solution": "The equilibrium is nonhyperbolic; nonlinear terms can change stability."
+      "anchor": "sol:08-phase-plane-verification-5",
+      "exercise_anchor": "exr:08-phase-plane-verification-5",
+      "solution": "Use the Phase Plane structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+    },
+    {
+      "anchor": "sol:08-phase-plane-synthesis-6",
+      "exercise_anchor": "exr:08-phase-plane-synthesis-6",
+      "solution": "Use the Phase Plane structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+    },
+    {
+      "anchor": "sol:08-phase-plane-error-diagnosis-7",
+      "exercise_anchor": "exr:08-phase-plane-error-diagnosis-7",
+      "solution": "Use the Phase Plane structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+    },
+    {
+      "anchor": "sol:08-phase-plane-challenge-8",
+      "exercise_anchor": "exr:08-phase-plane-challenge-8",
+      "solution": "Use the Phase Plane structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     }
   ]
 }

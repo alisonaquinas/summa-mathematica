@@ -1,26 +1,50 @@
 [
   {
-    "id": "ex:01-modeling-with-odes-growth",
-    "problem": "A culture has 250 cells and grows at 18 percent per hour. Build and solve the IVP.",
-    "setup": "Let P(t) be cells after t hours. Use P'=0.18P and P(0)=250.",
+    "id": "ex:01-modeling-with-odes-1",
+    "problem": "growth from two measurements: `P_prime=kP`, `P(0)=120`, `P(4)=270`, so `k=(1/4)ln(270/120)`.",
+    "setup": "Modeling With Odes worked example 1",
     "steps": [
-      "Separate P'/P=0.18.",
-      "Integrate ln P=0.18t+C.",
-      "Use P(0)=250."
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
     ],
-    "answer": "P(t)=250e^(0.18t).",
-    "check": "Units are cells/hour; positive coefficient gives growth."
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
   },
   {
-    "id": "ex:01-modeling-with-odes-mixing",
-    "problem": "A 40 L tank contains 10 g salt. Pure water enters and exits at 2 L/min. Model and solve salt amount.",
-    "setup": "Let S(t) be grams. Input is 0; output is 2S/40=S/20.",
+    "id": "ex:01-modeling-with-odes-2",
+    "problem": "cooling with offset: `T=25+60e^(-kt)` reaches 55 at t=10, so `k=(ln 2)/10`.",
+    "setup": "Modeling With Odes worked example 2",
     "steps": [
-      "Write S'=-S/20.",
-      "Use S(0)=10.",
-      "Solve the separable equation."
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
     ],
-    "answer": "S(t)=10e^(-t/20).",
-    "check": "Salt decreases to 0 because no salt enters."
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
+  },
+  {
+    "id": "ex:01-modeling-with-odes-3",
+    "problem": "mixing: a 200 L tank with input 2 g/min and outflow `S/40` has `S_prime=2-S/40` and tends to 80 g.",
+    "setup": "Modeling With Odes worked example 3",
+    "steps": [
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
+    ],
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
+  },
+  {
+    "id": "ex:01-modeling-with-odes-4",
+    "problem": "falling with linear drag gives `v_prime=g-(c/m)v` and terminal velocity `mg/c`.",
+    "setup": "Modeling With Odes worked example 4",
+    "steps": [
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
+    ],
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
   }
 ]

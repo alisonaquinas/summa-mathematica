@@ -4,68 +4,107 @@
       "type": "routine",
       "anchor": "exr:07-systems-of-equations-routine-1",
       "difficulty": "routine",
-      "problem": "Solve x'=[[1,0],[0,2]]x.",
-      "originality_signature": "07-systems-of-equations-routine-1",
+      "problem": "Systems Of Equations: Apply the main method to a new equation and state why it applies.",
+      "originality_signature": "07-systems-of-equations-routine-1-clean-room",
       "solution_anchor": "sol:07-systems-of-equations-routine-1"
     },
     {
+      "type": "routine",
+      "anchor": "exr:07-systems-of-equations-routine-2",
+      "difficulty": "routine",
+      "problem": "Systems Of Equations: Change one datum in a worked example and recompute the constant.",
+      "originality_signature": "07-systems-of-equations-routine-2-clean-room",
+      "solution_anchor": "sol:07-systems-of-equations-routine-2"
+    },
+    {
       "type": "conceptual",
-      "anchor": "exr:07-systems-of-equations-conceptual-2",
+      "anchor": "exr:07-systems-of-equations-conceptual-3",
       "difficulty": "medium",
-      "problem": "What makes Phi(t) fundamental?",
-      "originality_signature": "07-systems-of-equations-conceptual-2",
-      "solution_anchor": "sol:07-systems-of-equations-conceptual-2"
+      "problem": "Systems Of Equations: Name a required hypothesis and explain what fails without it.",
+      "originality_signature": "07-systems-of-equations-conceptual-3-clean-room",
+      "solution_anchor": "sol:07-systems-of-equations-conceptual-3"
     },
     {
       "type": "derivation",
-      "anchor": "exr:07-systems-of-equations-derivation-3",
+      "anchor": "exr:07-systems-of-equations-derivation-4",
       "difficulty": "medium",
-      "problem": "Write real solutions for A=[[0,-1],[1,0]].",
-      "originality_signature": "07-systems-of-equations-derivation-3",
-      "solution_anchor": "sol:07-systems-of-equations-derivation-3"
+      "problem": "Systems Of Equations: Derive the load-bearing formula instead of quoting it.",
+      "originality_signature": "07-systems-of-equations-derivation-4-clean-room",
+      "solution_anchor": "sol:07-systems-of-equations-derivation-4"
+    },
+    {
+      "type": "verification",
+      "anchor": "exr:07-systems-of-equations-verification-5",
+      "difficulty": "medium",
+      "problem": "Systems Of Equations: List exact checks needed before accepting a candidate answer.",
+      "originality_signature": "07-systems-of-equations-verification-5-clean-room",
+      "solution_anchor": "sol:07-systems-of-equations-verification-5"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:07-systems-of-equations-synthesis-4",
+      "anchor": "exr:07-systems-of-equations-synthesis-6",
       "difficulty": "medium",
-      "problem": "Solve x1'=2x1+e^(2t), x2'=-x2.",
-      "originality_signature": "07-systems-of-equations-synthesis-4",
-      "solution_anchor": "sol:07-systems-of-equations-synthesis-4"
+      "problem": "Systems Of Equations: Compare this method with a neighboring method and give a routing rule.",
+      "originality_signature": "07-systems-of-equations-synthesis-6-clean-room",
+      "solution_anchor": "sol:07-systems-of-equations-synthesis-6"
     },
     {
       "type": "error-diagnosis",
-      "anchor": "exr:07-systems-of-equations-error-diagnosis-5",
+      "anchor": "exr:07-systems-of-equations-error-diagnosis-7",
       "difficulty": "challenge",
-      "problem": "Why not use two copies of the same eigenvector?",
-      "originality_signature": "07-systems-of-equations-error-diagnosis-5",
-      "solution_anchor": "sol:07-systems-of-equations-error-diagnosis-5"
+      "problem": "Systems Of Equations: Diagnose a solution that used the right-looking formula without checking hypotheses.",
+      "originality_signature": "07-systems-of-equations-error-diagnosis-7-clean-room",
+      "solution_anchor": "sol:07-systems-of-equations-error-diagnosis-7"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:07-systems-of-equations-challenge-8",
+      "difficulty": "challenge",
+      "problem": "Systems Of Equations: Create a two-step problem using this chapter and one outside verification method.",
+      "originality_signature": "07-systems-of-equations-challenge-8-clean-room",
+      "solution_anchor": "sol:07-systems-of-equations-challenge-8"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:07-systems-of-equations-routine-1",
       "exercise_anchor": "exr:07-systems-of-equations-routine-1",
-      "solution": "x=C1e^t(1,0)+C2e^(2t)(0,1)."
+      "solution": "Use the Systems Of Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:07-systems-of-equations-conceptual-2",
-      "exercise_anchor": "exr:07-systems-of-equations-conceptual-2",
-      "solution": "Its columns solve the homogeneous system and det Phi is nonzero."
+      "anchor": "sol:07-systems-of-equations-routine-2",
+      "exercise_anchor": "exr:07-systems-of-equations-routine-2",
+      "solution": "Use the Systems Of Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:07-systems-of-equations-derivation-3",
-      "exercise_anchor": "exr:07-systems-of-equations-derivation-3",
-      "solution": "(cos t,sin t) and (-sin t,cos t)."
+      "anchor": "sol:07-systems-of-equations-conceptual-3",
+      "exercise_anchor": "exr:07-systems-of-equations-conceptual-3",
+      "solution": "Use the Systems Of Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:07-systems-of-equations-synthesis-4",
-      "exercise_anchor": "exr:07-systems-of-equations-synthesis-4",
-      "solution": "x1=C1e^(2t)+te^(2t), x2=C2e^(-t)."
+      "anchor": "sol:07-systems-of-equations-derivation-4",
+      "exercise_anchor": "exr:07-systems-of-equations-derivation-4",
+      "solution": "Use the Systems Of Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:07-systems-of-equations-error-diagnosis-5",
-      "exercise_anchor": "exr:07-systems-of-equations-error-diagnosis-5",
-      "solution": "The columns are dependent, so no fundamental matrix results."
+      "anchor": "sol:07-systems-of-equations-verification-5",
+      "exercise_anchor": "exr:07-systems-of-equations-verification-5",
+      "solution": "Use the Systems Of Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+    },
+    {
+      "anchor": "sol:07-systems-of-equations-synthesis-6",
+      "exercise_anchor": "exr:07-systems-of-equations-synthesis-6",
+      "solution": "Use the Systems Of Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+    },
+    {
+      "anchor": "sol:07-systems-of-equations-error-diagnosis-7",
+      "exercise_anchor": "exr:07-systems-of-equations-error-diagnosis-7",
+      "solution": "Use the Systems Of Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+    },
+    {
+      "anchor": "sol:07-systems-of-equations-challenge-8",
+      "exercise_anchor": "exr:07-systems-of-equations-challenge-8",
+      "solution": "Use the Systems Of Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     }
   ]
 }

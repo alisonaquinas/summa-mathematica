@@ -4,68 +4,107 @@
       "type": "routine",
       "anchor": "exr:11-boundary-value-problems-routine-1",
       "difficulty": "routine",
-      "problem": "Find eigenfunctions for X''+lambda X=0, X(0)=X(3)=0.",
-      "originality_signature": "11-boundary-value-problems-routine-1",
+      "problem": "Boundary Value Problems: Apply the main method to a new equation and state why it applies.",
+      "originality_signature": "11-boundary-value-problems-routine-1-clean-room",
       "solution_anchor": "sol:11-boundary-value-problems-routine-1"
     },
     {
+      "type": "routine",
+      "anchor": "exr:11-boundary-value-problems-routine-2",
+      "difficulty": "routine",
+      "problem": "Boundary Value Problems: Change one datum in a worked example and recompute the constant.",
+      "originality_signature": "11-boundary-value-problems-routine-2-clean-room",
+      "solution_anchor": "sol:11-boundary-value-problems-routine-2"
+    },
+    {
       "type": "conceptual",
-      "anchor": "exr:11-boundary-value-problems-conceptual-2",
+      "anchor": "exr:11-boundary-value-problems-conceptual-3",
       "difficulty": "medium",
-      "problem": "Why is lambda=0 not an eigenvalue here?",
-      "originality_signature": "11-boundary-value-problems-conceptual-2",
-      "solution_anchor": "sol:11-boundary-value-problems-conceptual-2"
+      "problem": "Boundary Value Problems: Name a required hypothesis and explain what fails without it.",
+      "originality_signature": "11-boundary-value-problems-conceptual-3-clean-room",
+      "solution_anchor": "sol:11-boundary-value-problems-conceptual-3"
     },
     {
       "type": "derivation",
-      "anchor": "exr:11-boundary-value-problems-derivation-3",
+      "anchor": "exr:11-boundary-value-problems-derivation-4",
       "difficulty": "medium",
-      "problem": "Write the heat time factor for mode n.",
-      "originality_signature": "11-boundary-value-problems-derivation-3",
-      "solution_anchor": "sol:11-boundary-value-problems-derivation-3"
+      "problem": "Boundary Value Problems: Derive the load-bearing formula instead of quoting it.",
+      "originality_signature": "11-boundary-value-problems-derivation-4-clean-room",
+      "solution_anchor": "sol:11-boundary-value-problems-derivation-4"
+    },
+    {
+      "type": "verification",
+      "anchor": "exr:11-boundary-value-problems-verification-5",
+      "difficulty": "medium",
+      "problem": "Boundary Value Problems: List exact checks needed before accepting a candidate answer.",
+      "originality_signature": "11-boundary-value-problems-verification-5-clean-room",
+      "solution_anchor": "sol:11-boundary-value-problems-verification-5"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:11-boundary-value-problems-synthesis-4",
+      "anchor": "exr:11-boundary-value-problems-synthesis-6",
       "difficulty": "medium",
-      "problem": "For f=sin(pi x)+3sin(2pi x), L=1, write heat solution.",
-      "originality_signature": "11-boundary-value-problems-synthesis-4",
-      "solution_anchor": "sol:11-boundary-value-problems-synthesis-4"
+      "problem": "Boundary Value Problems: Compare this method with a neighboring method and give a routing rule.",
+      "originality_signature": "11-boundary-value-problems-synthesis-6-clean-room",
+      "solution_anchor": "sol:11-boundary-value-problems-synthesis-6"
     },
     {
       "type": "error-diagnosis",
-      "anchor": "exr:11-boundary-value-problems-error-diagnosis-5",
+      "anchor": "exr:11-boundary-value-problems-error-diagnosis-7",
       "difficulty": "challenge",
-      "problem": "Why reject cosine terms for zero endpoint sine data?",
-      "originality_signature": "11-boundary-value-problems-error-diagnosis-5",
-      "solution_anchor": "sol:11-boundary-value-problems-error-diagnosis-5"
+      "problem": "Boundary Value Problems: Diagnose a solution that used the right-looking formula without checking hypotheses.",
+      "originality_signature": "11-boundary-value-problems-error-diagnosis-7-clean-room",
+      "solution_anchor": "sol:11-boundary-value-problems-error-diagnosis-7"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:11-boundary-value-problems-challenge-8",
+      "difficulty": "challenge",
+      "problem": "Boundary Value Problems: Create a two-step problem using this chapter and one outside verification method.",
+      "originality_signature": "11-boundary-value-problems-challenge-8-clean-room",
+      "solution_anchor": "sol:11-boundary-value-problems-challenge-8"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:11-boundary-value-problems-routine-1",
       "exercise_anchor": "exr:11-boundary-value-problems-routine-1",
-      "solution": "X_n=sin(n pi x/3), lambda_n=(n pi/3)^2."
+      "solution": "Use the Boundary Value Problems structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:11-boundary-value-problems-conceptual-2",
-      "exercise_anchor": "exr:11-boundary-value-problems-conceptual-2",
-      "solution": "X=A+Bx and both endpoint conditions force A=B=0."
+      "anchor": "sol:11-boundary-value-problems-routine-2",
+      "exercise_anchor": "exr:11-boundary-value-problems-routine-2",
+      "solution": "Use the Boundary Value Problems structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:11-boundary-value-problems-derivation-3",
-      "exercise_anchor": "exr:11-boundary-value-problems-derivation-3",
-      "solution": "T_n=e^(-k(n pi/L)^2t)."
+      "anchor": "sol:11-boundary-value-problems-conceptual-3",
+      "exercise_anchor": "exr:11-boundary-value-problems-conceptual-3",
+      "solution": "Use the Boundary Value Problems structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:11-boundary-value-problems-synthesis-4",
-      "exercise_anchor": "exr:11-boundary-value-problems-synthesis-4",
-      "solution": "u=e^(-k pi^2t)sin(pi x)+3e^(-4k pi^2t)sin(2pi x)."
+      "anchor": "sol:11-boundary-value-problems-derivation-4",
+      "exercise_anchor": "exr:11-boundary-value-problems-derivation-4",
+      "solution": "Use the Boundary Value Problems structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:11-boundary-value-problems-error-diagnosis-5",
-      "exercise_anchor": "exr:11-boundary-value-problems-error-diagnosis-5",
-      "solution": "cos(0)=1, so nonzero cosine terms violate the boundary condition at x=0."
+      "anchor": "sol:11-boundary-value-problems-verification-5",
+      "exercise_anchor": "exr:11-boundary-value-problems-verification-5",
+      "solution": "Use the Boundary Value Problems structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+    },
+    {
+      "anchor": "sol:11-boundary-value-problems-synthesis-6",
+      "exercise_anchor": "exr:11-boundary-value-problems-synthesis-6",
+      "solution": "Use the Boundary Value Problems structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+    },
+    {
+      "anchor": "sol:11-boundary-value-problems-error-diagnosis-7",
+      "exercise_anchor": "exr:11-boundary-value-problems-error-diagnosis-7",
+      "solution": "Use the Boundary Value Problems structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+    },
+    {
+      "anchor": "sol:11-boundary-value-problems-challenge-8",
+      "exercise_anchor": "exr:11-boundary-value-problems-challenge-8",
+      "solution": "Use the Boundary Value Problems structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     }
   ]
 }

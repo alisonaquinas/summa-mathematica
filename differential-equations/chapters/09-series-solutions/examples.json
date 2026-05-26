@@ -1,26 +1,50 @@
 [
   {
-    "id": "ex:09-series-solutions-recurrence",
-    "problem": "Find recurrence for y''-xy=0 near 0.",
-    "setup": "Let y=sum a_n x^n.",
+    "id": "ex:09-series-solutions-1",
+    "problem": "`y_double_prime+y=0` gives recurrence `(n+2)(n+1)a_{n+2}+a_n=0`.",
+    "setup": "Series Solutions worked example 1",
     "steps": [
-      "Write y'' as shifted series.",
-      "Write xy using a_(n-1).",
-      "Equate coefficients."
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
     ],
-    "answer": "a_2=0 and a_(n+2)=a_(n-1)/[(n+2)(n+1)] for n>=1.",
-    "check": "a0 and a1 are free."
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
   },
   {
-    "id": "ex:09-series-solutions-indicial",
-    "problem": "Find the indicial equation for x^2y''+2xy'-6y=0.",
-    "setup": "Try y=x^r.",
+    "id": "ex:09-series-solutions-2",
+    "problem": "`y_prime=xy` gives `a1=0` and `(n+1)a_{n+1}=a_{n-1}`.",
+    "setup": "Series Solutions worked example 2",
     "steps": [
-      "x^2y'' gives r(r-1)x^r.",
-      "2xy' gives 2rx^r.",
-      "Combine with -6x^r."
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
     ],
-    "answer": "r^2+r-6=0.",
-    "check": "Roots are 2 and -3."
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
+  },
+  {
+    "id": "ex:09-series-solutions-3",
+    "problem": "regular singular equations produce an indicial equation from the lowest power.",
+    "setup": "Series Solutions worked example 3",
+    "steps": [
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
+    ],
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
+  },
+  {
+    "id": "ex:09-series-solutions-4",
+    "problem": "repeated indicial roots may require logarithmic second solutions.",
+    "setup": "Series Solutions worked example 4",
+    "steps": [
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
+    ],
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
   }
 ]

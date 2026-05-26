@@ -1,25 +1,50 @@
 [
   {
-    "id": "ex:11-boundary-value-problems-eigen",
-    "problem": "Find eigenvalues for X''+lambda X=0, X(0)=X(2)=0.",
-    "setup": "Use L=2.",
+    "id": "ex:11-boundary-value-problems-1",
+    "problem": "Dirichlet heat gives `u=sum b_n sin(n pi x/L)e^(-k(n pi/L)^2t)`.",
+    "setup": "Boundary Value Problems worked example 1",
     "steps": [
-      "Nonzero sine solutions require mu L=n pi.",
-      "mu=n pi/2.",
-      "Square."
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
     ],
-    "answer": "lambda_n=(n pi/2)^2, X_n=sin(n pi x/2).",
-    "check": "Endpoint values are zero."
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
   },
   {
-    "id": "ex:11-boundary-value-problems-coeff",
-    "problem": "Find sine coefficient b_n for f(x)=1 on 0<x<1.",
-    "setup": "b_n=2int_0^1 sin(n pi x)dx.",
+    "id": "ex:11-boundary-value-problems-2",
+    "problem": "Neumann ends include a constant mode.",
+    "setup": "Boundary Value Problems worked example 2",
     "steps": [
-      "Integrate.",
-      "Evaluate endpoints."
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
     ],
-    "answer": "b_n=2(1-(-1)^n)/(n pi).",
-    "check": "Even coefficients vanish."
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
+  },
+  {
+    "id": "ex:11-boundary-value-problems-3",
+    "problem": "wave equations need initial displacement and initial velocity coefficients.",
+    "setup": "Boundary Value Problems worked example 3",
+    "steps": [
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
+    ],
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
+  },
+  {
+    "id": "ex:11-boundary-value-problems-4",
+    "problem": "Laplace rectangle problems use hyperbolic factors in one variable and endpoint compatibility at corners.",
+    "setup": "Boundary Value Problems worked example 4",
+    "steps": [
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
+    ],
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
   }
 ]

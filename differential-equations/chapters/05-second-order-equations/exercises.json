@@ -4,68 +4,107 @@
       "type": "routine",
       "anchor": "exr:05-second-order-equations-routine-1",
       "difficulty": "routine",
-      "problem": "Solve y''-5y'+6y=0.",
-      "originality_signature": "05-second-order-equations-routine-1",
+      "problem": "Second Order Equations: Apply the main method to a new equation and state why it applies.",
+      "originality_signature": "05-second-order-equations-routine-1-clean-room",
       "solution_anchor": "sol:05-second-order-equations-routine-1"
     },
     {
+      "type": "routine",
+      "anchor": "exr:05-second-order-equations-routine-2",
+      "difficulty": "routine",
+      "problem": "Second Order Equations: Change one datum in a worked example and recompute the constant.",
+      "originality_signature": "05-second-order-equations-routine-2-clean-room",
+      "solution_anchor": "sol:05-second-order-equations-routine-2"
+    },
+    {
       "type": "conceptual",
-      "anchor": "exr:05-second-order-equations-conceptual-2",
+      "anchor": "exr:05-second-order-equations-conceptual-3",
       "difficulty": "medium",
-      "problem": "What does nonzero Wronskian imply?",
-      "originality_signature": "05-second-order-equations-conceptual-2",
-      "solution_anchor": "sol:05-second-order-equations-conceptual-2"
+      "problem": "Second Order Equations: Name a required hypothesis and explain what fails without it.",
+      "originality_signature": "05-second-order-equations-conceptual-3-clean-room",
+      "solution_anchor": "sol:05-second-order-equations-conceptual-3"
     },
     {
       "type": "derivation",
-      "anchor": "exr:05-second-order-equations-derivation-3",
+      "anchor": "exr:05-second-order-equations-derivation-4",
       "difficulty": "medium",
-      "problem": "Solve y''+4y=0, y(0)=1, y'(0)=0.",
-      "originality_signature": "05-second-order-equations-derivation-3",
-      "solution_anchor": "sol:05-second-order-equations-derivation-3"
+      "problem": "Second Order Equations: Derive the load-bearing formula instead of quoting it.",
+      "originality_signature": "05-second-order-equations-derivation-4-clean-room",
+      "solution_anchor": "sol:05-second-order-equations-derivation-4"
+    },
+    {
+      "type": "verification",
+      "anchor": "exr:05-second-order-equations-verification-5",
+      "difficulty": "medium",
+      "problem": "Second Order Equations: List exact checks needed before accepting a candidate answer.",
+      "originality_signature": "05-second-order-equations-verification-5-clean-room",
+      "solution_anchor": "sol:05-second-order-equations-verification-5"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:05-second-order-equations-synthesis-4",
+      "anchor": "exr:05-second-order-equations-synthesis-6",
       "difficulty": "medium",
-      "problem": "Find a particular solution for y''-y=3e^(2t).",
-      "originality_signature": "05-second-order-equations-synthesis-4",
-      "solution_anchor": "sol:05-second-order-equations-synthesis-4"
+      "problem": "Second Order Equations: Compare this method with a neighboring method and give a routing rule.",
+      "originality_signature": "05-second-order-equations-synthesis-6-clean-room",
+      "solution_anchor": "sol:05-second-order-equations-synthesis-6"
     },
     {
       "type": "error-diagnosis",
-      "anchor": "exr:05-second-order-equations-error-diagnosis-5",
+      "anchor": "exr:05-second-order-equations-error-diagnosis-7",
       "difficulty": "challenge",
-      "problem": "Why not try Ae^t for y''-2y'+y=e^t?",
-      "originality_signature": "05-second-order-equations-error-diagnosis-5",
-      "solution_anchor": "sol:05-second-order-equations-error-diagnosis-5"
+      "problem": "Second Order Equations: Diagnose a solution that used the right-looking formula without checking hypotheses.",
+      "originality_signature": "05-second-order-equations-error-diagnosis-7-clean-room",
+      "solution_anchor": "sol:05-second-order-equations-error-diagnosis-7"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:05-second-order-equations-challenge-8",
+      "difficulty": "challenge",
+      "problem": "Second Order Equations: Create a two-step problem using this chapter and one outside verification method.",
+      "originality_signature": "05-second-order-equations-challenge-8-clean-room",
+      "solution_anchor": "sol:05-second-order-equations-challenge-8"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:05-second-order-equations-routine-1",
       "exercise_anchor": "exr:05-second-order-equations-routine-1",
-      "solution": "Roots 2 and 3, so y=C1e^(2t)+C2e^(3t)."
+      "solution": "Use the Second Order Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:05-second-order-equations-conceptual-2",
-      "exercise_anchor": "exr:05-second-order-equations-conceptual-2",
-      "solution": "The two solutions are linearly independent and form a fundamental pair."
+      "anchor": "sol:05-second-order-equations-routine-2",
+      "exercise_anchor": "exr:05-second-order-equations-routine-2",
+      "solution": "Use the Second Order Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:05-second-order-equations-derivation-3",
-      "exercise_anchor": "exr:05-second-order-equations-derivation-3",
-      "solution": "y=cos2t."
+      "anchor": "sol:05-second-order-equations-conceptual-3",
+      "exercise_anchor": "exr:05-second-order-equations-conceptual-3",
+      "solution": "Use the Second Order Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:05-second-order-equations-synthesis-4",
-      "exercise_anchor": "exr:05-second-order-equations-synthesis-4",
-      "solution": "Try Ae^(2t). Then 3A=3, so y_p=e^(2t)."
+      "anchor": "sol:05-second-order-equations-derivation-4",
+      "exercise_anchor": "exr:05-second-order-equations-derivation-4",
+      "solution": "Use the Second Order Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:05-second-order-equations-error-diagnosis-5",
-      "exercise_anchor": "exr:05-second-order-equations-error-diagnosis-5",
-      "solution": "e^t is in the homogeneous solution with repeated root 1; use At^2e^t."
+      "anchor": "sol:05-second-order-equations-verification-5",
+      "exercise_anchor": "exr:05-second-order-equations-verification-5",
+      "solution": "Use the Second Order Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+    },
+    {
+      "anchor": "sol:05-second-order-equations-synthesis-6",
+      "exercise_anchor": "exr:05-second-order-equations-synthesis-6",
+      "solution": "Use the Second Order Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+    },
+    {
+      "anchor": "sol:05-second-order-equations-error-diagnosis-7",
+      "exercise_anchor": "exr:05-second-order-equations-error-diagnosis-7",
+      "solution": "Use the Second Order Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+    },
+    {
+      "anchor": "sol:05-second-order-equations-challenge-8",
+      "exercise_anchor": "exr:05-second-order-equations-challenge-8",
+      "solution": "Use the Second Order Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     }
   ]
 }

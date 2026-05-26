@@ -2,20 +2,47 @@
   "chapter": "10-laplace-transform",
   "definitions": [
     {
-      "id": "def:differential-equations-laplace-transform",
+      "id": "def:differential-equations-laplace-transform-core",
+      "deps": []
+    },
+    {
+      "id": "def:differential-equations-laplace-transform-verification",
+      "deps": []
+    },
+    {
+      "id": "def:differential-equations-laplace-transform-source-scope",
       "deps": []
     }
   ],
   "theorems": [
     {
-      "id": "thm:differential-equations-laplace-transform-test",
+      "id": "thm:differential-equations-laplace-transform-working-test",
       "deps": [
-        "def:differential-equations-laplace-transform"
+        "def:differential-equations-laplace-transform-core"
+      ]
+    },
+    {
+      "id": "thm:differential-equations-laplace-transform-verification-test",
+      "deps": [
+        "def:differential-equations-laplace-transform-core"
+      ]
+    },
+    {
+      "id": "thm:differential-equations-laplace-transform-routing-test",
+      "deps": [
+        "def:differential-equations-laplace-transform-core"
       ]
     }
   ],
+  "dependencies": [
+    "def:differential-equations-modeling-with-odes-core"
+  ],
   "exports": [
-    "def:differential-equations-laplace-transform",
-    "thm:differential-equations-laplace-transform-test"
+    "def:differential-equations-laplace-transform-core",
+    "def:differential-equations-laplace-transform-verification",
+    "def:differential-equations-laplace-transform-source-scope",
+    "thm:differential-equations-laplace-transform-working-test",
+    "thm:differential-equations-laplace-transform-verification-test",
+    "thm:differential-equations-laplace-transform-routing-test"
   ]
 }

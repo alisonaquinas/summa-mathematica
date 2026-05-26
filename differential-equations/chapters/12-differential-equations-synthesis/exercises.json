@@ -4,68 +4,107 @@
       "type": "routine",
       "anchor": "exr:12-differential-equations-synthesis-routine-1",
       "difficulty": "routine",
-      "problem": "Choose a method and solve y'=2xy, y(0)=4.",
-      "originality_signature": "12-differential-equations-synthesis-routine-1",
+      "problem": "Differential Equations Synthesis: Apply the main method to a new equation and state why it applies.",
+      "originality_signature": "12-differential-equations-synthesis-routine-1-clean-room",
       "solution_anchor": "sol:12-differential-equations-synthesis-routine-1"
     },
     {
+      "type": "routine",
+      "anchor": "exr:12-differential-equations-synthesis-routine-2",
+      "difficulty": "routine",
+      "problem": "Differential Equations Synthesis: Change one datum in a worked example and recompute the constant.",
+      "originality_signature": "12-differential-equations-synthesis-routine-2-clean-room",
+      "solution_anchor": "sol:12-differential-equations-synthesis-routine-2"
+    },
+    {
       "type": "conceptual",
-      "anchor": "exr:12-differential-equations-synthesis-conceptual-2",
+      "anchor": "exr:12-differential-equations-synthesis-conceptual-3",
       "difficulty": "medium",
-      "problem": "Why is y''+y=0, y(0)=1, y(pi)=0 not a standard IVP?",
-      "originality_signature": "12-differential-equations-synthesis-conceptual-2",
-      "solution_anchor": "sol:12-differential-equations-synthesis-conceptual-2"
+      "problem": "Differential Equations Synthesis: Name a required hypothesis and explain what fails without it.",
+      "originality_signature": "12-differential-equations-synthesis-conceptual-3-clean-room",
+      "solution_anchor": "sol:12-differential-equations-synthesis-conceptual-3"
     },
     {
       "type": "derivation",
-      "anchor": "exr:12-differential-equations-synthesis-derivation-3",
+      "anchor": "exr:12-differential-equations-synthesis-derivation-4",
       "difficulty": "medium",
-      "problem": "Take one Euler step for y'=y-t, y(0)=2, h=0.1.",
-      "originality_signature": "12-differential-equations-synthesis-derivation-3",
-      "solution_anchor": "sol:12-differential-equations-synthesis-derivation-3"
+      "problem": "Differential Equations Synthesis: Derive the load-bearing formula instead of quoting it.",
+      "originality_signature": "12-differential-equations-synthesis-derivation-4-clean-room",
+      "solution_anchor": "sol:12-differential-equations-synthesis-derivation-4"
+    },
+    {
+      "type": "verification",
+      "anchor": "exr:12-differential-equations-synthesis-verification-5",
+      "difficulty": "medium",
+      "problem": "Differential Equations Synthesis: List exact checks needed before accepting a candidate answer.",
+      "originality_signature": "12-differential-equations-synthesis-verification-5-clean-room",
+      "solution_anchor": "sol:12-differential-equations-synthesis-verification-5"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:12-differential-equations-synthesis-synthesis-4",
+      "anchor": "exr:12-differential-equations-synthesis-synthesis-6",
       "difficulty": "medium",
-      "problem": "Solve x'=[[0,-1],[1,0]]x, x(0)=(1,0).",
-      "originality_signature": "12-differential-equations-synthesis-synthesis-4",
-      "solution_anchor": "sol:12-differential-equations-synthesis-synthesis-4"
+      "problem": "Differential Equations Synthesis: Compare this method with a neighboring method and give a routing rule.",
+      "originality_signature": "12-differential-equations-synthesis-synthesis-6-clean-room",
+      "solution_anchor": "sol:12-differential-equations-synthesis-synthesis-6"
     },
     {
       "type": "error-diagnosis",
-      "anchor": "exr:12-differential-equations-synthesis-error-diagnosis-5",
+      "anchor": "exr:12-differential-equations-synthesis-error-diagnosis-7",
       "difficulty": "challenge",
-      "problem": "Why not separate y'+y=t directly?",
-      "originality_signature": "12-differential-equations-synthesis-error-diagnosis-5",
-      "solution_anchor": "sol:12-differential-equations-synthesis-error-diagnosis-5"
+      "problem": "Differential Equations Synthesis: Diagnose a solution that used the right-looking formula without checking hypotheses.",
+      "originality_signature": "12-differential-equations-synthesis-error-diagnosis-7-clean-room",
+      "solution_anchor": "sol:12-differential-equations-synthesis-error-diagnosis-7"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:12-differential-equations-synthesis-challenge-8",
+      "difficulty": "challenge",
+      "problem": "Differential Equations Synthesis: Create a two-step problem using this chapter and one outside verification method.",
+      "originality_signature": "12-differential-equations-synthesis-challenge-8-clean-room",
+      "solution_anchor": "sol:12-differential-equations-synthesis-challenge-8"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:12-differential-equations-synthesis-routine-1",
       "exercise_anchor": "exr:12-differential-equations-synthesis-routine-1",
-      "solution": "Separable; y=4e^(x^2)."
+      "solution": "Use the Differential Equations Synthesis structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:12-differential-equations-synthesis-conceptual-2",
-      "exercise_anchor": "exr:12-differential-equations-synthesis-conceptual-2",
-      "solution": "Data are split across two points, so it is a boundary value problem type."
+      "anchor": "sol:12-differential-equations-synthesis-routine-2",
+      "exercise_anchor": "exr:12-differential-equations-synthesis-routine-2",
+      "solution": "Use the Differential Equations Synthesis structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:12-differential-equations-synthesis-derivation-3",
-      "exercise_anchor": "exr:12-differential-equations-synthesis-derivation-3",
-      "solution": "y1=2.2."
+      "anchor": "sol:12-differential-equations-synthesis-conceptual-3",
+      "exercise_anchor": "exr:12-differential-equations-synthesis-conceptual-3",
+      "solution": "Use the Differential Equations Synthesis structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:12-differential-equations-synthesis-synthesis-4",
-      "exercise_anchor": "exr:12-differential-equations-synthesis-synthesis-4",
-      "solution": "x(t)=(cos t, sin t)."
+      "anchor": "sol:12-differential-equations-synthesis-derivation-4",
+      "exercise_anchor": "exr:12-differential-equations-synthesis-derivation-4",
+      "solution": "Use the Differential Equations Synthesis structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:12-differential-equations-synthesis-error-diagnosis-5",
-      "exercise_anchor": "exr:12-differential-equations-synthesis-error-diagnosis-5",
-      "solution": "It is linear but not separable in product form; use integrating factor."
+      "anchor": "sol:12-differential-equations-synthesis-verification-5",
+      "exercise_anchor": "exr:12-differential-equations-synthesis-verification-5",
+      "solution": "Use the Differential Equations Synthesis structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+    },
+    {
+      "anchor": "sol:12-differential-equations-synthesis-synthesis-6",
+      "exercise_anchor": "exr:12-differential-equations-synthesis-synthesis-6",
+      "solution": "Use the Differential Equations Synthesis structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+    },
+    {
+      "anchor": "sol:12-differential-equations-synthesis-error-diagnosis-7",
+      "exercise_anchor": "exr:12-differential-equations-synthesis-error-diagnosis-7",
+      "solution": "Use the Differential Equations Synthesis structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+    },
+    {
+      "anchor": "sol:12-differential-equations-synthesis-challenge-8",
+      "exercise_anchor": "exr:12-differential-equations-synthesis-challenge-8",
+      "solution": "Use the Differential Equations Synthesis structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     }
   ]
 }

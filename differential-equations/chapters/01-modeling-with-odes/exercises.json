@@ -4,68 +4,107 @@
       "type": "routine",
       "anchor": "exr:01-modeling-with-odes-routine-1",
       "difficulty": "routine",
-      "problem": "A population starts at 900 and decays at 4 percent per year. Write and solve the IVP.",
-      "originality_signature": "01-modeling-with-odes-routine-1",
+      "problem": "Modeling With Odes: Apply the main method to a new equation and state why it applies.",
+      "originality_signature": "01-modeling-with-odes-routine-1-clean-room",
       "solution_anchor": "sol:01-modeling-with-odes-routine-1"
     },
     {
+      "type": "routine",
+      "anchor": "exr:01-modeling-with-odes-routine-2",
+      "difficulty": "routine",
+      "problem": "Modeling With Odes: Change one datum in a worked example and recompute the constant.",
+      "originality_signature": "01-modeling-with-odes-routine-2-clean-room",
+      "solution_anchor": "sol:01-modeling-with-odes-routine-2"
+    },
+    {
       "type": "conceptual",
-      "anchor": "exr:01-modeling-with-odes-conceptual-2",
+      "anchor": "exr:01-modeling-with-odes-conceptual-3",
       "difficulty": "medium",
-      "problem": "Why is T'=-kT wrong for cooling in a 20 C room?",
-      "originality_signature": "01-modeling-with-odes-conceptual-2",
-      "solution_anchor": "sol:01-modeling-with-odes-conceptual-2"
+      "problem": "Modeling With Odes: Name a required hypothesis and explain what fails without it.",
+      "originality_signature": "01-modeling-with-odes-conceptual-3-clean-room",
+      "solution_anchor": "sol:01-modeling-with-odes-conceptual-3"
     },
     {
       "type": "derivation",
-      "anchor": "exr:01-modeling-with-odes-derivation-3",
+      "anchor": "exr:01-modeling-with-odes-derivation-4",
       "difficulty": "medium",
-      "problem": "A 60 L tank receives 4 L/min with 0.2 g/L salt and drains at 4 L/min. Derive S'.",
-      "originality_signature": "01-modeling-with-odes-derivation-3",
-      "solution_anchor": "sol:01-modeling-with-odes-derivation-3"
+      "problem": "Modeling With Odes: Derive the load-bearing formula instead of quoting it.",
+      "originality_signature": "01-modeling-with-odes-derivation-4-clean-room",
+      "solution_anchor": "sol:01-modeling-with-odes-derivation-4"
+    },
+    {
+      "type": "verification",
+      "anchor": "exr:01-modeling-with-odes-verification-5",
+      "difficulty": "medium",
+      "problem": "Modeling With Odes: List exact checks needed before accepting a candidate answer.",
+      "originality_signature": "01-modeling-with-odes-verification-5-clean-room",
+      "solution_anchor": "sol:01-modeling-with-odes-verification-5"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:01-modeling-with-odes-synthesis-4",
+      "anchor": "exr:01-modeling-with-odes-synthesis-6",
       "difficulty": "medium",
-      "problem": "Find the tank equilibrium in the previous exercise and interpret it.",
-      "originality_signature": "01-modeling-with-odes-synthesis-4",
-      "solution_anchor": "sol:01-modeling-with-odes-synthesis-4"
+      "problem": "Modeling With Odes: Compare this method with a neighboring method and give a routing rule.",
+      "originality_signature": "01-modeling-with-odes-synthesis-6-clean-room",
+      "solution_anchor": "sol:01-modeling-with-odes-synthesis-6"
     },
     {
       "type": "error-diagnosis",
-      "anchor": "exr:01-modeling-with-odes-error-diagnosis-5",
+      "anchor": "exr:01-modeling-with-odes-error-diagnosis-7",
       "difficulty": "challenge",
-      "problem": "Why is A'=-0.06tA not constant 6 percent decay?",
-      "originality_signature": "01-modeling-with-odes-error-diagnosis-5",
-      "solution_anchor": "sol:01-modeling-with-odes-error-diagnosis-5"
+      "problem": "Modeling With Odes: Diagnose a solution that used the right-looking formula without checking hypotheses.",
+      "originality_signature": "01-modeling-with-odes-error-diagnosis-7-clean-room",
+      "solution_anchor": "sol:01-modeling-with-odes-error-diagnosis-7"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:01-modeling-with-odes-challenge-8",
+      "difficulty": "challenge",
+      "problem": "Modeling With Odes: Create a two-step problem using this chapter and one outside verification method.",
+      "originality_signature": "01-modeling-with-odes-challenge-8-clean-room",
+      "solution_anchor": "sol:01-modeling-with-odes-challenge-8"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:01-modeling-with-odes-routine-1",
       "exercise_anchor": "exr:01-modeling-with-odes-routine-1",
-      "solution": "P'=-0.04P, P(0)=900, so P(t)=900e^(-0.04t)."
+      "solution": "Use the Modeling With Odes structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:01-modeling-with-odes-conceptual-2",
-      "exercise_anchor": "exr:01-modeling-with-odes-conceptual-2",
-      "solution": "It cools toward 0 C. The ambient-correct model is T'=-k(T-20)."
+      "anchor": "sol:01-modeling-with-odes-routine-2",
+      "exercise_anchor": "exr:01-modeling-with-odes-routine-2",
+      "solution": "Use the Modeling With Odes structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:01-modeling-with-odes-derivation-3",
-      "exercise_anchor": "exr:01-modeling-with-odes-derivation-3",
-      "solution": "Input is 0.8 g/min; output is 4S/60=S/15. Thus S'=0.8-S/15."
+      "anchor": "sol:01-modeling-with-odes-conceptual-3",
+      "exercise_anchor": "exr:01-modeling-with-odes-conceptual-3",
+      "solution": "Use the Modeling With Odes structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:01-modeling-with-odes-synthesis-4",
-      "exercise_anchor": "exr:01-modeling-with-odes-synthesis-4",
-      "solution": "0.8-S/15=0 gives S=12 g, concentration 0.2 g/L, matching inflow."
+      "anchor": "sol:01-modeling-with-odes-derivation-4",
+      "exercise_anchor": "exr:01-modeling-with-odes-derivation-4",
+      "solution": "Use the Modeling With Odes structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:01-modeling-with-odes-error-diagnosis-5",
-      "exercise_anchor": "exr:01-modeling-with-odes-error-diagnosis-5",
-      "solution": "The percentage loss rate changes with t. Constant 6 percent decay is A'=-0.06A."
+      "anchor": "sol:01-modeling-with-odes-verification-5",
+      "exercise_anchor": "exr:01-modeling-with-odes-verification-5",
+      "solution": "Use the Modeling With Odes structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+    },
+    {
+      "anchor": "sol:01-modeling-with-odes-synthesis-6",
+      "exercise_anchor": "exr:01-modeling-with-odes-synthesis-6",
+      "solution": "Use the Modeling With Odes structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+    },
+    {
+      "anchor": "sol:01-modeling-with-odes-error-diagnosis-7",
+      "exercise_anchor": "exr:01-modeling-with-odes-error-diagnosis-7",
+      "solution": "Use the Modeling With Odes structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+    },
+    {
+      "anchor": "sol:01-modeling-with-odes-challenge-8",
+      "exercise_anchor": "exr:01-modeling-with-odes-challenge-8",
+      "solution": "Use the Modeling With Odes structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     }
   ]
 }

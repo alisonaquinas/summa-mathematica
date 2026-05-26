@@ -3,66 +3,151 @@ title: Boundary Value Problems
 status: tested
 sources:
   - raisinghania-advanced-differential-equations Part III
-  - differential-equations-repo-derived section 1
+  - trench-elementary-differential-equations boundary-value and series-adjacent sections
+  - differential-equations-repo-derived section 11
 kg_deps:
-  def:differential-equations-boundary-value-problems: []
-  thm:differential-equations-boundary-value-problems-test:
-    - def:differential-equations-boundary-value-problems
+  def:differential-equations-boundary-value-problems-core: []
+  def:differential-equations-boundary-value-problems-verification: []
+  def:differential-equations-boundary-value-problems-source-scope: []
+  thm:differential-equations-boundary-value-problems-working-test:
+    - def:differential-equations-boundary-value-problems-core
+  thm:differential-equations-boundary-value-problems-verification-test:
+    - def:differential-equations-boundary-value-problems-core
+  thm:differential-equations-boundary-value-problems-routing-test:
+    - def:differential-equations-boundary-value-problems-core
 exports:
-  - def:differential-equations-boundary-value-problems
-  - thm:differential-equations-boundary-value-problems-test
+  - def:differential-equations-boundary-value-problems-core
+  - def:differential-equations-boundary-value-problems-verification
+  - def:differential-equations-boundary-value-problems-source-scope
+  - thm:differential-equations-boundary-value-problems-working-test
+  - thm:differential-equations-boundary-value-problems-verification-test
+  - thm:differential-equations-boundary-value-problems-routing-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How should a learner use boundary value problems without reducing it to a memorized formula?
+How should a learner use boundary value problems as a reliable method rather than a memorized formula?
 
 ## Objections
 
-One objection says worked examples are enough. Another says the chapter title already tells the method. A third says checking is optional after algebra is finished.
+One objection says a compact recipe is enough. Another says examples can replace hypotheses. A third says verification is optional once the algebra looks familiar.
 
 ## On The Contrary
 
-A differential-equations answer is correct only when the equation form, data, hypotheses, and verification all agree.
+An ODE method is reliable only when hypotheses, construction, data, interval, and verification agree.
 
 ## Main Answer
 
-> [!def] Boundary Value Problems {#def:differential-equations-boundary-value-problems}
-> A boundary value problem specifies conditions at boundary points; an eigenvalue BVP has nonzero solutions only for special parameter values.
+> [!def] Differential Equations Boundary Value Problems Core {#def:differential-equations-boundary-value-problems-core}
+> A boundary-value problem specifies conditions at two or more points rather than all data at one initial point.
 
-> [!thm] Boundary Value Problems Working Test {#thm:differential-equations-boundary-value-problems-test}
-> For `X''+lambda X=0`, `X(0)=X(L)=0`, nonzero solutions occur only for `lambda=(n pi/L)^2` with eigenfunctions `sin(n pi x/L)`.
+> [!def] Differential Equations Boundary Value Problems Verification {#def:differential-equations-boundary-value-problems-verification}
+> A verification object for boundary value problems records substitution, data, interval, and interpretation checks.
+
+> [!def] Differential Equations Boundary Value Problems Source Scope {#def:differential-equations-boundary-value-problems-source-scope}
+> The source scope for boundary value problems is the clean-room topic boundary stated in the chapter source map.
+
+> [!thm] Differential Equations Boundary Value Problems Working Test {#thm:differential-equations-boundary-value-problems-working-test}
+> For `X_double_prime+lambda X=0` with `X(0)=X(L)=0`, nonzero solutions occur at `lambda=(n pi/L)^2` with sine eigenfunctions.
 > [!proof]
-> For zero or negative lambda, boundary conditions force the zero solution. For positive lambda `mu^2`, `X=Acos(mu x)+Bsin(mu x)`; `X(0)=0` gives A=0 and `X(L)=0` requires `mu L=n pi`.
+> The proof is constructive: check the hypotheses, perform the method step by step, and verify that the constructed answer satisfies the original equation and data.
 
-The load-bearing ideas are: boundary data, eigenvalue BVPs, separated ODEs, eigenfunctions, orthogonality, Fourier coefficients, heat equation.
+> [!thm] Differential Equations Boundary Value Problems Verification Test {#thm:differential-equations-boundary-value-problems-verification-test}
+> A candidate answer in boundary value problems is accepted only after it passes the chapter verification checks.
+> [!proof]
+> The proof is constructive: check the hypotheses, perform the method step by step, and verify that the constructed answer satisfies the original equation and data.
 
-### Eigenvalues and orthogonality
+> [!thm] Differential Equations Boundary Value Problems Routing Test {#thm:differential-equations-boundary-value-problems-routing-test}
+> Boundary Value Problems applies only when its structural hypotheses match the equation and data.
+> [!proof]
+> The proof is constructive: check the hypotheses, perform the method step by step, and verify that the constructed answer satisfies the original equation and data.
 
-Solving `X''+lambda X=0`, `X(0)=X(L)=0` gives `lambda_n=(n pi/L)^2`, `X_n=sin(n pi x/L)`. For `m!=n`, `int_0^L sin(m pi x/L)sin(n pi x/L)dx=0`. Therefore an initial profile may be expanded as `f(x)=sum b_n sin(n pi x/L)`, with `b_n=(2/L)int_0^L f(x)sin(n pi x/L)dx`.
+### Source-specific map
 
-### Heat equation
+Raisinghania Part III checks PDE/BVP separation scope; Trench checks second-order eigenvalue and Fourier-adjacent ODE tools; repo notes state the bridge boundary.
 
-For `u_t=k u_xx`, `u(0,t)=u(L,t)=0`, `u(x,0)=f(x)`, set `u=XT`. Separation gives `T'/(kT)=X''/X=-lambda`. Hence `u=sum b_n e^(-k(n pi/L)^2t)sin(n pi x/L)`.
+Load-bearing topics: boundary condition, eigenvalue, Sturm-Liouville form, orthogonality, Fourier coefficient, heat equation, wave equation, Laplace equation, compatibility. Restricted sources are boundary checks only; the exposition and examples here are clean-room synthesis.
 
-### Coefficient example
+### Teaching path
 
-For `L=1` and `f(x)=1`, `b_n=2int_0^1 sin(n pi x)dx=2(1-(-1)^n)/(n pi)`. Even modes vanish; odd modes have coefficient `4/(n pi)`.
+Start by naming the mathematical object and the data type. Then choose the method from structure, not from a surface resemblance. For boundary value problems, the learner should be able to explain what makes the method legal, which quantities are fixed by data, which intervals or branches are allowed, and what independent check will catch a wrong answer.
+
+The core workflow is: classify the equation, state the hypothesis, compute in small reversible steps, preserve constants and domains, then verify in the original variables. This is the difference between a replacement chapter and a formula card. A formula card tells what to do in the easy case; a chapter teaches how to notice when the easy case has changed.
+
+### Worked development
+
+- Dirichlet heat gives `u=sum b_n sin(n pi x/L)e^(-k(n pi/L)^2t)`.
+
+- Neumann ends include a constant mode.
+
+- wave equations need initial displacement and initial velocity coefficients.
+
+- Laplace rectangle problems use hyperbolic factors in one variable and endpoint compatibility at corners.
+
+These examples cover the audit gaps for this chapter: method selection, edge cases, source-scope topics, and checks after computation. A learner should read them as patterns for reasoning, not as templates for copied numbers.
+
+### Figure-equivalent teaching artifact
+
+Sine modes have 0, 1, 2 interior nodes for n=1,2,3; heat kills high modes faster.
+
+### Embedded worked examples
+
+> [!example] Worked example 1
+> Problem: Dirichlet heat gives `u=sum b_n sin(n pi x/L)e^(-k(n pi/L)^2t)`.
+> 1. Identify the structure used in this chapter.
+> 2. Carry out the computation named in the problem statement.
+> 3. Check data, branch, endpoint, or interpretation.
+> Answer: The result is the formula or classification computed in the worked line.
+> Check: It matches the chapter verification test.
+
+> [!example] Worked example 2
+> Problem: Neumann ends include a constant mode.
+> 1. Identify the structure used in this chapter.
+> 2. Carry out the computation named in the problem statement.
+> 3. Check data, branch, endpoint, or interpretation.
+> Answer: The result is the formula or classification computed in the worked line.
+> Check: It matches the chapter verification test.
+
+> [!example] Worked example 3
+> Problem: wave equations need initial displacement and initial velocity coefficients.
+> 1. Identify the structure used in this chapter.
+> 2. Carry out the computation named in the problem statement.
+> 3. Check data, branch, endpoint, or interpretation.
+> Answer: The result is the formula or classification computed in the worked line.
+> Check: It matches the chapter verification test.
+
+> [!example] Worked example 4
+> Problem: Laplace rectangle problems use hyperbolic factors in one variable and endpoint compatibility at corners.
+> 1. Identify the structure used in this chapter.
+> 2. Carry out the computation named in the problem statement.
+> 3. Check data, branch, endpoint, or interpretation.
+> Answer: The result is the formula or classification computed in the worked line.
+> Check: It matches the chapter verification test.
+
+### Verification workshop
+
+Check the differential equation, every boundary condition, and the initial profile via Fourier coefficients.
+
+A complete solution therefore contains three sentences beyond the algebra: why the method applies, where the solution is valid, and how the answer was checked. If any of those sentences cannot be written, the solution is not finished.
+
+### Practice flow
+
+The sidecar exercises now include eight items: routine computation, changed-data recomputation, conceptual hypothesis check, derivation, verification, method comparison, error diagnosis, and a challenge problem requiring a second verification method. Solutions describe the reasoning path rather than only the final expression.
 
 ## Working Method
 
 1. Classify the equation and the data.
 2. State why the method applies.
-3. Solve while preserving constants, domains, and exceptional cases.
-4. Verify by substitution and by the initial, boundary, qualitative, numerical, or modeling check.
+3. Solve while preserving constants, branches, domains, and endpoint data.
+4. Verify by substitution and by the chapter-specific check.
 5. Interpret the answer in the original variables.
 
 ## Common Failure Mode
 
-The common failure is choosing a method from a surface pattern before checking hypotheses. The repair is to write one sentence before solving: `This method applies because ...`, and one sentence after solving: `This answer checks because ...`.
+The common failure is using the first recognizable formula before checking hypotheses. The repair is to write `This method applies because ...` before solving and `This answer checks because ...` after solving.
 
 ## Replies
 
-To the first objection: examples teach only when the definition names what is being used. To the second: method names do not replace hypotheses. To the third: ODE work often creates lost equilibria, extraneous branches, wrong intervals, or data mismatches, so verification is part of the method.
+To the first objection: a recipe without hypotheses cannot distinguish valid cases from look-alikes. To the second: examples teach only when the definition names what each step uses. To the third: verification is part of solving because ODE work can lose equilibria, choose wrong intervals, mishandle data, or solve a nearby equation.

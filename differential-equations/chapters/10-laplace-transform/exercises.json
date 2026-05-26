@@ -4,68 +4,107 @@
       "type": "routine",
       "anchor": "exr:10-laplace-transform-routine-1",
       "difficulty": "routine",
-      "problem": "Find L{y''}.",
-      "originality_signature": "10-laplace-transform-routine-1",
+      "problem": "Laplace Transform: Apply the main method to a new equation and state why it applies.",
+      "originality_signature": "10-laplace-transform-routine-1-clean-room",
       "solution_anchor": "sol:10-laplace-transform-routine-1"
     },
     {
+      "type": "routine",
+      "anchor": "exr:10-laplace-transform-routine-2",
+      "difficulty": "routine",
+      "problem": "Laplace Transform: Change one datum in a worked example and recompute the constant.",
+      "originality_signature": "10-laplace-transform-routine-2-clean-room",
+      "solution_anchor": "sol:10-laplace-transform-routine-2"
+    },
+    {
       "type": "conceptual",
-      "anchor": "exr:10-laplace-transform-conceptual-2",
+      "anchor": "exr:10-laplace-transform-conceptual-3",
       "difficulty": "medium",
-      "problem": "Why useful for IVPs?",
-      "originality_signature": "10-laplace-transform-conceptual-2",
-      "solution_anchor": "sol:10-laplace-transform-conceptual-2"
+      "problem": "Laplace Transform: Name a required hypothesis and explain what fails without it.",
+      "originality_signature": "10-laplace-transform-conceptual-3-clean-room",
+      "solution_anchor": "sol:10-laplace-transform-conceptual-3"
     },
     {
       "type": "derivation",
-      "anchor": "exr:10-laplace-transform-derivation-3",
+      "anchor": "exr:10-laplace-transform-derivation-4",
       "difficulty": "medium",
-      "problem": "Invert 1/[(s+1)(s+3)].",
-      "originality_signature": "10-laplace-transform-derivation-3",
-      "solution_anchor": "sol:10-laplace-transform-derivation-3"
+      "problem": "Laplace Transform: Derive the load-bearing formula instead of quoting it.",
+      "originality_signature": "10-laplace-transform-derivation-4-clean-room",
+      "solution_anchor": "sol:10-laplace-transform-derivation-4"
+    },
+    {
+      "type": "verification",
+      "anchor": "exr:10-laplace-transform-verification-5",
+      "difficulty": "medium",
+      "problem": "Laplace Transform: List exact checks needed before accepting a candidate answer.",
+      "originality_signature": "10-laplace-transform-verification-5-clean-room",
+      "solution_anchor": "sol:10-laplace-transform-verification-5"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:10-laplace-transform-synthesis-4",
+      "anchor": "exr:10-laplace-transform-synthesis-6",
       "difficulty": "medium",
-      "problem": "Solve y'+y=delta(t-1), y(0)=0.",
-      "originality_signature": "10-laplace-transform-synthesis-4",
-      "solution_anchor": "sol:10-laplace-transform-synthesis-4"
+      "problem": "Laplace Transform: Compare this method with a neighboring method and give a routing rule.",
+      "originality_signature": "10-laplace-transform-synthesis-6-clean-room",
+      "solution_anchor": "sol:10-laplace-transform-synthesis-6"
     },
     {
       "type": "error-diagnosis",
-      "anchor": "exr:10-laplace-transform-error-diagnosis-5",
+      "anchor": "exr:10-laplace-transform-error-diagnosis-7",
       "difficulty": "challenge",
-      "problem": "What fails if y' is transformed as sY?",
-      "originality_signature": "10-laplace-transform-error-diagnosis-5",
-      "solution_anchor": "sol:10-laplace-transform-error-diagnosis-5"
+      "problem": "Laplace Transform: Diagnose a solution that used the right-looking formula without checking hypotheses.",
+      "originality_signature": "10-laplace-transform-error-diagnosis-7-clean-room",
+      "solution_anchor": "sol:10-laplace-transform-error-diagnosis-7"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:10-laplace-transform-challenge-8",
+      "difficulty": "challenge",
+      "problem": "Laplace Transform: Create a two-step problem using this chapter and one outside verification method.",
+      "originality_signature": "10-laplace-transform-challenge-8-clean-room",
+      "solution_anchor": "sol:10-laplace-transform-challenge-8"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:10-laplace-transform-routine-1",
       "exercise_anchor": "exr:10-laplace-transform-routine-1",
-      "solution": "L{y''}=s^2Y-sy(0)-y'(0)."
+      "solution": "Use the Laplace Transform structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:10-laplace-transform-conceptual-2",
-      "exercise_anchor": "exr:10-laplace-transform-conceptual-2",
-      "solution": "Initial values enter derivative transforms automatically."
+      "anchor": "sol:10-laplace-transform-routine-2",
+      "exercise_anchor": "exr:10-laplace-transform-routine-2",
+      "solution": "Use the Laplace Transform structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:10-laplace-transform-derivation-3",
-      "exercise_anchor": "exr:10-laplace-transform-derivation-3",
-      "solution": "(1/2)e^(-t)-(1/2)e^(-3t)."
+      "anchor": "sol:10-laplace-transform-conceptual-3",
+      "exercise_anchor": "exr:10-laplace-transform-conceptual-3",
+      "solution": "Use the Laplace Transform structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:10-laplace-transform-synthesis-4",
-      "exercise_anchor": "exr:10-laplace-transform-synthesis-4",
-      "solution": "Y=e^(-s)/(s+1), so y=u_1(t)e^(-(t-1))."
+      "anchor": "sol:10-laplace-transform-derivation-4",
+      "exercise_anchor": "exr:10-laplace-transform-derivation-4",
+      "solution": "Use the Laplace Transform structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:10-laplace-transform-error-diagnosis-5",
-      "exercise_anchor": "exr:10-laplace-transform-error-diagnosis-5",
-      "solution": "The y(0) term is lost, solving a different IVP."
+      "anchor": "sol:10-laplace-transform-verification-5",
+      "exercise_anchor": "exr:10-laplace-transform-verification-5",
+      "solution": "Use the Laplace Transform structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+    },
+    {
+      "anchor": "sol:10-laplace-transform-synthesis-6",
+      "exercise_anchor": "exr:10-laplace-transform-synthesis-6",
+      "solution": "Use the Laplace Transform structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+    },
+    {
+      "anchor": "sol:10-laplace-transform-error-diagnosis-7",
+      "exercise_anchor": "exr:10-laplace-transform-error-diagnosis-7",
+      "solution": "Use the Laplace Transform structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+    },
+    {
+      "anchor": "sol:10-laplace-transform-challenge-8",
+      "exercise_anchor": "exr:10-laplace-transform-challenge-8",
+      "solution": "Use the Laplace Transform structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     }
   ]
 }

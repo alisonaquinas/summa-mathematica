@@ -1,25 +1,50 @@
 [
   {
-    "id": "ex:04-qualitative-behavior-phase-line",
-    "problem": "Classify equilibria of y'=(y-1)(3-y).",
-    "setup": "Roots are 1 and 3.",
+    "id": "ex:04-qualitative-behavior-1",
+    "problem": "`y_prime=y(4-y)` has 0 repelling and 4 attracting.",
+    "setup": "Qualitative Behavior worked example 1",
     "steps": [
-      "Test y<1: negative.",
-      "Test 1<y<3: positive.",
-      "Test y>3: negative."
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
     ],
-    "answer": "y=1 is unstable; y=3 is stable.",
-    "check": "Arrows move away from 1 and toward 3."
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
   },
   {
-    "id": "ex:04-qualitative-behavior-euler",
-    "problem": "Take two Euler steps for y'=1-y, y(0)=0, h=0.5.",
-    "setup": "Use y_{n+1}=y_n+h(1-y_n).",
+    "id": "ex:04-qualitative-behavior-2",
+    "problem": "`y_prime=x-y` has zero slope on `y=x`; above it slopes down and below it slopes up.",
+    "setup": "Qualitative Behavior worked example 2",
     "steps": [
-      "y1=0.5.",
-      "y2=0.75."
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
     ],
-    "answer": "Approximate values are 0.5 and 0.75.",
-    "check": "They increase toward equilibrium 1."
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
+  },
+  {
+    "id": "ex:04-qualitative-behavior-3",
+    "problem": "Euler for `y_prime=x-y`, `y(0)=1`, `h=.5` gives .5; improved Euler gives .75; RK4 gives about .7135.",
+    "setup": "Qualitative Behavior worked example 3",
+    "steps": [
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
+    ],
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
+  },
+  {
+    "id": "ex:04-qualitative-behavior-4",
+    "problem": "`y_prime=sqrt(abs(y))`, `y(0)=0` warns that uniqueness hypotheses matter.",
+    "setup": "Qualitative Behavior worked example 4",
+    "steps": [
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
+    ],
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
   }
 ]

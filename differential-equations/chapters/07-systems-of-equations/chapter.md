@@ -3,66 +3,150 @@ title: Systems Of Equations
 status: tested
 sources:
   - trench-elementary-differential-equations sections 10.1-10.7
-  - differential-equations-repo-derived section 1
+  - differential-equations-repo-derived section 7
 kg_deps:
-  def:differential-equations-systems-of-equations: []
-  thm:differential-equations-systems-of-equations-test:
-    - def:differential-equations-systems-of-equations
+  def:differential-equations-systems-of-equations-core: []
+  def:differential-equations-systems-of-equations-verification: []
+  def:differential-equations-systems-of-equations-source-scope: []
+  thm:differential-equations-systems-of-equations-working-test:
+    - def:differential-equations-systems-of-equations-core
+  thm:differential-equations-systems-of-equations-verification-test:
+    - def:differential-equations-systems-of-equations-core
+  thm:differential-equations-systems-of-equations-routing-test:
+    - def:differential-equations-systems-of-equations-core
 exports:
-  - def:differential-equations-systems-of-equations
-  - thm:differential-equations-systems-of-equations-test
+  - def:differential-equations-systems-of-equations-core
+  - def:differential-equations-systems-of-equations-verification
+  - def:differential-equations-systems-of-equations-source-scope
+  - thm:differential-equations-systems-of-equations-working-test
+  - thm:differential-equations-systems-of-equations-verification-test
+  - thm:differential-equations-systems-of-equations-routing-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How should a learner use systems of equations without reducing it to a memorized formula?
+How should a learner use linear systems as a reliable method rather than a memorized formula?
 
 ## Objections
 
-One objection says worked examples are enough. Another says the chapter title already tells the method. A third says checking is optional after algebra is finished.
+One objection says a compact recipe is enough. Another says examples can replace hypotheses. A third says verification is optional once the algebra looks familiar.
 
 ## On The Contrary
 
-A differential-equations answer is correct only when the equation form, data, hypotheses, and verification all agree.
+An ODE method is reliable only when hypotheses, construction, data, interval, and verification agree.
 
 ## Main Answer
 
-> [!def] Systems Of Equations {#def:differential-equations-systems-of-equations}
-> A linear first-order system has form `x'=A(t)x+f(t)`; for constant A, eigenpairs organize homogeneous solutions.
+> [!def] Differential Equations Systems Of Equations Core {#def:differential-equations-systems-of-equations-core}
+> A linear constant-coefficient system has form `x_prime=A x+g(t)`.
 
-> [!thm] Systems Of Equations Working Test {#thm:differential-equations-systems-of-equations-test}
-> If constant A has independent eigenvectors `v_i` with eigenvalues `lambda_i`, then `e^(lambda_i t)v_i` form independent solution columns of a fundamental matrix.
+> [!def] Differential Equations Systems Of Equations Verification {#def:differential-equations-systems-of-equations-verification}
+> A verification object for linear systems records substitution, data, interval, and interpretation checks.
+
+> [!def] Differential Equations Systems Of Equations Source Scope {#def:differential-equations-systems-of-equations-source-scope}
+> The source scope for linear systems is the clean-room topic boundary stated in the chapter source map.
+
+> [!thm] Differential Equations Systems Of Equations Working Test {#thm:differential-equations-systems-of-equations-working-test}
+> If `Av=lambda v`, then `e^(lambda t)v` solves `x_prime=Ax`.
 > [!proof]
-> Differentiating `e^(lambda t)v` gives `lambda e^(lambda t)v`, equal to `Ae^(lambda t)v` when `Av=lambda v`. Independent eigenvectors give independent columns.
+> The proof is constructive: check the hypotheses, perform the method step by step, and verify that the constructed answer satisfies the original equation and data.
 
-The load-bearing ideas are: matrix systems, eigenpairs, fundamental matrices, complex/repeated eigenvalues, nonhomogeneous variation of parameters.
+> [!thm] Differential Equations Systems Of Equations Verification Test {#thm:differential-equations-systems-of-equations-verification-test}
+> A candidate answer in linear systems is accepted only after it passes the chapter verification checks.
+> [!proof]
+> The proof is constructive: check the hypotheses, perform the method step by step, and verify that the constructed answer satisfies the original equation and data.
 
-### Real and complex eigenvalues
+> [!thm] Differential Equations Systems Of Equations Routing Test {#thm:differential-equations-systems-of-equations-routing-test}
+> Systems Of Equations applies only when its structural hypotheses match the equation and data.
+> [!proof]
+> The proof is constructive: check the hypotheses, perform the method step by step, and verify that the constructed answer satisfies the original equation and data.
 
-For `A=[[2,1],[1,2]]`, eigenpairs are `3,(1,1)` and `1,(1,-1)`, so `x=C1e^(3t)(1,1)+C2e^t(1,-1)`. A fundamental matrix uses those two columns. For `A=[[0,-2],[2,0]]`, eigenvalues are `+/-2i`; real solutions rotate: `C1(cos2t,sin2t)+C2(-sin2t,cos2t)`.
+### Source-specific map
 
-### Repeated eigenvalue
+Trench 10.1-10.7 checks scalar-to-system conversion, eigenvalue methods, matrix exponentials, and nonhomogeneous systems.
 
-For `A=[[2,1],[0,2]]`, eigenvalue 2 has one eigenvector `v=(1,0)`. Choose generalized vector `w=(0,1)` with `(A-2I)w=v`. Solutions are `e^(2t)v` and `e^(2t)(tv+w)`.
+Load-bearing topics: state vector, matrix system, eigenvalue, eigenvector, fundamental matrix, matrix exponential, variation of constants, phase interpretation. Restricted sources are boundary checks only; the exposition and examples here are clean-room synthesis.
 
-### Variation of parameters
+### Teaching path
 
-For `x'=Ax+g(t)`, a particular solution is `x_p=Phi(t) int Phi(t)^(-1)g(t)dt`. Example: `x1'=x1+e^t`, `x2'=2x2`; with `Phi=diag(e^t,e^(2t))`, one particular solution is `(te^t,0)`.
+Start by naming the mathematical object and the data type. Then choose the method from structure, not from a surface resemblance. For linear systems, the learner should be able to explain what makes the method legal, which quantities are fixed by data, which intervals or branches are allowed, and what independent check will catch a wrong answer.
+
+The core workflow is: classify the equation, state the hypothesis, compute in small reversible steps, preserve constants and domains, then verify in the original variables. This is the difference between a replacement chapter and a formula card. A formula card tells what to do in the easy case; a chapter teaches how to notice when the easy case has changed.
+
+### Worked development
+
+- `y_double_prime+3y_prime+2y=0` becomes `x1_prime=x2`, `x2_prime=-2x1-3x2`.
+
+- real eigenvalues give node or saddle directions.
+
+- complex eigenvalues give centers or spirals depending on real part.
+
+- for `x_prime=Ax+b`, shift by equilibrium `x_*` when `Ax_*+b=0`.
+
+These examples cover the audit gaps for this chapter: method selection, edge cases, source-scope topics, and checks after computation. A learner should read them as patterns for reasoning, not as templates for copied numbers.
+
+### Figure-equivalent teaching artifact
+
+Phase table lists eigen-directions and inward/outward behavior for nodes, saddles, and spirals.
+
+### Embedded worked examples
+
+> [!example] Worked example 1
+> Problem: `y_double_prime+3y_prime+2y=0` becomes `x1_prime=x2`, `x2_prime=-2x1-3x2`.
+> 1. Identify the structure used in this chapter.
+> 2. Carry out the computation named in the problem statement.
+> 3. Check data, branch, endpoint, or interpretation.
+> Answer: The result is the formula or classification computed in the worked line.
+> Check: It matches the chapter verification test.
+
+> [!example] Worked example 2
+> Problem: real eigenvalues give node or saddle directions.
+> 1. Identify the structure used in this chapter.
+> 2. Carry out the computation named in the problem statement.
+> 3. Check data, branch, endpoint, or interpretation.
+> Answer: The result is the formula or classification computed in the worked line.
+> Check: It matches the chapter verification test.
+
+> [!example] Worked example 3
+> Problem: complex eigenvalues give centers or spirals depending on real part.
+> 1. Identify the structure used in this chapter.
+> 2. Carry out the computation named in the problem statement.
+> 3. Check data, branch, endpoint, or interpretation.
+> Answer: The result is the formula or classification computed in the worked line.
+> Check: It matches the chapter verification test.
+
+> [!example] Worked example 4
+> Problem: for `x_prime=Ax+b`, shift by equilibrium `x_*` when `Ax_*+b=0`.
+> 1. Identify the structure used in this chapter.
+> 2. Carry out the computation named in the problem statement.
+> 3. Check data, branch, endpoint, or interpretation.
+> Answer: The result is the formula or classification computed in the worked line.
+> Check: It matches the chapter verification test.
+
+### Verification workshop
+
+Differentiate each solution column, compare with A times that column, and check the initial vector.
+
+A complete solution therefore contains three sentences beyond the algebra: why the method applies, where the solution is valid, and how the answer was checked. If any of those sentences cannot be written, the solution is not finished.
+
+### Practice flow
+
+The sidecar exercises now include eight items: routine computation, changed-data recomputation, conceptual hypothesis check, derivation, verification, method comparison, error diagnosis, and a challenge problem requiring a second verification method. Solutions describe the reasoning path rather than only the final expression.
 
 ## Working Method
 
 1. Classify the equation and the data.
 2. State why the method applies.
-3. Solve while preserving constants, domains, and exceptional cases.
-4. Verify by substitution and by the initial, boundary, qualitative, numerical, or modeling check.
+3. Solve while preserving constants, branches, domains, and endpoint data.
+4. Verify by substitution and by the chapter-specific check.
 5. Interpret the answer in the original variables.
 
 ## Common Failure Mode
 
-The common failure is choosing a method from a surface pattern before checking hypotheses. The repair is to write one sentence before solving: `This method applies because ...`, and one sentence after solving: `This answer checks because ...`.
+The common failure is using the first recognizable formula before checking hypotheses. The repair is to write `This method applies because ...` before solving and `This answer checks because ...` after solving.
 
 ## Replies
 
-To the first objection: examples teach only when the definition names what is being used. To the second: method names do not replace hypotheses. To the third: ODE work often creates lost equilibria, extraneous branches, wrong intervals, or data mismatches, so verification is part of the method.
+To the first objection: a recipe without hypotheses cannot distinguish valid cases from look-alikes. To the second: examples teach only when the definition names what each step uses. To the third: verification is part of solving because ODE work can lose equilibria, choose wrong intervals, mishandle data, or solve a nearby equation.

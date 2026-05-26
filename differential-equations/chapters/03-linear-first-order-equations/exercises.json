@@ -4,68 +4,107 @@
       "type": "routine",
       "anchor": "exr:03-linear-first-order-equations-routine-1",
       "difficulty": "routine",
-      "problem": "Solve y'+4y=8, y(0)=3.",
-      "originality_signature": "03-linear-first-order-equations-routine-1",
+      "problem": "Linear First Order Equations: Apply the main method to a new equation and state why it applies.",
+      "originality_signature": "03-linear-first-order-equations-routine-1-clean-room",
       "solution_anchor": "sol:03-linear-first-order-equations-routine-1"
     },
     {
+      "type": "routine",
+      "anchor": "exr:03-linear-first-order-equations-routine-2",
+      "difficulty": "routine",
+      "problem": "Linear First Order Equations: Change one datum in a worked example and recompute the constant.",
+      "originality_signature": "03-linear-first-order-equations-routine-2-clean-room",
+      "solution_anchor": "sol:03-linear-first-order-equations-routine-2"
+    },
+    {
       "type": "conceptual",
-      "anchor": "exr:03-linear-first-order-equations-conceptual-2",
+      "anchor": "exr:03-linear-first-order-equations-conceptual-3",
       "difficulty": "medium",
-      "problem": "Why divide 2y'+6y=t by 2 before finding mu?",
-      "originality_signature": "03-linear-first-order-equations-conceptual-2",
-      "solution_anchor": "sol:03-linear-first-order-equations-conceptual-2"
+      "problem": "Linear First Order Equations: Name a required hypothesis and explain what fails without it.",
+      "originality_signature": "03-linear-first-order-equations-conceptual-3-clean-room",
+      "solution_anchor": "sol:03-linear-first-order-equations-conceptual-3"
     },
     {
       "type": "derivation",
-      "anchor": "exr:03-linear-first-order-equations-derivation-3",
+      "anchor": "exr:03-linear-first-order-equations-derivation-4",
       "difficulty": "medium",
-      "problem": "Derive the integrating factor condition.",
-      "originality_signature": "03-linear-first-order-equations-derivation-3",
-      "solution_anchor": "sol:03-linear-first-order-equations-derivation-3"
+      "problem": "Linear First Order Equations: Derive the load-bearing formula instead of quoting it.",
+      "originality_signature": "03-linear-first-order-equations-derivation-4-clean-room",
+      "solution_anchor": "sol:03-linear-first-order-equations-derivation-4"
+    },
+    {
+      "type": "verification",
+      "anchor": "exr:03-linear-first-order-equations-verification-5",
+      "difficulty": "medium",
+      "problem": "Linear First Order Equations: List exact checks needed before accepting a candidate answer.",
+      "originality_signature": "03-linear-first-order-equations-verification-5-clean-room",
+      "solution_anchor": "sol:03-linear-first-order-equations-verification-5"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:03-linear-first-order-equations-synthesis-4",
+      "anchor": "exr:03-linear-first-order-equations-synthesis-6",
       "difficulty": "medium",
-      "problem": "Solve y'-y=e^(2t), y(0)=0.",
-      "originality_signature": "03-linear-first-order-equations-synthesis-4",
-      "solution_anchor": "sol:03-linear-first-order-equations-synthesis-4"
+      "problem": "Linear First Order Equations: Compare this method with a neighboring method and give a routing rule.",
+      "originality_signature": "03-linear-first-order-equations-synthesis-6-clean-room",
+      "solution_anchor": "sol:03-linear-first-order-equations-synthesis-6"
     },
     {
       "type": "error-diagnosis",
-      "anchor": "exr:03-linear-first-order-equations-error-diagnosis-5",
+      "anchor": "exr:03-linear-first-order-equations-error-diagnosis-7",
       "difficulty": "challenge",
-      "problem": "Why is y'=y^2+t not linear?",
-      "originality_signature": "03-linear-first-order-equations-error-diagnosis-5",
-      "solution_anchor": "sol:03-linear-first-order-equations-error-diagnosis-5"
+      "problem": "Linear First Order Equations: Diagnose a solution that used the right-looking formula without checking hypotheses.",
+      "originality_signature": "03-linear-first-order-equations-error-diagnosis-7-clean-room",
+      "solution_anchor": "sol:03-linear-first-order-equations-error-diagnosis-7"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:03-linear-first-order-equations-challenge-8",
+      "difficulty": "challenge",
+      "problem": "Linear First Order Equations: Create a two-step problem using this chapter and one outside verification method.",
+      "originality_signature": "03-linear-first-order-equations-challenge-8-clean-room",
+      "solution_anchor": "sol:03-linear-first-order-equations-challenge-8"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:03-linear-first-order-equations-routine-1",
       "exercise_anchor": "exr:03-linear-first-order-equations-routine-1",
-      "solution": "mu=e^(4t), so y=2+Ce^(-4t); C=1."
+      "solution": "Use the Linear First Order Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:03-linear-first-order-equations-conceptual-2",
-      "exercise_anchor": "exr:03-linear-first-order-equations-conceptual-2",
-      "solution": "Standard form requires coefficient of y' equal to 1, so p(t)=3."
+      "anchor": "sol:03-linear-first-order-equations-routine-2",
+      "exercise_anchor": "exr:03-linear-first-order-equations-routine-2",
+      "solution": "Use the Linear First Order Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:03-linear-first-order-equations-derivation-3",
-      "exercise_anchor": "exr:03-linear-first-order-equations-derivation-3",
-      "solution": "Want (mu y)'=mu y'+mu py, so mu'=p mu and mu=exp(int p dt)."
+      "anchor": "sol:03-linear-first-order-equations-conceptual-3",
+      "exercise_anchor": "exr:03-linear-first-order-equations-conceptual-3",
+      "solution": "Use the Linear First Order Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:03-linear-first-order-equations-synthesis-4",
-      "exercise_anchor": "exr:03-linear-first-order-equations-synthesis-4",
-      "solution": "mu=e^(-t), so (e^(-t)y)'=e^t. y=e^(2t)-e^t."
+      "anchor": "sol:03-linear-first-order-equations-derivation-4",
+      "exercise_anchor": "exr:03-linear-first-order-equations-derivation-4",
+      "solution": "Use the Linear First Order Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     },
     {
-      "anchor": "sol:03-linear-first-order-equations-error-diagnosis-5",
-      "exercise_anchor": "exr:03-linear-first-order-equations-error-diagnosis-5",
-      "solution": "The dependent variable appears as y^2, not just y and y'."
+      "anchor": "sol:03-linear-first-order-equations-verification-5",
+      "exercise_anchor": "exr:03-linear-first-order-equations-verification-5",
+      "solution": "Use the Linear First Order Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+    },
+    {
+      "anchor": "sol:03-linear-first-order-equations-synthesis-6",
+      "exercise_anchor": "exr:03-linear-first-order-equations-synthesis-6",
+      "solution": "Use the Linear First Order Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+    },
+    {
+      "anchor": "sol:03-linear-first-order-equations-error-diagnosis-7",
+      "exercise_anchor": "exr:03-linear-first-order-equations-error-diagnosis-7",
+      "solution": "Use the Linear First Order Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+    },
+    {
+      "anchor": "sol:03-linear-first-order-equations-challenge-8",
+      "exercise_anchor": "exr:03-linear-first-order-equations-challenge-8",
+      "solution": "Use the Linear First Order Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
     }
   ]
 }

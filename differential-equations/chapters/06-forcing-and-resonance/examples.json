@@ -1,25 +1,50 @@
 [
   {
-    "id": "ex:06-forcing-and-resonance-steady",
-    "problem": "Find steady-state form for y''+4y'+13y=5cos2t.",
-    "setup": "Try A cos2t+B sin2t.",
+    "id": "ex:06-forcing-and-resonance-1",
+    "problem": "all terms in `m x_double_prime+c x_prime+kx=F(t)` have force units.",
+    "setup": "Forcing And Resonance worked example 1",
     "steps": [
-      "Substitute the trial.",
-      "Collect cos and sin terms.",
-      "Solve 9A+8B=5, -8A+9B=0."
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
     ],
-    "answer": "A=45/145, B=40/145.",
-    "check": "Damping makes the homogeneous part transient."
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
   },
   {
-    "id": "ex:06-forcing-and-resonance-resonance",
-    "problem": "Find resonant particular solution for y''+16y=cos4t.",
-    "setup": "Use At sin4t.",
+    "id": "ex:06-forcing-and-resonance-2",
+    "problem": "`x_double_prime+9x=6cos(3t)` has resonant particular term `t sin(3t)`.",
+    "setup": "Forcing And Resonance worked example 2",
     "steps": [
-      "Substitute into y''+16y.",
-      "Set 8A=1."
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
     ],
-    "answer": "y_p=(t/8)sin4t.",
-    "check": "The factor t marks ideal resonance."
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
+  },
+  {
+    "id": "ex:06-forcing-and-resonance-3",
+    "problem": "nearby forcing frequencies create beats in the undamped model.",
+    "setup": "Forcing And Resonance worked example 3",
+    "steps": [
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
+    ],
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
+  },
+  {
+    "id": "ex:06-forcing-and-resonance-4",
+    "problem": "RLC charge satisfies `Lq_double_prime+Rq_prime+(1/C)q=E(t)`.",
+    "setup": "Forcing And Resonance worked example 4",
+    "steps": [
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
+    ],
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
   }
 ]

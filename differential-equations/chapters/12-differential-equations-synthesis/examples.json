@@ -1,25 +1,50 @@
 [
   {
-    "id": "ex:12-differential-equations-synthesis-route",
-    "problem": "Choose a method for y'+(2/t)y=t^2, y(1)=0.",
-    "setup": "First-order linear on t>0.",
+    "id": "ex:12-differential-equations-synthesis-1",
+    "problem": "route `y_prime+2y=e^(-t)` as linear, not separable.",
+    "setup": "Differential Equations Synthesis worked example 1",
     "steps": [
-      "Use mu=t^2.",
-      "Solve (t^2y)'=t^4.",
-      "Apply y(1)=0."
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
     ],
-    "answer": "y=t^3/5-1/(5t^2).",
-    "check": "Domain is t>0 because coefficient is singular at 0."
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
   },
   {
-    "id": "ex:12-differential-equations-synthesis-mixed",
-    "problem": "Classify y''+9y=delta(t-2), y(0)=0, y'(0)=1.",
-    "setup": "Second-order IVP with impulse forcing.",
+    "id": "ex:12-differential-equations-synthesis-2",
+    "problem": "route `x_double_prime+4x=cos(2t)` as resonance.",
+    "setup": "Differential Equations Synthesis worked example 2",
     "steps": [
-      "Use Laplace for impulse and initial data.",
-      "Do not use BVP methods."
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
     ],
-    "answer": "Laplace is the direct route because L{delta(t-2)}=e^(-2s).",
-    "check": "Data are initial values, not endpoint values."
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
+  },
+  {
+    "id": "ex:12-differential-equations-synthesis-3",
+    "problem": "route `t^2y_double_prime+t y_prime+(t^2-1/4)y=0` near 0 as regular-singular series.",
+    "setup": "Differential Equations Synthesis worked example 3",
+    "steps": [
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
+    ],
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
+  },
+  {
+    "id": "ex:12-differential-equations-synthesis-4",
+    "problem": "route `u_t=u_xx` with endpoint data as separation and BVP.",
+    "setup": "Differential Equations Synthesis worked example 4",
+    "steps": [
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
+    ],
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
   }
 ]

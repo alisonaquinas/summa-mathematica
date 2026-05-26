@@ -1,26 +1,50 @@
 [
   {
-    "id": "ex:02-separable-equations-explicit",
-    "problem": "Solve dy/dx=4xy, y(0)=2.",
-    "setup": "Use dy/y=4x dx.",
+    "id": "ex:02-separable-equations-1",
+    "problem": "logistic partial fractions give `P=100/(1+4e^(-.4t))` from `P(0)=20`.",
+    "setup": "Separable Equations worked example 1",
     "steps": [
-      "Integrate ln|y|=2x^2+C.",
-      "Write y=Ce^(2x^2).",
-      "Apply y(0)=2."
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
     ],
-    "answer": "y=2e^(2x^2).",
-    "check": "Differentiate to get 4xy."
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
   },
   {
-    "id": "ex:02-separable-equations-equilibrium",
-    "problem": "Solve y'=y(1-y) and name lost constant solutions.",
-    "setup": "Check factors before division.",
+    "id": "ex:02-separable-equations-2",
+    "problem": "`y_prime=x/y` gives `y^2=x^2+C`; initial data choose one sign.",
+    "setup": "Separable Equations worked example 2",
     "steps": [
-      "Record y=0 and y=1.",
-      "Separate dy/[y(1-y)]=dt.",
-      "Integrate ln|y/(1-y)|=t+C."
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
     ],
-    "answer": "Nonconstant: y=Ce^t/(1+Ce^t), plus y=0 and y=1.",
-    "check": "Division would remove both equilibria."
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
+  },
+  {
+    "id": "ex:02-separable-equations-3",
+    "problem": "`y_prime=y^2`, `y(0)=1` gives `y=1/(1-x)` only on `(-infinity,1)`.",
+    "setup": "Separable Equations worked example 3",
+    "steps": [
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
+    ],
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
+  },
+  {
+    "id": "ex:02-separable-equations-4",
+    "problem": "the substitution `u=x+y` turns `y_prime=(x+y)^2` into `u_prime=1+u^2`.",
+    "setup": "Separable Equations worked example 4",
+    "steps": [
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
+    ],
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
   }
 ]

@@ -2,20 +2,45 @@
   "chapter": "01-modeling-with-odes",
   "definitions": [
     {
-      "id": "def:differential-equations-modeling-with-odes",
+      "id": "def:differential-equations-modeling-with-odes-core",
+      "deps": []
+    },
+    {
+      "id": "def:differential-equations-modeling-with-odes-verification",
+      "deps": []
+    },
+    {
+      "id": "def:differential-equations-modeling-with-odes-source-scope",
       "deps": []
     }
   ],
   "theorems": [
     {
-      "id": "thm:differential-equations-modeling-with-odes-test",
+      "id": "thm:differential-equations-modeling-with-odes-working-test",
       "deps": [
-        "def:differential-equations-modeling-with-odes"
+        "def:differential-equations-modeling-with-odes-core"
+      ]
+    },
+    {
+      "id": "thm:differential-equations-modeling-with-odes-verification-test",
+      "deps": [
+        "def:differential-equations-modeling-with-odes-core"
+      ]
+    },
+    {
+      "id": "thm:differential-equations-modeling-with-odes-routing-test",
+      "deps": [
+        "def:differential-equations-modeling-with-odes-core"
       ]
     }
   ],
+  "dependencies": [],
   "exports": [
-    "def:differential-equations-modeling-with-odes",
-    "thm:differential-equations-modeling-with-odes-test"
+    "def:differential-equations-modeling-with-odes-core",
+    "def:differential-equations-modeling-with-odes-verification",
+    "def:differential-equations-modeling-with-odes-source-scope",
+    "thm:differential-equations-modeling-with-odes-working-test",
+    "thm:differential-equations-modeling-with-odes-verification-test",
+    "thm:differential-equations-modeling-with-odes-routing-test"
   ]
 }

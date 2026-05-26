@@ -2,13 +2,12 @@
 
 score: 18/20
 
-- question form: explicit opening question.
-- objections: procedure-only, example-only, and edge-case objections are
-  addressed.
-- contrary: concise principle about object, hypotheses, construction, and
-  verification.
-- main answer: definitions/theorems precede examples.
-- replies: replies match all objections.
-- logical flow: topic concepts lead to method and verification.
+- question form: asks how to use linear first-order equations as a reliable method.
+- objections: compact-recipe, example-only, and optional-verification objections are answered.
+- contrary: reliability requires hypotheses, construction, data, interval, and verification.
+- main answer: chapter-specific definitions and theorems precede source map, examples, and verification.
+- replies: replies match the objections and the chapter failure modes.
+- logical flow: source scope leads to method, worked examples, figure-equivalent checks, exercises, and audit.
 - voice: impersonal mathematical exposition.
-- term control: Standard form `y' + p(t)y = g(t)`, integrating factor, solution formula, distinction from separable are distinguished.
+- term control: standard linear form, integrating factor, exact equation, potential, nonstandard multiplier, Bernoulli reduction, classification are named and kept distinct.
+- chapter-specific verification: Check product rule, potential derivatives, and substitution into the original nonlinear equation after Bernoulli.

@@ -2,20 +2,47 @@
   "chapter": "09-series-solutions",
   "definitions": [
     {
-      "id": "def:differential-equations-series-solutions",
+      "id": "def:differential-equations-series-solutions-core",
+      "deps": []
+    },
+    {
+      "id": "def:differential-equations-series-solutions-verification",
+      "deps": []
+    },
+    {
+      "id": "def:differential-equations-series-solutions-source-scope",
       "deps": []
     }
   ],
   "theorems": [
     {
-      "id": "thm:differential-equations-series-solutions-test",
+      "id": "thm:differential-equations-series-solutions-working-test",
       "deps": [
-        "def:differential-equations-series-solutions"
+        "def:differential-equations-series-solutions-core"
+      ]
+    },
+    {
+      "id": "thm:differential-equations-series-solutions-verification-test",
+      "deps": [
+        "def:differential-equations-series-solutions-core"
+      ]
+    },
+    {
+      "id": "thm:differential-equations-series-solutions-routing-test",
+      "deps": [
+        "def:differential-equations-series-solutions-core"
       ]
     }
   ],
+  "dependencies": [
+    "def:differential-equations-modeling-with-odes-core"
+  ],
   "exports": [
-    "def:differential-equations-series-solutions",
-    "thm:differential-equations-series-solutions-test"
+    "def:differential-equations-series-solutions-core",
+    "def:differential-equations-series-solutions-verification",
+    "def:differential-equations-series-solutions-source-scope",
+    "thm:differential-equations-series-solutions-working-test",
+    "thm:differential-equations-series-solutions-verification-test",
+    "thm:differential-equations-series-solutions-routing-test"
   ]
 }

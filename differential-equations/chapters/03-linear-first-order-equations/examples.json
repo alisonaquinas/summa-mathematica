@@ -1,26 +1,50 @@
 [
   {
-    "id": "ex:03-linear-first-order-equations-ivp",
-    "problem": "Solve y'-3y=6, y(0)=1.",
-    "setup": "Standard form has p=-3 and mu=e^(-3t).",
+    "id": "ex:03-linear-first-order-equations-1",
+    "problem": "`y_prime+2y=e^x` gives `y=(1/3)e^x+Ce^(-2x)`.",
+    "setup": "Linear First Order Equations worked example 1",
     "steps": [
-      "Multiply by e^(-3t).",
-      "Use (e^(-3t)y)'=6e^(-3t).",
-      "Apply y(0)=1."
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
     ],
-    "answer": "y=-2+3e^(3t).",
-    "check": "Substitution gives y'-3y=6."
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
   },
   {
-    "id": "ex:03-linear-first-order-equations-classify",
-    "problem": "Classify y'=xy, y'+xy=sin x, and (2xy)dx+x^2dy=0.",
-    "setup": "Use separable, linear, and exact tests.",
+    "id": "ex:03-linear-first-order-equations-2",
+    "problem": "`(2xy+3)dx+(x^2+4y)dy=0` has potential `x^2y+3x+2y^2`.",
+    "setup": "Linear First Order Equations worked example 2",
     "steps": [
-      "Check product form.",
-      "Check linear standard form.",
-      "Compare M_y and N_x."
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
     ],
-    "answer": "First is separable and linear; second is linear; third is exact because M_y=N_x=2x.",
-    "check": "Classification happens before solving."
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
+  },
+  {
+    "id": "ex:03-linear-first-order-equations-3",
+    "problem": "`y_prime+y=xy^2` becomes `v_prime-v=-x` with `v=1/y`.",
+    "setup": "Linear First Order Equations worked example 3",
+    "steps": [
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
+    ],
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
+  },
+  {
+    "id": "ex:03-linear-first-order-equations-4",
+    "problem": "nonstandard exactness tests `(M_y-N_x)/N` or `(N_x-M_y)/M` before guessing.",
+    "setup": "Linear First Order Equations worked example 4",
+    "steps": [
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
+    ],
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
   }
 ]

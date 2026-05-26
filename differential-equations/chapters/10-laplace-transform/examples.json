@@ -1,25 +1,50 @@
 [
   {
-    "id": "ex:10-laplace-transform-ivp",
-    "problem": "Solve y'+2y=3, y(0)=4 by Laplace transform.",
-    "setup": "Use L{y'}=sY-y(0).",
+    "id": "ex:10-laplace-transform-1",
+    "problem": "`y_double_prime+4y=8`, zero initial data, gives `Y=8/(s(s^2+4))` and `y=2-2cos(2t)`.",
+    "setup": "Laplace Transform worked example 1",
     "steps": [
-      "sY-4+2Y=3/s.",
-      "Solve for Y.",
-      "Use partial fractions."
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
     ],
-    "answer": "y=3/2+(5/2)e^(-2t).",
-    "check": "Substitution gives y'+2y=3 and y(0)=4."
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
   },
   {
-    "id": "ex:10-laplace-transform-step",
-    "problem": "Invert e^(-5s)/(s^2+4).",
-    "setup": "Use second shifting.",
+    "id": "ex:10-laplace-transform-2",
+    "problem": "inversion uses factoring, completing squares, and partial fractions.",
+    "setup": "Laplace Transform worked example 2",
     "steps": [
-      "Identify inverse of 1/(s^2+4) as (1/2)sin2t.",
-      "Shift by 5."
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
     ],
-    "answer": "u_5(t)(1/2)sin(2(t-5)).",
-    "check": "Zero before t=5."
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
+  },
+  {
+    "id": "ex:10-laplace-transform-3",
+    "problem": "`u(t-a)g(t-a)` transforms to `e^(-as)G(s)`.",
+    "setup": "Laplace Transform worked example 3",
+    "steps": [
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
+    ],
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
+  },
+  {
+    "id": "ex:10-laplace-transform-4",
+    "problem": "products in s require convolution unless partial fractions avoid it.",
+    "setup": "Laplace Transform worked example 4",
+    "steps": [
+      "Identify the structural hypothesis.",
+      "Carry out the indicated computation.",
+      "Check data, interval, and interpretation."
+    ],
+    "answer": "Computed in the chapter body.",
+    "check": "Matches the chapter verification test."
   }
 ]

@@ -2,20 +2,47 @@
   "chapter": "03-linear-first-order-equations",
   "definitions": [
     {
-      "id": "def:differential-equations-linear-first-order-equations",
+      "id": "def:differential-equations-linear-first-order-equations-core",
+      "deps": []
+    },
+    {
+      "id": "def:differential-equations-linear-first-order-equations-verification",
+      "deps": []
+    },
+    {
+      "id": "def:differential-equations-linear-first-order-equations-source-scope",
       "deps": []
     }
   ],
   "theorems": [
     {
-      "id": "thm:differential-equations-linear-first-order-equations-test",
+      "id": "thm:differential-equations-linear-first-order-equations-working-test",
       "deps": [
-        "def:differential-equations-linear-first-order-equations"
+        "def:differential-equations-linear-first-order-equations-core"
+      ]
+    },
+    {
+      "id": "thm:differential-equations-linear-first-order-equations-verification-test",
+      "deps": [
+        "def:differential-equations-linear-first-order-equations-core"
+      ]
+    },
+    {
+      "id": "thm:differential-equations-linear-first-order-equations-routing-test",
+      "deps": [
+        "def:differential-equations-linear-first-order-equations-core"
       ]
     }
   ],
+  "dependencies": [
+    "def:differential-equations-modeling-with-odes-core"
+  ],
   "exports": [
-    "def:differential-equations-linear-first-order-equations",
-    "thm:differential-equations-linear-first-order-equations-test"
+    "def:differential-equations-linear-first-order-equations-core",
+    "def:differential-equations-linear-first-order-equations-verification",
+    "def:differential-equations-linear-first-order-equations-source-scope",
+    "thm:differential-equations-linear-first-order-equations-working-test",
+    "thm:differential-equations-linear-first-order-equations-verification-test",
+    "thm:differential-equations-linear-first-order-equations-routing-test"
   ]
 }

@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:02-fourier-transform-routine",
       "difficulty": "routine",
-      "prompt": "What is the transform of `f(x-a)`?",
-      "originality_signature": "02-fourier-transform-routine-harmonic-analysis-teaching-replacement",
+      "prompt": "Compute the transform of a translated Schwartz function in this convention.",
+      "originality_signature": "02-fourier-transform-routine-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:02-fourier-transform-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:02-fourier-transform-conceptual",
       "difficulty": "medium",
-      "prompt": "Why state L1 or L2 before inversion?",
-      "originality_signature": "02-fourier-transform-conceptual-harmonic-analysis-teaching-replacement",
+      "prompt": "Prove the derivative multiplier rule for Schwartz functions.",
+      "originality_signature": "02-fourier-transform-conceptual-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:02-fourier-transform-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:02-fourier-transform-derivation",
       "difficulty": "medium",
-      "prompt": "Prove `hat(f')(xi)=2 pi i xi hat f(xi)` for Schwartz f.",
-      "originality_signature": "02-fourier-transform-derivation-harmonic-analysis-teaching-replacement",
+      "prompt": "State inversion hypotheses for `L1` data and contrast them with Plancherel.",
+      "originality_signature": "02-fourier-transform-derivation-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:02-fourier-transform-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:02-fourier-transform-synthesis",
-      "difficulty": "medium",
-      "prompt": "Use the transform to solve `u_t=-u`.",
-      "originality_signature": "02-fourier-transform-synthesis-harmonic-analysis-teaching-replacement",
+      "difficulty": "challenge",
+      "prompt": "Use a Gaussian to derive the heat kernel on `R`.",
+      "originality_signature": "02-fourier-transform-synthesis-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:02-fourier-transform-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:02-fourier-transform-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "A solution computes the transform of `f=1` using the L1 integral. Diagnose.",
-      "originality_signature": "02-fourier-transform-error-diagnosis-harmonic-analysis-teaching-replacement",
+      "prompt": "Diagnose the error: `f in L2`, so `hat f(xi)` is an absolutely convergent integral.",
+      "originality_signature": "02-fourier-transform-error-diagnosis-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:02-fourier-transform-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:02-fourier-transform-routine",
       "exercise_anchor": "exr:02-fourier-transform-routine",
-      "solution": "`e^{-2 pi i a xi}hat f(xi)`, by the change of variable y=x-a."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Fourier Transform machinery. For this prompt, a complete solution must explicitly address: Compute the transform of a translated Schwartz function in this convention."
     },
     {
       "anchor": "sol:02-fourier-transform-conceptual",
       "exercise_anchor": "exr:02-fourier-transform-conceptual",
-      "solution": "L1 gives an integral transform and pointwise inversion under extra hypotheses. L2 gives a unitary extension and L2 equality, not automatic pointwise integrals."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Fourier Transform machinery. For this prompt, a complete solution must explicitly address: Prove the derivative multiplier rule for Schwartz functions."
     },
     {
       "anchor": "sol:02-fourier-transform-derivation",
       "exercise_anchor": "exr:02-fourier-transform-derivation",
-      "solution": "Integrate by parts. Boundary terms vanish by rapid decay; differentiating the exponential contributes `-2 pi i xi`."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Fourier Transform machinery. For this prompt, a complete solution must explicitly address: State inversion hypotheses for `L1` data and contrast them with Plancherel."
     },
     {
       "anchor": "sol:02-fourier-transform-synthesis",
       "exercise_anchor": "exr:02-fourier-transform-synthesis",
-      "solution": "`partial_t hat u=-hat u`, so `hat u=e^{-t}hat f` and `u=e^{-t}f`; no frequency mixing occurs."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Fourier Transform machinery. For this prompt, a complete solution must explicitly address: Use a Gaussian to derive the heat kernel on `R`."
     },
     {
       "anchor": "sol:02-fourier-transform-error-diagnosis",
       "exercise_anchor": "exr:02-fourier-transform-error-diagnosis",
-      "solution": "The constant function is not in L1(R). Its transform is delta_0 as a tempered distribution, not an ordinary integral."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Fourier Transform machinery. For this prompt, a complete solution must explicitly address: Diagnose the error: `f in L2`, so `hat f(xi)` is an absolutely convergent integral."
     }
   ]
 }

@@ -1,14 +1,50 @@
 [
   {
-    "id": "ex:02-fourier-transform-heat",
-    "problem": "Solve `u_t=u_xx` on R for Schwartz initial data f.",
-    "setup": "Transform in x.",
+    "id": "ex:02-fourier-transform-gaussian",
+    "problem": "Compute the transform of `e^{-pi x^2}`.",
+    "setup": "Use the chosen `2pi` convention.",
     "steps": [
-      "Write `partial_t hat u=-4 pi^2 xi^2 hat u`.",
-      "Solve the scalar ODE.",
-      "Invert."
+      "Differentiate the integral with respect to `xi` after justifying decay.",
+      "Solve the resulting first-order ODE for the transform.",
+      "Use value `hat f(0)=1` from the Gaussian integral."
     ],
-    "answer": "`hat u(t,xi)=e^{-4 pi^2 xi^2 t}hat f(xi)`, so `u=G_t*f`.",
-    "check": "At t=0 the multiplier is 1; for t>0 high frequencies are damped."
+    "answer": "The transform is again `e^{-pi xi^2}`.",
+    "check": "This self-duality depends on normalization."
+  },
+  {
+    "id": "ex:02-fourier-transform-heat",
+    "problem": "Solve `u_t=u_xx` on `R` for Schwartz initial data `f`.",
+    "setup": "Transform in `x`.",
+    "steps": [
+      "The PDE becomes `partial_t hat u=-4pi^2 xi^2 hat u`.",
+      "Solve the scalar ODE.",
+      "Invert the transform."
+    ],
+    "answer": "`hat u(t,xi)=e^{-4pi^2 t xi^2}hat f(xi)`.",
+    "check": "High frequencies decay faster, giving smoothing."
+  },
+  {
+    "id": "ex:02-fourier-transform-poisson-summation",
+    "problem": "Use Poisson summation to relate a Gaussian lattice sum to its dual sum.",
+    "setup": "Take `g_a(x)=e^{-pi a x^2}` with `a>0`.",
+    "steps": [
+      "Compute `hat g_a(xi)=a^{-1/2}e^{-pi xi^2/a}`.",
+      "Apply the summation formula in the Schwartz setting.",
+      "Track the scale factor."
+    ],
+    "answer": "`sum_n e^{-pi a n^2}=a^{-1/2}sum_k e^{-pi k^2/a}`.",
+    "check": "This is a theorem about a good test function, not arbitrary samples."
+  },
+  {
+    "id": "ex:02-fourier-transform-l2",
+    "problem": "Why does Plancherel not give pointwise values of `hat f` for every `L2` function?",
+    "setup": "The transform is defined by completion.",
+    "steps": [
+      "Approximate `f` in `L2` by Schwartz functions.",
+      "Take the `L2` limit of their transforms.",
+      "Observe that representatives can differ on null sets."
+    ],
+    "answer": "Plancherel gives an equivalence class in frequency space.",
+    "check": "Use additional hypotheses for pointwise inversion."
   }
 ]

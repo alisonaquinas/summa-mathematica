@@ -3,14 +3,100 @@
   "definitions": [
     {
       "id": "def:harmonic-analysis-hilbert-transform",
-      "deps": []
+      "deps": [
+        "07-singular-integrals"
+      ],
+      "term": "Hilbert Transform"
+    },
+    {
+      "id": "def:08-hilbert-transform:1",
+      "term": "Real-line Hilbert transform",
+      "deps": [
+        "07-singular-integrals"
+      ],
+      "summary": "`Hf(x)=pv (1/pi) integral f(y)/(x-y) dy`."
+    },
+    {
+      "id": "def:08-hilbert-transform:2",
+      "term": "Multiplier",
+      "deps": [
+        "07-singular-integrals"
+      ],
+      "summary": "Under the book convention, the multiplier is `-i sign(xi)`."
+    },
+    {
+      "id": "def:08-hilbert-transform:3",
+      "term": "Circle version",
+      "deps": [
+        "07-singular-integrals"
+      ],
+      "summary": "On `T`, positive and negative Fourier modes are multiplied by opposite imaginary signs; constants map to zero."
+    },
+    {
+      "id": "def:08-hilbert-transform:4",
+      "term": "Hardy boundary link",
+      "deps": [
+        "07-singular-integrals"
+      ],
+      "summary": "Hilbert transform pairs boundary real and imaginary parts for analytic functions under appropriate hypotheses."
     }
   ],
   "theorems": [
     {
       "id": "thm:harmonic-analysis-hilbert-transform-test",
-      "deps": []
+      "deps": [
+        "def:harmonic-analysis-hilbert-transform",
+        "07-singular-integrals"
+      ],
+      "title": "Hilbert Transform Working Test"
+    },
+    {
+      "id": "thm:08-hilbert-transform:1",
+      "title": "L2 boundedness",
+      "deps": [
+        "def:harmonic-analysis-hilbert-transform",
+        "07-singular-integrals"
+      ],
+      "summary": "On `L2`, multiplier modulus one away from zero gives boundedness and `H^2=-I` on the zero-mean real-line model."
+    },
+    {
+      "id": "thm:08-hilbert-transform:2",
+      "title": "Lp boundedness",
+      "deps": [
+        "def:harmonic-analysis-hilbert-transform",
+        "07-singular-integrals"
+      ],
+      "summary": "Calderon-Zygmund theory gives boundedness for `1<p<infinity`."
+    },
+    {
+      "id": "thm:08-hilbert-transform:3",
+      "title": "Endpoint boundary",
+      "deps": [
+        "def:harmonic-analysis-hilbert-transform",
+        "07-singular-integrals"
+      ],
+      "summary": "`H` is not strong type `(1,1)` or `L_infinity -> L_infinity`; endpoint replacements use weak type, BMO, or Hardy-space language."
     }
   ],
-  "exports": []
+  "dependencies": [
+    "07-singular-integrals"
+  ],
+  "exports": [
+    "def:harmonic-analysis-hilbert-transform",
+    "def:08-hilbert-transform:1",
+    "def:08-hilbert-transform:2",
+    "def:08-hilbert-transform:3",
+    "def:08-hilbert-transform:4",
+    "thm:harmonic-analysis-hilbert-transform-test",
+    "thm:08-hilbert-transform:1",
+    "thm:08-hilbert-transform:2",
+    "thm:08-hilbert-transform:3"
+  ],
+  "verification": [
+    "Choose real line or circle.",
+    "State sign convention.",
+    "Use multiplier for `L2`, Calderon-Zygmund for `Lp`, and endpoint substitutes for `p=1,infinity`.",
+    "Check constants and zero modes."
+  ],
+  "source_alignment": "Katznelson III supplies conjugate-function and classical boundary material; Pereyra-Ward 6.8 and 8.7 supply computational projects; Murphy 6-7 supplies singular-integral and multiplier framing."
 }

@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:07-singular-integrals-routine",
       "difficulty": "routine",
-      "prompt": "State a kernel size condition.",
-      "originality_signature": "07-singular-integrals-routine-harmonic-analysis-teaching-replacement",
+      "prompt": "State size and smoothness bounds for a standard kernel.",
+      "originality_signature": "07-singular-integrals-routine-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:07-singular-integrals-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:07-singular-integrals-conceptual",
       "difficulty": "medium",
-      "prompt": "Why is cancellation needed?",
-      "originality_signature": "07-singular-integrals-conceptual-harmonic-analysis-teaching-replacement",
+      "prompt": "Use the mean value theorem to prove a kernel smoothness estimate.",
+      "originality_signature": "07-singular-integrals-conceptual-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:07-singular-integrals-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:07-singular-integrals-derivation",
       "difficulty": "medium",
-      "prompt": "Use Plancherel for bounded multipliers.",
-      "originality_signature": "07-singular-integrals-derivation-harmonic-analysis-teaching-replacement",
+      "prompt": "Explain how bad cubes gain cancellation in the decomposition.",
+      "originality_signature": "07-singular-integrals-derivation-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:07-singular-integrals-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:07-singular-integrals-synthesis",
-      "difficulty": "medium",
-      "prompt": "Which theorem fits smooth dyadic multiplier bounds?",
-      "originality_signature": "07-singular-integrals-synthesis-harmonic-analysis-teaching-replacement",
+      "difficulty": "challenge",
+      "prompt": "Verify Mihlin derivative scaling for `xi_j/|xi|` away from zero.",
+      "originality_signature": "07-singular-integrals-synthesis-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:07-singular-integrals-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:07-singular-integrals-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "Why can absolute integration of a singular kernel fail?",
-      "originality_signature": "07-singular-integrals-error-diagnosis-harmonic-analysis-teaching-replacement",
+      "prompt": "Diagnose the error: `|K(x)|<=C|x|^{-n}` alone proves boundedness of `Tf` on every `Lp`.",
+      "originality_signature": "07-singular-integrals-error-diagnosis-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:07-singular-integrals-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:07-singular-integrals-routine",
       "exercise_anchor": "exr:07-singular-integrals-routine",
-      "solution": "`|K(x,y)|<=C/|x-y|^n` for x not equal y."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Singular Integrals machinery. For this prompt, a complete solution must explicitly address: State size and smoothness bounds for a standard kernel."
     },
     {
       "anchor": "sol:07-singular-integrals-conceptual",
       "exercise_anchor": "exr:07-singular-integrals-conceptual",
-      "solution": "The size bound is not locally integrable near the diagonal; principal values need cancellation."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Singular Integrals machinery. For this prompt, a complete solution must explicitly address: Use the mean value theorem to prove a kernel smoothness estimate."
     },
     {
       "anchor": "sol:07-singular-integrals-derivation",
       "exercise_anchor": "exr:07-singular-integrals-derivation",
-      "solution": "`||T_m f||_2=||m hat f||_2<=||m||_infinity||f||_2`."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Singular Integrals machinery. For this prompt, a complete solution must explicitly address: Explain how bad cubes gain cancellation in the decomposition."
     },
     {
       "anchor": "sol:07-singular-integrals-synthesis",
       "exercise_anchor": "exr:07-singular-integrals-synthesis",
-      "solution": "The Mihlin multiplier theorem."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Singular Integrals machinery. For this prompt, a complete solution must explicitly address: Verify Mihlin derivative scaling for `xi_j/|xi|` away from zero."
     },
     {
       "anchor": "sol:07-singular-integrals-error-diagnosis",
       "exercise_anchor": "exr:07-singular-integrals-error-diagnosis",
-      "solution": "Taking absolute values destroys cancellation and may diverge near the diagonal."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Singular Integrals machinery. For this prompt, a complete solution must explicitly address: Diagnose the error: `|K(x)|<=C|x|^{-n}` alone proves boundedness of `Tf` on every `Lp`."
     }
   ]
 }

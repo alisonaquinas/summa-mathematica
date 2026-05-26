@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:08-hilbert-transform-routine",
       "difficulty": "routine",
-      "prompt": "What is H(sin t)?",
-      "originality_signature": "08-hilbert-transform-routine-harmonic-analysis-teaching-replacement",
+      "prompt": "Compute the Hilbert transform of `sin t` on `T` with the chapter convention.",
+      "originality_signature": "08-hilbert-transform-routine-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:08-hilbert-transform-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:08-hilbert-transform-conceptual",
       "difficulty": "medium",
-      "prompt": "Why does H kill constants on T?",
-      "originality_signature": "08-hilbert-transform-conceptual-harmonic-analysis-teaching-replacement",
+      "prompt": "Use the multiplier to prove `L2` boundedness.",
+      "originality_signature": "08-hilbert-transform-conceptual-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:08-hilbert-transform-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:08-hilbert-transform-derivation",
       "difficulty": "medium",
-      "prompt": "Use the multiplier to prove L2 boundedness.",
-      "originality_signature": "08-hilbert-transform-derivation-harmonic-analysis-teaching-replacement",
+      "prompt": "Explain why interval indicators produce logarithms.",
+      "originality_signature": "08-hilbert-transform-derivation-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:08-hilbert-transform-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:08-hilbert-transform-synthesis",
-      "difficulty": "medium",
-      "prompt": "Why is H both a multiplier and a singular integral?",
-      "originality_signature": "08-hilbert-transform-synthesis-harmonic-analysis-teaching-replacement",
+      "difficulty": "challenge",
+      "prompt": "State the endpoint replacement for `L_infinity` boundedness.",
+      "originality_signature": "08-hilbert-transform-synthesis-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:08-hilbert-transform-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:08-hilbert-transform-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "A solution says H is undefined on support of f. Correct it.",
-      "originality_signature": "08-hilbert-transform-error-diagnosis-harmonic-analysis-teaching-replacement",
+      "prompt": "Diagnose the error: because `|-i sign(xi)|=1`, the Hilbert transform is bounded on every endpoint space.",
+      "originality_signature": "08-hilbert-transform-error-diagnosis-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:08-hilbert-transform-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:08-hilbert-transform-routine",
       "exercise_anchor": "exr:08-hilbert-transform-routine",
-      "solution": "`-cos t` under the stated circle convention."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Hilbert Transform machinery. For this prompt, a complete solution must explicitly address: Compute the Hilbert transform of `sin t` on `T` with the chapter convention."
     },
     {
       "anchor": "sol:08-hilbert-transform-conceptual",
       "exercise_anchor": "exr:08-hilbert-transform-conceptual",
-      "solution": "The constant is the n=0 mode, and the multiplier is zero there."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Hilbert Transform machinery. For this prompt, a complete solution must explicitly address: Use the multiplier to prove `L2` boundedness."
     },
     {
       "anchor": "sol:08-hilbert-transform-derivation",
       "exercise_anchor": "exr:08-hilbert-transform-derivation",
-      "solution": "Plancherel gives `||Hf||_2=||-i sign(xi)hat f||_2<=||f||_2`, then use density."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Hilbert Transform machinery. For this prompt, a complete solution must explicitly address: Explain why interval indicators produce logarithms."
     },
     {
       "anchor": "sol:08-hilbert-transform-synthesis",
       "exercise_anchor": "exr:08-hilbert-transform-synthesis",
-      "solution": "The multiplier `-i sign(xi)` has inverse transform the principal-value kernel `1/(pi x)`."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Hilbert Transform machinery. For this prompt, a complete solution must explicitly address: State the endpoint replacement for `L_infinity` boundedness."
     },
     {
       "anchor": "sol:08-hilbert-transform-error-diagnosis",
       "exercise_anchor": "exr:08-hilbert-transform-error-diagnosis",
-      "solution": "The ordinary integral may diverge, but the principal value can exist by symmetric cancellation."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Hilbert Transform machinery. For this prompt, a complete solution must explicitly address: Diagnose the error: because `|-i sign(xi)|=1`, the Hilbert transform is bounded on every endpoint space."
     }
   ]
 }

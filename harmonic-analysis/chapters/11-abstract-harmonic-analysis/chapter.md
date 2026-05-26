@@ -7,106 +7,167 @@ kg_deps:
   def:harmonic-analysis-abstract-harmonic-analysis: []
   thm:harmonic-analysis-abstract-harmonic-analysis-test:
     - def:harmonic-analysis-abstract-harmonic-analysis
+    - 04-convolution
+    - 05-l2-methods
 exports:
   - def:harmonic-analysis-abstract-harmonic-analysis
   - thm:harmonic-analysis-abstract-harmonic-analysis-test
+  - def:11-abstract-harmonic-analysis:1
+  - def:11-abstract-harmonic-analysis:2
+  - def:11-abstract-harmonic-analysis:3
+  - def:11-abstract-harmonic-analysis:4
+  - thm:11-abstract-harmonic-analysis:1
+  - thm:11-abstract-harmonic-analysis:2
+  - thm:11-abstract-harmonic-analysis:3
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-What must a learner know to use abstract harmonic analysis as harmonic analysis rather
-than as a memorized label?
+What remains of Fourier analysis when the domain is a group instead of `R` or `T`?
 
 ## Objections
 
-One objection says formulas are enough. Another says theorem names can be used
-without stating hypotheses. A third says convergence modes, endpoint cases, and
-normalizations can be repaired after the computation.
+One objection says the familiar formula is enough. Another says theorem names can be used without restating their hypotheses. A third says endpoint cases, constants, and topology can be repaired after the computation.
 
 ## On The Contrary
 
-Harmonic-analysis methods work only when the domain, normalization, function
-space, and theorem output are explicit.
+The real object is not the coordinate formula but translation, Haar measure, characters, and duality.
 
 ## Main Answer
 
 > [!def] Abstract Harmonic Analysis {#def:harmonic-analysis-abstract-harmonic-analysis}
-> A locally compact abelian group G has Haar measure: a nonzero translation-invariant measure, unique up to scale. A character is a continuous homomorphism `gamma:G->T`. The dual group `G_hat` is the character group. For integrable f, `hat f(gamma)=integral_G f(x)conjugate(gamma(x)) dx` after Haar normalization.
+> This chapter studies locally compact abelian groups, Haar measure, characters, dual groups, finite and compact transforms, inversion, convolution algebras, and Tauberian boundaries. The working object is not a bare formula; it is a formula plus domain, measure normalization, function space, and output type.
 
 > [!thm] Abstract Harmonic Analysis Working Test {#thm:harmonic-analysis-abstract-harmonic-analysis-test}
-> Finite abelian groups, Z, T, Rn, and products fit one character framework. With compatible Haar measures, inversion and Plancherel hold in the LCA setting. Key dualities are `Z_hat=T`, `T_hat=Z`, `R_hat=R`, and finite cyclic groups dual to themselves. Banach algebra methods reinterpret convolution and lead toward Wiener Tauberian and spectral synthesis.
+> A solution in this chapter is valid when it identifies the object, applies a theorem with its real hypotheses, performs the estimate or computation, and returns an answer in the original variables.
 > [!proof]
-> Characters diagonalize translations. Haar measure supplies invariant integration for orthogonality. Finite groups reduce to character tables; compact groups use discrete duals; noncompact groups require integration over the dual. Pontryagin duality identifies G with its double dual under standard hypotheses.
+> The proof strategy is local to abstract harmonic analysis: choose the correct representation, use the structural estimate, and check the endpoint or normalization before interpreting the result.
 
-Source alignment: Murphy 4; Pereyra-Ward 6.9; Katznelson VII-VIII.
+Source alignment: Murphy 4 supplies LCA group machinery; Pereyra-Ward 6.9 supplies finite and pedagogical dual examples; Katznelson VII-VIII supplies Banach algebra and Tauberian boundary material.
 
-Load-bearing ideas:
+### Load-Bearing Objects
 
-- locally compact abelian groups
-- Haar measure
-- characters
-- dual group
-- finite, compact, and LCA transforms
-- Pontryagin duality
-- Banach algebra and Tauberian outlook
+> [!def] Haar measure {#def:11-abstract-harmonic-analysis:1}
+> A translation-invariant measure on a locally compact group, unique up to scale; compact groups are usually normalized to total mass one.
 
-## Working Method
+> [!def] Character {#def:11-abstract-harmonic-analysis:2}
+> A continuous homomorphism from an abelian group into the unit circle.
+
+> [!def] Dual group {#def:11-abstract-harmonic-analysis:3}
+> The group of characters with its natural topology.
+
+> [!def] Group Fourier transform {#def:11-abstract-harmonic-analysis:4}
+> `hat f(gamma)=integral_G f(x)overline{gamma(x)} dmu(x)` under the chosen Haar normalization.
+
+### Theorem Shelf
+
+> [!thm] Finite inversion {#thm:11-abstract-harmonic-analysis:1}
+> On a finite abelian group, characters form an orthogonal basis and inversion is a finite sum with the correct group-size normalization.
+
+> [!thm] Pontryagin duality {#thm:11-abstract-harmonic-analysis:2}
+> Under LCA hypotheses, the double dual identifies with the original group.
+
+> [!thm] Convolution transform {#thm:11-abstract-harmonic-analysis:3}
+> Convolution on the group becomes multiplication on the dual when the integrability hypotheses hold.
+
+### Proof Architecture
+
+- Finite groups reduce to orthogonality of character tables.
+- Compact groups use normalized Haar measure and discrete duals; discrete groups use compact duals.
+- Banach algebra and Tauberian statements require extra spectral machinery and are treated as boundary material, not casual consequences.
+
+### Working Method
 
 1. State the domain and normalization.
-2. State the function space and hypotheses.
+2. State the object class and hypotheses.
 3. Choose the representation or operator theorem.
-4. Perform the computation or estimate.
+4. Perform the computation, estimate, or limiting argument.
 5. Verify the output in the original variables.
 
 ## Worked Examples
 
-> [!example] Describe characters of C3. {#ex:11-abstract-harmonic-analysis-c3}
-> **Problem.** Describe characters of C3.
+> [!example] Describe characters of `C3`. {#ex:11-abstract-harmonic-analysis-c3}
+> **Problem.** Describe characters of `C3`.
 >
-> **Setup.** Write C3 as `{0,1,2}` and `omega=e^{2pi i/3}`.
+> **Setup.** Let `omega=e^{2pi i/3}` and group elements be `0,1,2`.
 >
 > **Steps.**
-> 1. Define `gamma_j(k)=omega^{jk}` for j=0,1,2.
-> 2. Check homomorphism.
-> 3. Use the three characters as basis.
+> 1. For each `k=0,1,2`, define `chi_k(j)=omega^{kj}`.
+> 2. Check homomorphism property.
+> 3. List three distinct characters.
 >
-> **Answer.** The dual has three characters and is isomorphic to C3.
+> **Answer.** The dual of `C3` is again a three-element cyclic group.
 >
-> **Check.** The count matches the group order.
+> **Check.** The identification depends on a generator choice.
 
-> [!example] Compare duals of Z, T, and R. {#ex:11-abstract-harmonic-analysis-duals}
-> **Problem.** Compare duals of Z, T, and R.
+> [!example] Compare duals of `Z`, `T`, and `R`. {#ex:11-abstract-harmonic-analysis-duals}
+> **Problem.** Compare duals of `Z`, `T`, and `R`.
 >
-> **Setup.** Use continuous characters.
+> **Setup.** Use standard LCA duality.
 >
 > **Steps.**
-> 1. Z characters are determined by image of 1 in T.
-> 2. T characters are integer modes.
-> 3. R characters are `x->e^{2pi i x xi}`.
+> 1. Characters of `Z` are determined by image of `1`, giving `T`.
+> 2. Characters of `T` are integer powers, giving `Z`.
+> 3. `R` is self-dual after choosing the exponential convention.
 >
-> **Answer.** `Z_hat=T`, `T_hat=Z`, `R_hat=R`.
+> **Answer.** `hat Z=T`, `hat T=Z`, and `hat R=R` up to convention.
 >
-> **Check.** Compact/discrete swap is the main lesson.
+> **Check.** Topology is part of the statement.
+
+> [!example] Compute inversion on a finite group of size `N`. {#ex:11-abstract-harmonic-analysis-finite-transform}
+> **Problem.** Compute inversion on a finite group of size `N`.
+>
+> **Setup.** Use normalized counting measure or unnormalized counting measure consistently.
+>
+> **Steps.**
+> 1. Define `hat f(chi)=sum_x f(x)overline{chi(x)}` for unnormalized counting.
+> 2. Use character orthogonality.
+> 3. Recover `f(x)=N^{-1}sum_chi hat f(chi)chi(x)`.
+>
+> **Answer.** The factor is `1/N` for unnormalized counting.
+>
+> **Check.** Changing Haar normalization moves the factor.
+
+> [!example] Show convolution becomes multiplication on a finite abelian group. {#ex:11-abstract-harmonic-analysis-convolution}
+> **Problem.** Show convolution becomes multiplication on a finite abelian group.
+>
+> **Setup.** Use sums over group elements.
+>
+> **Steps.**
+> 1. Write `hat{f*g}(chi)=sum_x sum_y f(x-y)g(y)overline{chi(x)}`.
+> 2. Change variables `z=x-y`.
+> 3. Split the character into factors.
+>
+> **Answer.** `hat{f*g}(chi)=hat f(chi)hat g(chi)`.
+>
+> **Check.** This is the same structural theorem as on `R` and `T`.
+
+## Edge Cases And Repairs
+
+Do not blur introductory LCA Fourier analysis with Banach algebra or Tauberian theorems. The latter need spectrum, ideals, and extra hypotheses.
+
+## Verification Lab
+
+- Name the group and topology.
+- Fix Haar normalization.
+- List the dual group.
+- Check inversion constants.
+- Separate finite, compact, discrete, and noncompact cases.
 
 ## Practice Prompts
 
-- Define Haar measure.
-- Why state Haar normalization?
-- Show characters of Z are determined by one unit complex number.
-- Why does convolution become multiplication on an LCA group?
-- A solution treats the dual of T as T. Correct it.
+- Write all characters of `C4`.
+- Prove character orthogonality on a finite abelian group.
+- Compute the transform and inversion constants for normalized counting measure.
+- Explain why `hat Z=T` includes topology, not only set bijection.
+- Diagnose the error: Banach algebra Tauberian conclusions follow from character orthogonality alone.
 
 ## Common Failure Mode
 
-The common failure is to use a keyword before verifying the space where the
-keyword is legal. Repair it by writing:
-`domain + normalization + function class + theorem output + endpoint behavior`.
+The common failure is to use a keyword before verifying the space where the keyword is legal. Repair it by writing: `domain + normalization + function class + theorem output + endpoint behavior`.
 
 ## Replies
 
-To the first objection: formulas are part of the method, but hypotheses decide
-whether they describe functions, L2 limits, distributions, or operators. To the
-second: theorem names carry side conditions. To the third: endpoints and
-normalizations change the answer, so they must be fixed before computing.
+To the first objection: formulas are part of the method, but hypotheses decide whether they describe functions, norm limits, distributions, or operators. To the second: theorem names carry side conditions. To the third: endpoints and normalizations change the answer, so they must be fixed before computing.

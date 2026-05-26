@@ -1,14 +1,50 @@
 [
   {
+    "id": "ex:05-l2-methods-projection",
+    "problem": "Project `1+2 cos t+sin(2t)` onto span `{1,cos t}`.",
+    "setup": "Use normalized `L2(T)` inner products.",
+    "steps": [
+      "The basis components already appear in the expansion.",
+      "The `sin(2t)` term is orthogonal to `1` and `cos t`.",
+      "Keep the coefficients of the selected components."
+    ],
+    "answer": "The projection is `1+2 cos t`.",
+    "check": "This is an `L2` best approximation, not a pointwise truncation theorem."
+  },
+  {
     "id": "ex:05-l2-methods-parseval",
     "problem": "If only `hat f(1)=2` and `hat f(-1)=2` are nonzero, compute normalized L2 energy.",
-    "setup": "Use Parseval.",
+    "setup": "Use Parseval on `T`.",
     "steps": [
-      "Square magnitudes.",
-      "Add them.",
-      "Take square root if norm is requested."
+      "Square the two nonzero coefficients.",
+      "Sum the squares.",
+      "Use normalized convention."
     ],
-    "answer": "`||f||_2^2=4+4=8`.",
-    "check": "This is an energy statement, not pointwise evaluation."
+    "answer": "`||f||_2^2=8`.",
+    "check": "A different circle normalization changes constants."
+  },
+  {
+    "id": "ex:05-l2-methods-bessel",
+    "problem": "Use Bessel to control partial coefficient energy.",
+    "setup": "Take any orthonormal set `{e_1,...,e_N}`.",
+    "steps": [
+      "Project `f` onto the finite span.",
+      "Use Pythagoras.",
+      "Drop the nonnegative error term."
+    ],
+    "answer": "`sum_{j<=N}|<f,e_j>|^2<=||f||_2^2`.",
+    "check": "No completeness is needed."
+  },
+  {
+    "id": "ex:05-l2-methods-noncomplete",
+    "problem": "What fails if an orthonormal system is not complete?",
+    "setup": "Use constants and sine functions as a warning.",
+    "steps": [
+      "The coefficient sequence only sees the closed span.",
+      "A nonzero vector orthogonal to the span has all listed coefficients zero.",
+      "Parseval equality fails for the incomplete system."
+    ],
+    "answer": "Bessel still holds; reconstruction does not.",
+    "check": "Completeness is a theorem, not notation."
   }
 ]

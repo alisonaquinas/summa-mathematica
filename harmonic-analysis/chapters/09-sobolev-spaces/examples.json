@@ -1,14 +1,50 @@
 [
   {
+    "id": "ex:09-sobolev-spaces-embedding",
+    "problem": "Find the target for `W^{1,2}(R^3)`.",
+    "setup": "Use `1/q=1/2-1/3`.",
+    "steps": [
+      "Compute `1/q=1/6`.",
+      "Thus `q=6`.",
+      "State the embedding with dimension and domain."
+    ],
+    "answer": "`W^{1,2}(R^3)` embeds into `L6(R^3)`.",
+    "check": "The same exponent is not valid in every dimension."
+  },
+  {
     "id": "ex:09-sobolev-spaces-jump",
-    "problem": "Why is a step function not H1 across its jump?",
-    "setup": "Its weak derivative contains delta.",
+    "problem": "Why is a step function not `H1` across its jump?",
+    "setup": "Its weak derivative contains a delta mass.",
     "steps": [
       "Compute distributional derivative.",
-      "Observe delta is not L2.",
-      "Compare with H1 definition."
+      "A delta is not an `L2` function.",
+      "Therefore the weak derivative is not in `L2`."
     ],
-    "answer": "It fails H1 because its weak derivative is not in L2.",
-    "check": "The value at the jump is irrelevant."
+    "answer": "The step is not in `H1` across the jump.",
+    "check": "It may belong to lower fractional spaces below the jump threshold."
+  },
+  {
+    "id": "ex:09-sobolev-spaces-fourier-weight",
+    "problem": "Show why one derivative in `L2` controls high-frequency weight.",
+    "setup": "Use `widehat{partial_j f}=2pi i xi_j hat f`.",
+    "steps": [
+      "Sum derivative norms over `j`.",
+      "Obtain a multiple of `int |xi|^2|hat f|^2`.",
+      "Add the `L2` term for low frequencies."
+    ],
+    "answer": "The `H1` norm is equivalent to `L2` plus first weak derivatives in `L2`.",
+    "check": "Constants depend on the transform convention."
+  },
+  {
+    "id": "ex:09-sobolev-spaces-trace",
+    "problem": "Why does trace require domain assumptions?",
+    "setup": "Boundary restriction is lower-dimensional.",
+    "steps": [
+      "Arbitrary rough domains lack uniform flattening.",
+      "Point values are not defined for general Sobolev representatives.",
+      "Regular domains permit bounded trace operators."
+    ],
+    "answer": "Trace is an operator theorem, not naive evaluation.",
+    "check": "State boundary regularity before using it."
   }
 ]

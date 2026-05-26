@@ -3,14 +3,111 @@
   "definitions": [
     {
       "id": "def:harmonic-analysis-abstract-harmonic-analysis",
-      "deps": []
+      "deps": [
+        "04-convolution",
+        "05-l2-methods"
+      ],
+      "term": "Abstract Harmonic Analysis"
+    },
+    {
+      "id": "def:11-abstract-harmonic-analysis:1",
+      "term": "Haar measure",
+      "deps": [
+        "04-convolution",
+        "05-l2-methods"
+      ],
+      "summary": "A translation-invariant measure on a locally compact group, unique up to scale; compact groups are usually normalized to total mass one."
+    },
+    {
+      "id": "def:11-abstract-harmonic-analysis:2",
+      "term": "Character",
+      "deps": [
+        "04-convolution",
+        "05-l2-methods"
+      ],
+      "summary": "A continuous homomorphism from an abelian group into the unit circle."
+    },
+    {
+      "id": "def:11-abstract-harmonic-analysis:3",
+      "term": "Dual group",
+      "deps": [
+        "04-convolution",
+        "05-l2-methods"
+      ],
+      "summary": "The group of characters with its natural topology."
+    },
+    {
+      "id": "def:11-abstract-harmonic-analysis:4",
+      "term": "Group Fourier transform",
+      "deps": [
+        "04-convolution",
+        "05-l2-methods"
+      ],
+      "summary": "`hat f(gamma)=integral_G f(x)overline{gamma(x)} dmu(x)` under the chosen Haar normalization."
     }
   ],
   "theorems": [
     {
       "id": "thm:harmonic-analysis-abstract-harmonic-analysis-test",
-      "deps": []
+      "deps": [
+        "def:harmonic-analysis-abstract-harmonic-analysis",
+        "04-convolution",
+        "05-l2-methods"
+      ],
+      "title": "Abstract Harmonic Analysis Working Test"
+    },
+    {
+      "id": "thm:11-abstract-harmonic-analysis:1",
+      "title": "Finite inversion",
+      "deps": [
+        "def:harmonic-analysis-abstract-harmonic-analysis",
+        "04-convolution",
+        "05-l2-methods"
+      ],
+      "summary": "On a finite abelian group, characters form an orthogonal basis and inversion is a finite sum with the correct group-size normalization."
+    },
+    {
+      "id": "thm:11-abstract-harmonic-analysis:2",
+      "title": "Pontryagin duality",
+      "deps": [
+        "def:harmonic-analysis-abstract-harmonic-analysis",
+        "04-convolution",
+        "05-l2-methods"
+      ],
+      "summary": "Under LCA hypotheses, the double dual identifies with the original group."
+    },
+    {
+      "id": "thm:11-abstract-harmonic-analysis:3",
+      "title": "Convolution transform",
+      "deps": [
+        "def:harmonic-analysis-abstract-harmonic-analysis",
+        "04-convolution",
+        "05-l2-methods"
+      ],
+      "summary": "Convolution on the group becomes multiplication on the dual when the integrability hypotheses hold."
     }
   ],
-  "exports": []
+  "dependencies": [
+    "04-convolution",
+    "05-l2-methods"
+  ],
+  "exports": [
+    "def:harmonic-analysis-abstract-harmonic-analysis",
+    "def:11-abstract-harmonic-analysis:1",
+    "def:11-abstract-harmonic-analysis:2",
+    "def:11-abstract-harmonic-analysis:3",
+    "def:11-abstract-harmonic-analysis:4",
+    "thm:harmonic-analysis-abstract-harmonic-analysis-test",
+    "thm:11-abstract-harmonic-analysis:1",
+    "thm:11-abstract-harmonic-analysis:2",
+    "thm:11-abstract-harmonic-analysis:3"
+  ],
+  "verification": [
+    "Name the group and topology.",
+    "Fix Haar normalization.",
+    "List the dual group.",
+    "Check inversion constants.",
+    "Separate finite, compact, discrete, and noncompact cases."
+  ],
+  "source_alignment": "Murphy 4 supplies LCA group machinery; Pereyra-Ward 6.9 supplies finite and pedagogical dual examples; Katznelson VII-VIII supplies Banach algebra and Tauberian boundary material."
 }

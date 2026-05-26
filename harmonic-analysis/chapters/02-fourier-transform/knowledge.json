@@ -3,14 +3,100 @@
   "definitions": [
     {
       "id": "def:harmonic-analysis-fourier-transform",
-      "deps": []
+      "deps": [
+        "01-fourier-series"
+      ],
+      "term": "Fourier Transform"
+    },
+    {
+      "id": "def:02-fourier-transform:1",
+      "term": "Transform convention",
+      "deps": [
+        "01-fourier-series"
+      ],
+      "summary": "`hat f(xi)=integral_Rn f(x)e^{-2 pi i x dot xi} dx`; inversion uses `e^{2 pi i x dot xi}`."
+    },
+    {
+      "id": "def:02-fourier-transform:2",
+      "term": "Schwartz class",
+      "deps": [
+        "01-fourier-series"
+      ],
+      "summary": "Rapid decay and all derivatives decay; this is the safest space for calculation and integration by parts."
+    },
+    {
+      "id": "def:02-fourier-transform:3",
+      "term": "Plancherel extension",
+      "deps": [
+        "01-fourier-series"
+      ],
+      "summary": "The transform extends from `S` to a unitary map on `L2` after completion."
+    },
+    {
+      "id": "def:02-fourier-transform:4",
+      "term": "Poisson summation",
+      "deps": [
+        "01-fourier-series"
+      ],
+      "summary": "For good `f`, sampling in physical space is tied to periodizing in frequency."
     }
   ],
   "theorems": [
     {
       "id": "thm:harmonic-analysis-fourier-transform-test",
-      "deps": []
+      "deps": [
+        "def:harmonic-analysis-fourier-transform",
+        "01-fourier-series"
+      ],
+      "title": "Fourier Transform Working Test"
+    },
+    {
+      "id": "thm:02-fourier-transform:1",
+      "title": "Inversion",
+      "deps": [
+        "def:harmonic-analysis-fourier-transform",
+        "01-fourier-series"
+      ],
+      "summary": "If `f` and `hat f` are integrable, the inverse transform recovers `f` at continuity points; on `S`, recovery is pointwise and stable."
+    },
+    {
+      "id": "thm:02-fourier-transform:2",
+      "title": "Plancherel",
+      "deps": [
+        "def:harmonic-analysis-fourier-transform",
+        "01-fourier-series"
+      ],
+      "summary": "`||hat f||_2=||f||_2`; the transform is unitary on `L2` but values of `hat f(xi)` need not be pointwise meaningful."
+    },
+    {
+      "id": "thm:02-fourier-transform:3",
+      "title": "Differentiation rules",
+      "deps": [
+        "def:harmonic-analysis-fourier-transform",
+        "01-fourier-series"
+      ],
+      "summary": "Derivatives become polynomial multipliers: `widehat{partial_j f}=2 pi i xi_j hat f` under this convention."
     }
   ],
-  "exports": []
+  "dependencies": [
+    "01-fourier-series"
+  ],
+  "exports": [
+    "def:harmonic-analysis-fourier-transform",
+    "def:02-fourier-transform:1",
+    "def:02-fourier-transform:2",
+    "def:02-fourier-transform:3",
+    "def:02-fourier-transform:4",
+    "thm:harmonic-analysis-fourier-transform-test",
+    "thm:02-fourier-transform:1",
+    "thm:02-fourier-transform:2",
+    "thm:02-fourier-transform:3"
+  ],
+  "verification": [
+    "Write the transform convention.",
+    "Identify the space of `f`.",
+    "Choose inversion, Plancherel, or distribution pairing.",
+    "Check all constants in multiplier formulas."
+  ],
+  "source_alignment": "Murphy 2.5-2.8 supplies the transform and PDE route; Pereyra-Ward 7-8 supplies pedagogical transform pairs and wavelet preparation; Katznelson VI supplies the classical rigor."
 }

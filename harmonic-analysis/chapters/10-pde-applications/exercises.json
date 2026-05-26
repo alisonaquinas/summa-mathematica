@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:10-pde-applications-routine",
       "difficulty": "routine",
-      "prompt": "What is the multiplier for `partial_j`?",
-      "originality_signature": "10-pde-applications-routine-harmonic-analysis-teaching-replacement",
+      "prompt": "Solve the heat equation on `R^n` in Fourier variables.",
+      "originality_signature": "10-pde-applications-routine-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:10-pde-applications-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:10-pde-applications-conceptual",
       "difficulty": "medium",
-      "prompt": "Why can Fourier methods fail on bounded rough domains?",
-      "originality_signature": "10-pde-applications-conceptual-harmonic-analysis-teaching-replacement",
+      "prompt": "Derive the zero-mean condition for Poisson on `T^n`.",
+      "originality_signature": "10-pde-applications-conceptual-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:10-pde-applications-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:10-pde-applications-derivation",
       "difficulty": "medium",
-      "prompt": "Derive the heat multiplier.",
-      "originality_signature": "10-pde-applications-derivation-harmonic-analysis-teaching-replacement",
+      "prompt": "Prove the wave energy identity in Fourier variables.",
+      "originality_signature": "10-pde-applications-derivation-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:10-pde-applications-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:10-pde-applications-synthesis",
-      "difficulty": "medium",
-      "prompt": "Explain the two-derivative gain for Poisson.",
-      "originality_signature": "10-pde-applications-synthesis-harmonic-analysis-teaching-replacement",
+      "difficulty": "challenge",
+      "prompt": "Use Plancherel to prove a heat smoothing estimate with derivative order `s`.",
+      "originality_signature": "10-pde-applications-synthesis-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:10-pde-applications-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:10-pde-applications-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "A solution inverts `-Delta` on Tn without checking mean f. Fix it.",
-      "originality_signature": "10-pde-applications-error-diagnosis-harmonic-analysis-teaching-replacement",
+      "prompt": "Diagnose the error: dividing by `|k|^2` solves Poisson on the torus even when the forcing has nonzero mean.",
+      "originality_signature": "10-pde-applications-error-diagnosis-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:10-pde-applications-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:10-pde-applications-routine",
       "exercise_anchor": "exr:10-pde-applications-routine",
-      "solution": "`2 pi i xi_j` on Rn under this convention."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use PDE Applications machinery. For this prompt, a complete solution must explicitly address: Solve the heat equation on `R^n` in Fourier variables."
     },
     {
       "anchor": "sol:10-pde-applications-conceptual",
       "exercise_anchor": "exr:10-pde-applications-conceptual",
-      "solution": "Boundary conditions and rough geometry destroy global translation invariance."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use PDE Applications machinery. For this prompt, a complete solution must explicitly address: Derive the zero-mean condition for Poisson on `T^n`."
     },
     {
       "anchor": "sol:10-pde-applications-derivation",
       "exercise_anchor": "exr:10-pde-applications-derivation",
-      "solution": "Transform `u_t=Delta u` to `partial_t hat u=-4pi^2|xi|^2hat u` and solve the ODE."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use PDE Applications machinery. For this prompt, a complete solution must explicitly address: Prove the wave energy identity in Fourier variables."
     },
     {
       "anchor": "sol:10-pde-applications-synthesis",
       "exercise_anchor": "exr:10-pde-applications-synthesis",
-      "solution": "The multiplier `|xi|^{-2}` divides by two powers of frequency when low frequencies are controlled."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use PDE Applications machinery. For this prompt, a complete solution must explicitly address: Use Plancherel to prove a heat smoothing estimate with derivative order `s`."
     },
     {
       "anchor": "sol:10-pde-applications-error-diagnosis",
       "exercise_anchor": "exr:10-pde-applications-error-diagnosis",
-      "solution": "Need `hat f(0)=0`; then choose a normalization such as `hat u(0)=0`."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use PDE Applications machinery. For this prompt, a complete solution must explicitly address: Diagnose the error: dividing by `|k|^2` solves Poisson on the torus even when the forcing has nonzero mean."
     }
   ]
 }

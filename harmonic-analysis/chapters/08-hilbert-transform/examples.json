@@ -1,26 +1,50 @@
 [
   {
     "id": "ex:08-hilbert-transform-cosine",
-    "problem": "Compute H(cos t) on T.",
-    "setup": "Use complex modes.",
+    "problem": "Compute `H(cos t)` on `T`.",
+    "setup": "Use `cos t=(e^{it}+e^{-it})/2` and circle multipliers.",
     "steps": [
-      "Write cos as `(e^{it}+e^{-it})/2`.",
-      "Apply `-i sign(n)`.",
-      "Recombine."
+      "Positive mode gets `-i`.",
+      "Negative mode gets `i`.",
+      "Combine the two modes."
     ],
-    "answer": "`H(cos t)=sin t`.",
-    "check": "The zero mode is absent and the convention is stated."
+    "answer": "`H(cos t)=sin t` under this sign convention.",
+    "check": "Some books choose the opposite sign; always verify convention."
   },
   {
     "id": "ex:08-hilbert-transform-interval",
-    "problem": "Compute H of `1_[a,b]` for x outside [a,b].",
-    "setup": "No singularity occurs outside the interval.",
+    "problem": "Compute `H` of `1_[a,b]` for `x` outside `[a,b]`.",
+    "setup": "No principal-value singularity is crossed outside the interval.",
     "steps": [
-      "Integrate `(1/pi) integral_a^b 1/(x-t) dt`.",
-      "Use antiderivative `-log|x-t|`.",
-      "Simplify endpoints."
+      "Integrate `(1/pi)int_a^b (x-y)^{-1}dy`.",
+      "Antidifferentiate in `y`.",
+      "Keep the log absolute values."
     ],
-    "answer": "`(1/pi) log |(x-a)/(x-b)|`.",
-    "check": "Log blow-up near endpoints signals the singular operator."
+    "answer": "`H1_[a,b](x)=(1/pi) log |(x-a)/(x-b)|` for outside points.",
+    "check": "Inside the interval, principal value is needed."
+  },
+  {
+    "id": "ex:08-hilbert-transform-endpoint",
+    "problem": "Why does bounded data not necessarily transform to bounded data?",
+    "setup": "Use endpoint theory.",
+    "steps": [
+      "The Calderon-Zygmund range is `1<p<infinity`.",
+      "`p=infinity` is replaced by BMO control.",
+      "Logarithmic singularities appear even from interval indicators."
+    ],
+    "answer": "Hilbert transform has endpoint substitutes, not strong `L_infinity` boundedness.",
+    "check": "Do not extrapolate from `L2`."
+  },
+  {
+    "id": "ex:08-hilbert-transform-hardy",
+    "problem": "Explain the conjugate-function link for analytic boundary data.",
+    "setup": "Start with analytic functions in the disk.",
+    "steps": [
+      "Real and imaginary boundary components have linked Fourier modes.",
+      "The Hilbert transform supplies the conjugate component after fixing the constant.",
+      "Hardy-space hypotheses control boundary limits."
+    ],
+    "answer": "Hilbert transform is the boundary conjugation operator up to constants and signs.",
+    "check": "This is a boundary theorem, not arbitrary pointwise integration."
   }
 ]

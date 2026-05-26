@@ -3,14 +3,84 @@
   "definitions": [
     {
       "id": "def:harmonic-analysis-fourier-series",
-      "deps": []
+      "deps": [],
+      "term": "Fourier Series"
+    },
+    {
+      "id": "def:01-fourier-series:1",
+      "term": "Fourier coefficient",
+      "deps": [],
+      "summary": "`hat f(n)=(1/2pi) integral_0^{2pi} f(t)e^{-int} dt` on the normalized circle."
+    },
+    {
+      "id": "def:01-fourier-series:2",
+      "term": "Partial sum",
+      "deps": [],
+      "summary": "`S_N f(t)=sum_{|n|<=N} hat f(n)e^{int}`; equivalently `f*D_N`, where `D_N(t)=sum_{|n|<=N}e^{int}`."
+    },
+    {
+      "id": "def:01-fourier-series:3",
+      "term": "Fejer mean",
+      "deps": [],
+      "summary": "`sigma_N f=f*F_N`, with `F_N(t)=(1/N)(sin(Nt/2)/sin(t/2))^2` after normalization."
+    },
+    {
+      "id": "def:01-fourier-series:4",
+      "term": "Poisson mean",
+      "deps": [],
+      "summary": "`P_r*f`, where `P_r(t)=sum_{n in Z} r^{|n|}e^{int}` and `0<r<1`."
     }
   ],
   "theorems": [
     {
       "id": "thm:harmonic-analysis-fourier-series-test",
-      "deps": []
+      "deps": [
+        "def:harmonic-analysis-fourier-series"
+      ],
+      "title": "Fourier Series Working Test"
+    },
+    {
+      "id": "thm:01-fourier-series:1",
+      "title": "Projection theorem",
+      "deps": [
+        "def:harmonic-analysis-fourier-series"
+      ],
+      "summary": "For `f in L2(T)`, the nth coefficient is an orthogonal coordinate and `S_N f` is the best L2 approximation from frequencies `|n|<=N`."
+    },
+    {
+      "id": "thm:01-fourier-series:2",
+      "title": "Fejer theorem",
+      "deps": [
+        "def:harmonic-analysis-fourier-series"
+      ],
+      "summary": "If `f` is continuous, `sigma_N f` converges uniformly to `f`; if one-sided limits exist at a jump, the means converge to their average."
+    },
+    {
+      "id": "thm:01-fourier-series:3",
+      "title": "Dirichlet warning",
+      "deps": [
+        "def:harmonic-analysis-fourier-series"
+      ],
+      "summary": "Pointwise convergence of `S_N f` needs hypotheses such as bounded variation or related smoothness; L2 convergence alone is not pointwise convergence."
     }
   ],
-  "exports": []
+  "dependencies": [],
+  "exports": [
+    "def:harmonic-analysis-fourier-series",
+    "def:01-fourier-series:1",
+    "def:01-fourier-series:2",
+    "def:01-fourier-series:3",
+    "def:01-fourier-series:4",
+    "thm:harmonic-analysis-fourier-series-test",
+    "thm:01-fourier-series:1",
+    "thm:01-fourier-series:2",
+    "thm:01-fourier-series:3"
+  ],
+  "verification": [
+    "Compute coefficients with the chosen normalization.",
+    "State whether the approximant is `S_N`, `sigma_N`, or `P_r*f`.",
+    "Name the theorem and hypotheses.",
+    "Return to the value, norm, or limiting process requested."
+  ],
+  "source_alignment": "Murphy 2.1-2.4 supplies the modern course ladder; Pereyra-Ward 1 and 3-5 supply the Fourier-to-wavelets motivation; Katznelson I-II supply the classical convergence discipline."
 }

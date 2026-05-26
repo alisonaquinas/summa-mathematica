@@ -1,10 +1,28 @@
-# Source Map
+# Source Map - Hilbert Transform
 
-- Machine-readable clean-room source: `harmonic-analysis-repo-derived` ch.8.
-- Teaching spine used for this replacement: Katznelson III; Pereyra-Ward 6.8 and 8.7 project material; Murphy 6-7.
-- Local scouting PDFs checked through docs and source cache:
-  - `sources/harmonic-analysis/pdf/harmonic-analysis-course-notes.pdf`
-  - `sources/harmonic-analysis/pdf/harmonic-analysis-fourier-wavelets-pereyra-ward.pdf`
-  - `sources/harmonic-analysis/pdf/introduction-to-harmonic-analysis-katznelson.pdf`
-- Load-bearing topics: principal value formula, multiplier -i sign(xi), L2 and Lp boundedness, conjugate function on T, Hardy spaces, interval example.
-- Rights status: clean-room synthesis and boundary-check use only; no restricted prose copied.
+Primary clean-room source key: `harmonic-analysis-repo-derived`.
+
+## Source Spine
+
+- Murphy: Katznelson III supplies conjugate-function and classical boundary material
+- Pereyra-Ward: used for pedagogical Fourier-to-wavelets orientation and chapter boundary checks where relevant.
+- Katznelson: used for classical rigor, convergence, and endpoint boundary checks where relevant.
+
+## Rights And Use
+
+- Drafting source: repository-owned clean-room synthesis.
+- Scouting PDFs: used only for topic coverage, ordering, and boundary checks.
+- Restricted prose: not copied, paraphrased, or normalized into chapter text.
+
+## Topic Map
+
+- Core objects: Real-line Hilbert transform, Multiplier, Circle version, Hardy boundary link.
+- Theorem shelf: L2 boundedness, Lp boundedness, Endpoint boundary.
+- Worked examples represented in `examples.json`: ex:08-hilbert-transform-cosine, ex:08-hilbert-transform-interval, ex:08-hilbert-transform-endpoint, ex:08-hilbert-transform-hardy.
+
+## Verification Material
+
+- Choose real line or circle.
+- State sign convention.
+- Use multiplier for `L2`, Calderon-Zygmund for `Lp`, and endpoint substitutes for `p=1,infinity`.
+- Check constants and zero modes.

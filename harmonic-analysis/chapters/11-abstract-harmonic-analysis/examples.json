@@ -1,26 +1,50 @@
 [
   {
     "id": "ex:11-abstract-harmonic-analysis-c3",
-    "problem": "Describe characters of C3.",
-    "setup": "Write C3 as `{0,1,2}` and `omega=e^{2pi i/3}`.",
+    "problem": "Describe characters of `C3`.",
+    "setup": "Let `omega=e^{2pi i/3}` and group elements be `0,1,2`.",
     "steps": [
-      "Define `gamma_j(k)=omega^{jk}` for j=0,1,2.",
-      "Check homomorphism.",
-      "Use the three characters as basis."
+      "For each `k=0,1,2`, define `chi_k(j)=omega^{kj}`.",
+      "Check homomorphism property.",
+      "List three distinct characters."
     ],
-    "answer": "The dual has three characters and is isomorphic to C3.",
-    "check": "The count matches the group order."
+    "answer": "The dual of `C3` is again a three-element cyclic group.",
+    "check": "The identification depends on a generator choice."
   },
   {
     "id": "ex:11-abstract-harmonic-analysis-duals",
-    "problem": "Compare duals of Z, T, and R.",
-    "setup": "Use continuous characters.",
+    "problem": "Compare duals of `Z`, `T`, and `R`.",
+    "setup": "Use standard LCA duality.",
     "steps": [
-      "Z characters are determined by image of 1 in T.",
-      "T characters are integer modes.",
-      "R characters are `x->e^{2pi i x xi}`."
+      "Characters of `Z` are determined by image of `1`, giving `T`.",
+      "Characters of `T` are integer powers, giving `Z`.",
+      "`R` is self-dual after choosing the exponential convention."
     ],
-    "answer": "`Z_hat=T`, `T_hat=Z`, `R_hat=R`.",
-    "check": "Compact/discrete swap is the main lesson."
+    "answer": "`hat Z=T`, `hat T=Z`, and `hat R=R` up to convention.",
+    "check": "Topology is part of the statement."
+  },
+  {
+    "id": "ex:11-abstract-harmonic-analysis-finite-transform",
+    "problem": "Compute inversion on a finite group of size `N`.",
+    "setup": "Use normalized counting measure or unnormalized counting measure consistently.",
+    "steps": [
+      "Define `hat f(chi)=sum_x f(x)overline{chi(x)}` for unnormalized counting.",
+      "Use character orthogonality.",
+      "Recover `f(x)=N^{-1}sum_chi hat f(chi)chi(x)`."
+    ],
+    "answer": "The factor is `1/N` for unnormalized counting.",
+    "check": "Changing Haar normalization moves the factor."
+  },
+  {
+    "id": "ex:11-abstract-harmonic-analysis-convolution",
+    "problem": "Show convolution becomes multiplication on a finite abelian group.",
+    "setup": "Use sums over group elements.",
+    "steps": [
+      "Write `hat{f*g}(chi)=sum_x sum_y f(x-y)g(y)overline{chi(x)}`.",
+      "Change variables `z=x-y`.",
+      "Split the character into factors."
+    ],
+    "answer": "`hat{f*g}(chi)=hat f(chi)hat g(chi)`.",
+    "check": "This is the same structural theorem as on `R` and `T`."
   }
 ]

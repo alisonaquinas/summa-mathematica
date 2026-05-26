@@ -3,14 +3,121 @@
   "definitions": [
     {
       "id": "def:harmonic-analysis-pde-applications",
-      "deps": []
+      "deps": [
+        "02-fourier-transform",
+        "03-distributions",
+        "09-sobolev-spaces"
+      ],
+      "term": "PDE Applications"
+    },
+    {
+      "id": "def:10-pde-applications:1",
+      "term": "Symbol",
+      "deps": [
+        "02-fourier-transform",
+        "03-distributions",
+        "09-sobolev-spaces"
+      ],
+      "summary": "A constant-coefficient operator `P(D)` becomes multiplication by `P(2pi i xi)` after Fourier transform."
+    },
+    {
+      "id": "def:10-pde-applications:2",
+      "term": "Fundamental solution",
+      "deps": [
+        "02-fourier-transform",
+        "03-distributions",
+        "09-sobolev-spaces"
+      ],
+      "summary": "A distribution `E` with `P(D)E=delta_0`; convolution with `E` solves `P(D)u=f` when legal."
+    },
+    {
+      "id": "def:10-pde-applications:3",
+      "term": "Weak formulation",
+      "deps": [
+        "02-fourier-transform",
+        "03-distributions",
+        "09-sobolev-spaces"
+      ],
+      "summary": "Derivatives move to test functions or Sobolev spaces so rough solutions can be defined."
+    },
+    {
+      "id": "def:10-pde-applications:4",
+      "term": "Dispersive estimate",
+      "deps": [
+        "02-fourier-transform",
+        "03-distributions",
+        "09-sobolev-spaces"
+      ],
+      "summary": "Wave and Schrodinger flows require oscillatory integral bounds beyond algebraic coefficient solving."
     }
   ],
   "theorems": [
     {
       "id": "thm:harmonic-analysis-pde-applications-test",
-      "deps": []
+      "deps": [
+        "def:harmonic-analysis-pde-applications",
+        "02-fourier-transform",
+        "03-distributions",
+        "09-sobolev-spaces"
+      ],
+      "title": "PDE Applications Working Test"
+    },
+    {
+      "id": "thm:10-pde-applications:1",
+      "title": "Heat smoothing",
+      "deps": [
+        "def:harmonic-analysis-pde-applications",
+        "02-fourier-transform",
+        "03-distributions",
+        "09-sobolev-spaces"
+      ],
+      "summary": "`hat u(t,xi)=e^{-4pi^2t|xi|^2}hat f(xi)` gains derivatives for every `t>0`."
+    },
+    {
+      "id": "thm:10-pde-applications:2",
+      "title": "Poisson compatibility",
+      "deps": [
+        "def:harmonic-analysis-pde-applications",
+        "02-fourier-transform",
+        "03-distributions",
+        "09-sobolev-spaces"
+      ],
+      "summary": "On `T^n`, solving `-Delta u=f` requires zero mean; then nonzero Fourier modes determine `u` up to constants."
+    },
+    {
+      "id": "thm:10-pde-applications:3",
+      "title": "Energy estimate",
+      "deps": [
+        "def:harmonic-analysis-pde-applications",
+        "02-fourier-transform",
+        "03-distributions",
+        "09-sobolev-spaces"
+      ],
+      "summary": "For the wave equation, Fourier modes conserve `|partial_t hat u|^2+4pi^2|xi|^2|hat u|^2` mode by mode."
     }
   ],
-  "exports": []
+  "dependencies": [
+    "02-fourier-transform",
+    "03-distributions",
+    "09-sobolev-spaces"
+  ],
+  "exports": [
+    "def:harmonic-analysis-pde-applications",
+    "def:10-pde-applications:1",
+    "def:10-pde-applications:2",
+    "def:10-pde-applications:3",
+    "def:10-pde-applications:4",
+    "thm:harmonic-analysis-pde-applications-test",
+    "thm:10-pde-applications:1",
+    "thm:10-pde-applications:2",
+    "thm:10-pde-applications:3"
+  ],
+  "verification": [
+    "Write the symbol.",
+    "Check zero modes and compatibility.",
+    "State the function space.",
+    "Invert by Fourier, convolution, or weak formulation.",
+    "Prove one norm estimate in the returned variables."
+  ],
+  "source_alignment": "Murphy 2.6 and 8-11 supply the PDE arc: heat, sharp Sobolev, restriction, Strichartz, and scattering. The chapter teaches the core route and marks advanced dispersive theory as handoff material."
 }

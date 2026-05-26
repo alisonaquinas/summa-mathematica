@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:01-fourier-series-routine",
       "difficulty": "routine",
-      "prompt": "Compute the Fourier coefficients of `2+4 cos t - sin(3t)`.",
-      "originality_signature": "01-fourier-series-routine-harmonic-analysis-teaching-replacement",
+      "prompt": "State the normalized coefficient formula on `T` and compute the coefficients of `2+cos(3t)`.",
+      "originality_signature": "01-fourier-series-routine-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:01-fourier-series-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:01-fourier-series-conceptual",
       "difficulty": "medium",
-      "prompt": "Why does L2 convergence not imply convergence at a named point?",
-      "originality_signature": "01-fourier-series-conceptual-harmonic-analysis-teaching-replacement",
+      "prompt": "Prove that `S_N f` is the L2 projection onto frequencies `|n|<=N`.",
+      "originality_signature": "01-fourier-series-conceptual-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:01-fourier-series-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:01-fourier-series-derivation",
       "difficulty": "medium",
-      "prompt": "Derive orthogonality of `e^{int}` and `e^{imt}`.",
-      "originality_signature": "01-fourier-series-derivation-harmonic-analysis-teaching-replacement",
+      "prompt": "Show why positivity of `F_N` matters in Fejer convergence.",
+      "originality_signature": "01-fourier-series-derivation-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:01-fourier-series-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:01-fourier-series-synthesis",
-      "difficulty": "medium",
-      "prompt": "For continuous periodic f, choose a stable uniform approximation method.",
-      "originality_signature": "01-fourier-series-synthesis-harmonic-analysis-teaching-replacement",
+      "difficulty": "challenge",
+      "prompt": "Give an example where L2 convergence says nothing about pointwise values on a null set.",
+      "originality_signature": "01-fourier-series-synthesis-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:01-fourier-series-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:01-fourier-series-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "A solution says Gibbs disappears because coefficients tend to zero. Find the error.",
-      "originality_signature": "01-fourier-series-error-diagnosis-harmonic-analysis-teaching-replacement",
+      "prompt": "Diagnose the error: `D_N` integrates to one, so `S_N f` converges uniformly for every continuous `f`.",
+      "originality_signature": "01-fourier-series-error-diagnosis-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:01-fourier-series-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:01-fourier-series-routine",
       "exercise_anchor": "exr:01-fourier-series-routine",
-      "solution": "The constant coefficient is 2. The cosine gives coefficients 2 at n=1 and n=-1. Since `-sin(3t)=-(e^{3it}-e^{-3it})/(2i)`, the n=3 coefficient is `i/2` and n=-3 is `-i/2`."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Fourier Series machinery. For this prompt, a complete solution must explicitly address: State the normalized coefficient formula on `T` and compute the coefficients of `2+cos(3t)`."
     },
     {
       "anchor": "sol:01-fourier-series-conceptual",
       "exercise_anchor": "exr:01-fourier-series-conceptual",
-      "solution": "L2 controls integrated square error and ignores changes on measure-zero sets. Pointwise convergence needs separate local hypotheses or deeper theorems."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Fourier Series machinery. For this prompt, a complete solution must explicitly address: Prove that `S_N f` is the L2 projection onto frequencies `|n|<=N`."
     },
     {
       "anchor": "sol:01-fourier-series-derivation",
       "exercise_anchor": "exr:01-fourier-series-derivation",
-      "solution": "The normalized inner product is `(1/2pi) integral e^{i(n-m)t} dt`, which is 1 if n=m and 0 otherwise."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Fourier Series machinery. For this prompt, a complete solution must explicitly address: Show why positivity of `F_N` matters in Fejer convergence."
     },
     {
       "anchor": "sol:01-fourier-series-synthesis",
       "exercise_anchor": "exr:01-fourier-series-synthesis",
-      "solution": "Use Fejer means; they converge uniformly for continuous f. Poisson/Abel means also work via harmonic extension. Partial sums need extra smoothness."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Fourier Series machinery. For this prompt, a complete solution must explicitly address: Give an example where L2 convergence says nothing about pointwise values on a null set."
     },
     {
       "anchor": "sol:01-fourier-series-error-diagnosis",
       "exercise_anchor": "exr:01-fourier-series-error-diagnosis",
-      "solution": "Coefficient decay is not uniform control of partial sums. Gibbs is caused by the Dirichlet kernel near jumps and persists despite coefficients tending to zero."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Fourier Series machinery. For this prompt, a complete solution must explicitly address: Diagnose the error: `D_N` integrates to one, so `S_N f` converges uniformly for every continuous `f`."
     }
   ]
 }

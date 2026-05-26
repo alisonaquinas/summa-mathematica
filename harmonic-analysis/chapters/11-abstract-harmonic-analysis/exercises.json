@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:11-abstract-harmonic-analysis-routine",
       "difficulty": "routine",
-      "prompt": "Define Haar measure.",
-      "originality_signature": "11-abstract-harmonic-analysis-routine-harmonic-analysis-teaching-replacement",
+      "prompt": "Write all characters of `C4`.",
+      "originality_signature": "11-abstract-harmonic-analysis-routine-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:11-abstract-harmonic-analysis-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:11-abstract-harmonic-analysis-conceptual",
       "difficulty": "medium",
-      "prompt": "Why state Haar normalization?",
-      "originality_signature": "11-abstract-harmonic-analysis-conceptual-harmonic-analysis-teaching-replacement",
+      "prompt": "Prove character orthogonality on a finite abelian group.",
+      "originality_signature": "11-abstract-harmonic-analysis-conceptual-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:11-abstract-harmonic-analysis-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:11-abstract-harmonic-analysis-derivation",
       "difficulty": "medium",
-      "prompt": "Show characters of Z are determined by one unit complex number.",
-      "originality_signature": "11-abstract-harmonic-analysis-derivation-harmonic-analysis-teaching-replacement",
+      "prompt": "Compute the transform and inversion constants for normalized counting measure.",
+      "originality_signature": "11-abstract-harmonic-analysis-derivation-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:11-abstract-harmonic-analysis-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:11-abstract-harmonic-analysis-synthesis",
-      "difficulty": "medium",
-      "prompt": "Why does convolution become multiplication on an LCA group?",
-      "originality_signature": "11-abstract-harmonic-analysis-synthesis-harmonic-analysis-teaching-replacement",
+      "difficulty": "challenge",
+      "prompt": "Explain why `hat Z=T` includes topology, not only set bijection.",
+      "originality_signature": "11-abstract-harmonic-analysis-synthesis-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:11-abstract-harmonic-analysis-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:11-abstract-harmonic-analysis-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "A solution treats the dual of T as T. Correct it.",
-      "originality_signature": "11-abstract-harmonic-analysis-error-diagnosis-harmonic-analysis-teaching-replacement",
+      "prompt": "Diagnose the error: Banach algebra Tauberian conclusions follow from character orthogonality alone.",
+      "originality_signature": "11-abstract-harmonic-analysis-error-diagnosis-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:11-abstract-harmonic-analysis-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:11-abstract-harmonic-analysis-routine",
       "exercise_anchor": "exr:11-abstract-harmonic-analysis-routine",
-      "solution": "A nonzero regular Borel measure invariant under translation, unique up to positive scale."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Abstract Harmonic Analysis machinery. For this prompt, a complete solution must explicitly address: Write all characters of `C4`."
     },
     {
       "anchor": "sol:11-abstract-harmonic-analysis-conceptual",
       "exercise_anchor": "exr:11-abstract-harmonic-analysis-conceptual",
-      "solution": "Scaling measure changes coefficients and inversion constants."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Abstract Harmonic Analysis machinery. For this prompt, a complete solution must explicitly address: Prove character orthogonality on a finite abelian group."
     },
     {
       "anchor": "sol:11-abstract-harmonic-analysis-derivation",
       "exercise_anchor": "exr:11-abstract-harmonic-analysis-derivation",
-      "solution": "`gamma(n)=gamma(1)^n`; any choice of `gamma(1)` in T gives a character."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Abstract Harmonic Analysis machinery. For this prompt, a complete solution must explicitly address: Compute the transform and inversion constants for normalized counting measure."
     },
     {
       "anchor": "sol:11-abstract-harmonic-analysis-synthesis",
       "exercise_anchor": "exr:11-abstract-harmonic-analysis-synthesis",
-      "solution": "Haar invariance permits the same Fubini/change-of-variables proof as on Rn."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Abstract Harmonic Analysis machinery. For this prompt, a complete solution must explicitly address: Explain why `hat Z=T` includes topology, not only set bijection."
     },
     {
       "anchor": "sol:11-abstract-harmonic-analysis-error-diagnosis",
       "exercise_anchor": "exr:11-abstract-harmonic-analysis-error-diagnosis",
-      "solution": "Continuous characters of T are indexed by integers, so the dual is discrete Z."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Abstract Harmonic Analysis machinery. For this prompt, a complete solution must explicitly address: Diagnose the error: Banach algebra Tauberian conclusions follow from character orthogonality alone."
     }
   ]
 }

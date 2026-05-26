@@ -2,25 +2,49 @@
   {
     "id": "ex:01-fourier-series-coefficients",
     "problem": "Find the nonzero Fourier coefficients of `cos(2t)+3 sin(t)`.",
-    "setup": "Rewrite with exponentials.",
+    "setup": "Use `cos(2t)=(e^{2it}+e^{-2it})/2` and `sin(t)=(e^{it}-e^{-it})/(2i)`.",
     "steps": [
-      "Use `cos(2t)=(e^{2it}+e^{-2it})/2`.",
-      "Use `sin(t)=(e^{it}-e^{-it})/(2i)`.",
-      "Read coefficients of each mode."
+      "Read coefficients from the exponential form.",
+      "Set `hat f(2)=hat f(-2)=1/2`.",
+      "Set `hat f(1)=3/(2i)` and `hat f(-1)=-3/(2i)`."
     ],
-    "answer": "`hat f(2)=hat f(-2)=1/2`, `hat f(1)=-3i/2`, `hat f(-1)=3i/2`, others zero.",
-    "check": "Recombining gives the original trigonometric polynomial."
+    "answer": "Only four coefficients are nonzero.",
+    "check": "Normalization is consistent because the circle measure includes `1/(2pi)`."
   },
   {
     "id": "ex:01-fourier-series-fejer",
-    "problem": "A periodic step has left limit 0 and right limit 2 at t=0. What do Fejer means approach there?",
-    "setup": "Use Fejer summability, not ordinary partial sums.",
+    "problem": "A periodic step has left limit 0 and right limit 2 at `t=0`. What do Fejer means approach?",
+    "setup": "Use the positive approximate identity theorem for Fejer kernels.",
     "steps": [
-      "Identify the one-sided limits.",
-      "Average them.",
-      "Separate this claim from Gibbs behavior of partial sums."
+      "Identify the two one-sided limits.",
+      "Take the arithmetic average.",
+      "Do not claim ordinary partial sums behave the same way."
     ],
-    "answer": "The limit is `(0+2)/2=1`.",
-    "check": "The theorem used is Cesaro/Fejer convergence at a jump."
+    "answer": "`sigma_N f(0)` tends to `1`.",
+    "check": "This is a summability conclusion, not a raw Dirichlet-kernel conclusion."
+  },
+  {
+    "id": "ex:01-fourier-series-kernels",
+    "problem": "Compare `D_N` and `F_N` for teaching convergence.",
+    "setup": "Both kernels generate trigonometric approximants by convolution.",
+    "steps": [
+      "`D_N` has integral one but large oscillation.",
+      "`F_N` is nonnegative and has integral one.",
+      "Positive mass near zero gives an approximate identity argument."
+    ],
+    "answer": "Fejer means are stable where raw partial sums may oscillate.",
+    "check": "Kernel shape decides which theorem can be used."
+  },
+  {
+    "id": "ex:01-fourier-series-poisson",
+    "problem": "Explain why `P_r*f` is safer near rough data than `S_N f`.",
+    "setup": "Poisson damping weights frequency `n` by `r^{|n|}`.",
+    "steps": [
+      "High frequencies are suppressed for fixed `r<1`.",
+      "The kernel is positive and integrates to one.",
+      "Let `r` tend to one only after obtaining the stable harmonic extension."
+    ],
+    "answer": "Poisson means give Abel summability and harmonic extension in the disk.",
+    "check": "The limit parameter is radial, not an integer cutoff."
   }
 ]

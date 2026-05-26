@@ -3,14 +3,110 @@
   "definitions": [
     {
       "id": "def:harmonic-analysis-l2-methods",
-      "deps": []
+      "deps": [
+        "01-fourier-series",
+        "02-fourier-transform"
+      ],
+      "term": "L2 Methods"
+    },
+    {
+      "id": "def:05-l2-methods:1",
+      "term": "Inner product",
+      "deps": [
+        "01-fourier-series",
+        "02-fourier-transform"
+      ],
+      "summary": "`<f,g>=integral f conjugate(g)` with the book's measure normalization."
+    },
+    {
+      "id": "def:05-l2-methods:2",
+      "term": "Orthonormal system",
+      "deps": [
+        "01-fourier-series",
+        "02-fourier-transform"
+      ],
+      "summary": "A family with unit norms and zero pairwise inner products."
+    },
+    {
+      "id": "def:05-l2-methods:3",
+      "term": "Projection",
+      "deps": [
+        "01-fourier-series",
+        "02-fourier-transform"
+      ],
+      "summary": "The best approximation from a closed subspace is characterized by orthogonal error."
+    },
+    {
+      "id": "def:05-l2-methods:4",
+      "term": "Complete system",
+      "deps": [
+        "01-fourier-series",
+        "02-fourier-transform"
+      ],
+      "summary": "An orthonormal system whose closed span is the whole Hilbert space."
     }
   ],
   "theorems": [
     {
       "id": "thm:harmonic-analysis-l2-methods-test",
-      "deps": []
+      "deps": [
+        "def:harmonic-analysis-l2-methods",
+        "01-fourier-series",
+        "02-fourier-transform"
+      ],
+      "title": "L2 Methods Working Test"
+    },
+    {
+      "id": "thm:05-l2-methods:1",
+      "title": "Bessel inequality",
+      "deps": [
+        "def:harmonic-analysis-l2-methods",
+        "01-fourier-series",
+        "02-fourier-transform"
+      ],
+      "summary": "For any orthonormal system, `sum |<f,e_n>|^2<=||f||_2^2`."
+    },
+    {
+      "id": "thm:05-l2-methods:2",
+      "title": "Parseval identity",
+      "deps": [
+        "def:harmonic-analysis-l2-methods",
+        "01-fourier-series",
+        "02-fourier-transform"
+      ],
+      "summary": "If the system is complete, equality holds and the expansion converges in `L2`."
+    },
+    {
+      "id": "thm:05-l2-methods:3",
+      "title": "Plancherel theorem",
+      "deps": [
+        "def:harmonic-analysis-l2-methods",
+        "01-fourier-series",
+        "02-fourier-transform"
+      ],
+      "summary": "Fourier transform or Fourier coefficients preserve `L2` energy with the chosen normalization."
     }
   ],
-  "exports": []
+  "dependencies": [
+    "01-fourier-series",
+    "02-fourier-transform"
+  ],
+  "exports": [
+    "def:harmonic-analysis-l2-methods",
+    "def:05-l2-methods:1",
+    "def:05-l2-methods:2",
+    "def:05-l2-methods:3",
+    "def:05-l2-methods:4",
+    "thm:harmonic-analysis-l2-methods-test",
+    "thm:05-l2-methods:1",
+    "thm:05-l2-methods:2",
+    "thm:05-l2-methods:3"
+  ],
+  "verification": [
+    "Fix the inner product normalization.",
+    "Check orthonormality.",
+    "Distinguish Bessel from Parseval.",
+    "State whether the result is projection, expansion, or pointwise assertion."
+  ],
+  "source_alignment": "Murphy 2 and Appendix A supply Hilbert and Plancherel structure; Pereyra-Ward 5 and 7.6 supply orthogonal expansion pedagogy; Katznelson I.5 and VI.3 supply classical completeness."
 }

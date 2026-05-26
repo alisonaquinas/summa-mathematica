@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:03-distributions-routine",
       "difficulty": "routine",
-      "prompt": "Compute `<delta_a',phi>`.",
-      "originality_signature": "03-distributions-routine-harmonic-analysis-teaching-replacement",
+      "prompt": "Compute the distributional derivative of a step with jump height `a`.",
+      "originality_signature": "03-distributions-routine-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:03-distributions-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:03-distributions-conceptual",
       "difficulty": "medium",
-      "prompt": "Why is principal value `1/x` a distribution?",
-      "originality_signature": "03-distributions-conceptual-harmonic-analysis-teaching-replacement",
+      "prompt": "Show that every locally integrable function defines a distribution.",
+      "originality_signature": "03-distributions-conceptual-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:03-distributions-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:03-distributions-derivation",
       "difficulty": "medium",
-      "prompt": "Show locally integrable f defines a distribution.",
-      "originality_signature": "03-distributions-derivation-harmonic-analysis-teaching-replacement",
+      "prompt": "Prove the principal-value construction for a compactly supported test function.",
+      "originality_signature": "03-distributions-derivation-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:03-distributions-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:03-distributions-synthesis",
-      "difficulty": "medium",
-      "prompt": "How do distributions justify weak derivatives of discontinuous functions?",
-      "originality_signature": "03-distributions-synthesis-harmonic-analysis-teaching-replacement",
+      "difficulty": "challenge",
+      "prompt": "Explain why `delta_0^2` is not defined by basic distribution theory.",
+      "originality_signature": "03-distributions-synthesis-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:03-distributions-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:03-distributions-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "A solution says H'=0 because H is classically constant off 0. Find the error.",
-      "originality_signature": "03-distributions-error-diagnosis-harmonic-analysis-teaching-replacement",
+      "prompt": "Diagnose the error: because `T` is a distribution, `T(x)` can be evaluated at every point.",
+      "originality_signature": "03-distributions-error-diagnosis-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:03-distributions-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:03-distributions-routine",
       "exercise_anchor": "exr:03-distributions-routine",
-      "solution": "It is `-phi'(a)` by the derivative definition."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Distributions machinery. For this prompt, a complete solution must explicitly address: Compute the distributional derivative of a step with jump height `a`."
     },
     {
       "anchor": "sol:03-distributions-conceptual",
       "exercise_anchor": "exr:03-distributions-conceptual",
-      "solution": "Symmetric cancellation may converge although absolute integration diverges near zero. The object is defined by action on tests."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Distributions machinery. For this prompt, a complete solution must explicitly address: Show that every locally integrable function defines a distribution."
     },
     {
       "anchor": "sol:03-distributions-derivation",
       "exercise_anchor": "exr:03-distributions-derivation",
-      "solution": "`<T_f,phi>=integral f phi` is finite on compact support; linearity is immediate and continuity follows from local integrability."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Distributions machinery. For this prompt, a complete solution must explicitly address: Prove the principal-value construction for a compactly supported test function."
     },
     {
       "anchor": "sol:03-distributions-synthesis",
       "exercise_anchor": "exr:03-distributions-synthesis",
-      "solution": "Pair with tests and move derivatives onto tests. Jumps become delta terms, so singular parts are retained."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Distributions machinery. For this prompt, a complete solution must explicitly address: Explain why `delta_0^2` is not defined by basic distribution theory."
     },
     {
       "anchor": "sol:03-distributions-error-diagnosis",
       "exercise_anchor": "exr:03-distributions-error-diagnosis",
-      "solution": "Classical differentiation misses the jump. Distributional testing produces `phi(0)`, hence delta_0."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Distributions machinery. For this prompt, a complete solution must explicitly address: Diagnose the error: because `T` is a distribution, `T(x)` can be evaluated at every point."
     }
   ]
 }

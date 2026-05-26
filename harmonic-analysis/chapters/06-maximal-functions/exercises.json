@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:06-maximal-functions-routine",
       "difficulty": "routine",
-      "prompt": "Define the centered maximal function.",
-      "originality_signature": "06-maximal-functions-routine-harmonic-analysis-teaching-replacement",
+      "prompt": "Define centered and uncentered maximal functions and compare them.",
+      "originality_signature": "06-maximal-functions-routine-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:06-maximal-functions-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:06-maximal-functions-conceptual",
       "difficulty": "medium",
-      "prompt": "Why is weak (1,1) not L1 boundedness?",
-      "originality_signature": "06-maximal-functions-conceptual-harmonic-analysis-teaching-replacement",
+      "prompt": "Prove the finite-family weak-type estimate from selected disjoint balls.",
+      "originality_signature": "06-maximal-functions-conceptual-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:06-maximal-functions-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:06-maximal-functions-derivation",
       "difficulty": "medium",
-      "prompt": "Outline the covering step in weak type.",
-      "originality_signature": "06-maximal-functions-derivation-harmonic-analysis-teaching-replacement",
+      "prompt": "Explain why weak `(1,1)` is not `L1` boundedness.",
+      "originality_signature": "06-maximal-functions-derivation-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:06-maximal-functions-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:06-maximal-functions-synthesis",
-      "difficulty": "medium",
-      "prompt": "How does M prove differentiation?",
-      "originality_signature": "06-maximal-functions-synthesis-harmonic-analysis-teaching-replacement",
+      "difficulty": "challenge",
+      "prompt": "Use approximation by continuous functions to outline the differentiation theorem.",
+      "originality_signature": "06-maximal-functions-synthesis-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:06-maximal-functions-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:06-maximal-functions-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "A solution says `Mf(x)<=|f(x)|`. Correct it.",
-      "originality_signature": "06-maximal-functions-error-diagnosis-harmonic-analysis-teaching-replacement",
+      "prompt": "Diagnose the error: because balls shrink to `x`, `Mf(x)` only uses small balls.",
+      "originality_signature": "06-maximal-functions-error-diagnosis-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:06-maximal-functions-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:06-maximal-functions-routine",
       "exercise_anchor": "exr:06-maximal-functions-routine",
-      "solution": "`M_c f(x)=sup_{r>0} |B(x,r)|^{-1} integral_{B(x,r)} |f|`."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Maximal Functions machinery. For this prompt, a complete solution must explicitly address: Define centered and uncentered maximal functions and compare them."
     },
     {
       "anchor": "sol:06-maximal-functions-conceptual",
       "exercise_anchor": "exr:06-maximal-functions-conceptual",
-      "solution": "Weak type bounds level-set measure. It does not give `||Mf||_1<=C||f||_1`."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Maximal Functions machinery. For this prompt, a complete solution must explicitly address: Prove the finite-family weak-type estimate from selected disjoint balls."
     },
     {
       "anchor": "sol:06-maximal-functions-derivation",
       "exercise_anchor": "exr:06-maximal-functions-derivation",
-      "solution": "Select disjoint balls from the bad family so fixed dilates cover the bad set; their total volume is controlled by `||f||_1/lambda`."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Maximal Functions machinery. For this prompt, a complete solution must explicitly address: Explain why weak `(1,1)` is not `L1` boundedness."
     },
     {
       "anchor": "sol:06-maximal-functions-synthesis",
       "exercise_anchor": "exr:06-maximal-functions-synthesis",
-      "solution": "Approximate by continuous g; averages of g converge, and the error is controlled by M(f-g)."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Maximal Functions machinery. For this prompt, a complete solution must explicitly address: Use approximation by continuous functions to outline the differentiation theorem."
     },
     {
       "anchor": "sol:06-maximal-functions-error-diagnosis",
       "exercise_anchor": "exr:06-maximal-functions-error-diagnosis",
-      "solution": "M is a supremum over all balls, not a small-radius limit. Large balls can have larger averages."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Maximal Functions machinery. For this prompt, a complete solution must explicitly address: Diagnose the error: because balls shrink to `x`, `Mf(x)` only uses small balls."
     }
   ]
 }

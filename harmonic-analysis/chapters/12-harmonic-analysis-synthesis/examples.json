@@ -2,25 +2,49 @@
   {
     "id": "ex:12-harmonic-analysis-synthesis-decision",
     "problem": "A discontinuous periodic signal needs stable approximation near jumps. Which tool first?",
-    "setup": "Periodic plus discontinuous plus stable approximation.",
+    "setup": "Periodic and discontinuous points to Fourier series with summability.",
     "steps": [
-      "Choose Fourier series on T.",
-      "Avoid ordinary partial sums near jumps.",
-      "Use Fejer or Poisson summability."
+      "Use Fourier coefficients on `T`.",
+      "Avoid raw pointwise Dirichlet conclusions.",
+      "Use Fejer or Poisson kernels for stable approximation."
     ],
-    "answer": "Use Fejer means or Poisson means; expect midpoint values at jumps.",
-    "check": "The choice follows domain and convergence target."
+    "answer": "Start with Fourier series plus positive summability kernels.",
+    "check": "Wavelets may localize jumps later, but the first legal theorem is summability."
   },
   {
     "id": "ex:12-harmonic-analysis-synthesis-integrated",
-    "problem": "A constant-coefficient PDE has rough L2 data. What is a minimal harmonic plan?",
-    "setup": "Translation invariance and L2 data suggest transform plus Plancherel.",
+    "problem": "A constant-coefficient PDE has rough `L2` data. What is a minimal harmonic plan?",
+    "setup": "Use Fourier transform and `L2` estimates.",
     "steps": [
-      "Transform to a multiplier or ODE.",
-      "Use Plancherel for energy.",
-      "Use Sobolev or multiplier estimates for regularity."
+      "Transform the PDE to a multiplier problem.",
+      "Use Plancherel or Sobolev weights.",
+      "Check compatibility and invert in the right space."
     ],
-    "answer": "Fourier transform, L2/Plancherel, then Sobolev estimates as needed.",
-    "check": "The plan does not overclaim pointwise smoothness."
+    "answer": "Representation plus norm estimate is the minimal plan.",
+    "check": "Coefficient formulas alone are incomplete."
+  },
+  {
+    "id": "ex:12-harmonic-analysis-synthesis-distribution",
+    "problem": "A derivative creates a delta mass. What chapters combine?",
+    "setup": "Use distributions, Fourier transform, and convolution.",
+    "steps": [
+      "Model the singularity as a distribution.",
+      "Transform by duality if useful.",
+      "Regularize by convolution with a test kernel when a function output is needed."
+    ],
+    "answer": "The legal path is distribution pairing before pointwise computation.",
+    "check": "Do not multiply singular objects casually."
+  },
+  {
+    "id": "ex:12-harmonic-analysis-synthesis-wavelet-handoff",
+    "problem": "When should the learner leave this book for wavelets or time-frequency analysis?",
+    "setup": "Look for localized transients, scale-dependent sparsity, or simultaneous time-frequency localization.",
+    "steps": [
+      "If the task is global frequency, stay with Fourier.",
+      "If the task needs dyadic scale estimates, use Littlewood-Paley here.",
+      "If the task needs bases, frames, packets, or Gabor localization, hand off."
+    ],
+    "answer": "This book covers the decision and prerequisites; full wavelet/time-frequency construction is a continuation scope.",
+    "check": "The scope is explicit, not a silent omission."
   }
 ]

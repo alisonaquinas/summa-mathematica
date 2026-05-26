@@ -1,14 +1,50 @@
 [
   {
     "id": "ex:06-maximal-functions-indicator",
-    "problem": "Estimate `M 1_[0,1](x)` for large x>1.",
-    "setup": "Intervals must reach [0,1].",
+    "problem": "Estimate `M 1_[0,1](x)` for large `x>1`.",
+    "setup": "Intervals must reach `[0,1]`.",
     "steps": [
-      "Captured mass is at most 1.",
-      "Useful interval length is comparable to x.",
-      "Take supremum over such intervals."
+      "Captured mass is at most one.",
+      "Any useful interval has length comparable to `x`.",
+      "Choose an interval from `0` to `x` to get the matching lower scale."
     ],
-    "answer": "It decays like a constant times `1/x`.",
-    "check": "M of a compactly supported function need not be compactly supported."
+    "answer": "The maximal function decays like a constant times `1/x`.",
+    "check": "A compactly supported function can have a maximal function with long tails."
+  },
+  {
+    "id": "ex:06-maximal-functions-weak",
+    "problem": "If `||f||_1=3`, bound `{Mf>10}`.",
+    "setup": "Apply weak type `(1,1)`.",
+    "steps": [
+      "Set `lambda=10`.",
+      "Insert the `L1` norm.",
+      "Keep the dimensional constant."
+    ],
+    "answer": "`measure{Mf>10}<=3C_n/10`.",
+    "check": "This is weak endpoint control, not `L1` boundedness."
+  },
+  {
+    "id": "ex:06-maximal-functions-covering",
+    "problem": "Carry out the covering estimate for a finite bad family.",
+    "setup": "Assume selected disjoint balls `B_j` have averages above `lambda` and `5B_j` cover the bad set.",
+    "steps": [
+      "Bound bad measure by `sum |5B_j|`.",
+      "Use `|5B_j|=5^n|B_j|`.",
+      "Use `lambda |B_j|< integral_{B_j}|f|` and disjointness."
+    ],
+    "answer": "`|E_lambda|<=5^n||f||_1/lambda`.",
+    "check": "Constants vary with covering lemma, not with `f` or `lambda`."
+  },
+  {
+    "id": "ex:06-maximal-functions-differentiation",
+    "problem": "Explain the approximation step in differentiation.",
+    "setup": "Write `f=g+h` with `g` continuous and `||h||_1` small locally.",
+    "steps": [
+      "Averages of `g` converge by continuity.",
+      "Bad oscillation from `h` is bounded by `Mh`.",
+      "Weak type makes the bad set small."
+    ],
+    "answer": "Almost every point is a Lebesgue point.",
+    "check": "The proof is quantitative measure control, not pointwise domination by `|f|`."
   }
 ]

@@ -1,10 +1,28 @@
-# Source Map
+# Source Map - Fourier Transform
 
-- Machine-readable clean-room source: `harmonic-analysis-repo-derived` ch.2.
-- Teaching spine used for this replacement: Murphy 2.5-2.8; Pereyra-Ward 7-8; Katznelson VI.
-- Local scouting PDFs checked through docs and source cache:
-  - `sources/harmonic-analysis/pdf/harmonic-analysis-course-notes.pdf`
-  - `sources/harmonic-analysis/pdf/harmonic-analysis-fourier-wavelets-pereyra-ward.pdf`
-  - `sources/harmonic-analysis/pdf/introduction-to-harmonic-analysis-katznelson.pdf`
-- Load-bearing topics: transform convention on R and Rn, Schwartz class, L1 inversion, Plancherel on L2, Riemann-Lebesgue lemma, Poisson summation, PDE multipliers.
-- Rights status: clean-room synthesis and boundary-check use only; no restricted prose copied.
+Primary clean-room source key: `harmonic-analysis-repo-derived`.
+
+## Source Spine
+
+- Murphy: Murphy 2.5-2.8 supplies the transform and PDE route
+- Pereyra-Ward: used for pedagogical Fourier-to-wavelets orientation and chapter boundary checks where relevant.
+- Katznelson: used for classical rigor, convergence, and endpoint boundary checks where relevant.
+
+## Rights And Use
+
+- Drafting source: repository-owned clean-room synthesis.
+- Scouting PDFs: used only for topic coverage, ordering, and boundary checks.
+- Restricted prose: not copied, paraphrased, or normalized into chapter text.
+
+## Topic Map
+
+- Core objects: Transform convention, Schwartz class, Plancherel extension, Poisson summation.
+- Theorem shelf: Inversion, Plancherel, Differentiation rules.
+- Worked examples represented in `examples.json`: ex:02-fourier-transform-gaussian, ex:02-fourier-transform-heat, ex:02-fourier-transform-poisson-summation, ex:02-fourier-transform-l2.
+
+## Verification Material
+
+- Write the transform convention.
+- Identify the space of `f`.
+- Choose inversion, Plancherel, or distribution pairing.
+- Check all constants in multiplier formulas.

@@ -7,58 +7,92 @@ kg_deps:
   def:harmonic-analysis-harmonic-analysis-synthesis: []
   thm:harmonic-analysis-harmonic-analysis-synthesis-test:
     - def:harmonic-analysis-harmonic-analysis-synthesis
+    - 01-fourier-series
+    - 02-fourier-transform
+    - 03-distributions
+    - 04-convolution
+    - 05-l2-methods
+    - 06-maximal-functions
+    - 07-singular-integrals
+    - 08-hilbert-transform
+    - 09-sobolev-spaces
+    - 10-pde-applications
+    - 11-abstract-harmonic-analysis
 exports:
   - def:harmonic-analysis-harmonic-analysis-synthesis
   - thm:harmonic-analysis-harmonic-analysis-synthesis-test
+  - def:12-harmonic-analysis-synthesis:1
+  - def:12-harmonic-analysis-synthesis:2
+  - def:12-harmonic-analysis-synthesis:3
+  - def:12-harmonic-analysis-synthesis:4
+  - thm:12-harmonic-analysis-synthesis:1
+  - thm:12-harmonic-analysis-synthesis:2
+  - thm:12-harmonic-analysis-synthesis:3
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-What must a learner know to use harmonic analysis synthesis as harmonic analysis rather
-than as a memorized label?
+How should a learner choose among Fourier series, transforms, distributions, maximal functions, singular integrals, Sobolev spaces, PDE multipliers, and abstract duality?
 
 ## Objections
 
-One objection says formulas are enough. Another says theorem names can be used
-without stating hypotheses. A third says convergence modes, endpoint cases, and
-normalizations can be repaired after the computation.
+One objection says the familiar formula is enough. Another says theorem names can be used without restating their hypotheses. A third says endpoint cases, constants, and topology can be repaired after the computation.
 
 ## On The Contrary
 
-Harmonic-analysis methods work only when the domain, normalization, function
-space, and theorem output are explicit.
+Harmonic analysis is a toolbox only after the learner knows which tool is legal for the object in front of them.
 
 ## Main Answer
 
 > [!def] Harmonic Analysis Synthesis {#def:harmonic-analysis-harmonic-analysis-synthesis}
-> Synthesis means matching domain, function class, operator, and desired output to the right tool. Periodic data suggests Fourier series; Euclidean translation invariance suggests Fourier transform; singular objects need distributions; local averages use maximal functions; rough PDE estimates use Sobolev and multipliers; group symmetry suggests characters; localized transients may call for wavelets.
+> This chapter studies method selection, dependency graph, cross-chapter problem solving, wavelet and time-frequency handoff, and verification habits. The working object is not a bare formula; it is a formula plus domain, measure normalization, function space, and output type.
 
 > [!thm] Harmonic Analysis Synthesis Working Test {#thm:harmonic-analysis-harmonic-analysis-synthesis-test}
-> A reliable harmonic-analysis solution has five checks: domain and normalization, function space, representation, estimate or convergence theorem, and return to the original problem. Missing any check makes the solution formally plausible but unsupported.
+> A solution in this chapter is valid when it identifies the object, applies a theorem with its real hypotheses, performs the estimate or computation, and returns an answer in the original variables.
 > [!proof]
-> Earlier failures are missing checks: series without convergence mode, transforms without function space, distributions without pairing, convolution without hypotheses, Sobolev embeddings without exponents, singular integrals without cancellation, and abstract transforms without Haar normalization.
+> The proof strategy is local to harmonic analysis synthesis: choose the correct representation, use the structural estimate, and check the endpoint or normalization before interpreting the result.
 
-Source alignment: Full family map: Murphy, Pereyra-Ward, Katznelson, and repository cross-index boundaries.
+Source alignment: The synthesis follows the full family map: Murphy for the modern ladder, Pereyra-Ward for the Fourier-to-wavelets handoff, Katznelson for classical rigor, and repository cross-index boundaries.
 
-Load-bearing ideas:
+### Load-Bearing Objects
 
-- method selection
-- series versus transform
-- distributions
-- convolution kernels
-- L2 and Sobolev estimates
-- maximal and singular-integral operators
-- abstract groups
-- wavelet/time-frequency handoff
+> [!def] Decision route {#def:12-harmonic-analysis-synthesis:1}
+> Periodic data suggests Fourier series; Euclidean translation invariance suggests transform; singular objects suggest distributions; rough averages suggest maximal functions.
 
-## Working Method
+> [!def] Dependency map {#def:12-harmonic-analysis-synthesis:2}
+> Kernels and convolution feed summability; `L2` feeds Plancherel; maximal functions feed differentiation; singular integrals feed Hilbert and Sobolev/PDE estimates.
+
+> [!def] Verification contract {#def:12-harmonic-analysis-synthesis:3}
+> Every solution states domain, normalization, function space, theorem, and returned object.
+
+> [!def] Wavelet/time-frequency scope {#def:12-harmonic-analysis-synthesis:4}
+> This book teaches the handoff: Haar and Littlewood-Paley intuition, multiscale language, and when to move to a dedicated wavelet or time-frequency text.
+
+### Theorem Shelf
+
+> [!thm] Selection theorem {#thm:12-harmonic-analysis-synthesis:1}
+> A valid harmonic-analysis method must match object type, symmetry, topology, and target estimate.
+
+> [!thm] Synthesis principle {#thm:12-harmonic-analysis-synthesis:2}
+> Advanced problems usually combine a representation theorem, an estimate, and a return-to-variables step.
+
+> [!thm] Scope boundary {#thm:12-harmonic-analysis-synthesis:3}
+> Wavelet bases, frames, Gabor analysis, and modulation spaces are adjacent continuation topics; this book gives prerequisites and routing, not full replacement coverage.
+
+### Proof Architecture
+
+- The dependency graph is justified by theorem inputs: Plancherel needs `L2`, maximal differentiation needs weak type, singular integral `Lp` theory needs covering and cancellation.
+- Cross-chapter problems are solved by decomposing the target into representation, estimate, and interpretation.
+- The wavelet/time-frequency boundary is explicit because Pereyra-Ward makes wavelets visible, while the present book's source rights and chapter plan center classical and modern harmonic-analysis foundations.
+
+### Working Method
 
 1. State the domain and normalization.
-2. State the function space and hypotheses.
+2. State the object class and hypotheses.
 3. Choose the representation or operator theorem.
-4. Perform the computation or estimate.
+4. Perform the computation, estimate, or limiting argument.
 5. Verify the output in the original variables.
 
 ## Worked Examples
@@ -66,48 +100,84 @@ Load-bearing ideas:
 > [!example] A discontinuous periodic signal needs stable approximation near jumps. Which tool first? {#ex:12-harmonic-analysis-synthesis-decision}
 > **Problem.** A discontinuous periodic signal needs stable approximation near jumps. Which tool first?
 >
-> **Setup.** Periodic plus discontinuous plus stable approximation.
+> **Setup.** Periodic and discontinuous points to Fourier series with summability.
 >
 > **Steps.**
-> 1. Choose Fourier series on T.
-> 2. Avoid ordinary partial sums near jumps.
-> 3. Use Fejer or Poisson summability.
+> 1. Use Fourier coefficients on `T`.
+> 2. Avoid raw pointwise Dirichlet conclusions.
+> 3. Use Fejer or Poisson kernels for stable approximation.
 >
-> **Answer.** Use Fejer means or Poisson means; expect midpoint values at jumps.
+> **Answer.** Start with Fourier series plus positive summability kernels.
 >
-> **Check.** The choice follows domain and convergence target.
+> **Check.** Wavelets may localize jumps later, but the first legal theorem is summability.
 
-> [!example] A constant-coefficient PDE has rough L2 data. What is a minimal harmonic plan? {#ex:12-harmonic-analysis-synthesis-integrated}
-> **Problem.** A constant-coefficient PDE has rough L2 data. What is a minimal harmonic plan?
+> [!example] A constant-coefficient PDE has rough `L2` data. What is a minimal harmonic plan? {#ex:12-harmonic-analysis-synthesis-integrated}
+> **Problem.** A constant-coefficient PDE has rough `L2` data. What is a minimal harmonic plan?
 >
-> **Setup.** Translation invariance and L2 data suggest transform plus Plancherel.
+> **Setup.** Use Fourier transform and `L2` estimates.
 >
 > **Steps.**
-> 1. Transform to a multiplier or ODE.
-> 2. Use Plancherel for energy.
-> 3. Use Sobolev or multiplier estimates for regularity.
+> 1. Transform the PDE to a multiplier problem.
+> 2. Use Plancherel or Sobolev weights.
+> 3. Check compatibility and invert in the right space.
 >
-> **Answer.** Fourier transform, L2/Plancherel, then Sobolev estimates as needed.
+> **Answer.** Representation plus norm estimate is the minimal plan.
 >
-> **Check.** The plan does not overclaim pointwise smoothness.
+> **Check.** Coefficient formulas alone are incomplete.
+
+> [!example] A derivative creates a delta mass. What chapters combine? {#ex:12-harmonic-analysis-synthesis-distribution}
+> **Problem.** A derivative creates a delta mass. What chapters combine?
+>
+> **Setup.** Use distributions, Fourier transform, and convolution.
+>
+> **Steps.**
+> 1. Model the singularity as a distribution.
+> 2. Transform by duality if useful.
+> 3. Regularize by convolution with a test kernel when a function output is needed.
+>
+> **Answer.** The legal path is distribution pairing before pointwise computation.
+>
+> **Check.** Do not multiply singular objects casually.
+
+> [!example] When should the learner leave this book for wavelets or time-frequency analysis? {#ex:12-harmonic-analysis-synthesis-wavelet-handoff}
+> **Problem.** When should the learner leave this book for wavelets or time-frequency analysis?
+>
+> **Setup.** Look for localized transients, scale-dependent sparsity, or simultaneous time-frequency localization.
+>
+> **Steps.**
+> 1. If the task is global frequency, stay with Fourier.
+> 2. If the task needs dyadic scale estimates, use Littlewood-Paley here.
+> 3. If the task needs bases, frames, packets, or Gabor localization, hand off.
+>
+> **Answer.** This book covers the decision and prerequisites; full wavelet/time-frequency construction is a continuation scope.
+>
+> **Check.** The scope is explicit, not a silent omission.
+
+## Edge Cases And Repairs
+
+A synthesis answer that names a theorem without checking its input space is not a solution.
+
+## Verification Lab
+
+- Classify the domain.
+- Classify the object.
+- Choose representation.
+- Choose estimate.
+- State endpoint behavior.
+- Return to the original problem.
 
 ## Practice Prompts
 
-- Choose the Fourier setting for functions on Z/NZ.
-- Why is method selection mathematical?
-- Build a five-check PDE Fourier summary.
-- A problem combines Hilbert transform with an Hs norm. Which chapters matter?
-- A solution claims wavelets are better but proves only Fourier L2 convergence. Diagnose.
+- Given periodic continuous data, choose between Fourier series and Fourier transform and justify.
+- Solve a problem route that combines distributions with convolution regularization.
+- Explain how maximal functions support differentiation while singular integrals support boundedness of rough kernels.
+- Design a three-step plan for a heat equation estimate with rough data.
+- Diagnose the error: Pereyra-Ward discusses wavelets, so this book must prove full wavelet-frame reconstruction.
 
 ## Common Failure Mode
 
-The common failure is to use a keyword before verifying the space where the
-keyword is legal. Repair it by writing:
-`domain + normalization + function class + theorem output + endpoint behavior`.
+The common failure is to use a keyword before verifying the space where the keyword is legal. Repair it by writing: `domain + normalization + function class + theorem output + endpoint behavior`.
 
 ## Replies
 
-To the first objection: formulas are part of the method, but hypotheses decide
-whether they describe functions, L2 limits, distributions, or operators. To the
-second: theorem names carry side conditions. To the third: endpoints and
-normalizations change the answer, so they must be fixed before computing.
+To the first objection: formulas are part of the method, but hypotheses decide whether they describe functions, norm limits, distributions, or operators. To the second: theorem names carry side conditions. To the third: endpoints and normalizations change the answer, so they must be fixed before computing.

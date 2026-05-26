@@ -3,14 +3,121 @@
   "definitions": [
     {
       "id": "def:harmonic-analysis-sobolev-spaces",
-      "deps": []
+      "deps": [
+        "03-distributions",
+        "05-l2-methods",
+        "07-singular-integrals"
+      ],
+      "term": "Sobolev Spaces"
+    },
+    {
+      "id": "def:09-sobolev-spaces:1",
+      "term": "Weak Sobolev space",
+      "deps": [
+        "03-distributions",
+        "05-l2-methods",
+        "07-singular-integrals"
+      ],
+      "summary": "`W^{k,p}(Omega)` consists of `Lp` functions whose weak derivatives up to order `k` are in `Lp`."
+    },
+    {
+      "id": "def:09-sobolev-spaces:2",
+      "term": "Fourier Sobolev space",
+      "deps": [
+        "03-distributions",
+        "05-l2-methods",
+        "07-singular-integrals"
+      ],
+      "summary": "`H^s(R^n)` is measured by `integral (1+|xi|^2)^s |hat f(xi)|^2 dxi`."
+    },
+    {
+      "id": "def:09-sobolev-spaces:3",
+      "term": "Critical exponent",
+      "deps": [
+        "03-distributions",
+        "05-l2-methods",
+        "07-singular-integrals"
+      ],
+      "summary": "For `kp<n`, the target exponent satisfies `1/q=1/p-k/n`; endpoints require separate care."
+    },
+    {
+      "id": "def:09-sobolev-spaces:4",
+      "term": "Trace",
+      "deps": [
+        "03-distributions",
+        "05-l2-methods",
+        "07-singular-integrals"
+      ],
+      "summary": "Boundary values require enough smoothness and a suitable domain; they are not pointwise restrictions for arbitrary `Lp` classes."
     }
   ],
   "theorems": [
     {
       "id": "thm:harmonic-analysis-sobolev-spaces-test",
-      "deps": []
+      "deps": [
+        "def:harmonic-analysis-sobolev-spaces",
+        "03-distributions",
+        "05-l2-methods",
+        "07-singular-integrals"
+      ],
+      "title": "Sobolev Spaces Working Test"
+    },
+    {
+      "id": "thm:09-sobolev-spaces:1",
+      "title": "Sobolev embedding",
+      "deps": [
+        "def:harmonic-analysis-sobolev-spaces",
+        "03-distributions",
+        "05-l2-methods",
+        "07-singular-integrals"
+      ],
+      "summary": "Under standard domain hypotheses, derivatives in `Lp` imply improved integrability or continuity depending on `k,p,n`."
+    },
+    {
+      "id": "thm:09-sobolev-spaces:2",
+      "title": "Fourier derivative equivalence",
+      "deps": [
+        "def:harmonic-analysis-sobolev-spaces",
+        "03-distributions",
+        "05-l2-methods",
+        "07-singular-integrals"
+      ],
+      "summary": "For integer `k` on `R^n`, `H^k` is equivalent to having all weak derivatives up to `k` in `L2`."
+    },
+    {
+      "id": "thm:09-sobolev-spaces:3",
+      "title": "Trace theorem",
+      "deps": [
+        "def:harmonic-analysis-sobolev-spaces",
+        "03-distributions",
+        "05-l2-methods",
+        "07-singular-integrals"
+      ],
+      "summary": "On regular domains, functions with enough Sobolev smoothness have boundary traces in lower-order spaces."
     }
   ],
-  "exports": []
+  "dependencies": [
+    "03-distributions",
+    "05-l2-methods",
+    "07-singular-integrals"
+  ],
+  "exports": [
+    "def:harmonic-analysis-sobolev-spaces",
+    "def:09-sobolev-spaces:1",
+    "def:09-sobolev-spaces:2",
+    "def:09-sobolev-spaces:3",
+    "def:09-sobolev-spaces:4",
+    "thm:harmonic-analysis-sobolev-spaces-test",
+    "thm:09-sobolev-spaces:1",
+    "thm:09-sobolev-spaces:2",
+    "thm:09-sobolev-spaces:3"
+  ],
+  "verification": [
+    "Record `n,k,p` and domain.",
+    "Choose weak-derivative or Fourier definition.",
+    "Check critical exponent.",
+    "State endpoint or trace restrictions.",
+    "Verify constants after normalization."
+  ],
+  "source_alignment": "Murphy 6.2 and 9 supply Sobolev, fractional, and PDE-facing estimates; the harmonic-analysis/PDE bridge supplies domain and endpoint discipline."
 }

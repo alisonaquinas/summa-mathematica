@@ -2,25 +2,49 @@
   {
     "id": "ex:07-singular-integrals-riesz",
     "problem": "Why is the Riesz transform a model singular integral?",
-    "setup": "Its multiplier is `-i xi_j/|xi|`.",
+    "setup": "Use multiplier `m_j(xi)=-i xi_j/|xi|` away from zero.",
     "steps": [
-      "Plancherel gives L2 boundedness.",
-      "Mihlin derivative bounds hold on annuli.",
-      "The kernel has principal-value cancellation."
+      "The multiplier is bounded on the sphere.",
+      "Derivative bounds have the correct homogeneity.",
+      "The associated kernel has cancellation and size `|x|^{-n}`."
     ],
-    "answer": "It is Lp bounded for `1<p<infinity`.",
-    "check": "The singularity is controlled by cancellation, not absolute integrability."
+    "answer": "Riesz transforms fit the Calderon-Zygmund model.",
+    "check": "The singularity at `xi=0` is handled by multiplier theory, not pointwise division."
   },
   {
     "id": "ex:07-singular-integrals-littlewood-paley",
     "problem": "What does a Littlewood-Paley square function measure?",
-    "setup": "Use dyadic pieces `P_k f`.",
+    "setup": "Decompose `f` into dyadic frequency bands `Delta_k f`.",
     "steps": [
-      "Localize to frequency annuli.",
-      "Form `(sum |P_k f|^2)^{1/2}`.",
-      "Compare its Lp norm with `||f||_p`."
+      "Each piece measures one scale.",
+      "The square function sums scale energy pointwise.",
+      "Norm equivalence compares the square function to `f` in `Lp`."
     ],
-    "answer": "It measures energy by frequency scale.",
-    "check": "This is scale analysis, not pointwise Fourier summation."
+    "answer": "It measures distributed frequency energy across scales.",
+    "check": "It is not just a finite-dimensional Pythagorean identity unless `p=2`."
+  },
+  {
+    "id": "ex:07-singular-integrals-smoothness",
+    "problem": "Verify a smoothness condition for a homogeneous kernel away from zero.",
+    "setup": "Assume `|grad K(x)|<=C|x|^{-n-1}`.",
+    "steps": [
+      "Apply the mean value theorem to `K(x-h)-K(x)`.",
+      "Use `|h|<=|x|/2` so the segment stays away from zero.",
+      "Bound the denominator by a constant multiple of `|x|`."
+    ],
+    "answer": "`|K(x-h)-K(x)|<=C'|h||x|^{-n-1}`.",
+    "check": "The condition is local away from the singularity."
+  },
+  {
+    "id": "ex:07-singular-integrals-decomposition",
+    "problem": "Outline the bad part estimate in a Calderon-Zygmund decomposition.",
+    "setup": "Let `b=sum b_Q` with each `b_Q` supported on `Q` and integral zero.",
+    "steps": [
+      "Exclude enlarged cubes.",
+      "Subtract the kernel at the cube center.",
+      "Use smoothness times `||b_Q||_1` and sum."
+    ],
+    "answer": "Cancellation turns the bad part into a summable tail estimate.",
+    "check": "Without zero mean, size alone gives the wrong bound."
   }
 ]

@@ -3,14 +3,120 @@
   "definitions": [
     {
       "id": "def:harmonic-analysis-convolution",
-      "deps": []
+      "deps": [
+        "01-fourier-series",
+        "02-fourier-transform",
+        "03-distributions"
+      ],
+      "term": "Convolution"
+    },
+    {
+      "id": "def:04-convolution:1",
+      "term": "Euclidean convolution",
+      "deps": [
+        "01-fourier-series",
+        "02-fourier-transform",
+        "03-distributions"
+      ],
+      "summary": "`(f*g)(x)=integral f(x-y)g(y)dy` when the integral or limiting pairing is valid."
+    },
+    {
+      "id": "def:04-convolution:2",
+      "term": "Torus convolution",
+      "deps": [
+        "01-fourier-series",
+        "02-fourier-transform",
+        "03-distributions"
+      ],
+      "summary": "`(f*g)(t)=(1/2pi)integral_0^{2pi} f(t-s)g(s)ds` with periodic variables."
+    },
+    {
+      "id": "def:04-convolution:3",
+      "term": "Approximate identity",
+      "deps": [
+        "01-fourier-series",
+        "02-fourier-transform",
+        "03-distributions"
+      ],
+      "summary": "A family `K_epsilon` with total mass one, concentration near zero, and controlled tails."
+    },
+    {
+      "id": "def:04-convolution:4",
+      "term": "Fourier multiplication",
+      "deps": [
+        "01-fourier-series",
+        "02-fourier-transform",
+        "03-distributions"
+      ],
+      "summary": "Under valid hypotheses, `widehat{f*g}=hat f hat g`."
     }
   ],
   "theorems": [
     {
       "id": "thm:harmonic-analysis-convolution-test",
-      "deps": []
+      "deps": [
+        "def:harmonic-analysis-convolution",
+        "01-fourier-series",
+        "02-fourier-transform",
+        "03-distributions"
+      ],
+      "title": "Convolution Working Test"
+    },
+    {
+      "id": "thm:04-convolution:1",
+      "title": "Young inequality",
+      "deps": [
+        "def:harmonic-analysis-convolution",
+        "01-fourier-series",
+        "02-fourier-transform",
+        "03-distributions"
+      ],
+      "summary": "If `1+1/r=1/p+1/q`, then `||f*g||_r<=||f||_p||g||_q` in the standard range."
+    },
+    {
+      "id": "thm:04-convolution:2",
+      "title": "Approximation theorem",
+      "deps": [
+        "def:harmonic-analysis-convolution",
+        "01-fourier-series",
+        "02-fourier-transform",
+        "03-distributions"
+      ],
+      "summary": "Good approximate identities recover `f` in `Lp` or at Lebesgue points depending on hypotheses."
+    },
+    {
+      "id": "thm:04-convolution:3",
+      "title": "Support rule",
+      "deps": [
+        "def:harmonic-analysis-convolution",
+        "01-fourier-series",
+        "02-fourier-transform",
+        "03-distributions"
+      ],
+      "summary": "For compact supports, `supp(f*g)` lies in the algebraic sum of supports; equality needs extra assumptions."
     }
   ],
-  "exports": []
+  "dependencies": [
+    "01-fourier-series",
+    "02-fourier-transform",
+    "03-distributions"
+  ],
+  "exports": [
+    "def:harmonic-analysis-convolution",
+    "def:04-convolution:1",
+    "def:04-convolution:2",
+    "def:04-convolution:3",
+    "def:04-convolution:4",
+    "thm:harmonic-analysis-convolution-test",
+    "thm:04-convolution:1",
+    "thm:04-convolution:2",
+    "thm:04-convolution:3"
+  ],
+  "verification": [
+    "Name the group and Haar measure.",
+    "Check the spaces in Young or Fubini.",
+    "Decide whether the output is function, norm estimate, or distribution.",
+    "Check Fourier-side multiplication only after legality."
+  ],
+  "source_alignment": "Pereyra-Ward 4.2 and 7.5 supply approximation and transform pedagogy; Murphy 2.5 and 6.2 supply modern estimates; Katznelson I and VI supply classical group and distribution cautions."
 }

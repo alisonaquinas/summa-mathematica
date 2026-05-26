@@ -1,10 +1,28 @@
-# Source Map
+# Source Map - L2 Methods
 
-- Machine-readable clean-room source: `harmonic-analysis-repo-derived` ch.5.
-- Teaching spine used for this replacement: Murphy 2 and Appendix A; Pereyra-Ward 5 and 7.6; Katznelson I.5 and VI.3.
-- Local scouting PDFs checked through docs and source cache:
-  - `sources/harmonic-analysis/pdf/harmonic-analysis-course-notes.pdf`
-  - `sources/harmonic-analysis/pdf/harmonic-analysis-fourier-wavelets-pereyra-ward.pdf`
-  - `sources/harmonic-analysis/pdf/introduction-to-harmonic-analysis-katznelson.pdf`
-- Load-bearing topics: Hilbert geometry, orthogonal projections, complete orthonormal systems, Bessel inequality, Parseval, Riesz-Fischer, Plancherel, L2 convergence versus pointwise behavior.
-- Rights status: clean-room synthesis and boundary-check use only; no restricted prose copied.
+Primary clean-room source key: `harmonic-analysis-repo-derived`.
+
+## Source Spine
+
+- Murphy: Murphy 2 and Appendix A supply Hilbert and Plancherel structure
+- Pereyra-Ward: used for pedagogical Fourier-to-wavelets orientation and chapter boundary checks where relevant.
+- Katznelson: used for classical rigor, convergence, and endpoint boundary checks where relevant.
+
+## Rights And Use
+
+- Drafting source: repository-owned clean-room synthesis.
+- Scouting PDFs: used only for topic coverage, ordering, and boundary checks.
+- Restricted prose: not copied, paraphrased, or normalized into chapter text.
+
+## Topic Map
+
+- Core objects: Inner product, Orthonormal system, Projection, Complete system.
+- Theorem shelf: Bessel inequality, Parseval identity, Plancherel theorem.
+- Worked examples represented in `examples.json`: ex:05-l2-methods-projection, ex:05-l2-methods-parseval, ex:05-l2-methods-bessel, ex:05-l2-methods-noncomplete.
+
+## Verification Material
+
+- Fix the inner product normalization.
+- Check orthonormality.
+- Distinguish Bessel from Parseval.
+- State whether the result is projection, expansion, or pointwise assertion.

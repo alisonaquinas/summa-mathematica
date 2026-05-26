@@ -7,57 +7,84 @@ kg_deps:
   def:harmonic-analysis-convolution: []
   thm:harmonic-analysis-convolution-test:
     - def:harmonic-analysis-convolution
+    - 01-fourier-series
+    - 02-fourier-transform
+    - 03-distributions
 exports:
   - def:harmonic-analysis-convolution
   - thm:harmonic-analysis-convolution-test
+  - def:04-convolution:1
+  - def:04-convolution:2
+  - def:04-convolution:3
+  - def:04-convolution:4
+  - thm:04-convolution:1
+  - thm:04-convolution:2
+  - thm:04-convolution:3
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-What must a learner know to use convolution as harmonic analysis rather
-than as a memorized label?
+When is smoothing, averaging, or filtering really convolution?
 
 ## Objections
 
-One objection says formulas are enough. Another says theorem names can be used
-without stating hypotheses. A third says convergence modes, endpoint cases, and
-normalizations can be repaired after the computation.
+One objection says the familiar formula is enough. Another says theorem names can be used without restating their hypotheses. A third says endpoint cases, constants, and topology can be repaired after the computation.
 
 ## On The Contrary
 
-Harmonic-analysis methods work only when the domain, normalization, function
-space, and theorem output are explicit.
+Convolution is legal only after the ambient group, measure, and function spaces are declared.
 
 ## Main Answer
 
 > [!def] Convolution {#def:harmonic-analysis-convolution}
-> For functions on Rn, `(f*g)(x)=integral f(x-y)g(y) dy` when the integral is meaningful. On T, integrate over one period with normalized Haar measure. Convolution makes translation structure algebraic: kernels average, approximate identities recover f, and Fourier transform turns convolution into multiplication.
+> This chapter studies convolution on groups, Young inequalities, approximate identities, Fourier multiplication, support, and distribution limits. The working object is not a bare formula; it is a formula plus domain, measure normalization, function space, and output type.
 
 > [!thm] Convolution Working Test {#thm:harmonic-analysis-convolution-test}
-> If `1<=p,q,r<=infinity` and `1+1/r=1/p+1/q`, Young's inequality gives `||f*g||_r<=||f||_p||g||_q`. For integrable f and g, `hat(f*g)=hat f hat g`. If `K_epsilon` is an approximate identity, then `K_epsilon*f` converges to f in Lp for finite p and uniformly for suitably continuous f.
+> A solution in this chapter is valid when it identifies the object, applies a theorem with its real hypotheses, performs the estimate or computation, and returns an answer in the original variables.
 > [!proof]
-> Young's inequality follows from Holder and Minkowski with interpolation. The Fourier identity follows from Fubini and a change of variables. Approximate identity convergence splits the integral into a local part controlled by continuity or Lp translation continuity and a tail controlled by kernel concentration.
+> The proof strategy is local to convolution: choose the correct representation, use the structural estimate, and check the endpoint or normalization before interpreting the result.
 
-Source alignment: Pereyra-Ward 4.2 and 7.5; Murphy 2.5 and 6.2; Katznelson I and VI.
+Source alignment: Pereyra-Ward 4.2 and 7.5 supply approximation and transform pedagogy; Murphy 2.5 and 6.2 supply modern estimates; Katznelson I and VI supply classical group and distribution cautions.
 
-Load-bearing ideas:
+### Load-Bearing Objects
 
-- convolution on R, Rn, and T
-- Young inequality
-- support
-- smoothing
-- approximate identities
-- convolution theorem
-- kernel operators
+> [!def] Euclidean convolution {#def:04-convolution:1}
+> `(f*g)(x)=integral f(x-y)g(y)dy` when the integral or limiting pairing is valid.
 
-## Working Method
+> [!def] Torus convolution {#def:04-convolution:2}
+> `(f*g)(t)=(1/2pi)integral_0^{2pi} f(t-s)g(s)ds` with periodic variables.
+
+> [!def] Approximate identity {#def:04-convolution:3}
+> A family `K_epsilon` with total mass one, concentration near zero, and controlled tails.
+
+> [!def] Fourier multiplication {#def:04-convolution:4}
+> Under valid hypotheses, `widehat{f*g}=hat f hat g`.
+
+### Theorem Shelf
+
+> [!thm] Young inequality {#thm:04-convolution:1}
+> If `1+1/r=1/p+1/q`, then `||f*g||_r<=||f||_p||g||_q` in the standard range.
+
+> [!thm] Approximation theorem {#thm:04-convolution:2}
+> Good approximate identities recover `f` in `Lp` or at Lebesgue points depending on hypotheses.
+
+> [!thm] Support rule {#thm:04-convolution:3}
+> For compact supports, `supp(f*g)` lies in the algebraic sum of supports; equality needs extra assumptions.
+
+### Proof Architecture
+
+- Use Holder, Minkowski, or interpolation for Young inequalities; the endpoint cases anchor the proof.
+- Approximate identity arguments split the integral into near and far regions.
+- Fourier multiplication follows from Fubini where integrability permits, and by density or duality elsewhere.
+
+### Working Method
 
 1. State the domain and normalization.
-2. State the function space and hypotheses.
+2. State the object class and hypotheses.
 3. Choose the representation or operator theorem.
-4. Perform the computation or estimate.
+4. Perform the computation, estimate, or limiting argument.
 5. Verify the output in the original variables.
 
 ## Worked Examples
@@ -65,48 +92,82 @@ Load-bearing ideas:
 > [!example] Compute `(1_[0,1]*1_[0,1])(x)`. {#ex:04-convolution-indicators}
 > **Problem.** Compute `(1_[0,1]*1_[0,1])(x)`.
 >
-> **Setup.** Measure overlap of `[0,1]` and `[x-1,x]`.
+> **Setup.** Measure overlap of intervals `[0,1]` and `[x-1,x]`.
 >
 > **Steps.**
-> 1. Find constraints `0<=y<=1` and `0<=x-y<=1`.
-> 2. Intersect intervals.
-> 3. Take length.
+> 1. For `0<=x<=1`, overlap length is `x`.
+> 2. For `1<=x<=2`, overlap length is `2-x`.
+> 3. Outside `[0,2]`, overlap is zero.
 >
-> **Answer.** It is 0 outside [0,2], equals x on [0,1], and equals `2-x` on [1,2].
+> **Answer.** The convolution is the triangular function.
 >
-> **Check.** Support expands to the sum of supports.
+> **Check.** The support is the sum `[0,2]`.
 
 > [!example] Explain Fejer means as convolution. {#ex:04-convolution-approximate-identity}
 > **Problem.** Explain Fejer means as convolution.
 >
-> **Setup.** Fejer kernels have mass one, positivity, and concentration.
+> **Setup.** On `T`, `sigma_N f=F_N*f`.
 >
 > **Steps.**
-> 1. Write `sigma_N f=F_N*f`.
-> 2. Use positivity as weighted averaging.
-> 3. Use tail concentration.
+> 1. Check total mass one.
+> 2. Use positivity of `F_N`.
+> 3. Use concentration near zero as `N` grows.
 >
-> **Answer.** For continuous f, `F_N*f` converges uniformly to f.
+> **Answer.** Fejer means are convolution with a positive approximate identity.
 >
-> **Check.** The proof uses kernel properties, not partial-sum convergence.
+> **Check.** This explains uniform convergence for continuous data.
+
+> [!example] Bound `||f*g||_2` when `f in L1` and `g in L2`. {#ex:04-convolution-young}
+> **Problem.** Bound `||f*g||_2` when `f in L1` and `g in L2`.
+>
+> **Setup.** Use Young with `p=1`, `q=2`, `r=2`.
+>
+> **Steps.**
+> 1. Verify `1+1/2=1+1/2`.
+> 2. Apply the theorem.
+> 3. Keep the measure normalization fixed.
+>
+> **Answer.** `||f*g||_2<=||f||_1||g||_2`.
+>
+> **Check.** This does not require pointwise boundedness of `g`.
+
+> [!example] When is `T*phi` defined for a distribution `T` and test function `phi`? {#ex:04-convolution-distribution}
+> **Problem.** When is `T*phi` defined for a distribution `T` and test function `phi`?
+>
+> **Setup.** Test functions regularize distributions.
+>
+> **Steps.**
+> 1. Define `(T*phi)(x)=<T,phi(x- dot)>`.
+> 2. Smoothness follows by differentiating the test function.
+> 3. Growth depends on the distribution class.
+>
+> **Answer.** Convolution with a test function produces a smooth function.
+>
+> **Check.** Convolution of two arbitrary distributions is not automatic.
+
+## Edge Cases And Repairs
+
+Do not use Euclidean formulas unchanged on `T`, finite groups, or LCA groups. Haar measure and normalization change constants and sometimes the dual object.
+
+## Verification Lab
+
+- Name the group and Haar measure.
+- Check the spaces in Young or Fubini.
+- Decide whether the output is function, norm estimate, or distribution.
+- Check Fourier-side multiplication only after legality.
 
 ## Practice Prompts
 
-- When is `f*g` bounded if f is in L1?
-- Why does convolution with a smooth compact kernel smooth f?
-- Derive `hat(f*g)=hat f hat g`.
-- Solve `u-lambda u''=f` formally by convolution.
-- A solution claims convolution preserves support size. Correct it.
+- Compute convolution of two interval indicators with different lengths.
+- Prove the `L1*Lp -> Lp` Young endpoint.
+- Show how an approximate identity recovers a continuous compactly supported function.
+- State conditions under which convolution of distributions is legal.
+- Diagnose the error: `f*g` is always defined whenever both `f` and `g` are distributions.
 
 ## Common Failure Mode
 
-The common failure is to use a keyword before verifying the space where the
-keyword is legal. Repair it by writing:
-`domain + normalization + function class + theorem output + endpoint behavior`.
+The common failure is to use a keyword before verifying the space where the keyword is legal. Repair it by writing: `domain + normalization + function class + theorem output + endpoint behavior`.
 
 ## Replies
 
-To the first objection: formulas are part of the method, but hypotheses decide
-whether they describe functions, L2 limits, distributions, or operators. To the
-second: theorem names carry side conditions. To the third: endpoints and
-normalizations change the answer, so they must be fixed before computing.
+To the first objection: formulas are part of the method, but hypotheses decide whether they describe functions, norm limits, distributions, or operators. To the second: theorem names carry side conditions. To the third: endpoints and normalizations change the answer, so they must be fixed before computing.

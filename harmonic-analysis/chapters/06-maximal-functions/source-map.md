@@ -1,10 +1,28 @@
-# Source Map
+# Source Map - Maximal Functions
 
-- Machine-readable clean-room source: `harmonic-analysis-repo-derived` ch.6.
-- Teaching spine used for this replacement: Murphy 6.3; Katznelson III.2.
-- Local scouting PDFs checked through docs and source cache:
-  - `sources/harmonic-analysis/pdf/harmonic-analysis-course-notes.pdf`
-  - `sources/harmonic-analysis/pdf/harmonic-analysis-fourier-wavelets-pereyra-ward.pdf`
-  - `sources/harmonic-analysis/pdf/introduction-to-harmonic-analysis-katznelson.pdf`
-- Load-bearing topics: Hardy-Littlewood maximal operator, centered and uncentered averages, covering lemmas, weak type (1,1), strong Lp bounds, Lebesgue differentiation theorem.
-- Rights status: clean-room synthesis and boundary-check use only; no restricted prose copied.
+Primary clean-room source key: `harmonic-analysis-repo-derived`.
+
+## Source Spine
+
+- Murphy: Murphy 6.3 supplies the modern maximal-function ladder
+- Pereyra-Ward: used for pedagogical Fourier-to-wavelets orientation and chapter boundary checks where relevant.
+- Katznelson: used for classical rigor, convergence, and endpoint boundary checks where relevant.
+
+## Rights And Use
+
+- Drafting source: repository-owned clean-room synthesis.
+- Scouting PDFs: used only for topic coverage, ordering, and boundary checks.
+- Restricted prose: not copied, paraphrased, or normalized into chapter text.
+
+## Topic Map
+
+- Core objects: Uncentered maximal function, Centered maximal function, Weak type, Lebesgue point.
+- Theorem shelf: Weak `(1,1)` theorem, Strong `Lp` theorem, Differentiation theorem.
+- Worked examples represented in `examples.json`: ex:06-maximal-functions-indicator, ex:06-maximal-functions-weak, ex:06-maximal-functions-covering, ex:06-maximal-functions-differentiation.
+
+## Verification Material
+
+- Choose centered or uncentered version.
+- State `L1`, `Lp`, or local integrability hypotheses.
+- Write the level set and `lambda`.
+- Use covering before interpolation or differentiation.

@@ -7,58 +7,84 @@ kg_deps:
   def:harmonic-analysis-sobolev-spaces: []
   thm:harmonic-analysis-sobolev-spaces-test:
     - def:harmonic-analysis-sobolev-spaces
+    - 03-distributions
+    - 05-l2-methods
+    - 07-singular-integrals
 exports:
   - def:harmonic-analysis-sobolev-spaces
   - thm:harmonic-analysis-sobolev-spaces-test
+  - def:09-sobolev-spaces:1
+  - def:09-sobolev-spaces:2
+  - def:09-sobolev-spaces:3
+  - def:09-sobolev-spaces:4
+  - thm:09-sobolev-spaces:1
+  - thm:09-sobolev-spaces:2
+  - thm:09-sobolev-spaces:3
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-What must a learner know to use sobolev spaces as harmonic analysis rather
-than as a memorized label?
+How does harmonic analysis measure smoothness when derivatives are weak or fractional?
 
 ## Objections
 
-One objection says formulas are enough. Another says theorem names can be used
-without stating hypotheses. A third says convergence modes, endpoint cases, and
-normalizations can be repaired after the computation.
+One objection says the familiar formula is enough. Another says theorem names can be used without restating their hypotheses. A third says endpoint cases, constants, and topology can be repaired after the computation.
 
 ## On The Contrary
 
-Harmonic-analysis methods work only when the domain, normalization, function
-space, and theorem output are explicit.
+Sobolev conclusions are hypothesis-sensitive: dimension, domain, exponent, and boundary regularity all matter.
 
 ## Main Answer
 
 > [!def] Sobolev Spaces {#def:harmonic-analysis-sobolev-spaces}
-> `W^{k,p}(Omega)` consists of Lp functions whose weak derivatives up to order k lie in Lp. On Rn, `H^s` can be defined by `integral (1+|xi|^2)^s |hat f(xi)|^2 dxi`. Weak derivatives satisfy `integral u partial^alpha phi=(-1)^{|alpha|} integral v_alpha phi`.
+> This chapter studies weak derivatives, `W^{k,p}`, Fourier-defined `H^s`, Sobolev embedding, trace, product estimates, and endpoint limits. The working object is not a bare formula; it is a formula plus domain, measure normalization, function space, and output type.
 
 > [!thm] Sobolev Spaces Working Test {#thm:harmonic-analysis-sobolev-spaces-test}
-> Sobolev embedding is hypothesis-sensitive. If `0<s<n/p` and `1/q=1/p-s/n`, then standard Sobolev theory embeds `W^{s,p}` into Lq. If `s>n/2`, Hs often has continuous representatives and algebra estimates. Trace theorems on smooth domains typically require `s>1/2` and map to boundary regularity `s-1/2`.
+> A solution in this chapter is valid when it identifies the object, applies a theorem with its real hypotheses, performs the estimate or computation, and returns an answer in the original variables.
 > [!proof]
-> Fourier weights show derivatives as powers of frequency. Embeddings follow from fractional integration or Littlewood-Paley estimates. Trace estimates separate normal and tangential regularity and require enough normal smoothness to define boundary values.
+> The proof strategy is local to sobolev spaces: choose the correct representation, use the structural estimate, and check the endpoint or normalization before interpreting the result.
 
-Source alignment: Murphy 6.2 and 9; harmonic-analysis/PDE bridge material.
+Source alignment: Murphy 6.2 and 9 supply Sobolev, fractional, and PDE-facing estimates; the harmonic-analysis/PDE bridge supplies domain and endpoint discipline.
 
-Load-bearing ideas:
+### Load-Bearing Objects
 
-- weak derivatives
-- Wkp
-- Hs Fourier norm
-- Sobolev embedding
-- trace theorem
-- interpolation
-- product estimates
-- domain and exponent hypotheses
+> [!def] Weak Sobolev space {#def:09-sobolev-spaces:1}
+> `W^{k,p}(Omega)` consists of `Lp` functions whose weak derivatives up to order `k` are in `Lp`.
 
-## Working Method
+> [!def] Fourier Sobolev space {#def:09-sobolev-spaces:2}
+> `H^s(R^n)` is measured by `integral (1+|xi|^2)^s |hat f(xi)|^2 dxi`.
+
+> [!def] Critical exponent {#def:09-sobolev-spaces:3}
+> For `kp<n`, the target exponent satisfies `1/q=1/p-k/n`; endpoints require separate care.
+
+> [!def] Trace {#def:09-sobolev-spaces:4}
+> Boundary values require enough smoothness and a suitable domain; they are not pointwise restrictions for arbitrary `Lp` classes.
+
+### Theorem Shelf
+
+> [!thm] Sobolev embedding {#thm:09-sobolev-spaces:1}
+> Under standard domain hypotheses, derivatives in `Lp` imply improved integrability or continuity depending on `k,p,n`.
+
+> [!thm] Fourier derivative equivalence {#thm:09-sobolev-spaces:2}
+> For integer `k` on `R^n`, `H^k` is equivalent to having all weak derivatives up to `k` in `L2`.
+
+> [!thm] Trace theorem {#thm:09-sobolev-spaces:3}
+> On regular domains, functions with enough Sobolev smoothness have boundary traces in lower-order spaces.
+
+### Proof Architecture
+
+- Fourier weights turn derivatives into multipliers and compare sums of `|xi|^{2alpha}|hat f|^2` with `(1+|xi|^2)^k|hat f|^2`.
+- Embedding uses fractional integration, maximal estimates, or Littlewood-Paley decompositions depending on the setting.
+- Trace proofs flatten the boundary locally and estimate one normal variable with a one-dimensional Sobolev argument.
+
+### Working Method
 
 1. State the domain and normalization.
-2. State the function space and hypotheses.
+2. State the object class and hypotheses.
 3. Choose the representation or operator theorem.
-4. Perform the computation or estimate.
+4. Perform the computation, estimate, or limiting argument.
 5. Verify the output in the original variables.
 
 ## Worked Examples
@@ -66,48 +92,83 @@ Load-bearing ideas:
 > [!example] Find the target for `W^{1,2}(R^3)`. {#ex:09-sobolev-spaces-embedding}
 > **Problem.** Find the target for `W^{1,2}(R^3)`.
 >
-> **Setup.** Use `1/q=1/p-s/n`.
+> **Setup.** Use `1/q=1/2-1/3`.
 >
 > **Steps.**
-> 1. Set p=2, s=1, n=3.
-> 2. Compute `1/q=1/2-1/3=1/6`.
-> 3. Read q.
+> 1. Compute `1/q=1/6`.
+> 2. Thus `q=6`.
+> 3. State the embedding with dimension and domain.
 >
-> **Answer.** The target is L6.
+> **Answer.** `W^{1,2}(R^3)` embeds into `L6(R^3)`.
 >
-> **Check.** Dimension is essential.
+> **Check.** The same exponent is not valid in every dimension.
 
-> [!example] Why is a step function not H1 across its jump? {#ex:09-sobolev-spaces-jump}
-> **Problem.** Why is a step function not H1 across its jump?
+> [!example] Why is a step function not `H1` across its jump? {#ex:09-sobolev-spaces-jump}
+> **Problem.** Why is a step function not `H1` across its jump?
 >
-> **Setup.** Its weak derivative contains delta.
+> **Setup.** Its weak derivative contains a delta mass.
 >
 > **Steps.**
 > 1. Compute distributional derivative.
-> 2. Observe delta is not L2.
-> 3. Compare with H1 definition.
+> 2. A delta is not an `L2` function.
+> 3. Therefore the weak derivative is not in `L2`.
 >
-> **Answer.** It fails H1 because its weak derivative is not in L2.
+> **Answer.** The step is not in `H1` across the jump.
 >
-> **Check.** The value at the jump is irrelevant.
+> **Check.** It may belong to lower fractional spaces below the jump threshold.
+
+> [!example] Show why one derivative in `L2` controls high-frequency weight. {#ex:09-sobolev-spaces-fourier-weight}
+> **Problem.** Show why one derivative in `L2` controls high-frequency weight.
+>
+> **Setup.** Use `widehat{partial_j f}=2pi i xi_j hat f`.
+>
+> **Steps.**
+> 1. Sum derivative norms over `j`.
+> 2. Obtain a multiple of `int |xi|^2|hat f|^2`.
+> 3. Add the `L2` term for low frequencies.
+>
+> **Answer.** The `H1` norm is equivalent to `L2` plus first weak derivatives in `L2`.
+>
+> **Check.** Constants depend on the transform convention.
+
+> [!example] Why does trace require domain assumptions? {#ex:09-sobolev-spaces-trace}
+> **Problem.** Why does trace require domain assumptions?
+>
+> **Setup.** Boundary restriction is lower-dimensional.
+>
+> **Steps.**
+> 1. Arbitrary rough domains lack uniform flattening.
+> 2. Point values are not defined for general Sobolev representatives.
+> 3. Regular domains permit bounded trace operators.
+>
+> **Answer.** Trace is an operator theorem, not naive evaluation.
+>
+> **Check.** State boundary regularity before using it.
+
+## Edge Cases And Repairs
+
+Endpoint embeddings are traps. `kp=n` and `p=1` often require weak, BMO, Orlicz, or Besov-type replacements.
+
+## Verification Lab
+
+- Record `n,k,p` and domain.
+- Choose weak-derivative or Fourier definition.
+- Check critical exponent.
+- State endpoint or trace restrictions.
+- Verify constants after normalization.
 
 ## Practice Prompts
 
-- Define weak first derivative.
-- Why mention n and p in embeddings?
-- Show H1 controls first derivatives in L2.
-- When can an Hs trace be expected?
-- A solution says Hs is always an algebra. Correct it.
+- Compute the Sobolev target exponent for `W^{1,2}(R^4)`.
+- Prove the Fourier equivalence between `H1` and one weak derivative in `L2`.
+- Explain why a jump creates a distributional derivative outside `L2`.
+- State what changes at the critical case `kp=n`.
+- Diagnose the error: if `u in W^{1,p}`, then `u` has pointwise boundary values on every domain.
 
 ## Common Failure Mode
 
-The common failure is to use a keyword before verifying the space where the
-keyword is legal. Repair it by writing:
-`domain + normalization + function class + theorem output + endpoint behavior`.
+The common failure is to use a keyword before verifying the space where the keyword is legal. Repair it by writing: `domain + normalization + function class + theorem output + endpoint behavior`.
 
 ## Replies
 
-To the first objection: formulas are part of the method, but hypotheses decide
-whether they describe functions, L2 limits, distributions, or operators. To the
-second: theorem names carry side conditions. To the third: endpoints and
-normalizations change the answer, so they must be fixed before computing.
+To the first objection: formulas are part of the method, but hypotheses decide whether they describe functions, norm limits, distributions, or operators. To the second: theorem names carry side conditions. To the third: endpoints and normalizations change the answer, so they must be fixed before computing.

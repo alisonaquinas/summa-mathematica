@@ -3,14 +3,111 @@
   "definitions": [
     {
       "id": "def:harmonic-analysis-singular-integrals",
-      "deps": []
+      "deps": [
+        "05-l2-methods",
+        "06-maximal-functions"
+      ],
+      "term": "Singular Integrals"
+    },
+    {
+      "id": "def:07-singular-integrals:1",
+      "term": "Standard kernel",
+      "deps": [
+        "05-l2-methods",
+        "06-maximal-functions"
+      ],
+      "summary": "Away from zero, `|K(x)|<=C|x|^{-n}` and `|K(x-h)-K(x)|<=C|h|^alpha |x|^{-n-alpha}` when `|h|<=|x|/2`."
+    },
+    {
+      "id": "def:07-singular-integrals:2",
+      "term": "Principal value operator",
+      "deps": [
+        "05-l2-methods",
+        "06-maximal-functions"
+      ],
+      "summary": "`Tf(x)=lim_{epsilon->0} integral_{|x-y|>epsilon} K(x-y)f(y)dy` when the limit exists."
+    },
+    {
+      "id": "def:07-singular-integrals:3",
+      "term": "Cancellation",
+      "deps": [
+        "05-l2-methods",
+        "06-maximal-functions"
+      ],
+      "summary": "Mean-zero behavior on annuli or the sphere prevents pure size from causing logarithmic divergence."
+    },
+    {
+      "id": "def:07-singular-integrals:4",
+      "term": "Mihlin multiplier",
+      "deps": [
+        "05-l2-methods",
+        "06-maximal-functions"
+      ],
+      "summary": "A Fourier multiplier `m(xi)` with derivative bounds `|partial^beta m(xi)|<=C_beta |xi|^{-|beta|}`."
     }
   ],
   "theorems": [
     {
       "id": "thm:harmonic-analysis-singular-integrals-test",
-      "deps": []
+      "deps": [
+        "def:harmonic-analysis-singular-integrals",
+        "05-l2-methods",
+        "06-maximal-functions"
+      ],
+      "title": "Singular Integrals Working Test"
+    },
+    {
+      "id": "thm:07-singular-integrals:1",
+      "title": "Calderon-Zygmund theorem",
+      "deps": [
+        "def:harmonic-analysis-singular-integrals",
+        "05-l2-methods",
+        "06-maximal-functions"
+      ],
+      "summary": "An operator bounded on `L2` with a standard kernel is bounded on `Lp` for `1<p<infinity` and weak type `(1,1)` under standard hypotheses."
+    },
+    {
+      "id": "thm:07-singular-integrals:2",
+      "title": "Decomposition principle",
+      "deps": [
+        "def:harmonic-analysis-singular-integrals",
+        "05-l2-methods",
+        "06-maximal-functions"
+      ],
+      "summary": "Split `f=g+b` at height `lambda`; good part is bounded in `L2`, bad part has mean-zero pieces on cubes."
+    },
+    {
+      "id": "thm:07-singular-integrals:3",
+      "title": "Littlewood-Paley equivalence",
+      "deps": [
+        "def:harmonic-analysis-singular-integrals",
+        "05-l2-methods",
+        "06-maximal-functions"
+      ],
+      "summary": "Dyadic frequency pieces yield square functions comparable to `Lp` norms for `1<p<infinity` in the standard setting."
     }
   ],
-  "exports": []
+  "dependencies": [
+    "05-l2-methods",
+    "06-maximal-functions"
+  ],
+  "exports": [
+    "def:harmonic-analysis-singular-integrals",
+    "def:07-singular-integrals:1",
+    "def:07-singular-integrals:2",
+    "def:07-singular-integrals:3",
+    "def:07-singular-integrals:4",
+    "thm:harmonic-analysis-singular-integrals-test",
+    "thm:07-singular-integrals:1",
+    "thm:07-singular-integrals:2",
+    "thm:07-singular-integrals:3"
+  ],
+  "verification": [
+    "Check kernel size.",
+    "Check kernel smoothness difference.",
+    "Check cancellation or `L2` boundedness.",
+    "Declare truncation and endpoint claim.",
+    "Use decomposition or multiplier theorem with exact `p` range."
+  ],
+  "source_alignment": "Murphy 6.4 and 7.1-7.4 supply Calderon-Zygmund and multiplier theory; Katznelson III-IV supplies classical singular-integral background."
 }

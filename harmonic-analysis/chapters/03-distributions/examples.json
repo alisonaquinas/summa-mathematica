@@ -2,25 +2,49 @@
   {
     "id": "ex:03-distributions-heaviside",
     "problem": "Show that `H'=delta_0` distributionally.",
-    "setup": "Test against phi.",
+    "setup": "Let `H(x)=1` for `x>0` and `0` for `x<0`.",
     "steps": [
-      "Use `<H',phi>=-<H,phi'>`.",
-      "Integrate over `(0,infty)`.",
-      "Use compact support at infinity."
+      "Pair `H'` with a test function `phi`.",
+      "Use `<H',phi>=-integral_0^infty phi'(x) dx`.",
+      "Evaluate the boundary term."
     ],
-    "answer": "`<H',phi>=phi(0)=<delta_0,phi>`.",
-    "check": "The jump is recorded as delta mass."
+    "answer": "`<H',phi>=phi(0)`, so `H'=delta_0`.",
+    "check": "The jump size is one; different jump sizes scale the delta."
   },
   {
     "id": "ex:03-distributions-delta",
-    "problem": "Find the Fourier transform of delta_0.",
-    "setup": "Use distributional duality.",
+    "problem": "Find the Fourier transform of `delta_0`.",
+    "setup": "Use distributional pairing.",
     "steps": [
-      "Pair `hat delta_0` with phi.",
-      "Move the transform to phi.",
-      "Evaluate at zero."
+      "Compute `<hat delta_0,phi>=<delta_0,hat phi>`.",
+      "Evaluate `hat phi(0)`.",
+      "Identify that value as pairing with the constant function `1` under the convention."
     ],
-    "answer": "`hat delta_0` is the constant distribution 1.",
-    "check": "This is an identity in S', not an L1 computation."
+    "answer": "`hat delta_0=1`.",
+    "check": "This is a tempered-distribution identity."
+  },
+  {
+    "id": "ex:03-distributions-principal-value",
+    "problem": "Construct `pv(1/x)` on a test function.",
+    "setup": "Use symmetric truncation.",
+    "steps": [
+      "Write `integral_{|x|>epsilon} phi(x)/x dx`.",
+      "Subtract `phi(0)` near zero.",
+      "Use smoothness to bound `(phi(x)-phi(0))/x`."
+    ],
+    "answer": "The limit exists and defines a distribution.",
+    "check": "One-sided truncation would add convention-dependent divergent behavior."
+  },
+  {
+    "id": "ex:03-distributions-classification",
+    "problem": "Classify `delta_0`, `1_[0,1]`, and `pv(1/x)`.",
+    "setup": "Separate functions, measures, and true distributions.",
+    "steps": [
+      "`1_[0,1]` is locally integrable.",
+      "`delta_0` is a measure but not a function.",
+      "`pv(1/x)` is not a measure; it needs cancellation in testing."
+    ],
+    "answer": "All three are distributions; only some are functions or measures.",
+    "check": "The hierarchy prevents illegal pointwise operations."
   }
 ]

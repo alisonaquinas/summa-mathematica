@@ -1,10 +1,29 @@
-# Source Map
+# Source Map - Sobolev Spaces
 
-- Machine-readable clean-room source: `harmonic-analysis-repo-derived` ch.9.
-- Teaching spine used for this replacement: Murphy 6.2 and 9; harmonic-analysis/PDE bridge material.
-- Local scouting PDFs checked through docs and source cache:
-  - `sources/harmonic-analysis/pdf/harmonic-analysis-course-notes.pdf`
-  - `sources/harmonic-analysis/pdf/harmonic-analysis-fourier-wavelets-pereyra-ward.pdf`
-  - `sources/harmonic-analysis/pdf/introduction-to-harmonic-analysis-katznelson.pdf`
-- Load-bearing topics: weak derivatives, Wkp, Hs Fourier norm, Sobolev embedding, trace theorem, interpolation, product estimates, domain and exponent hypotheses.
-- Rights status: clean-room synthesis and boundary-check use only; no restricted prose copied.
+Primary clean-room source key: `harmonic-analysis-repo-derived`.
+
+## Source Spine
+
+- Murphy: Murphy 6.2 and 9 supply Sobolev, fractional, and PDE-facing estimates
+- Pereyra-Ward: used for pedagogical Fourier-to-wavelets orientation and chapter boundary checks where relevant.
+- Katznelson: used for classical rigor, convergence, and endpoint boundary checks where relevant.
+
+## Rights And Use
+
+- Drafting source: repository-owned clean-room synthesis.
+- Scouting PDFs: used only for topic coverage, ordering, and boundary checks.
+- Restricted prose: not copied, paraphrased, or normalized into chapter text.
+
+## Topic Map
+
+- Core objects: Weak Sobolev space, Fourier Sobolev space, Critical exponent, Trace.
+- Theorem shelf: Sobolev embedding, Fourier derivative equivalence, Trace theorem.
+- Worked examples represented in `examples.json`: ex:09-sobolev-spaces-embedding, ex:09-sobolev-spaces-jump, ex:09-sobolev-spaces-fourier-weight, ex:09-sobolev-spaces-trace.
+
+## Verification Material
+
+- Record `n,k,p` and domain.
+- Choose weak-derivative or Fourier definition.
+- Check critical exponent.
+- State endpoint or trace restrictions.
+- Verify constants after normalization.

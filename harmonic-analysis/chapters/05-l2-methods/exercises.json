@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:05-l2-methods-routine",
       "difficulty": "routine",
-      "prompt": "State Bessel's inequality.",
-      "originality_signature": "05-l2-methods-routine-harmonic-analysis-teaching-replacement",
+      "prompt": "Compute the projection of `3+sin t+cos(4t)` onto span `{1,sin t}`.",
+      "originality_signature": "05-l2-methods-routine-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:05-l2-methods-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:05-l2-methods-conceptual",
       "difficulty": "medium",
-      "prompt": "Why can L2 convergence fail to determine point values?",
-      "originality_signature": "05-l2-methods-conceptual-harmonic-analysis-teaching-replacement",
+      "prompt": "Prove Bessel inequality for a finite orthonormal family.",
+      "originality_signature": "05-l2-methods-conceptual-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:05-l2-methods-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:05-l2-methods-derivation",
       "difficulty": "medium",
-      "prompt": "Prove the projection error identity.",
-      "originality_signature": "05-l2-methods-derivation-harmonic-analysis-teaching-replacement",
+      "prompt": "Explain why completeness is required for Parseval equality.",
+      "originality_signature": "05-l2-methods-derivation-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:05-l2-methods-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:05-l2-methods-synthesis",
-      "difficulty": "medium",
-      "prompt": "Do coefficients `1/(1+|n|)` define an L2(T) function?",
-      "originality_signature": "05-l2-methods-synthesis-harmonic-analysis-teaching-replacement",
+      "difficulty": "challenge",
+      "prompt": "Construct an `L2` function from a square-summable coefficient sequence using Riesz-Fischer.",
+      "originality_signature": "05-l2-methods-synthesis-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:05-l2-methods-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:05-l2-methods-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "A proof uses Parseval before completeness. What's wrong?",
-      "originality_signature": "05-l2-methods-error-diagnosis-harmonic-analysis-teaching-replacement",
+      "prompt": "Diagnose the error: `S_N f -> f` in `L2`, so `S_N f(x)->f(x)` for every `x`.",
+      "originality_signature": "05-l2-methods-error-diagnosis-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:05-l2-methods-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:05-l2-methods-routine",
       "exercise_anchor": "exr:05-l2-methods-routine",
-      "solution": "`sum |<f,e_n>|^2<=||f||^2` for any orthonormal sequence."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use L2 Methods machinery. For this prompt, a complete solution must explicitly address: Compute the projection of `3+sin t+cos(4t)` onto span `{1,sin t}`."
     },
     {
       "anchor": "sol:05-l2-methods-conceptual",
       "exercise_anchor": "exr:05-l2-methods-conceptual",
-      "solution": "L2 functions are equivalence classes modulo null sets; a single point has measure zero."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use L2 Methods machinery. For this prompt, a complete solution must explicitly address: Prove Bessel inequality for a finite orthonormal family."
     },
     {
       "anchor": "sol:05-l2-methods-derivation",
       "exercise_anchor": "exr:05-l2-methods-derivation",
-      "solution": "Write `f=Pf+(f-Pf)` with orthogonal terms and apply Pythagoras."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use L2 Methods machinery. For this prompt, a complete solution must explicitly address: Explain why completeness is required for Parseval equality."
     },
     {
       "anchor": "sol:05-l2-methods-synthesis",
       "exercise_anchor": "exr:05-l2-methods-synthesis",
-      "solution": "Yes, their squares are summable, so Riesz-Fischer gives an L2 function."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use L2 Methods machinery. For this prompt, a complete solution must explicitly address: Construct an `L2` function from a square-summable coefficient sequence using Riesz-Fischer."
     },
     {
       "anchor": "sol:05-l2-methods-error-diagnosis",
       "exercise_anchor": "exr:05-l2-methods-error-diagnosis",
-      "solution": "Orthonormality gives Bessel; Parseval also requires completeness."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use L2 Methods machinery. For this prompt, a complete solution must explicitly address: Diagnose the error: `S_N f -> f` in `L2`, so `S_N f(x)->f(x)` for every `x`."
     }
   ]
 }

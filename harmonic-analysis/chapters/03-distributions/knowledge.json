@@ -3,14 +3,100 @@
   "definitions": [
     {
       "id": "def:harmonic-analysis-distributions",
-      "deps": []
+      "deps": [
+        "02-fourier-transform"
+      ],
+      "term": "Distributions"
+    },
+    {
+      "id": "def:03-distributions:1",
+      "term": "Distribution",
+      "deps": [
+        "02-fourier-transform"
+      ],
+      "summary": "A continuous linear functional on compactly supported smooth test functions."
+    },
+    {
+      "id": "def:03-distributions:2",
+      "term": "Tempered distribution",
+      "deps": [
+        "02-fourier-transform"
+      ],
+      "summary": "A continuous linear functional on Schwartz functions; this is the natural home for the Fourier transform."
+    },
+    {
+      "id": "def:03-distributions:3",
+      "term": "Weak derivative",
+      "deps": [
+        "02-fourier-transform"
+      ],
+      "summary": "`partial_j T` is defined by `<partial_j T,phi>=-<T,partial_j phi>`."
+    },
+    {
+      "id": "def:03-distributions:4",
+      "term": "Principal value",
+      "deps": [
+        "02-fourier-transform"
+      ],
+      "summary": "`pv(1/x)` is defined by symmetric exclusion: limit of `integral_{|x|>epsilon} phi(x)/x dx`."
     }
   ],
   "theorems": [
     {
       "id": "thm:harmonic-analysis-distributions-test",
-      "deps": []
+      "deps": [
+        "def:harmonic-analysis-distributions",
+        "02-fourier-transform"
+      ],
+      "title": "Distributions Working Test"
+    },
+    {
+      "id": "thm:03-distributions:1",
+      "title": "Embedding",
+      "deps": [
+        "def:harmonic-analysis-distributions",
+        "02-fourier-transform"
+      ],
+      "summary": "Locally integrable functions define distributions by integration against test functions."
+    },
+    {
+      "id": "thm:03-distributions:2",
+      "title": "Derivative rule",
+      "deps": [
+        "def:harmonic-analysis-distributions",
+        "02-fourier-transform"
+      ],
+      "summary": "Distributional derivatives agree with classical derivatives where classical derivatives exist and also record jumps as measures."
+    },
+    {
+      "id": "thm:03-distributions:3",
+      "title": "Tempered Fourier transform",
+      "deps": [
+        "def:harmonic-analysis-distributions",
+        "02-fourier-transform"
+      ],
+      "summary": "Define `<hat T,phi>=<T,hat phi>` up to the chosen convention; constants must match the transform rule."
     }
   ],
-  "exports": []
+  "dependencies": [
+    "02-fourier-transform"
+  ],
+  "exports": [
+    "def:harmonic-analysis-distributions",
+    "def:03-distributions:1",
+    "def:03-distributions:2",
+    "def:03-distributions:3",
+    "def:03-distributions:4",
+    "thm:harmonic-analysis-distributions-test",
+    "thm:03-distributions:1",
+    "thm:03-distributions:2",
+    "thm:03-distributions:3"
+  ],
+  "verification": [
+    "Choose the test-function space.",
+    "Write the pairing.",
+    "Move derivatives by integration by parts.",
+    "Check whether the result is function, measure, or distribution."
+  ],
+  "source_alignment": "Murphy 2.7 supplies the modern distributional bridge; Pereyra-Ward 8 motivates generalized transforms; Katznelson VI.4 supplies classical tempered-distribution caution."
 }

@@ -2,25 +2,49 @@
   {
     "id": "ex:04-convolution-indicators",
     "problem": "Compute `(1_[0,1]*1_[0,1])(x)`.",
-    "setup": "Measure overlap of `[0,1]` and `[x-1,x]`.",
+    "setup": "Measure overlap of intervals `[0,1]` and `[x-1,x]`.",
     "steps": [
-      "Find constraints `0<=y<=1` and `0<=x-y<=1`.",
-      "Intersect intervals.",
-      "Take length."
+      "For `0<=x<=1`, overlap length is `x`.",
+      "For `1<=x<=2`, overlap length is `2-x`.",
+      "Outside `[0,2]`, overlap is zero."
     ],
-    "answer": "It is 0 outside [0,2], equals x on [0,1], and equals `2-x` on [1,2].",
-    "check": "Support expands to the sum of supports."
+    "answer": "The convolution is the triangular function.",
+    "check": "The support is the sum `[0,2]`."
   },
   {
     "id": "ex:04-convolution-approximate-identity",
     "problem": "Explain Fejer means as convolution.",
-    "setup": "Fejer kernels have mass one, positivity, and concentration.",
+    "setup": "On `T`, `sigma_N f=F_N*f`.",
     "steps": [
-      "Write `sigma_N f=F_N*f`.",
-      "Use positivity as weighted averaging.",
-      "Use tail concentration."
+      "Check total mass one.",
+      "Use positivity of `F_N`.",
+      "Use concentration near zero as `N` grows."
     ],
-    "answer": "For continuous f, `F_N*f` converges uniformly to f.",
-    "check": "The proof uses kernel properties, not partial-sum convergence."
+    "answer": "Fejer means are convolution with a positive approximate identity.",
+    "check": "This explains uniform convergence for continuous data."
+  },
+  {
+    "id": "ex:04-convolution-young",
+    "problem": "Bound `||f*g||_2` when `f in L1` and `g in L2`.",
+    "setup": "Use Young with `p=1`, `q=2`, `r=2`.",
+    "steps": [
+      "Verify `1+1/2=1+1/2`.",
+      "Apply the theorem.",
+      "Keep the measure normalization fixed."
+    ],
+    "answer": "`||f*g||_2<=||f||_1||g||_2`.",
+    "check": "This does not require pointwise boundedness of `g`."
+  },
+  {
+    "id": "ex:04-convolution-distribution",
+    "problem": "When is `T*phi` defined for a distribution `T` and test function `phi`?",
+    "setup": "Test functions regularize distributions.",
+    "steps": [
+      "Define `(T*phi)(x)=<T,phi(x- dot)>`.",
+      "Smoothness follows by differentiating the test function.",
+      "Growth depends on the distribution class."
+    ],
+    "answer": "Convolution with a test function produces a smooth function.",
+    "check": "Convolution of two arbitrary distributions is not automatic."
   }
 ]

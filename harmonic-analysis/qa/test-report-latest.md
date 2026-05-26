@@ -1,6 +1,6 @@
 # Book test report — `harmonic-analysis`
 
-**Generated:** 2026-05-24T21:54:15+00:00
+**Generated:** 2026-05-26T13:26:57+00:00
 
 ## Gate A (build/render)
 
@@ -97,14 +97,9 @@ All checks passed.
 
 | source | listed in book? | referenced by chapters | load-bearing covered? |
 |--------|----------------|----------------------|----------------------|
-| harmonic-analysis-repo-derived | yes | yes | n/a |
-
-## Warnings
-- WARNING: no source-notes file found for family 'summa-harmonic-analysis' (expected summa-harmonic-analysis-source-notes.md); skipping load-bearing check
+| harmonic-analysis-repo-derived | yes | yes | yes |
 
 All checks passed.
-
-WARNING: no source-notes file found for family 'summa-harmonic-analysis' (expected summa-harmonic-analysis-source-notes.md); skipping load-bearing check
 ```
 
 ## Aquinas Style

@@ -3,14 +3,202 @@
   "definitions": [
     {
       "id": "def:harmonic-analysis-harmonic-analysis-synthesis",
-      "deps": []
+      "deps": [
+        "01-fourier-series",
+        "02-fourier-transform",
+        "03-distributions",
+        "04-convolution",
+        "05-l2-methods",
+        "06-maximal-functions",
+        "07-singular-integrals",
+        "08-hilbert-transform",
+        "09-sobolev-spaces",
+        "10-pde-applications",
+        "11-abstract-harmonic-analysis"
+      ],
+      "term": "Harmonic Analysis Synthesis"
+    },
+    {
+      "id": "def:12-harmonic-analysis-synthesis:1",
+      "term": "Decision route",
+      "deps": [
+        "01-fourier-series",
+        "02-fourier-transform",
+        "03-distributions",
+        "04-convolution",
+        "05-l2-methods",
+        "06-maximal-functions",
+        "07-singular-integrals",
+        "08-hilbert-transform",
+        "09-sobolev-spaces",
+        "10-pde-applications",
+        "11-abstract-harmonic-analysis"
+      ],
+      "summary": "Periodic data suggests Fourier series; Euclidean translation invariance suggests transform; singular objects suggest distributions; rough averages suggest maximal functions."
+    },
+    {
+      "id": "def:12-harmonic-analysis-synthesis:2",
+      "term": "Dependency map",
+      "deps": [
+        "01-fourier-series",
+        "02-fourier-transform",
+        "03-distributions",
+        "04-convolution",
+        "05-l2-methods",
+        "06-maximal-functions",
+        "07-singular-integrals",
+        "08-hilbert-transform",
+        "09-sobolev-spaces",
+        "10-pde-applications",
+        "11-abstract-harmonic-analysis"
+      ],
+      "summary": "Kernels and convolution feed summability; `L2` feeds Plancherel; maximal functions feed differentiation; singular integrals feed Hilbert and Sobolev/PDE estimates."
+    },
+    {
+      "id": "def:12-harmonic-analysis-synthesis:3",
+      "term": "Verification contract",
+      "deps": [
+        "01-fourier-series",
+        "02-fourier-transform",
+        "03-distributions",
+        "04-convolution",
+        "05-l2-methods",
+        "06-maximal-functions",
+        "07-singular-integrals",
+        "08-hilbert-transform",
+        "09-sobolev-spaces",
+        "10-pde-applications",
+        "11-abstract-harmonic-analysis"
+      ],
+      "summary": "Every solution states domain, normalization, function space, theorem, and returned object."
+    },
+    {
+      "id": "def:12-harmonic-analysis-synthesis:4",
+      "term": "Wavelet/time-frequency scope",
+      "deps": [
+        "01-fourier-series",
+        "02-fourier-transform",
+        "03-distributions",
+        "04-convolution",
+        "05-l2-methods",
+        "06-maximal-functions",
+        "07-singular-integrals",
+        "08-hilbert-transform",
+        "09-sobolev-spaces",
+        "10-pde-applications",
+        "11-abstract-harmonic-analysis"
+      ],
+      "summary": "This book teaches the handoff: Haar and Littlewood-Paley intuition, multiscale language, and when to move to a dedicated wavelet or time-frequency text."
     }
   ],
   "theorems": [
     {
       "id": "thm:harmonic-analysis-harmonic-analysis-synthesis-test",
-      "deps": []
+      "deps": [
+        "def:harmonic-analysis-harmonic-analysis-synthesis",
+        "01-fourier-series",
+        "02-fourier-transform",
+        "03-distributions",
+        "04-convolution",
+        "05-l2-methods",
+        "06-maximal-functions",
+        "07-singular-integrals",
+        "08-hilbert-transform",
+        "09-sobolev-spaces",
+        "10-pde-applications",
+        "11-abstract-harmonic-analysis"
+      ],
+      "title": "Harmonic Analysis Synthesis Working Test"
+    },
+    {
+      "id": "thm:12-harmonic-analysis-synthesis:1",
+      "title": "Selection theorem",
+      "deps": [
+        "def:harmonic-analysis-harmonic-analysis-synthesis",
+        "01-fourier-series",
+        "02-fourier-transform",
+        "03-distributions",
+        "04-convolution",
+        "05-l2-methods",
+        "06-maximal-functions",
+        "07-singular-integrals",
+        "08-hilbert-transform",
+        "09-sobolev-spaces",
+        "10-pde-applications",
+        "11-abstract-harmonic-analysis"
+      ],
+      "summary": "A valid harmonic-analysis method must match object type, symmetry, topology, and target estimate."
+    },
+    {
+      "id": "thm:12-harmonic-analysis-synthesis:2",
+      "title": "Synthesis principle",
+      "deps": [
+        "def:harmonic-analysis-harmonic-analysis-synthesis",
+        "01-fourier-series",
+        "02-fourier-transform",
+        "03-distributions",
+        "04-convolution",
+        "05-l2-methods",
+        "06-maximal-functions",
+        "07-singular-integrals",
+        "08-hilbert-transform",
+        "09-sobolev-spaces",
+        "10-pde-applications",
+        "11-abstract-harmonic-analysis"
+      ],
+      "summary": "Advanced problems usually combine a representation theorem, an estimate, and a return-to-variables step."
+    },
+    {
+      "id": "thm:12-harmonic-analysis-synthesis:3",
+      "title": "Scope boundary",
+      "deps": [
+        "def:harmonic-analysis-harmonic-analysis-synthesis",
+        "01-fourier-series",
+        "02-fourier-transform",
+        "03-distributions",
+        "04-convolution",
+        "05-l2-methods",
+        "06-maximal-functions",
+        "07-singular-integrals",
+        "08-hilbert-transform",
+        "09-sobolev-spaces",
+        "10-pde-applications",
+        "11-abstract-harmonic-analysis"
+      ],
+      "summary": "Wavelet bases, frames, Gabor analysis, and modulation spaces are adjacent continuation topics; this book gives prerequisites and routing, not full replacement coverage."
     }
   ],
-  "exports": []
+  "dependencies": [
+    "01-fourier-series",
+    "02-fourier-transform",
+    "03-distributions",
+    "04-convolution",
+    "05-l2-methods",
+    "06-maximal-functions",
+    "07-singular-integrals",
+    "08-hilbert-transform",
+    "09-sobolev-spaces",
+    "10-pde-applications",
+    "11-abstract-harmonic-analysis"
+  ],
+  "exports": [
+    "def:harmonic-analysis-harmonic-analysis-synthesis",
+    "def:12-harmonic-analysis-synthesis:1",
+    "def:12-harmonic-analysis-synthesis:2",
+    "def:12-harmonic-analysis-synthesis:3",
+    "def:12-harmonic-analysis-synthesis:4",
+    "thm:harmonic-analysis-harmonic-analysis-synthesis-test",
+    "thm:12-harmonic-analysis-synthesis:1",
+    "thm:12-harmonic-analysis-synthesis:2",
+    "thm:12-harmonic-analysis-synthesis:3"
+  ],
+  "verification": [
+    "Classify the domain.",
+    "Classify the object.",
+    "Choose representation.",
+    "Choose estimate.",
+    "State endpoint behavior.",
+    "Return to the original problem."
+  ],
+  "source_alignment": "The synthesis follows the full family map: Murphy for the modern ladder, Pereyra-Ward for the Fourier-to-wavelets handoff, Katznelson for classical rigor, and repository cross-index boundaries."
 }

@@ -3,14 +3,110 @@
   "definitions": [
     {
       "id": "def:harmonic-analysis-maximal-functions",
-      "deps": []
+      "deps": [
+        "04-convolution",
+        "05-l2-methods"
+      ],
+      "term": "Maximal Functions"
+    },
+    {
+      "id": "def:06-maximal-functions:1",
+      "term": "Uncentered maximal function",
+      "deps": [
+        "04-convolution",
+        "05-l2-methods"
+      ],
+      "summary": "`Mf(x)=sup_{B contains x} |B|^{-1} integral_B |f(y)| dy`."
+    },
+    {
+      "id": "def:06-maximal-functions:2",
+      "term": "Centered maximal function",
+      "deps": [
+        "04-convolution",
+        "05-l2-methods"
+      ],
+      "summary": "`M_c f(x)=sup_{r>0} |B(x,r)|^{-1} integral_{B(x,r)} |f|`; it is comparable to `M` up to dimensional constants."
+    },
+    {
+      "id": "def:06-maximal-functions:3",
+      "term": "Weak type",
+      "deps": [
+        "04-convolution",
+        "05-l2-methods"
+      ],
+      "summary": "`measure{x:Mf(x)>lambda}<=C_n||f||_1/lambda`; this is endpoint level-set control, not `L1` boundedness."
+    },
+    {
+      "id": "def:06-maximal-functions:4",
+      "term": "Lebesgue point",
+      "deps": [
+        "04-convolution",
+        "05-l2-methods"
+      ],
+      "summary": "A point where averages of `|f(y)-f(x)|` over shrinking balls tend to zero."
     }
   ],
   "theorems": [
     {
       "id": "thm:harmonic-analysis-maximal-functions-test",
-      "deps": []
+      "deps": [
+        "def:harmonic-analysis-maximal-functions",
+        "04-convolution",
+        "05-l2-methods"
+      ],
+      "title": "Maximal Functions Working Test"
+    },
+    {
+      "id": "thm:06-maximal-functions:1",
+      "title": "Weak `(1,1)` theorem",
+      "deps": [
+        "def:harmonic-analysis-maximal-functions",
+        "04-convolution",
+        "05-l2-methods"
+      ],
+      "summary": "For `f in L1(R^n)` and `lambda>0`, the bad set `{Mf>lambda}` has measure at most `C_n||f||_1/lambda`."
+    },
+    {
+      "id": "thm:06-maximal-functions:2",
+      "title": "Strong `Lp` theorem",
+      "deps": [
+        "def:harmonic-analysis-maximal-functions",
+        "04-convolution",
+        "05-l2-methods"
+      ],
+      "summary": "For `1<p<=infinity`, `||Mf||_p<=C_{p,n}||f||_p`."
+    },
+    {
+      "id": "thm:06-maximal-functions:3",
+      "title": "Differentiation theorem",
+      "deps": [
+        "def:harmonic-analysis-maximal-functions",
+        "04-convolution",
+        "05-l2-methods"
+      ],
+      "summary": "If `f` is locally integrable, averages over shrinking balls recover `f(x)` at almost every point."
     }
   ],
-  "exports": []
+  "dependencies": [
+    "04-convolution",
+    "05-l2-methods"
+  ],
+  "exports": [
+    "def:harmonic-analysis-maximal-functions",
+    "def:06-maximal-functions:1",
+    "def:06-maximal-functions:2",
+    "def:06-maximal-functions:3",
+    "def:06-maximal-functions:4",
+    "thm:harmonic-analysis-maximal-functions-test",
+    "thm:06-maximal-functions:1",
+    "thm:06-maximal-functions:2",
+    "thm:06-maximal-functions:3"
+  ],
+  "verification": [
+    "Choose centered or uncentered version.",
+    "State `L1`, `Lp`, or local integrability hypotheses.",
+    "Write the level set and `lambda`.",
+    "Use covering before interpolation or differentiation."
+  ],
+  "source_alignment": "Murphy 6.3 supplies the modern maximal-function ladder; Katznelson III.2 supplies classical differentiation and covering discipline."
 }

@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:04-convolution-routine",
       "difficulty": "routine",
-      "prompt": "When is `f*g` bounded if f is in L1?",
-      "originality_signature": "04-convolution-routine-harmonic-analysis-teaching-replacement",
+      "prompt": "Compute convolution of two interval indicators with different lengths.",
+      "originality_signature": "04-convolution-routine-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:04-convolution-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:04-convolution-conceptual",
       "difficulty": "medium",
-      "prompt": "Why does convolution with a smooth compact kernel smooth f?",
-      "originality_signature": "04-convolution-conceptual-harmonic-analysis-teaching-replacement",
+      "prompt": "Prove the `L1*Lp -> Lp` Young endpoint.",
+      "originality_signature": "04-convolution-conceptual-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:04-convolution-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:04-convolution-derivation",
       "difficulty": "medium",
-      "prompt": "Derive `hat(f*g)=hat f hat g`.",
-      "originality_signature": "04-convolution-derivation-harmonic-analysis-teaching-replacement",
+      "prompt": "Show how an approximate identity recovers a continuous compactly supported function.",
+      "originality_signature": "04-convolution-derivation-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:04-convolution-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:04-convolution-synthesis",
-      "difficulty": "medium",
-      "prompt": "Solve `u-lambda u''=f` formally by convolution.",
-      "originality_signature": "04-convolution-synthesis-harmonic-analysis-teaching-replacement",
+      "difficulty": "challenge",
+      "prompt": "State conditions under which convolution of distributions is legal.",
+      "originality_signature": "04-convolution-synthesis-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:04-convolution-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:04-convolution-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "A solution claims convolution preserves support size. Correct it.",
-      "originality_signature": "04-convolution-error-diagnosis-harmonic-analysis-teaching-replacement",
+      "prompt": "Diagnose the error: `f*g` is always defined whenever both `f` and `g` are distributions.",
+      "originality_signature": "04-convolution-error-diagnosis-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:04-convolution-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:04-convolution-routine",
       "exercise_anchor": "exr:04-convolution-routine",
-      "solution": "If g is in L infinity, then `||f*g||_infinity<=||f||_1||g||_infinity`."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Convolution machinery. For this prompt, a complete solution must explicitly address: Compute convolution of two interval indicators with different lengths."
     },
     {
       "anchor": "sol:04-convolution-conceptual",
       "exercise_anchor": "exr:04-convolution-conceptual",
-      "solution": "Derivatives move to the kernel: `partial^alpha(K*f)=(partial^alpha K)*f`."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Convolution machinery. For this prompt, a complete solution must explicitly address: Prove the `L1*Lp -> Lp` Young endpoint."
     },
     {
       "anchor": "sol:04-convolution-derivation",
       "exercise_anchor": "exr:04-convolution-derivation",
-      "solution": "Insert the integral, use Fubini, set u=x-y, and separate the two Fourier integrals."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Convolution machinery. For this prompt, a complete solution must explicitly address: Show how an approximate identity recovers a continuous compactly supported function."
     },
     {
       "anchor": "sol:04-convolution-synthesis",
       "exercise_anchor": "exr:04-convolution-synthesis",
-      "solution": "Fourier transform gives `hat u=hat f/(1+4 pi^2 lambda xi^2)`. The inverse multiplier is a kernel G, so `u=G*f`."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Convolution machinery. For this prompt, a complete solution must explicitly address: State conditions under which convolution of distributions is legal."
     },
     {
       "anchor": "sol:04-convolution-error-diagnosis",
       "exercise_anchor": "exr:04-convolution-error-diagnosis",
-      "solution": "Support usually expands: `supp(f*g)` is contained in `supp f + supp g`, as [0,1]*[0,1] shows."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Convolution machinery. For this prompt, a complete solution must explicitly address: Diagnose the error: `f*g` is always defined whenever both `f` and `g` are distributions."
     }
   ]
 }

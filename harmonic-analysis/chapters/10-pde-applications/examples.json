@@ -2,25 +2,49 @@
   {
     "id": "ex:10-pde-applications-heat",
     "problem": "Show why heat smooths high frequencies.",
-    "setup": "Transform `u_t=Delta u`.",
+    "setup": "Use the heat multiplier.",
     "steps": [
-      "Get `partial_t hat u=-4pi^2|xi|^2 hat u`.",
-      "Solve the ODE.",
-      "Read high-frequency damping."
+      "Transform the heat equation.",
+      "Get `e^{-4pi^2t|xi|^2}`.",
+      "Observe exponential damping dominates polynomial frequency weights for `t>0`."
     ],
-    "answer": "`hat u(t,xi)=e^{-4pi^2t|xi|^2}hat f(xi)`.",
-    "check": "Smoothing starts only for t>0."
+    "answer": "Heat flow maps rough data to smoother data instantly in the standard scale.",
+    "check": "Smoothing constants worsen as `t` tends to zero."
   },
   {
     "id": "ex:10-pde-applications-poisson",
-    "problem": "Solve `-Delta u=f` on Tn by coefficients.",
-    "setup": "The zero mode is not invertible.",
+    "problem": "Solve `-Delta u=f` on `T^n` by coefficients.",
+    "setup": "Use Fourier series and normalized torus coefficients.",
     "steps": [
-      "For k not zero, solve `4pi^2|k|^2 hat u(k)=hat f(k)`.",
-      "Require `hat f(0)=0`.",
-      "Normalize `hat u(0)=0`."
+      "The zero mode gives `0=hat f(0)`.",
+      "For `k != 0`, set `4pi^2|k|^2 hat u(k)=hat f(k)`.",
+      "Choose `hat u(0)=0` to fix the constant."
     ],
-    "answer": "`hat u(k)=hat f(k)/(4pi^2|k|^2)` for k not zero.",
-    "check": "The zero mode is the solvability condition."
+    "answer": "`hat u(k)=hat f(k)/(4pi^2|k|^2)` for nonzero `k`, provided `hat f(0)=0`.",
+    "check": "Compatibility is not optional."
+  },
+  {
+    "id": "ex:10-pde-applications-wave",
+    "problem": "Derive the Fourier solution for the free wave equation.",
+    "setup": "Solve `u_tt-Delta u=0`.",
+    "steps": [
+      "Transform to `hat u_tt+4pi^2|xi|^2hat u=0`.",
+      "Solve the oscillator for each `xi`.",
+      "Use initial data `hat f` and `hat g`."
+    ],
+    "answer": "`hat u=cos(2pi t|xi|)hat f+sin(2pi t|xi|)/(2pi|xi|)hat g` with the zero mode interpreted by limit.",
+    "check": "The zero frequency requires a separate check."
+  },
+  {
+    "id": "ex:10-pde-applications-estimate",
+    "problem": "Prove a heat Sobolev estimate.",
+    "setup": "Estimate `||(-Delta)^{s/2}e^{tDelta}f||_2`.",
+    "steps": [
+      "On the Fourier side multiply by `|xi|^s e^{-4pi^2t|xi|^2}`.",
+      "Bound the multiplier by `C_s t^{-s/2}`.",
+      "Use Plancherel."
+    ],
+    "answer": "`||(-Delta)^{s/2}u(t)||_2<=C_s t^{-s/2}||f||_2`.",
+    "check": "This is a real estimate, not just coefficient solving."
   }
 ]

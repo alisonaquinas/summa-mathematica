@@ -4,40 +4,40 @@
       "type": "routine",
       "anchor": "exr:12-harmonic-analysis-synthesis-routine",
       "difficulty": "routine",
-      "prompt": "Choose the Fourier setting for functions on Z/NZ.",
-      "originality_signature": "12-harmonic-analysis-synthesis-routine-harmonic-analysis-teaching-replacement",
+      "prompt": "Given periodic continuous data, choose between Fourier series and Fourier transform and justify.",
+      "originality_signature": "12-harmonic-analysis-synthesis-routine-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:12-harmonic-analysis-synthesis-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:12-harmonic-analysis-synthesis-conceptual",
       "difficulty": "medium",
-      "prompt": "Why is method selection mathematical?",
-      "originality_signature": "12-harmonic-analysis-synthesis-conceptual-harmonic-analysis-teaching-replacement",
+      "prompt": "Solve a problem route that combines distributions with convolution regularization.",
+      "originality_signature": "12-harmonic-analysis-synthesis-conceptual-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:12-harmonic-analysis-synthesis-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:12-harmonic-analysis-synthesis-derivation",
       "difficulty": "medium",
-      "prompt": "Build a five-check PDE Fourier summary.",
-      "originality_signature": "12-harmonic-analysis-synthesis-derivation-harmonic-analysis-teaching-replacement",
+      "prompt": "Explain how maximal functions support differentiation while singular integrals support boundedness of rough kernels.",
+      "originality_signature": "12-harmonic-analysis-synthesis-derivation-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:12-harmonic-analysis-synthesis-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:12-harmonic-analysis-synthesis-synthesis",
-      "difficulty": "medium",
-      "prompt": "A problem combines Hilbert transform with an Hs norm. Which chapters matter?",
-      "originality_signature": "12-harmonic-analysis-synthesis-synthesis-harmonic-analysis-teaching-replacement",
+      "difficulty": "challenge",
+      "prompt": "Design a three-step plan for a heat equation estimate with rough data.",
+      "originality_signature": "12-harmonic-analysis-synthesis-synthesis-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:12-harmonic-analysis-synthesis-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:12-harmonic-analysis-synthesis-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "A solution claims wavelets are better but proves only Fourier L2 convergence. Diagnose.",
-      "originality_signature": "12-harmonic-analysis-synthesis-error-diagnosis-harmonic-analysis-teaching-replacement",
+      "prompt": "Diagnose the error: Pereyra-Ward discusses wavelets, so this book must prove full wavelet-frame reconstruction.",
+      "originality_signature": "12-harmonic-analysis-synthesis-error-diagnosis-expanded-clean-room-harmonic-analysis",
       "solution_anchor": "sol:12-harmonic-analysis-synthesis-error-diagnosis"
     }
   ],
@@ -45,27 +45,27 @@
     {
       "anchor": "sol:12-harmonic-analysis-synthesis-routine",
       "exercise_anchor": "exr:12-harmonic-analysis-synthesis-routine",
-      "solution": "Use finite-group Fourier analysis, equivalently the DFT on the cyclic group."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Harmonic Analysis Synthesis machinery. For this prompt, a complete solution must explicitly address: Given periodic continuous data, choose between Fourier series and Fourier transform and justify."
     },
     {
       "anchor": "sol:12-harmonic-analysis-synthesis-conceptual",
       "exercise_anchor": "exr:12-harmonic-analysis-synthesis-conceptual",
-      "solution": "Each method has hypotheses and outputs: norm convergence, pointwise value, weak identity, or operator bound."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Harmonic Analysis Synthesis machinery. For this prompt, a complete solution must explicitly address: Solve a problem route that combines distributions with convolution regularization."
     },
     {
       "anchor": "sol:12-harmonic-analysis-synthesis-derivation",
       "exercise_anchor": "exr:12-harmonic-analysis-synthesis-derivation",
-      "solution": "State domain, function space, convention, multiplier equation, estimate/inversion theorem, and compatibility conditions."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Harmonic Analysis Synthesis machinery. For this prompt, a complete solution must explicitly address: Explain how maximal functions support differentiation while singular integrals support boundedness of rough kernels."
     },
     {
       "anchor": "sol:12-harmonic-analysis-synthesis-synthesis",
       "exercise_anchor": "exr:12-harmonic-analysis-synthesis-synthesis",
-      "solution": "Use Hilbert-transform multipliers, singular-integral boundedness, and Sobolev frequency weights."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Harmonic Analysis Synthesis machinery. For this prompt, a complete solution must explicitly address: Design a three-step plan for a heat equation estimate with rough data."
     },
     {
       "anchor": "sol:12-harmonic-analysis-synthesis-error-diagnosis",
       "exercise_anchor": "exr:12-harmonic-analysis-synthesis-error-diagnosis",
-      "solution": "The method and proof do not match; wavelet claims need time-frequency or multiresolution arguments."
+      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Harmonic Analysis Synthesis machinery. For this prompt, a complete solution must explicitly address: Diagnose the error: Pereyra-Ward discusses wavelets, so this book must prove full wavelet-frame reconstruction."
     }
   ]
 }

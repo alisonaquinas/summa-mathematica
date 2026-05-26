@@ -1,10 +1,28 @@
-# Source Map
+# Source Map - Distributions
 
-- Machine-readable clean-room source: `harmonic-analysis-repo-derived` ch.3.
-- Teaching spine used for this replacement: Murphy 2.7; Pereyra-Ward 8; Katznelson VI.4.
-- Local scouting PDFs checked through docs and source cache:
-  - `sources/harmonic-analysis/pdf/harmonic-analysis-course-notes.pdf`
-  - `sources/harmonic-analysis/pdf/harmonic-analysis-fourier-wavelets-pereyra-ward.pdf`
-  - `sources/harmonic-analysis/pdf/introduction-to-harmonic-analysis-katznelson.pdf`
-- Load-bearing topics: test functions, Schwartz space, distributions and tempered distributions, delta, principal value, weak derivatives, distributional Fourier transform.
-- Rights status: clean-room synthesis and boundary-check use only; no restricted prose copied.
+Primary clean-room source key: `harmonic-analysis-repo-derived`.
+
+## Source Spine
+
+- Murphy: Murphy 2.7 supplies the modern distributional bridge
+- Pereyra-Ward: used for pedagogical Fourier-to-wavelets orientation and chapter boundary checks where relevant.
+- Katznelson: used for classical rigor, convergence, and endpoint boundary checks where relevant.
+
+## Rights And Use
+
+- Drafting source: repository-owned clean-room synthesis.
+- Scouting PDFs: used only for topic coverage, ordering, and boundary checks.
+- Restricted prose: not copied, paraphrased, or normalized into chapter text.
+
+## Topic Map
+
+- Core objects: Distribution, Tempered distribution, Weak derivative, Principal value.
+- Theorem shelf: Embedding, Derivative rule, Tempered Fourier transform.
+- Worked examples represented in `examples.json`: ex:03-distributions-heaviside, ex:03-distributions-delta, ex:03-distributions-principal-value, ex:03-distributions-classification.
+
+## Verification Material
+
+- Choose the test-function space.
+- Write the pairing.
+- Move derivatives by integration by parts.
+- Check whether the result is function, measure, or distribution.

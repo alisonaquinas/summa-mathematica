@@ -45,27 +45,27 @@
     {
       "anchor": "sol:topology-homotopy-1",
       "exercise_anchor": "exr:topology-homotopy-1",
-      "solution": "Check product continuity and endpoint values; for relative homotopy also check fixed points stay fixed."
+      "solution": "Verify that `H` is continuous as a map on `X x I`, that `H(x,0)=f(x)` and `H(x,1)=g(x)`, and, for relative homotopy, that every point of the chosen subspace stays fixed for all `t`."
     },
     {
       "anchor": "sol:topology-homotopy-2",
       "exercise_anchor": "exr:topology-homotopy-2",
-      "solution": "Loops must remain based at the same point for concatenation to be well-defined."
+      "solution": "The product in `pi_1` concatenates loops at one basepoint. If endpoint homotopies could move the endpoint, a loop class might stop being a loop based at `x0`, and concatenation would not descend to well-defined based classes."
     },
     {
       "anchor": "sol:topology-homotopy-3",
       "exercise_anchor": "exr:topology-homotopy-3",
-      "solution": "Use radial normalization while keeping radius within the annulus."
+      "solution": "Write a point in polar form `(r,theta)` and send it to the core radius by `H((r,theta),t)=((1-t)r+t r_0,theta)`. The radius stays between the annulus bounds, and points already on the core circle stay fixed."
     },
     {
       "anchor": "sol:topology-homotopy-4",
       "exercise_anchor": "exr:topology-homotopy-4",
-      "solution": "Interpolating antipodal points leaves the circle and may pass through `0`."
+      "solution": "The straight segment between two circle points lies in the ambient plane, not necessarily in `S^1`. For antipodal points it passes through `0`, so the formula is not a homotopy into `S^1`."
     },
     {
       "anchor": "sol:topology-homotopy-5",
       "exercise_anchor": "exr:topology-homotopy-5",
-      "solution": "It deformation retracts onto a circle around the axis, so it has homotopy type `S^1`."
+      "solution": "Project each point away from the `z`-axis to its angular direction in the perpendicular plane, then normalize the radial distance to `1` and the height to `0`. This deformation retracts the complement onto a circle, so the homotopy type is `S^1`."
     }
   ]
 }

@@ -2,7 +2,7 @@
 title: Bases And Subbases
 status: tested
 sources:
-  - topology-repo-derived section 1
+  - topology-repo-derived bases-and-subbases lane
 kg_deps:
   def:topology-bases-and-subbases: []
   def:topology-basis:
@@ -87,10 +87,10 @@ Topology comparison is usually a basis refinement problem. To prove one topology
 > [!proof]
 > Apply the recognition theorem to each `B_1`-basic open set.
 
-> [!thm] Chapter Verification Test {#thm:topology-bases-and-subbases-test}
-> A solution in this chapter is complete only after it names the topology or construction, states the governing definition, checks all hypotheses, performs the relevant open-set, cover, path, quotient, product, metric, or invariant test, and explains why the conclusion follows in this setting.
+> [!thm] Generator Verification Test {#thm:topology-bases-and-subbases-test}
+> A basis or subbasis solution is complete only after it checks cover and overlap for a basis, takes finite intersections for a subbasis, and proves topology comparison by local refinement at each point.
 > [!proof]
-> The named topology fixes the legal open sets. The definition supplies the test. Hypothesis checks prevent importing stronger metric, Hausdorff, compactness, or path assumptions. The final verification connects the computed test to the claimed conclusion.
+> Generated opens are unions of basis elements. Subbasis data becomes a basis only after finite intersections, so local refinement is the reliable comparison test.
 
 ### Worked Examples
 

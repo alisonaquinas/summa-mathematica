@@ -2,7 +2,7 @@
 title: Topological Spaces
 status: tested
 sources:
-  - topology-repo-derived section 1
+  - topology-repo-derived topological-spaces lane
 kg_deps:
   def:topology-topological-spaces: []
   def:topology-topological-space:
@@ -95,10 +95,10 @@ Closure and interior are the first reusable proof tools. To prove `x in cl(A)`, 
 > [!proof]
 > This is the smallest topology making the inclusion `Y -> X` continuous and explains why intervals can be open relative to themselves.
 
-> [!thm] Chapter Verification Test {#thm:topology-topological-spaces-test}
-> A solution in this chapter is complete only after it names the topology or construction, states the governing definition, checks all hypotheses, performs the relevant open-set, cover, path, quotient, product, metric, or invariant test, and explains why the conclusion follows in this setting.
+> [!thm] Open-Set Verification Test {#thm:topology-topological-spaces-test}
+> A first-topology solution is complete only after it names the set, lists or characterizes the open sets, uses complements for closed sets, and tests closure, interior, boundary, or limit points by neighborhoods in that topology.
 > [!proof]
-> The named topology fixes the legal open sets. The definition supplies the test. Hypothesis checks prevent importing stronger metric, Hausdorff, compactness, or path assumptions. The final verification connects the computed test to the claimed conclusion.
+> Open and closed are relative to the chosen topology. Neighborhood tests prevent importing metric intuition into finite, cofinite, indiscrete, or Sierpinski examples.
 
 ### Worked Examples
 

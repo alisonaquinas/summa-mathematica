@@ -10,4 +10,4 @@ score: 18/20
 - logical flow: object, construction, hypothesis, verification
 - voice: impersonal and restrained
 - term control: anchors and terminology are stable across chapter and sidecars
-- revision note: remediation replaced generic scaffold with topic-specific topology prose, examples, exercises, and source mapping
+- revision note: checks generator logic, finite-intersection subbasis formation, and local-refinement comparison rather than generic topology workflow.

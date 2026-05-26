@@ -5,7 +5,7 @@
     "setup": "Check open distinguishability and singleton closedness.",
     "steps": [
       "`{1}` distinguishes `1` from `0`.",
-      "`{1}` is not closed because `{0}` is not open.",
+      "`{1}` is not closed because its complement `{0}` is not open.",
       "So `T1` fails."
     ],
     "answer": "It is `T0` not `T1`.",
@@ -18,7 +18,7 @@
     "steps": [
       "Singletons are closed.",
       "Any two nonempty opens have finite complements.",
-      "They must intersect."
+      "Their intersection has finite complement equal to the union of two finite sets, so it is nonempty."
     ],
     "answer": "`T1` does not imply Hausdorff.",
     "check": "This blocks a common false implication."

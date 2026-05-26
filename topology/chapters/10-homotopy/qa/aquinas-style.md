@@ -10,4 +10,4 @@ score: 18/20
 - logical flow: object, construction, hypothesis, verification
 - voice: impersonal and restrained
 - term control: anchors and terminology are stable across chapter and sidecars
-- revision note: remediation replaced generic scaffold with topic-specific topology prose, examples, exercises, and source mapping
+- revision note: homotopy continuity checks were expanded; review checks target-staying formulas, relative/path conditions, deformation retracts, and obstruction examples.

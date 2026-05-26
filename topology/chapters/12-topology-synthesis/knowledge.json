@@ -57,6 +57,13 @@
       "deps": []
     }
   ],
+  "dependencies": [
+    "04-product-spaces",
+    "05-quotient-spaces",
+    "07-compactness",
+    "10-homotopy",
+    "11-fundamental-group"
+  ],
   "exports": [
     "def:topology-topology-synthesis",
     "def:topology-construction-first",

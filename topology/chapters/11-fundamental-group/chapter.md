@@ -2,7 +2,7 @@
 title: Fundamental Group
 status: tested
 sources:
-  - topology-repo-derived section 1
+  - topology-repo-derived fundamental-group lane
 kg_deps:
   def:topology-fundamental-group: []
   def:topology-based-loop:
@@ -87,7 +87,9 @@ The basepoint matters because loops concatenate at a point. In path-connected sp
 
 The group law lives on homotopy classes. Raw concatenation is associative only up to reparametrization homotopy. The constant loop is identity; the reversed loop is inverse.
 
-For `S^1`, lift loops through `p:R->S^1`, `p(t)=exp(2 pi i t)`. A based loop lifts from `0` to an integer endpoint. That integer is winding number, invariant under based homotopy, and every integer occurs. Thus `pi_1(S^1)=Z`. Deformation retracts then give `pi_1(R^2-{0})=Z`; van Kampen gives the wedge of `n` circles free group `F_n`.
+For `S^1`, lift loops through `p:R->S^1`, `p(t)=exp(2 pi i t)`. The covering-space facts used are these: every path in `S^1` with a chosen starting lift has a unique lift to `R`, and every endpoint-fixed homotopy of paths lifts to an endpoint-fixed homotopy upstairs once the starting point is fixed. A based loop at `1` lifts from `0` to an integer endpoint because `p^{-1}(1)=Z`. That endpoint is the winding number, invariant under based homotopy, and every integer occurs by `t |-> exp(2 pi i n t)`. Thus `pi_1(S^1)=Z`.
+
+Deformation retracts transfer the computation. The punctured plane retracts radially to `S^1`, so its fundamental group is `Z`. Van Kampen is the next computation engine: if `X=U union V`, the sets are open and path-connected, the intersection is path-connected, and the basepoint lies in the intersection, then `pi_1(X)` is assembled from `pi_1(U)` and `pi_1(V)` with relations coming from the intersection. For a wedge of circles, choose neighborhoods whose overlap is contractible; each circle contributes one generator and no commutativity relation, giving a free group.
 
 ### Theorem Tools
 
@@ -99,7 +101,7 @@ For `S^1`, lift loops through `p:R->S^1`, `p(t)=exp(2 pi i t)`. A based loop lif
 > [!thm] Circle Fundamental Group {#thm:topology-circle-fundamental-group}
 > `pi_1(S^1,1)` is isomorphic to `Z` by winding number.
 > [!proof]
-> Lift loops to `R`; endpoint integer classifies based homotopy classes.
+> Lift a based loop `alpha` uniquely to `tilde alpha` with `tilde alpha(0)=0`. Since `alpha(1)=1`, the endpoint `tilde alpha(1)` is an integer. Homotopy lifting keeps this endpoint fixed under based homotopy, concatenation adds endpoints, and the loop `t |-> exp(2 pi i n t)` realizes endpoint `n`.
 
 > [!thm] Basepoint Change {#thm:topology-basepoint-change}
 > A path between basepoints in a path-connected space gives an isomorphism of fundamental groups.
@@ -109,12 +111,12 @@ For `S^1`, lift loops through `p:R->S^1`, `p(t)=exp(2 pi i t)`. A based loop lif
 > [!thm] Wedge Of Circles {#thm:topology-van-kampen-wedge}
 > The wedge of `n` circles has fundamental group the free group on `n` generators.
 > [!proof]
-> Apply van Kampen inductively to circle neighborhoods with contractible overlap.
+> Cover the wedge by open neighborhoods of subwedges so that each new circle is added along a path-connected contractible overlap containing the basepoint. Van Kampen identifies the new group as the free product with one new `Z` generator and no extra relation from the contractible overlap. Induction gives `F_n`.
 
-> [!thm] Chapter Verification Test {#thm:topology-fundamental-group-test}
-> A solution in this chapter is complete only after it names the topology or construction, states the governing definition, checks all hypotheses, performs the relevant open-set, cover, path, quotient, product, metric, or invariant test, and explains why the conclusion follows in this setting.
+> [!thm] Fundamental Group Verification Test {#thm:topology-fundamental-group-test}
+> A fundamental-group solution is complete only after it fixes the basepoint, states whether it uses lifting, deformation retract, or van Kampen, checks the relevant hypotheses, and identifies how loops, homotopies, or generators produce the claimed group.
 > [!proof]
-> The named topology fixes the legal open sets. The definition supplies the test. Hypothesis checks prevent importing stronger metric, Hausdorff, compactness, or path assumptions. The final verification connects the computed test to the claimed conclusion.
+> Fundamental groups are based invariants of path-homotopy classes. Computations are valid only when the map or theorem used preserves those classes under its stated hypotheses.
 
 ### Worked Examples
 
@@ -124,7 +126,7 @@ For `S^1`, lift loops through `p:R->S^1`, `p(t)=exp(2 pi i t)`. A based loop lif
 > **Steps.**
 > 1. Lift based loops to paths starting at `0`.
 > 2. The endpoint is an integer.
-> 3. Endpoint gives winding number and every integer occurs.
+> 3. Homotopy lifting keeps the endpoint fixed, concatenation adds endpoints, and every integer endpoint is realized by `t |-> exp(2 pi i n t)`.
 > **Answer.** `pi_1(S^1,1) cong Z`.
 > **Check.** This is the standard first computation.
 
@@ -144,7 +146,7 @@ For `S^1`, lift loops through `p:R->S^1`, `p(t)=exp(2 pi i t)`. A based loop lif
 > **Steps.**
 > 1. Each circle contributes one generator.
 > 2. The overlap is contractible.
-> 3. The result is the free product of two copies of `Z`.
+> 3. Van Kampen gives the free product of two copies of `Z` because the overlap contributes no relation.
 > **Answer.** The group is `F_2`.
 > **Check.** It is nonabelian.
 

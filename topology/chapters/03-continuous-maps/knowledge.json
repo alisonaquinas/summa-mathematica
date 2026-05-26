@@ -66,6 +66,10 @@
       "deps": []
     }
   ],
+  "dependencies": [
+    "01-topological-spaces",
+    "02-bases-and-subbases"
+  ],
   "exports": [
     "def:topology-continuous-maps",
     "def:topology-continuous-function",

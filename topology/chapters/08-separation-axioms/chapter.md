@@ -2,7 +2,7 @@
 title: Separation Axioms
 status: tested
 sources:
-  - topology-repo-derived section 1
+  - topology-repo-derived separation-axioms lane
 kg_deps:
   def:topology-separation-axioms: []
   def:topology-tzero-tone:
@@ -85,7 +85,17 @@ Separation and countability axioms are theorem hypotheses; removing them changes
 
 Separation axioms decide uniqueness of limits, closedness of compact subsets, and whether real-valued functions can separate closed sets. Sierpinski is `T0` but not `T1`. Infinite cofinite spaces are `T1` but not Hausdorff.
 
-Regular and normal require convention control. Some texts include `T1` in the word; others write `T3` and `T4` for the `T1` versions. Urysohn's lemma and Tietze extension theorem use normality.
+Regular and normal require convention control. This book uses the descriptive words without silently adding `T1`: regular means points and closed sets can be separated by disjoint neighborhoods, and normal means disjoint closed sets can be separated by disjoint neighborhoods. When a text writes `T3`, read "regular plus `T1`"; when it writes `T4`, read "normal plus `T1`." Urysohn's lemma and Tietze extension theorem use normality, usually in the `T1`/normal setting.
+
+Convention table:
+
+| Name | Separation demand | Common strengthened name |
+| --- | --- | --- |
+| `T0` | one point has a neighborhood missing the other | Kolmogorov |
+| `T1` | each point has a neighborhood missing the other; singletons closed | Frechet in older usage |
+| Hausdorff / `T2` | two points have disjoint neighborhoods | unique limits in Hausdorff spaces |
+| regular | point and closed set separated by neighborhoods | `T3` when `T1` included |
+| normal | disjoint closed sets separated by neighborhoods | `T4` when `T1` included |
 
 Countability controls how much topology is captured by countable data. Metric spaces are first countable. Second countability implies Lindelof and supports many metrization theorems when paired with separation hypotheses.
 
@@ -99,7 +109,7 @@ Countability controls how much topology is captured by countable data. Metric sp
 > [!thm] Compact Hausdorff Normal {#thm:topology-compact-hausdorff-normal}
 > Every compact Hausdorff space is normal.
 > [!proof]
-> Separate points from compact closed sets, then separate two compact closed sets finitely.
+> First prove compact subsets of Hausdorff spaces are closed. For a point outside a compact closed set, separate the point from each set point and use compactness to choose finitely many neighborhoods. Then repeat with two disjoint closed subsets, using compactness of one closed subset inside the compact space.
 
 > [!thm] Second Countable Lindelof {#thm:topology-second-countable-lindelof}
 > Every second-countable space is Lindelof.
@@ -109,12 +119,12 @@ Countability controls how much topology is captured by countable data. Metric sp
 > [!thm] Urysohn And Tietze Placement {#thm:topology-urysohn-tietze-placement}
 > Urysohn and Tietze require normality-type hypotheses.
 > [!proof]
-> They construct continuous functions from closed-set separation data.
+> Urysohn turns separated closed sets into a continuous function with prescribed values `0` and `1`; Tietze extends bounded continuous functions from a closed subspace. Both are function-building consequences of normal closed-set separation, not consequences of Hausdorffness alone.
 
-> [!thm] Chapter Verification Test {#thm:topology-separation-axioms-test}
-> A solution in this chapter is complete only after it names the topology or construction, states the governing definition, checks all hypotheses, performs the relevant open-set, cover, path, quotient, product, metric, or invariant test, and explains why the conclusion follows in this setting.
+> [!thm] Separation Verification Test {#thm:topology-separation-axioms-test}
+> A separation-axiom solution is complete only after it states the convention being used, identifies whether points, point-closed-set pairs, or closed-set pairs must be separated, and gives either the separating open neighborhoods or the counterexample blocking them.
 > [!proof]
-> The named topology fixes the legal open sets. The definition supplies the test. Hypothesis checks prevent importing stronger metric, Hausdorff, compactness, or path assumptions. The final verification connects the computed test to the claimed conclusion.
+> The axioms differ by the objects they separate. Naming the convention prevents false hierarchy claims, and constructing the required neighborhoods verifies the exact axiom.
 
 ### Worked Examples
 
@@ -123,7 +133,7 @@ Countability controls how much topology is captured by countable data. Metric sp
 > **Setup.** Check open distinguishability and singleton closedness.
 > **Steps.**
 > 1. `{1}` distinguishes `1` from `0`.
-> 2. `{1}` is not closed because `{0}` is not open.
+> 2. `{1}` is not closed because its complement `{0}` is not open.
 > 3. So `T1` fails.
 > **Answer.** It is `T0` not `T1`.
 > **Check.** Minimal separation example.
@@ -134,7 +144,7 @@ Countability controls how much topology is captured by countable data. Metric sp
 > **Steps.**
 > 1. Singletons are closed.
 > 2. Any two nonempty opens have finite complements.
-> 3. They must intersect.
+> 3. Their intersection has finite complement equal to the union of two finite sets, so it is nonempty.
 > **Answer.** `T1` does not imply Hausdorff.
 > **Check.** This blocks a common false implication.
 

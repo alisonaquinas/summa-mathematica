@@ -76,6 +76,11 @@
       "deps": []
     }
   ],
+  "dependencies": [
+    "03-continuous-maps",
+    "04-product-spaces",
+    "06-connectedness"
+  ],
   "exports": [
     "def:topology-compactness",
     "def:topology-open-cover",

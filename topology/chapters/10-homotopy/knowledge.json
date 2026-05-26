@@ -75,6 +75,11 @@
       "deps": []
     }
   ],
+  "dependencies": [
+    "03-continuous-maps",
+    "04-product-spaces",
+    "05-quotient-spaces"
+  ],
   "exports": [
     "def:topology-homotopy",
     "def:topology-homotopy-relative",

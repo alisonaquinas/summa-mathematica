@@ -45,27 +45,27 @@
     {
       "anchor": "sol:topology-product-spaces-1",
       "exercise_anchor": "exr:topology-product-spaces-1",
-      "solution": "`U x V=p_X^{-1}(U) cap p_Y^{-1}(V)`."
+      "solution": "`U x V=p_X^{-1}(U) cap p_Y^{-1}(V)`. The projections are continuous by definition of the product topology, so both inverse images are open and their finite intersection is open."
     },
     {
       "anchor": "sol:topology-product-spaces-2",
       "exercise_anchor": "exr:topology-product-spaces-2",
-      "solution": "Each coordinate is continuous; use the product mapping theorem."
+      "solution": "The coordinate maps are `sin t`, `t^2`, and the constant map `7`, each continuous as a map into `R`. The product mapping theorem then gives continuity of `F` into `R^3` with the product topology."
     },
     {
       "anchor": "sol:topology-product-spaces-3",
       "exercise_anchor": "exr:topology-product-spaces-3",
-      "solution": "It is a product of open factors, so box-open. Product-basic sets restrict only finitely many coordinates."
+      "solution": "It is box-open because every factor `(-1/n,1/n)` is open. It is not product-open at zero: any product-basic zero neighborhood leaves some coordinate `m` unrestricted, so a point with coordinate `m=1` lies in that neighborhood but outside the proposed box."
     },
     {
       "anchor": "sol:topology-product-spaces-4",
       "exercise_anchor": "exr:topology-product-spaces-4",
-      "solution": "Separate unequal coordinates by disjoint opens and use whole spaces in remaining coordinates."
+      "solution": "If two tuples differ, choose a coordinate where they differ. Hausdorffness in that factor gives disjoint coordinate neighborhoods; take their inverse images under the projection and leave all other coordinates unrestricted."
     },
     {
       "anchor": "sol:topology-product-spaces-5",
       "exercise_anchor": "exr:topology-product-spaces-5",
-      "solution": "Join coordinates by paths and combine them as `t |-> (alpha(t), beta(t))`."
+      "solution": "Given `(x_0,y_0)` and `(x_1,y_1)`, choose paths `alpha` in `X` and `beta` in `Y`. The map `t |-> (alpha(t), beta(t))` is continuous by the product mapping theorem and joins the two product points."
     }
   ]
 }

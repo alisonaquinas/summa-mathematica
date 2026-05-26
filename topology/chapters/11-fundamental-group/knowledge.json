@@ -76,6 +76,10 @@
       "deps": []
     }
   ],
+  "dependencies": [
+    "05-quotient-spaces",
+    "10-homotopy"
+  ],
   "exports": [
     "def:topology-fundamental-group",
     "def:topology-based-loop",

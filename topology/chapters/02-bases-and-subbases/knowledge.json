@@ -56,6 +56,9 @@
       "deps": []
     }
   ],
+  "dependencies": [
+    "01-topological-spaces"
+  ],
   "exports": [
     "def:topology-bases-and-subbases",
     "def:topology-basis",

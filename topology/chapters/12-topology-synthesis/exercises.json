@@ -45,27 +45,27 @@
     {
       "anchor": "sol:topology-topology-synthesis-1",
       "exercise_anchor": "exr:topology-topology-synthesis-1",
-      "solution": "They are subspace, product, quotient, and deformation-retract/homotopy constructions."
+      "solution": "`(0,1] subset R` is a subspace, `R^N` is a product, the endpoint-glued interval is a quotient, and the annulus-to-circle case is a deformation-retract/homotopy construction."
     },
     {
       "anchor": "sol:topology-topology-synthesis-2",
       "exercise_anchor": "exr:topology-topology-synthesis-2",
-      "solution": "The quotient of compact square is compact; `S^1 x S^1` is Hausdorff."
+      "solution": "The square is compact and the quotient map is continuous onto the quotient, so the quotient is compact. The target `S^1 x S^1` is Hausdorff. A continuous bijection from compact to Hausdorff is a homeomorphism."
     },
     {
       "anchor": "sol:topology-topology-synthesis-3",
       "exercise_anchor": "exr:topology-topology-synthesis-3",
-      "solution": "Connectedness is preserved; the second space is disconnected."
+      "solution": "`[0,1]` is connected. The union `[0,1] union [2,3]` is separated by the two relatively open pieces `[0,1]` and `[2,3]`, so it is disconnected. Homeomorphisms preserve connectedness."
     },
     {
       "anchor": "sol:topology-topology-synthesis-4",
       "exercise_anchor": "exr:topology-topology-synthesis-4",
-      "solution": "That proves box-open; product basics restrict only finitely many coordinates."
+      "solution": "A product of open coordinate sets is box-open. In the product topology on a countable product, basic neighborhoods restrict only finitely many coordinates, so `prod_n (-1/n,1/n)` is not product-open at zero."
     },
     {
       "anchor": "sol:topology-topology-synthesis-5",
       "exercise_anchor": "exr:topology-topology-synthesis-5",
-      "solution": "Identify the torus with `S^1 x S^1`; then `pi_1` is `Z x Z`."
+      "solution": "Use the square quotient proof to identify the torus with `S^1 x S^1`. The product formula for fundamental groups gives `pi_1(S^1 x S^1) cong pi_1(S^1) x pi_1(S^1) cong Z x Z`."
     }
   ]
 }

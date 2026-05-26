@@ -2,7 +2,7 @@
 title: Quotient Spaces
 status: tested
 sources:
-  - topology-repo-derived section 1
+  - topology-repo-derived quotient-spaces lane
 kg_deps:
   def:topology-quotient-spaces: []
   def:topology-quotient-map:
@@ -99,10 +99,10 @@ Surface examples use the same checks: square edge identifications give a torus, 
 > [!proof]
 > The quotient definition tests full preimages of downstairs sets, not images of arbitrary upstairs sets.
 
-> [!thm] Chapter Verification Test {#thm:topology-quotient-spaces-test}
-> A solution in this chapter is complete only after it names the topology or construction, states the governing definition, checks all hypotheses, performs the relevant open-set, cover, path, quotient, product, metric, or invariant test, and explains why the conclusion follows in this setting.
+> [!thm] Quotient Verification Test {#thm:topology-quotient-spaces-test}
+> A quotient-space solution is complete only after it names the projection, checks saturated preimages or representative independence, applies the quotient universal property, and verifies any compact-Hausdorff recognition hypotheses.
 > [!proof]
-> The named topology fixes the legal open sets. The definition supplies the test. Hypothesis checks prevent importing stronger metric, Hausdorff, compactness, or path assumptions. The final verification connects the computed test to the claimed conclusion.
+> Quotient topology is final for the projection. Downstairs continuity and openness are controlled by full preimages, while induced maps require fiber-constant upstairs maps.
 
 ### Worked Examples
 

@@ -6,9 +6,9 @@
     "steps": [
       "Take `p_1^{-1}((-1,1))`.",
       "Take `p_3^{-1}((-0.1,0.1))`.",
-      "Intersect them."
+      "Intersect them, leaving every coordinate except `1` and `3` equal to all of `R`."
     ],
-    "answer": "The result restricts only coordinates `1` and `3`.",
+    "answer": "`{x: x_1 in (-1,1), x_3 in (-0.1,0.1)}` restricts only coordinates `1` and `3`.",
     "check": "Other coordinates remain free."
   },
   {
@@ -30,7 +30,7 @@
     "steps": [
       "Both coordinates are the identity.",
       "Identity maps are continuous.",
-      "Apply the product mapping theorem."
+      "Apply the product mapping theorem to the two projections of `d`."
     ],
     "answer": "The diagonal is continuous.",
     "check": "Closedness of the diagonal needs Hausdorffness; continuity does not."

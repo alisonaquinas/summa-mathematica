@@ -2,7 +2,7 @@
 title: Topology Synthesis
 status: tested
 sources:
-  - topology-repo-derived section 1
+  - topology-repo-derived topology-synthesis lane
 kg_deps:
   def:topology-topology-synthesis: []
   def:topology-construction-first:
@@ -69,16 +69,20 @@ Good topology solutions identify the construction, verify hypotheses, then choos
 
 Mixed problems fail when the right theorem is used on the wrong construction. Subspaces use intersections, products use finite-coordinate cylinders, quotients use saturated preimages and representative independence, metric spaces use balls, and homotopy problems use maps on `X x I`.
 
-Endpoint quotient to circle: construct `h(t)=exp(2 pi i t)`, factor through the quotient, prove bijective, then use compact-Hausdorff. Torus from square: use `(x,y) |-> (exp(2 pi i x), exp(2 pi i y))` and the same quotient plus compact-Hausdorff pattern.
+Endpoint quotient to circle is a full proof chain. Construct `h:[0,1]->S^1` by `h(t)=exp(2 pi i t)`. Since `h(0)=h(1)`, it is constant on equivalence classes of the endpoint quotient, so the quotient universal property gives a continuous induced map `bar h:[0,1]/{0~1}->S^1`. It is bijective: every point has an angle representative, and the only duplicate endpoints have already been identified. The domain is compact as a quotient image of `[0,1]`, and the target is Hausdorff, so `bar h` is a homeomorphism.
 
-Punctured plane versus plane: `R^2-{0}` deformation retracts to `S^1`, so its `pi_1` is `Z`; `R^2` is contractible, so its `pi_1` is trivial. Product versus box: Tychonoff and coordinate continuity belong to product topology, not box topology.
+Torus from square is the same pattern with one more construction. Map `(x,y)` to `(exp(2 pi i x), exp(2 pi i y))`. Check the four edge identifications: `x=0` matches `x=1`, and `y=0` matches `y=1`. The map factors through the square quotient, is bijective onto `S^1 x S^1`, and becomes a homeomorphism by compact-Hausdorff.
+
+Punctured plane versus plane is an invariant proof. `R^2-{0}` deformation retracts to `S^1`, so its `pi_1` is `Z`; `R^2` is contractible, so its `pi_1` is trivial. A homeomorphism would induce an isomorphism of fundamental groups, impossible here. Product versus box is a theorem-scope proof: Tychonoff and coordinate continuity belong to product topology, not box topology.
+
+Decision tree: if the problem gives an identification, try quotient universal property plus compact-Hausdorff. If it gives coordinates on a product, test projection subbasis or finite cylinders. If it asks "same space?", first try construction proof; if the answer is no, choose a topological or homotopy invariant. If it gives a metric, decide whether the desired property is topological or metric.
 
 ### Theorem Tools
 
 > [!thm] Synthesis Decision Rule {#thm:topology-synthesis-decision}
 > Use definitions for local checks, preservation theorems for transferred properties, and invariants to disprove equivalence.
 > [!proof]
-> Each tool matches a different proof goal.
+> A local check verifies opens directly. A preservation theorem transfers a property after its hypotheses are checked. An invariant separates spaces when a direct construction fails. Choosing the proof goal first prevents mixing tools.
 
 > [!thm] Compact Hausdorff Closed Map Pattern {#thm:topology-compact-hausdorff-closed-map}
 > Continuous bijections from compact to Hausdorff spaces are homeomorphisms.
@@ -90,10 +94,10 @@ Punctured plane versus plane: `R^2-{0}` deformation retracts to `S^1`, so its `p
 > [!proof]
 > Both equivalences induce group isomorphisms.
 
-> [!thm] Chapter Verification Test {#thm:topology-topology-synthesis-test}
-> A solution in this chapter is complete only after it names the topology or construction, states the governing definition, checks all hypotheses, performs the relevant open-set, cover, path, quotient, product, metric, or invariant test, and explains why the conclusion follows in this setting.
+> [!thm] Synthesis Verification Test {#thm:topology-topology-synthesis-test}
+> A synthesis solution is complete only after it identifies the construction, states the chosen theorem or invariant, checks every hypothesis in order, and explains why the resulting map, property, or obstruction answers the original problem.
 > [!proof]
-> The named topology fixes the legal open sets. The definition supplies the test. Hypothesis checks prevent importing stronger metric, Hausdorff, compactness, or path assumptions. The final verification connects the computed test to the claimed conclusion.
+> Mixed topology problems fail by skipping a construction or hypothesis. This checklist forces quotient, product, compactness, Hausdorffness, homotopy, and invariant claims to be verified before the conclusion.
 
 ### Worked Examples
 
@@ -103,7 +107,7 @@ Punctured plane versus plane: `R^2-{0}` deformation retracts to `S^1`, so its `p
 > **Steps.**
 > 1. Build `h(t)=exp(2 pi i t)`.
 > 2. Factor through `[0,1]/{0~1}`.
-> 3. Use bijective compact-to-Hausdorff map.
+> 3. Prove the induced map is bijective, note the quotient domain is compact and `S^1` is Hausdorff, then use compact-to-Hausdorff.
 > **Answer.** The quotient is `S^1`.
 > **Check.** Three chapters interact.
 
@@ -113,7 +117,7 @@ Punctured plane versus plane: `R^2-{0}` deformation retracts to `S^1`, so its `p
 > **Steps.**
 > 1. Map `(x,y)` to `(exp(2 pi i x), exp(2 pi i y))`.
 > 2. Check edge identifications.
-> 3. Use compact-Hausdorff.
+> 3. Factor through the quotient, prove bijectivity, and use compact-Hausdorff to get a homeomorphism.
 > **Answer.** The quotient is the torus.
 > **Check.** Product and quotient work together.
 

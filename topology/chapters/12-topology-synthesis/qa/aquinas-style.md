@@ -10,4 +10,4 @@ score: 18/20
 - logical flow: object, construction, hypothesis, verification
 - voice: impersonal and restrained
 - term control: anchors and terminology are stable across chapter and sidecars
-- revision note: remediation replaced generic scaffold with topic-specific topology prose, examples, exercises, and source mapping
+- revision note: capstone proof chains were expanded; review checks construction-first decisions, quotient factoring, compact-Hausdorff chains, product/box diagnosis, and fundamental-group obstructions.

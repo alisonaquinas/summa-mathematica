@@ -10,4 +10,4 @@ score: 18/20
 - logical flow: object, construction, hypothesis, verification
 - voice: impersonal and restrained
 - term control: anchors and terminology are stable across chapter and sidecars
-- revision note: remediation replaced generic scaffold with topic-specific topology prose, examples, exercises, and source mapping
+- revision note: checks whether the chapter teaches topology-relative open/closed language before metric intuition; remaining risk is small because subspace depth is deferred.

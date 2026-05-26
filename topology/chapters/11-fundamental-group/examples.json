@@ -6,7 +6,7 @@
     "steps": [
       "Lift based loops to paths starting at `0`.",
       "The endpoint is an integer.",
-      "Endpoint gives winding number and every integer occurs."
+      "Homotopy lifting keeps the endpoint fixed, concatenation adds endpoints, and every integer endpoint is realized by `t |-> exp(2 pi i n t)`."
     ],
     "answer": "`pi_1(S^1,1) cong Z`.",
     "check": "This is the standard first computation."
@@ -30,7 +30,7 @@
     "steps": [
       "Each circle contributes one generator.",
       "The overlap is contractible.",
-      "The result is the free product of two copies of `Z`."
+      "Van Kampen gives the free product of two copies of `Z` because the overlap contributes no relation."
     ],
     "answer": "The group is `F_2`.",
     "check": "It is nonabelian."

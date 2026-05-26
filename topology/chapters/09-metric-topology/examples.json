@@ -6,7 +6,7 @@
     "steps": [
       "Balls cover.",
       "At a point in an overlap, measure remaining room to both boundaries.",
-      "Choose a smaller radius."
+      "Choose a smaller radius less than both remaining distances."
     ],
     "answer": "Balls form a basis.",
     "check": "Metric data becomes topology."
@@ -18,7 +18,7 @@
     "steps": [
       "For radii below `1`, balls agree.",
       "Every open set is locally small-ball open.",
-      "Both topologies contain the other."
+      "Both topologies contain the other because every point of every open ball has a smaller ball of radius below `1`."
     ],
     "answer": "The metrics are equivalent.",
     "check": "Boundedness is not topological."

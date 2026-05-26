@@ -1,7 +1,8 @@
 # Source Map
 
-- Clean-room source: `topology-repo-derived` section 1.
-- Boundary source check: Hatcher Ch 0; Munkres Part II homotopy of paths and deformation retracts; Armstrong homotopic maps.
-- Load-bearing topics: definitions, theorem statements, proof sketches, worked examples, counterexamples, and exercise solutions for `10-homotopy`.
+- Clean-room source: `topology-repo-derived` homotopy lane.
+- Boundary source check: Armstrong Ch 5; Munkres Part II Ch 9; Hatcher Ch 0-Ch 1; Renzo Ch 5.
+- Load-bearing topics: homotopy as a continuous map on `X x I`, relative homotopy, path homotopy, retractions, deformation retracts, homotopy equivalence, straight-line convex homotopy, target-staying checks, and obstruction preview.
+- Diagram/use note: deformation-retract paths are described by original formulas; no source diagrams copied.
 - Use policy: boundary sources informed topic coverage, sequencing, and theorem scope only; prose, examples, and exercises are repository-owned clean-room synthesis.
 - Rights status: repository-owned synthesis; no restricted prose copied.

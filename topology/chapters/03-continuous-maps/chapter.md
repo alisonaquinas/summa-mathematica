@@ -2,7 +2,7 @@
 title: Continuous Maps
 status: tested
 sources:
-  - topology-repo-derived section 1
+  - topology-repo-derived continuous-maps lane
 kg_deps:
   def:topology-continuous-maps: []
   def:topology-continuous-function:
@@ -99,10 +99,10 @@ Continuity connects constructions. Maps into products are continuous exactly whe
 > [!proof]
 > A homeomorphism transfers open-set tests in both directions.
 
-> [!thm] Chapter Verification Test {#thm:topology-continuous-maps-test}
-> A solution in this chapter is complete only after it names the topology or construction, states the governing definition, checks all hypotheses, performs the relevant open-set, cover, path, quotient, product, metric, or invariant test, and explains why the conclusion follows in this setting.
+> [!thm] Continuity Verification Test {#thm:topology-continuous-maps-test}
+> A continuity solution is complete only after it tests inverse images of target opens, closed sets, a target basis, or a target subbasis, and separately proves bijection plus inverse continuity when claiming homeomorphism.
 > [!proof]
-> The named topology fixes the legal open sets. The definition supplies the test. Hypothesis checks prevent importing stronger metric, Hausdorff, compactness, or path assumptions. The final verification connects the computed test to the claimed conclusion.
+> Continuity is contravariant on open sets. Homeomorphism is stronger than continuous bijection, so the inverse map or a theorem such as compact-to-Hausdorff must be checked.
 
 ### Worked Examples
 

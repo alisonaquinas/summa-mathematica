@@ -6,7 +6,7 @@
     "steps": [
       "Define `H=(1-t)f+tg`.",
       "Convexity keeps values in `C`.",
-      "Continuity follows from operations in `R^n`."
+      "Continuity follows from continuity of `f`, `g`, scalar multiplication, and addition in `R^n`."
     ],
     "answer": "The maps are homotopic.",
     "check": "Convexity is essential."

@@ -2,7 +2,7 @@
 title: Metric Topology
 status: tested
 sources:
-  - topology-repo-derived section 1
+  - topology-repo-derived metric-topology lane
 kg_deps:
   def:topology-metric-topology: []
   def:topology-open-ball:
@@ -83,11 +83,13 @@ A metric generates a topology, but different metrics can generate the same topol
 > [!def] Product Metric {#def:topology-product-metric}
 > Finite product metrics such as max and sum metrics generate finite product topology.
 
-A metric gives a topology through balls. Once generated, open, closed, continuity, compactness, and connectedness are topological. Cauchy, completeness, and boundedness are metric unless a theorem says otherwise.
+A metric gives a topology through balls. Once generated, open, closed, continuity, compactness, and connectedness are topological. Cauchy, completeness, total boundedness, Lipschitz bounds, and boundedness are metric or uniform data unless a theorem says otherwise.
 
 Equivalent metrics matter. `d` and `min(d,1)` generate the same topology, but one may be unbounded while the other is bounded. Completeness is not topological: `(0,1)` is homeomorphic to `R`, but the usual metric on `(0,1)` is incomplete.
 
-Metric spaces are first countable, so sequences detect closure in metric spaces. This is not valid in all topological spaces. Metrization theorems ask when a topology comes from some metric, usually requiring separation plus countability or local finiteness hypotheses.
+Metric spaces are first countable, so sequences detect closure in metric spaces: `x in cl(A)` iff some sequence in `A` converges to `x`. This is not valid in all topological spaces. In an uncountable product such as `{0,1}^I`, basic neighborhoods restrict only finitely many coordinates; nets handle the general closure test, while sequences can miss product-topology behavior.
+
+Boundary routing: if the problem asks for Cauchy sequences, completeness, total boundedness, Banach fixed points, or metric compactness criteria, use the real-analysis metric-space lane. If it asks which open sets a metric generates, whether two metrics generate the same topology, whether a space is metrizable, or how product/subspace topology compares with ball bases, this topology chapter is the right tool.
 
 ### Theorem Tools
 
@@ -111,10 +113,10 @@ Metric spaces are first countable, so sequences detect closure in metric spaces.
 > [!proof]
 > `R` and `(0,1)` are homeomorphic but differ under their usual metrics.
 
-> [!thm] Chapter Verification Test {#thm:topology-metric-topology-test}
-> A solution in this chapter is complete only after it names the topology or construction, states the governing definition, checks all hypotheses, performs the relevant open-set, cover, path, quotient, product, metric, or invariant test, and explains why the conclusion follows in this setting.
+> [!thm] Metric Topology Verification Test {#thm:topology-metric-topology-test}
+> A metric-topology solution is complete only after it separates topological claims from metric claims, identifies the ball basis or equivalent-metric comparison, and routes completeness, Cauchy, and total-boundedness arguments to metric hypotheses.
 > [!proof]
-> The named topology fixes the legal open sets. The definition supplies the test. Hypothesis checks prevent importing stronger metric, Hausdorff, compactness, or path assumptions. The final verification connects the computed test to the claimed conclusion.
+> Ball bases determine open sets, while metric notions use distances between points. Equivalent topologies preserve open-set statements but can change boundedness or completeness.
 
 ### Worked Examples
 
@@ -124,7 +126,7 @@ Metric spaces are first countable, so sequences detect closure in metric spaces.
 > **Steps.**
 > 1. Balls cover.
 > 2. At a point in an overlap, measure remaining room to both boundaries.
-> 3. Choose a smaller radius.
+> 3. Choose a smaller radius less than both remaining distances.
 > **Answer.** Balls form a basis.
 > **Check.** Metric data becomes topology.
 
@@ -134,7 +136,7 @@ Metric spaces are first countable, so sequences detect closure in metric spaces.
 > **Steps.**
 > 1. For radii below `1`, balls agree.
 > 2. Every open set is locally small-ball open.
-> 3. Both topologies contain the other.
+> 3. Both topologies contain the other because every point of every open ball has a smaller ball of radius below `1`.
 > **Answer.** The metrics are equivalent.
 > **Check.** Boundedness is not topological.
 

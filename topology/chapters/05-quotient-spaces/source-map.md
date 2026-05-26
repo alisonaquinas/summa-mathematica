@@ -1,7 +1,8 @@
 # Source Map
 
-- Clean-room source: `topology-repo-derived` section 1.
-- Boundary source check: Munkres quotient topology; Morris quotient spaces; Armstrong identification spaces; Renzo constructions and surfaces.
-- Load-bearing topics: definitions, theorem statements, proof sketches, worked examples, counterexamples, and exercise solutions for `05-quotient-spaces`.
+- Clean-room source: `topology-repo-derived` quotient-spaces lane.
+- Boundary source check: Munkres s22; Armstrong Ch 4; Morris Ch 11; Renzo Ch 2.
+- Load-bearing topics: quotient maps, saturated sets, identification spaces, orbit spaces, quotient universal property, endpoint gluing to `S^1`, projective line, and compact-Hausdorff recognition.
+- Diagram/use note: gluing examples are original textual descriptions; no surface diagrams copied from sources.
 - Use policy: boundary sources informed topic coverage, sequencing, and theorem scope only; prose, examples, and exercises are repository-owned clean-room synthesis.
 - Rights status: repository-owned synthesis; no restricted prose copied.

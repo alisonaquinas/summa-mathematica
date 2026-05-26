@@ -6,7 +6,7 @@
     "steps": [
       "Build `h(t)=exp(2 pi i t)`.",
       "Factor through `[0,1]/{0~1}`.",
-      "Use bijective compact-to-Hausdorff map."
+      "Prove the induced map is bijective, note the quotient domain is compact and `S^1` is Hausdorff, then use compact-to-Hausdorff."
     ],
     "answer": "The quotient is `S^1`.",
     "check": "Three chapters interact."
@@ -18,7 +18,7 @@
     "steps": [
       "Map `(x,y)` to `(exp(2 pi i x), exp(2 pi i y))`.",
       "Check edge identifications.",
-      "Use compact-Hausdorff."
+      "Factor through the quotient, prove bijectivity, and use compact-Hausdorff to get a homeomorphism."
     ],
     "answer": "The quotient is the torus.",
     "check": "Product and quotient work together."

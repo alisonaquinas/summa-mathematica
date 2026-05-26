@@ -1,7 +1,8 @@
 # Source Map
 
-- Clean-room source: `topology-repo-derived` section 1.
-- Boundary source check: Munkres connectedness chapter; Morris connectedness; Armstrong compactness and connectedness; Renzo invariants.
-- Load-bearing topics: definitions, theorem statements, proof sketches, worked examples, counterexamples, and exercise solutions for `06-connectedness`.
+- Clean-room source: `topology-repo-derived` connectedness lane.
+- Boundary source check: Munkres s23-s25; Armstrong Ch 3; Morris Ch 3 and Ch 5; Renzo Ch 3.
+- Load-bearing topics: separations, connectedness, path connectedness, continuous images, connected subsets of `R`, components, path components, local connectedness, and sine-curve warning.
+- Diagram/use note: component/path-component contrasts are original examples; no source figures copied.
 - Use policy: boundary sources informed topic coverage, sequencing, and theorem scope only; prose, examples, and exercises are repository-owned clean-room synthesis.
 - Rights status: repository-owned synthesis; no restricted prose copied.

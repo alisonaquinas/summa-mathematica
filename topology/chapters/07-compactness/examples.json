@@ -30,7 +30,7 @@
     "steps": [
       "The sets cover `(0,1)`.",
       "A finite subfamily has largest `n`.",
-      "It misses points near `0`."
+      "It misses every point `x` with `0<x<=1/n`."
     ],
     "answer": "No finite subcover exists.",
     "check": "This is a real open-cover counterexample."

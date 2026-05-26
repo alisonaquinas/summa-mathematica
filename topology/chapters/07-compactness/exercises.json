@@ -45,27 +45,27 @@
     {
       "anchor": "sol:topology-compactness-1",
       "exercise_anchor": "exr:topology-compactness-1",
-      "solution": "Compactness uses every open cover, not only countable covers."
+      "solution": "Compactness requires a finite subcover from every open cover. Checking only countable covers is weaker because an arbitrary cover may be uncountable and cannot be reduced without an extra Lindelof, second-countable, or metric hypothesis."
     },
     {
       "anchor": "sol:topology-compactness-2",
       "exercise_anchor": "exr:topology-compactness-2",
-      "solution": "Pull back an arbitrary cover and select finitely many preimages."
+      "solution": "Let `{V_a}` cover `f(X)`. The preimages `f^{-1}(V_a)` form an open cover of compact `X`, so finitely many cover `X`; the corresponding finitely many `V_a` cover `f(X)`."
     },
     {
       "anchor": "sol:topology-compactness-3",
       "exercise_anchor": "exr:topology-compactness-3",
-      "solution": "Separate each compact-set point from an outside point, then use compactness to get one outside neighborhood missing all of the compact set."
+      "solution": "For `x` outside compact `K`, separate `x` from each `y in K` by disjoint neighborhoods. A finite subcover of `K` by the `y`-neighborhoods lets us intersect the corresponding neighborhoods of `x`, producing one open set around `x` disjoint from `K`."
     },
     {
       "anchor": "sol:topology-compactness-4",
       "exercise_anchor": "exr:topology-compactness-4",
-      "solution": "Use `{(1/n,1): n>=2}`."
+      "solution": "Use the open cover `{(1/n,1): n>=2}` of `(0,1)`. Any finite subfamily has a largest index `N`, and then points in `(0,1/N]` are missed."
     },
     {
       "anchor": "sol:topology-compactness-5",
       "exercise_anchor": "exr:topology-compactness-5",
-      "solution": "A quotient map is continuous and onto; continuous images of compact spaces are compact."
+      "solution": "If `q:X->Q` is a quotient map and `X` is compact, then `q` is continuous and surjective. Since continuous images of compact spaces are compact, `Q=q(X)` is compact."
     }
   ]
 }

@@ -45,27 +45,27 @@
     {
       "anchor": "sol:topology-fundamental-group-1",
       "exercise_anchor": "exr:topology-fundamental-group-1",
-      "solution": "Use concatenation classes; identity is constant loop; inverse is loop reversal."
+      "solution": "Multiplication is concatenation of based loop classes. The identity is the class of the constant loop at `x0`, and the inverse of a loop class is represented by the same path run backward."
     },
     {
       "anchor": "sol:topology-fundamental-group-2",
       "exercise_anchor": "exr:topology-fundamental-group-2",
-      "solution": "Paste homotopies of representatives to homotope concatenations rel endpoints."
+      "solution": "If `alpha` is endpoint-homotopic to `alpha'` and `beta` to `beta'`, paste the two homotopies in the time interval used for concatenation. Endpoint conditions ensure the middle basepoint matches throughout, so the concatenations are endpoint-homotopic."
     },
     {
       "anchor": "sol:topology-fundamental-group-3",
       "exercise_anchor": "exr:topology-fundamental-group-3",
-      "solution": "The lift is `t |-> nt`, ending at `n`."
+      "solution": "For `p(s)=exp(2 pi i s)`, the lift starting at `0` is `tilde alpha_n(t)=nt`. Its endpoint is `n`, so the loop has winding number `n`."
     },
     {
       "anchor": "sol:topology-fundamental-group-4",
       "exercise_anchor": "exr:topology-fundamental-group-4",
-      "solution": "Use open path-connected cover with path-connected intersection containing the basepoint."
+      "solution": "Use an open cover `X=U union V` with `U`, `V`, and `U cap V` path-connected and containing the basepoint. The theorem assembles `pi_1(X)` from the groups of `U` and `V`, quotienting by the relations coming from the intersection maps."
     },
     {
       "anchor": "sol:topology-fundamental-group-5",
       "exercise_anchor": "exr:topology-fundamental-group-5",
-      "solution": "It deformation retracts to its core circle, so the group is `Z`."
+      "solution": "An annulus deformation retracts radially to its core circle. Homotopy equivalent spaces have isomorphic fundamental groups under the basepoint correspondence, and `pi_1(S^1)` is `Z`."
     }
   ]
 }

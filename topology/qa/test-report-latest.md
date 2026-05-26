@@ -1,6 +1,6 @@
 # Book test report — `topology`
 
-**Generated:** 2026-05-24T22:29:16+00:00
+**Generated:** 2026-05-26T13:49:36+00:00
 
 ## Gate A (build/render)
 
@@ -99,12 +99,7 @@ All checks passed.
 |--------|----------------|----------------------|----------------------|
 | topology-repo-derived | yes | yes | n/a |
 
-## Warnings
-- WARNING: no source-notes file found for family 'summa-topology' (expected summa-topology-source-notes.md); skipping load-bearing check
-
 All checks passed.
-
-WARNING: no source-notes file found for family 'summa-topology' (expected summa-topology-source-notes.md); skipping load-bearing check
 ```
 
 ## Aquinas Style

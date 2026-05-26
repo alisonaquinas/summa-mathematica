@@ -66,6 +66,10 @@
       "deps": []
     }
   ],
+  "dependencies": [
+    "02-bases-and-subbases",
+    "03-continuous-maps"
+  ],
   "exports": [
     "def:topology-product-spaces",
     "def:topology-product-topology",

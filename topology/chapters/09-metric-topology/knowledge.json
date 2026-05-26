@@ -76,6 +76,11 @@
       "deps": []
     }
   ],
+  "dependencies": [
+    "02-bases-and-subbases",
+    "03-continuous-maps",
+    "08-separation-axioms"
+  ],
   "exports": [
     "def:topology-metric-topology",
     "def:topology-open-ball",

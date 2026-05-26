@@ -2,7 +2,7 @@
 title: Connectedness
 status: tested
 sources:
-  - topology-repo-derived section 1
+  - topology-repo-derived connectedness lane
 kg_deps:
   def:topology-connectedness: []
   def:topology-separation:
@@ -99,10 +99,10 @@ Components and path components organize spaces. Components are always closed, bu
 > [!proof]
 > A path image of `[0,1]` cannot cross a separation.
 
-> [!thm] Chapter Verification Test {#thm:topology-connectedness-test}
-> A solution in this chapter is complete only after it names the topology or construction, states the governing definition, checks all hypotheses, performs the relevant open-set, cover, path, quotient, product, metric, or invariant test, and explains why the conclusion follows in this setting.
+> [!thm] Connectedness Verification Test {#thm:topology-connectedness-test}
+> A connectedness solution is complete only after it either rules out a separation, builds a path, uses a continuous image or union theorem with hypotheses checked, or identifies components and path components separately.
 > [!proof]
-> The named topology fixes the legal open sets. The definition supplies the test. Hypothesis checks prevent importing stronger metric, Hausdorff, compactness, or path assumptions. The final verification connects the computed test to the claimed conclusion.
+> Connectedness is a no-separation property, while path-connectedness is a path-building property. Continuous images and union criteria transfer these properties only after their hypotheses are present.
 
 ### Worked Examples
 

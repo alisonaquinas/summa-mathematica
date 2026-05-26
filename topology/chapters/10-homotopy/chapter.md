@@ -2,7 +2,7 @@
 title: Homotopy
 status: tested
 sources:
-  - topology-repo-derived section 1
+  - topology-repo-derived homotopy lane
 kg_deps:
   def:topology-homotopy: []
   def:topology-homotopy-relative:
@@ -85,11 +85,13 @@ A homotopy is a continuous map on `X x I`; straight-line formulas require convex
 > [!def] Homotopy Equivalence {#def:topology-homotopy-equivalence}
 > Maps `X<->Y` whose composites are homotopic to identities.
 
-Homotopy turns maps into deformation classes. Continuity on the product is the key condition. A straight-line formula works into convex subsets of vector spaces, but usually leaves `S^1`.
+Homotopy turns maps into deformation classes. Continuity on the product is the key condition: a proposed formula must be a continuous map `X x I -> Y`, not merely a separately continuous family of point tracks. A straight-line formula works into convex subsets of vector spaces, but usually leaves `S^1`; for circle-valued maps, use angle lifts, deformation retracts, or explicit target-respecting formulas instead.
 
 Relative homotopy keeps chosen subspaces fixed. Path homotopy fixes endpoints, which is required before loops can form a fundamental group.
 
-Retractions and deformation retracts compute. `R^2-{0}` deformation retracts to `S^1`; an annulus retracts to its core circle; a disk retracts to a point. Homotopy equivalence is weaker than homeomorphism but preserves algebraic-topology invariants.
+Retractions and deformation retracts compute. `R^2-{0}` deformation retracts to `S^1`; an annulus retracts to its core circle; a disk retracts to a point. Each example needs three checks: the retraction lands in the subspace, fixes the subspace, and the homotopy stays inside the ambient space for every time. Homotopy equivalence is weaker than homeomorphism but preserves algebraic-topology invariants.
+
+Obstruction examples teach the limit of deformation. A punctured disk cannot deformation retract to a point inside the punctured disk because its fundamental group is detected in the next chapter. A circle cannot be contracted in `S^1` by straight lines because the straight segment between opposite points leaves the circle.
 
 ### Theorem Tools
 
@@ -101,17 +103,17 @@ Retractions and deformation retracts compute. `R^2-{0}` deformation retracts to 
 > [!thm] Deformation Retract Gives Equivalence {#thm:topology-deformation-retract-homotopy-equivalence}
 > A deformation retract gives a homotopy equivalence.
 > [!proof]
-> Use inclusion and retraction; their composites are identity and homotopic to identity.
+> Let `i:A->X` be inclusion and `r:X->A` the retraction. Then `r o i=id_A` because `r` fixes `A`. The deformation homotopy gives `i o r homotopic id_X`. Thus `i` and `r` are homotopy inverses.
 
 > [!thm] Homotopy Invariance {#thm:topology-homotopy-invariance}
 > Homotopy equivalent spaces have isomorphic homotopy invariants such as `pi_1` under basepoint hypotheses.
 > [!proof]
 > Functorial invariants send homotopy inverse maps to inverse algebraic maps.
 
-> [!thm] Chapter Verification Test {#thm:topology-homotopy-test}
-> A solution in this chapter is complete only after it names the topology or construction, states the governing definition, checks all hypotheses, performs the relevant open-set, cover, path, quotient, product, metric, or invariant test, and explains why the conclusion follows in this setting.
+> [!thm] Homotopy Verification Test {#thm:topology-homotopy-test}
+> A homotopy solution is complete only after it defines a continuous map on `X x I`, checks endpoint and relative conditions, proves the image stays in the target, and distinguishes homotopy equivalence from homeomorphism.
 > [!proof]
-> The named topology fixes the legal open sets. The definition supplies the test. Hypothesis checks prevent importing stronger metric, Hausdorff, compactness, or path assumptions. The final verification connects the computed test to the claimed conclusion.
+> The product-domain continuity and endpoint equations are the definition. Retraction, deformation retract, and equivalence arguments then reduce to checking the stated maps and composites.
 
 ### Worked Examples
 
@@ -121,7 +123,7 @@ Retractions and deformation retracts compute. `R^2-{0}` deformation retracts to 
 > **Steps.**
 > 1. Define `H=(1-t)f+tg`.
 > 2. Convexity keeps values in `C`.
-> 3. Continuity follows from operations in `R^n`.
+> 3. Continuity follows from continuity of `f`, `g`, scalar multiplication, and addition in `R^n`.
 > **Answer.** The maps are homotopic.
 > **Check.** Convexity is essential.
 

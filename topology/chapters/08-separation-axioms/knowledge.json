@@ -76,6 +76,10 @@
       "deps": []
     }
   ],
+  "dependencies": [
+    "01-topological-spaces",
+    "07-compactness"
+  ],
   "exports": [
     "def:topology-separation-axioms",
     "def:topology-tzero-tone",

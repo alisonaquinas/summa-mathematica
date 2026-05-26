@@ -45,27 +45,27 @@
     {
       "anchor": "sol:topology-metric-topology-1",
       "exercise_anchor": "exr:topology-metric-topology-1",
-      "solution": "Balls of radius `1/2` are singletons."
+      "solution": "In the discrete metric, `B(x,1/2)={x}` for every point. Since every singleton is open and arbitrary unions of singletons give all subsets, the generated topology is discrete."
     },
     {
       "anchor": "sol:topology-metric-topology-2",
       "exercise_anchor": "exr:topology-metric-topology-2",
-      "solution": "Use disjoint balls of radius `d(x,y)/3`."
+      "solution": "For distinct `x,y`, let `r=d(x,y)/3`. If a point lay in both `B(x,r)` and `B(y,r)`, the triangle inequality would give `d(x,y)<2r`, contradicting the choice of `r`. Thus the balls separate the points."
     },
     {
       "anchor": "sol:topology-metric-topology-3",
       "exercise_anchor": "exr:topology-metric-topology-3",
-      "solution": "They have the same neighborhoods at each point."
+      "solution": "For distances below `1`, the `d`-balls and `min(d,1)`-balls agree. Convergence is eventually inside every small neighborhood, so each metric gives exactly the same convergent sequences."
     },
     {
       "anchor": "sol:topology-metric-topology-4",
       "exercise_anchor": "exr:topology-metric-topology-4",
-      "solution": "`R` is homeomorphic to `(0,1)`, but usual `(0,1)` has Cauchy sequences approaching missing endpoints."
+      "solution": "`R` is homeomorphic to `(0,1)`, for example by a standard bounded monotone homeomorphism. With the usual metric, `(0,1)` has Cauchy sequences approaching `0` or `1` without converging in the space, so completeness is not preserved by homeomorphism."
     },
     {
       "anchor": "sol:topology-metric-topology-5",
       "exercise_anchor": "exr:topology-metric-topology-5",
-      "solution": "Use the max metric over finitely many coordinate distances."
+      "solution": "For finitely many metric spaces, define `d((x_i),(y_i))=max_i d_i(x_i,y_i)`. Its balls refine product-basic rectangles, and each product-basic rectangle contains a smaller max ball around the same point."
     }
   ]
 }

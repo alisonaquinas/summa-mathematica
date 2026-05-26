@@ -47,6 +47,22 @@
       "prompt": "Find the order of the zero of `sin z` at `0`.",
       "originality_signature": "complex-power-series-sine-zero-order-original",
       "solution_anchor": "sol:power-series-sine-zero-order"
+    },
+    {
+      "type": "boundary",
+      "anchor": "exr:power-series-boundary-z-over-n",
+      "difficulty": "medium",
+      "prompt": "Test convergence of `sum z^n/n` at `z=1`, `z=-1`, and `z=i`.",
+      "originality_signature": "complex-power-series-boundary-z-over-n-original",
+      "solution_anchor": "sol:power-series-boundary-z-over-n"
+    },
+    {
+      "type": "laurent-preview",
+      "anchor": "exr:power-series-laurent-puncture",
+      "difficulty": "challenge",
+      "prompt": "Expand `1/(z(1-z))` on `0<|z|<1` and identify the negative-power term.",
+      "originality_signature": "complex-power-series-laurent-puncture-original",
+      "solution_anchor": "sol:power-series-laurent-puncture"
     }
   ],
   "solutions": [
@@ -79,6 +95,16 @@
       "anchor": "sol:power-series-sine-zero-order",
       "exercise_anchor": "exr:power-series-sine-zero-order",
       "solution": "`sin z=z-z^3/3!+...`; the first nonzero Taylor term at `0` is `z`. Therefore the zero at `0` has order `1`."
+    },
+    {
+      "anchor": "sol:power-series-boundary-z-over-n",
+      "exercise_anchor": "exr:power-series-boundary-z-over-n",
+      "solution": "At `z=1` the series is the harmonic series and diverges. At `z=-1` it is alternating harmonic and converges conditionally. At `z=i`, partial sums of `i^n` are bounded and `1/n` decreases to zero, so Dirichlet's test gives convergence, not absolute convergence."
+    },
+    {
+      "anchor": "sol:power-series-laurent-puncture",
+      "exercise_anchor": "exr:power-series-laurent-puncture",
+      "solution": "On `|z|<1`, `1/(1-z)=sum_{n>=0}z^n`. Multiplying by `1/z` gives `z^{-1}+1+z+z^2+...` on `0<|z|<1`. The only negative-power term is `z^{-1}`."
     }
   ]
 }

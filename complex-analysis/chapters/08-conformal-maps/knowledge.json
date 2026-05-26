@@ -1,5 +1,9 @@
 {
   "chapter": "08-conformal-maps",
+  "dependencies": [
+    "def:complex-analysis-holomorphic-functions",
+    "def:complex-analysis-cr-derivative"
+  ],
   "definitions": [
     {
       "id": "def:complex-analysis-conformal-maps",
@@ -25,7 +29,13 @@
   "theorems": [
     {
       "id": "thm:complex-analysis-conformal-maps-test",
-      "deps": []
+      "deps": [
+        "def:complex-analysis-conformal-maps",
+        "def:complex-analysis-mobius-map",
+        "def:complex-analysis-local-invertibility",
+        "def:complex-analysis-cross-ratio",
+        "def:complex-analysis-disk-halfplane-map"
+      ]
     }
   ],
   "exports": []

@@ -1,5 +1,9 @@
 {
   "chapter": "07-residues",
+  "dependencies": [
+    "def:complex-analysis-power-series",
+    "def:complex-analysis-cauchy-integral-formula"
+  ],
   "definitions": [
     {
       "id": "def:complex-analysis-residues",
@@ -25,7 +29,13 @@
   "theorems": [
     {
       "id": "thm:complex-analysis-residues-test",
-      "deps": []
+      "deps": [
+        "def:complex-analysis-residues",
+        "def:complex-analysis-laurent-series",
+        "def:complex-analysis-isolated-singularity",
+        "def:complex-analysis-pole-order",
+        "def:complex-analysis-residue-theorem"
+      ]
     }
   ],
   "exports": []

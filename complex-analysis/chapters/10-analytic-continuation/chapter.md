@@ -68,6 +68,21 @@ The source-aligned theorem ladder is:
 
 These statements have different jobs. Identity and monodromy decide uniqueness and single-valuedness. Runge, Mittag-Leffler, and Weierstrass are construction and approximation tools. Riemann surfaces are the correct language when the function is not honestly single-valued on the original plane domain.
 
+### Working With Continuation Data
+
+A continuation problem should separate four records.
+
+1. **Initial germ.** State the starting disk and local function, for example the branch of `sqrt z` near `1`.
+2. **Allowed paths.** Identify the larger domain and which singular or branch points have been removed.
+3. **Overlap checks.** Each new disk must agree with the previous representative on a nonempty overlap.
+4. **Loop check.** Compare continuations around closed paths. If a loop changes the germ, the original domain cannot support a single-valued continuation.
+
+For `sqrt z`, continuing once around `0` changes sign; for `log z`, it adds `2 pi i`. A Riemann surface records these outcomes by separating sheets so that the continued object becomes single-valued upstairs.
+
+Runge and Mittag-Leffler are not identity-theorem tools. They solve existence problems. Runge asks whether the topology of the complement permits approximation by polynomials or requires rational functions with poles in specified holes. Mittag-Leffler starts with a discrete list of desired principal parts and builds a meromorphic function after adding correction terms that make the local data converge globally.
+
+Weierstrass products are the zero-set analogue. A discrete set with no finite accumulation can be made into the zero set of an entire function, but convergence factors are part of the theorem. The finite product intuition is correct only when there are finitely many zeros.
+
 ### Worked Example
 
 > [!example] Analytic continuation from zeros {#ex:analytic-continuation-worked-check}
@@ -103,6 +118,28 @@ These statements have different jobs. Identity and monodromy decide uniqueness a
 > **Answer.** Try polynomial approximation first.
 > **Check.** This is an approximation theorem choice, not a claim that the Taylor series at one point reaches all of `K`.
 
+> [!example] Continuation chain for square root {#ex:analytic-continuation-sqrt-chain}
+> **Problem.** Track a branch of `sqrt z` from a disk around `1` along a half-turn around the origin.
+> **Setup.** Begin with the branch satisfying `sqrt(1)=1`.
+> **Steps.**
+> 1. Cover the upper semicircle by overlapping disks avoiding `0`.
+> 2. On each overlap, choose the branch that agrees with the previous disk.
+> 3. At `z=-1` after a half-turn, the continued value is `i`.
+> 4. A full turn would continue from `i` to `-1` at the point `z=1`.
+> **Answer.** The half-turn is consistent, but a full loop changes the starting value's sign.
+> **Check.** The obstruction is loop behavior around the branch point `0`.
+
+> [!example] Mittag-Leffler data ledger {#ex:analytic-continuation-mittag-ledger}
+> **Problem.** State clean data for a meromorphic function with simple poles at the positive integers and residue `1/n^2` at `n`.
+> **Setup.** The pole set `{1,2,3,...}` has no finite accumulation point.
+> **Steps.**
+> 1. Record each principal part as `(1/n^2)/(z-n)`.
+> 2. Check discreteness in `C`; accumulation only occurs at infinity.
+> 3. Expect correction terms because an infinite sum of principal parts may not converge directly.
+> 4. Apply the Mittag-Leffler viewpoint to build a meromorphic function with those local principal parts.
+> **Answer.** The data are valid Mittag-Leffler data on the plane.
+> **Check.** This specifies local pole behavior, not a unique function; adding an entire function preserves the same principal parts.
+
 ### Chapter Test
 
 > [!thm] Analytic Continuation Test {#thm:complex-analysis-analytic-continuation-test}
@@ -122,6 +159,8 @@ Using the identity theorem when the accumulating point is only on the boundary p
 - monodromy: State the extra topological condition that turns pathwise continuation into a single-valued function.
 - Runge: Decide whether polynomial or rational approximation is natural for a compact annulus.
 - Mittag-Leffler: Describe the data needed to prescribe simple poles and residues of a meromorphic function.
+- sheet: Explain how the two sheets of `sqrt z` remove the sign change from one circuit around `0`.
+- products: Why does an infinite prescribed zero set require convergence factors?
 
 ## Replies
 

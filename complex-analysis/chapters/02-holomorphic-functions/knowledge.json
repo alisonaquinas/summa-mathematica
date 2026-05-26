@@ -1,5 +1,9 @@
 {
   "chapter": "02-holomorphic-functions",
+  "dependencies": [
+    "def:complex-analysis-complex-numbers",
+    "def:complex-analysis-complex-neighborhood"
+  ],
   "definitions": [
     {
       "id": "def:complex-analysis-holomorphic-functions",
@@ -25,7 +29,13 @@
   "theorems": [
     {
       "id": "thm:complex-analysis-holomorphic-functions-test",
-      "deps": []
+      "deps": [
+        "def:complex-analysis-holomorphic-functions",
+        "def:complex-analysis-complex-derivative",
+        "def:complex-analysis-domain",
+        "def:complex-analysis-entire-function",
+        "def:complex-analysis-local-linearization"
+      ]
     }
   ],
   "exports": []

@@ -47,6 +47,22 @@
       "prompt": "Why do three boundary point images determine a Mobius map?",
       "originality_signature": "complex-conformal-maps-three-points-original",
       "solution_anchor": "sol:conformal-maps-three-points"
+    },
+    {
+      "type": "repertoire",
+      "anchor": "exr:conformal-maps-strip-annulus",
+      "difficulty": "medium",
+      "prompt": "Which standard map turns a vertical strip into an annulus?",
+      "originality_signature": "complex-conformal-maps-strip-annulus-original",
+      "solution_anchor": "sol:conformal-maps-strip-annulus"
+    },
+    {
+      "type": "wedge",
+      "anchor": "exr:conformal-maps-sector-third",
+      "difficulty": "challenge",
+      "prompt": "Map the sector `0<arg z<pi/3` to the upper half-plane.",
+      "originality_signature": "complex-conformal-maps-sector-third-original",
+      "solution_anchor": "sol:conformal-maps-sector-third"
     }
   ],
   "solutions": [
@@ -79,6 +95,16 @@
       "anchor": "sol:conformal-maps-three-points",
       "exercise_anchor": "exr:conformal-maps-three-points",
       "solution": "Mobius maps preserve cross-ratios, and a nondegenerate Mobius transformation is determined by the images of three distinct points. After fixing three boundary correspondences, any other candidate has the same cross-ratio action and must be the same map."
+    },
+    {
+      "anchor": "sol:conformal-maps-strip-annulus",
+      "exercise_anchor": "exr:conformal-maps-strip-annulus",
+      "solution": "The exponential map is the standard choice. If the strip is `a<x<b`, then `exp(z)` sends vertical lines to circles of radii `e^a` and `e^b`, producing an annulus after adjusting scale and width constants."
+    },
+    {
+      "anchor": "sol:conformal-maps-sector-third",
+      "exercise_anchor": "exr:conformal-maps-sector-third",
+      "solution": "Use `w=z^3`. It triples arguments, so `0<arg z<pi/3` becomes `0<arg w<pi`, the upper half-plane. The vertex is on the boundary, so the zero derivative at `0` is not an interior conformality problem."
     }
   ]
 }

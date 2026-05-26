@@ -3,7 +3,12 @@
     "id": "ex:cauchy-riemann-equations-worked-check",
     "problem": "Test `f(z)=x^2-y^2+i2xy` for holomorphicity.\n>",
     "setup": "The first partial derivatives are continuous everywhere.\n>",
-    "steps": [],
+    "steps": [
+      "Write `u=x^2-y^2` and `v=2xy`.",
+      "Compute `u_x=2x`, `u_y=-2y`, `v_x=2y`, and `v_y=2x`.",
+      "Check the Cauchy-Riemann equations: `u_x=v_y` and `u_y=-v_x` everywhere.",
+      "Use continuity of the first partials to conclude holomorphicity on the open plane, then recover `f'(z)=u_x+i v_x=2x+i2y=2z`."
+    ],
     "answer": "The function is entire and `f'(z)=2z`.\n>",
     "check": "This agrees with direct differentiation of `z^2`."
   }

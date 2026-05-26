@@ -1,5 +1,9 @@
 {
   "chapter": "11-meromorphic-functions",
+  "dependencies": [
+    "def:complex-analysis-residue-theorem",
+    "def:complex-analysis-isolated-singularity"
+  ],
   "definitions": [
     {
       "id": "def:complex-analysis-meromorphic-functions",
@@ -25,7 +29,13 @@
   "theorems": [
     {
       "id": "thm:complex-analysis-meromorphic-functions-test",
-      "deps": []
+      "deps": [
+        "def:complex-analysis-meromorphic-functions",
+        "def:complex-analysis-principal-part",
+        "def:complex-analysis-order-zero-pole",
+        "def:complex-analysis-argument-principle",
+        "def:complex-analysis-rouche-principle"
+      ]
     }
   ],
   "exports": []

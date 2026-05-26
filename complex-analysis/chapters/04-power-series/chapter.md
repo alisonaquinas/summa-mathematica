@@ -64,6 +64,22 @@ Taylor theory gives the local representation: if `f` is holomorphic on a disk ar
 
 The handoff to Laurent theory occurs when the center is not holomorphic. Around an isolated singularity, the right object is an annulus and negative powers may appear. The coefficient of `(z-a)^(-1)` becomes the residue in Chapter 7.
 
+### Learning Route
+
+Power-series work has three different checkpoints, and mixing them is the usual source of wrong solutions.
+
+1. **Numerical convergence.** Apply the root or ratio test to the coefficients and the distance `|z-a|`. This gives an open disk. It says nothing automatic about the boundary circle.
+2. **Function convergence.** On each closed disk `|z-a|<=r<R`, use uniform convergence. This is the checkpoint that permits continuity, integration, and differentiation term by term.
+3. **Holomorphic representation.** Once a holomorphic function is represented by a power series on a disk, Taylor coefficients are forced. Two different series for the same function on a connected disk cannot have different coefficients.
+
+The boundary deserves its own line in every solution. For example, `sum z^n` has radius `1` and diverges everywhere on `|z|=1` except nowhere special; `sum z^n/n^2` has the same radius but converges absolutely on the boundary; `sum z^n/n` converges at some boundary points and diverges at `z=1`. The radius is only the first answer.
+
+Taylor expansion is local. The formula `1/(1-z)=sum z^n` is true near `0`, while the expansion around `a=2` is a different series:
+`1/(1-z)=-1/(z-1)=-1/(1+(z-2))=-sum_{n>=0}(-1)^n(z-2)^n` for `|z-2|<1`. The same function can have different disks and coefficients at different centers.
+
+Laurent expansion is not a separate trick; it is what Taylor theory becomes on an annulus. Around `0`, the function `1/(z(1-z))` has
+`1/z + 1 + z + z^2 + ...` on `0<|z|<1`. The negative term records the isolated singularity, while the nonnegative tail behaves like an ordinary power series.
+
 ### Worked Example
 
 > [!example] Power Series worked check {#ex:power-series-worked-check}
@@ -87,6 +103,28 @@ The handoff to Laurent theory occurs when the center is not holomorphic. Around 
 > **Answer.** The zero has order `2`.
 > **Check.** This is a Taylor argument inside the disk where the series represents the function, here all of `C`.
 
+> [!example] Boundary behavior with the same radius {#ex:power-series-boundary-cases}
+> **Problem.** Compare boundary behavior for `sum z^n/n` and `sum z^n/n^2`.
+> **Setup.** Both have radius `1` by the root test because `n^(1/n)` and `(n^2)^(1/n)` tend to `1`.
+> **Steps.**
+> 1. At `z=1`, `sum 1/n` diverges, while `sum 1/n^2` converges.
+> 2. At `z=-1`, `sum (-1)^n/n` converges conditionally by the alternating test.
+> 3. For `sum z^n/n^2`, absolute convergence holds at every boundary point because `|z^n/n^2|=1/n^2`.
+> 4. Record that the root test gives only the open disk and outside region.
+> **Answer.** Equal radii do not imply equal boundary behavior.
+> **Check.** Each boundary point is a separate numerical series.
+
+> [!example] Laurent preview from a puncture {#ex:power-series-laurent-preview}
+> **Problem.** Expand `1/(z(1-z))` on `0<|z|<1`.
+> **Setup.** Use the geometric series for `1/(1-z)`.
+> **Steps.**
+> 1. On `|z|<1`, write `1/(1-z)=sum_{n>=0} z^n`.
+> 2. Multiply by `1/z`.
+> 3. Obtain `z^{-1}+1+z+z^2+...`.
+> 4. Identify the coefficient of `z^{-1}` as the later residue.
+> **Answer.** The Laurent expansion is `z^{-1}+sum_{n>=0}z^n`.
+> **Check.** The annulus excludes `0`, where the original function is not holomorphic.
+
 ### Chapter Test
 
 > [!thm] Power Series Test {#thm:complex-analysis-power-series-test}
@@ -106,6 +144,8 @@ Using a series representation outside its convergence disk because the closed fo
 - coefficients: Find the coefficient of `(z-a)^3` in a Taylor series.
 - uniform: Why is termwise integration valid on `|z|<=1/2` for `sum z^n`?
 - zeros: Find the order of the zero of `sin z` at `0`.
+- boundary: Test convergence of `sum z^n/n` at `z=1`, `z=-1`, and `z=i`.
+- laurent: Expand `1/(z(1-z))` on `0<|z|<1` and identify the negative-power term.
 
 ## Replies
 

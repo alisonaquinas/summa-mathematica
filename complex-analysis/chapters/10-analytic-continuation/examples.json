@@ -37,5 +37,31 @@
     ],
     "answer": "Try polynomial approximation first.",
     "check": "This is an approximation theorem choice, not a claim that the Taylor series at one point reaches all of `K`."
+  },
+  {
+    "id": "ex:analytic-continuation-sqrt-chain",
+    "problem": "Track a branch of `sqrt z` from a disk around `1` along a half-turn around the origin.",
+    "setup": "Begin with the branch satisfying `sqrt(1)=1`.",
+    "steps": [
+      "Cover the upper semicircle by overlapping disks avoiding `0`.",
+      "On each overlap, choose the branch that agrees with the previous disk.",
+      "After a half-turn to `z=-1`, the continued value is `i`.",
+      "A full turn would return to `z=1` with value `-1`."
+    ],
+    "answer": "The half-turn continuation is consistent, but a full loop changes the branch.",
+    "check": "The obstruction is monodromy around the branch point `0`."
+  },
+  {
+    "id": "ex:analytic-continuation-mittag-ledger",
+    "problem": "State clean data for a meromorphic function with simple poles at the positive integers and residue `1/n^2` at `n`.",
+    "setup": "The pole set has no finite accumulation point.",
+    "steps": [
+      "List each pole location `n`.",
+      "Attach the principal part `(1/n^2)/(z-n)`.",
+      "Check discreteness of the set in `C`.",
+      "Allow holomorphic correction terms to make the infinite construction converge."
+    ],
+    "answer": "These are valid Mittag-Leffler data on the plane.",
+    "check": "The function is not unique because an entire function may be added."
   }
 ]

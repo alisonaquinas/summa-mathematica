@@ -3,7 +3,12 @@
     "id": "ex:complex-numbers-worked-check",
     "problem": "Compute `(2-i)(-1+3i)` and explain the geometry.\n>",
     "setup": "Rectangular multiplication gives `1+7i`; polar reasoning predicts moduli multiplying and arguments adding.\n>",
-    "steps": [],
+    "steps": [
+      "Multiply rectangularly: `2(-1)+2(3i)+(-i)(-1)+(-i)(3i)`.",
+      "Collect real and imaginary parts: `-2+6i+i+3=1+7i`.",
+      "Check geometry by comparing moduli: `|2-i|=sqrt(5)`, `|-1+3i|=sqrt(10)`, and `|1+7i|=sqrt(50)`.",
+      "Interpret the argument of the product as the sum of the two input arguments modulo `2 pi`."
+    ],
     "answer": "The product is `1+7i`.\n>",
     "check": "Its modulus is `sqrt(50)`, matching the geometric prediction."
   }

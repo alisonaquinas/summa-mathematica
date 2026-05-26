@@ -9,6 +9,11 @@
   "sources": [
     "complex-analysis-repo-derived"
   ],
+  "source_alignment": [
+    "docs/summa-complex-analysis-source-notes.md",
+    "docs/complex-analysis-source-notes.md",
+    "docs/complex-analysis-cross-index.md"
+  ],
   "chapters": [
     {
       "id": "01-complex-numbers",

@@ -1,6 +1,6 @@
 # Book test report — `complex-analysis`
 
-**Generated:** 2026-05-24T22:22:51+00:00
+**Generated:** 2026-05-26T13:50:40+00:00
 
 ## Gate A (build/render)
 
@@ -99,12 +99,7 @@ All checks passed.
 |--------|----------------|----------------------|----------------------|
 | complex-analysis-repo-derived | yes | yes | n/a |
 
-## Warnings
-- WARNING: no source-notes file found for family 'summa-complex-analysis' (expected summa-complex-analysis-source-notes.md); skipping load-bearing check
-
 All checks passed.
-
-WARNING: no source-notes file found for family 'summa-complex-analysis' (expected summa-complex-analysis-source-notes.md); skipping load-bearing check
 ```
 
 ## Aquinas Style

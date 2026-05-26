@@ -15,4 +15,7 @@
 | `analytic-continuation-worked-check` | clean-room worked example | Uses identity theorem on accumulating zeros with explicit interior-limit-point check. |
 | `analytic-continuation-log-monodromy` | clean-room worked example | Shows loop obstruction for logarithm and contrasts a slit-plane branch. |
 | `analytic-continuation-runge-choice` | clean-room worked example | Distinguishes polynomial from rational approximation by complement geometry. |
+| `analytic-continuation-sqrt-chain` | continuation-chain teaching lane | Tracks a germ along overlapping disks and records monodromy. |
+| `analytic-continuation-mittag-ledger` | construction theorem lane | Separates principal-part data from uniqueness and convergence corrections. |
+| Weierstrass and Riemann-surface paragraphs | advanced global alignment | Records the source-spine role of products and surfaces without reproducing restricted prose. |
 | `complex-analysis-analytic-continuation-test` | chapter verification gate | Requires germ, domain, overlap, existence, monodromy, and obstruction checks. |

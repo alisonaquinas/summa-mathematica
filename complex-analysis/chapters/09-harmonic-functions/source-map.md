@@ -13,4 +13,7 @@
 | `complex-analysis-poisson-view` | Dirichlet/Poisson lane | Poisson kernel and Fourier-mode examples are added. |
 | `harmonic-functions-worked-check` | clean-room worked example | Builds a conjugate by integrating CR equations. |
 | `harmonic-functions-poisson-mode` | clean-room worked example | Extends one Fourier mode harmonically into the disk. |
+| `harmonic-functions-mixed-poisson` | Dirichlet/Poisson teaching lane | Adds a multi-mode boundary-value computation beyond the original one-mode example. |
+| `harmonic-functions-log-obstruction` | topology/conjugate warning | Shows why global harmonic conjugates require domain checks. |
+| Physical application notes | Howell/Rainer alignment lane | Potential-flow and electrostatic interpretations are summarized as conceptual links only. |
 | `complex-analysis-harmonic-functions-test` | chapter verification gate | Requires CR, topology, and boundary-principle checks. |

@@ -1,5 +1,11 @@
 {
   "chapter": "12-complex-analysis-synthesis",
+  "dependencies": [
+    "thm:complex-analysis-cauchy-theorem-test",
+    "thm:complex-analysis-residues-test",
+    "thm:complex-analysis-conformal-maps-test",
+    "thm:complex-analysis-analytic-continuation-test"
+  ],
   "definitions": [
     {
       "id": "def:complex-analysis-complex-analysis-synthesis",
@@ -25,7 +31,13 @@
   "theorems": [
     {
       "id": "thm:complex-analysis-complex-analysis-synthesis-test",
-      "deps": []
+      "deps": [
+        "def:complex-analysis-complex-analysis-synthesis",
+        "def:complex-analysis-domain-singularity-inventory",
+        "def:complex-analysis-local-global-split",
+        "def:complex-analysis-method-selection",
+        "def:complex-analysis-verification-ledger"
+      ]
     }
   ],
   "exports": []

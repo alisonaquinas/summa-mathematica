@@ -65,6 +65,21 @@ The maximum principle follows from the mean value property. If a harmonic functi
 
 Schwarz reflection is a boundary symmetry principle. If a holomorphic function maps a boundary line segment into the real axis and is holomorphic on one side with adequate boundary regularity, reflection across that line can extend it. Harnack's inequality is the positive-harmonic companion: positive harmonic functions on a disk cannot oscillate arbitrarily between nearby interior points.
 
+### Boundary-Value Workflow
+
+For a disk Dirichlet problem, use this sequence.
+
+1. Expand the boundary data into Fourier modes.
+2. Extend `cos(n theta)` to `r^n cos(n theta)` and `sin(n theta)` to `r^n sin(n theta)`.
+3. Extend the constant mode unchanged.
+4. Add the extended modes and verify the boundary values as `r` approaches `1`.
+
+The Poisson kernel packages this Fourier-mode rule into one averaging formula. It is not just a formula to memorize: positivity of the kernel explains why boundary maxima control interior values, and the kernel integrates to `1`, so constants stay constant.
+
+Harmonic conjugates require topology. On a simply connected domain, a harmonic function has a harmonic conjugate when the CR one-form is closed. On a punctured domain, local conjugates can fail to glue. The function `u=log|z|` is harmonic on `C` minus `{0}` and locally has conjugate `arg z`, but no single-valued global argument exists on the punctured plane.
+
+Physical applications use the same mathematics. In potential flow, a harmonic potential and its harmonic conjugate form a complex potential; level curves of one family meet level curves of the other orthogonally. In electrostatics, prescribed boundary voltage is a Dirichlet problem. Conformal maps are useful because they move hard domains to standard ones while preserving harmonicity up to composition.
+
 ### Worked Example
 
 > [!example] Harmonic Functions worked check {#ex:harmonic-functions-worked-check}
@@ -88,6 +103,28 @@ Schwarz reflection is a boundary symmetry principle. If a holomorphic function m
 > **Answer.** The solution is `u(r e^{i theta})=r^3 cos(3 theta)`.
 > **Check.** This agrees with the Poisson integral for one Fourier mode.
 
+> [!example] Mixed Fourier boundary data {#ex:harmonic-functions-mixed-poisson}
+> **Problem.** Solve the disk Dirichlet problem with boundary data `2+3 cos(theta)-sin(2 theta)`.
+> **Setup.** Extend each Fourier mode separately.
+> **Steps.**
+> 1. The constant `2` stays `2`.
+> 2. The mode `3 cos(theta)` extends to `3r cos(theta)`.
+> 3. The mode `-sin(2 theta)` extends to `-r^2 sin(2 theta)`.
+> 4. Add the modes and check the limit as `r -> 1`.
+> **Answer.** `u(r e^{i theta})=2+3r cos(theta)-r^2 sin(2 theta)`.
+> **Check.** This function is a real linear combination of real and imaginary parts of holomorphic powers, hence harmonic.
+
+> [!example] Global conjugate obstruction {#ex:harmonic-functions-log-obstruction}
+> **Problem.** Explain why `u=log|z|` has local but not global conjugates on `C` minus `{0}`.
+> **Setup.** In polar form, a local conjugate is the argument `theta`.
+> **Steps.**
+> 1. On any slit domain avoiding one ray, choose a continuous argument.
+> 2. Then `log|z|+i arg z` is a local logarithm and is holomorphic.
+> 3. Going once around the origin changes `arg z` by `2 pi`.
+> 4. A single-valued conjugate cannot change value after returning to the same point.
+> **Answer.** The conjugate exists locally but not globally on the punctured plane.
+> **Check.** Removing a ray makes the domain simply connected and restores a branch.
+
 ### Chapter Test
 
 > [!thm] Harmonic Functions Test {#thm:complex-analysis-harmonic-functions-test}
@@ -107,6 +144,8 @@ Assuming a local conjugate is globally single-valued without checking the domain
 - boundary: What does the maximum principle suggest about interior peaks?
 - poisson: Extend boundary data `sin(2 theta)` harmonically into the unit disk.
 - uniqueness: Why do two disk harmonic functions with the same continuous boundary values agree?
+- mixed: Extend boundary data `1-2cos(theta)+4sin(3theta)` into the disk.
+- obstruction: Why does `log|z|` warn against assuming global harmonic conjugates?
 
 ## Replies
 

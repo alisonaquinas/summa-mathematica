@@ -23,5 +23,31 @@
     ],
     "answer": "The image lies in `Re w>0`; boundary points `|z|=1`, except `z=1`, map to `Re w=0`.",
     "check": "The pole is on the boundary, not inside the disk."
+  },
+  {
+    "id": "ex:conformal-maps-three-point-normalization",
+    "problem": "Find a Mobius map sending `-1, 1, i` to `0, infinity, 1`.",
+    "setup": "The zero and pole force the form `T(z)=lambda (z+1)/(z-1)`.",
+    "steps": [
+      "Use the condition `T(i)=1`.",
+      "Solve `lambda (i+1)/(i-1)=1`.",
+      "Compute `(i+1)/(i-1)=i`, so `lambda=-i`.",
+      "Verify the images of all three specified points."
+    ],
+    "answer": "`T(z)=-i(z+1)/(z-1)`.",
+    "check": "Three distinct point images determine the Mobius map."
+  },
+  {
+    "id": "ex:conformal-maps-wedge-square",
+    "problem": "Map the first quadrant conformally to the upper half-plane.",
+    "setup": "Use the power map `w=z^2` to double arguments.",
+    "steps": [
+      "In the first quadrant, `0<arg z<pi/2`.",
+      "Squaring gives `0<arg w<pi`.",
+      "Track the positive real boundary ray to the positive real axis.",
+      "Track the positive imaginary boundary ray to the negative real axis."
+    ],
+    "answer": "`w=z^2` maps the first quadrant to the upper half-plane.",
+    "check": "The critical point is the boundary vertex, not an interior point."
   }
 ]

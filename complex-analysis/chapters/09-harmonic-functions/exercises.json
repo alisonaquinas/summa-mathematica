@@ -47,6 +47,22 @@
       "prompt": "Why do two disk harmonic functions with the same continuous boundary values agree?",
       "originality_signature": "complex-harmonic-functions-dirichlet-uniqueness-original",
       "solution_anchor": "sol:harmonic-functions-dirichlet-uniqueness"
+    },
+    {
+      "type": "mixed",
+      "anchor": "exr:harmonic-functions-mixed-boundary",
+      "difficulty": "medium",
+      "prompt": "Extend boundary data `1-2cos(theta)+4sin(3theta)` into the disk.",
+      "originality_signature": "complex-harmonic-functions-mixed-boundary-original",
+      "solution_anchor": "sol:harmonic-functions-mixed-boundary"
+    },
+    {
+      "type": "obstruction",
+      "anchor": "exr:harmonic-functions-log-global",
+      "difficulty": "challenge",
+      "prompt": "Why does `log|z|` warn against assuming global harmonic conjugates?",
+      "originality_signature": "complex-harmonic-functions-log-global-original",
+      "solution_anchor": "sol:harmonic-functions-log-global"
     }
   ],
   "solutions": [
@@ -79,6 +95,16 @@
       "anchor": "sol:harmonic-functions-dirichlet-uniqueness",
       "exercise_anchor": "exr:harmonic-functions-dirichlet-uniqueness",
       "solution": "Subtract the two functions. The difference is harmonic and has zero boundary values. By the maximum and minimum principles, the difference is both at most zero and at least zero inside, so it is identically zero."
+    },
+    {
+      "anchor": "sol:harmonic-functions-mixed-boundary",
+      "exercise_anchor": "exr:harmonic-functions-mixed-boundary",
+      "solution": "Extend mode by mode: the constant stays `1`, `-2cos(theta)` becomes `-2r cos(theta)`, and `4sin(3theta)` becomes `4r^3 sin(3theta)`. Thus `u=1-2r cos(theta)+4r^3 sin(3theta)`."
+    },
+    {
+      "anchor": "sol:harmonic-functions-log-global",
+      "exercise_anchor": "exr:harmonic-functions-log-global",
+      "solution": "The function `log|z|` is harmonic on the punctured plane, and locally its conjugate is `arg z`. Around a loop enclosing `0`, the argument changes by `2 pi`, so no single-valued global conjugate exists on `C` minus `{0}`."
     }
   ]
 }

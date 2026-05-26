@@ -1,5 +1,9 @@
 {
   "chapter": "10-analytic-continuation",
+  "dependencies": [
+    "def:complex-analysis-analytic-function",
+    "def:complex-analysis-complex-neighborhood"
+  ],
   "definitions": [
     {
       "id": "def:complex-analysis-analytic-continuation",
@@ -25,7 +29,13 @@
   "theorems": [
     {
       "id": "thm:complex-analysis-analytic-continuation-test",
-      "deps": []
+      "deps": [
+        "def:complex-analysis-analytic-continuation",
+        "def:complex-analysis-identity-theorem",
+        "def:complex-analysis-continuation-chain",
+        "def:complex-analysis-branch-cut",
+        "def:complex-analysis-monodromy-warning"
+      ]
     }
   ],
   "exports": []

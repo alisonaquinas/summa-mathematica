@@ -1,5 +1,9 @@
 {
   "chapter": "09-harmonic-functions",
+  "dependencies": [
+    "def:complex-analysis-cauchy-riemann-equations",
+    "def:complex-analysis-conformal-maps"
+  ],
   "definitions": [
     {
       "id": "def:complex-analysis-harmonic-functions",
@@ -25,7 +29,13 @@
   "theorems": [
     {
       "id": "thm:complex-analysis-harmonic-functions-test",
-      "deps": []
+      "deps": [
+        "def:complex-analysis-harmonic-functions",
+        "def:complex-analysis-harmonic-conjugate",
+        "def:complex-analysis-laplace-equation",
+        "def:complex-analysis-mean-value-property",
+        "def:complex-analysis-poisson-view"
+      ]
     }
   ],
   "exports": []

@@ -47,6 +47,22 @@
       "prompt": "Describe the data needed to prescribe simple poles and residues of a meromorphic function.",
       "originality_signature": "complex-analytic-continuation-mittag-leffler-data-original",
       "solution_anchor": "sol:analytic-continuation-mittag-leffler-data"
+    },
+    {
+      "type": "sheet",
+      "anchor": "exr:analytic-continuation-sqrt-sheets",
+      "difficulty": "medium",
+      "prompt": "Explain how the two sheets of `sqrt z` remove the sign change from one circuit around `0`.",
+      "originality_signature": "complex-analytic-continuation-sqrt-sheets-original",
+      "solution_anchor": "sol:analytic-continuation-sqrt-sheets"
+    },
+    {
+      "type": "products",
+      "anchor": "exr:analytic-continuation-product-factors",
+      "difficulty": "challenge",
+      "prompt": "Why does an infinite prescribed zero set require convergence factors?",
+      "originality_signature": "complex-analytic-continuation-product-factors-original",
+      "solution_anchor": "sol:analytic-continuation-product-factors"
     }
   ],
   "solutions": [
@@ -79,6 +95,16 @@
       "anchor": "sol:analytic-continuation-mittag-leffler-data",
       "exercise_anchor": "exr:analytic-continuation-mittag-leffler-data",
       "solution": "Specify a discrete set of pole locations with no interior accumulation and a principal part at each location. For simple poles this means the point `a_k` and coefficient `r_k/(z-a_k)`. Mittag-Leffler then asks for a meromorphic function whose principal parts match those data, after adding holomorphic correction terms to ensure convergence."
+    },
+    {
+      "anchor": "sol:analytic-continuation-sqrt-sheets",
+      "exercise_anchor": "exr:analytic-continuation-sqrt-sheets",
+      "solution": "On the punctured plane, one loop around `0` changes `sqrt z` to `-sqrt z`. The two-sheeted surface records the second value on a different sheet; after one loop the lifted path lands on the other sheet, and after two loops it returns. The function is single-valued on the surface, not on the base punctured plane."
+    },
+    {
+      "anchor": "sol:analytic-continuation-product-factors",
+      "exercise_anchor": "exr:analytic-continuation-product-factors",
+      "solution": "A finite zero set can be represented by a finite product. An infinite product may diverge or converge to zero everywhere unless each factor is corrected to approach `1` fast enough on compact sets. Weierstrass factors supply that convergence control."
     }
   ]
 }

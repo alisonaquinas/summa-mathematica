@@ -13,4 +13,6 @@
 | `complex-analysis-taylor-series` | zero and identity bridge | Coefficients, zero order, and identity consequences are included. |
 | `power-series-worked-check` | clean-room worked example | Radius computation via ratio test. |
 | `power-series-zero-order` | clean-room worked example | Taylor expansion determines zero order. |
+| `power-series-boundary-cases` | source-spine teaching gap repair | Boundary behavior is separated from radius, matching Beck Ch 7 and Howell-Mathews Chs 4/7. |
+| `power-series-laurent-preview` | Taylor-to-Laurent bridge | Punctured-disk expansion prepares the Laurent and residue chapters without copying external examples. |
 | `complex-analysis-power-series-test` | chapter verification gate | Requires convergence disk before calculus or representation use. |

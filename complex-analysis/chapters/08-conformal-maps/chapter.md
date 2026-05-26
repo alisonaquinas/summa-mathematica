@@ -64,6 +64,23 @@ Critical points control local geometry. If `f'(a)=0`, the map may multiply angle
 
 Riemann mapping gives the background principle: every proper simply connected plane domain, except the whole plane, is conformally equivalent to the unit disk. The theorem is an existence result; explicit maps still require boundary correspondence, symmetry, Mobius normalization, or special functions such as Joukowski and Schwarz-Christoffel maps.
 
+### Mapping Repertoire
+
+A conformal-mapping solution should name which reusable map is doing the work.
+
+- **Translations and rotations** move centers and align axes without changing angles.
+- **Dilations** normalize radii or distances.
+- **Powers** open or close wedges: `z^alpha` changes angles by the factor `alpha` where a branch is chosen.
+- **Exponentials and logarithms** trade strips, annuli, and punctured domains.
+- **Mobius maps** move lines and circles, especially disk and half-plane boundaries.
+
+For a Mobius map, three point correspondences determine the map. A practical construction is to send the three source points to `0,1,infty`, do the same with the three target points, and compose one normalization with the inverse of the other. This is safer than guessing coefficients in `(az+b)/(cz+d)`.
+
+Line and circle images can be checked without drawing. A generalized circle is described by an equation of the form
+`A|z|^2+Bz+bar(B)bar(z)+C=0` with real `A,C`. Substituting a Mobius inverse gives another equation of the same form, unless one point is sent to infinity, in which case a circle may become a line.
+
+Applications often combine conformal and harmonic ideas. The Joukowski map `w=z+1/z` folds circles into airfoil-like curves and maps exterior regions in potential-flow models. Schwarz-Christoffel maps send the upper half-plane to polygonal domains by prescribing boundary turning angles. In this book they are orientation tools: use them to recognize which theorem supplies an existence or modeling principle, not as a demand to integrate every formula by hand.
+
 ### Worked Example
 
 > [!example] Conformal Maps worked check {#ex:conformal-maps-worked-check}
@@ -87,6 +104,28 @@ Riemann mapping gives the background principle: every proper simply connected pl
 > **Answer.** The image lies in `Re w>0`; boundary points `|z|=1`, except `z=1`, map to `Re w=0`.
 > **Check.** The pole is on the boundary, not inside the disk.
 
+> [!example] Three point Mobius normalization {#ex:conformal-maps-three-point-normalization}
+> **Problem.** Find a Mobius map sending `-1, 1, i` to `0, infinity, 1`.
+> **Setup.** The first two target values force a zero at `-1` and a pole at `1`, so start with `T(z)=lambda (z+1)/(z-1)`.
+> **Steps.**
+> 1. Impose `T(i)=1`.
+> 2. Solve `lambda (i+1)/(i-1)=1`.
+> 3. Since `(i+1)/(i-1)=i`, choose `lambda=-i`.
+> 4. Check `T(-1)=0`, `T(1)=infinity`, and `T(i)=1`.
+> **Answer.** `T(z)=-i(z+1)/(z-1)`.
+> **Check.** The three source points are distinct, so the normalization determines the Mobius map.
+
+> [!example] Wedge to half-plane {#ex:conformal-maps-wedge-square}
+> **Problem.** Map the first quadrant conformally to the upper half-plane.
+> **Setup.** Squaring doubles arguments.
+> **Steps.**
+> 1. Points in the first quadrant have `0<arg z<pi/2`.
+> 2. Under `w=z^2`, arguments satisfy `0<arg w<pi`.
+> 3. The positive real boundary ray maps to the positive real axis.
+> 4. The positive imaginary boundary ray maps to the negative real axis.
+> **Answer.** `w=z^2` maps the first quadrant to the upper half-plane, conformally away from the vertex.
+> **Check.** The derivative vanishes at the vertex `0`, which is a boundary point rather than an interior point of the open quadrant.
+
 ### Chapter Test
 
 > [!thm] Conformal Maps Test {#thm:complex-analysis-conformal-maps-test}
@@ -106,6 +145,8 @@ Calling a holomorphic map conformal at a critical point ignores the nonzero deri
 - boundary: What must be checked for a disk-to-half-plane claim?
 - cayley: Verify that `(z-i)/(z+i)` maps the upper half-plane to the unit disk.
 - normalization: Why do three boundary point images determine a Mobius map?
+- repertoire: Which standard map turns a vertical strip into an annulus?
+- wedge: Map the sector `0<arg z<pi/3` to the upper half-plane.
 
 ## Replies
 

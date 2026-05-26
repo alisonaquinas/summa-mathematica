@@ -13,4 +13,7 @@
 | `complex-analysis-disk-halfplane-map` | standard maps lane | Cayley transform is worked through by real-part calculation. |
 | `conformal-maps-worked-check` | clean-room worked example | Uses the derivative test for `z^2`. |
 | `conformal-maps-cayley` | clean-room worked example | Verifies disk-to-right-half-plane mapping and boundary behavior. |
+| `conformal-maps-three-point-normalization` | Mobius construction lane | Supplies end-to-end three-point normalization requested by the audit. |
+| `conformal-maps-wedge-square` | standard map repertoire | Uses a power map to convert a sector to a half-plane. |
+| Joukowski and Schwarz-Christoffel context | application boundary lane | Named as orientation/application tools only; no restricted source examples are copied. |
 | `complex-analysis-conformal-maps-test` | chapter verification gate | Requires holomorphicity, nonzero derivative, boundary, and pole checks. |

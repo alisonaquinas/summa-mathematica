@@ -3,7 +3,12 @@
     "id": "ex:contour-integration-worked-check",
     "problem": "Compute `int_gamma z dz` along the segment from `0` to `1+i`.\n>",
     "setup": "Use `gamma(t)=t(1+i)` for `0<=t<=1`.\n>",
-    "steps": [],
+    "steps": [
+      "Parameterize the segment by `gamma(t)=t(1+i)` for `0<=t<=1`.",
+      "Differentiate the path: `gamma'(t)=1+i`.",
+      "Substitute into the contour integral: `int_0^1 t(1+i)(1+i) dt`.",
+      "Compute `(1+i)^2=2i`, so the integral is `int_0^1 2it dt=i`."
+    ],
     "answer": "The integral is `i`.\n>",
     "check": "The primitive `z^2/2` gives the same endpoint difference."
   }

@@ -1,5 +1,9 @@
 {
   "chapter": "06-cauchy-theorem",
+  "dependencies": [
+    "def:complex-analysis-contour-integration",
+    "def:complex-analysis-holomorphic-functions"
+  ],
   "definitions": [
     {
       "id": "def:complex-analysis-cauchy-theorem",
@@ -25,7 +29,13 @@
   "theorems": [
     {
       "id": "thm:complex-analysis-cauchy-theorem-test",
-      "deps": []
+      "deps": [
+        "def:complex-analysis-cauchy-theorem",
+        "def:complex-analysis-simply-connected-domain",
+        "def:complex-analysis-cauchy-integral-formula",
+        "def:complex-analysis-contour-deformation",
+        "def:complex-analysis-primitive-domain"
+      ]
     }
   ],
   "exports": []

@@ -1,5 +1,9 @@
 {
   "chapter": "04-power-series",
+  "dependencies": [
+    "def:complex-analysis-holomorphic-functions",
+    "def:complex-analysis-domain"
+  ],
   "definitions": [
     {
       "id": "def:complex-analysis-power-series",
@@ -25,7 +29,13 @@
   "theorems": [
     {
       "id": "thm:complex-analysis-power-series-test",
-      "deps": []
+      "deps": [
+        "def:complex-analysis-power-series",
+        "def:complex-analysis-radius-convergence",
+        "def:complex-analysis-analytic-function",
+        "def:complex-analysis-termwise-calculus",
+        "def:complex-analysis-taylor-series"
+      ]
     }
   ],
   "exports": []

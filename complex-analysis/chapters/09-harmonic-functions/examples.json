@@ -23,5 +23,31 @@
     ],
     "answer": "The solution is `u(r e^{i theta})=r^3 cos(3 theta)`.",
     "check": "This agrees with the Poisson integral for one Fourier mode."
+  },
+  {
+    "id": "ex:harmonic-functions-mixed-poisson",
+    "problem": "Solve the disk Dirichlet problem with boundary data `2+3 cos(theta)-sin(2 theta)`.",
+    "setup": "Extend each Fourier mode separately.",
+    "steps": [
+      "Keep the constant mode as `2`.",
+      "Extend `3 cos(theta)` to `3r cos(theta)`.",
+      "Extend `-sin(2 theta)` to `-r^2 sin(2 theta)`.",
+      "Add the modes and check the boundary limit at `r=1`."
+    ],
+    "answer": "`u(r e^{i theta})=2+3r cos(theta)-r^2 sin(2 theta)`.",
+    "check": "The summands are real or imaginary parts of holomorphic powers."
+  },
+  {
+    "id": "ex:harmonic-functions-log-obstruction",
+    "problem": "Explain why `u=log|z|` has local but not global conjugates on `C` minus `{0}`.",
+    "setup": "A local conjugate is a choice of argument.",
+    "steps": [
+      "Choose a continuous argument on a slit domain.",
+      "Observe that `log|z|+i arg z` is a local logarithm.",
+      "Continue the argument around one full loop about `0`.",
+      "Note that the value changes by `2 pi`, so it is not single-valued."
+    ],
+    "answer": "The conjugate exists locally but not globally on the punctured plane.",
+    "check": "The obstruction disappears on a simply connected slit domain."
   }
 ]

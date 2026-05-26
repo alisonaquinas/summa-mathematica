@@ -23,5 +23,31 @@
     ],
     "answer": "The zero has order `2`.",
     "check": "This is a Taylor argument inside the disk where the series represents the function, here all of `C`."
+  },
+  {
+    "id": "ex:power-series-boundary-cases",
+    "problem": "Compare boundary behavior for `sum z^n/n` and `sum z^n/n^2`.",
+    "setup": "Both have radius `1` by the root test because `n^(1/n)` and `(n^2)^(1/n)` tend to `1`.",
+    "steps": [
+      "At `z=1`, compare `sum 1/n` with `sum 1/n^2`.",
+      "At `z=-1`, use the alternating test on `sum (-1)^n/n`.",
+      "For `sum z^n/n^2`, use absolute convergence on `|z|=1`.",
+      "Record that a radius statement alone does not settle boundary points."
+    ],
+    "answer": "The two series have the same radius but different boundary behavior.",
+    "check": "Each boundary point produces a separate numerical series."
+  },
+  {
+    "id": "ex:power-series-laurent-preview",
+    "problem": "Expand `1/(z(1-z))` on `0<|z|<1`.",
+    "setup": "Use the geometric expansion for `1/(1-z)` and then multiply by `1/z`.",
+    "steps": [
+      "Write `1/(1-z)=sum_{n>=0} z^n` for `|z|<1`.",
+      "Multiply every term by `z^{-1}`.",
+      "Get `z^{-1}+1+z+z^2+...` on the punctured disk.",
+      "Read the coefficient of `z^{-1}` as the residue for the later chapter."
+    ],
+    "answer": "The Laurent expansion is `z^{-1}+sum_{n>=0}z^n`.",
+    "check": "The annulus condition excludes the singular center."
   }
 ]

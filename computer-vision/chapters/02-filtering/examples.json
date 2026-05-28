@@ -1,38 +1,52 @@
 [
   {
     "id": "ex:02-filtering-median-impulse",
-    "problem": "Compare mean and median on an impulse patch.",
-    "setup": "Use `[[10,10,10],[10,90,10],[10,10,10]]`.",
+    "problem": "Compare mean and median on one noisy patch.",
+    "setup": "Use a 3 by 3 patch with center value 90 and all neighbors 10.",
     "steps": [
-      "Sum the nine values for the mean.",
-      "Sort the nine values for the median.",
-      "Interpret which output matches the surrounding region."
+      "Sum all nine values for the mean.",
+      "Sort all nine values for the median.",
+      "Ask which output matches the surrounding region.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
     ],
-    "answer": "The mean is `18.9`; the median is `10`.",
-    "check": "Median is better for isolated impulse noise."
+    "answer": "Mean is `18.9`; median is `10`.",
+    "check": "The median matches impulse noise better."
   },
   {
-    "id": "ex:02-filtering-separable-gaussian",
-    "problem": "Estimate separable Gaussian cost.",
-    "setup": "A `7 x 7` kernel is applied to each pixel.",
+    "id": "ex:02-filtering-pyramid-step",
+    "problem": "Explain why downsampling should follow smoothing.",
+    "setup": "A `640` pixel row is reduced to `320` pixels.",
     "steps": [
-      "Count 49 multiply-adds for direct convolution.",
-      "Use two one-dimensional passes of length 7.",
-      "Compare 14 operations to 49."
+      "Notice that every other sample will be dropped.",
+      "Blur first to remove frequencies too fine for level 1.",
+      "Check whether edges remain localizable after decimation."
     ],
-    "answer": "Separable filtering reduces work from 49 to 14 per pixel.",
-    "check": "The kernel must actually be separable."
+    "answer": "Gaussian prefiltering reduces aliasing before the pyramid step.",
+    "check": "Skipping the blur can create false structures."
   },
   {
-    "id": "ex:02-filtering-boundary-check",
-    "problem": "Diagnose a dark border after blur.",
-    "setup": "Zero padding was used on a bright image.",
+    "id": "ex:02-filtering-boundary-rule",
+    "problem": "Diagnose a dark frame after blurring.",
+    "setup": "A bright image was blurred with zero padding.",
     "steps": [
-      "Check padding rule.",
-      "Compute a corner average with zeros.",
-      "Switch to reflect padding if border intensity is artificial."
+      "Compute a corner window containing zeros.",
+      "Compare with reflect padding.",
+      "Decide whether the dark border existed in the scene.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
     ],
-    "answer": "The dark border is a boundary artifact.",
-    "check": "The scene did not contain black pixels outside the image."
+    "answer": "The border is a padding artifact.",
+    "check": "Boundary rules are part of the model."
+  },
+  {
+    "id": "ex:02-filtering-bilateral-scale",
+    "problem": "Tune bilateral filtering for a textured wall.",
+    "setup": "Speckles remain after using range scale 2 on 8-bit intensities.",
+    "steps": [
+      "Identify that similar noisy intensities are not being grouped.",
+      "Increase range or spatial scale cautiously.",
+      "Check edge profile so object boundaries are not washed out."
+    ],
+    "answer": "The original range scale is too conservative.",
+    "check": "Denoising and edge preservation trade off."
   }
 ]

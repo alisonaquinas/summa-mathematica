@@ -1,38 +1,51 @@
 [
   {
-    "id": "ex:01-image-formation-project-depth",
-    "problem": "Project two points at different depths.",
-    "setup": "Use the table above with the same lateral world offset and two depths.",
+    "id": "ex:01-image-formation-projection-ladder",
+    "problem": "Run a 3D point through the projection ladder.",
+    "setup": "Use `X=(0.24,0.12,3.0)`, `fx=900`, `fy=880`, `cx=320`, `cy=240`, and `k1=-0.15`.",
     "steps": [
-      "Divide `X` and `Y` by `Z` for each point.",
-      "Multiply by focal length and add the principal point.",
-      "Compare the resulting pixel offsets from `(320,240)`."
+      "Divide by depth to get `(0.08,0.04)`.",
+      "Compute `r^2=0.008` and radial factor `0.9988`.",
+      "Apply intrinsics and compare with the artifact table."
     ],
-    "answer": "The nearer point lands at `(400,280)` and the farther point lands at `(360,260)`.",
-    "check": "Pixel displacement changes with depth, not just lateral world distance."
+    "answer": "The pixel is about `(391.9,275.2)` after the tiny distortion correction.",
+    "check": "The method exposes the frame where every number enters."
   },
   {
-    "id": "ex:01-image-formation-distortion-residual",
-    "problem": "Interpret radial distortion.",
-    "setup": "A corner at normalized radius `r=0.8` uses `k1=-0.20`.",
+    "id": "ex:01-image-formation-distortion-pattern",
+    "problem": "Diagnose a corner residual pattern.",
+    "setup": "Three residuals are `(1,-1)`, `(-7,-4)`, and `(7,-4)`.",
     "steps": [
-      "Compute radial factor `1+k1 r^2`.",
-      "Multiply the normalized coordinate by that factor.",
-      "Check whether residuals grow toward image corners."
+      "Compare center and corner magnitudes.",
+      "Notice that opposite corners bend in opposite horizontal directions.",
+      "Prefer a distortion or calibration-coverage explanation over random noise."
     ],
-    "answer": "The factor is `1-0.20*0.64=0.872`; corners move inward.",
-    "check": "A center-only residual check can miss lens distortion."
+    "answer": "The pattern suggests an underfit distortion model.",
+    "check": "Average residual alone would hide the spatial pattern."
   },
   {
-    "id": "ex:01-image-formation-sensor-failure",
-    "problem": "Diagnose aliasing in a striped target.",
-    "setup": "A fine stripe pattern is sampled by a low-resolution sensor.",
+    "id": "ex:01-image-formation-demosaic-artifact",
+    "problem": "Explain why a red edge can shift after demosaicing.",
+    "setup": "Use a 2 by 2 Bayer tile with one red sample at pixel `(1,0)` and blue at `(0,1)`.",
     "steps": [
-      "Compare stripe frequency with sampling density.",
-      "Look for alternating false bands.",
-      "Repair with optics, sampling, or low-pass filtering."
+      "Mark which color is actually sampled at each pixel.",
+      "Interpolate missing colors from neighbors.",
+      "Check whether the edge exists in one channel before interpolation."
     ],
-    "answer": "The image can show a false low-frequency pattern.",
-    "check": "The artifact comes from sampling, not scene geometry."
+    "answer": "A color edge can be partly interpolation-created.",
+    "check": "Photometric evidence needs the sensor model."
+  },
+  {
+    "id": "ex:01-image-formation-aliasing-check",
+    "problem": "Audit a striped calibration target.",
+    "setup": "A stripe period is 2.4 pixels in a phone image.",
+    "steps": [
+      "Compare pattern frequency with sampling density.",
+      "Look for moire or false low-frequency bands.",
+      "Repair by changing distance, focus, resolution, or prefiltering.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
+    ],
+    "answer": "The false bands are sampling artifacts.",
+    "check": "Do not explain aliasing with scene geometry."
   }
 ]

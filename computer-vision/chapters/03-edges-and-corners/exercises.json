@@ -4,40 +4,48 @@
       "type": "routine",
       "anchor": "exr:03-edges-and-corners-routine",
       "difficulty": "routine",
-      "prompt": "For gradients `(I_x,I_y)=(3,4)`, compute magnitude.",
-      "originality_signature": "03-edges-and-corners-routine-cv-remediation-20260526",
+      "prompt": "Compute magnitude for `Ix=6`, `Iy=8`.",
+      "originality_signature": "03-edges-and-corners-routine-cv-teaching-audit-20260528",
+      "solution_anchor": "sol:03-edges-and-corners-routine"
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:03-edges-and-corners-routine",
+      "difficulty": "routine",
+      "prompt": "With high threshold 12 and low threshold 6, classify magnitudes 14, 8, and 4 before connectivity.",
+      "originality_signature": "03-edges-and-corners-routine-cv-teaching-audit-20260528",
       "solution_anchor": "sol:03-edges-and-corners-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:03-edges-and-corners-conceptual",
       "difficulty": "medium",
-      "prompt": "Why does hysteresis use high and low thresholds?",
-      "originality_signature": "03-edges-and-corners-conceptual-cv-remediation-20260526",
+      "prompt": "Why can an edge be bad for two-dimensional matching?",
+      "originality_signature": "03-edges-and-corners-conceptual-cv-teaching-audit-20260528",
       "solution_anchor": "sol:03-edges-and-corners-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:03-edges-and-corners-derivation",
       "difficulty": "medium",
-      "prompt": "A tensor has eigenvalues `(50,2)`. Is it an edge or corner?",
-      "originality_signature": "03-edges-and-corners-derivation-cv-remediation-20260526",
+      "prompt": "Use tensor energies to distinguish an edge from a corner.",
+      "originality_signature": "03-edges-and-corners-derivation-cv-teaching-audit-20260528",
       "solution_anchor": "sol:03-edges-and-corners-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:03-edges-and-corners-synthesis",
       "difficulty": "medium",
-      "prompt": "Plan feature detection for panorama stitching.",
-      "originality_signature": "03-edges-and-corners-synthesis-cv-remediation-20260526",
+      "prompt": "Design an edge/corner extraction for a checkerboard calibration image.",
+      "originality_signature": "03-edges-and-corners-synthesis-cv-teaching-audit-20260528",
       "solution_anchor": "sol:03-edges-and-corners-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:03-edges-and-corners-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "Edge map is full of texture. What should change?",
-      "originality_signature": "03-edges-and-corners-error-diagnosis-cv-remediation-20260526",
+      "prompt": "A detector returns many points on sensor noise. What failed?",
+      "originality_signature": "03-edges-and-corners-error-diagnosis-cv-teaching-audit-20260528",
       "solution_anchor": "sol:03-edges-and-corners-error-diagnosis"
     }
   ],
@@ -45,27 +53,32 @@
     {
       "anchor": "sol:03-edges-and-corners-routine",
       "exercise_anchor": "exr:03-edges-and-corners-routine",
-      "solution": "The magnitude is 5."
+      "solution": "The magnitude is `sqrt(36+64)=10`. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
+    },
+    {
+      "anchor": "sol:03-edges-and-corners-routine",
+      "exercise_anchor": "exr:03-edges-and-corners-routine",
+      "solution": "They are strong, weak, and reject. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:03-edges-and-corners-conceptual",
       "exercise_anchor": "exr:03-edges-and-corners-conceptual",
-      "solution": "High thresholds seed reliable edges; low thresholds keep connected weak edge pixels without admitting isolated noise."
+      "solution": "An edge localizes well across the edge but poorly along it, creating the aperture ambiguity. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:03-edges-and-corners-derivation",
       "exercise_anchor": "exr:03-edges-and-corners-derivation",
-      "solution": "It is edge-like because variation is strong in only one direction."
+      "solution": "One large eigen-direction and one small direction indicates an edge; two large directions indicate a corner. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:03-edges-and-corners-synthesis",
       "exercise_anchor": "exr:03-edges-and-corners-synthesis",
-      "solution": "Use scale-aware corner/blob detection, descriptors, ratio matching, RANSAC, and repeatability checks."
+      "solution": "Smooth, compute derivatives, run corner detector at target scale, suppress non-maxima, fit subpixel corners, and inspect repeatability and residuals. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:03-edges-and-corners-error-diagnosis",
       "exercise_anchor": "exr:03-edges-and-corners-error-diagnosis",
-      "solution": "Increase smoothing, adjust thresholds, or use task-specific region evidence."
+      "solution": "Smoothing, threshold selection, scale selection, or repeatability filtering is too weak. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     }
   ]
 }

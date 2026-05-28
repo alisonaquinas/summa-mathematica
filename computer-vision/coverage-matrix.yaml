@@ -5,141 +5,169 @@ sources:
 topics:
 - id: topic-image-formation
   source: computer-vision-repo-derived
-  source_note: Repo-owned source note covers Image Formation with Szeliski/PCV/photogrammetry boundary checks.
+  source_note: Post-2026-05-28 repo-owned note covers Image Formation with concrete visual/data artifacts and boundary-only Szeliski/PCV/photogrammetry checks.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
   - 01-image-formation#def:computer-vision-image-formation
   - 01-image-formation#def:image-formation-workflow
+  - 01-image-formation#def:image-formation-artifact
   - 01-image-formation#thm:computer-vision-image-formation-test
+  - 01-image-formation#thm:image-formation-pipeline-test
 - id: topic-filtering
   source: computer-vision-repo-derived
-  source_note: Repo-owned source note covers Filtering with Szeliski/PCV/photogrammetry boundary checks.
+  source_note: Post-2026-05-28 repo-owned note covers Filtering with concrete visual/data artifacts and boundary-only Szeliski/PCV/photogrammetry checks.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
   - 02-filtering#def:computer-vision-filtering
   - 02-filtering#def:filtering-workflow
+  - 02-filtering#def:filtering-artifact
   - 02-filtering#thm:computer-vision-filtering-test
+  - 02-filtering#thm:filtering-pipeline-test
 - id: topic-edges-and-corners
   source: computer-vision-repo-derived
-  source_note: Repo-owned source note covers Edges And Corners with Szeliski/PCV/photogrammetry boundary checks.
+  source_note: Post-2026-05-28 repo-owned note covers Edges And Corners with concrete visual/data artifacts and boundary-only Szeliski/PCV/photogrammetry checks.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
   - 03-edges-and-corners#def:computer-vision-edges-and-corners
   - 03-edges-and-corners#def:edges-and-corners-workflow
+  - 03-edges-and-corners#def:edges-and-corners-artifact
   - 03-edges-and-corners#thm:computer-vision-edges-and-corners-test
+  - 03-edges-and-corners#thm:edges-and-corners-pipeline-test
 - id: topic-feature-descriptors
   source: computer-vision-repo-derived
-  source_note: Repo-owned source note covers Feature Descriptors with Szeliski/PCV/photogrammetry boundary checks.
+  source_note: Post-2026-05-28 repo-owned note covers Feature Descriptors with concrete visual/data artifacts and boundary-only Szeliski/PCV/photogrammetry checks.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
   - 04-feature-descriptors#def:computer-vision-feature-descriptors
   - 04-feature-descriptors#def:feature-descriptors-workflow
+  - 04-feature-descriptors#def:feature-descriptors-artifact
   - 04-feature-descriptors#thm:computer-vision-feature-descriptors-test
+  - 04-feature-descriptors#thm:feature-descriptors-pipeline-test
 - id: topic-geometry-and-calibration
   source: computer-vision-repo-derived
-  source_note: Repo-owned source note covers Geometry And Calibration with Szeliski/PCV/photogrammetry boundary checks.
+  source_note: Post-2026-05-28 repo-owned note covers Geometry And Calibration with concrete visual/data artifacts and boundary-only Szeliski/PCV/photogrammetry checks.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
   - 05-geometry-and-calibration#def:computer-vision-geometry-and-calibration
   - 05-geometry-and-calibration#def:geometry-and-calibration-workflow
+  - 05-geometry-and-calibration#def:geometry-and-calibration-artifact
   - 05-geometry-and-calibration#thm:computer-vision-geometry-and-calibration-test
+  - 05-geometry-and-calibration#thm:geometry-and-calibration-pipeline-test
 - id: topic-stereo
   source: computer-vision-repo-derived
-  source_note: Repo-owned source note covers Stereo with Szeliski/PCV/photogrammetry boundary checks.
+  source_note: Post-2026-05-28 repo-owned note covers Stereo with concrete visual/data artifacts and boundary-only Szeliski/PCV/photogrammetry checks.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
   - 06-stereo#def:computer-vision-stereo
   - 06-stereo#def:stereo-workflow
+  - 06-stereo#def:stereo-artifact
   - 06-stereo#thm:computer-vision-stereo-test
+  - 06-stereo#thm:stereo-pipeline-test
 - id: topic-motion
   source: computer-vision-repo-derived
-  source_note: Repo-owned source note covers Motion with Szeliski/PCV/photogrammetry boundary checks.
+  source_note: Post-2026-05-28 repo-owned note covers Motion with concrete visual/data artifacts and boundary-only Szeliski/PCV/photogrammetry checks.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
   - 07-motion#def:computer-vision-motion
   - 07-motion#def:motion-workflow
+  - 07-motion#def:motion-artifact
   - 07-motion#thm:computer-vision-motion-test
+  - 07-motion#thm:motion-pipeline-test
 - id: topic-segmentation
   source: computer-vision-repo-derived
-  source_note: Repo-owned source note covers Segmentation with Szeliski/PCV/photogrammetry boundary checks.
+  source_note: Post-2026-05-28 repo-owned note covers Segmentation with concrete visual/data artifacts and boundary-only Szeliski/PCV/photogrammetry checks.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
   - 08-segmentation#def:computer-vision-segmentation
   - 08-segmentation#def:segmentation-workflow
+  - 08-segmentation#def:segmentation-artifact
   - 08-segmentation#thm:computer-vision-segmentation-test
+  - 08-segmentation#thm:segmentation-pipeline-test
 - id: topic-object-recognition
   source: computer-vision-repo-derived
-  source_note: Repo-owned source note covers Object Recognition with Szeliski/PCV/photogrammetry boundary checks.
+  source_note: Post-2026-05-28 repo-owned note covers Object Recognition with concrete visual/data artifacts and boundary-only Szeliski/PCV/photogrammetry checks.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
   - 09-object-recognition#def:computer-vision-object-recognition
   - 09-object-recognition#def:object-recognition-workflow
+  - 09-object-recognition#def:object-recognition-artifact
   - 09-object-recognition#thm:computer-vision-object-recognition-test
+  - 09-object-recognition#thm:object-recognition-pipeline-test
 - id: topic-deep-vision
   source: computer-vision-repo-derived
-  source_note: Repo-owned source note covers Deep Vision with Szeliski/PCV/photogrammetry boundary checks.
+  source_note: Post-2026-05-28 repo-owned note covers Deep Vision with concrete visual/data artifacts and boundary-only Szeliski/PCV/photogrammetry checks.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
   - 10-deep-vision#def:computer-vision-deep-vision
   - 10-deep-vision#def:deep-vision-workflow
+  - 10-deep-vision#def:deep-vision-artifact
   - 10-deep-vision#thm:computer-vision-deep-vision-test
+  - 10-deep-vision#thm:deep-vision-pipeline-test
 - id: topic-detection
   source: computer-vision-repo-derived
-  source_note: Repo-owned source note covers Detection with Szeliski/PCV/photogrammetry boundary checks.
+  source_note: Post-2026-05-28 repo-owned note covers Detection with concrete visual/data artifacts and boundary-only Szeliski/PCV/photogrammetry checks.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
   - 11-detection#def:computer-vision-detection
   - 11-detection#def:detection-workflow
+  - 11-detection#def:detection-artifact
   - 11-detection#thm:computer-vision-detection-test
+  - 11-detection#thm:detection-pipeline-test
 - id: topic-tracking
   source: computer-vision-repo-derived
-  source_note: Repo-owned source note covers Tracking with Szeliski/PCV/photogrammetry boundary checks.
+  source_note: Post-2026-05-28 repo-owned note covers Tracking with concrete visual/data artifacts and boundary-only Szeliski/PCV/photogrammetry checks.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
   - 12-tracking#def:computer-vision-tracking
   - 12-tracking#def:tracking-workflow
+  - 12-tracking#def:tracking-artifact
   - 12-tracking#thm:computer-vision-tracking-test
+  - 12-tracking#thm:tracking-pipeline-test
 - id: topic-reconstruction
   source: computer-vision-repo-derived
-  source_note: Repo-owned source note covers Reconstruction with Szeliski/PCV/photogrammetry boundary checks.
+  source_note: Post-2026-05-28 repo-owned note covers Reconstruction with concrete visual/data artifacts and boundary-only Szeliski/PCV/photogrammetry checks.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
   - 13-reconstruction#def:computer-vision-reconstruction
   - 13-reconstruction#def:reconstruction-workflow
+  - 13-reconstruction#def:reconstruction-artifact
   - 13-reconstruction#thm:computer-vision-reconstruction-test
+  - 13-reconstruction#thm:reconstruction-pipeline-test
 - id: topic-computer-vision-synthesis
   source: computer-vision-repo-derived
-  source_note: Repo-owned source note covers Computer Vision Synthesis with Szeliski/PCV/photogrammetry boundary checks.
+  source_note: Post-2026-05-28 repo-owned note covers Computer Vision Synthesis with concrete visual/data artifacts and boundary-only Szeliski/PCV/photogrammetry checks.
   status: covered
   required: true
   source_use: conceptual-spine
   summa_targets:
   - 14-computer-vision-synthesis#def:computer-vision-computer-vision-synthesis
   - 14-computer-vision-synthesis#def:computer-vision-synthesis-workflow
+  - 14-computer-vision-synthesis#def:computer-vision-synthesis-artifact
   - 14-computer-vision-synthesis#thm:computer-vision-computer-vision-synthesis-test
+  - 14-computer-vision-synthesis#thm:computer-vision-synthesis-pipeline-test

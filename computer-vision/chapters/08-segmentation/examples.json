@@ -1,38 +1,54 @@
 [
   {
     "id": "ex:08-segmentation-mask-iou",
-    "problem": "Compute IoU from a tiny mask.",
-    "setup": "Use the artifact masks.",
+    "problem": "Compute IoU for a 4 by 4 mask.",
+    "setup": "Use the artifact with intersection 3 and union 5.",
     "steps": [
-      "Count predicted foreground.",
-      "Count truth foreground.",
-      "Count intersection and union."
+      "Count predicted-positive and ground-truth-positive pixels.",
+      "Count overlap.",
+      "Divide intersection by union.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
     ],
-    "answer": "IoU is `6/7=0.857`.",
-    "check": "Mask quality and boundary quality can differ."
+    "answer": "IoU is `3/5=0.60`.",
+    "check": "A mask metric needs pixel counts, not visual impression."
   },
   {
     "id": "ex:08-segmentation-graph-cut-energy",
-    "problem": "Interpret a two-term segmentation energy.",
-    "setup": "Unary terms favor labels; pairwise terms penalize neighboring label changes.",
+    "problem": "Choose between three labelings.",
+    "setup": "Totals are 7, 5, and 10.",
     "steps": [
-      "Assign pixels with low unary cost.",
-      "Add boundary penalties.",
-      "Recognize that strong image edges can lower pairwise penalties."
+      "Add data and boundary costs.",
+      "Pick the minimum-energy labeling.",
+      "Explain why checkerboard labels lose despite low data cost.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
     ],
-    "answer": "The energy trades data fit against spatial smoothness.",
-    "check": "Oversmoothing can erase thin objects."
+    "answer": "The center-object labeling wins with total 5.",
+    "check": "Spatial regularity is part of the model."
   },
   {
-    "id": "ex:08-segmentation-superpixel-check",
-    "problem": "Use superpixels for object proposals.",
-    "setup": "Small regions respect image boundaries but are not semantic objects.",
+    "id": "ex:08-segmentation-superpixel-merge",
+    "problem": "Use superpixels to avoid ragged masks.",
+    "setup": "Regions S2 and S3 have similar intensity and weak boundary.",
     "steps": [
-      "Group pixels into superpixels.",
-      "Classify or merge regions.",
-      "Evaluate final masks, not superpixels alone."
+      "Compare region features.",
+      "Merge or assign the same label if boundary evidence is weak.",
+      "Check whether the object boundary is preserved.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
     ],
-    "answer": "Superpixels are intermediate regions.",
-    "check": "They can leak across weak boundaries."
+    "answer": "S2 and S3 should share the object label.",
+    "check": "Superpixels are a computational artifact, not ground truth."
+  },
+  {
+    "id": "ex:08-segmentation-learned-bridge",
+    "problem": "Place a learned segmentation model in the pipeline.",
+    "setup": "A network returns per-pixel class probabilities for road, car, and background.",
+    "steps": [
+      "Convert probabilities to a semantic mask.",
+      "Evaluate IoU per class.",
+      "Inspect rare-class recall and boundary errors.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
+    ],
+    "answer": "The CV output is still a mask with visual metrics.",
+    "check": "Training details may hand off to ML, but mask auditing stays here."
   }
 ]

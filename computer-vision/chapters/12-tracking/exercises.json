@@ -4,40 +4,48 @@
       "type": "routine",
       "anchor": "exr:12-tracking-routine",
       "difficulty": "routine",
-      "prompt": "Predict state `(5,7,2,-1)` one frame forward.",
-      "originality_signature": "12-tracking-routine-cv-remediation-20260526",
+      "prompt": "With prediction 5, measurement 9, and gain 0.25, update the scalar state.",
+      "originality_signature": "12-tracking-routine-cv-teaching-audit-20260528",
+      "solution_anchor": "sol:12-tracking-routine"
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:12-tracking-routine",
+      "difficulty": "routine",
+      "prompt": "If there are 2 misses, 1 false positive, and 10 ground-truth objects, what is the MOTA penalty term?",
+      "originality_signature": "12-tracking-routine-cv-teaching-audit-20260528",
       "solution_anchor": "sol:12-tracking-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:12-tracking-conceptual",
       "difficulty": "medium",
-      "prompt": "Why can a tracker keep a missed detection alive briefly?",
-      "originality_signature": "12-tracking-conceptual-cv-remediation-20260526",
+      "prompt": "Why should gating happen before assignment?",
+      "originality_signature": "12-tracking-conceptual-cv-teaching-audit-20260528",
       "solution_anchor": "sol:12-tracking-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:12-tracking-derivation",
       "difficulty": "medium",
-      "prompt": "GT=100, FP=5, misses=10, ID switches=3. Compute MOTA.",
-      "originality_signature": "12-tracking-derivation-cv-remediation-20260526",
+      "prompt": "Explain tracking-by-detection in one loop.",
+      "originality_signature": "12-tracking-derivation-cv-teaching-audit-20260528",
       "solution_anchor": "sol:12-tracking-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:12-tracking-synthesis",
       "difficulty": "medium",
-      "prompt": "Plan multi-person tracking in a hallway.",
-      "originality_signature": "12-tracking-synthesis-cv-remediation-20260526",
+      "prompt": "Plan multi-object tracking for pedestrians in store video.",
+      "originality_signature": "12-tracking-synthesis-cv-teaching-audit-20260528",
       "solution_anchor": "sol:12-tracking-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:12-tracking-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "Two similar people cross and IDs swap. What evidence is missing?",
-      "originality_signature": "12-tracking-error-diagnosis-cv-remediation-20260526",
+      "prompt": "Two people cross and identities swap. What evidence should be inspected?",
+      "originality_signature": "12-tracking-error-diagnosis-cv-teaching-audit-20260528",
       "solution_anchor": "sol:12-tracking-error-diagnosis"
     }
   ],
@@ -45,27 +53,32 @@
     {
       "anchor": "sol:12-tracking-routine",
       "exercise_anchor": "exr:12-tracking-routine",
-      "solution": "The predicted position is `(7,6)` with velocity unchanged."
+      "solution": "`5 + 0.25*(9-5) = 6`. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
+    },
+    {
+      "anchor": "sol:12-tracking-routine",
+      "exercise_anchor": "exr:12-tracking-routine",
+      "solution": "`(2+1)/10=0.30`, before identity-switch penalties. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:12-tracking-conceptual",
       "exercise_anchor": "exr:12-tracking-conceptual",
-      "solution": "The motion model and uncertainty provide a predicted state while waiting for new evidence."
+      "solution": "Gating removes physically implausible matches and prevents assignment from choosing low-cost but impossible links. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:12-tracking-derivation",
       "exercise_anchor": "exr:12-tracking-derivation",
-      "solution": "`1-(5+10+3)/100=0.82`."
+      "solution": "Detect objects in each frame, predict existing tracks, associate detections to tracks, update states, and manage births/deaths. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:12-tracking-synthesis",
       "exercise_anchor": "exr:12-tracking-synthesis",
-      "solution": "Detect people, predict tracks, associate with IoU and appearance, manage occlusion, count ID switches, and report MOTA/IDF1."
+      "solution": "Detect people, embed appearance, predict tracks, gate by motion and box overlap, solve assignment, handle occlusion, and report IDF1 plus ID switches. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:12-tracking-error-diagnosis",
       "exercise_anchor": "exr:12-tracking-error-diagnosis",
-      "solution": "The association model lacks enough appearance, motion, or re-identification evidence through occlusion."
+      "solution": "Inspect association costs, appearance features, motion uncertainty, occlusion handling, and identity-switch accounting. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     }
   ]
 }

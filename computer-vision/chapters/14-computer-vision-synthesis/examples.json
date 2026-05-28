@@ -2,37 +2,51 @@
   {
     "id": "ex:14-computer-vision-synthesis-crack-inspection",
     "problem": "Plan a wall-crack inspection pipeline.",
-    "setup": "The output is crack length in metric units from video.",
+    "setup": "Output is crack length in millimeters from phone video with a scale marker.",
     "steps": [
-      "Calibrate camera and capture scale.",
-      "Filter and segment cracks.",
-      "Track cracks across frames and measure in rectified coordinates."
+      "Calibrate capture and rectify the wall plane.",
+      "Filter and segment cracks into a binary mask.",
+      "Track crack identity across frames and measure length in rectified coordinates."
     ],
-    "answer": "The plan combines image formation, filtering, segmentation, tracking, and geometry.",
+    "answer": "The plan combines image formation, filtering, segmentation, geometry, tracking, and metric evaluation.",
     "check": "High mask IoU is not enough if metric length is wrong."
   },
   {
     "id": "ex:14-computer-vision-synthesis-lane-routing",
-    "problem": "Route a sign-recognition task.",
-    "setup": "The output is a sign class from dashboard images.",
+    "problem": "Route a dashboard sign-recognition task.",
+    "setup": "Output is a sign class and location from dashboard images.",
     "steps": [
-      "Check whether the task needs detection before recognition.",
-      "Choose a representation and validation split.",
-      "Report confusion matrix and deployment failures."
+      "Use detection because location is required.",
+      "Use recognition/classification for the cropped sign.",
+      "Report AP for boxes and confusion for sign classes.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
     ],
-    "answer": "The core lane is recognition, with detection if signs must be localized.",
-    "check": "Do not solve a localization task with image-level classification only."
+    "answer": "The task is detection plus recognition.",
+    "check": "Image-level classification alone misses localization."
   },
   {
     "id": "ex:14-computer-vision-synthesis-rendering-boundary",
     "problem": "Place image-based rendering in scope.",
-    "setup": "The task synthesizes a new view from captured images.",
+    "setup": "A system synthesizes a nearby view from posed camera images.",
     "steps": [
-      "Identify camera geometry and view sampling.",
-      "State whether learned rendering dominates.",
-      "Handoff deep generative or graphics details when needed."
+      "Check camera poses and view sampling.",
+      "Evaluate synthesized view by task or image error.",
+      "Hand off detailed neural rendering architecture or graphics physics if that dominates."
     ],
-    "answer": "The CV book covers capture, geometry, and evaluation boundary.",
-    "check": "It should not pretend to be a full rendering textbook."
+    "answer": "CV covers capture geometry and evaluation boundary.",
+    "check": "Rendering output does not erase camera-evidence requirements."
+  },
+  {
+    "id": "ex:14-computer-vision-synthesis-computational-imaging-boundary",
+    "problem": "Route a coded-aperture reconstruction task.",
+    "setup": "Input is multiplexed sensor measurements rather than ordinary images.",
+    "steps": [
+      "Identify the measurement model.",
+      "Ask whether the main problem is inverse sensing.",
+      "Handoff to computational imaging if reconstruction physics dominates.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
+    ],
+    "answer": "The task is not a standard CV image pipeline.",
+    "check": "Input data type can decide book ownership."
   }
 ]

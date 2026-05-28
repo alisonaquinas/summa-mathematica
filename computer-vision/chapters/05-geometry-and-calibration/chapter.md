@@ -4,147 +4,196 @@ status: tested
 sources:
   - computer-vision-repo-derived ch.5
 kg_deps:
-  def:computer-vision-geometry-and-calibration: []
+  def:computer-vision-geometry-and-calibration:
+    []
   def:geometry-and-calibration-workflow:
     - def:computer-vision-geometry-and-calibration
+  def:geometry-and-calibration-artifact:
+    - def:computer-vision-geometry-and-calibration
+    - def:geometry-and-calibration-workflow
   thm:computer-vision-geometry-and-calibration-test:
     - def:computer-vision-geometry-and-calibration
     - def:geometry-and-calibration-workflow
+    - def:geometry-and-calibration-artifact
+  thm:geometry-and-calibration-pipeline-test:
+    - def:computer-vision-geometry-and-calibration
+    - def:geometry-and-calibration-workflow
+    - def:geometry-and-calibration-artifact
 exports:
   - def:computer-vision-geometry-and-calibration
   - def:geometry-and-calibration-workflow
+  - def:geometry-and-calibration-artifact
   - thm:computer-vision-geometry-and-calibration-test
+  - thm:geometry-and-calibration-pipeline-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
-
 ## Question
 
-How can a learner actually use geometry and calibration on image data, with computations and checks visible?
+How can a learner actually use geometry and calibration on visual data, with the pipeline, artifacts, computations, and failure checks visible?
 
 ## Objections
 
-One objection says a computer-vision chapter should mostly name the standard algorithms because real systems use libraries. Another says deep models make classical derivations optional. A third says a plausible visual output is enough evidence that the method worked.
+One objection says a computer-vision chapter can stop at naming standard operators because production systems use libraries. Another says learned models make classical visual evidence optional. A third says a plausible image output is enough proof that the method worked.
 
 ## On The Contrary
 
-A vision result is trustworthy only when the image evidence, model assumptions, computation, and task metric all point to the same conclusion.
+A vision result teaches and transfers only when the image evidence, model assumptions, intermediate artifact, computation, metric, and failure check are visible together.
 
 ## Main Answer
 
-> [!def] Computer Vision Geometry And Calibration {#def:computer-vision-geometry-and-calibration}
-> Projective geometry represents image points up to scale and uses homographies, camera matrices, and calibration parameters to connect pixels with rays, planes, and metric scene structure.
+> [!def] Geometry And Calibration {#def:computer-vision-geometry-and-calibration}
+> Projective geometry uses homogeneous coordinates, camera matrices, and transformations to map among image points, rays, planes, and metric targets.
 
 > [!def] Geometry And Calibration Workflow {#def:geometry-and-calibration-workflow}
-> A calibration workflow estimates intrinsics, distortion, and pose from known target points, then verifies the result by reprojection residuals and residual patterns across the image.
+> A calibration workflow estimates intrinsics, extrinsics, and distortion from target observations, then validates by reprojection residual magnitude and spatial pattern.
 
-> [!thm] Computer Vision Geometry And Calibration Test {#thm:computer-vision-geometry-and-calibration-test}
-> DLT homography estimation is valid when point correspondences are well spread on a single plane, equations from `x' cross Hx = 0` are assembled, the null-space solution is normalized, and reprojection residuals pass a geometry check.
+> [!def] Geometry And Calibration Data Artifact {#def:geometry-and-calibration-artifact}
+> A data artifact is a small, inspectable table, grid, residual map, mask, cost trace, correspondence list, or routing matrix that makes the visual claim auditable before a library call hides the evidence.
+
+> [!thm] Geometry And Calibration Test {#thm:computer-vision-geometry-and-calibration-test}
+> A homography or calibration result is acceptable only when the DLT or target equations, normalization, null-space solution, scale choice, and residual map are documented.
 > [!proof]
-> The output determines what evidence counts. The assumptions determine which equations or algorithms are legal. The computation gives a candidate result. The metric, residual, or diagnostic check decides whether the result answers the intended vision task.
+> The requested output fixes the evidence space. The assumptions make only certain operations legal. The artifact exposes the intermediate state. The computation proposes an answer. The metric and failure check decide whether the answer is trustworthy for the task.
+
+> [!thm] Geometry And Calibration Pipeline Sufficiency {#thm:geometry-and-calibration-pipeline-test}
+> A chapter-level pipeline is sufficient for practice when it states the input evidence, the intermediate artifact, the numerical or logical operation, the output contract, and at least one failure diagnostic.
+> [!proof]
+> Without the input evidence the learner cannot know what is measured. Without the artifact the method is only a name. Without the operation the result cannot be repeated. Without the output contract and diagnostic the result cannot be evaluated.
 
 Source-backed teaching targets:
 
 - homogeneous coordinates
-- homography
-- DLT matrix
-- camera matrix
+- DLT normalization
+- homography solve
 - intrinsics and extrinsics
 - distortion
 - reprojection residuals
-- degeneracy
 
 ### Data Artifact
 
-DLT artifact:
+DLT and calibration artifact:
 
-| Pair | source `(x,y,1)` | target `(u,v,1)` | two linear rows contributed |
+| pair | source `(x,y,1)` | target `(u,v,1)` | DLT rows contributed |
 | --- | --- | --- | --- |
-| p1 | `(0,0,1)` | `(10,20,1)` | `[-x,-y,-1,0,0,0,u*x,u*y,u]`; `[0,0,0,-x,-y,-1,v*x,v*y,v]` |
-| p2 | `(1,0,1)` | `(60,22,1)` | same row pattern with the second pair |
+| 1 | `(0,0,1)` | `(10,20,1)` | `[0,0,-1,0,0,0,0,0,10]`; `[0,0,0,0,0,-1,0,0,20]` |
+| 2 | `(1,0,1)` | `(60,22,1)` | `[-1,0,-1,0,0,0,60,0,60]`; `[0,0,0,-1,0,-1,22,0,22]` |
+| 3 | `(1,1,1)` | `(62,80,1)` | contributes rows with both `x` and `y` |
+| 4 | `(0,1,1)` | `(12,78,1)` | completes eight equations |
 
-Four non-collinear pairs supply eight independent rows for the eight homography degrees of freedom. Nearly collinear pairs make the matrix ill-conditioned.
+Calibration residual artifact:
 
-### Worked Procedure
+| target corner | predicted | observed | residual | location note |
+| --- | --- | --- | --- | --- |
+| center | `(320,240)` | `(321,239)` | `(1,-1)` | acceptable |
+| top right | `(610,50)` | `(603,48)` | `(-7,-2)` | corner pattern |
+| bottom left | `(35,455)` | `(42,451)` | `(7,-4)` | opposite corner pattern |
 
-Calibration and homography workflow:
-1. Choose whether the task is planar homography, full camera calibration, or pose estimation.
-2. Normalize or scale coordinates so the linear system is numerically stable.
-3. Assemble DLT rows from each correspondence.
-4. Solve for the null vector, reshape it as `H`, and normalize scale.
-5. For calibration, estimate intrinsics and distortion from many target views, then inspect residual magnitude and spatial pattern.
+### Full Worked Pipeline
 
-These steps are deliberately small enough to audit by hand. A library call can replace arithmetic during implementation, but it cannot replace the model statement or the residual check.
+Homography and calibration pipeline:
+
+1. Decide the model: planar homography for one plane, full calibration for camera parameters, PnP for pose from known 3D points.
+2. Normalize coordinates by translating them near zero mean and scaling typical distance near 1.
+3. Assemble two independent DLT rows per correspondence from `x' cross Hx = 0`.
+4. Solve the homogeneous system by the smallest singular vector, reshape it into `H`, and normalize scale.
+5. Denormalize and project every source point through `H`.
+6. For camera calibration, fit intrinsics, per-view extrinsics, and distortion from multiple target poses.
+7. Inspect residual vectors across the image; a ring or corner pattern indicates missing distortion or weak coverage.
+
+A learner does not need to hand-solve a large SVD, but must know what matrix was solved and why four collinear pairs are degenerate.
 
 ### Source-Spine Notes
 
-The chapter is aligned to Szeliski Ch. 2, 8, 11; multiple-view geometry lane. Restricted external sources are used as boundary references only; the teachable prose and examples here are clean-room, repo-owned synthesis. The practical requirement is that a learner can execute the core idea without needing the external book open beside them.
+This chapter is aligned to Szeliski Ch. 2, 8, 11; multiple-view geometry lane; photogrammetry boundary for orientation vocabulary. The restricted external PDFs, code archives, and data archives are used only as boundary and workflow checks. The prose, examples, exercises, and artifacts here are clean-room, repo-owned teaching material tied to `computer-vision-repo-derived`.
 
-> [!example] Homography Map {#ex:05-geometry-and-calibration-homography-map}
-> **Problem.** Map a point by a homography.
+### Worked Examples
+
+> [!example] Map a point by a simple homography. {#ex:05-geometry-and-calibration-homography-map}
+> **Problem.** Map a point by a simple homography.
 >
-> **Setup.** Let `H=[[2,0,10],[0,3,20],[0,0,1]]` and point `(4,5,1)`.
+> **Setup.** Use `H=[[2,0,10],[0,3,20],[0,0,1]]` and point `(4,5,1)`.
 >
 > **Steps.**
 >
-> 1. Multiply `H x`.
+> 1. Multiply `H` by the homogeneous point.
 > 2. Divide by the third coordinate.
-> 3. Interpret the target pixel.
+> 3. Read the target pixel.
+> 4. Record the resulting artifact and compare it with the stated metric or residual for this visual task.
 >
 > **Answer.** The mapped point is `(18,35)`.
 >
-> **Check.** Homogeneous division is still required even when the third coordinate happens to be 1.
+> **Check.** Homogeneous division remains part of the method.
 
-> [!example] Dlt Rows {#ex:05-geometry-and-calibration-dlt-rows}
-> **Problem.** Write DLT rows for one pair.
+> [!example] Assemble rows for one correspondence. {#ex:05-geometry-and-calibration-dlt-assembly}
+> **Problem.** Assemble rows for one correspondence.
 >
-> **Setup.** Source `(x,y,1)` maps to target `(u,v,1)`.
+> **Setup.** Use source `(1,0,1)` and target `(60,22,1)`.
 >
 > **Steps.**
 >
-> 1. Use `x' cross Hx = 0`.
-> 2. Keep two independent equations.
-> 3. Stack rows for all pairs.
+> 1. Write the two independent rows from the artifact pattern.
+> 2. Place `u=60` and `v=22` into the last three coefficients.
+> 3. Remember that four good pairs are needed for a homography.
+> 4. Record the resulting artifact and compare it with the stated metric or residual for this visual task.
 >
-> **Answer.** The two rows are the standard `u` and `v` rows shown in the artifact.
+> **Answer.** The rows match pair 2 in the DLT artifact.
 >
-> **Check.** One pair alone cannot determine `H`.
+> **Check.** One pair contributes equations, not a full solution.
 
-> [!example] Calibration Residuals {#ex:05-geometry-and-calibration-calibration-residuals}
-> **Problem.** Diagnose radial distortion.
+> [!example] Interpret a calibration residual map. {#ex:05-geometry-and-calibration-residual-map}
+> **Problem.** Interpret a calibration residual map.
 >
-> **Setup.** Residual vectors point outward and grow near image corners.
+> **Setup.** Corner residuals are about 7 pixels while center residual is about 1 pixel.
 >
 > **Steps.**
 >
-> 1. Check residual map by target location.
-> 2. Compare center and corner errors.
-> 3. Add or refit distortion parameters.
+> 1. Compare magnitudes by image location.
+> 2. Look for symmetric structure.
+> 3. Refit distortion or improve calibration target coverage.
+> 4. Record the resulting artifact and compare it with the stated metric or residual for this visual task.
 >
-> **Answer.** The residual pattern indicates missing or poor distortion calibration.
+> **Answer.** The residual pattern suggests distortion or poor edge coverage.
 >
-> **Check.** Average error alone can hide spatial structure.
+> **Check.** Mean residual is insufficient.
+
+> [!example] Detect a degenerate homography fit. {#ex:05-geometry-and-calibration-degenerate-plane}
+> **Problem.** Detect a degenerate homography fit.
+>
+> **Setup.** Four correspondences lie almost on one straight poster edge.
+>
+> **Steps.**
+>
+> 1. Check point spread in two dimensions.
+> 2. Expect a rank-deficient or ill-conditioned system.
+> 3. Collect points around the whole plane.
+> 4. Record the resulting artifact and compare it with the stated metric or residual for this visual task.
+>
+> **Answer.** The data are geometrically weak.
+>
+> **Check.** DLT quality depends on point layout.
 
 ## Working Method
 
-1. State the desired output and coordinate, label, state, or metric space.
-2. Name the assumptions that make the chosen model legal.
-3. Compute one representative artifact by hand: a table, residual, mask, cost, or trace.
-4. Compare the result with the declared task metric.
+1. State the desired output and its coordinate, label, state, mask, box, depth, or metric space.
+2. Name the assumptions that make the chosen visual model legal.
+3. Compute or inspect one concrete artifact by hand.
+4. Compare the artifact with the declared task metric.
 5. Report one failure mode and the evidence that would reveal it.
 
 ## Practice
 
-1. **routine.** Convert homogeneous target `(18,35,1)` to pixels. Solution: The pixel is `(18,35)`.
-2. **conceptual.** Why are four collinear point pairs bad for homography estimation? Solution: They do not constrain the plane transform in two dimensions; the DLT matrix loses stable rank.
-3. **derivation.** State the residual used after calibration. Solution: Project known target points through intrinsics, distortion, and pose; subtract predicted pixels from observed pixels.
-4. **synthesis.** Design a calibration capture session. Solution: Capture a planar target across the image, at multiple orientations and scales, estimate intrinsics/distortion, and inspect residual maps.
-5. **error-diagnosis.** A homography aligns a poster center but tears at the edges of a room scene. Why? Solution: The scene is not one plane; depth variation creates parallax.
+1. **routine.** Convert homogeneous vector `(36,70,2)` to image coordinates. Solution: Divide by 2 to get `(18,35)`.
+2. **routine.** How many rows do five homography correspondences contribute to DLT? Solution: They contribute 10 rows, though only 8 degrees of freedom are needed up to scale.
+3. **conceptual.** Why normalize image coordinates before DLT? Solution: Normalization reduces numerical conditioning problems caused by large or uneven coordinate scales.
+4. **derivation.** State the reprojection residual after fitting a homography. Solution: Project each source point through `H`, divide by scale, and subtract the observed target point.
+5. **synthesis.** Design a camera calibration session. Solution: Use many target views across image regions, estimate intrinsics/extrinsics/distortion, inspect residual maps, and reserve independent checks if metric accuracy matters.
+6. **error-diagnosis.** A homography aligns a poster center but not shelves behind it. What assumption failed? Solution: The scene is not one plane; parallax from depth variation violates a single homography.
 
 ## Common Failure Mode
 
-The common failure is treating DLT as a magic fit. Repair it by writing the rows, checking point spread, and plotting residuals.
+Treating DLT or calibration as a black box. Repair by showing the equations, point spread, model choice, and residual map.
 
 ## Replies
 
-To the first objection: libraries are useful after the model and checks are named; otherwise their output is hard to audit. To the second: learned systems still rely on visual data assumptions, losses, metrics, and failure analysis. To the third: plausible pictures can hide wrong coordinates, labels, identities, scale, or uncertainty.
+To the first objection: libraries are useful after the model, artifact, and checks are named; otherwise their output is hard to audit. To the second: learned systems still rely on visual data assumptions, losses, metrics, and failure analysis. To the third: plausible pictures can hide wrong coordinates, labels, identities, scale, uncertainty, or invalid data splits.

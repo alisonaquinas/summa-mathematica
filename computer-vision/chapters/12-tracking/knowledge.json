@@ -10,6 +10,13 @@
       "deps": [
         "def:computer-vision-tracking"
       ]
+    },
+    {
+      "id": "def:tracking-artifact",
+      "deps": [
+        "def:computer-vision-tracking",
+        "def:tracking-workflow"
+      ]
     }
   ],
   "theorems": [
@@ -17,17 +24,29 @@
       "id": "thm:computer-vision-tracking-test",
       "deps": [
         "def:computer-vision-tracking",
-        "def:tracking-workflow"
+        "def:tracking-workflow",
+        "def:tracking-artifact"
+      ]
+    },
+    {
+      "id": "thm:tracking-pipeline-test",
+      "deps": [
+        "def:computer-vision-tracking",
+        "def:tracking-workflow",
+        "def:tracking-artifact"
       ]
     }
   ],
   "dependencies": [
     "def:computer-vision-tracking",
-    "def:tracking-workflow"
+    "def:tracking-workflow",
+    "def:tracking-artifact"
   ],
   "exports": [
     "def:computer-vision-tracking",
     "def:tracking-workflow",
-    "thm:computer-vision-tracking-test"
+    "def:tracking-artifact",
+    "thm:computer-vision-tracking-test",
+    "thm:tracking-pipeline-test"
   ]
 }

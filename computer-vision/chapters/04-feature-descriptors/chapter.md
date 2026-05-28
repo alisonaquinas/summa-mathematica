@@ -4,148 +4,202 @@ status: tested
 sources:
   - computer-vision-repo-derived ch.4
 kg_deps:
-  def:computer-vision-feature-descriptors: []
+  def:computer-vision-feature-descriptors:
+    []
   def:feature-descriptors-workflow:
     - def:computer-vision-feature-descriptors
+  def:feature-descriptors-artifact:
+    - def:computer-vision-feature-descriptors
+    - def:feature-descriptors-workflow
   thm:computer-vision-feature-descriptors-test:
     - def:computer-vision-feature-descriptors
     - def:feature-descriptors-workflow
+    - def:feature-descriptors-artifact
+  thm:feature-descriptors-pipeline-test:
+    - def:computer-vision-feature-descriptors
+    - def:feature-descriptors-workflow
+    - def:feature-descriptors-artifact
 exports:
   - def:computer-vision-feature-descriptors
   - def:feature-descriptors-workflow
+  - def:feature-descriptors-artifact
   - thm:computer-vision-feature-descriptors-test
+  - thm:feature-descriptors-pipeline-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
-
 ## Question
 
-How can a learner actually use feature descriptors on image data, with computations and checks visible?
+How can a learner actually use feature descriptors on visual data, with the pipeline, artifacts, computations, and failure checks visible?
 
 ## Objections
 
-One objection says a computer-vision chapter should mostly name the standard algorithms because real systems use libraries. Another says deep models make classical derivations optional. A third says a plausible visual output is enough evidence that the method worked.
+One objection says a computer-vision chapter can stop at naming standard operators because production systems use libraries. Another says learned models make classical visual evidence optional. A third says a plausible image output is enough proof that the method worked.
 
 ## On The Contrary
 
-A vision result is trustworthy only when the image evidence, model assumptions, computation, and task metric all point to the same conclusion.
+A vision result teaches and transfers only when the image evidence, model assumptions, intermediate artifact, computation, metric, and failure check are visible together.
 
 ## Main Answer
 
-> [!def] Computer Vision Feature Descriptors {#def:computer-vision-feature-descriptors}
-> A feature pipeline first detects repeatable image locations and then describes local appearance so that candidate correspondences can be compared across images.
+> [!def] Feature Descriptors {#def:computer-vision-feature-descriptors}
+> Feature descriptors encode local image neighborhoods so points can be matched across viewpoint, illumination, scale, or rotation changes.
 
 > [!def] Feature Descriptors Workflow {#def:feature-descriptors-workflow}
-> Descriptor construction normalizes a patch for scale/orientation when needed, pools evidence into a vector or bit string, matches with a declared distance, rejects ambiguous nearest neighbors, and verifies geometry.
+> A descriptor workflow separates detection, orientation/scale assignment, descriptor construction, nearest-neighbor search, ratio filtering, and geometric verification.
 
-> [!thm] Computer Vision Feature Descriptors Test {#thm:computer-vision-feature-descriptors-test}
-> A descriptor match is usable only after appearance ambiguity and geometric residuals have both been checked. The ratio test rejects ambiguous descriptors; RANSAC rejects matches that do not support a single model.
+> [!def] Feature Descriptors Data Artifact {#def:feature-descriptors-artifact}
+> A data artifact is a small, inspectable table, grid, residual map, mask, cost trace, correspondence list, or routing matrix that makes the visual claim auditable before a library call hides the evidence.
+
+> [!thm] Feature Descriptors Test {#thm:computer-vision-feature-descriptors-test}
+> A match set is usable when descriptor distances and a RANSAC residual table both support the proposed geometry.
 > [!proof]
-> The output determines what evidence counts. The assumptions determine which equations or algorithms are legal. The computation gives a candidate result. The metric, residual, or diagnostic check decides whether the result answers the intended vision task.
+> The requested output fixes the evidence space. The assumptions make only certain operations legal. The artifact exposes the intermediate state. The computation proposes an answer. The metric and failure check decide whether the answer is trustworthy for the task.
+
+> [!thm] Feature Descriptors Pipeline Sufficiency {#thm:feature-descriptors-pipeline-test}
+> A chapter-level pipeline is sufficient for practice when it states the input evidence, the intermediate artifact, the numerical or logical operation, the output contract, and at least one failure diagnostic.
+> [!proof]
+> Without the input evidence the learner cannot know what is measured. Without the artifact the method is only a name. Without the operation the result cannot be repeated. Without the output contract and diagnostic the result cannot be evaluated.
 
 Source-backed teaching targets:
 
 - detector versus descriptor
-- SIFT-style orientation histograms
-- ORB-style binary comparisons
-- nearest-neighbor matching
+- orientation histograms
+- binary comparisons
 - ratio test
-- RANSAC
-- geometric residuals
+- RANSAC loop
+- residual verification
 
 ### Data Artifact
 
-Match artifact:
+Descriptor and correspondence artifact:
 
-| Match | d1 | d2 | ratio | homography residual px | RANSAC label |
-| --- | ---: | ---: | ---: | ---: | --- |
-| m1 | 0.32 | 0.61 | 0.52 | 1.1 | inlier |
-| m2 | 0.42 | 0.70 | 0.60 | 2.4 | inlier |
-| m3 | 0.44 | 0.49 | 0.90 | not fitted | ratio reject |
-| m4 | 0.35 | 0.76 | 0.46 | 18.0 | geometric outlier |
+| feature | orientation bins `(0,45,90,135)` | normalized descriptor | best/second distance | ratio |
+| --- | --- | --- | --- | --- |
+| A | `(8,2,1,1)` | `(0.96,0.24,0.12,0.12)` | `0.18/0.42` | `0.43` |
+| B | `(3,3,3,3)` | `(0.50,0.50,0.50,0.50)` | `0.31/0.34` | `0.91` |
 
-The table separates appearance filtering from geometric verification. A low descriptor distance is not enough when the model residual is large.
+RANSAC residual artifact:
 
-### Worked Procedure
+| match | proposed residual | inlier at threshold 2.0? |
+| --- | --- | --- |
+| 1 | 0.6 | yes |
+| 2 | 1.1 | yes |
+| 3 | 3.8 | no |
+| 4 | 0.9 | yes |
+| 5 | 8.0 | no |
 
-RANSAC feature workflow:
-1. Detect keypoints in both images and compute descriptors.
-2. Match each descriptor to its nearest and second-nearest neighbors.
-3. Keep matches with `d1/d2` below the chosen ratio threshold.
-4. Repeatedly sample the minimal set for the model, such as four point pairs for a homography.
-5. Fit the model, compute reprojection residuals, count inliers under a pixel threshold, and refit on all inliers.
+### Full Worked Pipeline
 
-These steps are deliberately small enough to audit by hand. A library call can replace arithmetic during implementation, but it cannot replace the model statement or the residual check.
+Feature matching pipeline:
+
+1. Detect candidate points with a repeatable detector at a declared scale.
+2. Assign orientation or use a binary test pattern so the descriptor has a defined invariance target.
+3. Build the descriptor from local gradients or intensity comparisons and normalize if the descriptor requires it.
+4. Match by nearest-neighbor distance and reject ambiguous matches with a ratio test.
+5. Sample minimal correspondence sets in RANSAC, fit a homography or epipolar model, and count inliers.
+6. Refit the model using all inliers and recompute residuals.
+7. Report both descriptor evidence and geometric evidence; descriptor similarity alone is not enough in repeated texture.
+
+Consensus trace:
+
+| trial | sample matches | model | inliers | decision |
+| --- | --- | --- | --- | --- |
+| 1 | `1,2,3,4` | homography H1 | 12 | keep candidate |
+| 2 | `2,5,7,9` | homography H2 | 3 | reject |
+| 3 | `1,4,6,8` | homography H3 | 28 | refit from inliers |
 
 ### Source-Spine Notes
 
-The chapter is aligned to Szeliski Ch. 7-8; Solem feature matching companion. Restricted external sources are used as boundary references only; the teachable prose and examples here are clean-room, repo-owned synthesis. The practical requirement is that a learner can execute the core idea without needing the external book open beside them.
+This chapter is aligned to Szeliski Ch. 7-8; Solem PCV feature and homography companion as boundary workflow. The restricted external PDFs, code archives, and data archives are used only as boundary and workflow checks. The prose, examples, exercises, and artifacts here are clean-room, repo-owned teaching material tied to `computer-vision-repo-derived`.
 
-> [!example] Descriptor Histogram {#ex:04-feature-descriptors-descriptor-histogram}
-> **Problem.** Build a tiny orientation descriptor.
+### Worked Examples
+
+> [!example] Normalize a tiny orientation histogram. {#ex:04-feature-descriptors-descriptor-histogram}
+> **Problem.** Normalize a tiny orientation histogram.
 >
-> **Setup.** A patch has gradient-orientation counts `[3,1,0,4]` in four bins.
+> **Setup.** Feature A has bins `(8,2,1,1)`.
 >
 > **Steps.**
 >
-> 1. Normalize the count vector by its sum.
-> 2. Compare the vector with another patch by Euclidean distance.
-> 3. Remember that a real SIFT-style descriptor pools many cells and orientation bins.
+> 1. Compute norm approximately `sqrt(70)=8.37`.
+> 2. Divide each bin by the norm.
+> 3. Compare the dominant orientation with weaker bins.
+> 4. Record the resulting artifact and compare it with the stated metric or residual for this visual task.
 >
-> **Answer.** The normalized descriptor is `[0.375,0.125,0,0.5]`.
+> **Answer.** The normalized descriptor is about `(0.96,0.24,0.12,0.12)`.
 >
-> **Check.** The vector describes a patch, not a point coordinate.
+> **Check.** Descriptor construction is a numeric artifact, not a label.
 
-> [!example] Ransac Table {#ex:04-feature-descriptors-ransac-table}
-> **Problem.** Classify RANSAC inliers from residuals.
+> [!example] Apply a nearest-neighbor ratio test. {#ex:04-feature-descriptors-ratio-test}
+> **Problem.** Apply a nearest-neighbor ratio test.
 >
-> **Setup.** Residuals are `1.1`, `2.4`, and `18.0` pixels with threshold 3 pixels.
+> **Setup.** Feature B has best distance 0.31 and second distance 0.34.
 >
 > **Steps.**
 >
-> 1. Compare each residual to the threshold.
+> 1. Compute `0.31/0.34=0.91`.
+> 2. Compare with a threshold such as 0.8.
+> 3. Reject if the match is not distinctive.
+> 4. Record the resulting artifact and compare it with the stated metric or residual for this visual task.
+>
+> **Answer.** The match is rejected.
+>
+> **Check.** Ambiguous descriptors need geometric or data repair.
+
+> [!example] Score a RANSAC model. {#ex:04-feature-descriptors-ransac-refit}
+> **Problem.** Score a RANSAC model.
+>
+> **Setup.** Use residuals `0.6,1.1,3.8,0.9,8.0` with threshold 2.0.
+>
+> **Steps.**
+>
+> 1. Mark inliers and outliers.
 > 2. Count inliers.
-> 3. Refit the model on inliers, not on rejected points.
+> 3. Refit only if consensus is strong enough.
+> 4. Record the resulting artifact and compare it with the stated metric or residual for this visual task.
 >
-> **Answer.** The first two are inliers; the last is an outlier.
+> **Answer.** Three of five matches are inliers.
 >
-> **Check.** The threshold is in pixel residual units.
+> **Check.** RANSAC needs residuals, not just random sampling.
 
-> [!example] Repeated Window {#ex:04-feature-descriptors-repeated-window}
-> **Problem.** Diagnose false matches on repeated windows.
+> [!example] Diagnose repeated facade matches. {#ex:04-feature-descriptors-repeated-window}
+> **Problem.** Diagnose repeated facade matches.
 >
-> **Setup.** Many windows produce ratios near 0.95 and two plausible homographies.
+> **Setup.** A building has 20 identical windows and many descriptors have ratio 0.95.
 >
 > **Steps.**
 >
-> 1. Check nearest and second-nearest distances.
-> 2. Reject high ratios.
-> 3. Segment by plane or gather broader spatial evidence.
+> 1. Identify repeated texture.
+> 2. Strengthen geometric model or add global constraints.
+> 3. Inspect residual clusters after RANSAC.
+> 4. Record the resulting artifact and compare it with the stated metric or residual for this visual task.
 >
-> **Answer.** The scene has appearance repetition and possibly multiple planes.
+> **Answer.** Descriptor evidence is ambiguous; geometry must disambiguate.
 >
-> **Check.** RANSAC cannot make one model fit two genuine planes.
+> **Check.** Low descriptor distance can still be wrong.
 
 ## Working Method
 
-1. State the desired output and coordinate, label, state, or metric space.
-2. Name the assumptions that make the chosen model legal.
-3. Compute one representative artifact by hand: a table, residual, mask, cost, or trace.
-4. Compare the result with the declared task metric.
+1. State the desired output and its coordinate, label, state, mask, box, depth, or metric space.
+2. Name the assumptions that make the chosen visual model legal.
+3. Compute or inspect one concrete artifact by hand.
+4. Compare the artifact with the declared task metric.
 5. Report one failure mode and the evidence that would reveal it.
 
 ## Practice
 
-1. **routine.** Distances `0.28` and `0.40` with threshold `0.75`: pass? Solution: `0.28/0.40=0.70`, so the appearance match passes the ratio test.
-2. **conceptual.** Why can RANSAC reject a descriptor match that passed the ratio test? Solution: Appearance similarity does not guarantee consistency with the scene geometry.
-3. **derivation.** A homography RANSAC sample needs how many point pairs? Solution: Four nondegenerate point correspondences, because a homography has eight degrees of freedom up to scale.
-4. **synthesis.** Plan a PCV-style image stitching baseline. Solution: Detect features, compute descriptors, apply ratio matching, fit homography with RANSAC, refit on inliers, warp, blend, and inspect residuals.
-5. **error-diagnosis.** Many correct-looking local matches fail one homography. What scene issue is likely? Solution: Parallax or multiple planes make a single homography inappropriate.
+1. **routine.** Compute ratio `0.20/0.50` and decide with threshold 0.8. Solution: The ratio is 0.40, so the match passes the ratio test.
+2. **routine.** With residual threshold 2.0, classify residuals 1.7, 2.4, and 0.3. Solution: They are inlier, outlier, and inlier.
+3. **conceptual.** Why should detection and description be separated? Solution: The detector chooses where to measure; the descriptor encodes what was measured for matching.
+4. **derivation.** Explain why descriptor normalization helps with contrast changes. Solution: Scaling gradient magnitudes changes raw bins, but normalization reduces dependence on total magnitude.
+5. **synthesis.** Plan feature matching for stitching two overlapping images. Solution: Detect stable points, build descriptors, run ratio test, estimate homography with RANSAC, refit, warp, and inspect seam residuals.
+6. **error-diagnosis.** RANSAC finds a homography with few inliers on a mostly planar poster. What should be checked? Solution: Check descriptor ambiguity, outlier threshold, point spread, motion blur, and whether correspondences cover the plane.
 
 ## Common Failure Mode
 
-The common failure is stopping after nearest-neighbor matching. Repair it with a match table, ratio threshold, RANSAC residual threshold, and inlier refit.
+Stopping after nearest-neighbor matching. Repair with a ratio table, RANSAC consensus, refit residuals, and repeated-texture diagnosis.
 
 ## Replies
 
-To the first objection: libraries are useful after the model and checks are named; otherwise their output is hard to audit. To the second: learned systems still rely on visual data assumptions, losses, metrics, and failure analysis. To the third: plausible pictures can hide wrong coordinates, labels, identities, scale, or uncertainty.
+To the first objection: libraries are useful after the model, artifact, and checks are named; otherwise their output is hard to audit. To the second: learned systems still rely on visual data assumptions, losses, metrics, and failure analysis. To the third: plausible pictures can hide wrong coordinates, labels, identities, scale, uncertainty, or invalid data splits.

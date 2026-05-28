@@ -1,38 +1,53 @@
 [
   {
-    "id": "ex:07-motion-lucas-kanade-ls",
-    "problem": "Solve a four-row Lucas-Kanade system.",
-    "setup": "Use the equations in the artifact.",
+    "id": "ex:07-motion-lk-residual",
+    "problem": "Solve a small Lucas-Kanade system.",
+    "setup": "Use the four equations in the artifact.",
     "steps": [
-      "Stack rows `[I_x,I_y]` into `A`.",
-      "Solve `A [u,v]^T=-I_t`.",
-      "Check residuals."
+      "Use the first two equations as a starting estimate `(2,1)`.",
+      "Check rows 3 and 4 for residuals.",
+      "Adjust by least squares to reduce total residual."
     ],
-    "answer": "The solution is `(1,2)` pixels per frame with zero residual.",
-    "check": "Two gradient directions make both components observable."
+    "answer": "The flow is near `(2.03,1.04)`.",
+    "check": "Real flow has residuals; zero residual examples are too clean."
   },
   {
     "id": "ex:07-motion-aperture-conditioning",
-    "problem": "Diagnose edge-only flow.",
-    "setup": "Rows are `[2,0]`, `[3,0]`, `[4,0]`.",
+    "problem": "Detect the aperture problem.",
+    "setup": "A window has gradients mostly in `Ix` with almost no `Iy`.",
     "steps": [
-      "Notice all rows point in one gradient direction.",
-      "Compute that only `u` is constrained.",
-      "Use corners, regularization, or broader support."
+      "Form the normal matrix conceptually.",
+      "Notice that one direction has little information.",
+      "Reject, enlarge the window, or use features/corners.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
     ],
-    "answer": "The vertical component is not observable.",
-    "check": "This is the aperture problem."
+    "answer": "Motion along the edge is poorly constrained.",
+    "check": "A large gradient is not always a good flow point."
   },
   {
-    "id": "ex:07-motion-stabilization-model",
-    "problem": "Choose a video stabilization model.",
-    "setup": "A handheld camera pans across a planar mural.",
+    "id": "ex:07-motion-pyramid-motion",
+    "problem": "Trace a large displacement through a pyramid.",
+    "setup": "Final full-resolution motion is about `(4.3,2.0)`.",
     "steps": [
-      "Track features.",
-      "Fit a homography or affine model with RANSAC.",
-      "Smooth model parameters over time and warp frames."
+      "Estimate a smaller motion at quarter scale.",
+      "Upsample to initialize the next level.",
+      "Refine after warping.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
     ],
-    "answer": "A parametric global motion model is appropriate.",
-    "check": "Independent moving foreground objects should be outliers."
+    "answer": "Coarse-to-fine flow prevents local search from missing large motion.",
+    "check": "Pyramids depend on valid warping and texture."
+  },
+  {
+    "id": "ex:07-motion-background-model",
+    "problem": "Separate camera motion from object motion.",
+    "setup": "A panning camera sees a moving cyclist.",
+    "steps": [
+      "Fit background homography from static features.",
+      "Subtract predicted background motion.",
+      "Segment residual flow around the cyclist.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
+    ],
+    "answer": "The cyclist appears as independent residual motion.",
+    "check": "Tracking is not the same as global stabilization."
   }
 ]

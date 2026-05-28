@@ -4,149 +4,203 @@ status: tested
 sources:
   - computer-vision-repo-derived ch.11
 kg_deps:
-  def:computer-vision-detection: []
+  def:computer-vision-detection:
+    []
   def:detection-workflow:
     - def:computer-vision-detection
+  def:detection-artifact:
+    - def:computer-vision-detection
+    - def:detection-workflow
   thm:computer-vision-detection-test:
     - def:computer-vision-detection
     - def:detection-workflow
+    - def:detection-artifact
+  thm:detection-pipeline-test:
+    - def:computer-vision-detection
+    - def:detection-workflow
+    - def:detection-artifact
 exports:
   - def:computer-vision-detection
   - def:detection-workflow
+  - def:detection-artifact
   - thm:computer-vision-detection-test
+  - thm:detection-pipeline-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
-
 ## Question
 
-How can a learner actually use detection on image data, with computations and checks visible?
+How can a learner actually use detection on visual data, with the pipeline, artifacts, computations, and failure checks visible?
 
 ## Objections
 
-One objection says a computer-vision chapter should mostly name the standard algorithms because real systems use libraries. Another says deep models make classical derivations optional. A third says a plausible visual output is enough evidence that the method worked.
+One objection says a computer-vision chapter can stop at naming standard operators because production systems use libraries. Another says learned models make classical visual evidence optional. A third says a plausible image output is enough proof that the method worked.
 
 ## On The Contrary
 
-A vision result is trustworthy only when the image evidence, model assumptions, computation, and task metric all point to the same conclusion.
+A vision result teaches and transfers only when the image evidence, model assumptions, intermediate artifact, computation, metric, and failure check are visible together.
 
 ## Main Answer
 
-> [!def] Computer Vision Detection {#def:computer-vision-detection}
-> Detection predicts object categories together with locations, usually boxes or masks. Box conventions, confidence scores, IoU matching, NMS, AP, and error analysis are part of the output contract.
+> [!def] Detection {#def:computer-vision-detection}
+> Detection localizes object instances with boxes or regions and attaches class confidence, separating object presence from image-level recognition.
 
 > [!def] Detection Workflow {#def:detection-workflow}
-> A detection evaluation sorts scored predictions, matches each prediction to at most one unused ground-truth object above an IoU threshold, and accumulates precision-recall to compute AP and mAP.
+> A detection workflow generates candidate boxes or dense predictions, scores classes and objectness, suppresses duplicates, and evaluates AP/mAP across IoU thresholds and classes.
 
-> [!thm] Computer Vision Detection Test {#thm:computer-vision-detection-test}
-> A detector comparison is meaningful only when the IoU threshold, class labels, matching rule, confidence ranking, and AP/mAP calculation are declared.
+> [!def] Detection Data Artifact {#def:detection-artifact}
+> A data artifact is a small, inspectable table, grid, residual map, mask, cost trace, correspondence list, or routing matrix that makes the visual claim auditable before a library call hides the evidence.
+
+> [!thm] Detection Test {#thm:computer-vision-detection-test}
+> A detector is credible when IoU, NMS, ranked precision/recall, interpolation or averaging convention, and class-wise failures are visible.
 > [!proof]
-> The output determines what evidence counts. The assumptions determine which equations or algorithms are legal. The computation gives a candidate result. The metric, residual, or diagnostic check decides whether the result answers the intended vision task.
+> The requested output fixes the evidence space. The assumptions make only certain operations legal. The artifact exposes the intermediate state. The computation proposes an answer. The metric and failure check decide whether the answer is trustworthy for the task.
+
+> [!thm] Detection Pipeline Sufficiency {#thm:detection-pipeline-test}
+> A chapter-level pipeline is sufficient for practice when it states the input evidence, the intermediate artifact, the numerical or logical operation, the output contract, and at least one failure diagnostic.
+> [!proof]
+> Without the input evidence the learner cannot know what is measured. Without the artifact the method is only a name. Without the operation the result cannot be repeated. Without the output contract and diagnostic the result cannot be evaluated.
 
 Source-backed teaching targets:
 
 - bounding boxes
-- IoU
-- objectness
 - anchors and proposals
-- one-stage and two-stage detectors
+- one-stage/two-stage detectors
 - NMS
-- AP
-- mAP
+- AP interpolation
+- mAP and IoU thresholds
 
 ### Data Artifact
 
-AP artifact for one class with 3 ground-truth objects:
+Detection artifact:
 
-| rank | score | IoU with unused GT | match | cumulative precision | cumulative recall |
-| ---: | ---: | ---: | --- | ---: | ---: |
-| 1 | 0.95 | 0.82 | TP | 1/1=1.00 | 1/3=0.333 |
-| 2 | 0.88 | 0.40 | FP | 1/2=0.50 | 1/3=0.333 |
-| 3 | 0.70 | 0.76 | TP | 2/3=0.667 | 2/3=0.667 |
-| 4 | 0.60 | 0.65 | TP | 3/4=0.75 | 1.000 |
+Ground truth boxes: `G1`, `G2`, `G3`
 
-The table makes AP a ranked area-under-curve calculation rather than a buzzword. mAP averages AP across classes and sometimes across IoU thresholds.
+| prediction | score | IoU with best GT | TP/FP at 0.5 | cumulative precision | cumulative recall |
+| --- | --- | --- | --- | --- | --- |
+| P1 | 0.95 | 0.80 with G1 | TP | 1/1 | 1/3 |
+| P2 | 0.88 | 0.60 with G2 | TP | 2/2 | 2/3 |
+| P3 | 0.70 | 0.40 with G3 | FP | 2/3 | 2/3 |
+| P4 | 0.55 | 0.75 with G3 | TP | 3/4 | 3/3 |
 
-### Worked Procedure
+NMS artifact:
 
-Detection workflow:
-1. State box convention and class set.
-2. Generate candidate boxes by anchors, proposals, dense heads, or another detector family.
-3. Apply class-specific NMS or soft-NMS.
-4. Sort predictions by confidence and match to ground truth by IoU threshold.
-5. Report AP/mAP and a failure gallery for duplicates, localization, missed small objects, and class confusion.
+| box pair | IoU | lower-score action at NMS 0.5 |
+| --- | --- | --- |
+| A,B same object | 0.72 | suppress |
+| C,D adjacent people | 0.48 | keep both |
 
-These steps are deliberately small enough to audit by hand. A library call can replace arithmetic during implementation, but it cannot replace the model statement or the residual check.
+### Full Worked Pipeline
+
+Detection pipeline:
+
+1. Decide whether the task needs localization, classification, counting, or downstream tracking.
+2. Choose candidate mechanism: sliding windows, anchors, region proposals, or anchor-free dense points.
+3. Score class and objectness for each candidate.
+4. Decode boxes and filter by confidence.
+5. Apply NMS or a duplicate-control variant, checking crowded-scene failures.
+6. Sort predictions by confidence and compute precision/recall as each prediction is accepted or rejected.
+7. Compute AP by the declared convention, then mAP across classes and possibly across IoU thresholds such as 0.50 to 0.95.
+
+Architecture boundary:
+
+| family | candidate style | strength | risk |
+| --- | --- | --- | --- |
+| two-stage | proposals then classifier | accurate localization | slower |
+| one-stage anchor | dense anchors | fast | anchor tuning |
+| anchor-free | points/centers | simpler candidates | small-object ambiguity |
 
 ### Source-Spine Notes
 
-The chapter is aligned to Szeliski Ch. 6; detection lane. Restricted external sources are used as boundary references only; the teachable prose and examples here are clean-room, repo-owned synthesis. The practical requirement is that a learner can execute the core idea without needing the external book open beside them.
+This chapter is aligned to Szeliski Ch. 6; recognition/detection lane; ML handoff for detector training internals. The restricted external PDFs, code archives, and data archives are used only as boundary and workflow checks. The prose, examples, exercises, and artifacts here are clean-room, repo-owned teaching material tied to `computer-vision-repo-derived`.
 
-> [!example] Box Iou {#ex:11-detection-box-iou}
-> **Problem.** Compute box IoU.
+### Worked Examples
+
+> [!example] Compute whether one detection is a true positive. {#ex:11-detection-box-iou}
+> **Problem.** Compute whether one detection is a true positive.
 >
-> **Setup.** A is `(0,0,4,4)` and B is `(2,1,6,5)`.
+> **Setup.** Prediction P3 has best IoU 0.40 at threshold 0.5.
 >
 > **Steps.**
 >
-> 1. Compute intersection size `2*3`.
-> 2. Compute union `16+16-6`.
-> 3. Divide intersection by union.
+> 1. Compare IoU with threshold.
+> 2. Check whether that ground truth is unused.
+> 3. Mark TP or FP.
+> 4. Record the resulting artifact and compare it with the stated metric or residual for this visual task.
 >
-> **Answer.** IoU is `6/26=0.231`.
+> **Answer.** P3 is a false positive at IoU 0.5.
 >
-> **Check.** Box convention controls the arithmetic.
+> **Check.** Class confidence cannot rescue a bad box.
 
-> [!example] Ap Table {#ex:11-detection-ap-table}
-> **Problem.** Build precision-recall from ranked detections.
+> [!example] Read the ranked AP table. {#ex:11-detection-ap-table}
+> **Problem.** Read the ranked AP table.
 >
-> **Setup.** Use the AP artifact with three ground-truth objects.
->
-> **Steps.**
->
-> 1. Mark TP/FP by IoU and unused-GT rule.
-> 2. Accumulate precision and recall by rank.
-> 3. Integrate or interpolate according to the declared AP convention.
->
-> **Answer.** The precision-recall points are shown in the table.
->
-> **Check.** Duplicate predictions for one object become false positives.
-
-> [!example] Nms Crowd {#ex:11-detection-nms-crowd}
-> **Problem.** Diagnose NMS failure in a crowd.
->
-> **Setup.** Two nearby people have boxes with IoU 0.62 and threshold 0.5.
+> **Setup.** P1, P2, P3, P4 give cumulative precisions 1.00, 1.00, 0.67, 0.75.
 >
 > **Steps.**
 >
 > 1. Sort by score.
-> 2. Apply same-class suppression.
-> 3. Notice the lower-score true person is removed.
+> 2. Mark TP/FP.
+> 3. Track precision and recall after each prediction.
+> 4. Record the resulting artifact and compare it with the stated metric or residual for this visual task.
 >
-> **Answer.** Standard NMS can erase crowded objects.
+> **Answer.** Recall reaches 1.0 only after P4; AP depends on interpolation convention.
 >
-> **Check.** Soft-NMS or instance-aware detectors may help.
+> **Check.** AP is a curve summary, not a single threshold accuracy.
+
+> [!example] Apply NMS to overlapping boxes. {#ex:11-detection-nms-crowd}
+> **Problem.** Apply NMS to overlapping boxes.
+>
+> **Setup.** Two same-object boxes have IoU 0.72 and NMS threshold 0.5.
+>
+> **Steps.**
+>
+> 1. Keep the higher-score box.
+> 2. Suppress the lower-score duplicate.
+> 3. Do not suppress adjacent people if their IoU is below threshold and both are real.
+> 4. Record the resulting artifact and compare it with the stated metric or residual for this visual task.
+>
+> **Answer.** The duplicate pair collapses to one box.
+>
+> **Check.** NMS can hurt crowded scenes.
+
+> [!example] Explain class averaging. {#ex:11-detection-map-average}
+> **Problem.** Explain class averaging.
+>
+> **Setup.** Class car AP is 0.80 and class cone AP is 0.40.
+>
+> **Steps.**
+>
+> 1. Compute mean over classes.
+> 2. Inspect the low class separately.
+> 3. Avoid hiding rare-class failure behind aggregate mAP.
+> 4. Record the resulting artifact and compare it with the stated metric or residual for this visual task.
+>
+> **Answer.** mAP is 0.60, with cone as the weak class.
+>
+> **Check.** Aggregate metrics need class breakdown.
 
 ## Working Method
 
-1. State the desired output and coordinate, label, state, or metric space.
-2. Name the assumptions that make the chosen model legal.
-3. Compute one representative artifact by hand: a table, residual, mask, cost, or trace.
-4. Compare the result with the declared task metric.
+1. State the desired output and its coordinate, label, state, mask, box, depth, or metric space.
+2. Name the assumptions that make the chosen visual model legal.
+3. Compute or inspect one concrete artifact by hand.
+4. Compare the artifact with the declared task metric.
 5. Report one failure mode and the evidence that would reveal it.
 
 ## Practice
 
-1. **routine.** With 5 ground truths, ranked matches TP, FP, TP. Compute precision and recall after rank 3. Solution: Precision is `2/3`; recall is `2/5`.
-2. **conceptual.** Why can high classification accuracy coexist with poor detection AP? Solution: Detection also requires localization, confidence ranking, duplicates control, and missed-object handling.
-3. **derivation.** Explain why a duplicate box after the first true match is an FP. Solution: Each ground-truth object can be claimed once; later predictions on the same object do not find a new object.
-4. **synthesis.** Plan pedestrian detector evaluation. Solution: Use held-out scenes, IoU matching, AP/mAP, small/occluded subsets, NMS diagnostics, and failure galleries.
-5. **error-diagnosis.** mAP is low for small objects but high overall. What next? Solution: Report size-stratified AP and inspect resolution, anchors, feature pyramid, or training labels.
+1. **routine.** At IoU threshold 0.5, classify a prediction with IoU 0.62. Solution: It is geometrically eligible as a true positive if class matches and the ground truth is unused.
+2. **routine.** Compute precision after 3 true positives and 2 false positives. Solution: `3/5=0.60`.
+3. **conceptual.** Why can NMS fail in a crowded scene? Solution: Different nearby objects can have overlapping boxes, so suppression may remove real detections.
+4. **derivation.** Explain why AP uses ranked predictions. Solution: Confidence determines operating points; sweeping the ranked list forms a precision/recall curve.
+5. **synthesis.** Design a detector evaluation for warehouse bins. Solution: Report AP per class, mAP, IoU-threshold sensitivity, NMS errors in crowded shelves, and rare-object recall.
+6. **error-diagnosis.** mAP is high but small cones are missed. What should be audited? Solution: Audit anchor or feature stride, object size distribution, class imbalance, confidence thresholds, and per-size AP.
 
 ## Common Failure Mode
 
-The common failure is reporting only IoU or only accuracy. Repair it with ranked detections, AP/mAP, NMS, and class-specific failure analysis.
+Reporting mAP without showing IoU thresholds, duplicate handling, and weak classes. Repair with ranked tables, NMS traces, and class/size breakdowns.
 
 ## Replies
 
-To the first objection: libraries are useful after the model and checks are named; otherwise their output is hard to audit. To the second: learned systems still rely on visual data assumptions, losses, metrics, and failure analysis. To the third: plausible pictures can hide wrong coordinates, labels, identities, scale, or uncertainty.
+To the first objection: libraries are useful after the model, artifact, and checks are named; otherwise their output is hard to audit. To the second: learned systems still rely on visual data assumptions, losses, metrics, and failure analysis. To the third: plausible pictures can hide wrong coordinates, labels, identities, scale, uncertainty, or invalid data splits.

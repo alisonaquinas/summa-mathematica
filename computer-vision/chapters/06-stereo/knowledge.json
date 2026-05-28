@@ -10,6 +10,13 @@
       "deps": [
         "def:computer-vision-stereo"
       ]
+    },
+    {
+      "id": "def:stereo-artifact",
+      "deps": [
+        "def:computer-vision-stereo",
+        "def:stereo-workflow"
+      ]
     }
   ],
   "theorems": [
@@ -17,17 +24,29 @@
       "id": "thm:computer-vision-stereo-test",
       "deps": [
         "def:computer-vision-stereo",
-        "def:stereo-workflow"
+        "def:stereo-workflow",
+        "def:stereo-artifact"
+      ]
+    },
+    {
+      "id": "thm:stereo-pipeline-test",
+      "deps": [
+        "def:computer-vision-stereo",
+        "def:stereo-workflow",
+        "def:stereo-artifact"
       ]
     }
   ],
   "dependencies": [
     "def:computer-vision-stereo",
-    "def:stereo-workflow"
+    "def:stereo-workflow",
+    "def:stereo-artifact"
   ],
   "exports": [
     "def:computer-vision-stereo",
     "def:stereo-workflow",
-    "thm:computer-vision-stereo-test"
+    "def:stereo-artifact",
+    "thm:computer-vision-stereo-test",
+    "thm:stereo-pipeline-test"
   ]
 }

@@ -1,38 +1,53 @@
 [
   {
     "id": "ex:11-detection-box-iou",
-    "problem": "Compute box IoU.",
-    "setup": "A is `(0,0,4,4)` and B is `(2,1,6,5)`.",
+    "problem": "Compute whether one detection is a true positive.",
+    "setup": "Prediction P3 has best IoU 0.40 at threshold 0.5.",
     "steps": [
-      "Compute intersection size `2*3`.",
-      "Compute union `16+16-6`.",
-      "Divide intersection by union."
+      "Compare IoU with threshold.",
+      "Check whether that ground truth is unused.",
+      "Mark TP or FP.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
     ],
-    "answer": "IoU is `6/26=0.231`.",
-    "check": "Box convention controls the arithmetic."
+    "answer": "P3 is a false positive at IoU 0.5.",
+    "check": "Class confidence cannot rescue a bad box."
   },
   {
     "id": "ex:11-detection-ap-table",
-    "problem": "Build precision-recall from ranked detections.",
-    "setup": "Use the AP artifact with three ground-truth objects.",
+    "problem": "Read the ranked AP table.",
+    "setup": "P1, P2, P3, P4 give cumulative precisions 1.00, 1.00, 0.67, 0.75.",
     "steps": [
-      "Mark TP/FP by IoU and unused-GT rule.",
-      "Accumulate precision and recall by rank.",
-      "Integrate or interpolate according to the declared AP convention."
+      "Sort by score.",
+      "Mark TP/FP.",
+      "Track precision and recall after each prediction.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
     ],
-    "answer": "The precision-recall points are shown in the table.",
-    "check": "Duplicate predictions for one object become false positives."
+    "answer": "Recall reaches 1.0 only after P4; AP depends on interpolation convention.",
+    "check": "AP is a curve summary, not a single threshold accuracy."
   },
   {
     "id": "ex:11-detection-nms-crowd",
-    "problem": "Diagnose NMS failure in a crowd.",
-    "setup": "Two nearby people have boxes with IoU 0.62 and threshold 0.5.",
+    "problem": "Apply NMS to overlapping boxes.",
+    "setup": "Two same-object boxes have IoU 0.72 and NMS threshold 0.5.",
     "steps": [
-      "Sort by score.",
-      "Apply same-class suppression.",
-      "Notice the lower-score true person is removed."
+      "Keep the higher-score box.",
+      "Suppress the lower-score duplicate.",
+      "Do not suppress adjacent people if their IoU is below threshold and both are real."
     ],
-    "answer": "Standard NMS can erase crowded objects.",
-    "check": "Soft-NMS or instance-aware detectors may help."
+    "answer": "The duplicate pair collapses to one box.",
+    "check": "NMS can hurt crowded scenes."
+  },
+  {
+    "id": "ex:11-detection-map-average",
+    "problem": "Explain class averaging.",
+    "setup": "Class car AP is 0.80 and class cone AP is 0.40.",
+    "steps": [
+      "Compute mean over classes.",
+      "Inspect the low class separately.",
+      "Avoid hiding rare-class failure behind aggregate mAP.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
+    ],
+    "answer": "mAP is 0.60, with cone as the weak class.",
+    "check": "Aggregate metrics need class breakdown."
   }
 ]

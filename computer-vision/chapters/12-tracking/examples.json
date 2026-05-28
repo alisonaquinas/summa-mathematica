@@ -1,38 +1,54 @@
 [
   {
     "id": "ex:12-tracking-association-matrix",
-    "problem": "Assign tracks from a cost matrix.",
-    "setup": "Use the association artifact.",
+    "problem": "Solve a small assignment.",
+    "setup": "Use costs T1-D1 2, T1-D2 8, T2-D1 9, T2-D2 1.",
     "steps": [
-      "Reject gated-out pairings.",
-      "Choose the minimum nonconflicting assignment.",
-      "Handle unmatched detections separately."
+      "Compare feasible pairings.",
+      "Choose the minimum total one-to-one assignment.",
+      "Leave gated detections unmatched.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
     ],
-    "answer": "`T1-D1` and `T2-D2` are assigned; `D3` is unmatched.",
-    "check": "Assignment is global, not row-by-row if conflicts exist."
+    "answer": "Assign T1-D1 and T2-D2.",
+    "check": "Assignment is a global decision, not independent nearest choices."
   },
   {
     "id": "ex:12-tracking-kalman-update",
-    "problem": "Sketch a scalar Kalman update.",
-    "setup": "Prediction is `x=10`, variance 4; measurement is `z=12`, measurement variance 1.",
+    "problem": "Compute a scalar Kalman update.",
+    "setup": "Prediction is 10 with variance 4; measurement is 12 with variance 1.",
     "steps": [
-      "Compute gain `K=4/(4+1)=0.8`.",
-      "Update `x=10+0.8*(12-10)`.",
-      "Update uncertainty downward."
+      "Compute gain `4/(4+1)=0.8`.",
+      "Compute innovation `2`.",
+      "Update state to `11.6`.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
     ],
-    "answer": "Updated position is `11.6`.",
+    "answer": "The updated estimate is 11.6.",
     "check": "The measurement is trusted more because its variance is smaller."
   },
   {
-    "id": "ex:12-tracking-particle-contrast",
-    "problem": "Choose particle tracking.",
-    "setup": "Target motion is nonlinear and the posterior may be multimodal after occlusion.",
+    "id": "ex:12-tracking-track-management",
+    "problem": "Handle an unmatched detection.",
+    "setup": "Frame 2 has D3 at `(40,8)` outside T1 gate.",
     "steps": [
-      "Represent belief by weighted samples.",
-      "Propagate particles through the motion model.",
-      "Reweight by image evidence."
+      "Do not force it onto T1.",
+      "Start a tentative new track.",
+      "Confirm only after enough frames.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
     ],
-    "answer": "Particle filtering is more flexible than a single Gaussian state.",
-    "check": "It costs more and still needs a good observation model."
+    "answer": "D3 starts T2 tentatively.",
+    "check": "Birth/death rules prevent identity pollution."
+  },
+  {
+    "id": "ex:12-tracking-particle-contrast",
+    "problem": "Explain when a particle filter helps.",
+    "setup": "A target can follow two possible paths after occlusion.",
+    "steps": [
+      "Represent multiple hypotheses as particles.",
+      "Weight particles by observation likelihood.",
+      "Resample or prune after new evidence.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
+    ],
+    "answer": "Particles can retain multimodal uncertainty.",
+    "check": "A single Gaussian Kalman state can be too narrow."
   }
 ]

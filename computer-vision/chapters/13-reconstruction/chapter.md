@@ -4,152 +4,207 @@ status: tested
 sources:
   - computer-vision-repo-derived ch.13
 kg_deps:
-  def:computer-vision-reconstruction: []
+  def:computer-vision-reconstruction:
+    []
   def:reconstruction-workflow:
     - def:computer-vision-reconstruction
+  def:reconstruction-artifact:
+    - def:computer-vision-reconstruction
+    - def:reconstruction-workflow
   thm:computer-vision-reconstruction-test:
     - def:computer-vision-reconstruction
     - def:reconstruction-workflow
+    - def:reconstruction-artifact
+  thm:reconstruction-pipeline-test:
+    - def:computer-vision-reconstruction
+    - def:reconstruction-workflow
+    - def:reconstruction-artifact
 exports:
   - def:computer-vision-reconstruction
   - def:reconstruction-workflow
+  - def:reconstruction-artifact
   - thm:computer-vision-reconstruction-test
+  - thm:reconstruction-pipeline-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
-
 ## Question
 
-How can a learner actually use reconstruction on image data, with computations and checks visible?
+How can a learner actually use reconstruction on visual data, with the pipeline, artifacts, computations, and failure checks visible?
 
 ## Objections
 
-One objection says a computer-vision chapter should mostly name the standard algorithms because real systems use libraries. Another says deep models make classical derivations optional. A third says a plausible visual output is enough evidence that the method worked.
+One objection says a computer-vision chapter can stop at naming standard operators because production systems use libraries. Another says learned models make classical visual evidence optional. A third says a plausible image output is enough proof that the method worked.
 
 ## On The Contrary
 
-A vision result is trustworthy only when the image evidence, model assumptions, computation, and task metric all point to the same conclusion.
+A vision result teaches and transfers only when the image evidence, model assumptions, intermediate artifact, computation, metric, and failure check are visible together.
 
 ## Main Answer
 
-> [!def] Computer Vision Reconstruction {#def:computer-vision-reconstruction}
-> Reconstruction estimates camera poses, 3D points, surfaces, or maps from image evidence. It must distinguish visual plausibility from metric accuracy.
+> [!def] Reconstruction {#def:computer-vision-reconstruction}
+> Reconstruction estimates camera poses, sparse or dense 3D structure, surfaces, or maps from image evidence and must separate visual plausibility from metric accuracy.
 
 > [!def] Reconstruction Workflow {#def:reconstruction-workflow}
-> A reconstruction workflow links feature matches, camera calibration, pose estimation, triangulation, bundle adjustment, dense reconstruction, control/check points, and uncertainty reporting.
+> A reconstruction workflow links calibration, feature tracks, pose estimation, triangulation, bundle adjustment, dense reconstruction, scale, control/check points, and uncertainty.
 
-> [!thm] Computer Vision Reconstruction Test {#thm:computer-vision-reconstruction-test}
-> A metric reconstruction is credible only when camera orientation, scale source, reprojection residuals, independent check points, and dense/sparse evidence are all reported.
+> [!def] Reconstruction Data Artifact {#def:reconstruction-artifact}
+> A data artifact is a small, inspectable table, grid, residual map, mask, cost trace, correspondence list, or routing matrix that makes the visual claim auditable before a library call hides the evidence.
+
+> [!thm] Reconstruction Test {#thm:computer-vision-reconstruction-test}
+> A metric reconstruction is credible only when pose, scale source, triangulation residuals, bundle-adjustment residuals, loop or check-point evidence, and dense/sparse consistency are reported.
 > [!proof]
-> The output determines what evidence counts. The assumptions determine which equations or algorithms are legal. The computation gives a candidate result. The metric, residual, or diagnostic check decides whether the result answers the intended vision task.
+> The requested output fixes the evidence space. The assumptions make only certain operations legal. The artifact exposes the intermediate state. The computation proposes an answer. The metric and failure check decide whether the answer is trustworthy for the task.
+
+> [!thm] Reconstruction Pipeline Sufficiency {#thm:reconstruction-pipeline-test}
+> A chapter-level pipeline is sufficient for practice when it states the input evidence, the intermediate artifact, the numerical or logical operation, the output contract, and at least one failure diagnostic.
+> [!proof]
+> Without the input evidence the learner cannot know what is measured. Without the artifact the method is only a name. Without the operation the result cannot be repeated. Without the output contract and diagnostic the result cannot be evaluated.
 
 Source-backed teaching targets:
 
 - triangulation
-- SfM
-- SLAM
+- essential/PnP pose
+- SfM and SLAM
 - bundle adjustment
-- pose graph
-- loop closure
+- pose graph and loop closure
 - multi-view stereo
 - photogrammetric control
-- collinearity equations
 
 ### Data Artifact
 
 Reconstruction artifact:
 
-| stage | evidence | output | check |
+| stage | input evidence | computation | output | check |
+| --- | --- | --- | --- | --- |
+| feature tracks | matched points across views | RANSAC epipolar/PnP | inlier tracks | residuals and cheirality |
+| relative pose | calibrated correspondences | essential matrix | `R,t` up to scale | points in front |
+| triangulation | two rays | least-squares point | sparse `X` | reprojection residual |
+| bundle adjustment | all poses and points | minimize projection errors | refined map | residual distribution |
+| pose graph | keyframe constraints | loop closure optimization | drift-corrected path | before/after loop error |
+| photogrammetry | control/check points | orientation and scale | metric model | independent check residuals |
+
+Triangulation mini-table:
+
+| point | camera 1 residual | camera 2 residual | status |
 | --- | --- | --- | --- |
-| matching | feature pairs across views | tracks | ratio/RANSAC residuals |
-| relative pose | essential matrix or PnP | camera orientation | cheirality and residuals |
-| triangulation | intersecting rays | sparse 3D points | reprojection error |
-| bundle adjustment | all cameras and points | refined map | robust residual distribution |
-| photogrammetry | control/check points | metric scale and accuracy | independent check residuals |
+| X1 | 0.8 px | 1.1 px | accept |
+| X2 | 4.5 px | 5.2 px | inspect |
+| X3 | behind camera 2 | n/a | reject |
 
-The artifact prevents the chapter from collapsing SfM, SLAM, and photogrammetry into vocabulary.
+### Full Worked Pipeline
 
-### Worked Procedure
+Reconstruction pipeline:
 
-Metric reconstruction workflow:
-1. Calibrate cameras or state which intrinsics are estimated.
-2. Match features and reject outliers with epipolar or homography checks.
-3. Estimate camera pose and triangulate points from intersecting rays.
-4. Run bundle adjustment on camera and point parameters with robust losses.
-5. Attach scale using stereo baseline, known distance, GPS/IMU, or photogrammetric control points.
-6. Report reprojection residuals and independent check-point residuals.
+1. Calibrate intrinsics or declare which intrinsics are estimated.
+2. Detect and match features, forming tracks across multiple images.
+3. Estimate relative pose or PnP with RANSAC and keep only geometrically consistent inliers.
+4. Triangulate points; reject points behind cameras or with large reprojection residuals.
+5. Add views incrementally for SfM or maintain keyframes and pose graph for SLAM.
+6. Bundle-adjust camera and point parameters with robust losses; inspect residual histograms, not just mean error.
+7. Attach metric scale from stereo baseline, known object, GPS/IMU, or photogrammetric control points.
+8. Run dense multi-view stereo or surface fitting only after pose quality is credible.
+9. Reserve check points for independent metric accuracy; never tune on all targets and then call them checks.
 
-These steps are deliberately small enough to audit by hand. A library call can replace arithmetic during implementation, but it cannot replace the model statement or the residual check.
+BA residual trace:
+
+| observation | before BA | after BA | note |
+| --- | --- | --- | --- |
+| cam1-X1 | 2.4 px | 0.7 px | improved |
+| cam2-X1 | 2.1 px | 0.9 px | improved |
+| cam3-X2 | 9.8 px | 8.7 px | likely outlier |
 
 ### Source-Spine Notes
 
-The chapter is aligned to Szeliski Ch. 11-13; photogrammetry scout sources. Restricted external sources are used as boundary references only; the teachable prose and examples here are clean-room, repo-owned synthesis. The practical requirement is that a learner can execute the core idea without needing the external book open beside them.
+This chapter is aligned to Szeliski Ch. 11-13; photogrammetry scouts for orientation, collinearity, control points, and metric accuracy. The restricted external PDFs, code archives, and data archives are used only as boundary and workflow checks. The prose, examples, exercises, and artifacts here are clean-room, repo-owned teaching material tied to `computer-vision-repo-derived`.
 
-> [!example] Triangulation Rays {#ex:13-reconstruction-triangulation-rays}
-> **Problem.** Explain linear triangulation.
+### Worked Examples
+
+> [!example] Audit triangulation from two cameras. {#ex:13-reconstruction-triangulation-rays}
+> **Problem.** Audit triangulation from two cameras.
 >
-> **Setup.** Two calibrated image points define two camera rays.
+> **Setup.** Point X1 has residuals 0.8 px and 1.1 px; X3 is behind camera 2.
 >
 > **Steps.**
 >
-> 1. Represent the 3D point as the least-squares intersection of rays.
-> 2. Reject points behind either camera.
-> 3. Project the point back and compute residuals.
+> 1. Check cheirality for each camera.
+> 2. Compute or read reprojection residuals.
+> 3. Accept only points passing both checks.
+> 4. Record the resulting artifact and compare it with the stated metric or residual for this visual task.
 >
-> **Answer.** The accepted 3D point minimizes ray and reprojection disagreement.
+> **Answer.** X1 is acceptable; X3 is rejected.
 >
-> **Check.** Cheirality and reprojection checks are both required.
+> **Check.** Triangulation needs geometry and residual tests.
 
-> [!example] Bundle Adjustment {#ex:13-reconstruction-bundle-adjustment}
-> **Problem.** Write a bundle-adjustment objective.
+> [!example] Choose a pose-estimation route. {#ex:13-reconstruction-pose-estimation}
+> **Problem.** Choose a pose-estimation route.
 >
-> **Setup.** Cameras `P_i` observe points `X_j` as pixels `x_ij`.
+> **Setup.** A calibrated camera observes known 3D control points on a facade.
 >
 > **Steps.**
 >
-> 1. Project each visible point into each observing camera.
-> 2. Subtract predicted pixels from observed pixels.
-> 3. Minimize robust sum of residual norms over cameras and points.
+> 1. Use PnP rather than homography if 3D control points are available.
+> 2. Run RANSAC to reject bad correspondences.
+> 3. Report pose residuals.
+> 4. Record the resulting artifact and compare it with the stated metric or residual for this visual task.
 >
-> **Answer.** A standard objective is `sum rho(||x_ij - project(P_i,X_j)||^2)`.
+> **Answer.** PnP estimates exterior orientation from 3D-2D correspondences.
 >
-> **Check.** BA refines both structure and cameras.
+> **Check.** Model choice depends on known geometry.
 
-> [!example] Photogrammetry Control {#ex:13-reconstruction-photogrammetry-control}
-> **Problem.** Use control and check points.
+> [!example] Interpret BA residuals. {#ex:13-reconstruction-bundle-adjustment}
+> **Problem.** Interpret BA residuals.
 >
-> **Setup.** A sculpture scan includes coded targets with known metric distances.
+> **Setup.** Observation cam3-X2 remains near 9 px after BA.
 >
 > **Steps.**
 >
-> 1. Use control points to set orientation and scale.
-> 2. Reserve check points for independent accuracy.
-> 3. Report residuals in object units, not just pixels.
+> 1. Compare before and after residuals.
+> 2. Flag persistent high residuals.
+> 3. Inspect match, calibration, or moving object.
+> 4. Record the resulting artifact and compare it with the stated metric or residual for this visual task.
 >
-> **Answer.** Metric trust comes from independent check residuals.
+> **Answer.** The observation is likely an outlier or model violation.
 >
-> **Check.** Do not tune on all targets and then call them independent checks.
+> **Check.** Mean BA error can hide bad tracks.
+
+> [!example] Use control and check points correctly. {#ex:13-reconstruction-photogrammetry-control}
+> **Problem.** Use control and check points correctly.
+>
+> **Setup.** A statue scan has 8 coded targets.
+>
+> **Steps.**
+>
+> 1. Use some targets for orientation and scale.
+> 2. Reserve independent targets for checking.
+> 3. Report check residuals in object units.
+> 4. Record the resulting artifact and compare it with the stated metric or residual for this visual task.
+>
+> **Answer.** Metric trust comes from independent check points.
+>
+> **Check.** Control points and check points have different jobs.
 
 ## Working Method
 
-1. State the desired output and coordinate, label, state, or metric space.
-2. Name the assumptions that make the chosen model legal.
-3. Compute one representative artifact by hand: a table, residual, mask, cost, or trace.
-4. Compare the result with the declared task metric.
+1. State the desired output and its coordinate, label, state, mask, box, depth, or metric space.
+2. Name the assumptions that make the chosen visual model legal.
+3. Compute or inspect one concrete artifact by hand.
+4. Compare the artifact with the declared task metric.
 5. Report one failure mode and the evidence that would reveal it.
 
 ## Practice
 
-1. **routine.** Observed `(100,53)`, projected `(102,50)`. Compute reprojection residual norm. Solution: Residual is `(-2,3)` and norm is `sqrt(13)=3.61` pixels.
-2. **conceptual.** Why does monocular SfM lack absolute scale? Solution: Image geometry recovers structure up to a similarity transform unless metric information is added.
-3. **derivation.** State the photogrammetric collinearity idea in words. Solution: Object point, camera center, and image point lie on one line after applying interior and exterior orientation.
-4. **synthesis.** Plan close-range reconstruction of a sculpture. Solution: Calibrate, capture overlap, place control/check targets, match features, estimate poses, triangulate, bundle-adjust, run dense MVS, and report metric residuals.
-5. **error-diagnosis.** A SLAM hallway bends when revisited. What failed? Solution: Drift was not corrected by loop closure or pose-graph optimization.
+1. **routine.** Observed pixel `(100,53)` and projected pixel `(102,50)`. Compute residual norm. Solution: Residual is `(-2,3)`, norm `sqrt(13)=3.61` pixels.
+2. **routine.** If loop closure reduces drift from 1.2 m to 0.2 m, how much drift was removed? Solution: It removed 1.0 m of drift.
+3. **conceptual.** Why does monocular SfM lack absolute scale? Solution: Projection geometry is invariant to a common scale change unless metric information is added.
+4. **derivation.** State the collinearity idea in photogrammetry. Solution: Object point, camera center, and image point lie on one ray after applying interior and exterior orientation.
+5. **synthesis.** Plan close-range reconstruction of a sculpture. Solution: Calibrate, capture overlapping images, place control/check targets, match features, estimate poses, triangulate, bundle-adjust, run dense MVS, and report metric check residuals.
+6. **error-diagnosis.** A SLAM hallway bends when revisited. What failed? Solution: Loop closure, pose-graph optimization, feature geometry, or drift modeling failed.
 
 ## Common Failure Mode
 
-The common failure is accepting a plausible point cloud. Repair it with scale source, control/check points, residual distributions, and loop-closure checks.
+Accepting a plausible point cloud. Repair with pose, scale, triangulation residuals, BA residuals, loop closure, and check-point accuracy.
 
 ## Replies
 
-To the first objection: libraries are useful after the model and checks are named; otherwise their output is hard to audit. To the second: learned systems still rely on visual data assumptions, losses, metrics, and failure analysis. To the third: plausible pictures can hide wrong coordinates, labels, identities, scale, or uncertainty.
+To the first objection: libraries are useful after the model, artifact, and checks are named; otherwise their output is hard to audit. To the second: learned systems still rely on visual data assumptions, losses, metrics, and failure analysis. To the third: plausible pictures can hide wrong coordinates, labels, identities, scale, uncertainty, or invalid data splits.

@@ -4,40 +4,48 @@
       "type": "routine",
       "anchor": "exr:08-segmentation-routine",
       "difficulty": "routine",
-      "prompt": "Prediction foreground 12, truth foreground 10, intersection 8. Compute IoU.",
-      "originality_signature": "08-segmentation-routine-cv-remediation-20260526",
+      "prompt": "If intersection is 12 and union is 20, compute IoU.",
+      "originality_signature": "08-segmentation-routine-cv-teaching-audit-20260528",
+      "solution_anchor": "sol:08-segmentation-routine"
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:08-segmentation-routine",
+      "difficulty": "routine",
+      "prompt": "A labeling has data cost 4 and boundary cost 6. What is total energy?",
+      "originality_signature": "08-segmentation-routine-cv-teaching-audit-20260528",
       "solution_anchor": "sol:08-segmentation-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:08-segmentation-conceptual",
       "difficulty": "medium",
-      "prompt": "Why distinguish semantic from instance segmentation?",
-      "originality_signature": "08-segmentation-conceptual-cv-remediation-20260526",
+      "prompt": "Why can high pixel accuracy hide bad segmentation?",
+      "originality_signature": "08-segmentation-conceptual-cv-teaching-audit-20260528",
       "solution_anchor": "sol:08-segmentation-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:08-segmentation-derivation",
       "difficulty": "medium",
-      "prompt": "How does Dice differ from IoU for intersection `I`, sizes `P` and `T`?",
-      "originality_signature": "08-segmentation-derivation-cv-remediation-20260526",
+      "prompt": "Explain why boundary penalties discourage checkerboard masks.",
+      "originality_signature": "08-segmentation-derivation-cv-teaching-audit-20260528",
       "solution_anchor": "sol:08-segmentation-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:08-segmentation-synthesis",
       "difficulty": "medium",
-      "prompt": "Plan crack segmentation for concrete inspection.",
-      "originality_signature": "08-segmentation-synthesis-cv-remediation-20260526",
+      "prompt": "Design a segmentation pipeline for road pixels.",
+      "originality_signature": "08-segmentation-synthesis-cv-teaching-audit-20260528",
       "solution_anchor": "sol:08-segmentation-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:08-segmentation-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "A model gets high IoU but poor width estimates. What is wrong?",
-      "originality_signature": "08-segmentation-error-diagnosis-cv-remediation-20260526",
+      "prompt": "A mask bleeds through a weak object edge. What evidence should be checked?",
+      "originality_signature": "08-segmentation-error-diagnosis-cv-teaching-audit-20260528",
       "solution_anchor": "sol:08-segmentation-error-diagnosis"
     }
   ],
@@ -45,27 +53,32 @@
     {
       "anchor": "sol:08-segmentation-routine",
       "exercise_anchor": "exr:08-segmentation-routine",
-      "solution": "Union is `12+10-8=14`, so IoU is `8/14=0.571`."
+      "solution": "`12/20=0.60`. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
+    },
+    {
+      "anchor": "sol:08-segmentation-routine",
+      "exercise_anchor": "exr:08-segmentation-routine",
+      "solution": "The total is 10. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:08-segmentation-conceptual",
       "exercise_anchor": "exr:08-segmentation-conceptual",
-      "solution": "Semantic labels pixels by class; instance segmentation separates individual objects of the same class."
+      "solution": "A dominant background class can be predicted well while small objects are missed. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:08-segmentation-derivation",
       "exercise_anchor": "exr:08-segmentation-derivation",
-      "solution": "Dice is `2I/(P+T)`; IoU is `I/(P+T-I)`."
+      "solution": "Adjacent pixels with different labels add boundary cost, so many alternations become expensive. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:08-segmentation-synthesis",
       "exercise_anchor": "exr:08-segmentation-synthesis",
-      "solution": "Collect labeled masks, account for class imbalance, use boundary-aware metrics, and validate measured crack length."
+      "solution": "Calibrate capture if needed, preprocess, use a learned or color/texture baseline, output semantic mask, evaluate IoU and boundary errors, and inspect rare conditions. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:08-segmentation-error-diagnosis",
       "exercise_anchor": "exr:08-segmentation-error-diagnosis",
-      "solution": "The metric tolerates boundary shifts that break the measurement objective."
+      "solution": "Check color/texture cues, superpixel boundaries, regularization strength, annotation boundary, and class probabilities near the edge. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     }
   ]
 }

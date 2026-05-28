@@ -10,6 +10,13 @@
       "deps": [
         "def:computer-vision-edges-and-corners"
       ]
+    },
+    {
+      "id": "def:edges-and-corners-artifact",
+      "deps": [
+        "def:computer-vision-edges-and-corners",
+        "def:edges-and-corners-workflow"
+      ]
     }
   ],
   "theorems": [
@@ -17,17 +24,29 @@
       "id": "thm:computer-vision-edges-and-corners-test",
       "deps": [
         "def:computer-vision-edges-and-corners",
-        "def:edges-and-corners-workflow"
+        "def:edges-and-corners-workflow",
+        "def:edges-and-corners-artifact"
+      ]
+    },
+    {
+      "id": "thm:edges-and-corners-pipeline-test",
+      "deps": [
+        "def:computer-vision-edges-and-corners",
+        "def:edges-and-corners-workflow",
+        "def:edges-and-corners-artifact"
       ]
     }
   ],
   "dependencies": [
     "def:computer-vision-edges-and-corners",
-    "def:edges-and-corners-workflow"
+    "def:edges-and-corners-workflow",
+    "def:edges-and-corners-artifact"
   ],
   "exports": [
     "def:computer-vision-edges-and-corners",
     "def:edges-and-corners-workflow",
-    "thm:computer-vision-edges-and-corners-test"
+    "def:edges-and-corners-artifact",
+    "thm:computer-vision-edges-and-corners-test",
+    "thm:edges-and-corners-pipeline-test"
   ]
 }

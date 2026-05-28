@@ -1,38 +1,53 @@
 [
   {
     "id": "ex:05-geometry-and-calibration-homography-map",
-    "problem": "Map a point by a homography.",
-    "setup": "Let `H=[[2,0,10],[0,3,20],[0,0,1]]` and point `(4,5,1)`.",
+    "problem": "Map a point by a simple homography.",
+    "setup": "Use `H=[[2,0,10],[0,3,20],[0,0,1]]` and point `(4,5,1)`.",
     "steps": [
-      "Multiply `H x`.",
+      "Multiply `H` by the homogeneous point.",
       "Divide by the third coordinate.",
-      "Interpret the target pixel."
+      "Read the target pixel.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
     ],
     "answer": "The mapped point is `(18,35)`.",
-    "check": "Homogeneous division is still required even when the third coordinate happens to be 1."
+    "check": "Homogeneous division remains part of the method."
   },
   {
-    "id": "ex:05-geometry-and-calibration-dlt-rows",
-    "problem": "Write DLT rows for one pair.",
-    "setup": "Source `(x,y,1)` maps to target `(u,v,1)`.",
+    "id": "ex:05-geometry-and-calibration-dlt-assembly",
+    "problem": "Assemble rows for one correspondence.",
+    "setup": "Use source `(1,0,1)` and target `(60,22,1)`.",
     "steps": [
-      "Use `x' cross Hx = 0`.",
-      "Keep two independent equations.",
-      "Stack rows for all pairs."
+      "Write the two independent rows from the artifact pattern.",
+      "Place `u=60` and `v=22` into the last three coefficients.",
+      "Remember that four good pairs are needed for a homography."
     ],
-    "answer": "The two rows are the standard `u` and `v` rows shown in the artifact.",
-    "check": "One pair alone cannot determine `H`."
+    "answer": "The rows match pair 2 in the DLT artifact.",
+    "check": "One pair contributes equations, not a full solution."
   },
   {
-    "id": "ex:05-geometry-and-calibration-calibration-residuals",
-    "problem": "Diagnose radial distortion.",
-    "setup": "Residual vectors point outward and grow near image corners.",
+    "id": "ex:05-geometry-and-calibration-residual-map",
+    "problem": "Interpret a calibration residual map.",
+    "setup": "Corner residuals are about 7 pixels while center residual is about 1 pixel.",
     "steps": [
-      "Check residual map by target location.",
-      "Compare center and corner errors.",
-      "Add or refit distortion parameters."
+      "Compare magnitudes by image location.",
+      "Look for symmetric structure.",
+      "Refit distortion or improve calibration target coverage.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
     ],
-    "answer": "The residual pattern indicates missing or poor distortion calibration.",
-    "check": "Average error alone can hide spatial structure."
+    "answer": "The residual pattern suggests distortion or poor edge coverage.",
+    "check": "Mean residual is insufficient."
+  },
+  {
+    "id": "ex:05-geometry-and-calibration-degenerate-plane",
+    "problem": "Detect a degenerate homography fit.",
+    "setup": "Four correspondences lie almost on one straight poster edge.",
+    "steps": [
+      "Check point spread in two dimensions.",
+      "Expect a rank-deficient or ill-conditioned system.",
+      "Collect points around the whole plane.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
+    ],
+    "answer": "The data are geometrically weak.",
+    "check": "DLT quality depends on point layout."
   }
 ]

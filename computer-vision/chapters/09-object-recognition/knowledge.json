@@ -10,6 +10,13 @@
       "deps": [
         "def:computer-vision-object-recognition"
       ]
+    },
+    {
+      "id": "def:object-recognition-artifact",
+      "deps": [
+        "def:computer-vision-object-recognition",
+        "def:object-recognition-workflow"
+      ]
     }
   ],
   "theorems": [
@@ -17,17 +24,29 @@
       "id": "thm:computer-vision-object-recognition-test",
       "deps": [
         "def:computer-vision-object-recognition",
-        "def:object-recognition-workflow"
+        "def:object-recognition-workflow",
+        "def:object-recognition-artifact"
+      ]
+    },
+    {
+      "id": "thm:object-recognition-pipeline-test",
+      "deps": [
+        "def:computer-vision-object-recognition",
+        "def:object-recognition-workflow",
+        "def:object-recognition-artifact"
       ]
     }
   ],
   "dependencies": [
     "def:computer-vision-object-recognition",
-    "def:object-recognition-workflow"
+    "def:object-recognition-workflow",
+    "def:object-recognition-artifact"
   ],
   "exports": [
     "def:computer-vision-object-recognition",
     "def:object-recognition-workflow",
-    "thm:computer-vision-object-recognition-test"
+    "def:object-recognition-artifact",
+    "thm:computer-vision-object-recognition-test",
+    "thm:object-recognition-pipeline-test"
   ]
 }

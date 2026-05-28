@@ -10,6 +10,13 @@
       "deps": [
         "def:computer-vision-feature-descriptors"
       ]
+    },
+    {
+      "id": "def:feature-descriptors-artifact",
+      "deps": [
+        "def:computer-vision-feature-descriptors",
+        "def:feature-descriptors-workflow"
+      ]
     }
   ],
   "theorems": [
@@ -17,17 +24,29 @@
       "id": "thm:computer-vision-feature-descriptors-test",
       "deps": [
         "def:computer-vision-feature-descriptors",
-        "def:feature-descriptors-workflow"
+        "def:feature-descriptors-workflow",
+        "def:feature-descriptors-artifact"
+      ]
+    },
+    {
+      "id": "thm:feature-descriptors-pipeline-test",
+      "deps": [
+        "def:computer-vision-feature-descriptors",
+        "def:feature-descriptors-workflow",
+        "def:feature-descriptors-artifact"
       ]
     }
   ],
   "dependencies": [
     "def:computer-vision-feature-descriptors",
-    "def:feature-descriptors-workflow"
+    "def:feature-descriptors-workflow",
+    "def:feature-descriptors-artifact"
   ],
   "exports": [
     "def:computer-vision-feature-descriptors",
     "def:feature-descriptors-workflow",
-    "thm:computer-vision-feature-descriptors-test"
+    "def:feature-descriptors-artifact",
+    "thm:computer-vision-feature-descriptors-test",
+    "thm:feature-descriptors-pipeline-test"
   ]
 }

@@ -1,38 +1,54 @@
 [
   {
     "id": "ex:04-feature-descriptors-descriptor-histogram",
-    "problem": "Build a tiny orientation descriptor.",
-    "setup": "A patch has gradient-orientation counts `[3,1,0,4]` in four bins.",
+    "problem": "Normalize a tiny orientation histogram.",
+    "setup": "Feature A has bins `(8,2,1,1)`.",
     "steps": [
-      "Normalize the count vector by its sum.",
-      "Compare the vector with another patch by Euclidean distance.",
-      "Remember that a real SIFT-style descriptor pools many cells and orientation bins."
+      "Compute norm approximately `sqrt(70)=8.37`.",
+      "Divide each bin by the norm.",
+      "Compare the dominant orientation with weaker bins.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
     ],
-    "answer": "The normalized descriptor is `[0.375,0.125,0,0.5]`.",
-    "check": "The vector describes a patch, not a point coordinate."
+    "answer": "The normalized descriptor is about `(0.96,0.24,0.12,0.12)`.",
+    "check": "Descriptor construction is a numeric artifact, not a label."
   },
   {
-    "id": "ex:04-feature-descriptors-ransac-table",
-    "problem": "Classify RANSAC inliers from residuals.",
-    "setup": "Residuals are `1.1`, `2.4`, and `18.0` pixels with threshold 3 pixels.",
+    "id": "ex:04-feature-descriptors-ratio-test",
+    "problem": "Apply a nearest-neighbor ratio test.",
+    "setup": "Feature B has best distance 0.31 and second distance 0.34.",
     "steps": [
-      "Compare each residual to the threshold.",
-      "Count inliers.",
-      "Refit the model on inliers, not on rejected points."
+      "Compute `0.31/0.34=0.91`.",
+      "Compare with a threshold such as 0.8.",
+      "Reject if the match is not distinctive.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
     ],
-    "answer": "The first two are inliers; the last is an outlier.",
-    "check": "The threshold is in pixel residual units."
+    "answer": "The match is rejected.",
+    "check": "Ambiguous descriptors need geometric or data repair."
+  },
+  {
+    "id": "ex:04-feature-descriptors-ransac-refit",
+    "problem": "Score a RANSAC model.",
+    "setup": "Use residuals `0.6,1.1,3.8,0.9,8.0` with threshold 2.0.",
+    "steps": [
+      "Mark inliers and outliers.",
+      "Count inliers.",
+      "Refit only if consensus is strong enough.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
+    ],
+    "answer": "Three of five matches are inliers.",
+    "check": "RANSAC needs residuals, not just random sampling."
   },
   {
     "id": "ex:04-feature-descriptors-repeated-window",
-    "problem": "Diagnose false matches on repeated windows.",
-    "setup": "Many windows produce ratios near 0.95 and two plausible homographies.",
+    "problem": "Diagnose repeated facade matches.",
+    "setup": "A building has 20 identical windows and many descriptors have ratio 0.95.",
     "steps": [
-      "Check nearest and second-nearest distances.",
-      "Reject high ratios.",
-      "Segment by plane or gather broader spatial evidence."
+      "Identify repeated texture.",
+      "Strengthen geometric model or add global constraints.",
+      "Inspect residual clusters after RANSAC.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
     ],
-    "answer": "The scene has appearance repetition and possibly multiple planes.",
-    "check": "RANSAC cannot make one model fit two genuine planes."
+    "answer": "Descriptor evidence is ambiguous; geometry must disambiguate.",
+    "check": "Low descriptor distance can still be wrong."
   }
 ]

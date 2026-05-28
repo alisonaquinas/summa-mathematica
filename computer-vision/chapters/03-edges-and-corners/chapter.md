@@ -4,147 +4,196 @@ status: tested
 sources:
   - computer-vision-repo-derived ch.3
 kg_deps:
-  def:computer-vision-edges-and-corners: []
+  def:computer-vision-edges-and-corners:
+    []
   def:edges-and-corners-workflow:
     - def:computer-vision-edges-and-corners
+  def:edges-and-corners-artifact:
+    - def:computer-vision-edges-and-corners
+    - def:edges-and-corners-workflow
   thm:computer-vision-edges-and-corners-test:
     - def:computer-vision-edges-and-corners
     - def:edges-and-corners-workflow
+    - def:edges-and-corners-artifact
+  thm:edges-and-corners-pipeline-test:
+    - def:computer-vision-edges-and-corners
+    - def:edges-and-corners-workflow
+    - def:edges-and-corners-artifact
 exports:
   - def:computer-vision-edges-and-corners
   - def:edges-and-corners-workflow
+  - def:edges-and-corners-artifact
   - thm:computer-vision-edges-and-corners-test
+  - thm:edges-and-corners-pipeline-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
-
 ## Question
 
-How can a learner actually use edges and corners on image data, with computations and checks visible?
+How can a learner actually use edges and corners on visual data, with the pipeline, artifacts, computations, and failure checks visible?
 
 ## Objections
 
-One objection says a computer-vision chapter should mostly name the standard algorithms because real systems use libraries. Another says deep models make classical derivations optional. A third says a plausible visual output is enough evidence that the method worked.
+One objection says a computer-vision chapter can stop at naming standard operators because production systems use libraries. Another says learned models make classical visual evidence optional. A third says a plausible image output is enough proof that the method worked.
 
 ## On The Contrary
 
-A vision result is trustworthy only when the image evidence, model assumptions, computation, and task metric all point to the same conclusion.
+A vision result teaches and transfers only when the image evidence, model assumptions, intermediate artifact, computation, metric, and failure check are visible together.
 
 ## Main Answer
 
-> [!def] Computer Vision Edges And Corners {#def:computer-vision-edges-and-corners}
-> Edges are high-gradient image events; corners are local neighborhoods with strong intensity change in two directions. Edge and corner detectors convert local derivative evidence into sparse geometric cues.
+> [!def] Edges And Corners {#def:computer-vision-edges-and-corners}
+> Edges and corners are sparse image events where intensity changes are stable enough to support localization, matching, or shape evidence.
 
 > [!def] Edges And Corners Workflow {#def:edges-and-corners-workflow}
-> An edge/corner workflow states the derivative scale, suppression rule, threshold rule, repeatability target, and failure mode before using features downstream.
+> An edge/corner workflow carries an image crop through derivatives, orientation, suppression or tensor aggregation, thresholding, scale selection, and repeatability checks.
 
-> [!thm] Computer Vision Edges And Corners Test {#thm:computer-vision-edges-and-corners-test}
-> A detector output is defensible when gradient evidence, scale, non-maximum suppression or tensor eigenvalues, and threshold decisions are all visible.
+> [!def] Edges And Corners Data Artifact {#def:edges-and-corners-artifact}
+> A data artifact is a small, inspectable table, grid, residual map, mask, cost trace, correspondence list, or routing matrix that makes the visual claim auditable before a library call hides the evidence.
+
+> [!thm] Edges And Corners Test {#thm:computer-vision-edges-and-corners-test}
+> An edge or corner claim is credible when the gradient/tensor numbers, selected pixels, scale, and rejection thresholds are all visible.
 > [!proof]
-> The output determines what evidence counts. The assumptions determine which equations or algorithms are legal. The computation gives a candidate result. The metric, residual, or diagnostic check decides whether the result answers the intended vision task.
+> The requested output fixes the evidence space. The assumptions make only certain operations legal. The artifact exposes the intermediate state. The computation proposes an answer. The metric and failure check decide whether the answer is trustworthy for the task.
+
+> [!thm] Edges And Corners Pipeline Sufficiency {#thm:edges-and-corners-pipeline-test}
+> A chapter-level pipeline is sufficient for practice when it states the input evidence, the intermediate artifact, the numerical or logical operation, the output contract, and at least one failure diagnostic.
+> [!proof]
+> Without the input evidence the learner cannot know what is measured. Without the artifact the method is only a name. Without the operation the result cannot be repeated. Without the output contract and diagnostic the result cannot be evaluated.
 
 Source-backed teaching targets:
 
 - finite differences
-- Canny
+- Canny trace
 - non-maximum suppression
 - hysteresis
-- structure tensor
 - Harris response
-- scale
+- scale-space
 
 ### Data Artifact
 
-Canny trace artifact:
+Gradient and corner artifact:
 
-| Pixel | Magnitude | Direction bin | Local comparison | Decision |
-| --- | ---: | --- | --- | --- |
-| A | 12 | horizontal | neighbor magnitudes 8 and 5 | keep as local max |
-| B | 9 | horizontal | neighbor magnitudes 14 and 3 | suppress |
-| C | 5 | horizontal | connected to strong A and above low threshold | keep by hysteresis |
+| pixel | `Ix` | `Iy` | magnitude | orientation bin | NMS result | hysteresis state |
+| --- | --- | --- | --- | --- | --- | --- |
+| A | 5 | 0 | 5 | horizontal | suppress | weak reject |
+| B | 20 | 2 | 20.1 | horizontal | keep | strong edge |
+| C | 9 | 1 | 9.1 | horizontal | keep only if connected | weak linked |
+| D | 1 | 18 | 18.0 | vertical | keep | strong edge |
 
-This table turns the usual Canny list into decisions a learner can audit.
+Harris window artifact:
 
-### Worked Procedure
+| window | `sum Ix^2` | `sum Iy^2` | `sum IxIy` | interpretation |
+| --- | --- | --- | --- | --- |
+| vertical edge | 90 | 4 | 2 | one strong direction |
+| corner | 70 | 65 | 8 | two strong directions |
+| flat patch | 3 | 2 | 0 | no stable point |
 
-Corner workflow:
-1. Smooth before differentiating if noise is present.
-2. Compute `I_x` and `I_y` over a patch.
-3. Accumulate the structure tensor entries `sum I_x^2`, `sum I_x I_y`, `sum I_y^2`.
-4. Inspect eigenvalues or Harris response.
-5. Reject low-response and non-repeatable points.
+### Full Worked Pipeline
 
-These steps are deliberately small enough to audit by hand. A library call can replace arithmetic during implementation, but it cannot replace the model statement or the residual check.
+Patch-to-feature pipeline:
+
+1. Smooth the crop before derivatives so noise does not dominate finite differences.
+2. Compute `Ix`, `Iy`, magnitude, and orientation for each candidate pixel.
+3. For Canny-style edges, compare a pixel only with neighbors along the gradient direction and suppress non-maxima.
+4. Apply high and low thresholds, then keep weak pixels only when connected to strong pixels.
+5. For corners, aggregate derivative products in a window to form the structure tensor.
+6. Interpret two large eigen-directions as a corner, one large direction as an edge, and neither as flat.
+7. Repeat at a second scale when the object size changes, and report whether detections remain stable.
+
+Scale artifact: a 1-pixel checker corner is stable at sigma 1, but a blurred junction of width 9 pixels needs a larger scale. A detector without a scale check can either chase texture or miss true junctions.
 
 ### Source-Spine Notes
 
-The chapter is aligned to Szeliski Ch. 7; feature extraction skill lane. Restricted external sources are used as boundary references only; the teachable prose and examples here are clean-room, repo-owned synthesis. The practical requirement is that a learner can execute the core idea without needing the external book open beside them.
+This chapter is aligned to Szeliski Ch. 7; feature extraction lane. The restricted external PDFs, code archives, and data archives are used only as boundary and workflow checks. The prose, examples, exercises, and artifacts here are clean-room, repo-owned teaching material tied to `computer-vision-repo-derived`.
 
-> [!example] Nms Trace {#ex:03-edges-and-corners-nms-trace}
-> **Problem.** Apply non-maximum suppression.
+### Worked Examples
+
+> [!example] Trace one edge candidate through NMS and hysteresis. {#ex:03-edges-and-corners-nms-hysteresis}
+> **Problem.** Trace one edge candidate through NMS and hysteresis.
 >
-> **Setup.** Magnitude at B is 9, but one directional neighbor is 14.
+> **Setup.** Pixel B has magnitude 20.1; neighboring magnitudes along orientation are 9.1 and 5.
 >
 > **Steps.**
 >
-> 1. Compare only along the gradient direction.
-> 2. Suppress if a directional neighbor is larger.
-> 3. Keep local maxima for thresholding.
+> 1. Keep B because it is locally maximal.
+> 2. Mark B strong because it exceeds the high threshold 15.
+> 3. Keep connected weak pixel C only because B is adjacent.
+> 4. Record the resulting artifact and compare it with the stated metric or residual for this visual task.
 >
-> **Answer.** B is suppressed.
+> **Answer.** B survives and C survives through connectivity.
 >
-> **Check.** Suppression uses direction, not all eight neighbors indiscriminately.
+> **Check.** Hysteresis is not the same as one global threshold.
 
-> [!example] Harris Eigenvalues {#ex:03-edges-and-corners-harris-eigenvalues}
-> **Problem.** Classify a structure tensor.
+> [!example] Classify a structure tensor window. {#ex:03-edges-and-corners-harris-window}
+> **Problem.** Classify a structure tensor window.
 >
-> **Setup.** A patch has eigenvalues `lambda1=80`, `lambda2=70`.
+> **Setup.** Use `sum Ix^2=70`, `sum Iy^2=65`, and `sum IxIy=8`.
 >
 > **Steps.**
 >
-> 1. Both eigenvalues are large.
-> 2. Change is strong in two directions.
-> 3. Classify as a corner-like region.
+> 1. Observe that both directional energy terms are large.
+> 2. Compare with the edge row where one term dominates.
+> 3. Classify the window by two-direction stability.
+> 4. Record the resulting artifact and compare it with the stated metric or residual for this visual task.
 >
-> **Answer.** The patch is a corner candidate.
+> **Answer.** The window is corner-like.
 >
-> **Check.** An edge has one large and one small eigenvalue.
+> **Check.** A corner is not just a large gradient.
 
-> [!example] Scale Failure {#ex:03-edges-and-corners-scale-failure}
-> **Problem.** Diagnose missing large rounded corners.
+> [!example] Explain a missed thick corner. {#ex:03-edges-and-corners-scale-choice}
+> **Problem.** Explain a missed thick corner.
 >
-> **Setup.** A detector uses a tiny derivative scale on a blurred rounded object.
+> **Setup.** A junction has width 9 pixels and derivatives were measured at sigma 1.
 >
 > **Steps.**
 >
-> 1. Compare feature size with derivative scale.
-> 2. Increase scale or use scale-space selection.
-> 3. Check repeatability across views.
+> 1. Compare feature width with derivative scale.
+> 2. Expect fragmented responses at too small a scale.
+> 3. Retry at a larger scale and test repeatability.
+> 4. Record the resulting artifact and compare it with the stated metric or residual for this visual task.
 >
-> **Answer.** The detector scale is mismatched.
+> **Answer.** The detector scale is too small.
 >
-> **Check.** The feature is not absent from the scene; it is absent at that scale.
+> **Check.** Scale is part of the feature definition.
+
+> [!example] Build a 4-pixel edge map from the table. {#ex:03-edges-and-corners-edge-map-artifact}
+> **Problem.** Build a 4-pixel edge map from the table.
+>
+> **Setup.** Use high threshold 15 and low threshold 8.
+>
+> **Steps.**
+>
+> 1. Strong pixels are B and D.
+> 2. Weak candidate C is above low threshold.
+> 3. Keep C only if connected to a strong pixel along the edge trace.
+> 4. Record the resulting artifact and compare it with the stated metric or residual for this visual task.
+>
+> **Answer.** The final map contains B, C, and D if C is connected; A is rejected.
+>
+> **Check.** Thresholding plus connectivity defines the output.
 
 ## Working Method
 
-1. State the desired output and coordinate, label, state, or metric space.
-2. Name the assumptions that make the chosen model legal.
-3. Compute one representative artifact by hand: a table, residual, mask, cost, or trace.
-4. Compare the result with the declared task metric.
+1. State the desired output and its coordinate, label, state, mask, box, depth, or metric space.
+2. Name the assumptions that make the chosen visual model legal.
+3. Compute or inspect one concrete artifact by hand.
+4. Compare the artifact with the declared task metric.
 5. Report one failure mode and the evidence that would reveal it.
 
 ## Practice
 
-1. **routine.** For gradients `(I_x,I_y)=(3,4)`, compute magnitude. Solution: The magnitude is 5.
-2. **conceptual.** Why does hysteresis use high and low thresholds? Solution: High thresholds seed reliable edges; low thresholds keep connected weak edge pixels without admitting isolated noise.
-3. **derivation.** A tensor has eigenvalues `(50,2)`. Is it an edge or corner? Solution: It is edge-like because variation is strong in only one direction.
-4. **synthesis.** Plan feature detection for panorama stitching. Solution: Use scale-aware corner/blob detection, descriptors, ratio matching, RANSAC, and repeatability checks.
-5. **error-diagnosis.** Edge map is full of texture. What should change? Solution: Increase smoothing, adjust thresholds, or use task-specific region evidence.
+1. **routine.** Compute magnitude for `Ix=6`, `Iy=8`. Solution: The magnitude is `sqrt(36+64)=10`.
+2. **routine.** With high threshold 12 and low threshold 6, classify magnitudes 14, 8, and 4 before connectivity. Solution: They are strong, weak, and reject.
+3. **conceptual.** Why can an edge be bad for two-dimensional matching? Solution: An edge localizes well across the edge but poorly along it, creating the aperture ambiguity.
+4. **derivation.** Use tensor energies to distinguish an edge from a corner. Solution: One large eigen-direction and one small direction indicates an edge; two large directions indicate a corner.
+5. **synthesis.** Design an edge/corner extraction for a checkerboard calibration image. Solution: Smooth, compute derivatives, run corner detector at target scale, suppress non-maxima, fit subpixel corners, and inspect repeatability and residuals.
+6. **error-diagnosis.** A detector returns many points on sensor noise. What failed? Solution: Smoothing, threshold selection, scale selection, or repeatability filtering is too weak.
 
 ## Common Failure Mode
 
-The common failure is accepting every high gradient as a useful edge. Repair it with suppression, threshold connectivity, and downstream repeatability checks.
+Accepting an edge map because it looks plausible. Repair by showing derivative numbers, suppression decisions, thresholds, and scale.
 
 ## Replies
 
-To the first objection: libraries are useful after the model and checks are named; otherwise their output is hard to audit. To the second: learned systems still rely on visual data assumptions, losses, metrics, and failure analysis. To the third: plausible pictures can hide wrong coordinates, labels, identities, scale, or uncertainty.
+To the first objection: libraries are useful after the model, artifact, and checks are named; otherwise their output is hard to audit. To the second: learned systems still rely on visual data assumptions, losses, metrics, and failure analysis. To the third: plausible pictures can hide wrong coordinates, labels, identities, scale, uncertainty, or invalid data splits.

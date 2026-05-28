@@ -4,148 +4,206 @@ status: tested
 sources:
   - computer-vision-repo-derived ch.8
 kg_deps:
-  def:computer-vision-segmentation: []
+  def:computer-vision-segmentation:
+    []
   def:segmentation-workflow:
     - def:computer-vision-segmentation
+  def:segmentation-artifact:
+    - def:computer-vision-segmentation
+    - def:segmentation-workflow
   thm:computer-vision-segmentation-test:
     - def:computer-vision-segmentation
     - def:segmentation-workflow
+    - def:segmentation-artifact
+  thm:segmentation-pipeline-test:
+    - def:computer-vision-segmentation
+    - def:segmentation-workflow
+    - def:segmentation-artifact
 exports:
   - def:computer-vision-segmentation
   - def:segmentation-workflow
+  - def:segmentation-artifact
   - thm:computer-vision-segmentation-test
+  - thm:segmentation-pipeline-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
-
 ## Question
 
-How can a learner actually use segmentation on image data, with computations and checks visible?
+How can a learner actually use segmentation on visual data, with the pipeline, artifacts, computations, and failure checks visible?
 
 ## Objections
 
-One objection says a computer-vision chapter should mostly name the standard algorithms because real systems use libraries. Another says deep models make classical derivations optional. A third says a plausible visual output is enough evidence that the method worked.
+One objection says a computer-vision chapter can stop at naming standard operators because production systems use libraries. Another says learned models make classical visual evidence optional. A third says a plausible image output is enough proof that the method worked.
 
 ## On The Contrary
 
-A vision result is trustworthy only when the image evidence, model assumptions, computation, and task metric all point to the same conclusion.
+A vision result teaches and transfers only when the image evidence, model assumptions, intermediate artifact, computation, metric, and failure check are visible together.
 
 ## Main Answer
 
-> [!def] Computer Vision Segmentation {#def:computer-vision-segmentation}
-> Segmentation assigns pixels or regions to foreground, semantic classes, object instances, or panoptic labels. The output type determines the legal metric and error analysis.
+> [!def] Segmentation {#def:computer-vision-segmentation}
+> Segmentation assigns pixels to regions, objects, or semantic classes so masks become the output evidence instead of boxes or image-level labels.
 
 > [!def] Segmentation Workflow {#def:segmentation-workflow}
-> A segmentation workflow specifies the label space, features, spatial regularity, mask representation, metric, and boundary or class-imbalance failure mode.
+> A segmentation workflow declares the mask type, candidate cues, region model or learned head, energy or loss, and evaluation by overlap and boundary errors.
 
-> [!thm] Computer Vision Segmentation Test {#thm:computer-vision-segmentation-test}
-> A segmentation result is complete when the mask can be compared with ground truth by the declared metric and the main visual failure is explained in pixel or region terms.
+> [!def] Segmentation Data Artifact {#def:segmentation-artifact}
+> A data artifact is a small, inspectable table, grid, residual map, mask, cost trace, correspondence list, or routing matrix that makes the visual claim auditable before a library call hides the evidence.
+
+> [!thm] Segmentation Test {#thm:computer-vision-segmentation-test}
+> A segmentation is credible when mask grids, energy arithmetic or learned-output probabilities, and IoU/boundary diagnostics are reported.
 > [!proof]
-> The output determines what evidence counts. The assumptions determine which equations or algorithms are legal. The computation gives a candidate result. The metric, residual, or diagnostic check decides whether the result answers the intended vision task.
+> The requested output fixes the evidence space. The assumptions make only certain operations legal. The artifact exposes the intermediate state. The computation proposes an answer. The metric and failure check decide whether the answer is trustworthy for the task.
+
+> [!thm] Segmentation Pipeline Sufficiency {#thm:segmentation-pipeline-test}
+> A chapter-level pipeline is sufficient for practice when it states the input evidence, the intermediate artifact, the numerical or logical operation, the output contract, and at least one failure diagnostic.
+> [!proof]
+> Without the input evidence the learner cannot know what is measured. Without the artifact the method is only a name. Without the operation the result cannot be repeated. Without the output contract and diagnostic the result cannot be evaluated.
 
 Source-backed teaching targets:
 
-- binary masks
-- semantic and instance labels
+- binary/semantic/instance masks
 - thresholding
 - clustering
 - graph cuts
 - superpixels
-- IoU
-- boundary errors
+- IoU and learned segmentation boundary
 
 ### Data Artifact
 
-Mask artifact:
+Mask and energy artifact:
 
-| Row | prediction | truth |
+Ground truth mask `G` and prediction `P` on a 4 by 4 crop:
+
+| row | `G` | `P` |
 | --- | --- | --- |
-| 1 | `00110` | `00110` |
-| 2 | `01110` | `01111` |
-| 3 | `00100` | `00100` |
+| 1 | `0000` | `0000` |
+| 2 | `0110` | `0100` |
+| 3 | `0110` | `0110` |
+| 4 | `0000` | `0010` |
 
-The prediction has 6 foreground pixels, truth has 7, and intersection has 6, so IoU is `6/7=0.857`. Boundary error is concentrated at row 2, column 5.
+Intersection is 3 pixels; union is 5 pixels; IoU is `0.60`.
 
-### Worked Procedure
+Graph-cut energy artifact:
 
-Segmentation workflow:
-1. Choose binary, semantic, instance, or panoptic output.
-2. Build evidence from intensity, color, texture, edges, learned logits, or superpixels.
-3. Add spatial consistency if isolated pixel labels are implausible.
-4. Compute IoU, Dice, boundary F-score, or task-specific measurement error.
-5. Inspect false positive and false negative regions, not only aggregate score.
+| labeling | data cost | boundary cost | total |
+| --- | --- | --- | --- |
+| all background | 7 | 0 | 7 |
+| center object | 2 | 3 | 5 |
+| noisy checker | 1 | 9 | 10 |
 
-These steps are deliberately small enough to audit by hand. A library call can replace arithmetic during implementation, but it cannot replace the model statement or the residual check.
+### Full Worked Pipeline
+
+Segmentation pipeline:
+
+1. Declare output contract: binary, semantic, instance, or panoptic mask.
+2. Choose cues: intensity, color, texture, motion, depth, or learned features.
+3. Start with a transparent baseline such as thresholding or clustering and show its mask grid.
+4. Add spatial consistency with superpixels, MRF/graph-cut energy, or a learned decoder head.
+5. Compute IoU, precision/recall per class, and boundary quality on at least one crop.
+6. Inspect failure modes: holes, bleeding across edges, small-object loss, class imbalance, and annotation ambiguity.
+7. Hand off to machine learning only when training methodology dominates; keep CV ownership for mask output and visual diagnostics.
+
+Superpixel trace:
+
+| region | mean intensity | edge boundary | assigned label |
+| --- | --- | --- | --- |
+| S1 | 22 | strong right boundary | background |
+| S2 | 130 | enclosed | object |
+| S3 | 128 | weak with S2 | object |
 
 ### Source-Spine Notes
 
-The chapter is aligned to Szeliski Ch. 6-7; segmentation lane. Restricted external sources are used as boundary references only; the teachable prose and examples here are clean-room, repo-owned synthesis. The practical requirement is that a learner can execute the core idea without needing the external book open beside them.
+This chapter is aligned to Szeliski Ch. 6-7; segmentation/tracking/recognition lane. The restricted external PDFs, code archives, and data archives are used only as boundary and workflow checks. The prose, examples, exercises, and artifacts here are clean-room, repo-owned teaching material tied to `computer-vision-repo-derived`.
 
-> [!example] Mask Iou {#ex:08-segmentation-mask-iou}
-> **Problem.** Compute IoU from a tiny mask.
+### Worked Examples
+
+> [!example] Compute IoU for a 4 by 4 mask. {#ex:08-segmentation-mask-iou}
+> **Problem.** Compute IoU for a 4 by 4 mask.
 >
-> **Setup.** Use the artifact masks.
+> **Setup.** Use the artifact with intersection 3 and union 5.
 >
 > **Steps.**
 >
-> 1. Count predicted foreground.
-> 2. Count truth foreground.
-> 3. Count intersection and union.
+> 1. Count predicted-positive and ground-truth-positive pixels.
+> 2. Count overlap.
+> 3. Divide intersection by union.
+> 4. Record the resulting artifact and compare it with the stated metric or residual for this visual task.
 >
-> **Answer.** IoU is `6/7=0.857`.
+> **Answer.** IoU is `3/5=0.60`.
 >
-> **Check.** Mask quality and boundary quality can differ.
+> **Check.** A mask metric needs pixel counts, not visual impression.
 
-> [!example] Graph Cut Energy {#ex:08-segmentation-graph-cut-energy}
-> **Problem.** Interpret a two-term segmentation energy.
+> [!example] Choose between three labelings. {#ex:08-segmentation-graph-cut-energy}
+> **Problem.** Choose between three labelings.
 >
-> **Setup.** Unary terms favor labels; pairwise terms penalize neighboring label changes.
+> **Setup.** Totals are 7, 5, and 10.
 >
 > **Steps.**
 >
-> 1. Assign pixels with low unary cost.
-> 2. Add boundary penalties.
-> 3. Recognize that strong image edges can lower pairwise penalties.
+> 1. Add data and boundary costs.
+> 2. Pick the minimum-energy labeling.
+> 3. Explain why checkerboard labels lose despite low data cost.
+> 4. Record the resulting artifact and compare it with the stated metric or residual for this visual task.
 >
-> **Answer.** The energy trades data fit against spatial smoothness.
+> **Answer.** The center-object labeling wins with total 5.
 >
-> **Check.** Oversmoothing can erase thin objects.
+> **Check.** Spatial regularity is part of the model.
 
-> [!example] Superpixel Check {#ex:08-segmentation-superpixel-check}
-> **Problem.** Use superpixels for object proposals.
+> [!example] Use superpixels to avoid ragged masks. {#ex:08-segmentation-superpixel-merge}
+> **Problem.** Use superpixels to avoid ragged masks.
 >
-> **Setup.** Small regions respect image boundaries but are not semantic objects.
+> **Setup.** Regions S2 and S3 have similar intensity and weak boundary.
 >
 > **Steps.**
 >
-> 1. Group pixels into superpixels.
-> 2. Classify or merge regions.
-> 3. Evaluate final masks, not superpixels alone.
+> 1. Compare region features.
+> 2. Merge or assign the same label if boundary evidence is weak.
+> 3. Check whether the object boundary is preserved.
+> 4. Record the resulting artifact and compare it with the stated metric or residual for this visual task.
 >
-> **Answer.** Superpixels are intermediate regions.
+> **Answer.** S2 and S3 should share the object label.
 >
-> **Check.** They can leak across weak boundaries.
+> **Check.** Superpixels are a computational artifact, not ground truth.
+
+> [!example] Place a learned segmentation model in the pipeline. {#ex:08-segmentation-learned-bridge}
+> **Problem.** Place a learned segmentation model in the pipeline.
+>
+> **Setup.** A network returns per-pixel class probabilities for road, car, and background.
+>
+> **Steps.**
+>
+> 1. Convert probabilities to a semantic mask.
+> 2. Evaluate IoU per class.
+> 3. Inspect rare-class recall and boundary errors.
+> 4. Record the resulting artifact and compare it with the stated metric or residual for this visual task.
+>
+> **Answer.** The CV output is still a mask with visual metrics.
+>
+> **Check.** Training details may hand off to ML, but mask auditing stays here.
 
 ## Working Method
 
-1. State the desired output and coordinate, label, state, or metric space.
-2. Name the assumptions that make the chosen model legal.
-3. Compute one representative artifact by hand: a table, residual, mask, cost, or trace.
-4. Compare the result with the declared task metric.
+1. State the desired output and its coordinate, label, state, mask, box, depth, or metric space.
+2. Name the assumptions that make the chosen visual model legal.
+3. Compute or inspect one concrete artifact by hand.
+4. Compare the artifact with the declared task metric.
 5. Report one failure mode and the evidence that would reveal it.
 
 ## Practice
 
-1. **routine.** Prediction foreground 12, truth foreground 10, intersection 8. Compute IoU. Solution: Union is `12+10-8=14`, so IoU is `8/14=0.571`.
-2. **conceptual.** Why distinguish semantic from instance segmentation? Solution: Semantic labels pixels by class; instance segmentation separates individual objects of the same class.
-3. **derivation.** How does Dice differ from IoU for intersection `I`, sizes `P` and `T`? Solution: Dice is `2I/(P+T)`; IoU is `I/(P+T-I)`.
-4. **synthesis.** Plan crack segmentation for concrete inspection. Solution: Collect labeled masks, account for class imbalance, use boundary-aware metrics, and validate measured crack length.
-5. **error-diagnosis.** A model gets high IoU but poor width estimates. What is wrong? Solution: The metric tolerates boundary shifts that break the measurement objective.
+1. **routine.** If intersection is 12 and union is 20, compute IoU. Solution: `12/20=0.60`.
+2. **routine.** A labeling has data cost 4 and boundary cost 6. What is total energy? Solution: The total is 10.
+3. **conceptual.** Why can high pixel accuracy hide bad segmentation? Solution: A dominant background class can be predicted well while small objects are missed.
+4. **derivation.** Explain why boundary penalties discourage checkerboard masks. Solution: Adjacent pixels with different labels add boundary cost, so many alternations become expensive.
+5. **synthesis.** Design a segmentation pipeline for road pixels. Solution: Calibrate capture if needed, preprocess, use a learned or color/texture baseline, output semantic mask, evaluate IoU and boundary errors, and inspect rare conditions.
+6. **error-diagnosis.** A mask bleeds through a weak object edge. What evidence should be checked? Solution: Check color/texture cues, superpixel boundaries, regularization strength, annotation boundary, and class probabilities near the edge.
 
 ## Common Failure Mode
 
-The common failure is using one aggregate mask score for every task. Repair it by matching the metric to the output and measurement goal.
+Showing a colored overlay without mask arithmetic. Repair with grids, energies or probabilities, IoU, boundary error, and class imbalance checks.
 
 ## Replies
 
-To the first objection: libraries are useful after the model and checks are named; otherwise their output is hard to audit. To the second: learned systems still rely on visual data assumptions, losses, metrics, and failure analysis. To the third: plausible pictures can hide wrong coordinates, labels, identities, scale, or uncertainty.
+To the first objection: libraries are useful after the model, artifact, and checks are named; otherwise their output is hard to audit. To the second: learned systems still rely on visual data assumptions, losses, metrics, and failure analysis. To the third: plausible pictures can hide wrong coordinates, labels, identities, scale, uncertainty, or invalid data splits.

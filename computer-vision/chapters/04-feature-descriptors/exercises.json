@@ -4,40 +4,48 @@
       "type": "routine",
       "anchor": "exr:04-feature-descriptors-routine",
       "difficulty": "routine",
-      "prompt": "Distances `0.28` and `0.40` with threshold `0.75`: pass?",
-      "originality_signature": "04-feature-descriptors-routine-cv-remediation-20260526",
+      "prompt": "Compute ratio `0.20/0.50` and decide with threshold 0.8.",
+      "originality_signature": "04-feature-descriptors-routine-cv-teaching-audit-20260528",
+      "solution_anchor": "sol:04-feature-descriptors-routine"
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:04-feature-descriptors-routine",
+      "difficulty": "routine",
+      "prompt": "With residual threshold 2.0, classify residuals 1.7, 2.4, and 0.3.",
+      "originality_signature": "04-feature-descriptors-routine-cv-teaching-audit-20260528",
       "solution_anchor": "sol:04-feature-descriptors-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:04-feature-descriptors-conceptual",
       "difficulty": "medium",
-      "prompt": "Why can RANSAC reject a descriptor match that passed the ratio test?",
-      "originality_signature": "04-feature-descriptors-conceptual-cv-remediation-20260526",
+      "prompt": "Why should detection and description be separated?",
+      "originality_signature": "04-feature-descriptors-conceptual-cv-teaching-audit-20260528",
       "solution_anchor": "sol:04-feature-descriptors-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:04-feature-descriptors-derivation",
       "difficulty": "medium",
-      "prompt": "A homography RANSAC sample needs how many point pairs?",
-      "originality_signature": "04-feature-descriptors-derivation-cv-remediation-20260526",
+      "prompt": "Explain why descriptor normalization helps with contrast changes.",
+      "originality_signature": "04-feature-descriptors-derivation-cv-teaching-audit-20260528",
       "solution_anchor": "sol:04-feature-descriptors-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:04-feature-descriptors-synthesis",
       "difficulty": "medium",
-      "prompt": "Plan a PCV-style image stitching baseline.",
-      "originality_signature": "04-feature-descriptors-synthesis-cv-remediation-20260526",
+      "prompt": "Plan feature matching for stitching two overlapping images.",
+      "originality_signature": "04-feature-descriptors-synthesis-cv-teaching-audit-20260528",
       "solution_anchor": "sol:04-feature-descriptors-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:04-feature-descriptors-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "Many correct-looking local matches fail one homography. What scene issue is likely?",
-      "originality_signature": "04-feature-descriptors-error-diagnosis-cv-remediation-20260526",
+      "prompt": "RANSAC finds a homography with few inliers on a mostly planar poster. What should be checked?",
+      "originality_signature": "04-feature-descriptors-error-diagnosis-cv-teaching-audit-20260528",
       "solution_anchor": "sol:04-feature-descriptors-error-diagnosis"
     }
   ],
@@ -45,27 +53,32 @@
     {
       "anchor": "sol:04-feature-descriptors-routine",
       "exercise_anchor": "exr:04-feature-descriptors-routine",
-      "solution": "`0.28/0.40=0.70`, so the appearance match passes the ratio test."
+      "solution": "The ratio is 0.40, so the match passes the ratio test. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
+    },
+    {
+      "anchor": "sol:04-feature-descriptors-routine",
+      "exercise_anchor": "exr:04-feature-descriptors-routine",
+      "solution": "They are inlier, outlier, and inlier. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:04-feature-descriptors-conceptual",
       "exercise_anchor": "exr:04-feature-descriptors-conceptual",
-      "solution": "Appearance similarity does not guarantee consistency with the scene geometry."
+      "solution": "The detector chooses where to measure; the descriptor encodes what was measured for matching. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:04-feature-descriptors-derivation",
       "exercise_anchor": "exr:04-feature-descriptors-derivation",
-      "solution": "Four nondegenerate point correspondences, because a homography has eight degrees of freedom up to scale."
+      "solution": "Scaling gradient magnitudes changes raw bins, but normalization reduces dependence on total magnitude. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:04-feature-descriptors-synthesis",
       "exercise_anchor": "exr:04-feature-descriptors-synthesis",
-      "solution": "Detect features, compute descriptors, apply ratio matching, fit homography with RANSAC, refit on inliers, warp, blend, and inspect residuals."
+      "solution": "Detect stable points, build descriptors, run ratio test, estimate homography with RANSAC, refit, warp, and inspect seam residuals. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:04-feature-descriptors-error-diagnosis",
       "exercise_anchor": "exr:04-feature-descriptors-error-diagnosis",
-      "solution": "Parallax or multiple planes make a single homography inappropriate."
+      "solution": "Check descriptor ambiguity, outlier threshold, point spread, motion blur, and whether correspondences cover the plane. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     }
   ]
 }

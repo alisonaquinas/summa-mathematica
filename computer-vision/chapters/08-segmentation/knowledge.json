@@ -10,6 +10,13 @@
       "deps": [
         "def:computer-vision-segmentation"
       ]
+    },
+    {
+      "id": "def:segmentation-artifact",
+      "deps": [
+        "def:computer-vision-segmentation",
+        "def:segmentation-workflow"
+      ]
     }
   ],
   "theorems": [
@@ -17,17 +24,29 @@
       "id": "thm:computer-vision-segmentation-test",
       "deps": [
         "def:computer-vision-segmentation",
-        "def:segmentation-workflow"
+        "def:segmentation-workflow",
+        "def:segmentation-artifact"
+      ]
+    },
+    {
+      "id": "thm:segmentation-pipeline-test",
+      "deps": [
+        "def:computer-vision-segmentation",
+        "def:segmentation-workflow",
+        "def:segmentation-artifact"
       ]
     }
   ],
   "dependencies": [
     "def:computer-vision-segmentation",
-    "def:segmentation-workflow"
+    "def:segmentation-workflow",
+    "def:segmentation-artifact"
   ],
   "exports": [
     "def:computer-vision-segmentation",
     "def:segmentation-workflow",
-    "thm:computer-vision-segmentation-test"
+    "def:segmentation-artifact",
+    "thm:computer-vision-segmentation-test",
+    "thm:segmentation-pipeline-test"
   ]
 }

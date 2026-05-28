@@ -1,23 +1,25 @@
-# Edges And Corners
+# Edges And Corners Outline
 
-## Aim
+## Teaching Goal
 
-Teach edges and corners as source-aligned computer vision, with equations, examples, metrics, and failure checks instead of generic scaffold prose.
+Teach edges and corners as an inspectable computer-vision workflow with visual evidence, intermediate artifacts, computations, metrics, and failure checks.
 
-## Sequence
+## Core Sections
 
-- finite differences
-- gradient magnitude
-- Canny pipeline
-- non-maximum suppression
-- hysteresis
-- structure tensor
-- Harris response
-- scale selection
+- question, objections, contrary principle, and main answer
+- definitions for topic, workflow, and data artifact
+- theorem-style test and pipeline sufficiency criterion
+- concrete artifact and full worked pipeline
+- four worked examples and six solved exercises
+- source-spine notes and boundary handoffs
 
-## Transfer Checks
+## Learning Outcomes
 
-- The learner can compute or interpret the chapter's central quantity.
-- The learner can name assumptions before using an algorithm.
-- The learner can diagnose at least one realistic computer-vision failure.
-- The learner can connect the chapter to later pipeline stages.
+- The learner can name the correct output contract for edges and corners.
+- The learner can compute or inspect one representative artifact.
+- The learner can connect the artifact to a metric or residual.
+- The learner can diagnose at least one realistic failure.
+
+## Audit Fix
+
+The 2026-05-28 teaching audit asked for concrete visual/data pipelines, artifacts, and source-depth improvements. This outline tracks that remediation for `03-edges-and-corners`.

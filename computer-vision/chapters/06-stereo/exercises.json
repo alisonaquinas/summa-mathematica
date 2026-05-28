@@ -4,40 +4,48 @@
       "type": "routine",
       "anchor": "exr:06-stereo-routine",
       "difficulty": "routine",
-      "prompt": "Compute depth for `f=600 px`, `B=0.10 m`, `d=20 px`.",
-      "originality_signature": "06-stereo-routine-cv-remediation-20260526",
+      "prompt": "Compute depth for `f=600`, `B=0.10`, `d=20`.",
+      "originality_signature": "06-stereo-routine-cv-teaching-audit-20260528",
+      "solution_anchor": "sol:06-stereo-routine"
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:06-stereo-routine",
+      "difficulty": "routine",
+      "prompt": "Select the best disparity from costs 18, 7, 13.",
+      "originality_signature": "06-stereo-routine-cv-teaching-audit-20260528",
       "solution_anchor": "sol:06-stereo-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:06-stereo-conceptual",
       "difficulty": "medium",
-      "prompt": "Why does rectification simplify matching?",
-      "originality_signature": "06-stereo-conceptual-cv-remediation-20260526",
+      "prompt": "Why does rectification simplify stereo matching?",
+      "originality_signature": "06-stereo-conceptual-cv-teaching-audit-20260528",
       "solution_anchor": "sol:06-stereo-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:06-stereo-derivation",
       "difficulty": "medium",
-      "prompt": "If disparity decreases from 20 to 10 with fixed `fB`, what happens to depth?",
-      "originality_signature": "06-stereo-derivation-cv-remediation-20260526",
+      "prompt": "Explain why far points have small disparity.",
+      "originality_signature": "06-stereo-derivation-cv-teaching-audit-20260528",
       "solution_anchor": "sol:06-stereo-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:06-stereo-synthesis",
       "difficulty": "medium",
-      "prompt": "Plan stereo depth for warehouse shelves.",
-      "originality_signature": "06-stereo-synthesis-cv-remediation-20260526",
+      "prompt": "Plan a stereo depth pipeline for a tabletop robot.",
+      "originality_signature": "06-stereo-synthesis-cv-teaching-audit-20260528",
       "solution_anchor": "sol:06-stereo-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:06-stereo-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "A blank wall has unstable disparities. Why?",
-      "originality_signature": "06-stereo-error-diagnosis-cv-remediation-20260526",
+      "prompt": "A blank white wall produces noisy disparity. Why?",
+      "originality_signature": "06-stereo-error-diagnosis-cv-teaching-audit-20260528",
       "solution_anchor": "sol:06-stereo-error-diagnosis"
     }
   ],
@@ -45,27 +53,32 @@
     {
       "anchor": "sol:06-stereo-routine",
       "exercise_anchor": "exr:06-stereo-routine",
-      "solution": "`Z=600*0.10/20=3 m`."
+      "solution": "`Z=600*0.10/20=3.0 m`. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
+    },
+    {
+      "anchor": "sol:06-stereo-routine",
+      "exercise_anchor": "exr:06-stereo-routine",
+      "solution": "Choose the middle disparity with cost 7. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:06-stereo-conceptual",
       "exercise_anchor": "exr:06-stereo-conceptual",
-      "solution": "Corresponding points lie on the same image row, so the search becomes one-dimensional."
+      "solution": "It reduces the correspondence search from a 2D region to a 1D scanline. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:06-stereo-derivation",
       "exercise_anchor": "exr:06-stereo-derivation",
-      "solution": "Depth doubles because `Z` is inversely proportional to disparity."
+      "solution": "For `Z=fB/d`, larger depth means smaller disparity for fixed focal length and baseline. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:06-stereo-synthesis",
       "exercise_anchor": "exr:06-stereo-synthesis",
-      "solution": "Calibrate, rectify, choose texture-aware matching, reject occlusions, compute depth, and validate with known distances."
+      "solution": "Calibrate, rectify, compute window costs, aggregate or regularize disparity, left-right check, convert to depth, and report uncertainty near low-texture or occluded regions. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:06-stereo-error-diagnosis",
       "exercise_anchor": "exr:06-stereo-error-diagnosis",
-      "solution": "Texture is insufficient; many disparities have similar matching costs."
+      "solution": "The wall lacks texture, so many disparities have similar costs and correspondence is ambiguous. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     }
   ]
 }

@@ -4,148 +4,204 @@ status: tested
 sources:
   - computer-vision-repo-derived ch.6
 kg_deps:
-  def:computer-vision-stereo: []
+  def:computer-vision-stereo:
+    []
   def:stereo-workflow:
     - def:computer-vision-stereo
+  def:stereo-artifact:
+    - def:computer-vision-stereo
+    - def:stereo-workflow
   thm:computer-vision-stereo-test:
     - def:computer-vision-stereo
     - def:stereo-workflow
+    - def:stereo-artifact
+  thm:stereo-pipeline-test:
+    - def:computer-vision-stereo
+    - def:stereo-workflow
+    - def:stereo-artifact
 exports:
   - def:computer-vision-stereo
   - def:stereo-workflow
+  - def:stereo-artifact
   - thm:computer-vision-stereo-test
+  - thm:stereo-pipeline-test
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
-
 ## Question
 
-How can a learner actually use stereo on image data, with computations and checks visible?
+How can a learner actually use stereo on visual data, with the pipeline, artifacts, computations, and failure checks visible?
 
 ## Objections
 
-One objection says a computer-vision chapter should mostly name the standard algorithms because real systems use libraries. Another says deep models make classical derivations optional. A third says a plausible visual output is enough evidence that the method worked.
+One objection says a computer-vision chapter can stop at naming standard operators because production systems use libraries. Another says learned models make classical visual evidence optional. A third says a plausible image output is enough proof that the method worked.
 
 ## On The Contrary
 
-A vision result is trustworthy only when the image evidence, model assumptions, computation, and task metric all point to the same conclusion.
+A vision result teaches and transfers only when the image evidence, model assumptions, intermediate artifact, computation, metric, and failure check are visible together.
 
 ## Main Answer
 
-> [!def] Computer Vision Stereo {#def:computer-vision-stereo}
-> Stereo estimates depth from two or more images by matching corresponding rays. In rectified stereo, disparity `d` gives depth `Z=fB/d` when focal length and baseline use consistent units.
+> [!def] Stereo {#def:computer-vision-stereo}
+> Stereo estimates depth by matching corresponding image points across calibrated views and triangulating from disparity or epipolar geometry.
 
 > [!def] Stereo Workflow {#def:stereo-workflow}
-> A stereo workflow declares calibration, rectification, matching cost, disparity search range, occlusion policy, and uncertainty before converting disparity into depth.
+> A stereo workflow calibrates or rectifies views, computes correspondence costs, chooses disparity with confidence and occlusion checks, and converts disparity to depth with uncertainty.
 
-> [!thm] Computer Vision Stereo Test {#thm:computer-vision-stereo-test}
-> A stereo depth estimate is meaningful when the correspondence is geometrically legal, the disparity confidence is visible, and depth sensitivity to disparity error is reported.
+> [!def] Stereo Data Artifact {#def:stereo-artifact}
+> A data artifact is a small, inspectable table, grid, residual map, mask, cost trace, correspondence list, or routing matrix that makes the visual claim auditable before a library call hides the evidence.
+
+> [!thm] Stereo Test {#thm:computer-vision-stereo-test}
+> A stereo depth is credible when epipolar alignment, a scanline cost table, disparity choice, left-right consistency, and depth uncertainty are visible.
 > [!proof]
-> The output determines what evidence counts. The assumptions determine which equations or algorithms are legal. The computation gives a candidate result. The metric, residual, or diagnostic check decides whether the result answers the intended vision task.
+> The requested output fixes the evidence space. The assumptions make only certain operations legal. The artifact exposes the intermediate state. The computation proposes an answer. The metric and failure check decide whether the answer is trustworthy for the task.
+
+> [!thm] Stereo Pipeline Sufficiency {#thm:stereo-pipeline-test}
+> A chapter-level pipeline is sufficient for practice when it states the input evidence, the intermediate artifact, the numerical or logical operation, the output contract, and at least one failure diagnostic.
+> [!proof]
+> Without the input evidence the learner cannot know what is measured. Without the artifact the method is only a name. Without the operation the result cannot be repeated. Without the output contract and diagnostic the result cannot be evaluated.
 
 Source-backed teaching targets:
 
-- epipolar constraint
+- epipolar geometry
 - rectification
-- matching cost
+- matching costs
 - disparity
-- triangulation
-- occlusion
-- depth uncertainty
+- left-right consistency
+- triangulation and uncertainty
 
 ### Data Artifact
 
-Scanline cost artifact:
+Rectified scanline artifact:
 
-| Candidate disparity | left patch vs right patch cost |
-| ---: | ---: |
-| 2 | 18 |
-| 3 | 4 |
-| 4 | 9 |
-| 5 | 22 |
+Left patch center intensity: `50`
 
-The best disparity is 3, but confidence depends on the gap to the second best cost. A flat wall may produce many similar low costs and weak confidence.
+| right pixel shift `d` | right intensity | absolute cost | window cost | decision |
+| --- | --- | --- | --- | --- |
+| 2 | 30 | 20 | 42 | reject |
+| 3 | 48 | 2 | 11 | candidate |
+| 4 | 51 | 1 | 9 | best |
+| 5 | 70 | 20 | 35 | reject |
 
-### Worked Procedure
+Depth artifact with `f=800 px`, `B=0.12 m`:
 
-Stereo workflow:
-1. Calibrate the cameras and rectify images so matches lie on scanlines.
-2. Choose a window or learned matching cost and a disparity range.
-3. Pick the disparity with low cost and enough separation from alternatives.
-4. Handle occlusions and left-right consistency failures.
-5. Convert disparity to depth and propagate disparity uncertainty.
+| disparity | depth `Z=fB/d` | one-pixel depth change |
+| --- | --- | --- |
+| 4 | `24.0 m` | large |
+| 12 | `8.0 m` | moderate |
+| 40 | `2.4 m` | small |
 
-These steps are deliberately small enough to audit by hand. A library call can replace arithmetic during implementation, but it cannot replace the model statement or the residual check.
+### Full Worked Pipeline
+
+Stereo evidence pipeline:
+
+1. Calibrate the two cameras or state the known baseline and intrinsics.
+2. Rectify images so corresponding points lie on the same scanline.
+3. Compute matching costs over a window, not only one pixel, unless texture is very reliable.
+4. Choose the disparity with the lowest cost and compare it with the second-best cost for confidence.
+5. Run a left-right consistency check: matching left to right and right to left should return the same location.
+6. Mark occlusions where one view has no credible partner.
+7. Convert disparity to depth and propagate the effect of one-pixel disparity error.
+
+Confidence trace:
+
+| pixel | best cost | second cost | gap | left-right check | status |
+| --- | --- | --- | --- | --- | --- |
+| P | 9 | 11 | 2 | pass | low confidence |
+| Q | 4 | 25 | 21 | pass | strong |
+| R | 7 | 9 | 2 | fail | occlusion or mismatch |
 
 ### Source-Spine Notes
 
-The chapter is aligned to Szeliski Ch. 12; stereo and reconstruction lane. Restricted external sources are used as boundary references only; the teachable prose and examples here are clean-room, repo-owned synthesis. The practical requirement is that a learner can execute the core idea without needing the external book open beside them.
+This chapter is aligned to Szeliski Ch. 12; reconstruction lane; photogrammetry scout boundary for stereo measurement accuracy. The restricted external PDFs, code archives, and data archives are used only as boundary and workflow checks. The prose, examples, exercises, and artifacts here are clean-room, repo-owned teaching material tied to `computer-vision-repo-derived`.
 
-> [!example] Disparity Depth {#ex:06-stereo-disparity-depth}
+### Worked Examples
+
+> [!example] Compute depth from disparity. {#ex:06-stereo-disparity-depth}
 > **Problem.** Compute depth from disparity.
 >
-> **Setup.** Use `f=800 px`, `B=0.12 m`, and `d=24 px`.
+> **Setup.** Use `f=800`, `B=0.12`, and `d=12`.
 >
 > **Steps.**
 >
-> 1. Apply `Z=fB/d`.
-> 2. Keep units visible.
-> 3. Interpret disparity sensitivity.
+> 1. Compute numerator `fB=96`.
+> 2. Divide by disparity.
+> 3. Attach metric units from the baseline.
+> 4. Record the resulting artifact and compare it with the stated metric or residual for this visual task.
 >
-> **Answer.** Depth is `800*0.12/24=4 m`.
+> **Answer.** Depth is `8.0 m`.
 >
-> **Check.** Small disparity errors matter more at long range.
+> **Check.** A pixel disparity becomes metric only through calibration.
 
-> [!example] Cost Table {#ex:06-stereo-cost-table}
-> **Problem.** Choose disparity from a cost table.
+> [!example] Choose disparity from a scanline cost table. {#ex:06-stereo-cost-table}
+> **Problem.** Choose disparity from a scanline cost table.
 >
-> **Setup.** Costs for disparities 2,3,4,5 are 18,4,9,22.
+> **Setup.** Use window costs 42, 11, 9, and 35 for disparities 2 through 5.
 >
 > **Steps.**
 >
-> 1. Find the minimum cost.
-> 2. Compare with second best.
-> 3. Check confidence gap.
+> 1. Pick the minimum cost.
+> 2. Compare the gap to the second-best cost.
+> 3. Flag low confidence if the gap is small.
+> 4. Record the resulting artifact and compare it with the stated metric or residual for this visual task.
 >
-> **Answer.** Disparity 3 wins; the margin to disparity 4 is 5 cost units.
+> **Answer.** Disparity 4 is best, but confidence is weak because 9 and 11 are close.
 >
-> **Check.** Best cost alone is weaker than best-versus-second-best.
+> **Check.** Best cost alone is not enough.
 
-> [!example] Occlusion Check {#ex:06-stereo-occlusion-check}
-> **Problem.** Diagnose unmatched border pixels.
+> [!example] Use left-right consistency. {#ex:06-stereo-occlusion-check}
+> **Problem.** Use left-right consistency.
 >
-> **Setup.** A foreground object reveals background in one camera but not the other.
+> **Setup.** Left pixel chooses right coordinate 20, but right coordinate 20 maps back to a different left pixel.
 >
 > **Steps.**
 >
-> 1. Check left-right consistency.
-> 2. Mark occluded pixels.
-> 3. Avoid converting invalid disparity to depth.
+> 1. Record the forward match.
+> 2. Run the reverse match.
+> 3. Reject or mark occlusion if the coordinates disagree.
+> 4. Record the resulting artifact and compare it with the stated metric or residual for this visual task.
 >
-> **Answer.** The missing match is an occlusion, not a far depth.
+> **Answer.** The pixel should be flagged, not trusted.
 >
-> **Check.** Invalid disparity should not become a metric point.
+> **Check.** Occlusion handling is part of stereo.
+
+> [!example] Compare depth uncertainty at two disparities. {#ex:06-stereo-uncertainty}
+> **Problem.** Compare depth uncertainty at two disparities.
+>
+> **Setup.** Use `fB=96` and disparities 4 and 40.
+>
+> **Steps.**
+>
+> 1. Compute depths 24.0 and 2.4.
+> 2. Compare depth change for one disparity pixel.
+> 3. Notice far depth is more sensitive.
+> 4. Record the resulting artifact and compare it with the stated metric or residual for this visual task.
+>
+> **Answer.** Small disparities are depth-unstable.
+>
+> **Check.** Far stereo estimates need larger uncertainty bars.
 
 ## Working Method
 
-1. State the desired output and coordinate, label, state, or metric space.
-2. Name the assumptions that make the chosen model legal.
-3. Compute one representative artifact by hand: a table, residual, mask, cost, or trace.
-4. Compare the result with the declared task metric.
+1. State the desired output and its coordinate, label, state, mask, box, depth, or metric space.
+2. Name the assumptions that make the chosen visual model legal.
+3. Compute or inspect one concrete artifact by hand.
+4. Compare the artifact with the declared task metric.
 5. Report one failure mode and the evidence that would reveal it.
 
 ## Practice
 
-1. **routine.** Compute depth for `f=600 px`, `B=0.10 m`, `d=20 px`. Solution: `Z=600*0.10/20=3 m`.
-2. **conceptual.** Why does rectification simplify matching? Solution: Corresponding points lie on the same image row, so the search becomes one-dimensional.
-3. **derivation.** If disparity decreases from 20 to 10 with fixed `fB`, what happens to depth? Solution: Depth doubles because `Z` is inversely proportional to disparity.
-4. **synthesis.** Plan stereo depth for warehouse shelves. Solution: Calibrate, rectify, choose texture-aware matching, reject occlusions, compute depth, and validate with known distances.
-5. **error-diagnosis.** A blank wall has unstable disparities. Why? Solution: Texture is insufficient; many disparities have similar matching costs.
+1. **routine.** Compute depth for `f=600`, `B=0.10`, `d=20`. Solution: `Z=600*0.10/20=3.0 m`.
+2. **routine.** Select the best disparity from costs 18, 7, 13. Solution: Choose the middle disparity with cost 7.
+3. **conceptual.** Why does rectification simplify stereo matching? Solution: It reduces the correspondence search from a 2D region to a 1D scanline.
+4. **derivation.** Explain why far points have small disparity. Solution: For `Z=fB/d`, larger depth means smaller disparity for fixed focal length and baseline.
+5. **synthesis.** Plan a stereo depth pipeline for a tabletop robot. Solution: Calibrate, rectify, compute window costs, aggregate or regularize disparity, left-right check, convert to depth, and report uncertainty near low-texture or occluded regions.
+6. **error-diagnosis.** A blank white wall produces noisy disparity. Why? Solution: The wall lacks texture, so many disparities have similar costs and correspondence is ambiguous.
 
 ## Common Failure Mode
 
-The common failure is converting every disparity into a point. Repair it with confidence, left-right consistency, and occlusion labels.
+Reporting a depth image without correspondence confidence or occlusion status. Repair with scanline costs, left-right consistency, and disparity uncertainty.
 
 ## Replies
 
-To the first objection: libraries are useful after the model and checks are named; otherwise their output is hard to audit. To the second: learned systems still rely on visual data assumptions, losses, metrics, and failure analysis. To the third: plausible pictures can hide wrong coordinates, labels, identities, scale, or uncertainty.
+To the first objection: libraries are useful after the model, artifact, and checks are named; otherwise their output is hard to audit. To the second: learned systems still rely on visual data assumptions, losses, metrics, and failure analysis. To the third: plausible pictures can hide wrong coordinates, labels, identities, scale, uncertainty, or invalid data splits.

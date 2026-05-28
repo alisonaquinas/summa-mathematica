@@ -1,38 +1,51 @@
 [
   {
-    "id": "ex:03-edges-and-corners-nms-trace",
-    "problem": "Apply non-maximum suppression.",
-    "setup": "Magnitude at B is 9, but one directional neighbor is 14.",
+    "id": "ex:03-edges-and-corners-nms-hysteresis",
+    "problem": "Trace one edge candidate through NMS and hysteresis.",
+    "setup": "Pixel B has magnitude 20.1; neighboring magnitudes along orientation are 9.1 and 5.",
     "steps": [
-      "Compare only along the gradient direction.",
-      "Suppress if a directional neighbor is larger.",
-      "Keep local maxima for thresholding."
+      "Keep B because it is locally maximal.",
+      "Mark B strong because it exceeds the high threshold 15.",
+      "Keep connected weak pixel C only because B is adjacent."
     ],
-    "answer": "B is suppressed.",
-    "check": "Suppression uses direction, not all eight neighbors indiscriminately."
+    "answer": "B survives and C survives through connectivity.",
+    "check": "Hysteresis is not the same as one global threshold."
   },
   {
-    "id": "ex:03-edges-and-corners-harris-eigenvalues",
-    "problem": "Classify a structure tensor.",
-    "setup": "A patch has eigenvalues `lambda1=80`, `lambda2=70`.",
+    "id": "ex:03-edges-and-corners-harris-window",
+    "problem": "Classify a structure tensor window.",
+    "setup": "Use `sum Ix^2=70`, `sum Iy^2=65`, and `sum IxIy=8`.",
     "steps": [
-      "Both eigenvalues are large.",
-      "Change is strong in two directions.",
-      "Classify as a corner-like region."
+      "Observe that both directional energy terms are large.",
+      "Compare with the edge row where one term dominates.",
+      "Classify the window by two-direction stability."
     ],
-    "answer": "The patch is a corner candidate.",
-    "check": "An edge has one large and one small eigenvalue."
+    "answer": "The window is corner-like.",
+    "check": "A corner is not just a large gradient."
   },
   {
-    "id": "ex:03-edges-and-corners-scale-failure",
-    "problem": "Diagnose missing large rounded corners.",
-    "setup": "A detector uses a tiny derivative scale on a blurred rounded object.",
+    "id": "ex:03-edges-and-corners-scale-choice",
+    "problem": "Explain a missed thick corner.",
+    "setup": "A junction has width 9 pixels and derivatives were measured at sigma 1.",
     "steps": [
-      "Compare feature size with derivative scale.",
-      "Increase scale or use scale-space selection.",
-      "Check repeatability across views."
+      "Compare feature width with derivative scale.",
+      "Expect fragmented responses at too small a scale.",
+      "Retry at a larger scale and test repeatability.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
     ],
-    "answer": "The detector scale is mismatched.",
-    "check": "The feature is not absent from the scene; it is absent at that scale."
+    "answer": "The detector scale is too small.",
+    "check": "Scale is part of the feature definition."
+  },
+  {
+    "id": "ex:03-edges-and-corners-edge-map-artifact",
+    "problem": "Build a 4-pixel edge map from the table.",
+    "setup": "Use high threshold 15 and low threshold 8.",
+    "steps": [
+      "Strong pixels are B and D.",
+      "Weak candidate C is above low threshold.",
+      "Keep C only if connected to a strong pixel along the edge trace."
+    ],
+    "answer": "The final map contains B, C, and D if C is connected; A is rejected.",
+    "check": "Thresholding plus connectivity defines the output."
   }
 ]

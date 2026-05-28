@@ -1,38 +1,54 @@
 [
   {
     "id": "ex:13-reconstruction-triangulation-rays",
-    "problem": "Explain linear triangulation.",
-    "setup": "Two calibrated image points define two camera rays.",
+    "problem": "Audit triangulation from two cameras.",
+    "setup": "Point X1 has residuals 0.8 px and 1.1 px; X3 is behind camera 2.",
     "steps": [
-      "Represent the 3D point as the least-squares intersection of rays.",
-      "Reject points behind either camera.",
-      "Project the point back and compute residuals."
+      "Check cheirality for each camera.",
+      "Compute or read reprojection residuals.",
+      "Accept only points passing both checks.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
     ],
-    "answer": "The accepted 3D point minimizes ray and reprojection disagreement.",
-    "check": "Cheirality and reprojection checks are both required."
+    "answer": "X1 is acceptable; X3 is rejected.",
+    "check": "Triangulation needs geometry and residual tests."
+  },
+  {
+    "id": "ex:13-reconstruction-pose-estimation",
+    "problem": "Choose a pose-estimation route.",
+    "setup": "A calibrated camera observes known 3D control points on a facade.",
+    "steps": [
+      "Use PnP rather than homography if 3D control points are available.",
+      "Run RANSAC to reject bad correspondences.",
+      "Report pose residuals.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
+    ],
+    "answer": "PnP estimates exterior orientation from 3D-2D correspondences.",
+    "check": "Model choice depends on known geometry."
   },
   {
     "id": "ex:13-reconstruction-bundle-adjustment",
-    "problem": "Write a bundle-adjustment objective.",
-    "setup": "Cameras `P_i` observe points `X_j` as pixels `x_ij`.",
+    "problem": "Interpret BA residuals.",
+    "setup": "Observation cam3-X2 remains near 9 px after BA.",
     "steps": [
-      "Project each visible point into each observing camera.",
-      "Subtract predicted pixels from observed pixels.",
-      "Minimize robust sum of residual norms over cameras and points."
+      "Compare before and after residuals.",
+      "Flag persistent high residuals.",
+      "Inspect match, calibration, or moving object.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
     ],
-    "answer": "A standard objective is `sum rho(||x_ij - project(P_i,X_j)||^2)`.",
-    "check": "BA refines both structure and cameras."
+    "answer": "The observation is likely an outlier or model violation.",
+    "check": "Mean BA error can hide bad tracks."
   },
   {
     "id": "ex:13-reconstruction-photogrammetry-control",
-    "problem": "Use control and check points.",
-    "setup": "A sculpture scan includes coded targets with known metric distances.",
+    "problem": "Use control and check points correctly.",
+    "setup": "A statue scan has 8 coded targets.",
     "steps": [
-      "Use control points to set orientation and scale.",
-      "Reserve check points for independent accuracy.",
-      "Report residuals in object units, not just pixels."
+      "Use some targets for orientation and scale.",
+      "Reserve independent targets for checking.",
+      "Report check residuals in object units.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
     ],
-    "answer": "Metric trust comes from independent check residuals.",
-    "check": "Do not tune on all targets and then call them independent checks."
+    "answer": "Metric trust comes from independent check points.",
+    "check": "Control points and check points have different jobs."
   }
 ]

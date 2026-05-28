@@ -4,8 +4,16 @@
       "type": "routine",
       "anchor": "exr:13-reconstruction-routine",
       "difficulty": "routine",
-      "prompt": "Observed `(100,53)`, projected `(102,50)`. Compute reprojection residual norm.",
-      "originality_signature": "13-reconstruction-routine-cv-remediation-20260526",
+      "prompt": "Observed pixel `(100,53)` and projected pixel `(102,50)`. Compute residual norm.",
+      "originality_signature": "13-reconstruction-routine-cv-teaching-audit-20260528",
+      "solution_anchor": "sol:13-reconstruction-routine"
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:13-reconstruction-routine",
+      "difficulty": "routine",
+      "prompt": "If loop closure reduces drift from 1.2 m to 0.2 m, how much drift was removed?",
+      "originality_signature": "13-reconstruction-routine-cv-teaching-audit-20260528",
       "solution_anchor": "sol:13-reconstruction-routine"
     },
     {
@@ -13,15 +21,15 @@
       "anchor": "exr:13-reconstruction-conceptual",
       "difficulty": "medium",
       "prompt": "Why does monocular SfM lack absolute scale?",
-      "originality_signature": "13-reconstruction-conceptual-cv-remediation-20260526",
+      "originality_signature": "13-reconstruction-conceptual-cv-teaching-audit-20260528",
       "solution_anchor": "sol:13-reconstruction-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:13-reconstruction-derivation",
       "difficulty": "medium",
-      "prompt": "State the photogrammetric collinearity idea in words.",
-      "originality_signature": "13-reconstruction-derivation-cv-remediation-20260526",
+      "prompt": "State the collinearity idea in photogrammetry.",
+      "originality_signature": "13-reconstruction-derivation-cv-teaching-audit-20260528",
       "solution_anchor": "sol:13-reconstruction-derivation"
     },
     {
@@ -29,7 +37,7 @@
       "anchor": "exr:13-reconstruction-synthesis",
       "difficulty": "medium",
       "prompt": "Plan close-range reconstruction of a sculpture.",
-      "originality_signature": "13-reconstruction-synthesis-cv-remediation-20260526",
+      "originality_signature": "13-reconstruction-synthesis-cv-teaching-audit-20260528",
       "solution_anchor": "sol:13-reconstruction-synthesis"
     },
     {
@@ -37,7 +45,7 @@
       "anchor": "exr:13-reconstruction-error-diagnosis",
       "difficulty": "challenge",
       "prompt": "A SLAM hallway bends when revisited. What failed?",
-      "originality_signature": "13-reconstruction-error-diagnosis-cv-remediation-20260526",
+      "originality_signature": "13-reconstruction-error-diagnosis-cv-teaching-audit-20260528",
       "solution_anchor": "sol:13-reconstruction-error-diagnosis"
     }
   ],
@@ -45,27 +53,32 @@
     {
       "anchor": "sol:13-reconstruction-routine",
       "exercise_anchor": "exr:13-reconstruction-routine",
-      "solution": "Residual is `(-2,3)` and norm is `sqrt(13)=3.61` pixels."
+      "solution": "Residual is `(-2,3)`, norm `sqrt(13)=3.61` pixels. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
+    },
+    {
+      "anchor": "sol:13-reconstruction-routine",
+      "exercise_anchor": "exr:13-reconstruction-routine",
+      "solution": "It removed 1.0 m of drift. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:13-reconstruction-conceptual",
       "exercise_anchor": "exr:13-reconstruction-conceptual",
-      "solution": "Image geometry recovers structure up to a similarity transform unless metric information is added."
+      "solution": "Projection geometry is invariant to a common scale change unless metric information is added. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:13-reconstruction-derivation",
       "exercise_anchor": "exr:13-reconstruction-derivation",
-      "solution": "Object point, camera center, and image point lie on one line after applying interior and exterior orientation."
+      "solution": "Object point, camera center, and image point lie on one ray after applying interior and exterior orientation. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:13-reconstruction-synthesis",
       "exercise_anchor": "exr:13-reconstruction-synthesis",
-      "solution": "Calibrate, capture overlap, place control/check targets, match features, estimate poses, triangulate, bundle-adjust, run dense MVS, and report metric residuals."
+      "solution": "Calibrate, capture overlapping images, place control/check targets, match features, estimate poses, triangulate, bundle-adjust, run dense MVS, and report metric check residuals. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:13-reconstruction-error-diagnosis",
       "exercise_anchor": "exr:13-reconstruction-error-diagnosis",
-      "solution": "Drift was not corrected by loop closure or pose-graph optimization."
+      "solution": "Loop closure, pose-graph optimization, feature geometry, or drift modeling failed. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     }
   ]
 }

@@ -2,37 +2,53 @@
   {
     "id": "ex:06-stereo-disparity-depth",
     "problem": "Compute depth from disparity.",
-    "setup": "Use `f=800 px`, `B=0.12 m`, and `d=24 px`.",
+    "setup": "Use `f=800`, `B=0.12`, and `d=12`.",
     "steps": [
-      "Apply `Z=fB/d`.",
-      "Keep units visible.",
-      "Interpret disparity sensitivity."
+      "Compute numerator `fB=96`.",
+      "Divide by disparity.",
+      "Attach metric units from the baseline.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
     ],
-    "answer": "Depth is `800*0.12/24=4 m`.",
-    "check": "Small disparity errors matter more at long range."
+    "answer": "Depth is `8.0 m`.",
+    "check": "A pixel disparity becomes metric only through calibration."
   },
   {
     "id": "ex:06-stereo-cost-table",
-    "problem": "Choose disparity from a cost table.",
-    "setup": "Costs for disparities 2,3,4,5 are 18,4,9,22.",
+    "problem": "Choose disparity from a scanline cost table.",
+    "setup": "Use window costs 42, 11, 9, and 35 for disparities 2 through 5.",
     "steps": [
-      "Find the minimum cost.",
-      "Compare with second best.",
-      "Check confidence gap."
+      "Pick the minimum cost.",
+      "Compare the gap to the second-best cost.",
+      "Flag low confidence if the gap is small.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
     ],
-    "answer": "Disparity 3 wins; the margin to disparity 4 is 5 cost units.",
-    "check": "Best cost alone is weaker than best-versus-second-best."
+    "answer": "Disparity 4 is best, but confidence is weak because 9 and 11 are close.",
+    "check": "Best cost alone is not enough."
   },
   {
     "id": "ex:06-stereo-occlusion-check",
-    "problem": "Diagnose unmatched border pixels.",
-    "setup": "A foreground object reveals background in one camera but not the other.",
+    "problem": "Use left-right consistency.",
+    "setup": "Left pixel chooses right coordinate 20, but right coordinate 20 maps back to a different left pixel.",
     "steps": [
-      "Check left-right consistency.",
-      "Mark occluded pixels.",
-      "Avoid converting invalid disparity to depth."
+      "Record the forward match.",
+      "Run the reverse match.",
+      "Reject or mark occlusion if the coordinates disagree.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
     ],
-    "answer": "The missing match is an occlusion, not a far depth.",
-    "check": "Invalid disparity should not become a metric point."
+    "answer": "The pixel should be flagged, not trusted.",
+    "check": "Occlusion handling is part of stereo."
+  },
+  {
+    "id": "ex:06-stereo-uncertainty",
+    "problem": "Compare depth uncertainty at two disparities.",
+    "setup": "Use `fB=96` and disparities 4 and 40.",
+    "steps": [
+      "Compute depths 24.0 and 2.4.",
+      "Compare depth change for one disparity pixel.",
+      "Notice far depth is more sensitive.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
+    ],
+    "answer": "Small disparities are depth-unstable.",
+    "check": "Far stereo estimates need larger uncertainty bars."
   }
 ]

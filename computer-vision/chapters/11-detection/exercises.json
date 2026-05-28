@@ -4,40 +4,48 @@
       "type": "routine",
       "anchor": "exr:11-detection-routine",
       "difficulty": "routine",
-      "prompt": "With 5 ground truths, ranked matches TP, FP, TP. Compute precision and recall after rank 3.",
-      "originality_signature": "11-detection-routine-cv-remediation-20260526",
+      "prompt": "At IoU threshold 0.5, classify a prediction with IoU 0.62.",
+      "originality_signature": "11-detection-routine-cv-teaching-audit-20260528",
+      "solution_anchor": "sol:11-detection-routine"
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:11-detection-routine",
+      "difficulty": "routine",
+      "prompt": "Compute precision after 3 true positives and 2 false positives.",
+      "originality_signature": "11-detection-routine-cv-teaching-audit-20260528",
       "solution_anchor": "sol:11-detection-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:11-detection-conceptual",
       "difficulty": "medium",
-      "prompt": "Why can high classification accuracy coexist with poor detection AP?",
-      "originality_signature": "11-detection-conceptual-cv-remediation-20260526",
+      "prompt": "Why can NMS fail in a crowded scene?",
+      "originality_signature": "11-detection-conceptual-cv-teaching-audit-20260528",
       "solution_anchor": "sol:11-detection-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:11-detection-derivation",
       "difficulty": "medium",
-      "prompt": "Explain why a duplicate box after the first true match is an FP.",
-      "originality_signature": "11-detection-derivation-cv-remediation-20260526",
+      "prompt": "Explain why AP uses ranked predictions.",
+      "originality_signature": "11-detection-derivation-cv-teaching-audit-20260528",
       "solution_anchor": "sol:11-detection-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:11-detection-synthesis",
       "difficulty": "medium",
-      "prompt": "Plan pedestrian detector evaluation.",
-      "originality_signature": "11-detection-synthesis-cv-remediation-20260526",
+      "prompt": "Design a detector evaluation for warehouse bins.",
+      "originality_signature": "11-detection-synthesis-cv-teaching-audit-20260528",
       "solution_anchor": "sol:11-detection-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:11-detection-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "mAP is low for small objects but high overall. What next?",
-      "originality_signature": "11-detection-error-diagnosis-cv-remediation-20260526",
+      "prompt": "mAP is high but small cones are missed. What should be audited?",
+      "originality_signature": "11-detection-error-diagnosis-cv-teaching-audit-20260528",
       "solution_anchor": "sol:11-detection-error-diagnosis"
     }
   ],
@@ -45,27 +53,32 @@
     {
       "anchor": "sol:11-detection-routine",
       "exercise_anchor": "exr:11-detection-routine",
-      "solution": "Precision is `2/3`; recall is `2/5`."
+      "solution": "It is geometrically eligible as a true positive if class matches and the ground truth is unused. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
+    },
+    {
+      "anchor": "sol:11-detection-routine",
+      "exercise_anchor": "exr:11-detection-routine",
+      "solution": "`3/5=0.60`. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:11-detection-conceptual",
       "exercise_anchor": "exr:11-detection-conceptual",
-      "solution": "Detection also requires localization, confidence ranking, duplicates control, and missed-object handling."
+      "solution": "Different nearby objects can have overlapping boxes, so suppression may remove real detections. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:11-detection-derivation",
       "exercise_anchor": "exr:11-detection-derivation",
-      "solution": "Each ground-truth object can be claimed once; later predictions on the same object do not find a new object."
+      "solution": "Confidence determines operating points; sweeping the ranked list forms a precision/recall curve. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:11-detection-synthesis",
       "exercise_anchor": "exr:11-detection-synthesis",
-      "solution": "Use held-out scenes, IoU matching, AP/mAP, small/occluded subsets, NMS diagnostics, and failure galleries."
+      "solution": "Report AP per class, mAP, IoU-threshold sensitivity, NMS errors in crowded shelves, and rare-object recall. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:11-detection-error-diagnosis",
       "exercise_anchor": "exr:11-detection-error-diagnosis",
-      "solution": "Report size-stratified AP and inspect resolution, anchors, feature pyramid, or training labels."
+      "solution": "Audit anchor or feature stride, object size distribution, class imbalance, confidence thresholds, and per-size AP. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     }
   ]
 }

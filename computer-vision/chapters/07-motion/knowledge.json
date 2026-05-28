@@ -10,6 +10,13 @@
       "deps": [
         "def:computer-vision-motion"
       ]
+    },
+    {
+      "id": "def:motion-artifact",
+      "deps": [
+        "def:computer-vision-motion",
+        "def:motion-workflow"
+      ]
     }
   ],
   "theorems": [
@@ -17,17 +24,29 @@
       "id": "thm:computer-vision-motion-test",
       "deps": [
         "def:computer-vision-motion",
-        "def:motion-workflow"
+        "def:motion-workflow",
+        "def:motion-artifact"
+      ]
+    },
+    {
+      "id": "thm:motion-pipeline-test",
+      "deps": [
+        "def:computer-vision-motion",
+        "def:motion-workflow",
+        "def:motion-artifact"
       ]
     }
   ],
   "dependencies": [
     "def:computer-vision-motion",
-    "def:motion-workflow"
+    "def:motion-workflow",
+    "def:motion-artifact"
   ],
   "exports": [
     "def:computer-vision-motion",
     "def:motion-workflow",
-    "thm:computer-vision-motion-test"
+    "def:motion-artifact",
+    "thm:computer-vision-motion-test",
+    "thm:motion-pipeline-test"
   ]
 }

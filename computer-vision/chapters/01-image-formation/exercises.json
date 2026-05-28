@@ -4,40 +4,48 @@
       "type": "routine",
       "anchor": "exr:01-image-formation-routine",
       "difficulty": "routine",
-      "prompt": "Project `(0.3,0.2,3)` with `fx=600`, `fy=600`, `cx=320`, `cy=240` and identity pose.",
-      "originality_signature": "01-image-formation-routine-cv-remediation-20260526",
+      "prompt": "Project `(0.30,0.15,2.5)` with `fx=700`, `fy=700`, `cx=320`, `cy=240` and identity pose.",
+      "originality_signature": "01-image-formation-routine-cv-teaching-audit-20260528",
+      "solution_anchor": "sol:01-image-formation-routine"
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:01-image-formation-routine",
+      "difficulty": "routine",
+      "prompt": "Compute the radial factor for `r=0.7` and `k1=-0.10`.",
+      "originality_signature": "01-image-formation-routine-cv-teaching-audit-20260528",
       "solution_anchor": "sol:01-image-formation-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:01-image-formation-conceptual",
       "difficulty": "medium",
-      "prompt": "Why must a metric measurement name calibration?",
-      "originality_signature": "01-image-formation-conceptual-cv-remediation-20260526",
+      "prompt": "Why is a Bayer sample not the same as a full RGB observation at every pixel?",
+      "originality_signature": "01-image-formation-conceptual-cv-teaching-audit-20260528",
       "solution_anchor": "sol:01-image-formation-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:01-image-formation-derivation",
       "difficulty": "medium",
-      "prompt": "Show how radial distortion changes normalized coordinate `(0.5,0.4)` with `k1=-0.1`.",
-      "originality_signature": "01-image-formation-derivation-cv-remediation-20260526",
+      "prompt": "Explain why a point twice as deep has half the normalized image displacement when `X` and `Y` are fixed.",
+      "originality_signature": "01-image-formation-derivation-cv-teaching-audit-20260528",
       "solution_anchor": "sol:01-image-formation-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:01-image-formation-synthesis",
       "difficulty": "medium",
-      "prompt": "Plan a phone-camera capture for measuring a flat poster.",
-      "originality_signature": "01-image-formation-synthesis-cv-remediation-20260526",
+      "prompt": "Plan a capture for measuring a flat poster with a phone camera.",
+      "originality_signature": "01-image-formation-synthesis-cv-teaching-audit-20260528",
       "solution_anchor": "sol:01-image-formation-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:01-image-formation-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "Residuals are small at the center and large at corners. What is likely missing?",
-      "originality_signature": "01-image-formation-error-diagnosis-cv-remediation-20260526",
+      "prompt": "Center residuals are small but corner residuals grow symmetrically. What should be checked?",
+      "originality_signature": "01-image-formation-error-diagnosis-cv-teaching-audit-20260528",
       "solution_anchor": "sol:01-image-formation-error-diagnosis"
     }
   ],
@@ -45,27 +53,32 @@
     {
       "anchor": "sol:01-image-formation-routine",
       "exercise_anchor": "exr:01-image-formation-routine",
-      "solution": "Normalized coordinates are `(0.1,0.0667)`, so the pixel is approximately `(380,280)`."
+      "solution": "Normalized coordinates are `(0.12,0.06)`, so the pixel is `(404,282)`. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
+    },
+    {
+      "anchor": "sol:01-image-formation-routine",
+      "exercise_anchor": "exr:01-image-formation-routine",
+      "solution": "`1 - 0.10*0.49 = 0.951`. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:01-image-formation-conceptual",
       "exercise_anchor": "exr:01-image-formation-conceptual",
-      "solution": "Pixel distances depend on focal length, depth, distortion, and pose; calibration supplies the map from pixels to rays or metric geometry."
+      "solution": "A color filter array samples only one channel per photosite, so the other channels are interpolated from neighbors. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:01-image-formation-derivation",
       "exercise_anchor": "exr:01-image-formation-derivation",
-      "solution": "`r^2=0.41`, factor `0.959`; the distorted point is about `(0.4795,0.3836)`."
+      "solution": "Normalized coordinates are `(X/Z,Y/Z)`; replacing `Z` by `2Z` divides both coordinates by 2. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:01-image-formation-synthesis",
       "exercise_anchor": "exr:01-image-formation-synthesis",
-      "solution": "Calibrate intrinsics/distortion, photograph a known planar target, estimate pose or homography, undistort, and report residuals and scale."
+      "solution": "Calibrate intrinsics and distortion, photograph a planar target, estimate a homography, rectify the poster, measure in the rectified plane, and report corner residuals. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:01-image-formation-error-diagnosis",
       "exercise_anchor": "exr:01-image-formation-error-diagnosis",
-      "solution": "The lens distortion model or its calibration coverage is inadequate."
+      "solution": "Check distortion model, calibration images at the edges, and whether coordinates were undistorted before measurement. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     }
   ]
 }

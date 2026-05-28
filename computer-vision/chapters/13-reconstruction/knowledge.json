@@ -10,6 +10,13 @@
       "deps": [
         "def:computer-vision-reconstruction"
       ]
+    },
+    {
+      "id": "def:reconstruction-artifact",
+      "deps": [
+        "def:computer-vision-reconstruction",
+        "def:reconstruction-workflow"
+      ]
     }
   ],
   "theorems": [
@@ -17,17 +24,29 @@
       "id": "thm:computer-vision-reconstruction-test",
       "deps": [
         "def:computer-vision-reconstruction",
-        "def:reconstruction-workflow"
+        "def:reconstruction-workflow",
+        "def:reconstruction-artifact"
+      ]
+    },
+    {
+      "id": "thm:reconstruction-pipeline-test",
+      "deps": [
+        "def:computer-vision-reconstruction",
+        "def:reconstruction-workflow",
+        "def:reconstruction-artifact"
       ]
     }
   ],
   "dependencies": [
     "def:computer-vision-reconstruction",
-    "def:reconstruction-workflow"
+    "def:reconstruction-workflow",
+    "def:reconstruction-artifact"
   ],
   "exports": [
     "def:computer-vision-reconstruction",
     "def:reconstruction-workflow",
-    "thm:computer-vision-reconstruction-test"
+    "def:reconstruction-artifact",
+    "thm:computer-vision-reconstruction-test",
+    "thm:reconstruction-pipeline-test"
   ]
 }

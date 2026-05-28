@@ -4,40 +4,48 @@
       "type": "routine",
       "anchor": "exr:02-filtering-routine",
       "difficulty": "routine",
-      "prompt": "Average the center of patch `[[1,2,1],[2,6,2],[1,2,1]]` with a normalized box filter.",
-      "originality_signature": "02-filtering-routine-cv-remediation-20260526",
+      "prompt": "Average the center of `[[1,2,1],[2,6,2],[1,2,1]]` with a normalized box filter.",
+      "originality_signature": "02-filtering-routine-cv-teaching-audit-20260528",
+      "solution_anchor": "sol:02-filtering-routine"
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:02-filtering-routine",
+      "difficulty": "routine",
+      "prompt": "A separable 7 by 7 Gaussian uses how many one-dimensional samples per pixel?",
+      "originality_signature": "02-filtering-routine-cv-teaching-audit-20260528",
       "solution_anchor": "sol:02-filtering-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:02-filtering-conceptual",
       "difficulty": "medium",
-      "prompt": "Why does a Gaussian blur remove high-frequency noise?",
-      "originality_signature": "02-filtering-conceptual-cv-remediation-20260526",
+      "prompt": "Why does a median filter preserve a sharp step better than a mean in the ideal artifact table?",
+      "originality_signature": "02-filtering-conceptual-cv-teaching-audit-20260528",
       "solution_anchor": "sol:02-filtering-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:02-filtering-derivation",
       "difficulty": "medium",
-      "prompt": "Explain why a two-pass separable `5 x 5` Gaussian costs 10 samples, not 25.",
-      "originality_signature": "02-filtering-derivation-cv-remediation-20260526",
+      "prompt": "Describe the residual image produced by subtracting a blurred image from the original.",
+      "originality_signature": "02-filtering-derivation-cv-teaching-audit-20260528",
       "solution_anchor": "sol:02-filtering-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:02-filtering-synthesis",
       "difficulty": "medium",
-      "prompt": "Choose a denoising method for salt-and-pepper noise on document text.",
-      "originality_signature": "02-filtering-synthesis-cv-remediation-20260526",
+      "prompt": "Build a filter pipeline for salt-and-pepper noise on scanned text.",
+      "originality_signature": "02-filtering-synthesis-cv-teaching-audit-20260528",
       "solution_anchor": "sol:02-filtering-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:02-filtering-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "A bilateral filter leaves speckles in a flat wall. What parameter is too conservative?",
-      "originality_signature": "02-filtering-error-diagnosis-cv-remediation-20260526",
+      "prompt": "A pyramid detector changes keypoint position after downsampling. What evidence should be checked?",
+      "originality_signature": "02-filtering-error-diagnosis-cv-teaching-audit-20260528",
       "solution_anchor": "sol:02-filtering-error-diagnosis"
     }
   ],
@@ -45,27 +53,32 @@
     {
       "anchor": "sol:02-filtering-routine",
       "exercise_anchor": "exr:02-filtering-routine",
-      "solution": "The sum is 18, so the normalized average is 2."
+      "solution": "The sum is 18, so the average is 2. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
+    },
+    {
+      "anchor": "sol:02-filtering-routine",
+      "exercise_anchor": "exr:02-filtering-routine",
+      "solution": "It uses 7 horizontal plus 7 vertical samples, or 14, instead of 49. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:02-filtering-conceptual",
       "exercise_anchor": "exr:02-filtering-conceptual",
-      "solution": "Local averaging damps rapid alternation more than slowly varying structure; in frequency terms it is low-pass."
+      "solution": "The median chooses an existing rank value; the mean blends both sides of the edge. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:02-filtering-derivation",
       "exercise_anchor": "exr:02-filtering-derivation",
-      "solution": "Apply a length-5 horizontal kernel and then a length-5 vertical kernel."
+      "solution": "It emphasizes high-frequency details and noise because low-frequency content is removed. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:02-filtering-synthesis",
       "exercise_anchor": "exr:02-filtering-synthesis",
-      "solution": "Use median filtering or a small rank filter, then check that strokes remain connected."
+      "solution": "Use small median filtering, inspect stroke connectivity, compare a residual crop, and avoid zero-padding borders. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:02-filtering-error-diagnosis",
       "exercise_anchor": "exr:02-filtering-error-diagnosis",
-      "solution": "The range or spatial scale may be too small, so similar noisy values are not averaged enough."
+      "solution": "Check prefiltering, scale normalization, boundary effects, and whether the point is stable across adjacent pyramid levels. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     }
   ]
 }

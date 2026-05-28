@@ -10,6 +10,13 @@
       "deps": [
         "def:computer-vision-deep-vision"
       ]
+    },
+    {
+      "id": "def:deep-vision-artifact",
+      "deps": [
+        "def:computer-vision-deep-vision",
+        "def:deep-vision-workflow"
+      ]
     }
   ],
   "theorems": [
@@ -17,17 +24,29 @@
       "id": "thm:computer-vision-deep-vision-test",
       "deps": [
         "def:computer-vision-deep-vision",
-        "def:deep-vision-workflow"
+        "def:deep-vision-workflow",
+        "def:deep-vision-artifact"
+      ]
+    },
+    {
+      "id": "thm:deep-vision-pipeline-test",
+      "deps": [
+        "def:computer-vision-deep-vision",
+        "def:deep-vision-workflow",
+        "def:deep-vision-artifact"
       ]
     }
   ],
   "dependencies": [
     "def:computer-vision-deep-vision",
-    "def:deep-vision-workflow"
+    "def:deep-vision-workflow",
+    "def:deep-vision-artifact"
   ],
   "exports": [
     "def:computer-vision-deep-vision",
     "def:deep-vision-workflow",
-    "thm:computer-vision-deep-vision-test"
+    "def:deep-vision-artifact",
+    "thm:computer-vision-deep-vision-test",
+    "thm:deep-vision-pipeline-test"
   ]
 }

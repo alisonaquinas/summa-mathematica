@@ -10,6 +10,13 @@
       "deps": [
         "def:computer-vision-detection"
       ]
+    },
+    {
+      "id": "def:detection-artifact",
+      "deps": [
+        "def:computer-vision-detection",
+        "def:detection-workflow"
+      ]
     }
   ],
   "theorems": [
@@ -17,17 +24,29 @@
       "id": "thm:computer-vision-detection-test",
       "deps": [
         "def:computer-vision-detection",
-        "def:detection-workflow"
+        "def:detection-workflow",
+        "def:detection-artifact"
+      ]
+    },
+    {
+      "id": "thm:detection-pipeline-test",
+      "deps": [
+        "def:computer-vision-detection",
+        "def:detection-workflow",
+        "def:detection-artifact"
       ]
     }
   ],
   "dependencies": [
     "def:computer-vision-detection",
-    "def:detection-workflow"
+    "def:detection-workflow",
+    "def:detection-artifact"
   ],
   "exports": [
     "def:computer-vision-detection",
     "def:detection-workflow",
-    "thm:computer-vision-detection-test"
+    "def:detection-artifact",
+    "thm:computer-vision-detection-test",
+    "thm:detection-pipeline-test"
   ]
 }

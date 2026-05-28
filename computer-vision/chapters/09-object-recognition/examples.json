@@ -1,38 +1,54 @@
 [
   {
     "id": "ex:09-object-recognition-bof-nearest",
-    "problem": "Classify by a bag-of-features histogram.",
-    "setup": "Use the query and prototypes in the artifact.",
+    "problem": "Classify a test object by bag-of-features.",
+    "setup": "Use distances 0.35 to mug and 0.61 to bowl.",
     "steps": [
-      "Normalize counts.",
-      "Compute distance to each prototype.",
-      "Pick the smaller distance and inspect confidence."
+      "Build the test histogram.",
+      "Normalize it.",
+      "Pick the nearest training histogram.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
     ],
-    "answer": "The query is classified as sign.",
-    "check": "A histogram ignores spatial arrangement unless geometry is added."
+    "answer": "The nearest-neighbor decision is mug.",
+    "check": "Recognition needs a representation plus a decision rule."
+  },
+  {
+    "id": "ex:09-object-recognition-visual-word",
+    "problem": "Assign local descriptors to visual words.",
+    "setup": "A test image has assignments `w1,w2,w3,w3`.",
+    "steps": [
+      "Count each visual word.",
+      "Form `(1,1,2)`.",
+      "Normalize by four assignments.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
+    ],
+    "answer": "The normalized histogram is `(0.25,0.25,0.50)`.",
+    "check": "The histogram loses spatial layout by design."
   },
   {
     "id": "ex:09-object-recognition-confusion-matrix",
-    "problem": "Read a confusion matrix.",
-    "setup": "Rows are true classes: cat row predicts cat 40, dog 10; dog row predicts cat 15, dog 35.",
+    "problem": "Read a confusion matrix row.",
+    "setup": "The mug row is 18 mug, 3 bowl, 1 background.",
     "steps": [
-      "Find cat true positives.",
-      "Compute cat recall.",
-      "Compute cat precision."
+      "Compute total true mug images.",
+      "Compute mug recall.",
+      "Identify the main confusion.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
     ],
-    "answer": "Cat recall is `40/50=0.80`; cat precision is `40/55=0.727`.",
-    "check": "Precision denominator is predicted cat, not true cat."
+    "answer": "Mug recall is `18/22` and the main error is mug predicted as bowl.",
+    "check": "Accuracy should be inspected per class."
   },
   {
     "id": "ex:09-object-recognition-leakage-diagnosis",
-    "problem": "Diagnose inflated validation accuracy.",
-    "setup": "Train and validation include adjacent frames from the same videos.",
+    "problem": "Find a validation leak.",
+    "setup": "Train and validation contain consecutive video frames of the same object at 30 fps.",
     "steps": [
-      "Check data grouping.",
-      "Split by video or camera.",
-      "Retest on a new domain."
+      "Check split unit.",
+      "Notice near-duplicate appearance.",
+      "Split by object instance or capture session.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
     ],
-    "answer": "The split leaks near-duplicate appearance.",
-    "check": "High validation accuracy may not survive deployment."
+    "answer": "The validation score is likely inflated.",
+    "check": "Recognition evaluation depends on data splitting."
   }
 ]

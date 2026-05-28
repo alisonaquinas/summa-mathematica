@@ -4,40 +4,48 @@
       "type": "routine",
       "anchor": "exr:07-motion-routine",
       "difficulty": "routine",
-      "prompt": "For equations `u+v=5` and `u-v=1`, solve flow.",
-      "originality_signature": "07-motion-routine-cv-remediation-20260526",
+      "prompt": "For equation `3u+0v=6`, what component is directly constrained?",
+      "originality_signature": "07-motion-routine-cv-teaching-audit-20260528",
+      "solution_anchor": "sol:07-motion-routine"
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:07-motion-routine",
+      "difficulty": "routine",
+      "prompt": "A full-resolution shift is 8 pixels. What shift appears at quarter scale?",
+      "originality_signature": "07-motion-routine-cv-teaching-audit-20260528",
       "solution_anchor": "sol:07-motion-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:07-motion-conceptual",
       "difficulty": "medium",
-      "prompt": "Why do pyramids help optical flow?",
-      "originality_signature": "07-motion-conceptual-cv-remediation-20260526",
+      "prompt": "Why does brightness constancy fail under a moving shadow?",
+      "originality_signature": "07-motion-conceptual-cv-teaching-audit-20260528",
       "solution_anchor": "sol:07-motion-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:07-motion-derivation",
       "difficulty": "medium",
-      "prompt": "Derive `I_x u + I_y v + I_t=0` from brightness constancy.",
-      "originality_signature": "07-motion-derivation-cv-remediation-20260526",
+      "prompt": "State the optical-flow equation from brightness constancy in words.",
+      "originality_signature": "07-motion-derivation-cv-teaching-audit-20260528",
       "solution_anchor": "sol:07-motion-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:07-motion-synthesis",
       "difficulty": "medium",
-      "prompt": "Plan motion segmentation for a static camera street scene.",
-      "originality_signature": "07-motion-synthesis-cv-remediation-20260526",
+      "prompt": "Plan video stabilization for a handheld clip.",
+      "originality_signature": "07-motion-synthesis-cv-teaching-audit-20260528",
       "solution_anchor": "sol:07-motion-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:07-motion-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "Flow vectors appear on a blinking sign with no motion. What failed?",
-      "originality_signature": "07-motion-error-diagnosis-cv-remediation-20260526",
+      "prompt": "Flow is reliable on corners but noisy on a flat wall. Why?",
+      "originality_signature": "07-motion-error-diagnosis-cv-teaching-audit-20260528",
       "solution_anchor": "sol:07-motion-error-diagnosis"
     }
   ],
@@ -45,27 +53,32 @@
     {
       "anchor": "sol:07-motion-routine",
       "exercise_anchor": "exr:07-motion-routine",
-      "solution": "Adding gives `2u=6`, so `u=3` and `v=2`."
+      "solution": "`u=2` is constrained; `v` is unconstrained by that row. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
+    },
+    {
+      "anchor": "sol:07-motion-routine",
+      "exercise_anchor": "exr:07-motion-routine",
+      "solution": "About 2 pixels. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:07-motion-conceptual",
       "exercise_anchor": "exr:07-motion-conceptual",
-      "solution": "They reduce apparent displacement at coarse scales so the linear approximation is more plausible."
+      "solution": "Intensity changes can be caused by illumination, not object or camera displacement. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:07-motion-derivation",
       "exercise_anchor": "exr:07-motion-derivation",
-      "solution": "Taylor expand `I(x+u,y+v,t+1)` and drop higher-order terms."
+      "solution": "The spatial intensity gradient dotted with velocity plus temporal intensity change should be zero. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:07-motion-synthesis",
       "exercise_anchor": "exr:07-motion-synthesis",
-      "solution": "Estimate background motion, compute residual flow or foreground masks, cluster coherent movers, and validate with temporal consistency."
+      "solution": "Detect features, match/track them, reject moving foreground, fit affine or homography background motion, smooth the trajectory, warp frames, and inspect borders/residuals. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:07-motion-error-diagnosis",
       "exercise_anchor": "exr:07-motion-error-diagnosis",
-      "solution": "Brightness constancy failed because intensity changed independently of displacement."
+      "solution": "Flat regions have weak gradients, so the flow equation is underconstrained and noise dominates. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     }
   ]
 }

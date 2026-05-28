@@ -1,38 +1,54 @@
 [
   {
     "id": "ex:10-deep-vision-cross-entropy",
-    "problem": "Compute a two-class cross-entropy loss.",
-    "setup": "Predicted probability for the true class is `0.8`.",
+    "problem": "Compute one class loss.",
+    "setup": "The true class probability is 0.70.",
     "steps": [
-      "Use negative log likelihood.",
-      "Compute `-log(0.8)`.",
-      "Interpret smaller loss as higher confidence on the true label."
+      "Use negative log probability.",
+      "Compute `-log(0.70)`.",
+      "Interpret lower probability as larger loss.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
     ],
-    "answer": "The loss is about `0.223`.",
-    "check": "Loss is not accuracy; it measures calibrated confidence."
+    "answer": "The loss is about 0.357.",
+    "check": "The loss must match the output contract."
   },
   {
     "id": "ex:10-deep-vision-shape-flow",
-    "problem": "Trace a convolution shape.",
-    "setup": "Input `64 x 64 x 3`, kernel 3, stride 2, padding 1, filters 32.",
+    "problem": "Trace CNN spatial shape.",
+    "setup": "A `224x224x3` image passes through stride-2 convolution with 32 filters.",
     "steps": [
-      "Apply `floor((H+2p-k)/s)+1`.",
-      "Repeat for width.",
-      "Set channels to filter count."
+      "Divide spatial dimensions by 2.",
+      "Set channel count to filter count.",
+      "Record tensor shape for the next layer.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
     ],
-    "answer": "The output is `32 x 32 x 32`.",
-    "check": "Shape arithmetic catches head/backbone mismatches."
+    "answer": "The output is `112x112x32`.",
+    "check": "Shape checks prevent impossible heads."
+  },
+  {
+    "id": "ex:10-deep-vision-overfit-trace",
+    "problem": "Diagnose a training curve.",
+    "setup": "Training loss falls to 0.28 while validation loss rises to 1.10.",
+    "steps": [
+      "Compare train and validation.",
+      "Identify overfitting.",
+      "Repair with data, regularization, early stopping, or architecture changes.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
+    ],
+    "answer": "The model is overfitting.",
+    "check": "Training loss alone is not evidence of visual performance."
   },
   {
     "id": "ex:10-deep-vision-vit-boundary",
-    "problem": "Explain a vision transformer handoff.",
-    "setup": "Images are split into patches and processed by attention.",
+    "problem": "Place a vision transformer in scope.",
+    "setup": "An image is split into 16 by 16 patches for classification.",
     "steps": [
-      "Identify patch tokens.",
-      "Keep CV discussion focused on visual data, outputs, and metrics.",
-      "Hand general attention training details to machine learning."
+      "Identify patches as visual tokens.",
+      "Use global attention for context.",
+      "Evaluate classification failures with image evidence.",
+      "Record the resulting artifact and compare it with the stated metric or residual for this visual task."
     ],
-    "answer": "The CV chapter should teach when and why patch-token models fit vision tasks.",
-    "check": "Do not turn the chapter into a general transformer course."
+    "answer": "The CV lesson is tokenized visual evidence and task metric; deeper architecture training can hand off to ML.",
+    "check": "Transformer naming is not enough without output evidence."
   }
 ]

@@ -1,15 +1,18 @@
-# Aquinas Style Scorecard
+# Aquinas Style Review
 
-score: 17/20
+chapter: `10-deep-vision`
+reviewed: 2026-05-28
+score: 18/20
 
-- question form: asks how to use deep vision on image data.
-- objections: library-only, deep-only, and plausible-output objections are answered.
-- contrary: trust requires evidence, assumptions, computation, and metric.
-- main answer: definitions, workflow, and verification theorem precede examples.
-- examples: data artifact and worked procedures are chapter-specific.
-- replies: replies preserve the model-checking discipline.
-- source alignment: Szeliski Ch. 5; machine-learning handoff boundary is used as a boundary check without copied prose.
-- reviewer note: Topic-specific review: loss, shapes, validation curves, ViT and generative boundaries are covered; optional extension is a full optimization chapter elsewhere.
-- logical flow: source targets lead to definitions, data artifact, procedure, examples, practice, and replies.
-- voice: impersonal mathematical exposition with explicit verification language.
-- term control: chapter vocabulary distinguishes model objects, outputs, metrics, and failure modes.
+- question form: present; the chapter opens with a focused learner question about using Deep Vision on visual data.
+- objections: present; the chapter answers library-only, learned-model-only, and plausible-output objections.
+- contrary: present; the contrary principle requires evidence, assumptions, artifacts, computation, metric, and failure checks.
+- main answer: present; definitions, theorem-style tests, artifacts, and pipeline sufficiency are stated before examples.
+- replies: present; replies connect the objections back to auditability and visual evidence.
+- logical flow: source targets lead to definitions, concrete data artifact, full pipeline, worked examples, practice, failure mode, and replies.
+- voice: impersonal instructional voice is maintained while allowing operational CV tables and checks.
+- term control: core terms for Deep Vision are defined before they are used in artifacts, examples, and exercises.
+
+## Remaining Style Note
+
+The chapter keeps implementation-facing tables because computer-vision teaching needs inspectable visual/data artifacts. This is an accepted style tradeoff, not a source exception.

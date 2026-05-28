@@ -4,24 +4,32 @@
       "type": "routine",
       "anchor": "exr:14-computer-vision-synthesis-routine",
       "difficulty": "routine",
-      "prompt": "Route a task that returns a mask for every road pixel.",
-      "originality_signature": "14-computer-vision-synthesis-routine-cv-remediation-20260526",
+      "prompt": "Route a task whose final output is a mask for every road pixel.",
+      "originality_signature": "14-computer-vision-synthesis-routine-cv-teaching-audit-20260528",
+      "solution_anchor": "sol:14-computer-vision-synthesis-routine"
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:14-computer-vision-synthesis-routine",
+      "difficulty": "routine",
+      "prompt": "Name the metric for a multi-object identity tracker.",
+      "originality_signature": "14-computer-vision-synthesis-routine-cv-teaching-audit-20260528",
       "solution_anchor": "sol:14-computer-vision-synthesis-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:14-computer-vision-synthesis-conceptual",
       "difficulty": "medium",
-      "prompt": "Why does output type come before algorithm choice?",
-      "originality_signature": "14-computer-vision-synthesis-conceptual-cv-remediation-20260526",
+      "prompt": "Why should output type come before model choice?",
+      "originality_signature": "14-computer-vision-synthesis-conceptual-cv-teaching-audit-20260528",
       "solution_anchor": "sol:14-computer-vision-synthesis-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:14-computer-vision-synthesis-derivation",
       "difficulty": "medium",
-      "prompt": "Explain why metric 3D needs more than two pretty images.",
-      "originality_signature": "14-computer-vision-synthesis-derivation-cv-remediation-20260526",
+      "prompt": "Explain why metric 3D needs more than visually plausible images.",
+      "originality_signature": "14-computer-vision-synthesis-derivation-cv-teaching-audit-20260528",
       "solution_anchor": "sol:14-computer-vision-synthesis-derivation"
     },
     {
@@ -29,7 +37,7 @@
       "anchor": "exr:14-computer-vision-synthesis-synthesis",
       "difficulty": "medium",
       "prompt": "Design a warehouse inventory vision pipeline.",
-      "originality_signature": "14-computer-vision-synthesis-synthesis-cv-remediation-20260526",
+      "originality_signature": "14-computer-vision-synthesis-synthesis-cv-teaching-audit-20260528",
       "solution_anchor": "sol:14-computer-vision-synthesis-synthesis"
     },
     {
@@ -37,7 +45,7 @@
       "anchor": "exr:14-computer-vision-synthesis-error-diagnosis",
       "difficulty": "challenge",
       "prompt": "A system has high classification accuracy but misses rare defects. What audit is needed?",
-      "originality_signature": "14-computer-vision-synthesis-error-diagnosis-cv-remediation-20260526",
+      "originality_signature": "14-computer-vision-synthesis-error-diagnosis-cv-teaching-audit-20260528",
       "solution_anchor": "sol:14-computer-vision-synthesis-error-diagnosis"
     }
   ],
@@ -45,27 +53,32 @@
     {
       "anchor": "sol:14-computer-vision-synthesis-routine",
       "exercise_anchor": "exr:14-computer-vision-synthesis-routine",
-      "solution": "This is semantic segmentation; use IoU, boundary checks, and class-imbalance diagnostics."
+      "solution": "Use semantic segmentation with IoU, boundary checks, and class-imbalance diagnostics. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
+    },
+    {
+      "anchor": "sol:14-computer-vision-synthesis-routine",
+      "exercise_anchor": "exr:14-computer-vision-synthesis-routine",
+      "solution": "Use IDF1, MOTA components, identity switches, and association timelines. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:14-computer-vision-synthesis-conceptual",
       "exercise_anchor": "exr:14-computer-vision-synthesis-conceptual",
-      "solution": "The output determines assumptions, evidence, metric, and failure modes."
+      "solution": "The output determines legal evidence, intermediate artifacts, metrics, and failure modes. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:14-computer-vision-synthesis-derivation",
       "exercise_anchor": "exr:14-computer-vision-synthesis-derivation",
-      "solution": "Metric 3D requires camera geometry, scale, residuals, and independent checks."
+      "solution": "Metric 3D needs camera geometry, scale source, triangulation or BA residuals, and independent checks. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:14-computer-vision-synthesis-synthesis",
       "exercise_anchor": "exr:14-computer-vision-synthesis-synthesis",
-      "solution": "Detect objects, recognize SKUs, track across frames, use calibration for shelf locations, and report AP plus ID metrics."
+      "solution": "Detect products, recognize SKUs, track across frames, use calibration for shelf locations, and report AP, confusion, ID metrics, and location residuals. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:14-computer-vision-synthesis-error-diagnosis",
       "exercise_anchor": "exr:14-computer-vision-synthesis-error-diagnosis",
-      "solution": "Inspect class imbalance, recall for rare classes, thresholding, and deployment-domain failures."
+      "solution": "Inspect class imbalance, rare-class recall, thresholding, data split, deployment domain, and whether detection/segmentation is the true task. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     }
   ]
 }

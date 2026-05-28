@@ -10,6 +10,13 @@
       "deps": [
         "def:computer-vision-filtering"
       ]
+    },
+    {
+      "id": "def:filtering-artifact",
+      "deps": [
+        "def:computer-vision-filtering",
+        "def:filtering-workflow"
+      ]
     }
   ],
   "theorems": [
@@ -17,17 +24,29 @@
       "id": "thm:computer-vision-filtering-test",
       "deps": [
         "def:computer-vision-filtering",
-        "def:filtering-workflow"
+        "def:filtering-workflow",
+        "def:filtering-artifact"
+      ]
+    },
+    {
+      "id": "thm:filtering-pipeline-test",
+      "deps": [
+        "def:computer-vision-filtering",
+        "def:filtering-workflow",
+        "def:filtering-artifact"
       ]
     }
   ],
   "dependencies": [
     "def:computer-vision-filtering",
-    "def:filtering-workflow"
+    "def:filtering-workflow",
+    "def:filtering-artifact"
   ],
   "exports": [
     "def:computer-vision-filtering",
     "def:filtering-workflow",
-    "thm:computer-vision-filtering-test"
+    "def:filtering-artifact",
+    "thm:computer-vision-filtering-test",
+    "thm:filtering-pipeline-test"
   ]
 }

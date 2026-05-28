@@ -10,6 +10,13 @@
       "deps": [
         "def:computer-vision-computer-vision-synthesis"
       ]
+    },
+    {
+      "id": "def:computer-vision-synthesis-artifact",
+      "deps": [
+        "def:computer-vision-computer-vision-synthesis",
+        "def:computer-vision-synthesis-workflow"
+      ]
     }
   ],
   "theorems": [
@@ -17,17 +24,29 @@
       "id": "thm:computer-vision-computer-vision-synthesis-test",
       "deps": [
         "def:computer-vision-computer-vision-synthesis",
-        "def:computer-vision-synthesis-workflow"
+        "def:computer-vision-synthesis-workflow",
+        "def:computer-vision-synthesis-artifact"
+      ]
+    },
+    {
+      "id": "thm:computer-vision-synthesis-pipeline-test",
+      "deps": [
+        "def:computer-vision-computer-vision-synthesis",
+        "def:computer-vision-synthesis-workflow",
+        "def:computer-vision-synthesis-artifact"
       ]
     }
   ],
   "dependencies": [
     "def:computer-vision-computer-vision-synthesis",
-    "def:computer-vision-synthesis-workflow"
+    "def:computer-vision-synthesis-workflow",
+    "def:computer-vision-synthesis-artifact"
   ],
   "exports": [
     "def:computer-vision-computer-vision-synthesis",
     "def:computer-vision-synthesis-workflow",
-    "thm:computer-vision-computer-vision-synthesis-test"
+    "def:computer-vision-synthesis-artifact",
+    "thm:computer-vision-computer-vision-synthesis-test",
+    "thm:computer-vision-synthesis-pipeline-test"
   ]
 }

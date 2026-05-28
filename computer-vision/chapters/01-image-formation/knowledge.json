@@ -10,6 +10,13 @@
       "deps": [
         "def:computer-vision-image-formation"
       ]
+    },
+    {
+      "id": "def:image-formation-artifact",
+      "deps": [
+        "def:computer-vision-image-formation",
+        "def:image-formation-workflow"
+      ]
     }
   ],
   "theorems": [
@@ -17,17 +24,29 @@
       "id": "thm:computer-vision-image-formation-test",
       "deps": [
         "def:computer-vision-image-formation",
-        "def:image-formation-workflow"
+        "def:image-formation-workflow",
+        "def:image-formation-artifact"
+      ]
+    },
+    {
+      "id": "thm:image-formation-pipeline-test",
+      "deps": [
+        "def:computer-vision-image-formation",
+        "def:image-formation-workflow",
+        "def:image-formation-artifact"
       ]
     }
   ],
   "dependencies": [
     "def:computer-vision-image-formation",
-    "def:image-formation-workflow"
+    "def:image-formation-workflow",
+    "def:image-formation-artifact"
   ],
   "exports": [
     "def:computer-vision-image-formation",
     "def:image-formation-workflow",
-    "thm:computer-vision-image-formation-test"
+    "def:image-formation-artifact",
+    "thm:computer-vision-image-formation-test",
+    "thm:image-formation-pipeline-test"
   ]
 }

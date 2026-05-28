@@ -10,6 +10,13 @@
       "deps": [
         "def:computer-vision-geometry-and-calibration"
       ]
+    },
+    {
+      "id": "def:geometry-and-calibration-artifact",
+      "deps": [
+        "def:computer-vision-geometry-and-calibration",
+        "def:geometry-and-calibration-workflow"
+      ]
     }
   ],
   "theorems": [
@@ -17,17 +24,29 @@
       "id": "thm:computer-vision-geometry-and-calibration-test",
       "deps": [
         "def:computer-vision-geometry-and-calibration",
-        "def:geometry-and-calibration-workflow"
+        "def:geometry-and-calibration-workflow",
+        "def:geometry-and-calibration-artifact"
+      ]
+    },
+    {
+      "id": "thm:geometry-and-calibration-pipeline-test",
+      "deps": [
+        "def:computer-vision-geometry-and-calibration",
+        "def:geometry-and-calibration-workflow",
+        "def:geometry-and-calibration-artifact"
       ]
     }
   ],
   "dependencies": [
     "def:computer-vision-geometry-and-calibration",
-    "def:geometry-and-calibration-workflow"
+    "def:geometry-and-calibration-workflow",
+    "def:geometry-and-calibration-artifact"
   ],
   "exports": [
     "def:computer-vision-geometry-and-calibration",
     "def:geometry-and-calibration-workflow",
-    "thm:computer-vision-geometry-and-calibration-test"
+    "def:geometry-and-calibration-artifact",
+    "thm:computer-vision-geometry-and-calibration-test",
+    "thm:geometry-and-calibration-pipeline-test"
   ]
 }

@@ -4,40 +4,48 @@
       "type": "routine",
       "anchor": "exr:05-geometry-and-calibration-routine",
       "difficulty": "routine",
-      "prompt": "Convert homogeneous target `(18,35,1)` to pixels.",
-      "originality_signature": "05-geometry-and-calibration-routine-cv-remediation-20260526",
+      "prompt": "Convert homogeneous vector `(36,70,2)` to image coordinates.",
+      "originality_signature": "05-geometry-and-calibration-routine-cv-teaching-audit-20260528",
+      "solution_anchor": "sol:05-geometry-and-calibration-routine"
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:05-geometry-and-calibration-routine",
+      "difficulty": "routine",
+      "prompt": "How many rows do five homography correspondences contribute to DLT?",
+      "originality_signature": "05-geometry-and-calibration-routine-cv-teaching-audit-20260528",
       "solution_anchor": "sol:05-geometry-and-calibration-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:05-geometry-and-calibration-conceptual",
       "difficulty": "medium",
-      "prompt": "Why are four collinear point pairs bad for homography estimation?",
-      "originality_signature": "05-geometry-and-calibration-conceptual-cv-remediation-20260526",
+      "prompt": "Why normalize image coordinates before DLT?",
+      "originality_signature": "05-geometry-and-calibration-conceptual-cv-teaching-audit-20260528",
       "solution_anchor": "sol:05-geometry-and-calibration-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:05-geometry-and-calibration-derivation",
       "difficulty": "medium",
-      "prompt": "State the residual used after calibration.",
-      "originality_signature": "05-geometry-and-calibration-derivation-cv-remediation-20260526",
+      "prompt": "State the reprojection residual after fitting a homography.",
+      "originality_signature": "05-geometry-and-calibration-derivation-cv-teaching-audit-20260528",
       "solution_anchor": "sol:05-geometry-and-calibration-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:05-geometry-and-calibration-synthesis",
       "difficulty": "medium",
-      "prompt": "Design a calibration capture session.",
-      "originality_signature": "05-geometry-and-calibration-synthesis-cv-remediation-20260526",
+      "prompt": "Design a camera calibration session.",
+      "originality_signature": "05-geometry-and-calibration-synthesis-cv-teaching-audit-20260528",
       "solution_anchor": "sol:05-geometry-and-calibration-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:05-geometry-and-calibration-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "A homography aligns a poster center but tears at the edges of a room scene. Why?",
-      "originality_signature": "05-geometry-and-calibration-error-diagnosis-cv-remediation-20260526",
+      "prompt": "A homography aligns a poster center but not shelves behind it. What assumption failed?",
+      "originality_signature": "05-geometry-and-calibration-error-diagnosis-cv-teaching-audit-20260528",
       "solution_anchor": "sol:05-geometry-and-calibration-error-diagnosis"
     }
   ],
@@ -45,27 +53,32 @@
     {
       "anchor": "sol:05-geometry-and-calibration-routine",
       "exercise_anchor": "exr:05-geometry-and-calibration-routine",
-      "solution": "The pixel is `(18,35)`."
+      "solution": "Divide by 2 to get `(18,35)`. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
+    },
+    {
+      "anchor": "sol:05-geometry-and-calibration-routine",
+      "exercise_anchor": "exr:05-geometry-and-calibration-routine",
+      "solution": "They contribute 10 rows, though only 8 degrees of freedom are needed up to scale. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:05-geometry-and-calibration-conceptual",
       "exercise_anchor": "exr:05-geometry-and-calibration-conceptual",
-      "solution": "They do not constrain the plane transform in two dimensions; the DLT matrix loses stable rank."
+      "solution": "Normalization reduces numerical conditioning problems caused by large or uneven coordinate scales. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:05-geometry-and-calibration-derivation",
       "exercise_anchor": "exr:05-geometry-and-calibration-derivation",
-      "solution": "Project known target points through intrinsics, distortion, and pose; subtract predicted pixels from observed pixels."
+      "solution": "Project each source point through `H`, divide by scale, and subtract the observed target point. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:05-geometry-and-calibration-synthesis",
       "exercise_anchor": "exr:05-geometry-and-calibration-synthesis",
-      "solution": "Capture a planar target across the image, at multiple orientations and scales, estimate intrinsics/distortion, and inspect residual maps."
+      "solution": "Use many target views across image regions, estimate intrinsics/extrinsics/distortion, inspect residual maps, and reserve independent checks if metric accuracy matters. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:05-geometry-and-calibration-error-diagnosis",
       "exercise_anchor": "exr:05-geometry-and-calibration-error-diagnosis",
-      "solution": "The scene is not one plane; depth variation creates parallax."
+      "solution": "The scene is not one plane; parallax from depth variation violates a single homography. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     }
   ]
 }

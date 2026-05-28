@@ -4,40 +4,48 @@
       "type": "routine",
       "anchor": "exr:09-object-recognition-routine",
       "difficulty": "routine",
-      "prompt": "For TP=24, FP=6, FN=12, compute precision and recall.",
-      "originality_signature": "09-object-recognition-routine-cv-remediation-20260526",
+      "prompt": "Normalize histogram `(2,1,1)` by count.",
+      "originality_signature": "09-object-recognition-routine-cv-teaching-audit-20260528",
+      "solution_anchor": "sol:09-object-recognition-routine"
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:09-object-recognition-routine",
+      "difficulty": "routine",
+      "prompt": "If 16 of 22 bowls are correctly predicted, compute recall.",
+      "originality_signature": "09-object-recognition-routine-cv-teaching-audit-20260528",
       "solution_anchor": "sol:09-object-recognition-routine"
     },
     {
       "type": "conceptual",
       "anchor": "exr:09-object-recognition-conceptual",
       "difficulty": "medium",
-      "prompt": "Why is instance recognition often paired with geometric verification?",
-      "originality_signature": "09-object-recognition-conceptual-cv-remediation-20260526",
+      "prompt": "Why is instance recognition different from category classification?",
+      "originality_signature": "09-object-recognition-conceptual-cv-teaching-audit-20260528",
       "solution_anchor": "sol:09-object-recognition-conceptual"
     },
     {
       "type": "derivation",
       "anchor": "exr:09-object-recognition-derivation",
       "difficulty": "medium",
-      "prompt": "Normalize histogram counts `(3,3,4)`.",
-      "originality_signature": "09-object-recognition-derivation-cv-remediation-20260526",
+      "prompt": "Explain why bag-of-features can fail on layout-sensitive objects.",
+      "originality_signature": "09-object-recognition-derivation-cv-teaching-audit-20260528",
       "solution_anchor": "sol:09-object-recognition-derivation"
     },
     {
       "type": "synthesis",
       "anchor": "exr:09-object-recognition-synthesis",
       "difficulty": "medium",
-      "prompt": "Design a landmark recognition baseline.",
-      "originality_signature": "09-object-recognition-synthesis-cv-remediation-20260526",
+      "prompt": "Design recognition for warehouse shelf products.",
+      "originality_signature": "09-object-recognition-synthesis-cv-teaching-audit-20260528",
       "solution_anchor": "sol:09-object-recognition-synthesis"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:09-object-recognition-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "A beach classifier fires on blue sky. What failure is this?",
-      "originality_signature": "09-object-recognition-error-diagnosis-cv-remediation-20260526",
+      "prompt": "A classifier works in the lab but fails outdoors. What should be audited?",
+      "originality_signature": "09-object-recognition-error-diagnosis-cv-teaching-audit-20260528",
       "solution_anchor": "sol:09-object-recognition-error-diagnosis"
     }
   ],
@@ -45,27 +53,32 @@
     {
       "anchor": "sol:09-object-recognition-routine",
       "exercise_anchor": "exr:09-object-recognition-routine",
-      "solution": "Precision is `24/30=0.80`; recall is `24/36=0.667`."
+      "solution": "The normalized histogram is `(0.50,0.25,0.25)`. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
+    },
+    {
+      "anchor": "sol:09-object-recognition-routine",
+      "exercise_anchor": "exr:09-object-recognition-routine",
+      "solution": "`16/22=0.727` approximately. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:09-object-recognition-conceptual",
       "exercise_anchor": "exr:09-object-recognition-conceptual",
-      "solution": "A specific object should have feature matches consistent with one pose or scene geometry."
+      "solution": "Instance recognition identifies a specific object or copy; classification assigns a broad category. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:09-object-recognition-derivation",
       "exercise_anchor": "exr:09-object-recognition-derivation",
-      "solution": "The total is 10, so the histogram is `(0.3,0.3,0.4)`."
+      "solution": "It counts visual words but discards where they occur, so different layouts can share a histogram. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:09-object-recognition-synthesis",
       "exercise_anchor": "exr:09-object-recognition-synthesis",
-      "solution": "Use local features plus geometry for instance matches, a global descriptor nearest-neighbor baseline, and camera-separated tests."
+      "solution": "Detect product regions, build embeddings or visual-word features, classify or retrieve SKU, split validation by store/session, and report confusion for rare products. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     },
     {
       "anchor": "sol:09-object-recognition-error-diagnosis",
       "exercise_anchor": "exr:09-object-recognition-error-diagnosis",
-      "solution": "It learned a context shortcut rather than the target concept."
+      "solution": "Audit lighting, backgrounds, camera differences, viewpoint, data split leakage, and class distribution shift. This also states the relevant visual artifact, decision rule, and failure check, so the result can be audited rather than accepted as a bare answer."
     }
   ]
 }

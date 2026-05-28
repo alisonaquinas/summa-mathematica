@@ -1,6 +1,7 @@
 {
   "exercises": [
     {
+      "prompt": "For the claim 'if n is divisible by 6, then n is divisible by 3,' list the given information and the exact statement that must be shown before writing the proof.",
       "type": "given-to-show",
       "anchor": "exr:direct-proof-given-to-show",
       "difficulty": "routine",
@@ -8,6 +9,7 @@
       "solution_anchor": "sol:direct-proof-given-to-show"
     },
     {
+      "prompt": "Prove directly: if an integer n is divisible by 6, then 5n is divisible by 3.",
       "type": "proof",
       "anchor": "exr:direct-proof-divisibility",
       "difficulty": "medium",
@@ -15,6 +17,7 @@
       "solution_anchor": "sol:direct-proof-divisibility"
     },
     {
+      "prompt": "Prove directly that if A is a subset of B and B is a subset of C, then A is a subset of C.",
       "type": "proof",
       "anchor": "exr:direct-proof-subset-chain",
       "difficulty": "medium",
@@ -22,6 +25,7 @@
       "solution_anchor": "sol:direct-proof-subset-chain"
     },
     {
+      "prompt": "A student begins a direct proof by writing, 'Assume the conclusion is true.' Explain why this is circular and name a legal replacement first move.",
       "type": "error-diagnosis",
       "anchor": "exr:direct-proof-assumes-conclusion",
       "difficulty": "medium",

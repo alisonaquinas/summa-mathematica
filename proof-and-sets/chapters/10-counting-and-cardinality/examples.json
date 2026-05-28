@@ -6,7 +6,7 @@
     "steps": [
       "Define `f(n)=2n`.",
       "If `f(a)=f(b)`, then `2a=2b`, so `a=b`; the function is injective.",
-      "If `m` is a positive even integer, then `m=2n` for some positive integer"
+      "If `m` is a positive even integer, then `m=2n` for some positive integer `n`, so `f(n)=m`; the function is surjective."
     ],
     "answer": "The positive even integers are countable.",
     "check": "The proof supplies the map and both function properties."

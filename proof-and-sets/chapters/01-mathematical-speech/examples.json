@@ -18,7 +18,7 @@
     "steps": [
       "Let `P` be \"the card is marked `A`.\"",
       "Let `Q` be \"the card is blue.\"",
-      "The implication is false exactly when the card is marked `A` and is not"
+      "The implication is false exactly when the card is marked `A` and is not blue."
     ],
     "answer": "A nonblue card marked `A` is the counterexample.",
     "check": "Cards not marked `A` do not test the promise."

@@ -110,6 +110,36 @@ Worked examples:
 >
 > **Check.** For a BIBD, these values are controlled.
 
+## Teaching Audit Deepening
+
+The 2026-05-28 teaching audit asked this chapter to move beyond primer coverage. The examples below add one proof certificate and one procedural workflow with the checks a student must learn to perform.
+
+> [!example] Boolean Mobius inversion {#ex:13-algebraic-combinatorics-audit-proof}
+> **Problem.** Prove the Boolean-lattice inversion formula.
+>
+> **Setup.** Substitute g(T)=sum_{U subset T} f(U) and collect coefficients.
+>
+> **Steps.**
+> 1. Swap the sums over U and T.
+> 2. For fixed U, sum signs over U subset T subset S.
+> 3. Use (1-1)^(|S|-|U|).
+>
+> **Answer.** Only U=S survives, recovering f(S).
+> **Check.** This is inclusion-exclusion in poset language.
+
+> [!example] Regular graph eigenvector {#ex:13-algebraic-combinatorics-audit-procedure}
+> **Problem.** Show the all-ones vector is an eigenvector of a d-regular adjacency matrix.
+>
+> **Setup.** Each row sum is d.
+>
+> **Steps.**
+> 1. Multiply A by the all-ones vector.
+> 2. Read each row entry as a degree.
+> 3. Use regularity to get the same value d in every row.
+>
+> **Answer.** A1=d1.
+> **Check.** If degrees differ, the check fails.
+
 ## Working Method
 
 1. Classify the object and the requested certificate.

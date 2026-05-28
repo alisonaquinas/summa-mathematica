@@ -4,9 +4,9 @@
     "problem": "Find `ex(9,K_3)`.",
     "setup": "Mantel gives `floor(81/4)`.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the forbidden subgraph data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: extremal number, Mantel theorem, or Turan construction, with hypotheses visible.",
+      "Check the answer against the relevant boundary: upper bound or lower-bound construction."
     ],
     "answer": "`ex(9,K_3)=20`, achieved by `K_{4,5}`.",
     "check": "Construction and upper bound match."
@@ -16,9 +16,9 @@
     "problem": "What graph gives the Turan lower bound for forbidding `K_4` on 8 vertices?",
     "setup": "Use balanced complete 3-partite graph with parts `3,3,2`.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the forbidden subgraph data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: extremal number, Mantel theorem, or Turan construction, with hypotheses visible.",
+      "Check the answer against the relevant boundary: upper bound or lower-bound construction."
     ],
     "answer": "It has `3*3+3*2+3*2=21` edges.",
     "check": "It is `K_4`-free because a clique uses at most one vertex per part."
@@ -28,9 +28,9 @@
     "problem": "Why is 'neighbors of v are independent' not enough to bound all edges by `d(n-d)`?",
     "setup": "Edges may still occur inside the complement of `{v} union N(v)`.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the forbidden subgraph data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: extremal number, Mantel theorem, or Turan construction, with hypotheses visible.",
+      "Check the answer against the relevant boundary: upper bound or lower-bound construction."
     ],
     "answer": "The proof needs another argument, such as the degree-sum proof.",
     "check": "This directly repairs the audited failure."
@@ -40,11 +40,35 @@
     "problem": "What does an asymptotic bound say that exact `ex(n,F)` does not?",
     "setup": "It controls growth as n becomes large, often up to constants or lower-order terms.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the forbidden subgraph data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: extremal number, Mantel theorem, or Turan construction, with hypotheses visible.",
+      "Check the answer against the relevant boundary: upper bound or lower-bound construction."
     ],
     "answer": "It may not determine exact values for fixed n.",
     "check": "Do not label it exact without proof."
+  },
+  {
+    "id": "ex:10-extremal-graphs-audit-proof",
+    "problem": "Prove the triangle-free upper bound e<=n^2/4.",
+    "setup": "For every edge uv in a triangle-free graph, deg(u)+deg(v)<=n.",
+    "steps": [
+      "Sum this inequality over edges.",
+      "The left side becomes sum deg(v)^2.",
+      "Use Cauchy with sum deg(v)=2e."
+    ],
+    "answer": "e<=n^2/4, hence e<=floor(n^2/4).",
+    "check": "Balanced complete bipartite graphs attain the bound."
+  },
+  {
+    "id": "ex:10-extremal-graphs-audit-procedure",
+    "problem": "Certify a claimed value of ex(n,H).",
+    "setup": "An extremal answer needs both lower and upper certificates.",
+    "steps": [
+      "Build an H-free graph with the proposed edge count.",
+      "Prove any denser graph contains H.",
+      "State whether the claim is exact or asymptotic."
+    ],
+    "answer": "Mantel plus the balanced bipartite construction certifies ex(n,K_3).",
+    "check": "A dense example alone is not optimality."
   }
 ]

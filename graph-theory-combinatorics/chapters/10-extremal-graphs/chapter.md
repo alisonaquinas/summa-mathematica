@@ -112,6 +112,36 @@ Worked examples:
 >
 > **Check.** Do not label it exact without proof.
 
+## Teaching Audit Deepening
+
+The 2026-05-28 teaching audit asked this chapter to move beyond primer coverage. The examples below add one proof certificate and one procedural workflow with the checks a student must learn to perform.
+
+> [!example] Mantel checkpoint {#ex:10-extremal-graphs-audit-proof}
+> **Problem.** Prove the triangle-free upper bound e<=n^2/4.
+>
+> **Setup.** For every edge uv in a triangle-free graph, deg(u)+deg(v)<=n.
+>
+> **Steps.**
+> 1. Sum this inequality over edges.
+> 2. The left side becomes sum deg(v)^2.
+> 3. Use Cauchy with sum deg(v)=2e.
+>
+> **Answer.** e<=n^2/4, hence e<=floor(n^2/4).
+> **Check.** Balanced complete bipartite graphs attain the bound.
+
+> [!example] Extremal proof anatomy {#ex:10-extremal-graphs-audit-procedure}
+> **Problem.** Certify a claimed value of ex(n,H).
+>
+> **Setup.** An extremal answer needs both lower and upper certificates.
+>
+> **Steps.**
+> 1. Build an H-free graph with the proposed edge count.
+> 2. Prove any denser graph contains H.
+> 3. State whether the claim is exact or asymptotic.
+>
+> **Answer.** Mantel plus the balanced bipartite construction certifies ex(n,K_3).
+> **Check.** A dense example alone is not optimality.
+
 ## Working Method
 
 1. Classify the object and the requested certificate.

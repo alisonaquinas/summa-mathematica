@@ -4,6 +4,42 @@
     {
       "id": "def:graph-theory-combinatorics-planarity",
       "deps": []
+    },
+    {
+      "id": "def:planarity-planar-graph",
+      "deps": [
+        "def:graph-theory-combinatorics-planarity"
+      ]
+    },
+    {
+      "id": "def:planarity-plane-embedding",
+      "deps": [
+        "def:graph-theory-combinatorics-planarity"
+      ]
+    },
+    {
+      "id": "def:planarity-face",
+      "deps": [
+        "def:graph-theory-combinatorics-planarity"
+      ]
+    },
+    {
+      "id": "def:planarity-Euler-formula",
+      "deps": [
+        "def:graph-theory-combinatorics-planarity"
+      ]
+    },
+    {
+      "id": "def:planarity-edge-bound",
+      "deps": [
+        "def:graph-theory-combinatorics-planarity"
+      ]
+    },
+    {
+      "id": "def:planarity-Kuratowski-boundary",
+      "deps": [
+        "def:graph-theory-combinatorics-planarity"
+      ]
     }
   ],
   "theorems": [
@@ -18,11 +54,58 @@
       "deps": [
         "def:graph-theory-combinatorics-planarity"
       ]
+    },
+    {
+      "id": "thm:planarity-proof-certificate",
+      "deps": [
+        "def:graph-theory-combinatorics-planarity"
+      ]
+    },
+    {
+      "id": "thm:planarity-procedure-certificate",
+      "deps": [
+        "def:graph-theory-combinatorics-planarity"
+      ]
+    },
+    {
+      "id": "thm:planarity-boundary-check",
+      "deps": [
+        "def:graph-theory-combinatorics-planarity"
+      ]
+    },
+    {
+      "id": "thm:planarity-source-alignment",
+      "deps": [
+        "def:graph-theory-combinatorics-planarity"
+      ]
     }
   ],
   "exports": [
     "def:graph-theory-combinatorics-planarity",
     "thm:graph-theory-combinatorics-planarity-test",
-    "thm:graph-theory-combinatorics-planarity-method"
-  ]
+    "thm:graph-theory-combinatorics-planarity-method",
+    "def:planarity-planar-graph",
+    "def:planarity-plane-embedding",
+    "def:planarity-face",
+    "def:planarity-Euler-formula",
+    "def:planarity-edge-bound",
+    "def:planarity-Kuratowski-boundary",
+    "thm:planarity-proof-certificate",
+    "thm:planarity-procedure-certificate",
+    "thm:planarity-boundary-check",
+    "thm:planarity-source-alignment"
+  ],
+  "prerequisites": [
+    "proof-and-sets",
+    "prior graph-theory-combinatorics chapters as referenced in prose"
+  ],
+  "teaching_audit_topics": [
+    "planar graph",
+    "plane embedding",
+    "face",
+    "Euler formula",
+    "edge bound",
+    "Kuratowski boundary"
+  ],
+  "source_alignment_note": "Graph theory source notes support planar embeddings, Euler formula, face counts, Kuratowski subdivisions, dual boundaries, and Euler-bound obstructions."
 }

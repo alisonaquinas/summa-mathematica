@@ -4,9 +4,9 @@
     "problem": "A connected graph has 10 vertices and 9 edges. What can you conclude?",
     "setup": "Connected plus `n-1` edges triggers the tree criterion.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the tree data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: unique path, edge count, or bridge, with hypotheses visible.",
+      "Check the answer against the relevant boundary: cut vertex or spanning tree."
     ],
     "answer": "It is a tree.",
     "check": "No cycle can remain."
@@ -16,9 +16,9 @@
     "problem": "In a tree, why is every edge a bridge?",
     "setup": "Deleting edge `uv` removes the unique path from u to v.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the tree data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: unique path, edge count, or bridge, with hypotheses visible.",
+      "Check the answer against the relevant boundary: cut vertex or spanning tree."
     ],
     "answer": "The graph disconnects.",
     "check": "Alternative path would create a cycle."
@@ -28,9 +28,9 @@
     "problem": "In path `P_5`, which vertices are cut vertices?",
     "setup": "Deleting an internal vertex splits the path; deleting an endpoint does not.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the tree data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: unique path, edge count, or bridge, with hypotheses visible.",
+      "Check the answer against the relevant boundary: cut vertex or spanning tree."
     ],
     "answer": "The three internal vertices are cut vertices.",
     "check": "Vertex deletion includes incident edges."
@@ -40,11 +40,35 @@
     "problem": "How many edges must any spanning tree of a connected 8-vertex graph have?",
     "setup": "A spanning tree has all 8 vertices and is a tree.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the tree data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: unique path, edge count, or bridge, with hypotheses visible.",
+      "Check the answer against the relevant boundary: cut vertex or spanning tree."
     ],
     "answer": "7 edges.",
     "check": "This is independent of the original graph edge count."
+  },
+  {
+    "id": "ex:05-trees-and-connectivity-audit-proof",
+    "problem": "Prove that every tree on n vertices has n-1 edges.",
+    "setup": "Induct by deleting a leaf.",
+    "steps": [
+      "Find a leaf in a nontrivial finite tree.",
+      "Delete the leaf and its incident edge.",
+      "Apply induction and add the edge back."
+    ],
+    "answer": "A tree on n vertices has n-1 edges.",
+    "check": "Connectedness and acyclicity are both used."
+  },
+  {
+    "id": "ex:05-trees-and-connectivity-audit-procedure",
+    "problem": "In a triangle with a path c-d-e attached, find bridges and cut vertices.",
+    "setup": "Edges on cycles are not bridges; articulation points disconnect the remainder.",
+    "steps": [
+      "Mark triangle edges as non-bridges.",
+      "Test cd and de by deletion.",
+      "Remove c and d as vertex tests."
+    ],
+    "answer": "Bridges are cd and de; cut vertices are c and d.",
+    "check": "The leaf e is not a cut vertex."
   }
 ]

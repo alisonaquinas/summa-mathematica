@@ -107,6 +107,36 @@ Worked examples:
 >
 > **Check.** Vizing-type bounds belong to edge coloring.
 
+## Teaching Audit Deepening
+
+The 2026-05-28 teaching audit asked this chapter to move beyond primer coverage. The examples below add one proof certificate and one procedural workflow with the checks a student must learn to perform.
+
+> [!example] Clique lower bound {#ex:08-coloring-audit-proof}
+> **Problem.** Prove that a graph containing an r-clique needs at least r colors.
+>
+> **Setup.** All vertices in a clique are pairwise adjacent.
+>
+> **Steps.**
+> 1. Take the r clique vertices.
+> 2. A proper coloring cannot reuse a color on adjacent vertices.
+> 3. Therefore all r vertices need distinct colors.
+>
+> **Answer.** chi(G) >= omega(G).
+> **Check.** This lower bound can be strict.
+
+> [!example] Path chromatic polynomial {#ex:08-coloring-audit-procedure}
+> **Problem.** Find the chromatic polynomial of P_4.
+>
+> **Setup.** Color the first vertex freely and each next vertex unlike its predecessor.
+>
+> **Steps.**
+> 1. Choose the first color in k ways.
+> 2. Choose each of the next three in k-1 ways.
+> 3. Multiply the independent sequential choices.
+>
+> **Answer.** P_{P_4}(k)=k(k-1)^3.
+> **Check.** At k=1 the polynomial vanishes.
+
 ## Working Method
 
 1. Classify the object and the requested certificate.

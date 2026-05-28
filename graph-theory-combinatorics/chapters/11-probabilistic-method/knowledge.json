@@ -4,6 +4,42 @@
     {
       "id": "def:graph-theory-combinatorics-probabilistic-method",
       "deps": []
+    },
+    {
+      "id": "def:probabilistic-method-random-construction",
+      "deps": [
+        "def:graph-theory-combinatorics-probabilistic-method"
+      ]
+    },
+    {
+      "id": "def:probabilistic-method-indicator-variable",
+      "deps": [
+        "def:graph-theory-combinatorics-probabilistic-method"
+      ]
+    },
+    {
+      "id": "def:probabilistic-method-first-moment",
+      "deps": [
+        "def:graph-theory-combinatorics-probabilistic-method"
+      ]
+    },
+    {
+      "id": "def:probabilistic-method-alteration",
+      "deps": [
+        "def:graph-theory-combinatorics-probabilistic-method"
+      ]
+    },
+    {
+      "id": "def:probabilistic-method-second-moment",
+      "deps": [
+        "def:graph-theory-combinatorics-probabilistic-method"
+      ]
+    },
+    {
+      "id": "def:probabilistic-method-dependence-graph",
+      "deps": [
+        "def:graph-theory-combinatorics-probabilistic-method"
+      ]
     }
   ],
   "theorems": [
@@ -18,11 +54,58 @@
       "deps": [
         "def:graph-theory-combinatorics-probabilistic-method"
       ]
+    },
+    {
+      "id": "thm:probabilistic-method-proof-certificate",
+      "deps": [
+        "def:graph-theory-combinatorics-probabilistic-method"
+      ]
+    },
+    {
+      "id": "thm:probabilistic-method-procedure-certificate",
+      "deps": [
+        "def:graph-theory-combinatorics-probabilistic-method"
+      ]
+    },
+    {
+      "id": "thm:probabilistic-method-boundary-check",
+      "deps": [
+        "def:graph-theory-combinatorics-probabilistic-method"
+      ]
+    },
+    {
+      "id": "thm:probabilistic-method-source-alignment",
+      "deps": [
+        "def:graph-theory-combinatorics-probabilistic-method"
+      ]
     }
   ],
   "exports": [
     "def:graph-theory-combinatorics-probabilistic-method",
     "thm:graph-theory-combinatorics-probabilistic-method-test",
-    "thm:graph-theory-combinatorics-probabilistic-method-method"
-  ]
+    "thm:graph-theory-combinatorics-probabilistic-method-method",
+    "def:probabilistic-method-random-construction",
+    "def:probabilistic-method-indicator-variable",
+    "def:probabilistic-method-first-moment",
+    "def:probabilistic-method-alteration",
+    "def:probabilistic-method-second-moment",
+    "def:probabilistic-method-dependence-graph",
+    "thm:probabilistic-method-proof-certificate",
+    "thm:probabilistic-method-procedure-certificate",
+    "thm:probabilistic-method-boundary-check",
+    "thm:probabilistic-method-source-alignment"
+  ],
+  "prerequisites": [
+    "proof-and-sets",
+    "prior graph-theory-combinatorics chapters as referenced in prose"
+  ],
+  "teaching_audit_topics": [
+    "random construction",
+    "indicator variable",
+    "first moment",
+    "alteration",
+    "second moment",
+    "dependence graph"
+  ],
+  "source_alignment_note": "Alon-Spencer source notes support expectation, alterations, second moment, local lemma, dependence graphs, and random-construction parameter tuning."
 }

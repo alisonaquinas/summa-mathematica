@@ -4,9 +4,9 @@
     "problem": "A graph has degrees `3,3,2,2,2`. How many edges?",
     "setup": "Sum degrees: 12.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the vertex-edge incidence data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: degree sequence, walk/path/cycle, or component, with hypotheses visible.",
+      "Check the answer against the relevant boundary: subgraph or isomorphism invariant."
     ],
     "answer": "There are 6 edges.",
     "check": "The sum is even, so parity is possible."
@@ -16,9 +16,9 @@
     "problem": "Can degree sequences `3,2,2,1` and `2,2,2,2` describe isomorphic graphs?",
     "setup": "Isomorphism preserves degrees vertex by vertex after relabeling.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the vertex-edge incidence data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: degree sequence, walk/path/cycle, or component, with hypotheses visible.",
+      "Check the answer against the relevant boundary: subgraph or isomorphism invariant."
     ],
     "answer": "No.",
     "check": "Different sorted degree sequences obstruct isomorphism."
@@ -28,9 +28,9 @@
     "problem": "A graph consists of a triangle and a path on four vertices. How many components?",
     "setup": "The triangle and path have no edge between them.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the vertex-edge incidence data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: degree sequence, walk/path/cycle, or component, with hypotheses visible.",
+      "Check the answer against the relevant boundary: subgraph or isomorphism invariant."
     ],
     "answer": "Two components.",
     "check": "Component count is label-invariant."
@@ -40,11 +40,36 @@
     "problem": "Does a directed edge `u->v` contribute to the same degree counts as an undirected edge?",
     "setup": "In a digraph it contributes 1 to out-degree of u and 1 to in-degree of v.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the vertex-edge incidence data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: degree sequence, walk/path/cycle, or component, with hypotheses visible.",
+      "Check the answer against the relevant boundary: subgraph or isomorphism invariant."
     ],
     "answer": "No; use the directed model.",
     "check": "The object must be fixed before applying theorems."
+  },
+  {
+    "id": "ex:04-graph-basics-audit-proof",
+    "problem": "Prove that the degree sum of a finite simple graph is twice the edge count.",
+    "setup": "Count endpoint incidences.",
+    "steps": [
+      "Count incidences by vertices to get the degree sum.",
+      "Count incidences by edges to get two per edge.",
+      "Equate the two counts."
+    ],
+    "answer": "sum deg(v)=2|E|.",
+    "check": "An odd degree sum cannot occur."
+  },
+  {
+    "id": "ex:04-graph-basics-audit-procedure",
+    "problem": "Reject isomorphism between graphs with degree lists (3,2,2,1,1,1) and (3,3,1,1,1,1).",
+    "setup": "Compare invariants before searching for a relabeling.",
+    "steps": [
+      "Sort both degree multisets.",
+      "Use preservation of adjacency counts under isomorphism.",
+      "Stop once the multisets differ.",
+      "Record the final certificate type explicitly and test it against the chapter boundary case before accepting the result."
+    ],
+    "answer": "The graphs are not isomorphic.",
+    "check": "No drawing can repair an invariant failure."
   }
 ]

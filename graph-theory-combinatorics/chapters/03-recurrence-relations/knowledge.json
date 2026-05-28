@@ -4,6 +4,42 @@
     {
       "id": "def:graph-theory-combinatorics-recurrence-relations",
       "deps": []
+    },
+    {
+      "id": "def:recurrence-relations-recurrence-order",
+      "deps": [
+        "def:graph-theory-combinatorics-recurrence-relations"
+      ]
+    },
+    {
+      "id": "def:recurrence-relations-initial-window",
+      "deps": [
+        "def:graph-theory-combinatorics-recurrence-relations"
+      ]
+    },
+    {
+      "id": "def:recurrence-relations-characteristic-equation",
+      "deps": [
+        "def:graph-theory-combinatorics-recurrence-relations"
+      ]
+    },
+    {
+      "id": "def:recurrence-relations-repeated-root",
+      "deps": [
+        "def:graph-theory-combinatorics-recurrence-relations"
+      ]
+    },
+    {
+      "id": "def:recurrence-relations-nonhomogeneous-term",
+      "deps": [
+        "def:graph-theory-combinatorics-recurrence-relations"
+      ]
+    },
+    {
+      "id": "def:recurrence-relations-OGF-verification",
+      "deps": [
+        "def:graph-theory-combinatorics-recurrence-relations"
+      ]
     }
   ],
   "theorems": [
@@ -18,11 +54,58 @@
       "deps": [
         "def:graph-theory-combinatorics-recurrence-relations"
       ]
+    },
+    {
+      "id": "thm:recurrence-relations-proof-certificate",
+      "deps": [
+        "def:graph-theory-combinatorics-recurrence-relations"
+      ]
+    },
+    {
+      "id": "thm:recurrence-relations-procedure-certificate",
+      "deps": [
+        "def:graph-theory-combinatorics-recurrence-relations"
+      ]
+    },
+    {
+      "id": "thm:recurrence-relations-boundary-check",
+      "deps": [
+        "def:graph-theory-combinatorics-recurrence-relations"
+      ]
+    },
+    {
+      "id": "thm:recurrence-relations-source-alignment",
+      "deps": [
+        "def:graph-theory-combinatorics-recurrence-relations"
+      ]
     }
   ],
   "exports": [
     "def:graph-theory-combinatorics-recurrence-relations",
     "thm:graph-theory-combinatorics-recurrence-relations-test",
-    "thm:graph-theory-combinatorics-recurrence-relations-method"
-  ]
+    "thm:graph-theory-combinatorics-recurrence-relations-method",
+    "def:recurrence-relations-recurrence-order",
+    "def:recurrence-relations-initial-window",
+    "def:recurrence-relations-characteristic-equation",
+    "def:recurrence-relations-repeated-root",
+    "def:recurrence-relations-nonhomogeneous-term",
+    "def:recurrence-relations-OGF-verification",
+    "thm:recurrence-relations-proof-certificate",
+    "thm:recurrence-relations-procedure-certificate",
+    "thm:recurrence-relations-boundary-check",
+    "thm:recurrence-relations-source-alignment"
+  ],
+  "prerequisites": [
+    "proof-and-sets",
+    "prior graph-theory-combinatorics chapters as referenced in prose"
+  ],
+  "teaching_audit_topics": [
+    "recurrence order",
+    "initial window",
+    "characteristic equation",
+    "repeated root",
+    "nonhomogeneous term",
+    "OGF verification"
+  ],
+  "source_alignment_note": "Combinatorics source notes support recurrences as enumeration tools with characteristic equations, generating functions, and initial-window verification."
 }

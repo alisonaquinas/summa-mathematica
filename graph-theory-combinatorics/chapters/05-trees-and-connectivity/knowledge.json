@@ -4,6 +4,42 @@
     {
       "id": "def:graph-theory-combinatorics-trees-and-connectivity",
       "deps": []
+    },
+    {
+      "id": "def:trees-and-connectivity-tree",
+      "deps": [
+        "def:graph-theory-combinatorics-trees-and-connectivity"
+      ]
+    },
+    {
+      "id": "def:trees-and-connectivity-unique-path",
+      "deps": [
+        "def:graph-theory-combinatorics-trees-and-connectivity"
+      ]
+    },
+    {
+      "id": "def:trees-and-connectivity-edge-count",
+      "deps": [
+        "def:graph-theory-combinatorics-trees-and-connectivity"
+      ]
+    },
+    {
+      "id": "def:trees-and-connectivity-bridge",
+      "deps": [
+        "def:graph-theory-combinatorics-trees-and-connectivity"
+      ]
+    },
+    {
+      "id": "def:trees-and-connectivity-cut-vertex",
+      "deps": [
+        "def:graph-theory-combinatorics-trees-and-connectivity"
+      ]
+    },
+    {
+      "id": "def:trees-and-connectivity-spanning-tree",
+      "deps": [
+        "def:graph-theory-combinatorics-trees-and-connectivity"
+      ]
     }
   ],
   "theorems": [
@@ -18,11 +54,58 @@
       "deps": [
         "def:graph-theory-combinatorics-trees-and-connectivity"
       ]
+    },
+    {
+      "id": "thm:trees-and-connectivity-proof-certificate",
+      "deps": [
+        "def:graph-theory-combinatorics-trees-and-connectivity"
+      ]
+    },
+    {
+      "id": "thm:trees-and-connectivity-procedure-certificate",
+      "deps": [
+        "def:graph-theory-combinatorics-trees-and-connectivity"
+      ]
+    },
+    {
+      "id": "thm:trees-and-connectivity-boundary-check",
+      "deps": [
+        "def:graph-theory-combinatorics-trees-and-connectivity"
+      ]
+    },
+    {
+      "id": "thm:trees-and-connectivity-source-alignment",
+      "deps": [
+        "def:graph-theory-combinatorics-trees-and-connectivity"
+      ]
     }
   ],
   "exports": [
     "def:graph-theory-combinatorics-trees-and-connectivity",
     "thm:graph-theory-combinatorics-trees-and-connectivity-test",
-    "thm:graph-theory-combinatorics-trees-and-connectivity-method"
-  ]
+    "thm:graph-theory-combinatorics-trees-and-connectivity-method",
+    "def:trees-and-connectivity-tree",
+    "def:trees-and-connectivity-unique-path",
+    "def:trees-and-connectivity-edge-count",
+    "def:trees-and-connectivity-bridge",
+    "def:trees-and-connectivity-cut-vertex",
+    "def:trees-and-connectivity-spanning-tree",
+    "thm:trees-and-connectivity-proof-certificate",
+    "thm:trees-and-connectivity-procedure-certificate",
+    "thm:trees-and-connectivity-boundary-check",
+    "thm:trees-and-connectivity-source-alignment"
+  ],
+  "prerequisites": [
+    "proof-and-sets",
+    "prior graph-theory-combinatorics chapters as referenced in prose"
+  ],
+  "teaching_audit_topics": [
+    "tree",
+    "unique path",
+    "edge count",
+    "bridge",
+    "cut vertex",
+    "spanning tree"
+  ],
+  "source_alignment_note": "Graph theory source notes support trees, spanning trees, bridges, cut vertices, connectivity, and Menger-style boundary language."
 }

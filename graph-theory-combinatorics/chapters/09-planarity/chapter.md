@@ -108,6 +108,36 @@ Worked examples:
 >
 > **Check.** Need an embedding or a stronger obstruction.
 
+## Teaching Audit Deepening
+
+The 2026-05-28 teaching audit asked this chapter to move beyond primer coverage. The examples below add one proof certificate and one procedural workflow with the checks a student must learn to perform.
+
+> [!example] Planar edge bound {#ex:09-planarity-audit-proof}
+> **Problem.** Prove that a simple connected planar graph with v>=3 has e<=3v-6.
+>
+> **Setup.** Use Euler formula and face-edge incidence.
+>
+> **Steps.**
+> 1. Every face has length at least 3.
+> 2. Thus 3f<=2e.
+> 3. Combine with v-e+f=2 and rearrange.
+>
+> **Answer.** e<=3v-6.
+> **Check.** The simple-graph hypothesis prevents length-2 faces.
+
+> [!example] Inconclusive Euler test {#ex:09-planarity-audit-procedure}
+> **Problem.** Explain why K_3,3 needs the triangle-free bound.
+>
+> **Setup.** The ordinary planar bound is too weak.
+>
+> **Steps.**
+> 1. Record v=6 and e=9.
+> 2. The bound e<=3v-6 gives 9<=12.
+> 3. Use bipartiteness to apply e<=2v-4=8.
+>
+> **Answer.** K_3,3 is nonplanar because 9>8.
+> **Check.** The certificate is an obstruction, not a drawing.
+
 ## Working Method
 
 1. Classify the object and the requested certificate.

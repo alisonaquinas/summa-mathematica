@@ -108,6 +108,36 @@ Worked examples:
 >
 > **Check.** The object must be fixed before applying theorems.
 
+## Teaching Audit Deepening
+
+The 2026-05-28 teaching audit asked this chapter to move beyond primer coverage. The examples below add one proof certificate and one procedural workflow with the checks a student must learn to perform.
+
+> [!example] Handshaking lemma {#ex:04-graph-basics-audit-proof}
+> **Problem.** Prove that the degree sum of a finite simple graph is twice the edge count.
+>
+> **Setup.** Count endpoint incidences.
+>
+> **Steps.**
+> 1. Count incidences by vertices to get the degree sum.
+> 2. Count incidences by edges to get two per edge.
+> 3. Equate the two counts.
+>
+> **Answer.** sum deg(v)=2|E|.
+> **Check.** An odd degree sum cannot occur.
+
+> [!example] Isomorphism obstruction {#ex:04-graph-basics-audit-procedure}
+> **Problem.** Reject isomorphism between graphs with degree lists (3,2,2,1,1,1) and (3,3,1,1,1,1).
+>
+> **Setup.** Compare invariants before searching for a relabeling.
+>
+> **Steps.**
+> 1. Sort both degree multisets.
+> 2. Use preservation of adjacency counts under isomorphism.
+> 3. Stop once the multisets differ.
+>
+> **Answer.** The graphs are not isomorphic.
+> **Check.** No drawing can repair an invariant failure.
+
 ## Working Method
 
 1. Classify the object and the requested certificate.

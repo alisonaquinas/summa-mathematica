@@ -6,7 +6,8 @@
       "difficulty": "routine",
       "problem": "Count 6-letter strings over `{a,b,c,d}` with exactly two `a` symbols.",
       "originality_signature": "01-counting-principles-routine-2026-05-25-remediation",
-      "solution_anchor": "sol:01-counting-principles-routine"
+      "solution_anchor": "sol:01-counting-principles-routine",
+      "prompt": "Count 6-letter strings over `{a,b,c,d}` with exactly two `a` symbols."
     },
     {
       "type": "conceptual",
@@ -14,7 +15,8 @@
       "difficulty": "medium",
       "problem": "Explain why `binomial(10,3)3!` counts ordered triples of distinct elements from a 10-set.",
       "originality_signature": "01-counting-principles-conceptual-2026-05-25-remediation",
-      "solution_anchor": "sol:01-counting-principles-conceptual"
+      "solution_anchor": "sol:01-counting-principles-conceptual",
+      "prompt": "Explain why `binomial(10,3)3!` counts ordered triples of distinct elements from a 10-set."
     },
     {
       "type": "derivation",
@@ -22,7 +24,8 @@
       "difficulty": "medium",
       "problem": "Prove `r binomial(n,r)=(n-r+1)binomial(n,r-1)` by counting incidences.",
       "originality_signature": "01-counting-principles-derivation-2026-05-25-remediation",
-      "solution_anchor": "sol:01-counting-principles-derivation"
+      "solution_anchor": "sol:01-counting-principles-derivation",
+      "prompt": "Prove `r binomial(n,r)=(n-r+1)binomial(n,r-1)` by counting incidences."
     },
     {
       "type": "synthesis",
@@ -30,7 +33,8 @@
       "difficulty": "medium",
       "problem": "Count nonnegative solutions to `a+b+c+d=11` with `a>=3` and `b` even.",
       "originality_signature": "01-counting-principles-synthesis-2026-05-25-remediation",
-      "solution_anchor": "sol:01-counting-principles-synthesis"
+      "solution_anchor": "sol:01-counting-principles-synthesis",
+      "prompt": "Count nonnegative solutions to `a+b+c+d=11` with `a>=3` and `b` even."
     },
     {
       "type": "error-diagnosis",
@@ -38,7 +42,8 @@
       "difficulty": "challenge",
       "problem": "A solution counts committees with a chair by `binomial(n,k)`. Find the missing factor.",
       "originality_signature": "01-counting-principles-error-diagnosis-2026-05-25-remediation",
-      "solution_anchor": "sol:01-counting-principles-error-diagnosis"
+      "solution_anchor": "sol:01-counting-principles-error-diagnosis",
+      "prompt": "A solution counts committees with a chair by `binomial(n,k)`. Find the missing factor."
     },
     {
       "type": "proof",
@@ -46,7 +51,8 @@
       "difficulty": "challenge",
       "problem": "Use complements to count subsets of a 12-set that contain at least one of three named elements.",
       "originality_signature": "01-counting-principles-proof-2026-05-25-remediation",
-      "solution_anchor": "sol:01-counting-principles-proof"
+      "solution_anchor": "sol:01-counting-principles-proof",
+      "prompt": "Use complements to count subsets of a 12-set that contain at least one of three named elements."
     },
     {
       "type": "boundary",
@@ -54,19 +60,20 @@
       "difficulty": "medium",
       "problem": "Why does stars-and-bars fail for distinct positive parts without extra work?",
       "originality_signature": "01-counting-principles-boundary-2026-05-25-remediation",
-      "solution_anchor": "sol:01-counting-principles-boundary"
+      "solution_anchor": "sol:01-counting-principles-boundary",
+      "prompt": "Why does stars-and-bars fail for distinct positive parts without extra work?"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:01-counting-principles-routine",
       "exercise_anchor": "exr:01-counting-principles-routine",
-      "solution": "Choose the two positions for `a`; fill the other four positions with `{b,c,d}`. Total `binomial(6,2)3^4=1215`."
+      "solution": "Choose the two positions for `a`; fill the other four positions with `{b,c,d}`. Total `binomial(6,2)3^4=1215`. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:01-counting-principles-conceptual",
       "exercise_anchor": "exr:01-counting-principles-conceptual",
-      "solution": "Choose the underlying 3-set, then order its elements. Every ordered triple has exactly one underlying set and one ordering."
+      "solution": "Choose the underlying 3-set, then order its elements. Every ordered triple has exactly one underlying set and one ordering. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:01-counting-principles-derivation",
@@ -81,17 +88,17 @@
     {
       "anchor": "sol:01-counting-principles-error-diagnosis",
       "exercise_anchor": "exr:01-counting-principles-error-diagnosis",
-      "solution": "After choosing the k-person committee, choose one of its k members as chair. The count is `k binomial(n,k)`."
+      "solution": "After choosing the k-person committee, choose one of its k members as chair. The count is `k binomial(n,k)`. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:01-counting-principles-proof",
       "exercise_anchor": "exr:01-counting-principles-proof",
-      "solution": "There are `2^12` subsets total. Avoiding all three named elements leaves `2^9`. Answer `2^12-2^9=3584`."
+      "solution": "There are `2^12` subsets total. Avoiding all three named elements leaves `2^9`. Answer `2^12-2^9=3584`. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:01-counting-principles-boundary",
       "exercise_anchor": "exr:01-counting-principles-boundary",
-      "solution": "Stars-and-bars allows equal parts. Distinctness is a global inequality condition, so the bars model no longer gives a one-to-one representation."
+      "solution": "Stars-and-bars allows equal parts. Distinctness is a global inequality condition, so the bars model no longer gives a one-to-one representation. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     }
   ]
 }

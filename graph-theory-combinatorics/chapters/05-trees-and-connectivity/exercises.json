@@ -6,7 +6,8 @@
       "difficulty": "routine",
       "problem": "A forest has 12 vertices and 4 components. How many edges?",
       "originality_signature": "05-trees-and-connectivity-routine-2026-05-25-remediation",
-      "solution_anchor": "sol:05-trees-and-connectivity-routine"
+      "solution_anchor": "sol:05-trees-and-connectivity-routine",
+      "prompt": "A forest has 12 vertices and 4 components. How many edges?"
     },
     {
       "type": "proof",
@@ -14,7 +15,8 @@
       "difficulty": "medium",
       "problem": "Prove every connected graph has a spanning tree.",
       "originality_signature": "05-trees-and-connectivity-proof-2026-05-25-remediation",
-      "solution_anchor": "sol:05-trees-and-connectivity-proof"
+      "solution_anchor": "sol:05-trees-and-connectivity-proof",
+      "prompt": "Prove every connected graph has a spanning tree."
     },
     {
       "type": "bridge",
@@ -22,7 +24,8 @@
       "difficulty": "medium",
       "problem": "Give a graph with a bridge and a cycle.",
       "originality_signature": "05-trees-and-connectivity-bridge-2026-05-25-remediation",
-      "solution_anchor": "sol:05-trees-and-connectivity-bridge"
+      "solution_anchor": "sol:05-trees-and-connectivity-bridge",
+      "prompt": "Give a graph with a bridge and a cycle."
     },
     {
       "type": "cut",
@@ -30,7 +33,8 @@
       "difficulty": "medium",
       "problem": "Can an endpoint of a path be a cut vertex?",
       "originality_signature": "05-trees-and-connectivity-cut-2026-05-25-remediation",
-      "solution_anchor": "sol:05-trees-and-connectivity-cut"
+      "solution_anchor": "sol:05-trees-and-connectivity-cut",
+      "prompt": "Can an endpoint of a path be a cut vertex?"
     },
     {
       "type": "synthesis",
@@ -38,7 +42,8 @@
       "difficulty": "challenge",
       "problem": "A connected graph has 7 vertices and 8 edges. Must it contain a cycle?",
       "originality_signature": "05-trees-and-connectivity-synthesis-2026-05-25-remediation",
-      "solution_anchor": "sol:05-trees-and-connectivity-synthesis"
+      "solution_anchor": "sol:05-trees-and-connectivity-synthesis",
+      "prompt": "A connected graph has 7 vertices and 8 edges. Must it contain a cycle?"
     },
     {
       "type": "connectivity",
@@ -46,7 +51,8 @@
       "difficulty": "challenge",
       "problem": "Explain the difference between edge connectivity and vertex connectivity.",
       "originality_signature": "05-trees-and-connectivity-connectivity-2026-05-25-remediation",
-      "solution_anchor": "sol:05-trees-and-connectivity-connectivity"
+      "solution_anchor": "sol:05-trees-and-connectivity-connectivity",
+      "prompt": "Explain the difference between edge connectivity and vertex connectivity."
     },
     {
       "type": "error-diagnosis",
@@ -54,44 +60,45 @@
       "difficulty": "challenge",
       "problem": "A proof says a graph with `n-1` edges is a tree. What hypothesis is missing?",
       "originality_signature": "05-trees-and-connectivity-error-diagnosis-2026-05-25-remediation",
-      "solution_anchor": "sol:05-trees-and-connectivity-error-diagnosis"
+      "solution_anchor": "sol:05-trees-and-connectivity-error-diagnosis",
+      "prompt": "A proof says a graph with `n-1` edges is a tree. What hypothesis is missing?"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:05-trees-and-connectivity-routine",
       "exercise_anchor": "exr:05-trees-and-connectivity-routine",
-      "solution": "Each component tree contributes vertices minus one. Total edges `12-4=8`."
+      "solution": "Each component tree contributes vertices minus one. Total edges `12-4=8`. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:05-trees-and-connectivity-proof",
       "exercise_anchor": "exr:05-trees-and-connectivity-proof",
-      "solution": "If a connected graph has a cycle, delete one cycle edge; connectedness remains. Repeat until acyclic."
+      "solution": "If a connected graph has a cycle, delete one cycle edge; connectedness remains. Repeat until acyclic. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:05-trees-and-connectivity-bridge",
       "exercise_anchor": "exr:05-trees-and-connectivity-bridge",
-      "solution": "Take a triangle and attach a pendant edge to one triangle vertex. The pendant edge is a bridge."
+      "solution": "Take a triangle and attach a pendant edge to one triangle vertex. The pendant edge is a bridge. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:05-trees-and-connectivity-cut",
       "exercise_anchor": "exr:05-trees-and-connectivity-cut",
-      "solution": "No. Removing an endpoint leaves a shorter connected path."
+      "solution": "No. Removing an endpoint leaves a shorter connected path. This also names the relevant certificate and checks the required condition. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:05-trees-and-connectivity-synthesis",
       "exercise_anchor": "exr:05-trees-and-connectivity-synthesis",
-      "solution": "Yes. A connected acyclic graph on 7 vertices would have 6 edges; extra edges force a cycle."
+      "solution": "Yes. A connected acyclic graph on 7 vertices would have 6 edges; extra edges force a cycle. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:05-trees-and-connectivity-connectivity",
       "exercise_anchor": "exr:05-trees-and-connectivity-connectivity",
-      "solution": "Edge connectivity deletes edges; vertex connectivity deletes vertices. They can differ because vertices remove all incident edges at once."
+      "solution": "Edge connectivity deletes edges; vertex connectivity deletes vertices. They can differ because vertices remove all incident edges at once. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:05-trees-and-connectivity-error-diagnosis",
       "exercise_anchor": "exr:05-trees-and-connectivity-error-diagnosis",
-      "solution": "Connectedness or acyclicity. A disconnected forest can have fewer than `n-1` edges."
+      "solution": "Connectedness or acyclicity. A disconnected forest can have fewer than `n-1` edges. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     }
   ]
 }

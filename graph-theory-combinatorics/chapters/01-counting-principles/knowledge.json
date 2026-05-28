@@ -4,6 +4,42 @@
     {
       "id": "def:graph-theory-combinatorics-counting-principles",
       "deps": []
+    },
+    {
+      "id": "def:counting-principles-product-and-sum-rules",
+      "deps": [
+        "def:graph-theory-combinatorics-counting-principles"
+      ]
+    },
+    {
+      "id": "def:counting-principles-bijection",
+      "deps": [
+        "def:graph-theory-combinatorics-counting-principles"
+      ]
+    },
+    {
+      "id": "def:counting-principles-double-counting",
+      "deps": [
+        "def:graph-theory-combinatorics-counting-principles"
+      ]
+    },
+    {
+      "id": "def:counting-principles-inclusion-exclusion",
+      "deps": [
+        "def:graph-theory-combinatorics-counting-principles"
+      ]
+    },
+    {
+      "id": "def:counting-principles-stars-and-bars",
+      "deps": [
+        "def:graph-theory-combinatorics-counting-principles"
+      ]
+    },
+    {
+      "id": "def:counting-principles-order-versus-repetition",
+      "deps": [
+        "def:graph-theory-combinatorics-counting-principles"
+      ]
     }
   ],
   "theorems": [
@@ -18,11 +54,58 @@
       "deps": [
         "def:graph-theory-combinatorics-counting-principles"
       ]
+    },
+    {
+      "id": "thm:counting-principles-proof-certificate",
+      "deps": [
+        "def:graph-theory-combinatorics-counting-principles"
+      ]
+    },
+    {
+      "id": "thm:counting-principles-procedure-certificate",
+      "deps": [
+        "def:graph-theory-combinatorics-counting-principles"
+      ]
+    },
+    {
+      "id": "thm:counting-principles-boundary-check",
+      "deps": [
+        "def:graph-theory-combinatorics-counting-principles"
+      ]
+    },
+    {
+      "id": "thm:counting-principles-source-alignment",
+      "deps": [
+        "def:graph-theory-combinatorics-counting-principles"
+      ]
     }
   ],
   "exports": [
     "def:graph-theory-combinatorics-counting-principles",
     "thm:graph-theory-combinatorics-counting-principles-test",
-    "thm:graph-theory-combinatorics-counting-principles-method"
-  ]
+    "thm:graph-theory-combinatorics-counting-principles-method",
+    "def:counting-principles-product-and-sum-rules",
+    "def:counting-principles-bijection",
+    "def:counting-principles-double-counting",
+    "def:counting-principles-inclusion-exclusion",
+    "def:counting-principles-stars-and-bars",
+    "def:counting-principles-order-versus-repetition",
+    "thm:counting-principles-proof-certificate",
+    "thm:counting-principles-procedure-certificate",
+    "thm:counting-principles-boundary-check",
+    "thm:counting-principles-source-alignment"
+  ],
+  "prerequisites": [
+    "proof-and-sets",
+    "prior graph-theory-combinatorics chapters as referenced in prose"
+  ],
+  "teaching_audit_topics": [
+    "product and sum rules",
+    "bijection",
+    "double counting",
+    "inclusion-exclusion",
+    "stars-and-bars",
+    "order versus repetition"
+  ],
+  "source_alignment_note": "Stanley and Wilf source notes support enumeration models, bijections, double counting, inclusion-exclusion, and generating-function entry points."
 }

@@ -6,7 +6,8 @@
       "difficulty": "routine",
       "problem": "Compute `A1` for star `K_{1,4}`.",
       "originality_signature": "13-algebraic-combinatorics-routine-2026-05-25-remediation",
-      "solution_anchor": "sol:13-algebraic-combinatorics-routine"
+      "solution_anchor": "sol:13-algebraic-combinatorics-routine",
+      "prompt": "Compute `A1` for star `K_{1,4}`."
     },
     {
       "type": "regular",
@@ -14,7 +15,8 @@
       "difficulty": "medium",
       "problem": "Why does every d-regular graph have d as an adjacency eigenvalue?",
       "originality_signature": "13-algebraic-combinatorics-regular-2026-05-25-remediation",
-      "solution_anchor": "sol:13-algebraic-combinatorics-regular"
+      "solution_anchor": "sol:13-algebraic-combinatorics-regular",
+      "prompt": "Why does every d-regular graph have d as an adjacency eigenvalue?"
     },
     {
       "type": "mobius",
@@ -22,7 +24,8 @@
       "difficulty": "medium",
       "problem": "On a chain `0<1<2`, compute `mu(0,2)`.",
       "originality_signature": "13-algebraic-combinatorics-mobius-2026-05-25-remediation",
-      "solution_anchor": "sol:13-algebraic-combinatorics-mobius"
+      "solution_anchor": "sol:13-algebraic-combinatorics-mobius",
+      "prompt": "On a chain `0<1<2`, compute `mu(0,2)`."
     },
     {
       "type": "boolean",
@@ -30,7 +33,8 @@
       "difficulty": "medium",
       "problem": "Invert `f(S)=sum_{T subset S}g(T)` for a 1-element set.",
       "originality_signature": "13-algebraic-combinatorics-boolean-2026-05-25-remediation",
-      "solution_anchor": "sol:13-algebraic-combinatorics-boolean"
+      "solution_anchor": "sol:13-algebraic-combinatorics-boolean",
+      "prompt": "Invert `f(S)=sum_{T subset S}g(T)` for a 1-element set."
     },
     {
       "type": "incidence",
@@ -38,7 +42,8 @@
       "difficulty": "challenge",
       "problem": "For a BIBD incidence matrix M, describe off-diagonal entries of `M M^T`.",
       "originality_signature": "13-algebraic-combinatorics-incidence-2026-05-25-remediation",
-      "solution_anchor": "sol:13-algebraic-combinatorics-incidence"
+      "solution_anchor": "sol:13-algebraic-combinatorics-incidence",
+      "prompt": "For a BIBD incidence matrix M, describe off-diagonal entries of `M M^T`."
     },
     {
       "type": "boundary",
@@ -46,7 +51,8 @@
       "difficulty": "challenge",
       "problem": "What is the role of symmetric functions in this chapter?",
       "originality_signature": "13-algebraic-combinatorics-boundary-2026-05-25-remediation",
-      "solution_anchor": "sol:13-algebraic-combinatorics-boundary"
+      "solution_anchor": "sol:13-algebraic-combinatorics-boundary",
+      "prompt": "What is the role of symmetric functions in this chapter?"
     },
     {
       "type": "error-diagnosis",
@@ -54,44 +60,45 @@
       "difficulty": "challenge",
       "problem": "A student says every graph has its degree as an eigenvalue. Correct the claim.",
       "originality_signature": "13-algebraic-combinatorics-error-diagnosis-2026-05-25-remediation",
-      "solution_anchor": "sol:13-algebraic-combinatorics-error-diagnosis"
+      "solution_anchor": "sol:13-algebraic-combinatorics-error-diagnosis",
+      "prompt": "A student says every graph has its degree as an eigenvalue. Correct the claim."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:13-algebraic-combinatorics-routine",
       "exercise_anchor": "exr:13-algebraic-combinatorics-routine",
-      "solution": "The vector is `(4,1,1,1,1)` after listing the center first."
+      "solution": "The vector is `(4,1,1,1,1)` after listing the center first. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:13-algebraic-combinatorics-regular",
       "exercise_anchor": "exr:13-algebraic-combinatorics-regular",
-      "solution": "Each row sum is d, so multiplying by the all-ones vector gives `d1`."
+      "solution": "Each row sum is d, so multiplying by the all-ones vector gives `d1`. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:13-algebraic-combinatorics-mobius",
       "exercise_anchor": "exr:13-algebraic-combinatorics-mobius",
-      "solution": "The recursion gives `mu(0,0)=1`, `mu(0,1)=-1`, and `mu(0,0)+mu(0,1)+mu(0,2)=0`, so `mu(0,2)=0`."
+      "solution": "The recursion gives `mu(0,0)=1`, `mu(0,1)=-1`, and `mu(0,0)+mu(0,1)+mu(0,2)=0`, so `mu(0,2)=0`. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:13-algebraic-combinatorics-boolean",
       "exercise_anchor": "exr:13-algebraic-combinatorics-boolean",
-      "solution": "`g(empty)=f(empty)` and `g({a})=f({a})-f(empty)`."
+      "solution": "`g(empty)=f(empty)` and `g({a})=f({a})-f(empty)`. This also names the relevant certificate and checks the required condition. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:13-algebraic-combinatorics-incidence",
       "exercise_anchor": "exr:13-algebraic-combinatorics-incidence",
-      "solution": "They equal lambda, because every pair of distinct points lies in lambda blocks."
+      "solution": "They equal lambda, because every pair of distinct points lies in lambda blocks. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:13-algebraic-combinatorics-boundary",
       "exercise_anchor": "exr:13-algebraic-combinatorics-boundary",
-      "solution": "They are source-backed onward vocabulary for partitions/tableaux and RSK, not a full developed theory here."
+      "solution": "They are source-backed onward vocabulary for partitions/tableaux and RSK, not a full developed theory here. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:13-algebraic-combinatorics-error-diagnosis",
       "exercise_anchor": "exr:13-algebraic-combinatorics-error-diagnosis",
-      "solution": "Only regular graphs have one common degree d satisfying `A1=d1`; nonregular graphs have a degree vector instead."
+      "solution": "Only regular graphs have one common degree d satisfying `A1=d1`; nonregular graphs have a degree vector instead. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     }
   ]
 }

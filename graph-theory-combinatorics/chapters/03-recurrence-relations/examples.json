@@ -4,9 +4,9 @@
     "problem": "Solve `a_n=3a_{n-1}-2a_{n-2}`, `a_0=1`, `a_1=4`.",
     "setup": "Roots are 1 and 2, so `a_n=A+B2^n`. Initial values give `A+B=1`, `A+2B=4`.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the recurrence order data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: initial window, characteristic equation, or repeated root, with hypotheses visible.",
+      "Check the answer against the relevant boundary: nonhomogeneous term or OGF verification."
     ],
     "answer": "`B=3`, `A=-2`; hence `a_n=-2+3*2^n`.",
     "check": "Check `a_2=10`, matching `3*4-2*1`."
@@ -16,9 +16,9 @@
     "problem": "Solve homogeneous shape with characteristic `(t-2)^2`.",
     "setup": "Use `a_n=(A+Bn)2^n`.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the recurrence order data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: initial window, characteristic equation, or repeated root, with hypotheses visible.",
+      "Check the answer against the relevant boundary: nonhomogeneous term or OGF verification."
     ],
     "answer": "Initial values determine A and B.",
     "check": "The extra factor n replaces the missing second root."
@@ -28,9 +28,9 @@
     "problem": "Let `a_n` count binary strings of length n with no adjacent 1s.",
     "setup": "A valid string ends in 0 after any valid length `n-1` string, or ends in 10 after any valid length `n-2` string.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the recurrence order data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: initial window, characteristic equation, or repeated root, with hypotheses visible.",
+      "Check the answer against the relevant boundary: nonhomogeneous term or OGF verification."
     ],
     "answer": "`a_n=a_{n-1}+a_{n-2}` with `a_0=1`, `a_1=2`.",
     "check": "The two cases are disjoint and exhaustive."
@@ -40,11 +40,35 @@
     "problem": "Find the OGF for `a_n=2a_{n-1}`, `a_0=3`.",
     "setup": "Let `A=sum a_n x^n`; then `A-3=2xA`.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the recurrence order data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: initial window, characteristic equation, or repeated root, with hypotheses visible.",
+      "Check the answer against the relevant boundary: nonhomogeneous term or OGF verification."
     ],
     "answer": "`A=3/(1-2x)`.",
     "check": "Coefficient extraction gives `a_n=3*2^n`."
+  },
+  {
+    "id": "ex:03-recurrence-relations-audit-proof",
+    "problem": "Verify that (c+dn)r^n solves a recurrence with repeated root r.",
+    "setup": "Substitute the shifted terms into a_n - 2r a_{n-1} + r^2 a_{n-2}.",
+    "steps": [
+      "Write the n, n-1, and n-2 terms.",
+      "Factor out r^n.",
+      "Collect constants and n terms and see both cancel."
+    ],
+    "answer": "Both r^n and n r^n belong in the solution family.",
+    "check": "The check uses the recurrence, not pattern matching."
+  },
+  {
+    "id": "ex:03-recurrence-relations-audit-procedure",
+    "problem": "Solve a_n=2a_{n-1}+3 with a_0=1.",
+    "setup": "Use a constant particular solution plus the homogeneous solution.",
+    "steps": [
+      "Solve A=2A+3 to get A=-3.",
+      "Add C2^n for the homogeneous part.",
+      "Use a_0=1 to get C=4."
+    ],
+    "answer": "a_n=4*2^n-3.",
+    "check": "Substitution verifies the closed form."
   }
 ]

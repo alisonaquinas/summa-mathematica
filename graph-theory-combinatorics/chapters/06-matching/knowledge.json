@@ -4,6 +4,42 @@
     {
       "id": "def:graph-theory-combinatorics-matching",
       "deps": []
+    },
+    {
+      "id": "def:matching-matching",
+      "deps": [
+        "def:graph-theory-combinatorics-matching"
+      ]
+    },
+    {
+      "id": "def:matching-perfect-matching",
+      "deps": [
+        "def:graph-theory-combinatorics-matching"
+      ]
+    },
+    {
+      "id": "def:matching-Hall-condition",
+      "deps": [
+        "def:graph-theory-combinatorics-matching"
+      ]
+    },
+    {
+      "id": "def:matching-Hall-obstruction",
+      "deps": [
+        "def:graph-theory-combinatorics-matching"
+      ]
+    },
+    {
+      "id": "def:matching-alternating-path",
+      "deps": [
+        "def:graph-theory-combinatorics-matching"
+      ]
+    },
+    {
+      "id": "def:matching-augmenting-path",
+      "deps": [
+        "def:graph-theory-combinatorics-matching"
+      ]
     }
   ],
   "theorems": [
@@ -18,11 +54,58 @@
       "deps": [
         "def:graph-theory-combinatorics-matching"
       ]
+    },
+    {
+      "id": "thm:matching-proof-certificate",
+      "deps": [
+        "def:graph-theory-combinatorics-matching"
+      ]
+    },
+    {
+      "id": "thm:matching-procedure-certificate",
+      "deps": [
+        "def:graph-theory-combinatorics-matching"
+      ]
+    },
+    {
+      "id": "thm:matching-boundary-check",
+      "deps": [
+        "def:graph-theory-combinatorics-matching"
+      ]
+    },
+    {
+      "id": "thm:matching-source-alignment",
+      "deps": [
+        "def:graph-theory-combinatorics-matching"
+      ]
     }
   ],
   "exports": [
     "def:graph-theory-combinatorics-matching",
     "thm:graph-theory-combinatorics-matching-test",
-    "thm:graph-theory-combinatorics-matching-method"
-  ]
+    "thm:graph-theory-combinatorics-matching-method",
+    "def:matching-matching",
+    "def:matching-perfect-matching",
+    "def:matching-Hall-condition",
+    "def:matching-Hall-obstruction",
+    "def:matching-alternating-path",
+    "def:matching-augmenting-path",
+    "thm:matching-proof-certificate",
+    "thm:matching-procedure-certificate",
+    "thm:matching-boundary-check",
+    "thm:matching-source-alignment"
+  ],
+  "prerequisites": [
+    "proof-and-sets",
+    "prior graph-theory-combinatorics chapters as referenced in prose"
+  ],
+  "teaching_audit_topics": [
+    "matching",
+    "perfect matching",
+    "Hall condition",
+    "Hall obstruction",
+    "alternating path",
+    "augmenting path"
+  ],
+  "source_alignment_note": "Graph theory source notes support Hall's theorem, alternating paths, augmenting paths, matching-cover duality, Konig boundary language, and flow reductions."
 }

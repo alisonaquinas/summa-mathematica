@@ -4,6 +4,42 @@
     {
       "id": "def:graph-theory-combinatorics-extremal-graphs",
       "deps": []
+    },
+    {
+      "id": "def:extremal-graphs-forbidden-subgraph",
+      "deps": [
+        "def:graph-theory-combinatorics-extremal-graphs"
+      ]
+    },
+    {
+      "id": "def:extremal-graphs-extremal-number",
+      "deps": [
+        "def:graph-theory-combinatorics-extremal-graphs"
+      ]
+    },
+    {
+      "id": "def:extremal-graphs-Mantel-theorem",
+      "deps": [
+        "def:graph-theory-combinatorics-extremal-graphs"
+      ]
+    },
+    {
+      "id": "def:extremal-graphs-Turan-construction",
+      "deps": [
+        "def:graph-theory-combinatorics-extremal-graphs"
+      ]
+    },
+    {
+      "id": "def:extremal-graphs-upper-bound",
+      "deps": [
+        "def:graph-theory-combinatorics-extremal-graphs"
+      ]
+    },
+    {
+      "id": "def:extremal-graphs-lower-bound-construction",
+      "deps": [
+        "def:graph-theory-combinatorics-extremal-graphs"
+      ]
     }
   ],
   "theorems": [
@@ -18,16 +54,58 @@
       "deps": [
         "def:graph-theory-combinatorics-extremal-graphs"
       ]
+    },
+    {
+      "id": "thm:extremal-graphs-proof-certificate",
+      "deps": [
+        "def:graph-theory-combinatorics-extremal-graphs"
+      ]
+    },
+    {
+      "id": "thm:extremal-graphs-procedure-certificate",
+      "deps": [
+        "def:graph-theory-combinatorics-extremal-graphs"
+      ]
+    },
+    {
+      "id": "thm:extremal-graphs-boundary-check",
+      "deps": [
+        "def:graph-theory-combinatorics-extremal-graphs"
+      ]
+    },
+    {
+      "id": "thm:extremal-graphs-source-alignment",
+      "deps": [
+        "def:graph-theory-combinatorics-extremal-graphs"
+      ]
     }
-  ],
-  "dependencies": [
-    "def:graph-theory-combinatorics-graph-basics",
-    "thm:graph-theory-combinatorics-counting-principles-test",
-    "thm:graph-theory-combinatorics-coloring-method"
   ],
   "exports": [
     "def:graph-theory-combinatorics-extremal-graphs",
     "thm:graph-theory-combinatorics-extremal-graphs-test",
-    "thm:graph-theory-combinatorics-extremal-graphs-method"
-  ]
+    "thm:graph-theory-combinatorics-extremal-graphs-method",
+    "def:extremal-graphs-forbidden-subgraph",
+    "def:extremal-graphs-extremal-number",
+    "def:extremal-graphs-Mantel-theorem",
+    "def:extremal-graphs-Turan-construction",
+    "def:extremal-graphs-upper-bound",
+    "def:extremal-graphs-lower-bound-construction",
+    "thm:extremal-graphs-proof-certificate",
+    "thm:extremal-graphs-procedure-certificate",
+    "thm:extremal-graphs-boundary-check",
+    "thm:extremal-graphs-source-alignment"
+  ],
+  "prerequisites": [
+    "proof-and-sets",
+    "prior graph-theory-combinatorics chapters as referenced in prose"
+  ],
+  "teaching_audit_topics": [
+    "forbidden subgraph",
+    "extremal number",
+    "Mantel theorem",
+    "Turan construction",
+    "upper bound",
+    "lower-bound construction"
+  ],
+  "source_alignment_note": "Graph and combinatorics source notes support Mantel, Turan, Ramsey/KST boundaries, exact versus asymptotic statements, and construction-plus-upper-bound proofs."
 }

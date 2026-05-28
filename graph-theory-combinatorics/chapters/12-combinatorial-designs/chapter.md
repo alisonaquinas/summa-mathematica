@@ -110,6 +110,36 @@ Worked examples:
 >
 > **Check.** Necessary is not sufficient.
 
+## Teaching Audit Deepening
+
+The 2026-05-28 teaching audit asked this chapter to move beyond primer coverage. The examples below add one proof certificate and one procedural workflow with the checks a student must learn to perform.
+
+> [!example] BIBD equations {#ex:12-combinatorial-designs-audit-proof}
+> **Problem.** Derive vr=bk and lambda(v-1)=r(k-1).
+>
+> **Setup.** Count incidences globally and around a fixed point.
+>
+> **Steps.**
+> 1. Count point-block incidences as vr and bk.
+> 2. Fix a point p.
+> 3. Count pairs (q,B) with p and q in B in two ways.
+>
+> **Answer.** vr=bk and lambda(v-1)=r(k-1).
+> **Check.** These are necessary, not sufficient.
+
+> [!example] Fano pair verification {#ex:12-combinatorial-designs-audit-procedure}
+> **Problem.** Verify lambda=1 for a seven-block Fano plane list.
+>
+> **Setup.** Expand each 3-point block into unordered pairs.
+>
+> **Steps.**
+> 1. Each block contributes three pairs.
+> 2. Seven blocks produce 21 pair occurrences.
+> 3. Check that the 21 pairs are distinct.
+>
+> **Answer.** Every pair occurs exactly once.
+> **Check.** The count alone is insufficient without the no-repeat check.
+
 ## Working Method
 
 1. Classify the object and the requested certificate.

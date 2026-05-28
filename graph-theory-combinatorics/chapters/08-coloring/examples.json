@@ -4,9 +4,9 @@
     "problem": "Find `chi(C_5)`.",
     "setup": "An odd cycle is not bipartite, so at least 3 colors; a direct 3-coloring exists.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the proper coloring data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: chromatic number, clique lower bound, or odd-cycle obstruction, with hypotheses visible.",
+      "Check the answer against the relevant boundary: greedy coloring or chromatic polynomial."
     ],
     "answer": "`chi(C_5)=3`.",
     "check": "Upper and lower certificates match."
@@ -16,9 +16,9 @@
     "problem": "A greedy order uses 4 colors. What is proved?",
     "setup": "It displays a 4-coloring.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the proper coloring data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: chromatic number, clique lower bound, or odd-cycle obstruction, with hypotheses visible.",
+      "Check the answer against the relevant boundary: greedy coloring or chromatic polynomial."
     ],
     "answer": "`chi(G)<=4` only.",
     "check": "No lower bound follows from greedy failure."
@@ -28,9 +28,9 @@
     "problem": "Count proper k-colorings of a path on 4 vertices.",
     "setup": "Choose first color k ways; each next vertex has `k-1` choices.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the proper coloring data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: chromatic number, clique lower bound, or odd-cycle obstruction, with hypotheses visible.",
+      "Check the answer against the relevant boundary: greedy coloring or chromatic polynomial."
     ],
     "answer": "`k(k-1)^3`.",
     "check": "This is the tree formula."
@@ -40,11 +40,35 @@
     "problem": "Is edge coloring the same as vertex coloring of the same graph?",
     "setup": "No. Edge coloring assigns colors to edges sharing endpoints; it is vertex coloring of the line graph.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the proper coloring data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: chromatic number, clique lower bound, or odd-cycle obstruction, with hypotheses visible.",
+      "Check the answer against the relevant boundary: greedy coloring or chromatic polynomial."
     ],
     "answer": "Use the correct model.",
     "check": "Vizing-type bounds belong to edge coloring."
+  },
+  {
+    "id": "ex:08-coloring-audit-proof",
+    "problem": "Prove that a graph containing an r-clique needs at least r colors.",
+    "setup": "All vertices in a clique are pairwise adjacent.",
+    "steps": [
+      "Take the r clique vertices.",
+      "A proper coloring cannot reuse a color on adjacent vertices.",
+      "Therefore all r vertices need distinct colors."
+    ],
+    "answer": "chi(G) >= omega(G).",
+    "check": "This lower bound can be strict."
+  },
+  {
+    "id": "ex:08-coloring-audit-procedure",
+    "problem": "Find the chromatic polynomial of P_4.",
+    "setup": "Color the first vertex freely and each next vertex unlike its predecessor.",
+    "steps": [
+      "Choose the first color in k ways.",
+      "Choose each of the next three in k-1 ways.",
+      "Multiply the independent sequential choices."
+    ],
+    "answer": "P_{P_4}(k)=k(k-1)^3.",
+    "check": "At k=1 the polynomial vanishes."
   }
 ]

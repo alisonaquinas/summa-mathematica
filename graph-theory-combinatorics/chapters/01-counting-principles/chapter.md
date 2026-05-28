@@ -100,6 +100,36 @@ Worked examples:
 >
 > **Check.** The forbidden condition is handled by a second inclusion-exclusion step.
 
+## Teaching Audit Deepening
+
+The 2026-05-28 teaching audit asked this chapter to move beyond primer coverage. The examples below add one proof certificate and one procedural workflow with the checks a student must learn to perform.
+
+> [!example] Three-set inclusion-exclusion {#ex:01-counting-principles-audit-proof}
+> **Problem.** Prove the three-property sieve formula for finite sets A, B, and C.
+>
+> **Setup.** Classify one element by how many of A, B, C contain it.
+>
+> **Steps.**
+> 1. Elements in no set contribute 0.
+> 2. Elements in one, two, or three sets contribute 1 after the alternating corrections.
+> 3. Summing element weights counts the union exactly once.
+>
+> **Answer.** The union size is singleton totals minus pair intersections plus the triple intersection.
+> **Check.** The r=2 and r=3 cases are the boundary checks.
+
+> [!example] Restricted hand count {#ex:01-counting-principles-audit-procedure}
+> **Problem.** Count hands with at least one ace and at most one king from ranks A through 8.
+>
+> **Setup.** Split by exact ace count and exact king count.
+>
+> **Steps.**
+> 1. Choose the ace count first.
+> 2. For each ace count, choose zero or one king.
+> 3. Fill the rest from non-ace, non-king cards.
+>
+> **Answer.** A valid expression is a double sum over exact ace and king counts.
+> **Check.** Exact-count cases are disjoint, so there is no double count.
+
 ## Working Method
 
 1. Classify the object and the requested certificate.

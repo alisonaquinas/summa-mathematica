@@ -4,6 +4,42 @@
     {
       "id": "def:graph-theory-combinatorics-coloring",
       "deps": []
+    },
+    {
+      "id": "def:coloring-proper-coloring",
+      "deps": [
+        "def:graph-theory-combinatorics-coloring"
+      ]
+    },
+    {
+      "id": "def:coloring-chromatic-number",
+      "deps": [
+        "def:graph-theory-combinatorics-coloring"
+      ]
+    },
+    {
+      "id": "def:coloring-clique-lower-bound",
+      "deps": [
+        "def:graph-theory-combinatorics-coloring"
+      ]
+    },
+    {
+      "id": "def:coloring-odd-cycle-obstruction",
+      "deps": [
+        "def:graph-theory-combinatorics-coloring"
+      ]
+    },
+    {
+      "id": "def:coloring-greedy-coloring",
+      "deps": [
+        "def:graph-theory-combinatorics-coloring"
+      ]
+    },
+    {
+      "id": "def:coloring-chromatic-polynomial",
+      "deps": [
+        "def:graph-theory-combinatorics-coloring"
+      ]
     }
   ],
   "theorems": [
@@ -18,11 +54,58 @@
       "deps": [
         "def:graph-theory-combinatorics-coloring"
       ]
+    },
+    {
+      "id": "thm:coloring-proof-certificate",
+      "deps": [
+        "def:graph-theory-combinatorics-coloring"
+      ]
+    },
+    {
+      "id": "thm:coloring-procedure-certificate",
+      "deps": [
+        "def:graph-theory-combinatorics-coloring"
+      ]
+    },
+    {
+      "id": "thm:coloring-boundary-check",
+      "deps": [
+        "def:graph-theory-combinatorics-coloring"
+      ]
+    },
+    {
+      "id": "thm:coloring-source-alignment",
+      "deps": [
+        "def:graph-theory-combinatorics-coloring"
+      ]
     }
   ],
   "exports": [
     "def:graph-theory-combinatorics-coloring",
     "thm:graph-theory-combinatorics-coloring-test",
-    "thm:graph-theory-combinatorics-coloring-method"
-  ]
+    "thm:graph-theory-combinatorics-coloring-method",
+    "def:coloring-proper-coloring",
+    "def:coloring-chromatic-number",
+    "def:coloring-clique-lower-bound",
+    "def:coloring-odd-cycle-obstruction",
+    "def:coloring-greedy-coloring",
+    "def:coloring-chromatic-polynomial",
+    "thm:coloring-proof-certificate",
+    "thm:coloring-procedure-certificate",
+    "thm:coloring-boundary-check",
+    "thm:coloring-source-alignment"
+  ],
+  "prerequisites": [
+    "proof-and-sets",
+    "prior graph-theory-combinatorics chapters as referenced in prose"
+  ],
+  "teaching_audit_topics": [
+    "proper coloring",
+    "chromatic number",
+    "clique lower bound",
+    "odd-cycle obstruction",
+    "greedy coloring",
+    "chromatic polynomial"
+  ],
+  "source_alignment_note": "Graph theory source notes support vertex coloring, clique and odd-cycle obstructions, greedy coloring, chromatic polynomials, edge coloring, and fractional-coloring boundaries."
 }

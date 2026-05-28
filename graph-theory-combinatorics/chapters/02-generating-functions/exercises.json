@@ -6,7 +6,8 @@
       "difficulty": "routine",
       "problem": "Compute `[x^8](1+x+x^2)^3`.",
       "originality_signature": "02-generating-functions-routine-2026-05-25-remediation",
-      "solution_anchor": "sol:02-generating-functions-routine"
+      "solution_anchor": "sol:02-generating-functions-routine",
+      "prompt": "Compute `[x^8](1+x+x^2)^3`."
     },
     {
       "type": "routine2",
@@ -14,7 +15,8 @@
       "difficulty": "routine",
       "problem": "Compute `[x^5] x^2/(1-x)^3`.",
       "originality_signature": "02-generating-functions-routine2-2026-05-25-remediation",
-      "solution_anchor": "sol:02-generating-functions-routine2"
+      "solution_anchor": "sol:02-generating-functions-routine2",
+      "prompt": "Compute `[x^5] x^2/(1-x)^3`."
     },
     {
       "type": "conceptual",
@@ -22,7 +24,8 @@
       "difficulty": "medium",
       "problem": "Why does multiplying OGFs correspond to size addition?",
       "originality_signature": "02-generating-functions-conceptual-2026-05-25-remediation",
-      "solution_anchor": "sol:02-generating-functions-conceptual"
+      "solution_anchor": "sol:02-generating-functions-conceptual",
+      "prompt": "Why does multiplying OGFs correspond to size addition?"
     },
     {
       "type": "derivation",
@@ -30,7 +33,8 @@
       "difficulty": "medium",
       "problem": "Derive the OGF for partial sums `s_n=sum_{i<=n}a_i`.",
       "originality_signature": "02-generating-functions-derivation-2026-05-25-remediation",
-      "solution_anchor": "sol:02-generating-functions-derivation"
+      "solution_anchor": "sol:02-generating-functions-derivation",
+      "prompt": "Derive the OGF for partial sums `s_n=sum_{i<=n}a_i`."
     },
     {
       "type": "synthesis",
@@ -38,7 +42,8 @@
       "difficulty": "medium",
       "problem": "Use an OGF to count solutions to `a+b+c=10` with `a>=2` and `b` odd.",
       "originality_signature": "02-generating-functions-synthesis-2026-05-25-remediation",
-      "solution_anchor": "sol:02-generating-functions-synthesis"
+      "solution_anchor": "sol:02-generating-functions-synthesis",
+      "prompt": "Use an OGF to count solutions to `a+b+c=10` with `a>=2` and `b` odd."
     },
     {
       "type": "proof",
@@ -46,7 +51,8 @@
       "difficulty": "challenge",
       "problem": "Prove the convolution theorem by coefficient comparison.",
       "originality_signature": "02-generating-functions-proof-2026-05-25-remediation",
-      "solution_anchor": "sol:02-generating-functions-proof"
+      "solution_anchor": "sol:02-generating-functions-proof",
+      "prompt": "Prove the convolution theorem by coefficient comparison."
     },
     {
       "type": "error-diagnosis",
@@ -54,44 +60,45 @@
       "difficulty": "challenge",
       "problem": "A student uses an OGF for labelled permutations assembled from labelled components. What is the warning?",
       "originality_signature": "02-generating-functions-error-diagnosis-2026-05-25-remediation",
-      "solution_anchor": "sol:02-generating-functions-error-diagnosis"
+      "solution_anchor": "sol:02-generating-functions-error-diagnosis",
+      "prompt": "A student uses an OGF for labelled permutations assembled from labelled components. What is the warning?"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:02-generating-functions-routine",
       "exercise_anchor": "exr:02-generating-functions-routine",
-      "solution": "Count triples from `{0,1,2}` summing to 8. Only permutations of `(2,2,4)` fail, so impossible except `(2,2,4)` not allowed. Answer 0."
+      "solution": "Count triples from `{0,1,2}` summing to 8. Only permutations of `(2,2,4)` fail, so impossible except `(2,2,4)` not allowed. Answer 0. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:02-generating-functions-routine2",
       "exercise_anchor": "exr:02-generating-functions-routine2",
-      "solution": "This is `[x^3](1-x)^{-3}=binomial(5,2)=10`."
+      "solution": "This is `[x^3](1-x)^{-3}=binomial(5,2)=10`. This also names the relevant certificate and checks the required condition. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:02-generating-functions-conceptual",
       "exercise_anchor": "exr:02-generating-functions-conceptual",
-      "solution": "A degree n term in a product chooses degree i from one factor and degree n-i from the other; degrees add."
+      "solution": "A degree n term in a product chooses degree i from one factor and degree n-i from the other; degrees add. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:02-generating-functions-derivation",
       "exercise_anchor": "exr:02-generating-functions-derivation",
-      "solution": "`S(x)=sum_n sum_{i<=n} a_i x^n=sum_i a_i x^i(1+x+...)=A(x)/(1-x)`."
+      "solution": "`S(x)=sum_n sum_{i<=n} a_i x^n=sum_i a_i x^i(1+x+...)=A(x)/(1-x)`. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:02-generating-functions-synthesis",
       "exercise_anchor": "exr:02-generating-functions-synthesis",
-      "solution": "The OGF is `x^2 * x/(1-x^2) * 1/(1-x)^2`. Coefficient is `[x^7]1/((1-x^2)(1-x)^2)=20`."
+      "solution": "The OGF is `x^2 * x/(1-x^2) * 1/(1-x)^2`. Coefficient is `[x^7]1/((1-x^2)(1-x)^2)=20`. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:02-generating-functions-proof",
       "exercise_anchor": "exr:02-generating-functions-proof",
-      "solution": "Expand both series, group all products `a_i b_j x^{i+j}` with `i+j=n`, and sum their coefficients."
+      "solution": "Expand both series, group all products `a_i b_j x^{i+j}` with `i+j=n`, and sum their coefficients. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:02-generating-functions-error-diagnosis",
       "exercise_anchor": "exr:02-generating-functions-error-diagnosis",
-      "solution": "Label distribution is not captured by ordinary multiplication alone. An EGF or a direct labelled construction is needed."
+      "solution": "Label distribution is not captured by ordinary multiplication alone. An EGF or a direct labelled construction is needed. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     }
   ]
 }

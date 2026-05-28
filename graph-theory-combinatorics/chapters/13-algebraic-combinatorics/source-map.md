@@ -1,7 +1,21 @@
 # Source Map
 
-- Manifest source for Gate E: `graph-theory-combinatorics-repo-derived` section 13.
-- Source-backed teaching alignment: Stanley EC1 Ch. 3 supports posets and Mobius inversion; Stanley EC2 Ch. 7 supports symmetric-function and RSK boundary vocabulary; Grinberg and Kyng-Gutenberg support graph matrix context.
-- Rights status: clean-room synthesis. No restricted source prose was copied into the chapter, examples, or solutions.
-- Normalized external-cache status: no chapter text is derived from external normalized caches. Local external PDFs are used only through repo source notes and high-level source maps unless a legally usable cache is later added.
-- Remediation status: expanded from mini-lesson to chapter-scale teaching with corrected proof logic, more worked examples, richer exercises, and explicit boundary warnings.
+## Manifest Source
+
+- Gate E source key: `graph-theory-combinatorics-repo-derived` section 13.
+- Chapter role: clean-room teaching chapter for Algebraic Combinatorics.
+- Source hygiene: no restricted external prose, examples, tables, or exercises are copied into this chapter.
+
+## Chapter-Specific Alignment
+
+| Topic cluster | Alignment evidence | Teaching use |
+| --- | --- | --- |
+| adjacency matrix, incidence matrix, regular graph spectrum | Combinatorics source notes support a bounded sampler: adjacency/incidence matrices, finite-poset Mobius inversion, Boolean-lattice sieves, and symmetric-function/RSK boundaries. | Definitions, theorem statements, and proof examples are clean-room reconstructions from standard mathematical knowledge and repo source notes. |
+| finite poset, Mobius inversion, Boolean lattice | `docs/summa-graph-theory-combinatorics-source-notes.md` and the parent graph/combinatorics source notes document the allowed boundary references. | The chapter uses these as scope controls, not as copied source text. |
+
+## 2026-05-28 Teaching Audit Repair
+
+- Replaced generic example-sidecar scaffolds with Algebraic Combinatorics-specific worked steps.
+- Added proof and procedure examples in `chapter.md` and `examples.json`.
+- Expanded `knowledge.json` with load-bearing concepts, theorem dependencies, transfer prerequisites, and source-alignment notes.
+- Remaining source-cache boundary: the only normalized Summa-family text cache is the repo-derived companion; external PDFs remain boundary references through source notes.

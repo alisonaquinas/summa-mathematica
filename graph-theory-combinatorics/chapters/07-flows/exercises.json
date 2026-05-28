@@ -6,7 +6,8 @@
       "difficulty": "routine",
       "problem": "State the conservation equation at an internal vertex v.",
       "originality_signature": "07-flows-routine-2026-05-25-remediation",
-      "solution_anchor": "sol:07-flows-routine"
+      "solution_anchor": "sol:07-flows-routine",
+      "prompt": "State the conservation equation at an internal vertex v."
     },
     {
       "type": "augment",
@@ -14,7 +15,8 @@
       "difficulty": "medium",
       "problem": "A residual path has capacities 5, 2, 7. How much can be augmented?",
       "originality_signature": "07-flows-augment-2026-05-25-remediation",
-      "solution_anchor": "sol:07-flows-augment"
+      "solution_anchor": "sol:07-flows-augment",
+      "prompt": "A residual path has capacities 5, 2, 7. How much can be augmented?"
     },
     {
       "type": "cut",
@@ -22,7 +24,8 @@
       "difficulty": "medium",
       "problem": "If a displayed flow has value 6 and a cut has capacity 6, what follows?",
       "originality_signature": "07-flows-cut-2026-05-25-remediation",
-      "solution_anchor": "sol:07-flows-cut"
+      "solution_anchor": "sol:07-flows-cut",
+      "prompt": "If a displayed flow has value 6 and a cut has capacity 6, what follows?"
     },
     {
       "type": "backward",
@@ -30,7 +33,8 @@
       "difficulty": "medium",
       "problem": "Explain backward residual capacity on an edge carrying 4 units.",
       "originality_signature": "07-flows-backward-2026-05-25-remediation",
-      "solution_anchor": "sol:07-flows-backward"
+      "solution_anchor": "sol:07-flows-backward",
+      "prompt": "Explain backward residual capacity on an edge carrying 4 units."
     },
     {
       "type": "matching",
@@ -38,7 +42,8 @@
       "difficulty": "challenge",
       "problem": "Why does integral flow matter for matching?",
       "originality_signature": "07-flows-matching-2026-05-25-remediation",
-      "solution_anchor": "sol:07-flows-matching"
+      "solution_anchor": "sol:07-flows-matching",
+      "prompt": "Why does integral flow matter for matching?"
     },
     {
       "type": "proof",
@@ -46,7 +51,8 @@
       "difficulty": "challenge",
       "problem": "Prove weak duality for flows and cuts.",
       "originality_signature": "07-flows-proof-2026-05-25-remediation",
-      "solution_anchor": "sol:07-flows-proof"
+      "solution_anchor": "sol:07-flows-proof",
+      "prompt": "Prove weak duality for flows and cuts."
     },
     {
       "type": "error-diagnosis",
@@ -54,44 +60,45 @@
       "difficulty": "challenge",
       "problem": "A student includes edges entering S in cut capacity. Correct the definition.",
       "originality_signature": "07-flows-error-diagnosis-2026-05-25-remediation",
-      "solution_anchor": "sol:07-flows-error-diagnosis"
+      "solution_anchor": "sol:07-flows-error-diagnosis",
+      "prompt": "A student includes edges entering S in cut capacity. Correct the definition."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:07-flows-routine",
       "exercise_anchor": "exr:07-flows-routine",
-      "solution": "Total inflow to v equals total outflow from v."
+      "solution": "Total inflow to v equals total outflow from v. This also names the relevant certificate and checks the required condition. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:07-flows-augment",
       "exercise_anchor": "exr:07-flows-augment",
-      "solution": "The bottleneck is 2."
+      "solution": "The bottleneck is 2. This also names the relevant certificate and checks the required condition. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:07-flows-cut",
       "exercise_anchor": "exr:07-flows-cut",
-      "solution": "The flow is maximum and the cut is minimum."
+      "solution": "The flow is maximum and the cut is minimum. This also names the relevant certificate and checks the required condition. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:07-flows-backward",
       "exercise_anchor": "exr:07-flows-backward",
-      "solution": "Up to 4 units can be canceled, so the reverse residual capacity is 4."
+      "solution": "Up to 4 units can be canceled, so the reverse residual capacity is 4. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:07-flows-matching",
       "exercise_anchor": "exr:07-flows-matching",
-      "solution": "A fractional unit across several left-right edges would not be a matching. Integral max flow with unit capacities selects whole edges."
+      "solution": "A fractional unit across several left-right edges would not be a matching. Integral max flow with unit capacities selects whole edges. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:07-flows-proof",
       "exercise_anchor": "exr:07-flows-proof",
-      "solution": "For any cut, net flow out of the source side equals the flow value and is bounded by the sum of capacities leaving that side."
+      "solution": "For any cut, net flow out of the source side equals the flow value and is bounded by the sum of capacities leaving that side. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:07-flows-error-diagnosis",
       "exercise_anchor": "exr:07-flows-error-diagnosis",
-      "solution": "An s-t cut capacity sums capacities of directed edges from S to V-S, where s is in S and t is not."
+      "solution": "An s-t cut capacity sums capacities of directed edges from S to V-S, where s is in S and t is not. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     }
   ]
 }

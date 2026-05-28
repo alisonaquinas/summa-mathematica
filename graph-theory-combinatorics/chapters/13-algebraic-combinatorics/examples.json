@@ -4,9 +4,9 @@
     "problem": "For path `1-2-3`, compute `A1`.",
     "setup": "Row sums are degrees 1, 2, 1.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the adjacency matrix data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: incidence matrix, regular graph spectrum, or finite poset, with hypotheses visible.",
+      "Check the answer against the relevant boundary: Mobius inversion or Boolean lattice."
     ],
     "answer": "`A1=(1,2,1)`.",
     "check": "The graph is not regular, so 1 is not an eigenvector direction."
@@ -16,9 +16,9 @@
     "problem": "For cycle `C_5`, what eigenvalue comes from the all-ones vector?",
     "setup": "Every vertex has degree 2.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the adjacency matrix data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: incidence matrix, regular graph spectrum, or finite poset, with hypotheses visible.",
+      "Check the answer against the relevant boundary: Mobius inversion or Boolean lattice."
     ],
     "answer": "`A1=2*1`, so 2 is an eigenvalue.",
     "check": "Regularity is the hypothesis."
@@ -28,9 +28,9 @@
     "problem": "If `f(S)=sum_{T subset S}g(T)`, recover `g({a,b})`.",
     "setup": "Use Boolean Mobius signs.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the adjacency matrix data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: incidence matrix, regular graph spectrum, or finite poset, with hypotheses visible.",
+      "Check the answer against the relevant boundary: Mobius inversion or Boolean lattice."
     ],
     "answer": "`g(ab)=f(ab)-f(a)-f(b)+f(empty)`.",
     "check": "This is inclusion-exclusion as inversion."
@@ -40,11 +40,35 @@
     "problem": "What does `M M^T` record for a point-block incidence matrix M?",
     "setup": "Entry `(i,j)` counts blocks containing both points i and j.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the adjacency matrix data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: incidence matrix, regular graph spectrum, or finite poset, with hypotheses visible.",
+      "Check the answer against the relevant boundary: Mobius inversion or Boolean lattice."
     ],
     "answer": "Diagonal entries are replications; off-diagonal entries are pair incidences.",
     "check": "For a BIBD, these values are controlled."
+  },
+  {
+    "id": "ex:13-algebraic-combinatorics-audit-proof",
+    "problem": "Prove the Boolean-lattice inversion formula.",
+    "setup": "Substitute g(T)=sum_{U subset T} f(U) and collect coefficients.",
+    "steps": [
+      "Swap the sums over U and T.",
+      "For fixed U, sum signs over U subset T subset S.",
+      "Use (1-1)^(|S|-|U|)."
+    ],
+    "answer": "Only U=S survives, recovering f(S).",
+    "check": "This is inclusion-exclusion in poset language."
+  },
+  {
+    "id": "ex:13-algebraic-combinatorics-audit-procedure",
+    "problem": "Show the all-ones vector is an eigenvector of a d-regular adjacency matrix.",
+    "setup": "Each row sum is d.",
+    "steps": [
+      "Multiply A by the all-ones vector.",
+      "Read each row entry as a degree.",
+      "Use regularity to get the same value d in every row."
+    ],
+    "answer": "A1=d1.",
+    "check": "If degrees differ, the check fails."
   }
 ]

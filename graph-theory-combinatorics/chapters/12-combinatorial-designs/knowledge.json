@@ -4,6 +4,42 @@
     {
       "id": "def:graph-theory-combinatorics-combinatorial-designs",
       "deps": []
+    },
+    {
+      "id": "def:combinatorial-designs-incidence-structure",
+      "deps": [
+        "def:graph-theory-combinatorics-combinatorial-designs"
+      ]
+    },
+    {
+      "id": "def:combinatorial-designs-block",
+      "deps": [
+        "def:graph-theory-combinatorics-combinatorial-designs"
+      ]
+    },
+    {
+      "id": "def:combinatorial-designs-BIBD-parameter",
+      "deps": [
+        "def:graph-theory-combinatorics-combinatorial-designs"
+      ]
+    },
+    {
+      "id": "def:combinatorial-designs-replication-number",
+      "deps": [
+        "def:graph-theory-combinatorics-combinatorial-designs"
+      ]
+    },
+    {
+      "id": "def:combinatorial-designs-pair-count",
+      "deps": [
+        "def:graph-theory-combinatorics-combinatorial-designs"
+      ]
+    },
+    {
+      "id": "def:combinatorial-designs-incidence-matrix",
+      "deps": [
+        "def:graph-theory-combinatorics-combinatorial-designs"
+      ]
     }
   ],
   "theorems": [
@@ -18,11 +54,58 @@
       "deps": [
         "def:graph-theory-combinatorics-combinatorial-designs"
       ]
+    },
+    {
+      "id": "thm:combinatorial-designs-proof-certificate",
+      "deps": [
+        "def:graph-theory-combinatorics-combinatorial-designs"
+      ]
+    },
+    {
+      "id": "thm:combinatorial-designs-procedure-certificate",
+      "deps": [
+        "def:graph-theory-combinatorics-combinatorial-designs"
+      ]
+    },
+    {
+      "id": "thm:combinatorial-designs-boundary-check",
+      "deps": [
+        "def:graph-theory-combinatorics-combinatorial-designs"
+      ]
+    },
+    {
+      "id": "thm:combinatorial-designs-source-alignment",
+      "deps": [
+        "def:graph-theory-combinatorics-combinatorial-designs"
+      ]
     }
   ],
   "exports": [
     "def:graph-theory-combinatorics-combinatorial-designs",
     "thm:graph-theory-combinatorics-combinatorial-designs-test",
-    "thm:graph-theory-combinatorics-combinatorial-designs-method"
-  ]
+    "thm:graph-theory-combinatorics-combinatorial-designs-method",
+    "def:combinatorial-designs-incidence-structure",
+    "def:combinatorial-designs-block",
+    "def:combinatorial-designs-BIBD-parameter",
+    "def:combinatorial-designs-replication-number",
+    "def:combinatorial-designs-pair-count",
+    "def:combinatorial-designs-incidence-matrix",
+    "thm:combinatorial-designs-proof-certificate",
+    "thm:combinatorial-designs-procedure-certificate",
+    "thm:combinatorial-designs-boundary-check",
+    "thm:combinatorial-designs-source-alignment"
+  ],
+  "prerequisites": [
+    "proof-and-sets",
+    "prior graph-theory-combinatorics chapters as referenced in prose"
+  ],
+  "teaching_audit_topics": [
+    "incidence structure",
+    "block",
+    "BIBD parameter",
+    "replication number",
+    "pair count",
+    "incidence matrix"
+  ],
+  "source_alignment_note": "The Summa source note is conservative: it supports incidence designs through clean-room counting, block-list verification, matrix checks, and explicit missing dedicated-source boundaries."
 }

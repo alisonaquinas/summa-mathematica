@@ -4,6 +4,42 @@
     {
       "id": "def:graph-theory-combinatorics-algebraic-combinatorics",
       "deps": []
+    },
+    {
+      "id": "def:algebraic-combinatorics-adjacency-matrix",
+      "deps": [
+        "def:graph-theory-combinatorics-algebraic-combinatorics"
+      ]
+    },
+    {
+      "id": "def:algebraic-combinatorics-incidence-matrix",
+      "deps": [
+        "def:graph-theory-combinatorics-algebraic-combinatorics"
+      ]
+    },
+    {
+      "id": "def:algebraic-combinatorics-regular-graph-spectrum",
+      "deps": [
+        "def:graph-theory-combinatorics-algebraic-combinatorics"
+      ]
+    },
+    {
+      "id": "def:algebraic-combinatorics-finite-poset",
+      "deps": [
+        "def:graph-theory-combinatorics-algebraic-combinatorics"
+      ]
+    },
+    {
+      "id": "def:algebraic-combinatorics-Mobius-inversion",
+      "deps": [
+        "def:graph-theory-combinatorics-algebraic-combinatorics"
+      ]
+    },
+    {
+      "id": "def:algebraic-combinatorics-Boolean-lattice",
+      "deps": [
+        "def:graph-theory-combinatorics-algebraic-combinatorics"
+      ]
     }
   ],
   "theorems": [
@@ -18,11 +54,58 @@
       "deps": [
         "def:graph-theory-combinatorics-algebraic-combinatorics"
       ]
+    },
+    {
+      "id": "thm:algebraic-combinatorics-proof-certificate",
+      "deps": [
+        "def:graph-theory-combinatorics-algebraic-combinatorics"
+      ]
+    },
+    {
+      "id": "thm:algebraic-combinatorics-procedure-certificate",
+      "deps": [
+        "def:graph-theory-combinatorics-algebraic-combinatorics"
+      ]
+    },
+    {
+      "id": "thm:algebraic-combinatorics-boundary-check",
+      "deps": [
+        "def:graph-theory-combinatorics-algebraic-combinatorics"
+      ]
+    },
+    {
+      "id": "thm:algebraic-combinatorics-source-alignment",
+      "deps": [
+        "def:graph-theory-combinatorics-algebraic-combinatorics"
+      ]
     }
   ],
   "exports": [
     "def:graph-theory-combinatorics-algebraic-combinatorics",
     "thm:graph-theory-combinatorics-algebraic-combinatorics-test",
-    "thm:graph-theory-combinatorics-algebraic-combinatorics-method"
-  ]
+    "thm:graph-theory-combinatorics-algebraic-combinatorics-method",
+    "def:algebraic-combinatorics-adjacency-matrix",
+    "def:algebraic-combinatorics-incidence-matrix",
+    "def:algebraic-combinatorics-regular-graph-spectrum",
+    "def:algebraic-combinatorics-finite-poset",
+    "def:algebraic-combinatorics-Mobius-inversion",
+    "def:algebraic-combinatorics-Boolean-lattice",
+    "thm:algebraic-combinatorics-proof-certificate",
+    "thm:algebraic-combinatorics-procedure-certificate",
+    "thm:algebraic-combinatorics-boundary-check",
+    "thm:algebraic-combinatorics-source-alignment"
+  ],
+  "prerequisites": [
+    "proof-and-sets",
+    "prior graph-theory-combinatorics chapters as referenced in prose"
+  ],
+  "teaching_audit_topics": [
+    "adjacency matrix",
+    "incidence matrix",
+    "regular graph spectrum",
+    "finite poset",
+    "Mobius inversion",
+    "Boolean lattice"
+  ],
+  "source_alignment_note": "Combinatorics source notes support a bounded sampler: adjacency/incidence matrices, finite-poset Mobius inversion, Boolean-lattice sieves, and symmetric-function/RSK boundaries."
 }

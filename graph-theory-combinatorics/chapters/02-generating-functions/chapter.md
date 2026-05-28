@@ -110,6 +110,36 @@ Worked examples:
 >
 > **Check.** This is a modeling decision before algebra.
 
+## Teaching Audit Deepening
+
+The 2026-05-28 teaching audit asked this chapter to move beyond primer coverage. The examples below add one proof certificate and one procedural workflow with the checks a student must learn to perform.
+
+> [!example] Convolution coefficient proof {#ex:02-generating-functions-audit-proof}
+> **Problem.** Prove that the coefficient of x^n in A(x)B(x) is sum a_i b_{n-i}.
+>
+> **Setup.** Multiply formal series and group by total exponent.
+>
+> **Steps.**
+> 1. Expand all term pairs.
+> 2. Keep exactly pairs with exponents adding to n.
+> 3. Rename the second exponent as n-i.
+>
+> **Answer.** The coefficient is the convolution sum.
+> **Check.** For n=0 only the constant terms contribute.
+
+> [!example] EGF for labelled pairings {#ex:02-generating-functions-audit-procedure}
+> **Problem.** Count perfect matchings on 2m labelled points with an EGF.
+>
+> **Setup.** A matching is a set of unordered labelled pairs.
+>
+> **Steps.**
+> 1. Use x^2/2! for one pair.
+> 2. Use exp(x^2/2) for a set of pairs.
+> 3. Extract the x^(2m) coefficient and multiply by (2m)!.
+>
+> **Answer.** The count is (2m)!/(2^m m!), with zero for odd sizes.
+> **Check.** For four labelled points the formula gives 3.
+
 ## Working Method
 
 1. Classify the object and the requested certificate.

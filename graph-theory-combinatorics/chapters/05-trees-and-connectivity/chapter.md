@@ -111,6 +111,36 @@ Worked examples:
 >
 > **Check.** This is independent of the original graph edge count.
 
+## Teaching Audit Deepening
+
+The 2026-05-28 teaching audit asked this chapter to move beyond primer coverage. The examples below add one proof certificate and one procedural workflow with the checks a student must learn to perform.
+
+> [!example] Tree edge count {#ex:05-trees-and-connectivity-audit-proof}
+> **Problem.** Prove that every tree on n vertices has n-1 edges.
+>
+> **Setup.** Induct by deleting a leaf.
+>
+> **Steps.**
+> 1. Find a leaf in a nontrivial finite tree.
+> 2. Delete the leaf and its incident edge.
+> 3. Apply induction and add the edge back.
+>
+> **Answer.** A tree on n vertices has n-1 edges.
+> **Check.** Connectedness and acyclicity are both used.
+
+> [!example] Bridge and cut-vertex check {#ex:05-trees-and-connectivity-audit-procedure}
+> **Problem.** In a triangle with a path c-d-e attached, find bridges and cut vertices.
+>
+> **Setup.** Edges on cycles are not bridges; articulation points disconnect the remainder.
+>
+> **Steps.**
+> 1. Mark triangle edges as non-bridges.
+> 2. Test cd and de by deletion.
+> 3. Remove c and d as vertex tests.
+>
+> **Answer.** Bridges are cd and de; cut vertices are c and d.
+> **Check.** The leaf e is not a cut vertex.
+
 ## Working Method
 
 1. Classify the object and the requested certificate.

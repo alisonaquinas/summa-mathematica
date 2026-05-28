@@ -4,6 +4,42 @@
     {
       "id": "def:graph-theory-combinatorics-generating-functions",
       "deps": []
+    },
+    {
+      "id": "def:generating-functions-ordinary-generating-function",
+      "deps": [
+        "def:graph-theory-combinatorics-generating-functions"
+      ]
+    },
+    {
+      "id": "def:generating-functions-coefficient-extraction",
+      "deps": [
+        "def:graph-theory-combinatorics-generating-functions"
+      ]
+    },
+    {
+      "id": "def:generating-functions-convolution",
+      "deps": [
+        "def:graph-theory-combinatorics-generating-functions"
+      ]
+    },
+    {
+      "id": "def:generating-functions-recurrence-encoding",
+      "deps": [
+        "def:graph-theory-combinatorics-generating-functions"
+      ]
+    },
+    {
+      "id": "def:generating-functions-exponential-generating-function",
+      "deps": [
+        "def:graph-theory-combinatorics-generating-functions"
+      ]
+    },
+    {
+      "id": "def:generating-functions-formal-series-boundary",
+      "deps": [
+        "def:graph-theory-combinatorics-generating-functions"
+      ]
     }
   ],
   "theorems": [
@@ -18,11 +54,58 @@
       "deps": [
         "def:graph-theory-combinatorics-generating-functions"
       ]
+    },
+    {
+      "id": "thm:generating-functions-proof-certificate",
+      "deps": [
+        "def:graph-theory-combinatorics-generating-functions"
+      ]
+    },
+    {
+      "id": "thm:generating-functions-procedure-certificate",
+      "deps": [
+        "def:graph-theory-combinatorics-generating-functions"
+      ]
+    },
+    {
+      "id": "thm:generating-functions-boundary-check",
+      "deps": [
+        "def:graph-theory-combinatorics-generating-functions"
+      ]
+    },
+    {
+      "id": "thm:generating-functions-source-alignment",
+      "deps": [
+        "def:graph-theory-combinatorics-generating-functions"
+      ]
     }
   ],
   "exports": [
     "def:graph-theory-combinatorics-generating-functions",
     "thm:graph-theory-combinatorics-generating-functions-test",
-    "thm:graph-theory-combinatorics-generating-functions-method"
-  ]
+    "thm:graph-theory-combinatorics-generating-functions-method",
+    "def:generating-functions-ordinary-generating-function",
+    "def:generating-functions-coefficient-extraction",
+    "def:generating-functions-convolution",
+    "def:generating-functions-recurrence-encoding",
+    "def:generating-functions-exponential-generating-function",
+    "def:generating-functions-formal-series-boundary",
+    "thm:generating-functions-proof-certificate",
+    "thm:generating-functions-procedure-certificate",
+    "thm:generating-functions-boundary-check",
+    "thm:generating-functions-source-alignment"
+  ],
+  "prerequisites": [
+    "proof-and-sets",
+    "prior graph-theory-combinatorics chapters as referenced in prose"
+  ],
+  "teaching_audit_topics": [
+    "ordinary generating function",
+    "coefficient extraction",
+    "convolution",
+    "recurrence encoding",
+    "exponential generating function",
+    "formal series boundary"
+  ],
+  "source_alignment_note": "Wilf and Stanley source notes support formal power series, coefficient extraction, OGF/EGF distinctions, and recurrence solving."
 }

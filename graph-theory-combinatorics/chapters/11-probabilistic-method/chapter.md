@@ -111,6 +111,36 @@ Worked examples:
 >
 > **Check.** Rarity alone is insufficient.
 
+## Teaching Audit Deepening
+
+The 2026-05-28 teaching audit asked this chapter to move beyond primer coverage. The examples below add one proof certificate and one procedural workflow with the checks a student must learn to perform.
+
+> [!example] First-moment existence {#ex:11-probabilistic-method-audit-proof}
+> **Problem.** Prove that if nonnegative integer X has E[X]<1, then some outcome has X=0.
+>
+> **Setup.** Argue by contradiction.
+>
+> **Steps.**
+> 1. If every outcome had X>=1, the average would be at least 1.
+> 2. This contradicts E[X]<1.
+> 3. Therefore at least one outcome has no bad objects.
+>
+> **Answer.** Some outcome has X=0.
+> **Check.** The proof is existential, not algorithmic.
+
+> [!example] Alteration accounting {#ex:11-probabilistic-method-audit-procedure}
+> **Problem.** If E[selected vertices]=40 and E[bad selected edges]<=9, certify an independent set size.
+>
+> **Setup.** Use selected minus bad edges.
+>
+> **Steps.**
+> 1. Let Y be selected vertices and Z bad selected edges.
+> 2. Some outcome has Y-Z>=31.
+> 3. Delete one endpoint from each bad edge.
+>
+> **Answer.** The remaining independent set has at least 31 vertices.
+> **Check.** Overlapping deletions only improve the bound.
+
 ## Working Method
 
 1. Classify the object and the requested certificate.

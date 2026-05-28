@@ -4,9 +4,9 @@
     "problem": "Run two augmentations on paths `s-a-t` capacity 2 and `s-b-t` capacity 2.",
     "setup": "First send 2 on `s-a-t`; then send 2 on `s-b-t`.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the flow network data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: capacity, conservation, or residual capacity, with hypotheses visible.",
+      "Check the answer against the relevant boundary: augmenting path or cut certificate."
     ],
     "answer": "Flow value is 4.",
     "check": "Cut `{s}` has capacity 4, so the flow is maximum."
@@ -16,9 +16,9 @@
     "problem": "Why can a residual graph contain edge `v->u` when original edge is `u->v`?",
     "setup": "If some flow uses `u->v`, reducing it frees capacity for a different route.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the flow network data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: capacity, conservation, or residual capacity, with hypotheses visible.",
+      "Check the answer against the relevant boundary: augmenting path or cut certificate."
     ],
     "answer": "The backward edge records cancelable flow.",
     "check": "It is not a new original capacity."
@@ -28,9 +28,9 @@
     "problem": "A cut S has outgoing capacities 3, 5, and 1. What does it prove?",
     "setup": "Every flow is at most the cut capacity.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the flow network data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: capacity, conservation, or residual capacity, with hypotheses visible.",
+      "Check the answer against the relevant boundary: augmenting path or cut certificate."
     ],
     "answer": "Flow value is at most 9.",
     "check": "It proves optimality only if a flow of value 9 is displayed."
@@ -40,11 +40,36 @@
     "problem": "How does a size k bipartite matching appear in the flow network?",
     "setup": "Each matched edge carries one unit from source through a left vertex to a right vertex and sink.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the flow network data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: capacity, conservation, or residual capacity, with hypotheses visible.",
+      "Check the answer against the relevant boundary: augmenting path or cut certificate."
     ],
     "answer": "The flow value is k.",
     "check": "Capacity 1 enforces vertex-disjoint matching edges."
+  },
+  {
+    "id": "ex:07-flows-audit-proof",
+    "problem": "Prove every s-t flow has value at most every s-t cut capacity.",
+    "setup": "Sum conservation over the source side.",
+    "steps": [
+      "Internal edges cancel.",
+      "Only net flow crossing the cut remains.",
+      "Each crossing edge is bounded by capacity.",
+      "Record the final certificate type explicitly and test it against the chapter boundary case before accepting the result."
+    ],
+    "answer": "value(f) <= c(S,T).",
+    "check": "A cut equaling a flow value proves optimality."
+  },
+  {
+    "id": "ex:07-flows-audit-procedure",
+    "problem": "For edges s-a:3, s-b:2, a-b:1, a-t:2, b-t:3, send max flow.",
+    "setup": "Track bottlenecks and residual edges.",
+    "steps": [
+      "Augment s-a-t by 2.",
+      "Augment s-b-t by 2.",
+      "Augment s-a-b-t by 1."
+    ],
+    "answer": "The flow value is 5, matching the capacity out of s.",
+    "check": "No residual s-t path remains."
   }
 ]

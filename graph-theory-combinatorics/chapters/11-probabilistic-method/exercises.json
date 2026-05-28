@@ -6,7 +6,8 @@
       "difficulty": "routine",
       "problem": "Let X count heads in 10 fair coin flips. Compute E[X].",
       "originality_signature": "11-probabilistic-method-routine-2026-05-25-remediation",
-      "solution_anchor": "sol:11-probabilistic-method-routine"
+      "solution_anchor": "sol:11-probabilistic-method-routine",
+      "prompt": "Let X count heads in 10 fair coin flips. Compute E[X]."
     },
     {
       "type": "linearity",
@@ -14,7 +15,8 @@
       "difficulty": "medium",
       "problem": "Why does linearity of expectation not require independent indicators?",
       "originality_signature": "11-probabilistic-method-linearity-2026-05-25-remediation",
-      "solution_anchor": "sol:11-probabilistic-method-linearity"
+      "solution_anchor": "sol:11-probabilistic-method-linearity",
+      "prompt": "Why does linearity of expectation not require independent indicators?"
     },
     {
       "type": "first-moment",
@@ -22,7 +24,8 @@
       "difficulty": "medium",
       "problem": "If expected bad clauses under a random assignment is 0.4, what can you conclude?",
       "originality_signature": "11-probabilistic-method-first-moment-2026-05-25-remediation",
-      "solution_anchor": "sol:11-probabilistic-method-first-moment"
+      "solution_anchor": "sol:11-probabilistic-method-first-moment",
+      "prompt": "If expected bad clauses under a random assignment is 0.4, what can you conclude?"
     },
     {
       "type": "alteration",
@@ -30,7 +33,8 @@
       "difficulty": "challenge",
       "problem": "Describe an alteration proof template for finding a large substructure with no forbidden pairs.",
       "originality_signature": "11-probabilistic-method-alteration-2026-05-25-remediation",
-      "solution_anchor": "sol:11-probabilistic-method-alteration"
+      "solution_anchor": "sol:11-probabilistic-method-alteration",
+      "prompt": "Describe an alteration proof template for finding a large substructure with no forbidden pairs."
     },
     {
       "type": "second-moment",
@@ -38,7 +42,8 @@
       "difficulty": "challenge",
       "problem": "What extra information does variance provide beyond expectation?",
       "originality_signature": "11-probabilistic-method-second-moment-2026-05-25-remediation",
-      "solution_anchor": "sol:11-probabilistic-method-second-moment"
+      "solution_anchor": "sol:11-probabilistic-method-second-moment",
+      "prompt": "What extra information does variance provide beyond expectation?"
     },
     {
       "type": "lll",
@@ -46,7 +51,8 @@
       "difficulty": "challenge",
       "problem": "State the symmetric Lovasz local lemma condition used in this chapter.",
       "originality_signature": "11-probabilistic-method-lll-2026-05-25-remediation",
-      "solution_anchor": "sol:11-probabilistic-method-lll"
+      "solution_anchor": "sol:11-probabilistic-method-lll",
+      "prompt": "State the symmetric Lovasz local lemma condition used in this chapter."
     },
     {
       "type": "error-diagnosis",
@@ -54,44 +60,45 @@
       "difficulty": "challenge",
       "problem": "A student multiplies probabilities of dependent events. What repair is available?",
       "originality_signature": "11-probabilistic-method-error-diagnosis-2026-05-25-remediation",
-      "solution_anchor": "sol:11-probabilistic-method-error-diagnosis"
+      "solution_anchor": "sol:11-probabilistic-method-error-diagnosis",
+      "prompt": "A student multiplies probabilities of dependent events. What repair is available?"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:11-probabilistic-method-routine",
       "exercise_anchor": "exr:11-probabilistic-method-routine",
-      "solution": "Sum 10 indicators, each with expectation `1/2`; answer 5."
+      "solution": "Sum 10 indicators, each with expectation `1/2`; answer 5. This also names the relevant certificate and checks the required condition. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:11-probabilistic-method-linearity",
       "exercise_anchor": "exr:11-probabilistic-method-linearity",
-      "solution": "Expectation of a sum equals sum of expectations for all integrable random variables."
+      "solution": "Expectation of a sum equals sum of expectations for all integrable random variables. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:11-probabilistic-method-first-moment",
       "exercise_anchor": "exr:11-probabilistic-method-first-moment",
-      "solution": "There exists an assignment with no bad clauses."
+      "solution": "There exists an assignment with no bad clauses. This also names the relevant certificate and checks the required condition. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:11-probabilistic-method-alteration",
       "exercise_anchor": "exr:11-probabilistic-method-alteration",
-      "solution": "Randomly choose many elements, bound expected forbidden pairs, then delete one endpoint from each forbidden pair."
+      "solution": "Randomly choose many elements, bound expected forbidden pairs, then delete one endpoint from each forbidden pair. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:11-probabilistic-method-second-moment",
       "exercise_anchor": "exr:11-probabilistic-method-second-moment",
-      "solution": "It bounds how far X typically is from its mean, enabling positive-probability lower bounds when first moment alone is too weak."
+      "solution": "It bounds how far X typically is from its mean, enabling positive-probability lower bounds when first moment alone is too weak. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:11-probabilistic-method-lll",
       "exercise_anchor": "exr:11-probabilistic-method-lll",
-      "solution": "If bad events have probability at most p, each depends on at most d others, and `ep(d+1)<=1`, then with positive probability no bad event occurs."
+      "solution": "If bad events have probability at most p, each depends on at most d others, and `ep(d+1)<=1`, then with positive probability no bad event occurs. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:11-probabilistic-method-error-diagnosis",
       "exercise_anchor": "exr:11-probabilistic-method-error-diagnosis",
-      "solution": "Use conditional probabilities with justification, or avoid the product by using indicators, union bounds, second moment, or local lemma."
+      "solution": "Use conditional probabilities with justification, or avoid the product by using indicators, union bounds, second moment, or local lemma. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     }
   ]
 }

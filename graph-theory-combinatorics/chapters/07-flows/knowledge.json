@@ -4,6 +4,42 @@
     {
       "id": "def:graph-theory-combinatorics-flows",
       "deps": []
+    },
+    {
+      "id": "def:flows-flow-network",
+      "deps": [
+        "def:graph-theory-combinatorics-flows"
+      ]
+    },
+    {
+      "id": "def:flows-capacity",
+      "deps": [
+        "def:graph-theory-combinatorics-flows"
+      ]
+    },
+    {
+      "id": "def:flows-conservation",
+      "deps": [
+        "def:graph-theory-combinatorics-flows"
+      ]
+    },
+    {
+      "id": "def:flows-residual-capacity",
+      "deps": [
+        "def:graph-theory-combinatorics-flows"
+      ]
+    },
+    {
+      "id": "def:flows-augmenting-path",
+      "deps": [
+        "def:graph-theory-combinatorics-flows"
+      ]
+    },
+    {
+      "id": "def:flows-cut-certificate",
+      "deps": [
+        "def:graph-theory-combinatorics-flows"
+      ]
     }
   ],
   "theorems": [
@@ -18,11 +54,58 @@
       "deps": [
         "def:graph-theory-combinatorics-flows"
       ]
+    },
+    {
+      "id": "thm:flows-proof-certificate",
+      "deps": [
+        "def:graph-theory-combinatorics-flows"
+      ]
+    },
+    {
+      "id": "thm:flows-procedure-certificate",
+      "deps": [
+        "def:graph-theory-combinatorics-flows"
+      ]
+    },
+    {
+      "id": "thm:flows-boundary-check",
+      "deps": [
+        "def:graph-theory-combinatorics-flows"
+      ]
+    },
+    {
+      "id": "thm:flows-source-alignment",
+      "deps": [
+        "def:graph-theory-combinatorics-flows"
+      ]
     }
   ],
   "exports": [
     "def:graph-theory-combinatorics-flows",
     "thm:graph-theory-combinatorics-flows-test",
-    "thm:graph-theory-combinatorics-flows-method"
-  ]
+    "thm:graph-theory-combinatorics-flows-method",
+    "def:flows-flow-network",
+    "def:flows-capacity",
+    "def:flows-conservation",
+    "def:flows-residual-capacity",
+    "def:flows-augmenting-path",
+    "def:flows-cut-certificate",
+    "thm:flows-proof-certificate",
+    "thm:flows-procedure-certificate",
+    "thm:flows-boundary-check",
+    "thm:flows-source-alignment"
+  ],
+  "prerequisites": [
+    "proof-and-sets",
+    "prior graph-theory-combinatorics chapters as referenced in prose"
+  ],
+  "teaching_audit_topics": [
+    "flow network",
+    "capacity",
+    "conservation",
+    "residual capacity",
+    "augmenting path",
+    "cut certificate"
+  ],
+  "source_alignment_note": "Graph theory and algorithms source notes support capacities, conservation, residual networks, augmenting paths, cuts, integrality, and matching reductions."
 }

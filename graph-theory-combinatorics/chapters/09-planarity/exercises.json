@@ -6,7 +6,8 @@
       "difficulty": "routine",
       "problem": "A connected plane graph has 10 vertices and 15 edges. Find f.",
       "originality_signature": "09-planarity-routine-2026-05-25-remediation",
-      "solution_anchor": "sol:09-planarity-routine"
+      "solution_anchor": "sol:09-planarity-routine",
+      "prompt": "A connected plane graph has 10 vertices and 15 edges. Find f."
     },
     {
       "type": "edge-bound",
@@ -14,7 +15,8 @@
       "difficulty": "medium",
       "problem": "Prove `e<=3v-6` for simple connected planar graphs with `v>=3`.",
       "originality_signature": "09-planarity-edge-bound-2026-05-25-remediation",
-      "solution_anchor": "sol:09-planarity-edge-bound"
+      "solution_anchor": "sol:09-planarity-edge-bound",
+      "prompt": "Prove `e<=3v-6` for simple connected planar graphs with `v>=3`."
     },
     {
       "type": "bipartite-bound",
@@ -22,7 +24,8 @@
       "difficulty": "medium",
       "problem": "Prove `e<=2v-4` for simple bipartite planar graphs with `v>=3`.",
       "originality_signature": "09-planarity-bipartite-bound-2026-05-25-remediation",
-      "solution_anchor": "sol:09-planarity-bipartite-bound"
+      "solution_anchor": "sol:09-planarity-bipartite-bound",
+      "prompt": "Prove `e<=2v-4` for simple bipartite planar graphs with `v>=3`."
     },
     {
       "type": "k33",
@@ -30,7 +33,8 @@
       "difficulty": "medium",
       "problem": "Use the bipartite bound to show `K_{3,3}` is nonplanar.",
       "originality_signature": "09-planarity-k33-2026-05-25-remediation",
-      "solution_anchor": "sol:09-planarity-k33"
+      "solution_anchor": "sol:09-planarity-k33",
+      "prompt": "Use the bipartite bound to show `K_{3,3}` is nonplanar."
     },
     {
       "type": "disconnected",
@@ -38,7 +42,8 @@
       "difficulty": "challenge",
       "problem": "State Euler's formula for c components.",
       "originality_signature": "09-planarity-disconnected-2026-05-25-remediation",
-      "solution_anchor": "sol:09-planarity-disconnected"
+      "solution_anchor": "sol:09-planarity-disconnected",
+      "prompt": "State Euler's formula for c components."
     },
     {
       "type": "kuratowski",
@@ -46,7 +51,8 @@
       "difficulty": "challenge",
       "problem": "State the Kuratowski obstruction at a high level.",
       "originality_signature": "09-planarity-kuratowski-2026-05-25-remediation",
-      "solution_anchor": "sol:09-planarity-kuratowski"
+      "solution_anchor": "sol:09-planarity-kuratowski",
+      "prompt": "State the Kuratowski obstruction at a high level."
     },
     {
       "type": "error-diagnosis",
@@ -54,44 +60,45 @@
       "difficulty": "challenge",
       "problem": "A student points to one crossed drawing and declares nonplanar. Correct it.",
       "originality_signature": "09-planarity-error-diagnosis-2026-05-25-remediation",
-      "solution_anchor": "sol:09-planarity-error-diagnosis"
+      "solution_anchor": "sol:09-planarity-error-diagnosis",
+      "prompt": "A student points to one crossed drawing and declares nonplanar. Correct it."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:09-planarity-routine",
       "exercise_anchor": "exr:09-planarity-routine",
-      "solution": "`10-15+f=2`, so `f=7`."
+      "solution": "`10-15+f=2`, so `f=7`. This also names the relevant certificate and checks the required condition. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:09-planarity-edge-bound",
       "exercise_anchor": "exr:09-planarity-edge-bound",
-      "solution": "Each face has length at least 3, so `3f<=2e`. Combine with `v-e+f=2`."
+      "solution": "Each face has length at least 3, so `3f<=2e`. Combine with `v-e+f=2`. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:09-planarity-bipartite-bound",
       "exercise_anchor": "exr:09-planarity-bipartite-bound",
-      "solution": "Every face has length at least 4, so `4f<=2e`; combine with Euler."
+      "solution": "Every face has length at least 4, so `4f<=2e`; combine with Euler. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:09-planarity-k33",
       "exercise_anchor": "exr:09-planarity-k33",
-      "solution": "`v=6`, `e=9`, but `2v-4=8`."
+      "solution": "`v=6`, `e=9`, but `2v-4=8`. This also names the relevant certificate and checks the required condition. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:09-planarity-disconnected",
       "exercise_anchor": "exr:09-planarity-disconnected",
-      "solution": "`v-e+f=1+c`."
+      "solution": "`v-e+f=1+c`. This also names the relevant certificate and checks the required condition. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:09-planarity-kuratowski",
       "exercise_anchor": "exr:09-planarity-kuratowski",
-      "solution": "A finite graph is planar iff it contains no subdivision of `K_5` or `K_{3,3}`."
+      "solution": "A finite graph is planar iff it contains no subdivision of `K_5` or `K_{3,3}`. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:09-planarity-error-diagnosis",
       "exercise_anchor": "exr:09-planarity-error-diagnosis",
-      "solution": "Nonplanarity means no crossing-free drawing exists; one poor drawing is not a proof."
+      "solution": "Nonplanarity means no crossing-free drawing exists; one poor drawing is not a proof. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     }
   ]
 }

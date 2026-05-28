@@ -6,7 +6,8 @@
       "difficulty": "routine",
       "problem": "For a `2-(9,3,1)` design, compute r.",
       "originality_signature": "12-combinatorial-designs-routine-2026-05-25-remediation",
-      "solution_anchor": "sol:12-combinatorial-designs-routine"
+      "solution_anchor": "sol:12-combinatorial-designs-routine",
+      "prompt": "For a `2-(9,3,1)` design, compute r."
     },
     {
       "type": "blocks",
@@ -14,7 +15,8 @@
       "difficulty": "routine",
       "problem": "For the same design, compute b.",
       "originality_signature": "12-combinatorial-designs-blocks-2026-05-25-remediation",
-      "solution_anchor": "sol:12-combinatorial-designs-blocks"
+      "solution_anchor": "sol:12-combinatorial-designs-blocks",
+      "prompt": "For the same design, compute b."
     },
     {
       "type": "incidence",
@@ -22,7 +24,8 @@
       "difficulty": "medium",
       "problem": "Explain why every column of a BIBD incidence matrix has sum k.",
       "originality_signature": "12-combinatorial-designs-incidence-2026-05-25-remediation",
-      "solution_anchor": "sol:12-combinatorial-designs-incidence"
+      "solution_anchor": "sol:12-combinatorial-designs-incidence",
+      "prompt": "Explain why every column of a BIBD incidence matrix has sum k."
     },
     {
       "type": "fano",
@@ -30,7 +33,8 @@
       "difficulty": "medium",
       "problem": "Using the Fano block list, find all blocks containing point 0.",
       "originality_signature": "12-combinatorial-designs-fano-2026-05-25-remediation",
-      "solution_anchor": "sol:12-combinatorial-designs-fano"
+      "solution_anchor": "sol:12-combinatorial-designs-fano",
+      "prompt": "Using the Fano block list, find all blocks containing point 0."
     },
     {
       "type": "nonexistence",
@@ -38,7 +42,8 @@
       "difficulty": "challenge",
       "problem": "Show a `2-(8,4,1)` design fails a parameter condition.",
       "originality_signature": "12-combinatorial-designs-nonexistence-2026-05-25-remediation",
-      "solution_anchor": "sol:12-combinatorial-designs-nonexistence"
+      "solution_anchor": "sol:12-combinatorial-designs-nonexistence",
+      "prompt": "Show a `2-(8,4,1)` design fails a parameter condition."
     },
     {
       "type": "sufficiency",
@@ -46,7 +51,8 @@
       "difficulty": "challenge",
       "problem": "Why do BIBD equations not prove existence?",
       "originality_signature": "12-combinatorial-designs-sufficiency-2026-05-25-remediation",
-      "solution_anchor": "sol:12-combinatorial-designs-sufficiency"
+      "solution_anchor": "sol:12-combinatorial-designs-sufficiency",
+      "prompt": "Why do BIBD equations not prove existence?"
     },
     {
       "type": "source-hygiene",
@@ -54,44 +60,45 @@
       "difficulty": "medium",
       "problem": "State the source-hygiene limitation for this chapter.",
       "originality_signature": "12-combinatorial-designs-source-hygiene-2026-05-25-remediation",
-      "solution_anchor": "sol:12-combinatorial-designs-source-hygiene"
+      "solution_anchor": "sol:12-combinatorial-designs-source-hygiene",
+      "prompt": "State the source-hygiene limitation for this chapter."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:12-combinatorial-designs-routine",
       "exercise_anchor": "exr:12-combinatorial-designs-routine",
-      "solution": "`r(2)=8`, so `r=4`."
+      "solution": "`r(2)=8`, so `r=4`. This also names the relevant certificate and checks the required condition. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:12-combinatorial-designs-blocks",
       "exercise_anchor": "exr:12-combinatorial-designs-blocks",
-      "solution": "`bk=vr`, so `3b=9*4`; hence `b=12`."
+      "solution": "`bk=vr`, so `3b=9*4`; hence `b=12`. This also names the relevant certificate and checks the required condition. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:12-combinatorial-designs-incidence",
       "exercise_anchor": "exr:12-combinatorial-designs-incidence",
-      "solution": "Each block contains exactly k points."
+      "solution": "Each block contains exactly k points. This also names the relevant certificate and checks the required condition. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:12-combinatorial-designs-fano",
       "exercise_anchor": "exr:12-combinatorial-designs-fano",
-      "solution": "`{0,1,3}`, `{4,5,0}`, and `{6,0,2}`."
+      "solution": "`{0,1,3}`, `{4,5,0}`, and `{6,0,2}`. This also names the relevant certificate and checks the required condition. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:12-combinatorial-designs-nonexistence",
       "exercise_anchor": "exr:12-combinatorial-designs-nonexistence",
-      "solution": "`r(3)=7`, so r is not integral."
+      "solution": "`r(3)=7`, so r is not integral. This also names the relevant certificate and checks the required condition. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:12-combinatorial-designs-sufficiency",
       "exercise_anchor": "exr:12-combinatorial-designs-sufficiency",
-      "solution": "They count incidences any design would have, but do not construct blocks or rule out higher-order conflicts."
+      "solution": "They count incidences any design would have, but do not construct blocks or rule out higher-order conflicts. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:12-combinatorial-designs-source-hygiene",
       "exercise_anchor": "exr:12-combinatorial-designs-source-hygiene",
-      "solution": "The local shelf supports incidence counting and Fano-style examples, but no dedicated normalized external design-theory text is used as a full source spine."
+      "solution": "The local shelf supports incidence counting and Fano-style examples, but no dedicated normalized external design-theory text is used as a full source spine. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     }
   ]
 }

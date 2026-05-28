@@ -4,9 +4,9 @@
     "problem": "Expected fixed points of a random permutation of n elements?",
     "setup": "Let `I_i=1` if i is fixed. Each has probability `1/n`.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the random construction data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: indicator variable, first moment, or alteration, with hypotheses visible.",
+      "Check the answer against the relevant boundary: second moment or dependence graph."
     ],
     "answer": "`E[sum I_i]=1`.",
     "check": "No independence is needed."
@@ -16,9 +16,9 @@
     "problem": "Show a graph with average degree d has an independent set of size at least `n/(2d)` for d>=1 by alteration sketch.",
     "setup": "Choose each vertex with probability `1/d`; expected chosen vertices is `n/d`; expected chosen edges is at most `n/d` up to constants.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the random construction data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: indicator variable, first moment, or alteration, with hypotheses visible.",
+      "Check the answer against the relevant boundary: second moment or dependence graph."
     ],
     "answer": "Delete one endpoint from each chosen edge to leave a large independent set after optimizing constants.",
     "check": "This illustrates alteration; sharper constants need a refined choice."
@@ -28,9 +28,9 @@
     "problem": "If expected number of monochromatic edges in a random 2-coloring is 0.7, what follows?",
     "setup": "The count is nonnegative integer-valued.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the random construction data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: indicator variable, first moment, or alteration, with hypotheses visible.",
+      "Check the answer against the relevant boundary: second moment or dependence graph."
     ],
     "answer": "Some coloring has zero monochromatic edges.",
     "check": "This is the first-moment zero criterion."
@@ -40,11 +40,35 @@
     "problem": "What must be checked before using the local lemma?",
     "setup": "Bound each bad-event probability and the number of dependent bad events.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the random construction data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: indicator variable, first moment, or alteration, with hypotheses visible.",
+      "Check the answer against the relevant boundary: second moment or dependence graph."
     ],
     "answer": "Then verify an inequality such as `ep(d+1)<=1`.",
     "check": "Rarity alone is insufficient."
+  },
+  {
+    "id": "ex:11-probabilistic-method-audit-proof",
+    "problem": "Prove that if nonnegative integer X has E[X]<1, then some outcome has X=0.",
+    "setup": "Argue by contradiction.",
+    "steps": [
+      "If every outcome had X>=1, the average would be at least 1.",
+      "This contradicts E[X]<1.",
+      "Therefore at least one outcome has no bad objects."
+    ],
+    "answer": "Some outcome has X=0.",
+    "check": "The proof is existential, not algorithmic."
+  },
+  {
+    "id": "ex:11-probabilistic-method-audit-procedure",
+    "problem": "If E[selected vertices]=40 and E[bad selected edges]<=9, certify an independent set size.",
+    "setup": "Use selected minus bad edges.",
+    "steps": [
+      "Let Y be selected vertices and Z bad selected edges.",
+      "Some outcome has Y-Z>=31.",
+      "Delete one endpoint from each bad edge."
+    ],
+    "answer": "The remaining independent set has at least 31 vertices.",
+    "check": "Overlapping deletions only improve the bound."
   }
 ]

@@ -4,6 +4,42 @@
     {
       "id": "def:graph-theory-combinatorics-graph-basics",
       "deps": []
+    },
+    {
+      "id": "def:graph-basics-vertex-edge-incidence",
+      "deps": [
+        "def:graph-theory-combinatorics-graph-basics"
+      ]
+    },
+    {
+      "id": "def:graph-basics-degree-sequence",
+      "deps": [
+        "def:graph-theory-combinatorics-graph-basics"
+      ]
+    },
+    {
+      "id": "def:graph-basics-walk-path-cycle",
+      "deps": [
+        "def:graph-theory-combinatorics-graph-basics"
+      ]
+    },
+    {
+      "id": "def:graph-basics-component",
+      "deps": [
+        "def:graph-theory-combinatorics-graph-basics"
+      ]
+    },
+    {
+      "id": "def:graph-basics-subgraph",
+      "deps": [
+        "def:graph-theory-combinatorics-graph-basics"
+      ]
+    },
+    {
+      "id": "def:graph-basics-isomorphism-invariant",
+      "deps": [
+        "def:graph-theory-combinatorics-graph-basics"
+      ]
     }
   ],
   "theorems": [
@@ -18,11 +54,58 @@
       "deps": [
         "def:graph-theory-combinatorics-graph-basics"
       ]
+    },
+    {
+      "id": "thm:graph-basics-proof-certificate",
+      "deps": [
+        "def:graph-theory-combinatorics-graph-basics"
+      ]
+    },
+    {
+      "id": "thm:graph-basics-procedure-certificate",
+      "deps": [
+        "def:graph-theory-combinatorics-graph-basics"
+      ]
+    },
+    {
+      "id": "thm:graph-basics-boundary-check",
+      "deps": [
+        "def:graph-theory-combinatorics-graph-basics"
+      ]
+    },
+    {
+      "id": "thm:graph-basics-source-alignment",
+      "deps": [
+        "def:graph-theory-combinatorics-graph-basics"
+      ]
     }
   ],
   "exports": [
     "def:graph-theory-combinatorics-graph-basics",
     "thm:graph-theory-combinatorics-graph-basics-test",
-    "thm:graph-theory-combinatorics-graph-basics-method"
-  ]
+    "thm:graph-theory-combinatorics-graph-basics-method",
+    "def:graph-basics-vertex-edge-incidence",
+    "def:graph-basics-degree-sequence",
+    "def:graph-basics-walk-path-cycle",
+    "def:graph-basics-component",
+    "def:graph-basics-subgraph",
+    "def:graph-basics-isomorphism-invariant",
+    "thm:graph-basics-proof-certificate",
+    "thm:graph-basics-procedure-certificate",
+    "thm:graph-basics-boundary-check",
+    "thm:graph-basics-source-alignment"
+  ],
+  "prerequisites": [
+    "proof-and-sets",
+    "prior graph-theory-combinatorics chapters as referenced in prose"
+  ],
+  "teaching_audit_topics": [
+    "vertex-edge incidence",
+    "degree sequence",
+    "walk/path/cycle",
+    "component",
+    "subgraph",
+    "isomorphism invariant"
+  ],
+  "source_alignment_note": "Graph theory source notes support graph data, walks, paths, cycles, degree, components, standard families, digraphs, and invariant checks."
 }

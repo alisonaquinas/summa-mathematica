@@ -111,6 +111,36 @@ Worked examples:
 >
 > **Check.** Capacity 1 enforces vertex-disjoint matching edges.
 
+## Teaching Audit Deepening
+
+The 2026-05-28 teaching audit asked this chapter to move beyond primer coverage. The examples below add one proof certificate and one procedural workflow with the checks a student must learn to perform.
+
+> [!example] Cut upper bound {#ex:07-flows-audit-proof}
+> **Problem.** Prove every s-t flow has value at most every s-t cut capacity.
+>
+> **Setup.** Sum conservation over the source side.
+>
+> **Steps.**
+> 1. Internal edges cancel.
+> 2. Only net flow crossing the cut remains.
+> 3. Each crossing edge is bounded by capacity.
+>
+> **Answer.** value(f) <= c(S,T).
+> **Check.** A cut equaling a flow value proves optimality.
+
+> [!example] Residual augmentation table {#ex:07-flows-audit-procedure}
+> **Problem.** For edges s-a:3, s-b:2, a-b:1, a-t:2, b-t:3, send max flow.
+>
+> **Setup.** Track bottlenecks and residual edges.
+>
+> **Steps.**
+> 1. Augment s-a-t by 2.
+> 2. Augment s-b-t by 2.
+> 3. Augment s-a-b-t by 1.
+>
+> **Answer.** The flow value is 5, matching the capacity out of s.
+> **Check.** No residual s-t path remains.
+
 ## Working Method
 
 1. Classify the object and the requested certificate.

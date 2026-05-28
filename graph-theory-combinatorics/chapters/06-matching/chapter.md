@@ -111,6 +111,36 @@ Worked examples:
 >
 > **Check.** This separates local blockage from optimality.
 
+## Teaching Audit Deepening
+
+The 2026-05-28 teaching audit asked this chapter to move beyond primer coverage. The examples below add one proof certificate and one procedural workflow with the checks a student must learn to perform.
+
+> [!example] Hall obstruction {#ex:06-matching-audit-proof}
+> **Problem.** Show that |N(S)|<|S| prevents a matching saturating S.
+>
+> **Setup.** A matching must send vertices of S to distinct neighbors.
+>
+> **Steps.**
+> 1. Assume a saturating matching exists.
+> 2. Restrict it to S.
+> 3. Its distinct right endpoints lie in N(S), forcing |N(S)|>=|S|.
+>
+> **Answer.** The inequality contradiction proves impossibility.
+> **Check.** This proves necessity, not sufficiency.
+
+> [!example] Augmenting-path flip {#ex:06-matching-audit-procedure}
+> **Problem.** Update matching {a1-b1,a2-b2} along path a3-b2-a2-b3.
+>
+> **Setup.** Flip matched and unmatched edges on the alternating path.
+>
+> **Steps.**
+> 1. Remove the matched path edge a2-b2.
+> 2. Add a3-b2 and a2-b3.
+> 3. Keep edges off the path.
+>
+> **Answer.** The new matching has size 3.
+> **Check.** No vertex is used twice.
+
 ## Working Method
 
 1. Classify the object and the requested certificate.

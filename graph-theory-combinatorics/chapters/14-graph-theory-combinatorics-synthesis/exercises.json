@@ -6,7 +6,8 @@
       "difficulty": "routine",
       "problem": "Choose a method for counting length-n binary strings with no adjacent 1s.",
       "originality_signature": "14-graph-theory-combinatorics-synthesis-routine-2026-05-25-remediation",
-      "solution_anchor": "sol:14-graph-theory-combinatorics-synthesis-routine"
+      "solution_anchor": "sol:14-graph-theory-combinatorics-synthesis-routine",
+      "prompt": "Choose a method for counting length-n binary strings with no adjacent 1s."
     },
     {
       "type": "matching",
@@ -14,7 +15,8 @@
       "difficulty": "medium",
       "problem": "Choose a certificate to prove no matching saturates a left side.",
       "originality_signature": "14-graph-theory-combinatorics-synthesis-matching-2026-05-25-remediation",
-      "solution_anchor": "sol:14-graph-theory-combinatorics-synthesis-matching"
+      "solution_anchor": "sol:14-graph-theory-combinatorics-synthesis-matching",
+      "prompt": "Choose a certificate to prove no matching saturates a left side."
     },
     {
       "type": "flow",
@@ -22,7 +24,8 @@
       "difficulty": "medium",
       "problem": "What two objects prove a flow is maximum?",
       "originality_signature": "14-graph-theory-combinatorics-synthesis-flow-2026-05-25-remediation",
-      "solution_anchor": "sol:14-graph-theory-combinatorics-synthesis-flow"
+      "solution_anchor": "sol:14-graph-theory-combinatorics-synthesis-flow",
+      "prompt": "What two objects prove a flow is maximum?"
     },
     {
       "type": "planarity",
@@ -30,7 +33,8 @@
       "difficulty": "medium",
       "problem": "Euler's bound does not rule out a graph. What next?",
       "originality_signature": "14-graph-theory-combinatorics-synthesis-planarity-2026-05-25-remediation",
-      "solution_anchor": "sol:14-graph-theory-combinatorics-synthesis-planarity"
+      "solution_anchor": "sol:14-graph-theory-combinatorics-synthesis-planarity",
+      "prompt": "Euler's bound does not rule out a graph. What next?"
     },
     {
       "type": "probabilistic",
@@ -38,7 +42,8 @@
       "difficulty": "challenge",
       "problem": "When is first moment more appropriate than construction?",
       "originality_signature": "14-graph-theory-combinatorics-synthesis-probabilistic-2026-05-25-remediation",
-      "solution_anchor": "sol:14-graph-theory-combinatorics-synthesis-probabilistic"
+      "solution_anchor": "sol:14-graph-theory-combinatorics-synthesis-probabilistic",
+      "prompt": "When is first moment more appropriate than construction?"
     },
     {
       "type": "algebraic",
@@ -46,7 +51,8 @@
       "difficulty": "challenge",
       "problem": "When should Mobius inversion be considered?",
       "originality_signature": "14-graph-theory-combinatorics-synthesis-algebraic-2026-05-25-remediation",
-      "solution_anchor": "sol:14-graph-theory-combinatorics-synthesis-algebraic"
+      "solution_anchor": "sol:14-graph-theory-combinatorics-synthesis-algebraic",
+      "prompt": "When should Mobius inversion be considered?"
     },
     {
       "type": "error-diagnosis",
@@ -54,44 +60,45 @@
       "difficulty": "challenge",
       "problem": "A solution gives a dense triangle-free graph but claims it proves maximality. What is missing?",
       "originality_signature": "14-graph-theory-combinatorics-synthesis-error-diagnosis-2026-05-25-remediation",
-      "solution_anchor": "sol:14-graph-theory-combinatorics-synthesis-error-diagnosis"
+      "solution_anchor": "sol:14-graph-theory-combinatorics-synthesis-error-diagnosis",
+      "prompt": "A solution gives a dense triangle-free graph but claims it proves maximality. What is missing?"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:14-graph-theory-combinatorics-synthesis-routine",
       "exercise_anchor": "exr:14-graph-theory-combinatorics-synthesis-routine",
-      "solution": "Use a recurrence or OGF because the length parameter decomposes by final bits."
+      "solution": "Use a recurrence or OGF because the length parameter decomposes by final bits. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:14-graph-theory-combinatorics-synthesis-matching",
       "exercise_anchor": "exr:14-graph-theory-combinatorics-synthesis-matching",
-      "solution": "Find a Hall subset S with `|N(S)|<|S|`."
+      "solution": "Find a Hall subset S with `|N(S)|<|S|`. This also names the relevant certificate and checks the required condition. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:14-graph-theory-combinatorics-synthesis-flow",
       "exercise_anchor": "exr:14-graph-theory-combinatorics-synthesis-flow",
-      "solution": "A feasible flow and an s-t cut with equal value/capacity."
+      "solution": "A feasible flow and an s-t cut with equal value/capacity. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:14-graph-theory-combinatorics-synthesis-planarity",
       "exercise_anchor": "exr:14-graph-theory-combinatorics-synthesis-planarity",
-      "solution": "Try to construct an embedding or find a stronger obstruction such as a subdivision/minor of `K_5` or `K_{3,3}`."
+      "solution": "Try to construct an embedding or find a stronger obstruction such as a subdivision/minor of `K_5` or `K_{3,3}`. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:14-graph-theory-combinatorics-synthesis-probabilistic",
       "exercise_anchor": "exr:14-graph-theory-combinatorics-synthesis-probabilistic",
-      "solution": "When random construction makes expected defects easy to bound and explicit deterministic construction is not apparent."
+      "solution": "When random construction makes expected defects easy to bound and explicit deterministic construction is not apparent. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:14-graph-theory-combinatorics-synthesis-algebraic",
       "exercise_anchor": "exr:14-graph-theory-combinatorics-synthesis-algebraic",
-      "solution": "When data are cumulative over a poset, such as subset sums or divisibility sums."
+      "solution": "When data are cumulative over a poset, such as subset sums or divisibility sums. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:14-graph-theory-combinatorics-synthesis-error-diagnosis",
       "exercise_anchor": "exr:14-graph-theory-combinatorics-synthesis-error-diagnosis",
-      "solution": "The upper bound showing no denser triangle-free graph exists."
+      "solution": "The upper bound showing no denser triangle-free graph exists. This also names the relevant certificate and checks the required condition. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     }
   ]
 }

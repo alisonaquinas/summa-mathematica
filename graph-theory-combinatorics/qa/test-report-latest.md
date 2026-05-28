@@ -1,6 +1,6 @@
 # Book test report — `graph-theory-combinatorics`
 
-**Generated:** 2026-05-26T14:18:15+00:00
+**Generated:** 2026-05-28T23:58:36+00:00
 
 ## Gate A (build/render)
 

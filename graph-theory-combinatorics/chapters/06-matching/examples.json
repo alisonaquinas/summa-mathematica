@@ -4,9 +4,9 @@
     "problem": "Does `x1:{y1,y2}`, `x2:{y2,y3}`, `x3:{y1,y3}` satisfy Hall?",
     "setup": "Check singletons, pairs, and all three left vertices.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the matching data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: perfect matching, Hall condition, or Hall obstruction, with hypotheses visible.",
+      "Check the answer against the relevant boundary: alternating path or augmenting path."
     ],
     "answer": "Yes; a saturating matching exists.",
     "check": "For example match `x1-y2`, `x2-y3`, `x3-y1`."
@@ -16,9 +16,9 @@
     "problem": "If `x1,x2,x3` all have neighborhood `{y1,y2}`, can X be saturated?",
     "setup": "Take `S={x1,x2,x3}`.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the matching data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: perfect matching, Hall condition, or Hall obstruction, with hypotheses visible.",
+      "Check the answer against the relevant boundary: alternating path or augmenting path."
     ],
     "answer": "No, since `|N(S)|=2<3`.",
     "check": "This is a Hall obstruction certificate."
@@ -28,9 +28,9 @@
     "problem": "In path `u1-v1-u2-v2-u3-v3`, with matching `u2v1,u3v2`, find an augmenting path.",
     "setup": "The path `u1-v1-u2-v2-u3-v3` alternates unmatched, matched, unmatched, matched, unmatched.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the matching data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: perfect matching, Hall condition, or Hall obstruction, with hypotheses visible.",
+      "Check the answer against the relevant boundary: alternating path or augmenting path."
     ],
     "answer": "Flip along it to get three matched edges.",
     "check": "Matching size increases by one."
@@ -40,11 +40,35 @@
     "problem": "Why is matching `{middle edge}` in `P_4` maximal but not maximum?",
     "setup": "No disjoint edge can be added, but the two endpoint edges form a larger matching.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the matching data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: perfect matching, Hall condition, or Hall obstruction, with hypotheses visible.",
+      "Check the answer against the relevant boundary: alternating path or augmenting path."
     ],
     "answer": "Maximal need not be maximum.",
     "check": "This separates local blockage from optimality."
+  },
+  {
+    "id": "ex:06-matching-audit-proof",
+    "problem": "Show that |N(S)|<|S| prevents a matching saturating S.",
+    "setup": "A matching must send vertices of S to distinct neighbors.",
+    "steps": [
+      "Assume a saturating matching exists.",
+      "Restrict it to S.",
+      "Its distinct right endpoints lie in N(S), forcing |N(S)|>=|S|."
+    ],
+    "answer": "The inequality contradiction proves impossibility.",
+    "check": "This proves necessity, not sufficiency."
+  },
+  {
+    "id": "ex:06-matching-audit-procedure",
+    "problem": "Update matching {a1-b1,a2-b2} along path a3-b2-a2-b3.",
+    "setup": "Flip matched and unmatched edges on the alternating path.",
+    "steps": [
+      "Remove the matched path edge a2-b2.",
+      "Add a3-b2 and a2-b3.",
+      "Keep edges off the path."
+    ],
+    "answer": "The new matching has size 3.",
+    "check": "No vertex is used twice."
   }
 ]

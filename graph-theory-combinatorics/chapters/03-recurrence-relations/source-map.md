@@ -1,7 +1,21 @@
 # Source Map
 
-- Manifest source for Gate E: `graph-theory-combinatorics-repo-derived` section 3.
-- Source-backed teaching alignment: Wilf Ch. 1 and Stanley EC1 rational generating functions support recurrence-to-series workflows and coefficient checks.
-- Rights status: clean-room synthesis. No restricted source prose was copied into the chapter, examples, or solutions.
-- Normalized external-cache status: no chapter text is derived from external normalized caches. Local external PDFs are used only through repo source notes and high-level source maps unless a legally usable cache is later added.
-- Remediation status: expanded from mini-lesson to chapter-scale teaching with corrected proof logic, more worked examples, richer exercises, and explicit boundary warnings.
+## Manifest Source
+
+- Gate E source key: `graph-theory-combinatorics-repo-derived` section 3.
+- Chapter role: clean-room teaching chapter for Recurrence Relations.
+- Source hygiene: no restricted external prose, examples, tables, or exercises are copied into this chapter.
+
+## Chapter-Specific Alignment
+
+| Topic cluster | Alignment evidence | Teaching use |
+| --- | --- | --- |
+| recurrence order, initial window, characteristic equation | Combinatorics source notes support recurrences as enumeration tools with characteristic equations, generating functions, and initial-window verification. | Definitions, theorem statements, and proof examples are clean-room reconstructions from standard mathematical knowledge and repo source notes. |
+| repeated root, nonhomogeneous term, OGF verification | `docs/summa-graph-theory-combinatorics-source-notes.md` and the parent graph/combinatorics source notes document the allowed boundary references. | The chapter uses these as scope controls, not as copied source text. |
+
+## 2026-05-28 Teaching Audit Repair
+
+- Replaced generic example-sidecar scaffolds with Recurrence Relations-specific worked steps.
+- Added proof and procedure examples in `chapter.md` and `examples.json`.
+- Expanded `knowledge.json` with load-bearing concepts, theorem dependencies, transfer prerequisites, and source-alignment notes.
+- Remaining source-cache boundary: the only normalized Summa-family text cache is the repo-derived companion; external PDFs remain boundary references through source notes.

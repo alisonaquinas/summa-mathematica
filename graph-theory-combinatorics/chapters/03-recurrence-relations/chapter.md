@@ -100,6 +100,36 @@ Worked examples:
 >
 > **Check.** Coefficient extraction gives `a_n=3*2^n`.
 
+## Teaching Audit Deepening
+
+The 2026-05-28 teaching audit asked this chapter to move beyond primer coverage. The examples below add one proof certificate and one procedural workflow with the checks a student must learn to perform.
+
+> [!example] Repeated-root check {#ex:03-recurrence-relations-audit-proof}
+> **Problem.** Verify that (c+dn)r^n solves a recurrence with repeated root r.
+>
+> **Setup.** Substitute the shifted terms into a_n - 2r a_{n-1} + r^2 a_{n-2}.
+>
+> **Steps.**
+> 1. Write the n, n-1, and n-2 terms.
+> 2. Factor out r^n.
+> 3. Collect constants and n terms and see both cancel.
+>
+> **Answer.** Both r^n and n r^n belong in the solution family.
+> **Check.** The check uses the recurrence, not pattern matching.
+
+> [!example] Nonhomogeneous solve {#ex:03-recurrence-relations-audit-procedure}
+> **Problem.** Solve a_n=2a_{n-1}+3 with a_0=1.
+>
+> **Setup.** Use a constant particular solution plus the homogeneous solution.
+>
+> **Steps.**
+> 1. Solve A=2A+3 to get A=-3.
+> 2. Add C2^n for the homogeneous part.
+> 3. Use a_0=1 to get C=4.
+>
+> **Answer.** a_n=4*2^n-3.
+> **Check.** Substitution verifies the closed form.
+
 ## Working Method
 
 1. Classify the object and the requested certificate.

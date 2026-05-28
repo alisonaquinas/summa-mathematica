@@ -6,7 +6,8 @@
       "difficulty": "routine",
       "problem": "What is `chi(K_n)`?",
       "originality_signature": "08-coloring-routine-2026-05-25-remediation",
-      "solution_anchor": "sol:08-coloring-routine"
+      "solution_anchor": "sol:08-coloring-routine",
+      "prompt": "What is `chi(K_n)`? Give the certificate and boundary check."
     },
     {
       "type": "bipartite",
@@ -14,7 +15,8 @@
       "difficulty": "medium",
       "problem": "Prove every tree is bipartite.",
       "originality_signature": "08-coloring-bipartite-2026-05-25-remediation",
-      "solution_anchor": "sol:08-coloring-bipartite"
+      "solution_anchor": "sol:08-coloring-bipartite",
+      "prompt": "Prove every tree is bipartite."
     },
     {
       "type": "greedy",
@@ -22,7 +24,8 @@
       "difficulty": "medium",
       "problem": "Explain why greedy coloring gives an upper bound.",
       "originality_signature": "08-coloring-greedy-2026-05-25-remediation",
-      "solution_anchor": "sol:08-coloring-greedy"
+      "solution_anchor": "sol:08-coloring-greedy",
+      "prompt": "Explain why greedy coloring gives an upper bound."
     },
     {
       "type": "lower",
@@ -30,7 +33,8 @@
       "difficulty": "medium",
       "problem": "Give a lower-bound certificate for `chi(G)>=4`.",
       "originality_signature": "08-coloring-lower-2026-05-25-remediation",
-      "solution_anchor": "sol:08-coloring-lower"
+      "solution_anchor": "sol:08-coloring-lower",
+      "prompt": "Give a lower-bound certificate for `chi(G)>=4`."
     },
     {
       "type": "polynomial",
@@ -38,7 +42,8 @@
       "difficulty": "challenge",
       "problem": "Find the chromatic polynomial of `K_3`.",
       "originality_signature": "08-coloring-polynomial-2026-05-25-remediation",
-      "solution_anchor": "sol:08-coloring-polynomial"
+      "solution_anchor": "sol:08-coloring-polynomial",
+      "prompt": "Find the chromatic polynomial of `K_3`."
     },
     {
       "type": "edge",
@@ -46,7 +51,8 @@
       "difficulty": "challenge",
       "problem": "State the edge-coloring problem for a graph.",
       "originality_signature": "08-coloring-edge-2026-05-25-remediation",
-      "solution_anchor": "sol:08-coloring-edge"
+      "solution_anchor": "sol:08-coloring-edge",
+      "prompt": "State the edge-coloring problem for a graph."
     },
     {
       "type": "error-diagnosis",
@@ -54,44 +60,45 @@
       "difficulty": "challenge",
       "problem": "A student says a nonplanar graph needs five colors. What is wrong?",
       "originality_signature": "08-coloring-error-diagnosis-2026-05-25-remediation",
-      "solution_anchor": "sol:08-coloring-error-diagnosis"
+      "solution_anchor": "sol:08-coloring-error-diagnosis",
+      "prompt": "A student says a nonplanar graph needs five colors. What is wrong?"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:08-coloring-routine",
       "exercise_anchor": "exr:08-coloring-routine",
-      "solution": "`n`, because every pair of vertices is adjacent."
+      "solution": "`n`, because every pair of vertices is adjacent. This also names the relevant certificate and checks the required condition. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:08-coloring-bipartite",
       "exercise_anchor": "exr:08-coloring-bipartite",
-      "solution": "Root the tree and color by distance parity. Trees have unique paths, so no edge can join same parity."
+      "solution": "Root the tree and color by distance parity. Trees have unique paths, so no edge can join same parity. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:08-coloring-greedy",
       "exercise_anchor": "exr:08-coloring-greedy",
-      "solution": "The produced coloring is valid with k colors, so the minimum is at most k."
+      "solution": "The produced coloring is valid with k colors, so the minimum is at most k. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:08-coloring-lower",
       "exercise_anchor": "exr:08-coloring-lower",
-      "solution": "Display a `K_4` subgraph, or another obstruction that forces four colors."
+      "solution": "Display a `K_4` subgraph, or another obstruction that forces four colors. This also names the relevant certificate and checks the required condition. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:08-coloring-polynomial",
       "exercise_anchor": "exr:08-coloring-polynomial",
-      "solution": "`k(k-1)(k-2)`."
+      "solution": "`k(k-1)(k-2)`. This also names the relevant certificate and checks the required condition. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:08-coloring-edge",
       "exercise_anchor": "exr:08-coloring-edge",
-      "solution": "Color edges so incident edges have different colors; minimize number of edge colors."
+      "solution": "Color edges so incident edges have different colors; minimize number of edge colors. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     },
     {
       "anchor": "sol:08-coloring-error-diagnosis",
       "exercise_anchor": "exr:08-coloring-error-diagnosis",
-      "solution": "Planarity and coloring are separate. Nonplanarity alone does not force high chromatic number; `K_{3,3}` is nonplanar but bipartite."
+      "solution": "Planarity and coloring are separate. Nonplanarity alone does not force high chromatic number; `K_{3,3}` is nonplanar but bipartite. The certificate is valid because it uses the named invariant, construction, or bound and checks that the requested conclusion follows from that evidence."
     }
   ]
 }

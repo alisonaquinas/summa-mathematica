@@ -124,6 +124,36 @@ Worked examples:
 >
 > **Check.** For one fixed n, direct stars-and-bars also works.
 
+## Teaching Audit Deepening
+
+The 2026-05-28 teaching audit asked this chapter to move beyond primer coverage. The examples below add one proof certificate and one procedural workflow with the checks a student must learn to perform.
+
+> [!example] Flow cut certifies matching {#ex:14-graph-theory-combinatorics-synthesis-audit-proof}
+> **Problem.** Explain why a max-flow cut certifies a maximum bipartite matching.
+>
+> **Setup.** Use the standard unit-capacity matching reduction.
+>
+> **Steps.**
+> 1. Integral flows correspond to matchings.
+> 2. Matchings correspond to integral flows.
+> 3. A cut of equal value proves no larger flow or matching exists.
+>
+> **Answer.** The matching size, flow value, and cut certificate agree.
+> **Check.** Unit capacities and integrality are essential.
+
+> [!example] Capstone method choice {#ex:14-graph-theory-combinatorics-synthesis-audit-procedure}
+> **Problem.** A problem asks for the largest number of triangle-free edges and an example. Choose methods.
+>
+> **Setup.** The wording asks for optimum plus witness.
+>
+> **Steps.**
+> 1. Identify the forbidden subgraph K_3.
+> 2. Use Mantel for the upper bound.
+> 3. Use a balanced complete bipartite graph for the construction.
+>
+> **Answer.** The solution needs both theorem and construction.
+> **Check.** A probabilistic example would not give the exact optimum.
+
 ## Working Method
 
 1. Classify the object and the requested certificate.

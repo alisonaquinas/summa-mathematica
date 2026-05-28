@@ -4,9 +4,9 @@
     "problem": "Use Euler's bound on `K_5`.",
     "setup": "`v=5`, `e=10`; a simple planar graph would need `e<=3v-6=9`.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the planar graph data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: plane embedding, face, or Euler formula, with hypotheses visible.",
+      "Check the answer against the relevant boundary: edge bound or Kuratowski boundary."
     ],
     "answer": "`K_5` is nonplanar.",
     "check": "The edge bound is enough here."
@@ -16,9 +16,9 @@
     "problem": "Use the triangle-free planar bound on `K_{3,3}`.",
     "setup": "`v=6`, `e=9`; triangle-free planar would need `e<=2v-4=8`.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the planar graph data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: plane embedding, face, or Euler formula, with hypotheses visible.",
+      "Check the answer against the relevant boundary: edge bound or Kuratowski boundary."
     ],
     "answer": "`K_{3,3}` is nonplanar.",
     "check": "Bipartite graphs have no odd cycles, hence no triangles."
@@ -28,9 +28,9 @@
     "problem": "A connected plane graph has `v=8`, `e=11`. How many faces?",
     "setup": "Use `v-e+f=2`.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the planar graph data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: plane embedding, face, or Euler formula, with hypotheses visible.",
+      "Check the answer against the relevant boundary: edge bound or Kuratowski boundary."
     ],
     "answer": "`f=5`.",
     "check": "Connectedness is included."
@@ -40,11 +40,35 @@
     "problem": "A graph has `v=6`, `e=8`. Is it planar?",
     "setup": "The simple Euler bound gives `8<=12`, so no obstruction.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the planar graph data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: plane embedding, face, or Euler formula, with hypotheses visible.",
+      "Check the answer against the relevant boundary: edge bound or Kuratowski boundary."
     ],
     "answer": "The bound alone does not decide.",
     "check": "Need an embedding or a stronger obstruction."
+  },
+  {
+    "id": "ex:09-planarity-audit-proof",
+    "problem": "Prove that a simple connected planar graph with v>=3 has e<=3v-6.",
+    "setup": "Use Euler formula and face-edge incidence.",
+    "steps": [
+      "Every face has length at least 3.",
+      "Thus 3f<=2e.",
+      "Combine with v-e+f=2 and rearrange."
+    ],
+    "answer": "e<=3v-6.",
+    "check": "The simple-graph hypothesis prevents length-2 faces."
+  },
+  {
+    "id": "ex:09-planarity-audit-procedure",
+    "problem": "Explain why K_3,3 needs the triangle-free bound.",
+    "setup": "The ordinary planar bound is too weak.",
+    "steps": [
+      "Record v=6 and e=9.",
+      "The bound e<=3v-6 gives 9<=12.",
+      "Use bipartiteness to apply e<=2v-4=8."
+    ],
+    "answer": "K_3,3 is nonplanar because 9>8.",
+    "check": "The certificate is an obstruction, not a drawing."
   }
 ]

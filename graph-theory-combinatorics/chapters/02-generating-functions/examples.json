@@ -4,9 +4,9 @@
     "problem": "Find `[x^9] 1/(1-x)^4`.",
     "setup": "Use the weak-composition OGF with four parts.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the ordinary generating function data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: coefficient extraction, convolution, or recurrence encoding, with hypotheses visible.",
+      "Check the answer against the relevant boundary: exponential generating function or formal series boundary."
     ],
     "answer": "The coefficient is `binomial(12,3)=220`.",
     "check": "It counts four nonnegative parts summing to 9."
@@ -16,9 +16,9 @@
     "problem": "How many ways split weight 6 into a red part counted by `a_i=i+1` and blue part counted by `b_j=1`?",
     "setup": "Use the product coefficient `sum_{i=0}^6 (i+1)`.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the ordinary generating function data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: coefficient extraction, convolution, or recurrence encoding, with hypotheses visible.",
+      "Check the answer against the relevant boundary: exponential generating function or formal series boundary."
     ],
     "answer": "The answer is 28.",
     "check": "The index split is ordered: red size first, blue size second."
@@ -28,9 +28,9 @@
     "problem": "Solve `a_n=a_{n-1}+1`, `a_0=2`, by OGF.",
     "setup": "Let `A=sum a_n x^n`. Then `A-2=xA+x/(1-x)`.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the ordinary generating function data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: coefficient extraction, convolution, or recurrence encoding, with hypotheses visible.",
+      "Check the answer against the relevant boundary: exponential generating function or formal series boundary."
     ],
     "answer": "Thus `A=2/(1-x)+x/(1-x)^2`, so `a_n=n+2`.",
     "check": "Check small values: 2,3,4."
@@ -40,11 +40,35 @@
     "problem": "Which generating function suits labelled sets of labelled blocks?",
     "setup": "Labels must be split among blocks; ordinary multiplication would not account for label choices.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the ordinary generating function data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: coefficient extraction, convolution, or recurrence encoding, with hypotheses visible.",
+      "Check the answer against the relevant boundary: exponential generating function or formal series boundary."
     ],
     "answer": "Use an EGF model.",
     "check": "This is a modeling decision before algebra."
+  },
+  {
+    "id": "ex:02-generating-functions-audit-proof",
+    "problem": "Prove that the coefficient of x^n in A(x)B(x) is sum a_i b_{n-i}.",
+    "setup": "Multiply formal series and group by total exponent.",
+    "steps": [
+      "Expand all term pairs.",
+      "Keep exactly pairs with exponents adding to n.",
+      "Rename the second exponent as n-i."
+    ],
+    "answer": "The coefficient is the convolution sum.",
+    "check": "For n=0 only the constant terms contribute."
+  },
+  {
+    "id": "ex:02-generating-functions-audit-procedure",
+    "problem": "Count perfect matchings on 2m labelled points with an EGF.",
+    "setup": "A matching is a set of unordered labelled pairs.",
+    "steps": [
+      "Use x^2/2! for one pair.",
+      "Use exp(x^2/2) for a set of pairs.",
+      "Extract the x^(2m) coefficient and multiply by (2m)!."
+    ],
+    "answer": "The count is (2m)!/(2^m m!), with zero for odd sizes.",
+    "check": "For four labelled points the formula gives 3."
   }
 ]

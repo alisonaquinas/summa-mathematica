@@ -4,9 +4,9 @@
     "problem": "Verify Fano parameters.",
     "setup": "Use `v=7`, `k=3`, `lambda=1`.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the incidence structure data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: block, BIBD parameter, or replication number, with hypotheses visible.",
+      "Check the answer against the relevant boundary: pair count or incidence matrix."
     ],
     "answer": "`r(k-1)=6`, so `r=3`; `bk=vr` gives `b=7`.",
     "check": "Matches the Fano plane."
@@ -16,9 +16,9 @@
     "problem": "Can a `2-(6,3,1)` design exist?",
     "setup": "`r(k-1)=lambda(v-1)` gives `2r=5`.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the incidence structure data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: block, BIBD parameter, or replication number, with hypotheses visible.",
+      "Check the answer against the relevant boundary: pair count or incidence matrix."
     ],
     "answer": "No, r is not integral.",
     "check": "Parameter failure proves nonexistence."
@@ -28,9 +28,9 @@
     "problem": "What does a row sum in the incidence matrix count?",
     "setup": "Rows are points and columns are blocks.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the incidence structure data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: block, BIBD parameter, or replication number, with hypotheses visible.",
+      "Check the answer against the relevant boundary: pair count or incidence matrix."
     ],
     "answer": "A row sum is the number of blocks containing that point, r.",
     "check": "Column sums are block sizes k."
@@ -40,11 +40,35 @@
     "problem": "If parameters are integral, does a design exist?",
     "setup": "No general sufficiency follows from the two equations.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the incidence structure data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: block, BIBD parameter, or replication number, with hypotheses visible.",
+      "Check the answer against the relevant boundary: pair count or incidence matrix."
     ],
     "answer": "Further construction or nonexistence theory is needed.",
     "check": "Necessary is not sufficient."
+  },
+  {
+    "id": "ex:12-combinatorial-designs-audit-proof",
+    "problem": "Derive vr=bk and lambda(v-1)=r(k-1).",
+    "setup": "Count incidences globally and around a fixed point.",
+    "steps": [
+      "Count point-block incidences as vr and bk.",
+      "Fix a point p.",
+      "Count pairs (q,B) with p and q in B in two ways."
+    ],
+    "answer": "vr=bk and lambda(v-1)=r(k-1).",
+    "check": "These are necessary, not sufficient."
+  },
+  {
+    "id": "ex:12-combinatorial-designs-audit-procedure",
+    "problem": "Verify lambda=1 for a seven-block Fano plane list.",
+    "setup": "Expand each 3-point block into unordered pairs.",
+    "steps": [
+      "Each block contributes three pairs.",
+      "Seven blocks produce 21 pair occurrences.",
+      "Check that the 21 pairs are distinct."
+    ],
+    "answer": "Every pair occurs exactly once.",
+    "check": "The count alone is insufficient without the no-repeat check."
   }
 ]

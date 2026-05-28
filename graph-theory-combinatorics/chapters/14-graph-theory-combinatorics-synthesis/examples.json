@@ -4,9 +4,9 @@
     "problem": "Problem: maximize edges in a triangle-free graph.",
     "setup": "Need both lower and upper bounds.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the method selection data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: certificate type, model transfer, or matching-to-flow transfer, with hypotheses visible.",
+      "Check the answer against the relevant boundary: extremal contrast or capstone verification."
     ],
     "answer": "Use `K_{floor n/2,ceil n/2}` for lower bound and Mantel proof for upper bound.",
     "check": "One side alone is incomplete."
@@ -16,9 +16,9 @@
     "problem": "Problem: prove `chi(C_5)=3`.",
     "setup": "Need upper and lower certificates.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the method selection data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: certificate type, model transfer, or matching-to-flow transfer, with hypotheses visible.",
+      "Check the answer against the relevant boundary: extremal contrast or capstone verification."
     ],
     "answer": "Display a 3-coloring and cite odd cycle for non-bipartite lower bound.",
     "check": "Certificates match."
@@ -28,9 +28,9 @@
     "problem": "Problem: find largest bipartite matching.",
     "setup": "Optimization with dual certificate.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the method selection data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: certificate type, model transfer, or matching-to-flow transfer, with hypotheses visible.",
+      "Check the answer against the relevant boundary: extremal contrast or capstone verification."
     ],
     "answer": "Use augmenting paths or max flow, then Hall/cover/cut certificate.",
     "check": "A maximal matching alone may fail."
@@ -40,11 +40,35 @@
     "problem": "Problem: count solutions to `a+b+c=n` for variable n.",
     "setup": "Parameter n suggests a generating function.",
     "steps": [
-      "Name the object and certificate type.",
-      "Apply the specific theorem, construction, or counting model.",
-      "Check the result against a boundary case or obstruction."
+      "Identify the method selection data and the requested certificate before computing.",
+      "Apply the chapter-specific tool: certificate type, model transfer, or matching-to-flow transfer, with hypotheses visible.",
+      "Check the answer against the relevant boundary: extremal contrast or capstone verification."
     ],
     "answer": "Use `(1-x)^{-3}` and extract `binomial(n+2,2)`.",
     "check": "For one fixed n, direct stars-and-bars also works."
+  },
+  {
+    "id": "ex:14-graph-theory-combinatorics-synthesis-audit-proof",
+    "problem": "Explain why a max-flow cut certifies a maximum bipartite matching.",
+    "setup": "Use the standard unit-capacity matching reduction.",
+    "steps": [
+      "Integral flows correspond to matchings.",
+      "Matchings correspond to integral flows.",
+      "A cut of equal value proves no larger flow or matching exists."
+    ],
+    "answer": "The matching size, flow value, and cut certificate agree.",
+    "check": "Unit capacities and integrality are essential."
+  },
+  {
+    "id": "ex:14-graph-theory-combinatorics-synthesis-audit-procedure",
+    "problem": "A problem asks for the largest number of triangle-free edges and an example. Choose methods.",
+    "setup": "The wording asks for optimum plus witness.",
+    "steps": [
+      "Identify the forbidden subgraph K_3.",
+      "Use Mantel for the upper bound.",
+      "Use a balanced complete bipartite graph for the construction."
+    ],
+    "answer": "The solution needs both theorem and construction.",
+    "check": "A probabilistic example would not give the exact optimum."
   }
 ]

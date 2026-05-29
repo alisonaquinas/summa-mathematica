@@ -1,7 +1,7 @@
 # Aquinas Style QA: Algebraic Geometry Synthesis
 
-- Status: planned stub.
+- Status: first-pass generated draft.
 - Question present: yes.
-- Objection/on-the-contrary/full replies: deferred until replacement authoring.
-- Definitions and theorem anchors: present as planning anchors.
-- Chapter-specific next step: replace routing scaffold with worked Algebraic Geometry examples, proof routes, and exercises.
+- Definitions and theorem anchors: present.
+- Worked example queue: present.
+- Chapter-specific next step: add source-specific worked Algebraic Geometry examples, proof routes, and exercise solutions.

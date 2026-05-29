@@ -5,7 +5,7 @@
 - `docs/differential-geometry-source-notes.md`
 - `sources/differential-geometry/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `immersions` maps to `docs/differential-geometry-source-notes.md` and `sources/differential-geometry/`.
 - `submersions` maps to `docs/differential-geometry-source-notes.md` and `sources/differential-geometry/`.

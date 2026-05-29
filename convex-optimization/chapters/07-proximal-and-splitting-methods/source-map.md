@@ -5,7 +5,7 @@
 - `docs/convex-optimization-source-notes.md`
 - `sources/convex-optimization/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `prox operators` maps to `docs/convex-optimization-source-notes.md` and `sources/convex-optimization/`.
 - `projected gradient` maps to `docs/convex-optimization-source-notes.md` and `sources/convex-optimization/`.

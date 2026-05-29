@@ -1,68 +1,68 @@
 book: computational-imaging
-status: planned
+status: drafted
 chapters:
 - chapter: 01-imaging-models
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 02-radon-transform-and-sinograms
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 03-fourier-slice-and-fbp
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 04-ct-system-geometries
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 05-statistical-ct
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 06-emission-tomography
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 07-regularization
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 08-optimization-transfer
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 09-resolution-and-noise
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 10-mr-and-fourier-sample-reconstruction
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 11-computational-imaging-synthesis
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route

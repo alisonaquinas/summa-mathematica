@@ -5,7 +5,7 @@
 - `docs/cryptography-source-notes.md`
 - `sources/cryptography/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `perfect secrecy` maps to `docs/cryptography-source-notes.md` and `sources/cryptography/`.
 - `PRGs` maps to `docs/cryptography-source-notes.md` and `sources/cryptography/`.

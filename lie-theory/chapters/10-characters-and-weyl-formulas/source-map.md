@@ -5,7 +5,7 @@
 - `docs/lie-theory-source-notes.md`
 - `sources/lie-theory/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `Weyl integration` maps to `docs/lie-theory-source-notes.md` and `sources/lie-theory/`.
 - `character formula` maps to `docs/lie-theory-source-notes.md` and `sources/lie-theory/`.

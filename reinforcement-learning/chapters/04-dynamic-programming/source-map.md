@@ -5,7 +5,7 @@
 - `docs/reinforcement-learning-source-notes.md`
 - `sources/reinforcement-learning/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `policy evaluation` maps to `docs/reinforcement-learning-source-notes.md` and `sources/reinforcement-learning/`.
 - `value iteration` maps to `docs/reinforcement-learning-source-notes.md` and `sources/reinforcement-learning/`.

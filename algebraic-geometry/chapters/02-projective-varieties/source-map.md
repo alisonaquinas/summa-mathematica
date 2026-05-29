@@ -5,7 +5,7 @@
 - `docs/algebraic-geometry-source-notes.md`
 - `sources/algebraic-geometry/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `homogeneous coordinates` maps to `docs/algebraic-geometry-source-notes.md` and `sources/algebraic-geometry/`.
 - `projective closure` maps to `docs/algebraic-geometry-source-notes.md` and `sources/algebraic-geometry/`.

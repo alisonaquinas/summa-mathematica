@@ -5,7 +5,7 @@
 - `docs/lie-theory-source-notes.md`
 - `sources/lie-theory/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `derived series` maps to `docs/lie-theory-source-notes.md` and `sources/lie-theory/`.
 - `Engel theorem` maps to `docs/lie-theory-source-notes.md` and `sources/lie-theory/`.

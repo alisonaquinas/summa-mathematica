@@ -5,7 +5,7 @@
 - `docs/commutative-algebra-source-notes.md`
 - `sources/commutative-algebra/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `multiplicative sets` maps to `docs/commutative-algebra-source-notes.md` and `sources/commutative-algebra/`.
 - `local rings` maps to `docs/commutative-algebra-source-notes.md` and `sources/commutative-algebra/`.

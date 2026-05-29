@@ -5,7 +5,7 @@
 - `docs/mathematical-physics-source-notes.md`
 - `sources/mathematical-physics/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `CCR` maps to `docs/mathematical-physics-source-notes.md` and `sources/mathematical-physics/`.
 - `Stone-von Neumann` maps to `docs/mathematical-physics-source-notes.md` and `sources/mathematical-physics/`.

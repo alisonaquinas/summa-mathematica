@@ -15,57 +15,57 @@
     {
       "id": "01-convex-sets",
       "title": "Convex Sets",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "02-convex-functions",
       "title": "Convex Functions",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "03-convex-problems",
       "title": "Convex Problems",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "04-duality",
       "title": "Duality",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "05-kkt-conditions",
       "title": "KKT Conditions",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "06-gradient-and-subgradient-methods",
       "title": "Gradient And Subgradient Methods",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "07-proximal-and-splitting-methods",
       "title": "Proximal And Splitting Methods",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "08-newton-and-interior-point-methods",
       "title": "Newton And Interior Point Methods",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "09-applications",
       "title": "Applications",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "10-online-and-stochastic-optimization",
       "title": "Online And Stochastic Optimization",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "11-convex-optimization-synthesis",
       "title": "Convex Optimization Synthesis",
-      "status": "planned"
+      "status": "drafted"
     }
   ],
   "originality": {

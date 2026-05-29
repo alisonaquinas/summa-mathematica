@@ -5,7 +5,7 @@
 - `docs/reinforcement-learning-source-notes.md`
 - `sources/reinforcement-learning/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `Monte Carlo` maps to `docs/reinforcement-learning-source-notes.md` and `sources/reinforcement-learning/`.
 - `TD(0)` maps to `docs/reinforcement-learning-source-notes.md` and `sources/reinforcement-learning/`.

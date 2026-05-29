@@ -5,7 +5,7 @@
 - `docs/commutative-algebra-source-notes.md`
 - `sources/commutative-algebra/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `Tor` maps to `docs/commutative-algebra-source-notes.md` and `sources/commutative-algebra/`.
 - `Ext` maps to `docs/commutative-algebra-source-notes.md` and `sources/commutative-algebra/`.

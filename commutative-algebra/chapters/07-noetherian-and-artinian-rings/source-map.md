@@ -5,7 +5,7 @@
 - `docs/commutative-algebra-source-notes.md`
 - `sources/commutative-algebra/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `chain conditions` maps to `docs/commutative-algebra-source-notes.md` and `sources/commutative-algebra/`.
 - `Hilbert basis theorem` maps to `docs/commutative-algebra-source-notes.md` and `sources/commutative-algebra/`.

@@ -5,7 +5,7 @@
 - `docs/lie-theory-source-notes.md`
 - `sources/lie-theory/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `Haar measure` maps to `docs/lie-theory-source-notes.md` and `sources/lie-theory/`.
 - `maximal tori` maps to `docs/lie-theory-source-notes.md` and `sources/lie-theory/`.

@@ -1,74 +1,74 @@
 book: commutative-algebra
-status: planned
+status: drafted
 chapters:
 - chapter: 01-rings-and-ideals
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 02-modules-and-exactness
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 03-localization
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 04-tensor-products-and-flatness
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 05-primary-decomposition
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 06-integral-extensions
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 07-noetherian-and-artinian-rings
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 08-dimension-theory
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 09-completions
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 10-spec-and-zariski-topology
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 11-homological-preview
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 12-commutative-algebra-synthesis
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route

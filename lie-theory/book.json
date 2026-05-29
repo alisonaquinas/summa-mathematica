@@ -15,62 +15,62 @@
     {
       "id": "01-matrix-lie-groups",
       "title": "Matrix Lie Groups",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "02-exponential-map-and-bch",
       "title": "Exponential Map And BCH",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "03-lie-algebras",
       "title": "Lie Algebras",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "04-solvable-nilpotent-semisimple",
       "title": "Solvable Nilpotent Semisimple",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "05-representations",
       "title": "Representations",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "06-sl2-and-highest-weights",
       "title": "SL2 And Highest Weights",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "07-root-systems",
       "title": "Root Systems",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "08-dynkin-classification",
       "title": "Dynkin Classification",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "09-compact-lie-groups",
       "title": "Compact Lie Groups",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "10-characters-and-weyl-formulas",
       "title": "Characters And Weyl Formulas",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "11-noncompact-and-advanced-routes",
       "title": "Noncompact And Advanced Routes",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "12-lie-theory-synthesis",
       "title": "Lie Theory Synthesis",
-      "status": "planned"
+      "status": "drafted"
     }
   ],
   "originality": {

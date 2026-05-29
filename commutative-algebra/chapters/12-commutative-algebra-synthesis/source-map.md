@@ -5,7 +5,7 @@
 - `docs/commutative-algebra-source-notes.md`
 - `sources/commutative-algebra/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `local-to-global routing` maps to `docs/commutative-algebra-source-notes.md` and `sources/commutative-algebra/`.
 - `algebra-geometry bridge` maps to `docs/commutative-algebra-source-notes.md` and `sources/commutative-algebra/`.

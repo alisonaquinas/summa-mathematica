@@ -5,7 +5,7 @@
 - `docs/cryptography-source-notes.md`
 - `sources/cryptography/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `AEAD` maps to `docs/cryptography-source-notes.md` and `sources/cryptography/`.
 - `composition` maps to `docs/cryptography-source-notes.md` and `sources/cryptography/`.

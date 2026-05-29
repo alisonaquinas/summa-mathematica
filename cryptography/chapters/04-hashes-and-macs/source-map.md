@@ -5,7 +5,7 @@
 - `docs/cryptography-source-notes.md`
 - `sources/cryptography/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `collision resistance` maps to `docs/cryptography-source-notes.md` and `sources/cryptography/`.
 - `MACs` maps to `docs/cryptography-source-notes.md` and `sources/cryptography/`.

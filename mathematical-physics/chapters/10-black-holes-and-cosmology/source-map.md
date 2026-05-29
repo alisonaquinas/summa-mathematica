@@ -5,7 +5,7 @@
 - `docs/mathematical-physics-source-notes.md`
 - `sources/mathematical-physics/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `Schwarzschild` maps to `docs/mathematical-physics-source-notes.md` and `sources/mathematical-physics/`.
 - `FLRW` maps to `docs/mathematical-physics-source-notes.md` and `sources/mathematical-physics/`.

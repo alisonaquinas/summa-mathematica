@@ -1,6 +1,6 @@
 # Book test report — `differential-geometry`
 
-**Generated:** 2026-05-29T15:53:26+00:00
+**Generated:** 2026-05-29T15:58:40+00:00
 
 ## Gate A (build/render)
 

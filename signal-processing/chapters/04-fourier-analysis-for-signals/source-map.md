@@ -5,7 +5,7 @@
 - `docs/signal-processing-source-notes.md`
 - `sources/signal-processing/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `DTFT` maps to `docs/signal-processing-source-notes.md` and `sources/signal-processing/`.
 - `DFT` maps to `docs/signal-processing-source-notes.md` and `sources/signal-processing/`.

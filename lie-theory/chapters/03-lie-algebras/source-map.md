@@ -5,7 +5,7 @@
 - `docs/lie-theory-source-notes.md`
 - `sources/lie-theory/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `brackets` maps to `docs/lie-theory-source-notes.md` and `sources/lie-theory/`.
 - `ideals` maps to `docs/lie-theory-source-notes.md` and `sources/lie-theory/`.

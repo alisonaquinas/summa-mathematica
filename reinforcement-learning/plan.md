@@ -13,20 +13,20 @@ Planned clean-room textbook stub for MDPs, Bellman equations, prediction, contro
 
 | # | id | title | status |
 |---|---|---|---|
-| 01 | `01-agent-environment-loop` | Agent Environment Loop | planned |
-| 02 | `02-markov-decision-processes` | Markov Decision Processes | planned |
-| 03 | `03-bellman-equations` | Bellman Equations | planned |
-| 04 | `04-dynamic-programming` | Dynamic Programming | planned |
-| 05 | `05-monte-carlo-and-td-prediction` | Monte Carlo And TD Prediction | planned |
-| 06 | `06-q-learning-and-sarsa` | Q Learning And SARSA | planned |
-| 07 | `07-function-approximation` | Function Approximation | planned |
-| 08 | `08-actor-critic-and-policy-gradient` | Actor Critic And Policy Gradient | planned |
-| 09 | `09-exploration-and-regret` | Exploration And Regret | planned |
-| 10 | `10-batch-offline-and-deep-rl-preview` | Batch Offline And Deep RL Preview | planned |
-| 11 | `11-reinforcement-learning-synthesis` | Reinforcement Learning Synthesis | planned |
+| 01 | `01-agent-environment-loop` | Agent Environment Loop | drafted |
+| 02 | `02-markov-decision-processes` | Markov Decision Processes | drafted |
+| 03 | `03-bellman-equations` | Bellman Equations | drafted |
+| 04 | `04-dynamic-programming` | Dynamic Programming | drafted |
+| 05 | `05-monte-carlo-and-td-prediction` | Monte Carlo And TD Prediction | drafted |
+| 06 | `06-q-learning-and-sarsa` | Q Learning And SARSA | drafted |
+| 07 | `07-function-approximation` | Function Approximation | drafted |
+| 08 | `08-actor-critic-and-policy-gradient` | Actor Critic And Policy Gradient | drafted |
+| 09 | `09-exploration-and-regret` | Exploration And Regret | drafted |
+| 10 | `10-batch-offline-and-deep-rl-preview` | Batch Offline And Deep RL Preview | drafted |
+| 11 | `11-reinforcement-learning-synthesis` | Reinforcement Learning Synthesis | drafted |
 
-## Stub Policy
+## Draft Policy
 
-These files are planned-stage textbook stubs. They provide the roster,
-metadata, source-map placeholders, and sidecar shape needed for later
-replacement-quality chapter authoring.
+These files are first-pass generated textbook drafts. They provide chapter
+prose, detailed outlines, metadata, source maps, and sidecars. They still need
+source-specific worked mathematics before replacement-quality release.

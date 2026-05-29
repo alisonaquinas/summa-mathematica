@@ -1,6 +1,6 @@
 # Book test report — `cryptography`
 
-**Generated:** 2026-05-29T15:53:29+00:00
+**Generated:** 2026-05-29T15:58:44+00:00
 
 ## Gate A (build/render)
 

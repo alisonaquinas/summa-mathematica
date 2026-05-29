@@ -1,74 +1,74 @@
 book: mathematical-physics
-status: planned
+status: drafted
 chapters:
 - chapter: 01-classical-to-quantum-models
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 02-hilbert-space-quantum-mechanics
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 03-unbounded-operators
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 04-schrodinger-evolution
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 05-fourier-and-spectral-methods
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 06-canonical-commutation-and-spin
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 07-oscillator-and-hydrogen
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 08-spacetime-manifolds
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 09-einstein-equations
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 10-black-holes-and-cosmology
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 11-qft-and-scattering-preview
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 12-mathematical-physics-synthesis
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route

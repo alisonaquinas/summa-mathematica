@@ -5,7 +5,7 @@
 - `docs/cryptography-source-notes.md`
 - `sources/cryptography/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `signature schemes` maps to `docs/cryptography-source-notes.md` and `sources/cryptography/`.
 - `unforgeability` maps to `docs/cryptography-source-notes.md` and `sources/cryptography/`.

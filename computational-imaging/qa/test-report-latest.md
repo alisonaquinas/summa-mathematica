@@ -1,6 +1,6 @@
 # Book test report — `computational-imaging`
 
-**Generated:** 2026-05-29T15:53:33+00:00
+**Generated:** 2026-05-29T15:58:48+00:00
 
 ## Gate A (build/render)
 

@@ -5,7 +5,7 @@
 - `docs/lie-theory-source-notes.md`
 - `sources/lie-theory/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `matrix exponential` maps to `docs/lie-theory-source-notes.md` and `sources/lie-theory/`.
 - `one-parameter subgroups` maps to `docs/lie-theory-source-notes.md` and `sources/lie-theory/`.

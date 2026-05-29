@@ -5,7 +5,7 @@
 - `docs/commutative-algebra-source-notes.md`
 - `sources/commutative-algebra/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `primary ideals` maps to `docs/commutative-algebra-source-notes.md` and `sources/commutative-algebra/`.
 - `associated primes` maps to `docs/commutative-algebra-source-notes.md` and `sources/commutative-algebra/`.

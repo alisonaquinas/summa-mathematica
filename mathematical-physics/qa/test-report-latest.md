@@ -1,6 +1,6 @@
 # Book test report — `mathematical-physics`
 
-**Generated:** 2026-05-29T15:53:28+00:00
+**Generated:** 2026-05-29T15:58:43+00:00
 
 ## Gate A (build/render)
 

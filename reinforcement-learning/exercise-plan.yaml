@@ -1,68 +1,68 @@
 book: reinforcement-learning
-status: planned
+status: drafted
 chapters:
 - chapter: 01-agent-environment-loop
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 02-markov-decision-processes
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 03-bellman-equations
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 04-dynamic-programming
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 05-monte-carlo-and-td-prediction
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 06-q-learning-and-sarsa
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 07-function-approximation
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 08-actor-critic-and-policy-gradient
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 09-exploration-and-regret
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 10-batch-offline-and-deep-rl-preview
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 11-reinforcement-learning-synthesis
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route

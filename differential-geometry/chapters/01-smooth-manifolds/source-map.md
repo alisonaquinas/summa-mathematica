@@ -5,7 +5,7 @@
 - `docs/differential-geometry-source-notes.md`
 - `sources/differential-geometry/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `charts` maps to `docs/differential-geometry-source-notes.md` and `sources/differential-geometry/`.
 - `atlases` maps to `docs/differential-geometry-source-notes.md` and `sources/differential-geometry/`.

@@ -5,7 +5,7 @@
 - `docs/algebraic-geometry-source-notes.md`
 - `sources/algebraic-geometry/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `fans` maps to `docs/algebraic-geometry-source-notes.md` and `sources/algebraic-geometry/`.
 - `cones` maps to `docs/algebraic-geometry-source-notes.md` and `sources/algebraic-geometry/`.

@@ -1,74 +1,74 @@
 book: differential-geometry
-status: planned
+status: drafted
 chapters:
 - chapter: 01-smooth-manifolds
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 02-submanifolds-and-regular-values
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 03-tangent-spaces
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 04-vector-fields-and-flows
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 05-bundles-and-tensors
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 06-differential-forms
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 07-integration-and-de-rham
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 08-riemannian-metrics
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 09-connections-and-geodesics
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 10-curvature
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 11-lie-groups-and-bundles
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route
     - boundary routing
 - chapter: 12-differential-geometry-synthesis
-  status: planned
+  status: drafted
   exercise_targets:
     - definition check
     - proof or computation route

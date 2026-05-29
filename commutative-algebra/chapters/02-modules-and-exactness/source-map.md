@@ -5,7 +5,7 @@
 - `docs/commutative-algebra-source-notes.md`
 - `sources/commutative-algebra/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `modules` maps to `docs/commutative-algebra-source-notes.md` and `sources/commutative-algebra/`.
 - `exact sequences` maps to `docs/commutative-algebra-source-notes.md` and `sources/commutative-algebra/`.

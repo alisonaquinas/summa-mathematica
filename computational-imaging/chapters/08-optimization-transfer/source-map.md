@@ -5,7 +5,7 @@
 - `docs/computational-imaging-source-notes.md`
 - `sources/computational-imaging/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `surrogates` maps to `docs/computational-imaging-source-notes.md` and `sources/computational-imaging/`.
 - `majorize-minimize` maps to `docs/computational-imaging-source-notes.md` and `sources/computational-imaging/`.

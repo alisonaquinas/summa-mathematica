@@ -5,7 +5,7 @@
 - `docs/mathematical-physics-source-notes.md`
 - `sources/mathematical-physics/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `ladder operators` maps to `docs/mathematical-physics-source-notes.md` and `sources/mathematical-physics/`.
 - `central potentials` maps to `docs/mathematical-physics-source-notes.md` and `sources/mathematical-physics/`.

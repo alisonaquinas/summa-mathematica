@@ -5,7 +5,7 @@
 - `docs/computational-imaging-source-notes.md`
 - `sources/computational-imaging/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `Fourier slice theorem` maps to `docs/computational-imaging-source-notes.md` and `sources/computational-imaging/`.
 - `filtered backprojection` maps to `docs/computational-imaging-source-notes.md` and `sources/computational-imaging/`.

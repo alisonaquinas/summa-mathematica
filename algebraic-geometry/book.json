@@ -15,62 +15,62 @@
     {
       "id": "01-affine-varieties",
       "title": "Affine Varieties",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "02-projective-varieties",
       "title": "Projective Varieties",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "03-morphisms-and-rational-maps",
       "title": "Morphisms And Rational Maps",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "04-dimension-and-smoothness",
       "title": "Dimension And Smoothness",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "05-schemes-and-spec",
       "title": "Schemes And Spec",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "06-scheme-morphisms",
       "title": "Scheme Morphisms",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "07-divisors-and-line-bundles",
       "title": "Divisors And Line Bundles",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "08-sheaf-cohomology",
       "title": "Sheaf Cohomology",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "09-curves-and-riemann-roch",
       "title": "Curves And Riemann Roch",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "10-toric-varieties",
       "title": "Toric Varieties",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "11-moduli-and-intersection-preview",
       "title": "Moduli And Intersection Preview",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "12-algebraic-geometry-synthesis",
       "title": "Algebraic Geometry Synthesis",
-      "status": "planned"
+      "status": "drafted"
     }
   ],
   "originality": {

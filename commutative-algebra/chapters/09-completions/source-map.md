@@ -5,7 +5,7 @@
 - `docs/commutative-algebra-source-notes.md`
 - `sources/commutative-algebra/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `adic topology` maps to `docs/commutative-algebra-source-notes.md` and `sources/commutative-algebra/`.
 - `completion` maps to `docs/commutative-algebra-source-notes.md` and `sources/commutative-algebra/`.

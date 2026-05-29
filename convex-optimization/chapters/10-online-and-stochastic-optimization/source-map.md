@@ -5,7 +5,7 @@
 - `docs/convex-optimization-source-notes.md`
 - `sources/convex-optimization/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `regret` maps to `docs/convex-optimization-source-notes.md` and `sources/convex-optimization/`.
 - `OGD` maps to `docs/convex-optimization-source-notes.md` and `sources/convex-optimization/`.

@@ -5,7 +5,7 @@
 - `docs/lie-theory-source-notes.md`
 - `sources/lie-theory/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `Cartan matrices` maps to `docs/lie-theory-source-notes.md` and `sources/lie-theory/`.
 - `Dynkin diagrams` maps to `docs/lie-theory-source-notes.md` and `sources/lie-theory/`.

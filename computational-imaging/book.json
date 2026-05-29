@@ -16,57 +16,57 @@
     {
       "id": "01-imaging-models",
       "title": "Imaging Models",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "02-radon-transform-and-sinograms",
       "title": "Radon Transform And Sinograms",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "03-fourier-slice-and-fbp",
       "title": "Fourier Slice And FBP",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "04-ct-system-geometries",
       "title": "CT System Geometries",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "05-statistical-ct",
       "title": "Statistical CT",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "06-emission-tomography",
       "title": "Emission Tomography",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "07-regularization",
       "title": "Regularization",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "08-optimization-transfer",
       "title": "Optimization Transfer",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "09-resolution-and-noise",
       "title": "Resolution And Noise",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "10-mr-and-fourier-sample-reconstruction",
       "title": "MR And Fourier Sample Reconstruction",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "11-computational-imaging-synthesis",
       "title": "Computational Imaging Synthesis",
-      "status": "planned"
+      "status": "drafted"
     }
   ],
   "originality": {

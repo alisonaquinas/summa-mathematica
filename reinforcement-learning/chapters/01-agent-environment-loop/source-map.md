@@ -5,7 +5,7 @@
 - `docs/reinforcement-learning-source-notes.md`
 - `sources/reinforcement-learning/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `states` maps to `docs/reinforcement-learning-source-notes.md` and `sources/reinforcement-learning/`.
 - `actions` maps to `docs/reinforcement-learning-source-notes.md` and `sources/reinforcement-learning/`.

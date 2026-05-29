@@ -5,7 +5,7 @@
 - `docs/mathematical-physics-source-notes.md`
 - `sources/mathematical-physics/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `operator-domain routing` maps to `docs/mathematical-physics-source-notes.md` and `sources/mathematical-physics/`.
 - `geometry-physics bridge` maps to `docs/mathematical-physics-source-notes.md` and `sources/mathematical-physics/`.

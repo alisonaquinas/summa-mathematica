@@ -5,7 +5,7 @@
 - `docs/convex-optimization-source-notes.md`
 - `sources/convex-optimization/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `convex combinations` maps to `docs/convex-optimization-source-notes.md` and `sources/convex-optimization/`.
 - `cones` maps to `docs/convex-optimization-source-notes.md` and `sources/convex-optimization/`.

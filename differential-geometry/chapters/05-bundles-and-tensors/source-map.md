@@ -5,7 +5,7 @@
 - `docs/differential-geometry-source-notes.md`
 - `sources/differential-geometry/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `vector bundles` maps to `docs/differential-geometry-source-notes.md` and `sources/differential-geometry/`.
 - `sections` maps to `docs/differential-geometry-source-notes.md` and `sources/differential-geometry/`.

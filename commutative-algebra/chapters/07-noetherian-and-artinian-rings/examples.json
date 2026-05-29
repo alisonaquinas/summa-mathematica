@@ -9,6 +9,6 @@
       "Route the task here only if the matched target is load-bearing."
     ],
     "answer": "The task belongs in Noetherian And Artinian Rings when the target concepts control the solution.",
-    "check": "This is a stub example; replacement work should add concrete computations or proofs."
+    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
   }
 ]

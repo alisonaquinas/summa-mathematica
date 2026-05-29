@@ -5,7 +5,7 @@
 - `docs/reinforcement-learning-source-notes.md`
 - `sources/reinforcement-learning/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `off-policy control` maps to `docs/reinforcement-learning-source-notes.md` and `sources/reinforcement-learning/`.
 - `on-policy control` maps to `docs/reinforcement-learning-source-notes.md` and `sources/reinforcement-learning/`.

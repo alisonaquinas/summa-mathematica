@@ -5,7 +5,7 @@
 - `docs/computational-imaging-source-notes.md`
 - `sources/computational-imaging/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `geometry-statistics-optimization routing` maps to `docs/computational-imaging-source-notes.md` and `sources/computational-imaging/`.
 - `modality handoffs` maps to `docs/computational-imaging-source-notes.md` and `sources/computational-imaging/`.

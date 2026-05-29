@@ -5,7 +5,7 @@
 - `docs/signal-processing-source-notes.md`
 - `sources/signal-processing/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `time-frequency routing` maps to `docs/signal-processing-source-notes.md` and `sources/signal-processing/`.
 - `noise workflow` maps to `docs/signal-processing-source-notes.md` and `sources/signal-processing/`.

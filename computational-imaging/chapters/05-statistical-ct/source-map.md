@@ -5,7 +5,7 @@
 - `docs/computational-imaging-source-notes.md`
 - `sources/computational-imaging/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `Poisson model` maps to `docs/computational-imaging-source-notes.md` and `sources/computational-imaging/`.
 - `likelihood` maps to `docs/computational-imaging-source-notes.md` and `sources/computational-imaging/`.

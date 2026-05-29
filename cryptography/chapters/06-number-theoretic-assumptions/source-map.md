@@ -5,7 +5,7 @@
 - `docs/cryptography-source-notes.md`
 - `sources/cryptography/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `RSA` maps to `docs/cryptography-source-notes.md` and `sources/cryptography/`.
 - `discrete logarithm` maps to `docs/cryptography-source-notes.md` and `sources/cryptography/`.

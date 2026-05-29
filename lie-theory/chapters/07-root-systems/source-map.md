@@ -5,7 +5,7 @@
 - `docs/lie-theory-source-notes.md`
 - `sources/lie-theory/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `Cartan subalgebras` maps to `docs/lie-theory-source-notes.md` and `sources/lie-theory/`.
 - `roots` maps to `docs/lie-theory-source-notes.md` and `sources/lie-theory/`.

@@ -5,7 +5,7 @@
 - `docs/commutative-algebra-source-notes.md`
 - `sources/commutative-algebra/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `Krull dimension` maps to `docs/commutative-algebra-source-notes.md` and `sources/commutative-algebra/`.
 - `height` maps to `docs/commutative-algebra-source-notes.md` and `sources/commutative-algebra/`.

@@ -5,7 +5,7 @@
 - `docs/commutative-algebra-source-notes.md`
 - `sources/commutative-algebra/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `prime ideals` maps to `docs/commutative-algebra-source-notes.md` and `sources/commutative-algebra/`.
 - `maximal ideals` maps to `docs/commutative-algebra-source-notes.md` and `sources/commutative-algebra/`.

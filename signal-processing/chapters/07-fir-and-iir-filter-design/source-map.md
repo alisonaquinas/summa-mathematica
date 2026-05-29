@@ -5,7 +5,7 @@
 - `docs/signal-processing-source-notes.md`
 - `sources/signal-processing/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `FIR windows` maps to `docs/signal-processing-source-notes.md` and `sources/signal-processing/`.
 - `IIR transforms` maps to `docs/signal-processing-source-notes.md` and `sources/signal-processing/`.

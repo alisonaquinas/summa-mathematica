@@ -5,7 +5,7 @@
 - `docs/convex-optimization-source-notes.md`
 - `sources/convex-optimization/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `model-solve-certify workflow` maps to `docs/convex-optimization-source-notes.md` and `sources/convex-optimization/`.
 - `duality diagnostics` maps to `docs/convex-optimization-source-notes.md` and `sources/convex-optimization/`.

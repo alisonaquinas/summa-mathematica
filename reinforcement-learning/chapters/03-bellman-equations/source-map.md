@@ -5,7 +5,7 @@
 - `docs/reinforcement-learning-source-notes.md`
 - `sources/reinforcement-learning/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `value functions` maps to `docs/reinforcement-learning-source-notes.md` and `sources/reinforcement-learning/`.
 - `Bellman operators` maps to `docs/reinforcement-learning-source-notes.md` and `sources/reinforcement-learning/`.

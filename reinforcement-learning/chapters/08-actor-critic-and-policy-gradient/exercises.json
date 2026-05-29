@@ -2,7 +2,7 @@
   {
     "id": "exr:reinforcement-learning-actor-critic-and-policy-gradient-definition",
     "prompt": "Write the central definition needed for Actor Critic And Policy Gradient and give one example.",
-    "solution": "Use the source-index targets to choose a canonical example; expand during full chapter authoring."
+    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
   },
   {
     "id": "exr:reinforcement-learning-actor-critic-and-policy-gradient-routing",

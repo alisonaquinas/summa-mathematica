@@ -5,7 +5,7 @@
 - `docs/mathematical-physics-source-notes.md`
 - `sources/mathematical-physics/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `Lorentzian metrics` maps to `docs/mathematical-physics-source-notes.md` and `sources/mathematical-physics/`.
 - `connections` maps to `docs/mathematical-physics-source-notes.md` and `sources/mathematical-physics/`.

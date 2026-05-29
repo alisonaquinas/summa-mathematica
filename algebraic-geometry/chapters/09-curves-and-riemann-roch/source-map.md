@@ -5,7 +5,7 @@
 - `docs/algebraic-geometry-source-notes.md`
 - `sources/algebraic-geometry/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `smooth curves` maps to `docs/algebraic-geometry-source-notes.md` and `sources/algebraic-geometry/`.
 - `canonical divisor` maps to `docs/algebraic-geometry-source-notes.md` and `sources/algebraic-geometry/`.

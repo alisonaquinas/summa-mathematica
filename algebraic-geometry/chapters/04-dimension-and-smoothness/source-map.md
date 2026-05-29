@@ -5,7 +5,7 @@
 - `docs/algebraic-geometry-source-notes.md`
 - `sources/algebraic-geometry/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `Krull dimension` maps to `docs/algebraic-geometry-source-notes.md` and `sources/algebraic-geometry/`.
 - `tangent spaces` maps to `docs/algebraic-geometry-source-notes.md` and `sources/algebraic-geometry/`.

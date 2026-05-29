@@ -5,7 +5,7 @@
 - `docs/computational-imaging-source-notes.md`
 - `sources/computational-imaging/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `forward model` maps to `docs/computational-imaging-source-notes.md` and `sources/computational-imaging/`.
 - `system matrix` maps to `docs/computational-imaging-source-notes.md` and `sources/computational-imaging/`.

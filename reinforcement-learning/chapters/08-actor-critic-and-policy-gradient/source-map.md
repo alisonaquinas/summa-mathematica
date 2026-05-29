@@ -5,7 +5,7 @@
 - `docs/reinforcement-learning-source-notes.md`
 - `sources/reinforcement-learning/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `policy gradient theorem` maps to `docs/reinforcement-learning-source-notes.md` and `sources/reinforcement-learning/`.
 - `REINFORCE` maps to `docs/reinforcement-learning-source-notes.md` and `sources/reinforcement-learning/`.

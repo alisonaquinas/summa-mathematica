@@ -15,57 +15,57 @@
     {
       "id": "01-signals-and-systems",
       "title": "Signals And Systems",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "02-sampling-and-quantization",
       "title": "Sampling And Quantization",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "03-lti-systems-and-convolution",
       "title": "LTI Systems And Convolution",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "04-fourier-analysis-for-signals",
       "title": "Fourier Analysis For Signals",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "05-z-transform",
       "title": "Z Transform",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "06-fft-and-spectral-estimation",
       "title": "FFT And Spectral Estimation",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "07-fir-and-iir-filter-design",
       "title": "FIR And IIR Filter Design",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "08-random-signals-and-psd",
       "title": "Random Signals And PSD",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "09-estimation-and-detection",
       "title": "Estimation And Detection",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "10-modulation-and-communications",
       "title": "Modulation And Communications",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "11-signal-processing-synthesis",
       "title": "Signal Processing Synthesis",
-      "status": "planned"
+      "status": "drafted"
     }
   ],
   "originality": {

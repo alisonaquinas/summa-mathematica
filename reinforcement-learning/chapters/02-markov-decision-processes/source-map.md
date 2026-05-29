@@ -5,7 +5,7 @@
 - `docs/reinforcement-learning-source-notes.md`
 - `sources/reinforcement-learning/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `transition kernels` maps to `docs/reinforcement-learning-source-notes.md` and `sources/reinforcement-learning/`.
 - `rewards` maps to `docs/reinforcement-learning-source-notes.md` and `sources/reinforcement-learning/`.

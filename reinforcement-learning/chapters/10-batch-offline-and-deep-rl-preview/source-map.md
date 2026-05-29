@@ -5,7 +5,7 @@
 - `docs/reinforcement-learning-source-notes.md`
 - `sources/reinforcement-learning/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `fitted Q iteration` maps to `docs/reinforcement-learning-source-notes.md` and `sources/reinforcement-learning/`.
 - `offline RL boundary` maps to `docs/reinforcement-learning-source-notes.md` and `sources/reinforcement-learning/`.

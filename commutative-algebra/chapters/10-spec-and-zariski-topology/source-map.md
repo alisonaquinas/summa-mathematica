@@ -5,7 +5,7 @@
 - `docs/commutative-algebra-source-notes.md`
 - `sources/commutative-algebra/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `Spec R` maps to `docs/commutative-algebra-source-notes.md` and `sources/commutative-algebra/`.
 - `closed sets` maps to `docs/commutative-algebra-source-notes.md` and `sources/commutative-algebra/`.

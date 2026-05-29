@@ -5,7 +5,7 @@
 - `docs/algebraic-geometry-source-notes.md`
 - `sources/algebraic-geometry/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `regular maps` maps to `docs/algebraic-geometry-source-notes.md` and `sources/algebraic-geometry/`.
 - `rational maps` maps to `docs/algebraic-geometry-source-notes.md` and `sources/algebraic-geometry/`.

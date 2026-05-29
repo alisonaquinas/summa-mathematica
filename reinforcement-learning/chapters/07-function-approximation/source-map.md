@@ -5,7 +5,7 @@
 - `docs/reinforcement-learning-source-notes.md`
 - `sources/reinforcement-learning/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `linear features` maps to `docs/reinforcement-learning-source-notes.md` and `sources/reinforcement-learning/`.
 - `projected Bellman equation` maps to `docs/reinforcement-learning-source-notes.md` and `sources/reinforcement-learning/`.

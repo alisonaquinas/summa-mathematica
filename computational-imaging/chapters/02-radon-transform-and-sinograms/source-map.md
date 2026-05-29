@@ -5,7 +5,7 @@
 - `docs/computational-imaging-source-notes.md`
 - `sources/computational-imaging/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `x-ray transform` maps to `docs/computational-imaging-source-notes.md` and `sources/computational-imaging/`.
 - `sinogram` maps to `docs/computational-imaging-source-notes.md` and `sources/computational-imaging/`.

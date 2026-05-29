@@ -5,7 +5,7 @@
 - `docs/differential-geometry-source-notes.md`
 - `sources/differential-geometry/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `Levi-Civita connection` maps to `docs/differential-geometry-source-notes.md` and `sources/differential-geometry/`.
 - `geodesics` maps to `docs/differential-geometry-source-notes.md` and `sources/differential-geometry/`.

@@ -15,57 +15,57 @@
     {
       "id": "01-security-definitions",
       "title": "Security Definitions",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "02-randomness-and-secret-key-encryption",
       "title": "Randomness And Secret Key Encryption",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "03-block-ciphers-and-modes",
       "title": "Block Ciphers And Modes",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "04-hashes-and-macs",
       "title": "Hashes And MACs",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "05-authenticated-encryption",
       "title": "Authenticated Encryption",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "06-number-theoretic-assumptions",
       "title": "Number Theoretic Assumptions",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "07-public-key-encryption",
       "title": "Public Key Encryption",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "08-digital-signatures",
       "title": "Digital Signatures",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "09-protocol-hygiene",
       "title": "Protocol Hygiene",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "10-post-quantum-and-zero-knowledge-preview",
       "title": "Post Quantum And Zero Knowledge Preview",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "11-cryptography-synthesis",
       "title": "Cryptography Synthesis",
-      "status": "planned"
+      "status": "drafted"
     }
   ],
   "originality": {

@@ -5,7 +5,7 @@
 - `docs/computational-imaging-source-notes.md`
 - `sources/computational-imaging/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `k-space` maps to `docs/computational-imaging-source-notes.md` and `sources/computational-imaging/`.
 - `nonuniform samples` maps to `docs/computational-imaging-source-notes.md` and `sources/computational-imaging/`.

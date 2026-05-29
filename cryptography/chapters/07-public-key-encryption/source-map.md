@@ -5,7 +5,7 @@
 - `docs/cryptography-source-notes.md`
 - `sources/cryptography/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `key exchange` maps to `docs/cryptography-source-notes.md` and `sources/cryptography/`.
 - `hybrid encryption` maps to `docs/cryptography-source-notes.md` and `sources/cryptography/`.

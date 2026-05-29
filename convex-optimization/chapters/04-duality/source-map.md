@@ -5,7 +5,7 @@
 - `docs/convex-optimization-source-notes.md`
 - `sources/convex-optimization/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `Lagrangian` maps to `docs/convex-optimization-source-notes.md` and `sources/convex-optimization/`.
 - `weak duality` maps to `docs/convex-optimization-source-notes.md` and `sources/convex-optimization/`.

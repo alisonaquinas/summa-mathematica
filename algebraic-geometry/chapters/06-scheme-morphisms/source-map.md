@@ -5,7 +5,7 @@
 - `docs/algebraic-geometry-source-notes.md`
 - `sources/algebraic-geometry/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `fiber products` maps to `docs/algebraic-geometry-source-notes.md` and `sources/algebraic-geometry/`.
 - `separated maps` maps to `docs/algebraic-geometry-source-notes.md` and `sources/algebraic-geometry/`.

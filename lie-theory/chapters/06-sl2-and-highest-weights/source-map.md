@@ -5,7 +5,7 @@
 - `docs/lie-theory-source-notes.md`
 - `sources/lie-theory/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `sl2 modules` maps to `docs/lie-theory-source-notes.md` and `sources/lie-theory/`.
 - `weights` maps to `docs/lie-theory-source-notes.md` and `sources/lie-theory/`.

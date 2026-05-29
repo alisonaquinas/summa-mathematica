@@ -5,7 +5,7 @@
 - `docs/algebraic-geometry-source-notes.md`
 - `sources/algebraic-geometry/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `variety-scheme routing` maps to `docs/algebraic-geometry-source-notes.md` and `sources/algebraic-geometry/`.
 - `cohomology workflow` maps to `docs/algebraic-geometry-source-notes.md` and `sources/algebraic-geometry/`.

@@ -5,7 +5,7 @@
 - `docs/computational-imaging-source-notes.md`
 - `sources/computational-imaging/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `emission models` maps to `docs/computational-imaging-source-notes.md` and `sources/computational-imaging/`.
 - `EM updates` maps to `docs/computational-imaging-source-notes.md` and `sources/computational-imaging/`.

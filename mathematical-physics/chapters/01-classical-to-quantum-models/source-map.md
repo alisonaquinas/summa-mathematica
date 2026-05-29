@@ -5,7 +5,7 @@
 - `docs/mathematical-physics-source-notes.md`
 - `sources/mathematical-physics/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `Hamiltonian mechanics` maps to `docs/mathematical-physics-source-notes.md` and `sources/mathematical-physics/`.
 - `observables` maps to `docs/mathematical-physics-source-notes.md` and `sources/mathematical-physics/`.

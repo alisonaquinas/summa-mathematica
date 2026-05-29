@@ -2,7 +2,7 @@
   {
     "id": "exr:cryptography-number-theoretic-assumptions-definition",
     "prompt": "Write the central definition needed for Number Theoretic Assumptions and give one example.",
-    "solution": "Use the source-index targets to choose a canonical example; expand during full chapter authoring."
+    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
   },
   {
     "id": "exr:cryptography-number-theoretic-assumptions-routing",

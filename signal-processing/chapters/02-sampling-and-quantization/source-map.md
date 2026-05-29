@@ -5,7 +5,7 @@
 - `docs/signal-processing-source-notes.md`
 - `sources/signal-processing/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `sampling theorem` maps to `docs/signal-processing-source-notes.md` and `sources/signal-processing/`.
 - `aliasing` maps to `docs/signal-processing-source-notes.md` and `sources/signal-processing/`.

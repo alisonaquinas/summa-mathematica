@@ -5,7 +5,7 @@
 - `docs/cryptography-source-notes.md`
 - `sources/cryptography/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `block ciphers` maps to `docs/cryptography-source-notes.md` and `sources/cryptography/`.
 - `modes` maps to `docs/cryptography-source-notes.md` and `sources/cryptography/`.

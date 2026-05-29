@@ -5,7 +5,7 @@
 - `docs/differential-geometry-source-notes.md`
 - `sources/differential-geometry/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `Lie bracket` maps to `docs/differential-geometry-source-notes.md` and `sources/differential-geometry/`.
 - `flows` maps to `docs/differential-geometry-source-notes.md` and `sources/differential-geometry/`.

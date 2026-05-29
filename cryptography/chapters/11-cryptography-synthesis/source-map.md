@@ -5,7 +5,7 @@
 - `docs/cryptography-source-notes.md`
 - `sources/cryptography/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `primitive selection` maps to `docs/cryptography-source-notes.md` and `sources/cryptography/`.
 - `proof-vs-engineering routing` maps to `docs/cryptography-source-notes.md` and `sources/cryptography/`.

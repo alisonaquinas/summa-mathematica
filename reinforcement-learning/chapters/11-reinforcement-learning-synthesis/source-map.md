@@ -5,7 +5,7 @@
 - `docs/reinforcement-learning-source-notes.md`
 - `sources/reinforcement-learning/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `prediction-control routing` maps to `docs/reinforcement-learning-source-notes.md` and `sources/reinforcement-learning/`.
 - `planning-learning split` maps to `docs/reinforcement-learning-source-notes.md` and `sources/reinforcement-learning/`.

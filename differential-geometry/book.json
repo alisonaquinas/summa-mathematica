@@ -15,62 +15,62 @@
     {
       "id": "01-smooth-manifolds",
       "title": "Smooth Manifolds",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "02-submanifolds-and-regular-values",
       "title": "Submanifolds And Regular Values",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "03-tangent-spaces",
       "title": "Tangent Spaces",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "04-vector-fields-and-flows",
       "title": "Vector Fields And Flows",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "05-bundles-and-tensors",
       "title": "Bundles And Tensors",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "06-differential-forms",
       "title": "Differential Forms",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "07-integration-and-de-rham",
       "title": "Integration And De Rham",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "08-riemannian-metrics",
       "title": "Riemannian Metrics",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "09-connections-and-geodesics",
       "title": "Connections And Geodesics",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "10-curvature",
       "title": "Curvature",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "11-lie-groups-and-bundles",
       "title": "Lie Groups And Bundles",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "12-differential-geometry-synthesis",
       "title": "Differential Geometry Synthesis",
-      "status": "planned"
+      "status": "drafted"
     }
   ],
   "originality": {

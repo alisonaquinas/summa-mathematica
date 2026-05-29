@@ -5,7 +5,7 @@
 - `docs/cryptography-source-notes.md`
 - `sources/cryptography/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `threat models` maps to `docs/cryptography-source-notes.md` and `sources/cryptography/`.
 - `games` maps to `docs/cryptography-source-notes.md` and `sources/cryptography/`.

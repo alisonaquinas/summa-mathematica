@@ -5,7 +5,7 @@
 - `docs/cryptography-source-notes.md`
 - `sources/cryptography/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `lattice boundary` maps to `docs/cryptography-source-notes.md` and `sources/cryptography/`.
 - `interactive proofs` maps to `docs/cryptography-source-notes.md` and `sources/cryptography/`.

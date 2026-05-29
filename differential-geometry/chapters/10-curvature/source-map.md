@@ -5,7 +5,7 @@
 - `docs/differential-geometry-source-notes.md`
 - `sources/differential-geometry/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `Riemann tensor` maps to `docs/differential-geometry-source-notes.md` and `sources/differential-geometry/`.
 - `Ricci curvature` maps to `docs/differential-geometry-source-notes.md` and `sources/differential-geometry/`.

@@ -5,7 +5,7 @@
 - `docs/cryptography-source-notes.md`
 - `sources/cryptography/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `replay` maps to `docs/cryptography-source-notes.md` and `sources/cryptography/`.
 - `context binding` maps to `docs/cryptography-source-notes.md` and `sources/cryptography/`.

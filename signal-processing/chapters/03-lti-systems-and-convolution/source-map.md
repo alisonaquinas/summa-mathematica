@@ -5,7 +5,7 @@
 - `docs/signal-processing-source-notes.md`
 - `sources/signal-processing/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `impulse response` maps to `docs/signal-processing-source-notes.md` and `sources/signal-processing/`.
 - `convolution` maps to `docs/signal-processing-source-notes.md` and `sources/signal-processing/`.

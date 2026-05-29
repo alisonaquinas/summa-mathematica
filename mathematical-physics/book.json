@@ -16,62 +16,62 @@
     {
       "id": "01-classical-to-quantum-models",
       "title": "Classical To Quantum Models",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "02-hilbert-space-quantum-mechanics",
       "title": "Hilbert Space Quantum Mechanics",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "03-unbounded-operators",
       "title": "Unbounded Operators",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "04-schrodinger-evolution",
       "title": "Schrodinger Evolution",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "05-fourier-and-spectral-methods",
       "title": "Fourier And Spectral Methods",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "06-canonical-commutation-and-spin",
       "title": "Canonical Commutation And Spin",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "07-oscillator-and-hydrogen",
       "title": "Oscillator And Hydrogen",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "08-spacetime-manifolds",
       "title": "Spacetime Manifolds",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "09-einstein-equations",
       "title": "Einstein Equations",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "10-black-holes-and-cosmology",
       "title": "Black Holes And Cosmology",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "11-qft-and-scattering-preview",
       "title": "QFT And Scattering Preview",
-      "status": "planned"
+      "status": "drafted"
     },
     {
       "id": "12-mathematical-physics-synthesis",
       "title": "Mathematical Physics Synthesis",
-      "status": "planned"
+      "status": "drafted"
     }
   ],
   "originality": {

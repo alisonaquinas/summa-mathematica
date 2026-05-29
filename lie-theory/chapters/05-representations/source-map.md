@@ -5,7 +5,7 @@
 - `docs/lie-theory-source-notes.md`
 - `sources/lie-theory/`
 
-## Planned Coverage
+## Draft Coverage
 
 - `modules` maps to `docs/lie-theory-source-notes.md` and `sources/lie-theory/`.
 - `Schur lemma` maps to `docs/lie-theory-source-notes.md` and `sources/lie-theory/`.

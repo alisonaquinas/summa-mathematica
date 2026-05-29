@@ -22,5 +22,30 @@
     ],
     "answer": "E[N]=6.",
     "check": "This agrees with the binomial mean np."
+  },
+  {
+    "id": "ex:04-expectation-and-variance-conditional",
+    "problem": "A part is from machine A with probability 0.7 and has mean lifetime 10, or from machine B with probability 0.3 and has mean lifetime 18. Find the unconditional mean lifetime.",
+    "setup": "Use the law of total expectation.",
+    "steps": [
+      "Condition on machine type.",
+      "E[L]=E[E[L|machine]].",
+      "Compute 0.7*10+0.3*18=12.4."
+    ],
+    "answer": "The mean lifetime is 12.4 units.",
+    "check": "This is an average over sources, not a claim that any part lasts exactly 12.4."
+  },
+  {
+    "id": "ex:04-expectation-and-variance-indicator-covariance",
+    "problem": "Draw two cards without replacement from a 10-card deck with 4 red cards. Let I1 and I2 mark whether draw 1 and draw 2 are red. Find E[I1+I2] and Cov(I1,I2).",
+    "setup": "Each draw has red probability 4/10, but the indicators are dependent.",
+    "steps": [
+      "E[I1+I2]=E[I1]+E[I2]=0.4+0.4=0.8.",
+      "E[I1I2]=P(both red)=(4/10)(3/9)=2/15.",
+      "E[I1]E[I2]=0.4*0.4=0.16.",
+      "Cov(I1,I2)=2/15-0.16=-1/37.5."
+    ],
+    "answer": "E[I1+I2]=0.8 and Cov(I1,I2)=-0.0267.",
+    "check": "Linearity gives the mean without independence; covariance records the without-replacement dependence."
   }
 ]

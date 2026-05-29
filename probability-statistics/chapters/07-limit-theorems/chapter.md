@@ -69,6 +69,8 @@ With finite variance sigma^2, (Xbar-mu)/(sigma/sqrt(n)) is approximately standar
 
 The law of large numbers is a stabilization statement. Weak LLN says Xbar gets close to mu in probability. Strong LLN says Xbar converges to mu almost surely under stronger conditions. A Monte Carlo estimate uses the same idea: averaging many simulated outputs reduces standard error at rate 1/sqrt(n).
 
+Simulation helps separate the claims. LLN simulation shows running averages settling; CLT simulation shows a histogram of standardized averages becoming bell-shaped. Neither claim says one raw sample has become normal or that simulation removes model error.
+
 For binomial counts, mean np and variance np(1-p) support normal approximation when expected successes and failures are not tiny.
 
 Useful formulas and checks:
@@ -127,6 +129,21 @@ A compact teaching table:
 > **Answer.** The simulation noise is about 0.005.
 >
 > **Check.** More simulation replications reduce Monte Carlo error, not model bias.
+> [!example] LLN versus CLT simulation plan {#ex:07-limit-theorems-lln-clt-simulation}
+> **Problem.** A Bernoulli(0.3) simulation uses 400 trials per run and 2000 repeated runs. What should be plotted to illustrate LLN and CLT?
+>
+> **Setup.** One long run shows stabilization; many run means show a sampling distribution.
+>
+> **Steps.**
+>
+> 1. For LLN, plot the running success proportion across the 400 trials in one run.
+> 2. For CLT, compute 2000 sample proportions from runs of size 400.
+> 3. Center at 0.3 and scale by sqrt(0.3*0.7/400).
+> 4. Compare the standardized histogram with an N(0,1) curve.
+>
+> **Answer.** LLN uses a path plot of running averages; CLT uses the distribution of standardized sample proportions.
+>
+> **Check.** The first plot concerns convergence in probability along sample size; the second concerns convergence in distribution across repeated samples.
 
 ## Working Method
 

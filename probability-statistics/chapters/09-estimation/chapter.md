@@ -69,6 +69,8 @@ Bias is E[thetahat]-theta. Mean squared error is Var(thetahat)+Bias(thetahat)^2,
 
 Likelihood treats observed data as fixed and the parameter as variable. Maximum likelihood chooses the value that makes the observed data most probable. For Bernoulli data, the count of successes is sufficient because the likelihood depends on the sample only through x=sum observations. Method of moments instead equates sample moments to model moments; for a normal model it gives mean xbar and variance average squared deviation from xbar.
 
+Standard error is a property of the estimator's sampling distribution, usually estimated from data. It is not the same as the sample standard deviation: the sample standard deviation describes observations, while the standard error describes how the estimator would vary across repeated samples.
+
 Useful formulas and checks:
 
 - $Bias(thetahat)=E[thetahat]-theta$
@@ -127,6 +129,21 @@ A compact teaching table:
 > **Answer.** B has lower MSE despite being biased.
 >
 > **Check.** Bias alone is not the full quality criterion.
+> [!example] Method of moments and likelihood summary {#ex:09-estimation-mom-likelihood}
+> **Problem.** Data from an exponential model have sample mean 5. Estimate the rate lambda by method of moments, then state the sufficient statistic for likelihood estimation.
+>
+> **Setup.** For Exponential(lambda), E[X]=1/lambda and the likelihood depends on the sample through sum X_i.
+>
+> **Steps.**
+>
+> 1. Set sample mean equal to 1/lambda.
+> 2. Solve lambdahat=1/5=0.2.
+> 3. The likelihood is proportional to lambda^n exp(-lambda sum X_i).
+> 4. Therefore sum X_i is the data reduction needed for lambda.
+>
+> **Answer.** The method-of-moments estimate is 0.2, and sum X_i is sufficient under the exponential model.
+>
+> **Check.** The conclusion is model-conditional; a different sampling model changes the likelihood.
 
 ## Working Method
 

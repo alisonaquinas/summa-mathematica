@@ -39,6 +39,14 @@
       "originality_signature": "07-limit-theorems-error-diagnosis-clean-room",
       "solution_anchor": "sol:07-limit-theorems-error-diagnosis",
       "problem": "A student applies the CLT to n=8 highly skewed heavy-tailed observations. What should be checked?"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:07-limit-theorems-lln-clt-simulation",
+      "difficulty": "medium",
+      "originality_signature": "07-limit-theorems-lln-clt-simulation-clean-room-20260529",
+      "solution_anchor": "sol:07-limit-theorems-lln-clt-simulation",
+      "problem": "Design two plots for 1000 repeated samples of size 200 from Bernoulli(0.4): one to show LLN behavior and one to show CLT behavior."
     }
   ],
   "solutions": [
@@ -66,6 +74,11 @@
       "anchor": "sol:07-limit-theorems-error-diagnosis",
       "exercise_anchor": "exr:07-limit-theorems-error-diagnosis",
       "solution": "The sample may be too small and finite variance may be doubtful. Use diagnostics, exact methods, transformations, or simulation."
+    },
+    {
+      "anchor": "sol:07-limit-theorems-lln-clt-simulation",
+      "exercise_anchor": "exr:07-limit-theorems-lln-clt-simulation",
+      "solution": "For LLN, plot a running average within one long Bernoulli sequence against trial number. For CLT, plot the 1000 standardized sample proportions using center 0.4 and SE sqrt(0.4*0.6/200), then compare with N(0,1)."
     }
   ]
 }

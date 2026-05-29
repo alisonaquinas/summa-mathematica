@@ -39,6 +39,14 @@
       "originality_signature": "09-estimation-error-diagnosis-clean-room",
       "solution_anchor": "sol:09-estimation-error-diagnosis",
       "problem": "A student says the MLE is random after data are observed. Clarify."
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:09-estimation-likelihood-mse",
+      "difficulty": "medium",
+      "originality_signature": "09-estimation-likelihood-mse-clean-room-20260529",
+      "solution_anchor": "sol:09-estimation-likelihood-mse",
+      "problem": "For Poisson data with sample mean 3.2, give the method-of-moments estimate of lambda and compare estimators A and B with biases 0, 0.5 and variances 2, 1."
     }
   ],
   "solutions": [
@@ -66,6 +74,11 @@
       "anchor": "sol:09-estimation-error-diagnosis",
       "exercise_anchor": "exr:09-estimation-error-diagnosis",
       "solution": "The estimator is random before sampling. After observing data, the estimate is a fixed number."
+    },
+    {
+      "anchor": "sol:09-estimation-likelihood-mse",
+      "exercise_anchor": "exr:09-estimation-likelihood-mse",
+      "solution": "For a Poisson model E[X]=lambda, so method of moments gives lambdahat=3.2. MSE(A)=2+0^2=2 and MSE(B)=1+0.5^2=1.25, so B has lower MSE under the stated model."
     }
   ]
 }

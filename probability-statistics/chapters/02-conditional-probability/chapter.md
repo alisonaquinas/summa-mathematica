@@ -70,6 +70,8 @@ A compact teaching table:
 | disease | 0.01 | 0.95 | 0.0095 |
 | no disease | 0.99 | 0.05 | 0.0495 |
 
+The same Bayes calculation can be represented as a tree or as a table. In a tree, multiply along branches to make joint probabilities, then add terminal branches that give the evidence. In a table, rows are the partition, columns are evidence and not-evidence, and the posterior is one joint cell divided by the evidence column total.
+
 > [!example] Routine computation {#ex:02-conditional-probability-routine}
 > **Problem.** A disease affects 1% of a population. A test has sensitivity 95% and false-positive rate 5%. Find P(disease | positive).
 >
@@ -99,6 +101,21 @@ A compact teaching table:
 > **Answer.** A and B are independent.
 >
 > **Check.** They are not disjoint because P(A intersect B)=0.2.
+> [!example] Tree-to-table Bayes conversion {#ex:02-conditional-probability-tree-table}
+> **Problem.** A message is spam with probability 0.2. A filter flags 90% of spam and 10% of nonspam. Build the table and find P(spam | flagged).
+>
+> **Setup.** Partition by spam status and multiply each prior by the conditional flag rate.
+>
+> **Steps.**
+>
+> 1. Spam and flagged: 0.2*0.9=0.18.
+> 2. Nonspam and flagged: 0.8*0.1=0.08.
+> 3. Total flagged probability is 0.18+0.08=0.26.
+> 4. Divide the spam flagged cell by the flagged column total.
+>
+> **Answer.** P(spam | flagged)=0.18/0.26=9/13.
+>
+> **Check.** The tree branches and two-way table contain the same joint probabilities.
 
 ## Working Method
 

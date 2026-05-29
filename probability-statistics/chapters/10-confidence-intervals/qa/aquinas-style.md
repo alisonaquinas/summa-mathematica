@@ -12,3 +12,4 @@ score: 18/20
 - logical flow: topic concepts lead to method and verification.
 - voice: impersonal mathematical exposition.
 - term control: Confidence level, margin of error, standard error, intervals for means/proportions are distinguished.
+- 2026-05-29 remediation: added interval assumption checks before formula use, including design, normal-reference, and endpoint interpretation issues.

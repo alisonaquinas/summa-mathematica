@@ -39,6 +39,14 @@
       "originality_signature": "08-sampling-error-diagnosis-clean-room",
       "solution_anchor": "sol:08-sampling-error-diagnosis",
       "problem": "A report says random assignment makes the sample representative of all adults. Correct it."
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:08-sampling-design-case",
+      "difficulty": "medium",
+      "originality_signature": "08-sampling-design-case-clean-room-20260529",
+      "solution_anchor": "sol:08-sampling-design-case",
+      "problem": "A phone survey excludes people without active numbers and 35% of selected numbers do not answer. Identify frame, coverage issue, nonresponse issue, and one reporting caveat."
     }
   ],
   "solutions": [
@@ -66,6 +74,11 @@
       "anchor": "sol:08-sampling-error-diagnosis",
       "exercise_anchor": "exr:08-sampling-error-diagnosis",
       "solution": "Random assignment balances treatment groups inside the study. It does not make the enrolled sample representative of all adults."
+    },
+    {
+      "anchor": "sol:08-sampling-design-case",
+      "exercise_anchor": "exr:08-sampling-design-case",
+      "solution": "The frame is active phone numbers. People without such numbers are outside the frame, creating coverage bias. The 35% nonanswer creates possible nonresponse bias. The report should limit the target or describe weighting/follow-up assumptions."
     }
   ]
 }

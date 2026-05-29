@@ -39,6 +39,14 @@
       "originality_signature": "04-expectation-and-variance-error-diagnosis-clean-room",
       "solution_anchor": "sol:04-expectation-and-variance-error-diagnosis",
       "problem": "A student computes E[X^2]-E[X] and calls it variance. Fix the formula."
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:04-expectation-and-variance-indicator-covariance",
+      "difficulty": "medium",
+      "originality_signature": "04-expectation-and-variance-indicator-covariance-clean-room-20260529",
+      "solution_anchor": "sol:04-expectation-and-variance-indicator-covariance",
+      "problem": "Two draws are made without replacement from 6 tickets, 2 of which are marked. Let I1 and I2 indicate marked tickets. Compute E[I1+I2] and Cov(I1,I2)."
     }
   ],
   "solutions": [
@@ -66,6 +74,11 @@
       "anchor": "sol:04-expectation-and-variance-error-diagnosis",
       "exercise_anchor": "exr:04-expectation-and-variance-error-diagnosis",
       "solution": "Variance is E[X^2]-(E[X])^2. The mean must be squared."
+    },
+    {
+      "anchor": "sol:04-expectation-and-variance-indicator-covariance",
+      "exercise_anchor": "exr:04-expectation-and-variance-indicator-covariance",
+      "solution": "Each indicator has expectation 2/6, so E[I1+I2]=2/3. E[I1I2]=P(both marked)=(2/6)(1/5)=1/15, while E[I1]E[I2]=1/9. Thus Cov(I1,I2)=1/15-1/9=-2/45."
     }
   ]
 }

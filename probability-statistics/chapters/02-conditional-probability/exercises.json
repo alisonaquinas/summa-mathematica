@@ -39,6 +39,14 @@
       "originality_signature": "02-conditional-probability-error-diagnosis-clean-room",
       "solution_anchor": "sol:02-conditional-probability-error-diagnosis",
       "problem": "A student says mutually exclusive events are independent because they do not overlap. Correct this."
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:02-conditional-probability-tree-table",
+      "difficulty": "medium",
+      "originality_signature": "02-conditional-probability-tree-table-clean-room-20260529",
+      "solution_anchor": "sol:02-conditional-probability-tree-table",
+      "problem": "A part comes from line A with probability 0.6 and line B with probability 0.4. Defect rates are 0.03 and 0.08. Build the joint defect table and find P(B | defective)."
     }
   ],
   "solutions": [
@@ -66,6 +74,11 @@
       "anchor": "sol:02-conditional-probability-error-diagnosis",
       "exercise_anchor": "exr:02-conditional-probability-error-diagnosis",
       "solution": "If nonempty events are mutually exclusive, P(A intersect B)=0 but P(A)P(B)>0, so they are not independent."
+    },
+    {
+      "anchor": "sol:02-conditional-probability-tree-table",
+      "exercise_anchor": "exr:02-conditional-probability-tree-table",
+      "solution": "The defective joint cells are A: 0.6*0.03=0.018 and B: 0.4*0.08=0.032. Total defective probability is 0.050, so P(B | defective)=0.032/0.050=0.64."
     }
   ]
 }

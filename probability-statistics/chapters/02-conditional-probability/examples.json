@@ -23,5 +23,18 @@
     ],
     "answer": "A and B are independent.",
     "check": "They are not disjoint because P(A intersect B)=0.2."
+  },
+  {
+    "id": "ex:02-conditional-probability-tree-table",
+    "problem": "A message is spam with probability 0.2. A filter flags 90% of spam and 10% of nonspam. Build the table and find P(spam | flagged).",
+    "setup": "Partition by spam status and multiply each prior by the conditional flag rate.",
+    "steps": [
+      "Spam and flagged: 0.2*0.9=0.18.",
+      "Nonspam and flagged: 0.8*0.1=0.08.",
+      "Total flagged probability is 0.18+0.08=0.26.",
+      "Divide the spam flagged cell by the flagged column total."
+    ],
+    "answer": "P(spam | flagged)=0.18/0.26=9/13.",
+    "check": "The tree branches and two-way table contain the same joint probabilities."
   }
 ]

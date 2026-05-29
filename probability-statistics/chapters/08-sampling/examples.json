@@ -22,5 +22,18 @@
     ],
     "answer": "The study may show association, but a causal claim is not warranted from self-selection alone.",
     "check": "The flaw is design-based, not a missing p-value."
+  },
+  {
+    "id": "ex:08-sampling-stratified-nonresponse",
+    "problem": "A college samples 100 first-year students and 100 seniors to estimate average weekly study hours. Only 40 first-years respond. What must the report say before giving an estimate?",
+    "setup": "The design intentionally stratifies by class year, but response differs by stratum.",
+    "steps": [
+      "State the target population: enrolled students in the college.",
+      "State the frame: current enrollment lists split by class year.",
+      "Use stratum weights if the college has unequal numbers of first-years and seniors.",
+      "Flag possible nonresponse bias in the first-year stratum."
+    ],
+    "answer": "The estimate needs design weights and a nonresponse caveat; it should not be reported as a simple unqualified average of respondents.",
+    "check": "Stratification helps representation only if weights and response behavior are handled."
   }
 ]

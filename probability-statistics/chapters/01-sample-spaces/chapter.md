@@ -5,10 +5,14 @@ sources:
   - probability-statistics-repo-derived ch.1
 kg_deps:
   def:probability-statistics-sample-spaces: []
+  def:probability-statistics-event-algebra:
+    - def:probability-statistics-sample-spaces
   thm:probability-statistics-sample-spaces-test:
     - def:probability-statistics-sample-spaces
+    - def:probability-statistics-event-algebra
 exports:
   - def:probability-statistics-sample-spaces
+  - def:probability-statistics-event-algebra
   - thm:probability-statistics-sample-spaces-test
 ---
 
@@ -35,6 +39,9 @@ the random mechanism, assumptions, computation, and interpretation are visible.
 > [!def] Probability Statistics Sample Spaces {#def:probability-statistics-sample-spaces}
 > A sample space is a set Omega of mutually exclusive outcomes detailed enough to answer the question. An event is a subset of Omega. A probability model assigns P(A) to events with P(Omega)=1, P(A)>=0, and additivity for disjoint events.
 
+> [!def] Event Algebra {#def:probability-statistics-event-algebra}
+> Event algebra translates words into set operations on the same sample space: complement means not A, union means at least one event occurs, intersection means all listed events occur, and each operation must preserve the chosen outcome granularity.
+
 > [!thm] Probability Statistics Sample Spaces Test {#thm:probability-statistics-sample-spaces-test}
 > A sample-space solution is complete when the outcome granularity is explicit, events are written as sets, the probability rule is justified, and the final probability still refers to the original experiment.
 > [!proof]
@@ -59,6 +66,8 @@ Probability starts before arithmetic. Rolling two dice can use ordered pairs (i,
 Event algebra keeps language exact: A complement means not A, A union B means at least one occurs, and A intersect B means both occur.
 
 The addition rule subtracts the overlap that was counted twice. In a nonuniform model, add assigned probabilities rather than counting labels.
+
+Modeling granularity is a choice, not decoration. Use the coarsest outcome description that still makes all needed events measurable and all probabilities justified. If the randomizer is physical tickets, color labels may be enough for a color question; if the question also asks whether the chosen ticket was first entered into the box, the outcome must remember both color and entry status.
 
 Useful formulas and checks:
 
@@ -103,6 +112,21 @@ A compact teaching table:
 > **Answer.** P(not red)=2/6+1/6=1/2.
 >
 > **Check.** Using 1/3 for each color silently changes the model.
+> [!example] Granularity and event algebra {#ex:01-sample-spaces-granularity}
+> **Problem.** A bag has tickets R1, R2, R3, B1, and B2. One ticket is drawn uniformly. Let A be "red" and C be "label number is 1 or 2." Compute P(A union C).
+>
+> **Setup.** Use ticket-level outcomes because color alone cannot decide C.
+>
+> **Steps.**
+>
+> 1. Omega={R1,R2,R3,B1,B2}.
+> 2. A={R1,R2,R3}; C={R1,R2,B1,B2}.
+> 3. A intersect C={R1,R2}.
+> 4. P(A union C)=(3+4-2)/5=1.
+>
+> **Answer.** P(A union C)=1.
+>
+> **Check.** The coarser color sample space loses the label event.
 
 ## Working Method
 

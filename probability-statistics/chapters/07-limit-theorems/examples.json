@@ -22,5 +22,30 @@
     ],
     "answer": "The approximation is about 0.029.",
     "check": "Both np and n(1-p) equal 50, so the approximation is plausible."
+  },
+  {
+    "id": "ex:07-limit-theorems-monte-carlo",
+    "problem": "A simulation estimates a probability by the average of 10,000 Bernoulli indicators and gets phat=0.37. Approximate the Monte Carlo standard error.",
+    "setup": "Treat the simulated indicators as iid Bernoulli outputs.",
+    "steps": [
+      "Estimate variance by phat(1-phat)=0.37*0.63.",
+      "Divide by n=10,000 for the variance of the average.",
+      "MCSE=sqrt(0.37*0.63/10000)=0.0048."
+    ],
+    "answer": "The simulation noise is about 0.005.",
+    "check": "More simulation replications reduce Monte Carlo error, not model bias."
+  },
+  {
+    "id": "ex:07-limit-theorems-lln-clt-simulation",
+    "problem": "A Bernoulli(0.3) simulation uses 400 trials per run and 2000 repeated runs. What should be plotted to illustrate LLN and CLT?",
+    "setup": "One long run shows stabilization; many run means show a sampling distribution.",
+    "steps": [
+      "For LLN, plot the running success proportion across the 400 trials in one run.",
+      "For CLT, compute 2000 sample proportions from runs of size 400.",
+      "Center at 0.3 and scale by sqrt(0.3*0.7/400).",
+      "Compare the standardized histogram with an N(0,1) curve."
+    ],
+    "answer": "LLN uses a path plot of running averages; CLT uses the distribution of standardized sample proportions.",
+    "check": "The first plot concerns convergence in probability along sample size; the second concerns convergence in distribution across repeated samples."
   }
 ]

@@ -23,5 +23,31 @@
     ],
     "answer": "The result is a bootstrap-estimated SE for the sample median.",
     "check": "Bootstrap addresses sampling variability, not bad sampling design."
+  },
+  {
+    "id": "ex:14-simulation-bootstrap-table",
+    "problem": "Four bootstrap medians from a toy run are 5, 8, 8, 10. Compute their mean and sample standard deviation as a rough bootstrap SE.",
+    "setup": "Treat the bootstrap medians as a small output table.",
+    "steps": [
+      "Mean=(5+8+8+10)/4=7.75.",
+      "Deviations are -2.75, 0.25, 0.25, 2.25.",
+      "Sum squared deviations is 12.75.",
+      "Sample variance is 12.75/3=4.25, so sd=sqrt(4.25)=2.06."
+    ],
+    "answer": "The rough bootstrap SE is 2.06.",
+    "check": "Four resamples are too few for a real analysis; this table only teaches the calculation."
+  },
+  {
+    "id": "ex:14-simulation-workflow-audit",
+    "problem": "A report simulates 5000 normal samples using seed 314, estimates a tail probability, and then bootstraps a survey median. What workflow details should be recorded?",
+    "setup": "Treat model simulation and bootstrap as two related but distinct computational experiments.",
+    "steps": [
+      "For Monte Carlo, record generator, parameters, seed, replications, statistic, estimate, and MCSE.",
+      "Compare the estimate with an analytic or higher-replication check when possible.",
+      "For bootstrap, record resample size, replacement rule, number of resamples, statistic, and interval method.",
+      "State whether survey design or nonresponse could bias the bootstrap target."
+    ],
+    "answer": "The report needs reproducibility settings, uncertainty from finite computation, and a model/design-bias caveat.",
+    "check": "A seed makes the run auditable; it does not validate the generator or survey design."
   }
 ]

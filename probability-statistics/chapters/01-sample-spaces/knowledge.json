@@ -4,18 +4,26 @@
     {
       "id": "def:probability-statistics-sample-spaces",
       "deps": []
+    },
+    {
+      "id": "def:probability-statistics-event-algebra",
+      "deps": [
+        "def:probability-statistics-sample-spaces"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:probability-statistics-sample-spaces-test",
       "deps": [
-        "def:probability-statistics-sample-spaces"
+        "def:probability-statistics-sample-spaces",
+        "def:probability-statistics-event-algebra"
       ]
     }
   ],
   "exports": [
     "def:probability-statistics-sample-spaces",
+    "def:probability-statistics-event-algebra",
     "thm:probability-statistics-sample-spaces-test"
   ]
 }

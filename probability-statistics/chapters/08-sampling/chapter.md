@@ -59,6 +59,8 @@ Random sampling supports generalization; random assignment supports causal compa
 
 Blocking and stratification use known sources of variation. Randomize within blocks in experiments; sample within strata and weight if sampling fractions differ in surveys.
 
+Design analysis should name the failure mode. Coverage bias comes from missing population members in the frame. Nonresponse bias comes from selected units not supplying data. Measurement bias comes from the instrument. Confounding comes from treatment groups differing before treatment. Randomization addresses some of these, but not all.
+
 Useful formulas and checks:
 
 - $sample proportion phat=x/n$
@@ -101,6 +103,21 @@ A compact teaching table:
 > **Answer.** The study may show association, but a causal claim is not warranted from self-selection alone.
 >
 > **Check.** The flaw is design-based, not a missing p-value.
+> [!example] Stratified design with nonresponse {#ex:08-sampling-stratified-nonresponse}
+> **Problem.** A college samples 100 first-year students and 100 seniors to estimate average weekly study hours. Only 40 first-years respond. What must the report say before giving an estimate?
+>
+> **Setup.** The design intentionally stratifies by class year, but response differs by stratum.
+>
+> **Steps.**
+>
+> 1. State the target population: enrolled students in the college.
+> 2. State the frame: current enrollment lists split by class year.
+> 3. Use stratum weights if the college has unequal numbers of first-years and seniors.
+> 4. Flag possible nonresponse bias in the first-year stratum.
+>
+> **Answer.** The estimate needs design weights and a nonresponse caveat; it should not be reported as a simple unqualified average of respondents.
+>
+> **Check.** Stratification helps representation only if weights and response behavior are handled.
 
 ## Working Method
 

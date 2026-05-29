@@ -39,6 +39,14 @@
       "originality_signature": "10-confidence-intervals-error-diagnosis-clean-room",
       "solution_anchor": "sol:10-confidence-intervals-error-diagnosis",
       "problem": "A student interprets a 95% CI as containing 95% of individual observations. Correct it."
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:10-confidence-intervals-assumption-check",
+      "difficulty": "medium",
+      "originality_signature": "10-confidence-intervals-assumption-check-clean-room-20260529",
+      "solution_anchor": "sol:10-confidence-intervals-assumption-check",
+      "problem": "A one-proportion z interval is proposed for 8 successes in 12 trials from a convenience sample. Name two assumption problems before computing."
     }
   ],
   "solutions": [
@@ -66,6 +74,11 @@
       "anchor": "sol:10-confidence-intervals-error-diagnosis",
       "exercise_anchor": "exr:10-confidence-intervals-error-diagnosis",
       "solution": "A confidence interval estimates a parameter, not the range containing individual observations."
+    },
+    {
+      "anchor": "sol:10-confidence-intervals-assumption-check",
+      "exercise_anchor": "exr:10-confidence-intervals-assumption-check",
+      "solution": "The convenience sample threatens design validity. Also the normal approximation is weak because expected successes/failures from the sample are 8 and 4, especially the failures count. Use a better design and an exact or adjusted interval if appropriate."
     }
   ]
 }

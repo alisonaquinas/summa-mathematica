@@ -12,3 +12,4 @@ score: 18/20
 - logical flow: topic concepts lead to method and verification.
 - voice: impersonal mathematical exposition.
 - term control: LLN, CLT, sampling distributions, standard error are distinguished.
+- 2026-05-29 remediation: added LLN path-plot versus CLT repeated-sample histogram comparison and matching practice.

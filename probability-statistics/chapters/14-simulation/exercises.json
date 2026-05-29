@@ -39,6 +39,14 @@
       "originality_signature": "14-simulation-error-diagnosis-clean-room",
       "solution_anchor": "sol:14-simulation-error-diagnosis",
       "problem": "A student bootstraps a convenience sample and claims population representativeness. Correct it."
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:14-simulation-workflow-audit",
+      "difficulty": "medium",
+      "originality_signature": "14-simulation-workflow-audit-clean-room-20260529",
+      "solution_anchor": "sol:14-simulation-workflow-audit",
+      "problem": "List the minimum report fields for a Monte Carlo estimate of a tail probability and a bootstrap percentile interval for a median."
     }
   ],
   "solutions": [
@@ -66,6 +74,11 @@
       "anchor": "sol:14-simulation-error-diagnosis",
       "exercise_anchor": "exr:14-simulation-error-diagnosis",
       "solution": "Bootstrap resamples observed data; it does not repair nonrandom sampling or coverage bias."
+    },
+    {
+      "anchor": "sol:14-simulation-workflow-audit",
+      "exercise_anchor": "exr:14-simulation-workflow-audit",
+      "solution": "For Monte Carlo: generator, parameters, seed, replications, statistic, estimate, and MCSE. For bootstrap: original data/design caveat, resample size, replacement rule, number of resamples, statistic, percentile rule, and resulting interval."
     }
   ]
 }

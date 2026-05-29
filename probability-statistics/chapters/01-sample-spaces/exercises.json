@@ -39,6 +39,14 @@
       "originality_signature": "01-sample-spaces-error-diagnosis-clean-room",
       "solution_anchor": "sol:01-sample-spaces-error-diagnosis",
       "problem": "A student says two dice have 11 possible sums, so P(sum 7)=1/11. Identify and fix the error."
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:01-sample-spaces-granularity",
+      "difficulty": "medium",
+      "originality_signature": "01-sample-spaces-granularity-clean-room-20260529",
+      "solution_anchor": "sol:01-sample-spaces-granularity",
+      "problem": "A box has A1, A2, B1, and C1 tickets, drawn uniformly. Let E be letter A or B and F be number 1. Choose a sample space and compute P(E union F)."
     }
   ],
   "solutions": [
@@ -66,6 +74,11 @@
       "anchor": "sol:01-sample-spaces-error-diagnosis",
       "exercise_anchor": "exr:01-sample-spaces-error-diagnosis",
       "solution": "The sums are not equally likely. In the ordered-pair sample space, six of 36 outcomes have sum 7, so the probability is 1/6."
+    },
+    {
+      "anchor": "sol:01-sample-spaces-granularity",
+      "exercise_anchor": "exr:01-sample-spaces-granularity",
+      "solution": "Use ticket-level outcomes {A1,A2,B1,C1}. E={A1,A2,B1}; F={A1,B1,C1}; E intersect F={A1,B1}. Thus P(E union F)=(3+3-2)/4=1."
     }
   ]
 }

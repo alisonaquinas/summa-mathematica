@@ -12,3 +12,4 @@ score: 18/20
 - logical flow: topic concepts lead to method and verification.
 - voice: impersonal mathematical exposition.
 - term control: Conditional probability, independence versus disjointness, law of total probability, Bayes' rule are distinguished.
+- 2026-05-29 remediation: added tree-to-table Bayes conversion, total-probability denominator practice, and independence/disjointness reinforcement.

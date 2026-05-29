@@ -23,5 +23,30 @@
     ],
     "answer": "The sample mean has lower variance by a factor of n.",
     "check": "Unbiasedness alone does not identify the better estimator."
+  },
+  {
+    "id": "ex:09-estimation-mse",
+    "problem": "Estimator A has bias 0 and variance 9. Estimator B has bias 1 and variance 4. Compare MSE.",
+    "setup": "Use MSE=variance+bias^2.",
+    "steps": [
+      "MSE(A)=9+0^2=9.",
+      "MSE(B)=4+1^2=5.",
+      "Smaller MSE means smaller expected squared error under the model."
+    ],
+    "answer": "B has lower MSE despite being biased.",
+    "check": "Bias alone is not the full quality criterion."
+  },
+  {
+    "id": "ex:09-estimation-mom-likelihood",
+    "problem": "Data from an exponential model have sample mean 5. Estimate the rate lambda by method of moments, then state the sufficient statistic for likelihood estimation.",
+    "setup": "For Exponential(lambda), E[X]=1/lambda and the likelihood depends on the sample through sum X_i.",
+    "steps": [
+      "Set sample mean equal to 1/lambda.",
+      "Solve lambdahat=1/5=0.2.",
+      "The likelihood is proportional to lambda^n exp(-lambda sum X_i).",
+      "Therefore sum X_i is the data reduction needed for lambda."
+    ],
+    "answer": "The method-of-moments estimate is 0.2, and sum X_i is sufficient under the exponential model.",
+    "check": "The conclusion is model-conditional; a different sampling model changes the likelihood."
   }
 ]

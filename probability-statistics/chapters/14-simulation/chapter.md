@@ -68,6 +68,8 @@ Simulation randomness is not a substitute for model specification. Say what is g
 
 The bootstrap approximates a sampling distribution by resampling with replacement from observed data and recomputing the statistic. It inherits design defects of the original sample.
 
+A simulation workflow should separate three errors: random Monte Carlo error from finite replications, statistical sampling error from limited data, and model bias from a wrong generator. More replications reduce the first error only. Bootstrap runs address sampling variability around the observed sample, not whether the sample came from the right population.
+
 Basic pseudocode:
 
 ```text
@@ -137,6 +139,21 @@ A compact teaching table:
 > **Answer.** The rough bootstrap SE is 2.06.
 >
 > **Check.** Four resamples are too few for a real analysis; this table only teaches the calculation.
+> [!example] Monte Carlo and bootstrap workflow audit {#ex:14-simulation-workflow-audit}
+> **Problem.** A report simulates 5000 normal samples using seed 314, estimates a tail probability, and then bootstraps a survey median. What workflow details should be recorded?
+>
+> **Setup.** Treat model simulation and bootstrap as two related but distinct computational experiments.
+>
+> **Steps.**
+>
+> 1. For Monte Carlo, record generator, parameters, seed, replications, statistic, estimate, and MCSE.
+> 2. Compare the estimate with an analytic or higher-replication check when possible.
+> 3. For bootstrap, record resample size, replacement rule, number of resamples, statistic, and interval method.
+> 4. State whether survey design or nonresponse could bias the bootstrap target.
+>
+> **Answer.** The report needs reproducibility settings, uncertainty from finite computation, and a model/design-bias caveat.
+>
+> **Check.** A seed makes the run auditable; it does not validate the generator or survey design.
 
 ## Working Method
 

@@ -57,6 +57,8 @@ The common pattern is estimate plus/minus critical value times SE. The critical 
 
 Use z procedures for proportions and known-sigma mean models when conditions justify them. Use t procedures for means when sigma is unknown and the sample is reasonably normal or large.
 
+Assumption checks are part of the interval, not optional commentary. Check how the sample was obtained, whether observations can be treated as independent, whether the reference distribution is credible, and whether the standard error formula matches the design. A formula can be arithmetically correct and still answer the wrong question.
+
 After data are observed, the parameter is not random in frequentist inference. A 95% confidence statement describes long-run coverage of the method.
 
 Useful formulas and checks:
@@ -100,6 +102,21 @@ A compact teaching table:
 > **Answer.** The interval is approximately (0.516, 0.604).
 >
 > **Check.** Expected successes and failures are both large.
+> [!example] Assumption check before interval choice {#ex:10-confidence-intervals-assumption-check}
+> **Problem.** A class of 18 students reports quiz times. The sample mean is 42 minutes, s=9, and a dotplot has one extreme high value. What interval issue must be resolved before using a t interval?
+>
+> **Setup.** The t interval for a mean assumes independent observations and a sampling distribution for the mean that is reasonably t-like.
+>
+> **Steps.**
+>
+> 1. Check whether the class is a sample from a broader target or the whole target group.
+> 2. Inspect whether the extreme value is a data error or genuine skew.
+> 3. For n=18, strong skew or an outlier can make the t reference unstable.
+> 4. Consider a transformation, robust/bootstrap interval, or a narrower target statement.
+>
+> **Answer.** Do not mechanically report 42 +/- t* 9/sqrt(18) until design and outlier assumptions are resolved.
+>
+> **Check.** The obstacle is not computing SE; it is justifying the repeated-sampling procedure.
 
 ## Working Method
 

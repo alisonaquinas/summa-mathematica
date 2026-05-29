@@ -65,6 +65,8 @@ Variance is different: Var(aX+b)=a^2 Var(X), and Var(X+Y)=Var(X)+Var(Y)+2 Cov(X,
 
 Indicators turn counting into expectation. If I_i marks whether event A_i occurs, then E[sum I_i]=sum P(A_i).
 
+Covariance is the correction for double-counted dependence. Expanding Var(X+Y) gives E[(X-mu_X+Y-mu_Y)^2], so the cross term is 2E[(X-mu_X)(Y-mu_Y)]=2 Cov(X,Y). Total expectation works similarly: average within groups first, then average group means by group probabilities.
+
 Useful formulas and checks:
 
 - $E[X]=sum_x x p(x)$
@@ -125,6 +127,21 @@ A compact teaching table:
 > For continuous variables, replace sums by integrals. If X has density
 > f(x)=2x on 0<=x<=1, then E[X]=int_0^1 x*2x dx=2/3 and
 > E[X^2]=int_0^1 x^2*2x dx=1/2, so Var(X)=1/2-(2/3)^2=1/18.
+> [!example] Indicators and covariance {#ex:04-expectation-and-variance-indicator-covariance}
+> **Problem.** Draw two cards without replacement from a 10-card deck with 4 red cards. Let I1 and I2 mark whether draw 1 and draw 2 are red. Find E[I1+I2] and Cov(I1,I2).
+>
+> **Setup.** Each draw has red probability 4/10, but the indicators are dependent.
+>
+> **Steps.**
+>
+> 1. E[I1+I2]=E[I1]+E[I2]=0.4+0.4=0.8.
+> 2. E[I1I2]=P(both red)=(4/10)(3/9)=2/15.
+> 3. E[I1]E[I2]=0.4*0.4=0.16.
+> 4. Cov(I1,I2)=2/15-0.16=-1/37.5.
+>
+> **Answer.** E[I1+I2]=0.8 and Cov(I1,I2)=-0.0267.
+>
+> **Check.** Linearity gives the mean without independence; covariance records the without-replacement dependence.
 
 ## Working Method
 

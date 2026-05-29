@@ -58,6 +58,8 @@ For a discrete variable, probabilities are masses and sum to 1. For a continuous
 
 The cdf works for both types. It is nondecreasing, approaches 0 to the left and 1 to the right, and has jumps exactly where there are point masses.
 
+Mixed distributions need both habits. If a variable has a point mass and a continuous part, the cdf has a jump at the mass and smooth growth over intervals with density. Interval probabilities still use right-minus-left cdf values, with attention to which endpoints include jumps.
+
 Useful formulas and checks:
 
 - $p_X(x)=P(X=x)$
@@ -98,6 +100,21 @@ A compact teaching table:
 > **Answer.** P(0.25<X<0.75)=0.5, while P(X=0.5)=0.
 >
 > **Check.** The total integral from 0 to 1 is 1.
+> [!example] Cdf and mixed support {#ex:03-random-variables-mixed-cdf}
+> **Problem.** X equals 0 with probability 0.3. With probability 0.7 it is uniform on (0,1). Find F(0), F(0.4), and P(0<X<=0.4).
+>
+> **Setup.** Combine the point mass at 0 with the continuous uniform part.
+>
+> **Steps.**
+>
+> 1. F(0)=P(X<=0)=0.3.
+> 2. For 0<x<1, F(x)=0.3+0.7x.
+> 3. F(0.4)=0.3+0.7*0.4=0.58.
+> 4. P(0<X<=0.4)=F(0.4)-F(0)=0.28.
+>
+> **Answer.** F(0)=0.3, F(0.4)=0.58, and P(0<X<=0.4)=0.28.
+>
+> **Check.** The jump at 0 is included in F(0), but not in P(0<X<=0.4).
 
 ## Working Method
 

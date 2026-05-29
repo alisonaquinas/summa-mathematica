@@ -12,6 +12,13 @@
       "deps": [
         "def:linear-algebra-diagonalization"
       ]
+    },
+    {
+      "id": "prop:diagonalization-powers",
+      "deps": [
+        "def:linear-algebra-diagonalization",
+        "thm:linear-algebra-diagonalization-test"
+      ]
     }
   ],
   "exports": [

@@ -12,3 +12,5 @@ score: 18/20
 - logical flow: concepts build toward computation and verification.
 - voice: impersonal mathematical exposition.
 - term control: square matrix, signed area, volume scaling, row operations are distinguished.
+- remediation note: row-operation ledgers and determinant-law verification are
+  now worked numerically, not only stated as rules.

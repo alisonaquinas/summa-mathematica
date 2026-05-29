@@ -37,6 +37,19 @@
     "check": "`U Sigma V^T=A`, and both direction matrices are orthonormal."
   },
   {
+    "id": "ex:spectral-ideas-rank-one-svd",
+    "problem": "For `A=[4 0; 0 2]`, find the best rank-one SVD approximation and the squared-energy share it retains.",
+    "setup": "Keep the largest singular value and its directions.",
+    "steps": [
+      "Compute `A^T A=[16 0; 0 4]`.",
+      "Read singular values `4` and `2`.",
+      "Keep the leading term `4 e_1 e_1^T`.",
+      "Compute retained share `16/(16+4)`."
+    ],
+    "answer": "The rank-one approximation is `[4 0; 0 0]`, retaining `0.8`, or `80%`, of squared energy.",
+    "check": "The discarded squared energy is `2^2=4`, which is `20%` of the total."
+  },
+  {
     "id": "ex:spectral-ideas-pca-variance",
     "problem": "A centered data matrix has singular values `6` and `2`. Find the first principal variance share.",
     "setup": "PCA variance shares use squared singular values.",

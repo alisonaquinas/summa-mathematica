@@ -12,6 +12,12 @@
       "deps": [
         "def:linear-algebra-determinants"
       ]
+    },
+    {
+      "id": "prop:determinants-row-operation-ledger",
+      "deps": [
+        "def:linear-algebra-determinants"
+      ]
     }
   ],
   "exports": [

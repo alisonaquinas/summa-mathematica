@@ -22,5 +22,29 @@
     ],
     "answer": "The eigenspace is `span((1,0))`, so there is only one independent eigenvector. The matrix is not diagonalizable.",
     "check": "No eigenvector basis exists."
+  },
+  {
+    "id": "ex:diagonalization-repeated-success",
+    "problem": "Decide whether `A=[3 0; 0 3]` is diagonalizable.",
+    "setup": "Check the eigenspace for repeated eigenvalue `3`.",
+    "steps": [
+      "Observe that the characteristic polynomial is `(3-lambda)^2`.",
+      "Compute `A-3I=0`.",
+      "Count the eigenspace dimension."
+    ],
+    "answer": "The eigenspace is all of `R^2`, so the matrix is diagonalizable with `P=I` and `D=[3 0; 0 3]`.",
+    "check": "The repeated eigenvalue succeeds because it has two independent eigenvectors."
+  },
+  {
+    "id": "ex:diagonalization-powers",
+    "problem": "For `A=[4 1; 2 3]`, compute `A^3` using `A=PDP^{-1}`.",
+    "setup": "Use `P=[1 1; 1 -2]`, `D=[5 0; 0 2]`, and `P^{-1}=(-1/3)[-2 -1; -1 1]`.",
+    "steps": [
+      "Compute `D^3=[125 0; 0 8]`.",
+      "Compute `PD^3`.",
+      "Multiply by `P^{-1}`."
+    ],
+    "answer": "`A^3=[86 39; 78 47]`.",
+    "check": "Direct multiplication from `A^2=[18 7; 14 11]` gives the same matrix."
   }
 ]

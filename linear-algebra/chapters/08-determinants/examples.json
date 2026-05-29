@@ -12,6 +12,30 @@
     "check": "Zero determinant matches column dependence."
   },
   {
+    "id": "ex:determinants-row-scaling-ledger",
+    "problem": "Compute `det([2 4 0; 1 3 1; 0 2 5])` by row reduction while tracking determinant changes.",
+    "setup": "Swap to get an easy pivot, then record that the swap changes the determinant sign.",
+    "steps": [
+      "Swap rows 1 and 2.",
+      "Use row replacement to reach `[1 3 1; 0 -2 -2; 0 0 3]`.",
+      "Multiply the triangular diagonal and undo the one swap sign."
+    ],
+    "answer": "The triangular determinant after the swap is `-6`, so the original determinant is `6`.",
+    "check": "Cofactor expansion gives `2 det([3 1; 2 5])-4 det([1 1; 0 5])=6`."
+  },
+  {
+    "id": "ex:determinants-product-law",
+    "problem": "Let `A=[1 2; 0 3]` and `B=[4 1; 2 1]`. Verify `det(AB)=det(A)det(B)` numerically.",
+    "setup": "Compute the two sides independently.",
+    "steps": [
+      "Compute `det(A)=3` and `det(B)=2`.",
+      "Compute `AB=[8 3; 6 3]`.",
+      "Compute `det(AB)=8*3-3*6`."
+    ],
+    "answer": "Both sides equal `6`.",
+    "check": "The determinant law agrees with direct multiplication."
+  },
+  {
     "id": "ex:determinants-cofactor-expansion",
     "problem": "Compute `det([2 0 1; 3 0 -1; 4 5 2])`.",
     "setup": "Expand along the sparse second column.",

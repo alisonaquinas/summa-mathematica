@@ -51,6 +51,11 @@ Failure is structural, not cosmetic. A matrix can have the right eigenvalue
 count as roots but too few eigenvectors. Then no change of basis can make the
 map act by independent coordinate scalings.
 
+> [!prop] Powers Through Diagonalization {#prop:diagonalization-powers}
+> If `A=PDP^{-1}`, then for every positive integer `k`,
+> `A^k=PD^kP^{-1}`. The formula is valid only after `P` has been verified as
+> an eigenvector basis, for example by checking `AP=PD`.
+
 ### Load-Bearing Concepts
 
 - eigenbasis
@@ -103,6 +108,42 @@ map act by independent coordinate scalings.
 >
 > **Check.** There is no eigenvector basis, so `A` is not diagonalizable.
 
+> [!example] Repeated Eigenvalue Success {#ex:diagonalization-repeated-success}
+> **Problem.** Decide whether `A=[3 0; 0 3]` is diagonalizable, even though
+> its only eigenvalue is repeated.
+>
+> **Setup.** Compare algebraic and geometric multiplicity for `lambda=3`.
+>
+> **Steps.**
+>
+> 1. The characteristic polynomial is `(3-lambda)^2`.
+> 2. `A-3I` is the zero matrix.
+> 3. The eigenspace is all of `R^2`.
+>
+> **Answer.** The eigenspace has dimension `2`, so there is an eigenbasis.
+> The matrix is diagonalizable; take `P=I` and `D=[3 0; 0 3]`.
+>
+> **Check.** Repetition did not cause failure because the repeated eigenspace
+> supplied two independent eigenvectors.
+
+> [!example] Powers From Diagonalization {#ex:diagonalization-powers}
+> **Problem.** For `A=[4 1; 2 3]`, compute `A^3` using the diagonalization
+> from the full workflow example.
+>
+> **Setup.** Use `P=[1 1; 1 -2]`, `D=[5 0; 0 2]`, and
+> `P^{-1}=(1/-3)[-2 -1; -1 1]`.
+>
+> **Steps.**
+>
+> 1. Replace `D` by `D^3=[125 0; 0 8]`.
+> 2. Compute `PD^3=[125 8; 125 -16]`.
+> 3. Multiply by `P^{-1}`.
+>
+> **Answer.** `A^3=P D^3 P^{-1}=[86 39; 78 47]`.
+>
+> **Check.** Direct multiplication gives `A^2=[18 7; 14 11]` and
+> `A^3=A^2A=[86 39; 78 47]`.
+
 ## Working Method
 
 1. Find all eigenvalues and algebraic multiplicities.
@@ -122,8 +163,8 @@ eigenvalue and check `AP=PD`.
 ## Practice Directions
 
 Practice should include a matrix with distinct eigenvalues, a repeated
-eigenvalue that succeeds, a repeated eigenvalue that fails, and a power
-computation using `PD^kP^{-1}`.
+eigenvalue that succeeds, a repeated eigenvalue that fails, and a full power
+computation using `PD^kP^{-1}` with an `AP=PD` check.
 
 ## Replies
 

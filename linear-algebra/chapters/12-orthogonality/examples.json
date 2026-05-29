@@ -12,6 +12,31 @@
     "check": "`u_1 dot u_2=0`."
   },
   {
+    "id": "ex:orthogonality-projection-subspace",
+    "problem": "Project `b=(2,3,4)` onto the subspace with orthonormal basis `q_1=(1,0,0)` and `q_2=(0,1/sqrt(2),1/sqrt(2))`.",
+    "setup": "Use the orthonormal projection formula.",
+    "steps": [
+      "Compute `b dot q_1=2`.",
+      "Compute `b dot q_2=7/sqrt(2)`.",
+      "Add the two projection components."
+    ],
+    "answer": "The projection is `(2,7/2,7/2)`.",
+    "check": "The residual `(0,-1/2,1/2)` is orthogonal to both basis vectors."
+  },
+  {
+    "id": "ex:orthogonality-qr-workflow",
+    "problem": "Find a QR factorization for `A=[1 1; 1 0]`.",
+    "setup": "Apply Gram-Schmidt to the columns.",
+    "steps": [
+      "Normalize the first column to get `q_1=(1/sqrt(2))(1,1)`.",
+      "Subtract the projection of the second column onto `q_1`.",
+      "Normalize the remaining vector to get `q_2=(1/sqrt(2))(1,-1)`.",
+      "Record the projection and norm coefficients in `R`."
+    ],
+    "answer": "`Q=(1/sqrt(2))[1 1; 1 -1]` and `R=[sqrt(2) 1/sqrt(2); 0 1/sqrt(2)]`.",
+    "check": "`Q^TQ=I` and `QR=A`."
+  },
+  {
     "id": "ex:orthogonality-least-squares-line",
     "problem": "Fit `y=c+dx` to `(0,1)`, `(1,2)`, `(2,2)` by least squares.",
     "setup": "Use normal equations.",

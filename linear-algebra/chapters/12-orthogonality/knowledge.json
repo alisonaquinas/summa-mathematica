@@ -12,6 +12,12 @@
       "deps": [
         "def:linear-algebra-orthogonality"
       ]
+    },
+    {
+      "id": "prop:orthogonality-projection-formula",
+      "deps": [
+        "def:linear-algebra-orthogonality"
+      ]
     }
   ],
   "exports": [

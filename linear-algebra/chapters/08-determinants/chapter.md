@@ -47,6 +47,12 @@ the determinant unchanged. Row interchange changes its sign. Scaling a row by
 is the product of diagonal entries. These rules explain why a missing pivot
 forces determinant zero.
 
+> [!prop] Row-Operation Ledger {#prop:determinants-row-operation-ledger}
+> During determinant computation, row replacement has factor `1`, one row swap
+> has factor `-1`, and scaling one row by `c` has factor `c`. The determinant
+> of the original matrix is recovered by dividing the final triangular
+> determinant by the product of the factors introduced during the reduction.
+
 Cofactor expansion gives a recursive definition and a useful exact method
 when a row or column has many zeros. The determinant also satisfies
 `det(AB)=det(A)det(B)`, `det(A^T)=det(A)`, and if `A` is invertible then
@@ -89,6 +95,46 @@ when a row or column has many zeros. The determinant also satisfies
 > **Check.** The third row was dependent after elimination, so the columns do
 > not span `R^3`.
 
+> [!example] Row Scaling Ledger {#ex:determinants-row-scaling-ledger}
+> **Problem.** Compute `det([2 4 0; 1 3 1; 0 2 5])` by row reduction while
+> tracking determinant changes.
+>
+> **Setup.** Use one row swap and row replacement, but do not hide the effect
+> of the swap.
+>
+> **Steps.**
+>
+> 1. Swap rows 1 and 2 to get pivot `1`; this multiplies the determinant by
+>    `-1`.
+> 2. Replace row 2 by `row 2 - 2 row 1`; row replacement leaves determinant
+>    unchanged.
+> 3. Replace row 3 by `row 3 - 2 row 2`; row replacement leaves determinant
+>    unchanged.
+> 4. Read the triangular determinant and undo the swap sign.
+>
+> **Answer.** The triangular matrix is `[1 3 1; 0 -2 -2; 0 0 3]`, with
+> determinant `-6`. Since this is the determinant after one row swap,
+> `det(A)=6`.
+>
+> **Check.** Direct cofactor expansion along the first row gives
+> `2 det([3 1; 2 5])-4 det([1 1; 0 5])=26-20=6`.
+
+> [!example] Determinant Law For A Product {#ex:determinants-product-law}
+> **Problem.** Let `A=[1 2; 0 3]` and `B=[4 1; 2 1]`. Verify
+> `det(AB)=det(A)det(B)` numerically.
+>
+> **Setup.** Compute both sides rather than quoting the law alone.
+>
+> **Steps.**
+>
+> 1. Compute `det(A)=3` and `det(B)=4*1-1*2=2`.
+> 2. Multiply matrices: `AB=[8 3; 6 3]`.
+> 3. Compute `det(AB)=8*3-3*6`.
+>
+> **Answer.** `det(AB)=6`, and `det(A)det(B)=3*2=6`.
+>
+> **Check.** The product law matches the direct determinant calculation.
+
 > [!example] Cofactor Expansion {#ex:determinants-cofactor-expansion}
 > **Problem.** Compute `det([2 0 1; 3 0 -1; 4 5 2])`.
 >
@@ -121,8 +167,8 @@ replacement only until the final triangular form.
 ## Practice Directions
 
 Practice should include `2 x 2` computations, cofactor expansion, row-operation
-tracking, triangular determinants, determinant laws, and invertibility
-decisions.
+tracking with swaps and scalings, triangular determinants, determinant laws,
+and invertibility decisions.
 
 ## Replies
 

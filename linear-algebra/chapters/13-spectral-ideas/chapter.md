@@ -145,6 +145,26 @@ variance in this simplified setting.
 > **Check.** `U Sigma V^T=[3 0; 0 1]`, and the columns of `U` and `V` are
 > orthonormal.
 
+> [!example] Rank-One SVD Approximation {#ex:spectral-ideas-rank-one-svd}
+> **Problem.** For `A=[4 0; 0 2]`, find the best rank-one SVD approximation
+> and the squared-energy share it retains.
+>
+> **Setup.** Keep the largest singular value and its singular directions.
+>
+> **Steps.**
+>
+> 1. `A^T A=[16 0; 0 4]`, so the singular values are `4` and `2`.
+> 2. The leading right and left singular direction is `e_1`.
+> 3. The rank-one approximation keeps `4 e_1 e_1^T`.
+> 4. Compare retained squared singular value with total squared singular
+>    values.
+>
+> **Answer.** The rank-one approximation is `[4 0; 0 0]`. It retains
+> `4^2/(4^2+2^2)=16/20=0.8`, or `80%`, of the squared energy.
+>
+> **Check.** The discarded part has singular value `2`, so the lost squared
+> energy is `4`, exactly `20%` of the total.
+
 > [!example] PCA From A Centered Data Matrix {#ex:spectral-ideas-pca-variance}
 > **Problem.** A centered data matrix has singular values `6` and `2`. What
 > fraction of total squared variation is captured by the first principal
@@ -185,8 +205,9 @@ orthogonal eigenspaces, or `QDQ^T`.
 ## Practice Directions
 
 Practice should include orthogonal diagonalization, hypothesis checking,
-quadratic-form classification, contrast with nonsymmetric diagonalization, and
-a short SVD/PCA interpretation.
+quadratic-form classification, contrast with nonsymmetric diagonalization,
+SVD singular-value computation, rank-one approximation, and PCA variance-share
+calculations.
 
 ## Replies
 

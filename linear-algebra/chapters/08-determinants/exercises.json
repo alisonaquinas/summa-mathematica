@@ -33,6 +33,22 @@
       "solution_anchor": "sol:determinants-synthesis"
     },
     {
+      "type": "calculation",
+      "anchor": "exr:determinants-row-ledger",
+      "difficulty": "medium",
+      "problem": "During elimination a matrix is row-swapped once and then reduced by row replacements to triangular diagonal entries `1`, `-2`, `5`. What was the original determinant?",
+      "originality_signature": "linear-algebra-determinants-row-ledger",
+      "solution_anchor": "sol:determinants-row-ledger"
+    },
+    {
+      "type": "verification",
+      "anchor": "exr:determinants-product-law",
+      "difficulty": "medium",
+      "problem": "For `A=[2 0; 1 1]` and `B=[1 3; 0 4]`, compute `det(A)det(B)` and compare with `det(AB)`.",
+      "originality_signature": "linear-algebra-determinants-product-law",
+      "solution_anchor": "sol:determinants-product-law"
+    },
+    {
       "type": "error-diagnosis",
       "anchor": "exr:determinants-error-diagnosis",
       "difficulty": "challenge",
@@ -61,6 +77,16 @@
       "anchor": "sol:determinants-synthesis",
       "exercise_anchor": "exr:determinants-synthesis",
       "solution": "`det(AB)=det(A)det(B)=-8`. Since it is nonzero, `AB` is invertible."
+    },
+    {
+      "anchor": "sol:determinants-row-ledger",
+      "exercise_anchor": "exr:determinants-row-ledger",
+      "solution": "The triangular determinant after the swap is `1*(-2)*5=-10`. One row swap changed the sign, so the original determinant is `10`."
+    },
+    {
+      "anchor": "sol:determinants-product-law",
+      "exercise_anchor": "exr:determinants-product-law",
+      "solution": "`det(A)=2`, `det(B)=4`, so `det(A)det(B)=8`. Also `AB=[2 6; 1 7]`, whose determinant is `14-6=8`."
     },
     {
       "anchor": "sol:determinants-error-diagnosis",

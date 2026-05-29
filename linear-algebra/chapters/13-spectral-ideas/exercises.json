@@ -42,6 +42,14 @@
     },
     {
       "type": "application",
+      "anchor": "exr:spectral-ideas-rank-one-approximation",
+      "difficulty": "medium",
+      "problem": "For singular values `10`, `6`, and `2`, what squared-energy share is retained by the best rank-one SVD approximation?",
+      "originality_signature": "linear-algebra-spectral-ideas-rank-one-approximation",
+      "solution_anchor": "sol:spectral-ideas-rank-one-approximation"
+    },
+    {
+      "type": "application",
       "anchor": "exr:spectral-ideas-pca",
       "difficulty": "medium",
       "problem": "A centered data matrix has singular values `5`, `3`, and `0`. What proportion of squared variation is captured by the first two principal directions?",
@@ -82,6 +90,11 @@
       "anchor": "sol:spectral-ideas-svd",
       "exercise_anchor": "exr:spectral-ideas-svd",
       "solution": "`A^T A=[0 0; 0 4]`. Its eigenvalues are `4` and `0`, so the singular values are `2` and `0`. A right singular direction for the nonzero singular value is `e_2=(0,1)`, since `Ae_2=(2,0)` has length `2`."
+    },
+    {
+      "anchor": "sol:spectral-ideas-rank-one-approximation",
+      "exercise_anchor": "exr:spectral-ideas-rank-one-approximation",
+      "solution": "Squared singular values are `100`, `36`, and `4`, total `140`. Rank one keeps `100/140=5/7`, about `71.4%`."
     },
     {
       "anchor": "sol:spectral-ideas-pca",

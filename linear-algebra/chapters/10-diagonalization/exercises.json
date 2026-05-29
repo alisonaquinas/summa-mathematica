@@ -33,6 +33,22 @@
       "solution_anchor": "sol:diagonalization-synthesis"
     },
     {
+      "type": "calculation",
+      "anchor": "exr:diagonalization-power-numeric",
+      "difficulty": "medium",
+      "problem": "If `A=PDP^{-1}` with `P=[1 1; 1 -1]` and `D=[3 0; 0 1]`, compute `A^2` explicitly.",
+      "originality_signature": "linear-algebra-diagonalization-power-numeric",
+      "solution_anchor": "sol:diagonalization-power-numeric"
+    },
+    {
+      "type": "verification",
+      "anchor": "exr:diagonalization-repeated-success",
+      "difficulty": "medium",
+      "problem": "Explain why `[4 0; 0 4]` is diagonalizable even though its only eigenvalue is repeated.",
+      "originality_signature": "linear-algebra-diagonalization-repeated-success",
+      "solution_anchor": "sol:diagonalization-repeated-success"
+    },
+    {
       "type": "error-diagnosis",
       "anchor": "exr:diagonalization-error-diagnosis",
       "difficulty": "challenge",
@@ -61,6 +77,16 @@
       "anchor": "sol:diagonalization-synthesis",
       "exercise_anchor": "exr:diagonalization-synthesis",
       "solution": "`A^3=PD^3P^{-1}=P[8 0; 0 125]P^{-1}`."
+    },
+    {
+      "anchor": "sol:diagonalization-power-numeric",
+      "exercise_anchor": "exr:diagonalization-power-numeric",
+      "solution": "`D^2=[9 0; 0 1]` and `P^{-1}=(1/-2)[-1 -1; -1 1]`. Thus `A^2=PD^2P^{-1}=[5 4; 4 5]`."
+    },
+    {
+      "anchor": "sol:diagonalization-repeated-success",
+      "exercise_anchor": "exr:diagonalization-repeated-success",
+      "solution": "For eigenvalue `4`, `A-4I=0`, so every vector is an eigenvector. The eigenspace has dimension `2`, matching the algebraic multiplicity."
     },
     {
       "anchor": "sol:diagonalization-error-diagnosis",

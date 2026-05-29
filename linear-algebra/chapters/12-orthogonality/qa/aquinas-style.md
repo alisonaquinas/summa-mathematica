@@ -12,3 +12,5 @@ score: 18/20
 - logical flow: concepts build toward computation and verification.
 - voice: impersonal mathematical exposition.
 - term control: orthogonal complement, projection, least squares, Gram-Schmidt are distinguished.
+- remediation note: projection, Gram-Schmidt, QR, and least-squares workflows
+  now each have explicit numerical practice.

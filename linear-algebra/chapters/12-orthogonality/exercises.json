@@ -9,6 +9,14 @@
       "solution_anchor": "sol:orthogonality-calculation"
     },
     {
+      "type": "calculation",
+      "anchor": "exr:orthogonality-subspace-projection",
+      "difficulty": "medium",
+      "problem": "Project `b=(1,2,3)` onto the subspace with orthonormal basis `q_1=(1,0,0)` and `q_2=(0,0,1)`.",
+      "originality_signature": "linear-algebra-orthogonality-subspace-projection",
+      "solution_anchor": "sol:orthogonality-subspace-projection"
+    },
+    {
       "type": "conceptual",
       "anchor": "exr:orthogonality-conceptual",
       "difficulty": "medium",
@@ -33,6 +41,14 @@
       "solution_anchor": "sol:orthogonality-synthesis"
     },
     {
+      "type": "synthesis",
+      "anchor": "exr:orthogonality-qr",
+      "difficulty": "medium",
+      "problem": "For columns `a_1=(1,0)` and `a_2=(1,1)`, give the `Q` columns produced by Gram-Schmidt and the matching upper-triangular `R`.",
+      "originality_signature": "linear-algebra-orthogonality-qr",
+      "solution_anchor": "sol:orthogonality-qr"
+    },
+    {
       "type": "error-diagnosis",
       "anchor": "exr:orthogonality-error-diagnosis",
       "difficulty": "challenge",
@@ -48,6 +64,11 @@
       "solution": "The projection is `(b dot u)/(u dot u) u = 3(1,0)=(3,0)`."
     },
     {
+      "anchor": "sol:orthogonality-subspace-projection",
+      "exercise_anchor": "exr:orthogonality-subspace-projection",
+      "solution": "`(b dot q_1)q_1+(b dot q_2)q_2=(1)(1,0,0)+(3)(0,0,1)=(1,0,3)`."
+    },
+    {
       "anchor": "sol:orthogonality-conceptual",
       "exercise_anchor": "exr:orthogonality-conceptual",
       "solution": "The best approximation is the projection of `b` onto the column space, so the error from `b` to that projection lies in the orthogonal complement."
@@ -61,6 +82,11 @@
       "anchor": "sol:orthogonality-synthesis",
       "exercise_anchor": "exr:orthogonality-synthesis",
       "solution": "`A^T A=[2]` and `A^T b=[6]`, so `x=3`. The best constant approximation is `(3,3)`."
+    },
+    {
+      "anchor": "sol:orthogonality-qr",
+      "exercise_anchor": "exr:orthogonality-qr",
+      "solution": "Gram-Schmidt gives `q_1=(1,0)` and `q_2=(0,1)`. Thus `Q=I` and `R=[1 1; 0 1]`, since `QR` has columns `(1,0)` and `(1,1)`."
     },
     {
       "anchor": "sol:orthogonality-error-diagnosis",

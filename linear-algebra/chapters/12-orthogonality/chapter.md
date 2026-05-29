@@ -42,6 +42,11 @@ projection of `b` onto `W` is
 `b-proj_W(b)` is orthogonal to `W`. This orthogonality condition is the
 verification test.
 
+> [!prop] Orthonormal Projection Formula {#prop:orthogonality-projection-formula}
+> For an orthonormal basis `q_1,...,q_k` of `W`, the vector
+> `(b dot q_1)q_1+...+(b dot q_k)q_k` is the projection of `b` onto `W`.
+> Its residual is orthogonal to each `q_i`, hence orthogonal to `W`.
+
 Gram-Schmidt converts an independent list into an orthogonal or orthonormal
 list spanning the same subspace. At each step, subtract the projections onto
 the directions already built. Normalizing gives unit vectors. The process is
@@ -89,6 +94,41 @@ equations `A^T A x=A^T b`.
 >
 > **Check.** `u_1 dot u_2=1/2-1/2+0=0`.
 
+> [!example] Projection Onto An Orthonormal Basis {#ex:orthogonality-projection-subspace}
+> **Problem.** Project `b=(2,3,4)` onto the subspace with orthonormal basis
+> `q_1=(1,0,0)` and `q_2=(0,1/sqrt(2),1/sqrt(2))`.
+>
+> **Setup.** Use the orthonormal projection formula.
+>
+> **Steps.**
+>
+> 1. Compute `b dot q_1=2`.
+> 2. Compute `b dot q_2=(3+4)/sqrt(2)=7/sqrt(2)`.
+> 3. Add `(b dot q_1)q_1+(b dot q_2)q_2`.
+>
+> **Answer.** The projection is
+> `(2,0,0)+(0,7/2,7/2)=(2,7/2,7/2)`.
+>
+> **Check.** The residual `b-p=(0,-1/2,1/2)` is orthogonal to both `q_1`
+> and `q_2`.
+
+> [!example] QR From Gram-Schmidt {#ex:orthogonality-qr-workflow}
+> **Problem.** Find a QR factorization for `A=[1 1; 1 0]`.
+>
+> **Setup.** Apply Gram-Schmidt to the columns `a_1=(1,1)` and `a_2=(1,0)`.
+>
+> **Steps.**
+>
+> 1. Normalize `a_1` to get `q_1=(1/sqrt(2))(1,1)`.
+> 2. Compute `r_12=q_1 dot a_2=1/sqrt(2)`.
+> 3. Subtract `r_12 q_1` from `a_2`, giving `(1/2,-1/2)`.
+> 4. Normalize to get `q_2=(1/sqrt(2))(1,-1)`.
+>
+> **Answer.** `Q=(1/sqrt(2))[1 1; 1 -1]` and
+> `R=[sqrt(2) 1/sqrt(2); 0 1/sqrt(2)]`.
+>
+> **Check.** `Q^TQ=I`, `R` is upper triangular, and `QR=A`.
+
 > [!example] Least Squares Line {#ex:orthogonality-least-squares-line}
 > **Problem.** Fit `y=c+dx` to points `(0,1)`, `(1,2)`, `(2,2)` by least
 > squares.
@@ -125,8 +165,8 @@ normal equations.
 ## Practice Directions
 
 Practice should include line projection, subspace projection with an
-orthonormal basis, Gram-Schmidt, QR interpretation, least squares, and residual
-checks.
+orthonormal basis, Gram-Schmidt, QR construction, least squares through normal
+equations, and residual checks.
 
 ## Replies
 

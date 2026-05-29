@@ -1,12 +1,71 @@
-[
-  {
-    "id": "exr:algebraic-geometry-dimension-and-smoothness-definition",
-    "prompt": "Write the central definition needed for Dimension And Smoothness and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:algebraic-geometry-dimension-and-smoothness-routing",
-    "prompt": "Give one problem that belongs in Dimension And Smoothness and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "computation",
+      "anchor": "exr:ag-dimension-and-smoothness-1",
+      "difficulty": "routine",
+      "prompt": "Find singular points of `V(xy) subset A^2`.",
+      "originality_signature": "algebraic-geometry-04-dimension-and-smoothness-1-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-dimension-and-smoothness-1"
+    },
+    {
+      "type": "definition-check",
+      "anchor": "exr:ag-dimension-and-smoothness-2",
+      "difficulty": "routine",
+      "prompt": "What is the tangent space to `A^n` at any point?",
+      "originality_signature": "algebraic-geometry-04-dimension-and-smoothness-2-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-dimension-and-smoothness-2"
+    },
+    {
+      "type": "computation",
+      "anchor": "exr:ag-dimension-and-smoothness-3",
+      "difficulty": "medium",
+      "prompt": "Check smoothness of `V(x^2+y^2-1)` over a field of characteristic not `2`.",
+      "originality_signature": "algebraic-geometry-04-dimension-and-smoothness-3-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-dimension-and-smoothness-3"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:ag-dimension-and-smoothness-4",
+      "difficulty": "medium",
+      "prompt": "Why can tangent dimension detect singularity?",
+      "originality_signature": "algebraic-geometry-04-dimension-and-smoothness-4-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-dimension-and-smoothness-4"
+    },
+    {
+      "type": "routing",
+      "anchor": "exr:ag-dimension-and-smoothness-5",
+      "difficulty": "challenge",
+      "prompt": "Explain when this chapter should route to commutative algebra.",
+      "originality_signature": "algebraic-geometry-04-dimension-and-smoothness-5-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-dimension-and-smoothness-5"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:ag-dimension-and-smoothness-1",
+      "exercise_anchor": "exr:ag-dimension-and-smoothness-1",
+      "solution": "Partials are `y` and `x`; with `xy=0`, both vanish only at `(0,0)`."
+    },
+    {
+      "anchor": "sol:ag-dimension-and-smoothness-2",
+      "exercise_anchor": "exr:ag-dimension-and-smoothness-2",
+      "solution": "No equations impose restrictions, so it is `k^n`."
+    },
+    {
+      "anchor": "sol:ag-dimension-and-smoothness-3",
+      "exercise_anchor": "exr:ag-dimension-and-smoothness-3",
+      "solution": "Partials are `2x,2y`; simultaneous vanishing gives `(0,0)`, not on the curve. Smooth."
+    },
+    {
+      "anchor": "sol:ag-dimension-and-smoothness-4",
+      "exercise_anchor": "exr:ag-dimension-and-smoothness-4",
+      "solution": "At smooth points first-order allowed directions have expected local dimension; extra tangent directions signal failure of linear approximation."
+    },
+    {
+      "anchor": "sol:ag-dimension-and-smoothness-5",
+      "exercise_anchor": "exr:ag-dimension-and-smoothness-5",
+      "solution": "If the task asks for depth, regular local rings, or dimension theory without geometric tangent computation, commutative algebra is the main lane."
+    }
+  ]
+}

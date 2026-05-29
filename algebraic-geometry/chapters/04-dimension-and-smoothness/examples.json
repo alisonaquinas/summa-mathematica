@@ -1,14 +1,38 @@
 [
   {
-    "id": "ex:algebraic-geometry-dimension-and-smoothness",
-    "problem": "Classify a starter task for Dimension And Smoothness.",
-    "setup": "The task mentions Krull dimension, tangent spaces, singular loci.",
+    "id": "ex:ag-smooth-parabola-jacobian",
+    "problem": "Check smoothness of `X=V(y-x^2)`.",
+    "setup": "Use `f=y-x^2` in `A^2`.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Compute partials: `f_x=-2x`, `f_y=1`.",
+      "They never vanish simultaneously because `f_y=1`.",
+      "A plane hypersurface point is singular only if all partials vanish."
     ],
-    "answer": "The task belongs in Dimension And Smoothness when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "The parabola is smooth.",
+    "check": "No picture is needed."
+  },
+  {
+    "id": "ex:ag-node-singularity",
+    "problem": "Find singular points of `V(y^2-x^2-x^3)`.",
+    "setup": "`f=y^2-x^2-x^3`.",
+    "steps": [
+      "Compute `f_x=-2x-3x^2`, `f_y=2y`.",
+      "Solve `f=f_x=f_y=0`.",
+      "`y=0`; `x(2+3x)=0`; checking `f=0` leaves `x=0`."
+    ],
+    "answer": "The origin is singular.",
+    "check": "The extra critical candidate `x=-2/3` is not on the curve."
+  },
+  {
+    "id": "ex:ag-cusp-singularity",
+    "problem": "Find singular points of the cusp `V(y^2-x^3)`.",
+    "setup": "`f=y^2-x^3`.",
+    "steps": [
+      "Partials are `f_x=-3x^2`, `f_y=2y`.",
+      "Both vanish only at `(0,0)`.",
+      "The point lies on `f=0`."
+    ],
+    "answer": "The cusp is singular at the origin and smooth elsewhere.",
+    "check": "Tangent space at the origin is all of `A^2`, larger than curve dimension `1`."
   }
 ]

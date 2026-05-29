@@ -1,12 +1,71 @@
-[
-  {
-    "id": "exr:algebraic-geometry-scheme-morphisms-definition",
-    "prompt": "Write the central definition needed for Scheme Morphisms and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:algebraic-geometry-scheme-morphisms-routing",
-    "prompt": "Give one problem that belongs in Scheme Morphisms and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "computation",
+      "anchor": "exr:ag-scheme-morphisms-1",
+      "difficulty": "routine",
+      "prompt": "Compute `Spec B x_Spec A Spec C` for rings `A -> B`, `A -> C`.",
+      "originality_signature": "algebraic-geometry-06-scheme-morphisms-1-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-scheme-morphisms-1"
+    },
+    {
+      "type": "computation",
+      "anchor": "exr:ag-scheme-morphisms-2",
+      "difficulty": "routine",
+      "prompt": "Find the fiber of `Spec k[x] -> Spec k[t]` from `t -> x^2` over `t=a`.",
+      "originality_signature": "algebraic-geometry-06-scheme-morphisms-2-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-scheme-morphisms-2"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:ag-scheme-morphisms-3",
+      "difficulty": "medium",
+      "prompt": "Why is base choice part of a fiber product?",
+      "originality_signature": "algebraic-geometry-06-scheme-morphisms-3-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-scheme-morphisms-3"
+    },
+    {
+      "type": "definition-check",
+      "anchor": "exr:ag-scheme-morphisms-4",
+      "difficulty": "medium",
+      "prompt": "State the diagonal test for separatedness.",
+      "originality_signature": "algebraic-geometry-06-scheme-morphisms-4-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-scheme-morphisms-4"
+    },
+    {
+      "type": "routing",
+      "anchor": "exr:ag-scheme-morphisms-5",
+      "difficulty": "challenge",
+      "prompt": "Explain why properness is the scheme analogue of compactness but not identical to topological compactness.",
+      "originality_signature": "algebraic-geometry-06-scheme-morphisms-5-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-scheme-morphisms-5"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:ag-scheme-morphisms-1",
+      "exercise_anchor": "exr:ag-scheme-morphisms-1",
+      "solution": "It is `Spec(B tensor_A C)`."
+    },
+    {
+      "anchor": "sol:ag-scheme-morphisms-2",
+      "exercise_anchor": "exr:ag-scheme-morphisms-2",
+      "solution": "It is `Spec k[x]/(x^2-a)`."
+    },
+    {
+      "anchor": "sol:ag-scheme-morphisms-3",
+      "exercise_anchor": "exr:ag-scheme-morphisms-3",
+      "solution": "Compatibility is measured over the base; changing base changes the tensor product and resulting scheme."
+    },
+    {
+      "anchor": "sol:ag-scheme-morphisms-4",
+      "exercise_anchor": "exr:ag-scheme-morphisms-4",
+      "solution": "`X -> S` is separated when `Delta:X -> X x_S X` is a closed immersion."
+    },
+    {
+      "anchor": "sol:ag-scheme-morphisms-5",
+      "exercise_anchor": "exr:ag-scheme-morphisms-5",
+      "solution": "It is algebraic: finite type, separated, universally closed, and stable under base change."
+    }
+  ]
+}

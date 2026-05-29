@@ -1,14 +1,38 @@
 [
   {
-    "id": "ex:algebraic-geometry-curves-and-riemann-roch",
-    "problem": "Classify a starter task for Curves And Riemann Roch.",
-    "setup": "The task mentions smooth curves, canonical divisor, Riemann-Roch.",
+    "id": "ex:ag-rr-p1-d-point",
+    "problem": "Compute `ell(n[infty])` on `P^1` for `n>=0`.",
+    "setup": "Functions with pole of order at most `n` at infinity are polynomials of degree at most `n`.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Basis is `1,t,...,t^n`.",
+      "There are `n+1` basis elements.",
+      "Genus of `P^1` is `0`, agreeing with Riemann-Roch."
     ],
-    "answer": "The task belongs in Curves And Riemann Roch when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "`ell(n[infty])=n+1`.",
+    "check": "The divisor controls allowed pole order."
+  },
+  {
+    "id": "ex:ag-canonical-p1",
+    "problem": "Find the degree of a canonical divisor on `P^1`.",
+    "setup": "`P^1` has genus `0`.",
+    "steps": [
+      "Use `deg K=2g-2`.",
+      "Substitute `g=0`.",
+      "Get `-2`."
+    ],
+    "answer": "`deg K=-2`; for example `dt` has divisor `-2[infty]`.",
+    "check": "Negative canonical degree explains vanishing of global regular differentials on `P^1`."
+  },
+  {
+    "id": "ex:ag-rr-large-degree",
+    "problem": "Use Riemann-Roch when `deg D > 2g-2`.",
+    "setup": "Then `deg(K-D)<0`.",
+    "steps": [
+      "A divisor of negative degree has no nonzero global sections.",
+      "So `ell(K-D)=0`.",
+      "Riemann-Roch gives `ell(D)=deg D+1-g`."
+    ],
+    "answer": "Large degree divisors are nonspecial.",
+    "check": "The inequality is the route choice."
   }
 ]

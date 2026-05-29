@@ -1,12 +1,71 @@
-[
-  {
-    "id": "exr:algebraic-geometry-schemes-and-spec-definition",
-    "prompt": "Write the central definition needed for Schemes And Spec and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:algebraic-geometry-schemes-and-spec-routing",
-    "prompt": "Give one problem that belongs in Schemes And Spec and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "definition-check",
+      "anchor": "exr:ag-schemes-and-spec-1",
+      "difficulty": "routine",
+      "prompt": "List the points of `Spec k[x]` when `k` is algebraically closed.",
+      "originality_signature": "algebraic-geometry-05-schemes-and-spec-1-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-schemes-and-spec-1"
+    },
+    {
+      "type": "computation",
+      "anchor": "exr:ag-schemes-and-spec-2",
+      "difficulty": "routine",
+      "prompt": "What ring is attached to `D(x)` in `Spec k[x]`?",
+      "originality_signature": "algebraic-geometry-05-schemes-and-spec-2-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-schemes-and-spec-2"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:ag-schemes-and-spec-3",
+      "difficulty": "medium",
+      "prompt": "Why is `(0)` a point of `Spec k[x]`?",
+      "originality_signature": "algebraic-geometry-05-schemes-and-spec-3-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-schemes-and-spec-3"
+    },
+    {
+      "type": "computation",
+      "anchor": "exr:ag-schemes-and-spec-4",
+      "difficulty": "medium",
+      "prompt": "Find closed points of `Spec Z`.",
+      "originality_signature": "algebraic-geometry-05-schemes-and-spec-4-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-schemes-and-spec-4"
+    },
+    {
+      "type": "routing",
+      "anchor": "exr:ag-schemes-and-spec-5",
+      "difficulty": "challenge",
+      "prompt": "Explain why `k[x]/(x^2)` forces scheme language.",
+      "originality_signature": "algebraic-geometry-05-schemes-and-spec-5-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-schemes-and-spec-5"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:ag-schemes-and-spec-1",
+      "exercise_anchor": "exr:ag-schemes-and-spec-1",
+      "solution": "They are `(0)` and maximal ideals `(x-a)` for `a in k`."
+    },
+    {
+      "anchor": "sol:ag-schemes-and-spec-2",
+      "exercise_anchor": "exr:ag-schemes-and-spec-2",
+      "solution": "`k[x]_x`, equivalently `k[x,x^{-1}]`."
+    },
+    {
+      "anchor": "sol:ag-schemes-and-spec-3",
+      "exercise_anchor": "exr:ag-schemes-and-spec-3",
+      "solution": "`k[x]` is a domain, so `(0)` is prime; it is the generic point."
+    },
+    {
+      "anchor": "sol:ag-schemes-and-spec-4",
+      "exercise_anchor": "exr:ag-schemes-and-spec-4",
+      "solution": "They are `(p)` for prime numbers `p`; `(0)` is not closed."
+    },
+    {
+      "anchor": "sol:ag-schemes-and-spec-5",
+      "exercise_anchor": "exr:ag-schemes-and-spec-5",
+      "solution": "Its nilpotent class of `x` is part of the local ring even though the underlying closed point is the same as `Spec k`."
+    }
+  ]
+}

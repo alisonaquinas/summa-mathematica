@@ -1,12 +1,71 @@
-[
-  {
-    "id": "exr:algebraic-geometry-projective-varieties-definition",
-    "prompt": "Write the central definition needed for Projective Varieties and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:algebraic-geometry-projective-varieties-routing",
-    "prompt": "Give one problem that belongs in Projective Varieties and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "definition-check",
+      "anchor": "exr:ag-projective-varieties-1",
+      "difficulty": "routine",
+      "prompt": "Which of `X^2+YZ` and `X+Y^2` defines a projective plane curve?",
+      "originality_signature": "algebraic-geometry-02-projective-varieties-1-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-projective-varieties-1"
+    },
+    {
+      "type": "computation",
+      "anchor": "exr:ag-projective-varieties-2",
+      "difficulty": "routine",
+      "prompt": "Homogenize `y=x+1` in coordinates `[Z:X:Y]`.",
+      "originality_signature": "algebraic-geometry-02-projective-varieties-2-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-projective-varieties-2"
+    },
+    {
+      "type": "computation",
+      "anchor": "exr:ag-projective-varieties-3",
+      "difficulty": "medium",
+      "prompt": "Find points at infinity of `xy=1`.",
+      "originality_signature": "algebraic-geometry-02-projective-varieties-3-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-projective-varieties-3"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:ag-projective-varieties-4",
+      "difficulty": "medium",
+      "prompt": "Explain why `[1:2]` and `[2:4]` are the same point in `P^1`.",
+      "originality_signature": "algebraic-geometry-02-projective-varieties-4-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-projective-varieties-4"
+    },
+    {
+      "type": "routing",
+      "anchor": "exr:ag-projective-varieties-5",
+      "difficulty": "challenge",
+      "prompt": "State why a naive affine intersection count can disagree with Bezout.",
+      "originality_signature": "algebraic-geometry-02-projective-varieties-5-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-projective-varieties-5"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:ag-projective-varieties-1",
+      "exercise_anchor": "exr:ag-projective-varieties-1",
+      "solution": "`X^2+YZ` is homogeneous of degree `2`; `X+Y^2` is not."
+    },
+    {
+      "anchor": "sol:ag-projective-varieties-2",
+      "exercise_anchor": "exr:ag-projective-varieties-2",
+      "solution": "`Y=X+Z`, equivalently `Y-X-Z=0`."
+    },
+    {
+      "anchor": "sol:ag-projective-varieties-3",
+      "exercise_anchor": "exr:ag-projective-varieties-3",
+      "solution": "Homogenize to `XY=Z^2`; at `Z=0`, `XY=0`, giving `[0:1:0]` and `[0:0:1]`."
+    },
+    {
+      "anchor": "sol:ag-projective-varieties-4",
+      "exercise_anchor": "exr:ag-projective-varieties-4",
+      "solution": "They differ by multiplication by the nonzero scalar `2`."
+    },
+    {
+      "anchor": "sol:ag-projective-varieties-5",
+      "exercise_anchor": "exr:ag-projective-varieties-5",
+      "solution": "Affine charts can omit points at infinity and multiplicity; projective closure restores the stable count."
+    }
+  ]
+}

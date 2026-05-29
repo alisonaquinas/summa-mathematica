@@ -1,12 +1,71 @@
-[
-  {
-    "id": "exr:algebraic-geometry-toric-varieties-definition",
-    "prompt": "Write the central definition needed for Toric Varieties and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:algebraic-geometry-toric-varieties-routing",
-    "prompt": "Give one problem that belongs in Toric Varieties and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "definition-check",
+      "anchor": "exr:ag-toric-varieties-1",
+      "difficulty": "routine",
+      "prompt": "What data defines an affine toric variety from a cone?",
+      "originality_signature": "algebraic-geometry-10-toric-varieties-1-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-toric-varieties-1"
+    },
+    {
+      "type": "computation",
+      "anchor": "exr:ag-toric-varieties-2",
+      "difficulty": "routine",
+      "prompt": "What fan cones define `P^1` in `Z`?",
+      "originality_signature": "algebraic-geometry-10-toric-varieties-2-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-toric-varieties-2"
+    },
+    {
+      "type": "computation",
+      "anchor": "exr:ag-toric-varieties-3",
+      "difficulty": "medium",
+      "prompt": "Check whether rays `(1,0)` and `(1,1)` give a smooth two-dimensional cone.",
+      "originality_signature": "algebraic-geometry-10-toric-varieties-3-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-toric-varieties-3"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:ag-toric-varieties-4",
+      "difficulty": "medium",
+      "prompt": "Why do cones correspond contravariantly to semigroup algebras?",
+      "originality_signature": "algebraic-geometry-10-toric-varieties-4-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-toric-varieties-4"
+    },
+    {
+      "type": "routing",
+      "anchor": "exr:ag-toric-varieties-5",
+      "difficulty": "challenge",
+      "prompt": "When should a toric question route to convex geometry?",
+      "originality_signature": "algebraic-geometry-10-toric-varieties-5-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-toric-varieties-5"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:ag-toric-varieties-1",
+      "exercise_anchor": "exr:ag-toric-varieties-1",
+      "solution": "A lattice `N`, a strongly convex rational polyhedral cone `sigma`, and semigroup algebra `k[sigma^vee cap M]`."
+    },
+    {
+      "anchor": "sol:ag-toric-varieties-2",
+      "exercise_anchor": "exr:ag-toric-varieties-2",
+      "solution": "`{0}`, the nonnegative ray, and the nonpositive ray."
+    },
+    {
+      "anchor": "sol:ag-toric-varieties-3",
+      "exercise_anchor": "exr:ag-toric-varieties-3",
+      "solution": "They form a lattice basis with determinant `1`, so yes."
+    },
+    {
+      "anchor": "sol:ag-toric-varieties-4",
+      "exercise_anchor": "exr:ag-toric-varieties-4",
+      "solution": "Coordinate monomials live in the dual cone `sigma^vee cap M`, so geometry from `N` is encoded by functions from `M`."
+    },
+    {
+      "anchor": "sol:ag-toric-varieties-5",
+      "exercise_anchor": "exr:ag-toric-varieties-5",
+      "solution": "When the task only asks about cones, fans, polytopes, normal fans, or lattice-point counts before translating back to varieties."
+    }
+  ]
+}

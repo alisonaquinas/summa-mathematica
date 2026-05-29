@@ -9,113 +9,105 @@ exports:
   - thm:algebraic-geometry-sheaf-cohomology
 ---
 
-<!-- markdownlint-disable MD028 -->
+<!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How to recognize the part of Algebraic Geometry where sheaf cohomology is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How does sheaf cohomology measure the gap between local solutions and global objects?
 
-## Learning Targets
+## Objections
 
-- Use Cech cohomology as a load-bearing idea, not just as vocabulary.
-- Use coherent sheaves as a load-bearing idea, not just as vocabulary.
-- Use Serre duality as a load-bearing idea, not just as vocabulary.
-- Build a worked example around Cech cohomology.
-- Explain when a problem involving sheaf cohomology should instead route to a prerequisite or continuation chapter.
+One objection says a sheaf is already local-to-global data, so cohomology should be unnecessary.
 
-## Prerequisites
+Another objection says Cech cocycles are only formal symbols.
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/algebraic-geometry-source-notes.md` and the local source family
-under `sources/algebraic-geometry/` as the boundary map. It avoids copying restricted
-source prose.
+## On The Contrary
 
-## Motivation
+Sheaves can glue local sections only when compatibility obstructions vanish. Cohomology stores those obstructions and their dualities.
 
-The point of this chapter is to stop treating sheaf cohomology as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is Cech cohomology, coherent sheaves, and Serre duality.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of Cech cohomology.
-Third, use coherent sheaves and Serre duality to check whether the proposed argument is valid.
-
-## Core Definitions
+## Main Answer
 
 > [!def] Sheaf Cohomology Core Object {#def:algebraic-geometry-sheaf-cohomology}
-> The core object of this chapter is the structure that packages Cech cohomology, coherent sheaves, and Serre duality
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> This chapter studies Cech cohomology, coherent sheaves, Serre duality. The objects are chosen so equations, functions, local data, and route choices remain visible in the same proof.
+> Cech cohomology computes cochains on covers and quotients cocycles by coboundaries.
+> Coherent sheaves are locally finitely presented module-like sheaves.
+> Affine vanishing is the key computational simplifier for quasi-coherent sheaves.
+> Serre duality identifies certain cohomology groups with dual spaces of sections.
 
 > [!thm] Sheaf Cohomology Working Test {#thm:algebraic-geometry-sheaf-cohomology}
-> A problem belongs in this chapter when its solution genuinely depends on
-> Cech cohomology, coherent sheaves, and Serre duality. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> A cohomology solution is complete when it names the sheaf, cover, cochain degree, differential or vanishing theorem, and the geometric meaning of the resulting group.
+> [!proof]
+> The listed hypotheses are exactly the data used by the chapter methods. If one is missing, the conclusion either weakens or routes to another chapter.
 
-## Standard Workflow
+### Core Route
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of Cech cohomology, coherent sheaves, and Serre duality is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+A sheaf assigns data to open sets with restriction maps and a gluing axiom. Cohomology begins when locally compatible data fails to come from one global section.
+For an open cover `U_i`, Cech `0`-cochains are sections on each `U_i`; `1`-cochains are sections on overlaps. A `1`-cocycle records compatible overlap data, and a coboundary records data coming from changing local choices.
+Coherent sheaves are the algebraic-geometric sheaves locally presented by finite modules. On affine schemes, higher cohomology of quasi-coherent sheaves vanishes, which makes affine covers computationally powerful.
+Serre duality, in its curve form, pairs `H^1(C,L)` with the dual of `H^0(C,K tensor L^{-1})`. It turns an obstruction group into a space of differential forms with prescribed twisting.
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+### Proof And Computation Pattern
 
-## Worked Example
+1. Choose an affine open cover when possible.
+2. Write local sections and overlap restrictions.
+3. Identify cocycle and coboundary conditions.
+4. Use affine vanishing, long exact sequences, or duality to compute unknown groups.
 
-> [!ex] First Routing Example {#ex:algebraic-geometry-sheaf-cohomology}
-> Problem: Decide whether a sample task belongs to sheaf cohomology.
-> Setup: Compare the task against the targets Cech cohomology, coherent sheaves, and Serre duality.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where Cech cohomology is visible.
-> 4. Try one boundary case where coherent sheaves fails or must be strengthened.
-> Answer: The task belongs here exactly when Cech cohomology, coherent sheaves, and Serre duality control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+### Worked Examples
 
-## Proof And Computation Pattern
+> [!example] Set up Cech cochains for `O` on `P^1` with standard cover `U_0,U_1`. {#ex:ag-cech-p1-cover}
+> **Problem.** Set up Cech cochains for `O` on `P^1` with standard cover `U_0,U_1`.
+> **Setup.** `U_0` and `U_1` are affine lines; overlap is `G_m`.
+> **Steps.**
+> 1. `C^0=O(U_0) plus O(U_1)`.
+> 2. `C^1=O(U_0 cap U_1)`.
+> 3. The differential sends `(s_0,s_1)` to `s_1-s_0` on the overlap.
+> **Answer.** The first Cech complex is `O(U_0) plus O(U_1) -> O(G_m)`.
+> **Check.** The cover turns sheaf cohomology into algebra on rings of functions.
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to Cech cohomology, and then use coherent sheaves as the first test. If the test
-passes, continue to Serre duality. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+> [!example] What is `H^1(A^1_k,O)`? {#ex:ag-affine-vanishing}
+> **Problem.** What is `H^1(A^1_k,O)`?
+> **Setup.** `A^1_k` is affine and `O` is quasi-coherent.
+> **Steps.**
+> 1. Use affine vanishing.
+> 2. Higher cohomology of quasi-coherent sheaves on affine schemes is zero.
+> 3. Degree `1` is higher.
+> **Answer.** `H^1(A^1_k,O)=0`.
+> **Check.** This is a theorem input, not a Cech calculation by guess.
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to Cech cohomology, verify the
-condition attached to coherent sheaves, and report the conclusion with the assumptions
-still attached.
+> [!example] Use Serre duality orientation to read `H^1(P^1,O)`. {#ex:ag-serre-duality-p1}
+> **Problem.** Use Serre duality orientation to read `H^1(P^1,O)`.
+> **Setup.** The canonical bundle on `P^1` is `O(-2)`.
+> **Steps.**
+> 1. Duality pairs `H^1(O)` with `H^0(K)` dual.
+> 2. `K=O(-2)` has no nonzero global sections.
+> 3. Therefore the dual vector space is zero.
+> **Answer.** `H^1(P^1,O)=0`.
+> **Check.** For higher genus curves this group need not vanish.
 
 ## Common Failure Modes
 
-- Treating Cech cohomology as a label without checking its hypotheses.
-- Using coherent sheaves in a setting where the required structure has not been built.
-- Forgetting that Serre duality may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+- Computing Cech groups without specifying a cover.
+- Treating local sections as global sections.
+- Using affine vanishing on non-affine schemes.
+- Invoking Serre duality without proper smooth hypotheses.
 
-## Worked Example Queue
+## Practice Directions
 
-1. A minimal concrete example where Cech cohomology is visible by direct inspection.
-2. A proof or derivation where coherent sheaves supplies the decisive step.
-3. A boundary example where Serre duality forces a handoff or stronger hypothesis.
+- What is a Cech `1`-cochain for a two-open cover?
+- State `H^i(Spec A,F)` for `i>0` and quasi-coherent `F`.
+- What does a `1`-cocycle measure?
+- When should a line-bundle problem route here?
+- Use Serre duality orientation to explain why canonical divisors matter on curves.
 
-## Exercises
+## Replies
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+To the first objection: the chapter language is needed when the named data changes valid arguments, not when it is decorative.
+
+To the second objection: the concrete calculation remains central, but the route records which hypotheses make it legitimate.
 
 ## Source Notes
 
 - Primary index: `docs/algebraic-geometry-source-notes.md`.
 - Source cache family: `sources/algebraic-geometry/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Rights posture: clean-room synthesis only; no restricted source prose copied.

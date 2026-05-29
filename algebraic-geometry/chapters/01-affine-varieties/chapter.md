@@ -9,113 +9,105 @@ exports:
   - thm:algebraic-geometry-affine-varieties
 ---
 
-<!-- markdownlint-disable MD028 -->
+<!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How to recognize the part of Algebraic Geometry where affine varieties is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How do polynomial equations become geometric objects without losing the algebra that controls them?
 
-## Learning Targets
+## Objections
 
-- Use zero sets as a load-bearing idea, not just as vocabulary.
-- Use coordinate rings as a load-bearing idea, not just as vocabulary.
-- Use Nullstellensatz as a load-bearing idea, not just as vocabulary.
-- Build a worked example around zero sets.
-- Explain when a problem involving affine varieties should instead route to a prerequisite or continuation chapter.
+One objection says an affine variety is only a solution set, so ordinary equation solving should be enough.
 
-## Prerequisites
+Another objection says the coordinate ring is only notation for the same equations.
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/algebraic-geometry-source-notes.md` and the local source family
-under `sources/algebraic-geometry/` as the boundary map. It avoids copying restricted
-source prose.
+## On The Contrary
 
-## Motivation
+Affine geometry works because the set of common zeros and the quotient ring remember different but linked information. The bridge is strongest over an algebraically closed field.
 
-The point of this chapter is to stop treating affine varieties as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is zero sets, coordinate rings, and Nullstellensatz.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of zero sets.
-Third, use coordinate rings and Nullstellensatz to check whether the proposed argument is valid.
-
-## Core Definitions
+## Main Answer
 
 > [!def] Affine Varieties Core Object {#def:algebraic-geometry-affine-varieties}
-> The core object of this chapter is the structure that packages zero sets, coordinate rings, and Nullstellensatz
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> This chapter studies zero sets, coordinate rings, Nullstellensatz. The objects are chosen so equations, functions, local data, and route choices remain visible in the same proof.
+> An affine algebraic set is a common zero set `V(I)` in affine space.
+> An affine variety in this chapter means an irreducible affine algebraic set; reducible algebraic sets are treated by components.
+> The coordinate ring `k[X]` is the ring of regular polynomial functions on `X`.
+> The vanishing ideal `I(X)` reverses inclusion: larger sets have smaller vanishing ideals.
 
 > [!thm] Affine Varieties Working Test {#thm:algebraic-geometry-affine-varieties}
-> A problem belongs in this chapter when its solution genuinely depends on
-> zero sets, coordinate rings, and Nullstellensatz. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> A classical affine calculation is complete when it names the field, writes the ideal or zero set, passes through `I(X)` or `k[X]`, and checks radicality or irreducibility when using a dictionary statement.
+> [!proof]
+> The listed hypotheses are exactly the data used by the chapter methods. If one is missing, the conclusion either weakens or routes to another chapter.
 
-## Standard Workflow
+### Core Route
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of zero sets, coordinate rings, and Nullstellensatz is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+Fix an algebraically closed field `k` unless a warning says otherwise. For an ideal `I subset k[x_1,...,x_n]`, the affine zero set is `V(I)={a in A^n_k : f(a)=0 for every f in I}`. For a subset `X subset A^n_k`, the ideal of functions vanishing on `X` is `I(X)={f : f(a)=0 for every a in X}`.
+The coordinate ring of an affine algebraic set `X=V(I)` is `k[X]=k[x_1,...,x_n]/I(X)`. It is not just a shorter way to write equations. Its elements are polynomial functions on `X`, with two polynomials identified when they agree at every point of `X`.
+Hilbert Nullstellensatz supplies the main correction: over algebraically closed `k`, `I(V(I))=sqrt(I)`. Thus radical ideals, not arbitrary ideals, are the ideals that exactly encode affine algebraic sets. If `I` is not radical, its nilpotent information is invisible to the classical point set.
+Route choice: use affine varieties when equations live in one polynomial ring and the problem asks for zeros, functions, maps, or ideal containment. Route to schemes when nilpotents, non-algebraically closed fields, or prime ideals matter as objects rather than side conditions.
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+### Proof And Computation Pattern
 
-## Worked Example
+1. To prove `X subset Y`, show `I(Y) subset I(X)` or check every generator of `I(Y)` vanishes on `X`.
+2. To prove two affine algebraic sets are equal, prove mutual inclusion or prove their vanishing ideals agree.
+3. To compute functions on `X`, quotient the polynomial ring by `I(X)`, not by a nonradical presentation unless scheme structure is intended.
+4. To test irreducibility, check whether `I(X)` is prime.
 
-> [!ex] First Routing Example {#ex:algebraic-geometry-affine-varieties}
-> Problem: Decide whether a sample task belongs to affine varieties.
-> Setup: Compare the task against the targets zero sets, coordinate rings, and Nullstellensatz.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where zero sets is visible.
-> 4. Try one boundary case where coordinate rings fails or must be strengthened.
-> Answer: The task belongs here exactly when zero sets, coordinate rings, and Nullstellensatz control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+### Worked Examples
 
-## Proof And Computation Pattern
+> [!example] Compute the coordinate ring of the affine parabola `X=V(y-x^2) subset A^2_k`. {#ex:ag-affine-parabola-ring}
+> **Problem.** Compute the coordinate ring of the affine parabola `X=V(y-x^2) subset A^2_k`.
+> **Setup.** Work over algebraically closed `k`; the ideal is already prime.
+> **Steps.**
+> 1. Start with `k[x,y]/(y-x^2)`.
+> 2. Use the relation `y=x^2` to eliminate `y`.
+> 3. The map `k[t] -> k[x,y]/(y-x^2)` with `t -> x` is an isomorphism.
+> **Answer.** `k[X] congruent k[t]`; the parabola has the same coordinate ring as affine line.
+> **Check.** The result is about regular functions, not Euclidean shape.
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to zero sets, and then use coordinate rings as the first test. If the test
-passes, continue to Nullstellensatz. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+> [!example] Describe `V(xy) subset A^2_k` and its coordinate ring. {#ex:ag-affine-two-lines}
+> **Problem.** Describe `V(xy) subset A^2_k` and its coordinate ring.
+> **Setup.** `xy=0` means at least one factor vanishes.
+> **Steps.**
+> 1. The zero set is `V(x) union V(y)`.
+> 2. The coordinate ring is `k[x,y]/(xy)`.
+> 3. The ideal `(xy)` is radical but not prime.
+> **Answer.** `V(xy)` is the union of two coordinate axes and is reducible.
+> **Check.** Radical captures the point set; nonprime captures reducibility.
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to zero sets, verify the
-condition attached to coordinate rings, and report the conclusion with the assumptions
-still attached.
+> [!example] Compare `V(x)` and `V(x^2)` in `A^1_k`. {#ex:ag-affine-nilpotent-warning}
+> **Problem.** Compare `V(x)` and `V(x^2)` in `A^1_k`.
+> **Setup.** Classical affine zero sets see common zeros, not nilpotent thickness.
+> **Steps.**
+> 1. Both ideals vanish exactly at `0`.
+> 2. `sqrt((x^2))=(x)`.
+> 3. Their classical coordinate ring is `k[x]/(x)` if we use `I(V(x^2))`.
+> **Answer.** As classical algebraic sets they are the same point; as schemes they differ.
+> **Check.** This is the handoff from varieties to schemes.
 
 ## Common Failure Modes
 
-- Treating zero sets as a label without checking its hypotheses.
-- Using coordinate rings in a setting where the required structure has not been built.
-- Forgetting that Nullstellensatz may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+- Using `k[x]/(x^2)` as a classical coordinate ring for the reduced point.
+- Applying Nullstellensatz over a field not known to be algebraically closed.
+- Forgetting inclusion reversal between sets and ideals.
+- Calling `V(xy)` irreducible because it is cut out by one equation.
 
-## Worked Example Queue
+## Practice Directions
 
-1. A minimal concrete example where zero sets is visible by direct inspection.
-2. A proof or derivation where coordinate rings supplies the decisive step.
-3. A boundary example where Nullstellensatz forces a handoff or stronger hypothesis.
+- For `X=V(x-y) subset A^2_k`, compute `k[X]`.
+- Find `I({(0,0)})` in `A^2_k`.
+- Prove `V(I) subset V(J)` iff `sqrt(J) subset sqrt(I)` over algebraically closed `k`.
+- Give two different ideals with the same affine zero set.
+- Explain why nilpotent thickness routes from affine varieties to schemes.
 
-## Exercises
+## Replies
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+To the first objection: the chapter language is needed when the named data changes valid arguments, not when it is decorative.
+
+To the second objection: the concrete calculation remains central, but the route records which hypotheses make it legitimate.
 
 ## Source Notes
 
 - Primary index: `docs/algebraic-geometry-source-notes.md`.
 - Source cache family: `sources/algebraic-geometry/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Rights posture: clean-room synthesis only; no restricted source prose copied.

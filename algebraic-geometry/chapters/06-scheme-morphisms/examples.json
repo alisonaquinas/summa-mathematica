@@ -1,14 +1,38 @@
 [
   {
-    "id": "ex:algebraic-geometry-scheme-morphisms",
-    "problem": "Classify a starter task for Scheme Morphisms.",
-    "setup": "The task mentions fiber products, separated maps, proper maps.",
+    "id": "ex:ag-fiber-product-affine",
+    "problem": "Compute `A^1_k x_Spec k A^1_k`.",
+    "setup": "`A^1_k=Spec k[x]`.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Use affine fiber product.",
+      "Compute `k[x] tensor_k k[y] congruent k[x,y]`.",
+      "Take spectrum."
     ],
-    "answer": "The task belongs in Scheme Morphisms when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "The product is `A^2_k`.",
+    "check": "The tensor product is over the base ring `k`."
+  },
+  {
+    "id": "ex:ag-fiber-over-point",
+    "problem": "Compute the fiber of `A^1_Z -> Spec Z` over `(p)`.",
+    "setup": "`A^1_Z=Spec Z[x]` and residue field at `(p)` is `F_p`.",
+    "steps": [
+      "Fiber is `Spec Z[x] x_Spec Z Spec F_p`.",
+      "Tensor gives `Z[x] tensor_Z F_p congruent F_p[x]`.",
+      "Take spectrum."
+    ],
+    "answer": "The fiber is `A^1_Fp`.",
+    "check": "Fibers change the ground field."
+  },
+  {
+    "id": "ex:ag-projective-proper",
+    "problem": "Why is `P^n_k -> Spec k` treated as proper?",
+    "setup": "Projective morphisms are standard proper examples.",
+    "steps": [
+      "`P^n_k` is projective over `k`.",
+      "Projective morphisms are proper.",
+      "Properness supplies closed-image and compactness-like behavior."
+    ],
+    "answer": "`P^n_k` is proper over `k`.",
+    "check": "Affine space `A^n_k` is not proper over `k` for `n>0`."
   }
 ]

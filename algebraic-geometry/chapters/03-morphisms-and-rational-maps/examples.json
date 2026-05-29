@@ -1,14 +1,38 @@
 [
   {
-    "id": "ex:algebraic-geometry-morphisms-and-rational-maps",
-    "problem": "Classify a starter task for Morphisms And Rational Maps.",
-    "setup": "The task mentions regular maps, rational maps, birational equivalence.",
+    "id": "ex:ag-morphism-parabola-param",
+    "problem": "Show `A^1 -> V(y-x^2)` by `t -> (t,t^2)` is a morphism.",
+    "setup": "Target is the affine parabola.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Coordinate functions `t` and `t^2` are regular on `A^1`.",
+      "They satisfy `y-x^2=t^2-t^2=0`.",
+      "The pullback sends `x -> t`, `y -> t^2`."
     ],
-    "answer": "The task belongs in Morphisms And Rational Maps when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "The formula is a regular morphism.",
+    "check": "The inverse projection to `x` is also regular."
+  },
+  {
+    "id": "ex:ag-rational-inverse-line",
+    "problem": "Classify `A^1 dashrightarrow A^1` given by `t -> 1/t`.",
+    "setup": "The expression has denominator `t`.",
+    "steps": [
+      "It is defined on `D(t)=A^1-{0}`.",
+      "It is regular on that open subset.",
+      "It has no value at `0` inside affine line."
+    ],
+    "answer": "It is a rational map, not a morphism `A^1 -> A^1`.",
+    "check": "Restricting the source to `G_m` makes it a morphism."
+  },
+  {
+    "id": "ex:ag-birational-line-conic",
+    "problem": "Parametrize the conic `X: y=x^2` birationally.",
+    "setup": "Use projection to the `x`-coordinate.",
+    "steps": [
+      "Map `A^1 -> X` by `t -> (t,t^2)`.",
+      "Map `X -> A^1` by `(x,y) -> x`.",
+      "The composites are identities everywhere."
+    ],
+    "answer": "This conic is isomorphic to `A^1`, hence birational to `A^1`.",
+    "check": "Not every birational equivalence is everywhere an isomorphism."
   }
 ]

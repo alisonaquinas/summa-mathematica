@@ -1,12 +1,71 @@
-[
-  {
-    "id": "exr:algebraic-geometry-curves-and-riemann-roch-definition",
-    "prompt": "Write the central definition needed for Curves And Riemann Roch and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:algebraic-geometry-curves-and-riemann-roch-routing",
-    "prompt": "Give one problem that belongs in Curves And Riemann Roch and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "computation",
+      "anchor": "exr:ag-curves-and-riemann-roch-1",
+      "difficulty": "routine",
+      "prompt": "Compute `ell(2[infty])` on `P^1`.",
+      "originality_signature": "algebraic-geometry-09-curves-and-riemann-roch-1-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-curves-and-riemann-roch-1"
+    },
+    {
+      "type": "definition-check",
+      "anchor": "exr:ag-curves-and-riemann-roch-2",
+      "difficulty": "routine",
+      "prompt": "What inequality defines membership in `L(D)`?",
+      "originality_signature": "algebraic-geometry-09-curves-and-riemann-roch-2-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-curves-and-riemann-roch-2"
+    },
+    {
+      "type": "computation",
+      "anchor": "exr:ag-curves-and-riemann-roch-3",
+      "difficulty": "medium",
+      "prompt": "If `g=2` and `deg D=5`, compute `ell(D)` assuming `deg D>2g-2`.",
+      "originality_signature": "algebraic-geometry-09-curves-and-riemann-roch-3-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-curves-and-riemann-roch-3"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:ag-curves-and-riemann-roch-4",
+      "difficulty": "medium",
+      "prompt": "Why does projectivity matter for Riemann-Roch?",
+      "originality_signature": "algebraic-geometry-09-curves-and-riemann-roch-4-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-curves-and-riemann-roch-4"
+    },
+    {
+      "type": "routing",
+      "anchor": "exr:ag-curves-and-riemann-roch-5",
+      "difficulty": "challenge",
+      "prompt": "Explain how this chapter depends on sheaf cohomology.",
+      "originality_signature": "algebraic-geometry-09-curves-and-riemann-roch-5-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-curves-and-riemann-roch-5"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:ag-curves-and-riemann-roch-1",
+      "exercise_anchor": "exr:ag-curves-and-riemann-roch-1",
+      "solution": "It is `3`, with basis `1,t,t^2`."
+    },
+    {
+      "anchor": "sol:ag-curves-and-riemann-roch-2",
+      "exercise_anchor": "exr:ag-curves-and-riemann-roch-2",
+      "solution": "`div(f)+D >= 0` for nonzero rational `f`; zero is included."
+    },
+    {
+      "anchor": "sol:ag-curves-and-riemann-roch-3",
+      "exercise_anchor": "exr:ag-curves-and-riemann-roch-3",
+      "solution": "`ell(D)=5+1-2=4`."
+    },
+    {
+      "anchor": "sol:ag-curves-and-riemann-roch-4",
+      "exercise_anchor": "exr:ag-curves-and-riemann-roch-4",
+      "solution": "It gives compactness-like finiteness and a complete curve setting for divisors and cohomology."
+    },
+    {
+      "anchor": "sol:ag-curves-and-riemann-roch-5",
+      "exercise_anchor": "exr:ag-curves-and-riemann-roch-5",
+      "solution": "`L(D)=H^0(O(D))`, and Riemann-Roch compares `H^0` with dual `H^1` information through the canonical bundle."
+    }
+  ]
+}

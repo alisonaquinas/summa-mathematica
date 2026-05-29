@@ -9,113 +9,105 @@ exports:
   - thm:algebraic-geometry-schemes-and-spec
 ---
 
-<!-- markdownlint-disable MD028 -->
+<!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How to recognize the part of Algebraic Geometry where schemes and spec is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+Why replace point sets of solutions by spectra of rings with sheaves of local functions?
 
-## Learning Targets
+## Objections
 
-- Use prime spectrum as a load-bearing idea, not just as vocabulary.
-- Use structure sheaf as a load-bearing idea, not just as vocabulary.
-- Use locally ringed spaces as a load-bearing idea, not just as vocabulary.
-- Build a worked example around prime spectrum.
-- Explain when a problem involving schemes and spec should instead route to a prerequisite or continuation chapter.
+One objection says schemes add prime ideals where ordinary points would do.
 
-## Prerequisites
+Another objection says the structure sheaf is technical overhead.
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/algebraic-geometry-source-notes.md` and the local source family
-under `sources/algebraic-geometry/` as the boundary map. It avoids copying restricted
-source prose.
+## On The Contrary
 
-## Motivation
+Schemes keep nilpotents, arithmetic points, generic points, and local functions in one object.
 
-The point of this chapter is to stop treating schemes and spec as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is prime spectrum, structure sheaf, and locally ringed spaces.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of prime spectrum.
-Third, use structure sheaf and locally ringed spaces to check whether the proposed argument is valid.
-
-## Core Definitions
+## Main Answer
 
 > [!def] Schemes And Spec Core Object {#def:algebraic-geometry-schemes-and-spec}
-> The core object of this chapter is the structure that packages prime spectrum, structure sheaf, and locally ringed spaces
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> This chapter studies prime spectrum, structure sheaf, locally ringed spaces. The objects are chosen so equations, functions, local data, and route choices remain visible in the same proof.
+> `Spec A` is the prime spectrum with Zariski topology.
+> `D(f)` is the basic open where `f` is invertible.
+> The structure sheaf records local rings of functions.
+> A scheme is glued from affine schemes as a locally ringed space.
 
 > [!thm] Schemes And Spec Working Test {#thm:algebraic-geometry-schemes-and-spec}
-> A problem belongs in this chapter when its solution genuinely depends on
-> prime spectrum, structure sheaf, and locally ringed spaces. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> A scheme argument is complete when it identifies affine charts, prime ideals or basic opens, relevant localizations, and the stalk/local-ring condition used by the proof.
+> [!proof]
+> The listed hypotheses are exactly the data used by the chapter methods. If one is missing, the conclusion either weakens or routes to another chapter.
 
-## Standard Workflow
+### Core Route
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of prime spectrum, structure sheaf, and locally ringed spaces is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+For a commutative ring `A`, `Spec A` is the set of prime ideals of `A` with the Zariski topology. Closed sets have form `V(I)={p in Spec A : I subset p}`. Basic open sets have form `D(f)={p : f notin p}`.
+The structure sheaf `O_Spec A` assigns rings of local functions to open sets. On a basic open, `O(D(f))=A_f`. Stalks are local rings: at prime `p`, the stalk is `A_p`.
+A scheme is a locally ringed space locally isomorphic to `Spec A`. Locally ringed means every stalk is a local ring and morphisms respect maximal ideals in stalks.
+The first mental shift is that points are not only closed points. The generic point of an irreducible affine scheme is the zero prime when the ring is a domain. It specializes to every nonempty closed subset.
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+### Proof And Computation Pattern
 
-## Worked Example
+1. Translate topological questions into containments among prime ideals.
+2. Use `D(f)` as the standard open chart and replace its ring by `A_f`.
+3. Use stalks `A_p` for local questions.
+4. Use nilpotents and nonclosed points as evidence that a scheme argument is needed.
 
-> [!ex] First Routing Example {#ex:algebraic-geometry-schemes-and-spec}
-> Problem: Decide whether a sample task belongs to schemes and spec.
-> Setup: Compare the task against the targets prime spectrum, structure sheaf, and locally ringed spaces.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where prime spectrum is visible.
-> 4. Try one boundary case where structure sheaf fails or must be strengthened.
-> Answer: The task belongs here exactly when prime spectrum, structure sheaf, and locally ringed spaces control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+### Worked Examples
 
-## Proof And Computation Pattern
+> [!example] Compute `Spec k` for a field `k`. {#ex:ag-spec-field}
+> **Problem.** Compute `Spec k` for a field `k`.
+> **Setup.** Prime ideals of a field are limited.
+> **Steps.**
+> 1. The only ideals are `(0)` and `k`.
+> 2. `k` is not prime because prime ideals are proper.
+> 3. `(0)` is prime.
+> **Answer.** `Spec k` has one point, with local ring `k`.
+> **Check.** This is the affine scheme point.
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to prime spectrum, and then use structure sheaf as the first test. If the test
-passes, continue to locally ringed spaces. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+> [!example] Describe `D(2) subset Spec Z`. {#ex:ag-spec-z-basic-open}
+> **Problem.** Describe `D(2) subset Spec Z`.
+> **Setup.** Primes of `Z` are `(0)` and `(p)` for prime numbers `p`.
+> **Steps.**
+> 1. A prime belongs to `D(2)` iff it does not contain `2`.
+> 2. `(2)` is excluded.
+> 3. `(0)` and `(p)` for odd primes remain.
+> **Answer.** `D(2)=Spec Z[1/2]`.
+> **Check.** Basic opens correspond to localization.
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to prime spectrum, verify the
-condition attached to structure sheaf, and report the conclusion with the assumptions
-still attached.
+> [!example] Compare `Spec k[epsilon]/(epsilon^2)` with `Spec k`. {#ex:ag-dual-numbers}
+> **Problem.** Compare `Spec k[epsilon]/(epsilon^2)` with `Spec k`.
+> **Setup.** The ring has nilpotent `epsilon`.
+> **Steps.**
+> 1. The only prime is `(epsilon)`.
+> 2. The topological space has one point.
+> 3. The local ring is not reduced because `epsilon^2=0`.
+> **Answer.** The scheme is a nonreduced thickened point.
+> **Check.** Classical varieties would lose this nilpotent information.
 
 ## Common Failure Modes
 
-- Treating prime spectrum as a label without checking its hypotheses.
-- Using structure sheaf in a setting where the required structure has not been built.
-- Forgetting that locally ringed spaces may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+- Treating only maximal ideals as points.
+- Using `A/(f)` when the open set `D(f)` requires localization `A_f`.
+- Ignoring nilpotents because they do not change closed points.
+- Calling a locally ringed space a scheme without affine-local models.
 
-## Worked Example Queue
+## Practice Directions
 
-1. A minimal concrete example where prime spectrum is visible by direct inspection.
-2. A proof or derivation where structure sheaf supplies the decisive step.
-3. A boundary example where locally ringed spaces forces a handoff or stronger hypothesis.
+- List the points of `Spec k[x]` when `k` is algebraically closed.
+- What ring is attached to `D(x)` in `Spec k[x]`?
+- Why is `(0)` a point of `Spec k[x]`?
+- Find closed points of `Spec Z`.
+- Explain why `k[x]/(x^2)` forces scheme language.
 
-## Exercises
+## Replies
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+To the first objection: the chapter language is needed when the named data changes valid arguments, not when it is decorative.
+
+To the second objection: the concrete calculation remains central, but the route records which hypotheses make it legitimate.
 
 ## Source Notes
 
 - Primary index: `docs/algebraic-geometry-source-notes.md`.
 - Source cache family: `sources/algebraic-geometry/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Rights posture: clean-room synthesis only; no restricted source prose copied.

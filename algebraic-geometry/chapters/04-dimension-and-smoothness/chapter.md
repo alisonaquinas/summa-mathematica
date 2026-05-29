@@ -9,113 +9,105 @@ exports:
   - thm:algebraic-geometry-dimension-and-smoothness
 ---
 
-<!-- markdownlint-disable MD028 -->
+<!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How to recognize the part of Algebraic Geometry where dimension and smoothness is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How do dimension and smoothness become algebraic tests instead of pictures?
 
-## Learning Targets
+## Objections
 
-- Use Krull dimension as a load-bearing idea, not just as vocabulary.
-- Use tangent spaces as a load-bearing idea, not just as vocabulary.
-- Use singular loci as a load-bearing idea, not just as vocabulary.
-- Build a worked example around Krull dimension.
-- Explain when a problem involving dimension and smoothness should instead route to a prerequisite or continuation chapter.
+One objection says dimension is visually obvious from equations.
 
-## Prerequisites
+Another objection says singular means only sharp corners or self-crossings.
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/algebraic-geometry-source-notes.md` and the local source family
-under `sources/algebraic-geometry/` as the boundary map. It avoids copying restricted
-source prose.
+## On The Contrary
 
-## Motivation
+Dimension is measured by chains of prime ideals, and smoothness is tested infinitesimally by tangent spaces and local rings.
 
-The point of this chapter is to stop treating dimension and smoothness as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is Krull dimension, tangent spaces, and singular loci.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of Krull dimension.
-Third, use tangent spaces and singular loci to check whether the proposed argument is valid.
-
-## Core Definitions
+## Main Answer
 
 > [!def] Dimension And Smoothness Core Object {#def:algebraic-geometry-dimension-and-smoothness}
-> The core object of this chapter is the structure that packages Krull dimension, tangent spaces, and singular loci
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> This chapter studies Krull dimension, tangent spaces, singular loci. The objects are chosen so equations, functions, local data, and route choices remain visible in the same proof.
+> Krull dimension counts prime chains.
+> The Zariski tangent space is the linearized solution space at a point.
+> Smoothness compares tangent dimension with local dimension.
+> The singular locus is the set of nonsmooth points, often computed by Jacobian rank conditions.
 
 > [!thm] Dimension And Smoothness Working Test {#thm:algebraic-geometry-dimension-and-smoothness}
-> A problem belongs in this chapter when its solution genuinely depends on
-> Krull dimension, tangent spaces, and singular loci. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> A dimension-smoothness solution is complete only after it states the coordinate ring or local ring, computes expected dimension, computes tangent data, and compares them.
+> [!proof]
+> The listed hypotheses are exactly the data used by the chapter methods. If one is missing, the conclusion either weakens or routes to another chapter.
 
-## Standard Workflow
+### Core Route
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of Krull dimension, tangent spaces, and singular loci is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+For an affine variety `X` with coordinate ring `A`, its dimension is the Krull dimension of `A`: the supremum length of chains of prime ideals. In classical affine space, a nonzero hypersurface usually has dimension one less than the ambient space.
+At a point `p` cut out by polynomials `f_1,...,f_r`, the Zariski tangent space is the solution space of the linear equations `sum_j (partial f_i/partial x_j)(p) v_j=0`. It captures first-order directions allowed by the equations.
+A point is smooth when tangent dimension equals local dimension. For a hypersurface, singular points are exactly points where the equation and all first partial derivatives vanish.
+The singular locus is algebraic: add the relevant minors of the Jacobian matrix to the defining ideal. Computation becomes an ideal problem, not a drawing problem.
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+### Proof And Computation Pattern
 
-## Worked Example
+1. For hypersurface singularities, solve `f=0` and all first partials equal `0`.
+2. For complete intersections, compute Jacobian rank and compare with expected codimension.
+3. For dimension, use coordinate rings, prime ideals, or known dimension theorems rather than drawings.
+4. For boundary cases, check reducible and nonreduced examples separately.
 
-> [!ex] First Routing Example {#ex:algebraic-geometry-dimension-and-smoothness}
-> Problem: Decide whether a sample task belongs to dimension and smoothness.
-> Setup: Compare the task against the targets Krull dimension, tangent spaces, and singular loci.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where Krull dimension is visible.
-> 4. Try one boundary case where tangent spaces fails or must be strengthened.
-> Answer: The task belongs here exactly when Krull dimension, tangent spaces, and singular loci control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+### Worked Examples
 
-## Proof And Computation Pattern
+> [!example] Check smoothness of `X=V(y-x^2)`. {#ex:ag-smooth-parabola-jacobian}
+> **Problem.** Check smoothness of `X=V(y-x^2)`.
+> **Setup.** Use `f=y-x^2` in `A^2`.
+> **Steps.**
+> 1. Compute partials: `f_x=-2x`, `f_y=1`.
+> 2. They never vanish simultaneously because `f_y=1`.
+> 3. A plane hypersurface point is singular only if all partials vanish.
+> **Answer.** The parabola is smooth.
+> **Check.** No picture is needed.
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to Krull dimension, and then use tangent spaces as the first test. If the test
-passes, continue to singular loci. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+> [!example] Find singular points of `V(y^2-x^2-x^3)`. {#ex:ag-node-singularity}
+> **Problem.** Find singular points of `V(y^2-x^2-x^3)`.
+> **Setup.** `f=y^2-x^2-x^3`.
+> **Steps.**
+> 1. Compute `f_x=-2x-3x^2`, `f_y=2y`.
+> 2. Solve `f=f_x=f_y=0`.
+> 3. `y=0`; `x(2+3x)=0`; checking `f=0` leaves `x=0`.
+> **Answer.** The origin is singular.
+> **Check.** The extra critical candidate `x=-2/3` is not on the curve.
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to Krull dimension, verify the
-condition attached to tangent spaces, and report the conclusion with the assumptions
-still attached.
+> [!example] Find singular points of the cusp `V(y^2-x^3)`. {#ex:ag-cusp-singularity}
+> **Problem.** Find singular points of the cusp `V(y^2-x^3)`.
+> **Setup.** `f=y^2-x^3`.
+> **Steps.**
+> 1. Partials are `f_x=-3x^2`, `f_y=2y`.
+> 2. Both vanish only at `(0,0)`.
+> 3. The point lies on `f=0`.
+> **Answer.** The cusp is singular at the origin and smooth elsewhere.
+> **Check.** Tangent space at the origin is all of `A^2`, larger than curve dimension `1`.
 
 ## Common Failure Modes
 
-- Treating Krull dimension as a label without checking its hypotheses.
-- Using tangent spaces in a setting where the required structure has not been built.
-- Forgetting that singular loci may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+- Using a drawing as a proof of dimension.
+- Forgetting to impose the original equation when solving derivative equations.
+- Confusing ambient tangent space with tangent space to the variety.
+- Assuming reduced and irreducible behavior without checking the ideal.
 
-## Worked Example Queue
+## Practice Directions
 
-1. A minimal concrete example where Krull dimension is visible by direct inspection.
-2. A proof or derivation where tangent spaces supplies the decisive step.
-3. A boundary example where singular loci forces a handoff or stronger hypothesis.
+- Find singular points of `V(xy) subset A^2`.
+- What is the tangent space to `A^n` at any point?
+- Check smoothness of `V(x^2+y^2-1)` over a field of characteristic not `2`.
+- Why can tangent dimension detect singularity?
+- Explain when this chapter should route to commutative algebra.
 
-## Exercises
+## Replies
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+To the first objection: the chapter language is needed when the named data changes valid arguments, not when it is decorative.
+
+To the second objection: the concrete calculation remains central, but the route records which hypotheses make it legitimate.
 
 ## Source Notes
 
 - Primary index: `docs/algebraic-geometry-source-notes.md`.
 - Source cache family: `sources/algebraic-geometry/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Rights posture: clean-room synthesis only; no restricted source prose copied.

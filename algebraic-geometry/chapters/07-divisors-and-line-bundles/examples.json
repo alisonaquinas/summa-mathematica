@@ -1,14 +1,38 @@
 [
   {
-    "id": "ex:algebraic-geometry-divisors-and-line-bundles",
-    "problem": "Classify a starter task for Divisors And Line Bundles.",
-    "setup": "The task mentions Weil divisors, Cartier divisors, Picard group.",
+    "id": "ex:ag-divisor-rational-function-p1",
+    "problem": "Compute the divisor of `t` on `P^1_k`.",
+    "setup": "Use affine coordinate `t` and point at infinity `infty`.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "`t` has one zero at `0`.",
+      "`t` has one pole at `infty`.",
+      "No other zeros or poles occur."
     ],
-    "answer": "The task belongs in Divisors And Line Bundles when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "`div(t)=[0]-[infty]`.",
+    "check": "Principal divisors have degree zero on smooth projective curves."
+  },
+  {
+    "id": "ex:ag-cartier-local-equation",
+    "problem": "Describe the Cartier divisor `V(x)` on `A^2_k`.",
+    "setup": "`x` is a global regular function and nonzerodivisor on the domain `k[x,y]`.",
+    "steps": [
+      "Use one affine chart.",
+      "The local equation is `x`.",
+      "The associated support is the `y`-axis."
+    ],
+    "answer": "`V(x)` is an effective Cartier divisor on `A^2_k`.",
+    "check": "The local equation matters, not just the underlying set."
+  },
+  {
+    "id": "ex:ag-pic-affine-line",
+    "problem": "What is the expected Picard group of `A^1_k`?",
+    "setup": "`A^1_k=Spec k[t]`, and `k[t]` is a principal ideal domain.",
+    "steps": [
+      "Line bundles on affine schemes correspond to projective rank-one modules.",
+      "Over `k[t]`, such modules are free.",
+      "The tensor group has one class."
+    ],
+    "answer": "`Pic(A^1_k)=0`.",
+    "check": "This contrasts with projective curves, where Picard groups are rich."
   }
 ]

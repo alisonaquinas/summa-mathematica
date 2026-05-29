@@ -1,12 +1,71 @@
-[
-  {
-    "id": "exr:algebraic-geometry-sheaf-cohomology-definition",
-    "prompt": "Write the central definition needed for Sheaf Cohomology and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:algebraic-geometry-sheaf-cohomology-routing",
-    "prompt": "Give one problem that belongs in Sheaf Cohomology and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "definition-check",
+      "anchor": "exr:ag-sheaf-cohomology-1",
+      "difficulty": "routine",
+      "prompt": "What is a Cech `1`-cochain for a two-open cover?",
+      "originality_signature": "algebraic-geometry-08-sheaf-cohomology-1-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-sheaf-cohomology-1"
+    },
+    {
+      "type": "computation",
+      "anchor": "exr:ag-sheaf-cohomology-2",
+      "difficulty": "routine",
+      "prompt": "State `H^i(Spec A,F)` for `i>0` and quasi-coherent `F`.",
+      "originality_signature": "algebraic-geometry-08-sheaf-cohomology-2-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-sheaf-cohomology-2"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:ag-sheaf-cohomology-3",
+      "difficulty": "medium",
+      "prompt": "What does a `1`-cocycle measure?",
+      "originality_signature": "algebraic-geometry-08-sheaf-cohomology-3-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-sheaf-cohomology-3"
+    },
+    {
+      "type": "routing",
+      "anchor": "exr:ag-sheaf-cohomology-4",
+      "difficulty": "medium",
+      "prompt": "When should a line-bundle problem route here?",
+      "originality_signature": "algebraic-geometry-08-sheaf-cohomology-4-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-sheaf-cohomology-4"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:ag-sheaf-cohomology-5",
+      "difficulty": "challenge",
+      "prompt": "Use Serre duality orientation to explain why canonical divisors matter on curves.",
+      "originality_signature": "algebraic-geometry-08-sheaf-cohomology-5-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-sheaf-cohomology-5"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:ag-sheaf-cohomology-1",
+      "exercise_anchor": "exr:ag-sheaf-cohomology-1",
+      "solution": "A section on the overlap `U_0 cap U_1`."
+    },
+    {
+      "anchor": "sol:ag-sheaf-cohomology-2",
+      "exercise_anchor": "exr:ag-sheaf-cohomology-2",
+      "solution": "It is `0`."
+    },
+    {
+      "anchor": "sol:ag-sheaf-cohomology-3",
+      "exercise_anchor": "exr:ag-sheaf-cohomology-3",
+      "solution": "Compatible overlap data that may or may not arise from changing local sections."
+    },
+    {
+      "anchor": "sol:ag-sheaf-cohomology-4",
+      "exercise_anchor": "exr:ag-sheaf-cohomology-4",
+      "solution": "When the task asks for global sections, obstruction groups, or dimensions computed by cohomology."
+    },
+    {
+      "anchor": "sol:ag-sheaf-cohomology-5",
+      "exercise_anchor": "exr:ag-sheaf-cohomology-5",
+      "solution": "Duality expresses `H^1(L)` using sections of `K tensor L^{-1}`, so the canonical bundle controls obstruction dimensions."
+    }
+  ]
+}

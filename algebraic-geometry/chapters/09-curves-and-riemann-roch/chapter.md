@@ -9,113 +9,105 @@ exports:
   - thm:algebraic-geometry-curves-and-riemann-roch
 ---
 
-<!-- markdownlint-disable MD028 -->
+<!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How to recognize the part of Algebraic Geometry where curves and riemann roch is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How does a divisor on a smooth projective curve control meromorphic functions and differentials?
 
-## Learning Targets
+## Objections
 
-- Use smooth curves as a load-bearing idea, not just as vocabulary.
-- Use canonical divisor as a load-bearing idea, not just as vocabulary.
-- Use Riemann-Roch as a load-bearing idea, not just as vocabulary.
-- Build a worked example around smooth curves.
-- Explain when a problem involving curves and riemann roch should instead route to a prerequisite or continuation chapter.
+One objection says curves should be studied by plane equations alone.
 
-## Prerequisites
+Another objection says Riemann-Roch is only a dimension formula to memorize.
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/algebraic-geometry-source-notes.md` and the local source family
-under `sources/algebraic-geometry/` as the boundary map. It avoids copying restricted
-source prose.
+## On The Contrary
 
-## Motivation
+Smooth projective curves turn divisors into finite-dimensional spaces of functions, and Riemann-Roch balances functions against differentials.
 
-The point of this chapter is to stop treating curves and riemann roch as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is smooth curves, canonical divisor, and Riemann-Roch.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of smooth curves.
-Third, use canonical divisor and Riemann-Roch to check whether the proposed argument is valid.
-
-## Core Definitions
+## Main Answer
 
 > [!def] Curves And Riemann Roch Core Object {#def:algebraic-geometry-curves-and-riemann-roch}
-> The core object of this chapter is the structure that packages smooth curves, canonical divisor, and Riemann-Roch
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> This chapter studies smooth curves, canonical divisor, Riemann-Roch. The objects are chosen so equations, functions, local data, and route choices remain visible in the same proof.
+> Smooth curves are one-dimensional smooth projective varieties in this chapter.
+> `L(D)` is the space of rational functions with poles bounded by `D`.
+> A canonical divisor is the divisor of a nonzero rational differential.
+> Riemann-Roch relates `L(D)` and `L(K-D)` by degree and genus.
 
 > [!thm] Curves And Riemann Roch Working Test {#thm:algebraic-geometry-curves-and-riemann-roch}
-> A problem belongs in this chapter when its solution genuinely depends on
-> smooth curves, canonical divisor, and Riemann-Roch. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> A curve computation is complete when it states smooth/projective hypotheses, computes degree, identifies `K` or genus, applies Riemann-Roch with `K-D`, and interprets the resulting dimension.
+> [!proof]
+> The listed hypotheses are exactly the data used by the chapter methods. If one is missing, the conclusion either weakens or routes to another chapter.
 
-## Standard Workflow
+### Core Route
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of smooth curves, canonical divisor, and Riemann-Roch is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+A smooth projective curve over `k` is a one-dimensional smooth projective variety. Smoothness gives well-behaved local parameters; projectivity gives compactness-like finiteness.
+For a divisor `D`, the vector space `L(D)=H^0(C,O(D))` consists of rational functions `f` with `div(f)+D >= 0`, plus zero. It allows poles only where `D` permits them and only to the allowed order.
+The canonical divisor `K` records rational differentials. Its degree is `2g-2`, where `g` is the genus of the smooth projective curve.
+Riemann-Roch says `ell(D)-ell(K-D)=deg(D)+1-g`. It is not only a formula: it tells when divisors force enough functions to build maps to projective space.
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+### Proof And Computation Pattern
 
-## Worked Example
+1. Translate pole conditions into divisor inequalities.
+2. Use degree to predict vanishing of `L(E)` when `deg(E)<0`.
+3. Apply Riemann-Roch to trade an unknown `ell(D)` for `ell(K-D)`.
+4. Check special divisors separately when `K-D` has nonnegative degree.
 
-> [!ex] First Routing Example {#ex:algebraic-geometry-curves-and-riemann-roch}
-> Problem: Decide whether a sample task belongs to curves and riemann roch.
-> Setup: Compare the task against the targets smooth curves, canonical divisor, and Riemann-Roch.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where smooth curves is visible.
-> 4. Try one boundary case where canonical divisor fails or must be strengthened.
-> Answer: The task belongs here exactly when smooth curves, canonical divisor, and Riemann-Roch control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+### Worked Examples
 
-## Proof And Computation Pattern
+> [!example] Compute `ell(n[infty])` on `P^1` for `n>=0`. {#ex:ag-rr-p1-d-point}
+> **Problem.** Compute `ell(n[infty])` on `P^1` for `n>=0`.
+> **Setup.** Functions with pole of order at most `n` at infinity are polynomials of degree at most `n`.
+> **Steps.**
+> 1. Basis is `1,t,...,t^n`.
+> 2. There are `n+1` basis elements.
+> 3. Genus of `P^1` is `0`, agreeing with Riemann-Roch.
+> **Answer.** `ell(n[infty])=n+1`.
+> **Check.** The divisor controls allowed pole order.
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to smooth curves, and then use canonical divisor as the first test. If the test
-passes, continue to Riemann-Roch. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+> [!example] Find the degree of a canonical divisor on `P^1`. {#ex:ag-canonical-p1}
+> **Problem.** Find the degree of a canonical divisor on `P^1`.
+> **Setup.** `P^1` has genus `0`.
+> **Steps.**
+> 1. Use `deg K=2g-2`.
+> 2. Substitute `g=0`.
+> 3. Get `-2`.
+> **Answer.** `deg K=-2`; for example `dt` has divisor `-2[infty]`.
+> **Check.** Negative canonical degree explains vanishing of global regular differentials on `P^1`.
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to smooth curves, verify the
-condition attached to canonical divisor, and report the conclusion with the assumptions
-still attached.
+> [!example] Use Riemann-Roch when `deg D > 2g-2`. {#ex:ag-rr-large-degree}
+> **Problem.** Use Riemann-Roch when `deg D > 2g-2`.
+> **Setup.** Then `deg(K-D)<0`.
+> **Steps.**
+> 1. A divisor of negative degree has no nonzero global sections.
+> 2. So `ell(K-D)=0`.
+> 3. Riemann-Roch gives `ell(D)=deg D+1-g`.
+> **Answer.** Large degree divisors are nonspecial.
+> **Check.** The inequality is the route choice.
 
 ## Common Failure Modes
 
-- Treating smooth curves as a label without checking its hypotheses.
-- Using canonical divisor in a setting where the required structure has not been built.
-- Forgetting that Riemann-Roch may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+- Applying curve Riemann-Roch to nonprojective or singular curves without correction.
+- Forgetting the `ell(K-D)` term.
+- Assuming degree alone determines `ell(D)` for special divisors.
+- Confusing rational functions with regular functions.
 
-## Worked Example Queue
+## Practice Directions
 
-1. A minimal concrete example where smooth curves is visible by direct inspection.
-2. A proof or derivation where canonical divisor supplies the decisive step.
-3. A boundary example where Riemann-Roch forces a handoff or stronger hypothesis.
+- Compute `ell(2[infty])` on `P^1`.
+- What inequality defines membership in `L(D)`?
+- If `g=2` and `deg D=5`, compute `ell(D)` assuming `deg D>2g-2`.
+- Why does projectivity matter for Riemann-Roch?
+- Explain how this chapter depends on sheaf cohomology.
 
-## Exercises
+## Replies
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+To the first objection: the chapter language is needed when the named data changes valid arguments, not when it is decorative.
+
+To the second objection: the concrete calculation remains central, but the route records which hypotheses make it legitimate.
 
 ## Source Notes
 
 - Primary index: `docs/algebraic-geometry-source-notes.md`.
 - Source cache family: `sources/algebraic-geometry/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Rights posture: clean-room synthesis only; no restricted source prose copied.

@@ -1,12 +1,71 @@
-[
-  {
-    "id": "exr:algebraic-geometry-morphisms-and-rational-maps-definition",
-    "prompt": "Write the central definition needed for Morphisms And Rational Maps and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:algebraic-geometry-morphisms-and-rational-maps-routing",
-    "prompt": "Give one problem that belongs in Morphisms And Rational Maps and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "definition-check",
+      "anchor": "exr:ag-morphisms-and-rational-maps-1",
+      "difficulty": "routine",
+      "prompt": "Does `(x,y) -> x+y` define a morphism `A^2 -> A^1`?",
+      "originality_signature": "algebraic-geometry-03-morphisms-and-rational-maps-1-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-morphisms-and-rational-maps-1"
+    },
+    {
+      "type": "routing",
+      "anchor": "exr:ag-morphisms-and-rational-maps-2",
+      "difficulty": "routine",
+      "prompt": "Does `t -> 1/(t-1)` define a morphism `A^1 -> A^1`?",
+      "originality_signature": "algebraic-geometry-03-morphisms-and-rational-maps-2-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-morphisms-and-rational-maps-2"
+    },
+    {
+      "type": "proof",
+      "anchor": "exr:ag-morphisms-and-rational-maps-3",
+      "difficulty": "medium",
+      "prompt": "Show affine morphisms `X -> A^1` are the same as elements of `k[X]`.",
+      "originality_signature": "algebraic-geometry-03-morphisms-and-rational-maps-3-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-morphisms-and-rational-maps-3"
+    },
+    {
+      "type": "computation",
+      "anchor": "exr:ag-morphisms-and-rational-maps-4",
+      "difficulty": "medium",
+      "prompt": "Find the indeterminacy of `[X:Y:Z] -> [X:Y]` from `P^2 dashrightarrow P^1`.",
+      "originality_signature": "algebraic-geometry-03-morphisms-and-rational-maps-4-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-morphisms-and-rational-maps-4"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:ag-morphisms-and-rational-maps-5",
+      "difficulty": "challenge",
+      "prompt": "Explain why birational equivalence is weaker than isomorphism.",
+      "originality_signature": "algebraic-geometry-03-morphisms-and-rational-maps-5-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-morphisms-and-rational-maps-5"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:ag-morphisms-and-rational-maps-1",
+      "exercise_anchor": "exr:ag-morphisms-and-rational-maps-1",
+      "solution": "Yes. The coordinate function `x+y` is polynomial, hence regular everywhere."
+    },
+    {
+      "anchor": "sol:ag-morphisms-and-rational-maps-2",
+      "exercise_anchor": "exr:ag-morphisms-and-rational-maps-2",
+      "solution": "No. It is regular only on `A^1-{1}`, so it gives a rational map."
+    },
+    {
+      "anchor": "sol:ag-morphisms-and-rational-maps-3",
+      "exercise_anchor": "exr:ag-morphisms-and-rational-maps-3",
+      "solution": "A morphism pulls back the coordinate `u` on `A^1` to a regular function in `k[X]`; conversely any `g in k[X]` gives `p -> g(p)`."
+    },
+    {
+      "anchor": "sol:ag-morphisms-and-rational-maps-4",
+      "exercise_anchor": "exr:ag-morphisms-and-rational-maps-4",
+      "solution": "It fails where `X=Y=0`, namely at `[0:0:1]`."
+    },
+    {
+      "anchor": "sol:ag-morphisms-and-rational-maps-5",
+      "exercise_anchor": "exr:ag-morphisms-and-rational-maps-5",
+      "solution": "It only requires inverse maps on dense open subsets; exceptional points or divisors may be removed."
+    }
+  ]
+}

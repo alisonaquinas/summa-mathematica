@@ -1,6 +1,6 @@
 # Book test report — `algebraic-geometry`
 
-**Generated:** 2026-05-29T15:58:37+00:00
+**Generated:** 2026-05-29T17:10:02+00:00
 
 ## Gate A (build/render)
 

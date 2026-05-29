@@ -1,14 +1,38 @@
 [
   {
-    "id": "ex:algebraic-geometry-sheaf-cohomology",
-    "problem": "Classify a starter task for Sheaf Cohomology.",
-    "setup": "The task mentions Cech cohomology, coherent sheaves, Serre duality.",
+    "id": "ex:ag-cech-p1-cover",
+    "problem": "Set up Cech cochains for `O` on `P^1` with standard cover `U_0,U_1`.",
+    "setup": "`U_0` and `U_1` are affine lines; overlap is `G_m`.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "`C^0=O(U_0) plus O(U_1)`.",
+      "`C^1=O(U_0 cap U_1)`.",
+      "The differential sends `(s_0,s_1)` to `s_1-s_0` on the overlap."
     ],
-    "answer": "The task belongs in Sheaf Cohomology when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "The first Cech complex is `O(U_0) plus O(U_1) -> O(G_m)`.",
+    "check": "The cover turns sheaf cohomology into algebra on rings of functions."
+  },
+  {
+    "id": "ex:ag-affine-vanishing",
+    "problem": "What is `H^1(A^1_k,O)`?",
+    "setup": "`A^1_k` is affine and `O` is quasi-coherent.",
+    "steps": [
+      "Use affine vanishing.",
+      "Higher cohomology of quasi-coherent sheaves on affine schemes is zero.",
+      "Degree `1` is higher."
+    ],
+    "answer": "`H^1(A^1_k,O)=0`.",
+    "check": "This is a theorem input, not a Cech calculation by guess."
+  },
+  {
+    "id": "ex:ag-serre-duality-p1",
+    "problem": "Use Serre duality orientation to read `H^1(P^1,O)`.",
+    "setup": "The canonical bundle on `P^1` is `O(-2)`.",
+    "steps": [
+      "Duality pairs `H^1(O)` with `H^0(K)` dual.",
+      "`K=O(-2)` has no nonzero global sections.",
+      "Therefore the dual vector space is zero."
+    ],
+    "answer": "`H^1(P^1,O)=0`.",
+    "check": "For higher genus curves this group need not vanish."
   }
 ]

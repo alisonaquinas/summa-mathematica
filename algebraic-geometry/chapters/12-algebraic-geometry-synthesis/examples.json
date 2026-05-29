@@ -1,14 +1,38 @@
 [
   {
-    "id": "ex:algebraic-geometry-algebraic-geometry-synthesis",
-    "problem": "Classify a starter task for Algebraic Geometry Synthesis.",
-    "setup": "The task mentions variety-scheme routing, cohomology workflow, continuation map.",
+    "id": "ex:ag-synthesis-nilpotent-route",
+    "problem": "Route the task: compare `k[x]/(x)` and `k[x]/(x^2)` geometrically.",
+    "setup": "Both have the same classical closed point but different rings.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Classical varieties replace ideals by radicals.",
+      "The nilpotent in `k[x]/(x^2)` would disappear.",
+      "Schemes keep the local ring."
     ],
-    "answer": "The task belongs in Algebraic Geometry Synthesis when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "Route to schemes and `Spec`, not classical affine varieties alone.",
+    "check": "The deciding evidence is nilpotent structure."
+  },
+  {
+    "id": "ex:ag-synthesis-curve-divisor-route",
+    "problem": "Route the task: compute functions on a smooth projective curve with poles bounded by `D`.",
+    "setup": "The phrase poles bounded by `D` names `L(D)`.",
+    "steps": [
+      "Divisors encode allowed poles.",
+      "Line bundles identify `L(D)=H^0(O(D))`.",
+      "Riemann-Roch may compute the dimension."
+    ],
+    "answer": "Route through divisors, sheaf cohomology, then curves and Riemann-Roch.",
+    "check": "A plane equation alone is not the active tool."
+  },
+  {
+    "id": "ex:ag-synthesis-toric-route",
+    "problem": "Route the task: decide smoothness from a fan.",
+    "setup": "Fan and lattice data are explicit.",
+    "steps": [
+      "Identify cones and primitive ray generators.",
+      "Check whether each cone extends to a lattice basis.",
+      "Translate the result back to toric variety smoothness."
+    ],
+    "answer": "Route to toric varieties with lattice-basis smoothness test.",
+    "check": "The computation is combinatorial but the conclusion is geometric."
   }
 ]

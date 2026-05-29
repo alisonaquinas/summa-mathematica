@@ -9,113 +9,105 @@ exports:
   - thm:algebraic-geometry-projective-varieties
 ---
 
-<!-- markdownlint-disable MD028 -->
+<!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How to recognize the part of Algebraic Geometry where projective varieties is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How does adding points at infinity make algebraic geometry less dependent on accidental affine charts?
 
-## Learning Targets
+## Objections
 
-- Use homogeneous coordinates as a load-bearing idea, not just as vocabulary.
-- Use projective closure as a load-bearing idea, not just as vocabulary.
-- Use Bezout orientation as a load-bearing idea, not just as vocabulary.
-- Build a worked example around homogeneous coordinates.
-- Explain when a problem involving projective varieties should instead route to a prerequisite or continuation chapter.
+One objection says projective coordinates are ordinary coordinates with an extra variable.
 
-## Prerequisites
+Another objection says points at infinity are artificial bookkeeping.
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/algebraic-geometry-source-notes.md` and the local source family
-under `sources/algebraic-geometry/` as the boundary map. It avoids copying restricted
-source prose.
+## On The Contrary
 
-## Motivation
+Projective space records lines through the origin. Homogeneous equations make incidence and intersection counts stable under change of chart.
 
-The point of this chapter is to stop treating projective varieties as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is homogeneous coordinates, projective closure, and Bezout orientation.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of homogeneous coordinates.
-Third, use projective closure and Bezout orientation to check whether the proposed argument is valid.
-
-## Core Definitions
+## Main Answer
 
 > [!def] Projective Varieties Core Object {#def:algebraic-geometry-projective-varieties}
-> The core object of this chapter is the structure that packages homogeneous coordinates, projective closure, and Bezout orientation
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> This chapter studies homogeneous coordinates, projective closure, Bezout orientation. The objects are chosen so equations, functions, local data, and route choices remain visible in the same proof.
+> Projective coordinates are scalar-equivalence classes of nonzero tuples.
+> A projective variety is cut out by homogeneous polynomials.
+> Projective closure homogenizes affine equations and includes points at infinity.
+> Bezout-style counts require projective space, algebraic closure, no common component, and multiplicity.
 
 > [!thm] Projective Varieties Working Test {#thm:algebraic-geometry-projective-varieties}
-> A problem belongs in this chapter when its solution genuinely depends on
-> homogeneous coordinates, projective closure, and Bezout orientation. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> A projective argument is complete when every equation is homogeneous, every coordinate statement respects scaling, and every affine chart claim is checked on the chart where its denominator coordinate is nonzero.
+> [!proof]
+> The listed hypotheses are exactly the data used by the chapter methods. If one is missing, the conclusion either weakens or routes to another chapter.
 
-## Standard Workflow
+### Core Route
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of homogeneous coordinates, projective closure, and Bezout orientation is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+Projective space `P^n_k` consists of nonzero vectors `(a_0,...,a_n)` modulo common nonzero scalar multiplication. The notation `[a_0:...:a_n]` names an equivalence class, not a list of absolute coordinates.
+A polynomial defines a projective zero set only when it is homogeneous. If `F` has degree `d`, then `F(lambda a)=lambda^d F(a)`, so the condition `F(a)=0` is well-defined on projective points.
+The projective closure of an affine variety is obtained by homogenizing its defining equations and then taking the projective zero set. Dehomogenizing on the chart `x_0 != 0` returns the original affine picture, while the hyperplane `x_0=0` records points at infinity.
+Bezout orientation: two plane projective curves of degrees `m` and `n`, with no common component and counted with multiplicity over algebraically closed `k`, meet in `mn` points. This chapter uses that as a routing principle, not as a full intersection-theory replacement.
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+### Proof And Computation Pattern
 
-## Worked Example
+1. Check homogeneity before forming `V(F) subset P^n`.
+2. Choose an affine chart only after naming which coordinate is nonzero.
+3. Homogenize affine equations with a new variable, then inspect `x_0=0` for added points.
+4. Use Bezout only after ruling out common components.
 
-> [!ex] First Routing Example {#ex:algebraic-geometry-projective-varieties}
-> Problem: Decide whether a sample task belongs to projective varieties.
-> Setup: Compare the task against the targets homogeneous coordinates, projective closure, and Bezout orientation.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where homogeneous coordinates is visible.
-> 4. Try one boundary case where projective closure fails or must be strengthened.
-> Answer: The task belongs here exactly when homogeneous coordinates, projective closure, and Bezout orientation control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+### Worked Examples
 
-## Proof And Computation Pattern
+> [!example] Describe the affine chart `U_0` of `P^1_k`. {#ex:ag-projective-line-chart}
+> **Problem.** Describe the affine chart `U_0` of `P^1_k`.
+> **Setup.** `U_0` consists of `[x_0:x_1]` with `x_0 != 0`.
+> **Steps.**
+> 1. Scale by `x_0^{-1}`.
+> 2. Every point has form `[1:t]`.
+> 3. The missing point is `[0:1]`.
+> **Answer.** `U_0 congruent A^1_k`, and `P^1_k` is affine line plus one point at infinity.
+> **Check.** The coordinate `t=x_1/x_0` is chart-dependent.
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to homogeneous coordinates, and then use projective closure as the first test. If the test
-passes, continue to Bezout orientation. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+> [!example] Find the projective closure of `y=x^2` in `A^2_k`. {#ex:ag-projective-closure-parabola}
+> **Problem.** Find the projective closure of `y=x^2` in `A^2_k`.
+> **Setup.** Use coordinates `[Z:X:Y]` with affine chart `Z=1`.
+> **Steps.**
+> 1. Rewrite as `Y Z = X^2`.
+> 2. On `Z=1`, this gives `Y=X^2`.
+> 3. At infinity set `Z=0`, so `X=0` and the point is `[0:0:1]`.
+> **Answer.** The closure is `V(YZ-X^2) subset P^2_k`, with one point at infinity.
+> **Check.** Homogenizing by degree prevents the invalid equation `Y=X^2` in projective space.
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to homogeneous coordinates, verify the
-condition attached to projective closure, and report the conclusion with the assumptions
-still attached.
+> [!example] Predict intersections of a line and a smooth conic in `P^2_k`. {#ex:ag-projective-bezout-line-conic}
+> **Problem.** Predict intersections of a line and a smooth conic in `P^2_k`.
+> **Setup.** Degrees are `1` and `2`, with no shared component.
+> **Steps.**
+> 1. Bezout orientation predicts `2` intersections counted with multiplicity.
+> 2. A tangent line gives one geometric point with multiplicity `2`.
+> 3. A secant gives two geometric points with multiplicity `1` each.
+> **Answer.** The stable count is two.
+> **Check.** Affine charts may hide one intersection at infinity.
 
 ## Common Failure Modes
 
-- Treating homogeneous coordinates as a label without checking its hypotheses.
-- Using projective closure in a setting where the required structure has not been built.
-- Forgetting that Bezout orientation may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+- Writing nonhomogeneous equations in projective space.
+- Dividing by a coordinate without restricting to its nonzero chart.
+- Counting affine intersections and missing infinity.
+- Using Bezout when curves share a component.
 
-## Worked Example Queue
+## Practice Directions
 
-1. A minimal concrete example where homogeneous coordinates is visible by direct inspection.
-2. A proof or derivation where projective closure supplies the decisive step.
-3. A boundary example where Bezout orientation forces a handoff or stronger hypothesis.
+- Which of `X^2+YZ` and `X+Y^2` defines a projective plane curve?
+- Homogenize `y=x+1` in coordinates `[Z:X:Y]`.
+- Find points at infinity of `xy=1`.
+- Explain why `[1:2]` and `[2:4]` are the same point in `P^1`.
+- State why a naive affine intersection count can disagree with Bezout.
 
-## Exercises
+## Replies
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+To the first objection: the chapter language is needed when the named data changes valid arguments, not when it is decorative.
+
+To the second objection: the concrete calculation remains central, but the route records which hypotheses make it legitimate.
 
 ## Source Notes
 
 - Primary index: `docs/algebraic-geometry-source-notes.md`.
 - Source cache family: `sources/algebraic-geometry/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Rights posture: clean-room synthesis only; no restricted source prose copied.

@@ -1,14 +1,38 @@
 [
   {
-    "id": "ex:algebraic-geometry-moduli-and-intersection-preview",
-    "problem": "Classify a starter task for Moduli And Intersection Preview.",
-    "setup": "The task mentions Chow groups, Hilbert schemes, moduli boundaries.",
+    "id": "ex:ag-chow-p1-points",
+    "problem": "Describe the degree map on zero-cycles of `P^1_k`.",
+    "setup": "Zero-cycles are integer sums of closed points.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Assign each point its coefficient times degree over `k`.",
+      "Principal divisors have degree zero.",
+      "Rational equivalence preserves degree."
     ],
-    "answer": "The task belongs in Moduli And Intersection Preview when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "The degree gives the basic invariant of `CH_0(P^1)`.",
+    "check": "This previews Chow groups without full intersection machinery."
+  },
+  {
+    "id": "ex:ag-hilbert-points-p2",
+    "problem": "What does `Hilb^2(P^2)` roughly parameterize?",
+    "setup": "Use length-two closed subschemes of the projective plane.",
+    "steps": [
+      "Two distinct points are included.",
+      "A doubled point with tangent direction is also included.",
+      "Both have Hilbert polynomial length `2`."
+    ],
+    "answer": "It parameterizes length-two subschemes, not only unordered pairs of distinct points.",
+    "check": "Nonreduced boundary behavior is part of the space."
+  },
+  {
+    "id": "ex:ag-moduli-boundary-nodal-curve",
+    "problem": "Why allow nodal curves in compactified curve moduli?",
+    "setup": "Smooth curves can degenerate in families.",
+    "steps": [
+      "A family of smooth curves may have singular central fiber.",
+      "Nodal singularities are controlled degenerations.",
+      "Including them can produce a proper compactification."
+    ],
+    "answer": "Boundary nodal curves keep limits inside the moduli problem.",
+    "check": "Boundary objects are selected, not arbitrary pathology."
   }
 ]

@@ -1,12 +1,71 @@
-[
-  {
-    "id": "exr:algebraic-geometry-moduli-and-intersection-preview-definition",
-    "prompt": "Write the central definition needed for Moduli And Intersection Preview and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:algebraic-geometry-moduli-and-intersection-preview-routing",
-    "prompt": "Give one problem that belongs in Moduli And Intersection Preview and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "definition-check",
+      "anchor": "exr:ag-moduli-and-intersection-preview-1",
+      "difficulty": "routine",
+      "prompt": "What is a zero-cycle?",
+      "originality_signature": "algebraic-geometry-11-moduli-and-intersection-preview-1-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-moduli-and-intersection-preview-1"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:ag-moduli-and-intersection-preview-2",
+      "difficulty": "routine",
+      "prompt": "Why does `Hilb^2(P^2)` include doubled points?",
+      "originality_signature": "algebraic-geometry-11-moduli-and-intersection-preview-2-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-moduli-and-intersection-preview-2"
+    },
+    {
+      "type": "routing",
+      "anchor": "exr:ag-moduli-and-intersection-preview-3",
+      "difficulty": "medium",
+      "prompt": "Why might a moduli problem require stacks?",
+      "originality_signature": "algebraic-geometry-11-moduli-and-intersection-preview-3-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-moduli-and-intersection-preview-3"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:ag-moduli-and-intersection-preview-4",
+      "difficulty": "medium",
+      "prompt": "What role does rational equivalence play in Chow groups?",
+      "originality_signature": "algebraic-geometry-11-moduli-and-intersection-preview-4-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-moduli-and-intersection-preview-4"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:ag-moduli-and-intersection-preview-5",
+      "difficulty": "challenge",
+      "prompt": "Explain why compactifying moduli usually adds boundary objects.",
+      "originality_signature": "algebraic-geometry-11-moduli-and-intersection-preview-5-clean-room-authoring-pass",
+      "solution_anchor": "sol:ag-moduli-and-intersection-preview-5"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:ag-moduli-and-intersection-preview-1",
+      "exercise_anchor": "exr:ag-moduli-and-intersection-preview-1",
+      "solution": "A finite formal integer sum of closed points."
+    },
+    {
+      "anchor": "sol:ag-moduli-and-intersection-preview-2",
+      "exercise_anchor": "exr:ag-moduli-and-intersection-preview-2",
+      "solution": "The Hilbert scheme parameterizes length-two subschemes, not only reduced pairs."
+    },
+    {
+      "anchor": "sol:ag-moduli-and-intersection-preview-3",
+      "exercise_anchor": "exr:ag-moduli-and-intersection-preview-3",
+      "solution": "Objects can have nontrivial automorphisms, and a scheme may not represent the correct family functor."
+    },
+    {
+      "anchor": "sol:ag-moduli-and-intersection-preview-4",
+      "exercise_anchor": "exr:ag-moduli-and-intersection-preview-4",
+      "solution": "It identifies cycles connected by divisors of rational functions on subvarieties."
+    },
+    {
+      "anchor": "sol:ag-moduli-and-intersection-preview-5",
+      "exercise_anchor": "exr:ag-moduli-and-intersection-preview-5",
+      "solution": "Families can degenerate; properness requires limits, so controlled singular or reducible objects are admitted."
+    }
+  ]
+}

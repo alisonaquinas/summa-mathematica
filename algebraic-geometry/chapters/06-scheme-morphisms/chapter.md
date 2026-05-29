@@ -9,113 +9,105 @@ exports:
   - thm:algebraic-geometry-scheme-morphisms
 ---
 
-<!-- markdownlint-disable MD028 -->
+<!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How to recognize the part of Algebraic Geometry where scheme morphisms is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How do schemes move relative to a base, and how do fiber products, separatedness, and properness control that movement?
 
-## Learning Targets
+## Objections
 
-- Use fiber products as a load-bearing idea, not just as vocabulary.
-- Use separated maps as a load-bearing idea, not just as vocabulary.
-- Use proper maps as a load-bearing idea, not just as vocabulary.
-- Build a worked example around fiber products.
-- Explain when a problem involving scheme morphisms should instead route to a prerequisite or continuation chapter.
+One objection says a morphism of schemes is just a continuous map.
 
-## Prerequisites
+Another objection says fiber products are categorical decoration.
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/algebraic-geometry-source-notes.md` and the local source family
-under `sources/algebraic-geometry/` as the boundary map. It avoids copying restricted
-source prose.
+## On The Contrary
 
-## Motivation
+Scheme morphisms carry topology and local rings. Fiber products are the mechanism for base change, fibers, intersections, and families.
 
-The point of this chapter is to stop treating scheme morphisms as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is fiber products, separated maps, and proper maps.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of fiber products.
-Third, use separated maps and proper maps to check whether the proposed argument is valid.
-
-## Core Definitions
+## Main Answer
 
 > [!def] Scheme Morphisms Core Object {#def:algebraic-geometry-scheme-morphisms}
-> The core object of this chapter is the structure that packages fiber products, separated maps, and proper maps
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> This chapter studies fiber products, separated maps, proper maps. The objects are chosen so equations, functions, local data, and route choices remain visible in the same proof.
+> Scheme morphisms reverse ring maps on affine charts.
+> Fiber products encode pullback over a base.
+> Separatedness is tested by the diagonal morphism.
+> Properness is stable under base change and captures algebraic compactness.
 
 > [!thm] Scheme Morphisms Working Test {#thm:algebraic-geometry-scheme-morphisms}
-> A problem belongs in this chapter when its solution genuinely depends on
-> fiber products, separated maps, and proper maps. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> A morphism problem is complete when it states the base scheme, computes affine tensor products for fiber products when possible, and checks diagonal or universal closedness hypotheses before using separated or proper language.
+> [!proof]
+> The listed hypotheses are exactly the data used by the chapter methods. If one is missing, the conclusion either weakens or routes to another chapter.
 
-## Standard Workflow
+### Core Route
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of fiber products, separated maps, and proper maps is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+An affine morphism `Spec B -> Spec A` is induced by a ring map `A -> B`, reversing arrows. General morphisms glue these affine descriptions and include maps of structure sheaves.
+Given `X -> S` and `Y -> S`, the fiber product `X x_S Y` represents pairs of compatible points over the same base point. In affine form, `Spec B x_Spec A Spec C = Spec(B tensor_A C)`.
+A morphism is separated when the diagonal `X -> X x_S Y` is a closed immersion. This generalizes Hausdorff-like uniqueness.
+A morphism is proper when it behaves like a compact map in algebraic geometry: finite type, separated, and universally closed. Projective morphisms are the main first examples.
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+### Proof And Computation Pattern
 
-## Worked Example
+1. Reduce to affine charts for explicit fiber products.
+2. Use tensor products over the base ring, not over the ground field unless the base is `Spec k`.
+3. For separatedness, examine the diagonal.
+4. For properness in first examples, route through projective morphisms or finite morphisms.
 
-> [!ex] First Routing Example {#ex:algebraic-geometry-scheme-morphisms}
-> Problem: Decide whether a sample task belongs to scheme morphisms.
-> Setup: Compare the task against the targets fiber products, separated maps, and proper maps.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where fiber products is visible.
-> 4. Try one boundary case where separated maps fails or must be strengthened.
-> Answer: The task belongs here exactly when fiber products, separated maps, and proper maps control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+### Worked Examples
 
-## Proof And Computation Pattern
+> [!example] Compute `A^1_k x_Spec k A^1_k`. {#ex:ag-fiber-product-affine}
+> **Problem.** Compute `A^1_k x_Spec k A^1_k`.
+> **Setup.** `A^1_k=Spec k[x]`.
+> **Steps.**
+> 1. Use affine fiber product.
+> 2. Compute `k[x] tensor_k k[y] congruent k[x,y]`.
+> 3. Take spectrum.
+> **Answer.** The product is `A^2_k`.
+> **Check.** The tensor product is over the base ring `k`.
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to fiber products, and then use separated maps as the first test. If the test
-passes, continue to proper maps. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+> [!example] Compute the fiber of `A^1_Z -> Spec Z` over `(p)`. {#ex:ag-fiber-over-point}
+> **Problem.** Compute the fiber of `A^1_Z -> Spec Z` over `(p)`.
+> **Setup.** `A^1_Z=Spec Z[x]` and residue field at `(p)` is `F_p`.
+> **Steps.**
+> 1. Fiber is `Spec Z[x] x_Spec Z Spec F_p`.
+> 2. Tensor gives `Z[x] tensor_Z F_p congruent F_p[x]`.
+> 3. Take spectrum.
+> **Answer.** The fiber is `A^1_Fp`.
+> **Check.** Fibers change the ground field.
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to fiber products, verify the
-condition attached to separated maps, and report the conclusion with the assumptions
-still attached.
+> [!example] Why is `P^n_k -> Spec k` treated as proper? {#ex:ag-projective-proper}
+> **Problem.** Why is `P^n_k -> Spec k` treated as proper?
+> **Setup.** Projective morphisms are standard proper examples.
+> **Steps.**
+> 1. `P^n_k` is projective over `k`.
+> 2. Projective morphisms are proper.
+> 3. Properness supplies closed-image and compactness-like behavior.
+> **Answer.** `P^n_k` is proper over `k`.
+> **Check.** Affine space `A^n_k` is not proper over `k` for `n>0`.
 
 ## Common Failure Modes
 
-- Treating fiber products as a label without checking its hypotheses.
-- Using separated maps in a setting where the required structure has not been built.
-- Forgetting that proper maps may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+- Tensoring over the wrong base.
+- Forgetting that fibers use residue fields.
+- Calling a map proper because the source is familiar.
+- Using separatedness without checking the diagonal or a known theorem.
 
-## Worked Example Queue
+## Practice Directions
 
-1. A minimal concrete example where fiber products is visible by direct inspection.
-2. A proof or derivation where separated maps supplies the decisive step.
-3. A boundary example where proper maps forces a handoff or stronger hypothesis.
+- Compute `Spec B x_Spec A Spec C` for rings `A -> B`, `A -> C`.
+- Find the fiber of `Spec k[x] -> Spec k[t]` from `t -> x^2` over `t=a`.
+- Why is base choice part of a fiber product?
+- State the diagonal test for separatedness.
+- Explain why properness is the scheme analogue of compactness but not identical to topological compactness.
 
-## Exercises
+## Replies
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+To the first objection: the chapter language is needed when the named data changes valid arguments, not when it is decorative.
+
+To the second objection: the concrete calculation remains central, but the route records which hypotheses make it legitimate.
 
 ## Source Notes
 
 - Primary index: `docs/algebraic-geometry-source-notes.md`.
 - Source cache family: `sources/algebraic-geometry/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Rights posture: clean-room synthesis only; no restricted source prose copied.

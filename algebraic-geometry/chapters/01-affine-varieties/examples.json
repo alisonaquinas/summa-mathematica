@@ -1,14 +1,38 @@
 [
   {
-    "id": "ex:algebraic-geometry-affine-varieties",
-    "problem": "Classify a starter task for Affine Varieties.",
-    "setup": "The task mentions zero sets, coordinate rings, Nullstellensatz.",
+    "id": "ex:ag-affine-parabola-ring",
+    "problem": "Compute the coordinate ring of the affine parabola `X=V(y-x^2) subset A^2_k`.",
+    "setup": "Work over algebraically closed `k`; the ideal is already prime.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Start with `k[x,y]/(y-x^2)`.",
+      "Use the relation `y=x^2` to eliminate `y`.",
+      "The map `k[t] -> k[x,y]/(y-x^2)` with `t -> x` is an isomorphism."
     ],
-    "answer": "The task belongs in Affine Varieties when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "`k[X] congruent k[t]`; the parabola has the same coordinate ring as affine line.",
+    "check": "The result is about regular functions, not Euclidean shape."
+  },
+  {
+    "id": "ex:ag-affine-two-lines",
+    "problem": "Describe `V(xy) subset A^2_k` and its coordinate ring.",
+    "setup": "`xy=0` means at least one factor vanishes.",
+    "steps": [
+      "The zero set is `V(x) union V(y)`.",
+      "The coordinate ring is `k[x,y]/(xy)`.",
+      "The ideal `(xy)` is radical but not prime."
+    ],
+    "answer": "`V(xy)` is the union of two coordinate axes and is reducible.",
+    "check": "Radical captures the point set; nonprime captures reducibility."
+  },
+  {
+    "id": "ex:ag-affine-nilpotent-warning",
+    "problem": "Compare `V(x)` and `V(x^2)` in `A^1_k`.",
+    "setup": "Classical affine zero sets see common zeros, not nilpotent thickness.",
+    "steps": [
+      "Both ideals vanish exactly at `0`.",
+      "`sqrt((x^2))=(x)`.",
+      "Their classical coordinate ring is `k[x]/(x)` if we use `I(V(x^2))`."
+    ],
+    "answer": "As classical algebraic sets they are the same point; as schemes they differ.",
+    "check": "This is the handoff from varieties to schemes."
   }
 ]

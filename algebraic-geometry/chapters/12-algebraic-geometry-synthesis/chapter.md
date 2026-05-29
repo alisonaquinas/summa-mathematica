@@ -9,113 +9,105 @@ exports:
   - thm:algebraic-geometry-algebraic-geometry-synthesis
 ---
 
-<!-- markdownlint-disable MD028 -->
+<!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How to recognize the part of Algebraic Geometry where algebraic geometry synthesis is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How should a learner route an algebraic-geometry problem through varieties, schemes, divisors, cohomology, curves, toric methods, or moduli?
 
-## Learning Targets
+## Objections
 
-- Use variety-scheme routing as a load-bearing idea, not just as vocabulary.
-- Use cohomology workflow as a load-bearing idea, not just as vocabulary.
-- Use continuation map as a load-bearing idea, not just as vocabulary.
-- Build a worked example around variety-scheme routing.
-- Explain when a problem involving algebraic geometry synthesis should instead route to a prerequisite or continuation chapter.
+One objection says all algebraic geometry problems should start from schemes.
 
-## Prerequisites
+Another objection says concrete variety computations are enough and later language is optional.
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/algebraic-geometry-source-notes.md` and the local source family
-under `sources/algebraic-geometry/` as the boundary map. It avoids copying restricted
-source prose.
+## On The Contrary
 
-## Motivation
+Good routing is evidence-based. Use the smallest language that preserves the data the problem actually needs.
 
-The point of this chapter is to stop treating algebraic geometry synthesis as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is variety-scheme routing, cohomology workflow, and continuation map.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of variety-scheme routing.
-Third, use cohomology workflow and continuation map to check whether the proposed argument is valid.
-
-## Core Definitions
+## Main Answer
 
 > [!def] Algebraic Geometry Synthesis Core Object {#def:algebraic-geometry-algebraic-geometry-synthesis}
-> The core object of this chapter is the structure that packages variety-scheme routing, cohomology workflow, and continuation map
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> This chapter studies variety-scheme routing, cohomology workflow, continuation map. The objects are chosen so equations, functions, local data, and route choices remain visible in the same proof.
+> Variety-scheme routing chooses the language that preserves relevant data.
+> A cohomology workflow names sheaf, cover or theorem, degree, and interpretation.
+> A continuation map records what theorem, hypothesis, or adjacent subject is needed next.
+> A synthesis solution explains why its route is necessary, not just what vocabulary it uses.
 
 > [!thm] Algebraic Geometry Synthesis Working Test {#thm:algebraic-geometry-algebraic-geometry-synthesis}
-> A problem belongs in this chapter when its solution genuinely depends on
-> variety-scheme routing, cohomology workflow, and continuation map. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> A synthesis answer is complete when it names the object, data to preserve, allowed maps, invariant or theorem, boundary case, and continuation route if hypotheses are missing.
+> [!proof]
+> The listed hypotheses are exactly the data used by the chapter methods. If one is missing, the conclusion either weakens or routes to another chapter.
 
-## Standard Workflow
+### Core Route
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of variety-scheme routing, cohomology workflow, and continuation map is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+Start with the data. Polynomial equations over an algebraically closed field with reduced point-set behavior often route to affine or projective varieties. Nilpotents, prime ideals, arithmetic bases, families, and gluing route to schemes.
+Next identify the operation. Maps by regular functions route to morphisms; denominator formulas route to rational maps; dimension and singularity questions route to tangent spaces, local rings, and Jacobians.
+If codimension-one zeros and poles appear, route to divisors and line bundles. If global sections or obstructions appear, route to sheaf cohomology. If the object is a smooth projective curve, test whether Riemann-Roch converts the problem into a degree-genus computation.
+For combinatorial torus actions, route to toric geometry. For parameter spaces, degenerations, and cycle counting, route to Hilbert schemes, moduli, and Chow groups. The continuation map is a list of what extra hypotheses must be learned before using advanced theorems.
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+### Proof And Computation Pattern
 
-## Worked Example
+1. Ask whether point sets lose information; if yes, use schemes.
+2. Ask whether formulas are global; if no, use rational maps or sheaves.
+3. Ask whether local-to-global failure appears; if yes, use cohomology.
+4. Ask whether family or degeneration behavior matters; if yes, use moduli language.
 
-> [!ex] First Routing Example {#ex:algebraic-geometry-algebraic-geometry-synthesis}
-> Problem: Decide whether a sample task belongs to algebraic geometry synthesis.
-> Setup: Compare the task against the targets variety-scheme routing, cohomology workflow, and continuation map.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where variety-scheme routing is visible.
-> 4. Try one boundary case where cohomology workflow fails or must be strengthened.
-> Answer: The task belongs here exactly when variety-scheme routing, cohomology workflow, and continuation map control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+### Worked Examples
 
-## Proof And Computation Pattern
+> [!example] Route the task: compare `k[x]/(x)` and `k[x]/(x^2)` geometrically. {#ex:ag-synthesis-nilpotent-route}
+> **Problem.** Route the task: compare `k[x]/(x)` and `k[x]/(x^2)` geometrically.
+> **Setup.** Both have the same classical closed point but different rings.
+> **Steps.**
+> 1. Classical varieties replace ideals by radicals.
+> 2. The nilpotent in `k[x]/(x^2)` would disappear.
+> 3. Schemes keep the local ring.
+> **Answer.** Route to schemes and `Spec`, not classical affine varieties alone.
+> **Check.** The deciding evidence is nilpotent structure.
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to variety-scheme routing, and then use cohomology workflow as the first test. If the test
-passes, continue to continuation map. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+> [!example] Route the task: compute functions on a smooth projective curve with poles bounded by `D`. {#ex:ag-synthesis-curve-divisor-route}
+> **Problem.** Route the task: compute functions on a smooth projective curve with poles bounded by `D`.
+> **Setup.** The phrase poles bounded by `D` names `L(D)`.
+> **Steps.**
+> 1. Divisors encode allowed poles.
+> 2. Line bundles identify `L(D)=H^0(O(D))`.
+> 3. Riemann-Roch may compute the dimension.
+> **Answer.** Route through divisors, sheaf cohomology, then curves and Riemann-Roch.
+> **Check.** A plane equation alone is not the active tool.
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to variety-scheme routing, verify the
-condition attached to cohomology workflow, and report the conclusion with the assumptions
-still attached.
+> [!example] Route the task: decide smoothness from a fan. {#ex:ag-synthesis-toric-route}
+> **Problem.** Route the task: decide smoothness from a fan.
+> **Setup.** Fan and lattice data are explicit.
+> **Steps.**
+> 1. Identify cones and primitive ray generators.
+> 2. Check whether each cone extends to a lattice basis.
+> 3. Translate the result back to toric variety smoothness.
+> **Answer.** Route to toric varieties with lattice-basis smoothness test.
+> **Check.** The computation is combinatorial but the conclusion is geometric.
 
 ## Common Failure Modes
 
-- Treating variety-scheme routing as a label without checking its hypotheses.
-- Using cohomology workflow in a setting where the required structure has not been built.
-- Forgetting that continuation map may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+- Starting with schemes when classical varieties already solve the problem clearly.
+- Staying with varieties after nilpotents or nonclosed points become load-bearing.
+- Invoking cohomology without naming a sheaf.
+- Using moduli language for a single object with no family or equivalence problem.
 
-## Worked Example Queue
+## Practice Directions
 
-1. A minimal concrete example where variety-scheme routing is visible by direct inspection.
-2. A proof or derivation where cohomology workflow supplies the decisive step.
-3. A boundary example where continuation map forces a handoff or stronger hypothesis.
+- Route a problem asking for `V(I)` and `k[x,y]/I(X)` over algebraically closed `k`.
+- Route a problem asking for the fiber over prime `(p)` of a scheme over `Spec Z`.
+- What must be named before computing sheaf cohomology?
+- Route a smooth projective curve problem asking for `dim L(D)`.
+- Build a continuation map for a problem about compactifying families of curves.
 
-## Exercises
+## Replies
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+To the first objection: the chapter language is needed when the named data changes valid arguments, not when it is decorative.
+
+To the second objection: the concrete calculation remains central, but the route records which hypotheses make it legitimate.
 
 ## Source Notes
 
 - Primary index: `docs/algebraic-geometry-source-notes.md`.
 - Source cache family: `sources/algebraic-geometry/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Rights posture: clean-room synthesis only; no restricted source prose copied.

@@ -12,18 +12,26 @@ kg_deps:
     - def:calculus-sequence-integral-techniques
   def:calculus-sequence-partial-fractions:
     - def:calculus-sequence-integral-techniques
+  def:calculus-sequence-trigonometric-methods:
+    - def:calculus-sequence-integral-techniques
+  def:calculus-sequence-numerical-integration:
+    - def:calculus-sequence-integral-techniques
   def:calculus-sequence-improper-integral-check:
     - def:calculus-sequence-integral-techniques
   thm:calculus-sequence-integral-techniques-test:
     - def:calculus-sequence-substitution-trigger
     - def:calculus-sequence-integration-by-parts
     - def:calculus-sequence-partial-fractions
+    - def:calculus-sequence-trigonometric-methods
+    - def:calculus-sequence-numerical-integration
     - def:calculus-sequence-improper-integral-check
 exports:
   - def:calculus-sequence-integral-techniques
   - def:calculus-sequence-substitution-trigger
   - def:calculus-sequence-integration-by-parts
   - def:calculus-sequence-partial-fractions
+  - def:calculus-sequence-trigonometric-methods
+  - def:calculus-sequence-numerical-integration
   - def:calculus-sequence-improper-integral-check
   - thm:calculus-sequence-integral-techniques-test
 ---
@@ -69,12 +77,37 @@ endpoint.
 | Smooth finite integral with no useful antiderivative | Numerical integration | Reporting decimals without error awareness |
 | Infinite interval or unbounded integrand | Improper integral check | Applying FTC at a bad endpoint |
 
+Use the table as a decision tree, not as a vocabulary list. The first branch is
+domain safety: if an endpoint is infinite or the integrand is unbounded, write
+the improper limit before any antiderivative work. The second branch is exact
+structure: rational functions go to algebra first, trigonometric powers go to
+identity patterns, and quadratic radicals go to trigonometric substitution. The
+third branch is reversible simplification: substitution wins when one inner
+expression and its derivative are visible, while parts wins when a product has
+one factor that becomes simpler after differentiation. If none of these exact
+branches produces a useful antiderivative on a finite smooth interval, choose a
+numerical rule and state that the output is an approximation.
+
+Trigger selection has two safeguards. First, test the candidate technique on
+paper before committing: a proposed substitution should remove the original
+variable, a parts choice should leave a simpler remaining integral, and a
+partial-fraction setup should have a proper rational function. Second, reject
+near-matches explicitly. A product alone is not a parts trigger; `x cos(x^2)`
+is a substitution problem because `2x` is the derivative of `x^2`. A radical
+alone is not a trigonometric-substitution trigger; the radical must match one
+of the standard quadratic forms after constants are identified.
+
 > [!def] Substitution trigger {#def:calculus-sequence-substitution-trigger}
 > Substitution is triggered when the integrand contains a composite expression
 > and a constant multiple of its derivative.
 
 For `int 2x cos(x^2) dx`, the inner expression is `x^2` and its derivative is
 `2x`. Substitution changes the variable so the integral becomes `int cos(u) du`.
+The most common failure is choosing `u` from a familiar expression without
+checking the differential. For `int x cos(x^2) dx`, the missing factor is only a
+constant multiple, so the substitution still works. For `int x cos(x) dx`,
+there is no nested `x^2` or similar inner expression; the product structure
+points elsewhere.
 
 > [!def] Integration by parts {#def:calculus-sequence-integration-by-parts}
 > Integration by parts rewrites an integral of a product using
@@ -83,6 +116,11 @@ For `int 2x cos(x^2) dx`, the inner expression is `x^2` and its derivative is
 Parts is strongest when differentiating `u` simplifies it and integrating `dv`
 does not make the problem worse. Polynomial times exponential, logarithmic, or
 inverse trigonometric factors often fit this pattern.
+The choice of `u` is a bet about simplification. Logarithmic and inverse
+trigonometric factors are often chosen as `u` because differentiating them
+reveals algebraic denominators. Polynomials can be good `u` choices because
+repeated differentiation eventually removes them. Do not choose `dv` if its
+antiderivative is harder than the original integrand.
 
 > [!def] Partial fractions {#def:calculus-sequence-partial-fractions}
 > Partial fractions decompose a proper rational function into simpler rational
@@ -90,6 +128,35 @@ inverse trigonometric factors often fit this pattern.
 
 If the numerator degree is at least the denominator degree, divide first. Then
 split the proper rational part according to the denominator factors.
+Linear factors give logarithms. Repeated linear factors require separate terms
+for each power, and irreducible quadratic factors require linear numerators.
+This setup work is part of the method; skipping it usually produces an
+identity that cannot match the original numerator.
+
+> [!def] Trigonometric methods {#def:calculus-sequence-trigonometric-methods}
+> Trigonometric methods use identities, saved factors, or substitutions matched
+> to trigonometric or quadratic structure before ordinary integration.
+
+For powers of sine and cosine, odd powers usually mean saving one factor for
+`du` and converting the rest with `sin^2(x)+cos^2(x)=1`. Even powers usually
+call for half-angle identities. For powers of secant and tangent, save
+`sec(x)tan(x)` for a secant substitution or `sec^2(x)` for a tangent
+substitution when the remaining powers allow it. Trigonometric substitution is
+different: it is chosen for radicals or denominators involving
+`a^2-x^2`, `a^2+x^2`, or `x^2-a^2`, with `x=a sin(theta)`,
+`x=a tan(theta)`, or `x=a sec(theta)` respectively.
+
+> [!def] Numerical integration {#def:calculus-sequence-numerical-integration}
+> Numerical integration replaces an exact antiderivative with a rule, mesh, and
+> approximation statement on a finite interval.
+
+A numerical rule is a first-class technique when the integrand is continuous on
+a finite interval and an elementary antiderivative is unavailable or
+unhelpful. The trapezoidal rule uses linear panels, midpoint rules use sample
+values at subinterval centers, and Simpson's rule uses parabolic panels with an
+even number of subintervals. A responsible numerical answer names the rule,
+mesh size, and approximation status; when accuracy matters, it also supplies an
+error estimate or a comparison by refinement.
 
 > [!def] Improper integral check {#def:calculus-sequence-improper-integral-check}
 > An improper integral check replaces an infinite interval or unbounded
@@ -100,22 +167,39 @@ undefined cannot be treated like an ordinary endpoint.
 
 > [!thm] Integral techniques test {#thm:calculus-sequence-integral-techniques-test}
 > A solution using integral techniques is complete when it classifies the
-> integrand, names the chosen technique and rejected alternatives, carries out
-> the transformation with hypotheses visible, and checks the result against
-> the original integral.
+> integrand and endpoint domain, names the chosen technique and rejected
+> alternatives, carries out the transformation with hypotheses visible, and
+> checks the result against the original integral.
 > [!proof]
 > Classification prevents method choice from being driven by surface symbols.
 > Naming the chosen technique records the structural reason for the
 > transformation. Rejecting plausible alternatives catches common false starts.
-> Keeping hypotheses visible prevents ordinary antiderivative rules from being
-> applied at bad endpoints or outside their algebraic conditions. The final
-> check verifies that the transformed problem still represents the original
-> integral.
+> Keeping endpoint and algebraic hypotheses visible prevents ordinary
+> antiderivative rules from being applied at bad endpoints or outside their
+> conditions. The final check verifies that the transformed problem still
+> represents the original integral.
+
+The test can be run as a checklist.
+
+1. **Endpoint branch.** Is the interval infinite, or is the integrand undefined
+   at an endpoint or interior point? If yes, rewrite the integral as one or
+   more limits first.
+2. **Algebraic branch.** Is the integrand rational? If yes, divide if needed,
+   factor the denominator, and set up partial fractions.
+3. **Trigonometric branch.** Does the integrand contain trig powers or a
+   quadratic radical form? If yes, choose the identity or trig substitution
+   that leaves an ordinary integral.
+4. **Composite/product branch.** If no previous branch applies, test
+   substitution against the derivative-nearby condition, then test parts
+   against the simplification condition.
+5. **Approximation branch.** If the integral is finite and smooth but exact
+   methods do not help, choose a numerical rule and say what accuracy is known.
 
 > [!example] Choosing parts over substitution {#ex:integral-techniques-parts}
 > **Problem.** Classify `int x e^x dx` and choose a technique.
 > **Setup.** The integrand is a product of unlike factors. No composite
-> expression has its derivative nearby.
+> expression has its derivative nearby, and neither factor suggests a rational,
+> trigonometric, improper, or numerical branch.
 > **Steps.**
 > 1. Reject substitution because there is no inner function whose derivative is another visible factor.
 > 2. Choose parts with `u=x` and `dv=e^x dx`.
@@ -127,7 +211,8 @@ undefined cannot be treated like an ordinary endpoint.
 > [!example] Partial fractions after division check {#ex:integral-techniques-partial-fractions}
 > **Problem.** Classify `int (3x+5)/(x^2-x-2) dx`.
 > **Setup.** The integrand is a proper rational function because the numerator
-> degree is less than the denominator degree.
+> degree is less than the denominator degree. This sends the decision tree to
+> algebra before substitution or parts.
 > **Steps.**
 > 1. Factor the denominator: `x^2-x-2=(x-2)(x+1)`.
 > 2. Use partial fractions: `(3x+5)/((x-2)(x+1)) = A/(x-2) + B/(x+1)`.
@@ -150,7 +235,8 @@ undefined cannot be treated like an ordinary endpoint.
 
 > [!example] Trigonometric substitution {#ex:integral-techniques-trig-substitution}
 > **Problem.** Compute `int sqrt(9-x^2) dx`.
-> **Setup.** The radical has form `a^2-x^2`, so use `x=3 sin(theta)`.
+> **Setup.** The radical has form `a^2-x^2`, so this is not a trig-power
+> identity problem. Match the form with `x=3 sin(theta)`.
 > **Steps.**
 > 1. Let `x=3 sin(theta)`, `dx=3 cos(theta)dtheta`.
 > 2. Then `sqrt(9-x^2)=sqrt(9-9sin^2(theta))=3cos(theta)` on the chosen
@@ -165,7 +251,8 @@ undefined cannot be treated like an ordinary endpoint.
 > **Problem.** Approximate `int_0^2 e^(-x^2) dx` using Simpson's rule with
 > `n=4` subintervals.
 > **Setup.** No elementary antiderivative is available, but the integrand is
-> smooth on a finite interval.
+> smooth on a finite interval. There is no improper endpoint to repair, so a
+> numerical rule is legitimate.
 > **Steps.**
 > 1. The step size is `h=(2-0)/4=1/2`.
 > 2. Simpson's rule gives `(h/3)[f(0)+4f(0.5)+2f(1)+4f(1.5)+f(2)]`.
@@ -179,7 +266,7 @@ undefined cannot be treated like an ordinary endpoint.
 > **Problem.** Decide whether `int_1^infinity 1/x^2 dx` converges and compute
 > it if it does.
 > **Setup.** The upper endpoint is infinite, so replace the integral by a
-> limit.
+> limit before using an antiderivative.
 > **Steps.**
 > 1. Write `lim_(b->infinity) int_1^b x^(-2) dx`.
 > 2. An antiderivative is `-1/x`.

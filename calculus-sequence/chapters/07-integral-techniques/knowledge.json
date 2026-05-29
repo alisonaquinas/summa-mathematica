@@ -26,6 +26,18 @@
       ]
     },
     {
+      "id": "def:calculus-sequence-trigonometric-methods",
+      "deps": [
+        "def:calculus-sequence-integral-techniques"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-numerical-integration",
+      "deps": [
+        "def:calculus-sequence-integral-techniques"
+      ]
+    },
+    {
       "id": "def:calculus-sequence-improper-integral-check",
       "deps": [
         "def:calculus-sequence-integral-techniques"
@@ -39,6 +51,8 @@
         "def:calculus-sequence-substitution-trigger",
         "def:calculus-sequence-integration-by-parts",
         "def:calculus-sequence-partial-fractions",
+        "def:calculus-sequence-trigonometric-methods",
+        "def:calculus-sequence-numerical-integration",
         "def:calculus-sequence-improper-integral-check"
       ]
     }
@@ -48,6 +62,8 @@
     "def:calculus-sequence-substitution-trigger",
     "def:calculus-sequence-integration-by-parts",
     "def:calculus-sequence-partial-fractions",
+    "def:calculus-sequence-trigonometric-methods",
+    "def:calculus-sequence-numerical-integration",
     "def:calculus-sequence-improper-integral-check",
     "thm:calculus-sequence-integral-techniques-test"
   ],

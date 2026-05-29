@@ -4,6 +4,7 @@
     "problem": "Classify `int x e^x dx` and choose a technique.",
     "setup": "The integrand is a product of unlike factors. No composite\nexpression has its derivative nearby.",
     "steps": [
+      "Run the endpoint, rational, trigonometric, and numerical branches first; none applies.",
       "Reject substitution because there is no inner function whose derivative is another visible factor.",
       "Choose parts with `u=x` and `dv=e^x dx`.",
       "Then `du=dx` and `v=e^x`, so the remaining integral is simpler."
@@ -16,6 +17,7 @@
     "problem": "Classify `int (3x+5)/(x^2-x-2) dx`.",
     "setup": "The integrand is a proper rational function because the numerator\ndegree is less than the denominator degree.",
     "steps": [
+      "Choose the rational-function branch before testing substitution or parts.",
       "Factor the denominator: `x^2-x-2=(x-2)(x+1)`.",
       "Use partial fractions: `(3x+5)/((x-2)(x+1)) = A/(x-2) + B/(x+1)`.",
       "Solve for `A` and `B`, then integrate logarithmic terms."
@@ -26,11 +28,12 @@
   {
     "id": "ex:integral-techniques-trig-powers",
     "problem": "Compute `int sin^3(x) cos^2(x) dx`.",
-    "setup": "Save one sine factor and convert the remaining sine power using `sin^2(x)=1-cos^2(x)`.",
+    "setup": "The trigger is a trigonometric-power pattern, not general substitution. Save one sine factor and convert the remaining sine power using `sin^2(x)=1-cos^2(x)`.",
     "steps": [
       "Rewrite as `(1-cos^2(x)) cos^2(x) sin(x)`.",
       "Let `u=cos(x)`, so `du=-sin(x) dx`.",
-      "Integrate `-int (u^2-u^4) du`."
+      "Integrate `-int (u^2-u^4) du`.",
+      "Return to `x` after the identity and substitution have removed the trig powers."
     ],
     "answer": "`-cos^3(x)/3 + cos^5(x)/5 + C`.",
     "check": "The saved sine factor supplied the substitution differential."
@@ -38,8 +41,9 @@
   {
     "id": "ex:integral-techniques-trig-substitution",
     "problem": "Compute `int sqrt(9-x^2) dx`.",
-    "setup": "Use `x=3 sin(theta)` for the form `a^2-x^2`.",
+    "setup": "The radical has the quadratic form `a^2-x^2`, so this branch uses trigonometric substitution rather than trig-power identities.",
     "steps": [
+      "Match `a=3` and choose `x=3 sin(theta)`.",
       "Substitute `x=3 sin(theta)` and `dx=3 cos(theta)dtheta`.",
       "Convert the radical to `3cos(theta)`.",
       "Integrate `9 int cos^2(theta)dtheta` and back-substitute."
@@ -50,8 +54,9 @@
   {
     "id": "ex:integral-techniques-simpson",
     "problem": "Approximate `int_0^2 e^(-x^2) dx` with Simpson rule and `n=4`.",
-    "setup": "The integrand is smooth but has no elementary antiderivative.",
+    "setup": "The integrand is smooth on a finite interval but has no elementary antiderivative, so the approximation branch is appropriate.",
     "steps": [
+      "Confirm the interval is finite and there is no endpoint singularity.",
       "Use `h=1/2`.",
       "Apply `(h/3)[f(0)+4f(0.5)+2f(1)+4f(1.5)+f(2)]`.",
       "Substitute values to get about `0.8821`."
@@ -62,7 +67,7 @@
   {
     "id": "ex:integral-techniques-improper",
     "problem": "Decide whether `int_1^infinity 1/x^2 dx` converges and compute it.",
-    "setup": "Replace the infinite endpoint by a limit.",
+    "setup": "The endpoint branch comes first: replace the infinite endpoint by a limit before using an antiderivative.",
     "steps": [
       "Write `lim_(b->infinity) int_1^b x^(-2) dx`.",
       "Evaluate as `lim_(b->infinity)(-1/b+1)`.",

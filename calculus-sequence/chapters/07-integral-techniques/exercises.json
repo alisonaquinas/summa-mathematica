@@ -6,7 +6,7 @@
       "difficulty": "routine",
       "originality_signature": "calculus-ch07-technique-classification",
       "solution_anchor": "sol:integral-technique-classification",
-      "prompt": "Classify and compute `int x cos(x^2) dx`."
+      "prompt": "Classify and compute `int x cos(x^2) dx`; name the trigger and one rejected technique."
     },
     {
       "type": "method-selection",
@@ -14,7 +14,7 @@
       "difficulty": "medium",
       "originality_signature": "calculus-ch07-substitution-versus-parts",
       "solution_anchor": "sol:substitution-versus-parts",
-      "prompt": "Choose and compute `int x ln x dx`."
+      "prompt": "Choose and compute `int x ln x dx`; explain why product structure alone is not enough and why this product still selects parts."
     },
     {
       "type": "setup",
@@ -22,7 +22,7 @@
       "difficulty": "medium",
       "originality_signature": "calculus-ch07-partial-fractions-setup",
       "solution_anchor": "sol:partial-fractions-setup",
-      "prompt": "Decompose and integrate `(2x+1)/(x^2-1)`."
+      "prompt": "Decompose and integrate `(2x+1)/(x^2-1)`; state the rational-function branch checks before decomposing."
     },
     {
       "type": "improper-integral",
@@ -30,7 +30,15 @@
       "difficulty": "medium",
       "originality_signature": "calculus-ch07-improper-limit",
       "solution_anchor": "sol:improper-integral-limit",
-      "prompt": "Evaluate or classify `int_0^1 1/sqrt(x) dx`."
+      "prompt": "Evaluate or classify `int_0^1 1/sqrt(x) dx`; write the endpoint decision before calculating."
+    },
+    {
+      "type": "trigger-selection",
+      "anchor": "exr:trigger-selection-tree",
+      "difficulty": "medium",
+      "originality_signature": "calculus-ch07-trigger-selection-tree",
+      "solution_anchor": "sol:trigger-selection-tree",
+      "prompt": "For `int sqrt(16-x^2) dx`, `int_0^1 e^(-x^2) dx`, and `int (x^2+1)/(x-1) dx`, choose the first decision-tree branch and name the setup required."
     },
     {
       "type": "error-diagnosis",
@@ -45,22 +53,27 @@
     {
       "anchor": "sol:integral-technique-classification",
       "exercise_anchor": "exr:integral-technique-classification",
-      "solution": "Composite `x^2` has derivative nearby. Let `u=x^2`; answer is `(1/2)sin(x^2)+C`."
+      "solution": "Composite `x^2` has derivative nearby, since `x dx` is a constant multiple of `d(x^2)=2x dx`. Reject parts because the substitution removes the whole product immediately. Let `u=x^2`; answer is `(1/2)sin(x^2)+C`."
     },
     {
       "anchor": "sol:substitution-versus-parts",
       "exercise_anchor": "exr:substitution-versus-parts",
-      "solution": "Parts is appropriate: take `u=ln x`, `dv=x dx`; answer `(x^2/2)ln x - x^2/4 + C`."
+      "solution": "A product alone does not force parts, but here there is no composite expression with derivative nearby. Parts is appropriate because differentiating `ln x` simplifies it and integrating `x dx` is harmless. Take `u=ln x`, `dv=x dx`; answer `(x^2/2)ln x - x^2/4 + C`."
     },
     {
       "anchor": "sol:partial-fractions-setup",
       "exercise_anchor": "exr:partial-fractions-setup",
-      "solution": "Write `A/(x-1)+B/(x+1)`; solving gives `A=3/2`, `B=1/2`; integral `(3/2)ln|x-1|+(1/2)ln|x+1|+C`."
+      "solution": "The integrand is proper rational and `x^2-1=(x-1)(x+1)`, so partial fractions applies before substitution or parts. Write `A/(x-1)+B/(x+1)`; solving gives `A=3/2`, `B=1/2`; integral `(3/2)ln|x-1|+(1/2)ln|x+1|+C`."
     },
     {
       "anchor": "sol:improper-integral-limit",
       "exercise_anchor": "exr:improper-integral-limit",
-      "solution": "Use `lim_(a->0+) int_a^1 x^(-1/2)dx = lim 2(1-sqrt(a))=2`; it converges."
+      "solution": "The integrand is unbounded at the left endpoint, so the improper branch comes before FTC evaluation. Use `lim_(a->0+) int_a^1 x^(-1/2)dx = lim 2(1-sqrt(a))=2`; it converges."
+    },
+    {
+      "anchor": "sol:trigger-selection-tree",
+      "exercise_anchor": "exr:trigger-selection-tree",
+      "solution": "`int sqrt(16-x^2) dx` uses trigonometric substitution with `x=4sin(theta)`. `int_0^1 e^(-x^2) dx` is finite and smooth with no elementary antiderivative, so choose a numerical rule and mesh. `int (x^2+1)/(x-1) dx` is rational but not proper as written for partial fractions, so divide first: `(x^2+1)/(x-1)=x+1+2/(x-1)`."
     },
     {
       "anchor": "sol:bad-endpoint-ftc",

@@ -8,24 +8,33 @@ kg_deps:
     - def:calculus-sequence-parametric-and-polar
   def:calculus-sequence-parametric-speed:
     - def:calculus-sequence-parametric-curve
+  def:calculus-sequence-parametric-acceleration-geometry:
+    - def:calculus-sequence-parametric-speed
   def:calculus-sequence-polar-coordinate-model:
     - def:calculus-sequence-parametric-and-polar
   def:calculus-sequence-polar-area-model:
     - def:calculus-sequence-polar-coordinate-model
+  def:calculus-sequence-polar-arc-length-model:
+    - def:calculus-sequence-polar-coordinate-model
+    - def:calculus-sequence-parametric-speed
   def:calculus-sequence-polar-conic-model:
     - def:calculus-sequence-polar-coordinate-model
   thm:calculus-sequence-parametric-and-polar-test:
     - def:calculus-sequence-parametric-curve
     - def:calculus-sequence-parametric-speed
+    - def:calculus-sequence-parametric-acceleration-geometry
     - def:calculus-sequence-polar-coordinate-model
     - def:calculus-sequence-polar-area-model
+    - def:calculus-sequence-polar-arc-length-model
     - def:calculus-sequence-polar-conic-model
 exports:
   - def:calculus-sequence-parametric-and-polar
   - def:calculus-sequence-parametric-curve
   - def:calculus-sequence-parametric-speed
+  - def:calculus-sequence-parametric-acceleration-geometry
   - def:calculus-sequence-polar-coordinate-model
   - def:calculus-sequence-polar-area-model
+  - def:calculus-sequence-polar-arc-length-model
   - def:calculus-sequence-polar-conic-model
   - thm:calculus-sequence-parametric-and-polar-test
 ---
@@ -143,6 +152,56 @@ steps, not signed horizontal or vertical changes. A curve that stops briefly
 can still have a well-defined length, but a curve traced twice counts the
 length twice unless the question asks for geometric length of the image.
 
+> [!def] Parametric Acceleration And Curve Geometry {#def:calculus-sequence-parametric-acceleration-geometry}
+> For a motion curve $\mathbf r(t)=\langle x(t),y(t)\rangle$, velocity is
+> $\mathbf v(t)=\mathbf r'(t)$ and acceleration is
+> $\mathbf a(t)=\mathbf r''(t)$. The tangent direction comes from velocity
+> when $\mathbf v(t)\ne\mathbf0$. Curvature measures how quickly the unit
+> tangent changes per unit arclength.
+
+Velocity points along the instantaneous tracing direction. Acceleration does
+not have to point along the curve; it measures how velocity changes. In first
+calculus work, this distinction is enough for most curve-geometry questions:
+speed gives how fast the curve is traced, velocity gives tangent direction,
+and acceleration detects turning or speed change. When a plane parametric
+curve has nonzero velocity, one common curvature check is
+
+$$
+\kappa(t)=\frac{|x'(t)y''(t)-y'(t)x''(t)|}
+{\left((x'(t))^2+(y'(t))^2\right)^{3/2}}.
+$$
+
+This formula is a bridge, not a replacement for the representation checks
+above. It should be used only after the parameter interval and tangent
+behavior are clear.
+
+> [!example] Velocity, Acceleration, And Curvature Bridge {#ex:parametric-polar-velocity-acceleration-curvature}
+> **Problem.** For $\mathbf r(t)=\langle t,t^2\rangle$ at $t=1$, find the
+> velocity, acceleration, speed, and curvature.
+> **Setup.** Differentiate the vector-valued function component by component.
+> **Steps.**
+> 1. $\mathbf v(t)=\langle1,2t\rangle$, so $\mathbf v(1)=\langle1,2\rangle$.
+> 2. $\mathbf a(t)=\langle0,2\rangle$, so $\mathbf a(1)=\langle0,2\rangle$.
+> 3. Speed at $t=1$ is $\sqrt{1^2+2^2}=\sqrt5$.
+> 4. Curvature is
+> $\kappa(1)=|1\cdot2-(2)(0)|/(1+4)^{3/2}=2/(5\sqrt5)$.
+> **Answer.** The tangent points in direction $\langle1,2\rangle$, speed is
+> $\sqrt5$, acceleration is upward, and curvature is $2/(5\sqrt5)$.
+> **Check.** The tangent is read from velocity, while acceleration records
+> change in velocity; they answer different geometry questions.
+
+> [!example] Parametric Arc Length Evaluation {#ex:parametric-polar-arc-length-evaluation}
+> **Problem.** Find the length of $\mathbf r(t)=\langle3t,4t\rangle$ for
+> $0\le t\le2$.
+> **Setup.** Use speed before integrating length.
+> **Steps.**
+> 1. $\mathbf r'(t)=\langle3,4\rangle$.
+> 2. Speed is $\sqrt{3^2+4^2}=5$.
+> 3. Length is $\int_0^2 5\,dt=10$.
+> **Answer.** The curve segment has length $10$.
+> **Check.** The image is the straight segment from $(0,0)$ to $(6,8)$, whose
+> distance is also $\sqrt{6^2+8^2}=10$.
+
 ## Polar Coordinates
 
 > [!def] Polar Coordinate Model {#def:calculus-sequence-polar-coordinate-model}
@@ -200,6 +259,29 @@ set by the angle of approach.
 > **Answer.** The tangent slope is $0$, so the tangent is horizontal.
 > **Check.** The Cartesian circle confirms the point is the top of the circle,
 > but the slope was obtained from the polar representation.
+
+> [!def] Polar Arc Length Model {#def:calculus-sequence-polar-arc-length-model}
+> A polar curve $r=f(\theta)$ has arclength
+> $L=\int_\alpha^\beta\sqrt{r(\theta)^2+(r'(\theta))^2}\,d\theta$ on an
+> interval that traces the intended curve once.
+
+This is the parametric arclength formula applied to
+$x=r\cos\theta$ and $y=r\sin\theta$. The derivative terms combine to
+$r^2+(r')^2$ after cancellation. The same warning remains: if the angle
+interval traces a loop twice, the integral counts twice.
+
+> [!example] Polar Arc Length {#ex:parametric-polar-polar-arc-length}
+> **Problem.** Set up and evaluate the arclength of $r=2$ from
+> $0\le\theta\le\pi/2$.
+> **Setup.** Here $r'=0$, so the polar speed factor is
+> $\sqrt{r^2+(r')^2}=2$.
+> **Steps.**
+> 1. Use $L=\int_0^{\pi/2}\sqrt{2^2+0^2}\,d\theta$.
+> 2. This becomes $\int_0^{\pi/2}2\,d\theta$.
+> 3. The value is $\pi$.
+> **Answer.** The quarter-circle has arclength $\pi$.
+> **Check.** A circle of radius $2$ has circumference $4\pi$, so one quarter
+> has length $\pi$.
 
 ## Polar Area
 

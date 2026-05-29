@@ -8,16 +8,24 @@ kg_deps:
     - def:calculus-sequence-applications-of-integrals
   def:calculus-sequence-volume-model:
     - def:calculus-sequence-integral-application-model
+  def:calculus-sequence-arc-length-surface-area-model:
+    - def:calculus-sequence-integral-application-model
+  def:calculus-sequence-average-value-model:
+    - def:calculus-sequence-integral-application-model
   def:calculus-sequence-physical-accumulation:
     - def:calculus-sequence-integral-application-model
   thm:calculus-sequence-applications-of-integrals-test:
     - def:calculus-sequence-integral-application-model
     - def:calculus-sequence-volume-model
+    - def:calculus-sequence-arc-length-surface-area-model
+    - def:calculus-sequence-average-value-model
     - def:calculus-sequence-physical-accumulation
 exports:
   - def:calculus-sequence-applications-of-integrals
   - def:calculus-sequence-integral-application-model
   - def:calculus-sequence-volume-model
+  - def:calculus-sequence-arc-length-surface-area-model
+  - def:calculus-sequence-average-value-model
   - def:calculus-sequence-physical-accumulation
   - thm:calculus-sequence-applications-of-integrals-test
 ---
@@ -173,6 +181,11 @@ makes radius, height, and bounds simple in the variable being integrated.
 > both inverse curves.
 > **Check.** Shell bounds are $x$-values and washer bounds are $y$-values.
 
+> [!def] Arc Length And Surface Area Model {#def:calculus-sequence-arc-length-surface-area-model}
+> Arc length and surface area of revolution accumulate local geometric pieces
+> whose size is set by the curve's differential length, not by a rectangular
+> slice alone.
+
 For arc length, the small piece is not a rectangle. A small change $dx$
 combined with a vertical change $dy=f'(x)\,dx$ gives a small segment length
 
@@ -219,6 +232,10 @@ For another axis, replace $f(x)$ with the appropriate distance to that axis.
 > height $2\sqrt{2}$.
 
 ## Average Value And Physical Accumulation
+
+> [!def] Average Value Model {#def:calculus-sequence-average-value-model}
+> The average value of a continuous function on $[a,b]$ is the constant height
+> with the same signed accumulated area over that interval.
 
 The average value of a continuous function on $[a,b]$ is
 

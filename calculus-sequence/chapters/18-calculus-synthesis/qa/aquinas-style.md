@@ -1,6 +1,6 @@
 # Aquinas Style Scorecard
 
-score: 18/20
+score: 19/20
 
 - question form: explicit opening question about selecting object, operation,
   and verification.
@@ -13,3 +13,6 @@ score: 18/20
 - voice: impersonal mathematical exposition.
 - term control: object, operation, hypotheses, coordinates, orientation, and
   units are distinguished.
+- remediation: expanded cumulative knowledge map, verification ladder,
+  theorem routing, mixed optimization/accumulation, orientation repair, and
+  fuller exercise solutions

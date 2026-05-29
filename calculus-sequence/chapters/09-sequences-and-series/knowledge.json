@@ -43,7 +43,7 @@
   ],
   "dependencies": [
     "def:calculus-sequence-limit",
-    "def:calculus-sequence-improper-integral",
+    "def:calculus-sequence-improper-integral-check",
     "def:calculus-sequence-integral-techniques"
   ]
 }

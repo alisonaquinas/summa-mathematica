@@ -18,6 +18,12 @@
       ]
     },
     {
+      "id": "def:calculus-sequence-parametric-acceleration-geometry",
+      "deps": [
+        "def:calculus-sequence-parametric-speed"
+      ]
+    },
+    {
       "id": "def:calculus-sequence-polar-coordinate-model",
       "deps": [
         "def:calculus-sequence-parametric-and-polar"
@@ -27,6 +33,13 @@
       "id": "def:calculus-sequence-polar-area-model",
       "deps": [
         "def:calculus-sequence-polar-coordinate-model"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-polar-arc-length-model",
+      "deps": [
+        "def:calculus-sequence-polar-coordinate-model",
+        "def:calculus-sequence-parametric-speed"
       ]
     },
     {
@@ -42,8 +55,10 @@
       "deps": [
         "def:calculus-sequence-parametric-curve",
         "def:calculus-sequence-parametric-speed",
+        "def:calculus-sequence-parametric-acceleration-geometry",
         "def:calculus-sequence-polar-coordinate-model",
         "def:calculus-sequence-polar-area-model",
+        "def:calculus-sequence-polar-arc-length-model",
         "def:calculus-sequence-polar-conic-model"
       ]
     }
@@ -52,8 +67,10 @@
     "def:calculus-sequence-parametric-and-polar",
     "def:calculus-sequence-parametric-curve",
     "def:calculus-sequence-parametric-speed",
+    "def:calculus-sequence-parametric-acceleration-geometry",
     "def:calculus-sequence-polar-coordinate-model",
     "def:calculus-sequence-polar-area-model",
+    "def:calculus-sequence-polar-arc-length-model",
     "def:calculus-sequence-polar-conic-model",
     "thm:calculus-sequence-parametric-and-polar-test"
   ],

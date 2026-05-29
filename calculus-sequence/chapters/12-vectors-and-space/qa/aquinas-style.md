@@ -1,6 +1,6 @@
 # Aquinas Style Scorecard
 
-score: 18/20
+score: 19/20
 
 - question form: present and focused on vector use in plane and space geometry
 - objections: two learner objections are included and answered
@@ -11,3 +11,5 @@ score: 18/20
 - voice: impersonal and restrained
 - term control: vector, point, direction, normal, projection, and distance are used consistently
 - exception: full article form is adapted to a computational chapter with worked examples
+- remediation: added line incidence, point-plane distance, coordinate
+  conversion, standard-surface classification, and fuller knowledge exports

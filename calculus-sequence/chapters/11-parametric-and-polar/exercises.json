@@ -17,6 +17,14 @@
       "prompt": "Set up arc length for `r(t)=<t,t^2>`, `0<=t<=1`."
     },
     {
+      "type": "curve-kinematics",
+      "anchor": "exr:parametric-polar-velocity-acceleration",
+      "difficulty": "medium",
+      "originality_signature": "parametric-velocity-acceleration-speed-curvature-bridge",
+      "solution_anchor": "sol:parametric-polar-velocity-acceleration",
+      "prompt": "For `r(t)=<cos t, sin t>` at `t=pi/2`, find velocity, acceleration, speed, and tangent direction."
+    },
+    {
       "type": "polar-graphing",
       "anchor": "exr:parametric-polar-graphing",
       "difficulty": "medium",
@@ -31,6 +39,14 @@
       "originality_signature": "polar-area-one-tracing-interval",
       "solution_anchor": "sol:parametric-polar-area",
       "prompt": "Set up area inside `r=2sin(theta)` for `0<=theta<=pi`."
+    },
+    {
+      "type": "polar-arc-length",
+      "anchor": "exr:parametric-polar-arc-length-polar",
+      "difficulty": "medium",
+      "originality_signature": "polar-arc-length-r-rprime-once-traced-interval",
+      "solution_anchor": "sol:parametric-polar-arc-length-polar",
+      "prompt": "Set up polar arclength for `r=1+cos theta` on `0<=theta<=pi`, naming the speed factor."
     },
     {
       "type": "polar-tangent",
@@ -61,6 +77,11 @@
       "solution": "Speed is `sqrt(1+4t^2)`, so length is `int_0^1 sqrt(1+4t^2)dt`."
     },
     {
+      "anchor": "sol:parametric-polar-velocity-acceleration",
+      "exercise_anchor": "exr:parametric-polar-velocity-acceleration",
+      "solution": "`v(t)=<-sin t, cos t>` and `a(t)=<-cos t,-sin t>`. At `pi/2`, velocity is `<-1,0>`, acceleration is `<0,-1>`, speed is `1`, and the tangent points left."
+    },
+    {
       "anchor": "sol:parametric-polar-graphing",
       "exercise_anchor": "exr:parametric-polar-graphing",
       "solution": "Use `(2, pi/3+pi)=(2,4pi/3)`."
@@ -69,6 +90,11 @@
       "anchor": "sol:parametric-polar-area",
       "exercise_anchor": "exr:parametric-polar-area",
       "solution": "Polar area is `(1/2)int_0^pi (2sin theta)^2 dtheta`."
+    },
+    {
+      "anchor": "sol:parametric-polar-arc-length-polar",
+      "exercise_anchor": "exr:parametric-polar-arc-length-polar",
+      "solution": "Here `r=1+cos theta` and `r prime=-sin theta`, so the speed factor is `sqrt((1+cos theta)^2+sin^2 theta)`. Length setup is `int_0^pi sqrt((1+cos theta)^2+sin^2 theta)dtheta`."
     },
     {
       "anchor": "sol:parametric-polar-tangent",

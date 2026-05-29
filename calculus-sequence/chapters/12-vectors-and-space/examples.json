@@ -35,5 +35,55 @@
     ],
     "answer": "The plane is $x-2y+z=3$.",
     "check": "Substituting $P$, $Q$, and $R$ gives $3$ each time."
+  },
+  {
+    "id": "ex:line-from-two-points",
+    "problem": "Write a line through $A=(1,-1,2)$ and $B=(4,1,0)$, then test\nwhether $C=(7,3,-2)$ lies on it.",
+    "setup": "The direction vector is the displacement from $A$ to $B$.",
+    "steps": [
+      "$\\overrightarrow{AB}=\\langle3,2,-2\\rangle$.",
+      "A line is $(x,y,z)=(1,-1,2)+t\\langle3,2,-2\\rangle$.",
+      "From the $x$ coordinate of $C$, $1+3t=7$ gives $t=2$.",
+      "With $t=2$, the line gives $y=-1+4=3$ and $z=2-4=-2$."
+    ],
+    "answer": "$C$ lies on the line, and the displayed parametric equation is\nvalid.",
+    "check": "The same parameter value works in all three coordinates."
+  },
+  {
+    "id": "ex:point-plane-distance",
+    "problem": "Find the distance from $P=(2,1,-1)$ to the plane\n$2x-y+2z=5$.",
+    "setup": "Use the plane normal $\\langle2,-1,2\\rangle$ and the signed\nsubstitution error.",
+    "steps": [
+      "Substitute $P$: $2(2)-1+2(-1)-5=-4$.",
+      "Take absolute value for distance numerator: $|-4|=4$.",
+      "The normal length is $\\sqrt{2^2+(-1)^2+2^2}=3$."
+    ],
+    "answer": "The distance is $4/3$.",
+    "check": "Multiplying the plane equation by $10$ would multiply numerator\nand denominator by $10$, leaving $4/3$ unchanged."
+  },
+  {
+    "id": "ex:coordinate-conversion-check",
+    "problem": "Convert the point with cylindrical coordinates\n$(r,\\theta,z)=(4,\\pi/6,-2)$ to rectangular coordinates, and compute its\nspherical $\\rho$.",
+    "setup": "Use $x=r\\cos\\theta$, $y=r\\sin\\theta$, and\n$\\rho=\\sqrt{x^2+y^2+z^2}$.",
+    "steps": [
+      "$x=4\\cos(\\pi/6)=2\\sqrt3$.",
+      "$y=4\\sin(\\pi/6)=2$.",
+      "$z=-2$.",
+      "$\\rho=\\sqrt{(2\\sqrt3)^2+2^2+(-2)^2}=\\sqrt{20}=2\\sqrt5$."
+    ],
+    "answer": "The point is $(2\\sqrt3,2,-2)$ and its spherical radius is\n$2\\sqrt5$.",
+    "check": "The horizontal radius remains $\\sqrt{x^2+y^2}=4$, matching the\ncylindrical input."
+  },
+  {
+    "id": "ex:standard-surface-identification",
+    "problem": "Identify $z=4-x^2-y^2$ and check it with two traces.",
+    "setup": "One unsquared variable equals a constant minus two squared\nvariables.",
+    "steps": [
+      "The negative $x^2$ and $y^2$ terms show $z$ decreases away from the $z$-axis.",
+      "At $z=0$, the trace is $x^2+y^2=4$, a circle.",
+      "At $y=0$, the trace is $z=4-x^2$, a downward-opening parabola."
+    ],
+    "answer": "The surface is a downward-opening circular paraboloid with\nvertex $(0,0,4)$.",
+    "check": "Circular horizontal traces and parabolic vertical traces match\nthe classification."
   }
 ]

@@ -4,7 +4,7 @@
     {
       "id": "def:calculus-sequence-parametric-surface",
       "deps": [
-        "def:calculus-sequence-vectors-in-space"
+        "def:calculus-sequence-vectors-and-space"
       ]
     },
     {

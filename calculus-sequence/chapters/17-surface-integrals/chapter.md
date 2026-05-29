@@ -8,7 +8,7 @@ kg_deps:
     - def:calculus-sequence-surface-integral-scalar
     - def:calculus-sequence-flux-integral
   def:calculus-sequence-parametric-surface:
-    - def:calculus-sequence-vectors-in-space
+    - def:calculus-sequence-vectors-and-space
   def:calculus-sequence-surface-integral-scalar:
     - def:calculus-sequence-parametric-surface
   def:calculus-sequence-flux-integral:

@@ -15,6 +15,12 @@
       ]
     },
     {
+      "id": "def:calculus-sequence-vector-field-pattern",
+      "deps": [
+        "def:calculus-sequence-vector-field"
+      ]
+    },
+    {
       "id": "def:calculus-sequence-flow-line",
       "deps": [
         "def:calculus-sequence-vector-field"
@@ -31,6 +37,12 @@
       "id": "def:calculus-sequence-conservative-field",
       "deps": [
         "def:calculus-sequence-gradient-field"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-vector-field-region-test",
+      "deps": [
+        "def:calculus-sequence-conservative-field"
       ]
     },
     {
@@ -52,6 +64,7 @@
       "deps": [
         "def:calculus-sequence-flow-line",
         "def:calculus-sequence-conservative-field",
+        "def:calculus-sequence-vector-field-region-test",
         "def:calculus-sequence-divergence",
         "def:calculus-sequence-curl"
       ]
@@ -60,9 +73,11 @@
   "exports": [
     "def:calculus-sequence-vector-fields",
     "def:calculus-sequence-vector-field",
+    "def:calculus-sequence-vector-field-pattern",
     "def:calculus-sequence-flow-line",
     "def:calculus-sequence-gradient-field",
     "def:calculus-sequence-conservative-field",
+    "def:calculus-sequence-vector-field-region-test",
     "def:calculus-sequence-divergence",
     "def:calculus-sequence-curl",
     "thm:calculus-sequence-vector-fields-test"

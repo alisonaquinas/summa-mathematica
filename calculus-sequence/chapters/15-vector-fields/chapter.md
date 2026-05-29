@@ -9,6 +9,8 @@ kg_deps:
   def:calculus-sequence-vector-field:
     - def:calculus-sequence-parametric-curve
     - def:calculus-sequence-gradient
+  def:calculus-sequence-vector-field-pattern:
+    - def:calculus-sequence-vector-field
   def:calculus-sequence-flow-line:
     - def:calculus-sequence-vector-field
   def:calculus-sequence-gradient-field:
@@ -16,6 +18,8 @@ kg_deps:
     - def:calculus-sequence-vector-field
   def:calculus-sequence-conservative-field:
     - def:calculus-sequence-gradient-field
+  def:calculus-sequence-vector-field-region-test:
+    - def:calculus-sequence-conservative-field
   def:calculus-sequence-divergence:
     - def:calculus-sequence-vector-field
   def:calculus-sequence-curl:
@@ -23,14 +27,17 @@ kg_deps:
   thm:calculus-sequence-vector-fields-test:
     - def:calculus-sequence-flow-line
     - def:calculus-sequence-conservative-field
+    - def:calculus-sequence-vector-field-region-test
     - def:calculus-sequence-divergence
     - def:calculus-sequence-curl
 exports:
   - def:calculus-sequence-vector-fields
   - def:calculus-sequence-vector-field
+  - def:calculus-sequence-vector-field-pattern
   - def:calculus-sequence-flow-line
   - def:calculus-sequence-gradient-field
   - def:calculus-sequence-conservative-field
+  - def:calculus-sequence-vector-field-region-test
   - def:calculus-sequence-divergence
   - def:calculus-sequence-curl
   - thm:calculus-sequence-vector-fields-test
@@ -76,6 +83,22 @@ number to each point. A vector field such as wind velocity assigns a direction
 and a magnitude to each point. The graph of a scalar function is usually a
 surface or level set; the display of a vector field is a sample of arrows.
 
+> [!def] Vector Field Pattern {#def:calculus-sequence-vector-field-pattern}
+> A vector-field pattern is a qualitative reading of sampled arrows:
+> direction, relative magnitude, source or sink behavior, rotation, and any
+> region where the field is undefined.
+
+Use a small table before relying on a picture. The table is not decoration; it
+forces the same checks a sketch should show.
+
+| Field | Arrow pattern | Divergence | Plane curl | Region warning |
+|---|---|---:|---:|---|
+| `F=<x,y>` | outward radial, larger far away | `2` | `0` | none |
+| `F=<-x,-y>` | inward radial sink | `-2` | `0` | none |
+| `F=<-y,x>` | counterclockwise rotation | `0` | `2` | none |
+| `F=<x,-y>` | stretch right or left, squeeze down or up | `0` | `0` | not a rotation field |
+| `F=<-y/(x^2+y^2),x/(x^2+y^2)>` | circulates around origin | `0` away from origin | `0` away from origin | origin removed |
+
 > [!def] Flow line {#def:calculus-sequence-flow-line}
 > A flow line of a vector field is a path `r(t)` whose velocity is the field
 > value at its current point: `r'(t)=F(r(t))`.
@@ -85,6 +108,19 @@ Flow interpretation reads the vector field as a motion rule. If
 `F(x,y)=<x,y>`, a point away from the origin moves outward faster as its
 distance from the origin grows. A field sketch should therefore preserve two
 features: direction and relative magnitude.
+
+> [!example] Flow-Line Setup {#ex:flow-line-setup}
+> **Problem.** Find flow lines for `F(x,y)=<1,y>`.
+> **Setup.** A flow line `r(t)=<x(t),y(t)>` must satisfy
+> `x'(t)=1` and `y'(t)=y(t)`.
+> **Steps.**
+> 1. Integrate `x'(t)=1` to get `x=t+C_1`.
+> 2. Solve `y'(t)=y(t)` to get `y=C_2e^t`.
+> 3. Since `t=x-C_1`, the path relation is `y=Ke^x` for a constant `K`.
+> **Answer.** Flow lines are exponential curves `y=Ke^x`, traced to the right
+> as time increases.
+> **Check.** The vertical velocity grows in proportion to the current height,
+> while horizontal velocity stays constant.
 
 > [!def] Gradient field {#def:calculus-sequence-gradient-field}
 > A gradient field is a vector field of the form `grad f` for some scalar
@@ -104,6 +140,27 @@ the path. In a simply connected plane region, a continuously differentiable
 field `F=<P,Q>` is conservative when `P_y=Q_x`. The region condition is part
 of the claim; a curl-free-looking calculation can fail to prove
 conservativeness on a region with a hole.
+
+> [!def] Vector Field Region Test {#def:calculus-sequence-vector-field-region-test}
+> A conservative-field test must state the region. Local equality
+> `P_y=Q_x` on a region with a hole does not by itself prove a global
+> potential or path independence.
+
+> [!example] Curl-Free But Not Conservative On A Punctured Region {#ex:punctured-plane-circulation}
+> **Problem.** Let
+> `F(x,y)=<-y/(x^2+y^2), x/(x^2+y^2)>` on the punctured plane
+> `R^2\{(0,0)}`. Explain why local curl tests do not prove a potential.
+> **Setup.** The field is undefined at the origin, so the region has a hole.
+> **Steps.**
+> 1. Away from the origin, direct differentiation gives `Q_x-P_y=0`.
+> 2. On the unit circle `r(t)=<cos t,sin t>`, `0<=t<=2pi`, the field equals
+>    `<-sin t,cos t>`.
+> 3. Also `r'(t)=<-sin t,cos t>`, so `F dot r'(t)=1`.
+> 4. The circulation is `int_0^(2pi) 1 dt=2pi`, not zero.
+> **Answer.** The field is locally curl-free away from the origin but is not
+> conservative on the punctured plane.
+> **Check.** Nonzero circulation around a closed curve rules out
+> path-independence on that region.
 
 > [!def] Divergence {#def:calculus-sequence-divergence}
 > The divergence of `F=<P,Q,R>` is the scalar
@@ -182,6 +239,20 @@ in circulation theorems.
 > **Answer.** The model has no local source or sink, but it has positive local
 > rotation superimposed on steady drift.
 > **Check.** The divergence and curl support the physical interpretation.
+
+> [!example] Divergence And Curl Contrast {#ex:divergence-curl-contrast}
+> **Problem.** Compare `F=<x,y>` and `G=<-y,x>` at the level of source and
+> rotation.
+> **Setup.** Compute `div` and plane curl for each field, then interpret.
+> **Steps.**
+> 1. For `F`, `div F=1+1=2` and curl is `0-0=0`.
+> 2. For `G`, `div G=0+0=0` and curl is `1-(-1)=2`.
+> 3. `F` spreads outward without local rotation; `G` rotates without local
+>    source or sink.
+> **Answer.** Equal-looking arrow magnitudes can mean different local
+> behavior: source for `F`, circulation for `G`.
+> **Check.** The computations match the table: radial outward fields and
+> rotational fields have different local measurements.
 
 ## Practice
 

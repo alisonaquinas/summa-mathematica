@@ -3,9 +3,34 @@ title: Vectors And Space
 status: tested
 sources:
   - calculus-sequence-repo-derived §12
-kg_deps: {}
+kg_deps:
+  def:dot-product-projection:
+    - def:calculus-sequence-vectors-and-space
+  def:cross-product:
+    - def:calculus-sequence-vectors-and-space
+  def:line-in-space:
+    - def:calculus-sequence-vectors-and-space
+  def:plane-in-space:
+    - def:cross-product
+  def:coordinate-system-conversion:
+    - def:calculus-sequence-vectors-and-space
+  def:standard-surface-recognition:
+    - def:coordinate-system-conversion
+  thm:calculus-sequence-vectors-and-space-test:
+    - def:dot-product-projection
+    - def:cross-product
+    - def:line-in-space
+    - def:plane-in-space
+    - def:coordinate-system-conversion
+    - def:standard-surface-recognition
 exports:
   - def:calculus-sequence-vectors-and-space
+  - def:dot-product-projection
+  - def:cross-product
+  - def:line-in-space
+  - def:plane-in-space
+  - def:coordinate-system-conversion
+  - def:standard-surface-recognition
   - thm:calculus-sequence-vectors-and-space-test
 ---
 
@@ -176,6 +201,19 @@ when $t$ increases by one. Two lines with direction vectors that are scalar
 multiples are parallel; they are the same line only if one line also contains a
 point from the other.
 
+> [!example] Line From Two Points And Incidence Check {#ex:line-from-two-points}
+> **Problem.** Write a line through $A=(1,-1,2)$ and $B=(4,1,0)$, then test
+> whether $C=(7,3,-2)$ lies on it.
+> **Setup.** The direction vector is the displacement from $A$ to $B$.
+> **Steps.**
+> 1. $\overrightarrow{AB}=\langle3,2,-2\rangle$.
+> 2. A line is $(x,y,z)=(1,-1,2)+t\langle3,2,-2\rangle$.
+> 3. From the $x$ coordinate of $C$, $1+3t=7$ gives $t=2$.
+> 4. With $t=2$, the line gives $y=-1+4=3$ and $z=2-4=-2$.
+> **Answer.** $C$ lies on the line, and the displayed parametric equation is
+> valid.
+> **Check.** The same parameter value works in all three coordinates.
+
 ### Planes
 
 > [!def] Plane from a point and normal {#def:plane-in-space}
@@ -217,7 +255,26 @@ Both formulas divide by the length of the direction or normal vector, so the
 distance is unchanged if the line or plane equation is multiplied by a nonzero
 constant.
 
+> [!example] Point To Plane Distance {#ex:point-plane-distance}
+> **Problem.** Find the distance from $P=(2,1,-1)$ to the plane
+> $2x-y+2z=5$.
+> **Setup.** Use the plane normal $\langle2,-1,2\rangle$ and the signed
+> substitution error.
+> **Steps.**
+> 1. Substitute $P$: $2(2)-1+2(-1)-5=-4$.
+> 2. Take absolute value for distance numerator: $|-4|=4$.
+> 3. The normal length is $\sqrt{2^2+(-1)^2+2^2}=3$.
+> **Answer.** The distance is $4/3$.
+> **Check.** Multiplying the plane equation by $10$ would multiply numerator
+> and denominator by $10$, leaving $4/3$ unchanged.
+
 ### Coordinate Systems And Standard Surfaces
+
+> [!def] Coordinate System Conversion {#def:coordinate-system-conversion}
+> Coordinate conversion rewrites the same point or region in coordinates that
+> fit its symmetry. Rectangular coordinates record signed axis distances;
+> cylindrical coordinates separate horizontal radius, angle, and height;
+> spherical coordinates separate distance from the origin and two angles.
 
 Vectors also help describe coordinate systems. In cylindrical coordinates,
 $(r,\theta,z)$ means
@@ -231,13 +288,50 @@ y=\rho\sin\phi\sin\theta,\qquad
 z=\rho\cos\phi.$$
 
 Here $\rho$ is distance from the origin, $\theta$ is rotation in the $xy$-plane,
-and $\phi$ is angle down from the positive $z$-axis. A cylindrical equation such
-as $x^2+y^2=9$ describes all points whose horizontal distance from the $z$-axis
-is $3$. A sphere $x^2+y^2+z^2=16$ describes all position vectors of length $4$.
-Quadric surfaces such as ellipsoids, cones, paraboloids, and hyperboloids are
+and $\phi$ is angle down from the positive $z$-axis.
+
+> [!example] Coordinate Conversion Check {#ex:coordinate-conversion-check}
+> **Problem.** Convert the point with cylindrical coordinates
+> $(r,\theta,z)=(4,\pi/6,-2)$ to rectangular coordinates, and compute its
+> spherical $\rho$.
+> **Setup.** Use $x=r\cos\theta$, $y=r\sin\theta$, and
+> $\rho=\sqrt{x^2+y^2+z^2}$.
+> **Steps.**
+> 1. $x=4\cos(\pi/6)=2\sqrt3$.
+> 2. $y=4\sin(\pi/6)=2$.
+> 3. $z=-2$.
+> 4. $\rho=\sqrt{(2\sqrt3)^2+2^2+(-2)^2}=\sqrt{20}=2\sqrt5$.
+> **Answer.** The point is $(2\sqrt3,2,-2)$ and its spherical radius is
+> $2\sqrt5$.
+> **Check.** The horizontal radius remains
+> $\sqrt{x^2+y^2}=4$, matching the cylindrical input.
+
+> [!def] Standard Surface Recognition {#def:standard-surface-recognition}
+> Standard-surface recognition identifies a surface from squared terms,
+> signs, missing variables, and simple traces. It is a classification check,
+> not only a memorized name.
+
+A cylindrical equation such as $x^2+y^2=9$ describes all points whose
+horizontal distance from the $z$-axis is $3$. A sphere
+$x^2+y^2+z^2=16$ describes all position vectors of length $4$. Quadric
+surfaces such as ellipsoids, cones, paraboloids, and hyperboloids are
 recognized by which squared terms appear and which signs they carry. A quick
-trace check sets one variable equal to a simple constant and reads the resulting
-plane curve.
+trace check sets one variable equal to a simple constant and reads the
+resulting plane curve.
+
+> [!example] Standard Surface Identification {#ex:standard-surface-identification}
+> **Problem.** Identify $z=4-x^2-y^2$ and check it with two traces.
+> **Setup.** One unsquared variable equals a constant minus two squared
+> variables.
+> **Steps.**
+> 1. The negative $x^2$ and $y^2$ terms show $z$ decreases away from the
+> $z$-axis.
+> 2. At $z=0$, the trace is $x^2+y^2=4$, a circle.
+> 3. At $y=0$, the trace is $z=4-x^2$, a downward-opening parabola.
+> **Answer.** The surface is a downward-opening circular paraboloid with
+> vertex $(0,0,4)$.
+> **Check.** Circular horizontal traces and parabolic vertical traces match
+> the classification.
 
 ### Geometry Checks
 

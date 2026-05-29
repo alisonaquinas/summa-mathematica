@@ -42,7 +42,8 @@
     "setup": "Differentiate inside `|x|<1`.",
     "steps": [
       "Differentiate the function side.",
-      "Differentiate the series term by term."
+      "Differentiate the series term by term.",
+      "Keep the same open convergence interval `|x|<1` for the differentiated series."
     ],
     "answer": "`1/(1-x)^2=sum_(n=1)^infinity n x^(n-1)` for `|x|<1`.",
     "check": "Operations stay inside the convergence interval."
@@ -53,7 +54,8 @@
     "setup": "Integrate the series for `1/(1+x)`.",
     "steps": [
       "Use `1/(1+x)=sum (-1)^n x^n`.",
-      "Integrate term by term from `0` to `x`."
+      "Integrate term by term from `0` to `x`.",
+      "Check endpoints separately after the termwise integration."
     ],
     "answer": "`x-x^2/2+x^3/3-x^4/4+...`, for `-1<x<=1`.",
     "check": "Endpoint `x=1` is added by a separate alternating check."
@@ -64,7 +66,8 @@
     "setup": "Use the next alternating sine-series term.",
     "steps": [
       "Approximation is `0.198666...`.",
-      "Error is at most `0.2^5/120`."
+      "The next omitted sine term has size `0.2^5/120`.",
+      "Because the sine series is alternating with decreasing term sizes here, the error is at most that next term."
     ],
     "answer": "About `0.198666...`, error less than `2.7e-6`.",
     "check": "The decimal has a tail bound."

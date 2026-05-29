@@ -26,11 +26,35 @@
     },
     {
       "type": "synthesis",
+      "anchor": "exr:vectors-line-from-points",
+      "difficulty": "medium",
+      "originality_signature": "vectors-line-two-points-incidence-check-original-2026-05-28",
+      "solution_anchor": "sol:vectors-line-from-points",
+      "prompt": "Write a parametric line through `A=(0,2,1)` and `B=(2,3,5)`, then test whether `(4,4,9)` lies on it."
+    },
+    {
+      "type": "synthesis",
       "anchor": "exr:vectors-plane-distance",
       "difficulty": "medium",
       "originality_signature": "vectors-plane-distance-original-2026-05-24",
       "solution_anchor": "sol:vectors-plane-distance",
       "prompt": "Find distance from `(0,0,0)` to plane `2x-y+2z=6`."
+    },
+    {
+      "type": "coordinate-conversion",
+      "anchor": "exr:vectors-cylindrical-conversion",
+      "difficulty": "routine",
+      "originality_signature": "vectors-cylindrical-rectangular-radius-check-original-2026-05-28",
+      "solution_anchor": "sol:vectors-cylindrical-conversion",
+      "prompt": "Convert cylindrical `(r,theta,z)=(6,pi/3,4)` to rectangular coordinates and check the horizontal radius."
+    },
+    {
+      "type": "surface-classification",
+      "anchor": "exr:vectors-standard-surface",
+      "difficulty": "medium",
+      "originality_signature": "vectors-standard-surface-trace-classification-original-2026-05-28",
+      "solution_anchor": "sol:vectors-standard-surface",
+      "prompt": "Identify `x^2+y^2-z^2=1` using signs and one trace."
     },
     {
       "type": "error-diagnosis",
@@ -58,9 +82,24 @@
       "solution": "Projection is `(a dot b)/(b dot b)b = 3<1,0,0>=<3,0,0>`."
     },
     {
+      "anchor": "sol:vectors-line-from-points",
+      "exercise_anchor": "exr:vectors-line-from-points",
+      "solution": "Direction `B-A=<2,1,4>`, so the line is `(x,y,z)=(0,2,1)+t<2,1,4>`. For `(4,4,9)`, the `x` coordinate gives `t=2`; then `y=4` and `z=9`, so the point lies on the line."
+    },
+    {
       "anchor": "sol:vectors-plane-distance",
       "exercise_anchor": "exr:vectors-plane-distance",
       "solution": "Distance is `| -6 |/sqrt(4+1+4)=6/3=2`."
+    },
+    {
+      "anchor": "sol:vectors-cylindrical-conversion",
+      "exercise_anchor": "exr:vectors-cylindrical-conversion",
+      "solution": "`x=6cos(pi/3)=3`, `y=6sin(pi/3)=3sqrt(3)`, and `z=4`. The check is `sqrt(x^2+y^2)=sqrt(9+27)=6`, matching the cylindrical radius."
+    },
+    {
+      "anchor": "sol:vectors-standard-surface",
+      "exercise_anchor": "exr:vectors-standard-surface",
+      "solution": "Two positive squared terms and one negative squared term equal `1`, so this is a hyperboloid of one sheet around the `z` axis. The trace `z=0` is the circle `x^2+y^2=1`."
     },
     {
       "anchor": "sol:vectors-cross-orientation-error",

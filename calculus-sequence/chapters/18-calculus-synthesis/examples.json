@@ -16,57 +16,86 @@
     "problem": "For temperature `T(x,y,z)`, decide whether to use `grad T`,\n`int_C T ds`, or `int_S grad T dot n dS`.",
     "setup": "Match each expression to the question it answers.",
     "steps": [
-      "Use `grad T` for direction and rate of steepest local temperature",
-      "Use `int_C T ds` for accumulated temperature-weighted length along a",
-      "Use `int_S grad T dot n dS` for net outward heat-flow tendency through a"
+      "Use `grad T` for direction and rate of steepest local temperature increase.",
+      "Use `int_C T ds` for accumulated temperature-weighted length along a path.",
+      "Use `int_S grad T dot n dS` for net outward heat-flow tendency through a surface in the gradient model."
     ],
     "answer": "The right tool depends on whether the problem asks for local\nchange, curve accumulation, or surface flux.",
     "check": "The units differ in the three answers, so they cannot be\ninterchangeable formulas."
   },
   {
     "id": "ex:synthesis-series-routing",
-    "problem": "Classify `sum (-1)^(n+1)n/(n^2+1)`.",
-    "setup": "Use alternating test and absolute test.",
+    "problem": "Classify `sum_(n=1)^infinity (-1)^(n+1)n/(n^2+1)`.",
+    "setup": "The signs alternate, but absolute convergence must be checked\nseparately.",
     "steps": [
-      "Alternating test gives convergence.",
-      "Absolute series compares to `sum 1/n` and diverges."
+      "Magnitudes `n/(n^2+1)` tend to `0` and are eventually decreasing, so the alternating series test gives convergence.",
+      "The absolute series behaves like `sum 1/n` by limit comparison: `lim (n/(n^2+1))/(1/n)=1`.",
+      "Since the harmonic series diverges, absolute convergence fails."
     ],
-    "answer": "Conditional convergence.",
-    "check": "Alternating convergence is not absolute convergence."
+    "answer": "The series converges conditionally.",
+    "check": "Alternating convergence was not mistaken for absolute convergence."
   },
   {
     "id": "ex:synthesis-coordinate-routing",
-    "problem": "Set up volume inside `x^2+y^2+z^2<=9` above `z=sqrt(x^2+y^2)`.",
-    "setup": "Use spherical coordinates.",
+    "problem": "Find the volume inside the sphere `x^2+y^2+z^2<=9` and above\nthe cone `z=sqrt(x^2+y^2)`.",
+    "setup": "The sphere and cone are simplest in spherical coordinates.",
     "steps": [
-      "`rho<=3`.",
-      "Above cone gives `0<=phi<=pi/4`.",
-      "Full rotation gives `0<=theta<=2pi`."
+      "The sphere is `rho<=3`.",
+      "The cone `z=r` becomes `phi=pi/4`; above the cone means `0<=phi<=pi/4`.",
+      "The full rotation gives `0<=theta<=2pi`.",
+      "Volume is `int_0^(2pi) int_0^(pi/4) int_0^3 rho^2 sin(phi) d rho d phi d theta`."
     ],
-    "answer": "`int_0^(2pi) int_0^(pi/4) int_0^3 rho^2 sin(phi) d rho d phi d theta`.",
-    "check": "Jacobian is part of coordinate routing."
+    "answer": "The setup is the main synthesis decision; evaluation gives\n`18pi(1-sqrt(2)/2)`.",
+    "check": "The Jacobian `rho^2 sin(phi)` belongs to the coordinate change,\nnot to the sphere itself."
+  },
+  {
+    "id": "ex:synthesis-optimization-accumulation",
+    "problem": "A rectangular field has one side on a straight river, so only\nthree sides need fencing. With `120` meters of fencing, maximize area and\nstate the accumulated quantity.",
+    "setup": "This is an optimization problem before it is an area formula\nproblem. Let `x` be each side perpendicular to the river and `y` the side\nparallel to the river.",
+    "steps": [
+      "Constraint: `2x+y=120`, so `y=120-2x`.",
+      "Area function: `A(x)=xy=x(120-2x)=120x-2x^2`.",
+      "Local change route: `A'(x)=120-4x`, so the critical point is `x=30`.",
+      "Then `y=60`, and `A''(x)=-4<0`, so this gives a maximum."
+    ],
+    "answer": "The maximum area is `30*60=1800` square meters.",
+    "check": "The derivative selects the dimensions; multiplication then gives\nthe accumulated area. The units are square meters, not meters."
   },
   {
     "id": "ex:synthesis-vector-theorem-selection",
-    "problem": "Choose a theorem for outward flux through a whole sphere.",
-    "setup": "Closed surface and flux identify divergence theorem.",
+    "problem": "A field is smooth on a solid ball. The task is outward flux\nthrough the whole sphere. Should the solution start with a direct surface\nintegral, Stokes's theorem, or the divergence theorem?",
+    "setup": "The object is a closed surface and the operation is outward flux.",
     "steps": [
-      "Reject Stokes because it is circulation around a boundary.",
-      "Use divergence theorem if field is smooth on the ball."
+      "Stokes's theorem is for circulation around a boundary curve, not outward flux through a closed surface.",
+      "A direct flux integral may work, but it requires a surface parametrization and normal.",
+      "The divergence theorem is designed for outward flux through a closed surface when the field is smooth on the enclosed solid."
     ],
-    "answer": "Start with divergence theorem.",
-    "check": "Closed surface is the decisive hypothesis."
+    "answer": "Start with the divergence theorem.",
+    "check": "The word \"closed\" is decisive; without it, divergence theorem\nrouting would fail."
+  },
+  {
+    "id": "ex:synthesis-orientation-repair",
+    "problem": "A positively oriented boundary of a plane region is required\nfor Green's theorem, but a curve is parametrized clockwise. What changes?",
+    "setup": "The object and theorem are still correct; only orientation is wrong.",
+    "steps": [
+      "Positive orientation in the plane means counterclockwise traversal.",
+      "A clockwise parametrization computes the negative of the positive circulation.",
+      "Either reverse the parametrization or multiply the clockwise integral by `-1`."
+    ],
+    "answer": "Keep Green's theorem only after correcting the orientation sign.",
+    "check": "Orientation affects circulation and flux signs, but not scalar\nmass or area integrals."
   },
   {
     "id": "ex:synthesis-differential-equation",
-    "problem": "Solve `dy/dt=0.4y`, `y(0)=5`.",
-    "setup": "Separate variables.",
+    "problem": "Solve the initial-value model `dy/dt=0.4y`, `y(0)=5`, and state\nwhat calculus idea is being used.",
+    "setup": "The equation is separable and says the instantaneous rate is\nproportional to the current amount.",
     "steps": [
-      "`dy/y=0.4dt`.",
-      "Integrate and exponentiate.",
-      "Use the initial condition."
+      "Separate: `dy/y=0.4 dt`.",
+      "Integrate: `ln|y|=0.4t+C`.",
+      "Exponentiate: `y=Ae^(0.4t)`.",
+      "Use `y(0)=5` to get `A=5`."
     ],
     "answer": "`y=5e^(0.4t)`.",
-    "check": "The derivative relation becomes an integral relation."
+    "check": "The derivative relation was converted into an accumulated\nintegral relation before solving."
   }
 ]

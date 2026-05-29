@@ -17,6 +17,14 @@
       "prompt": "Which coordinates fit a ball centered at the origin, and why?"
     },
     {
+      "type": "series-routing",
+      "anchor": "exr:synthesis-power-series-endpoints",
+      "difficulty": "medium",
+      "originality_signature": "calculus-ch18-power-series-radius-endpoint-routing",
+      "solution_anchor": "sol:synthesis-power-series-endpoints",
+      "prompt": "For a power series centered at `2`, explain why finding the radius is not enough to finish the convergence question."
+    },
+    {
       "type": "method-selection",
       "anchor": "exr:synthesis-vector-field-choice",
       "difficulty": "medium",
@@ -25,12 +33,28 @@
       "prompt": "Choose between Green, Stokes, and divergence for circulation around a closed plane curve."
     },
     {
+      "type": "mixed-modeling",
+      "anchor": "exr:synthesis-optimization-units",
+      "difficulty": "medium",
+      "originality_signature": "calculus-ch18-optimization-then-units-check",
+      "solution_anchor": "sol:synthesis-optimization-units",
+      "prompt": "A box volume model has `V(x)=x(10-2x)(8-2x)`. State the object, operation, derivative target, and one units check."
+    },
+    {
       "type": "verification",
       "anchor": "exr:synthesis-units-check",
       "difficulty": "medium",
       "originality_signature": "calculus-ch18-units-check",
       "solution_anchor": "sol:synthesis-units-check",
       "prompt": "If force is in newtons and distance in meters, what unit should a work integral return?"
+    },
+    {
+      "type": "theorem-routing",
+      "anchor": "exr:synthesis-surface-flux-route",
+      "difficulty": "challenge",
+      "originality_signature": "calculus-ch18-closed-surface-flux-routing",
+      "solution_anchor": "sol:synthesis-surface-flux-route",
+      "prompt": "A vector field is smooth on a solid cylinder. The task is outward flux through the entire boundary. Choose a route and name the hypotheses."
     },
     {
       "type": "error-diagnosis",
@@ -45,27 +69,42 @@
     {
       "anchor": "sol:synthesis-object-operation",
       "exercise_anchor": "exr:synthesis-object-operation",
-      "solution": "Object: scalar density on a planar region. Operation: accumulation. Use a double integral `int_int_R rho dA`."
+      "solution": "Object: scalar density on a planar region. Operation: accumulation over area. Use a double integral `int_int_R rho dA`, with bounds coming from the region and units equal to density units times square length."
     },
     {
       "anchor": "sol:synthesis-coordinate-choice",
       "exercise_anchor": "exr:synthesis-coordinate-choice",
-      "solution": "Spherical coordinates fit because the boundary is `rho=constant` and the volume element matches radial symmetry."
+      "solution": "Spherical coordinates fit because the boundary is `rho=constant` and the volume element `rho^2 sin(phi)d rho d phi d theta` matches radial symmetry. Rectangular coordinates may work, but they make the ball boundary harder to express."
+    },
+    {
+      "anchor": "sol:synthesis-power-series-endpoints",
+      "exercise_anchor": "exr:synthesis-power-series-endpoints",
+      "solution": "The radius gives an open interval around the center, here `(2-R,2+R)`. Endpoint behavior is not decided by the radius test and must be checked separately, often by comparison, alternating, or known-series tests after substituting each endpoint."
     },
     {
       "anchor": "sol:synthesis-vector-field-choice",
       "exercise_anchor": "exr:synthesis-vector-field-choice",
-      "solution": "Green theorem is the natural plane-region route when the curve is simple, closed, positively oriented, and the field is smooth on the region."
+      "solution": "Green theorem is the natural plane-region route when the curve is simple, closed, positively oriented, and the field is smooth on the enclosed region. Stokes is the space-boundary generalization, and divergence is for closed-surface flux, not plane circulation."
+    },
+    {
+      "anchor": "sol:synthesis-optimization-units",
+      "exercise_anchor": "exr:synthesis-optimization-units",
+      "solution": "The object is a one-variable volume function after geometric constraints have been substituted. The operation is optimization, so compute `V'(x)` and solve critical-point candidates in the valid domain. A final answer should have cubic units; reporting meters would signal that the area/volume object was misread."
     },
     {
       "anchor": "sol:synthesis-units-check",
       "exercise_anchor": "exr:synthesis-units-check",
-      "solution": "Newton-meters, also called joules. A different unit indicates a modeling or differential error."
+      "solution": "A work integral returns newton-meters, also called joules. The differential contributes meters and the force contributes newtons, so any answer with only newtons or meters indicates a modeling or differential error."
+    },
+    {
+      "anchor": "sol:synthesis-surface-flux-route",
+      "exercise_anchor": "exr:synthesis-surface-flux-route",
+      "solution": "Use the divergence theorem because the operation is outward flux through an entire closed boundary. Hypotheses: the cylinder boundary is closed and outward oriented, the field is smooth on the solid and boundary, and the region is the solid cylinder enclosed by the surface."
     },
     {
       "anchor": "sol:synthesis-formula-label-error",
       "exercise_anchor": "exr:synthesis-formula-label-error",
-      "solution": "Vector field is only the object. The operation decides among work, circulation, flux, divergence, curl, or potential methods."
+      "solution": "Vector field is only the object. The operation decides among work along a curve, circulation around a boundary, flux through a surface, divergence at a point, curl at a point, or potential/path-independence methods. The solution must state the operation and hypotheses before choosing a formula."
     }
   ]
 }

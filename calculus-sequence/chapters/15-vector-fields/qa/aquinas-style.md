@@ -1,6 +1,6 @@
 # Aquinas Style Scorecard
 
-score: 18/20
+score: 19/20
 
 - question form: explicit opening question about vector fields as functions,
   motion rules, and local measurements.
@@ -15,3 +15,5 @@ score: 18/20
 - voice: impersonal mathematical exposition.
 - term control: vector field, flow line, gradient field, conservative field,
   divergence, curl, source, sink, and rotation are distinguished.
+- remediation: added field-pattern table, flow-line solution, punctured-region
+  conservative warning, divergence/curl contrast, and source-scope note

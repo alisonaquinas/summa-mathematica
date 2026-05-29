@@ -5,14 +5,44 @@
       "id": "def:calculus-sequence-calculus-synthesis-map",
       "deps": [
         "def:calculus-sequence-derivative-at-a-point",
+        "def:calculus-sequence-linearization",
+        "def:calculus-sequence-critical-number",
         "def:calculus-sequence-definite-integral",
+        "def:calculus-sequence-integral-techniques",
+        "def:calculus-sequence-convergence-test",
+        "def:calculus-sequence-power-series",
+        "def:calculus-sequence-parametric-and-polar",
+        "def:calculus-sequence-vectors-and-space",
         "def:calculus-sequence-gradient",
+        "def:calculus-sequence-multiple-integrals",
+        "def:calculus-sequence-vector-field",
         "def:calculus-sequence-line-integral-vector",
-        "def:calculus-sequence-flux-integral"
+        "def:calculus-sequence-line-integral-scalar",
+        "def:calculus-sequence-flux-integral",
+        "def:calculus-sequence-surface-integral-scalar"
       ]
     },
     {
       "id": "def:calculus-sequence-calculus-synthesis",
+      "deps": [
+        "def:calculus-sequence-calculus-synthesis-map"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-verification-ladder",
+      "deps": [
+        "def:calculus-sequence-calculus-synthesis-map"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-theorem-routing",
+      "deps": [
+        "def:calculus-sequence-calculus-synthesis-map",
+        "def:calculus-sequence-vector-field"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-differential-equation-diagnostic",
       "deps": [
         "def:calculus-sequence-calculus-synthesis-map"
       ]
@@ -22,20 +52,37 @@
     {
       "id": "thm:calculus-sequence-calculus-synthesis-test",
       "deps": [
-        "def:calculus-sequence-calculus-synthesis-map"
+        "def:calculus-sequence-calculus-synthesis-map",
+        "def:calculus-sequence-theorem-routing",
+        "def:calculus-sequence-verification-ladder",
+        "def:calculus-sequence-differential-equation-diagnostic"
       ]
     }
   ],
   "exports": [
     "def:calculus-sequence-calculus-synthesis",
     "def:calculus-sequence-calculus-synthesis-map",
+    "def:calculus-sequence-theorem-routing",
+    "def:calculus-sequence-verification-ladder",
+    "def:calculus-sequence-differential-equation-diagnostic",
     "thm:calculus-sequence-calculus-synthesis-test"
   ],
   "dependencies": [
     "def:calculus-sequence-derivative-at-a-point",
+    "def:calculus-sequence-linearization",
+    "def:calculus-sequence-critical-number",
     "def:calculus-sequence-definite-integral",
+    "def:calculus-sequence-integral-techniques",
+    "def:calculus-sequence-convergence-test",
+    "def:calculus-sequence-power-series",
+    "def:calculus-sequence-parametric-and-polar",
+    "def:calculus-sequence-vectors-and-space",
     "def:calculus-sequence-gradient",
+    "def:calculus-sequence-multiple-integrals",
+    "def:calculus-sequence-vector-field",
     "def:calculus-sequence-line-integral-vector",
-    "def:calculus-sequence-flux-integral"
+    "def:calculus-sequence-line-integral-scalar",
+    "def:calculus-sequence-flux-integral",
+    "def:calculus-sequence-surface-integral-scalar"
   ]
 }

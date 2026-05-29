@@ -12,6 +12,31 @@
     "check": "The slope calculation uses the parameter derivative only after\nchecking $dx/dt\\ne0$."
   },
   {
+    "id": "ex:parametric-polar-velocity-acceleration-curvature",
+    "problem": "For $\\mathbf r(t)=\\langle t,t^2\\rangle$ at $t=1$, find the\nvelocity, acceleration, speed, and curvature.",
+    "setup": "Differentiate the vector-valued function component by component.",
+    "steps": [
+      "$\\mathbf v(t)=\\langle1,2t\\rangle$, so $\\mathbf v(1)=\\langle1,2\\rangle$.",
+      "$\\mathbf a(t)=\\langle0,2\\rangle$, so $\\mathbf a(1)=\\langle0,2\\rangle$.",
+      "Speed at $t=1$ is $\\sqrt{1^2+2^2}=\\sqrt5$.",
+      "Curvature is $\\kappa(1)=|1\\cdot2-(2)(0)|/(1+4)^{3/2}=2/(5\\sqrt5)$."
+    ],
+    "answer": "The tangent points in direction $\\langle1,2\\rangle$, speed is\n$\\sqrt5$, acceleration is upward, and curvature is $2/(5\\sqrt5)$.",
+    "check": "The tangent is read from velocity, while acceleration records\nchange in velocity; they answer different geometry questions."
+  },
+  {
+    "id": "ex:parametric-polar-arc-length-evaluation",
+    "problem": "Find the length of $\\mathbf r(t)=\\langle3t,4t\\rangle$ for\n$0\\le t\\le2$.",
+    "setup": "Use speed before integrating length.",
+    "steps": [
+      "$\\mathbf r'(t)=\\langle3,4\\rangle$.",
+      "Speed is $\\sqrt{3^2+4^2}=5$.",
+      "Length is $\\int_0^2 5\\,dt=10$."
+    ],
+    "answer": "The curve segment has length $10$.",
+    "check": "The image is the straight segment from $(0,0)$ to $(6,8)$, whose\ndistance is also $\\sqrt{6^2+8^2}=10$."
+  },
+  {
     "id": "ex:parametric-polar-slope-tangent",
     "problem": "For $r=2\\cos\\theta$, find the slope at $\\theta=\\pi/4$ and\nidentify the curve.",
     "setup": "Here $r'= -2\\sin\\theta$. The equation is also\n$r^2=2r\\cos\\theta$, so $x^2+y^2=2x$, a circle centered at $(1,0)$.",
@@ -22,6 +47,18 @@
     ],
     "answer": "The tangent slope is $0$, so the tangent is horizontal.",
     "check": "The Cartesian circle confirms the point is the top of the circle,\nbut the slope was obtained from the polar representation."
+  },
+  {
+    "id": "ex:parametric-polar-polar-arc-length",
+    "problem": "Set up and evaluate the arclength of $r=2$ from\n$0\\le\\theta\\le\\pi/2$.",
+    "setup": "Here $r'=0$, so the polar speed factor is\n$\\sqrt{r^2+(r')^2}=2$.",
+    "steps": [
+      "Use $L=\\int_0^{\\pi/2}\\sqrt{2^2+0^2}\\,d\\theta$.",
+      "This becomes $\\int_0^{\\pi/2}2\\,d\\theta$.",
+      "The value is $\\pi$."
+    ],
+    "answer": "The quarter-circle has arclength $\\pi$.",
+    "check": "A circle of radius $2$ has circumference $4\\pi$, so one quarter\nhas length $\\pi$."
   },
   {
     "id": "ex:parametric-polar-one-loop-area",

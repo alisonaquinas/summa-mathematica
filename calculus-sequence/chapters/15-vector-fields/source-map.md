@@ -8,4 +8,9 @@
   interpretation, scalar functions versus vector fields, gradient fields,
   conservative fields, potential functions, path independence, divergence,
   curl, source/sink intuition, rotation intuition, and field modeling.
+- Boundary supplement role: theorem routing and field interpretation are part
+  of this chapter's teaching burden at first-course depth. The chapter now
+  samples field-pattern tables, flow-line equations, region-with-hole
+  cautions, and divergence/curl contrast. Full differential-forms treatment is
+  intentionally excluded.
 - Rights status: repository-owned synthesis; no restricted prose copied.

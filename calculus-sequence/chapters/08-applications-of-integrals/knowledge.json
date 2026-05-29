@@ -18,6 +18,18 @@
       ]
     },
     {
+      "id": "def:calculus-sequence-arc-length-surface-area-model",
+      "deps": [
+        "def:calculus-sequence-integral-application-model"
+      ]
+    },
+    {
+      "id": "def:calculus-sequence-average-value-model",
+      "deps": [
+        "def:calculus-sequence-integral-application-model"
+      ]
+    },
+    {
       "id": "def:calculus-sequence-physical-accumulation",
       "deps": [
         "def:calculus-sequence-integral-application-model"
@@ -30,6 +42,8 @@
       "deps": [
         "def:calculus-sequence-integral-application-model",
         "def:calculus-sequence-volume-model",
+        "def:calculus-sequence-arc-length-surface-area-model",
+        "def:calculus-sequence-average-value-model",
         "def:calculus-sequence-physical-accumulation"
       ]
     }
@@ -38,6 +52,8 @@
     "def:calculus-sequence-applications-of-integrals",
     "def:calculus-sequence-integral-application-model",
     "def:calculus-sequence-volume-model",
+    "def:calculus-sequence-arc-length-surface-area-model",
+    "def:calculus-sequence-average-value-model",
     "def:calculus-sequence-physical-accumulation",
     "thm:calculus-sequence-applications-of-integrals-test"
   ],

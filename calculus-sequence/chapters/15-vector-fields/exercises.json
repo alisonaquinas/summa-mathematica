@@ -9,6 +9,14 @@
       "prompt": "Describe the field `F=<x,y>` qualitatively."
     },
     {
+      "type": "field-table",
+      "anchor": "exr:vector-field-pattern-table",
+      "difficulty": "routine",
+      "originality_signature": "calculus-ch15-field-pattern-table-source-sink-rotation",
+      "solution_anchor": "sol:vector-field-pattern-table",
+      "prompt": "Fill a source/rotation description for `F=<x,-y>` using divergence and plane curl."
+    },
+    {
       "type": "conservative-field",
       "anchor": "exr:conservative-potential-test",
       "difficulty": "medium",
@@ -33,6 +41,14 @@
       "prompt": "For velocity field `F=<1,0>`, describe flow lines."
     },
     {
+      "type": "flow-equation",
+      "anchor": "exr:flow-equation-exponential",
+      "difficulty": "medium",
+      "originality_signature": "calculus-ch15-flow-line-exponential-setup",
+      "solution_anchor": "sol:flow-equation-exponential",
+      "prompt": "For velocity field `F=<1,2y>`, set up and solve the flow-line equations."
+    },
+    {
       "type": "modeling",
       "anchor": "exr:field-model-drain",
       "difficulty": "challenge",
@@ -47,13 +63,26 @@
       "originality_signature": "calculus-ch15-conservative-region-error",
       "solution_anchor": "sol:conservative-region-error",
       "prompt": "Why can mixed partial equality fail to prove conservative behavior on a punctured plane?"
+    },
+    {
+      "type": "region-hole",
+      "anchor": "exr:punctured-plane-circulation",
+      "difficulty": "challenge",
+      "originality_signature": "calculus-ch15-punctured-region-nonzero-circulation",
+      "solution_anchor": "sol:punctured-plane-circulation",
+      "prompt": "For `F=<-y/(x^2+y^2),x/(x^2+y^2)>`, explain why zero local curl away from the origin is not enough to prove conservative behavior on the punctured plane."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:vector-field-sketch",
       "exercise_anchor": "exr:vector-field-sketch",
-      "solution": "Vectors point radially outward from the origin and grow in magnitude with distance."
+      "solution": "Vectors point radially outward from the origin and grow in magnitude with distance. The divergence is `2`, so the field has source behavior, while plane curl is `0`, so it has no local rotation."
+    },
+    {
+      "anchor": "sol:vector-field-pattern-table",
+      "exercise_anchor": "exr:vector-field-pattern-table",
+      "solution": "For `F=<x,-y>`, divergence is `partial_x x + partial_y(-y)=1-1=0`. Plane curl is `partial_x(-y)-partial_y x=0-0=0`. The field stretches away from the `y` axis in the horizontal direction and toward the `x` axis vertically, but it is not a source/sink or rotation field by these local tests."
     },
     {
       "anchor": "sol:conservative-potential-test",
@@ -68,7 +97,12 @@
     {
       "anchor": "sol:flow-equation-interpret",
       "exercise_anchor": "exr:flow-equation-interpret",
-      "solution": "Flow lines are horizontal lines moving in the positive `x` direction at constant speed."
+      "solution": "Flow lines satisfy `x'(t)=1` and `y'(t)=0`, so `x=t+C_1` and `y=C_2`. They are horizontal lines moving in the positive `x` direction at constant speed."
+    },
+    {
+      "anchor": "sol:flow-equation-exponential",
+      "exercise_anchor": "exr:flow-equation-exponential",
+      "solution": "A flow line satisfies `x'(t)=1` and `y'(t)=2y(t)`. Thus `x=t+C_1` and `y=C_2e^(2t)`. Eliminating `t` gives `y=Ke^(2x)`, with constants determined by the starting point."
     },
     {
       "anchor": "sol:field-model-drain",
@@ -79,6 +113,11 @@
       "anchor": "sol:conservative-region-error",
       "exercise_anchor": "exr:conservative-region-error",
       "solution": "The domain may not be simply connected; circulation around the hole can be nonzero even when local curl vanishes away from the singularity."
+    },
+    {
+      "anchor": "sol:punctured-plane-circulation",
+      "exercise_anchor": "exr:punctured-plane-circulation",
+      "solution": "The origin is removed, so the region has a hole. Around the unit circle `r(t)=<cos t,sin t>`, the field is `<-sin t,cos t>` and `r'(t)=<-sin t,cos t>`, so `F dot r'=1`. The closed circulation is `2pi`, which rules out a global potential on the punctured plane."
     }
   ]
 }

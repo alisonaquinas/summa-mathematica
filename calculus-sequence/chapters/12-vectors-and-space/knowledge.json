@@ -7,29 +7,62 @@
     },
     {
       "id": "def:dot-product-projection",
-      "deps": []
+      "deps": [
+        "def:calculus-sequence-vectors-and-space"
+      ]
     },
     {
       "id": "def:cross-product",
-      "deps": []
+      "deps": [
+        "def:calculus-sequence-vectors-and-space"
+      ]
     },
     {
       "id": "def:line-in-space",
-      "deps": []
+      "deps": [
+        "def:calculus-sequence-vectors-and-space"
+      ]
     },
     {
       "id": "def:plane-in-space",
-      "deps": []
+      "deps": [
+        "def:cross-product"
+      ]
+    },
+    {
+      "id": "def:coordinate-system-conversion",
+      "deps": [
+        "def:calculus-sequence-vectors-and-space"
+      ]
+    },
+    {
+      "id": "def:standard-surface-recognition",
+      "deps": [
+        "def:coordinate-system-conversion"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:calculus-sequence-vectors-and-space-test",
-      "deps": []
+      "deps": [
+        "def:dot-product-projection",
+        "def:cross-product",
+        "def:line-in-space",
+        "def:plane-in-space",
+        "def:coordinate-system-conversion",
+        "def:standard-surface-recognition"
+      ]
     }
   ],
   "exports": [
     "def:calculus-sequence-vectors-and-space",
+    "def:dot-product-projection",
+    "def:cross-product",
+    "def:line-in-space",
+    "def:plane-in-space",
+    "def:coordinate-system-conversion",
+    "def:standard-surface-recognition",
     "thm:calculus-sequence-vectors-and-space-test"
   ],
   "dependencies": [

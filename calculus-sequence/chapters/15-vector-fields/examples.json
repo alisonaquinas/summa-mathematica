@@ -13,6 +13,18 @@
     "check": "Direction, magnitude, divergence, and curl all agree with the\noutward-source interpretation."
   },
   {
+    "id": "ex:flow-line-setup",
+    "problem": "Find flow lines for `F(x,y)=<1,y>`.",
+    "setup": "A flow line `r(t)=<x(t),y(t)>` must satisfy `x'(t)=1` and\n`y'(t)=y(t)`.",
+    "steps": [
+      "Integrate `x'(t)=1` to get `x=t+C_1`.",
+      "Solve `y'(t)=y(t)` to get `y=C_2e^t`.",
+      "Since `t=x-C_1`, the path relation is `y=Ke^x` for a constant `K`."
+    ],
+    "answer": "Flow lines are exponential curves `y=Ke^x`, traced to the right\nas time increases.",
+    "check": "The vertical velocity grows in proportion to the current height,\nwhile horizontal velocity stays constant."
+  },
+  {
     "id": "ex:conservative-potential",
     "problem": "Decide whether `F(x,y)=<2xy,x^2+3y^2>` is conservative on the\nplane, and find a potential if it is.",
     "setup": "Compare cross partials, then integrate one component.",
@@ -27,6 +39,19 @@
     "check": "`grad f=<2xy,x^2+3y^2>`, matching the field."
   },
   {
+    "id": "ex:punctured-plane-circulation",
+    "problem": "Let `F(x,y)=<-y/(x^2+y^2), x/(x^2+y^2)>` on the punctured plane\n`R^2\\{(0,0)}`. Explain why local curl tests do not prove a potential.",
+    "setup": "The field is undefined at the origin, so the region has a hole.",
+    "steps": [
+      "Away from the origin, direct differentiation gives `Q_x-P_y=0`.",
+      "On the unit circle `r(t)=<cos t,sin t>`, `0<=t<=2pi`, the field equals `<-sin t,cos t>`.",
+      "Also `r'(t)=<-sin t,cos t>`, so `F dot r'(t)=1`.",
+      "The circulation is `int_0^(2pi) 1 dt=2pi`, not zero."
+    ],
+    "answer": "The field is locally curl-free away from the origin but is not\nconservative on the punctured plane.",
+    "check": "Nonzero circulation around a closed curve rules out\npath-independence on that region."
+  },
+  {
     "id": "ex:wind-field-model",
     "problem": "A simple wind model near a flat sensor is\n`W(x,y)=<4-y,1+x>`. Interpret the constant, shear, and rotation features.",
     "setup": "Separate base motion from position-dependent change.",
@@ -38,5 +63,17 @@
     ],
     "answer": "The model has no local source or sink, but it has positive local\nrotation superimposed on steady drift.",
     "check": "The divergence and curl support the physical interpretation."
+  },
+  {
+    "id": "ex:divergence-curl-contrast",
+    "problem": "Compare `F=<x,y>` and `G=<-y,x>` at the level of source and\nrotation.",
+    "setup": "Compute `div` and plane curl for each field, then interpret.",
+    "steps": [
+      "For `F`, `div F=1+1=2` and curl is `0-0=0`.",
+      "For `G`, `div G=0+0=0` and curl is `1-(-1)=2`.",
+      "`F` spreads outward without local rotation; `G` rotates without local source or sink."
+    ],
+    "answer": "Equal-looking arrow magnitudes can mean different local behavior:\nsource for `F`, circulation for `G`.",
+    "check": "The computations match the table: radial outward fields and\nrotational fields have different local measurements."
   }
 ]

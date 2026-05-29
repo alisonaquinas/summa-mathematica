@@ -96,32 +96,58 @@ The canonical examples are c_0, l^p, L^p, C(K), shifts, diagonal operators, mult
 > [!example] Hilbert Spaces canonical example {#ex:03-hilbert-spaces-canonical}
 > **Problem.** L^2 projection onto constants is the mean-value operator.
 >
-> **Solution.**
-> 1. Name the space and topology.
-> 2. Check each theorem hypothesis.
-> 3. Compute the decisive bound, limit, spectrum, or test functional.
+> **Setup.** Work in `L^2[0,1]`. Let `M` be the closed one-dimensional subspace of constant functions.
 >
-> **Check.** The example is classified by hypotheses, not by analogy.
+> **Steps.**
+> 1. Write a candidate projection as `Pf=c`, because every vector in `M` is constant.
+> 2. Impose orthogonality to `M`: for every constant `d`, `0=<f-c,d>=d integral_0^1 (f(t)-c) dt`.
+> 3. Since `d` is arbitrary and the interval has measure one, solve `c=integral_0^1 f(t) dt`.
+>
+> **Answer.** The projection is `Pf=(integral_0^1 f(t) dt) 1`. The error `f-Pf` is orthogonal to constants because its integral is zero.
+>
+> **Check.** The computation uses closedness of constants and the Hilbert inner product, not pointwise minimization.
 
 > [!example] Hilbert Spaces contrast {#ex:03-hilbert-spaces-contrast}
 > **Problem.** In l^2, e_n is weakly null but not norm null.
 >
-> **Solution.**
-> 1. Identify the tempting finite-dimensional conclusion.
-> 2. Use the stated infinite-dimensional model.
-> 3. Compute the property that blocks the shortcut.
+> **Setup.** Use the Riesz identification `(l^2)^*=l^2`, so weak convergence is tested against fixed `y in l^2`.
 >
-> **Check.** The contrast prevents false transfer from matrices.
+> **Steps.**
+> 1. For a fixed `y=(y_k)`, compute `<e_n,y>=y_n`.
+> 2. Every `l^2` sequence has coordinates tending to zero, so `y_n -> 0`.
+> 3. Norm convergence fails because `||e_n-0||_2=1` for every `n`.
+>
+> **Answer.** `e_n -> 0` weakly in `l^2`, but not in norm.
+>
+> **Check.** Weak tests freeze the functional first; they do not allow `y=e_n` to vary with `n`.
 
 > [!example] Hilbert Spaces operator model {#ex:03-hilbert-spaces-operator}
-> **Problem.** Riesz represents bounded Hilbert functionals by vectors.
+> **Problem.** Represent `F(f)=integral_0^1 f(t)t dt` as an inner product on `L^2[0,1]`.
 >
-> **Solution.**
-> 1. Classify the operator or sequence.
-> 2. State the computation that decides the classification.
-> 3. Record the theorem that becomes available.
+> **Setup.** Use the real Hilbert inner product `<f,g>=integral_0^1 f(t)g(t) dt`.
 >
-> **Check.** The model makes the theorem usable.
+> **Steps.**
+> 1. Bound the functional: `|F(f)|<=||f||_2 ||t||_2` by Cauchy-Schwarz.
+> 2. Compute `||t||_2=(integral_0^1 t^2 dt)^(1/2)=1/sqrt(3)`.
+> 3. Choose representer `g(t)=t`, so `F(f)=<f,g>`.
+>
+> **Answer.** Riesz representer is `g=t`, and `||F||=||g||_2=1/sqrt(3)`.
+>
+> **Check.** The norm equality comes from Hilbert Riesz; the bound alone only gives `||F||<=1/sqrt(3)`.
+
+> [!example] Hilbert Spaces closure diagnostic {#ex:03-hilbert-spaces-closure}
+> **Problem.** Show why closedness is necessary by using polynomials inside `L^2[0,1]`.
+>
+> **Setup.** Let `P` be the subspace of polynomial functions in `L^2[0,1]`.
+>
+> **Steps.**
+> 1. `P` is dense in `L^2[0,1]`, so for many non-polynomial `f`, `dist(f,P)=0`.
+> 2. If `f` is not equal a.e. to a polynomial, then no element of `P` equals `f`.
+> 3. Therefore distance zero is not attained, so a nearest point in `P` need not exist.
+>
+> **Answer.** Projection theorem cannot apply to dense nonclosed subspaces.
+>
+> **Check.** Completeness of the ambient Hilbert space is not enough; the subspace must be closed.
 
 ## Practice
 

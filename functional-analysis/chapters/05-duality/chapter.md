@@ -93,34 +93,60 @@ The canonical examples are c_0, l^p, L^p, C(K), shifts, diagonal operators, mult
 ## Worked Examples
 
 > [!example] Duality canonical example {#ex:05-duality-canonical}
-> **Problem.** Point evaluation is bounded on C(K) with the sup norm.
+> **Problem.** Compute the norm of point evaluation on `C(K)`.
 >
-> **Solution.**
-> 1. Name the space and topology.
-> 2. Check each theorem hypothesis.
-> 3. Compute the decisive bound, limit, spectrum, or test functional.
+> **Setup.** Fix `t0 in K` and define `delta_t0(f)=f(t0)` on `C(K)` with the sup norm.
 >
-> **Check.** The example is classified by hypotheses, not by analogy.
+> **Steps.**
+> 1. Bound the functional: `|delta_t0(f)|=|f(t0)|<=||f||_infty`.
+> 2. Test on the constant function `1`, where `||1||_infty=1` and `delta_t0(1)=1`.
+> 3. Combine upper and lower bounds to identify the exact dual norm.
+>
+> **Answer.** `delta_t0` is bounded and `||delta_t0||=1`.
+>
+> **Check.** The proof uses the sup norm. Point evaluation need not be bounded for every function-space norm.
 
 > [!example] Duality contrast {#ex:05-duality-contrast}
-> **Problem.** For 1<p<infinity, l^p duality pairs with l^q.
+> **Problem.** Use Holder to build a functional on `l^p`.
 >
-> **Solution.**
-> 1. Identify the tempting finite-dimensional conclusion.
-> 2. Use the stated infinite-dimensional model.
-> 3. Compute the property that blocks the shortcut.
+> **Setup.** Let `1<p<infinity`, `1/p+1/q=1`, and fix `y in l^q`. Define `F_y(x)=sum x_n y_n`.
 >
-> **Check.** The contrast prevents false transfer from matrices.
+> **Steps.**
+> 1. Holder gives `|F_y(x)|<=||x||_p ||y||_q`, so `F_y` is bounded and `||F_y||<=||y||_q`.
+> 2. For nonzero `y`, choose `x_n=sgn(y_n)|y_n|^(q-1) / ||y||_q^(q-1)`.
+> 3. This `x` has `||x||_p=1` and gives `F_y(x)=||y||_q`, proving the reverse inequality.
+>
+> **Answer.** `||F_y||=||y||_q`, and the pairing embeds `l^q` isometrically into `(l^p)^*`.
+>
+> **Check.** Full representation of all functionals needs a theorem; this computation proves the norm for represented functionals.
 
 > [!example] Duality operator model {#ex:05-duality-operator}
-> **Problem.** c_0 has dual l^1, while l^infty has a larger dual than l^1.
+> **Problem.** Show why `c_0` is not reflexive using the canonical embedding.
 >
-> **Solution.**
-> 1. Classify the operator or sequence.
-> 2. State the computation that decides the classification.
-> 3. Record the theorem that becomes available.
+> **Setup.** Use `c_0^*=l^1` and `(l^1)^*=l^infty`.
 >
-> **Check.** The model makes the theorem usable.
+> **Steps.**
+> 1. The canonical map `J:c_0 -> c_0**` sends `x` to evaluation on `l^1`: `Jx(a)=sum a_n x_n`.
+> 2. Under `c_0**=l^infty`, this identifies `Jx` with the same bounded sequence `x`.
+> 3. The constant sequence `(1,1,...)` lies in `l^infty` but not in `c_0`, so `J` is not onto.
+>
+> **Answer.** `c_0` is not reflexive.
+>
+> **Check.** Isometry of the canonical embedding is not reflexivity; surjectivity is the missing condition.
+
+> [!example] Duality endpoint table {#ex:05-duality-endpoint-table}
+> **Problem.** Classify common sequence-space dual and reflexivity facts.
+>
+> **Setup.** Use this as a diagnostic before applying weak compactness or reflexivity theorems.
+>
+> **Steps.**
+> 1. `1<p<infinity`: `(l^p)^*=l^q` and `l^p` is reflexive.
+> 2. `l^1`: dual is `l^infty`, but `l^1` is not reflexive.
+> 3. `c_0`: dual is `l^1`, bidual is `l^infty`, so not reflexive.
+>
+> **Answer.** Reflexivity is stable in the middle `l^p` range, but fails at `l^1`, `c_0`, and `l^infty`.
+>
+> **Check.** The table is a theorem-selection guard, not a substitute for representation proofs.
 
 ## Practice
 

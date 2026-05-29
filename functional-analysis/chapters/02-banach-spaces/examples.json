@@ -3,39 +3,39 @@
     "id": "ex:02-banach-spaces-c0",
     "title": "c_0 is Banach",
     "problem": "Prove c_0 is closed in l^infty.",
-    "setup": "Name the space, topology, and hypotheses before computing.",
+    "setup": "Work inside l^infty with the sup norm and use the closed-subspace criterion.",
     "steps": [
-      "Let x^k in c_0 converge uniformly to x.",
-      "Choose k close to x, then use the tail of x^k.",
-      "The triangle inequality makes the tail of x small."
+      "Let x^k in c_0 converge uniformly to x in l^infty, so ||x-x^k||_infty can be made small.",
+      "Choose k with ||x-x^k||_infty<epsilon/2, then choose N so |x^k_n|<epsilon/2 for n>N.",
+      "For n>N, use |x_n|<=|x_n-x^k_n|+|x^k_n|<epsilon to prove x has zero tail."
     ],
-    "answer": "The triangle inequality makes the tail of x small.",
+    "answer": "The uniform limit x lies in c_0, so c_0 is closed in l^infty and therefore Banach.",
     "check": "Closed subspace plus Banach ambient space gives completeness."
   },
   {
     "id": "ex:02-banach-spaces-polynomials",
     "title": "Incomplete polynomial space",
     "problem": "Explain why polynomial space with sup norm is incomplete.",
-    "setup": "Name the space, topology, and hypotheses before computing.",
+    "setup": "Use the sup norm on polynomial functions as a subspace of C[0,1].",
     "steps": [
-      "Uniform limits of polynomials may be non-polynomial continuous functions.",
-      "Such limits lie in C[0,1].",
-      "They do not lie in the polynomial subspace."
+      "By polynomial approximation, polynomial sequences can converge uniformly to continuous functions.",
+      "Choose a continuous function that is not itself a polynomial, such as |t-1/2|.",
+      "A uniformly convergent polynomial sequence with this limit is Cauchy in the polynomial normed space but has no polynomial limit there."
     ],
-    "answer": "They do not lie in the polynomial subspace.",
+    "answer": "The polynomial space is incomplete because its completion contains non-polynomial continuous functions.",
     "check": "The completion is larger than the starting space."
   },
   {
     "id": "ex:02-banach-spaces-fixed-point",
     "title": "Contraction proof",
     "problem": "Explain the Picard proof for a contraction.",
-    "setup": "Name the space, topology, and hypotheses before computing.",
+    "setup": "Let T be a contraction on a complete metric space and iterate x_{n+1}=T x_n.",
     "steps": [
-      "Successive distances shrink geometrically.",
-      "The orbit is Cauchy.",
-      "Completeness gives the unique fixed point."
+      "Use d(x_{n+1},x_n)<=q^n d(x_1,x_0) with q<1 to get a geometric tail estimate.",
+      "The estimate makes (x_n) Cauchy because distances between late iterates are bounded by a geometric tail.",
+      "Completeness gives a limit x, and continuity of T gives T x=x."
     ],
-    "answer": "Completeness gives the unique fixed point.",
+    "answer": "The Picard orbit converges to a fixed point; uniqueness follows because d(x,y)=d(Tx,Ty)<=q d(x,y).",
     "check": "Completeness is used at the limit step."
   }
 ]

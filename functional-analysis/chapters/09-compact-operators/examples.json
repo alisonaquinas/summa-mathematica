@@ -1,41 +1,50 @@
 [
   {
     "id": "ex:09-compact-operators-canonical",
-    "title": "Compact Operators canonical example",
     "problem": "Finite-rank maps are compact because bounded sets in finite-dimensional ranges are compact.",
-    "setup": "Name the space, topology, and hypotheses before computing.",
+    "setup": "Let `T:X->Y` be bounded and have finite-dimensional range `F`.",
     "steps": [
-      "Name the space and topology.",
-      "Check each theorem hypothesis.",
-      "Compute the decisive bound, limit, spectrum, or test functional."
+      "If `(x_n)` is bounded in `X`, then `(T x_n)` is bounded in `Y` because `||T x_n||<=||T|| sup ||x_n||`.",
+      "The sequence `(T x_n)` lies in finite-dimensional `F`.",
+      "Closed bounded sets in finite-dimensional normed spaces are sequentially compact, so a subsequence of `(T x_n)` converges in norm."
     ],
-    "answer": "Compute the decisive bound, limit, spectrum, or test functional.",
-    "check": "The example is classified by hypotheses, not by analogy."
+    "answer": "`T` is compact.",
+    "check": "Finite-dimensional compactness is used only after the image has been trapped in the finite-dimensional range."
   },
   {
     "id": "ex:09-compact-operators-contrast",
-    "title": "Compact Operators contrast",
     "problem": "The identity and unilateral shift on infinite-dimensional l^2 are bounded but noncompact.",
-    "setup": "Name the space, topology, and hypotheses before computing.",
+    "setup": "Use the orthonormal basis `(e_n)` in `l^2`.",
     "steps": [
-      "Identify the tempting finite-dimensional conclusion.",
-      "Use the stated infinite-dimensional model.",
-      "Compute the property that blocks the shortcut."
+      "`(e_n)` is bounded because `||e_n||_2=1`.",
+      "For `m != n`, `||e_m-e_n||_2=sqrt(2)`, so no subsequence is norm Cauchy.",
+      "The identity sends `e_n` to `e_n`; the right shift sends `e_n` to `e_{n+1}`, which has the same separation."
     ],
-    "answer": "Compute the property that blocks the shortcut.",
-    "check": "The contrast prevents false transfer from matrices."
+    "answer": "Both identity and unilateral shift are bounded noncompact operators on infinite-dimensional `l^2`.",
+    "check": "Bounded image is not enough; compactness needs norm-convergent subsequences."
   },
   {
     "id": "ex:09-compact-operators-operator",
-    "title": "Compact Operators operator model",
     "problem": "A diagonal operator on l^2 with entries a_n tending to zero is compact.",
-    "setup": "Name the space, topology, and hypotheses before computing.",
+    "setup": "Let `D_a e_n=a_n e_n` on `l^2`, with `a_n -> 0`.",
     "steps": [
-      "Classify the operator or sequence.",
-      "State the computation that decides the classification.",
-      "Record the theorem that becomes available."
+      "Define finite-rank truncations `D_N x=(a_1 x_1,...,a_N x_N,0,...)`.",
+      "Compute `||(D_a-D_N)x||_2^2=sum_{n>N} |a_n|^2 |x_n|^2 <= (sup_{n>N}|a_n|)^2 ||x||_2^2`.",
+      "Since `a_n -> 0`, `||D_a-D_N|| -> 0`, and a norm limit of compact operators is compact."
     ],
-    "answer": "Record the theorem that becomes available.",
-    "check": "The model makes the theorem usable."
+    "answer": "`D_a` is compact.",
+    "check": "The proof gives an operator-norm approximation, not only pointwise convergence."
+  },
+  {
+    "id": "ex:09-compact-operators-spectral",
+    "problem": "Read compact self-adjoint spectral behavior from `D e_n=(1/n)e_n`.",
+    "setup": "Work on `l^2`; the diagonal entries are real and tend to zero.",
+    "steps": [
+      "Each `e_n` is an eigenvector with eigenvalue `1/n`.",
+      "The operator is compact by the diagonal truncation argument.",
+      "The nonzero eigenvalues are isolated and can accumulate only at zero."
+    ],
+    "answer": "This model shows compact self-adjoint spectral discreteness in its simplest form.",
+    "check": "Zero is spectral even though it is not an eigenvalue here; compact spectrum may accumulate at zero."
   }
 ]

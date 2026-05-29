@@ -96,32 +96,58 @@ The canonical examples are c_0, l^p, L^p, C(K), shifts, diagonal operators, mult
 > [!example] Spectral Theory canonical example {#ex:10-spectral-theory-canonical}
 > **Problem.** The unilateral shift has spectrum the closed unit disk and no eigenvalues.
 >
-> **Solution.**
-> 1. Name the space and topology.
-> 2. Check each theorem hypothesis.
-> 3. Compute the decisive bound, limit, spectrum, or test functional.
+> **Setup.** Let `S` be the right shift on `l^2`: `S(x_1,x_2,...)=(0,x_1,x_2,...)`.
 >
-> **Check.** The example is classified by hypotheses, not by analogy.
+> **Steps.**
+> 1. `Sx=lambda x` forces `0=lambda x_1`, then `x_1=lambda x_2`, and recursively `x=0` when `lambda !=0`; for `lambda=0`, injectivity also gives `x=0`.
+> 2. `||S||=1`, so the spectrum lies in the closed unit disk by the Neumann-series resolvent outside `|lambda|>1`.
+> 3. For `|lambda|<1`, the adjoint left shift has eigenvector `(1,conj(lambda),conj(lambda)^2,...)`, so `S-lambda I` cannot be onto.
+>
+> **Answer.** `S` has no eigenvalues, but every `|lambda|<1` is spectral; boundary points enter by closedness of the spectrum.
+>
+> **Check.** Spectrum can arise from failure of surjectivity or bounded inverse without eigenvectors.
 
 > [!example] Spectral Theory contrast {#ex:10-spectral-theory-contrast}
 > **Problem.** Multiplication by g on L^2 has spectrum equal to the essential range of g.
 >
-> **Solution.**
-> 1. Identify the tempting finite-dimensional conclusion.
-> 2. Use the stated infinite-dimensional model.
-> 3. Compute the property that blocks the shortcut.
+> **Setup.** Let `M_g f=g f` on `L^2`.
 >
-> **Check.** The contrast prevents false transfer from matrices.
+> **Steps.**
+> 1. If `lambda` has positive distance `d` from the essential range of `g`, then `1/(g-lambda)` is essentially bounded by `1/d`.
+> 2. Therefore `(M_g-lambda I)^{-1}` is multiplication by `1/(g-lambda)`, a bounded operator.
+> 3. If `lambda` lies in the essential range, sets where `|g-lambda|` is arbitrarily small have positive measure; normalized indicators on those sets make the inverse estimate fail.
+>
+> **Answer.** `sigma(M_g)` is the essential range of `g`.
+>
+> **Check.** The computation uses essential range, not pointwise range; null-set values do not change the operator.
 
 > [!example] Spectral Theory operator model {#ex:10-spectral-theory-operator}
 > **Problem.** A compact diagonal operator with entries 1/n has eigenvalues 1/n and also spectral value zero.
 >
-> **Solution.**
-> 1. Classify the operator or sequence.
-> 2. State the computation that decides the classification.
-> 3. Record the theorem that becomes available.
+> **Setup.** Let `D e_n=(1/n)e_n` on `l^2`.
 >
-> **Check.** The model makes the theorem usable.
+> **Steps.**
+> 1. Each `e_n` gives eigenvalue `1/n`.
+> 2. If `lambda` is not zero and not one of the `1/n`, then `(D-lambda I)^{-1}` is diagonal with entries `(1/n-lambda)^{-1}`.
+> 3. Those reciprocal entries are bounded exactly when `lambda` stays a positive distance from `{1/n}`.
+>
+> **Answer.** `sigma(D)={1/n:n>=1} union {0}`.
+>
+> **Check.** Zero is spectral because the reciprocal diagonal entries `n` would be unbounded, even though `D` is injective.
+
+> [!example] Spectral Theory classification check {#ex:10-spectral-theory-classification}
+> **Problem.** Classify zero for `D e_n=(1/n)e_n`.
+>
+> **Setup.** Use point spectrum, range, and bounded inverse tests.
+>
+> **Steps.**
+> 1. `Dx=0` implies every coordinate `x_n/n=0`, so zero is not an eigenvalue.
+> 2. To solve `Dx=y`, one needs `x_n=n y_n`; this is not in `l^2` for all `y in l^2`.
+> 3. The range is dense because it contains all finitely supported sequences, but the inverse on the range is unbounded.
+>
+> **Answer.** Zero is in the continuous spectrum of this compact diagonal model.
+>
+> **Check.** Injective plus dense range still does not give bounded everywhere-defined inverse.
 
 ## Practice
 

@@ -96,32 +96,58 @@ The canonical examples are c_0, l^p, L^p, C(K), shifts, diagonal operators, mult
 > [!example] Weak Topologies canonical example {#ex:11-weak-topologies-canonical}
 > **Problem.** In l^p for 1<p<infinity, e_n is weakly null by l^q testing.
 >
-> **Solution.**
-> 1. Name the space and topology.
-> 2. Check each theorem hypothesis.
-> 3. Compute the decisive bound, limit, spectrum, or test functional.
+> **Setup.** Let `1<p<infinity`, `1/p+1/q=1`, and identify `(l^p)^*=l^q`.
 >
-> **Check.** The example is classified by hypotheses, not by analogy.
+> **Steps.**
+> 1. Fix an arbitrary `y in l^q`; weak convergence must be tested against this fixed `y`.
+> 2. Compute `F_y(e_n)=sum_k (e_n)_k y_k=y_n`.
+> 3. Since every `l^q` sequence has coordinates tending to zero, `y_n -> 0`.
+>
+> **Answer.** `e_n -> 0` weakly in `l^p` for `1<p<infinity`.
+>
+> **Check.** Norm convergence fails because `||e_n||_p=1`; weak convergence is strictly weaker here.
 
 > [!example] Weak Topologies contrast {#ex:11-weak-topologies-contrast}
 > **Problem.** In c_0, e_n is weakly null because (c_0)*=l^1.
 >
-> **Solution.**
-> 1. Identify the tempting finite-dimensional conclusion.
-> 2. Use the stated infinite-dimensional model.
-> 3. Compute the property that blocks the shortcut.
+> **Setup.** Identify `(c_0)^*=l^1` by `F_a(x)=sum a_n x_n`.
 >
-> **Check.** The contrast prevents false transfer from matrices.
+> **Steps.**
+> 1. Fix `a in l^1`.
+> 2. Compute `F_a(e_n)=a_n`.
+> 3. Since `a_n -> 0` for every `l^1` sequence, every dual test tends to zero.
+>
+> **Answer.** `e_n -> 0` weakly in `c_0`, while `||e_n||_infty=1`.
+>
+> **Check.** The proof uses the actual dual of `c_0`; testing only coordinate functionals would be insufficient.
 
 > [!example] Weak Topologies operator model {#ex:11-weak-topologies-operator}
 > **Problem.** In l^1, Schur's property warns that weak sequence convergence is stronger than expected.
 >
-> **Solution.**
-> 1. Classify the operator or sequence.
-> 2. State the computation that decides the classification.
-> 3. Record the theorem that becomes available.
+> **Setup.** Compare the same basis sequence in `l^1`.
 >
-> **Check.** The model makes the theorem usable.
+> **Steps.**
+> 1. Norms are constant: `||e_n||_1=1`.
+> 2. Schur's property says weak convergence of sequences in `l^1` implies norm convergence.
+> 3. Therefore `e_n` cannot be weakly null in `l^1`.
+>
+> **Answer.** `e_n` is not weakly null in `l^1`.
+>
+> **Check.** This is a sequence theorem; it does not say weak and norm topologies are identical on all of `l^1`.
+
+> [!example] Weak Topologies weak-star model {#ex:11-weak-topologies-weak-star}
+> **Problem.** Show weak-star convergence of coordinate functionals on `c_0`.
+>
+> **Setup.** Let `phi_n(x)=x_n` in `(c_0)^*=l^1`.
+>
+> **Steps.**
+> 1. Weak-star convergence in `X^*` tests functionals only against fixed points `x in X`.
+> 2. For fixed `x in c_0`, compute `phi_n(x)=x_n`.
+> 3. Since `x_n -> 0`, every weak-star test tends to zero.
+>
+> **Answer.** `phi_n -> 0` weak-star in `(c_0)^*`.
+>
+> **Check.** Weak-star compactness may need nets; sequences suffice only under extra metrizability or separability hypotheses.
 
 ## Practice
 

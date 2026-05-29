@@ -96,32 +96,58 @@ The canonical examples are c_0, l^p, L^p, C(K), shifts, diagonal operators, mult
 > [!example] Hahn Banach canonical example {#ex:06-hahn-banach-canonical}
 > **Problem.** The one-step extension chooses a scalar value on a new direction.
 >
-> **Solution.**
-> 1. Name the space and topology.
-> 2. Check each theorem hypothesis.
-> 3. Compute the decisive bound, limit, spectrum, or test functional.
+> **Setup.** Let `M` be a subspace of real `X`, let `x0 notin M`, let `g:M->R` satisfy `g(m)<=p(m)` for sublinear `p`, and set `M1=M+span{x0}`.
 >
-> **Check.** The example is classified by hypotheses, not by analogy.
+> **Steps.**
+> 1. Any extension has form `G(m+t x0)=g(m)+t alpha`; only `alpha=G(x0)` is unknown.
+> 2. Domination for `m+x0` requires `alpha <= p(m+x0)-g(m)` for every `m in M`.
+> 3. Domination for `m-x0` requires `alpha >= g(m)-p(m-x0)` for every `m in M`.
+>
+> **Answer.** Choose `alpha` in the interval `sup_m [g(m)-p(m-x0)] <= alpha <= inf_m [p(m+x0)-g(m)]`; sublinearity proves this interval is nonempty.
+>
+> **Check.** The interval is the proof engine; Zorn's lemma only repeats this one-step move until no directions remain.
 
 > [!example] Hahn Banach contrast {#ex:06-hahn-banach-contrast}
 > **Problem.** Norming functionals show ||x||=sup |f(x)| over ||f||<=1.
 >
-> **Solution.**
-> 1. Identify the tempting finite-dimensional conclusion.
-> 2. Use the stated infinite-dimensional model.
-> 3. Compute the property that blocks the shortcut.
+> **Setup.** Let `x0` be nonzero in normed space `X`.
 >
-> **Check.** The contrast prevents false transfer from matrices.
+> **Steps.**
+> 1. On `M=span{x0}`, define `g(t x0)=t ||x0||` in the real case.
+> 2. Check `|g(t x0)|=|t| ||x0||=||t x0||`, so `||g||=1` on `M`.
+> 3. Hahn-Banach extends `g` to `F in X^*` with `||F||=1`.
+>
+> **Answer.** `F(x0)=||x0||` and `||F||=1`.
+>
+> **Check.** This proves the dual can norm each point; it does not say one functional norms all points.
 
 > [!example] Hahn Banach operator model {#ex:06-hahn-banach-operator}
 > **Problem.** Separation uses continuous functionals to distinguish a point from a convex set.
 >
-> **Solution.**
-> 1. Classify the operator or sequence.
-> 2. State the computation that decides the classification.
-> 3. Record the theorem that becomes available.
+> **Setup.** Let `M` be a closed subspace of normed `X`, and let `x0 notin M`.
 >
-> **Check.** The model makes the theorem usable.
+> **Steps.**
+> 1. Closedness gives positive distance `d=dist(x0,M)>0`.
+> 2. In the quotient `X/M`, the coset `x0+M` has norm `d`.
+> 3. Apply the norming-functional construction in `X/M`, then compose with the quotient map.
+>
+> **Answer.** There is `F in X^*` with `F|_M=0`, `||F||=1`, and `F(x0)=d`.
+>
+> **Check.** Closedness is load-bearing: without it the quotient norm can give distance zero.
+
+> [!example] Hahn Banach domination check {#ex:06-hahn-banach-domination}
+> **Problem.** Extend coordinate projection from a line in `R^2` under the `l^infty` norm.
+>
+> **Setup.** Let `M=span{(1,1)}` and define `g(t,t)=t`.
+>
+> **Steps.**
+> 1. On `M`, `|g(t,t)|=|t|=||(t,t)||_infty`, so `||g||=1`.
+> 2. One extension is `F(a,b)=a`; it has `|F(a,b)|<=max(|a|,|b|)`.
+> 3. Another extension is `F(a,b)=b`; Hahn-Banach does not force uniqueness.
+>
+> **Answer.** A norm-preserving extension exists, and in nonsmooth norms it may not be unique.
+>
+> **Check.** Hahn-Banach is an existence theorem, not a canonical-extension theorem.
 
 ## Practice
 

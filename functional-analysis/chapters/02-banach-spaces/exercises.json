@@ -65,7 +65,7 @@
     {
       "anchor": "sol:02-banach-spaces-error-diagnosis",
       "exercise_anchor": "exr:02-banach-spaces-error-diagnosis",
-      "solution": "Q is not complete."
+      "solution": "The rational numbers are not complete in the usual metric. A contraction argument can produce a Cauchy orbit whose real limit is irrational, so the fixed-point conclusion is not licensed inside Q."
     }
   ]
 }

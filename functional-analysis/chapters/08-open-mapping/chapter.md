@@ -96,32 +96,58 @@ The canonical examples are c_0, l^p, L^p, C(K), shifts, diagonal operators, mult
 > [!example] Open Mapping canonical example {#ex:08-open-mapping-canonical}
 > **Problem.** Bounded inverse theorem says a bounded bijection between Banach spaces has bounded inverse.
 >
-> **Solution.**
-> 1. Name the space and topology.
-> 2. Check each theorem hypothesis.
-> 3. Compute the decisive bound, limit, spectrum, or test functional.
+> **Setup.** Let `T:X->Y` be bounded, linear, bijective, and let both spaces be Banach.
 >
-> **Check.** The example is classified by hypotheses, not by analogy.
+> **Steps.**
+> 1. Since `T` is surjective, open mapping says `T(B_X(0,1))` contains some ball `B_Y(0,r)`.
+> 2. For `y != 0`, apply this to `r y/(2||y||)` to get `x` with `||x||<1` and `T x=r y/(2||y||)`.
+> 3. Scale back: `T^{-1}y=(2||y||/r)x`, so `||T^{-1}y||<=2||y||/r`.
+>
+> **Answer.** `T^{-1}` is bounded.
+>
+> **Check.** Bijectivity alone gives an algebraic inverse; openness gives its norm bound.
 
 > [!example] Open Mapping contrast {#ex:08-open-mapping-contrast}
 > **Problem.** Closed graph theorem says a linear map between Banach spaces with closed graph is bounded.
 >
-> **Solution.**
-> 1. Identify the tempting finite-dimensional conclusion.
-> 2. Use the stated infinite-dimensional model.
-> 3. Compute the property that blocks the shortcut.
+> **Setup.** Let `T:X->Y` be linear between Banach spaces and suppose its graph is closed in `X x Y`.
 >
-> **Check.** The contrast prevents false transfer from matrices.
+> **Steps.**
+> 1. If `x_n -> x` and `T x_n -> y`, closedness of the graph gives `(x,y)` in the graph.
+> 2. Therefore `T x=y`, which is the sequential graph test in metric Banach spaces.
+> 3. Closed graph theorem then gives a constant `C` with `||T x||<=C||x||`.
+>
+> **Answer.** A closed graph plus Banach hypotheses implies boundedness.
+>
+> **Check.** Checking only `x_n -> x` is not enough; the second convergence `T x_n -> y` is load-bearing.
 
 > [!example] Open Mapping operator model {#ex:08-open-mapping-operator}
 > **Problem.** Polynomial spaces with mismatched incomplete norms warn against inverse claims without Banach hypotheses.
 >
-> **Solution.**
-> 1. Classify the operator or sequence.
-> 2. State the computation that decides the classification.
-> 3. Record the theorem that becomes available.
+> **Setup.** Let `P` be polynomials on `[0,1]`. Consider the identity map from `(P,||.||_1)` to `(P,||.||_infty)`.
 >
-> **Check.** The model makes the theorem usable.
+> **Steps.**
+> 1. Algebraically the map is bijective, but neither normed space is complete.
+> 2. Narrow spikes can have small `L^1` norm and large sup norm, so the inverse-type estimate `||p||_infty<=C||p||_1` fails.
+> 3. Bounded inverse theorem cannot be used because Banach hypotheses are missing.
+>
+> **Answer.** Incomplete spaces allow algebraic bijections whose inverse behavior is unbounded.
+>
+> **Check.** The failure is not finite-dimensional linear algebra; it is missing completeness in an infinite-dimensional normed space.
+
+> [!example] Open Mapping correction series {#ex:08-open-mapping-correction}
+> **Problem.** Explain the correction-series route in the open mapping theorem.
+>
+> **Setup.** Suppose a bounded surjection `T:X->Y` satisfies: every `y` in a small ball is within half its norm of some `T x` with controlled `||x||`.
+>
+> **Steps.**
+> 1. Choose `x_1` so `y-Tx_1` is small.
+> 2. Choose `x_2` so the new error `y-Tx_1-Tx_2` is smaller, and continue geometrically.
+> 3. Completeness of `X` makes `sum x_n` converge, and continuity of `T` gives `T(sum x_n)=y`.
+>
+> **Answer.** Approximate preimages become exact preimages by a convergent correction series.
+>
+> **Check.** This proof route explains why Banach completeness is part of the theorem statement.
 
 ## Practice
 

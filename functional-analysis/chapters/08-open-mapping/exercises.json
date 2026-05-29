@@ -12,7 +12,7 @@
       "type": "conceptual",
       "anchor": "exr:08-open-mapping-conceptual",
       "difficulty": "medium",
-      "prompt": "Why does surjectivity matter?",
+      "prompt": "Why does surjectivity matter in the open mapping theorem?",
       "originality_signature": "08-open-mapping-conceptual-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:08-open-mapping-conceptual"
     },
@@ -65,7 +65,7 @@
     {
       "anchor": "sol:08-open-mapping-error-diagnosis",
       "exercise_anchor": "exr:08-open-mapping-error-diagnosis",
-      "solution": "It also needs Tx_n->y and proof that Tx=y."
+      "solution": "A closed graph test must start with x_n->x and T x_n->y. Closedness then proves (x,y) lies in the graph, so y=T x."
     }
   ]
 }

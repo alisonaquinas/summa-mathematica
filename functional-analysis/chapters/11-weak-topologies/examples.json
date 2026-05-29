@@ -1,41 +1,50 @@
 [
   {
     "id": "ex:11-weak-topologies-canonical",
-    "title": "Weak Topologies canonical example",
     "problem": "In l^p for 1<p<infinity, e_n is weakly null by l^q testing.",
-    "setup": "Name the space, topology, and hypotheses before computing.",
+    "setup": "Let `1<p<infinity`, `1/p+1/q=1`, and identify `(l^p)^*=l^q`.",
     "steps": [
-      "Name the space and topology.",
-      "Check each theorem hypothesis.",
-      "Compute the decisive bound, limit, spectrum, or test functional."
+      "Fix an arbitrary `y in l^q`; weak convergence must be tested against this fixed `y`.",
+      "Compute `F_y(e_n)=sum_k (e_n)_k y_k=y_n`.",
+      "Since every `l^q` sequence has coordinates tending to zero, `y_n -> 0`."
     ],
-    "answer": "Compute the decisive bound, limit, spectrum, or test functional.",
-    "check": "The example is classified by hypotheses, not by analogy."
+    "answer": "`e_n -> 0` weakly in `l^p` for `1<p<infinity`.",
+    "check": "Norm convergence fails because `||e_n||_p=1`; weak convergence is strictly weaker here."
   },
   {
     "id": "ex:11-weak-topologies-contrast",
-    "title": "Weak Topologies contrast",
     "problem": "In c_0, e_n is weakly null because (c_0)*=l^1.",
-    "setup": "Name the space, topology, and hypotheses before computing.",
+    "setup": "Identify `(c_0)^*=l^1` by `F_a(x)=sum a_n x_n`.",
     "steps": [
-      "Identify the tempting finite-dimensional conclusion.",
-      "Use the stated infinite-dimensional model.",
-      "Compute the property that blocks the shortcut."
+      "Fix `a in l^1`.",
+      "Compute `F_a(e_n)=a_n`.",
+      "Since `a_n -> 0` for every `l^1` sequence, every dual test tends to zero."
     ],
-    "answer": "Compute the property that blocks the shortcut.",
-    "check": "The contrast prevents false transfer from matrices."
+    "answer": "`e_n -> 0` weakly in `c_0`, while `||e_n||_infty=1`.",
+    "check": "The proof uses the actual dual of `c_0`; testing only coordinate functionals would be insufficient."
   },
   {
     "id": "ex:11-weak-topologies-operator",
-    "title": "Weak Topologies operator model",
     "problem": "In l^1, Schur's property warns that weak sequence convergence is stronger than expected.",
-    "setup": "Name the space, topology, and hypotheses before computing.",
+    "setup": "Compare the same basis sequence in `l^1`.",
     "steps": [
-      "Classify the operator or sequence.",
-      "State the computation that decides the classification.",
-      "Record the theorem that becomes available."
+      "Norms are constant: `||e_n||_1=1`.",
+      "Schur's property says weak convergence of sequences in `l^1` implies norm convergence.",
+      "Therefore `e_n` cannot be weakly null in `l^1`."
     ],
-    "answer": "Record the theorem that becomes available.",
-    "check": "The model makes the theorem usable."
+    "answer": "`e_n` is not weakly null in `l^1`.",
+    "check": "This is a sequence theorem; it does not say weak and norm topologies are identical on all of `l^1`."
+  },
+  {
+    "id": "ex:11-weak-topologies-weak-star",
+    "problem": "Show weak-star convergence of coordinate functionals on `c_0`.",
+    "setup": "Let `phi_n(x)=x_n` in `(c_0)^*=l^1`.",
+    "steps": [
+      "Weak-star convergence in `X^*` tests functionals only against fixed points `x in X`.",
+      "For fixed `x in c_0`, compute `phi_n(x)=x_n`.",
+      "Since `x_n -> 0`, every weak-star test tends to zero."
+    ],
+    "answer": "`phi_n -> 0` weak-star in `(c_0)^*`.",
+    "check": "Weak-star compactness may need nets; sequences suffice only under extra metrizability or separability hypotheses."
   }
 ]

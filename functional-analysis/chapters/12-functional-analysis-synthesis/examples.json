@@ -1,41 +1,50 @@
 [
   {
     "id": "ex:12-functional-analysis-synthesis-canonical",
-    "title": "Functional Analysis Synthesis canonical example",
     "problem": "Extension uses Hahn-Banach and sublinear domination.",
-    "setup": "Name the space, topology, and hypotheses before computing.",
+    "setup": "Given a bounded functional `g` on a subspace `M` of normed `X`, extend it without increasing norm.",
     "steps": [
-      "Name the space and topology.",
-      "Check each theorem hypothesis.",
-      "Compute the decisive bound, limit, spectrum, or test functional."
+      "Target conclusion: whole-space functional with same norm. The relevant theorem is Hahn-Banach, not open mapping or compactness.",
+      "Define domination by `p(x)=||g|| ||x||`; on `M`, `|g(m)|<=p(m)`.",
+      "Hahn-Banach extends `g` to `G in X^*` with `|G(x)|<=p(x)`, hence `||G||<=||g||`; equality follows because `G` extends `g`."
     ],
-    "answer": "Compute the decisive bound, limit, spectrum, or test functional.",
-    "check": "The example is classified by hypotheses, not by analogy."
+    "answer": "`G` is a norm-preserving extension of `g`.",
+    "check": "False shortcut: projecting onto `M` would require a complemented subspace, which is not given."
   },
   {
     "id": "ex:12-functional-analysis-synthesis-contrast",
-    "title": "Functional Analysis Synthesis contrast",
     "problem": "Pointwise-to-uniform bounds use uniform boundedness and a Banach domain.",
-    "setup": "Name the space, topology, and hypotheses before computing.",
+    "setup": "Let `T_n in B(X,Y)`, `X` Banach, and suppose `T_n x` converges for every `x`.",
     "steps": [
-      "Identify the tempting finite-dimensional conclusion.",
-      "Use the stated infinite-dimensional model.",
-      "Compute the property that blocks the shortcut."
+      "Target conclusion: bounded pointwise limit. First check linearity by passing limits through sums and scalars.",
+      "Pointwise convergence gives `sup_n ||T_n x||<infty` for each fixed `x`.",
+      "Uniform boundedness gives `C=sup_n ||T_n||<infty`, then `||T x||<=C||x||`."
     ],
-    "answer": "Compute the property that blocks the shortcut.",
-    "check": "The contrast prevents false transfer from matrices."
+    "answer": "The pointwise limit operator is bounded.",
+    "check": "False shortcut: bounding each `T_n` separately gives no common bound unless UBP hypotheses hold."
   },
   {
     "id": "ex:12-functional-analysis-synthesis-operator",
-    "title": "Functional Analysis Synthesis operator model",
     "problem": "Spectral decompositions require compact self-adjoint Hilbert hypotheses, not just boundedness.",
-    "setup": "Name the space, topology, and hypotheses before computing.",
+    "setup": "Let `K` be an integral operator on `L^2[0,1]` with symmetric square-integrable kernel `k(s,t)=k(t,s)`.",
     "steps": [
-      "Classify the operator or sequence.",
-      "State the computation that decides the classification.",
-      "Record the theorem that becomes available."
+      "Target conclusion: orthogonal eigenfunction expansion. Needed structure: Hilbert space, bounded operator, compactness, and self-adjointness.",
+      "Boundedness follows from Cauchy-Schwarz for square-integrable kernels; compactness follows by approximation with finite sums `sum a_i(s)b_i(t)`.",
+      "Symmetry gives `<Kf,g>=<f,Kg>`, so compact self-adjoint spectral theory applies."
     ],
-    "answer": "Record the theorem that becomes available.",
-    "check": "The model makes the theorem usable."
+    "answer": "Nonzero spectrum consists of eigenvalues with finite multiplicity, accumulating only at zero, with orthogonal eigenvectors.",
+    "check": "False shortcut: a bounded operator alone need not have an eigenbasis or discrete spectrum."
+  },
+  {
+    "id": "ex:12-functional-analysis-synthesis-weak",
+    "problem": "Choose the right compactness theorem for bounded sequences of functionals.",
+    "setup": "Let `(f_n)` lie in the unit ball of `X^*`.",
+    "steps": [
+      "If the topology is weak-star, Banach-Alaoglu gives compactness of the dual unit ball.",
+      "If `X` is separable, weak-star compactness on bounded sets is metrizable enough to extract subsequences; without this, use nets.",
+      "If the topology is weak on `X^*`, the tests come from `X**`, so Banach-Alaoglu alone is not the same theorem."
+    ],
+    "answer": "The workflow must name weak versus weak-star topology before claiming compactness or subsequences.",
+    "check": "False shortcut: every compactness statement in functional analysis is not a sequence statement."
   }
 ]

@@ -1,41 +1,50 @@
 [
   {
     "id": "ex:08-open-mapping-canonical",
-    "title": "Open Mapping canonical example",
     "problem": "Bounded inverse theorem says a bounded bijection between Banach spaces has bounded inverse.",
-    "setup": "Name the space, topology, and hypotheses before computing.",
+    "setup": "Let `T:X->Y` be bounded, linear, bijective, and let both spaces be Banach.",
     "steps": [
-      "Name the space and topology.",
-      "Check each theorem hypothesis.",
-      "Compute the decisive bound, limit, spectrum, or test functional."
+      "Since `T` is surjective, open mapping says `T(B_X(0,1))` contains some ball `B_Y(0,r)`.",
+      "For `y != 0`, apply this to `r y/(2||y||)` to get `x` with `||x||<1` and `T x=r y/(2||y||)`.",
+      "Scale back: `T^{-1}y=(2||y||/r)x`, so `||T^{-1}y||<=2||y||/r`."
     ],
-    "answer": "Compute the decisive bound, limit, spectrum, or test functional.",
-    "check": "The example is classified by hypotheses, not by analogy."
+    "answer": "`T^{-1}` is bounded.",
+    "check": "Bijectivity alone gives an algebraic inverse; openness gives its norm bound."
   },
   {
     "id": "ex:08-open-mapping-contrast",
-    "title": "Open Mapping contrast",
     "problem": "Closed graph theorem says a linear map between Banach spaces with closed graph is bounded.",
-    "setup": "Name the space, topology, and hypotheses before computing.",
+    "setup": "Let `T:X->Y` be linear between Banach spaces and suppose its graph is closed in `X x Y`.",
     "steps": [
-      "Identify the tempting finite-dimensional conclusion.",
-      "Use the stated infinite-dimensional model.",
-      "Compute the property that blocks the shortcut."
+      "If `x_n -> x` and `T x_n -> y`, closedness of the graph gives `(x,y)` in the graph.",
+      "Therefore `T x=y`, which is the sequential graph test in metric Banach spaces.",
+      "Closed graph theorem then gives a constant `C` with `||T x||<=C||x||`."
     ],
-    "answer": "Compute the property that blocks the shortcut.",
-    "check": "The contrast prevents false transfer from matrices."
+    "answer": "A closed graph plus Banach hypotheses implies boundedness.",
+    "check": "Checking only `x_n -> x` is not enough; the second convergence `T x_n -> y` is load-bearing."
   },
   {
     "id": "ex:08-open-mapping-operator",
-    "title": "Open Mapping operator model",
     "problem": "Polynomial spaces with mismatched incomplete norms warn against inverse claims without Banach hypotheses.",
-    "setup": "Name the space, topology, and hypotheses before computing.",
+    "setup": "Let `P` be polynomials on `[0,1]`. Consider the identity map from `(P,||.||_1)` to `(P,||.||_infty)`.",
     "steps": [
-      "Classify the operator or sequence.",
-      "State the computation that decides the classification.",
-      "Record the theorem that becomes available."
+      "Algebraically the map is bijective, but neither normed space is complete.",
+      "Narrow spikes can have small `L^1` norm and large sup norm, so the inverse-type estimate `||p||_infty<=C||p||_1` fails.",
+      "Bounded inverse theorem cannot be used because Banach hypotheses are missing."
     ],
-    "answer": "Record the theorem that becomes available.",
-    "check": "The model makes the theorem usable."
+    "answer": "Incomplete spaces allow algebraic bijections whose inverse behavior is unbounded.",
+    "check": "The failure is not finite-dimensional linear algebra; it is missing completeness in an infinite-dimensional normed space."
+  },
+  {
+    "id": "ex:08-open-mapping-correction",
+    "problem": "Explain the correction-series route in the open mapping theorem.",
+    "setup": "Suppose a bounded surjection `T:X->Y` satisfies: every `y` in a small ball is within half its norm of some `T x` with controlled `||x||`.",
+    "steps": [
+      "Choose `x_1` so `y-Tx_1` is small.",
+      "Choose `x_2` so the new error `y-Tx_1-Tx_2` is smaller, and continue geometrically.",
+      "Completeness of `X` makes `sum x_n` converge, and continuity of `T` gives `T(sum x_n)=y`."
+    ],
+    "answer": "Approximate preimages become exact preimages by a convergent correction series.",
+    "check": "This proof route explains why Banach completeness is part of the theorem statement."
   }
 ]

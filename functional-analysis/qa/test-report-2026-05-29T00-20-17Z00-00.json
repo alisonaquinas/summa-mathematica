@@ -1,0 +1,75 @@
+{
+  "book": "functional-analysis",
+  "timestamp": "2026-05-29T00:20:17+00:00",
+  "overall_pass": true,
+  "gates": {
+    "A": [
+      {
+        "gate": "A:markdownlint",
+        "status": "skip",
+        "note": "markdownlint-cli2 not available (npx probe failed); skipped",
+        "output": ""
+      },
+      {
+        "gate": "A:validate_manifest",
+        "status": "pass",
+        "note": "",
+        "output": "# Book manifest validation\n\n- book: C:\\Users\\aaqui\\math-student-skills\\summa-mathematica\\functional-analysis\n- issues: 0\n\nAll checks passed.\n"
+      },
+      {
+        "gate": "A:lint_cross_refs",
+        "status": "pass",
+        "note": "",
+        "output": "lint_cross_refs: all checks passed\n"
+      },
+      {
+        "gate": "A:build_figures",
+        "status": "pass",
+        "note": "",
+        "output": "# build_figures\n- book: C:\\Users\\aaqui\\math-student-skills\\summa-mathematica\\functional-analysis\n- mode: check\n\n\n## Summary: 0 ok, 0 xfail, 0 error(s)\n"
+      },
+      {
+        "gate": "A:latex",
+        "status": "pass",
+        "note": "",
+        "output": "LaTeX balance: OK\n"
+      },
+      {
+        "gate": "A:coverage_matrix",
+        "status": "pass",
+        "note": "",
+        "output": "# Coverage matrix validation\n\n- book: C:\\Users\\aaqui\\math-student-skills\\summa-mathematica\\functional-analysis\n- issues: 0\n\nAll checks passed.\n"
+      },
+      {
+        "gate": "A:exercises",
+        "status": "pass",
+        "note": "",
+        "output": "# Exercise validation\n\n- book: C:\\Users\\aaqui\\math-student-skills\\summa-mathematica\\functional-analysis\n- issues: 0\n\nAll checks passed.\n"
+      }
+    ],
+    "D": {
+      "gate": "D",
+      "status": "pass",
+      "note": "",
+      "output": "## Tier A n-gram\n# Originality report\n\n**Book:** `functional-analysis`\n\n## Warnings\n\n- WARNING: source-conway-course-in-functional-analysis has no normalized text companion at C:\\Users\\aaqui\\math-student-skills\\sources\\functional-analysis\\text\\conway-course-in-functional-analysis.txt, skipping\n- WARNING: source-brezis-functional-analysis-sobolev-pde has no normalized text companion at C:\\Users\\aaqui\\math-student-skills\\sources\\functional-analysis\\text\\brezis-functional-analysis-sobolev-pde.txt, skipping\n- WARNING: source-rudin-functional-analysis-2e has no normalized text companion at C:\\Users\\aaqui\\math-student-skills\\sources\\functional-analysis\\text\\rudin-functional-analysis-2e.txt, skipping\n- WARNING: source-kreyszig-introductory-functional-analysis has no normalized text companion at C:\\Users\\aaqui\\math-student-skills\\sources\\functional-analysis\\text\\kreyszig-introductory-functional-analysis.txt, skipping\n- WARNING: source-reed-simon-functional-analysis-vol1 has no normalized text companion at C:\\Users\\aaqui\\math-student-skills\\sources\\functional-analysis\\text\\reed-simon-functional-analysis-vol1.txt, skipping\n\n**Result: PASS** — no n-gram matches found.\n\nWARNING: source-conway-course-in-functional-analysis has no normalized text companion at C:\\Users\\aaqui\\math-student-skills\\sources\\functional-analysis\\text\\conway-course-in-functional-analysis.txt, skipping\nWARNING: source-brezis-functional-analysis-sobolev-pde has no normalized text companion at C:\\Users\\aaqui\\math-student-skills\\sources\\functional-analysis\\text\\brezis-functional-analysis-sobolev-pde.txt, skipping\nWARNING: source-rudin-functional-analysis-2e has no normalized text companion at C:\\Users\\aaqui\\math-student-skills\\sources\\functional-analysis\\text\\rudin-functional-analysis-2e.txt, skipping\nWARNING: source-kreyszig-introductory-functional-analysis has no normalized text companion at C:\\Users\\aaqui\\math-student-skills\\sources\\functional-analysis\\text\\kreyszig-introductory-functional-analysis.txt, skipping\nWARNING: source-reed-simon-functional-analysis-vol1 has no normalized text companion at C:\\Users\\aaqui\\math-student-skills\\sources\\functional-analysis\\text\\reed-simon-functional-analysis-vol1.txt, skipping\n\n## Tier B examples\n# Example originality report (Tier-B)\n\n**Book:** `functional-analysis`\n\n## Cache warnings\n\n- WARNING: no example cache for conway-course-in-functional-analysis\n- WARNING: no example cache for brezis-functional-analysis-sobolev-pde\n- WARNING: no example cache for rudin-functional-analysis-2e\n- WARNING: no example cache for kreyszig-introductory-functional-analysis\n- WARNING: no example cache for reed-simon-functional-analysis-vol1\n\n**Result: WARN** — 0 overlap(s), 5 missing cache(s).  Tier-B requires review when enabled.\n\nWARNING: no example cache for conway-course-in-functional-analysis\nWARNING: no example cache for brezis-functional-analysis-sobolev-pde\nWARNING: no example cache for rudin-functional-analysis-2e\nWARNING: no example cache for kreyszig-introductory-functional-analysis\nWARNING: no example cache for reed-simon-functional-analysis-vol1\n"
+    },
+    "E": {
+      "gate": "E",
+      "status": "pass",
+      "note": "",
+      "output": "# Source coverage report\n\n- book: functional-analysis\n- issues: 0\n\n| source | listed in book? | referenced by chapters | load-bearing covered? |\n|--------|----------------|----------------------|----------------------|\n| functional-analysis-repo-derived | yes | yes | n/a |\n| conway-course-in-functional-analysis | yes | yes | n/a |\n| brezis-functional-analysis-sobolev-pde | yes | yes | n/a |\n| rudin-functional-analysis-2e | yes | yes | n/a |\n| kreyszig-introductory-functional-analysis | yes | yes | n/a |\n| reed-simon-functional-analysis-vol1 | yes | yes | n/a |\n\nAll checks passed.\n"
+    },
+    "STYLE": {
+      "gate": "STYLE",
+      "status": "pass",
+      "note": "",
+      "output": "# Aquinas style validation\n\n- book: C:\\Users\\aaqui\\math-student-skills\\summa-mathematica\\functional-analysis\n- issues: 0\n\nAll checks passed.\n"
+    },
+    "REPLACEMENT": {
+      "gate": "REPLACEMENT",
+      "status": "pass",
+      "note": "",
+      "output": "# Replacement audit\n\n- book: functional-analysis\n- issues: 0\n\nAll replacement audit checks passed.\n"
+    }
+  }
+}

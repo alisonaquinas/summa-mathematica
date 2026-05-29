@@ -1,41 +1,50 @@
 [
   {
     "id": "ex:07-uniform-boundedness-canonical",
-    "title": "Uniform Boundedness canonical example",
     "problem": "Sets E_n={x: sup_a ||T_a x||<=n} are closed and cover X.",
-    "setup": "Name the space, topology, and hypotheses before computing.",
+    "setup": "Let `X` be Banach and let `{T_a}` be pointwise bounded in `B(X,Y)`.",
     "steps": [
-      "Name the space and topology.",
-      "Check each theorem hypothesis.",
-      "Compute the decisive bound, limit, spectrum, or test functional."
+      "Define `E_n={x in X: sup_a ||T_a x||<=n}`.",
+      "Each `E_n` is closed: if `x_k -> x` and `x_k in E_n`, then `||T_a x||=lim_k ||T_a x_k||<=n` for every `a`.",
+      "Pointwise boundedness says every `x` lies in some `E_n`, so `X=union_n E_n`."
     ],
-    "answer": "Compute the decisive bound, limit, spectrum, or test functional.",
-    "check": "The example is classified by hypotheses, not by analogy."
+    "answer": "The Baire setup is valid: a Banach space is covered by closed sets `E_n`.",
+    "check": "Completeness enters through Baire, not through pointwise boundedness alone."
   },
   {
     "id": "ex:07-uniform-boundedness-contrast",
-    "title": "Uniform Boundedness contrast",
     "problem": "Baire category gives an E_n with interior, which scales to an operator-norm bound.",
-    "setup": "Name the space, topology, and hypotheses before computing.",
+    "setup": "Suppose Baire gives a ball `B(x0,r)` contained in `E_N`.",
     "steps": [
-      "Identify the tempting finite-dimensional conclusion.",
-      "Use the stated infinite-dimensional model.",
-      "Compute the property that blocks the shortcut."
+      "If `||h||<r`, then both `x0+h` and `x0` lie in controlled sets after using `x0 in E_M` for some `M`.",
+      "For every `a`, `||T_a h||<=||T_a(x0+h)||+||T_a x0||<=N+M`.",
+      "Scale any nonzero `x` by choosing `h=(r/2)x/||x||`, giving `||T_a x||<=2(N+M) ||x||/r`."
     ],
-    "answer": "Compute the property that blocks the shortcut.",
-    "check": "The contrast prevents false transfer from matrices."
+    "answer": "`sup_a ||T_a||<=2(N+M)/r`, a uniform operator-norm bound.",
+    "check": "The scaling step is where local boundedness on one ball becomes a global norm estimate."
   },
   {
     "id": "ex:07-uniform-boundedness-operator",
-    "title": "Uniform Boundedness operator model",
     "problem": "On c_00 with sup norm, T_n(x)=n x_n is pointwise bounded but ||T_n||=n, showing completeness is essential.",
-    "setup": "Name the space, topology, and hypotheses before computing.",
+    "setup": "Let `c_00` be finitely supported sequences with `||x||_infty`.",
     "steps": [
-      "Classify the operator or sequence.",
-      "State the computation that decides the classification.",
-      "Record the theorem that becomes available."
+      "For fixed `x`, only finitely many coordinates are nonzero, so `sup_n |T_n x|=sup_n n|x_n|<infty`.",
+      "For each `n`, test `e_n`: `||e_n||_infty=1` and `|T_n e_n|=n`.",
+      "Thus `||T_n||=n`, so the family is not uniformly bounded."
     ],
-    "answer": "Record the theorem that becomes available.",
-    "check": "The model makes the theorem usable."
+    "answer": "Pointwise boundedness does not imply uniform boundedness on incomplete domains.",
+    "check": "This is not a contradiction of UBP because `c_00` is not Banach."
+  },
+  {
+    "id": "ex:07-uniform-boundedness-limit",
+    "problem": "Prove a pointwise operator limit is bounded.",
+    "setup": "Let `T_n in B(X,Y)`, `X` Banach, and suppose `T_n x -> T x` for every `x`.",
+    "steps": [
+      "Pointwise convergence makes `{T_n x}` bounded for each fixed `x`.",
+      "UBP gives `C=sup_n ||T_n||<infty`.",
+      "Pass to the limit: `||T x||=lim_n ||T_n x||<=C||x||`, and linearity follows from pointwise limits of linear maps."
+    ],
+    "answer": "The limit operator `T` is bounded and `||T||<=C`.",
+    "check": "The theorem is applied to the family first; boundedness of `T` is a conclusion, not a hypothesis."
   }
 ]

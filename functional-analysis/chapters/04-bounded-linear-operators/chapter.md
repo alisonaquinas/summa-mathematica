@@ -93,34 +93,60 @@ The canonical examples are c_0, l^p, L^p, C(K), shifts, diagonal operators, mult
 ## Worked Examples
 
 > [!example] Bounded Linear Operators canonical example {#ex:04-bounded-linear-operators-canonical}
-> **Problem.** Right and left shifts on l^p are bounded operators.
+> **Problem.** Compute the norm of the right shift on `l^p`, `1<=p<=infty`.
 >
-> **Solution.**
-> 1. Name the space and topology.
-> 2. Check each theorem hypothesis.
-> 3. Compute the decisive bound, limit, spectrum, or test functional.
+> **Setup.** Define `S(x_1,x_2,...)=(0,x_1,x_2,...)`.
 >
-> **Check.** The example is classified by hypotheses, not by analogy.
+> **Steps.**
+> 1. For `1<=p<infty`, compute `||Sx||_p^p=0+sum |x_n|^p=||x||_p^p`.
+> 2. For `p=infty`, compute `||Sx||_infty=sup{0,|x_1|,|x_2|,...}=||x||_infty`.
+> 3. Since equality holds for every `x`, the best bound is exactly one.
+>
+> **Answer.** `S` is linear and bounded with `||S||=1`.
+>
+> **Check.** Boundedness uses one constant for all vectors; exact norm needs equality, not only an upper bound.
 
 > [!example] Bounded Linear Operators contrast {#ex:04-bounded-linear-operators-contrast}
-> **Problem.** Diagonal maps D(x)_n=a_n x_n are bounded exactly when a is bounded.
+> **Problem.** Prove `D(x)_n=a_n x_n` is bounded on `l^2` exactly when `a in l^infty`.
 >
-> **Solution.**
-> 1. Identify the tempting finite-dimensional conclusion.
-> 2. Use the stated infinite-dimensional model.
-> 3. Compute the property that blocks the shortcut.
+> **Setup.** Let `D_a` be the diagonal map on `l^2`.
 >
-> **Check.** The contrast prevents false transfer from matrices.
+> **Steps.**
+> 1. If `a` is bounded, then `||D_a x||_2^2=sum |a_n|^2 |x_n|^2 <= ||a||_infty^2 ||x||_2^2`.
+> 2. Hence `||D_a||<=||a||_infty`.
+> 3. Test on basis vectors: `||D_a e_n||_2=|a_n|`, so `||D_a||>=sup_n |a_n|`.
+>
+> **Answer.** `D_a` is bounded iff `sup_n |a_n|<infty`, and then `||D_a||=||a||_infty`.
+>
+> **Check.** The basis-vector lower bound prevents an unbounded diagonal from hiding inside finite truncations.
 
 > [!example] Bounded Linear Operators operator model {#ex:04-bounded-linear-operators-operator}
-> **Problem.** Multiplication M_g on L^p is bounded for g in L^infty.
+> **Problem.** Bound multiplication `M_g f=gf` on `L^p` when `g in L^infty`.
 >
-> **Solution.**
-> 1. Classify the operator or sequence.
-> 2. State the computation that decides the classification.
-> 3. Record the theorem that becomes available.
+> **Setup.** Work on a measure space and use `1<=p<=infty`.
 >
-> **Check.** The model makes the theorem usable.
+> **Steps.**
+> 1. For `p<infty`, compute `||gf||_p^p=integral |g|^p |f|^p <= ||g||_infty^p ||f||_p^p`.
+> 2. For `p=infty`, compute `||gf||_infty<=||g||_infty ||f||_infty`.
+> 3. On sets where `|g|` is near its essential supremum, choose `f` supported there to force the lower bound.
+>
+> **Answer.** `M_g` is bounded and `||M_g||=||g||_infty`.
+>
+> **Check.** Essential supremum is the right norm; pointwise supremum can change on null sets.
+
+> [!example] Bounded Linear Operators unbounded contrast {#ex:04-bounded-linear-operators-unbounded}
+> **Problem.** Show differentiation is unbounded on polynomials with the sup norm on `[0,1]`.
+>
+> **Setup.** Let `T(p)=p'` on the polynomial space with `||p||_infty=sup_[0,1] |p(t)|`.
+>
+> **Steps.**
+> 1. Use `p_n(t)=t^n`; then `||p_n||_infty=1`.
+> 2. Compute `T p_n = n t^(n-1)`, so `||T p_n||_infty=n`.
+> 3. No constant `C` can satisfy `||T p_n||<=C||p_n||` for all `n`.
+>
+> **Answer.** Differentiation is linear but not bounded in this normed-space model.
+>
+> **Check.** The domain choice matters; the same formula can be closed or bounded only after changing space and norm.
 
 ## Practice
 

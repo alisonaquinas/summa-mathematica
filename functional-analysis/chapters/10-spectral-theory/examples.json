@@ -1,41 +1,50 @@
 [
   {
     "id": "ex:10-spectral-theory-canonical",
-    "title": "Spectral Theory canonical example",
     "problem": "The unilateral shift has spectrum the closed unit disk and no eigenvalues.",
-    "setup": "Name the space, topology, and hypotheses before computing.",
+    "setup": "Let `S` be the right shift on `l^2`: `S(x_1,x_2,...)=(0,x_1,x_2,...)`.",
     "steps": [
-      "Name the space and topology.",
-      "Check each theorem hypothesis.",
-      "Compute the decisive bound, limit, spectrum, or test functional."
+      "`Sx=lambda x` forces `0=lambda x_1`, then `x_1=lambda x_2`, and recursively `x=0` when `lambda !=0`; for `lambda=0`, injectivity also gives `x=0`.",
+      "`||S||=1`, so the spectrum lies in the closed unit disk by the Neumann-series resolvent outside `|lambda|>1`.",
+      "For `|lambda|<1`, the adjoint left shift has eigenvector `(1,conj(lambda),conj(lambda)^2,...)`, so `S-lambda I` cannot be onto."
     ],
-    "answer": "Compute the decisive bound, limit, spectrum, or test functional.",
-    "check": "The example is classified by hypotheses, not by analogy."
+    "answer": "`S` has no eigenvalues, but every `|lambda|<1` is spectral; boundary points enter by closedness of the spectrum.",
+    "check": "Spectrum can arise from failure of surjectivity or bounded inverse without eigenvectors."
   },
   {
     "id": "ex:10-spectral-theory-contrast",
-    "title": "Spectral Theory contrast",
     "problem": "Multiplication by g on L^2 has spectrum equal to the essential range of g.",
-    "setup": "Name the space, topology, and hypotheses before computing.",
+    "setup": "Let `M_g f=g f` on `L^2`.",
     "steps": [
-      "Identify the tempting finite-dimensional conclusion.",
-      "Use the stated infinite-dimensional model.",
-      "Compute the property that blocks the shortcut."
+      "If `lambda` has positive distance `d` from the essential range of `g`, then `1/(g-lambda)` is essentially bounded by `1/d`.",
+      "Therefore `(M_g-lambda I)^{-1}` is multiplication by `1/(g-lambda)`, a bounded operator.",
+      "If `lambda` lies in the essential range, sets where `|g-lambda|` is arbitrarily small have positive measure; normalized indicators on those sets make the inverse estimate fail."
     ],
-    "answer": "Compute the property that blocks the shortcut.",
-    "check": "The contrast prevents false transfer from matrices."
+    "answer": "`sigma(M_g)` is the essential range of `g`.",
+    "check": "The computation uses essential range, not pointwise range; null-set values do not change the operator."
   },
   {
     "id": "ex:10-spectral-theory-operator",
-    "title": "Spectral Theory operator model",
     "problem": "A compact diagonal operator with entries 1/n has eigenvalues 1/n and also spectral value zero.",
-    "setup": "Name the space, topology, and hypotheses before computing.",
+    "setup": "Let `D e_n=(1/n)e_n` on `l^2`.",
     "steps": [
-      "Classify the operator or sequence.",
-      "State the computation that decides the classification.",
-      "Record the theorem that becomes available."
+      "Each `e_n` gives eigenvalue `1/n`.",
+      "If `lambda` is not zero and not one of the `1/n`, then `(D-lambda I)^{-1}` is diagonal with entries `(1/n-lambda)^{-1}`.",
+      "Those reciprocal entries are bounded exactly when `lambda` stays a positive distance from `{1/n}`."
     ],
-    "answer": "Record the theorem that becomes available.",
-    "check": "The model makes the theorem usable."
+    "answer": "`sigma(D)={1/n:n>=1} union {0}`.",
+    "check": "Zero is spectral because the reciprocal diagonal entries `n` would be unbounded, even though `D` is injective."
+  },
+  {
+    "id": "ex:10-spectral-theory-classification",
+    "problem": "Classify zero for `D e_n=(1/n)e_n`.",
+    "setup": "Use point spectrum, range, and bounded inverse tests.",
+    "steps": [
+      "`Dx=0` implies every coordinate `x_n/n=0`, so zero is not an eigenvalue.",
+      "To solve `Dx=y`, one needs `x_n=n y_n`; this is not in `l^2` for all `y in l^2`.",
+      "The range is dense because it contains all finitely supported sequences, but the inverse on the range is unbounded."
+    ],
+    "answer": "Zero is in the continuous spectrum of this compact diagonal model.",
+    "check": "Injective plus dense range still does not give bounded everywhere-defined inverse."
   }
 ]

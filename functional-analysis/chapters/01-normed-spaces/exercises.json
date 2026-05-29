@@ -65,7 +65,7 @@
     {
       "anchor": "sol:01-normed-spaces-error-diagnosis",
       "exercise_anchor": "exr:01-normed-spaces-error-diagnosis",
-      "solution": "It ignores t=1 and the supremum norm."
+      "solution": "It checks only pointwise convergence on [0,1). In the supremum norm, t=1 gives t^n=1 for every n, so ||t^n||_infty does not tend to zero."
     }
   ]
 }

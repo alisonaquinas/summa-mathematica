@@ -97,32 +97,58 @@ The canonical examples are c_0, l^p, L^p, C(K), shifts, diagonal operators, mult
 > [!example] Functional Analysis Synthesis canonical example {#ex:12-functional-analysis-synthesis-canonical}
 > **Problem.** Extension uses Hahn-Banach and sublinear domination.
 >
-> **Solution.**
-> 1. Name the space and topology.
-> 2. Check each theorem hypothesis.
-> 3. Compute the decisive bound, limit, spectrum, or test functional.
+> **Setup.** Given a bounded functional `g` on a subspace `M` of normed `X`, extend it without increasing norm.
 >
-> **Check.** The example is classified by hypotheses, not by analogy.
+> **Steps.**
+> 1. Target conclusion: whole-space functional with same norm. The relevant theorem is Hahn-Banach, not open mapping or compactness.
+> 2. Define domination by `p(x)=||g|| ||x||`; on `M`, `|g(m)|<=p(m)`.
+> 3. Hahn-Banach extends `g` to `G in X^*` with `|G(x)|<=p(x)`, hence `||G||<=||g||`; equality follows because `G` extends `g`.
+>
+> **Answer.** `G` is a norm-preserving extension of `g`.
+>
+> **Check.** False shortcut: projecting onto `M` would require a complemented subspace, which is not given.
 
 > [!example] Functional Analysis Synthesis contrast {#ex:12-functional-analysis-synthesis-contrast}
 > **Problem.** Pointwise-to-uniform bounds use uniform boundedness and a Banach domain.
 >
-> **Solution.**
-> 1. Identify the tempting finite-dimensional conclusion.
-> 2. Use the stated infinite-dimensional model.
-> 3. Compute the property that blocks the shortcut.
+> **Setup.** Let `T_n in B(X,Y)`, `X` Banach, and suppose `T_n x` converges for every `x`.
 >
-> **Check.** The contrast prevents false transfer from matrices.
+> **Steps.**
+> 1. Target conclusion: bounded pointwise limit. First check linearity by passing limits through sums and scalars.
+> 2. Pointwise convergence gives `sup_n ||T_n x||<infty` for each fixed `x`.
+> 3. Uniform boundedness gives `C=sup_n ||T_n||<infty`, then `||T x||<=C||x||`.
+>
+> **Answer.** The pointwise limit operator is bounded.
+>
+> **Check.** False shortcut: bounding each `T_n` separately gives no common bound unless UBP hypotheses hold.
 
 > [!example] Functional Analysis Synthesis operator model {#ex:12-functional-analysis-synthesis-operator}
 > **Problem.** Spectral decompositions require compact self-adjoint Hilbert hypotheses, not just boundedness.
 >
-> **Solution.**
-> 1. Classify the operator or sequence.
-> 2. State the computation that decides the classification.
-> 3. Record the theorem that becomes available.
+> **Setup.** Let `K` be an integral operator on `L^2[0,1]` with symmetric square-integrable kernel `k(s,t)=k(t,s)`.
 >
-> **Check.** The model makes the theorem usable.
+> **Steps.**
+> 1. Target conclusion: orthogonal eigenfunction expansion. Needed structure: Hilbert space, bounded operator, compactness, and self-adjointness.
+> 2. Boundedness follows from Cauchy-Schwarz for square-integrable kernels; compactness follows by approximation with finite sums `sum a_i(s)b_i(t)`.
+> 3. Symmetry gives `<Kf,g>=<f,Kg>`, so compact self-adjoint spectral theory applies.
+>
+> **Answer.** Nonzero spectrum consists of eigenvalues with finite multiplicity, accumulating only at zero, with orthogonal eigenvectors.
+>
+> **Check.** False shortcut: a bounded operator alone need not have an eigenbasis or discrete spectrum.
+
+> [!example] Functional Analysis Synthesis weak compactness workflow {#ex:12-functional-analysis-synthesis-weak}
+> **Problem.** Choose the right compactness theorem for bounded sequences of functionals.
+>
+> **Setup.** Let `(f_n)` lie in the unit ball of `X^*`.
+>
+> **Steps.**
+> 1. If the topology is weak-star, Banach-Alaoglu gives compactness of the dual unit ball.
+> 2. If `X` is separable, weak-star compactness on bounded sets is metrizable enough to extract subsequences; without this, use nets.
+> 3. If the topology is weak on `X^*`, the tests come from `X**`, so Banach-Alaoglu alone is not the same theorem.
+>
+> **Answer.** The workflow must name weak versus weak-star topology before claiming compactness or subsequences.
+>
+> **Check.** False shortcut: every compactness statement in functional analysis is not a sequence statement.
 
 ## Practice
 

@@ -45,7 +45,7 @@
     {
       "anchor": "sol:06-hahn-banach-routine",
       "exercise_anchor": "exr:06-hahn-banach-routine",
-      "solution": "Define it on span(x), then extend without increasing norm."
+      "solution": "On span(x), define g(alpha x)=alpha ||x|| in the real case. This has norm one and sends x to ||x||; Hahn-Banach extends it to all of X without increasing the norm."
     },
     {
       "anchor": "sol:06-hahn-banach-conceptual",
@@ -65,7 +65,7 @@
     {
       "anchor": "sol:06-hahn-banach-error-diagnosis",
       "exercise_anchor": "exr:06-hahn-banach-error-diagnosis",
-      "solution": "p is not positively homogeneous."
+      "solution": "A sublinear control must be positively homogeneous: p(lambda x)=lambda p(x) for lambda>=0. The function p(x)=x^2 violates this because p(lambda x)=lambda^2 x^2, not lambda x^2."
     }
   ]
 }

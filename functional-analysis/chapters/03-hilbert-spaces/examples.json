@@ -1,41 +1,50 @@
 [
   {
     "id": "ex:03-hilbert-spaces-canonical",
-    "title": "Hilbert Spaces canonical example",
     "problem": "L^2 projection onto constants is the mean-value operator.",
-    "setup": "Name the space, topology, and hypotheses before computing.",
+    "setup": "Work in `L^2[0,1]`. Let `M` be the closed one-dimensional subspace of constant functions.",
     "steps": [
-      "Name the space and topology.",
-      "Check each theorem hypothesis.",
-      "Compute the decisive bound, limit, spectrum, or test functional."
+      "Write a candidate projection as `Pf=c`, because every vector in `M` is constant.",
+      "Impose orthogonality to `M`: for every constant `d`, `0=<f-c,d>=d integral_0^1 (f(t)-c) dt`.",
+      "Since `d` is arbitrary and the interval has measure one, solve `c=integral_0^1 f(t) dt`."
     ],
-    "answer": "Compute the decisive bound, limit, spectrum, or test functional.",
-    "check": "The example is classified by hypotheses, not by analogy."
+    "answer": "The projection is `Pf=(integral_0^1 f(t) dt) 1`. The error `f-Pf` is orthogonal to constants because its integral is zero.",
+    "check": "The computation uses closedness of constants and the Hilbert inner product, not pointwise minimization."
   },
   {
     "id": "ex:03-hilbert-spaces-contrast",
-    "title": "Hilbert Spaces contrast",
     "problem": "In l^2, e_n is weakly null but not norm null.",
-    "setup": "Name the space, topology, and hypotheses before computing.",
+    "setup": "Use the Riesz identification `(l^2)^*=l^2`, so weak convergence is tested against fixed `y in l^2`.",
     "steps": [
-      "Identify the tempting finite-dimensional conclusion.",
-      "Use the stated infinite-dimensional model.",
-      "Compute the property that blocks the shortcut."
+      "For a fixed `y=(y_k)`, compute `<e_n,y>=y_n`.",
+      "Every `l^2` sequence has coordinates tending to zero, so `y_n -> 0`.",
+      "Norm convergence fails because `||e_n-0||_2=1` for every `n`."
     ],
-    "answer": "Compute the property that blocks the shortcut.",
-    "check": "The contrast prevents false transfer from matrices."
+    "answer": "`e_n -> 0` weakly in `l^2`, but not in norm.",
+    "check": "Weak tests freeze the functional first; they do not allow `y=e_n` to vary with `n`."
   },
   {
     "id": "ex:03-hilbert-spaces-operator",
-    "title": "Hilbert Spaces operator model",
-    "problem": "Riesz represents bounded Hilbert functionals by vectors.",
-    "setup": "Name the space, topology, and hypotheses before computing.",
+    "problem": "Represent `F(f)=integral_0^1 f(t)t dt` as an inner product on `L^2[0,1]`.",
+    "setup": "Use the real Hilbert inner product `<f,g>=integral_0^1 f(t)g(t) dt`.",
     "steps": [
-      "Classify the operator or sequence.",
-      "State the computation that decides the classification.",
-      "Record the theorem that becomes available."
+      "Bound the functional: `|F(f)|<=||f||_2 ||t||_2` by Cauchy-Schwarz.",
+      "Compute `||t||_2=(integral_0^1 t^2 dt)^(1/2)=1/sqrt(3)`.",
+      "Choose representer `g(t)=t`, so `F(f)=<f,g>`."
     ],
-    "answer": "Record the theorem that becomes available.",
-    "check": "The model makes the theorem usable."
+    "answer": "Riesz representer is `g=t`, and `||F||=||g||_2=1/sqrt(3)`.",
+    "check": "The norm equality comes from Hilbert Riesz; the bound alone only gives `||F||<=1/sqrt(3)`."
+  },
+  {
+    "id": "ex:03-hilbert-spaces-closure",
+    "problem": "Show why closedness is necessary by using polynomials inside `L^2[0,1]`.",
+    "setup": "Let `P` be the subspace of polynomial functions in `L^2[0,1]`.",
+    "steps": [
+      "`P` is dense in `L^2[0,1]`, so for many non-polynomial `f`, `dist(f,P)=0`.",
+      "If `f` is not equal a.e. to a polynomial, then no element of `P` equals `f`.",
+      "Therefore distance zero is not attained, so a nearest point in `P` need not exist."
+    ],
+    "answer": "Projection theorem cannot apply to dense nonclosed subspaces.",
+    "check": "Completeness of the ambient Hilbert space is not enough; the subspace must be closed."
   }
 ]

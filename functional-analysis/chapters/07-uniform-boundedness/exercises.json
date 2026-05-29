@@ -45,27 +45,27 @@
     {
       "anchor": "sol:07-uniform-boundedness-routine",
       "exercise_anchor": "exr:07-uniform-boundedness-routine",
-      "solution": "Testing e_n gives ||T_n||=n."
+      "solution": "For every x, |T_n x|=n|x_n|<=n||x||_infty, so ||T_n||<=n. Testing e_n gives |T_n e_n|=n with ||e_n||_infty=1, hence ||T_n||=n."
     },
     {
       "anchor": "sol:07-uniform-boundedness-conceptual",
       "exercise_anchor": "exr:07-uniform-boundedness-conceptual",
-      "solution": "Closed sets E_n cover X; Baire gives one with interior, yielding a norm bound."
+      "solution": "Define E_n={x: sup_a ||T_a x||<=n}. These closed sets cover the Banach space X, so Baire gives one E_N with interior; translating and scaling that interior ball yields a uniform operator-norm bound."
     },
     {
       "anchor": "sol:07-uniform-boundedness-derivation",
       "exercise_anchor": "exr:07-uniform-boundedness-derivation",
-      "solution": "Pointwise convergence gives pointwise boundedness; uniform boundedness gives a common norm bound."
+      "solution": "If T_n x converges for each x, then sup_n ||T_n x|| is finite for each x. Uniform boundedness gives C=sup_n ||T_n||<infty, so the pointwise limit T satisfies ||T x||<=C||x||."
     },
     {
       "anchor": "sol:07-uniform-boundedness-synthesis",
       "exercise_anchor": "exr:07-uniform-boundedness-synthesis",
-      "solution": "The c_00 example is pointwise bounded but not uniformly bounded."
+      "solution": "For each fixed finitely supported x, the values n x_n vanish except at finitely many n, so they are bounded. But ||T_n||=n, so no uniform operator-norm bound exists; the missing hypothesis is completeness."
     },
     {
       "anchor": "sol:07-uniform-boundedness-error-diagnosis",
       "exercise_anchor": "exr:07-uniform-boundedness-error-diagnosis",
-      "solution": "The theorem requires a Banach domain."
+      "solution": "Uniform boundedness requires the domain to be Banach. On an incomplete normed space, pointwise bounded families can have unbounded operator norms, as the c_00 coordinate example shows."
     }
   ]
 }

@@ -20,7 +20,7 @@
       "type": "derivation",
       "anchor": "exr:11-weak-topologies-derivation",
       "difficulty": "medium",
-      "prompt": "Sketch Banach-Alaoglu.",
+      "prompt": "Sketch the Banach-Alaoglu weak-star compactness argument.",
       "originality_signature": "11-weak-topologies-derivation-clean-room-functional-analysis-2026-05-26",
       "solution_anchor": "sol:11-weak-topologies-derivation"
     },
@@ -45,7 +45,7 @@
     {
       "anchor": "sol:11-weak-topologies-routine",
       "exercise_anchor": "exr:11-weak-topologies-routine",
-      "solution": "Every l^1 test sequence has coordinates tending to zero."
+      "solution": "Every functional on c_0 is represented by an l^1 sequence a. Testing e_n gives a(e_n)=a_n, and every l^1 sequence has coordinates tending to zero."
     },
     {
       "anchor": "sol:11-weak-topologies-conceptual",
@@ -65,7 +65,7 @@
     {
       "anchor": "sol:11-weak-topologies-error-diagnosis",
       "exercise_anchor": "exr:11-weak-topologies-error-diagnosis",
-      "solution": "Nets may be required without metrizability."
+      "solution": "Compactness in a general weak-star topology is not necessarily sequential compactness. Without metrizability, a compactness proof may require nets rather than subsequences."
     }
   ]
 }

@@ -96,32 +96,58 @@ The canonical examples are c_0, l^p, L^p, C(K), shifts, diagonal operators, mult
 > [!example] Compact Operators canonical example {#ex:09-compact-operators-canonical}
 > **Problem.** Finite-rank maps are compact because bounded sets in finite-dimensional ranges are compact.
 >
-> **Solution.**
-> 1. Name the space and topology.
-> 2. Check each theorem hypothesis.
-> 3. Compute the decisive bound, limit, spectrum, or test functional.
+> **Setup.** Let `T:X->Y` be bounded and have finite-dimensional range `F`.
 >
-> **Check.** The example is classified by hypotheses, not by analogy.
+> **Steps.**
+> 1. If `(x_n)` is bounded in `X`, then `(T x_n)` is bounded in `Y` because `||T x_n||<=||T|| sup ||x_n||`.
+> 2. The sequence `(T x_n)` lies in finite-dimensional `F`.
+> 3. Closed bounded sets in finite-dimensional normed spaces are sequentially compact, so a subsequence of `(T x_n)` converges in norm.
+>
+> **Answer.** `T` is compact.
+>
+> **Check.** Finite-dimensional compactness is used only after the image has been trapped in the finite-dimensional range.
 
 > [!example] Compact Operators contrast {#ex:09-compact-operators-contrast}
 > **Problem.** The identity and unilateral shift on infinite-dimensional l^2 are bounded but noncompact.
 >
-> **Solution.**
-> 1. Identify the tempting finite-dimensional conclusion.
-> 2. Use the stated infinite-dimensional model.
-> 3. Compute the property that blocks the shortcut.
+> **Setup.** Use the orthonormal basis `(e_n)` in `l^2`.
 >
-> **Check.** The contrast prevents false transfer from matrices.
+> **Steps.**
+> 1. `(e_n)` is bounded because `||e_n||_2=1`.
+> 2. For `m != n`, `||e_m-e_n||_2=sqrt(2)`, so no subsequence is norm Cauchy.
+> 3. The identity sends `e_n` to `e_n`; the right shift sends `e_n` to `e_{n+1}`, which has the same separation.
+>
+> **Answer.** Both identity and unilateral shift are bounded noncompact operators on infinite-dimensional `l^2`.
+>
+> **Check.** Bounded image is not enough; compactness needs norm-convergent subsequences.
 
 > [!example] Compact Operators operator model {#ex:09-compact-operators-operator}
 > **Problem.** A diagonal operator on l^2 with entries a_n tending to zero is compact.
 >
-> **Solution.**
-> 1. Classify the operator or sequence.
-> 2. State the computation that decides the classification.
-> 3. Record the theorem that becomes available.
+> **Setup.** Let `D_a e_n=a_n e_n` on `l^2`, with `a_n -> 0`.
 >
-> **Check.** The model makes the theorem usable.
+> **Steps.**
+> 1. Define finite-rank truncations `D_N x=(a_1 x_1,...,a_N x_N,0,...)`.
+> 2. Compute `||(D_a-D_N)x||_2^2=sum_{n>N} |a_n|^2 |x_n|^2 <= (sup_{n>N}|a_n|)^2 ||x||_2^2`.
+> 3. Since `a_n -> 0`, `||D_a-D_N|| -> 0`, and a norm limit of compact operators is compact.
+>
+> **Answer.** `D_a` is compact.
+>
+> **Check.** The proof gives an operator-norm approximation, not only pointwise convergence.
+
+> [!example] Compact Operators spectral mini-example {#ex:09-compact-operators-spectral}
+> **Problem.** Read compact self-adjoint spectral behavior from `D e_n=(1/n)e_n`.
+>
+> **Setup.** Work on `l^2`; the diagonal entries are real and tend to zero.
+>
+> **Steps.**
+> 1. Each `e_n` is an eigenvector with eigenvalue `1/n`.
+> 2. The operator is compact by the diagonal truncation argument.
+> 3. The nonzero eigenvalues are isolated and can accumulate only at zero.
+>
+> **Answer.** This model shows compact self-adjoint spectral discreteness in its simplest form.
+>
+> **Check.** Zero is spectral even though it is not an eigenvalue here; compact spectrum may accumulate at zero.
 
 ## Practice
 

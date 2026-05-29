@@ -1,41 +1,50 @@
 [
   {
     "id": "ex:05-duality-canonical",
-    "title": "Duality canonical example",
-    "problem": "Point evaluation is bounded on C(K) with the sup norm.",
-    "setup": "Name the space, topology, and hypotheses before computing.",
+    "problem": "Compute the norm of point evaluation on `C(K)`.",
+    "setup": "Fix `t0 in K` and define `delta_t0(f)=f(t0)` on `C(K)` with the sup norm.",
     "steps": [
-      "Name the space and topology.",
-      "Check each theorem hypothesis.",
-      "Compute the decisive bound, limit, spectrum, or test functional."
+      "Bound the functional: `|delta_t0(f)|=|f(t0)|<=||f||_infty`.",
+      "Test on the constant function `1`, where `||1||_infty=1` and `delta_t0(1)=1`.",
+      "Combine upper and lower bounds to identify the exact dual norm."
     ],
-    "answer": "Compute the decisive bound, limit, spectrum, or test functional.",
-    "check": "The example is classified by hypotheses, not by analogy."
+    "answer": "`delta_t0` is bounded and `||delta_t0||=1`.",
+    "check": "The proof uses the sup norm. Point evaluation need not be bounded for every function-space norm."
   },
   {
     "id": "ex:05-duality-contrast",
-    "title": "Duality contrast",
-    "problem": "For 1<p<infinity, l^p duality pairs with l^q.",
-    "setup": "Name the space, topology, and hypotheses before computing.",
+    "problem": "Use Holder to build a functional on `l^p`.",
+    "setup": "Let `1<p<infinity`, `1/p+1/q=1`, and fix `y in l^q`. Define `F_y(x)=sum x_n y_n`.",
     "steps": [
-      "Identify the tempting finite-dimensional conclusion.",
-      "Use the stated infinite-dimensional model.",
-      "Compute the property that blocks the shortcut."
+      "Holder gives `|F_y(x)|<=||x||_p ||y||_q`, so `F_y` is bounded and `||F_y||<=||y||_q`.",
+      "For nonzero `y`, choose `x_n=sgn(y_n)|y_n|^(q-1) / ||y||_q^(q-1)`.",
+      "This `x` has `||x||_p=1` and gives `F_y(x)=||y||_q`, proving the reverse inequality."
     ],
-    "answer": "Compute the property that blocks the shortcut.",
-    "check": "The contrast prevents false transfer from matrices."
+    "answer": "`||F_y||=||y||_q`, and the pairing embeds `l^q` isometrically into `(l^p)^*`.",
+    "check": "Full representation of all functionals needs a theorem; this computation proves the norm for represented functionals."
   },
   {
     "id": "ex:05-duality-operator",
-    "title": "Duality operator model",
-    "problem": "c_0 has dual l^1, while l^infty has a larger dual than l^1.",
-    "setup": "Name the space, topology, and hypotheses before computing.",
+    "problem": "Show why `c_0` is not reflexive using the canonical embedding.",
+    "setup": "Use `c_0^*=l^1` and `(l^1)^*=l^infty`.",
     "steps": [
-      "Classify the operator or sequence.",
-      "State the computation that decides the classification.",
-      "Record the theorem that becomes available."
+      "The canonical map `J:c_0 -> c_0**` sends `x` to evaluation on `l^1`: `Jx(a)=sum a_n x_n`.",
+      "Under `c_0**=l^infty`, this identifies `Jx` with the same bounded sequence `x`.",
+      "The constant sequence `(1,1,...)` lies in `l^infty` but not in `c_0`, so `J` is not onto."
     ],
-    "answer": "Record the theorem that becomes available.",
-    "check": "The model makes the theorem usable."
+    "answer": "`c_0` is not reflexive.",
+    "check": "Isometry of the canonical embedding is not reflexivity; surjectivity is the missing condition."
+  },
+  {
+    "id": "ex:05-duality-endpoint-table",
+    "problem": "Classify common sequence-space dual and reflexivity facts.",
+    "setup": "Use this as a diagnostic before applying weak compactness or reflexivity theorems.",
+    "steps": [
+      "`1<p<infinity`: `(l^p)^*=l^q` and `l^p` is reflexive.",
+      "`l^1`: dual is `l^infty`, but `l^1` is not reflexive.",
+      "`c_0`: dual is `l^1`, bidual is `l^infty`, so not reflexive."
+    ],
+    "answer": "Reflexivity is stable in the middle `l^p` range, but fails at `l^1`, `c_0`, and `l^infty`.",
+    "check": "The table is a theorem-selection guard, not a substitute for representation proofs."
   }
 ]

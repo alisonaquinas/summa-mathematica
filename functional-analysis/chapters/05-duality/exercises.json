@@ -45,27 +45,27 @@
     {
       "anchor": "sol:05-duality-routine",
       "exercise_anchor": "exr:05-duality-routine",
-      "solution": "The norm is one: |f(t0)|<=||f||_infty and the constant one attains it."
+      "solution": "For every f, |f(t0)|<=||f||_infty, so the evaluation functional has norm at most one. The constant function 1 has sup norm one and evaluates to one, proving the norm is exactly one."
     },
     {
       "anchor": "sol:05-duality-conceptual",
       "exercise_anchor": "exr:05-duality-conceptual",
-      "solution": "l^1 embeds in (l^infty)* but does not exhaust it."
+      "solution": "Every l^1 sequence defines a bounded functional on l^infty by summation, so l^1 embeds in (l^infty)*. The endpoint dual is larger than this represented class, unlike the c_0 dual, which is exactly l^1."
     },
     {
       "anchor": "sol:05-duality-derivation",
       "exercise_anchor": "exr:05-duality-derivation",
-      "solution": "The pairing is bounded by ||a||_q||x||_p."
+      "solution": "Holder gives |sum a_n x_n|<=||a||_q||x||_p for every x in l^p. Thus x -> sum a_n x_n is linear and continuous, with operator norm at most ||a||_q."
     },
     {
       "anchor": "sol:05-duality-synthesis",
       "exercise_anchor": "exr:05-duality-synthesis",
-      "solution": "l^2 is reflexive; l^1 and c_0 are not."
+      "solution": "The Hilbert space l^2 is reflexive through Riesz representation. The space c_0 has bidual l^infty, and l^1 has dual l^infty with a larger bidual, so neither endpoint example is reflexive."
     },
     {
       "anchor": "sol:05-duality-error-diagnosis",
       "exercise_anchor": "exr:05-duality-error-diagnosis",
-      "solution": "Hilbert Riesz requires Hilbert inner-product structure."
+      "solution": "Hilbert Riesz represents functionals by inner products only in Hilbert spaces. A general Banach space may have no compatible inner product, so its dual must be handled by Banach-space duality tools."
     }
   ]
 }

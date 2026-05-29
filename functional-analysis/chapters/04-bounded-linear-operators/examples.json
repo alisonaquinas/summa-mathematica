@@ -1,41 +1,50 @@
 [
   {
     "id": "ex:04-bounded-linear-operators-canonical",
-    "title": "Bounded Linear Operators canonical example",
-    "problem": "Right and left shifts on l^p are bounded operators.",
-    "setup": "Name the space, topology, and hypotheses before computing.",
+    "problem": "Compute the norm of the right shift on `l^p`, `1<=p<=infty`.",
+    "setup": "Define `S(x_1,x_2,...)=(0,x_1,x_2,...)`.",
     "steps": [
-      "Name the space and topology.",
-      "Check each theorem hypothesis.",
-      "Compute the decisive bound, limit, spectrum, or test functional."
+      "For `1<=p<infty`, compute `||Sx||_p^p=0+sum |x_n|^p=||x||_p^p`.",
+      "For `p=infty`, compute `||Sx||_infty=sup{0,|x_1|,|x_2|,...}=||x||_infty`.",
+      "Since equality holds for every `x`, the best bound is exactly one."
     ],
-    "answer": "Compute the decisive bound, limit, spectrum, or test functional.",
-    "check": "The example is classified by hypotheses, not by analogy."
+    "answer": "`S` is linear and bounded with `||S||=1`.",
+    "check": "Boundedness uses one constant for all vectors; exact norm needs equality, not only an upper bound."
   },
   {
     "id": "ex:04-bounded-linear-operators-contrast",
-    "title": "Bounded Linear Operators contrast",
-    "problem": "Diagonal maps D(x)_n=a_n x_n are bounded exactly when a is bounded.",
-    "setup": "Name the space, topology, and hypotheses before computing.",
+    "problem": "Prove `D(x)_n=a_n x_n` is bounded on `l^2` exactly when `a in l^infty`.",
+    "setup": "Let `D_a` be the diagonal map on `l^2`.",
     "steps": [
-      "Identify the tempting finite-dimensional conclusion.",
-      "Use the stated infinite-dimensional model.",
-      "Compute the property that blocks the shortcut."
+      "If `a` is bounded, then `||D_a x||_2^2=sum |a_n|^2 |x_n|^2 <= ||a||_infty^2 ||x||_2^2`.",
+      "Hence `||D_a||<=||a||_infty`.",
+      "Test on basis vectors: `||D_a e_n||_2=|a_n|`, so `||D_a||>=sup_n |a_n|`."
     ],
-    "answer": "Compute the property that blocks the shortcut.",
-    "check": "The contrast prevents false transfer from matrices."
+    "answer": "`D_a` is bounded iff `sup_n |a_n|<infty`, and then `||D_a||=||a||_infty`.",
+    "check": "The basis-vector lower bound prevents an unbounded diagonal from hiding inside finite truncations."
   },
   {
     "id": "ex:04-bounded-linear-operators-operator",
-    "title": "Bounded Linear Operators operator model",
-    "problem": "Multiplication M_g on L^p is bounded for g in L^infty.",
-    "setup": "Name the space, topology, and hypotheses before computing.",
+    "problem": "Bound multiplication `M_g f=gf` on `L^p` when `g in L^infty`.",
+    "setup": "Work on a measure space and use `1<=p<=infty`.",
     "steps": [
-      "Classify the operator or sequence.",
-      "State the computation that decides the classification.",
-      "Record the theorem that becomes available."
+      "For `p<infty`, compute `||gf||_p^p=integral |g|^p |f|^p <= ||g||_infty^p ||f||_p^p`.",
+      "For `p=infty`, compute `||gf||_infty<=||g||_infty ||f||_infty`.",
+      "On sets where `|g|` is near its essential supremum, choose `f` supported there to force the lower bound."
     ],
-    "answer": "Record the theorem that becomes available.",
-    "check": "The model makes the theorem usable."
+    "answer": "`M_g` is bounded and `||M_g||=||g||_infty`.",
+    "check": "Essential supremum is the right norm; pointwise supremum can change on null sets."
+  },
+  {
+    "id": "ex:04-bounded-linear-operators-unbounded",
+    "problem": "Show differentiation is unbounded on polynomials with the sup norm on `[0,1]`.",
+    "setup": "Let `T(p)=p'` on the polynomial space with `||p||_infty=sup_[0,1] |p(t)|`.",
+    "steps": [
+      "Use `p_n(t)=t^n`; then `||p_n||_infty=1`.",
+      "Compute `T p_n = n t^(n-1)`, so `||T p_n||_infty=n`.",
+      "No constant `C` can satisfy `||T p_n||<=C||p_n||` for all `n`."
+    ],
+    "answer": "Differentiation is linear but not bounded in this normed-space model.",
+    "check": "The domain choice matters; the same formula can be closed or bounded only after changing space and norm."
   }
 ]

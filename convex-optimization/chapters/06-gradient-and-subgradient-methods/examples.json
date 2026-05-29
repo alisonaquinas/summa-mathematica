@@ -1,14 +1,28 @@
 [
   {
-    "id": "ex:convex-optimization-gradient-and-subgradient-methods",
-    "problem": "Classify a starter task for Gradient And Subgradient Methods.",
-    "setup": "The task mentions descent, step sizes, rates.",
+    "id": "ex:convex-optimization-gradient-step-failure",
+    "problem": "Show that gradient descent can increase `f(x) = x^2`.",
+    "setup": "Start at `x0 = 1` with step size `alpha = 2`.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Compute `grad f(1) = 2`.",
+      "Update `x1 = 1 - 2*2 = -3`.",
+      "Evaluate `f(1) = 1`.",
+      "Evaluate `f(-3) = 9`."
     ],
-    "answer": "The task belongs in Gradient And Subgradient Methods when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "The objective increased because the step was too large.",
+    "check": "Smoothness gives a safe step scale; it does not bless every step."
+  },
+  {
+    "id": "ex:convex-optimization-subgradient-iterate",
+    "problem": "Run one subgradient step for `f(x) = |x|` from `x0 = 3` with\n`alpha = 1`.",
+    "setup": "At positive `x`, a subgradient is `1`.",
+    "steps": [
+      "Choose `g0 = 1`.",
+      "Compute `x1 = 3 - 1*1 = 2`.",
+      "Compare `f(3) = 3` and `f(2) = 2`.",
+      "Note that this decrease is not guaranteed for every nonsmooth step."
+    ],
+    "answer": "The first iterate is `x1 = 2`.",
+    "check": "The update used a valid subgradient, not an ordinary derivative at\na kink."
   }
 ]

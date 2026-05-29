@@ -1,12 +1,45 @@
-[
-  {
-    "id": "exr:convex-optimization-convex-problems-definition",
-    "prompt": "Write the central definition needed for Convex Problems and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:convex-optimization-convex-problems-routing",
-    "prompt": "Give one problem that belongs in Convex Problems and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "modeling",
+      "anchor": "exr:convex-optimization-convex-problems-infinity-epigraph",
+      "difficulty": "routine",
+      "prompt": "Put minimize ||Ax - b||_infinity into epigraph form.",
+      "originality_signature": "Clean-room convex-problems epigraph modeling exercise.",
+      "solution_anchor": "sol:convex-optimization-convex-problems-infinity-epigraph"
+    },
+    {
+      "type": "diagnostic",
+      "anchor": "exr:convex-optimization-convex-problems-log-existence",
+      "difficulty": "medium",
+      "prompt": "Decide whether minimize -log x subject to x >= 1 is convex and whether a minimizer exists.",
+      "originality_signature": "Clean-room convex-problems existence exercise.",
+      "solution_anchor": "sol:convex-optimization-convex-problems-log-existence"
+    },
+    {
+      "type": "diagnostic",
+      "anchor": "exr:convex-optimization-convex-problems-equality-warning",
+      "difficulty": "challenge",
+      "prompt": "Give one nonconvex equality constraint and explain why affine equality is the allowed convex route.",
+      "originality_signature": "Clean-room convex-problems equality diagnostic exercise.",
+      "solution_anchor": "sol:convex-optimization-convex-problems-equality-warning"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:convex-optimization-convex-problems-infinity-epigraph",
+      "exercise_anchor": "exr:convex-optimization-convex-problems-infinity-epigraph",
+      "solution": "Introduce t and minimize t subject to -t <= (Ax - b)_i <= t for every residual coordinate i. Equivalently add (Ax - b)_i - t <= 0 and -(Ax - b)_i - t <= 0. These are affine inequalities."
+    },
+    {
+      "anchor": "sol:convex-optimization-convex-problems-log-existence",
+      "exercise_anchor": "exr:convex-optimization-convex-problems-log-existence",
+      "solution": "The function -log x is convex on x > 0, and the feasible set x >= 1 lies in that domain. But -log x decreases without bound as x goes to infinity, so the problem has no finite minimizer and the infimum is -infinity."
+    },
+    {
+      "anchor": "sol:convex-optimization-convex-problems-equality-warning",
+      "exercise_anchor": "exr:convex-optimization-convex-problems-equality-warning",
+      "solution": "The equality x^2 = 1 is nonconvex because its feasible set {-1,1} has midpoint 0, which is infeasible. Affine equalities Ax = b are allowed because their solution sets are affine spaces and are closed under convex combinations."
+    }
+  ]
+}

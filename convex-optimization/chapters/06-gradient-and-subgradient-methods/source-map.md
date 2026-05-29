@@ -2,15 +2,29 @@
 
 ## Indexed Sources
 
-- `docs/convex-optimization-source-notes.md`
+- `convex-optimization-source-notes section-gradient-and-subgradient-methods`
 - `sources/convex-optimization/`
 
-## Draft Coverage
+## Clean-Room Expansion Coverage
 
-- `descent` maps to `docs/convex-optimization-source-notes.md` and `sources/convex-optimization/`.
-- `step sizes` maps to `docs/convex-optimization-source-notes.md` and `sources/convex-optimization/`.
-- `rates` maps to `docs/convex-optimization-source-notes.md` and `sources/convex-optimization/`.
+- `descent` is taught through safe and unsafe gradient steps.
+- `step sizes` are taught through Lipschitz-gradient and diminishing-rule
+  diagnostics.
+- `rates` are treated as assumption-dependent claims tied to smooth,
+  strongly-convex, or nonsmooth regimes.
+
+## Alignment Notes
+
+- `chapter.md` preserves
+  `def:convex-optimization-gradient-and-subgradient-methods` and
+  `thm:convex-optimization-gradient-and-subgradient-methods`.
+- `examples.json` was regenerated from anchored worked examples in
+  `chapter.md`.
+- `exercises.json` supplies iteration, step-rule, and subgradient exercises
+  with complete solutions.
+- `knowledge.json` adds descent-step and subgradient-step anchors.
 
 ## Rights Posture
 
-Use these indexed sources as boundary and planning evidence. Do not copy restricted source prose into the book. Replacement chapters must be clean-room synthesis or based on explicitly open/repo-derived material.
+Indexed sources are boundary and planning evidence only. No restricted source
+prose, source-cache text, or fabricated excerpts were used.

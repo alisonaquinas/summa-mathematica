@@ -1,12 +1,45 @@
-[
-  {
-    "id": "exr:convex-optimization-convex-sets-definition",
-    "prompt": "Write the central definition needed for Convex Sets and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:convex-optimization-convex-sets-routing",
-    "prompt": "Give one problem that belongs in Convex Sets and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "proof",
+      "anchor": "exr:convex-optimization-convex-sets-intersection",
+      "difficulty": "routine",
+      "prompt": "Prove that an arbitrary intersection of convex sets in the same vector space is convex.",
+      "originality_signature": "Clean-room convex-sets intersection exercise.",
+      "solution_anchor": "sol:convex-optimization-convex-sets-intersection"
+    },
+    {
+      "type": "certificate",
+      "anchor": "exr:convex-optimization-convex-sets-separation-square",
+      "difficulty": "medium",
+      "prompt": "Give a separating inequality for the point (2,2) and the unit square [0,1]^2.",
+      "originality_signature": "Clean-room convex-sets separation certificate exercise.",
+      "solution_anchor": "sol:convex-optimization-convex-sets-separation-square"
+    },
+    {
+      "type": "diagnostic",
+      "anchor": "exr:convex-optimization-convex-sets-polyhedron",
+      "difficulty": "challenge",
+      "prompt": "Decide whether {x : Ax <= b, Cx = d} is convex, and state exactly which closure facts are used.",
+      "originality_signature": "Clean-room convex-sets polyhedron routing exercise.",
+      "solution_anchor": "sol:convex-optimization-convex-sets-polyhedron"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:convex-optimization-convex-sets-intersection",
+      "exercise_anchor": "exr:convex-optimization-convex-sets-intersection",
+      "solution": "Let C = intersection_i C_i and take x,y in C. Then x,y lie in every C_i. For 0 <= theta <= 1, convexity of each C_i gives theta x + (1 - theta)y in C_i for every i. Hence the mixture lies in the intersection C."
+    },
+    {
+      "anchor": "sol:convex-optimization-convex-sets-separation-square",
+      "exercise_anchor": "exr:convex-optimization-convex-sets-separation-square",
+      "solution": "Every point x in [0,1]^2 satisfies x1 + x2 <= 2. The point z = (2,2) has z1 + z2 = 4, so the linear inequality x1 + x2 <= 2 separates the square from z."
+    },
+    {
+      "anchor": "sol:convex-optimization-convex-sets-polyhedron",
+      "exercise_anchor": "exr:convex-optimization-convex-sets-polyhedron",
+      "solution": "Each row inequality a_i dot x <= b_i is a halfspace, hence convex. Each equality row c_j dot x = d_j is an affine hyperplane, hence convex. The feasible set is the intersection of these convex sets, so it is convex."
+    }
+  ]
+}

@@ -13,109 +13,152 @@ exports:
 
 ## Question
 
-How to recognize the part of Convex Optimization where duality is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How does the Lagrangian convert constraints into lower bounds, and when does
+the best lower bound equal the primal optimum?
 
 ## Learning Targets
 
-- Use Lagrangian as a load-bearing idea, not just as vocabulary.
-- Use weak duality as a load-bearing idea, not just as vocabulary.
-- Use strong duality as a load-bearing idea, not just as vocabulary.
-- Build a worked example around Lagrangian.
-- Explain when a problem involving duality should instead route to a prerequisite or continuation chapter.
+- Build a Lagrangian with correct multiplier signs.
+- Prove weak duality from one line of inequalities.
+- Derive simple dual problems by minimizing the Lagrangian over primal variables.
+- Recognize Slater-type conditions as routes to strong duality.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/convex-optimization-source-notes.md` and the local source family
-under `sources/convex-optimization/` as the boundary map. It avoids copying restricted
-source prose.
+This chapter assumes standard convex problem form, affine algebra, and
+subgradient ideas. It is clean-room exposition tied to the local source map.
 
 ## Motivation
 
-The point of this chapter is to stop treating duality as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is Lagrangian, weak duality, and strong duality.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of Lagrangian.
-Third, use weak duality and strong duality to check whether the proposed argument is valid.
+Duality is a certificate language. The primal problem asks for the best
+feasible decision. The dual problem asks for the best lower bound that can be
+proved by combining constraints. When the two values match, the optimization
+problem has both an answer and a certificate explaining why no better answer is
+possible.
 
 ## Core Definitions
 
 > [!def] Duality Core Object {#def:convex-optimization-duality}
-> The core object of this chapter is the structure that packages Lagrangian, weak duality, and strong duality
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> For a problem minimizing `f0(x)` subject to `fi(x) <= 0` and `Ax = b`, the
+> Lagrangian is `L(x, lambda, nu) = f0(x) + sum_i lambda_i fi(x) + nu dot (Ax -
+> b)`, with `lambda_i >= 0`.
+
+> [!def] Dual Function {#def:convex-optimization-dual-function}
+> The dual function is `g(lambda, nu) = inf_x L(x, lambda, nu)`. For every
+> `lambda >= 0`, it gives a lower bound on the primal optimum.
+
+> [!def] Strong Duality {#def:convex-optimization-strong-duality}
+> Strong duality holds when the best dual lower bound equals the primal optimum.
+> Constraint qualifications, such as strict feasibility in many convex problems,
+> are common ways to justify this equality.
 
 > [!thm] Duality Working Test {#thm:convex-optimization-duality}
-> A problem belongs in this chapter when its solution genuinely depends on
-> Lagrangian, weak duality, and strong duality. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> If `lambda >= 0`, then `g(lambda, nu) <= p*`, where `p*` is the primal optimal
+> value. Equality requires additional hypotheses; weak duality does not.
 
 ## Standard Workflow
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of Lagrangian, weak duality, and strong duality is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+1. Put the primal in minimization form with `fi(x) <= 0`.
+2. Attach nonnegative multipliers to inequalities and free multipliers to
+   equalities.
+3. Minimize the Lagrangian over primal variables.
+4. Keep only multiplier values for which the infimum is finite.
+5. Maximize the resulting dual function.
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+## Worked Route: a one-variable constrained quadratic
 
-## Worked Example
+Consider
 
-> [!ex] First Routing Example {#ex:convex-optimization-duality}
-> Problem: Decide whether a sample task belongs to duality.
-> Setup: Compare the task against the targets Lagrangian, weak duality, and strong duality.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where Lagrangian is visible.
-> 4. Try one boundary case where weak duality fails or must be strengthened.
-> Answer: The task belongs here exactly when Lagrangian, weak duality, and strong duality control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+```text
+minimize    x^2
+subject to  x >= 1.
+```
 
-## Proof And Computation Pattern
+Write the constraint as `1 - x <= 0`. The Lagrangian is
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to Lagrangian, and then use weak duality as the first test. If the test
-passes, continue to strong duality. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+```text
+L(x, lambda) = x^2 + lambda(1 - x), with lambda >= 0.
+```
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to Lagrangian, verify the
-condition attached to weak duality, and report the conclusion with the assumptions
-still attached.
+For fixed `lambda`, minimize over `x`: the derivative is
+`2x - lambda`, so `x = lambda/2`. Substitute:
 
-## Common Failure Modes
+```text
+g(lambda) = (lambda/2)^2 + lambda(1 - lambda/2)
+          = lambda - lambda^2/4.
+```
 
-- Treating Lagrangian as a label without checking its hypotheses.
-- Using weak duality in a setting where the required structure has not been built.
-- Forgetting that strong duality may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+The dual problem is maximize `lambda - lambda^2/4` subject to `lambda >= 0`.
+The maximizer solves `1 - lambda/2 = 0`, so `lambda* = 2` and dual value `1`.
+The primal minimizer is `x* = 1` with value `1`. The values match.
 
-## Worked Example Queue
+## Weak Duality In One Line
 
-1. A minimal concrete example where Lagrangian is visible by direct inspection.
-2. A proof or derivation where weak duality supplies the decisive step.
-3. A boundary example where strong duality forces a handoff or stronger hypothesis.
+If `x` is primal feasible and `lambda >= 0`, then each `lambda_i fi(x) <= 0`
+and `nu dot (Ax - b) = 0`. Therefore
+
+```text
+L(x, lambda, nu) <= f0(x).
+```
+
+Taking the infimum over all `x` on the left gives `g(lambda, nu) <= f0(x)` for
+every feasible `x`, hence `g(lambda, nu) <= p*`.
+
+## Boundary Cases And Nonexamples
+
+The sign of an inequality multiplier is not cosmetic. If a constraint is
+written as `x - 1 >= 0`, the multiplier rule changes after converting to
+`1 - x <= 0`. Using a nonnegative multiplier with the wrong sign can produce an
+upper bound while calling it a lower bound.
+
+Strong duality can fail outside the hypotheses. A duality gap is not a
+contradiction of weak duality; it means the best certificate in the chosen dual
+family is not tight.
+
+## Route Selection
+
+| Need | Route | Main check |
+|---|---|---|
+| Lower bound certificate | Lagrangian dual | Multiplier signs correct |
+| Equality of bounds | Strong duality | Constraint qualification or problem theorem |
+| Sensitivity to constraint changes | KKT and multipliers | Active constraints identified |
+| Cone constraints | Conic duality | Dual cone membership |
+| Algorithm stopping certificate | Primal-dual gap | Feasibility and bound both computed |
+
+> [!ex] Weak duality certificate {#ex:convex-optimization-duality-weak}
+> **Problem.** Give a lower bound for `minimize x^2` subject to `x >= 1` using
+> `lambda = 1`.
+> **Setup.** Use `L(x, lambda) = x^2 + lambda(1 - x)`.
+> **Steps.**
+> 1. Set `lambda = 1`.
+> 2. Minimize `x^2 + 1 - x` over all real `x`.
+> 3. The minimizer is `x = 1/2`.
+> 4. The value is `1/4 + 1 - 1/2 = 3/4`.
+> **Answer.** The certificate proves the primal value is at least `3/4`.
+> **Check.** The bound is valid but not tight; `lambda = 2` gives value `1`.
+
+> [!ex] Multiplier sign diagnostic {#ex:convex-optimization-duality-sign}
+> **Problem.** Explain why `lambda(x - 1)` with `lambda >= 0` is the wrong
+> Lagrangian penalty for the constraint `x >= 1` in minimization lower bounds.
+> **Setup.** Feasible points have `x - 1 >= 0`.
+> **Steps.**
+> 1. Adding `lambda(x - 1)` increases the objective on feasible points.
+> 2. A lower-bound proof needs the Lagrangian to be no larger than the primal
+> objective on feasible points.
+> 3. Convert the constraint to `1 - x <= 0`.
+> 4. Use `lambda(1 - x)` with `lambda >= 0`.
+> **Answer.** The sign must make the penalty nonpositive on feasible points.
+> **Check.** This is the most common dual construction error.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Derive the dual of `minimize (x - 2)^2` subject to `x <= 0`.
+2. Prove weak duality for one equality constraint and one inequality constraint.
+3. Give an example of a feasible multiplier that gives a valid but non-tight
+   lower bound.
 
 ## Source Notes
 
-- Primary index: `docs/convex-optimization-source-notes.md`.
-- Source cache family: `sources/convex-optimization/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Primary index: `convex-optimization-source-notes section-duality`.
+- Source posture: clean-room synthesis from standard convex duality and the
+  repository source boundary; no restricted cache prose or examples used.

@@ -1,14 +1,28 @@
 [
   {
-    "id": "ex:convex-optimization-newton-and-interior-point-methods",
-    "problem": "Classify a starter task for Newton And Interior Point Methods.",
-    "setup": "The task mentions Newton step, barrier methods, central path.",
+    "id": "ex:convex-optimization-newton-step",
+    "problem": "Take one Newton step for `f(x) = x^2 + 4x + 7` from `x0 = 0`.",
+    "setup": "Use `p = -f'(x)/f''(x)`.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Compute `f'(x) = 2x + 4`.",
+      "Compute `f''(x) = 2`.",
+      "At `x0 = 0`, the step is `p = -4/2 = -2`.",
+      "Update `x1 = -2`."
     ],
-    "answer": "The task belongs in Newton And Interior Point Methods when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "Newton reaches the minimizer `-2` in one step.",
+    "check": "This exactness is special to quadratics."
+  },
+  {
+    "id": "ex:convex-optimization-barrier-central-path",
+    "problem": "Find the barrier minimizer of `t x - log(x - 1)`.",
+    "setup": "Work on the strict domain `x > 1`.",
+    "steps": [
+      "Differentiate to get `t - 1/(x - 1)`.",
+      "Set it equal to zero.",
+      "Solve `x - 1 = 1/t`.",
+      "Check that `x = 1 + 1/t` lies in the strict domain."
+    ],
+    "answer": "The central-path point is `x_t = 1 + 1/t`.",
+    "check": "Increasing `t` moves the point toward the boundary optimum."
   }
 ]

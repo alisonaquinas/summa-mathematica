@@ -4,14 +4,20 @@
     {
       "id": "def:convex-optimization-applications",
       "deps": []
+    },
+    {
+      "id": "def:convex-optimization-least-squares",
+      "deps": []
+    },
+    {
+      "id": "def:convex-optimization-geometric-program",
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:convex-optimization-applications",
-      "deps": [
-        "def:convex-optimization-applications"
-      ]
+      "deps": []
     }
   ],
   "exports": [

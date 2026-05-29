@@ -13,109 +13,147 @@ exports:
 
 ## Question
 
-How to recognize the part of Convex Optimization where proximal and splitting methods is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How do prox operators, projected gradient, and splitting methods exploit
+structure that plain gradient descent ignores?
 
 ## Learning Targets
 
-- Use prox operators as a load-bearing idea, not just as vocabulary.
-- Use projected gradient as a load-bearing idea, not just as vocabulary.
-- Use ADMM preview as a load-bearing idea, not just as vocabulary.
-- Build a worked example around prox operators.
-- Explain when a problem involving proximal and splitting methods should instead route to a prerequisite or continuation chapter.
+- Compute prox operators for simple penalties and constraints.
+- Interpret projection as the prox of an indicator function.
+- Apply proximal gradient to smooth-plus-nonsmooth objectives.
+- Recognize ADMM as a splitting route for separable objectives with coupling.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/convex-optimization-source-notes.md` and the local source family
-under `sources/convex-optimization/` as the boundary map. It avoids copying restricted
-source prose.
+This chapter assumes convex functions, subgradients, projections, and basic
+first-order methods. The exposition is clean-room and source-boundary aware.
 
 ## Motivation
 
-The point of this chapter is to stop treating proximal and splitting methods as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is prox operators, projected gradient, and ADMM preview.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of prox operators.
-Third, use projected gradient and ADMM preview to check whether the proposed argument is valid.
+Many useful convex objectives are composite: one part is smooth and another is
+nonsmooth but simple. Taking a subgradient of the whole expression ignores that
+structure. Proximal methods keep the smooth part in a gradient step and solve
+the simple nonsmooth part exactly.
 
 ## Core Definitions
 
 > [!def] Proximal And Splitting Methods Core Object {#def:convex-optimization-proximal-and-splitting-methods}
-> The core object of this chapter is the structure that packages prox operators, projected gradient, and ADMM preview
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> A proximal or splitting method decomposes a convex problem into pieces whose
+> gradient, projection, prox, or constrained subproblem can be computed more
+> cheaply than solving the full problem at once.
+
+> [!def] Prox Operator {#def:convex-optimization-prox-operator}
+> The prox operator of a convex function `h` at parameter `alpha > 0` is
+> `prox_{alpha h}(v) = argmin_x h(x) + (1/(2 alpha)) ||x - v||^2`.
+
+> [!def] Projected Gradient {#def:convex-optimization-projected-gradient}
+> Projected gradient for minimizing smooth `f` over a convex set `C` uses
+> `x_{k+1} = projection_C(x_k - alpha grad f(x_k))`.
 
 > [!thm] Proximal And Splitting Methods Working Test {#thm:convex-optimization-proximal-and-splitting-methods}
-> A problem belongs in this chapter when its solution genuinely depends on
-> prox operators, projected gradient, and ADMM preview. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> Use proximal gradient when the objective has the form `f + h`, where `f` is
+> smooth convex and `h` is convex with a tractable prox. Use projection when
+> `h` is the indicator of a simple convex set.
 
 ## Standard Workflow
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of prox operators, projected gradient, and ADMM preview is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+1. Split the objective into smooth and nonsmooth pieces.
+2. Check whether the nonsmooth piece has a known prox.
+3. If constraints are simple, express them as an indicator function.
+4. Choose step sizes from the smooth gradient's Lipschitz constant.
+5. Use residuals or objective decrease appropriate to the splitting method.
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+## Worked Route: soft-thresholding
 
-## Worked Example
+Compute `prox_{alpha |.|}(v)` in one dimension:
 
-> [!ex] First Routing Example {#ex:convex-optimization-proximal-and-splitting-methods}
-> Problem: Decide whether a sample task belongs to proximal and splitting methods.
-> Setup: Compare the task against the targets prox operators, projected gradient, and ADMM preview.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where prox operators is visible.
-> 4. Try one boundary case where projected gradient fails or must be strengthened.
-> Answer: The task belongs here exactly when prox operators, projected gradient, and ADMM preview control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+```text
+minimize_x alpha |x| + (1/2)(x - v)^2.
+```
 
-## Proof And Computation Pattern
+If `x > 0`, stationarity gives `alpha + x - v = 0`, so `x = v - alpha`, valid
+when `v > alpha`. If `x < 0`, stationarity gives `-alpha + x - v = 0`, so
+`x = v + alpha`, valid when `v < -alpha`. At `x = 0`, the subgradient condition
+is `0 in alpha[-1,1] - v`, valid when `|v| <= alpha`.
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to prox operators, and then use projected gradient as the first test. If the test
-passes, continue to ADMM preview. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+Thus
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to prox operators, verify the
-condition attached to projected gradient, and report the conclusion with the assumptions
-still attached.
+```text
+prox_{alpha |.|}(v) = sign(v) max(|v| - alpha, 0).
+```
 
-## Common Failure Modes
+With `v = 3` and `alpha = 1`, the prox is `2`. With `v = 0.4`, it is `0`.
 
-- Treating prox operators as a label without checking its hypotheses.
-- Using projected gradient in a setting where the required structure has not been built.
-- Forgetting that ADMM preview may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+## Projection As Prox
 
-## Worked Example Queue
+Let `I_C(x)` be `0` for `x in C` and `+infinity` otherwise. Then
 
-1. A minimal concrete example where prox operators is visible by direct inspection.
-2. A proof or derivation where projected gradient supplies the decisive step.
-3. A boundary example where ADMM preview forces a handoff or stronger hypothesis.
+```text
+prox_{I_C}(v) = argmin_{x in C} (1/2)||x - v||^2,
+```
+
+which is the Euclidean projection. This is why projected gradient is a proximal
+method in disguise.
+
+## ADMM Preview
+
+ADMM is useful when a problem can be written as minimizing `f(x) + h(z)`
+subject to a coupling equation such as `Ax + Bz = c`. It alternates between
+subproblems in `x` and `z` and then updates a multiplier-like variable. The
+preview rule is simple: use ADMM only when the split makes the subproblems
+easier than the original problem.
+
+## Boundary Cases And Nonexamples
+
+A prox formula is tied to a norm and parameter convention. Changing
+`(1/(2 alpha))||x - v||^2` to another scaling changes the threshold.
+
+Splitting can be slower than a direct method when the split subproblems are not
+actually simple. Decomposition is not an automatic improvement.
+
+## Route Selection
+
+| Structure | Route | Main check |
+|---|---|---|
+| Smooth plus `l1` penalty | Proximal gradient | Soft-thresholding prox |
+| Smooth objective over box | Projected gradient | Box projection is clipping |
+| Equality-coupled separable terms | ADMM preview | Subproblems simple after split |
+| General nonsmooth objective | Subgradient method | No tractable prox available |
+| Cone or SDP constraints | Conic solver or projection | Projection may be expensive |
+
+> [!ex] Box projection {#ex:convex-optimization-proximal-box-projection}
+> **Problem.** Project `v = (-1, 0.3, 4)` onto the box `[0,1]^3`.
+> **Setup.** Projection onto a box clips each coordinate independently.
+> **Steps.**
+> 1. Clip `-1` upward to `0`.
+> 2. Keep `0.3` because it is already in `[0,1]`.
+> 3. Clip `4` downward to `1`.
+> 4. Assemble the projected vector.
+> **Answer.** The projection is `(0, 0.3, 1)`.
+> **Check.** Each coordinate solves a one-dimensional nearest-point problem.
+
+> [!ex] Soft-threshold step {#ex:convex-optimization-proximal-soft-threshold}
+> **Problem.** Compute `prox_{0.5 |.|}(1.2)`.
+> **Setup.** Use `sign(v) max(|v| - alpha, 0)`.
+> **Steps.**
+> 1. Here `v = 1.2` and `alpha = 0.5`.
+> 2. Compute `|v| - alpha = 0.7`.
+> 3. Keep the positive sign.
+> 4. Return `0.7`.
+> **Answer.** The prox value is `0.7`.
+> **Check.** The penalty shrinks the value toward zero but does not cross it.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Compute `prox_{2 |.|}(-3)`.
+2. Write projected gradient for minimizing `(x - 5)^2` over `[0,2]` and run one
+   step from `x0 = 1` with `alpha = 1/4`.
+3. Explain why an `l1`-regularized least-squares problem routes to proximal
+   gradient rather than plain gradient descent.
 
 ## Source Notes
 
-- Primary index: `docs/convex-optimization-source-notes.md`.
-- Source cache family: `sources/convex-optimization/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Primary index:
+  `convex-optimization-source-notes section-proximal-and-splitting-methods`.
+- Source posture: clean-room synthesis from standard proximal methods and the
+  repository source boundary; no restricted cache prose or examples used.

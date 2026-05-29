@@ -5,12 +5,21 @@
 - `docs/reinforcement-learning-source-notes.md`
 - `sources/reinforcement-learning/`
 
-## Draft Coverage
+## Clean-Room Coverage
 
-- `linear features` maps to `docs/reinforcement-learning-source-notes.md` and `sources/reinforcement-learning/`.
-- `projected Bellman equation` maps to `docs/reinforcement-learning-source-notes.md` and `sources/reinforcement-learning/`.
-- `stability` maps to `docs/reinforcement-learning-source-notes.md` and `sources/reinforcement-learning/`.
+- `linear features` supports parameterized value estimates and TD updates.
+- `projected Bellman equation` supports projection after Bellman updates leave
+  the representable class.
+- `stability` supports the approximation, bootstrapping, and off-policy warning.
+
+## Authored Artifacts
+
+- Chapter worked route: semi-gradient TD update with two features.
+- `examples.json`: linear update calculation.
+- `exercises.json`: semi-gradient update plus projection diagnostic.
 
 ## Rights Posture
 
-Use these indexed sources as boundary and planning evidence. Do not copy restricted source prose into the book. Replacement chapters must be clean-room synthesis or based on explicitly open/repo-derived material.
+Use these indexed sources as boundary and planning evidence. Do not copy
+restricted source prose into the book. This chapter is clean-room synthesis
+based on the local source map.

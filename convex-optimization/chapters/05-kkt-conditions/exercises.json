@@ -1,12 +1,45 @@
-[
-  {
-    "id": "exr:convex-optimization-kkt-conditions-definition",
-    "prompt": "Write the central definition needed for KKT Conditions and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:convex-optimization-kkt-conditions-routing",
-    "prompt": "Give one problem that belongs in KKT Conditions and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "calculation",
+      "anchor": "exr:convex-optimization-kkt-conditions-plane",
+      "difficulty": "routine",
+      "prompt": "Solve the KKT system for minimize x^2 + y^2 subject to x + y >= 1.",
+      "originality_signature": "Clean-room KKT active constraint exercise.",
+      "solution_anchor": "sol:convex-optimization-kkt-conditions-plane"
+    },
+    {
+      "type": "diagnostic",
+      "anchor": "exr:convex-optimization-kkt-conditions-slater-ball",
+      "difficulty": "medium",
+      "prompt": "State a Slater point for x^2 <= 4, or explain why one does not exist.",
+      "originality_signature": "Clean-room KKT Slater exercise.",
+      "solution_anchor": "sol:convex-optimization-kkt-conditions-slater-ball"
+    },
+    {
+      "type": "sensitivity",
+      "anchor": "exr:convex-optimization-kkt-conditions-sensitivity",
+      "difficulty": "challenge",
+      "prompt": "For minimize (x - a)^2 subject to x <= 0 with a > 0, compute the KKT multiplier and interpret it.",
+      "originality_signature": "Clean-room KKT sensitivity exercise.",
+      "solution_anchor": "sol:convex-optimization-kkt-conditions-sensitivity"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:convex-optimization-kkt-conditions-plane",
+      "exercise_anchor": "exr:convex-optimization-kkt-conditions-plane",
+      "solution": "Write the constraint as 1 - x - y <= 0. The Lagrangian is x^2 + y^2 + lambda(1 - x - y). Stationarity gives 2x - lambda = 0 and 2y - lambda = 0, so x=y. The unconstrained point (0,0) is infeasible, so the constraint is active: x+y=1. Hence x=y=1/2 and lambda=1."
+    },
+    {
+      "anchor": "sol:convex-optimization-kkt-conditions-slater-ball",
+      "exercise_anchor": "exr:convex-optimization-kkt-conditions-slater-ball",
+      "solution": "Use f(x)=x^2-4 <= 0. A Slater point must satisfy x^2-4 < 0. For example x=0 gives -4 < 0, so Slater holds."
+    },
+    {
+      "anchor": "sol:convex-optimization-kkt-conditions-sensitivity",
+      "exercise_anchor": "exr:convex-optimization-kkt-conditions-sensitivity",
+      "solution": "The constraint is f1(x)=x <= 0. Since a>0, the unconstrained minimizer x=a is infeasible, so x*=0. L=(x-a)^2+lambda x and stationarity gives 2(x-a)+lambda=0. At x=0, lambda=2a. Tightening the upper bound below 0 raises the optimal value at first-order rate 2a in the corresponding constraint parameter direction."
+    }
+  ]
+}

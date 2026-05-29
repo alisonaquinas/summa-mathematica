@@ -1,14 +1,15 @@
 [
   {
     "id": "ex:reinforcement-learning-function-approximation",
-    "problem": "Classify a starter task for Function Approximation.",
-    "setup": "The task mentions linear features, projected Bellman equation, stability.",
+    "problem": "Perform one semi-gradient TD update with linear features.",
+    "setup": "Let phi(s)=(1,2), w=(0.5,1), reward=1, gamma=1/2, V(s')=4, and alpha=0.1.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Compute V_w(s).",
+      "Compute the TD error.",
+      "Multiply the feature vector by alpha times the TD error.",
+      "Add the result to w."
     ],
-    "answer": "The task belongs in Function Approximation when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "V_w(s)=2.5 and delta=1+0.5(4)-2.5=0.5. The new weights are (0.55,1.10).",
+    "check": "The update changes all states sharing the same features, which is the key approximation issue."
   }
 ]

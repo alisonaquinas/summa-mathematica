@@ -13,109 +13,161 @@ exports:
 
 ## Question
 
-How to recognize the part of Convex Optimization where convex problems is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How do standard forms, modeling choices, and existence checks turn an applied
+question into a valid convex optimization problem?
 
 ## Learning Targets
 
-- Use standard forms as a load-bearing idea, not just as vocabulary.
-- Use modeling as a load-bearing idea, not just as vocabulary.
-- Use existence as a load-bearing idea, not just as vocabulary.
-- Build a worked example around standard forms.
-- Explain when a problem involving convex problems should instead route to a prerequisite or continuation chapter.
+- Put optimization problems into objective-plus-constraints form.
+- Check convex minimization signs and affine equality restrictions.
+- Distinguish modeling transformations from algebraic rearrangements.
+- State practical existence conditions before claiming an optimum.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/convex-optimization-source-notes.md` and the local source family
-under `sources/convex-optimization/` as the boundary map. It avoids copying restricted
-source prose.
+This chapter uses the convex-set and convex-function tools from Chapters 1 and
+2. It assumes basic linear algebra and calculus. The exposition is clean-room
+and source-boundary aware.
 
 ## Motivation
 
-The point of this chapter is to stop treating convex problems as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is standard forms, modeling, and existence.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of standard forms.
-Third, use modeling and existence to check whether the proposed argument is valid.
+A convex problem is not any problem containing a convex function. The signs and
+constraint types matter. Minimizing a convex objective over a convex feasible
+set is the canonical route. Maximizing a convex objective is usually not a
+convex optimization problem unless it is transformed into an equivalent
+concave maximization or linear special case.
 
 ## Core Definitions
 
 > [!def] Convex Problems Core Object {#def:convex-optimization-convex-problems}
-> The core object of this chapter is the structure that packages standard forms, modeling, and existence
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> A convex optimization problem has the form minimize `f0(x)` subject to
+> `fi(x) <= 0` for convex `fi`, and `Ax = b` for affine equality constraints.
+> The feasible set is convex and the objective is convex on its domain.
+
+> [!def] Standard Form {#def:convex-optimization-standard-form}
+> Standard convex minimization form separates the objective, convex inequality
+> constraints, affine equalities, variables, and domains so each convexity
+> assumption can be checked independently.
+
+> [!def] Attainment Check {#def:convex-optimization-attainment}
+> An attainment check asks whether the infimum is achieved. Common sufficient
+> routes include compact feasible sets with continuous objective, coercive
+> objectives over closed feasible sets, or problem-specific lower-level
+> compactness.
 
 > [!thm] Convex Problems Working Test {#thm:convex-optimization-convex-problems}
-> A problem belongs in this chapter when its solution genuinely depends on
-> standard forms, modeling, and existence. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> A proposed model is a convex problem only after every inequality has the form
+> convex `<= 0`, every equality is affine, the domain is convex, and the
+> objective is convex for minimization.
 
 ## Standard Workflow
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of standard forms, modeling, and existence is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+1. Name the decision variables and their domains.
+2. Write the objective and constraints before simplifying.
+3. Check signs: convex inequalities belong on the `<= 0` side.
+4. Verify equality constraints are affine.
+5. Check feasibility and attainment separately from convexity.
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+## Worked Route: projecting onto a box with a budget
 
-## Worked Example
+Consider
 
-> [!ex] First Routing Example {#ex:convex-optimization-convex-problems}
-> Problem: Decide whether a sample task belongs to convex problems.
-> Setup: Compare the task against the targets standard forms, modeling, and existence.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where standard forms is visible.
-> 4. Try one boundary case where modeling fails or must be strengthened.
-> Answer: The task belongs here exactly when standard forms, modeling, and existence control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+```text
+minimize    (x1 - 3)^2 + (x2 - 1)^2
+subject to  0 <= x1 <= 2,
+            0 <= x2 <= 2,
+            x1 + x2 <= 2.
+```
 
-## Proof And Computation Pattern
+The objective is convex because it is a sum of squares. The constraints are
+linear inequalities, so the feasible set is a closed bounded polygon. Hence a
+minimizer exists. The unconstrained minimizer `(3,1)` violates `x1 <= 2` and
+`x1 + x2 <= 2`.
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to standard forms, and then use modeling as the first test. If the test
-passes, continue to existence. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+Geometrically this is projection of `(3,1)` onto the triangle from Chapter 1.
+The active edge closest to `(3,1)` is `x1 + x2 = 2` with `0 <= x1, x2 <= 2`.
+Project `(3,1)` onto the line `x1 + x2 = 2`:
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to standard forms, verify the
-condition attached to modeling, and report the conclusion with the assumptions
-still attached.
+```text
+(3,1) - alpha(1,1), with 4 - 2 alpha = 2, so alpha = 1.
+```
 
-## Common Failure Modes
+The candidate is `(2,0)`, which satisfies the box constraints. Therefore the
+optimal point is `(2,0)`.
 
-- Treating standard forms as a label without checking its hypotheses.
-- Using modeling in a setting where the required structure has not been built.
-- Forgetting that existence may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+## Modeling Transformations
 
-## Worked Example Queue
+A safe modeling transformation preserves the feasible decisions and objective
+values. Introducing an auxiliary variable can expose convexity:
 
-1. A minimal concrete example where standard forms is visible by direct inspection.
-2. A proof or derivation where modeling supplies the decisive step.
-3. A boundary example where existence forces a handoff or stronger hypothesis.
+```text
+minimize max(2x + 1, -x)
+```
+
+becomes
+
+```text
+minimize t
+subject to 2x + 1 <= t,
+           -x <= t.
+```
+
+The new feasible pairs project exactly to the original choices with `t` at
+least the maximum. This epigraph transformation is a modeling step, not a
+heuristic.
+
+## Boundary Cases And Nonexamples
+
+The constraint `x1 x2 <= 1` is not convex on all of `R^2`; a product constraint
+requires domain and transformation checks. On positive variables, a logarithmic
+change can sometimes route it to geometric programming, but the original
+constraint is not automatically convex.
+
+An open feasible set can have a finite infimum but no minimizer. Minimizing
+`x` over `x > 0` has infimum `0` and no optimal point.
+
+## Route Selection
+
+| Surface form | Convex route | Warning |
+|---|---|---|
+| Convex objective, affine constraints | Standard form | Still check attainment |
+| Maximum of convex terms | Epigraph form | Introduce `t` with enough inequalities |
+| Norm objective | Cone or second-order cone form | Track norm domain and sign |
+| Product or ratio | Transformation route | Needs positivity and equivalence |
+| Matrix inequality | Semidefinite form | Symmetry and PSD cone are part of data |
+
+> [!ex] Epigraph modeling {#ex:convex-optimization-convex-problems-epigraph}
+> **Problem.** Convert `minimize max(x^2, 2 - x)` into standard convex form.
+> **Setup.** Introduce an upper-bound variable `t`.
+> **Steps.**
+> 1. Replace the objective by `minimize t`.
+> 2. Add `x^2 <= t`.
+> 3. Add `2 - x <= t`.
+> 4. Check each inequality is convex left side minus affine right side `<= 0`.
+> **Answer.** Minimize `t` subject to `x^2 - t <= 0` and `2 - x - t <= 0`.
+> **Check.** At optimum, `t` equals the maximum; otherwise it could be lowered.
+
+> [!ex] Existence failure {#ex:convex-optimization-convex-problems-existence}
+> **Problem.** Does `minimize x` subject to `x > 0` have a minimizer?
+> **Setup.** The feasible set is convex but not closed.
+> **Steps.**
+> 1. For every feasible `x`, the point `x/2` is feasible.
+> 2. The objective value at `x/2` is smaller.
+> 3. The infimum is approached by `x -> 0`.
+> 4. Since `0` is infeasible, the infimum is not attained.
+> **Answer.** No minimizer exists.
+> **Check.** Convexity does not imply existence.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Put `minimize |Ax - b|_infinity` into epigraph form.
+2. Decide whether `minimize -log x` subject to `x >= 1` is a convex problem and
+   whether a minimizer exists.
+3. Give one nonconvex equality constraint and explain why affine equality is
+   the allowed convex route.
 
 ## Source Notes
 
-- Primary index: `docs/convex-optimization-source-notes.md`.
-- Source cache family: `sources/convex-optimization/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Primary index: `convex-optimization-source-notes section-convex-problems`.
+- Source posture: clean-room synthesis from standard convex optimization and
+  the repository source boundary; no restricted cache prose or examples used.

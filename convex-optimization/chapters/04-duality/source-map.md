@@ -2,15 +2,29 @@
 
 ## Indexed Sources
 
-- `docs/convex-optimization-source-notes.md`
+- `convex-optimization-source-notes section-duality`
 - `sources/convex-optimization/`
 
-## Draft Coverage
+## Clean-Room Expansion Coverage
 
-- `Lagrangian` maps to `docs/convex-optimization-source-notes.md` and `sources/convex-optimization/`.
-- `weak duality` maps to `docs/convex-optimization-source-notes.md` and `sources/convex-optimization/`.
-- `strong duality` maps to `docs/convex-optimization-source-notes.md` and `sources/convex-optimization/`.
+- `Lagrangian` is taught through explicit multiplier construction and sign
+  diagnostics.
+- `weak duality` is taught through lower-bound inequalities and certificate
+  exercises.
+- `strong duality` is introduced through matched primal-dual values and
+  constraint-qualification routing.
+
+## Alignment Notes
+
+- `chapter.md` preserves `def:convex-optimization-duality` and
+  `thm:convex-optimization-duality`.
+- `examples.json` was regenerated from anchored worked examples in
+  `chapter.md`.
+- `exercises.json` supplies derivation, proof, and lower-bound certificate
+  exercises with complete solutions.
+- `knowledge.json` adds dual-function and strong-duality anchors.
 
 ## Rights Posture
 
-Use these indexed sources as boundary and planning evidence. Do not copy restricted source prose into the book. Replacement chapters must be clean-room synthesis or based on explicitly open/repo-derived material.
+Indexed sources are boundary and planning evidence only. No restricted source
+prose, source-cache text, or fabricated excerpts were used.

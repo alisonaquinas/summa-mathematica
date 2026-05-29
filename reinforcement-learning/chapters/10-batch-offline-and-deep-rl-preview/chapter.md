@@ -13,109 +13,109 @@ exports:
 
 ## Question
 
-How to recognize the part of Reinforcement Learning where batch offline and deep rl preview is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+What changes when RL is trained from a fixed dataset or with high-capacity
+function approximators?
 
 ## Learning Targets
 
-- Use fitted Q iteration as a load-bearing idea, not just as vocabulary.
-- Use offline RL boundary as a load-bearing idea, not just as vocabulary.
-- Use deep RL boundary as a load-bearing idea, not just as vocabulary.
-- Build a worked example around fitted Q iteration.
-- Explain when a problem involving batch offline and deep rl preview should instead route to a prerequisite or continuation chapter.
+- Describe fitted Q iteration as batch Bellman regression.
+- Explain the offline RL support problem.
+- Name the deep RL boundary: function approximation plus bootstrapping plus
+  optimization.
+- Identify extrapolation and distribution-shift failures.
+- Route advanced topics without pretending this preview proves their theorems.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/reinforcement-learning-source-notes.md` and the local source family
-under `sources/reinforcement-learning/` as the boundary map. It avoids copying restricted
-source prose.
+This chapter assumes Q-learning, function approximation, and supervised
+regression. It uses the source notes for fitted Q iteration and the stated
+continuation boundary for approximate and deep RL.
 
-## Motivation
+## Opening Problem
 
-The point of this chapter is to stop treating batch offline and deep rl preview as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is fitted Q iteration, offline RL boundary, and deep RL boundary.
+Online Q-learning can try actions and observe consequences. Offline RL cannot.
+It receives a fixed dataset of transitions collected by some behavior policy.
+The learner must improve or evaluate policies without assuming it can query the
+environment for missing actions.
 
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of fitted Q iteration.
-Third, use offline RL boundary and deep RL boundary to check whether the proposed argument is valid.
+Deep RL adds another complication: value functions or policies may be neural
+networks trained by stochastic optimization. The Bellman target remains
+recognizable, but the guarantees are no longer the tabular ones.
 
 ## Core Definitions
 
-> [!def] Batch Offline And Deep RL Preview Core Object {#def:reinforcement-learning-batch-offline-and-deep-rl-preview}
-> The core object of this chapter is the structure that packages fitted Q iteration, offline RL boundary, and deep RL boundary
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> [!def] Batch and Deep RL Boundary {#def:reinforcement-learning-batch-offline-and-deep-rl-preview}
+> Fitted Q iteration builds supervised regression targets from a batch of
+> transitions, repeatedly fitting `Q(s,a)` toward
+> `r + gamma max_{a'} Q(s',a')`. Offline RL uses fixed logged data and must
+> account for action support and distribution shift. Deep RL uses high-capacity
+> differentiable function approximators, often neural networks, for values,
+> policies, or models.
 
-> [!thm] Batch Offline And Deep RL Preview Working Test {#thm:reinforcement-learning-batch-offline-and-deep-rl-preview}
-> A problem belongs in this chapter when its solution genuinely depends on
-> fitted Q iteration, offline RL boundary, and deep RL boundary. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> [!thm] Offline Support Test {#thm:reinforcement-learning-batch-offline-and-deep-rl-preview}
+> A batch RL claim is unsafe when the learned policy selects actions whose
+> consequences are unsupported or poorly covered by the dataset. Bellman
+> regression on a fixed dataset is not equivalent to online exploration unless
+> the coverage assumptions needed for the claim are explicitly supplied.
 
-## Standard Workflow
+## Worked Route
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of fitted Q iteration, offline RL boundary, and deep RL boundary is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+Suppose a batch contains transition `(s, a, r, s')` with `r = 2`,
+`gamma = 0.9`, and the current target network or previous fitted model gives:
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+```text
+Q_old(s', left) = 3
+Q_old(s', right) = 5
+```
 
-## Worked Example
+The fitted Q target for this sample is:
 
-> [!ex] First Routing Example {#ex:reinforcement-learning-batch-offline-and-deep-rl-preview}
-> Problem: Decide whether a sample task belongs to batch offline and deep rl preview.
-> Setup: Compare the task against the targets fitted Q iteration, offline RL boundary, and deep RL boundary.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where fitted Q iteration is visible.
-> 4. Try one boundary case where offline RL boundary fails or must be strengthened.
-> Answer: The task belongs here exactly when fitted Q iteration, offline RL boundary, and deep RL boundary control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+```text
+y = 2 + 0.9 max{3, 5} = 6.5
+```
 
-## Proof And Computation Pattern
+The supervised regression step trains the approximator so that `Q_new(s,a)` is
+closer to `6.5`. Repeating this over the dataset resembles Q-learning, but the
+dataset is fixed. If action `right` at `s'` was never covered by reliable data,
+the maximum can select an extrapolated value. That is the offline RL boundary.
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to fitted Q iteration, and then use offline RL boundary as the first test. If the test
-passes, continue to deep RL boundary. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+## Deep RL Preview
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to fitted Q iteration, verify the
-condition attached to offline RL boundary, and report the conclusion with the assumptions
-still attached.
+Deep RL usually combines three hard pieces:
 
-## Common Failure Modes
+1. Function approximation, so updates generalize beyond sampled states.
+2. Bootstrapping, so targets depend on the current or delayed network.
+3. Nonconvex optimization, so training dynamics matter.
 
-- Treating fitted Q iteration as a label without checking its hypotheses.
-- Using offline RL boundary in a setting where the required structure has not been built.
-- Forgetting that deep RL boundary may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+Experience replay, target networks, conservative objectives, behavior
+regularization, and uncertainty penalties are engineering and theoretical
+responses to these pressures. They are not magic replacements for modeling
+assumptions.
 
-## Worked Example Queue
+## Failure Modes
 
-1. A minimal concrete example where fitted Q iteration is visible by direct inspection.
-2. A proof or derivation where offline RL boundary supplies the decisive step.
-3. A boundary example where deep RL boundary forces a handoff or stronger hypothesis.
+- Treating a logged dataset as if it contains every action the learned policy
+  might choose.
+- Maximizing over extrapolated Q-values.
+- Reporting tabular Q-learning convergence for a neural fitted method.
+- Evaluating a policy offline using data from a different policy without
+  correction or coverage.
+- Ignoring reward misspecification because the network trains successfully.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Compute a fitted Q target from given next-action values.
+2. Explain why a fixed batch cannot discover the result of an unseen action.
+3. Name one reason a target network can stabilize deep Q-learning practice.
+4. Give an example of support mismatch in logged recommendation data.
+5. State which theorem from tabular Q-learning is no longer automatic in deep
+   RL.
 
 ## Source Notes
 
 - Primary index: `docs/reinforcement-learning-source-notes.md`.
-- Source cache family: `sources/reinforcement-learning/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Local source family: `sources/reinforcement-learning/`.
+- Source-backed targets: fitted Q iteration, offline RL boundary, deep RL
+  boundary.
+- Rights posture: clean-room synthesis from indexed source notes; no restricted
+  source cache prose is copied.

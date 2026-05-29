@@ -4,14 +4,20 @@
     {
       "id": "def:convex-optimization-convex-problems",
       "deps": []
+    },
+    {
+      "id": "def:convex-optimization-standard-form",
+      "deps": []
+    },
+    {
+      "id": "def:convex-optimization-attainment",
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:convex-optimization-convex-problems",
-      "deps": [
-        "def:convex-optimization-convex-problems"
-      ]
+      "deps": []
     }
   ],
   "exports": [

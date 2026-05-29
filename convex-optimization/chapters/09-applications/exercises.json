@@ -1,12 +1,45 @@
-[
-  {
-    "id": "exr:convex-optimization-applications-definition",
-    "prompt": "Write the central definition needed for Applications and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:convex-optimization-applications-routing",
-    "prompt": "Give one problem that belongs in Applications and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "calculation",
+      "anchor": "exr:convex-optimization-applications-constant-fit",
+      "difficulty": "routine",
+      "prompt": "Fit a constant to observations 1, 4, 7 by least squares.",
+      "originality_signature": "Clean-room applications least-squares exercise.",
+      "solution_anchor": "sol:convex-optimization-applications-constant-fit"
+    },
+    {
+      "type": "routing",
+      "anchor": "exr:convex-optimization-applications-lad-route",
+      "difficulty": "medium",
+      "prompt": "Explain why least absolute deviations routes to nonsmooth methods.",
+      "originality_signature": "Clean-room applications routing exercise.",
+      "solution_anchor": "sol:convex-optimization-applications-lad-route"
+    },
+    {
+      "type": "transformation",
+      "anchor": "exr:convex-optimization-applications-monomial-log",
+      "difficulty": "challenge",
+      "prompt": "Transform the monomial 5 x1 x2^3 under y_i = log x_i.",
+      "originality_signature": "Clean-room applications geometric-programming exercise.",
+      "solution_anchor": "sol:convex-optimization-applications-monomial-log"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:convex-optimization-applications-constant-fit",
+      "exercise_anchor": "exr:convex-optimization-applications-constant-fit",
+      "solution": "Minimize (c-1)^2+(c-4)^2+(c-7)^2. The derivative is 2(c-1)+2(c-4)+2(c-7)=6c-24. Setting it to zero gives c=4, the sample mean."
+    },
+    {
+      "anchor": "sol:convex-optimization-applications-lad-route",
+      "exercise_anchor": "exr:convex-optimization-applications-lad-route",
+      "solution": "Least absolute deviations uses terms |a_i dot x - b_i|. Absolute value is convex but nonsmooth when the residual is zero. Therefore the problem should route to subgradient, proximal, linear-programming, or splitting methods rather than plain smooth gradient descent."
+    },
+    {
+      "anchor": "sol:convex-optimization-applications-monomial-log",
+      "exercise_anchor": "exr:convex-optimization-applications-monomial-log",
+      "solution": "With x_i=exp(y_i), the monomial becomes 5 exp(y1) exp(3y2). Its logarithm is log 5 + y1 + 3y2, an affine expression in y plus the constant log 5."
+    }
+  ]
+}

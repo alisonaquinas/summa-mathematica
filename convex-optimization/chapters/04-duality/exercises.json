@@ -1,12 +1,45 @@
-[
-  {
-    "id": "exr:convex-optimization-duality-definition",
-    "prompt": "Write the central definition needed for Duality and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:convex-optimization-duality-routing",
-    "prompt": "Give one problem that belongs in Duality and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "derivation",
+      "anchor": "exr:convex-optimization-duality-left-bound",
+      "difficulty": "routine",
+      "prompt": "Derive the dual of minimize (x - 2)^2 subject to x <= 0.",
+      "originality_signature": "Clean-room duality derivation exercise.",
+      "solution_anchor": "sol:convex-optimization-duality-left-bound"
+    },
+    {
+      "type": "proof",
+      "anchor": "exr:convex-optimization-duality-weak-proof",
+      "difficulty": "medium",
+      "prompt": "Prove weak duality for one equality constraint h(x) = 0 and one inequality f(x) <= 0.",
+      "originality_signature": "Clean-room duality weak-proof exercise.",
+      "solution_anchor": "sol:convex-optimization-duality-weak-proof"
+    },
+    {
+      "type": "certificate",
+      "anchor": "exr:convex-optimization-duality-nontight-bound",
+      "difficulty": "challenge",
+      "prompt": "Give a feasible multiplier that provides a valid but non-tight lower bound for minimize x^2 subject to x >= 1.",
+      "originality_signature": "Clean-room duality lower-bound exercise.",
+      "solution_anchor": "sol:convex-optimization-duality-nontight-bound"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:convex-optimization-duality-left-bound",
+      "exercise_anchor": "exr:convex-optimization-duality-left-bound",
+      "solution": "Use f1(x)=x <= 0 and L=(x-2)^2+lambda x with lambda >= 0. Minimizing over x gives 2(x-2)+lambda=0, so x=2-lambda/2. Substitution gives g(lambda)=lambda(2-lambda/2)+(lambda/2)^2 = 2lambda - lambda^2/4. The dual is maximize 2lambda - lambda^2/4 over lambda >= 0, whose maximizer is lambda=4 with value 4, matching the primal value at x=0."
+    },
+    {
+      "anchor": "sol:convex-optimization-duality-weak-proof",
+      "exercise_anchor": "exr:convex-optimization-duality-weak-proof",
+      "solution": "For feasible x, f(x) <= 0 and h(x)=0. If lambda >= 0, then lambda f(x) <= 0 and nu h(x)=0, so L(x,lambda,nu) <= f0(x). Taking infimum over all x gives g(lambda,nu) <= f0(x) for each feasible x, hence g(lambda,nu) <= p*."
+    },
+    {
+      "anchor": "sol:convex-optimization-duality-nontight-bound",
+      "exercise_anchor": "exr:convex-optimization-duality-nontight-bound",
+      "solution": "With constraint 1 - x <= 0, choose lambda = 1. The dual function is g(lambda)=lambda-lambda^2/4, so g(1)=3/4. Since the primal optimum is 1, this is a valid lower bound but not tight."
+    }
+  ]
+}

@@ -1,12 +1,45 @@
-[
-  {
-    "id": "exr:convex-optimization-gradient-and-subgradient-methods-definition",
-    "prompt": "Write the central definition needed for Gradient And Subgradient Methods and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:convex-optimization-gradient-and-subgradient-methods-routing",
-    "prompt": "Give one problem that belongs in Gradient And Subgradient Methods and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "calculation",
+      "anchor": "exr:convex-optimization-gradient-and-subgradient-methods-three-steps",
+      "difficulty": "routine",
+      "prompt": "Run three gradient descent steps on f(x) = (x - 1)^2 from x0 = 5 with alpha = 1/4.",
+      "originality_signature": "Clean-room first-order iteration exercise.",
+      "solution_anchor": "sol:convex-optimization-gradient-and-subgradient-methods-three-steps"
+    },
+    {
+      "type": "diagnostic",
+      "anchor": "exr:convex-optimization-gradient-and-subgradient-methods-step-rule",
+      "difficulty": "medium",
+      "prompt": "Explain why alpha = 1/L is a smoothness-based rule, not a universal step-size rule.",
+      "originality_signature": "Clean-room first-order step-size diagnostic exercise.",
+      "solution_anchor": "sol:convex-optimization-gradient-and-subgradient-methods-step-rule"
+    },
+    {
+      "type": "calculation",
+      "anchor": "exr:convex-optimization-gradient-and-subgradient-methods-relu",
+      "difficulty": "challenge",
+      "prompt": "For f(x) = max(x,0), list valid subgradients at x=0 and take one subgradient step with alpha=0.3 using g=0.5.",
+      "originality_signature": "Clean-room subgradient exercise.",
+      "solution_anchor": "sol:convex-optimization-gradient-and-subgradient-methods-relu"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:convex-optimization-gradient-and-subgradient-methods-three-steps",
+      "exercise_anchor": "exr:convex-optimization-gradient-and-subgradient-methods-three-steps",
+      "solution": "The gradient is 2(x-1). The update is x_{k+1}=x_k-(1/4)2(x_k-1)=(x_k+1)/2. Starting from 5 gives x1=3, x2=2, and x3=1.5."
+    },
+    {
+      "anchor": "sol:convex-optimization-gradient-and-subgradient-methods-step-rule",
+      "exercise_anchor": "exr:convex-optimization-gradient-and-subgradient-methods-step-rule",
+      "solution": "The rule alpha=1/L uses an L-Lipschitz gradient inequality. Nonsmooth functions may not have a finite gradient Lipschitz constant, and stochastic or subgradient methods need different diminishing or horizon-dependent rules. Using 1/L without L-smoothness is an unsupported assumption."
+    },
+    {
+      "anchor": "sol:convex-optimization-gradient-and-subgradient-methods-relu",
+      "exercise_anchor": "exr:convex-optimization-gradient-and-subgradient-methods-relu",
+      "solution": "At x=0, the active slopes are 0 and 1, so partial f(0)=[0,1]. With g=0.5 and alpha=0.3, the update is x1=0-0.3*0.5=-0.15."
+    }
+  ]
+}

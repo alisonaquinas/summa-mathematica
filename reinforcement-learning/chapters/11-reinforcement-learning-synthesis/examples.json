@@ -1,14 +1,15 @@
 [
   {
     "id": "ex:reinforcement-learning-reinforcement-learning-synthesis",
-    "problem": "Classify a starter task for Reinforcement Learning Synthesis.",
-    "setup": "The task mentions prediction-control routing, planning-learning split, continuation map.",
+    "problem": "Route an inventory-control task to an algorithm family.",
+    "setup": "State is stock and demand signal, actions are orders, rewards are sales minus costs, the demand law is unknown, online simulation is available, and state-action space is small.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Check that the loop is present.",
+      "Decide whether the task is prediction or control.",
+      "Decide whether the model is known.",
+      "Choose the simplest compatible algorithm family."
     ],
-    "answer": "The task belongs in Reinforcement Learning Synthesis when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "The task is online tabular control with an unknown model, so SARSA or Q-learning is a reasonable first route. Known transitions would route to dynamic programming; fixed logged data would route to offline RL.",
+    "check": "The route follows assumptions rather than algorithm fashion."
   }
 ]

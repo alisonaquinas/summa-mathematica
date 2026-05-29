@@ -5,12 +5,21 @@
 - `docs/reinforcement-learning-source-notes.md`
 - `sources/reinforcement-learning/`
 
-## Draft Coverage
+## Clean-Room Coverage
 
-- `off-policy control` maps to `docs/reinforcement-learning-source-notes.md` and `sources/reinforcement-learning/`.
-- `on-policy control` maps to `docs/reinforcement-learning-source-notes.md` and `sources/reinforcement-learning/`.
-- `convergence conditions` maps to `docs/reinforcement-learning-source-notes.md` and `sources/reinforcement-learning/`.
+- `off-policy control` supports Q-learning's greedy target.
+- `on-policy control` supports SARSA's sampled next-action target.
+- `convergence conditions` supports the warning about tabular assumptions,
+  exploration, and step sizes.
+
+## Authored Artifacts
+
+- Chapter worked route: matched SARSA and Q-learning updates.
+- `examples.json`: numeric target comparison.
+- `exercises.json`: update calculation plus convergence-assumption diagnostic.
 
 ## Rights Posture
 
-Use these indexed sources as boundary and planning evidence. Do not copy restricted source prose into the book. Replacement chapters must be clean-room synthesis or based on explicitly open/repo-derived material.
+Use these indexed sources as boundary and planning evidence. Do not copy
+restricted source prose into the book. This chapter is clean-room synthesis
+based on the local source map.

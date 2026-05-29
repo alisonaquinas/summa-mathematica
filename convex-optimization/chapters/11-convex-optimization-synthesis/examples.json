@@ -1,14 +1,28 @@
 [
   {
-    "id": "ex:convex-optimization-convex-optimization-synthesis",
-    "problem": "Classify a starter task for Convex Optimization Synthesis.",
-    "setup": "The task mentions model-solve-certify workflow, duality diagnostics, continuation map.",
+    "id": "ex:convex-optimization-synthesis-route",
+    "problem": "Route `minimize ||Ax - b||_2^2 + lambda ||x||_1`.",
+    "setup": "The objective is smooth least squares plus nonsmooth `l1`.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Verify the least-squares term is convex and smooth.",
+      "Verify the `l1` term is convex and has a soft-threshold prox.",
+      "Choose proximal gradient or a splitting method.",
+      "Certify with a subgradient KKT condition or fixed-point residual."
     ],
-    "answer": "The task belongs in Convex Optimization Synthesis when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "The natural route is proximal gradient or splitting, not plain\ngradient descent.",
+    "check": "The route uses the nonsmooth structure instead of ignoring it."
+  },
+  {
+    "id": "ex:convex-optimization-synthesis-sdp",
+    "problem": "Check whether `[[2,1],[1,2]]` is positive semidefinite.",
+    "setup": "For a two-by-two symmetric matrix, use diagonal entries and\ndeterminant.",
+    "steps": [
+      "The diagonal entries are both `2`, so they are nonnegative.",
+      "The determinant is `2*2 - 1*1 = 3`.",
+      "The determinant is positive.",
+      "Conclude the matrix lies in the PSD cone."
+    ],
+    "answer": "The matrix is positive semidefinite.",
+    "check": "Symmetry is part of the SDP data; without it, PSD is not defined in\nthe same way."
   }
 ]

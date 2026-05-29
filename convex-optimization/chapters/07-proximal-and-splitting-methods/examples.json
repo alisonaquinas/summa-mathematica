@@ -1,14 +1,28 @@
 [
   {
-    "id": "ex:convex-optimization-proximal-and-splitting-methods",
-    "problem": "Classify a starter task for Proximal And Splitting Methods.",
-    "setup": "The task mentions prox operators, projected gradient, ADMM preview.",
+    "id": "ex:convex-optimization-proximal-box-projection",
+    "problem": "Project `v = (-1, 0.3, 4)` onto the box `[0,1]^3`.",
+    "setup": "Projection onto a box clips each coordinate independently.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Clip `-1` upward to `0`.",
+      "Keep `0.3` because it is already in `[0,1]`.",
+      "Clip `4` downward to `1`.",
+      "Assemble the projected vector."
     ],
-    "answer": "The task belongs in Proximal And Splitting Methods when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "The projection is `(0, 0.3, 1)`.",
+    "check": "Each coordinate solves a one-dimensional nearest-point problem."
+  },
+  {
+    "id": "ex:convex-optimization-proximal-soft-threshold",
+    "problem": "Compute `prox_{0.5 |.|}(1.2)`.",
+    "setup": "Use `sign(v) max(|v| - alpha, 0)`.",
+    "steps": [
+      "Here `v = 1.2` and `alpha = 0.5`.",
+      "Compute `|v| - alpha = 0.7`.",
+      "Keep the positive sign.",
+      "Return `0.7`."
+    ],
+    "answer": "The prox value is `0.7`.",
+    "check": "The penalty shrinks the value toward zero but does not cross it."
   }
 ]

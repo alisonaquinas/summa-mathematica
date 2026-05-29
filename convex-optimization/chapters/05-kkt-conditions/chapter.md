@@ -13,109 +13,139 @@ exports:
 
 ## Question
 
-How to recognize the part of Convex Optimization where kkt conditions is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How do Slater condition, complementarity, and sensitivity turn optimality into a
+finite system of equations and inequalities?
 
 ## Learning Targets
 
-- Use Slater condition as a load-bearing idea, not just as vocabulary.
-- Use complementarity as a load-bearing idea, not just as vocabulary.
-- Use sensitivity as a load-bearing idea, not just as vocabulary.
-- Build a worked example around Slater condition.
-- Explain when a problem involving kkt conditions should instead route to a prerequisite or continuation chapter.
+- State the KKT conditions with correct feasibility and sign requirements.
+- Use complementarity to identify active constraints.
+- Use Slater-style strict feasibility as a strong-duality route.
+- Interpret optimal multipliers as local sensitivity values.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/convex-optimization-source-notes.md` and the local source family
-under `sources/convex-optimization/` as the boundary map. It avoids copying restricted
-source prose.
+This chapter assumes the Lagrangian duality route from Chapter 4 and standard
+convex problem form. The exposition is clean-room and source-boundary aware.
 
 ## Motivation
 
-The point of this chapter is to stop treating kkt conditions as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is Slater condition, complementarity, and sensitivity.
+Duality proves lower bounds. KKT conditions show when the lower bound touches
+the primal objective at an actual feasible point. The result is a system:
+primal feasibility, dual feasibility, stationarity, and complementarity.
 
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of Slater condition.
-Third, use complementarity and sensitivity to check whether the proposed argument is valid.
+In convex problems under suitable constraint qualifications, solving that
+system is enough for global optimality. In nonconvex problems, the same symbols
+may be only necessary conditions or may fail entirely.
 
 ## Core Definitions
 
 > [!def] KKT Conditions Core Object {#def:convex-optimization-kkt-conditions}
-> The core object of this chapter is the structure that packages Slater condition, complementarity, and sensitivity
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> For differentiable convex minimization with constraints `fi(x) <= 0` and
+> `Ax = b`, KKT data are primal variables `x`, inequality multipliers
+> `lambda >= 0`, and equality multipliers `nu` satisfying primal feasibility,
+> stationarity, and complementarity.
+
+> [!def] Complementarity {#def:convex-optimization-complementarity}
+> Complementarity means `lambda_i fi(x) = 0` for each inequality. A positive
+> multiplier can occur only on an active constraint, and a strictly inactive
+> constraint must have multiplier zero.
+
+> [!def] Slater Condition {#def:convex-optimization-slater}
+> A common Slater condition requires a point satisfying affine equalities and
+> making all nonlinear convex inequalities strict. It is a route to strong
+> duality and KKT sufficiency in many convex problems.
 
 > [!thm] KKT Conditions Working Test {#thm:convex-optimization-kkt-conditions}
-> A problem belongs in this chapter when its solution genuinely depends on
-> Slater condition, complementarity, and sensitivity. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> In a convex problem with appropriate regularity, any primal-dual point
+> satisfying KKT conditions is globally optimal. Conversely, under common
+> constraint qualifications, primal optima have KKT multipliers.
 
 ## Standard Workflow
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of Slater condition, complementarity, and sensitivity is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+1. Write constraints as `fi(x) <= 0` and `Ax = b`.
+2. Form the Lagrangian with correct multiplier signs.
+3. Write primal feasibility and dual feasibility.
+4. Write stationarity by differentiating with respect to primal variables.
+5. Use complementarity to test active-set cases.
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+## Worked Route: lower-bounded quadratic
 
-## Worked Example
+Minimize `x^2` subject to `x >= 1`. Use `f1(x) = 1 - x <= 0`.
 
-> [!ex] First Routing Example {#ex:convex-optimization-kkt-conditions}
-> Problem: Decide whether a sample task belongs to kkt conditions.
-> Setup: Compare the task against the targets Slater condition, complementarity, and sensitivity.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where Slater condition is visible.
-> 4. Try one boundary case where complementarity fails or must be strengthened.
-> Answer: The task belongs here exactly when Slater condition, complementarity, and sensitivity control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+The Lagrangian is `L(x, lambda) = x^2 + lambda(1 - x)`. KKT conditions are:
 
-## Proof And Computation Pattern
+```text
+primal feasibility: 1 - x <= 0
+dual feasibility:   lambda >= 0
+stationarity:       2x - lambda = 0
+complementarity:    lambda(1 - x) = 0
+```
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to Slater condition, and then use complementarity as the first test. If the test
-passes, continue to sensitivity. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+If the constraint is inactive, then `x > 1`, so complementarity gives
+`lambda = 0`, and stationarity gives `x = 0`, impossible. Therefore the
+constraint is active: `x = 1`. Stationarity gives `lambda = 2`, which is dual
+feasible. Hence `x* = 1` is optimal.
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to Slater condition, verify the
-condition attached to complementarity, and report the conclusion with the assumptions
-still attached.
+## Sensitivity Interpretation
 
-## Common Failure Modes
+Change the constraint to `x >= a`, or `a - x <= 0`. For `a > 0`, the optimum is
+`p*(a) = a^2`. The derivative with respect to `a` is `2a`. At `a = 1`, this is
+`2`, matching the optimal multiplier. This is the sensitivity meaning: the
+multiplier measures the first-order cost of tightening the constraint.
 
-- Treating Slater condition as a label without checking its hypotheses.
-- Using complementarity in a setting where the required structure has not been built.
-- Forgetting that sensitivity may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+## Boundary Cases And Nonexamples
 
-## Worked Example Queue
+Complementarity is not the same as feasibility. A point can satisfy
+`lambda fi(x) = 0` while violating `fi(x) <= 0`; all KKT parts must be checked.
 
-1. A minimal concrete example where Slater condition is visible by direct inspection.
-2. A proof or derivation where complementarity supplies the decisive step.
-3. A boundary example where sensitivity forces a handoff or stronger hypothesis.
+Slater condition is not needed for every linear program because linear programs
+have their own duality theory, but strict feasibility is still a useful
+diagnostic. Do not assert Slater when equality constraints or domain boundaries
+make strict inequalities impossible.
+
+## Route Selection
+
+| Need | Route | Main check |
+|---|---|---|
+| Certify a candidate | KKT sufficiency | Convexity plus regularity |
+| Identify active constraints | Complementarity | `lambda_i fi(x) = 0` |
+| Explain parameter cost | Sensitivity | Multiplier sign and parameter direction |
+| Prove strong duality | Slater or conic duality | Strict feasible point exists |
+| Solve large problem numerically | First-order or interior-point | KKT residuals become stopping tests |
+
+> [!ex] Active-set KKT solve {#ex:convex-optimization-kkt-active-set}
+> **Problem.** Minimize `(x - 3)^2` subject to `x <= 1`.
+> **Setup.** Write `f1(x) = x - 1 <= 0`.
+> **Steps.**
+> 1. Form `L = (x - 3)^2 + lambda(x - 1)`.
+> 2. Stationarity gives `2(x - 3) + lambda = 0`.
+> 3. The unconstrained minimizer `3` is infeasible, so the constraint is active.
+> 4. Set `x = 1`; stationarity gives `lambda = 4`.
+> **Answer.** `x* = 1` with multiplier `lambda* = 4`.
+> **Check.** Dual feasibility holds because the multiplier is nonnegative.
+
+> [!ex] Complementarity diagnostic {#ex:convex-optimization-kkt-complementarity}
+> **Problem.** Can `x = 2`, `lambda = 1` satisfy KKT for `minimize x^2`
+> subject to `x >= 1`?
+> **Setup.** Use `f1(x) = 1 - x`.
+> **Steps.**
+> 1. Primal feasibility holds because `1 - 2 <= 0`.
+> 2. Dual feasibility holds because `lambda = 1 >= 0`.
+> 3. Complementarity gives `lambda(1 - x) = 1(-1) = -1`.
+> 4. This is not zero.
+> **Answer.** No. The inactive constraint must have multiplier zero.
+> **Check.** Feasibility alone is not KKT optimality.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Solve the KKT system for `minimize x^2 + y^2` subject to `x + y >= 1`.
+2. State a Slater point for `x^2 <= 4`, or explain why one does not exist.
+3. For `minimize (x - a)^2` subject to `x <= 0`, compute the multiplier when
+   `a > 0` and interpret sensitivity.
 
 ## Source Notes
 
-- Primary index: `docs/convex-optimization-source-notes.md`.
-- Source cache family: `sources/convex-optimization/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Primary index: `convex-optimization-source-notes section-kkt-conditions`.
+- Source posture: clean-room synthesis from standard KKT theory and the
+  repository source boundary; no restricted cache prose or examples used.

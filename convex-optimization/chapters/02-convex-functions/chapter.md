@@ -13,109 +13,147 @@ exports:
 
 ## Question
 
-How to recognize the part of Convex Optimization where convex functions is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How do epigraphs, subgradients, and conjugates make a function usable in a
+convex optimization model?
 
 ## Learning Targets
 
-- Use epigraphs as a load-bearing idea, not just as vocabulary.
-- Use subgradients as a load-bearing idea, not just as vocabulary.
-- Use conjugates as a load-bearing idea, not just as vocabulary.
-- Build a worked example around epigraphs.
-- Explain when a problem involving convex functions should instead route to a prerequisite or continuation chapter.
+- Verify convexity by Jensen's inequality, epigraphs, or second derivatives.
+- Use subgradients as global lower-bound certificates.
+- Compute simple conjugates and interpret them as support functions.
+- Route nonsmooth objectives toward subgradient or proximal methods.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/convex-optimization-source-notes.md` and the local source family
-under `sources/convex-optimization/` as the boundary map. It avoids copying restricted
-source prose.
+This chapter assumes the convex-set language from Chapter 1, plus calculus and
+linear algebra. The exposition is clean-room and uses the local source index
+only as a boundary map.
 
 ## Motivation
 
-The point of this chapter is to stop treating convex functions as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is epigraphs, subgradients, and conjugates.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of epigraphs.
-Third, use subgradients and conjugates to check whether the proposed argument is valid.
+A convex function is not just bowl-shaped. Its defining feature is that every
+chord lies above the graph. Equivalently, the region above its graph is a convex
+set. This shifts function questions into geometry: slopes become supporting
+hyperplanes, and conjugates record all affine lower bounds at once.
 
 ## Core Definitions
 
 > [!def] Convex Functions Core Object {#def:convex-optimization-convex-functions}
-> The core object of this chapter is the structure that packages epigraphs, subgradients, and conjugates
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> A function `f : C -> R` on a convex set `C` is convex if
+> `f(theta x + (1 - theta)y) <= theta f(x) + (1 - theta)f(y)` for all
+> `x, y in C` and `0 <= theta <= 1`.
+
+> [!def] Epigraph {#def:convex-optimization-epigraph}
+> The epigraph of `f` is `epi f = { (x,t) : f(x) <= t }`. A function is convex
+> exactly when its epigraph is a convex set.
+
+> [!def] Subgradient {#def:convex-optimization-subgradient}
+> A vector `g` is a subgradient of a convex function `f` at `x` if
+> `f(y) >= f(x) + g dot (y - x)` for every `y` in the domain.
+
+> [!def] Conjugate {#def:convex-optimization-conjugate}
+> The Fenchel conjugate is `f*(s) = sup_x (s dot x - f(x))`. It records the best
+> affine slope `s` can achieve against the function.
 
 > [!thm] Convex Functions Working Test {#thm:convex-optimization-convex-functions}
-> A problem belongs in this chapter when its solution genuinely depends on
-> epigraphs, subgradients, and conjugates. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> For differentiable convex `f`, the gradient inequality
+> `f(y) >= f(x) + grad f(x) dot (y - x)` is both a first-order test and a global
+> lower bound. For nonsmooth `f`, replace the gradient by any subgradient.
 
 ## Standard Workflow
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of epigraphs, subgradients, and conjugates is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+1. Check that the domain is convex.
+2. Pick a convexity test: Jensen, epigraph, Hessian, or composition rule.
+3. If optimizing, find a subgradient or gradient lower bound.
+4. If dualizing, compute or identify the conjugate.
+5. Check boundary points where differentiability or domain closure may fail.
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+## Worked Route: absolute value and its conjugate
 
-## Worked Example
+The function `f(x) = |x|` is convex on `R`. At `x = 0`, every `g in [-1,1]` is a
+subgradient because `|y| >= g y` for all real `y`. At `x > 0`, the only
+subgradient is `1`; at `x < 0`, the only subgradient is `-1`.
 
-> [!ex] First Routing Example {#ex:convex-optimization-convex-functions}
-> Problem: Decide whether a sample task belongs to convex functions.
-> Setup: Compare the task against the targets epigraphs, subgradients, and conjugates.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where epigraphs is visible.
-> 4. Try one boundary case where subgradients fails or must be strengthened.
-> Answer: The task belongs here exactly when epigraphs, subgradients, and conjugates control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+Now compute the conjugate:
 
-## Proof And Computation Pattern
+```text
+f*(s) = sup_x (s x - |x|).
+```
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to epigraphs, and then use subgradients as the first test. If the test
-passes, continue to conjugates. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+If `|s| <= 1`, then `s x - |x| <= 0` for all `x`, and equality occurs at
+`x = 0`; hence `f*(s) = 0`. If `s > 1`, take `x -> infinity`; then
+`s x - x -> infinity`. If `s < -1`, take `x -> -infinity`; then
+`s x + x -> infinity`. Thus
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to epigraphs, verify the
-condition attached to subgradients, and report the conclusion with the assumptions
-still attached.
+```text
+f*(s) = 0 when |s| <= 1, and +infinity otherwise.
+```
 
-## Common Failure Modes
+This is the indicator of the interval `[-1,1]`. The conjugate has turned a
+nonsmooth penalty into a constraint on slopes.
 
-- Treating epigraphs as a label without checking its hypotheses.
-- Using subgradients in a setting where the required structure has not been built.
-- Forgetting that conjugates may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+## Smooth And Nonsmooth Tests
 
-## Worked Example Queue
+For twice differentiable `f`, convexity on a convex domain follows from a
+positive semidefinite Hessian. For `f(x) = x^2 + 3x`, the Hessian is `2`, so
+the function is convex. The minimum occurs where `2x + 3 = 0`, so
+`x* = -3/2`.
 
-1. A minimal concrete example where epigraphs is visible by direct inspection.
-2. A proof or derivation where subgradients supplies the decisive step.
-3. A boundary example where conjugates forces a handoff or stronger hypothesis.
+For `f(x) = max(x, 0)`, no derivative exists at `0`, but the subdifferential is
+`[0,1]`. That interval is not a defect; it is the set of all valid supporting
+slopes at the kink.
+
+## Boundary Cases And Nonexamples
+
+The function `f(x) = -log x` is convex on `(0, infinity)`, but the domain is
+open. Existence of a minimizer over an open feasible set is not automatic.
+Convexity controls shape; compactness or coercivity controls attainment.
+
+The function `x^3` is neither convex nor concave on all of `R`, even though it
+is smooth. A derivative test must check the sign of the second derivative on
+the whole domain, not at one point.
+
+## Route Selection
+
+| Task | Route | Main check |
+|---|---|---|
+| Prove a function is convex | Jensen, epigraph, Hessian | Domain is convex |
+| Handle a kink | Subgradient | Global lower-bound inequality |
+| Build a dual problem | Conjugate | Supremum is finite on the right slope set |
+| Separate graph from lower bound | Epigraph support | Supporting hyperplane exists |
+| Run an algorithm | First-order methods | Smoothness, Lipschitz, or nonsmooth bounds |
+
+> [!ex] Epigraph test for a maximum {#ex:convex-optimization-convex-functions-epigraph}
+> **Problem.** Prove that `f(x) = max(2x + 1, -x)` is convex.
+> **Setup.** The epigraph is the intersection of two halfspaces in `(x,t)`.
+> **Steps.**
+> 1. Write `t >= max(2x + 1, -x)`.
+> 2. Replace it by `t >= 2x + 1` and `t >= -x`.
+> 3. Each inequality describes a halfspace.
+> 4. Intersections of convex sets are convex.
+> **Answer.** The epigraph is convex, so `f` is convex.
+> **Check.** This route works for finite maxima of affine functions.
+
+> [!ex] Subgradient optimality {#ex:convex-optimization-convex-functions-subgradient}
+> **Problem.** Minimize `|x| + x/2` over `R`.
+> **Setup.** A point minimizes a convex function when `0` belongs to its
+> subdifferential.
+> **Steps.**
+> 1. For `x > 0`, the derivative is `1 + 1/2 > 0`.
+> 2. For `x < 0`, the derivative is `-1 + 1/2 < 0`.
+> 3. At `x = 0`, the subdifferential is `[-1,1] + 1/2`.
+> 4. Since `0 in [-1/2, 3/2]`, the optimality condition holds.
+> **Answer.** The minimizer is `x* = 0`.
+> **Check.** The kink is essential; ordinary derivative zero is unavailable.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Compute the subdifferential of `max(x, 2 - x)` at its kink.
+2. Use the Hessian test to prove that `exp(ax + b)` is convex in one variable.
+3. Compute the conjugate of `f(x) = x^2/2`.
 
 ## Source Notes
 
-- Primary index: `docs/convex-optimization-source-notes.md`.
-- Source cache family: `sources/convex-optimization/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Primary index: `convex-optimization-source-notes section-convex-functions`.
+- Source posture: clean-room synthesis from standard convex analysis and the
+  repository source boundary; no restricted cache prose or examples used.

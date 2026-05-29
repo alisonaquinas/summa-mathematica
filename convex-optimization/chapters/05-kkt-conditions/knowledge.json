@@ -4,14 +4,20 @@
     {
       "id": "def:convex-optimization-kkt-conditions",
       "deps": []
+    },
+    {
+      "id": "def:convex-optimization-complementarity",
+      "deps": []
+    },
+    {
+      "id": "def:convex-optimization-slater",
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:convex-optimization-kkt-conditions",
-      "deps": [
-        "def:convex-optimization-kkt-conditions"
-      ]
+      "deps": []
     }
   ],
   "exports": [

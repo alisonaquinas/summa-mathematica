@@ -2,15 +2,29 @@
 
 ## Indexed Sources
 
-- `docs/convex-optimization-source-notes.md`
+- `convex-optimization-source-notes section-convex-functions`
 - `sources/convex-optimization/`
 
-## Draft Coverage
+## Clean-Room Expansion Coverage
 
-- `epigraphs` maps to `docs/convex-optimization-source-notes.md` and `sources/convex-optimization/`.
-- `subgradients` maps to `docs/convex-optimization-source-notes.md` and `sources/convex-optimization/`.
-- `conjugates` maps to `docs/convex-optimization-source-notes.md` and `sources/convex-optimization/`.
+- `epigraphs` are taught through maximum-of-affine functions and epigraph
+  modeling.
+- `subgradients` are taught through absolute value, ReLU-style kinks, and
+  optimality at a nondifferentiable point.
+- `conjugates` are taught through the absolute-value conjugate and a quadratic
+  exercise.
+
+## Alignment Notes
+
+- `chapter.md` preserves `def:convex-optimization-convex-functions` and
+  `thm:convex-optimization-convex-functions`.
+- `examples.json` was regenerated from anchored worked examples in
+  `chapter.md`.
+- `exercises.json` supplies subgradient, Hessian-test, and conjugate exercises
+  with complete solutions.
+- `knowledge.json` adds epigraph, subgradient, and conjugate anchors.
 
 ## Rights Posture
 
-Use these indexed sources as boundary and planning evidence. Do not copy restricted source prose into the book. Replacement chapters must be clean-room synthesis or based on explicitly open/repo-derived material.
+Indexed sources are boundary and planning evidence only. No restricted source
+prose, source-cache text, or fabricated excerpts were used.

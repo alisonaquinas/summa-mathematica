@@ -4,14 +4,20 @@
     {
       "id": "def:convex-optimization-convex-sets",
       "deps": []
+    },
+    {
+      "id": "def:convex-optimization-cone",
+      "deps": []
+    },
+    {
+      "id": "def:convex-optimization-separation",
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:convex-optimization-convex-sets",
-      "deps": [
-        "def:convex-optimization-convex-sets"
-      ]
+      "deps": []
     }
   ],
   "exports": [

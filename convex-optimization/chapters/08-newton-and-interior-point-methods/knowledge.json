@@ -4,14 +4,20 @@
     {
       "id": "def:convex-optimization-newton-and-interior-point-methods",
       "deps": []
+    },
+    {
+      "id": "def:convex-optimization-newton-step",
+      "deps": []
+    },
+    {
+      "id": "def:convex-optimization-log-barrier",
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:convex-optimization-newton-and-interior-point-methods",
-      "deps": [
-        "def:convex-optimization-newton-and-interior-point-methods"
-      ]
+      "deps": []
     }
   ],
   "exports": [

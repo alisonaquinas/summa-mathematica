@@ -4,14 +4,24 @@
     {
       "id": "def:convex-optimization-convex-functions",
       "deps": []
+    },
+    {
+      "id": "def:convex-optimization-epigraph",
+      "deps": []
+    },
+    {
+      "id": "def:convex-optimization-subgradient",
+      "deps": []
+    },
+    {
+      "id": "def:convex-optimization-conjugate",
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:convex-optimization-convex-functions",
-      "deps": [
-        "def:convex-optimization-convex-functions"
-      ]
+      "deps": []
     }
   ],
   "exports": [

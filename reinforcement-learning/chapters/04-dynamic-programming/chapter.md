@@ -13,109 +13,117 @@ exports:
 
 ## Question
 
-How to recognize the part of Reinforcement Learning where dynamic programming is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+What can be computed when the MDP model is known?
 
 ## Learning Targets
 
-- Use policy evaluation as a load-bearing idea, not just as vocabulary.
-- Use value iteration as a load-bearing idea, not just as vocabulary.
-- Use policy iteration as a load-bearing idea, not just as vocabulary.
-- Build a worked example around policy evaluation.
-- Explain when a problem involving dynamic programming should instead route to a prerequisite or continuation chapter.
+- Separate policy evaluation, value iteration, and policy iteration.
+- Perform one synchronous Bellman backup.
+- Explain policy improvement from action-value comparison.
+- Identify the planning-learning split.
+- State when dynamic programming is impractical despite being mathematically
+  correct.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/reinforcement-learning-source-notes.md` and the local source family
-under `sources/reinforcement-learning/` as the boundary map. It avoids copying restricted
-source prose.
+This chapter assumes finite MDPs and Bellman operators. It uses the source
+notes for known-model planning and dynamic-programming algorithms.
 
-## Motivation
+## Opening Problem
 
-The point of this chapter is to stop treating dynamic programming as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is policy evaluation, value iteration, and policy iteration.
+If the transition kernel and rewards are known, the agent does not need to
+learn them from trial and error. It can plan. Dynamic programming is the family
+of Bellman-based planning methods for known MDPs.
 
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of policy evaluation.
-Third, use value iteration and policy iteration to check whether the proposed argument is valid.
+The price is model access and state-space cost. DP is clean mathematics, but it
+can be computationally impossible when the state space is large.
 
 ## Core Definitions
 
-> [!def] Dynamic Programming Core Object {#def:reinforcement-learning-dynamic-programming}
-> The core object of this chapter is the structure that packages policy evaluation, value iteration, and policy iteration
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> [!def] Dynamic Programming for MDPs {#def:reinforcement-learning-dynamic-programming}
+> Dynamic programming methods use a known transition kernel and reward function
+> to update value functions by Bellman backups. Policy evaluation applies the
+> policy Bellman operator to estimate `V^pi`. Value iteration applies the
+> optimality operator to approach `V*`. Policy iteration alternates policy
+> evaluation with greedy policy improvement.
 
-> [!thm] Dynamic Programming Working Test {#thm:reinforcement-learning-dynamic-programming}
-> A problem belongs in this chapter when its solution genuinely depends on
-> policy evaluation, value iteration, and policy iteration. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> [!thm] Policy Improvement Test {#thm:reinforcement-learning-dynamic-programming}
+> If a policy `pi'` chooses, in every state, an action whose one-step lookahead
+> under `V^pi` is at least as good as the action chosen by `pi`, then `pi'` is
+> no worse than `pi`. In finite discounted MDPs, repeated evaluation and greedy
+> improvement reaches an optimal stationary policy.
 
-## Standard Workflow
+Policy evaluation answers "How good is this policy?" Value iteration answers
+"What fixed point would optimal behavior have?" Policy iteration answers "Can
+I improve this policy using its current value estimate?"
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of policy evaluation, value iteration, and policy iteration is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+## Worked Route
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+Consider two states, `low` and `high`, with `gamma = 0.5`. In `low`, action
+`up` gives reward `0` and moves to `high`; action `stay` gives reward `1` and
+stays in `low`. In `high`, the only action gives reward `2` and stays in
+`high`.
 
-## Worked Example
+Start value iteration at `V_0(low) = V_0(high) = 0`.
 
-> [!ex] First Routing Example {#ex:reinforcement-learning-dynamic-programming}
-> Problem: Decide whether a sample task belongs to dynamic programming.
-> Setup: Compare the task against the targets policy evaluation, value iteration, and policy iteration.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where policy evaluation is visible.
-> 4. Try one boundary case where value iteration fails or must be strengthened.
-> Answer: The task belongs here exactly when policy evaluation, value iteration, and policy iteration control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+First backup:
 
-## Proof And Computation Pattern
+```text
+V_1(high) = 2 + 0.5(0) = 2
+V_1(low) = max{0 + 0.5(0), 1 + 0.5(0)} = 1
+```
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to policy evaluation, and then use value iteration as the first test. If the test
-passes, continue to policy iteration. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+Second backup:
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to policy evaluation, verify the
-condition attached to value iteration, and report the conclusion with the assumptions
-still attached.
+```text
+V_2(high) = 2 + 0.5(2) = 3
+V_2(low) = max{0 + 0.5(2), 1 + 0.5(1)} = max{1, 1.5} = 1.5
+```
 
-## Common Failure Modes
+The greedy action in `low` after the second backup is `stay`, but this can
+change as `high` approaches its fixed value `4`. With exact `V*(high) = 4`,
+the comparison is:
 
-- Treating policy evaluation as a label without checking its hypotheses.
-- Using value iteration in a setting where the required structure has not been built.
-- Forgetting that policy iteration may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+```text
+up: 0 + 0.5(4) = 2
+stay: 1 + 0.5 V*(low)
+```
 
-## Worked Example Queue
+Solving the optimal equation gives `V*(low) = 2`, where both actions tie. This
+tie is not a bug; optimal policies need not be unique.
 
-1. A minimal concrete example where policy evaluation is visible by direct inspection.
-2. A proof or derivation where value iteration supplies the decisive step.
-3. A boundary example where policy iteration forces a handoff or stronger hypothesis.
+## Algorithmic Boundaries
+
+Policy evaluation can be exact by solving linear equations or approximate by
+iterating Bellman backups. Value iteration does not keep a separate policy
+during the updates; the policy is read off greedily afterward. Policy iteration
+keeps a policy and improves it.
+
+Asynchronous DP updates one state at a time. Synchronous DP updates all states
+from the previous value vector. Both are planning methods when they use the
+known model.
+
+## Failure Modes
+
+- Calling a model-free sample update dynamic programming.
+- Improving a policy using stale values without knowing whether the method
+  allows it.
+- Forgetting that ties can produce multiple optimal policies.
+- Assuming DP is feasible merely because it is finite.
+- Using value iteration when the real issue is missing transition data.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Perform one policy-evaluation backup for a fixed policy in a two-state MDP.
+2. Perform one value-iteration backup and identify the greedy action.
+3. Give an example where policy iteration changes the policy after evaluation.
+4. Explain why DP is planning, not model-free learning.
+5. Name one reason exact DP is impractical in a large finite MDP.
 
 ## Source Notes
 
 - Primary index: `docs/reinforcement-learning-source-notes.md`.
-- Source cache family: `sources/reinforcement-learning/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Local source family: `sources/reinforcement-learning/`.
+- Source-backed targets: policy evaluation, value iteration, policy iteration.
+- Rights posture: clean-room synthesis from indexed source notes; no restricted
+  source cache prose is copied.

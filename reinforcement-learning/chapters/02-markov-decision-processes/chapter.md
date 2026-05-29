@@ -13,109 +13,119 @@ exports:
 
 ## Question
 
-How to recognize the part of Reinforcement Learning where markov decision processes is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How do we turn an agent-environment loop into a mathematical object precise
+enough for Bellman equations and algorithms?
 
 ## Learning Targets
 
-- Use transition kernels as a load-bearing idea, not just as vocabulary.
-- Use rewards as a load-bearing idea, not just as vocabulary.
-- Use policies as a load-bearing idea, not just as vocabulary.
-- Build a worked example around transition kernels.
-- Explain when a problem involving markov decision processes should instead route to a prerequisite or continuation chapter.
+- Define a finite Markov decision process using states, actions, a transition
+  kernel, rewards, and a discount factor.
+- Check whether a proposed transition table is a valid kernel.
+- Distinguish deterministic, stochastic, stationary, and nonstationary
+  policies.
+- Compute one-step expected reward and next-state value.
+- Identify when the Markov assumption is the weak point of a model.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/reinforcement-learning-source-notes.md` and the local source family
-under `sources/reinforcement-learning/` as the boundary map. It avoids copying restricted
-source prose.
+This chapter assumes finite probability distributions and conditional
+expectation. It uses the source notes for MDP foundations as boundary evidence.
 
-## Motivation
+## Opening Problem
 
-The point of this chapter is to stop treating markov decision processes as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is transition kernels, rewards, and policies.
+A robot in a two-room building can choose `search` or `charge`. Its battery
+level and location matter. If we model only the location, the same room can
+lead to different next outcomes depending on hidden battery charge. The model
+will look random for the wrong reason.
 
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of transition kernels.
-Third, use rewards and policies to check whether the proposed argument is valid.
+An MDP answers this by saying exactly what counts as state and exactly how
+actions generate next states.
 
 ## Core Definitions
 
-> [!def] Markov Decision Processes Core Object {#def:reinforcement-learning-markov-decision-processes}
-> The core object of this chapter is the structure that packages transition kernels, rewards, and policies
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> [!def] Markov Decision Process {#def:reinforcement-learning-markov-decision-processes}
+> A finite discounted Markov decision process is a tuple consisting of a finite
+> state set `S`, finite action sets `A(s)`, a transition kernel
+> `P(s' | s, a)`, an expected immediate reward `r(s, a)`, and a discount
+> factor `gamma` with `0 <= gamma < 1` for infinite-horizon discounted
+> problems. A policy maps states to action distributions or actions.
 
-> [!thm] Markov Decision Processes Working Test {#thm:reinforcement-learning-markov-decision-processes}
-> A problem belongs in this chapter when its solution genuinely depends on
-> transition kernels, rewards, and policies. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> [!thm] MDP Validity Test {#thm:reinforcement-learning-markov-decision-processes}
+> A finite model is a valid MDP when each admissible state-action pair has a
+> probability distribution over next states, rewards are defined on the same
+> state-action pairs, and the chosen state contains the information needed for
+> the next-step law used by the model.
 
-## Standard Workflow
+A transition kernel is not just a table of numbers. For every fixed `(s, a)`,
+the numbers `P(s' | s, a)` must be nonnegative and sum to `1` over `s'`.
+Rewards may be deterministic scalars or expected values of random rewards.
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of transition kernels, rewards, and policies is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+A stationary deterministic policy has the form `pi(s) = a`. A stationary
+randomized policy gives probabilities `pi(a | s)`. A nonstationary policy may
+depend on time. Most early RL algorithms use stationary policies because
+discounted finite MDPs have stationary optimal policies under standard
+conditions.
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+## Worked Route
 
-## Worked Example
+Let `S = {cold, warm}` and actions be `heat` and `wait`. Suppose:
 
-> [!ex] First Routing Example {#ex:reinforcement-learning-markov-decision-processes}
-> Problem: Decide whether a sample task belongs to markov decision processes.
-> Setup: Compare the task against the targets transition kernels, rewards, and policies.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where transition kernels is visible.
-> 4. Try one boundary case where rewards fails or must be strengthened.
-> Answer: The task belongs here exactly when transition kernels, rewards, and policies control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+```text
+P(warm | cold, heat) = 0.8, P(cold | cold, heat) = 0.2
+P(warm | cold, wait) = 0.1, P(cold | cold, wait) = 0.9
+P(warm | warm, wait) = 0.7, P(cold | warm, wait) = 0.3
+```
 
-## Proof And Computation Pattern
+The row for `(cold, heat)` is valid because `0.8 + 0.2 = 1`. A proposed row
+with probabilities `0.8` and `0.4` is invalid, not merely inaccurate; it is not
+a probability distribution.
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to transition kernels, and then use rewards as the first test. If the test
-passes, continue to policies. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+Let rewards be `r(cold, heat) = -1`, `r(cold, wait) = -2`, and
+`r(warm, wait) = 1`. If a value estimate is `V(cold) = 0`, `V(warm) = 5`, and
+`gamma = 0.9`, then the one-step lookahead for taking `heat` in `cold` is:
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to transition kernels, verify the
-condition attached to rewards, and report the conclusion with the assumptions
-still attached.
+```text
+r(cold, heat) + gamma [0.8 V(warm) + 0.2 V(cold)]
+= -1 + 0.9 [0.8(5) + 0.2(0)]
+= 2.6
+```
 
-## Common Failure Modes
+This calculation is the bridge to Bellman equations. The MDP supplies the
+objects; Bellman equations use them recursively.
 
-- Treating transition kernels as a label without checking its hypotheses.
-- Using rewards in a setting where the required structure has not been built.
-- Forgetting that policies may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+## Markov Assumption Check
 
-## Worked Example Queue
+The Markov assumption says that the modeled state is enough for the next-step
+law. It does not say the real world has no memory. It says the chosen state has
+absorbed the relevant memory. If battery age changes transition probabilities
+but is omitted from state, the model is not Markov for the intended dynamics.
 
-1. A minimal concrete example where transition kernels is visible by direct inspection.
-2. A proof or derivation where rewards supplies the decisive step.
-3. A boundary example where policies forces a handoff or stronger hypothesis.
+The repair is not to force an RL algorithm harder. The repair is to enlarge the
+state, use a belief state, or acknowledge partial observability.
+
+## Failure Modes
+
+- Rows of a transition table do not sum to `1`.
+- Actions are listed globally even though some actions are illegal in some
+  states.
+- Rewards depend on hidden variables omitted from the state.
+- A policy is called deterministic while assigning action probabilities.
+- The discount factor is used to hide an ill-posed continuing objective.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Check whether `0.2, 0.5, 0.4` can be a transition row.
+2. Build a two-state MDP for a queue with actions `serve` and `idle`.
+3. Give a randomized policy for the queue model and compute one action
+   probability at each state.
+4. Explain why a state containing only position may fail for a battery-powered
+   robot.
+5. Compute one one-step lookahead value for your queue MDP.
 
 ## Source Notes
 
 - Primary index: `docs/reinforcement-learning-source-notes.md`.
-- Source cache family: `sources/reinforcement-learning/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Local source family: `sources/reinforcement-learning/`.
+- Source-backed targets: transition kernels, rewards, policies.
+- Rights posture: clean-room synthesis from indexed source notes; no restricted
+  source cache prose is copied.

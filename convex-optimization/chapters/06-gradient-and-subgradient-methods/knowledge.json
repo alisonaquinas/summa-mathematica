@@ -4,14 +4,20 @@
     {
       "id": "def:convex-optimization-gradient-and-subgradient-methods",
       "deps": []
+    },
+    {
+      "id": "def:convex-optimization-descent-step",
+      "deps": []
+    },
+    {
+      "id": "def:convex-optimization-subgradient-step",
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:convex-optimization-gradient-and-subgradient-methods",
-      "deps": [
-        "def:convex-optimization-gradient-and-subgradient-methods"
-      ]
+      "deps": []
     }
   ],
   "exports": [

@@ -13,109 +13,177 @@ exports:
 
 ## Question
 
-How to recognize the part of Convex Optimization where convex optimization synthesis is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How should a learner route a new optimization problem through model, solve,
+certify, and interpret steps without misusing convexity?
 
 ## Learning Targets
 
-- Use model-solve-certify workflow as a load-bearing idea, not just as vocabulary.
-- Use duality diagnostics as a load-bearing idea, not just as vocabulary.
-- Use continuation map as a load-bearing idea, not just as vocabulary.
-- Build a worked example around model-solve-certify workflow.
-- Explain when a problem involving convex optimization synthesis should instead route to a prerequisite or continuation chapter.
+- Use a model-solve-certify workflow for unfamiliar problems.
+- Choose among geometry, duality, KKT, first-order, proximal, conic, and online
+  routes.
+- Diagnose when a claimed convex formulation is missing hypotheses.
+- Build continuation maps to adjacent topics.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/convex-optimization-source-notes.md` and the local source family
-under `sources/convex-optimization/` as the boundary map. It avoids copying restricted
-source prose.
+This synthesis chapter assumes the preceding convex optimization chapters and
+the listed prerequisites in `book.json`. It is clean-room and uses the local
+source index as a boundary map.
 
 ## Motivation
 
-The point of this chapter is to stop treating convex optimization synthesis as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is model-solve-certify workflow, duality diagnostics, and continuation map.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of model-solve-certify workflow.
-Third, use duality diagnostics and continuation map to check whether the proposed argument is valid.
+The main skill in convex optimization is not memorizing a solver menu. It is
+recognizing structure, preserving equivalence when modeling, choosing a method
+whose assumptions fit, and producing a certificate that can be checked. The
+same problem can have several valid routes; the right route depends on the
+question being asked.
 
 ## Core Definitions
 
 > [!def] Convex Optimization Synthesis Core Object {#def:convex-optimization-convex-optimization-synthesis}
-> The core object of this chapter is the structure that packages model-solve-certify workflow, duality diagnostics, and continuation map
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> The synthesis object is a routed convex optimization solution: a model with
+> verified convex structure, a method matched to that structure, a certificate
+> of optimality or progress, and an interpretation in the original variables.
+
+> [!def] Model-Solve-Certify Workflow {#def:convex-optimization-model-solve-certify}
+> The workflow is: model the decision problem, prove convexity and existence
+> conditions, choose a method, compute or iterate, certify by KKT, duality, gap,
+> or residuals, then interpret the result.
+
+> [!def] Duality Diagnostic {#def:convex-optimization-duality-diagnostic}
+> A duality diagnostic checks whether multipliers, dual feasibility, and a
+> primal-dual gap provide a valid certificate for the claimed optimum.
 
 > [!thm] Convex Optimization Synthesis Working Test {#thm:convex-optimization-convex-optimization-synthesis}
-> A problem belongs in this chapter when its solution genuinely depends on
-> model-solve-certify workflow, duality diagnostics, and continuation map. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> A solution is complete only when the chosen route's hypotheses are visible and
+> the final answer includes a checkable certificate: geometric separation,
+> KKT conditions, primal-dual gap, residual bound, or regret guarantee.
 
 ## Standard Workflow
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of model-solve-certify workflow, duality diagnostics, and continuation map is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+1. Model the variables, domain, objective, and constraints.
+2. Prove convexity or state why the problem routes elsewhere.
+3. Select the weakest method that uses the available structure.
+4. Compute a solution, iterate, or derive a certificate.
+5. Interpret the answer and name the caveat that would break the route.
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+## Worked Route: choose the method before computing
 
-## Worked Example
+Consider
 
-> [!ex] First Routing Example {#ex:convex-optimization-convex-optimization-synthesis}
-> Problem: Decide whether a sample task belongs to convex optimization synthesis.
-> Setup: Compare the task against the targets model-solve-certify workflow, duality diagnostics, and continuation map.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where model-solve-certify workflow is visible.
-> 4. Try one boundary case where duality diagnostics fails or must be strengthened.
-> Answer: The task belongs here exactly when model-solve-certify workflow, duality diagnostics, and continuation map control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+```text
+minimize    (1/2)||Ax - b||_2^2 + lambda ||x||_1
+subject to  0 <= x_i <= 1 for all i.
+```
 
-## Proof And Computation Pattern
+The squared loss is smooth convex. The `l1` penalty is convex and nonsmooth.
+The box is a simple convex set. This should not route to plain gradient descent
+because `||x||_1` is nonsmooth. It should not route first to a generic interior
+point method unless the problem is small and high accuracy is required. A
+natural route is proximal gradient with a box-aware prox, or splitting if the
+box and `l1` terms are easier to handle separately.
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to model-solve-certify workflow, and then use duality diagnostics as the first test. If the test
-passes, continue to continuation map. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+The certificate depends on the solve route. For a high-accuracy final answer,
+write KKT conditions: primal feasibility in the box, subgradient stationarity
+with `A^T(Ax - b)`, `l1` subgradients, and normal-cone terms for the box. For
+an iterative approximate answer, report objective value, fixed-point residual,
+or primal-dual gap from a suitable splitting formulation.
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to model-solve-certify workflow, verify the
-condition attached to duality diagnostics, and report the conclusion with the assumptions
-still attached.
+## Cones And SDP Route
 
-## Common Failure Modes
+Some models are clearer as cone programs:
 
-- Treating model-solve-certify workflow as a label without checking its hypotheses.
-- Using duality diagnostics in a setting where the required structure has not been built.
-- Forgetting that continuation map may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+```text
+minimize    c dot x
+subject to  Ax = b,
+            x in K.
+```
 
-## Worked Example Queue
+When `K` is the nonnegative orthant, this is linear programming. When `K` is a
+second-order cone, norm constraints become conic. When `K` is the positive
+semidefinite cone, matrix inequalities become semidefinite programs. The
+certificate route changes from scalar multipliers to dual cone membership.
 
-1. A minimal concrete example where model-solve-certify workflow is visible by direct inspection.
-2. A proof or derivation where duality diagnostics supplies the decisive step.
-3. A boundary example where continuation map forces a handoff or stronger hypothesis.
+For example, the constraint
+
+```text
+[ a  b ]
+[ b  c ] is positive semidefinite
+```
+
+means `a >= 0`, `c >= 0`, and `ac - b^2 >= 0` for a two-by-two symmetric
+matrix. In higher dimensions, eigenvalue or Cholesky-style checks replace that
+scalar determinant picture.
+
+## Route Selection Table
+
+| Structure seen | Preferred route | Certificate |
+|---|---|---|
+| Polyhedron and linear objective | Linear/conic programming | Dual variables and gap |
+| Smooth convex objective | Gradient or Newton | Gradient norm, KKT, or decrement |
+| Nonsmooth simple penalty | Proximal method | Fixed-point residual or KKT subgradient |
+| Strictly feasible nonlinear constraints | KKT and interior point | KKT residual and duality gap |
+| Positive multiplicative model | Geometric programming transform | Convex log-domain KKT |
+| Sequential losses | Online convex optimization | Regret bound |
+| Random sample gradients | Stochastic optimization | Expected error or confidence bound |
+
+## Boundary Cases And Nonexamples
+
+A numerical answer without a feasibility check is not a convex optimization
+solution. A convexity proof without an algorithm or certificate may be a valid
+modeling answer, but it is not a completed solve.
+
+Relaxations must be labeled. Replacing cardinality with `l1` is useful, but it
+changes the problem unless an additional theorem proves equivalence for that
+case.
+
+## Continuation Map
+
+- To learn more geometry, continue to conic duality and semidefinite
+  optimization.
+- To learn more algorithms, continue to accelerated first-order methods,
+  primal-dual splitting, and stochastic variance reduction.
+- To learn more modeling, continue to disciplined convex programming and
+  domain-specific convex relaxations.
+- To learn more guarantees, continue to monotone operator theory, regret
+  analysis, and statistical learning theory.
+
+> [!ex] Route selection for sparse fitting {#ex:convex-optimization-synthesis-route}
+> **Problem.** Route `minimize ||Ax - b||_2^2 + lambda ||x||_1`.
+> **Setup.** The objective is smooth least squares plus nonsmooth `l1`.
+> **Steps.**
+> 1. Verify the least-squares term is convex and smooth.
+> 2. Verify the `l1` term is convex and has a soft-threshold prox.
+> 3. Choose proximal gradient or a splitting method.
+> 4. Certify with a subgradient KKT condition or fixed-point residual.
+> **Answer.** The natural route is proximal gradient or splitting, not plain
+> gradient descent.
+> **Check.** The route uses the nonsmooth structure instead of ignoring it.
+
+> [!ex] SDP certificate check {#ex:convex-optimization-synthesis-sdp}
+> **Problem.** Check whether `[[2,1],[1,2]]` is positive semidefinite.
+> **Setup.** For a two-by-two symmetric matrix, use diagonal entries and
+> determinant.
+> **Steps.**
+> 1. The diagonal entries are both `2`, so they are nonnegative.
+> 2. The determinant is `2*2 - 1*1 = 3`.
+> 3. The determinant is positive.
+> 4. Conclude the matrix lies in the PSD cone.
+> **Answer.** The matrix is positive semidefinite.
+> **Check.** Symmetry is part of the SDP data; without it, PSD is not defined in
+> the same way.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Route a box-constrained smooth quadratic to a method and certificate.
+2. Explain why a semidefinite constraint is a cone constraint.
+3. Give one problem where regret is the correct metric and one where KKT
+   residual is the correct metric.
 
 ## Source Notes
 
-- Primary index: `docs/convex-optimization-source-notes.md`.
-- Source cache family: `sources/convex-optimization/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Primary index:
+  `convex-optimization-source-notes section-convex-optimization-synthesis`.
+- Source posture: clean-room synthesis from standard convex optimization
+  routing and the repository source boundary; no restricted cache prose or
+  examples used.

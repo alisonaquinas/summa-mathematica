@@ -13,109 +13,124 @@ exports:
 
 ## Question
 
-How to recognize the part of Reinforcement Learning where bellman equations is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+Why do value functions satisfy recursive equations, and why do those equations
+often have unique solutions?
 
 ## Learning Targets
 
-- Use value functions as a load-bearing idea, not just as vocabulary.
-- Use Bellman operators as a load-bearing idea, not just as vocabulary.
-- Use contractions as a load-bearing idea, not just as vocabulary.
-- Build a worked example around value functions.
-- Explain when a problem involving bellman equations should instead route to a prerequisite or continuation chapter.
+- Define state-value and action-value functions for a policy.
+- Write Bellman expectation and optimality equations.
+- Use Bellman operators as maps on value functions.
+- Prove the discounted Bellman operator is a contraction in sup norm.
+- Compute a value update in a small MDP.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/reinforcement-learning-source-notes.md` and the local source family
-under `sources/reinforcement-learning/` as the boundary map. It avoids copying restricted
-source prose.
+This chapter assumes finite MDP notation and basic metric-space language for
+contractions. The source notes point to Bellman operators and discounted-MDP
+fixed-point theory as the local spine.
 
-## Motivation
+## Opening Problem
 
-The point of this chapter is to stop treating bellman equations as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is value functions, Bellman operators, and contractions.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of value functions.
-Third, use Bellman operators and contractions to check whether the proposed argument is valid.
+Suppose a policy is fixed. The value of a state is the expected return from
+that state. But the return starts with one reward and then continues from the
+next state. This self-reference is not circular reasoning; it is the structure
+that makes dynamic programming possible.
 
 ## Core Definitions
 
-> [!def] Bellman Equations Core Object {#def:reinforcement-learning-bellman-equations}
-> The core object of this chapter is the structure that packages value functions, Bellman operators, and contractions
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> [!def] Bellman Value Objects {#def:reinforcement-learning-bellman-equations}
+> For a policy `pi`, the state-value function is
+> `V^pi(s) = E_pi[G_t | S_t = s]`. The action-value function is
+> `Q^pi(s, a) = E_pi[G_t | S_t = s, A_t = a]`. The Bellman expectation
+> operator maps a value function `V` to
+> `(T^pi V)(s) = sum_a pi(a | s) [r(s,a) + gamma sum_{s'} P(s' | s,a) V(s')]`.
+> The optimality operator replaces the policy average by a maximum over
+> actions.
 
-> [!thm] Bellman Equations Working Test {#thm:reinforcement-learning-bellman-equations}
-> A problem belongs in this chapter when its solution genuinely depends on
-> value functions, Bellman operators, and contractions. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> [!thm] Discounted Bellman Contraction {#thm:reinforcement-learning-bellman-equations}
+> In a finite discounted MDP with `0 <= gamma < 1`, both the policy Bellman
+> operator and the optimality Bellman operator are `gamma`-contractions in sup
+> norm. Therefore each has a unique fixed point: `V^pi` for a fixed policy and
+> `V*` for optimal control.
 
-## Standard Workflow
+The expectation equation is for prediction: evaluate a policy. The optimality
+equation is for control: compare actions and choose the best continuation.
+Confusing them is a common source of wrong algorithms.
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of value functions, Bellman operators, and contractions is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+## Worked Route
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+Use two states, `safe` and `risky`. From `safe`, action `try` gives reward `1`
+and moves to `risky`. From `risky`, the only action gives reward `2` and stays
+in `risky`. Let `gamma = 1/2`.
 
-## Worked Example
+The value of `risky` satisfies:
 
-> [!ex] First Routing Example {#ex:reinforcement-learning-bellman-equations}
-> Problem: Decide whether a sample task belongs to bellman equations.
-> Setup: Compare the task against the targets value functions, Bellman operators, and contractions.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where value functions is visible.
-> 4. Try one boundary case where Bellman operators fails or must be strengthened.
-> Answer: The task belongs here exactly when value functions, Bellman operators, and contractions control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+```text
+V(risky) = 2 + (1/2) V(risky)
+```
 
-## Proof And Computation Pattern
+So `V(risky) = 4`. Then:
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to value functions, and then use Bellman operators as the first test. If the test
-passes, continue to contractions. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+```text
+V(safe) = 1 + (1/2) V(risky) = 3
+```
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to value functions, verify the
-condition attached to Bellman operators, and report the conclusion with the assumptions
-still attached.
+One Bellman update from the zero function gives:
 
-## Common Failure Modes
+```text
+(T V_0)(risky) = 2 + (1/2)(0) = 2
+(T V_0)(safe) = 1 + (1/2)(0) = 1
+```
 
-- Treating value functions as a label without checking its hypotheses.
-- Using Bellman operators in a setting where the required structure has not been built.
-- Forgetting that contractions may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+A second update gives:
 
-## Worked Example Queue
+```text
+(T V_1)(risky) = 2 + (1/2)(2) = 3
+(T V_1)(safe) = 1 + (1/2)(2) = 2
+```
 
-1. A minimal concrete example where value functions is visible by direct inspection.
-2. A proof or derivation where Bellman operators supplies the decisive step.
-3. A boundary example where contractions forces a handoff or stronger hypothesis.
+The iterates move toward the fixed point `(3, 4)`.
+
+## Why Contraction Matters
+
+Let `V` and `W` be two value functions. The immediate reward cancels when
+comparing `T^pi V` and `T^pi W`; only the discounted next-state values remain.
+Weighted averages cannot increase the largest absolute difference, and the
+discount multiplies that difference by `gamma`. Thus:
+
+```text
+||T^pi V - T^pi W||_infinity <= gamma ||V - W||_infinity
+```
+
+This proves more than convergence intuition. It proves uniqueness of the fixed
+point and gives an error-shrinking mechanism for value iteration.
+
+## Failure Modes
+
+- Writing a Bellman equation without specifying the policy or maximum.
+- Using `gamma = 1` in an infinite discounted argument without separate
+  assumptions.
+- Treating `Q` and `V` as interchangeable without summing or maximizing over
+  actions.
+- Forgetting terminal states, where future value should usually be zero.
+- Applying a contraction proof to an operator that includes function
+  approximation or sampling noise without checking its hypotheses.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Derive `V^pi` for a one-state MDP with reward `3` and `gamma = 0.5`.
+2. Write the Bellman expectation equation for a two-action randomized policy.
+3. Explain why the optimality operator uses `max_a` instead of a policy
+   average.
+4. Prove the contraction inequality for a deterministic transition model.
+5. Give a case where the Bellman equation is valid but direct solution is less
+   practical than iteration.
 
 ## Source Notes
 
 - Primary index: `docs/reinforcement-learning-source-notes.md`.
-- Source cache family: `sources/reinforcement-learning/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Local source family: `sources/reinforcement-learning/`.
+- Source-backed targets: value functions, Bellman operators, contractions.
+- Rights posture: clean-room synthesis from indexed source notes; no restricted
+  source cache prose is copied.

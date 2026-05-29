@@ -1,12 +1,45 @@
-[
-  {
-    "id": "exr:convex-optimization-proximal-and-splitting-methods-definition",
-    "prompt": "Write the central definition needed for Proximal And Splitting Methods and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:convex-optimization-proximal-and-splitting-methods-routing",
-    "prompt": "Give one problem that belongs in Proximal And Splitting Methods and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "calculation",
+      "anchor": "exr:convex-optimization-proximal-and-splitting-methods-soft-negative",
+      "difficulty": "routine",
+      "prompt": "Compute prox_{2 |.|}(-3) using the soft-threshold formula.",
+      "originality_signature": "Clean-room proximal soft-threshold exercise.",
+      "solution_anchor": "sol:convex-optimization-proximal-and-splitting-methods-soft-negative"
+    },
+    {
+      "type": "calculation",
+      "anchor": "exr:convex-optimization-proximal-and-splitting-methods-projected-step",
+      "difficulty": "medium",
+      "prompt": "Write projected gradient for minimizing (x - 5)^2 over [0,2] and run one step from x0=1 with alpha=1/4.",
+      "originality_signature": "Clean-room projected-gradient exercise.",
+      "solution_anchor": "sol:convex-optimization-proximal-and-splitting-methods-projected-step"
+    },
+    {
+      "type": "routing",
+      "anchor": "exr:convex-optimization-proximal-and-splitting-methods-lasso-route",
+      "difficulty": "challenge",
+      "prompt": "Explain why l1-regularized least squares routes to proximal gradient rather than plain gradient descent.",
+      "originality_signature": "Clean-room proximal routing exercise.",
+      "solution_anchor": "sol:convex-optimization-proximal-and-splitting-methods-lasso-route"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:convex-optimization-proximal-and-splitting-methods-soft-negative",
+      "exercise_anchor": "exr:convex-optimization-proximal-and-splitting-methods-soft-negative",
+      "solution": "Soft-thresholding gives sign(v) max(|v|-alpha,0). With v=-3 and alpha=2, the magnitude becomes 1 and the sign is negative, so the prox value is -1."
+    },
+    {
+      "anchor": "sol:convex-optimization-proximal-and-splitting-methods-projected-step",
+      "exercise_anchor": "exr:convex-optimization-proximal-and-splitting-methods-projected-step",
+      "solution": "The gradient is 2(x-5). At x0=1 it is -8. The raw step is 1-(1/4)(-8)=3. Projection onto [0,2] clips 3 to 2, so x1=2."
+    },
+    {
+      "anchor": "sol:convex-optimization-proximal-and-splitting-methods-lasso-route",
+      "exercise_anchor": "exr:convex-optimization-proximal-and-splitting-methods-lasso-route",
+      "solution": "The least-squares term is smooth with gradient A^T(Ax-b), while the l1 term is convex but nonsmooth at zero. Proximal gradient treats the smooth part by a gradient step and the l1 part by soft-thresholding, so it uses the structure that plain gradient descent lacks."
+    }
+  ]
+}

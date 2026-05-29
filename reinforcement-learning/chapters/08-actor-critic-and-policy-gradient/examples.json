@@ -1,14 +1,15 @@
 [
   {
     "id": "ex:reinforcement-learning-actor-critic-and-policy-gradient",
-    "problem": "Classify a starter task for Actor Critic And Policy Gradient.",
-    "setup": "The task mentions policy gradient theorem, REINFORCE, actor-critic.",
+    "problem": "Compute a REINFORCE-style scalar update.",
+    "setup": "A Bernoulli policy chooses the sampled action with probability 0.6. The score for the chosen action is 0.4, the return is 5, and alpha=0.1.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Write the score-function update direction.",
+      "Multiply return by the score.",
+      "Scale by the step size.",
+      "Repeat with baseline 3 for comparison."
     ],
-    "answer": "The task belongs in Actor Critic And Policy Gradient when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "Without a baseline, theta increases by 0.1(5)(0.4)=0.2. With baseline 3, it increases by 0.1(2)(0.4)=0.08.",
+    "check": "The baseline changes variance and update size for the sample, but it must not bias the expected policy gradient."
   }
 ]

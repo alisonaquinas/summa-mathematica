@@ -13,109 +13,113 @@ exports:
 
 ## Question
 
-How to recognize the part of Reinforcement Learning where q learning and sarsa is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How does sample-based prediction become sample-based control?
 
 ## Learning Targets
 
-- Use off-policy control as a load-bearing idea, not just as vocabulary.
-- Use on-policy control as a load-bearing idea, not just as vocabulary.
-- Use convergence conditions as a load-bearing idea, not just as vocabulary.
-- Build a worked example around off-policy control.
-- Explain when a problem involving q learning and sarsa should instead route to a prerequisite or continuation chapter.
+- Distinguish on-policy SARSA from off-policy Q-learning.
+- Perform one tabular SARSA update.
+- Perform one tabular Q-learning update.
+- State the practical meaning of exploration and step-size conditions.
+- Identify overestimation, unsafe exploration, and policy-mismatch failures.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/reinforcement-learning-source-notes.md` and the local source family
-under `sources/reinforcement-learning/` as the boundary map. It avoids copying restricted
-source prose.
+This chapter assumes action-value functions, TD errors, and finite MDPs. It
+uses the source notes for finite-control algorithms and convergence conditions.
 
-## Motivation
+## Opening Problem
 
-The point of this chapter is to stop treating q learning and sarsa as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is off-policy control, on-policy control, and convergence conditions.
+Prediction estimates the value of a policy. Control changes the policy. The
+basic tabular control move is to estimate `Q(s,a)`, because action values let
+the agent compare choices in the same state.
 
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of off-policy control.
-Third, use on-policy control and convergence conditions to check whether the proposed argument is valid.
+SARSA learns about the policy it is actually following. Q-learning learns about
+the greedy policy implied by its current action values while it may behave
+exploratorily.
 
 ## Core Definitions
 
-> [!def] Q Learning And SARSA Core Object {#def:reinforcement-learning-q-learning-and-sarsa}
-> The core object of this chapter is the structure that packages off-policy control, on-policy control, and convergence conditions
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> [!def] Tabular TD Control {#def:reinforcement-learning-q-learning-and-sarsa}
+> SARSA updates `Q(S_t,A_t)` toward
+> `R_{t+1} + gamma Q(S_{t+1}, A_{t+1})`, where `A_{t+1}` is the next action
+> actually selected by the behavior policy. Q-learning updates `Q(S_t,A_t)`
+> toward `R_{t+1} + gamma max_a Q(S_{t+1},a)`, regardless of the exploratory
+> action actually taken next.
 
-> [!thm] Q Learning And SARSA Working Test {#thm:reinforcement-learning-q-learning-and-sarsa}
-> A problem belongs in this chapter when its solution genuinely depends on
-> off-policy control, on-policy control, and convergence conditions. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> [!thm] Control Update Distinction {#thm:reinforcement-learning-q-learning-and-sarsa}
+> In tabular finite MDPs, SARSA is on-policy because its target contains the
+> next sampled action, while Q-learning is off-policy because its target uses a
+> greedy next-action value. Convergence claims require persistent exploration,
+> appropriate step sizes, bounded rewards, and the tabular assumptions or an
+> explicit replacement theorem.
 
-## Standard Workflow
+## Worked Route
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of off-policy control, on-policy control, and convergence conditions is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+Suppose `gamma = 0.9`, `alpha = 0.5`, and current estimate
+`Q(s,a) = 2`. The agent receives reward `1` and moves to `s'`.
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+For SARSA, suppose the behavior policy chooses action `b` next and
+`Q(s',b) = 3`. The target is:
 
-## Worked Example
+```text
+1 + 0.9(3) = 3.7
+```
 
-> [!ex] First Routing Example {#ex:reinforcement-learning-q-learning-and-sarsa}
-> Problem: Decide whether a sample task belongs to q learning and sarsa.
-> Setup: Compare the task against the targets off-policy control, on-policy control, and convergence conditions.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where off-policy control is visible.
-> 4. Try one boundary case where on-policy control fails or must be strengthened.
-> Answer: The task belongs here exactly when off-policy control, on-policy control, and convergence conditions control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+The update is:
 
-## Proof And Computation Pattern
+```text
+Q(s,a) <- 2 + 0.5(3.7 - 2) = 2.85
+```
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to off-policy control, and then use on-policy control as the first test. If the test
-passes, continue to convergence conditions. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+For Q-learning, suppose the best next action under current estimates has value
+`5`. The target is:
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to off-policy control, verify the
-condition attached to on-policy control, and report the conclusion with the assumptions
-still attached.
+```text
+1 + 0.9(5) = 5.5
+```
 
-## Common Failure Modes
+The update is:
 
-- Treating off-policy control as a label without checking its hypotheses.
-- Using on-policy control in a setting where the required structure has not been built.
-- Forgetting that convergence conditions may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+```text
+Q(s,a) <- 2 + 0.5(5.5 - 2) = 3.75
+```
 
-## Worked Example Queue
+The difference is not cosmetic. SARSA accounts for the exploratory action that
+will actually be taken. Q-learning backs up the greedy continuation even while
+the behavior policy explores.
 
-1. A minimal concrete example where off-policy control is visible by direct inspection.
-2. A proof or derivation where on-policy control supplies the decisive step.
-3. A boundary example where convergence conditions forces a handoff or stronger hypothesis.
+## Convergence Conditions as Modeling Conditions
+
+The common slogan "Q-learning converges" is incomplete. The tabular theorem is
+not a license for arbitrary neural-network training. The finite state-action
+pairs must be visited enough, step sizes must shrink in a controlled way for
+asymptotic claims, and the update must match the tabular Bellman optimality
+structure. Function approximation changes the problem.
+
+## Failure Modes
+
+- Reporting Q-learning convergence while using nonlinear function
+  approximation.
+- Using an exploration schedule that stops before important actions are tried.
+- Applying SARSA targets while calling the method off-policy.
+- Ignoring maximization bias in noisy action values.
+- Optimizing a dangerous exploratory policy in an environment where unsafe
+  actions cannot be tolerated.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Compute one SARSA update for a supplied next action value.
+2. Compute one Q-learning update using the maximum over next actions.
+3. Give a state where SARSA and Q-learning targets differ.
+4. Explain why persistent exploration matters in tabular control.
+5. Name one assumption lost when replacing a Q-table by a neural network.
 
 ## Source Notes
 
 - Primary index: `docs/reinforcement-learning-source-notes.md`.
-- Source cache family: `sources/reinforcement-learning/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Local source family: `sources/reinforcement-learning/`.
+- Source-backed targets: off-policy control, on-policy control, convergence
+  conditions.
+- Rights posture: clean-room synthesis from indexed source notes; no restricted
+  source cache prose is copied.

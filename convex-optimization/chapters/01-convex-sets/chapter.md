@@ -13,109 +13,157 @@ exports:
 
 ## Question
 
-How to recognize the part of Convex Optimization where convex sets is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How do convex combinations, cones, and separation turn geometric pictures into
+certificates that can be checked by algebra?
 
 ## Learning Targets
 
-- Use convex combinations as a load-bearing idea, not just as vocabulary.
-- Use cones as a load-bearing idea, not just as vocabulary.
-- Use separation as a load-bearing idea, not just as vocabulary.
-- Build a worked example around convex combinations.
-- Explain when a problem involving convex sets should instead route to a prerequisite or continuation chapter.
+- Test convexity from definitions, linear images, and intersections.
+- Distinguish convex sets from cones and affine sets.
+- Use a separating hyperplane as a certificate, not a drawing.
+- Recognize when geometry should route forward to duality, KKT, or conic form.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/convex-optimization-source-notes.md` and the local source family
-under `sources/convex-optimization/` as the boundary map. It avoids copying restricted
-source prose.
+This chapter assumes linear algebra, vector norms, affine subspaces, and basic
+calculus at the level listed in `book.json`. It uses the local source index as a
+boundary map and gives clean-room exposition; no restricted source prose is
+copied or reconstructed.
 
 ## Motivation
 
-The point of this chapter is to stop treating convex sets as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is convex combinations, cones, and separation.
+Convex optimization begins with a geometric promise: if two feasible decisions
+are allowed, then every mixture between them is allowed. That promise is strong.
+It makes local certificates meaningful, turns infeasibility into separation, and
+allows algorithms to move by averaging instead of by searching disconnected
+regions.
 
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of convex combinations.
-Third, use cones and separation to check whether the proposed argument is valid.
+A learner should not treat convexity as a visual property. The reliable test is
+algebraic: choose two points in the set, choose a mixing weight between 0 and 1,
+and prove that the mixture remains in the set.
 
 ## Core Definitions
 
 > [!def] Convex Sets Core Object {#def:convex-optimization-convex-sets}
-> The core object of this chapter is the structure that packages convex combinations, cones, and separation
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> A convex set in a real vector space is a set `C` such that for every `x, y in C`
+> and every `theta` with `0 <= theta <= 1`, the point
+> `theta x + (1 - theta)y` also lies in `C`.
+
+> [!def] Cone {#def:convex-optimization-cone}
+> A cone is a set `K` closed under nonnegative scaling: if `x in K` and
+> `alpha >= 0`, then `alpha x in K`. A convex cone is also closed under
+> addition, equivalently under nonnegative linear combinations.
+
+> [!def] Separating Hyperplane Certificate {#def:convex-optimization-separation}
+> A separating hyperplane certificate for a point `z` outside a convex set `C`
+> is a nonzero vector `a` and scalar `b` such that `a dot x <= b` for every
+> `x in C` while `a dot z > b`.
 
 > [!thm] Convex Sets Working Test {#thm:convex-optimization-convex-sets}
-> A problem belongs in this chapter when its solution genuinely depends on
-> convex combinations, cones, and separation. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> To prove that a set is convex, carry an arbitrary convex combination through
+> the defining inequalities or equalities. To prove that a point is excluded
+> from a closed convex set, seek a linear inequality that all feasible points
+> satisfy and the point violates.
 
 ## Standard Workflow
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of convex combinations, cones, and separation is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+1. Name the ambient vector space.
+2. Write the set using equalities, inequalities, images, or hulls.
+3. Test arbitrary convex combinations, not sample points.
+4. If the set is a cone, check nonnegative scaling and addition.
+5. For exclusion or infeasibility, look for a separating linear inequality.
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+## Worked Route: a feasible triangle and an excluded point
 
-## Worked Example
+Let
 
-> [!ex] First Routing Example {#ex:convex-optimization-convex-sets}
-> Problem: Decide whether a sample task belongs to convex sets.
-> Setup: Compare the task against the targets convex combinations, cones, and separation.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where convex combinations is visible.
-> 4. Try one boundary case where cones fails or must be strengthened.
-> Answer: The task belongs here exactly when convex combinations, cones, and separation control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+```text
+C = { (x1, x2) : x1 >= 0, x2 >= 0, x1 + x2 <= 1 }.
+```
 
-## Proof And Computation Pattern
+Take `u, v in C` and `0 <= theta <= 1`. The mixture
+`w = theta u + (1 - theta)v` has nonnegative coordinates because each
+coordinate is a convex combination of nonnegative numbers. Also
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to convex combinations, and then use cones as the first test. If the test
-passes, continue to separation. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+```text
+w1 + w2
+  = theta(u1 + u2) + (1 - theta)(v1 + v2)
+  <= theta + (1 - theta)
+  = 1.
+```
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to convex combinations, verify the
-condition attached to cones, and report the conclusion with the assumptions
-still attached.
+Therefore `w in C`, so `C` is convex. The point `z = (0.8, 0.4)` is not in `C`.
+The certificate is the inequality `x1 + x2 <= 1`: every feasible point satisfies
+it, while `z1 + z2 = 1.2`.
 
-## Common Failure Modes
+## Cones And Positive Combinations
 
-- Treating convex combinations as a label without checking its hypotheses.
-- Using cones in a setting where the required structure has not been built.
-- Forgetting that separation may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+The nonnegative orthant `R_+^n` is a convex cone: nonnegative scaling preserves
+nonnegative coordinates, and sums of nonnegative vectors remain nonnegative.
+The unit ball is convex but not a cone, because scaling a point in the ball by
+`alpha = 3` can leave the ball.
 
-## Worked Example Queue
+The affine line `{x : Ax = b}` is convex. It is a cone only when `b = 0`.
+That distinction matters later: dual cones and conic programs use homogeneous
+constraints, while affine constraints carry offsets.
 
-1. A minimal concrete example where convex combinations is visible by direct inspection.
-2. A proof or derivation where cones supplies the decisive step.
-3. A boundary example where separation forces a handoff or stronger hypothesis.
+## Boundary Cases And Nonexamples
+
+The circle `{x in R^2 : ||x||_2 = 1}` is not convex. The points `(1,0)` and
+`(-1,0)` lie on the circle, but their midpoint `(0,0)` does not. The disk
+`{x : ||x||_2 <= 1}` is convex. The equality changed a boundary into a surface
+with missing chords.
+
+The union of two convex sets need not be convex. Two disjoint intervals are the
+one-dimensional warning sign. Intersections of convex sets are always convex;
+unions need an extra hypothesis.
+
+## Route Selection
+
+| Task | Route | Main check |
+|---|---|---|
+| Feasible region from linear inequalities | Convex set test | Convex combinations preserve each inequality |
+| Homogeneous feasible region | Cone test | Nonnegative scaling and addition both hold |
+| Excluding a point | Separation | Produce one violated valid inequality |
+| Objective behavior | Convex functions | Move to epigraphs and Jensen inequalities |
+| Optimality certificate | Duality or KKT | A supporting inequality becomes a multiplier |
+
+> [!ex] Convex hull computation {#ex:convex-optimization-convex-sets-hull}
+> **Problem.** Decide whether `(1,1)` lies in the convex hull of `(0,0)`,
+> `(2,0)`, and `(0,2)`.
+> **Setup.** A point is in the hull if it is a convex combination of the listed
+> points.
+> **Steps.**
+> 1. Write `(1,1) = a(0,0) + b(2,0) + c(0,2)`.
+> 2. Match coordinates: `2b = 1` and `2c = 1`.
+> 3. Compute `b = c = 1/2`, so `a + b + c = 1` gives `a = 0`.
+> 4. Check nonnegativity of all weights.
+> **Answer.** Yes. The point is `0(0,0) + (1/2)(2,0) + (1/2)(0,2)`.
+> **Check.** The answer is on the edge `x1 + x2 = 2`; no negative weight was
+> used.
+
+> [!ex] Cone nonexample {#ex:convex-optimization-convex-sets-cone-nonexample}
+> **Problem.** Decide whether the line segment from `(1,0)` to `(0,1)` is a
+> cone.
+> **Setup.** The segment is convex, but cone status requires nonnegative
+> scaling.
+> **Steps.**
+> 1. Note that `(1,0)` lies in the segment.
+> 2. Scale it by `2` to get `(2,0)`.
+> 3. Test membership in the segment equation `x1 + x2 = 1`.
+> 4. Since `2 + 0 != 1`, the scaled point is outside.
+> **Answer.** The segment is not a cone.
+> **Check.** Convexity alone does not imply homogeneity.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Prove that an intersection of any family of convex sets is convex.
+2. Give a separating inequality for `(2,2)` and the unit square `[0,1]^2`.
+3. Decide whether `{x : Ax <= b, Cx = d}` is convex, and state which facts you
+   used.
 
 ## Source Notes
 
-- Primary index: `docs/convex-optimization-source-notes.md`.
-- Source cache family: `sources/convex-optimization/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Primary index: `convex-optimization-source-notes section-convex-sets`.
+- Source posture: clean-room synthesis from standard convex analysis and the
+  repository source boundary; no restricted cache prose or examples used.

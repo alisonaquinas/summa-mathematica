@@ -13,109 +13,151 @@ exports:
 
 ## Question
 
-How to recognize the part of Convex Optimization where online and stochastic optimization is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How do regret, online gradient descent, FTRL, and stochastic gradients change
+the meaning of solving a convex optimization problem?
 
 ## Learning Targets
 
-- Use regret as a load-bearing idea, not just as vocabulary.
-- Use OGD as a load-bearing idea, not just as vocabulary.
-- Use FTRL as a load-bearing idea, not just as vocabulary.
-- Build a worked example around regret.
-- Explain when a problem involving online and stochastic optimization should instead route to a prerequisite or continuation chapter.
+- Define regret against the best fixed decision in hindsight.
+- Run online gradient descent on a bounded convex decision set.
+- Distinguish stochastic optimization from adversarial online optimization.
+- Recognize FTRL as regularized cumulative-loss minimization.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/convex-optimization-source-notes.md` and the local source family
-under `sources/convex-optimization/` as the boundary map. It avoids copying restricted
-source prose.
+This chapter assumes convex functions, subgradients, projections, and basic
+probability expectations. The exposition is clean-room and source-boundary
+aware.
 
 ## Motivation
 
-The point of this chapter is to stop treating online and stochastic optimization as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is regret, OGD, and FTRL.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of regret.
-Third, use OGD and FTRL to check whether the proposed argument is valid.
+Classical optimization sees the objective before choosing the optimizer. Online
+optimization chooses before seeing the next loss. Stochastic optimization sees
+samples from a distribution and optimizes expected loss. These settings need
+different success metrics. Exact minimization of the unknown future is
+impossible; low regret or small expected error is the right target.
 
 ## Core Definitions
 
 > [!def] Online And Stochastic Optimization Core Object {#def:convex-optimization-online-and-stochastic-optimization}
-> The core object of this chapter is the structure that packages regret, OGD, and FTRL
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> Online and stochastic convex optimization study iterative decisions made from
+> partial loss information: adversarial sequences are measured by regret, while
+> stochastic samples are measured by expected objective error.
+
+> [!def] Regret {#def:convex-optimization-regret}
+> For decisions `x_t in C` and losses `f_t`, regret after `T` rounds is
+> `sum_t f_t(x_t) - min_{x in C} sum_t f_t(x)`.
+
+> [!def] Online Gradient Descent {#def:convex-optimization-ogd}
+> Online gradient descent updates
+> `x_{t+1} = projection_C(x_t - eta_t g_t)`, where
+> `g_t in partial f_t(x_t)`.
+
+> [!def] Follow The Regularized Leader {#def:convex-optimization-ftrl}
+> FTRL chooses `x_{t+1}` by minimizing cumulative past linearized losses plus a
+> regularizer, trading fit to past losses against stability.
 
 > [!thm] Online And Stochastic Optimization Working Test {#thm:convex-optimization-online-and-stochastic-optimization}
-> A problem belongs in this chapter when its solution genuinely depends on
-> regret, OGD, and FTRL. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> Use regret when losses arrive sequentially and may be adversarial. Use
+> stochastic-gradient language when gradients are unbiased estimates of the
+> gradient of an expected objective.
 
 ## Standard Workflow
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of regret, OGD, and FTRL is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+1. Identify the decision set `C` and its diameter or projection rule.
+2. Decide whether losses are adversarial, stochastic, or full-batch.
+3. Choose regret, expected error, or high-probability error as the metric.
+4. Use gradients or subgradients available at the information time.
+5. Compare against the correct benchmark.
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+## Worked Route: two rounds of online gradient descent
 
-## Worked Example
+Let `C = [0,1]`, start `x1 = 1/2`, and use fixed step `eta = 1/4`. Suppose the
+linear losses are
 
-> [!ex] First Routing Example {#ex:convex-optimization-online-and-stochastic-optimization}
-> Problem: Decide whether a sample task belongs to online and stochastic optimization.
-> Setup: Compare the task against the targets regret, OGD, and FTRL.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where regret is visible.
-> 4. Try one boundary case where OGD fails or must be strengthened.
-> Answer: The task belongs here exactly when regret, OGD, and FTRL control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+```text
+f1(x) = x,     f2(x) = -2x.
+```
 
-## Proof And Computation Pattern
+For round 1, the subgradient is `g1 = 1`. The update is
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to regret, and then use OGD as the first test. If the test
-passes, continue to FTRL. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+```text
+x2 = projection_[0,1](1/2 - 1/4) = 1/4.
+```
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to regret, verify the
-condition attached to OGD, and report the conclusion with the assumptions
-still attached.
+For round 2, the subgradient is `g2 = -2`. The update after observing the loss
+would be
 
-## Common Failure Modes
+```text
+x3 = projection_[0,1](1/4 - (1/4)(-2)) = 3/4.
+```
 
-- Treating regret as a label without checking its hypotheses.
-- Using OGD in a setting where the required structure has not been built.
-- Forgetting that FTRL may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+The incurred loss is `f1(x1) + f2(x2) = 1/2 - 1/2 = 0`. The best fixed decision
+in hindsight minimizes `x - 2x = -x` over `[0,1]`, so it is `x = 1` with loss
+`-1`. Regret is `0 - (-1) = 1`.
 
-## Worked Example Queue
+## Stochastic Contrast
 
-1. A minimal concrete example where regret is visible by direct inspection.
-2. A proof or derivation where OGD supplies the decisive step.
-3. A boundary example where FTRL forces a handoff or stronger hypothesis.
+In stochastic gradient descent, the update may look the same, but the model is
+different. We assume a random sample produces `g_t` with expectation
+`grad F(x_t)` for an expected objective `F`. The benchmark is the minimizer of
+`F`, not the best fixed response to an arbitrary sequence.
+
+## Boundary Cases And Nonexamples
+
+Low regret does not mean every individual decision is good. It means cumulative
+performance competes with the best fixed decision in hindsight.
+
+An online update that uses `f_{t+1}` before choosing `x_t` is not online. The
+information order is part of the model, not a narrative detail.
+
+## Route Selection
+
+| Data regime | Route | Metric |
+|---|---|---|
+| Full objective known | Deterministic convex optimization | Objective error or KKT residual |
+| Fresh iid samples | Stochastic gradient | Expected error or sample complexity |
+| Adversarial loss sequence | OGD or FTRL | Regret |
+| Simple bounded set | Projected OGD | Projection and diameter |
+| Structured regularizer | FTRL | Stability from regularization |
+
+> [!ex] Regret calculation {#ex:convex-optimization-online-regret}
+> **Problem.** Compute regret for decisions `x1 = 0`, `x2 = 1` on losses
+> `f1(x) = x`, `f2(x) = x` over `[0,1]`.
+> **Setup.** Compare against the best fixed decision in hindsight.
+> **Steps.**
+> 1. The algorithm loss is `f1(0) + f2(1) = 1`.
+> 2. The fixed decision loss is `2x`.
+> 3. The best fixed decision is `x = 0` with loss `0`.
+> 4. Subtract benchmark from algorithm loss.
+> **Answer.** Regret is `1`.
+> **Check.** The comparison is to one fixed decision, not to changing decisions.
+
+> [!ex] OGD projection {#ex:convex-optimization-online-ogd}
+> **Problem.** Run one OGD step on `[0,1]` from `x = 0.1` with gradient `g = 3`
+> and step `eta = 0.2`.
+> **Setup.** Update then project.
+> **Steps.**
+> 1. Compute the raw update `0.1 - 0.2*3 = -0.5`.
+> 2. Project `-0.5` onto `[0,1]`.
+> 3. The nearest feasible point is `0`.
+> 4. State the next iterate.
+> **Answer.** The next iterate is `0`.
+> **Check.** Projection is essential because the raw update left the set.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Compute regret for three linear losses `x, -x, x` when the decisions are all
+   `1/2` on `[0,1]`.
+2. Explain the difference between unbiased stochastic gradients and adversarial
+   online gradients.
+3. Write the FTRL update for linear losses `g_s x` with regularizer
+   `x^2/(2 eta)`.
 
 ## Source Notes
 
-- Primary index: `docs/convex-optimization-source-notes.md`.
-- Source cache family: `sources/convex-optimization/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Primary index:
+  `convex-optimization-source-notes section-online-and-stochastic-optimization`.
+- Source posture: clean-room synthesis from standard online and stochastic
+  convex optimization and the repository source boundary; no restricted cache
+  prose or examples used.

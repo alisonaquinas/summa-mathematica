@@ -1,14 +1,15 @@
 [
   {
     "id": "ex:reinforcement-learning-bellman-equations",
-    "problem": "Classify a starter task for Bellman Equations.",
-    "setup": "The task mentions value functions, Bellman operators, contractions.",
+    "problem": "Solve a one-state Bellman equation.",
+    "setup": "A continuing one-state MDP gives reward 3 every step under the fixed policy. Use gamma = 1/2.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Write the Bellman fixed-point equation.",
+      "Move the discounted value term to the left.",
+      "Solve for the value.",
+      "Check the answer by substitution."
     ],
-    "answer": "The task belongs in Bellman Equations when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "The equation is V = 3 + (1/2)V, so V = 6. Substitution gives 3 + (1/2)(6) = 6.",
+    "check": "The solution is unique because the discounted Bellman operator is a contraction."
   }
 ]

@@ -2,15 +2,27 @@
 
 ## Indexed Sources
 
-- `docs/convex-optimization-source-notes.md`
+- `convex-optimization-source-notes section-kkt-conditions`
 - `sources/convex-optimization/`
 
-## Draft Coverage
+## Clean-Room Expansion Coverage
 
-- `Slater condition` maps to `docs/convex-optimization-source-notes.md` and `sources/convex-optimization/`.
-- `complementarity` maps to `docs/convex-optimization-source-notes.md` and `sources/convex-optimization/`.
-- `sensitivity` maps to `docs/convex-optimization-source-notes.md` and `sources/convex-optimization/`.
+- `Slater condition` is taught as a strict-feasibility route to strong duality.
+- `complementarity` is taught through active-set calculations and diagnostics.
+- `sensitivity` is taught through constraint-parameter perturbation and
+  multiplier interpretation.
+
+## Alignment Notes
+
+- `chapter.md` preserves `def:convex-optimization-kkt-conditions` and
+  `thm:convex-optimization-kkt-conditions`.
+- `examples.json` was regenerated from anchored worked examples in
+  `chapter.md`.
+- `exercises.json` supplies KKT solve, Slater, and sensitivity exercises with
+  complete solutions.
+- `knowledge.json` adds complementarity and Slater anchors.
 
 ## Rights Posture
 
-Use these indexed sources as boundary and planning evidence. Do not copy restricted source prose into the book. Replacement chapters must be clean-room synthesis or based on explicitly open/repo-derived material.
+Indexed sources are boundary and planning evidence only. No restricted source
+prose, source-cache text, or fabricated excerpts were used.

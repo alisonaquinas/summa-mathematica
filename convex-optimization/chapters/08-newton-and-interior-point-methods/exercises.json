@@ -1,12 +1,45 @@
-[
-  {
-    "id": "exr:convex-optimization-newton-and-interior-point-methods-definition",
-    "prompt": "Write the central definition needed for Newton And Interior Point Methods and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:convex-optimization-newton-and-interior-point-methods-routing",
-    "prompt": "Give one problem that belongs in Newton And Interior Point Methods and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "calculation",
+      "anchor": "exr:convex-optimization-newton-and-interior-point-methods-exp-step",
+      "difficulty": "routine",
+      "prompt": "Take one Newton step for f(x)=exp(x)-x from x0=0.",
+      "originality_signature": "Clean-room Newton-step exercise.",
+      "solution_anchor": "sol:convex-optimization-newton-and-interior-point-methods-exp-step"
+    },
+    {
+      "type": "diagnostic",
+      "anchor": "exr:convex-optimization-newton-and-interior-point-methods-barrier-domain",
+      "difficulty": "medium",
+      "prompt": "Explain why a full Newton step can violate a logarithmic barrier domain.",
+      "originality_signature": "Clean-room barrier-domain diagnostic exercise.",
+      "solution_anchor": "sol:convex-optimization-newton-and-interior-point-methods-barrier-domain"
+    },
+    {
+      "type": "linear-system",
+      "anchor": "exr:convex-optimization-newton-and-interior-point-methods-equality-system",
+      "difficulty": "challenge",
+      "prompt": "Write the equality-constrained Newton system for minimizing x1^2+x2^2 subject to x1+x2=1.",
+      "originality_signature": "Clean-room equality Newton-system exercise.",
+      "solution_anchor": "sol:convex-optimization-newton-and-interior-point-methods-equality-system"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:convex-optimization-newton-and-interior-point-methods-exp-step",
+      "exercise_anchor": "exr:convex-optimization-newton-and-interior-point-methods-exp-step",
+      "solution": "Here f'(x)=exp(x)-1 and f''(x)=exp(x). At x0=0, f'(0)=0 and f''(0)=1, so the Newton step is p=0. The iterate stays at x1=0, which is the minimizer."
+    },
+    {
+      "anchor": "sol:convex-optimization-newton-and-interior-point-methods-barrier-domain",
+      "exercise_anchor": "exr:convex-optimization-newton-and-interior-point-methods-barrier-domain",
+      "solution": "A log barrier is finite only on the strict interior, such as fi(x)<0. A Newton direction is computed from a local quadratic model and can cross the boundary if taken with step length 1. Damping or line search is needed to keep all barrier arguments positive."
+    },
+    {
+      "anchor": "sol:convex-optimization-newton-and-interior-point-methods-equality-system",
+      "exercise_anchor": "exr:convex-optimization-newton-and-interior-point-methods-equality-system",
+      "solution": "The Hessian is H=2I and A=[1 1]. The Newton/KKT system is [[2,0,1],[0,2,1],[1,1,0]] [p1,p2,w]^T = -[2x1,2x2,x1+x2-1]^T. This enforces the linearized equality while choosing the curvature direction."
+    }
+  ]
+}

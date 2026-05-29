@@ -13,109 +13,139 @@ exports:
 
 ## Question
 
-How to recognize the part of Convex Optimization where gradient and subgradient methods is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How do descent, step sizes, and rates determine whether a first-order method is
+solving the right convex problem?
 
 ## Learning Targets
 
-- Use descent as a load-bearing idea, not just as vocabulary.
-- Use step sizes as a load-bearing idea, not just as vocabulary.
-- Use rates as a load-bearing idea, not just as vocabulary.
-- Build a worked example around descent.
-- Explain when a problem involving gradient and subgradient methods should instead route to a prerequisite or continuation chapter.
+- Apply gradient descent to smooth convex functions.
+- Choose step sizes from Lipschitz-gradient information or diminishing rules.
+- Use subgradients when the objective is convex but nonsmooth.
+- Interpret rate statements through assumptions, not slogans.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/convex-optimization-source-notes.md` and the local source family
-under `sources/convex-optimization/` as the boundary map. It avoids copying restricted
-source prose.
+This chapter assumes convex functions, norms, gradients, and KKT intuition. The
+presentation is clean-room and source-boundary aware.
 
 ## Motivation
 
-The point of this chapter is to stop treating gradient and subgradient methods as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is descent, step sizes, and rates.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of descent.
-Third, use step sizes and rates to check whether the proposed argument is valid.
+First-order methods are attractive because they ask for cheap local
+information. The price is that each guarantee depends on a precise regularity
+class. Smooth convex, strongly convex, and nonsmooth convex objectives have
+different step-size rules and different rates.
 
 ## Core Definitions
 
 > [!def] Gradient And Subgradient Methods Core Object {#def:convex-optimization-gradient-and-subgradient-methods}
-> The core object of this chapter is the structure that packages descent, step sizes, and rates
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> A first-order method updates an iterate using a gradient or subgradient and a
+> step-size rule. Its correctness depends on convexity, smoothness or
+> subgradient bounds, and the geometry used for projection.
+
+> [!def] Descent Step {#def:convex-optimization-descent-step}
+> A gradient step has the form `x_{k+1} = x_k - alpha_k grad f(x_k)`. It is a
+> descent step when it provably lowers the objective under the chosen smoothness
+> and step-size assumptions.
+
+> [!def] Subgradient Step {#def:convex-optimization-subgradient-step}
+> A subgradient step uses `x_{k+1} = x_k - alpha_k g_k` with
+> `g_k in partial f(x_k)`. It may not decrease the objective at every step, but
+> averaged or best-iterate values can converge under suitable step rules.
 
 > [!thm] Gradient And Subgradient Methods Working Test {#thm:convex-optimization-gradient-and-subgradient-methods}
-> A problem belongs in this chapter when its solution genuinely depends on
-> descent, step sizes, and rates. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> Use fixed steps such as `alpha <= 1/L` for `L`-smooth convex objectives. Use
+> diminishing or horizon-dependent steps for bounded-subgradient nonsmooth
+> objectives. Do not transfer rates between these regimes without checking
+> assumptions.
 
 ## Standard Workflow
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of descent, step sizes, and rates is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+1. Classify the objective: smooth, strongly convex, nonsmooth, constrained.
+2. Identify a gradient Lipschitz constant or a subgradient norm bound.
+3. Pick the step rule that matches the class.
+4. Run the update and track objective values or residuals.
+5. Report the rate with its hypotheses.
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+## Worked Route: gradient descent on a quadratic
 
-## Worked Example
+Let `f(x) = (x - 4)^2`. Then `grad f(x) = 2(x - 4)`, and the gradient is
+`L = 2` Lipschitz. With `alpha = 1/2`, gradient descent gives
 
-> [!ex] First Routing Example {#ex:convex-optimization-gradient-and-subgradient-methods}
-> Problem: Decide whether a sample task belongs to gradient and subgradient methods.
-> Setup: Compare the task against the targets descent, step sizes, and rates.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where descent is visible.
-> 4. Try one boundary case where step sizes fails or must be strengthened.
-> Answer: The task belongs here exactly when descent, step sizes, and rates control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+```text
+x_{k+1} = x_k - (1/2) 2(x_k - 4) = 4.
+```
 
-## Proof And Computation Pattern
+Starting from any `x_0`, the method reaches the minimizer in one step because
+the step is exactly tuned to this scalar quadratic. With `alpha = 1/4`, the
+update is
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to descent, and then use step sizes as the first test. If the test
-passes, continue to rates. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+```text
+x_{k+1} = x_k - (1/2)(x_k - 4) = (x_k + 4)/2.
+```
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to descent, verify the
-condition attached to step sizes, and report the conclusion with the assumptions
-still attached.
+Starting at `x_0 = 0`, the iterates are `2, 3, 3.5, 3.75`, approaching `4`.
 
-## Common Failure Modes
+## Subgradient Contrast
 
-- Treating descent as a label without checking its hypotheses.
-- Using step sizes in a setting where the required structure has not been built.
-- Forgetting that rates may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+For `f(x) = |x|`, choose `g_k = sign(x_k)` when `x_k != 0`. With a constant
+step, the method can bounce across zero. With diminishing steps, it can settle
+in the sense that the best objective value improves. Nonsmooth methods often
+need output rules such as best iterate or weighted average.
 
-## Worked Example Queue
+## Boundary Cases And Nonexamples
 
-1. A minimal concrete example where descent is visible by direct inspection.
-2. A proof or derivation where step sizes supplies the decisive step.
-3. A boundary example where rates forces a handoff or stronger hypothesis.
+A negative gradient direction is not automatically safe with a large step. For
+`f(x) = x^2`, starting at `x = 1` with `alpha = 2` gives
+`x_1 = 1 - 4 = -3`, and the objective rises from `1` to `9`.
+
+For nonsmooth functions, asking for monotone descent at every iteration is the
+wrong diagnostic. Use the theorem that matches subgradient assumptions.
+
+## Route Selection
+
+| Problem class | Method route | Step-size diagnostic |
+|---|---|---|
+| Smooth convex | Gradient descent | Need `L` or line search |
+| Smooth strongly convex | Gradient descent with stronger rate | Need curvature lower bound |
+| Nonsmooth convex | Subgradient method | Need bounded subgradients and output rule |
+| Constrained convex set | Projected gradient | Projection must be computable |
+| Composite smooth plus simple nonsmooth | Proximal gradient | Prox operator must be simple |
+
+> [!ex] Step-size failure {#ex:convex-optimization-gradient-step-failure}
+> **Problem.** Show that gradient descent can increase `f(x) = x^2`.
+> **Setup.** Start at `x0 = 1` with step size `alpha = 2`.
+> **Steps.**
+> 1. Compute `grad f(1) = 2`.
+> 2. Update `x1 = 1 - 2*2 = -3`.
+> 3. Evaluate `f(1) = 1`.
+> 4. Evaluate `f(-3) = 9`.
+> **Answer.** The objective increased because the step was too large.
+> **Check.** Smoothness gives a safe step scale; it does not bless every step.
+
+> [!ex] Subgradient iterate {#ex:convex-optimization-subgradient-iterate}
+> **Problem.** Run one subgradient step for `f(x) = |x|` from `x0 = 3` with
+> `alpha = 1`.
+> **Setup.** At positive `x`, a subgradient is `1`.
+> **Steps.**
+> 1. Choose `g0 = 1`.
+> 2. Compute `x1 = 3 - 1*1 = 2`.
+> 3. Compare `f(3) = 3` and `f(2) = 2`.
+> 4. Note that this decrease is not guaranteed for every nonsmooth step.
+> **Answer.** The first iterate is `x1 = 2`.
+> **Check.** The update used a valid subgradient, not an ordinary derivative at
+> a kink.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Run three gradient descent steps on `f(x) = (x - 1)^2` from `x0 = 5` with
+   `alpha = 1/4`.
+2. Explain why `alpha = 1/L` is a smoothness-based rule, not a universal rule.
+3. For `f(x) = max(x, 0)`, list valid subgradients at `x = 0` and take one
+   subgradient step.
 
 ## Source Notes
 
-- Primary index: `docs/convex-optimization-source-notes.md`.
-- Source cache family: `sources/convex-optimization/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Primary index:
+  `convex-optimization-source-notes section-gradient-and-subgradient-methods`.
+- Source posture: clean-room synthesis from standard first-order methods and
+  the repository source boundary; no restricted cache prose or examples used.

@@ -13,109 +13,110 @@ exports:
 
 ## Question
 
-How to recognize the part of Reinforcement Learning where monte carlo and td prediction is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How can an agent estimate the value of a policy from sampled experience rather
+than from a known transition model?
 
 ## Learning Targets
 
-- Use Monte Carlo as a load-bearing idea, not just as vocabulary.
-- Use TD(0) as a load-bearing idea, not just as vocabulary.
-- Use eligibility traces as a load-bearing idea, not just as vocabulary.
-- Build a worked example around Monte Carlo.
-- Explain when a problem involving monte carlo and td prediction should instead route to a prerequisite or continuation chapter.
+- Distinguish Monte Carlo returns from temporal-difference bootstrapping.
+- Perform a first-visit or every-visit value update.
+- Compute a TD(0) error and update.
+- Explain eligibility traces as credit assignment between MC and TD.
+- Identify bias, variance, and bootstrapping failure modes.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/reinforcement-learning-source-notes.md` and the local source family
-under `sources/reinforcement-learning/` as the boundary map. It avoids copying restricted
-source prose.
+This chapter assumes value functions and sample trajectories. It uses the
+source notes for value-prediction algorithms and Robbins-Monro style
+step-size conditions as boundary guidance.
 
-## Motivation
+## Opening Problem
 
-The point of this chapter is to stop treating monte carlo and td prediction as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is Monte Carlo, TD(0), and eligibility traces.
+Policy evaluation by dynamic programming requires the transition kernel. A
+learner watching episodes often does not have that model. It sees states,
+rewards, and next states. Prediction algorithms turn those samples into value
+estimates.
 
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of Monte Carlo.
-Third, use TD(0) and eligibility traces to check whether the proposed argument is valid.
+Monte Carlo waits for an observed return. TD(0) updates from one reward plus a
+current guess about the next state.
 
 ## Core Definitions
 
-> [!def] Monte Carlo And TD Prediction Core Object {#def:reinforcement-learning-monte-carlo-and-td-prediction}
-> The core object of this chapter is the structure that packages Monte Carlo, TD(0), and eligibility traces
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> [!def] Sample-Based Prediction {#def:reinforcement-learning-monte-carlo-and-td-prediction}
+> Monte Carlo prediction updates a state's value toward an observed return
+> after a visit. TD(0) updates using the temporal-difference error
+> `delta_t = R_{t+1} + gamma V(S_{t+1}) - V(S_t)`. Eligibility traces maintain
+> state credits that decay over time, allowing later TD errors to update
+> recently visited states.
 
-> [!thm] Monte Carlo And TD Prediction Working Test {#thm:reinforcement-learning-monte-carlo-and-td-prediction}
-> A problem belongs in this chapter when its solution genuinely depends on
-> Monte Carlo, TD(0), and eligibility traces. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> [!thm] Prediction Update Test {#thm:reinforcement-learning-monte-carlo-and-td-prediction}
+> A sample prediction update is well formed when it names the policy being
+> evaluated, uses samples generated under the intended sampling assumptions,
+> applies a step size to a defined target, and treats terminal next-state value
+> as zero. Monte Carlo targets complete returns; TD targets bootstrapped
+> one-step returns.
 
-## Standard Workflow
+## Worked Route
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of Monte Carlo, TD(0), and eligibility traces is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+Let `gamma = 0.5`. An episode visits `A`, then `B`, then terminates, with
+rewards `2` after `A` and `4` after `B`.
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+The Monte Carlo return for `A` is:
 
-## Worked Example
+```text
+G_A = 2 + 0.5(4) = 4
+```
 
-> [!ex] First Routing Example {#ex:reinforcement-learning-monte-carlo-and-td-prediction}
-> Problem: Decide whether a sample task belongs to monte carlo and td prediction.
-> Setup: Compare the task against the targets Monte Carlo, TD(0), and eligibility traces.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where Monte Carlo is visible.
-> 4. Try one boundary case where TD(0) fails or must be strengthened.
-> Answer: The task belongs here exactly when Monte Carlo, TD(0), and eligibility traces control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+If `V(A) = 1` and the step size is `alpha = 0.25`, the MC update is:
 
-## Proof And Computation Pattern
+```text
+V(A) <- 1 + 0.25(4 - 1) = 1.75
+```
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to Monte Carlo, and then use TD(0) as the first test. If the test
-passes, continue to eligibility traces. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+Now compare TD(0). Suppose before seeing the terminal reward we have
+`V(A) = 1` and `V(B) = 3`. After transition `A -> B` with reward `2`, the TD
+error is:
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to Monte Carlo, verify the
-condition attached to TD(0), and report the conclusion with the assumptions
-still attached.
+```text
+delta = 2 + 0.5(3) - 1 = 2.5
+V(A) <- 1 + 0.25(2.5) = 1.625
+```
 
-## Common Failure Modes
+TD updates sooner but bootstraps from a possibly wrong `V(B)`. Monte Carlo uses
+the sampled full return, which can be noisy but avoids bootstrapping bias.
 
-- Treating Monte Carlo as a label without checking its hypotheses.
-- Using TD(0) in a setting where the required structure has not been built.
-- Forgetting that eligibility traces may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+## Eligibility Trace Intuition
 
-## Worked Example Queue
+TD(0) assigns the current TD error only to the current state. Monte Carlo
+assigns final return information back across the whole episode. Eligibility
+traces interpolate: a visited state receives credit that decays by `gamma
+lambda`, so later TD errors still affect it. With `lambda = 0`, the method
+resembles TD(0). With `lambda` near `1`, it behaves more like return-based
+credit assignment.
 
-1. A minimal concrete example where Monte Carlo is visible by direct inspection.
-2. A proof or derivation where TD(0) supplies the decisive step.
-3. A boundary example where eligibility traces forces a handoff or stronger hypothesis.
+## Failure Modes
+
+- Updating from a nonterminal next state as if its value were zero.
+- Mixing behavior-policy samples with a target policy without correction.
+- Using a constant large step size and mistaking persistent noise for
+  convergence.
+- Comparing MC and TD without accounting for variance and bias.
+- Letting traces grow without reset at episode boundaries.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Compute the return for rewards `1, 0, 2` with `gamma = 0.5`.
+2. Given `V(S_t) = 4`, `V(S_{t+1}) = 5`, reward `1`, and `gamma = 0.9`,
+   compute the TD error.
+3. Explain why MC prediction must wait for enough of the trajectory to know
+   the return.
+4. Give one reason TD can learn online during an episode.
+5. Describe what happens to eligibility traces at termination.
 
 ## Source Notes
 
 - Primary index: `docs/reinforcement-learning-source-notes.md`.
-- Source cache family: `sources/reinforcement-learning/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Local source family: `sources/reinforcement-learning/`.
+- Source-backed targets: Monte Carlo, TD(0), eligibility traces.
+- Rights posture: clean-room synthesis from indexed source notes; no restricted
+  source cache prose is copied.

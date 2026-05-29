@@ -13,109 +13,110 @@ exports:
 
 ## Question
 
-How to recognize the part of Reinforcement Learning where actor critic and policy gradient is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How can an agent improve a parameterized policy directly instead of deriving a
+policy from a value table?
 
 ## Learning Targets
 
-- Use policy gradient theorem as a load-bearing idea, not just as vocabulary.
-- Use REINFORCE as a load-bearing idea, not just as vocabulary.
-- Use actor-critic as a load-bearing idea, not just as vocabulary.
-- Build a worked example around policy gradient theorem.
-- Explain when a problem involving actor critic and policy gradient should instead route to a prerequisite or continuation chapter.
+- Define a differentiable stochastic policy.
+- State the policy-gradient objective and score-function form.
+- Perform one REINFORCE-style update.
+- Explain the critic's role in actor-critic methods.
+- Identify variance, baseline, and compatibility failure modes.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/reinforcement-learning-source-notes.md` and the local source family
-under `sources/reinforcement-learning/` as the boundary map. It avoids copying restricted
-source prose.
+This chapter assumes expected return, action-value functions, gradients, and
+TD prediction. It uses the source notes for policy gradient, REINFORCE, and
+actor-critic methods.
 
-## Motivation
+## Opening Problem
 
-The point of this chapter is to stop treating actor critic and policy gradient as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is policy gradient theorem, REINFORCE, and actor-critic.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of policy gradient theorem.
-Third, use REINFORCE and actor-critic to check whether the proposed argument is valid.
+Greedy improvement over a Q-table is awkward when actions are continuous or the
+policy must be smooth and randomized. Policy-gradient methods parameterize the
+policy itself and adjust parameters in a direction that increases expected
+return.
 
 ## Core Definitions
 
-> [!def] Actor Critic And Policy Gradient Core Object {#def:reinforcement-learning-actor-critic-and-policy-gradient}
-> The core object of this chapter is the structure that packages policy gradient theorem, REINFORCE, and actor-critic
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> [!def] Policy Gradient and Actor Critic {#def:reinforcement-learning-actor-critic-and-policy-gradient}
+> A differentiable stochastic policy `pi_theta(a | s)` assigns action
+> probabilities using parameters `theta`. REINFORCE updates parameters using
+> sampled returns times the score `grad_theta log pi_theta(A_t | S_t)`. An
+> actor-critic method updates the actor policy using a critic's value or
+> advantage estimate instead of a raw full return.
 
-> [!thm] Actor Critic And Policy Gradient Working Test {#thm:reinforcement-learning-actor-critic-and-policy-gradient}
-> A problem belongs in this chapter when its solution genuinely depends on
-> policy gradient theorem, REINFORCE, and actor-critic. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> [!thm] Policy Gradient Routing Test {#thm:reinforcement-learning-actor-critic-and-policy-gradient}
+> Direct policy optimization is appropriate when the policy class is
+> differentiable and the update target estimates how changing action
+> probabilities changes expected return. A critic may reduce variance and
+> supply bootstrapped credit assignment, but it also introduces approximation
+> and bias risks.
 
-## Standard Workflow
+## Worked Route
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of policy gradient theorem, REINFORCE, and actor-critic is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+Suppose a one-state policy chooses `left` with probability
+`pi_theta(left) = 0.6`. In one episode it chooses `left` and observes return
+`G = 5`. For a Bernoulli policy parameterized by a logit, the score for the
+chosen action can be written as `1 - pi_theta(left) = 0.4`. With step size
+`alpha = 0.1`, a REINFORCE-style scalar update is:
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+```text
+theta <- theta + alpha G score
+theta <- theta + 0.1(5)(0.4)
+theta <- theta + 0.2
+```
 
-## Worked Example
+The chosen action was followed by a high return, so its logit increases. If a
+baseline `b = 3` is used, the update uses advantage estimate `G - b = 2`:
 
-> [!ex] First Routing Example {#ex:reinforcement-learning-actor-critic-and-policy-gradient}
-> Problem: Decide whether a sample task belongs to actor critic and policy gradient.
-> Setup: Compare the task against the targets policy gradient theorem, REINFORCE, and actor-critic.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where policy gradient theorem is visible.
-> 4. Try one boundary case where REINFORCE fails or must be strengthened.
-> Answer: The task belongs here exactly when policy gradient theorem, REINFORCE, and actor-critic control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+```text
+theta <- theta + 0.1(2)(0.4) = theta + 0.08
+```
 
-## Proof And Computation Pattern
+The baseline reduces update size without changing the expected gradient when it
+does not depend on the sampled action.
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to policy gradient theorem, and then use REINFORCE as the first test. If the test
-passes, continue to actor-critic. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+## Actor and Critic
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to policy gradient theorem, verify the
-condition attached to REINFORCE, and report the conclusion with the assumptions
-still attached.
+The actor is the policy being changed. The critic estimates value, action
+value, or advantage. A common actor-critic update uses a TD error as an
+advantage-like signal:
 
-## Common Failure Modes
+```text
+delta_t = R_{t+1} + gamma V_w(S_{t+1}) - V_w(S_t)
+theta <- theta + alpha delta_t grad log pi_theta(A_t | S_t)
+```
 
-- Treating policy gradient theorem as a label without checking its hypotheses.
-- Using REINFORCE in a setting where the required structure has not been built.
-- Forgetting that actor-critic may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+This is more sample-efficient than waiting for complete returns, but it relies
+on the critic being useful. A bad critic can push the actor in the wrong
+direction.
 
-## Worked Example Queue
+## Failure Modes
 
-1. A minimal concrete example where policy gradient theorem is visible by direct inspection.
-2. A proof or derivation where REINFORCE supplies the decisive step.
-3. A boundary example where actor-critic forces a handoff or stronger hypothesis.
+- Using deterministic actions with a stochastic-policy gradient formula without
+  modification.
+- Omitting a baseline and then mistaking high variance for instability of the
+  objective itself.
+- Letting the critic bootstrap from values that are badly biased.
+- Updating the actor faster than the critic can track.
+- Claiming monotone improvement from a plain stochastic gradient method without
+  the extra trust-region or step-control assumptions needed for that claim.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Compute a REINFORCE update from a return, score, and step size.
+2. Repeat the update with a baseline and compare magnitudes.
+3. Explain why the baseline must not depend on the sampled action in a way that
+   biases the gradient.
+4. Define actor and critic in one sentence each.
+5. Give a reason actor-critic can learn online while REINFORCE often waits for
+   longer returns.
 
 ## Source Notes
 
 - Primary index: `docs/reinforcement-learning-source-notes.md`.
-- Source cache family: `sources/reinforcement-learning/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Local source family: `sources/reinforcement-learning/`.
+- Source-backed targets: policy gradient theorem, REINFORCE, actor-critic.
+- Rights posture: clean-room synthesis from indexed source notes; no restricted
+  source cache prose is copied.

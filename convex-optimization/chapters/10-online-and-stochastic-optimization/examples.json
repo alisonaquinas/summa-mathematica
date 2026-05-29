@@ -1,14 +1,28 @@
 [
   {
-    "id": "ex:convex-optimization-online-and-stochastic-optimization",
-    "problem": "Classify a starter task for Online And Stochastic Optimization.",
-    "setup": "The task mentions regret, OGD, FTRL.",
+    "id": "ex:convex-optimization-online-regret",
+    "problem": "Compute regret for decisions `x1 = 0`, `x2 = 1` on losses\n`f1(x) = x`, `f2(x) = x` over `[0,1]`.",
+    "setup": "Compare against the best fixed decision in hindsight.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "The algorithm loss is `f1(0) + f2(1) = 1`.",
+      "The fixed decision loss is `2x`.",
+      "The best fixed decision is `x = 0` with loss `0`.",
+      "Subtract benchmark from algorithm loss."
     ],
-    "answer": "The task belongs in Online And Stochastic Optimization when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "Regret is `1`.",
+    "check": "The comparison is to one fixed decision, not to changing decisions."
+  },
+  {
+    "id": "ex:convex-optimization-online-ogd",
+    "problem": "Run one OGD step on `[0,1]` from `x = 0.1` with gradient `g = 3`\nand step `eta = 0.2`.",
+    "setup": "Update then project.",
+    "steps": [
+      "Compute the raw update `0.1 - 0.2*3 = -0.5`.",
+      "Project `-0.5` onto `[0,1]`.",
+      "The nearest feasible point is `0`.",
+      "State the next iterate."
+    ],
+    "answer": "The next iterate is `0`.",
+    "check": "Projection is essential because the raw update left the set."
   }
 ]

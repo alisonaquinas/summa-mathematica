@@ -1,12 +1,45 @@
-[
-  {
-    "id": "exr:convex-optimization-convex-optimization-synthesis-definition",
-    "prompt": "Write the central definition needed for Convex Optimization Synthesis and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:convex-optimization-convex-optimization-synthesis-routing",
-    "prompt": "Give one problem that belongs in Convex Optimization Synthesis and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "routing",
+      "anchor": "exr:convex-optimization-convex-optimization-synthesis-box-quadratic",
+      "difficulty": "routine",
+      "prompt": "Route a box-constrained smooth quadratic to a method and certificate.",
+      "originality_signature": "Clean-room synthesis routing exercise.",
+      "solution_anchor": "sol:convex-optimization-convex-optimization-synthesis-box-quadratic"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:convex-optimization-convex-optimization-synthesis-sdp-cone",
+      "difficulty": "medium",
+      "prompt": "Explain why a semidefinite constraint is a cone constraint.",
+      "originality_signature": "Clean-room synthesis SDP exercise.",
+      "solution_anchor": "sol:convex-optimization-convex-optimization-synthesis-sdp-cone"
+    },
+    {
+      "type": "diagnostic",
+      "anchor": "exr:convex-optimization-convex-optimization-synthesis-metric-choice",
+      "difficulty": "challenge",
+      "prompt": "Give one problem where regret is the correct metric and one where KKT residual is the correct metric.",
+      "originality_signature": "Clean-room synthesis metric-selection exercise.",
+      "solution_anchor": "sol:convex-optimization-convex-optimization-synthesis-metric-choice"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:convex-optimization-convex-optimization-synthesis-box-quadratic",
+      "exercise_anchor": "exr:convex-optimization-convex-optimization-synthesis-box-quadratic",
+      "solution": "A smooth quadratic over a box can route to projected gradient for large simple problems, or Newton/active-set methods for small high-accuracy solves. A certificate can be KKT: feasibility in the box, gradient plus normal-cone condition, and complementarity for active bounds."
+    },
+    {
+      "anchor": "sol:convex-optimization-convex-optimization-synthesis-sdp-cone",
+      "exercise_anchor": "exr:convex-optimization-convex-optimization-synthesis-sdp-cone",
+      "solution": "The positive semidefinite matrices form a convex cone: nonnegative scaling preserves nonnegative quadratic forms, and sums of PSD matrices are PSD. Therefore a constraint X is PSD is membership in the PSD cone, which is the defining conic form for SDP."
+    },
+    {
+      "anchor": "sol:convex-optimization-convex-optimization-synthesis-metric-choice",
+      "exercise_anchor": "exr:convex-optimization-convex-optimization-synthesis-metric-choice",
+      "solution": "Regret is correct for a repeated decision problem where losses arrive after each decision, such as daily portfolio weights with adversarial linearized losses. KKT residual is correct for a fixed offline constrained convex problem, such as a quadratic program with known objective and constraints."
+    }
+  ]
+}

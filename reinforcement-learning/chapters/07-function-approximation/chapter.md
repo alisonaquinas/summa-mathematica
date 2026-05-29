@@ -13,109 +13,110 @@ exports:
 
 ## Question
 
-How to recognize the part of Reinforcement Learning where function approximation is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+What changes when value functions are represented by parameters instead of a
+complete table?
 
 ## Learning Targets
 
-- Use linear features as a load-bearing idea, not just as vocabulary.
-- Use projected Bellman equation as a load-bearing idea, not just as vocabulary.
-- Use stability as a load-bearing idea, not just as vocabulary.
-- Build a worked example around linear features.
-- Explain when a problem involving function approximation should instead route to a prerequisite or continuation chapter.
+- Define linear value approximation with feature vectors.
+- Explain projection in the projected Bellman equation.
+- Perform one semi-gradient TD update.
+- State why off-policy bootstrapping with function approximation can be
+  unstable.
+- Separate approximation error, estimation error, and optimization error.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/reinforcement-learning-source-notes.md` and the local source family
-under `sources/reinforcement-learning/` as the boundary map. It avoids copying restricted
-source prose.
+This chapter assumes linear algebra, Bellman operators, and TD prediction. It
+uses the source notes for linear features, projected fixed points, and stability
+warnings.
 
-## Motivation
+## Opening Problem
 
-The point of this chapter is to stop treating function approximation as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is linear features, projected Bellman equation, and stability.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of linear features.
-Third, use projected Bellman equation and stability to check whether the proposed argument is valid.
+A table with one value per state is impossible when states are images,
+continuous positions, or enormous combinatorial objects. Function approximation
+uses parameters. The gain is generalization. The cost is that Bellman updates
+may leave the representable function class.
 
 ## Core Definitions
 
-> [!def] Function Approximation Core Object {#def:reinforcement-learning-function-approximation}
-> The core object of this chapter is the structure that packages linear features, projected Bellman equation, and stability
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> [!def] Approximate Value Function {#def:reinforcement-learning-function-approximation}
+> In linear value approximation, each state has a feature vector `phi(s)` and
+> the value estimate is `V_w(s) = w dot phi(s)`. A Bellman update may produce a
+> function outside this linear span, so projected methods seek a fixed point of
+> a projected Bellman operator rather than the original tabular operator.
 
-> [!thm] Function Approximation Working Test {#thm:reinforcement-learning-function-approximation}
-> A problem belongs in this chapter when its solution genuinely depends on
-> linear features, projected Bellman equation, and stability. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> [!thm] Approximation Stability Warning {#thm:reinforcement-learning-function-approximation}
+> Tabular contraction arguments do not automatically transfer to approximate
+> reinforcement learning. Stability depends on the sampling distribution,
+> projection norm, bootstrapping, on-policy or off-policy data, step sizes, and
+> the function class. The projected Bellman equation is the object to analyze
+> for linear prediction, not the unprojected Bellman equation alone.
 
-## Standard Workflow
+## Worked Route
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of linear features, projected Bellman equation, and stability is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+Let a state have features `phi(s) = (1, 2)` and weights `w = (0.5, 1)`.
+Then:
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+```text
+V_w(s) = 0.5(1) + 1(2) = 2.5
+```
 
-## Worked Example
+Suppose a TD sample gives reward `1`, next-state estimate `V_w(s') = 4`,
+discount `gamma = 0.5`, and step size `alpha = 0.1`. The TD error is:
 
-> [!ex] First Routing Example {#ex:reinforcement-learning-function-approximation}
-> Problem: Decide whether a sample task belongs to function approximation.
-> Setup: Compare the task against the targets linear features, projected Bellman equation, and stability.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where linear features is visible.
-> 4. Try one boundary case where projected Bellman equation fails or must be strengthened.
-> Answer: The task belongs here exactly when linear features, projected Bellman equation, and stability control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+```text
+delta = 1 + 0.5(4) - 2.5 = 0.5
+```
 
-## Proof And Computation Pattern
+The semi-gradient TD update is:
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to linear features, and then use projected Bellman equation as the first test. If the test
-passes, continue to stability. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+```text
+w <- w + alpha delta phi(s)
+  = (0.5, 1) + 0.1(0.5)(1, 2)
+  = (0.55, 1.10)
+```
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to linear features, verify the
-condition attached to projected Bellman equation, and report the conclusion with the assumptions
-still attached.
+This update changes values for every state sharing these features. That is the
+point of approximation and the source of risk.
 
-## Common Failure Modes
+## Projected Bellman Equation
 
-- Treating linear features as a label without checking its hypotheses.
-- Using projected Bellman equation in a setting where the required structure has not been built.
-- Forgetting that stability may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+In a table, the Bellman operator maps value tables to value tables. In a linear
+class, `T V_w` may not equal `V_u` for any parameter `u`. Projection chooses
+the closest representable function under a chosen weighted norm. A projected
+fixed point has the form:
 
-## Worked Example Queue
+```text
+V_w = projection(T V_w)
+```
 
-1. A minimal concrete example where linear features is visible by direct inspection.
-2. A proof or derivation where projected Bellman equation supplies the decisive step.
-3. A boundary example where stability forces a handoff or stronger hypothesis.
+The projection depends on the data distribution. Changing the behavior policy
+can change the fixed point even when the target policy is the same.
+
+## Failure Modes
+
+- Assuming generalization is always helpful; bad features generalize errors.
+- Forgetting that projected fixed points depend on a norm and distribution.
+- Combining off-policy data, bootstrapping, and function approximation without
+  a stability argument.
+- Treating neural networks as if they inherit linear TD guarantees.
+- Confusing approximation error with lack of training time.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Compute `V_w(s)` for a two-feature state and given weights.
+2. Perform one semi-gradient TD update.
+3. Explain why `T V_w` may not be representable as another `V_u`.
+4. Give an example of harmful generalization between two states.
+5. State the three ingredients in the classic instability warning:
+   approximation, bootstrapping, and off-policy data.
 
 ## Source Notes
 
 - Primary index: `docs/reinforcement-learning-source-notes.md`.
-- Source cache family: `sources/reinforcement-learning/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Local source family: `sources/reinforcement-learning/`.
+- Source-backed targets: linear features, projected Bellman equation,
+  stability.
+- Rights posture: clean-room synthesis from indexed source notes; no restricted
+  source cache prose is copied.

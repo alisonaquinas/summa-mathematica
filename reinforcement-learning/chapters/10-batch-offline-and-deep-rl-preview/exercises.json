@@ -1,12 +1,28 @@
-[
-  {
-    "id": "exr:reinforcement-learning-batch-offline-and-deep-rl-preview-definition",
-    "prompt": "Write the central definition needed for Batch Offline And Deep RL Preview and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:reinforcement-learning-batch-offline-and-deep-rl-preview-routing",
-    "prompt": "Give one problem that belongs in Batch Offline And Deep RL Preview and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "calculation",
+      "anchor": "exr:reinforcement-learning-batch-offline-and-deep-rl-preview-fqi",
+      "difficulty": "routine",
+      "originality_signature": "fitted-q-iteration-target-from-logged-transition",
+      "solution_anchor": "sol:reinforcement-learning-batch-offline-and-deep-rl-preview-fqi"
+    },
+    {
+      "type": "diagnostic",
+      "anchor": "exr:reinforcement-learning-batch-offline-and-deep-rl-preview-support",
+      "difficulty": "medium",
+      "originality_signature": "offline-rl-support-mismatch-diagnosis",
+      "solution_anchor": "sol:reinforcement-learning-batch-offline-and-deep-rl-preview-support"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:reinforcement-learning-batch-offline-and-deep-rl-preview-fqi",
+      "exercise_anchor": "exr:reinforcement-learning-batch-offline-and-deep-rl-preview-fqi"
+    },
+    {
+      "anchor": "sol:reinforcement-learning-batch-offline-and-deep-rl-preview-support",
+      "exercise_anchor": "exr:reinforcement-learning-batch-offline-and-deep-rl-preview-support"
+    }
+  ]
+}

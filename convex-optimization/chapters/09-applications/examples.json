@@ -1,14 +1,28 @@
 [
   {
-    "id": "ex:convex-optimization-applications",
-    "problem": "Classify a starter task for Applications.",
-    "setup": "The task mentions least squares, statistical estimation, geometric programs.",
+    "id": "ex:convex-optimization-applications-least-squares",
+    "problem": "Fit `y = ax` to data `(1,2)` and `(2,3)` by least squares.",
+    "setup": "Minimize `(a - 2)^2 + (2a - 3)^2`.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Expand derivative: `2(a - 2) + 4(2a - 3)`.",
+      "Set it to zero: `2a - 4 + 8a - 12 = 0`.",
+      "Solve `10a = 16`.",
+      "Compute `a = 1.6`."
     ],
-    "answer": "The task belongs in Applications when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "The least-squares slope is `1.6`.",
+    "check": "The second derivative is `10 > 0`, so the optimum is global."
+  },
+  {
+    "id": "ex:convex-optimization-applications-gp",
+    "problem": "Check whether `x + 1/x <= 3` with `x > 0` fits a geometric\nprogramming route.",
+    "setup": "Both `x` and `1/x` are monomials in one positive variable.",
+    "steps": [
+      "Recognize `x + x^{-1}` as a posynomial.",
+      "The right side `3` is a positive constant monomial.",
+      "Divide by `3` to get a posynomial `<= 1`.",
+      "Apply `y = log x` for the log-domain route."
+    ],
+    "answer": "Yes, it fits the geometric-programming grammar.",
+    "check": "The positivity condition `x > 0` is essential."
   }
 ]

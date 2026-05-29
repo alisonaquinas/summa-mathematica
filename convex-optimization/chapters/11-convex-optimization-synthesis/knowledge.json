@@ -4,14 +4,20 @@
     {
       "id": "def:convex-optimization-convex-optimization-synthesis",
       "deps": []
+    },
+    {
+      "id": "def:convex-optimization-model-solve-certify",
+      "deps": []
+    },
+    {
+      "id": "def:convex-optimization-duality-diagnostic",
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:convex-optimization-convex-optimization-synthesis",
-      "deps": [
-        "def:convex-optimization-convex-optimization-synthesis"
-      ]
+      "deps": []
     }
   ],
   "exports": [

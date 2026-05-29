@@ -13,109 +13,146 @@ exports:
 
 ## Question
 
-How to recognize the part of Convex Optimization where applications is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How do least squares, statistical estimation, and geometric programming become
+convex optimization models rather than disconnected formulas?
 
 ## Learning Targets
 
-- Use least squares as a load-bearing idea, not just as vocabulary.
-- Use statistical estimation as a load-bearing idea, not just as vocabulary.
-- Use geometric programs as a load-bearing idea, not just as vocabulary.
-- Build a worked example around least squares.
-- Explain when a problem involving applications should instead route to a prerequisite or continuation chapter.
+- Recognize least squares as convex quadratic optimization.
+- Interpret common estimation losses as convex negative log-likelihood or
+  surrogate objectives.
+- Route positive multiplicative models through geometric-programming
+  transformations.
+- Choose a model form before choosing an algorithm.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/convex-optimization-source-notes.md` and the local source family
-under `sources/convex-optimization/` as the boundary map. It avoids copying restricted
-source prose.
+This chapter assumes convex problem form, duality, and first-order methods. It
+uses clean-room examples and the local source index as a boundary map.
 
 ## Motivation
 
-The point of this chapter is to stop treating applications as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is least squares, statistical estimation, and geometric programs.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of least squares.
-Third, use statistical estimation and geometric programs to check whether the proposed argument is valid.
+Applications are where modeling mistakes become expensive. A formula that looks
+convex in one coordinate system may not be convex in another. A statistical
+loss may be convex because of its likelihood structure, while a physical design
+constraint may need a log transformation before convexity is visible.
 
 ## Core Definitions
 
 > [!def] Applications Core Object {#def:convex-optimization-applications}
-> The core object of this chapter is the structure that packages least squares, statistical estimation, and geometric programs
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> A convex optimization application is a domain problem whose variables,
+> objective, constraints, and transformations have been chosen so the resulting
+> model satisfies the convex problem tests.
+
+> [!def] Least Squares Model {#def:convex-optimization-least-squares}
+> Least squares minimizes `||Ax - b||_2^2`. It is a convex quadratic problem
+> because its Hessian is `2 A^T A`, which is positive semidefinite.
+
+> [!def] Geometric Program Route {#def:convex-optimization-geometric-program}
+> A geometric program with positive variables can often be transformed by
+> `y_i = log x_i`, turning monomials into affine functions and posynomials into
+> log-sum-exp expressions.
 
 > [!thm] Applications Working Test {#thm:convex-optimization-applications}
-> A problem belongs in this chapter when its solution genuinely depends on
-> least squares, statistical estimation, and geometric programs. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> An application belongs in convex optimization only after its modeling
+> variables and transformations expose a convex objective, a convex feasible
+> set, and an algorithm route compatible with the problem structure.
 
 ## Standard Workflow
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of least squares, statistical estimation, and geometric programs is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+1. Name the physical, statistical, or design variables.
+2. Decide whether variables must be constrained, transformed, or lifted.
+3. Prove the objective and constraints are convex in those variables.
+4. Choose an algorithm route from the exposed structure.
+5. Interpret the optimizer back in the original application language.
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+## Worked Route: two-point least squares
 
-## Worked Example
+Fit a constant `c` to observations `2` and `5` by minimizing
 
-> [!ex] First Routing Example {#ex:convex-optimization-applications}
-> Problem: Decide whether a sample task belongs to applications.
-> Setup: Compare the task against the targets least squares, statistical estimation, and geometric programs.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where least squares is visible.
-> 4. Try one boundary case where statistical estimation fails or must be strengthened.
-> Answer: The task belongs here exactly when least squares, statistical estimation, and geometric programs control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+```text
+f(c) = (c - 2)^2 + (c - 5)^2.
+```
 
-## Proof And Computation Pattern
+Differentiate:
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to least squares, and then use statistical estimation as the first test. If the test
-passes, continue to geometric programs. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+```text
+f'(c) = 2(c - 2) + 2(c - 5) = 4c - 14.
+```
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to least squares, verify the
-condition attached to statistical estimation, and report the conclusion with the assumptions
-still attached.
+Thus `c* = 14/4 = 3.5`. The second derivative is `4 > 0`, so this is the unique
+global minimizer. The model says the best constant under squared error is the
+sample mean.
 
-## Common Failure Modes
+## Statistical Estimation Route
 
-- Treating least squares as a label without checking its hypotheses.
-- Using statistical estimation in a setting where the required structure has not been built.
-- Forgetting that geometric programs may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+Least absolute deviations minimize `sum_i |a_i dot x - b_i|`. This is convex
+but nonsmooth, so the algorithm route differs from least squares. Logistic
+regression uses a smooth convex loss for binary labels under standard linear
+score modeling. The modeling check is not "statistics implies convexity"; it is
+the actual loss and parameterization.
 
-## Worked Example Queue
+## Geometric Programming Route
 
-1. A minimal concrete example where least squares is visible by direct inspection.
-2. A proof or derivation where statistical estimation supplies the decisive step.
-3. A boundary example where geometric programs forces a handoff or stronger hypothesis.
+For positive `x`, a monomial such as `3 x1^2 x2^{-1}` becomes
+`log 3 + 2 y1 - y2` under `y = log x`. A sum of monomials becomes a
+log-sum-exp expression after taking logs. This gives a convex route for
+specific positive design problems, but only when the algebraic form matches the
+geometric-programming grammar.
+
+## Boundary Cases And Nonexamples
+
+Least squares with an added cardinality constraint, such as "use at most three
+nonzero coefficients," is no longer a plain convex problem. Replacing
+cardinality by an `l1` penalty or constraint is a modeling relaxation, not an
+equivalent transformation in general.
+
+Taking logs of variables requires positivity and equivalence of constraints.
+Applying a log transformation to expressions with signs or zeros can change the
+problem.
+
+## Route Selection
+
+| Application surface | Convex model route | Algorithm route |
+|---|---|---|
+| Linear fitting with squared loss | Least squares | Linear solve, gradient, or Newton |
+| Sparse estimation relaxation | Least squares plus `l1` | Proximal gradient |
+| Robust residuals | Absolute or Huber loss | Subgradient or proximal method |
+| Positive multiplicative design | Geometric program | Log-domain convex solver |
+| Covariance or matrix design | SDP | Cone or interior-point method |
+
+> [!ex] Least-squares normal equation {#ex:convex-optimization-applications-least-squares}
+> **Problem.** Fit `y = ax` to data `(1,2)` and `(2,3)` by least squares.
+> **Setup.** Minimize `(a - 2)^2 + (2a - 3)^2`.
+> **Steps.**
+> 1. Expand derivative: `2(a - 2) + 4(2a - 3)`.
+> 2. Set it to zero: `2a - 4 + 8a - 12 = 0`.
+> 3. Solve `10a = 16`.
+> 4. Compute `a = 1.6`.
+> **Answer.** The least-squares slope is `1.6`.
+> **Check.** The second derivative is `10 > 0`, so the optimum is global.
+
+> [!ex] Geometric-program grammar {#ex:convex-optimization-applications-gp}
+> **Problem.** Check whether `x + 1/x <= 3` with `x > 0` fits a geometric
+> programming route.
+> **Setup.** Both `x` and `1/x` are monomials in one positive variable.
+> **Steps.**
+> 1. Recognize `x + x^{-1}` as a posynomial.
+> 2. The right side `3` is a positive constant monomial.
+> 3. Divide by `3` to get a posynomial `<= 1`.
+> 4. Apply `y = log x` for the log-domain route.
+> **Answer.** Yes, it fits the geometric-programming grammar.
+> **Check.** The positivity condition `x > 0` is essential.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Fit a constant to observations `1, 4, 7` by least squares.
+2. Explain why least absolute deviations routes to nonsmooth methods.
+3. Transform the monomial `5 x1 x2^3` under `y_i = log x_i`.
 
 ## Source Notes
 
-- Primary index: `docs/convex-optimization-source-notes.md`.
-- Source cache family: `sources/convex-optimization/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Primary index: `convex-optimization-source-notes section-applications`.
+- Source posture: clean-room synthesis from standard convex modeling examples
+  and the repository source boundary; no restricted cache prose or examples
+  used.

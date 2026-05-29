@@ -4,14 +4,24 @@
     {
       "id": "def:convex-optimization-online-and-stochastic-optimization",
       "deps": []
+    },
+    {
+      "id": "def:convex-optimization-regret",
+      "deps": []
+    },
+    {
+      "id": "def:convex-optimization-ogd",
+      "deps": []
+    },
+    {
+      "id": "def:convex-optimization-ftrl",
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:convex-optimization-online-and-stochastic-optimization",
-      "deps": [
-        "def:convex-optimization-online-and-stochastic-optimization"
-      ]
+      "deps": []
     }
   ],
   "exports": [

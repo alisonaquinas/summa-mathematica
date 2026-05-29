@@ -1,14 +1,28 @@
 [
   {
-    "id": "ex:convex-optimization-convex-sets",
-    "problem": "Classify a starter task for Convex Sets.",
-    "setup": "The task mentions convex combinations, cones, separation.",
+    "id": "ex:convex-optimization-convex-sets-hull",
+    "problem": "Decide whether `(1,1)` lies in the convex hull of `(0,0)`,\n`(2,0)`, and `(0,2)`.",
+    "setup": "A point is in the hull if it is a convex combination of the listed\npoints.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Write `(1,1) = a(0,0) + b(2,0) + c(0,2)`.",
+      "Match coordinates: `2b = 1` and `2c = 1`.",
+      "Compute `b = c = 1/2`, so `a + b + c = 1` gives `a = 0`.",
+      "Check nonnegativity of all weights."
     ],
-    "answer": "The task belongs in Convex Sets when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "Yes. The point is `0(0,0) + (1/2)(2,0) + (1/2)(0,2)`.",
+    "check": "The answer is on the edge `x1 + x2 = 2`; no negative weight was\nused."
+  },
+  {
+    "id": "ex:convex-optimization-convex-sets-cone-nonexample",
+    "problem": "Decide whether the line segment from `(1,0)` to `(0,1)` is a\ncone.",
+    "setup": "The segment is convex, but cone status requires nonnegative\nscaling.",
+    "steps": [
+      "Note that `(1,0)` lies in the segment.",
+      "Scale it by `2` to get `(2,0)`.",
+      "Test membership in the segment equation `x1 + x2 = 1`.",
+      "Since `2 + 0 != 1`, the scaled point is outside."
+    ],
+    "answer": "The segment is not a cone.",
+    "check": "Convexity alone does not imply homogeneity."
   }
 ]

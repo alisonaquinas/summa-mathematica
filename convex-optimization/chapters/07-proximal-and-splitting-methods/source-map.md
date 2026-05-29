@@ -2,15 +2,29 @@
 
 ## Indexed Sources
 
-- `docs/convex-optimization-source-notes.md`
+- `convex-optimization-source-notes section-proximal-and-splitting-methods`
 - `sources/convex-optimization/`
 
-## Draft Coverage
+## Clean-Room Expansion Coverage
 
-- `prox operators` maps to `docs/convex-optimization-source-notes.md` and `sources/convex-optimization/`.
-- `projected gradient` maps to `docs/convex-optimization-source-notes.md` and `sources/convex-optimization/`.
-- `ADMM preview` maps to `docs/convex-optimization-source-notes.md` and `sources/convex-optimization/`.
+- `prox operators` are taught through soft-thresholding derivation.
+- `projected gradient` is taught by identifying projection as an indicator
+  prox.
+- `ADMM preview` is taught as a separable-plus-coupling route with a routing
+  warning.
+
+## Alignment Notes
+
+- `chapter.md` preserves
+  `def:convex-optimization-proximal-and-splitting-methods` and
+  `thm:convex-optimization-proximal-and-splitting-methods`.
+- `examples.json` was regenerated from anchored worked examples in
+  `chapter.md`.
+- `exercises.json` supplies prox, projected-gradient, and routing exercises
+  with complete solutions.
+- `knowledge.json` adds prox-operator and projected-gradient anchors.
 
 ## Rights Posture
 
-Use these indexed sources as boundary and planning evidence. Do not copy restricted source prose into the book. Replacement chapters must be clean-room synthesis or based on explicitly open/repo-derived material.
+Indexed sources are boundary and planning evidence only. No restricted source
+prose, source-cache text, or fabricated excerpts were used.

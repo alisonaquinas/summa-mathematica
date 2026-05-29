@@ -1,14 +1,28 @@
 [
   {
-    "id": "ex:convex-optimization-duality",
-    "problem": "Classify a starter task for Duality.",
-    "setup": "The task mentions Lagrangian, weak duality, strong duality.",
+    "id": "ex:convex-optimization-duality-weak",
+    "problem": "Give a lower bound for `minimize x^2` subject to `x >= 1` using\n`lambda = 1`.",
+    "setup": "Use `L(x, lambda) = x^2 + lambda(1 - x)`.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Set `lambda = 1`.",
+      "Minimize `x^2 + 1 - x` over all real `x`.",
+      "The minimizer is `x = 1/2`.",
+      "The value is `1/4 + 1 - 1/2 = 3/4`."
     ],
-    "answer": "The task belongs in Duality when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "The certificate proves the primal value is at least `3/4`.",
+    "check": "The bound is valid but not tight; `lambda = 2` gives value `1`."
+  },
+  {
+    "id": "ex:convex-optimization-duality-sign",
+    "problem": "Explain why `lambda(x - 1)` with `lambda >= 0` is the wrong\nLagrangian penalty for the constraint `x >= 1` in minimization lower bounds.",
+    "setup": "Feasible points have `x - 1 >= 0`.",
+    "steps": [
+      "Adding `lambda(x - 1)` increases the objective on feasible points.",
+      "A lower-bound proof needs the Lagrangian to be no larger than the primal",
+      "Convert the constraint to `1 - x <= 0`.",
+      "Use `lambda(1 - x)` with `lambda >= 0`."
+    ],
+    "answer": "The sign must make the penalty nonpositive on feasible points.",
+    "check": "This is the most common dual construction error."
   }
 ]

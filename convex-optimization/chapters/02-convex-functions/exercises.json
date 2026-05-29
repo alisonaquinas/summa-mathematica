@@ -1,12 +1,45 @@
-[
-  {
-    "id": "exr:convex-optimization-convex-functions-definition",
-    "prompt": "Write the central definition needed for Convex Functions and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:convex-optimization-convex-functions-routing",
-    "prompt": "Give one problem that belongs in Convex Functions and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "calculation",
+      "anchor": "exr:convex-optimization-convex-functions-kink",
+      "difficulty": "routine",
+      "prompt": "Compute the subdifferential of f(x) = max(x, 2 - x) at its kink.",
+      "originality_signature": "Clean-room convex-functions subgradient exercise.",
+      "solution_anchor": "sol:convex-optimization-convex-functions-kink"
+    },
+    {
+      "type": "proof",
+      "anchor": "exr:convex-optimization-convex-functions-exp",
+      "difficulty": "medium",
+      "prompt": "Use the second derivative test to prove that f(x) = exp(ax + b) is convex in one variable.",
+      "originality_signature": "Clean-room convex-functions Hessian exercise.",
+      "solution_anchor": "sol:convex-optimization-convex-functions-exp"
+    },
+    {
+      "type": "calculation",
+      "anchor": "exr:convex-optimization-convex-functions-quadratic-conjugate",
+      "difficulty": "challenge",
+      "prompt": "Compute the conjugate of f(x) = x^2/2.",
+      "originality_signature": "Clean-room convex-functions conjugate exercise.",
+      "solution_anchor": "sol:convex-optimization-convex-functions-quadratic-conjugate"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:convex-optimization-convex-functions-kink",
+      "exercise_anchor": "exr:convex-optimization-convex-functions-kink",
+      "solution": "The two affine pieces meet when x = 2 - x, so x = 1. The active slopes are 1 from the first piece and -1 from the second piece. For the maximum of active affine pieces, the subdifferential is the convex hull of active slopes, so partial f(1) = [-1,1]."
+    },
+    {
+      "anchor": "sol:convex-optimization-convex-functions-exp",
+      "exercise_anchor": "exr:convex-optimization-convex-functions-exp",
+      "solution": "The first derivative is a exp(ax + b) and the second derivative is a^2 exp(ax + b). Since a^2 >= 0 and exp(ax + b) > 0, the second derivative is nonnegative everywhere. Therefore the function is convex."
+    },
+    {
+      "anchor": "sol:convex-optimization-convex-functions-quadratic-conjugate",
+      "exercise_anchor": "exr:convex-optimization-convex-functions-quadratic-conjugate",
+      "solution": "Compute sup_x sx - x^2/2. The derivative in x is s - x, so the maximizer is x = s. Substitution gives s^2 - s^2/2 = s^2/2. Hence f*(s) = s^2/2."
+    }
+  ]
+}

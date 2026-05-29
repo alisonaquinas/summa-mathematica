@@ -13,109 +13,154 @@ exports:
 
 ## Question
 
-How to recognize the part of Convex Optimization where newton and interior point methods is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How do Newton steps, barrier methods, and the central path solve constrained
+convex problems by following curvature instead of only gradients?
 
 ## Learning Targets
 
-- Use Newton step as a load-bearing idea, not just as vocabulary.
-- Use barrier methods as a load-bearing idea, not just as vocabulary.
-- Use central path as a load-bearing idea, not just as vocabulary.
-- Build a worked example around Newton step.
-- Explain when a problem involving newton and interior point methods should instead route to a prerequisite or continuation chapter.
+- Derive Newton steps from a quadratic local model.
+- Use logarithmic barriers for inequality constraints.
+- Interpret the central path and barrier parameter.
+- Distinguish fast local convergence from global method design.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/convex-optimization-source-notes.md` and the local source family
-under `sources/convex-optimization/` as the boundary map. It avoids copying restricted
-source prose.
+This chapter assumes gradients, Hessians, KKT conditions, and convex problem
+form. The exposition is clean-room and source-boundary aware.
 
 ## Motivation
 
-The point of this chapter is to stop treating newton and interior point methods as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is Newton step, barrier methods, and central path.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of Newton step.
-Third, use barrier methods and central path to check whether the proposed argument is valid.
+First-order methods use slope. Newton and interior-point methods also use
+curvature and constraints. They can be much faster near the solution, but each
+step is more expensive and demands stronger structure: differentiability,
+positive curvature on the search space, and feasible interior points for
+barrier routes.
 
 ## Core Definitions
 
 > [!def] Newton And Interior Point Methods Core Object {#def:convex-optimization-newton-and-interior-point-methods}
-> The core object of this chapter is the structure that packages Newton step, barrier methods, and central path
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> Newton and interior-point methods solve smooth convex optimality systems by
+> building local quadratic or barrier models whose minimizers define search
+> directions.
+
+> [!def] Newton Step {#def:convex-optimization-newton-step}
+> For twice differentiable `f`, the Newton step `p` at `x` solves
+> `H p = -grad f(x)`, where `H = grad^2 f(x)`, when the Hessian is invertible
+> on the relevant space.
+
+> [!def] Log Barrier {#def:convex-optimization-log-barrier}
+> For inequalities `fi(x) < 0`, a logarithmic barrier adds
+> `-(1/t) sum_i log(-fi(x))` to the objective, keeping iterates in the strict
+> interior while the parameter `t` increases.
 
 > [!thm] Newton And Interior Point Methods Working Test {#thm:convex-optimization-newton-and-interior-point-methods}
-> A problem belongs in this chapter when its solution genuinely depends on
-> Newton step, barrier methods, and central path. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> Use Newton-type steps when a reliable Hessian model is available. Use barrier
+> methods for inequality-constrained convex problems with a nonempty strict
+> interior and tractable Newton systems.
 
 ## Standard Workflow
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of Newton step, barrier methods, and central path is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+1. Check smoothness and domain interior.
+2. Build the local quadratic or barrier objective.
+3. Solve the Newton linear system for a search direction.
+4. Use line search or damping to preserve feasibility and descent.
+5. Track residuals, Newton decrement, or primal-dual gap.
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+## Worked Route: Newton on a scalar barrier problem
 
-## Worked Example
+Solve `minimize x` subject to `x >= 1`. The solution is on the boundary, so use
+the barrier formulation for `1 - x < 0`:
 
-> [!ex] First Routing Example {#ex:convex-optimization-newton-and-interior-point-methods}
-> Problem: Decide whether a sample task belongs to newton and interior point methods.
-> Setup: Compare the task against the targets Newton step, barrier methods, and central path.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where Newton step is visible.
-> 4. Try one boundary case where barrier methods fails or must be strengthened.
-> Answer: The task belongs here exactly when Newton step, barrier methods, and central path control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+```text
+phi_t(x) = t x - log(x - 1), with x > 1.
+```
 
-## Proof And Computation Pattern
+The derivative and second derivative are
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to Newton step, and then use barrier methods as the first test. If the test
-passes, continue to central path. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+```text
+phi_t'(x) = t - 1/(x - 1),
+phi_t''(x) = 1/(x - 1)^2.
+```
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to Newton step, verify the
-condition attached to barrier methods, and report the conclusion with the assumptions
-still attached.
+The central-path point solves `phi_t'(x) = 0`, so `x_t = 1 + 1/t`. As
+`t -> infinity`, `x_t -> 1`, the constrained optimum.
 
-## Common Failure Modes
+Take `t = 2` and start at `x = 2`. Then
 
-- Treating Newton step as a label without checking its hypotheses.
-- Using barrier methods in a setting where the required structure has not been built.
-- Forgetting that central path may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+```text
+phi_t'(2) = 2 - 1 = 1,
+phi_t''(2) = 1,
+Newton step p = -1.
+```
 
-## Worked Example Queue
+The full step would land at `x = 1`, outside the strict barrier domain, so a
+damped step is required. This is why line search is part of the method rather
+than an implementation detail.
 
-1. A minimal concrete example where Newton step is visible by direct inspection.
-2. A proof or derivation where barrier methods supplies the decisive step.
-3. A boundary example where central path forces a handoff or stronger hypothesis.
+## KKT And Linear Systems
+
+For equality-constrained Newton steps, one solves a saddle-point system:
+
+```text
+[ H  A^T ][p] = -[grad f(x)]
+[ A   0  ][w]    [Ax - b   ].
+```
+
+This system enforces the linearized equality constraint while finding the
+curvature-aware descent direction.
+
+## Boundary Cases And Nonexamples
+
+Newton's method can fail when the Hessian is singular or indefinite. Convexity
+helps, but flat directions still require care.
+
+A barrier method needs a strictly feasible starting point or a separate Phase I
+route. If the feasible set has empty interior in the chosen coordinates,
+barrier language must be reformulated, often by eliminating affine equalities.
+
+## Route Selection
+
+| Need | Route | Main check |
+|---|---|---|
+| Fast local solve of smooth unconstrained problem | Newton | Hessian system reliable |
+| Equality-constrained smooth problem | KKT Newton system | Linearized feasibility |
+| Inequality-constrained problem with interior | Barrier method | Strict feasible point |
+| Large nonsmooth composite problem | Proximal method | Hessian route unavailable |
+| Cone or SDP solver theory | Primal-dual interior point | Cone barrier and duality |
+
+> [!ex] Newton step calculation {#ex:convex-optimization-newton-step}
+> **Problem.** Take one Newton step for `f(x) = x^2 + 4x + 7` from `x0 = 0`.
+> **Setup.** Use `p = -f'(x)/f''(x)`.
+> **Steps.**
+> 1. Compute `f'(x) = 2x + 4`.
+> 2. Compute `f''(x) = 2`.
+> 3. At `x0 = 0`, the step is `p = -4/2 = -2`.
+> 4. Update `x1 = -2`.
+> **Answer.** Newton reaches the minimizer `-2` in one step.
+> **Check.** This exactness is special to quadratics.
+
+> [!ex] Barrier central path {#ex:convex-optimization-barrier-central-path}
+> **Problem.** Find the barrier minimizer of `t x - log(x - 1)`.
+> **Setup.** Work on the strict domain `x > 1`.
+> **Steps.**
+> 1. Differentiate to get `t - 1/(x - 1)`.
+> 2. Set it equal to zero.
+> 3. Solve `x - 1 = 1/t`.
+> 4. Check that `x = 1 + 1/t` lies in the strict domain.
+> **Answer.** The central-path point is `x_t = 1 + 1/t`.
+> **Check.** Increasing `t` moves the point toward the boundary optimum.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Take one Newton step for `f(x) = exp(x) - x` from `x0 = 0`.
+2. Explain why a full Newton step can violate a logarithmic barrier domain.
+3. Write the equality-constrained Newton system for minimizing `x1^2 + x2^2`
+   subject to `x1 + x2 = 1`.
 
 ## Source Notes
 
-- Primary index: `docs/convex-optimization-source-notes.md`.
-- Source cache family: `sources/convex-optimization/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Primary index:
+  `convex-optimization-source-notes section-newton-and-interior-point-methods`.
+- Source posture: clean-room synthesis from standard Newton and interior-point
+  methods and the repository source boundary; no restricted cache prose or
+  examples used.

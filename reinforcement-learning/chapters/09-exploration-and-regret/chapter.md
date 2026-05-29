@@ -13,109 +13,109 @@ exports:
 
 ## Question
 
-How to recognize the part of Reinforcement Learning where exploration and regret is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How should an agent spend actions to learn, and how do we measure the cost of
+not already knowing the best action?
 
 ## Learning Targets
 
-- Use epsilon-greedy as a load-bearing idea, not just as vocabulary.
-- Use UCB as a load-bearing idea, not just as vocabulary.
-- Use PAC-MDP as a load-bearing idea, not just as vocabulary.
-- Build a worked example around epsilon-greedy.
-- Explain when a problem involving exploration and regret should instead route to a prerequisite or continuation chapter.
+- Define epsilon-greedy action selection.
+- Compute a UCB action score in a bandit-style setting.
+- Explain regret as loss relative to a benchmark policy or action.
+- State the role of PAC-MDP guarantees at a high level.
+- Identify exploration failures in sparse-reward or unsafe environments.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/reinforcement-learning-source-notes.md` and the local source family
-under `sources/reinforcement-learning/` as the boundary map. It avoids copying restricted
-source prose.
+This chapter assumes action values, probability, and finite-time performance
+language. It uses the source notes for epsilon-greedy, UCB, online learning,
+and PAC-MDP boundaries.
 
-## Motivation
+## Opening Problem
 
-The point of this chapter is to stop treating exploration and regret as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is epsilon-greedy, UCB, and PAC-MDP.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of epsilon-greedy.
-Third, use UCB and PAC-MDP to check whether the proposed argument is valid.
+If an agent always chooses the action that currently looks best, it may never
+discover a better action. If it explores forever without control, it wastes
+reward. Exploration is the mathematical management of this conflict.
 
 ## Core Definitions
 
-> [!def] Exploration And Regret Core Object {#def:reinforcement-learning-exploration-and-regret}
-> The core object of this chapter is the structure that packages epsilon-greedy, UCB, and PAC-MDP
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> [!def] Exploration and Regret {#def:reinforcement-learning-exploration-and-regret}
+> Epsilon-greedy selection chooses a greedy action with high probability and a
+> random exploratory action with probability `epsilon`. UCB methods add an
+> uncertainty bonus to empirical value estimates. Regret measures cumulative
+> performance loss relative to a comparator such as the best arm, optimal
+> policy, or planning benchmark.
 
-> [!thm] Exploration And Regret Working Test {#thm:reinforcement-learning-exploration-and-regret}
-> A problem belongs in this chapter when its solution genuinely depends on
-> epsilon-greedy, UCB, and PAC-MDP. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> [!thm] Exploration Accounting Test {#thm:reinforcement-learning-exploration-and-regret}
+> An exploration method is mathematically specified only after naming the
+> information available, the comparator used for regret or sample complexity,
+> and the safety or feasibility constraints on exploratory actions. Without
+> those choices, "explore more" is not an algorithm.
 
-## Standard Workflow
+## Worked Route
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of epsilon-greedy, UCB, and PAC-MDP is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+In a three-action state, suppose estimated action values are:
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+```text
+Q(a1) = 5, Q(a2) = 4, Q(a3) = 1
+```
 
-## Worked Example
+With epsilon-greedy and `epsilon = 0.3`, assume random exploration is uniform
+over all three actions. Then:
 
-> [!ex] First Routing Example {#ex:reinforcement-learning-exploration-and-regret}
-> Problem: Decide whether a sample task belongs to exploration and regret.
-> Setup: Compare the task against the targets epsilon-greedy, UCB, and PAC-MDP.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where epsilon-greedy is visible.
-> 4. Try one boundary case where UCB fails or must be strengthened.
-> Answer: The task belongs here exactly when epsilon-greedy, UCB, and PAC-MDP control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+```text
+P(a1) = 0.7 + 0.3/3 = 0.8
+P(a2) = 0.3/3 = 0.1
+P(a3) = 0.3/3 = 0.1
+```
 
-## Proof And Computation Pattern
+Now compare a UCB-style bandit score:
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to epsilon-greedy, and then use UCB as the first test. If the test
-passes, continue to PAC-MDP. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+```text
+score_i = mean_i + c sqrt(log t / n_i)
+```
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to epsilon-greedy, verify the
-condition attached to UCB, and report the conclusion with the assumptions
-still attached.
+At `t = 100`, let `c = 1`, action `a1` have mean `5` and count `50`, while
+`a2` has mean `4.8` and count `5`. Since `log(100)` is about `4.6`:
 
-## Common Failure Modes
+```text
+score_1 about 5 + sqrt(4.6/50) = 5.30
+score_2 about 4.8 + sqrt(4.6/5) = 5.76
+```
 
-- Treating epsilon-greedy as a label without checking its hypotheses.
-- Using UCB in a setting where the required structure has not been built.
-- Forgetting that PAC-MDP may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+UCB chooses `a2` because uncertainty makes it worth sampling. Epsilon-greedy
+explores blindly; UCB explores where uncertainty is large.
 
-## Worked Example Queue
+## Regret and PAC Language
 
-1. A minimal concrete example where epsilon-greedy is visible by direct inspection.
-2. A proof or derivation where UCB supplies the decisive step.
-3. A boundary example where PAC-MDP forces a handoff or stronger hypothesis.
+Regret is not just "the agent made a mistake." It is cumulative shortfall
+against a named comparator. In bandits, this may be the best arm in hindsight.
+In MDPs, it may be the optimal policy. PAC-MDP language asks for bounds on the
+number of steps where the agent's behavior is far from near-optimal, with high
+probability. These are finite-time guarantees, not merely eventual convergence
+claims.
+
+## Failure Modes
+
+- Decaying epsilon to zero before enough state-action pairs have been sampled.
+- Using UCB bonuses where counts do not reflect the relevant uncertainty.
+- Measuring regret against an unstated or impossible comparator.
+- Ignoring safety constraints during exploration.
+- Assuming sparse rewards are solved by random action noise alone.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Compute epsilon-greedy action probabilities for four actions and a unique
+   greedy action.
+2. Compute two UCB scores and choose the larger.
+3. State a regret comparator for a bandit task and for an MDP task.
+4. Explain why random exploration can fail in a long-horizon sparse-reward
+   environment.
+5. Give one safety constraint that changes the exploration problem.
 
 ## Source Notes
 
 - Primary index: `docs/reinforcement-learning-source-notes.md`.
-- Source cache family: `sources/reinforcement-learning/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Local source family: `sources/reinforcement-learning/`.
+- Source-backed targets: epsilon-greedy, UCB, PAC-MDP.
+- Rights posture: clean-room synthesis from indexed source notes; no restricted
+  source cache prose is copied.

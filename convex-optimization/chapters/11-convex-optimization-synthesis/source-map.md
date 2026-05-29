@@ -2,15 +2,30 @@
 
 ## Indexed Sources
 
-- `docs/convex-optimization-source-notes.md`
+- `convex-optimization-source-notes section-convex-optimization-synthesis`
 - `sources/convex-optimization/`
 
-## Draft Coverage
+## Clean-Room Expansion Coverage
 
-- `model-solve-certify workflow` maps to `docs/convex-optimization-source-notes.md` and `sources/convex-optimization/`.
-- `duality diagnostics` maps to `docs/convex-optimization-source-notes.md` and `sources/convex-optimization/`.
-- `continuation map` maps to `docs/convex-optimization-source-notes.md` and `sources/convex-optimization/`.
+- `model-solve-certify workflow` is taught through a composite sparse-fitting
+  route.
+- `duality diagnostics` are taught through KKT, gap, and residual certificate
+  choices.
+- `continuation map` is taught through conic, SDP, online, stochastic, and
+  modeling continuations.
+
+## Alignment Notes
+
+- `chapter.md` preserves
+  `def:convex-optimization-convex-optimization-synthesis` and
+  `thm:convex-optimization-convex-optimization-synthesis`.
+- `examples.json` was regenerated from anchored worked examples in
+  `chapter.md`.
+- `exercises.json` supplies route-selection, SDP cone, and metric-selection
+  exercises with complete solutions.
+- `knowledge.json` adds workflow and duality-diagnostic anchors.
 
 ## Rights Posture
 
-Use these indexed sources as boundary and planning evidence. Do not copy restricted source prose into the book. Replacement chapters must be clean-room synthesis or based on explicitly open/repo-derived material.
+Indexed sources are boundary and planning evidence only. No restricted source
+prose, source-cache text, or fabricated excerpts were used.

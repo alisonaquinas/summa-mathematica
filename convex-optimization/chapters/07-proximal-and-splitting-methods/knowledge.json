@@ -4,14 +4,20 @@
     {
       "id": "def:convex-optimization-proximal-and-splitting-methods",
       "deps": []
+    },
+    {
+      "id": "def:convex-optimization-prox-operator",
+      "deps": []
+    },
+    {
+      "id": "def:convex-optimization-projected-gradient",
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:convex-optimization-proximal-and-splitting-methods",
-      "deps": [
-        "def:convex-optimization-proximal-and-splitting-methods"
-      ]
+      "deps": []
     }
   ],
   "exports": [

@@ -1,12 +1,45 @@
-[
-  {
-    "id": "exr:convex-optimization-online-and-stochastic-optimization-definition",
-    "prompt": "Write the central definition needed for Online And Stochastic Optimization and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:convex-optimization-online-and-stochastic-optimization-routing",
-    "prompt": "Give one problem that belongs in Online And Stochastic Optimization and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "calculation",
+      "anchor": "exr:convex-optimization-online-and-stochastic-optimization-three-loss-regret",
+      "difficulty": "routine",
+      "prompt": "Compute regret for losses x, -x, x when the decisions are all 1/2 on [0,1].",
+      "originality_signature": "Clean-room online regret exercise.",
+      "solution_anchor": "sol:convex-optimization-online-and-stochastic-optimization-three-loss-regret"
+    },
+    {
+      "type": "diagnostic",
+      "anchor": "exr:convex-optimization-online-and-stochastic-optimization-stochastic-vs-adversarial",
+      "difficulty": "medium",
+      "prompt": "Explain the difference between unbiased stochastic gradients and adversarial online gradients.",
+      "originality_signature": "Clean-room stochastic-online diagnostic exercise.",
+      "solution_anchor": "sol:convex-optimization-online-and-stochastic-optimization-stochastic-vs-adversarial"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:convex-optimization-online-and-stochastic-optimization-ftrl-linear",
+      "difficulty": "challenge",
+      "prompt": "Write the FTRL update for linear losses g_s x with regularizer x^2/(2 eta).",
+      "originality_signature": "Clean-room FTRL derivation exercise.",
+      "solution_anchor": "sol:convex-optimization-online-and-stochastic-optimization-ftrl-linear"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:convex-optimization-online-and-stochastic-optimization-three-loss-regret",
+      "exercise_anchor": "exr:convex-optimization-online-and-stochastic-optimization-three-loss-regret",
+      "solution": "The algorithm loss is 1/2 - 1/2 + 1/2 = 1/2. The best fixed decision minimizes x - x + x = x over [0,1], so x=0 with loss 0. Regret is 1/2."
+    },
+    {
+      "anchor": "sol:convex-optimization-online-and-stochastic-optimization-stochastic-vs-adversarial",
+      "exercise_anchor": "exr:convex-optimization-online-and-stochastic-optimization-stochastic-vs-adversarial",
+      "solution": "An unbiased stochastic gradient satisfies E[g_t | x_t] = grad F(x_t) for a fixed expected objective F. An adversarial online gradient comes from the current loss f_t after the decision is made and need not estimate any stationary objective gradient. The benchmark changes from expected optimization error to regret."
+    },
+    {
+      "anchor": "sol:convex-optimization-online-and-stochastic-optimization-ftrl-linear",
+      "exercise_anchor": "exr:convex-optimization-online-and-stochastic-optimization-ftrl-linear",
+      "solution": "Ignoring constraints, FTRL chooses x_{t+1}=argmin_x (sum_{s=1}^t g_s)x + x^2/(2 eta). Differentiating gives sum_s g_s + x/eta = 0, so x_{t+1} = -eta sum_{s=1}^t g_s. With constraints, project or minimize the same expression over the decision set."
+    }
+  ]
+}

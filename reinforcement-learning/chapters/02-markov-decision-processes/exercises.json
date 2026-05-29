@@ -1,12 +1,28 @@
-[
-  {
-    "id": "exr:reinforcement-learning-markov-decision-processes-definition",
-    "prompt": "Write the central definition needed for Markov Decision Processes and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:reinforcement-learning-markov-decision-processes-routing",
-    "prompt": "Give one problem that belongs in Markov Decision Processes and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "definition-check",
+      "anchor": "exr:reinforcement-learning-markov-decision-processes-kernel",
+      "difficulty": "routine",
+      "originality_signature": "check-transition-kernel-row-validity",
+      "solution_anchor": "sol:reinforcement-learning-markov-decision-processes-kernel"
+    },
+    {
+      "type": "modeling",
+      "anchor": "exr:reinforcement-learning-markov-decision-processes-state",
+      "difficulty": "medium",
+      "originality_signature": "diagnose-hidden-variable-markov-assumption-failure",
+      "solution_anchor": "sol:reinforcement-learning-markov-decision-processes-state"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:reinforcement-learning-markov-decision-processes-kernel",
+      "exercise_anchor": "exr:reinforcement-learning-markov-decision-processes-kernel"
+    },
+    {
+      "anchor": "sol:reinforcement-learning-markov-decision-processes-state",
+      "exercise_anchor": "exr:reinforcement-learning-markov-decision-processes-state"
+    }
+  ]
+}

@@ -4,14 +4,20 @@
     {
       "id": "def:convex-optimization-duality",
       "deps": []
+    },
+    {
+      "id": "def:convex-optimization-dual-function",
+      "deps": []
+    },
+    {
+      "id": "def:convex-optimization-strong-duality",
+      "deps": []
     }
   ],
   "theorems": [
     {
       "id": "thm:convex-optimization-duality",
-      "deps": [
-        "def:convex-optimization-duality"
-      ]
+      "deps": []
     }
   ],
   "exports": [

@@ -1,14 +1,28 @@
 [
   {
-    "id": "ex:convex-optimization-convex-problems",
-    "problem": "Classify a starter task for Convex Problems.",
-    "setup": "The task mentions standard forms, modeling, existence.",
+    "id": "ex:convex-optimization-convex-problems-epigraph",
+    "problem": "Convert `minimize max(x^2, 2 - x)` into standard convex form.",
+    "setup": "Introduce an upper-bound variable `t`.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Replace the objective by `minimize t`.",
+      "Add `x^2 <= t`.",
+      "Add `2 - x <= t`.",
+      "Check each inequality is convex left side minus affine right side `<= 0`."
     ],
-    "answer": "The task belongs in Convex Problems when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "Minimize `t` subject to `x^2 - t <= 0` and `2 - x - t <= 0`.",
+    "check": "At optimum, `t` equals the maximum; otherwise it could be lowered."
+  },
+  {
+    "id": "ex:convex-optimization-convex-problems-existence",
+    "problem": "Does `minimize x` subject to `x > 0` have a minimizer?",
+    "setup": "The feasible set is convex but not closed.",
+    "steps": [
+      "For every feasible `x`, the point `x/2` is feasible.",
+      "The objective value at `x/2` is smaller.",
+      "The infimum is approached by `x -> 0`.",
+      "Since `0` is infeasible, the infimum is not attained."
+    ],
+    "answer": "No minimizer exists.",
+    "check": "Convexity does not imply existence."
   }
 ]

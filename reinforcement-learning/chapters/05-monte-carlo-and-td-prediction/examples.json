@@ -1,14 +1,15 @@
 [
   {
     "id": "ex:reinforcement-learning-monte-carlo-and-td-prediction",
-    "problem": "Classify a starter task for Monte Carlo And TD Prediction.",
-    "setup": "The task mentions Monte Carlo, TD(0), eligibility traces.",
+    "problem": "Compare a Monte Carlo update with a TD(0) update.",
+    "setup": "Rewards after A and B are 2 and 4, gamma=1/2. Also suppose V(A)=1, V(B)=3, and alpha=1/4 before the first transition.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Compute the full return from A.",
+      "Update V(A) by Monte Carlo.",
+      "Compute the TD error from A to B.",
+      "Update V(A) by TD(0)."
     ],
-    "answer": "The task belongs in Monte Carlo And TD Prediction when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "The MC target is 4, so V(A) becomes 1.75. The TD error is 2 + (1/2)(3) - 1 = 2.5, so TD gives V(A)=1.625.",
+    "check": "The two targets differ because TD bootstraps from V(B) while Monte Carlo waits for the sampled return."
   }
 ]

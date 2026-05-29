@@ -1,14 +1,28 @@
 [
   {
-    "id": "ex:convex-optimization-kkt-conditions",
-    "problem": "Classify a starter task for KKT Conditions.",
-    "setup": "The task mentions Slater condition, complementarity, sensitivity.",
+    "id": "ex:convex-optimization-kkt-active-set",
+    "problem": "Minimize `(x - 3)^2` subject to `x <= 1`.",
+    "setup": "Write `f1(x) = x - 1 <= 0`.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Form `L = (x - 3)^2 + lambda(x - 1)`.",
+      "Stationarity gives `2(x - 3) + lambda = 0`.",
+      "The unconstrained minimizer `3` is infeasible, so the constraint is active.",
+      "Set `x = 1`; stationarity gives `lambda = 4`."
     ],
-    "answer": "The task belongs in KKT Conditions when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "`x* = 1` with multiplier `lambda* = 4`.",
+    "check": "Dual feasibility holds because the multiplier is nonnegative."
+  },
+  {
+    "id": "ex:convex-optimization-kkt-complementarity",
+    "problem": "Can `x = 2`, `lambda = 1` satisfy KKT for `minimize x^2`\nsubject to `x >= 1`?",
+    "setup": "Use `f1(x) = 1 - x`.",
+    "steps": [
+      "Primal feasibility holds because `1 - 2 <= 0`.",
+      "Dual feasibility holds because `lambda = 1 >= 0`.",
+      "Complementarity gives `lambda(1 - x) = 1(-1) = -1`.",
+      "This is not zero."
+    ],
+    "answer": "No. The inactive constraint must have multiplier zero.",
+    "check": "Feasibility alone is not KKT optimality."
   }
 ]

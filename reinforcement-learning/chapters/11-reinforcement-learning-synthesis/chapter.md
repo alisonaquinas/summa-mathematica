@@ -13,109 +13,120 @@ exports:
 
 ## Question
 
-How to recognize the part of Reinforcement Learning where reinforcement learning synthesis is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How should a learner route a reinforcement-learning problem from modeling to
+algorithm choice without mixing incompatible assumptions?
 
 ## Learning Targets
 
-- Use prediction-control routing as a load-bearing idea, not just as vocabulary.
-- Use planning-learning split as a load-bearing idea, not just as vocabulary.
-- Use continuation map as a load-bearing idea, not just as vocabulary.
-- Build a worked example around prediction-control routing.
-- Explain when a problem involving reinforcement learning synthesis should instead route to a prerequisite or continuation chapter.
+- Route tasks between prediction, control, planning, online learning, and
+  offline learning.
+- Explain the planning-learning split.
+- Build a continuation map from tabular RL to approximate and deep RL.
+- Check which theorem assumptions are still present after changing the method.
+- Diagnose failure modes across the whole book.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/reinforcement-learning-source-notes.md` and the local source family
-under `sources/reinforcement-learning/` as the boundary map. It avoids copying restricted
-source prose.
+This chapter assumes every preceding chapter in this book. It uses the source
+notes for the book-level taxonomy: MDP foundations, prediction, control,
+exploration, approximation, and continuation topics.
 
-## Motivation
+## Opening Problem
 
-The point of this chapter is to stop treating reinforcement learning synthesis as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is prediction-control routing, planning-learning split, and continuation map.
+A team says it will "use reinforcement learning." That phrase is too broad to
+be a plan. Does the team know the transition model? Is the task prediction or
+control? Is data online or fixed? Are states tabular or represented by
+features? Are unsafe exploratory actions allowed?
 
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of prediction-control routing.
-Third, use planning-learning split and continuation map to check whether the proposed argument is valid.
+The synthesis skill is to ask these routing questions before choosing an
+algorithm.
 
 ## Core Definitions
 
-> [!def] Reinforcement Learning Synthesis Core Object {#def:reinforcement-learning-reinforcement-learning-synthesis}
-> The core object of this chapter is the structure that packages prediction-control routing, planning-learning split, and continuation map
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> [!def] Reinforcement Learning Routing Map {#def:reinforcement-learning-reinforcement-learning-synthesis}
+> A reinforcement-learning routing map records the loop, MDP assumptions,
+> objective, data regime, representation, algorithm family, and theorem
+> assumptions for a task. Prediction estimates a policy's value. Control seeks
+> a better policy. Planning uses a known model. Learning uses sampled
+> experience. Offline learning uses a fixed dataset.
 
-> [!thm] Reinforcement Learning Synthesis Working Test {#thm:reinforcement-learning-reinforcement-learning-synthesis}
-> A problem belongs in this chapter when its solution genuinely depends on
-> prediction-control routing, planning-learning split, and continuation map. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> [!thm] Assumption Preservation Test {#thm:reinforcement-learning-reinforcement-learning-synthesis}
+> An RL method is justified only to the extent that the task preserves the
+> assumptions used by that method's analysis. Moving from tabular to function
+> approximation, from on-policy to off-policy data, or from online to offline
+> data changes the claim unless a new argument is supplied.
 
-## Standard Workflow
+## Worked Route
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of prediction-control routing, planning-learning split, and continuation map is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+Consider an inventory system. The state is current stock and demand signal.
+Actions order new units. Rewards are sales revenue minus holding and shortage
+costs.
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+First route the model:
 
-## Worked Example
+```text
+Loop present: yes, orders affect later stock.
+MDP candidate: yes, if state includes enough demand information.
+Known transition model: no, demand law is unknown.
+Goal: control, not only prediction.
+Data regime: online simulation is available.
+Representation: stock levels are small enough for a table.
+```
 
-> [!ex] First Routing Example {#ex:reinforcement-learning-reinforcement-learning-synthesis}
-> Problem: Decide whether a sample task belongs to reinforcement learning synthesis.
-> Setup: Compare the task against the targets prediction-control routing, planning-learning split, and continuation map.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where prediction-control routing is visible.
-> 4. Try one boundary case where planning-learning split fails or must be strengthened.
-> Answer: The task belongs here exactly when prediction-control routing, planning-learning split, and continuation map control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+This route points to tabular model-free control, such as SARSA or Q-learning
+with exploration. If the demand simulator were replaced by a known transition
+kernel, dynamic programming would be the cleaner first method. If only logged
+historical orders were available, offline RL or off-policy evaluation would be
+needed, and ordinary online Q-learning claims would not apply.
 
-## Proof And Computation Pattern
+## Continuation Map
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to prediction-control routing, and then use planning-learning split as the first test. If the test
-passes, continue to continuation map. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+Use this compact routing table.
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to prediction-control routing, verify the
-condition attached to planning-learning split, and report the conclusion with the assumptions
-still attached.
+| If the load-bearing issue is | Start with |
+| --- | --- |
+| Define state, action, reward, return | Agent-environment loop |
+| Validate kernels, policies, rewards | MDPs |
+| Derive recursive value equations | Bellman equations |
+| Known model planning | Dynamic programming |
+| Evaluate a fixed policy from samples | MC or TD prediction |
+| Learn tabular control online | SARSA or Q-learning |
+| Large state spaces with features | Function approximation |
+| Direct policy optimization | Policy gradient or actor-critic |
+| Cost of information gathering | Exploration and regret |
+| Fixed logged data or neural models | Offline and deep RL preview |
 
-## Common Failure Modes
+The table is not a hierarchy of prestige. It is a map of assumptions.
 
-- Treating prediction-control routing as a label without checking its hypotheses.
-- Using planning-learning split in a setting where the required structure has not been built.
-- Forgetting that continuation map may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+## Cross-Chapter Failure Modes
 
-## Worked Example Queue
-
-1. A minimal concrete example where prediction-control routing is visible by direct inspection.
-2. A proof or derivation where planning-learning split supplies the decisive step.
-3. A boundary example where continuation map forces a handoff or stronger hypothesis.
+- Starting with a fashionable algorithm before defining the MDP.
+- Using prediction estimates as if they solve control.
+- Calling model-free learning "dynamic programming" because both use Bellman
+  targets.
+- Citing tabular convergence after adding function approximation.
+- Ignoring the data regime: online, batch, off-policy, and offline are not the
+  same.
+- Treating sparse rewards as an algorithm problem when the specification is
+  underdesigned.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Route a gridworld with known transitions and a fixed reward map.
+2. Route a logged recommendation dataset where the new policy may choose items
+   rarely shown before.
+3. Explain why value iteration and Q-learning use similar targets but different
+   information.
+4. Give one theorem assumption lost when moving from tabular SARSA to a neural
+   actor-critic method.
+5. Build a routing map for a medical dosing problem and identify the safety
+   constraint before naming an algorithm.
 
 ## Source Notes
 
 - Primary index: `docs/reinforcement-learning-source-notes.md`.
-- Source cache family: `sources/reinforcement-learning/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Local source family: `sources/reinforcement-learning/`.
+- Source-backed targets: prediction-control routing, planning-learning split,
+  continuation map.
+- Rights posture: clean-room synthesis from indexed source notes; no restricted
+  source cache prose is copied.

@@ -1,14 +1,15 @@
 [
   {
     "id": "ex:reinforcement-learning-batch-offline-and-deep-rl-preview",
-    "problem": "Classify a starter task for Batch Offline And Deep RL Preview.",
-    "setup": "The task mentions fitted Q iteration, offline RL boundary, deep RL boundary.",
+    "problem": "Compute a fitted Q iteration target and identify the offline risk.",
+    "setup": "A logged transition has reward 2, gamma=0.9, and next-state action values 3 and 5.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Take the maximum next action value.",
+      "Form the fitted Q target.",
+      "State what regression target is used.",
+      "Name the risk if the maximizing action is unsupported in the batch."
     ],
-    "answer": "The task belongs in Batch Offline And Deep RL Preview when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "The target is 2 + 0.9(5) = 6.5. The risk is extrapolation over an action whose consequences are not covered by reliable data.",
+    "check": "The computation is ordinary Bellman regression, but the caveat is specific to fixed offline data."
   }
 ]

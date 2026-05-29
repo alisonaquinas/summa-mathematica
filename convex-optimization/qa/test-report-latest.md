@@ -1,6 +1,6 @@
 # Book test report — `convex-optimization`
 
-**Generated:** 2026-05-29T15:58:45+00:00
+**Generated:** 2026-05-29T17:23:10+00:00
 
 ## Gate A (build/render)
 

@@ -11,4 +11,5 @@ score: 18/20
 - replies: replies match all objections.
 - logical flow: topic concepts lead to method and verification.
 - voice: impersonal mathematical exposition.
-- term control: Congruence modulo `n`, residue classes, modular arithmetic operations, linear congruences are distinguished.
+- term control: Congruence modulo `n`, residue classes, units, modular inverses, linear congruences, coprime CRT, and non-coprime CRT compatibility are distinguished.
+- remaining limitation: CRT is computationally developed, but abstract product-ring language is deferred.

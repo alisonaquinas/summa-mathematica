@@ -4,6 +4,12 @@
     {
       "id": "def:number-theory-multiplicative-functions",
       "deps": []
+    },
+    {
+      "id": "def:number-theory-dirichlet-convolution",
+      "deps": [
+        "def:number-theory-multiplicative-functions"
+      ]
     }
   ],
   "theorems": [
@@ -12,10 +18,18 @@
       "deps": [
         "def:number-theory-multiplicative-functions"
       ]
+    },
+    {
+      "id": "thm:number-theory-euler-product-route",
+      "deps": [
+        "def:number-theory-dirichlet-convolution"
+      ]
     }
   ],
   "exports": [
     "def:number-theory-multiplicative-functions",
-    "thm:number-theory-multiplicative-functions-test"
+    "def:number-theory-dirichlet-convolution",
+    "thm:number-theory-multiplicative-functions-test",
+    "thm:number-theory-euler-product-route"
   ]
 }

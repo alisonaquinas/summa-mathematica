@@ -1,26 +1,48 @@
 {
   "chapter": "09-p-adic-numbers",
   "definitions": [
-    {"id": "def:number-theory-p-adic-numbers", "deps": []},
-    {"id": "def:number-theory-p-adic-valuation", "deps": ["def:number-theory-p-adic-numbers"]},
-    {"id": "def:number-theory-p-adic-completion", "deps": ["def:number-theory-p-adic-valuation"]},
-    {"id": "def:number-theory-p-adic-integers", "deps": ["def:number-theory-p-adic-completion"]}
+    {
+      "id": "def:number-theory-p-adic-numbers",
+      "deps": []
+    },
+    {
+      "id": "def:number-theory-p-adic-valuation",
+      "deps": [
+        "def:number-theory-p-adic-numbers"
+      ]
+    },
+    {
+      "id": "def:number-theory-p-adic-completion",
+      "deps": [
+        "def:number-theory-p-adic-valuation"
+      ]
+    },
+    {
+      "id": "def:number-theory-p-adic-integers",
+      "deps": [
+        "def:number-theory-p-adic-completion"
+      ]
+    }
   ],
   "theorems": [
-    {"id": "thm:number-theory-p-adic-numbers-test", "deps": ["def:number-theory-p-adic-valuation"]},
-    {"id": "thm:number-theory-ultrametric-inequality", "deps": ["def:number-theory-p-adic-valuation"]},
-    {"id": "thm:number-theory-hensel-lift", "deps": ["def:number-theory-p-adic-integers"]}
-  ],
-  "dependencies": [
-    "01-divisibility#def:number-theory-divisibility",
-    "02-congruences#def:number-theory-congruences",
-    "08-algebraic-number-theory#def:number-theory-number-field"
-  ],
-  "continuations": [
-    "p-adic analysis",
-    "Newton polygons",
-    "local fields",
-    "p-adic L-functions"
+    {
+      "id": "thm:number-theory-p-adic-numbers-test",
+      "deps": [
+        "def:number-theory-p-adic-valuation"
+      ]
+    },
+    {
+      "id": "thm:number-theory-ultrametric-inequality",
+      "deps": [
+        "def:number-theory-p-adic-valuation"
+      ]
+    },
+    {
+      "id": "thm:number-theory-hensel-lift",
+      "deps": [
+        "def:number-theory-p-adic-integers"
+      ]
+    }
   ],
   "exports": [
     "def:number-theory-p-adic-numbers",

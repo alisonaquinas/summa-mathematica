@@ -45,7 +45,7 @@
     {
       "anchor": "sol:08-algebraic-number-theory-routine",
       "exercise_anchor": "exr:08-algebraic-number-theory-routine",
-      "solution": "Since `5 == 1 (mod 4)`, it is `Z[(1+sqrt(5))/2]`."
+      "solution": "Since `5` is squarefree and `5 == 1 (mod 4)`, the full ring of integers is `Z[(1+sqrt(5))/2]`. The smaller ring `Z[sqrt(5)]` is only a quadratic order."
     },
     {
       "anchor": "sol:08-algebraic-number-theory-conceptual",
@@ -65,7 +65,7 @@
     {
       "anchor": "sol:08-algebraic-number-theory-error-diagnosis",
       "exercise_anchor": "exr:08-algebraic-number-theory-error-diagnosis",
-      "solution": "`Z[sqrt(-5)]` gives nonunique element factorization, so irreducibles can fail to be prime."
+      "solution": "`Z[sqrt(-5)]` gives nonunique element factorization: `6=2*3=(1+sqrt(-5))(1-sqrt(-5))`. The element `2` can divide the product without dividing either displayed factor, so an irreducible element can fail the prime-divisibility test."
     }
   ]
 }

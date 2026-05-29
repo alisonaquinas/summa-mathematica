@@ -45,7 +45,7 @@
     {
       "anchor": "sol:06-diophantine-equations-routine",
       "exercise_anchor": "exr:06-diophantine-equations-routine",
-      "solution": "`9=45-2*18`; all solutions are `x=1+2t`, `y=-2-5t`."
+      "solution": "`gcd(45,18)=9`, and `9 | 9`. One Bezout relation is `9=45-2*18`, so `(1,-2)` is one solution. The homogeneous step is `(18/9,-45/9)=(2,-5)`, hence all solutions are `x=1+2t`, `y=-2-5t`."
     },
     {
       "anchor": "sol:06-diophantine-equations-conceptual",
@@ -60,12 +60,12 @@
     {
       "anchor": "sol:06-diophantine-equations-synthesis",
       "exercise_anchor": "exr:06-diophantine-equations-synthesis",
-      "solution": "`sqrt(2)=[1; overline 2]`; the convergent `3/2` gives `(3,2)`."
+      "solution": "`sqrt(2)=[1; overline 2]`. The first convergents are `1/1` and `3/2`; `3^2-2*2^2=9-8=1`, so `(3,2)` is the first nontrivial solution."
     },
     {
       "anchor": "sol:06-diophantine-equations-error-diagnosis",
       "exercise_anchor": "exr:06-diophantine-equations-error-diagnosis",
-      "solution": "A Diophantine answer must parametrize all integer solutions."
+      "solution": "One solution proves existence only. For `ax+by=c`, the homogeneous equation adds `(b/d)t` to `x` and subtracts `(a/d)t` from `y`, where `d=gcd(a,b)`. A complete Diophantine answer must describe all such integer parameters or state that only existence was requested."
     }
   ]
 }

@@ -9,6 +9,8 @@ kg_deps:
   def:number-theory-algebraic-number-theory: []
   def:number-theory-number-field:
     - def:number-theory-algebraic-number-theory
+  def:number-theory-quadratic-order:
+    - def:number-theory-number-field
   def:number-theory-ideal:
     - def:number-theory-number-field
   def:number-theory-class-group:
@@ -23,6 +25,7 @@ kg_deps:
 exports:
   - def:number-theory-algebraic-number-theory
   - def:number-theory-number-field
+  - def:number-theory-quadratic-order
   - def:number-theory-ideal
   - def:number-theory-class-group
   - thm:number-theory-algebraic-number-theory-test
@@ -52,6 +55,9 @@ Algebraic number theory keeps divisibility, but moves it into larger rings. Elem
 > [!def] Number Field and Algebraic Integer {#def:number-theory-number-field}
 > A number field is a finite extension `K/Q`. An algebraic integer is a root of a monic polynomial in `Z[x]`. The ring of integers `O_K` is the set of algebraic integers in `K`.
 
+> [!def] Quadratic Order {#def:number-theory-quadratic-order}
+> A quadratic order is a subring of a quadratic field that is a rank-two `Z`-module and contains `1`. It may be smaller than the full ring of integers, so order-level examples must name the ring being used.
+
 > [!def] Ideal and Prime Ideal {#def:number-theory-ideal}
 > An ideal `I` of a ring `R` is an additive subgroup closed under multiplication by elements of `R`. A proper ideal `P` is prime when `ab in P` implies `a in P` or `b in P`; equivalently, `R/P` is an integral domain.
 
@@ -71,7 +77,7 @@ Algebraic number theory keeps divisibility, but moves it into larger rings. Elem
 
 ## Worked Examples
 
-> [!example] Routine computation {ex:08-algebraic-number-theory-routine}
+> [!example] Routine computation {#ex:08-algebraic-number-theory-routine}
 > **Problem.** Compute `N(3+2sqrt(-5))` in `Z[sqrt(-5)]`.
 >
 > **Setup.** Multiply by the conjugate.
@@ -86,7 +92,7 @@ Algebraic number theory keeps divisibility, but moves it into larger rings. Elem
 >
 > **Check.** Norm is multiplicative, so it is a divisibility invariant.
 
-> [!example] Conceptual boundary {ex:08-algebraic-number-theory-boundary}
+> [!example] Conceptual boundary {#ex:08-algebraic-number-theory-boundary}
 > **Problem.** Explain why `6=2*3=(1+sqrt(-5))(1-sqrt(-5))` does not prove that every factorization problem is solved by norms alone.
 >
 > **Setup.** Compare element norms and prime behavior.
@@ -101,7 +107,7 @@ Algebraic number theory keeps divisibility, but moves it into larger rings. Elem
 >
 > **Check.** Do not call an irreducible element prime without testing the prime-divisibility property.
 
-> [!example] Source-backed continuation {ex:08-algebraic-number-theory-continuation}
+> [!example] Source-backed continuation {#ex:08-algebraic-number-theory-continuation}
 > **Problem.** Route the claim "prime `5` splits in `Z[i]`" into the right continuation lane.
 >
 > **Setup.** Use the norm `N(a+bi)=a^2+b^2` and factor by a representation as a sum of squares.
@@ -115,6 +121,38 @@ Algebraic number theory keeps divisibility, but moves it into larger rings. Elem
 > **Answer.** This is a prime-splitting problem. Continue to ideals, Dedekind domains, and local fields, not just elementary congruences.
 >
 > **Source route.** The Summa source map ties this bridge to the p-adic/algebraic lane in `koblitz-p-adic-numbers-analysis-zeta-functions.pdf` and `gouvea-p-adic-numbers-an-introduction-3e.pdf`, with arithmetic local/global continuation noted through the Silverman elliptic-curve file; this chapter uses only clean-room exposition.
+
+> [!example] Quadratic-order boundary {#ex:08-algebraic-number-theory-quadratic-order}
+> **Problem.** Compare `Z[sqrt(5)]` with the full ring of integers of `Q(sqrt(5))`.
+>
+> **Setup.** Use the quadratic ring-of-integers test.
+>
+> **Steps.**
+>
+> 1. The squarefree integer is `d=5`, and `5 == 1 (mod 4)`.
+> 2. Therefore `O_Q(sqrt(5))=Z[(1+sqrt(5))/2]`.
+> 3. The element `(1+sqrt(5))/2` is integral because it satisfies `x^2-x-1=0`.
+> 4. That element is not in `Z[sqrt(5)]`, so `Z[sqrt(5)]` is a proper quadratic order.
+>
+> **Answer.** `Z[sqrt(5)]` is an order, not the full ring of integers.
+>
+> **Check.** A norm computation in the smaller order must not be reported as a full `O_K` statement.
+
+> [!example] Ideal repair route {#ex:08-algebraic-number-theory-ideal-route}
+> **Problem.** In `Z[sqrt(-5)]`, explain why the element factorization of `6` points to ideals rather than to another trial factorization.
+>
+> **Setup.** Compare prime-divisibility behavior.
+>
+> **Steps.**
+>
+> 1. `2` divides `(1+sqrt(-5))(1-sqrt(-5))` because the product is `6`.
+> 2. But `2` does not divide either factor inside `Z[sqrt(-5)]`; dividing would require half-integral coefficients.
+> 3. Thus `2` is irreducible but not prime.
+> 4. The repair is to factor ideals, where prime-ideal exponents replace element-prime exponents.
+>
+> **Answer.** The example is a route to ideal factorization and class-group obstruction.
+>
+> **Check.** The diagnosis names the failed property: prime divisibility, not arithmetic equality.
 
 ## Visible Practice Flow
 

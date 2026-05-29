@@ -55,17 +55,17 @@
     {
       "anchor": "sol:02-congruences-derivation",
       "exercise_anchor": "exr:02-congruences-derivation",
-      "solution": "`13^{-1} == 5 (mod 8)` and `8^{-1} == 5 (mod 13)`. Thus `x=1*13*5+3*8*5=185 == 81 (mod 104)`."
+      "solution": "`13^{-1} == 5 (mod 8)` because `65 == 1`, and `8^{-1} == 5 (mod 13)` because `40 == 1`. The constructive CRT value is `x=1*13*5+3*8*5=185`, so `x == 81 (mod 104)`. Direct check gives `81 == 1 (mod 8)` and `81 == 3 (mod 13)`."
     },
     {
       "anchor": "sol:02-congruences-synthesis",
       "exercise_anchor": "exr:02-congruences-synthesis",
-      "solution": "Exactly when `gcd(6,15)=3` divides `b`."
+      "solution": "Exactly when `gcd(6,15)=3` divides `b`. If `3 | b`, divide by `3` to get `2x == b/3 (mod 5)` and solve because `2` is a unit modulo `5`. If `3` does not divide `b`, the left side is always divisible by `3` modulo `15` and cannot match `b`."
     },
     {
       "anchor": "sol:02-congruences-error-diagnosis",
       "exercise_anchor": "exr:02-congruences-error-diagnosis",
-      "solution": "A nonunit cannot be cancelled while keeping the same modulus. Correct reduction gives `2x == 3 (mod 5)`."
+      "solution": "The factor `5` is not a unit modulo `25`, so cancellation cannot keep modulus `25`. The correct gcd reduction divides the coefficients and the modulus by `5`, giving `2x == 3 (mod 5)`. Keeping modulus `25` creates a different problem."
     }
   ]
 }

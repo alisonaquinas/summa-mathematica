@@ -4,6 +4,12 @@
     {
       "id": "def:number-theory-diophantine-equations",
       "deps": []
+    },
+    {
+      "id": "def:number-theory-diophantine-route",
+      "deps": [
+        "def:number-theory-diophantine-equations"
+      ]
     }
   ],
   "theorems": [
@@ -16,6 +22,7 @@
   ],
   "exports": [
     "def:number-theory-diophantine-equations",
+    "def:number-theory-diophantine-route",
     "thm:number-theory-diophantine-equations-test"
   ]
 }

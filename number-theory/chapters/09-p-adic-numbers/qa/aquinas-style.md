@@ -11,5 +11,5 @@ score: 18/20
 - replies: replies match all objections.
 - logical flow: topic concepts lead to method and verification.
 - voice: impersonal mathematical exposition.
-- term control: p-adic valuation, absolute value, `Q_p`, `Z_p`, ultrametric,
-  and Hensel lifting are distinguished.
+- term control: p-adic valuation, absolute value, `Q_p`, `Z_p`, compatible residue towers, completion, ultrametric behavior, and Hensel lifting are distinguished.
+- remaining limitation: p-adic analysis and Newton polygons are routed but not fully taught in this chapter.

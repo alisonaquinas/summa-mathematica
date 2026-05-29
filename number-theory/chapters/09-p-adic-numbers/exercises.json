@@ -45,7 +45,7 @@
     {
       "anchor": "sol:09-p-adic-numbers-routine",
       "exercise_anchor": "exr:09-p-adic-numbers-routine",
-      "solution": "`250=5^3*2`; hence `v_5=3` and absolute value `1/125`."
+      "solution": "`250=5^3*2`, and `9` is not divisible by `5`. Hence `v_5(250/9)=3` and `|250/9|_5=5^(-3)=1/125`."
     },
     {
       "anchor": "sol:09-p-adic-numbers-conceptual",
@@ -60,12 +60,12 @@
     {
       "anchor": "sol:09-p-adic-numbers-synthesis",
       "exercise_anchor": "exr:09-p-adic-numbers-synthesis",
-      "solution": "Modulo `5`, `2^2+1==0`, and derivative `2x` is `4`, a unit. Hensel gives a root in `Z_5`."
+      "solution": "Modulo `5`, `2^2+1==0`. The derivative is `2x`, and at `x=2` it is `4`, a unit modulo `5`. The simple-root form of Hensel's lemma gives a unique compatible lift through all powers of `5`, hence a root in `Z_5`."
     },
     {
       "anchor": "sol:09-p-adic-numbers-error-diagnosis",
       "exercise_anchor": "exr:09-p-adic-numbers-error-diagnosis",
-      "solution": "`|p^n|_p=p^(-n)`, which tends to `0`."
+      "solution": "`|p^n|_p=p^(-n)`, which tends to `0` in the real sense as a sequence of absolute values. Therefore terms with increasing powers of `p` become smaller p-adically, so a series can converge p-adically while looking large in the usual real metric."
     }
   ]
 }

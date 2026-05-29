@@ -11,4 +11,5 @@ score: 18/20
 - replies: replies match all objections.
 - logical flow: topic concepts lead to method and verification.
 - voice: impersonal mathematical exposition.
-- term control: Euclid infinitude proof, fundamental theorem of arithmetic, prime factorization, divisibility by primes are distinguished.
+- term control: Euclid infinitude proof, fundamental theorem of arithmetic, prime factorization, prime valuations, exponent-vector gcd/lcm, trial division, and divisibility by primes are distinguished.
+- remaining limitation: prime distribution is oriented only through `pi(x)`; analytic estimates are deferred.

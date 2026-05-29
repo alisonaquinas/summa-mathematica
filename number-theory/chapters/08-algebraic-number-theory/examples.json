@@ -1,7 +1,7 @@
 [
   {
     "id": "ex:08-algebraic-number-theory-routine",
-    "problem": "Compute `N(3+2sqrt(-5))`.",
+    "problem": "Compute `N(3+2sqrt(-5))` in `Z[sqrt(-5)]`.",
     "setup": "Multiply by the conjugate.",
     "steps": [
       "The conjugate is `3-2sqrt(-5)`.",
@@ -9,30 +9,56 @@
       "The result is `9+20=29`."
     ],
     "answer": "The norm is `29`.",
-    "check": "Norm is multiplicative."
+    "check": "Norm is multiplicative, so it is a divisibility invariant."
   },
   {
     "id": "ex:08-algebraic-number-theory-boundary",
-    "problem": "Explain why nonunique factorization of `6` in `Z[sqrt(-5)]` is not repaired by norms alone.",
-    "setup": "Compare norms and the prime-divisibility property.",
+    "problem": "Explain why `6=2*3=(1+sqrt(-5))(1-sqrt(-5))` does not prove that every factorization problem is solved by norms alone.",
+    "setup": "Compare element norms and prime behavior.",
     "steps": [
-      "`6=2*3=(1+sqrt(-5))(1-sqrt(-5))`.",
-      "The norms are `4`, `9`, `6`, and `6`, so unit multiplication cannot match the factors.",
-      "The failure is element unique factorization; ideals supply the replacement theorem."
+      "The norms are `N(2)=4`, `N(3)=9`, and `N(1 +/- sqrt(-5))=6`.",
+      "Units in this ring have norm `1`, so the factors cannot be matched by multiplying by units.",
+      "The problem is not arithmetic error; it is failure of element unique factorization."
     ],
-    "answer": "`Z[sqrt(-5)]` is not a UFD.",
-    "check": "Irreducible and prime are separate outside safe rings."
+    "answer": "Norms diagnose the failure, while ideal factorization supplies the replacement theorem.",
+    "check": "Do not call an irreducible element prime without testing the prime-divisibility property."
   },
   {
     "id": "ex:08-algebraic-number-theory-continuation",
-    "problem": "Route the factorization of `5` in `Z[i]`.",
-    "setup": "Use the Gaussian norm.",
+    "problem": "Route the claim \"prime `5` splits in `Z[i]`\" into the right continuation lane.",
+    "setup": "Use the norm `N(a+bi)=a^2+b^2` and factor by a representation as a sum of squares.",
     "steps": [
       "`5=1^2+2^2`.",
-      "`5=(2+i)(2-i)`.",
-      "This is a prime-splitting example and continues to ideals and local/global arithmetic."
+      "In `Z[i]`, `5=(2+i)(2-i)`.",
+      "Each factor has norm `5`, so the rational prime no longer remains a single prime element upstairs."
     ],
-    "answer": "The rational prime `5` splits in `Z[i]`.",
-    "check": "Each factor has norm `5`."
+    "answer": "This is a prime-splitting problem. Continue to ideals, Dedekind domains, and local fields, not just elementary congruences.\n\n**Source route.** The Summa source map ties this bridge to the p-adic/algebraic lane in `koblitz-p-adic-numbers-analysis-zeta-functions.pdf` and `gouvea-p-adic-numbers-an-introduction-3e.pdf`, with arithmetic local/global continuation noted through the Silverman elliptic-curve file; this chapter uses only clean-room exposition.",
+    "check": ""
+  },
+  {
+    "id": "ex:08-algebraic-number-theory-quadratic-order",
+    "problem": "Compare `Z[sqrt(5)]` with the full ring of integers of `Q(sqrt(5))`.",
+    "setup": "Use the quadratic ring-of-integers test.",
+    "steps": [
+      "The squarefree integer is `d=5`, and `5 == 1 (mod 4)`.",
+      "Therefore `O_Q(sqrt(5))=Z[(1+sqrt(5))/2]`.",
+      "The element `(1+sqrt(5))/2` is integral because it satisfies `x^2-x-1=0`.",
+      "That element is not in `Z[sqrt(5)]`, so `Z[sqrt(5)]` is a proper quadratic order."
+    ],
+    "answer": "`Z[sqrt(5)]` is an order, not the full ring of integers.",
+    "check": "A norm computation in the smaller order must not be reported as a full `O_K` statement."
+  },
+  {
+    "id": "ex:08-algebraic-number-theory-ideal-route",
+    "problem": "In `Z[sqrt(-5)]`, explain why the element factorization of `6` points to ideals rather than to another trial factorization.",
+    "setup": "Compare prime-divisibility behavior.",
+    "steps": [
+      "`2` divides `(1+sqrt(-5))(1-sqrt(-5))` because the product is `6`.",
+      "But `2` does not divide either factor inside `Z[sqrt(-5)]`; dividing would require half-integral coefficients.",
+      "Thus `2` is irreducible but not prime.",
+      "The repair is to factor ideals, where prime-ideal exponents replace element-prime exponents."
+    ],
+    "answer": "The example is a route to ideal factorization and class-group obstruction.",
+    "check": "The diagnosis names the failed property: prime divisibility, not arithmetic equality."
   }
 ]

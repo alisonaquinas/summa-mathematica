@@ -71,9 +71,23 @@ In p-adics, numbers are close when their difference is divisible by a high power
 
 Elements of `Z_p` have digit expansions `a_0+a_1p+a_2p^2+...` with digits `0 <= a_i < p`. High powers of `p` are small; for example, in `Z_7`, `-1=6+6*7+6*7^2+...`.
 
+Completion workflow:
+
+1. Fix a prime `p`.
+2. Work with compatible residues `a_n mod p^n`.
+3. Require `a_{n+1} == a_n (mod p^n)` at every stage.
+4. Read the compatible tower as a p-adic integer in `Z_p`.
+
+Hensel workflow:
+
+1. Find a root `a_1` modulo `p`.
+2. Check that `f'(a_1)` is a unit modulo `p`.
+3. Write `a_{n+1}=a_n+p^n t` and solve the linear correction modulo `p`.
+4. Repeat to obtain compatible residues modulo `p^n`, hence a root in `Z_p`.
+
 ## Worked Examples
 
-> [!example] Routine computation {ex:09-p-adic-numbers-routine}
+> [!example] Routine computation {#ex:09-p-adic-numbers-routine}
 > **Problem.** Compute `v_3(45/14)` and `|45/14|_3`.
 >
 > **Setup.** Extract powers of `3`.
@@ -88,7 +102,7 @@ Elements of `Z_p` have digit expansions `a_0+a_1p+a_2p^2+...` with digits `0 <= 
 >
 > **Check.** More factors of `3` mean smaller 3-adic size.
 
-> [!example] Conceptual boundary {ex:09-p-adic-numbers-boundary}
+> [!example] Conceptual boundary {#ex:09-p-adic-numbers-boundary}
 > **Problem.** Why are `1` and `82` close in `Q_3`, but not close on the real line?
 >
 > **Setup.** Measure the difference using two absolute values.
@@ -103,7 +117,7 @@ Elements of `Z_p` have digit expansions `a_0+a_1p+a_2p^2+...` with digits `0 <= 
 >
 > **Check.** Do not import geometric intuition from `R` without translating the metric.
 
-> [!example] Source-backed continuation {ex:09-p-adic-numbers-continuation}
+> [!example] Source-backed continuation {#ex:09-p-adic-numbers-continuation}
 > **Problem.** Lift a square root of `2` from modulo `7` to modulo `49`.
 >
 > **Setup.** Use `f(x)=x^2-2`, root `3` modulo `7`, and simple derivative `f'(3)=6`.
@@ -119,6 +133,38 @@ Elements of `Z_p` have digit expansions `a_0+a_1p+a_2p^2+...` with digits `0 <= 
 >
 > **Source route.** `koblitz-p-adic-numbers-analysis-zeta-functions.pdf` anchors Hensel and p-adic analysis; `gouvea-p-adic-numbers-an-introduction-3e.pdf` anchors completion, inverse limits, balls, compactness, and Ostrowski; `schikhof-ultrametric-calculus-cambridge-csam4-1984.pdf` anchors the analysis continuation on `Z_p`.
 
+> [!example] Completion tower {#ex:09-p-adic-numbers-completion-tower}
+> **Problem.** Interpret `1, 4, 13, 40` as residues modulo `3,9,27,81`.
+>
+> **Setup.** Check compatibility down the tower.
+>
+> **Steps.**
+>
+> 1. `4 == 1 (mod 3)`.
+> 2. `13 == 4 (mod 9)`.
+> 3. `40 == 13 (mod 27)`.
+> 4. The residues define the initial tower of a 3-adic integer.
+>
+> **Answer.** They are compatible approximations in `Z_3`.
+>
+> **Check.** Real size is irrelevant; compatibility modulo powers of `3` is the data.
+
+> [!example] Two-step Hensel lift {#ex:09-p-adic-numbers-two-step-hensel}
+> **Problem.** Continue the lift of `x^2-2` from `x == 10 (mod 49)` to modulo `343`.
+>
+> **Setup.** Write `x=10+49t` and solve modulo `7`.
+>
+> **Steps.**
+>
+> 1. `10^2-2=98=49*2`.
+> 2. `(10+49t)^2-2 == 98+980t (mod 343)`.
+> 3. Divide by `49`: need `2+20t == 0 (mod 7)`.
+> 4. Since `20 == 6 (mod 7)`, `6t == 5 (mod 7)`, so `t == 2`.
+>
+> **Answer.** `x == 108 (mod 343)`.
+>
+> **Check.** `108^2-2=11662`, which is divisible by `343`.
+
 ## Visible Practice Flow
 
 1. `exr:09-p-adic-numbers-routine`: compute a valuation and absolute value.
@@ -132,7 +178,8 @@ Elements of `Z_p` have digit expansions `a_0+a_1p+a_2p^2+...` with digits `0 <= 
 1. Fix the prime `p`.
 2. Compute `v_p` before computing `|.|_p`.
 3. Choose the model: congruence tower, Cauchy completion, ball topology, or analytic functions.
-4. Verify hypotheses: prime fixed, derivative unit for Hensel, convergence radius for series.
+4. For completion, check residue compatibility modulo every lower power.
+5. For Hensel, check a root modulo `p`, a derivative unit, and each linear correction.
 
 ## Common Failure Mode
 

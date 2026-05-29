@@ -23,5 +23,31 @@
     ],
     "answer": "`x == 17 (mod 35)`.",
     "check": "Both congruences check directly."
+  },
+  {
+    "id": "ex:02-congruences-inverse-route",
+    "problem": "Find `17^{-1} (mod 43)` and use it to solve `17x == 5 (mod 43)`.",
+    "setup": "Use extended Euclid before multiplying.",
+    "steps": [
+      "`43=2*17+9`, `17=1*9+8`, and `9=1*8+1`.",
+      "Back substitute: `1=9-8=9-(17-9)=2*9-17=2*(43-2*17)-17`.",
+      "Thus `1=2*43-5*17`, so `17^{-1} == -5 == 38 (mod 43)`.",
+      "Multiply `17x == 5` by `38`: `x == 190 == 18 (mod 43)`."
+    ],
+    "answer": "`17^{-1} == 38 (mod 43)` and `x == 18 (mod 43)`.",
+    "check": "`17*18=306 == 5 (mod 43)`."
+  },
+  {
+    "id": "ex:02-congruences-noncoprime-crt",
+    "problem": "Solve `x == 4 (mod 6)`, `x == 10 (mod 14)`.",
+    "setup": "Check compatibility before applying CRT.",
+    "steps": [
+      "`gcd(6,14)=2`.",
+      "`4 == 10 (mod 2)`, so the system is compatible.",
+      "Write `x=4+6t`. Then `4+6t == 10 (mod 14)`, so `6t == 6 (mod 14)`.",
+      "Divide by `2`: `3t == 3 (mod 7)`, hence `t == 1 (mod 7)`."
+    ],
+    "answer": "`x == 10 (mod 42)`.",
+    "check": "The modulus is `lcm(6,14)=42`, and `10` satisfies both congruences."
   }
 ]

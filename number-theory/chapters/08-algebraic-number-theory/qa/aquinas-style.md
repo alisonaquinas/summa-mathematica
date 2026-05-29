@@ -11,4 +11,5 @@ score: 18/20
 - replies: replies match all objections.
 - logical flow: topic concepts lead to method and verification.
 - voice: impersonal mathematical exposition.
-- term control: Algebraic numbers, number fields, rings of integers, norms/traces are distinguished.
+- term control: Algebraic numbers, number fields, quadratic orders, full rings of integers, ideals, prime ideals, norms/traces, and class-group obstruction are distinguished.
+- remaining limitation: ideal factorization is used as a repair route; full Dedekind-domain proof remains a continuation.

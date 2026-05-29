@@ -23,5 +23,29 @@
     ],
     "answer": "`phi(12)=4`.",
     "check": "The units mod `12` are `1,5,7,11`."
+  },
+  {
+    "id": "ex:04-multiplicative-functions-convolution-table",
+    "problem": "Compute `(mu*1)(18)`.",
+    "setup": "Sum only over divisors of `18`.",
+    "steps": [
+      "Divisors are `1,2,3,6,9,18`.",
+      "Since `1(18/d)=1`, the sum is `mu(1)+mu(2)+mu(3)+mu(6)+mu(9)+mu(18)`.",
+      "The values are `1,-1,-1,1,0,0`."
+    ],
+    "answer": "`(mu*1)(18)=0=epsilon(18)`.",
+    "check": "The square factor in `9` and `18` forces those Mobius terms to vanish."
+  },
+  {
+    "id": "ex:04-multiplicative-functions-euler-product",
+    "problem": "Find the local Euler factor for `sum tau(n)n^{-s}` at a prime `p`.",
+    "setup": "Use `tau(p^a)=a+1` and write `x=p^{-s}`.",
+    "steps": [
+      "The local factor is `sum_{a>=0} tau(p^a)x^a`.",
+      "This is `1+2x+3x^2+4x^3+...`.",
+      "Since `1+2x+3x^2+...=(1-x)^{-2}` for `|x|<1`, the local factor is `(1-p^{-s})^{-2}`."
+    ],
+    "answer": "`sum tau(n)n^{-s}` routes to `product_p (1-p^{-s})^{-2}` in the absolutely convergent region.",
+    "check": "This is a convergence-governed Euler-product route, not a formal license to rearrange divergent sums."
   }
 ]

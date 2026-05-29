@@ -22,5 +22,30 @@
     ],
     "answer": "No integer solution exists.",
     "check": "The obstruction covers all integers."
+  },
+  {
+    "id": "ex:06-diophantine-equations-route",
+    "problem": "Choose first tools for `21x+35y=14`, `x^2+y^2=3`, and `x^2-5y^2=1`.",
+    "setup": "Do not use one Diophantine template for every equation.",
+    "steps": [
+      "`21x+35y=14` is linear; `gcd(21,35)=7` divides `14`, so use Bezout and parametrization.",
+      "`x^2+y^2=3` asks for integer squares; modulo `4`, it is impossible.",
+      "`x^2-5y^2=1` is Pell with nonsquare `D=5`; route to continued fractions."
+    ],
+    "answer": "The routes are linear-parametric, modular obstruction, and Pell/continued-fraction.",
+    "check": "Each route names a hypothesis before doing computation."
+  },
+  {
+    "id": "ex:06-diophantine-equations-parametric",
+    "problem": "Build a primitive Pythagorean triple and verify primitivity.",
+    "setup": "Take coprime `m=5`, `n=2` with opposite parity.",
+    "steps": [
+      "Compute `m^2-n^2=25-4=21`.",
+      "Compute `2mn=20`.",
+      "Compute `m^2+n^2=29`.",
+      "`gcd(21,20,29)=1`."
+    ],
+    "answer": "`(21,20,29)` is a primitive Pythagorean triple.",
+    "check": "`21^2+20^2=441+400=841=29^2`."
   }
 ]

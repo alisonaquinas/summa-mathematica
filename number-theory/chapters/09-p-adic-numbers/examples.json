@@ -2,37 +2,64 @@
   {
     "id": "ex:09-p-adic-numbers-routine",
     "problem": "Compute `v_3(45/14)` and `|45/14|_3`.",
-    "setup": "Extract powers of `3` from numerator and denominator.",
+    "setup": "Extract powers of `3`.",
     "steps": [
       "`45=3^2*5`.",
       "`14` is not divisible by `3`.",
-      "Thus `v_3(45/14)=2` and `|45/14|_3=3^(-2)`."
+      "Thus `v_3(45/14)=2`."
     ],
-    "answer": "`|45/14|_3=1/9`.",
+    "answer": "`|45/14|_3=3^(-2)=1/9`.",
     "check": "More factors of `3` mean smaller 3-adic size."
   },
   {
     "id": "ex:09-p-adic-numbers-boundary",
-    "problem": "Explain why `1` and `82` are close in `Q_3` but far in `R`.",
-    "setup": "Compare the same difference under two absolute values.",
+    "problem": "Why are `1` and `82` close in `Q_3`, but not close on the real line?",
+    "setup": "Measure the difference using two absolute values.",
     "steps": [
       "`82-1=81=3^4`.",
-      "`|82-1|_3=1/81`.",
-      "The real distance is `81`."
+      "`|82-1|_3=3^(-4)=1/81`.",
+      "In the real absolute value, `|82-1|=81`."
     ],
-    "answer": "p-adic closeness measures divisibility by the fixed prime.",
-    "check": "Metric choice controls convergence."
+    "answer": "p-adic closeness means high divisibility by `p`, not small real distance.",
+    "check": "Do not import geometric intuition from `R` without translating the metric."
   },
   {
     "id": "ex:09-p-adic-numbers-continuation",
     "problem": "Lift a square root of `2` from modulo `7` to modulo `49`.",
-    "setup": "Use `f(x)=x^2-2` and root `3` modulo `7`.",
+    "setup": "Use `f(x)=x^2-2`, root `3` modulo `7`, and simple derivative `f'(3)=6`.",
     "steps": [
       "Write `x=3+7t`.",
       "`(3+7t)^2-2 == 7+42t (mod 49)`.",
-      "Need `1+6t == 0 (mod 7)`, so `t == 1`."
+      "Divide by `7`: need `1+6t == 0 (mod 7)`.",
+      "Thus `t == 1`."
     ],
-    "answer": "`x == 10 (mod 49)`.",
-    "check": "`10^2 == 2 (mod 49)`."
+    "answer": "`x == 10 (mod 49)`.\n\n**Source route.** `koblitz-p-adic-numbers-analysis-zeta-functions.pdf` anchors Hensel and p-adic analysis; `gouvea-p-adic-numbers-an-introduction-3e.pdf` anchors completion, inverse limits, balls, compactness, and Ostrowski; `schikhof-ultrametric-calculus-cambridge-csam4-1984.pdf` anchors the analysis continuation on `Z_p`.",
+    "check": ""
+  },
+  {
+    "id": "ex:09-p-adic-numbers-completion-tower",
+    "problem": "Interpret `1, 4, 13, 40` as residues modulo `3,9,27,81`.",
+    "setup": "Check compatibility down the tower.",
+    "steps": [
+      "`4 == 1 (mod 3)`.",
+      "`13 == 4 (mod 9)`.",
+      "`40 == 13 (mod 27)`.",
+      "The residues define the initial tower of a 3-adic integer."
+    ],
+    "answer": "They are compatible approximations in `Z_3`.",
+    "check": "Real size is irrelevant; compatibility modulo powers of `3` is the data."
+  },
+  {
+    "id": "ex:09-p-adic-numbers-two-step-hensel",
+    "problem": "Continue the lift of `x^2-2` from `x == 10 (mod 49)` to modulo `343`.",
+    "setup": "Write `x=10+49t` and solve modulo `7`.",
+    "steps": [
+      "`10^2-2=98=49*2`.",
+      "`(10+49t)^2-2 == 98+980t (mod 343)`.",
+      "Divide by `49`: need `2+20t == 0 (mod 7)`.",
+      "Since `20 == 6 (mod 7)`, `6t == 5 (mod 7)`, so `t == 2`."
+    ],
+    "answer": "`x == 108 (mod 343)`.",
+    "check": "`108^2-2=11662`, which is divisible by `343`."
   }
 ]

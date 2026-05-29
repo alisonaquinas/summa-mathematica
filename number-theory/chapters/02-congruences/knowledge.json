@@ -4,6 +4,12 @@
     {
       "id": "def:number-theory-congruences",
       "deps": []
+    },
+    {
+      "id": "def:number-theory-unit-modulo-n",
+      "deps": [
+        "def:number-theory-congruences"
+      ]
     }
   ],
   "theorems": [
@@ -12,10 +18,18 @@
       "deps": [
         "def:number-theory-congruences"
       ]
+    },
+    {
+      "id": "thm:number-theory-crt-compatibility",
+      "deps": [
+        "def:number-theory-congruences"
+      ]
     }
   ],
   "exports": [
     "def:number-theory-congruences",
-    "thm:number-theory-congruences-test"
+    "def:number-theory-unit-modulo-n",
+    "thm:number-theory-congruences-test",
+    "thm:number-theory-crt-compatibility"
   ]
 }

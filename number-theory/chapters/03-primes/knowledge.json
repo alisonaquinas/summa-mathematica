@@ -14,6 +14,12 @@
       "deps": []
     },
     {
+      "id": "def:number-theory-prime-valuation",
+      "deps": [
+        "def:number-theory-prime-factorization"
+      ]
+    },
+    {
       "id": "def:number-theory-prime-counting-function",
       "deps": []
     }
@@ -54,6 +60,7 @@
     "def:number-theory-prime",
     "def:number-theory-composite",
     "def:number-theory-prime-factorization",
+    "def:number-theory-prime-valuation",
     "def:number-theory-prime-counting-function",
     "thm:number-theory-prime-divisor-exists",
     "thm:number-theory-infinitely-many-primes",

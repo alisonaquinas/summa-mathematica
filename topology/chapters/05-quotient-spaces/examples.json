@@ -4,9 +4,9 @@
     "problem": "Prove `[0,1]/{0~1}` is homeomorphic to `S^1`.",
     "setup": "Use `h(t)=exp(2 pi i t)`.",
     "steps": [
-      "`h` is continuous and constant on the endpoint class.",
-      "It induces continuous `g([t])=h(t)`.",
-      "`g` is bijective from compact to Hausdorff."
+      "`h` is continuous and has the same value at `0` and `1`, so it is constant on every quotient fiber.",
+      "The quotient universal property induces a continuous map `g([t])=h(t)`.",
+      "`g` is bijective, its domain is compact as a quotient of `[0,1]`, and `S^1` is Hausdorff."
     ],
     "answer": "The quotient is a circle.",
     "check": "Representative independence and compact-Hausdorff are both used."
@@ -16,9 +16,9 @@
     "problem": "For endpoint gluing, decide whether `(0,1/2)` is saturated.",
     "setup": "Only the endpoint fiber has two points.",
     "steps": [
-      "No endpoint is included.",
-      "Every included point has singleton fiber.",
-      "Thus every included class is whole."
+      "The only non-singleton fiber for endpoint gluing is `{0,1}`.",
+      "The set `(0,1/2)` includes no endpoint, so every included point has a singleton fiber.",
+      "Thus every equivalence class it meets is included wholly, which is exactly saturation."
     ],
     "answer": "It is saturated.",
     "check": "A set containing `0` but not `1` would fail."
@@ -28,9 +28,9 @@
     "problem": "Identify `RP^1`.",
     "setup": "Use `z |-> z^2` on `S^1`.",
     "steps": [
-      "Antipodal points have the same square.",
-      "The map factors through `RP^1`.",
-      "The induced compact-to-Hausdorff bijection is a homeomorphism."
+      "Antipodal points on `S^1` have the same square, so the squaring map is constant on quotient fibers.",
+      "The map therefore factors through `RP^1` by the quotient universal property.",
+      "The induced map is a continuous bijection from compact `RP^1` to Hausdorff `S^1`, hence a homeomorphism."
     ],
     "answer": "`RP^1` is homeomorphic to `S^1`.",
     "check": "A quotient can be familiar."

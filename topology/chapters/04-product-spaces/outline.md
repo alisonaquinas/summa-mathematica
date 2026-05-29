@@ -18,4 +18,5 @@
   - `ex:box-not-product-open`
   - `ex:diagonal-continuity`
 - Exercises: concrete routine, conceptual, proof, counterexample/error-diagnosis, and synthesis tasks with solutions.
+- 2026-05-28 remediation: preservation proofs are separated by Hausdorff, connected, compact finite-product, and Tychonoff-scope routes.
 - Source stance: clean-room prose with named boundary-source scope checks.

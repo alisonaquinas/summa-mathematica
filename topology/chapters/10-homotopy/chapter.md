@@ -149,17 +149,18 @@ Obstruction examples teach the limit of deformation. A punctured disk cannot def
 
 ## Common Failure Mode
 
-The common failure is using a familiar theorem before its hypotheses have been checked. Repair it by naming the topology or construction, stating the exact theorem, and verifying each hypothesis before drawing the conclusion.
+The common failure is writing a homotopy formula that is continuous in an ambient space but leaves the target. Repair it by checking both continuity on `X x I` and target-staying.
 
 ## Practice Directions
 
-- Do the routine definition check first.
-- Then prove one theorem using only the chapter hypotheses.
-- Then build or diagnose a counterexample.
-- Finish with the synthesis exercise, where at least two chapters interact.
+- Write the homotopy as `H:X x I->Y`.
+- Check endpoint maps at `t=0` and `t=1`.
+- Check target-staying for every `t`.
+- For relative homotopy or deformation retracts, check fixed-set equations.
+- Use pasting only after the formulas agree on the overlap.
 
 ## Replies
 
-To the first objection: the familiar shortcut is valid only under its stated hypotheses.
+To the first objection: pointwise deformation is not enough; it must assemble into a continuous product-space map.
 
-To the second objection: the stronger conclusion needs extra structure; topology keeps those requirements explicit.
+To the second objection: homotopy equivalence preserves homotopy invariants, but it is weaker than homeomorphism.

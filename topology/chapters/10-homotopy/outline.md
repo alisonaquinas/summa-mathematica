@@ -19,4 +19,5 @@
   - `ex:punctured-plane-retract`
   - `ex:path-homotopy-transitive`
 - Exercises: concrete routine, conceptual, proof, counterexample/error-diagnosis, and synthesis tasks with solutions.
+- 2026-05-28 remediation: homotopy checks now include product continuity, target-staying, fixed-set equations, and pasting agreement.
 - Source stance: clean-room prose with named boundary-source scope checks.

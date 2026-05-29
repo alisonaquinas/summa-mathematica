@@ -19,4 +19,5 @@
   - `ex:cofinite-t-one-not-hausdorff`
   - `ex:second-countable-lindelof`
 - Exercises: concrete routine, conceptual, proof, counterexample/error-diagnosis, and synthesis tasks with solutions.
+- 2026-05-28 remediation: convention, implication, counterexample, countability, and Urysohn/Tietze checks are now load-bearing.
 - Source stance: clean-room prose with named boundary-source scope checks.

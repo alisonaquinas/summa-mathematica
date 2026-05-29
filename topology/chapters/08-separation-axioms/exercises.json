@@ -4,7 +4,7 @@
       "type": "definition-check",
       "anchor": "exr:topology-separation-axioms-1",
       "difficulty": "routine",
-      "prompt": "Prove Hausdorff implies `T1`.",
+      "prompt": "Prove that every Hausdorff space satisfies the `T1` axiom by showing singletons are closed.",
       "originality_signature": "topology-08-separation-axioms-1-clean-room-teaching-audit-remediation",
       "solution_anchor": "sol:topology-separation-axioms-1"
     },
@@ -12,7 +12,7 @@
       "type": "counterexample",
       "anchor": "exr:topology-separation-axioms-2",
       "difficulty": "medium",
-      "prompt": "Give a `T1` non-Hausdorff space.",
+      "prompt": "Give a concrete `T1` space that is not Hausdorff and explain which Hausdorff condition fails.",
       "originality_signature": "topology-08-separation-axioms-2-clean-room-teaching-audit-remediation",
       "solution_anchor": "sol:topology-separation-axioms-2"
     },

@@ -82,6 +82,10 @@ Path-connectedness implies connectedness, but not conversely. The closure of the
 
 Components and path components organize spaces. Components are always closed, but need not be open. In locally connected spaces, components of open sets are open. Proof strategies include continuous images, interval characterizations, unions of connected subspaces with a common point, and contradiction from a supposed separation.
 
+To compute components, start at a point and collect every connected subspace containing it; the union is connected because all pieces meet at that point. In a disjoint union `A coproduct B`, the component of a point in `A` stays in `A` if `A` and `B` are separated open pieces. To compute path components, use actual paths. A path component always lies inside a component, and it can be smaller when connectedness is supplied by closure behavior rather than paths.
+
+Local connectedness is a local supply condition. It is not enough that the whole space is connected. Around each point and inside each neighborhood, one must find a connected open neighborhood. The sine-curve warning shows the danger: closure can glue many oscillating pieces into one connected set without producing paths or connected small neighborhoods at the limiting edge.
+
 ### Theorem Tools
 
 > [!thm] Continuous Image Connected {#thm:topology-continuous-image-connected}
@@ -138,17 +142,18 @@ Components and path components organize spaces. Components are always closed, bu
 
 ## Common Failure Mode
 
-The common failure is using a familiar theorem before its hypotheses have been checked. Repair it by naming the topology or construction, stating the exact theorem, and verifying each hypothesis before drawing the conclusion.
+The common failure is treating connected, path-connected, and locally connected as the same condition. Repair it by stating which kind of object is being ruled out: separation, missing path, or missing connected local basis.
 
 ## Practice Directions
 
-- Do the routine definition check first.
-- Then prove one theorem using only the chapter hypotheses.
-- Then build or diagnose a counterexample.
-- Finish with the synthesis exercise, where at least two chapters interact.
+- Try to build a separation first.
+- If no separation exists, compute the connected component containing a point.
+- Separately compute the path component using actual paths.
+- Test local connectedness by looking for connected neighborhoods inside arbitrary neighborhoods.
+- Use continuous images only after naming the continuous map.
 
 ## Replies
 
-To the first objection: the familiar shortcut is valid only under its stated hypotheses.
+To the first objection: path-connected implies connected, but connected need not imply path-connected.
 
-To the second objection: the stronger conclusion needs extra structure; topology keeps those requirements explicit.
+To the second objection: components and path components can differ, and local connectedness is another separate hypothesis.

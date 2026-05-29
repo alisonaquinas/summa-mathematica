@@ -17,4 +17,5 @@
   - `ex:synthesis-torus`
   - `ex:synthesis-punctured-plane`
 - Exercises: concrete routine, conceptual, proof, counterexample/error-diagnosis, and synthesis tasks with solutions.
+- 2026-05-28 remediation: capstone tasks now require complete quotient, compact-Hausdorff, product/box, and invariant proof chains.
 - Source stance: clean-room prose with named boundary-source scope checks.

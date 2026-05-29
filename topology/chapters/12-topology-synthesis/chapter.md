@@ -133,17 +133,18 @@ Decision tree: if the problem gives an identification, try quotient universal pr
 
 ## Common Failure Mode
 
-The common failure is using a familiar theorem before its hypotheses have been checked. Repair it by naming the topology or construction, stating the exact theorem, and verifying each hypothesis before drawing the conclusion.
+The common failure is starting with the desired familiar space instead of the construction given in the problem. Repair it by classifying the construction first: subspace, product, quotient, compactness/separation, metric, homotopy, or invariant.
 
 ## Practice Directions
 
-- Do the routine definition check first.
-- Then prove one theorem using only the chapter hypotheses.
-- Then build or diagnose a counterexample.
-- Finish with the synthesis exercise, where at least two chapters interact.
+- Build the construction map upstairs first.
+- Check product or quotient hypotheses before compact-Hausdorff recognition.
+- For obstruction problems, name the invariant and show it is preserved.
+- For product/box problems, inspect the index set and basis shape.
+- End each proof by stating exactly which hypotheses have been discharged.
 
 ## Replies
 
-To the first objection: the familiar shortcut is valid only under its stated hypotheses.
+To the first objection: memorized models help only after the quotient, product, or invariant proof has identified them.
 
-To the second objection: the stronger conclusion needs extra structure; topology keeps those requirements explicit.
+To the second objection: a diagram is not proof; the proof is the chain of induced maps, hypotheses, and preserved invariants.

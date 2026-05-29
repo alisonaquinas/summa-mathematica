@@ -82,6 +82,10 @@ Closed-set, basis, and subbasis criteria are working tools. Inverse images commu
 
 Continuity connects constructions. Maps into products are continuous exactly when coordinates are continuous. Maps out of quotients are continuous exactly when the upstairs map is continuous and constant on equivalence classes. A continuous bijection can still fail to be a homeomorphism; compact-to-Hausdorff is the standard extra hypothesis that repairs it.
 
+The product test is a subbasis test in disguise. If `F:Z->X x Y`, then `p_X o F` and `p_Y o F` are the coordinate functions. To prove `F` continuous, take a subbasic open `p_X^{-1}(U)` or `p_Y^{-1}(V)` in the product. Its inverse image under `F` is `(p_X o F)^{-1}(U)` or `(p_Y o F)^{-1}(V)`, which is open by coordinate continuity. This proves continuity without trying to describe every open set of the product.
+
+The quotient test has a different direction. Suppose `q:X->Q` is quotient and `h:X->Y` is continuous. A formula `g(q(x))=h(x)` makes sense only if `h` is constant on fibers: whenever `q(x)=q(x')`, one must have `h(x)=h(x')`. After that well-definedness check, `g` is continuous because `g^{-1}(V)` is open in `Q` exactly when `q^{-1}(g^{-1}(V))=h^{-1}(V)` is open in `X`. Missing this fiber check is the usual way quotient arguments fail.
+
 ### Theorem Tools
 
 > [!thm] Continuity Equivalences {#thm:topology-continuity-equivalences}
@@ -138,17 +142,18 @@ Continuity connects constructions. Maps into products are continuous exactly whe
 
 ## Common Failure Mode
 
-The common failure is using a familiar theorem before its hypotheses have been checked. Repair it by naming the topology or construction, stating the exact theorem, and verifying each hypothesis before drawing the conclusion.
+The common failure is pushing opens forward. Continuity pulls target opens back. Repair the argument by writing the target open set first, taking its inverse image, and checking openness in the domain.
 
 ## Practice Directions
 
-- Do the routine definition check first.
-- Then prove one theorem using only the chapter hypotheses.
-- Then build or diagnose a counterexample.
-- Finish with the synthesis exercise, where at least two chapters interact.
+- Test a map with inverse images of target opens.
+- Retest it with a target basis or subbasis.
+- For product targets, replace the open-set check by coordinate maps.
+- For quotient sources, prove fiber-constancy before defining the downstairs map.
+- For homeomorphism claims, prove inverse continuity or compact-to-Hausdorff hypotheses.
 
 ## Replies
 
-To the first objection: the familiar shortcut is valid only under its stated hypotheses.
+To the first objection: continuous maps need not send open sets to open sets; open maps are extra structure.
 
-To the second objection: the stronger conclusion needs extra structure; topology keeps those requirements explicit.
+To the second objection: a continuous bijection becomes a homeomorphism only after inverse continuity or a theorem such as compact-to-Hausdorff supplies it.

@@ -4,8 +4,8 @@
     "problem": "Give the full endpoint-quotient proof for `S^1`.",
     "setup": "Use quotient and compact-Hausdorff.",
     "steps": [
-      "Build `h(t)=exp(2 pi i t)`.",
-      "Factor through `[0,1]/{0~1}`.",
+      "Build the upstairs map `h(t)=exp(2 pi i t)` and check it identifies exactly the glued endpoints.",
+      "Use representative independence to factor through `[0,1]/{0~1}` as a continuous induced map.",
       "Prove the induced map is bijective, note the quotient domain is compact and `S^1` is Hausdorff, then use compact-to-Hausdorff."
     ],
     "answer": "The quotient is `S^1`.",
@@ -16,8 +16,8 @@
     "problem": "Show square edge quotient is `S^1 x S^1`.",
     "setup": "Use exponentials in both coordinates.",
     "steps": [
-      "Map `(x,y)` to `(exp(2 pi i x), exp(2 pi i y))`.",
-      "Check edge identifications.",
+      "Map `(x,y)` to `(exp(2 pi i x), exp(2 pi i y))` in the product of circles.",
+      "Check horizontal and vertical edge identifications so the map is constant on quotient fibers.",
       "Factor through the quotient, prove bijectivity, and use compact-Hausdorff to get a homeomorphism."
     ],
     "answer": "The quotient is the torus.",
@@ -28,9 +28,9 @@
     "problem": "Prove `R^2` is not homeomorphic to `R^2-{0}`.",
     "setup": "Use `pi_1`.",
     "steps": [
-      "`R^2` is contractible.",
-      "`R^2-{0}` retracts to `S^1`.",
-      "Their fundamental groups differ."
+      "`R^2` is contractible, so its fundamental group is trivial.",
+      "`R^2-{0}` deformation retracts to `S^1`, whose fundamental group is `Z`.",
+      "A homeomorphism would preserve fundamental groups, so the differing groups obstruct homeomorphism."
     ],
     "answer": "They are not homeomorphic.",
     "check": "Invariant obstruction wins."

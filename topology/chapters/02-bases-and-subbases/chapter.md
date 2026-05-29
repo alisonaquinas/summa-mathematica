@@ -126,17 +126,18 @@ Topology comparison is usually a basis refinement problem. To prove one topology
 
 ## Common Failure Mode
 
-The common failure is using a familiar theorem before its hypotheses have been checked. Repair it by naming the topology or construction, stating the exact theorem, and verifying each hypothesis before drawing the conclusion.
+The common failure is treating a basis as a list of all open sets. Repair it by using cover and local-refinement tests, then taking arbitrary unions.
 
 ## Practice Directions
 
-- Do the routine definition check first.
-- Then prove one theorem using only the chapter hypotheses.
-- Then build or diagnose a counterexample.
-- Finish with the synthesis exercise, where at least two chapters interact.
+- Verify the basis cover condition.
+- Refine overlaps at a chosen point.
+- For subbases, form finite intersections before arbitrary unions.
+- Compare topologies by local refinement.
+- Use rational intervals and lower-limit intervals as contrast cases.
 
 ## Replies
 
-To the first objection: the familiar shortcut is valid only under its stated hypotheses.
+To the first objection: a basis is smaller data that generates opens by unions.
 
-To the second objection: the stronger conclusion needs extra structure; topology keeps those requirements explicit.
+To the second objection: a subbasis is one level earlier; finite intersections create the basis.

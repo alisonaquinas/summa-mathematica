@@ -82,6 +82,10 @@ Endpoint gluing is the template. The map `h(t)=exp(2 pi i t)` on `[0,1]` is cont
 
 Surface examples use the same checks: square edge identifications give a torus, a reversed pair gives a Mobius strip, and antipodal points on `S^n` give projective space. Always check representative independence before applying the universal property.
 
+A quotient proof has four checkpoints. First, name the projection `q:X->X/~` and describe its fibers. Second, when testing a subset downstairs, pull it back to a saturated subset upstairs. Third, when defining a map out of the quotient, prove the proposed upstairs formula is constant on each fiber. Fourth, if the target is Hausdorff and the quotient is compact, use compact-Hausdorff recognition only after proving the induced map is bijective.
+
+For orbit spaces, the fibers are orbits. If a group `G` acts on `X`, a formula descends to `X/G` exactly when it has the same value on `x` and `g x` for every `g in G`. For square-edge surfaces, representative independence is an edge check: opposite horizontal edges must receive the same first circle coordinate and opposite vertical edges the same second circle coordinate. These checks are not decoration; they are what makes the downstairs map exist.
+
 ### Theorem Tools
 
 > [!thm] Quotient Universal Property {#thm:topology-quotient-universal-property}
@@ -138,17 +142,18 @@ Surface examples use the same checks: square edge identifications give a torus, 
 
 ## Common Failure Mode
 
-The common failure is using a familiar theorem before its hypotheses have been checked. Repair it by naming the topology or construction, stating the exact theorem, and verifying each hypothesis before drawing the conclusion.
+The common failure is writing a formula on equivalence classes before proving it is independent of representative. Repair it by checking every nontrivial fiber of the quotient projection.
 
 ## Practice Directions
 
-- Do the routine definition check first.
-- Then prove one theorem using only the chapter hypotheses.
-- Then build or diagnose a counterexample.
-- Finish with the synthesis exercise, where at least two chapters interact.
+- Name the quotient projection and its fibers.
+- Mark which upstairs subsets are saturated.
+- For induced maps, prove representative independence before continuity.
+- Use the quotient universal property by pulling opens back upstairs.
+- Use compact-Hausdorff recognition only after proving bijectivity.
 
 ## Replies
 
-To the first objection: the familiar shortcut is valid only under its stated hypotheses.
+To the first objection: the set of classes is only half the quotient; the topology is defined by saturated preimages.
 
-To the second objection: the stronger conclusion needs extra structure; topology keeps those requirements explicit.
+To the second objection: quotient maps need not be open or closed unless extra hypotheses are supplied.

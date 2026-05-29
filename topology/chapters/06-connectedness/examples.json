@@ -4,9 +4,9 @@
     "problem": "Prove continuous images preserve connectedness.",
     "setup": "Assume a separation of the image.",
     "steps": [
-      "Pull the separated pieces back.",
-      "The preimages are nonempty disjoint open sets.",
-      "They cover the domain."
+      "Assume the image has a separation by two nonempty relatively open pieces.",
+      "Pull those pieces back along the continuous map to get disjoint open subsets of the domain.",
+      "Surjectivity onto the image makes the preimages nonempty and covering, contradicting connectedness of the domain."
     ],
     "answer": "This contradicts connectedness.",
     "check": "This is an invariant proof."
@@ -16,9 +16,9 @@
     "problem": "Show `(0,1) union (1,2)` is disconnected.",
     "setup": "Use subspace opens.",
     "steps": [
-      "The two intervals are open in the subspace.",
-      "They are disjoint and nonempty.",
-      "They cover the subspace."
+      "The pieces `(0,1)` and `(1,2)` are open in the subspace topology on their union.",
+      "They are nonempty and disjoint, so neither piece can be ignored.",
+      "They cover the whole subspace, giving a separation and proving disconnectedness."
     ],
     "answer": "The space is disconnected.",
     "check": "The missing point creates the split."
@@ -28,9 +28,9 @@
     "problem": "Show a union of connected subspaces sharing one point is connected.",
     "setup": "Use contradiction.",
     "steps": [
-      "Put the common point in one side of a supposed separation.",
-      "Each connected subspace must lie wholly on that side.",
-      "The other side is empty."
+      "Assume the union has a separation and put the common point in one side.",
+      "Each connected subspace meets that side, so connectedness forces each subspace to lie wholly there.",
+      "Every point of the union lies in one of the connected subspaces, leaving the other side empty."
     ],
     "answer": "The union is connected.",
     "check": "This proves many glued examples."

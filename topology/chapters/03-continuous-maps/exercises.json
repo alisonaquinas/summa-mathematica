@@ -50,12 +50,12 @@
     {
       "anchor": "sol:topology-continuous-maps-2",
       "exercise_anchor": "exr:topology-continuous-maps-2",
-      "solution": "Use complements and `f^{-1}(Y-C)=X-f^{-1}(C)`."
+      "solution": "If `f` is continuous and `C` is closed in `Y`, then `Y-C` is open, so `f^{-1}(Y-C)` is open in `X`. Since `f^{-1}(Y-C)=X-f^{-1}(C)`, the set `f^{-1}(C)` is closed. Conversely, if inverse images of closed sets are closed and `V` is open in `Y`, then `Y-V` is closed; its preimage is closed, so `f^{-1}(V)` is open."
     },
     {
       "anchor": "sol:topology-continuous-maps-3",
       "exercise_anchor": "exr:topology-continuous-maps-3",
-      "solution": "Every target open is a union of basis elements; inverse images turn that into a union of open preimages."
+      "solution": "Assume inverse images of target basis elements are open. If `V` is open in `Y`, write `V` as a union of basis elements `B_a`. Then `f^{-1}(V)=union_a f^{-1}(B_a)`, a union of open sets in `X`. Thus all target opens pull back to opens."
     },
     {
       "anchor": "sol:topology-continuous-maps-4",
@@ -65,7 +65,7 @@
     {
       "anchor": "sol:topology-continuous-maps-5",
       "exercise_anchor": "exr:topology-continuous-maps-5",
-      "solution": "Define `g(q(x))=h(x)`. Fiber-constancy gives well-definedness; quotient property gives continuity."
+      "solution": "Let `q:X->Q` be the quotient map. Define `g(q(x))=h(x)`. If `q(x)=q(x')`, fiber-constancy gives `h(x)=h(x')`, so `g` is well-defined. For an open `V subset Y`, `q^{-1}(g^{-1}(V))=h^{-1}(V)`, which is open because `h` is continuous. Since `q` is quotient, `g^{-1}(V)` is open in `Q`, so `g` is continuous."
     }
   ]
 }

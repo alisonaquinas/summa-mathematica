@@ -84,6 +84,8 @@ Products preserve many structures with precise scope. Arbitrary products preserv
 
 Product diagrams help: a cylinder in `X_1 x X_2 x X_3 x ...` is a box drawn only in finitely many coordinate windows, with all other axes shaded as "free." The box topology instead demands a window in every coordinate, which is why it is too fine for the coordinate mapping theorem.
 
+Preservation proofs should be separated. For Hausdorffness, two unequal tuples differ in some coordinate; disjoint neighborhoods in that coordinate pull back to disjoint cylinders. For path-connectedness, choose coordinate paths and assemble them by the product mapping theorem. For connectedness of `X x Y`, use the slices `{x} x Y` and `X x {y}` to tie all points to a common connected cross; then use induction for finite products. For compactness of `X x Y`, the tube lemma says that if an open set contains `{x0} x Y` with `Y` compact, then a neighborhood `N` of `x0` satisfies `N x Y` inside that open set. This gives a finite-subcover proof for two compact factors. Arbitrary compact products need Tychonoff and only in the product topology.
+
 ### Theorem Tools
 
 > [!thm] Product Mapping Theorem {#thm:topology-product-mapping}
@@ -140,17 +142,18 @@ Product diagrams help: a cylinder in `X_1 x X_2 x X_3 x ...` is a box drawn only
 
 ## Common Failure Mode
 
-The common failure is using a familiar theorem before its hypotheses have been checked. Repair it by naming the topology or construction, stating the exact theorem, and verifying each hypothesis before drawing the conclusion.
+The common failure is treating infinite product neighborhoods like boxes. Repair it by naming the index set and writing which coordinates are restricted. Product basics restrict finitely many coordinates.
 
 ## Practice Directions
 
-- Do the routine definition check first.
-- Then prove one theorem using only the chapter hypotheses.
-- Then build or diagnose a counterexample.
-- Finish with the synthesis exercise, where at least two chapters interact.
+- Describe one basic cylinder before using any theorem.
+- Use projection subbasis sets for continuity.
+- Prove one finite preservation theorem by slices or tube lemma.
+- State when Tychonoff is being invoked.
+- Diagnose one box-open set that is not product-open.
 
 ## Replies
 
-To the first objection: the familiar shortcut is valid only under its stated hypotheses.
+To the first objection: boxes are legitimate for the box topology, but they are not the default product topology in infinite products.
 
-To the second objection: the stronger conclusion needs extra structure; topology keeps those requirements explicit.
+To the second objection: finite and arbitrary products share some theorems, but compactness and basis behavior require separate scope checks.

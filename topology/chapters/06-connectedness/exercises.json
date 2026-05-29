@@ -45,27 +45,27 @@
     {
       "anchor": "sol:topology-connectedness-1",
       "exercise_anchor": "exr:topology-connectedness-1",
-      "solution": "Use `{0}` and `[1,2]`; both are subspace-open and cover."
+      "solution": "In the subspace `X={0} union [1,2]`, the sets `{0}=X cap (-1/2,1/2)` and `[1,2]=X cap (1/2,3)` are open in `X`. They are nonempty, disjoint, and cover `X`, so they form a separation."
     },
     {
       "anchor": "sol:topology-connectedness-2",
       "exercise_anchor": "exr:topology-connectedness-2",
-      "solution": "A separation would split the connected image of a path joining points in different sides."
+      "solution": "Assume a path-connected space has a separation `X=U union V`. Pick `u in U` and `v in V`. A path from `u` to `v` has connected image because `[0,1]` is connected, but that image is split by `U` and `V` into two nonempty separated pieces. Contradiction."
     },
     {
       "anchor": "sol:topology-connectedness-3",
       "exercise_anchor": "exr:topology-connectedness-3",
-      "solution": "A missing between-point gives a left and right separation."
+      "solution": "Let `A subset R` be connected and contain `a<c<b` with `a,b in A` but `c notin A`. Then `A cap (-infty,c)` and `A cap (c,infty)` are nonempty disjoint open subsets in the subspace topology on `A` and cover `A`. This separates `A`, contradicting connectedness."
     },
     {
       "anchor": "sol:topology-connectedness-4",
       "exercise_anchor": "exr:topology-connectedness-4",
-      "solution": "The closure of the topologist's sine curve is connected but not path-connected."
+      "solution": "Use the closure of the topologist's sine curve. It is connected because the graph piece is connected and its closure remains connected, but it is not path-connected: no path can start on the vertical limiting segment and enter the oscillating graph without violating continuity at the limiting edge."
     },
     {
       "anchor": "sol:topology-connectedness-5",
       "exercise_anchor": "exr:topology-connectedness-5",
-      "solution": "`[0,1]` is connected, quotients are continuous images, and endpoint gluing is `S^1`."
+      "solution": "`[0,1]` is connected. The endpoint quotient map `[0,1]->[0,1]/{0~1}` is continuous and surjective, so the quotient is connected as a continuous image. The endpoint quotient is homeomorphic to `S^1`, hence `S^1` is connected."
     }
   ]
 }

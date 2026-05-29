@@ -19,4 +19,5 @@
   - `ex:compact-hausdorff-homeomorphism`
   - `ex:noncompact-open-cover`
 - Exercises: concrete routine, conceptual, proof, counterexample/error-diagnosis, and synthesis tasks with solutions.
+- 2026-05-28 remediation: compactness routing distinguishes open-cover, local, sequential, limit-point, tube-lemma, and Tychonoff uses.
 - Source stance: clean-room prose with named boundary-source scope checks.

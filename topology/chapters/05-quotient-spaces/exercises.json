@@ -45,27 +45,27 @@
     {
       "anchor": "sol:topology-quotient-spaces-1",
       "exercise_anchor": "exr:topology-quotient-spaces-1",
-      "solution": "Use complements: `q^{-1}(Q-V)=X-q^{-1}(V)`."
+      "solution": "A subset `C subset Q` is closed iff `Q-C` is open. By the quotient definition, `Q-C` is open iff `q^{-1}(Q-C)` is open in `X`. But `q^{-1}(Q-C)=X-q^{-1}(C)`, so this is equivalent to `q^{-1}(C)` being closed in `X`."
     },
     {
       "anchor": "sol:topology-quotient-spaces-2",
       "exercise_anchor": "exr:topology-quotient-spaces-2",
-      "solution": "`{0,1}` is saturated. The other two contain only part of the endpoint class."
+      "solution": "The only non-singleton fiber is `{0,1}`. A saturated set must contain both endpoints or neither endpoint. Thus `{0,1}` is saturated. `[0,1/2)` contains `0` but not `1`, and `{0}` contains only part of the endpoint fiber, so both fail."
     },
     {
       "anchor": "sol:topology-quotient-spaces-3",
       "exercise_anchor": "exr:topology-quotient-spaces-3",
-      "solution": "Yes, because `h(0)=h(1)=0`."
+      "solution": "Yes. For endpoint gluing, the only representative-independence issue is the class `{0,1}`. Since `h(0)=0=h(1)`, the formula is constant on quotient fibers. Therefore it induces `g([t])=t(1-t)`, and continuity follows from the quotient universal property because `h` is continuous."
     },
     {
       "anchor": "sol:topology-quotient-spaces-4",
       "exercise_anchor": "exr:topology-quotient-spaces-4",
-      "solution": "`[0]=[1]`, but the formula gives different values."
+      "solution": "The class `[0]` equals `[1]` in the endpoint quotient. A function on classes must assign one value to that class, but the proposed formula gives `0` from representative `0` and `1` from representative `1`. It is not representative-independent, so it is not well-defined."
     },
     {
       "anchor": "sol:topology-quotient-spaces-5",
       "exercise_anchor": "exr:topology-quotient-spaces-5",
-      "solution": "Identify opposite edges and use `(x,y) |-> (exp(2 pi i x), exp(2 pi i y))`; compact-Hausdorff gives a homeomorphism after bijectivity."
+      "solution": "Identify `(0,y)~(1,y)` and `(x,0)~(x,1)`. The map `(x,y) |-> (exp(2 pi i x), exp(2 pi i y))` is continuous and constant on those edge classes, so it descends to the quotient. The induced map is bijective onto `S^1 x S^1`; the quotient is compact as an image of the square, and `S^1 x S^1` is Hausdorff, so compact-Hausdorff recognition makes it a homeomorphism."
     }
   ]
 }

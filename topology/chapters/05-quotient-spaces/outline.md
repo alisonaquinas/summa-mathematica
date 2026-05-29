@@ -18,4 +18,5 @@
   - `ex:saturated-interval`
   - `ex:projective-line`
 - Exercises: concrete routine, conceptual, proof, counterexample/error-diagnosis, and synthesis tasks with solutions.
+- 2026-05-28 remediation: quotient examples and solutions emphasize fibers, saturated preimages, induced maps, orbit descent, and compact-Hausdorff order.
 - Source stance: clean-room prose with named boundary-source scope checks.

@@ -4,9 +4,9 @@
     "problem": "Compute `pi_1(S^1,1)`.",
     "setup": "Use the exponential covering.",
     "steps": [
-      "Lift based loops to paths starting at `0`.",
-      "The endpoint is an integer.",
-      "Homotopy lifting keeps the endpoint fixed, concatenation adds endpoints, and every integer endpoint is realized by `t |-> exp(2 pi i n t)`."
+      "Lift each based loop through `p(s)=exp(2 pi i s)` to a path starting at `0`.",
+      "Because the loop returns to `1`, the lifted endpoint lies in the fiber `p^{-1}(1)=Z`.",
+      "Homotopy lifting keeps this endpoint fixed, concatenation adds endpoints, and `t |-> exp(2 pi i n t)` realizes endpoint `n`."
     ],
     "answer": "`pi_1(S^1,1) cong Z`.",
     "check": "This is the standard first computation."
@@ -16,9 +16,9 @@
     "problem": "Compute `pi_1(R^2-{0})`.",
     "setup": "Use radial deformation retract.",
     "steps": [
-      "Retract to `S^1`.",
-      "Deformation retracts preserve `pi_1`.",
-      "`pi_1(S^1)=Z`."
+      "Use radial normalization to deformation retract `R^2-{0}` onto the unit circle.",
+      "The inclusion and retraction are homotopy inverses, so they induce isomorphic fundamental groups.",
+      "Since `pi_1(S^1)` is `Z`, the punctured plane has fundamental group `Z`."
     ],
     "answer": "`pi_1(R^2-{0}) cong Z`.",
     "check": "The generator winds once around the hole."
@@ -28,9 +28,9 @@
     "problem": "Compute `pi_1(S^1 vee S^1)`.",
     "setup": "Use van Kampen.",
     "steps": [
-      "Each circle contributes one generator.",
-      "The overlap is contractible.",
-      "Van Kampen gives the free product of two copies of `Z` because the overlap contributes no relation."
+      "Choose open neighborhoods of the two circle arms that are path-connected and contain the wedge point.",
+      "Their intersection is path-connected and contractible, so its fundamental group contributes no nontrivial relation.",
+      "Van Kampen gives the free product of two copies of `Z`, the free group on two generators."
     ],
     "answer": "The group is `F_2`.",
     "check": "It is nonabelian."

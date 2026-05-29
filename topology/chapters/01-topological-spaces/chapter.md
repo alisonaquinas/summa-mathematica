@@ -134,17 +134,18 @@ Closure and interior are the first reusable proof tools. To prove `x in cl(A)`, 
 
 ## Common Failure Mode
 
-The common failure is using a familiar theorem before its hypotheses have been checked. Repair it by naming the topology or construction, stating the exact theorem, and verifying each hypothesis before drawing the conclusion.
+The common failure is importing metric intuition before a topology has been named. Repair it by listing the open sets or the rule that generates them.
 
 ## Practice Directions
 
-- Do the routine definition check first.
-- Then prove one theorem using only the chapter hypotheses.
-- Then build or diagnose a counterexample.
-- Finish with the synthesis exercise, where at least two chapters interact.
+- Check the topology axioms directly.
+- Compute closed sets by complements.
+- Compute closure as the smallest closed superset.
+- Compute interior as the largest open subset.
+- Use Sierpinski and cofinite spaces to break metric habits.
 
 ## Replies
 
-To the first objection: the familiar shortcut is valid only under its stated hypotheses.
+To the first objection: open and closed are relative to the chosen topology.
 
-To the second objection: the stronger conclusion needs extra structure; topology keeps those requirements explicit.
+To the second objection: a set can be open, closed, both, or neither; complements control closedness.

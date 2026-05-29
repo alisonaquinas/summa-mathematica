@@ -96,7 +96,7 @@ Boundary routing: if the problem asks for Cauchy sequences, completeness, total 
 > [!thm] Balls Form Basis {#thm:topology-balls-basis}
 > Open balls form a basis for the metric topology.
 > [!proof]
-> Use triangle inequality to refine overlaps by smaller balls.
+> If `x` lies in two balls, measure the positive distance from `x` to each ball boundary and choose a radius smaller than both margins. The triangle inequality keeps that smaller ball inside the overlap.
 
 > [!thm] Metric Spaces First Countable {#thm:topology-metric-first-countable}
 > Balls of radius `1/n` form a countable local basis at each point.
@@ -152,17 +152,18 @@ Boundary routing: if the problem asks for Cauchy sequences, completeness, total 
 
 ## Common Failure Mode
 
-The common failure is using a familiar theorem before its hypotheses have been checked. Repair it by naming the topology or construction, stating the exact theorem, and verifying each hypothesis before drawing the conclusion.
+The common failure is calling every metric fact topological. Repair it by asking whether the claim survives replacing `d` by a topologically equivalent metric.
 
 ## Practice Directions
 
-- Do the routine definition check first.
-- Then prove one theorem using only the chapter hypotheses.
-- Then build or diagnose a counterexample.
-- Finish with the synthesis exercise, where at least two chapters interact.
+- Prove metric balls form a basis from triangle inequality.
+- Compare equivalent metrics with smaller local balls in both directions.
+- Use first countability for sequence closure only in metric or first-countable spaces.
+- Route completeness, Cauchy behavior, total boundedness, and uniform continuity away from pure topology.
+- For products, compare product rectangles with max-metric balls.
 
 ## Replies
 
-To the first objection: the familiar shortcut is valid only under its stated hypotheses.
+To the first objection: the topology remembers open sets, not distances themselves.
 
-To the second objection: the stronger conclusion needs extra structure; topology keeps those requirements explicit.
+To the second objection: sequences work well in metric spaces because metrics are first countable; arbitrary spaces may need stronger tools.

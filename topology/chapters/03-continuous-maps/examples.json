@@ -4,9 +4,9 @@
     "problem": "Classify continuous maps `f:X->S` where `S` is Sierpinski.",
     "setup": "Only `{1}` is nontrivial open.",
     "steps": [
-      "Continuity requires `f^{-1}({1})` open.",
-      "Other inverse images are automatic.",
-      "Thus maps correspond to open subsets of `X`."
+      "Continuity only needs checking on the nontrivial Sierpinski open set `{1}`.",
+      "The preimage `f^{-1}({1})` must be open in `X`, while preimages of `emptyset` and `S` are automatic.",
+      "Thus a continuous map to Sierpinski is exactly the same data as an open subset of `X`."
     ],
     "answer": "`f` is continuous iff the set where `f=1` is open.",
     "check": "This is inverse-image continuity in finite form."
@@ -16,9 +16,9 @@
     "problem": "Show the identity from discrete infinite `X` to cofinite `X` is continuous but not a homeomorphism.",
     "setup": "Every cofinite-open set is discrete-open.",
     "steps": [
-      "The identity is bijective.",
-      "Preimages of cofinite opens are open in the discrete domain.",
-      "The inverse would require singletons to be cofinite-open, false for infinite `X`."
+      "The identity map is bijective because the underlying set is unchanged.",
+      "It is continuous from discrete to cofinite because every preimage of a cofinite-open set is open in the discrete domain.",
+      "Its inverse would require discrete-open singletons to be cofinite-open, which is false for infinite `X`."
     ],
     "answer": "Continuous bijection does not imply homeomorphism.",
     "check": "The inverse continuity fails."
@@ -28,9 +28,9 @@
     "problem": "Show `F:R->R^2`, `F(t)=(t,t^2)`, is continuous.",
     "setup": "Use coordinate continuity.",
     "steps": [
-      "The first coordinate is continuous.",
-      "The second coordinate is continuous.",
-      "The product mapping theorem applies."
+      "The first coordinate map `t |-> t` is continuous as a usual real map.",
+      "The second coordinate map `t |-> t^2` is continuous as a polynomial.",
+      "Since both coordinate composites are continuous, the product mapping theorem gives continuity into `R^2`."
     ],
     "answer": "`F` is continuous.",
     "check": "No arbitrary open subset of `R^2` needed direct checking."

@@ -19,4 +19,5 @@
   - `ex:punctured-plane-pi-one`
   - `ex:wedge-two-circles`
 - Exercises: concrete routine, conceptual, proof, counterexample/error-diagnosis, and synthesis tasks with solutions.
+- 2026-05-28 remediation: circle, retract, basepoint, and van Kampen computations now require explicit theorem-route checks.
 - Source stance: clean-room prose with named boundary-source scope checks.

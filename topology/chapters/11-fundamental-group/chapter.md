@@ -152,17 +152,18 @@ Deformation retracts transfer the computation. The punctured plane retracts radi
 
 ## Common Failure Mode
 
-The common failure is using a familiar theorem before its hypotheses have been checked. Repair it by naming the topology or construction, stating the exact theorem, and verifying each hypothesis before drawing the conclusion.
+The common failure is naming `pi_1(S^1)=Z` without explaining the computation. Repair it by lifting loops, recording integer endpoints, proving endpoint invariance, and checking concatenation adds endpoints.
 
 ## Practice Directions
 
-- Do the routine definition check first.
-- Then prove one theorem using only the chapter hypotheses.
-- Then build or diagnose a counterexample.
-- Finish with the synthesis exercise, where at least two chapters interact.
+- Fix the basepoint before writing `pi_1`.
+- Distinguish raw loops from path-homotopy classes.
+- For `S^1`, use the exponential covering and integer endpoints.
+- For retract examples, state the deformation retract.
+- For van Kampen, verify the two open sets, their connected overlap, and the shared basepoint before reading generators and relations.
 
 ## Replies
 
-To the first objection: the familiar shortcut is valid only under its stated hypotheses.
+To the first objection: concatenation is strictly associative only after passing to homotopy classes up to the standard reparametrization homotopy.
 
-To the second objection: the stronger conclusion needs extra structure; topology keeps those requirements explicit.
+To the second objection: the circle computation is a lifting argument, not just a theorem label.

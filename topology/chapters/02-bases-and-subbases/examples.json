@@ -4,9 +4,9 @@
     "problem": "Show rational open intervals form a basis for usual `R`.",
     "setup": "Use density of rational numbers.",
     "steps": [
-      "Rational intervals cover `R`.",
-      "Inside an overlap around `x`, choose rational endpoints still inside the overlap.",
-      "That rational interval refines the overlap."
+      "Every real point lies in some rational interval because rational endpoints can be chosen on both sides.",
+      "Inside an overlap around `x`, choose rational endpoints still inside the overlap using density of rationals.",
+      "That rational interval contains `x` and refines the overlap, so the local basis condition holds."
     ],
     "answer": "They form a basis for usual `R`.",
     "check": "The same topology can have a countable basis."
@@ -16,9 +16,9 @@
     "problem": "Let `S={{1}}` on `{0,1}`. Compute the subbasis-generated topology.",
     "setup": "Finite intersections include `X` and `{1}`.",
     "steps": [
-      "The generated basis is `{X,{1}}`.",
-      "Arbitrary unions give `emptyset`, `{1}`, and `X`.",
-      "No other subset appears."
+      "Finite intersections of subbasis elements give `X` from the empty intersection and `{1}` from the one listed set.",
+      "Arbitrary unions of those basis elements give `emptyset`, `{1}`, and `X`.",
+      "No other subset appears because every generated open must be a union of these two basis elements."
     ],
     "answer": "The topology is `{emptyset,{1},X}`.",
     "check": "The empty union and empty finite intersection both matter."
@@ -28,9 +28,9 @@
     "problem": "Show the lower-limit topology is finer than usual `R`.",
     "setup": "Compare usual intervals with `[a,b)` intervals.",
     "steps": [
-      "Take `x in (c,d)`.",
-      "Choose `e` with `x<e<d`.",
-      "`[x,e)` is lower-limit basic and lies in `(c,d)`."
+      "Take any point `x` in a usual basic interval `(c,d)`.",
+      "Choose `e` with `x<e<d`, so the half-open interval `[x,e)` is lower-limit basic.",
+      "`[x,e)` contains `x` and lies in `(c,d)`, proving local refinement of usual opens."
     ],
     "answer": "The lower-limit topology is finer.",
     "check": "Strictness follows since `[0,1)` is not usual-open."

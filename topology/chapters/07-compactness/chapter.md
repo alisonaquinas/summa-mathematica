@@ -93,6 +93,8 @@ Local compactness is also convention-sensitive. Some texts ask for a compact nei
 
 Finite product compactness is elementary; arbitrary product compactness is Tychonoff and belongs to product topology. A compactness proof should name whether it is extracting a finite subcover directly, passing compactness through a continuous map, using Hausdorff closedness, or invoking a product theorem.
 
+Use examples to route the theorem. `(0,1)` is locally compact in the usual topology because each point has a small open interval with compact closed interval closure inside `(0,1)`, but it is not compact because the cover `(1/n,1)` has no finite subcover. In a metric compactness problem, sequences may be allowed after the metric theorem is known; in a general quotient or product problem, return to open covers or named compactness transfer.
+
 ### Theorem Tools
 
 > [!thm] Closed Subset Compact {#thm:topology-closed-subset-compact}
@@ -154,17 +156,18 @@ Finite product compactness is elementary; arbitrary product compactness is Tycho
 
 ## Common Failure Mode
 
-The common failure is using a familiar theorem before its hypotheses have been checked. Repair it by naming the topology or construction, stating the exact theorem, and verifying each hypothesis before drawing the conclusion.
+The common failure is replacing the open-cover definition by a sequence rule in a nonmetric space. Repair it by proving compactness from covers unless a metric theorem has been explicitly established.
 
 ## Practice Directions
 
-- Do the routine definition check first.
-- Then prove one theorem using only the chapter hypotheses.
-- Then build or diagnose a counterexample.
-- Finish with the synthesis exercise, where at least two chapters interact.
+- Start every compactness proof with an arbitrary open cover.
+- Use complements only after naming closedness and ambient compactness.
+- For compact-Hausdorff recognition, prove compact domain and Hausdorff target.
+- State the local compactness convention being used.
+- Treat sequential and limit-point compactness as metric/extra-hypothesis tools, not defaults.
 
 ## Replies
 
-To the first objection: the familiar shortcut is valid only under its stated hypotheses.
+To the first objection: finite subcovers are the definition here; sequences are a later metric route.
 
-To the second objection: the stronger conclusion needs extra structure; topology keeps those requirements explicit.
+To the second objection: Tychonoff is powerful but applies to product topology on compact factors, not to arbitrary box products.

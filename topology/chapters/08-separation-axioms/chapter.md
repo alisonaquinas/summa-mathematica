@@ -99,6 +99,8 @@ Convention table:
 
 Countability controls how much topology is captured by countable data. Metric spaces are first countable. Second countability implies Lindelof and supports many metrization theorems when paired with separation hypotheses.
 
+When using advanced separation tools, state the input and output. Urysohn starts with disjoint closed sets `A` and `B` in a normal space and returns a continuous function with value `0` on `A` and `1` on `B`. Tietze starts with a closed subspace and a bounded continuous real-valued function on it, then extends the function to the whole normal space. These theorems are applications of normality, not replacements for proving normality.
+
 ### Theorem Tools
 
 > [!thm] Separation Hierarchy {#thm:topology-separation-hierarchy}
@@ -160,17 +162,18 @@ Countability controls how much topology is captured by countable data. Metric sp
 
 ## Common Failure Mode
 
-The common failure is using a familiar theorem before its hypotheses have been checked. Repair it by naming the topology or construction, stating the exact theorem, and verifying each hypothesis before drawing the conclusion.
+The common failure is mixing convention-dependent labels. Repair it by saying whether `T3` means regular plus `T1` and whether `T4` means normal plus `T1`.
 
 ## Practice Directions
 
-- Do the routine definition check first.
-- Then prove one theorem using only the chapter hypotheses.
-- Then build or diagnose a counterexample.
-- Finish with the synthesis exercise, where at least two chapters interact.
+- Translate numbered axioms into point/closed-set separation conditions.
+- Prove one implication in the hierarchy.
+- Give one counterexample blocking a converse.
+- Use a countable basis to extract a countable subcover.
+- Invoke Urysohn or Tietze only after normality and closed-set hypotheses are present.
 
 ## Replies
 
-To the first objection: the familiar shortcut is valid only under its stated hypotheses.
+To the first objection: Hausdorff is not the whole hierarchy; weaker and stronger separation properties answer different problems.
 
-To the second objection: the stronger conclusion needs extra structure; topology keeps those requirements explicit.
+To the second objection: normal-space theorems need normality, not merely Hausdorffness.

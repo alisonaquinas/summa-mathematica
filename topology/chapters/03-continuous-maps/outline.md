@@ -18,4 +18,5 @@
   - `ex:continuous-bijection-not-homeomorphism`
   - `ex:product-continuity-test`
 - Exercises: concrete routine, conceptual, proof, counterexample/error-diagnosis, and synthesis tasks with solutions.
+- 2026-05-28 remediation: quotient-factor and product-continuity routes now require explicit hypothesis checks.
 - Source stance: clean-room prose with named boundary-source scope checks.

@@ -18,4 +18,5 @@
   - `ex:interval-connected-test`
   - `ex:union-with-common-point`
 - Exercises: concrete routine, conceptual, proof, counterexample/error-diagnosis, and synthesis tasks with solutions.
+- 2026-05-28 remediation: component, path-component, local-connectedness, and sine-curve contrast material is now explicit.
 - Source stance: clean-room prose with named boundary-source scope checks.

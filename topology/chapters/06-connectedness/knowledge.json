@@ -66,6 +66,11 @@
       "deps": []
     }
   ],
+  "dependencies": [
+    "01-topological-spaces",
+    "03-continuous-maps",
+    "05-quotient-spaces"
+  ],
   "exports": [
     "def:topology-connectedness",
     "def:topology-separation",

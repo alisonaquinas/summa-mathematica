@@ -19,4 +19,5 @@
   - `ex:bounded-equivalent-metric`
   - `ex:product-max-metric`
 - Exercises: concrete routine, conceptual, proof, counterexample/error-diagnosis, and synthesis tasks with solutions.
+- 2026-05-28 remediation: boundary routing separates topological ball-basis claims from metric completeness and uniform data.
 - Source stance: clean-room prose with named boundary-source scope checks.

@@ -27,7 +27,7 @@
 | Actions and representations | `def:representation-as-action`, `ex:galois-root-action-synthesis`, Exercise 4 | Dummit-Foote Part I Ch. 4 and Part IV Ch. 14; Judson Ch. 23; Pinter Ch. 32 | Chapter treats a group action as a homomorphism to a symmetric group and uses the Galois action on roots as the capstone representation example. |
 | Universal-property synthesis | `thm:synthesis-verification-test`, `ex:quotient-field-module-universal`, `ex:pid-module-presentation-synthesis`, Exercises 2, 3, and 5 | Dummit-Foote Appendix II, Part II Ch. 7, and Part III Ch. 10; Judson Ch. 10-11; Pinter Ch. 15-20 and Ch. 28 | Chapter requires existence and uniqueness of induced maps or direct well-definedness after quotienting. |
 | Polynomial quotient `K[x]/(f)` | `ex:quotient-field-module-universal`, Exercise 1, Exercise 3 | Judson Ch. 17 and Ch. 21; Dummit-Foote Part II Ch. 7 and Part IV Ch. 13; Pinter Ch. 23-28 | Example uses `Q[x]/(x^2-3)` and exercises use `F_3[x]/(x^2+1)` and the minimal-polynomial quotient theorem. |
-| Galois group action on roots | `ex:galois-root-action-synthesis`, Exercise 4 | Judson Ch. 23; Dummit-Foote Part IV Ch. 14; Pinter Ch. 31-32 | Chapter uses the splitting field of `x^3-2`; exercise changes the polynomial to `x^3-5`. |
+| Galois group action on roots | `ex:galois-root-action-synthesis`, Exercise 4 | Judson Ch. 23; Dummit-Foote Part IV Ch. 14; Pinter Ch. 31-32 | Chapter uses the splitting field of `x^3-2`; exercise changes the polynomial to `x^3-5`. The Exercise 4 solution now gives the full capstone chain: Eisenstein irreducibility, degree count, generating automorphisms, faithful root action, subgroup index, and fixed field. |
 | Modules over PIDs | `ex:pid-module-presentation-synthesis`, Exercise 5 | Dummit-Foote Part III Ch. 10-12; Pinter Ch. 28 | Chapter uses a `Z`-module presentation, Smith normal form, invariant factors, and quotient factorization. |
 | Capstone exercises and complete solutions | `exercises.json`; chapter Capstone Exercises and Complete Solutions sections | Original exercises derived from chapter anchors and examples | Exercise set covers routine, conceptual, proof, synthesis, and error-diagnosis work and each exercise has a solution anchor. |
 
@@ -37,5 +37,6 @@
   08, 09, 10, 12, 13, and 14.
 - Knowledge-graph dependencies mirror the same earlier-chapter anchors plus
   local synthesis anchors.
-- No sidecar figure is required. The integrated map table and worked examples
-  supply the deterministic display needed by this synthesis chapter.
+- No sidecar figure is required. The integrated map table, worked examples,
+  and expanded cubic-Galois capstone solution supply the deterministic display
+  needed by this synthesis chapter.

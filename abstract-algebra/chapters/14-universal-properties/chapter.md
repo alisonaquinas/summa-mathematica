@@ -243,6 +243,21 @@ universal property is different: coproducts control maps out, not maps in.
 In `Grp`, the coproduct is the free product $G*H$
 [cite: dummit-foote-abstract-algebra Part I Ch. 6].
 
+The product/coproduct distinction is a direction test:
+$$
+\begin{array}{c|c}
+\text{Product} & \text{Coproduct}\\ \hline
+X\xrightarrow{\ \langle f,g\rangle\ }A\times B
+\xrightarrow{\ \pi_A,\pi_B\ }A,B
+&
+A,B\xrightarrow{\ \iota_A,\iota_B\ }A\amalg B
+\xrightarrow{\ [f,g]\ }X\\
+\text{one map into the product} & \text{one map out of the coproduct}
+\end{array}
+$$
+Forgetting this arrow direction is the fastest way to use the wrong universal
+property.
+
 > [!example] Direct sum as a module coproduct {#ex:module-coproduct-direct-sum}
 > **Problem.** Use the coproduct property of $\mathbb Z/2\mathbb Z\oplus\mathbb Z/3\mathbb Z$ in `Z-Mod`.
 > **Setup.** Let $X=\mathbb Z/6\mathbb Z$. Define $f(\overline1\pmod2)=\overline3$ and $g(\overline1\pmod3)=\overline2$.

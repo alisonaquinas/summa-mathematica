@@ -1,6 +1,6 @@
 # Aquinas Style Scorecard
 
-score: 18/20
+score: 19/20
 
 - question form: present; asks whether universal properties are practical map
   specifications rather than decorative language
@@ -12,8 +12,8 @@ score: 18/20
   the question
 - replies: replies address construction value and unique-isomorphism strength
 - logical flow: template, uniqueness, maps into products, maps out of
-  coproducts, quotient factor maps, free extensions, tensor factorization,
-  adjunction packaging
+  coproducts, direction check, quotient factor maps, free extensions, tensor
+  factorization, adjunction packaging
 - voice: impersonal and restrained
 - term control: category, structure map, competing datum, factor map,
   projection, injection, quotient, free object, tensor product, and adjunction

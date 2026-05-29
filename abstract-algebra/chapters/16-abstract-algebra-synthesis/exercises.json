@@ -5,42 +5,48 @@
       "anchor": "exr:f3-quadratic-quotient-synthesis",
       "difficulty": "routine",
       "originality_signature": "f3-quotient-field-module-computation-original",
-      "solution_anchor": "sol:f3-quadratic-quotient-synthesis"
+      "solution_anchor": "sol:f3-quadratic-quotient-synthesis",
+      "problem": "Let A=F_3[x]/(x^2+1). Show A is a field, write its elements as a two-dimensional F_3-vector space, and compute (1+alpha)^2 where alpha=x+(x^2+1)."
     },
     {
       "type": "conceptual",
       "anchor": "exr:construction-table-concept",
       "difficulty": "medium",
       "originality_signature": "construction-table-groups-rings-modules-fields-original",
-      "solution_anchor": "sol:construction-table-concept"
+      "solution_anchor": "sol:construction-table-concept",
+      "problem": "For G/N, R/I, M/U, and K[x]/(f), name the ambient object, imposed relation or kernel, legality condition, and universal property or well-definedness test."
     },
     {
       "type": "proof",
       "anchor": "exr:minimal-polynomial-factor-proof",
       "difficulty": "medium",
       "originality_signature": "minimal-polynomial-first-isomorphism-proof-original",
-      "solution_anchor": "sol:minimal-polynomial-factor-proof"
+      "solution_anchor": "sol:minimal-polynomial-factor-proof",
+      "problem": "Let alpha be algebraic over K with minimal polynomial m_alpha(x). Prove evaluation induces an isomorphism K[x]/(m_alpha) isomorphic to K(alpha)."
     },
     {
       "type": "synthesis",
       "anchor": "exr:cubic-galois-action-capstone",
       "difficulty": "challenge",
       "originality_signature": "cubic-five-galois-action-fixed-field-original",
-      "solution_anchor": "sol:cubic-galois-action-capstone"
+      "solution_anchor": "sol:cubic-galois-action-capstone",
+      "problem": "Let L=Q(cuberoot(5),omega), where omega is a primitive cube root of unity. Explain the Gal(L/Q) action on the roots of x^3-5, describe the homomorphism to S3, and identify the quadratic fixed field for A3."
     },
     {
       "type": "synthesis",
       "anchor": "exr:pid-module-smith-capstone",
       "difficulty": "challenge",
       "originality_signature": "pid-module-smith-four-eighteen-original",
-      "solution_anchor": "sol:pid-module-smith-capstone"
+      "solution_anchor": "sol:pid-module-smith-capstone",
+      "problem": "Let M=Z^2/<(4,0),(0,18)>. Find the invariant-factor decomposition and state the quotient universal property for maps out of Z^2 killing the two relations."
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:synthesis-error-diagnosis",
       "difficulty": "medium",
       "originality_signature": "quotient-field-faithful-action-error-original",
-      "solution_anchor": "sol:synthesis-error-diagnosis"
+      "solution_anchor": "sol:synthesis-error-diagnosis",
+      "problem": "Diagnose both errors in the claim that every quotient R/I is a field and every group action is faithful because it represents the group by permutations."
     }
   ],
   "solutions": [
@@ -62,7 +68,7 @@
     {
       "anchor": "sol:cubic-galois-action-capstone",
       "exercise_anchor": "exr:cubic-galois-action-capstone",
-      "solution": "Automorphisms permute the three roots of x^3-5, giving a faithful map to S3; the alternating subgroup fixes Q(omega)=Q(sqrt(-3))."
+      "solution": "Let beta=cuberoot(5). Eisenstein at 5 gives [Q(beta):Q]=3, and Q(omega) is quadratic with trivial intersection with Q(beta), so the splitting field L=Q(beta,omega) has degree 6. Automorphisms sigma(beta)=omega beta, sigma(omega)=omega and tau(beta)=beta, tau(omega)=omega^2 act on the three roots as a 3-cycle and a transposition. The root action embeds Gal(L/Q) into S3, and the order count makes the image all of S3. The subgroup A3=<sigma> fixes omega; since A3 has index 2, its fixed field is Q(omega)=Q(sqrt(-3))."
     },
     {
       "anchor": "sol:pid-module-smith-capstone",

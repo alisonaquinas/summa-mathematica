@@ -24,7 +24,7 @@
       "The subgroup $\\langle\\sigma_2\\sigma_3\\rangle$ fixes $\\mathbb{Q}(\\sqrt{6})$."
     ],
     "answer": "$$\n\\begin{array}{c|c}\nH & L^H\\\\ \\hline\n\\{1\\} & \\mathbb{Q}(\\sqrt{2},\\sqrt{3})\\\\\n\\langle\\sigma_2\\rangle & \\mathbb{Q}(\\sqrt{3})\\\\\n\\langle\\sigma_3\\rangle & \\mathbb{Q}(\\sqrt{2})\\\\\n\\langle\\sigma_2\\sigma_3\\rangle & \\mathbb{Q}(\\sqrt{6})\\\\\nG & \\mathbb{Q}\n\\end{array}\n$$",
-    "check": "Each order-$2$ subgroup gives a degree-$2$ fixed field because\n$[L:L^H]=|H|=2$. Since $G$ is abelian, every subgroup is normal, so each\nintermediate field is Galois over $\\mathbb{Q}$."
+    "check": "Each order-$2$ subgroup gives a degree-$2$ fixed field because\n$[L:L^H]=|H|=2$. A lattice display pairs the top subgroup $G$ with the bottom field $\\mathbb{Q}$ and the bottom subgroup $\\{1\\}$ with the top field $L$, making inclusion reversal visible. Since $G$ is abelian, every subgroup is normal, so each\nintermediate field is Galois over $\\mathbb{Q}$."
   },
   {
     "id": "ex:non-galois-cubic-warning",

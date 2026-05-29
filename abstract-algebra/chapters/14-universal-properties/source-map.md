@@ -23,8 +23,8 @@
 | --- | --- | --- | --- |
 | Universal-property template and factorization language | `def:universal-property`, `thm:abstract-algebra-universal-properties-test` | Dummit-Foote Appendix II | Chapter states category, structure maps, competing data, existence, diagram equations, and uniqueness. |
 | Uniqueness up to unique isomorphism | `thm:unique-isomorphism-principle`, Exercise 8 | Dummit-Foote Appendix II | Proof uses the universal property twice and verifies inverse composites by uniqueness. |
-| Products | `def:product`, `ex:product-zmod-projections`, Exercise 1 | Dummit-Foote Appendix II | Chapter includes projection equations and an explicit group product factor map. |
-| Coproducts | `def:coproduct`, `ex:module-coproduct-direct-sum`, Exercise 2 | Dummit-Foote Appendix II; Dummit-Foote Part III Ch. 10 | Chapter states injection equations, module direct-sum coproduct, and group free-product locator. |
+| Products | `def:product`, `ex:product-zmod-projections`, Exercise 1 | Dummit-Foote Appendix II | Chapter includes projection equations, an explicit group product factor map, and a direction-check diagram contrasting maps into products with maps out of coproducts. |
+| Coproducts | `def:coproduct`, `ex:module-coproduct-direct-sum`, Exercise 2 | Dummit-Foote Appendix II; Dummit-Foote Part III Ch. 10 | Chapter states injection equations, module direct-sum coproduct, group free-product locator, and the same direction-check diagram. |
 | Limits and colimits | `def:limits-colimits`, `def:equalizer-pullback`, `def:pushout-coequalizer` | Dummit-Foote Appendix II | Chapter frames products/equalizers/pullbacks as limits and coproducts/coequalizers/pushouts as colimits. |
 | Equalizers and pullbacks | `def:equalizer-pullback`, `ex:equalizer-kernel-like`, Exercise 11 | Dummit-Foote Appendix II | Chapter gives an equalizer computation in `Grp` and explains the kernel-like special case. |
 | Pushouts and coequalizers | `def:pushout-coequalizer`, `ex:pushout-amalgamated-modules`, Exercise 12 | Dummit-Foote Appendix II; module quotient background from Ch. 09 | Chapter constructs pushouts in `Z-Mod` as quotients of direct sums by gluing relations. |
@@ -44,4 +44,5 @@
   local universal-property anchors.
 - No sidecar figure is required. Products, coproducts, quotients, tensor
   products, and adjunctions are represented by LaTeX diagrams and explicit
-  factor-map formulas in `chapter.md`.
+  factor-map formulas in `chapter.md`; the product/coproduct direction check
+  is now included directly in the chapter prose.

@@ -254,6 +254,26 @@ subgroups of the automorphism group and intermediate fields of the extension.
 > G & \mathbb{Q}
 > \end{array}
 > $$
+> The lattice picture is useful only if the reversal is visible:
+> $$
+> \begin{array}{ccccc}
+> && G &&\\
+> & & \langle\sigma_2\rangle\quad
+> \langle\sigma_3\rangle\quad
+> \langle\sigma_2\sigma_3\rangle &&\\
+> && \{1\} &&
+> \end{array}
+> \qquad\text{corresponds oppositely to}\qquad
+> \begin{array}{ccccc}
+> && L &&\\
+> & & \mathbb{Q}(\sqrt{3})\quad
+> \mathbb{Q}(\sqrt{2})\quad
+> \mathbb{Q}(\sqrt{6}) &&\\
+> && \mathbb{Q} &&
+> \end{array}
+> $$
+> The top subgroup $G$ fixes the bottom field $\mathbb{Q}$, and the bottom
+> subgroup $\{1\}$ fixes the top field $L$.
 > **Check.** Each order-$2$ subgroup gives a degree-$2$ fixed field because
 > $[L:L^H]=|H|=2$. Since $G$ is abelian, every subgroup is normal, so each
 > intermediate field is Galois over $\mathbb{Q}$.

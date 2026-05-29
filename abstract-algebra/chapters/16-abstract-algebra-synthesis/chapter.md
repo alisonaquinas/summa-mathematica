@@ -359,16 +359,44 @@ that vanish at $\alpha$. By definition and minimality, this kernel is the
 principal ideal $(m_\alpha)$. The First Isomorphism Theorem for rings gives
 $K[x]/(m_\alpha)\cong K(\alpha)$.
 
-**Solution 4 {#sol:cubic-galois-action-capstone}.** The splitting field
-contains the three roots
-$\beta,\omega\beta,\omega^2\beta$, where $\beta=\sqrt[3]{5}$. Every
-$\mathbb{Q}$-automorphism of $L$ must send a root of $x^3-5$ to another root
-of the same polynomial and must send $\omega$ to another primitive cube root of
-unity. Therefore the action on the three roots gives a homomorphism
-$\operatorname{Gal}(L/\mathbb{Q})\to S_3$. In this case the action is faithful
-and has image $S_3$. The alternating subgroup $A_3$ has index two, so its
-fixed field is quadratic over $\mathbb{Q}$. It is
-$\mathbb{Q}(\omega)=\mathbb{Q}(\sqrt{-3})$.
+**Solution 4 {#sol:cubic-galois-action-capstone}.** Put
+$\beta=\sqrt[3]{5}$. Eisenstein's criterion at $5$ shows that
+$x^3-5$ is irreducible over $\mathbb{Q}$, so
+$[\mathbb{Q}(\beta):\mathbb{Q}]=3$. The splitting field is
+$L=\mathbb{Q}(\beta,\omega)$, where $\omega$ is a primitive cube root of
+unity, and its roots are
+$$
+\beta,\qquad \omega\beta,\qquad \omega^2\beta .
+$$
+Because the polynomial is separable in characteristic zero and $L$ is its
+splitting field, $L/\mathbb{Q}$ is finite Galois.
+
+The field $\mathbb{Q}(\beta)$ is real, while
+$\mathbb{Q}(\omega)$ is a nonreal quadratic extension. Their intersection has
+degree dividing both $3$ and $2$, so the intersection is $\mathbb{Q}$ and
+$[L:\mathbb{Q}]=6$. Two automorphisms generate the Galois group:
+$$
+\sigma(\beta)=\omega\beta,\quad \sigma(\omega)=\omega,
+\qquad
+\tau(\beta)=\beta,\quad \tau(\omega)=\omega^2 .
+$$
+The automorphism $\sigma$ cycles the three roots, and $\tau$ swaps
+$\omega\beta$ and $\omega^2\beta$ while fixing $\beta$. Thus the action on
+the root set gives an injective homomorphism
+$$
+\operatorname{Gal}(L/\mathbb{Q})\hookrightarrow S_3
+$$
+whose image contains a $3$-cycle and a transposition. Since both groups have
+order $6$, the image is all of $S_3$.
+
+Under this identification, $A_3=\langle\sigma\rangle$. The element $\sigma$
+fixes $\omega$, so $\mathbb{Q}(\omega)\subseteq L^{A_3}$. Since $A_3$ has
+order $3$, its fixed field has degree $[S_3:A_3]=2$ over $\mathbb{Q}$. Hence
+$$
+L^{A_3}=\mathbb{Q}(\omega)=\mathbb{Q}(\sqrt{-3}).
+$$
+This verifies the field-extension layer, the faithful root action, the
+subgroup index, and the Galois fixed-field conclusion.
 
 **Solution 5 {#sol:pid-module-smith-capstone}.** The relation matrix is
 $\operatorname{diag}(4,18)$. The first Smith invariant is the gcd of all

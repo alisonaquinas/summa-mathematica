@@ -5,49 +5,56 @@
       "anchor": "exr:euclid-inverse",
       "difficulty": "routine",
       "originality_signature": "inverse-of-23-mod-67-with-congruence-check",
-      "solution_anchor": "sol:euclid-inverse"
+      "solution_anchor": "sol:euclid-inverse",
+      "problem": "Use the extended Euclidean algorithm to find the inverse of 23 modulo 67, then solve 23x congruent to 5 modulo 67."
     },
     {
       "type": "routine",
       "anchor": "exr:finite-field-factor-test",
       "difficulty": "routine",
       "originality_signature": "quadratic-root-test-over-f3-for-t2-plus-t-plus-2",
-      "solution_anchor": "sol:finite-field-factor-test"
+      "solution_anchor": "sol:finite-field-factor-test",
+      "problem": "Use the root test to decide whether t^2+t+2 is irreducible over F_3, and state exactly what the test proves."
     },
     {
       "type": "conceptual",
       "anchor": "exr:cyclic-homomorphism-check",
       "difficulty": "medium",
       "originality_signature": "cyclic-source-relation-check-z9-to-z12-image-five",
-      "solution_anchor": "sol:cyclic-homomorphism-check"
+      "solution_anchor": "sol:cyclic-homomorphism-check",
+      "problem": "Decide whether phi(n mod 9)=5n mod 12 defines a group homomorphism Z/9Z to Z/12Z; if it fails, identify the failed relation."
     },
     {
       "type": "proof",
       "anchor": "exr:euclidean-certificate-proof",
       "difficulty": "medium",
       "originality_signature": "bezout-certificate-proves-unit-mod-b",
-      "solution_anchor": "sol:euclidean-certificate-proof"
+      "solution_anchor": "sol:euclidean-certificate-proof",
+      "problem": "Prove that if ua+vb=1, then a mod b is a unit in Z/bZ when b>1, and explain why this is an exact certificate."
     },
     {
       "type": "synthesis",
       "anchor": "exr:groebner-membership",
       "difficulty": "medium",
       "originality_signature": "normal-form-membership-for-x3-minus-y-in-small-groebner-basis",
-      "solution_anchor": "sol:groebner-membership"
+      "solution_anchor": "sol:groebner-membership",
+      "problem": "In F_5[x,y] with lex order x>y, use G={x-y, y^2-1} to decide whether x^3-y lies in (x-y,y^2-1), and interpret the remainder."
     },
     {
       "type": "synthesis",
       "anchor": "exr:cas-verification-plan",
       "difficulty": "medium",
       "originality_signature": "two-parent-ring-cas-verification-plan-qq-and-f3",
-      "solution_anchor": "sol:cas-verification-plan"
+      "solution_anchor": "sol:cas-verification-plan",
+      "problem": "A CAS reports x^4+2x^2+1=(x^2+1)^2 in Q[x] and x^2+1 irreducible over F_3; write the exact verification plan with parent rings, steps, and certificates."
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:numeric-check-error",
       "difficulty": "routine",
       "originality_signature": "three-sample-zero-polynomial-fallacy-diagnosis",
-      "solution_anchor": "sol:numeric-check-error"
+      "solution_anchor": "sol:numeric-check-error",
+      "problem": "Diagnose the claim that checking f(0), f(1), and f(2) all equal zero proves f(x) is the zero polynomial."
     }
   ],
   "solutions": [

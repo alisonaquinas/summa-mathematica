@@ -27,7 +27,7 @@
 | Fundamental Theorem of Galois Theory | `thm:fundamental-theorem-galois-theory`, `def:abstract-algebra-galois-correspondence` | Judson Ch. 23.2; Dummit-Foote Part IV Ch. 14.2; Pinter Ch. 32 | Statement includes finite Galois hypotheses, inverse maps, inclusion reversal, and degree formulas. |
 | Normal subgroups and Galois intermediate fields | `prop:normal-subgroups-intermediate-galois`, Exercise 6 | Dummit-Foote Part IV Ch. 14.2; Pinter Ch. 32 | Chapter states `M=L^H` is Galois over `K` exactly when `H` is normal in `G`, with quotient group `G/H`. |
 | Quadratic correspondence | `ex:quadratic-correspondence`, Exercise 1 | Judson Ch. 23.1-23.2; Pinter Ch. 32 | Original example uses `Q(sqrt(5))/Q`; exercise uses `Q(sqrt(11))/Q`. |
-| Biquadratic correspondence | `ex:biquadratic-correspondence`, Exercises 2 and 6 | Dummit-Foote Part IV Ch. 14.2; Pinter Ch. 32 | Original example computes all fixed fields of `Q(sqrt(2),sqrt(3))/Q`; exercise changes radicals to `sqrt(2),sqrt(5)`. |
+| Biquadratic correspondence | `ex:biquadratic-correspondence`, Exercises 2 and 6 | Dummit-Foote Part IV Ch. 14.2; Pinter Ch. 32 | Original example computes all fixed fields of `Q(sqrt(2),sqrt(3))/Q`; exercise changes radicals to `sqrt(2),sqrt(5)`. The chapter now includes a small subgroup/intermediate-field lattice display to make inclusion reversal visible. |
 | Cyclotomic correspondence practice | Exercise 5 | Judson Ch. 23.3; Dummit-Foote Part IV Ch. 14.5; Pinter Ch. 32-33 | Exercise identifies the real quadratic fixed field `Q(zeta_5 + zeta_5^-1)=Q(sqrt(5))` inside `Q(zeta_5)`. |
 | Non-Galois misuse warning | `ex:non-galois-cubic-warning`, Exercise 4 | Judson Ch. 23.1-23.2; Dummit-Foote Part IV Ch. 14.1-14.2; Pinter Ch. 31-32 | Chapter contrasts `Q(cuberoot(2))/Q` with its splitting field and refuses the automorphism-count equality for the nonnormal extension. |
 | Chapter-level verification test | `thm:abstract-algebra-galois-correspondence-test` | Repo-derived source role plus the external locators above | Test requires finite Galois verification, automorphism group computation, fixed-field computation, inclusion reversal, and non-Galois guardrail. |
@@ -40,5 +40,5 @@
   `11-field-extensions#def:field-extension`,
   `11-field-extensions#def:separable-extension`, and
   `11-field-extensions#def:normal-extension`.
-- No figure is required. The biquadratic table supplies the needed
-  deterministic correspondence display.
+- No sidecar figure is required. The biquadratic table and the added lattice
+  display in `chapter.md` supply the deterministic correspondence display.

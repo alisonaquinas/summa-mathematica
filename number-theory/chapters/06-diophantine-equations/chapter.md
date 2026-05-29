@@ -46,7 +46,7 @@ Primitive Pythagorean triples are `m^2-n^2`, `2mn`, `m^2+n^2` with coprime `m,n`
 
 | Equation shape | First check | Route | Stop condition |
 | --- | --- | --- | --- |
-| `ax+by=c` | `gcd(a,b) | c` | Bezout plus homogeneous parameter | all integer pairs listed |
+| `ax+by=c` | `gcd(a,b) \| c` | Bezout plus homogeneous parameter | all integer pairs listed |
 | congruence obstruction | residues of powers | modular contradiction | one modulus rules out all integers |
 | `x^2+y^2=N` | prime factors or residues | sum-of-squares route or obstruction | representation or no-solution proof |
 | primitive triple | parity and coprimality | `m^2-n^2,2mn,m^2+n^2` | primitive triple verified |

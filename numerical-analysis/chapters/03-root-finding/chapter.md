@@ -147,7 +147,7 @@ Method choice is evidence choice. Bisection gives containment, fixed point needs
 |---|---|---|---|
 | bisection | bracket `[1.375,1.5]` after three displayed steps | root contained and width is `0.125` | no fast local digit claim |
 | Newton | iterate `1.4142136` for `x^2-2` | residual and step have collapsed locally | no global containment from this alone |
-| fixed point | `|g'| <= 0.6` on invariant interval | contraction and unique fixed point | no guarantee for an arbitrary rearrangement |
+| fixed point | `\|g'\| <= 0.6` on invariant interval | contraction and unique fixed point | no guarantee for an arbitrary rearrangement |
 | safeguarded Newton | trial step leaves trusted interval | fallback bisection preserves bracket | avoids cycling trace shown above |
 
 A root is accepted only when the method's certificate matches the user's tolerance: bracket width for bracketing, residual plus step for Newton-like methods, and contraction evidence for fixed-point iteration.

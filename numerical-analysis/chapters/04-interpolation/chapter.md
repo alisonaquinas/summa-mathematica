@@ -142,8 +142,8 @@ Exact node matching is not automatically accuracy. For noisy data, residual-free
 
 | node policy | error factor inspected | numeric value at `x=0.5` | audit reading |
 |---|---|---:|---|
-| four equally spaced nodes on `[-1,1]` | `prod |x-x_j|` | `0.1736` | larger smooth-function error multiplier |
-| four clustered nodes on `[-1,1]` | `prod |x-x_j|` | `0.0784` | smaller node-product multiplier |
+| four equally spaced nodes on `[-1,1]` | `prod \|x-x_j\|` | `0.1736` | larger smooth-function error multiplier |
+| four clustered nodes on `[-1,1]` | `prod \|x-x_j\|` | `0.0784` | smaller node-product multiplier |
 | exact noisy samples | residual at nodes | `0` by construction | not an accuracy certificate |
 | barycentric evaluation | avoids monomial conversion | same polynomial | safer evaluation contract |
 

@@ -13,109 +13,118 @@ exports:
 
 ## Question
 
-How to recognize the part of Mathematical Physics where unbounded operators is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+Why are domains part of the data for quantum observables, and how does self-adjointness differ from formal symmetry?
 
 ## Learning Targets
 
-- Use domains as a load-bearing idea, not just as vocabulary.
-- Use adjoints as a load-bearing idea, not just as vocabulary.
-- Use self-adjointness as a load-bearing idea, not just as vocabulary.
-- Build a worked example around domains.
-- Explain when a problem involving unbounded operators should instead route to a prerequisite or continuation chapter.
+- Show by integration by parts where boundary terms enter adjoint calculations.
+- Separate symmetric, self-adjoint, and essentially self-adjoint operators.
+- Recognize momentum and Laplacian examples where boundary conditions decide physics.
+- Use domain statements before applying Stone theorem or spectral calculus.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/mathematical-physics-source-notes.md` and the local source family
-under `sources/mathematical-physics/` as the boundary map. It avoids copying restricted
-source prose.
+This chapter assumes functional analysis, differential geometry, Lie theory, and partial differential equations at the level listed in `book.json`. It uses `docs/mathematical-physics-source-notes.md` and `sources/mathematical-physics/` as source boundaries. The exposition below is clean-room synthesis: no restricted cache prose is copied or reconstructed.
 
 ## Motivation
 
-The point of this chapter is to stop treating unbounded operators as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is domains, adjoints, and self-adjointness.
+Mathematical physics is not one method. It is a disciplined match between a physical question and the mathematical structure that can carry it. For this chapter the load-bearing targets are domains, adjoints, and self-adjointness. The learner should leave able to name the model data, choose the correct route, carry out one derivation, and say what the answer means physically.
 
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of domains.
-Third, use adjoints and self-adjointness to check whether the proposed argument is valid.
+A reliable habit is to separate four layers:
+
+1. State space: where possible states live.
+2. Generator: what produces motion, evolution, or constraint.
+3. Observable: what can be measured or compared.
+4. Boundary data: what domains, endpoints, gauges, or asymptotics are part of the model.
+
+Skipping one layer is usually how formal calculations become wrong.
 
 ## Core Definitions
 
 > [!def] Unbounded Operators Core Object {#def:mathematical-physics-unbounded-operators}
-> The core object of this chapter is the structure that packages domains, adjoints, and self-adjointness
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> An unbounded operator T on a Hilbert space is a linear map defined on a dense domain D(T), not on the whole space. Its adjoint `T*` is defined by all vectors y for which x -> <Tx,y> is continuous on D(T). A quantum observable requires self-adjointness: `T = T*` as both rule and domain.
 
 > [!thm] Unbounded Operators Working Test {#thm:mathematical-physics-unbounded-operators}
-> A problem belongs in this chapter when its solution genuinely depends on
-> domains, adjoints, and self-adjointness. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> Before calling an operator an observable, write its domain. Then compute or characterize the adjoint domain. Formal equality of differential expressions proves symmetry only after boundary terms vanish on the stated domain.
 
 ## Standard Workflow
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of domains, adjoints, and self-adjointness is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+1. Name the state space before writing equations.
+2. State the generator: action, Hamiltonian, operator, connection, or field equation.
+3. Record domains, boundary conditions, and symmetry assumptions.
+4. Compute in the representation where the structure is simplest.
+5. Translate the answer back into physical language and check limiting cases.
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+This workflow keeps the learner from using a famous formula outside the hypotheses that make the formula true.
 
-## Worked Example
+## Worked Route: momentum on an interval
 
-> [!ex] First Routing Example {#ex:mathematical-physics-unbounded-operators}
-> Problem: Decide whether a sample task belongs to unbounded operators.
-> Setup: Compare the task against the targets domains, adjoints, and self-adjointness.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where domains is visible.
-> 4. Try one boundary case where adjoints fails or must be strengthened.
-> Answer: The task belongs here exactly when domains, adjoints, and self-adjointness control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+On L2(0,L), consider P = -i d/dx. Start with domain C_c^infty(0,L). For smooth compactly supported f and smooth g,
 
-## Proof And Computation Pattern
+```text
+<P f, g> - <f, P g> = -i f(L) conjugate(g(L)) + i f(0) conjugate(g(0)) = 0.
+```
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to domains, and then use adjoints as the first test. If the test
-passes, continue to self-adjointness. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+This proves symmetry on the compact-support domain, but not self-adjointness. The adjoint allows absolutely continuous g with derivative in L2 and has no compact-support endpoint restriction. The adjoint domain is larger.
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to domains, verify the
-condition attached to adjoints, and report the conclusion with the assumptions
-still attached.
+A self-adjoint family appears by imposing phase-periodic boundary conditions `f(L) = exp(i theta) f(0)`. The same condition on g makes the boundary form vanish for both the operator and its adjoint domain. Different theta values represent different allowed quantum momenta on the interval.
+
+## Physical Interpretation
+
+Boundary conditions are not technical clutter. They decide whether a formal generator produces a unitary time evolution and which measurements are physically admissible.
+
+## Boundary Cases And Nonexamples
+
+A symmetric operator can have real expectation values on its domain and still fail to generate dynamics. Self-adjointness is the property needed for spectral projections and unitary evolution.
+
+A useful nonexample is any solution that keeps the vocabulary but drops the structure. If a problem mentions domains but never specifies a state space or admissible maps, the words are not doing mathematical work yet.
+
+## Route Selection
+
+| Need | Use this route | Main trap |
+|---|---|---|
+| Equations from an action | Variational mechanics | Dropping boundary terms without checking endpoint conditions |
+| Conserved quantities or flow | Hamiltonian mechanics | Treating canonical coordinates as coordinate-free data |
+| Measurement predictions | Operator and spectral language | Calling a symmetric expression self-adjoint without a domain check |
+| Wave propagation or inversion | PDE, Fourier, and Green methods | Forgetting boundary conditions in the kernel or spectrum |
+| Spacetime or field constraints | Tensor and symmetry methods | Mistaking coordinate components for invariant statements |
+
+## Diagnostic Checklist
+
+- What is the state space, configuration space, manifold, or function space?
+- What object generates motion: action, Hamiltonian, differential operator, connection, or field equation?
+- Which observables are meaningful in this model, and where are they defined?
+- Which boundary conditions, domains, gauges, or asymptotic assumptions are part of the model?
+- Which symmetry is being used, and does it commute with the operator or equation in question?
+- What limiting case should reproduce a familiar classical, quantum, PDE, or geometric result?
 
 ## Common Failure Modes
 
-- Treating domains as a label without checking its hypotheses.
-- Using adjoints in a setting where the required structure has not been built.
-- Forgetting that self-adjointness may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+- Starting from a famous formula before naming its hypotheses.
+- Mixing Lagrangian, Hamiltonian, and operator routes without checking that the transformations are valid.
+- Suppressing domains for unbounded operators because finite matrices feel familiar.
+- Using Fourier or Green formulas from the wrong boundary-value problem.
+- Treating tensor equations as index manipulation rather than coordinate-independent claims.
+
+## Mini Synthesis
+
+A complete solution should have three visible endings: a mathematical conclusion, a physical interpretation, and a caveat saying which assumption would break the route. This habit is what turns calculation into mathematical physics rather than formal analogy.
 
 ## Worked Example Queue
 
-1. A minimal concrete example where domains is visible by direct inspection.
-2. A proof or derivation where adjoints supplies the decisive step.
-3. A boundary example where self-adjointness forces a handoff or stronger hypothesis.
+- domains: concrete example, nonexample, and routing cue.
+- adjoints: concrete example, nonexample, and routing cue.
+- self-adjointness: concrete example, nonexample, and routing cue.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Write the core state space, observable rule, and evolution rule for the worked model in this chapter.
+2. Reproduce the main derivation with one hypothesis changed, and state exactly where the route breaks or still works.
+3. Give one problem that belongs in this chapter and one that must route to a prerequisite or continuation chapter.
+4. Explain the physical interpretation of the main formula without changing the mathematical assumptions.
 
 ## Source Notes
 
 - Primary index: `docs/mathematical-physics-source-notes.md`.
 - Source cache family: `sources/mathematical-physics/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Source posture: clean-room authoring from standard mathematical knowledge and repo source boundaries; no restricted source prose or unavailable cache text used.

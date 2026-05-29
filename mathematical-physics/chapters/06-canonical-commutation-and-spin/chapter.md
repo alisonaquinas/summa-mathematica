@@ -13,109 +13,118 @@ exports:
 
 ## Question
 
-How to recognize the part of Mathematical Physics where canonical commutation and spin is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How do canonical commutation relations encode position-momentum structure, and how does spin show a finite-dimensional symmetry route with no classical position variable?
 
 ## Learning Targets
 
-- Use CCR as a load-bearing idea, not just as vocabulary.
-- Use Stone-von Neumann as a load-bearing idea, not just as vocabulary.
-- Use SU(2) spin as a load-bearing idea, not just as vocabulary.
-- Build a worked example around CCR.
-- Explain when a problem involving canonical commutation and spin should instead route to a prerequisite or continuation chapter.
+- Distinguish formal CCR from the Weyl form of the relations.
+- Explain the meaning and limits of Stone-von Neumann uniqueness.
+- Compute spin commutators using Pauli matrices.
+- Separate orbital degrees of freedom from internal spin degrees of freedom.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/mathematical-physics-source-notes.md` and the local source family
-under `sources/mathematical-physics/` as the boundary map. It avoids copying restricted
-source prose.
+This chapter assumes functional analysis, differential geometry, Lie theory, and partial differential equations at the level listed in `book.json`. It uses `docs/mathematical-physics-source-notes.md` and `sources/mathematical-physics/` as source boundaries. The exposition below is clean-room synthesis: no restricted cache prose is copied or reconstructed.
 
 ## Motivation
 
-The point of this chapter is to stop treating canonical commutation and spin as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is CCR, Stone-von Neumann, and SU(2) spin.
+Mathematical physics is not one method. It is a disciplined match between a physical question and the mathematical structure that can carry it. For this chapter the load-bearing targets are CCR, Stone-von Neumann, and SU(2) spin. The learner should leave able to name the model data, choose the correct route, carry out one derivation, and say what the answer means physically.
 
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of CCR.
-Third, use Stone-von Neumann and SU(2) spin to check whether the proposed argument is valid.
+A reliable habit is to separate four layers:
+
+1. State space: where possible states live.
+2. Generator: what produces motion, evolution, or constraint.
+3. Observable: what can be measured or compared.
+4. Boundary data: what domains, endpoints, gauges, or asymptotics are part of the model.
+
+Skipping one layer is usually how formal calculations become wrong.
 
 ## Core Definitions
 
 > [!def] Canonical Commutation And Spin Core Object {#def:mathematical-physics-canonical-commutation-and-spin}
-> The core object of this chapter is the structure that packages CCR, Stone-von Neumann, and SU(2) spin
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> The canonical commutation relation is the infinitesimal rule [Q,P] = i hbar I for position and momentum on a suitable common domain. The Weyl form uses unitary translation and modulation groups. Spin is represented by finite-dimensional unitary representations of SU(2), with angular momentum operators satisfying the same Lie algebra pattern.
 
 > [!thm] Canonical Commutation And Spin Working Test {#thm:mathematical-physics-canonical-commutation-and-spin}
-> A problem belongs in this chapter when its solution genuinely depends on
-> CCR, Stone-von Neumann, and SU(2) spin. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> Use CCR language only when the domains or Weyl unitaries are named. Use Stone-von Neumann only for finite-dimensional canonical degrees of freedom under the irreducibility and regularity hypotheses. Use SU(2) spin when the observable algebra comes from rotations rather than position on a line.
 
 ## Standard Workflow
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of CCR, Stone-von Neumann, and SU(2) spin is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+1. Name the state space before writing equations.
+2. State the generator: action, Hamiltonian, operator, connection, or field equation.
+3. Record domains, boundary conditions, and symmetry assumptions.
+4. Compute in the representation where the structure is simplest.
+5. Translate the answer back into physical language and check limiting cases.
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+This workflow keeps the learner from using a famous formula outside the hypotheses that make the formula true.
 
-## Worked Example
+## Worked Route: spin one-half commutators
 
-> [!ex] First Routing Example {#ex:mathematical-physics-canonical-commutation-and-spin}
-> Problem: Decide whether a sample task belongs to canonical commutation and spin.
-> Setup: Compare the task against the targets CCR, Stone-von Neumann, and SU(2) spin.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where CCR is visible.
-> 4. Try one boundary case where Stone-von Neumann fails or must be strengthened.
-> Answer: The task belongs here exactly when CCR, Stone-von Neumann, and SU(2) spin control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+On C^2 define Pauli matrices sigma_x, sigma_y, sigma_z and spin operators S_j = (hbar/2) sigma_j. Direct matrix multiplication gives
 
-## Proof And Computation Pattern
+```text
+sigma_x sigma_y - sigma_y sigma_x = 2 i sigma_z.
+```
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to CCR, and then use Stone-von Neumann as the first test. If the test
-passes, continue to SU(2) spin. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+Therefore [S_x,S_y] = i hbar S_z, with cyclic permutations for the other axes. The eigenvalues of S_z are hbar/2 and -hbar/2. A normalized vector a e_+ + b e_- gives probabilities |a|^2 and |b|^2 for those outcomes.
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to CCR, verify the
-condition attached to Stone-von Neumann, and report the conclusion with the assumptions
-still attached.
+This example is finite-dimensional, so no domain problem appears. That is exactly why it contrasts cleanly with Q and P on L2(R), where unboundedness and domains are unavoidable.
+
+## Physical Interpretation
+
+Position-momentum commutation and spin commutation share Lie-algebra structure, but their representations behave differently. Spin is internal and finite-dimensional; canonical position-momentum representation is infinite-dimensional and unbounded.
+
+## Boundary Cases And Nonexamples
+
+The Stone-von Neumann theorem is not a blanket uniqueness theorem for quantum field theory. Infinite degrees of freedom admit inequivalent representations, which is one reason QFT requires new machinery.
+
+A useful nonexample is any solution that keeps the vocabulary but drops the structure. If a problem mentions CCR but never specifies a state space or admissible maps, the words are not doing mathematical work yet.
+
+## Route Selection
+
+| Need | Use this route | Main trap |
+|---|---|---|
+| Equations from an action | Variational mechanics | Dropping boundary terms without checking endpoint conditions |
+| Conserved quantities or flow | Hamiltonian mechanics | Treating canonical coordinates as coordinate-free data |
+| Measurement predictions | Operator and spectral language | Calling a symmetric expression self-adjoint without a domain check |
+| Wave propagation or inversion | PDE, Fourier, and Green methods | Forgetting boundary conditions in the kernel or spectrum |
+| Spacetime or field constraints | Tensor and symmetry methods | Mistaking coordinate components for invariant statements |
+
+## Diagnostic Checklist
+
+- What is the state space, configuration space, manifold, or function space?
+- What object generates motion: action, Hamiltonian, differential operator, connection, or field equation?
+- Which observables are meaningful in this model, and where are they defined?
+- Which boundary conditions, domains, gauges, or asymptotic assumptions are part of the model?
+- Which symmetry is being used, and does it commute with the operator or equation in question?
+- What limiting case should reproduce a familiar classical, quantum, PDE, or geometric result?
 
 ## Common Failure Modes
 
-- Treating CCR as a label without checking its hypotheses.
-- Using Stone-von Neumann in a setting where the required structure has not been built.
-- Forgetting that SU(2) spin may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+- Starting from a famous formula before naming its hypotheses.
+- Mixing Lagrangian, Hamiltonian, and operator routes without checking that the transformations are valid.
+- Suppressing domains for unbounded operators because finite matrices feel familiar.
+- Using Fourier or Green formulas from the wrong boundary-value problem.
+- Treating tensor equations as index manipulation rather than coordinate-independent claims.
+
+## Mini Synthesis
+
+A complete solution should have three visible endings: a mathematical conclusion, a physical interpretation, and a caveat saying which assumption would break the route. This habit is what turns calculation into mathematical physics rather than formal analogy.
 
 ## Worked Example Queue
 
-1. A minimal concrete example where CCR is visible by direct inspection.
-2. A proof or derivation where Stone-von Neumann supplies the decisive step.
-3. A boundary example where SU(2) spin forces a handoff or stronger hypothesis.
+- CCR: concrete example, nonexample, and routing cue.
+- Stone-von Neumann: concrete example, nonexample, and routing cue.
+- SU(2) spin: concrete example, nonexample, and routing cue.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Write the core state space, observable rule, and evolution rule for the worked model in this chapter.
+2. Reproduce the main derivation with one hypothesis changed, and state exactly where the route breaks or still works.
+3. Give one problem that belongs in this chapter and one that must route to a prerequisite or continuation chapter.
+4. Explain the physical interpretation of the main formula without changing the mathematical assumptions.
 
 ## Source Notes
 
 - Primary index: `docs/mathematical-physics-source-notes.md`.
 - Source cache family: `sources/mathematical-physics/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Source posture: clean-room authoring from standard mathematical knowledge and repo source boundaries; no restricted source prose or unavailable cache text used.

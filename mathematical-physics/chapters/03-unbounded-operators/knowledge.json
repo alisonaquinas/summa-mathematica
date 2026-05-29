@@ -4,6 +4,24 @@
     {
       "id": "def:mathematical-physics-unbounded-operators",
       "deps": []
+    },
+    {
+      "id": "def:mathematical-physics-unbounded-operators-domains",
+      "deps": [
+        "def:mathematical-physics-unbounded-operators"
+      ]
+    },
+    {
+      "id": "def:mathematical-physics-unbounded-operators-adjoints",
+      "deps": [
+        "def:mathematical-physics-unbounded-operators"
+      ]
+    },
+    {
+      "id": "def:mathematical-physics-unbounded-operators-self-adjointness",
+      "deps": [
+        "def:mathematical-physics-unbounded-operators"
+      ]
     }
   ],
   "theorems": [

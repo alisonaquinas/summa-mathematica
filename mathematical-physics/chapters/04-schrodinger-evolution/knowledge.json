@@ -4,6 +4,24 @@
     {
       "id": "def:mathematical-physics-schrodinger-evolution",
       "deps": []
+    },
+    {
+      "id": "def:mathematical-physics-schrodinger-evolution-unitary-groups",
+      "deps": [
+        "def:mathematical-physics-schrodinger-evolution"
+      ]
+    },
+    {
+      "id": "def:mathematical-physics-schrodinger-evolution-stone-theorem",
+      "deps": [
+        "def:mathematical-physics-schrodinger-evolution"
+      ]
+    },
+    {
+      "id": "def:mathematical-physics-schrodinger-evolution-free-evolution",
+      "deps": [
+        "def:mathematical-physics-schrodinger-evolution"
+      ]
     }
   ],
   "theorems": [

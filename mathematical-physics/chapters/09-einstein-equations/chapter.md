@@ -13,109 +13,118 @@ exports:
 
 ## Question
 
-How to recognize the part of Mathematical Physics where einstein equations is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How do curvature and stress-energy meet in the Einstein field equation, and why is the Einstein tensor the right geometric object?
 
 ## Learning Targets
 
-- Use stress-energy as a load-bearing idea, not just as vocabulary.
-- Use Einstein tensor as a load-bearing idea, not just as vocabulary.
-- Use field equation as a load-bearing idea, not just as vocabulary.
-- Build a worked example around stress-energy.
-- Explain when a problem involving einstein equations should instead route to a prerequisite or continuation chapter.
+- Define stress-energy as the local density and flux of energy and momentum.
+- Explain why the Einstein tensor is divergence-free.
+- Read the field equation as geometry equals matter content.
+- Check Newtonian and vacuum limits as sanity tests.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/mathematical-physics-source-notes.md` and the local source family
-under `sources/mathematical-physics/` as the boundary map. It avoids copying restricted
-source prose.
+This chapter assumes functional analysis, differential geometry, Lie theory, and partial differential equations at the level listed in `book.json`. It uses `docs/mathematical-physics-source-notes.md` and `sources/mathematical-physics/` as source boundaries. The exposition below is clean-room synthesis: no restricted cache prose is copied or reconstructed.
 
 ## Motivation
 
-The point of this chapter is to stop treating einstein equations as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is stress-energy, Einstein tensor, and field equation.
+Mathematical physics is not one method. It is a disciplined match between a physical question and the mathematical structure that can carry it. For this chapter the load-bearing targets are stress-energy, Einstein tensor, and field equation. The learner should leave able to name the model data, choose the correct route, carry out one derivation, and say what the answer means physically.
 
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of stress-energy.
-Third, use Einstein tensor and field equation to check whether the proposed argument is valid.
+A reliable habit is to separate four layers:
+
+1. State space: where possible states live.
+2. Generator: what produces motion, evolution, or constraint.
+3. Observable: what can be measured or compared.
+4. Boundary data: what domains, endpoints, gauges, or asymptotics are part of the model.
+
+Skipping one layer is usually how formal calculations become wrong.
 
 ## Core Definitions
 
 > [!def] Einstein Equations Core Object {#def:mathematical-physics-einstein-equations}
-> The core object of this chapter is the structure that packages stress-energy, Einstein tensor, and field equation
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> The Einstein field equation relates the Einstein tensor G_mu_nu, metric g_mu_nu, cosmological constant Lambda, and stress-energy tensor T_mu_nu by G_mu_nu + Lambda g_mu_nu = 8 pi G T_mu_nu in units with c = 1. The left side is geometric; the right side encodes matter and fields.
 
 > [!thm] Einstein Equations Working Test {#thm:mathematical-physics-einstein-equations}
-> A problem belongs in this chapter when its solution genuinely depends on
-> stress-energy, Einstein tensor, and field equation. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> A proposed relativistic model must specify the metric, compute curvature, state the stress-energy tensor, and check conservation. Vacuum does not mean flat; it means T_mu_nu = 0, so curvature can still remain through tidal degrees of freedom.
 
 ## Standard Workflow
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of stress-energy, Einstein tensor, and field equation is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+1. Name the state space before writing equations.
+2. State the generator: action, Hamiltonian, operator, connection, or field equation.
+3. Record domains, boundary conditions, and symmetry assumptions.
+4. Compute in the representation where the structure is simplest.
+5. Translate the answer back into physical language and check limiting cases.
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+This workflow keeps the learner from using a famous formula outside the hypotheses that make the formula true.
 
-## Worked Example
+## Worked Route: why conservation is built in
 
-> [!ex] First Routing Example {#ex:mathematical-physics-einstein-equations}
-> Problem: Decide whether a sample task belongs to einstein equations.
-> Setup: Compare the task against the targets stress-energy, Einstein tensor, and field equation.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where stress-energy is visible.
-> 4. Try one boundary case where Einstein tensor fails or must be strengthened.
-> Answer: The task belongs here exactly when stress-energy, Einstein tensor, and field equation control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+The Ricci tensor R_mu_nu and scalar curvature R combine to form
 
-## Proof And Computation Pattern
+```text
+G_mu_nu = R_mu_nu - (1/2) R g_mu_nu.
+```
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to stress-energy, and then use Einstein tensor as the first test. If the test
-passes, continue to field equation. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+The contracted Bianchi identity gives nabla^mu G_mu_nu = 0. If the field equation is G_mu_nu = 8 pi G T_mu_nu, then it forces nabla^mu T_mu_nu = 0.
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to stress-energy, verify the
-condition attached to Einstein tensor, and report the conclusion with the assumptions
-still attached.
+This is not ordinary coordinate-wise conservation of a vector. It is covariant local conservation, adjusted for curved spacetime. In weak, slowly varying fields the structure is compatible with Newtonian gravity, where a potential Phi satisfies a Poisson equation driven by mass density.
+
+## Physical Interpretation
+
+The equation is constrained by geometry before any particular matter model is chosen. The divergence-free left side is what makes local stress-energy conservation possible in curved spacetime.
+
+## Boundary Cases And Nonexamples
+
+Writing an arbitrary symmetric tensor on the right side is not enough. It must be a physically meaningful stress-energy tensor and satisfy the covariant conservation condition implied by the geometry.
+
+A useful nonexample is any solution that keeps the vocabulary but drops the structure. If a problem mentions stress-energy but never specifies a state space or admissible maps, the words are not doing mathematical work yet.
+
+## Route Selection
+
+| Need | Use this route | Main trap |
+|---|---|---|
+| Equations from an action | Variational mechanics | Dropping boundary terms without checking endpoint conditions |
+| Conserved quantities or flow | Hamiltonian mechanics | Treating canonical coordinates as coordinate-free data |
+| Measurement predictions | Operator and spectral language | Calling a symmetric expression self-adjoint without a domain check |
+| Wave propagation or inversion | PDE, Fourier, and Green methods | Forgetting boundary conditions in the kernel or spectrum |
+| Spacetime or field constraints | Tensor and symmetry methods | Mistaking coordinate components for invariant statements |
+
+## Diagnostic Checklist
+
+- What is the state space, configuration space, manifold, or function space?
+- What object generates motion: action, Hamiltonian, differential operator, connection, or field equation?
+- Which observables are meaningful in this model, and where are they defined?
+- Which boundary conditions, domains, gauges, or asymptotic assumptions are part of the model?
+- Which symmetry is being used, and does it commute with the operator or equation in question?
+- What limiting case should reproduce a familiar classical, quantum, PDE, or geometric result?
 
 ## Common Failure Modes
 
-- Treating stress-energy as a label without checking its hypotheses.
-- Using Einstein tensor in a setting where the required structure has not been built.
-- Forgetting that field equation may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+- Starting from a famous formula before naming its hypotheses.
+- Mixing Lagrangian, Hamiltonian, and operator routes without checking that the transformations are valid.
+- Suppressing domains for unbounded operators because finite matrices feel familiar.
+- Using Fourier or Green formulas from the wrong boundary-value problem.
+- Treating tensor equations as index manipulation rather than coordinate-independent claims.
+
+## Mini Synthesis
+
+A complete solution should have three visible endings: a mathematical conclusion, a physical interpretation, and a caveat saying which assumption would break the route. This habit is what turns calculation into mathematical physics rather than formal analogy.
 
 ## Worked Example Queue
 
-1. A minimal concrete example where stress-energy is visible by direct inspection.
-2. A proof or derivation where Einstein tensor supplies the decisive step.
-3. A boundary example where field equation forces a handoff or stronger hypothesis.
+- stress-energy: concrete example, nonexample, and routing cue.
+- Einstein tensor: concrete example, nonexample, and routing cue.
+- field equation: concrete example, nonexample, and routing cue.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Write the core state space, observable rule, and evolution rule for the worked model in this chapter.
+2. Reproduce the main derivation with one hypothesis changed, and state exactly where the route breaks or still works.
+3. Give one problem that belongs in this chapter and one that must route to a prerequisite or continuation chapter.
+4. Explain the physical interpretation of the main formula without changing the mathematical assumptions.
 
 ## Source Notes
 
 - Primary index: `docs/mathematical-physics-source-notes.md`.
 - Source cache family: `sources/mathematical-physics/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Source posture: clean-room authoring from standard mathematical knowledge and repo source boundaries; no restricted source prose or unavailable cache text used.

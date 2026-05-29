@@ -13,109 +13,119 @@ exports:
 
 ## Question
 
-How to recognize the part of Mathematical Physics where qft and scattering preview is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+What changes when quantum mechanics allows variable particle number, asymptotic scattering states, and field-theoretic variational principles?
 
 ## Learning Targets
 
-- Use Fock space as a load-bearing idea, not just as vocabulary.
-- Use scattering as a load-bearing idea, not just as vocabulary.
-- Use path-integral boundary as a load-bearing idea, not just as vocabulary.
-- Build a worked example around Fock space.
-- Explain when a problem involving qft and scattering preview should instead route to a prerequisite or continuation chapter.
+- Describe Fock space as a direct sum of n-particle sectors.
+- Use creation and annihilation operators as structured maps between sectors.
+- Read scattering through asymptotic comparison of interacting and free evolutions.
+- Treat path integrals as a preview tied to stationary phase, not as a replacement for rigor.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/mathematical-physics-source-notes.md` and the local source family
-under `sources/mathematical-physics/` as the boundary map. It avoids copying restricted
-source prose.
+This chapter assumes functional analysis, differential geometry, Lie theory, and partial differential equations at the level listed in `book.json`. It uses `docs/mathematical-physics-source-notes.md` and `sources/mathematical-physics/` as source boundaries. The exposition below is clean-room synthesis: no restricted cache prose is copied or reconstructed.
 
 ## Motivation
 
-The point of this chapter is to stop treating qft and scattering preview as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is Fock space, scattering, and path-integral boundary.
+Mathematical physics is not one method. It is a disciplined match between a physical question and the mathematical structure that can carry it. For this chapter the load-bearing targets are Fock space, scattering, and path-integral boundary. The learner should leave able to name the model data, choose the correct route, carry out one derivation, and say what the answer means physically.
 
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of Fock space.
-Third, use scattering and path-integral boundary to check whether the proposed argument is valid.
+A reliable habit is to separate four layers:
+
+1. State space: where possible states live.
+2. Generator: what produces motion, evolution, or constraint.
+3. Observable: what can be measured or compared.
+4. Boundary data: what domains, endpoints, gauges, or asymptotics are part of the model.
+
+Skipping one layer is usually how formal calculations become wrong.
 
 ## Core Definitions
 
 > [!def] QFT And Scattering Preview Core Object {#def:mathematical-physics-qft-and-scattering-preview}
-> The core object of this chapter is the structure that packages Fock space, scattering, and path-integral boundary
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> A QFT preview model replaces one fixed-particle Hilbert space by Fock space, where particle number can change. Creation and annihilation operators move between sectors. Scattering theory compares interacting dynamics with free asymptotic dynamics through wave operators and an S-matrix when those objects exist.
 
 > [!thm] QFT And Scattering Preview Working Test {#thm:mathematical-physics-qft-and-scattering-preview}
-> A problem belongs in this chapter when its solution genuinely depends on
-> Fock space, scattering, and path-integral boundary. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> Use this chapter as a boundary chapter. It may introduce Fock space, scattering notation, and action-functional intuition, but claims about interacting fields require extra analytic machinery not developed in the preceding quantum-mechanics chapters.
 
 ## Standard Workflow
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of Fock space, scattering, and path-integral boundary is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+1. Name the state space before writing equations.
+2. State the generator: action, Hamiltonian, operator, connection, or field equation.
+3. Record domains, boundary conditions, and symmetry assumptions.
+4. Compute in the representation where the structure is simplest.
+5. Translate the answer back into physical language and check limiting cases.
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+This workflow keeps the learner from using a famous formula outside the hypotheses that make the formula true.
 
-## Worked Example
+## Worked Route: bosonic ladder on Fock space
 
-> [!ex] First Routing Example {#ex:mathematical-physics-qft-and-scattering-preview}
-> Problem: Decide whether a sample task belongs to qft and scattering preview.
-> Setup: Compare the task against the targets Fock space, scattering, and path-integral boundary.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where Fock space is visible.
-> 4. Try one boundary case where scattering fails or must be strengthened.
-> Answer: The task belongs here exactly when Fock space, scattering, and path-integral boundary control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+For one mode, bosonic Fock space has orthonormal basis |0>, |1>, |2>, ... . Define
 
-## Proof And Computation Pattern
+```text
+a |n> = sqrt(n) |n-1>,
+a_star |n> = sqrt(n+1) |n+1>.
+```
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to Fock space, and then use scattering as the first test. If the test
-passes, continue to path-integral boundary. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+Then a a_star |n> = (n+1) |n>, while a_star a |n> = n |n>. Hence [a,a_star] |n> = |n>. The number operator N = a_star a satisfies N |n> = n |n>. This is the oscillator algebra, but the interpretation changes: |n> records n quanta in a mode.
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to Fock space, verify the
-condition attached to scattering, and report the conclusion with the assumptions
-still attached.
+Scattering theory asks whether a state that looks free in the distant past evolves through interaction and again looks free in the distant future. Formally one studies wave operators Omega_- and Omega_+ and sets S = Omega_+^* Omega_- when the construction is valid.
+
+## Physical Interpretation
+
+The field-theory preview keeps three ideas visible: variable particle number, symmetry representation on fields, and asymptotic comparison. The path integral is introduced as stationary-phase intuition for action principles, not as license to ignore operator domains.
+
+## Boundary Cases And Nonexamples
+
+Many QFT formulas are formal without renormalization, domain control, or distribution-valued fields. This chapter marks the continuation map rather than pretending the whole subject follows from finite-dimensional quantum mechanics.
+
+A useful nonexample is any solution that keeps the vocabulary but drops the structure. If a problem mentions Fock space but never specifies a state space or admissible maps, the words are not doing mathematical work yet.
+
+## Route Selection
+
+| Need | Use this route | Main trap |
+|---|---|---|
+| Equations from an action | Variational mechanics | Dropping boundary terms without checking endpoint conditions |
+| Conserved quantities or flow | Hamiltonian mechanics | Treating canonical coordinates as coordinate-free data |
+| Measurement predictions | Operator and spectral language | Calling a symmetric expression self-adjoint without a domain check |
+| Wave propagation or inversion | PDE, Fourier, and Green methods | Forgetting boundary conditions in the kernel or spectrum |
+| Spacetime or field constraints | Tensor and symmetry methods | Mistaking coordinate components for invariant statements |
+
+## Diagnostic Checklist
+
+- What is the state space, configuration space, manifold, or function space?
+- What object generates motion: action, Hamiltonian, differential operator, connection, or field equation?
+- Which observables are meaningful in this model, and where are they defined?
+- Which boundary conditions, domains, gauges, or asymptotic assumptions are part of the model?
+- Which symmetry is being used, and does it commute with the operator or equation in question?
+- What limiting case should reproduce a familiar classical, quantum, PDE, or geometric result?
 
 ## Common Failure Modes
 
-- Treating Fock space as a label without checking its hypotheses.
-- Using scattering in a setting where the required structure has not been built.
-- Forgetting that path-integral boundary may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+- Starting from a famous formula before naming its hypotheses.
+- Mixing Lagrangian, Hamiltonian, and operator routes without checking that the transformations are valid.
+- Suppressing domains for unbounded operators because finite matrices feel familiar.
+- Using Fourier or Green formulas from the wrong boundary-value problem.
+- Treating tensor equations as index manipulation rather than coordinate-independent claims.
+
+## Mini Synthesis
+
+A complete solution should have three visible endings: a mathematical conclusion, a physical interpretation, and a caveat saying which assumption would break the route. This habit is what turns calculation into mathematical physics rather than formal analogy.
 
 ## Worked Example Queue
 
-1. A minimal concrete example where Fock space is visible by direct inspection.
-2. A proof or derivation where scattering supplies the decisive step.
-3. A boundary example where path-integral boundary forces a handoff or stronger hypothesis.
+- Fock space: concrete example, nonexample, and routing cue.
+- scattering: concrete example, nonexample, and routing cue.
+- path-integral boundary: concrete example, nonexample, and routing cue.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Write the core state space, observable rule, and evolution rule for the worked model in this chapter.
+2. Reproduce the main derivation with one hypothesis changed, and state exactly where the route breaks or still works.
+3. Give one problem that belongs in this chapter and one that must route to a prerequisite or continuation chapter.
+4. Explain the physical interpretation of the main formula without changing the mathematical assumptions.
 
 ## Source Notes
 
 - Primary index: `docs/mathematical-physics-source-notes.md`.
 - Source cache family: `sources/mathematical-physics/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Source posture: clean-room authoring from standard mathematical knowledge and repo source boundaries; no restricted source prose or unavailable cache text used.

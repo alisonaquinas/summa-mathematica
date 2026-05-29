@@ -4,6 +4,24 @@
     {
       "id": "def:mathematical-physics-black-holes-and-cosmology",
       "deps": []
+    },
+    {
+      "id": "def:mathematical-physics-black-holes-and-cosmology-schwarzschild",
+      "deps": [
+        "def:mathematical-physics-black-holes-and-cosmology"
+      ]
+    },
+    {
+      "id": "def:mathematical-physics-black-holes-and-cosmology-flrw",
+      "deps": [
+        "def:mathematical-physics-black-holes-and-cosmology"
+      ]
+    },
+    {
+      "id": "def:mathematical-physics-black-holes-and-cosmology-causal-structure",
+      "deps": [
+        "def:mathematical-physics-black-holes-and-cosmology"
+      ]
     }
   ],
   "theorems": [

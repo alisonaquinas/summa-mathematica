@@ -4,6 +4,24 @@
     {
       "id": "def:mathematical-physics-classical-to-quantum-models",
       "deps": []
+    },
+    {
+      "id": "def:mathematical-physics-classical-to-quantum-models-hamiltonian-mechanics",
+      "deps": [
+        "def:mathematical-physics-classical-to-quantum-models"
+      ]
+    },
+    {
+      "id": "def:mathematical-physics-classical-to-quantum-models-observables",
+      "deps": [
+        "def:mathematical-physics-classical-to-quantum-models"
+      ]
+    },
+    {
+      "id": "def:mathematical-physics-classical-to-quantum-models-state-spaces",
+      "deps": [
+        "def:mathematical-physics-classical-to-quantum-models"
+      ]
     }
   ],
   "theorems": [

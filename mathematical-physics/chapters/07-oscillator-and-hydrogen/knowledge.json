@@ -4,6 +4,24 @@
     {
       "id": "def:mathematical-physics-oscillator-and-hydrogen",
       "deps": []
+    },
+    {
+      "id": "def:mathematical-physics-oscillator-and-hydrogen-ladder-operators",
+      "deps": [
+        "def:mathematical-physics-oscillator-and-hydrogen"
+      ]
+    },
+    {
+      "id": "def:mathematical-physics-oscillator-and-hydrogen-central-potentials",
+      "deps": [
+        "def:mathematical-physics-oscillator-and-hydrogen"
+      ]
+    },
+    {
+      "id": "def:mathematical-physics-oscillator-and-hydrogen-spectral-examples",
+      "deps": [
+        "def:mathematical-physics-oscillator-and-hydrogen"
+      ]
     }
   ],
   "theorems": [

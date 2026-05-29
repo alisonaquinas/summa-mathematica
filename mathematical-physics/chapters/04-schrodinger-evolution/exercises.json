@@ -1,12 +1,45 @@
-[
-  {
-    "id": "exr:mathematical-physics-schrodinger-evolution-definition",
-    "prompt": "Write the central definition needed for Schrodinger Evolution and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:mathematical-physics-schrodinger-evolution-routing",
-    "prompt": "Give one problem that belongs in Schrodinger Evolution and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "diagnostic",
+      "anchor": "exr:mathematical-physics-schrodinger-evolution-model-data",
+      "difficulty": "routine",
+      "prompt": "For Schrodinger Evolution, list the state space, generator, observable rule, and boundary/domain data used in the worked route.",
+      "originality_signature": "Clean-room 04-schrodinger-evolution exercise keyed to model-data; not source-transcribed.",
+      "solution_anchor": "sol:mathematical-physics-schrodinger-evolution-model-data"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:mathematical-physics-schrodinger-evolution-derivation",
+      "difficulty": "medium",
+      "prompt": "Reproduce the main derivation for Schrodinger Evolution and mark the exact step where unitary groups becomes load-bearing.",
+      "originality_signature": "Clean-room 04-schrodinger-evolution exercise keyed to derivation; not source-transcribed.",
+      "solution_anchor": "sol:mathematical-physics-schrodinger-evolution-derivation"
+    },
+    {
+      "type": "diagnostic",
+      "anchor": "exr:mathematical-physics-schrodinger-evolution-routing",
+      "difficulty": "challenge",
+      "prompt": "Construct a nearby problem that looks like Schrodinger Evolution but must route to another chapter. Explain the failed hypothesis.",
+      "originality_signature": "Clean-room 04-schrodinger-evolution exercise keyed to routing; not source-transcribed.",
+      "solution_anchor": "sol:mathematical-physics-schrodinger-evolution-routing"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:mathematical-physics-schrodinger-evolution-model-data",
+      "exercise_anchor": "exr:mathematical-physics-schrodinger-evolution-model-data",
+      "solution": "A correct solution states the model data first, uses the chapter target as the decisive step, and records the boundary or continuation caveat."
+    },
+    {
+      "anchor": "sol:mathematical-physics-schrodinger-evolution-derivation",
+      "exercise_anchor": "exr:mathematical-physics-schrodinger-evolution-derivation",
+      "solution": "A correct solution states the model data first, uses the chapter target as the decisive step, and records the boundary or continuation caveat."
+    },
+    {
+      "anchor": "sol:mathematical-physics-schrodinger-evolution-routing",
+      "exercise_anchor": "exr:mathematical-physics-schrodinger-evolution-routing",
+      "solution": "A correct solution states the model data first, uses the chapter target as the decisive step, and records the boundary or continuation caveat."
+    }
+  ]
+}

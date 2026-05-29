@@ -4,6 +4,24 @@
     {
       "id": "def:mathematical-physics-hilbert-space-quantum-mechanics",
       "deps": []
+    },
+    {
+      "id": "def:mathematical-physics-hilbert-space-quantum-mechanics-states",
+      "deps": [
+        "def:mathematical-physics-hilbert-space-quantum-mechanics"
+      ]
+    },
+    {
+      "id": "def:mathematical-physics-hilbert-space-quantum-mechanics-observables",
+      "deps": [
+        "def:mathematical-physics-hilbert-space-quantum-mechanics"
+      ]
+    },
+    {
+      "id": "def:mathematical-physics-hilbert-space-quantum-mechanics-spectral-measures",
+      "deps": [
+        "def:mathematical-physics-hilbert-space-quantum-mechanics"
+      ]
     }
   ],
   "theorems": [

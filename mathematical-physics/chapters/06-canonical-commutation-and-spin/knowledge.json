@@ -4,6 +4,24 @@
     {
       "id": "def:mathematical-physics-canonical-commutation-and-spin",
       "deps": []
+    },
+    {
+      "id": "def:mathematical-physics-canonical-commutation-and-spin-ccr",
+      "deps": [
+        "def:mathematical-physics-canonical-commutation-and-spin"
+      ]
+    },
+    {
+      "id": "def:mathematical-physics-canonical-commutation-and-spin-stone-von-neumann",
+      "deps": [
+        "def:mathematical-physics-canonical-commutation-and-spin"
+      ]
+    },
+    {
+      "id": "def:mathematical-physics-canonical-commutation-and-spin-su2-spin",
+      "deps": [
+        "def:mathematical-physics-canonical-commutation-and-spin"
+      ]
     }
   ],
   "theorems": [

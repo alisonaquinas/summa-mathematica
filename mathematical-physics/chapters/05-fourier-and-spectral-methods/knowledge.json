@@ -4,6 +4,24 @@
     {
       "id": "def:mathematical-physics-fourier-and-spectral-methods",
       "deps": []
+    },
+    {
+      "id": "def:mathematical-physics-fourier-and-spectral-methods-fourier-transform",
+      "deps": [
+        "def:mathematical-physics-fourier-and-spectral-methods"
+      ]
+    },
+    {
+      "id": "def:mathematical-physics-fourier-and-spectral-methods-momentum-representation",
+      "deps": [
+        "def:mathematical-physics-fourier-and-spectral-methods"
+      ]
+    },
+    {
+      "id": "def:mathematical-physics-fourier-and-spectral-methods-sobolev-bridge",
+      "deps": [
+        "def:mathematical-physics-fourier-and-spectral-methods"
+      ]
     }
   ],
   "theorems": [

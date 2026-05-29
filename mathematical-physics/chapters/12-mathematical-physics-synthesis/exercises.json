@@ -1,12 +1,45 @@
-[
-  {
-    "id": "exr:mathematical-physics-mathematical-physics-synthesis-definition",
-    "prompt": "Write the central definition needed for Mathematical Physics Synthesis and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:mathematical-physics-mathematical-physics-synthesis-routing",
-    "prompt": "Give one problem that belongs in Mathematical Physics Synthesis and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "diagnostic",
+      "anchor": "exr:mathematical-physics-mathematical-physics-synthesis-model-data",
+      "difficulty": "routine",
+      "prompt": "For Mathematical Physics Synthesis, list the state space, generator, observable rule, and boundary/domain data used in the worked route.",
+      "originality_signature": "Clean-room 12-mathematical-physics-synthesis exercise keyed to model-data; not source-transcribed.",
+      "solution_anchor": "sol:mathematical-physics-mathematical-physics-synthesis-model-data"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:mathematical-physics-mathematical-physics-synthesis-derivation",
+      "difficulty": "medium",
+      "prompt": "Reproduce the main derivation for Mathematical Physics Synthesis and mark the exact step where operator-domain routing becomes load-bearing.",
+      "originality_signature": "Clean-room 12-mathematical-physics-synthesis exercise keyed to derivation; not source-transcribed.",
+      "solution_anchor": "sol:mathematical-physics-mathematical-physics-synthesis-derivation"
+    },
+    {
+      "type": "diagnostic",
+      "anchor": "exr:mathematical-physics-mathematical-physics-synthesis-routing",
+      "difficulty": "challenge",
+      "prompt": "Construct a nearby problem that looks like Mathematical Physics Synthesis but must route to another chapter. Explain the failed hypothesis.",
+      "originality_signature": "Clean-room 12-mathematical-physics-synthesis exercise keyed to routing; not source-transcribed.",
+      "solution_anchor": "sol:mathematical-physics-mathematical-physics-synthesis-routing"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:mathematical-physics-mathematical-physics-synthesis-model-data",
+      "exercise_anchor": "exr:mathematical-physics-mathematical-physics-synthesis-model-data",
+      "solution": "A correct solution states the model data first, uses the chapter target as the decisive step, and records the boundary or continuation caveat."
+    },
+    {
+      "anchor": "sol:mathematical-physics-mathematical-physics-synthesis-derivation",
+      "exercise_anchor": "exr:mathematical-physics-mathematical-physics-synthesis-derivation",
+      "solution": "A correct solution states the model data first, uses the chapter target as the decisive step, and records the boundary or continuation caveat."
+    },
+    {
+      "anchor": "sol:mathematical-physics-mathematical-physics-synthesis-routing",
+      "exercise_anchor": "exr:mathematical-physics-mathematical-physics-synthesis-routing",
+      "solution": "A correct solution states the model data first, uses the chapter target as the decisive step, and records the boundary or continuation caveat."
+    }
+  ]
+}

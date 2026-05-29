@@ -4,6 +4,24 @@
     {
       "id": "def:mathematical-physics-spacetime-manifolds",
       "deps": []
+    },
+    {
+      "id": "def:mathematical-physics-spacetime-manifolds-lorentzian-metrics",
+      "deps": [
+        "def:mathematical-physics-spacetime-manifolds"
+      ]
+    },
+    {
+      "id": "def:mathematical-physics-spacetime-manifolds-connections",
+      "deps": [
+        "def:mathematical-physics-spacetime-manifolds"
+      ]
+    },
+    {
+      "id": "def:mathematical-physics-spacetime-manifolds-curvature",
+      "deps": [
+        "def:mathematical-physics-spacetime-manifolds"
+      ]
     }
   ],
   "theorems": [

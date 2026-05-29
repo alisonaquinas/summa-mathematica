@@ -1,7 +1,10 @@
 # Aquinas Style QA: QFT And Scattering Preview
 
-- Status: first-pass generated draft.
+- Status: expanded clean-room teaching chapter.
 - Question present: yes.
-- Definitions and theorem anchors: present.
-- Worked example queue: present.
-- Chapter-specific next step: add source-specific worked Mathematical Physics examples, proof routes, and exercise solutions.
+- Definitions and theorem anchors: present and preserved.
+- Worked derivation: yes; bosonic ladder on Fock space.
+- Physical interpretation: yes.
+- Boundary/nonexample diagnostics: yes.
+- Sidecars aligned: `source-map.md`, `examples.json`, `exercises.json`, and `knowledge.json` updated.
+- Rights posture: no restricted source prose copied or fabricated.

@@ -4,6 +4,24 @@
     {
       "id": "def:mathematical-physics-mathematical-physics-synthesis",
       "deps": []
+    },
+    {
+      "id": "def:mathematical-physics-mathematical-physics-synthesis-operator-domain-routing",
+      "deps": [
+        "def:mathematical-physics-mathematical-physics-synthesis"
+      ]
+    },
+    {
+      "id": "def:mathematical-physics-mathematical-physics-synthesis-geometry-physics-bridge",
+      "deps": [
+        "def:mathematical-physics-mathematical-physics-synthesis"
+      ]
+    },
+    {
+      "id": "def:mathematical-physics-mathematical-physics-synthesis-continuation-map",
+      "deps": [
+        "def:mathematical-physics-mathematical-physics-synthesis"
+      ]
     }
   ],
   "theorems": [

@@ -1,14 +1,27 @@
 [
   {
     "id": "ex:mathematical-physics-hilbert-space-quantum-mechanics",
-    "problem": "Classify a starter task for Hilbert Space Quantum Mechanics.",
-    "setup": "The task mentions states, observables, spectral measures.",
+    "problem": "Carry the chapter route for Hilbert Space Quantum Mechanics.",
+    "setup": "Targets: states, observables, spectral measures.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Name the state space and generator.",
+      "State boundary, domain, or symmetry assumptions before computing.",
+      "Perform the chapter-specific derivation or reduction.",
+      "Translate the result into physical interpretation and check one boundary case."
     ],
-    "answer": "The task belongs in Hilbert Space Quantum Mechanics when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "The worked route `two-level measurement` supplies the canonical computation.",
+    "check": "The calculation is valid only with the stated model data; deleting domains, boundary conditions, or symmetry assumptions changes the problem."
+  },
+  {
+    "id": "ex:mathematical-physics-hilbert-space-quantum-mechanics-routing",
+    "problem": "Decide whether a task belongs in Hilbert Space Quantum Mechanics.",
+    "setup": "The surface words mention states, but the solution may require another chapter.",
+    "steps": [
+      "Identify which target is load-bearing rather than decorative.",
+      "Check whether the needed theorem lives in this chapter or in an adjacent prerequisite.",
+      "Route to this chapter only if its core object controls the computation."
+    ],
+    "answer": "The task belongs here when states, observables, spectral measures determine the solution route.",
+    "check": "If the same solution works after replacing the chapter vocabulary by generic linear algebra or calculus, route elsewhere."
   }
 ]

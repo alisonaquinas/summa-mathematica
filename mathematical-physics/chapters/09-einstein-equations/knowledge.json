@@ -4,6 +4,24 @@
     {
       "id": "def:mathematical-physics-einstein-equations",
       "deps": []
+    },
+    {
+      "id": "def:mathematical-physics-einstein-equations-stress-energy",
+      "deps": [
+        "def:mathematical-physics-einstein-equations"
+      ]
+    },
+    {
+      "id": "def:mathematical-physics-einstein-equations-einstein-tensor",
+      "deps": [
+        "def:mathematical-physics-einstein-equations"
+      ]
+    },
+    {
+      "id": "def:mathematical-physics-einstein-equations-field-equation",
+      "deps": [
+        "def:mathematical-physics-einstein-equations"
+      ]
     }
   ],
   "theorems": [

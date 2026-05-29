@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="280" viewBox="0 0 720 280" role="img" aria-labelledby="title desc">
+  <title id="title">Distribution shape comparison</title>
+  <desc id="desc">Normal is symmetric, exponential is decreasing on nonnegative support, and chi-square is right-skewed.</desc>
+  <rect width="720" height="280" fill="#ffffff"/>
+  <line x1="48" y1="228" x2="672" y2="228" stroke="#333333" stroke-width="2"/>
+  <line x1="48" y1="42" x2="48" y2="228" stroke="#333333" stroke-width="2"/>
+  <path d="M64 226 C120 226 150 116 205 116 C260 116 292 226 348 226" fill="none" stroke="#2563eb" stroke-width="4"/>
+  <path d="M380 72 C420 114 446 157 470 228" fill="none" stroke="#059669" stroke-width="4"/>
+  <path d="M506 226 C526 178 560 129 604 136 C640 142 654 184 666 226" fill="none" stroke="#b45309" stroke-width="4"/>
+  <text x="170" y="254" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111111">normal: symmetric</text>
+  <text x="435" y="254" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111111">exponential: wait</text>
+  <text x="590" y="254" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111111">chi-square: right skew</text>
+  <text x="360" y="30" font-family="Arial, sans-serif" font-size="20" text-anchor="middle" fill="#111111">shape and support matter before formula choice</text>
+</svg>

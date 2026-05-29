@@ -1,6 +1,6 @@
 # Source Map
 
-- Clean-room source: probability-statistics-repo-derived section 16.
+- Clean-room source: probability-statistics-repo-derived ch.16.
 - Applied statistics alignment: openstax-introductory-statistics-2e for descriptive statistics, two-sample inference, chi-square tests, regression/ANOVA reporting, and capstone report structure.
 - Simulation alignment: probabilitycourse-web for simulation and bootstrap routing.
 - Restricted boundary check: evans-rosenthal-probability-statistics for inference/model-check coherence only.

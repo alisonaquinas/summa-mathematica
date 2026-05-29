@@ -12,6 +12,30 @@
     "check": "The model needs fixed n, independent trials, and constant p."
   },
   {
+    "id": "ex:05-common-distributions-normal",
+    "problem": "Measurement errors are modeled as X~Normal(70,8). Approximate P(62<X<78).",
+    "setup": "Standardize both cutoffs with mean 70 and standard deviation 8.",
+    "steps": [
+      "For 62, z=(62-70)/8=-1.",
+      "For 78, z=(78-70)/8=1.",
+      "Use the standard normal area P(-1<Z<1) approx 0.683."
+    ],
+    "answer": "P(62<X<78) approx 0.683.",
+    "check": "The normal model is symmetric on the real line, so skewed or bounded data need a different check."
+  },
+  {
+    "id": "ex:05-common-distributions-geometric-uniform",
+    "problem": "A sensor independently detects a signal on each scan with probability 0.25. Find the probability that the first detection occurs on scan 4. Then, for a uniformly chosen time between 0 and 10 minutes, find P(2<T<5).",
+    "setup": "Use a geometric model for the first success and a uniform model for constant density on [0,10].",
+    "steps": [
+      "Geometric probability is P(X=4)=(0.75)^3(0.25).",
+      "This is approximately 0.1055.",
+      "Uniform probability is P(2<T<5)=(5-2)/(10-0)=0.3."
+    ],
+    "answer": "The geometric probability is about 0.106 and the uniform interval probability is 0.3.",
+    "check": "Geometric counts trials; uniform probabilities use interval length."
+  },
+  {
     "id": "ex:05-common-distributions-diagnostic",
     "problem": "Calls arrive at rate 4 per hour. Under a Poisson model, find P(no calls in 30 minutes).",
     "setup": "For half an hour, lambda=4*0.5=2.",
@@ -22,5 +46,41 @@
     ],
     "answer": "P(X=0)=e^(-2) approx 0.135.",
     "check": "Using lambda=4 would answer a one-hour question."
+  },
+  {
+    "id": "ex:05-common-distributions-inference",
+    "problem": "A sample of n=16 has unknown population sigma. Which reference family belongs to a one-mean test, and why not z?",
+    "setup": "Unknown sigma is replaced by sample s.",
+    "steps": [
+      "The statistic is (xbar-mu0)/(s/sqrt(n)).",
+      "Replacing sigma by s adds uncertainty.",
+      "Under normal population assumptions, use t with n-1=15 df."
+    ],
+    "answer": "Use the t family with 15 degrees of freedom.",
+    "check": "z is the known-sigma or large-sample approximation, not the exact small-sample reference here."
+  },
+  {
+    "id": "ex:05-common-distributions-chi-square",
+    "problem": "A normal population is tested against sigma_0^2=10. A sample of n=12 has s^2=18. Find the chi-square test statistic and reference family.",
+    "setup": "For normal data, (n-1)S^2/sigma_0^2 follows chi-square with n-1 degrees of freedom under the null.",
+    "steps": [
+      "Degrees of freedom are 12-1=11.",
+      "The statistic is (11)(18)/10=19.8.",
+      "A larger-than-expected sample variance uses the right tail of chi-square_11."
+    ],
+    "answer": "Use statistic 19.8 with chi-square reference distribution on 11 df.",
+    "check": "This routing depends on a normal-population variance model."
+  },
+  {
+    "id": "ex:05-common-distributions-f",
+    "problem": "A one-way ANOVA summary gives between-group mean square 24 and within-group mean square 6, with df 2 and 27. Find the F statistic and reference family.",
+    "setup": "ANOVA compares explained variation per degree of freedom to residual variation per degree of freedom.",
+    "steps": [
+      "Compute F=MS_between/MS_within=24/6=4.",
+      "Numerator df is 2.",
+      "Denominator df is 27."
+    ],
+    "answer": "Compare F=4 to an F distribution with (2,27) degrees of freedom.",
+    "check": "F is a ratio reference; swapping numerator and denominator changes the statistic and the tail."
   }
 ]

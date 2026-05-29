@@ -1,3 +1,22 @@
 {
-  "figures": []
+  "figures": [
+    {
+      "id": "distribution-shapes",
+      "engine": "svg",
+      "src": "distribution-shapes.svg",
+      "alt": "Comparison of normal, exponential, and chi-square distribution shapes"
+    },
+    {
+      "id": "joint-transform",
+      "engine": "svg",
+      "src": "joint-transform.svg",
+      "alt": "Unit square transformed by U equals X plus Y with triangular support slices"
+    },
+    {
+      "id": "bayesian-updating-flow",
+      "engine": "svg",
+      "src": "bayesian-updating-flow.svg",
+      "alt": "Bayesian prior likelihood posterior and predictive workflow"
+    }
+  ]
 }

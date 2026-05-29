@@ -2,7 +2,7 @@
 title: Random Variables
 status: tested
 sources:
-  - probability-statistics-repo-derived section 3
+  - probability-statistics-repo-derived ch.3
 kg_deps:
   def:probability-statistics-random-variables: []
   thm:probability-statistics-random-variables-test:

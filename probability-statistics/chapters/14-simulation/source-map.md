@@ -1,6 +1,6 @@
 # Source Map
 
-- Clean-room source: probability-statistics-repo-derived section 14.
+- Clean-room source: probability-statistics-repo-derived ch.14.
 - Web routing alignment: probabilitycourse-web for simulation, Monte Carlo, bootstrap, and random-process routing.
 - Restricted boundary check: evans-rosenthal-probability-statistics for Monte Carlo uncertainty boundaries only.
 - Local source alignment: docs/probability-statistics-source-notes.md, docs/probability-statistics-skills.md, docs/probability-statistics-cross-index.md, and docs/probability-statistics-glossary.md.

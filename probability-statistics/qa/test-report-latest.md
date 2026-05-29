@@ -1,6 +1,6 @@
 # Book test report — `probability-statistics`
 
-**Generated:** 2026-05-26T14:18:25+00:00
+**Generated:** 2026-05-29T00:54:21+00:00
 
 ## Gate A (build/render)
 
@@ -31,8 +31,11 @@ lint_cross_refs: all checks passed
 - book: C:\Users\aaqui\math-student-skills\summa-mathematica\probability-statistics
 - mode: check
 
+- OK    [distribution-shapes] svg: source OK (check mode)
+- OK    [joint-transform] svg: source OK (check mode)
+- OK    [bayesian-updating-flow] svg: source OK (check mode)
 
-## Summary: 0 ok, 0 xfail, 0 error(s)
+## Summary: 3 ok, 0 xfail, 0 error(s)
 ```
 
 ### A:latex — PASS
@@ -97,7 +100,7 @@ All checks passed.
 
 | source | listed in book? | referenced by chapters | load-bearing covered? |
 |--------|----------------|----------------------|----------------------|
-| probability-statistics-repo-derived | yes | yes | n/a |
+| probability-statistics-repo-derived | yes | yes | yes |
 
 All checks passed.
 ```

@@ -12,6 +12,18 @@
     "check": "The joint entry 0.30 is not P(X=0)P(Y=1)=0.35."
   },
   {
+    "id": "ex:06-joint-distributions-covariance",
+    "problem": "Using the joint table, compute Cov(X,Y) and Corr(X,Y).",
+    "setup": "X and Y are 0-1 variables, so expectations come from row, column, and joint probabilities.",
+    "steps": [
+      "E[X]=0.10+0.40=0.50 and E[Y]=0.30+0.40=0.70.",
+      "E[XY]=0.40, so Cov(X,Y)=0.40-(0.50)(0.70)=0.05.",
+      "Var(X)=0.25 and Var(Y)=0.21, so Corr(X,Y)=0.05/sqrt(0.25*0.21) approx 0.218."
+    ],
+    "answer": "Cov(X,Y)=0.05 and Corr(X,Y) approx 0.218.",
+    "check": "The positive sign agrees with P(Y=1 | X=1)=0.80 being larger than P(Y=1)=0.70."
+  },
+  {
     "id": "ex:06-joint-distributions-diagnostic",
     "problem": "Let X and Y be independent fair dice. Find P(X+Y=5) by convolution.",
     "setup": "Sum over x with y=5-x also in 1,...,6.",
@@ -22,5 +34,30 @@
     ],
     "answer": "P(X+Y=5)=4/36=1/9.",
     "check": "Convolution counts ordered pairs because X and Y are separate dice."
+  },
+  {
+    "id": "ex:06-joint-distributions-continuous",
+    "problem": "For f(x,y)=2 on 0<y<x<1, find f_X(x) and P(Y<1/2).",
+    "setup": "Integrate only over the triangular support.",
+    "steps": [
+      "For fixed x, legal y runs from 0 to x.",
+      "f_X(x)=int_0^x 2 dy=2x for 0<x<1.",
+      "For P(Y<1/2), split at x=1/2 because min(x,1/2) changes.",
+      "Compute int_0^(1/2) int_0^x 2 dy dx + int_(1/2)^1 int_0^(1/2) 2 dy dx = 3/4."
+    ],
+    "answer": "f_X(x)=2x and P(Y<1/2)=3/4.",
+    "check": "Rectangular limits would overcount points outside 0<y<x<1."
+  },
+  {
+    "id": "ex:06-joint-distributions-transform",
+    "problem": "Let X and Y be independent Uniform(0,1). Set U=X+Y and V=X. Find the density of U.",
+    "setup": "Use x=v, y=u-v. The Jacobian absolute value is 1.",
+    "steps": [
+      "The original support becomes 0<v<1 and 0<u-v<1.",
+      "For 0<u<1, legal v runs from 0 to u, so f_U(u)=int_0^u 1 dv=u.",
+      "For 1<u<2, legal v runs from u-1 to 1, so f_U(u)=int_(u-1)^1 1 dv=2-u."
+    ],
+    "answer": "f_U(u)=u for 0<u<1 and f_U(u)=2-u for 1<u<2.",
+    "check": "The limits come from support geometry, not fixed rectangular bounds."
   }
 ]

@@ -2,7 +2,7 @@
 title: Conditional Probability
 status: tested
 sources:
-  - probability-statistics-repo-derived section 2
+  - probability-statistics-repo-derived ch.2
 kg_deps:
   def:probability-statistics-conditional-probability: []
   thm:probability-statistics-conditional-probability-test:

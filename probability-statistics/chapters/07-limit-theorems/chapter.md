@@ -2,7 +2,7 @@
 title: Limit Theorems
 status: tested
 sources:
-  - probability-statistics-repo-derived section 7
+  - probability-statistics-repo-derived ch.7
   - evans-rosenthal-probability-statistics limit-theorem boundary
   - probabilitycourse-web simulation and CLT routing
 kg_deps:

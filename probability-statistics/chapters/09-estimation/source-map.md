@@ -1,6 +1,6 @@
 # Source Map
 
-- Clean-room source: probability-statistics-repo-derived section 9.
+- Clean-room source: probability-statistics-repo-derived ch.9.
 - Restricted boundary check: evans-rosenthal-probability-statistics for likelihood, sufficient-statistic, and asymptotic-estimation boundaries only.
 - Applied statistics alignment: openstax-introductory-statistics-2e for standard-error and estimate/parameter language.
 - Local source alignment: docs/probability-statistics-source-notes.md, docs/probability-statistics-skills.md, docs/probability-statistics-cross-index.md, and docs/probability-statistics-glossary.md.

@@ -2,7 +2,7 @@
 title: Regression
 status: tested
 sources:
-  - probability-statistics-repo-derived section 12
+  - probability-statistics-repo-derived ch.12
   - openstax-introductory-statistics-2e regression and ANOVA
   - evans-rosenthal-probability-statistics relationship-model boundary
 kg_deps:

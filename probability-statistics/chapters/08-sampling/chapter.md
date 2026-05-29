@@ -2,7 +2,7 @@
 title: Sampling
 status: tested
 sources:
-  - probability-statistics-repo-derived section 8
+  - probability-statistics-repo-derived ch.8
 kg_deps:
   def:probability-statistics-sampling: []
   thm:probability-statistics-sampling-test:

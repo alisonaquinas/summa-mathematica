@@ -2,7 +2,7 @@
 title: Statistical Reporting
 status: tested
 sources:
-  - probability-statistics-repo-derived section 15
+  - probability-statistics-repo-derived ch.15
   - openstax-introductory-statistics-2e descriptive statistics and reporting
 kg_deps:
   def:probability-statistics-statistical-reporting: []

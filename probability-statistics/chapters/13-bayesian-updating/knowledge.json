@@ -10,6 +10,24 @@
       "deps": [
         "def:probability-statistics-bayesian-updating"
       ]
+    },
+    {
+      "id": "def:probability-statistics-credible-interval",
+      "deps": [
+        "def:probability-statistics-bayesian-updating"
+      ]
+    },
+    {
+      "id": "def:probability-statistics-posterior-predictive",
+      "deps": [
+        "def:probability-statistics-bayesian-updating"
+      ]
+    },
+    {
+      "id": "def:probability-statistics-bayes-factor",
+      "deps": [
+        "def:probability-statistics-bayesian-updating"
+      ]
     }
   ],
   "theorems": [
@@ -17,7 +35,15 @@
       "id": "thm:probability-statistics-bayesian-updating-test",
       "deps": [
         "def:probability-statistics-bayesian-updating",
-        "def:probability-statistics-prior-sensitivity"
+        "def:probability-statistics-prior-sensitivity",
+        "def:probability-statistics-credible-interval",
+        "def:probability-statistics-posterior-predictive"
+      ]
+    },
+    {
+      "id": "thm:probability-statistics-bayes-factor-caution",
+      "deps": [
+        "def:probability-statistics-bayes-factor"
       ]
     }
   ],
@@ -28,6 +54,10 @@
   "exports": [
     "def:probability-statistics-bayesian-updating",
     "def:probability-statistics-prior-sensitivity",
-    "thm:probability-statistics-bayesian-updating-test"
+    "def:probability-statistics-credible-interval",
+    "def:probability-statistics-posterior-predictive",
+    "def:probability-statistics-bayes-factor",
+    "thm:probability-statistics-bayesian-updating-test",
+    "thm:probability-statistics-bayes-factor-caution"
   ]
 }

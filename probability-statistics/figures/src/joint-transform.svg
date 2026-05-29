@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img" aria-labelledby="title desc">
+  <title id="title">Joint support and transformation</title>
+  <desc id="desc">Lines x plus y equals u cut the unit square with slices that grow until u equals one and then shrink.</desc>
+  <rect width="720" height="300" fill="#ffffff"/>
+  <rect x="80" y="58" width="190" height="190" fill="#eff6ff" stroke="#1f2937" stroke-width="3"/>
+  <line x1="80" y1="210" x2="232" y2="58" stroke="#2563eb" stroke-width="4"/>
+  <line x1="118" y1="248" x2="270" y2="96" stroke="#2563eb" stroke-width="4"/>
+  <line x1="80" y1="248" x2="270" y2="58" stroke="#9ca3af" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="175" y="42" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111111">unit square support</text>
+  <text x="176" y="274" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#111111">slices x+y=u</text>
+  <path d="M330 153 L390 153" stroke="#111111" stroke-width="3"/>
+  <path d="M390 153 L376 143 L376 163 Z" fill="#111111"/>
+  <line x1="450" y1="248" x2="650" y2="248" stroke="#1f2937" stroke-width="3"/>
+  <line x1="450" y1="248" x2="450" y2="58" stroke="#1f2937" stroke-width="3"/>
+  <path d="M450 248 L550 78 L650 248" fill="#ecfdf5" stroke="#059669" stroke-width="4"/>
+  <text x="450" y="270" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="#111111">0</text>
+  <text x="550" y="270" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="#111111">1</text>
+  <text x="650" y="270" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="#111111">2</text>
+  <text x="550" y="42" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111111">density of U=X+Y</text>
+</svg>

@@ -39,6 +39,22 @@
       "originality_signature": "06-joint-distributions-error-diagnosis-clean-room",
       "solution_anchor": "sol:06-joint-distributions-error-diagnosis",
       "problem": "A student says X and Y are independent because P(X=1)=P(Y=1). Fix the test."
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:06-joint-distributions-covariance",
+      "difficulty": "routine",
+      "originality_signature": "06-joint-distributions-covariance-clean-room",
+      "solution_anchor": "sol:06-joint-distributions-covariance",
+      "problem": "Using the table in the chapter, compute Cov(X,Y) from E[XY]-E[X]E[Y]."
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:06-joint-distributions-transform",
+      "difficulty": "medium",
+      "originality_signature": "06-joint-distributions-transform-clean-room",
+      "solution_anchor": "sol:06-joint-distributions-transform",
+      "problem": "For independent Uniform(0,1) variables X,Y and U=X+Y, explain why the density of U changes formula at u=1."
     }
   ],
   "solutions": [
@@ -66,6 +82,16 @@
       "anchor": "sol:06-joint-distributions-error-diagnosis",
       "exercise_anchor": "exr:06-joint-distributions-error-diagnosis",
       "solution": "Equal marginal probabilities do not imply independence. Check p(x,y)=p_X(x)p_Y(y) for all pairs."
+    },
+    {
+      "anchor": "sol:06-joint-distributions-covariance",
+      "exercise_anchor": "exr:06-joint-distributions-covariance",
+      "solution": "From the table, E[X]=0.50, E[Y]=0.70, and E[XY]=0.40. Therefore Cov(X,Y)=0.40-(0.50)(0.70)=0.05."
+    },
+    {
+      "anchor": "sol:06-joint-distributions-transform",
+      "exercise_anchor": "exr:06-joint-distributions-transform",
+      "solution": "The line x+y=u cuts the unit square in a segment. Its length grows as u moves from 0 to 1, then shrinks as u moves from 1 to 2, so f_U(u)=u for 0<u<1 and f_U(u)=2-u for 1<u<2."
     }
   ]
 }

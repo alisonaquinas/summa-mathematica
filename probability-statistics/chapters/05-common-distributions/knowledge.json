@@ -10,6 +10,18 @@
       "deps": [
         "def:probability-statistics-common-distributions"
       ]
+    },
+    {
+      "id": "def:probability-statistics-reference-family",
+      "deps": [
+        "def:probability-statistics-sampling-distributions"
+      ]
+    },
+    {
+      "id": "def:probability-statistics-distribution-assumptions",
+      "deps": [
+        "def:probability-statistics-common-distributions"
+      ]
     }
   ],
   "theorems": [
@@ -17,7 +29,14 @@
       "id": "thm:probability-statistics-common-distributions-test",
       "deps": [
         "def:probability-statistics-common-distributions",
-        "def:probability-statistics-sampling-distributions"
+        "def:probability-statistics-sampling-distributions",
+        "def:probability-statistics-distribution-assumptions"
+      ]
+    },
+    {
+      "id": "thm:probability-statistics-distribution-routing",
+      "deps": [
+        "def:probability-statistics-reference-family"
       ]
     }
   ],
@@ -27,6 +46,9 @@
   "exports": [
     "def:probability-statistics-common-distributions",
     "def:probability-statistics-sampling-distributions",
-    "thm:probability-statistics-common-distributions-test"
+    "def:probability-statistics-reference-family",
+    "def:probability-statistics-distribution-assumptions",
+    "thm:probability-statistics-common-distributions-test",
+    "thm:probability-statistics-distribution-routing"
   ]
 }

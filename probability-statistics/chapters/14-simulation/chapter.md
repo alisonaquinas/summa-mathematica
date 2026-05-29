@@ -2,7 +2,7 @@
 title: Simulation
 status: tested
 sources:
-  - probability-statistics-repo-derived section 14
+  - probability-statistics-repo-derived ch.14
   - probabilitycourse-web simulation routing
   - evans-rosenthal-probability-statistics Monte Carlo boundary
 kg_deps:

@@ -1,6 +1,6 @@
 # Source Map
 
-- Clean-room source: probability-statistics-repo-derived section 11.
+- Clean-room source: probability-statistics-repo-derived ch.11.
 - Applied statistics alignment: openstax-introductory-statistics-2e for one-sample tests, two-sample tests, chi-square tests, and power/sample-size language.
 - Restricted boundary check: evans-rosenthal-probability-statistics for inference and model-checking boundaries only.
 - Local source alignment: docs/probability-statistics-source-notes.md, docs/probability-statistics-skills.md, docs/probability-statistics-cross-index.md, and docs/probability-statistics-glossary.md.

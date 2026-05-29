@@ -39,6 +39,30 @@
       "originality_signature": "05-common-distributions-error-diagnosis-clean-room",
       "solution_anchor": "sol:05-common-distributions-error-diagnosis",
       "problem": "A student uses a normal model for a tiny sample of skewed waiting times. What is the issue?"
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:05-common-distributions-normal",
+      "difficulty": "routine",
+      "originality_signature": "05-common-distributions-normal-clean-room",
+      "solution_anchor": "sol:05-common-distributions-normal",
+      "problem": "If X~Normal(100,15), rewrite P(X>130) as a standard normal probability and give the approximate tail probability using z=2."
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:05-common-distributions-geometric-uniform",
+      "difficulty": "routine",
+      "originality_signature": "05-common-distributions-geometric-uniform-clean-room",
+      "solution_anchor": "sol:05-common-distributions-geometric-uniform",
+      "problem": "For a geometric variable with p=0.2, compute P(X=3). For T~Uniform(4,12), compute P(7<T<10)."
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:05-common-distributions-chi-square-f",
+      "difficulty": "medium",
+      "originality_signature": "05-common-distributions-chi-square-f-clean-room",
+      "solution_anchor": "sol:05-common-distributions-chi-square-f",
+      "problem": "Name the reference family and degrees of freedom for each case: a sample variance test with n=9 from a normal population; an ANOVA ratio with numerator df 3 and denominator df 20."
     }
   ],
   "solutions": [
@@ -66,6 +90,21 @@
       "anchor": "sol:05-common-distributions-error-diagnosis",
       "exercise_anchor": "exr:05-common-distributions-error-diagnosis",
       "solution": "Normality is an assumption or approximation, not automatic. Waiting times are nonnegative and often skewed."
+    },
+    {
+      "anchor": "sol:05-common-distributions-normal",
+      "exercise_anchor": "exr:05-common-distributions-normal",
+      "solution": "Standardize: z=(130-100)/15=2. Thus P(X>130)=P(Z>2), which is approximately 0.0228 from the standard normal table or calculator."
+    },
+    {
+      "anchor": "sol:05-common-distributions-geometric-uniform",
+      "exercise_anchor": "exr:05-common-distributions-geometric-uniform",
+      "solution": "For first success on trial 3, P(X=3)=(0.8)^2(0.2)=0.128. For the uniform variable, the favorable interval has length 3 and the total interval has length 8, so P(7<T<10)=3/8=0.375."
+    },
+    {
+      "anchor": "sol:05-common-distributions-chi-square-f",
+      "exercise_anchor": "exr:05-common-distributions-chi-square-f",
+      "solution": "A normal-population sample variance statistic uses a chi-square reference with n-1=8 degrees of freedom. The ANOVA ratio uses an F reference with numerator df 3 and denominator df 20."
     }
   ]
 }

@@ -2,20 +2,29 @@
 title: Joint Distributions
 status: tested
 sources:
-  - probability-statistics-repo-derived section 6
+  - probability-statistics-repo-derived ch.6
   - evans-rosenthal-probability-statistics joint-distribution boundary
   - probabilitycourse-web joint-distribution routing
 kg_deps:
   def:probability-statistics-joint-distributions: []
   def:probability-statistics-support-region:
     - def:probability-statistics-joint-distributions
+  def:probability-statistics-covariance-correlation:
+    - def:probability-statistics-joint-distributions
+  def:probability-statistics-joint-transformations:
+    - def:probability-statistics-support-region
   thm:probability-statistics-joint-distributions-test:
     - def:probability-statistics-joint-distributions
     - def:probability-statistics-support-region
+  thm:probability-statistics-joint-change-of-variables:
+    - def:probability-statistics-joint-transformations
 exports:
   - def:probability-statistics-joint-distributions
   - def:probability-statistics-support-region
+  - def:probability-statistics-covariance-correlation
+  - def:probability-statistics-joint-transformations
   - thm:probability-statistics-joint-distributions-test
+  - thm:probability-statistics-joint-change-of-variables
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
@@ -44,6 +53,12 @@ the random mechanism, assumptions, computation, and interpretation are visible.
 > [!def] Support Region {#def:probability-statistics-support-region}
 > A support region is the set of variable pairs where a joint mass or density can be nonzero; for continuous variables it determines the limits of integration.
 
+> [!def] Covariance And Correlation {#def:probability-statistics-covariance-correlation}
+> Covariance measures joint deviation from means, while correlation rescales covariance to a unitless number between -1 and 1 when both variances are positive.
+
+> [!def] Joint Transformations {#def:probability-statistics-joint-transformations}
+> A joint transformation rewrites a vector of random variables in new coordinates and must transform both density height and support geometry.
+
 > [!thm] Probability Statistics Joint Distributions Test {#thm:probability-statistics-joint-distributions-test}
 > A joint-distribution solution is complete when it starts from the joint law, derives marginals or conditionals from it, and tests independence by factorization.
 > [!proof]
@@ -51,6 +66,12 @@ the random mechanism, assumptions, computation, and interpretation are visible.
 > computation gives a candidate answer, and the interpretation checks that the
 > answer still refers to the original random experiment, data design, or
 > parameter.
+
+> [!thm] Joint Change-Of-Variables Test {#thm:probability-statistics-joint-change-of-variables}
+> A continuous transformation calculation is complete only after giving the inverse map, the absolute Jacobian determinant, and the transformed support.
+> [!proof]
+> The inverse map tells which original density value is used. The Jacobian
+> rescales area. The transformed support gives the legal integration limits.
 
 The load-bearing ideas are:
 
@@ -68,12 +89,18 @@ For discrete variables, p_X(x)=sum_y p(x,y) and p_{Y|X}(y|x)=p(x,y)/p_X(x). Cont
 
 For independent discrete X and Y, convolution gives P(X+Y=s)=sum_x P(X=x)P(Y=s-x).
 
+Covariance uses the joint law, not just separate marginals. Positive covariance means large values tend to appear together relative to their means; zero covariance is weaker than independence. Correlation rescales covariance by the two standard deviations.
+
+Transformations of several continuous variables require two tasks: describe the new support and multiply by the absolute Jacobian determinant. For example, if U=X+Y and V=X, then x=v and y=u-v. The legal values of v depend on u, so the support is part of the calculation, not decoration.
+
 Useful formulas and checks:
 
 - $p_X(x)=sum_y p_{X,Y}(x,y)$
 - $f_X(x)=int f_{X,Y}(x,y) dy$ over legal y
 - $p_{Y|X}(y|x)=p_{X,Y}(x,y)/p_X(x)$
 - $Cov(X,Y)=E[XY]-E[X]E[Y]$
+- $Corr(X,Y)=Cov(X,Y)/(sd(X)sd(Y))$
+- $f_{U,V}(u,v)=f_{X,Y}(x(u,v),y(u,v))|J|$
 
 A compact teaching table:
 
@@ -81,6 +108,8 @@ A compact teaching table:
 | --- | --- | --- |
 | x=0 | 0.20 | 0.30 |
 | x=1 | 0.10 | 0.40 |
+
+![Joint support and transformation](../../figures/src/joint-transform.svg)
 
 > [!example] Routine computation {#ex:06-joint-distributions-routine}
 > **Problem.** Using the joint table, find P(Y=1 | X=0) and test independence.
@@ -96,6 +125,22 @@ A compact teaching table:
 > **Answer.** P(Y=1 | X=0)=0.60; the variables are dependent.
 >
 > **Check.** The joint entry 0.30 is not P(X=0)P(Y=1)=0.35.
+> [!example] Covariance and correlation {#ex:06-joint-distributions-covariance}
+> **Problem.** Using the joint table, compute Cov(X,Y) and Corr(X,Y).
+>
+> **Setup.** X and Y are 0-1 variables, so E[X]=P(X=1), E[Y]=P(Y=1), and E[XY]=P(X=1,Y=1).
+>
+> **Steps.**
+>
+> 1. E[X]=0.10+0.40=0.50 and E[Y]=0.30+0.40=0.70.
+> 2. E[XY]=0.40.
+> 3. Cov(X,Y)=0.40-(0.50)(0.70)=0.05.
+> 4. Var(X)=0.50(0.50)=0.25 and Var(Y)=0.70(0.30)=0.21.
+> 5. Corr(X,Y)=0.05/sqrt(0.25*0.21) approx 0.218.
+>
+> **Answer.** Cov(X,Y)=0.05 and Corr(X,Y) approx 0.218.
+>
+> **Check.** The positive sign agrees with P(Y=1 | X=1)=0.80 being larger than P(Y=1)=0.70.
 > [!example] Diagnostic check {#ex:06-joint-distributions-diagnostic}
 > **Problem.** Let X and Y be independent fair dice. Find P(X+Y=5) by convolution.
 >
@@ -125,6 +170,21 @@ A compact teaching table:
 > **Answer.** f_X(x)=2x and P(Y<1/2)=3/4.
 >
 > **Check.** Rectangular limits would overcount points outside 0<y<x<1.
+> [!example] Change of variables {#ex:06-joint-distributions-transform}
+> **Problem.** Let X and Y be independent Uniform(0,1). Set U=X+Y and V=X. Find the density of U.
+>
+> **Setup.** Use the transformation x=v, y=u-v. The Jacobian absolute value is 1.
+>
+> **Steps.**
+>
+> 1. The original support 0<x<1 and 0<y<1 becomes 0<v<1 and 0<u-v<1.
+> 2. For 0<u<1, legal v runs from 0 to u, so f_U(u)=int_0^u 1 dv=u.
+> 3. For 1<u<2, legal v runs from u-1 to 1, so f_U(u)=int_(u-1)^1 1 dv=2-u.
+> 4. Outside 0<u<2, the density is 0.
+>
+> **Answer.** f_U(u)=u for 0<u<1 and f_U(u)=2-u for 1<u<2.
+>
+> **Check.** This is the triangular distribution; the limits come from support geometry, not from fixed rectangular bounds.
 
 ## Working Method
 

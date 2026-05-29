@@ -2,7 +2,7 @@
 title: Hypothesis Tests
 status: tested
 sources:
-  - probability-statistics-repo-derived section 11
+  - probability-statistics-repo-derived ch.11
   - openstax-introductory-statistics-2e applied hypothesis tests
   - evans-rosenthal-probability-statistics inference boundary
 kg_deps:

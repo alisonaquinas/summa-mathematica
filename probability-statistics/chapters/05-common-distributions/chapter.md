@@ -2,20 +2,30 @@
 title: Common Distributions
 status: tested
 sources:
-  - probability-statistics-repo-derived section 5
+  - probability-statistics-repo-derived ch.5
   - openstax-introductory-statistics-2e sampling distributions
   - probabilitycourse-web distribution routing
 kg_deps:
   def:probability-statistics-common-distributions: []
   def:probability-statistics-sampling-distributions:
     - def:probability-statistics-common-distributions
+  def:probability-statistics-reference-family:
+    - def:probability-statistics-sampling-distributions
+  def:probability-statistics-distribution-assumptions:
+    - def:probability-statistics-common-distributions
   thm:probability-statistics-common-distributions-test:
     - def:probability-statistics-common-distributions
     - def:probability-statistics-sampling-distributions
+    - def:probability-statistics-distribution-assumptions
+  thm:probability-statistics-distribution-routing:
+    - def:probability-statistics-reference-family
 exports:
   - def:probability-statistics-common-distributions
   - def:probability-statistics-sampling-distributions
+  - def:probability-statistics-reference-family
+  - def:probability-statistics-distribution-assumptions
   - thm:probability-statistics-common-distributions-test
+  - thm:probability-statistics-distribution-routing
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
@@ -44,6 +54,12 @@ the random mechanism, assumptions, computation, and interpretation are visible.
 > [!def] Sampling Distributions {#def:probability-statistics-sampling-distributions}
 > Sampling distributions describe statistics such as means, variances, and test statistics under repeated sampling.
 
+> [!def] Reference Family {#def:probability-statistics-reference-family}
+> A reference family is a distribution used for a standardized statistic under stated assumptions, such as t, chi-square, or F.
+
+> [!def] Distribution Assumptions {#def:probability-statistics-distribution-assumptions}
+> Distribution assumptions are the fixed-trial, independence, constant-rate, support, shape, and sampling conditions that make a named family apply.
+
 > [!thm] Probability Statistics Common Distributions Test {#thm:probability-statistics-common-distributions-test}
 > A distribution choice is complete when it states support, parameters, formula, mean/variance when useful, and the modeling reason the family applies.
 > [!proof]
@@ -51,6 +67,13 @@ the random mechanism, assumptions, computation, and interpretation are visible.
 > computation gives a candidate answer, and the interpretation checks that the
 > answer still refers to the original random experiment, data design, or
 > parameter.
+
+> [!thm] Distribution Routing Principle {#thm:probability-statistics-distribution-routing}
+> Counts, waits, measurements, standardized means, variance statistics, and variance ratios require different named families even when their formulas all contain probabilities.
+> [!proof]
+> The random object determines its support first. The support and data-generating
+> mechanism restrict legal families. The selected formula is valid only after
+> those restrictions are met.
 
 The load-bearing ideas are:
 
@@ -61,11 +84,11 @@ The load-bearing ideas are:
 - uniform
 - exponential
 - normal
-- t chi-square and F
+- t, chi-square, and F
 
 Bernoulli(p) is one success/failure trial. Binomial(n,p) counts successes in n independent identical Bernoulli trials. Geometric(p) waits for the first success.
 
-Poisson(lambda) counts rare events in fixed exposure under a constant-rate model. Uniform, exponential, and normal distributions describe common continuous models.
+Poisson(lambda) counts rare events in fixed exposure under a constant-rate model. Uniform, exponential, and normal distributions describe common continuous models. Uniform models constant density on a fixed interval. Exponential models waiting time under a constant hazard. Normal models symmetric measurement error or large-sample standardized behavior, not arbitrary bell-shaped data.
 
 The t, chi-square, and F families are sampling distributions used when estimating variance, testing means, or comparing regression and ANOVA variation. They are not interchangeable with the normal distribution:
 
@@ -79,8 +102,13 @@ The t, chi-square, and F families are sampling distributions used when estimatin
 Useful formulas and checks:
 
 - $Binomial: P(X=k)=C(n,k)p^k(1-p)^(n-k)$
+- $Geometric: P(X=k)=(1-p)^(k-1)p$ for the first success on trial k
 - $Poisson: P(X=k)=e^(-lambda)lambda^k/k!$
+- $Uniform(a,b): P(c<X<d)=(d-c)/(b-a)$ for a<=c<d<=b
 - $Exponential survival: P(X>t)=e^(-lambda t)$
+- $Normal standardization: Z=(X-mu)/sigma$
+- $Chi-square variance statistic: (n-1)S^2/sigma_0^2$
+- $F ratio: F=MS_1/MS_2$ or explained mean square divided by residual mean square
 
 A compact teaching table:
 
@@ -88,8 +116,13 @@ A compact teaching table:
 | --- | --- | --- | --- |
 | Bernoulli(p) | 0,1 | p | p(1-p) |
 | Binomial(n,p) | 0,...,n | np | np(1-p) |
+| Geometric(p) | 1,2,... | 1/p | (1-p)/p^2 |
 | Poisson(lambda) | 0,1,... | lambda | lambda |
+| Uniform(a,b) | a<=x<=b | (a+b)/2 | (b-a)^2/12 |
 | Exponential(lambda) | x>=0 | 1/lambda | 1/lambda^2 |
+| Normal(mu,sigma) | all real x | mu | sigma^2 |
+
+![Distribution shape comparison](../../figures/src/distribution-shapes.svg)
 
 > [!example] Routine computation {#ex:05-common-distributions-routine}
 > **Problem.** A machine has independent defect probability 0.02 per item. In 50 items, find the probability of exactly 3 defects.
@@ -105,6 +138,34 @@ A compact teaching table:
 > **Answer.** P(X=3) approx 0.0607.
 >
 > **Check.** The model needs fixed n, independent trials, and constant p.
+> [!example] Normal calculation {#ex:05-common-distributions-normal}
+> **Problem.** Measurement errors are modeled as X~Normal(70,8). Approximate P(62<X<78).
+>
+> **Setup.** Standardize both cutoffs with mean 70 and standard deviation 8.
+>
+> **Steps.**
+>
+> 1. For 62, z=(62-70)/8=-1.
+> 2. For 78, z=(78-70)/8=1.
+> 3. Use the standard normal area P(-1<Z<1) approx 0.683.
+>
+> **Answer.** P(62<X<78) approx 0.683.
+>
+> **Check.** The normal model is symmetric on the real line; it would be a poor model for strongly skewed waiting times or impossible negative values.
+> [!example] Waiting and interval models {#ex:05-common-distributions-geometric-uniform}
+> **Problem.** A sensor independently detects a signal on each scan with probability 0.25. Find the probability that the first detection occurs on scan 4. Then, for a uniformly chosen time between 0 and 10 minutes, find P(2<T<5).
+>
+> **Setup.** The first question is geometric. The second has constant density on [0,10].
+>
+> **Steps.**
+>
+> 1. Geometric probability: P(X=4)=(0.75)^3(0.25).
+> 2. This gives 0.1055 approximately.
+> 3. Uniform probability: P(2<T<5)=(5-2)/(10-0)=0.3.
+>
+> **Answer.** First detection on scan 4 has probability about 0.106. The uniform interval probability is 0.3.
+>
+> **Check.** Geometric counts trials until first success. Uniform probability is interval length divided by total length.
 > [!example] Diagnostic check {#ex:05-common-distributions-diagnostic}
 > **Problem.** Calls arrive at rate 4 per hour. Under a Poisson model, find P(no calls in 30 minutes).
 >
@@ -133,6 +194,34 @@ A compact teaching table:
 > **Answer.** Use the t family with 15 degrees of freedom.
 >
 > **Check.** z is the known-sigma or large-sample approximation, not the exact small-sample reference here.
+> [!example] Chi-square variance reference {#ex:05-common-distributions-chi-square}
+> **Problem.** A normal population is tested against sigma_0^2=10. A sample of n=12 has s^2=18. Find the chi-square test statistic and reference family.
+>
+> **Setup.** For normal data, (n-1)S^2/sigma_0^2 follows a chi-square distribution with n-1 degrees of freedom under the null.
+>
+> **Steps.**
+>
+> 1. Degrees of freedom are 12-1=11.
+> 2. The statistic is (11)(18)/10=19.8.
+> 3. A larger-than-expected sample variance uses the right tail of chi-square_11.
+>
+> **Answer.** Use statistic 19.8 with chi-square reference distribution on 11 df.
+>
+> **Check.** This routing depends on a normal-population variance model; chi-square is not a generic count of any squared number.
+> [!example] F reference in ANOVA {#ex:05-common-distributions-f}
+> **Problem.** A one-way ANOVA summary gives between-group mean square 24 and within-group mean square 6, with df 2 and 27. Find the F statistic and reference family.
+>
+> **Setup.** ANOVA compares explained variation per degree of freedom to residual variation per degree of freedom.
+>
+> **Steps.**
+>
+> 1. Compute F=MS_between/MS_within=24/6=4.
+> 2. Numerator df is 2.
+> 3. Denominator df is 27.
+>
+> **Answer.** Compare F=4 to an F distribution with (2,27) degrees of freedom.
+>
+> **Check.** F is a ratio reference; swapping numerator and denominator changes the statistic and the tail.
 
 ## Working Method
 

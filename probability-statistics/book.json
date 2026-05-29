@@ -9,6 +9,17 @@
   "sources": [
     "probability-statistics-repo-derived"
   ],
+  "source_policy": {
+    "gate_e_load_bearing": [
+      "probability-statistics-repo-derived"
+    ],
+    "alignment_only": [
+      "evans-rosenthal-probability-statistics",
+      "openstax-introductory-statistics-2e",
+      "probabilitycourse-web"
+    ],
+    "rationale": "Gate E checks the repository-owned clean-room drafting spine. Companion sources remain alignment or boundary references tracked in bibliography.yaml, coverage-matrix.yaml, and chapter source maps; they are not drafting caches."
+  },
   "source_alignment": [
     "evans-rosenthal-probability-statistics",
     "openstax-introductory-statistics-2e",

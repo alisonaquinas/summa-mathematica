@@ -1,6 +1,6 @@
 # Source Map
 
-- Clean-room source: probability-statistics-repo-derived section 7.
+- Clean-room source: probability-statistics-repo-derived ch.7.
 - Restricted boundary check: evans-rosenthal-probability-statistics for LLN, CLT, and convergence-mode boundaries only.
 - Web routing alignment: probabilitycourse-web for CLT and simulation-error routing.
 - Local source alignment: docs/probability-statistics-source-notes.md, docs/probability-statistics-skills.md, docs/probability-statistics-cross-index.md, and docs/probability-statistics-glossary.md.

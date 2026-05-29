@@ -10,6 +10,18 @@
       "deps": [
         "def:probability-statistics-joint-distributions"
       ]
+    },
+    {
+      "id": "def:probability-statistics-covariance-correlation",
+      "deps": [
+        "def:probability-statistics-joint-distributions"
+      ]
+    },
+    {
+      "id": "def:probability-statistics-joint-transformations",
+      "deps": [
+        "def:probability-statistics-support-region"
+      ]
     }
   ],
   "theorems": [
@@ -19,6 +31,12 @@
         "def:probability-statistics-joint-distributions",
         "def:probability-statistics-support-region"
       ]
+    },
+    {
+      "id": "thm:probability-statistics-joint-change-of-variables",
+      "deps": [
+        "def:probability-statistics-joint-transformations"
+      ]
     }
   ],
   "dependencies": [
@@ -27,6 +45,9 @@
   "exports": [
     "def:probability-statistics-joint-distributions",
     "def:probability-statistics-support-region",
-    "thm:probability-statistics-joint-distributions-test"
+    "def:probability-statistics-covariance-correlation",
+    "def:probability-statistics-joint-transformations",
+    "thm:probability-statistics-joint-distributions-test",
+    "thm:probability-statistics-joint-change-of-variables"
   ]
 }

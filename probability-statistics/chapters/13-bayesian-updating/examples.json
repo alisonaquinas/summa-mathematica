@@ -13,6 +13,19 @@
     "check": "The posterior mean is pulled below sample proportion 0.8 by the prior."
   },
   {
+    "id": "ex:13-bayesian-updating-credible",
+    "problem": "For posterior Beta(10,4), approximate a central 95 percent credible interval using a normal approximation.",
+    "setup": "Use posterior mean and posterior variance alpha beta / ((alpha+beta)^2(alpha+beta+1)).",
+    "steps": [
+      "Mean =10/14=0.714.",
+      "Variance =40/((14)^2(15))=40/2940 approx 0.0136.",
+      "Posterior sd approx 0.117.",
+      "Approximate interval: 0.714 plus or minus 1.96(0.117)."
+    ],
+    "answer": "A rough central 95 percent credible interval is about [0.486,0.943].",
+    "check": "Exact beta quantiles are preferred for reporting, especially near 0 or 1."
+  },
+  {
     "id": "ex:13-bayesian-updating-diagnostic",
     "problem": "A medical prior has P(D)=0.01 and likelihoods P(+|D)=0.95, P(+|not D)=0.05. Compute posterior odds.",
     "setup": "Posterior odds equal prior odds times likelihood ratio.",
@@ -24,5 +37,42 @@
     ],
     "answer": "P(D | +)=19/118 approx 0.161.",
     "check": "Base rates enter through the prior odds."
+  },
+  {
+    "id": "ex:13-bayesian-updating-predictive",
+    "problem": "With posterior Beta(10,4), find the predictive distribution for the number K of successes in the next 3 Bernoulli trials.",
+    "setup": "Use the beta-binomial predictive distribution or sequential posterior averaging.",
+    "steps": [
+      "P(K=0)=(4/14)(5/15)(6/16)=120/3360 approx 0.036.",
+      "P(K=1)=3(10/14)(4/15)(5/16)=600/3360 approx 0.179.",
+      "P(K=2)=3(10/14)(11/15)(4/16)=1320/3360 approx 0.393.",
+      "P(K=3)=(10/14)(11/15)(12/16)=1320/3360 approx 0.393."
+    ],
+    "answer": "The predictive probabilities for K=0,1,2,3 are about 0.036, 0.179, 0.393, and 0.393.",
+    "check": "The distribution shows uncertainty around the predictive mean 3(10/14)=2.14."
+  },
+  {
+    "id": "ex:13-bayesian-updating-sensitivity",
+    "problem": "Observe 8 successes in 10 trials. Compare posterior means under Beta(2,2) and Beta(20,20).",
+    "setup": "Use beta-binomial updates.",
+    "steps": [
+      "Beta(2,2) updates to Beta(10,4), mean 10/14=0.714.",
+      "Beta(20,20) updates to Beta(28,22), mean 28/50=0.560.",
+      "The stronger prior pulls harder toward 0.5."
+    ],
+    "answer": "The direction remains above 0.5, but the magnitude depends strongly on the prior.",
+    "check": "Sensitivity is largest when data are few or priors are strong."
+  },
+  {
+    "id": "ex:13-bayesian-updating-bayes-factor",
+    "problem": "Compare two coin models after observing 8 heads in 10 tosses: M0 fixes p=0.5, while M1 uses p~Beta(1,1). Use the unordered count likelihood.",
+    "setup": "Under M0, X~Binomial(10,0.5). Under M1 with a uniform beta prior, each count x=0,...,10 has beta-binomial predictive probability 1/11.",
+    "steps": [
+      "P(X=8 | M0)=C(10,8)(0.5)^10=45/1024 approx 0.0439.",
+      "P(X=8 | M1)=1/11 approx 0.0909.",
+      "BF_10=(1/11)/(45/1024)=1024/495 approx 2.07."
+    ],
+    "answer": "The count data give Bayes factor about 2.07 in favor of M1 over M0.",
+    "check": "This is modest evidence, not a posterior probability. Posterior model odds also need prior model odds."
   }
 ]

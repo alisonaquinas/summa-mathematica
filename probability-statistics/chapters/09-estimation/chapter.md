@@ -2,7 +2,7 @@
 title: Estimation
 status: tested
 sources:
-  - probability-statistics-repo-derived section 9
+  - probability-statistics-repo-derived ch.9
   - evans-rosenthal-probability-statistics likelihood boundary
   - openstax-introductory-statistics-2e standard-error alignment
 kg_deps:

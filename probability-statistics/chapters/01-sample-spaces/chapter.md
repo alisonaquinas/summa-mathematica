@@ -2,7 +2,7 @@
 title: Sample Spaces
 status: tested
 sources:
-  - probability-statistics-repo-derived section 1
+  - probability-statistics-repo-derived ch.1
 kg_deps:
   def:probability-statistics-sample-spaces: []
   thm:probability-statistics-sample-spaces-test:

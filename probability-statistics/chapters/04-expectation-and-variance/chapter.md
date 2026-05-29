@@ -2,7 +2,7 @@
 title: Expectation And Variance
 status: tested
 sources:
-  - probability-statistics-repo-derived section 4
+  - probability-statistics-repo-derived ch.4
   - evans-rosenthal-probability-statistics moments and conditioning boundary
 kg_deps:
   def:probability-statistics-expectation-and-variance: []

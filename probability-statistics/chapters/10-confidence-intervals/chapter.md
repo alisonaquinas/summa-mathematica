@@ -2,7 +2,7 @@
 title: Confidence Intervals
 status: tested
 sources:
-  - probability-statistics-repo-derived section 10
+  - probability-statistics-repo-derived ch.10
 kg_deps:
   def:probability-statistics-confidence-intervals: []
   thm:probability-statistics-confidence-intervals-test:

@@ -2,7 +2,7 @@
 title: Probability Statistics Synthesis
 status: tested
 sources:
-  - probability-statistics-repo-derived section 16
+  - probability-statistics-repo-derived ch.16
   - openstax-introductory-statistics-2e applied inference and reporting
   - probabilitycourse-web simulation routing
   - evans-rosenthal-probability-statistics inference boundary

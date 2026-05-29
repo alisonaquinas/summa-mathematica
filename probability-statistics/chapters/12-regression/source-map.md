@@ -1,6 +1,6 @@
 # Source Map
 
-- Clean-room source: probability-statistics-repo-derived section 12.
+- Clean-room source: probability-statistics-repo-derived ch.12.
 - Applied statistics alignment: openstax-introductory-statistics-2e for regression inference, residual diagnostics, and ANOVA.
 - Restricted boundary check: evans-rosenthal-probability-statistics for relationship-model and model-checking boundaries only.
 - Local source alignment: docs/probability-statistics-source-notes.md, docs/probability-statistics-skills.md, docs/probability-statistics-cross-index.md, and docs/probability-statistics-glossary.md.

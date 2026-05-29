@@ -39,13 +39,37 @@
       "originality_signature": "13-bayesian-updating-error-diagnosis-clean-room",
       "solution_anchor": "sol:13-bayesian-updating-error-diagnosis",
       "problem": "A student says Bayesian updating ignores data because it uses a prior. Correct this."
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:13-bayesian-updating-credible",
+      "difficulty": "routine",
+      "originality_signature": "13-bayesian-updating-credible-clean-room",
+      "solution_anchor": "sol:13-bayesian-updating-credible",
+      "problem": "For posterior Beta(12,8), compute the posterior mean and variance formula value for a normal credible-interval approximation."
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:13-bayesian-updating-predictive",
+      "difficulty": "medium",
+      "originality_signature": "13-bayesian-updating-predictive-clean-room",
+      "solution_anchor": "sol:13-bayesian-updating-predictive",
+      "problem": "With posterior Beta(7,3), find P(K=2) for K successes in the next 2 Bernoulli trials."
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:13-bayesian-updating-bayes-factor",
+      "difficulty": "medium",
+      "originality_signature": "13-bayesian-updating-bayes-factor-clean-room",
+      "solution_anchor": "sol:13-bayesian-updating-bayes-factor",
+      "problem": "Why is a Bayes factor not automatically a posterior probability for a model?"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:13-bayesian-updating-routine",
       "exercise_anchor": "exr:13-bayesian-updating-routine",
-      "solution": "Posterior is Beta(7,3)."
+      "solution": "The prior contributes alpha=1 and beta=1. The data add 6 successes and 2 failures, so alpha_post=7 and beta_post=3. The posterior is Beta(7,3)."
     },
     {
       "anchor": "sol:13-bayesian-updating-conceptual",
@@ -66,6 +90,21 @@
       "anchor": "sol:13-bayesian-updating-error-diagnosis",
       "exercise_anchor": "exr:13-bayesian-updating-error-diagnosis",
       "solution": "The posterior uses both prior and data. With abundant informative data, a weak prior is often dominated by the likelihood."
+    },
+    {
+      "anchor": "sol:13-bayesian-updating-credible",
+      "exercise_anchor": "exr:13-bayesian-updating-credible",
+      "solution": "The posterior mean is 12/(12+8)=0.6. The posterior variance is (12)(8)/((20)^2(21))=96/8400 approx 0.0114, giving posterior sd about 0.107 before applying a critical value."
+    },
+    {
+      "anchor": "sol:13-bayesian-updating-predictive",
+      "exercise_anchor": "exr:13-bayesian-updating-predictive",
+      "solution": "For two future successes, average over posterior uncertainty: P(K=2)=(7/10)(8/11)=56/110 approx 0.509. This is not the plug-in value (0.7)^2."
+    },
+    {
+      "anchor": "sol:13-bayesian-updating-bayes-factor",
+      "exercise_anchor": "exr:13-bayesian-updating-bayes-factor",
+      "solution": "A Bayes factor is a likelihood ratio after integrating parameters within each model. To become posterior model odds, it must be multiplied by prior model odds; posterior probability then comes from normalizing those odds."
     }
   ]
 }

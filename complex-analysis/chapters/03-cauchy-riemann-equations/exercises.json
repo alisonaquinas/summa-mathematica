@@ -53,32 +53,32 @@
     {
       "anchor": "sol:cauchy-riemann-equations-cr-zbar",
       "exercise_anchor": "exr:cauchy-riemann-equations-cr-zbar",
-      "solution": "`u_x=1` and `v_y=-1`, so CR fails everywhere."
+      "solution": "Write `bar z=x-iy`, so `u(x,y)=x` and `v(x,y)=-y`. Then `u_x=1`, `u_y=0`, `v_x=0`, and `v_y=-1`. The first CR equation would require `u_x=v_y`, but this says `1=-1`, impossible. Thus `bar z` is not holomorphic on any open disk, even though the real partial derivatives exist everywhere."
     },
     {
       "anchor": "sol:cauchy-riemann-equations-cr-polynomial",
       "exercise_anchor": "exr:cauchy-riemann-equations-cr-polynomial",
-      "solution": "The expanded real and imaginary parts satisfy CR and give derivative `3z^2`."
+      "solution": "Expand `(x+iy)^3=x^3-3xy^2+i(3x^2y-y^3)`, so `u=x^3-3xy^2` and `v=3x^2y-y^3`. Compute `u_x=3x^2-3y^2`, `u_y=-6xy`, `v_x=6xy`, and `v_y=3x^2-3y^2`. Hence `u_x=v_y` and `u_y=-v_x` at every point. The partials are polynomials, so they are continuous on open sets, and the derivative is `u_x+i v_x=(3x^2-3y^2)+i(6xy)=3z^2`."
     },
     {
       "anchor": "sol:cauchy-riemann-equations-cr-continuity",
       "exercise_anchor": "exr:cauchy-riemann-equations-cr-continuity",
-      "solution": "Continuous first partials on an open set are a standard sufficient hypothesis."
+      "solution": "The missing condition is not just pointwise CR. A standard sufficiency statement assumes the real partial derivatives of `u` and `v` exist and are continuous on an open neighborhood, and that both CR equations hold throughout that neighborhood. Continuity lets the real differentiability estimate collapse to the complex-linear form; without neighborhood control, CR at isolated points can be misleading."
     },
     {
       "anchor": "sol:cauchy-riemann-equations-jacobian-shape",
       "exercise_anchor": "exr:cauchy-riemann-equations-jacobian-shape",
-      "solution": "Exactly matrices `[[a,-b],[b,a]]`."
+      "solution": "A complex derivative by `a+ib` acts on a small increment `h=s+it` as `(a+ib)(s+it)=(as-bt)+i(bs+at)`. In real coordinates the matrix is therefore `[[a,-b],[b,a]]`. Conversely, any real derivative matrix of this shape satisfies `u_x=a=v_y` and `u_y=-b=-v_x`, so it is exactly complex multiplication by `a+ib`."
     },
     {
       "anchor": "sol:cauchy-riemann-equations-single-point-cr",
       "exercise_anchor": "exr:cauchy-riemann-equations-single-point-cr",
-      "solution": "Holomorphicity is a neighborhood property."
+      "solution": "Holomorphicity means complex differentiability on an open neighborhood, not a single successful algebraic check at one point. CR at one point can hold because first-order errors cancel there, while nearby points fail CR or the real differential is not well controlled. To prove holomorphicity from CR, check the equations and the regularity hypotheses on an open set."
     },
     {
       "anchor": "sol:cauchy-riemann-equations-recover-derivative",
       "exercise_anchor": "exr:cauchy-riemann-equations-recover-derivative",
-      "solution": "`f'=4+3i`."
+      "solution": "First check CR: `u_x=4=v_y` and `u_y=-3=-v_x`, since `v_x=3`. A complex derivative, when it exists, is `f'=u_x+i v_x`. Substituting the data gives `f'=4+3i`. The same answer is encoded by the Jacobian matrix `[[4,-3],[3,4]]`, which is multiplication by `4+3i`."
     }
   ]
 }

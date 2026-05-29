@@ -53,32 +53,32 @@
     {
       "anchor": "sol:contour-integration-line-segment",
       "exercise_anchor": "exr:contour-integration-line-segment",
-      "solution": "`gamma(t)=2+it`, `0<=t<=1`."
+      "solution": "Use the affine segment formula `gamma(t)=z_0+t(z_1-z_0)`. Here `z_0=2` and `z_1=2+i`, so `gamma(t)=2+it` for `0<=t<=1`. Its velocity is `gamma'(t)=i`, which is the factor that enters any contour integral along this segment."
     },
     {
       "anchor": "sol:contour-integration-closed-primitive",
       "exercise_anchor": "exr:contour-integration-closed-primitive",
-      "solution": "It is `0` because `z^2/2` is a primitive."
+      "solution": "The function `z` has the entire primitive `F(z)=z^2/2`. For any closed contour `C` on which this primitive is defined, `int_C z dz=F(gamma(b))-F(gamma(a))`. Since a closed contour has the same starting and ending point, the endpoint difference is `0`. This is endpoint dependence, not a special property of the chosen shape."
     },
     {
       "anchor": "sol:contour-integration-reverse-path",
       "exercise_anchor": "exr:contour-integration-reverse-path",
-      "solution": "The integral changes sign."
+      "solution": "If `gamma:[a,b]->C` parameterizes the original path, the reversed path is `eta(t)=gamma(a+b-t)`. Then `eta'(t)=-gamma'(a+b-t)`. Substituting into `int f(eta(t)) eta'(t) dt` and changing variables gives `int_eta f dz=-int_gamma f dz`. Reversing orientation changes sign."
     },
     {
       "anchor": "sol:contour-integration-ml-bound",
       "exercise_anchor": "exr:contour-integration-ml-bound",
-      "solution": "At most `15`."
+      "solution": "The ML estimate says `|int_C f dz| <= M L`, where `M` bounds `|f|` on the contour and `L` is the contour length. Here `M=3` and `L=5`, so `|int_C f dz| <= 3*5=15`. The estimate gives an upper bound; it does not assert that the integral equals `15`."
     },
     {
       "anchor": "sol:contour-integration-endpoint-test",
       "exercise_anchor": "exr:contour-integration-endpoint-test",
-      "solution": "`e^{i pi}-1=-2`."
+      "solution": "Because `e^z` has the entire primitive `e^z`, the integral from `0` to `i pi` is path-independent. Compute the endpoint difference: `e^{i pi}-e^0=-1-1=-2`. A contrasting path-dependent integrand is `1/z` on the punctured plane; it has no global primitive there, and closed loops around `0` can have nonzero integral."
     },
     {
       "anchor": "sol:contour-integration-missing-gammaprime",
       "exercise_anchor": "exr:contour-integration-missing-gammaprime",
-      "solution": "It omitted `gamma'(t)`."
+      "solution": "The contour integral is `int_a^b f(gamma(t)) gamma'(t) dt`, not `int_a^b f(gamma(t)) dt`. For `f(z)=z^2`, the correct integrand is `gamma(t)^2 gamma'(t)`. The missing velocity factor changes scale and orientation; for non-unit-speed or reversed parameterizations it can change the answer completely."
     }
   ]
 }

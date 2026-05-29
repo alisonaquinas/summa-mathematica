@@ -4,9 +4,11 @@
     "problem": "Use the argument principle idea for `f(z)=z^3-2` on a large circle.",
     "setup": "The polynomial has degree three and no poles.",
     "steps": [
-      "Choose a circle containing all zeros.",
-      "Use `f'/f`.",
-      "Count zeros minus poles."
+      "Choose `R` large enough that every zero of `z^3-2` lies inside `|z|=R`.",
+      "Check that the polynomial has no poles, so the pole count is `0`.",
+      "Form the logarithmic derivative `f'(z)/f(z)` on the contour, avoiding zeros on the contour.",
+      "Apply the argument principle: `(1/(2 pi i)) int_C f'/f dz = N-P`.",
+      "Since a cubic has three zeros counted with multiplicity and no poles, the normalized integral is `3`."
     ],
     "answer": "The normalized integral is `3`.",
     "check": "This agrees with the cubic degree."

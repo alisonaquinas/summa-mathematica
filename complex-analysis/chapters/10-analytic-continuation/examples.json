@@ -27,16 +27,16 @@
   },
   {
     "id": "ex:analytic-continuation-runge-choice",
-    "problem": "A function is holomorphic near a compact set `K` whose complement is connected. Which approximation family should be tried first?",
-    "setup": "The complement has no separated hole requiring an allowed pole.",
+    "problem": "Compare approximation choices for a disk-like compact set and for the annulus `1<=|z|<=2`.",
+    "setup": "A disk-like compact set has connected complement. The annulus has a bounded complementary hole containing `0`.",
     "steps": [
-      "Check that the target function is holomorphic on a neighborhood of `K`.",
-      "Inspect the complement of `K` for holes.",
-      "With connected complement, choose polynomial approximation.",
-      "If holes were present, allow rational functions with poles placed outside `K` in the relevant complement components."
+      "Check that the target function is holomorphic on a neighborhood of the compact set being approximated.",
+      "Inspect complement components. Connected complement gives no natural place for an allowed pole.",
+      "For connected complement, try polynomial approximation first.",
+      "For the annulus, allow rational functions with poles in the hole, for example at `0`, and in exterior components if needed."
     ],
-    "answer": "Try polynomial approximation first.",
-    "check": "This is an approximation theorem choice, not a claim that the Taylor series at one point reaches all of `K`."
+    "answer": "Connected complement points to polynomials; annular geometry points to rational functions with allowed poles in the hole.",
+    "check": "This is an approximation theorem choice, not a claim that one Taylor series centered at a point reaches every part of `K`."
   },
   {
     "id": "ex:analytic-continuation-sqrt-chain",
@@ -54,14 +54,15 @@
   {
     "id": "ex:analytic-continuation-mittag-ledger",
     "problem": "State clean data for a meromorphic function with simple poles at the positive integers and residue `1/n^2` at `n`.",
-    "setup": "The pole set has no finite accumulation point.",
+    "setup": "The pole set `{1,2,3,...}` has no finite accumulation point.",
     "steps": [
-      "List each pole location `n`.",
-      "Attach the principal part `(1/n^2)/(z-n)`.",
-      "Check discreteness of the set in `C`.",
-      "Allow holomorphic correction terms to make the infinite construction converge."
+      "Record each principal part as `(1/n^2)/(z-n)`.",
+      "Check discreteness in `C`; accumulation only occurs at infinity.",
+      "On a fixed compact disk, only finitely many poles lie nearby; far-away terms still need convergence control.",
+      "Subtract holomorphic Taylor-polynomial corrections from far-away principal parts so the adjusted series converges uniformly on compact sets away from the poles.",
+      "Apply the Mittag-Leffler theorem to build a meromorphic function with exactly those local principal parts."
     ],
     "answer": "These are valid Mittag-Leffler data on the plane.",
-    "check": "The function is not unique because an entire function may be added."
+    "check": "The corrections do not alter the principal part at each pole, and adding any entire function preserves the same principal parts."
   }
 ]

@@ -83,6 +83,14 @@ Runge and Mittag-Leffler are not identity-theorem tools. They solve existence pr
 
 Weierstrass products are the zero-set analogue. A discrete set with no finite accumulation can be made into the zero set of an entire function, but convergence factors are part of the theorem. The finite product intuition is correct only when there are finitely many zeros.
 
+### Construction Walkthroughs
+
+Continuation chains are built locally, not guessed globally. Start with a disk `D_0` and a representative `f_0`. Choose a nearby overlapping disk `D_1`; on `D_0 cap D_1`, the new representative must agree with `f_0`. For algebraic functions this often means selecting the sign or branch that matches one sample value in the overlap. Repeating this along `D_0,D_1,...,D_n` produces a continued germ at the final disk. The identity theorem is the audit trail: once agreement holds on one nonempty overlap, there is no second compatible value on the same connected overlap. A loop test is then a separate final check. If the chain returns to the starting disk with a different representative, the continuation exists along the path but is not single-valued on the base domain.
+
+Runge problems begin with complement geometry. Suppose `K` is a compact annulus such as `1<=|z|<=2`, and a target function is holomorphic near `K`. The complement has two components: the bounded hole `|z|<1` and the unbounded exterior. Polynomial approximation alone has no pole in the bounded hole, so it cannot model functions whose obstruction is visible around that hole, such as `1/z` on the annulus. Runge's rational version allows poles in chosen complement components. A good construction plan therefore records: target holomorphic neighborhood, compact set, complement components, and allowed pole locations. Connected complement points toward polynomials; holes point toward rational functions with poles placed in those holes.
+
+Mittag-Leffler construction is also a convergence problem, not just a pole list. For finitely many prescribed principal parts, summing them works. For infinitely many poles `a_n`, a raw sum of principal parts can diverge on compact sets far from the poles. The theorem subtracts a holomorphic correction term from each far-away principal part so that the adjusted series converges uniformly on compact subsets away from the pole set. The corrections do not change the required principal part at `a_n`; they only tame the global infinite sum. Weierstrass products use the same discipline for zeros: each factor must approach `1` fast enough on compact sets, or the infinite product will fail to define the intended entire function.
+
 ### Worked Example
 
 > [!example] Analytic continuation from zeros {#ex:analytic-continuation-worked-check}
@@ -108,15 +116,15 @@ Weierstrass products are the zero-set analogue. A discrete set with no finite ac
 > **Check.** On the slit plane `C` minus `(-infty,0]`, the obstruction is removed and a principal branch exists.
 
 > [!example] Runge style approximation choice {#ex:analytic-continuation-runge-choice}
-> **Problem.** A function is holomorphic near a compact set `K` whose complement is connected. Which approximation family should be tried first?
-> **Setup.** The complement has no separated hole requiring an allowed pole.
+> **Problem.** Compare approximation choices for a disk-like compact set and for the annulus `1<=|z|<=2`.
+> **Setup.** A disk-like compact set has connected complement. The annulus has a bounded complementary hole containing `0`.
 > **Steps.**
-> 1. Check that the target function is holomorphic on a neighborhood of `K`.
-> 2. Inspect the complement of `K` for holes.
-> 3. With connected complement, choose polynomial approximation.
-> 4. If holes were present, allow rational functions with poles placed outside `K` in the relevant complement components.
-> **Answer.** Try polynomial approximation first.
-> **Check.** This is an approximation theorem choice, not a claim that the Taylor series at one point reaches all of `K`.
+> 1. Check that the target function is holomorphic on a neighborhood of the compact set being approximated.
+> 2. Inspect complement components. Connected complement gives no natural place for an allowed pole.
+> 3. For connected complement, try polynomial approximation first.
+> 4. For the annulus, allow rational functions with poles in the hole, for example at `0`, and in exterior components if needed.
+> **Answer.** Connected complement points to polynomials; annular geometry points to rational functions with allowed poles in the hole.
+> **Check.** This is an approximation theorem choice, not a claim that one Taylor series centered at a point reaches every part of `K`.
 
 > [!example] Continuation chain for square root {#ex:analytic-continuation-sqrt-chain}
 > **Problem.** Track a branch of `sqrt z` from a disk around `1` along a half-turn around the origin.
@@ -135,10 +143,11 @@ Weierstrass products are the zero-set analogue. A discrete set with no finite ac
 > **Steps.**
 > 1. Record each principal part as `(1/n^2)/(z-n)`.
 > 2. Check discreteness in `C`; accumulation only occurs at infinity.
-> 3. Expect correction terms because an infinite sum of principal parts may not converge directly.
-> 4. Apply the Mittag-Leffler viewpoint to build a meromorphic function with those local principal parts.
+> 3. On a fixed compact disk, only finitely many poles lie nearby; far-away terms still need convergence control.
+> 4. Subtract holomorphic Taylor-polynomial corrections from far-away principal parts so the adjusted series converges uniformly on compact sets away from the poles.
+> 5. Apply the Mittag-Leffler theorem to build a meromorphic function with exactly those local principal parts.
 > **Answer.** The data are valid Mittag-Leffler data on the plane.
-> **Check.** This specifies local pole behavior, not a unique function; adding an entire function preserves the same principal parts.
+> **Check.** The corrections do not alter the principal part at each pole, and adding any entire function preserves the same principal parts.
 
 ### Chapter Test
 

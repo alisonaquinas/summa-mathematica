@@ -4,9 +4,11 @@
     "problem": "Explain why `z^2` is conformal at `1+i` but not at `0`.",
     "setup": "The derivative is `2z`.",
     "steps": [
-      "Evaluate the derivative at both points.",
-      "Use holomorphic plus nonzero derivative.",
-      "Compare with angle-doubling near zero."
+      "Check holomorphicity first: `z^2` is entire.",
+      "Evaluate the derivative at `1+i`: `2(1+i)`, which is nonzero.",
+      "Use holomorphic plus nonzero derivative to conclude local conformality at `1+i`.",
+      "Evaluate the derivative at `0`: it is `0`.",
+      "At `0`, the map doubles arguments instead of preserving small-angle geometry."
     ],
     "answer": "It is conformal at `1+i` and not conformal at `0`.",
     "check": "The derivative test matches the local geometry."

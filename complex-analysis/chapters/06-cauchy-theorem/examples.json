@@ -4,9 +4,11 @@
     "problem": "Evaluate `int_{|z|=2} e^z/(z-1) dz` counterclockwise.",
     "setup": "`e^z` is holomorphic and `1` lies inside the circle.",
     "steps": [
-      "Recognize Cauchy's formula with `a=1`.",
-      "Compute `f(1)=e`.",
-      "Multiply by `2 pi i`."
+      "Write the integrand as `f(z)/(z-a)` with `f(z)=e^z` and `a=1`.",
+      "Check that `f` is holomorphic on and inside `|z|=2`.",
+      "Check that the pole `a=1` lies inside the positively oriented contour.",
+      "Apply Cauchy's formula `int_C f(z)/(z-a) dz=2 pi i f(a)`.",
+      "Compute `f(1)=e` and multiply by `2 pi i`."
     ],
     "answer": "The integral is `2 pi i e`.",
     "check": "The only denominator zero inside the contour is the Cauchy point."

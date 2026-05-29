@@ -1,6 +1,6 @@
 # Book test report — `complex-analysis`
 
-**Generated:** 2026-05-26T14:18:38+00:00
+**Generated:** 2026-05-29T00:19:40+00:00
 
 ## Gate A (build/render)
 

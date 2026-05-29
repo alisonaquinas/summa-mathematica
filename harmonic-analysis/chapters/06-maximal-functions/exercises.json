@@ -45,27 +45,27 @@
     {
       "anchor": "sol:06-maximal-functions-routine",
       "exercise_anchor": "exr:06-maximal-functions-routine",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Maximal Functions machinery. For this prompt, a complete solution must explicitly address: Define centered and uncentered maximal functions and compare them."
+      "solution": "The centered maximal function uses balls B(x,r) centered at x. The uncentered version takes the supremum over all balls containing x. Since centered balls are allowed in the uncentered supremum, M_c f<=M f. Conversely, any ball containing x is contained in a centered ball with comparable radius, so M f<=C_n M_c f."
     },
     {
       "anchor": "sol:06-maximal-functions-conceptual",
       "exercise_anchor": "exr:06-maximal-functions-conceptual",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Maximal Functions machinery. For this prompt, a complete solution must explicitly address: Prove the finite-family weak-type estimate from selected disjoint balls."
+      "solution": "Let E_lambda be covered by dilates 5B_j of selected disjoint balls B_j whose averages exceed lambda. Then |E_lambda|<=sum |5B_j|=5^n sum |B_j|. Since lambda |B_j|<int_{B_j}|f| and the B_j are disjoint, |E_lambda|<=5^n lambda^{-1} sum int_{B_j}|f|<=5^n ||f||_1/lambda."
     },
     {
       "anchor": "sol:06-maximal-functions-derivation",
       "exercise_anchor": "exr:06-maximal-functions-derivation",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Maximal Functions machinery. For this prompt, a complete solution must explicitly address: Explain why weak `(1,1)` is not `L1` boundedness."
+      "solution": "Weak (1,1) controls distribution functions: lambda |{Mf>lambda}|<=C||f||_1. L1 boundedness would require int Mf < infinity with a uniform bound. For f=1_[0,1] on R, Mf(x) is comparable to 1/|x| for large x, whose integral diverges, so weak endpoint control is strictly weaker."
     },
     {
       "anchor": "sol:06-maximal-functions-synthesis",
       "exercise_anchor": "exr:06-maximal-functions-synthesis",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Maximal Functions machinery. For this prompt, a complete solution must explicitly address: Use approximation by continuous functions to outline the differentiation theorem."
+      "solution": "Choose g continuous compactly supported with ||f-g||_1 small on a large region and write h=f-g. Averages of g converge to g(x) by continuity. The exceptional set where averages of h stay large is controlled by the weak (1,1) bound for Mh. Let the approximation error tend to zero, yielding almost-everywhere differentiation."
     },
     {
       "anchor": "sol:06-maximal-functions-error-diagnosis",
       "exercise_anchor": "exr:06-maximal-functions-error-diagnosis",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Maximal Functions machinery. For this prompt, a complete solution must explicitly address: Diagnose the error: because balls shrink to `x`, `Mf(x)` only uses small balls."
+      "solution": "Mf(x) is a supremum over all radii, not a limit over small radii. Large balls containing distant mass can dominate the value, as with 1_[0,1] at large x. Shrinking balls are used in differentiation, while the maximal operator also records large-scale averages."
     }
   ]
 }

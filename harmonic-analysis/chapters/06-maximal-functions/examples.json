@@ -16,9 +16,9 @@
     "problem": "If `||f||_1=3`, bound `{Mf>10}`.",
     "setup": "Apply weak type `(1,1)`.",
     "steps": [
-      "Set `lambda=10`.",
-      "Insert the `L1` norm.",
-      "Keep the dimensional constant."
+      "Set `lambda=10` in the weak `(1,1)` level-set estimate.",
+      "Insert the `L1` norm `||f||_1=3` into the numerator.",
+      "Keep the dimensional constant because it comes from the covering lemma, not from `f`."
     ],
     "answer": "`measure{Mf>10}<=3C_n/10`.",
     "check": "This is weak endpoint control, not `L1` boundedness."

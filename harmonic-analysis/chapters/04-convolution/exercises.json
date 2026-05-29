@@ -45,27 +45,27 @@
     {
       "anchor": "sol:04-convolution-routine",
       "exercise_anchor": "exr:04-convolution-routine",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Convolution machinery. For this prompt, a complete solution must explicitly address: Compute convolution of two interval indicators with different lengths."
+      "solution": "For f=1_[0,a] and g=1_[0,b] with 0<a<=b, (f*g)(x) is the length of [0,a] cap [x-b,x]. It equals 0 outside [0,a+b], equals x on [0,a], equals a on [a,b], and equals a+b-x on [b,a+b]. If b<a, swap a and b."
     },
     {
       "anchor": "sol:04-convolution-conceptual",
       "exercise_anchor": "exr:04-convolution-conceptual",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Convolution machinery. For this prompt, a complete solution must explicitly address: Prove the `L1*Lp -> Lp` Young endpoint."
+      "solution": "For f in L1 and g in Lp, Minkowski integral inequality gives ||f*g||_p=||int f(y)g(. - y)dy||_p <= int |f(y)| ||g(. - y)||_p dy. Translation preserves the Lp norm, so this is ||f||_1 ||g||_p. The p=infinity case follows from the pointwise bound by ||g||_infinity int |f|."
     },
     {
       "anchor": "sol:04-convolution-derivation",
       "exercise_anchor": "exr:04-convolution-derivation",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Convolution machinery. For this prompt, a complete solution must explicitly address: Show how an approximate identity recovers a continuous compactly supported function."
+      "solution": "Let phi_epsilon be an approximate identity and f continuous with compact support. Split int phi_epsilon(y)(f(x-y)-f(x))dy into |y|<delta and |y|>=delta. Uniform continuity makes the first part smaller than eta. The tail is bounded by 2||f||_infinity int_{|y|>=delta}|phi_epsilon(y)|dy, which tends to zero. Thus phi_epsilon*f -> f uniformly."
     },
     {
       "anchor": "sol:04-convolution-synthesis",
       "exercise_anchor": "exr:04-convolution-synthesis",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Convolution machinery. For this prompt, a complete solution must explicitly address: State conditions under which convolution of distributions is legal."
+      "solution": "Safe cases include distribution convolved with a compactly supported test function, compactly supported distribution convolved with any distribution under the standard definition, and function cases justified by Lp or L1 hypotheses. If both distributions are arbitrary and neither has compact support or smoothing structure, convolution is not automatically defined."
     },
     {
       "anchor": "sol:04-convolution-error-diagnosis",
       "exercise_anchor": "exr:04-convolution-error-diagnosis",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Convolution machinery. For this prompt, a complete solution must explicitly address: Diagnose the error: `f*g` is always defined whenever both `f` and `g` are distributions."
+      "solution": "False. Convolution needs integrability, support, or smoothing hypotheses so the pairing is meaningful. For arbitrary distributions, there may be no legal way to define the diagonal pullback or product needed behind the convolution formula."
     }
   ]
 }

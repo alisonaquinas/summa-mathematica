@@ -16,9 +16,9 @@
     "problem": "If only `hat f(1)=2` and `hat f(-1)=2` are nonzero, compute normalized L2 energy.",
     "setup": "Use Parseval on `T`.",
     "steps": [
-      "Square the two nonzero coefficients.",
-      "Sum the squares.",
-      "Use normalized convention."
+      "Square the two nonzero coefficients under the normalized orthonormal basis.",
+      "Sum the squared coefficient magnitudes to get the L2 energy.",
+      "Use the normalized convention so no extra `2*pi` factor appears."
     ],
     "answer": "`||f||_2^2=8`.",
     "check": "A different circle normalization changes constants."
@@ -28,9 +28,9 @@
     "problem": "Use Bessel to control partial coefficient energy.",
     "setup": "Take any orthonormal set `{e_1,...,e_N}`.",
     "steps": [
-      "Project `f` onto the finite span.",
-      "Use Pythagoras.",
-      "Drop the nonnegative error term."
+      "Project `f` onto the finite span of the orthonormal family.",
+      "Use Pythagoras to split `||f||_2^2` into projection energy plus residual energy.",
+      "Drop the nonnegative residual term to obtain the Bessel upper bound."
     ],
     "answer": "`sum_{j<=N}|<f,e_j>|^2<=||f||_2^2`.",
     "check": "No completeness is needed."

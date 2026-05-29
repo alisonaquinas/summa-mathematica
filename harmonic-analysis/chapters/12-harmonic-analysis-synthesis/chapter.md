@@ -114,30 +114,30 @@ Source alignment: The synthesis follows the full family map: Murphy for the mode
 > [!example] A constant-coefficient PDE has rough `L2` data. What is a minimal harmonic plan? {#ex:12-harmonic-analysis-synthesis-integrated}
 > **Problem.** A constant-coefficient PDE has rough `L2` data. What is a minimal harmonic plan?
 >
-> **Setup.** Use Fourier transform and `L2` estimates.
+> **Setup.** For the heat equation `u_t=Delta u`, use Fourier transform and `L2` estimates.
 >
 > **Steps.**
-> 1. Transform the PDE to a multiplier problem.
-> 2. Use Plancherel or Sobolev weights.
-> 3. Check compatibility and invert in the right space.
+> 1. Transform the PDE to `partial_t hat u=-|xi|^2 hat u`, so `hat u(t,xi)=e^{-t|xi|^2}hat f(xi)`.
+> 2. For derivative order `s`, compute `|| |D|^s u(t)||_2^2=int |xi|^{2s}e^{-2t|xi|^2}|hat f(xi)|^2 dxi`.
+> 3. Use `r^s e^{-t r^2}<=C_s t^{-s/2}` and Plancherel to return to `|| |D|^s u(t)||_2<=C_s t^{-s/2}||f||_2`.
 >
-> **Answer.** Representation plus norm estimate is the minimal plan.
+> **Answer.** The route is Fourier transform, multiplier ODE, Sobolev-weight estimate, then inverse interpretation in `L2`.
 >
-> **Check.** Coefficient formulas alone are incomplete.
+> **Check.** The estimate is for `t>0`; the constant blows up as `t` tends to zero, matching rough initial data.
 
 > [!example] A derivative creates a delta mass. What chapters combine? {#ex:12-harmonic-analysis-synthesis-distribution}
 > **Problem.** A derivative creates a delta mass. What chapters combine?
 >
-> **Setup.** Use distributions, Fourier transform, and convolution.
+> **Setup.** Let `H=1_(0,infinity)` and regularize its weak derivative with a test kernel `rho_epsilon`.
 >
 > **Steps.**
-> 1. Model the singularity as a distribution.
-> 2. Transform by duality if useful.
-> 3. Regularize by convolution with a test kernel when a function output is needed.
+> 1. In distributions, `H'=delta_0` because `<H',phi>=-int_0^infty phi'(x)dx=phi(0)`.
+> 2. Convolve legally with a smooth compactly supported approximate identity: `rho_epsilon*H' = rho_epsilon*delta_0 = rho_epsilon`.
+> 3. Interpret convergence as `rho_epsilon -> delta_0` in distributions, not pointwise as ordinary functions.
 >
-> **Answer.** The legal path is distribution pairing before pointwise computation.
+> **Answer.** The combined route is weak derivative, legal convolution regularization, and distributional convergence.
 >
-> **Check.** Do not multiply singular objects casually.
+> **Check.** No product such as `delta_0^2` is used; the smoothing operation is one of the legal distribution-function pairings.
 
 > [!example] When should the learner leave this book for wavelets or time-frequency analysis? {#ex:12-harmonic-analysis-synthesis-wavelet-handoff}
 > **Problem.** When should the learner leave this book for wavelets or time-frequency analysis?

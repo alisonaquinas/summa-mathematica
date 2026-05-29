@@ -45,27 +45,27 @@
     {
       "anchor": "sol:11-abstract-harmonic-analysis-routine",
       "exercise_anchor": "exr:11-abstract-harmonic-analysis-routine",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Abstract Harmonic Analysis machinery. For this prompt, a complete solution must explicitly address: Write all characters of `C4`."
+      "solution": "For C4=<a>, characters are determined by chi(a). The four choices are chi_m(a^k)=exp(2*pi*i*m*k/4) for m=0,1,2,3. These are all homomorphisms from C4 to the unit circle."
     },
     {
       "anchor": "sol:11-abstract-harmonic-analysis-conceptual",
       "exercise_anchor": "exr:11-abstract-harmonic-analysis-conceptual",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Abstract Harmonic Analysis machinery. For this prompt, a complete solution must explicitly address: Prove character orthogonality on a finite abelian group."
+      "solution": "For characters chi and psi on a finite abelian group G with normalized counting measure, average chi(x)conj(psi(x)) over G. This is the average of theta(x)=chi(x)conj(psi(x)). If theta is trivial the average is 1. If theta is nontrivial, choose a with theta(a)!=1; translation invariance gives A=average theta(ax)=theta(a)A, hence A=0."
     },
     {
       "anchor": "sol:11-abstract-harmonic-analysis-derivation",
       "exercise_anchor": "exr:11-abstract-harmonic-analysis-derivation",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Abstract Harmonic Analysis machinery. For this prompt, a complete solution must explicitly address: Compute the transform and inversion constants for normalized counting measure."
+      "solution": "With normalized counting measure on finite G, hat f(chi)=|G|^{-1} sum_{x in G} f(x)conj chi(x). Orthogonality gives f(x)=sum_{chi in hat G} hat f(chi) chi(x). Plancherel reads |G|^{-1}sum_x |f(x)|^2=sum_chi |hat f(chi)|^2."
     },
     {
       "anchor": "sol:11-abstract-harmonic-analysis-synthesis",
       "exercise_anchor": "exr:11-abstract-harmonic-analysis-synthesis",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Abstract Harmonic Analysis machinery. For this prompt, a complete solution must explicitly address: Explain why `hat Z=T` includes topology, not only set bijection."
+      "solution": "Characters of Z are determined by the image of 1, any z in T. But the dual is not only the set T; it carries the compact-open topology, which here matches the usual topology on T. That topology is needed for Haar measure, continuity of transforms, and Pontryagin duality."
     },
     {
       "anchor": "sol:11-abstract-harmonic-analysis-error-diagnosis",
       "exercise_anchor": "exr:11-abstract-harmonic-analysis-error-diagnosis",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Abstract Harmonic Analysis machinery. For this prompt, a complete solution must explicitly address: Diagnose the error: Banach algebra Tauberian conclusions follow from character orthogonality alone."
+      "solution": "Finite character orthogonality proves Fourier inversion in finite abelian groups. Tauberian theorems for Banach algebras need ideals, spectra, maximal ideal spaces, regularity, and closure hypotheses. Orthogonality alone does not imply those analytic conclusions."
     }
   ]
 }

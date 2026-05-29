@@ -144,6 +144,14 @@ Source alignment: Murphy 4 supplies LCA group machinery; Pereyra-Ward 6.9 suppli
 >
 > **Check.** This is the same structural theorem as on `R` and `T`.
 
+## Solved Proof Practice
+
+**Finite character orthogonality.** Let `G` be finite abelian with normalized counting measure. For characters `chi,psi`, average `chi(x)conj(psi(x))` over `G`. If `chi=psi`, the average is `1`. If not, `theta=chi conj(psi)` is nontrivial, so choose `a` with `theta(a)!=1`; translation invariance gives `A=average_x theta(ax)=theta(a)A`, hence `A=0`.
+
+**Inversion constants.** With `hat f(chi)=|G|^{-1}sum_x f(x)conj(chi(x))`, orthogonality gives `sum_chi hat f(chi)chi(y)=|G|^{-1}sum_x f(x)sum_chi chi(y)conj(chi(x))=f(y)`. The normalized measure puts the factor in the transform, not in the inversion sum.
+
+**Tauberian boundary.** Character orthogonality proves finite Fourier inversion. Wiener's and Gelfand-style Tauberian statements need Banach algebras, maximal ideal spaces, spectra, regularity, and closure of ideals. Those hypotheses are additional analytic structure, not consequences of finite-group orthogonality.
+
 ## Edge Cases And Repairs
 
 Do not blur introductory LCA Fourier analysis with Banach algebra or Tauberian theorems. The latter need spectrum, ideals, and extra hypotheses.

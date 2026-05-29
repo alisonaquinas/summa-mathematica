@@ -45,27 +45,27 @@
     {
       "anchor": "sol:01-fourier-series-routine",
       "exercise_anchor": "exr:01-fourier-series-routine",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Fourier Series machinery. For this prompt, a complete solution must explicitly address: State the normalized coefficient formula on `T` and compute the coefficients of `2+cos(3t)`."
+      "solution": "On T with normalized measure dt/(2*pi), hat f(n)=int_T f(t)e^{-i n t} dt/(2*pi). Since cos(3t)=(e^{i3t}+e^{-i3t})/2, the only nonzero coefficients are hat f(0)=2, hat f(3)=1/2, and hat f(-3)=1/2."
     },
     {
       "anchor": "sol:01-fourier-series-conceptual",
       "exercise_anchor": "exr:01-fourier-series-conceptual",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Fourier Series machinery. For this prompt, a complete solution must explicitly address: Prove that `S_N f` is the L2 projection onto frequencies `|n|<=N`."
+      "solution": "Let V_N=span{e^{int}: |n|<=N}. The exponentials are orthonormal in L2(T). For g=sum_{|n|<=N} a_n e^{int}, <f-S_N f,g>=sum a_n_bar (hat f(n)-hat f(n))=0. Thus f-S_N f is orthogonal to V_N, so S_N f is the L2 projection onto V_N."
     },
     {
       "anchor": "sol:01-fourier-series-derivation",
       "exercise_anchor": "exr:01-fourier-series-derivation",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Fourier Series machinery. For this prompt, a complete solution must explicitly address: Show why positivity of `F_N` matters in Fejer convergence."
+      "solution": "Fejer means have sigma_N f=F_N*f with F_N>=0 and int_T F_N=1. Positivity makes sigma_N f(x) a weighted average of nearby f-values plus a small tail, so no cancellation can amplify oscillation. Dirichlet kernels also integrate to one, but change sign and have growing L1 norm, so they do not give the same approximate-identity proof."
     },
     {
       "anchor": "sol:01-fourier-series-synthesis",
       "exercise_anchor": "exr:01-fourier-series-synthesis",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Fourier Series machinery. For this prompt, a complete solution must explicitly address: Give an example where L2 convergence says nothing about pointwise values on a null set."
+      "solution": "If f=0 in L2(T) and g=1_{0}, then f and g represent the same L2 element because they differ only on a null set. Their Fourier coefficients and L2 Fourier sums are identical. Pointwise at 0 they differ, so L2 convergence cannot determine values on null sets."
     },
     {
       "anchor": "sol:01-fourier-series-error-diagnosis",
       "exercise_anchor": "exr:01-fourier-series-error-diagnosis",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Fourier Series machinery. For this prompt, a complete solution must explicitly address: Diagnose the error: `D_N` integrates to one, so `S_N f` converges uniformly for every continuous `f`."
+      "solution": "The missing hypothesis is positivity or uniform L1 control. D_N integrates to one, but its L1 norm grows, and it has large positive and negative oscillations. Therefore D_N*f is not a positive approximate identity, and uniform convergence for every continuous f does not follow."
     }
   ]
 }

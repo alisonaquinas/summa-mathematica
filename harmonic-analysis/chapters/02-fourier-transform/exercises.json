@@ -45,27 +45,27 @@
     {
       "anchor": "sol:02-fourier-transform-routine",
       "exercise_anchor": "exr:02-fourier-transform-routine",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Fourier Transform machinery. For this prompt, a complete solution must explicitly address: Compute the transform of a translated Schwartz function in this convention."
+      "solution": "With hat f(xi)=int_R f(x)e^{-ix xi} dx, let g(x)=f(x-a). Substitute u=x-a. Then hat g(xi)=int f(u)e^{-i(u+a)xi} du=e^{-ia xi} hat f(xi). Translation in space becomes modulation in frequency."
     },
     {
       "anchor": "sol:02-fourier-transform-conceptual",
       "exercise_anchor": "exr:02-fourier-transform-conceptual",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Fourier Transform machinery. For this prompt, a complete solution must explicitly address: Prove the derivative multiplier rule for Schwartz functions."
+      "solution": "For f in Schwartz class, integrate by parts: hat{f_prime}(xi)=int f_prime(x)e^{-ix xi} dx. Boundary terms vanish because f decays rapidly. The result is i xi int f(x)e^{-ix xi} dx=i xi hat f(xi). Higher derivatives repeat the argument."
     },
     {
       "anchor": "sol:02-fourier-transform-derivation",
       "exercise_anchor": "exr:02-fourier-transform-derivation",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Fourier Transform machinery. For this prompt, a complete solution must explicitly address: State inversion hypotheses for `L1` data and contrast them with Plancherel."
+      "solution": "A standard L1 inversion statement needs f in L1 and hat f in L1, or another explicit regularity hypothesis, and returns pointwise values at suitable continuity points. Plancherel starts on Schwartz functions and extends the transform as a unitary operator on L2. For L2 data, hat f is an L2 equivalence class, not necessarily an absolutely convergent integral."
     },
     {
       "anchor": "sol:02-fourier-transform-synthesis",
       "exercise_anchor": "exr:02-fourier-transform-synthesis",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Fourier Transform machinery. For this prompt, a complete solution must explicitly address: Use a Gaussian to derive the heat kernel on `R`."
+      "solution": "The heat equation gives partial_t hat u(t,xi)=-|xi|^2 hat u(t,xi), hence hat u(t,xi)=e^{-t|xi|^2} hat f(xi). The inverse transform of e^{-t xi^2} in the chapter convention is G_t(x)=(4*pi*t)^{-1/2}e^{-x^2/(4t)}. Thus u(t)=G_t*f, and in R^n the kernel is (4*pi*t)^{-n/2}e^{-|x|^2/(4t)}."
     },
     {
       "anchor": "sol:02-fourier-transform-error-diagnosis",
       "exercise_anchor": "exr:02-fourier-transform-error-diagnosis",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Fourier Transform machinery. For this prompt, a complete solution must explicitly address: Diagnose the error: `f in L2`, so `hat f(xi)` is an absolutely convergent integral."
+      "solution": "False. An L2 function need not be in L1, so int f(x)e^{-ix xi} dx may not converge absolutely or even exist as a Lebesgue integral for each xi. Plancherel defines the transform by L2 completion from Schwartz or L1 cap L2 approximants."
     }
   ]
 }

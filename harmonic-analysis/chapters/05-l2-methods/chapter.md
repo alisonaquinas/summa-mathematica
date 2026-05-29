@@ -108,9 +108,9 @@ Source alignment: Murphy 2 and Appendix A supply Hilbert and Plancherel structur
 > **Setup.** Use Parseval on `T`.
 >
 > **Steps.**
-> 1. Square the two nonzero coefficients.
-> 2. Sum the squares.
-> 3. Use normalized convention.
+> 1. Square the two nonzero coefficients under the normalized orthonormal basis.
+> 2. Sum the squared coefficient magnitudes to get the L2 energy.
+> 3. Use the normalized convention so no extra `2*pi` factor appears.
 >
 > **Answer.** `||f||_2^2=8`.
 >
@@ -122,9 +122,9 @@ Source alignment: Murphy 2 and Appendix A supply Hilbert and Plancherel structur
 > **Setup.** Take any orthonormal set `{e_1,...,e_N}`.
 >
 > **Steps.**
-> 1. Project `f` onto the finite span.
-> 2. Use Pythagoras.
-> 3. Drop the nonnegative error term.
+> 1. Project `f` onto the finite span of the orthonormal family.
+> 2. Use Pythagoras to split `||f||_2^2` into projection energy plus residual energy.
+> 3. Drop the nonnegative residual term to obtain the Bessel upper bound.
 >
 > **Answer.** `sum_{j<=N}|<f,e_j>|^2<=||f||_2^2`.
 >

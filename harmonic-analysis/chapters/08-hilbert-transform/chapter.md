@@ -93,9 +93,9 @@ Source alignment: Katznelson III supplies conjugate-function and classical bound
 > **Setup.** Use `cos t=(e^{it}+e^{-it})/2` and circle multipliers.
 >
 > **Steps.**
-> 1. Positive mode gets `-i`.
-> 2. Negative mode gets `i`.
-> 3. Combine the two modes.
+> 1. Apply the multiplier `-i` to the positive frequency mode.
+> 2. Apply the multiplier `i` to the negative frequency mode.
+> 3. Combine the two transformed modes and simplify using the sine identity.
 >
 > **Answer.** `H(cos t)=sin t` under this sign convention.
 >
@@ -107,9 +107,9 @@ Source alignment: Katznelson III supplies conjugate-function and classical bound
 > **Setup.** No principal-value singularity is crossed outside the interval.
 >
 > **Steps.**
-> 1. Integrate `(1/pi)int_a^b (x-y)^{-1}dy`.
-> 2. Antidifferentiate in `y`.
-> 3. Keep the log absolute values.
+> 1. Integrate `(1/pi)int_a^b (x-y)^{-1}dy` when `x` is outside the support.
+> 2. Antidifferentiate in `y`, remembering that the derivative of `log|x-y|` has a sign.
+> 3. Keep the log absolute values so the formula remains meaningful on both sides of the interval.
 >
 > **Answer.** `H1_[a,b](x)=(1/pi) log |(x-a)/(x-b)|` for outside points.
 >
@@ -142,6 +142,12 @@ Source alignment: Katznelson III supplies conjugate-function and classical bound
 > **Answer.** Hilbert transform is the boundary conjugation operator up to constants and signs.
 >
 > **Check.** This is a boundary theorem, not arbitrary pointwise integration.
+
+## Solved Proof Practice
+
+**Principal value for an interval.** For `f=1_[a,b]` and `x` outside `[a,b]`, compute `Hf(x)=(1/pi) int_a^b (x-y)^{-1}dy = (1/pi) log(|x-a|/|x-b|)`. For `x` inside the interval, remove `(x-epsilon,x+epsilon)` and take the symmetric principal value; the same logarithmic expression records the one-sided endpoint blow-up. The logarithm comes from the antiderivative of `(x-y)^{-1}`, not from Fourier coefficients.
+
+**Endpoint replacement.** Plancherel proves `||Hf||_2=||f||_2` because the multiplier has modulus one. That Hilbert-space proof does not control `L1` or `L_infinity`. The correct endpoint posture is weak type or Hardy-space substitutes near `L1`, and `L_infinity` mapping into BMO rather than into `L_infinity`.
 
 ## Edge Cases And Repairs
 

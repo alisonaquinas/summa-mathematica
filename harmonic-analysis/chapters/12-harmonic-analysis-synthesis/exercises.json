@@ -45,27 +45,27 @@
     {
       "anchor": "sol:12-harmonic-analysis-synthesis-routine",
       "exercise_anchor": "exr:12-harmonic-analysis-synthesis-routine",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Harmonic Analysis Synthesis machinery. For this prompt, a complete solution must explicitly address: Given periodic continuous data, choose between Fourier series and Fourier transform and justify."
+      "solution": "Choose Fourier series. Periodic continuous data lives naturally on T, where coefficients, partial sums, Fejer means, and Poisson means use the compact group normalization. The Euclidean Fourier transform is better for nonperiodic translation-invariant data on R^n."
     },
     {
       "anchor": "sol:12-harmonic-analysis-synthesis-conceptual",
       "exercise_anchor": "exr:12-harmonic-analysis-synthesis-conceptual",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Harmonic Analysis Synthesis machinery. For this prompt, a complete solution must explicitly address: Solve a problem route that combines distributions with convolution regularization."
+      "solution": "Let T be a distribution and phi_epsilon an approximate identity. First define phi_epsilon*T by distribution pairing, for example (phi_epsilon*T)(x)=T(phi_epsilon(x-.)) when this is legal. The result is smooth in x. Then use convergence in distributions, not pointwise convergence, to say phi_epsilon*T -> T as epsilon ->0."
     },
     {
       "anchor": "sol:12-harmonic-analysis-synthesis-derivation",
       "exercise_anchor": "exr:12-harmonic-analysis-synthesis-derivation",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Harmonic Analysis Synthesis machinery. For this prompt, a complete solution must explicitly address: Explain how maximal functions support differentiation while singular integrals support boundedness of rough kernels."
+      "solution": "Maximal functions control level sets of averages, which is the mechanism behind almost-everywhere differentiation. Singular integrals control principal-value operators with rough kernels by combining cancellation, smoothness, and L2 anchors. Both use covering ideas, but their outputs differ: differentiation of averages versus Lp boundedness of operators."
     },
     {
       "anchor": "sol:12-harmonic-analysis-synthesis-synthesis",
       "exercise_anchor": "exr:12-harmonic-analysis-synthesis-synthesis",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Harmonic Analysis Synthesis machinery. For this prompt, a complete solution must explicitly address: Design a three-step plan for a heat equation estimate with rough data."
+      "solution": "Step 1: transform the heat equation to hat u(t,xi)=e^{-t|xi|^2}hat f(xi), using L2 or distribution interpretation for rough data. Step 2: apply Plancherel with Sobolev weights to estimate derivatives, using r^s e^{-t r^2}<=C_s t^{-s/2}. Step 3: invert in the target norm and state the smoothing estimate with t>0 and the function space of f."
     },
     {
       "anchor": "sol:12-harmonic-analysis-synthesis-error-diagnosis",
       "exercise_anchor": "exr:12-harmonic-analysis-synthesis-error-diagnosis",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Harmonic Analysis Synthesis machinery. For this prompt, a complete solution must explicitly address: Diagnose the error: Pereyra-Ward discusses wavelets, so this book must prove full wavelet-frame reconstruction."
+      "solution": "The conclusion does not follow. Pereyra-Ward makes wavelets visible as a neighboring route, but this book explicitly limits itself to Fourier, singular-integral, Sobolev/PDE, abstract-duality, and handoff skills. Full wavelet-frame reconstruction is continuation scope, not an obligation inside this book."
     }
   ]
 }

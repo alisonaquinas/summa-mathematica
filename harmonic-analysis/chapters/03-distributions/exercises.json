@@ -45,27 +45,27 @@
     {
       "anchor": "sol:03-distributions-routine",
       "exercise_anchor": "exr:03-distributions-routine",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Distributions machinery. For this prompt, a complete solution must explicitly address: Compute the distributional derivative of a step with jump height `a`."
+      "solution": "Let H_a(x)=a 1_{(0,infinity)}(x). For a test function phi, <H_a_prime,phi>=-<H_a,phi_prime>=-a int_0^infty phi_prime(x) dx=a phi(0). Hence H_a_prime=a delta_0."
     },
     {
       "anchor": "sol:03-distributions-conceptual",
       "exercise_anchor": "exr:03-distributions-conceptual",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Distributions machinery. For this prompt, a complete solution must explicitly address: Show that every locally integrable function defines a distribution."
+      "solution": "If f is locally integrable, define T_f(phi)=int f(x)phi(x) dx for compactly supported smooth phi. The support of phi is compact, so f is integrable there and phi is bounded. Linearity is immediate, and continuity follows because test functions supported in a fixed compact set converging with all derivatives have sup norm tending to zero."
     },
     {
       "anchor": "sol:03-distributions-derivation",
       "exercise_anchor": "exr:03-distributions-derivation",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Distributions machinery. For this prompt, a complete solution must explicitly address: Prove the principal-value construction for a compactly supported test function."
+      "solution": "For phi in C_c^infty(R), define pv(1/x) by lim_{eps->0} int_{|x|>eps} phi(x)/x dx. Write phi(x)=phi(0)+x psi(x) near 0, with psi smooth. The odd integral of phi(0)/x cancels symmetrically, and psi is locally integrable; outside a small neighborhood there is no singularity. The limit exists."
     },
     {
       "anchor": "sol:03-distributions-synthesis",
       "exercise_anchor": "exr:03-distributions-synthesis",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Distributions machinery. For this prompt, a complete solution must explicitly address: Explain why `delta_0^2` is not defined by basic distribution theory."
+      "solution": "Basic distribution theory defines linear functionals on test functions, not pointwise products of arbitrary singular functionals. delta_0 has no pointwise value or density that can be squared. Products require extra structure, such as multiplying a distribution by a smooth function, or a specialized nonlinear distribution theory."
     },
     {
       "anchor": "sol:03-distributions-error-diagnosis",
       "exercise_anchor": "exr:03-distributions-error-diagnosis",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Distributions machinery. For this prompt, a complete solution must explicitly address: Diagnose the error: because `T` is a distribution, `T(x)` can be evaluated at every point."
+      "solution": "A distribution is not generally a function. Its primitive operation is pairing T(phi), not evaluation T(x). Point evaluation makes sense for a continuous function, while delta_0 itself is the point-evaluation functional on test functions."
     }
   ]
 }

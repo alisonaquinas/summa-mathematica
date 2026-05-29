@@ -45,27 +45,27 @@
     {
       "anchor": "sol:08-hilbert-transform-routine",
       "exercise_anchor": "exr:08-hilbert-transform-routine",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Hilbert Transform machinery. For this prompt, a complete solution must explicitly address: Compute the Hilbert transform of `sin t` on `T` with the chapter convention."
+      "solution": "On T with multiplier -i sign(n), sin t=(e^{it}-e^{-it})/(2i). Applying the multiplier gives (-i)e^{it}/(2i) + (i)(-e^{-it}/(2i)) = -(e^{it}+e^{-it})/2 = -cos t. Thus H(sin t)=-cos t under this convention."
     },
     {
       "anchor": "sol:08-hilbert-transform-conceptual",
       "exercise_anchor": "exr:08-hilbert-transform-conceptual",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Hilbert Transform machinery. For this prompt, a complete solution must explicitly address: Use the multiplier to prove `L2` boundedness."
+      "solution": "On R, the Hilbert transform has multiplier m(xi)=-i sign(xi), so |m(xi)|=1 almost everywhere. By Plancherel, ||Hf||_2=||m hat f||_2=||hat f||_2=||f||_2 for Schwartz f. Density extends the operator to an L2 isometry up to the zero-frequency convention."
     },
     {
       "anchor": "sol:08-hilbert-transform-derivation",
       "exercise_anchor": "exr:08-hilbert-transform-derivation",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Hilbert Transform machinery. For this prompt, a complete solution must explicitly address: Explain why interval indicators produce logarithms."
+      "solution": "For f=1_[a,b], Hf(x)=(1/pi) pv int_a^b (x-y)^{-1}dy when x is outside or interpreted by principal value. The antiderivative is -log|x-y|, so Hf(x)=(1/pi) log|x-a|/|x-b|, with principal-value interpretation across the interval."
     },
     {
       "anchor": "sol:08-hilbert-transform-synthesis",
       "exercise_anchor": "exr:08-hilbert-transform-synthesis",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Hilbert Transform machinery. For this prompt, a complete solution must explicitly address: State the endpoint replacement for `L_infinity` boundedness."
+      "solution": "The endpoint replacement is not H:L_infinity -> L_infinity. Instead, H maps L_infinity into BMO in the classical theory, and boundary values are often handled through Hardy-space or BMO language. At p=1 one uses weak type or H1 substitutes, not strong L1 boundedness."
     },
     {
       "anchor": "sol:08-hilbert-transform-error-diagnosis",
       "exercise_anchor": "exr:08-hilbert-transform-error-diagnosis",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Hilbert Transform machinery. For this prompt, a complete solution must explicitly address: Diagnose the error: because `|-i sign(xi)|=1`, the Hilbert transform is bounded on every endpoint space."
+      "solution": "Multiplier modulus one proves L2 boundedness by Plancherel only. Endpoint spaces are not controlled by that Hilbert-space argument. The Hilbert transform fails strong L1 and L_infinity boundedness, so endpoint claims need weak, Hardy, or BMO replacements."
     }
   ]
 }

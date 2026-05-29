@@ -145,6 +145,14 @@ Source alignment: Murphy 2.6 and 8-11 supply the PDE arc: heat, sharp Sobolev, r
 >
 > **Check.** This is a real estimate, not just coefficient solving.
 
+## Solved Proof Practice
+
+**Heat smoothing by Plancherel.** If `hat u(t,xi)=e^{-t|xi|^2}hat f(xi)`, then `|| |D|^s u(t)||_2^2 = int |xi|^{2s}e^{-2t|xi|^2}|hat f(xi)|^2 dxi`. The scalar bound `r^s e^{-t r^2} <= C_s t^{-s/2}` gives `|| |D|^s u(t)||_2 <= C_s t^{-s/2}||f||_2`. This proves smoothing for `t>0` without claiming pointwise regularity of the initial data.
+
+**Poisson compatibility on the torus.** In Fourier series, `-Delta u=f` gives `|k|^2 hat u(k)=hat f(k)` for `k != 0`. At `k=0`, the left side is always zero. Hence solvability requires `hat f(0)=0`, equivalently zero mean. If this holds, choose `hat u(0)=0` for a mean-zero solution and set `hat u(k)=hat f(k)/|k|^2` for nonzero modes.
+
+**Advanced boundary.** Semiclassical analysis, microlocal analysis, restriction, Strichartz estimates, NLS well-posedness, scattering, and distorted Fourier transforms are continuation topics. This chapter teaches the Fourier/PDE estimates needed to approach them; it does not claim full replacement coverage of those advanced Murphy chapters.
+
 ## Edge Cases And Repairs
 
 Restriction, Strichartz, and scattering are advanced handoff topics here. The book introduces the estimates and decision points but does not claim to replace a dispersive PDE text.

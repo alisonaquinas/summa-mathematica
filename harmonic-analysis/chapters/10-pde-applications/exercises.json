@@ -45,27 +45,27 @@
     {
       "anchor": "sol:10-pde-applications-routine",
       "exercise_anchor": "exr:10-pde-applications-routine",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use PDE Applications machinery. For this prompt, a complete solution must explicitly address: Solve the heat equation on `R^n` in Fourier variables."
+      "solution": "For u_t=Delta u on R^n with u(0)=f, Fourier transform gives partial_t hat u(t,xi)=-|xi|^2 hat u(t,xi). Solving the scalar ODE gives hat u(t,xi)=e^{-t|xi|^2}hat f(xi). Therefore u(t)=G_t*f with G_t=(4*pi*t)^{-n/2}e^{-|x|^2/(4t)} in the chapter convention."
     },
     {
       "anchor": "sol:10-pde-applications-conceptual",
       "exercise_anchor": "exr:10-pde-applications-conceptual",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use PDE Applications machinery. For this prompt, a complete solution must explicitly address: Derive the zero-mean condition for Poisson on `T^n`."
+      "solution": "On T^n, solve -Delta u=f by Fourier series. For k!=0, hat u(k)=hat f(k)/|k|^2 up to the chosen sign convention. For k=0, the left side has coefficient 0, so one must have hat f(0)=0. This is exactly the zero-mean condition int_Tn f=0."
     },
     {
       "anchor": "sol:10-pde-applications-derivation",
       "exercise_anchor": "exr:10-pde-applications-derivation",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use PDE Applications machinery. For this prompt, a complete solution must explicitly address: Prove the wave energy identity in Fourier variables."
+      "solution": "For u_tt-Delta u=0, each Fourier mode satisfies hat u_tt+|xi|^2 hat u=0. The modal energy |hat u_t|^2+|xi|^2|hat u|^2 has derivative 2 Re(hat u_tt conj hat u_t)+2|xi|^2 Re(hat u conj hat u_t)=0. Integrating in xi gives conservation of ||u_t||_2^2+||nabla u||_2^2."
     },
     {
       "anchor": "sol:10-pde-applications-synthesis",
       "exercise_anchor": "exr:10-pde-applications-synthesis",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use PDE Applications machinery. For this prompt, a complete solution must explicitly address: Use Plancherel to prove a heat smoothing estimate with derivative order `s`."
+      "solution": "Heat flow gives hat u(t,xi)=e^{-t|xi|^2}hat f(xi). Then || |D|^s u(t)||_2^2=int |xi|^{2s}e^{-2t|xi|^2}|hat f(xi)|^2 dxi. Since r^s e^{-t r^2}<=C_s t^{-s/2}, the norm is <=C_s t^{-s/2}||f||_2. This proves L2-to-Hs smoothing for t>0."
     },
     {
       "anchor": "sol:10-pde-applications-error-diagnosis",
       "exercise_anchor": "exr:10-pde-applications-error-diagnosis",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use PDE Applications machinery. For this prompt, a complete solution must explicitly address: Diagnose the error: dividing by `|k|^2` solves Poisson on the torus even when the forcing has nonzero mean."
+      "solution": "The zero Fourier mode of -Delta u is always 0 on the torus. If f has nonzero mean, the equation asks 0=hat f(0), impossible. Dividing by |k|^2 at k=0 is division by zero, not a harmless missing constant."
     }
   ]
 }

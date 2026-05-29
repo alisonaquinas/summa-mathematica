@@ -95,9 +95,9 @@ Source alignment: Murphy 6.2 and 9 supply Sobolev, fractional, and PDE-facing es
 > **Setup.** Use `1/q=1/2-1/3`.
 >
 > **Steps.**
-> 1. Compute `1/q=1/6`.
-> 2. Thus `q=6`.
-> 3. State the embedding with dimension and domain.
+> 1. Compute `1/q=1/2-1/3=1/6` from the Sobolev exponent formula.
+> 2. Thus `q=6`, giving the target integrability exponent.
+> 3. State the embedding together with the dimension and domain assumptions.
 >
 > **Answer.** `W^{1,2}(R^3)` embeds into `L6(R^3)`.
 >
@@ -144,6 +144,12 @@ Source alignment: Murphy 6.2 and 9 supply Sobolev, fractional, and PDE-facing es
 > **Answer.** Trace is an operator theorem, not naive evaluation.
 >
 > **Check.** State boundary regularity before using it.
+
+## Solved Proof Practice
+
+**Fourier `H1` equivalence.** For Schwartz `u`, Plancherel gives `||partial_j u||_2^2 = int |xi_j|^2 |hat u(xi)|^2 dxi` up to the fixed Fourier constants. Summing over `j` and adding `||u||_2^2` gives a norm comparable to `int (1+|xi|^2)|hat u|^2`. Density extends the equivalence to all `u in H1`, identifying the Fourier definition with one weak derivative in `L2`.
+
+**Critical and boundary caution.** For `W^{1,2}(R^4)`, the target exponent is `4`, not infinity. At the critical line `kp=n`, the usual formula no longer gives a finite higher exponent and must be replaced by endpoint results such as BMO or exponential-integrability statements in the correct setting. Boundary traces also require domain hypotheses such as Lipschitz regularity; `W^{1,p}` alone does not create pointwise boundary values on arbitrary domains.
 
 ## Edge Cases And Repairs
 

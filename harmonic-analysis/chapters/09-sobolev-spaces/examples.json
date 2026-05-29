@@ -4,9 +4,9 @@
     "problem": "Find the target for `W^{1,2}(R^3)`.",
     "setup": "Use `1/q=1/2-1/3`.",
     "steps": [
-      "Compute `1/q=1/6`.",
-      "Thus `q=6`.",
-      "State the embedding with dimension and domain."
+      "Compute `1/q=1/2-1/3=1/6` from the Sobolev exponent formula.",
+      "Thus `q=6`, giving the target integrability exponent.",
+      "State the embedding together with the dimension and domain assumptions."
     ],
     "answer": "`W^{1,2}(R^3)` embeds into `L6(R^3)`.",
     "check": "The same exponent is not valid in every dimension."

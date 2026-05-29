@@ -136,13 +136,19 @@ Source alignment: Murphy 6.4 and 7.1-7.4 supply Calderon-Zygmund and multiplier 
 > **Setup.** Let `b=sum b_Q` with each `b_Q` supported on `Q` and integral zero.
 >
 > **Steps.**
-> 1. Exclude enlarged cubes.
-> 2. Subtract the kernel at the cube center.
-> 3. Use smoothness times `||b_Q||_1` and sum.
+> 1. Exclude enlarged cubes so the evaluation point is separated from each bad cube.
+> 2. Subtract the kernel at the cube center and use the zero integral of `b_Q`.
+> 3. Use kernel smoothness times `||b_Q||_1` to get a summable tail, then sum over cubes.
 >
 > **Answer.** Cancellation turns the bad part into a summable tail estimate.
 >
 > **Check.** Without zero mean, size alone gives the wrong bound.
+
+## Solved Proof Practice
+
+**Bad-cube tail estimate.** For a bad cube `Q`, write `b_Q` with support in `Q`, integral zero, and center `c_Q`. Outside an enlarged cube, `Tb_Q(x)=int_Q [K(x-y)-K(x-c_Q)]b_Q(y)dy`. Kernel smoothness gives `|K(x-y)-K(x-c_Q)| <= C ell(Q)^alpha |x-c_Q|^{-n-alpha}`. Integrating in `x` outside the enlargement gives a constant independent of `Q`, so `int_{(Q*)^c}|Tb_Q| <= C||b_Q||_1`. Summing uses `sum_Q ||b_Q||_1 <= C||f||_1`.
+
+**Mihlin check for a Riesz multiplier.** For `m_j(xi)=xi_j/|xi|`, `m_j` is homogeneous of degree zero away from the origin. Each derivative of order `|beta|` is homogeneous of degree `-|beta|`, hence on the unit sphere it is bounded and on every annulus it obeys `|partial^beta m_j(xi)| <= C_beta |xi|^{-|beta|}`. This is exactly the derivative scaling required by the Mihlin condition away from `xi=0`.
 
 ## Edge Cases And Repairs
 

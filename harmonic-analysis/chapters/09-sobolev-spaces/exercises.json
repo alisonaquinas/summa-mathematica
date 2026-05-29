@@ -45,27 +45,27 @@
     {
       "anchor": "sol:09-sobolev-spaces-routine",
       "exercise_anchor": "exr:09-sobolev-spaces-routine",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Sobolev Spaces machinery. For this prompt, a complete solution must explicitly address: Compute the Sobolev target exponent for `W^{1,2}(R^4)`."
+      "solution": "For W^{1,2}(R^4), the Sobolev exponent is p*=np/(n-p)=4*2/(4-2)=4. Thus the standard subcritical embedding is W^{1,2}(R^4) -> L4(R^4). This is not an L_infinity conclusion because p<n."
     },
     {
       "anchor": "sol:09-sobolev-spaces-conceptual",
       "exercise_anchor": "exr:09-sobolev-spaces-conceptual",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Sobolev Spaces machinery. For this prompt, a complete solution must explicitly address: Prove the Fourier equivalence between `H1` and one weak derivative in `L2`."
+      "solution": "For u in Schwartz class, Plancherel gives ||partial_j u||_2^2 comparable to ||xi_j hat u||_2^2. Summing over j yields ||u||_2^2+sum ||partial_j u||_2^2 comparable to int (1+|xi|^2)|hat u(xi)|^2 dxi. Density then identifies H1 with L2 functions whose first weak derivatives are in L2."
     },
     {
       "anchor": "sol:09-sobolev-spaces-derivation",
       "exercise_anchor": "exr:09-sobolev-spaces-derivation",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Sobolev Spaces machinery. For this prompt, a complete solution must explicitly address: Explain why a jump creates a distributional derivative outside `L2`."
+      "solution": "A jump function has distributional derivative containing a delta mass at the jump. Delta is not represented by an L2 function. Therefore the weak derivative is outside L2, so the jump function is not in H1 across the jump, even if it is L2 itself."
     },
     {
       "anchor": "sol:09-sobolev-spaces-synthesis",
       "exercise_anchor": "exr:09-sobolev-spaces-synthesis",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Sobolev Spaces machinery. For this prompt, a complete solution must explicitly address: State what changes at the critical case `kp=n`."
+      "solution": "When kp<n, Sobolev gives a higher Lq target. When kp=n, the power formula reaches infinity formally and must be replaced by endpoint statements such as embedding into every finite Lq locally, BMO, or Trudinger-type exponential integrability depending on the setting. The exact endpoint also depends on domain regularity."
     },
     {
       "anchor": "sol:09-sobolev-spaces-error-diagnosis",
       "exercise_anchor": "exr:09-sobolev-spaces-error-diagnosis",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Sobolev Spaces machinery. For this prompt, a complete solution must explicitly address: Diagnose the error: if `u in W^{1,p}`, then `u` has pointwise boundary values on every domain."
+      "solution": "Trace values are not automatic on every domain. A trace theorem needs a suitable boundary class, such as Lipschitz, and enough smoothness/integrability. On rough domains or below the required exponent, W^{1,p} functions may not have well-defined boundary traces in the usual sense."
     }
   ]
 }

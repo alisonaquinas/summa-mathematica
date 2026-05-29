@@ -14,26 +14,26 @@
   {
     "id": "ex:12-harmonic-analysis-synthesis-integrated",
     "problem": "A constant-coefficient PDE has rough `L2` data. What is a minimal harmonic plan?",
-    "setup": "Use Fourier transform and `L2` estimates.",
+    "setup": "For the heat equation `u_t=Delta u`, use Fourier transform and `L2` estimates.",
     "steps": [
-      "Transform the PDE to a multiplier problem.",
-      "Use Plancherel or Sobolev weights.",
-      "Check compatibility and invert in the right space."
+      "Transform the PDE to `partial_t hat u=-|xi|^2 hat u`, so `hat u(t,xi)=e^{-t|xi|^2}hat f(xi)`.",
+      "For derivative order `s`, compute `|| |D|^s u(t)||_2^2=int |xi|^{2s}e^{-2t|xi|^2}|hat f(xi)|^2 dxi`.",
+      "Use `r^s e^{-t r^2}<=C_s t^{-s/2}` and Plancherel to return to `|| |D|^s u(t)||_2<=C_s t^{-s/2}||f||_2`."
     ],
-    "answer": "Representation plus norm estimate is the minimal plan.",
-    "check": "Coefficient formulas alone are incomplete."
+    "answer": "The route is Fourier transform, multiplier ODE, Sobolev-weight estimate, then inverse interpretation in `L2`.",
+    "check": "The estimate is for `t>0`; the constant blows up as `t` tends to zero, matching rough initial data."
   },
   {
     "id": "ex:12-harmonic-analysis-synthesis-distribution",
     "problem": "A derivative creates a delta mass. What chapters combine?",
-    "setup": "Use distributions, Fourier transform, and convolution.",
+    "setup": "Let `H=1_(0,infinity)` and regularize its weak derivative with a test kernel `rho_epsilon`.",
     "steps": [
-      "Model the singularity as a distribution.",
-      "Transform by duality if useful.",
-      "Regularize by convolution with a test kernel when a function output is needed."
+      "In distributions, `H'=delta_0` because `<H',phi>=-int_0^infty phi'(x)dx=phi(0)`.",
+      "Convolve legally with a smooth compactly supported approximate identity: `rho_epsilon*H' = rho_epsilon*delta_0 = rho_epsilon`.",
+      "Interpret convergence as `rho_epsilon -> delta_0` in distributions, not pointwise as ordinary functions."
     ],
-    "answer": "The legal path is distribution pairing before pointwise computation.",
-    "check": "Do not multiply singular objects casually."
+    "answer": "The combined route is weak derivative, legal convolution regularization, and distributional convergence.",
+    "check": "No product such as `delta_0^2` is used; the smoothing operation is one of the legal distribution-function pairings."
   },
   {
     "id": "ex:12-harmonic-analysis-synthesis-wavelet-handoff",

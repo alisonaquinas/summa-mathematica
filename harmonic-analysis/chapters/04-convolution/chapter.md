@@ -109,9 +109,9 @@ Source alignment: Pereyra-Ward 4.2 and 7.5 supply approximation and transform pe
 > **Setup.** On `T`, `sigma_N f=F_N*f`.
 >
 > **Steps.**
-> 1. Check total mass one.
-> 2. Use positivity of `F_N`.
-> 3. Use concentration near zero as `N` grows.
+> 1. Check total mass one so convolution keeps constants fixed.
+> 2. Use positivity of `F_N` to treat the output as weighted averaging.
+> 3. Use concentration near zero as `N` grows to transfer continuity of `f` into uniform approximation.
 >
 > **Answer.** Fejer means are convolution with a positive approximate identity.
 >
@@ -123,9 +123,9 @@ Source alignment: Pereyra-Ward 4.2 and 7.5 supply approximation and transform pe
 > **Setup.** Use Young with `p=1`, `q=2`, `r=2`.
 >
 > **Steps.**
-> 1. Verify `1+1/2=1+1/2`.
-> 2. Apply the theorem.
-> 3. Keep the measure normalization fixed.
+> 1. Verify the endpoint relation `1+1/2=1+1/2` for the `L1*L2 -> L2` case.
+> 2. Apply Young's theorem with the `L1` factor carrying the integrable kernel.
+> 3. Keep the measure normalization fixed so the norm constant is not changed silently.
 >
 > **Answer.** `||f*g||_2<=||f||_1||g||_2`.
 >

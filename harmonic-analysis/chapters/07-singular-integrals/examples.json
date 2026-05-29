@@ -40,9 +40,9 @@
     "problem": "Outline the bad part estimate in a Calderon-Zygmund decomposition.",
     "setup": "Let `b=sum b_Q` with each `b_Q` supported on `Q` and integral zero.",
     "steps": [
-      "Exclude enlarged cubes.",
-      "Subtract the kernel at the cube center.",
-      "Use smoothness times `||b_Q||_1` and sum."
+      "Exclude enlarged cubes so the evaluation point is separated from each bad cube.",
+      "Subtract the kernel at the cube center and use the zero integral of `b_Q`.",
+      "Use kernel smoothness times `||b_Q||_1` to get a summable tail, then sum over cubes."
     ],
     "answer": "Cancellation turns the bad part into a summable tail estimate.",
     "check": "Without zero mean, size alone gives the wrong bound."

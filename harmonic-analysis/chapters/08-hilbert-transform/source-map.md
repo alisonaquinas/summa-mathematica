@@ -4,9 +4,9 @@ Primary clean-room source key: `harmonic-analysis-repo-derived`.
 
 ## Source Spine
 
-- Murphy: Katznelson III supplies conjugate-function and classical boundary material
-- Pereyra-Ward: used for pedagogical Fourier-to-wavelets orientation and chapter boundary checks where relevant.
-- Katznelson: used for classical rigor, convergence, and endpoint boundary checks where relevant.
+- Murphy: used for singular-integral and multiplier boundary checks.
+- Pereyra-Ward: used for principal-value and distribution handoff checks where relevant.
+- Katznelson: chapter III supplies conjugate-function, endpoint, and Hardy-space boundary material.
 
 ## Rights And Use
 

@@ -4,9 +4,9 @@ Primary clean-room source key: `harmonic-analysis-repo-derived`.
 
 ## Source Spine
 
-- Murphy: Pereyra-Ward 4.2 and 7.5 supply approximation and transform pedagogy
-- Pereyra-Ward: used for pedagogical Fourier-to-wavelets orientation and chapter boundary checks where relevant.
-- Katznelson: used for classical rigor, convergence, and endpoint boundary checks where relevant.
+- Murphy: used for Fourier-transform and distribution-convolution boundary checks.
+- Pereyra-Ward: chapters 4.2 and 7.5 supply approximation and transform pedagogy.
+- Katznelson: used for classical rigor, convolution algebra, and endpoint boundary checks where relevant.
 
 ## Rights And Use
 

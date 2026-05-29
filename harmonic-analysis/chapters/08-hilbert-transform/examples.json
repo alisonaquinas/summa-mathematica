@@ -4,9 +4,9 @@
     "problem": "Compute `H(cos t)` on `T`.",
     "setup": "Use `cos t=(e^{it}+e^{-it})/2` and circle multipliers.",
     "steps": [
-      "Positive mode gets `-i`.",
-      "Negative mode gets `i`.",
-      "Combine the two modes."
+      "Apply the multiplier `-i` to the positive frequency mode.",
+      "Apply the multiplier `i` to the negative frequency mode.",
+      "Combine the two transformed modes and simplify using the sine identity."
     ],
     "answer": "`H(cos t)=sin t` under this sign convention.",
     "check": "Some books choose the opposite sign; always verify convention."
@@ -16,9 +16,9 @@
     "problem": "Compute `H` of `1_[a,b]` for `x` outside `[a,b]`.",
     "setup": "No principal-value singularity is crossed outside the interval.",
     "steps": [
-      "Integrate `(1/pi)int_a^b (x-y)^{-1}dy`.",
-      "Antidifferentiate in `y`.",
-      "Keep the log absolute values."
+      "Integrate `(1/pi)int_a^b (x-y)^{-1}dy` when `x` is outside the support.",
+      "Antidifferentiate in `y`, remembering that the derivative of `log|x-y|` has a sign.",
+      "Keep the log absolute values so the formula remains meaningful on both sides of the interval."
     ],
     "answer": "`H1_[a,b](x)=(1/pi) log |(x-a)/(x-b)|` for outside points.",
     "check": "Inside the interval, principal value is needed."

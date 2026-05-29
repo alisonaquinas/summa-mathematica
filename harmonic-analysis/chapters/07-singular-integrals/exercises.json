@@ -45,27 +45,27 @@
     {
       "anchor": "sol:07-singular-integrals-routine",
       "exercise_anchor": "exr:07-singular-integrals-routine",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Singular Integrals machinery. For this prompt, a complete solution must explicitly address: State size and smoothness bounds for a standard kernel."
+      "solution": "A standard Calderon-Zygmund kernel on R^n satisfies |K(x)|<=C|x|^{-n} for x!=0 and a Holder smoothness estimate |K(x-h)-K(x)|<=C|h|^alpha |x|^{-n-alpha} when |h|<=|x|/2. One also needs cancellation or an L2-bounded principal value operator; size alone is not enough."
     },
     {
       "anchor": "sol:07-singular-integrals-conceptual",
       "exercise_anchor": "exr:07-singular-integrals-conceptual",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Singular Integrals machinery. For this prompt, a complete solution must explicitly address: Use the mean value theorem to prove a kernel smoothness estimate."
+      "solution": "Assume |grad K(z)|<=C|z|^{-n-1}. If |h|<=|x|/2, every point z on the segment from x to x-h has |z|>=|x|/2. By the mean value theorem, |K(x-h)-K(x)|<=|h| sup |grad K(z)|<=C_prime |h||x|^{-n-1}."
     },
     {
       "anchor": "sol:07-singular-integrals-derivation",
       "exercise_anchor": "exr:07-singular-integrals-derivation",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Singular Integrals machinery. For this prompt, a complete solution must explicitly address: Explain how bad cubes gain cancellation in the decomposition."
+      "solution": "In a Calderon-Zygmund decomposition, each bad piece b_Q is supported on Q and has integral zero. Away from an enlarged Q, write int K(x-y)b_Q(y)dy = int [K(x-y)-K(x-c_Q)]b_Q(y)dy. Smoothness gives a factor comparable to diam(Q)/|x-c_Q|^{n+1}, which is summable in x. The zero mean is the gain."
     },
     {
       "anchor": "sol:07-singular-integrals-synthesis",
       "exercise_anchor": "exr:07-singular-integrals-synthesis",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Singular Integrals machinery. For this prompt, a complete solution must explicitly address: Verify Mihlin derivative scaling for `xi_j/|xi|` away from zero."
+      "solution": "For m_j(xi)=xi_j/|xi|, the function is homogeneous of degree 0 away from zero. A derivative of order |beta| is homogeneous of degree -|beta|, so |partial^beta m_j(xi)|<=C_beta |xi|^{-|beta|} on each annulus. This verifies the Mihlin scaling away from xi=0; the theorem handles the singular point distributionally."
     },
     {
       "anchor": "sol:07-singular-integrals-error-diagnosis",
       "exercise_anchor": "exr:07-singular-integrals-error-diagnosis",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use Singular Integrals machinery. For this prompt, a complete solution must explicitly address: Diagnose the error: `|K(x)|<=C|x|^{-n}` alone proves boundedness of `Tf` on every `Lp`."
+      "solution": "Size gives only the borderline nonintegrable scale int r^{-n} r^{n-1}dr. Without cancellation and smoothness, truncations can diverge and no Lp boundedness follows. Calderon-Zygmund theory needs size, regularity, cancellation, and usually an L2 anchor."
     }
   ]
 }

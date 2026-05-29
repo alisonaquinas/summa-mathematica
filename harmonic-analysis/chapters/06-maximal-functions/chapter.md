@@ -108,9 +108,9 @@ Source alignment: Murphy 6.3 supplies the modern maximal-function ladder; Katzne
 > **Setup.** Apply weak type `(1,1)`.
 >
 > **Steps.**
-> 1. Set `lambda=10`.
-> 2. Insert the `L1` norm.
-> 3. Keep the dimensional constant.
+> 1. Set `lambda=10` in the weak `(1,1)` level-set estimate.
+> 2. Insert the `L1` norm `||f||_1=3` into the numerator.
+> 3. Keep the dimensional constant because it comes from the covering lemma, not from `f`.
 >
 > **Answer.** `measure{Mf>10}<=3C_n/10`.
 >
@@ -143,6 +143,12 @@ Source alignment: Murphy 6.3 supplies the modern maximal-function ladder; Katzne
 > **Answer.** Almost every point is a Lebesgue point.
 >
 > **Check.** The proof is quantitative measure control, not pointwise domination by `|f|`.
+
+## Solved Proof Practice
+
+**Weak type from a finite covering.** Let `E_lambda={x:Mf(x)>lambda}` and suppose a finite Vitali selection gives disjoint balls `B_j` with `5B_j` covering `E_lambda`. Since each selected average exceeds `lambda`, `lambda |B_j| < integral_{B_j}|f|`. Therefore `|E_lambda| <= sum_j |5B_j| = 5^n sum_j |B_j| <= 5^n lambda^{-1} sum_j integral_{B_j}|f| <= 5^n lambda^{-1}||f||_1`. This proves the finite-family weak estimate; the full theorem follows by the standard finite approximation or outer-regular limiting step.
+
+**Differentiation by approximation.** Write `f=g+h` with `g` continuous compactly supported and `||h||_1` small. Averages of `g` over shrinking balls converge to `g(x)` at every continuity point. The error is bounded by averages of `|h|`, and the set where the limsup error exceeds `eta` is controlled by `|{Mh>eta}| <= C||h||_1/eta`. Let `||h||_1 -> 0`; the exceptional measure tends to zero.
 
 ## Edge Cases And Repairs
 

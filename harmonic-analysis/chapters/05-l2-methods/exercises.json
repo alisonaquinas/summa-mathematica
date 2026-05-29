@@ -45,27 +45,27 @@
     {
       "anchor": "sol:05-l2-methods-routine",
       "exercise_anchor": "exr:05-l2-methods-routine",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use L2 Methods machinery. For this prompt, a complete solution must explicitly address: Compute the projection of `3+sin t+cos(4t)` onto span `{1,sin t}`."
+      "solution": "In normalized L2(T), 1 is orthogonal to sin t and ||1||_2^2=1, while ||sin t||_2^2=1/2. For f=3+sin t+cos(4t), the projection onto span{1,sin t} is <f,1>1 + (<f,sin t>/||sin t||_2^2) sin t = 3+sin t."
     },
     {
       "anchor": "sol:05-l2-methods-conceptual",
       "exercise_anchor": "exr:05-l2-methods-conceptual",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use L2 Methods machinery. For this prompt, a complete solution must explicitly address: Prove Bessel inequality for a finite orthonormal family."
+      "solution": "Let {e_j}_{j=1}^N be orthonormal. The vector p=sum <f,e_j>e_j is the projection onto their span. Since f-p is orthogonal to p, ||f||_2^2=||p||_2^2+||f-p||_2^2 >= ||p||_2^2. Orthonormality gives ||p||_2^2=sum |<f,e_j>|^2."
     },
     {
       "anchor": "sol:05-l2-methods-derivation",
       "exercise_anchor": "exr:05-l2-methods-derivation",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use L2 Methods machinery. For this prompt, a complete solution must explicitly address: Explain why completeness is required for Parseval equality."
+      "solution": "Bessel only says the coefficient energy is at most ||f||_2^2. Parseval equality needs the orthonormal system to be complete, so the orthogonal residual has norm zero. If the system is not complete, f can have a nonzero component orthogonal to all listed basis vectors, and that energy is missing from the coefficient sum."
     },
     {
       "anchor": "sol:05-l2-methods-synthesis",
       "exercise_anchor": "exr:05-l2-methods-synthesis",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use L2 Methods machinery. For this prompt, a complete solution must explicitly address: Construct an `L2` function from a square-summable coefficient sequence using Riesz-Fischer."
+      "solution": "Given (c_n) in l2 for a complete orthonormal system (e_n), partial sums s_N=sum_{|n|<=N} c_n e_n are Cauchy in L2 because ||s_N-s_M||_2^2=sum_{M<|n|<=N}|c_n|^2. Completeness of L2 gives a limit f. Then <f,e_n>=c_n by passing the inner product through the L2 limit."
     },
     {
       "anchor": "sol:05-l2-methods-error-diagnosis",
       "exercise_anchor": "exr:05-l2-methods-error-diagnosis",
-      "solution": "Model answer: first state the chapter normalization and hypotheses, then use L2 Methods machinery. For this prompt, a complete solution must explicitly address: Diagnose the error: `S_N f -> f` in `L2`, so `S_N f(x)->f(x)` for every `x`."
+      "solution": "L2 convergence is norm convergence of equivalence classes, not pointwise convergence everywhere. A subsequence may converge almost everywhere under extra arguments, but the full sequence need not converge at each point. Values at individual points are not controlled in L2."
     }
   ]
 }

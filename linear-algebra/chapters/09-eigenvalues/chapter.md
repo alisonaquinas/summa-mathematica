@@ -5,10 +5,13 @@ sources:
   - linear-algebra-repo-derived §9
 kg_deps:
   def:linear-algebra-eigenvalues: []
+  def:linear-algebra-eigen-dynamics:
+    - def:linear-algebra-eigenvalues
   thm:linear-algebra-eigenvalues-test:
     - def:linear-algebra-eigenvalues
 exports:
   - def:linear-algebra-eigenvalues
+  - def:linear-algebra-eigen-dynamics
   - thm:linear-algebra-eigenvalues-test
 ---
 
@@ -36,6 +39,11 @@ is the computational test for when such directions exist.
 > eigenvalue `lambda` when `Av=lambda v`. The eigenspace for `lambda` is
 > `ker(A-lambda I)`.
 
+> [!def] Eigen-dynamics {#def:linear-algebra-eigen-dynamics}
+> Eigen-dynamics studies repeated application of a matrix by decomposing an
+> initial vector into eigenvector directions, where each direction is scaled
+> by powers of its eigenvalue.
+
 The vector must be nonzero. The zero vector satisfies `A0=lambda 0` for every
 `lambda`, so it carries no direction information. An eigenvector spans a line
 that the matrix sends back into itself. On that line, the map acts as scalar
@@ -54,6 +62,12 @@ diagonalization.
 Eigenvalues are useful because powers simplify on eigenvectors:
 if `Av=lambda v`, then `A^k v=lambda^k v`. This supports discrete dynamics,
 stability checks, Markov-chain motifs, and later diagonalization.
+
+When an initial state is a combination of eigenvectors, each component evolves
+separately. If `x_0=c_1v_1+c_2v_2` and `Av_i=lambda_i v_i`, then
+`A^k x_0=c_1 lambda_1^k v_1+c_2 lambda_2^k v_2`. Large eigenvalues dominate,
+eigenvalues with absolute value below `1` decay, and negative eigenvalues
+alternate signs.
 
 ### Load-Bearing Concepts
 
@@ -106,6 +120,23 @@ stability checks, Markov-chain motifs, and later diagonalization.
 >
 > **Check.** `A(1,1)=(5,5)=5(1,1)`.
 
+> [!example] Powers Along Eigendirections {#ex:eigenvalues-powers-dynamics}
+> **Problem.** Let `A` have eigenvectors `v_1=(1,1)` with eigenvalue `5` and
+> `v_2=(1,-2)` with eigenvalue `2`. If `x_0=3v_1-v_2`, compute `A^4 x_0`.
+>
+> **Setup.** Eigenspace coordinates evolve by powers of eigenvalues.
+>
+> **Steps.**
+>
+> 1. Keep the starting coefficients `3` and `-1`.
+> 2. Scale the `v_1` component by `5^4`.
+> 3. Scale the `v_2` component by `2^4`.
+> 4. Recombine the two eigenvector components.
+>
+> **Answer.** `A^4x_0=3*5^4 v_1-2^4 v_2=1875v_1-16v_2`.
+>
+> **Check.** The `5`-eigendirection dominates after repeated application.
+
 ## Working Method
 
 1. Confirm the matrix is square.
@@ -125,7 +156,8 @@ convention and check with trace and determinant in `2 x 2` cases.
 ## Practice Directions
 
 Practice should include non-diagonal `2 x 2` matrices, repeated eigenvalues,
-eigenspace bases, direct verification, and powers along an eigendirection.
+eigenspace bases, direct verification, and powers/dynamics along
+eigendirections.
 
 ## Replies
 

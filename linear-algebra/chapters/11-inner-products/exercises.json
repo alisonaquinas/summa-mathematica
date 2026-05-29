@@ -33,6 +33,14 @@
       "solution_anchor": "sol:inner-products-synthesis"
     },
     {
+      "type": "function-inner-product",
+      "anchor": "exr:inner-products-function",
+      "difficulty": "challenge",
+      "problem": "With `<f,g>=int_{-1}^1 f(x)g(x) dx`, check whether `f(x)=x` and `g(x)=x^2` are orthogonal.",
+      "originality_signature": "linear-algebra-inner-products-function",
+      "solution_anchor": "sol:inner-products-function"
+    },
+    {
       "type": "error-diagnosis",
       "anchor": "exr:inner-products-error-diagnosis",
       "difficulty": "challenge",
@@ -61,6 +69,11 @@
       "anchor": "sol:inner-products-synthesis",
       "exercise_anchor": "exr:inner-products-synthesis",
       "solution": "`<u,u>=2(1)^2+3^2=11`, so the norm is `sqrt(11)`."
+    },
+    {
+      "anchor": "sol:inner-products-function",
+      "exercise_anchor": "exr:inner-products-function",
+      "solution": "Compute `<f,g>=int_{-1}^1 x*x^2 dx=int_{-1}^1 x^3 dx`. The integrand is odd on a symmetric interval, so the integral is `0`. Therefore `x` and `x^2` are orthogonal under this function inner product."
     },
     {
       "anchor": "sol:inner-products-error-diagnosis",

@@ -4,6 +4,12 @@
     {
       "id": "def:linear-algebra-rank-nullity",
       "deps": []
+    },
+    {
+      "id": "def:linear-algebra-left-null-space",
+      "deps": [
+        "def:linear-algebra-rank-nullity"
+      ]
     }
   ],
   "theorems": [
@@ -16,6 +22,7 @@
   ],
   "exports": [
     "def:linear-algebra-rank-nullity",
+    "def:linear-algebra-left-null-space",
     "thm:linear-algebra-rank-nullity-test"
   ]
 }

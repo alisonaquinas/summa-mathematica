@@ -28,7 +28,7 @@
       "type": "synthesis",
       "anchor": "exr:eigenvalues-synthesis",
       "difficulty": "medium",
-      "problem": "If `Av=3v`, what is `A^4v`?",
+      "problem": "If `Av=3v` and `Aw=-w`, what is `A^4(2v+w)`?",
       "originality_signature": "linear-algebra-eigenvalues-synthesis",
       "solution_anchor": "sol:eigenvalues-synthesis"
     },
@@ -60,7 +60,7 @@
     {
       "anchor": "sol:eigenvalues-synthesis",
       "exercise_anchor": "exr:eigenvalues-synthesis",
-      "solution": "Repeated application gives `A^4v=3^4v=81v`."
+      "solution": "Use linearity and evolve each eigendirection separately: `A^4(2v+w)=2*3^4v+(-1)^4w=162v+w`. The `v` component grows by `81`, while the `w` component returns to the same sign because the power is even."
     },
     {
       "anchor": "sol:eigenvalues-error-diagnosis",

@@ -33,6 +33,14 @@
       "solution_anchor": "sol:linear-transformations-synthesis"
     },
     {
+      "type": "coordinate-representation",
+      "anchor": "exr:linear-transformations-nonstandard-basis",
+      "difficulty": "challenge",
+      "problem": "For `T(x,y)=(2x,y)` and `B=((1,0),(1,1))`, find the matrix of `T` in basis `B` for both input and output coordinates.",
+      "originality_signature": "linear-algebra-linear-transformations-nonstandard-basis",
+      "solution_anchor": "sol:linear-transformations-nonstandard-basis"
+    },
+    {
       "type": "error-diagnosis",
       "anchor": "exr:linear-transformations-error-diagnosis",
       "difficulty": "challenge",
@@ -61,6 +69,11 @@
       "anchor": "sol:linear-transformations-synthesis",
       "exercise_anchor": "exr:linear-transformations-synthesis",
       "solution": "Nullity is `0`, so rank is `3`. The map is injective and surjective, hence invertible."
+    },
+    {
+      "anchor": "sol:linear-transformations-nonstandard-basis",
+      "exercise_anchor": "exr:linear-transformations-nonstandard-basis",
+      "solution": "First `T(1,0)=(2,0)=2(1,0)+0(1,1)`, so the first coordinate column is `(2,0)`. Next `T(1,1)=(2,1)=a(1,0)+b(1,1)=(a+b,b)`, so `b=1` and `a=1`; the second coordinate column is `(1,1)`. Therefore `[T]_B=[2 1; 0 1]`."
     },
     {
       "anchor": "sol:linear-transformations-error-diagnosis",

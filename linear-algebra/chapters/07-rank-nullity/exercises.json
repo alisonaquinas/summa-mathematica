@@ -33,6 +33,14 @@
       "solution_anchor": "sol:rank-nullity-synthesis"
     },
     {
+      "type": "fundamental-subspaces",
+      "anchor": "exr:rank-nullity-left-null-space",
+      "difficulty": "challenge",
+      "problem": "For `A=[1 1; 1 1; 0 0]`, find one nonzero vector in the left null space.",
+      "originality_signature": "linear-algebra-rank-nullity-left-null-space",
+      "solution_anchor": "sol:rank-nullity-left-null-space"
+    },
+    {
       "type": "error-diagnosis",
       "anchor": "exr:rank-nullity-error-diagnosis",
       "difficulty": "challenge",
@@ -61,6 +69,11 @@
       "anchor": "sol:rank-nullity-synthesis",
       "exercise_anchor": "exr:rank-nullity-synthesis",
       "solution": "Onto means rank `3`. Rank-nullity gives nullity `5-3=2`."
+    },
+    {
+      "anchor": "sol:rank-nullity-left-null-space",
+      "exercise_anchor": "exr:rank-nullity-left-null-space",
+      "solution": "Solve `A^T y=0`. Since `A^T=[1 1 0; 1 1 0]`, both equations say `y_1+y_2=0`, while `y_3` is free. One nonzero choice is `y=(1,-1,0)`, and indeed `y^T A` subtracts the first two identical rows and gives the zero row."
     },
     {
       "anchor": "sol:rank-nullity-error-diagnosis",

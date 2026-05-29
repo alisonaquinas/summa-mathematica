@@ -22,5 +22,18 @@
     ],
     "answer": "A basis is `((6,-3,1,0),(-5,2,0,1))`.",
     "check": "Multiplying each vector by `A` gives zero."
+  },
+  {
+    "id": "ex:rank-nullity-left-null-space",
+    "problem": "Find the left null space of `A=[1 0; 2 0; 3 0]`.",
+    "setup": "Solve `A^T y=0` for `y in R^3`.",
+    "steps": [
+      "Compute `A^T=[1 2 3; 0 0 0]`.",
+      "Solve `y_1+2y_2+3y_3=0`.",
+      "Let `y_2=s` and `y_3=t`.",
+      "Separate parameter directions."
+    ],
+    "answer": "A basis is `((-2,1,0),(-3,0,1))`.",
+    "check": "Both basis vectors are perpendicular to every column of `A`."
   }
 ]

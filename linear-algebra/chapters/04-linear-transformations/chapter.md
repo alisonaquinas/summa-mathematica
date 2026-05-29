@@ -5,10 +5,13 @@ sources:
   - linear-algebra-repo-derived §4
 kg_deps:
   def:linear-algebra-linear-transformations: []
+  def:linear-algebra-basis-dependent-matrix:
+    - def:linear-algebra-linear-transformations
   thm:linear-algebra-linear-transformations-test:
     - def:linear-algebra-linear-transformations
 exports:
   - def:linear-algebra-linear-transformations
+  - def:linear-algebra-basis-dependent-matrix
   - thm:linear-algebra-linear-transformations-test
 ---
 
@@ -36,6 +39,10 @@ measure exactly what information is lost and what outputs are reachable.
 > `T(u+v)=T(u)+T(v)` and `T(cv)=cT(v)` for all vectors `u,v` in `V` and all
 > scalars `c`.
 
+> [!def] Basis-dependent matrix {#def:linear-algebra-basis-dependent-matrix}
+> The matrix of a linear map relative to chosen domain and codomain bases has
+> as its columns the output vectors written in the codomain basis.
+
 Linearity means that `T` preserves linear combinations:
 `T(c_1 v_1 + ... + c_k v_k)=c_1T(v_1)+...+c_kT(v_k)`. This is the reason a
 linear map is determined by basis vectors. Once `T(e_1),...,T(e_n)` are known
@@ -51,6 +58,11 @@ Matrices represent maps only after bases are chosen. The same abstract map can
 have different coordinate matrices in different bases. Composition of maps
 corresponds to multiplication of their matrices in the same order as
 application: if `S` follows `T`, then the matrix is `[S][T]`.
+
+For a nonstandard basis, do not insert the standard-coordinate outputs as
+columns. First apply the map to each domain-basis vector, then rewrite each
+output in the chosen codomain basis. Those coordinate columns are the matrix
+seen by that pair of coordinate systems.
 
 ### Load-Bearing Concepts
 
@@ -104,6 +116,25 @@ application: if `S` follows `T`, then the matrix is `[S][T]`.
 > **Check.** The kernel vector maps to zero, and the two pivot columns are not
 > parallel in `R^2`.
 
+> [!example] Nonstandard Basis Matrix {#ex:linear-transformations-nonstandard-basis}
+> **Problem.** Let `T:R^2 -> R^2` be `T(x,y)=(x+y,y)`. Use the domain and
+> codomain basis `B=((1,0),(1,1))`. Find `[T]_B`.
+>
+> **Setup.** Compute `T` on each vector of `B`, then express the results in
+> `B`-coordinates.
+>
+> **Steps.**
+>
+> 1. `T(1,0)=(1,0)`, which has `B`-coordinates `(1,0)`.
+> 2. `T(1,1)=(2,1)`.
+> 3. Solve `a(1,0)+b(1,1)=(2,1)`, giving `b=1` and `a=1`.
+> 4. Put the two coordinate columns into the matrix.
+>
+> **Answer.** `[T]_B=[1 1; 0 1]`.
+>
+> **Check.** The standard matrix is `[1 1; 0 1]` in this special case too, but
+> the reason is the coordinate computation, not permission to ignore bases.
+
 ## Working Method
 
 1. Test linearity using both addition and scalar multiplication, or use known
@@ -122,7 +153,7 @@ to the first power. A function such as `T(x,y)=(x+1,y)` is not linear because
 ## Practice Directions
 
 Include formula tests, standard-matrix construction, kernel/image computation,
-composition, and one nonstandard-basis coordinate warning.
+composition, and one nonstandard-basis coordinate matrix computation.
 
 ## Replies
 

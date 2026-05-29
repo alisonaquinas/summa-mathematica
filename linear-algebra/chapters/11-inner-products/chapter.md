@@ -5,10 +5,13 @@ sources:
   - linear-algebra-repo-derived §11
 kg_deps:
   def:linear-algebra-inner-products: []
+  def:linear-algebra-function-inner-product:
+    - def:linear-algebra-inner-products
   thm:linear-algebra-inner-products-test:
     - def:linear-algebra-inner-products
 exports:
   - def:linear-algebra-inner-products
+  - def:linear-algebra-function-inner-product
   - thm:linear-algebra-inner-products-test
 ---
 
@@ -37,6 +40,11 @@ spaces where length, angle, orthogonality, and projection make sense.
 > `<u,v>=<v,u>`, and positive definite: `<v,v> >= 0`, with equality only when
 > `v=0`.
 
+> [!def] Function inner product {#def:linear-algebra-function-inner-product}
+> On a real function space over `[a,b]`, a common inner product is
+> `<f,g>=int_a^b f(x)g(x) dx`, when the functions are integrable and the
+> space is chosen so the axioms hold.
+
 For `R^n`, the standard inner product is the dot product
 `u dot v = u_1v_1+...+u_nv_n`. It gives the norm
 `||v||=sqrt(v dot v)` and the angle formula
@@ -47,6 +55,10 @@ Other inner products are possible. A weighted inner product on `R^n` can have
 the form `<u,v>=u^T M v` where `M` is symmetric positive definite. Function
 spaces often use `<f,g>=integral f(x)g(x) dx` over an interval. The axioms,
 not the coordinate formula, are what matter.
+
+For function inner products, the dot-product sum becomes an integral. The same
+questions remain: compute `<f,g>`, compute `||f||=sqrt(<f,f>)`, and test
+orthogonality by checking whether the integral is zero.
 
 For complex vector spaces, symmetry is replaced by conjugate symmetry:
 `<u,v>` is the complex conjugate of `<v,u>`, and the product is linear in one
@@ -105,6 +117,24 @@ conjugates can make `<v,v>` non-real or negative, which destroys length.
 > **Check.** The weight matrix has positive diagonal entries, so the norm is
 > positive for nonzero `u`.
 
+> [!example] Function Inner Product {#ex:inner-products-function}
+> **Problem.** On `[0,1]` with `<f,g>=int_0^1 f(x)g(x) dx`, compute
+> `<1,x>` and decide whether the functions are orthogonal.
+>
+> **Setup.** Replace the finite dot-product sum by an integral.
+>
+> **Steps.**
+>
+> 1. Multiply the functions: `1*x=x`.
+> 2. Integrate on `[0,1]`: `int_0^1 x dx`.
+> 3. Evaluate the antiderivative `x^2/2`.
+> 4. Compare the result with zero.
+>
+> **Answer.** `<1,x>=1/2`, so `1` and `x` are not orthogonal.
+>
+> **Check.** Function orthogonality is an integral condition, not a pointwise
+> perpendicular picture.
+
 ## Working Method
 
 1. Identify the inner product being used; do not assume it is the dot product.
@@ -122,8 +152,8 @@ formula before computing any length, angle, or projection.
 ## Practice Directions
 
 Practice should include dot-product norms, weighted norms, function inner
-products, orthogonality tests, angle computations, and one complex conjugate
-warning.
+products with integrals, orthogonality tests, angle computations, and one
+complex conjugate warning.
 
 ## Replies
 

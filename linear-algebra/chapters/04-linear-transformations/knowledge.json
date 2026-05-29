@@ -4,6 +4,12 @@
     {
       "id": "def:linear-algebra-linear-transformations",
       "deps": []
+    },
+    {
+      "id": "def:linear-algebra-basis-dependent-matrix",
+      "deps": [
+        "def:linear-algebra-linear-transformations"
+      ]
     }
   ],
   "theorems": [
@@ -16,6 +22,7 @@
   ],
   "exports": [
     "def:linear-algebra-linear-transformations",
+    "def:linear-algebra-basis-dependent-matrix",
     "thm:linear-algebra-linear-transformations-test"
   ]
 }

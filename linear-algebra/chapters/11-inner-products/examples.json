@@ -22,5 +22,18 @@
     ],
     "answer": "`<u,u>=23`, so the norm is `sqrt(23)`.",
     "check": "Positive definiteness gives a positive norm for nonzero `u`."
+  },
+  {
+    "id": "ex:inner-products-function",
+    "problem": "On `[0,1]` with `<f,g>=int_0^1 f(x)g(x) dx`, compute `<1,x>` and decide whether the functions are orthogonal.",
+    "setup": "Replace the finite dot-product sum by an integral.",
+    "steps": [
+      "Multiply the functions: `1*x=x`.",
+      "Integrate on `[0,1]`: `int_0^1 x dx`.",
+      "Evaluate the antiderivative `x^2/2`.",
+      "Compare the result with zero."
+    ],
+    "answer": "`<1,x>=1/2`, so `1` and `x` are not orthogonal.",
+    "check": "Function orthogonality is an integral condition."
   }
 ]

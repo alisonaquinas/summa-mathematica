@@ -22,5 +22,18 @@
     ],
     "answer": "The eigenspace is `span((1,1))`.",
     "check": "`A(1,1)=5(1,1)`."
+  },
+  {
+    "id": "ex:eigenvalues-powers-dynamics",
+    "problem": "Let `A` have eigenvectors `v_1=(1,1)` with eigenvalue `5` and `v_2=(1,-2)` with eigenvalue `2`. If `x_0=3v_1-v_2`, compute `A^4 x_0`.",
+    "setup": "Eigenspace coordinates evolve by powers of eigenvalues.",
+    "steps": [
+      "Keep the starting coefficients `3` and `-1`.",
+      "Scale the `v_1` component by `5^4`.",
+      "Scale the `v_2` component by `2^4`.",
+      "Recombine the two eigenvector components."
+    ],
+    "answer": "`A^4x_0=3*5^4 v_1-2^4 v_2=1875v_1-16v_2`.",
+    "check": "The component with eigenvalue `5` dominates after repeated application."
   }
 ]

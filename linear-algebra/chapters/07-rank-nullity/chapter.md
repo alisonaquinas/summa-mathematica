@@ -5,10 +5,13 @@ sources:
   - linear-algebra-repo-derived §7
 kg_deps:
   def:linear-algebra-rank-nullity: []
+  def:linear-algebra-left-null-space:
+    - def:linear-algebra-rank-nullity
   thm:linear-algebra-rank-nullity-test:
     - def:linear-algebra-rank-nullity
 exports:
   - def:linear-algebra-rank-nullity
+  - def:linear-algebra-left-null-space
   - thm:linear-algebra-rank-nullity-test
 ---
 
@@ -37,6 +40,10 @@ contributes to the image or is absorbed by the kernel, and the counts add to
 > of `T` is `dim(ker T)`. For a matrix `A`, these are the dimensions of the
 > column space and null space of `A`.
 
+> [!def] Left null space {#def:linear-algebra-left-null-space}
+> The left null space of an `m x n` matrix `A` is `ker(A^T)`, the set of
+> vectors `y in R^m` such that `y^T A=0`.
+
 Row reduction gives the computational route. Pivot columns in the original
 matrix form a basis for the column space, so the number of pivots is the rank.
 Free variables parametrize the null space, so the number of free variables is
@@ -47,6 +54,11 @@ Rank also equals the dimension of the row space. Row operations preserve the
 solution set of `Ax=0` and reveal nonzero rows in echelon form; those nonzero
 rows form a basis for the row space. Thus row rank and column rank agree, even
 though row space lives in `R^n` and column space lives in `R^m`.
+
+The fourth fundamental subspace is the left null space. It lives in the output
+coordinate space `R^m`, not in the input space `R^n`. A vector in the left null
+space gives a linear relation among rows of `A`, or equivalently a direction
+perpendicular to every column of `A`.
 
 Geometrically, rank measures reachable output directions. Nullity measures
 input directions collapsed to zero. A map `R^3 -> R^2` with rank `2` and
@@ -109,6 +121,24 @@ input information.
 >
 > **Check.** Multiplying `A` by each basis vector gives zero.
 
+> [!example] Left Null Space {#ex:rank-nullity-left-null-space}
+> **Problem.** Find the left null space of `A=[1 0; 2 0; 3 0]`.
+>
+> **Setup.** Solve `A^T y=0` for `y in R^3`.
+>
+> **Steps.**
+>
+> 1. Compute `A^T=[1 2 3; 0 0 0]`.
+> 2. Solve `y_1+2y_2+3y_3=0`.
+> 3. Let `y_2=s` and `y_3=t`.
+> 4. Separate parameter directions.
+>
+> **Answer.** `y=(-2s-3t,s,t)`, so a basis is
+> `((-2,1,0),(-3,0,1))`.
+>
+> **Check.** Each basis vector is perpendicular to the single nonzero column
+> `(1,2,3)`.
+
 ## Working Method
 
 1. Row-reduce the matrix.
@@ -116,7 +146,8 @@ input information.
 3. Count free variables or solve `Ax=0` for nullity.
 4. Use original pivot columns for a column-space basis.
 5. Use nonzero echelon rows for a row-space basis.
-6. Interpret injectivity as nullity `0` and surjectivity as rank equal to the
+6. Find the left null space by solving `A^T y=0`.
+7. Interpret injectivity as nullity `0` and surjectivity as rank equal to the
    codomain dimension.
 
 ## Common Failure Mode

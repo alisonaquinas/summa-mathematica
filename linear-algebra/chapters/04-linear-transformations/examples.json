@@ -22,5 +22,18 @@
     ],
     "answer": "`ker(T)=span((6,-3,1))` and `im(T)=R^2`.",
     "check": "The kernel vector maps to zero and the pivot columns span `R^2`."
+  },
+  {
+    "id": "ex:linear-transformations-nonstandard-basis",
+    "problem": "Let `T(x,y)=(x+y,y)` and use the basis `B=((1,0),(1,1))` in domain and codomain. Find `[T]_B`.",
+    "setup": "Apply `T` to each basis vector, then express each output in `B`-coordinates.",
+    "steps": [
+      "Compute `T(1,0)=(1,0)`, whose `B`-coordinates are `(1,0)`.",
+      "Compute `T(1,1)=(2,1)`.",
+      "Solve `a(1,0)+b(1,1)=(2,1)`, giving `b=1` and `a=1`.",
+      "Use those coordinate vectors as columns."
+    ],
+    "answer": "`[T]_B=[1 1; 0 1]`.",
+    "check": "A basis-dependent matrix uses coordinate columns, not raw standard-coordinate outputs."
   }
 ]

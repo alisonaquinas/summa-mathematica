@@ -4,6 +4,12 @@
     {
       "id": "def:linear-algebra-inner-products",
       "deps": []
+    },
+    {
+      "id": "def:linear-algebra-function-inner-product",
+      "deps": [
+        "def:linear-algebra-inner-products"
+      ]
     }
   ],
   "theorems": [
@@ -16,6 +22,7 @@
   ],
   "exports": [
     "def:linear-algebra-inner-products",
+    "def:linear-algebra-function-inner-product",
     "thm:linear-algebra-inner-products-test"
   ]
 }

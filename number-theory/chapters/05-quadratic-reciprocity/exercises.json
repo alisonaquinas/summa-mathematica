@@ -4,7 +4,7 @@
       "type": "routine",
       "anchor": "exr:05-quadratic-reciprocity-routine",
       "difficulty": "routine",
-      "prompt": "Compute `(5|11)`.",
+      "prompt": "Compute the Legendre symbol `(5|11)` using direct squares.",
       "originality_signature": "05-quadratic-reciprocity-routine-number-theory-teaching-remediation",
       "solution_anchor": "sol:05-quadratic-reciprocity-routine"
     },

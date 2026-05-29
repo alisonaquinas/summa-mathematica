@@ -9,6 +9,8 @@ Teach this number-theory topic with definitions, theorem statements, proof sketc
 - Precise definitions and notation
 - Theorem statement and proof mechanism
 - Worked computation
+- Gauss lemma sign-count route
+- Jacobi-symbol false-positive warning
 - Diagnostic example
 - Exercises with solutions
 
@@ -16,6 +18,8 @@ Teach this number-theory topic with definitions, theorem statements, proof sketc
 
 - Worked example: Decide whether `10` is a square modulo `13`.
 - Worked example: Compute `(14|29)`.
+- Worked example: Use Gauss's lemma to compute `(3|11)`.
+- Worked example: Explain why `(2|15)=1` does not prove `x^2 == 2 (mod 15)` is solvable.
 - Exercise (routine): Compute `(5|11)`.
 - Exercise (conceptual): Why does `(2|15)=1` not prove `x^2 == 2 (mod 15)` is solvable?
 - Exercise (derivation): Use reciprocity to compute `(11|19)`.

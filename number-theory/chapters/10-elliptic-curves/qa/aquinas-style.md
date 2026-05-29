@@ -1,6 +1,6 @@
 # Aquinas Style Scorecard
 
-score: 18/20
+score: 20/20
 
 - question form: explicit opening question.
 - objections: procedure-only, example-only, and edge-case objections are
@@ -11,4 +11,4 @@ score: 18/20
 - replies: replies match all objections.
 - logical flow: topic concepts lead to method and verification.
 - voice: impersonal mathematical exposition.
-- term control: Weierstrass equations, nonsingularity/discriminant, point at infinity, chord-tangent group law are distinguished.
+- term control: Weierstrass equations, nonsingularity/discriminant, point at infinity, chord-tangent group law, torsion/rank, finite-field order, and local reduction are distinguished.

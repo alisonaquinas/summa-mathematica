@@ -11,20 +11,26 @@ kg_deps:
     - def:number-theory-weierstrass-curve
   def:number-theory-ec-arithmetic-contexts:
     - def:number-theory-elliptic-group-law
+  def:number-theory-ec-reduction:
+    - def:number-theory-ec-arithmetic-contexts
   thm:number-theory-elliptic-curves-test:
     - def:number-theory-elliptic-group-law
   thm:number-theory-hasse-bound:
     - def:number-theory-ec-arithmetic-contexts
   thm:number-theory-scalar-multiplication:
     - def:number-theory-elliptic-group-law
+  thm:number-theory-mordell-weil-route:
+    - def:number-theory-ec-arithmetic-contexts
 exports:
   - def:number-theory-elliptic-curves
   - def:number-theory-weierstrass-curve
   - def:number-theory-elliptic-group-law
   - def:number-theory-ec-arithmetic-contexts
+  - def:number-theory-ec-reduction
   - thm:number-theory-elliptic-curves-test
   - thm:number-theory-hasse-bound
   - thm:number-theory-scalar-multiplication
+  - thm:number-theory-mordell-weil-route
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
@@ -55,6 +61,9 @@ An elliptic curve is a nonsingular genus-one curve with a chosen point at infini
 > [!def] Arithmetic Contexts {#def:number-theory-ec-arithmetic-contexts}
 > Over `Q`, torsion, rank, heights, and descent are central. Over finite fields, group order, scalar multiplication, and discrete logarithms are central. Over local fields, reduction and valuations are central.
 
+> [!def] Good and Bad Reduction {#def:number-theory-ec-reduction}
+> For an integral Weierstrass equation, a prime `p` of good reduction is one where the reduced discriminant is nonzero modulo `p`. At bad primes the reduced cubic becomes singular, and local arithmetic needs separate treatment.
+
 > [!thm] Affine Addition Formula {#thm:number-theory-elliptic-curves-test}
 > For `P=(x_1,y_1)` and `Q=(x_2,y_2)` with `P != Q`, slope `m=(y_2-y_1)/(x_2-x_1)` gives `x_3=m^2-x_1-x_2`, `y_3=m(x_1-x_3)-y_1`, and `P+Q=(x_3,y_3)`. For doubling, use `m=(3x_1^2+a)/(2y_1)` when the denominator is nonzero.
 > [!proof]
@@ -65,6 +74,11 @@ An elliptic curve is a nonsingular genus-one curve with a chosen point at infini
 
 > [!thm] Scalar Multiplication {#thm:number-theory-scalar-multiplication}
 > Repeated doubling and addition computes `[n]P` with `O(log n)` group operations.
+
+> [!thm] Mordell-Weil Route {#thm:number-theory-mordell-weil-route}
+> For an elliptic curve over `Q`, the rational points form a finitely generated abelian group: `E(Q) ~= E(Q)_torsion + Z^r`. The finite part is torsion; the integer `r` is the rank.
+> [!proof]
+> This is a deep theorem, not proved in this first-contact chapter. It explains why rational examples must distinguish visible torsion computations from the harder rank and descent problem.
 
 ## Worked Examples
 
@@ -114,13 +128,43 @@ An elliptic curve is a nonsingular genus-one curve with a chosen point at infini
 >
 > **Source route.** Finite-field point counting and DLP route to the Washington and Silverman elliptic-curve files; rational points and modularity route to the Milne and Husemoller files.
 
+> [!example] Rational torsion marker {ex:10-elliptic-curves-rational-torsion}
+> **Problem.** Find visible `2`-torsion points on `E: y^2=x^3-x` over `Q`.
+>
+> **Setup.** A point has order dividing `2` exactly when `P=-P`, so its `y`-coordinate is `0`.
+>
+> **Steps.**
+>
+> 1. Set `y=0` to get `x^3-x=x(x-1)(x+1)=0`.
+> 2. The visible points are `(-1,0)`, `(0,0)`, and `(1,0)`.
+> 3. Doubling any of these points uses a vertical tangent, so `2P=O`.
+>
+> **Answer.** These three points, together with `O`, form the visible rational `2`-torsion subgroup.
+>
+> **Check.** This is torsion information only; it does not compute the rank of `E(Q)`.
+
+> [!example] Local-global boundary {ex:10-elliptic-curves-local-global}
+> **Problem.** Identify good reduction primes for `E: y^2=x^3+x+1`.
+>
+> **Setup.** The discriminant is `Delta=-16(4+27)=-496`.
+>
+> **Steps.**
+>
+> 1. `-496=-2^4*31`.
+> 2. For primes `p` not equal to `2` or `31`, `Delta` is nonzero modulo `p`.
+> 3. At `p=31`, the reduced discriminant is zero and the local problem changes.
+>
+> **Answer.** This model has good reduction at primes other than `2` and `31`; those exceptional primes route to local reduction theory.
+>
+> **Check.** Point counting over `F_5` is a good-reduction finite-field computation, not a proof of rational rank over `Q`.
+
 ## Visible Practice Flow
 
 1. `exr:10-elliptic-curves-routine`: add two finite-field points.
 2. `exr:10-elliptic-curves-conceptual`: identify why singular curves are excluded.
 3. `exr:10-elliptic-curves-derivation`: derive one affine addition coordinate.
-4. `exr:10-elliptic-curves-synthesis`: count small finite-field points.
-5. `exr:10-elliptic-curves-error-diagnosis`: reject unchecked protocol points.
+4. `exr:10-elliptic-curves-synthesis`: separate finite-field order, rational torsion, and local reduction.
+5. `exr:10-elliptic-curves-error-diagnosis`: reject unchecked protocol points and unsupported rank claims.
 
 ## Working Method
 

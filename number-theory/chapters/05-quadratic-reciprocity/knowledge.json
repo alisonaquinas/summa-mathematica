@@ -12,10 +12,17 @@
       "deps": [
         "def:number-theory-quadratic-reciprocity"
       ]
+    },
+    {
+      "id": "thm:number-theory-gauss-lemma",
+      "deps": [
+        "def:number-theory-quadratic-reciprocity"
+      ]
     }
   ],
   "exports": [
     "def:number-theory-quadratic-reciprocity",
-    "thm:number-theory-quadratic-reciprocity-test"
+    "thm:number-theory-quadratic-reciprocity-test",
+    "thm:number-theory-gauss-lemma"
   ]
 }

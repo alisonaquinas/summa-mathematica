@@ -4,12 +4,14 @@
     {"id": "def:number-theory-elliptic-curves", "deps": []},
     {"id": "def:number-theory-weierstrass-curve", "deps": ["def:number-theory-elliptic-curves"]},
     {"id": "def:number-theory-elliptic-group-law", "deps": ["def:number-theory-weierstrass-curve"]},
-    {"id": "def:number-theory-ec-arithmetic-contexts", "deps": ["def:number-theory-elliptic-group-law"]}
+    {"id": "def:number-theory-ec-arithmetic-contexts", "deps": ["def:number-theory-elliptic-group-law"]},
+    {"id": "def:number-theory-ec-reduction", "deps": ["def:number-theory-ec-arithmetic-contexts"]}
   ],
   "theorems": [
     {"id": "thm:number-theory-elliptic-curves-test", "deps": ["def:number-theory-elliptic-group-law"]},
     {"id": "thm:number-theory-hasse-bound", "deps": ["def:number-theory-ec-arithmetic-contexts"]},
-    {"id": "thm:number-theory-scalar-multiplication", "deps": ["def:number-theory-elliptic-group-law"]}
+    {"id": "thm:number-theory-scalar-multiplication", "deps": ["def:number-theory-elliptic-group-law"]},
+    {"id": "thm:number-theory-mordell-weil-route", "deps": ["def:number-theory-ec-arithmetic-contexts"]}
   ],
   "dependencies": [
     "02-congruences#def:number-theory-congruences",
@@ -29,8 +31,10 @@
     "def:number-theory-weierstrass-curve",
     "def:number-theory-elliptic-group-law",
     "def:number-theory-ec-arithmetic-contexts",
+    "def:number-theory-ec-reduction",
     "thm:number-theory-elliptic-curves-test",
     "thm:number-theory-hasse-bound",
-    "thm:number-theory-scalar-multiplication"
+    "thm:number-theory-scalar-multiplication",
+    "thm:number-theory-mordell-weil-route"
   ]
 }

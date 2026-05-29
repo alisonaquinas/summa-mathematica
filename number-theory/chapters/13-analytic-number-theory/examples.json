@@ -34,5 +34,29 @@
     ],
     "answer": "Partial Euler products approximate but need convergence and error control.",
     "check": "Each omitted factor is greater than `1`."
+  },
+  {
+    "id": "ex:13-analytic-number-theory-dirichlet-character",
+    "problem": "Write the first terms of the L-series for the nontrivial character modulo `4`.",
+    "setup": "Define `chi_4(n)=0` for even `n`, `1` for `n == 1 (mod 4)`, and `-1` for `n == 3 (mod 4)`.",
+    "steps": [
+      "The even terms vanish.",
+      "Odd residue classes alternate signs: `1, -1, 1, -1, ...` on `1,3,5,7,...`.",
+      "Therefore `L(s,chi_4)=1-1/3^s+1/5^s-1/7^s+...` for the series expression."
+    ],
+    "answer": "This is a genuine L-function example: coefficients come from a character, not from `1` alone.",
+    "check": "In this chapter, use the Euler product only in the absolutely convergent region `Re(s)>1`."
+  },
+  {
+    "id": "ex:13-analytic-number-theory-summatory-error",
+    "problem": "Express `S(x)=sum_{n<=x} 1` as a main term plus error term.",
+    "setup": "The sum counts positive integers at most `x`, so `S(x)=floor(x)`.",
+    "steps": [
+      "Write `floor(x)=x+(floor(x)-x)`.",
+      "The error term satisfies `-1 < floor(x)-x <= 0`.",
+      "Hence `S(x)=x+O(1)`."
+    ],
+    "answer": "The main term is `x`; the error term is bounded.",
+    "check": "This simple example models the main-term/error-term bookkeeping used for harder summatory functions."
   }
 ]

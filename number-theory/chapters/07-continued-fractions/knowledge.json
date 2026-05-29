@@ -12,10 +12,17 @@
       "deps": [
         "def:number-theory-continued-fractions"
       ]
+    },
+    {
+      "id": "thm:number-theory-best-approximation",
+      "deps": [
+        "thm:number-theory-continued-fractions-test"
+      ]
     }
   ],
   "exports": [
     "def:number-theory-continued-fractions",
-    "thm:number-theory-continued-fractions-test"
+    "thm:number-theory-continued-fractions-test",
+    "thm:number-theory-best-approximation"
   ]
 }

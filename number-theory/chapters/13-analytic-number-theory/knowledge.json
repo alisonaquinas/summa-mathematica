@@ -4,11 +4,13 @@
     {"id": "def:number-theory-analytic-number-theory", "deps": []},
     {"id": "def:number-theory-asymptotic-notation", "deps": ["def:number-theory-analytic-number-theory"]},
     {"id": "def:number-theory-dirichlet-series", "deps": ["def:number-theory-asymptotic-notation"]},
-    {"id": "def:number-theory-l-function-route", "deps": ["def:number-theory-dirichlet-series"]}
+    {"id": "def:number-theory-dirichlet-character", "deps": ["def:number-theory-dirichlet-series"]},
+    {"id": "def:number-theory-l-function-route", "deps": ["def:number-theory-dirichlet-character"]}
   ],
   "theorems": [
     {"id": "thm:number-theory-analytic-number-theory-test", "deps": ["def:number-theory-dirichlet-series"]},
     {"id": "thm:number-theory-euler-product", "deps": ["def:number-theory-dirichlet-series"]},
+    {"id": "thm:number-theory-dirichlet-l-function", "deps": ["def:number-theory-dirichlet-character"]},
     {"id": "thm:number-theory-prime-number-theorem", "deps": ["def:number-theory-asymptotic-notation"]}
   ],
   "dependencies": [
@@ -26,9 +28,11 @@
     "def:number-theory-analytic-number-theory",
     "def:number-theory-asymptotic-notation",
     "def:number-theory-dirichlet-series",
+    "def:number-theory-dirichlet-character",
     "def:number-theory-l-function-route",
     "thm:number-theory-analytic-number-theory-test",
     "thm:number-theory-euler-product",
+    "thm:number-theory-dirichlet-l-function",
     "thm:number-theory-prime-number-theorem"
   ]
 }

@@ -21,5 +21,29 @@
     ],
     "answer": "`(14|29)=-1`.",
     "check": "So `14` has no square root modulo `29`."
+  },
+  {
+    "id": "ex:05-quadratic-reciprocity-gauss-lemma",
+    "problem": "Use Gauss's lemma to compute `(3|11)`.",
+    "setup": "Reduce `3,6,9,12,15` to least absolute residues modulo `11`.",
+    "steps": [
+      "The least absolute residues are `3,-5,-2,1,4`.",
+      "There are two negative residues.",
+      "Gauss's lemma gives `(3|11)=(-1)^2`."
+    ],
+    "answer": "`(3|11)=1`.",
+    "check": "`5^2 == 3 (mod 11)`."
+  },
+  {
+    "id": "ex:05-quadratic-reciprocity-jacobi-false-positive",
+    "problem": "Explain why `(2|15)=1` does not prove `x^2 == 2 (mod 15)` is solvable.",
+    "setup": "Factor the composite modulus.",
+    "steps": [
+      "`(2|15)=(2|3)(2|5)`.",
+      "The supplement law gives `(2|3)=-1` and `(2|5)=-1`.",
+      "Their product is `1`, but solvability modulo `15` would require solvability modulo `3` and modulo `5`."
+    ],
+    "answer": "The Jacobi symbol is `1`, yet `2` is not a square modulo `3`; no square root modulo `15` exists.",
+    "check": "Squares modulo `3` are only `0` and `1`."
   }
 ]

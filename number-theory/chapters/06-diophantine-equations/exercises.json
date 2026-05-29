@@ -4,7 +4,7 @@
       "type": "routine",
       "anchor": "exr:06-diophantine-equations-routine",
       "difficulty": "routine",
-      "prompt": "Solve `45x+18y=9`.",
+      "prompt": "Solve the linear Diophantine equation `45x+18y=9`.",
       "originality_signature": "06-diophantine-equations-routine-number-theory-teaching-remediation",
       "solution_anchor": "sol:06-diophantine-equations-routine"
     },

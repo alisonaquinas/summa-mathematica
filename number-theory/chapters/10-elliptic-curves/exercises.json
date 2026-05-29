@@ -12,7 +12,7 @@
       "type": "conceptual",
       "anchor": "exr:10-elliptic-curves-conceptual",
       "difficulty": "medium",
-      "prompt": "Why require nonzero discriminant?",
+      "prompt": "Why does an elliptic curve require nonzero discriminant?",
       "originality_signature": "10-elliptic-curves-conceptual-number-theory-teaching-remediation",
       "solution_anchor": "sol:10-elliptic-curves-conceptual"
     },
@@ -20,7 +20,7 @@
       "type": "derivation",
       "anchor": "exr:10-elliptic-curves-derivation",
       "difficulty": "medium",
-      "prompt": "Verify `P=(5,1)` lies on the curve over `F_17`.",
+      "prompt": "Find the visible `2`-torsion points on `y^2=x^3-4x` over `Q`.",
       "originality_signature": "10-elliptic-curves-derivation-number-theory-teaching-remediation",
       "solution_anchor": "sol:10-elliptic-curves-derivation"
     },
@@ -28,7 +28,7 @@
       "type": "synthesis",
       "anchor": "exr:10-elliptic-curves-synthesis",
       "difficulty": "medium",
-      "prompt": "Why do finite-field curves need point counts in ECC?",
+      "prompt": "For `y^2=x^3+2x+2`, which primes are excluded from good reduction by this model's discriminant?",
       "originality_signature": "10-elliptic-curves-synthesis-number-theory-teaching-remediation",
       "solution_anchor": "sol:10-elliptic-curves-synthesis"
     },
@@ -36,7 +36,7 @@
       "type": "error-diagnosis",
       "anchor": "exr:10-elliptic-curves-error-diagnosis",
       "difficulty": "challenge",
-      "prompt": "Why is rational division wrong over `F_17`?",
+      "prompt": "What is wrong with using the count `#E(F_5)=9` to claim rank `9` over `Q`?",
       "originality_signature": "10-elliptic-curves-error-diagnosis-number-theory-teaching-remediation",
       "solution_anchor": "sol:10-elliptic-curves-error-diagnosis"
     }
@@ -55,17 +55,17 @@
     {
       "anchor": "sol:10-elliptic-curves-derivation",
       "exercise_anchor": "exr:10-elliptic-curves-derivation",
-      "solution": "`1^2=1`; `5^3+2*5+2=137 == 1 (mod 17)`."
+      "solution": "Set `y=0`: `x^3-4x=x(x-2)(x+2)`, so the visible `2`-torsion points are `(-2,0)`, `(0,0)`, `(2,0)`, and `O`."
     },
     {
       "anchor": "sol:10-elliptic-curves-synthesis",
       "exercise_anchor": "exr:10-elliptic-curves-synthesis",
-      "solution": "The group order controls subgroup size and discrete-log security."
+      "solution": "Here `Delta=-16(4*2^3+27*2^2)=-2240=-2^6*5*7`, so this model excludes `2`, `5`, and `7`."
     },
     {
       "anchor": "sol:10-elliptic-curves-error-diagnosis",
       "exercise_anchor": "exr:10-elliptic-curves-error-diagnosis",
-      "solution": "Division means multiplication by a modular inverse in `F_17`."
+      "solution": "A finite-field group order is not a rational Mordell-Weil rank. It is local finite-field data, not the structure of `E(Q)`."
     }
   ]
 }

@@ -10,21 +10,27 @@ kg_deps:
     - def:number-theory-analytic-number-theory
   def:number-theory-dirichlet-series:
     - def:number-theory-asymptotic-notation
-  def:number-theory-l-function-route:
+  def:number-theory-dirichlet-character:
     - def:number-theory-dirichlet-series
+  def:number-theory-l-function-route:
+    - def:number-theory-dirichlet-character
   thm:number-theory-analytic-number-theory-test:
     - def:number-theory-dirichlet-series
   thm:number-theory-euler-product:
     - def:number-theory-dirichlet-series
+  thm:number-theory-dirichlet-l-function:
+    - def:number-theory-dirichlet-character
   thm:number-theory-prime-number-theorem:
     - def:number-theory-asymptotic-notation
 exports:
   - def:number-theory-analytic-number-theory
   - def:number-theory-asymptotic-notation
   - def:number-theory-dirichlet-series
+  - def:number-theory-dirichlet-character
   - def:number-theory-l-function-route
   - thm:number-theory-analytic-number-theory-test
   - thm:number-theory-euler-product
+  - thm:number-theory-dirichlet-l-function
   - thm:number-theory-prime-number-theorem
 ---
 
@@ -53,6 +59,9 @@ Analytic number theory must state convergence domains and distinguish theorem, h
 > [!def] Dirichlet Series and Euler Product {#def:number-theory-dirichlet-series}
 > A Dirichlet series has the form `sum a_n n^(-s)`. When coefficients are multiplicative and convergence is absolute, the series can factor into an Euler product over primes.
 
+> [!def] Dirichlet Character {#def:number-theory-dirichlet-character}
+> A Dirichlet character modulo `m` is a periodic arithmetic function `chi` that is multiplicative, is zero when `gcd(n,m)>1`, and depends only on the residue class of `n` modulo `m`.
+
 > [!def] L Function Route {#def:number-theory-l-function-route}
 > An L-function packages arithmetic data into a Dirichlet series or Euler product, then studies continuation, functional equations, zeros, and special values.
 
@@ -63,6 +72,11 @@ Analytic number theory must state convergence domains and distinguish theorem, h
 
 > [!thm] Euler Product Criterion {#thm:number-theory-euler-product}
 > Absolute convergence is the safe first-pass condition for expanding and rearranging Euler products.
+
+> [!thm] Dirichlet L-function First Example {#thm:number-theory-dirichlet-l-function}
+> For a Dirichlet character `chi`, the first-pass L-function is `L(s,chi)=sum_{n>=1} chi(n)n^(-s)`. For `Re(s)>1`, it has the Euler product `product_p (1-chi(p)p^(-s))^(-1)`.
+> [!proof]
+> The coefficients are multiplicative and absolutely bounded by `1`; for `Re(s)>1`, absolute convergence allows the same prime-power expansion as for `zeta(s)`.
 
 > [!thm] Prime Number Theorem {#thm:number-theory-prime-number-theorem}
 > The asymptotic `pi(x) ~ x/log x` is a theorem about the limit as `x` tends to infinity; finite `x` can have visible error.
@@ -115,6 +129,36 @@ For a summatory function `S_f(x)=sum_{n<=x} f(n)`, record main term, error term,
 > **Answer.** Partial Euler products approximate but do not replace convergence and error analysis.
 >
 > **Source route.** Classical asymptotics start from the NTIC source cluster; elliptic-curve zeta and modular/L-series routes use the Milne, Washington, and Husemoller files; p-adic zeta continuation routes to `koblitz-p-adic-numbers-analysis-zeta-functions.pdf`.
+
+> [!example] Dirichlet character L-series {ex:13-analytic-number-theory-dirichlet-character}
+> **Problem.** Write the first terms of the L-series for the nontrivial character modulo `4`.
+>
+> **Setup.** Define `chi_4(n)=0` for even `n`, `1` for `n == 1 (mod 4)`, and `-1` for `n == 3 (mod 4)`.
+>
+> **Steps.**
+>
+> 1. The even terms vanish.
+> 2. Odd residue classes alternate signs: `1, -1, 1, -1, ...` on `1,3,5,7,...`.
+> 3. Therefore `L(s,chi_4)=1-1/3^s+1/5^s-1/7^s+...` for the series expression.
+>
+> **Answer.** This is a genuine L-function example: coefficients come from a character, not from `1` alone.
+>
+> **Check.** In this chapter, use the Euler product only in the absolutely convergent region `Re(s)>1`.
+
+> [!example] Summatory error term {ex:13-analytic-number-theory-summatory-error}
+> **Problem.** Express `S(x)=sum_{n<=x} 1` as a main term plus error term.
+>
+> **Setup.** The sum counts positive integers at most `x`, so `S(x)=floor(x)`.
+>
+> **Steps.**
+>
+> 1. Write `floor(x)=x+(floor(x)-x)`.
+> 2. The error term satisfies `-1 < floor(x)-x <= 0`.
+> 3. Hence `S(x)=x+O(1)`.
+>
+> **Answer.** The main term is `x`; the error term is bounded.
+>
+> **Check.** This simple example models the main-term/error-term bookkeeping used for harder summatory functions.
 
 ## Visible Practice Flow
 

@@ -28,7 +28,7 @@
       "type": "synthesis",
       "anchor": "exr:13-analytic-number-theory-synthesis",
       "difficulty": "medium",
-      "prompt": "Is `pi(x) ~ x/log x` theorem, conjecture, or heuristic?",
+      "prompt": "For the nontrivial character modulo `3`, write the first five nonzero terms of `L(s,chi)`.",
       "originality_signature": "13-analytic-number-theory-synthesis-number-theory-teaching-remediation",
       "solution_anchor": "sol:13-analytic-number-theory-synthesis"
     },
@@ -60,7 +60,7 @@
     {
       "anchor": "sol:13-analytic-number-theory-synthesis",
       "exercise_anchor": "exr:13-analytic-number-theory-synthesis",
-      "solution": "It is the prime number theorem."
+      "solution": "With `chi(n)=1` for `n == 1 (mod 3)`, `-1` for `n == 2 (mod 3)`, and `0` for multiples of `3`, the first five nonzero terms are `1-1/2^s+1/4^s-1/5^s+1/7^s`."
     },
     {
       "anchor": "sol:13-analytic-number-theory-error-diagnosis",

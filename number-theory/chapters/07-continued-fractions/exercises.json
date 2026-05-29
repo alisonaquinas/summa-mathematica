@@ -28,7 +28,7 @@
       "type": "synthesis",
       "anchor": "exr:07-continued-fractions-synthesis",
       "difficulty": "medium",
-      "prompt": "Approximate `sqrt(2)` within `0.01` using a convergent.",
+      "prompt": "Use consecutive convergents to give an error bound for `17/12` as an approximation to `sqrt(2)`.",
       "originality_signature": "07-continued-fractions-synthesis-number-theory-teaching-remediation",
       "solution_anchor": "sol:07-continued-fractions-synthesis"
     },
@@ -60,7 +60,7 @@
     {
       "anchor": "sol:07-continued-fractions-synthesis",
       "exercise_anchor": "exr:07-continued-fractions-synthesis",
-      "solution": "`17/12` is about `1.4167`, within `0.01` of `sqrt(2)`."
+      "solution": "The next convergent is `41/29`, so `|sqrt(2)-17/12| < 1/(12*29)=1/348`."
     },
     {
       "anchor": "sol:07-continued-fractions-error-diagnosis",

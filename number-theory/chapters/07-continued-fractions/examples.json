@@ -22,5 +22,17 @@
     ],
     "answer": "`(3,2)` solves `x^2-2y^2=1`.",
     "check": "This is the first nontrivial positive solution."
+  },
+  {
+    "id": "ex:07-continued-fractions-error-bound",
+    "problem": "Use the convergent `7/5` of `sqrt(2)=[1;2,2,2,...]` to bound the approximation error.",
+    "setup": "The next convergent after `7/5` is `17/12`.",
+    "steps": [
+      "The error bound gives `|sqrt(2)-7/5| < 1/(5*12)=1/60`.",
+      "Numerically, `sqrt(2)-7/5` is about `0.0142`.",
+      "`1/60` is about `0.0167`, so the theorem gives a valid visible bound."
+    ],
+    "answer": "`7/5` approximates `sqrt(2)` within `1/60`.",
+    "check": "Among rational approximations with denominator below `12`, convergents are the candidates certified by the theorem."
   }
 ]

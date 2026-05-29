@@ -22,5 +22,18 @@
     ],
     "answer": "The secant method is an open method and must be monitored.",
     "check": "Failure conditions are named."
+  },
+  {
+    "id": "ex:numerical-analysis-root-certificate-table",
+    "problem": "Stopping certificate for a root.",
+    "setup": "For `f(x)=x^2-2`, suppose bisection has bracket `[1.4140,1.4145]` and Newton has iterate `1.4142136`.",
+    "steps": [
+      "The bracket gives a containment width of `5e-4`.",
+      "The Newton iterate gives a small residual but no global containment by itself.",
+      "A certificate for `1e-3` root error can use the bracket width.",
+      "A tighter digit claim needs residual and step evidence or further bracketing."
+    ],
+    "answer": "The stopping evidence must match the requested tolerance.",
+    "check": "Containment and local residual evidence are not conflated."
   }
 ]

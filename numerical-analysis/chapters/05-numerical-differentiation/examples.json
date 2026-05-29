@@ -22,5 +22,18 @@
     ],
     "answer": "The leading second-order error cancels.",
     "check": "The check depends on the assumed expansion."
+  },
+  {
+    "id": "ex:numerical-analysis-noise-step-scan",
+    "problem": "Noise-aware step scan.",
+    "setup": "Central differences use samples with noise size about `1e-5`.",
+    "steps": [
+      "At `h=0.1`, derivative noise can be about `1e-4`.",
+      "At `h=0.05`, derivative noise can be about `2e-4`.",
+      "Halving `h` can improve truncation but worsen noise amplification.",
+      "Stop at a plateau rather than the smallest available step."
+    ],
+    "answer": "The scan must account for both observed order and noise over `h`.",
+    "check": "The check reports the noise scale for each step."
   }
 ]

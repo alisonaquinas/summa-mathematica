@@ -141,6 +141,17 @@ inspect rank or singular values if coefficients are unstable
 
 Parameter accuracy and residual size are not the same. A small residual says the model fits the data; a large condition number says many coefficient vectors may fit almost equally well.
 
+2026-05-29 rank and scaling diagnostic:
+
+| diagnostic | numeric evidence | risk found | reporting certificate |
+|---|---:|---|---|
+| residual orthogonality | residuals `(-1/6,1/3,-1/6)` sum to `0` and weighted sum to `0` | fit optimality, not coefficient stability | report residual norm separately |
+| normal equations | `A^T A` used | condition number squared | prefer QR for dense full-rank solve |
+| SVD tolerance | singular values `(10,1,1e-8)` with tol `1e-6` | numerical rank `2` | state rank policy before coefficients |
+| column scaling | strongly different units | coefficients can reflect units, not signal | scale columns and map coefficients back |
+
+The least-squares certificate includes solver route, residual, rank tolerance, and scaling policy. Without those, fitted coefficients are not audit-ready.
+
 ## Common Failure Mode
 
 The common failure is to solve normal equations, print coefficients, and ignore rank. The repair is to use QR for stable full-rank solves, inspect SVD when sensitivity appears, and report residuals separately from coefficient reliability.

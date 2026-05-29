@@ -39,6 +39,14 @@
       "originality_signature": "numerical-analysis-least-squares-scaling-original",
       "solution_anchor": "sol:numerical-analysis-least-squares-scaling",
       "prompt": "Why scale columns before least squares?"
+    },
+    {
+      "type": "calculation",
+      "anchor": "exr:numerical-analysis-least-squares-rank-policy",
+      "difficulty": "medium",
+      "originality_signature": "numerical-analysis-least-squares-rank-policy-original",
+      "solution_anchor": "sol:numerical-analysis-least-squares-rank-policy",
+      "prompt": "For singular values `(10,1,1e-8)` and tolerance `1e-6`, give the numerical rank and coefficient warning."
     }
   ],
   "solutions": [
@@ -66,6 +74,11 @@
       "anchor": "sol:numerical-analysis-least-squares-scaling",
       "exercise_anchor": "exr:numerical-analysis-least-squares-scaling",
       "solution": "Different units or magnitudes can make coefficients and conditioning misleading; scaling improves numerical balance."
+    },
+    {
+      "anchor": "sol:numerical-analysis-least-squares-rank-policy",
+      "exercise_anchor": "exr:numerical-analysis-least-squares-rank-policy",
+      "solution": "The numerical rank is `2` under tolerance `1e-6`. The `1e-8` direction should be dropped, regularized, or reported as poorly determined."
     }
   ]
 }

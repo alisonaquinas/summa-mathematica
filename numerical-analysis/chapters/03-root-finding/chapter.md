@@ -141,6 +141,17 @@ Failure and repair trace for `f(x)=x^3-2x+2` from `x0=0`:
 
 Method choice is evidence choice. Bisection gives containment, fixed point needs contraction, Newton needs a good local model, and secant needs denominator and progress checks.
 
+2026-05-29 stopping-certificate trace:
+
+| method | numeric state | certificate supplied | certificate missing if omitted |
+|---|---|---|---|
+| bisection | bracket `[1.375,1.5]` after three displayed steps | root contained and width is `0.125` | no fast local digit claim |
+| Newton | iterate `1.4142136` for `x^2-2` | residual and step have collapsed locally | no global containment from this alone |
+| fixed point | `|g'| <= 0.6` on invariant interval | contraction and unique fixed point | no guarantee for an arbitrary rearrangement |
+| safeguarded Newton | trial step leaves trusted interval | fallback bisection preserves bracket | avoids cycling trace shown above |
+
+A root is accepted only when the method's certificate matches the user's tolerance: bracket width for bracketing, residual plus step for Newton-like methods, and contraction evidence for fixed-point iteration.
+
 ## Common Failure Mode
 
 The common failure is to stop when two iterates look close but residual or bracket evidence is missing. The repair is to record residual, step, and a method-specific certificate before claiming a root.

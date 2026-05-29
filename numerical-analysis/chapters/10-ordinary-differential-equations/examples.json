@@ -22,5 +22,18 @@
     ],
     "answer": "The step is unstable.",
     "check": "The failure is numerical, not an ODE existence failure."
+  },
+  {
+    "id": "ex:numerical-analysis-embedded-stability-certificate",
+    "problem": "Embedded-step and stability certificate.",
+    "setup": "An embedded solver tries `h=0.20` with scaled error `3.2`, then retries with `h=0.143` and error `0.62`.",
+    "steps": [
+      "The first trial is rejected because `3.2 > 1`.",
+      "The retry is accepted because `0.62 <= 1`.",
+      "The next step proposal is recorded with a safety factor.",
+      "A separate stability check is still needed for fast-decay modes."
+    ],
+    "answer": "Adaptive acceptance is a tolerance certificate, not a full stability certificate.",
+    "check": "The example separates local error control from stability-region evidence."
   }
 ]

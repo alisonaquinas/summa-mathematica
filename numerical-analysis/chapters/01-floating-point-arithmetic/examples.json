@@ -23,5 +23,18 @@
     ],
     "answer": "The rounded value must be interpreted on the stated precision scale.",
     "check": "Both absolute and relative error have been reported."
+  },
+  {
+    "id": "ex:numerical-analysis-roundoff-scan-certificate",
+    "problem": "Roundoff scan certificate.",
+    "setup": "Use the model `E(h)=h^2+1e-16/h` for a finite-difference computation.",
+    "steps": [
+      "Set `E'(h)=2h-1e-16/h^2`.",
+      "Solve `2h^3=1e-16`, so `h^3=5e-17`.",
+      "This gives `h approx 3.7e-6`.",
+      "The certificate rejects much smaller steps unless an observed scan shows improvement."
+    ],
+    "answer": "The model predicts a roundoff-limited optimal step near `3.7e-6`.",
+    "check": "The check names both the truncation and roundoff terms."
   }
 ]

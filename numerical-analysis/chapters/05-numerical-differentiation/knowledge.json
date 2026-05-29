@@ -4,6 +4,15 @@
     "def:numerical-analysis-floating-point-arithmetic",
     "def:numerical-analysis-interpolation"
   ],
+  "audit_remediation": {
+    "date": "2026-05-29",
+    "evidence": [
+      "central-difference observed-order scan",
+      "roundoff/noise floor accounting",
+      "endpoint stencil moment trace"
+    ],
+    "source_id": "numerical-analysis-repo-derived"
+  },
   "definitions": [
     {
       "id": "def:numerical-analysis-numerical-differentiation",

@@ -3,6 +3,15 @@
   "dependencies": [
     "def:numerical-analysis-floating-point-arithmetic"
   ],
+  "audit_remediation": {
+    "date": "2026-05-29",
+    "evidence": [
+      "same-residual conditioning table",
+      "forward/backward error accounting",
+      "stable-versus-unstable formula diagnostic"
+    ],
+    "source_id": "numerical-analysis-repo-derived"
+  },
   "definitions": [
     {
       "id": "def:numerical-analysis-conditioning-and-stability",

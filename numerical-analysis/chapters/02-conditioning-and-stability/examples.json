@@ -22,5 +22,17 @@
     ],
     "answer": "Residual and conditioning must be read together.",
     "check": "The norm and amplification scale are explicit."
+  },
+  {
+    "id": "ex:numerical-analysis-same-residual-two-conditions",
+    "problem": "Same residual, different conditioning.",
+    "setup": "Two solves both have relative residual `1e-10`; one has `kappa=20`, the other has `kappa=5e8`.",
+    "steps": [
+      "For the first solve, the forward-warning scale is `20*1e-10=2e-9`.",
+      "For the second solve, the warning scale is `5e8*1e-10=5e-2`.",
+      "The identical residuals support very different digit claims."
+    ],
+    "answer": "Residual alone is not a stopping certificate.",
+    "check": "The condition estimate is multiplied into the interpretation."
   }
 ]

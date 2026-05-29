@@ -138,6 +138,17 @@ Noisy-data diagnostic:
 
 Exact node matching is not automatically accuracy. For noisy data, residual-free interpolation can be a warning sign.
 
+2026-05-29 node and error comparison:
+
+| node policy | error factor inspected | numeric value at `x=0.5` | audit reading |
+|---|---|---:|---|
+| four equally spaced nodes on `[-1,1]` | `prod |x-x_j|` | `0.1736` | larger smooth-function error multiplier |
+| four clustered nodes on `[-1,1]` | `prod |x-x_j|` | `0.0784` | smaller node-product multiplier |
+| exact noisy samples | residual at nodes | `0` by construction | not an accuracy certificate |
+| barycentric evaluation | avoids monomial conversion | same polynomial | safer evaluation contract |
+
+The table is the audit certificate: interpolation evidence must include node geometry, smoothness/error bound, evaluation form, and data-noise status.
+
 ## Common Failure Mode
 
 The common failure is to build a high-degree polynomial because it passes through all points. The repair is to inspect node geometry, data noise, and evaluation form before deciding between interpolation, splines, or least squares.

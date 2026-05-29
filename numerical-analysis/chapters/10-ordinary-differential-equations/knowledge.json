@@ -4,6 +4,15 @@
     "def:numerical-analysis-quadrature",
     "def:numerical-analysis-conditioning-and-stability"
   ],
+  "audit_remediation": {
+    "date": "2026-05-29",
+    "evidence": [
+      "Euler/RK4 solver trace",
+      "embedded tolerance accept/reject trace",
+      "explicit versus implicit stability diagnostic"
+    ],
+    "source_id": "numerical-analysis-repo-derived"
+  },
   "definitions": [
     {
       "id": "def:numerical-analysis-ordinary-differential-equations",

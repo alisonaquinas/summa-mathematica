@@ -22,5 +22,18 @@
     ],
     "answer": "The Newton and Lagrange forms agree.",
     "check": "Expansion gives the same polynomial."
+  },
+  {
+    "id": "ex:numerical-analysis-node-product-comparison",
+    "problem": "Node-product comparison.",
+    "setup": "Compare four equally spaced nodes and four endpoint-clustered nodes for estimating near `x=0.5`.",
+    "steps": [
+      "The equally spaced node-product scale is about `0.1736`.",
+      "The clustered node-product scale is about `0.0784`.",
+      "The derivative bound still multiplies both values.",
+      "The node comparison gives visible evidence for the smaller error multiplier."
+    ],
+    "answer": "Clustered nodes reduce this error-factor scale in the displayed comparison.",
+    "check": "The claim is about the node product, not automatic accuracy for noisy data."
   }
 ]

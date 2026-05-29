@@ -23,5 +23,18 @@
     ],
     "answer": "The method choice affects coefficient reliability.",
     "check": "Residual size and coefficient sensitivity are separated."
+  },
+  {
+    "id": "ex:numerical-analysis-rank-scaling-diagnostic",
+    "problem": "Rank and scaling diagnostic.",
+    "setup": "A least-squares matrix has singular values `(10,1,1e-8)` and rank tolerance `1e-6`.",
+    "steps": [
+      "Compare each singular value with the tolerance.",
+      "The value `1e-8` is below `1e-6`.",
+      "Report numerical rank `2` under this policy.",
+      "If columns have very different units, scale before solving and map coefficients back."
+    ],
+    "answer": "The rank policy and scaling policy must be part of the coefficient report.",
+    "check": "The residual is not used as a substitute for rank evidence."
   }
 ]

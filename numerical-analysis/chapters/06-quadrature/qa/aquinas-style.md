@@ -7,6 +7,7 @@ score: 17/20
 - contrary section: requires smoothness, exactness degree, error behavior, and refinement checks
 - main answer: includes composite rules, degree of exactness, adaptive quadrature, and tolerance budgets
 - worked evidence: includes Simpson exactness, trapezoid refinement, adaptive Simpson table, and difficult-integrand triage
+- audit remediation: 2026-05-29 accounting table explicitly closes observed order, local tolerance budget, and adaptivity evidence
 - replies: correctly separate high-order polynomial exactness from real integrand reliability
 - logical flow: rule assumptions, exactness/order, refinement, local tolerance, then data/smoothness caveat
 - voice: impersonal and restrained

@@ -3,6 +3,15 @@
   "dependencies": [
     "proof-and-sets:def:mathematical-statement"
   ],
+  "audit_remediation": {
+    "date": "2026-05-29",
+    "evidence": [
+      "numeric propagation trace",
+      "roundoff/truncation step certificate",
+      "overflow scaling diagnostic"
+    ],
+    "source_id": "numerical-analysis-repo-derived"
+  },
   "definitions": [
     {
       "id": "def:numerical-analysis-floating-point-arithmetic",

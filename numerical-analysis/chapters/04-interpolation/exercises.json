@@ -39,6 +39,14 @@
       "originality_signature": "numerical-analysis-interpolation-spline-choice-original",
       "solution_anchor": "sol:numerical-analysis-interpolation-spline-choice",
       "prompt": "When is a cubic spline preferable to one global polynomial?"
+    },
+    {
+      "type": "calculation",
+      "anchor": "exr:numerical-analysis-interpolation-node-comparison",
+      "difficulty": "medium",
+      "originality_signature": "numerical-analysis-interpolation-node-comparison-original",
+      "solution_anchor": "sol:numerical-analysis-interpolation-node-comparison",
+      "prompt": "Compare node-product scales `0.1736` and `0.0784` in an interpolation error estimate. What changes and what does not?"
     }
   ],
   "solutions": [
@@ -66,6 +74,11 @@
       "anchor": "sol:numerical-analysis-interpolation-spline-choice",
       "exercise_anchor": "exr:numerical-analysis-interpolation-spline-choice",
       "solution": "For many smooth tabulated points where locality and endpoint behavior matter."
+    },
+    {
+      "anchor": "sol:numerical-analysis-interpolation-node-comparison",
+      "exercise_anchor": "exr:numerical-analysis-interpolation-node-comparison",
+      "solution": "The node-product multiplier is smaller for `0.0784`, so the smooth-function error bound improves by that factor. The derivative bound, data quality, and evaluation stability still have to be checked."
     }
   ]
 }

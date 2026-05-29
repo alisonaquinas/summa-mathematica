@@ -143,6 +143,17 @@ Overflow scaling trace for a norm:
 
 The exact norm is representable, but the naive algorithm overflows. Scaling is part of the numerical method, not cosmetic programming.
 
+2026-05-29 audit trace for roundoff and scaling:
+
+| computation | fragile result | remediation evidence | acceptance certificate |
+|---|---:|---|---|
+| `1.006+0.994-2` in four-digit arithmetic | zero result hides prior scale | propagation table records each rounded stage | report absolute scale, not relative digits of zero |
+| `1-cos h` at small `h` | leading digits cancel | use `2 sin(h/2)^2` before division by `h^2` | stable formula agrees on a coarser `h` scan |
+| norm of `(1e200,1e200)` | squaring overflows | scale by `m=max |x_i|` before squaring | final norm `1.4142e200` is representable |
+| error model `h^2+1e-16/h` | too-small `h` amplifies roundoff | stationary point gives `h approx 3.7e-6` | do not accept smaller steps without a scan |
+
+The certificate is deliberately numerical: it names the operation, the loss mechanism, and the check that would stop a false digit claim.
+
 ## Common Failure Mode
 
 The common failure is to quote many digits after cancellation or after an overflow-prone intermediate. The repair is to state the floating-point scale, inspect dangerous operations, and recompute with scaling or an algebraically safer formula before interpreting digits.

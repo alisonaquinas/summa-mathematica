@@ -136,6 +136,17 @@ Same problem, different formula:
 
 The stable formula does not improve conditioning of the exact target. It removes avoidable algorithmic damage.
 
+2026-05-29 audit diagnostic table:
+
+| question | numerical evidence | conclusion | required stop before claiming digits |
+|---|---:|---|---|
+| Is the problem sensitive? | `kappa(A)=5e8` | yes, small residual can become `5e-2` forward warning | report conditioning with the residual |
+| Is the algorithm stable? | residual is backward evidence for `b-r` | possibly, but not enough for forward accuracy | state backward and forward scales separately |
+| Is the formula avoidably unstable? | `sqrt(1e8+1)-sqrt(1e8)` subtracts close values | yes, use rationalized form | compare against stable expression |
+| Is the residual meaningful? | same `1e-10` residual under `kappa=20` and `5e8` | meaning changes by problem | do not use residual alone as a certificate |
+
+The stopping certificate for this chapter is interpretive: a solve is not reported until residual, condition estimate, norm, and algorithmic-stability claim are all present.
+
 ## Common Failure Mode
 
 The common failure is to treat small residual as a small forward error. The repair is to state the norm, estimate conditioning, and then decide whether the algorithm or the problem is responsible for the observed risk.

@@ -39,6 +39,14 @@
       "originality_signature": "numerical-analysis-root-finding-safeguard-original",
       "solution_anchor": "sol:numerical-analysis-root-finding-safeguard",
       "prompt": "What should safeguarded Newton do when the proposed step leaves a sign-change bracket?"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:numerical-analysis-root-finding-stopping-certificate",
+      "difficulty": "medium",
+      "originality_signature": "numerical-analysis-root-finding-stopping-certificate-original",
+      "solution_anchor": "sol:numerical-analysis-root-finding-stopping-certificate",
+      "prompt": "A Newton iterate has small residual but no bracket. What extra evidence is needed before claiming a requested root-error tolerance?"
     }
   ],
   "solutions": [
@@ -66,6 +74,11 @@
       "anchor": "sol:numerical-analysis-root-finding-safeguard",
       "exercise_anchor": "exr:numerical-analysis-root-finding-safeguard",
       "solution": "Reject the Newton step, bisect the bracket, and update the endpoint by sign."
+    },
+    {
+      "anchor": "sol:numerical-analysis-root-finding-stopping-certificate",
+      "exercise_anchor": "exr:numerical-analysis-root-finding-stopping-certificate",
+      "solution": "Use bracket width, a derivative-based residual-to-error bound, contraction evidence, or a verified step-size criterion. A small residual alone may not bound root error near bad conditioning."
     }
   ]
 }

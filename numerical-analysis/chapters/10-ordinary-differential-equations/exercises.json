@@ -39,6 +39,14 @@
       "originality_signature": "numerical-analysis-ordinary-differential-equations-adaptive-reject-original",
       "solution_anchor": "sol:numerical-analysis-ordinary-differential-equations-adaptive-reject",
       "prompt": "What should an adaptive solver do when embedded error is too large?"
+    },
+    {
+      "type": "calculation",
+      "anchor": "exr:numerical-analysis-ordinary-differential-equations-stability-trace",
+      "difficulty": "medium",
+      "originality_signature": "numerical-analysis-ordinary-differential-equations-stability-trace-original",
+      "solution_anchor": "sol:numerical-analysis-ordinary-differential-equations-stability-trace",
+      "prompt": "For `y'=-50y`, compare explicit and backward Euler amplification factors at `h=0.1`."
     }
   ],
   "solutions": [
@@ -66,6 +74,11 @@
       "anchor": "sol:numerical-analysis-ordinary-differential-equations-adaptive-reject",
       "exercise_anchor": "exr:numerical-analysis-ordinary-differential-equations-adaptive-reject",
       "solution": "Reject the step, reduce h using a safety factor, and retry from the old state."
+    },
+    {
+      "anchor": "sol:numerical-analysis-ordinary-differential-equations-stability-trace",
+      "exercise_anchor": "exr:numerical-analysis-ordinary-differential-equations-stability-trace",
+      "solution": "Explicit Euler has factor `1-5=-4`, unstable in magnitude. Backward Euler has factor `1/(1+5)=1/6`, which damps the decay mode."
     }
   ]
 }

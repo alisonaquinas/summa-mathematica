@@ -141,6 +141,17 @@ Endpoint stencil trace at `x0`:
 
 The moment checks explain the coefficients and protect against copying a stencil outside its grid assumptions.
 
+2026-05-29 roundoff and noise scan:
+
+| `h` | central estimate | truncation reading | noise scale if samples have `1e-5` error |
+|---:|---:|---|---:|
+| `0.2` | `0.993347` | second-order range starting | `5.0e-5` |
+| `0.1` | `0.998334` | error about quartered | `1.0e-4` |
+| `0.05` | `0.999583` | still improves | `2.0e-4` |
+| `0.025` | near plateau expected | roundoff/noise starts competing | `4.0e-4` |
+
+The stopping certificate is a plateau, not the smallest `h`: accept a derivative estimate only after observed order, roundoff trend, and measurement-noise amplification have been checked together.
+
 ## Common Failure Mode
 
 The common failure is to choose the smallest available `h`. The repair is to run a step scan, identify an asymptotic plateau, and stop before roundoff or measurement noise dominates.

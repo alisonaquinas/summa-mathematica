@@ -139,6 +139,18 @@ Difficult-integrand triage:
 
 Degree of exactness is not the same as reliability on nonsmooth or contaminated data.
 
+2026-05-29 observed-order and tolerance accounting:
+
+| evidence item | numeric trace | interpretation | acceptance rule |
+|---|---:|---|---|
+| trapezoid `n=1` on `x^2` | `0.5` | error `1.667e-1` | not enough alone |
+| trapezoid `n=2` on `x^2` | `0.375` | error `4.167e-2` | factor-four decrease confirms second order |
+| Romberg from `0.375`, `0.34375` | `1/3` | leading `h^2` term canceled | valid only in asymptotic range |
+| adaptive parent interval | estimate `7.9e-4` | fails `1e-4` request | split and allocate child budgets |
+| accepted children | `8.0e-5`, `7.7e-5` | each meets half-budget scale | report local estimates with final value |
+
+The audit certificate is not a single final integral. It is the observed order, the local tolerance budget, and a caveat for nonsmooth or noisy integrands.
+
 ## Common Failure Mode
 
 The common failure is to trust one mesh or one high-order rule. The repair is to show refinement, tolerance allocation, and a data/smoothness caveat before reporting final digits.

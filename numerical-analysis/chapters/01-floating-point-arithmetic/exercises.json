@@ -39,6 +39,14 @@
       "originality_signature": "numerical-analysis-floating-point-arithmetic-rounding-mode-original",
       "solution_anchor": "sol:numerical-analysis-floating-point-arithmetic-rounding-mode",
       "prompt": "Why might directed rounding be used in verification?"
+    },
+    {
+      "type": "calculation",
+      "anchor": "exr:numerical-analysis-floating-point-arithmetic-audit-trace",
+      "difficulty": "medium",
+      "originality_signature": "numerical-analysis-floating-point-arithmetic-audit-trace-original",
+      "solution_anchor": "sol:numerical-analysis-floating-point-arithmetic-audit-trace",
+      "prompt": "For `E(h)=h^2+1e-16/h`, compute the stationary step and state why smaller `h` is not automatically better."
     }
   ],
   "solutions": [
@@ -66,6 +74,11 @@
       "anchor": "sol:numerical-analysis-floating-point-arithmetic-rounding-mode",
       "exercise_anchor": "exr:numerical-analysis-floating-point-arithmetic-rounding-mode",
       "solution": "Upward and downward rounded runs can bracket a result, giving interval evidence instead of a single rounded value."
+    },
+    {
+      "anchor": "sol:numerical-analysis-floating-point-arithmetic-audit-trace",
+      "exercise_anchor": "exr:numerical-analysis-floating-point-arithmetic-audit-trace",
+      "solution": "Solve `2h-1e-16/h^2=0`, so `h^3=5e-17` and `h approx 3.7e-6`. Below that scale, the `1e-16/h` roundoff term grows."
     }
   ]
 }

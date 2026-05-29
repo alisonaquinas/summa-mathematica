@@ -22,5 +22,18 @@
     ],
     "answer": "Refinement gives evidence of convergence.",
     "check": "One mesh alone is not enough."
+  },
+  {
+    "id": "ex:numerical-analysis-adaptive-tolerance-certificate",
+    "problem": "Adaptive tolerance certificate.",
+    "setup": "A parent Simpson panel estimates error `7.9e-4` for a `1e-4` request; two children estimate `8.0e-5` and `7.7e-5`.",
+    "steps": [
+      "The parent interval fails the requested tolerance scale.",
+      "The interval is split and local budgets are checked.",
+      "Each child estimate is under the displayed half-budget scale.",
+      "The final report includes the local estimates instead of just final digits."
+    ],
+    "answer": "Tolerance accounting explains the accept/reject decisions.",
+    "check": "The parent failure and child acceptances are both recorded."
   }
 ]

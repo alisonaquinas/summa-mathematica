@@ -7,6 +7,7 @@ score: 17/20
 - contrary section: states residual orthogonality rather than exact solution
 - main answer: includes normal equations, QR least squares, SVD rank diagnostics, and scaling
 - worked evidence: adds explicit thin-QR computation and singular-value rank/tolerance table
+- audit remediation: 2026-05-29 diagnostic explicitly closes rank, scaling, residual, and solver-route reporting evidence
 - replies: distinguish fit quality from coefficient reliability
 - logical flow: least-squares target, residual orthogonality, stable QR solve, SVD rank diagnostic, then reporting discipline
 - voice: impersonal and restrained

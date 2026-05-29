@@ -159,6 +159,19 @@ Stability-region practice for explicit Euler:
 
 When accuracy permits `h=0.25` but stability rejects it, the problem is showing stiffness relative to the explicit method.
 
+2026-05-29 ODE solver and stability trace:
+
+| solver evidence | numeric trace | decision | certificate |
+|---|---:|---|---|
+| Euler on `y'=y`, `h=0.1` | `1.1` versus exact `1.10517` | first-order method visible | one-step local error reported |
+| RK4 on same step | `1.1051708` | higher-order slope averaging visible | compare against exact/refined value |
+| embedded pair try | scaled error `3.2` | reject step | retry from old state with smaller `h` |
+| embedded retry | scaled error `0.62` | accept step | record accepted `h` and next proposal |
+| explicit Euler on `lambda=-50`, `h=0.1` | amplification `-4` | unstable | stability region rejects step |
+| backward Euler on same test | amplification `1/6` | stable decay | implicit solve cost acknowledged |
+
+The ODE certificate requires both tolerance accounting and stability accounting; local error control alone is not enough for stiff or fast-decay modes.
+
 ## Common Failure Mode
 
 The common failure is to tune `h` from local error alone. The repair is to check amplification factors or stability regions, record rejected adaptive steps, and use an implicit method when stiffness dominates.

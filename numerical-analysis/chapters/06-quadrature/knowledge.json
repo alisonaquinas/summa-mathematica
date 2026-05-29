@@ -3,6 +3,15 @@
   "dependencies": [
     "def:numerical-analysis-numerical-differentiation"
   ],
+  "audit_remediation": {
+    "date": "2026-05-29",
+    "evidence": [
+      "observed-order refinement table",
+      "adaptive tolerance accounting",
+      "difficult-integrand triage"
+    ],
+    "source_id": "numerical-analysis-repo-derived"
+  },
   "definitions": [
     {
       "id": "def:numerical-analysis-quadrature",

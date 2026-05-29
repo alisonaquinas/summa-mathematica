@@ -7,6 +7,7 @@ score: 17/20
 - contrary section: ties computed numbers to finite representation and explicit error accounting
 - main answer: adds unit roundoff, cancellation, roundoff propagation, and overflow/underflow scaling
 - worked evidence: includes cancellation, rounded-pi, propagation, scaled norm, and truncation/roundoff tradeoff traces
+- audit remediation: 2026-05-29 trace explicitly closes numeric propagation, roundoff scan, and overflow-scaling evidence
 - replies: correctly reject digit claims unless scale and representation limits are named
 - logical flow: exact target, format scale, dangerous operations, trace evidence, then interpretation
 - voice: impersonal and restrained

@@ -39,6 +39,14 @@
       "originality_signature": "numerical-analysis-quadrature-adaptive-original",
       "solution_anchor": "sol:numerical-analysis-quadrature-adaptive",
       "prompt": "Why split near a sharp peak instead of refining uniformly?"
+    },
+    {
+      "type": "calculation",
+      "anchor": "exr:numerical-analysis-quadrature-tolerance-accounting",
+      "difficulty": "medium",
+      "originality_signature": "numerical-analysis-quadrature-tolerance-accounting-original",
+      "solution_anchor": "sol:numerical-analysis-quadrature-tolerance-accounting",
+      "prompt": "A parent interval has estimated error `7.9e-4` for tolerance `1e-4`; two children have estimates `8.0e-5` and `7.7e-5`. State the accept/reject trace."
     }
   ],
   "solutions": [
@@ -66,6 +74,11 @@
       "anchor": "sol:numerical-analysis-quadrature-adaptive",
       "exercise_anchor": "exr:numerical-analysis-quadrature-adaptive",
       "solution": "Adaptive refinement spends evaluations where local error is large and avoids wasting work on smooth regions."
+    },
+    {
+      "anchor": "sol:numerical-analysis-quadrature-tolerance-accounting",
+      "exercise_anchor": "exr:numerical-analysis-quadrature-tolerance-accounting",
+      "solution": "Reject the parent because `7.9e-4 > 1e-4`. After splitting, the displayed child estimates are below the requested scale used in the chapter trace, so the local pieces can be accepted with the estimates reported."
     }
   ]
 }

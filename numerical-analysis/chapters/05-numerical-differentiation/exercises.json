@@ -39,6 +39,14 @@
       "originality_signature": "numerical-analysis-numerical-differentiation-step-scan-original",
       "solution_anchor": "sol:numerical-analysis-numerical-differentiation-step-scan",
       "prompt": "What step-scan pattern signals roundoff domination?"
+    },
+    {
+      "type": "calculation",
+      "anchor": "exr:numerical-analysis-numerical-differentiation-noise-scan",
+      "difficulty": "medium",
+      "originality_signature": "numerical-analysis-numerical-differentiation-noise-scan-original",
+      "solution_anchor": "sol:numerical-analysis-numerical-differentiation-noise-scan",
+      "prompt": "If sample noise is `1e-5`, estimate derivative-noise scales for central differences at `h=0.1` and `h=0.05`."
     }
   ],
   "solutions": [
@@ -66,6 +74,11 @@
       "anchor": "sol:numerical-analysis-numerical-differentiation-step-scan",
       "exercise_anchor": "exr:numerical-analysis-numerical-differentiation-step-scan",
       "solution": "Estimates improve, flatten, then oscillate or worsen as h shrinks."
+    },
+    {
+      "anchor": "sol:numerical-analysis-numerical-differentiation-noise-scan",
+      "exercise_anchor": "exr:numerical-analysis-numerical-differentiation-noise-scan",
+      "solution": "The rough scales are `1e-5/0.1=1e-4` and `1e-5/0.05=2e-4`. Halving `h` doubles the noise-amplification warning."
     }
   ]
 }

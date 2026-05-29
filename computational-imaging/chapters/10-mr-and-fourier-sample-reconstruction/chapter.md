@@ -13,109 +13,156 @@ exports:
 
 ## Question
 
-How to recognize the part of Computational Imaging where mr and fourier sample reconstruction is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How do images get reconstructed when the scanner measures Fourier samples rather
+than line integrals?
 
 ## Learning Targets
 
-- Use k-space as a load-bearing idea, not just as vocabulary.
-- Use nonuniform samples as a load-bearing idea, not just as vocabulary.
-- Use image restoration as a load-bearing idea, not just as vocabulary.
-- Build a worked example around k-space.
-- Explain when a problem involving mr and fourier sample reconstruction should instead route to a prerequisite or continuation chapter.
+- Model MR-style k-space samples with a Fourier forward operator.
+- Distinguish Cartesian FFT reconstruction from nonuniform Fourier inversion.
+- Write a regularized reconstruction for undersampled k-space.
+- Connect deblurring and restoration to the same inverse-problem template.
+- Identify when learned reconstruction is replacing a prior, an optimizer, or a
+  postprocessor.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/computational-imaging-source-notes.md` and the local source family
-under `sources/computational-imaging/` as the boundary map. It avoids copying restricted
-source prose.
+This chapter assumes discrete Fourier transforms, imaging models, and
+regularization. Its source ID is
+`computational-imaging-source-notes section-mr-and-fourier-sample-reconstruction`.
 
-## Motivation
+## Opening Problem
 
-The point of this chapter is to stop treating mr and fourier sample reconstruction as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is k-space, nonuniform samples, and image restoration.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of k-space.
-Third, use nonuniform samples and image restoration to check whether the proposed argument is valid.
+MR data are often displayed as an image only after inverse Fourier
+reconstruction. The raw samples live in k-space. If the samples are missing,
+nonuniform, noisy, or coil-dependent, a plain inverse FFT may not be the right
+inverse problem.
 
 ## Core Definitions
 
-> [!def] MR And Fourier Sample Reconstruction Core Object {#def:computational-imaging-mr-and-fourier-sample-reconstruction}
-> The core object of this chapter is the structure that packages k-space, nonuniform samples, and image restoration
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> [!def] Fourier-Sample Imaging Model {#def:computational-imaging-mr-and-fourier-sample-reconstruction}
+> A Fourier-sample reconstruction model has measurements
+>
+> ```text
+> y_m = sum_j x_j exp(-2 pi i k_m dot r_j) + e_m,
+> ```
+>
+> or, in operator notation, `y = M F x + e` for Cartesian samples selected by
+> mask `M`. Nonuniform samples replace `M F` by a nonuniform Fourier operator.
 
-> [!thm] MR And Fourier Sample Reconstruction Working Test {#thm:computational-imaging-mr-and-fourier-sample-reconstruction}
-> A problem belongs in this chapter when its solution genuinely depends on
-> k-space, nonuniform samples, and image restoration. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> [!thm] Fourier Reconstruction Route Test {#thm:computational-imaging-mr-and-fourier-sample-reconstruction}
+> Use direct inverse FFT only when the data are sufficiently sampled on the
+> required Cartesian grid and preprocessing has handled coil, phase, and density
+> effects. Otherwise use a forward operator that matches the actual samples.
 
-## Standard Workflow
+## Cartesian K-Space
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of k-space, nonuniform samples, and image restoration is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+For fully sampled Cartesian k-space, the image can be reconstructed by inverse
+FFT after normalization and standard corrections:
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+```text
+x_hat = F^{-1} y.
+```
 
-## Worked Example
+If a sampling mask `M` removes phase-encode lines, the model is
 
-> [!ex] First Routing Example {#ex:computational-imaging-mr-and-fourier-sample-reconstruction}
-> Problem: Decide whether a sample task belongs to mr and fourier sample reconstruction.
-> Setup: Compare the task against the targets k-space, nonuniform samples, and image restoration.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where k-space is visible.
-> 4. Try one boundary case where nonuniform samples fails or must be strengthened.
-> Answer: The task belongs here exactly when k-space, nonuniform samples, and image restoration control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+```text
+y = M F x + e.
+```
 
-## Proof And Computation Pattern
+The zero-filled inverse FFT
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to k-space, and then use nonuniform samples as the first test. If the test
-passes, continue to image restoration. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+```text
+x_zf = F^{-1} M^T y
+```
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to k-space, verify the
-condition attached to nonuniform samples, and report the conclusion with the assumptions
-still attached.
+is a backprojection, not a complete reconstruction. It shows aliasing and blur
+from missing Fourier information.
 
-## Common Failure Modes
+## Nonuniform Samples
 
-- Treating k-space as a label without checking its hypotheses.
-- Using nonuniform samples in a setting where the required structure has not been built.
-- Forgetting that image restoration may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+Radial, spiral, and other trajectories measure k-space at non-Cartesian
+locations. The forward operator is
 
-## Worked Example Queue
+```text
+[A x]_m = sum_j x_j exp(-2 pi i k_m dot r_j).
+```
 
-1. A minimal concrete example where k-space is visible by direct inspection.
-2. A proof or derivation where nonuniform samples supplies the decisive step.
-3. A boundary example where image restoration forces a handoff or stronger hypothesis.
+Reconstruction options include gridding followed by FFT, nonuniform FFT methods,
+or iterative least squares:
+
+```text
+minimize_x  1/2 ||A x - y||_2^2 + beta R(x).
+```
+
+Density compensation appears because nonuniform trajectories do not sample
+Fourier space evenly. It is a quadrature/modeling issue, not a display choice.
+
+## Image Restoration
+
+Deblurring and denoising fit the same template. A shift-invariant blur has
+
+```text
+y = H x + e,
+```
+
+where `H` is convolution. If periodic boundary conditions are appropriate, `H`
+diagonalizes in the Fourier domain:
+
+```text
+F y = diag(F h) F x + F e.
+```
+
+Small values of `F h` make direct inverse filtering unstable. Regularized
+deconvolution uses
+
+```text
+minimize_x  1/2 ||H x - y||_2^2 + beta R(x).
+```
+
+Thus MR undersampling, Fourier-sample inversion, and deblurring share a forward
+operator plus regularizer structure.
+
+## Worked Example: Missing Every Other Fourier Sample
+
+In one dimension, suppose `M` keeps only even Fourier indices. The zero-filled
+inverse FFT cannot distinguish an image from a shifted alias that agrees on
+those sampled frequencies. The backprojected image contains overlapping copies.
+
+Regularized reconstruction adds information. With a sparse-gradient prior,
+
+```text
+minimize_x  1/2 ||M F x - y||_2^2 + beta ||D x||_1,
+```
+
+the selected image is the one that fits measured k-space and has small total
+variation. This can work well for piecewise-smooth objects. It can fail for
+texture or features not represented by the penalty.
+
+## Learned Reconstruction
+
+Learned reconstruction methods can enter three places:
+
+- learned postprocessing after an analytic or iterative reconstruction;
+- learned priors or denoisers inside an iterative scheme;
+- learned end-to-end maps from measurements to images.
+
+The forward model should still be stated. A network trained on zero-filled MR
+images is not automatically valid for a different sampling mask, coil setup,
+noise level, anatomy, or artifact distribution. Data consistency terms are one
+way to keep measured k-space from being overwritten.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Write the matrix row for a Fourier sample at frequency `k_m`.
+2. Explain why zero-filled inverse FFT is a backprojection for masked k-space.
+3. State one reason density compensation is needed for nonuniform samples.
+4. Derive the Tikhonov solution for a convolution blur diagonalized by the DFT.
+5. Give one failure mode of a learned reconstruction trained on a fixed sampling
+   pattern.
 
 ## Source Notes
 
-- Primary index: `docs/computational-imaging-source-notes.md`.
-- Source cache family: `sources/computational-imaging/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+Primary source lane: `docs/computational-imaging-source-notes.md`, especially
+the MR, Fourier-sample, image-restoration, and learned-reconstruction boundary
+notes. No restricted source prose is copied.

@@ -13,109 +13,164 @@ exports:
 
 ## Question
 
-How to recognize the part of Computational Imaging where optimization transfer is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How can a difficult reconstruction objective be replaced by easier subproblems
+without changing the intended objective?
 
 ## Learning Targets
 
-- Use surrogates as a load-bearing idea, not just as vocabulary.
-- Use majorize-minimize as a load-bearing idea, not just as vocabulary.
-- Use iterative algorithms as a load-bearing idea, not just as vocabulary.
-- Build a worked example around surrogates.
-- Explain when a problem involving optimization transfer should instead route to a prerequisite or continuation chapter.
+- Define surrogate functions and majorize-minimize updates.
+- Use separable quadratic surrogates for imaging objectives.
+- Explain monotonic decrease and its limits.
+- Distinguish exact gradients, surrogate curvature, and heuristic step sizes.
+- Build an iterative reconstruction workflow with stopping diagnostics.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/computational-imaging-source-notes.md` and the local source family
-under `sources/computational-imaging/` as the boundary map. It avoids copying restricted
-source prose.
+This chapter assumes regularized objectives, gradients, convexity, and adjoint
+operators. Its source ID is
+`computational-imaging-source-notes section-optimization-transfer`.
 
-## Motivation
+## Opening Problem
 
-The point of this chapter is to stop treating optimization transfer as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is surrogates, majorize-minimize, and iterative algorithms.
+The objective
 
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of surrogates.
-Third, use majorize-minimize and iterative algorithms to check whether the proposed argument is valid.
+```text
+Psi(x) = L(Ax) + beta R(x)
+```
+
+may involve millions of voxels, a nonquadratic likelihood, a nonquadratic
+penalty, and a system matrix too large to form. Direct Newton steps are not
+available. Optimization transfer builds a simpler objective at the current
+iterate, minimizes that simpler objective, and repeats.
 
 ## Core Definitions
 
-> [!def] Optimization Transfer Core Object {#def:computational-imaging-optimization-transfer}
-> The core object of this chapter is the structure that packages surrogates, majorize-minimize, and iterative algorithms
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> [!def] Optimization Transfer {#def:computational-imaging-optimization-transfer}
+> A surrogate `Q(x | x^n)` for objective `Psi(x)` at current iterate `x^n`
+> satisfies
+>
+> ```text
+> Q(x^n | x^n) = Psi(x^n),
+> Q(x | x^n) >= Psi(x)  for all admissible x.
+> ```
+>
+> A majorize-minimize update chooses
+>
+> ```text
+> x^{n+1} in argmin_x Q(x | x^n).
+> ```
 
-> [!thm] Optimization Transfer Working Test {#thm:computational-imaging-optimization-transfer}
-> A problem belongs in this chapter when its solution genuinely depends on
-> surrogates, majorize-minimize, and iterative algorithms. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> [!thm] Monotonicity Test {#thm:computational-imaging-optimization-transfer}
+> If the surrogate touches and majorizes the objective and the update does not
+> increase the surrogate, then the original objective does not increase:
+> `Psi(x^{n+1}) <= Psi(x^n)`.
 
-## Standard Workflow
+## Why Surrogates Help
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of surrogates, majorize-minimize, and iterative algorithms is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+Imaging objectives are often sums over measurements and neighboring pixels.
+Surrogates can make them easier by:
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+- replacing a nonquadratic likelihood with a local quadratic upper bound;
+- separating coupled voxel terms into voxelwise updates;
+- replacing a difficult Hessian by diagonal or block-diagonal curvature;
+- preserving nonnegativity through multiplicative or projected updates;
+- allowing ordered-subset approximations for speed, with extra care.
 
-## Worked Example
+The surrogate is an algorithmic contract. If it is not actually an upper bound,
+monotonicity is not guaranteed.
 
-> [!ex] First Routing Example {#ex:computational-imaging-optimization-transfer}
-> Problem: Decide whether a sample task belongs to optimization transfer.
-> Setup: Compare the task against the targets surrogates, majorize-minimize, and iterative algorithms.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where surrogates is visible.
-> 4. Try one boundary case where majorize-minimize fails or must be strengthened.
-> Answer: The task belongs here exactly when surrogates, majorize-minimize, and iterative algorithms control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+## Proof Of The Monotonicity Test
 
-## Proof And Computation Pattern
+By construction,
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to surrogates, and then use majorize-minimize as the first test. If the test
-passes, continue to iterative algorithms. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+```text
+Psi(x^{n+1}) <= Q(x^{n+1} | x^n).
+```
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to surrogates, verify the
-condition attached to majorize-minimize, and report the conclusion with the assumptions
-still attached.
+If the update minimizes or decreases the surrogate,
+
+```text
+Q(x^{n+1} | x^n) <= Q(x^n | x^n).
+```
+
+Because the surrogate touches the objective at the current iterate,
+
+```text
+Q(x^n | x^n) = Psi(x^n).
+```
+
+Combining the inequalities gives the result.
+
+## Worked Example: Quadratic Surrogate Step
+
+Suppose
+
+```text
+Psi(x) = 1/2 ||A x - y||_2^2 + beta R(x),
+```
+
+and `R` is differentiable. At iterate `x^n`, use a diagonal positive matrix `D`
+that dominates the local curvature of the data term and penalty. The surrogate
+is
+
+```text
+Q(x | x^n) =
+  Psi(x^n) + grad Psi(x^n)^T (x - x^n)
+  + 1/2 (x - x^n)^T D (x - x^n).
+```
+
+Minimizing this quadratic gives
+
+```text
+x^{n+1} = x^n - D^{-1} grad Psi(x^n).
+```
+
+This looks like gradient descent, but the step is justified by a curvature
+bound. If `D` is too small, the function may increase. If `D` is too large, the
+update is safe but slow.
+
+## Iterative Reconstruction Workflow
+
+1. Define the exact objective, including data term, penalty, and constraints.
+2. Derive or choose a surrogate with a stated curvature bound.
+3. Implement `A` and `A^*`; verify adjointness.
+4. Initialize with FBP, zeros plus offset, uniform activity, or another feasible
+   image.
+5. Iterate updates while monitoring objective value, data fit, image change, and
+   task metrics.
+6. Stop by validation, target resolution/noise, or stable objective behavior,
+   not by visual sharpness alone.
+
+## Ordered Subsets
+
+Ordered-subsets methods use only part of the data in each sub-iteration. They
+can accelerate early progress, especially in tomography, but a subset step is
+usually not the same as a true full-objective surrogate step. Limit cycles and
+noise amplification are possible. Practical algorithms reduce relaxation,
+switch to full gradients, or use convergent subset variants when final
+convergence matters.
 
 ## Common Failure Modes
 
-- Treating surrogates as a label without checking its hypotheses.
-- Using majorize-minimize in a setting where the required structure has not been built.
-- Forgetting that iterative algorithms may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
-
-## Worked Example Queue
-
-1. A minimal concrete example where surrogates is visible by direct inspection.
-2. A proof or derivation where majorize-minimize supplies the decisive step.
-3. A boundary example where iterative algorithms forces a handoff or stronger hypothesis.
+- Proving monotonicity for one objective and implementing another.
+- Using unmatched projector/backprojector routines, corrupting the gradient.
+- Treating ordered-subset speed as a convergence proof.
+- Stopping when the image looks sharp even though the objective is still moving.
+- Ignoring constraints after deriving an unconstrained update.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Prove the monotonicity test from the surrogate inequalities.
+2. For a quadratic objective with Hessian `H`, state a condition on `D` so that
+   the diagonal surrogate majorizes the objective.
+3. Explain why `A^T(Ax-y)` is wrong if the implemented backprojector is not the
+   adjoint of the implemented projector.
+4. Give one reason ordered subsets can be fast and one reason they can fail to
+   converge cleanly.
+5. Write stopping criteria for a penalized CT reconstruction.
 
 ## Source Notes
 
-- Primary index: `docs/computational-imaging-source-notes.md`.
-- Source cache family: `sources/computational-imaging/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+Primary source lane: `docs/computational-imaging-source-notes.md`, especially
+the optimization-transfer and iterative reconstruction lanes. No restricted
+source prose is copied.

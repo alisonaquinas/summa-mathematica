@@ -1,12 +1,22 @@
 [
   {
-    "id": "exr:computational-imaging-resolution-and-noise-definition",
-    "prompt": "Write the central definition needed for Resolution And Noise and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
+    "id": "exr:computational-imaging-resolution-and-noise-model",
+    "prompt": "Write the explicit model for Resolution And Noise, naming point spread, covariance, task-based quality.",
+    "solution": "A complete answer states the object, measurement operator, assumptions, and the role of each listed term."
   },
   {
-    "id": "exr:computational-imaging-resolution-and-noise-routing",
-    "prompt": "Give one problem that belongs in Resolution And Noise and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
+    "id": "exr:computational-imaging-resolution-and-noise-computation",
+    "prompt": "Carry out the chapter computation: propagate covariance through a linear estimator.",
+    "solution": "Use the formulas in chapter.md and keep the operator or likelihood assumptions visible through the calculation."
+  },
+  {
+    "id": "exr:computational-imaging-resolution-and-noise-boundary",
+    "prompt": "Give one example that belongs in Resolution And Noise and one similar-looking example that should route elsewhere.",
+    "solution": "The in-scope example must use the chapter source-backed terms as load-bearing structure; the out-of-scope example changes geometry, statistics, optimization, or task ownership."
+  },
+  {
+    "id": "exr:computational-imaging-resolution-and-noise-source-map",
+    "prompt": "State which source lane supports this chapter and why no restricted source prose is needed.",
+    "solution": "The supporting lane is spatial resolution, mean/variance analysis, and task-based quality; the chapter is a clean-room synthesis of operators, objectives, and workflows."
   }
 ]

@@ -1,12 +1,22 @@
 [
   {
-    "id": "exr:computational-imaging-statistical-ct-definition",
-    "prompt": "Write the central definition needed for Statistical CT and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
+    "id": "exr:computational-imaging-statistical-ct-model",
+    "prompt": "Write the explicit model for Statistical CT, naming Poisson model, likelihood, weighted least squares.",
+    "solution": "A complete answer states the object, measurement operator, assumptions, and the role of each listed term."
   },
   {
-    "id": "exr:computational-imaging-statistical-ct-routing",
-    "prompt": "Give one problem that belongs in Statistical CT and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
+    "id": "exr:computational-imaging-statistical-ct-computation",
+    "prompt": "Carry out the chapter computation: derive Poisson likelihood and WLS weights.",
+    "solution": "Use the formulas in chapter.md and keep the operator or likelihood assumptions visible through the calculation."
+  },
+  {
+    "id": "exr:computational-imaging-statistical-ct-boundary",
+    "prompt": "Give one example that belongs in Statistical CT and one similar-looking example that should route elsewhere.",
+    "solution": "The in-scope example must use the chapter source-backed terms as load-bearing structure; the out-of-scope example changes geometry, statistics, optimization, or task ownership."
+  },
+  {
+    "id": "exr:computational-imaging-statistical-ct-source-map",
+    "prompt": "State which source lane supports this chapter and why no restricted source prose is needed.",
+    "solution": "The supporting lane is statistical CT and transmission image reconstruction; the chapter is a clean-room synthesis of operators, objectives, and workflows."
   }
 ]

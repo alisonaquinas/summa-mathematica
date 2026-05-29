@@ -2,15 +2,19 @@
 
 ## Indexed Sources
 
-- `docs/computational-imaging-source-notes.md`
-- `sources/computational-imaging/`
+- docs/computational-imaging-source-notes.md
+- sources/computational-imaging/
 
-## Draft Coverage
+## Authored Coverage
 
-- `surrogates` maps to `docs/computational-imaging-source-notes.md` and `sources/computational-imaging/`.
-- `majorize-minimize` maps to `docs/computational-imaging-source-notes.md` and `sources/computational-imaging/`.
-- `iterative algorithms` maps to `docs/computational-imaging-source-notes.md` and `sources/computational-imaging/`.
+- surrogates is developed through the chapter's operator-level model and worked route.
+- majorize-minimize is connected to the reconstruction workflow and boundary tests.
+- iterative algorithms is used to decide when the chapter's method applies and when to hand off.
+
+## Source Lane
+
+This chapter is supported by the optimization transfer and iterative reconstruction lane described in docs/computational-imaging-source-notes.md.
 
 ## Rights Posture
 
-Use these indexed sources as boundary and planning evidence. Do not copy restricted source prose into the book. Replacement chapters must be clean-room synthesis or based on explicitly open/repo-derived material.
+Use the indexed sources as boundary and planning evidence. The chapter text is clean-room synthesis and does not copy restricted source prose or fabricate unavailable source caches.

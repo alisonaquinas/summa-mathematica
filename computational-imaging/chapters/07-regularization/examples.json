@@ -1,14 +1,26 @@
 [
   {
     "id": "ex:computational-imaging-regularization",
-    "problem": "Classify a starter task for Regularization.",
-    "setup": "The task mentions quadratic penalties, edge preserving penalties, priors.",
+    "problem": "Work the chapter's main computational-imaging model: Tikhonov deblurring singular-value filter.",
+    "setup": "Use quadratic penalties, edge preserving penalties, priors with the source lane 'regularization design, priors, and image-quality tradeoffs'.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "State the object, measurements, and operator.",
+      "Write the data term or reconstruction equation.",
+      "Check the result against the forward model or quality metric."
     ],
-    "answer": "The task belongs in Regularization when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "The worked route is valid when quadratic penalties, edge preserving penalties, priors are all explicitly represented in the model.",
+    "check": "The chapter.md file contains the concrete calculation or workflow; this sidecar records its reusable example target."
+  },
+  {
+    "id": "ex:computational-imaging-regularization-boundary",
+    "problem": "Identify a boundary case for Regularization.",
+    "setup": "Change one modeling assumption while keeping the surface vocabulary similar.",
+    "steps": [
+      "Name the changed assumption.",
+      "Explain which operator, statistic, or optimization guarantee changes.",
+      "Route the problem to the correct adjacent chapter if needed."
+    ],
+    "answer": "The boundary case belongs elsewhere when the changed assumption, not the chapter vocabulary, controls the solution.",
+    "check": "This guards against treating vocabulary overlap as a proof of chapter fit."
   }
 ]

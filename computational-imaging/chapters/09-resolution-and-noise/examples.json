@@ -1,14 +1,26 @@
 [
   {
     "id": "ex:computational-imaging-resolution-and-noise",
-    "problem": "Classify a starter task for Resolution And Noise.",
-    "setup": "The task mentions point spread, covariance, task-based quality.",
+    "problem": "Work the chapter's main computational-imaging model: smoothing estimator variance and impulse response.",
+    "setup": "Use point spread, covariance, task-based quality with the source lane 'spatial resolution, mean/variance analysis, and task-based quality'.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "State the object, measurements, and operator.",
+      "Write the data term or reconstruction equation.",
+      "Check the result against the forward model or quality metric."
     ],
-    "answer": "The task belongs in Resolution And Noise when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "The worked route is valid when point spread, covariance, task-based quality are all explicitly represented in the model.",
+    "check": "The chapter.md file contains the concrete calculation or workflow; this sidecar records its reusable example target."
+  },
+  {
+    "id": "ex:computational-imaging-resolution-and-noise-boundary",
+    "problem": "Identify a boundary case for Resolution And Noise.",
+    "setup": "Change one modeling assumption while keeping the surface vocabulary similar.",
+    "steps": [
+      "Name the changed assumption.",
+      "Explain which operator, statistic, or optimization guarantee changes.",
+      "Route the problem to the correct adjacent chapter if needed."
+    ],
+    "answer": "The boundary case belongs elsewhere when the changed assumption, not the chapter vocabulary, controls the solution.",
+    "check": "This guards against treating vocabulary overlap as a proof of chapter fit."
   }
 ]

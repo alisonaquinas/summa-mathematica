@@ -13,109 +13,150 @@ exports:
 
 ## Question
 
-How to recognize the part of Computational Imaging where fourier slice and fbp is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+Why does CT reconstruction filter the projection data before backprojecting
+them?
 
 ## Learning Targets
 
-- Use Fourier slice theorem as a load-bearing idea, not just as vocabulary.
-- Use filtered backprojection as a load-bearing idea, not just as vocabulary.
-- Use sampling as a load-bearing idea, not just as vocabulary.
-- Build a worked example around Fourier slice theorem.
-- Explain when a problem involving fourier slice and fbp should instead route to a prerequisite or continuation chapter.
+- State the Fourier slice theorem in a CT reconstruction convention.
+- Explain the ramp filter as a correction for polar Fourier sampling density.
+- Write the filtered backprojection reconstruction workflow.
+- Identify sampling limits: angular spacing, detector spacing, and interpolation.
+- Distinguish analytic FBP from iterative statistical reconstruction.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/computational-imaging-source-notes.md` and the local source family
-under `sources/computational-imaging/` as the boundary map. It avoids copying restricted
-source prose.
+The chapter assumes the Radon-transform notation from the previous chapter and
+basic one- and two-dimensional Fourier transforms. Its source ID is
+`computational-imaging-source-notes section-fourier-slice-and-fbp`.
 
-## Motivation
+## Opening Problem
 
-The point of this chapter is to stop treating fourier slice and fbp as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is Fourier slice theorem, filtered backprojection, and sampling.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of Fourier slice theorem.
-Third, use filtered backprojection and sampling to check whether the proposed argument is valid.
+Backprojection alone smears every projection value back across the image along
+the ray that produced it. If we backproject all angles, the object appears, but
+blurred. The missing step is not cosmetic sharpening. It is the frequency-domain
+weight required by the Radon transform geometry.
 
 ## Core Definitions
 
-> [!def] Fourier Slice And FBP Core Object {#def:computational-imaging-fourier-slice-and-fbp}
-> The core object of this chapter is the structure that packages Fourier slice theorem, filtered backprojection, and sampling
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> [!def] Fourier Slice And Filtered Backprojection {#def:computational-imaging-fourier-slice-and-fbp}
+> Let `p_theta(s) = (R f)(theta, s)`. The one-dimensional Fourier transform of
+> `p_theta` in `s` equals the two-dimensional Fourier transform of `f` restricted
+> to the radial line through angle `theta`:
+>
+> ```text
+> F_s[p_theta](omega) = F_2[f](omega cos(theta), omega sin(theta)).
+> ```
+>
+> Filtered backprojection first filters each projection by multiplier `|omega|`
+> and then backprojects the filtered projections over angle.
 
-> [!thm] Fourier Slice And FBP Working Test {#thm:computational-imaging-fourier-slice-and-fbp}
-> A problem belongs in this chapter when its solution genuinely depends on
-> Fourier slice theorem, filtered backprojection, and sampling. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> [!thm] FBP Applicability Test {#thm:computational-imaging-fourier-slice-and-fbp}
+> Classical filtered backprojection is the correct analytic route when the data
+> approximate full parallel-beam line integrals over enough angles and detector
+> samples. Sparse, noisy, truncated, nonlinear, or strongly nonuniform data need
+> modified filters, rebinning, or iterative reconstruction.
 
-## Standard Workflow
+## Why The Ramp Filter Appears
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of Fourier slice theorem, filtered backprojection, and sampling is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+The inverse Fourier formula in two dimensions is
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+```text
+f(r) = integral F_2[f](xi) exp(2 pi i r dot xi) d xi.
+```
 
-## Worked Example
+Use polar frequency coordinates
 
-> [!ex] First Routing Example {#ex:computational-imaging-fourier-slice-and-fbp}
-> Problem: Decide whether a sample task belongs to fourier slice and fbp.
-> Setup: Compare the task against the targets Fourier slice theorem, filtered backprojection, and sampling.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where Fourier slice theorem is visible.
-> 4. Try one boundary case where filtered backprojection fails or must be strengthened.
-> Answer: The task belongs here exactly when Fourier slice theorem, filtered backprojection, and sampling control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+```text
+xi = omega n_theta.
+```
 
-## Proof And Computation Pattern
+The area element contributes a Jacobian factor proportional to `|omega|`. The
+Fourier slice theorem supplies the values of `F_2[f]` on radial lines, but the
+inverse integral still needs the polar weight. That weight is the ramp filter.
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to Fourier slice theorem, and then use filtered backprojection as the first test. If the test
-passes, continue to sampling. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+Without the ramp, low frequencies are overrepresented by backprojection. The
+image is recognizable but blurred.
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to Fourier slice theorem, verify the
-condition attached to filtered backprojection, and report the conclusion with the assumptions
-still attached.
+## Filtered Backprojection Workflow
 
-## Common Failure Modes
+For sampled projections `p[k, m]`, with angle index `k` and detector index `m`:
 
-- Treating Fourier slice theorem as a label without checking its hypotheses.
-- Using filtered backprojection in a setting where the required structure has not been built.
-- Forgetting that sampling may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+1. For each angle, take a one-dimensional FFT in the detector coordinate.
+2. Multiply by a frequency response such as `|omega| W(omega)`, where `W` is an
+   optional window controlling high-frequency noise.
+3. Inverse FFT to obtain filtered projections `q[k, m]`.
+4. For each image pixel `r_j`, compute detector coordinate
+   `s = r_j dot n_{theta_k}`.
+5. Interpolate `q[k, s]` from detector samples and sum over angles.
 
-## Worked Example Queue
+In continuous notation,
 
-1. A minimal concrete example where Fourier slice theorem is visible by direct inspection.
-2. A proof or derivation where filtered backprojection supplies the decisive step.
-3. A boundary example where sampling forces a handoff or stronger hypothesis.
+```text
+f(r) = integral_0^pi q_theta(r dot n_theta) d theta,
+q_theta = h * p_theta,
+F[h](omega) = |omega|.
+```
+
+The constants depend on Fourier convention and angular quadrature. The operator
+structure does not.
+
+## Worked Example: One Frequency Component
+
+Let
+
+```text
+f(x, y) = cos(2 pi alpha x).
+```
+
+Its Fourier transform is concentrated at `(alpha, 0)` and `(-alpha, 0)`. The
+Fourier slice theorem predicts that projections at `theta = 0` see frequency
+`alpha` in detector coordinate `s`, while projections near `theta = pi/2` see
+near-zero detector frequency for this component. Thus a vertical stripe pattern
+is not equally visible in all projection angles.
+
+FBP recombines these directional frequency measurements. If the angular grid is
+too sparse near the relevant directions, the recovered stripe aliases or streaks.
+
+## Sampling And Windows
+
+Three sampling decisions control the quality of FBP:
+
+- Detector spacing limits recoverable radial frequency.
+- Angular spacing limits directional frequency coverage.
+- Interpolation from detector samples to `r dot n_theta` introduces numerical
+  blur if too crude.
+
+The ideal ramp filter amplifies high frequencies, including high-frequency
+noise. Practical filters often multiply `|omega|` by a low-pass window. This
+reduces noise and ringing at the cost of spatial resolution.
+
+## Boundary Cases
+
+FBP is not a universal inverse-problem solver.
+
+- With missing angles, the unsampled Fourier wedge cannot be recovered by the
+  theorem alone.
+- With very low photon counts, the log-transformed line integrals have
+  nonuniform noise.
+- With fan-beam or cone-beam data, geometry must be handled before using a
+  parallel-beam formula.
+- With object constraints such as nonnegativity or sparsity, iterative methods
+  may use information that FBP does not encode.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. State the Fourier slice theorem for angle `theta = 0` and interpret it in
+   words.
+2. Explain why plain backprojection overweights low frequencies.
+3. Write pseudocode for FBP using `project_fft`, `ramp_filter`, and
+   `backproject`.
+4. Describe the effect of replacing the ramp by a ramp times a low-pass window.
+5. Give one data defect that cannot be repaired by changing only the FBP display
+   window.
 
 ## Source Notes
 
-- Primary index: `docs/computational-imaging-source-notes.md`.
-- Source cache family: `sources/computational-imaging/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+Primary source lane: `docs/computational-imaging-source-notes.md`, especially
+the analytical tomography and sampling portions. No restricted source prose is
+copied.

@@ -14,6 +14,16 @@
       ]
     }
   ],
+  "examples": [
+    "ex:computational-imaging-computational-imaging-synthesis",
+    "ex:computational-imaging-computational-imaging-synthesis-boundary"
+  ],
+  "exercises": [
+    "exr:computational-imaging-computational-imaging-synthesis-model",
+    "exr:computational-imaging-computational-imaging-synthesis-computation",
+    "exr:computational-imaging-computational-imaging-synthesis-boundary",
+    "exr:computational-imaging-computational-imaging-synthesis-source-map"
+  ],
   "exports": [
     "def:computational-imaging-computational-imaging-synthesis",
     "thm:computational-imaging-computational-imaging-synthesis"

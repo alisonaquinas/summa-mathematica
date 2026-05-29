@@ -13,109 +13,178 @@ exports:
 
 ## Question
 
-How to recognize the part of Computational Imaging where emission tomography is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How do PET and SPECT reconstruction differ from transmission CT when the object
+emits the measured photons?
 
 ## Learning Targets
 
-- Use emission models as a load-bearing idea, not just as vocabulary.
-- Use EM updates as a load-bearing idea, not just as vocabulary.
-- Use penalized likelihood as a load-bearing idea, not just as vocabulary.
-- Build a worked example around emission models.
-- Explain when a problem involving emission tomography should instead route to a prerequisite or continuation chapter.
+- Write the emission tomography Poisson model.
+- Interpret the system matrix as detection probability or sensitivity.
+- Derive the multiplicative EM update for a nonnegative activity image.
+- Add penalization without losing the role of the likelihood.
+- Explain why attenuation, scatter, randoms, and normalization belong in the
+  forward model.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/computational-imaging-source-notes.md` and the local source family
-under `sources/computational-imaging/` as the boundary map. It avoids copying restricted
-source prose.
+This chapter assumes imaging models, Poisson likelihood, and adjoint operators.
+Its source ID is `computational-imaging-source-notes section-emission-tomography`.
 
-## Motivation
+## Opening Problem
 
-The point of this chapter is to stop treating emission tomography as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is emission models, EM updates, and penalized likelihood.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of emission models.
-Third, use EM updates and penalized likelihood to check whether the proposed argument is valid.
+In transmission CT, large attenuation means fewer detected photons along a ray.
+In emission tomography, the unknown object is the photon source itself. A bright
+voxel should increase expected counts in detector bins that can see it. The sign
+of the physics has changed, so the reconstruction model must change too.
 
 ## Core Definitions
 
-> [!def] Emission Tomography Core Object {#def:computational-imaging-emission-tomography}
-> The core object of this chapter is the structure that packages emission models, EM updates, and penalized likelihood
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> [!def] Emission Tomography Model {#def:computational-imaging-emission-tomography}
+> Let `x_j >= 0` be activity in voxel `j`. The expected count in detector bin
+> `i` is
+>
+> ```text
+> lambda_i(x) = sum_j a_ij x_j + r_i = [A x]_i + r_i,
+> ```
+>
+> where `a_ij` is the probability or sensitivity contribution from voxel `j` to
+> bin `i`, and `r_i` is known or estimated background. The measured count
+> `Y_i` is modeled as Poisson with mean `lambda_i(x)`.
 
-> [!thm] Emission Tomography Working Test {#thm:computational-imaging-emission-tomography}
-> A problem belongs in this chapter when its solution genuinely depends on
-> emission models, EM updates, and penalized likelihood. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> [!thm] EM Update Test {#thm:computational-imaging-emission-tomography}
+> The classical emission EM update is appropriate only for a nonnegative
+> Poisson linear-emission model with a matched forward projector, backprojector,
+> and sensitivity image.
 
-## Standard Workflow
+## Likelihood And Gradient
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of emission models, EM updates, and penalized likelihood is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+Ignoring constants independent of `x`, the negative log-likelihood is
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+```text
+L(x) = sum_i ([A x]_i + r_i) - y_i log([A x]_i + r_i).
+```
 
-## Worked Example
+The gradient for positive means is
 
-> [!ex] First Routing Example {#ex:computational-imaging-emission-tomography}
-> Problem: Decide whether a sample task belongs to emission tomography.
-> Setup: Compare the task against the targets emission models, EM updates, and penalized likelihood.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where emission models is visible.
-> 4. Try one boundary case where EM updates fails or must be strengthened.
-> Answer: The task belongs here exactly when emission models, EM updates, and penalized likelihood control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+```text
+grad L(x) =
+  A^T 1 - A^T (y / (A x + r)),
+```
 
-## Proof And Computation Pattern
+where division is componentwise. The term `A^T 1` is the sensitivity image. A
+voxel with low sensitivity has little chance of producing recorded counts; the
+algorithm must account for that before interpreting low activity.
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to emission models, and then use EM updates as the first test. If the test
-passes, continue to penalized likelihood. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+## EM Update
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to emission models, verify the
-condition attached to EM updates, and report the conclusion with the assumptions
-still attached.
+For `r = 0`, the maximum-likelihood EM update is
 
-## Common Failure Modes
+```text
+x_j^{new} =
+  x_j^{old} / s_j
+  * sum_i a_ij y_i / [A x^{old}]_i,
+s_j = sum_i a_ij.
+```
 
-- Treating emission models as a label without checking its hypotheses.
-- Using EM updates in a setting where the required structure has not been built.
-- Forgetting that penalized likelihood may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+In vector notation,
 
-## Worked Example Queue
+```text
+x^{new} = x^{old} * A^T(y / (A x^{old})) / (A^T 1),
+```
 
-1. A minimal concrete example where emission models is visible by direct inspection.
-2. A proof or derivation where EM updates supplies the decisive step.
-3. A boundary example where penalized likelihood forces a handoff or stronger hypothesis.
+with componentwise multiplication and division.
+
+The update preserves nonnegativity when started from a positive image. It also
+tends to increase likelihood, but unregularized iterations can amplify noise if
+run too long.
+
+## Penalized Likelihood
+
+A penalized emission reconstruction solves
+
+```text
+minimize_x  L(x) + beta R(x)
+subject to x >= 0.
+```
+
+The penalty may be quadratic, edge-preserving, anatomical, or learned. Once
+`R(x)` is added, the pure EM multiplicative update no longer directly applies.
+One uses surrogate functions, ordered subsets with caution, proximal methods, or
+other monotone/controlled optimization strategies.
+
+## Worked Example: Two Voxels, Two Bins
+
+Let
+
+```text
+A = [1  0.5
+     0.2 1],
+y = [12, 8]^T,
+x^0 = [5, 5]^T,
+r = 0.
+```
+
+Forward projection gives
+
+```text
+A x^0 = [7.5, 6]^T.
+```
+
+The ratio image in data space is
+
+```text
+y / (A x^0) = [1.6, 1.3333]^T.
+```
+
+Backprojecting the ratio gives
+
+```text
+A^T ratio = [1(1.6)+0.2(1.3333),
+             0.5(1.6)+1(1.3333)]
+          = [1.8667, 2.1333].
+```
+
+The sensitivity is
+
+```text
+A^T 1 = [1.2, 1.5].
+```
+
+Thus
+
+```text
+x^1 = [5, 5] * [1.8667/1.2, 2.1333/1.5]
+     approx [7.7778, 7.1111].
+```
+
+The update increases both voxels because the measured counts are larger than
+the predicted counts.
+
+## Modeling Corrections
+
+Emission systems require correction terms that are easy to hide incorrectly:
+
+- Attenuation changes the probability that emitted photons reach detectors.
+- Scatter moves photons into wrong bins.
+- Random coincidences add background in PET.
+- Detector normalization changes sensitivity across bins.
+- Motion changes the relationship between activity and detection geometry.
+
+These effects belong in `A`, `r`, or the acquisition model before they belong in
+postprocessing.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Derive the gradient of the emission negative log-likelihood.
+2. Compute one EM update for a one-voxel system with `a = [1, 2]`,
+   `y = [3, 8]`, and `x^0 = 2`.
+3. Explain why EM preserves nonnegativity.
+4. Give one reason unregularized EM should not be iterated blindly until the
+   image looks sharp.
+5. State how a known random background `r_i` changes the likelihood.
 
 ## Source Notes
 
-- Primary index: `docs/computational-imaging-source-notes.md`.
-- Source cache family: `sources/computational-imaging/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+Primary source lane: `docs/computational-imaging-source-notes.md`, especially
+the emission tomography and statistical reconstruction lanes. No restricted
+source prose is copied.

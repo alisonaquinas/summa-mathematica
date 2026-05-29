@@ -14,6 +14,16 @@
       ]
     }
   ],
+  "examples": [
+    "ex:computational-imaging-resolution-and-noise",
+    "ex:computational-imaging-resolution-and-noise-boundary"
+  ],
+  "exercises": [
+    "exr:computational-imaging-resolution-and-noise-model",
+    "exr:computational-imaging-resolution-and-noise-computation",
+    "exr:computational-imaging-resolution-and-noise-boundary",
+    "exr:computational-imaging-resolution-and-noise-source-map"
+  ],
   "exports": [
     "def:computational-imaging-resolution-and-noise",
     "thm:computational-imaging-resolution-and-noise"

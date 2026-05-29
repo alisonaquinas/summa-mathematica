@@ -14,6 +14,16 @@
       ]
     }
   ],
+  "examples": [
+    "ex:computational-imaging-regularization",
+    "ex:computational-imaging-regularization-boundary"
+  ],
+  "exercises": [
+    "exr:computational-imaging-regularization-model",
+    "exr:computational-imaging-regularization-computation",
+    "exr:computational-imaging-regularization-boundary",
+    "exr:computational-imaging-regularization-source-map"
+  ],
   "exports": [
     "def:computational-imaging-regularization",
     "thm:computational-imaging-regularization"

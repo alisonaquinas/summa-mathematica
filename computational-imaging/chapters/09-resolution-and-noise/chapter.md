@@ -13,109 +13,170 @@ exports:
 
 ## Question
 
-How to recognize the part of Computational Imaging where resolution and noise is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How should reconstruction quality be measured when sharper images can also be
+noisier or more biased?
 
 ## Learning Targets
 
-- Use point spread as a load-bearing idea, not just as vocabulary.
-- Use covariance as a load-bearing idea, not just as vocabulary.
-- Use task-based quality as a load-bearing idea, not just as vocabulary.
-- Build a worked example around point spread.
-- Explain when a problem involving resolution and noise should instead route to a prerequisite or continuation chapter.
+- Define local impulse response and point-spread behavior for a reconstruction
+  operator.
+- Propagate measurement covariance through a linearized reconstruction.
+- Explain the resolution-noise tradeoff caused by regularization.
+- Use task-based quality metrics for detection or estimation.
+- Avoid comparing images at unequal resolution.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/computational-imaging-source-notes.md` and the local source family
-under `sources/computational-imaging/` as the boundary map. It avoids copying restricted
-source prose.
+This chapter assumes linear operators, covariance matrices, regularization, and
+basic detection language. Its source ID is
+`computational-imaging-source-notes section-resolution-and-noise`.
 
-## Motivation
+## Opening Problem
 
-The point of this chapter is to stop treating resolution and noise as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is point spread, covariance, and task-based quality.
+Algorithm A produces a smooth low-noise image. Algorithm B produces sharper
+edges but visible noise. Which is better?
 
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of point spread.
-Third, use covariance and task-based quality to check whether the proposed argument is valid.
+There is no single answer. If the task is detecting a tiny low-contrast lesion,
+noise texture and local contrast matter. If the task is estimating a large
+region mean, variance may dominate. Computational imaging evaluates
+reconstruction quality relative to an operator and a task.
 
 ## Core Definitions
 
-> [!def] Resolution And Noise Core Object {#def:computational-imaging-resolution-and-noise}
-> The core object of this chapter is the structure that packages point spread, covariance, and task-based quality
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> [!def] Resolution And Noise Analysis {#def:computational-imaging-resolution-and-noise}
+> For an estimator `x_hat(y)`, local resolution describes how a small impulse or
+> perturbation in the true object changes the mean reconstructed image. Noise
+> describes the covariance of `x_hat(y)` induced by measurement randomness.
+> Task-based quality evaluates the resulting image distribution for a specified
+> detection or estimation task.
 
-> [!thm] Resolution And Noise Working Test {#thm:computational-imaging-resolution-and-noise}
-> A problem belongs in this chapter when its solution genuinely depends on
-> point spread, covariance, and task-based quality. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> [!thm] Fair Comparison Test {#thm:computational-imaging-resolution-and-noise}
+> Two reconstruction methods should not be compared by noise alone unless their
+> resolution, bias, and task are also controlled. Regularization can improve one
+> quality measure by degrading another.
 
-## Standard Workflow
+## Linear Estimator Case
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of point spread, covariance, and task-based quality is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+For a linear estimator
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+```text
+x_hat = B y,
+y = A x + e,
+E[e] = 0,
+Cov(e) = C_y,
+```
 
-## Worked Example
+the mean is
 
-> [!ex] First Routing Example {#ex:computational-imaging-resolution-and-noise}
-> Problem: Decide whether a sample task belongs to resolution and noise.
-> Setup: Compare the task against the targets point spread, covariance, and task-based quality.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where point spread is visible.
-> 4. Try one boundary case where covariance fails or must be strengthened.
-> Answer: The task belongs here exactly when point spread, covariance, and task-based quality control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+```text
+E[x_hat] = B A x.
+```
 
-## Proof And Computation Pattern
+The matrix `B A` is the resolution operator. Column `j` shows how an impulse in
+object coefficient `j` appears after reconstruction. For shift-invariant
+systems this becomes a point-spread function. For tomographic and penalized
+systems, resolution can vary spatially.
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to point spread, and then use covariance as the first test. If the test
-passes, continue to task-based quality. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+The covariance is
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to point spread, verify the
-condition attached to covariance, and report the conclusion with the assumptions
-still attached.
+```text
+Cov(x_hat) = B C_y B^T.
+```
+
+Even if measurement noise is independent, reconstructed pixels usually are not.
+
+## Penalized Least Squares Approximation
+
+For
+
+```text
+minimize_x  1/2 ||W^{1/2}(A x - y)||_2^2 + beta/2 ||C x||_2^2,
+```
+
+the linear estimator is
+
+```text
+B = (A^T W A + beta C^T C)^{-1} A^T W.
+```
+
+Thus
+
+```text
+resolution = B A,
+covariance = B Cov(y) B^T.
+```
+
+Increasing `beta` usually makes `B A` more blurred and reduces covariance. The
+exact effect depends on `A`, `W`, `C`, and location.
+
+## Worked Example: One-Dimensional Smoothing
+
+Let an estimator average neighboring pixels:
+
+```text
+x_hat_j = 1/4 y_{j-1} + 1/2 y_j + 1/4 y_{j+1}.
+```
+
+For an impulse at pixel `j`, the reconstructed impulse response is
+
+```text
+[1/4, 1/2, 1/4]
+```
+
+centered at `j`. If the measurement noise is independent with variance
+`sigma^2`, then
+
+```text
+Var(x_hat_j) =
+  (1/4)^2 sigma^2 + (1/2)^2 sigma^2 + (1/4)^2 sigma^2
+  = 3 sigma^2 / 8.
+```
+
+Smoothing reduced variance from `sigma^2` to `3 sigma^2 / 8`, but it also spread
+an impulse over three pixels.
+
+## Task-Based Quality
+
+A task-based metric starts with a question such as:
+
+- Is a lesion present?
+- What is the mean activity in a region?
+- Is a boundary displaced?
+- Can two nearby objects be separated?
+
+For a simple binary detection task with signal difference `s` and image
+covariance `K`, an idealized detectability index has the form
+
+```text
+d'^2 = s^T K^{-1} s
+```
+
+when the mean difference is `s` and covariance is shared. Real observer models
+may restrict channels or include anatomical variability. The point remains:
+quality is attached to a task, not only to pixel noise.
 
 ## Common Failure Modes
 
-- Treating point spread as a label without checking its hypotheses.
-- Using covariance in a setting where the required structure has not been built.
-- Forgetting that task-based quality may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
-
-## Worked Example Queue
-
-1. A minimal concrete example where point spread is visible by direct inspection.
-2. A proof or derivation where covariance supplies the decisive step.
-3. A boundary example where task-based quality forces a handoff or stronger hypothesis.
+- Comparing a high-resolution noisy reconstruction with a low-resolution smooth
+  one as if they estimate the same image.
+- Reporting standard deviation from one region while ignoring spatial
+  covariance.
+- Assuming a global point-spread function for a shift-varying system.
+- Optimizing for visual texture when the clinical or scientific task is
+  quantitative.
+- Treating bias as harmless because variance is low.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. For `x_hat = B y`, derive `E[x_hat]` and `Cov(x_hat)`.
+2. Compute the variance of the smoothing estimator
+   `x_hat_j = (y_{j-1}+y_j+y_{j+1})/3`.
+3. Explain why point-spread functions can vary across a CT image.
+4. Give one detection task and one estimation task for reconstructed images.
+5. State why matching resolution is necessary before comparing image noise.
 
 ## Source Notes
 
-- Primary index: `docs/computational-imaging-source-notes.md`.
-- Source cache family: `sources/computational-imaging/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+Primary source lane: `docs/computational-imaging-source-notes.md`, especially
+the spatial-resolution, mean/variance, and task-quality lanes. No restricted
+source prose is copied.

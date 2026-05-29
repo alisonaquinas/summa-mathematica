@@ -14,6 +14,16 @@
       ]
     }
   ],
+  "examples": [
+    "ex:computational-imaging-statistical-ct",
+    "ex:computational-imaging-statistical-ct-boundary"
+  ],
+  "exercises": [
+    "exr:computational-imaging-statistical-ct-model",
+    "exr:computational-imaging-statistical-ct-computation",
+    "exr:computational-imaging-statistical-ct-boundary",
+    "exr:computational-imaging-statistical-ct-source-map"
+  ],
   "exports": [
     "def:computational-imaging-statistical-ct",
     "thm:computational-imaging-statistical-ct"

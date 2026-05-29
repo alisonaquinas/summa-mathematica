@@ -14,6 +14,16 @@
       ]
     }
   ],
+  "examples": [
+    "ex:computational-imaging-imaging-models",
+    "ex:computational-imaging-imaging-models-boundary"
+  ],
+  "exercises": [
+    "exr:computational-imaging-imaging-models-model",
+    "exr:computational-imaging-imaging-models-computation",
+    "exr:computational-imaging-imaging-models-boundary",
+    "exr:computational-imaging-imaging-models-source-map"
+  ],
   "exports": [
     "def:computational-imaging-imaging-models",
     "thm:computational-imaging-imaging-models"

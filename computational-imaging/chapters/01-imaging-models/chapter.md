@@ -13,109 +13,199 @@ exports:
 
 ## Question
 
-How to recognize the part of Computational Imaging where imaging models is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How does an imaging problem become a mathematical inverse problem rather than a
+picture-processing task?
 
 ## Learning Targets
 
-- Use forward model as a load-bearing idea, not just as vocabulary.
-- Use system matrix as a load-bearing idea, not just as vocabulary.
-- Use noise model as a load-bearing idea, not just as vocabulary.
-- Build a worked example around forward model.
-- Explain when a problem involving imaging models should instead route to a prerequisite or continuation chapter.
+- Write a forward model as an operator equation before choosing a reconstruction
+  method.
+- Build a finite system matrix from pixels, rays, samples, or basis functions.
+- Match Gaussian, Poisson, and approximate weighted least-squares noise models to
+  the data actually measured.
+- Separate modeling error from reconstruction error.
+- Use the model to choose a workflow for deblurring, tomography, Fourier
+  sampling, or emission imaging.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/computational-imaging-source-notes.md` and the local source family
-under `sources/computational-imaging/` as the boundary map. It avoids copying restricted
-source prose.
+The chapter assumes linear algebra, discrete signals, basic probability, and the
+Fourier-transform conventions from the prerequisite books. The local source lane
+is `computational-imaging-source-notes section-imaging-models`; this chapter uses
+that lane as boundary evidence and gives a clean-room synthesis.
 
-## Motivation
+## Opening Problem
 
-The point of this chapter is to stop treating imaging models as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is forward model, system matrix, and noise model.
+A detector records the five numbers
 
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of forward model.
-Third, use system matrix and noise model to check whether the proposed argument is valid.
+```text
+y = [6.9, 8.1, 4.0, 1.8, 0.7].
+```
+
+One student says to sharpen the vector. A second says to solve a least-squares
+problem. A third says to first ask what generated the measurements. Only the
+third response is an imaging response. Without a forward model, there is no
+mathematical distinction between blur, missing angles, attenuation, detector
+gain, photon noise, or a wrong object class.
 
 ## Core Definitions
 
-> [!def] Imaging Models Core Object {#def:computational-imaging-imaging-models}
-> The core object of this chapter is the structure that packages forward model, system matrix, and noise model
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> [!def] Imaging Model {#def:computational-imaging-imaging-models}
+> An imaging model consists of an unknown object `x`, a measurement vector `y`,
+> a forward operator `A`, and a noise law for the discrepancy between `Ax` and
+> `y`. In a discretized model this is written
+>
+> ```text
+> y = A x + e
+> ```
+>
+> for additive noise, or `y_i ~ p_i(. ; [Ax]_i)` when the detector statistics
+> are not additive Gaussian. The system matrix entry `a_ij` measures how much
+> object coefficient `x_j` contributes to measurement `y_i`.
 
-> [!thm] Imaging Models Working Test {#thm:computational-imaging-imaging-models}
-> A problem belongs in this chapter when its solution genuinely depends on
-> forward model, system matrix, and noise model. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+The definition is deliberately operator-first. The same image array can stand
+for attenuation in CT, activity in emission tomography, spin density in MR, or a
+reflectance map in restoration. The symbol `x` is not enough. The physics enters
+through `A`; the statistics enter through the data term.
 
-## Standard Workflow
+> [!thm] Modeling Test {#thm:computational-imaging-imaging-models}
+> A reconstruction claim is well posed only after it specifies the object space,
+> measurement space, forward operator, noise model, and admissible constraints or
+> penalties. Changing any one of these changes the estimator.
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of forward model, system matrix, and noise model is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+## The Forward Operator
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+A forward model predicts measurements from an object. Common examples are:
 
-## Worked Example
+- Deblurring: `A = H`, where `H` is convolution by a point-spread function.
+- Parallel-beam CT: `[Ax]_{i,k}` approximates the line integral of attenuation
+  over ray `i` at angle `theta_k`.
+- MR sampling: `[Ax]_m = sum_j x_j exp(-2 pi i k_m dot r_j)` for sampled
+  spatial frequency `k_m`.
+- Emission tomography: `[Ax]_i` is the expected count at detector bin `i` after
+  sensitivity, attenuation, scatter, and blur corrections.
 
-> [!ex] First Routing Example {#ex:computational-imaging-imaging-models}
-> Problem: Decide whether a sample task belongs to imaging models.
-> Setup: Compare the task against the targets forward model, system matrix, and noise model.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where forward model is visible.
-> 4. Try one boundary case where system matrix fails or must be strengthened.
-> Answer: The task belongs here exactly when forward model, system matrix, and noise model control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+A nonexample is an image-quality slogan such as "recover the true edges." That
+is a goal, not a forward model. To become a model it must say which measurements
+would be observed from a proposed object.
 
-## Proof And Computation Pattern
+## System Matrices
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to forward model, and then use system matrix as the first test. If the test
-passes, continue to noise model. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+Discretization replaces an infinite-dimensional operator by a finite matrix.
+For a pixel basis `phi_j`, write
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to forward model, verify the
-condition attached to system matrix, and report the conclusion with the assumptions
-still attached.
+```text
+f(r) approx sum_j x_j phi_j(r).
+```
+
+For a line-integral scanner, the matrix entry is approximately the intersection
+length of ray `i` with pixel `j`. For a blur model, row `i` stores shifted kernel
+weights. For Fourier samples, row `m` stores complex exponentials evaluated at
+pixel centers.
+
+The matrix need not be formed explicitly. Many large reconstructions need only
+two routines:
+
+```text
+forward(x)      returns A x
+backproject(z)  returns A^* z
+```
+
+The adjoint is not optional. Gradient methods, normal equations, EM
+sensitivity terms, and resolution calculations all use the same backprojection
+logic.
+
+## Noise Models
+
+The noise model determines the data fidelity term.
+
+For additive white Gaussian noise with variance `sigma^2`,
+
+```text
+Phi(x) = (1 / (2 sigma^2)) ||A x - y||_2^2.
+```
+
+For independent Gaussian measurements with covariance `C`,
+
+```text
+Phi(x) = 1/2 (A x - y)^T C^{-1} (A x - y).
+```
+
+For transmission CT photon counts, the raw counts are closer to Poisson than to
+Gaussian. After logarithms one often uses a weighted least-squares approximation,
+where high-count rays receive larger weights than low-count rays. For emission
+tomography, the Poisson mean is usually modeled directly as `Ax + r`, with
+background/random contribution `r`.
+
+## Worked Example: Three-Pixel Deblur
+
+Let the object be `x = [x_1, x_2, x_3]^T` and let the detector blur adjacent
+pixels:
+
+```text
+A = [0.75 0.25 0.00
+     0.25 0.50 0.25
+     0.00 0.25 0.75],
+y = [3, 4, 5]^T.
+```
+
+With Gaussian noise, the unregularized estimate solves
+
+```text
+A^T A x = A^T y.
+```
+
+Here `A` is symmetric, so `A^T A = A^2`. A tempting sharp guess is
+`x = [2, 4, 6]^T`, but it fails the forward check:
+
+```text
+0.75(2) + 0.25(4) = 2.5
+```
+
+The first predicted measurement would be `2.5`, not `3`. Solving the linear
+system instead gives
+
+```text
+x = [2.6667, 4.0000, 5.3333]^T.
+```
+
+The model did useful work. It forced the distinction between a plausible sharp
+image and the object whose blurred prediction matches the measurements.
+
+## Reconstruction Workflow
+
+1. Choose the object representation: pixels, voxels, basis functions, or a
+   continuous model used only for analysis.
+2. Define `A` by measurement physics, not by the desired algorithm.
+3. Implement both `A x` and `A^* z`; test adjointness with
+   `<A x, z> = <x, A^* z>`.
+4. Choose the noise law and derive the data term.
+5. Add constraints or regularization only after the data model is clear.
+6. Validate with simulated data where the ground truth is known.
 
 ## Common Failure Modes
 
-- Treating forward model as a label without checking its hypotheses.
-- Using system matrix in a setting where the required structure has not been built.
-- Forgetting that noise model may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
-
-## Worked Example Queue
-
-1. A minimal concrete example where forward model is visible by direct inspection.
-2. A proof or derivation where system matrix supplies the decisive step.
-3. A boundary example where noise model forces a handoff or stronger hypothesis.
+- Treating a display image as the measured data.
+- Using unweighted least squares for photon-limited measurements without checking
+  the count regime.
+- Calling a transpose routine a backprojector without testing the adjoint.
+- Changing pixel size but not updating ray lengths, Fourier phases, or noise
+  weights.
+- Judging the model only by visual sharpness instead of data fit and uncertainty.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. For a two-pixel blur with kernel `[1/4, 1/2, 1/4]` and zero boundary
+   extension, write the `2 x 2` system matrix.
+2. Give one reason a Poisson model is natural for photon counts and one reason a
+   Gaussian approximation may still be used after preprocessing.
+3. State an adjointness test for a CT projector/backprojector pair.
+4. Build a forward model for missing Fourier samples using a mask `M` and a
+   discrete Fourier transform `F`.
+5. Explain why "make the image smoother" is not a forward model.
 
 ## Source Notes
 
-- Primary index: `docs/computational-imaging-source-notes.md`.
-- Source cache family: `sources/computational-imaging/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+Primary source lane: `docs/computational-imaging-source-notes.md`, especially
+the statistical image reconstruction and modality-specific reconstruction lanes.
+No restricted source prose is copied.

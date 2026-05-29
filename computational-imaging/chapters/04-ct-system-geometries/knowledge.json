@@ -14,6 +14,16 @@
       ]
     }
   ],
+  "examples": [
+    "ex:computational-imaging-ct-system-geometries",
+    "ex:computational-imaging-ct-system-geometries-boundary"
+  ],
+  "exercises": [
+    "exr:computational-imaging-ct-system-geometries-model",
+    "exr:computational-imaging-ct-system-geometries-computation",
+    "exr:computational-imaging-ct-system-geometries-boundary",
+    "exr:computational-imaging-ct-system-geometries-source-map"
+  ],
   "exports": [
     "def:computational-imaging-ct-system-geometries",
     "thm:computational-imaging-ct-system-geometries"

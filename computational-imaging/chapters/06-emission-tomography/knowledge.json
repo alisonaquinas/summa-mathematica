@@ -14,6 +14,16 @@
       ]
     }
   ],
+  "examples": [
+    "ex:computational-imaging-emission-tomography",
+    "ex:computational-imaging-emission-tomography-boundary"
+  ],
+  "exercises": [
+    "exr:computational-imaging-emission-tomography-model",
+    "exr:computational-imaging-emission-tomography-computation",
+    "exr:computational-imaging-emission-tomography-boundary",
+    "exr:computational-imaging-emission-tomography-source-map"
+  ],
   "exports": [
     "def:computational-imaging-emission-tomography",
     "thm:computational-imaging-emission-tomography"

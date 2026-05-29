@@ -13,109 +13,174 @@ exports:
 
 ## Question
 
-How to recognize the part of Computational Imaging where regularization is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How do we choose among the many images that fit noisy or incomplete imaging data?
 
 ## Learning Targets
 
-- Use quadratic penalties as a load-bearing idea, not just as vocabulary.
-- Use edge preserving penalties as a load-bearing idea, not just as vocabulary.
-- Use priors as a load-bearing idea, not just as vocabulary.
-- Build a worked example around quadratic penalties.
-- Explain when a problem involving regularization should instead route to a prerequisite or continuation chapter.
+- Write regularized reconstructions as data term plus penalty.
+- Compare quadratic, edge-preserving, total-variation, and prior-based penalties.
+- Explain bias-variance and resolution-noise tradeoffs.
+- Derive the normal equations for quadratic regularization.
+- Recognize when a penalty encodes a modeling assumption rather than a theorem.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/computational-imaging-source-notes.md` and the local source family
-under `sources/computational-imaging/` as the boundary map. It avoids copying restricted
-source prose.
+This chapter assumes linear inverse problems, statistical data terms, gradients,
+and convexity basics. Its source ID is
+`computational-imaging-source-notes section-regularization`.
 
-## Motivation
+## Opening Problem
 
-The point of this chapter is to stop treating regularization as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is quadratic penalties, edge preserving penalties, and priors.
+Sparse-view CT can have infinitely many images whose projections match the
+measured rays. Deblurring can have many high-frequency images that fit noisy
+data. Regularization supplies the missing selection rule:
 
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of quadratic penalties.
-Third, use edge preserving penalties and priors to check whether the proposed argument is valid.
+```text
+choose the image that fits the data and has acceptable structure.
+```
+
+The word acceptable must be encoded mathematically.
 
 ## Core Definitions
 
-> [!def] Regularization Core Object {#def:computational-imaging-regularization}
-> The core object of this chapter is the structure that packages quadratic penalties, edge preserving penalties, and priors
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> [!def] Imaging Regularization {#def:computational-imaging-regularization}
+> A regularized imaging estimate solves
+>
+> ```text
+> minimize_x  Phi(Ax, y) + beta R(x),
+> ```
+>
+> possibly with constraints such as `x >= 0`. The data term `Phi` comes from the
+> measurement model. The penalty `R` encodes preferred image structure. The
+> parameter `beta >= 0` controls the tradeoff.
 
-> [!thm] Regularization Working Test {#thm:computational-imaging-regularization}
-> A problem belongs in this chapter when its solution genuinely depends on
-> quadratic penalties, edge preserving penalties, and priors. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> [!thm] Regularization Interpretation Test {#thm:computational-imaging-regularization}
+> A penalty is justified only relative to an image class and a task. Increasing
+> regularization can reduce noise while increasing bias, lowering resolution, or
+> removing real features.
 
-## Standard Workflow
+## Quadratic Penalties
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of quadratic penalties, edge preserving penalties, and priors is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+A standard quadratic penalty is
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+```text
+R(x) = 1/2 ||C x||_2^2,
+```
 
-## Worked Example
+where `C` is often a finite-difference operator. With Gaussian data term
 
-> [!ex] First Routing Example {#ex:computational-imaging-regularization}
-> Problem: Decide whether a sample task belongs to regularization.
-> Setup: Compare the task against the targets quadratic penalties, edge preserving penalties, and priors.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where quadratic penalties is visible.
-> 4. Try one boundary case where edge preserving penalties fails or must be strengthened.
-> Answer: The task belongs here exactly when quadratic penalties, edge preserving penalties, and priors control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+```text
+Phi = 1/2 ||W^{1/2}(A x - y)||_2^2,
+```
 
-## Proof And Computation Pattern
+the objective has normal equations
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to quadratic penalties, and then use edge preserving penalties as the first test. If the test
-passes, continue to priors. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+```text
+(A^T W A + beta C^T C) x = A^T W y.
+```
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to quadratic penalties, verify the
-condition attached to edge preserving penalties, and report the conclusion with the assumptions
-still attached.
+Quadratic penalties are computationally convenient and smooth. They also blur
+edges because large jumps are penalized more than small ones in a purely
+parabolic way.
+
+## Edge-Preserving Penalties
+
+An edge-preserving penalty often has the form
+
+```text
+R(x) = sum_neighbors psi(x_j - x_k),
+```
+
+where `psi(t)` grows roughly quadratically near zero but less aggressively for
+large `|t|`. Examples include Huber-like and hyperbola-like potentials. Total
+variation uses `psi(t) = |t|` in a discrete gradient model.
+
+The intended effect is simple: suppress small noisy oscillations while not
+punishing strong edges as severely as a quadratic penalty would. The cost is
+harder optimization and possible staircasing or texture loss.
+
+## Priors And MAP Language
+
+If
+
+```text
+p(x) proportional to exp(-beta R(x)),
+```
+
+then minimizing
+
+```text
+-log p(y | x) + beta R(x)
+```
+
+is a maximum a posteriori estimate. This is useful language, but it should not
+be abused. A MAP estimate is one image, not a full uncertainty summary. Also,
+the chosen prior may be a practical regularizer rather than a faithful
+population model.
+
+## Worked Example: Tikhonov Deblurring
+
+Let `A` be a blur matrix, `y` noisy data, and use zeroth-order Tikhonov
+regularization:
+
+```text
+minimize_x  1/2 ||A x - y||_2^2 + beta/2 ||x||_2^2.
+```
+
+The gradient is
+
+```text
+A^T(Ax - y) + beta x.
+```
+
+Setting it to zero gives
+
+```text
+(A^T A + beta I) x = A^T y.
+```
+
+If `A` has small singular values, unregularized inversion divides by tiny
+numbers and amplifies noise. Tikhonov changes the singular-value filter from
+`1 / sigma` to
+
+```text
+sigma / (sigma^2 + beta).
+```
+
+Thus high-noise directions associated with small `sigma` are damped.
+
+## Choosing Beta
+
+There is no universally correct `beta`. Common strategies include:
+
+- discrepancy principles when the noise level is known;
+- cross-validation or held-out projections;
+- task-based tuning for detection or quantification;
+- matching spatial resolution across algorithms before comparing noise;
+- Bayesian hierarchical modeling when uncertainty in `beta` is part of the
+  problem.
+
+Visual sharpness alone is a weak criterion because it often rewards noise.
 
 ## Common Failure Modes
 
-- Treating quadratic penalties as a label without checking its hypotheses.
-- Using edge preserving penalties in a setting where the required structure has not been built.
-- Forgetting that priors may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
-
-## Worked Example Queue
-
-1. A minimal concrete example where quadratic penalties is visible by direct inspection.
-2. A proof or derivation where edge preserving penalties supplies the decisive step.
-3. A boundary example where priors forces a handoff or stronger hypothesis.
+- Using a smoothness penalty on an image whose important features are sparse
+  edges or small lesions.
+- Comparing two methods at unequal data fit.
+- Calling every penalty a prior without stating the implied probability model.
+- Increasing `beta` to hide a wrong system matrix.
+- Forgetting that nonnegativity is a constraint, not a smoothness prior.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Derive the normal equations for quadratic regularization with weighted data.
+2. Compare the effect of `||D x||_2^2` and `||D x||_1` on a one-dimensional step.
+3. Explain why an edge-preserving penalty can be nonquadratic but still convex.
+4. Give one task where oversmoothing is more harmful than visible noise.
+5. State the MAP interpretation of a penalty `R(x)`.
 
 ## Source Notes
 
-- Primary index: `docs/computational-imaging-source-notes.md`.
-- Source cache family: `sources/computational-imaging/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+Primary source lane: `docs/computational-imaging-source-notes.md`, especially
+the regularization, optimization, and resolution/noise lanes. No restricted
+source prose is copied.

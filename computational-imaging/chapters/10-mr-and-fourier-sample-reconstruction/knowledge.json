@@ -14,6 +14,16 @@
       ]
     }
   ],
+  "examples": [
+    "ex:computational-imaging-mr-and-fourier-sample-reconstruction",
+    "ex:computational-imaging-mr-and-fourier-sample-reconstruction-boundary"
+  ],
+  "exercises": [
+    "exr:computational-imaging-mr-and-fourier-sample-reconstruction-model",
+    "exr:computational-imaging-mr-and-fourier-sample-reconstruction-computation",
+    "exr:computational-imaging-mr-and-fourier-sample-reconstruction-boundary",
+    "exr:computational-imaging-mr-and-fourier-sample-reconstruction-source-map"
+  ],
   "exports": [
     "def:computational-imaging-mr-and-fourier-sample-reconstruction",
     "thm:computational-imaging-mr-and-fourier-sample-reconstruction"

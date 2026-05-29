@@ -14,6 +14,16 @@
       ]
     }
   ],
+  "examples": [
+    "ex:computational-imaging-fourier-slice-and-fbp",
+    "ex:computational-imaging-fourier-slice-and-fbp-boundary"
+  ],
+  "exercises": [
+    "exr:computational-imaging-fourier-slice-and-fbp-model",
+    "exr:computational-imaging-fourier-slice-and-fbp-computation",
+    "exr:computational-imaging-fourier-slice-and-fbp-boundary",
+    "exr:computational-imaging-fourier-slice-and-fbp-source-map"
+  ],
   "exports": [
     "def:computational-imaging-fourier-slice-and-fbp",
     "thm:computational-imaging-fourier-slice-and-fbp"

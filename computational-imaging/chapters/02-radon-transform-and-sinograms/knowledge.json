@@ -14,6 +14,16 @@
       ]
     }
   ],
+  "examples": [
+    "ex:computational-imaging-radon-transform-and-sinograms",
+    "ex:computational-imaging-radon-transform-and-sinograms-boundary"
+  ],
+  "exercises": [
+    "exr:computational-imaging-radon-transform-and-sinograms-model",
+    "exr:computational-imaging-radon-transform-and-sinograms-computation",
+    "exr:computational-imaging-radon-transform-and-sinograms-boundary",
+    "exr:computational-imaging-radon-transform-and-sinograms-source-map"
+  ],
   "exports": [
     "def:computational-imaging-radon-transform-and-sinograms",
     "thm:computational-imaging-radon-transform-and-sinograms"

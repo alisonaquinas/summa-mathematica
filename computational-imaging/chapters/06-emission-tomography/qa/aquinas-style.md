@@ -1,7 +1,8 @@
 # Aquinas Style QA: Emission Tomography
 
-- Status: first-pass generated draft.
+- Status: authored computational-imaging teaching draft.
 - Question present: yes.
-- Definitions and theorem anchors: present.
-- Worked example queue: present.
-- Chapter-specific next step: add source-specific worked Computational Imaging examples, proof routes, and exercise solutions.
+- Definitions and theorem anchors: preserved (def:computational-imaging-emission-tomography, thm:computational-imaging-emission-tomography).
+- Worked route present: yes; chapter.md now includes two-voxel EM update.
+- Exercises present: yes; sidecar includes model, computation, boundary, and source-map prompts.
+- Source posture: clean-room synthesis from indexed lanes; no restricted prose copied.

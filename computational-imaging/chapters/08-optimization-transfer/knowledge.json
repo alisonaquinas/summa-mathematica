@@ -14,6 +14,16 @@
       ]
     }
   ],
+  "examples": [
+    "ex:computational-imaging-optimization-transfer",
+    "ex:computational-imaging-optimization-transfer-boundary"
+  ],
+  "exercises": [
+    "exr:computational-imaging-optimization-transfer-model",
+    "exr:computational-imaging-optimization-transfer-computation",
+    "exr:computational-imaging-optimization-transfer-boundary",
+    "exr:computational-imaging-optimization-transfer-source-map"
+  ],
   "exports": [
     "def:computational-imaging-optimization-transfer",
     "thm:computational-imaging-optimization-transfer"

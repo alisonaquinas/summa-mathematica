@@ -2,15 +2,19 @@
 
 ## Indexed Sources
 
-- `docs/computational-imaging-source-notes.md`
-- `sources/computational-imaging/`
+- docs/computational-imaging-source-notes.md
+- sources/computational-imaging/
 
-## Draft Coverage
+## Authored Coverage
 
-- `geometry-statistics-optimization routing` maps to `docs/computational-imaging-source-notes.md` and `sources/computational-imaging/`.
-- `modality handoffs` maps to `docs/computational-imaging-source-notes.md` and `sources/computational-imaging/`.
-- `continuation map` maps to `docs/computational-imaging-source-notes.md` and `sources/computational-imaging/`.
+- geometry-statistics-optimization routing is developed through the chapter's operator-level model and worked route.
+- modality handoffs is connected to the reconstruction workflow and boundary tests.
+- continuation map is used to decide when the chapter's method applies and when to hand off.
+
+## Source Lane
+
+This chapter is supported by the durable topic lanes and neighboring-family routing lane described in docs/computational-imaging-source-notes.md.
 
 ## Rights Posture
 
-Use these indexed sources as boundary and planning evidence. Do not copy restricted source prose into the book. Replacement chapters must be clean-room synthesis or based on explicitly open/repo-derived material.
+Use the indexed sources as boundary and planning evidence. The chapter text is clean-room synthesis and does not copy restricted source prose or fabricate unavailable source caches.

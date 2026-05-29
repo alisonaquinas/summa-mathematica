@@ -2,15 +2,19 @@
 
 ## Indexed Sources
 
-- `docs/computational-imaging-source-notes.md`
-- `sources/computational-imaging/`
+- docs/computational-imaging-source-notes.md
+- sources/computational-imaging/
 
-## Draft Coverage
+## Authored Coverage
 
-- `point spread` maps to `docs/computational-imaging-source-notes.md` and `sources/computational-imaging/`.
-- `covariance` maps to `docs/computational-imaging-source-notes.md` and `sources/computational-imaging/`.
-- `task-based quality` maps to `docs/computational-imaging-source-notes.md` and `sources/computational-imaging/`.
+- point spread is developed through the chapter's operator-level model and worked route.
+- covariance is connected to the reconstruction workflow and boundary tests.
+- task-based quality is used to decide when the chapter's method applies and when to hand off.
+
+## Source Lane
+
+This chapter is supported by the spatial resolution, mean/variance analysis, and task-based quality lane described in docs/computational-imaging-source-notes.md.
 
 ## Rights Posture
 
-Use these indexed sources as boundary and planning evidence. Do not copy restricted source prose into the book. Replacement chapters must be clean-room synthesis or based on explicitly open/repo-derived material.
+Use the indexed sources as boundary and planning evidence. The chapter text is clean-room synthesis and does not copy restricted source prose or fabricate unavailable source caches.

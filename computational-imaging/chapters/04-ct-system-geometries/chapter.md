@@ -13,109 +13,154 @@ exports:
 
 ## Question
 
-How to recognize the part of Computational Imaging where ct system geometries is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How does scanner geometry change the forward operator before any reconstruction
+algorithm is chosen?
 
 ## Learning Targets
 
-- Use parallel beam as a load-bearing idea, not just as vocabulary.
-- Use fan beam as a load-bearing idea, not just as vocabulary.
-- Use cone beam as a load-bearing idea, not just as vocabulary.
-- Build a worked example around parallel beam.
-- Explain when a problem involving ct system geometries should instead route to a prerequisite or continuation chapter.
+- Distinguish parallel-beam, fan-beam, and cone-beam ray families.
+- Convert between source-detector parameters and object-space rays.
+- Explain why rebinning is a model change, not just a data-format change.
+- Identify when two-dimensional slice formulas fail for three-dimensional data.
+- Choose an operator/backprojector pair that matches the acquisition geometry.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/computational-imaging-source-notes.md` and the local source family
-under `sources/computational-imaging/` as the boundary map. It avoids copying restricted
-source prose.
+This chapter assumes the Radon-transform and FBP chapters. Its source ID is
+`computational-imaging-source-notes section-ct-system-geometries`.
 
-## Motivation
+## Opening Problem
 
-The point of this chapter is to stop treating ct system geometries as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is parallel beam, fan beam, and cone beam.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of parallel beam.
-Third, use fan beam and cone beam to check whether the proposed argument is valid.
+A reconstruction program expects projections indexed by `(theta, s)`, but the
+scanner records detector bin `u` from a rotating source at position `S(beta)`.
+Treating `u` as `s` is wrong. The data may still be line integrals, but the lines
+are indexed by source angle and detector position, not by parallel-beam normal
+and signed distance.
 
 ## Core Definitions
 
-> [!def] CT System Geometries Core Object {#def:computational-imaging-ct-system-geometries}
-> The core object of this chapter is the structure that packages parallel beam, fan beam, and cone beam
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> [!def] CT Geometry {#def:computational-imaging-ct-system-geometries}
+> A CT system geometry is a rule that maps acquisition coordinates to rays
+> through object space. Parallel-beam geometry indexes lines by `(theta, s)`.
+> Fan-beam geometry indexes rays by source angle and detector coordinate.
+> Cone-beam geometry indexes rays by a three-dimensional source position and a
+> two-dimensional detector coordinate.
 
-> [!thm] CT System Geometries Working Test {#thm:computational-imaging-ct-system-geometries}
-> A problem belongs in this chapter when its solution genuinely depends on
-> parallel beam, fan beam, and cone beam. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> [!thm] Geometry Consistency Test {#thm:computational-imaging-ct-system-geometries}
+> A projector, backprojector, filter, and statistical weight model must use the
+> same ray geometry. If the forward model uses fan-beam rays and the adjoint uses
+> parallel-beam rays, the reconstruction objective is not the one being solved.
 
-## Standard Workflow
+## Parallel-Beam Geometry
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of parallel beam, fan beam, and cone beam is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+Parallel-beam CT uses all lines with a common normal direction at each angle:
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+```text
+r dot n_theta = s,
+n_theta = (cos(theta), sin(theta)).
+```
 
-## Worked Example
+It is analytically clean because each projection is a set of parallel line
+integrals. The sinogram has axes `theta` and `s`, and FBP applies directly under
+the assumptions of the previous chapter.
 
-> [!ex] First Routing Example {#ex:computational-imaging-ct-system-geometries}
-> Problem: Decide whether a sample task belongs to ct system geometries.
-> Setup: Compare the task against the targets parallel beam, fan beam, and cone beam.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where parallel beam is visible.
-> 4. Try one boundary case where fan beam fails or must be strengthened.
-> Answer: The task belongs here exactly when parallel beam, fan beam, and cone beam control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+Parallel-beam geometry is often a mathematical idealization. Many scanners
+collect fan-beam or cone-beam data and then either reconstruct with a matching
+formula or rebin into approximate parallel-beam samples.
 
-## Proof And Computation Pattern
+## Fan-Beam Geometry
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to parallel beam, and then use fan beam as the first test. If the test
-passes, continue to cone beam. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+In fan-beam CT a point source rotates around the object. At source angle `beta`,
+each detector bin defines a ray from source point `S(beta)` to detector point
+`D(beta, u)`. The forward model is
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to parallel beam, verify the
-condition attached to fan beam, and report the conclusion with the assumptions
-still attached.
+```text
+y(beta, u) = integral over segment/ray S(beta) -> D(beta,u) of mu(r) dl.
+```
+
+A common two-dimensional parameter is fan angle `gamma`, the angle between the
+central ray and an off-center ray. The same object-space line can be described
+by parallel parameters
+
+```text
+theta = beta + gamma,
+s = R sin(gamma)
+```
+
+up to sign and convention, where `R` is source-to-isocenter distance. The
+important point is not the exact convention but the dependence: equal detector
+steps in fan angle are not automatically equal steps in parallel `s`.
+
+## Cone-Beam Geometry
+
+Cone-beam CT uses a two-dimensional detector and a three-dimensional cone of
+rays from each source position. A ray is indexed by
+
+```text
+S(beta) + t (D(beta, u, v) - S(beta)),  t >= 0.
+```
+
+Cone-beam data are not just stacked fan-beam slices unless the acquisition and
+object satisfy special assumptions. The vertical detector coordinate couples to
+three-dimensional structure. Approximate algorithms can work well in practice,
+but the model should state when it is exact, approximate, or heuristic.
+
+## Worked Example: Ray Matrix Entry
+
+Let a two-dimensional object be represented by square pixels. In fan-beam
+geometry, row `i` of `A` corresponds to a source-detector pair. For pixel `j`,
+
+```text
+a_ij approx length(ray_i intersect pixel_j).
+```
+
+The same row in cone-beam geometry for voxels uses intersection length through a
+voxel. A detector blur model could spread one physical ray across nearby bins,
+changing `A` from pure intersection lengths to a weighted mixture.
+
+The backprojector must distribute a residual `z_i` along the same ray with the
+same weights. If the projector uses Siddon-style intersection lengths but the
+backprojector paints unweighted pixels, the pair is not adjoint.
+
+## Rebinning Workflow
+
+Rebinning converts measured samples from one coordinate system into another.
+For fan-to-parallel rebinning:
+
+1. Map each fan sample `(beta, gamma)` to a parallel line `(theta, s)`.
+2. Interpolate the fan data onto a desired parallel grid.
+3. Carry the interpolation weights into the noise model when statistical
+   accuracy matters.
+4. Apply a parallel-beam reconstruction formula only after the mapped data cover
+   the needed angles and detector coordinates.
+
+Rebinning may introduce blur and correlated noise. It is useful, but it is not
+free.
 
 ## Common Failure Modes
 
-- Treating parallel beam as a label without checking its hypotheses.
-- Using fan beam in a setting where the required structure has not been built.
-- Forgetting that cone beam may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
-
-## Worked Example Queue
-
-1. A minimal concrete example where parallel beam is visible by direct inspection.
-2. A proof or derivation where fan beam supplies the decisive step.
-3. A boundary example where cone beam forces a handoff or stronger hypothesis.
+- Applying a two-dimensional FBP formula to cone-beam data without checking the
+  axial approximation.
+- Ignoring magnification: detector spacing and object-space spacing are not the
+  same in fan-beam geometry.
+- Using geometric weights in the projector but not in the backprojector.
+- Treating interpolation after rebinning as if it preserved independent noise.
+- Forgetting that helical, circular, and limited-angle trajectories have
+  different completeness properties.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Draw the ray family for parallel-beam and fan-beam CT and label the
+   acquisition parameters.
+2. Explain why a fan-beam detector bin is not usually a parallel-beam detector
+   coordinate.
+3. For a pixel basis, state the system-matrix entry for a ray-intersection
+   model.
+4. Give one reason cone-beam reconstruction is a three-dimensional problem.
+5. State an adjointness test for a fan-beam projector/backprojector pair.
 
 ## Source Notes
 
-- Primary index: `docs/computational-imaging-source-notes.md`.
-- Source cache family: `sources/computational-imaging/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+Primary source lane: `docs/computational-imaging-source-notes.md`, especially
+the CT geometry and scanner-system portions. No restricted source prose is
+copied.

@@ -13,109 +13,187 @@ exports:
 
 ## Question
 
-How to recognize the part of Computational Imaging where computational imaging synthesis is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How should a new computational-imaging problem be routed from physics to a
+working reconstruction workflow?
 
 ## Learning Targets
 
-- Use geometry-statistics-optimization routing as a load-bearing idea, not just as vocabulary.
-- Use modality handoffs as a load-bearing idea, not just as vocabulary.
-- Use continuation map as a load-bearing idea, not just as vocabulary.
-- Build a worked example around geometry-statistics-optimization routing.
-- Explain when a problem involving computational imaging synthesis should instead route to a prerequisite or continuation chapter.
+- Route a problem through geometry, statistics, regularization, optimization,
+  and quality analysis.
+- Choose handoffs among CT, emission tomography, MR/Fourier sampling, deblurring,
+  compressive sensing, Bayesian modeling, and learned reconstruction.
+- Write a complete reconstruction specification before implementing algorithms.
+- Identify which claims require simulation, phantom studies, or uncertainty
+  analysis.
+- Build a continuation map into adjacent books.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/computational-imaging-source-notes.md` and the local source family
-under `sources/computational-imaging/` as the boundary map. It avoids copying restricted
-source prose.
+This chapter synthesizes the previous computational-imaging chapters and assumes
+their notation. Its source ID is
+`computational-imaging-source-notes section-computational-imaging-synthesis`.
 
-## Motivation
+## Opening Problem
 
-The point of this chapter is to stop treating computational imaging synthesis as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is geometry-statistics-optimization routing, modality handoffs, and continuation map.
+A lab proposes a low-dose, sparse-angle scanner with a neural network
+reconstruction. The proposal says the network "removes streak artifacts." That
+is not yet a reconstruction specification. The missing questions are:
 
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of geometry-statistics-optimization routing.
-Third, use modality handoffs and continuation map to check whether the proposed argument is valid.
+- What rays or Fourier samples are measured?
+- What is the noise law?
+- What constraints or priors select among compatible images?
+- Does the algorithm enforce data consistency?
+- What task defines success?
+
+Computational imaging begins when those questions are made explicit.
 
 ## Core Definitions
 
-> [!def] Computational Imaging Synthesis Core Object {#def:computational-imaging-computational-imaging-synthesis}
-> The core object of this chapter is the structure that packages geometry-statistics-optimization routing, modality handoffs, and continuation map
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> [!def] Computational Imaging Route {#def:computational-imaging-computational-imaging-synthesis}
+> A complete computational-imaging route specifies the object model, acquisition
+> geometry, forward operator, noise model, reconstruction objective or estimator,
+> optimization method, and quality metric. The route is valid only for the
+> assumptions under which these pieces match.
 
-> [!thm] Computational Imaging Synthesis Working Test {#thm:computational-imaging-computational-imaging-synthesis}
-> A problem belongs in this chapter when its solution genuinely depends on
-> geometry-statistics-optimization routing, modality handoffs, and continuation map. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> [!thm] Handoff Test {#thm:computational-imaging-computational-imaging-synthesis}
+> When a problem changes its load-bearing structure, route it to the chapter or
+> neighboring book that owns that structure: geometry for ray/Fourier sampling,
+> statistics for likelihood and uncertainty, optimization for algorithms,
+> machine learning for training behavior, and computer vision for scene-level
+> interpretation.
 
-## Standard Workflow
+## The Reconstruction Specification
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of geometry-statistics-optimization routing, modality handoffs, and continuation map is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+A minimal specification should answer:
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+1. Object: What does `x` represent, and what constraints apply?
+2. Forward model: What is `A`, and how are `A x` and `A^* z` computed?
+3. Data: What are the measured values before preprocessing?
+4. Statistics: What is the likelihood or noise approximation?
+5. Regularization: What penalty, prior, denoiser, or learned model selects an
+   image?
+6. Solver: What algorithm is used, and what objective does it decrease?
+7. Validation: What phantoms, simulated data, real data, and task metrics are
+   used?
 
-## Worked Example
+If any line is missing, the result may still be useful engineering, but it is
+not yet a transparent mathematical reconstruction.
 
-> [!ex] First Routing Example {#ex:computational-imaging-computational-imaging-synthesis}
-> Problem: Decide whether a sample task belongs to computational imaging synthesis.
-> Setup: Compare the task against the targets geometry-statistics-optimization routing, modality handoffs, and continuation map.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where geometry-statistics-optimization routing is visible.
-> 4. Try one boundary case where modality handoffs fails or must be strengthened.
-> Answer: The task belongs here exactly when geometry-statistics-optimization routing, modality handoffs, and continuation map control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+## Modality Handoffs
 
-## Proof And Computation Pattern
+CT route:
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to geometry-statistics-optimization routing, and then use modality handoffs as the first test. If the test
-passes, continue to continuation map. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+```text
+attenuation -> line integrals/counts -> Radon or fan/cone geometry
+-> FBP, WLS, or penalized likelihood -> resolution/noise analysis
+```
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to geometry-statistics-optimization routing, verify the
-condition attached to modality handoffs, and report the conclusion with the assumptions
-still attached.
+Emission route:
 
-## Common Failure Modes
+```text
+activity -> detector-bin Poisson means -> EM or penalized likelihood
+-> sensitivity/background correction -> task-based quantification
+```
 
-- Treating geometry-statistics-optimization routing as a label without checking its hypotheses.
-- Using modality handoffs in a setting where the required structure has not been built.
-- Forgetting that continuation map may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+MR/Fourier route:
 
-## Worked Example Queue
+```text
+spin-density-like image -> k-space samples -> FFT, NUFFT, or regularized inverse
+-> data consistency and coil/trajectory corrections
+```
 
-1. A minimal concrete example where geometry-statistics-optimization routing is visible by direct inspection.
-2. A proof or derivation where modality handoffs supplies the decisive step.
-3. A boundary example where continuation map forces a handoff or stronger hypothesis.
+Restoration route:
+
+```text
+image -> blur/noise operator -> deconvolution or variational recovery
+-> boundary-condition and resolution checks
+```
+
+## Compressive Sensing And Variational Imaging
+
+Compressive sensing enters when the sampling operator is incomplete but the
+object is assumed sparse or compressible in a transform. A common route is
+
+```text
+minimize_x  1/2 ||A x - y||_2^2 + beta ||Psi x||_1,
+```
+
+or the constrained form
+
+```text
+minimize_x ||Psi x||_1 subject to ||A x - y||_2 <= epsilon.
+```
+
+Variational imaging is the broader calculus-of-variations language for choosing
+an image by minimizing data fit plus image energy, such as total variation,
+Huberized gradients, or higher-order smoothness. In both cases, the penalty is a
+modeling claim about images. The claim should be checked against the task.
+
+## Bayesian And Learned Reconstruction
+
+Bayesian reconstruction asks for a posterior distribution:
+
+```text
+p(x | y) proportional to p(y | x) p(x).
+```
+
+MAP reconstruction gives one optimizer. Posterior sampling or approximation
+gives uncertainty information, when computationally feasible.
+
+Learned reconstruction uses training data to replace or augment parts of this
+route. It may learn a prior, an unrolled optimizer, a denoiser, or a direct map.
+The scientific risk is hallucination or domain shift: output may look plausible
+while violating measurements or failing on new acquisition conditions. Data
+consistency and out-of-distribution validation are therefore part of the
+workflow, not optional polish.
+
+## Worked Route: Sparse-Angle Low-Dose CT
+
+1. Geometry: fan-beam rays with only a subset of angles.
+2. Data: raw photon counts with low-count Poisson variation.
+3. Forward model: `lambda_i(x) = I_i exp(-[A x]_i) + r_i`.
+4. Objective:
+
+   ```text
+   minimize_x L(x) + beta TV(x),  x >= 0.
+   ```
+
+5. Solver: a monotone or controlled first-order/proximal method using matched
+   projector and backprojector.
+6. Comparison: FBP is a baseline but not the assumed data model.
+7. Quality: compare lesion detectability or quantitative bias at matched
+   resolution/noise, not only visual streak reduction.
+
+This route exposes where a learned method could enter: as a TV replacement, a
+proximal denoiser, an unrolled solver, or postprocessing. Each choice has a
+different validation burden.
+
+## Continuation Map
+
+- Harmonic analysis: abstract Fourier/Radon theory and transform estimates.
+- Signal processing: sampling, filtering, stochastic signals, and detection
+  outside imaging geometry.
+- Numerical analysis: discretization, iterative solvers, conditioning, and
+  convergence proofs.
+- Probability/statistics: likelihood theory, Bayesian inference, and uncertainty
+  modeling independent of scanner geometry.
+- Machine learning: training objectives, generalization, learned priors, and
+  domain shift.
+- Computer vision: segmentation, registration, SLAM, and semantic scene
+  interpretation after reconstruction.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Write a complete reconstruction specification for deblurring a noisy
+   microscope image.
+2. Route a PET reconstruction problem through object, operator, likelihood,
+   regularization, solver, and quality metric.
+3. Explain where compressive sensing enters an undersampled MR problem.
+4. State the difference between MAP estimation and posterior uncertainty.
+5. Give one data-consistency test for a learned reconstruction.
 
 ## Source Notes
 
-- Primary index: `docs/computational-imaging-source-notes.md`.
-- Source cache family: `sources/computational-imaging/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+Primary source lane: `docs/computational-imaging-source-notes.md`, especially
+the durable topic lanes and neighboring-family routing notes. No restricted
+source prose is copied.

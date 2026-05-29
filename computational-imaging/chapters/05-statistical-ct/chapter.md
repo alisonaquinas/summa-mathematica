@@ -13,109 +13,157 @@ exports:
 
 ## Question
 
-How to recognize the part of Computational Imaging where statistical ct is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How do photon statistics change CT reconstruction from solving line integrals to
+estimating attenuation from noisy counts?
 
 ## Learning Targets
 
-- Use Poisson model as a load-bearing idea, not just as vocabulary.
-- Use likelihood as a load-bearing idea, not just as vocabulary.
-- Use weighted least squares as a load-bearing idea, not just as vocabulary.
-- Build a worked example around Poisson model.
-- Explain when a problem involving statistical ct should instead route to a prerequisite or continuation chapter.
+- Model transmission CT counts with a Poisson law.
+- Derive the log data and the weighted least-squares approximation.
+- Explain why low-count rays need different weights from high-count rays.
+- Write a penalized statistical CT objective.
+- Separate maximum likelihood, MAP, and quadratic approximations.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/computational-imaging-source-notes.md` and the local source family
-under `sources/computational-imaging/` as the boundary map. It avoids copying restricted
-source prose.
+This chapter assumes CT forward models, basic likelihood, and matrix calculus.
+Its source ID is `computational-imaging-source-notes section-statistical-ct`.
 
-## Motivation
+## Opening Problem
 
-The point of this chapter is to stop treating statistical ct as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is Poisson model, likelihood, and weighted least squares.
+Two rays have the same log measurement error. One ray received `100000` photons;
+the other received `25`. Should they receive the same least-squares weight?
 
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of Poisson model.
-Third, use likelihood and weighted least squares to check whether the proposed argument is valid.
+No. The high-count ray has much smaller relative counting noise. Statistical CT
+uses the data-generation model to assign the data term.
 
 ## Core Definitions
 
-> [!def] Statistical CT Core Object {#def:computational-imaging-statistical-ct}
-> The core object of this chapter is the structure that packages Poisson model, likelihood, and weighted least squares
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> [!def] Statistical CT Model {#def:computational-imaging-statistical-ct}
+> In a transmission CT model, incident photons `I_i` are attenuated according to
+>
+> ```text
+> lambda_i(x) = I_i exp(-[A x]_i) + r_i,
+> ```
+>
+> where `x` is attenuation, `A` maps attenuation to line integrals, and `r_i`
+> represents background such as scatter or electronic offsets. The measured
+> count `Y_i` is modeled as Poisson with mean `lambda_i(x)`.
 
-> [!thm] Statistical CT Working Test {#thm:computational-imaging-statistical-ct}
-> A problem belongs in this chapter when its solution genuinely depends on
-> Poisson model, likelihood, and weighted least squares. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> [!thm] Statistical Objective Test {#thm:computational-imaging-statistical-ct}
+> A CT data-fidelity term is statistically aligned with the measurement only if
+> its residual and weights come from the count model or from a justified
+> approximation to that model.
 
-## Standard Workflow
+## Likelihood
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of Poisson model, likelihood, and weighted least squares is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+For independent Poisson counts,
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+```text
+P(Y_i = y_i | x) =
+  exp(-lambda_i(x)) lambda_i(x)^{y_i} / y_i!.
+```
 
-## Worked Example
+Ignoring constants independent of `x`, the negative log-likelihood is
 
-> [!ex] First Routing Example {#ex:computational-imaging-statistical-ct}
-> Problem: Decide whether a sample task belongs to statistical ct.
-> Setup: Compare the task against the targets Poisson model, likelihood, and weighted least squares.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where Poisson model is visible.
-> 4. Try one boundary case where likelihood fails or must be strengthened.
-> Answer: The task belongs here exactly when Poisson model, likelihood, and weighted least squares control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+```text
+L(x) = sum_i lambda_i(x) - y_i log(lambda_i(x)).
+```
 
-## Proof And Computation Pattern
+This is nonlinear in `x` because the attenuation appears inside an exponential.
+It is also naturally constrained by `x >= 0` for attenuation.
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to Poisson model, and then use likelihood as the first test. If the test
-passes, continue to weighted least squares. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+## Log Transform And Weighted Least Squares
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to Poisson model, verify the
-condition attached to likelihood, and report the conclusion with the assumptions
-still attached.
+When background is negligible and counts are not too small, define
+
+```text
+l_i = -log(Y_i / I_i).
+```
+
+For high counts, `l_i` is approximately `[A x]_i` plus noise. A delta-method
+calculation gives variance roughly `1 / Y_i`, so the weight is proportional to
+`Y_i`. This leads to
+
+```text
+Phi(x) = 1/2 ||W^{1/2}(A x - l)||_2^2,
+W_ii approx Y_i.
+```
+
+This approximation is useful because it gives a quadratic data term. It can be
+bad when counts are zero, background is important, or beam-hardening and scatter
+dominate the model error.
+
+## Penalized Reconstruction
+
+Statistical CT usually solves
+
+```text
+minimize_x  L(x) + beta R(x)
+subject to x >= 0,
+```
+
+or the weighted least-squares version
+
+```text
+minimize_x  1/2 ||W^{1/2}(A x - l)||_2^2 + beta R(x).
+```
+
+Here `R` encodes prior structure such as smoothness or edge preservation.
+Increasing `beta` reduces variance but increases bias and resolution loss.
+
+## Worked Example: Two Rays, One Pixel
+
+Suppose one unknown attenuation `x` is measured by two rays of equal path length
+one. Incident counts are `I = [1000, 1000]` and measured counts are
+`Y = [800, 200]`. The log data are
+
+```text
+l_1 = -log(0.8)  approx 0.223,
+l_2 = -log(0.2)  approx 1.609.
+```
+
+The weighted least-squares estimate with weights `W = diag(800, 200)` is
+
+```text
+x_hat = (800 l_1 + 200 l_2) / (800 + 200)
+      approx 0.500.
+```
+
+The unweighted average is about `0.916`. The difference is not arbitrary: the
+high-count measurement is less noisy under the approximate model, so it has more
+influence.
+
+## Reconstruction Workflow
+
+1. Start with raw counts and incident-flux calibration.
+2. Decide whether to model counts directly or use log-transformed data.
+3. Include background, blank scans, and invalid counts explicitly.
+4. Build `A` from the acquisition geometry.
+5. Choose `R(x)` and `beta` based on the desired bias-variance tradeoff.
+6. Use an optimizer that respects nonnegativity and the selected data term.
 
 ## Common Failure Modes
 
-- Treating Poisson model as a label without checking its hypotheses.
-- Using likelihood in a setting where the required structure has not been built.
-- Forgetting that weighted least squares may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
-
-## Worked Example Queue
-
-1. A minimal concrete example where Poisson model is visible by direct inspection.
-2. A proof or derivation where likelihood supplies the decisive step.
-3. A boundary example where weighted least squares forces a handoff or stronger hypothesis.
+- Taking logs of zero counts without a stated correction.
+- Using equal weights after a log transform.
+- Treating scatter or beam hardening as random noise when it is model bias.
+- Comparing algorithms at different regularization strengths without matching
+  resolution or noise.
+- Reporting visual quality without checking the data fit under the count model.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Derive the negative log-likelihood for independent Poisson CT counts.
+2. Use the delta method to explain why log-count variance is approximately
+   inverse to the observed count.
+3. Compute the weighted average estimate for one pixel with
+   `Y = [900, 100]`, `I = [1000, 1000]`.
+4. State when weighted least squares is preferable to direct Poisson likelihood.
+5. Give one modeling error that increasing `beta` cannot fix.
 
 ## Source Notes
 
-- Primary index: `docs/computational-imaging-source-notes.md`.
-- Source cache family: `sources/computational-imaging/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+Primary source lane: `docs/computational-imaging-source-notes.md`, especially
+the statistical image reconstruction and transmission CT lanes. No restricted
+source prose is copied.

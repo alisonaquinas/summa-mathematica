@@ -1,12 +1,17 @@
 [
   {
-    "id": "exr:commutative-algebra-integral-extensions-definition",
-    "prompt": "Write the central definition needed for Integral Extensions and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
+    "id": "exr:06-integral-extensions-1",
+    "prompt": "Show that $\\sqrt2$ is integral over $\\mathbb Z$.",
+    "solution": "It satisfies $T^2-2=0$."
   },
   {
-    "id": "exr:commutative-algebra-integral-extensions-routing",
-    "prompt": "Give one problem that belongs in Integral Extensions and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
+    "id": "exr:06-integral-extensions-2",
+    "prompt": "Why is $1/2$ not integral over $\\mathbb Z$?",
+    "solution": "A rational number integral over $\\mathbb Z$ must be an integer."
+  },
+  {
+    "id": "exr:06-integral-extensions-3",
+    "prompt": "Find the prime above $(2)$ in $\\mathbb Z[i]$.",
+    "solution": "Modulo $2$, $T^2+1=(T+1)^2$, giving $(2,i+1)$."
   }
 ]

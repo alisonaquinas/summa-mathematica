@@ -9,113 +9,129 @@ exports:
   - thm:cryptography-protocol-hygiene
 ---
 
-<!-- markdownlint-disable MD028 -->
+<!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How to recognize the part of Cryptography where protocol hygiene is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How do replay protection, context binding, and TLS-style orientation prevent
+secure primitives from becoming insecure protocols?
 
-## Learning Targets
+## Objections
 
-- Use replay as a load-bearing idea, not just as vocabulary.
-- Use context binding as a load-bearing idea, not just as vocabulary.
-- Use TLS orientation as a load-bearing idea, not just as vocabulary.
-- Build a worked example around replay.
-- Explain when a problem involving protocol hygiene should instead route to a prerequisite or continuation chapter.
+One objection says strong primitives imply strong protocols. Another says
+replay is an application bug, not cryptography. A third says TLS is too large to
+inform a first protocol-hygiene chapter.
 
-## Prerequisites
+## On The Contrary
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/cryptography-source-notes.md` and the local source family
-under `sources/cryptography/` as the boundary map. It avoids copying restricted
-source prose.
+Protocols compose primitives across time, roles, identities, versions, and
+error paths. Hygiene is the discipline of binding those dimensions before an
+attacker binds them differently.
 
-## Motivation
-
-The point of this chapter is to stop treating protocol hygiene as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is replay, context binding, and TLS orientation.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of replay.
-Third, use context binding and TLS orientation to check whether the proposed argument is valid.
-
-## Core Definitions
+## Main Answer
 
 > [!def] Protocol Hygiene Core Object {#def:cryptography-protocol-hygiene}
-> The core object of this chapter is the structure that packages replay, context binding, and TLS orientation
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> Protocol hygiene is the set of structural checks that preserve cryptographic
+> meaning across a transcript: freshness, role separation, algorithm binding,
+> identity binding, replay protection, downgrade resistance, and uniform error
+> handling.
 
 > [!thm] Protocol Hygiene Working Test {#thm:cryptography-protocol-hygiene}
-> A problem belongs in this chapter when its solution genuinely depends on
-> replay, context binding, and TLS orientation. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> A protocol message is not safe merely because it is encrypted, MACed, or
+> signed; it must also be bound to the session, role, algorithm suite, and
+> freshness state in which it will be accepted.
+> [!proof]
+> A valid primitive output can be moved unless verification includes the context
+> that makes it meaningful. A MAC over `pay 100` does not say who pays, which
+> session is active, whether the message is old, or which direction it belongs
+> to. Adding those fields to the transcript and tag inputs changes replay and
+> reflection from accepted messages into invalid ones.
 
-## Standard Workflow
+Replay attacks reuse old valid data. If a transfer command has a valid MAC but
+no nonce, counter, timestamp window, or session identifier, the receiver may
+process it twice. The attacker did not forge the MAC. The protocol failed to
+state freshness.
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of replay, context binding, and TLS orientation is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+Context binding prevents cross-protocol and cross-role substitution. A key
+derived for `client write` should not also serve `server write`; a signature for
+software update metadata should not verify as a payment approval; a ciphertext
+for one database column should not move to another. Labels, transcript hashes,
+role tags, and associated data are the usual tools.
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+TLS is useful as orientation because it makes these concerns visible. A modern
+handshake negotiates algorithms, authenticates one or both peers, derives
+traffic secrets from transcript context, separates read and write keys, and
+protects records with AEAD. The lesson is not to reimplement TLS. The lesson is
+to notice how many bindings are needed before application data is trusted.
 
-## Worked Example
+> [!example] Replay Without Freshness {#ex:cryptography-protocol-hygiene}
+> **Problem.** A server accepts `(message, tag)` where `tag=MAC_K(message)`.
+> The message is `transfer 100 to Bob`. What can an attacker do?
+>
+> **Setup.** The channel allows recording and resending packets.
+>
+> **Steps.**
+>
+> 1. Attacker records one valid pair.
+> 2. Attacker resends the exact same pair later.
+> 3. The MAC verifies because the bytes are unchanged.
+> 4. If the server has no replay state, it processes the command again.
+>
+> **Answer.** The attacker replays a valid command without forging a tag.
+>
+> **Check.** Add a sequence number or unique transaction id inside the MACed
+> data and reject repeats.
 
-> [!ex] First Routing Example {#ex:cryptography-protocol-hygiene}
-> Problem: Decide whether a sample task belongs to protocol hygiene.
-> Setup: Compare the task against the targets replay, context binding, and TLS orientation.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where replay is visible.
-> 4. Try one boundary case where context binding fails or must be strengthened.
-> Answer: The task belongs here exactly when replay, context binding, and TLS orientation control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+> [!example] Role Separation {#ex:cryptography-context-binding}
+> **Problem.** A protocol derives one key `K` and uses it for both directions.
+> Why derive `K_client` and `K_server` instead?
+>
+> **Setup.** Messages may be reflected by an active attacker.
+>
+> **Steps.**
+>
+> 1. With one key, a valid client-format tag may be checked in the server
+>    direction unless other fields prevent it.
+> 2. Derive `K_client = KDF(secret, "client write")`.
+> 3. Derive `K_server = KDF(secret, "server write")`.
+> 4. Reflected messages verify under the wrong key and fail.
+>
+> **Answer.** Direction labels bind messages to roles.
+>
+> **Check.** The labels must be fixed, unambiguous, and transcript-bound.
 
-## Proof And Computation Pattern
+## Working Method
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to replay, and then use context binding as the first test. If the test
-passes, continue to TLS orientation. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
-
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to replay, verify the
-condition attached to context binding, and report the conclusion with the assumptions
-still attached.
+1. Draw the transcript in order.
+2. Mark identities, roles, algorithms, nonces, counters, and session ids.
+3. Decide which fields must be signed, MACed, used in KDF input, or placed in
+   AEAD associated data.
+4. Define replay state and rejection behavior.
+5. Prefer standard protocols when the problem is standard.
 
 ## Common Failure Modes
 
-- Treating replay as a label without checking its hypotheses.
-- Using context binding in a setting where the required structure has not been built.
-- Forgetting that TLS orientation may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
-
-## Worked Example Queue
-
-1. A minimal concrete example where replay is visible by direct inspection.
-2. A proof or derivation where context binding supplies the decisive step.
-3. A boundary example where TLS orientation forces a handoff or stronger hypothesis.
+- Replaying valid authenticated messages.
+- Negotiating algorithms without authenticating the negotiation transcript.
+- Using the same key for multiple roles or protocols.
+- Accepting unauthenticated public keys during active key exchange.
+- Leaking secrets through detailed failure alerts or timing.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Add replay protection to a MACed payment command.
+2. Give two fields that should enter a transcript hash.
+3. Explain why downgrade resistance requires authenticating negotiation.
+4. State why TLS should usually be used rather than replaced.
+5. Design labels for client-to-server and server-to-client traffic keys.
+
+## Replies
+
+To the first objection: primitives do not know protocol roles unless told. To
+the second: replay is exactly a failure of freshness in the verified data. To
+the third: TLS is a map of problems to respect, not a chapter to reproduce.
 
 ## Source Notes
 
-- Primary index: `docs/cryptography-source-notes.md`.
-- Source cache family: `sources/cryptography/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+This chapter uses the cryptography source map for replay, context binding, and
+TLS orientation. It uses clean-room protocol examples.

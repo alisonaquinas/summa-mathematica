@@ -1,12 +1,45 @@
-[
-  {
-    "id": "exr:cryptography-digital-signatures-definition",
-    "prompt": "Write the central definition needed for Digital Signatures and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:cryptography-digital-signatures-routing",
-    "prompt": "Give one problem that belongs in Digital Signatures and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "routine",
+      "anchor": "exr:08-digital-signatures-1",
+      "difficulty": "routine",
+      "prompt": "State the EUF-CMA game for signatures.",
+      "originality_signature": "08-digital-signatures-1-cryptography-clean-room",
+      "solution_anchor": "sol:08-digital-signatures-1"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:08-digital-signatures-2",
+      "difficulty": "medium",
+      "prompt": "Solve 7x=5 mod 19.",
+      "originality_signature": "08-digital-signatures-2-cryptography-clean-room",
+      "solution_anchor": "sol:08-digital-signatures-2"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:08-digital-signatures-3",
+      "difficulty": "challenge",
+      "prompt": "List four checks in certificate validation.",
+      "originality_signature": "08-digital-signatures-3-cryptography-clean-room",
+      "solution_anchor": "sol:08-digital-signatures-3"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:08-digital-signatures-1",
+      "exercise_anchor": "exr:08-digital-signatures-1",
+      "solution": "Solution should use the chapter definitions, visible hypotheses, and the concrete computation or caveat named in the prompt."
+    },
+    {
+      "anchor": "sol:08-digital-signatures-2",
+      "exercise_anchor": "exr:08-digital-signatures-2",
+      "solution": "Solution should use the chapter definitions, visible hypotheses, and the concrete computation or caveat named in the prompt."
+    },
+    {
+      "anchor": "sol:08-digital-signatures-3",
+      "exercise_anchor": "exr:08-digital-signatures-3",
+      "solution": "Solution should use the chapter definitions, visible hypotheses, and the concrete computation or caveat named in the prompt."
+    }
+  ]
+}

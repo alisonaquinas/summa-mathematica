@@ -5,12 +5,12 @@
 - `docs/cryptography-source-notes.md`
 - `sources/cryptography/`
 
-## Draft Coverage
+## Clean-Room Coverage
 
-- `perfect secrecy` maps to `docs/cryptography-source-notes.md` and `sources/cryptography/`.
-- `PRGs` maps to `docs/cryptography-source-notes.md` and `sources/cryptography/`.
-- `stream ciphers` maps to `docs/cryptography-source-notes.md` and `sources/cryptography/`.
+- `perfect secrecy` is covered by chapter prose, examples, and exercises as clean-room synthesis from the indexed source lane.
+- `PRGs` is covered by chapter prose, examples, and exercises as clean-room synthesis from the indexed source lane.
+- `stream ciphers` is covered by chapter prose, examples, and exercises as clean-room synthesis from the indexed source lane.
 
 ## Rights Posture
 
-Use these indexed sources as boundary and planning evidence. Do not copy restricted source prose into the book. Replacement chapters must be clean-room synthesis or based on explicitly open/repo-derived material.
+Indexed sources are boundary and planning evidence only. Chapter prose, computations, examples, and exercises are original clean-room teaching material and do not copy restricted source prose.

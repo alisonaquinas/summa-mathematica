@@ -1,12 +1,45 @@
-[
-  {
-    "id": "exr:cryptography-hashes-and-macs-definition",
-    "prompt": "Write the central definition needed for Hashes And MACs and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:cryptography-hashes-and-macs-routing",
-    "prompt": "Give one problem that belongs in Hashes And MACs and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "routine",
+      "anchor": "exr:04-hashes-and-macs-1",
+      "difficulty": "routine",
+      "prompt": "Distinguish preimage, second-preimage, and collision resistance.",
+      "originality_signature": "04-hashes-and-macs-1-cryptography-clean-room",
+      "solution_anchor": "sol:04-hashes-and-macs-1"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:04-hashes-and-macs-2",
+      "difficulty": "medium",
+      "prompt": "Count universal-hash collisions over Z_11 for x=2 and y=7.",
+      "originality_signature": "04-hashes-and-macs-2-cryptography-clean-room",
+      "solution_anchor": "sol:04-hashes-and-macs-2"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:04-hashes-and-macs-3",
+      "difficulty": "challenge",
+      "prompt": "State the EUF-CMA winning condition for a MAC.",
+      "originality_signature": "04-hashes-and-macs-3-cryptography-clean-room",
+      "solution_anchor": "sol:04-hashes-and-macs-3"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:04-hashes-and-macs-1",
+      "exercise_anchor": "exr:04-hashes-and-macs-1",
+      "solution": "Solution should use the chapter definitions, visible hypotheses, and the concrete computation or caveat named in the prompt."
+    },
+    {
+      "anchor": "sol:04-hashes-and-macs-2",
+      "exercise_anchor": "exr:04-hashes-and-macs-2",
+      "solution": "Solution should use the chapter definitions, visible hypotheses, and the concrete computation or caveat named in the prompt."
+    },
+    {
+      "anchor": "sol:04-hashes-and-macs-3",
+      "exercise_anchor": "exr:04-hashes-and-macs-3",
+      "solution": "Solution should use the chapter definitions, visible hypotheses, and the concrete computation or caveat named in the prompt."
+    }
+  ]
+}

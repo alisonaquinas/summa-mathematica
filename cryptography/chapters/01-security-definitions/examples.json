@@ -1,14 +1,26 @@
 [
   {
     "id": "ex:cryptography-security-definitions",
-    "problem": "Classify a starter task for Security Definitions.",
-    "setup": "The task mentions threat models, games, reductions.",
+    "problem": "Show why the one-time pad has zero distinguishing advantage in the eavesdropping game.",
+    "setup": "One-bit encryption uses c=m xor k with uniform one-use k.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "If m=0, c=k, so Pr[c=0]=1/2.",
+      "If m=1, c=1 xor k, so Pr[c=0]=1/2.",
+      "The ciphertext distribution is identical for both messages."
     ],
-    "answer": "The task belongs in Security Definitions when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "Every adversary has advantage 0 in this eavesdropping game.",
+    "check": "The threat model includes uniform one-use key and no oracle access."
+  },
+  {
+    "id": "ex:cryptography-security-definitions-reduction",
+    "problem": "Describe a reduction from stream-cipher distinguishing to PRG distinguishing.",
+    "setup": "Encryption is c=m_b xor s, where s is either PRG output or uniform.",
+    "steps": [
+      "Use the adversary inside a distinguisher B.",
+      "If s=G(k), the adversary sees the real stream cipher.",
+      "If s is uniform and one-use, the adversary sees a one-time pad."
+    ],
+    "answer": "Any advantage transfers to the PRG distinguisher, subject to simulation limits.",
+    "check": "The reduction must state nonce or single-use boundaries."
   }
 ]

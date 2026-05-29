@@ -1,16 +1,17 @@
 # Source Map: Commutative Algebra Synthesis
 
-## Indexed Sources
+## Source IDs
 
-- `docs/commutative-algebra-source-notes.md`
-- `sources/commutative-algebra/`
+- `commutative-algebra-source-notes section-commutative-algebra-synthesis`
 
-## Draft Coverage
+## Coverage
 
-- `local-to-global routing` maps to `docs/commutative-algebra-source-notes.md` and `sources/commutative-algebra/`.
-- `algebra-geometry bridge` maps to `docs/commutative-algebra-source-notes.md` and `sources/commutative-algebra/`.
-- `continuation map` maps to `docs/commutative-algebra-source-notes.md` and `sources/commutative-algebra/`.
+- `local-to-global routing`: covered by definition, worked example, failure mode, and exercise.
+- `algebra-geometry bridge`: covered by definition, worked example, failure mode, and exercise.
+- `continuation map`: covered by definition, worked example, failure mode, and exercise.
 
-## Rights Posture
+## Clean-Room Note
 
-Use these indexed sources as boundary and planning evidence. Do not copy restricted source prose into the book. Replacement chapters must be clean-room synthesis or based on explicitly open/repo-derived material.
+The source ID is used as a topic boundary for this chapter. Examples and prose
+are clean-room computations and explanations; restricted source caches were not
+fabricated, copied, or paraphrased.

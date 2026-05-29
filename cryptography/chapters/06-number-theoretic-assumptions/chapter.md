@@ -9,113 +9,134 @@ exports:
   - thm:cryptography-number-theoretic-assumptions
 ---
 
-<!-- markdownlint-disable MD028 -->
+<!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How to recognize the part of Cryptography where number theoretic assumptions is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+What number-theoretic work is actually being assumed when cryptography invokes
+RSA, discrete logarithms, or elliptic curves?
 
-## Learning Targets
+## Objections
 
-- Use RSA as a load-bearing idea, not just as vocabulary.
-- Use discrete logarithm as a load-bearing idea, not just as vocabulary.
-- Use elliptic curves as a load-bearing idea, not just as vocabulary.
-- Build a worked example around RSA.
-- Explain when a problem involving number theoretic assumptions should instead route to a prerequisite or continuation chapter.
+One objection says public-key cryptography is just large-number arithmetic.
+Another says factoring, RSA inversion, and discrete logarithms are the same
+kind of hardness. A third says elliptic curves are only a smaller-key version
+of finite-field groups.
 
-## Prerequisites
+## On The Contrary
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/cryptography-source-notes.md` and the local source family
-under `sources/cryptography/` as the boundary map. It avoids copying restricted
-source prose.
+Public-key systems use easy group operations together with selected inverse
+problems believed to be hard at the chosen parameters. The assumption is not
+"modular arithmetic is hard"; the assumption names a specific task.
 
-## Motivation
-
-The point of this chapter is to stop treating number theoretic assumptions as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is RSA, discrete logarithm, and elliptic curves.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of RSA.
-Third, use discrete logarithm and elliptic curves to check whether the proposed argument is valid.
-
-## Core Definitions
+## Main Answer
 
 > [!def] Number Theoretic Assumptions Core Object {#def:cryptography-number-theoretic-assumptions}
-> The core object of this chapter is the structure that packages RSA, discrete logarithm, and elliptic curves
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> A number-theoretic cryptographic assumption specifies a public algebraic
+> setting, an efficiently computable forward map, a hidden witness, and an
+> inverse or distinguishing task believed infeasible for bounded attackers.
 
 > [!thm] Number Theoretic Assumptions Working Test {#thm:cryptography-number-theoretic-assumptions}
-> A problem belongs in this chapter when its solution genuinely depends on
-> RSA, discrete logarithm, and elliptic curves. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> A public-key construction must state which problem carries security:
+> factoring, RSA inversion, computational Diffie-Hellman, decisional
+> Diffie-Hellman, finite-field discrete logarithm, or elliptic-curve discrete
+> logarithm.
+> [!proof]
+> These tasks reduce to and from each other only under specific conditions, not
+> by vocabulary. Knowing an RSA modulus factors gives the private exponent, but
+> the RSA assumption is normally phrased as inverting `x -> x^e mod N` on random
+> inputs. Diffie-Hellman assumptions concern group exponentiation and may hold
+> or fail differently in different groups.
 
-## Standard Workflow
+RSA arithmetic starts with primes `p,q`, modulus `N=pq`, and totient
+`phi(N)=(p-1)(q-1)`. Pick public exponent `e` with `gcd(e,phi(N))=1`; the
+secret exponent `d` satisfies `ed=1 mod phi(N)`. Then
+`(m^e)^d = m mod N` for messages in the correct domain. Real RSA encryption and
+signatures require padding transforms; textbook `m^e mod N` is deterministic
+and structurally unsafe.
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of RSA, discrete logarithm, and elliptic curves is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+A tiny RSA computation makes the inverse relation visible. Let `p=5`, `q=11`,
+so `N=55` and `phi(N)=40`. Pick `e=3`; solve `3d=1 mod 40`, giving `d=27`
+because `81=1 mod 40`. Encrypt `m=7`: `7^3=343=13 mod 55`. Decrypt:
+`13^27 mod 55 = 7`. This toy modulus is not secure, but the arithmetic is the
+same.
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+Discrete-log systems use a cyclic group with generator `g`. The forward map is
+`a -> g^a`. Diffie-Hellman publishes `g^a` and `g^b`; both parties compute
+`g^(ab)`. The computational Diffie-Hellman problem asks for `g^(ab)` from
+`g,g^a,g^b`. The decisional version asks whether a supplied element is `g^(ab)`
+or random.
 
-## Worked Example
+Elliptic-curve systems replace multiplication powers by point multiples. A
+public point is `A=aG`. The hard problem is recovering `a` from `G` and `A`.
+The group law is not ordinary coordinate-wise addition; points must satisfy a
+curve equation and special formulas define addition. Parameter validation,
+subgroup checks, and constant-time scalar multiplication are security-critical.
 
-> [!ex] First Routing Example {#ex:cryptography-number-theoretic-assumptions}
-> Problem: Decide whether a sample task belongs to number theoretic assumptions.
-> Setup: Compare the task against the targets RSA, discrete logarithm, and elliptic curves.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where RSA is visible.
-> 4. Try one boundary case where discrete logarithm fails or must be strengthened.
-> Answer: The task belongs here exactly when RSA, discrete logarithm, and elliptic curves control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+> [!example] RSA Toy Key {#ex:cryptography-number-theoretic-assumptions}
+> **Problem.** Build a toy RSA key from `p=5`, `q=11`, and `e=3`.
+>
+> **Setup.** Compute `N`, `phi(N)`, and `d`.
+>
+> **Steps.**
+>
+> 1. `N=5*11=55`.
+> 2. `phi(N)=4*10=40`.
+> 3. Solve `3d=1 mod 40`; `d=27`.
+> 4. Check `3*27=81=1 mod 40`.
+>
+> **Answer.** Public key is `(N,e)=(55,3)` and secret exponent is `27`.
+>
+> **Check.** The numbers are intentionally tiny and insecure.
 
-## Proof And Computation Pattern
+> [!example] Diffie-Hellman Toy Shared Key {#ex:cryptography-dh-toy}
+> **Problem.** In `Z_23^*`, let `g=5`, `a=6`, and `b=15`. Compute public values
+> and the shared key.
+>
+> **Setup.** Use modular exponentiation.
+>
+> **Steps.**
+>
+> 1. `5^6 mod 23 = 8`, so Alice sends `8`.
+> 2. `5^15 mod 23 = 19`, so Bob sends `19`.
+> 3. Alice computes `19^6 mod 23 = 2`.
+> 4. Bob computes `8^15 mod 23 = 2`.
+>
+> **Answer.** The shared group element is `2`.
+>
+> **Check.** Both computations equal `g^(ab) mod 23`.
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to RSA, and then use discrete logarithm as the first test. If the test
-passes, continue to elliptic curves. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+## Working Method
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to RSA, verify the
-condition attached to discrete logarithm, and report the conclusion with the assumptions
-still attached.
+1. Identify the algebraic setting and group order.
+2. State the easy forward operation.
+3. State the hard inverse or distinguishing task.
+4. Check parameter size, subgroup, padding, and domain restrictions.
+5. Separate educational toy computations from deployable parameters.
 
 ## Common Failure Modes
 
-- Treating RSA as a label without checking its hypotheses.
-- Using discrete logarithm in a setting where the required structure has not been built.
-- Forgetting that elliptic curves may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
-
-## Worked Example Queue
-
-1. A minimal concrete example where RSA is visible by direct inspection.
-2. A proof or derivation where discrete logarithm supplies the decisive step.
-3. A boundary example where elliptic curves forces a handoff or stronger hypothesis.
+- Using textbook RSA without randomized padding or hashing.
+- Confusing factoring hardness with every RSA security claim.
+- Running Diffie-Hellman in a group with small subgroups and no validation.
+- Reusing private exponents across contexts without protocol analysis.
+- Treating elliptic-curve point parsing as harmless input handling.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. For `p=7`, `q=13`, and `e=5`, compute `N`, `phi(N)`, and `d`.
+2. In `Z_17^*`, compute `3^5 mod 17` and `3^9 mod 17`.
+3. State CDH and DDH as separate tasks.
+4. Explain why textbook RSA encryption is deterministic.
+5. Name two checks needed before accepting an elliptic-curve public key.
+
+## Replies
+
+To the first objection: the arithmetic is easy in the forward direction by
+design. To the second: assumptions must name exact tasks. To the third: elliptic
+curves use a different group law and different validation hazards.
 
 ## Source Notes
 
-- Primary index: `docs/cryptography-source-notes.md`.
-- Source cache family: `sources/cryptography/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+This chapter uses the indexed sources for RSA, discrete-logarithm systems, and
+elliptic-curve boundaries. Toy computations are original and non-deployable.

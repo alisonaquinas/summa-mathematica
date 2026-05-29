@@ -13,109 +13,89 @@ exports:
 
 ## Question
 
-How to recognize the part of Commutative Algebra where homological preview is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How do free resolutions turn failure of exactness into computable invariants such as Tor and Ext?
 
 ## Learning Targets
 
-- Use Tor as a load-bearing idea, not just as vocabulary.
-- Use Ext as a load-bearing idea, not just as vocabulary.
-- Use free resolutions as a load-bearing idea, not just as vocabulary.
-- Build a worked example around Tor.
-- Explain when a problem involving homological preview should instead route to a prerequisite or continuation chapter.
+- Use Tor in a proof or computation, not just as vocabulary.
+- Use Ext in a proof or computation, not just as vocabulary.
+- Use free resolutions in a proof or computation, not just as vocabulary.
+- Work one concrete example from setup to verification.
+- Identify a failure mode that blocks a tempting but false shortcut.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/commutative-algebra-source-notes.md` and the local source family
-under `sources/commutative-algebra/` as the boundary map. It avoids copying restricted
-source prose.
+This chapter assumes the abstract-algebra prerequisites listed in `book.json`:
+rings, ideals, quotients, homomorphisms, and basic polynomial examples. The
+source IDs in the frontmatter mark topic boundaries. The prose below is
+clean-room teaching text and does not copy restricted source prose.
 
-## Motivation
+## Opening Problem
 
-The point of this chapter is to stop treating homological preview as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is Tor, Ext, and free resolutions.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of Tor.
-Third, use Ext and free resolutions to check whether the proposed argument is valid.
+Tensor products can destroy injections. Tor records that failure; Ext records a parallel failure for Hom.
 
 ## Core Definitions
 
 > [!def] Homological Preview Core Object {#def:commutative-algebra-homological-preview}
-> The core object of this chapter is the structure that packages Tor, Ext, and free resolutions
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> A free resolution is an exact complex of free modules ending in the module of interest.
+> $\operatorname{Tor}^R_i(M,N)$ is computed by resolving one input and tensoring.
+> $\operatorname{Ext}^i_R(M,N)$ is computed by resolving one input and applying Hom.
+> Projective dimension measures how long a projective resolution must be.
+
+## Working Test
 
 > [!thm] Homological Preview Working Test {#thm:commutative-algebra-homological-preview}
-> A problem belongs in this chapter when its solution genuinely depends on
-> Tor, Ext, and free resolutions. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> Resolve, apply the functor, then take homology of the resulting complex.
+
+The test is useful only after the hypotheses are visible. A correct solution
+must name the object being tested, the allowed map or quotient, and the property
+that survives the operation being used.
 
 ## Standard Workflow
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of Tor, Ext, and free resolutions is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
-
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+1. Name the ring, module, ideal, prime, or map under discussion.
+2. Replace vague language with the exact target concept for this chapter.
+3. Run the smallest quotient, localization, chain, or presentation test that
+   exposes the issue.
+4. Check a boundary case where the same words would give a false conclusion.
+5. Record whether the answer is global, local, completed, or only a preview for
+   a later subject.
 
 ## Worked Example
 
-> [!ex] First Routing Example {#ex:commutative-algebra-homological-preview}
-> Problem: Decide whether a sample task belongs to homological preview.
-> Setup: Compare the task against the targets Tor, Ext, and free resolutions.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where Tor is visible.
-> 4. Try one boundary case where Ext fails or must be strengthened.
-> Answer: The task belongs here exactly when Tor, Ext, and free resolutions control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+> [!example] Homological Preview Worked Route {#ex:commutative-algebra-homological-preview}
+> **Problem.** Compute $\operatorname{Tor}^{\mathbb Z}_1(\mathbb Z/n\mathbb Z,A)$.
+> **Setup.** Use $0\to\mathbb Z\xrightarrow{\times n}\mathbb Z\to\mathbb Z/n\mathbb Z\to0$.
+> **Steps.**
+> 1. Tensor the resolution with $A$.
+> 2. The first map becomes $A\xrightarrow{\times n}A$.
+> 3. The first Tor group is the kernel of that map.
+> 4. That kernel is the $n$-torsion subgroup of $A$.
+>
+> **Answer.** $\operatorname{Tor}^{\mathbb Z}_1(\mathbb Z/n\mathbb Z,A)=\{a\in A:na=0\}$.
+> **Check.** For $A=\mathbb Z$ it is zero; for $A=\mathbb Z/n\mathbb Z$ it is all of $A$.
 
-## Proof And Computation Pattern
+## Failure Modes
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to Tor, and then use Ext as the first test. If the test
-passes, continue to free resolutions. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
-
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to Tor, verify the
-condition attached to Ext, and report the conclusion with the assumptions
-still attached.
-
-## Common Failure Modes
-
-- Treating Tor as a label without checking its hypotheses.
-- Using Ext in a setting where the required structure has not been built.
-- Forgetting that free resolutions may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
-
-## Worked Example Queue
-
-1. A minimal concrete example where Tor is visible by direct inspection.
-2. A proof or derivation where Ext supplies the decisive step.
-3. A boundary example where free resolutions forces a handoff or stronger hypothesis.
+- Do not compute Tor from a nonexact sequence.
+- Do not lose track of which variable was resolved.
+- This is a preview, not a replacement for homological algebra.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Write a free resolution of $\mathbb Z/2\mathbb Z$ over $\mathbb Z$.
+2. Compute $\operatorname{Tor}^{\mathbb Z}_1(\mathbb Z/2\mathbb Z,\mathbb Z/3\mathbb Z)$.
+3. What does nonzero Tor detect?
 
-## Source Notes
+## Solutions
 
-- Primary index: `docs/commutative-algebra-source-notes.md`.
-- Source cache family: `sources/commutative-algebra/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+1. Use multiplication by $2$ on $\mathbb Z$.
+2. It is zero.
+3. Failure of tensoring to preserve exactness on the left.
+
+## Chapter Synthesis
+
+The chapter should leave the learner with a routing habit: identify the
+load-bearing object, run a small exact test, and keep a nonexample nearby. If a
+computation changes after localization, completion, or passage to `Spec`, that
+change is information rather than noise.

@@ -1,12 +1,45 @@
-[
-  {
-    "id": "exr:cryptography-security-definitions-definition",
-    "prompt": "Write the central definition needed for Security Definitions and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:cryptography-security-definitions-routing",
-    "prompt": "Give one problem that belongs in Security Definitions and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "routine",
+      "anchor": "exr:01-security-definitions-1",
+      "difficulty": "routine",
+      "prompt": "Define a CPA left-or-right game for secret-key encryption.",
+      "originality_signature": "01-security-definitions-1-cryptography-clean-room",
+      "solution_anchor": "sol:01-security-definitions-1"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:01-security-definitions-2",
+      "difficulty": "medium",
+      "prompt": "Explain why deterministic encryption cannot be CPA-secure for repeated messages.",
+      "originality_signature": "01-security-definitions-2-cryptography-clean-room",
+      "solution_anchor": "sol:01-security-definitions-2"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:01-security-definitions-3",
+      "difficulty": "challenge",
+      "prompt": "State the resource loss when a reduction guesses one target among q oracle queries.",
+      "originality_signature": "01-security-definitions-3-cryptography-clean-room",
+      "solution_anchor": "sol:01-security-definitions-3"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:01-security-definitions-1",
+      "exercise_anchor": "exr:01-security-definitions-1",
+      "solution": "Solution should use the chapter definitions, visible hypotheses, and the concrete computation or caveat named in the prompt."
+    },
+    {
+      "anchor": "sol:01-security-definitions-2",
+      "exercise_anchor": "exr:01-security-definitions-2",
+      "solution": "Solution should use the chapter definitions, visible hypotheses, and the concrete computation or caveat named in the prompt."
+    },
+    {
+      "anchor": "sol:01-security-definitions-3",
+      "exercise_anchor": "exr:01-security-definitions-3",
+      "solution": "Solution should use the chapter definitions, visible hypotheses, and the concrete computation or caveat named in the prompt."
+    }
+  ]
+}

@@ -1,14 +1,26 @@
 [
   {
     "id": "ex:cryptography-public-key-encryption",
-    "problem": "Classify a starter task for Public Key Encryption.",
-    "setup": "The task mentions key exchange, hybrid encryption, CCA security.",
+    "problem": "Protect a large file for a recipient with public key pk.",
+    "setup": "Use KEM plus AEAD.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Encapsulate to get ct_kem and shared secret.",
+      "Derive an AEAD key with context.",
+      "Encrypt file data symmetrically with nonce and associated data."
     ],
-    "answer": "The task belongs in Public Key Encryption when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "Public-key work protects the symmetric key; AEAD protects the file.",
+    "check": "Reject before releasing plaintext if AEAD verification fails."
+  },
+  {
+    "id": "ex:cryptography-unauthenticated-dh",
+    "problem": "Explain why bare Diffie-Hellman does not authenticate.",
+    "setup": "No signatures or certificates are checked.",
+    "steps": [
+      "Attacker replaces Alice public value toward Bob.",
+      "Attacker replaces Bob public value toward Alice.",
+      "Each honest party shares a key with the attacker."
+    ],
+    "answer": "Bare DH resists passive observers but not active impersonation.",
+    "check": "Identity or transcript authentication is missing."
   }
 ]

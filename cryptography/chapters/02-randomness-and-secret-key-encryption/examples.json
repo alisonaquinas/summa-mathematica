@@ -1,14 +1,26 @@
 [
   {
     "id": "ex:cryptography-randomness-and-secret-key-encryption",
-    "problem": "Classify a starter task for Randomness And Secret Key Encryption.",
-    "setup": "The task mentions perfect secrecy, PRGs, stream ciphers.",
+    "problem": "Two ciphertexts use the same four-bit pad: c0=0111 and c1=1111. Compute the leak.",
+    "setup": "Both use c=m xor k.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Compute c0 xor c1 = 0111 xor 1111 = 1000.",
+      "The repeated pad cancels.",
+      "The attacker learns m0 xor m1 = 1000."
     ],
-    "answer": "The task belongs in Randomness And Secret Key Encryption when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "Pad reuse leaks the xor relation between plaintexts.",
+    "check": "No key recovery is needed for confidentiality failure."
+  },
+  {
+    "id": "ex:cryptography-prg-boundary",
+    "problem": "Distinguish the generator that repeats a two-bit seed twice.",
+    "setup": "Outputs are 0000, 0101, 1010, and 1111.",
+    "steps": [
+      "Test whether the first two bits equal the last two bits.",
+      "Generator output always passes.",
+      "Uniform four-bit output passes with probability 1/4."
+    ],
+    "answer": "The generator is distinguishable and not pseudorandom.",
+    "check": "Expansion alone is not pseudorandomness."
   }
 ]

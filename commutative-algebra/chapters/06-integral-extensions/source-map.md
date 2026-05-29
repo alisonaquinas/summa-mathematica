@@ -1,16 +1,17 @@
 # Source Map: Integral Extensions
 
-## Indexed Sources
+## Source IDs
 
-- `docs/commutative-algebra-source-notes.md`
-- `sources/commutative-algebra/`
+- `commutative-algebra-source-notes section-integral-extensions`
 
-## Draft Coverage
+## Coverage
 
-- `integral closure` maps to `docs/commutative-algebra-source-notes.md` and `sources/commutative-algebra/`.
-- `going-up` maps to `docs/commutative-algebra-source-notes.md` and `sources/commutative-algebra/`.
-- `going-down` maps to `docs/commutative-algebra-source-notes.md` and `sources/commutative-algebra/`.
+- `integral closure`: covered by definition, worked example, failure mode, and exercise.
+- `going-up`: covered by definition, worked example, failure mode, and exercise.
+- `going-down`: covered by definition, worked example, failure mode, and exercise.
 
-## Rights Posture
+## Clean-Room Note
 
-Use these indexed sources as boundary and planning evidence. Do not copy restricted source prose into the book. Replacement chapters must be clean-room synthesis or based on explicitly open/repo-derived material.
+The source ID is used as a topic boundary for this chapter. Examples and prose
+are clean-room computations and explanations; restricted source caches were not
+fabricated, copied, or paraphrased.

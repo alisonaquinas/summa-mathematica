@@ -1,14 +1,26 @@
 [
   {
     "id": "ex:cryptography-block-ciphers-and-modes",
-    "problem": "Classify a starter task for Block Ciphers And Modes.",
-    "setup": "The task mentions block ciphers, modes, nonce discipline.",
+    "problem": "A two-block message A || A is encrypted with ECB. What leaks?",
+    "setup": "ECB computes E_K independently on each block.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Equal plaintext blocks give equal inputs.",
+      "A deterministic block cipher gives equal outputs.",
+      "The attacker observes repeated ciphertext blocks."
     ],
-    "answer": "The task belongs in Block Ciphers And Modes when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "ECB leaks equality structure.",
+    "check": "The block cipher need not be broken."
+  },
+  {
+    "id": "ex:cryptography-ctr-nonce-reuse",
+    "problem": "CTR encrypts two first blocks with the same key and nonce: C=101101 and Cprime=001011. Compute the relation leak.",
+    "setup": "Both use the same keystream block.",
+    "steps": [
+      "Compute 101101 xor 001011 = 100110.",
+      "The repeated keystream cancels.",
+      "The attacker learns M xor Mprime = 100110."
+    ],
+    "answer": "Nonce reuse creates a two-time-pad leak.",
+    "check": "Unique nonce prevents repeated keystream input."
   }
 ]

@@ -1,14 +1,26 @@
 [
   {
     "id": "ex:cryptography-number-theoretic-assumptions",
-    "problem": "Classify a starter task for Number Theoretic Assumptions.",
-    "setup": "The task mentions RSA, discrete logarithm, elliptic curves.",
+    "problem": "Build a toy RSA key from p=5, q=11, and e=3.",
+    "setup": "Compute N, phi(N), and d.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "N=55.",
+      "phi(N)=40.",
+      "Solve 3d=1 mod 40, giving d=27."
     ],
-    "answer": "The task belongs in Number Theoretic Assumptions when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "Public key is (55,3); secret exponent is 27.",
+    "check": "Toy parameters are intentionally insecure."
+  },
+  {
+    "id": "ex:cryptography-dh-toy",
+    "problem": "In Z_23*, compute DH values for g=5, a=6, b=15.",
+    "setup": "Use modular exponentiation.",
+    "steps": [
+      "5^6 mod 23 = 8.",
+      "5^15 mod 23 = 19.",
+      "19^6 mod 23 = 2 and 8^15 mod 23 = 2."
+    ],
+    "answer": "The shared group element is 2.",
+    "check": "Both sides compute g^(ab)."
   }
 ]

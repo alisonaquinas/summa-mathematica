@@ -1,14 +1,15 @@
 [
   {
     "id": "ex:commutative-algebra-primary-decomposition",
-    "problem": "Classify a starter task for Primary Decomposition.",
-    "setup": "The task mentions primary ideals, associated primes, embedded components.",
+    "problem": "Decompose $I=(x^2,xy)$ in $k[x,y]$.",
+    "setup": "Compare $I$ with $(x)$ and $(x^2,y)$.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Both $(x)$ and $(x^2,y)$ contain $I$.",
+      "An element in their intersection is divisible by $x$ and has the form $x(ax+by)$.",
+      "That form lies in $(x^2,xy)$.",
+      "The components are $(x)$ and the $(x,y)$-primary ideal $(x^2,y)$."
     ],
-    "answer": "The task belongs in Primary Decomposition when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "$(x^2,xy)=(x)\\cap(x^2,y)$. The embedded prime is $(x,y)$.",
+    "check": "Taking radicals hides the embedded component, so radical data alone is insufficient."
   }
 ]

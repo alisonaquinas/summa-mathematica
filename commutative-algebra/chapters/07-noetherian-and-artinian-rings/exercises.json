@@ -1,12 +1,17 @@
 [
   {
-    "id": "exr:commutative-algebra-noetherian-and-artinian-rings-definition",
-    "prompt": "Write the central definition needed for Noetherian And Artinian Rings and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
+    "id": "exr:07-noetherian-and-artinian-rings-1",
+    "prompt": "Show that $k[x]$ is not Artinian.",
+    "solution": "Use the descending chain of powers of $(x)$."
   },
   {
-    "id": "exr:commutative-algebra-noetherian-and-artinian-rings-routing",
-    "prompt": "Give one problem that belongs in Noetherian And Artinian Rings and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
+    "id": "exr:07-noetherian-and-artinian-rings-2",
+    "prompt": "Why is $k[x_1,\\ldots,x_n]$ Noetherian?",
+    "solution": "Apply Hilbert basis theorem inductively."
+  },
+  {
+    "id": "exr:07-noetherian-and-artinian-rings-3",
+    "prompt": "Find $\\dim_k k[x]/(x^4)$.",
+    "solution": "The basis is $1,x,x^2,x^3$, so the dimension is $4$."
   }
 ]

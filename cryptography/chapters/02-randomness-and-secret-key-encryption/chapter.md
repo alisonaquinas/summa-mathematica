@@ -9,113 +9,139 @@ exports:
   - thm:cryptography-randomness-and-secret-key-encryption
 ---
 
-<!-- markdownlint-disable MD028 -->
+<!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How to recognize the part of Cryptography where randomness and secret key encryption is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How do perfect secrecy, pseudorandom generators, and stream ciphers turn shared
+secret randomness into confidential messages?
 
-## Learning Targets
+## Objections
 
-- Use perfect secrecy as a load-bearing idea, not just as vocabulary.
-- Use PRGs as a load-bearing idea, not just as vocabulary.
-- Use stream ciphers as a load-bearing idea, not just as vocabulary.
-- Build a worked example around perfect secrecy.
-- Explain when a problem involving randomness and secret key encryption should instead route to a prerequisite or continuation chapter.
+One objection says secrecy is just hiding text with a key. Another says a long
+pseudorandom string is effectively the same as a uniform string. A third says
+stream ciphers are implementation detail and not mathematics.
 
-## Prerequisites
+## On The Contrary
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/cryptography-source-notes.md` and the local source family
-under `sources/cryptography/` as the boundary map. It avoids copying restricted
-source prose.
+Secret-key encryption is controlled by distribution. Perfect secrecy requires
+identical ciphertext distributions; computational secrecy replaces identical
+distributions with indistinguishable ones.
 
-## Motivation
-
-The point of this chapter is to stop treating randomness and secret key encryption as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is perfect secrecy, PRGs, and stream ciphers.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of perfect secrecy.
-Third, use PRGs and stream ciphers to check whether the proposed argument is valid.
-
-## Core Definitions
+## Main Answer
 
 > [!def] Randomness And Secret Key Encryption Core Object {#def:cryptography-randomness-and-secret-key-encryption}
-> The core object of this chapter is the structure that packages perfect secrecy, PRGs, and stream ciphers
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> A secret-key encryption scheme consists of key generation, encryption, and
+> decryption algorithms. Its security depends on how key randomness, nonce
+> randomness, and generated keystreams are distributed relative to the messages
+> and attacker observations.
 
 > [!thm] Randomness And Secret Key Encryption Working Test {#thm:cryptography-randomness-and-secret-key-encryption}
-> A problem belongs in this chapter when its solution genuinely depends on
-> perfect secrecy, PRGs, and stream ciphers. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> The one-time pad is perfectly secret when the key is uniform, message-length
+> matched, independent, and never reused; a stream-cipher variant inherits only
+> computational secrecy from its pseudorandom generator and nonce discipline.
+> [!proof]
+> For the one-time pad, each fixed message maps each key to exactly one
+> ciphertext and each ciphertext to exactly one key. Uniform keys therefore make
+> every ciphertext equally likely under every message. A stream cipher replaces
+> the uniform pad by generated output, so the same argument works only inside a
+> reduction to pseudorandomness, and only when the generated pad is not reused.
 
-## Standard Workflow
+For bit strings, the basic operation is `xor`. It is its own inverse:
+`(m xor k) xor k = m`. That algebra gives correctness, not security. Security
+comes from the distribution of `k`. If `k` is uniform over all strings of the
+message length, then `c=m xor k` is uniform no matter what `m` is. If `k` is
+short, biased, repeated, or predictable, the same formula may leak.
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of perfect secrecy, PRGs, and stream ciphers is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+Concrete computation shows the point. Let `m0=1011`, `m1=0011`, and
+`k=1100`. Then `c0=0111` and `c1=1111`. These two ciphertexts are not
+themselves meaningful; with a fresh uniform `k`, either message can lead to any
+four-bit ciphertext. But if the same key encrypts both messages, then
+`c0 xor c1 = m0 xor m1 = 1000`. Key reuse cancels the secret.
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+A pseudorandom generator expands a short seed into a longer string that no
+efficient test should distinguish from uniform. This is not perfect secrecy.
+There are fewer seeds than output strings, so the output cannot be statistically
+uniform over all long strings. The security claim is computational: efficient
+attackers should not notice the difference.
 
-## Worked Example
+Stream ciphers put this idea into a stateful construction. A key and nonce
+produce a keystream block sequence; encryption xors the keystream with the
+message. The nonce need not be secret, but under a fixed key it must select a
+fresh keystream. Repeating a nonce under the same key repeats the pad and
+recreates the two-time-pad failure.
 
-> [!ex] First Routing Example {#ex:cryptography-randomness-and-secret-key-encryption}
-> Problem: Decide whether a sample task belongs to randomness and secret key encryption.
-> Setup: Compare the task against the targets perfect secrecy, PRGs, and stream ciphers.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where perfect secrecy is visible.
-> 4. Try one boundary case where PRGs fails or must be strengthened.
-> Answer: The task belongs here exactly when perfect secrecy, PRGs, and stream ciphers control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+> [!example] Two-Time Pad Leak {#ex:cryptography-randomness-and-secret-key-encryption}
+> **Problem.** Two messages are encrypted with the same four-bit pad. Given
+> `c0=0111` and `c1=1111`, compute what leaks.
+>
+> **Setup.** Both ciphertexts use `c=m xor k`.
+>
+> **Steps.**
+>
+> 1. Compute `c0 xor c1 = 0111 xor 1111 = 1000`.
+> 2. Since `c0 xor c1 = (m0 xor k) xor (m1 xor k)`, the two `k` values cancel.
+> 3. The attacker learns `m0 xor m1 = 1000`.
+>
+> **Answer.** The xor relation between plaintexts leaks exactly.
+>
+> **Check.** No key recovery was needed; confidentiality already failed.
 
-## Proof And Computation Pattern
+> [!example] Tiny PRG Distinguishing Test {#ex:cryptography-prg-boundary}
+> **Problem.** A generator maps a two-bit seed to a four-bit output by repeating
+> the seed twice: `00 -> 0000`, `01 -> 0101`, `10 -> 1010`, `11 -> 1111`.
+> Distinguish it from uniform four-bit strings.
+>
+> **Setup.** Test whether first two bits equal last two bits.
+>
+> **Steps.**
+>
+> 1. Generator output always passes the test.
+> 2. Uniform four-bit output passes with probability `4/16=1/4`.
+> 3. The gap is large, so the generator is not pseudorandom.
+>
+> **Answer.** This expansion rule is insecure.
+>
+> **Check.** Length expansion alone is not pseudorandomness.
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to perfect secrecy, and then use PRGs as the first test. If the test
-passes, continue to stream ciphers. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+## Working Method
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to perfect secrecy, verify the
-condition attached to PRGs, and report the conclusion with the assumptions
-still attached.
+1. Separate correctness from secrecy.
+2. Identify whether the claim is information theoretic or computational.
+3. For perfect secrecy, compare ciphertext distributions message by message.
+4. For stream ciphers, check key uniqueness, nonce uniqueness, and keystream
+   separation.
+5. For PRG-based proofs, name the distinguisher and simulation boundary.
 
 ## Common Failure Modes
 
-- Treating perfect secrecy as a label without checking its hypotheses.
-- Using PRGs in a setting where the required structure has not been built.
-- Forgetting that stream ciphers may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
-
-## Worked Example Queue
-
-1. A minimal concrete example where perfect secrecy is visible by direct inspection.
-2. A proof or derivation where PRGs supplies the decisive step.
-3. A boundary example where stream ciphers forces a handoff or stronger hypothesis.
+- Reusing a one-time pad or stream-cipher nonce.
+- Treating a password, timestamp, or counter as a uniform key.
+- Calling a generator secure because its output "looks random" by eye.
+- Encrypting structured headers with deterministic keystream reuse.
+- Forgetting that compression, length, and metadata may leak outside the
+  encryption formula.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Prove that `c=m xor k` is perfectly secret for two-bit messages with uniform
+   two-bit keys.
+2. Give a distinguisher for the generator that outputs `s || s || s`.
+3. If `c0 xor c1` is all zeroes under pad reuse, what relation between messages
+   is exposed?
+4. Explain why a public nonce can be safe while a repeated nonce is not.
+5. Design a toy stream-cipher interface and state its required key and nonce
+   conditions.
+
+## Replies
+
+To the first objection: hiding text is not enough; the distribution must hide
+which message was sent. To the second: pseudorandom and uniform support
+different theorems. To the third: stream ciphers are exactly where randomness,
+state, and algebra meet.
 
 ## Source Notes
 
-- Primary index: `docs/cryptography-source-notes.md`.
-- Source cache family: `sources/cryptography/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+This chapter uses the indexed cryptography sources for the separation between
+perfect secrecy, PRGs, and practical stream ciphers. Prose and examples are
+clean-room constructions.

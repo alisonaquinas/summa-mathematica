@@ -9,113 +9,125 @@ exports:
   - thm:cryptography-block-ciphers-and-modes
 ---
 
-<!-- markdownlint-disable MD028 -->
+<!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How to recognize the part of Cryptography where block ciphers and modes is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How does a block cipher become a secure message-encryption tool, and where do
+modes and nonces enter the proof?
 
-## Learning Targets
+## Objections
 
-- Use block ciphers as a load-bearing idea, not just as vocabulary.
-- Use modes as a load-bearing idea, not just as vocabulary.
-- Use nonce discipline as a load-bearing idea, not just as vocabulary.
-- Build a worked example around block ciphers.
-- Explain when a problem involving block ciphers and modes should instead route to a prerequisite or continuation chapter.
+One objection says a strong block cipher should be enough by itself. Another
+says ECB, CBC, CTR, and GCM are interchangeable wrappers. A third says nonce
+rules are operational details rather than mathematics.
 
-## Prerequisites
+## On The Contrary
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/cryptography-source-notes.md` and the local source family
-under `sources/cryptography/` as the boundary map. It avoids copying restricted
-source prose.
+A block cipher is a keyed permutation on fixed-size blocks. A mode is the
+algorithm that turns that fixed-block permutation into encryption for real
+messages. The security theorem belongs to the mode, not only to the permutation.
 
-## Motivation
-
-The point of this chapter is to stop treating block ciphers and modes as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is block ciphers, modes, and nonce discipline.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of block ciphers.
-Third, use modes and nonce discipline to check whether the proposed argument is valid.
-
-## Core Definitions
+## Main Answer
 
 > [!def] Block Ciphers And Modes Core Object {#def:cryptography-block-ciphers-and-modes}
-> The core object of this chapter is the structure that packages block ciphers, modes, and nonce discipline
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> A block-cipher mode specifies how a keyed block permutation, message blocks,
+> initialization values, counters, padding, and tags are combined. Its security
+> depends on both the pseudorandomness of the block cipher and the uniqueness or
+> unpredictability conditions required by the mode.
 
 > [!thm] Block Ciphers And Modes Working Test {#thm:cryptography-block-ciphers-and-modes}
-> A problem belongs in this chapter when its solution genuinely depends on
-> block ciphers, modes, and nonce discipline. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> A mode is suitable only after its state rule prevents repeated block-cipher
+> inputs under the same key, or after the proof explicitly accounts for any
+> collisions it permits.
+> [!proof]
+> If the same block-cipher input is evaluated twice under the same key in a
+> deterministic confidentiality mode, the same output appears twice. That
+> equality can reveal repeated blocks or repeated keystream. Modes such as CTR
+> enforce unique inputs by counters and nonces; CBC uses chaining and requires a
+> fresh unpredictable IV for its classical privacy theorem.
 
-## Standard Workflow
+ECB encrypts each block independently: `C_i = E_K(M_i)`. It preserves equality.
+If a file has two equal plaintext blocks in positions 2 and 9, ECB has equal
+ciphertext blocks in positions 2 and 9. This is not a subtle attack; it is the
+mode doing exactly what it was told.
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of block ciphers, modes, and nonce discipline is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+CBC changes the input to the block cipher: `C_i = E_K(M_i xor C_{i-1})`, with
+`C_0` an IV. Decryption computes `M_i = D_K(C_i) xor C_{i-1}`. A bit error in
+`C_{i-1}` flips the corresponding bit of `M_i`, and corrupts the previous block
+through block-cipher decryption. This malleability is one reason encryption
+without authentication is not enough.
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+CTR mode turns a block cipher into a stream cipher. It computes keystream
+blocks such as `S_i = E_K(N || i)` and sends `C_i = M_i xor S_i`. Correctness is
+immediate. Security requires no repeated `(K,N,i)` input. Reusing nonce `N`
+reuses the keystream and exposes `C_i xor C'_i = M_i xor M'_i`.
 
-## Worked Example
+> [!example] ECB Equality Leak {#ex:cryptography-block-ciphers-and-modes}
+> **Problem.** A two-block message is `A || A`. ECB encrypts it as
+> `E_K(A) || E_K(A)`. What leaks?
+>
+> **Setup.** A block cipher is deterministic for fixed `K`.
+>
+> **Steps.**
+>
+> 1. Equal plaintext blocks give equal block-cipher inputs.
+> 2. Equal inputs under a deterministic function give equal outputs.
+> 3. The attacker sees the equality pattern even without knowing `A`.
+>
+> **Answer.** ECB leaks repeated-block structure.
+>
+> **Check.** This failure does not require breaking the block cipher.
 
-> [!ex] First Routing Example {#ex:cryptography-block-ciphers-and-modes}
-> Problem: Decide whether a sample task belongs to block ciphers and modes.
-> Setup: Compare the task against the targets block ciphers, modes, and nonce discipline.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where block ciphers is visible.
-> 4. Try one boundary case where modes fails or must be strengthened.
-> Answer: The task belongs here exactly when block ciphers, modes, and nonce discipline control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+> [!example] CTR Nonce Reuse {#ex:cryptography-ctr-nonce-reuse}
+> **Problem.** CTR mode encrypts two first blocks with the same key and nonce:
+> `C=101101` and `C'=001011`. Compute what relation leaks.
+>
+> **Setup.** Both use the same keystream block `S`.
+>
+> **Steps.**
+>
+> 1. `C xor C' = 101101 xor 001011 = 100110`.
+> 2. Since `C=M xor S` and `C'=M' xor S`, the keystream cancels.
+> 3. The attacker learns `M xor M'=100110`.
+>
+> **Answer.** Nonce reuse creates the two-time-pad failure.
+>
+> **Check.** A unique nonce would have produced a different keystream block.
 
-## Proof And Computation Pattern
+## Working Method
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to block ciphers, and then use modes as the first test. If the test
-passes, continue to nonce discipline. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
-
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to block ciphers, verify the
-condition attached to modes, and report the conclusion with the assumptions
-still attached.
+1. Identify the mode and its state variables.
+2. State the block-cipher assumption, usually PRP or PRF security.
+3. Check IV or nonce requirements: random, unpredictable, unique, or synthetic.
+4. Track padding and message length behavior.
+5. Add authentication unless the mode already provides it.
 
 ## Common Failure Modes
 
-- Treating block ciphers as a label without checking its hypotheses.
-- Using modes in a setting where the required structure has not been built.
-- Forgetting that nonce discipline may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
-
-## Worked Example Queue
-
-1. A minimal concrete example where block ciphers is visible by direct inspection.
-2. A proof or derivation where modes supplies the decisive step.
-3. A boundary example where nonce discipline forces a handoff or stronger hypothesis.
+- Using ECB for structured data.
+- Reusing CTR or GCM nonces under the same key.
+- Treating CBC encryption as integrity protection.
+- Accepting padding errors before authentication checks.
+- Building a custom mode when a standard AEAD mode is available.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Show that ECB leaks equality for any deterministic block cipher.
+2. Decrypt one CBC block given `D_K(C_i)=0110` and `C_{i-1}=1011`.
+3. Explain why CTR can encrypt a partial final block without padding.
+4. State the exact repeated-input condition that breaks CTR privacy.
+5. Compare which property an IV needs in CBC and which property a nonce needs
+   in CTR.
+
+## Replies
+
+To the first objection: a secure permutation is only a fixed-block tool. To the
+second: modes make different promises under different state rules. To the
+third: nonce discipline is the combinatorial condition the proof uses.
 
 ## Source Notes
 
-- Primary index: `docs/cryptography-source-notes.md`.
-- Source cache family: `sources/cryptography/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+This chapter uses the cryptography source map for block ciphers, modes, and
+nonce discipline. It avoids restricted source prose and uses fresh toy
+computations for illustration.

@@ -5,12 +5,12 @@
 - `docs/cryptography-source-notes.md`
 - `sources/cryptography/`
 
-## Draft Coverage
+## Clean-Room Coverage
 
-- `threat models` maps to `docs/cryptography-source-notes.md` and `sources/cryptography/`.
-- `games` maps to `docs/cryptography-source-notes.md` and `sources/cryptography/`.
-- `reductions` maps to `docs/cryptography-source-notes.md` and `sources/cryptography/`.
+- `threat models` is covered by chapter prose, examples, and exercises as clean-room synthesis from the indexed source lane.
+- `games` is covered by chapter prose, examples, and exercises as clean-room synthesis from the indexed source lane.
+- `reductions` is covered by chapter prose, examples, and exercises as clean-room synthesis from the indexed source lane.
 
 ## Rights Posture
 
-Use these indexed sources as boundary and planning evidence. Do not copy restricted source prose into the book. Replacement chapters must be clean-room synthesis or based on explicitly open/repo-derived material.
+Indexed sources are boundary and planning evidence only. Chapter prose, computations, examples, and exercises are original clean-room teaching material and do not copy restricted source prose.

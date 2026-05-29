@@ -1,14 +1,15 @@
 [
   {
     "id": "ex:commutative-algebra-noetherian-and-artinian-rings",
-    "problem": "Classify a starter task for Noetherian And Artinian Rings.",
-    "setup": "The task mentions chain conditions, Hilbert basis theorem, length.",
+    "problem": "Show that $k[x,y]/(x^2,y^3)$ is Artinian and compute its $k$-dimension.",
+    "setup": "All monomials containing $x^2$ or $y^3$ vanish.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "The surviving monomials are $1,y,y^2,x,xy,xy^2$.",
+      "They span the quotient over $k$.",
+      "No listed monomial lies in $(x^2,y^3)$.",
+      "A finite-dimensional $k$-algebra is Artinian."
     ],
-    "answer": "The task belongs in Noetherian And Artinian Rings when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "The quotient is Artinian and has $k$-dimension $6$.",
+    "check": "$k[x]$ is not Artinian because $(x)\\supset(x^2)\\supset(x^3)\\supset\\cdots$ never stabilizes."
   }
 ]

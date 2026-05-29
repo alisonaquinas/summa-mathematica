@@ -1,12 +1,17 @@
 [
   {
-    "id": "exr:commutative-algebra-homological-preview-definition",
-    "prompt": "Write the central definition needed for Homological Preview and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
+    "id": "exr:11-homological-preview-1",
+    "prompt": "Write a free resolution of $\\mathbb Z/2\\mathbb Z$ over $\\mathbb Z$.",
+    "solution": "Use multiplication by $2$ on $\\mathbb Z$."
   },
   {
-    "id": "exr:commutative-algebra-homological-preview-routing",
-    "prompt": "Give one problem that belongs in Homological Preview and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
+    "id": "exr:11-homological-preview-2",
+    "prompt": "Compute $\\operatorname{Tor}^{\\mathbb Z}_1(\\mathbb Z/2\\mathbb Z,\\mathbb Z/3\\mathbb Z)$.",
+    "solution": "It is zero."
+  },
+  {
+    "id": "exr:11-homological-preview-3",
+    "prompt": "What does nonzero Tor detect?",
+    "solution": "Failure of tensoring to preserve exactness on the left."
   }
 ]

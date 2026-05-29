@@ -1,14 +1,15 @@
 [
   {
     "id": "ex:commutative-algebra-tensor-products-and-flatness",
-    "problem": "Classify a starter task for Tensor Products And Flatness.",
-    "setup": "The task mentions tensor products, flat modules, base change.",
+    "problem": "Compute $(\\mathbb Z/2\\mathbb Z)\\otimes_{\\mathbb Z}(\\mathbb Z/3\\mathbb Z)$.",
+    "setup": "Let $a$ and $b$ be the standard generators.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "$2a=0$ implies $2(a\\otimes b)=0$.",
+      "$3b=0$ implies $3(a\\otimes b)=0$.",
+      "Since $1=3-2$, the tensor $a\\otimes b$ is killed by $1$.",
+      "Every tensor is a multiple of $a\\otimes b$."
     ],
-    "answer": "The task belongs in Tensor Products And Flatness when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "The tensor product is $0$.",
+    "check": "$(\\mathbb Z/2\\mathbb Z)\\otimes(\\mathbb Z/2\\mathbb Z)$ is not zero, so coprime torsion mattered."
   }
 ]

@@ -5,12 +5,12 @@
 - `docs/cryptography-source-notes.md`
 - `sources/cryptography/`
 
-## Draft Coverage
+## Clean-Room Coverage
 
-- `RSA` maps to `docs/cryptography-source-notes.md` and `sources/cryptography/`.
-- `discrete logarithm` maps to `docs/cryptography-source-notes.md` and `sources/cryptography/`.
-- `elliptic curves` maps to `docs/cryptography-source-notes.md` and `sources/cryptography/`.
+- `RSA` is covered by chapter prose, examples, and exercises as clean-room synthesis from the indexed source lane.
+- `discrete logarithm` is covered by chapter prose, examples, and exercises as clean-room synthesis from the indexed source lane.
+- `elliptic curves` is covered by chapter prose, examples, and exercises as clean-room synthesis from the indexed source lane.
 
 ## Rights Posture
 
-Use these indexed sources as boundary and planning evidence. Do not copy restricted source prose into the book. Replacement chapters must be clean-room synthesis or based on explicitly open/repo-derived material.
+Indexed sources are boundary and planning evidence only. Chapter prose, computations, examples, and exercises are original clean-room teaching material and do not copy restricted source prose.

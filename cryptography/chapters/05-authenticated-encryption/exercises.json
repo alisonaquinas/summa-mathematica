@@ -1,12 +1,45 @@
-[
-  {
-    "id": "exr:cryptography-authenticated-encryption-definition",
-    "prompt": "Write the central definition needed for Authenticated Encryption and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:cryptography-authenticated-encryption-routing",
-    "prompt": "Give one problem that belongs in Authenticated Encryption and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "routine",
+      "anchor": "exr:05-authenticated-encryption-1",
+      "difficulty": "routine",
+      "prompt": "Write receiver pseudocode for encrypt-then-MAC.",
+      "originality_signature": "05-authenticated-encryption-1-cryptography-clean-room",
+      "solution_anchor": "sol:05-authenticated-encryption-1"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:05-authenticated-encryption-2",
+      "difficulty": "medium",
+      "prompt": "Give one field that should be associated data.",
+      "originality_signature": "05-authenticated-encryption-2-cryptography-clean-room",
+      "solution_anchor": "sol:05-authenticated-encryption-2"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:05-authenticated-encryption-3",
+      "difficulty": "challenge",
+      "prompt": "Explain how CTR-based AEAD nonce reuse can leak M xor Mprime.",
+      "originality_signature": "05-authenticated-encryption-3-cryptography-clean-room",
+      "solution_anchor": "sol:05-authenticated-encryption-3"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:05-authenticated-encryption-1",
+      "exercise_anchor": "exr:05-authenticated-encryption-1",
+      "solution": "Solution should use the chapter definitions, visible hypotheses, and the concrete computation or caveat named in the prompt."
+    },
+    {
+      "anchor": "sol:05-authenticated-encryption-2",
+      "exercise_anchor": "exr:05-authenticated-encryption-2",
+      "solution": "Solution should use the chapter definitions, visible hypotheses, and the concrete computation or caveat named in the prompt."
+    },
+    {
+      "anchor": "sol:05-authenticated-encryption-3",
+      "exercise_anchor": "exr:05-authenticated-encryption-3",
+      "solution": "Solution should use the chapter definitions, visible hypotheses, and the concrete computation or caveat named in the prompt."
+    }
+  ]
+}

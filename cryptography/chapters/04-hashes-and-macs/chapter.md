@@ -9,113 +9,130 @@ exports:
   - thm:cryptography-hashes-and-macs
 ---
 
-<!-- markdownlint-disable MD028 -->
+<!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How to recognize the part of Cryptography where hashes and macs is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How should hash functions, MACs, and universal hashing be separated so that
+integrity claims do not become confused with confidentiality claims?
 
-## Learning Targets
+## Objections
 
-- Use collision resistance as a load-bearing idea, not just as vocabulary.
-- Use MACs as a load-bearing idea, not just as vocabulary.
-- Use universal hashing as a load-bearing idea, not just as vocabulary.
-- Build a worked example around collision resistance.
-- Explain when a problem involving hashes and macs should instead route to a prerequisite or continuation chapter.
+One objection says a hash proves a message is authentic. Another says collision
+resistance is the only hash property that matters. A third says MAC security is
+obvious if the tag is long enough.
 
-## Prerequisites
+## On The Contrary
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/cryptography-source-notes.md` and the local source family
-under `sources/cryptography/` as the boundary map. It avoids copying restricted
-source prose.
+Hashes are usually public and unkeyed. MACs are keyed. A digest can identify
+data; it cannot authenticate a sender unless a secret key or signature
+structure is part of the construction.
 
-## Motivation
-
-The point of this chapter is to stop treating hashes and macs as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is collision resistance, MACs, and universal hashing.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of collision resistance.
-Third, use MACs and universal hashing to check whether the proposed argument is valid.
-
-## Core Definitions
+## Main Answer
 
 > [!def] Hashes And MACs Core Object {#def:cryptography-hashes-and-macs}
-> The core object of this chapter is the structure that packages collision resistance, MACs, and universal hashing
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> A hash function compresses data to a digest and is judged by properties such
+> as collision resistance, preimage resistance, and second-preimage resistance.
+> A message authentication code is a keyed tagging and verification scheme
+> designed to prevent existential forgery under chosen-message queries.
 
 > [!thm] Hashes And MACs Working Test {#thm:cryptography-hashes-and-macs}
-> A problem belongs in this chapter when its solution genuinely depends on
-> collision resistance, MACs, and universal hashing. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> Integrity requires a keyed or public-key authenticity mechanism; collision
+> resistance alone does not authenticate a message.
+> [!proof]
+> Anyone can compute a public hash. If authenticity meant only "tag equals
+> hash," an attacker could hash a modified message and send the matching digest.
+> A MAC changes the game by making valid tags depend on a secret key, while a
+> signature changes it by making verification public but signing secret.
 
-## Standard Workflow
+Collision resistance asks an attacker to find any two distinct messages `m` and
+`m'` with `H(m)=H(m')`. Second-preimage resistance gives `m` first and asks for
+another `m'`. Preimage resistance gives a digest `y` and asks for some `m` with
+`H(m)=y`. These are related but not interchangeable. A protocol that only needs
+to bind a known file may rely on a different property than one that must resist
+chosen-prefix manipulation.
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of collision resistance, MACs, and universal hashing is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+A MAC scheme has algorithms `Tag_K(m)` and `Verify_K(m,t)`. The usual forgery
+game lets the attacker request tags for chosen messages and then submit a new
+message-tag pair. Winning requires a valid tag on a message not previously
+tagged. The phrase "new message" matters; returning an old pair is replay, not
+cryptanalysis.
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+Universal hashing gives a clean arithmetic integrity primitive. For example,
+over field `Z_17`, choose secret `a` and define `h_a(x)=a*x mod 17` for one-word
+messages. If `x != y`, then `h_a(x)=h_a(y)` implies `a*(x-y)=0 mod 17`. Since
+`x-y` is nonzero and invertible mod `17`, this forces `a=0`. If `a` is uniform,
+the collision probability is `1/17`. Real constructions handle longer messages
+and combine universal hashing with pads or PRFs, but the finite-field counting
+is the core.
 
-## Worked Example
+> [!example] Public Hash Is Not A MAC {#ex:cryptography-hashes-and-macs}
+> **Problem.** A system sends `(m, H(m))` over an attacker-controlled channel.
+> Explain the forgery.
+>
+> **Setup.** The hash function is public and unkeyed.
+>
+> **Steps.**
+>
+> 1. The attacker chooses a modified message `m*`.
+> 2. The attacker computes `H(m*)`.
+> 3. The pair `(m*, H(m*))` passes the same public digest check.
+>
+> **Answer.** The digest detects accidental corruption, not malicious change.
+>
+> **Check.** No collision was needed.
 
-> [!ex] First Routing Example {#ex:cryptography-hashes-and-macs}
-> Problem: Decide whether a sample task belongs to hashes and macs.
-> Setup: Compare the task against the targets collision resistance, MACs, and universal hashing.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where collision resistance is visible.
-> 4. Try one boundary case where MACs fails or must be strengthened.
-> Answer: The task belongs here exactly when collision resistance, MACs, and universal hashing control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+> [!example] Universal Hash Collision Count {#ex:cryptography-universal-hash}
+> **Problem.** Over `Z_17`, use `h_a(x)=a*x mod 17`. For `x=5` and `y=9`, find
+> which `a` values collide.
+>
+> **Setup.** Solve `5a = 9a mod 17`.
+>
+> **Steps.**
+>
+> 1. Move terms: `4a = 0 mod 17`.
+> 2. Since `4` has inverse `13` mod `17`, multiply both sides by `13`.
+> 3. Get `a=0 mod 17`.
+>
+> **Answer.** Exactly one key value collides, so probability is `1/17`.
+>
+> **Check.** Prime modulus gives every nonzero difference an inverse.
 
-## Proof And Computation Pattern
+## Working Method
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to collision resistance, and then use MACs as the first test. If the test
-passes, continue to universal hashing. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
-
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to collision resistance, verify the
-condition attached to MACs, and report the conclusion with the assumptions
-still attached.
+1. Decide whether the task is identification, commitment, authentication, or
+   key derivation.
+2. Pick the right property: preimage, second-preimage, collision resistance,
+   PRF security, or EUF-CMA security.
+3. For MACs, write the tagging oracle and forbidden forgery condition.
+4. For universal hashing, reduce collision claims to finite-field equations.
+5. Bind context strings and encodings before hashing or tagging.
 
 ## Common Failure Modes
 
-- Treating collision resistance as a label without checking its hypotheses.
-- Using MACs in a setting where the required structure has not been built.
-- Forgetting that universal hashing may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
-
-## Worked Example Queue
-
-1. A minimal concrete example where collision resistance is visible by direct inspection.
-2. A proof or derivation where MACs supplies the decisive step.
-3. A boundary example where universal hashing forces a handoff or stronger hypothesis.
+- Using `H(secret || message)` without understanding length-extension risks.
+- Treating a public checksum as a MAC.
+- Comparing tags with timing leakage in real code.
+- Authenticating fields without an unambiguous encoding.
+- Forgetting replay protection even when tags verify.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Give a forged pair for a public-hash integrity check.
+2. Distinguish preimage, second-preimage, and collision resistance with one
+   sentence each.
+3. Over `Z_11`, count collisions for `h_a(x)=a*x mod 11` on `x=2`, `y=7`.
+4. State the EUF-CMA winning condition for a MAC.
+5. Explain why authenticating `amount || recipient` needs a unique encoding.
+
+## Replies
+
+To the first objection: hashes have no secret. To the second: hash properties
+serve different games. To the third: tag length helps only after the tagging
+algorithm and key secrecy are sound.
 
 ## Source Notes
 
-- Primary index: `docs/cryptography-source-notes.md`.
-- Source cache family: `sources/cryptography/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+This chapter uses the mapped cryptography sources for collision resistance,
+MACs, and universal hashing. Examples are toy clean-room computations, not
+restricted source excerpts.

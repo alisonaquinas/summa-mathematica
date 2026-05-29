@@ -1,14 +1,15 @@
 [
   {
     "id": "ex:commutative-algebra-spec-and-zariski-topology",
-    "problem": "Classify a starter task for Spec And Zariski Topology.",
-    "setup": "The task mentions Spec R, closed sets, structure-sheaf preview.",
+    "problem": "Describe $V(xy)$ in $\\operatorname{Spec}k[x,y]$.",
+    "setup": "A prime containing $xy$ contains $x$ or $y$.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Let $\\mathfrak p$ be prime and suppose $xy\\in\\mathfrak p$.",
+      "Primality gives $x\\in\\mathfrak p$ or $y\\in\\mathfrak p$.",
+      "So $V(xy)\\subseteq V(x)\\cup V(y)$.",
+      "The reverse containment follows from $(xy)\\subseteq(x)$ and $(xy)\\subseteq(y)$."
     ],
-    "answer": "The task belongs in Spec And Zariski Topology when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "$V(xy)=V(x)\\cup V(y)$.",
+    "check": "For sums, $V(I+J)=V(I)\\cap V(J)$, so unions and intersections must not be swapped."
   }
 ]

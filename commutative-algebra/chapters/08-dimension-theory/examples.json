@@ -1,14 +1,15 @@
 [
   {
     "id": "ex:commutative-algebra-dimension-theory",
-    "problem": "Classify a starter task for Dimension Theory.",
-    "setup": "The task mentions Krull dimension, height, Hilbert polynomial.",
+    "problem": "Compute $\\dim k[x,y]/(xy)$.",
+    "setup": "The quotient is the union of two coordinate axes.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "The minimal primes over $(xy)$ are $(x)$ and $(y)$.",
+      "The quotient by $(x)$ is $k[y]$, which has dimension $1$.",
+      "Similarly, the quotient by $(y)$ has dimension $1$.",
+      "A chain $(x)/(xy)\\subset(x,y)/(xy)$ has length $1$."
     ],
-    "answer": "The task belongs in Dimension Theory when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "$\\dim k[x,y]/(xy)=1$.",
+    "check": "The ring has two components, but each component is a curve."
   }
 ]

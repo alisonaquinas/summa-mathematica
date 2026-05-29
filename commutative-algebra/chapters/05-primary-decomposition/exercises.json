@@ -1,12 +1,17 @@
 [
   {
-    "id": "exr:commutative-algebra-primary-decomposition-definition",
-    "prompt": "Write the central definition needed for Primary Decomposition and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
+    "id": "exr:05-primary-decomposition-1",
+    "prompt": "Show that $(x^n)$ is $(x)$-primary in $k[x]$.",
+    "solution": "The quotient has nilpotent class of $x$, and zero divisors are divisible by $x$."
   },
   {
-    "id": "exr:commutative-algebra-primary-decomposition-routing",
-    "prompt": "Give one problem that belongs in Primary Decomposition and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
+    "id": "exr:05-primary-decomposition-2",
+    "prompt": "Decompose $(xy)$ in $k[x,y]$.",
+    "solution": "It is $(x)\\cap(y)$."
+  },
+  {
+    "id": "exr:05-primary-decomposition-3",
+    "prompt": "Which prime is embedded in $(x^2,xy)$?",
+    "solution": "The prime $(x,y)$."
   }
 ]

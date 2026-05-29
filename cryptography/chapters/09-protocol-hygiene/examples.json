@@ -1,14 +1,26 @@
 [
   {
     "id": "ex:cryptography-protocol-hygiene",
-    "problem": "Classify a starter task for Protocol Hygiene.",
-    "setup": "The task mentions replay, context binding, TLS orientation.",
+    "problem": "A MACed transfer command has no nonce or replay state. What can an attacker do?",
+    "setup": "The attacker records and resends packets.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Record one valid message-tag pair.",
+      "Resend the exact pair later.",
+      "The MAC verifies because bytes are unchanged."
     ],
-    "answer": "The task belongs in Protocol Hygiene when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "The command can be replayed.",
+    "check": "Freshness must be inside verified data and receiver state."
+  },
+  {
+    "id": "ex:cryptography-context-binding",
+    "problem": "Why derive separate client-write and server-write keys?",
+    "setup": "A reflected message may otherwise verify in the wrong direction.",
+    "steps": [
+      "Derive K_client with a client label.",
+      "Derive K_server with a server label.",
+      "Reflected messages verify under the wrong key and fail."
+    ],
+    "answer": "Direction labels bind messages to roles.",
+    "check": "Labels must be unambiguous and transcript-bound."
   }
 ]

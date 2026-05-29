@@ -9,113 +9,125 @@ exports:
   - thm:cryptography-authenticated-encryption
 ---
 
-<!-- markdownlint-disable MD028 -->
+<!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How to recognize the part of Cryptography where authenticated encryption is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+Why does modern symmetric encryption usually require authenticated encryption
+with associated data instead of separate "encrypt" and "checksum" steps?
 
-## Learning Targets
+## Objections
 
-- Use AEAD as a load-bearing idea, not just as vocabulary.
-- Use composition as a load-bearing idea, not just as vocabulary.
-- Use misuse cases as a load-bearing idea, not just as vocabulary.
-- Build a worked example around AEAD.
-- Explain when a problem involving authenticated encryption should instead route to a prerequisite or continuation chapter.
+One objection says confidentiality and integrity can be patched together later.
+Another says encryption already hides attacker changes. A third says associated
+data is metadata and therefore outside cryptography.
 
-## Prerequisites
+## On The Contrary
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/cryptography-source-notes.md` and the local source family
-under `sources/cryptography/` as the boundary map. It avoids copying restricted
-source prose.
+Unauthenticated ciphertext is attacker-controlled input to the decryption
+algorithm. Authenticated encryption makes decryption conditional on a tag that
+covers both ciphertext and chosen public context.
 
-## Motivation
-
-The point of this chapter is to stop treating authenticated encryption as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is AEAD, composition, and misuse cases.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of AEAD.
-Third, use composition and misuse cases to check whether the proposed argument is valid.
-
-## Core Definitions
+## Main Answer
 
 > [!def] Authenticated Encryption Core Object {#def:cryptography-authenticated-encryption}
-> The core object of this chapter is the structure that packages AEAD, composition, and misuse cases
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> An authenticated-encryption scheme with associated data, or AEAD scheme, uses
+> a secret key, nonce, plaintext, and associated data to produce ciphertext and
+> tag. Verification either returns the plaintext or rejects; associated data is
+> authenticated but not encrypted.
 
 > [!thm] Authenticated Encryption Working Test {#thm:cryptography-authenticated-encryption}
-> A problem belongs in this chapter when its solution genuinely depends on
-> AEAD, composition, and misuse cases. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> Safe symmetric message protection must provide both privacy and ciphertext
+> integrity under the mode's nonce rules; encrypt-then-MAC is the standard
+> composition pattern when separate primitives are used.
+> [!proof]
+> If decryption releases plaintext before integrity is checked, modified
+> ciphertext can trigger parsing, padding, or oracle behavior. In
+> encrypt-then-MAC, verification runs on the nonce, associated data, and
+> ciphertext before decryption, so invalid ciphertext does not enter the
+> plaintext-processing path.
 
-## Standard Workflow
+Associated data is public but security-critical. A packet number, protocol
+version, sender identity, transcript hash, algorithm identifier, or database row
+key may not need secrecy. It still must be bound to the ciphertext so that a
+valid encrypted field cannot be moved to another context.
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of AEAD, composition, and misuse cases is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+Composition order matters. MAC-then-encrypt can hide the tag but may expose
+padding and validity oracles if decryption happens first. Encrypt-and-MAC can
+leak equality or structure through a MAC on plaintext, depending on the scheme.
+Encrypt-then-MAC gives a clean gate: reject before decryption.
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+Nonce misuse is the main operational boundary. In many AEAD modes, repeating a
+nonce under the same key can reveal plaintext relations and may also damage tag
+security. Misuse-resistant designs reduce damage, but they do not turn nonce
+discipline into optional housekeeping.
 
-## Worked Example
+> [!example] Encrypt-Then-MAC Check {#ex:cryptography-authenticated-encryption}
+> **Problem.** A receiver gets `(N,A,C,T)`. The tag was computed as
+> `T=MAC_K2(N || A || C)`. What should the receiver do first?
+>
+> **Setup.** Encryption key `K1` and MAC key `K2` are separate.
+>
+> **Steps.**
+>
+> 1. Recompute `T* = MAC_K2(N || A || C)`.
+> 2. Compare `T*` with `T`.
+> 3. If they differ, reject without decrypting.
+> 4. Only after acceptance, decrypt `C` with `K1` and nonce `N`.
+>
+> **Answer.** Verify first, decrypt second.
+>
+> **Check.** Invalid ciphertext never reaches plaintext parsing.
 
-> [!ex] First Routing Example {#ex:cryptography-authenticated-encryption}
-> Problem: Decide whether a sample task belongs to authenticated encryption.
-> Setup: Compare the task against the targets AEAD, composition, and misuse cases.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where AEAD is visible.
-> 4. Try one boundary case where composition fails or must be strengthened.
-> Answer: The task belongs here exactly when AEAD, composition, and misuse cases control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+> [!example] Associated-Data Swap {#ex:cryptography-aead-associated-data}
+> **Problem.** A valid ciphertext for account `alice` is copied into account
+> `bob`. What prevents acceptance?
+>
+> **Setup.** The account id is included as associated data.
+>
+> **Steps.**
+>
+> 1. Sender tags `A=alice-id` together with the ciphertext.
+> 2. Attacker moves the ciphertext but the receiver checks under `A=bob-id`.
+> 3. The recomputed tag input differs.
+> 4. Verification rejects.
+>
+> **Answer.** Binding associated data blocks the context swap.
+>
+> **Check.** Encryption alone would not know the storage context.
 
-## Proof And Computation Pattern
+## Working Method
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to AEAD, and then use composition as the first test. If the test
-passes, continue to misuse cases. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
-
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to AEAD, verify the
-condition attached to composition, and report the conclusion with the assumptions
-still attached.
+1. Choose an AEAD construction rather than ad hoc encryption plus checksum.
+2. Allocate a nonce rule: counter, random with collision analysis, or synthetic.
+3. Put protocol context in associated data.
+4. Verify tags before decryption and before parsing plaintext.
+5. Treat rejection behavior as part of the attack surface.
 
 ## Common Failure Modes
 
-- Treating AEAD as a label without checking its hypotheses.
-- Using composition in a setting where the required structure has not been built.
-- Forgetting that misuse cases may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
-
-## Worked Example Queue
-
-1. A minimal concrete example where AEAD is visible by direct inspection.
-2. A proof or derivation where composition supplies the decisive step.
-3. A boundary example where misuse cases forces a handoff or stronger hypothesis.
+- Reusing GCM or CTR-derived nonces under one key.
+- Leaving algorithm identifiers or transcript context out of associated data.
+- Decrypting before tag verification.
+- Returning distinct error messages for padding, parsing, and tag failures.
+- Reusing one key directly for unrelated encryption and MAC algorithms.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Write receiver pseudocode for encrypt-then-MAC.
+2. Give one field that should be associated data rather than plaintext.
+3. Explain how nonce reuse in CTR-based AEAD can leak `M xor M'`.
+4. Compare MAC-then-encrypt and encrypt-then-MAC at the point where rejection
+   occurs.
+5. State a misuse case that confidentiality alone cannot prevent.
+
+## Replies
+
+To the first objection: composition is itself a theorem-bearing design choice.
+To the second: encryption without authentication can be malleable. To the third:
+metadata controls meaning and must be cryptographically bound.
 
 ## Source Notes
 
-- Primary index: `docs/cryptography-source-notes.md`.
-- Source cache family: `sources/cryptography/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+This chapter uses the source map for AEAD, composition, and misuse cases. It
+uses clean-room examples and does not copy restricted source prose.

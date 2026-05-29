@@ -9,113 +9,147 @@ exports:
   - thm:cryptography-security-definitions
 ---
 
-<!-- markdownlint-disable MD028 -->
+<!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How to recognize the part of Cryptography where security definitions is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How should a cryptographer turn a security claim into a threat model, a game,
+and a reduction instead of a slogan?
 
-## Learning Targets
+## Objections
 
-- Use threat models as a load-bearing idea, not just as vocabulary.
-- Use games as a load-bearing idea, not just as vocabulary.
-- Use reductions as a load-bearing idea, not just as vocabulary.
-- Build a worked example around threat models.
-- Explain when a problem involving security definitions should instead route to a prerequisite or continuation chapter.
+One objection says real attacks matter more than definitions. Another says a
+small example can prove enough. A third says reductions are too abstract for a
+first cryptography chapter.
 
-## Prerequisites
+## On The Contrary
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/cryptography-source-notes.md` and the local source family
-under `sources/cryptography/` as the boundary map. It avoids copying restricted
-source prose.
+Without a game, "secure" has no opponent, no winning event, and no probability
+space. Without a reduction, a proof does not say which assumption carries the
+weight.
 
-## Motivation
-
-The point of this chapter is to stop treating security definitions as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is threat models, games, and reductions.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of threat models.
-Third, use games and reductions to check whether the proposed argument is valid.
-
-## Core Definitions
+## Main Answer
 
 > [!def] Security Definitions Core Object {#def:cryptography-security-definitions}
-> The core object of this chapter is the structure that packages threat models, games, and reductions
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> A security definition is a tuple consisting of a primitive, a correctness
+> condition, an adversary interface, a winning event, and a resource bound. The
+> primitive gives legal algorithms, correctness says honest use works, the
+> interface states what the attacker may query, and the winning event states
+> exactly what counts as breaking the system.
 
 > [!thm] Security Definitions Working Test {#thm:cryptography-security-definitions}
-> A problem belongs in this chapter when its solution genuinely depends on
-> threat models, games, and reductions. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> A cryptographic claim is usable only after it identifies the adversary's
+> oracle access, the experiment's hidden bit or target value, the success
+> probability, and the assumption to which any reduction appeals.
+> [!proof]
+> Changing any one of these items changes the set of attacks being ruled out.
+> A proof for passive eavesdropping need not rule out chosen-ciphertext
+> queries, and a proof under pseudorandomness need not prove information
+> theoretic secrecy. The named experiment is therefore part of the theorem, not
+> commentary after it.
 
-## Standard Workflow
+A threat model is not a mood. It is the boundary of the experiment. In
+eavesdropping security for secret-key encryption, the adversary sees a
+ciphertext and tries to learn which of two chosen messages was encrypted. In
+chosen-plaintext security, the adversary may first ask for encryptions of
+messages it chooses. In chosen-ciphertext security, decryption access is also
+available except for the challenge ciphertext. These are different games.
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of threat models, games, and reductions is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+For a binary game, write `b` for the hidden bit and `b'` for the adversary's
+guess. The raw success probability is `Pr[b'=b]`. The advantage is commonly
+measured as `|Pr[b'=b] - 1/2|`, or twice that value depending on convention. The
+factor is less important than consistency: the theorem, examples, and exercises
+must use the same normalization.
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+Security reductions are conditional algorithms. If adversary `A` wins game `G`
+with nonnegligible advantage, the reduction builds algorithm `B` that uses `A`
+to solve a hard problem or distinguish a primitive. The proof must track
+resources. If `A` makes `q` oracle queries and runs in time `t`, then `B` may
+run in time near `t` plus simulation overhead and may lose a factor such as
+`q/2^n`. A reduction that hides the loss hides the actual guarantee.
 
-## Worked Example
+> [!example] One-Time Pad Game {#ex:cryptography-security-definitions}
+> **Problem.** Show why the one-time pad has zero distinguishing advantage
+> against an eavesdropper when the key is uniform and used once.
+>
+> **Setup.** Messages are one bit. Encryption is `c=m xor k`, where `k` is a
+> uniform bit.
+>
+> **Steps.**
+>
+> 1. If `m=0`, then `c=k`, so `Pr[c=0]=1/2`.
+> 2. If `m=1`, then `c=1 xor k`, so `Pr[c=0]=Pr[k=1]=1/2`.
+> 3. The ciphertext distribution is identical for both messages.
+>
+> **Answer.** Every adversary has advantage `0` in this eavesdropping game.
+>
+> **Check.** The claim uses the exact threat model: uniform key, one use, no
+> encryption oracle, and no key reuse.
 
-> [!ex] First Routing Example {#ex:cryptography-security-definitions}
-> Problem: Decide whether a sample task belongs to security definitions.
-> Setup: Compare the task against the targets threat models, games, and reductions.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where threat models is visible.
-> 4. Try one boundary case where games fails or must be strengthened.
-> Answer: The task belongs here exactly when threat models, games, and reductions control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+> [!example] Reduction Shape {#ex:cryptography-security-definitions-reduction}
+> **Problem.** Explain the reduction behind stream-cipher CPA security from a
+> pseudorandom generator.
+>
+> **Setup.** Encryption sends `c=m xor G(k)`. An adversary distinguishes
+> encryptions from random-pad encryptions.
+>
+> **Steps.**
+>
+> 1. Build distinguisher `B` that receives a string `s`.
+> 2. `B` answers the encryption challenge with `c=m_b xor s`.
+> 3. If `s=G(k)`, `A` sees the real stream cipher.
+> 4. If `s` is uniform and used once with matching length, `A` sees a one-time
+> pad.
+> 5. Any difference in `A`'s behavior becomes `B`'s distinguishing advantage.
+>
+> **Answer.** The security claim is only as strong as the PRG assumption and the
+> one-use pad simulation.
+>
+> **Check.** Reusing `s` would break the simulation, so the reduction must state
+> its nonce or single-message boundary.
 
-## Proof And Computation Pattern
+## Working Method
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to threat models, and then use games as the first test. If the test
-passes, continue to reductions. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
-
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to threat models, verify the
-condition attached to games, and report the conclusion with the assumptions
-still attached.
+1. Name the primitive: encryption, MAC, hash, signature, key exchange, or
+   protocol.
+2. State correctness for honest algorithms.
+3. Specify adversary access: passive, CPA, CCA, signing oracle, verification
+   oracle, replay channel, or network interleaving.
+4. Define the winning event and advantage.
+5. State the assumption and reduction loss, or say that the claim is an
+   engineering guideline rather than a theorem.
 
 ## Common Failure Modes
 
-- Treating threat models as a label without checking its hypotheses.
-- Using games in a setting where the required structure has not been built.
-- Forgetting that reductions may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
-
-## Worked Example Queue
-
-1. A minimal concrete example where threat models is visible by direct inspection.
-2. A proof or derivation where games supplies the decisive step.
-3. A boundary example where reductions forces a handoff or stronger hypothesis.
+- Proving eavesdropping security while claiming chosen-plaintext security.
+- Treating "128-bit security" as meaningful without saying against which task.
+- Omitting nonce uniqueness from a mode proof.
+- Forgetting that a certificate or protocol transcript changes the context.
+- Giving a reduction without its running time, query count, or advantage loss.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Define a CPA game for secret-key encryption with a left-or-right challenge.
+2. Explain why deterministic encryption cannot be CPA-secure for repeated
+   messages.
+3. A proof assumes hash collision resistance but the attack needs only second
+   preimage resistance. Identify the mismatch.
+4. State the resource loss in a reduction that guesses which one of `q` queries
+   is the forgery target.
+5. Classify each claim as definition, assumption, construction, or engineering
+   hygiene: "AES is fast", "RSA inversion is hard", "EUF-CMA signatures resist
+   chosen-message forgery", "nonces must not repeat".
+
+## Replies
+
+To the first objection: real attacks decide which games are worth studying, but
+the game states what has been ruled out. To the second: examples expose one
+path; definitions quantify over adversaries. To the third: reductions are the
+accounting system that prevents a proof from spending an assumption it never
+named.
 
 ## Source Notes
 
-- Primary index: `docs/cryptography-source-notes.md`.
-- Source cache family: `sources/cryptography/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+This chapter is clean-room synthesis from the cryptography source map. It uses
+the indexed sources as topic boundaries for threat models, games, and
+reductions, and does not copy restricted source prose.

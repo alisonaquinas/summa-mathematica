@@ -1,12 +1,17 @@
 [
   {
-    "id": "exr:commutative-algebra-rings-and-ideals-definition",
-    "prompt": "Write the central definition needed for Rings And Ideals and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
+    "id": "exr:01-rings-and-ideals-1",
+    "prompt": "Show that $(x-a)$ is maximal in $k[x]$.",
+    "solution": "Evaluation at $a$ gives quotient $k$."
   },
   {
-    "id": "exr:commutative-algebra-rings-and-ideals-routing",
-    "prompt": "Give one problem that belongs in Rings And Ideals and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
+    "id": "exr:01-rings-and-ideals-2",
+    "prompt": "Find $\\sqrt{(x^3,y^2)}$ in $k[x,y]$.",
+    "solution": "The radical is $(x,y)$."
+  },
+  {
+    "id": "exr:01-rings-and-ideals-3",
+    "prompt": "Give a radical ideal that is not prime.",
+    "solution": "Use $(xy)=(x)\\cap(y)$ in $k[x,y]$."
   }
 ]

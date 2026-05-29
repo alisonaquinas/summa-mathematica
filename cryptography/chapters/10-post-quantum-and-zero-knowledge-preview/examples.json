@@ -1,14 +1,26 @@
 [
   {
     "id": "ex:cryptography-post-quantum-and-zero-knowledge-preview",
-    "problem": "Classify a starter task for Post Quantum And Zero Knowledge Preview.",
-    "setup": "The task mentions lattice boundary, interactive proofs, ZK boundary.",
+    "problem": "A cheating prover survives one independent round with probability 1/2. Find survival over 10 rounds.",
+    "setup": "Assume independent challenges.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Survival in one round is 1/2.",
+      "Survival in ten rounds is (1/2)^10.",
+      "(1/2)^10 = 1/1024."
     ],
-    "answer": "The task belongs in Post Quantum And Zero Knowledge Preview when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "Toy soundness error is 1/1024.",
+    "check": "Independence is an assumption."
+  },
+  {
+    "id": "ex:cryptography-lattice-boundary",
+    "problem": "Compute b=a*s+e mod 17 for a=7, s=4, e=-1.",
+    "setup": "Reduce modulo 17.",
+    "steps": [
+      "a*s=28.",
+      "Add noise to get 27.",
+      "27=10 mod 17."
+    ],
+    "answer": "b=10.",
+    "check": "This is only noisy modular arithmetic, not a scheme."
   }
 ]

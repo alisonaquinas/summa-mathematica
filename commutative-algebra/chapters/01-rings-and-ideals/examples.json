@@ -1,14 +1,15 @@
 [
   {
     "id": "ex:commutative-algebra-rings-and-ideals",
-    "problem": "Classify a starter task for Rings And Ideals.",
-    "setup": "The task mentions prime ideals, maximal ideals, radicals.",
+    "problem": "Compute the radical and prime behavior of $I=(x^2,xy)$ in $k[x,y]$.",
+    "setup": "Let $R=k[x,y]$ and $I=x(x,y)$.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Since $x^2$ and $xy$ lie in $I$, the class of $x$ is nilpotent modulo $I$.",
+      "Every generator of $I$ is divisible by $x$, so $I \\subseteq (x)$.",
+      "Thus $\\sqrt I=(x)$, and $(x)$ is prime because $R/(x) \\cong k[y]$.",
+      "The ideal $I$ is not prime because $xy \\in I$ while neither $x$ nor $y$ lies in $I$."
     ],
-    "answer": "The task belongs in Rings And Ideals when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "$\\sqrt{(x^2,xy)}=(x)$. The ideal is not prime; its unique minimal prime is $(x)$.",
+    "check": "The quotient has zero divisors: the class of $x$ is nonzero and is killed by $y$."
   }
 ]

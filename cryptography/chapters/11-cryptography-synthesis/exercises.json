@@ -1,12 +1,45 @@
-[
-  {
-    "id": "exr:cryptography-cryptography-synthesis-definition",
-    "prompt": "Write the central definition needed for Cryptography Synthesis and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:cryptography-cryptography-synthesis-routing",
-    "prompt": "Give one problem that belongs in Cryptography Synthesis and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "routine",
+      "anchor": "exr:11-cryptography-synthesis-1",
+      "difficulty": "routine",
+      "prompt": "Route package download verification to primitives and trust model.",
+      "originality_signature": "11-cryptography-synthesis-1-cryptography-clean-room",
+      "solution_anchor": "sol:11-cryptography-synthesis-1"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:11-cryptography-synthesis-2",
+      "difficulty": "medium",
+      "prompt": "Explain why use SHA-256 is incomplete for password storage.",
+      "originality_signature": "11-cryptography-synthesis-2-cryptography-clean-room",
+      "solution_anchor": "sol:11-cryptography-synthesis-2"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:11-cryptography-synthesis-3",
+      "difficulty": "challenge",
+      "prompt": "Separate proof claims from engineering claims in a proposed chat protocol.",
+      "originality_signature": "11-cryptography-synthesis-3-cryptography-clean-room",
+      "solution_anchor": "sol:11-cryptography-synthesis-3"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:11-cryptography-synthesis-1",
+      "exercise_anchor": "exr:11-cryptography-synthesis-1",
+      "solution": "Solution should use the chapter definitions, visible hypotheses, and the concrete computation or caveat named in the prompt."
+    },
+    {
+      "anchor": "sol:11-cryptography-synthesis-2",
+      "exercise_anchor": "exr:11-cryptography-synthesis-2",
+      "solution": "Solution should use the chapter definitions, visible hypotheses, and the concrete computation or caveat named in the prompt."
+    },
+    {
+      "anchor": "sol:11-cryptography-synthesis-3",
+      "exercise_anchor": "exr:11-cryptography-synthesis-3",
+      "solution": "Solution should use the chapter definitions, visible hypotheses, and the concrete computation or caveat named in the prompt."
+    }
+  ]
+}

@@ -1,12 +1,17 @@
 [
   {
-    "id": "exr:commutative-algebra-localization-definition",
-    "prompt": "Write the central definition needed for Localization and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
+    "id": "exr:03-localization-1",
+    "prompt": "Which primes of $R$ correspond to primes of $S^{-1}R$?",
+    "solution": "Exactly primes disjoint from $S$."
   },
   {
-    "id": "exr:commutative-algebra-localization-routing",
-    "prompt": "Give one problem that belongs in Localization and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
+    "id": "exr:03-localization-2",
+    "prompt": "Why does $\\mathbb Z[1/6]$ have no proper ideal containing $2$?",
+    "solution": "The element $2$ is a unit there."
+  },
+  {
+    "id": "exr:03-localization-3",
+    "prompt": "Why is $R_{\\mathfrak p}$ local?",
+    "solution": "All elements outside $\\mathfrak pR_{\\mathfrak p}$ are units."
   }
 ]

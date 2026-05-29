@@ -1,7 +1,10 @@
 # Aquinas Style QA: Noetherian And Artinian Rings
 
-- Status: first-pass generated draft.
-- Question present: yes.
-- Definitions and theorem anchors: present.
-- Worked example queue: present.
-- Chapter-specific next step: add source-specific worked Commutative Algebra examples, proof routes, and exercise solutions.
+- Status: strengthened teaching draft.
+- Central question: present and chapter-specific.
+- Definitions: anchored at `def:commutative-algebra-noetherian-and-artinian-rings` with concrete tests.
+- Working result: anchored at `thm:commutative-algebra-noetherian-and-artinian-rings` and tied to hypotheses.
+- Worked example: anchored at `ex:commutative-algebra-noetherian-and-artinian-rings` with setup, steps, answer, and check.
+- Exercises: three solved items covering definition, computation, and routing.
+- Failure modes: explicit; false shortcuts are named.
+- Rights posture: clean-room prose; restricted source caches not fabricated or copied.

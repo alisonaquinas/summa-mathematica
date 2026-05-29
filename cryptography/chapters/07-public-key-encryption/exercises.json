@@ -1,12 +1,45 @@
-[
-  {
-    "id": "exr:cryptography-public-key-encryption-definition",
-    "prompt": "Write the central definition needed for Public Key Encryption and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:cryptography-public-key-encryption-routing",
-    "prompt": "Give one problem that belongs in Public Key Encryption and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "routine",
+      "anchor": "exr:07-public-key-encryption-1",
+      "difficulty": "routine",
+      "prompt": "Draw fields in a KEM-plus-AEAD ciphertext.",
+      "originality_signature": "07-public-key-encryption-1-cryptography-clean-room",
+      "solution_anchor": "sol:07-public-key-encryption-1"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:07-public-key-encryption-2",
+      "difficulty": "medium",
+      "prompt": "State the difference between CPA and CCA access.",
+      "originality_signature": "07-public-key-encryption-2-cryptography-clean-room",
+      "solution_anchor": "sol:07-public-key-encryption-2"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:07-public-key-encryption-3",
+      "difficulty": "challenge",
+      "prompt": "List three context strings for hybrid key derivation.",
+      "originality_signature": "07-public-key-encryption-3-cryptography-clean-room",
+      "solution_anchor": "sol:07-public-key-encryption-3"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:07-public-key-encryption-1",
+      "exercise_anchor": "exr:07-public-key-encryption-1",
+      "solution": "Solution should use the chapter definitions, visible hypotheses, and the concrete computation or caveat named in the prompt."
+    },
+    {
+      "anchor": "sol:07-public-key-encryption-2",
+      "exercise_anchor": "exr:07-public-key-encryption-2",
+      "solution": "Solution should use the chapter definitions, visible hypotheses, and the concrete computation or caveat named in the prompt."
+    },
+    {
+      "anchor": "sol:07-public-key-encryption-3",
+      "exercise_anchor": "exr:07-public-key-encryption-3",
+      "solution": "Solution should use the chapter definitions, visible hypotheses, and the concrete computation or caveat named in the prompt."
+    }
+  ]
+}

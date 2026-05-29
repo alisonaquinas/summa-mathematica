@@ -1,12 +1,17 @@
 [
   {
-    "id": "exr:commutative-algebra-modules-and-exactness-definition",
-    "prompt": "Write the central definition needed for Modules And Exactness and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
+    "id": "exr:02-modules-and-exactness-1",
+    "prompt": "Show that $k[x]/(x)$ is not a free $k[x]$-module.",
+    "solution": "It has $x$-torsion, while a nonzero free module over $k[x]$ does not."
   },
   {
-    "id": "exr:commutative-algebra-modules-and-exactness-routing",
-    "prompt": "Give one problem that belongs in Modules And Exactness and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
+    "id": "exr:02-modules-and-exactness-2",
+    "prompt": "Check exactness of $\\mathbb Z\\xrightarrow{\\times3}\\mathbb Z\\to\\mathbb Z/3\\mathbb Z\\to0$.",
+    "solution": "Image and kernel are both $3\\mathbb Z$, and the last map is onto."
+  },
+  {
+    "id": "exr:02-modules-and-exactness-3",
+    "prompt": "What must be checked before using the snake lemma?",
+    "solution": "Exact rows and commuting squares."
   }
 ]

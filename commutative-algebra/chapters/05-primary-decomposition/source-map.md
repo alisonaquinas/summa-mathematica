@@ -1,16 +1,17 @@
 # Source Map: Primary Decomposition
 
-## Indexed Sources
+## Source IDs
 
-- `docs/commutative-algebra-source-notes.md`
-- `sources/commutative-algebra/`
+- `commutative-algebra-source-notes section-primary-decomposition`
 
-## Draft Coverage
+## Coverage
 
-- `primary ideals` maps to `docs/commutative-algebra-source-notes.md` and `sources/commutative-algebra/`.
-- `associated primes` maps to `docs/commutative-algebra-source-notes.md` and `sources/commutative-algebra/`.
-- `embedded components` maps to `docs/commutative-algebra-source-notes.md` and `sources/commutative-algebra/`.
+- `primary ideals`: covered by definition, worked example, failure mode, and exercise.
+- `associated primes`: covered by definition, worked example, failure mode, and exercise.
+- `embedded components`: covered by definition, worked example, failure mode, and exercise.
 
-## Rights Posture
+## Clean-Room Note
 
-Use these indexed sources as boundary and planning evidence. Do not copy restricted source prose into the book. Replacement chapters must be clean-room synthesis or based on explicitly open/repo-derived material.
+The source ID is used as a topic boundary for this chapter. Examples and prose
+are clean-room computations and explanations; restricted source caches were not
+fabricated, copied, or paraphrased.

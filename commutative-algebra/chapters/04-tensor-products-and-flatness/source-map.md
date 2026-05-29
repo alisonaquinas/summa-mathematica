@@ -1,16 +1,17 @@
 # Source Map: Tensor Products And Flatness
 
-## Indexed Sources
+## Source IDs
 
-- `docs/commutative-algebra-source-notes.md`
-- `sources/commutative-algebra/`
+- `commutative-algebra-source-notes section-tensor-products-and-flatness`
 
-## Draft Coverage
+## Coverage
 
-- `tensor products` maps to `docs/commutative-algebra-source-notes.md` and `sources/commutative-algebra/`.
-- `flat modules` maps to `docs/commutative-algebra-source-notes.md` and `sources/commutative-algebra/`.
-- `base change` maps to `docs/commutative-algebra-source-notes.md` and `sources/commutative-algebra/`.
+- `tensor products`: covered by definition, worked example, failure mode, and exercise.
+- `flat modules`: covered by definition, worked example, failure mode, and exercise.
+- `base change`: covered by definition, worked example, failure mode, and exercise.
 
-## Rights Posture
+## Clean-Room Note
 
-Use these indexed sources as boundary and planning evidence. Do not copy restricted source prose into the book. Replacement chapters must be clean-room synthesis or based on explicitly open/repo-derived material.
+The source ID is used as a topic boundary for this chapter. Examples and prose
+are clean-room computations and explanations; restricted source caches were not
+fabricated, copied, or paraphrased.

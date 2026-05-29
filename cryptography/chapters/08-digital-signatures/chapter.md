@@ -9,113 +9,136 @@ exports:
   - thm:cryptography-digital-signatures
 ---
 
-<!-- markdownlint-disable MD028 -->
+<!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How to recognize the part of Cryptography where digital signatures is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+What do digital signatures prove, what do they not prove, and how do
+unforgeability and certificates fit into real systems?
 
-## Learning Targets
+## Objections
 
-- Use signature schemes as a load-bearing idea, not just as vocabulary.
-- Use unforgeability as a load-bearing idea, not just as vocabulary.
-- Use certificates as a load-bearing idea, not just as vocabulary.
-- Build a worked example around signature schemes.
-- Explain when a problem involving digital signatures should instead route to a prerequisite or continuation chapter.
+One objection says a signature is just a public-key MAC. Another says verifying
+a signature proves the signer intended the whole transaction. A third says
+certificates are administrative rather than cryptographic.
 
-## Prerequisites
+## On The Contrary
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/cryptography-source-notes.md` and the local source family
-under `sources/cryptography/` as the boundary map. It avoids copying restricted
-source prose.
+A signature gives public verifiability for a precisely encoded message under a
+public key. Certificates are the mechanism that binds that public key to an
+identity or authorization context.
 
-## Motivation
-
-The point of this chapter is to stop treating digital signatures as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is signature schemes, unforgeability, and certificates.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of signature schemes.
-Third, use unforgeability and certificates to check whether the proposed argument is valid.
-
-## Core Definitions
+## Main Answer
 
 > [!def] Digital Signatures Core Object {#def:cryptography-digital-signatures}
-> The core object of this chapter is the structure that packages signature schemes, unforgeability, and certificates
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> A digital-signature scheme consists of key generation, signing, and
+> verification algorithms. Its basic security target is existential
+> unforgeability under chosen-message attack: after seeing signatures on chosen
+> messages, an attacker should not produce a valid signature on a new message.
 
 > [!thm] Digital Signatures Working Test {#thm:cryptography-digital-signatures}
-> A problem belongs in this chapter when its solution genuinely depends on
-> signature schemes, unforgeability, and certificates. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> A signature is meaningful only relative to its message encoding, public-key
+> binding, verification algorithm, and unforgeability game.
+> [!proof]
+> Verification checks a mathematical relation between bytes, signature, and
+> public key. It does not identify which human action those bytes represent
+> unless the system has unambiguous encoding and trustworthy key-to-identity
+> binding. EUF-CMA security then rules out new valid signatures under that key,
+> not mistaken interpretation of already signed bytes.
 
-## Standard Workflow
+Signature schemes differ, but their security games share a shape. The attacker
+gets a public key and signing-oracle access. It may ask for signatures on
+messages it chooses. It wins by outputting `(m,sigma)` such that verification
+accepts and `m` was not previously submitted to the signing oracle. This rules
+out making a new signed statement, not replaying an old signed statement in a
+context that forgot freshness.
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of signature schemes, unforgeability, and certificates is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+RSA signatures should be understood through transforms, not textbook exponent
+rules. Textbook signing `sigma = m^d mod N` is algebraically malleable: from
+signatures on `m1` and `m2`, multiplication gives a signature-like value for
+`m1*m2 mod N`. Real RSA signatures hash and encode messages with a secure
+padding method before exponentiation.
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+Schnorr-style signatures show a different pattern. In a group of order `q`,
+the signer uses nonce `r`, commitment `R=g^r`, challenge `e=H(R,pk,m)`, and
+response `s=r+e*x mod q`, where `x` is the secret key. Verification checks
+`g^s = R*pk^e`. Reusing nonce `r` across two messages exposes `x`, because
+`s1-s2 = (e1-e2)*x mod q`.
 
-## Worked Example
+Certificates move signatures into trust systems. A certificate authority signs
+a statement connecting a subject, public key, validity period, name constraints,
+and permitted usages. Verification must check the chain, time, revocation
+policy where applicable, hostname or identity match, and key usage. A valid
+signature over a certificate is not enough if the certificate is expired or
+valid for the wrong purpose.
 
-> [!ex] First Routing Example {#ex:cryptography-digital-signatures}
-> Problem: Decide whether a sample task belongs to digital signatures.
-> Setup: Compare the task against the targets signature schemes, unforgeability, and certificates.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where signature schemes is visible.
-> 4. Try one boundary case where unforgeability fails or must be strengthened.
-> Answer: The task belongs here exactly when signature schemes, unforgeability, and certificates control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+> [!example] Schnorr Nonce Reuse Leak {#ex:cryptography-digital-signatures}
+> **Problem.** In order `q=17`, two Schnorr-style signatures reuse nonce `r`.
+> They have `(e1,s1)=(3,10)` and `(e2,s2)=(8,4)`. Recover secret `x`.
+>
+> **Setup.** Use `s1-s2 = (e1-e2)*x mod q`.
+>
+> **Steps.**
+>
+> 1. `s1-s2 = 10-4 = 6 mod 17`.
+> 2. `e1-e2 = 3-8 = -5 = 12 mod 17`.
+> 3. Solve `12x=6 mod 17`.
+> 4. The inverse of `12` mod `17` is `10`, so `x=60=9 mod 17`.
+>
+> **Answer.** The secret key is `x=9` in this toy group.
+>
+> **Check.** Nonce uniqueness is part of signature security.
 
-## Proof And Computation Pattern
+> [!example] Certificate Verification Checklist {#ex:cryptography-certificates}
+> **Problem.** A TLS certificate chain has valid signatures, but the leaf
+> certificate is for `api.example.test` and the browser requested
+> `pay.example.test`. Should verification accept?
+>
+> **Setup.** Identity binding is part of certificate validation.
+>
+> **Steps.**
+>
+> 1. Check chain signatures.
+> 2. Check validity time and usage.
+> 3. Check requested hostname against the certificate identity.
+> 4. The hostname does not match.
+>
+> **Answer.** Reject.
+>
+> **Check.** Signature validity does not override name mismatch.
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to signature schemes, and then use unforgeability as the first test. If the test
-passes, continue to certificates. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+## Working Method
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to signature schemes, verify the
-condition attached to unforgeability, and report the conclusion with the assumptions
-still attached.
+1. Define the exact byte string being signed.
+2. State the signature scheme and nonce requirements.
+3. Use EUF-CMA for forgery claims.
+4. Bind the public key to identity through certificates, pinning, or another
+   trust mechanism.
+5. Treat replay, authorization, and user intent as protocol-layer questions.
 
 ## Common Failure Modes
 
-- Treating signature schemes as a label without checking its hypotheses.
-- Using unforgeability in a setting where the required structure has not been built.
-- Forgetting that certificates may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
-
-## Worked Example Queue
-
-1. A minimal concrete example where signature schemes is visible by direct inspection.
-2. A proof or derivation where unforgeability supplies the decisive step.
-3. A boundary example where certificates forces a handoff or stronger hypothesis.
+- Signing ambiguous encodings such as concatenated fields without lengths.
+- Reusing DSA, ECDSA, or Schnorr nonces.
+- Accepting signatures under the wrong public key or algorithm.
+- Treating a certificate chain as valid without hostname and usage checks.
+- Assuming signatures provide secrecy.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. State the EUF-CMA game for signatures.
+2. In the nonce-reuse equation, solve `7x=5 mod 19`.
+3. Explain why textbook RSA signatures are malleable.
+4. List four checks in certificate validation.
+5. Give an example where a valid signature is replayed in the wrong context.
+
+## Replies
+
+To the first objection: MAC verification is secret-key; signature verification
+is public-key. To the second: signatures cover bytes, not implied intent. To
+the third: certificates are signed statements that make public keys usable.
 
 ## Source Notes
 
-- Primary index: `docs/cryptography-source-notes.md`.
-- Source cache family: `sources/cryptography/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+This chapter uses the indexed sources for signature schemes, unforgeability,
+and certificates. Computations are original toy examples.

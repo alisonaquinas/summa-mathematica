@@ -1,12 +1,45 @@
-[
-  {
-    "id": "exr:cryptography-block-ciphers-and-modes-definition",
-    "prompt": "Write the central definition needed for Block Ciphers And Modes and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:cryptography-block-ciphers-and-modes-routing",
-    "prompt": "Give one problem that belongs in Block Ciphers And Modes and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "routine",
+      "anchor": "exr:03-block-ciphers-and-modes-1",
+      "difficulty": "routine",
+      "prompt": "Show that ECB leaks equality for any deterministic block cipher.",
+      "originality_signature": "03-block-ciphers-and-modes-1-cryptography-clean-room",
+      "solution_anchor": "sol:03-block-ciphers-and-modes-1"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:03-block-ciphers-and-modes-2",
+      "difficulty": "medium",
+      "prompt": "Decrypt one CBC block given D_K(C_i)=0110 and C_{i-1}=1011.",
+      "originality_signature": "03-block-ciphers-and-modes-2-cryptography-clean-room",
+      "solution_anchor": "sol:03-block-ciphers-and-modes-2"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:03-block-ciphers-and-modes-3",
+      "difficulty": "challenge",
+      "prompt": "State the repeated-input condition that breaks CTR privacy.",
+      "originality_signature": "03-block-ciphers-and-modes-3-cryptography-clean-room",
+      "solution_anchor": "sol:03-block-ciphers-and-modes-3"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:03-block-ciphers-and-modes-1",
+      "exercise_anchor": "exr:03-block-ciphers-and-modes-1",
+      "solution": "Solution should use the chapter definitions, visible hypotheses, and the concrete computation or caveat named in the prompt."
+    },
+    {
+      "anchor": "sol:03-block-ciphers-and-modes-2",
+      "exercise_anchor": "exr:03-block-ciphers-and-modes-2",
+      "solution": "Solution should use the chapter definitions, visible hypotheses, and the concrete computation or caveat named in the prompt."
+    },
+    {
+      "anchor": "sol:03-block-ciphers-and-modes-3",
+      "exercise_anchor": "exr:03-block-ciphers-and-modes-3",
+      "solution": "Solution should use the chapter definitions, visible hypotheses, and the concrete computation or caveat named in the prompt."
+    }
+  ]
+}

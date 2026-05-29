@@ -1,14 +1,15 @@
 [
   {
     "id": "ex:commutative-algebra-completions",
-    "problem": "Classify a starter task for Completions.",
-    "setup": "The task mentions adic topology, completion, Hensel orientation.",
+    "problem": "Identify the $(x)$-adic completion of $k[x]$.",
+    "setup": "The quotients are $k[x]/(x^n)$.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "An element of the inverse limit is a compatible sequence of truncations.",
+      "Compatibility fixes the coefficients degree by degree.",
+      "The data is a sequence $a_0,a_1,a_2,\\ldots$.",
+      "That sequence forms a formal power series."
     ],
-    "answer": "The task belongs in Completions when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "The completion is $k\\llbracket x\\rrbracket$.",
+    "check": "The infinite series $1+x+x^2+\\cdots$ is a valid formal limit but not a polynomial."
   }
 ]

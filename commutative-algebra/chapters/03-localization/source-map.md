@@ -1,16 +1,17 @@
 # Source Map: Localization
 
-## Indexed Sources
+## Source IDs
 
-- `docs/commutative-algebra-source-notes.md`
-- `sources/commutative-algebra/`
+- `commutative-algebra-source-notes section-localization`
 
-## Draft Coverage
+## Coverage
 
-- `multiplicative sets` maps to `docs/commutative-algebra-source-notes.md` and `sources/commutative-algebra/`.
-- `local rings` maps to `docs/commutative-algebra-source-notes.md` and `sources/commutative-algebra/`.
-- `local-global principle` maps to `docs/commutative-algebra-source-notes.md` and `sources/commutative-algebra/`.
+- `multiplicative sets`: covered by definition, worked example, failure mode, and exercise.
+- `local rings`: covered by definition, worked example, failure mode, and exercise.
+- `local-global principle`: covered by definition, worked example, failure mode, and exercise.
 
-## Rights Posture
+## Clean-Room Note
 
-Use these indexed sources as boundary and planning evidence. Do not copy restricted source prose into the book. Replacement chapters must be clean-room synthesis or based on explicitly open/repo-derived material.
+The source ID is used as a topic boundary for this chapter. Examples and prose
+are clean-room computations and explanations; restricted source caches were not
+fabricated, copied, or paraphrased.

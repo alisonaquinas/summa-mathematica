@@ -3,14 +3,69 @@
   "definitions": [
     {
       "id": "def:machine-learning-representation-learning",
-      "deps": []
+      "deps": [
+        "def:machine-learning-neural-networks"
+      ]
+    },
+    {
+      "id": "def:machine-learning-representation-map",
+      "deps": [
+        "def:machine-learning-representation-learning"
+      ]
+    },
+    {
+      "id": "def:machine-learning-pca-representation",
+      "deps": [
+        "def:machine-learning-representation-map",
+        "def:machine-learning-linear-models"
+      ]
+    },
+    {
+      "id": "def:machine-learning-autoencoder",
+      "deps": [
+        "def:machine-learning-representation-map",
+        "def:machine-learning-neural-networks"
+      ]
+    },
+    {
+      "id": "def:machine-learning-transfer-representation",
+      "deps": [
+        "def:machine-learning-representation-map"
+      ]
+    },
+    {
+      "id": "def:machine-learning-reconstruction-vs-task-quality",
+      "deps": [
+        "def:machine-learning-autoencoder",
+        "def:machine-learning-loss-and-risk"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:machine-learning-representation-learning-test",
-      "deps": []
+      "deps": [
+        "def:machine-learning-representation-learning",
+        "def:machine-learning-representation-map",
+        "def:machine-learning-pca-representation",
+        "def:machine-learning-autoencoder",
+        "def:machine-learning-transfer-representation",
+        "def:machine-learning-reconstruction-vs-task-quality"
+      ]
     }
   ],
-  "exports": []
+  "dependencies": [
+    "03-linear-models",
+    "09-neural-networks",
+    "12-unsupervised-learning"
+  ],
+  "exports": [
+    "def:machine-learning-representation-learning",
+    "def:machine-learning-representation-map",
+    "def:machine-learning-pca-representation",
+    "def:machine-learning-autoencoder",
+    "def:machine-learning-transfer-representation",
+    "def:machine-learning-reconstruction-vs-task-quality",
+    "thm:machine-learning-representation-learning-test"
+  ]
 }

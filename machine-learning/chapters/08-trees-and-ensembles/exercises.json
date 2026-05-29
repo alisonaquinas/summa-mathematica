@@ -47,6 +47,14 @@
       "prompt": "Current predictions are $(1,1)$, labels are $(2,0)$, a residual tree predicts $(1,-1)$, and shrinkage is $0.3$. Compute the boosted predictions.",
       "originality_signature": "08-trees-boosting-residual-step",
       "solution_anchor": "sol:08-trees-and-ensembles-boosting"
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:08-trees-and-ensembles-threshold-search",
+      "difficulty": "medium",
+      "prompt": "Sorted examples are $(1,0),(3,1),(5,1),(8,0)$. Test thresholds $2,4,6.5$ by weighted Gini and choose the best.",
+      "originality_signature": "08-trees-threshold-search-gini",
+      "solution_anchor": "sol:08-trees-and-ensembles-threshold-search"
     }
   ],
   "solutions": [
@@ -79,6 +87,11 @@
       "anchor": "sol:08-trees-and-ensembles-boosting",
       "exercise_anchor": "exr:08-trees-and-ensembles-boosting",
       "solution": "Add $0.3(1,-1)=(0.3,-0.3)$ to get predictions $(1.3,0.7)$. The step moves toward residuals but does not fully fit them."
+    },
+    {
+      "anchor": "sol:08-trees-and-ensembles-threshold-search",
+      "exercise_anchor": "exr:08-trees-and-ensembles-threshold-search",
+      "solution": "For $c=2$, left is pure and right has labels $(1,1,0)$, weighted Gini is $(1/4)0+(3/4)(4/9)=1/3$. For $c=4$, left has $(0,1)$ and right has $(1,0)$, weighted Gini is $(2/4)(1/2)+(2/4)(1/2)=1/2$. For $c=6.5$, left has $(0,1,1)$ and right is pure, weighted Gini is $1/3$. Thresholds $2$ and $6.5$ tie among the tested candidates."
     }
   ]
 }

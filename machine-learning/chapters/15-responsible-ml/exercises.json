@@ -47,6 +47,14 @@
       "prompt": "A calibrated model has unequal positive prediction rates across two groups with different base rates. Explain why demographic parity and calibration may conflict and what the review must document.",
       "originality_signature": "15-responsible-fairness-conflict",
       "solution_anchor": "sol:15-responsible-ml-fairness-conflict"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:15-responsible-ml-gate",
+      "difficulty": "challenge",
+      "prompt": "A fraud model has acceptable overall precision, but one subgroup has twice the false-positive rate and the team has no rollback owner. Choose pass, conditional pass, or block, and justify.",
+      "originality_signature": "15-responsible-deployment-gate",
+      "solution_anchor": "sol:15-responsible-ml-gate"
     }
   ],
   "solutions": [
@@ -79,6 +87,11 @@
       "anchor": "sol:15-responsible-ml-fairness-conflict",
       "exercise_anchor": "exr:15-responsible-ml-fairness-conflict",
       "solution": "Equal positive rates can require group-specific thresholds or score transformations, which can break calibration or move error burdens. The review must state the deployment harm, chosen criterion, uncertainty, mitigation, owner, and escalation path."
+    },
+    {
+      "anchor": "sol:15-responsible-ml-gate",
+      "exercise_anchor": "exr:15-responsible-ml-gate",
+      "solution": "Block or at most conditional pass. The doubled false-positive rate is an unresolved subgroup harm, and no rollback owner means deployment control is incomplete. A pass requires mitigation, uncertainty reporting, monitoring trigger, owner, and escalation path."
     }
   ]
 }

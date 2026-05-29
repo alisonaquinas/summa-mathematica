@@ -12,9 +12,29 @@
       ]
     },
     {
-      "id": "def:machine-learning-boosting-residual-step",
+      "id": "def:machine-learning-threshold-search",
+      "deps": [
+        "def:machine-learning-impurity-reduction"
+      ]
+    },
+    {
+      "id": "def:machine-learning-cost-complexity-pruning",
+      "deps": [
+        "def:machine-learning-trees-and-ensembles",
+        "def:machine-learning-validation-selection"
+      ]
+    },
+    {
+      "id": "def:machine-learning-random-forest-aggregation",
       "deps": [
         "def:machine-learning-trees-and-ensembles"
+      ]
+    },
+    {
+      "id": "def:machine-learning-boosting-residual-step",
+      "deps": [
+        "def:machine-learning-trees-and-ensembles",
+        "def:machine-learning-loss-and-risk"
       ]
     }
   ],
@@ -24,6 +44,9 @@
       "deps": [
         "def:machine-learning-trees-and-ensembles",
         "def:machine-learning-impurity-reduction",
+        "def:machine-learning-threshold-search",
+        "def:machine-learning-cost-complexity-pruning",
+        "def:machine-learning-random-forest-aggregation",
         "def:machine-learning-boosting-residual-step"
       ]
     }
@@ -37,6 +60,9 @@
   "exports": [
     "def:machine-learning-trees-and-ensembles",
     "def:machine-learning-impurity-reduction",
+    "def:machine-learning-threshold-search",
+    "def:machine-learning-cost-complexity-pruning",
+    "def:machine-learning-random-forest-aggregation",
     "def:machine-learning-boosting-residual-step",
     "thm:machine-learning-trees-and-ensembles-test"
   ]

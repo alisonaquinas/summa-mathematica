@@ -16,6 +16,19 @@
       "deps": [
         "def:machine-learning-responsible-ml"
       ]
+    },
+    {
+      "id": "def:machine-learning-responsible-evaluation-gate",
+      "deps": [
+        "def:machine-learning-responsible-ml",
+        "def:machine-learning-evaluation"
+      ]
+    },
+    {
+      "id": "def:machine-learning-governance-continuation-flag",
+      "deps": [
+        "def:machine-learning-responsible-evaluation-gate"
+      ]
     }
   ],
   "theorems": [
@@ -24,7 +37,9 @@
       "deps": [
         "def:machine-learning-responsible-ml",
         "def:machine-learning-subgroup-uncertainty",
-        "def:machine-learning-fairness-conflict"
+        "def:machine-learning-fairness-conflict",
+        "def:machine-learning-responsible-evaluation-gate",
+        "def:machine-learning-governance-continuation-flag"
       ]
     }
   ],
@@ -36,6 +51,8 @@
     "def:machine-learning-responsible-ml",
     "def:machine-learning-subgroup-uncertainty",
     "def:machine-learning-fairness-conflict",
+    "def:machine-learning-responsible-evaluation-gate",
+    "def:machine-learning-governance-continuation-flag",
     "thm:machine-learning-responsible-ml-test"
   ]
 }

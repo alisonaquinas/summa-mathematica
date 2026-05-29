@@ -3,14 +3,56 @@
   "definitions": [
     {
       "id": "def:machine-learning-loss-and-risk",
-      "deps": []
+      "deps": [
+        "def:machine-learning-supervised-learning"
+      ]
+    },
+    {
+      "id": "def:machine-learning-per-example-loss",
+      "deps": [
+        "def:machine-learning-loss-and-risk"
+      ]
+    },
+    {
+      "id": "def:machine-learning-empirical-risk",
+      "deps": [
+        "def:machine-learning-per-example-loss"
+      ]
+    },
+    {
+      "id": "def:machine-learning-expected-risk",
+      "deps": [
+        "def:machine-learning-empirical-risk"
+      ]
+    },
+    {
+      "id": "def:machine-learning-metric-mismatch",
+      "deps": [
+        "def:machine-learning-loss-and-risk"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:machine-learning-loss-and-risk-test",
-      "deps": []
+      "deps": [
+        "def:machine-learning-loss-and-risk",
+        "def:machine-learning-per-example-loss",
+        "def:machine-learning-empirical-risk",
+        "def:machine-learning-expected-risk",
+        "def:machine-learning-metric-mismatch"
+      ]
     }
   ],
-  "exports": []
+  "dependencies": [
+    "01-supervised-learning"
+  ],
+  "exports": [
+    "def:machine-learning-loss-and-risk",
+    "def:machine-learning-per-example-loss",
+    "def:machine-learning-empirical-risk",
+    "def:machine-learning-expected-risk",
+    "def:machine-learning-metric-mismatch",
+    "thm:machine-learning-loss-and-risk-test"
+  ]
 }

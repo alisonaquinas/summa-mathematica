@@ -47,6 +47,22 @@
       "prompt": "Choose between a flow, VAE, GAN, and diffusion model for anomaly scoring versus image ideation. State which evaluation axis each choice protects.",
       "originality_signature": "13-generative-family-tradeoff",
       "solution_anchor": "sol:13-generative-models-family-choice"
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:13-generative-models-diffusion-step",
+      "difficulty": "medium",
+      "prompt": "At one diffusion noise level, true scalar noise is $-0.4$ and the model predicts $-0.1$. Compute squared denoising loss and state why this is not a likelihood.",
+      "originality_signature": "13-generative-diffusion-denoising-step",
+      "solution_anchor": "sol:13-generative-models-diffusion-step"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:13-generative-models-likelihood-diversity",
+      "difficulty": "challenge",
+      "prompt": "Model A has lower held-out negative log likelihood but duplicates many samples. Model B has higher negative log likelihood but covers more validation subtypes. Decide for anomaly scoring and for creative sampling.",
+      "originality_signature": "13-generative-likelihood-diversity-axis",
+      "solution_anchor": "sol:13-generative-models-likelihood-diversity"
     }
   ],
   "solutions": [
@@ -79,6 +95,16 @@
       "anchor": "sol:13-generative-models-family-choice",
       "exercise_anchor": "exr:13-generative-models-family-choice",
       "solution": "Anomaly scoring needs likelihood or calibrated density, so a flow or explicit density model is easiest to justify. Image ideation may prioritize fidelity and diversity, making GAN or diffusion candidates plausible; report lack of exact likelihood as a limitation."
+    },
+    {
+      "anchor": "sol:13-generative-models-diffusion-step",
+      "exercise_anchor": "exr:13-generative-models-diffusion-step",
+      "solution": "Error is $-0.4-(-0.1)=-0.3$, so squared denoising loss is $0.09$. This trains a reverse-step predictor; it does not directly compute normalized $p_\\theta(x)$."
+    },
+    {
+      "anchor": "sol:13-generative-models-likelihood-diversity",
+      "exercise_anchor": "exr:13-generative-models-likelihood-diversity",
+      "solution": "For anomaly scoring, Model A is better aligned because likelihood is the decision signal, though duplication remains a warning. For creative sampling, Model B may be better because subtype coverage is load-bearing. The report must state which axis is selected and which risk remains."
     }
   ]
 }

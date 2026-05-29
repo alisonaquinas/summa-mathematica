@@ -3,11 +3,11 @@
 score: 18/20
 
 - question form: the chapter opens with a focused question and answers it directly.
-- objections: algorithm-only, metric-only, and deployment-only misunderstandings are addressed in the worked material.
-- contrary: the main principle identifies what must be specified before the technique is considered complete.
-- main answer: definitions and completion tests precede worked examples.
-- replies: diagnostics repair common student mistakes with chapter-specific evidence.
-- logical flow: source-boundary note, object definition, calculation, diagnostic, and workflow appear in teachable order.
-- voice: impersonal mathematical exposition with explicit limits where the source lane is continuation-derived.
-- term control: Split criterion, impurity reduction, pruning, bagging, random forests, boosting, and feature-importance limits are distinguished.
-- residual risk: source-boundary limits are documented where topics extend beyond first-wave lanes.
+- objections: the chapter now addresses one-split intuition, unvalidated deep trees, forest-as-causality, and boosting-as-magic misunderstandings.
+- contrary: the completion test requires split candidates, impurity or loss reduction, stopping or pruning, aggregation, metric, and source boundary.
+- main answer: definition, source-scope limit, Gini mechanics, threshold search, pruning, forest aggregation, and boosting appear before checklist.
+- replies: threshold-search, validation, residual-boosting, and leakage examples each repair a distinct student error.
+- logical flow: source boundary leads to split mechanics, then complexity control, then ensemble aggregation.
+- voice: impersonal mathematical exposition with explicit limits where CART and random forests remain continuation-derived.
+- term control: Threshold search, impurity reduction, pre/post pruning, cost penalty, bagging, random forests, residual/gradient boosting, and feature-importance limits are distinguished.
+- residual risk: no full external tree source is claimed; chapter is scoped as compact survey replacement only.

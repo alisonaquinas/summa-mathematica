@@ -34,5 +34,17 @@
     ],
     "answer": "The conflict is a policy and measurement choice that must be documented before deployment.",
     "check": "Responsible review reports trade-offs, not only the most favorable metric."
+  },
+  {
+    "id": "ex:15-responsible-ml-gate",
+    "problem": "A clinical triage model has strong overall AUROC, rural recall $0.55$, urban recall $0.78$, and no monitoring owner.",
+    "setup": "Deployment affects patient prioritization, so subgroup recall and owner assignment are gate requirements.",
+    "steps": [
+      "Report the subgroup recall gap with uncertainty.",
+      "Treat missing monitoring ownership as an operational gate failure.",
+      "Block or condition deployment until mitigation and owner are specified."
+    ],
+    "answer": "The gate should not pass as-is.",
+    "check": "High aggregate discrimination does not override failed subgroup and operational gates."
   }
 ]

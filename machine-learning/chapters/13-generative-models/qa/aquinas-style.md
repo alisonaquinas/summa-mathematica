@@ -3,11 +3,11 @@
 score: 18/20
 
 - question form: the chapter opens with a focused question and answers it directly.
-- objections: algorithm-only, metric-only, and deployment-only misunderstandings are addressed in the worked material.
-- contrary: the main principle identifies what must be specified before the technique is considered complete.
-- main answer: definitions and completion tests precede worked examples.
-- replies: diagnostics repair common student mistakes with chapter-specific evidence.
-- logical flow: source-boundary note, object definition, calculation, diagnostic, and workflow appear in teachable order.
-- voice: impersonal mathematical exposition with explicit limits where the source lane is continuation-derived.
-- term control: Explicit likelihoods, VAEs, GANs, flows, diffusion/score models, and fidelity-diversity trade-offs are separated.
-- residual risk: source-boundary limits are documented where topics extend beyond first-wave lanes.
+- objections: the chapter now addresses likelihood-only, picture-only, one-step-diffusion, and model-family-dominance misunderstandings.
+- contrary: the completion test requires sampling rule, objective, likelihood status, latent structure, evaluation axis, and failure mode.
+- main answer: source-scope note, family table, ELBO, GAN, flow, denoising, and evaluation trade-off examples appear before workflow.
+- replies: ELBO, mode collapse, denoising loss, and likelihood-versus-diversity examples repair separate misconceptions.
+- logical flow: density and latent-variable foundations lead to neural families, then diffusion continuation, then evaluation routing.
+- voice: impersonal mathematical exposition with explicit limits where diffusion and score models remain continuation-derived.
+- term control: Exact likelihood, lower bound, implicit sampler, invertible map, forward corruption, reverse denoising, fidelity, diversity, and memorization risk are separated.
+- residual risk: chapter is survey replacement only; no full modern generative-model source cache is claimed.

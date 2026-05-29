@@ -34,5 +34,29 @@
     ],
     "answer": "The medical task prioritizes likelihood; the design task prioritizes fidelity/diversity.",
     "check": "The evaluation metric must match the use case."
+  },
+  {
+    "id": "ex:13-generative-models-diffusion-step",
+    "problem": "At one noise level, true scalar noise is $0.8$ and the model predicts $0.5$. Compute squared denoising loss.",
+    "setup": "Use $(\\epsilon-\\epsilon_\\theta)^2$ for this scalar case.",
+    "steps": [
+      "Error is $0.8-0.5=0.3$.",
+      "Squared loss is $0.09$.",
+      "The same target is averaged over data, noise, and time levels."
+    ],
+    "answer": "The scalar denoising loss is $0.09$.",
+    "check": "This is a one-step denoising target, not a complete likelihood calculation."
+  },
+  {
+    "id": "ex:13-generative-models-likelihood-diversity",
+    "problem": "Model A has better held-out negative log likelihood but repeats samples; Model B has worse likelihood but better subtype coverage. Choose by deployment task.",
+    "setup": "Likelihood and diversity protect different axes.",
+    "steps": [
+      "For anomaly scoring, likelihood is load-bearing.",
+      "For ideation or augmentation, coverage and diversity are load-bearing.",
+      "Report which axis was sacrificed."
+    ],
+    "answer": "Neither model dominates without a deployment metric.",
+    "check": "Visual quality, likelihood, and diversity must not be collapsed into one claim."
   }
 ]

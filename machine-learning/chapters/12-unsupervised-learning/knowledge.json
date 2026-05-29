@@ -4,13 +4,66 @@
     {
       "id": "def:machine-learning-unsupervised-learning",
       "deps": []
+    },
+    {
+      "id": "def:machine-learning-k-means-objective",
+      "deps": [
+        "def:machine-learning-unsupervised-learning"
+      ]
+    },
+    {
+      "id": "def:machine-learning-gmm-soft-clustering",
+      "deps": [
+        "def:machine-learning-unsupervised-learning",
+        "def:machine-learning-probabilistic-models"
+      ]
+    },
+    {
+      "id": "def:machine-learning-unsupervised-pca",
+      "deps": [
+        "def:machine-learning-unsupervised-learning",
+        "def:machine-learning-pca-representation"
+      ]
+    },
+    {
+      "id": "def:machine-learning-cluster-count-selection",
+      "deps": [
+        "def:machine-learning-k-means-objective",
+        "def:machine-learning-validation-selection"
+      ]
+    },
+    {
+      "id": "def:machine-learning-cluster-interpretation-limit",
+      "deps": [
+        "def:machine-learning-unsupervised-learning"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:machine-learning-unsupervised-learning-test",
-      "deps": []
+      "deps": [
+        "def:machine-learning-unsupervised-learning",
+        "def:machine-learning-k-means-objective",
+        "def:machine-learning-gmm-soft-clustering",
+        "def:machine-learning-unsupervised-pca",
+        "def:machine-learning-cluster-count-selection",
+        "def:machine-learning-cluster-interpretation-limit"
+      ]
     }
   ],
-  "exports": []
+  "dependencies": [
+    "10-representation-learning",
+    "11-probabilistic-models",
+    "14-evaluation"
+  ],
+  "exports": [
+    "def:machine-learning-unsupervised-learning",
+    "def:machine-learning-k-means-objective",
+    "def:machine-learning-gmm-soft-clustering",
+    "def:machine-learning-unsupervised-pca",
+    "def:machine-learning-cluster-count-selection",
+    "def:machine-learning-cluster-interpretation-limit",
+    "thm:machine-learning-unsupervised-learning-test"
+  ]
 }

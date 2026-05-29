@@ -17,12 +17,14 @@ exports:
 
 ## Question
 
-How can responsibility be made measurable in an ML workflow?
+How can responsible evaluation make deployment risk measurable without claiming a full fairness or privacy textbook?
 
 ## Answer
 
 > [!def] Machine Learning Responsible Ml {#def:machine-learning-responsible-ml}
-> Responsible ML treats model behavior as a set of measurable constraints and review duties: subgroup performance, fairness criteria, privacy, robustness, security, shift monitoring, documentation, and human impact.
+> A responsible-evaluation review is a deployment gate that states affected parties, deployment decision, subgroup metrics, fairness criterion, privacy and robustness risks, monitoring plan, owner, and escalation rule.
+
+This chapter narrows the claim to responsible evaluation and deployment gating. The direct source lanes support evaluation discipline, generalization, monitoring, and practical failure diagnosis. Fairness criteria, privacy minimization, governance artifacts, and human-impact review are clean-room continuation flags taught as required review questions, not as a complete source-backed responsible-ML treatise.
 
 Evaluation must be sliced by relevant groups. For a loan model, false-negative rate by group is:
 
@@ -32,10 +34,10 @@ $$
 
 Equal opportunity asks recall or true-positive rate to be similar across groups. Demographic parity asks positive prediction rates to be similar. These criteria can conflict with calibration and business constraints; the report must name the chosen criterion and why it fits the use case.
 
-Responsibility also includes data consent, minimization, robustness to perturbations, privacy risk, monitoring for distribution shift, and documentation through model cards or datasheets.
+Responsibility also includes data consent, minimization, robustness to perturbations, privacy risk, monitoring for distribution shift, and documentation through model cards or datasheets. In this book those are gate checks: each one must be answered before deployment, but the chapter does not claim to teach every legal, organizational, or privacy-engineering detail.
 
 > [!thm] Machine Learning Responsible Ml Test {#thm:machine-learning-responsible-ml-test}
-> A responsible-ML review is complete only when it states affected parties, deployment decision, subgroup metrics, fairness criterion, privacy/robustness risks, monitoring plan, and escalation rule.
+> A responsible-evaluation review is complete only when it states affected parties, deployment decision, subgroup metrics with uncertainty, fairness criterion, privacy/robustness flags, monitoring trigger, owner, and escalation rule.
 > [!proof]
 > Harm happens in deployment, not in an aggregate metric alone. Subgroup and operational checks connect model behavior to the people and decisions affected.
 
@@ -96,14 +98,41 @@ Fairness criteria can conflict. In a calibrated risk model with different base r
 
 Governance artifacts are part of the math workflow when they constrain deployment. A minimal model card records intended use, forbidden use, training data limits, subgroup metrics with uncertainty, known failure modes, monitoring triggers, and rollback owner.
 
+## Gate Semantics
+
+A responsible-evaluation gate should produce one of three outcomes:
+
+| Outcome | Meaning | Required action |
+| --- | --- | --- |
+| Pass | constraints met with documented uncertainty | deploy within stated use |
+| Conditional pass | risk remains but mitigation is active | deploy only with owner, monitoring, and review date |
+| Block | unresolved harm, leakage, privacy risk, or shift risk | do not deploy until repaired |
+
+This gate language matters because responsible review is not a decorative appendix. If subgroup recall fails a predeclared threshold, if a privacy review cannot justify a sensitive feature, or if the model has no rollback owner, the workflow stops.
+
+> [!example] Deployment gate decision {#ex:15-responsible-ml-gate}
+> **Problem.** A clinical triage model has strong overall AUROC, but recall for rural patients is $0.55$ versus $0.78$ for urban patients. The team has no monitoring owner.
+>
+> **Setup.** The deployment decision affects patient prioritization, so subgroup recall and owner assignment are gate requirements.
+>
+> **Steps.**
+> 1. Compute and report the subgroup gap with uncertainty.
+> 2. Treat missing monitoring ownership as an operational failure, not a documentation detail.
+> 3. Block or condition deployment until mitigation and owner are specified.
+>
+> **Answer.** The gate should not pass as-is.
+>
+> **Check.** High aggregate discrimination does not override failed subgroup and operational gates.
+
 ## Review Checklist
 
 1. Define deployment decision and affected parties.
 2. Audit data provenance and consent.
 3. Compute subgroup metrics and uncertainty.
 4. State fairness criterion and trade-offs.
-5. Test robustness, privacy, and shift.
+5. Test robustness, privacy, and shift as deployment gate flags.
 6. Document limits, owner, and rollback path.
+7. Mark fairness, privacy, and governance depth as continuation-derived unless stronger local sources are added.
 
 ## Common Failure Mode
 

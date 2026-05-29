@@ -3,14 +3,66 @@
   "definitions": [
     {
       "id": "def:machine-learning-classification",
-      "deps": []
+      "deps": [
+        "def:machine-learning-supervised-learning"
+      ]
+    },
+    {
+      "id": "def:machine-learning-score-probability-label",
+      "deps": [
+        "def:machine-learning-classification"
+      ]
+    },
+    {
+      "id": "def:machine-learning-threshold-cost-tradeoff",
+      "deps": [
+        "def:machine-learning-score-probability-label",
+        "def:machine-learning-loss-and-risk"
+      ]
+    },
+    {
+      "id": "def:machine-learning-naive-bayes-classifier",
+      "deps": [
+        "def:machine-learning-classification"
+      ]
+    },
+    {
+      "id": "def:machine-learning-confusion-metrics",
+      "deps": [
+        "def:machine-learning-threshold-cost-tradeoff"
+      ]
+    },
+    {
+      "id": "def:machine-learning-imbalance-diagnosis",
+      "deps": [
+        "def:machine-learning-confusion-metrics"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:machine-learning-classification-test",
-      "deps": []
+      "deps": [
+        "def:machine-learning-classification",
+        "def:machine-learning-score-probability-label",
+        "def:machine-learning-threshold-cost-tradeoff",
+        "def:machine-learning-naive-bayes-classifier",
+        "def:machine-learning-confusion-metrics",
+        "def:machine-learning-imbalance-diagnosis"
+      ]
     }
   ],
-  "exports": []
+  "dependencies": [
+    "01-supervised-learning",
+    "02-loss-and-risk"
+  ],
+  "exports": [
+    "def:machine-learning-classification",
+    "def:machine-learning-score-probability-label",
+    "def:machine-learning-threshold-cost-tradeoff",
+    "def:machine-learning-naive-bayes-classifier",
+    "def:machine-learning-confusion-metrics",
+    "def:machine-learning-imbalance-diagnosis",
+    "thm:machine-learning-classification-test"
+  ]
 }

@@ -2,13 +2,12 @@
 
 score: 18/20
 
-- question form: explicit opening question.
-- objections: procedure-only, example-only, and edge-case objections are
-  addressed.
-- contrary: concise principle about object, hypotheses, construction, and
-  verification.
-- main answer: definitions/theorems precede examples.
-- replies: replies match all objections.
-- logical flow: topic concepts lead to method and verification.
-- voice: impersonal mathematical exposition.
-- term control: Overfitting, underfitting, capacity, L2/ridge are distinguished.
+- question form: asks how regularization controls capacity instead of chasing training loss.
+- objections: repairs "regularization always lowers training error," "large model is always better," and "test set tunes lambda" errors.
+- contrary: the chapter test requires penalty, capacity effect, validation selection, and bias-variance diagnosis.
+- main answer: ridge, lasso, dropout, early stopping, and validation curves are linked by capacity control.
+- replies: worked examples show why validation, not training loss alone, chooses strength.
+- logical flow: overfit diagnosis leads to penalty methods, implicit regularizers, and selection procedure.
+- voice: concise mathematical exposition with model-selection discipline.
+- term control: ridge, lasso, weight decay, dropout, early stopping, validation, bias, and variance are separated.
+- residual risk: sidecar now exports the key concepts taught in the body.

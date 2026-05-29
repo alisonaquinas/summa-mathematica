@@ -3,14 +3,67 @@
   "definitions": [
     {
       "id": "def:machine-learning-regularization",
-      "deps": []
+      "deps": [
+        "def:machine-learning-loss-and-risk"
+      ]
+    },
+    {
+      "id": "def:machine-learning-capacity-control",
+      "deps": [
+        "def:machine-learning-regularization"
+      ]
+    },
+    {
+      "id": "def:machine-learning-ridge-l2-penalty",
+      "deps": [
+        "def:machine-learning-regularization"
+      ]
+    },
+    {
+      "id": "def:machine-learning-lasso-l1-penalty",
+      "deps": [
+        "def:machine-learning-regularization"
+      ]
+    },
+    {
+      "id": "def:machine-learning-dropout-and-early-stopping",
+      "deps": [
+        "def:machine-learning-capacity-control"
+      ]
+    },
+    {
+      "id": "def:machine-learning-validation-selection",
+      "deps": [
+        "def:machine-learning-baseline-heldout-evaluation",
+        "def:machine-learning-regularization"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:machine-learning-regularization-test",
-      "deps": []
+      "deps": [
+        "def:machine-learning-regularization",
+        "def:machine-learning-capacity-control",
+        "def:machine-learning-ridge-l2-penalty",
+        "def:machine-learning-lasso-l1-penalty",
+        "def:machine-learning-dropout-and-early-stopping",
+        "def:machine-learning-validation-selection"
+      ]
     }
   ],
-  "exports": []
+  "dependencies": [
+    "02-loss-and-risk",
+    "03-linear-models",
+    "04-optimization"
+  ],
+  "exports": [
+    "def:machine-learning-regularization",
+    "def:machine-learning-capacity-control",
+    "def:machine-learning-ridge-l2-penalty",
+    "def:machine-learning-lasso-l1-penalty",
+    "def:machine-learning-dropout-and-early-stopping",
+    "def:machine-learning-validation-selection",
+    "thm:machine-learning-regularization-test"
+  ]
 }

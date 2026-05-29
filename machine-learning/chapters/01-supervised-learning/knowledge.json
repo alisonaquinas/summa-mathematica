@@ -4,13 +4,52 @@
     {
       "id": "def:machine-learning-supervised-learning",
       "deps": []
+    },
+    {
+      "id": "def:machine-learning-data-contract",
+      "deps": [
+        "def:machine-learning-supervised-learning"
+      ]
+    },
+    {
+      "id": "def:machine-learning-prediction-time-features",
+      "deps": [
+        "def:machine-learning-data-contract"
+      ]
+    },
+    {
+      "id": "def:machine-learning-baseline-heldout-evaluation",
+      "deps": [
+        "def:machine-learning-data-contract"
+      ]
+    },
+    {
+      "id": "def:machine-learning-leakage-repair",
+      "deps": [
+        "def:machine-learning-prediction-time-features",
+        "def:machine-learning-baseline-heldout-evaluation"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:machine-learning-supervised-learning-test",
-      "deps": []
+      "deps": [
+        "def:machine-learning-supervised-learning",
+        "def:machine-learning-data-contract",
+        "def:machine-learning-prediction-time-features",
+        "def:machine-learning-baseline-heldout-evaluation",
+        "def:machine-learning-leakage-repair"
+      ]
     }
   ],
-  "exports": []
+  "dependencies": [],
+  "exports": [
+    "def:machine-learning-supervised-learning",
+    "def:machine-learning-data-contract",
+    "def:machine-learning-prediction-time-features",
+    "def:machine-learning-baseline-heldout-evaluation",
+    "def:machine-learning-leakage-repair",
+    "thm:machine-learning-supervised-learning-test"
+  ]
 }

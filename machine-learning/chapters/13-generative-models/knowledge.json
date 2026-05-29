@@ -16,6 +16,19 @@
       "deps": [
         "def:machine-learning-generative-models"
       ]
+    },
+    {
+      "id": "def:machine-learning-diffusion-forward-reverse",
+      "deps": [
+        "def:machine-learning-diffusion-denoising"
+      ]
+    },
+    {
+      "id": "def:machine-learning-generative-evaluation-axes",
+      "deps": [
+        "def:machine-learning-likelihood-tractability",
+        "def:machine-learning-evaluation"
+      ]
     }
   ],
   "theorems": [
@@ -24,7 +37,9 @@
       "deps": [
         "def:machine-learning-generative-models",
         "def:machine-learning-likelihood-tractability",
-        "def:machine-learning-diffusion-denoising"
+        "def:machine-learning-diffusion-denoising",
+        "def:machine-learning-diffusion-forward-reverse",
+        "def:machine-learning-generative-evaluation-axes"
       ]
     }
   ],
@@ -38,6 +53,8 @@
     "def:machine-learning-generative-models",
     "def:machine-learning-likelihood-tractability",
     "def:machine-learning-diffusion-denoising",
+    "def:machine-learning-diffusion-forward-reverse",
+    "def:machine-learning-generative-evaluation-axes",
     "thm:machine-learning-generative-models-test"
   ]
 }

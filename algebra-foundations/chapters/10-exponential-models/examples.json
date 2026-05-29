@@ -78,5 +78,19 @@
     ],
     "answer": "The student's claim is not supported. The table shows constant additive change, not constant multiplicative change.",
     "check": "The model-type test rejects the exponential claim before any exponential formula is chosen."
+  },
+  {
+    "id": "ex:exponential-fit-residuals",
+    "problem": "A data set gives \\((t,y)=(0,52),(1,64),(2,81),(3,101)\\). A calculator reports the exponential fit \\(\\hat y=51.5(1.25)^t\\). Compute fitted values and residuals, then state whether this is an exact model.",
+    "setup": "Use residual \\(y-\\hat y\\). Exact exponential data would have zero residuals at all listed points.",
+    "steps": [
+      "At \\(t=0\\), \\(\\hat y=51.5\\), so the residual is \\(52-51.5=0.5\\).",
+      "At \\(t=1\\), \\(\\hat y=64.375\\), so the residual is \\(64-64.375=-0.375\\).",
+      "At \\(t=2\\), \\(\\hat y\\approx 80.47\\), so the residual is about \\(0.53\\).",
+      "At \\(t=3\\), \\(\\hat y\\approx 100.59\\), so the residual is about \\(0.41\\).",
+      "The residuals are small, but not all zero, so the formula is a fitted trend rather than an exact data law."
+    ],
+    "answer": "The fit is locally reasonable for these data, with multiplier \\(1.25\\) per time step, but it is approximate and should not be extrapolated far without more evidence.",
+    "check": "The residual table tests the model against the actual data instead of accepting the exponential form by appearance."
   }
 ]

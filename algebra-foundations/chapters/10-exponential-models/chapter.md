@@ -19,6 +19,9 @@ kg_deps:
     - def:continuous-exponential-model
   def:exponential-transformation:
     - def:exponential-function
+  def:exponential-data-fitting:
+    - def:exponential-function
+    - def:interpolation-and-extrapolation
   thm:two-point-exponential-parameter-test:
     - def:discrete-exponential-model
   thm:exponential-model-verification-test:
@@ -37,6 +40,7 @@ exports:
   - def:doubling-time-and-half-life
   - def:compound-interest-model
   - def:exponential-transformation
+  - def:exponential-data-fitting
   - thm:two-point-exponential-parameter-test
   - thm:exponential-model-verification-test
   - thm:algebra-foundations-exponential-models-test
@@ -57,6 +61,7 @@ How should a learner build and use exponential models without treating every fas
 - Use compound interest, doubling time, and half-life formulas with correct units.
 - Describe transformations and horizontal asymptotes of exponential graphs.
 - Verify that a model reproduces the data used to build it.
+- Interpret a given exponential fit or log-transformed trend with residuals and prediction warnings.
 - State prediction limits, especially for extrapolation and for data that do not show a constant factor.
 
 ## Prerequisites
@@ -188,6 +193,41 @@ For \(f(t)=ab^t\), the horizontal asymptote is \(y=0\). The graph approaches thi
 > 4. The value at \(t=1\) is \(3(2)^0-4=-1\), giving a convenient point.
 > **Answer.** The graph grows, is shifted right \(1\), is shifted down \(4\), has horizontal asymptote \(y=-4\), and passes through \((1,-1)\).
 > **Check.** As \(t\) becomes very negative, \(2^{t-1}\) approaches \(0\), so \(g(t)\) approaches \(-4\).
+
+### Fitting And Noisy Data
+
+> [!def] Exponential data fitting {#def:exponential-data-fitting}
+> Exponential data fitting uses an exponential model as an approximate trend
+> for positive data that are close to constant-ratio behavior. A fitted model
+> must be checked with residuals, not merely with the fact that the outputs
+> increase.
+
+At this level, the fitting workflow usually starts from given regression
+output or from a supplied log-transformed line. If a calculator reports
+\(A(t)=a b^t\), read \(a\) as the fitted initial value and \(b\) as the fitted
+one-step multiplier. Then compute residuals \(y-\hat y\) at the data points.
+Small residuals with no obvious pattern support the model locally; patterned
+residuals or changing ratios warn that the exponential formula is only a weak
+summary.
+
+> [!example] Read an exponential fit with residuals {#ex:exponential-fit-residuals}
+> **Problem.** A data set gives \((t,y)=(0,52),(1,64),(2,81),(3,101)\). A
+> calculator reports the exponential fit \(\hat y=51.5(1.25)^t\). Compute
+> fitted values and residuals, then state whether this is an exact model.
+> **Setup.** Use residual \(y-\hat y\). Exact exponential data would have zero
+> residuals at all listed points.
+> **Steps.**
+> 1. At \(t=0\), \(\hat y=51.5\), so the residual is \(52-51.5=0.5\).
+> 2. At \(t=1\), \(\hat y=64.375\), so the residual is \(64-64.375=-0.375\).
+> 3. At \(t=2\), \(\hat y\approx 80.47\), so the residual is about \(0.53\).
+> 4. At \(t=3\), \(\hat y\approx 100.59\), so the residual is about \(0.41\).
+> 5. The residuals are small, but not all zero, so the formula is a fitted
+>    trend rather than an exact data law.
+> **Answer.** The fit is locally reasonable for these data, with multiplier
+> \(1.25\) per time step, but it is approximate and should not be extrapolated
+> far without more evidence.
+> **Check.** The residual table tests the model against the actual data instead
+> of accepting the exponential form by appearance.
 
 ### Model Verification And Limits
 

@@ -9,6 +9,7 @@ exports:
   - def:real-number-class-ladder
   - def:algebraic-expression-foundation
   - def:legal-expression-rewrite
+  - def:scientific-notation
   - thm:algebra-foundations-numbers-and-expressions-test
 ---
 
@@ -25,6 +26,7 @@ graphing functions, or manipulating polynomials?
 - Evaluate and simplify arithmetic and algebraic expressions by order of operations.
 - Name the real-number property or exponent rule that justifies a rewrite.
 - Interpret exponent notation, negative exponents, radicals, and rational exponents.
+- Convert between ordinary decimal notation and scientific notation, and use the exponent to read scale.
 - Route later polynomial and rational-expression work to the missing prerequisite.
 
 ## Prerequisites
@@ -104,6 +106,19 @@ part of the rule. The negative exponent rule \(a^{-n}=1/a^n\) requires
 \(a\ge0\). A rational exponent such as \(x^{1/2}\) is a root notation bridge,
 not permission to ignore the domain of an even root.
 
+> [!def] Scientific notation {#def:scientific-notation}
+> Scientific notation writes a positive number as \(a\times 10^n\), where
+> \(1\le a<10\) and \(n\) is an integer. The exponent \(n\) records how many
+> decimal-place moves separate the compact form from ordinary decimal notation.
+
+Scientific notation is a scale-reading tool. Moving the decimal point left
+from a large number gives a positive power of \(10\); moving it right from a
+small positive number gives a negative power of \(10\). For example,
+\(43,200=4.32\times 10^4\), while \(0.0061=6.1\times 10^{-3}\). The
+coefficient must stay at least \(1\) and less than \(10\), so
+\(43.2\times 10^3\) describes the same value but is not normalized scientific
+notation.
+
 ### Working Method
 
 1. Name the object: number, expression, equation, polynomial, rational
@@ -142,6 +157,22 @@ not permission to ignore the domain of an even root.
 > **Check.** The exponent rule uses a common base, and the radical rewrite
 > keeps the even-root domain visible.
 
+> [!example] Scientific notation conversion {#ex:scientific-notation-conversion}
+> **Problem.** Write \(0.000742\) in scientific notation and write
+> \(3.08\times 10^5\) in ordinary decimal notation.
+> **Setup.** Normalize the coefficient between \(1\) and \(10\), then record
+> the decimal-place movement with a power of \(10\).
+> **Steps.**
+> 1. Move the decimal in \(0.000742\) four places right to get \(7.42\).
+> 2. A right move from a small number uses a negative exponent, so
+>    \(0.000742=7.42\times 10^{-4}\).
+> 3. For \(3.08\times 10^5\), move the decimal five places right.
+> 4. The ordinary decimal form is \(308,000\).
+> **Answer.** \(0.000742=7.42\times 10^{-4}\) and
+> \(3.08\times 10^5=308,000\).
+> **Check.** Multiplying \(7.42\) by \(10^{-4}\) divides by \(10,000\), giving
+> the original small number.
+
 ### Prerequisite Routing
 
 If a task asks for polynomial operations, first check term recognition, degree,
@@ -174,6 +205,8 @@ terms: \((x+2)/(x+3)\) does not simplify to \(2/3\).
 - Applying exponent rules to unlike bases, as in \(2^3 3^3\), without first
   recognizing a product structure.
 - Dropping restrictions after rewriting a negative exponent or denominator.
+- Writing scientific notation with a coefficient outside the interval
+  \(1\le a<10\), or using a positive exponent for a small number below \(1\).
 
 ## Practice Directions
 
@@ -182,6 +215,8 @@ terms: \((x+2)/(x+3)\) does not simplify to \(2/3\).
 - Evaluate expressions by writing one line per operation level.
 - Simplify exponent and radical expressions while naming the rule and domain
   restriction.
+- Convert ordinary decimals to scientific notation by normalizing the
+  coefficient first, then checking the exponent by reversing the decimal move.
 - For a polynomial or rational-expression task, identify the missing
   prerequisite before beginning the later procedure.
 

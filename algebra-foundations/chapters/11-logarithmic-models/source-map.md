@@ -19,6 +19,7 @@
 | Log laws follow from exponent laws only for positive arguments and apply to products, quotients, and powers. | `thm:logarithm-laws`; `ex:expand-condense-log` | Required audit repair: legal expansion and condensation. |
 | Change of base rewrites logarithms through another legal logarithm base. | `thm:change-of-base`; `ex:change-of-base-evaluation` | Required audit repair: change-of-base computation and justification. |
 | Logarithmic equations require original positive-argument checks and extraneous-candidate rejection. | `thm:log-equation-check`; `ex:log-equation-extraneous` | Required audit repair: equation solving with extraneous-solution rejection. |
+| Logarithms answer inverse exponential modeling questions such as time-to-threshold tasks. | `def:logarithmic-modeling-workflow`; `ex:logarithmic-time-threshold`; `exr:logarithmic-models-time-threshold` | 2026-05-28 audit repair: applied logarithmic/inverse-exponential modeling workflow. |
 | Complete CH11 work must combine inverse meaning, domains, legal laws, graph interpretation, and original-equation verification. | `thm:algebra-foundations-logarithmic-models-test` | Replacement-readiness gate for the chapter. |
 
 ## Exercise Coverage
@@ -30,6 +31,7 @@
 | Log laws and restrictions | `exr:logarithmic-models-expand-condense`; `sol:logarithmic-models-expand-condense` | Legal expansion and condensation. |
 | Change of base | `exr:logarithmic-models-change-base`; `sol:logarithmic-models-change-base` | Base conversion and exact evaluation. |
 | Equation solving | `exr:logarithmic-models-equation-check`; `sol:logarithmic-models-equation-check` | Original-domain check and extraneous rejection. |
+| Applied modeling | `exr:logarithmic-models-time-threshold`; `sol:logarithmic-models-time-threshold` | Inverse exponential threshold solved with logarithms. |
 | Error diagnosis | `exr:logarithmic-models-error-diagnosis`; `sol:logarithmic-models-error-diagnosis` | Diagnosis of illegal log-law use. |
 
 ## Originality Notes

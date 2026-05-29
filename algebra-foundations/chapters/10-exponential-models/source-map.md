@@ -14,6 +14,7 @@
 | Compound interest uses compounding periods, while continuous compounding uses \(Pe^{rt}\). | `def:compound-interest-model`; `ex:compound-interest-comparison` | Required audit repair: compound interest and unit handling. |
 | Doubling time and half-life are time intervals, not additive amounts. | `def:doubling-time-and-half-life`; `ex:half-life-prediction` | Required audit repair: half-life and doubling-time modeling. |
 | Transformed exponential functions have shifted horizontal asymptotes. | `def:exponential-transformation`; `ex:transformed-exponential-features` | Required audit repair: transformations and horizontal asymptotes. |
+| Fitted exponential models require residual checks and approximate-use warnings. | `def:exponential-data-fitting`; `ex:exponential-fit-residuals`; `exr:exponential-models-fit-residuals` | 2026-05-28 audit repair: OpenStax 6.8 data-fitting/noisy-data lane. |
 | Model use requires reproduction of given data and prediction-limit warnings. | `thm:exponential-model-verification-test`; `thm:algebra-foundations-exponential-models-test`; `ex:diagnose-non-exponential-data` | Required audit repair: verification and prediction limits. |
 
 ## Originality Notes

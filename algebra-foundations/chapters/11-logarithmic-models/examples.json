@@ -63,5 +63,18 @@
     ],
     "answer": "\\(x=5\\).",
     "check": "\\(x=5\\) gives positive arguments \\(4\\) and \\(2\\), and \\(\\log_2(4)+\\log_2(2)=2+1=3\\). The candidate \\(x=-1\\) makes both original arguments negative, so it is extraneous."
+  },
+  {
+    "id": "ex:logarithmic-time-threshold",
+    "problem": "A savings balance is modeled by \\(A(t)=900(1.04)^t\\), with \\(t\\) in years. Find when the balance first reaches \\(1400\\) dollars.",
+    "setup": "This is an inverse exponential question: solve for the exponent \\(t\\).",
+    "steps": [
+      "Set the model equal to the threshold: \\(900(1.04)^t=1400\\).",
+      "Divide by \\(900\\): \\((1.04)^t=1400/900\\).",
+      "Take logarithms of both sides: \\(t\\log(1.04)=\\log(1400/900)\\).",
+      "Divide: \\(t=\\log(1400/900)/\\log(1.04)\\approx 11.31\\)."
+    ],
+    "answer": "The model reaches \\(1400\\) dollars after about \\(11.31\\) years, so a whole-year report would say during year \\(12\\).",
+    "check": "The ratio \\(1400/900\\) is positive, so the logarithm is legal, and substituting \\(t\\approx 11.31\\) gives approximately \\(1400\\)."
   }
 ]

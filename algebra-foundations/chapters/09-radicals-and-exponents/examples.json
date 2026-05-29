@@ -41,7 +41,8 @@
     "setup": "Multiply numerator and denominator by \\(\\sqrt{3}\\), which is multiplying by \\(1\\).",
     "steps": [
       "\\(5/\\sqrt{3}=5\\sqrt{3}/(\\sqrt{3}\\sqrt{3})\\).",
-      "The denominator becomes \\(3\\)."
+      "The denominator becomes \\(3\\) because \\(\\sqrt{3}\\sqrt{3}=3\\).",
+      "The numerator becomes \\(5\\sqrt{3}\\), so the equivalent expression is \\(5\\sqrt{3}/3\\)."
     ],
     "answer": "\\(5\\sqrt{3}/3\\).",
     "check": "The value is unchanged because the multiplier was \\(\\sqrt{3}/\\sqrt{3}\\)."

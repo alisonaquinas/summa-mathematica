@@ -4,11 +4,12 @@
     "problem": "Simplify\n`((2x^3-5x+4)-(x^3+6x^2-7)+(3x)(x^2-2x+1))`.",
     "setup": "Treat subtraction and multiplication as operations on polynomial\nexpressions.",
     "steps": [
-      "Distribute the subtraction:",
+      "Distribute the subtraction to get \\(2x^3-5x+4-x^3-6x^2+7\\).",
       "Multiply: `(3x)(x^2-2x+1)=3x^3-6x^2+3x`.",
-      "Combine like powers:"
+      "Combine like powers: \\((2x^3-x^3+3x^3)+(-6x^2-6x^2)+(-5x+3x)+(4+7)\\).",
+      "The simplified result is \\(4x^3-12x^2-2x+11\\)."
     ],
-    "answer": "The simplified polynomial is `4x^3-6x^2-2x+11`.",
+    "answer": "The simplified polynomial is `4x^3-12x^2-2x+11`.",
     "check": "Only like powers were combined, and expansion of the final\nexpression matches the original distributed expression."
   },
   {
@@ -42,7 +43,7 @@
     "steps": [
       "The degree is `2+1+1=4`.",
       "The leading coefficient is negative because the leading term is `-x^4`.",
-      "The zeros are `-3` with multiplicity `2`, `1` with multiplicity `1`, and",
+      "The zeros are `-3` with multiplicity `2`, `1` with multiplicity `1`, and `4` with multiplicity `1`.",
       "Even degree and negative leading coefficient mean both ends go downward.",
       "`f(0)=-(3)^2(-1)(-4)=-36`."
     ],

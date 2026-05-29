@@ -21,6 +21,12 @@
     {
       "id": "def:legal-expression-rewrite",
       "deps": []
+    },
+    {
+      "id": "def:scientific-notation",
+      "deps": [
+        "def:legal-expression-rewrite"
+      ]
     }
   ],
   "theorems": [
@@ -34,6 +40,7 @@
     "def:real-number-class-ladder",
     "def:algebraic-expression-foundation",
     "def:legal-expression-rewrite",
+    "def:scientific-notation",
     "thm:algebra-foundations-numbers-and-expressions-test"
   ]
 }

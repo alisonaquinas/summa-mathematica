@@ -25,6 +25,14 @@
       "solution_anchor": "sol:numbers-expressions-justify"
     },
     {
+      "type": "scientific-notation",
+      "anchor": "exr:numbers-expressions-scientific-notation",
+      "difficulty": "routine",
+      "prompt": "Write 0.0000563 in scientific notation, then write 8.41 x 10^6 in ordinary decimal notation. Explain the sign of each exponent or decimal move.",
+      "originality_signature": "numbers-expressions-scientific-notation-563-841-original",
+      "solution_anchor": "sol:numbers-expressions-scientific-notation"
+    },
+    {
       "type": "synthesis",
       "anchor": "exr:numbers-expressions-synthesis",
       "difficulty": "medium",
@@ -56,6 +64,11 @@
       "anchor": "sol:numbers-expressions-justify",
       "exercise_anchor": "exr:numbers-expressions-justify",
       "solution": "Using the quotient rule for matching bases, a^4/a^-2 = a^(4-(-2)) = a^6. The condition a != 0 remains because the original expression has a denominator and a negative exponent."
+    },
+    {
+      "anchor": "sol:numbers-expressions-scientific-notation",
+      "exercise_anchor": "exr:numbers-expressions-scientific-notation",
+      "solution": "Move the decimal in 0.0000563 five places right to make 5.63, so the number is 5.63 x 10^-5. For 8.41 x 10^6, move the decimal six places right to get 8,410,000. The small number has a negative exponent because the normalized coefficient must be divided by a power of 10 to return to the original value."
     },
     {
       "anchor": "sol:numbers-expressions-synthesis",

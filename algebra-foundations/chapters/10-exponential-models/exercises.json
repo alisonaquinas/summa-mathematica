@@ -57,6 +57,14 @@
       "solution_anchor": "sol:exponential-models-data-diagnosis"
     },
     {
+      "type": "fitted-model-residuals",
+      "anchor": "exr:exponential-models-fit-residuals",
+      "difficulty": "medium",
+      "prompt": "For data (0,30), (1,38), (2,47), (3,61), a fitted exponential model is yhat = 30.4(1.26)^t. Compute residuals to one decimal place and state whether the model is exact, locally useful, or unsupported.",
+      "originality_signature": "exponential-models-fit-residuals-304-126-original",
+      "solution_anchor": "sol:exponential-models-fit-residuals"
+    },
+    {
       "type": "error-diagnosis",
       "anchor": "exr:exponential-models-rate-error",
       "difficulty": "medium",
@@ -100,6 +108,11 @@
       "anchor": "sol:exponential-models-data-diagnosis",
       "exercise_anchor": "exr:exponential-models-data-diagnosis",
       "solution": "The ratios are 18/12=1.5, 27/18=1.5, and 41/27 about 1.519. They are close but not equal, so the table does not support an exact exponential model by constant ratios. Any fitted exponential prediction should be labeled approximate and limited to the observed context."
+    },
+    {
+      "anchor": "sol:exponential-models-fit-residuals",
+      "exercise_anchor": "exr:exponential-models-fit-residuals",
+      "solution": "The fitted values are 30.4, about 38.3, about 48.3, and about 60.9. The residuals y-yhat are -0.4, -0.3, -1.3, and 0.1. Because the residuals are not zero, the model is not exact; because they are small on this interval, it is locally useful but should be reported as an approximate fit."
     },
     {
       "anchor": "sol:exponential-models-rate-error",

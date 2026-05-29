@@ -41,6 +41,14 @@
       "solution_anchor": "sol:logarithmic-models-equation-check"
     },
     {
+      "type": "applied-modeling",
+      "anchor": "exr:logarithmic-models-time-threshold",
+      "difficulty": "medium",
+      "prompt": "A bacteria count is modeled by N(t)=240(1.18)^t, where t is measured in hours. Use logarithms to estimate when the count reaches 1000, and explain why the logarithm is legal.",
+      "originality_signature": "logarithmic-models-time-threshold-bacteria-original",
+      "solution_anchor": "sol:logarithmic-models-time-threshold"
+    },
+    {
       "type": "error-diagnosis",
       "anchor": "exr:logarithmic-models-error-diagnosis",
       "difficulty": "challenge",
@@ -74,6 +82,11 @@
       "anchor": "sol:logarithmic-models-equation-check",
       "exercise_anchor": "exr:logarithmic-models-equation-check",
       "solution": "The original domain requires x > 4. Condense to log_3((x - 2)(x - 4)) = 2, so (x - 2)(x - 4) = 9. Then x^2 - 6x + 8 = 9, so x^2 - 6x - 1 = 0 and x = 3 +/- sqrt(10). Only 3 + sqrt(10) is greater than 4, and substitution gives positive arguments whose product is 9, so the solution is x = 3 + sqrt(10)."
+    },
+    {
+      "anchor": "sol:logarithmic-models-time-threshold",
+      "exercise_anchor": "exr:logarithmic-models-time-threshold",
+      "solution": "Set 240(1.18)^t=1000 and divide by 240 to get (1.18)^t=1000/240. Taking logs gives t log(1.18)=log(1000/240), so t=log(1000/240)/log(1.18), about 8.62 hours. The logarithm is legal because the ratio 1000/240 is positive and the base 1.18 is positive and not 1."
     },
     {
       "anchor": "sol:logarithmic-models-error-diagnosis",

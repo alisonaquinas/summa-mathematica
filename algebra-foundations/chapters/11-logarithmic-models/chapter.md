@@ -10,6 +10,9 @@ kg_deps:
     - def:logarithm-as-inverse
   def:common-natural-log:
     - def:logarithm-as-inverse
+  def:logarithmic-modeling-workflow:
+    - def:logarithm-as-inverse
+    - def:algebra-foundations-exponential-models
   thm:logarithm-laws:
     - def:logarithm-domain
   thm:change-of-base:
@@ -25,6 +28,7 @@ exports:
   - def:logarithm-as-inverse
   - def:logarithm-domain
   - def:common-natural-log
+  - def:logarithmic-modeling-workflow
   - thm:logarithm-laws
   - thm:change-of-base
   - thm:log-equation-check
@@ -45,6 +49,7 @@ How should a learner use logarithms as inverse exponential tools without losing 
 - Expand and condense logarithmic expressions only when all log arguments are positive.
 - Use change of base to evaluate or compare logarithms.
 - Solve logarithmic equations by checking positive arguments in the original equation.
+- Use logarithms to solve exponential time-to-threshold models and interpret logarithmic scales.
 - Reject extraneous candidates produced by condensing or exponentiating.
 
 ## Prerequisites
@@ -164,6 +169,39 @@ The laws combine products, quotients, and powers. They do not turn sums inside a
 > 5. Check the original log arguments.
 > **Answer.** \(x=5\).
 > **Check.** \(x=5\) gives positive arguments \(4\) and \(2\), and \(\log_2(4)+\log_2(2)=2+1=3\). The candidate \(x=-1\) makes both original arguments negative, so it is extraneous.
+
+### Applied Logarithmic Modeling
+
+> [!def] Logarithmic modeling workflow {#def:logarithmic-modeling-workflow}
+> A logarithmic modeling workflow uses logarithms to answer an inverse
+> exponential question, read a multiplicative scale, or linearize positive
+> multiplicative data. The workflow must identify the positive quantity being
+> logged and state the unit meaning of the answer.
+
+The most common algebra-foundations use is a time-to-threshold question. If a
+model has the form \(A(t)=A_0b^t\), then solving \(A(t)=T\) asks for the
+exponent \(t\). Divide by \(A_0\), then use logarithms:
+\[
+t=\frac{\log(T/A_0)}{\log b}.
+\]
+The base used for the logarithm does not matter as long as the same base is
+used in numerator and denominator.
+
+> [!example] Time to reach a threshold {#ex:logarithmic-time-threshold}
+> **Problem.** A savings balance is modeled by \(A(t)=900(1.04)^t\), with
+> \(t\) in years. Find when the balance first reaches \(1400\) dollars.
+> **Setup.** This is an inverse exponential question: solve for the exponent
+> \(t\).
+> **Steps.**
+> 1. Set the model equal to the threshold: \(900(1.04)^t=1400\).
+> 2. Divide by \(900\): \((1.04)^t=1400/900\).
+> 3. Take logarithms of both sides:
+>    \(t\log(1.04)=\log(1400/900)\).
+> 4. Divide: \(t=\log(1400/900)/\log(1.04)\approx 11.31\).
+> **Answer.** The model reaches \(1400\) dollars after about \(11.31\) years,
+> so a whole-year report would say during year \(12\).
+> **Check.** The ratio \(1400/900\) is positive, so the logarithm is legal, and
+> substituting \(t\approx 11.31\) gives approximately \(1400\).
 
 > [!thm] Logarithmic Models Test {#thm:algebra-foundations-logarithmic-models-test}
 > Work with logarithmic models is complete when it states the base restrictions, keeps every log argument positive, uses log laws only on products, quotients, and powers with legal arguments, connects graphs to inverse exponentials, and checks equation candidates in the original logarithmic equation.

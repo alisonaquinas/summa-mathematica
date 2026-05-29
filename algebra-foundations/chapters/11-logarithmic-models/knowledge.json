@@ -27,6 +27,13 @@
       "deps": [
         "def:logarithm-as-inverse"
       ]
+    },
+    {
+      "id": "def:logarithmic-modeling-workflow",
+      "deps": [
+        "def:logarithm-as-inverse",
+        "def:algebra-foundations-exponential-models"
+      ]
     }
   ],
   "theorems": [
@@ -62,6 +69,7 @@
     "def:logarithm-as-inverse",
     "def:logarithm-domain",
     "def:common-natural-log",
+    "def:logarithmic-modeling-workflow",
     "thm:logarithm-laws",
     "thm:change-of-base",
     "thm:log-equation-check",

@@ -52,6 +52,13 @@
       "deps": [
         "def:exponential-function"
       ]
+    },
+    {
+      "id": "def:exponential-data-fitting",
+      "deps": [
+        "def:exponential-function",
+        "def:interpolation-and-extrapolation"
+      ]
     }
   ],
   "theorems": [
@@ -86,6 +93,7 @@
     "def:doubling-time-and-half-life",
     "def:compound-interest-model",
     "def:exponential-transformation",
+    "def:exponential-data-fitting",
     "thm:two-point-exponential-parameter-test",
     "thm:exponential-model-verification-test",
     "thm:algebra-foundations-exponential-models-test"

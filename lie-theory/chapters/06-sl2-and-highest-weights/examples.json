@@ -1,14 +1,14 @@
 [
   {
     "id": "ex:lie-theory-sl2-and-highest-weights",
-    "problem": "Classify a starter task for SL2 And Highest Weights.",
-    "setup": "The task mentions sl2 modules, weights, highest-weight construction.",
+    "problem": "Construct the highest-weight 2 module for sl_2.",
+    "setup": "Start with Ev0=0 and Hv0=2v0, then set vk=F^k v0.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "List weights 2, 0, -2.",
+      "Use Fv0=v1 and Fv1=v2.",
+      "Use E v_k = k(2-k+1)v_(k-1)."
     ],
-    "answer": "The task belongs in SL2 And Highest Weights when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "The module has basis v0,v1,v2 with E v1=2v0 and E v2=2v1.",
+    "check": "The string stops at v3=0, giving dimension 3=m+1."
   }
 ]

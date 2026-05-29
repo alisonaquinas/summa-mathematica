@@ -1,14 +1,14 @@
 [
   {
     "id": "ex:lie-theory-root-systems",
-    "problem": "Classify a starter task for Root Systems.",
-    "setup": "The task mentions Cartan subalgebras, roots, Weyl group.",
+    "problem": "Compute the roots of sl_3 from diagonal trace-zero matrices.",
+    "setup": "Let H=diag(h1,h2,h3), h1+h2+h3=0, and use matrix units E_ij.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Compute [H,E_ij].",
+      "Read the eigenvalue functional h_i-h_j.",
+      "List all i != j."
     ],
-    "answer": "The task belongs in Root Systems when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "The roots are epsilon_i-epsilon_j for i != j.",
+    "check": "The bracket [E_12,E_23]=E_13 matches root addition."
   }
 ]

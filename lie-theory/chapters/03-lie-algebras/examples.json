@@ -1,14 +1,14 @@
 [
   {
     "id": "ex:lie-theory-lie-algebras",
-    "problem": "Classify a starter task for Lie Algebras.",
-    "setup": "The task mentions brackets, ideals, homomorphisms.",
+    "problem": "Verify the basic sl_2 bracket [E,F]=H.",
+    "setup": "Use E=[[0,1],[0,0]], F=[[0,0],[1,0]], and H=diag(1,-1).",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Compute EF.",
+      "Compute FE.",
+      "Subtract FE from EF."
     ],
-    "answer": "The task belongs in Lie Algebras when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "EF-FE=diag(1,-1)=H.",
+    "check": "Together with [H,E]=2E and [H,F]=-2F, this determines the sl_2 bracket table."
   }
 ]

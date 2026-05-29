@@ -1,14 +1,14 @@
 [
   {
     "id": "ex:lie-theory-compact-lie-groups",
-    "problem": "Classify a starter task for Compact Lie Groups.",
-    "setup": "The task mentions Haar measure, maximal tori, Peter-Weyl.",
+    "problem": "Identify a maximal torus in SU(2).",
+    "setup": "Use diagonal matrices diag(z,z^(-1)) with |z|=1.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Check the determinant is 1.",
+      "Check the subgroup is a circle.",
+      "Use conjugacy to treat it as the rank-one maximal torus."
     ],
-    "answer": "The task belongs in Compact Lie Groups when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "T={diag(z,z^(-1)):|z|=1} is a maximal torus in SU(2).",
+    "check": "The Weyl group acts by z -> z^(-1)."
   }
 ]

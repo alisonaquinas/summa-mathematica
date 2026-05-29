@@ -1,12 +1,32 @@
-[
-  {
-    "id": "exr:lie-theory-solvable-nilpotent-semisimple-definition",
-    "prompt": "Write the central definition needed for Solvable Nilpotent Semisimple and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:lie-theory-solvable-nilpotent-semisimple-routing",
-    "prompt": "Give one problem that belongs in Solvable Nilpotent Semisimple and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "series-computation",
+      "anchor": "exr:lie-theory-solvable-nilpotent-semisimple-borel",
+      "difficulty": "medium",
+      "originality_signature": "Compares derived and lower central series in the same algebra.",
+      "solution_anchor": "sol:lie-theory-solvable-nilpotent-semisimple-borel",
+      "prompt": "Compute both commutator series for span(H,E) with [H,E]=2E."
+    },
+    {
+      "type": "diagnostic",
+      "anchor": "exr:lie-theory-solvable-nilpotent-semisimple-killing",
+      "difficulty": "challenge",
+      "originality_signature": "Uses a nondegenerate Killing-form pattern to identify semisimple behavior.",
+      "solution_anchor": "sol:lie-theory-solvable-nilpotent-semisimple-killing",
+      "prompt": "Explain why nondegeneracy of the Killing form is a semisimplicity diagnostic."
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:lie-theory-solvable-nilpotent-semisimple-borel",
+      "exercise_anchor": "exr:lie-theory-solvable-nilpotent-semisimple-borel",
+      "solution": "The derived series is b, span(E), 0. The lower central series is b, span(E), span(E), ... ."
+    },
+    {
+      "anchor": "sol:lie-theory-solvable-nilpotent-semisimple-killing",
+      "exercise_anchor": "exr:lie-theory-solvable-nilpotent-semisimple-killing",
+      "solution": "In finite-dimensional characteristic-zero theory, Cartan's criterion says nondegenerate Killing form is equivalent to semisimplicity."
+    }
+  ]
+}

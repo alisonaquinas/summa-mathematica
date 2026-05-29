@@ -13,109 +13,112 @@ exports:
 
 ## Question
 
-How to recognize the part of Lie Theory where representations is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How does a Lie algebra act on a vector space, and when can that action be
+split into irreducible pieces?
 
 ## Learning Targets
 
-- Use modules as a load-bearing idea, not just as vocabulary.
-- Use Schur lemma as a load-bearing idea, not just as vocabulary.
-- Use complete reducibility as a load-bearing idea, not just as vocabulary.
-- Build a worked example around modules.
-- Explain when a problem involving representations should instead route to a prerequisite or continuation chapter.
+- Translate representations into modules and bracket-preserving linear maps.
+- Identify subrepresentations and quotient representations.
+- Apply Schur's lemma in irreducible complex examples.
+- Recognize why complete reducibility needs hypotheses.
+- Route weight questions to `sl_2`, roots, and character theory.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/lie-theory-source-notes.md` and the local source family
-under `sources/lie-theory/` as the boundary map. It avoids copying restricted
-source prose.
+Use linear transformations, invariant subspaces, direct sums, quotients, and
+Lie algebra homomorphisms. Source handling follows the indexed source notes.
 
 ## Motivation
 
-The point of this chapter is to stop treating representations as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is modules, Schur lemma, and complete reducibility.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of modules.
-Third, use Schur lemma and complete reducibility to check whether the proposed argument is valid.
+A representation turns an abstract bracket into concrete operators. Instead of
+asking only what `g` is, we ask what `g` can do to a vector space `V`. This
+view is essential because roots, weights, characters, and classification all
+use representations as measuring devices.
 
 ## Core Definitions
 
 > [!def] Representations Core Object {#def:lie-theory-representations}
-> The core object of this chapter is the structure that packages modules, Schur lemma, and complete reducibility
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> A representation of a Lie algebra `g` on a vector space `V` is a Lie algebra
+> homomorphism `rho:g -> gl(V)`. Equivalently, `V` is a `g`-module with action
+> `X.v = rho(X)v` satisfying `[X,Y].v = X.(Y.v) - Y.(X.v)`.
 
 > [!thm] Representations Working Test {#thm:lie-theory-representations}
-> A problem belongs in this chapter when its solution genuinely depends on
-> modules, Schur lemma, and complete reducibility. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> A subspace `W <= V` is a subrepresentation exactly when `rho(X)W <= W` for
+> every `X in g`. Over an algebraically closed field, any endomorphism of an
+> irreducible finite-dimensional module that commutes with the `g`-action is a
+> scalar.
 
-## Standard Workflow
+## The Module View
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of modules, Schur lemma, and complete reducibility is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+The adjoint representation is the first example:
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+```text
+ad:g -> gl(g),     ad X(Y) = [X,Y].
+```
 
-## Worked Example
+The Jacobi identity is precisely the statement that `ad` preserves brackets:
 
-> [!ex] First Routing Example {#ex:lie-theory-representations}
-> Problem: Decide whether a sample task belongs to representations.
-> Setup: Compare the task against the targets modules, Schur lemma, and complete reducibility.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where modules is visible.
-> 4. Try one boundary case where Schur lemma fails or must be strengthened.
-> Answer: The task belongs here exactly when modules, Schur lemma, and complete reducibility control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+```text
+ad[X,Y] = [ad X, ad Y].
+```
 
-## Proof And Computation Pattern
+For matrix Lie algebras already sitting inside `gl_n(F)`, the inclusion is the
+standard representation on `F^n`. The same algebra can have many different
+representations, and they need not share the same decomposition behavior.
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to modules, and then use Schur lemma as the first test. If the test
-passes, continue to complete reducibility. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+## Worked Example: Natural `sl_2` Module
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to modules, verify the
-condition attached to Schur lemma, and report the conclusion with the assumptions
-still attached.
+Let `V = F^2` with basis `v_1,v_2`, and let `sl_2` act by the standard matrices:
 
-## Common Failure Modes
+```text
+E v_1 = 0,     E v_2 = v_1,
+F v_1 = v_2,   F v_2 = 0,
+H v_1 = v_1,   H v_2 = -v_2.
+```
 
-- Treating modules as a label without checking its hypotheses.
-- Using Schur lemma in a setting where the required structure has not been built.
-- Forgetting that complete reducibility may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+No nonzero proper line is invariant under all three operators. The line
+`F v_1 = span(v_2)` is moved by `E` back to `v_1`, and the line `span(v_1)` is
+moved by `F` to `v_2`. Thus the standard module is irreducible.
 
-## Worked Example Queue
+## Schur's Lemma Route
 
-1. A minimal concrete example where modules is visible by direct inspection.
-2. A proof or derivation where Schur lemma supplies the decisive step.
-3. A boundary example where complete reducibility forces a handoff or stronger hypothesis.
+Suppose `V` is irreducible over an algebraically closed field and
+`T:V -> V` commutes with every `rho(X)`. Pick an eigenvalue `lambda` of `T`.
+The eigenspace `ker(T-lambda I)` is stable under `g`, so irreducibility makes
+it all of `V`. Hence `T=lambda I`.
+
+Use Schur's lemma to control maps between irreducibles, not to prove a module
+is irreducible. Irreducibility must already be known or separately checked.
+
+## Complete Reducibility
+
+For semisimple Lie algebras in characteristic zero, finite-dimensional modules
+are completely reducible. This means every submodule has an invariant
+complement, so the module is a direct sum of irreducibles. This is false for
+arbitrary Lie algebras. The `2 x 2` upper triangular algebra acts on `F^2` with
+the line `span(e_1)` stable, but no invariant complement in the natural
+indecomposable action.
+
+## Route Choices
+
+Use this chapter when the task asks about invariant subspaces, module maps, or
+decomposition. Move to Chapter 6 when `H`-eigenvalues and raising/lowering
+operators appear. Move to Chapter 10 when the trace of representation matrices
+is the main invariant.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Verify that the adjoint action is a representation.
+2. Show directly that the standard `sl_2` module is irreducible.
+3. Give an upper triangular action on `F^2` with a stable line and no stable
+   complement.
+4. Prove the Schur lemma argument stated above.
+5. Decide whether a problem about a character value belongs here or in the Weyl
+   formula chapter.
 
 ## Source Notes
 
 - Primary index: `docs/lie-theory-source-notes.md`.
 - Source cache family: `sources/lie-theory/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Rights posture: clean-room representation calculations.

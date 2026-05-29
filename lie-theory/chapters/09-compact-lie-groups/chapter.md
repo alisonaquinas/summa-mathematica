@@ -13,109 +13,108 @@ exports:
 
 ## Question
 
-How to recognize the part of Lie Theory where compact lie groups is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+What extra structure appears when a Lie group is compact, and why do maximal
+tori and averaging methods dominate the theory?
 
 ## Learning Targets
 
-- Use Haar measure as a load-bearing idea, not just as vocabulary.
-- Use maximal tori as a load-bearing idea, not just as vocabulary.
-- Use Peter-Weyl as a load-bearing idea, not just as vocabulary.
-- Build a worked example around Haar measure.
-- Explain when a problem involving compact lie groups should instead route to a prerequisite or continuation chapter.
+- Use Haar measure as the invariant averaging tool on compact groups.
+- Recognize maximal tori in `U(n)`, `SU(n)`, and `SO(3)` examples.
+- Explain why compact representations admit invariant inner products.
+- State the Peter-Weyl viewpoint without replacing it by Fourier slogans.
+- Route character computations to Weyl integration and character formulas.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/lie-theory-source-notes.md` and the local source family
-under `sources/lie-theory/` as the boundary map. It avoids copying restricted
-source prose.
+Use compactness, continuous functions, group actions, representations, and
+unitary matrices. Source use follows the indexed Lie-theory source notes.
 
 ## Motivation
 
-The point of this chapter is to stop treating compact lie groups as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is Haar measure, maximal tori, and Peter-Weyl.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of Haar measure.
-Third, use maximal tori and Peter-Weyl to check whether the proposed argument is valid.
+Compact Lie groups are rigid because averaging works. If an object is not
+invariant, average it over the group and often obtain an invariant version. This
+turns representation theory into unitary linear algebra and makes maximal tori
+the main coordinate systems for conjugacy.
 
 ## Core Definitions
 
 > [!def] Compact Lie Groups Core Object {#def:lie-theory-compact-lie-groups}
-> The core object of this chapter is the structure that packages Haar measure, maximal tori, and Peter-Weyl
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> A compact Lie group is a Lie group whose underlying topological space is
+> compact. It has normalized Haar measure, an invariant measure with total mass
+> `1`, and its finite-dimensional representations can be made unitary by
+> averaging an inner product.
 
 > [!thm] Compact Lie Groups Working Test {#thm:lie-theory-compact-lie-groups}
-> A problem belongs in this chapter when its solution genuinely depends on
-> Haar measure, maximal tori, and Peter-Weyl. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> For compact connected Lie groups, maximal tori control conjugacy and
+> representation data. Every element is conjugate into a maximal torus, and
+> class functions can be studied through their restriction to that torus with
+> Weyl-group correction.
 
-## Standard Workflow
+## Haar Averaging
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of Haar measure, maximal tori, and Peter-Weyl is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+Let `rho:G -> GL(V)` be a finite-dimensional representation of compact `G`.
+Start with any inner product `< , >_0`. Define
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+```text
+<v,w> = integral_G <rho(g)v, rho(g)w>_0 dg.
+```
 
-## Worked Example
+Haar invariance gives
 
-> [!ex] First Routing Example {#ex:lie-theory-compact-lie-groups}
-> Problem: Decide whether a sample task belongs to compact lie groups.
-> Setup: Compare the task against the targets Haar measure, maximal tori, and Peter-Weyl.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where Haar measure is visible.
-> 4. Try one boundary case where maximal tori fails or must be strengthened.
-> Answer: The task belongs here exactly when Haar measure, maximal tori, and Peter-Weyl control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+```text
+<rho(h)v,rho(h)w> = <v,w>.
+```
 
-## Proof And Computation Pattern
+Thus every finite-dimensional compact representation can be made unitary. This
+is the compact-group reason complete reducibility becomes natural.
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to Haar measure, and then use maximal tori as the first test. If the test
-passes, continue to Peter-Weyl. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+## Worked Example: Maximal Torus In `SU(2)`
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to Haar measure, verify the
-condition attached to maximal tori, and report the conclusion with the assumptions
-still attached.
+The diagonal subgroup
 
-## Common Failure Modes
+```text
+T = { diag(z,z^(-1)) : |z|=1 }
+```
 
-- Treating Haar measure as a label without checking its hypotheses.
-- Using maximal tori in a setting where the required structure has not been built.
-- Forgetting that Peter-Weyl may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+is a circle inside `SU(2)`. It is abelian and cannot be enlarged to a bigger
+connected abelian subgroup, so it is a maximal torus.
 
-## Worked Example Queue
+Writing `z = exp(i theta)`, the Lie algebra of `T` is spanned by
 
-1. A minimal concrete example where Haar measure is visible by direct inspection.
-2. A proof or derivation where maximal tori supplies the decisive step.
-3. A boundary example where Peter-Weyl forces a handoff or stronger hypothesis.
+```text
+[ i   0 ]
+[ 0  -i ].
+```
+
+Conjugacy in `SU(2)` says every element is conjugate to one in this torus. The
+Weyl group has order `2` and sends `z` to `z^(-1)`.
+
+## Peter-Weyl Viewpoint
+
+For a compact group, matrix coefficients of irreducible unitary
+representations span a dense subspace of continuous functions on the group.
+This generalizes Fourier series: for `S^1`, irreducibles are the characters
+`z |-> z^n`; for nonabelian compact groups, irreducibles may have dimension
+greater than one, so matrix coefficients replace scalar exponentials.
+
+## Route Choices
+
+Use Haar measure to build invariants. Use maximal tori to reduce conjugacy and
+class functions. Use Peter-Weyl when functions on the group are being expanded
+by representation data. Move to Chapter 10 when the Weyl denominator or
+character formula becomes explicit.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Average an inner product over a finite group and compare the formula with
+   Haar averaging.
+2. Identify a maximal torus in `U(n)`.
+3. Show that the diagonal torus in `SU(n)` has dimension `n-1`.
+4. Describe the Weyl group action on the diagonal torus of `SU(3)`.
+5. Explain why compactness is the hypothesis that makes averaging legitimate.
 
 ## Source Notes
 
 - Primary index: `docs/lie-theory-source-notes.md`.
 - Source cache family: `sources/lie-theory/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Rights posture: clean-room compact-group synthesis.

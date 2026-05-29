@@ -28,6 +28,8 @@ Planned clean-room textbook stub for Lie groups, Lie algebras, representations, 
 
 ## Draft Policy
 
-These files are first-pass generated textbook drafts. They provide chapter
-prose, detailed outlines, metadata, source maps, and sidecars. They still need
-source-specific worked mathematics before replacement-quality release.
+These files have received an authored teaching pass over the first-pass
+generated drafts. They now include chapter prose, detailed outlines, metadata,
+source maps, sidecars, concrete Lie-theory computations, and route diagnostics.
+They remain marked `drafted` until a later source-rights and editorial release
+pass promotes the full book.

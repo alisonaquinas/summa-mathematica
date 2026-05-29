@@ -1,12 +1,32 @@
-[
-  {
-    "id": "exr:lie-theory-characters-and-weyl-formulas-definition",
-    "prompt": "Write the central definition needed for Characters And Weyl Formulas and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:lie-theory-characters-and-weyl-formulas-routing",
-    "prompt": "Give one problem that belongs in Characters And Weyl Formulas and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "character-computation",
+      "anchor": "exr:lie-theory-characters-and-weyl-formulas-su2-small",
+      "difficulty": "routine",
+      "originality_signature": "Computes small SU(2) characters from weight strings.",
+      "solution_anchor": "sol:lie-theory-characters-and-weyl-formulas-su2-small",
+      "prompt": "Compute chi_0, chi_1, and chi_2 for SU(2)."
+    },
+    {
+      "type": "tensor-character",
+      "anchor": "exr:lie-theory-characters-and-weyl-formulas-product",
+      "difficulty": "medium",
+      "originality_signature": "Uses character multiplication to see chi_1^2=chi_2+chi_0.",
+      "solution_anchor": "sol:lie-theory-characters-and-weyl-formulas-product",
+      "prompt": "Verify chi_1(theta)^2=chi_2(theta)+chi_0(theta)."
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:lie-theory-characters-and-weyl-formulas-su2-small",
+      "exercise_anchor": "exr:lie-theory-characters-and-weyl-formulas-su2-small",
+      "solution": "chi_0=1, chi_1=e^(i theta)+e^(-i theta), and chi_2=e^(2i theta)+1+e^(-2i theta)."
+    },
+    {
+      "anchor": "sol:lie-theory-characters-and-weyl-formulas-product",
+      "exercise_anchor": "exr:lie-theory-characters-and-weyl-formulas-product",
+      "solution": "(e^(i theta)+e^(-i theta))^2=e^(2i theta)+2+e^(-2i theta)=chi_2+chi_0."
+    }
+  ]
+}

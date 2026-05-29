@@ -13,109 +13,144 @@ exports:
 
 ## Question
 
-How to recognize the part of Lie Theory where lie theory synthesis is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How should a student choose between group, algebra, representation, root, and
+classification routes in a Lie theory problem?
 
 ## Learning Targets
 
-- Use group-algebra dictionary as a load-bearing idea, not just as vocabulary.
-- Use representation routing as a load-bearing idea, not just as vocabulary.
-- Use continuation map as a load-bearing idea, not just as vocabulary.
-- Build a worked example around group-algebra dictionary.
-- Explain when a problem involving lie theory synthesis should instead route to a prerequisite or continuation chapter.
+- Use the group-algebra dictionary without erasing global issues.
+- Pick a representation route when invariant subspaces, weights, or traces are
+  central.
+- Pick a structure route when solvable, nilpotent, or semisimple behavior is
+  central.
+- Pick a root or Dynkin route only after the semisimple hypotheses are visible.
+- Recognize continuation routes into compact harmonic analysis, real forms, and
+  Kac-Moody theory.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/lie-theory-source-notes.md` and the local source family
-under `sources/lie-theory/` as the boundary map. It avoids copying restricted
-source prose.
+Use all earlier chapters. This synthesis is a routing and integration chapter,
+not a new source of independent theorems.
 
 ## Motivation
 
-The point of this chapter is to stop treating lie theory synthesis as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is group-algebra dictionary, representation routing, and continuation map.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of group-algebra dictionary.
-Third, use representation routing and continuation map to check whether the proposed argument is valid.
+Lie theory is powerful because one object has several faithful shadows:
+matrices, tangent vectors, brackets, flows, modules, roots, diagrams, and
+characters. The hard part for a learner is not memorizing the shadows. It is
+choosing the right one for the question.
 
 ## Core Definitions
 
 > [!def] Lie Theory Synthesis Core Object {#def:lie-theory-lie-theory-synthesis}
-> The core object of this chapter is the structure that packages group-algebra dictionary, representation routing, and continuation map
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> The group-algebra dictionary sends local group motion near the identity to a
+> Lie algebra with bracket, sends homomorphisms to bracket-preserving
+> differentials, and sends representations to compatible linear actions.
 
 > [!thm] Lie Theory Synthesis Working Test {#thm:lie-theory-lie-theory-synthesis}
-> A problem belongs in this chapter when its solution genuinely depends on
-> group-algebra dictionary, representation routing, and continuation map. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> A Lie theory problem should be routed by its load-bearing operation: multiply
+> and conjugate in the group, bracket in the algebra, exponentiate for local
+> flows, decompose modules for representations, reflect roots for semisimple
+> structure, and integrate characters for compact class functions.
 
-## Standard Workflow
+## Route Map
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of group-algebra dictionary, representation routing, and continuation map is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+Use the matrix group route when equations define the object:
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+```text
+A^T A = I,     det A = 1,     A^* A = I.
+```
 
-## Worked Example
+Use the Lie algebra route when derivatives or brackets define the task:
 
-> [!ex] First Routing Example {#ex:lie-theory-lie-theory-synthesis}
-> Problem: Decide whether a sample task belongs to lie theory synthesis.
-> Setup: Compare the task against the targets group-algebra dictionary, representation routing, and continuation map.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where group-algebra dictionary is visible.
-> 4. Try one boundary case where representation routing fails or must be strengthened.
-> Answer: The task belongs here exactly when group-algebra dictionary, representation routing, and continuation map control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+```text
+X^T + X = 0,     tr X = 0,     [X,Y] = XY - YX.
+```
 
-## Proof And Computation Pattern
+Use the exponential route when the question asks for motion:
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to group-algebra dictionary, and then use representation routing as the first test. If the test
-passes, continue to continuation map. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+```text
+X -> exp(tX).
+```
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to group-algebra dictionary, verify the
-condition attached to representation routing, and report the conclusion with the assumptions
-still attached.
+Use the representation route when the question asks how the algebra acts:
 
-## Common Failure Modes
+```text
+rho([X,Y]) = [rho(X),rho(Y)].
+```
 
-- Treating group-algebra dictionary as a label without checking its hypotheses.
-- Using representation routing in a setting where the required structure has not been built.
-- Forgetting that continuation map may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+Use the root route when the adjoint action of a Cartan subalgebra decomposes a
+semisimple algebra into weight-like spaces. Use the Dynkin route when the root
+system has been reduced to simple-root Cartan data.
 
-## Worked Example Queue
+## Worked Synthesis: `SL_2`
 
-1. A minimal concrete example where group-algebra dictionary is visible by direct inspection.
-2. A proof or derivation where representation routing supplies the decisive step.
-3. A boundary example where continuation map forces a handoff or stronger hypothesis.
+Start globally:
+
+```text
+SL_2(R) = {A : det A = 1}.
+```
+
+Differentiate to get
+
+```text
+sl_2(R) = {X : tr X = 0}.
+```
+
+Choose basis `E,F,H` with relations
+
+```text
+[H,E]=2E,     [H,F]=-2F,     [E,F]=H.
+```
+
+For representation theory, diagonalize `H`, use `E` and `F` as raising and
+lowering operators, and obtain highest-weight strings. For complex semisimple
+structure, this is root system `A_1`. For compact character theory of `SU(2)`,
+the same highest weights produce the characters
+
+```text
+chi_m(theta)=sin((m+1)theta)/sin(theta).
+```
+
+One object has supplied all routes, but each route answered a different kind of
+question.
+
+## Decision Checklist
+
+1. What is the primary operation: multiplication, bracket, action, reflection,
+   or integration?
+2. Is the problem local near the identity or global on the group?
+3. Is compactness used, or would averaging be invalid?
+4. Is semisimplicity proved, assumed, or absent?
+5. Are roots being computed, classified, or used in a formula?
+
+If an answer skips one of these checks, it may be solving a nearby problem
+rather than the one asked.
+
+## Continuation Map
+
+After this book, natural continuations split by method:
+
+- Differential geometry: abstract Lie groups, homogeneous spaces, connections.
+- Algebra: complex semisimple Lie algebras, enveloping algebras, category `O`.
+- Analysis: compact and noncompact harmonic analysis.
+- Representation theory: algebraic groups, real reductive groups, automorphic
+  representations.
+- Generalization: Kac-Moody algebras and quantum groups.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Route five tasks: identify a matrix group, compute a tangent algebra, compute
+   an exponential, decompose a module, and identify a Dynkin type.
+2. Explain why `SO(3)` and `SU(2)` can have closely related Lie algebras but
+   different global groups.
+3. For `sl_3`, move from diagonal Cartan subalgebra to roots to the `A_2`
+   diagram.
+4. For `SU(2)`, connect maximal torus, Weyl group, highest weights, and
+   characters in one paragraph.
+5. Give a noncompact example where compact averaging would be the wrong route.
 
 ## Source Notes
 
 - Primary index: `docs/lie-theory-source-notes.md`.
 - Source cache family: `sources/lie-theory/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Rights posture: clean-room synthesis of routes already developed.

@@ -13,109 +13,126 @@ exports:
 
 ## Question
 
-How to recognize the part of Lie Theory where exponential map and bch is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How does an infinitesimal matrix `X` produce a curve in a Lie group, and what
+does noncommutativity do to products of such curves?
 
 ## Learning Targets
 
-- Use matrix exponential as a load-bearing idea, not just as vocabulary.
-- Use one-parameter subgroups as a load-bearing idea, not just as vocabulary.
-- Use BCH formula as a load-bearing idea, not just as vocabulary.
-- Build a worked example around matrix exponential.
-- Explain when a problem involving exponential map and bch should instead route to a prerequisite or continuation chapter.
+- Compute matrix exponentials in diagonal, nilpotent, and rotation cases.
+- Recognize one-parameter subgroups as solutions of `gamma'(t)=X gamma(t)`.
+- Use the first Baker-Campbell-Hausdorff terms to measure noncommutativity.
+- Know when exponential coordinates are local, global, one-to-one, or neither.
+- Route global topology questions away from purely infinitesimal arguments.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/lie-theory-source-notes.md` and the local source family
-under `sources/lie-theory/` as the boundary map. It avoids copying restricted
-source prose.
+Use power series, matrix multiplication, commutators, and the tangent-space
+computations from Chapter 1. Source use follows `lie-theory-source-notes`; no
+restricted cache prose is reproduced.
 
 ## Motivation
 
-The point of this chapter is to stop treating exponential map and bch as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is matrix exponential, one-parameter subgroups, and BCH formula.
+The Lie algebra tells us which first-order motions are allowed. The exponential
+map turns such a motion into an actual path:
 
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of matrix exponential.
-Third, use one-parameter subgroups and BCH formula to check whether the proposed argument is valid.
+```text
+exp X = I + X + X^2/2! + X^3/3! + ...
+```
+
+For matrices this is a convergent series. For `X in g`, `exp(tX)` is the
+canonical one-parameter subgroup through the identity. The subtle point is that
+`exp X exp Y` usually is not `exp(X + Y)`. The correction terms are exactly
+where the Lie bracket enters.
 
 ## Core Definitions
 
 > [!def] Exponential Map And BCH Core Object {#def:lie-theory-exponential-map-and-bch}
-> The core object of this chapter is the structure that packages matrix exponential, one-parameter subgroups, and BCH formula
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> The exponential map sends a Lie algebra element `X` to the time-one value of
+> the one-parameter subgroup `t |-> exp(tX)`. For matrix groups this is the
+> ordinary matrix exponential.
 
 > [!thm] Exponential Map And BCH Working Test {#thm:lie-theory-exponential-map-and-bch}
-> A problem belongs in this chapter when its solution genuinely depends on
-> matrix exponential, one-parameter subgroups, and BCH formula. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> Near the identity, products of exponentials are controlled by the
+> Baker-Campbell-Hausdorff expansion
+> `log(exp X exp Y) = X + Y + (1/2)[X,Y] +` higher commutators. The bracket is
+> the first obstruction to commuting exponential coordinates.
 
-## Standard Workflow
+## Three Computation Types
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of matrix exponential, one-parameter subgroups, and BCH formula is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+If `X` is diagonal with entries `lambda_i`, then `exp X` is diagonal with
+entries `exp(lambda_i)`.
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+If `N^k = 0`, the series stops:
 
-## Worked Example
+```text
+exp N = I + N + N^2/2! + ... + N^(k-1)/(k-1)!.
+```
 
-> [!ex] First Routing Example {#ex:lie-theory-exponential-map-and-bch}
-> Problem: Decide whether a sample task belongs to exponential map and bch.
-> Setup: Compare the task against the targets matrix exponential, one-parameter subgroups, and BCH formula.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where matrix exponential is visible.
-> 4. Try one boundary case where one-parameter subgroups fails or must be strengthened.
-> Answer: The task belongs here exactly when matrix exponential, one-parameter subgroups, and BCH formula control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+If `J = [[0,-1],[1,0]]`, then `J^2 = -I` and
+`exp(tJ) = I cos t + J sin t`, the rotation matrix.
 
-## Proof And Computation Pattern
+These three cases cover much of the first contact with Lie theory: scaling,
+shearing, and rotating.
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to matrix exponential, and then use one-parameter subgroups as the first test. If the test
-passes, continue to BCH formula. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+## Worked Example: A Nilpotent Shear
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to matrix exponential, verify the
-condition attached to one-parameter subgroups, and report the conclusion with the assumptions
-still attached.
+Let
 
-## Common Failure Modes
+```text
+N = [ 0  1 ]
+    [ 0  0 ].
+```
 
-- Treating matrix exponential as a label without checking its hypotheses.
-- Using one-parameter subgroups in a setting where the required structure has not been built.
-- Forgetting that BCH formula may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+Since `N^2 = 0`, `exp(tN) = I + tN`, so
 
-## Worked Example Queue
+```text
+exp(tN) = [ 1  t ]
+          [ 0  1 ].
+```
 
-1. A minimal concrete example where matrix exponential is visible by direct inspection.
-2. A proof or derivation where one-parameter subgroups supplies the decisive step.
-3. A boundary example where BCH formula forces a handoff or stronger hypothesis.
+This curve lies in `SL_2(R)` because its determinant is `1`. Its derivative at
+`0` is `N`, so it realizes `N` as an infinitesimal area-preserving shear.
+
+Now compare it with a diagonal element
+
+```text
+H = [ 1   0 ]
+    [ 0  -1 ].
+```
+
+A direct multiplication gives `[H,N] = 2N`. Therefore
+`exp(sH) exp(tN)` cannot be replaced by `exp(sH + tN)` without correction.
+The first BCH correction is `(1/2)[sH,tN] = stN`.
+
+## One-Parameter Subgroups
+
+A one-parameter subgroup is a smooth homomorphism from `(R,+)` to `G`. For
+matrices it satisfies `gamma(s+t)=gamma(s)gamma(t)`. If `X = gamma'(0)`, then
+the differential equation forces `gamma(t)=exp(tX)`.
+
+This gives a test: if a proposed curve has `gamma(0)=I` but fails
+`gamma(s+t)=gamma(s)gamma(t)`, it may be a parametrized path in the group, but
+it is not the exponential of a fixed Lie algebra element.
+
+## Local Versus Global
+
+The exponential map is local near `0` for many matrix groups, but global claims
+need proof. For `SO(2)`, exponential covers the group and has kernel
+`2 pi Z J`. For `GL_n(R)`, matrices with negative determinant are not in the
+identity component and cannot be exponentials of real matrices connected to
+`I` by `exp(tX)`.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Compute `exp(tH)` for `H = diag(1,-1)`.
+2. Verify directly that `exp(sH) N exp(-sH) = exp(2s) N`.
+3. Compute the first BCH approximation for `X=sH` and `Y=tN` in `sl_2`.
+4. Give a curve in `SO(2)` that is not a one-parameter subgroup.
+5. Explain why exponential data alone cannot decide all connected components
+   of a matrix group.
 
 ## Source Notes
 
 - Primary index: `docs/lie-theory-source-notes.md`.
 - Source cache family: `sources/lie-theory/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Rights posture: standard power-series and commutator calculations.

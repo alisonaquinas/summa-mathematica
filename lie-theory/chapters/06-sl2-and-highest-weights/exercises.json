@@ -1,12 +1,32 @@
-[
-  {
-    "id": "exr:lie-theory-sl2-and-highest-weights-definition",
-    "prompt": "Write the central definition needed for SL2 And Highest Weights and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:lie-theory-sl2-and-highest-weights-routing",
-    "prompt": "Give one problem that belongs in SL2 And Highest Weights and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "weight-computation",
+      "anchor": "exr:lie-theory-sl2-and-highest-weights-raising",
+      "difficulty": "routine",
+      "originality_signature": "Derives raising and lowering directly from commutators.",
+      "solution_anchor": "sol:lie-theory-sl2-and-highest-weights-raising",
+      "prompt": "Prove that E raises H-weight by 2 and F lowers H-weight by 2."
+    },
+    {
+      "type": "construction",
+      "anchor": "exr:lie-theory-sl2-and-highest-weights-module-two",
+      "difficulty": "medium",
+      "originality_signature": "Builds the three-dimensional module from one highest-weight vector.",
+      "solution_anchor": "sol:lie-theory-sl2-and-highest-weights-module-two",
+      "prompt": "Write the action of E,F,H on the highest-weight 2 module."
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:lie-theory-sl2-and-highest-weights-raising",
+      "exercise_anchor": "exr:lie-theory-sl2-and-highest-weights-raising",
+      "solution": "If Hv=lambda v, then H(Ev)=EHv+[H,E]v=(lambda+2)Ev and H(Fv)=(lambda-2)Fv."
+    },
+    {
+      "anchor": "sol:lie-theory-sl2-and-highest-weights-module-two",
+      "exercise_anchor": "exr:lie-theory-sl2-and-highest-weights-module-two",
+      "solution": "Use basis v0,v1,v2 with weights 2,0,-2; Fv0=v1, Fv1=v2, Fv2=0; Ev0=0, Ev1=2v0, Ev2=2v1."
+    }
+  ]
+}

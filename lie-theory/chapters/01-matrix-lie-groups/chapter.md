@@ -13,109 +13,135 @@ exports:
 
 ## Question
 
-How to recognize the part of Lie Theory where matrix lie groups is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How do matrix equations become smooth groups, and when can their tangent
+equations be trusted as the infinitesimal model?
 
 ## Learning Targets
 
-- Use classical groups as a load-bearing idea, not just as vocabulary.
-- Use matrix manifolds as a load-bearing idea, not just as vocabulary.
-- Use closed subgroup intuition as a load-bearing idea, not just as vocabulary.
-- Build a worked example around classical groups.
-- Explain when a problem involving matrix lie groups should instead route to a prerequisite or continuation chapter.
+- Recognize standard matrix Lie groups from equations such as `A^T A = I`,
+  `det A = 1`, and `A^* A = I`.
+- Compute tangent spaces by differentiating the defining equations.
+- Use closed subgroup reasoning without confusing it with a parametrization.
+- Separate global group questions from local Lie algebra calculations.
+- Route a problem to the exponential, representation, or classification
+  chapters when the matrix group has already been identified.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/lie-theory-source-notes.md` and the local source family
-under `sources/lie-theory/` as the boundary map. It avoids copying restricted
-source prose.
+Use matrix multiplication, determinants, transpose, conjugate transpose, rank,
+basic topology of `M_n(F)`, and tangent vectors as derivatives of curves. The
+source boundary is `docs/lie-theory-source-notes.md` plus `sources/lie-theory/`;
+this chapter is clean-room exposition and does not copy restricted prose.
 
 ## Motivation
 
-The point of this chapter is to stop treating matrix lie groups as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is classical groups, matrix manifolds, and closed subgroup intuition.
+A matrix Lie group is not just a named family of matrices. It is a group whose
+elements move continuously and whose first-order motion is visible in ordinary
+matrix algebra. The practical gain is large: instead of studying every nearby
+matrix in the group, we study tangent matrices at the identity and then recover
+local motion by exponentiating.
 
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of classical groups.
-Third, use matrix manifolds and closed subgroup intuition to check whether the proposed argument is valid.
+The first route choice is this: if the problem asks which matrices form the
+group, stay global. If it asks for allowed infinitesimal motions, differentiate
+at the identity. If it asks how an infinitesimal motion returns to the group,
+move to the exponential chapter.
 
 ## Core Definitions
 
 > [!def] Matrix Lie Groups Core Object {#def:lie-theory-matrix-lie-groups}
-> The core object of this chapter is the structure that packages classical groups, matrix manifolds, and closed subgroup intuition
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> A matrix Lie group is a subgroup `G` of `GL_n(F)` that is also a smooth
+> submanifold of the ambient matrix space, with multiplication and inversion
+> smooth. In this book the main examples are closed subgroups cut out by
+> polynomial, real-analytic, or conjugate-transpose equations.
 
 > [!thm] Matrix Lie Groups Working Test {#thm:lie-theory-matrix-lie-groups}
-> A problem belongs in this chapter when its solution genuinely depends on
-> classical groups, matrix manifolds, and closed subgroup intuition. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> For a closed subgroup `G <= GL_n(F)`, the tangent space at the identity,
+> `g = T_I G`, is the Lie algebra of infinitesimal group motions. It is found
+> by differentiating the defining equations along curves `A(t)` in `G` with
+> `A(0) = I`.
 
-## Standard Workflow
+## Standard Models
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of classical groups, matrix manifolds, and closed subgroup intuition is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+`GL_n(F)` is open in `M_n(F)`, so its tangent space at each point is all
+matrices. `SL_n(F)` is defined by `det A = 1`; differentiating
+`det(I + tX) = 1 + t tr X + O(t^2)` gives `tr X = 0`.
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+For the orthogonal group `O(n)`, the equation is `A^T A = I`. Set
+`A(t) = I + tX + O(t^2)`. Then
 
-## Worked Example
+```text
+(I + tX^T)(I + tX) = I + t(X^T + X) + O(t^2).
+```
 
-> [!ex] First Routing Example {#ex:lie-theory-matrix-lie-groups}
-> Problem: Decide whether a sample task belongs to matrix lie groups.
-> Setup: Compare the task against the targets classical groups, matrix manifolds, and closed subgroup intuition.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where classical groups is visible.
-> 4. Try one boundary case where matrix manifolds fails or must be strengthened.
-> Answer: The task belongs here exactly when classical groups, matrix manifolds, and closed subgroup intuition control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+The tangent condition is `X^T + X = 0`. Thus the infinitesimal rotations are
+skew-symmetric matrices. The special orthogonal group `SO(n)` has the same Lie
+algebra, because `det A = 1` adds no new first-order condition once
+`X^T + X = 0` implies `tr X = 0`.
 
-## Proof And Computation Pattern
+For `U(n)`, replace transpose by conjugate transpose. The tangent condition is
+`X^* + X = 0`, so the Lie algebra consists of skew-Hermitian matrices.
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to classical groups, and then use matrix manifolds as the first test. If the test
-passes, continue to closed subgroup intuition. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+## Worked Example: `SO(2)`
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to classical groups, verify the
-condition attached to matrix manifolds, and report the conclusion with the assumptions
-still attached.
+Every element of `SO(2)` has the form
+
+```text
+R(theta) = [ cos theta  -sin theta ]
+           [ sin theta   cos theta ].
+```
+
+Differentiate at `theta = 0`:
+
+```text
+R'(0) = [ 0  -1 ]
+        [ 1   0 ] = J.
+```
+
+The tangent space is the line `{aJ : a in R}`. Since `J^2 = -I`,
+
+```text
+exp(tJ) = I cos t + J sin t = R(t).
+```
+
+Here the global group, tangent space, and exponential all line up perfectly.
+This is a model example, not the general rule: other matrix groups may have
+exponential maps that miss global components or fail to be one-to-one.
+
+## Boundary Case: Closed Versus Parametrized
+
+A parametrized subset can look like a group locally without being a convenient
+global model. Conversely, a closed subgroup may be hard to parametrize but easy
+to recognize by equations. For `O(n)`, the equation `A^T A = I` gives a compact
+closed subset of matrix space and automatically enforces invertibility. That is
+better than trying to list all orthonormal frames by angles.
+
+When a task says "show this is a Lie group", ask for the cleanest evidence:
+
+1. Is it a subgroup of `GL_n(F)`?
+2. Is it closed in `GL_n(F)` or cut out regularly by equations?
+3. Do the equations give a tangent calculation at `I`?
 
 ## Common Failure Modes
 
-- Treating classical groups as a label without checking its hypotheses.
-- Using matrix manifolds in a setting where the required structure has not been built.
-- Forgetting that closed subgroup intuition may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
-
-## Worked Example Queue
-
-1. A minimal concrete example where classical groups is visible by direct inspection.
-2. A proof or derivation where matrix manifolds supplies the decisive step.
-3. A boundary example where closed subgroup intuition forces a handoff or stronger hypothesis.
+- Treating `det A != 0` as a closed condition; it is open.
+- Differentiating at a point other than the identity and calling the result the
+  Lie algebra without translating back to `I`.
+- Assuming a tangent calculation proves connectedness.
+- Assuming all Lie group questions reduce to matrices; abstract Lie groups need
+  extra structure not covered by this first chapter.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Differentiate `A^T A = I` at `I` and prove `so(n)` is the skew-symmetric
+   matrices.
+2. Show that `sl_n(F)` is closed under the commutator bracket.
+3. Compute the Lie algebra of `Sp(2n,R)` from `A^T J A = J`.
+4. Explain why `GL_n(R)` is a matrix Lie group but not closed in `M_n(R)`.
+5. Decide whether a problem about roots of a semisimple Lie algebra belongs
+   here or in the root-system chapter, and justify the route.
 
 ## Source Notes
 
 - Primary index: `docs/lie-theory-source-notes.md`.
 - Source cache family: `sources/lie-theory/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Rights posture: clean-room synthesis from standard matrix computations.

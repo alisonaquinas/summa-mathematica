@@ -1,14 +1,14 @@
 [
   {
     "id": "ex:lie-theory-exponential-map-and-bch",
-    "problem": "Classify a starter task for Exponential Map And BCH.",
-    "setup": "The task mentions matrix exponential, one-parameter subgroups, BCH formula.",
+    "problem": "Exponentiate the nilpotent shear N=[[0,1],[0,0]].",
+    "setup": "The matrix satisfies N^2=0.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Start from exp(tN)=I+tN+t^2N^2/2!+...",
+      "Use N^2=0 to truncate the series.",
+      "Check determinant one."
     ],
-    "answer": "The task belongs in Exponential Map And BCH when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "exp(tN)=[[1,t],[0,1]], an element of SL_2(R).",
+    "check": "The derivative at t=0 is N, so the curve realizes the chosen infinitesimal shear."
   }
 ]

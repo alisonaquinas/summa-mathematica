@@ -1,12 +1,32 @@
-[
-  {
-    "id": "exr:lie-theory-compact-lie-groups-definition",
-    "prompt": "Write the central definition needed for Compact Lie Groups and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:lie-theory-compact-lie-groups-routing",
-    "prompt": "Give one problem that belongs in Compact Lie Groups and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "torus-identification",
+      "anchor": "exr:lie-theory-compact-lie-groups-su2-torus",
+      "difficulty": "routine",
+      "originality_signature": "Identifies determinant and circle conditions inside SU(2).",
+      "solution_anchor": "sol:lie-theory-compact-lie-groups-su2-torus",
+      "prompt": "Show that diag(z,z^(-1)) with |z|=1 lies in SU(2)."
+    },
+    {
+      "type": "averaging",
+      "anchor": "exr:lie-theory-compact-lie-groups-haar-inner-product",
+      "difficulty": "medium",
+      "originality_signature": "Builds an invariant inner product by compact averaging.",
+      "solution_anchor": "sol:lie-theory-compact-lie-groups-haar-inner-product",
+      "prompt": "Explain how Haar averaging makes a finite-dimensional compact representation unitary."
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:lie-theory-compact-lie-groups-su2-torus",
+      "exercise_anchor": "exr:lie-theory-compact-lie-groups-su2-torus",
+      "solution": "The matrix is unitary and its determinant is z z^(-1)=1."
+    },
+    {
+      "anchor": "sol:lie-theory-compact-lie-groups-haar-inner-product",
+      "exercise_anchor": "exr:lie-theory-compact-lie-groups-haar-inner-product",
+      "solution": "Average any inner product by <v,w>=integral_G <rho(g)v,rho(g)w>_0 dg; Haar invariance makes it G-invariant."
+    }
+  ]
+}

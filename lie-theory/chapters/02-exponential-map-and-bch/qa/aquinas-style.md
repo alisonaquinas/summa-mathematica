@@ -1,7 +1,12 @@
 # Aquinas Style QA: Exponential Map And BCH
 
-- Status: first-pass generated draft.
-- Question present: yes.
-- Definitions and theorem anchors: present.
-- Worked example queue: present.
-- Chapter-specific next step: add source-specific worked Lie Theory examples, proof routes, and exercise solutions.
+score: 16/20
+
+- Question form: asks how infinitesimal matrices produce group curves.
+- Objections: local/global exponential limitations are explicit.
+- Contrary: arbitrary paths are separated from one-parameter subgroups.
+- Main answer: exponentials solve fixed infinitesimal motion and BCH measures noncommutativity.
+- Replies: nilpotent, diagonal, and rotation examples cover common entry points.
+- Logical flow: series, examples, one-parameter subgroups, BCH, global cautions.
+- Voice: computational and route-focused.
+- Term control: exponential map, one-parameter subgroup, BCH, commutator.

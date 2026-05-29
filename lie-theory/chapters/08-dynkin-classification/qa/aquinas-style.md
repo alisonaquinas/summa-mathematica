@@ -1,7 +1,12 @@
 # Aquinas Style QA: Dynkin Classification
 
-- Status: first-pass generated draft.
-- Question present: yes.
-- Definitions and theorem anchors: present.
-- Worked example queue: present.
-- Chapter-specific next step: add source-specific worked Lie Theory examples, proof routes, and exercise solutions.
+score: 16/20
+
+- Question form: asks how simple-root geometry becomes Dynkin diagrams.
+- Objections: disconnected diagrams are routed to direct sums, not simple algebras.
+- Contrary: root computation remains in the root-system chapter.
+- Main answer: Cartan matrices encode angles and length ratios.
+- Replies: edge rules and classical families answer graph-reading errors.
+- Logical flow: Cartan matrix, `A_2`, edge reading, families, routing.
+- Voice: classification summary with a worked matrix.
+- Term control: Cartan matrix, Dynkin diagram, ADE type, exceptional type.

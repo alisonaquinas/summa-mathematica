@@ -1,12 +1,32 @@
-[
-  {
-    "id": "exr:lie-theory-exponential-map-and-bch-definition",
-    "prompt": "Write the central definition needed for Exponential Map And BCH and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:lie-theory-exponential-map-and-bch-routing",
-    "prompt": "Give one problem that belongs in Exponential Map And BCH and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "computation",
+      "anchor": "exr:lie-theory-exponential-map-and-bch-diagonal",
+      "difficulty": "routine",
+      "originality_signature": "Computes a one-parameter subgroup from a diagonal trace-zero matrix.",
+      "solution_anchor": "sol:lie-theory-exponential-map-and-bch-diagonal",
+      "prompt": "Compute exp(t diag(1,-1))."
+    },
+    {
+      "type": "bracket-check",
+      "anchor": "exr:lie-theory-exponential-map-and-bch-first-correction",
+      "difficulty": "medium",
+      "originality_signature": "Uses the first BCH correction for H and N in sl_2.",
+      "solution_anchor": "sol:lie-theory-exponential-map-and-bch-first-correction",
+      "prompt": "For H=diag(1,-1) and N=[[0,1],[0,0]], compute the first BCH correction for sH and tN."
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:lie-theory-exponential-map-and-bch-diagonal",
+      "exercise_anchor": "exr:lie-theory-exponential-map-and-bch-diagonal",
+      "solution": "The exponential is diag(exp(t),exp(-t))."
+    },
+    {
+      "anchor": "sol:lie-theory-exponential-map-and-bch-first-correction",
+      "exercise_anchor": "exr:lie-theory-exponential-map-and-bch-first-correction",
+      "solution": "Since [H,N]=2N, the first correction is (1/2)[sH,tN]=stN."
+    }
+  ]
+}

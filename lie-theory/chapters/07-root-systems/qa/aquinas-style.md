@@ -1,7 +1,12 @@
 # Aquinas Style QA: Root Systems
 
-- Status: first-pass generated draft.
-- Question present: yes.
-- Definitions and theorem anchors: present.
-- Worked example queue: present.
-- Chapter-specific next step: add source-specific worked Lie Theory examples, proof routes, and exercise solutions.
+score: 16/20
+
+- Question form: asks how semisimple algebras decompose into root spaces.
+- Objections: roots are attached to adjoint action, not arbitrary representation weights.
+- Contrary: classification is deferred until roots have been computed.
+- Main answer: Cartan subalgebra eigenvalues form finite reflection data.
+- Replies: `sl_3` matrix units make root addition checkable.
+- Logical flow: definition, `sl_3` roots, bracket rule, Weyl group route.
+- Voice: geometric but matrix-grounded.
+- Term control: Cartan subalgebra, root, root space, Weyl group.

@@ -13,109 +13,112 @@ exports:
 
 ## Question
 
-How to recognize the part of Lie Theory where solvable nilpotent semisimple is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How do derived series, lower central series, and Killing-form tests separate
+triangular behavior from semisimple behavior?
 
 ## Learning Targets
 
-- Use derived series as a load-bearing idea, not just as vocabulary.
-- Use Engel theorem as a load-bearing idea, not just as vocabulary.
-- Use Cartan criteria as a load-bearing idea, not just as vocabulary.
-- Build a worked example around derived series.
-- Explain when a problem involving solvable nilpotent semisimple should instead route to a prerequisite or continuation chapter.
+- Compute derived and lower central series in small matrix Lie algebras.
+- Distinguish solvable from nilpotent.
+- Use Engel-style reasoning for nilpotent adjoint actions.
+- Use the Killing form as a semisimplicity diagnostic in finite dimension.
+- Know when structure theory, rather than direct matrix calculation, is needed.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/lie-theory-source-notes.md` and the local source family
-under `sources/lie-theory/` as the boundary map. It avoids copying restricted
-source prose.
+Use ideals, quotients, adjoint maps `ad X(Y)=[X,Y]`, trace of linear operators,
+and the `sl_2` relations. Source use follows the indexed source notes only.
 
 ## Motivation
 
-The point of this chapter is to stop treating solvable nilpotent semisimple as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is derived series, Engel theorem, and Cartan criteria.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of derived series.
-Third, use Engel theorem and Cartan criteria to check whether the proposed argument is valid.
+Some Lie algebras behave like upper triangular matrices: repeated commutators
+eventually lose information. Others, such as `sl_2`, keep regenerating
+themselves under brackets. The solvable, nilpotent, and semisimple labels are
+not adjectives; they are tests for which proof tools are available.
 
 ## Core Definitions
 
 > [!def] Solvable Nilpotent Semisimple Core Object {#def:lie-theory-solvable-nilpotent-semisimple}
-> The core object of this chapter is the structure that packages derived series, Engel theorem, and Cartan criteria
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> The derived series is `g^(0)=g`, `g^(k+1)=[g^(k),g^(k)]`. The lower central
+> series is `g_1=g`, `g_(k+1)=[g,g_k]`. A Lie algebra is solvable if its derived
+> series reaches `0`, nilpotent if its lower central series reaches `0`, and
+> semisimple if it has no nonzero solvable ideals.
 
 > [!thm] Solvable Nilpotent Semisimple Working Test {#thm:lie-theory-solvable-nilpotent-semisimple}
-> A problem belongs in this chapter when its solution genuinely depends on
-> derived series, Engel theorem, and Cartan criteria. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> In characteristic zero, finite-dimensional semisimplicity is detected by
+> nondegeneracy of the Killing form `B(X,Y)=tr(ad X ad Y)`. Nilpotent and
+> solvable behavior is detected by collapse of commutator series.
 
-## Standard Workflow
+## Worked Example: Upper Triangular `2 x 2`
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of derived series, Engel theorem, and Cartan criteria is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+Let `b` be the trace-zero upper triangular algebra with basis
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+```text
+H = [ 1   0 ]   E = [ 0  1 ]
+    [ 0  -1 ],      [ 0  0 ].
+```
 
-## Worked Example
+The bracket is `[H,E]=2E`. Therefore
 
-> [!ex] First Routing Example {#ex:lie-theory-solvable-nilpotent-semisimple}
-> Problem: Decide whether a sample task belongs to solvable nilpotent semisimple.
-> Setup: Compare the task against the targets derived series, Engel theorem, and Cartan criteria.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where derived series is visible.
-> 4. Try one boundary case where Engel theorem fails or must be strengthened.
-> Answer: The task belongs here exactly when derived series, Engel theorem, and Cartan criteria control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+```text
+b^(1) = [b,b] = span(E),
+b^(2) = [span(E),span(E)] = 0.
+```
 
-## Proof And Computation Pattern
+So `b` is solvable. But its lower central series is
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to derived series, and then use Engel theorem as the first test. If the test
-passes, continue to Cartan criteria. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+```text
+b_2 = [b,b] = span(E),
+b_3 = [b,span(E)] = span(E),
+```
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to derived series, verify the
-condition attached to Engel theorem, and report the conclusion with the assumptions
-still attached.
+and it never reaches `0`. Thus `b` is solvable but not nilpotent.
 
-## Common Failure Modes
+## Worked Example: Strictly Upper Triangular `3 x 3`
 
-- Treating derived series as a label without checking its hypotheses.
-- Using Engel theorem in a setting where the required structure has not been built.
-- Forgetting that Cartan criteria may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+Let `n` be spanned by `E_12`, `E_23`, and `E_13`. The only new bracket is
+`[E_12,E_23]=E_13`; brackets with `E_13` vanish. Hence
 
-## Worked Example Queue
+```text
+n_2 = span(E_13),     n_3 = 0.
+```
 
-1. A minimal concrete example where derived series is visible by direct inspection.
-2. A proof or derivation where Engel theorem supplies the decisive step.
-3. A boundary example where Cartan criteria forces a handoff or stronger hypothesis.
+So `n` is nilpotent. Nilpotent implies solvable, but the previous example shows
+the converse fails.
+
+## Semisimple Diagnostic: `sl_2`
+
+For `sl_2`, the adjoint action of the basis `E,F,H` does not collapse into a
+nonzero solvable ideal. The Killing form is nondegenerate; one normalization
+gives
+
+```text
+B(H,H)=8,     B(E,F)=4,     B(E,E)=B(F,F)=0.
+```
+
+The matrix of `B` in the basis `E,F,H` is invertible. This is the first
+computational sign that `sl_2` belongs to semisimple structure theory rather
+than triangular theory.
+
+## Route Choices
+
+Compute series first when the algebra is small or triangular. Use the Killing
+form when a finite-dimensional characteristic-zero algebra might be semisimple.
+Move to roots and Dynkin diagrams only after a Cartan subalgebra and
+semisimple hypothesis are in place.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Compute the derived series of all upper triangular `3 x 3` matrices.
+2. Compute the lower central series of strictly upper triangular `4 x 4`
+   matrices.
+3. Show that a one-dimensional Lie algebra is both nilpotent and solvable.
+4. Verify that `span(E)` is not an ideal of `sl_2`.
+5. Explain why nondegenerate Killing form is a structural test, not merely a
+   convenient inner product.
 
 ## Source Notes
 
 - Primary index: `docs/lie-theory-source-notes.md`.
 - Source cache family: `sources/lie-theory/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Rights posture: standard finite-dimensional structure diagnostics.

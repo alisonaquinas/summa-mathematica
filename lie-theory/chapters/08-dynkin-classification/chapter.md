@@ -13,109 +13,111 @@ exports:
 
 ## Question
 
-How to recognize the part of Lie Theory where dynkin classification is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How does the geometry of simple roots become the finite list of Dynkin
+diagrams?
 
 ## Learning Targets
 
-- Use Cartan matrices as a load-bearing idea, not just as vocabulary.
-- Use Dynkin diagrams as a load-bearing idea, not just as vocabulary.
-- Use ADE types as a load-bearing idea, not just as vocabulary.
-- Build a worked example around Cartan matrices.
-- Explain when a problem involving dynkin classification should instead route to a prerequisite or continuation chapter.
+- Build a Cartan matrix from simple roots.
+- Translate Cartan matrix entries into Dynkin diagram edges.
+- Recognize the classical families `A_n`, `B_n`, `C_n`, and `D_n`.
+- Understand where exceptional types enter.
+- Use classification as an output of root data, not as a memorized list.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/lie-theory-source-notes.md` and the local source family
-under `sources/lie-theory/` as the boundary map. It avoids copying restricted
-source prose.
+Use root systems, simple roots, coroot pairings, reflections, and finite graph
+notation. Source use follows the source notes only.
 
 ## Motivation
 
-The point of this chapter is to stop treating dynkin classification as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is Cartan matrices, Dynkin diagrams, and ADE types.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of Cartan matrices.
-Third, use Dynkin diagrams and ADE types to check whether the proposed argument is valid.
+Root systems still contain geometry. Dynkin diagrams compress that geometry
+into graphs without losing the data needed to recover a complex semisimple Lie
+algebra up to isomorphism. The classification theorem is powerful because it
+reduces many structural questions to finite graph possibilities.
 
 ## Core Definitions
 
 > [!def] Dynkin Classification Core Object {#def:lie-theory-dynkin-classification}
-> The core object of this chapter is the structure that packages Cartan matrices, Dynkin diagrams, and ADE types
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> Given simple roots `alpha_1,...,alpha_r`, the Cartan matrix is
+> `a_ij = 2(alpha_i,alpha_j)/(alpha_j,alpha_j)`. Its diagonal entries are `2`;
+> its off-diagonal entries are nonpositive integers encoding angles and relative
+> root lengths.
 
 > [!thm] Dynkin Classification Working Test {#thm:lie-theory-dynkin-classification}
-> A problem belongs in this chapter when its solution genuinely depends on
-> Cartan matrices, Dynkin diagrams, and ADE types. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> Connected finite Dynkin diagrams classify complex simple Lie algebras into
+> the infinite families `A_n`, `B_n`, `C_n`, `D_n` and the exceptional types
+> `E_6`, `E_7`, `E_8`, `F_4`, and `G_2`.
 
-## Standard Workflow
+## Worked Example: `A_2`
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of Cartan matrices, Dynkin diagrams, and ADE types is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+For `sl_3`, choose simple roots
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+```text
+alpha_1 = epsilon_1 - epsilon_2,
+alpha_2 = epsilon_2 - epsilon_3.
+```
 
-## Worked Example
+They have equal length and angle `120` degrees, so
 
-> [!ex] First Routing Example {#ex:lie-theory-dynkin-classification}
-> Problem: Decide whether a sample task belongs to dynkin classification.
-> Setup: Compare the task against the targets Cartan matrices, Dynkin diagrams, and ADE types.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where Cartan matrices is visible.
-> 4. Try one boundary case where Dynkin diagrams fails or must be strengthened.
-> Answer: The task belongs here exactly when Cartan matrices, Dynkin diagrams, and ADE types control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+```text
+a_11 = 2,     a_22 = 2,
+a_12 = -1,    a_21 = -1.
+```
 
-## Proof And Computation Pattern
+Thus
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to Cartan matrices, and then use Dynkin diagrams as the first test. If the test
-passes, continue to ADE types. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+```text
+A = [  2  -1 ]
+    [ -1   2 ].
+```
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to Cartan matrices, verify the
-condition attached to Dynkin diagrams, and report the conclusion with the assumptions
-still attached.
+The Dynkin diagram is two nodes joined by one edge:
 
-## Common Failure Modes
+```text
+o---o
+```
 
-- Treating Cartan matrices as a label without checking its hypotheses.
-- Using Dynkin diagrams in a setting where the required structure has not been built.
-- Forgetting that ADE types may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+This diagram is type `A_2`, matching `sl_3`.
 
-## Worked Example Queue
+## Reading Edges
 
-1. A minimal concrete example where Cartan matrices is visible by direct inspection.
-2. A proof or derivation where Dynkin diagrams supplies the decisive step.
-3. A boundary example where ADE types forces a handoff or stronger hypothesis.
+No edge means orthogonal simple roots. One edge means angle `120` degrees and
+equal reflected interaction. Multiple edges occur when root lengths differ. The
+arrow, when drawn, points toward the shorter root.
+
+This graph language is compact but not decorative. It encodes the integers
+needed to reconstruct the Chevalley-Serre presentation and the corresponding
+root system.
+
+## Classical Families
+
+`A_n` corresponds to `sl_(n+1)`. Its diagram is a chain of `n` nodes. `B_n` and
+`C_n` are chains with one double edge, distinguished by root-length direction.
+`D_n` has a fork at one end. These families cover the classical matrix sources:
+special linear, orthogonal, and symplectic behavior.
+
+The exceptional diagrams are not anomalies in the proof; they are the remaining
+finite possibilities allowed by the Cartan matrix restrictions.
+
+## Route Choices
+
+Use this chapter when the task starts from a root system and asks for type,
+classification, or diagram data. Use Chapter 7 when the roots themselves still
+need to be computed. Use Chapter 10 when the diagram data is being fed into a
+character or dimension formula.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Compute the Cartan matrix of `A_1 x A_1`.
+2. Derive the `A_2` Cartan matrix from the six roots of `sl_3`.
+3. Explain why a disconnected Dynkin diagram corresponds to a direct sum, not a
+   simple Lie algebra.
+4. Identify the diagram type of a chain of three simply-laced nodes.
+5. State what extra information an arrow conveys on a multiple edge.
 
 ## Source Notes
 
 - Primary index: `docs/lie-theory-source-notes.md`.
 - Source cache family: `sources/lie-theory/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Rights posture: clean-room classification summary using standard notation.

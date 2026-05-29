@@ -13,109 +13,97 @@ exports:
 
 ## Question
 
-How to recognize the part of Lie Theory where noncompact and advanced routes is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+What changes when the Lie group is noncompact, and which advanced routes should
+be treated as continuations rather than first-course conclusions?
 
 ## Learning Targets
 
-- Use Iwasawa preview as a load-bearing idea, not just as vocabulary.
-- Use real forms as a load-bearing idea, not just as vocabulary.
-- Use Kac-Moody preview as a load-bearing idea, not just as vocabulary.
-- Build a worked example around Iwasawa preview.
-- Explain when a problem involving noncompact and advanced routes should instead route to a prerequisite or continuation chapter.
+- Recognize the Iwasawa pattern `G = KAN` in rank-one matrix examples.
+- Distinguish real forms from complex Lie algebras.
+- Explain why compact averaging and finite-dimensional unitary conclusions no
+  longer transfer automatically.
+- Use Kac-Moody algebras as a preview of generalized Cartan matrices.
+- Route advanced analytic questions outside this clean introductory book.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/lie-theory-source-notes.md` and the local source family
-under `sources/lie-theory/` as the boundary map. It avoids copying restricted
-source prose.
+Use compact Lie groups, semisimple Lie algebras, roots, Dynkin diagrams, and
+basic matrix decompositions.
 
 ## Motivation
 
-The point of this chapter is to stop treating noncompact and advanced routes as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is Iwasawa preview, real forms, and Kac-Moody preview.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of Iwasawa preview.
-Third, use real forms and Kac-Moody preview to check whether the proposed argument is valid.
+The compact story is controlled by averaging and finite-dimensional unitary
+representation theory. Noncompact groups require different tools. Some
+structure remains algebraic, such as real forms and root decompositions. Other
+parts become analytic, such as infinite-dimensional unitary representations and
+harmonic analysis.
 
 ## Core Definitions
 
 > [!def] Noncompact And Advanced Routes Core Object {#def:lie-theory-noncompact-and-advanced-routes}
-> The core object of this chapter is the structure that packages Iwasawa preview, real forms, and Kac-Moody preview
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> A real form of a complex Lie algebra `g_C` is a real Lie algebra `g_R` whose
+> complexification is isomorphic to `g_C`. An Iwasawa decomposition expresses
+> certain noncompact semisimple groups as `G = KAN`, where `K` is compact, `A`
+> is abelian split, and `N` is nilpotent.
 
 > [!thm] Noncompact And Advanced Routes Working Test {#thm:lie-theory-noncompact-and-advanced-routes}
-> A problem belongs in this chapter when its solution genuinely depends on
-> Iwasawa preview, real forms, and Kac-Moody preview. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> Noncompact problems must be routed by structure: use `K` for compact
+> remnants, `A` for split directions, `N` for nilpotent directions, and real
+> forms to compare real groups with their complexified Lie algebras.
 
-## Standard Workflow
+## Worked Example: `SL_2(R)` Iwasawa Pieces
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of Iwasawa preview, real forms, and Kac-Moody preview is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+Every element of `SL_2(R)` can be decomposed in the form `KAN`, with
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+```text
+K = SO(2),
+A = { diag(a,a^(-1)) : a > 0 },
+N = { [[1,x],[0,1]] : x in R }.
+```
 
-## Worked Example
+The corresponding Lie algebra pieces are spanned by
 
-> [!ex] First Routing Example {#ex:lie-theory-noncompact-and-advanced-routes}
-> Problem: Decide whether a sample task belongs to noncompact and advanced routes.
-> Setup: Compare the task against the targets Iwasawa preview, real forms, and Kac-Moody preview.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where Iwasawa preview is visible.
-> 4. Try one boundary case where real forms fails or must be strengthened.
-> Answer: The task belongs here exactly when Iwasawa preview, real forms, and Kac-Moody preview control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+```text
+k: [ 0  -1 ]     a: [ 1   0 ]     n: [ 0  1 ]
+   [ 1   0 ],       [ 0  -1 ],       [ 0  0 ].
+```
 
-## Proof And Computation Pattern
+This decomposition separates rotation, expansion, and shear. It does not make
+`SL_2(R)` compact; it gives coordinates adapted to noncompact structure.
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to Iwasawa preview, and then use real forms as the first test. If the test
-passes, continue to Kac-Moody preview. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+## Real Forms
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to Iwasawa preview, verify the
-condition attached to real forms, and report the conclusion with the assumptions
-still attached.
+Both `su(2)` and `sl_2(R)` complexify to `sl_2(C)`, but their real behavior is
+different. The Killing form is negative definite on compact `su(2)` and
+indefinite on split `sl_2(R)`. So complex classification does not by itself
+answer real-form questions.
 
-## Common Failure Modes
+## Kac-Moody Preview
 
-- Treating Iwasawa preview as a label without checking its hypotheses.
-- Using real forms in a setting where the required structure has not been built.
-- Forgetting that Kac-Moody preview may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+Dynkin classification used finite-type Cartan matrices. Kac-Moody theory
+starts from generalized Cartan matrices and allows infinite-dimensional Lie
+algebras. Finite type recovers semisimple Lie algebras; affine and indefinite
+types lead to new representation and geometry. In this book, Kac-Moody theory
+is a continuation route, not a source of first-course proofs.
 
-## Worked Example Queue
+## Route Choices
 
-1. A minimal concrete example where Iwasawa preview is visible by direct inspection.
-2. A proof or derivation where real forms supplies the decisive step.
-3. A boundary example where Kac-Moody preview forces a handoff or stronger hypothesis.
+Use compact chapters only when compactness is present. Use real forms when two
+real Lie algebras have the same complexification but different real geometry.
+Use Iwasawa decomposition when a noncompact semisimple matrix group is being
+split into compact, abelian, and nilpotent coordinates.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Identify the `K`, `A`, and `N` factors for a simple matrix in `SL_2(R)`.
+2. Compute the Lie algebra of the unipotent subgroup `N` above.
+3. Explain why Haar averaging over all of `SL_2(R)` cannot be used like compact
+   averaging.
+4. Compare `su(2)` and `sl_2(R)` as real forms of `sl_2(C)`.
+5. State one reason Kac-Moody algebras require a separate continuation text.
 
 ## Source Notes
 
 - Primary index: `docs/lie-theory-source-notes.md`.
 - Source cache family: `sources/lie-theory/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Rights posture: clean-room route map for noncompact continuations.

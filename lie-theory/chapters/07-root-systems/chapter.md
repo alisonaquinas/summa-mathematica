@@ -13,109 +13,111 @@ exports:
 
 ## Question
 
-How to recognize the part of Lie Theory where root systems is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How does a semisimple Lie algebra decompose into root spaces, and why do roots
+behave like a finite reflection geometry?
 
 ## Learning Targets
 
-- Use Cartan subalgebras as a load-bearing idea, not just as vocabulary.
-- Use roots as a load-bearing idea, not just as vocabulary.
-- Use Weyl group as a load-bearing idea, not just as vocabulary.
-- Build a worked example around Cartan subalgebras.
-- Explain when a problem involving root systems should instead route to a prerequisite or continuation chapter.
+- Use a Cartan subalgebra as a simultaneous measuring algebra.
+- Compute roots from the adjoint action in `sl_n`.
+- Recognize root spaces and root decompositions.
+- Use Weyl reflections as the geometry of `sl_2` strings.
+- Route diagram and classification tasks to the Dynkin chapter.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/lie-theory-source-notes.md` and the local source family
-under `sources/lie-theory/` as the boundary map. It avoids copying restricted
-source prose.
+Use semisimple Lie algebras, adjoint representation, eigenvectors, dual vector
+spaces, and the `sl_2` highest-weight pattern.
 
 ## Motivation
 
-The point of this chapter is to stop treating root systems as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is Cartan subalgebras, roots, and Weyl group.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of Cartan subalgebras.
-Third, use roots and Weyl group to check whether the proposed argument is valid.
+For `sl_2`, one element `H` measures the whole representation. For larger
+semisimple Lie algebras, a Cartan subalgebra `h` supplies several commuting
+measuring operators. A root records how `h` acts on a one-dimensional direction
+inside the algebra itself.
 
 ## Core Definitions
 
 > [!def] Root Systems Core Object {#def:lie-theory-root-systems}
-> The core object of this chapter is the structure that packages Cartan subalgebras, roots, and Weyl group
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> For a complex semisimple Lie algebra `g` with Cartan subalgebra `h`, a root
+> is a nonzero linear functional `alpha in h^*` such that
+> `g_alpha = {X in g : [H,X] = alpha(H)X for all H in h}` is nonzero.
 
 > [!thm] Root Systems Working Test {#thm:lie-theory-root-systems}
-> A problem belongs in this chapter when its solution genuinely depends on
-> Cartan subalgebras, roots, and Weyl group. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> The nonzero roots form a finite root system: they span the relevant Euclidean
+> space, occur in pairs `alpha,-alpha`, and are stable under reflections
+> determined by root strings.
 
-## Standard Workflow
+## Worked Example: `sl_3`
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of Cartan subalgebras, roots, and Weyl group is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+Let `h` be the diagonal trace-zero matrices in `sl_3(C)`. Write
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+```text
+H = diag(h_1,h_2,h_3),     h_1+h_2+h_3=0.
+```
 
-## Worked Example
+For the matrix unit `E_ij`,
 
-> [!ex] First Routing Example {#ex:lie-theory-root-systems}
-> Problem: Decide whether a sample task belongs to root systems.
-> Setup: Compare the task against the targets Cartan subalgebras, roots, and Weyl group.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where Cartan subalgebras is visible.
-> 4. Try one boundary case where roots fails or must be strengthened.
-> Answer: The task belongs here exactly when Cartan subalgebras, roots, and Weyl group control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+```text
+[H,E_ij] = (h_i - h_j) E_ij.
+```
 
-## Proof And Computation Pattern
+Thus the roots are `epsilon_i - epsilon_j` for `i != j`, restricted to the
+trace-zero diagonal subspace. The six roots form the `A_2` hexagon:
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to Cartan subalgebras, and then use roots as the first test. If the test
-passes, continue to Weyl group. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+```text
+epsilon_1-epsilon_2, epsilon_2-epsilon_1,
+epsilon_2-epsilon_3, epsilon_3-epsilon_2,
+epsilon_1-epsilon_3, epsilon_3-epsilon_1.
+```
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to Cartan subalgebras, verify the
-condition attached to roots, and report the conclusion with the assumptions
-still attached.
+Choose simple roots
 
-## Common Failure Modes
+```text
+alpha_1 = epsilon_1 - epsilon_2,
+alpha_2 = epsilon_2 - epsilon_3.
+```
 
-- Treating Cartan subalgebras as a label without checking its hypotheses.
-- Using roots in a setting where the required structure has not been built.
-- Forgetting that Weyl group may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+Then `alpha_1 + alpha_2 = epsilon_1 - epsilon_3` is also a root.
 
-## Worked Example Queue
+## Root Spaces And Brackets
 
-1. A minimal concrete example where Cartan subalgebras is visible by direct inspection.
-2. A proof or derivation where roots supplies the decisive step.
-3. A boundary example where Weyl group forces a handoff or stronger hypothesis.
+If `X in g_alpha` and `Y in g_beta`, then Jacobi gives
+
+```text
+[H,[X,Y]] = (alpha(H)+beta(H))[X,Y].
+```
+
+So `[g_alpha,g_beta] <= g_(alpha+beta)` when `alpha+beta` is a root, and the
+bracket is `0` otherwise. This is the bookkeeping rule that makes root systems
+useful.
+
+In `sl_3`, `[E_12,E_23]=E_13`, matching
+`(epsilon_1-epsilon_2)+(epsilon_2-epsilon_3)=epsilon_1-epsilon_3`.
+
+## Weyl Group Route
+
+Each root determines an `sl_2` subalgebra and a reflection. The Weyl group is
+generated by these reflections. In `A_2`, it is the symmetry group generated by
+reflections across the lines perpendicular to `alpha_1` and `alpha_2`; it acts
+like the symmetric group `S_3` permuting the diagonal entries.
+
+Use Weyl group geometry when the task asks which roots or weights are
+equivalent under reflection. Use Dynkin diagrams when the task asks for a
+classification-ready encoding.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Compute all roots of `sl_2` using diagonal trace-zero matrices.
+2. Verify `[E_12,E_23]=E_13` and interpret it as root addition.
+3. Show that `[E_12,E_31]` lies in the root space for
+   `epsilon_2 - epsilon_3`.
+4. Draw the six `A_2` roots using the simple-root basis.
+5. Explain why roots are attached to the adjoint representation, while weights
+   may belong to any representation.
 
 ## Source Notes
 
 - Primary index: `docs/lie-theory-source-notes.md`.
 - Source cache family: `sources/lie-theory/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Rights posture: standard root-space computations for matrix algebras.

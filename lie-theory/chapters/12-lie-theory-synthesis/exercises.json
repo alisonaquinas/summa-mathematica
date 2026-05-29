@@ -1,12 +1,32 @@
-[
-  {
-    "id": "exr:lie-theory-lie-theory-synthesis-definition",
-    "prompt": "Write the central definition needed for Lie Theory Synthesis and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:lie-theory-lie-theory-synthesis-routing",
-    "prompt": "Give one problem that belongs in Lie Theory Synthesis and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "routing",
+      "anchor": "exr:lie-theory-lie-theory-synthesis-route-map",
+      "difficulty": "medium",
+      "originality_signature": "Classifies tasks by load-bearing operation rather than vocabulary.",
+      "solution_anchor": "sol:lie-theory-lie-theory-synthesis-route-map",
+      "prompt": "Route tasks asking for a tangent algebra, an exponential curve, a module decomposition, a Dynkin type, and a compact character."
+    },
+    {
+      "type": "global-local",
+      "anchor": "exr:lie-theory-lie-theory-synthesis-global-local",
+      "difficulty": "challenge",
+      "originality_signature": "Contrasts related Lie algebras with different global groups.",
+      "solution_anchor": "sol:lie-theory-lie-theory-synthesis-global-local",
+      "prompt": "Explain why related Lie algebras do not always determine identical global Lie groups."
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:lie-theory-lie-theory-synthesis-route-map",
+      "exercise_anchor": "exr:lie-theory-lie-theory-synthesis-route-map",
+      "solution": "Use Lie algebra, exponential, representation, Dynkin classification, and compact character routes respectively."
+    },
+    {
+      "anchor": "sol:lie-theory-lie-theory-synthesis-global-local",
+      "exercise_anchor": "exr:lie-theory-lie-theory-synthesis-global-local",
+      "solution": "A Lie algebra controls local identity-neighborhood behavior; global topology, coverings, and components require group-level data."
+    }
+  ]
+}

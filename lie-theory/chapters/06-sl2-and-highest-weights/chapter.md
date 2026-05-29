@@ -13,109 +13,112 @@ exports:
 
 ## Question
 
-How to recognize the part of Lie Theory where sl2 and highest weights is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+Why does `sl_2` control so much representation theory, and how do highest
+weights turn matrices into finite lists?
 
 ## Learning Targets
 
-- Use sl2 modules as a load-bearing idea, not just as vocabulary.
-- Use weights as a load-bearing idea, not just as vocabulary.
-- Use highest-weight construction as a load-bearing idea, not just as vocabulary.
-- Build a worked example around sl2 modules.
-- Explain when a problem involving sl2 and highest weights should instead route to a prerequisite or continuation chapter.
+- Use the relations `[H,E]=2E`, `[H,F]=-2F`, and `[E,F]=H`.
+- Decompose finite-dimensional modules into `H`-weight spaces.
+- Interpret `E` as a raising operator and `F` as a lowering operator.
+- Construct the irreducible module with highest weight `m`.
+- Recognize `sl_2` strings inside larger semisimple Lie algebras.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/lie-theory-source-notes.md` and the local source family
-under `sources/lie-theory/` as the boundary map. It avoids copying restricted
-source prose.
+Use the `sl_2` basis and representation vocabulary from earlier chapters.
+Source use remains bounded by the Lie-theory source notes.
 
 ## Motivation
 
-The point of this chapter is to stop treating sl2 and highest weights as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is sl2 modules, weights, and highest-weight construction.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of sl2 modules.
-Third, use weights and highest-weight construction to check whether the proposed argument is valid.
+The algebra `sl_2` is small enough for complete calculation and large enough to
+display the main mechanism of semisimple representation theory. The element
+`H` measures weights. The operator `E` raises weights by `2`; `F` lowers them
+by `2`. Finite-dimensionality forces the raising process to stop, producing a
+highest-weight vector.
 
 ## Core Definitions
 
 > [!def] SL2 And Highest Weights Core Object {#def:lie-theory-sl2-and-highest-weights}
-> The core object of this chapter is the structure that packages sl2 modules, weights, and highest-weight construction
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> For an `sl_2`-module `V`, a vector `v` has weight `lambda` when
+> `H v = lambda v`. A highest-weight vector is a nonzero weight vector `v` with
+> `E v = 0`. The module it generates is controlled by repeated applications of
+> `F`.
 
 > [!thm] SL2 And Highest Weights Working Test {#thm:lie-theory-sl2-and-highest-weights}
-> A problem belongs in this chapter when its solution genuinely depends on
-> sl2 modules, weights, and highest-weight construction. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> Every finite-dimensional irreducible complex `sl_2`-module has a highest
+> weight `m` in `Z_{\ge 0}`, weights `m,m-2,...,-m`, and dimension `m+1`.
 
-## Standard Workflow
+## Raising And Lowering
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of sl2 modules, weights, and highest-weight construction is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+If `H v = lambda v`, then
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+```text
+H(Ev) = EH v + [H,E]v = (lambda + 2) Ev,
+H(Fv) = FH v + [H,F]v = (lambda - 2) Fv.
+```
 
-## Worked Example
+So `E` raises the `H`-weight by `2` and `F` lowers it by `2`. If the module is
+finite-dimensional, weights cannot continue upward forever. A maximal weight
+exists, and its vector is killed by `E`.
 
-> [!ex] First Routing Example {#ex:lie-theory-sl2-and-highest-weights}
-> Problem: Decide whether a sample task belongs to sl2 and highest weights.
-> Setup: Compare the task against the targets sl2 modules, weights, and highest-weight construction.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where sl2 modules is visible.
-> 4. Try one boundary case where weights fails or must be strengthened.
-> Answer: The task belongs here exactly when sl2 modules, weights, and highest-weight construction control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+## Worked Construction: Highest Weight `m`
 
-## Proof And Computation Pattern
+Start with a vector `v_0` such that
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to sl2 modules, and then use weights as the first test. If the test
-passes, continue to highest-weight construction. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+```text
+E v_0 = 0,     H v_0 = m v_0.
+```
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to sl2 modules, verify the
-condition attached to weights, and report the conclusion with the assumptions
-still attached.
+Define `v_k = F^k v_0`. Then `v_k` has weight `m - 2k`. The commutator
+relations imply
 
-## Common Failure Modes
+```text
+E v_k = k(m-k+1) v_(k-1).
+```
 
-- Treating sl2 modules as a label without checking its hypotheses.
-- Using weights in a setting where the required structure has not been built.
-- Forgetting that highest-weight construction may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+For the representation to stop after `m+1` vectors, impose `v_(m+1)=0`. Then
+the basis `v_0,...,v_m` gives the irreducible module of highest weight `m`.
 
-## Worked Example Queue
+For `m=2`, the weights are `2,0,-2`. In the basis `v_0,v_1,v_2`,
 
-1. A minimal concrete example where sl2 modules is visible by direct inspection.
-2. A proof or derivation where weights supplies the decisive step.
-3. A boundary example where highest-weight construction forces a handoff or stronger hypothesis.
+```text
+H = diag(2,0,-2),
+F v_0 = v_1,     F v_1 = v_2,     F v_2 = 0,
+E v_0 = 0,       E v_1 = 2v_0,    E v_2 = 2v_1.
+```
+
+## Conceptual Route
+
+The computation has a clear sequence:
+
+1. Find eigenvectors of `H`.
+2. Use `E` and `F` to move between weight spaces.
+3. Find a vector killed by `E`.
+4. Generate the module downward with `F`.
+5. Check where the string stops.
+
+This sequence is the prototype for root strings and highest-weight theory in
+larger semisimple Lie algebras.
+
+## Boundary Cases
+
+Infinite-dimensional modules may have highest weights that do not force a
+finite string. Nonsemisimple actions may fail to diagonalize `H`. In those
+cases the clean finite-dimensional classification does not apply.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Prove the raising and lowering formulas from the commutator relations.
+2. Construct the highest-weight `1` module and identify it with the standard
+   two-dimensional module.
+3. Write the matrices for `E,F,H` in the highest-weight `2` module.
+4. Show that weights in a finite-dimensional irreducible `sl_2` module are
+   symmetric around `0`.
+5. Explain how an `sl_2` computation previews root strings in Chapter 7.
 
 ## Source Notes
 
 - Primary index: `docs/lie-theory-source-notes.md`.
 - Source cache family: `sources/lie-theory/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+- Rights posture: standard `sl_2` highest-weight calculation.

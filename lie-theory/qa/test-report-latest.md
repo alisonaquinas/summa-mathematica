@@ -1,6 +1,6 @@
 # Book test report — `lie-theory`
 
-**Generated:** 2026-05-29T15:58:41+00:00
+**Generated:** 2026-05-29T17:08:19+00:00
 
 ## Gate A (build/render)
 

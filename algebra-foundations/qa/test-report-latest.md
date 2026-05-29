@@ -1,6 +1,6 @@
 # Book test report — `algebra-foundations`
 
-**Generated:** 2026-05-29T00:12:54+00:00
+**Generated:** 2026-05-29T01:11:35+00:00
 
 ## Gate A (build/render)
 

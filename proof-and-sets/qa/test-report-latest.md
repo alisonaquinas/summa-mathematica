@@ -1,6 +1,6 @@
 # Book test report — `proof-and-sets`
 
-**Generated:** 2026-05-28T23:54:33+00:00
+**Generated:** 2026-05-29T01:12:09+00:00
 
 ## Gate A (build/render)
 

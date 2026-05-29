@@ -1,6 +1,6 @@
 # Book test report — `harmonic-analysis`
 
-**Generated:** 2026-05-29T00:01:08+00:00
+**Generated:** 2026-05-29T01:11:53+00:00
 
 ## Gate A (build/render)
 

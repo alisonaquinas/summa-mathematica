@@ -1,6 +1,6 @@
 # Book test report — `information-theory`
 
-**Generated:** 2026-05-28T23:59:57+00:00
+**Generated:** 2026-05-29T01:11:55+00:00
 
 ## Gate A (build/render)
 

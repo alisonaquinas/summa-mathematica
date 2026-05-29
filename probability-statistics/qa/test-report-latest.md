@@ -1,6 +1,6 @@
 # Book test report — `probability-statistics`
 
-**Generated:** 2026-05-29T00:54:21+00:00
+**Generated:** 2026-05-29T01:12:07+00:00
 
 ## Gate A (build/render)
 

@@ -18,6 +18,7 @@
     "def:partial-differential-equations-weak-solutions",
     "thm:partial-differential-equations-weak-solutions-test",
     "ex:weak-poisson",
-    "ex:weak-transport-jump"
+    "ex:weak-transport-jump",
+    "ex:weak-natural-boundary"
   ]
 }

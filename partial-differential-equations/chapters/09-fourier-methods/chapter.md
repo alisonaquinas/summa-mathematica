@@ -22,6 +22,8 @@ kg_deps:
     - def:fourier-boundary-basis
   ex:fourier-parseval-decay:
     - thm:fourier-inversion-convolution-parseval
+  ex:fourier-routing-table:
+    - def:fourier-boundary-basis
 exports:
   - def:partial-differential-equations-fourier-methods
   - def:fourier-boundary-basis
@@ -32,6 +34,7 @@ exports:
   - ex:fourier-transform-heat
   - ex:fourier-half-line-sine-transform
   - ex:fourier-parseval-decay
+  - ex:fourier-routing-table
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
@@ -135,6 +138,22 @@ Fourier methods work because the relevant differential operators are diagonal on
 > **Answer.** $\|u(\cdot,t)\|_2\le \|u(\cdot,0)\|_2$.
 >
 > **Check.** This is an energy statement, not just a coefficient computation.
+
+> [!example] Fourier routing by domain and boundary {#ex:fourier-routing-table}
+> **Problem.** Choose the representation for four heat or wave problems before doing any coefficient algebra.
+>
+> **Setup.** Route by domain and boundary condition first.
+>
+> **Steps.**
+>
+> 1. On $(0,L)$ with $u=0$ at both endpoints, use sine modes.
+> 2. On $(0,L)$ with $u_x=0$ at both endpoints, use cosine modes, including the constant mode.
+> 3. On a periodic interval, use complex exponentials.
+> 4. On $\mathbb R$, use the whole-line Fourier transform; on $x>0$ use sine or cosine transforms after odd or even reflection when the boundary data allow it.
+>
+> **Answer.** The legal basis is selected by the operator together with domain and boundary data, not by the PDE name alone.
+>
+> **Check.** A wrong route usually violates a boundary condition before it fails algebraically.
 
 ## Working Method
 

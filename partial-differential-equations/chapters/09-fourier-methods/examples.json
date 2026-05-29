@@ -46,5 +46,17 @@
     ],
     "answer": "The L^2 norm is nonincreasing.",
     "check": "This verifies stability, not merely formal inversion."
+  },
+  {
+    "id": "ex:fourier-routing-table",
+    "problem": "Choose Fourier representations from domain and boundary data.",
+    "setup": "Route before computing coefficients.",
+    "steps": [
+      "Dirichlet interval endpoints select sine modes.",
+      "Neumann interval endpoints select cosine modes and the constant mode.",
+      "Whole-line problems select Fourier transforms; half-line problems use sine or cosine transforms through odd or even reflection."
+    ],
+    "answer": "The basis or transform is determined by domain, boundary data, and operator diagonalization.",
+    "check": "The selected representation must satisfy the boundary condition automatically."
   }
 ]

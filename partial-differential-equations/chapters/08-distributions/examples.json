@@ -22,5 +22,17 @@
     ],
     "answer": "The distributional Laplacian is a point source.",
     "check": "The singularity produces the delta action."
+  },
+  {
+    "id": "ex:distribution-test-function-practice",
+    "problem": "Compute the distributional derivative of u(x)=max(x,0).",
+    "setup": "Test against phi in C_c^infty(R).",
+    "steps": [
+      "Use <u',phi>=-int_0^infty x phi'(x) dx.",
+      "Integrate by parts on (0,infty).",
+      "Use compact support at infinity and the factor x at 0."
+    ],
+    "answer": "u'=H as a distribution.",
+    "check": "A second derivative gives delta_0."
   }
 ]

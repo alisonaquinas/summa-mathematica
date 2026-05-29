@@ -11,11 +11,14 @@ kg_deps:
     - thm:partial-differential-equations-wave-equation-test
   ex:wave-energy:
     - def:partial-differential-equations-wave-equation
+  ex:wave-fixed-string-modes:
+    - thm:partial-differential-equations-wave-equation-test
 exports:
   - def:partial-differential-equations-wave-equation
   - thm:partial-differential-equations-wave-equation-test
   - ex:wave-dalembert
   - ex:wave-energy
+  - ex:wave-fixed-string-modes
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
@@ -84,6 +87,21 @@ The wave equation is hyperbolic. Its information travels along characteristics, 
 > **Answer.** $E'(t)=0$.
 >
 > **Check.** The argument identifies exactly where fixed endpoints are used.
+
+> [!example] Fixed string modes with velocity {#ex:wave-fixed-string-modes}
+> **Problem.** Solve $u_{tt}=4u_{xx}$ on $0<x<\pi$ with $u(0,t)=u(\pi,t)=0$, $u(x,0)=\sin x$, and $u_t(x,0)=6\sin(3x)$.
+>
+> **Setup.** Fixed endpoints select sine modes. With $c=2$, mode $n$ oscillates with frequency $2n$.
+>
+> **Steps.**
+>
+> 1. The displacement data contributes $\cos(2t)\sin x$.
+> 2. A pure initial velocity $6\sin(3x)$ contributes $B_3\sin(6t)\sin(3x)$.
+> 3. Match velocity: $u_t(x,0)=6B_3\sin(3x)=6\sin(3x)$, so $B_3=1$.
+>
+> **Answer.** $u(x,t)=\cos(2t)\sin x+\sin(6t)\sin(3x)$.
+>
+> **Check.** The first term supplies the initial displacement, and the second term supplies the initial velocity without changing $u(x,0)$.
 
 ## Working Method
 

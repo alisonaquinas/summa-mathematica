@@ -23,6 +23,14 @@
       "prompt": "For a self-adjoint interval operator with Dirichlet data, explain why the Green kernel should satisfy G(x,xi)=G(xi,x).",
       "originality_signature": "green-function-self-adjoint-symmetry-check",
       "solution_anchor": "sol:07-green-functions-symmetry-check"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:07-green-functions-jump-sign",
+      "difficulty": "medium",
+      "prompt": "For L=-d^2/dx^2, integrate -G''=delta_y across (y-epsilon,y+epsilon) and compute the derivative jump.",
+      "originality_signature": "green-function-derivative-jump-sign",
+      "solution_anchor": "sol:07-green-functions-jump-sign"
     }
   ],
   "solutions": [
@@ -40,6 +48,11 @@
       "anchor": "sol:07-green-functions-symmetry-check",
       "exercise_anchor": "exr:07-green-functions-symmetry-check",
       "solution": "Self-adjointness means the inverse operator is symmetric in the L^2 pairing. Since u(x)=integral G(x,xi)f(xi)dxi represents that inverse, equality of pairings for arbitrary f and g forces the kernel symmetry G(x,xi)=G(xi,x) almost everywhere."
+    },
+    {
+      "anchor": "sol:07-green-functions-jump-sign",
+      "exercise_anchor": "exr:07-green-functions-jump-sign",
+      "solution": "Integrating gives -G'(y+epsilon,y)+G'(y-epsilon,y)=1. Letting epsilon tend to 0 yields G_x(y+,y)-G_x(y-,y)=-1."
     }
   ]
 }

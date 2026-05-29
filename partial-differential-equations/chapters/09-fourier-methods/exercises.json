@@ -23,6 +23,14 @@
       "prompt": "Use the Fourier transform to explain why multiplying by exp(-k xi^2 t) corresponds to convolution with the heat kernel.",
       "originality_signature": "fourier-heat-multiplier-convolution-kernel",
       "solution_anchor": "sol:09-fourier-methods-convolution-kernel"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:09-fourier-methods-routing",
+      "difficulty": "routine",
+      "prompt": "For each case, choose sine series, cosine series, complex Fourier series, whole-line Fourier transform, or half-line transform: zero Dirichlet interval, insulated interval, periodic interval, whole line, and half-line with u(0,t)=0.",
+      "originality_signature": "fourier-domain-boundary-routing",
+      "solution_anchor": "sol:09-fourier-methods-routing"
     }
   ],
   "solutions": [
@@ -40,6 +48,11 @@
       "anchor": "sol:09-fourier-methods-convolution-kernel",
       "exercise_anchor": "exr:09-fourier-methods-convolution-kernel",
       "solution": "The convolution theorem says products of transforms invert to convolutions in physical space. The inverse transform of exp(-k xi^2 t) is the Gaussian heat kernel, so u(.,t)=G_t*f."
+    },
+    {
+      "anchor": "sol:09-fourier-methods-routing",
+      "exercise_anchor": "exr:09-fourier-methods-routing",
+      "solution": "Zero Dirichlet interval: sine series. Insulated interval: cosine series. Periodic interval: complex Fourier series. Whole line: Fourier transform. Half-line with u(0,t)=0: sine transform, equivalently the transform of an odd extension."
     }
   ]
 }

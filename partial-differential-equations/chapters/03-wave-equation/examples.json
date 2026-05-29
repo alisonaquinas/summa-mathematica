@@ -22,5 +22,17 @@
     ],
     "answer": "E'(t)=0.",
     "check": "The only boundary term is c^2 u_t u_x evaluated at 0 and L, and it vanishes."
+  },
+  {
+    "id": "ex:wave-fixed-string-modes",
+    "problem": "Solve u_tt=4u_xx on 0<x<pi with fixed endpoints, u(x,0)=sin x, and u_t(x,0)=6 sin(3x).",
+    "setup": "Fixed endpoints select sine modes; c=2 gives mode frequency 2n.",
+    "steps": [
+      "Use cos(2t) sin x for the displacement mode.",
+      "Use B_3 sin(6t) sin(3x) for the velocity mode.",
+      "Match u_t(x,0)=6B_3 sin(3x)=6 sin(3x)."
+    ],
+    "answer": "u(x,t)=cos(2t) sin x + sin(6t) sin(3x).",
+    "check": "The velocity term has zero initial displacement and the correct initial velocity."
   }
 ]

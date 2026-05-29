@@ -34,5 +34,17 @@
     ],
     "answer": "Gamma(x)=1/(4 pi |x|).",
     "check": "A bounded-domain problem still needs boundary correction."
+  },
+  {
+    "id": "ex:green-jump-computation",
+    "problem": "Construct the Dirichlet Green kernel for -u''=f on (0,L) from two linear pieces.",
+    "setup": "For fixed y, use G=Ax for x<y and G=B(L-x) for x>y.",
+    "steps": [
+      "Use continuity Ay=B(L-y).",
+      "Use the jump condition -B-A=-1.",
+      "Solve for A and B."
+    ],
+    "answer": "G(x,y)=x(L-y)/L for x<=y and y(L-x)/L for y<=x.",
+    "check": "The endpoint values are zero and G_x(y+)-G_x(y-)=-1."
   }
 ]

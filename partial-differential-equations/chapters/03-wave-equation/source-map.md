@@ -5,6 +5,6 @@
 - Load-bearing topics:
   - hyperbolic model equation
   - dAlembert formula with displacement and velocity
-  - finite-string eigenmodes
+  - finite-string eigenmodes, including separate displacement and initial-velocity mode matching
   - energy uniqueness
 - Rights status: repository-owned synthesis; external PDFs remain boundary references, not normalized drafting caches.

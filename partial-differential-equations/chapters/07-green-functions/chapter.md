@@ -21,6 +21,8 @@ kg_deps:
     - def:green-boundary-correction
   ex:green-free-space-poisson:
     - def:green-free-space-fundamental-solution
+  ex:green-jump-computation:
+    - def:green-jump-condition
 exports:
   - def:partial-differential-equations-green-functions
   - def:green-jump-condition
@@ -31,6 +33,7 @@ exports:
   - ex:green-interval-dirichlet
   - ex:green-half-line-image
   - ex:green-free-space-poisson
+  - ex:green-jump-computation
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
@@ -141,6 +144,28 @@ A Green function belongs to a specific operator, domain, and boundary condition.
 > **Answer.** $\Gamma(x)=1/(4\pi |x|)$.
 >
 > **Check.** There is no boundary condition; bounded domains require a boundary correction.
+
+> [!example] Jump computation from two linear pieces {#ex:green-jump-computation}
+> **Problem.** Construct the Green kernel for $-u''=f$ on $(0,L)$ with $u(0)=u(L)=0$ by solving for the two linear pieces.
+>
+> **Setup.** For fixed $y$, write $G(x,y)=Ax$ for $x<y$ and $G(x,y)=B(L-x)$ for $x>y$.
+>
+> **Steps.**
+>
+> 1. Continuity at $x=y$ gives $Ay=B(L-y)$.
+> 2. The jump condition gives $G_x(y^+,y)-G_x(y^-,y)=-B-A=-1$.
+> 3. Solving gives $A=(L-y)/L$ and $B=y/L$.
+>
+> **Answer.**
+> $$
+> G(x,y)=
+> \begin{cases}
+> x(L-y)/L,&x\le y,\\
+> y(L-x)/L,&y\le x.
+> \end{cases}
+> $$
+>
+> **Check.** The boundary values vanish, the kernel is continuous at $x=y$, and the derivative jump is $-1$.
 
 Kernel dependency diagram:
 

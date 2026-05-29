@@ -5,7 +5,7 @@
 - Legal boundary: no external prose, examples, tables, or exercises are copied or normalized. Interval, image-source, and free-space kernel examples are repository-owned computations.
 - Load-bearing topics:
   - operator/domain/boundary dependence
-  - continuity and jump conditions
+  - continuity and jump conditions, including explicit derivative-jump computations
   - self-adjoint symmetry check
   - free-space versus bounded-domain kernels
 
@@ -13,6 +13,7 @@
 | --- | --- | --- |
 | `def:partial-differential-equations-green-functions` | §7 operator/domain/boundary dependence | definition requires operator, domain, boundary condition |
 | `def:green-jump-condition`, `thm:partial-differential-equations-green-functions-test` | §7 continuity and jump conditions | interval Dirichlet kernel derivation |
+| `ex:green-jump-computation` | §7 continuity and jump conditions | two-piece linear construction and jump-sign check |
 | `thm:green-self-adjoint-symmetry` | §7 symmetry | Green-identity proof |
 | `ex:green-interval-dirichlet` | §7 bounded-domain kernels | solution of `-u''=1` on `(0,1)` |
 | `def:green-boundary-correction`, `ex:green-half-line-image` | §7 boundary correction | image-source Dirichlet kernel |

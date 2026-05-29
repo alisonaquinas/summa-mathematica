@@ -23,6 +23,14 @@
       "prompt": "Derive the weak form for -u\"=f on (0,1) with u'(0)=0 and u(1)=0, identifying the natural boundary term.",
       "originality_signature": "weak-form-neumann-natural-boundary-term",
       "solution_anchor": "sol:05-weak-solutions-neumann-natural"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:05-weak-solutions-motivation",
+      "difficulty": "routine",
+      "prompt": "Give two reasons weak forms are useful even when a classical PDE is the starting point.",
+      "originality_signature": "weak-form-motivation-boundary-limits",
+      "solution_anchor": "sol:05-weak-solutions-motivation"
     }
   ],
   "solutions": [
@@ -40,6 +48,11 @@
       "anchor": "sol:05-weak-solutions-neumann-natural",
       "exercise_anchor": "exr:05-weak-solutions-neumann-natural",
       "solution": "Multiply by test functions v with v(1)=0 and integrate by parts: integral u'v' dx - u'v evaluated at 0 and 1 equals integral fv dx. The v(1) term vanishes and u'(0)=0 removes the left endpoint term, so integral u'v'=integral fv."
+    },
+    {
+      "anchor": "sol:05-weak-solutions-motivation",
+      "exercise_anchor": "exr:05-weak-solutions-motivation",
+      "solution": "Weak forms move derivatives from a possibly rough unknown onto test functions, so first-derivative spaces can be used. They also expose boundary terms and pass to limits under approximation schemes."
     }
   ]
 }

@@ -23,6 +23,14 @@
       "prompt": "In R^n, state the distributional identity that defines div F and apply it to a compactly supported smooth vector field.",
       "originality_signature": "distributional-divergence-test-function-identity",
       "solution_anchor": "sol:08-distributions-divergence-delta"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:08-distributions-test-action",
+      "difficulty": "medium",
+      "prompt": "For u(x)=(x-1)_+, compute <u',phi> for a test function phi and identify u'.",
+      "originality_signature": "distribution-test-function-shifted-positive-part",
+      "solution_anchor": "sol:08-distributions-test-action"
     }
   ],
   "solutions": [
@@ -40,6 +48,11 @@
       "anchor": "sol:08-distributions-divergence-delta",
       "exercise_anchor": "exr:08-distributions-divergence-delta",
       "solution": "The distribution div F is defined by <div F,phi>=-<F,grad phi>. For smooth compactly supported F this agrees with the classical divergence after integration by parts, with no boundary term."
+    },
+    {
+      "anchor": "sol:08-distributions-test-action",
+      "exercise_anchor": "exr:08-distributions-test-action",
+      "solution": "By definition <u',phi>=-int_1^infty (x-1)phi'(x) dx. Integration by parts gives int_1^infty phi(x) dx because compact support kills infinity and x-1 vanishes at x=1. Thus u'=H(x-1)."
     }
   ]
 }

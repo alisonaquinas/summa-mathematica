@@ -47,6 +47,7 @@
     "ex:fourier-sine-coefficients",
     "ex:fourier-transform-heat",
     "ex:fourier-half-line-sine-transform",
-    "ex:fourier-parseval-decay"
+    "ex:fourier-parseval-decay",
+    "ex:fourier-routing-table"
   ]
 }

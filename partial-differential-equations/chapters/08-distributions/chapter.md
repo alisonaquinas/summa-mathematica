@@ -11,11 +11,14 @@ kg_deps:
     - thm:partial-differential-equations-distributions-test
   ex:distribution-delta-source:
     - def:partial-differential-equations-distributions
+  ex:distribution-test-function-practice:
+    - thm:partial-differential-equations-distributions-test
 exports:
   - def:partial-differential-equations-distributions
   - thm:partial-differential-equations-distributions-test
   - ex:distribution-heaviside
   - ex:distribution-delta-source
+  - ex:distribution-test-function-practice
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
@@ -75,6 +78,21 @@ Distributions are linear functionals on test functions. Their derivative rule is
 > **Answer.** $-\Delta\Gamma$ acts as $\varphi\mapsto\varphi(0)$, hence is $\delta_0$.
 >
 > **Check.** The singularity is not ignored; it is exactly the source.
+
+> [!example] Test-function derivative practice {#ex:distribution-test-function-practice}
+> **Problem.** Compute the distributional derivative of $u(x)=x_+=\max(x,0)$.
+>
+> **Setup.** Test against $\varphi\in C_c^\infty(\mathbb R)$.
+>
+> **Steps.**
+>
+> 1. Use $\langle u',\varphi\rangle=-\int_0^\infty x\varphi'(x)\,dx$.
+> 2. Integrate by parts on $(0,\infty)$.
+> 3. Compact support removes the endpoint at infinity, and the factor $x$ removes the endpoint at $0$.
+>
+> **Answer.** $\langle u',\varphi\rangle=\int_0^\infty\varphi(x)\,dx$, so $u'=H$ as a distribution.
+>
+> **Check.** Differentiating once more gives $u''=\delta_0$, because $H'=\delta_0$.
 
 ## Working Method
 

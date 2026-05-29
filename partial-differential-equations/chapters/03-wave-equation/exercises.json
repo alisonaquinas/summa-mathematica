@@ -23,6 +23,14 @@
       "prompt": "For u_tt=c^2u_xx on the line, state how the initial velocity g enters dAlembert formula.",
       "originality_signature": "wave-dalembert-initial-velocity-integral",
       "solution_anchor": "sol:03-wave-equation-initial-velocity"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:03-wave-equation-two-mode-string",
+      "difficulty": "medium",
+      "prompt": "On 0<x<pi with fixed endpoints, solve u_tt=9u_xx, u(x,0)=2 sin x, and u_t(x,0)=12 sin(4x).",
+      "originality_signature": "wave-finite-string-displacement-velocity-modes",
+      "solution_anchor": "sol:03-wave-equation-two-mode-string"
     }
   ],
   "solutions": [
@@ -40,6 +48,11 @@
       "anchor": "sol:03-wave-equation-initial-velocity",
       "exercise_anchor": "exr:03-wave-equation-initial-velocity",
       "solution": "The solution is u(x,t)=(f(x-ct)+f(x+ct))/2+(1/(2c)) integral from x-ct to x+ct of g(s) ds. The velocity contributes through an interval average over the domain of dependence."
+    },
+    {
+      "anchor": "sol:03-wave-equation-two-mode-string",
+      "exercise_anchor": "exr:03-wave-equation-two-mode-string",
+      "solution": "Here c=3. The displacement mode gives 2 cos(3t) sin x. For the velocity mode n=4 has frequency 12, so B sin(12t) sin(4x) has initial velocity 12B sin(4x). Matching 12 sin(4x) gives B=1. Thus u=2 cos(3t) sin x + sin(12t) sin(4x)."
     }
   ]
 }

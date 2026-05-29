@@ -18,6 +18,7 @@
     "def:partial-differential-equations-distributions",
     "thm:partial-differential-equations-distributions-test",
     "ex:distribution-heaviside",
-    "ex:distribution-delta-source"
+    "ex:distribution-delta-source",
+    "ex:distribution-test-function-practice"
   ]
 }

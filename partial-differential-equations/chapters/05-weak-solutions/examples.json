@@ -22,5 +22,17 @@
     ],
     "answer": "The distributional residual is zero.",
     "check": "The jump speed must equal a."
+  },
+  {
+    "id": "ex:weak-natural-boundary",
+    "problem": "Derive the weak form of -u''=f on (0,1) with u(0)=0 and u'(1)=h.",
+    "setup": "Use test functions v with v(0)=0 but leave v(1) free.",
+    "steps": [
+      "Multiply by v and integrate.",
+      "Integrate -u''v by parts.",
+      "Use v(0)=0 and u'(1)=h."
+    ],
+    "answer": "Find u with u(0)=0 such that integral u'v' = integral fv + h v(1) for all v with v(0)=0.",
+    "check": "The endpoint Neumann datum is a natural boundary term."
   }
 ]

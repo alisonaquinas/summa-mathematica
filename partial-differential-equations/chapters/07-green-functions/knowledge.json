@@ -52,6 +52,7 @@
     "thm:green-self-adjoint-symmetry",
     "ex:green-interval-dirichlet",
     "ex:green-half-line-image",
-    "ex:green-free-space-poisson"
+    "ex:green-free-space-poisson",
+    "ex:green-jump-computation"
   ]
 }

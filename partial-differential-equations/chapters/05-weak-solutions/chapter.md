@@ -11,11 +11,14 @@ kg_deps:
     - thm:partial-differential-equations-weak-solutions-test
   ex:weak-transport-jump:
     - def:partial-differential-equations-weak-solutions
+  ex:weak-natural-boundary:
+    - thm:partial-differential-equations-weak-solutions-test
 exports:
   - def:partial-differential-equations-weak-solutions
   - thm:partial-differential-equations-weak-solutions-test
   - ex:weak-poisson
   - ex:weak-transport-jump
+  - ex:weak-natural-boundary
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
@@ -44,6 +47,7 @@ A weak solution satisfies an exact identity against all test functions. The deri
 > \int_\Omega \nabla u\cdot\nabla v\,dx=\int_\Omega f v\,dx
 > \quad\text{for every }v\in H_0^1(\Omega).
 > $$
+> The motivation is not to weaken the equation's truth. It is to move derivatives from a possibly rough unknown onto smooth tests, expose boundary work, and obtain an identity stable under limits of approximate solutions.
 
 > [!thm] Weak solution test {#thm:partial-differential-equations-weak-solutions-test}
 > Every smooth classical solution of the Dirichlet Poisson problem is a weak solution, and every sufficiently smooth weak solution with continuous boundary trace is classical.
@@ -84,6 +88,25 @@ A weak solution satisfies an exact identity against all test functions. The deri
 > **Answer.** The jump is a weak solution because the delta terms cancel.
 >
 > **Check.** If the jump moved with any speed other than $a$, the cancellation would fail.
+
+> [!example] Natural boundary term {#ex:weak-natural-boundary}
+> **Problem.** Derive the weak form of $-u''=f$ on $(0,1)$ with $u(0)=0$ and $u'(1)=h$.
+>
+> **Setup.** Use test functions with $v(0)=0$ but do not force $v(1)=0$.
+>
+> **Steps.**
+>
+> 1. Multiply and integrate: $\int_0^1 -u''v\,dx=\int_0^1 fv\,dx$.
+> 2. Integrate by parts: $\int_0^1 u'v'\,dx-[u'v]_0^1=\int_0^1 fv\,dx$.
+> 3. Since $v(0)=0$, the left boundary term vanishes. At $x=1$, $-[u'v]_0^1=-h v(1)$.
+>
+> **Answer.** Find $u$ with $u(0)=0$ such that
+> $$
+> \int_0^1 u'v'\,dx=\int_0^1 fv\,dx+h v(1)
+> $$
+> for every test $v$ with $v(0)=0$.
+>
+> **Check.** The Neumann value appears naturally because the test space does not kill the endpoint $x=1$.
 
 ## Working Method
 

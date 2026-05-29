@@ -4,6 +4,7 @@ Teaching-audit remediation date: 2026-05-28.
 
 Load-bearing sources used for teaching alignment:
 
+- `data-structures-algorithms-repo-derived §10`: Summa clean-room source section for BFS, DFS, finish times, cycle detection, and topological order.
 - `ods-python-pdf ch.12`: BFS/DFS implementation alignment.
 - `open-guide-dsa-pdf ch.11`: graph traversal and topological-order context.
 - `opendsa-everything-web graph-traversal`: module boundary for traversal traces.

@@ -4,6 +4,7 @@ Teaching-audit remediation date: 2026-05-28.
 
 Load-bearing sources used for teaching alignment:
 
+- `data-structures-algorithms-repo-derived §8`: Summa clean-room source section for heaps, priority queues, build-heap, and heapsort.
 - `ods-python-pdf ch.10`: binary heap implementation and meldable-heap boundary.
 - `open-guide-dsa-pdf ch.9`: priority-queue concepts and heap operations.
 - `opendsa-everything-web heaps`: module boundary for heap traces and heapsort.

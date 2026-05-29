@@ -4,6 +4,7 @@ Teaching-audit remediation date: 2026-05-28.
 
 Load-bearing sources used for teaching alignment:
 
+- `data-structures-algorithms-repo-derived §6`: Summa clean-room source section for trees, representations, traversals, and diagnostics.
 - `ods-python-pdf ch.6`: tree representation and traversal alignment.
 - `open-guide-dsa-pdf ch.8`: rooted-tree terminology and recursive structure.
 - `opendsa-everything-web trees`: module boundary for tree traversals.

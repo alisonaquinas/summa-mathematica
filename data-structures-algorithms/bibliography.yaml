@@ -5,11 +5,11 @@ data-structures-algorithms-repo-derived:
   url: 'https://example.test/summa-mathematica/data-structures-algorithms-repo-derived'
   manifest: 'source-pdf-manifest'
   key: 'data-structures-algorithms-repo-derived'
-  source_role: 'qa-roster-scope-note'
+  source_role: 'load-bearing-clean-room-cache'
   rights_class: 'repo-derived'
   license: 'repository-owned'
   access_date: '2026-05-24'
-  note: 'Retained for the existing QA roster; no longer load-bearing teaching evidence.'
+  note: 'Repository-owned clean-room source spine and normalized cache used as the load-bearing Summa teaching evidence.'
 ods-python-pdf:
   title: 'Open Data Structures (in Python)'
   author: 'Pat Morin'

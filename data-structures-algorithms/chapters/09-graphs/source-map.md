@@ -4,6 +4,7 @@ Teaching-audit remediation date: 2026-05-28.
 
 Load-bearing sources used for teaching alignment:
 
+- `data-structures-algorithms-repo-derived §9`: Summa clean-room source section for graph models, representations, and storage costs.
 - `ods-python-pdf ch.12`: graph representation implementation alignment.
 - `open-guide-dsa-pdf ch.11`: graph modeling and traversal setup.
 - `opendsa-everything-web graphs`: module boundary for graph representations.

@@ -4,6 +4,7 @@ Teaching-audit remediation date: 2026-05-28.
 
 Load-bearing sources used for teaching alignment:
 
+- `data-structures-algorithms-repo-derived §5`: Summa clean-room source section for hashing, collision policies, tombstones, and rehashing.
 - `ods-python-pdf ch.5`: hash table implementation choices and load-factor discipline.
 - `open-guide-dsa-pdf ch.7`: dictionary operations, collisions, and conceptual hashing.
 - `opendsa-everything-web hashing`: module boundary for probing, deletion, and collision diagnostics.

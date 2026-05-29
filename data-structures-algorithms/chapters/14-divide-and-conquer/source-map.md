@@ -4,6 +4,7 @@ Teaching-audit remediation date: 2026-05-28.
 
 Load-bearing sources used for teaching alignment:
 
+- `data-structures-algorithms-repo-derived §14`: Summa clean-room source section for divide-and-conquer recurrences and proof routes.
 - `open-guide-dsa-pdf ch.2`: recursion and divide/conquer concepts.
 - `open-guide-dsa-pdf ch.3`: mergesort and sorting recurrence context.
 - `ods-python-pdf ch.11`: sorting implementation recurrence alignment.

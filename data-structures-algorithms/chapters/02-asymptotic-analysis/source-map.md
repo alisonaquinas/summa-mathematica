@@ -4,6 +4,7 @@ Teaching-audit remediation date: 2026-05-28.
 
 Load-bearing sources used for teaching alignment:
 
+- `data-structures-algorithms-repo-derived §2`: Summa clean-room source section for asymptotic analysis and cost-model teaching.
 - `open-guide-dsa-pdf ch.1`: analysis vocabulary, input-size discipline, and growth comparisons.
 - `ods-python-pdf ch.1`: implementation-facing cost models and amortized resizing context.
 - `opendsa-everything-web algorithm-analysis`: module boundary for summations, recurrence reasoning, and algorithm-analysis practice.

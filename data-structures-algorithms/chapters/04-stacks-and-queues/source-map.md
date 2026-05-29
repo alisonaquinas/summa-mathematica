@@ -4,6 +4,7 @@ Teaching-audit remediation date: 2026-05-28.
 
 Load-bearing sources used for teaching alignment:
 
+- `data-structures-algorithms-repo-derived §4`: Summa clean-room source section for stacks, queues, deques, and frontier structures.
 - `ods-python-pdf ch.1`: interface-first view of collections and operation contracts.
 - `ods-python-pdf ch.2`: array-backed and list-backed linear structures.
 - `open-guide-dsa-pdf ch.6`: stack, queue, deque, and application vocabulary.

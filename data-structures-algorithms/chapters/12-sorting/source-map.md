@@ -4,6 +4,7 @@ Teaching-audit remediation date: 2026-05-28.
 
 Load-bearing sources used for teaching alignment:
 
+- `data-structures-algorithms-repo-derived §12`: Summa clean-room source section for sorting traces, stability, lower bounds, and workload choice.
 - `ods-python-pdf ch.11`: comparison and non-comparison sorting alignment.
 - `open-guide-dsa-pdf ch.3`: sorting family concepts and recursion context.
 - `opendsa-everything-web sorting`: module boundary for sorting traces.

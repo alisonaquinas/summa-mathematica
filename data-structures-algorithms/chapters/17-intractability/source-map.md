@@ -4,6 +4,7 @@ Teaching-audit remediation date: 2026-05-28.
 
 Load-bearing sources used for teaching alignment:
 
+- `data-structures-algorithms-repo-derived §17`: Summa clean-room source section for certificates, reductions, NP-completeness, approximations, and heuristics.
 - `open-guide-dsa-pdf ch.12`: certificates, reductions, TSP, approximations, and heuristics.
 - `opendsa-everything-web limits-of-computing`: module boundary for hard-problem language.
 
